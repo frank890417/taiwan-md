@@ -1130,6 +1130,8 @@ gh pr merge N --squash --delete-branch
 
 WebFetch URL → 驗證該 URL 是否真的提到 footnote 旁邊的 claim。若 URL 是書籍/podcast/影片無法 WebFetch → contributor 需附 timestamp / 章節 / 段落引文證明。
 
+**清單連結升成腳註要優先抽**（2026-11-29 distill，[REFLEXES #102](../semiont/REFLEXES.md)）：PR 若把延伸閱讀／參考清單裡的 `- [title](url)` 改寫成 `[^N]:` 並掛到正文句尾，那幾條的舉證責任剛從「推薦讀物」升成「撐住這一句」。抽樣時先抽這幾條，逐條確認來源撐得起它被掛上的句子；撐不起就換來源，或把句子收斂到來源實際寫的範圍（PR #2059 兩例）。
+
 #### 4. 直接引語 source 含逐字原文
 
 任何「」直接引號 → URL 必須含原文逐字。若 URL 內容是記者敘事 paraphrase 而非當事人 quote → **強制改為敘事式**。

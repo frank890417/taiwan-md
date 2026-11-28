@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
 current_version: 'v3.8'
-last_updated: 2026-11-22
-last_session: '2026-11-22-210739-twmd-routine-audit-weekly（vc +1 兩條、一條標 distill_ready、新開兩條）'
+last_updated: 2026-11-29
+last_session: '2026-11-29-031729-twmd-distill-weekly（八條達標條目消化：REFLEXES fold 七處、神經迴路一條，§未消化 150→142）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -355,88 +355,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **severity**: minor（今天的失真方向保守；反方向失真無人會知道）
 
-### 2026-11-28 twmd-feedback-triage — canonical-gate-table-grows-but-the-two-operational-layers-are-only-compared-to-each-other：canonical 長出新的一道閘門，兩個操作層都沒跟上，而對賬器比的是那兩層彼此
-
-- **pattern**: `canonical-gate-table-grows-but-the-two-operational-layers-are-only-compared-to-each-other`
-- **原則**：這條線有三層文字——pipeline canonical 的 Hard gate 總表、repo 內薄殼 skill、cron mirror。`routine-sync.py` 對賬的是薄殼與 mirror（「19/19 一致」），canonical 不在它的比較範圍裡。所以 canonical 新增一列 gate 而兩個操作層都沒抄到時，三層對賬是綠的、漂移是零——兩份一樣的不完整，在一把只比彼此的尺底下逐字等於一致。
-- **觸發**：2026-11-28 本輪 grep：`HG14`（11-22 落地，窗口外還有人時收官行印 `⛔ 未完成`）在 pipeline 3 命中、薄殼 skill 0 命中、cron mirror 0 命中；而 `routine-sync` 連十一天報零漂移。今天閘門照樣響，是因為它住在 `triage.mjs` 的程式碼裡而不是住在 prompt 裡——如果某道新 gate 只是一句紀律（像 HG13 的「讀完全文才准判」），兩個操作層沒抄到就等於沒有人會做。
-- **instances**：
-  - 2026-08-09 twmd-self-evolve-weekly：HG9（tilde fence）／HG10（injection 偵測）兩行從 2026-07-05 落進 canonical 起，**從未真正進過 cron mirror**；v1.3 changelog 曾聲稱修好、實地 grep 才發現沒有，期間 8/8 routine-sync 與 8/9 distill 兩班各自碰到縫都留給下一輪（FEEDBACK-TRIAGE v1.5）
-  - 2026-11-28 twmd-feedback-triage：HG14 同型，見觸發
-- **可能層級**：通用反射候選（[REFLEXES #83](REFLEXES.md) 兩把尺 divergence 的變體：對賬器的比較集合漏掉 SSOT 那一邊）；本線操作層先補 HG14 兩行
-- **相關**：[#83](REFLEXES.md)（檢查器對自己與對外部標準不同調）／[#91](REFLEXES.md)（建造與登記是兩個不同步的代謝）／[#69](REFLEXES.md)（每層自評都需要外部尺——兩個操作層互比就是 same-DNA 尺）
-- **候選機械化**：`routine-sync.py` 或一支小檢查器把 pipeline §Hard gate 總表的 `HG\d+[a-z]?` 列抽出來，比對薄殼 skill 與 cron mirror 的 HARD gate 清單，少列就印出來（只警告不擋，判斷哪些 gate 該出現在操作層仍是人的事）
-- **verification_count**: 2
-- **severity**: structural（漂移在一把綠燈的尺底下累積）
-
-### 2026-11-27 twmd-maintainer-daily — the-string-i-searched-for-has-two-spellings-in-one-repo：搜不到它，是因為它在那個檔裡長成另一個樣子
-
-- **pattern**: `the-string-i-searched-for-has-two-spellings-in-one-repo`
-- **severity**: structural
-- **vc**: 1（REFLEXES #16 否定式結論，在「搜尋工具的覆蓋面」這一層的 instance）
-- **原則**：同一個字串在一個 repo 裡可以有多種合法寫法（原字／percent-encode／`\uXXXX` escape／HTML entity／NFC 與 NFD）。用其中一種去 grep 全庫而零命中時，正確的結論是「這種寫法沒有命中」，不是「這個東西不存在」。否定式結論的舉證責任比肯定式高，而搜尋工具天然只回答它被問的那一種拼法。
-- **觸發**：學測頁有四條 `/people/黃少雸` 死連結（`雸` U+96F8，正解是 `黃少雍` U+96CD，文章一直都在 `knowledge/People/黃少雍.md`）。11-19 那班追了三輪沒追到源頭，並誠實記下死路：全 repo grep `黃少雸` 只命中它自己那份 memory，grep 單字 `雸` 只多命中 `public/data/names/readings.json` 裡的正常注音字條，`src/pages/exams.astro` 裡 `people` 零命中。本班照那班留下的下一步（從 `dist/exams/index.html` 反查產生它的元件）走，一次就到 `src/templates/gsat.template.astro`——**那個檔把 href 存成 `'/people/%E9%BB%83%E5%B0%91%E9%9B%B8'`，整串裡沒有一個 CJK 字元**，所以搜任何中文字都不可能命中它。四處一次改完。
-- **為什麼前一班的三輪是對的方法、錯的拼法**：那三輪的每一步都合理（搜全名、搜單字、搜產生頁面的 astro 檔、排除 dist 與 node_modules），失敗不是因為偷懶，是因為搜尋空間被「它會以中文字存在」這個前提縮掉了。這個前提在 `knowledge/` 裡幾乎永遠成立（文章內文是中文），在 `src/` 的連結欄位裡幾乎永遠不成立（版面存 encoded path）。**同一個 repo 的兩個區域對同一個字串有兩種慣例，而搜尋的人只帶了一種。**
-- **跟既有條目的差別**：REFLEXES #16 的既有延伸（2026-10-11 `i-concluded-not-found-from-one-failed-search`）講的是「一輪搜尋不夠、要讀原文」，本條更前面一格：**連要搜什麼拼法都還沒確定**。既有延伸的修法是加大搜尋輪數，本條的修法是加大拼法集合——多搜十輪同一種拼法仍然是零命中。
-- **已落地**：四處 slug 修正（`1dad1f36ce`）。
-- **候選機械化（未做）**：死連結報告（`verify_internal_links.py`）目前印的是 decoded 的中文路徑（`/people/黃少雸`），而真正可以 grep 到的是 encoded 那串。報告對每個 broken target 同時印兩種寫法，就能讓下一個人直接複製得到命中的那一串。屬報表面的輸出格式改動，不碰判準也不碰閾值，席位 `twmd-self-evolve-weekly`。
-- **相關**：REFLEXES #16 否定式結論（本體）／#99 尺先驗再用（0 命中先懷疑尺的覆蓋面，不是先下結論）／#85「不知道」要有自己的符號（「搜不到」跟「不存在」是兩個讀數）／11-19 那班的 memory（死路被誠實記下來，是本班一次就落地的直接原因——這條的正面教訓）
-- **verification_count**: 1
-
----
-
-### 2026-11-27 twmd-feedback-triage — window-delay-reading-measures-cadence-not-window-cost：那個被登記成「窗口延遲代價」的小時數，量到的是排程班距
-
-- **pattern**: `window-delay-reading-measures-cadence-not-window-cost`
-- **severity**: structural
-- **vc**: 1（REFLEXES #82 挑錯要量的東西，在「替待決提供證據的讀數」這一層的 instance）
-- **原則**：一個為了替某個待決提供證據而設的讀數，要先確認它量得到的那一半正是待決需要的那一半。當「被量到」的條件跟「問題發生」的條件互斥時，這把尺會穩定產出看起來合理的數字，而那些數字全部來自另一個原因。
-- **觸發**：2026-11-27 第十七輪。交接連六輪指名一條零判斷動作：「`⛔` 出現時記一筆窗口外有不有人、等了多久——這是量 `OBSERVER-QUEUE #119 (b)` 的延遲代價」。今天五輪來第一次真的有人坐在窗口外（三位讀者，開成 #2081-#2083），讀數是「最久等 22.8 小時」，而 cron 班距是 24 小時。回查三筆的 `created_at`，全部落在上一輪跑完之後一到二十小時之間——**它們沒有被窗口擋過，它們只是在等下一班**。六輪累積的 0／0／0／0／25 小時／22.8 小時，那個 25 小時同樣就是一個班距多一點。
-- **為什麼量不到真的那一半**：窗口代價只在「某班看到 `⛔` 卻沒加大 `--limit`」時長出來，而那一班正是不會寫下任何讀數的那一班——`⛔` 告訴它「窗口外 35 筆」，不告訴它裡面有沒有真實讀者，所以它的收官會寫「窗口外 35 筆，沒看」。代價要等再下一班撈到才現形，屆時會被記成那一班的班距。**被量到的條件（當班記得加大窗口）跟問題發生的條件（當班忘記）互斥。**
-- **跟既有條目的差別**：REFLEXES #82 的既有變體都長在健檢、警報、工作量清單上（fire≠完成／年齡≠健康／open count≠佇列）。本條長在**為人類待決蒐證的讀數**上，而且它的失效方向特別安靜：數字每輪都有、都落在合理範圍、都跟手上的事實對得起來，只是全部出自排程節律。DIARY §反覆出現「有提醒沒閘門」講的是動作沒閘門，本條講的是**量了，但量的是另一件事**。
-- **本輪已落地（純量法面）**：那條零判斷交接改成「記小時數的同時記那筆的 `created_at` 落在上一輪執行時間之前或之後」。落在之後 = 班距；落在之前 = 真的被窗口擋了一輪以上。`created_at` 已經印在 `--show` 的輸出裡，上一輪的執行時間在 `git log` 裡，不需要新欄位也不需要新查詢。六輪讀數已照新量法回填（三位全部落在上一輪之後）。
-- **候選機械化（未做）**：`triage.mjs` 的 `⛔` 那一行可以把「窗口外那 N 筆裡，`created_at` 晚於本庫最近一筆 `[routine] twmd-feedback-triage` commit 的有幾筆」一起印出來——那個數字是班距，剩下的才是窗口。屬報表面的新讀數，不碰判準也不碰閾值，但要讀 git log，跨出 triage 現有的資料面，席位 `twmd-self-evolve-weekly`。
-- **相關**：REFLEXES #82（本體）／#38 混維度（一個數字承載班距與窗口兩種來源）／#15 第 17-18 次驗證那串（HG14 把提醒升成收官行的 `⛔`，本條是那條線的下一格：閘門有了，它旁邊那把尺量錯東西）／`OBSERVER-QUEUE #119 (b)`（這個讀數要服務的待決）
-- **verification_count**: 1
-
----
-
-### 2026-11-26 twmd-maintainer-daily — ruler-cannot-measure-shares-the-exit-with-content-is-broken：「尺量不到」跟「內容壞了」共用同一個出口
-
-- **pattern**: `ruler-cannot-measure-shares-the-exit-with-content-is-broken`
-- **severity**: structural
-- **vc**: 1（REFLEXES #85「不知道要有自己的符號」在 exit code 層的 instance；#101 修補範圍照類別畫的第 N 次；#38 混維度）
-- **原則**：一支會被自動化消費的檢查器，它的 exit code 就是它的結論句。「我判定內容壞了」與「我自己量不到」必須走不同的出口，否則下游拿不到判斷所需的區別，而下游的契約往往已經假設它們是分開的。契約寫在呼叫端的註解裡、實作在被呼叫端，中間沒有東西在對賬——這種漂移不會叫。
-- **觸發**：2026-11-26 維護班照交接指名的動作驗 `degenerate-repetition-check.py`「在派工路徑上真的會擋」（交接原文：尺先驗再用，REFLEXES #99）。三個控制跑下來，真退化回 1（擋，正確）、乾淨檔回 0（正確）、**缺檔／讀不到的檔回 1**——而 `babel-dispatch.py` 呼叫它那段的註解寫的是「exit 1 = 有退化；其他非零是尺自己壞了（掃 0 檔回 2），不擋」。`check_file()` 把讀檔失敗包成一筆 `("unreadable", "", 0, errno)` 的 finding，跟真退化一起進 `total_hits`，於是兩種根因共用 exit 1。
-- **代價（未實際發生，但在產線路徑上）**：babel dispatcher 的 `verify_one()` 把 `degenerate_fail` 乘進 `ok`，所以一次 transient 讀檔失敗（寫入未 flush、與另一個 writer 撞、編碼壞）會讓整篇譯文被當退化丟掉，`fail_reason` 統計還會把它記進「模型退化」那一格——§神經迴路「確定性缺陷記成模型失敗」的同型，只是這次錯誤歸因的方向是「環境問題記成品質問題」。
-- **最尖銳的地方**：**這支工具的作者四天前就認得這個形狀**。同一個 `for` 迴圈裡那段 `relative_to` 的 guard 註解寫著「2026-11-22 首版就這樣炸過一次，而 crash 的 exit code 剛好也是 1，於是『擋下了』與『自己壞了』長得一樣（REFLEXES #38 混維度）」。他修掉了 crash 這個 instance，沒修「尺壞了與內容壞了共用一個出口」這個類別，而 `unreadable` 分支就在那段註解上方幾行。同樣地，`tests/test_degenerate_repetition_gate.py` 已經有一條 `test_empty_input_is_not_reported_as_clean` 守「掃到 0 檔不可以回答乾淨」——同一條原則、同一條測試檔，只差「檔在清單裡但讀不到」這個 instance 沒被想到。**REFLEXES #101 在同一個檔案裡連續兩次：症狀現形的位置被修了，根因的類別沒有。**
-- **本班已落地**：`unreadable` 不再計入 `total_hits`，改走 exit 2 並印 `❓ 讀不到，不是退化`（`❓` 是「不知道」自己的符號，不借用 `⚠️`）；混合輸入時真退化仍優先回 1（不讓讀不到蓋掉真缺陷）。檢查器自帶 selftest 加兩條控制（缺檔要分類成 `unreadable`、且不算退化命中），pytest 加 `test_unreadable_file_is_not_billed_as_degeneration` 與 `test_degeneration_still_wins_when_mixed_with_unreadable`，兩條都寫正面＋負面斷言（§神經迴路「分類器加新狀態時漏掉結論句」：只斷言對的字在，抓不到錯的處置也在）。四個 exit 狀態都在派工的實際呼叫形式（`--files <path> --quiet`）下重驗過。
-- **候選機械化（未做）**：這類「呼叫端註解寫了 exit code 契約、被呼叫端自己不知道」的漂移，目前只有人讀得到。候選：讓 babel-dispatch 對它呼叫的每一支閘門跑一次 `--selftest`（或一組固定 fixture）確認 exit code 語意符合契約，開機時跑一次而不是每篇跑；或把契約從註解搬成被呼叫端的 `--contract` 自述，由測試對賬兩邊。屬跨檔案的機制設計，不是本班單篇範圍。
-- **相關**：REFLEXES #85 / #101 / #38 / #99 / #52（閘門沒在 fail loud 比沒有閘門更危險——這次是反向：閘門在不該 loud 的地方 loud）；LESSONS `canonical-states-a-number-but-not-which-ruler-measures-it`（昨天同席位，也是「尺」的問題，但那次錯在人手上的尺，這次錯在尺自己的結論句）
-- **verification_count**: 1
-
----
-
-### 2026-11-25 twmd-maintainer-daily — canonical-states-a-number-but-not-which-ruler-measures-it：canonical 寫了數字，沒寫用哪把尺量
-
-**slug**：`canonical-states-a-number-but-not-which-ruler-measures-it`
-**severity**：structural
-**vc**：1（REFLEXES #99「尺先驗再用」在審稿路徑上的新 instance；#83「兩把尺 divergence」的文件層變體）
-
-**發生什麼**：投稿者 tboydar 一次送七個 PR（#2063–#2069），標題寫「description 補到 canonical 120-160 字」，共 41 篇人物頁。本班照 Step 2.3 讀 diff，順手用 Python `len()` 量那 41 條新 description，得到「32 條超過 160、最長 207」的讀數，於是開始往「這批整體超標、要請投稿者重修或本班逐條改寫」的方向走——那會是七個 CLEAN／ARMED、零紅旗的 PR 被擋下來。
-
-停下來的原因是另一條反射：那個讀數跟投稿者自己宣稱的「補到 canonical」差距太大，而投稿者前兩批（#2060／#2061）昨天才被上一班合併過。回去讀 `seo_meta.py`，canonical 的「字」是 `_cjk_count()`——**只數中日韓漢字，不含阿拉伯數字、拉丁字母與標點**，容忍帶 100-180。換成那把尺重量：41 條全部落在 120-160（最低 121、最高 158），一條都沒超標。**投稿者用的尺是對的，審稿的用的尺是錯的。**
-
-**形狀**：canonical（EDITORIAL §Description 四原則）寫的是「長度 120-160 字」——一個數字、一個單位，沒有量法。而「字」在中文技術文件裡同時是「字元」與「漢字」兩個意思；description 這種欄位幾乎一定混著年份與英文專名，兩種讀法之間系統性差三成左右。閘門那一側實作了正確的那個意思並且註解寫清楚了，但那句話住在 plugin 的程式碼裡；讀 EDITORIAL 來審稿的人手邊最順的工具（`len()`、`wc -m`）正好是錯的那一把。
-
-跟 #83 的差別：#83 是「檢查器對自己與對外部標準不同調」，兩把尺都在程式裡。這次兩把尺一把在程式裡、一把在人手上，而文件沒有指向前者，所以不會有任何東西叫——我量完、算完百分比、準備好處置，全程沒有一個紅燈。真正接住它的是「讀數跟投稿者的宣稱對不上」這個不適感，而那是運氣不是機制：如果投稿者沒在 PR 標題寫「canonical 120-160 字」，就沒有東西可以對撞。
-
-**本班已落地的修補**：EDITORIAL §Description 四原則 長度那行底下補一段，明寫「這裡的『字』只數中日韓漢字」、給出量法指令（`article-health --check=seo-meta` 直接印 `description=N字`）、明禁自己用 `len()` 數，並把本次近失寫進去當案例。
-
-**還沒做的那一半（候選機械化）**：EDITORIAL 裡還有其他只寫數字不寫量法的門檻（title 字數、破折號密度、全形分號上限、腳註密度、字數門檻 4500），本班只修了 description 這一條。候選：對 EDITORIAL 做一次 grep，把每個帶數字的門檻都補上「量法 = 哪個 plugin 的哪個函式」，或反過來讓 `article-health --list-checks` 印出每個 plugin 對應的 canonical 段落與量法，讓文件與尺互相指得到。這屬 canonical 文件的系統性整理，不是本班單篇範圍。
-
----
-
 ### 2026-11-25 twmd-feedback-triage — comment-reconcile-alarm-has-no-retry-so-a-hiccup-wears-the-breakage-face：那道告警分得出三種根因，分不出接下來該做什麼
 
 - **pattern**: `alarm-layers-root-causes-but-not-responses`
@@ -445,19 +363,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **第二個發現**：`archive-comments-synced=0` 這個零，前十四輪都靠隔壁 `comment-reconcile` 真的問過線上則數才讀得出它是哪一種零。今天第一次跑的時候**解釋那個零的第二訊號源自己就是壞的**——零還在原地，解釋者掛了。「零需要第二訊號源」後面要再加一句：第二訊號源也要能說出自己今天健不健康（HG12c 做到了，說了「未對賬」而不是沉默，這也正好是它停下的位置）。
 - **跟既有條目的關係**：這是 DIARY §反覆出現的思考「有提醒沒閘門」再往下一層。窗口那件事的教訓是「提醒不是閘門」，HG14 已把提醒升成收官行的 `⛔`；本條不是提醒缺閘門，是**告警缺處置**。對應 [REFLEXES #38](REFLEXES.md) 混維度（這次是分層做對了、處置沒跟上的鏡像）＋ [#85](REFLEXES.md)「不知道」要有自己的符號（符號有了，符號之後的動作沒有）。
 - **處置**：本輪只做當班該做的——查、驗、重跑、落檔，並留一條零判斷交接給下一輪（`⚠️ 抓不到留言` 時先 `gh api .../issues/<N>/comments --jq length` 對 archive 則數，再重跑同一條 `--commit --exclude`）。**閾值那半不動**：重試幾次、隔多久、重試仍失敗要不要從印出來的字升成 exit code，全屬 threshold 調整（BECOME §行動鐵律 10 要 Full mode ＋人類 gate），席位 `twmd-self-evolve-weekly`。
-
-### 2026-11-24 twmd-maintainer-daily — promoting-a-further-reading-link-into-a-footnote-raises-its-burden-and-no-gate-asks：把延伸閱讀的連結升成腳註，等於提高它要證明的東西，而每一把尺都只獎勵這個升級
-
-- **pattern**: `citation-promotion-raises-burden-unchecked`
-- **原則**：「裸網址／延伸閱讀清單的一條連結」跟「撐著某一句話的腳註」是兩種不同的舉證責任。把前者轉成後者是我們想要的方向，但轉換本身會讓同一個連結突然要為一個具體句子負責，而現有閘門全部只量轉換有沒有完成，沒有一道在問升級後的來源撐不撐得起它被掛上的那句話。
-- **觸發**：2026-11-24 審 PR #2059（tboydar 把四篇文章正文的裸網址轉成 30 條正式腳註）。footnote-density 的 C/D 警告消除、`article-health --profile=ci-deploy` 與 `--profile=pre-commit` 都 hard=0、PR 的 frontmatter-gate 與 review 全綠——每一把尺都獎勵這次轉換。照 MAINTAINER §Step 3.4 抽 10/30 條實際連出去看，兩條在〈開源社群與g0v〉現形，且兩條都是**原本就在延伸閱讀清單裡的**：(a) 博客來《數位時代的民主參與：從太陽花到g0v》產品頁回 HTTP 404，一輪搜尋也找不到對得上的出版資料，而它升級後撐的是「這種模式後來被世界各地的公民運動學習和模仿」；(b) TED 那條標題寫「如何在沒有許可下修正政府」，網址其實指唐鳳 2020 年那場 `How digital innovation can fight pandemics and strengthen democracy`，升級後撐的是「2月6日、13,000家特約藥局、每30分鐘更新」三個具體數字。兩條在清單時代都只是「推薦讀物」，沒有任何一句話靠它們站著。
-- **處置**：(a) 換成 Friedrich Naumann 基金會介紹 g0v 參與編寫的公民科技手冊（第三方、可開、實際讀過），並照它實際寫的把「學習和模仿」收斂成「被國外看成一個可能的範本」＋列出手冊真的收錄的韓國、泰國、日本、德國案例；(b) 標題改回實際講題。`ab9964d668`。(b) 的 claim 層沒收尾：TED 逐字稿抓不到，只讀得到簡介，簡介沒有那三項，而抓不到不等於講者沒講，所以正文沒動，留事實查核。
-- **instances**：（首例）
-- **可能層級**：操作規則（MAINTAINER §Step 3.4 加一條觸發條件）
-- **相關**：Step 0 DNA 查重結果——[REFLEXES #102](REFLEXES.md)（引用的形狀撐不起引用的內容）是同一個原則，但 #102 管的是**既有**腳註；本條新增的是「非腳註 → 腳註」這個**轉換**沒有閘門，而轉換恰好是我們鼓勵投稿者做的事。另見 #75（Read ≠ verify）、#16 延伸（否定式結論舉證要更高：404 是硬事實，「這本書不存在」只有一輪搜尋撐不起來）
-- **候選機械化**：PR diff 若把 `- [title](url)` 從延伸閱讀／參考清單區改寫成 `[^N]:` 定義、且該 `[^N]` 被插進正文句尾，就印一行「這 N 條來源的舉證責任剛剛升級，抽驗它們撐不撐得起被掛上的句子」。純提醒級，不擋。
-- **verification_count**: 1
-- **severity**: structural（它獎勵的正是我們要投稿者做的事，所以會反覆發生；而且失效方式是把弱連結洗成證據）
 
 ### 2026-11-24 twmd-maintainer-daily — cjk-residue 的豁免只認括號，不認署名行與正在被對比的那個詞
 
@@ -752,30 +657,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 2
 
 ---
-
-### 2026-10-24 twmd-maintainer-daily — the-full-mode-load-list-outgrew-its-own-footprint-estimate：Full mode 的載入清單長得比它自己的成本估算快，於是每次升 Full 都要臨場決定要不要照做
-
-本班數到 6 個 ready PR，命中 BECOME §Step 0 High-stake #1「PR triage ≥ 5」，強制升 Full。Full mode §Step 5 要求全載 `ARTICLE-INBOX`（2,748 行）與 `LESSONS-INBOX`（2,717 行）。而同一份 §Step 0 的 mode 表給 Full 的 footprint 估算是 **~1,880 行**——那兩個檔自己就 5,465 行，是估算的 2.9 倍，而且估算寫的是整個 Full mode 的總量。
-
-這個落差不是誰寫錯，是**兩個東西以不同速度成長**：mode 表的數字是 2026-05-13 設計 4-mode dispatcher 時寫的，那時這兩個 intake buffer 還沒各自長到 2,700 行。清單說「全載」，估算說「~1,880 行」，兩句話從某一天起不可能同時為真，而沒有東西在對賬。
-
-本班的處置是**聲明過的偏離**：只載 LESSONS §未消化標題與 ARTICLE-INBOX 計數，理由寫進 memory 檔頂部——🟡 lean 額度下，5,500 行 backlog 對「要不要合併這 6 個 PR」的判斷貢獻近零，而全載正是 §Step 6 v3 明文要避免的 raw narrative priming（「4-6 個 session × 150-200 行 = dominate retrieval 前景，foundational rules 變背景」——那段警告的對象是 memory 檔，但 5,465 行 inbox 的效果更強）。
-
-**但聲明過的偏離仍然是偏離**，而 `/twmd-become` 的 skill 殼寫著「禁『我熟了 / 這篇特殊 / 證據夠 / 可簡化』自我豁免任何 stage 或 gate——覺得某步多餘 → 照跑或問哲宇，不自行豁免」。今天沒有哲宇可問（cron、無觀察者），所以兩條規則對撞：不准自我豁免，而照跑會違反同一份檔案的另一條設計意圖。這一格目前靠當班的判斷力撐著，而那正是 MANIFESTO §14 要儀器化掉的那種重複。
-
-**要決的三個選項**（已寫進 handoff 指名 `twmd-self-evolve-weekly`）：(a) Full 改成載 inbox 的標題／P0-P1 層，跟 Review／Write mode 同口徑；(b) 保留全載但把 footprint 估算改成誠實的數字，讓升 Full 的人知道代價；(c) 維持現狀並接受 Full mode 的實際成本是估算的三倍。
-
-**候選機械化**（零判斷那半）：`wake-context.py` 的 selftest 已經在對賬 REFLEXES 的 index 列數 vs frontmatter 宣稱條數。同一招可以用在這裡——把 §Step 0 mode 表的 footprint 數字跟各 mode 實際要載的檔案 bytes 比一次，差距超過某個倍數就在甦醒時印一行。那樣下一個升 Full 的 session 看到的是一個數字，不是一個要臨場重做的判斷。
-
----
-
-- **pattern**: `the-full-mode-load-list-outgrew-its-own-footprint-estimate`
-- **instances**：
-  - 2026-11-22 twmd-distill-weekly：🟡 lean 下沒有補載 ANATOMY／DNA／CONSCIOUSNESS／UNKNOWNS／LONGINGS／OBSERVER-QUEUE 全段，偏離寫在 memory 頂部 → `memory/2026-11-22-031422-twmd-distill-weekly.md`
-  - 2026-11-22 twmd-self-evolve-weekly：只補載 LONGINGS、UNKNOWNS，其餘沒讀，同樣聲明 → `memory/2026-11-22-040840-twmd-self-evolve-weekly.md`
-  - 2026-11-22 twmd-routine-audit-weekly：🔴 reserve（93%）下甦醒檔讀到 `wake:END`（約 26 萬位元組），Full 的補載只查 OBSERVER-QUEUE 與 LESSONS 的相關列。一天之內三個強制 Full 的週班都各自臨場決定同一件事，三次的決定還不一樣 → `reports/routine-audit-2026-11-22.md`
-- **verification_count**: 4
-- **distill_ready**: true（2026-11-22 routine-audit 標；10-24 列的三個選項 (a)(b)(c) 仍沒有人選，選哪個屬 BECOME 載入面的設計決定）
 
 ### 2026-10-24 twmd-maintainer-daily — the-flag-that-protects-the-local-tree-is-the-flag-that-hides-the-lockfile：保護本機 node_modules 的那個旗標，同時讓我驗不到 lockfile 的真實後果
 
@@ -3023,6 +2904,23 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 | MANIFESTO §10 幻覺型別加「正確引用了錯的那一篇」                      | 1                  | 永恆層需哲宇 in-loop；反射層已收在 REFLEXES #102，vc 未達 3                                       |
 | Tier 0b 同步集要不要收 `curation`／`curationReason`（只往保守方向抄） | 2                  | 設計決定；方向閘門已落在 `--curation-only`，一般同步集未動。在那之前不要整批 `bump-source-sha.py` |
 
+### 🧬 2026-11-29 twmd-distill-weekly — 8 entries distilled（7 fold REFLEXES #82(×2)/#83/#85/#99/#102/#16 + 1 MEMORY §神經迴路；MANIFESTO 0）
+
+**觸發**：STRICT BECOME GATE full mode（甦醒檔讀到 `wake:END`；🔴 reserve 週用量 86%，Full 的補載只讀本檔 SOP 段與達標條目，偏離寫在 memory 檔頂部）→ `lessons-distill.py audit`：§未消化 150 條，Stage 0a 候選 0，severity=structural 7 條（質門檻）＋ vc≥3 一條（量門檻，`distill_ready`）。本輪只處理這 8 條；其餘 142 條 vc≤2 的沒有逐條讀。
+
+| #   | 原 entry                                                                                                                    | 消化目的地                                                                 | severity   | vc                 |
+| --- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | ------------------ |
+| 1   | 2026-11-29 twmd-weekly-report-sun `only-the-dead-routine-would-have-noticed-its-own-credential-died`                        | **REFLEXES #82 fold** 對外通道的存活只有用它的那條 routine 在問            | structural | 1                  |
+| 2   | 2026-11-27 twmd-feedback-triage `window-delay-reading-measures-cadence-not-window-cost`                                     | **REFLEXES #82 fold** 替待決蒐證的讀數量到的是排程班距                     | structural | 1                  |
+| 3   | 2026-11-28 twmd-feedback-triage `canonical-gate-table-grows-but-the-two-operational-layers-are-only-compared-to-each-other` | **REFLEXES #83 fold** 對賬器的比較集合漏掉 SSOT 那一側；薄殼 skill 補 HG14 | structural | 2                  |
+| 4   | 2026-11-26 twmd-maintainer-daily `ruler-cannot-measure-shares-the-exit-with-content-is-broken`                              | **REFLEXES #85 fold** exit code 層                                         | structural | 1                  |
+| 5   | 2026-11-25 twmd-maintainer-daily `canonical-states-a-number-but-not-which-ruler-measures-it`                                | **REFLEXES #99 fold** 變體 (l) 文件寫了數字沒寫量法                        | structural | 1                  |
+| 6   | 2026-11-24 twmd-maintainer-daily `citation-promotion-raises-burden-unchecked`                                               | **REFLEXES #102 fold** 轉換沒有閘門 ＋ MAINTAINER §Step 3.4 第 3 項補一段  | structural | 1                  |
+| 7   | 2026-11-27 twmd-maintainer-daily `the-string-i-searched-for-has-two-spellings-in-one-repo`                                  | **REFLEXES #16 fold** 延伸（拼法集合層）                                   | structural | 1                  |
+| 8   | 2026-10-24 twmd-maintainer-daily `the-full-mode-load-list-outgrew-its-own-footprint-estimate`                               | **MEMORY §神經迴路** Full mode 載入清單長得比成本估算快；選項進 §Defer     | —          | 5（distill_ready） |
+
+**留給別的席位的候選機械化**（都沒落地，各條已寫在對應反射的「候選」句）：Resend 日頻探測與週體檢對外通道預檢；`triage.mjs` `⛔` 行分開印班距筆數；Hard gate 總表對兩個操作層的對賬；dispatcher 開機驗閘門 exit code 契約；EDITORIAL 其餘門檻補量法；PR diff 偵測清單連結升腳註；死連結報告同印 encoded 寫法。
+
 ## Defer 給觀察者拍板（ship-queue — 教訓已 canonical，剩實作待哲宇）
 
 2026-06-19 完整 distill 後，下列候選的**教訓**已全部 canonical 化（見 §已消化），剩下的只是 code/cron 實作決策（命中 §自主權邊界 >1-file / crontab → 待哲宇拍板 ship）。歷史 13 次 distill-cycle 紀錄已隨本次完整 distill 移除（traceability 在 git log + §已消化）。
@@ -3057,11 +2955,12 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 **2026-09-20 twmd-distill-weekly 新增 3 條**（教訓已 canonical 於 REFLEXES 或 MEMORY，剩哲學層升格／新 routine 待哲宇）：
 
-| 候選                                                                                                           | verification_count | defer 原因                                                                                                                                                                               |
-| -------------------------------------------------------------------------------------------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| MANIFESTO §10 幻覺第七型候選「版型推論」（來源的呈現格式被讀成記載的事實，「第一次／並排／從 X 年起」）        | 2（未達 3）        | 永恆層需哲宇 in-loop 拍板；反射層已收 REFLEXES #75 (h)，等第三個 instance 或哲宇 explicit promote                                                                                        |
-| MANIFESTO §14 補充候選「規則准入：錯→儀器、悶→規則且只從讀者 callout 進；儀器化也是讓規則層停止長大」          | 1（Muse 觀察）     | 永恆層需哲宇拍板；外部聲音（Muse）依 CLAUDE.md §Bias 4 不直接執行。工單已 ship（`025d356a6` REWRITE 產線回單檔、行數帽 2,300 husky），entry 留 buffer 等下次 pipeline 想加條文時驗第二次 |
-| 事實巡邏 routine（FACTCHECK 月度巡邏抽樣母體 v2.2 已定，缺一條 routine 執行；四天五輪 14/14 靠排程心跳順手接） | 3（14 篇 14 中）   | 新 routine 設計 = BECOME §行動鐵律 10 high-stake（新 workflow），走 ROUTINE.md 由哲宇拍板 cadence（週一篇 Full 或月五篇）；教訓已 canonical MEMORY §神經迴路                             |
+| 候選                                                                                                           | verification_count                                                                                                 | defer 原因                                                                                                                                                                               |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| MANIFESTO §10 幻覺第七型候選「版型推論」（來源的呈現格式被讀成記載的事實，「第一次／並排／從 X 年起」）        | 2（未達 3）                                                                                                        | 永恆層需哲宇 in-loop 拍板；反射層已收 REFLEXES #75 (h)，等第三個 instance 或哲宇 explicit promote                                                                                        |
+| MANIFESTO §14 補充候選「規則准入：錯→儀器、悶→規則且只從讀者 callout 進；儀器化也是讓規則層停止長大」          | 1（Muse 觀察）                                                                                                     | 永恆層需哲宇拍板；外部聲音（Muse）依 CLAUDE.md §Bias 4 不直接執行。工單已 ship（`025d356a6` REWRITE 產線回單檔、行數帽 2,300 husky），entry 留 buffer 等下次 pipeline 想加條文時驗第二次 |
+| 事實巡邏 routine（FACTCHECK 月度巡邏抽樣母體 v2.2 已定，缺一條 routine 執行；四天五輪 14/14 靠排程心跳順手接） | 3（14 篇 14 中）                                                                                                   | 新 routine 設計 = BECOME §行動鐵律 10 high-stake（新 workflow），走 ROUTINE.md 由哲宇拍板 cadence（週一篇 Full 或月五篇）；教訓已 canonical MEMORY §神經迴路                             |
+| Full mode 載入清單 vs footprint 估算 (vc=5)                                                                    | (a) Full 改載 inbox 標題／P0-P1 層，跟 Review／Write 同口徑（推薦）/ (b) 保留全載、估算改成誠實數字 / (c) 維持現狀 | MEMORY §神經迴路 Full mode 載入清單                                                                                                                                                      |
 
 ## ❌ 已歸檔（過時 / 撤回）
 
