@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-05T13:43:15.461313+00:00'
+translatedAt: '2026-11-28T21:10:05.300363+00:00'
 ---
 
-> **En 30 secondes :** Le 15 juin 1949, le Taïwan a échangé 40 000 anciens dollars taïwanais contre un nouveau dollar taïwanais, tentant d'appuyer sur le bouton stop d'une inflation monétaire devenue incontrôlable. Fait étrange, cette monnaie utilisée au quotidien n'est devenue officiellement la monnaie de la République de Chine dans les textes juridiques qu'en 2000. L'histoire du nouveau dollar taïwanais n'est donc pas seulement celle d'un échange de billets, mais aussi celle d'une histoire où la confiance, le nom juridique et la vie quotidienne se rattrapent mutuellement.
+> **30 secondes en bref :** Le 15 juin 1949, Taïwan échange 40 000 anciens dollars taïwanais contre 1 nouveau dollar taïwanais, tentant d'enrayer une hyperinflation déjà hors de contrôle. Étrangement, cette monnaie utilisée au quotidien n'est devenue officiellement la monnaie de la République de Chine dans la réglementation qu'en 2000. L'histoire du nouveau dollar taïwanais n'est donc pas seulement celle d'un changement de billets, mais aussi celle de la confiance, du nom légal et de la vie quotidienne qui finissent par se rejoindre.
 
 ## Quarante mille billets, incapables de restaurer la vie d'avant
 
