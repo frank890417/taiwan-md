@@ -9,18 +9,22 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/society/homing-pigeon-portrait.webp'
+imageCredit: 'Andreas Trepte / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.5'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg'
 rationale:
-  why_this_hook: 'Sử dụng công bằng được hoàn thành bởi may mắn làm điểm khác biệt cốt lõi, giải thích tại sao cuộc đua bồ câu ở Đài Loan vừa thu hút những người yêu thích bồ câu bình thường, vừa hình thành một ngành công nghiệp lớn, nhưng cũng đẩy rủi ro phúc lợi động vật ra ngoài biển và sau kỳ thi.'
-  whats_excluded: 'Không xem tất cả những người yêu thích bồ câu là những kẻ đánh bạc, không viết ước tính của các nhóm vận động như thống kê chính thức, và không mở rộng những trường hợp cứu hộ đơn lẻ thành tổng số tử vong trên toàn Đài Loan.'
-  where_it_hedges: 'Tỷ lệ quay trở về, quy tắc đua xe và điều tra chính phủ được lấy từ các nguồn cụ thể. Những tuyên bố của những người được phỏng vấn về chim chạy, nguồn gốc chim hoang dã và xử lý sau kỳ thi, đều được gắn thẻ là nội dung báo cáo hoặc phỏng vấn.'
-  whos_pushing_back: 'Những người yêu thích bồ câu coi trọng công bằng thi đấu và kỹ thuật nuôi dạy, các nhóm bảo vệ động vật yêu cầu giảm rủi ro bay xa và thiết lập cơ chế trách nhiệm. Bài viết duy trì sự căng thẳng giữa hai bên, không sáng tác vị trí cho bên nào.'
+  why_this_hook: '用公平由機運完成作為核心觀點，解釋台灣賽鴿為何同時吸引普通鴿友、形成龐大產業，又把動物福利風險推向海上與賽後。'
+  whats_excluded: '不把所有鴿友概括成賭徒，不把倡議團體的估計寫成官方統計，也不把單一救援案例擴大成全台死亡總數。'
+  where_it_hedges: '歸返率、賽制與政府調查採具體來源。受訪者對跑鴿、野鴿來源與賽後處理的說法，均標示為報導或訪談內容。'
+  whos_pushing_back: '鴿友重視競技公平與飼養技術，動保團體則要求降低海翔風險並建立責任機制。文章保留兩方張力，不替任一方杜撰立場。'
 readingTime: 10
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Society/賽鴿.md'
-sourceCommitSha: 'a7bf511aa'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:f56149ea65f8ae88'
 sourceBodyHash: 'sha256:03d653f96edfb95d'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-11-28T21:01:29.465251+00:00'
 ---
 
 # Cuộc đua chim bồ câu ở Đài Loan: Để mọi người có cơ hội, hãy để chim non bay vào gió không có trọng tài

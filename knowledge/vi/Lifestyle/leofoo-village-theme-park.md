@@ -1,15 +1,15 @@
 ---
-title: 'Lục Phúc Thôn: Một khu vui chơi sinh ra từ động vật trước, và trò tàu lượn sau'
-description: 'Năm 1979, Trang Phúc (莊福) mở một công viên động vật hoang dã bán thả tại Tân Trúc Quan Tây (新竹關西) trên diện tích 73 hecta. Mười lăm năm sau, bốn khu chủ đề quốc tế và các trò chơi cảm giác mạnh lần lượt được bổ sung, biến việc ngắm động vật, tìm kiếm trạng thái không trọng lực và nghỉ dưỡng gia đình thành một hành trình chung. Điểm nghịch lý của công viên này là: càng thành công trong việc biến sự sống thành chuyến du hành, nó càng không thể chỉ được quản lý theo tiêu chuẩn của một khu vui chơi giải trí thông thường.'
+title: 'Lục Phúc Thôn: Một công viên trước có động vật, sau mới mọc ra tàu lượn siêu tốc'
+description: 'Năm 1979, Trang Phúc tại Tân Trúc, Quan Tây dùng 73 héc-ta đất mở một công viên động vật hoang dã dạng thả rông. Mười lăm năm sau, bốn khu làng chủ đề phong cách quốc tế và các thiết bị giải trí cảm giác mạnh lần lượt được thêm vào, Lục Phúc Thôn đưa việc chiêm ngưỡng động vật và tìm kiếm cảm giác mất trọng lực vào cùng một ngày, cũng đặt giải trí, giáo dục, phúc lợi động vật và an ninh công cộng dưới cùng một quản lý thực tế. Sự phản biệt của công viên này nằm ở chỗ: càng thành công trong việc biến sự sống thành hành trình, thì càng không thể chỉ dùng tiêu chuẩn của công viên giải trí để quản lý nó.'
 date: 2026-08-21
 category: 'Lifestyle'
 tags:
   [
     'Lục Phúc Thôn',
-    'Khu chủ đề',
-    'Công viên động vật hoang dã',
-    'Tân Trúc Quan Tây',
-    'Phúc lợi động vật',
+    'công viên chủ đề',
+    'công viên động vật hoang dã',
+    'Tân Trúc, Quan Tây',
+    'phúc lợi động vật',
   ]
 subcategory: '休閒與娛樂'
 rationale:
@@ -21,13 +21,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-13T00:44:02+08:00'
+translatedAt: '2026-11-28T21:10:36.031700+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Năm 1979, Lục Phúc Thôn khởi nghiệp với tư cách là một công viên động vật hoang dã bán thả tại Tân Trúc Quan Tây trên diện tích 73 hecta. Trong những năm 1990, bốn khu chủ đề quốc tế, các trò tàu lượn và công viên nước lần lượt được bổ sung, cho phép ngắm động vật, tìm kiếm trạng thái không trọng lực và nghỉ dưỡng gia đình cùng tồn tại trong một lịch trình chung. Điểm nghịch lý nhất của nó là: một công viên càng thành công trong việc biến sự sống thành chuyến du hành, thì nó càng không thể chỉ tự quản lý bằng các tiêu chuẩn của khu vui chơi giải trí.

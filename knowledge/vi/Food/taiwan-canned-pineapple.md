@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-15T06:51:28+08:00'
+translatedAt: '2026-11-28T21:16:07.268157+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Khi nói về dứa ngày nay, nhiều người nghĩ ngay đến bánh dứa hoặc dứa Kim Sơn. Nhưng trong một thời gian dài sau chiến tranh, thứ thực sự mang lại ngoại tệ cho Đài Loan chính là những quả dứa đóng hộp ngâm đường. Nhà máy dứa đầu tiên xuất hiện ở Phượng Sơn, Cao Hùng vào năm 1902, và lượng hàng xuất khẩu toàn đảo đạt 4,43 triệu thùng vào năm 1969. Sau này, ngành công nghiệp này đã thua kém các nước Đông Nam Á với chi phí lao động thấp và thị trường dứa tươi của chính Đài Loan. Điều còn lại không chỉ là sự hoài niệm đơn thuần, mà là một con đường trải dài từ nông trại, người lao động nữ, dây chuyền sản xuất cho đến thị trường toàn cầu.[^1] [^2] [^6]
