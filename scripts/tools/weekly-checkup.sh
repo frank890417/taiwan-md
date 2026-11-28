@@ -245,13 +245,26 @@ PYEOF
 # ── h. 甦醒取數健康 ───────────────────────────────────────────────────
 echo ""
 echo "## h. 甦醒取數健康（wake-context 體檢；⚠️ = 甦醒讀到的東西可疑，優先修）"
-python3 scripts/tools/wake-context.py --check 2>/dev/null | grep -vE '^═|^$' | sed 's/^/  /' || echo "  ⚠️ wake-context 工具失敗——甦醒取數裸奔中，第一優先修"
+if _h_out="$(python3 scripts/tools/wake-context.py --check 2>/dev/null)"; then
+  printf '%s\n' "$_h_out" | grep -vE '^═|^$' | sed 's/^/  /'
+else
+  printf '%s\n' "$_h_out" | grep -vE '^═|^$' | sed 's/^/  /'
+  echo "  ⚠️ wake-context 工具失敗——甦醒取數裸奔中，第一優先修"
+fi
 
 # ── i. 受眾名單與活躍度 ───────────────────────────────────────────────
 echo ""
 echo "## i. 受眾名單與活躍度（週報 BCC 收件人同步 + 90 天活躍度，v4.2）"
-python3 scripts/tools/weekly-report-recipients.py --window-days 90 --summary 2>&1 | sed 's/^/  /' \
-  || echo "  ⚠️ recipients 儀器失敗——Stage 5 廣播前必須修好（名單不新鮮寄信工具會拒寄）"
+# 守衛不可以掛在 `| sed` 後面：管線的 exit code 是 sed 的，永遠 0，所以儀器真的
+# 壞掉時 `|| echo` 不會響，這一節整節靜默空白。2026-11-29 週體檢實地踩到：i 節
+# 只印出標題，而同一支儀器手動跑起來是好的，差別只在誰吞掉了 exit code。
+# （REFLEXES #52 免疫系統沒在 fail loud 比沒有免疫系統更危險）
+if _i_out="$(python3 scripts/tools/weekly-report-recipients.py --window-days 90 --summary 2>&1)"; then
+  printf '%s\n' "$_i_out" | sed 's/^/  /'
+else
+  printf '%s\n' "$_i_out" | sed 's/^/  /'
+  echo "  ⚠️ recipients 儀器失敗——Stage 5 廣播前必須修好（名單不新鮮寄信工具會拒寄）"
+fi
 
 echo ""
 echo "═══════════════════════════════════════════════════════════════════"
