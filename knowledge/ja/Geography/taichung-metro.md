@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T03:20:14.490954+00:00'
+translatedAt: '2026-11-28T22:18:57.154989+00:00'
 ---
 
 > **30 秒概覽：** 2020 年，台中第一條捷運綠線は試運転第 6 日に联结器故障で運休し、翌年に正式開業した。この 16.7 キロの高架路線は北屯、文心路、高鉄台中駅を結び、バス、オートバイ、自動車に頼ってきた都市を、乗り換え、安全、歩行といった鉄道時代の議論が必要な都市へと導いた。本当に変わったのは、人がどこで乗ったかということだけではなく、台中が「次の駅」で自身の距離を改めて理解し始めたことである。

@@ -9,17 +9,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-06T20:29:34.678156+00:00'
+translatedAt: '2026-11-28T23:04:21.614621+00:00'
 ---
 
-> **30秒概覽：** 1949年6月15日、臺湾は四萬元の旧臺幣を1元の新臺幣に換え、既に失速したインフレーションにブレーキをかけました。奇妙なことに、実際には毎日使われていたこの通貨が、法的に中華民国の通貨として正式に認められるまでに2000年を要しました。新臺幣の物語は、単なる換鈔を超えて、信頼、法的名称、日常生活がどのように互いに追い上げたかの歴史でもあります。
+> **30秒の概要：** 1949年6月15日、台湾では旧台湾ドル40,000円を新台湾ドル1円に両替し、すでに制御不能となっていたインフレにストップをかけようとしました。不思議なことに、実際には毎日使われていたこの通貨が、法令上で正式に中華民国の通貨となったのは2000年になってからでした。新台湾ドルの物語は、単なる紙幣の切り替えではなく、信頼、法的名称、日常生活がいかに追いつき合ってきたかという歴史でもあります。
 
 ## 四萬張の鈔票、元の生活には買えなかった
 

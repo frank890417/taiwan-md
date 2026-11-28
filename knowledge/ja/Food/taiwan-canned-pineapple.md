@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-19T01:37:17+08:00'
+translatedAt: '2026-11-28T22:18:07.964293+00:00'
 ---
 
 > **30秒概要：** 今日パイナップルと聞いて多くの人が思い浮かべるのは、パイナップルケーキや金鑽パイナップルだろう。しかし戦後長きにわたり、台湾に真の外貨をもたらしたのは、糖水に漬けられた一缶一缶のパイナップルだった。1902年、高雄鳳山に最初のパイナップル缶詰工場が現れ、1969年には全台湾の輸出量が443万箱に達した。その後、この産業は東南アジアの低賃金と台湾自身の生鮮果実市場に敗れるが、残ったのは単なるノスタルジアではなく、農地・女性労働者・生産ラインから世界市場へと続く一本の道筋である。[^1] [^2] [^6]

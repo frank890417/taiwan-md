@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-19T11:38:14.915792+00:00'
+translatedAt: '2026-11-28T23:10:02.213706+00:00'
 ---
 
 > **30秒でわかる概要：** 1997年、台湾の蝶蘭は初めて輸出実績を残しました。2011年には、公式統計による輸出額は353.3万ドルから9,847.4万ドルへと増加しましたが、その道のりは単に花を摘んで送るほど単純なものではありませんでした。台湾は育種、組織培養、温室管理、検疫、海上輸送、海外での開花促進、そして品種権を一つのサプライチェーンとしてつなぎ合わせることで、手厚いケアを必要とする植物を、国境を越えて受け渡し可能な「農産物」へと変貌させたのです。

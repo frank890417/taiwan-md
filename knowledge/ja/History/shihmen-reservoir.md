@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-22T02:06:13+08:00'
+translatedAt: '2026-11-28T22:39:22.599256+00:00'
 ---
 
 > **30秒で概観：** 1954年4月、石門貯水池設計委員会が発足し、桃園平野の水不足、戦後の政府の財政難、そして米軍援助技術が一つの工学的な青写真に集約されました。1964年6月14日、この貯水池は完成し、台湾初の多機能貯水池となりました。それは灌漑と公共用水を供給しましたが、同時に設計者の議論、外国顧問との契約、湛水地住民の移転、そして国家が誰に水を配分するかという選択をも担いました。本稿では、この貯水池を工学、行政、地域生活が交差する歴史的な現場として捉えます[^1] [^2] [^3]。

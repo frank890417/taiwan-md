@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -18,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-20T03:56:58+08:00'
+translatedAt: '2026-11-28T23:00:05.516139+00:00'
 ---
 
 > **30秒概観：** 鉄窓花は日本統治時代すでに台湾建築に登場していましたが、戦時中の金属回収により中断。1960年代末から1970年代にかけ、住宅と鉄鋼供給の普及とともに再び広まりました。防犯、採光、装飾の機能を兼ね、屋主の職業、信仰、家族の記憶を街路に残しました。本稿は1958年台湾省議会の48格窓花から、老屋顏のフィールド記録、鹿港の老屋と歴史建築保存へと歩み、なぜ署名のない一種の鉄製品が庶民生活史たり得たかを説きます。
