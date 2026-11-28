@@ -9,25 +9,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-05T15:56:02.431634+00:00'
+translatedAt: '2026-11-28T23:00:36.784645+00:00'
 ---
 
-> **30초 개요:** 1958년 8월 23일 오후, 수백 문의 포문이 동시에 금문을 향해 포격을 개시했고, 첫 번째 파동에서 85분 만에 3만 발이 넘는 포탄이 떨어졌다. 44일간의 고강도 포격전 이후, 금문은 평화로운 일상으로 돌아가지 않고 '단일은 포격, 쌍일은 포격하지 않음'의 간헐적 포격 상태로 들어갔으며, 1979년이 되어서야 중단되었다. 8·23을 이해하려면 어느 쪽이 섬을 지켰는지만 볼 수 없다. 면적이 150제곱킬로미터도 안 되는 한 섬이 어떻게 군사 전략, 주민 이주, 그리고 훗날의 전장 보존을 같은 생활 공간 안에 겹쳐 놓았는지를 봐야 한다.
+> **30초 요약:** 1958년 8월 23일 오후, 수백 문의 화포가 동시에 금문에 불을 뿜으며 첫 파상공세인 85분 동안에만 3만여 발의 포탄이 떨어졌다. 44일간의 고강도 포격전 이후 금문은 평화로운 일상으로 돌아가는 대신, 1979년 중단될 때까지 '단타쌍불타(하루는 쏘고 하루는 쉬는 방식)' 형태의 간헐적 포격 상태로 접어들었다. 8·23을 이해하려면 어느 한쪽이 섬을 지켜냈는지뿐만 아니라, 면적이 150㎢도 되지 않는 작은 섬이 어떻게 군사 전략, 주민 이주, 그리고 이후의 전장 보존을 하나의 생활 공간 안에 중첩시켰는지를 살펴보아야 한다.
 
-1958년 8월 23일 오후 5시 30분, 금문 본도·소금문과 다단·이단 등 도서가 동시에 집중 포격을 받았다. 첫 번째 파동은 85분간 지속되었고, 포탄은 3만 발을 넘었다. 금문방위부 부사령관 지싱원(吉星文) 중장 등이 당일 전사했다. 그것은 지도 위에서만 벌어지는 '위기'가 아니라, 지휘소·마을·병원·항구가 동시에 마비된 오후였다.[^1]
+1958년 8월 23일 오후 5시 30분, 금문 대금문과 소금문, 그리고 대담·이담 등의 섬들이 동시에 밀집 포격을 당했다. 첫 파상공세는 85분간 지속되었으며, 포탄은 3만 발을 넘어섰다. 이날 금문방위부 부사령관 지싱원(吉星文) 중장 등이 전사했다. 그것은 단순히 지도 위에서 일어난 '위기'가 아니라, 지휘소와 마을, 병원과 항구가 동시에 마비된 오후였다.[^1]
 
 ![8·23 전사관, 2005년.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_사진: Seasurfer 촬영, CC BY-SA 3.0. 사진 출처: [위키미디어 공용 파일 페이지](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_사진: Seasurfer 촬영, CC BY-SA 3.0. 사진 출처: [Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-이 전투는 나중에 '8·23 포격전'이라 불리게 되었으며, 미국과 국제 연구에서는 '제2차 타이완해협 위기'라고도 흔히 부른다. 명칭의 차이는 우리에게 상기시킨다. 같은 포격전이 금문 지역의 재난인 동시에, 냉전 질서 속에서 미국·중국·미국의 동맹국을 모두 끌어들일 수 있었던 하나의 분기점이었음을.[^2]
+이 전쟁은 이후 '8·23 포격전'이라 불리게 되었으며, 미국 및 국제 연구에서는 '제2차 타이완 해협 위기'로도 자주 지칭된다. 이러한 명칭의 차이는 동일한 포격전이 금문 지역에는 재앙이었던 동시에, 냉전 질서 속에서 미국, 중국, 그리고 미국의 동맹국들을 모두 끌어들일 수 있었던 분기점이었음을 상기시킨다.[^2]
 
 ## 하루의 포격전이 아니다
 

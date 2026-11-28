@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -17,10 +21,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T09:26:56+08:00'
+translatedAt: '2026-11-28T23:13:26.495478+00:00'
 ---
 
 > **30초 요약:** 린안타이 고택은 원래 안구 사위로에 있었으나, 1977년 둔화남로 확장 공사로 해체되었고, 안허로(安和路) 창고와 화평서로(和平西路) 고가교 아래 등 중간 지점을 거쳐 최종적으로 빈장공원에 재조립되었다. 이 건물은 청대 안계 이민 가옥과 민난 합원(合院)의 일부 물질적 증거를 보존했지만, 이전보존으로는 원래의 지형 및 생활상을 온전히 옮길 수 없다는 문제를 남겼다.
