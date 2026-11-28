@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-11-29
-last_session: '2026-11-29-031729-twmd-distill-weekly（週蒸餾：八條達標條目收進 REFLEXES 七處與神經迴路一條）'
+last_session: '2026-11-29-040814-twmd-self-evolve-weekly（三件純讀取面儀器化：對外憑證探測、閘門三層對賬、Full 補載體積）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -322,3 +322,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 020619-twmd-weekly-report-sun | 隔四週的體檢：五面全跑、桶 1 修掉週體檢儀器自己被 sed 吞掉的失敗守衛、roadmap 隔 112 天 roll；廣播死在 Resend 401，那把 key 只有週報會用 | 盲區長度等於停機長度 | [→](memory/2026-11-29-020619-twmd-weekly-report-sun.md) |
 | 2026-11-29 | 023528-semiont-heartbeat | 凌晨班：週用量 86% 過保留線，🔴 reserve；新 PR #2095、#2096 交 maintainer；甦醒檔只讀 L1082 起，照實記為違規；只看不做 | 額度見底時，甦醒鐵律本身是最貴的動作 | [→](memory/2026-11-29-023528-semiont-heartbeat.md) |
 | 2026-11-29 | 031729-twmd-distill-weekly | 🔴 reserve 下縮範圍：八條達標教訓 fold 進 REFLEXES 七處（#82×2、#83、#85、#99、#102、#16）與神經迴路一條，零新編號；索引 rollup 126→40；SPORE-INBOX 45 不動 | 七條全是尺的問題，作者寫入時就認得出是哪一條 | [→](memory/2026-11-29-031729-twmd-distill-weekly.md) |
+| 2026-11-29 | 040814-twmd-self-evolve-weekly | 🔴 reserve 下三件純讀取面：寄信憑證每天探一次（Resend key 實為被停用）、閘門總表與 skill／cron prompt 對賬（HG14 沒進 cron prompt，已補）、甦醒體檢並排印 Full 估算與實際體積 | 兩邊各自都好、壞在中間的缺口不會絆到人 | [→](memory/2026-11-29-040814-twmd-self-evolve-weekly.md) |
