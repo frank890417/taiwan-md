@@ -979,6 +979,17 @@
     "city": "嘉義"
   },
   {
+    "title": "支語誤判學：紅筆圈住的「估計」",
+    "lat": 25.032862,
+    "lng": 121.55848,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/%E6%94%AF%E8%AA%9E%E8%AA%A4%E5%88%A4%E5%AD%B8",
+    "lang": "zh-TW",
+    "desc": "2024 年一張聯絡簿照片在網路上轉了一輪，學生寫鞋子破了個大洞，老師用紅筆把「估計」兩個字圈起來。教育部辭典收這個詞，文化部長李遠在立法院說自己也會用，東森那份示範清單 12 個例子前七個是香港話。六套開源抓詞工具的判準互不一致，同一個「數據」就有三種答案，而每一套問的都是同一件事：這個詞在不在表裡。",
+    "city": "台北"
+  },
+  {
     "title": "斗笠：龍肚國中旁那對夫妻，把六十年的桂竹編進一頂帽子裡",
     "lat": 24.990187,
     "lng": 121.299983,
@@ -2163,7 +2174,7 @@
     "region": "south",
     "link": "/food/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF",
     "lang": "zh-TW",
-    "desc": "二戰後美軍把火雞帶進嘉義，一個叫林添壽的師傅把火雞肉切絲淋上滷汁蓋在白飯上。七十年後，這碗三十元的飯成了農糧署票選台灣十大招牌飯第一名。嘉義人可以為了「哪家最好吃」吵一整個過年，但有一件事他們不吵：火雞肉飯就是嘉義的。",
+    "desc": "二戰後美軍把火雞帶進嘉義，一個叫林添壽的師傅把雞肉切絲淋上滷汁蓋在白飯上，後來店家改用火雞。七十年後，這碗三十元的飯成了農糧署票選台灣十大招牌飯第一名。嘉義人可以為了「哪家最好吃」吵一整個過年，但有一件事他們不吵：火雞肉飯就是嘉義的。",
     "city": "嘉義"
   },
   {
@@ -5797,6 +5808,17 @@
     "city": "台北"
   },
   {
+    "title": "唐新民：316 票之後，他又回到臺北市長選戰",
+    "lat": 25.025847,
+    "lng": 121.563661,
+    "category": "people",
+    "region": "north",
+    "link": "/people/%E5%94%90%E6%96%B0%E6%B0%91",
+    "lang": "zh-TW",
+    "desc": "2022 年唐新民以共和黨籍參選臺北市長，獲 316 票；四年後，他以三勢團結促進聯盟候選人身分再次登記。選票有限，公共能見度卻不只由票數決定。",
+    "city": "台北"
+  },
+  {
     "title": "啾啾鞋：刪掉最紅的翻譯影片，才開始成為自己的知識創作者",
     "lat": 24.14293,
     "lng": 120.675679,
@@ -6510,6 +6532,17 @@
     "lang": "zh-TW",
     "desc": "師從包浩斯創辦人葛羅培斯的建築詩人，畢業於劍橋大學與哈佛大學，回台後用一生解答傳統與現代的張力。1965年國父紀念館競圖脫穎而出，在現代結構上加入經嚴格幾何計算的屋檐起翹；1953年親手設計的建國南路自宅，日後於台北市立美術館旁重建。作品遍布外交部辦公大樓與虹廬，晚年更執筆英文科幻小說《幻城》，享嵩壽101歲。",
     "city": "台北"
+  },
+  {
+    "title": "王妃天崩開局：她把「反霸凌」寫進自己的選票姓名",
+    "lat": 24.997609,
+    "lng": 121.297598,
+    "category": "people",
+    "region": "north",
+    "link": "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B",
+    "lang": "zh-TW",
+    "desc": "從Angela寶7到桃園市議員候選人王妃，她把反霸凌訴求寫進十六字姓名，讓選票成為選戰標語。本文整理她的參選背景、政見會中的八項主張、佀廣洋對過往行為的道歉與否認，以及另一宗仍在司法程序中的選舉爭議，並說明政治口號、媒體聲量和可查證事實之間的界線。",
+    "city": "桃園"
   },
   {
     "title": "王建民：建興國中出發，伸卡球讓洋基贏了兩個賽季",
@@ -7544,6 +7577,17 @@
     "lang": "zh-TW",
     "desc": "1979年夏威夷一座體育館，15歲的黃大煒看完一場重金屬演唱會，回家對著老師送的吉他自學。他不太會講中文，靠姚若龍、陳家麗把自己的感受翻成歌詞，沙啞嗓子在華語樂壇白手起家；〈你把我灌醉〉兩三小時寫成，卻被他用後半生想忘記。他慣稱張學良一聲「外公」，論輩分其實是姪外孫——一生想擺脫家世與一首神曲的定義，世界卻只用這兩樣記得他。",
     "city": "台北"
+  },
+  {
+    "title": "黃宏成台灣阿成世界偉人財神總統：把名字帶進選票的嘉義候選人",
+    "lat": 23.475575,
+    "lng": 120.444082,
+    "category": "people",
+    "region": "south",
+    "link": "/people/%E9%BB%83%E5%AE%8F%E6%88%90%E5%8F%B0%E7%81%A3%E9%98%BF%E6%88%90%E4%B8%96%E7%95%8C%E5%81%89%E4%BA%BA%E8%B2%A1%E7%A5%9E%E7%B8%BD%E7%B5%B1",
+    "lang": "zh-TW",
+    "desc": "黃宏成台灣阿成世界偉人財神總統是嘉義的無黨籍政治參與者，2014 年起多次參選縣長、立法委員與市長。十五字姓名、草根募款與舞台式競選，使他成為台灣選舉中辨識度很高的候選人；截至 2026 年 11 月 27 日，他正第六度投入公職選舉。",
+    "city": "嘉義"
   },
   {
     "title": "黃山料：世界冠軍的衣服沒人看，他改賣「一句話的安慰」",
@@ -9119,17 +9163,6 @@
     "city": "台北"
   },
   {
-    "title": "مدينة جياي: المدينة التي منحتها الإمبراطورية اسمها، لكنها أصبحت أكثر مدينة تابعة للمقاطعة يتم تجاهلها",
-    "lat": 23.473868,
-    "lng": 120.45144,
-    "category": "geography",
-    "region": "south",
-    "link": "/geography/chiayi-city",
-    "lang": "zh-TW",
-    "desc": "في العام 52 من عهد الإمبراطور تشيان لونغ بأسرة تشينغ، صدر مرسوم بتغيير اسم «تشولو» إلى «جياي»، لتصبح المدينة الوحيدة في تايوان التي مُنحت اسمها مباشرة من الإمبراطور. وفي عام 1908، أقام اليابانيون في حقول الأرز الواقعة على بعد 3.3 كيلومتر جنوب غرب هذه المدينة أول برج لخط الاستواء الشمالي في العالم. وفي عام 1931، حقق فريق مدرسة جياي للزراعة والغابات (KANO) المكون من ثلاث عرقيات مختلفة المركز الوصيف في بطولة كوشين (كاشيجوين). وفي 25 مارس 1947، أُعدم الرسام تشن تشنغ بو رمياً بالرصاص أمام محطة القطار، وبقيت جثته في الشارع لمدة ثلاثة أيام. اليوم، تضم مدينة جياي 260,000 نسمة على مساحة 60 كيلومتراً مربعاً، وهي تفتقر لمحطة قطار فائق السرعة (HSR) ومحاطة بالكامل بمحافظة جياي، مما يجعلها نموذجاً للمدن المتوسطة في تايوان.",
-    "city": "嘉義"
-  },
-  {
     "title": "مقاطعة تشياي: 490 ألف شخص يقرضون وجوههم لجبل آلي، ولا أحد يتذكر العاصمة في تايباو",
     "lat": 23.486027,
     "lng": 120.448588,
@@ -9568,6 +9601,17 @@
     "lang": "zh-TW",
     "desc": "1697 kam Yu Yung-ho nach Beitou, um Schwefel abzubauen; 1896 eröffnete Hirata Gen'go Taiwans erstes Thermalquellen-Gasthaus „Tengu-An“; 1913 folgte das rote Backstein-Bad, 1923 badete Hirohito darin. 1967 brachte ein TIME-Bericht Chiang Kai-shek zur Weißglut, 1979 erloschen die Weinhäuser, 1998 wurde das Bad zum Museum. Derselbe Bergquell wurde dreimal entdeckt, von vier Generationen angeeignet.",
     "city": "台北"
+  },
+  {
+    "title": "Chiayi-Stadt: Vom Kaiser den Namen Chiayi erhalten, doch zur am leichtesten übersehbaren provinzverwalteten Stadt geworden",
+    "lat": 23.478852,
+    "lng": 120.454216,
+    "category": "geography",
+    "region": "south",
+    "link": "/geography/chiayi-city",
+    "lang": "zh-TW",
+    "desc": "Im 52. Jahr der Herrschaft von Kaiser Qianlong der Qing-Dynastie wurde per Edikt „Zhuluo“ in „Chiayi“ umbenannt, die einzige Stadt in ganz Taiwan, die ihren Namen direkt vom Kaiser erhielt. 1908 errichteten die Japaner 3,3 Kilometer südwestlich dieser Stadt in Reisfeldern den weltweit ersten Markierungsturm des Nördlichen Wendekreises. 1931 erreichte die gemischte Mannschaft der Land- und Forstwirtschaftsschule Chiayi das Finale des Kōshien-Turniers und wurde Vizemeister. Am 25. März 1947 wurde der Maler Chen Cheng-po vor dem Bahnhof gefesselt und erschossen, sein Leichnam lag drei Tage lang auf der Straße. Heute hat die Stadt Chiayi 260.000 Einwohner auf 60 Quadratkilometern, keinen Hochgeschwindigkeitsbahnhof, wird vom Landkreis Chiayi vollständig umschlossen und ist das Musterbeispiel einer taiwanesischen Mittelstadt.",
+    "city": "嘉義"
   },
   {
     "title": "Chiayi County: 490,000 Menschen leihen ihr Gesicht dem Alishan, doch die Kreisstadt Taibao wird vergessen",
@@ -10413,7 +10457,7 @@
     "region": "south",
     "link": "/geography/chiayi-city",
     "lang": "zh-TW",
-    "desc": "En el año 52 del reinado del emperador Qianlong de la dinastía Qing, un decreto cambió el nombre de «Zhuoluo» a «Chiayi», convirtiéndola en la única ciudad en toda Taiwán con un nombre otorgado personalmente por un emperador. En 1908, en los campos de arroz situados a 3.3 km al suroeste de esta ciudad, los japoneses erigieron la primera torre del Trópico de Cáncer del mundo. En 1931, el equipo de agricultura y silvicultura de Chiayi, compuesto por jugadores de diversas procedencias, alcanzó el subcampeonato en Koshien. El 25 de marzo de 1947, el pintor Chen Cheng-po fue fusilado frente a la estación de tren, y su cuerpo permaneció en la calle durante tres días. Hoy en día, la ciudad de Chiayi cuenta con 260,000 habitantes y una superficie de 60 km²; sin estación de tren de alta velocidad y completamente rodeada por el condado de Chiayi, es un modelo de ciudad mediana en Taiwán.",
+    "desc": "En el año 52 del reinado de Qianlong de la dinastía Qing, un decreto cambió el nombre de «Zhuoluo» a «Chiayi», convirtiéndola en la única ciudad de Taiwán con un nombre otorgado personalmente por un emperador. En 1908, en los campos de arroz situados a 3.3 km al suroeste de esta ciudad, los japoneses erigieron la primera torre del Trópico de Cáncer del mundo. En 1931, el equipo multidisciplinar de la Escuela Agrícola y Forestal de Chiayi (KANO) alcanzó el subcampeonato en el Koshien. El 25 de marzo de 1947, el pintor Chen Cheng-po fue fusilado frente a la estación de tren, y su cuerpo permaneció en la calle durante tres días. Hoy, con 260,000 habitantes y 60 km², la ciudad de Chiayi no cuenta con estación de tren de alta velocidad y está completamente rodeada por el condado de Chiayi, siendo un modelo de ciudad mediana en Taiwán.",
     "city": "嘉義"
   },
   {
@@ -10910,17 +10954,6 @@
     "lang": "zh-TW",
     "desc": "En 1709, Shi Shih-bang (施世榜) a construit le canal d'irrigation du Tigre de Boue (Zhuoshui), alimentant la première grande infrastructure hydraulique de Taïwan, 211 ans avant le Grand Canal de Jianan. Fondé en 1723 à partir du comté de Zhuluo, Changhua a connu des événements marquants : l'attaque de Lin Shuang-wen (林爽文) en 1786, la construction officielle du Temple de Mazu (新祖宮) par Qianlong (乾隆) en 1788, le lancement du premier mouvement environnemental de Taïwan contre DuPont en 1986. En avril 2026, la population est tombée à 1 206 458 habitants, sous le seuil des villes directes.",
     "city": "彰化"
-  },
-  {
-    "title": "Chiayi City : nommée par l'empereur, mais la ville de province la plus facilement ignorée",
-    "lat": 23.484422,
-    "lng": 120.446039,
-    "category": "geography",
-    "region": "south",
-    "link": "/geography/chiayi-city",
-    "lang": "zh-TW",
-    "desc": "En 52e année du règne de Qianlong sous la dynastie Qing, un décret changea le nom de « Zhuluo » en « Chiayi », faisant de cette ville la seule à Taïwan à avoir reçu un nom directement décerné par l'empereur. En 1908, les Japonais érigèrent dans les rizières situées à 3,3 km au sud-ouest de la ville la toute première tour de marquage du tropique du Cancer au monde. En 1931, l'équipe hétéroclite de l'école d'agriculture et de foresterie de Chiayi atteignit la finale de Koshien. Le 25 mars 1947, le peintre Chen Cheng-po fut fusillé devant la gare ferroviaire, son corps ayant été exposé dans la rue pendant trois jours. Aujourd'hui, avec ses 260 000 habitants et ses 60 km², Chiayi City ne possède pas de gare à grande vitesse (HSR) et est entièrement entourée par le comté de Chiayi ; elle est l'archétype de la ville moyenne taïwanaise.",
-    "city": "嘉義"
   },
   {
     "title": "Comté de Chiayi : 490 000 habitants prêtent leur visage à Alishan, la préfecture à Taibao est oubliée",
@@ -11493,17 +11526,6 @@
     "lang": "zh-TW",
     "desc": "1709 में शी शिबांग ने झुओशुई नदी का पानी खींचकर ताइवान की पहली बड़ी सिंचाई प्रणाली बनाई, जो हट्टा योइची की चियानान नहर से 211 साल पहले थी। 1723 में योंगझेंग के पहले वर्ष में झुलुओ काउंटी से अलग होकर, दक्षिण में हुवे से उत्तर में दाजिया तक, यह चांगहुआ की स्थापना का प्रारंभिक बिंदु बना। 1786 में लिन शुआंगवेन की सेना चांगहुआ काउंटी शहर पहुंची, लेकिन लुकांग नहीं गिरा। 1788 में कियानलॉन्ग ने लुकांग में सरकारी खर्च पर माजू मंदिर (सिन्जू मंदिर) बनाने का आदेश दिया। 1922 में पंखे के आकार का गैरेज चालू हुआ। 1986 में लुकांग के लोगों ने अमेरिकी कंपनी ड्यूपॉन्ट को खदेड़ दिया, यह ताइवान का पहला पर्यावरण आंदोलन था। अप्रैल 2026 में चांगहुआ काउंटी की जनसंख्या 1,206,458 रही, जो विशेष नगरपालिका में अपग्रेड होने की सीमा से नीचे गिर गई।",
     "city": "彰化"
-  },
-  {
-    "title": "जियायी शहर: सम्राट द्वारा 'जियायी' नाम दिया गया, फिर भी यह सबसे आसानी से अनदेखा किया जाने वाला नगरपालिका बना",
-    "lat": 23.482066,
-    "lng": 120.454539,
-    "category": "geography",
-    "region": "south",
-    "link": "/geography/chiayi-city",
-    "lang": "zh-TW",
-    "desc": "किंग क्यूनलोंग के 52वें वर्ष में एक शाही आदेश के माध्यम से 'झुलो' का नाम बदलकर 'जियायी' कर दिया गया, जिससे यह पूरे ताइवान में एकमात्र ऐसा शहर बन गया जिसे सम्राट ने स्वयं नाम दिया था। 1908 में, जापानियों ने इस शहर के दक्षिण-पश्चिम में 3.3 किलोमीटर दूर धान के खेतों में दुनिया का पहला ट्रॉपिक ऑफ कैंसर मार्कर स्थापित किया। 1931 में, जियायी कृषि और वानिकी स्कूल की मिश्रित टीम को कोशिएन (Koshien) में उपविजेता का खिताब मिला। 25 मार्च, 1947 को, चित्रकार चेन चेंगपो को रेलवे स्टेशन के सामने बांधकर गोली मार दी गई, और उनका शव तीन दिनों तक सड़क पर पड़ा रहा। आज, 260,000 की आबादी और 60 वर्ग किलोमीटर में फैला जियायी शहर, जहाँ कोई हाई-स्पीड रेल स्टेशन नहीं है और जो पूरी तरह से जियायी काउंटी से घिरा हुआ है, ताइवान के मध्यम आकार के शहरों का एक आदर्श उदाहरण है।",
-    "city": "嘉義"
   },
   {
     "title": "कियाओंग: 49 लाख लोग अलीशान को अपना चेहरा उधार देते हैं, और ताइपो में मुख्यालय भी कोई याद नहीं करता",
@@ -12274,17 +12296,6 @@
     "lang": "zh-TW",
     "desc": "Pada tahun 1624, orang Belanda membangun kembali sebuah benteng di Dawan, Tainan, yang awalnya bernama Fort Oranje, lalu berganti nama menjadi Fort Zeelandia dua tahun kemudian. Pada tahun 1662, Koxinga mengepung benteng tersebut selama sembilan bulan hingga Gubernur Coen menyerahkan kunci, menjadikannya kota kerajaan Ming Zheng. Pada masa Dinasti Qing, temboknya dibongkar untuk membangun Yizai Jincheng, dan pada era Jepang, bagian dalam benteng diratakan. Pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisa tersebut dan mengubah namanya menjadi \"Situs Fort Zeelandia\". Empat nama, empat periode pemerintahan.",
     "city": "台南"
-  },
-  {
-    "title": "Museum Kereta Api Nasional: Bagaimana Sebuah Pabrik yang Hanya Bekerja untuk Operasional Kereta Api Dikembalikan ke Kota",
-    "lat": 25.038808,
-    "lng": 121.564171,
-    "category": "history",
-    "region": "north",
-    "link": "/history/national-railway-museum-taiwan",
-    "lang": "zh-TW",
-    "desc": "Didirikan pada 1930, dibuka pada 1935, Bengkel Taipei (臺北機廠) pernah bertanggung jawab atas perawatan, perakitan, dan pemeliharaan gerbong kereta api Taiwan. Setelah pindah pada 2012, lahan industri seluas hampir 17 hektar ini tidak hilang, ditetapkan sebagai cagar budaya nasional pada 2015, dan dibuka sebagai tahap pertama Museum Kereta Api Nasional pada 2025. Yang tersimpan di sini bukan hanya kereta api, melainkan bagaimana pekerja membuat sebuah pulau bergerak.",
-    "city": "台北"
   },
   {
     "title": "Pelabuhan Taichung: Bagaimana Sebuah Batu Mendorong Wuqi ke Laut, dan Menulis Ulang Pesisir",
@@ -13607,14 +13618,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾手話：啓聡学校のコミュニティ言語から、法的に承認された国家言語へ",
+    "title": "台湾手語：啟聰学校のコミュニティ言語から、法的に認められた国家言語へ",
     "lat": 25.026178,
     "lng": 121.55707,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/taiwan-sign-language",
     "lang": "ja",
-    "desc": "台湾手話は口語を手振りに翻訳したものではなく、台湾のろう者コミュニティが視覚・動作チャンネルで用いる自然言語です。日本統治時代には台南と台北の啓聡教育の中で南北方言が形成され、戦後には中国手話、教育制度、ろう者コミュニティとの間で相互に引っ張り合いが続きました。2019年の『国家言語発展法』がその国家言語としての地位を認めましたが、法律はゴールではありません。言語をいかに家庭、教室、医療、司法、デジタルツール、公共文化へと届けるかこそが、台湾がこれから成し遂げなければならない課題です。",
+    "desc": "台湾手語は口語を手勢に翻訳したものではなく、台湾の聾者コミュニティが視覚・動作チャネルで用いる自然言語です。日本統治時代に台南と台北の啟聰教育の中で南北方言が形成され、戦後には中国手語や教育制度、聾者コミュニティと相互に影響し合ってきました。2019年の『国家言語発展法』で国家言語の地位が認められましたが、法律はゴールではありません。言語がいかに家庭、教室、医療、司法、デジタルツール、公共文化に入っていくかこそが、台湾がこれから成し遂げなければならない工程です。",
     "city": "台北"
   },
   {
@@ -15279,14 +15290,14 @@
     "city": "彰化"
   },
   {
-    "title": "嘉義市：皇帝から嘉義の名を賜ったにもかかわらず、最も見落とされがちな省轄市となった",
+    "title": "嘉義市：皇帝から「嘉義」の名を賜りながら、最も見落とされやすい直轄市",
     "lat": 23.479163,
     "lng": 120.445308,
     "category": "geography",
     "region": "south",
     "link": "/ja/geography/chiayi-city",
     "lang": "ja",
-    "desc": "清の乾隆52年（1787年）に詔書により「諸羅」から「嘉義」へ改名されました。台湾で唯一、皇帝が直接名を賜った城です。1908年、日本人がこの城の南西3.3キロメートルの水田に、世界初の北回帰線標塔を建てました。1931年、嘉義農林学校の三民族混成チームが甲子園で準優勝を果たしました。1947年3月25日、画家の陳澄波が駅前で縛り付けられ銃殺され、遺体が3日間街に放置されました。現在の嘉義市は人口26万人、面積60平方キロメートル、新幹線駅がなく、嘉義県に完全に囲まれており、台湾の中規模都市の典型です。",
+    "desc": "清の乾隆52年、詔書によって「諸羅」から「嘉義」へと改名された、台湾で唯一皇帝から直接名前を授かった街です。1908年、日本人がこの街の南西3.3kmにある田んぼに、世界初の北回帰線標塔を建てました。1931年には嘉義農林の混成チームが甲子園で準優勝を果たしました。1947年3月25日には、画家・陳澄波が駅前で銃殺され、その遺体は路上に3日間放置されました。現在、嘉義市は人口26万人、面積60平方キロメートルで、高鉄（台湾高速鉄道）の駅がなく、嘉義県に完全に取り囲まれている、台湾の中規模都市の典型的な姿を留めています。",
     "city": "嘉義"
   },
   {
@@ -18194,14 +18205,14 @@
     "city": "台東"
   },
   {
-    "title": "陳致中：高雄市議会に3度選出され、2度の任期は法律の中で終わった",
+    "title": "陳致中：高雄市議会に3度当選するも、2度の任期は法条によって終了した",
     "lat": 22.633061,
     "lng": 120.294,
     "category": "people",
     "region": "south",
     "link": "/ja/people/chen-chih-chung",
     "lang": "ja",
-    "desc": "2008年8月18日、バージニア大学ロースクールの新入生訓練が始まり、J.D.を目指す陳致中は現れず、入学資格はその日のうちに失われた。その後、高雄の前鎮小港地区は3度彼を市議会に選出したが、そのうち2度の任期は判決確定の瞬間に終わり、その間に彼は272日間服役した。2023年4月に確定した判決の主文には公権剥奪がなかった。1ヶ月後に三読された選挙罷免法の排黒条項により、彼は候補者として登録することができなくなった。",
+    "desc": "2008年8月18日、バージニア大学法科大学院の新入生オリエンテーションが始まったが、J.D.課程に進む予定だった陳致中は現れず、入学資格を失った。その後、高雄市の前鎮・小港地区から3度市議会議員に選出されたが、そのうち2回の任期は判決が確定した瞬間に終了しており、その間に彼は272日間の服役を経験している。2023年4月に確定した判決の主文には公民権剥奪は含まれていなかった。しかし、その1ヶ月後に三読された選罷法（公職人員選挙罷免法）の「排黒条項」により、彼は再び候補者として登録することができなくなった。",
     "city": "高雄"
   },
   {
@@ -21747,14 +21758,14 @@
     "city": "台北"
   },
   {
-    "title": "자이시: 황제가 '자이'라는 이름을 하사받았으나, 가장 쉽게 간과되는 성할시가 되다",
+    "title": "자이시: 황제로부터 '자이'라는 이름을 하사받았으나, 가장 쉽게 지나치게 되는 직할시",
     "lat": 23.481987,
     "lng": 120.443897,
     "category": "geography",
     "region": "south",
     "link": "/ko/geography/chiayi-city",
     "lang": "ko",
-    "desc": "청 건륭 52년(1787) 조서로 '주뤄(諸羅)'를 '자이(嘉義)'로 개명하여, 대만 전역에서 유일하게 황제가 직접 이름을 내린 도시가 되었다. 1908년 일본인들이 이 도시 남서쪽 3.3km 논밭에 세계 최초의 북회귀선 표지탑을 세웠다. 1931년 자이 농림의 세 민족 혼성팀이 고시엔 준우승을 차지했다. 1947년 3월 25일, 화가 천청보(陳澄波)가 역전에서 총살당하고 시신이 거리에 사흘간 방치되었다. 현재 자이시는 인구 26만 명, 면적 60㎢로 고속철도역이 없고 자이현에 완전히 둘러싸여 있어, 대만 중형 도시의 표본이라 할 만하다.",
+    "desc": "청나라 건륭 52년, '주라'를 '자이'로 개칭한다는 조서가 내려지며 대만에서 유일하게 황제가 직접 이름을 하사한 도시가 되었다. 1908년 일본인들은 이 도시 남서쪽 3.3km 떨어진 논밭에 세계 최초의 북회귀선 표석을 세웠다. 1931년 자이 농림학교의 혼성팀은 고시엔 준우승을 차지했다. 1947년 3월 25일, 화가 천청보는 기차역 앞에서 총살당했으며 그 시신은 거리에서 사흘간 방치되었다. 오늘날 자이시는 인구 26만 명, 면적 60km²로 고속철도역이 없고 자이현에 완전히 둘러싸여 있는 대만의 중형 도시 표본이다.",
     "city": "嘉義"
   },
   {
@@ -22495,17 +22506,6 @@
     "city": "台北"
   },
   {
-    "title": "Novo Dólar de Taiwan: após quarenta mil por um, só em 2000 tornou-se moeda nacional",
-    "lat": 24.447923,
-    "lng": 118.371753,
-    "category": "economy",
-    "region": "islands",
-    "link": "/economy/new-taiwan-dollar",
-    "lang": "zh-TW",
-    "desc": "Em 15 de junho de 1949, quarenta mil velhos dólares de Taiwan foram trocados por um novo dólar de Taiwan. Esta cédula que compra o café da manhã todos os dias, porém, só em 2000 se tornou, na regulamentação, a moeda da República da China (Taiwan). Ela atravessou hiperinflação, cédulas de circulação restrita de Kinmen (金門) e a assumida gestão do Banco Central, e também colocou na carteira as memórias de montanhas e florestas, do Palácio Presidencial (總統府) e de uma ilha. A história do Novo Dólar de Taiwan é a de como uma crise se transformou lentamente em confiança cotidiana.",
-    "city": "金門"
-  },
-  {
     "title": "Zhongli: a outra cidade dentro de Taoyuan, por que dizem que Zhongli não é Taoyuan?",
     "lat": 24.990524,
     "lng": 121.302244,
@@ -22537,6 +22537,17 @@
     "lang": "zh-TW",
     "desc": "Em 1952, Hu Lien estabeleceu uma destilaria em Kinmen, na frente de batalha, deixando o sorgo resistente à seca substituir o arroz e o vinho transportados para a ilha; a política de venda a Taiwan de 1977 abriu o mercado e, após o fim da administração de frente de batalha em 1992, o suprimento militar transformou-se em receita do governo do condado e no cotidiano dos kinmenenses. A história deste vinho não trata apenas de sabor, mas de como um lugar reescreveu as instituições deixadas pela frente de batalha em sua própria vida.",
     "city": "金門"
+  },
+  {
+    "title": "Cidade de Chiayi: Nomeada pelo Imperador, mas tornou-se a cidade provincial mais facilmente ignorada",
+    "lat": 23.486902,
+    "lng": 120.44412,
+    "category": "geography",
+    "region": "south",
+    "link": "/geography/chiayi-city",
+    "lang": "zh-TW",
+    "desc": "No 52º ano do reinado do Imperador Qianlong da Dinastia Qing, um decreto mudou o nome de \"Zhuoluo\" para \"Chiayi\", tornando-a a única cidade em Taiwan com um nome concedido pessoalmente por um imperador. Em 1908, em campos de arroz a 3,3 km a sudoeste desta cidade, os japoneses ergueram a primeira torre do Trópico de Câncer do mundo. Em 1931, o time multietnico da Escola Agrícola e Florestal de Chiayi alcançou o vice-campeonato no Koshien. Em 25 de março de 1947, o pintor Chen Cheng-po foi executado em frente à estação de comboios e seu corpo permaneceu na rua por três dias. Hoje, a cidade de Chiayi possui 260 mil habitantes e 60 km², não tem estação de comboio de alta velocidade e é totalmente cercada pelo Condado de Chiayi, servindo como um modelo de cidade de médio porte em Taiwan.",
+    "city": "嘉義"
   },
   {
     "title": "Condado de Chiayi: 490 mil pessoas emprestam sua imagem a Alishan, mas ninguém lembra que a sede do condado está em Taibao",
@@ -23221,14 +23232,14 @@
     "city": "桃園"
   },
   {
-    "title": "Леофуццун: парк, где сначала были животные, а потом выросли американские горки",
+    "title": "Леофу Виллидж: парк, где сначала были животные, а потом появились американские горки",
     "lat": 24.807044,
     "lng": 120.965948,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/leofoo-village-theme-park",
     "lang": "zh-TW",
-    "desc": "В 1979 году Чжуан Фу (莊福) на 73 гектара в Гуаньси (關西) в Синьчжу (新竹) открыл сафари-парк с вольным содержанием животных. Пятнадцать лет спустя к нему последовательно добавились четыре тематические зоны в иностранном стиле и аттракционы с высоким адреналином, и Леофуццун объединил в один день наблюдение за животными и поиск невесомости, а также развлечения, образование, благополучие животных и общественную безопасность на одной управленческой площадке. Парадокс этого парка в том: чем успешнее он превращает жизнь в путешествие, тем меньше его можно управлять только по стандартам парка развлечений.",
+    "desc": "В 1979 году Чжвань Фу открыл в Гуаньси, хсян Синьчжоу, сафари-парк на площади 73 гектара. Пятнадцать лет спустя к нему последовательно добавились четыре тематические деревни в экзотическом стиле и экстремальные аттракционы. Леофу Виллидж объединил в один день наблюдение за животными и погоню за невесомостью, а также разместил развлечения, образование, благополучие животных и общественную безопасность в единой системе управления. Парадокс этого парка в том, что чем успешнее ему удается превратить жизнь в путешествие, тем менее применимы к нему стандартные методы управления парком развлечений.",
     "city": "新竹"
   },
   {
@@ -23515,17 +23526,6 @@
     "link": "/geography/alishan-forest-railway",
     "lang": "zh-TW",
     "desc": "Đường sắt lâm nghiệp An Mỹ khai công năm 1906, thông xe năm 1912, từng vận gỗ thiều xuống Chiayi, và từng ngừng hoạt động 15 năm sau bão Morakot và bão Du Juan. Năm 2024 toàn tuyến khôi phục chạy lại, chuyển từ đường vận tải khai thác gỗ thành di sản văn hóa. Khi tàu hỏa lại lên núi, vấn đề thực không phải là làm sao chinh phục rừng, mà là làm sao tiếp tục vận hành giữa thiên tai, du lịch và bảo tồn.",
-    "city": "嘉義"
-  },
-  {
-    "title": "Chiayi: Được hoàng đế đích thân ban tên, lại thành thành phố cấp tỉnh dễ bị lãng quên nhất",
-    "lat": 23.485505,
-    "lng": 120.456353,
-    "category": "geography",
-    "region": "south",
-    "link": "/geography/chiayi-city",
-    "lang": "zh-TW",
-    "desc": "Năm 1787, nhà Thanh đổi \"Chư La\" thành \"Chiayi\" (嘉義) — thành phố duy nhất Đài Loan do hoàng đế ban tên. Năm 1908, nơi đây dựng tháp mốc Bắc hồi quy tuyến đầu tiên thế giới. Năm 1931, đội bóng chày ba tộc người Chiayi Nông Lâm vào chung kết Koshien. Năm 1947, họa sĩ Trần Trừng Ba bị xử bắn trước ga xe lửa, thi thể bỏ mặc ba ngày. Nay Chiayi 260.000 dân, 60 km², không ga cao tốc, bị huyện bao vây.",
     "city": "嘉義"
   },
   {

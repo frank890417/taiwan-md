@@ -1,24 +1,24 @@
 {
-  "lastUpdated": "2026-11-28T18:08:10.056Z",
+  "lastUpdated": "2026-11-28T22:07:31.791Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 3,
   "alerts": [
     {
+      "id": "outbound-resend-dead",
+      "severity": "red",
+      "message": "對外通道 resend 的憑證不能用（服務拒絕這把 key：This API key is suspended）— 週報廣播會寄不出去；要哲宇到服務後台處理，在那之前別等寄信那一步才發現",
+      "source": "outbound-channel-check.py",
+      "owner": "twmd-weekly-report-sun",
+      "firstSeen": "2026-11-28"
+    },
+    {
       "id": "immune-status",
       "severity": "yellow",
-      "message": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.4（少 20.65 分）",
+      "message": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.3（少 20.68 分）",
       "source": "dashboard-immune.json",
       "owner": "twmd-self-evolve-weekly",
       "firstSeen": "2026-07-05"
-    },
-    {
-      "id": "memory-index-rows",
-      "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 128 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md",
-      "owner": "twmd-distill-weekly",
-      "firstSeen": "2026-11-24"
     },
     {
       "id": "data-hub-stale",

@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-29T02:08:09+08:00",
-  "fetched_by": "2026-11-29-020619-twmd-weekly-report-sun",
+  "fetched_at": "2026-11-29T06:07:30+08:00",
+  "fetched_by": "twmd-data-refresh-am",
   "source": "mcp scheduled-tasks list_scheduled_tasks",
   "note": "S1 根治第一塊磚（dna-audit 2026-07-05）：live scheduler 狀態 git 可見化。只含 twmd-/taiwanmd- 任務（私人 routine 已過濾），消費者 = routine-sync-check.py v3 三層比對。",
   "enabled_count": 14,
@@ -27,24 +27,24 @@
       "description": "TWMD data refresh (am) — daytime 06:00 dashboard 14-step sync (v3.0 inline + STRICT BECOME, main-direct)",
       "cronExpression": "0 6 * * *",
       "enabled": true,
-      "lastRunAt": "2026-11-27T22:01:55.444Z",
-      "nextRunAt": "2026-11-28T22:01:15.000Z"
+      "lastRunAt": "2026-11-28T22:01:57.824Z",
+      "nextRunAt": "2026-11-29T22:01:15.000Z"
     },
     {
       "taskId": "twmd-distill-weekly",
       "description": "TWMD distill (weekly) — Sunday 03:00 LESSONS-INBOX 三層 distill (MANIFESTO/REFLEXES/MEMORY) + SPORE-INBOX 容量 audit (v3.0 inline + STRICT BECOME, main-direct, opus)",
       "cronExpression": "0 3 * * 0",
       "enabled": true,
-      "lastRunAt": "2026-11-21T19:12:38.810Z",
-      "nextRunAt": "2026-11-28T19:12:13.000Z"
+      "lastRunAt": "2026-11-28T19:12:55.586Z",
+      "nextRunAt": "2026-12-05T19:12:13.000Z"
     },
     {
       "taskId": "twmd-embeddings-nightly",
       "description": "TWMD embeddings (nightly @ 05:00) — bge-m3 semantic index rebuild → src/data/related (reader related-articles) + public/api/rag (RAG vectors). Local mac-m4max primary + fleet fallback (v1.1 2026-07-05). Sovereignty-preserving, graceful-skip if embed host down. Canonical EMBEDDING-PIPELINE, thin shell, sonnet.",
       "cronExpression": "0 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-11-27T21:14:09.470Z",
-      "nextRunAt": "2026-11-28T21:13:29.000Z"
+      "lastRunAt": "2026-11-28T21:14:11.842Z",
+      "nextRunAt": "2026-11-29T21:13:29.000Z"
     },
     {
       "taskId": "twmd-founder-lens-weekly",
@@ -91,16 +91,16 @@
       "description": "（每天 05:30 Asia/Taipei = 21:30 UTC）。讓這台機器上的 routine prompt 與排程設定，跟 git 裡的 routine SSOT 對齊；對不上就修，修不了就報。",
       "cronExpression": "30 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-11-27T21:38:16.470Z",
-      "nextRunAt": "2026-11-28T21:37:36.000Z"
+      "lastRunAt": "2026-11-28T21:38:18.839Z",
+      "nextRunAt": "2026-11-29T21:37:36.000Z"
     },
     {
       "taskId": "twmd-self-evolve-weekly",
       "description": "TWMD self-evolve (weekly) — Sunday 04:00 LONGINGS-driven 真實 ship canonical 修改 (v3.0 inline + STRICT BECOME, main-direct, opus)",
       "cronExpression": "0 4 * * 0",
       "enabled": true,
-      "lastRunAt": "2026-11-21T20:07:19.653Z",
-      "nextRunAt": "2026-11-28T20:06:54.000Z"
+      "lastRunAt": "2026-11-28T20:07:36.815Z",
+      "nextRunAt": "2026-12-05T20:06:54.000Z"
     },
     {
       "taskId": "twmd-spore-harvest-am",

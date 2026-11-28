@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T22:05:59.371Z",
+  "lastUpdated": "2026-11-28T22:06:17.697Z",
   "totals": {
     "contributors": 81,
     "activeWindow": "last 30d"
@@ -7,28 +7,28 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 10820,
+      "commits": 10916,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-11-28 02:36:17 +0800",
+      "lastCommitAt": "2026-11-29 02:35:53 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1838,
-        "system": 5496,
-        "translation": 2519
+        "content": 1845,
+        "system": 5558,
+        "translation": 2521
       }
     },
     {
       "login": "idlccp1984",
-      "commits": 481,
+      "commits": 484,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-11-20 09:29:06 +0800",
+      "lastCommitAt": "2026-11-27 09:57:57 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 476,
+        "content": 479,
         "system": 1,
         "translation": 0
       }
@@ -104,6 +104,20 @@
       }
     },
     {
+      "login": "stantheman0128",
+      "commits": 35,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/79733497?v=4",
+      "profileUrl": "https://github.com/stantheman0128",
+      "firstCommitAt": "2026-07-24 16:48:07 +0800",
+      "lastCommitAt": "2026-08-08 08:45:37 +0800",
+      "primaryArea": "system",
+      "breakdown": {
+        "content": 0,
+        "system": 10,
+        "translation": 1
+      }
+    },
+    {
       "login": "Zaious",
       "commits": 31,
       "avatarUrl": "https://avatars.githubusercontent.com/u/128442444?v=4",
@@ -114,20 +128,6 @@
       "breakdown": {
         "content": 24,
         "system": 6,
-        "translation": 1
-      }
-    },
-    {
-      "login": "stantheman0128",
-      "commits": 22,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/79733497?v=4",
-      "profileUrl": "https://github.com/stantheman0128",
-      "firstCommitAt": "2026-07-24 16:48:07 +0800",
-      "lastCommitAt": "2026-08-08 08:45:37 +0800",
-      "primaryArea": "system",
-      "breakdown": {
-        "content": 0,
-        "system": 10,
         "translation": 1
       }
     },
@@ -337,18 +337,18 @@
       "types": ["💻", "🤔", "🌍", "🔧", "📖", "🚇"]
     },
     {
-      "login": "Zaious",
-      "name": "Zaious (@ChronicleCore)",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/128442444?v=4",
-      "profileUrl": "https://github.com/Zaious",
-      "types": ["💻", "🖋️", "🌍"]
-    },
-    {
       "login": "stantheman0128",
       "name": "Stan Shih",
       "avatarUrl": "https://avatars.githubusercontent.com/u/79733497?v=4",
       "profileUrl": "https://github.com/stantheman0128",
       "types": ["💻", "🌍", "🐛", "📦"]
+    },
+    {
+      "login": "Zaious",
+      "name": "Zaious (@ChronicleCore)",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/128442444?v=4",
+      "profileUrl": "https://github.com/Zaious",
+      "types": ["💻", "🖋️", "🌍"]
     },
     {
       "login": "fredchu",
@@ -858,14 +858,14 @@
   "topContent": [
     {
       "login": "idlccp1984",
-      "commits": 481,
+      "commits": 484,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-11-20 09:29:06 +0800",
+      "lastCommitAt": "2026-11-27 09:57:57 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 476,
+        "content": 479,
         "system": 1,
         "translation": 0
       }
@@ -930,21 +930,21 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 10820,
+      "commits": 10916,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-11-28 02:36:17 +0800",
+      "lastCommitAt": "2026-11-29 02:35:53 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1838,
-        "system": 5496,
-        "translation": 2519
+        "content": 1845,
+        "system": 5558,
+        "translation": 2521
       }
     },
     {
       "login": "stantheman0128",
-      "commits": 22,
+      "commits": 35,
       "avatarUrl": "https://avatars.githubusercontent.com/u/79733497?v=4",
       "profileUrl": "https://github.com/stantheman0128",
       "firstCommitAt": "2026-07-24 16:48:07 +0800",
@@ -1071,7 +1071,7 @@
       }
     }
   ],
-  "weeklyActive": 4,
+  "weeklyActive": 5,
   "monthlyActive": 7,
   "recentlyJoined": [
     {

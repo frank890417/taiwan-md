@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-11-27T22:06:22.871Z",
-  "totalArticles": 1192,
+  "lastUpdated": "2026-11-28T22:06:41.235Z",
+  "totalArticles": 1195,
   "contributors": 81,
   "stars": 1255,
   "forks": 191,
-  "articlesLast7Days": 75,
-  "articlesLast30Days": 160,
+  "articlesLast7Days": 81,
+  "articlesLast30Days": 166,
   "humanReviewedPercent": 16.4,
   "curation": {
     "verified": 2,
-    "incubating": 1049,
+    "incubating": 1052,
     "unmarked": 141
   },
   "featuredPercent": 15,
   "avgRevision": 7.8,
   "languageCoverage": {
-    "zh-TW": 1192,
+    "zh-TW": 1195,
     "en": 1192,
     "ja": 1192,
     "ko": 1192,
@@ -30,8 +30,8 @@
     "de": 1192
   },
   "bodyInternalLinks": {
-    "zero_count": 991,
-    "total": 1192,
+    "zero_count": 993,
+    "total": 1195,
     "median": 0,
     "p25": 0
   }

@@ -10,7 +10,7 @@
     "Lifestyle": 696,
     "Music": 444,
     "Nature": 492,
-    "People": 3588,
+    "People": 3591,
     "Politics": 252,
     "Society": 1548,
     "Technology": 828,
@@ -900,7 +900,11 @@
     {
       "date": "2026-11-24",
       "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "count": 3
     }
   ],
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }

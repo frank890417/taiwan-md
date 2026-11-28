@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T22:06:22.871Z",
+  "lastUpdated": "2026-11-28T22:06:41.235Z",
   "organs": [
     {
       "id": "heart",
@@ -10,17 +10,17 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 75,
-        "articlesLast30Days": 160,
-        "totalArticles": 1192,
+        "articlesLast7Days": 81,
+        "articlesLast30Days": 166,
+        "totalArticles": 1195,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 4,
-        "contributedLast7Days": 75,
-        "newArticlesLast7Days": 2,
-        "newArticlesLast30Days": 38,
-        "contributedNewLast7Days": 2,
-        "updatedNotNewLast7Days": 73,
-        "shadowScoreNewOnly": 30
+        "contributedLast7Days": 81,
+        "newArticlesLast7Days": 4,
+        "newArticlesLast30Days": 41,
+        "contributedNewLast7Days": 4,
+        "updatedNotNewLast7Days": 77,
+        "shadowScoreNewOnly": 50
       }
     },
     {
@@ -34,11 +34,11 @@
       "version": "v2-2026-05-16",
       "metrics": {
         "humanReviewedCount": 196,
-        "totalArticles": 1192,
+        "totalArticles": 1195,
         "humanReviewedPercent": 16.4,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
-          "review_coverage": 17.4,
+          "review_coverage": 17.3,
           "plugin_pass_rate": 70.3,
           "plugin_health": 100,
           "citation_density": 94.7,
@@ -97,7 +97,7 @@
       "score": 100,
       "trend": "up",
       "metrics": {
-        "recentContributors": 12,
+        "recentContributors": 13,
         "recentSpores": 7,
         "topPerformerCount": 5,
         "topPerformerAvgViews": 239179,
@@ -127,7 +127,7 @@
       "trend": "up",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1192,
+          "zh-TW": 1195,
           "en": 1192,
           "ja": 1192,
           "ko": 1192,
@@ -152,8 +152,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2062,
-              "total": 2062,
+              "filled": 2080,
+              "total": 2080,
               "pct": 100,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -176,8 +176,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -244,8 +244,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1993,
-              "total": 2062,
+              "filled": 2011,
+              "total": 2080,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -268,8 +268,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -336,8 +336,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1993,
-              "total": 2062,
+              "filled": 2011,
+              "total": 2080,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -360,8 +360,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -428,8 +428,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -452,8 +452,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -520,8 +520,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -544,8 +544,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -612,8 +612,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -636,8 +636,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -704,8 +704,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -728,8 +728,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -796,8 +796,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -820,8 +820,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -888,8 +888,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -912,8 +912,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -980,8 +980,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1004,8 +1004,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -1072,8 +1072,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 1987,
-              "total": 2062,
+              "filled": 2005,
+              "total": 2080,
               "pct": 96,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1096,8 +1096,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false
@@ -1164,8 +1164,8 @@
               "qualityVerified": false
             },
             "pages": {
-              "filled": 2003,
-              "total": 2062,
+              "filled": 2021,
+              "total": 2080,
               "pct": 97,
               "kind": "explicit-key-presence",
               "qualityVerified": false,
@@ -1188,8 +1188,8 @@
                 },
                 {
                   "page": "dashboard",
-                  "filled": 150,
-                  "total": 150,
+                  "filled": 168,
+                  "total": 168,
                   "pct": 100,
                   "kind": "explicit-key-presence",
                   "qualityVerified": false

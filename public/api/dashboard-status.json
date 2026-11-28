@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T18:08:10.909Z",
+  "generated_at": "2026-11-28T22:07:32.702Z",
   "routines": {
-    "fetched_at": "2026-11-29T02:08:09+08:00",
+    "fetched_at": "2026-11-29T06:07:30+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -208,7 +208,7 @@
         "cadence_human": "每週日 03:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-22T03:14:22+08:00",
+        "last_fire": "2026-11-29T03:17:29+08:00",
         "grid14": [
           {
             "date": "2026-11-16",
@@ -264,7 +264,7 @@
           },
           {
             "date": "2026-11-29",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -670,7 +670,7 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-28T05:39:38+08:00",
+        "last_fire": "2026-11-29T05:40:05+08:00",
         "grid14": [
           {
             "date": "2026-11-16",
@@ -726,7 +726,7 @@
           },
           {
             "date": "2026-11-29",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -736,7 +736,7 @@
         "cadence_human": "每週日 04:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-22T04:08:40+08:00",
+        "last_fire": "2026-11-29T04:08:14+08:00",
         "grid14": [
           {
             "date": "2026-11-16",
@@ -792,7 +792,7 @@
           },
           {
             "date": "2026-11-29",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -1131,8 +1131,8 @@
         "cron": "0 2 * * 0",
         "cadence_human": "每週日 02:00",
         "enabled": true,
-        "status": "down",
-        "last_fire": "2026-10-25T02:06:42+08:00",
+        "status": "operational",
+        "last_fire": "2026-11-29T02:06:19+08:00",
         "grid14": [
           {
             "date": "2026-11-16",
@@ -1188,115 +1188,109 @@
           },
           {
             "date": "2026-11-29",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       }
     ]
   },
   "babel": {
-    "snapshot_ts": "2026-11-22T01:10:46+08:00",
-    "total_zh": 1193,
+    "snapshot_ts": "2026-11-28T00:44:05+08:00",
+    "total_zh": 1194,
     "langs": [
       {
         "lang": "en",
-        "fresh": 1189,
-        "stale": 4,
+        "fresh": 1185,
+        "stale": 9,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "ja",
-        "fresh": 1187,
-        "stale": 6,
+        "fresh": 1184,
+        "stale": 10,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "ko",
-        "fresh": 1185,
-        "stale": 8,
+        "fresh": 1184,
+        "stale": 10,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "es",
-        "fresh": 1185,
-        "stale": 8,
+        "fresh": 1184,
+        "stale": 10,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "fr",
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 9,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "vi",
-        "fresh": 1179,
-        "stale": 13,
-        "missing": 1,
-        "coverage_pct": 99.9
+        "fresh": 1183,
+        "stale": 11,
+        "missing": 0,
+        "coverage_pct": 100
       },
       {
         "lang": "id",
-        "fresh": 1185,
-        "stale": 8,
+        "fresh": 1183,
+        "stale": 11,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "pt",
-        "fresh": 1188,
+        "fresh": 1189,
         "stale": 5,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "hi",
-        "fresh": 1177,
-        "stale": 14,
-        "missing": 2,
-        "coverage_pct": 99.8
+        "fresh": 1181,
+        "stale": 13,
+        "missing": 0,
+        "coverage_pct": 100
       },
       {
         "lang": "ar",
-        "fresh": 1186,
-        "stale": 6,
-        "missing": 1,
-        "coverage_pct": 99.9
+        "fresh": 1189,
+        "stale": 5,
+        "missing": 0,
+        "coverage_pct": 100
       },
       {
         "lang": "ru",
         "fresh": 1190,
-        "stale": 3,
+        "stale": 4,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "de",
-        "fresh": 1162,
-        "stale": 31,
+        "fresh": 1133,
+        "stale": 61,
         "missing": 0,
         "coverage_pct": 100
       }
     ],
-    "gap_total": 119,
-    "gap_delta_vs_prev": 0,
+    "gap_total": 158,
+    "gap_delta_vs_prev": 35,
     "fresh_delta_24h": 0,
     "nodes": [
       {
-        "name": "worker:haiku3",
-        "ok": 0,
-        "fail": 6,
-        "avg_s": null
-      },
-      {
         "name": "worker:haiku2",
         "ok": 0,
-        "fail": 5,
+        "fail": 4,
         "avg_s": null
       },
       {
@@ -1307,20 +1301,20 @@
       },
       {
         "name": "worker:macm4max",
-        "ok": 1514,
-        "fail": 230,
-        "avg_s": 108.3
+        "ok": 813,
+        "fail": 203,
+        "avg_s": 55.5
       },
       {
         "name": "worker:nemo",
-        "ok": 831,
-        "fail": 245,
-        "avg_s": 147.5
+        "ok": 525,
+        "fail": 179,
+        "avg_s": 114.2
       },
       {
         "name": "worker:?",
         "ok": 0,
-        "fail": 20,
+        "fail": 11,
         "avg_s": null
       },
       {
@@ -1347,10 +1341,10 @@
   },
   "incidents": [
     {
-      "ts": "2026-11-24",
-      "level": "yellow",
-      "text": "MEMORY.md 索引 inline 128 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md"
+      "ts": "2026-11-28",
+      "level": "red",
+      "text": "對外通道 resend 的憑證不能用（服務拒絕這把 key：This API key is suspended）— 週報廣播會寄不出去；要哲宇到服務後台處理，在那之前別等寄信那一步才發現",
+      "source": "outbound-channel-check.py"
     },
     {
       "ts": "2026-10-23",
@@ -1361,35 +1355,35 @@
     {
       "ts": "2026-07-05",
       "level": "yellow",
-      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.4（少 20.65 分）",
+      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.3（少 20.68 分）",
       "source": "dashboard-immune.json"
     }
   ],
   "deploys": [
     {
-      "ts": "2026-11-28T17:11:29Z",
-      "conclusion": "success",
-      "title": "Deploy to GitHub Pages: 🧬 [routine] memory: twmd-news-lens-weekly 開票隔夜的探測，專頁定案了、旁邊的文章還停在投票前"
+      "ts": "2026-11-28T22:04:22Z",
+      "conclusion": "in_progress",
+      "title": "Deploy to GitHub Pages: 🧬 [semiont] babel: ru 批次 12 篇（unified dispatcher, worker=macm4max+nemo）"
     },
     {
-      "ts": "2026-11-28T17:10:54Z",
+      "ts": "2026-11-28T21:41:37Z",
       "conclusion": "success",
-      "title": "Engineering contracts: Merge pull request #2098 from frank890417/claude/20261129-cf-production"
+      "title": "Deploy to GitHub Pages: 🧬 [routine] twmd-routine-sync: feedback-triage 的排程 prompt 補上 HG14，這台機…"
     },
     {
-      "ts": "2026-11-28T17:10:54Z",
-      "conclusion": "cancelled",
-      "title": "Deploy to GitHub Pages: Merge pull request #2098 from frank890417/claude/20261129-cf-production"
+      "ts": "2026-11-28T20:47:14Z",
+      "conclusion": "success",
+      "title": "Deploy to GitHub Pages: Merge remote-tracking branch 'origin/main'"
     },
     {
-      "ts": "2026-11-28T17:08:28Z",
+      "ts": "2026-11-28T20:18:18Z",
       "conclusion": "success",
-      "title": "PR Content Review: 正式站已切到 Cloudflare：部署流程改成正式站的規矩"
+      "title": "Engineering contracts: 🧬 [routine] memory: twmd-self-evolve-weekly 額度見底下落地三件純讀取面，並更正 Resend …"
     },
     {
-      "ts": "2026-11-28T17:08:28Z",
+      "ts": "2026-11-28T20:18:18Z",
       "conclusion": "success",
-      "title": "Engineering contracts: 正式站已切到 Cloudflare：部署流程改成正式站的規矩"
+      "title": "Python tests: 🧬 [routine] memory: twmd-self-evolve-weekly 額度見底下落地三件純讀取面，並更正 Resend …"
     }
   ]
 }

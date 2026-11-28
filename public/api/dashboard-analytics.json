@@ -1,616 +1,616 @@
 {
-  "lastUpdated": "2026-11-28T00:17:41.455305+00:00",
+  "lastUpdated": "2026-11-28T22:03:49.613568+00:00",
   "sourcesUsed": ["ga", "searchConsole24h", "cloudflare24h", "sense-cache"],
   "ga": {
-    "label": "2026-10-31 to 2026-11-28",
-    "startDate": "2026-10-31",
-    "endDate": "2026-11-28",
+    "label": "2026-11-01 to 2026-11-29",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-29",
     "days": 28,
     "totals": {
-      "activeUsers": 171804,
-      "newUsers": 164359,
-      "avgEngagementSeconds": 139.1,
-      "events": 1412663,
-      "screenPageViews": 201627,
-      "engagementRate": 0.333,
-      "bounceRate": 0.667
+      "activeUsers": 176613,
+      "newUsers": 168707,
+      "avgEngagementSeconds": 146.4,
+      "events": 1454052,
+      "screenPageViews": 209760,
+      "engagementRate": 0.3479,
+      "bounceRate": 0.6521
     },
     "topPages": [
       {
         "path": "/elections/2026/candidates/",
         "title": "2026 九合一選舉：22 縣市長候選人名冊（81 人完整名單）",
-        "views": 5855,
-        "users": 4638,
-        "events": 41511
-      },
-      {
-        "path": "/",
-        "title": "開源台灣知識庫",
-        "views": 5292,
-        "users": 3650,
-        "events": 36215
+        "views": 7555,
+        "users": 5977,
+        "events": 51986
       },
       {
         "path": "/elections/2026/",
         "title": "台灣 2026 九合一選舉：11/28 投票、各縣市候選人、選舉公報 11/25 前送達、投票所查詢",
-        "views": 2882,
-        "users": 2221,
-        "events": 17896
+        "views": 5586,
+        "users": 3366,
+        "events": 31625
+      },
+      {
+        "path": "/",
+        "title": "開源台灣知識庫",
+        "views": 5408,
+        "users": 3735,
+        "events": 36786
       },
       {
         "path": "/terminology/converter/",
         "title": "台灣用語轉換器：中國用語一鍵轉台灣說法",
-        "views": 2835,
-        "users": 1076,
-        "events": 23283
+        "views": 2785,
+        "users": 1067,
+        "events": 22378
       },
       {
         "path": "/companies/",
         "title": "台灣市值前 50 大企業排名（2026/10 快照）：AI 時代的洗牌",
-        "views": 2541,
-        "users": 1838,
-        "events": 15449
-      },
-      {
-        "path": "/taiwan-shape/",
-        "title": "台灣地圖免費下載：縣市地圖 SVG、GeoJSON、TopoJSON 開源資料",
-        "views": 1264,
-        "users": 976,
-        "events": 8367
-      },
-      {
-        "path": "/about/",
-        "title": "關於 Taiwan.md",
-        "views": 1149,
-        "users": 641,
-        "events": 7171
-      },
-      {
-        "path": "/elections/2026/timeline/",
-        "title": "2026 九合一選舉日期：11/28 投票，號次抽籤 10/23–10/27",
-        "views": 1078,
-        "users": 964,
-        "events": 6098
-      },
-      {
-        "path": "/en/elections/2026/candidates/",
-        "title": "2026 Taiwan Local Elections: Mayor and Magistrate Candidates (All 81)",
-        "views": 845,
-        "users": 661,
-        "events": 4917
+        "views": 2346,
+        "users": 1669,
+        "events": 14017
       },
       {
         "path": "/ja/elections/2026/",
         "title": "台湾 2026 統一地方選挙（九合一）：11/28投票・県市別の候補者・公報は11/25までに配達・投票所の調べ方",
-        "views": 825,
-        "users": 681,
-        "events": 4650
+        "views": 1489,
+        "users": 892,
+        "events": 7660
       },
       {
-        "path": "/people/楊維哲/",
-        "title": "楊維哲：數學教授先把台語課開出來，爭論才跟上來",
-        "views": 685,
-        "users": 607,
-        "events": 3940
+        "path": "/en/elections/2026/candidates/",
+        "title": "2026 Taiwan Local Elections: Mayor and Magistrate Candidates (All 81)",
+        "views": 1481,
+        "users": 1181,
+        "events": 8432
       },
       {
-        "path": "/terminology/",
-        "title": "用語保存計畫：兩岸用語對照與台灣說法",
-        "views": 683,
-        "users": 396,
-        "events": 3337
+        "path": "/taiwan-shape/",
+        "title": "台灣地圖免費下載：縣市地圖 SVG、GeoJSON、TopoJSON 開源資料",
+        "views": 1332,
+        "users": 1037,
+        "events": 8770
+      },
+      {
+        "path": "/about/",
+        "title": "關於 Taiwan.md",
+        "views": 1172,
+        "users": 670,
+        "events": 7378
+      },
+      {
+        "path": "/elections/2026/timeline/",
+        "title": "2026 九合一選舉日期：11/28 投票，號次抽籤 10/23–10/27",
+        "views": 1065,
+        "users": 955,
+        "events": 6053
       },
       {
         "path": "/politics/議員制度/",
         "title": "議員制度：跟立委差在哪，地方選舉為什麼還用 SNTV 舊制",
-        "views": 659,
-        "users": 606,
-        "events": 3500
+        "views": 998,
+        "users": 911,
+        "events": 5173
       },
       {
         "path": "/politics/九合一選舉是什麼/",
         "title": "九合一選舉是什麼？九種職位、四次升格、三十年的地方自治演化史",
-        "views": 607,
-        "users": 531,
-        "events": 3531
+        "views": 765,
+        "users": 671,
+        "events": 4317
       },
       {
-        "path": "/en/",
-        "title": "Open-Source Taiwan Knowledge Base",
-        "views": 588,
-        "users": 431,
-        "events": 3907
+        "path": "/en/elections/2026/",
+        "title": "Taiwan 2026 Local Elections: Vote Nov 28, Candidates, Gazette by Nov 25, Polling Stations",
+        "views": 726,
+        "users": 416,
+        "events": 3576
       },
       {
-        "path": "/id/data/",
-        "title": "Data Taiwan: baca Taiwan lewat angka-angkanya, tiap angka bisa ditelusuri ke sumbernya",
-        "views": 551,
-        "users": 343,
-        "events": 1796
+        "path": "/terminology/",
+        "title": "用語保存計畫：兩岸用語對照與台灣說法",
+        "views": 696,
+        "users": 403,
+        "events": 3403
       },
       {
-        "path": "/timeline/",
-        "title": "台灣歷史時間軸：史前、荷西、明鄭、清領、日治、戒嚴到民主化",
-        "views": 529,
-        "users": 377,
-        "events": 3516
+        "path": "/people/楊維哲/",
+        "title": "楊維哲：數學教授先把台語課開出來，爭論才跟上來",
+        "views": 688,
+        "users": 610,
+        "events": 3956
       },
       {
         "path": "/en/elections/2026/timeline/",
         "title": "2026 Taiwan Election Timeline: Vote Nov 28, Ballot Draw Oct 23–27",
-        "views": 501,
-        "users": 438,
-        "events": 2517
+        "views": 606,
+        "users": 523,
+        "events": 3026
+      },
+      {
+        "path": "/en/",
+        "title": "Open-Source Taiwan Knowledge Base",
+        "views": 605,
+        "users": 445,
+        "events": 3992
+      },
+      {
+        "path": "/timeline/",
+        "title": "台灣歷史時間軸：史前、荷西、明鄭、清領、日治、戒嚴到民主化",
+        "views": 554,
+        "users": 396,
+        "events": 3667
+      },
+      {
+        "path": "/id/data/",
+        "title": "Data Taiwan: baca Taiwan lewat angka-angkanya, tiap angka bisa ditelusuri ke sumbernya",
+        "views": 537,
+        "users": 340,
+        "events": 1755
       },
       {
         "path": "/map/",
         "title": "用地圖找文章：點縣市讀台灣各地的美食、歷史與自然",
-        "views": 446,
-        "users": 327,
-        "events": 1885
-      },
-      {
-        "path": "/contribute/",
-        "title": "我想貢獻 — Taiwan.md",
-        "views": 414,
-        "users": 339,
-        "events": 1756
+        "views": 513,
+        "users": 366,
+        "events": 2123
       }
     ],
     "topArticles7d": [
       {
+        "path": "/people/張峻/",
+        "title": "張峻：從光復鄉議員到花蓮議長，地方權力與個人爭議交會的政治路徑",
+        "views": 404,
+        "users": 372,
+        "events": 2501
+      },
+      {
+        "path": "/people/唐新民/",
+        "title": "唐新民：316 票之後，他又回到臺北市長選戰",
+        "views": 395,
+        "users": 368,
+        "events": 2054
+      },
+      {
         "path": "/society/台灣的道德課去哪了/",
         "title": "台灣的道德課去哪了：一堂被取消的課，和二十年沒人接手的責任",
-        "views": 236,
-        "users": 211,
-        "events": 1307
+        "views": 241,
+        "users": 213,
+        "events": 1328
       },
       {
         "path": "/society/太陽花學運/",
         "title": "太陽花學運——那三十秒之後的十二年",
-        "views": 147,
-        "users": 134,
-        "events": 1086
+        "views": 174,
+        "users": 159,
+        "events": 1274
       },
       {
         "path": "/nature/黑冠麻鷺/",
         "title": "黑冠麻鷺：賞鳥者的夢幻物種，校園裡的大笨鳥、地瓜鳥",
-        "views": 143,
-        "users": 134,
-        "events": 957
-      },
-      {
-        "path": "/technology/數位身分證與數位政府/",
-        "title": "數位身分證與數位政府",
-        "views": 131,
-        "users": 120,
-        "events": 918
+        "views": 164,
+        "users": 155,
+        "events": 1090
       },
       {
         "path": "/people/沈伯洋/",
         "title": "沈伯洋：他研究中國認知戰，後來被中國公安立案偵查",
-        "views": 122,
-        "users": 72,
-        "events": 591
+        "views": 126,
+        "users": 76,
+        "events": 626
       },
       {
         "path": "/history/大罷免/",
         "title": "大罷免：三十三案全數未過的史上最大罷免潮，量出台灣民主的每一道刻度",
-        "views": 108,
-        "users": 90,
-        "events": 671
+        "views": 123,
+        "users": 105,
+        "events": 763
+      },
+      {
+        "path": "/people/蔡英文/",
+        "title": "蔡英文：從敗選之夜到 817 萬票，安靜走過總統八年",
+        "views": 117,
+        "users": 110,
+        "events": 797
       },
       {
         "path": "/people/徐巧芯/",
         "title": "徐巧芯：從早餐店女兒到「8000 億軍購」立委的流量年輕化",
-        "views": 102,
-        "users": 89,
-        "events": 672
+        "views": 106,
+        "users": 96,
+        "events": 703
+      },
+      {
+        "path": "/technology/數位身分證與數位政府/",
+        "title": "數位身分證與數位政府",
+        "views": 94,
+        "users": 91,
+        "events": 668
       },
       {
         "path": "/ko/lifestyle/nightlife-and-ktv-culture/",
         "title": "밤문화와 KTV 문화",
-        "views": 88,
-        "users": 79,
-        "events": 513
+        "views": 92,
+        "users": 83,
+        "events": 517
       },
       {
-        "path": "/people/張峻/",
-        "title": "張峻：從光復鄉議員到花蓮議長，地方權力與個人爭議交會的政治路徑",
-        "views": 80,
-        "users": 72,
-        "events": 518
+        "path": "/geography/用數據看台灣22縣市/",
+        "title": "用數據看台灣 22 縣市：最擠和最空差 151 倍，老人和小孩從一比一到將近三比一",
+        "views": 85,
+        "users": 78,
+        "events": 617
+      },
+      {
+        "path": "/people/陳致中/",
+        "title": "陳致中：三次被選進高雄市議會，兩次的任期結束在法條裡",
+        "views": 85,
+        "users": 82,
+        "events": 511
+      },
+      {
+        "path": "/people/傅崐萁/",
+        "title": "傅崐萁：從後山「花蓮王」到國會「總召」的權力螺旋",
+        "views": 83,
+        "users": 78,
+        "events": 556
+      },
+      {
+        "path": "/people/賴瑞隆/",
+        "title": "賴瑞隆：從高雄市府到立法院的政治人物",
+        "views": 76,
+        "users": 67,
+        "events": 448
       },
       {
         "path": "/people/三毛/",
         "title": "三毛：把逃離寫成自由的人",
-        "views": 78,
-        "users": 75,
-        "events": 578
+        "views": 75,
+        "users": 73,
+        "events": 584
+      },
+      {
+        "path": "/people/魏哲家/",
+        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
+        "views": 73,
+        "users": 72,
+        "events": 504
       },
       {
         "path": "/people/陳樹菊/",
         "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
         "views": 72,
         "users": 62,
-        "events": 531
-      },
-      {
-        "path": "/people/魏哲家/",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "views": 71,
-        "users": 70,
-        "events": 487
-      },
-      {
-        "path": "/people/凹與山/",
-        "title": "凹與山：兩個科技業上班族用合成器做出她們在辦公室不能說的事",
-        "views": 67,
-        "users": 66,
-        "events": 493
-      },
-      {
-        "path": "/geography/用數據看台灣22縣市/",
-        "title": "用數據看台灣 22 縣市：最擠和最空差 151 倍，老人和小孩從一比一到將近三比一",
-        "views": 62,
-        "users": 57,
-        "events": 473
-      },
-      {
-        "path": "/people/陳映真/",
-        "title": "陳映真：從竹南到北京的統派文學良心",
-        "views": 59,
-        "users": 53,
-        "events": 406
+        "events": 517
       },
       {
         "path": "/people/蔣萬安/",
         "title": "蔣萬安：律師出身的台北市長，第一次以現任身分求連任",
-        "views": 58,
-        "users": 53,
-        "events": 273
+        "views": 67,
+        "users": 59,
+        "events": 317
       },
       {
-        "path": "/people/賴瑞隆/",
-        "title": "賴瑞隆：從高雄市府到立法院的政治人物",
-        "views": 58,
-        "users": 52,
-        "events": 341
-      },
-      {
-        "path": "/society/黑熊學院/",
-        "title": "黑熊學院：一所希望有一天自己不必存在的民防學校",
-        "views": 58,
-        "users": 57,
-        "events": 378
-      },
-      {
-        "path": "/people/傅崐萁/",
-        "title": "傅崐萁：從後山「花蓮王」到國會「總召」的權力螺旋",
-        "views": 55,
-        "users": 51,
-        "events": 385
-      },
-      {
-        "path": "/technology/雪山隧道/",
-        "title": "雪山隧道：從「不可能的任務」到台灣工程血淚奇蹟",
-        "views": 55,
-        "users": 53,
-        "events": 411
+        "path": "/people/陳映真/",
+        "title": "陳映真：從竹南到北京的統派文學良心",
+        "views": 66,
+        "users": 59,
+        "events": 441
       }
     ],
     "byLang": {
       "zh-TW": {
-        "views": 116262,
-        "users": 103785,
-        "sessions": 114995,
-        "avgEngagementSeconds": 167.5,
-        "pageCount": 3660
+        "views": 122968,
+        "users": 108361,
+        "sessions": 120358,
+        "avgEngagementSeconds": 173.5,
+        "pageCount": 3659
       },
       "en": {
-        "views": 19752,
-        "users": 16642,
-        "sessions": 19112,
-        "avgEngagementSeconds": 207.8,
-        "pageCount": 1517
+        "views": 21131,
+        "users": 17616,
+        "sessions": 20218,
+        "avgEngagementSeconds": 202.2,
+        "pageCount": 1525
       },
       "ja": {
-        "views": 10145,
-        "users": 8546,
-        "sessions": 9687,
-        "avgEngagementSeconds": 227.7,
-        "pageCount": 1100
+        "views": 11241,
+        "users": 9109,
+        "sessions": 10369,
+        "avgEngagementSeconds": 228.4,
+        "pageCount": 1109
       },
       "ko": {
-        "views": 2425,
-        "users": 2119,
-        "sessions": 2301,
-        "avgEngagementSeconds": 151.9,
-        "pageCount": 673
+        "views": 2508,
+        "users": 2183,
+        "sessions": 2369,
+        "avgEngagementSeconds": 150.6,
+        "pageCount": 679
       },
       "es": {
-        "views": 2409,
-        "users": 2147,
-        "sessions": 2367,
-        "avgEngagementSeconds": 156.2,
-        "pageCount": 723
+        "views": 2425,
+        "users": 2164,
+        "sessions": 2384,
+        "avgEngagementSeconds": 155.1,
+        "pageCount": 725
       },
       "fr": {
-        "views": 2693,
-        "users": 2487,
-        "sessions": 2676,
-        "avgEngagementSeconds": 121.6,
-        "pageCount": 706
+        "views": 2724,
+        "users": 2509,
+        "sessions": 2698,
+        "avgEngagementSeconds": 117.8,
+        "pageCount": 705
       },
       "vi": {
-        "views": 24115,
-        "users": 25518,
-        "sessions": 25733,
-        "avgEngagementSeconds": 17.7,
+        "views": 24021,
+        "users": 25341,
+        "sessions": 25571,
+        "avgEngagementSeconds": 18.8,
         "pageCount": 1234
       },
       "id": {
-        "views": 7119,
-        "users": 7201,
-        "sessions": 7444,
-        "avgEngagementSeconds": 27.4,
-        "pageCount": 1002
+        "views": 6639,
+        "users": 6669,
+        "sessions": 6909,
+        "avgEngagementSeconds": 30.4,
+        "pageCount": 1005
       },
       "pt": {
-        "views": 938,
-        "users": 869,
-        "sessions": 946,
-        "avgEngagementSeconds": 110.1,
-        "pageCount": 498
+        "views": 963,
+        "users": 893,
+        "sessions": 971,
+        "avgEngagementSeconds": 109.6,
+        "pageCount": 500
       },
       "hi": {
-        "views": 681,
-        "users": 678,
-        "sessions": 680,
-        "avgEngagementSeconds": 10.5,
-        "pageCount": 386
+        "views": 690,
+        "users": 687,
+        "sessions": 689,
+        "avgEngagementSeconds": 10.6,
+        "pageCount": 387
       },
       "ar": {
-        "views": 815,
-        "users": 717,
-        "sessions": 733,
-        "avgEngagementSeconds": 89.4,
+        "views": 833,
+        "users": 732,
+        "sessions": 748,
+        "avgEngagementSeconds": 53.2,
         "pageCount": 375
       },
       "ru": {
-        "views": 12279,
-        "users": 13140,
-        "sessions": 13210,
-        "avgEngagementSeconds": 10.7,
-        "pageCount": 969
+        "views": 11616,
+        "users": 12394,
+        "sessions": 12467,
+        "avgEngagementSeconds": 11.0,
+        "pageCount": 970
       },
       "de": {
-        "views": 1994,
-        "users": 1765,
-        "sessions": 1971,
-        "avgEngagementSeconds": 222.1,
-        "pageCount": 604
+        "views": 2001,
+        "users": 1770,
+        "sessions": 1973,
+        "avgEngagementSeconds": 224.7,
+        "pageCount": 601
       }
     },
     "byLangSource": "by_lang_pages"
   },
   "searchConsole24h": {
-    "label": "2026-11-26 (24h)",
-    "startDate": "2026-11-26",
-    "endDate": "2026-11-26",
+    "label": "2026-11-27 (24h)",
+    "startDate": "2026-11-27",
+    "endDate": "2026-11-27",
     "days": 1,
     "totals": {
-      "clicks": 2704,
-      "impressions": 278925,
-      "ctr": 0.97,
-      "position": 7.5,
-      "brandClicks": 8,
-      "brandImpressions": 11,
-      "nonBrandClicks": 1100,
-      "nonBrandImpressions": 40926
+      "clicks": 3694,
+      "impressions": 317407,
+      "ctr": 1.16,
+      "position": 6.97,
+      "brandClicks": 1,
+      "brandImpressions": 1,
+      "nonBrandClicks": 1534,
+      "nonBrandImpressions": 49450
     },
     "topQueries": [
       {
-        "query": "各縣市長候選人",
-        "clicks": 48,
-        "impressions": 337,
-        "ctr": 14.24,
-        "position": 1.99
-      },
-      {
-        "query": "太陽花學運",
-        "clicks": 39,
-        "impressions": 4660,
-        "ctr": 0.84,
-        "position": 8.06
-      },
-      {
         "query": "候選人名單",
-        "clicks": 34,
-        "impressions": 148,
-        "ctr": 22.97,
-        "position": 1.75
+        "clicks": 117,
+        "impressions": 511,
+        "ctr": 22.9,
+        "position": 1.86
       },
       {
-        "query": "市長候選人",
-        "clicks": 23,
-        "impressions": 473,
-        "ctr": 4.86,
-        "position": 1.65
-      },
-      {
-        "query": "台湾選挙 2026",
-        "clicks": 17,
-        "impressions": 122,
-        "ctr": 13.93,
-        "position": 3.52
+        "query": "各縣市長候選人",
+        "clicks": 51,
+        "impressions": 672,
+        "ctr": 7.59,
+        "position": 1.79
       },
       {
         "query": "taiwan election 2026",
-        "clicks": 16,
-        "impressions": 806,
-        "ctr": 1.99,
-        "position": 8.37
-      },
-      {
-        "query": "thẩm bá dương",
-        "clicks": 13,
-        "impressions": 83,
-        "ctr": 15.66,
-        "position": 2.63
-      },
-      {
-        "query": "台灣存檔",
-        "clicks": 13,
-        "impressions": 4892,
-        "ctr": 0.27,
-        "position": 7.7
-      },
-      {
-        "query": "各縣市市長候選人",
-        "clicks": 11,
-        "impressions": 100,
-        "ctr": 11.0,
-        "position": 2.12
+        "clicks": 35,
+        "impressions": 2658,
+        "ctr": 1.32,
+        "position": 9.24
       },
       {
         "query": "選舉人名冊",
-        "clicks": 11,
-        "impressions": 136,
-        "ctr": 8.09,
-        "position": 4.15
+        "clicks": 20,
+        "impressions": 539,
+        "ctr": 3.71,
+        "position": 4.93
+      },
+      {
+        "query": "太陽花學運",
+        "clicks": 16,
+        "impressions": 2386,
+        "ctr": 0.67,
+        "position": 7.88
       },
       {
         "query": "選舉名單",
-        "clicks": 10,
-        "impressions": 76,
-        "ctr": 13.16,
-        "position": 1.99
+        "clicks": 16,
+        "impressions": 205,
+        "ctr": 7.8,
+        "position": 2.44
       },
       {
-        "query": "台湾 選挙 2026",
-        "clicks": 9,
-        "impressions": 78,
-        "ctr": 11.54,
-        "position": 3.35
-      },
-      {
-        "query": "施明德",
-        "clicks": 9,
-        "impressions": 390,
-        "ctr": 2.31,
-        "position": 5.29
-      },
-      {
-        "query": "縣市長候選人",
-        "clicks": 8,
-        "impressions": 50,
-        "ctr": 16.0,
-        "position": 1.74
-      },
-      {
-        "query": "全台候選人",
-        "clicks": 7,
-        "impressions": 21,
-        "ctr": 33.33,
-        "position": 1.81
+        "query": "台湾 選挙",
+        "clicks": 15,
+        "impressions": 322,
+        "ctr": 4.66,
+        "position": 8.38
       },
       {
         "query": "各縣市候選人",
-        "clicks": 7,
-        "impressions": 56,
-        "ctr": 12.5,
-        "position": 1.46
+        "clicks": 14,
+        "impressions": 139,
+        "ctr": 10.07,
+        "position": 1.76
       },
       {
-        "query": "王永慶",
-        "clicks": 7,
-        "impressions": 276,
-        "ctr": 2.54,
-        "position": 1.39
+        "query": "各縣市市長候選人",
+        "clicks": 14,
+        "impressions": 197,
+        "ctr": 7.11,
+        "position": 3.06
       },
       {
-        "query": "2026選舉候選人",
-        "clicks": 6,
-        "impressions": 28,
-        "ctr": 21.43,
-        "position": 4.25
+        "query": "黑冠麻鷺",
+        "clicks": 14,
+        "impressions": 906,
+        "ctr": 1.55,
+        "position": 3.14
       },
       {
-        "query": "全台市長候選人",
-        "clicks": 6,
-        "impressions": 31,
-        "ctr": 19.35,
-        "position": 1.58
+        "query": "2026選舉名單",
+        "clicks": 12,
+        "impressions": 41,
+        "ctr": 29.27,
+        "position": 1.51
+      },
+      {
+        "query": "台湾 選挙 2026",
+        "clicks": 12,
+        "impressions": 168,
+        "ctr": 7.14,
+        "position": 6.99
+      },
+      {
+        "query": "台湾選挙 2026",
+        "clicks": 12,
+        "impressions": 434,
+        "ctr": 2.76,
+        "position": 7.0
+      },
+      {
+        "query": "選舉候選人",
+        "clicks": 12,
+        "impressions": 164,
+        "ctr": 7.32,
+        "position": 8.76
+      },
+      {
+        "query": "2026縣市長候選人",
+        "clicks": 10,
+        "impressions": 54,
+        "ctr": 18.52,
+        "position": 2
+      },
+      {
+        "query": "thẩm bá dương",
+        "clicks": 10,
+        "impressions": 149,
+        "ctr": 6.71,
+        "position": 3.38
+      },
+      {
+        "query": "選舉候選人名單",
+        "clicks": 10,
+        "impressions": 34,
+        "ctr": 29.41,
+        "position": 1.12
+      },
+      {
+        "query": "2026 taiwanese local elections results",
+        "clicks": 9,
+        "impressions": 252,
+        "ctr": 3.57,
+        "position": 7.28
+      },
+      {
+        "query": "data taiwan",
+        "clicks": 9,
+        "impressions": 48,
+        "ctr": 18.75,
+        "position": 14.15
       },
       {
         "query": "吃瓜",
-        "clicks": 6,
-        "impressions": 8255,
-        "ctr": 0.07,
-        "position": 5.17
+        "clicks": 9,
+        "impressions": 9833,
+        "ctr": 0.09,
+        "position": 5.36
       }
     ],
     "opportunities": [
       {
-        "query": "ase group",
+        "query": "2026 taipei mayoral election",
         "clicks": 0,
-        "impressions": 869,
-        "position": 7.17
+        "impressions": 55,
+        "position": 8.36
       },
       {
-        "query": "aiyu jelly",
-        "clicks": 0,
-        "impressions": 172,
-        "position": 5.95
-      },
-      {
-        "query": "2026 taiwanese local elections dates",
-        "clicks": 0,
-        "impressions": 106,
-        "position": 4.75
-      },
-      {
-        "query": "apple sidra",
-        "clicks": 0,
-        "impressions": 61,
-        "position": 8.21
-      },
-      {
-        "query": "2026 taipei mayoral election dates",
+        "query": "2026年中華民國地方公職人員選舉投票結果",
         "clicks": 0,
         "impressions": 53,
-        "position": 6.08
+        "position": 8.13
       },
       {
-        "query": "architaiwan",
+        "query": "2026年中华民国地方公职人员选举投票站",
+        "clicks": 0,
+        "impressions": 51,
+        "position": 5.35
+      },
+      {
+        "query": "2026年中華民國地方公職人員選舉的投票所",
         "clicks": 0,
         "impressions": 45,
-        "position": 6.11
+        "position": 7.93
+      },
+      {
+        "query": "2026年中华民国地方公职人员选举的投票方式",
+        "clicks": 0,
+        "impressions": 37,
+        "position": 5.41
+      },
+      {
+        "query": "9合一選舉 2026",
+        "clicks": 0,
+        "impressions": 37,
+        "position": 3
       },
       {
         "query": "4i 意思",
         "clicks": 0,
-        "impressions": 43,
-        "position": 8.91
+        "impressions": 35,
+        "position": 7.97
       },
       {
-        "query": "asus company belongs to which country",
-        "clicks": 0,
-        "impressions": 36,
-        "position": 7.67
-      },
-      {
-        "query": "2026 taiwanese local elections",
+        "query": "2026 taipei mayoral election how to register to vote",
         "clicks": 0,
         "impressions": 31,
-        "position": 5.48
+        "position": 2.52
       },
       {
-        "query": "2026年中華民國地方公職人員選舉的投票方式",
+        "query": "2026年中华民国地方公职人员选举日期",
         "clicks": 0,
-        "impressions": 31,
-        "position": 8.48
+        "impressions": 29,
+        "position": 8.03
+      },
+      {
+        "query": "2026 taipei city local election dates",
+        "clicks": 0,
+        "impressions": 26,
+        "position": 5.65
       }
     ]
   },
@@ -744,692 +744,777 @@
     }
   ],
   "searchConsole7d": {
-    "label": "2026-11-20 to 2026-11-26 (7d)",
-    "startDate": "2026-11-20",
-    "endDate": "2026-11-26",
+    "label": "2026-11-21 to 2026-11-27 (7d)",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-27",
     "days": 7,
     "totals": {
-      "clicks": 14559,
-      "impressions": 1670883,
-      "ctr": 0.87
+      "clicks": 16643,
+      "impressions": 1779510,
+      "ctr": 0.94
     },
     "brandBreakdown": {
       "brand": {
-        "clicks": 25,
-        "impressions": 191,
-        "ctr": 13.09
+        "clicks": 24,
+        "impressions": 197,
+        "ctr": 12.18
       },
       "nonBrand": {
-        "clicks": 5098,
-        "impressions": 914959,
-        "ctr": 0.56
+        "clicks": 6100,
+        "impressions": 956338,
+        "ctr": 0.64
       },
       "note": "Brand = queries containing 'taiwan.md' / 'taiwan md' / exact 'md' / 'taiwandotmd'. Total CTR aggregates both; brand CTR is usually 60-80%, nonBrand CTR reflects true external discoverability."
     },
     "topQueries": [
       {
-        "query": "各縣市長候選人",
-        "clicks": 96,
-        "impressions": 970,
-        "ctr": 9.9,
+        "query": "候選人名單",
+        "clicks": 191,
+        "impressions": 957,
+        "ctr": 19.96,
         "position": 1.8
       },
       {
-        "query": "候選人名單",
-        "clicks": 80,
-        "impressions": 474,
-        "ctr": 16.88,
-        "position": 1.65
-      },
-      {
-        "query": "太陽花學運",
-        "clicks": 56,
-        "impressions": 7311,
-        "ctr": 0.77,
-        "position": 8.15
-      },
-      {
-        "query": "台湾選挙 2026",
-        "clicks": 55,
-        "impressions": 344,
-        "ctr": 15.99,
-        "position": 2.73
-      },
-      {
-        "query": "台湾 選挙 2026",
-        "clicks": 51,
-        "impressions": 343,
-        "ctr": 14.87,
-        "position": 2.51
-      },
-      {
-        "query": "台灣存檔",
-        "clicks": 49,
-        "impressions": 8841,
-        "ctr": 0.55,
-        "position": 6.59
-      },
-      {
-        "query": "市長候選人",
-        "clicks": 44,
-        "impressions": 1086,
-        "ctr": 4.05,
-        "position": 2.04
+        "query": "各縣市長候選人",
+        "clicks": 132,
+        "impressions": 1558,
+        "ctr": 8.47,
+        "position": 1.81
       },
       {
         "query": "taiwan election 2026",
-        "clicks": 42,
-        "impressions": 2986,
-        "ctr": 1.41,
-        "position": 7.95
+        "clicks": 73,
+        "impressions": 5381,
+        "ctr": 1.36,
+        "position": 8.64
+      },
+      {
+        "query": "太陽花學運",
+        "clicks": 72,
+        "impressions": 9680,
+        "ctr": 0.74,
+        "position": 8.08
+      },
+      {
+        "query": "台湾選挙 2026",
+        "clicks": 63,
+        "impressions": 758,
+        "ctr": 8.31,
+        "position": 5.2
+      },
+      {
+        "query": "台湾 選挙 2026",
+        "clicks": 59,
+        "impressions": 493,
+        "ctr": 11.97,
+        "position": 4.06
+      },
+      {
+        "query": "台灣存檔",
+        "clicks": 50,
+        "impressions": 10284,
+        "ctr": 0.49,
+        "position": 6.95
+      },
+      {
+        "query": "市長候選人",
+        "clicks": 50,
+        "impressions": 1306,
+        "ctr": 3.83,
+        "position": 2.37
+      },
+      {
+        "query": "選舉人名冊",
+        "clicks": 46,
+        "impressions": 918,
+        "ctr": 5.01,
+        "position": 4.5
       },
       {
         "query": "台灣地圖",
-        "clicks": 42,
-        "impressions": 8510,
-        "ctr": 0.49,
-        "position": 3.84
+        "clicks": 41,
+        "impressions": 8949,
+        "ctr": 0.46,
+        "position": 3.98
       },
       {
         "query": "台灣歷史",
         "clicks": 41,
-        "impressions": 550,
-        "ctr": 7.45,
-        "position": 2.72
-      },
-      {
-        "query": "凹與山",
-        "clicks": 33,
-        "impressions": 261,
-        "ctr": 12.64,
-        "position": 5.05
+        "impressions": 609,
+        "ctr": 6.73,
+        "position": 2.82
       },
       {
         "query": "吃瓜",
-        "clicks": 33,
-        "impressions": 41623,
-        "ctr": 0.08,
-        "position": 5.47
+        "clicks": 41,
+        "impressions": 46755,
+        "ctr": 0.09,
+        "position": 5.4
       },
       {
-        "query": "大陸用語轉換器",
-        "clicks": 33,
-        "impressions": 80,
-        "ctr": 41.25,
-        "position": 1.07
-      },
-      {
-        "query": "三毛",
-        "clicks": 32,
-        "impressions": 3189,
-        "ctr": 1.0,
-        "position": 3.18
-      },
-      {
-        "query": "選舉公報什麼時候發",
-        "clicks": 30,
-        "impressions": 1960,
-        "ctr": 1.53,
-        "position": 6.46
-      },
-      {
-        "query": "陳映真",
-        "clicks": 29,
-        "impressions": 573,
-        "ctr": 5.06,
-        "position": 2.05
-      },
-      {
-        "query": "小虎隊",
-        "clicks": 28,
-        "impressions": 1046,
-        "ctr": 2.68,
-        "position": 1.07
-      },
-      {
-        "query": "選舉人名冊",
-        "clicks": 27,
-        "impressions": 385,
-        "ctr": 7.01,
-        "position": 3.85
+        "query": "選舉名單",
+        "clicks": 37,
+        "impressions": 408,
+        "ctr": 9.07,
+        "position": 2.85
       },
       {
         "query": "thẩm bá dương",
-        "clicks": 24,
-        "impressions": 232,
-        "ctr": 10.34,
-        "position": 2.5
+        "clicks": 34,
+        "impressions": 390,
+        "ctr": 8.72,
+        "position": 2.87
       },
       {
-        "query": "數位身分證",
-        "clicks": 24,
-        "impressions": 2336,
-        "ctr": 1.03,
-        "position": 6.74
+        "query": "凹與山",
+        "clicks": 31,
+        "impressions": 236,
+        "ctr": 13.14,
+        "position": 5.04
+      },
+      {
+        "query": "三毛",
+        "clicks": 29,
+        "impressions": 3095,
+        "ctr": 0.94,
+        "position": 3.36
+      },
+      {
+        "query": "各縣市市長候選人",
+        "clicks": 29,
+        "impressions": 401,
+        "ctr": 7.23,
+        "position": 2.81
+      },
+      {
+        "query": "施明德",
+        "clicks": 29,
+        "impressions": 2489,
+        "ctr": 1.17,
+        "position": 6.45
+      },
+      {
+        "query": "2026選舉名單",
+        "clicks": 28,
+        "impressions": 109,
+        "ctr": 25.69,
+        "position": 1.61
+      },
+      {
+        "query": "各縣市候選人",
+        "clicks": 28,
+        "impressions": 310,
+        "ctr": 9.03,
+        "position": 1.73
       }
     ],
     "opportunities": [
       {
         "query": "kaohsiung incident",
         "clicks": 0,
-        "impressions": 17477,
-        "position": 8.38
+        "impressions": 20072,
+        "position": 8.41
       },
       {
         "query": "taiwanese diaspora",
         "clicks": 0,
-        "impressions": 14815,
-        "position": 4.88
+        "impressions": 16392,
+        "position": 4.82
       },
       {
         "query": "pixnet digital media",
         "clicks": 0,
-        "impressions": 12066,
-        "position": 1.86
+        "impressions": 12211,
+        "position": 1.91
       },
       {
         "query": "pixnet digital media corporation",
         "clicks": 0,
-        "impressions": 11886,
-        "position": 1.96
+        "impressions": 11906,
+        "position": 2.05
       },
       {
         "query": "pixnet blog",
         "clicks": 0,
-        "impressions": 9015,
-        "position": 1.87
-      },
-      {
-        "query": "奇摩",
-        "clicks": 0,
-        "impressions": 6447,
-        "position": 3.07
+        "impressions": 8974,
+        "position": 1.88
       },
       {
         "query": "zhongli district",
         "clicks": 0,
-        "impressions": 4656,
-        "position": 12.2
+        "impressions": 6210,
+        "position": 11.98
       },
       {
         "query": "ase group",
         "clicks": 0,
-        "impressions": 4344,
-        "position": 7.17
+        "impressions": 5040,
+        "position": 7.26
       },
       {
         "query": "compal electronics",
         "clicks": 0,
-        "impressions": 3374,
-        "position": 6.22
+        "impressions": 3890,
+        "position": 6.17
       },
       {
         "query": "nymphia wind",
         "clicks": 0,
-        "impressions": 3121,
-        "position": 10.9
+        "impressions": 3752,
+        "position": 10.82
+      },
+      {
+        "query": "typhoon morakot",
+        "clicks": 0,
+        "impressions": 3566,
+        "position": 6.45
       }
     ],
     "wordCloud": [
       {
         "query": "pixnet",
-        "impressions": 286248,
+        "impressions": 278874,
         "clicks": 1
       },
       {
         "query": "吃瓜",
-        "impressions": 41623,
-        "clicks": 33
+        "impressions": 46755,
+        "clicks": 41
       },
       {
         "query": "kaohsiung incident",
-        "impressions": 17477,
+        "impressions": 20072,
         "clicks": 0
       },
       {
         "query": "taiwanese diaspora",
-        "impressions": 14815,
+        "impressions": 16392,
         "clicks": 0
       },
       {
         "query": "pixnet digital media",
-        "impressions": 12066,
+        "impressions": 12211,
         "clicks": 0
       },
       {
         "query": "pixnet digital media corporation",
-        "impressions": 11886,
-        "clicks": 0
-      },
-      {
-        "query": "pixnet blog",
-        "impressions": 9015,
+        "impressions": 11906,
         "clicks": 0
       },
       {
         "query": "台灣存檔",
-        "impressions": 8841,
-        "clicks": 49
-      },
-      {
-        "query": "台灣地圖",
-        "impressions": 8510,
-        "clicks": 42
+        "impressions": 10284,
+        "clicks": 50
       },
       {
         "query": "太陽花學運",
-        "impressions": 7311,
-        "clicks": 56
+        "impressions": 9680,
+        "clicks": 72
+      },
+      {
+        "query": "pixnet blog",
+        "impressions": 8974,
+        "clicks": 0
+      },
+      {
+        "query": "台灣地圖",
+        "impressions": 8949,
+        "clicks": 41
       },
       {
         "query": "林青霞",
-        "impressions": 7297,
-        "clicks": 16
+        "impressions": 7143,
+        "clicks": 17
       },
       {
         "query": "陳菊",
-        "impressions": 6962,
-        "clicks": 16
+        "impressions": 6428,
+        "clicks": 15
       },
       {
-        "query": "奇摩",
-        "impressions": 6447,
+        "query": "zhongli district",
+        "impressions": 6210,
         "clicks": 0
       },
       {
         "query": "油管",
-        "impressions": 6391,
+        "impressions": 6173,
         "clicks": 8
       },
       {
+        "query": "taiwan election 2026",
+        "impressions": 5381,
+        "clicks": 73
+      },
+      {
         "query": "魏哲家",
-        "impressions": 5420,
+        "impressions": 5101,
         "clicks": 17
       },
       {
-        "query": "zhongli district",
-        "impressions": 4656,
+        "query": "ase group",
+        "impressions": 5040,
         "clicks": 0
       },
       {
-        "query": "ase group",
-        "impressions": 4344,
+        "query": "張峻",
+        "impressions": 4575,
+        "clicks": 18
+      },
+      {
+        "query": "豬哥亮",
+        "impressions": 4472,
+        "clicks": 3
+      },
+      {
+        "query": "compal electronics",
+        "impressions": 3890,
         "clicks": 0
       },
       {
         "query": "張艾嘉",
-        "impressions": 4143,
-        "clicks": 16
-      },
-      {
-        "query": "豬哥亮",
-        "impressions": 4143,
-        "clicks": 4
-      },
-      {
-        "query": "compal electronics",
-        "impressions": 3374,
-        "clicks": 0
-      },
-      {
-        "query": "三毛",
-        "impressions": 3189,
-        "clicks": 32
-      },
-      {
-        "query": "桂綸鎂",
-        "impressions": 3175,
-        "clicks": 1
+        "impressions": 3877,
+        "clicks": 13
       },
       {
         "query": "nymphia wind",
-        "impressions": 3121,
+        "impressions": 3752,
         "clicks": 0
       },
       {
         "query": "typhoon morakot",
-        "impressions": 3012,
+        "impressions": 3566,
         "clicks": 0
       },
       {
-        "query": "taiwan election 2026",
-        "impressions": 2986,
-        "clicks": 42
+        "query": "miaoli county",
+        "impressions": 3439,
+        "clicks": 0
       },
       {
-        "query": "大腸包小腸",
-        "impressions": 2964,
-        "clicks": 2
+        "query": "奇摩",
+        "impressions": 3401,
+        "clicks": 0
+      },
+      {
+        "query": "黑冠麻鷺",
+        "impressions": 3150,
+        "clicks": 25
       },
       {
         "query": "fb",
-        "impressions": 2880,
+        "impressions": 3101,
+        "clicks": 0
+      },
+      {
+        "query": "三毛",
+        "impressions": 3095,
+        "clicks": 29
+      },
+      {
+        "query": "jam hsiao",
+        "impressions": 2889,
         "clicks": 0
       },
       {
         "query": "頭像",
-        "impressions": 2763,
+        "impressions": 2886,
         "clicks": 2
-      },
-      {
-        "query": "池上便當",
-        "impressions": 2739,
-        "clicks": 1
-      },
-      {
-        "query": "蔡健雅",
-        "impressions": 2717,
-        "clicks": 15
-      },
-      {
-        "query": "miaoli county",
-        "impressions": 2671,
-        "clicks": 0
       },
       {
         "query": "侯孝賢",
-        "impressions": 2592,
+        "impressions": 2722,
         "clicks": 0
       },
       {
-        "query": "steve chen",
-        "impressions": 2525,
-        "clicks": 1
+        "query": "大腸包小腸",
+        "impressions": 2697,
+        "clicks": 3
       },
       {
-        "query": "張峻",
-        "impressions": 2515,
-        "clicks": 12
-      },
-      {
-        "query": "黑冠麻鷺",
-        "impressions": 2484,
-        "clicks": 11
-      },
-      {
-        "query": "聶永真",
-        "impressions": 2421,
-        "clicks": 8
-      },
-      {
-        "query": "數位身分證",
-        "impressions": 2336,
-        "clicks": 24
-      },
-      {
-        "query": "王永慶",
-        "impressions": 2174,
-        "clicks": 24
-      },
-      {
-        "query": "施明德",
-        "impressions": 2153,
-        "clicks": 23
-      },
-      {
-        "query": "侯孝贤",
-        "impressions": 2133,
-        "clicks": 1
-      },
-      {
-        "query": "jam hsiao",
-        "impressions": 2051,
-        "clicks": 0
-      },
-      {
-        "query": "hakka cuisine",
-        "impressions": 2019,
-        "clicks": 0
-      },
-      {
-        "query": "選舉公報什麼時候發",
-        "impressions": 1960,
-        "clicks": 30
-      },
-      {
-        "query": "morris chang",
-        "impressions": 1924,
-        "clicks": 2
-      },
-      {
-        "query": "車輪餅",
-        "impressions": 1916,
-        "clicks": 1
-      },
-      {
-        "query": "林義雄",
-        "impressions": 1888,
+        "query": "蔡健雅",
+        "impressions": 2649,
         "clicks": 17
       },
       {
+        "query": "池上便當",
+        "impressions": 2635,
+        "clicks": 1
+      },
+      {
+        "query": "steve chen",
+        "impressions": 2554,
+        "clicks": 2
+      },
+      {
+        "query": "聶永真",
+        "impressions": 2510,
+        "clicks": 8
+      },
+      {
+        "query": "施明德",
+        "impressions": 2489,
+        "clicks": 29
+      },
+      {
+        "query": "hakka cuisine",
+        "impressions": 2283,
+        "clicks": 0
+      },
+      {
+        "query": "林義雄",
+        "impressions": 2248,
+        "clicks": 20
+      },
+      {
+        "query": "侯孝贤",
+        "impressions": 2206,
+        "clicks": 1
+      },
+      {
+        "query": "林昶佐",
+        "impressions": 2154,
+        "clicks": 7
+      },
+      {
+        "query": "王永慶",
+        "impressions": 2148,
+        "clicks": 25
+      },
+      {
+        "query": "陳菊現況",
+        "impressions": 2088,
+        "clicks": 3
+      },
+      {
         "query": "地瓜鳥",
-        "impressions": 1795,
-        "clicks": 14
+        "impressions": 2027,
+        "clicks": 17
+      },
+      {
+        "query": "桂綸鎂",
+        "impressions": 2025,
+        "clicks": 1
+      },
+      {
+        "query": "morris chang",
+        "impressions": 1988,
+        "clicks": 2
       },
       {
         "query": "cram school",
-        "impressions": 1786,
+        "impressions": 1945,
         "clicks": 0
       },
       {
         "query": "tưởng giới thạch",
-        "impressions": 1767,
-        "clicks": 5
-      },
-      {
-        "query": "范曉萱",
-        "impressions": 1717,
-        "clicks": 10
-      },
-      {
-        "query": "金城武 現在",
-        "impressions": 1545,
-        "clicks": 9
-      },
-      {
-        "query": "林昶佐",
-        "impressions": 1496,
-        "clicks": 3
-      },
-      {
-        "query": "chiang kai shek",
-        "impressions": 1495,
-        "clicks": 1
-      },
-      {
-        "query": "呂秀蓮",
-        "impressions": 1487,
-        "clicks": 2
-      },
-      {
-        "query": "hoàng nhân huân",
-        "impressions": 1481,
-        "clicks": 3
-      },
-      {
-        "query": "扎啤",
-        "impressions": 1441,
-        "clicks": 0
-      },
-      {
-        "query": "formosa",
-        "impressions": 1440,
-        "clicks": 0
-      },
-      {
-        "query": "大笨鳥",
-        "impressions": 1428,
-        "clicks": 7
-      },
-      {
-        "query": "太陽花",
-        "impressions": 1425,
-        "clicks": 2
-      },
-      {
-        "query": "沈文程",
-        "impressions": 1314,
-        "clicks": 4
-      },
-      {
-        "query": "pixnet app",
-        "impressions": 1314,
-        "clicks": 0
-      },
-      {
-        "query": "劉德音",
-        "impressions": 1293,
-        "clicks": 2
-      },
-      {
-        "query": "張雨生",
-        "impressions": 1268,
-        "clicks": 3
-      },
-      {
-        "query": "黄仁勋",
-        "impressions": 1246,
-        "clicks": 4
-      },
-      {
-        "query": "曹興誠",
-        "impressions": 1225,
-        "clicks": 11
-      },
-      {
-        "query": "林百里",
-        "impressions": 1223,
+        "impressions": 1941,
         "clicks": 6
       },
       {
-        "query": "牛逼",
-        "impressions": 1162,
-        "clicks": 5
-      },
-      {
-        "query": "蔡明亮",
-        "impressions": 1160,
+        "query": "車輪餅",
+        "impressions": 1933,
         "clicks": 1
       },
       {
-        "query": "gwei lun-mei",
-        "impressions": 1115,
+        "query": "謝新達",
+        "impressions": 1804,
         "clicks": 0
       },
       {
-        "query": "陳致中",
-        "impressions": 1094,
-        "clicks": 19
+        "query": "呂秀蓮",
+        "impressions": 1803,
+        "clicks": 1
       },
       {
-        "query": "台積電董事長",
-        "impressions": 1091,
+        "query": "太陽花",
+        "impressions": 1707,
+        "clicks": 2
+      },
+      {
+        "query": "chiang kai shek",
+        "impressions": 1598,
+        "clicks": 2
+      },
+      {
+        "query": "大笨鳥",
+        "impressions": 1576,
+        "clicks": 8
+      },
+      {
+        "query": "范曉萱",
+        "impressions": 1568,
         "clicks": 7
+      },
+      {
+        "query": "各縣市長候選人",
+        "impressions": 1558,
+        "clicks": 132
+      },
+      {
+        "query": "金城武 現在",
+        "impressions": 1494,
+        "clicks": 8
+      },
+      {
+        "query": "formosa",
+        "impressions": 1468,
+        "clicks": 0
+      },
+      {
+        "query": "扎啤",
+        "impressions": 1423,
+        "clicks": 0
+      },
+      {
+        "query": "推特",
+        "impressions": 1381,
+        "clicks": 0
+      },
+      {
+        "query": "張雨生",
+        "impressions": 1328,
+        "clicks": 3
+      },
+      {
+        "query": "hoàng nhân huân",
+        "impressions": 1327,
+        "clicks": 3
+      },
+      {
+        "query": "曹興誠",
+        "impressions": 1322,
+        "clicks": 13
+      },
+      {
+        "query": "劉德音",
+        "impressions": 1322,
+        "clicks": 2
       },
       {
         "query": "市長候選人",
-        "impressions": 1086,
-        "clicks": 44
+        "impressions": 1306,
+        "clicks": 50
+      },
+      {
+        "query": "陳致中",
+        "impressions": 1236,
+        "clicks": 23
+      },
+      {
+        "query": "謝欣達",
+        "impressions": 1221,
+        "clicks": 1
+      },
+      {
+        "query": "數位身分證",
+        "impressions": 1170,
+        "clicks": 12
+      },
+      {
+        "query": "gwei lun-mei",
+        "impressions": 1169,
+        "clicks": 0
+      },
+      {
+        "query": "蔡明亮",
+        "impressions": 1168,
+        "clicks": 1
+      },
+      {
+        "query": "黄仁勋",
+        "impressions": 1156,
+        "clicks": 4
+      },
+      {
+        "query": "牛逼",
+        "impressions": 1148,
+        "clicks": 5
       },
       {
         "query": "學測",
-        "impressions": 1079,
+        "impressions": 1138,
+        "clicks": 8
+      },
+      {
+        "query": "童子賢",
+        "impressions": 1120,
+        "clicks": 2
+      },
+      {
+        "query": "林百里",
+        "impressions": 1101,
+        "clicks": 6
+      },
+      {
+        "query": "太陽花運動",
+        "impressions": 1076,
         "clicks": 7
       },
       {
+        "query": "brigitte lin",
+        "impressions": 1069,
+        "clicks": 0
+      },
+      {
+        "query": "沈文程",
+        "impressions": 1068,
+        "clicks": 4
+      },
+      {
+        "query": "台積電董事長",
+        "impressions": 1062,
+        "clicks": 8
+      },
+      {
+        "query": "細思極恐",
+        "impressions": 1049,
+        "clicks": 5
+      },
+      {
         "query": "網路紅人",
-        "impressions": 1052,
+        "impressions": 1049,
         "clicks": 0
       },
       {
         "query": "小虎隊",
-        "impressions": 1046,
-        "clicks": 28
+        "impressions": 1026,
+        "clicks": 19
       },
       {
-        "query": "brigitte lin",
-        "impressions": 1043,
-        "clicks": 0
-      },
-      {
-        "query": "takeshi kaneshiro",
-        "impressions": 1022,
-        "clicks": 2
-      },
-      {
-        "query": "細思極恐",
-        "impressions": 1018,
+        "query": "馬英九",
+        "impressions": 999,
         "clicks": 5
       },
       {
-        "query": "各縣市長候選人",
-        "impressions": 970,
-        "clicks": 96
-      },
-      {
-        "query": "童子賢",
-        "impressions": 965,
+        "query": "takeshi kaneshiro",
+        "impressions": 975,
         "clicks": 2
       },
       {
-        "query": "尊",
-        "impressions": 932,
-        "clicks": 3
-      },
-      {
-        "query": "陳菊現況",
-        "impressions": 930,
-        "clicks": 2
-      },
-      {
-        "query": "lee ju eun",
-        "impressions": 919,
-        "clicks": 6
+        "query": "候選人名單",
+        "impressions": 957,
+        "clicks": 191
       },
       {
         "query": "陳樹菊",
-        "impressions": 864,
-        "clicks": 16
+        "impressions": 950,
+        "clicks": 15
+      },
+      {
+        "query": "地瓜球",
+        "impressions": 942,
+        "clicks": 2
       },
       {
         "query": "taiwan miracle",
-        "impressions": 851,
+        "impressions": 932,
+        "clicks": 0
+      },
+      {
+        "query": "陳士駿",
+        "impressions": 931,
+        "clicks": 7
+      },
+      {
+        "query": "選舉人名冊",
+        "impressions": 918,
+        "clicks": 46
+      },
+      {
+        "query": "選舉公報什麼時候發",
+        "impressions": 913,
+        "clicks": 15
+      },
+      {
+        "query": "扎啤意思",
+        "impressions": 884,
+        "clicks": 0
+      },
+      {
+        "query": "lee ju eun",
+        "impressions": 862,
+        "clicks": 5
+      },
+      {
+        "query": "魏如萱",
+        "impressions": 850,
+        "clicks": 3
+      },
+      {
+        "query": "尊",
+        "impressions": 849,
+        "clicks": 1
+      },
+      {
+        "query": "錫蘭",
+        "impressions": 843,
+        "clicks": 8
+      },
+      {
+        "query": "bannan line",
+        "impressions": 840,
         "clicks": 0
       },
       {
         "query": "4i 意思",
-        "impressions": 845,
+        "impressions": 837,
         "clicks": 0
       },
       {
-        "query": "馬英九",
-        "impressions": 832,
-        "clicks": 3
+        "query": "紀政",
+        "impressions": 831,
+        "clicks": 14
       },
       {
-        "query": "地瓜球",
-        "impressions": 822,
-        "clicks": 2
+        "query": "太陽花事件",
+        "impressions": 826,
+        "clicks": 11
       },
       {
-        "query": "阿神",
-        "impressions": 807,
-        "clicks": 0
-      },
-      {
-        "query": "situsar.wiki -jp300",
-        "impressions": 800,
-        "clicks": 6
-      },
-      {
-        "query": "莫那魯道",
-        "impressions": 792,
+        "query": "taiwan elections 2026",
+        "impressions": 818,
         "clicks": 5
       },
       {
-        "query": "bannan line",
-        "impressions": 791,
+        "query": "李昌鈺",
+        "impressions": 817,
+        "clicks": 1
+      },
+      {
+        "query": "阿神",
+        "impressions": 812,
         "clicks": 0
+      },
+      {
+        "query": "sanying line",
+        "impressions": 803,
+        "clicks": 0
+      },
+      {
+        "query": "莫那魯道",
+        "impressions": 799,
+        "clicks": 4
+      },
+      {
+        "query": "陳建年",
+        "impressions": 798,
+        "clicks": 1
+      },
+      {
+        "query": "鈕承澤",
+        "impressions": 797,
+        "clicks": 5
+      },
+      {
+        "query": "2026 taiwanese local elections dates",
+        "impressions": 769,
+        "clicks": 3
+      },
+      {
+        "query": "周蕙",
+        "impressions": 766,
+        "clicks": 7
       },
       {
         "query": "tsmc ceo",
@@ -1437,356 +1522,283 @@
         "clicks": 0
       },
       {
-        "query": "鈕承澤",
-        "impressions": 750,
-        "clicks": 5
+        "query": "台湾選挙 2026",
+        "impressions": 758,
+        "clicks": 63
       },
       {
-        "query": "謝欣達",
-        "impressions": 739,
-        "clicks": 1
+        "query": "台湾九合一选举2026",
+        "impressions": 747,
+        "clicks": 26
+      },
+      {
+        "query": "taipei mayor election 2026",
+        "impressions": 747,
+        "clicks": 6
       },
       {
         "query": "chiang ching-kuo",
-        "impressions": 739,
+        "impressions": 743,
         "clicks": 0
       },
       {
-        "query": "錫蘭",
-        "impressions": 730,
+        "query": "jody chiang",
+        "impressions": 736,
+        "clicks": 1
+      },
+      {
+        "query": "綠茶的意思",
+        "impressions": 732,
+        "clicks": 12
+      },
+      {
+        "query": "陳嫺靜",
+        "impressions": 729,
+        "clicks": 4
+      },
+      {
+        "query": "站著說話不腰疼",
+        "impressions": 714,
+        "clicks": 2
+      },
+      {
+        "query": "徐巧芯學歷",
+        "impressions": 697,
         "clicks": 8
       },
       {
         "query": "四爱",
-        "impressions": 727,
+        "impressions": 692,
         "clicks": 9
       },
       {
-        "query": "扎啤意思",
-        "impressions": 724,
+        "query": "地圖台灣",
+        "impressions": 690,
         "clicks": 0
       },
       {
-        "query": "推特",
-        "impressions": 713,
-        "clicks": 0
-      },
-      {
-        "query": "紀政",
-        "impressions": 711,
-        "clicks": 9
-      },
-      {
-        "query": "李昌鈺",
-        "impressions": 709,
-        "clicks": 2
-      },
-      {
-        "query": "jody chiang",
-        "impressions": 708,
+        "query": "中壢",
+        "impressions": 686,
         "clicks": 1
       },
       {
-        "query": "魏如萱",
-        "impressions": 703,
-        "clicks": 3
+        "query": "台灣地圖縣市",
+        "impressions": 681,
+        "clicks": 4
       },
       {
-        "query": "謝新達",
-        "impressions": 703,
-        "clicks": 0
+        "query": "situsar.wiki -jp300",
+        "impressions": 679,
+        "clicks": 6
       },
       {
-        "query": "太陽花運動",
-        "impressions": 701,
+        "query": "田馥甄",
+        "impressions": 677,
         "clicks": 7
       },
       {
-        "query": "站著說話不腰疼",
-        "impressions": 697,
+        "query": "hebe tien",
+        "impressions": 677,
+        "clicks": 0
+      },
+      {
+        "query": "刷題",
+        "impressions": 666,
         "clicks": 2
       },
       {
-        "query": "sanying line",
-        "impressions": 693,
-        "clicks": 0
+        "query": "曾博恩",
+        "impressions": 663,
+        "clicks": 3
       },
       {
-        "query": "周蕙",
-        "impressions": 674,
+        "query": "漂亮飯",
+        "impressions": 662,
         "clicks": 7
       },
       {
-        "query": "文湖線",
-        "impressions": 674,
+        "query": "李登輝",
+        "impressions": 648,
+        "clicks": 1
+      },
+      {
+        "query": "奇葩",
+        "impressions": 638,
+        "clicks": 0
+      },
+      {
+        "query": "台湾 選挙",
+        "impressions": 629,
+        "clicks": 18
+      },
+      {
+        "query": "鄭南榕",
+        "impressions": 618,
         "clicks": 3
       },
       {
         "query": "朋友圈",
-        "impressions": 669,
-        "clicks": 0
-      },
-      {
-        "query": "數位身分證爭議",
-        "impressions": 662,
-        "clicks": 3
-      },
-      {
-        "query": "太陽花事件",
-        "impressions": 660,
-        "clicks": 11
-      },
-      {
-        "query": "陳建年",
-        "impressions": 654,
-        "clicks": 2
-      },
-      {
-        "query": "hebe tien",
-        "impressions": 652,
-        "clicks": 2
-      },
-      {
-        "query": "漂亮飯",
-        "impressions": 648,
-        "clicks": 7
-      },
-      {
-        "query": "中壢",
-        "impressions": 641,
-        "clicks": 1
-      },
-      {
-        "query": "地圖台灣",
-        "impressions": 640,
-        "clicks": 0
-      },
-      {
-        "query": "陳士駿",
-        "impressions": 638,
-        "clicks": 4
-      },
-      {
-        "query": "李洋",
-        "impressions": 635,
-        "clicks": 1
-      },
-      {
-        "query": "鶯歌老街",
-        "impressions": 631,
-        "clicks": 1
-      },
-      {
-        "query": "刷題",
-        "impressions": 627,
-        "clicks": 2
-      },
-      {
-        "query": "奇葩",
-        "impressions": 627,
-        "clicks": 0
-      },
-      {
-        "query": "台灣地圖全圖",
-        "impressions": 623,
-        "clicks": 1
-      },
-      {
-        "query": "曾博恩",
-        "impressions": 622,
-        "clicks": 3
-      },
-      {
-        "query": "田馥甄",
         "impressions": 617,
-        "clicks": 6
-      },
-      {
-        "query": "陳嫺靜",
-        "impressions": 601,
-        "clicks": 3
-      },
-      {
-        "query": "綠茶的意思",
-        "impressions": 598,
-        "clicks": 6
-      },
-      {
-        "query": "臺灣地圖",
-        "impressions": 596,
-        "clicks": 1
-      },
-      {
-        "query": "陳映真",
-        "impressions": 573,
-        "clicks": 29
-      },
-      {
-        "query": "徐巧芯學歷",
-        "impressions": 563,
-        "clicks": 5
-      },
-      {
-        "query": "林爽文",
-        "impressions": 555,
-        "clicks": 0
-      },
-      {
-        "query": "鄭南榕",
-        "impressions": 554,
-        "clicks": 3
-      },
-      {
-        "query": "抄底",
-        "impressions": 552,
-        "clicks": 0
-      },
-      {
-        "query": "林懷民",
-        "impressions": 552,
         "clicks": 0
       },
       {
         "query": "台灣歷史",
-        "impressions": 550,
+        "impressions": 609,
         "clicks": 41
       },
       {
-        "query": "peta taiwan",
-        "impressions": 545,
-        "clicks": 1
+        "query": "陳映真",
+        "impressions": 597,
+        "clicks": 28
       },
       {
-        "query": "台湾九合一选举2026",
-        "impressions": 540,
-        "clicks": 22
+        "query": "taiwan local elections 2026",
+        "impressions": 596,
+        "clicks": 10
       },
       {
-        "query": "taiwan elections 2026",
-        "impressions": 538,
-        "clicks": 4
-      },
-      {
-        "query": "台灣地圖縣市",
-        "impressions": 538,
-        "clicks": 3
-      },
-      {
-        "query": "彎彎",
-        "impressions": 536,
-        "clicks": 11
-      },
-      {
-        "query": "頭貼",
-        "impressions": 521,
+        "query": "火雞肉飯",
+        "impressions": 588,
         "clicks": 0
       },
       {
-        "query": "黄仁勲",
-        "impressions": 513,
+        "query": "文湖線",
+        "impressions": 587,
+        "clicks": 3
+      },
+      {
+        "query": "台灣地圖全圖",
+        "impressions": 582,
         "clicks": 1
       },
       {
-        "query": "cp值",
-        "impressions": 509,
-        "clicks": 2
-      },
-      {
-        "query": "走心意思",
-        "impressions": 507,
-        "clicks": 2
-      },
-      {
-        "query": "大罷免誰發起的",
-        "impressions": 506,
-        "clicks": 9
-      },
-      {
-        "query": "台灣藍鵲",
-        "impressions": 503,
-        "clicks": 2
-      },
-      {
-        "query": "林心如",
-        "impressions": 502,
+        "query": "臺灣地圖",
+        "impressions": 582,
         "clicks": 1
       },
       {
         "query": "蔣中正",
-        "impressions": 501,
+        "impressions": 575,
         "clicks": 1
       },
       {
-        "query": "噗浪",
-        "impressions": 497,
+        "query": "數位身分證爭議",
+        "impressions": 574,
+        "clicks": 2
+      },
+      {
+        "query": "林爽文",
+        "impressions": 574,
+        "clicks": 0
+      },
+      {
+        "query": "彎彎",
+        "impressions": 551,
+        "clicks": 11
+      },
+      {
+        "query": "台灣縣市地圖",
+        "impressions": 548,
+        "clicks": 3
+      },
+      {
+        "query": "抄底",
+        "impressions": 545,
+        "clicks": 0
+      },
+      {
+        "query": "apple sidra",
+        "impressions": 539,
         "clicks": 1
+      },
+      {
+        "query": "大罷免誰發起的",
+        "impressions": 532,
+        "clicks": 12
+      },
+      {
+        "query": "黄仁勲",
+        "impressions": 529,
+        "clicks": 2
       }
     ]
   },
   "cloudflare7d": {
-    "label": "2026-11-27 to 2026-11-28 (1d)",
-    "startDate": "2026-11-27",
+    "label": "2026-11-21 to 2026-11-28 (7d)",
+    "startDate": "2026-11-21",
     "endDate": "2026-11-28",
-    "days": 1,
+    "days": 7,
     "summary": {
-      "requests": 1628688,
-      "pageViews": 1455188,
-      "uniques": 46274,
-      "cachedRequests": 76511,
-      "threats": 25,
-      "bytes": 13269632250
+      "requests": 12973332,
+      "pageViews": 11671365,
+      "uniques": 366199,
+      "cachedRequests": 553200,
+      "threats": 367,
+      "bytes": 107834567947
     },
     "statusBreakdown": [
       {
         "status": 200,
-        "count": 1560555
+        "count": 12431649
       },
       {
         "status": 301,
-        "count": 42255
+        "count": 363527
       },
       {
         "status": 204,
-        "count": 15889
+        "count": 97061
       },
       {
         "status": 404,
-        "count": 6166
-      },
-      {
-        "status": 206,
-        "count": 1518
+        "count": 35366
       },
       {
         "status": 304,
-        "count": 1311
+        "count": 16170
+      },
+      {
+        "status": 206,
+        "count": 11684
+      },
+      {
+        "status": 307,
+        "count": 11271
       },
       {
         "status": 202,
-        "count": 643
+        "count": 3483
       },
       {
         "status": 499,
-        "count": 241
+        "count": 1940
       },
       {
         "status": 405,
-        "count": 60
+        "count": 550
       },
       {
         "status": 403,
-        "count": 25
+        "count": 367
       },
       {
         "status": 503,
-        "count": 20
-      },
-      {
-        "status": 522,
-        "count": 3
+        "count": 140
       },
       {
         "status": 400,
+        "count": 100
+      },
+      {
+        "status": 522,
+        "count": 16
+      },
+      {
+        "status": 530,
+        "count": 6
+      },
+      {
+        "status": 523,
         "count": 1
       },
       {
@@ -1794,74 +1806,74 @@
         "count": 1
       }
     ],
-    "fourOhFourRate": 0.38,
+    "fourOhFourRate": 0.27,
     "traffic": {
       "topCountries": [
         {
           "country": "Taiwan",
           "code": "TW",
-          "requests": 1441932
+          "requests": 11414283
         },
         {
           "country": "United States",
           "code": "US",
-          "requests": 81481
+          "requests": 626639
         },
         {
           "country": "China",
           "code": "CN",
-          "requests": 25453
+          "requests": 199508
         },
         {
           "country": "Singapore",
           "code": "SG",
-          "requests": 12363
+          "requests": 145178
         },
         {
           "country": "Japan",
           "code": "JP",
-          "requests": 9617
+          "requests": 78168
         },
         {
           "country": "Germany",
           "code": "DE",
-          "requests": 6146
+          "requests": 68442
         },
         {
           "country": "Brazil",
           "code": "BR",
-          "requests": 4866
-        },
-        {
-          "country": "Malaysia",
-          "code": "MY",
-          "requests": 4050
+          "requests": 44677
         },
         {
           "country": "France",
           "code": "FR",
-          "requests": 3504
+          "requests": 38617
+        },
+        {
+          "country": "Hong Kong",
+          "code": "HK",
+          "requests": 23157
         },
         {
           "country": "Vietnam",
           "code": "VN",
-          "requests": 3472
+          "requests": 21630
         }
       ]
     },
     "dailyBreakdown": [
       {
         "date": "2026-11-28",
-        "requests": 9337,
-        "pageViews": 8199,
-        "cachedRequests": 441,
-        "threats": 0,
-        "bytes": 74721129,
-        "uniques": 662,
-        "status200": 8838,
-        "status404": 55,
-        "status4xx": 57,
-        "status5xx": 0
+        "requests": 1082324,
+        "pageViews": 827521,
+        "cachedRequests": 158890,
+        "threats": 25,
+        "bytes": 14508264471,
+        "uniques": 60780,
+        "status200": 998543,
+        "status404": 3670,
+        "status4xx": 4109,
+        "status5xx": 14
       },
       {
         "date": "2026-11-27",
@@ -1875,218 +1887,455 @@
         "status404": 6111,
         "status4xx": 6437,
         "status5xx": 23
+      },
+      {
+        "date": "2026-11-26",
+        "requests": 1335781,
+        "pageViews": 1188633,
+        "cachedRequests": 57975,
+        "threats": 34,
+        "bytes": 12279875585,
+        "uniques": 47497,
+        "status200": 1274758,
+        "status404": 5280,
+        "status4xx": 5692,
+        "status5xx": 23
+      },
+      {
+        "date": "2026-11-25",
+        "requests": 1513082,
+        "pageViews": 1353878,
+        "cachedRequests": 60481,
+        "threats": 32,
+        "bytes": 13592220990,
+        "uniques": 42329,
+        "status200": 1444791,
+        "status404": 4785,
+        "status4xx": 5132,
+        "status5xx": 21
+      },
+      {
+        "date": "2026-11-24",
+        "requests": 1376310,
+        "pageViews": 1198474,
+        "cachedRequests": 65748,
+        "threats": 96,
+        "bytes": 14032015270,
+        "uniques": 47880,
+        "status200": 1292801,
+        "status404": 4710,
+        "status4xx": 5075,
+        "status5xx": 43
+      },
+      {
+        "date": "2026-11-23",
+        "requests": 2082061,
+        "pageViews": 1949780,
+        "cachedRequests": 50154,
+        "threats": 36,
+        "bytes": 12780540204,
+        "uniques": 32013,
+        "status200": 2027905,
+        "status404": 3256,
+        "status4xx": 3604,
+        "status5xx": 13
+      },
+      {
+        "date": "2026-11-22",
+        "requests": 1912345,
+        "pageViews": 1778076,
+        "cachedRequests": 45957,
+        "threats": 66,
+        "bytes": 14046911889,
+        "uniques": 42757,
+        "status200": 1848780,
+        "status404": 3789,
+        "status4xx": 4198,
+        "status5xx": 9
+      },
+      {
+        "date": "2026-11-21",
+        "requests": 2052078,
+        "pageViews": 1928014,
+        "cachedRequests": 37925,
+        "threats": 53,
+        "bytes": 13399828417,
+        "uniques": 47331,
+        "status200": 1992354,
+        "status404": 3765,
+        "status4xx": 4077,
+        "status5xx": 17
       }
     ],
     "aiCrawlers": {
-      "detectedRequests": 29882,
-      "http200": 23496,
-      "allowedRequests": 29882,
-      "unsuccessfulRequests": 6386,
+      "detectedRequests": 202310,
+      "http200": 160315,
+      "allowedRequests": 202310,
+      "unsuccessfulRequests": 41995,
       "topCrawler": {
         "name": "Googlebot",
-        "requests": 6297,
-        "http200": 4615,
+        "requests": 53565,
+        "http200": 41731,
         "category": "Google",
-        "http3xx": 1647,
-        "http4xx": 35,
-        "http5xx": 0,
-        "successRateExcl3xx": 99.2
+        "http3xx": 11600,
+        "http4xx": 231,
+        "http5xx": 3,
+        "successRateExcl3xx": 99.4
       },
       "crawlers": [
         {
           "name": "Googlebot",
-          "requests": 6297,
-          "http200": 4615,
+          "requests": 53565,
+          "http200": 41731,
           "category": "Google",
-          "http3xx": 1647,
-          "http4xx": 35,
-          "http5xx": 0,
-          "successRateExcl3xx": 99.2
+          "http3xx": 11600,
+          "http4xx": 231,
+          "http5xx": 3,
+          "successRateExcl3xx": 99.4
         },
         {
           "name": "Bytespider",
-          "requests": 6294,
-          "http200": 4508,
+          "requests": 40448,
+          "http200": 29763,
           "category": "ByteDance",
-          "http3xx": 27,
-          "http4xx": 6,
+          "http3xx": 223,
+          "http4xx": 69,
           "http5xx": 0,
-          "successRateExcl3xx": 71.9
-        },
-        {
-          "name": "FacebookBot",
-          "requests": 4196,
-          "http200": 4073,
-          "category": "Meta",
-          "http3xx": 46,
-          "http4xx": 25,
-          "http5xx": 0,
-          "successRateExcl3xx": 98.1
+          "successRateExcl3xx": 74.0
         },
         {
           "name": "BingBot",
-          "requests": 4001,
-          "http200": 3496,
+          "requests": 29391,
+          "http200": 25596,
           "category": "Microsoft",
-          "http3xx": 125,
-          "http4xx": 338,
+          "http3xx": 801,
+          "http4xx": 2725,
           "http5xx": 1,
-          "successRateExcl3xx": 90.2
+          "successRateExcl3xx": 89.5
+        },
+        {
+          "name": "FacebookBot",
+          "requests": 18352,
+          "http200": 17676,
+          "category": "Meta",
+          "http3xx": 249,
+          "http4xx": 118,
+          "http5xx": 0,
+          "successRateExcl3xx": 97.6
         },
         {
           "name": "Applebot",
-          "requests": 2106,
-          "http200": 1921,
+          "requests": 12676,
+          "http200": 11470,
           "category": "Apple",
-          "http3xx": 169,
-          "http4xx": 16,
+          "http3xx": 1101,
+          "http4xx": 105,
+          "http5xx": 0,
+          "successRateExcl3xx": 99.1
+        },
+        {
+          "name": "PetalBot",
+          "requests": 10753,
+          "http200": 7085,
+          "category": "Huawei",
+          "http3xx": 3657,
+          "http4xx": 11,
+          "http5xx": 0,
+          "successRateExcl3xx": 99.8
+        },
+        {
+          "name": "ClaudeBot",
+          "requests": 10730,
+          "http200": 6752,
+          "category": "Anthropic",
+          "http3xx": 3849,
+          "http4xx": 121,
+          "http5xx": 8,
+          "successRateExcl3xx": 98.1
+        },
+        {
+          "name": "PerplexityBot",
+          "requests": 7837,
+          "http200": 7156,
+          "category": "Perplexity",
+          "http3xx": 646,
+          "http4xx": 35,
+          "http5xx": 0,
+          "successRateExcl3xx": 99.5
+        },
+        {
+          "name": "OAI-SearchBot",
+          "requests": 4667,
+          "http200": 3746,
+          "category": "OpenAI",
+          "http3xx": 870,
+          "http4xx": 51,
+          "http5xx": 0,
+          "successRateExcl3xx": 98.7
+        },
+        {
+          "name": "Amazonbot",
+          "requests": 4007,
+          "http200": 2374,
+          "category": "Amazon",
+          "http3xx": 899,
+          "http4xx": 734,
+          "http5xx": 0,
+          "successRateExcl3xx": 76.4
+        },
+        {
+          "name": "GPTBot",
+          "requests": 3028,
+          "http200": 1711,
+          "category": "OpenAI",
+          "http3xx": 1228,
+          "http4xx": 89,
+          "http5xx": 0,
+          "successRateExcl3xx": 95.1
+        },
+        {
+          "name": "Meta-ExternalAgent",
+          "requests": 2949,
+          "http200": 2007,
+          "category": "Meta",
+          "http3xx": 455,
+          "http4xx": 487,
+          "http5xx": 0,
+          "successRateExcl3xx": 80.5
+        },
+        {
+          "name": "YandexBot",
+          "requests": 1855,
+          "http200": 1407,
+          "category": "Yandex",
+          "http3xx": 439,
+          "http4xx": 9,
+          "http5xx": 0,
+          "successRateExcl3xx": 99.4
+        },
+        {
+          "name": "ChatGPT-User",
+          "requests": 1348,
+          "http200": 1306,
+          "category": "OpenAI",
+          "http3xx": 31,
+          "http4xx": 11,
           "http5xx": 0,
           "successRateExcl3xx": 99.2
         },
         {
-          "name": "GPTBot",
-          "requests": 1957,
-          "http200": 1097,
-          "category": "OpenAI",
-          "http3xx": 842,
-          "http4xx": 18,
-          "http5xx": 0,
-          "successRateExcl3xx": 98.4
-        },
-        {
-          "name": "PetalBot",
-          "requests": 1510,
-          "http200": 1013,
-          "category": "Huawei",
-          "http3xx": 497,
+          "name": "DuckDuckBot",
+          "requests": 622,
+          "http200": 487,
+          "category": "DuckDuckGo",
+          "http3xx": 132,
           "http4xx": 0,
           "http5xx": 0,
-          "successRateExcl3xx": 100.0
+          "successRateExcl3xx": 99.4
         },
         {
-          "name": "PerplexityBot",
-          "requests": 1338,
-          "http200": 1220,
+          "name": "CCBot",
+          "requests": 29,
+          "http200": 16,
+          "category": "CommonCrawl",
+          "http3xx": 0,
+          "http4xx": 13,
+          "http5xx": 0,
+          "successRateExcl3xx": 55.2
+        },
+        {
+          "name": "cohere-ai",
+          "requests": 27,
+          "http200": 18,
+          "category": "Cohere",
+          "http3xx": 0,
+          "http4xx": 9,
+          "http5xx": 0,
+          "successRateExcl3xx": 66.7
+        },
+        {
+          "name": "Perplexity-User",
+          "requests": 23,
+          "http200": 11,
           "category": "Perplexity",
-          "http3xx": 106,
+          "http3xx": 0,
           "http4xx": 12,
           "http5xx": 0,
-          "successRateExcl3xx": 99.0
+          "successRateExcl3xx": 47.8
         },
         {
-          "name": "Amazonbot",
-          "requests": 699,
-          "http200": 339,
-          "category": "Amazon",
-          "http3xx": 181,
-          "http4xx": 179,
-          "http5xx": 0,
-          "successRateExcl3xx": 65.4
-        },
-        {
-          "name": "OAI-SearchBot",
-          "requests": 507,
-          "http200": 456,
-          "category": "OpenAI",
-          "http3xx": 46,
-          "http4xx": 5,
-          "http5xx": 0,
-          "successRateExcl3xx": 98.9
-        },
-        {
-          "name": "YandexBot",
-          "requests": 500,
-          "http200": 325,
-          "category": "Yandex",
-          "http3xx": 175,
-          "http4xx": 0,
-          "http5xx": 0,
-          "successRateExcl3xx": 100.0
-        },
-        {
-          "name": "ChatGPT-User",
-          "requests": 250,
-          "http200": 246,
-          "category": "OpenAI",
-          "http3xx": 4,
-          "http4xx": 0,
-          "http5xx": 0,
-          "successRateExcl3xx": 100.0
-        },
-        {
-          "name": "Meta-ExternalAgent",
-          "requests": 104,
-          "http200": 84,
-          "category": "Meta",
-          "http3xx": 12,
-          "http4xx": 8,
-          "http5xx": 0,
-          "successRateExcl3xx": 91.3
-        },
-        {
-          "name": "DuckDuckBot",
-          "requests": 86,
-          "http200": 68,
-          "category": "DuckDuckGo",
-          "http3xx": 18,
-          "http4xx": 0,
-          "http5xx": 0,
-          "successRateExcl3xx": 100.0
-        },
-        {
-          "name": "ClaudeBot",
-          "requests": 37,
-          "http200": 35,
-          "category": "Anthropic",
-          "http3xx": 2,
+          "name": "Diffbot",
+          "requests": 3,
+          "http200": 3,
+          "category": "Diffbot",
+          "http3xx": 0,
           "http4xx": 0,
           "http5xx": 0,
           "successRateExcl3xx": 100.0
         }
       ],
       "period": {
-        "start": "2026-11-27T00:17:06Z",
-        "end": "2026-11-28T00:17:06Z",
-        "days": 1,
-        "daysFetched": 1,
+        "start": "2026-11-21T22:03:16Z",
+        "end": "2026-11-28T22:03:16Z",
+        "days": 7,
+        "daysFetched": 7,
         "daysFailed": 0
       },
-      "http3xx": 3897,
-      "http4xx": 642,
-      "http5xx": 1,
-      "successRateExcl3xx": 90.4,
+      "http3xx": 26180,
+      "http4xx": 4830,
+      "http5xx": 12,
+      "successRateExcl3xx": 91.0,
       "perLanguage": {
-        "days": 1,
-        "daysFetched": 1,
+        "days": 3,
+        "daysFetched": 3,
         "rowsTruncated": true,
         "byLanguage": {
           "en": {
-            "requests": 301,
+            "requests": 1043,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 118
+                "requests": 434
               },
               {
                 "name": "Googlebot",
-                "requests": 61
+                "requests": 209
               },
               {
                 "name": "OAI-SearchBot",
-                "requests": 43
+                "requests": 132
               }
             ]
           },
           "ja": {
-            "requests": 147,
+            "requests": 641,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 83
+                "requests": 364
+              },
+              {
+                "name": "FacebookBot",
+                "requests": 121
               },
               {
                 "name": "Googlebot",
+                "requests": 99
+              }
+            ]
+          },
+          "ko": {
+            "requests": 132,
+            "topCrawlers": [
+              {
+                "name": "Googlebot",
+                "requests": 64
+              },
+              {
+                "name": "Applebot",
+                "requests": 32
+              },
+              {
+                "name": "OAI-SearchBot",
+                "requests": 16
+              }
+            ]
+          },
+          "es": {
+            "requests": 179,
+            "topCrawlers": [
+              {
+                "name": "Googlebot",
+                "requests": 115
+              },
+              {
+                "name": "BingBot",
                 "requests": 30
+              },
+              {
+                "name": "Applebot",
+                "requests": 18
+              }
+            ]
+          },
+          "fr": {
+            "requests": 175,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 72
+              },
+              {
+                "name": "Applebot",
+                "requests": 40
+              },
+              {
+                "name": "Googlebot",
+                "requests": 35
+              }
+            ]
+          },
+          "vi": {
+            "requests": 119,
+            "topCrawlers": [
+              {
+                "name": "Googlebot",
+                "requests": 39
+              },
+              {
+                "name": "BingBot",
+                "requests": 29
+              },
+              {
+                "name": "Applebot",
+                "requests": 26
+              }
+            ]
+          },
+          "id": {
+            "requests": 230,
+            "topCrawlers": [
+              {
+                "name": "Googlebot",
+                "requests": 111
+              },
+              {
+                "name": "BingBot",
+                "requests": 64
+              },
+              {
+                "name": "OAI-SearchBot",
+                "requests": 15
+              }
+            ]
+          },
+          "pt": {
+            "requests": 110,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 44
+              },
+              {
+                "name": "Applebot",
+                "requests": 26
+              },
+              {
+                "name": "ChatGPT-User",
+                "requests": 25
+              }
+            ]
+          },
+          "hi": {
+            "requests": 92,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 50
+              },
+              {
+                "name": "OAI-SearchBot",
+                "requests": 14
               },
               {
                 "name": "Applebot",
@@ -2094,635 +2343,516 @@
               }
             ]
           },
-          "ko": {
-            "requests": 50,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 25
-              },
-              {
-                "name": "Applebot",
-                "requests": 16
-              },
-              {
-                "name": "OAI-SearchBot",
-                "requests": 5
-              }
-            ]
-          },
-          "es": {
-            "requests": 67,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 47
-              },
-              {
-                "name": "BingBot",
-                "requests": 12
-              },
-              {
-                "name": "Applebot",
-                "requests": 4
-              }
-            ]
-          },
-          "fr": {
-            "requests": 82,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 32
-              },
-              {
-                "name": "Applebot",
-                "requests": 20
-              },
-              {
-                "name": "Googlebot",
-                "requests": 19
-              }
-            ]
-          },
-          "vi": {
-            "requests": 47,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 12
-              },
-              {
-                "name": "BingBot",
-                "requests": 10
-              },
-              {
-                "name": "Applebot",
-                "requests": 10
-              }
-            ]
-          },
-          "id": {
-            "requests": 98,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 38
-              },
-              {
-                "name": "BingBot",
-                "requests": 20
-              },
-              {
-                "name": "ChatGPT-User",
-                "requests": 9
-              }
-            ]
-          },
-          "pt": {
-            "requests": 43,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 15
-              },
-              {
-                "name": "ChatGPT-User",
-                "requests": 10
-              },
-              {
-                "name": "Applebot",
-                "requests": 10
-              }
-            ]
-          },
-          "hi": {
-            "requests": 21,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 12
-              },
-              {
-                "name": "OAI-SearchBot",
-                "requests": 6
-              },
-              {
-                "name": "ChatGPT-User",
-                "requests": 3
-              }
-            ]
-          },
           "ar": {
-            "requests": 43,
+            "requests": 115,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 26
+                "requests": 64
+              },
+              {
+                "name": "Applebot",
+                "requests": 21
               },
               {
                 "name": "OAI-SearchBot",
-                "requests": 5
-              },
-              {
-                "name": "ChatGPT-User",
-                "requests": 4
+                "requests": 15
               }
             ]
           },
           "ru": {
-            "requests": 51,
+            "requests": 145,
             "topCrawlers": [
               {
-                "name": "BingBot",
-                "requests": 18
+                "name": "PetalBot",
+                "requests": 44
               },
               {
-                "name": "YandexBot",
-                "requests": 10
+                "name": "BingBot",
+                "requests": 31
               },
               {
                 "name": "Googlebot",
-                "requests": 9
+                "requests": 29
               }
             ]
           },
           "de": {
-            "requests": 44,
+            "requests": 148,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 12
-              },
-              {
-                "name": "FacebookBot",
-                "requests": 10
+                "requests": 71
               },
               {
                 "name": "Googlebot",
-                "requests": 7
+                "requests": 19
+              },
+              {
+                "name": "Applebot",
+                "requests": 18
               }
             ]
           },
           "zh-TW": {
-            "requests": 2468,
+            "requests": 7232,
             "topCrawlers": [
               {
                 "name": "Bytespider",
-                "requests": 865
+                "requests": 2292
               },
               {
                 "name": "FacebookBot",
-                "requests": 853
+                "requests": 2251
               },
               {
                 "name": "BingBot",
-                "requests": 300
+                "requests": 1016
               }
             ]
           },
           "non-article": {
-            "requests": 9193,
+            "requests": 24846,
             "topCrawlers": [
               {
                 "name": "Bytespider",
-                "requests": 3756
+                "requests": 11570
               },
               {
                 "name": "FacebookBot",
-                "requests": 2882
+                "requests": 5371
               },
               {
                 "name": "Googlebot",
-                "requests": 1629
+                "requests": 4878
               }
             ]
           }
         },
         "topPaths": [
           {
-            "path": "/elections/2026/candidates/",
-            "requests": 1463,
-            "aiRequests": 73
+            "path": "/elections/2026/",
+            "requests": 4199,
+            "aiRequests": 745
           },
           {
-            "path": "/elections/2026/",
-            "requests": 667,
-            "aiRequests": 213
+            "path": "/elections/2026/candidates/",
+            "requests": 3846,
+            "aiRequests": 226
           },
           {
             "path": "/en/elections/2026/",
-            "requests": 312,
-            "aiRequests": 42
+            "requests": 1539,
+            "aiRequests": 229
           },
           {
             "path": "/en/elections/2026/candidates/",
-            "requests": 296,
-            "aiRequests": 33
-          },
-          {
-            "path": "/en/elections/2026/timeline/",
-            "requests": 248,
-            "aiRequests": 32
+            "requests": 1234,
+            "aiRequests": 97
           },
           {
             "path": "/politics/議員制度/",
-            "requests": 203,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/oauth-protected-resource/",
-            "requests": 151,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/oauth-authorization-server/",
-            "requests": 144,
-            "aiRequests": 0
-          },
-          {
-            "path": "/lifestyle/台灣高鐵/",
-            "requests": 143,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/openid-configuration/",
-            "requests": 140,
-            "aiRequests": 0
-          },
-          {
-            "path": "/terminology/鬆弛感/",
-            "requests": 132,
-            "aiRequests": 73
-          },
-          {
-            "path": "/politics/九合一選舉是什麼/",
-            "requests": 125,
-            "aiRequests": 0
-          },
-          {
-            "path": "/nature/黑冠麻鷺/",
-            "requests": 123,
-            "aiRequests": 37
+            "requests": 1137,
+            "aiRequests": 24
           },
           {
             "path": "/ja/elections/2026/",
-            "requests": 119,
-            "aiRequests": 42
+            "requests": 1011,
+            "aiRequests": 255
+          },
+          {
+            "path": "/people/張峻/",
+            "requests": 858,
+            "aiRequests": 30
+          },
+          {
+            "path": "/en/elections/2026/timeline/",
+            "requests": 584,
+            "aiRequests": 91
+          },
+          {
+            "path": "/people/唐新民/",
+            "requests": 513,
+            "aiRequests": 13
+          },
+          {
+            "path": "/politics/九合一選舉是什麼/",
+            "requests": 478,
+            "aiRequests": 14
+          },
+          {
+            "path": "/lifestyle/台灣高鐵/",
+            "requests": 389,
+            "aiRequests": 0
           },
           {
             "path": "/terminology/converter/",
-            "requests": 102,
-            "aiRequests": 29
+            "requests": 308,
+            "aiRequests": 89
+          },
+          {
+            "path": "/nature/黑冠麻鷺/",
+            "requests": 296,
+            "aiRequests": 91
           },
           {
             "path": "/elections/2026/timeline/",
-            "requests": 88,
-            "aiRequests": 37
+            "requests": 262,
+            "aiRequests": 134
           },
           {
             "path": "/people/施明德/",
-            "requests": 82,
+            "requests": 229,
             "aiRequests": 0
           },
           {
             "path": "/society/太陽花學運/",
-            "requests": 75,
+            "requests": 196,
+            "aiRequests": 2
+          },
+          {
+            "path": "/.well-known/openid-configuration/",
+            "requests": 193,
             "aiRequests": 0
           },
           {
-            "path": "/people/魏如萱/",
-            "requests": 72,
-            "aiRequests": 43
+            "path": "/.well-known/oauth-protected-resource/",
+            "requests": 192,
+            "aiRequests": 0
           },
           {
-            "path": "/geography/台灣五大地形與地理結構/",
-            "requests": 64,
-            "aiRequests": 35
+            "path": "/.well-known/oauth-authorization-server/",
+            "requests": 187,
+            "aiRequests": 0
           },
           {
             "path": "/.well-known/traffic-advice/",
-            "requests": 63,
+            "requests": 183,
             "aiRequests": 0
           },
           {
-            "path": "/terminology/deeply_disturbing/",
-            "requests": 57,
-            "aiRequests": 0
-          },
-          {
-            "path": "/en/history/taiwan-railway-history/",
-            "requests": 53,
-            "aiRequests": 0
-          },
-          {
-            "path": "/ru/contribute/",
-            "requests": 52,
-            "aiRequests": 0
-          },
-          {
-            "path": "/ja/elections/2026/timeline/",
-            "requests": 52,
-            "aiRequests": 11
-          },
-          {
-            "path": "/fr/contribute/",
-            "requests": 51,
-            "aiRequests": 0
-          },
-          {
-            "path": "/lifestyle/洗腎與透析/",
-            "requests": 50,
-            "aiRequests": 33
-          },
-          {
-            "path": "/people/張峻/",
-            "requests": 50,
-            "aiRequests": 0
-          },
-          {
-            "path": "/id/income/take-home-pay/",
-            "requests": 49,
-            "aiRequests": 0
+            "path": "/ja/elections/2026/candidates/",
+            "requests": 180,
+            "aiRequests": 12
           },
           {
             "path": "/politics/村里長制度/",
-            "requests": 49,
+            "requests": 175,
+            "aiRequests": 6
+          },
+          {
+            "path": "/geography/台灣五大地形與地理結構/",
+            "requests": 167,
+            "aiRequests": 84
+          },
+          {
+            "path": "/people/魏如萱/",
+            "requests": 165,
+            "aiRequests": 88
+          },
+          {
+            "path": "/ja/politics/nine-in-one-elections-explained/",
+            "requests": 143,
+            "aiRequests": 28
+          },
+          {
+            "path": "/ja/elections/2026/timeline/",
+            "requests": 143,
+            "aiRequests": 40
+          },
+          {
+            "path": "/food/台灣早餐文化/",
+            "requests": 142,
+            "aiRequests": 82
+          },
+          {
+            "path": "/en/politics/nine-in-one-elections-explained/",
+            "requests": 138,
+            "aiRequests": 11
+          },
+          {
+            "path": "/terminology/deeply_disturbing/",
+            "requests": 136,
             "aiRequests": 0
           },
           {
-            "path": "/es/income/salary-percentile/",
-            "requests": 46,
-            "aiRequests": 0
+            "path": "/people/徐熙媛/",
+            "requests": 133,
+            "aiRequests": 78
           },
           {
-            "path": "/health/nhi-premium-calculator/",
-            "requests": 46,
-            "aiRequests": 15
+            "path": "/terminology/鬆弛感/",
+            "requests": 130,
+            "aiRequests": 72
+          },
+          {
+            "path": "/people/蔡英文/",
+            "requests": 129,
+            "aiRequests": 0
           },
           {
             "path": "/history/大罷免/",
-            "requests": 46,
+            "requests": 124,
+            "aiRequests": 3
+          },
+          {
+            "path": "/vi/people/puma-shen/",
+            "requests": 120,
             "aiRequests": 0
           },
           {
-            "path": "/en/dashboard/",
-            "requests": 45,
-            "aiRequests": 0
+            "path": "/pt/elections/2026/",
+            "requests": 119,
+            "aiRequests": 56
           },
           {
-            "path": "/economy/台灣企業：和碩聯合/",
-            "requests": 44,
-            "aiRequests": 30
+            "path": "/politics/來來來怎麼樣怎麼樣/",
+            "requests": 119,
+            "aiRequests": 2
           },
           {
-            "path": "/ar/contribute/",
-            "requests": 42,
-            "aiRequests": 0
-          },
-          {
-            "path": "/vi/income/take-home-pay/",
-            "requests": 42,
-            "aiRequests": 0
-          },
-          {
-            "path": "/fr/income/",
-            "requests": 42,
-            "aiRequests": 0
+            "path": "/people/沈伯洋/",
+            "requests": 118,
+            "aiRequests": 28
           },
           {
             "path": "/people/蔣萬安/",
-            "requests": 42,
-            "aiRequests": 15
+            "requests": 114,
+            "aiRequests": 28
           },
           {
-            "path": "/people/楊致遠/",
-            "requests": 41,
+            "path": "/semiont/newsroom/",
+            "requests": 111,
+            "aiRequests": 2
+          },
+          {
+            "path": "/ko/elections/2026/",
+            "requests": 108,
             "aiRequests": 0
           }
         ],
         "topAiPaths": [
           {
             "path": "/elections/2026/",
-            "aiRequests": 213,
-            "requests": 667
-          },
-          {
-            "path": "/terminology/鬆弛感/",
-            "aiRequests": 73,
-            "requests": 132
-          },
-          {
-            "path": "/elections/2026/candidates/",
-            "aiRequests": 73,
-            "requests": 1463
-          },
-          {
-            "path": "/people/魏如萱/",
-            "aiRequests": 43,
-            "requests": 72
+            "aiRequests": 745,
+            "requests": 4199
           },
           {
             "path": "/ja/elections/2026/",
-            "aiRequests": 42,
-            "requests": 119
+            "aiRequests": 255,
+            "requests": 1011
           },
           {
             "path": "/en/elections/2026/",
-            "aiRequests": 42,
-            "requests": 312
+            "aiRequests": 229,
+            "requests": 1539
+          },
+          {
+            "path": "/elections/2026/candidates/",
+            "aiRequests": 226,
+            "requests": 3846
           },
           {
             "path": "/elections/2026/timeline/",
-            "aiRequests": 37,
-            "requests": 88
-          },
-          {
-            "path": "/nature/黑冠麻鷺/",
-            "aiRequests": 37,
-            "requests": 123
-          },
-          {
-            "path": "/geography/台灣五大地形與地理結構/",
-            "aiRequests": 35,
-            "requests": 64
-          },
-          {
-            "path": "/lifestyle/洗腎與透析/",
-            "aiRequests": 33,
-            "requests": 50
+            "aiRequests": 134,
+            "requests": 262
           },
           {
             "path": "/en/elections/2026/candidates/",
-            "aiRequests": 33,
-            "requests": 296
+            "aiRequests": 97,
+            "requests": 1234
           },
           {
             "path": "/en/elections/2026/timeline/",
-            "aiRequests": 32,
-            "requests": 248
+            "aiRequests": 91,
+            "requests": 584
           },
           {
-            "path": "/economy/台灣企業：和碩聯合/",
-            "aiRequests": 30,
-            "requests": 44
+            "path": "/nature/黑冠麻鷺/",
+            "aiRequests": 91,
+            "requests": 296
           },
           {
             "path": "/terminology/converter/",
-            "aiRequests": 29,
-            "requests": 102
+            "aiRequests": 89,
+            "requests": 308
           },
           {
-            "path": "/people/徐熙媛/",
-            "aiRequests": 25,
-            "requests": 41
+            "path": "/people/魏如萱/",
+            "aiRequests": 88,
+            "requests": 165
           },
           {
-            "path": "/people/田馥甄/",
-            "aiRequests": 25,
-            "requests": 38
+            "path": "/geography/台灣五大地形與地理結構/",
+            "aiRequests": 84,
+            "requests": 167
           },
           {
             "path": "/food/台灣早餐文化/",
-            "aiRequests": 23,
-            "requests": 40
+            "aiRequests": 82,
+            "requests": 142
           },
           {
-            "path": "/id/elections/2026/",
-            "aiRequests": 20,
-            "requests": 35
+            "path": "/people/徐熙媛/",
+            "aiRequests": 78,
+            "requests": 133
           },
           {
-            "path": "/people/陳映真/",
-            "aiRequests": 17,
-            "requests": 32
-          },
-          {
-            "path": "/health/nhi-premium-calculator/",
-            "aiRequests": 15,
-            "requests": 46
-          },
-          {
-            "path": "/en/politics/2026-local-elections-taiwan/",
-            "aiRequests": 15,
-            "requests": 34
-          },
-          {
-            "path": "/en/soundscape/",
-            "aiRequests": 15,
-            "requests": 15
-          },
-          {
-            "path": "/pt/elections/2026/",
-            "aiRequests": 15,
-            "requests": 21
-          },
-          {
-            "path": "/people/蔣萬安/",
-            "aiRequests": 15,
-            "requests": 42
-          },
-          {
-            "path": "/society/台灣的道德課去哪了/",
-            "aiRequests": 14,
-            "requests": 29
-          },
-          {
-            "path": "/fr/culture/indigenous-peoples-16-tribes-cultural-map/",
-            "aiRequests": 13,
-            "requests": 13
-          },
-          {
-            "path": "/ar/elections/2026/",
-            "aiRequests": 13,
-            "requests": 22
-          },
-          {
-            "path": "/en/people/takeshi-kaneshiro/",
-            "aiRequests": 12,
-            "requests": 14
+            "path": "/terminology/鬆弛感/",
+            "aiRequests": 72,
+            "requests": 130
           },
           {
             "path": "/fr/elections/2026/",
-            "aiRequests": 12,
-            "requests": 12
+            "aiRequests": 57,
+            "requests": 67
           },
           {
-            "path": "/elections/2026/donations/",
-            "aiRequests": 11,
-            "requests": 22
+            "path": "/pt/elections/2026/",
+            "aiRequests": 56,
+            "requests": 119
           },
           {
-            "path": "/terminology/谷子/",
-            "aiRequests": 11,
-            "requests": 13
+            "path": "/ar/elections/2026/",
+            "aiRequests": 55,
+            "requests": 75
           },
           {
-            "path": "/en/lifestyle/emergency-room-crowding/",
-            "aiRequests": 11,
-            "requests": 14
+            "path": "/en/politics/2026-local-elections-taiwan/",
+            "aiRequests": 52,
+            "requests": 75
+          },
+          {
+            "path": "/people/田馥甄/",
+            "aiRequests": 52,
+            "requests": 68
+          },
+          {
+            "path": "/economy/台灣企業：和碩聯合/",
+            "aiRequests": 50,
+            "requests": 71
+          },
+          {
+            "path": "/id/elections/2026/",
+            "aiRequests": 45,
+            "requests": 69
+          },
+          {
+            "path": "/de/elections/2026/",
+            "aiRequests": 42,
+            "requests": 62
           },
           {
             "path": "/ja/elections/2026/timeline/",
-            "aiRequests": 11,
-            "requests": 52
+            "aiRequests": 40,
+            "requests": 143
           },
           {
-            "path": "/terminology/laptop/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/health/nhi-premium-calculator/",
+            "aiRequests": 40,
+            "requests": 84
           },
           {
-            "path": "/ru/society/national-holidays/",
-            "aiRequests": 10,
-            "requests": 14
+            "path": "/lifestyle/洗腎與透析/",
+            "aiRequests": 40,
+            "requests": 55
           },
           {
-            "path": "/terminology/厄乙垂亞/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/people/張峻/",
+            "aiRequests": 30,
+            "requests": 858
           },
           {
-            "path": "/ar/people/yung-ching-wang-formosa-plastics-founder/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/people/陳樹菊/",
+            "aiRequests": 30,
+            "requests": 67
           },
           {
-            "path": "/de/economy/taiwan-agricultural-modernization/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/hi/elections/2026/",
+            "aiRequests": 29,
+            "requests": 45
           },
           {
-            "path": "/ru/people/park-sung-eun-actress/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/ja/politics/nine-in-one-elections-explained/",
+            "aiRequests": 28,
+            "requests": 143
           },
           {
-            "path": "/society/台灣志工文化與公益參與/",
-            "aiRequests": 10,
-            "requests": 10
+            "path": "/people/蔣萬安/",
+            "aiRequests": 28,
+            "requests": 114
+          },
+          {
+            "path": "/people/沈伯洋/",
+            "aiRequests": 28,
+            "requests": 118
+          },
+          {
+            "path": "/en/soundscape/",
+            "aiRequests": 27,
+            "requests": 29
+          },
+          {
+            "path": "/ja/politics/2026-local-elections-taiwan/",
+            "aiRequests": 26,
+            "requests": 26
+          },
+          {
+            "path": "/elections/2026/donations/",
+            "aiRequests": 25,
+            "requests": 45
+          },
+          {
+            "path": "/society/台灣的道德課去哪了/",
+            "aiRequests": 25,
+            "requests": 64
+          },
+          {
+            "path": "/es/timeline/",
+            "aiRequests": 24,
+            "requests": 28
+          },
+          {
+            "path": "/politics/議員制度/",
+            "aiRequests": 24,
+            "requests": 1137
+          },
+          {
+            "path": "/ja/food/military-dependents-village-cuisine/",
+            "aiRequests": 24,
+            "requests": 24
+          },
+          {
+            "path": "/en/industry/",
+            "aiRequests": 23,
+            "requests": 70
+          },
+          {
+            "path": "/id/elections/2026/timeline/",
+            "aiRequests": 22,
+            "requests": 79
           }
         ]
       }
     },
     "aiCrawlersStale": false
   },
-  "generatedAt": "2026-11-28T00:17:41.775853+00:00",
+  "generatedAt": "2026-11-28T22:03:50.160764+00:00",
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-11-28T00:17:33.161624+00:00",
-      "dataThrough": "2026-11-28",
+      "fetchedAt": "2026-11-28T22:03:40.866979+00:00",
+      "dataThrough": "2026-11-29",
       "status": "fresh",
       "error": null
     },
     "searchConsole7d": {
-      "fetchedAt": "2026-11-28T00:17:41.455305+00:00",
-      "dataThrough": "2026-11-26",
+      "fetchedAt": "2026-11-28T22:03:49.613568+00:00",
+      "dataThrough": "2026-11-27",
       "status": "fresh",
       "error": null
     },
     "cloudflare7d": {
-      "fetchedAt": "2026-11-28T00:17:09.780569+00:00",
+      "fetchedAt": "2026-11-28T22:03:30.527553+00:00",
       "dataThrough": "2026-11-28",
       "status": "fresh",
       "error": null

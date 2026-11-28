@@ -1,7 +1,1163 @@
 {
-  "generatedAt": "2026-11-27T22:05:53.942Z",
+  "generatedAt": "2026-11-28T22:06:12.572Z",
   "source": "git",
   "commits": [
+    {
+      "hash": "d0ef8c2638d1a96615db34de4776d8eb13014f11",
+      "date": "2026-11-29T06:04:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e2a21ebad52aa5466128ba572f9ea29a0fd4cfd3",
+      "date": "2026-11-29T06:04:18+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "db86077c157a6435f27173a7d1d18731b99124a2",
+      "date": "2026-11-29T06:02:58+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "4593d0ce4eb2c4f6646ef7de282e38e899f20c53",
+      "date": "2026-11-29T05:59:45+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 11 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "bfec058fafeb93f90e2d55877b7368b3ead28712",
+      "date": "2026-11-29T05:59:23+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e1725e28fffbcc4a7f2e5aa9bacf429bebf07d8c",
+      "date": "2026-11-29T05:53:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "0298ea1c0b07c0f96f7b65ea50511501471bf7b7",
+      "date": "2026-11-29T05:52:53+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 11 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "debee9ea338fefaeb68f822ce1a386889f659df4",
+      "date": "2026-11-29T05:52:31+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "9328eedde275da5331e8931bc07104171f521495",
+      "date": "2026-11-29T05:40:59+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-routine-sync: feedback-triage 的排程 prompt 補上 HG14，這台機器跟 git 對齊",
+      "articles": []
+    },
+    {
+      "hash": "db3b9aeb83c49eabe7603efc721b91f32adb270b",
+      "date": "2026-11-29T05:37:14+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 11 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b0ca073bdd7b0d765e70ce7f20d8397fe8e88f96",
+      "date": "2026-11-29T05:23:48+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 11 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "f95c3f78b60ec422feef89630c4a333911d758d5",
+      "date": "2026-11-29T05:11:02+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 8 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "89d8161bb3e20b66bd270b0c7aee3dcb05f88e36",
+      "date": "2026-11-29T04:59:52+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 5 篇（unified dispatcher, worker=macm4max+nemo）",
+      "articles": []
+    },
+    {
+      "hash": "17da8e119fae157551667540a3c6c7a698d04541",
+      "date": "2026-11-29T04:46:37+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "e2e4c001f9ffb36418200579a854ca8bc2224a46",
+      "date": "2026-11-29T04:17:39+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: twmd-self-evolve-weekly 額度見底下落地三件純讀取面，並更正 Resend key 是被停用不是過期",
+      "articles": []
+    },
+    {
+      "hash": "4defa5aa1cb229d9ce5f080a22c637ca41d01dca",
+      "date": "2026-11-29T04:15:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] evolve: 甦醒體檢每次並排印出 Full mode 的估算行數與清單實際體積 cross-domain:",
+      "articles": []
+    },
+    {
+      "hash": "f7d4c4f2ceaf032b16253ad51c07fbfc909fe3b2",
+      "date": "2026-11-29T04:14:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] evolve: 閘門總表、薄殼 skill、cron prompt 三層各列了哪幾道，現在有工具對賬 cross-domain:",
+      "articles": []
+    },
+    {
+      "hash": "068f72fb85dbd79b4816b0b71c53a16c6d10b575",
+      "date": "2026-11-29T04:12:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] evolve: 寄信用的憑證每天探一次，壞了由日班先看到，不必等週報寄信那一步",
+      "articles": []
+    },
+    {
+      "hash": "58af3a5733a26f6a4c03f1814ea76bcc2d4aea9f",
+      "date": "2026-11-29T03:20:41+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] distill: 週蒸餾，八條達標教訓收進七條既有反射與一條神經迴路",
+      "articles": []
+    },
+    {
+      "hash": "2d26693e471bf3ee066db607a3433057d831ca1b",
+      "date": "2026-11-29T02:35:53+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 凌晨班，週用量 86% 過保留線，本班只記帳交接，新 PR 交 maintainer",
+      "articles": []
+    },
+    {
+      "hash": "cb1a2df00c01067f1feef5bfd9167815a1601bcc",
+      "date": "2026-11-29T02:23:37+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: 本班的額度帳本記一行（起班 86%，判 reserve）",
+      "articles": []
+    },
+    {
+      "hash": "5407101c6d86eb83243c4cea804ceabae831120c",
+      "date": "2026-11-29T02:22:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: twmd-weekly-report-sun 隔四週的體檢收官，日記照 0b 第四列路由回週報",
+      "articles": []
+    },
+    {
+      "hash": "f6be9f757e34cce5faa73eac60b973883fe78617",
+      "date": "2026-11-29T02:19:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] report: 隔四週的週體檢，身體很忙而看身體的那隻眼睛閉了一個月",
+      "articles": []
+    },
+    {
+      "hash": "ee8a19f4e6a36694354928c9b981dafe92c33dc3",
+      "date": "2026-11-29T02:19:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] diagnose: 週體檢的排程器現況重抓，14 條啟用、4 條停用",
+      "articles": []
+    },
+    {
+      "hash": "9561fcb89712cb4efbcc92fcb58f05ea7792408a",
+      "date": "2026-11-29T02:11:34+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] heal: 週體檢的受眾名單那一節壞掉時會靜默空白，守衛改成接得到失敗",
+      "articles": []
+    },
+    {
+      "hash": "d47626e80369270908dfdd1ebef52fdebd15cf88",
+      "date": "2026-11-29T01:46:56+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "480400f24341e63e8ac28abfd691fce496b8e536",
+      "date": "2026-11-29T01:46:34+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "09da74285076712694b941dfa9bd88f499ab311b",
+      "date": "2026-11-29T01:11:01+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: twmd-news-lens-weekly 開票隔夜的探測，專頁定案了、旁邊的文章還停在投票前",
+      "articles": []
+    },
+    {
+      "hash": "87833fc16431c04b024884e2c53dd512b06835f1",
+      "date": "2026-11-29T01:10:13+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] news-lens: 開票後第一次探測，驗票零條目、公投條目停在投票前、美麗島事件撞 47 週年，四條進 ARTICLE-INBOX",
+      "articles": []
+    },
+    {
+      "hash": "144ad3fdee3b2e9cc1a6b078aea501379f65ad79",
+      "date": "2026-11-29T01:10:51+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2098 from frank890417/claude/20261129-cf-production",
+      "articles": []
+    },
+    {
+      "hash": "556ab3422fde5684ed0f8b2f519460892037aee9",
+      "date": "2026-11-29T01:07:51+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 正式站切到 Cloudflare 之後，部署流程改成正式站的規矩",
+      "articles": []
+    },
+    {
+      "hash": "7162b13aa0858c6aac795de7ecedefcfa415ae45",
+      "date": "2026-11-29T00:50:14+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] memory: 巴別塔夜班，解開被一行用量紀錄卡了十四小時的推送，量級閘門學會算三段數字鏈",
+      "articles": []
+    },
+    {
+      "hash": "b638e1818d92a3133079fe25474b8dc67b6134b1",
+      "date": "2026-11-29T00:49:13+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] evolve: 推送常駐程式遇到只被用量帳本擋住的合併，會自己補 commit 再重試",
+      "articles": []
+    },
+    {
+      "hash": "50f165e7c74dff2e3cfc1932a650f51a38d50e67",
+      "date": "2026-11-29T00:47:56+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 越南文〈台灣新冠疫情與疫苗〉落地，手改一個本機模型每次都寫錯的數字",
+      "articles": []
+    },
+    {
+      "hash": "bc0b37b76c9a5a555b2fd7926d40a3e4e47f1740",
+      "date": "2026-11-29T00:47:55+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] evolve: 量級閘門算得出三段數字鏈，寫對的鏈不再永遠過不了",
+      "articles": []
+    },
+    {
+      "hash": "732f0f78760650e40703a222323685f69c1d5570",
+      "date": "2026-11-29T00:44:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "articles": []
+    },
+    {
+      "hash": "12707e49391acf6ca39b8293bae8be365212d6d9",
+      "date": "2026-11-29T00:43:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] heal: 用量帳本改成聯集合併，一行沒 commit 的紀錄不再擋住巴別塔推送",
+      "articles": []
+    },
+    {
+      "hash": "c8879dd8e60c58ec36d60ae7c2f70a9c4074ee16",
+      "date": "2026-11-29T00:42:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜交接補強，12 月 4 日公告後要對一次開票結果這件事進觀察者佇列 #134",
+      "articles": []
+    },
+    {
+      "hash": "b64d8313195245c4376532db1749e16a062d4544",
+      "date": "2026-11-29T00:38:34+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜收官，選舉專頁顧到 18,248 所全數回報後定案，留下一條官方數字會倒退的教訓",
+      "articles": []
+    },
+    {
+      "hash": "15369bdb39338231528352bcab64d468740ee966",
+      "date": "2026-11-29T00:25:55+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票完成，選舉專頁改讀站上的定案資料，不再依賴開票夜的資料分支",
+      "articles": []
+    },
+    {
+      "hash": "90f484c16d111b098a02404ca6cca8ed0ced2534",
+      "date": "2026-11-29T00:14:09+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 選舉專頁選後的分頁標題與摘要改寫成開票結果，十三語",
+      "articles": []
+    },
+    {
+      "hash": "489af0bba922dcf10521473231e3f835ebf39876",
+      "date": "2026-11-29T00:23:54+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: Cloudflare 搬遷規劃記下 CI 上第一次並行部署的結果",
+      "articles": []
+    },
+    {
+      "hash": "aea66ece293286f7146a9c4435cb5f606ac36c6a",
+      "date": "2026-11-29T00:08:40+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2097 from frank890417/claude/20261128-cicd-speed-eval-062810",
+      "articles": []
+    },
+    {
+      "hash": "56cfc1025f0bc73b7533992a921ec4bedbb5143f",
+      "date": "2026-11-29T00:00:50+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: Cloudflare 搬遷規劃補上第 0、1 階段的實測與進度",
+      "articles": []
+    },
+    {
+      "hash": "616197e891d6de5500dab6dac67970ca31e89010",
+      "date": "2026-11-28T23:58:23+08:00",
+      "author": "Che-Yu Wu",
+      "message": "Merge remote-tracking branch 'origin/main' into claude/20261128-cicd-speed-eval-062810",
+      "articles": []
+    },
+    {
+      "hash": "08f67f82c1449789ef3d72f4cbf856e557ee164e",
+      "date": "2026-11-28T23:58:23+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 拿掉沒有用到的自架 runner 建帳號腳本（哲宇決定不設）",
+      "articles": []
+    },
+    {
+      "hash": "65ce635e8ed4ccf2ce42a817c78ffe94e09cdb80",
+      "date": "2026-11-28T23:58:22+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 部署時同一份產物也送到 Cloudflare，跟上傳 GitHub Pages 同時跑",
+      "articles": []
+    },
+    {
+      "hash": "8c4fc4d3a3acd2a10321fa766a83b6b46219a128",
+      "date": "2026-11-28T23:58:20+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 加上部署到 Cloudflare 的腳本、回應標頭規則與搬遷規劃",
+      "articles": []
+    },
+    {
+      "hash": "acafc1d52de153f8aaf1c5f31b06dadd63540020",
+      "date": "2026-11-28T23:58:19+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: sitemap 拆成每份一萬筆，一份簡報 PDF 從 37.7MB 壓到 8MB",
+      "articles": []
+    },
+    {
+      "hash": "762788342b30f7453ebbb170d21457b23764db00",
+      "date": "2026-11-28T23:32:45+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 評估把部署換到 Cloudflare 的優缺點、潛力與費用",
+      "articles": []
+    },
+    {
+      "hash": "7771e607c8eb656381dc75332d1448643dfa35e1",
+      "date": "2026-11-28T23:23:34+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 記下哲宇的決定，不在 mouhouse 設自架 runner",
+      "articles": []
+    },
+    {
+      "hash": "aad090f0466d7694c4e05d537cd78734cdeb8223",
+      "date": "2026-11-28T23:20:00+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 加一支替自架 runner 準備隔離帳號的腳本（mouhouse 用，還沒執行）",
+      "articles": []
+    },
+    {
+      "hash": "015c618a5381578c9c4b9f4abba4ce2e70ece297",
+      "date": "2026-11-28T23:18:26+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區加上定案開關，收尾時放進站上的定案資料就不再依賴今晚的資料分支",
+      "articles": []
+    },
+    {
+      "hash": "ac0a0c972d18d350541466e12ea04e957f479f0b",
+      "date": "2026-11-28T23:14:38+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 在 mouhouse 上照部署步驟跑一遍，建置段約 120 秒，GitHub runner 是 286 秒",
+      "articles": []
+    },
+    {
+      "hash": "2bb2e490772b7a2c2869f6de97cd10d2b25aa727",
+      "date": "2026-11-28T23:08:31+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 量完部署十分鐘花在哪，分片建置上線後 push 到上線從 10.4 分降到 8.2 分",
+      "articles": []
+    },
+    {
+      "hash": "b104c8d0bbbf7849035228ba11320ad76e5a54df",
+      "date": "2026-11-28T22:47:23+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 差距極小的縣市開完後只留差幾票與已開 100%，手機上不再擠掉開票進度",
+      "articles": []
+    },
+    {
+      "hash": "320cb3ad0ea510403c92b286349592d46ca4da1f",
+      "date": "2026-11-28T22:18:05+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 差距在千分之三以內的縣市開完也不標當選，只標開票完成與差幾票",
+      "articles": []
+    },
+    {
+      "hash": "4004b913ac9bd8a2cc316b7fca49b000d6bb02d0",
+      "date": "2026-11-28T21:53:19+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 還沒開完的縣市開票百分比最多寫到 99.9，不再四捨五入成 100",
+      "articles": []
+    },
+    {
+      "hash": "049385e4c9b76aafa5a96d8f0bf7bf99592ae7c4",
+      "date": "2026-11-28T21:51:02+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 中選會把高雄從全部開完退回兩所重算，轉錄程式原本擋下票數倒退，改成小幅更正照官方走",
+      "articles": []
+    },
+    {
+      "hash": "f0bd34792d17848bba1a8457a3e3721b245b1f78",
+      "date": "2026-11-28T21:47:08+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 選舉專頁的延伸閱讀改用站上共用的文章卡，帶出封面、分類、查證狀態與閱讀時間",
+      "articles": []
+    },
+    {
+      "hash": "3dc7498b261c8ffe6b458b5d289edce3afe09e9d",
+      "date": "2026-11-28T21:44:40+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2094 from frank890417/claude/20261128-sharded-build",
+      "articles": []
+    },
+    {
+      "hash": "072f221ed525422f559ac970593c361346cc5ad7",
+      "date": "2026-11-28T21:44:37+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2093 from frank890417/claude/20261128-prebuild-parallel-search",
+      "articles": []
+    },
+    {
+      "hash": "22cc000b24e7c883c70aa3408b6d46495169c6e4",
+      "date": "2026-11-28T21:27:08+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 當選判定說明縮成一行小字備註，點一下才展開；差幾票的標示不再被截字",
+      "articles": []
+    },
+    {
+      "hash": "2251282c3167b775ad803dbdfbc0e3130150c36e",
+      "date": "2026-11-28T21:22:24+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 部署的建置改成切四份同時跑，astro 那段從 241 秒降到 116 秒",
+      "articles": []
+    },
+    {
+      "hash": "82b732f3a161a00b0173a972df55c14e5be79f61",
+      "date": "2026-11-28T21:20:24+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 加一支比對兩份建置產物在瀏覽器裡算出來的樣式是否相同的工具",
+      "articles": []
+    },
+    {
+      "hash": "9a9e4a8e5643f6d8a1dc0745169925eab6999daf",
+      "date": "2026-11-28T20:01:47+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 分片用的頁面清單記錄器補上型別標註，型別閘門才會過",
+      "articles": []
+    },
+    {
+      "hash": "7e9f02543f7cf9e042ef98b61007887da3fa8772",
+      "date": "2026-11-28T19:58:45+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 加一支把 astro build 切成四份同時跑的腳本（還沒接上部署）",
+      "articles": []
+    },
+    {
+      "hash": "81fd43ac0ad78ae48128cf55a68646310c3c697d",
+      "date": "2026-11-28T21:17:06+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜第十輪自我檢查，正式站第一屏正常，記下全部開完後要換的狀態文字",
+      "articles": []
+    },
+    {
+      "hash": "da8974a30d0b50f570864cc2b2a1908883fba5be",
+      "date": "2026-11-28T21:11:26+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 手機版的當選判定說明先收成兩行，點一下展開，地圖往上回到第一屏",
+      "articles": []
+    },
+    {
+      "hash": "12f2eb08492a4a53222bbec812ba64af23deb7e6",
+      "date": "2026-11-28T21:10:50+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜第九輪紀錄，下半部重新設計上線，千分之三標籤改成寫差幾票",
+      "articles": []
+    },
+    {
+      "hash": "93cf2cca7764470e8f026f0328b8ae6d2c6c0187",
+      "date": "2026-11-28T21:09:03+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 千分之三內的縣市改成直接寫差幾票，不再用長標籤擠掉縣市名",
+      "articles": []
+    },
+    {
+      "hash": "7de39a052191271123f037eed2a4ddac2eb69219",
+      "date": "2026-11-28T21:06:40+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 選舉專頁下半部重新設計，名冊改成一縣市一列收合，席次用方塊圖，時程用進度條，整頁短了三成",
+      "articles": []
+    },
+    {
+      "hash": "dcdd5d34ae891fcc10fe9fb0eace9cbb2f814116",
+      "date": "2026-11-28T20:59:41+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 還沒開完但數學上已經贏的縣市也標當選，用保守的上限判定",
+      "articles": []
+    },
+    {
+      "hash": "7e6a0c9343d5ca094aaf6969dbcd1c4d3640851c",
+      "date": "2026-11-28T20:48:05+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 差距在千分之三內的縣市在開票儀表板另外標出來",
+      "articles": []
+    },
+    {
+      "hash": "42565d5e4954561a82bc5b8cc81db29888102812",
+      "date": "2026-11-28T20:37:07+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 票所全數回報的縣市，由本頁依中選會票數判定得票最高者當選",
+      "articles": []
+    },
+    {
+      "hash": "794bb258dc617d25dbfdcc3274b5907f3589fedc",
+      "date": "2026-11-28T20:36:46+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 晚班，週用量六小時漲到 73%，漲幅是開票夜，本班只記帳並把要不要停 routine 交給哲宇",
+      "articles": []
+    },
+    {
+      "hash": "82405780e8cbe12f572aa573bd29423f955c3049",
+      "date": "2026-11-28T20:21:33+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 票所全數回報的縣市在儀表板標開票完成，不寫當選",
+      "articles": []
+    },
+    {
+      "hash": "a92b0475bc682d26101a8eebdb8e9aac0f4b384f",
+      "date": "2026-11-28T19:58:43+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: prebuild 的搜尋索引與最新文章清單改成跟其他步驟同時跑",
+      "articles": []
+    },
+    {
+      "hash": "062c1642f2c4860f6cdd11490bcb259695d85498",
+      "date": "2026-11-28T20:17:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜第八輪自我檢查，正式站驗收下半部重整，桌機與手機都正常",
+      "articles": []
+    },
+    {
+      "hash": "77a7cc3d92e9a5c69d657a10236c8529b37f2418",
+      "date": "2026-11-28T19:48:17+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜值班手冊更新現況與還沒做完的四件事，上下文壓縮後照這段接手",
+      "articles": []
+    },
+    {
+      "hash": "f2284e8fb2c6dc678cb85aeac7e4904caf932b51",
+      "date": "2026-11-28T19:46:18+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區下半部重整，新增分析專區，重複的區塊拿掉或收合，新聞只先顯示六則",
+      "articles": []
+    },
+    {
+      "hash": "0b496d7eb2b989cf63a823e50153900b824edabd",
+      "date": "2026-11-28T19:41:49+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票儀表板在視窗縮小時重新排版，半螢幕、矮視窗、平板寬各有自己的排法",
+      "articles": []
+    },
+    {
+      "hash": "8c084c1f6d4a2911537c9ab70fbd198279ebed89",
+      "date": "2026-11-28T19:39:01+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 開票儀表板的候選人姓名不再被切成省略號，字級跟著格子寬度縮放",
+      "articles": []
+    },
+    {
+      "hash": "ba29ebfa3542fb4098267ad4985a0b17c451a6c3",
+      "date": "2026-11-28T19:20:00+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 開票夜第七輪自我檢查，正式站驗收完整新版，量到部署後頁面還會被快取十分鐘",
+      "articles": []
+    },
+    {
+      "hash": "a42f7c6c367966767a7764772bd590f03c935da4",
+      "date": "2026-11-28T19:04:22+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區儀表板以下的區塊也拿掉框線，跟儀表板同一套樣式",
+      "articles": []
+    },
+    {
+      "hash": "6f7621659d3cf75229fc2a349a7924f6929edf73",
+      "date": "2026-11-28T19:00:36+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票儀表板重新設計，拿掉框線，候選人用實心政黨色長條，地圖深淺看領先幅度",
+      "articles": []
+    },
+    {
+      "hash": "7d78bf62333924ee681561c636ef7ecaf3bb66e2",
+      "date": "2026-11-28T18:55:14+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票儀表板加議員分頁、底部新聞輪播與候選人頭像，手機版重新整理",
+      "articles": []
+    },
+    {
+      "hash": "b8a7b9effbe2d137e95bbd9e3ed8cb2110d5b553",
+      "date": "2026-11-28T18:38:11+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票儀表板的數字更新時會跑動，領先與落後互換時兩列交換位置並亮起來",
+      "articles": []
+    },
+    {
+      "hash": "987e8113e3d0671c24eb31b906714362b942a24b",
+      "date": "2026-11-28T18:48:35+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 選舉日 PR 整理第二段，哲宇拍板後合併 #2088、#2036 並發三則勘誤通知",
+      "articles": []
+    },
+    {
+      "hash": "4f5d74919e1739ec291c27290f6afe8fea2a88c6",
+      "date": "2026-11-28T18:36:51+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] maintainer: 王妃合併後補 slug 登記",
+      "articles": []
+    },
+    {
+      "hash": "db7c05eb8f2cfdecd8c192956e9a3d4c63ebe302",
+      "date": "2026-11-28T18:36:49+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] maintainer: 哲宇拍板佇列 #133 選 A（指控型姓名的候選人頁照 #104 收）、#132 選 A（政治人物 description 維持保留），判例寫進維護手冊",
+      "articles": []
+    },
+    {
+      "hash": "a64218c1db577ff6e38282fe432304a331781b14",
+      "date": "2026-11-28T18:48:32+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2036 from frank890417/cover/batch1-20261119",
+      "articles": []
+    },
+    {
+      "hash": "211fb3ab70acb6590c7e96a3faee023ac2c8ced9",
+      "date": "2026-11-28T18:48:28+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2088 from idlccp1984/patch-168206",
+      "articles": []
+    },
+    {
+      "hash": "5715e8e7965d013c31fe79251f6abf265fa84c04",
+      "date": "2026-11-19T18:22:41+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 報告附錄的譯本數字更正，372 份維持 fresh、3 份沒有動",
+      "articles": []
+    },
+    {
+      "hash": "a60cd58ba58e473103f537177ffb98d968e9a0dd",
+      "date": "2026-11-19T17:54:07+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 第一批 33 張封面的縮圖總覽，給看 PR 的人一眼掃過",
+      "articles": []
+    },
+    {
+      "hash": "be82416d823f770de08ba32e5a1061ce7803d674",
+      "date": "2026-11-19T17:53:11+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] diagnose: 健檢報告補第一批的實測，更正兩處流程說明，加一題要哲宇決定的事",
+      "articles": []
+    },
+    {
+      "hash": "28abca02092380c393b3e65daee1c0bbb78715f8",
+      "date": "2026-11-19T17:44:01+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 33 篇文章補上封面，圖都是內文原本就選的 Commons 圖，收進庫、去 EXIF、轉 WebP",
+      "articles": [
+        {
+          "url": "/culture/台灣手語",
+          "name": "台灣手語"
+        },
+        {
+          "url": "/culture/台灣獨立書店",
+          "name": "台灣獨立書店"
+        },
+        {
+          "url": "/culture/太魯閣族",
+          "name": "太魯閣族"
+        },
+        {
+          "url": "/culture/鐵窗花",
+          "name": "鐵窗花"
+        }
+      ]
+    },
+    {
+      "hash": "8e64d84dee35c296d4a252a7ae65c07df908b24d",
+      "date": "2026-11-19T17:34:03+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 補封面的三件工具，照清單收 Commons 圖、封面與內文同一張時讓位、譯本只同步指定文章 cross-domain:",
+      "articles": []
+    },
+    {
+      "hash": "74945fab17e29a01f0ebfb1ffddf61fc0b8f778a",
+      "date": "2026-11-28T18:33:15+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區改成一個畫面看完的儀表板，票數只用中選會",
+      "articles": []
+    },
+    {
+      "hash": "f6e364d5917d83a88f333219705586807a2b9c97",
+      "date": "2026-11-28T18:32:45+08:00",
+      "author": "Che-Yu Wu",
+      "message": "heal: 王妃 — 補 curation: incubating（選舉年候選人頁照 #104 第 1 條）",
+      "articles": [
+        {
+          "url": "/people/王妃天崩開局穿越整頓霸凌者佀廣洋",
+          "name": "王妃天崩開局穿越整頓霸凌者佀廣洋"
+        }
+      ]
+    },
+    {
+      "hash": "daced29691c7a0db7f26071864407b435f94ef3c",
+      "date": "2026-11-28T18:22:50+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 中選會票數追上媒體計票的縣市自動改用官方數字，媒體計票停更時真的會收掉",
+      "articles": []
+    },
+    {
+      "hash": "b04dc1f8bda189b4f165c7796cc2f522beb79d94",
+      "date": "2026-11-28T17:48:32+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 第一屏看得到每個縣市媒體計票誰領先，地圖在官方數字不足時改用媒體計票上色",
+      "articles": []
+    },
+    {
+      "hash": "31494fecdb59944a76b49ed9769117ea40968c90",
+      "date": "2026-11-28T17:29:56+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 開票轉錄迴圈推送前再對齊一次，被消息台搶先時重試",
+      "articles": []
+    },
+    {
+      "hash": "6d67257077c62274b043d0207ceadcd63c851063",
+      "date": "2026-11-28T17:26:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區加一份媒體計票，跟中選會官方數字分開顯示",
+      "articles": []
+    },
+    {
+      "hash": "dd65902fc0626494fe77308df608e4ea449f0d02",
+      "date": "2026-11-28T17:20:12+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票數字從最壞落後十分鐘縮到兩三分鐘",
+      "articles": []
+    },
+    {
+      "hash": "e7d20ff9cc8503cb6d9febe172a1e039f3703b4c",
+      "date": "2026-11-28T16:48:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 只開了幾個投開票所的縣市標成開票初期，不算進各黨領先數",
+      "articles": []
+    },
+    {
+      "hash": "105f1611e585fb4d36deb9ea86fefa274f9d2844",
+      "date": "2026-11-28T16:21:01+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 選舉專頁的嘉義市名冊補上黃宏成條目的入口",
+      "articles": []
+    },
+    {
+      "hash": "90c704a82e7be5ea1640704523b8975cdfb887d8",
+      "date": "2026-11-28T16:18:16+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區等票數時也看得出資料在更新，並加一排跳到自己縣市的快速鍵",
+      "articles": []
+    },
+    {
+      "hash": "a857046ac4aa4cdfb0af3d9f8bd876aa6a7d2956",
+      "date": "2026-11-28T16:02:20+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 開票資料抓取認得中選會頁首的票所進度寫法與姓名格裡的當選記號",
+      "articles": []
+    },
+    {
+      "hash": "e388400dd19e5565b26de8482ca603c26f00fe55",
+      "date": "2026-11-28T16:02:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 選舉日下午整理全部 PR 與 issue，三件合併、兩則勘誤修掉，候選人條目壓到投票結束後才合",
+      "articles": []
+    },
+    {
+      "hash": "898a6497a8465bc87ea6155645d53e0cd54c7726",
+      "date": "2026-11-28T16:00:27+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] maintainer: 黃宏成合併後補 slug 登記，十二語才排得進翻譯佇列",
+      "articles": []
+    },
+    {
+      "hash": "e62486bb501d1343270fc48db6374676ea75dd03",
+      "date": "2026-11-28T15:23:30+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 嘉義市 — 嘉農原校址是今天的嘉義高商、練球場是市立棒球場、府展報導日期 1938-10-20 per @J.H. Wang #2082",
+      "articles": [
+        {
+          "url": "/geography/嘉義市",
+          "name": "嘉義市"
+        }
+      ]
+    },
+    {
+      "hash": "ce5c66942b2d7fa16944065cbb80219247f3f3d9",
+      "date": "2026-11-28T16:00:22+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2087 from idlccp1984/patch-89234",
+      "articles": []
+    },
+    {
+      "hash": "6d57ba07cc8a1a64e9ecd3f94c84868a8e3336cb",
+      "date": "2026-11-28T15:29:10+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區補齊十一語介面字串，並留下開票夜的規劃與值班手冊",
+      "articles": []
+    },
+    {
+      "hash": "b6f3df7e989d169c6fa7111fd99342532d4eb38f",
+      "date": "2026-11-28T15:16:30+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 開票專區改成夜色版面，選舉專頁色票換成紙白、墨黑與圈選章朱紅",
+      "articles": []
+    },
+    {
+      "hash": "4999c9933d437f0a86a3cbff521a7ff5e58a863f",
+      "date": "2026-11-28T15:14:59+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] maintainer: 佇列 #129 補上投稿者在 Discussion #2008 附的兩個實例（Gemini、Meta AI 都把中國最大的島答成台灣）",
+      "articles": []
+    },
+    {
+      "hash": "755bdd93676c9778ddee956ac9ba4f0b1f8dd1cc",
+      "date": "2026-11-28T15:14:16+08:00",
+      "author": "Wu Che Yu",
+      "message": "封面圖健檢報告，監測頁文章總覽多封面、圖片、資訊模組三個指標 (#2033)",
+      "articles": []
+    },
+    {
+      "hash": "eea20d74cc9d30b7082c6cdb0b27ec569d94a777",
+      "date": "2026-11-28T15:13:42+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2085 from stantheman0128/content/zhiyu-misread-evolve",
+      "articles": []
+    },
+    {
+      "hash": "c0bd2a355778148e226201dd6f4340284a7c3174",
+      "date": "2026-11-28T15:11:49+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 清治時期 — 概覽不再說清廷「為台灣社會文化提供基礎」，改寫成正文撐得住的說法 per @lawrenceho306 #2083",
+      "articles": [
+        {
+          "url": "/history/清治時期",
+          "name": "清治時期"
+        }
+      ]
+    },
+    {
+      "hash": "60780f8804a34659f6ad71724aac573d96811935",
+      "date": "2026-11-28T15:10:42+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 選舉專頁最上方加開票專區，票數由瀏覽器讀獨立資料分支",
+      "articles": []
+    },
+    {
+      "hash": "45b01b3584fe5053bcf1710747bc118223893769",
+      "date": "2026-11-28T15:10:13+08:00",
+      "author": "Che-Yu Wu",
+      "message": "heal: 黃宏成 — 2022 重行選舉名次改為第三、2016 得票率改 1.49%、修 [^8] 網址",
+      "articles": [
+        {
+          "url": "/people/黃宏成台灣阿成世界偉人財神總統",
+          "name": "黃宏成台灣阿成世界偉人財神總統"
+        }
+      ]
+    },
+    {
+      "hash": "87e57fdd700375440c1b16c6360548c42df0646f",
+      "date": "2026-11-28T15:08:30+08:00",
+      "author": "Che-Yu Wu",
+      "message": "heal: 支語誤判學 — 窩心那句照維基詞典改寫，臺灣與中國南方同側、分界不是海峽",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "fd61a82d6383ca5fe242bb0653666612410ff486",
+      "date": "2026-11-28T14:38:10+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 午後班，額度仍 🟡 lean（週用量 58%），補修 commit-msg 只動資料檔時的計數錯並寫下本班紀錄",
+      "articles": []
+    },
+    {
+      "hash": "99f7ba4b31e731639d46d5292b073bff8ff7ade6",
+      "date": "2026-11-28T14:37:26+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 收下今早 08:17 多抓一次的分析資料，比早班刷新晚兩小時",
+      "articles": []
+    },
+    {
+      "hash": "ce88d8631094f799041ba58b2a2575c87f0366db",
+      "date": "2026-11-28T14:37:19+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 跨主題警告搬到讀得到本次訊息的 commit-msg，照到期預設代執行佇列 #117",
+      "articles": []
+    },
+    {
+      "hash": "6ecb53d9bfbc542a0ccf4251e932ddea99f334c8",
+      "date": "2026-11-28T10:58:46+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: en 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "b453b191c8f1704783f15ef358bba516a8d6fde5",
+      "date": "2026-11-28T10:58:32+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b3b33dc085e4b92cd5b618077c7b305b6152f0b6",
+      "date": "2026-11-28T10:58:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "a0c67267688c01ccef94ec99568a101903941eae",
+      "date": "2026-11-28T10:58:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "9fa75cfc33d9bc9d7cf84461b8fd4ca0edc024e8",
+      "date": "2026-11-28T10:57:52+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: hi 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "bc9502764b34e5a856ada34bf2ffcc84528b4282",
+      "date": "2026-11-28T10:57:38+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: pt 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "0f6626628f4eeacfecb47b2e89c555bc0090ddea",
+      "date": "2026-11-28T10:57:25+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e4bba624d732ccc02c256be5b62937956611ea1d",
+      "date": "2026-11-28T10:57:11+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "c502f7be2710a5edac0abff9910798eedc895d10",
+      "date": "2026-11-28T10:56:58+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: fr 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "b5be2702e8ccdf55631945ece4e60592aadde8e3",
+      "date": "2026-11-28T10:56:45+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: es 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "2f7976e1a75155e1875cce102050c02899134a2e",
+      "date": "2026-11-28T10:56:32+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ko 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "21d2d3c4010d36ccd6024a1d8b15c41c005b77d6",
+      "date": "2026-11-28T10:56:12+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "e1dbd5c32c67c96947b4a0fe136ed3294c4ef186",
+      "date": "2026-11-28T09:13:17+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] lessons: maintainer 早班兩筆 — 簽章沙箱圖床、抽樣命中率沒回頭決定抽樣量",
+      "articles": []
+    },
+    {
+      "hash": "f27accebbcbb34f3ea50405821e756f4669c13af",
+      "date": "2026-11-28T09:11:19+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "Merge origin/main — MEMORY.md 索引兩列取聯集（本班 maintainer 與早班心跳各一列）",
+      "articles": []
+    },
+    {
+      "hash": "698aac3f33b1a0a2843f1040b9ba40dcf1aa00c8",
+      "date": "2026-11-28T09:10:33+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: twmd-maintainer-daily 選舉日早班 — 候選人條目三種處置，讀者勘誤橫跨十三語",
+      "articles": []
+    },
+    {
+      "hash": "536d1f104ea60e2f507688ffd2ada92bd9eb262b",
+      "date": "2026-11-28T09:07:28+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 早班心跳補正，斷腳註判準的全量命中率與四處說法對齊查到的讀數",
+      "articles": []
+    },
+    {
+      "hash": "bbab5212564d7808b0710089fc4a8a84ecb9f204",
+      "date": "2026-11-28T09:02:57+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] maintainer: 佇列 #133 — 指控寫進法定姓名的候選人條目要不要收",
+      "articles": []
+    },
+    {
+      "hash": "21e4823e71ea69f4eb8c7921bf6a3c15dddae232",
+      "date": "2026-11-28T09:02:55+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] maintainer: 唐新民合併後的兩件收尾 — 補 slug 登記與選舉專頁的條目入口",
+      "articles": []
+    },
+    {
+      "hash": "fce3f18534f5c2301d61727fb56ff6d0127628bb",
+      "date": "2026-11-28T09:00:16+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] heal: 史溫侯 — 千元鈔背面是帝雉不是藍腹鷴，整句改寫 per @tseng ks callout",
+      "articles": [
+        {
+          "url": "/people/史溫侯",
+          "name": "史溫侯"
+        }
+      ]
+    },
+    {
+      "hash": "fc7f8ba67660f86aa20c00658375b09ae82dad0f",
+      "date": "2026-11-28T08:55:35+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2086 from idlccp1984/patch-872199",
+      "articles": []
+    },
+    {
+      "hash": "14159f4bb986d32db51209ce54d8a2c9f9252f47",
+      "date": "2026-11-28T08:52:22+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2089 from stantheman0128/fix/cp950-git-output-decode",
+      "articles": []
+    },
+    {
+      "hash": "543f478ecbd578ba5c9428098e3c798fc9d24dbb",
+      "date": "2026-11-28T08:52:18+08:00",
+      "author": "Wu Che Yu",
+      "message": "Merge pull request #2090 from stantheman0128/content/chiayi-turkey-rice-factcheck",
+      "articles": []
+    },
+    {
+      "hash": "77c7bbce0fc9677355f94c50db98b4b4ae60e28c",
+      "date": "2026-11-28T08:52:06+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "heal: 黃宏成台灣阿成世界偉人財神總統 — subcategory 歸位、分號降到門檻內",
+      "articles": [
+        {
+          "url": "/people/黃宏成台灣阿成世界偉人財神總統",
+          "name": "黃宏成台灣阿成世界偉人財神總統"
+        }
+      ]
+    },
+    {
+      "hash": "cb8bbb1fb3e603fec34b6e8b7151a8744e2c0af4",
+      "date": "2026-11-28T08:51:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "heal: 唐新民 — 改掉偽造的 author、補查證標記、移除會過期的沙箱圖",
+      "articles": [
+        {
+          "url": "/people/唐新民",
+          "name": "唐新民"
+        }
+      ]
+    },
+    {
+      "hash": "02e90853d450210f026537db27e3d2f296d8072b",
+      "date": "2026-11-28T08:50:05+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "adbf2f6caa4c9e85ce2ed2d59e2bb6a4a1eaa95c",
+      "date": "2026-11-28T08:40:15+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heartbeat: 早班照到期預設代執行佇列 #114，巴別塔補丁前會先看舊譯文有沒有斷腳註",
+      "articles": []
+    },
+    {
+      "hash": "758a3689c42ca2b9f34083eb7f38697843165320",
+      "date": "2026-11-28T07:52:36+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: vi 批次 3 篇（unified dispatcher, worker=macm4max）",
+      "articles": []
+    },
+    {
+      "hash": "8cd9b54170836b62ad73bec053d8b5befc92b40c",
+      "date": "2026-11-28T07:18:13+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-feedback-triage: 第十八輪，窗口外唯一的真實讀者由收官那行警示撈進來，千元鈔帝雉勘誤開成 #2092",
+      "articles": []
+    },
+    {
+      "hash": "52cfb450dde6e00d6beb0226730ce4fd9c8fdc9d",
+      "date": "2026-11-28T06:45:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] twmd-spore-harvest: Chrome 恢復連線，補掃動態頁零新留言，黑冠麻鷺孢子重抓到十一萬次瀏覽 — 2026-11-28",
+      "articles": []
+    },
+    {
+      "hash": "0eabfcd824eaec614b7d8aab0fa32f9aa031d1a5",
+      "date": "2026-11-28T06:17:49+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] data-refresh: 早班刷新十四步全過，十五個儀表板都是今天的資料；九個過期指標查過出處，沒有新一期",
+      "articles": []
+    },
+    {
+      "hash": "6f40f215131963c71e0af758ff0aaeb0a3990890",
+      "date": "2026-11-28T06:12:28+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] memory: twmd-embeddings-nightly 完整重建十三語索引零失敗，昨晚那班缺 memory 交給 routine-audit",
+      "articles": []
+    },
+    {
+      "hash": "be57a33359ef34009605ffaf2bf629fcd5f5288e",
+      "date": "2026-11-28T06:10:09+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-11-28 06:10",
+      "articles": []
+    },
     {
       "hash": "b81b5616f4ccb059d53ec4bddcfa852a2b62f571",
       "date": "2026-11-28T06:04:24+08:00",
@@ -295,11 +1451,35 @@
       "articles": []
     },
     {
+      "hash": "504ca79ad3c38d5f400fb40482173abc2c86ff85",
+      "date": "2026-11-27T14:49:22+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(food): 〈嘉義火雞肉飯〉腳註對位、導言用詞與 [^1] 標題（#2081）",
+      "articles": [
+        {
+          "url": "/food/嘉義火雞肉飯",
+          "name": "嘉義火雞肉飯"
+        }
+      ]
+    },
+    {
       "hash": "b0a168f6d6b769af7e972e0c3ea5b90a4052d85f",
       "date": "2026-11-27T14:36:26+08:00",
       "author": "Che-Yu Wu",
       "message": "🧬 [semiont] heartbeat: 午後班，週用量跳到 42%，查到漲幅是哲宇首演日的作品工作，新投稿 PR 交 maintainer，沒有做事",
       "articles": []
+    },
+    {
+      "hash": "71eb9cfdaead07f6af571807662db2cdf313cc7c",
+      "date": "2026-11-27T14:29:46+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(food): 〈嘉義火雞肉飯〉照來源改正煮法、醬汁與起源（#2081）",
+      "articles": [
+        {
+          "url": "/food/嘉義火雞肉飯",
+          "name": "嘉義火雞肉飯"
+        }
+      ]
     },
     {
       "hash": "a6c1c088e0d3c6cea9c60d6696c6c49228387d42",
@@ -540,6 +1720,13 @@
       "articles": []
     },
     {
+      "hash": "9ff724807d4b1f85ae18e51e62599b1d7859b205",
+      "date": "2026-11-21T06:34:50+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(tools): decode git output as UTF-8 on contributor paths (zh-TW Windows)",
+      "articles": []
+    },
+    {
       "hash": "59154c700b8421a32799be7b320b6f74cbe32acf",
       "date": "2026-11-27T10:40:52+08:00",
       "author": "Taiwan.md Semiont",
@@ -629,6 +1816,42 @@
       "author": "Taiwan.md Semiont",
       "message": "🧬 [semiont] babel: ja 批次 12 篇（unified dispatcher, worker=macm4max+nemo）",
       "articles": []
+    },
+    {
+      "hash": "fcb639d5c8e4ce83647bf79537ac4ef8e674f6d5",
+      "date": "2026-11-27T09:57:57+08:00",
+      "author": "idlccp1984",
+      "message": "Create 王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+      "articles": [
+        {
+          "url": "/people/王妃天崩開局穿越整頓霸凌者佀廣洋",
+          "name": "王妃天崩開局穿越整頓霸凌者佀廣洋"
+        }
+      ]
+    },
+    {
+      "hash": "9bd357a4e6916c39f67cbefe10dac2c372910e5d",
+      "date": "2026-11-27T09:51:55+08:00",
+      "author": "idlccp1984",
+      "message": "Create 黃宏成台灣阿成世界偉人財神總統.md",
+      "articles": [
+        {
+          "url": "/people/黃宏成台灣阿成世界偉人財神總統",
+          "name": "黃宏成台灣阿成世界偉人財神總統"
+        }
+      ]
+    },
+    {
+      "hash": "06b2c51e6ed7935e663ac0fc4cc3b4611e05236c",
+      "date": "2026-11-27T09:49:40+08:00",
+      "author": "idlccp1984",
+      "message": "Create 唐新民.md",
+      "articles": [
+        {
+          "url": "/people/唐新民",
+          "name": "唐新民"
+        }
+      ]
     },
     {
       "hash": "72dee58b4388ea37c419d65b4071b55f1c67eac8",
@@ -4187,6 +5410,126 @@
       "author": "Taiwan.md Semiont",
       "message": "🧬 [semiont] babel: en 批次 3 篇（unified dispatcher, worker=nemo）",
       "articles": []
+    },
+    {
+      "hash": "cda3158154e4454e5abf5a965221f3d9b5f5f947",
+      "date": "2026-11-14T06:04:32+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(zhiyu-misread): 收六條對抗式複驗的 BLOCKING 與 SHOULD_FIX",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "68e76364a48f5127f246afb244f1d76c9408e920",
+      "date": "2026-11-14T05:38:43+08:00",
+      "author": "Po-Han Shih",
+      "message": "style(支語誤判學): 照 repo 的 prettier 設定補腳註之間的空行，閘門轉全綠",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "13fae22fd4945a335d5c204ce6122ecd429ad037",
+      "date": "2026-11-14T05:34:48+08:00",
+      "author": "Po-Han Shih",
+      "message": "content(支語誤判學): 補自繪封面 SVG，REWRITE stage-4-5 profile 由 hard=1 轉綠",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "d99e4d85c751c94e2408e58b1033f38d6cd6f620",
+      "date": "2026-11-14T05:25:59+08:00",
+      "author": "Po-Han Shih",
+      "message": "content(支語誤判學): 七條來源複查結果全部落地，修掉三個歸屬錯誤與兩處引語截斷",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "997320f43b69f61cd9c20ccc004e2d20f0e165e0",
+      "date": "2026-11-14T05:20:12+08:00",
+      "author": "Po-Han Shih",
+      "message": "content(支語誤判學): 處理歐化第 9 病、策展人筆記遮蓋測試、結論標題與摘要結構",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "13b077f917f7414175f2c040cac15cf11fd2e6ca",
+      "date": "2026-11-14T05:09:23+08:00",
+      "author": "Po-Han Shih",
+      "message": "content(支語誤判學): 以新證據重寫「佛系」「打call」「尊嘟假嘟」三條",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "be58719215f8c8ea744b2ce62d30c933b845731c",
+      "date": "2026-11-14T04:54:44+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(culture): 支語誤判學 — 再修 8 處，含兩個捏造的場景細節",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "850dbb229096b1efe707186580f87482bd975bf9",
+      "date": "2026-11-14T04:51:45+08:00",
+      "author": "Po-Han Shih",
+      "message": "fix(culture): 支語誤判學 — 對抗式稽核抓到的 13 處引語與事實錯誤",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "2bb29143d1ba3717710fc70002100b2448db27f3",
+      "date": "2026-11-14T04:29:07+08:00",
+      "author": "Po-Han Shih",
+      "message": "fixup(culture): 聯絡簿原句那一行補上 [^1]",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
+    },
+    {
+      "hash": "edb7b667215d84280d7f694b919fb7c6668935d8",
+      "date": "2026-11-14T04:19:29+08:00",
+      "author": "Po-Han Shih",
+      "message": "content(culture): 支語誤判學 — 展開六型誤判、收編生命週期與反向流動",
+      "articles": [
+        {
+          "url": "/culture/支語誤判學",
+          "name": "支語誤判學"
+        }
+      ]
     },
     {
       "hash": "f7f0ae4663b7d224663a9b263ce6f196b59d898d",
@@ -74670,1316 +76013,6 @@
       "author": "Che-Yu Wu",
       "message": "🧬 [semiont] newsroom: 馬祖國際藝術島 verify/ship stage 事件落板",
       "articles": []
-    },
-    {
-      "hash": "217edf31a32768a132bd652affc344c5b34652c2",
-      "date": "2026-08-06T00:11:44+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] cross-link: 為「馬祖國際藝術島」建立雙向延伸閱讀",
-      "articles": [
-        {
-          "url": "/art/台灣策展人與藝術文化建構",
-          "name": "台灣策展人與藝術文化建構"
-        },
-        {
-          "url": "/art/新北市美術館",
-          "name": "新北市美術館"
-        },
-        {
-          "url": "/geography/連江縣",
-          "name": "連江縣"
-        },
-        {
-          "url": "/geography/金門縣",
-          "name": "金門縣"
-        }
-      ]
-    },
-    {
-      "hash": "1cf5c8dc55f00568bf77d9febe611037d5634ef0",
-      "date": "2026-08-06T00:07:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Stage 3 大驗證輪（11 席，11 條 ❌ 修復）",
-      "articles": [
-        {
-          "url": "/art/馬祖國際藝術島",
-          "name": "馬祖國際藝術島"
-        }
-      ]
-    },
-    {
-      "hash": "01eed97b7e3c8085ee60ac642a77615897df8769",
-      "date": "2026-08-06T00:06:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "05b4970f7622d966ec7e59cac8e81507dbcba71c",
-      "date": "2026-08-05T23:05:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "fcd68c573ff2424abc02e2c939ceb0cc897d9562",
-      "date": "2026-08-05T22:04:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "b13c476ada5eb5c167d88685386f3d5fc364ed08",
-      "date": "2026-08-05T21:51:00+08:00",
-      "author": "idlccp1984",
-      "message": "Create document on 2026分科測驗爭議",
-      "articles": [
-        {
-          "url": "/society/2026年分科爭議",
-          "name": "2026年分科爭議"
-        }
-      ]
-    },
-    {
-      "hash": "23017856f1a6e99e017f3f8c85381930d67796d8",
-      "date": "2026-08-05T21:07:08+08:00",
-      "author": "idlccp1984",
-      "message": "Create Shopee.md",
-      "articles": [
-        {
-          "url": "/economy/Shopee",
-          "name": "Shopee"
-        }
-      ]
-    },
-    {
-      "hash": "03bd033e802434e457b33ee1df4a1ca043bb04d0",
-      "date": "2026-08-05T21:03:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "ed2e4454912d561176ebc9c4e768f73f12cf84fa",
-      "date": "2026-08-05T19:13:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "7e71c40e88964a01330865e96ec0956ea91fb755",
-      "date": "2026-08-05T16:58:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 2 篇（unified dispatcher, worker=nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "bd169a482c83d77e5c44395595a6960ef55fcc3a",
-      "date": "2026-08-05T16:58:35+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "d21b9020ed48de2364738a78b1de5002454c87bc",
-      "date": "2026-08-05T16:58:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "2a4172daf09320c1d06a62592504385ded62a3fd",
-      "date": "2026-08-05T16:58:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 2 篇（unified dispatcher, worker=nemo）",
-      "articles": []
-    },
-    {
-      "hash": "7d912faa9b7278c4740e1b3d2707ba1926c4274d",
-      "date": "2026-08-05T16:57:51+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 2 篇（unified dispatcher, worker=nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "75423d316017b768af8ac65ebc70ccddc6078eb9",
-      "date": "2026-08-05T16:11:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "a6540dbc2fdcd61dab22e4c43dfa3c0fee6ebf86",
-      "date": "2026-08-05T15:10:20+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "33deb7cf60684e3f2c325e030bebba789d4fe313",
-      "date": "2026-08-05T15:09:35+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] heal: 馬祖國際藝術島補 rationale block（perspective scan 落地）",
-      "articles": [
-        {
-          "url": "/art/馬祖國際藝術島",
-          "name": "馬祖國際藝術島"
-        }
-      ]
-    },
-    {
-      "hash": "8831017d956491893136430cc85ac0801ed31811",
-      "date": "2026-08-05T15:08:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Stage 2 正文 ship — fresh Opus writer，8500+字/43腳註",
-      "articles": [
-        {
-          "url": "/art/馬祖國際藝術島",
-          "name": "馬祖國際藝術島"
-        }
-      ]
-    },
-    {
-      "hash": "f10b7087c357c8066650c2070893993d8b1c4f30",
-      "date": "2026-08-05T14:42:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=nemo）",
-      "articles": []
-    },
-    {
-      "hash": "f8139e36d52918a0f4ca96afde4bb1c1b406d407",
-      "date": "2026-08-05T14:41:27+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Step 2.0-R 投影編輯室 — 三席revise，7項必改後定案",
-      "articles": []
-    },
-    {
-      "hash": "035d100ef68f3a4671d2d2db799a76f8078f5c6f",
-      "date": "2026-08-05T14:39:15+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "7ec132cc9e20ac748ff3deac73a466797ad016e7",
-      "date": "2026-08-05T14:32:11+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Step 2.0 投影藍圖 — 島嶼釀/生紅過夏/拍楸三部曲論點+9動作骨架",
-      "articles": []
-    },
-    {
-      "hash": "231f026963d13b471320b2a675f3a2ebfae26ce7",
-      "date": "2026-08-05T14:27:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Stage 1B 媒體深掃 + persona 讀者缺口稽核",
-      "articles": []
-    },
-    {
-      "hash": "79a87c53da01dbf8ea5a9ecd565f57f0df700fdf",
-      "date": "2026-08-05T14:09:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "c1fb3ef32b7cfc598be86db1dabea2300a46bde9",
-      "date": "2026-08-05T13:23:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Stage 1A 研究取材 — 4 lane fan-out consolidate 單檔",
-      "articles": []
-    },
-    {
-      "hash": "9eb1e86ea81a9f9550a02772f446574dabc89f01",
-      "date": "2026-08-05T13:09:20+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "35c32350b937d416dcfe015280a735f1c6c29284",
-      "date": "2026-08-05T12:57:34+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 馬祖國際藝術島 Stage 0 觀點成型 — 立體群像 spine，交辦單三項描述被證偽",
-      "articles": []
-    },
-    {
-      "hash": "34cdb343381a26531eb002ceaaac02dc1aedd04e",
-      "date": "2026-08-05T12:48:56+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "427b899124c13870c83fd0ac291a10686949f375",
-      "date": "2026-08-05T12:18:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "2ccdcd591cfdae7a5db95f84b3ea121b3ca193a0",
-      "date": "2026-08-05T12:15:05+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 2 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "5fc4f640da3dd8ab6a0c037544299c6b9462dbcb",
-      "date": "2026-08-05T12:08:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "660f64d4597195a7a17610d4bd5917f83301174c",
-      "date": "2026-08-05T12:06:44+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "e60a9f7a096b9a9794ec945f0d1afb2f0202550b",
-      "date": "2026-08-05T11:40:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=nemo+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "de6c4534bf3dc6237fa7558140678523bd384064",
-      "date": "2026-08-05T11:19:56+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=nemo+nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "5a7fd3fec77fdcb7f9961d4725258aac28dee268",
-      "date": "2026-08-05T11:07:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "2034c17bb8c9f51d038d17fb871f59a0eb6046aa",
-      "date": "2026-08-05T10:51:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-terminology-trends-monthly @ 2026-08-05 10:49 — 首輪 10 詞入庫、3 條誤判翻案、demand-rank 過濾教訓",
-      "articles": []
-    },
-    {
-      "hash": "e3e61e0f5eb3f14041b599b3b75eff01653c0f70",
-      "date": "2026-08-05T10:48:19+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-terminology-trends: 10 詞入庫＋2 條補肉，2026-08 月度趨勢報告 — 2026-08-05",
-      "articles": []
-    },
-    {
-      "hash": "260ba7a2473a88b3f5c645fc981ea3917b56d698",
-      "date": "2026-08-05T10:06:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "9f23911a512ac9920491336fcf195a1246408190",
-      "date": "2026-08-05T09:39:13+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-flywheel-watch: 飛輪零靜默，誤報的是儀器少讀了 cron 的日號欄位",
-      "articles": []
-    },
-    {
-      "hash": "3f7cdcdcd28b4765ad2db160c2623f76dcfe8a3a",
-      "date": "2026-08-05T09:05:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "e824de2cf5f13f3842a40f5dc3b9879ce24f87d9",
-      "date": "2026-08-05T08:51:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-maintainer-daily: 零 PR 的一天，把掛十天的 seo-meta 缺口量出地面",
-      "articles": []
-    },
-    {
-      "hash": "b0f6abeb39fe926dead79638c08c82eda6e1534c",
-      "date": "2026-08-05T08:41:01+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "e63129758d67e2cb3cd149cb8ab42d00351a6ad4",
-      "date": "2026-08-05T08:05:03+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "5e77ee955b6e2c0f15168e0bbd5f30718911191a",
-      "date": "2026-08-05T07:11:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-feedback-triage: 隊列空第五天，順手核出一次檔名漂移",
-      "articles": []
-    },
-    {
-      "hash": "57e1c29cd5c2f23168d10165d60b3b859ca39486",
-      "date": "2026-08-05T07:04:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "e85765bc42ae9271ef45b9fa9b2f136d33239fb4",
-      "date": "2026-08-05T06:48:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-spore-harvest-am @ 2026-08-05 06:45 — 5 孢子 D+1 harvest 零事實錯誤，Chrome MCP 未登入迫出 pending-only reply 模式",
-      "articles": []
-    },
-    {
-      "hash": "9ebec07d53f0c8280d141cbcaaf07abbd980060b",
-      "date": "2026-08-05T06:45:18+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-spore-harvest: 5 spores harvested — 2026-08-05",
-      "articles": []
-    },
-    {
-      "hash": "b281ae7075706033dd2679fca91059e7a64436f7",
-      "date": "2026-08-05T06:17:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-data-refresh-am @ 2026-08-05 06:13 — 14 步全綠零 stale，免疫評分 57→60 回升",
-      "articles": []
-    },
-    {
-      "hash": "cd7c7b0bf43ad2618723a231cc3aeaf0bd286ccd",
-      "date": "2026-08-05T06:13:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] twmd-data-refresh-am: 每日資料刷新 — 文章 880、本週新增 29",
-      "articles": []
-    },
-    {
-      "hash": "897b6f75302164431f5bc7b6e93174de128c9b10",
-      "date": "2026-08-05T06:07:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c9086716c6ec2502af09fe34d88df115301a2d7f",
-      "date": "2026-08-05T06:07:02+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 2 篇（unified dispatcher, worker=nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "f314b238e1ad12f55a010d7b7f41f747b87a418c",
-      "date": "2026-08-05T06:03:40+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "c410deb1506c2e42967ad6a32a01117fd892c39c",
-      "date": "2026-08-05T05:56:09+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "bb316b16bc75840482e66f30befd083766d8e4ca",
-      "date": "2026-08-05T05:39:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-routine-sync @ 2026-08-05 05:38 — 三層對賬第十二輪，18 條全 in-sync 零漂移",
-      "articles": []
-    },
-    {
-      "hash": "e8b03a3e9617136d94233b86b8ec68121286a4a0",
-      "date": "2026-08-05T05:36:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-embeddings-nightly @ 2026-08-05 05:35 — 12 語 8981 向量 0 fail，較昨夜 +116 集中在爬升期五語",
-      "articles": []
-    },
-    {
-      "hash": "70b9e54dc069012c5d499a0fdc761bbd1bf9e424",
-      "date": "2026-08-05T05:34:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-08-05 05:34",
-      "articles": []
-    },
-    {
-      "hash": "7b0c2b4cb87ca14d13f5b041cababe30d6363248",
-      "date": "2026-08-05T05:32:56+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 8 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "a2482065094a259ed0f370499d601da05aac0ebd",
-      "date": "2026-08-05T05:04:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "67e192f2d2774e458116b11fbb8fd5eb394148cd",
-      "date": "2026-08-05T05:02:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "f7e24c95348808f4ce098503232ed8067bd3d2e4",
-      "date": "2026-08-05T04:34:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c6e13b6a7274be0fa80c1c07ea9f6cc0204d928b",
-      "date": "2026-08-05T04:02:15+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "1c4b58495bb2a2e3b4b5d6e0ac1b692998efb8c5",
-      "date": "2026-08-05T03:44:27+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=nemo+nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8f8d15245cc6b149c179c8f322451546ccb6e2e5",
-      "date": "2026-08-05T03:30:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "cbab05b05ce1e6a6282e87516c916d86ddfa92bf",
-      "date": "2026-08-05T03:22:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 3 篇（unified dispatcher, worker=nemo+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "5bb862971ff6a6785f1b65126dfccbda59e6b246",
-      "date": "2026-08-05T03:01:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "f35d8b5854679be929ccf61e62d834448e61b7be",
-      "date": "2026-08-05T02:28:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "d67de438dd6b88d7b4ebcb62796ed4604dba5cd7",
-      "date": "2026-08-05T02:22:55+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "756f26300dda6ca46e9aa70fb0132ea3276614c3",
-      "date": "2026-08-05T02:00:51+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "4398fb3a7d7cd00349935a0d2968e4a8e4375cae",
-      "date": "2026-08-05T01:00:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "ecd69f6f04317fd4b72a2d9288c758662e7d54c3",
-      "date": "2026-08-05T00:54:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "10383fba17fe2bc16f683e99558ffe2f02087941",
-      "date": "2026-08-05T00:44:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "45ab3c9499ebc02fd4e535f840546b43978768a0",
-      "date": "2026-08-05T00:31:14+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "a88cb5b5e38e983b2a0a7c7ef1fb760b8db4aeba",
-      "date": "2026-08-05T00:31:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c64bb7a0127bb5590481826915759a95090370d0",
-      "date": "2026-08-05T00:30:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 10 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "7650d797cebb82c2cc441652dd9535d3ff95c5cc",
-      "date": "2026-08-05T00:14:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "8c929038cdc71884b7adc0865be518ad0f30314e",
-      "date": "2026-08-04T23:31:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "360bb166a3619c62745e5b0bde1817fcb02c4fa7",
-      "date": "2026-08-04T23:18:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 7 篇（unified dispatcher, worker=nemo+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "87634814d4d4c86fe093c893fcfed2938567c50e",
-      "date": "2026-08-04T23:13:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "7651e3160252c1f44f43ef466e0697598f9dfde0",
-      "date": "2026-08-04T23:03:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "2970062e5ed5c3a80fc9bbc5ad7a69644e6ebc6e",
-      "date": "2026-08-04T22:48:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "7add57779be5793b745e9476c29c7b3d3b1dbe72",
-      "date": "2026-08-04T22:25:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 11 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "735a79c6859ae232bd126e66827de86f0fe9b821",
-      "date": "2026-08-04T22:13:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "d91d85f93fec8ec31a0634519a2e6a28441a5a9f",
-      "date": "2026-08-04T21:48:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 18 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "32acc94a38f14ebe26f46bcab042699c232f833a",
-      "date": "2026-08-04T21:12:24+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "86043c513913e80173008c00503b2837bdda9c89",
-      "date": "2026-08-04T21:09:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 15 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "79729a923926d55afb189b8ca41b1ca0abbcc269",
-      "date": "2026-08-04T21:00:05+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 18 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "412b6c7c6728e88f62e664b318f97c6a9dac6884",
-      "date": "2026-08-04T20:49:27+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 16 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "55d79f76e327ca119d57126bcc36cec457c07805",
-      "date": "2026-08-04T20:43:42+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 17 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c83310b3f1caa7bcd7488004ef71ad3e03171ac5",
-      "date": "2026-08-04T20:40:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 16 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "3173bdec55e73f59cbefbf6291531a927cd2d5d7",
-      "date": "2026-08-04T20:11:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "a248e8297bcfa929332f43413d97dd1a25d0102d",
-      "date": "2026-08-04T20:03:10+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 16 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c16548766d1e1763cd6507675bed7d58d746bbc9",
-      "date": "2026-08-04T19:38:11+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "0d09137d0b913b5e449b173e7f7a988ce3d1ee28",
-      "date": "2026-08-04T19:38:00+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "f60db7c6eea1814b625c59f5c1b2c2e975cbf3a7",
-      "date": "2026-08-04T19:37:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 3 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "2ddaad5c87a3083bcc4cd6579697ab89b36e6fb3",
-      "date": "2026-08-04T19:37:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "8c5d00a4f2abae7540042645187b2dc2e888a7ea",
-      "date": "2026-08-04T19:19:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 19 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "cb57a18e9bd3e45b6135ca4b6d9fe8d1a7555758",
-      "date": "2026-08-04T19:15:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 18 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "e502cb2b716fd0fff18d6bd0229dfa8e2cfd1037",
-      "date": "2026-08-04T19:13:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 17 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "77aa37452d55bc0045b00fc7b2eaeaca35bfb5c3",
-      "date": "2026-08-04T19:10:49+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "537ac6099e9429ab337fb0b1f5fc4ec60171b9d8",
-      "date": "2026-08-04T19:08:39+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 19 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "332a3b02f82a1fbf9b89c0c543a8001824ba3bed",
-      "date": "2026-08-04T19:07:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 18 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "813fde2d64780230050b6db623d699c5c4a2e9e4",
-      "date": "2026-08-04T18:41:16+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] fix: 台灣水果王國延伸閱讀連結去掉校正焦慮句式",
-      "articles": [
-        {
-          "url": "/food/台灣水果王國",
-          "name": "台灣水果王國"
-        }
-      ]
-    },
-    {
-      "hash": "2da8b92f23d4d7ee924bbaf5446aa246f7bad532",
-      "date": "2026-08-04T18:40:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] cross-link: 為「台灣行道樹」建立雙向延伸閱讀",
-      "articles": [
-        {
-          "url": "/food/台灣水果王國",
-          "name": "台灣水果王國"
-        },
-        {
-          "url": "/geography/中山北路條通",
-          "name": "中山北路條通"
-        },
-        {
-          "url": "/history/19世紀的樟腦戰爭",
-          "name": "19世紀的樟腦戰爭"
-        },
-        {
-          "url": "/nature/台灣氣候危機與淨零轉型",
-          "name": "台灣氣候危機與淨零轉型"
-        }
-      ]
-    },
-    {
-      "hash": "40374bb7c4ef50ddbe4d85754e4b7b40a56a28ae",
-      "date": "2026-08-04T18:38:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 ship——一百年沒做完的決定",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣行道樹",
-          "name": "台灣行道樹"
-        }
-      ]
-    },
-    {
-      "hash": "54a3598cc0a167abb64be41ed0e18e0f36e2ad53",
-      "date": "2026-08-04T18:35:55+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Step 3.8 定稿站——語感重順 + 抓到跨節事實矛盾",
-      "articles": []
-    },
-    {
-      "hash": "63703e92c19ac0f76912e2797533fcd43dbf8bec",
-      "date": "2026-08-04T18:28:58+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 2 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "46693fb293eb91a3a725d9bb29304b461fd05aeb",
-      "date": "2026-08-04T18:21:26+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 18 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "44cc26360226e091a953f69285c362bca72175e2",
-      "date": "2026-08-04T18:17:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Stage 3 大驗證輪——一次派齊揪出研究階段就混進的幻覺",
-      "articles": []
-    },
-    {
-      "hash": "632d27fb6bdb92269d90ae72312810a4029b79e5",
-      "date": "2026-08-04T18:09:58+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "2dd093b7d0c0ee9072ff489f15403c25a78f2898",
-      "date": "2026-08-04T18:09:48+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 6 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "c47439f4f02824602fe6e032458fb68e719730ef",
-      "date": "2026-08-04T18:09:35+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 9 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "4944b22d05d237030f90ef8b396d44cb52f91db7",
-      "date": "2026-08-04T18:09:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 9 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "4f26c482272d9e19f9a3a11754cf09576067a8f4",
-      "date": "2026-08-04T18:09:10+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 9 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "bb212378bd4eb6987c54f29e11807c67fbeab274",
-      "date": "2026-08-04T17:39:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 14 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "3f9996a9fb5ba5e7ce10329c53bdffe3f42d57c4",
-      "date": "2026-08-04T17:34:44+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 12 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "b0a1dc8991d2ff23217dc23d53312dc22f6abb2b",
-      "date": "2026-08-04T17:31:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 15 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "d16287066fd82c51ed954a1e93f4b999bb41518b",
-      "date": "2026-08-04T17:31:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 10 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "11a9ed9805f96c83bddb1db9cf0b1d83af07fef7",
-      "date": "2026-08-04T17:31:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 13 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "be93d7378dbc60be7fba2fed554428fc18242714",
-      "date": "2026-08-04T17:31:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 11 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "3950a0ff99dd2c619922a714e0ee3805d18a6dbb",
-      "date": "2026-08-04T17:30:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 14 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c5713ab9bedc53559de1b1df8d12e42eef1ed87c",
-      "date": "2026-08-04T17:29:58+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 15 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "b34ec7907507e7018e8a2ca8e9d5c15dbe667395",
-      "date": "2026-08-04T17:19:48+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 全 corpus prose 審計報告——9,933 處違規與風船效應",
-      "articles": []
-    },
-    {
-      "hash": "94d920cb5b18c6259006625b43a0251a24e3b0cd",
-      "date": "2026-08-04T17:09:04+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "9249bca58bbb1c249b508de878d65e1b24e5428a",
-      "date": "2026-08-04T16:58:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 14 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "a5d7223e2a35a9c36f95faa7d5339eb356c27bf0",
-      "date": "2026-08-04T16:42:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 13 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4，post-quarantine retry）",
-      "articles": []
-    },
-    {
-      "hash": "b42e10e829b275c13c1a8ff20eb32a6c92e7f9e0",
-      "date": "2026-08-04T16:08:09+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "26f4769469b86c415b7a7edaa93564189c08983e",
-      "date": "2026-08-04T15:55:53+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 17 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c72ae670dcc0c8a980fbab867ad1c3cdf6a1a88d",
-      "date": "2026-08-04T15:54:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 17 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "379bbc7546a115323f80e9cfb0c690731074d4f7",
-      "date": "2026-08-04T15:53:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 14 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "7c7010f97daf9e0d6f58623150f76ad1e85d7703",
-      "date": "2026-08-04T15:52:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 14 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "e04e2e2f55b36b23084f5aeef9d0f10b96a0ff80",
-      "date": "2026-08-04T15:50:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 14 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "0595c226ef78d8dd1a422aa2d39fd3b910c7c6b5",
-      "date": "2026-08-04T15:47:37+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Step 2.0-R 投影編輯室 — 3席revise，7項必改後定案",
-      "articles": []
-    },
-    {
-      "hash": "a07dfdac16528d8dcbceb00b0ff53efaab9dee4e",
-      "date": "2026-08-04T15:30:46+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Step 2.0 投影藍圖 — 論點/7步骨架/減法/echo map",
-      "articles": []
-    },
-    {
-      "hash": "6631c004fe269446ec00a7cef8b761383e162150",
-      "date": "2026-08-04T15:27:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 23 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "e5078c7ad75618a4a01f0d2e1f427d1f09e278b1",
-      "date": "2026-08-04T15:23:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 25 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "e38e1673e5850b791e9827eadbaa7ec55b71959a",
-      "date": "2026-08-04T15:23:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Stage 1B 媒體深掃 + persona 讀者缺口稽核",
-      "articles": []
-    },
-    {
-      "hash": "b72b2e51a8f6b5ba1aca591cf84be13ee8bfffb5",
-      "date": "2026-08-04T15:23:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 24 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "77e3ab42ee4643aaaee29fe04e86df390e32915d",
-      "date": "2026-08-04T15:22:15+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 26 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "f9cd1b711a421dcc025f8c8bc14270639af0969a",
-      "date": "2026-08-04T15:07:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "77c9b4a354c347a32e98068f3d658a9c190ea2af",
-      "date": "2026-08-04T14:56:47+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 13 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "8172af1df442e5580cf8229cccc80ff55643d5fc",
-      "date": "2026-08-04T14:48:31+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Stage 1 研究合成單檔 SSOT — 四路 fan-out consolidate",
-      "articles": []
-    },
-    {
-      "hash": "6a103eb1b810e557d571f5a4f27331487e29dee4",
-      "date": "2026-08-04T14:39:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: prose-health §backstage 七組→九組＋EDITORIAL v6.17——後台洩漏偵測補洞",
-      "articles": []
-    },
-    {
-      "hash": "e1189ee90b40e8974733cae50f939b11206f2f70",
-      "date": "2026-08-04T14:38:40+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] heal: EZWAY 後台洩漏全文重掃 round 3——22 處四族清除",
-      "articles": []
-    },
-    {
-      "hash": "24237355e54d3261e0042caaa156013a383edba8",
-      "date": "2026-08-04T14:38:24+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: 三條教訓進 LESSONS-INBOX",
-      "articles": []
-    },
-    {
-      "hash": "2584120705eed9b5e5f2694d051811998eedabd1",
-      "date": "2026-08-04T14:37:09+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: EZ WAY 孢子炒作語境改寫收官——排序本身就是策展決定",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
-    },
-    {
-      "hash": "e4b911e955b7e1407ae355b0a75b3635f7cf5a0c",
-      "date": "2026-08-04T14:28:21+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 第三個社群平台開通時，兩個下游器官沒跟上",
-      "articles": []
-    },
-    {
-      "hash": "b5c14e01572c27cf5cdf13b50e2e787a69c5e12e",
-      "date": "2026-08-04T14:28:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] spore: 海關報關與 EZ WAY #167/#168/#169 三平台 ship",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
-    },
-    {
-      "hash": "6bca3d7ef6cf093af9cd8a74ae219bcb6709ca91",
-      "date": "2026-08-04T14:12:15+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 4 篇（unified dispatcher, worker=nemo+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "482d93cfb92107d2604302c314a44cd728ca1c2c",
-      "date": "2026-08-04T14:11:55+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "5a69dd9452dd5ace8c372d5a8569f14c2c58e138",
-      "date": "2026-08-04T14:11:35+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=nemo2+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "bcde87bd504b5257eee9ccc29d9222a906b1a8e6",
-      "date": "2026-08-04T14:05:59+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "3af1bf54b415025b738a043a9d23928168d23131",
-      "date": "2026-08-04T13:50:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] rewrite: 台灣行道樹 Stage 0 觀點成型 — 立體群像/standard",
-      "articles": []
-    },
-    {
-      "hash": "0622136961eb7cee27e3a7369741480febe05bcf",
-      "date": "2026-08-04T13:49:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ko 批次 22 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "e9059f942956433d69426f707b8a85447685d607",
-      "date": "2026-08-04T13:43:18+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 22 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "46d20ff80b76375ea36b0c0747f660a7d550c357",
-      "date": "2026-08-04T13:41:38+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: 補記 evolve 第三棒的 skip 判斷與解除條件",
-      "articles": []
-    },
-    {
-      "hash": "39a979e486063304059973974a654f3e8c5c0168",
-      "date": "2026-08-04T13:41:02+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 20 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "05bb8b3ce3c78e6fb76ec753b44cd25f04b30616",
-      "date": "2026-08-04T13:40:20+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: EZWAY session 日記——我把尺讀成了牆",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
-    },
-    {
-      "hash": "4c95322d4e4187a6a08d83603e5e89d1f27cf6bd",
-      "date": "2026-08-04T13:40:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: es 批次 22 篇（unified dispatcher, worker=desktop3090）",
-      "articles": []
-    },
-    {
-      "hash": "7839e32b0222d705248820004c67842e5ee64f84",
-      "date": "2026-08-04T13:37:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: EZWAY 全 pipeline 首發收官——兩輪外部尺各抓一批我自己造的錯",
-      "articles": []
-    },
-    {
-      "hash": "4ab3190cc02ac0e3e2c900cb12512574ce912512",
-      "date": "2026-08-04T13:34:25+08:00",
-      "author": "Che-Yu Wu",
-      "message": "Merge remote-tracking branch 'origin/main'",
-      "articles": []
-    },
-    {
-      "hash": "d035b5d797dcb674bc94ae5e1d3a15bf27301d10",
-      "date": "2026-08-04T13:33:41+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器快照落地（代平行產線收，清 merge 檔面）",
-      "articles": []
-    },
-    {
-      "hash": "a84d7dcbb4e6a9ff75a160955bc39b756f02fdee",
-      "date": "2026-08-04T13:33:08+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: 語言分支樹重生收官——同 session 下半場",
-      "articles": []
-    },
-    {
-      "hash": "e9b2081a0d47e02441ddb626009cccafd283fe46",
-      "date": "2026-08-04T13:32:50+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: EZWAY 三席外部審查修正（含 4 個自造硬錯）",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
-    },
-    {
-      "hash": "9b265b7b9c37580c28014ef454a81df9f42df523",
-      "date": "2026-08-04T13:32:05+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 語言分支樹重生——修好空白四個月的圖，接上詞庫，畫出滲透的時間形狀",
-      "articles": []
-    },
-    {
-      "hash": "872eccf448dc1f51318ddcd634b1a3aceeab2cab",
-      "date": "2026-08-04T13:22:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 台灣海關報關與EZWAY 結構進化 + 媒體補足",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
-    },
-    {
-      "hash": "640a42f1a7916f1a60398708ae17799a9dc92bbf",
-      "date": "2026-08-04T13:20:30+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 語言分支樹進化設計報告——圖空白了四個月，資料跟詞庫是兩套真相",
-      "articles": []
-    },
-    {
-      "hash": "45164feb72ff32c3a79d53b6bd1a8f5852ab8021",
-      "date": "2026-08-04T13:12:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-routine-sync @ 2026-08-04 13:16 — 第十一輪抓到真實漂移，新 routine 機器端排程補建",
-      "articles": []
-    },
-    {
-      "hash": "4380c1b53cf8cd237671c55a4d84a9cdc6a9ed82",
-      "date": "2026-08-04T13:04:36+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "32eaa51408b7a2f7d81529f33e5284a88c717d1a",
-      "date": "2026-08-04T13:02:11+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] memory: 補月度 routine 落地後記——sync 機制現成，8/5 mouhouse 自動建立首跑",
-      "articles": []
-    },
-    {
-      "hash": "1f879792e3ad464ed11ee4c86e5d813c3b437396",
-      "date": "2026-08-04T13:00:14+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] evolve: 用語趨勢月度 routine 誕生＋支語誤判學排入寫作佇列",
-      "articles": []
-    },
-    {
-      "hash": "fe695144b97fd883c47f58b99239c66461e7d31d",
-      "date": "2026-08-04T12:47:23+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 8 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "dd8c1c0f6b94253c8358d7e4d661d4571a34a31e",
-      "date": "2026-08-04T12:47:01+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "cdbdb1e05a267752b081561f130f43e491310b98",
-      "date": "2026-08-04T12:24:40+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] heal: 台灣海關報關與EZWAY 修正腳註序位逆序（47/48/49）",
-      "articles": [
-        {
-          "url": "/lifestyle/台灣海關報關制度與EZWAY",
-          "name": "台灣海關報關制度與EZWAY"
-        }
-      ]
     }
   ]
 }

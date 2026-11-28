@@ -4832,8 +4832,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "支語誤判學：一個詞為什麼會同時是台灣話與中國話",
-    "description": "「土豆」在教育部《重編國語辭典》裡同時是落花生的別名、大陸地區的馬鈴薯，與一種植物。官方《兩岸常用詞語對照表》把它收在「馬鈴薯」條下，同一個詞條還列了洋芋、山藥蛋。當一份流傳的「支語清單」遇上這兩份官方資料，會發現判定不穩定的來源不是網路吵架，而是詞典本身的多義與對照表的設計目的。",
+    "title": "支語誤判學：紅筆圈住的「估計」",
+    "description": "2024 年一張聯絡簿照片在網路上轉了一輪，學生寫鞋子破了個大洞，老師用紅筆把「估計」兩個字圈起來。教育部辭典收這個詞，文化部長李遠在立法院說自己也會用，東森那份示範清單 12 個例子前七個是香港話。六套開源抓詞工具的判準互不一致，同一個「數據」就有三種答案，而每一套問的都是同一件事：這個詞在不在表裡。",
     "category": "Culture",
     "tags": [
       "語言",
@@ -4843,7 +4843,7 @@
       "詞彙流動"
     ],
     "url": "https://taiwan.md/culture/%E6%94%AF%E8%AA%9E%E8%AA%A4%E5%88%A4%E5%AD%B8",
-    "readingTime": 9,
+    "readingTime": 24,
     "featured": false,
     "date": "2026-10-19",
     "path": "Culture/支語誤判學.md",
@@ -5400,6 +5400,24 @@
     "date": "2026-03-19",
     "path": "ja/People/yung-ching-wang-formosa-plastics-founder.md",
     "lang": "ja",
+    "categorySlug": "people"
+  },
+  {
+    "title": "王妃天崩開局：她把「反霸凌」寫進自己的選票姓名",
+    "description": "從Angela寶7到桃園市議員候選人王妃，她把反霸凌訴求寫進十六字姓名，讓選票成為選戰標語。本文整理她的參選背景、政見會中的八項主張、佀廣洋對過往行為的道歉與否認，以及另一宗仍在司法程序中的選舉爭議，並說明政治口號、媒體聲量和可查證事實之間的界線。",
+    "category": "People",
+    "tags": [
+      "王妃",
+      "佀廣洋",
+      "校園霸凌",
+      "桃園選舉"
+    ],
+    "url": "https://taiwan.md/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-11-27",
+    "path": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+    "lang": "zh-TW",
     "categorySlug": "people"
   },
   {
@@ -6475,14 +6493,14 @@
     "categorySlug": "resources"
   },
   {
-    "title": "台湾手話：啓聡学校のコミュニティ言語から、法的に承認された国家言語へ",
-    "description": "台湾手話は口語を手振りに翻訳したものではなく、台湾のろう者コミュニティが視覚・動作チャンネルで用いる自然言語です。日本統治時代には台南と台北の啓聡教育の中で南北方言が形成され、戦後には中国手話、教育制度、ろう者コミュニティとの間で相互に引っ張り合いが続きました。2019年の『国家言語発展法』がその国家言語としての地位を認めましたが、法律はゴールではありません。言語をいかに家庭、教室、医療、司法、デジタルツール、公共文化へと届けるかこそが、台湾がこれから成し遂げなければならない課題です。",
+    "title": "台湾手語：啟聰学校のコミュニティ言語から、法的に認められた国家言語へ",
+    "description": "台湾手語は口語を手勢に翻訳したものではなく、台湾の聾者コミュニティが視覚・動作チャネルで用いる自然言語です。日本統治時代に台南と台北の啟聰教育の中で南北方言が形成され、戦後には中国手語や教育制度、聾者コミュニティと相互に影響し合ってきました。2019年の『国家言語発展法』で国家言語の地位が認められましたが、法律はゴールではありません。言語がいかに家庭、教室、医療、司法、デジタルツール、公共文化に入っていくかこそが、台湾がこれから成し遂げなければならない工程です。",
     "category": "Culture",
     "tags": [
-      "台湾手話",
-      "ろう文化",
+      "台湾手語",
+      "聾者文化",
       "言語政策",
-      "ろう教育",
+      "聾者教育",
       "国家言語"
     ],
     "url": "https://taiwan.md/ja/culture/taiwan-sign-language",
@@ -25743,6 +25761,24 @@
     "categorySlug": "culture"
   },
   {
+    "title": "唐新民：316 票之後，他又回到臺北市長選戰",
+    "description": "2022 年唐新民以共和黨籍參選臺北市長，獲 316 票；四年後，他以三勢團結促進聯盟候選人身分再次登記。選票有限，公共能見度卻不只由票數決定。",
+    "category": "People",
+    "tags": [
+      "政治人物",
+      "臺北市長選舉",
+      "地方選舉",
+      "唐新民"
+    ],
+    "url": "https://taiwan.md/people/%E5%94%90%E6%96%B0%E6%B0%91",
+    "readingTime": 5,
+    "featured": false,
+    "date": "2026-11-27",
+    "path": "People/唐新民.md",
+    "lang": "zh-TW",
+    "categorySlug": "people"
+  },
+  {
     "title": "唐鳳：她每一次有名的決定，都是在拒絕「天才」這個標籤",
     "description": "8 歲被同學踹昏、14 歲拒絕保送建中、24 歲跨性別出櫃但拒絕當代言人、35 歲入閣談的第一個條件是「沒辦公室」。2025 年 12 月 2 日她在斯德哥爾摩接受 Right Livelihood Award，台上說的不是「我」，是「我們」。",
     "category": "People",
@@ -29716,12 +29752,12 @@
     "categorySlug": "people"
   },
   {
-    "title": "陳致中：高雄市議会に3度選出され、2度の任期は法律の中で終わった",
-    "description": "2008年8月18日、バージニア大学ロースクールの新入生訓練が始まり、J.D.を目指す陳致中は現れず、入学資格はその日のうちに失われた。その後、高雄の前鎮小港地区は3度彼を市議会に選出したが、そのうち2度の任期は判決確定の瞬間に終わり、その間に彼は272日間服役した。2023年4月に確定した判決の主文には公権剥奪がなかった。1ヶ月後に三読された選挙罷免法の排黒条項により、彼は候補者として登録することができなくなった。",
+    "title": "陳致中：高雄市議会に3度当選するも、2度の任期は法条によって終了した",
+    "description": "2008年8月18日、バージニア大学法科大学院の新入生オリエンテーションが始まったが、J.D.課程に進む予定だった陳致中は現れず、入学資格を失った。その後、高雄市の前鎮・小港地区から3度市議会議員に選出されたが、そのうち2回の任期は判決が確定した瞬間に終了しており、その間に彼は272日間の服役を経験している。2023年4月に確定した判決の主文には公民権剥奪は含まれていなかった。しかし、その1ヶ月後に三読された選罷法（公職人員選挙罷免法）の「排黒条項」により、彼は再び候補者として登録することができなくなった。",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ja/people/chen-chih-chung",
-    "readingTime": 57,
+    "readingTime": 63,
     "featured": false,
     "date": "2026-08-18",
     "path": "ja/People/chen-chih-chung.md",
@@ -31440,6 +31476,19 @@
     "featured": false,
     "date": "2026-04-25",
     "path": "People/黃光雄.md",
+    "lang": "zh-TW",
+    "categorySlug": "people"
+  },
+  {
+    "title": "黃宏成台灣阿成世界偉人財神總統：把名字帶進選票的嘉義候選人",
+    "description": "黃宏成台灣阿成世界偉人財神總統是嘉義的無黨籍政治參與者，2014 年起多次參選縣長、立法委員與市長。十五字姓名、草根募款與舞台式競選，使他成為台灣選舉中辨識度很高的候選人；截至 2026 年 11 月 27 日，他正第六度投入公職選舉。",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/people/%E9%BB%83%E5%AE%8F%E6%88%90%E5%8F%B0%E7%81%A3%E9%98%BF%E6%88%90%E4%B8%96%E7%95%8C%E5%81%89%E4%BA%BA%E8%B2%A1%E7%A5%9E%E7%B8%BD%E7%B5%B1",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-11-27",
+    "path": "People/黃宏成台灣阿成世界偉人財神總統.md",
     "lang": "zh-TW",
     "categorySlug": "people"
   },
@@ -33463,7 +33512,7 @@
   },
   {
     "title": "嘉義火雞肉飯：一碗三十元的城市身分證",
-    "description": "二戰後美軍把火雞帶進嘉義，一個叫林添壽的師傅把火雞肉切絲淋上滷汁蓋在白飯上。七十年後，這碗三十元的飯成了農糧署票選台灣十大招牌飯第一名。嘉義人可以為了「哪家最好吃」吵一整個過年，但有一件事他們不吵：火雞肉飯就是嘉義的。",
+    "description": "二戰後美軍把火雞帶進嘉義，一個叫林添壽的師傅把雞肉切絲淋上滷汁蓋在白飯上，後來店家改用火雞。七十年後，這碗三十元的飯成了農糧署票選台灣十大招牌飯第一名。嘉義人可以為了「哪家最好吃」吵一整個過年，但有一件事他們不吵：火雞肉飯就是嘉義的。",
     "category": "Food",
     "tags": [
       "嘉義",
@@ -33482,8 +33531,8 @@
     "categorySlug": "food"
   },
   {
-    "title": "嘉義市：皇帝から嘉義の名を賜ったにもかかわらず、最も見落とされがちな省轄市となった",
-    "description": "清の乾隆52年（1787年）に詔書により「諸羅」から「嘉義」へ改名されました。台湾で唯一、皇帝が直接名を賜った城です。1908年、日本人がこの城の南西3.3キロメートルの水田に、世界初の北回帰線標塔を建てました。1931年、嘉義農林学校の三民族混成チームが甲子園で準優勝を果たしました。1947年3月25日、画家の陳澄波が駅前で縛り付けられ銃殺され、遺体が3日間街に放置されました。現在の嘉義市は人口26万人、面積60平方キロメートル、新幹線駅がなく、嘉義県に完全に囲まれており、台湾の中規模都市の典型です。",
+    "title": "嘉義市：皇帝から「嘉義」の名を賜りながら、最も見落とされやすい直轄市",
+    "description": "清の乾隆52年、詔書によって「諸羅」から「嘉義」へと改名された、台湾で唯一皇帝から直接名前を授かった街です。1908年、日本人がこの街の南西3.3kmにある田んぼに、世界初の北回帰線標塔を建てました。1931年には嘉義農林の混成チームが甲子園で準優勝を果たしました。1947年3月25日には、画家・陳澄波が駅前で銃殺され、その遺体は路上に3日間放置されました。現在、嘉義市は人口26万人、面積60平方キロメートルで、高鉄（台湾高速鉄道）の駅がなく、嘉義県に完全に取り囲まれている、台湾の中規模都市の典型的な姿を留めています。",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ja/geography/chiayi-city",
@@ -44366,7 +44415,7 @@
     "category": "Culture",
     "tags": [],
     "url": "https://taiwan.md/id/culture/taiwan-sign-language",
-    "readingTime": 51,
+    "readingTime": 52,
     "featured": false,
     "date": "2026-08-16",
     "path": "id/Culture/taiwan-sign-language.md",
@@ -51058,12 +51107,12 @@
     "categorySlug": "people"
   },
   {
-    "title": "Chen Chih-chung : Élu trois fois au conseil municipal de Kaohsiung, deux mandats se sont terminés par la loi",
-    "description": "Le 18 août 2008, la formation des nouveaux étudiants à la faculté de droit de l'Université de Virginie a commencé, et Chen Chih-chung, qui se préparait à poursuivre son J.D., n'a pas comparu ; son droit d'admission a été annulé ce jour-là. Par la suite, Qianzhen et Xiaogang à Kaohsiung l'ont élu trois fois au conseil municipal, dont deux mandats se sont terminés au moment où le jugement est devenu définitif. Entre-temps, il a purgé 272 jours de prison. Le jugement définitif en avril 2023 n'a pas inclus la déchéance des droits politiques. Un mois plus tard, la clause d'exclusion des antécédents judiciaires de la loi électorale adoptée en troisième lecture lui a interdit de s'enregistrer à nouveau comme candidat.",
+    "title": "Chen Chih-chung : élu trois fois au conseil municipal de Kaohsiung, mais deux mandats ont pris fin à cause de la loi",
+    "description": "Le 18 août 2008, lors de la session d'orientation des nouveaux étudiants de la faculté de droit de l'Université de Virginie, Chen Chih-chung, qui s'apprêtait à étudier pour un J.D., ne s'est pas présenté et a perdu son éligibilité le jour même. Par la suite, les districts de Qianzhen et Xiaogang à Kaohsiung l'ont élu trois fois au conseil municipal ; cependant, deux de ses mandats ont pris fin au moment où le jugement est devenu définitif, période durant laquelle il a purgé une peine de 272 jours. Le verdict rendu en avril 2023 ne prévoyait pas la déchéance des droits civiques. Pourtant, l'amendement à la loi sur les élections et les révocations des fonctionnaires adopté un mois plus tard, visant à exclure certains profils politiques, l'a empêché de se présenter à nouveau comme candidat.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/chen-chih-chung",
-    "readingTime": 147,
+    "readingTime": 154,
     "featured": false,
     "date": "2026-08-18",
     "path": "fr/People/chen-chih-chung.md",
@@ -53504,7 +53553,7 @@
   },
   {
     "title": "Chiayi City : nommée par l'empereur, mais la ville de province la plus facilement ignorée",
-    "description": "En 52e année du règne de Qianlong sous la dynastie Qing, un décret changea le nom de « Zhuluo » en « Chiayi », faisant de cette ville la seule à Taïwan à avoir reçu un nom directement décerné par l'empereur. En 1908, les Japonais érigèrent dans les rizières situées à 3,3 km au sud-ouest de la ville la toute première tour de marquage du tropique du Cancer au monde. En 1931, l'équipe hétéroclite de l'école d'agriculture et de foresterie de Chiayi atteignit la finale de Koshien. Le 25 mars 1947, le peintre Chen Cheng-po fut fusillé devant la gare ferroviaire, son corps ayant été exposé dans la rue pendant trois jours. Aujourd'hui, avec ses 260 000 habitants et ses 60 km², Chiayi City ne possède pas de gare à grande vitesse (HSR) et est entièrement entourée par le comté de Chiayi ; elle est l'archétype de la ville moyenne taïwanaise.",
+    "description": "En 52e année du règne de Qianlong sous la dynastie Qing, un décret changea le nom de « Zhuluo » en « Chiayi », faisant de cette ville la seule à Taïwan à avoir reçu un nom directement décerné par l'empereur. En 1908, les Japonais érigèrent dans les rizières situées à 3,3 km au sud-ouest de la ville la toute première tour de marquage du tropique du Cancer au monde. En 1931, l'équipe composite de l'école d'agriculture et de foresterie de Chiayi atteignit la finale de Koshien. Le 25 mars 1947, le peintre Chen Cheng-po fut fusillé devant la gare ferroviaire, son corps ayant été laissé dans la rue pendant trois jours. Aujourd'hui, avec ses 260 000 habitants et ses 60 km², Chiayi City ne possède pas de gare à grande vitesse (HSR) et est entièrement entourée par le comté de Chiayi ; elle est l'archétype de la ville de taille moyenne à Taïwan.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/fr/geography/chiayi-city",
@@ -53552,19 +53601,6 @@
     "date": "2026-05-18",
     "path": "en/Geography/chiayi-county.md",
     "lang": "en",
-    "categorySlug": "geography"
-  },
-  {
-    "title": "Chiayi Kota: Diberi Nama oleh Kaisar, Namun Menjadi Kota Prefektur yang Paling Mudah Terlupakan",
-    "description": "Pada tahun ke-52 Kaisar Qianlong dari Dinasti Qing, 'Zhuluo' diubah namanya menjadi 'Chiayi', menjadikannya satu-satunya kota di Taiwan yang secara langsung diberi nama oleh kaisar. Pada tahun 1908, orang Jepang mendirikan menara garis balik utara pertama di sawah 3,3 kilometer di barat daya kota ini. Pada tahun 1931, pasukan campuran dari tiga klan di Chiayi Agricultural and Forestry mencapai runner-up di Koshien. Pada tanggal 25 Maret 1947, pelukis Chen Chengbo dieksekusi dengan ditembak di depan stasiun kereta api, dan jasadnya dibiarkan di jalan selama tiga hari. Hari ini, dengan populasi 260 ribu orang dan luas 60 kilometer persegi, tanpa stasiun HSR, dan sepenuhnya dikelilingi oleh Kabupaten Chiayi, kota Chiayi adalah contoh kota menengah Taiwan.",
-    "category": "Geography",
-    "tags": [],
-    "url": "https://taiwan.md/id/geography/chiayi-city",
-    "readingTime": 16,
-    "featured": false,
-    "date": "2026-05-18",
-    "path": "id/Geography/chiayi-city.md",
-    "lang": "id",
     "categorySlug": "geography"
   },
   {
@@ -53633,8 +53669,8 @@
     "categorySlug": "food"
   },
   {
-    "title": "Chiayi-Stadt: Vom Kaiser in Chiayi benannt, doch zur am wenigsten beachteten Provinzhauptstadt geworden",
-    "description": "Im 52. Regierungsjahr des Kaiserreichs Qing verlieh der Kaiser in seinem Edikt die Bezeichnung „Zhuluo“ in „Chiayi“ – die einzige Stadt Taiwans, deren Name direkt vom Kaiser verliehen wurde. 1908 errichteten die Japaner in einem Reisfeld 3,3 Kilometer südwestlich der Stadt den ersten weltweit existierenden Äquator-Monumentpfahl. 1931 erreichten die gemischten Chiayi-Bauern- und Forstwirtschaftsteams das Chiayi-Semifinale im Jahr des Drachen. Am 25. März 1947 wurde der Maler Chen Chengbao in der Eisenbahnhalle erschossen; sein Leichnam lag drei Tage in der Gasse. Heute zählt Chiayi-Stadt zu 260.000 Einwohnern und 60 Quadratkilometern, ohne einen Hochgeschwindigkeitszugang, von Chiayi-Kreis vollständig umringt – ein Repräsentativexemplar der mittelgroßen Städte Taiwans.",
+    "title": "Chiayi-Stadt: Vom Kaiser den Namen Chiayi erhalten, doch zur am leichtesten übersehbaren provinzverwalteten Stadt geworden",
+    "description": "Im 52. Jahr der Herrschaft von Kaiser Qianlong der Qing-Dynastie wurde per Edikt „Zhuluo“ in „Chiayi“ umbenannt, die einzige Stadt in ganz Taiwan, die ihren Namen direkt vom Kaiser erhielt. 1908 errichteten die Japaner 3,3 Kilometer südwestlich dieser Stadt in Reisfeldern den weltweit ersten Markierungsturm des Nördlichen Wendekreises. 1931 erreichte die gemischte Mannschaft der Land- und Forstwirtschaftsschule Chiayi das Finale des Kōshien-Turniers und wurde Vizemeister. Am 25. März 1947 wurde der Maler Chen Cheng-po vor dem Bahnhof gefesselt und erschossen, sein Leichnam lag drei Tage lang auf der Straße. Heute hat die Stadt Chiayi 260.000 Einwohner auf 60 Quadratkilometern, keinen Hochgeschwindigkeitsbahnhof, wird vom Landkreis Chiayi vollständig umschlossen und ist das Musterbeispiel einer taiwanesischen Mittelstadt.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/de/geography/chiayi-city",
@@ -53655,19 +53691,6 @@
     "featured": false,
     "date": "2026-05-18",
     "path": "vi/Geography/chiayi-county.md",
-    "lang": "vi",
-    "categorySlug": "geography"
-  },
-  {
-    "title": "Chiayi: Được hoàng đế đích thân ban tên, lại thành thành phố cấp tỉnh dễ bị lãng quên nhất",
-    "description": "Năm 1787, nhà Thanh đổi \"Chư La\" thành \"Chiayi\" (嘉義) — thành phố duy nhất Đài Loan do hoàng đế ban tên. Năm 1908, nơi đây dựng tháp mốc Bắc hồi quy tuyến đầu tiên thế giới. Năm 1931, đội bóng chày ba tộc người Chiayi Nông Lâm vào chung kết Koshien. Năm 1947, họa sĩ Trần Trừng Ba bị xử bắn trước ga xe lửa, thi thể bỏ mặc ba ngày. Nay Chiayi 260.000 dân, 60 km², không ga cao tốc, bị huyện bao vây.",
-    "category": "Geography",
-    "tags": [],
-    "url": "https://taiwan.md/vi/geography/chiayi-city",
-    "readingTime": 16,
-    "featured": false,
-    "date": "2026-05-18",
-    "path": "vi/Geography/chiayi-city.md",
     "lang": "vi",
     "categorySlug": "geography"
   },
@@ -55815,7 +55838,7 @@
   },
   {
     "title": "Cidade de Chiayi: Nomeada pelo Imperador, mas tornou-se a cidade provincial mais facilmente ignorada",
-    "description": "No 52º ano do reinado do Imperador Qianlong da Dinastia Qing, um decreto mudou o nome de \"Zhuolu\" para \"Chiayi\", tornando esta a única cidade em Taiwan com um nome concedido pessoalmente por um imperador. Em 1908, em campos de arroz a 3,3 km a sudoeste desta cidade, os japoneses ergueram a primeira torre do Trópico de Câncer do mundo. Em 1931, o time multietnico da Escola Agrícola e Florestal de Chiayi alcançou o vice-campeonato no Koshien. Em 25 de março de 1947, o pintor Chen Cheng-po foi executado em frente à estação de comboios, com o seu corpo exposto na rua durante três dias. Hoje, a cidade de Chiayi tem 260 mil habitantes e 60 km², não possui estação de comboio de alta velocidade e é totalmente cercada pelo Condado de Chiayi, servindo como um modelo de cidade de médio porte em Taiwan.",
+    "description": "No 52º ano do reinado do Imperador Qianlong da Dinastia Qing, um decreto mudou o nome de \"Zhuoluo\" para \"Chiayi\", tornando-a a única cidade em Taiwan com um nome concedido pessoalmente por um imperador. Em 1908, em campos de arroz a 3,3 km a sudoeste desta cidade, os japoneses ergueram a primeira torre do Trópico de Câncer do mundo. Em 1931, o time multietnico da Escola Agrícola e Florestal de Chiayi alcançou o vice-campeonato no Koshien. Em 25 de março de 1947, o pintor Chen Cheng-po foi executado em frente à estação de comboios e seu corpo permaneceu na rua por três dias. Hoje, a cidade de Chiayi possui 260 mil habitantes e 60 km², não tem estação de comboio de alta velocidade e é totalmente cercada pelo Condado de Chiayi, servindo como um modelo de cidade de médio porte em Taiwan.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/pt/geography/chiayi-city",
@@ -56010,7 +56033,7 @@
   },
   {
     "title": "Ciudad de Chiayi: Nombrada por el emperador, pero la ciudad provincial que más fácilmente se pasa por alto",
-    "description": "En el año 52 del reinado del emperador Qianlong de la dinastía Qing, un decreto cambió el nombre de «Zhuoluo» a «Chiayi», convirtiéndola en la única ciudad en toda Taiwán con un nombre otorgado personalmente por un emperador. En 1908, en los campos de arroz situados a 3.3 km al suroeste de esta ciudad, los japoneses erigieron la primera torre del Trópico de Cáncer del mundo. En 1931, el equipo de agricultura y silvicultura de Chiayi, compuesto por jugadores de diversas procedencias, alcanzó el subcampeonato en Koshien. El 25 de marzo de 1947, el pintor Chen Cheng-po fue fusilado frente a la estación de tren, y su cuerpo permaneció en la calle durante tres días. Hoy en día, la ciudad de Chiayi cuenta con 260,000 habitantes y una superficie de 60 km²; sin estación de tren de alta velocidad y completamente rodeada por el condado de Chiayi, es un modelo de ciudad mediana en Taiwán.",
+    "description": "En el año 52 del reinado de Qianlong de la dinastía Qing, un decreto cambió el nombre de «Zhuoluo» a «Chiayi», convirtiéndola en la única ciudad de Taiwán con un nombre otorgado personalmente por un emperador. En 1908, en los campos de arroz situados a 3.3 km al suroeste de esta ciudad, los japoneses erigieron la primera torre del Trópico de Cáncer del mundo. En 1931, el equipo multidisciplinar de la Escuela Agrícola y Forestal de Chiayi (KANO) alcanzó el subcampeonato en el Koshien. El 25 de marzo de 1947, el pintor Chen Cheng-po fue fusilado frente a la estación de tren, y su cuerpo permaneció en la calle durante tres días. Hoy, con 260,000 habitantes y 60 km², la ciudad de Chiayi no cuenta con estación de tren de alta velocidad y está completamente rodeada por el condado de Chiayi, siendo un modelo de ciudad mediana en Taiwán.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/es/geography/chiayi-city",
@@ -57895,6 +57918,23 @@
     "categorySlug": "music"
   },
   {
+    "title": "Correios de Taiwan: como uma carta atravessa sistemas, estradas de montanha e o cotidiano",
+    "description": "Em 1888, Liu Mingchuan estabeleceu a Administração Geral dos Correios de Taiwan na cidade de Taipei; em 1895, o correio militar japonês assumiu; em 2003, foi reorganizado como a Chunghwa Post Co. Desde carteiros entregando cartas, poupança postal até o iPost, essa rede aparentemente antiquada realmente transmite como os serviços do Estado chegam a cada lar.",
+    "category": "Lifestyle",
+    "tags": [
+      "Correios",
+      "Carteiro",
+      "Cotidiano"
+    ],
+    "url": "https://taiwan.md/pt/lifestyle/taiwan-postal-service-history",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "pt/Lifestyle/taiwan-postal-service-history.md",
+    "lang": "pt",
+    "categorySlug": "lifestyle"
+  },
+  {
     "title": "Correios: abriu em 1888, regimes mudaram de nome, o balcão permaneceu",
     "description": "Em 1888, Liu Ming-ch'uan estabeleceu a Direção-Geral dos Correios de Taiwan em Taipei-fu; os correios atravessaram depois o domínio Qing, a administração japonesa e o sistema estatal do pós-guerra, crescendo de um balcão de envio de cartas para uma rede pública de poupança, seguros e assistência local; é o lugar mais comum, e o que melhor mostra como Taiwan transformou instituições nacionais em cotidiano.",
     "category": "Lifestyle",
@@ -58689,6 +58729,19 @@
     "path": "es/Technology/taiwan-tech-conference-culture.md",
     "lang": "es",
     "categorySlug": "technology"
+  },
+  {
+    "title": "Cultura de las librerías independientes en Taiwán: cómo un libro se convierte en el salón de un lugar",
+    "description": "Desde la historia de Chongqing Nan Lu, Wenluoting y la librería Tangshan, hasta las micro-librerías de Guanshan, Pinglin, Changbin y Penghu, comprenda cómo las librerías independientes de Taiwán reorganizan la selección de libros, la memoria local, la lectura de migrantes, el género, la cultura indígena y los lazos comunitarios en espacios públicos frente a descuentos, la era digital y la presión del alquiler.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/taiwan-independent-bookstores",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-08-20",
+    "path": "es/Culture/taiwan-independent-bookstores.md",
+    "lang": "es",
+    "categorySlug": "culture"
   },
   {
     "title": "Cultura de los animales callejeros en Taiwán: de Doce noches a la muerte del gato leopardo, el dilema del tranvía entre protección animal y conservación silvestre",
@@ -59828,8 +59881,8 @@
     "categorySlug": "economy"
   },
   {
-    "title": "Đại dịch COVID-19 Và Vắc-xin Ở Đài Loan: Mười Tám Tháng Mua Được, Và Mũi Tiêm Không Kịp",
-    "description": "Ngày 15 tháng 2 năm 2020, một tài xế xe bạc chưa bao giờ rời khỏi nước ngoài qua đời — là ca tử vong do COVID-19 đầu tiên ở Đài Loan. Nhờ kiểm soát biên giới và một thẻ bảo hiểm y tế, Đài Loan chặn đại dịch ở ngoài cửa gần mười tám tháng, với chỉ 799 ca mắc và 7 ca tử vong trong năm 2020. Nhưng lô vắc-xin đầu tiên mới đến tháng 3 năm 2021, chỉ 117.000 liều; khi Omicron tới vào năm 2022, mũi thứ ba cho người cao tuổi vẫn chậm phía sau. Tuổi trung bình của những người chết năm đó là 82 tuổi — cao hơn mười tuổi so với năm trước. Những nhóm người khác chịu chịu đựng — những người bị từ chối trợ cấp, những người rời viện, những người bị giam trong ký túc xá — nhiều người cho đến hôm nay vẫn chưa được tính vào bất kỳ thống kê nào.",
+    "title": "Đại dịch COVID-19 và vắc-xin tại Đài Loan: 18 tháng giành giật được và mũi tiêm đã lỡ hẹn",
+    "description": "Ngày 15 tháng 2 năm 2020, một tài xế xe taxi không từng ra nước ngoài đã qua đời vì bệnh, đánh dấu ca tử vong đầu tiên do COVID-19 tại Đài Loan. Nhờ kiểm soát biên giới và tấm thẻ bảo hiểm y tế, Đài Loan đã ngăn chặn đại dịch ở bên ngoài trong gần 18 tháng, với chỉ 799 ca nhiễm và 7 ca tử vong trong suốt cả năm 2020. Tuy nhiên, đợt vắc-xin đầu tiên mãi đến tháng 3 năm 2021 mới tới với số lượng khiêm tốn chỉ 117.000 liều; khi biến thể Omicron xâm nhập vào năm 2022, mũi tiêm thứ ba dành cho người cao tuổi vẫn còn chậm trễ. Năm đó, độ tuổi tử vong trung vị là 82, tăng thêm 10 tuổi so với năm trước. Những nhóm người khác phải gánh chịu hậu quả — những người bị bác đơn trợ cấp, những người rời khỏi bệnh viện, hay những người bị cách ly trong ký túc xá — nhiều người cho đến nay vẫn chưa được tính vào bất kỳ số liệu thống kê nào.",
     "category": "Society",
     "tags": [],
     "url": "https://taiwan.md/vi/society/taiwan-covid-pandemic-and-vaccines",
@@ -66593,7 +66646,7 @@
     "url": "https://taiwan.md/vi/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "vi/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "vi",
     "categorySlug": "lifestyle"
@@ -68275,6 +68328,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "El faisán de Mikado: el rey del reverso del billete de mil, cuanto más fácil verlo, más hay que dar un paso atrás",
+    "description": "En 1906, Goodfellow identificó al faisán de Mikado a partir de dos plumas de cola blancas y negras en un tocado del pueblo Tsou. Más tarde apareció en el billete de mil dólares, convirtiéndose en el ave endémica más memorable de las altas montañas de Taiwán. Sin embargo, la categoría de \"Preocupación Menor\" en el Libro Rojo de Aves de 2024 no contradice su estatus legal como fauna silvestre rara y valiosa. Lo que realmente hay que practicar en Daxueshan y Tataka es dar un paso atrás al encontrarlo.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/es/nature/mikado-pheasant",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-08-14",
+    "path": "es/Nature/mikado-pheasant.md",
+    "lang": "es",
+    "categorySlug": "nature"
+  },
+  {
     "title": "El ferrocarril azucarero de Taiwán: un pequeño tren que alguna vez fue más largo que el ferrocarril nacional",
     "description": "Inaugurado en 1908, el ferrocarril azucarero de vía estrecha (762 mm) llegó a extender una red de más de 3.000 km en el centro y sur de la isla, transportando caña, azúcar, estudiantes, correo y mercancías cotidianas. No era un tren nostálgico dentro de las fábricas, sino el esqueleto de transporte durante el despegue económico de Taiwán; hoy solo quedan pocas secciones en funcionamiento, por lo que su conservación no se trata solo de preservar paisajes.",
     "category": "History",
@@ -68868,19 +68934,6 @@
     "categorySlug": "society"
   },
   {
-    "title": "El rey del anverso del billete de mil: cuanto más fácil sea encontrarlo, más debes retroceder",
-    "description": "En 1906, Walter Goodfellow identificó al monal de Mikado a partir de dos plumas de cola blancas y negras en el tocado de un jefe tribu Tsou. Más tarde apareció en el billete de mil y se convirtió en la especie de ave endémica de las altas montañas de Taiwán más recordada. Sin embargo, la evaluación de «sin peligro inminente» en el Libro Rojo de las Aves de Taiwán de 2024 no contradice su estatus legal de especie protegida rara y valiosa. Lo que realmente debe practicarse en Daxueshan y Tataka es retroceder un paso al encontrarla.",
-    "category": "Nature",
-    "tags": [],
-    "url": "https://taiwan.md/es/nature/mikado-pheasant",
-    "readingTime": 9,
-    "featured": false,
-    "date": "2026-08-14",
-    "path": "es/Nature/mikado-pheasant.md",
-    "lang": "es",
-    "categorySlug": "nature"
-  },
-  {
     "title": "El Rey Pato, Zhu Yigui: el primer líder insurgente que se proclamó rey en Taiwán",
     "description": "Explora los pormenores del incidente de Zhu Yigui en 1721, desde la trayectoria legendaria de un criador de patos hasta su coronación, y su profundo impacto en las políticas de gobierno de la dinastía Qing en Taiwán.",
     "category": "People",
@@ -69096,7 +69149,7 @@
     "url": "https://taiwan.md/es/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "es/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "es",
     "categorySlug": "lifestyle"
@@ -69854,19 +69907,6 @@
     "path": "pt/Culture/loanwords-and-language-contact-in-taiwan.md",
     "lang": "pt",
     "categorySlug": "culture"
-  },
-  {
-    "title": "Empurau Mikado (帝雉): Raja di Belakang Uang Seribu Yuan, Semakin Mudah Ditemui Semakin Harus Mundur Sejauh",
-    "description": "Pada 1906, Goodfellow mengenali Empurau Mikado (帝雉) dari dua bulu ekor hitam-putih pada hiasan kepala suku Tsou. Burung ini kemudian tercetak di uang 1000 yuan, menjadi burung endemik gunung tinggi Taiwan yang paling mudah diingat. Namun status \"Tidak Terancam Saat Ini\" di Buku Merah Burung 2024 tidak bertentangan dengan status hukumnya sebagai satwa dilindungi langka dan berharga. Di Gunung Besar (大雪山) dan Tataka (塔塔加), yang sebenarnya perlu dilatih adalah mundur selangkah saat bertemu dengannya.",
-    "category": "Nature",
-    "tags": [],
-    "url": "https://taiwan.md/id/nature/mikado-pheasant",
-    "readingTime": 9,
-    "featured": false,
-    "date": "2026-08-14",
-    "path": "id/Nature/mikado-pheasant.md",
-    "lang": "id",
-    "categorySlug": "nature"
   },
   {
     "title": "En la encrucijada de la educación y la revitalización lingüística de los pueblos indígenas de Taiwán: la escuela primaria aguanta, la secundaria no",
@@ -81441,19 +81481,6 @@
     "categorySlug": "people"
   },
   {
-    "title": "Huyện Bành Hồ: Hai lần từ chối sòng bạc, Đảo Cúc không chọn nghèo khó",
-    "description": "Vào ngày 26 tháng 9 năm 2009, Mã Công bỏ phiếu, phản đối 17.359 phiếu, sòng bạc thua 3.962 phiếu. Bảy năm sau vào năm 2016 lại bỏ một cuộc, tỷ lệ phản đối là 81,07%. Một hòn đảo xa với lượng mưa hàng năm chỉ 1.000 mm, dân số hộ khẩu 108.000 nhưng thường trú chỉ có 80.000, đã tổ chức cuộc trưng cầu ý dân về cờ bạc địa phương đầu tiên trên toàn quốc, và sau đó lại tổ chức một lần nữa. Cùng vùng biển này, năm 1604 Thẩm Hữu Dung đã khiến người Hà Lan rút lui, năm 1622 người Hà Lan từ Phong Quế Vĩ chuyển đến Đài Nam, năm 1885 Tư lệnh quân Pháp Cô Bạc qua đời vì bệnh ở Mã Cung Cảng. Các cột bazan 17,4 triệu năm tuổi vẫn còn đó, 89 hòn đảo là đá núi lửa màu đen, và 1 hòn đảo là đá andesite cổ hơn. Trong bức tường đá của nhà vườn mùa đông, cây trồng mọc ở phía khuất gió.",
-    "category": "Geography",
-    "tags": [],
-    "url": "https://taiwan.md/vi/geography/penghu-county",
-    "readingTime": 15,
-    "featured": false,
-    "date": "2026-05-18",
-    "path": "vi/Geography/penghu-county.md",
-    "lang": "vi",
-    "categorySlug": "geography"
-  },
-  {
     "title": "Huyện Chương Hóa: Vùng nông nghiệp vĩ đại từng đánh bại DuPont, nhưng không giữ chân được người trẻ",
     "description": "Năm 1709, Thí Thế Bảng đào kênh Bạch Bổ để dẫn nước sông Trác Thủy tưới tiêu hơn 19.000 công mẫu, sớm hơn 211 năm so với Đại Trại Thủy của Gia Nam. Khởi điểm xây dựng Chương Hóa là từ năm 1723, khi tách ra từ huyện Chư La. Năm 1986, người dân Lộc Cảng trục xuất thương nhân Mỹ DuPont, khởi xướng phong trào bảo vệ môi trường đầu tiên tại Đài Loan. Tháng 4 năm 2026, dân số Chương Hóa là 1,206,458 người, dưới ngưỡng thành phố trực thuộc tỉnh.",
     "category": "Geography",
@@ -87951,6 +87978,19 @@
     "categorySlug": "geography"
   },
   {
+    "title": "Kota Chiayi: Dinamai Chiayi oleh Kaisar, Namun Menjadi Kota Provinsi Paling Mudah Terlewatkan",
+    "description": "Pada tahun ke-52 Qianlong Dinasti Qing, melalui surat keputusan kaisar \"Zhuluo\" berganti nama menjadi \"Chiayi\", satu-satunya kota di seluruh Taiwan yang dinamai langsung oleh kaisar. Pada tahun 1908, orang Jepang mendirikan menara penanda Garis Khatulistiwa Utara pertama di dunia di sawah 3,3 km di barat daya kota ini. Pada tahun 1931, tim campuran tiga suku dari Chiayi Nourin lolos ke final Kejuaraan Baseball SMA Jepang (Koshien). Pada 25 Maret 1947, pelukis Chen Cheng-po dibundel di depan stasiun kereta api dan ditembak mati, jenazahnya dibiarkan di jalan selama tiga hari. Saat ini Kota Chiayi berpenduduk 260.000 jiwa, luas 60 km², tidak memiliki stasiun kereta cepat, sepenuhnya dikelilingi oleh Kabupaten Chiayi, adalah contoh kota menengah Taiwan.",
+    "category": "Geography",
+    "tags": [],
+    "url": "https://taiwan.md/id/geography/chiayi-city",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-05-18",
+    "path": "id/Geography/chiayi-city.md",
+    "lang": "id",
+    "categorySlug": "geography"
+  },
+  {
     "title": "Kota Hsinchu: Zhaqian yang Dibuat dari Bambu pada Tahun 1733, Tempat Kelahiran Emas Taiwan Semiconductor (TSMC) pada Tahun 1980",
     "description": "Pada tahun 1733, pejabat Tamsui, Xu Zhimin, menanam bambu di sekeliling area untuk membuat benteng tanah berbentuk lingkaran. Pada tahun 1980, Chiang Ching-kuo memotong pita merah pembukaan kawasan ilmiah pertama Taiwan, yang kemudian melahirkan TSMC.",
     "category": "Geography",
@@ -90384,19 +90424,6 @@
     "path": "es/Food/taiwan-pastry-culture.md",
     "lang": "es",
     "categorySlug": "food"
-  },
-  {
-    "title": "La cultura de las librerías independientes en Taiwán: cómo un libro se convierte en la sala de estar de un lugar",
-    "description": "Desde la historia de la calle Chongqingnan, las librerías humanistas de Wenluoding y la Librería Tangshan, hasta los microespacios de los pueblos de Guanshan, Pinglin, Changbin y Penghu; comprender cómo las librerías independientes de Taiwán reorganizan la selección de libros, la memoria local, la lectura migrante, los temas de género, la cultura indígena y las relaciones comunitarias en espacios públicos, frente a las guerras de descuentos, la lectura digital y la presión del alquiler, y examinar el costo real de las subvenciones, la logística, el trabajo y la revitalización local.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/es/culture/taiwan-independent-bookstores",
-    "readingTime": 13,
-    "featured": false,
-    "date": "2026-08-20",
-    "path": "es/Culture/taiwan-independent-bookstores.md",
-    "lang": "es",
-    "categorySlug": "culture"
   },
   {
     "title": "La cultura de las tiendas de conveniencia en Taiwán",
@@ -95290,7 +95317,7 @@
     "url": "https://taiwan.md/fr/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "fr/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "fr",
     "categorySlug": "lifestyle"
@@ -96471,8 +96498,8 @@
     "categorySlug": "lifestyle"
   },
   {
-    "title": "Leofoo Village: Sebuah Taman Hiburan yang Pertama Memiliki Hewan, Baru Kemudian Tumbuh Roller Coaster",
-    "description": "Tahun 1979, Zhuang Fu di Guanxi, Hsinchu membuka taman satwa liar tipe pelepasan di lahan seluas 73 hektar. Lima belas tahun kemudian, empat desa bertema eksotis dan wahana menegangkan bergabung secara bertahap, Leofoo Village memasukkan pengamatan hewan dan pencarian sensasi kebebasan gravitasi ke dalam satu hari yang sama, serta menempatkan hiburan, pendidikan, kesejahteraan hewan, dan keamanan publik di satu tempat manajemen yang sama. Kontras taman hiburan ini terletak pada: semakin berhasil ia mengubah kehidupan menjadi perjalanan, semakin tidak mungkin ia hanya dikelola dengan standar taman hiburan biasa.",
+    "title": "Leofoo Village: Taman Hiburan yang Dimulai dari Hewan, Lalu Tumbuh Menjadi Roller Coaster",
+    "description": "Pada tahun 1979, Chuang Fu membuka taman margasatwa tipe lepas di Guanxi, Hsinchu, menggunakan lahan seluas 73 hektar. Lima belas tahun kemudian, empat desa bertema mancanegara dan wahana ekstrem mulai ditambahkan; Leofoo Village menyatukan pengalaman melihat hewan dengan sensasi gravitasi nol dalam satu hari, sekaligus mengelola hiburan, edukasi, kesejahteraan hewan, dan keselamatan publik di satu lokasi manajemen yang sama. Kontradiksi taman ini terletak pada: semakin sukses ia menjadikan kehidupan sebagai sebuah perjalanan, semakin tidak bisa ia dikelola hanya dengan standar taman bermain biasa.",
     "category": "Lifestyle",
     "tags": [],
     "url": "https://taiwan.md/id/lifestyle/leofoo-village-theme-park",
@@ -98830,19 +98857,6 @@
     "categorySlug": "geography"
   },
   {
-    "title": "Lin An Tai Gu Cuo : Détruire une maison, déplacer un quartier de Taipei",
-    "description": "En 1977, l'élargissement de la route Dunhua Nan a contraint la démolition de la résidence ancestrale Lin An Tai, située sur la route Siwei dans le district de Da'an. Sur une distance de dix kilomètres, le déménagement a duré dix ans. Ce manoir Qing des immigrants d'Anxi a été reconstruit dans le parc Binjiang, laissant non seulement une cour minnan, mais aussi une question que Taïwan doit encore affronter : quelle part d'identité peut conserver un bâtiment après son déplacement ? L'article explore l'histoire de l'immigration de la famille Lin, les controverses routières, les trois déménagements et le paysage fengshui, pour interroger ce qui a été perdu derrière la réussite apparente de la conservation.",
-    "category": "Geography",
-    "tags": [],
-    "url": "https://taiwan.md/fr/geography/lin-an-tai-historical-house",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-08-21",
-    "path": "fr/Geography/lin-an-tai-historical-house.md",
-    "lang": "fr",
-    "categorySlug": "geography"
-  },
-  {
     "title": "Lin An Tai Gu Cuo: Demoler una casa no significa trasladar la historia de Taipéi",
     "description": "En 1977, la ampliación de la Avenida Dunhua Sur obligó al desmantelamiento de la antigua residencia Lin An Tai en la calle Siwei, distrito de Da'an. A una distancia de diez kilómetros, el traslado tardó diez años. Esta residencia de los inmigrantes de Anxi de la dinastía Qing fue finalmente reconstruida en el Parque Binjiang, dejando no solo un patio minnan, sino también un problema que Taiwán aún debe enfrentar: ¿cuánto de su identidad original puede conservar un edificio después de ser trasladado? El artículo explora la migración de la familia Lin, las controversias viales, los tres traslados y el paisaje fengshui, preguntando qué se perdió detrás del aparente éxito de la conservación.",
     "category": "Geography",
@@ -98853,6 +98867,19 @@
     "date": "2026-08-21",
     "path": "es/Geography/lin-an-tai-historical-house.md",
     "lang": "es",
+    "categorySlug": "geography"
+  },
+  {
+    "title": "Lin An Tai Historical House : démolir une maison, mais ne pas pouvoir déplacer un pan de Taipei",
+    "description": "En 1977, l'élargissement de la route Dunhua Sud a imposé le démontage de la maison ancienne Lin An Tai sur la route Siwei dans le district de Daan. Une distance de dix kilomètres, pourtant le déplacement a pris dix ans. Cette demeure de migrants d'Anxi de l'ère Qing a finalement été reconstruite au parc Binjiang, laissant non seulement un courtyard de style Minnan, mais aussi une question que Taïwan doit encore affronter aujourd'hui : une fois qu'un bâtiment quitte son site d'origine, combien de son identité originelle peut-il encore préserver ? L'article part de l'immigration de la famille Lin, de la controverse routière, des trois déplacements et du feng shui paysager pour interroger ce que la « réussite » de la préservation a réellement fait perdre.",
+    "category": "Geography",
+    "tags": [],
+    "url": "https://taiwan.md/fr/geography/lin-an-tai-historical-house",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-08-21",
+    "path": "fr/Geography/lin-an-tai-historical-house.md",
+    "lang": "fr",
     "categorySlug": "geography"
   },
   {
@@ -99764,8 +99791,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lin Yu-ting: Vom Boxteam der Yingge Junior High School zur Goldmedaille bei den Olympischen Spielen in Paris",
-    "description": "Im August 2024 besiegte Lin Yu-ting im Goldmedaillenkampf der Frauen bis 57 kg bei den Olympischen Spielen in Paris ihre polnische Gegnerin mit 5:0 und sicherte Taiwan die erste olympische Goldmedaille im Boxen. Der Artikel fasst ihren Werdegang vom Boxteam der Yingge Junior High School, ihre Niederlage bei den Olympischen Spielen in Tokio, die Aberkennung ihrer Bronzemedaille bei den Weltmeisterschaften 2023, die Geschlechterkontroverse während der Olympischen Spiele in Paris sowie ihre Lehrtätigkeit, Auszeichnungen und Wettkampfupdates für 2026 nach dem Goldgewinn zusammen – jede Aussage ist mit Quellen belegt.",
+    "title": "Lin Yu-ting: Vom Yingge Junior High School Boxteam zur Goldmedaille bei den Olympischen Spielen in Paris",
+    "description": "Im August 2024 besiegte Lin Yu-ting im Goldmedaillenkampf der Frauen bis 57 kg bei den Olympischen Spielen in Paris die polnische Athletin mit 5:0 und gewann damit die erste olympische Boxgoldmedaille für Taiwan. Dieser Artikel fasst ihren Weg vom Boxteam der Yingge Junior High School, die Niederlage bei den Olympischen Spielen in Tokio, die Aberkennung der Bronzemedaille bei der WM 2023 und die Geschlechterkontroverse während der Olympischen Spiele in Paris sowie ihre Lehrtätigkeit, Auszeichnungen und Wettkampfupdates 2026 nach dem Goldgewinn zusammen – jede Behauptung ist mit Quellen belegt.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/de/people/lin-yu-ting-boxer",
@@ -101746,8 +101773,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lục Phúc Thôn: Một khu vui chơi sinh ra từ động vật trước, và trò tàu lượn sau",
-    "description": "Năm 1979, Trang Phúc (莊福) mở một công viên động vật hoang dã bán thả tại Tân Trúc Quan Tây (新竹關西) trên diện tích 73 hecta. Mười lăm năm sau, bốn khu chủ đề quốc tế và các trò chơi cảm giác mạnh lần lượt được bổ sung, biến việc ngắm động vật, tìm kiếm trạng thái không trọng lực và nghỉ dưỡng gia đình thành một hành trình chung. Điểm nghịch lý của công viên này là: càng thành công trong việc biến sự sống thành chuyến du hành, nó càng không thể chỉ được quản lý theo tiêu chuẩn của một khu vui chơi giải trí thông thường.",
+    "title": "Lục Phúc Thôn: Một công viên trước có động vật, sau mới mọc ra tàu lượn siêu tốc",
+    "description": "Năm 1979, Trang Phúc tại Tân Trúc, Quan Tây dùng 73 héc-ta đất mở một công viên động vật hoang dã dạng thả rông. Mười lăm năm sau, bốn khu làng chủ đề phong cách quốc tế và các thiết bị giải trí cảm giác mạnh lần lượt được thêm vào, Lục Phúc Thôn đưa việc chiêm ngưỡng động vật và tìm kiếm cảm giác mất trọng lực vào cùng một ngày, cũng đặt giải trí, giáo dục, phúc lợi động vật và an ninh công cộng dưới cùng một quản lý thực tế. Sự phản biệt của công viên này nằm ở chỗ: càng thành công trong việc biến sự sống thành hành trình, thì càng không thể chỉ dùng tiêu chuẩn của công viên giải trí để quản lý nó.",
     "category": "Lifestyle",
     "tags": [],
     "url": "https://taiwan.md/vi/lifestyle/leofoo-village-theme-park",
@@ -104422,6 +104449,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "Microrhodtes fuliginosus: Raja di Balik Uang Kertas NT$1.000, Semakin Mudah Ditemui Semakin Harus Menjauh",
+    "description": "Pada tahun 1906, Gu Feiluo mengenali Microrhodtes fuliginosus dari dua helai bulu ekor hitam-putih pada hiasan kepala suku Tsou. Burung ini kemudian muncul di uang kertas pecahan NT$1.000, menjadi spesies burung endemik pegunungan Taiwan yang paling mudah diingat. Namun, status \"Belum Terancam\" dalam Buku Merah Burung tahun 2024 tidak bertentangan dengan status hukumnya sebagai spesies dilindungi yang berharga dan langka. Hal yang sebenarnya perlu dipraktikkan di Pegunungan Daxueshan dan Tataka adalah melangkah mundur saat bertemu dengannya.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/id/nature/mikado-pheasant",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-08-14",
+    "path": "id/Nature/mikado-pheasant.md",
+    "lang": "id",
+    "categorySlug": "nature"
+  },
+  {
     "title": "Mídia e liberdade de imprensa em Taiwan",
     "description": "Do controle partidário durante o regime autoritário à era da guerra mediática: o percurso de democratização da liberdade de imprensa em Taiwan e os desafios da transformação digital",
     "category": "Society",
@@ -106722,8 +106762,8 @@
     "categorySlug": "art"
   },
   {
-    "title": "Museum Kereta Api Nasional: Bagaimana Sebuah Pabrik yang Hanya Bekerja untuk Operasional Kereta Api Dikembalikan ke Kota",
-    "description": "Didirikan pada 1930, dibuka pada 1935, Bengkel Taipei (臺北機廠) pernah bertanggung jawab atas perawatan, perakitan, dan pemeliharaan gerbong kereta api Taiwan. Setelah pindah pada 2012, lahan industri seluas hampir 17 hektar ini tidak hilang, ditetapkan sebagai cagar budaya nasional pada 2015, dan dibuka sebagai tahap pertama Museum Kereta Api Nasional pada 2025. Yang tersimpan di sini bukan hanya kereta api, melainkan bagaimana pekerja membuat sebuah pulau bergerak.",
+    "title": "Museum Kereta Api Nasional: Bagaimana Sebuah Pabrik yang Hanya Bekerja untuk Operasi Kereta Api Dikembalikan kepada Kota",
+    "description": "Bengkel Taipei, yang didirikan pada tahun 1930 dan mulai beroperasi pada tahun 1935, pernah bertanggung jawab atas perbaikan, perakitan, dan pemeliharaan kendaraan kereta api Taiwan. Setelah pindah pada tahun 2012, kawasan industri seluas hampir 17 hektar ini tidak menghilang; seluruh area ditetapkan sebagai monumen nasional pada tahun 2015, dan pada tahun 2025 dibuka sebagai tahap pertama Museum Kereta Api Nasional. Yang dilestarikannya bukan sekadar kereta api, melainkan bagaimana para pekerja membuat sebuah pulau bergerak.",
     "category": "History",
     "tags": [],
     "url": "https://taiwan.md/id/history/national-railway-museum-taiwan",
@@ -110038,8 +110078,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "Novo Dólar de Taiwan: após quarenta mil por um, só em 2000 tornou-se moeda nacional",
-    "description": "Em 15 de junho de 1949, quarenta mil velhos dólares de Taiwan foram trocados por um novo dólar de Taiwan. Esta cédula que compra o café da manhã todos os dias, porém, só em 2000 se tornou, na regulamentação, a moeda da República da China (Taiwan). Ela atravessou hiperinflação, cédulas de circulação restrita de Kinmen (金門) e a assumida gestão do Banco Central, e também colocou na carteira as memórias de montanhas e florestas, do Palácio Presidencial (總統府) e de uma ilha. A história do Novo Dólar de Taiwan é a de como uma crise se transformou lentamente em confiança cotidiana.",
+    "title": "Novo dólar de Taiwan: após a conversão de 40.000 por 1, só em 2000 tornou-se moeda nacional",
+    "description": "Em 15 de junho de 1949, 40.000 notas de antigo dólar de Taiwan foram trocadas por 1 novo dólar de Taiwan. Esta cédula, usada diariamente para comprar o café da manhã, só se tornou oficialmente a moeda da República da China em 2000. Ela passou por hiperinflação, cédulas restritas de Kinmen e a tomada de controle pelo Banco Central, e também colocou na carteira as memórias de montanhas e florestas, do Palácio Presidencial e de uma ilha. A história do novo dólar de Taiwan é a de como uma crise se transformou lentamente em confiança cotidiana.",
     "category": "Economy",
     "tags": [],
     "url": "https://taiwan.md/pt/economy/new-taiwan-dollar",
@@ -118261,6 +118301,19 @@
     "path": "pt/Society/taiwan-zoos.md",
     "lang": "pt",
     "categorySlug": "society"
+  },
+  {
+    "title": "Quần đảo Penghu: Hai lần từ chối sòng bạc, Cúc Đảo không hề chọn sự nghèo khó",
+    "description": "Ngày 26 tháng 9 năm 2009, cuộc trưng cầu dân ý tại Mã Công đã diễn ra với 17.359 phiếu phản đối và 3.962 phiếu ủng hộ sòng bạc. Bảy năm sau đó, vào năm 2016, một cuộc bỏ phiếu khác lại được tổ chức với tỷ lệ phản đối lên tới 81,07%. Một hòn đảo xa xôi với lượng mưa hàng năm chỉ 1.000 mm, dân số đăng ký hộ khẩu là 108.000 người nhưng thực tế thường trú chỉ có 80.000 người, đã tạo nên cuộc trưng cầu dân ý về trò chơi cá cược địa phương đầu tiên trên toàn quốc, và sau đó lặp lại điều đó một lần nữa. Tại cùng vùng biển này, năm 1604 Thẩm Hữu Dung đã khiến người Hà Lan phải rút lui; năm 1622 người Hà Lan rời khỏi Phong Quỹ Vĩ để chuyển đến Đài Nam; và năm 1885, chỉ huy quân đội Pháp là Bourée đã qua đời tại cảng Ma Cung. Những cột đá huyền vũ 17,4 triệu năm tuổi vẫn còn đó, với 89 hòn đảo là đá núi lửa đen và một hòn đảo là đá andesit cổ xưa hơn. Trong những bức tường đá trồng rau Thái Trạch vào mùa đông, cây trồng vẫn sinh trưởng tốt ở phía khuất gió.",
+    "category": "Geography",
+    "tags": [],
+    "url": "https://taiwan.md/vi/geography/penghu-county",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-05-18",
+    "path": "vi/Geography/penghu-county.md",
+    "lang": "vi",
+    "categorySlug": "geography"
   },
   {
     "title": "Quản lý ô nhiễm biển Đài Loan và thách thức bảo vệ",
@@ -128872,7 +128925,7 @@
     "url": "https://taiwan.md/en/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "en/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "en",
     "categorySlug": "lifestyle"
@@ -128885,7 +128938,7 @@
     "url": "https://taiwan.md/de/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "de/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "de",
     "categorySlug": "lifestyle"
@@ -129643,23 +129696,6 @@
     "categorySlug": "lifestyle"
   },
   {
-    "title": "Taiwan Post: como uma carta atravessa instituições, estradas de montanha e o cotidiano",
-    "description": "Em 1888, Liu Mingchuan (劉銘傳) estabeleceu a Direção-Geral dos Correios de Taiwan em Taipé; em 1895, o correio militar japonês assumiu; em 2003, transformou-se na Chunghwa Post Co. Do carteiro à poupança postal até o iPost, essa rede aparentemente antiquada entrega, na verdade, o modo como o serviço público chega a cada lar.",
-    "category": "Lifestyle",
-    "tags": [
-      "Correios",
-      "carteiro",
-      "vida cotidiana"
-    ],
-    "url": "https://taiwan.md/pt/lifestyle/taiwan-postal-service-history",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "pt/Lifestyle/taiwan-postal-service-history.md",
-    "lang": "pt",
-    "categorySlug": "lifestyle"
-  },
-  {
     "title": "Taiwan Post: How a Letter Navigates Institutions, Mountain Roads, and Daily Life",
     "description": "In 1888, Liu Ming-chuan established the Taiwan Postal Bureau in Taipei Prefecture; in 1895, Japanese military postal services took over; in 2003, it was restructured into Chunghwa Post Company. From mail carriers and postal savings to i-Postboxes, this seemingly old-fashioned network truly delivers how state services reach every household.",
     "category": "Lifestyle",
@@ -129674,36 +129710,6 @@
     "date": "2026-08-17",
     "path": "en/Lifestyle/taiwan-postal-service-history.md",
     "lang": "en",
-    "categorySlug": "lifestyle"
-  },
-  {
-    "title": "Taiwan Post: Wie ein Brief durch Systeme, Berge und den Alltag reist",
-    "description": "Im Jahr 1888 gründete Liu Ming-jen die Taiwanische Postverwaltung in der Hauptstadt; im Jahr 1895 übernahm das japanische Militär die Postdienste, und 2003 wurde sie zur China Post Company. Von Boten bis zu iMailbox: Dieses scheinbar alte Netzwerk liefert den Dienst an jede Haustür.",
-    "category": "Lifestyle",
-    "tags": [
-      "Postwesen",
-      "Postbote",
-      "Alltag"
-    ],
-    "url": "https://taiwan.md/de/lifestyle/taiwan-postal-service-history",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "de/Lifestyle/taiwan-postal-service-history.md",
-    "lang": "de",
-    "categorySlug": "lifestyle"
-  },
-  {
-    "title": "Taiwan Railway Administration: Der Aufstieg des \"Nachitsu\"-Zuges von einem ästhetischen Desaster zum mobilen Sternenrestaurant",
-    "description": "Aus dem 70-jährigen \"Kunschang\"-Zug als Ausgangspunkt entstand mit dem \"Herbstwind\"-Konzept ein schlichtes, edles schwarz-orange Lack und eine reduzierte Ästhetik, die von Bocheng Design und Lion Travel in die taiwanesische Eisenbahn eingebracht wurden. Dies führte zur Entwicklung des mobilen Restaurants \"Nachitsu Küche\", das den deutschen iF Design Preis in Gold gewann und die taiwanesische Luxus-Eisenbahntourismus neu definierte.",
-    "category": "Lifestyle",
-    "tags": [],
-    "url": "https://taiwan.md/de/lifestyle/tra-mingri-express",
-    "readingTime": 29,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "de/Lifestyle/tra-mingri-express.md",
-    "lang": "de",
     "categorySlug": "lifestyle"
   },
   {
@@ -130693,24 +130699,6 @@
     "path": "de/Food/taiwanese-street-food.md",
     "lang": "de",
     "categorySlug": "food"
-  },
-  {
-    "title": "Taiwan-Straßenpigeons: Für die Chance auf alle, lassen die Jungtauben in einen Wind ohne Schiedsrichter fliegen",
-    "description": "Taiwan-Straßenpigeons setzt Jungtauben, Straßenpigeon-Technik, private Pigeon-Clubs und Wettungen in ein und dieselben Regeln. Dieses System erzeugt durch hohe Risiken das Ideal der Chancengleichheit für alle, doch es überträgt die Kosten von Fehlentwicklungen, Verlusten und dem Nachlassen nach dem Rennen auf die jungen Tauben, die ihr erstes Mal antreten. Dies hinterlässt Probleme hinsichtlich des Tierschutzes, der öffentlichen Verwaltung, der lokalen Gemeinschaft und der Risikotransparenz.",
-    "category": "Society",
-    "tags": [
-      "Straßenpigeons",
-      "Straßenpigeon",
-      "Tierschutz",
-      "Schwarzmarkt"
-    ],
-    "url": "https://taiwan.md/de/society/taiwan-pigeon-racing",
-    "readingTime": 10,
-    "featured": false,
-    "date": "2026-08-21",
-    "path": "de/Society/taiwan-pigeon-racing.md",
-    "lang": "de",
-    "categorySlug": "society"
   },
   {
     "title": "Taiwan-Theater und darstellende Künste: Wie eine kleine Insel die Weltszene erschütterte",
@@ -134535,6 +134523,23 @@
     "categorySlug": "culture"
   },
   {
+    "title": "Taiwanische Post: Wie ein Brief durch Institutionen, Bergpfade und den Alltag reist",
+    "description": "Von Liu Ming-chuan (1888) über die japanische Kolonialzeit bis zur Chunghwa Post (2003): Wie ein scheinbar altmodisches Netzwerk staatliche Dienstleistungen in jedes Haus bringt.",
+    "category": "Lifestyle",
+    "tags": [
+      "Postwesen",
+      "Briefträger",
+      "Alltag"
+    ],
+    "url": "https://taiwan.md/de/lifestyle/taiwan-postal-service-history",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "de/Lifestyle/taiwan-postal-service-history.md",
+    "lang": "de",
+    "categorySlug": "lifestyle"
+  },
+  {
     "title": "Taiwanische Raumfahrtentwicklung: Eine Großmacht in der Satellitenherstellung, aber ohne eigene Rakete",
     "description": "Jährlich baut Taiwan für die Welt Milliarden an elektronischen Komponenten, doch erst 2025 gelang der Start des ersten Sub-Meter-Satelliten – eine Geschichte über technologische Souveränität, internationale Realitäten und den kommerziellen Weltraumtraum.",
     "category": "Technology",
@@ -134940,6 +134945,24 @@
     "path": "de/History/withdrawal-from-united-nations.md",
     "lang": "de",
     "categorySlug": "history"
+  },
+  {
+    "title": "Taiwans Brieftaubenrennen: Damit jeder eine Chance hat, lassen wir Jungtauben in einen windigen Wettkampf ohne Schiedsrichter fliegen",
+    "description": "Taiwans Brieftaubensystem vereint Jungtauben-Seerennen, Taubenschlag-Technik, private Taubenvereine, Industrieketten und Wetten in einem Regelwerk. Es nutzt hohes Risiko, um die Vorstellung von Chancengleichheit für alle zu erzeugen, doch den Preis für Irrflüge, Vermisste und nach dem Rennen ausgesetzte Tiere zahlen die Jungtauben bei ihrem ersten Antreten – und hinterlässt Probleme bei Tierschutz, öffentlicher Verwaltung, lokaler Gesellschaft und Verantwortungsnachverfolgung.",
+    "category": "Society",
+    "tags": [
+      "Brieftauben",
+      "Seerennen",
+      "Tierschutz",
+      "Schattenwirtschaft"
+    ],
+    "url": "https://taiwan.md/de/society/taiwan-pigeon-racing",
+    "readingTime": 10,
+    "featured": false,
+    "date": "2026-08-21",
+    "path": "de/Society/taiwan-pigeon-racing.md",
+    "lang": "de",
+    "categorySlug": "society"
   },
   {
     "title": "Taiwans Buchdruckkultur: Wie Bleilettern die öffentliche Sprache aufs Papier brachten",
@@ -138287,6 +138310,19 @@
     "featured": false,
     "date": "2026-05-18",
     "path": "vi/Geography/taoyuan-city.md",
+    "lang": "vi",
+    "categorySlug": "geography"
+  },
+  {
+    "title": "Thành phố Gia Nghĩa: Được hoàng đế ban tên Gia Nghĩa, nhưng lại trở thành thành phố trực thuộc tỉnh dễ bị lãng quên nhất",
+    "description": "Năm Qianlong thứ 52 đời nhà Thanh, sắc chỉ ban xuống đổi tên \"Chư La\" thành \"Gia Nghĩa\", đây là thành phố duy nhất trên toàn Đài Loan được đích thân hoàng đế ban tên. Năm 1908, tại những cánh đồng lúa cách thành phố này 3,3 km về phía Tây Nam, người Nhật đã dựng lên tháp đánh dấu đường Chí tuyến Bắc đầu tiên trên thế giới. Năm 1931, đội bóng hỗn hợp từ các trường nông lâm Gia Nghĩa đã tiến sâu vào trận chung kết Koshien và giành vị trí Á quân. Ngày 25 tháng 3 năm 1947, họa sĩ Trần Trừng Ba bị trói và hành quyết trước ga tàu hỏa, thi thể ông bị để lại trên đường phố suốt ba ngày. Ngày nay, thành phố Gia Nghĩa với 260.000 dân và diện tích 60 km vuông, không có ga tàu cao tốc, bị bao quanh hoàn toàn bởi huyện Gia Nghĩa, là một hình mẫu điển hình cho các thành phố quy mô trung bình tại Đài Loan.",
+    "category": "Geography",
+    "tags": [],
+    "url": "https://taiwan.md/vi/geography/chiayi-city",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-05-18",
+    "path": "vi/Geography/chiayi-city.md",
     "lang": "vi",
     "categorySlug": "geography"
   },
@@ -141650,6 +141686,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "TRA Taiwan Rising Star: Von der Ästhetik-Katastrophe zum rollenden Fünf-Sterne-Tempel",
+    "description": "Wie JC. Architecture und Lion Travel mit dem Konzept „Wind des Herbstes“ die taiwanische Eisenbahn durch minimalistische Schwarz-Orange-Lackierungen und das preisgekrönte „Rising Star Kitchen“ revolutionierten.",
+    "category": "Lifestyle",
+    "tags": [],
+    "url": "https://taiwan.md/de/lifestyle/tra-mingri-express",
+    "readingTime": 29,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "de/Lifestyle/tra-mingri-express.md",
+    "lang": "de",
+    "categorySlug": "lifestyle"
+  },
+  {
     "title": "Trà thảo dược: Một cửa hàng thuốc dân gian không bảng hiệu của Đài Loan",
     "description": "Trà thảo dược không phải một công thức cố định, mà là một cách để đưa cỏ hoang, chợ địa phương, tình cảm người thân và niềm tin về sức khỏe vào đời sống hằng ngày của Đài Loan.",
     "category": "Food",
@@ -142406,7 +142455,7 @@
     "url": "https://taiwan.md/pt/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "pt/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "pt",
     "categorySlug": "lifestyle"
@@ -157834,8 +157883,8 @@
     "categorySlug": "geography"
   },
   {
-    "title": "Леофуццун: парк, где сначала были животные, а потом выросли американские горки",
-    "description": "В 1979 году Чжуан Фу (莊福) на 73 гектара в Гуаньси (關西) в Синьчжу (新竹) открыл сафари-парк с вольным содержанием животных. Пятнадцать лет спустя к нему последовательно добавились четыре тематические зоны в иностранном стиле и аттракционы с высоким адреналином, и Леофуццун объединил в один день наблюдение за животными и поиск невесомости, а также развлечения, образование, благополучие животных и общественную безопасность на одной управленческой площадке. Парадокс этого парка в том: чем успешнее он превращает жизнь в путешествие, тем меньше его можно управлять только по стандартам парка развлечений.",
+    "title": "Леофу Виллидж: парк, где сначала были животные, а потом появились американские горки",
+    "description": "В 1979 году Чжвань Фу открыл в Гуаньси, хсян Синьчжоу, сафари-парк на площади 73 гектара. Пятнадцать лет спустя к нему последовательно добавились четыре тематические деревни в экзотическом стиле и экстремальные аттракционы. Леофу Виллидж объединил в один день наблюдение за животными и погоню за невесомостью, а также разместил развлечения, образование, благополучие животных и общественную безопасность в единой системе управления. Парадокс этого парка в том, что чем успешнее ему удается превратить жизнь в путешествие, тем менее применимы к нему стандартные методы управления парком развлечений.",
     "category": "Lifestyle",
     "tags": [],
     "url": "https://taiwan.md/ru/lifestyle/leofoo-village-theme-park",
@@ -163060,7 +163109,7 @@
     "url": "https://taiwan.md/ru/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "ru/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "ru",
     "categorySlug": "lifestyle"
@@ -174812,6 +174861,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "ثقافة المكتبات المستقلة في تايوان: كيف يتحول كتاب إلى غرفة معيشة لمكان ما",
+    "description": "من تاريخ شوارع تشونغتشينغ نان ولوتينغ وتانغشان، إلى المكتبات المصغرة في غوانشان وبينلين وتشانغ بين وهبوا؛ فهم كيف تعيد المكتبات المستقلة في تايوان تنظيم اختيار الكتب، والذاكرة المحلية، وقراءة المهاجرين، وقضايا النوع الاجتماعي، وثقافة السكان الأصليين، والعلاقات المجتمعية لتصبح مساحات عامة وسط حروب الخصومات الرقمية وضغوط الإيجارات.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ar/culture/taiwan-independent-bookstores",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-08-20",
+    "path": "ar/Culture/taiwan-independent-bookstores.md",
+    "lang": "ar",
+    "categorySlug": "culture"
+  },
+  {
     "title": "ثقافة المهرجانات الموسيقية في تايوان: لماذا تحتاج هذه الجزيرة إلى هذا العدد الكبير من الحفلات الخارجية؟",
     "description": "من خشبة مسرح أقامها أمريكيان على شاطئ كيندينغ عام 1995، إلى أكثر من 50 مهرجاناً موسيقياً سنوياً تنتشر في أرجاء الجزيرة. قد تكون كثافة المهرجانات الموسيقية في تايوان الأعلى في العالم، ومؤسسوها الأوائل لم يكونوا تايوانيين.",
     "category": "Music",
@@ -174920,19 +174982,6 @@
     "path": "ar/Lifestyle/convenience-store-culture.md",
     "lang": "ar",
     "categorySlug": "lifestyle"
-  },
-  {
-    "title": "ثقافة متاجر الكتب المستقلة في تايوان: كيف يصبح كتاب واحد غرفة معيشة لمكان ما",
-    "description": "من تاريخ طريق تشونغتشينغ الجنوبي، ومتجر وين لودينغ للكتب، ومتجر تانغ شان للكتاب، إلى متاجر الكتب الصغيرة في غوانشان، بينغلين، تشانغبين، وبينغهو، فهم كيف أعادت متاجر الكتب المستقلة في تايوان تنظيم اختيار الكتب، وذاكرة المكان، وقراءة المهاجرين، وقضايا الجندر، وثقافة الشعوب الأصلية، والعلاقات المجتمعية إلى فضاءات عامة، وسط ضغوط حروب الخصومات، والقراءة الرقمية، وإيجارات المحلات، مع فحص التكاليف الحقيقية للإعانات، واللوجستيات، والعمل، والتنمية المحلية.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/ar/culture/taiwan-independent-bookstores",
-    "readingTime": 13,
-    "featured": false,
-    "date": "2026-08-20",
-    "path": "ar/Culture/taiwan-independent-bookstores.md",
-    "lang": "ar",
-    "categorySlug": "culture"
   },
   {
     "title": "ثقافة محبي الحيوانات (Furry): من المجتمعات الإلكترونية إلى الفضاء العام",
@@ -181418,8 +181467,8 @@
     "categorySlug": "society"
   },
   {
-    "title": "مدينة جياي: المدينة التي منحتها الإمبراطورية اسمها، لكنها أصبحت أكثر مدينة تابعة للمقاطعة يتم تجاهلها",
-    "description": "في العام 52 من عهد الإمبراطور تشيان لونغ بأسرة تشينغ، صدر مرسوم بتغيير اسم «تشولو» إلى «جياي»، لتصبح المدينة الوحيدة في تايوان التي مُنحت اسمها مباشرة من الإمبراطور. وفي عام 1908، أقام اليابانيون في حقول الأرز الواقعة على بعد 3.3 كيلومتر جنوب غرب هذه المدينة أول برج لخط الاستواء الشمالي في العالم. وفي عام 1931، حقق فريق مدرسة جياي للزراعة والغابات (KANO) المكون من ثلاث عرقيات مختلفة المركز الوصيف في بطولة كوشين (كاشيجوين). وفي 25 مارس 1947، أُعدم الرسام تشن تشنغ بو رمياً بالرصاص أمام محطة القطار، وبقيت جثته في الشارع لمدة ثلاثة أيام. اليوم، تضم مدينة جياي 260,000 نسمة على مساحة 60 كيلومتراً مربعاً، وهي تفتقر لمحطة قطار فائق السرعة (HSR) ومحاطة بالكامل بمحافظة جياي، مما يجعلها نموذجاً للمدن المتوسطة في تايوان.",
+    "title": "مدينة جياي: المدينة التي منحها الإمبراطور اسمها، ولكنها أصبحت أكثر مدينة تابعة للمحافظة يتم تجاهلها",
+    "description": "في السنة 52 من عهد الإمبراطور تشيان لونغ، صدر مرسوم بتغيير اسم «تشولو» إلى «جياي»، لتصبح المدينة الوحيدة في تايوان التي مُنحت اسمها من قبل الإمبراطور شخصياً. وفي عام 1908، أقام اليابانيون أول برج لخط الاستواء الشمالي في العالم وسط حقول الأرز على بعد 3.3 كيلومتر جنوب غرب هذه المدينة. وفي عام 1931، حقق فريق مدرسة جياي للزراعة والغابات (KANO) المكون من ثلاث عرقيات المركز الثاني في بطولة كوشين (كاشيجوين). وفي 25 مارس 1947، أُعدم الرسام تشن تشنغ بو رمياً بالرصاص أمام محطة القطار، وبقيت جثته في الشارع لمدة ثلاثة أيام. اليوم، تضم مدينة جياي 260,000 نسمة على مساحة 60 كيلومتراً مربعاً، ولا يوجد بها محطة قطار فائق السرعة (HSR)، وهي محاطة بالكامل بمحافظة جياي، وتعتبر نموذجاً للمدن المتوسطة في تايوان.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ar/geography/chiayi-city",
@@ -186221,6 +186270,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "चियाई शहर: सम्राट द्वारा नामित चियाई, फिर भी सबसे अधिक उपेक्षित प्रांतीय शहर बन गया",
+    "description": "1787 (कियानलॉन्ग 52वें वर्ष) में शाही फ़रमान से \"झुओलो\" का नाम बदलकर \"चियाई\" कर दिया गया, पूरे ताइवान में एकमात्र शहर जिसे सम्राट ने स्वयं नाम दिया। 1908 में जापानियों ने इस शहर के दक्षिण-पश्चिम में 3.3 किमी दूर धान के खेतों में दुनिया का पहला कर्क रेखा स्मारक टावर स्थापित किया। 1931 में चियाई नोरिन की तीन-जातियों वाली मिश्रित टीम ने कोशिएन टूर्नामेंट में उपविजेता स्थान हासिल किया। 25 मार्च 1947 को चित्रकार चेन चेंग-पो को रेलवे स्टेशन के सामने बांधकर गोली मार दी गई, उनका शव तीन दिनों तक सड़क पर पड़ा रहा। आज चियाई शहर में 2.6 लाख लोग, 60 वर्ग किलोमीटर, कोई हाई-स्पीड रेल स्टेशन नहीं, चियाई काउंटी से पूरी तरह घिरा हुआ, ताइवान के मध्यम आकार के शहरों का प्रतिनिधि उदाहरण है।",
+    "category": "Geography",
+    "tags": [],
+    "url": "https://taiwan.md/hi/geography/chiayi-city",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-05-18",
+    "path": "hi/Geography/chiayi-city.md",
+    "lang": "hi",
+    "categorySlug": "geography"
+  },
+  {
     "title": "चियाओ-गांग स्टील: लोहे का नेतृत्व और दस प्रमुख निर्माण परियोजनाओं की रीढ़",
     "description": "चाओ याओ-डोंग द्वारा यूरोप और अमेरिका में तकनीकी बातचीत के माध्यम से कूटनीतिक जीत हासिल करने से लेकर काऊशुंग के शियाओगांग में उठने वाले पहले धुएं तक, चियाओ-गांग स्टील ने 50 वर्षों में ताइवान के भारी उद्योग की रीढ़ तैयार की है, जो दस प्रमुख निर्माण परियोजनाओं का सबसे सफल रत्न है।",
     "category": "Economy",
@@ -187282,19 +187344,6 @@
     "path": "hi/Art/chiang-hsien-yi.md",
     "lang": "hi",
     "categorySlug": "art"
-  },
-  {
-    "title": "जियायी शहर: सम्राट द्वारा 'जियायी' नाम दिया गया, फिर भी यह सबसे आसानी से अनदेखा किया जाने वाला नगरपालिका बना",
-    "description": "किंग क्यूनलोंग के 52वें वर्ष में एक शाही आदेश के माध्यम से 'झुलो' का नाम बदलकर 'जियायी' कर दिया गया, जिससे यह पूरे ताइवान में एकमात्र ऐसा शहर बन गया जिसे सम्राट ने स्वयं नाम दिया था। 1908 में, जापानियों ने इस शहर के दक्षिण-पश्चिम में 3.3 किलोमीटर दूर धान के खेतों में दुनिया का पहला ट्रॉपिक ऑफ कैंसर मार्कर स्थापित किया। 1931 में, जियायी कृषि और वानिकी स्कूल की मिश्रित टीम को कोशिएन (Koshien) में उपविजेता का खिताब मिला। 25 मार्च, 1947 को, चित्रकार चेन चेंगपो को रेलवे स्टेशन के सामने बांधकर गोली मार दी गई, और उनका शव तीन दिनों तक सड़क पर पड़ा रहा। आज, 260,000 की आबादी और 60 वर्ग किलोमीटर में फैला जियायी शहर, जहाँ कोई हाई-स्पीड रेल स्टेशन नहीं है और जो पूरी तरह से जियायी काउंटी से घिरा हुआ है, ताइवान के मध्यम आकार के शहरों का एक आदर्श उदाहरण है।",
-    "category": "Geography",
-    "tags": [],
-    "url": "https://taiwan.md/hi/geography/chiayi-city",
-    "readingTime": 16,
-    "featured": false,
-    "date": "2026-05-18",
-    "path": "hi/Geography/chiayi-city.md",
-    "lang": "hi",
-    "categorySlug": "geography"
   },
   {
     "title": "जी लिन-लियान: चेन शुई-बियान के खेमे के जनरल से हान कुओ-यू को पार्टी से निष्कासित कराने की मांग करने वाले उपाध्यक्ष तक",
@@ -190506,8 +190555,8 @@
     "categorySlug": "society"
   },
   {
-    "title": "ताइवान की स्वतंत्र किताबघर संस्कृति: एक किताब कैसे किसी जगह का बैठकखाना बन जाती है",
-    "description": "चुंगकिंग साउथ रोड, वेनलुओडिंग और टैंगशान बुकस्टोर के इतिहास से लेकर गुआनशान, पिंगलिन, चांगबिन और पेंगहू के सूक्ष्म किताबघरों तक, समझें कि ताइवान के स्वतंत्र किताबघर छूट युद्ध, डिजिटल पठन और किराए के दबाव में कैसे किताब चयन, स्थानीय स्मृति, प्रवासी पठन, लैंगिक मुद्दे, मूलनिवासी संस्कृति और सामुदायिक संबंधों को सार्वजनिक स्थान में पुनर्गठित करते हैं, और सब्सिडी, लॉजिस्टिक्स, श्रम और स्थानीय पुनरुद्धार की वास्तविक लागत की जांच करते हैं।",
+    "title": "ताइवान की स्वतंत्र पुस्तक भंडार संस्कृति: एक किताब कैसे किसी स्थान का बैठक कक्ष बन जाती है",
+    "description": "चोंगकिंग दक्षिण मार्ग, वेनलोटिंग और तांगशान बुकस्टोर के इतिहास से लेकर गुआनशान, पिंगलिन, चांगबिन और पेंगहू के सूक्ष्म बुकस्टोर तक; यह समझना कि ताइवान के स्वतंत्र बुकस्टोर छूट युद्ध, डिजिटल रीडिंग और किराए के दबाव के बीच कैसे पुस्तकों के चयन, स्थानीय स्मृति, प्रवासी पठन, लैंगिक मुद्दों, स्वदेशी संस्कृति और सामुदायिक संबंधों को एक सार्वजनिक स्थान के रूप में पुनर्गठित करते हैं।",
     "category": "Culture",
     "tags": [],
     "url": "https://taiwan.md/hi/culture/taiwan-independent-bookstores",
@@ -192663,19 +192712,6 @@
     "categorySlug": "lifestyle"
   },
   {
-    "title": "ताइवान हाथ की भाषा: स्टार्टअप स्कूलों की सामुदायिक भाषा से, कानूनी मान्यता प्राप्त राष्ट्रीय भाषा तक",
-    "description": "ताइवान हाथ की भाषा बोली को इशारों में अनुवाद नहीं है, बल्कि ताइवान के बधिर समुदाय द्वारा दृश्य-गति माध्यम में प्रयुक्त एक प्राकृतिक भाषा है। इसने जापानी शासन काल में ताइनान और ताइपे की बधिर शिक्षा में उत्तर-दक्षिण बोलियाँ विकसित कीं, और युद्धोत्तर काल में चीनी हाथ की भाषा, शिक्षा प्रणाली और बधिर समुदाय के साथ खींचतान में रही। 2019 के 'राष्ट्रीय भाषा विकास अधिनियम' ने इसकी राष्ट्रीय भाषा की स्थिति को मान्यता दी, लेकिन कानून अंत नहीं है: भाषा कैसे परिवार, कक्षा, चिकित्सा, न्याय, डिजिटल उपकरण और सार्वजनिक संस्कृति में प्रवेश करती है, यही ताइवान का अगला अनिवार्य कार्य है।",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/hi/culture/taiwan-sign-language",
-    "readingTime": 50,
-    "featured": false,
-    "date": "2026-08-16",
-    "path": "hi/Culture/taiwan-sign-language.md",
-    "lang": "hi",
-    "categorySlug": "culture"
-  },
-  {
     "title": "ताइवान हिप-हॉप और रैप का विकास: चीनी भाषा रैप के लिए उपयुक्त नहीं, ताइगू मंच पर नहीं आ सकती, और यह स्लम भी नहीं है, उन्होंने इन तीन कमियों को एक संप्रभु ध्वनि में बदल दिया",
     "description": "2004 में, सोंग यूटिंग के जाने के दो साल बाद, उनकी माँ और भाई ने उनके लिए गोल्डन डिस्क सर्वश्रेष्ठ गीत लेखन पुरस्कार जीता। 'लाइफ इज़ अ स्ट्रगल' की डबल राइम ने इस धारणा को आगे बढ़ाया कि 'चीनी भाषा रैप के लिए उपयुक्त नहीं है'। भूमिगत युग से आयातित एल्बमों से खुद सीखने तक, और लियो वांग तथा रेथगौ द्वारा रैप किंग बनने तक, ताइवान ने बीस वर्षों में एक यात्रा पूरी की। लेकिन इस द्वीप की सबसे मार्मिक बात यह नहीं है कि यह अमेरिका जैसा दिखता है, बल्कि यह है कि इसने चीनी टोन, ताइगू लहजे और गैर-स्लम कमजोरियों को एक बहुआयामी संप्रभु ध्वनि में बदल दिया जो केवल यहाँ गाई जा सकती है।",
     "category": "Music",
@@ -192850,6 +192886,19 @@
     "featured": false,
     "date": "2026-04-19",
     "path": "hi/Culture/taiwan-variety-shows.md",
+    "lang": "hi",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "ताइवानी सांकेतिक भाषा: बधिर विद्यालयों की समुदायिक भाषा से, कानूनी मान्यता प्राप्त राष्ट्रीय भाषा तक",
+    "description": "ताइवानी सांकेतिक भाषा बोली को इशारों में अनुवाद करना नहीं है, बल्कि यह ताइवान के बधिर समुदाय द्वारा दृश्य-गति माध्यम में प्रयुक्त एक प्राकृतिक भाषा है। यह जापानी शासन काल में ताइनान और ताइपे की बधिर शिक्षा में उत्तर-दक्षिण बोलियों के रूप में विकसित हुई, युद्धोत्तर काल में यह चीनी सांकेतिक भाषा, शिक्षा प्रणाली और बधिर समुदाय के साथ परस्पर खींचतान में रही। 2019 में राष्ट्रीय भाषा विकास अधिनियम ने इसकी राष्ट्रीय भाषा की स्थिति को मान्यता दी, लेकिन कानून अंत नहीं है: भाषा कैसे परिवार, कक्षा, चिकित्सा, न्याय, डिजिटल उपकरण और सार्वजनिक संस्कृति में प्रवेश करती है, यही वह कार्य है जिसे ताइवान को आगे पूरा करना होगा।",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/hi/culture/taiwan-sign-language",
+    "readingTime": 52,
+    "featured": false,
+    "date": "2026-08-16",
+    "path": "hi/Culture/taiwan-sign-language.md",
     "lang": "hi",
     "categorySlug": "culture"
   },
@@ -209691,8 +209740,8 @@
     "categorySlug": "history"
   },
   {
-    "title": "자이시: 황제가 '자이'라는 이름을 하사받았으나, 가장 쉽게 간과되는 성할시가 되다",
-    "description": "청 건륭 52년(1787) 조서로 '주뤄(諸羅)'를 '자이(嘉義)'로 개명하여, 대만 전역에서 유일하게 황제가 직접 이름을 내린 도시가 되었다. 1908년 일본인들이 이 도시 남서쪽 3.3km 논밭에 세계 최초의 북회귀선 표지탑을 세웠다. 1931년 자이 농림의 세 민족 혼성팀이 고시엔 준우승을 차지했다. 1947년 3월 25일, 화가 천청보(陳澄波)가 역전에서 총살당하고 시신이 거리에 사흘간 방치되었다. 현재 자이시는 인구 26만 명, 면적 60㎢로 고속철도역이 없고 자이현에 완전히 둘러싸여 있어, 대만 중형 도시의 표본이라 할 만하다.",
+    "title": "자이시: 황제로부터 '자이'라는 이름을 하사받았으나, 가장 쉽게 지나치게 되는 직할시",
+    "description": "청나라 건륭 52년, '주라'를 '자이'로 개칭한다는 조서가 내려지며 대만에서 유일하게 황제가 직접 이름을 하사한 도시가 되었다. 1908년 일본인들은 이 도시 남서쪽 3.3km 떨어진 논밭에 세계 최초의 북회귀선 표석을 세웠다. 1931년 자이 농림학교의 혼성팀은 고시엔 준우승을 차지했다. 1947년 3월 25일, 화가 천청보는 기차역 앞에서 총살당했으며 그 시신은 거리에서 사흘간 방치되었다. 오늘날 자이시는 인구 26만 명, 면적 60km²로 고속철도역이 없고 자이현에 완전히 둘러싸여 있는 대만의 중형 도시 표본이다.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ko/geography/chiayi-city",
@@ -212703,7 +212752,7 @@
     "url": "https://taiwan.md/ko/lifestyle/taiwan-high-speed-rail",
     "readingTime": 18,
     "featured": false,
-    "date": "2026-08-20",
+    "date": "2026-04-19",
     "path": "ko/Lifestyle/taiwan-high-speed-rail.md",
     "lang": "ko",
     "categorySlug": "lifestyle"
