@@ -56,6 +56,8 @@ echo "### c1. routine-sync-check（SSOT ↔ mirror ↔ live 三層）"
 python3 scripts/tools/routine-sync-check.py 2>/dev/null | grep -E "^❌|^🟡|Summary" | head -8 || true
 echo "### c2. counts-drift"
 python3 scripts/tools/counts-drift-lint.py 2>/dev/null | tail -3 || echo "  ⚠️ counts-drift 工具失敗"
+echo "### c2b. hard-gate-parity（pipeline 總表 ↔ 薄殼 skill ↔ cron prompt 各列了哪幾道閘門）"
+python3 scripts/tools/hard-gate-parity.py 2>/dev/null || echo "  ⚠️ hard-gate-parity 工具失敗"
 echo "### c3. dashboard-alerts（含齡）"
 python3 - <<'PYEOF'
 import json

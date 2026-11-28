@@ -493,6 +493,8 @@ justfont 共同創辦人 21 連勘誤（consolidated 進 [issue #1145](https://g
 
 > **健檢自己的正控制（2026-10-12 v1.14）**：`--intake-health` 的 `⚠️`／`❔` 兩態平常不出現在線上，用 `FEEDBACK_HEALTH_SITE` 把出貨的程式碼指向刻意壞掉的目標驗一次（§讀者送不送得進來）。四條分支 2026-10-12 全部確認會叫。
 
+> **三層對賬（2026-11-29）**：本表每加一道，薄殼 skill 與 cron prompt 要各補一次，沒有東西會提醒。`python3 scripts/tools/hard-gate-parity.py` 印出哪一層沒以編號提到哪幾道（只警告；週體檢 c2b 節每週印一次）。誕生讀數：HG14 進了本表與 skill 一週，cron prompt 沒有，而每天 07:00 醒來的正是只讀得到 cron prompt 的那一班；同 commit 補上。
+>
 > **編號沿革（2026-08-06）**：HG11／HG12 之前都借用了已被佔用的號碼——§機器身份自稱 HG10（跟本表 HG10=injection 撞號），薄殼 skill／cron prompt 把 git archive 稱作 HG9（跟本表 HG9=tilde fence 撞號）。三層對照後統一重編號：HG9=fence、HG10=injection 兩個「先佔」號碼維持不動（2026-07-05 v1.1 就存在），機器身份改稱 HG11、git archive 改稱 HG12。詳見 [LESSONS-INBOX `hard-gate-number-collision-across-layers`](../semiont/LESSONS-INBOX.md)。
 
 完整 script：[scripts/feedback/triage.mjs](../../scripts/feedback/triage.mjs) + [lib/classify.mjs](../../scripts/feedback/lib/classify.mjs)。測試：`node --test scripts/feedback/triage.test.mjs`。
