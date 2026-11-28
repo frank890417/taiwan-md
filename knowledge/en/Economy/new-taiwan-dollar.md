@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-05T13:31:12.810649+00:00'
+translatedAt: '2026-11-28T21:12:29.959429+00:00'
 ---
 
-> **30-Second Overview:** On June 15, 1949, Taiwan exchanged 40,000 old Taiwan dollars for one new Taiwan dollar, attempting to hit the stop button on an out-of-control inflation. Strangely, this currency, which was actually used every day, did not formally become the currency of the Republic of China in law until 2000. The story of the New Taiwan Dollar is therefore not just about exchanging banknotes; it is also a history of how trust, legal names, and daily life caught up with each other.
+> **30-second Overview:** On June 15, 1949, Taiwan exchanged 40,000 old New Taiwan dollars for one new New Taiwan dollar in an attempt to hit the stop button on runaway hyperinflation. Curiously, although this currency was used in daily life every single day, it did not officially become the currency of the Republic of China in legal regulations until the year 2000. The story of the New Taiwan dollar is therefore not just about exchanging banknotes, but also a history of how trust, legal nomenclature, and daily life gradually caught up with one another.
 
 ## 40,000 Banknotes, Unable to Restore the Original Life
 

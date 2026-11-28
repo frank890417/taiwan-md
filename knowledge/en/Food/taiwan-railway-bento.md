@@ -3,7 +3,6 @@ title: 'Railway Bento: How a Single Spare Rib Turned a Long Journey into a Share
 description: 'From 1914 platform hawking, the 1956 Express without a dining car, the 1961 fried-then-braised spare rib, and the 2000 return to the round box: a meal born for movement, how it became the taste through which Taiwanese recognize journeys and home.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags:
   [
     'Railway Bento',
@@ -12,17 +11,22 @@ tags:
     'Rail Culture',
     'Daily Life',
   ]
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-11T12:53:19+08:00'
+translatedAt: '2026-11-28T21:53:43.288351+00:00'
 ---
 
 > **30-second overview:** The Taiwan Railway (TR) bento was not first made into a "retro flavor" before being placed on the railway; it was first a solution for long-distance travel, and only later, through platform hawking, carriage sales, preservation technology, and the memories of generations of passengers, did it become a taste identified as Taiwanese. In 1914, merchants were already selling railway bentos on platforms; in 1956, the Express had no dining car, which catalyzed the prototype of the spare rib and vegetable rice; in 1961, the "fried first, then braised" method solved preservation issues and fixed the flavor many recognize. [^1]
@@ -161,30 +165,30 @@ The TR bento remains not because it is always the same, but because every genera
 
 ## References
 
-[^1]: [From "Railway Bento" to TR Bento: A Historical and Cultural Examination of Taiwan Railway Bentos (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Academia Historica Taiwan Document and Archives 2026 lecture review, compiling 1906 train-car meal sales, 1914 platform bentos, 1951 Catering Service Office, and subsequent personnel turning points.
+[^1]: [From "Railway Bento" to TRA Bento: A Historical and Cultural Study of Taiwan Railway Bento (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — A review of a 2026 lecture at the Academia Historica Taiwan Archives, summarizing the evolution from on-train meal sales in 1906, platform bento in 1914, and catering service stations in 1951, along with subsequent key figures.
 
-[^2]: [Historical and Cultural Examination of Taiwan Railway Bentos (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — National Library of Taiwan Catalog Integrated Query academic bibliography page, providing research title, author, and journal information as an academic source index.
+[^2]: [A Historical and Cultural Study of Taiwan Railway Bento (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — An academic bibliographic page from the National Central Library's Taiwan Bibliography Integrated Query, providing research titles, authors, and journal information as an academic source index.
 
-[^3]: [Taiwan-Japan Railway Museum Cooperative Planning "Japanese Style × Taiwanese Flavor: Taiwan Railway Food Culture" Exchange Collaborative Project Exhibition](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — National Taiwan Museum of Railways Preparatory Office 2025 official exhibition article, recording 188 sets of exhibits and the exhibition context of dining cars, hawking, tea, and railway hotels.
+[^3]: [Taiwan-Japan Railway Museum Collaborative Project: "Japanese Style × Taiwanese Flavor: An Exchange Cooperation Exhibition on Taiwan Railway Food Culture"](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — An official 2025 exhibition article from the National Railway Museum Preparatory Office, documenting 188 sets of exhibits and the display context of dining cars, street vending, tea service, and railway inns.
 
-[^4]: [When did Taiwan Railway Bentos start being sold?](https://storystudio.tw/article/gushi/railway-bento) — Story Studio 2018 article, compiling Japanese _ekiben_, post-1949 TR bento sales, 1960 Xiaoying Department, local station bentos, and 2016 sales context.
+[^4]: [When did Taiwan Railway Bento start being sold?](https://storystudio.tw/article/gushi/railway-bento) — A 2018 article from StoryStudio, summarizing Japanese Ekiben, the sale of TRA bento after 1949, small depot operations in 1960, local station bentos, and sales trends through 2016.
 
-[^5]: [Round Aluminum TR Bento Box](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — National Taiwan Museum of History collection page, recording box dimensions, bureau emblem, "Do Not Use Privately" mark, and material changes such as wooden chips, aluminum, polystyrene, and paper boxes.
+[^5]: [Aluminum Round TRA Bento Box](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — A collection page from the National Taiwan Museum of History, documenting bento box dimensions, agency emblems, "Do Not Use Privately" markings, and material changes including wood veneer, aluminum, polystyrene, and paper boxes.
 
-[^6]: [Depart! From a Bento, Opening a New Journey of Taiwan Railway Food Culture](https://www.tdri.org.tw/zh-TW/news/727) — Taiwan Design Research Institute 2026 preliminary planning article, explaining Fengshan experience store, 2030 experience hall concept, and ingredients, processes, and catering job division.
+[^6]: [Departure! Starting a New Journey in Taiwan Railway Food Culture with a Single Bento](https://www.tdri.org.tw/zh-TW/news/727) — A 2026 preliminary planning article from the Taiwan Design Research Institute, explaining the Fengshan Experience Store, the 2030 Experience Center concept, ingredients, production processes, and catering job divisions.
 
-[^7]: [(2020) TR Railway Bento Shooting Project](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — National Taiwan Museum of Railways Preparatory Office 2020 project page, explaining the preservation of bento dishes from different restaurants and train service departments through images and models.
+[^7]: [[Year 109] TRA Railway Bento Photography Project](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — A 2020 project page from the National Railway Museum Preparatory Office, explaining the use of images and models to preserve bento dishes from various restaurants and railway service departments.
 
-[^8]: [Another Progress in Taiwan-Japan Railway Cultural Diplomacy: Japan Railway Museum Holds First Taiwan Railway Culture Exhibition](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — National Taiwan Museum of Railways Preparatory Office 2024 preview exhibition article, recording Li Yu-hsia and Huang Ming-zhu sharing production experiences and the bento as a display method of flavor memory.
+[^8]: [Another Advancement in Taiwan-Japan Railway Cultural Diplomacy: Japan Railway Museum Holds First Taiwan Railway Culture Exhibition](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — A 2024 introductory exhibition article from the National Railway Museum Preparatory Office, documenting Li Yuxia and Huang Mingzhu sharing their production experiences and the display of bento as a form of gustatory memory.
 
-[^9]: [Online Ticket Booking for Bento Reservation](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Taiwan Railways Administration business information page, explaining bento reservation, payment, delivery zones, bento vouchers, and the rule of cutting off at 17:00 the day before travel.
+[^9]: [Online Ticket Reservation for Bento](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — A business information page from the Taiwan Railway Administration, explaining bento pre-ordering, payment, delivery ranges, bento coupons, and the rule requiring orders to be placed by 17:00 the day before travel.
 
-[^10]: [Catering Division of Taiwan Railways Administration](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Taiwan Railways Administration catering service page, listing the current catering division and official entry for bento sales services.
+[^10]: [Taiwan Railway Administration Catering Branch](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — A catering service page from the Taiwan Railway Administration, listing official portals for current catering branches and bento sales services.
 
-[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Eater 2019 English field report, recording official production locations, prices, annual sales volume, station differences, local bentos, and the production methods of TR spare ribs.
+[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — A 2019 English field report from Eater, documenting official production sites, prices, annual sales volume, differences between stations, local bentos, and the preparation methods of TRA pork chops.
 
-[^12]: [From "Railway Bento" to TR Bento: A Historical and Cultural Examination of Taiwan Railway Bentos (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Academic article abstract by Zeng Ling-yi published in _Chinese Food Culture_, Vol. 19, No. 2, explicitly explaining key turning points of 1914, 1956, 1961, 2000, 2005, and Li Yu-hsia.
+[^12]: [From "Railway Bento" to TRA Bento: A Historical and Cultural Study of Taiwan Railway Bento (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — An abstract of an academic article by Tseng Ling-yi published in "Chinese Food Culture," Vol. 19, No. 2, clearly outlining key turning points in 1914, 1956, 1961, 2000, 2005, and figures such as Li Yuxia.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons image page, recording 12 boxes of TR bentos stacked inside the EMU600 carriage in 2010, author Solomon203, under CC BY-SA 3.0 license.
+[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — A Wikimedia Commons image page, documenting 12 boxes of TRA bento stacked inside an EMU600 carriage in 2010; author Solomon203, licensed under CC BY-SA 3.0.
 
-[^14]: [The Taste of Nostalgia — The Revival of Bento Culture](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Zhang Meng-rui, _Taiwan Panorama_, 2003, recording the 2000 Taiwan Railway Retro Bento limited supply of 1,000 units, sold out within 20 minutes of opening, and the event selling approximately 90,000 units in total.
+[^14]: [A Taste of Nostalgia: The Resurgence of Bento Culture](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, "Taiwan Glory," 2003, recording that in 2000, a limited supply of 1,000 nostalgic Taiwan Railway bentos sold out within twenty minutes of release, with the total activity selling approximately 90,000 units.

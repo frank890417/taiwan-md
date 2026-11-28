@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-04T15:26:47.582003+00:00'
+translatedAt: '2026-11-28T21:15:02.046513+00:00'
 ---
 
 > **30-Second Overview:** In 1997, Taiwan's phalaenopsis orchids began recording export achievements; by 2011, official export values had grown from USD 3.533 million to USD 98.474 million. However, this process is more complex than simply picking flowers and shipping them out. Taiwan has integrated breeding, tissue culture, greenhouse management, quarantine, maritime shipping, overseas flower induction, and plant variety rights into a single supply chain, transforming a delicate plant that requires constant care into an agricultural product capable of international handover.
