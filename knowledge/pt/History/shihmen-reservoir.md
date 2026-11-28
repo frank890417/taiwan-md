@@ -1,14 +1,14 @@
 ---
-title: 'Barragem de Shimen: como uma barragem que resolveu a escassez de água acabou por armazenar também imigrantes e cultura da água'
-description: 'Em 1954, Chen Cheng (陳誠) presidiu o comité de projeto da Barragem de Shimen; a escassez de água em Taoyuan, as finanças pós-guerra e a tecnologia da ajuda americana colocaram uma grande barragem na agenda nacional. Após a conclusão em 1964, ela forneceu irrigação, energia, controle de enchentes e água pública, mas também forçou os moradores da área inundada a deixar seus lares. A história da Barragem de Shimen não é uma simples vitória de engenharia, mas sim quem obtém água, quem arca com o custo e como o Estado colocou benefícios de engenharia e vida local no mesmo mapa numa negociação de longo prazo.'
+title: 'Reservatório de Shimen: uma barragem que resolve a escassez de água, como incluir imigrantes e cultura da água no mesmo reservatório'
+description: 'Em 1954, Chen Cheng presidiu o Comitê de Projeto do Reservatório de Shimen; a escassez de água em Taoyuan, as finanças do pós-guerra e a tecnologia da ajuda americana colocaram uma grande barragem na agenda nacional. Após sua conclusão em 1964, ela forneceu irrigação, geração de energia, controle de enchentes e água para uso público, mas também forçou os moradores da área inundada a deixar seus lares. A história do Reservatório de Shimen não é uma simples vitória de engenharia, mas sim quem obtém a água, quem arca com o custo e como o Estado negocia a longo prazo para colocar os benefícios da obra e a vida local no mesmo mapa.'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'Barragem de Shimen',
-    'história hidráulica',
-    'ajuda americana',
-    'reassentamento de imigrantes',
+    'Reservatório de Shimen',
+    'História da hidráulica',
+    'Ajuda americana',
+    'Reassentamento de imigrantes',
     'Taoyuan',
   ]
 subcategory: '經濟發展史'
@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-11-28T22:09:35.604191+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em abril de 1954, foi criado o comité de projeto da Barragem de Shimen; a escassez de água no planalto de Taoyuan, as dificuldades financeiras do governo pós-guerra e a tecnologia da ajuda americana entraram simultaneamente num mesmo plano de engenharia. Em 14 de junho de 1964, a barragem foi concluída, tornando-se a primeira barragem multifuncional de Taiwan. Ela fornece irrigação e água pública, mas também carrega as disputas dos engenheiros, os contratos dos consultores estrangeiros, o reassentamento dos moradores da área inundada e as escolhas do Estado sobre a quem distribuir a água. Este artigo trata a barragem como um sítio histórico onde engenharia, administração e vida local se cruzam.[^1] [^2] [^3]

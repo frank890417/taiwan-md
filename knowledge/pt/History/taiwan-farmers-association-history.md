@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-19
 lastHumanReview: false
+image: '/article-images/history/tianzhong-farmers-association-building-2012.webp'
+imageCredit: 'Shxpeng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TienchungFarmersAssociation.JPG'
 readingTime: 10
 rationale:
   why_this_hook: '從農會不只是賣肥料或辦活動的反直覺入口，說明它如何把農業推廣、農產品運銷、信用部與地方政治放在同一個制度裡。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '同時保留農會協助農民取得技術與金融服務的實際功能，以及農會受上級政策、法律、補助與地方權力影響的制度限制。'
 curation: 'incubating'
 translatedFrom: 'History/台灣農會史.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:96c0f852ba085365'
 sourceBodyHash: 'sha256:889401675c45d56b'
-translatedAt: '2026-11-02T16:03:23.332160+00:00'
+translatedAt: '2026-11-28T22:16:51.589059+00:00'
 ---
 
 # A associação de agricultores não é só venda de fertilizantes: como a organização pública rural de Taiwan passou do sistema colonial à reforma do departamento de crédito
