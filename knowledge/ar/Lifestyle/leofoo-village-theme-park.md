@@ -21,13 +21,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-10T20:25:01+08:00'
+translatedAt: '2026-11-28T21:11:41.806002+00:00'
 ---
 
 > **نظرة عامة في 30 ثانية:** بدأت قرية لوفو في عام 1979 في قوانشي، شينتشو، كحديقة حيوانات برية من نوع مفتوح على مساحة 73 هكتارًا. في تسعينيات القرن العشرين، انضمت أربع قرى ذات طابع أجنبي، وأفعوانيات، وحديقة مائية، مما أتاح مشاهدة الحيوانات، والسعي لانعدام الوزن، والعطلات العائلية ضمن جدول رحلات واحد. أكثر ما فيها إثارة للدهشة هو: أن جنةً تنجح أكثر في جعل الحياة رحلة، تصبح أقل قابلية للإدارة بمعايير مرافق الملاهي فقط.

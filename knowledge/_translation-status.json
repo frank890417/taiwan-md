@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T05:52:53+08:00",
-    "zhCommitHead": "debee9ea33",
+    "lastUpdated": "2026-11-29T05:53:11+08:00",
+    "zhCommitHead": "0298ea1c0b",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -92,25 +92,25 @@
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1164,
+        "fresh": 1165,
         "stale": 7,
-        "metadata_stale": 23,
+        "metadata_stale": 22,
         "missing": 3,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1163,
+        "fresh": 1164,
         "stale": 6,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1109,
+        "fresh": 1111,
         "stale": 28,
-        "metadata_stale": 57,
+        "metadata_stale": 55,
         "missing": 3,
         "orphan": 0
       }
@@ -161578,20 +161578,18 @@
         "de": {
           "path": "de/People/lin-yu-ting-boxer.md",
           "translatedFrom": "People/林郁婷.md",
-          "sourceCommitSha": "df33f3cbd",
-          "sourceContentHash": "sha256:9e1b5b650e967399",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:09760565d9bd5a64",
           "sourceBodyHash": "sha256:985c4de8119ecefa",
-          "translatedAt": "2026-10-24T01:37:26.566633+00:00",
+          "translatedAt": "2026-11-28T21:43:47.113888+00:00",
           "translationLastCommit": "c18cd9f1",
           "translationLastModified": "2026-11-20T09:09:57+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 32720,
+          "bytes": 32895,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+36 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -184648,38 +184646,34 @@
         "ru": {
           "path": "ru/History/taiwan-fishery-modernization.md",
           "translatedFrom": "History/台灣漁業現代化.md",
-          "sourceCommitSha": "160f6cb59",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:1e5370e62033b4b2",
           "sourceBodyHash": "sha256:68c0d956335b9413",
-          "translatedAt": "2026-11-02T15:47:09.760950+00:00",
+          "translatedAt": "2026-11-28T21:53:00.633647+00:00",
           "translationLastCommit": "b8c481fc",
           "translationLastModified": "2026-11-03T01:19:05+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 48398,
+          "bytes": 48637,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/taiwan-fishery-modernization.md",
           "translatedFrom": "History/台灣漁業現代化.md",
-          "sourceCommitSha": "160f6cb59",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:1e5370e62033b4b2",
           "sourceBodyHash": "sha256:68c0d956335b9413",
-          "translatedAt": "2026-11-02T05:46:08+08:00",
+          "translatedAt": "2026-11-28T21:53:04.164974+00:00",
           "translationLastCommit": "549e1dd6",
           "translationLastModified": "2026-11-02T23:19:53+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 31998,
+          "bytes": 32244,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -186688,20 +186682,18 @@
         "ar": {
           "path": "ar/History/shihmen-reservoir.md",
           "translatedFrom": "History/石門水庫.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:d8b88408a353bacc",
           "sourceBodyHash": "sha256:6772a9de43938945",
-          "translatedAt": "2026-09-10T20:25:01+08:00",
+          "translatedAt": "2026-11-28T21:52:51.996785+00:00",
           "translationLastCommit": "5b0f4129",
           "translationLastModified": "2026-10-10T23:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 38494,
+          "bytes": 38713,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/shihmen-reservoir.md",

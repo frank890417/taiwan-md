@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-10T20:25:01+08:00'
+translatedAt: '2026-11-28T21:52:51.996785+00:00'
 ---
 
 > **نظرة عامة في 30 ثانية:** في أبريل 1954، تأسست لجنة تصميم سد شيمن، ودخل شحّ المياه في هضبة تاويوان، والصعوبات المالية لحكومة ما بعد الحرب، والمساعدات التقنية الأمريكية في وقت واحد إلى مخطط هندسي واحد. في 14 يونيو 1964، اكتمل السد، ليصبح أول سد متعدد الأغراض في تايوان. إنه يوفّر مياه الري ومياه الشرب، ويحمل أيضًا جدالات المهندسين، وعقود المستشارين الأجانب، وتهجير سكان منطقة الغمر، وخيارات الدولة حول من تُوزّع عليه المياه. تتعامل هذه المقالة مع السد كموقع تاريخي تتقاطع فيه الهندسة والإدارة والحياة المحلية.[^1] [^2] [^3]
