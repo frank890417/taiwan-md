@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-11-29 twmd-feedback-triage — the-close-that-resolves-a-report-reopens-its-twin：維護者關掉 issue 這個正確動作，讓同一位讀者的孿生列復活成全新回報
+
+- **pattern**: the-close-that-resolves-a-report-reopens-its-twin
+- **原則**：既有 issue 去重比對的是**開著的** issue，所以把一份回報完整處理掉（開 issue → 修好 → 關閉）這個最正確的動作，會同時讓它孿生列的去重依據消失。孿生在去重眼裡於是變成一筆全新的 `new`，而處置相反：真正沒人看過的要轉錄，已經修好的要跳過。本條跟 `duplicate-of-a-closed-report-looks-brand-new` 是同一格的兩面——那條問「為什麼去重看不見它」，本條問「**誰**讓它變成新的」，答案是飛輪自己的成功。代價的形狀也不同：**每天多一筆**沉進當班手帶的排除清單，而那份清單沒有任何東西在量它的長度。
+- **觸發**：2026-11-29 本 routine 第十九輪。lawrenceho306 的 `e2e8b1cc`（en〈Qing Rule Period〉，11-26 19:04Z）11-28 被既有 issue 去重正確判成 `duplicate-existing-issue` skip（孿生 `b989e1cb` = [#2083](https://github.com/frank890417/taiwan-md/issues/2083)）；#2083 在 11-28 08:01Z 修好並關閉（`c0bd2a3557`），今天同一筆 dry-run 判 `file`。照 11-04 `a00cc239` 的先例 `--exclude` 攔下、`status` 維持 `new`。排除清單從 81 筆變 82 筆。→ docs/semiont/memory/2026-11-29-071443-twmd-feedback-triage.md
+- **instances**：
+- **可能層級**：Taiwan.md-specific（綁 Supabase feedback 表與 GitHub issue 的認親方式），但「把事情做完會拆掉下游的判斷依據」是通用形狀
+- **相關**：`duplicate-of-a-closed-report-looks-brand-new`（同格另一面，本輪 vc=2）／[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思）／`zero-input-cycle-drops-the-reconciliation` 的反面（本輪是對賬收回來的留言成為轉錄判斷的證據來源）
+- **verification_count**: 1
+
 ### 2026-11-29 election-night — guard-assumes-a-property-the-official-source-never-promised：替官方資料寫的保護規則，擋下了官方自己的更正
 
 - **pattern**: guard-assumes-a-property-the-official-source-never-promised
@@ -463,8 +473,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：2026-11-04 本 routine。菜國人 11-02 07:23:21 與 07:23:33 兩次送出〈戰鬥陀螺〉「格式錯誤」（`quote` 欄 1000 字是整篇正文——那正是症狀：Markdown 結構整篇塌掉，所以讀者框選到的是一團未結構化的文字）。前一筆 `a457b7fb` 11-03 已開成 [#1951](https://github.com/frank890417/taiwan-md/issues/1951) 並修好（`a63cd7340` 還原結構＋補 `heading-presence` 閘門），issue 現為 CLOSED；後一筆 `a00cc239` 至今 `status=new`，在 81 筆窗口的最後一位。本班是照 HG13 把全文讀完才認出它是重複——報表只印標題／類型／id，而「格式錯誤」這四個字跟一筆全新的格式回報逐字相同。
 - **候選機械化**：去重比對納入 **closed** issue，且認親從「同一筆 feedback id」擴到「同讀者＋同 `article_slug`＋同 `type`」；命中印 `SKIP · 同一位讀者對同一篇的重複投遞，前一筆已 filed 為 #N（已關閉）`。筆數小、方向單一（只多跳過，不多開），但它改的是去重判準，屬品質閘門範圍——寫成候選，不自己改。
 - **可能層級**：Taiwan.md-specific（綁 Supabase feedback 表與 GitHub issue 的認親方式），但「去重只看開著的那些」是通用形狀
-- **相關**：[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思：「這份其實已經修好了」）／LESSONS `single-item-hold-becomes-queue-blockage-at-flood-scale`（同一輪的窗口面）／`intake-never-asks-whether-the-target-exists`（那條問「它指的那篇在不在」，本條問「它說的那件事是不是已經修好了」）
-- **verification_count**: 1
+- **相關**：[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思：「這份其實已經修好了」）／LESSONS `single-item-hold-becomes-queue-blockage-at-flood-scale`（同一輪的窗口面）／`intake-never-asks-whether-the-target-exists`（那條問「它指的那篇在不在」，本條問「它說的那件事是不是已經修好了」）／`the-close-that-resolves-a-report-reopens-its-twin`（2026-11-29，同格另一面：誰讓它變成新的）
+- **instance 2（2026-11-29 twmd-feedback-triage）**：lawrenceho306 的 `e2e8b1cc` 昨天還被去重正確擋下（孿生 `b989e1cb` = #2083 開著），#2083 11-28 08:01Z 修好關閉後，今天同一筆 dry-run 判 `file`。確認它已修好用的是**本輪自己 sync 回來的留言**（#2083 底下維護者 08:01 寫 `Fixed in commit c0bd2a3557`、10:31 公開勘誤通知），讀者引的那句在 `knowledge/en/History/qing-dynasty-rule.md` grep 零命中。排除清單 81→82 筆。
+- **verification_count**: 2
 
 ### 2026-11-07 twmd-embeddings-nightly — keystone-fallback-shares-the-hosts-fate：備援名單裡活著的只剩本機，主機一病，語意索引就沒有第二條路
 
