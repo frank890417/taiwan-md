@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:43:54.961714+00:00'
+translatedAt: '2026-11-28T22:12:28.984092+00:00'
 ---
 
-Pada 23 Maret 1996, Taiwan pertama kali memilih presiden dan wakil presiden secara langsung oleh warganya. Pada hari itu, 10,88 juta orang memberikan suara, dengan tingkat partisipasi 76,04%. Lee Teng-hui dan Lien Chan memperoleh 54% suara. [^1][^13] Di hari yang sama, pasukan di Kinmen tetap dalam kewaspadaan tinggi di bawah tekanan militer Tiongkok, kotak suara dan krisis militer hadir bersamaan di realitas Taiwan pada pagi yang sama. [^2]
+Pada 23 Maret 1996, Taiwan pertama kali memilih presiden dan wakil presiden secara langsung oleh warganya. Pada hari itu,共有 10,88 juta orang memberikan suara, dengan tingkat partisipasi 76,04%. Lee Teng-hui dan Lien Chan memperoleh 54% suara.[^1][^13] Pada hari yang sama, pasukan di Kinmen tetap meningkatkan kewaspadaan di bawah tekanan militer Tiongkok, kotak suara dan krisis militer hadir bersamaan di realitas Taiwan pada pagi yang sama.[^2]
 
-Pemilu ini memiliki empat pasangan calon presiden dan wakil presiden: KMT dengan Lee Teng-hui dan Lien Chan, DPP dengan Peng Ming-min dan Hsieh Chang-ting, serta dua pasangan independen yaitu Lin Yang-kang dan Hau Pei-tsun serta Chen Li-an dan Wang Ching-feng. [^1] Di permukaan, ini adalah sebuah pemilu presiden; jika dilihat lebih dalam, ini adalah sebuah perpindahan sistem yang memindahkan "siapa yang berhak memutuskan pemimpin negara" dari ruang sidang Majelis Nasional ke tangan rakyat.
+Pemilu ini memiliki empat pasangan calon presiden dan wakil presiden: Lee Teng-hui dan Lien Chan dari KMT, Peng Ming-min dan Hsieh Chang-ting dari DPP, serta dua pasangan independen: Lin Yang-kang dan Hau Pei-tsun, serta Chen Li-an dan Wang Ching-feng.[^1] Secara permukaan, ini adalah sebuah pemilihan presiden; jika dilihat lebih dalam, ini adalah perpindahan sistem yang memindahkan "siapa yang berhak memutuskan pemimpin negara" dari ruang rapat Majelis Nasional ke tangan rakyat.
 
-![Potret Presiden Lee Teng-hui, sebagai panduan visual tokoh politik Pemilihan Presiden Langsung Taiwan 1996 Pertama](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Potret Presiden Lee Teng-hui. Sumber gambar: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), penulis/sumber: Kantor Presiden Republik Tiongkok; diizinkan penggunaan sesuai pengumuman informasi publik situs web pemerintah, artikel hanya melakukan pemotongan dan penyesuaian ukuran.\_
+![Potret Presiden Lee Teng-hui, sebagai panduan visual tokoh politik untuk pemilihan presiden langsung pertama Taiwan tahun 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_Potret Presiden Lee Teng-hui. Sumber gambar: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), penulis/sumber: Kantor Presiden Republik Tiongkok (Taiwan); sesuai pengumuman informasi publik situs web pemerintah, artikel ini hanya melakukan pemotongan dan penyesuaian ukuran.\_
 
-> **📝 Catatan Kurator:** Gambar paling bermakna dalam demokrasi Taiwan, tidak selalu ada di atas panggung pidato; terkadang adalah selembar kertas yang dilipat, diberi cap suara, yang akhirnya membuktikan "rakyat" tidak lagi hanya kata benda yang diwakili.
+> **📝 Catatan Kurator:** Gambar paling berat dalam demokrasi Taiwan tidak selalu ada di atas panggung; terkadang adalah selembar kertas yang dilipat dan diberi cap suara, yang akhirnya membuktikan bahwa "rakyat" tidak lagi hanya sekadar kata benda yang diwakili.
 
 ## Sebelum Satu Kertas Suara, Bagaimana Presiden Dipilih?
 

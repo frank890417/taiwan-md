@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-19T18:15:02+08:00'
+translatedAt: '2026-11-28T22:15:05.185571+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada 15 Juni 1949, Taiwan menukar 40.000 Dolar Lama Taiwan dengan 1 Dolar Baru Taiwan (NT$), mencoba menghentikan inflasi yang telah lepas kendali. Anehnya, mata uang yang sebenarnya digunakan setiap hari ini baru secara resmi menjadi mata uang Republik Tiongkok (Taiwan) dalam peraturan hukum pada tahun 2000. Oleh karena itu, kisah NT$ bukan sekadar tentang penukaran uang kertas, melainkan sejarah tentang bagaimana kepercayaan, nama hukum, dan kehidupan sehari-hari saling mengejar satu sama lain.
+> **Ringkasan 30 Detik:** Pada 15 Juni 1949, Taiwan menukar 40.000 Dolar Lama Taiwan menjadi 1 NT$ Dolar Baru Taiwan, berusaha menghentikan gelombang hiperinflasi yang sudah tak terkendali. Anehnya, mata uang yang sebenarnya dipakai setiap hari ini, baru secara resmi menjadi mata uang Republik Tiongkok (Taiwan) dalam peraturan perundang-undangan pada tahun 2000. Kisah Dolar Baru Taiwan oleh karena itu bukan sekadar mengganti uang kertas, melainkan juga sejarah tentang bagaimana kepercayaan, nama hukum, dan kehidupan sehari-hari saling mengejar.
 
 ## 40.000 Lembar Uang Tak Mampu Mengembalikan Kehidupan yang Dulu
 

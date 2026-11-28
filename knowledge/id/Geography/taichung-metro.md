@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T02:05:01.038652+00:00'
+translatedAt: '2026-11-28T22:38:05.436607+00:00'
 ---
 
 **30 秒概覽：** Pada 2020, rel pertama MRT Taichung berhenti karena kerusakan konektor pada hari ke-6 uji coba operasional, dan baru resmi beroperasi tahun berikutnya. Lintasan terapung sepanjang 16,7 km menghubungkan Beitun, Jalan Wuri-Xin, dan Stasiun Kereta Api Taichung Tinggi, membawa sebuah kota yang selama ini bergantung pada bus, sepeda motor, dan mobil ke dalam era rel yang menuntut diskusi tentang transfer, keselamatan, dan berjalan kaki. Yang benar-benar berubah bukanlah di mana orang naik, tetapi bagaimana Taichung mulai memahami jaraknya melalui "stasiun berikutnya".

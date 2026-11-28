@@ -1,15 +1,24 @@
 ---
-title: 'Taiwan Lomba Merpati: Untuk Memberi Setiap Orang Peluang, Biarkan Anak Merpati Terbang ke dalam Angin Tanpa Wasit'
-description: 'Taiwan Lomba Merpati menggabungkan anak merpati lomba, teknik kandang merpati, kongres merpati swasta, rantai industri, dan taruhan ke dalam satu aturan. Sistem ini menggunakan risiko tinggi untuk menciptakan imajinasi keadilan bagi semua orang, namun juga menaruh biaya bagi anak merpati pertama yang kalah arah, hilang, dan dibuang setelah lomba. Ini meninggalkan pertanyaan tentang kesejahteraan hewan, tata kelola publik, masyarakat lokal, dan akuntabilitas.'
+title: 'Balap Merpati Taiwan: Demi Kesempatan bagi Semua, Membiarkan Merpati Muda Terbang dalam Angin Tanpa Wasit'
+description: 'Balap merpati di Taiwan menyatukan penerbangan laut merpati muda, teknologi kandang, klub merpati swasta, rantai industri, dan taruhan ke dalam satu aturan. Sistem ini menggunakan risiko tinggi untuk menciptakan ilusi keadilan bagi semua, namun juga membebankan harga berupa tersesatnya burung, hilangnya kontak, dan penelantaran pasca-lomba kepada merpati muda yang baru pertama kali bertanding, meninggalkan dilema kesejahteraan hewan, tata kelola publik, masyarakat lokal, dan pelacakan tanggung jawab.'
 date: 2026-08-21
 category: 'Society'
 tags:
-  ['lomba merpati', 'penerbangan laut', 'kesejahteraan hewan', 'ekonomi gelap']
+  [
+    'balap merpati',
+    'penerbangan laut',
+    'kesejahteraan hewan',
+    'ekonomi bawah tanah',
+  ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/society/homing-pigeon-portrait.webp'
+imageCredit: 'Andreas Trepte / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.5'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg'
 rationale:
   why_this_hook: '用公平由機運完成作為核心觀點，解釋台灣賽鴿為何同時吸引普通鴿友、形成龐大產業，又把動物福利風險推向海上與賽後。'
   whats_excluded: '不把所有鴿友概括成賭徒，不把倡議團體的估計寫成官方統計，也不把單一救援案例擴大成全台死亡總數。'
@@ -18,186 +27,179 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Society/賽鴿.md'
-sourceCommitSha: 'a7bf511aa'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:f56149ea65f8ae88'
 sourceBodyHash: 'sha256:03d653f96edfb95d'
-translatedAt: '2026-09-13T00:44:03+08:00'
+translatedAt: '2026-11-29T05:19:44+08:00'
 ---
 
-# Taiwan Lomba Merpati: Untuk Memberi Setiap Orang Peluang, Biarkan Anak Merpati Terbang ke dalam Angin Tanpa Wasit
+# Balap Merpati Taiwan: Demi Kesempatan bagi Semua, Membiarkan Merpati Muda Terbang dalam Angin Tanpa Wasit
 
-> **Ringkasan 30 detik:** Taiwan Lomba Merpati menggabungkan anak merpati lomba, penyaringan berganda, teknik kandang merpati, dan taruhan ke dalam satu aturan. Dengan "sekali lomba untuk satu hidup" dan ketidakpastian tinggi, ia melemahkan kesenjangan pengalaman, sehingga peserta merasa punya peluang, namun juga membuat anak merpati pertama yang ikut harus menanggung biaya arah angin, kebingungan, dan kehilangan. Artikel ini membahas dari cincin elektronik, kandang merpati, hingga penerbangan laut, lalu mengikuti jejak merpati yang tidak lolos masuk ke kota dan pulau terpencil.
+> **Ringkasan 30 Detik:** Balap merpati di Taiwan menyatukan penerbangan laut merpati muda, sistem eliminasi multi-tahap, teknologi kandang, dan taruhan ke dalam satu aturan. Sistem ini menggunakan prinsip "satu kehidupan, satu perlombaan" dan ketidakpastian tinggi untuk memperkecil kesenjangan pengalaman, membuat peserta percaya bahwa semua orang memiliki kesempatan, namun juga membiarkan merpati muda yang baru pertama kali bertanding menanggung risiko arah angin, tersesat, dan hilangnya kontak. Artikel ini dimulai dari pembahasan gelang elektronik, kandang, dan pelepasan merpati di laut, lalu melacak masalah kesejahteraan hewan, tata kelola publik, dan isu sosial masyarakat lokal yang ditinggalkan oleh merpati yang gagal dalam kompetisi setelah memasuki area perkotaan dan pulau-pulau terpencil. [^3]
 
 Membaca artikel ini membutuhkan waktu sekitar 10 menit.
 
-**Kata kunci:** lomba merpati, penerbangan laut, anak merpati, sekali lomba untuk satu hidup, kesejahteraan hewan, ekonomi gelap
+**Kata Kunci**: balap merpati, penerbangan laut (海翔), merpati muda, satu kehidupan satu perlombaan, kesejahteraan hewan, ekonomi bawah tanah
 
-![Merpati yang pulang. Foto oleh Andreas Trepte, CC BY-SA 2.5.](https://commons.wikimedia.org/wiki/Special:FilePath/Homing_pigeon.jpg)
+![Merpati yang pulang ke rumah. Foto oleh Andreas Trepte, CC BY-SA 2.5.](https://commons.wikimedia.org/wiki/Special:FilePath/Homing_pigeon.jpg)
 
-_Foto: Andreas Trepte, Wikimedia Commons, CC BY-SA 2.5. Halaman lisensi dan berkas asli. Gambar ini adalah tautan lisensi bebas, bukan foto lapangan Taiwan Lomba Merpati. [授權與原始檔案頁](https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg)_
+_Foto: Andreas Trepte, Wikimedia Commons, CC BY-SA 2.5. [Halaman lisensi dan file asli](https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg). Gambar ini adalah tautan bebas, bukan foto langsung dari lokasi balap merpati di Taiwan._
 
-Pada pagi 17 November 2024, hampir 90.000 ekor merpati terbang dari laut di luar pelabuhan Keelung, namun hanya 7.712 ekor yang menyelesaikan kualifikasi dalam waktu yang ditentukan, dengan tingkat pulang sebesar 8,6%.[^1] Ini bukanlah kawanan burung yang luas seperti dalam film, tetapi pagi di mana sebuah sistem membagi "pulang" menjadi yang layak dan yang tidak layak.
+Pada pagi hari tanggal 17 November 2024, hampir 90.000 ekor merpati lepas landas dari laut luar Keelung, namun hanya 7.712 ekor yang berhasil menyelesaikan kualifikasi dalam waktu yang ditentukan, dengan tingkat kepulangan sebesar 8,6%. [^1] Ini bukanlah kawanan burung megah seperti di film, melainkan sebuah sistem yang membagi pagi hari menjadi kategori "lulus" dan "gagal" untuk pulang ke rumah.
 
-Sekitar 60 tahun yang lalu, aktivitas lomba merpati Taiwan mulai membentuk bentuknya saat ini. Anak merpati lomba, penyaringan berganda, dan taruhan besar-besaran semakin dikaitkan dalam satu aturan.[^2] Merpati harus terbang, pemilik merpati harus bertaruh, dan kongres merpati harus meyakinkan semua orang bahwa lomba cukup adil.
+Sekitar 60 tahun yang lalu, aktivitas balap merpati di Taiwan mulai membentuk wajahnya yang sekarang. Penerbangan laut merpati muda, eliminasi multi-tahap, dan taruhan dalam jumlah besar secara bertahap disatukan dalam satu set aturan yang sama. [^2] Merpati harus terbang, pemilik merpati harus bertaruh, dan klub merpati harus membuat semua orang percaya bahwa kompetisi tersebut cukup adil.
 
-Yang paling tidak intuitif adalah di sini: **aturan terketat dalam Taiwan Lomba Merpati tidak hanya untuk menemukan merpati tercepat, tetapi juga untuk membuat pemilik merpati rakyat percaya bahwa mereka masih punya peluang. Namun, ketika keadilan harus dicapai melalui meningkatkan ketidakpastian, yang pertama kali menanggung ketidakpastian itu adalah anak merpati.**
+Hal yang benar-benar berlawanan dengan intuisi adalah di sini: **Aturan paling ketat dalam balap merpati Taiwan bukan hanya untuk menemukan merpati tercepat, tetapi juga agar penghobi merpati biasa percaya bahwa mereka masih memiliki kesempatan. Namun, ketika keadilan harus ditegakkan dengan meningkatkan ketidakpastian, pihak pertama yang menanggung ketidakpastian tersebut sering kali adalah merpati muda.**
 
-## Pertama, Lihat Cincin Elektronik
+## Melihat Sebuah Gelang Elektronik Terlebih Dahulu
 
-Ketika seekor merpati lomba kembali ke kandangnya, cincin elektronik di kakinya akan meninggalkan catatan waktu di papan induks, lalu data dikirim kembali ke kongres merpati. Pemilik merpati tidak melihat seekor burung yang hanya kembali, tetapi seorang pemain yang bisa dihitung, diverifikasi, dan diberi peringkat.
+Saat seekor merpati balap kembali ke kandang, gelang elektronik di kakinya akan mencatat waktu pada papan sensor, dan datanya kemudian dikirimkan kembali ke klub merpati. Yang dilihat pemilik merpati bukanlah sekadar burung yang terbang pulang, melainkan seorang atlet yang dapat dicatat waktunya, diverifikasi, dan diberi peringkat. [^2]
 
-Pada Lomba Laut Musim Dingin 2024, pemilik merpati memberikan pemain yang telah dilatih selama berbulan-bulan ke kongres merpati. Kapal mengangkut mereka ke laut, melepas merpati, lalu mereka harus menyeberangi permukaan laut, mencari pintu masuk daratan sempit, lalu kembali ke kandang mereka sendiri.
+Pada kompetisi musim dingin Laut Utara tahun 2024, para penghobi menyerahkan atlet yang telah dilatih selama beberapa bulan kepada klub merpati. Kapal merpati membawa mereka ke laut lepas; setelah dilepaskan, mereka harus melintasi permukaan laut, mencari pintu masuk daratan yang sempit, lalu terbang kembali ke kandang mereka sendiri. [^1]
 
-"Gol" di Laut Timur bukanlah gerbang yang bisa dilihat. Laporan menunjukkan, garis pantai dari Batu Caves hingga Tanjung Truku Cina sejauh 80 km adalah area penting untuk merpati yang mendarat di pulau Taiwan. Jika arah angin berubah, kawanan bisa melewatkan pintu masuk ini, terbang ke Hualien atau lebih jauh lagi.
+"Gawang" di Laut Utara bukanlah sebuah gerbang yang terlihat. Laporan menunjukkan bahwa garis pantai sepanjang sekitar 80 km dari Shimen hingga Sandiaojiao adalah area penting bagi merpati balap untuk mendarat di pulau utama Taiwan. Begitu arah angin berubah, kawanan burung mungkin melewatkan pintu masuk ini dan terbang menuju Hualien atau tempat yang lebih jauh. [^3]
 
 ![Merpati yang sedang terbang. Foto oleh pengguna Wikimedia Commons dengan lisensi CC BY-SA 4.0.](https://commons.wikimedia.org/wiki/Special:FilePath/Picture_of_a_pigeon_flying.jpg)
 
-_Foto: Wikimedia Commons, CC BY-SA 4.0. Halaman berkas asli dan lisensi. Foto ini menunjukkan kondisi penerbangan, bukan rekaman lapangan Lomba Penerbangan Laut Taiwan. [原始檔案與授權頁](https://commons.wikimedia.org/wiki/File:Picture_of_a_pigeon_flying.jpg)_
+_Foto: Wikimedia Commons, CC BY-SA 4.0. [Halaman file asli dan lisensi](https://commons.wikimedia.org/wiki/File:Picture_of_a_pigeon_flying.jpg). Gambar menunjukkan kondisi terbang, tidak dapat dianggap sebagai rekaman langsung dari ajang penerbangan laut di Taiwan._
 
-**Catatan Kurator #1: Cincin Bukan Hiasan**
-_Cincin terpenting dalam lomba merpati bukanlah piala, tetapi cincin. Ia menerjemahkan insting pulang seekor burung menjadi detik yang bisa diterima oleh manusia._
+**Catatan Kurator #1: Gelang Bukanlah Dekorasi**
+_Benda terpenting dalam balap merpati bukanlah trofi, melainkan gelang. Ia menerjemahkan insting pulang seekor burung menjadi satuan detik yang dapat diterima oleh manusia._
 
-## Bagaimana "Sekali Lomba untuk Satu Hidup" Dikatakan Adil
+## Bagaimana "Satu Kehidupan Satu Perlombaan" Dikatakan Adil
 
-![Merpati induk dan anak merpati. Foto oleh Hery blur, CC BY-SA 4.0.](https://commons.wikimedia.org/wiki/Special:FilePath/Racing_Pigeon.jpg)
+![Induk dan anak merpati balap. Foto oleh Hery blur, CC BY-SA 4.0.](https://commons.wikimedia.org/wiki/Special:FilePath/Racing_Pigeon.jpg)
 
-_Foto: Hery blur, Wikimedia Commons, CC BY-SA 4.0. Halaman lisensi dan berkas asli. Foto ini digunakan untuk membandingkan tahapan hidup reproduksi dan pembinaan pemain dalam industri lomba merpati. [授權與原始檔案頁](https://commons.wikimedia.org/wiki/File:Racing_Pigeon.jpg)_
+_Foto: Hery blur, Wikimedia Commons, CC BY-SA 4.0. [Halaman lisensi dan file asli](https://commons.wikimedia.org/wiki/File:Racing_Pigeon.jpg). Gambar ini digunakan untuk membandingkan tahapan kehidupan dalam reproduksi dan pelatihan atlet di industri balap merpati._
 
-Keunikan sistem Taiwan adalah pesertanya biasanya berusia 4 hingga 8 bulan, dan biasanya seekor merpati hanya mengikuti satu musim lomba. Sebelum lomba resmi, ada kualifikasi, lalu diikuti dengan beberapa penerbangan laut. Jika tidak kembali tepat waktu, merpati dinyatakan tidak lolos, tidak peduli apakah merpati tersebut kemudian menemukan jalan pulangnya sendiri.
+Keunikan sistem kompetisi Taiwan adalah para atletnya sebagian besar merupakan merpati muda berusia 4 hingga 8 bulan, dan satu ekor merpati biasanya hanya berpartisipasi dalam satu musim kompetisi. Sebelum kompetisi resmi, terdapat babak kualifikasi, yang kemudian diikuti oleh beberapa tahap penerbangan laut. Jika terlambat kembali, maka dianggap gagal (diskualifikasi), tidak peduli apakah burung tersebut nantinya berhasil menemukan jalan pulang atau tidak. [^3]
 
-Lomba merpati di tempat lain bisa mengumpulkan pengalaman lomba, namun anak merpati lomba Taiwan mendorong semua peserta ke garis start yang sama. Mereka tidak memiliki skor musim sebelumnya untuk dibandingkan, dan pemilik merpati tidak bisa mengandalkan seekor pemain yang sama untuk berulang kali mengikuti lomba. Desain ini mengurangi keuntungan pengalaman, namun juga meningkatkan bobot cuaca, arah angin, dan kebetulan.
+Di tempat lain, merpati balap dapat mengumpulkan pengalaman kompetisi, namun penerbangan laut merpati muda di Taiwan mendorong semua atlet ke garis start yang sama. Mereka tidak memiliki rekam jejak musim sebelumnya untuk dibandingkan, dan pemilik merpati tidak bisa mengandalkan atlet yang sama secara berulang kali. Desain ini mengurangi keuntungan dari faktor pengalaman, sekaligus meningkatkan bobot cuaca, arah angin, dan faktor kebetulan. [^3]
 
-Penelitian dari Institut Sosiologi Academia Sinica menyebut fenomena ini "keadilan melalui kebetulan". Peneliti menunjukkan bahwa lomba merpati Taiwan menggabungkan kompetisi yang sah dan perjudian ilegal, kontrol yang dapat diprediksi dan kebetulan yang tidak dapat diprediksi, dalam satu sistem. Semakin kompleks aturannya, semakin mudah bagi peserta merasa kecurangan dikecualikan, dan hasilnya lebih terlihat seperti peluang yang bisa dialami oleh semua orang.
+Penelitian dari Institut Sosiologi Academia Sinica menyebut fenomena ini sebagai "keadilan yang diselesaikan oleh keberuntungan". Peneliti menunjukkan bahwa balap merpati di Taiwan menempatkan kompetisi legal dengan perjudian ilegal, serta rasionalitas ilmiah yang terkendali dengan keberuntungan yang tidak terkendali, ke dalam satu sistem yang sama. Semakin kompleks aturannya, semakin peserta percaya bahwa kecurangan telah dikesampingkan, dan kemenangan pun terasa seperti kesempatan yang bisa didapatkan oleh siapa saja. [^3]
 
-Ini tidak berarti pemilik merpati tidak memahami kesenjangan modal. Ringkasan penelitian juga menunjukkan bahwa uang, pengalaman, dan jaringan masih bisa memberikan keuntungan. Namun, ketika arah angin, kebingungan, dan kebetulan cukup besar, orang rakyat masih bisa membayangkan bahwa suatu hari nanti mereka akan menang.
+Ini bukan berarti para penghobi merpati tidak memahami kesenjangan modal. Ringkasan penelitian juga menunjukkan bahwa dana, pengalaman, dan koneksi tetap memberikan keuntungan. Hanya saja, ketika arah angin, tersesatnya burung, dan faktor kebetulan ditarik menjadi cukup besar, orang biasa masih bisa membayangkan suatu hari nanti mereka akan menang. [^3]
 
-**Catatan Kurator #2: Keadilan Bukan Garis Start yang Sama**
-_"Setiap orang punya peluang" bukanlah "setiap orang memiliki kondisi yang sama". Ini adalah keyakinan sosial yang bersedia bertaruh lagi, juga adalah bahasa yang membekukan risiko sebagai keadilan._
+**Catatan Kurator #2: Keadilan Bukanlah Garis Start yang Sama**
+_"Semua orang punya kesempatan" tidak sama dengan "semua orang memiliki kondisi yang sama". Ini adalah sebuah keyakinan sosial agar masyarakat bersedia terus bertaruh, sekaligus bahasa yang membungkus risiko sebagai keadilan._
 
-## Bagaimana Kongres Merpati Mengubah Risiko Menjadi Aturan
+## Bagaimana Klub Merpati Mengubah Risiko Menjadi Aturan
 
-Taiwan mengadakan lomba laut setiap musim semi, musim panas, dan musim dingin. Berdasarkan data yang dikumpulkan oleh reporter dari berbagai kongres merpati, setiap musim lomba biasanya berlangsung 3 hingga 7 minggu, dengan laut Timur dan Laut Selatan melepas merpati dari laut di luar pelabuangan Keelung dan pelabuhan Kaohsiung. Setiap tahun, sekitar 400.000 hingga 500.000 ekor merpati lomba terdaftar di seluruh Taiwan, dan pada musim dingin 2024, Laut Timur dan Laut Selatan mengirimkan sekitar 130.000 ekor dari lebih dari 9.800 kandang merpati.
+Taiwan mengadakan ajang penerbangan laut setiap musim semi, musim panas, dan musim dingin. Laporan dari data berbagai klub merpati menunjukkan bahwa satu musim kompetisi biasanya berlangsung selama 3 hingga 7 minggu; Laut Utara dan Laut Selatan masing-masing melepaskan merpati dari perairan luar Pelabuhan Keelung dan Pelabuhan Kaohsiung. Di seluruh Taiwan, setiap tahun ada sekitar 400.000 hingga 500.000 ekor merpati balap yang memasang gelang untuk berkompetisi; pada musim dingin 2024, total ada lebih dari 9.800 kandang di Laut Utara dan Laut Selatan yang mengirimkan sekitar 130.000 ekor merpati. [^2]
 
-Aturan kongres merpati terlihat hanya untuk menghitung waktu, sebenarnya juga menangani masalah kepercayaan. Lokasi pelepas, koordinat GPS, kecepatan penerbangan, dan waktu tiba dicatat dalam sistem lomba, sementara cincin elektronik dan jam merpati mengubah pulang menjadi catatan yang dapat diverifikasi. Kongres merpati juga menetapkan prosedur anti-kecurangan yang berbeda antara pengambilan merpati, peleasan, dan pemeriksaan kembali, karena pencurian merpati, penggantian, dan kecurangan selalu mempengaruhi kepercayaan peserta terhadap hasilnya.
+Aturan klub merpati tampak hanya untuk pencatatan waktu, namun sebenarnya juga menangani masalah kepercayaan. Lokasi pelepasan, koordinat GPS, kecepatan terbang, dan waktu kedatangan dituliskan dalam sistem kompetisi; gelang elektronik dan jam merpati mengubah kepulangan menjadi catatan yang dapat diverifikasi. Klub merpati juga menetapkan berbagai prosedur anti-kecurangan di antara tahap penyerahan merpati, pelepasan, dan verifikasi kepulangan, karena kekhawatiran akan pencurian merpati, penukaran burung, dan kecurangan selalu memengaruhi kepercayaan peserta terhadap hasil. [^2][^3]
 
-Sistem ini juga mendistribusikan risiko ke banyak orang. Pemilik merpati bertanggung jawab atas reproduksi dan pelatihan, kongres merpati bertanggung jawab atas aturan dan verifikasi, armada mengangkut, dokter hewan dan pemasok pakan menyediakan layanan pendukung. Semakin profesional industri ini, semakin mudah bagi peserta untuk melihat lomba sebagai teknologi yang bisa dipelajari, bukan sekadar taruhan. Namun, teknologi bisa meningkatkan kemampuan pengelolaan, tetapi tidak bisa menghilangkan kebetulan cuaca laut, arah angin, dan kondisi fisik burung.
+Sistem ini secara bersamaan mendistribusikan risiko kepada banyak orang. Pemilik merpati bertanggung jawab atas pembiakan dan pelatihan, klub merpati bertanggung jawab atas aturan dan verifikasi, armada kapal bertanggung jawab atas transportasi, serta dokter hewan dan penyedia pakan menyediakan layanan pendukung. Semakin profesional industrinya, semakin mudah peserta melihat kompetisi sebagai sebuah teknik yang dapat dipelajari, bukan sekadar taruhan. Namun, teknik dapat meningkatkan kemampuan manajemen, tetapi tidak dapat menghilangkan ketidakpastian kondisi laut, arah angin, dan kondisi fisik burung. [^2][^4]
 
-## Teknologi dan Perasaan di Kandang Merpati
+## Teknologi dan Perasaan di Dalam Kandang Merpati
 
-![Kandang merpati Batman Park. Foto oleh Nick Carson, Public domain.](https://commons.wikimedia.org/wiki/Special:FilePath/Batman_Park_Pigeon_Loft.JPG)
+![Kandang merpati Batman Park. Foto oleh Nick carson, Public domain.](https://commons.wikimedia.org/wiki/Special:FilePath/Batman_Park_Pigeon_Loft.JPG)
 
-_Foto: Nick Carson, Wikimedia Commons, Public domain. Halaman berkas asli dan lisensi. Foto ini menampilkan ruang kandang merpati, bukan konfigurasi kandang merpati swasta Taiwan. [原始檔案與授權頁](https://commons.wikimedia.org/wiki/File:Batman_Park_Pigeon_Loft.JPG)_
+_Foto: Nick carson, Wikimedia Commons, Public domain. [Halaman file asli dan lisensi](https://commons.wikimedia.org/wiki/File:Batman_Park_Pigeon_Loft.JPG). Gambar menunjukkan ruang kandang merpati, tidak mewakili tata letak kandang pribadi di Taiwan._
 
-Lomba merpati bukan hanya beberapa menit pada hari pelepasan. Reporter yang mewawancarai pemilik merpati harus memilih jenis, memasangkan, memasang cincin, melatih, dan menyesuaikan pakan selama 4 hingga 8 bulan sebelum lomba. Kandang merpati harus dibersihkan setiap hari, kondisi merpati harus diamati, dan jarak latihan luar ruangan harus diperpanjang secara bertahap.
+Balap merpati bukan hanya tentang beberapa menit pada hari pelepasan. Penghobi yang diwawancarai harus melakukan seleksi bibit, pemasangan pasangan, pemasangan gelang, pelatihan, dan penyesuaian pakan 4 hingga 8 bulan sebelum kompetisi. Kandang harus dibersihkan setiap hari, kondisi merpati harus diamati, dan jarak latihan luar ruangan juga harus ditingkatkan secara bertahap. [^2]
 
-Satu kandang merpati bisa dibagi menjadi lantai yang berbeda, pemain berada di lantai teratas, merpati induk bertanggung jawab atas reproduksi, dan merpati yang pernah bertarung duduk di ruang lain. Pengaturan ini menggabungkan keluarga, teknik pertanian, dan strategi kompetisi. Bagi pemilik merpati, merpati bukanlah "jumlah bulu" yang abstrak, tetapi individu yang harus dirawat, ditunggu, dan mungkin mengubah gaya hidup seluruh keluarga.
+Sebuah kandang dapat dibagi menjadi beberapa lantai: merpati atlet berada di lantai paling atas, merpati indukan bertanggung jawab untuk pembiakan, dan merpati tua yang pernah berkompetisi ditempatkan di ruang lain. Pengaturan ini menumpuk aspek keluarga, teknologi pertanian, dan strategi kompetisi. Bagi pemilik merpati, merpati bukanlah sekadar "jumlah ekor" yang abstrak, melainkan individu-individu yang harus dirawat, ditunggu, dan mungkin dapat mengubah kehidupan seluruh keluarga. [^2]
 
-Oleh karena itu, jika hanya menggambarkan lomba merpati sebagai perjudian, akan kehilangan waktu yang benar-benar dialokasikan oleh pemilik merpati. Jika hanya menggambarkannya sebagai cinta pada burung, akan kehilangan tekanan dari kemenangan dan kompetisi. Kontradiksi lomba merpati bukanlah dua kebenaran yang setengah-setengah, tetapi kehadiran perawatan dan perhitungan yang sama di dalam satu kandang merpati.
+Oleh karena itu, jika balap merpati hanya ditulis sebagai perjudian, maka waktu yang benar-benar dicurahkan oleh para penghobi akan terabaikan. Jika hanya ditulis sebagai kecintaan pada burung, maka tekanan dari hadiah uang, kelompok gelap, dan kompetisi juga akan terabaikan. Kontradiksi dalam balap merpati bukanlah tentang dua sisi kebenaran yang berbeda, melainkan keberadaan perawatan dan perhitungan secara bersamaan di dalam kandang yang sama.
 
 ## Ketika Kompetisi Tidak Memiliki Wasit yang Jelas
 
-Pada tahun 2012, Pengawas Represif menyelidiki masalah perjudian terkait lomba merpati, menyimpulkan bahwa Kementerian Dalam Negeri tidak mendorong pemerintah daerah untuk memaksa kongres merpati swasta mendaftar atau menerima sanksi, dan Kepolisian Nasional juga tidak mendorong unit kepolisian untuk menyelidiki dan melaporkan tanggung jawab. Pengawas Represif berpendapat bahwa hal ini menyebabkan masalah pendapatan dari hadiah dan pelarian terus muncul.
+Pada tahun 2012, Control Yuan (lembaga pengawas) menyelidiki masalah keterlibatan judi dalam balap merpati, dan menetapkan bahwa Kementerian Dalam Negeri tidak mendesak pemerintah daerah untuk mewajibkan klub merpati swasta mengajukan izin sesuai hukum atau menerima sanksi, dan Departemen Kepolisian juga tidak mendesak unit kepolisian untuk menjalankan tanggung jawab pemeriksaan dan pelaporan. Control Yuan berpendapat bahwa hal ini menyebabkan masalah keterlibatan judi dan penghindaran pajak atas hadiah kemenangan terus berulang. [^4]
 
-Poin penting dari laporan investigasi ini bukanlah menyatakan bahwa semua pemilik merpati adalah penjudi, tetapi mengidentifikasi kekosongan sistem: lomba dijalankan oleh kongres merpati swasta, hadiah dan taruhan menggerakkan kepentingan besar, namun pemerintah tidak memiliki tanggung jawab yang jelas dan berkelanjutan. Ketika segalanya berjalan lancar, aturan swasta bisa disebut sebagai otonomi. Ketika banyak merpati hilang atau hadiah menyebabkan perselisutan, tanggung jawab cenderung dorong kembali ke antara pihak swasta.
+Kunci dari laporan investigasi ini bukanlah menyatakan bahwa semua penghobi merpati adalah penjudi, melainkan menunjukkan adanya kekosongan sistem: kompetisi dijalankan oleh klub merpati swasta, hadiah dan taruhan menggerakkan kepentingan yang sangat besar, namun pemerintah tidak memiliki tanggung jawab pengawasan yang jelas dan berkelanjutan. Ketika segala sesuatunya berjalan lancar, aturan swasta dapat disebut sebagai otonomi. Namun ketika banyak merpati hilang atau hadiah memicu perselisihan, tanggung jawab mudah dilemparkan kembali ke sesama pihak swasta.
 
-Interpretasi Kementerian Pertanian 2024 juga mengembalikan masalah ke prinsip dasar Undang-Undang Perlindungan Hewan. Kantor Perlindungan dan Pencegahan Penyakit Hewan di Nantou memposting ulang interpretasi ini, menjelaskan apakah aktivitas lomba merpati melanggar hukum, masih harus dinilai berdasarkan tindakan kasus, apakah hewan terluka, dan hasil penyelidikan pemerintah daerah.
+Surat keputusan dari Kementerian Pertanian tahun 2024 juga mengembalikan masalah ini ke prinsip dasar "Undang-Undang Perlindungan Hewan". Kantor Pencegahan dan Perlindungan Hewan Kabupaten Miaoli mengutip surat tersebut secara terbuka, menjelaskan bahwa apakah aktivitas balap merpati melibatkan pelanggaran hukum tetap harus diputuskan berdasarkan perilaku kasus per kasus, apakah hewan mengalami cedera, serta hasil investigasi otoritas pengawas lokal. [^5]
 
-Posisi hukum ini penting. Ia tidak memperlakukan kata "lomba" sebagai alasan pengecualian, juga tidak menggunakan larangan sederhana untuk menyimpulkan semua situasi. Yang perlu diperiksa adalah: apakah penyelenggara memprediksi risiko, apakah hewan harus mengalami rasa sakit yang tidak perlu, dan apakah merpati yang hilang dan tidak lolos ditangani setelah lomba.
+Posisi hukum ini sangat penting. Ia tidak menjadikan kata "kompetisi" sebagai alasan pembebasan tanggung jawab, juga tidak menggunakan larangan sederhana untuk menyimpulkan semua situasi. Yang benar-benar perlu diperiksa adalah: apakah penyelenggara telah mengantisipasi risiko, apakah mereka membiarkan hewan menanggung penderitaan yang tidak perlu, dan apakah mereka menangani individu yang hilang atau gagal setelah kompetisi berakhir.
 
-## Kemana Merpati yang Tidak Kembali Pergi
+## Ke Mana Perginya Merpati yang Tidak Bisa Pulang?
 
-Tingkat pulang rendah pada tahun 2024 membuat masalah melompat dari kandang merpati ke kota. Laporan mencatat merpati yang terluka, kehausan, dan kebingungan muncul di sepanjang pesisir Laut Timur, juga mencatat bahwa beberapa merpati yang terluka atau kehilangan bulu terbang atau cincinnya dibuang.
+Rendahnya tingkat kepulangan pada tahun 2024 membuat masalah ini terbang dari kandang menuju perkotaan. Laporan mencatat kemunculan merpati balap yang terluka, dehidrasi, dan tersesat di sepanjang pantai timur, serta mencatat adanya burung yang dibuang setelah bulu terbangnya dipotong atau gelangnya dilepas. [^1]
 
-Penyelidikan lain menunjukkan bahwa merpati liar yang memasang cincin seringkali adalah merpati lomba atau induk merpati yang menggantung atau dibuang. Pengusaha pengendalian burung yang diwawancarai memperkirakan bahwa sekitar 80 hingga 90 persen dari merpati liar di Taiwan berasal dari industri lomba merpati. Ini adalah perkiraan berdasarkan pengalaman pelaku industri, bukan statistik resmi seluruh Taiwan, namun menunjukkan aliran hilir yang sering diabaikan: akhir lomba tidak berarti masalah kehidupan selesai.
+Investigasi lain menunjukkan bahwa merpati liar yang memakai gelang sering kali adalah merpati balap atau indukan yang tersesat atau ditelantarkan. Praktisi pengendalian hama burung memperkirakan bahwa sekitar 80 hingga 90 persen sumber merpati liar di Taiwan terkait dengan industri balap merpati. Ini adalah estimasi berdasarkan pengalaman praktisi, bukan statistik resmi nasional, namun hal ini menunjukkan adanya rantai hilir yang mudah terabaikan: berakhirnya kompetisi tidak berarti berakhirnya masalah kehidupan. [^6]
 
-Skenario memberi makan merpati di Sanjhu, New Taipei City, membuat aliran hilir ini terlihat. Ada orang yang membawa air, ada orang yang membawa roti, dan ada orang yang membawa jaring untuk mencari burung yang cocok untuk pemeliharaan. Orang yang memberi makan melihat merpati sebagai tetangga yang tidak bisa tidak ditangani, sementara pengusaha pengendalian harus menangani kotoran, cacing, dan konflik antara manusia dan burung.
+Pemandangan pemberian makan merpati di Sanzhong, New Taipei City, membuat rantai hilir ini menjadi terlihat. Ada orang yang membawa air, ada yang membawa roti, dan ada juga yang membawa jaring untuk mencari burung yang cocok untuk pembiakan. Pemberi makan melihat merpati sebagai tetangga yang tidak boleh diabaikan, sementara praktisi pengendalian harus menangani kotoran, parasit, dan konflik antara manusia dan burung. [^6]
 
-Dari sudut pandang data, cincin adalah petunjuk yang masih bisa dikenali setelah merpati keluar dari lapangan. Ia bisa memberi tahu kita bahwa seekor burung pernah milik kongres merpati atau pemilik merpati, namun tidak selalu bisa membantu penyelamat menemukan pemiliknya dengan cepat. Ketika cincin dipotong, merpati berubah dari individu kompetisi yang dapat dilacak menjadi burung tanpa identitas di kota. Inilah sebabnya mengapa penanganan pasca lomba tidak hanya perlu menghitung tingkat pulang, tetapi juga mencatat kasus kehilangan, penyelamat, pembuangan, dan penempatan kembali.
+Dari sudut pandang data, gelang adalah petunjuk agar merpati tetap dapat dikenali setelah meninggalkan arena lomba. Hal ini memungkinkan orang mengetahui bahwa burung tersebut pernah menjadi milik klub atau pemilik tertentu, namun tidak selalu memudahkan penyelamat untuk menemukan penanggung jawabnya dengan cepat. Ketika gelang dipotong, merpati berubah dari individu kompetisi yang dapat dilacak menjadi burung tanpa identitas di perkotaan. Inilah sebabnya mengapa penanganan pasca-lomba tidak boleh hanya menghitung tingkat kepulangan, tetapi juga harus meninggalkan catatan tentang kehilangan kontak, penyelamatan, penelantaran, dan penempatan kembali. [^6]
 
-| Skenario pasca lomba         | Data yang dapat dilacak                                           | Kesenjangan sistem                                              |
-| ---------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------- |
-| Kebingungan atau terluka     | Lokasi temuan, cincin, waktu penyelamat                           | Tidak ada saluran pelaporan terpusat                            |
-| Dipelihara oleh warga        | Lokasi kawanan, frekuensi pemberian makan, konflik manusia-burung | Tanggung jawab kesehatan publik dan perlindungan hewan tersebar |
-| Ditangkap atau diperjualbeli | Lokasi penangkapan, catatan kontak, tuntutan tebusan              | Aturan resmi tidak mencakup status perantara pulau              |
-| Dibuang atau cincin dipotong | Luka, dugaan asal, hasil penempatan                               | Sulit dilacak ke pemilik semula                                 |
+| Situasi Pasca-Lomba                | Data yang Dapat Dilacak                                           | Celah Sistem                                                            |
+| :--------------------------------- | :---------------------------------------------------------------- | :---------------------------------------------------------------------- |
+| Tersesat atau terluka              | Lokasi penemuan, gelang, waktu penyelamatan                       | Tidak ada saluran pelaporan terpadu                                     |
+| Diberi makan oleh warga            | Lokasi kawanan, frekuensi pemberian makan, konflik manusia-burung | Tanggung jawab kesehatan publik dan perlindungan hewan tersebar         |
+| Ditangkap atau dijual kembali      | Lokasi penangkapan, catatan kontak, permintaan tebusan            | Aturan resmi tidak mencakup status di pulau terpencil selama perjalanan |
+| Ditelantarkan atau gelang dipotong | Kondisi luka, estimasi asal-usul, hasil penempatan                | Sulit melacak pemilik asli                                              |
 
-**Catatan Kurator #3: Masalah Publik Baru Dimulai Setelah Lomba Selesai**
-_Merpati tidak akan secara otomatis menjadi isu publik setelah meninggalkan lapangan. Ia harus menjadi kotoran di pelabuhan, sarang di sekolah, atau sebuah postingan penyelamat, baru orang akan melihat bayangan yang ditinggalkan oleh sistem._
+**Catatan Kurator #3: Pasca-Lomba Adalah Awal dari Masalah Publik**
+_Setelah merpati meninggalkan arena lomba, mereka tidak otomatis menjadi isu publik. Mereka harus menjadi kotoran di dermaga, sarang di gedung sekolah, atau sebuah unggahan penyelamatan agar orang dapat melihat bayang-bayang yang ditinggalkan oleh sistem._
 
-## "Pulang" yang Berbeda di Pulau Terpencil
+## Jenis "Kepulangan" Lain di Pulau Terpencil
 
-Di Pulau Liuqiu, kebingungan merpati lomba mungkin membentuk sejenis bisnis lokal. Warga yang ditemui reporter mengatakan, ada orang yang berkerja sama untuk menangkap merpati, dan dalam setengah hari bisa menangkap 70 hingga 80 ekor. Selama pelatihan, pemilik merpati mungkin menghabiskan beberapa ratus hingga ribuan dolar untuk mengembalikan merpati, dan pada akhir lomba resmi, pedagang tengah akan membeli, dengan harga yang mungkin lebih tinggi.
+Di Xiaoliuqiu, merpati yang tersesat bahkan bisa membentuk bisnis lokal. Penduduk yang diwawancarai mengatakan bahwa ada orang yang bekerja sama menangkap merpati, dan dalam setengah hari mereka bisa menangkap 70 hingga 80 ekor. Selama masa pelatihan, pemilik merpati mungkin menghabiskan ratusan hingga ribuan New Taiwan dollar untuk menebus merpati, sementara pada akhir tahap kompetisi, ada pedagang perantara yang membeli dengan harga yang mungkin lebih tinggi. [^7]
 
-Yang lebih sulit dibedakan adalah "lari merpati". Berdasarkan penggabungan pernyataan warga dan pemilik merpati, penangkap mengirimkan merpati yang kelelahan kembali ke pulau utama, dan mengikatkan kertas di kakinya, meminta 20 hingga 30 persen dari hadiah. Beberapa pemilik merpati yang diwawancarai bahkan tidak memandang ini sebagai kecurangan, karena dalam pemahaman mereka, jika tidak ada orang-orang ini, merpati memang tidak akan kembali.
+Yang lebih sulit dibedakan adalah fenomena "merpati lari" (跑鴿). Laporan merangkum pernyataan penduduk dan penghobi bahwa penangkap mengirimkan kembali merpati balap yang kelelahan ke pulau utama, sambil mengikatkan secarik kertas di kakinya, meminta 20 hingga 30 persen dari hadiah kemenangan. Beberapa penghobi bahkan tidak menganggap ini sebagai kecurangan, karena dalam pemahaman mereka, jika bukan karena orang-orang ini, merpati tersebut pada dasarnya tidak akan bisa pulang. [^7]
 
-Pendapat ini mengungkapkan sisi lain dari sistem. Ketika wasit resmi hanya mengakui apakah seekor merpati kembali ke kandangnya tepat waktu, warga pulau terpencil, penangkap merpati, dan pemilik merpati mengembangkan "pulang" transaksi mereka sendiri di luar aturan resmi. Ini tidak sesuai dengan imajinasi kompetisi yang adil, namun mungkin dilihat sebagai penyelamatan kenyataan oleh peserta.
+Pernyataan ini mengungkap sisi lain dari sistem. Ketika wasit resmi hanya mengakui apakah merpati kembali ke kandang dalam waktu yang ditentukan, penduduk pulau terpencil, penangkap merpati, dan pemilik merpati mengembangkan transaksi "kepulangan" mereka sendiri di luar aturan resmi. Hal ini tidak sesuai dengan imajinasi kompetisi yang adil, namun mungkin dianggap oleh peserta sebagai bentuk penyelamatan dalam realitas.
 
-## Referendum Tidak Menyelesaikan Masalah
+## Referendum Tidak Mengakhiri Masalah
 
-Pada tahun 2024, kelompok perlindungan hewan mengajukan referendum untuk melarang lomba laut, dan setelah mengirimkan draf referendum pada tahap pertama, akhir tahun ditolak oleh Komisi Pemilihan. Setelahnya, Asosiasi Peduli Kehidupan menjelaskan bahwa referendum adalah inisiatif perlindungan hewan untuk membawa lomba laut ke dalam diskusi publik, dan mendorong untuk meninjau sistem lomba, perjudian, dan pengawasan pemerintah. Ini adalah posisi dari kelompok advokasi, dan harus dibaca terpisah dari kesimpulan investigasi Pengawas Represif.
+Pada tahun 2024, kelompok perlindungan hewan mengajukan referendum untuk melarang balap merpati di laut. Setelah tahap pertama pengumpulan tanda tangan diserahkan, pada akhir tahun usulan tersebut ditolak oleh Komisi Pemilihan Umum (CEC). [^1] Asosiasi Karunia Kehidupan (關懷生命協會) kemudian menjelaskan bahwa referendum tersebut dipandang sebagai advokasi perlindungan hewan untuk membawa balap merpati di laut ke dalam diskusi publik, dan menuntut peninjauan terhadap sistem kompetisi, perjudian, serta pengawasan pemerintah. Ini adalah posisi kelompok advokasi, yang harus dibaca terpisah dari kesimpulan investigasi Control Yuan. [^8]
 
-Referendum tidak membuat lomba merpati menghilang seketika, juga tidak memberikan keputusan akhir untuk semua kontroversi. Masalah yang tersisa justru semakin jelas: jika lomba bisa dilanjutkan, siapa yang harus mempublikasikan tingkat pulang setiap musim, siapa yang harus melacak merpati yang hilang, siapa yang harus bertanggung jawab atas pembuangan pasca lomba, dan siapa yang bisa membuat pemilik merpati menyadari bahwa "keadilan" tidak hanya terjadi pada saat pengundian.
+Referendum tidak membuat lomba merpati segera menghilang, juga tidak memberikan keputusan untuk semua kontroversi. Masalah yang ditinggalkannya justru menjadi lebih jelas: jika kompetisi dapat berlanjut, siapa yang akan mempublikasikan tingkat kepulangan setiap musim, siapa yang akan melacak merpati yang hilang, siapa yang akan bertanggung jawab atas penelantaran pasca-lomba, dan siapa yang bisa memberi tahu para penghobi bahwa "keadilan" bukan hanya berlaku saat pengundian?
 
-Lomba merpati layak dipahami, namun tidak berarti semua sistem lomba layak dipertahankan. Teknik perawatan pemilik merpati, memori lokal kandang merpati, dan jaringan ekonomi gelap adalah bagian dari kehidupan Taiwan. Pertanyaan tentang kesejahteraan hewan juga merupakan bagian dari kehidupan Taiwan, dan tidak bisa disederhanakan dengan "semuanya begitu saja".
+Balap merpati layak untuk dipahami, bukan berarti semua sistem kompetisi layak untuk dipertahankan. Teknik perawatan penghobi, memori lokal kandang merpati, dan jaringan sosial ekonomi bawah tanah adalah bagian dari kehidupan di Taiwan. Pertanyaan mengenai kesejahteraan hewan juga merupakan bagian dari kehidupan di Taiwan, dan tidak boleh dianggap remeh dengan kalimat "semua orang memang bermain seperti itu".
 
-Akhirnya, kembali ke cincin elektronik. Ia bisa membuktikan kapan seekor merpati kembali, namun tidak bisa membuktikan apa yang dialami olehnya di laut. Sistem lomba merpati yang benar-benar matang seharusnya tidak hanya menghitung waktu tiba pemain pertama, tetapi juga memastikan bahwa pemain terakhir yang tidak kembali bisa dilihat sebagai kehidupan.
+Terakhir, kembali ke gelang elektronik tadi. Ia dapat membuktikan kapan seekor merpati kembali, tetapi tidak dapat membuktikan apa yang telah dilalui burung tersebut di laut. Sistem balap merpati yang benar-benar matang seharusnya tidak hanya menghitung waktu kedatangan merpati pertama, tetapi juga mampu membuat nyawa dari merpati terakhir yang tidak kembali dapat terlihat.
 
-## Tiga Titik Tanggung Jawab
+## Tiga Titik Putus Tanggung Jawab
 
-Kontroversi lomba merpati sering dikompres menjadi "apakah harus melarang lomba atau tidak". Namun, dari saat seekor merpati dipasang cincin, tanggung jawab sebenarnya terbagi menjadi tiga titik berbeda. Titik pertama sebelum pelepasan, apakah kongres merpati dan pemilik merpati menilai dengan cukup baik musim, cuaca, arah angin, dan kondisi anak merpati. Titik kedua di tengah lomba, apakah keputusan pelepasan memiliki standar transparan, dan ketika hujan, penglihatan, atau angin berlawanan, siapa yang berhak menghentikan. Titik ketiga setelah lomba, apakah merpati yang hilang, tidak lolos, terluka, dan dibuang masih dilacak.
+Kontroversi balap merpati sering kali diringkas menjadi "apakah harus dilarang". Namun sejak merpati dipasangi gelang, tanggung jawab sebenarnya terbagi menjadi tiga titik putus yang berbeda. Titik putus pertama adalah sebelum pelepasan: apakah klub dan pemilik telah mengevaluasi secara memadai musim, cuaca, arah angin, dan kondisi merpati muda. Titik putus kedua adalah selama kompetisi: apakah keputusan pelepasan memiliki standar transparansi, dan ketika menghadapi hujan, jarak pandang rendah, atau angin sakal, siapa yang berwenang menghentikannya. Titik putus ketiga adalah setelah kompetisi: apakah ada yang melacak merpati yang hilang, gagal, terluka, dan ditelantarkan. [^1][^5]
 
-Catatan reporter tentang kualifikasi musim dingin 2024 membuat titik pertama dan kedua muncul bersamaan. Hampir 90.000 ekor merpati dikirim ke laut di luar pelabuhan Keelung, namun akhirnya hanya 7.712 ekor yang menyelesaikan dalam waktu yang ditentukan. Dari sudut pandang pemilik merpati, ini mungkin merupakan kegagalan dalam menilai cuaca dan jalur pendaratan. Dari sudut pandang kesejahteraan hewan, ini juga berarti banyak kehidupan kehilangan kesempatan untuk kembali ke kandang setelah lomba dimulai.
+Laporan mengenai kualifikasi musim dingin 2024 menunjukkan kemunculan titik putus pertama dan kedua secara bersamaan. Hampir 90.000 ekor merpati dibawa ke laut luar Keelung, namun akhirnya hanya 7.712 ekor yang selesai dalam waktu yang ditentukan. Dari sudut pandang penghobi, ini mungkin kegagalan penilaian cuaca dan jalur pendaratan. Dari sudut pandang kesejahteraan hewan, ini juga berarti banyak nyawa kehilangan kesempatan untuk kembali ke kandang setelah kompetisi dimulai. [^1]
 
-Jika sistem hanya menilai kemenangan dan kekalahan di garis akhir, kebingungan di tengah jalan akan menjadi spasi kosong di tabel statistik. Namun, spasi kosong bukan berarti tidak ada apa-apa yang terjadi. Merpati kebingungan mungkin jatuh di perahu nelayan, pesisir Laut Timur, pelabuhan kota, atau balkon orang asing. Ada yang menyelamatkan, ada yang memberi makan, ada yang menangkap, dan ada yang membuangnya sebagai pemain yang tidak lagi berguna.
+Jika sistem hanya menentukan menang atau kalah di garis finis, maka hilangnya kontak di tengah jalan akan menjadi kekosongan dalam tabel statistik. Namun, kekosongan tersebut bukan berarti tidak ada yang terjadi. Merpati yang tersesat mungkin berada di kapal nelayan, pantai timur, dermaga kota, atau balkon orang asing. Ada yang menyelamatkan, ada yang memberi makan, ada yang menangkap, dan ada juga yang langsung menganggapnya sebagai atlet gagal yang tidak lagi bernilai. [^1][^6][^7]
 
-Fenomena "lari merpati" justru menyebabkan ketidaknyaman karena menggabungkan penyelamat dan pemerasan. Penangkap di pulau terpencil mungkin mengembalikan merpati yang kelelahan ke pulau utama, sementara pemilik merpati harus memilih antara hadiah, kecurangan, dan keselamatan. Ketika aturan resmi tidak menangani periode ketika burung sudah jatuh di pulau, transaksi tidak resmi akan mengisi kekosongan. Ini tidak berarti semua warga pulau terpencil atau pemilik merpati terlibat, tetapi berarti kompetisi yang kekurangan pengelolaan publik akan mendorong warga setempat masuk ke peran abu-abu yang seharusnya tidak perlu dikenakan.
+Fenomena "merpati lari" sangat meresahkan justru karena ia menumpuk antara penyelamatan dan pemerasan. Penangkap merpati di pulau terpencil mungkin mengirimkan kembali merpati yang kelelahan ke pulau utama, sementara pemilik merpati harus memilih antara hadiah, kecurangan, atau menyelamatkan nyawa burungnya. Ketika aturan resmi tidak menangani periode saat burung telah mendarat di pulau, transaksi informal akan mengisi kekosongan tersebut. Ini tidak berarti semua penduduk pulau atau penghobi terlibat, melainkan bahwa kompetisi yang kurang manajemen publik akan mendorong penduduk lokal ke dalam peran abu-abu yang seharusnya tidak perlu mereka tanggung. [^7]
 
-Nilai interpretasi resmi adalah ia tidak hanya bertanya "apakah ini lomba", tetapi kembali ke kasus individu, melihat apakah hewan mengalami kaget, rasa sakit, atau luka, dan apakah pemerintah daerah bisa menyelidiki. Ini membuat lomba merpati tidak bisa mengandalkan tradisi, minat, atau otonomi pribadi untuk mendapatkan pengecualian permanen. Lomba bisa memiliki aturan, namun aturan tidak bisa mengecualikan Undang-Undang Perlindungan Hewan.
+Nilai dari surat keputusan resmi adalah ia tidak hanya bertanya "apakah ini sebuah kompetisi", tetapi menuntut untuk kembali ke kasus per kasus, melihat apakah hewan mengalami ketakutan, penderitaan, atau cedera, serta apakah otoritas pengawas lokal dapat melakukan investigasi. Hal ini membuat balap merpati tidak dapat menggunakan tradisi, hobi, atau otonomi swasta sebagai alasan pembebasan tanggung jawab permanen. Kompetisi boleh memiliki aturan, tetapi aturan tidak boleh mengecualikan Undang-Undang Perlindungan Hewan. [^5]
 
-Penyelidikan awal Pengawas Represif juga mengingatkan pada hal lain. Jika kongres merpati, kepolisian, pemerintah daerah, dan lembaga lain saling menunggu, masalah perjudian dan pelarian hadiah akan menjadi sesuatu yang semua orang tahu, namun tidak ada yang benar-benar bertanggung jawab. Lomba merpati oleh karena itu bukan hanya masalah etika hewan, tetapi juga bagaimana tanggung jawab administratif benar-benar diterapkan.
+Investigasi awal Control Yuan juga mengingatkan hal lain. Jika klub merpati, polisi, pemerintah daerah, dan lembaga lainnya saling menunggu, maka masalah keterlibatan judi dan penghindaran hadiah akan menjadi kondisi di mana semua orang tahu, tetapi tidak ada yang benar-benar bertanggung jawab. Oleh karena itu, balap merpati bukan hanya masalah etika hewan, tetapi juga masalah bagaimana tanggung jawab administratif dijalankan. [^4]
 
-Jika ingin "keadilan" tetap ada, kita tidak hanya perlu meningkatkan teknologi anti-kecurangan dan transparansi hadiah, tetapi juga memasukkan merpati yang tidak kembali ke dalam sistem. Ini termasuk mempublikasikan tingkat pulang setiap fase, membuat saluran pelaporan dan adopsi untuk merpati kebingungan, mencatat jejak pembuangan, dan memungkinkan evaluasi setelah pelepasan. Langkah-langkah ini tidak akan menghilangkan semua risiko, namun bisa membuat risiko tidak lagi hanya ditanggung oleh burung.
+Jika ingin "keadilan" tetap ada, tidak cukup hanya dengan meningkatkan teknologi anti-kecurangan dan transparansi hadiah, tetapi juga harus memasukkan merpati yang tidak pulang ke dalam sistem. Ini termasuk mempublikasikan tingkat kepulangan di setiap tahap, membangun saluran pelaporan dan adopsi untuk merpati yang tersesat, meninggalkan catatan pelacakan penelantaran, dan membiarkan keputusan pelepasan diperiksa setelahnya. Langkah-langkah ini tidak akan menghilangkan semua risiko, tetapi dapat memastikan bahwa risiko tidak lagi hanya ditanggung oleh burung.
 
-## Jika Keadilan Harus Tetap Ada
+## Jika Keadilan Ingin Dipertahankan
 
-Jika ingin mempertahankan lomba merpati sebagai kompetisi, langkah pertama bukanlah menciptakan sistem taruhan yang lebih kompleks, tetapi mempublikasikan data dasar lomba. Setiap musim setidaknya harus memungkinkan masyarakat untuk melihat jumlah peserta, lokasi pelepasan setiap fase, catatan cuaca, tingkat pulang, jumlah kebingungan, dan catatan penyelamat pasca lomba.
+Jika ingin mempertahankan balap merpati sebagai kompetisi, langkah pertama bukanlah menciptakan cara taruhan yang lebih rumit, melainkan mempublikasikan data dasar kompetisi. Setiap musim setidaknya harus memperlihatkan kepada masyarakat jumlah burung yang berpartisipasi, lokasi pelepasan di setiap tahap, penilaian cuaca, tingkat kepulangan, jumlah kehilangan kontak, dan catatan penyelamatan pasca-lomba.
 
-Data ini tidak boleh hanya tersimpan di dalam kongres merpati. Mereka adalah minimum untuk menilai apakah sebuah lomba dapat diterima, juga adalah dasar umum yang memungkinkan orang dengan berbagai latar belakang untuk berdiskusi tentang hal yang sama. Tanpa data, kelompok perlindungan hewan hanya bisa menggunakan kasus terburuk untuk meyakinkan publik, dan pemilik merpati hanya bisa merespons dengan pengalaman perawatan mereka sendiri.
+Data ini tidak boleh hanya tersimpan di internal klub merpati. Data tersebut adalah standar minimum untuk menentukan apakah sebuah kompetisi dapat diterima, dan juga merupakan draf bersama yang memungkinkan orang dengan posisi berbeda untuk membicarakan hal yang sama. Tanpa data, kelompok perlindungan hewan hanya bisa menggunakan kasus terburuk untuk meyakinkan publik, dan penghobi merpati hanya bisa menanggapi dengan pengalaman perawatan mereka sendiri.
 
-| Data yang harus dilihat                        | Pertanyaan yang dijawab                                                            |
-| ---------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Jumlah peserta dan pulang setiap fase          | Apakah risiko fase ini sudah melebihi batas yang wajar                             |
-| Lokasi pelepasan dan catatan cuaca             | Apakah kebingungan merupakan kebetulan, atau hasil keputusan yang dapat diprediksi |
-| Penanganan merpati tidak lolos dan kebingungan | Setelah lomba selesai, siapa yang masih bertanggung jawab atas hewan               |
-| Aturan taruhan dan hadiah                      | Apakah yang disebut keadilan didasarkan pada sistem yang dapat dilacak             |
+| Data yang Harus Terlihat                          | Pertanyaan yang Dijawab                                                                          |
+| :------------------------------------------------ | :----------------------------------------------------------------------------------------------- |
+| Jumlah partisipasi dan kepulangan di setiap tahap | Apakah risiko pada tahap ini telah melampaui batas wajar                                         |
+| Titik pelepasan dan catatan cuaca                 | Apakah kehilangan kontak adalah kejadian tak terduga, atau hasil keputusan yang dapat diprediksi |
+| Penanganan merpati gagal dan tersesat             | Setelah kompetisi berakhir, siapa yang tetap bertanggung jawab terhadap hewan                    |
+| Aturan taruhan dan hadiah                         | Apakah apa yang disebut keadilan dibangun di atas sistem yang dapat dilacak                      |
 
-Langkah kedua adalah mengubah "perawatan" dari kebaikan pribadi menjadi kewajiban yang dapat diawasi. Pemilik merpati bisa sangat mencintai merpati mereka, dan kongres merpati bisa menggunakan teknologi anti-kecurangan, namun selama tidak ada saluran pelaporan untuk merpati kebingungan, tidak ada pelacakan untuk pembuangan, kasih hanya akan tersisa pada saat merpati masih berguna.
+Langkah kedua adalah mengubah "perawatan" dari kebajikan pribadi menjadi kewajiban yang dapat diawasi. Pemilik merpati bisa sangat mencintai merpatinya, klub merpati juga bisa berinvestasi dalam teknologi anti-kecurangan, tetapi selama tidak ada saluran pelaporan untuk merpati yang hilang dan tidak ada pelacakan untuk penelantaran, maka kasih sayang hanya berhenti saat merpati tersebut masih berguna.
 
-Langkah ketiga baru adalah membahas apakah sistem lomba bisa disesuaikan. Mengurangi jarak penerbangan laut, menambahkan kondisi penghentian, menciptakan mekanisme penyelamat dan adopsi pasca lomba, mungkin tidak bisa menjamin setiap ekor merpati selamat, namun setidaknya mengembalikan "keadilan" dari peringking hadiah ke apakah hewan diperlakukan sebagai kehidupan.
+Langkah ketiga barulah mendiskusikan apakah sistem kompetisi dapat disesuaikan. Mengurangi jarak penerbangan laut, menambah kondisi penghentian lomba, membangun mekanisme penyelamatan dan adopsi pasca-lomba, mungkin tidak menjamin setiap ekor merpati akan selamat, tetapi setidaknya menarik "keadilan" kembali dari peringkat hadiah uang menuju perlakuan terhadap hewan sebagai makhluk hidup.
 
-Kontroversi lomba merpati tidak meninggalkan pilihan hitam-putih. Lebih seperti laboratorium kecil dalam masyarakat Taiwan, ia memungkinkan kita untuk melihat bagaimana orang menggabungkan kebetulan, teknologi, kepercayaan, dan uang menjadi satu sistem, juga memungkinkan kita untuk melihat di mana kehidupan yang tidak termasuk dalam sistem akan muncul.
+Balap merpati yang ditinggalkan bukanlah pilihan hitam atau putih. Ia lebih seperti laboratorium kecil masyarakat Taiwan, yang memperlihatkan bagaimana orang menyusun aturan dari keberuntungan, teknik, kepercayaan, dan uang, serta memperlihatkan di mana nyawa yang tidak tercakup oleh aturan tersebut akhirnya akan muncul.
 
 ## Referensi
 
-[^1]: [Tsao Fu-nien, Chen Xiaowei, Jiang Shimin, Li Faxiang, "Setelah Referendum yang Belum Selesai, Apakah Sistem Lomba 300 km Penerbangan Laut Bisa Membuka Ruang Diskusi?", Reporter, 2025-01-06"](https://www.twreporter.org/a/racing-pigeon-conservation-referendum) — Lihat data tambahan di dalam tautan asli
+[^1]: [Cao Fu-nian, Chen Xiao-wei, Jiang Shi-min, Li Fa-xian, 〈Setelah Referendum yang Tak Selesai, Dapatkah Sistem Kompetisi Penerbangan Laut Merpati 300 km Membuka Ruang Diskusi?〉, Reporter, 2025-01-06](https://www.twreporter.org/a/racing-pigeon-conservation-referendum) — Lihat detail tambahan dalam teks tautan asli
 
-[^2]: [Tsao Fu-nien, Chen Xiaowei, Jiang Shimin, "Drama 'Burung' di Dunia Manusia: Pertempuran Udara, Strategi, Pertempuran Psikologis, dan Orang-Orang yang Dipelihara oleh Lomba Merpati", Reporter, 2025-01-06"](https://www.twreporter.org/a/racing-pigeon-industry) — Lihat data tambahan di dalam tautan asli
+[^2]: [Cao Fu-nian, Chen Xiao-wei, Jiang Shi-min, 〈Drama Manusia "Merpati": Perang Udara, Perang Strategi, Perang Psikologi, dan Mereka yang Hidup dari Balap Merpati〉, Reporter, 2025-01-06](https://www.twreporter.org/a/racing-pigeon-industry) — Lihat detail tambahan dalam teks tautan asli
 
-[^3]: [Jian Yiru, Huang Yayu, "Keadilan di Dunia 'Setiap Orang Punya Peluang': Konstruksi dan Efek Sosial Keadilan Lomba Merpati", "Jurnal Sosiologi Taiwan" No. 32, Institut Sosiologi Academia Sinica, 2016"](https://www.ios.sinica.edu.tw/twSociologySingle.php?id=125&listId=22) — Academia Sinica
+[^3]: [Jian Yu-ru, Huang Ya-qing, 〈Dunia "Adil" di Mana Semua Orang Punya Kesempatan: Konstruksi Sosial dan Efek Keadilan Balap Merpati〉, 《Sosiologi Taiwan》 Edisi ke-32, Institut Sosiologi Academia Sinica, 2016](https://www.ios.sinica.edu.tw/twSociologySingle.php?id=125&listId=22) — Academia Sinica
 
-[^4]: [Pengawas Represif, "Laporan Investigasi / Koreksi Dokumen 101cai0051"](https://www.cy.gov.tw/CyBsBoxContent.aspx?n=133&s=3664) — Laporan koreksi Pengawas Represif
+[^4]: [Control Yuan, 〈Laporan Investigasi / Dokumen Koreksi Kasus 101-Cai-Zheng-0051〉](https://www.cy.gov.tw/CyBsBoxContent.aspx?n=133&s=3664) — Laporan koreksi Control Yuan
 
-[^5]: [Kantor Perlindungan dan Pencegahan Penyakit Hewan Nantou, "Aturan Terkait Undang-Undang Perlindungan Hewan untuk Aktivitas Lomba Merpati", Menerjemahkan Interpretasi Kementerian Pertanian"](https://animal.miaoli.gov.tw/News_Content.aspx?n=2186&s=782832) — Lihat data tambahan di dalam tautan asli
+[^5]: [Kantor Pencegahan dan Perlindungan Hewan Kabupaten Miaoli, 〈Ketentuan Terkait Aktivitas Balap Merpati yang Melibatkan UU Perlindungan Hewan〉, Mengutip Keputusan Kementerian Pertanian](https://animal.miaoli.gov.tw/News_Content.aspx?n=2186&s=782832) — Lihat detail tambahan dalam teks tautan asli
 
-[^6]: [Tsao Fu-nien, Chen Xiaowei, "Merpati Lomba Menjadi Merpati Liar, Memberi Makan Sulit Dikendalikan, Bagaimana Memecahkan Masalah Burung Pengganggu?", Reporter, 2025-01-06"](https://www.twreporter.org/a/racing-pigeon-into-the-wild) — Lihat data tambahan di dalam tautan asli
+[^6]: [Cao Fu-nian, Chen Xiao-wei, 〈Merpati Balap Menjadi Merpati Liar, Pemberian Makan Sulit Dilarang, Bagaimana Menyelesaikan Masalah Hama Burung yang Muncul?〉, Reporter, 2025-01-06](https://www.twreporter.org/a/racing-pigeon-into-the-wild) — Lihat detail tambahan dalam teks tautan asli
 
-[^7]: [Tsao Fu-nien, Chen Xiaowei, Tsao Fu-nien, "Bab Lain dari Lomba Merpati: Pencurian Merpati, Koperasi Lari Merpati, Ekosistem Pulau Terpencil yang Menurunkan 'Uang dari Langit'", Reporter, 2025-01-06"](https://www.twreporter.org/a/racing-pigeon-catcher-on-liuqiu-island) — Lihat data tambahan di dalam tautan asli
+[^7]: [Cao Fu-nian, Chen Xiao-wei, Cao Fu-nian, 〈Babak Lain Balap Merpati: Penjahat Pencuri Merpati, Aliansi Merpati Lari, Ekologi Unik Pulau Terpencil dengan "Kekayaan Burung" yang Jatuh dari Langit〉, Reporter, 2025-01-06](https://www.twreporter.org/a/racing-pigeon-catcher-on-liuqiu-island) — Lihat detail tambahan dalam teks tautan asli
 
-[^8]: [He Zongxun, "{2024 AVOT} Mengapa Harus Mengusulkan Referendum untuk Melarang Lomba Laut?", Asosiasi Peduli Kehidupan, 2025-02-12"](https://www.lca.org.tw/article/21064) — Lihat data tambahan di dalam tautan asli
-
-## Image sources
-
-- <https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg>
-- <https://commons.wikimedia.org/wiki/File:Picture_of_a_pigeon_flying.jpg>
-- <https://commons.wikimedia.org/wiki/File:Racing_Pigeon.jpg>
-- <https://commons.wikimedia.org/wiki/File:Batman_Park_Pigeon_Loft.JPG>
+[^8]: [He Zong-xun, 〈【AVOT 2024】Mengapa Menginisiasi Referendum Penolakan Balap Merpati di Laut〉, Asosiasi Karunia Kehidupan, 2025-02-12](https://www.lca.org.tw/article/21064) — Lihat detail tambahan dalam teks tautan asli
