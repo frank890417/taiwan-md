@@ -9,18 +9,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-17T06:43:36+08:00'
+translatedAt: '2026-11-28T20:53:59.562916+00:00'
 ---
 
 > **30초 개관:** 2007년 1월, 타이완 고속철은 먼저 부산에서 좌룽까지의 상업 운항을 시작했습니다. 같은 해 3월, 전 노선의 타이베이에서 가오슝까지 정식 운항이 시작되어 345km의 서부 코리도르를 당일 왕복 가능한 일상으로 만들었습니다. 반면으로는 BOT, 수송 예측 오류 및 재정 압박: 고속철은 도시 간의 시간을 단축했지만 자동으로 역과 도시 간의 거리를 해소하지는 않았습니다. 역역이 새로운 생활을 키워낼 수 있는지는 환승, 토지 및 도심 연결에 달려 있습니다.[^1] [^2] [^3]

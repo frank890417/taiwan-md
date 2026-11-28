@@ -9,17 +9,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-05T14:06:56.921801+00:00'
+translatedAt: '2026-11-28T21:09:17.478019+00:00'
 ---
 
-> **30초 요약:** 1949년 6월 15일, 타이완은 4만 위안의 구 타이완위안을 1위안 신타이완위안으로 교환하여 이미 통제 불능 상태에 빠진 인플레이션에 정지 버튼을 누르려 했다. 이상하게도 실제로 매일 사용되던 이 화폐는 2000년이 되어서야 법적으로 중화민국의 화폐로 공식화되었다. 따라서 신타이완위안의 이야기는 단순한 지폐 교환을 넘어, 신뢰, 법적 명칭, 그리고 일상이 어떻게 서로 추격해 왔는지에 대한 역사의 단편이다.
+**30초 개요:** 1949년 6월 15일, 타이완은 구타이완위안 4만 원을 신타이완위안 1원으로 교환하며 이미 통제 불능 상태에 이른 통화 팽창에 멈춤 버튼을 누르고자 했다. 이상하게도, 실제로 매일 사용되던 이 화폐가 법령상 정식으로 중화민국의 화폐가 된 것은 2000년이 되어서였다. 신타이완위안의 이야기는 따라서 단순히 지폐를 교체한 이야기가 아니라, 신뢰와 법적 명칭, 일상생활이 서로 어떻게 따라잡아 왔는지에 관한 역사이기도 하다.
 
 ## 4만 장의 지폐로 원래의 삶을 되찾을 수 없다
 
