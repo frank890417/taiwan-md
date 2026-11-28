@@ -9,25 +9,31 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-05T23:10:45+08:00'
+translatedAt: '2026-11-28T21:08:59.462852+00:00'
 ---
 
-> **30秒概観：** 1958年8月23日午後、数百門の火砲が同時に金門へ砲撃を開始し、第一波の85分間で3万発以上の砲弾が落下した。44日間の高強度砲戦の後、金門は平穏な日常に戻るのではなく、「単打双不打」と呼ばれる間歇砲撃に入り、1979年まで続いた。八二三を理解するには、どちらが島を守ったかだけを見てはならない。面積150平方キロメートルに満たない一島が、いかに軍事戦略・住民移住・戦地保存を同一の生活空間に重ね合わせたかを見る必要がある。
+**30秒概要：**
 
-1958年8月23日午後5時30分、金門の大金門・小金門および大膽・二膽などの島嶼が同時に集中砲撃を受けた。第一波は85分間続き、砲弾は3万発を超えた。金門防衛部副司令の吉星文（きつ・せいぶん／ジー・シンウェン）中将らがこの日戦死した。それは地図上だけで起きた「危機」ではなく、指揮所・集落・病院・港口が同時に機能を失った午後だった。[^1]
+1958年8月23日午後、数百門の火砲が同時に金門に向けて発砲し、最初の85分間で3万発以上の砲弾が落下しました。44日間の高強度砲戦の後、金門は平穏な日常に戻ることはなく、「単打双不打（一日打って二日打たない）」の間歇砲撃に入り、1979年まで続きました。八二三を理解するには、どちらが島を守り抜いたかだけでなく、面積150平方キロメートルに満たない島が、いかに軍事戦略、住民の移住、そして後の戦跡保存を同一の生活空間に重ね合わせてきたかを見る必要があります。
+
+1958年8月23日午後5時30分、金門の大金門・小金門および大膽（ダータン）・二膽（アールタン）などの島嶼が同時に集中砲撃を受けました。第一波は85分間続き、砲弾は3万発を超えました。金門防衛部副司令の吉星文中将（きつ・せいぶん／ジー・シンウェン）らがこの日戦死しました。これは地図上の「危機」だけでなく、指揮所、集落、病院、港湾が同時に機能を停止させられた午後でもありました。[^1]
 
 ![八二三戦史館、2005年。](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_画像：Seasurfer撮影、CC BY-SA 3.0。画像は[Wikimedia Commonsファイルページ](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)より。_
+_写真：Seasurfer撮影、CC BY-SA 3.0。写真は[Wikimedia Commons ファイルページ](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)より。_
 
-この戦争は後に「八二三砲戦」と呼ばれ、アメリカおよび国際研究では「第二次台海危機」とも呼ばれることが多い。名称の違いは我々に思い起こさせる：同じ砲戦が金門地方の災難であると同時に、冷戦秩序においてアメリカ・中国・アメリカの同盟国をすべて巻き込みかねない節点でもあったことを。[^2]
+この戦いは後に「八二三砲戦」と呼ばれるようになり、アメリカや国際研究では「第二次台湾海峡危機」とも呼ばれます。名称の違いは、同じ砲戦が金門地方の災難であると同時に、アメリカ、中国、アメリカの同盟国をすべて巻き込む可能性があった冷戦秩序の節点でもあったことを思い出させます。[^2]
 
 ## 1日だけの砲戦ではない
 

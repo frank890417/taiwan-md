@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -17,10 +21,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T09:26:55+08:00'
+translatedAt: '2026-11-28T21:19:53.069567+00:00'
 ---
 
 > **30秒概要：** 林安泰古厝は元々大安区四維路にありましたが、1977年の敦化南路拡幅工事により解体されました。その後、安和路の倉庫や和平西路の高架橋の下などの途中の場所を経由し、最終的に濱江公園で再構成されました。この建物は清代の安溪移民宅と閩南合院の一部という物質的な証拠を保存しましたが、「移築保存」では元の場所の景観や生活を完全に運び去ることはできないという問題も残しました。

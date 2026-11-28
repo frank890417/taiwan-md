@@ -14,13 +14,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-18T00:52:59+08:00'
+translatedAt: '2026-11-28T22:14:12.479572+00:00'
 ---
 
 > **30秒概観：** 1979年、六福村は新竹関西において73ヘクタールの放養型野生動物公園としてスタートした。1990年代、4つの異国テーマビレッジ、ジェットコースター、ウォーターパークが相次いで加わり、動物観賞、失重追求、家族バカンスが同一の行程表で共有可能になった。最も直感に反するのは、生命を旅程として成功させれば成功させるほど、遊戯施設の基準だけでは自らを管理できなくなるという点だ。
