@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-10T20:25:02+08:00'
+translatedAt: '2026-11-28T22:10:02.823181+00:00'
 ---
 
 > **30-секундный обзор:** В апреле 1954 года был создан комитет по проектированию Шименьского водохранилища, и нехватка воды на плато Таоюань, финансовые трудности послевоенного правительства и американская техническая помощь одновременно вошли в один инженерный план. 14 июня 1964 года водохранилище было введено в эксплуатацию, став первым в Тайване многофункциональным водохранилищем. Оно обеспечивало орошение и общественное водоснабжение, но также поглотило споры инженеров, контракты иностранных консультантов, переселение жителей зоны затопления и выбор государства о том, кому распределять воду. Эта статья рассматривает водохранилище как историческое место встречи инженерии, администрации и местной жизни.[^1] [^2] [^3]

@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-10T20:25:02+08:00'
+translatedAt: '2026-11-28T22:18:46.177630+00:00'
 ---
 
 > **30-секундный обзор:** Сегодня, говоря об ананасе, многие сначала вспоминают пирожные с ананасом или сорт «Цзиньцзюань». Но в течение долгого послевоенного периода именно банки с ананасами в сиропе приносили Тайваню настоящую валюту. В 1902 году в Каосюнском Фэньшане появилась первая фабрика консервированных ананасов, а в 1969 году общий тайваньский экспорт достиг 4,43 млн ящиков. Позже эта отрасль уступила место низкооплачиваемому Юго-Восточному Азии и собственному тайваньскому рынку свежих фруктов, оставив не просто ностальгию, а целую цепочку — от полей, женщин-работниц и конвейеров до мировых рынков.[^1] [^2] [^6]
