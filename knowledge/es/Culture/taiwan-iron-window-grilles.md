@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T08:53:31+08:00'
+translatedAt: '2026-11-28T22:16:17.871049+00:00'
 ---
 
 > **Resumen en 30 segundos:** Las rejas de hierro ya aparecían en la arquitectura taiwanesa durante el período japonés; la guerra interrumpió su producción por la recolección de metales, y a finales de los años 1960 y durante los 1970 se generalizaron con la vivienda y el suministro de acero. Cumplen funciones de seguridad, iluminación y decoración, y además dejan en la calle la profesión, la fe y la memoria familiar de los dueños. Este artículo recorre desde las 48 rejas de la Asamblea Provincial de Taiwán en 1958, hasta los registros de campo del estudio Lao Wu Yan, la preservación de las casas antiguas de Lukang y los edificios históricos, para explicar por qué un elemento de hierro sin firma puede convertirse en historia de la vida cotidiana.

@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T15:58:33.902411+00:00'
+translatedAt: '2026-11-28T22:08:17.699236+00:00'
 ---
 
-El 30 de enero de 1921, Lin Hsien-tang, Ye Rongzhong y 178 estudiantes taiwaneses en Tokio presentaron la primera petición para la creación de una asamblea legislativa en Taiwán ante la Dieta del Imperio Japonés. [^1] Este documento sería presentado quince veces en total, y el movimiento se mantuvo activo hasta que se decidió su cese el 2 de septiembre de 1934. [^2] Aunque no logró establecer una Asamblea Legislativa en Taiwán, hizo que la cuestión de «quién puede representar a los taiwaneses» pasara de los estudios privados y los dormitorios de estudiantes a entrar en el centro institucional del imperio.
+El 30 de enero de 1921, Lin Hsien-tang, Ye Rong-chung y 178 estudiantes taiwaneses en Tokio presentaron la primera petición para el establecimiento de un Parlamento de Taiwán en la Dieta Imperial del Japón.[^1] Este documento se presentó en quince ocasiones, y el movimiento continuó hasta el 2 de septiembre de 1934, cuando se decidió detenerlo.[^2] No logró la creación de un Parlamento de Taiwán, pero hizo que la pregunta «¿quién puede representar al pueblo taiwanés?» pasara de los despachos y residencias estudiantiles al centro mismo del sistema imperial.
 
-> **Resumen en 30 segundos:** El 30 de enero de 1921, 178 personas presentaron la primera petición en la Dieta del Imperio Japonés. Durante catorce años, el grupo de peticionarios presentó quince peticiones en total, atravesando la creación de la Asociación Cultural de Taiwán, el Incidente de la Ley de Seguridad Pública de 1923, la división de la línea política en 1927, y la censura y el traslado a Taiwán del _Periódico Minbao de Taiwán_. [^1] [^2] En 1934, aunque el movimiento de petición no logró obtener una Asamblea Legislativa en Taiwán, dejó como legado un conjunto de técnicas políticas que escribieron las contradicciones del gobierno colonial en términos jurídicos, para luego ser procesadas repetidamente por organizaciones, prensa y debates públicos.
+> **Resumen en 30 segundos:** El 30 de enero de 1921, 178 personas presentaron la primera petición en la Dieta Imperial del Japón. Durante catorce años, el grupo de peticionarios la presentó quince veces, atravesando la fundación de la Asociación Cultural de Taiwán, el incidente de seguridad policial de 1923, la división de la línea política de 1927, y la censura y traslado a Taiwán para su publicación del _Periódico Popular de Taiwán_.[^1] [^2] En 1934, el movimiento de petición no consiguió un Parlamento de Taiwán, pero dejó un conjunto de técnicas políticas que convirtieron las contradicciones del dominio colonial en argumentos jurídicos para ser procesados repetidamente por organizaciones, periódicos y el debate público.
 
-![El grupo de peticionarios para la creación de una asamblea legislativa en Taiwán llega a Tokio en 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![Delegación de petición para el Parlamento de Taiwán llega a Tokio en 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Imagen: El grupo de peticionarios para la creación de una asamblea legislativa en Taiwán llega a Tokio en 1924, fotografiado junto a los estudiantes taiwaneses que fueron a recibirlos. Wikimedia Commons, dominio público._ [^10]
+_Imagen: La delegación de petición para el Parlamento de Taiwán llega a Tokio en 1924, posando con los estudiantes taiwaneses que vinieron a recibirla. Wikimedia Commons, dominio público._ [^10]
 
 ## No retirar la Ley Seisan: Lin Chenglu reformula el problema como una asamblea
 

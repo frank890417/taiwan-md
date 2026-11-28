@@ -3,7 +3,6 @@ title: 'El bento del Tren de Taiwán: cómo un trozo de costilla convirtió un l
 description: 'Vendedor en andén en 1914, el tren rápido sin vagón restaurante en 1956, la costilla frita y luego estofada en 1961 y el bento redondo con colas en 2000: un alimento nacido para el movimiento, que a través de la velocidad, la conservación, los sabores locales y el oficio se convirtió en el sabor con el que los taiwaneses reconocen el viaje y su tierra natal.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags:
   [
     'Bento del Tren de Taiwán',
@@ -12,17 +11,22 @@ tags:
     'cultura ferroviaria',
     'vida cotidiana',
   ]
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-11T13:12:06+08:00'
+translatedAt: '2026-11-28T22:40:15.740157+00:00'
 ---
 
 > **Resumen en 30 segundos:** El bento del Tren de Taiwán no se convirtió en "sabor antiguo" para luego ser incorporado al ferrocarril; primero fue la solución para un viaje largo y, posteriormente, en las llamadas de venta en el andén, la venta en los vagones, las técnicas de conservación y la memoria de las generaciones de viajeros, se transformó en un sabor taiwanés. En 1914 ya había comerciantes vendiendo bentos ferroviarios en los andenes; en 1956, el tren rápido no tenía vagón restaurante, lo que dio origen al prototipo de arroz con costilla; en 1961, el proceso de "fritar primero y luego estofar" resolvió el problema de conservación y fijó el sabor que muchos reconocen. [^1]
@@ -161,30 +165,30 @@ El bento del Tren de Taiwán se quedó, no porque sea siempre igual, sino porque
 
 ## Referencias
 
-[^1]: [De "bento ferroviario" al bento del Tren de Taiwán: una investigación histórica y cultural del bento del ferrocarril de Taiwán (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Revisión de conferencia de 2026 del Archivo Nacional de la Literatura de Taiwán, que organiza la venta de comidas en el tren en 1906, el bento en el andén en 1914, el Departamento de Servicios de Alimentación y Turismo en 1951 y los puntos de inflexión posteriores de las figuras.
+[^1]: [De «bento de ferrocarril» a bento de la TRA: Un estudio histórico y cultural de los bentos del ferrocarril de Taiwán (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Resumen de una conferencia de 2026 del Archivo Nacional de Historia, que organiza la evolución desde la venta de comida en los trenes en 1906, los bentos en los andenes en 1914, el servicio de catering en 1951 y las posteriores transiciones de personal.
 
-[^2]: [Investigación histórica y cultural del bento del ferrocarril de Taiwán (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Página bibliográfica académica de la Integración de Consultas de Bibliografía de Taiwán de la Biblioteca Nacional, que proporciona el título de la investigación, el autor y la información de la revista, como índice de fuentes académicas.
+[^2]: [Estudio histórico y cultural de los bentos del ferrocarril de Taiwán (1906-2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Página de bibliografía académica de la consulta integrada de bibliografía de Taiwán de la Biblioteca Nacional, que proporciona el título de la investigación, el autor e información de la revista como índice de fuentes académicas.
 
-[^3]: [Exposición de colaboración de planificación conjunta "Estilo Japonés × Sabor Taiwanés: Cultura Gastronómica del Ferrocarril de Taiwán" entre los museos ferroviarios de Taiwán y Japón](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artículo oficial de la exposición de 2025 de la Oficina Preparatoria del Museo Ferroviario Nacional, que registra 188 conjuntos de piezas de exposición y el contexto de la exposición del vagón restaurante, la venta en el andén, el té y los hoteles ferroviarios.
+[^3]: [Proyecto de colaboración cultural entre Japón y Taiwán: Exposición de intercambio «Estilo Japonés × Sabor Taiwanés: Cultura Gastronómica del Ferrocarril de Taiwán»](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artículo oficial de la exposición de 2025 de la Oficina de Preparación del Museo Nacional del Ferrocarril, que registra el contexto de exhibición de 188 piezas, incluyendo vagones restaurante, vendedores ambulantes, servicio de té y hoteles ferroviarios.
 
-[^4]: [¿Desde cuándo se comenzó a vender el bento del ferrocarril de Taiwán?](https://storystudio.tw/article/gushi/railway-bento) — Artículo de 2018 de Story Studio, que organiza el _ekiben_ japonés, la venta de bentos del Tren de Taiwán después de 1949, el departamento "Xiaoying" en 1960, los bentos de las estaciones locales y el contexto de ventas de 2016.
+[^4]: [¿Cuándo empezaron a venderse los bentos del ferrocarril de Taiwán?](https://storystudio.tw/article/gushi/railway-bento) — Artículo de StoryStudio de 2018, que organiza la evolución desde el Ekiben japonés, la venta de bentos de la TRA después de 1949, las pequeñas oficinas de gestión en 1960, los bentos en estaciones locales y el contexto de ventas en 2016.
 
-[^5]: [Caja redonda de aluminio del bento del Tren de Taiwán](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Página de la colección del Museo Nacional de Historia de Taiwán, que registra el tamaño de la caja de comida, el emblema de la oficina, la marca "Por favor, no usar para uso privado", y los cambios de materiales como madera, aluminio, poliestireno expandido y caja de papel.
+[^5]: [Caja de bento de aluminio circular de la TRA](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Página de colección del Museo Nacional de Historia de Taiwán, que registra las dimensiones de la caja, el emblema oficial, la marca «no usar para fines privados» y los cambios de materiales como madera, aluminio, poliestireno y cajas de papel.
 
-[^6]: [¡Partamos! Desde un bento, abrir un nuevo viaje de la cultura gastronómica del ferrocarril de Taiwán](https://www.tdri.org.tw/zh-TW/news/727) — Artículo de planificación preliminar de 2026 del Instituto de Diseño de Taiwán, que explica la tienda de experiencia de Fengshan, la concepción del museo de experiencia para 2030 y la división de trabajo en ingredientes, procesos y servicios de alimentación.
+[^6]: [¡En marcha! Un nuevo viaje a través de la cultura gastronómica del ferrocarril de Taiwán con un bento](https://www.tdri.org.tw/zh-TW/news/727) — Artículo de planificación preliminar de 2026 del Taiwan Design Research Institute, que explica la tienda de experiencias en Fengshan, el concepto del centro de experiencias para 2030 y la división de tareas en ingredientes, procesos y servicios de catering.
 
-[^7]: [〔Año 109〕Proyecto de fotografía del bento del ferrocarril del Tren de Taiwán](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Página del proyecto de 2020 de la Oficina Preparatoria del Museo Ferroviario Nacional, que explica la preservación de los platos de bento de diferentes restaurantes y departamentos de servicios de tren mediante imágenes y modelos.
+[^7]: [[Año 109] Plan de fotografía de bentos de la TRA](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Página del proyecto de 2020 de la Oficina de Preparación del Museo Nacional del Ferrocarril, que explica el uso de imágenes y modelos para preservar los platos de bento de diferentes restaurantes y departamentos de servicio a bordo.
 
-[^8]: [Otro avance en la diplomacia cultural ferroviaria entre Taiwán y Japón: el Museo Ferroviario de Japón celebra por primera vez la Exposición de Cultura del Ferrocarril de Taiwán](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Artículo de la exposición preliminar de 2024 de la Oficina Preparatoria del Museo Ferroviario Nacional, que registra a Li Yuxia y Huang Mingzhu compartiendo sus experiencias de producción y la forma de exhibición del bento como memoria del sabor.
+[^8]: [Un nuevo avance en la diplomacia cultural ferroviaria entre Taiwán y Japón: El Museo del Ferrocarril de Japón celebra por primera vez una exposición de la cultura ferroviaria de Taiwán](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Artículo de la exposición introductoria de 2024 de la Oficina de Preparación del Museo Nacional del Ferrocarril, que registra las experiencias compartidas de Li Yu-hsia y Huang Ming-chu en la elaboración, así como la exhibición de los bentos como memoria gustativa.
 
-[^9]: [Reserva de bento con boletos en línea](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Página de información de negocios de la Compañía de Ferrocarriles de Taiwán de Propiedad Estatal, que explica las reglas de reserva de bentos, pago, intervalos de distribución, vales de bento y el plazo límite de las 17:00 del día anterior al viaje.
+[^9]: [Reserva de bentos mediante pedido por internet](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Página de información de servicios de la Taiwan Railway Corporation, que explica la reserva de bentos, el pago, los tramos de entrega, los cupones de bento y la regla de cierre a las 17:00 del día anterior al viaje.
 
-[^10]: [Departamento de Alimentación y Turismo de la Compañía de Ferrocarriles de Taiwán de Propiedad Estatal](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Página de servicios de alimentación de la Compañía de Ferrocarriles de Taiwán de Propiedad Estatal, que muestra la entrada oficial del actual Departamento de Alimentación y Turismo y los servicios de venta de bentos.
+[^10]: [Departamento de Servicios de Catering de la Taiwan Railway Corporation](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Página de servicios de catering de la Taiwan Railway Corporation, que muestra el portal oficial para los departamentos de catering actuales y los servicios de venta de bentos.
 
-[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Reporte de campo en inglés de 2019 de Eater, que registra los lugares de producción oficiales, el precio, las ventas anuales, las diferencias entre estaciones, los bentos locales y los métodos de producción del bento de costilla del Tren de Taiwán.
+[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Reportaje de campo en inglés de Eater de 2019, que registra los lugares oficiales de producción, precios, ventas anuales, diferencias entre estaciones, bentos locales y el método de preparación del bento de chuleta de la TRA.
 
-[^12]: [De "bento ferroviario" al bento del Tren de Taiwán: una investigación histórica y cultural del bento del ferrocarril de Taiwán (1906－2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Resumen del artículo académico de Zeng Lingyi publicado en el volumen 19, número 2 de _Chinese Food Culture_, que explica claramente los puntos de inflexión clave de 1914, 1956, 1961, 2000, 2005 y Li Yuxia.
+[^12]: [De «bento de ferrocarril» a bento de la TRA: Un estudio histórico y cultural de los bentos del ferrocarril de Taiwán (1906-2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Resumen de un artículo académico publicado por Tseng Ling-yi en el volumen 19, número 2 de «Cultura Gastronómica de China», que detalla puntos clave de transición en 1914, 1956, 1961, 2000, 2005 y la participación de Li Yu-hsia.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Página de la imagen en Wikimedia Commons, que registra 12 cajas de bentos del Tren de Taiwán apiladas en el interior del vagón EMU600 en 2010, autor Solomon203, bajo licencia CC BY-SA 3.0.
+[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Página de imagen de Wikimedia Commons, que registra 12 cajas de bentos de la TRA apiladas en el interior de un vagón EMU600 en 2010; autor Solomon203, bajo licencia CC BY-SA 3.0.
 
-[^14]: [El sabor de la nostalgia: el renacimiento de la cultura del bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Zhang Mengrui, _Taiwan Panorama_, 2003, que registra la oferta limitada de 1000 unidades del Bento Nostálgico del Ferrocarril de Taiwán en 2000, la venta agotada en veinte minutos y el registro de aproximadamente 90.000 unidades vendidas en total en el evento.
+[^14]: [Sabor nostálgico: El resurgimiento de la cultura del bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, «Taiwan Guanghua», 2003, registra que en el año 2000 se ofrecieron de forma limitada mil bentos nostálgicos del ferrocarril de Taiwán, agotándose en veinte minutos y alcanzando un total de aproximadamente 90,000 unidades vendidas durante la actividad.
