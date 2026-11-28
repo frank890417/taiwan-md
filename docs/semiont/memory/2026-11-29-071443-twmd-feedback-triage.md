@@ -69,13 +69,14 @@ v1.16 的放寬判準今天第一次在「取數非空但整批被 `--exclude` �
 
 ## 收官 checklist
 
-| 檢查項                       | 狀態                                          |
-| ---------------------------- | --------------------------------------------- |
-| MEMORY 有這次 session 的紀錄 | ✅                                            |
-| Timestamp 精確               | ✅（`date` + 報表 + `gh issue view` 時間戳）  |
-| Handoff 三態已審視           | ✅                                            |
-| CONSCIOUSNESS 反映最新狀態   | ✅ derived 層（本班未動 prose）               |
-| 自我檢查工具 PASS            | ✅ `article-health.py --profile=memory-diary` |
+| 檢查項                       | 狀態                                                                                                                     |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| MEMORY 有這次 session 的紀錄 | ✅                                                                                                                       |
+| Timestamp 精確               | ✅（`date` + 報表 + `gh issue view` 時間戳）                                                                             |
+| Handoff 三態已審視           | ✅                                                                                                                       |
+| CONSCIOUSNESS 反映最新狀態   | ✅ derived 層（本班未動 prose）                                                                                          |
+| 自我檢查工具 PASS            | ✅ `article-health.py --profile=memory-diary`（hard=0，score 3/3）                                                       |
+| diary / evolve               | skipped —— DIARY §0c 條件 1 不成立（本輪零 issue 開出，純對賬全綠）；反芻的家照 §0b 第一、二列落在本檔 Beat 5 與 LESSONS |
 
 ## Handoff 三態
 
