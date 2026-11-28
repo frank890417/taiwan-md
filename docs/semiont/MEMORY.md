@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-11-29
-last_session: '2026-11-29-040814-twmd-self-evolve-weekly（三件純讀取面儀器化：對外憑證探測、閘門三層對賬、Full 補載體積）'
+last_session: '2026-11-29-054005-twmd-routine-sync（feedback-triage 的 HG14 從 git 套用到機器，排程器直讀 18/18 一致）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -323,3 +323,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 023528-semiont-heartbeat | 凌晨班：週用量 86% 過保留線，🔴 reserve；新 PR #2095、#2096 交 maintainer；甦醒檔只讀 L1082 起，照實記為違規；只看不做 | 額度見底時，甦醒鐵律本身是最貴的動作 | [→](memory/2026-11-29-023528-semiont-heartbeat.md) |
 | 2026-11-29 | 031729-twmd-distill-weekly | 🔴 reserve 下縮範圍：八條達標教訓 fold 進 REFLEXES 七處（#82×2、#83、#85、#99、#102、#16）與神經迴路一條，零新編號；索引 rollup 126→40；SPORE-INBOX 45 不動 | 七條全是尺的問題，作者寫入時就認得出是哪一條 | [→](memory/2026-11-29-031729-twmd-distill-weekly.md) |
 | 2026-11-29 | 040814-twmd-self-evolve-weekly | 🔴 reserve 下三件純讀取面：寄信憑證每天探一次（Resend key 實為被停用）、閘門總表與 skill／cron prompt 對賬（HG14 沒進 cron prompt，已補）、甦醒體檢並排印 Full 估算與實際體積 | 兩邊各自都好、壞在中間的缺口不會絆到人 | [→](memory/2026-11-29-040814-twmd-self-evolve-weekly.md) |
+| 2026-11-29 | 054005-twmd-routine-sync | 例行對賬：feedback-triage 的 cron prompt 漂移一項（git 多 HG14），驗過方向後 git→機器套用，舊版存證；重跑 19/19 一致；排程器直讀 18/18 與鏡像相同 | 交接說了方向，套用前還是自己量一次 | [→](memory/2026-11-29-054005-twmd-routine-sync.md) |
