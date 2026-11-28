@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-13T17:52:07+08:00'
+translatedAt: '2026-11-28T20:54:31.424935+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im Januar 2007 nahm die Taiwan High Speed Rail mit dem kommerziellen Betrieb zwischen Banqiao und Zuoying ihren Dienst auf; im März desselben Jahres folgte die volle Strecke Taipeh–Kaohsiung, wodurch der 345 Kilometer lange westliche Korridor zu einer täglichen Hin- und Rückreisemöglichkeit wurde. Ihre Kehrseite sind BOT, verfehlte Fahrgastprognosen und finanzieller Druck: Die Hochbahn verkürzte die Zeit zwischen den Städten, beseitigte aber nicht automatisch die Distanz zwischen Bahnhöfen und Stadtzentren; ob sich um die Stationen neues Leben entwickelt, hängt weiterhin von Anschlüssen, Land und der Verbindung ins Zentrum ab.[^1] [^2] [^3]
