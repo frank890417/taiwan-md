@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T02:11:45.361049+00:00'
+translatedAt: '2026-11-28T22:45:44.261489+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Im Jahr 2020 fiel die erste grüne Metro-Linie in Taichung am sechsten Tag des Probebetriebs wegen eines Ausfalls der Verbindungsgelenke aus. Erst im Folgejahr wurde sie offiziell eröffnet. Die 16,7 km lange Hochbahnlinie verbindet Beitun, Wenxin Road und den HSR Taichung Bahnhof und bringt eine Stadt, die lange auf Busse, Motorräder und Autos angewiesen war, in das Zeitalter der Schiene, in dem Umsteigen, Sicherheit und Fußgängerverkehr diskutiert werden müssen. Was sie wirklich verändert hat, ist nicht nur, wo die Menschen einsteigen, sondern wie Taichung begann, seine Distanzen neu zu definieren – mit „nächster Halt“.

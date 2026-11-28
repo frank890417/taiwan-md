@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T09:26:36+08:00'
+translatedAt: '2026-11-28T22:39:15.537417+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Der Lin An Tai Altbau befand sich ursprünglich in Da'an und wurde 1977 wegen des Ausbaus der Dunhua-Nan-Straße abgerissen. Er wurde an Zwischenstandorten wie dem Lagerhaus in Anhe-Road und unter der Überführung der Heping-West-Straße gesammelt und schließlich im Binhai Park wieder aufgebaut. Er bewahrt materielle Beweise für das Qing-Dynastie-Migrationshaus und den Minnan-Hof, aber er hinterlässt auch die Probleme der Umsiedlungserhaltung, die nicht vollständig mitgenommen werden konnten – nämlich die ursprüngliche Landschaft und Lebensweise.

@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-15T06:51:35+08:00'
+translatedAt: '2026-11-28T22:18:49.730971+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Wenn man heute über Ananas spricht, denken viele zuerst an Ananaskekse oder Goldenen Ananas. Doch in der langen Zeit nach dem Krieg war ein Glas mit Zuckerwasser die wahre Devisengeneratorin für Taiwan. 1902 entstand die erste Ananassendosenfabrik in Fengshan, Kaohsiung; 1969 erreichte der gesamte Export 4,43 Millionen Dosen. Später verlor diese Industrie gegen billigere Arbeitskräfte in Südostasien und den lokalen Frischmarkt Taiwans. Was blieb, war keine bloße Nostalgie, sondern ein Weg von der Landwirtschaft über die Arbeiterinnen, die Produktionslinien bis zum Weltmarkt. [^1] [^2] [^6]

@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-04T23:59:33.118599+00:00'
+translatedAt: '2026-11-28T22:10:25.202755+00:00'
 ---
 
-1. Januar 1921 reichten 178 Personen – darunter Lin Hsien-tang, Yeh Rong-chong und taiwanische Studenten aus Tokio – die erste Petition für die Einrichtung eines taiwanesischen Parlaments beim japanischen Kaiserreich ein.[^1] Dieses Dokument wurde insgesamt fünfzehnmal eingereicht; die Bewegung wurde erst am 2. September 1934 offiziell eingestellt.[^2] Sie führte nicht zur Gründung eines taiwanischen Parlaments, aber sie trug die Frage „Wer kann die Taiwanesen repräsentieren?“ aus dem Arbeitszimmer und den Studentenwohnheimen in das Zentrum der imperialen Institutionen.
+Am 30. Januar 1921 reichten Lin Hsien-tang, Ye Rongzhong und 178 taiwanesische Studenten in Tokio die erste Petition für die Einrichtung eines taiwanesischen Parlaments beim japanischen Reichstag ein.[^1] Dieses Dokument wurde in der Folge fünfzehn Mal eingereicht, und die Bewegung dauerte bis zum 2. September 1934, als beschlossen wurde, sie einzustellen.[^2] Sie brachte kein taiwanesisches Parlament hervor, doch sie trug die Frage „Wer kann die Taiwanesen vertreten?“ aus Arbeitszimmern und Studentenwohnheimen bis in das institutionelle Zentrum des Kaiserreichs.
 
-> **Zusammenfassung in 30 Sekunden:** Am 30. Januar 1921 reichten 178 Personen die erste Petition beim japanischen Kaiserreich ein. Über vierzehn Jahre hinweg wurden fünfzehn Petitionen eingereicht, wobei die Gründung der Taiwan Kulturvereinigung, das Polizeievent von 1923, die politische Spaltung von 1927 und die Zensur sowie die Veröffentlichung durch die _Taiwan Minbao_ eine Rolle spielten.[^1] [^2] Im Jahr 1934 führte die Petitionenbewegung zwar nicht zur Gründung eines taiwanischen Parlaments, aber sie hinterließ ein politisches Vokabular, das die Widersprüche der kolonialen Herrschaft als Rechtstheorie verhandelte und an Organisationen, Presse und öffentliche Debatten weitergab.
+> **30-Sekunden-Übersicht:** Am 30. Januar 1921 reichten 178 Personen die erste Petition beim japanischen Reichstag ein. Über vierzehn Jahre hinweg legte die Petitionsdelegation insgesamt fünfzehn Petitionen vor, wobei sie die Gründung der Taiwanischen Kulturvereinigung, den Chikei-Vorfall von 1923, die politische Spaltung von 1927 sowie die Zensur und die Verlegung der „Taiwan Minpao“ nach Taiwan erlebte.[^1] [^2] 1934 erreichte die Petitionsbewegung kein taiwanesisches Parlament, doch sie hinterließ eine politische Technik, die die Widersprüche der Kolonialherrschaft in Rechtslogik fasste und sie Organisationen, Zeitungen und öffentlichen Diskussionen zur wiederholten Bearbeitung übergab.
 
-![Petitionengruppe für das taiwanesische Parlament 1924 in Tokio](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![1924 年臺灣議會請願團抵達東京](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Bild: Die Petitionengruppe für das taiwanische Parlament in Tokio im Jahr 1924, posierend mit den dort anwesenden taiwanischen Studenten. Wikimedia Commons, Public Domain._ [^10]
+_Bild: Die taiwanesische Parlamentspetitionsdelegation bei ihrer Ankunft in Tokio 1924, gemeinsam mit den sie begrüßenden taiwanesischen Studenten. Wikimedia Commons, Public domain._ [^10]
 
 ## Zuerst nicht die Sechs-Drei-Gesetzgebung aufheben: Lin Cheng-lu formte das Problem neu
 
