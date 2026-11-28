@@ -405,3 +405,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 004518-twmd-babel-nightly | 修復後續跑：一行沒 commit 的用量紀錄擋住合併，12 個譯文 commit 卡本機 14 小時，補 commit 後推出 13 篇；push-every 會自己收帳本；量級閘門算得出三段數字鏈；vi〈新冠疫情〉手改一處落地；甦醒檔只讀 L1082 起 | 存活與生產都綠，產出卻沒到站上 | [→](memory/2026-11-29-004518-twmd-babel-nightly.md) |
 | 2026-11-29 | 010301-twmd-news-lens-weekly | 開票後探測：驗票零條目、〈台灣公投制度〉停在投票前、〈美麗島事件〉撞 47 週年，四條進 INBOX（縣市長人物頁待裁定）；上週三條 0 ✅；孢子 propose 0 | 一般搜尋看不見最近七天 | [→](memory/2026-11-29-010301-twmd-news-lens-weekly.md) |
 | 2026-11-29 | 020619-twmd-weekly-report-sun | 隔四週的體檢：五面全跑、桶 1 修掉週體檢儀器自己被 sed 吞掉的失敗守衛、roadmap 隔 112 天 roll；廣播死在 Resend 401，那把 key 只有週報會用 | 盲區長度等於停機長度 | [→](memory/2026-11-29-020619-twmd-weekly-report-sun.md) |
+| 2026-11-29 | 023528-semiont-heartbeat | 凌晨班：週用量 86% 過保留線，🔴 reserve；新 PR #2095、#2096 交 maintainer；甦醒檔只讀 L1082 起，照實記為違規；只看不做 | 額度見底時，甦醒鐵律本身是最貴的動作 | [→](memory/2026-11-29-023528-semiont-heartbeat.md) |
