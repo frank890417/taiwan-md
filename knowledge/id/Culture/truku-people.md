@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-12T19:57:13+08:00'
+translatedAt: '2026-11-28T21:59:00.761461+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Tahun 2004, suku Truku menjadi suku adat ke-12 yang diakui resmi di Taiwan. Namun nama ini tidak baru lahir pada tahun itu. Pasca Perang Truku 1914, kampung-gunung terpaksa pindah ke kaki gunung, ingatan kolektif suku kemudian disambung lewat lisan tetua, jejak langkah anggota, dan gerakan pengakuan nama perlahan-lahan. Huang Chang-xing (黃長興) dari usia 65 hingga 75 tahun, bersama warga suku menemukan lebih dari 300 lokasi kampung lama: pengakuan nama mengembalikan sebutan, berjalan kembali ke hutan lah yang mengubah sebutan itu jadi kehidupan.
+> **Ringkasan 30 Detik:** Pada tahun 2004, suku Truku menjadi suku masyarakat adat ke-12 yang diakui secara resmi oleh pemerintah Taiwan. Namun, nama ini tidak lahir pada tahun tersebut. Setelah Perang Truku pada tahun 1914, suku-suku di pegunungan dalam terpaksa bermigrasi ke kaki gunung, dan memori etnis mereka perlahan-lahan dipulihkan melalui penuturan lisan para tetua, penelusuran oleh anggota suku, serta gerakan pengakuan nama resmi. Huang Chang-xing menempuh perjalanan dari usia 65 hingga 75 tahun, bersama anggota suku lainnya menemukan lebih dari 300 lokasi bekas pemukiman suku: pengakuan nama resmi adalah tentang mengambil kembali sebutan mereka, namun kembali ke hutanlah yang mengubah sebutan tersebut menjadi sebuah cara hidup.
 
-![1910 Para Perwakilan Kampung Truku Bertemu Perwakilan Pemerintah Jepang](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_1910 Para Perwakilan Kampung Truku Bertemu Perwakilan Pemerintah Jepang. Penulis tidak diketahui. Wikimedia Commons, domain publik._
+![Tokoh perwakilan berbagai komunitas Truku bertemu dengan perwakilan pemerintah Jepang pada tahun 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Tokoh perwakilan berbagai komunitas Truku bertemu dengan perwakilan pemerintah Jepang pada tahun 1910. Penulis tidak diketahui. Wikimedia Commons, domain publik._
 
 ## Huang Chang-xing Membentangkan Peta di Jalan Gunung
 
@@ -169,20 +173,20 @@ Penetapan administrasi 2004 adalah tanggal jelas, bukan titik akhir cerita. Saat
 
 ## Referensi
 
-[^1]: [CNA: Tetua Truku Huang Chang-xing Puluhan Tahun Jelajah Hutan, Catat Jejak Migrasi Suku](https://www.cna.com.tw/news/acul/202408310089.aspx) — Liputan budaya CNA 2024, wawancara tetua suku Truku Huang Chang-xing, mencatat survei wilayah tradisional, penelitian migrasi, pelatihan pemuda, dan lebih 300 lokasi kampung lama.
+[^1]: [CNA: Tetua Suku Taroko Huang Chang-hsing Telah Menjelajahi Hutan Selama Puluhan Tahun, Mencatat Jejak Migrasi Anggota Sukunya](https://www.cna.com.tw/news/acul/202408310089.aspx) — Laporan budaya CNA tahun 2024, mewawancarai tetua suku Taroko Huang Chang-hsing, mencatat penelusuran wilayah tradisionalnya, penelitian migrasi, pelatihan pemuda, dan lebih dari 300 lokasi bekas pemukiman suku.
 
-[^2]: [Jaringan Budaya Pengetahuan Masyarakat Adat Taiwan: Migrasi Sejarah — Suku Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Artikel sejarah suku yang dikelola Komisi Urusan Masyarakat Adat Pemerintah Kota Taipei, merangkum Truwan, migrasi timur ke Hualien, sebaran kampung, dan migrasi pasca kejadian 1914.
+[^2]: [Jaringan Pengetahuan Budaya Masyarakat Adat Taiwan: Migrasi Sejarah — Suku Taroko](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Artikel sejarah etnis yang dipelihara oleh Komite Urusan Masyarakat Adat Pemerintah Kota Taipei, merangkum tentang Dewuban, migrasi ke arah timur ke Hualien, distribusi suku, dan migrasi setelah peristiwa tahun 1914.
 
-[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Halaman perkenalan suku bahasa Inggris Komisi Masyarakat Adat, memuat pengakuan resmi 2004, statistik populasi 2020, serta informasi budaya tenun, tato wajah, leluhur, dan gaya.
+[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Halaman pengenalan etnis dalam bahasa Inggris dari Council of Indigenous Peoples, mencantumkan pengakuan resmi pada tahun 2004, statistik penduduk tahun 2020, serta informasi budaya seperti tenun, tato wajah, leluhur, dan gaya.
 
-[^4]: [Arsip Budaya Nasional: Gerakan Pengakuan Nama Suku Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Arsip video wawancara Pulau Cerita Taiwan Kementerian Budaya, memuat penjelasan Teyra Yudaw tentang gerakan pengakuan nama, 12 tahun kesadaran internal, dan pekerjaan sejarah lisan.
+[^4]: [National Cultural Memory Bank: Gerakan Penamaan Kembali Suku Taroko](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Data audio-visual wawancara yang diarsipkan oleh Taiwan Story Island dari Kementerian Kebudayaan, memuat penjelasan Teyra Yudaw mengenai gerakan penamaan kembali, kesadaran etnis dalam suku selama 12 tahun pertama, dan kerja sejarah lisan.
 
-[^5]: [Pustaka Hua Yi Online: Imaginasi Etnis dan/atau Revitalisasi Etnis — Makna dan Dilema Gerakan Pemisahan/Pengakuan Nama Suku Truku](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Abstrak artikel akademik Zhao Zhong-qi (趙中麒) 2004, membahas sejarah klasifikasi suku Truku masuk Atayal, gerakan pengakuan nama, dan persoalan nama pasca pengakuan.
+[^5]: [Airiti Library: Imajinasi Etnis dan/atau Kebangkitan Etnis — Makna dan Dilema Gerakan Separasi/Penamaan Kembali Suku Taroko](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Abstrak artikel akademis Zhao Zhong-qi tahun 2004, membahas sejarah klasifikasi suku Taroko ke dalam suku Atayal, gerakan penamaan kembali, serta kontroversi nama setelah penamaan kembali.
 
-[^6]: [Dokumen Masyarakat Adat: Melihat Nilai Tradisional Suku Truku Menghadapi Pemerintahan Kolonial dari Perang Anti-Jepang](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Artikel majalah elektronik dokumen Komisi Masyarakat Adat, menganalisis waktu, skala militer perang 1914, dan tabrakan nilai hidup suku Truku dengan kedaulatan Jepang.
+[^6]: [Dokumen Masyarakat Adat: Melihat Nilai Tradisional Menghadapi Pemerintahan Kolonial Melalui Perang Suku Taroko Terhadap Jepang](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Artikel jurnal elektronik dari Council of Indigenous Peoples, menganalisis waktu, skala militer pertempuran tahun 1914, serta konflik antara nilai kehidupan suku Taroko dengan hak pemerintahan Jepang.
 
-[^7]: [Ensiklopedia Masyarakat Adat Taiwan: Perang Truku](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entri basis data penelitian sejarah dan budaya masyarakat adat, merangkum 1914 pasukan timur-barat, garis pertahanan, jumlah kampung, dan senjata disita pasca perang.
+[^7]: [Ensiklopedi Masyarakat Adat Taiwan: Pertempuran Taroko](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entri dari basis data penelitian sejarah dan budaya masyarakat adat, merangkum sumber sejarah seperti dua jalur pasukan timur dan barat pada tahun 1914, garis pertahanan (隘勇線), jumlah suku, serta penyitaan senjata setelah perang.
 
-[^8]: [Jaringan Tema Taman Nasional Taiwan: Budaya Berburu dan Seni Tempa Pisau Suku Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Artikel Taman Nasional, memperkenalkan musim buru, aturan kawasan, kerja sama kelompok, fungsi pisau, dan ucapan asli pembuat pisau Xu You-xiang.
+[^8]: [Situs Tematik Taman Nasional Taiwan: Budaya Berburu dan Seni Penempaan Pisau Suku Taroko](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Artikel tematik taman nasional, memperkenalkan musim berburu, peraturan wilayah berburu, kerja sama kelompok, kegunaan alat potong, serta kutipan langsung dari pembuat pisau Xu You-xiang.
 
-[^9]: [Komisi Masyarakat Adat: Suku Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Artikel perkenalan suku bahasa Cina, merangkum konsentrasi utama, gaya, tenun tminun, tato wajah, pertanian, rumah, kulintang, dan genggam.
+[^9]: [Council of Indigenous Peoples: Suku Taroko](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Artikel pengenalan etnis dalam bahasa Mandarin, merangkum data budaya seperti tempat tinggal utama, gaya, tminun (tenun), tato wajah, pertanian, rumah adat, xylophone, dan jew's harp.

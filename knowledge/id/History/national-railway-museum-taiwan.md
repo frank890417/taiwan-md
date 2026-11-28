@@ -1,38 +1,42 @@
 ---
-title: 'Museum Kereta Api Nasional: Bagaimana Sebuah Pabrik yang Hanya Bekerja untuk Operasional Kereta Api Dikembalikan ke Kota'
-description: 'Didirikan pada 1930, dibuka pada 1935, Bengkel Taipei (臺北機廠) pernah bertanggung jawab atas perawatan, perakitan, dan pemeliharaan gerbong kereta api Taiwan. Setelah pindah pada 2012, lahan industri seluas hampir 17 hektar ini tidak hilang, ditetapkan sebagai cagar budaya nasional pada 2015, dan dibuka sebagai tahap pertama Museum Kereta Api Nasional pada 2025. Yang tersimpan di sini bukan hanya kereta api, melainkan bagaimana pekerja membuat sebuah pulau bergerak.'
+title: 'Museum Kereta Api Nasional: Bagaimana Sebuah Pabrik yang Hanya Bekerja untuk Operasi Kereta Api Dikembalikan kepada Kota'
+description: 'Bengkel Taipei, yang didirikan pada tahun 1930 dan mulai beroperasi pada tahun 1935, pernah bertanggung jawab atas perbaikan, perakitan, dan pemeliharaan kendaraan kereta api Taiwan. Setelah pindah pada tahun 2012, kawasan industri seluas hampir 17 hektar ini tidak menghilang; seluruh area ditetapkan sebagai monumen nasional pada tahun 2015, dan pada tahun 2025 dibuka sebagai tahap pertama Museum Kereta Api Nasional. Yang dilestarikannya bukan sekadar kereta api, melainkan bagaimana para pekerja membuat sebuah pulau bergerak.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
     'Museum Kereta Api Nasional',
     'Bengkel Taipei',
-    'kereta api',
-    'warisan industri',
-    'aset budaya',
+    'Kereta Api',
+    'Warisan Industri',
+    'Aset Budaya',
   ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-05T13:14:02+08:00'
+translatedAt: '2026-11-28T21:11:37.667260+00:00'
 ---
 
-> **Ringkasan 30 detik:** Didirikan pada 1930, dibuka pada 1935, Bengkel Taipei (臺北機廠) pernah bertanggung jawab atas perawatan, perakitan, dan pemeliharaan gerbong kereta api Taiwan. Setelah 2012, kereta api pindah, namun lahan industri seluas hampir 17 hektar ini tidak ikut lenyap. Pada 2015 seluruh kawasan ditetapkan sebagai cagar budaya nasional, pada 2025 dibuka sebagai tahap pertama Museum Kereta Api Nasional. Yang ingin dilihat di sini bukan hanya lokomotif tua, melainkan bagaimana pabrik, alat, kamar mandi, dan teknologi buruh bersama-sama menyimpan memori pergerakan sebuah pulau.
+> **Ringkasan 30 Detik:** Didirikan pada tahun 1930 dan mulai beroperasi pada tahun 1935, Bengkel Taipei pernah bertanggung jawab atas pemeliharaan, perakitan, dan perawatan kendaraan kereta api di Taiwan. Setelah tahun 2012, kereta-kereta telah dipindahkan, namun kawasan industri seluas hampir 17 hektar ini tidak ikut menghilang. Pada tahun 2015, seluruh area ditetapkan sebagai Cagar Budaya Nasional, dan pada tahun 2025, dibuka sebagai tahap pertama Museum Kereta Api Nasional. Yang dapat dilihat di sini bukan sekadar kereta api tua, melainkan bagaimana bangunan pabrik, peralatan, pemandian umum, dan keterampilan kerja bersatu untuk melestarikan memori mobilitas sebuah pulau.
 
-1930, Bengkel Kereta Api Taipei mulai dibangun di area Songshan. 1935 resmi dibuka. Bangunan ini tidak dirancang untuk penonton, melainkan sebuah pabrik yang ada agar kereta api bisa tepat waktu kembali ke rel. Saat itu area pabrik berfokus pada perawatan, perakitan, pemeliharaan, dan perbaikan, kemudian menjadi salah satu pabrik perbaikan gerbong kereta api terbesar dan tertua yang masih ada di Taiwan. [^1]
+Pada tahun 1930, pembangunan Bengkel Kereta Api Taipei dimulai di area Songshan. Fasilitas ini resmi beroperasi pada tahun 1935. Ini bukanlah bangunan yang dirancang untuk penonton, melainkan sebuah pabrik yang ada agar kereta api dapat kembali ke rel tepat waktu. Pada masa itu, inti dari kawasan bengkel ini adalah pemeliharaan, perakitan, perawatan, dan perbaikan, yang kemudian menjadi salah satu bengkel perbaikan kendaraan kereta api terbesar dan tertua yang masih ada di Taiwan. [^1]
 
-Setelah 2012, Bengkel Taipei bertahap keluar dari tugas asalnya, halaman sejarah resmi berbahasa Inggris mencatat pemindahan selesai akhir 2013. Peneliti memahami pemindahan ini dalam konteks modernisasi Kereta Api Taiwan (台鐵) dan pembukaan Depot Gerbong Fugang (富岡車輛基地). [^2] Kereta api pergi, meninggalkan lahan industri seluas hampir 17 hektar, serta bekas aus, noda minyak, rel, mesin, dan fasilitas kehidupan dari puluhan tahun kerja. [^3]
+Setelah tahun 2012, Bengkel Taipei secara bertahap menghentikan tugas-tugas lamanya; halaman sejarah resmi dalam bahasa Inggris mencatat bahwa pemindahan selesai pada akhir tahun 2013. Para peneliti memahami pemindahan ini dalam konteks modernisasi TRA (Taiwan Railways Administration) dan pengoperasian Depo Kendaraan Fuguang. [^2] Kereta api telah pergi, meninggalkan sebuah kawasan industri seluas hampir 17 hektar, serta bekas keausan, noda minyak, rel, mesin, dan fasilitas kehidupan yang ditinggalkan oleh puluhan tahun kerja keras. [^3]
 
-> 📝 **Catatan Kurator:** Yang paling mudah dilihat di museum kereta api adalah lokomotif, yang paling mudah dilupakan adalah orang-orang yang membuat lokomotif bisa beroperasi. Bengkel Taipei membalik urutan pandang: lihat bengkel dulu, baru mengerti kereta api.
+> 📝 **Catatan Kurator:** Hal yang paling mudah dilihat di museum kereta api adalah lokomotifnya, namun hal yang paling mudah dilupakan adalah orang-orang yang membuat lokomotif tersebut dapat beroperasi. Bengkel Taipei membalikkan urutan pengamatan: lihatlah pabriknya terlebih dahulu, baru kemudian pahami keretanya.
 
 ## Bukan Memasukkan Kereta Api ke Vitrin
 

@@ -17,12 +17,16 @@ featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
 researchReport: 'reports/research/2026-08/台灣手語.md'
+image: '/article-images/culture/sign-language-teaching-taipei-2007.webp'
+imageCredit: 'Rico Shen / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007TaipeiOlympicDayRun_Deaflympics2009_SignLanguage.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/台灣手語.md'
-sourceCommitSha: '88c8f03b3'
-sourceContentHash: 'sha256:01678a90a6beb87a'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b51109d5c425b6fe'
 sourceBodyHash: 'sha256:4eaa3ae985aa0bf5'
-translatedAt: '2026-09-12T11:18:05+08:00'
+translatedAt: '2026-11-28T21:23:31.491796+00:00'
 ---
 
 # Bahasa Isyarat Taiwan: Dari Bahasa Komunitas Sekolah Pendidikan Khusus, Menjadi Bahasa Nasional yang Diakonui Secara Hukum
@@ -113,38 +117,38 @@ Ranah pendidikan sudah mulai muncul upaya sistematis. Pelatihan yang diliput Kem
 
 Alat yang dicantumkan kebijakan bahasa nasional juga tunjuk, revitalisasi bahasa bukan cuma tambah jam pelajaran. Butuh survei dan basis data serentak, biar peneliti dan komunitas tahu bahasa dipakai di mana; butuh jaminan akses pra-sekolah, cegah anak lewati masa tumbuh awal tanpa rangsangan bahasa lengkap; butuh bahan ajar, guru, dan kurikulum, biar bahasa tak terkunci di ranah pendidikan khusus tunggal; butuh referensi penulisan, metode input digital, pembelajaran daring, dan pelatihan penerjemah, biar Bahasa Isyarat Taiwan bisa masuk lingkungan administrasi dan informasi modern[^7]. Pekerjaan ini saling kait: tak ada korpus, bahan ajar susah di-update; tak ada guru, kurikulum susah turun; tak ada alat digital, bahasa susah terlihat di pesan sehari-hari.
 
-## Bahasa Isyarat Taiwan Selanjutnya Mau Dipakai Siapa?
+## Siapa yang akan menggunakan Bahasa Isyarat Taiwan selanjutnya?
 
-![Pertunjukan bahasa isyarat di pemanasan naik menara Taipei 101 2007, menunjukan Bahasa Isyarat Taiwan juga bisa jadi bagian pertunjukan, olahraga, dan budaya kelompok.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
+![Pertunjukan bahasa isyarat dalam kegiatan pemanasan lomba mendaki Taipei 101 tahun 2007, menunjukkan bahwa Bahasa Isyarat Taiwan juga dapat menjadi bagian dari pertunjukan, olahraga, dan budaya komunitas.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
 
-_Gambar: Rico Shen/Wikimedia Commons, CC BY-SA 4.0、3.0、2.5 Generic、2.0 Generic atau 1.0 Generic; [halaman gambar](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [info lisensi](https://creativecommons.org/licenses/by-sa/4.0/). Gambar tidak dimodifikasi._
+_Gambar: Rico Shen／Wikimedia Commons, CC BY-SA 4.0, 3.0, 2.5 Generic, 2.0 Generic, atau 1.0 Generic; [halaman gambar](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [informasi lisensi](https://creativecommons.org/licenses/by-sa/4.0/). Gambar tidak dimodifikasi._
 
-Arti foto ini bukan ngehias Bahasa Isyarat Taiwan jadi acara pertunjukan, tapi ngingetin: budaya tuli bukan cuma sisi "butuh dibantu". Bahasa isyarat bisa jadi pelajaran bahasa, penerjemahan publik, juga bisa jadi pertunjukan, acara olahraga, pertemuan komunitas, dan penciptaan. Kalau budaya cuma naruh tuli di posisi dilayani, Bahasa Isyarat Taiwan tetap disempit. Kalau tuli bisa jadi penampil, penyelenggara, dan produsen pengetahuan pakai bahasa sendiri, ruang publik benar-benar tambah satu cara ekspresi selain suara.
+Makna foto ini tidak terletak pada menjadikan Bahasa Isyarat Taiwan sebagai hiasan acara, melainkan mengingatkan kita: budaya tuli bukan hanya memiliki sisi "yang perlu dibantu". Bahasa isyarat bisa berupa pelajaran bahasa, terjemahan publik, serta pertunjukan, acara olahraga, pertemuan komunitas, dan kreasi. Ketika kegiatan budaya hanya menempatkan orang tuli sebagai pihak yang dilayani, Bahasa Isyarat Taiwan tetap tersempit. Ketika orang tuli dapat menjadi penampil, penyelenggara, dan produsen pengetahuan dengan bahasa mereka sendiri, ruang publik benar-benar menambah satu cara mengekspresikan diri di luar suara.
 
-Kalau Bahasa Isyarat Taiwan cuma dipakai tuli, lalu diterjemahin oleh segelintir juru bahasa di momen krusial, status hukumnya tetap nongol di kertas. Bukan karena tiap pendengar wajib lancar, tapi karena hak bahasa butuh pintu masuk berlapis: anak tuli harus bisa akses dini bahasa lengkap, orang tua harus punya dukungan belajar terjangkau, guru harus bisa mengajar pakai Bahasa Isyarat Taiwan, medis dan layanan publik harus bisa sediakan komunikasi langsung atau andalan, masyarakat luas juga harus tahu yang dihadapi bukan "orang yang tidak bisa bicara", tapi orang yang pakai bahasa berbeda.
+Jika Bahasa Isyarat Taiwan hanya digunakan oleh orang tuli, dan hanya diterjemahkan oleh sedikit juru bahasa pada momen krusial, status hukumnya akan tetap hanya di kertas. Bukan karena setiap orang pendengar harus belajar hingga fasih, melainkan karena hak bahasa memerlukan pintu masuk berjenjang: anak tuli harus bisa mengakses bahasa lengkap sejak dini, orang tua butuh dukungan belajar yang terjangkau, guru harus bisa mengajar dengan Bahasa Isyarat Taiwan, layanan kesehatan dan publik harus menyediakan komunikasi langsung atau andalan, dan masyarakat umum juga harus tahu bahwa mereka berhadapan bukan dengan "orang yang tidak bisa bicara", melainkan dengan orang yang menggunakan bahasa berbeda.
 
-Tempat paling kuat cerita Bahasa Isyarat Taiwan, justru bukan ia akhirnya dinamai bahasa nasional oleh pemerintah, tapi ia sudah hidup lama sebelum dinamai. Dua sekolah awal mengumpulkan anak tersebar jadi komunitas; dialek utara-selatan simpan perbedaan jaringan pendidikan; kontak bahasa pasca-perang tinggalkan kosakata baru; peneliti, guru, dan komunitas tuli lagi nyusun jadi bahasa yang bisa dipelajari, dicatat, dan diwariskan.
+Kekuatan cerita Bahasa Isyarat Taiwan justru tidak terletak pada akhirnya diberi nama sebagai bahasa nasional oleh pemerintah, melainkan pada fakta bahwa ia sudah hidup lama sebelum dinamai. Dua sekolah awal mengumpulkan anak-anak yang tersebar menjadi komunitas; dialek utara-selatan mempertahankan perbedaan jaringan pendidikan; kontak bahasa pasca perang meninggalkan kosakata baru; peneliti, guru, dan komunitas tuli kemudian menyusunnnya menjadi bahasa yang dapat dipelajari, dicatat, dan diwariskan.
 
-Jadi, 2019 bukan titik awal Bahasa Isyarat Taiwan, tapi pengakuan publik yang terlambat. Titik akhir nyata juga bukan cuma konferensi pers tambah satu juru bahasa. Ketika Bahasa Isyarat Taiwan bisa hadir di keluarga dan sekolah seorang anak tuli, sebelum dia dipaksa menunggu "dewasa baru belajar bahasa". Ketika lembaga publik tak perlu nunggu peristiwa besar baru ingat keadilan informasi. Ketika penelitian dan bahan ajar tak lagi cuma pandang tuli sebagai objek dilayani, tapi akui mereka sebagai penutur, pengajar, dan produsen pengetahuan—baru saat itu, "sama-sama setara" di dalam undang-undang jadi hidup dari pasal.
+Oleh karena itu, tahun 2019 bukan titik awal Bahasa Isyarat Taiwan, melainkan pengakuan publik yang terlambat. Titik akhir yang sebenarnya bukan sekadar ada juru bahasa di samping konferensi pers. Ketika Bahasa Isyarat Taiwan hadir di keluarga dan sekolah seorang anak tuli sebelum ia dipaksa menunggu "belajar bahasa saat dewasa". Ketika lembaga publik tidak perlu menunggu peristiwa besar baru mengingat kesetaraan informasi. Ketika penelitian dan bahan ajar tidak lagi hanya memperlakukan orang tuli sebagai objek pelayanan, tetapi mengakui mereka sebagai pengguna bahasa, guru, dan produsen pengetahuan—baru saat itulah "kesetaraan mutlak" dalam hukum berubah dari pasal menjadi kehidupan nyata.
 
-Bahasa Isyarat Taiwan bukan Taiwan yang sunyi. Ia cuma sampai ke kita lewat mata. Dan apakah sebuah masyarakat benar-benar mendengar, tergantung mau tidaknya ia mengarahkan sistemnya ke arah itu.
+Bahasa Isyarat Taiwan bukan Taiwan yang sunyi. Ia hanya menjangkau kita melalui mata. Dan apakah sebuah masyarakat benar-benar mendengar, bergantung pada apakah ia mau mengarahkan sistemnya ke arah itu.
 
-[^1]: [Pengenalan Bahasa Isyarat Taiwan](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — Situs penelitian Bahasa Isyarat Taiwan Universitas Nasional Chung Cheng, menjelaskan saluran visual-gerak bahasa isyarat, sifat bahasa alami, komunitas tuli, dan sejarah singkat Bahasa Isyarat Taiwan.
+[^1]: [Pengantar Bahasa Isyarat Taiwan](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — Situs web terkait penelitian Bahasa Isyarat Taiwan Universitas Nasional Chung Cheng, menjelaskan saluran visual-gerak bahasa isyarat, sifat bahasa alami, komunitas tuli, dan sejarah singkat Bahasa Isyarat Taiwan.
 
-[^2]: [Status Bahasa Isyarat Taiwan dalam Kebijakan Bahasa Taiwan Saat Ini](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — Artikel kebijakan bahasa karya Jane Tsay, menjelaskan tata bahasa Bahasa Isyarat Taiwan, kontak bahasa anak tuli, kuesioner 2020, dan kebijakan pendidikan pasca-UU 2019.
+[^2]: [Status Bahasa Isyarat Taiwan dalam Kebijakan Bahasa Taiwan Saat Ini](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — Artikel kebijakan bahasa karya Jane Tsay, menjelaskan tata bahasa Bahasa Isyarat Taiwan, kontak bahasa anak tuli, kuesioner 2020, dan kebijakan pendidikan pasca undang-undang 2019.
 
-[^3]: [Penelitian Bahasa Isyarat Taiwan: Tinjauan Sejarah](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — Tinjauan sejarah Wayne H. Smith dari Lembaga Penelitian Linguistik Akademia Sinica, merangkum asal sekolah Bahasa Isyarat Taiwan, dialek utara-selatan, kontak bahasa pasca-perang, dan sejarah penelitian.
+[^3]: [Penelitian Bahasa Isyarat Taiwan: Tinjauan Sejarah](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — Tinjauan sejarah oleh Wayne H. Smith dari Institut Linguistik Akademia Sinica, merangkum asal-usul sekolah Bahasa Isyarat Taiwan, dialek utara-selatan, kontak bahasa pasca perang, dan sejarah penelitian.
 
-[^4]: [Di Tengah Keheningan, Masih Ada Cara Mengekspresikan Makna: Perjalanan Penjelajahan Linguistik Bahasa Isyarat Dai Hao-yi Universitas Chung Cheng](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — Artikel khusus Pulau Humaniora Universitas Chengchi, memperkenalkan Pusat Penelitian Linguistik Bahasa Isyarat dan kamus daring Bahasa Isyarat Taiwan Universitas Chung Cheng.
+[^4]: [Di Tengah Ketenangan Tanpa Suara, Masih Ada Cara Mengekspresikan Makna: Perjalanan Penjelajahan Linguistik Bahasa Isyarat oleh Dai Haoyi dari Chung Cheng](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — Artikel khusus dari Pulau Humaniora Universitas Chengchi, memperkenalkan Pusat Penelitian Linguistik Bahasa Isyarat Universitas Chung Cheng dan kamus daring Bahasa Isyarat Taiwan.
 
-[^5]: [Mendorong Pelatihan Bahasa Isyarat Taiwan Menciptakan Lingkungan Belajar Ramah](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — Liputan Badan Pendidikan Nasional Kementerian Pendidikan soal pelatihan bahasa isyarat guru dan staf Sekolah Pendidikan Khusus Universitas Nasional Tainan, pelatihan tata bahasa dan budaya tuli.
+[^5]: [Mendorong Pelatihan Bahasa Isyarat Taiwan Menciptakan Lingkungan Belajar Ramah](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — Laporan Kementerian Pendidikan Bidang Pendidikan Nasional tentang pelatihan bahasa isyarat bagi guru dan staf Sekolah Khusus Tuli (啟聰學校) afiliasi Universitas Nasional Tainan, serta pelatihan tata bahasa dan budaya tuli.
 
-[^6]: [Kemajuan Promosi Pembangunan Bahasa Nasional](https://www.ey.gov.tw/File/3793C13722880806) — Data kebijakan Sekretariat Kabinet, menjelaskan pembagian tugas kementerian promosi bahasa nasional serta arah pendidikan, korpus, dan revitalisasi.
+[^6]: [Kondisi Promosi Pengembangan Bahasa Nasional](https://www.ey.gov.tw/File/3793C13722880806) — Data kebijakan Eksekutif Yuan, menjelaskan pembagian tugas antar kementerian dalam promosi bahasa nasional, serta arah pendidikan, korpus, dan revitalisasi.
 
-[^7]: [UU Pembangunan Bahasa Nasional](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — Teks lengkap basis data peraturan nasional, isi definisi bahasa nasional, prinsip setara, kurikulum pendidikan, penerjemahan, bahan ajar, dan ketentuan sertifikasi kemampuan.
+[^7]: [Undang-Undang Pengembangan Bahasa Nasional](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — Teks lengkap dari Basis Data Peraturan Nasional, mencakup definisi bahasa nasional, prinsip kesetaraan, kurikulum pendidikan, penerjemahan, bahan ajar, dan peraturan sertifikasi kompetensi.
 
-[^8]: [Rencana Pembangunan Bahasa Nasional](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — Halaman kebijakan bahasa Inggris Sekretariat Kabinet, menjelaskan arah kebijakan dan arsitektur promosi lintas kementerian rencana pembangunan bahasa nasional 2022–2026.
+[^8]: [Rencana Pengembangan Bahasa Nasional](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — Halaman kebijakan bahasa Inggris Eksekutif Yuan, menjelaskan arah kebijakan dan kerangka lintas kementerian Rencana Pengembangan Bahasa Nasional Keseluruhan 2022–2026.
 
-[^9]: [Bahasa Isyarat Taiwan](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — Bab linguistik James Tai dan Jane Tsay, merangkum dialek utara-selatan Bahasa Isyarat Taiwan, Bahasa Isyarat Mandarin, kontak bahasa pendidikan, standarisasi, dan partisipasi komunitas tuli.
+[^9]: [Bahasa Isyarat Taiwan](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — Bab linguistik oleh James Tai dan Jane Tsay, merangkum dialek utara-selatan Bahasa Isyarat Taiwan, Bahasa Isyarat Tionghoa, kontak bahasa pendidikan, standarisasi, dan partisipasi komunitas tuli.
 
-[^10]: [Pendidikan Tuli di Taiwan: Sejarah, Kebijakan, Praktik, dan Hasil](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — Halaman bab buku karya Chun-Jung Liu, Hsiu Tan Liu, dan Jean F. Andrews, merangkum fase sejarah pendidikan tuli Taiwan, kebijakan, metode kelas, dan lingkungan bahasa keluarga/sekolah.
+[^10]: [Pendidikan Tuli di Taiwan: Sejarah, Kebijakan, Praktik, dan Hasil](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — Halaman bab buku oleh Chun-Jung Liu, Hsiu Tan Liu, dan Jean F. Andrews, merangkum tahap sejarah, kebijakan, metode kelas, dan lingkungan bahasa keluarga/sekolah pendidikan tuli di Taiwan.

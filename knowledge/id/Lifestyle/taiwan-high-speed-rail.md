@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
@@ -28,10 +32,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-23T04:15:45+08:00'
+translatedAt: '2026-11-28T20:54:13.974963+00:00'
 ---
 
 > **Ringkasan 30 detik:** Pada Januari 2007, Taiwan KA pertama kali melayani operasional komersial dari Baraki ke Syogakoen; pada Maret, seluruh jalur dari Taipei ke Kaohsiung secara resmi beroperasi, mengubah koridor barat sepanjang 345 km menjadi sesuatu yang dapat dilakukan dalam sehari. Di sisi lain, ada BOT, prediksi lalu lintas yang tidak akurat, dan tekanan keuangan: KA memendekkan waktu antar-kota, namun tidak secara otomatis menghilangkan jarak antara stasiun dan kota, dan apakah zona stasiun dapat berkembang menjadi kehidupan baru masih bergantung pada hubungan intermodal, lahan, dan koneksi dengan pusat kota. [^1] [^2] [^3]
