@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-11-28T06:44:37+08:00",
+  "_generated": "2026-11-29T06:44:36+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 166,
@@ -4598,17 +4598,17 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DYvqEURgXm-",
       "template": "A2 首尾呼應（學費→甲方 + 量子代工站位「還沒拿下」收口）",
       "metrics": {
-        "views": 4692,
-        "likes": 133,
+        "views": 4926,
+        "likes": 134,
         "reposts": 11,
-        "comments": 23,
+        "comments": 22,
         "shares": 8
       },
       "metricsAsOf": {
-        "dPlus": 8,
-        "harvestDate": "2026-06-02 06:30",
-        "batch": "batch-2026-06-02-15-spores",
-        "source": "harvest+backfill"
+        "dPlus": 188,
+        "harvestDate": "2026-11-29 06:44",
+        "batch": "batch-2026-11-29-1-spores",
+        "source": "harvest"
       },
       "history": [
         {
@@ -4669,6 +4669,16 @@
           "likes": 133,
           "reposts": 11,
           "comments": 23,
+          "shares": 8
+        },
+        {
+          "dPlus": 188,
+          "harvestDate": "2026-11-29 06:44",
+          "batch": "batch-2026-11-29-1-spores",
+          "views": 4926,
+          "likes": 134,
+          "reposts": 11,
+          "comments": 22,
           "shares": 8
         }
       ]

@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-11-29
-last_session: '2026-11-29-054005-twmd-routine-sync（feedback-triage 的 HG14 從 git 套用到機器，排程器直讀 18/18 一致）'
+last_session: '2026-11-29-064141-twmd-spore-harvest-am（回覆分頁兩則新留言都不用回，#87 半導體重抓一筆）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -326,3 +326,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 054005-twmd-routine-sync | 例行對賬：feedback-triage 的 cron prompt 漂移一項（git 多 HG14），驗過方向後 git→機器套用，舊版存證；重跑 19/19 一致；排程器直讀 18/18 與鏡像相同 | 交接說了方向，套用前還是自己量一次 | [→](memory/2026-11-29-054005-twmd-routine-sync.md) |
 | 2026-11-29 | 060303-twmd-data-refresh-am | 早班刷新十四步全過、15 個 dashboard 0 stale；404 單日回落到 3,892，四天上升斷了；Resend 紅燈首次由日班看到；額度保留下九個過期指標沒重查 | 沒去看、沒讀到、沒發布，在燈上是同一盞 | [→](memory/2026-11-29-060303-twmd-data-refresh-am.md) |
 | 2026-11-29 | 051519-twmd-embeddings-nightly | 完整重建：13 語 15,382 向量零失敗、verify PASS，`01d2e72ccc`；中文比各語多三篇，是選舉日合併的三篇候選人條目還沒翻完 | 向量數差距就是翻譯佇列的樣子 | [→](memory/2026-11-29-051519-twmd-embeddings-nightly.md) |
+| 2026-11-29 | 064141-twmd-spore-harvest-am | 回覆分頁多兩則新留言：#87 半導體一則 F 桶（讀者覺得量子沒那麼難）、開票貼文一則單詞；#87 重抓一筆；零勘誤零回覆 | 留言數是淨值，一進一出那格不會動 | [→](memory/2026-11-29-064141-twmd-spore-harvest-am.md) |
