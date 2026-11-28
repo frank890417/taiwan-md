@@ -91,6 +91,8 @@ node scripts/feedback/triage.mjs --intake-health
   用 `--exclude` 排除後照樣 `--commit`，`status` 維持 `new` 留人類決定收尾，兩道對賬不受影響。
   整條 `--commit` 不跑 = 保管那半跟著轉錄那半一起消失（LESSONS
   `zero-input-cycle-drops-the-reconciliation`）。攔下後升 OBSERVER-QUEUE 等哲宇，**不自己回覆回報者**。
+- HG14 🔴 **收官行印 `⛔ 未完成` = 本輪沒看完**：窗口外還有人，或佇列總數查不到。照行內給的 `--limit N` 重跑，
+  重跑後 `⛔` 消失才准收官（pipeline §Hard gate 總表 HG14）。
 
 ## 窗口滿了的那一輪（v1.17，2026-11-06）
 
