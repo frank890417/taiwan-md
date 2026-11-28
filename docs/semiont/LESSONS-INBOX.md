@@ -332,6 +332,19 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-11-29 twmd-weekly-report-sun — only-the-dead-routine-would-have-noticed-its-own-credential-died：那把憑證只有這條 routine 會用，而發現它死掉要靠這條 routine 活著
+
+- **pattern**: `only-the-dead-routine-would-have-noticed-its-own-credential-died`
+- **原則**：一把憑證如果只被某一條 routine 使用，那麼「它還有效嗎」這個問題就只有那條 routine 跑起來才會被問。這條 routine 停掉的那段時間，憑證失效與憑證健康在所有儀表板上逐字相同——不是某個燈讀錯了，是沒有任何一盞燈在看那個方向。單週 cadence 讓這個盲區的長度等於停機的長度。
+- **觸發**：2026-11-29 02:2x 週體檢 Stage 5 廣播，Resend 回 `401 {"message":"API key is invalid"}`。`~/.config/taiwan-md/credentials/resend.key` 格式完好（`re_` 前綴、36 字元、無多餘空白、無 env 覆蓋），mtime 停在 2026-07-24，所以是雲端那側被撤銷或過期。上一次成功寄出是 10-25 那份週報；此後 11-01／11-08／11-15 是兩場整機停電、11-22 死於模型防護標記，四週沒有任何一班走到 Stage 5。**憑證可能已經死了好幾週，而唯一會發現的那條 routine 自己也死著**。a 面的 `routine-liveness-check` 今天印 silent-death=0（它量最近一趟），c 面的三盞黃燈沒有一盞跟對外寄信有關，h 面甦醒取數 12 項全綠。五個診斷面全跑，沒有一面的射程涵蓋「對外通道還通不通」。
+- **instances**：
+  - 2026-11-29 twmd-weekly-report-sun：見觸發（首例）
+- **可能層級**：通用反射候選（[REFLEXES #82](REFLEXES.md) proxy signal 的缺席面變體：既有訊號量的都是「我們做了什麼」，沒有訊號量「對外那段路還通不通」）
+- **相關**：[#82](REFLEXES.md)（fire≠完成；此處是「routine 活著」≠「它的對外通道活著」）／[#38 (g)](REFLEXES.md) 零維度（四週沒有寄信紀錄，與四週寄信都成功，在帳面上都是沒有失敗紀錄）／[#52](REFLEXES.md)（免疫沒在 fail loud）／MEMORY §神經迴路 2026-09-05 `lastRunAt` 在 spawn 當下就寫入（同一種「替身訊號在 routine 停機期間照常健康」）
+- **候選機械化**（都屬讀取面，不碰閾值）：(a) 任何日班（如 `data-refresh-am`）每天對 Resend 的 `GET /api-keys` 或等價的零成本端點打一次，非 2xx 就進 `dashboard-alerts`，讓週用憑證有日頻的心跳；(b) `weekly-checkup.sh` 加一節「對外通道預檢」，在 Stage 2.5 就驗 Resend／GitHub token，而不是等 Stage 5 寄信那一刻才知道；(c) 憑證檔記一個 `expires_at` 旁註，`observer-presence` 那類晨班在到期前 N 天推播。(a) 最小且最接近病根。
+- **verification_count**: 1
+- **severity**: structural（盲區長度 = 停機長度，而這週的停機長度是四週）
+
 ### 2026-11-29 election-night — guard-assumes-a-property-the-official-source-never-promised：替官方資料寫的保護規則，擋下了官方自己的更正
 
 - **pattern**: guard-assumes-a-property-the-official-source-never-promised
