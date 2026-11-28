@@ -1,14 +1,14 @@
 ---
-title: 'Novo Dólar de Taiwan: após quarenta mil por um, só em 2000 tornou-se moeda nacional'
-description: 'Em 15 de junho de 1949, quarenta mil velhos dólares de Taiwan foram trocados por um novo dólar de Taiwan. Esta cédula que compra o café da manhã todos os dias, porém, só em 2000 se tornou, na regulamentação, a moeda da República da China (Taiwan). Ela atravessou hiperinflação, cédulas de circulação restrita de Kinmen (金門) e a assumida gestão do Banco Central, e também colocou na carteira as memórias de montanhas e florestas, do Palácio Presidencial (總統府) e de uma ilha. A história do Novo Dólar de Taiwan é a de como uma crise se transformou lentamente em confiança cotidiana.'
+title: 'Novo dólar de Taiwan: após a conversão de 40.000 por 1, só em 2000 tornou-se moeda nacional'
+description: 'Em 15 de junho de 1949, 40.000 notas de antigo dólar de Taiwan foram trocadas por 1 novo dólar de Taiwan. Esta cédula, usada diariamente para comprar o café da manhã, só se tornou oficialmente a moeda da República da China em 2000. Ela passou por hiperinflação, cédulas restritas de Kinmen e a tomada de controle pelo Banco Central, e também colocou na carteira as memórias de montanhas e florestas, do Palácio Presidencial e de uma ilha. A história do novo dólar de Taiwan é a de como uma crise se transformou lentamente em confiança cotidiana.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'Novo Dólar de Taiwan',
-    'história monetária',
+    'Novo dólar de Taiwan',
+    'História monetária',
     'Taiwan pós-guerra',
-    'cédulas',
+    'Cédulas',
     'Banco Central',
   ]
 subcategory: '經濟發展'
@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-19T18:15:03+08:00'
+translatedAt: '2026-11-28T21:13:56.024004+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Em 15 de junho de 1949, Taiwan usou quarenta mil velhos dólares de Taiwan para trocar por um novo dólar de Taiwan, tentando apertar o botão de pausa em uma inflação já fora de controle. Estranhamente, esta moeda que de fato era usada todos os dias só em 2000 se tornou oficialmente, na regulamentação, a moeda da República da China (Taiwan). A história do Novo Dólar de Taiwan, portanto, não é apenas sobre trocar cédulas, mas também sobre como confiança, nome legal e vida cotidiana se perseguiram ao longo do tempo.
+**30 segundos de visão geral:** Em 15 de junho de 1949, Taiwan trocou 40.000 velhos dólares de Taiwan por 1 novo dólar de Taiwan, tentando frear uma hiperinflação já descontrolada. Curiosamente, essa moeda que de fato circulava no dia a dia só se tornou oficialmente a moeda da República da China (Taiwan) na legislação em 2000. A história do novo dólar de Taiwan, portanto, não se resume à troca de cédulas — é também um relato sobre como a confiança, o nome legal e a vida cotidiana correram uma atrás da outra.
 
 ## Quarenta mil cédulas, sem voltar à vida de antes
 

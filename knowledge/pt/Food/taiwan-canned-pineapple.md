@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-11T17:03:15+08:00'
+translatedAt: '2026-11-28T21:16:26.303828+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Hoje, ao falar de abacaxi, muitos pensam primeiro no bolo de abacaxi ou no abacaxi Golden Diamond. Mas, durante muito tempo no pós-guerra, o que realmente trouxe divisas a Taiwan foram latas e latas de abacaxi em calda. Em 1902, surgiu a primeira fábrica de abacaxi em conserva em Fengshan, Kaohsiung; em 1969, o volume total de exportação de Taiwan chegou a 4,43 milhões de caixas. Mais tarde, a indústria perdeu espaço para o baixo custo do Sudeste Asiático e para o próprio mercado de frutas frescas de Taiwan. O que ficou não foi apenas nostalgia, mas um caminho que vai da terra agrícola, das operárias e das linhas de produção até o mercado mundial.[^1] [^2] [^6]

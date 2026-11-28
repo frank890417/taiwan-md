@@ -1,28 +1,32 @@
 ---
-title: 'Taiwan Post: como uma carta atravessa instituições, estradas de montanha e o cotidiano'
-description: 'Em 1888, Liu Mingchuan (劉銘傳) estabeleceu a Direção-Geral dos Correios de Taiwan em Taipé; em 1895, o correio militar japonês assumiu; em 2003, transformou-se na Chunghwa Post Co. Do carteiro à poupança postal até o iPost, essa rede aparentemente antiquada entrega, na verdade, o modo como o serviço público chega a cada lar.'
+title: 'Correios de Taiwan: como uma carta atravessa sistemas, estradas de montanha e o cotidiano'
+description: 'Em 1888, Liu Mingchuan estabeleceu a Administração Geral dos Correios de Taiwan na cidade de Taipei; em 1895, o correio militar japonês assumiu; em 2003, foi reorganizado como a Chunghwa Post Co. Desde carteiros entregando cartas, poupança postal até o iPost, essa rede aparentemente antiquada realmente transmite como os serviços do Estado chegam a cada lar.'
 date: 2026-08-17
 category: 'Lifestyle'
-tags: ['Correios', 'carteiro', 'vida cotidiana']
+tags: ['Correios', 'Carteiro', 'Cotidiano']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-11-28T21:11:37.498814+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Em 1888, Liu Mingchuan (劉銘傳) estabeleceu a Direção-Geral dos Correios de Taiwan em Taipé. Após 1895, o correio foi integrado à rede de transportes e telecomunicações do domínio colonial japonês. Hoje, a Chunghwa Post entrega correspondência, gere poupança, vende seguros, faz logística e reinventa-se em caixas iPost 24 horas e agências móveis. Este artigo quer dizer que a função mais importante dos Correios nunca foi apenas entregar cartas, mas dar a uma pessoa distante, a um pequeno depósito ou a um serviço público a chance de chegar à pessoa concreta no endereço.
+**Resumo em 30 segundos:** Em 1888, Liu Ming-chuan estabeleceu a Direção-Geral dos Correios de Taiwan na cidade da prefeitura de Taipé. Após 1895, o serviço postal foi integrado à rede de transportes e telecomunicações do domínio colonial japonês. Hoje, a Chunghwa Post entrega correspondência, gere poupanças, vende seguros, opera logística e reinventa-se nos i郵箱 de 24 horas e nos correios móveis. O que este artigo quer dizer é: a função mais importante dos correios nunca foi apenas entregar cartas, mas sim dar a uma pessoa distante, a um pequeno depósito ou a um serviço público a oportunidade de chegar àquela pessoa concreta no endereço.
 
 ![Fachada dos Correios de Taipé, 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_Imagem: Solomon203／[página do arquivo Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
+_Imagem: Solomon203／[página do ficheiro no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 
 ## Uma carta sem número na porta
 
