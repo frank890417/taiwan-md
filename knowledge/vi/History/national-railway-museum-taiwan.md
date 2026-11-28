@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-19T13:26:13.495895+00:00'
+translatedAt: '2026-11-28T22:16:56.419583+00:00'
 ---
 
-**Tóm tắt 30 giây:** Xưởng máy Đài Bắc được xây dựng năm 1930, chính thức hoạt động năm 1935, từng chịu trách nhiệm bảo trì, lắp ráp và bảo dưỡng xe lửa đường sắt Đài Loan. Sau năm 2012, xe lửa được dời đi, nhưng khu vực công nghiệp gần 17 héc-ta này không biến mất theo. Năm 2015, toàn khu được công nhận là Di tích quốc gia, năm 2025 khai trương giai đoạn đầu tiên của Bảo tàng Đường sắt Quốc gia. Điều cần xem ở đây không chỉ là những chiếc xe lửa cũ, mà là cách nhà xưởng, công cụ, nhà tắm và kỹ thuật lao động cùng nhau bảo lưu ký ức chuyển động của một hòn đảo.
+**Tóm tắt 30 giây:** Xưởng máy Đài Bắc được xây dựng năm 1930, chính thức đưa vào sử dụng năm 1935, từng chịu trách nhiệm bảo trì, lắp ráp và duy trì bảo dưỡng xe cộ đường sắt Đài Loan. Sau năm 2012, tàu hỏa được dời đi, nhưng khu vực công nghiệp gần 17 hecta này không biến mất theo. Năm 2015, toàn khu được chỉ định là Di tích quốc gia, năm 2025 khai trương giai đoạn đầu tiên của Bảo tàng Đường sắt Quốc gia. Tại đây không chỉ chiêm ngưỡng những chiếc tàu hỏa cũ, mà còn thấy nhà xưởng, công cụ, nhà tắm và kỹ thuật lao động cùng nhau bảo lưu ký ức chuyển động của một hòn đảo.
 
-Năm 1930, Xưởng đường sắt Đài Bắc khai công tại khu vực Tùng Sơn. Năm 1935 chính thức đưa vào sử dụng. Đây không phải là một công trình thiết kế cho khán giả, mà là một nhà máy tồn tại để đảm bảo xe lửa kịp thời quay lại đường ray. Lúc bấy giờ, khu xưởng lấy việc sửa chữa, lắp ráp, bảo dưỡng và tu sửa làm trung tâm, sau này trở thành một trong những xưởng sửa chữa xe lửa đường sắt có quy mô lớn nhất và lịch sử lâu đời nhất còn tồn tại tại Đài Loan.[^1]
+Năm 1930, Xưởng đường sắt Đài Bắc khai công tại khu vực Tùng Sơn. Năm 1935 chính thức đưa vào sử dụng. Đây không phải công trình thiết kế cho khán giả, mà là nhà máy tồn tại để cho tàu hỏa kịp thời quay lại đường ray. Lúc bấy giờ, khu xưởng lấy việc bảo trì, lắp ráp, bảo dưỡng và sửa chữa làm cốt lõi, sau này trở thành một trong những xưởng sửa chữa xe cộ đường sắt còn tồn tại quy mô lớn nhất, lịch sử lâu đời nhất tại Đài Loan.[^1]
 
-Sau năm 2012, Xưởng máy Đài Bắc dần thoái lui khỏi nhiệm vụ ban đầu, trang sử sử chính thức bằng tiếng Anh ghi nhận việc dời chỗ hoàn tất vào cuối năm 2013. Các nhà nghiên cứu lại đặt việc dời chỗ này trong bối cảnh hiện đại hóa Đường sắt Đài Loan (TRA) và việc Cơ sở xe lửa Phú Cảng được đưa vào hoạt động.[^2] Xe lửa rời đi, để lại một khu vực công nghiệp gần 17 héc-ta, cùng những vết mòn, vết dầu, đường ray, máy móc và thiết bị sinh hoạt tích lũy qua hàng chục năm lao động.[^3]
+Sau năm 2012, Xưởng máy Đài Bắc dần thoái lui khỏi nhiệm vụ ban đầu, trang sử chính thức bằng tiếng Anh ghi nhận việc dời chỗ hoàn tất vào cuối năm 2013. Nhà nghiên cứu lại đặt việc dời chỗ này trong bối cảnh hiện đại hóa đường sắt Đài Loan và việc đưa cơ sở xe cộ Phú Cảng vào hoạt động.[^2] Tàu hỏa rời đi, để lại một khu vực công nghiệp gần 17 hecta, cùng những vết mòn, vết dầu, đường ray, máy móc và cơ sở sinh hoạt tích lũy qua hàng chục năm lao động.[^3]
 
-> 📝 **Ghi chú người策展:** Cái dễ thấy nhất ở một bảo tàng xe lửa là đầu máy, cái dễ quên nhất là những người khiến đầu máy đó vận chuyển. Xưởng máy Đài Bắc đảo ngược trình tự quan sát: trước xem xưởng, sau hiểu xe lửa.
+> 📝 **Ghi chú người策展:** Cái dễ thấy nhất ở một bảo tàng tàu hỏa là đầu máy, cái dễ quên nhất là những người khiến đầu máy đó vận chuyển. Xưởng máy Đài Bắc đảo ngược trình tự quan sát: trước nhìn xưởng, sau hiểu tàu.
 
 ## Không phải cho tàu hỏa vào tủ trưng bày
 

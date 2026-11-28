@@ -10,6 +10,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -18,10 +22,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T02:11:56.993662+00:00'
+translatedAt: '2026-11-28T21:58:10.918374+00:00'
 ---
 
 > **30 giây tổng quan:** Năm 2020, tuyến MRT đầu tiên của Đài Trung — Tuyến Xanh — ngừng chạy ngay ngày thứ 6 của giai đoạn thử vận hành do hỏng bộ liên kết, đến năm sau mới chính thức khai trương. Đoạn cao架 dài 16,7 km này nối Bắc Tuân, đường Văn Tâm và Ga Cao Tốc Đài Trung, đưa một thành phố lâu nay chỉ dựa vào xe buýt, xe máy và ô tô bước vào kỷ nguyên đường sắt buộc phải đối mặt với vấn đề chuyển tuyến, an toàn và người đi bộ. Điều nó thực sự thay đổi không chỉ là nơi mọi người lên xe, mà là Đài Trung bắt đầu dùng khái niệm "ga tiếp theo" để hiểu lại khoảng cách của chính mình.
