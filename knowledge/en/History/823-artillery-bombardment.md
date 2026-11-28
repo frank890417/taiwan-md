@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-19T10:42:47.668458+00:00'
+translatedAt: '2026-11-28T22:10:55.950605+00:00'
 ---
 
-> **30-Second Overview:** On the afternoon of August 23, 1958, hundreds of artillery pieces opened fire on Kinmen simultaneously, with the first wave dropping over 30,000 shells in just 85 minutes. Following forty-four days of high-intensity shelling, Kinmen did not return to peaceful daily life; instead, it entered a period of intermittent shelling known as "striking one but not both" (單打雙不打), which lasted until 1979. To understand the August 23 Artillery Duel, one must look beyond which side held the island. One must also see how an island of less than 150 square kilometers forced military strategy, resident migration, and later battlefield preservation to overlap within the same living space.
+**30-Second Overview:** On the afternoon of August 23, 1958, hundreds of artillery pieces opened fire on Kinmen simultaneously; the first wave dropped more than 30,000 shells in just 85 minutes. After 44 days of high-intensity artillery warfare, Kinmen did not return to peacetime normalcy but entered an intermittent shelling pattern of "shelling on odd days, no shelling on even days" that continued until 1979. Understanding the August 23 battle means looking not only at which side held the island, but also at how an island of less than 150 square kilometers came to layer military strategy, civilian displacement, and later battlefield preservation within the same living space.
 
-At 5:30 PM on August 23, 1958, Kinmen, Da-jinmen, Xiaojinmen, and islands such as Dadan and Erdan were simultaneously subjected to intense shelling. The first wave lasted 85 minutes, with over 30,000 shells fired. Among those killed that day were Lieutenant General Ji Hsing-wen and others from the Kinmen Defense Command. It was not merely a "crisis" occurring on a map; it was an afternoon where command posts, villages, hospitals, and ports were all simultaneously disrupted. [^1]
+At 5:30 p.m. on August 23, 1958, Kinmen, Little Kinmen, Dadan, and Erdan islands came under intensive shelling simultaneously. The first wave lasted 85 minutes, with more than 30,000 shells fired. Kinmen Defense Command Deputy Commander Lt. Gen. Chi Hsing-wen and others were killed in action that day. It was not merely a "crisis" unfolding on a map, but an afternoon in which command posts, villages, hospitals, and ports were all disrupted at once.[^1]
 
-![The August 23 War History Museum, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
+![August 23 War History Museum, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Image: Shot by Seasurfer, CC BY-SA 3.0. Image from [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Photo: Seasurfer, CC BY-SA 3.0. Image from [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-This conflict was later called the "August 23 Artillery Duel," and in American and international research, it is also frequently referred to as the "Second Taiwan Strait Crisis." The difference in names serves as a reminder: this same artillery duel was both a local disaster for Kinmen and a node within the Cold War order that could have potentially dragged in the United States, China, and all of America's allies. [^2]
+This conflict later became known as the "August 23 Artillery Battle," while in U.S. and international scholarship it is often called the "Second Taiwan Strait Crisis." The difference in naming reminds us that the same artillery battle was both a local catastrophe for Kinmen and a flashpoint in the Cold War order that could have drawn the United States, China, and U.S. allies into a wider conflict.[^2]
 
 ## Not a One-Day Artillery Duel
 

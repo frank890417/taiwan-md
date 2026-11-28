@@ -10,6 +10,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -18,10 +22,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T02:24:31.901887+00:00'
+translatedAt: '2026-11-28T22:39:19.086946+00:00'
 ---
 
 > **30-second overview:** In 2020, Taichung's first MRT Green Line was suspended due to a coupler fault just six days into its trial run, and did not officially open until the following year. This 16.7-kilometer elevated line connects Beitun, Xinxing Road, and the THSR Taichung Station, ushering a city long dependent on buses, scooters, and cars into an era where transfers, safety, and walking must be discussed. What truly changed was not just where people boarded, but how Taichung began to reimagine its own distances through the lens of "the next stop."

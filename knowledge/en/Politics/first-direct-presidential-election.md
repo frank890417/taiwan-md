@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:28:01.917195+00:00'
+translatedAt: '2026-11-28T22:14:41.108147+00:00'
 ---
 
-On March 23, 1996, Taiwan held its first direct election of the President and Vice President by its citizens. A total of 10.88 million people voted that day, with a voter turnout of 76.04%. Lee Teng-hui and Lien Chan secured 54% of the vote. [^1][^13] On that same day, troops stationed in Kinmen remained on high alert under military pressure from China; ballot boxes and military crises coexisted within the reality of Taiwan on a single morning. [^2]
+On March 23, 1996, Taiwan's citizens directly elected their president and vice president for the first time. That day, 10.88 million people voted, with a turnout of 76.04%. Lee Teng-hui and Lien Chan won 54% of the vote.[^1][^13] On the same day, the Kinmen garrison remained on high alert under Chinese military pressure; ballot boxes and a military crisis appeared simultaneously in Taiwan's reality that morning.[^2]
 
-There were four pairs of presidential and vice-presidential candidates in this election: Lee Teng-hui and Lien Chan of the Kuomintang (KMT); Peng Ming-min and Hsieh Chang-ting of the Democratic Progressive Party (DPP); and two independent candidates, Lin Yang-gang with Hau Pei-tsun, and Chen Li-an with Wang Ching-feng. [^1] On the surface, this was a presidential election; looking deeper, it was an institutional relocation that moved the power of "who decides the national leader" from the halls of the National Assembly into the hands of the people.
+This election featured four presidential–vice presidential tickets: the Kuomintang's Lee Teng-hui and Lien Chan, the Democratic Progressive Party's Peng Ming-min and Hsieh Chang-ting, and two independent tickets — Lin Yang-kang and Hau Pei-tsun, and Chen Li-an and Wang Ching-feng.[^1] On the surface, this was a presidential election; looked at more deeply, it was an institutional transfer of "who has the right to decide the nation's leader" from the National Assembly's chamber into the people's hands.
 
 ![Portrait of President Lee Teng-hui, serving as a visual guide to the political figure of the 1996 first direct presidential election](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Portrait of President Lee Teng-hui. Image source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png, Author/Source: Presidential Office, Republic of China; used with permission via public information on government websites; article only performs cropping and resizing.\_
+_Portrait of President Lee Teng-hui. Image source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), author/source: Office of the President, Republic of China; permitted for use under Government Website Open Information Announcement, article only cropped and resized.\_
 
-> **📝 Curator's Note:** The most weighty images of Taiwan's democracy are not necessarily speeches on a stage; sometimes, it is a folded piece of paper with a cast ballot, finally proving that "the people" is no longer just a noun used to represent them.
+> **📝 Curator's Note:** The most weighty image of Taiwan's democracy is not necessarily the speech on the stage; sometimes it is a folded, voted ballot paper that finally proves "the people" are no longer merely a noun being represented.
 
 ## Before the Ballot: How the President Was Chosen
 

@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taipei-mrt-c371-train.webp'
+imageCredit: 'Jiahwang / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.5'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_MRT_Train_C371_3CarSet_No_3398.JPG'
 rationale:
   why_this_hook: '從跨行政區的地下縫合切入板南線，而不是重述既有捷運發展史。'
   whats_excluded: '排除完整台北捷運年表、票價指南與逐站旅遊介紹。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/板南線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:373c365c77c6b0b9'
 sourceBodyHash: 'sha256:dc5113e65f4b7030'
-translatedAt: '2026-09-11T04:29:33+08:00'
+translatedAt: '2026-11-28T22:33:53.176159+00:00'
 ---
 
 # The Bannan Line: Stitching Two Cities Together Underground Over 26.5 Kilometers
