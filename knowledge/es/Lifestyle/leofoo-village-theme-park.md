@@ -21,13 +21,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-11T03:33:24+08:00'
+translatedAt: '2026-11-28T21:03:51.271609+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1979, Six Flags (Liufo Village) comenzó en Guanxi, Hsinchu, como un parque de vida silvestre en libertad de 73 hectáreas. En la década de 1990, se añadieron cuatro aldeas temáticas internacionales, montañas rusas y un parque acuático, permitiendo que la observación de animales, la búsqueda de sensaciones de ingravidez y las vacaciones familiares compartieran el mismo itinerario. Lo más contraintuitivo es que, cuanto más exitoso es un parque en transformar la vida en un viaje, más difícil resulta gestionarlo únicamente bajo los estándares de las atracciones recreativas.
