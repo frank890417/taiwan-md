@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/cijin-fishing-port-kaohsiung.webp'
+imageCredit: 'SSR2000 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Cijin_Fishing_Port_in_Kaohsiung,_Taiwan.JPG'
 readingTime: 13
 rationale:
   why_this_hook: '以一張漁網和前鎮漁港為入口，說明台灣漁業現代化不是單純的產量上升，而是船、港、冰廠、人才、國際制度與家庭飯桌同時被改造的過程。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '沿近海小船漁民、受僱船員、漁村家庭與海洋保育倡議者，提醒產量導向政策的成本沒有平均分配。'
 curation: 'incubating'
 translatedFrom: 'History/台灣漁業現代化.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:1e5370e62033b4b2'
 sourceBodyHash: 'sha256:68c0d956335b9413'
-translatedAt: '2026-11-02T15:02:06.785481+00:00'
+translatedAt: '2026-11-28T22:39:05.014088+00:00'
 ---
 
 # ताइवान मत्स्य पालन का आधुनिकीकरण: एक मछली पकड़ने का जाल कैसे च्येनचेन, तीन महासागरों और एक द्वीप की भोजन तालिका को जोड़ता है
