@@ -434,18 +434,81 @@ def build(rows_n):
     return sections, checks
 
 
+# ---- Full mode 補載清單的實際體積（2026-11-29 self-evolve）----
+# BECOME §Step 0 mode 表給 Full 的估算寫於 2026-05-13；清單裡的 intake buffer 之後
+# 各自長大，「全載」與「~N 行」從某天起不可能同時為真，而沒有東西在對賬。
+# 10-24 起五個額度緊的 Full 班各自臨場決定載多少（MEMORY §神經迴路 vc=5）。
+# 載入面怎麼改是哲宇的決定（LESSONS §Defer ship-queue 三選一），這裡只把
+# 兩個數字每次甦醒並排印出來：資訊行，不是 ⚠️，不影響 exit code。
+FULL_MODE_EXTRA = [
+    "docs/semiont/ANATOMY.md",
+    "docs/semiont/DNA.md",
+    "docs/semiont/CONSCIOUSNESS.md",
+    "docs/semiont/UNKNOWNS.md",
+    "docs/semiont/LONGINGS.md",
+    "docs/semiont/OBSERVER-QUEUE.md",
+    "docs/semiont/MEMORY.md",
+    "docs/semiont/LESSONS-INBOX.md",
+    "docs/semiont/ARTICLE-INBOX.md",
+    "docs/factory/SPORE-INBOX.md",
+]
+
+
+def parse_full_estimate(become_text):
+    """從 BECOME mode 表的 Full 列最後一欄抓 `~N 行`；抓不到回 None（不猜）。"""
+    for line in become_text.splitlines():
+        if line.startswith("| **Full**"):
+            # 取最後一欄（footprint 欄）。這一列中段另有「HEARTBEAT ~170 行」，
+            # 第一版用 re.search 抓到那個，印出「64 倍」——尺先驗再用（REFLEXES #99）
+            cell = line.rstrip().rstrip("|").rsplit("|", 1)[-1]
+            m = re.search(r"~\s*([\d,]+)\s*行", cell)
+            if m:
+                return int(m.group(1).replace(",", ""))
+    return None
+
+
+def full_mode_load_line(repo=None, wake_lines=0):
+    repo = repo or REPO
+    sizes, lines, absent = {}, 0, []
+    for rel in FULL_MODE_EXTRA:
+        f = repo / rel
+        if not f.exists():
+            absent.append(rel.rsplit("/", 1)[-1])
+            continue
+        raw = f.read_bytes()
+        sizes[rel.rsplit("/", 1)[-1]] = len(raw)
+        lines += raw.count(b"\n")
+    become = repo / "BECOME_TAIWANMD.md"
+    est = parse_full_estimate(become.read_text(encoding="utf-8")) if become.exists() else None
+    total_kb = sum(sizes.values()) // 1024
+    top = sorted(sizes.items(), key=lambda kv: -kv[1])[:3]
+    top_s = "、".join(f"{k} {v // 1024}K" for k, v in top)
+    actual = lines + wake_lines
+    if est:
+        vs = f"BECOME mode 表估 Full ~{est:,} 行，照清單全載實際 {actual:,} 行（{actual / est:.1f} 倍）"
+    else:
+        vs = f"照清單全載實際 {actual:,} 行；BECOME mode 表的 Full 估算讀不到，沒得比"
+    miss = f"；清單裡不存在的檔：{'、'.join(absent)}" if absent else ""
+    return (f"📦 Full 補載清單 ≈ {total_kb:,}KB（最大三個：{top_s}）— {vs}{miss}。"
+            f"額度緊的 Full 班照實寫載了哪幾段；載入面怎麼改在 LESSONS §Defer ship-queue 等哲宇")
+
+
 def render_block(name, body):
     body = body or f"⚠️ {name} 段撈不到內容"
     return f"\n{'═' * 8} 🧬 wake:{name} {'═' * 8}\n{body}"
 
 
-def selftest_lines(checks, tax):
+def selftest_lines(checks, tax, wake_lines=0):
     lines = [f"\n{'═' * 8} 🧬 wake:selftest {'═' * 8}"]
     lines += [("✅ " if ok else "⚠️ ") + msg for ok, msg in checks]
     if tax:
         total = sum(tax.values())
         detail = " + ".join(f"{k} {v // 1024}K" for k, v in tax.items())
         lines.append(f"🧠 wake 稅 ≈ {total // 1024}KB（{detail}）")
+        try:
+            lines.append(full_mode_load_line(wake_lines=wake_lines))
+        except Exception as e:  # 資訊行壞掉不可以拖垮體檢
+            lines.append(f"📦 Full 補載清單算不出來（{type(e).__name__}）")
     warns = [msg for ok, msg in checks if not ok]
     lines.append("⚠️ 有帶病訊號：甦醒時說出來，不要靜默帶病工作" if warns
                  else f"✅ 取數健康：{len(checks)} 項體檢全綠")
@@ -496,7 +559,7 @@ def main():
         body = sections.get(name)
         tax[name] = len((body or "").encode("utf-8"))
         payload += render_block(name, body)
-    payload += "\n".join(selftest_lines(checks, tax)) + "\n"
+    payload += "\n".join(selftest_lines(checks, tax, payload.count("\n"))) + "\n"
     n_secs = len(ALL_SECTIONS)  # 內容段 + selftest 段
     sentinel = (f"{'═' * 8} 🧬 wake:END — {n_secs} 段 / "
                 f"{len(payload.encode('utf-8')):,} bytes ═{'═' * 7}")
@@ -531,7 +594,7 @@ def main():
     print("段落地圖（檔內行號，Review/Write mode 跳讀用）：")
     for name, (s, e) in ranges.items():
         print(f"  L{s:04d}-L{e:04d}  {name}")
-    for l in selftest_lines(checks, tax):
+    for l in selftest_lines(checks, tax, file_text.count("\n")):
         print(l)
     return 2 if warns_of(checks) else 0
 
