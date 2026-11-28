@@ -3,19 +3,23 @@ title: '대만 철도 도시락: 한 장골이 어떻게 긴 여정을 대만인
 description: '1914년 역전 노점 판매, 1956년 급행열차의 급박함, 1961년 튀김 후 조림의 보존 기술, 그리고 2000년 재등장한 원형 도시락: 이동의 필요에서 탄생한 이 식단이 속도와 보존, 지역적 취향, 장인의 손길 속에서 대만인이 여정과 고향을 식별하는 맛으로 어떻게 변모했는가.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags: ['대만 철도 도시락', '철도 식문화', '식문화', '철도 문화', '일상 생활']
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-13T01:36:38+08:00'
+translatedAt: '2026-11-28T22:07:39.292854+00:00'
 ---
 
 > **30초 요약:** 대만 철도 도시락은 먼저 '구수한 맛(고전미)'으로 만들어져 철도에 들어간 것이 아니다. 그것은 본래 장거리 여행의 해법이었으며, 이후 역전 노점 판매, 차량 내 판매, 보존 기술과 여러 세대에 걸친 승객들의 기억 속에서 대만의 맛으로 변모했다. 1914년 이미 상인들이 역전에서 철도 도시락을 판매했으며, 1956년 급행열차는 식당차를 갖추지 못해 장골 채반의 원형을 촉발했고, 1961년 '튀김 후 조림' 처리로 보존 문제를 해결했으며, 많은 이들이 기억하는 맛을 고정했다. [^1]
@@ -154,30 +158,30 @@ _그림: 2010년 대만 철도 EMU600형 전동차 EMC610 차량 내벽에 12상
 
 ## 참고 자료
 
-[^1]: [「철도 도시락」에서 대만 철도 도시락으로: 대만 철도 도시락의 역사 문화 고찰 (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — 국사관 대만 문헌관 2026년 강연 회고, 1906년 차량 내 음식 판매, 1914년 역전 도시락, 1951년 식객서비스소 및 후속 인물 전환을 정리.
+[^1]: ["철도 도시락"에서 "대만 철도 도시락"으로: 대만 철도 도시락의 역사문화 고찰 (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — 국사관 대만 문헌관 2026년 강연 회고, 1906년 차내 판매, 1914년 플랫폼 도시락, 1951년 식당 서비스처 및 후속 인물 전환 정리.
 
-[^2]: [대만 철도 도시락의 역사 문화 고찰 (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — 국가 도서관 대만 서목 통합 조회의 학술 서목 페이지, 연구 제목, 저자, 저널 정보를 제공하여 학술 출처 색인으로 사용.
+[^2]: [대만 철도 도시락의 역사문화 고찰 (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — 국립도서관 대만 서목 통합 조회의 학술 서목 페이지, 연구 제목·저자·저널 정보 제공, 학술 출처 색인으로 활용.
 
-[^3]: [대만-일본 철도 박물관 협력 기획 「화풍×대미 대만 철도의 식문화」 교류 협력 기획전](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — 국가철도박물관筹备處 2025년 공식 전시 기사, 188개 조의 전시품과 식당차, 노점 판매, 차차 및 철도 여관의 전시 맥락 기록.
+[^3]: [대만-일본 철도 박물관 협력 기획 "와풍×대만맛 대만 철도의 식문화" 교류 협력 기획전](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — 국가 철도 박물관 징비처 2025년 공식 전시 기사, 188점 전시품과 식당차, 호객 판매, 차수 및 철도 여관의 전시 맥락 기록.
 
-[^4]: [대만 철도 도시락은 언제부터 판매되기 시작했는가?](https://storystudio.tw/article/gushi/railway-bento) — 스토리 StoryStudio 2018년 기사, 일본 역벤, 1949년 이후 대만 철도 도시락 판매, 1960년 소영부, 지역 역 도시락 및 2016년 판매 맥락 정리.
+[^4]: [대만 철도 도시락은 언제부터 판매되기 시작했는가?](https://storystudio.tw/article/gushi/railway-bento) — 스토리 StoryStudio 2018년 기사, 일본 에키벤, 1949년 이후 대만 철도 도시락 판매, 1960년 소영부, 지방 역 도시락 및 2016년 판매 맥락 정리.
 
-[^5]: [알루미늄 원형 대만 철도 도시락 상자](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — 국립 대만 역사 박물관 소장품 페이지, 상자 크기, 국휘, '사용 금지' 표시, 목재, 알루미늄, 폴리스티렌, 종이 상자 등 소재 변화 기록.
+[^5]: [알루미늄 원형 대만 철도 도시락 통](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — 국립 대만 역사 박물관 소장품 페이지, 식판 크기, 국장(局徽), "사용 금지" 표기, 그리고 나무 조각, 알루미늄, 스티로폼, 종이 상자 등 재질 변화 기록.
 
-[^6]: [출발! 한 도시락에서 대만 철도 식문화의 새로운 여정을 열다](https://www.tdri.org.tw/zh-TW/news/727) — 대만 디자인 연구원 2026년 사전 계획 기사, 펑산 체험점, 2030년 체험관 구상 및 식재료, 제조 공정, 식객 직무 분업 설명.
+[^6]: [출발! 한 도시락에서 시작하는 대만 철도 식문화의 새로운 여정](https://www.tdri.org.tw/zh-TW/news/727) — 대만 디자인 연구원 2026년 상반기 기획 기사, 펑산 체험점, 2030년 체험관 구상 및 식재료, 제조 공정, 식무 직무 분업 설명.
 
-[^7]: [〔109년도〕대만 철도 철도 도시락 촬영 계획](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — 국가철도박물관筹备處 2020년 계획 페이지, 영상과 모델로 각 식당 및 차량 승무원부의 도시락 요리를 보존 설명.
+[^7]: [[109년도] 대만 철도 도시락 촬영 계획](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — 국가 철도 박물관 징비처 2020년 계획 페이지, 영상과 모형으로 다른 식당 및 차근 서비스 부소의 도시락 반찬 보존 설명.
 
-[^8]: [대만-일본 철도 문화 외교 또 다른 진전 일본 철도 박물관 첫 대만 철도 문화전 개최](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — 국가철도박물관筹备處 2024년 사전 전시 기사, 리위샤, 황밍주 공유 제작 경험 및 도시락을 미각 기억으로 전시하는 방식 기록.
+[^8]: [대만-일본 철도 문화 외교 또 한 걸음 일본 철도 박물관 최초 대만 철도 문화전 개최](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — 국가 철도 박물관 징비처 2024년 선도전 기사, 리위샤·황밍주 제작 경험 공유 및 도시락을 미각 기억으로 전시하는 방식 기록.
 
-[^9]: [인터넷 예약 티켓 구매 도시락](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — 국영 대만 철로공사 업무 정보 페이지, 도시락 예약, 결제, 배송 구간, 도시락 쿠폰 및 승차 전일 17시 마감 규칙 설명.
+[^9]: [인터넷 예매 도시락 예약](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — 국영 대만 철도 주식회사 업무 정보 페이지, 도시락 예약, 결제, 배송 구간, 도시락권 및 승차일 전날 17시 마감 규칙 설명.
 
-[^10]: [국영 대만 철로공사 식객 분처](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — 국영 대만 철로공사 식객 서비스 페이지, 현행 식객 분처 및 도시락 판매 서비스의 공식 진입구 열거.
+[^10]: [국영 대만 철도 주식회사 식음 분처](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — 국영 대만 철도 주식회사 식음 서비스 페이지, 현행 식음 분처 및 도시락 판매 서비스의 공식 입구 나열.
 
-[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Eater 2019년 영문 현장 보도, 공식 제작 장소, 가격, 연간 판매량, 역별 차이, 지방 도시락 및 대만 철도 장골의 조리법 기록.
+[^11]: [도시락은 대만 열차의 전통이다](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Eater 2019년 영어 현장 보도, 공식 제작 장소, 가격, 연간 판매량, 역별 차이, 지방 도시락 및 대만 철도 돼지갈비 제작 방식 기록.
 
-[^12]: [「철도 도시락」에서 대만 철도 도시락으로: 대만 철도 도시락의 역사 문화 고찰 (1906－2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — 쩅링이, 《중국 식문화》 19권 2호 학술 기사 초록, 1914, 1956, 1961, 2000, 2005 및 리위샤 등 주요 전환점 명시.
+[^12]: ["철도 도시락"에서 "대만 철도 도시락"으로: 대만 철도 도시락의 역사문화 고찰 (1906－2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — 쩡링이(曾令毅)가 《중국 음주 문화》 19권 2호에 게재한 학술 기사 초록, 1914, 1956, 1961, 2000, 2005년 및 리위샤(李玉霞) 등 주요 전환점 명시.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — 위키미디어 코먼즈 이미지 페이지, 2010년 EMU600 차량 내벽에 12상자의 대만 철도 도시락이 쌓임 기록, 저자 Solomon203, CC BY-SA 3.0 라이선스.
+[^13]: [TRA 라이스 박스 골판지 상자가 TRA EMC610에 실린 모습 (20101203.jpg)](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — 위키미디어 공용 이미지 페이지, 2010년 EMU600 차량 내부에 적재된 12상자 대만 철도 도시락 기록, 작성자 Solomon203, CC BY-SA 3.0 라이선스.
 
-[^14]: [향수의 맛──도시락 문화 다시 유행](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — 장멍루이, 《대만 광화》, 2003, 2000년 대만 철도 향수 도시락 1,000개 한정 공급, 판매 시작 20분 만에 매진, 활동 총계 약 90,000개 판매 기록.
+[^14]: [추억의 맛──도시락 문화 다시 유행](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — 장멍루이(張夢瑞), 《대만 광화》, 2003, 2000년 대만 철도 추억 도시락 한정 1000개 공급, 발매 20분 만에 매진, 행사 총 약 9만 개 판매 기록.
