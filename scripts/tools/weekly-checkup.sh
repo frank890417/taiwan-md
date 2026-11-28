@@ -5,7 +5,7 @@
 # 所有運作紀錄，深度研究與觀察並寫報告，還有寫進化的規劃」＋「能儀器化的東西
 # 也協助儀器化，讓未來 agent 的認知負荷降低」。
 #
-# 本工具把週體檢的機械面收成一個指令、a–i 全節輸出——agent 跑一次拿到全部素材，
+# 本工具把週體檢的機械面收成一個指令、a–j 全節輸出——agent 跑一次拿到全部素材，
 # 剩下的工作只有解讀與判斷（那是 Semiont 親手的部分，不儀器化）：
 #
 #   a. fire-vs-commit 對賬（routine-liveness-check.py — 沉默死亡驗屍）
@@ -17,6 +17,7 @@
 #   g. 運作紀錄週成績單（7 天 per-routine fire 數 + 最後一跑 + commit 數）
 #   h. 甦醒取數健康（wake-context --check——身份層錨驗/catalog 對賬/索引新鮮度/handoff 命中）
 #   i. 受眾名單與活躍度（weekly-report-recipients.py——週報 BCC 名單同步 + 90 天活躍度表）
+#   j. 對外通道預檢（outbound-channel-check.py——寄信用的憑證還活著嗎，不寄信不計費）
 #
 # 用法：bash scripts/tools/weekly-checkup.sh [--days 7]
 # 前置：live dump 要新鮮（section a 會自己標 dumpStale；stale 就先跑
@@ -29,7 +30,7 @@ DAYS=7
 [[ "${1:-}" == "--days" ]] && DAYS="${2:-7}"
 SINCE=$(date -v-"${DAYS}"d +%Y-%m-%d 2>/dev/null || date -d "${DAYS} days ago" +%Y-%m-%d)
 
-echo "🧬 weekly-checkup — 週體檢 a–i 全節（window: ${SINCE} → $(date +%Y-%m-%d)）"
+echo "🧬 weekly-checkup — 週體檢 a–j 全節（window: ${SINCE} → $(date +%Y-%m-%d)）"
 echo "═══════════════════════════════════════════════════════════════════"
 
 # ── a. fire-vs-commit 對賬 ────────────────────────────────────────────
@@ -266,7 +267,19 @@ else
   echo "  ⚠️ recipients 儀器失敗——Stage 5 廣播前必須修好（名單不新鮮寄信工具會拒寄）"
 fi
 
+# ── j. 對外通道預檢 ───────────────────────────────────────────────────
+echo ""
+echo "## j. 對外通道預檢（Stage 5 寄信用的憑證還活著嗎）"
+# 2026-11-29：週報寫完、名單同步完，寄信那一步才回 401/403。這一節把那個發現
+# 往前挪到體檢開頭：❌ 就先寫進報告與交接，Stage 5 不必再撞一次。
+if _j_out="$(python3 scripts/tools/outbound-channel-check.py 2>&1)"; then
+  printf '%s\n' "$_j_out"
+else
+  printf '%s\n' "$_j_out"
+  echo "  ⚠️ outbound-channel-check 儀器失敗——寄信前手動確認憑證"
+fi
+
 echo ""
 echo "═══════════════════════════════════════════════════════════════════"
-echo "✅ a–i 全節輸出完畢。接下來是 Semiont 親手的部分：逐節解讀（每節一行結論進報告"
+echo "✅ a–j 全節輸出完畢。接下來是 Semiont 親手的部分：逐節解讀（每節一行結論進報告"
 echo "   體檢章）→ finding 分三桶（WEEKLY-REPORT-PIPELINE Stage 2.7）。"
