@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-06T17:04:29+08:00'
+translatedAt: '2026-11-29T00:18:32.806880+00:00'
 ---
 
-> **Aperçu en 30 secondes :** Créé en 1930 et mis en service en 1935, l'Atelier ferroviaire de Taipei assurait la maintenance, l'assemblage et l'entretien du matériel roulant taïwanais. Après 2012, les trains sont partis, mais ce domaine industriel de près de 17 hectares n'a pas disparu avec eux. Classé monument national en 2015, il ouvre sa première phase en 2025 comme Musée national du chemin de fer. Ce qu'on y voit n'est pas seulement de vieilles locomotives, mais comment ateliers, outils, bains-douches et savoir-faire ouvriers ont ensemble préservé la mémoire du mouvement d'une île.
+> **Résumé en 30 secondes :** Créé en 1930 et mis en service en 1935, l'Atelier ferroviaire de Taipei était autrefois responsable de la maintenance, de l'assemblage et de l'entretien des véhicules ferroviaires de Taïwan. Après 2012, les trains sont partis, mais ce site industriel de près de 17 hectares n'a pas disparu pour autant. Désigné monument national dans son intégralité en 2015, le site ouvre sa première phase en tant que Musée national du chemin de fer en 2025. Ici, il ne s'agit pas seulement d'observer de vieilles locomotives, mais de découvrir comment les ateliers, les outils, les bains et les savoir-faire techniques préservent ensemble la mémoire de la mobilité d'une île.
 
-En 1930, l'Atelier ferroviaire de Taipei entre en chantier dans le secteur de Songshan. Il est mis en service officiellement en 1935. Ce n'est pas un bâtiment conçu pour le public, mais une usine existant pour que les trains retrouvent les rails à l'heure. Le site se consacre alors à la maintenance, l'assemblage, l'entretien et la réparation, devenant l'un des plus grands et plus anciens ateliers de réparation de matériel roulant encore existants à Taïwan.[^1]
+En 1930, les travaux de l'Atelier ferroviaire de Taipei ont débuté dans le secteur de Songshan. Il a été officiellement mis en service en 1935. Ce n'était pas un bâtiment conçu pour le public, mais une usine existant pour garantir que les trains reviennent à l'heure sur les rails. À l'époque, le site se concentrait sur la maintenance, l'assemblage et la réparation, devenant par la suite l'un des ateliers de réparation de véhicules ferroviaires les plus vastes et les plus anciens encore existants à Taïwan. [^1]
 
-Après 2012, l'Atelier ferroviaire de Taipei se retire progressivement de sa mission d'origine ; la page historique officielle en anglais indique que le déménagement s'achève fin 2013. Les chercheurs replacent ce déménagement dans le contexte de la modernisation de la TRA et de la mise en service du dépôt de Fugang.[^2] Les trains sont partis, laissant un domaine industriel de près de 17 hectares, ainsi que des décennies d'usure, de traces d'huile, de rails, d'outillages et d'équipements de vie laissés par le travail.[^3]
+Après 2012, l'Atelier ferroviaire de Taipei a progressivement cessé ses missions d'origine ; la page historique officielle en anglais indique que le déménagement s'est achevé fin 2013. Les chercheurs inscrivent ce transfert dans le contexte de la modernisation de la TRA (Taiwan Railways Administration) et de la mise en service du dépôt de véhicules de Fuguang. [^2] Les trains sont partis, laissant derrière eux un site industriel de près de 17 hectares, ainsi que l'usure, les traces d'huile, les rails, les machines et les installations de vie laissés par des décennies de travail. [^3]
 
-> 📝 **Note du commissaire :** Ce qu'on voit le plus facilement dans un musée du train, c'est la locomotive ; ce qu'on oublie le plus facilement, ce sont les gens qui la font tourner. L'Atelier ferroviaire de Taipei inverse l'ordre du regard : on regarde d'abord l'atelier, puis on comprend le train.
+> 📝 **Note du commissaire :** Dans un musée ferroviaire, ce que l'on voit le plus facilement, ce sont les locomotives ; ce que l'on oublie le plus souvent, ce sont les personnes qui permettaient à ces locomotives de fonctionner. L'Atelier ferroviaire de Taipei inverse l'ordre de visite : on observe d'abord l'usine pour ensuite comprendre le train.
 
 ## Ne pas mettre le train dans une vitrine
 
