@@ -13,17 +13,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-19T02:16:42.864046+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:32:13.648409+00:00'
 ---
 
-# Qing Dynasty Rule
+# Qing Rule
 
-> **30-second overview:** After the Qing dynasty annexed the Kingdom of Tungning in 1683, it ruled Taiwan for 212 years, transitioning from restrictive maritime prohibits to active governance through treaty port openings. The prefecture-county system and the large-scale Han Chinese immigration of this period carried over into Taiwan's later administrative divisions and Han-majority society; but the state invested little for most of its rule, so local order largely took shape on its own through land reclamation and competition between ethnic groups, and modernization reforms came only late, under foreign pressure.
+> **30-second overview:** After the Qing dynasty annexed the Zheng regime in 1683, it ruled Taiwan for 212 years, transitioning from passive maritime bans to proactive governance through the opening of ports and trade. The prefecture and county systems established during this period, along with large-scale Han Chinese migration, shaped Taiwan's subsequent administrative divisions and Han social structure; however, official investment was limited during the early and middle periods, with local order largely forming itself through land reclamation and ethnic competition, only pushing for modernization under external pressure in the late period.
 
-The 212 years of Qing rule over Taiwan (1683–1895) can be broadly divided into three phases: an early period of passive control, a middle period of a maturing immigrant society, and a late period of forced modernization under external threats. This history established the framework of an immigrant society dominated by Han Chinese and left behind the administrative divisions and folk culture still visible in Taiwan today.[^1]
+The 212 years of Qing rule over Taiwan (1683–1895) can be roughly divided into three stages: the early period of passive control, the middle period of a maturing immigrant society, and the late period of forced modernization due to external threats. This era established the social structure of an immigrant society with Han Chinese as the primary group and left behind the administrative divisions and folk culture still visible in Taiwan today. [^1]
 
 ## Shi Lang's Conquest and Early Governance
 
