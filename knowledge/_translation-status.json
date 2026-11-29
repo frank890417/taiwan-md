@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T05:11:53+08:00",
-    "zhCommitHead": "7e2d04df66",
+    "lastUpdated": "2026-11-30T06:47:28+08:00",
+    "zhCommitHead": "f0e6d67e33",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1184,
-        "stale": 9,
+        "fresh": 1185,
+        "stale": 8,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -134630,20 +134630,18 @@
         "es": {
           "path": "es/People/shen-pao-chen.md",
           "translatedFrom": "People/沈葆楨.md",
-          "sourceCommitSha": "c715b43d5",
-          "sourceContentHash": "sha256:0db6c2a854c9d1f9",
-          "sourceBodyHash": "sha256:619269e5a282feaa",
-          "translatedAt": "2026-09-15T19:45:25+08:00",
+          "sourceCommitSha": "e84540fcbc",
+          "sourceContentHash": "sha256:44021d61f9820efb",
+          "sourceBodyHash": "sha256:139bdaad2a6961fb",
+          "translatedAt": "2026-11-30T04:58:45+08:00",
           "translationLastCommit": "a1355f5a",
           "translationLastModified": "2026-10-31T08:41:46+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 33609,
+          "bytes": 33832,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+27 -11"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "fr": {
           "path": "fr/People/shen-pao-chen.md",
@@ -165498,8 +165496,8 @@
           "sourceContentHash": "sha256:b4a75ac70f58469c",
           "sourceBodyHash": "sha256:585533d05d06c77d",
           "translatedAt": "2026-11-29T13:36:08+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "6b413694",
+          "translationLastModified": "2026-11-30T05:11:53+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 24598,
@@ -197020,8 +197018,8 @@
           "sourceContentHash": "sha256:69c6b6d1e07b3c07",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-11-29T19:34:00.507323+00:00",
-          "translationLastCommit": "e2f718e2",
-          "translationLastModified": "2026-11-19T09:23:44+08:00",
+          "translationLastCommit": "6b413694",
+          "translationLastModified": "2026-11-30T05:11:53+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 19530,
