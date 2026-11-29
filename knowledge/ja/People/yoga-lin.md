@@ -1,32 +1,35 @@
 ---
-title: '林宥嘉：25点満点の〈Creep〉から、自分が完璧である必要がないと認めるまでの17年'
-description: '2007年7月6日、20歳の林宥嘉はRadioheadの〈Creep〉で《超級星光大道》第1回の25点満点優勝を果たした。その後3度の金曲奨最優秀男性歌手賞にノミネートされるもいずれも受賞を逃し、2018年からは過敏性腸症候群により6年間活動を余儀なくされた。2024年《王 Love, Lord》で4人のプロデューサーの一人を自ら務め、「以前の私はとても神経質で、いつも最高のパフォーマンスを出そうとしていた」と語った。17年かけて学んだこと、それは完璧を追いかけないということである。'
+title: '林宥嘉：25点満点の〈Creep〉から、完璧を求めない自分を受け入れるまでの17年'
+description: '『超級星光大道』第1回チャンピオン。2007年に20歳で敗者復活を果たし、Radioheadの〈Creep〉で25点満点を獲得。〈說謊〉や〈浪費〉といった楽曲で一世代の華語バラードを定義しながらも、金曲奨歌王の座には3度届かなかった。2018年からは過敏性腸症候群により活動を制限され、次のアルバムリリースまで8年を要した。2024年、彼は『王 Love, Lord』で4人のプロデューサーの一人を務め、「かつての自分は非常にこだわりが強く、常に最高のパフォーマンスを出そうとしていた」と認め、パートナーの睡眠の健康を意思決定に取り入れるようになった。17年かけて学んだこと、それは「完璧を追い求めない」ということである。'
 date: 2026-04-20
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行音樂'
+category: 'People'
 tags:
-  - 人物
-  - 林宥嘉
-  - Yoga Lin
-  - 超級星光大道
-  - 華語流行音樂
-  - 金曲獎
-  - 王 Love Lord
-  - 歌手
-  - 製作人
-  - 屏東
-readingTime: 10
+  [
+    '人物',
+    '林宥嘉',
+    'Yoga Lin',
+    '超級星光大道',
+    '華語ポップミュージック',
+    '金曲奨',
+    '王 Love Lord',
+    '歌手',
+    'プロデューサー',
+    '屏東',
+  ]
+subcategory: '流行音樂'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-18
 lastHumanReview: false
+researchReport: 'reports/research/2026-04/林宥嘉.md'
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: People/林宥嘉.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'People/林宥嘉.md'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: 2026-05-01T18:02:56+08:00
-featured: false
+translatedAt: '2026-11-29T03:53:01.378355+00:00'
 ---
 
 > **30秒概要：**
