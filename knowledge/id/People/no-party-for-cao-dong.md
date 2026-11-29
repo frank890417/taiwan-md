@@ -1,24 +1,24 @@
 ---
-title: 'Kaodong No Party: Dua Belas Tahun dari Jalan Caodong di Yangmingshan hingga Tiga Grammy Terbaik'
-description: 'Pada Penghargaan Golden Melody ke-28 tahun 2017, sebuah band beranggotakan empat orang yang memproduksi CD secara mandiri mengalahkan Mayday dengan meraih tiga penghargaan. Mereka menghilang selama tujuh tahun, termasuk kematian drummer Fanfan di rumah isolasi pada tahun 2021 dan dua tahun keheningan. Pada tahun 2023 mereka kembali dengan *Wahe*, dan pada Golden Melody ke-35 tahun 2024 mereka meraih tiga mahkota (Album Tahunan + Album Mandarin Terbaik + Band Terbaik); manajer menerima penghargaan atas nama mereka: "Kaodong tidak pernah hanya tentang empat orang di panggung."'
+title: 'No Party for Cao Dong: Dua Belas Tahun dari Jalan Cao Dong di Yangmingshan hingga Meraih Dua Penghargaan Grup Terbaik Golden Melody Awards'
+description: 'Grup musik indie beranggotakan empat orang yang dibentuk pada tahun 2012 di Jalan Cao Dong, Yangmingshan, Taipei. Pada tahun 2016, mereka menjual habis 2.000 keping CD buatan tangan "Chou Nu Er" dalam tiga hari secara mandiri. Pada tahun 2017, melalui lagu "Da Feng Chui", mereka mengalahkan Mayday secara telak di putaran pertama dan memenangkan tiga penghargaan Golden Melody Awards. Pada tahun 2021, drummer Fanfan meninggal dunia di hotel karantina, membuat grup ini terdiam selama hampir dua tahun. Mereka kembali pada tahun 2023 dengan lagu "Wa He" yang didedikasikan untuk Fanfan, dan pada tahun 2024 meraih tiga gelar Golden Melody Awards lagi—pada malam penghargaan, tidak ada seorang pun yang naik ke panggung, manajer mewakili mereka menerima penghargaan dan menyatakan: "No Party for Cao Dong tidak pernah hanya terdiri dari 4 orang yang berdiri di atas panggung."'
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Tokoh',
-    'Kaodong No Party',
+    'No Party for Cao Dong',
     'Wu Du',
     'Fanfan',
-    'Tsai Yifan',
-    'Yang Shixuan',
-    'Band',
-    'Golden Melody',
-    'Band Terbaik',
-    "Chou Nu'er",
-    'Wahe',
-    'Musik Independen',
-    'Post-Rock',
-    'Generasi Ular',
+    'Tsai Yi-fan',
+    'Yang Shih-hsuan',
+    'Grup Musik',
+    'Golden Melody Awards',
+    'Grup Terbaik',
+    'Chou Nu Er',
+    'Wa He',
+    'Musik Indie',
+    'Post-rock',
+    'Generasi Loser',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -32,26 +32,52 @@ imageCredit: '© 石皮有限公司／草東沒有派對'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://music.apple.com/tw/album/1676735354'
 perspectives:
-  [
-    "{'author': 'songstoryworks（采郁）', 'text': '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。', 'dimension': '典故考證（專業樂評人）', 'source': 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'}",
-    "{'author': 'ste_ven_1487', 'text': '貝斯黃世暄是誰 不是楊世暄嗎', 'dimension': '事實修正（讀者抓錯）', 'source': 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'}",
-    "{'author': 'r3dlin', 'text': '破瓦相合，雖聚而不齊', 'dimension': '典故擴寫（讀者補充）', 'source': 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'}",
-    "{'author': 'tiongkhola', 'text': '看 AI 寫自己的故事 🤔', 'dimension': 'AI 書寫質疑 × Tag 當事人', 'source': 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'}",
-    "{'author': 'guangze_zunwang_', 'text': '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂', 'dimension': '詩意共鳴（讀者自述情境）', 'source': 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'}",
-    "{'author': 'qzop78335', 'text': '又想聽草東了', 'dimension': '擴散回饋（聽音意願觸發）', 'source': 'Threads 孢子 #33 留言 2026-04-19 ~23:00'}",
-    "{'author': 'yang__1211', 'text': '看不懂最後一段要表達什麼', 'dimension': '讀者困惑（結尾理解障礙）', 'source': 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'}",
-    "{'author': 'ceider_01101', 'text': '留友聽好音樂😌', 'dimension': '擴散推薦', 'source': 'Threads 孢子 #33 留言 2026-04-18 16:39'}",
-  ]
+  - author: 'songstoryworks（采郁）'
+    text: '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。'
+    dimension: '典故考證（專業樂評人）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'
+  - author: 'ste_ven_1487'
+    text: '貝斯黃世暄是誰 不是楊世暄嗎'
+    dimension: '事實修正（讀者抓錯）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'
+  - author: 'r3dlin'
+    text: '破瓦相合，雖聚而不齊'
+    dimension: '典故擴寫（讀者補充）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'
+  - author: 'tiongkhola'
+    text: '看 AI 寫自己的故事 🤔'
+    dimension: 'AI 書寫質疑 × Tag 當事人'
+    source: 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'
+  - author: 'guangze_zunwang_'
+    text: '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂'
+    dimension: '詩意共鳴（讀者自述情境）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'
+  - author: 'qzop78335'
+    text: '又想聽草東了'
+    dimension: '擴散回饋（聽音意願觸發）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00'
+  - author: 'yang__1211'
+    text: '看不懂最後一段要表達什麼'
+    dimension: '讀者困惑（結尾理解障礙）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'
+  - author: 'ceider_01101'
+    text: '留友聽好音樂😌'
+    dimension: '擴散推薦'
+    source: 'Threads 孢子 #33 留言 2026-04-18 16:39'
 sporeLinks:
-  [
-    "{'id': 33, 'platform': 'threads', 'date': '2026-04-18', 'url': 'https://www.threads.com/@taiwandotmd/post/DXQ_in_Ew0*'}",
-    "{'id': 34, 'platform': 'x', 'date': '2026-04-18', 'url': 'https://x.com/taiwandotmd/status/2045412116665172331'}",
-  ]
+  - id: 33
+    platform: 'threads'
+    date: '2026-04-18'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXQ_in_Ew0*'
+  - id: 34
+    platform: 'x'
+    date: '2026-04-18'
+    url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187af'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:62a474db99f7907b'
 sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-09-17T06:43:41+08:00'
+translatedAt: '2026-11-29T03:26:31.282687+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Kaodong No Party adalah band independen beranggotakan empat orang yang dibentuk pada tahun 2012 di persimpangan Jalan Jianxian dan Jalan Caodong di Yangmingshan, Taipei. Pada tahun 2016, mereka menjual habis 2.000 CD buatan tangan dalam tiga hari; pada Golden Melody ke-28 tahun 2017, mereka secara telak memenangkan Band Terbaik (mengalahkan Mayday), Pendatang Baru Terbaik, dan Lagu Tahunan ([〈Dàfēng Chuī〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA)) dengan suara 19, 19, dan 18. Pada tanggal 30 Oktober 2021, drummer Fanfan (Tsai Yifan, 26 tahun) meninggal di rumah isolasi di Taipei, membuat band terdiam selama hampir dua tahun. Pada 20 Mei 2023 mereka merilis album kedua _Wahe_—"Wahe" ditemukan dalam _Shiji. Rulin Liezhuan_, dengan makna tambahan "memecahkan genteng dan menyatukan, meskipun dikatakan bersatu tetapi tidak seragam," yang berasal dari anotasi Yan Shigu pada _Hanshu. Li Lu Zhu Liu Shusun Zhuan_ dari Dinasti Tang.[^19] Pada tahun 2024 mereka meraih tiga mahkota di Golden Melody ke-35: Album Tahunan + Album Mandarin Terbaik + Band Terbaik dengan _Wahe_; malam penerimaan penghargaan, band tidak hadir dan manajer menerima atas nama mereka, menyatakan: "Kaodong No Party tidak pernah hanya tentang empat orang yang berdiri di panggung." Ini adalah kisah dua belas tahun, intinya adalah **kehilangan, keheningan, kembali, kehilangan lagi, keheningan lagi, dan kembali lagi**.
