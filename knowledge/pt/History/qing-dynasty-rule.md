@@ -18,17 +18,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-19T02:22:14.126101+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:33:30.566973+00:00'
 ---
 
-# Período Qing
+# Período de domínio Qing
 
-> **Visão geral em 30 segundos:** Após anexar o reino Ming Cheng Chenggong em 1683, a dinastia Qing governou Taiwan durante 212 anos, atravessando uma transição da política passiva de proibição marítima para uma governação ativa com a abertura de portos. Estabeleceu o sistema de prefeituras e condados, promoveu a imigração han em larga escala, desenvolveu a economia agrícola e, sob pressão externa, empreendeu reformas de modernização, lançando as bases para a formação da sociedade e cultura taiwanesas posteriores.[^1]
+> **Resumo em 30 segundos:** Após a anexação do regime de Zheng Chenggong pela Dinastia Qing em 1683, o governo Qing governou Taiwan por 212 anos, passando de uma política passiva de proibição marítima para uma gestão ativa de abertura de portos e comércio. O sistema de prefeituras e condados estabelecido nesse período, juntamente com a imigração em massa de Han, moldou as divisões administrativas e a estrutura da sociedade Han que Taiwan mantém até hoje; no entanto, durante o início e o meio desse período, o investimento oficial foi limitado, e a ordem local formou-se majoritariamente através da colonização e da competição entre grupos étnicos, com reformas de modernização sendo impulsionadas apenas no final, sob pressão externa.
 
-O domínio Qing sobre Taiwan (1683-1895) divide-se grosso modo em três fases: controlo passivo no período inicial, maturação da sociedade de imigrantes no período médio, e modernização forçada sob pressão externa no período final. Esta história consolidou o padrão de uma sociedade de imigrantes de maioria han e deixou divisões administrativas e cultura popular ainda visíveis em Taiwan hoje.[^1]
+Os 212 anos de domínio Qing em Taiwan (1683–1895) podem ser divididos aproximadamente em três fases: o período inicial de controle passivo, o período intermediário de amadurecimento da sociedade imigrante e o período tardio, marcado pela modernização forçada devido a pressões externas. Esta história estabeleceu a estrutura de uma sociedade imigrante com os Han como sujeito principal, além de deixar as divisões administrativas e a cultura popular que ainda são visíveis em Taiwan hoje. [^1]
 
 ## Shi Lang pacifica Taiwan e a governação inicial
 
