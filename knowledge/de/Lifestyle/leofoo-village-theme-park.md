@@ -15,13 +15,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-18T00:53:15+08:00'
+translatedAt: '2026-11-29T00:11:57.838019+00:00'
 ---
 
 > **30-Sekunden-Überblick:** 1979 begann Leofoo Village in Guanxi, Hsinchu, als 73 Hektar großer Wildpark mit Freigehegen. In den 1990er Jahren kamen vier exotische Themenbereiche, Achterbahnen und ein Wasserpark hinzu, sodass Tierbeobachtung, Nervenkitzel und Familienurlaub denselben Zeitplan teilten. Sein gegenintuitivster Aspekt: Ein Park, der Leben umso erfolgreicher zur Reise macht, desto weniger lässt er sich allein nach Vergnügungspark-Maßstäben verwalten.

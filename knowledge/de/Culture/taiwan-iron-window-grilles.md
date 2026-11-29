@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T05:57:39+08:00'
+translatedAt: '2026-11-29T00:29:11.740096+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Eisenfensterblumen (Tiechuanghua) tauchten bereits während der japanischen Kolonialzeit in der taiwanischen Architektur auf, wurden jedoch durch die Metallbeschaffung im Krieg unterbrochen. Von den späten 1960er bis zu den 1970er Jahren verbreiteten sie sich mit dem Wohnungsbau und der Stahlversorgung. Sie dienten als Diebstahlschutz, Lichtquelle und Dekoration und hielten gleichzeitig Beruf, Glauben und Familienerinnerungen der Bewohner an der Straße fest. Dieser Artikel beschreibt anhand von Beispielen – von den 48 Fenstern des Legislativ-Yuans 1958 über die Feldstudien von „Lao Yu Yan“ bis hin zur Erhaltung historischer Gebäude in Lukang – warum diese anonymen Eisenarbeiten zu einer Geschichte des alltäglichen Lebens wurden.

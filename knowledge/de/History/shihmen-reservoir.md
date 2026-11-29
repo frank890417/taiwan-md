@@ -10,6 +10,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -18,10 +22,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-18T00:53:15+08:00'
+translatedAt: '2026-11-28T23:54:09.062191+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im April 1954 wurde der Designausschuss für den Shimen-Stausee gegründet; die Wasserknappheit im Taoyuan-Becken, die finanziellen Schwierigkeiten der Nachkriegsregierung und die US-Hilfetechnik wurden in einen technischen Plan integriert. Am 14. Juni 1964 wurde der Stausee fertiggestellt und war der erste multifunktionale Stausee Taiwans. Er versorgte mit Bewässerung und Trinkwasser, aber er trug auch die Debatten der Ingenieure, die Verträge ausländischer Berater, die Umsiedlung der Bewohner der überfluteten Gebiete sowie die Entscheidung darüber, wem das Wasser zugewiesen werden sollte. Dieser Artikel betrachtet den Stausee als Schauplatz des Zusammentreffens von Technik, Verwaltung und lokalem Leben.[^1] [^2] [^3]

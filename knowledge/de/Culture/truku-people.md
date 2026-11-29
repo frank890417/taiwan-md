@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-11-29T00:05:07.837266+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Im Jahr 2004 wurde das Truku-Volk als zwölntes offiziell anerkanntes indigene Volk Taiwans registriert. Doch dieser Name entstand nicht erst in diesem Jahr. Nach der Schlacht von Taroko im Jahr 1914 wurden die Bergbauern gezwungen, in die Täler zu ziehen, und das kollektive Gedächtnis wurde langsam durch mündliche Überlieferung der Ältesten, eigene Erkundungsreisen der Stämme und die Namensrückgewinnung wiederhergestellt. Huang Chang-hsing ging von 65 auf 75 Jahre und fand mit den Stammesmitgliedern über 300 alte Siedlungspunkte: Die Namensrückgewinnung gab ihnen einen Namen, aber erst das Zurücklaufen in die Berge machte diesen Namen zu einem gelebten Leben.
+> **30-Sekunden-Überblick:** Im Jahr 2004 wurden die Truku als das zwölfte offiziell anerkannte indigene Volk Taiwans registriert. Doch dieser Name entstand nicht erst in diesem Jahr. Nach der Schlacht von Taroko im Jahr 1914 wurden die Bergstämme gezwungen, in die Ausläufer der Berge abzuwandern; das kollektive Gedächtnis des Volkes wurde erst mühsam durch mündliche Überlieferungen der Ältesten, Erkundungen der Stammesmitglieder und Bewegungen zur Rückgewinnung der Namensrechte wiederhergestellt. Huang Chang-hsing begleitete diesen Prozess von seinem 65. bis zu seinem 75. Lebensjahr und fand gemeinsam mit den Stammesmitgliedern über 300 alte Siedlungsplätze: Die Rückgewinnung des Namens war nur der erste Schritt; erst die Rückkehr in die Wälder und Berge macht aus einer Bezeichnung wieder eine gelebte Realität.
 
-![Vertreter der Truku-Stämme und Vertreter der japanischen Regierung im Jahr 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_Treffen von Vertretern der Truku-Stämme und der japanischen Regierung im Jahr 1910. Unbekannter Autor. Wikimedia Commons, Public Domain._
+![Vertreter verschiedener Truku-Gemeinschaften treffen sich 1910 mit Vertretern der japanischen Regierung](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Vertreter verschiedener Truku-Gemeinschaften treffen sich 1910 mit Vertretern der japanischen Regierung. Unbekannter Autor. Wikimedia Commons, Gemeinfrei._
 
 ## Huang Chang-hsing legt die Karte auf den Bergpfad
 
@@ -169,20 +173,20 @@ Die administrative Bestätigung von 2004 war ein klarer Tag, aber kein Ende der 
 
 ## Referenzen
 
-[^1]: [CNA: Älteste der Truku durchqueren die Berge und dokumentieren Migrationsreste](https://www.cna.com.tw/news/acul/202408310089.aspx) — Berichterstattung von CNA im Jahr 2024, Interview mit dem Truku-Ältesten Huang Chang-hsing, Dokumentation seiner Erkundungen des traditionellen Gebiets, Forschung zur Migration, Jugendtraining und über 300 alte Siedlungspunkte.
+[^1]: [CNA: Der Taroko-Älteste Huang Chang-hsing durchstreifte jahrzehntelang die Wälder und dokumentierte die Spuren der Migration seines Volkes](https://www.cna.com.tw/news/acul/202408310089.aspx) — Ein Kulturbericht der Central News Agency (CNA) aus dem Jahr 2024 über ein Interview mit dem Taroko-Ältesten Huang Chang-hsing, der seine Untersuchungen in traditionellen Gebieten, Migrationsstudien, die Ausbildung von Jugendlichen und über 300 ehemalige Stammsiedlungen dokumentiert.
 
-[^2]: [Taiwanische Stammeskulturdatenbank: Historische Migration – Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Artikel der Kommission für indigene Angelegenheiten von Taipeh, der die Geschichte des Volkes dokumentiert, einschließlich De Luk Wan, der Ostwanderung nach Hualien, der Siedlungsverteilung und der Migration nach dem Ereignis von 1914.
+[^2]: [Taiwan Indigenous Culture Knowledge Network: Historische Migration – Die Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Ein vom Ausschuss für Angelegenheiten der Ureinwohner der Stadt Taipeh gepflegter Artikel zur ethnischen Geschichte, der die De-Lu-Wan-Region, die Ostmigration nach Hualien, die Stammesverteilung und die Migration nach den Ereignissen von 1914 zusammenfasst.
 
-[^3]: [Indigenes Volkskomitee: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Die englische Gruppenbeschreibung des indigenen Volkskomitees, die die offizielle Anerkennung im Jahr 2004, die Bevölkerungsstatistik von 2020 sowie kulturelle Informationen wie Weberei, Musterung, Ahnenkult und Gaya enthält.
+[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Die englischsprachige Vorstellungsseite der ethnischen Gruppe des Rats für Angelegenheiten der Ureinwohner, die die offizielle Anerkennung im Jahr 2004, demografische Daten von 2020 sowie kulturelle Informationen über Weberei, Gesichtstätowierungen, Ahnengeister und gaya enthält.
 
-[^4]: [Nationales Kulturgedächtnis: Namensrückgewinnung des Truku-Volkes](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Interviewmaterial aus der Datenbank des Ministeriums für Kultur Taiwans, das die Erklärung von Teyra Yudaw über die Namensrückgewinnung, das Bewusstsein innerhalb der letzten 12 Jahre und die mündliche Geschichte enthält.
+[^4]: [National Cultural Memory Bank: Die Bewegung zur Namenskorrektur der Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Interview-Videoarchive des Taiwan Story Island (Ministerium für Kultur), die Erläuterungen von Teyra Yudaw zur Namenskorrektur-Bewegung, dem Bewusstsein innerhalb des Stammes in den ersten 12 Jahren und zur Arbeit mit der mündlichen Überlieferung enthalten.
 
-[^5]: [Online-Bibliothek der Künste: Ethnische Vorstellung und/oder ethnische Wiederbelebung – Bedeutung und Dilemmata der Truku (Stammes-)Namensrückgewinnung](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Zusammenfassung des wissenschaftlichen Artikels von Zhao Zhongqi aus dem Jahr 2004, der die Klassifizierung des Truku-Volkes als Tayag, die Namensrückgewinnung und die Streitigkeiten um den Namen danach diskutiert.
+[^5]: [Airiti Library: Ethnische Vorstellungskraft und/oder ethnische Wiederbelebung – Die Bedeutung und die Schwierigkeiten der Separations- und Namenskorrektur-Bewegung der Truku](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Zusammenfassung eines akademischen Artikels von Zhao Zhong-qi aus dem Jahr 2004, der die Klassifizierungshistorie der Truku als Teil der Atayal, die Bewegung zur Namenskorrektur und die Kontroversen um den Namen nach der Korrektur diskutiert.
 
-[^6]: [Indigene historische Texte: Traditionelle Werte im Angesicht der japanischen Herrschaft – Die Schlacht von Taroko](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Ein Artikel aus dem elektronischen Zeitschriftenarchiv des indigenen Volkskomitees, der den Konflikt zwischen den Lebenswerten des Truku-Volkes und der japanischen Herrschaft analysiert.
+[^6]: [Dokumente der Ureinwohner: Die traditionellen Werte angesichts der Kolonialherrschaft am Beispiel der Truku-Kriege gegen Japan](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Ein Artikel in der elektronischen Fachzeitschrift des Rats für Angelegenheiten der Ureinwohner, der den Zeitpunkt, das militärische Ausmaß der Kriege von 1914 sowie den Konflikt zwischen den Lebenswerten der Truku und der japanischen Herrschaft analysiert.
 
-[^7]: [Wörterbuch der indigenen Völker Taiwans: Schlacht von Taroko](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Ein Eintrag in der Datenbank für indigene Geschichte und Kultur, der historische Materialien zu den japanischen Truppen von Ost und West, den Grenzzonen, der Stammesanzahl und der nachfolgenden Waffenbeschlagnahmung zusammenfasst.
+[^7]: [Enzyklopädie der Ureinwohner Taiwans: Die Truku-Kriege](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Ein Eintrag aus der Datenbank für die Erforschung von Geschichte und Kultur der Ureinwohner, der historische Quellen wie die Ost- und Westarmeen von 1914, die Verteidigungslinien (Aiyong Line), die Anzahl der Stämme und die Beschlagnahmung von Waffen nach dem Krieg zusammenfasst.
 
-[^8]: [Themenseite des Nationalparks Taiwans: Jagdkultur und Metallkunst des Truku-Volkes](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Ein Themenartikel des Nationalparks, der die Jagdsaison, die Regeln der Jagdgebiete, die Gruppenkooperation, die Verwendung von Messern und die Originalaussage des Waffenherstellers Xu Youxiang vorstellt.
+[^8]: [Taiwan Nationalpark-Themennetzwerk: Die Jagdkultur und die Schmiedekunst der Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Ein Themenartikel der Nationalparks, der Jagdsaisons, Regeln für Jagdgebiete, Gruppenkooperation, Verwendungszwecke von Werkzeugen und Originalzitate des Messerschmieds Hsu Yu-hsiang vorstellt.
 
-[^9]: [Indigenes Volkskomitee: Truku-Volk](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Ein chinesischer Gruppenbericht, der kulturelle Daten wie Hauptsiedlungsgebiete, Gaya, Tminun-Weberei, Musterung, Landwirtschaft, Häuserbau, Hackbrett und Pfeifenorgel zusammenfasst.
+[^9]: [Rat für Angelegenheiten der Ureinwohner: Die Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Ein chinesischsprachiger Artikel zur ethnischen Vorstellung, der kulturelle Daten zu Hauptwohnorten, gaya, tminun (Weberei), Gesichtstätowierungen, Landwirtschaft, Häusern, Xylophonen und Mundharmonikas zusammenfasst.
