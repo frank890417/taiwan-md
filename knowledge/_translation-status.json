@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T02:57:24+08:00",
-    "zhCommitHead": "e79c60020f",
+    "lastUpdated": "2026-11-30T03:03:22+08:00",
+    "zhCommitHead": "be52e7b8aa",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -68,34 +68,34 @@
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1183,
-        "stale": 9,
+        "fresh": 1184,
+        "stale": 8,
         "metadata_stale": 5,
         "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1197,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 6,
         "metadata_stale": 3,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1197,
-        "fresh": 1175,
+        "fresh": 1176,
         "stale": 13,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 3,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1188,
+        "fresh": 1189,
         "stale": 6,
         "metadata_stale": 1,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "ru": {
@@ -58492,20 +58492,18 @@
         "hi": {
           "path": "hi/Lifestyle/taipei-bus-307.md",
           "translatedFrom": "Lifestyle/307taipeibus.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:c1027a26b2054b2e",
           "sourceBodyHash": "sha256:48c6ab2b08ee901b",
-          "translatedAt": "2026-09-13T05:56:51+08:00",
+          "translatedAt": "2026-11-29T13:36:06+08:00",
           "translationLastCommit": "8752e849",
           "translationLastModified": "2026-09-22T00:56:34+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 45865,
+          "bytes": 50699,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/taipei-bus-307.md",
@@ -117686,7 +117684,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:36:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 18183,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -117701,8 +117712,8 @@
           "sourceContentHash": "sha256:253902eb7f578ed6",
           "sourceBodyHash": "sha256:d91374b4ef135422",
           "translatedAt": "2026-11-29T13:36:09+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "be52e7b8",
+          "translationLastModified": "2026-11-30T02:57:24+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 27129,
@@ -124741,7 +124752,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 29271,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/huang-hung-cheng.md",
@@ -124750,8 +124774,8 @@
           "sourceContentHash": "sha256:9a1d3d824f5eb818",
           "sourceBodyHash": "sha256:8653842c92c38043",
           "translatedAt": "2026-11-29T13:36:09+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "be52e7b8",
+          "translationLastModified": "2026-11-30T02:57:24+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 34913,
@@ -165352,18 +165376,18 @@
         "id": {
           "path": "id/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-07-25T09:23:05+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-29T13:36:02+08:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 12957,
+          "footnoteDefs": 14,
+          "bytes": 15791,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Food/chiayi-turkey-rice.md",
@@ -213738,8 +213762,8 @@
           "sourceContentHash": "sha256:b6adc2d6dc1fc049",
           "sourceBodyHash": "sha256:5ee0d26a37e40625",
           "translatedAt": "2026-11-29T17:15:31.019621+00:00",
-          "translationLastCommit": "038f232e",
-          "translationLastModified": "2026-11-28T05:28:10+08:00",
+          "translationLastCommit": "be52e7b8",
+          "translationLastModified": "2026-11-30T02:57:24+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 94469,
