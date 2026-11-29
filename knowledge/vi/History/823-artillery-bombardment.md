@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-06T19:56:06.524337+00:00'
+translatedAt: '2026-11-29T00:07:35.467629+00:00'
 ---
 
-**Tóm tắt 30 giây:** Chiều ngày 23 tháng 8 năm 1958, hàng trăm cửa pháo đồng loạt bắn về phía Kim Môn, trong 85 phút đầu tiên đã rơi hơn ba vạn phát đạn pháo. Sau bốn mươi tư ngày chiến tranh pháo binh cường độ cao, Kim Môn không quay về đời sống bình yên, mà bước vào giai đoạn pháo kích gián đoạn «đơn đánh đôi không đánh», cho đến năm 1979 mới dừng lại. Để hiểu sự kiện 823, không thể chỉ nhìn phía nào giữ được đảo. Còn phải xem một hòn đảo diện tích chưa đến 150 km², làm sao để chiến lược quân sự, di cư dân cư và sau này việc bảo tồn di tích chiến trường chồng chất lên nhau trong cùng một không gian sống.
+> **Tóm tắt trong 30 giây:** Chiều ngày 23 tháng 8 năm 1958, hàng trăm khẩu pháo đồng loạt khai hỏa hướng về Kim Môn, chỉ riêng đợt tấn công đầu tiên kéo dài 85 phút đã trút xuống hơn 30.000 quả đạn. Sau 44 ngày pháo kích cường độ cao, Kim Môn không trở lại cuộc sống hòa bình thường nhật mà bước vào giai đoạn pháo kích ngắt quãng theo kiểu "đánh đơn, không đánh đôi", kéo dài cho đến tận năm 1979 mới chấm dứt. Để hiểu về sự kiện 823, không thể chỉ nhìn vào việc bên nào đã giữ vững được hòn đảo. Cần phải xem xét cách một hòn đảo có diện tích chưa đầy 150 km vuông đã khiến các chiến lược quân sự, quá trình di cư của cư dân và việc bảo tồn chiến trường sau này cùng tồn tại chồng lấp trong một không gian sinh hoạt duy nhất.
 
-Lúc 17 giờ 30 phút chiều ngày 23 tháng 8 năm 1958, các đảo Kim Môn chính, Tiểu Kim Môn, Đại Đản, Nhị Đản cùng bị pháo kích dày đặc. Sóng đầu tiên kéo dài 85 phút, với hơn ba vạn phát đạn. Trung tướng Cát Tinh Văn, Phó tư lệnh Bộ chỉ huy Phòng vệ Kim Môn, và những người khác hy sinh trong ngày hôm đó. Đó không phải là một «khủng hoảng» chỉ xảy ra trên bản đồ, mà là một buổi chiều nơi tư lệnh bộ, làng xã, bệnh viện và cảng biển cùng một lúc bị ngắt quãng.[^1]
+Vào lúc 5 giờ 30 phút chiều ngày 23 tháng 8 năm 1958, các đảo Kim Môn lớn, Kim Môn nhỏ cùng với Đại Đảm, Nhị Đảm và các đảo khác đồng loạt hứng chịu đợt pháo kích dữ dội. Đợt tấn công đầu tiên kéo dài 85 phút với hơn 30.000 quả đạn pháo. Trung tướng Cát Tinh Văn (Ji Xing-wen), Phó Tư lệnh Bộ Phòng thủ Kim Môn cùng nhiều sĩ quan khác đã tử trận trong ngày hôm đó. Đó không chỉ là một "cuộc khủng hoảng" diễn ra trên bản đồ, mà là một buổi chiều khi các sở chỉ huy, làng mạc, bệnh viện và cảng biển đồng loạt bị tê liệt. [^1]
 
 ![Bảo tàng Chiến sử 823, năm 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Ảnh: Seasurfer chụp, CC BY-SA 3.0. Ảnh từ [trang tập tin Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Ảnh: Seasurfer chụp, CC BY-SA 3.0. Ảnh từ [trang tệp Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-Cuộc chiến tranh này sau đó được gọi là «Chiến tranh pháo 823», trong các nghiên cứu của Mỹ và quốc tế cũng thường gọi là «Cuộc khủng hoảng Đài Hải lần thứ hai». Sự khác biệt về tên gọi nhắc nhở chúng ta: cùng một cuộc chiến pháo vừa là thảm họa của địa phương Kim Môn, vừa là một nút gãy trong trật tự Chiến tranh Lạnh có thể kéo Mỹ, Trung Quốc và các đồng minh của Mỹ cùng lún vào đó.[^2]
+Cuộc chiến này sau đó được gọi là "Pháo chiến 823", và trong các nghiên cứu quốc tế cũng như tại Hoa Kỳ, nó thường được gọi là "Cuộc khủng hoảng eo biển Đài Loan lần thứ hai". Sự khác biệt về tên gọi nhắc nhở chúng ta rằng: cùng một cuộc pháo kích này vừa là thảm họa địa phương của Kim Môn, vừa là một nút thắt trong trật tự Chiến tranh Lạnh có khả năng kéo cả Hoa Kỳ, Trung Quốc và các đồng minh của Mỹ vào vòng xoáy xung đột. [^2]
 
 ## Không phải chỉ một ngày pháo chiến
 

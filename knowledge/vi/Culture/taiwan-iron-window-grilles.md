@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T08:01:11+08:00'
+translatedAt: '2026-11-28T23:10:46.735034+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Hoa sắt cửa sổ (鐵窗花) đã xuất hiện trong kiến trúc Đài Loan từ thời Nhật trị, bị gián đoạn do việc thu hồi kim loại trong chiến tranh, và trở nên phổ biến từ cuối thập niên 1960 đến thập niên 1970 cùng với sự phát triển của nhà ở và nguồn cung thép. Chúng vừa có chức năng chống trộm, lấy sáng, vừa mang tính trang trí, lưu giữ nghề nghiệp, tín ngưỡng và ký ức gia đình của chủ nhà trên đường phố. Bài viết này đi từ 48 ô hoa sắt tại Nghị viện tỉnh Đài Loan năm 1958, đến những ghi chép thực địa của studio Lão Ốc Nhan (老屋顏), cũng như việc bảo tồn nhà cổ và kiến trúc lịch sử tại Lộc Cảng (Lukang) để giải thích lý do tại sao một vật dụng sắt thép không tên tuổi lại có thể trở thành một phần lịch sử đời sống thường nhật của người dân.

@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-06T03:59:46.448522+00:00'
+translatedAt: '2026-11-28T23:12:07.206378+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Năm 1997, lan hồ điệp Đài Loan bắt đầu ghi nhận thành tích xuất khẩu; đến năm 2011, giá trị xuất khẩu theo thống kê chính thức đã tăng từ 3,533 triệu USD lên 98,474 triệu USD, nhưng con đường này không đơn giản chỉ là hái hoa rồi gửi đi. Đài Loan đã nối liền chọn tạo giống, nhân nhanh mô, quản lý nhà kính, kiểm dịch, vận tải đường biển, ép hoa ở nước ngoài với quyền giống cây trồng thành một chuỗi cung ứng, biến một loài cây cần chăm sóc kỹ lưỡng thành sản phẩm nông nghiệp có thể giao dịch xuyên quốc gia.

@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-11-28T23:02:10.779097+00:00'
 ---
 
-> **30 giây tóm tắt:** Năm 2004, dân tộc Truku trở thành dân tộc bản địa được công nhận thứ 12 của chính phủ Đài Loan. Nhưng cái tên này không phải là mới được tạo ra vào năm đó. Sau chiến dịch Truku năm 1914, những bản làng sâu trong rừng bị buộc phải di chuyển xuống chân núi, và ký ức dân tộc được lấy lại từng chút một thông qua lời kể của người già, sự điều tra của cộng đồng và phong trào đặt lại tên gọi. Huang Changxing từ 65 tuổi đến 75 tuổi đi tìm lại hơn 300 điểm làng cũ cùng cộng đồng. Việc đặt lại tên gọi chỉ là lấy lại cách gọi, nhưng phải trở lại rừng núi mới thực sự biến cái tên thành một phần của cuộc sống.
+**30 giây tổng quan:** Năm 2004, dân tộc Truku trở thành dân tộc bản địa thứ 12 được chính quyền Đài Loan chính thức công nhận. Tuy nhiên, cái tên này không phải mới ra đời vào năm đó. Sau Chiến dịch Truku năm 1914, các bộ lạc sâu trong núi bị buộc phải di cư xuống chân núi, còn ký ức của dân tộc thì nhờ lời kể của các cụ già, việc các người đồng bào đi thực địa và phong trào đặt lại tên gọi mà dần dần tìm lại được. Hoàng Trưởng Hưng từ 65 tuổi đến 75 tuổi, cùng đồng bào đã tìm thấy hơn 300 địa điểm bộ lạc cũ: việc đặt lại tên gọi lấy lại được là danh xưng, còn đi lại rừng núi mới biến danh xưng đó thành cuộc sống.
 
-![Hội đại diện các xã Truku và đại diện chính phủ Nhật Bản năm 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_1910, hội đại diện các xã Truku và đại diện chính phủ Nhật Bản. Tác giả không rõ. Wikimedia Commons, phạm vi công cộng._
+![1910 年太魯閣各社代表人物與日本政府代表會面](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Năm 1910, các đại diện các xã Truku gặp gỡ đại diện chính phủ Nhật Bản. Tác giả không rõ. Wikimedia Commons, công cộng._
 
 ## Huang Changxing phết bản đồ lên con đường núi
 
@@ -169,20 +173,20 @@ Sự công nhận năm 2004 là một ngày quyết định rõ rệt, nhưng kh
 
 ## Tài liệu tham khảo
 
-[^1]: [Tânhương: Trường lão Truku Huang Changxing đi qua rừng núi hàng chục năm, ghi lại dấu vết di chuyển của dân tộc](https://www.cna.com.tw/news/acul/202408310089.aspx) — Báo cáo văn hóa của Tânhương năm 2024, phỏng vấn trường lão Truku Huang Changxing, ghi nhận hoạt động điều tra lĩnh vực truyền thống, nghiên cứu di chuyển và hơn 300 điểm làng cũ.
+[^1]: [Thông tấn xã Trung ương: Lão trưởng Taroko Hoàng Trưởng Hưng đi lại rừng núi hàng chục năm, ghi lại di tích di cư của đồng bào](https://www.cna.com.tw/news/acul/202408310089.aspx) — Báo đạo văn hóa năm 2024 của Thông tấn xã Trung ương, phỏng vấn lão trưởng tộc Taroko Hoàng Trưởng Hưng, ghi lại việc khảo sát lãnh thổ truyền thống, nghiên cứu di cư, đào tạo thanh niên và hơn 300 điểm cũ của các bộ lạc.
 
-[^2]: [Mạng lưới kiến thức văn hóa dân tộc bản địa Đài Bắc: Lịch sử di chuyển — Dân tộc Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Bài viết lịch sử do Sở Affair Dân tộc Bản địa Thành phố Đài Bắc quản lý, tổng hợp lịch sử di chuyển của Đắk Lâm, sự di chuyển về phía đông tới Hualien, sự phân bố của các bản làng và sự kiện năm 1914.
+[^2]: [Mạng lưới Kiến thức Văn hóa Dân tộc Nguyên cư Taiwan: Di cư lịch sử — Tộc Taroko](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Bài viết lịch sử dân tộc do Ủy ban Sự vụ Dân tộc Nguyên cư Thành phố Đài Bắc duy trì, tổng hợp về Đức Lộc Vân, di cư về phía Đông đến Hoa Liên, phân bố bộ lạc và di cư sau sự kiện năm 1914.
 
-[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Trang giới thiệu dân tộc tiếng Anh của Ủy ban Dân tộc Bản địa, ghi nhận sự công nhận năm 2004, số liệu thống kê dân số năm 2020, cùng với thông tin văn hóa như nghệ thao, xăm mặt, niềm tin tổ tiên và gaya.
+[^3]: [Hội đồng Dân tộc Nguyên cư: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Trang giới thiệu dân tộc bằng tiếng Anh của Ủy ban Dân tộc Nguyên cư, nêu rõ việc công nhận chính thức năm 2004, thống kê dân số năm 2020, cũng như thông tin văn hóa như dệt vải, văn mặt, tổ tiên thần linh và gaya.
 
-[^4]: [Kho ký ức văn hóa quốc gia: Phong trào đặt lại tên gọi của dân tộc Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Tài liệu video phỏng vấn do Đảo Câu chuyện Đài Loan của Bộ Văn hóa xây dựng, thu thập lời giải thích của Teyra Yudaw về phong trào đặt lại tên gọi, nhận thức trong 12 năm trước và công việc lịch sử truyền miệng.
+[^4]: [Kho Lưu trữ Văn hóa Quốc gia: Phong trào chính danh tộc Taroko](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Tài liệu hình ảnh phỏng vấn do Bộ Văn hóa lưu trữ tại Đảo Câu chuyện Taiwan, ghi nhận lời giải thích của Teyra Yudaw về phong trào chính danh, nhận thức nội bộ tộc người 12 năm trước và công tác lịch sử khẩu truyền.
 
-[^5]: [Thư viện điện tử Airc: Niềm tin dân tộc và/hoặc sự phục hồi dân tộc — ý nghĩa và thách thức của phong trào tách rời/đặt lại tên gọi của Truku](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Tóm tắt bài nghiên cứu học thuật của Zhao Zhongqi năm 2004, thảo luận về lịch sử phân loại của dân tộc Truku vào nhóm Thày, phong trào đặt lại tên gọi và tranh cãi về cách sử dụng tên gọi sau khi đặt lại.
+[^5]: [Thư viện trực tuyến Hoa Nghệ: Tưởng tượng dân tộc và/hoặc phục hưng dân tộc — Ý nghĩa và困境 của phong trào tách biệt/chính danh tộc Taroko](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Tóm tắt bài viết học thuật năm 2004 của Triệu Trung Kỳ, thảo luận lịch sử phân loại tộc Taroko bị đưa vào tộc Tayal, phong trào chính danh và tranh nghị về tên gọi sau khi chính danh.
 
-[^6]: [Tài liệu Dân tộc Bản địa: Từ chiến dịch Truku chống Nhật Bản, nhìn nhận giá trị truyền thống đối mặt với sự cai trắt thuộc địa](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Bài viết điện tử của Ủy ban Dân tộc Bản địa, phân tích thời gian, quy mô quân sự và xung đột giữa giá trị sống của dân tộc Truku và quyền lực cai trắt của Nhật Bản.
+[^6]: [Văn헌 Dân tộc Nguyên cư: Nhìn từ chiến tranh chống Nhật của tộc Taroko thấy giá trị truyền thống đối mặt với thống trị thực dân](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Bài viết tạp chí điện tử văn헌 của Ủy ban Dân tộc Nguyên cư, phân tích thời gian, quy mô quân sự của chiến tranh năm 1914 và xung đột giữa giá trị sống còn của tộc Taroko và quyền thống trị của Nhật Bản.
 
-[^7]: [Từ điển Dân tộc Bản địa Đài Loan: Chiến dịch Truku](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Thẻ từ cơ sở dữ liệu nghiên cứu lịch sử và văn hóa dân tộc bản địa, tổng hợp thông tin về hai tuyến quân của Nhật Bản, tuyến phòng thủ, số lượng bản làng và dữ liệu sau chiến dịch thu hồi vũ khí.
+[^7]: [Từ điển Dân tộc Nguyên cư Taiwan: Chiến tranh Taroko](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Điều khoản trong cơ sở dữ liệu nghiên cứu lịch sử và văn hóa dân tộc nguyên cư, tổng hợp tư liệu về quân đội hai đường Đông-Tây năm 1914, tuyến ài dũng, số lượng bộ lạc và việc thu hồi vũ khí sau chiến tranh.
 
-[^8]: [Mạng lưới chủ đề Quốc gia Đài Loan: Văn hóa săn trộm và nghệ thao rèn dao của dân tộc Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Bài viết chủ đề của Quốc gia Đài Loan, giới thiệu mùa vụ săn, quy tắc khu vực săn, sự hợp tác nhóm, cách sử dụng dao và lời trích dẫn của thợ rèn Hữu Youxiang.
+[^8]: [Mạng chủ đề Công viên Quốc gia Taiwan: Văn hóa săn bắn và nghệ thuật rèn đao của tộc Taroko](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Bài viết chủ đề của Công viên Quốc gia, giới thiệu mùa săn, quy định khu vực săn, hợp tác tập thể, công dụng dao và lời nói gốc của người rèn dao Hữu Tường.
 
-[^9]: [Ủy ban Dân tộc Bản địa: Dân tộc Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Bài viết giới thiệu bằng tiếng Trung của Ủy ban Dân tộc Bản địa, tổng hợp thông tin về nơi cư trú chính, gaya, nghệ thao tminun, xăm mặt, nông nghiệp, ngôi nhà, đàn gỗ và kèn hồi.
+[^9]: [Ủy ban Dân tộc Nguyên cư: Tộc Taroko](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Bài viết giới thiệu dân tộc bằng tiếng Trung, tổng hợp tư liệu văn hóa về nơi ở chính, gaya, dệt tminun, văn mặt, nông nghiệp, nhà ở, đàn xylophone và đàn khớp.
