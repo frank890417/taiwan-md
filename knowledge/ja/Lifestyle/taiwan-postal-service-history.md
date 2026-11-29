@@ -1,24 +1,28 @@
 ---
-title: '台湾郵政：一通の手紙がいかに制度、山道、日常を通り抜けるか'
-description: '1888年、劉銘傳が台北府城に台湾郵政総局を設立し、1895年に日本統治時代の軍郵が引き継ぎ、2003年に中華郵政公司に改制された。郵便配達員の配信、郵政貯金からi郵箱まで、一見すると旧式に見えるこのネットワークが真に伝えるのは、国家サービスがいかにして一軒一軒の家に到達するかということである。'
+title: '台湾郵政：一通の手紙がいかにして制度、山道、そして日常を駆け抜けるのか'
+description: '1888年に劉銘傳が台北府城に台湾郵政総局を設立し、1895年に日本統治時代の軍郵が引き継ぎ、2003年に中華郵政公司へと改制されました。郵便配達から郵便貯金、そしてi郵箱に至るまで、一見古風に見えるこのネットワークが真に伝えているのは、国家サービスがいかにして各家庭へ届くかということです。'
 date: 2026-08-17
 category: 'Lifestyle'
-tags: ['郵政', '郵便配達員', '日常生活']
+tags: ['郵便', '郵便配達員', '日常生活']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-26T19:13:13+08:00'
+translatedAt: '2026-11-29T00:17:31.510400+00:00'
 ---
 
-> **30秒概覧：** 1888年、劉銘傳が台北府城に台湾郵政総局を設立しました。1895年以降、郵政は日本の植民地統治の交通・電信ネットワークに組み込まれました。今日の中華郵政は同時に手紙を配達し、貯金を管理し、保険を販売し、物流を行い、24時間のi郵箱と移動郵局で自らを再発明しています。この記事が伝えたいのは、郵局の最も重要な機能は、手紙を届けることだけではなく、遠く離れた人、小額の貯金、または公共サービスが、住所に記された具体的な人に到達する機会を与えることだということです。
+> **30秒でわかる概要：** 1888年、劉銘傳（りゅう・めいぜん／リウ・ミンチュアン）は台北府城に台湾郵政総局を設立した。1895年以降、郵便事業は日本統治時代における交通・電気通信ネットワークの一部へと組み込まれた。現在の中華郵政は、郵便配達、預金管理、保険販売、物流業務を担う一方で、24時間利用可能な「i郵箱」や移動郵便局などを通じて、自らの役割を再定義し続けている。本記事が伝えたいのは、郵便局の最も重要な機能とは、単に手紙を届けることではなく、遠くにいる誰か、あるいは少額の預金や公共サービスを、宛先にいる具体的な個人へと届ける機会を提供することである。
 
 ![台北郵局の外観、2019年。](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 

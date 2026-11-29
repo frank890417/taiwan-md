@@ -1,6 +1,6 @@
 ---
-title: '澎湖県：カジノを二度拒んだ菊島が選んだのは清貧ではない'
-description: '2009年9月26日、馬公では賛成票17,359票に対し反対票3,962票で投票が行われ、カジノ側は敗北しました。7年後の2016年も再度投票が行われ、反対率は81.07%でした。年間降雨量わずか1,000mm、戸籍人口10万8千人に対し常住人口が8万人という離島が、全国初の地方ギャンブル公投を実施し、さらに再投票を行いました。同じ海域では、1604年に沈有容がオランダ人を退去させ、1622年にはオランダ人が風櫃尾から台南へ移り、1885年にはフランス軍司令官の孤拔が媽宮港で病死しています。1,740万年の玄武岩柱は今も存在し、89つの島は黒い火山岩であり、1つはさらに古い安山岩です。冬には菜畑の石垣に作物が風上側に育っています。'
+title: '澎湖県：二度のカジノ拒否、菊島が選んだのは貧しさではありません'
+description: '2009年9月26日、馬公での投票では反対が17,359票、カジノ推進派は3,962票で敗れました。その7年後の2016年には再び投票が行われ、反対率は81.07%に達しました。年間降水量がわずか1,000ミリ、戸籍人口は10.8万人に対し常住人口は8万人ほどという離島が、全国初の地方博弈（ギャンブル）公投を実現させ、さらにもう一度その意思を示したのです。同じ海域では、1604年に沈有容がオランダ人を撤退させ、1622年にはオランダ人が風櫃尾から台南へと拠点を移し、1885年にはフランス軍司令官のガブが媽宮港で病死しました。1,740万年前の玄武岩柱は今も残り、89の島々は黒い火山岩で構成され、1つの島はより古い安山岩でできています。冬の間、菜宅の石垣の中では、作物が風を避けるようにして育っています。'
 date: 2026-05-18
 category: 'Geography'
 tags:
@@ -17,7 +17,7 @@ tags:
     '開臺天后宮',
     '博弈公投',
     '南方四島',
-    '22縣市系列',
+    '22県市シリーズ',
   ]
 subcategory: '縣市'
 author: 'Taiwan.md Contributors'
@@ -26,15 +26,18 @@ lastVerified: 2026-05-18
 lastHumanReview: false
 readingTime: 15
 researchReport: 'reports/research/2026-05/澎湖縣.md'
+image: '/article-images/geography/qimei-twin-hearts-stone-weir.webp'
+imageCredit: '張雅倫 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%80.jpg'
 series: '22 縣市系列'
-imageNote: '原圖 Commons 原生解析度僅 291×136（自另一張圖裁切而來），太小且比例超出 hero 0.9–2.0 上限，不適合當卡片圖，待另覓圖源'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/澎湖縣.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2b8d67aa5824f2f2'
 sourceBodyHash: 'sha256:cf2c3e11ea1bbb06'
-translatedAt: '2026-10-03T16:55:52Z'
+translatedAt: '2026-11-28T23:13:31.191050+00:00'
 ---
 
 # 澎湖県：カジノを二度拒んだ菊島が選んだのは清貧ではない

@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f8'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-18T00:52:59+08:00'
+translatedAt: '2026-11-29T00:12:05.082479+00:00'
 ---
 
 > **30秒概要：** 西羅大橋は一度に完成した橋ではありません。1937年に着工し、1941年には32つの橋脚が完成しましたが、橋本体の工事は戦争によって中断しました。1952年、米国からの援助鋼材が台湾に到着し、台湾の技術者と外国人技術者の協力により7ヶ月で橋梁が完成し、翌年1月には開通しました。この橋は彰化渓州と雲林西羅を結びつけ、日治時代に残された橋脚、戦後のトラス構造、台糖の列車、そして地元の請願という要素を一つの歩ける歴史として重ね合わせました[^1] [^2] [^3]。
