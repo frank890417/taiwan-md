@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T13:30:14+08:00",
-    "zhCommitHead": "0caacd527d",
+    "lastUpdated": "2026-11-29T13:33:04+08:00",
+    "zhCommitHead": "fb1cb81d48",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -60,37 +60,21 @@
       },
       "vi": {
         "total_zh": 1197,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 12,
-        "metadata_stale": 2,
+        "metadata_stale": 1,
         "missing": 3,
         "orphan": 0
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 9,
-        "metadata_stale": 6,
-        "missing": 3,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1197,
-        "fresh": 1183,
-        "stale": 6,
         "metadata_stale": 5,
         "missing": 3,
         "orphan": 0
       },
-      "hi": {
-        "total_zh": 1197,
-        "fresh": 1174,
-        "stale": 13,
-        "metadata_stale": 7,
-        "missing": 3,
-        "orphan": 0
-      },
-      "ar": {
+      "pt": {
         "total_zh": 1197,
         "fresh": 1184,
         "stale": 6,
@@ -98,7 +82,15 @@
         "missing": 3,
         "orphan": 0
       },
-      "ru": {
+      "hi": {
+        "total_zh": 1197,
+        "fresh": 1175,
+        "stale": 13,
+        "metadata_stale": 6,
+        "missing": 3,
+        "orphan": 0
+      },
+      "ar": {
         "total_zh": 1197,
         "fresh": 1185,
         "stale": 6,
@@ -106,11 +98,19 @@
         "missing": 3,
         "orphan": 0
       },
+      "ru": {
+        "total_zh": 1197,
+        "fresh": 1186,
+        "stale": 6,
+        "metadata_stale": 2,
+        "missing": 3,
+        "orphan": 0
+      },
       "de": {
         "total_zh": 1197,
-        "fresh": 1130,
+        "fresh": 1131,
         "stale": 28,
-        "metadata_stale": 36,
+        "metadata_stale": 35,
         "missing": 3,
         "orphan": 0
       }
@@ -114608,8 +114608,8 @@
           "sourceContentHash": "sha256:62dd044f9d1285a1",
           "sourceBodyHash": "sha256:b39a89251e94292a",
           "translatedAt": "2026-11-29T04:44:46.319799+00:00",
-          "translationLastCommit": "2cce03d5",
-          "translationLastModified": "2026-10-10T23:40:51+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 16835,
@@ -117148,20 +117148,18 @@
         "ar": {
           "path": "ar/People/no-party-for-cao-dong.md",
           "translatedFrom": "People/草東沒有派對.md",
-          "sourceCommitSha": "ac1d187af",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:62a474db99f7907b",
           "sourceBodyHash": "sha256:df0b89348caf6487",
-          "translatedAt": "2026-09-26T10:22:55+08:00",
+          "translatedAt": "2026-11-29T05:31:34.281549+00:00",
           "translationLastCommit": "f1daf600",
           "translationLastModified": "2026-10-10T23:14:31+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 58608,
+          "bytes": 58944,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/no-party-for-cao-dong.md",
@@ -117182,20 +117180,18 @@
         "de": {
           "path": "de/People/no-party-for-cao-dong.md",
           "translatedFrom": "People/草東沒有派對.md",
-          "sourceCommitSha": "ac1d187af",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:62a474db99f7907b",
           "sourceBodyHash": "sha256:df0b89348caf6487",
-          "translatedAt": "2026-09-26T10:22:57+08:00",
+          "translatedAt": "2026-11-29T05:32:04.368885+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 45722,
+          "bytes": 45941,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -122758,8 +122754,8 @@
           "sourceContentHash": "sha256:566f9f83e753fc69",
           "sourceBodyHash": "sha256:2a6df4f467257ee5",
           "translatedAt": "2026-11-29T05:06:23.176040+00:00",
-          "translationLastCommit": "29a522ef",
-          "translationLastModified": "2026-11-05T05:40:28+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 12659,
@@ -122962,8 +122958,8 @@
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
           "translatedAt": "2026-11-29T04:52:22.418522+00:00",
-          "translationLastCommit": "f74fbaae",
-          "translationLastModified": "2026-07-27T18:59:24+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 15331,
@@ -123008,20 +123004,18 @@
         "vi": {
           "path": "vi/People/mark-liu.md",
           "translatedFrom": "People/劉德音.md",
-          "sourceCommitSha": "0f8fae0ae",
+          "sourceCommitSha": "963668c44b",
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
-          "translatedAt": "2026-09-15T19:45:27+08:00",
+          "translatedAt": "2026-11-29T05:30:37.582953+00:00",
           "translationLastCommit": "65e5368b",
           "translationLastModified": "2026-09-15T22:37:53+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 18210,
+          "bytes": 18644,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/mark-liu.md",
@@ -127512,8 +127506,8 @@
           "sourceContentHash": "sha256:e02695ed5dc8f6ea",
           "sourceBodyHash": "sha256:adcefdbac44146e6",
           "translatedAt": "2026-11-29T04:42:04.850003+00:00",
-          "translationLastCommit": "2cce03d5",
-          "translationLastModified": "2026-10-10T23:40:51+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 17564,
@@ -133390,8 +133384,8 @@
           "sourceContentHash": "sha256:2fc7b754782e2c72",
           "sourceBodyHash": "sha256:3835f3eeb33c205d",
           "translatedAt": "2026-11-29T05:03:57.822813+00:00",
-          "translationLastCommit": "2f2f4e76",
-          "translationLastModified": "2026-11-05T06:35:02+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 12876,
@@ -133486,20 +133480,18 @@
         "hi": {
           "path": "hi/People/tsai-a-ga-youtuber.md",
           "translatedFrom": "People/蔡阿嘎.md",
-          "sourceCommitSha": "22286539e",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:2fc7b754782e2c72",
           "sourceBodyHash": "sha256:3835f3eeb33c205d",
-          "translatedAt": "2026-11-06T08:25:00.530917+00:00",
+          "translatedAt": "2026-11-29T05:31:18.167616+00:00",
           "translationLastCommit": "7d4ed0ff",
           "translationLastModified": "2026-11-06T17:54:24+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 27977,
+          "bytes": 28793,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/tsai-a-ga-youtuber.md",
@@ -134204,8 +134196,8 @@
           "sourceContentHash": "sha256:44021d61f9820efb",
           "sourceBodyHash": "sha256:139bdaad2a6961fb",
           "translatedAt": "2026-11-29T03:55:15.903376+00:00",
-          "translationLastCommit": "1dd00333",
-          "translationLastModified": "2026-10-31T08:37:26+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 30568,
@@ -136298,38 +136290,34 @@
         "id": {
           "path": "id/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-09-09T15:32:33+08:00",
+          "translatedAt": "2026-11-29T05:30:51.779952+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 21116,
+          "bytes": 21424,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-09-18T00:53:08+08:00",
+          "translatedAt": "2026-11-29T05:31:04.788033+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 21456,
+          "bytes": 21913,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/yoga-lin.md",
@@ -136366,20 +136354,18 @@
         "ru": {
           "path": "ru/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-09-09T15:33:03+08:00",
+          "translatedAt": "2026-11-29T05:31:48.919117+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 32606,
+          "bytes": 33653,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/yoga-lin.md",
@@ -162554,8 +162540,8 @@
           "sourceContentHash": "sha256:8f24d65425473ad4",
           "sourceBodyHash": "sha256:1216e697fc7e6c44",
           "translatedAt": "2026-11-29T05:01:16.195324+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "fb1cb81d",
+          "translationLastModified": "2026-11-29T13:30:14+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 15724,
