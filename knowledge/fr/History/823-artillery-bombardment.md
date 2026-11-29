@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-19T10:52:36.086241+00:00'
+translatedAt: '2026-11-28T23:55:21.967493+00:00'
 ---
 
-> **Résumé en 30 secondes :** L'après-midi du 23 août 1958, des centaines de pièces d'artillerie ont ouvert le feu simultanément sur Kinmen, la première vague ayant déversé plus de 30 000 obus en seulement 85 minutes. Après 44 jours de bombardements de haute intensité, Kinmen n'est pas retournée à une vie quotidienne paisible, mais est entrée dans une période de tirs intermittents selon la tactique du « tirer sur un, ne pas tirer sur deux », qui ne s'est terminée qu'en 1979. Pour comprendre l'événement du 22 août, il ne faut pas seulement regarder quelle partie a défendu l'île. Il faut aussi observer comment une île de moins de 150 km² a réussi à superposer la stratégie militaire, les migrations de population et la préservation ultérieure des sites de combat au sein d'un même espace de vie.
+> **Aperçu en 30 secondes :** L'après-midi du 23 août 1958, des centaines de pièces d'artillerie ont ouvert le feu simultanément sur Kinmen ; la première vague, durant 85 minutes, a vu tomber plus de 30 000 obus. Après 44 jours d'intenses combats d'artillerie, Kinmen n'est pas revenu à une vie paisible, mais est entré dans une phase de bombardements intermittents selon le principe « un jour on tire, l'autre non », qui n'a pris fin qu'en 1979. Comprendre le 23 août ne se limite pas à voir quel camp a tenu l'île. Il faut aussi voir comment une île de moins de 150 km² a vu se superposer, dans un même espace de vie, stratégie militaire, déplacements de population et préservation ultérieure des sites de bataille.
 
-Le 23 août 1958, à 17 h 30, Kinmen, les petites îles de Kinmen ainsi que Da-dan et Er-dan ont été simultanément frappées par des bombardements intensifs. La première vague a duré 85 minutes et a consisté en plus de 30 000 obus. Le lieutenant-général Ji Xing-wen, adjoint au commandant de la défense de Kinmen, est mort au combat ce jour-là. Ce n'était pas seulement une « crise » survenue sur une carte, mais un après-midi où les centres de commandement, les villages, les hôpitaux et les ports ont été simultanément frappés. [^1]
+Le 23 août 1958 à 17 h 30, les îles de Kinmen (Grande Kinmen, Petite Kinmen) ainsi que Ta-tan et Erh-tan ont été simultanément soumises à d'intenses bombardements. La première vague a duré 85 minutes, avec plus de 30 000 obus tirés. Le lieutenant-général Chi Hsing-wen, commandant en second du commandement de défense de Kinmen, a trouvé la mort ce jour-là. Ce n'était pas une simple « crise » sur une carte, mais un après-midi où postes de commandement, villages, hôpitaux et ports ont été frappés simultanément.[^1]
 
-![Musée de l'histoire de la bataille du 22 août, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
+![Musée de l'histoire de la bataille du 23 août, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Photo : prise par Seasurfer, CC BY-SA 3.0. Image provenant de la [page de fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Image : Seasurfer, CC BY-SA 3.0. Image provenant de la [page de fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-Ce conflit a été appelé plus tard « bataille de l'artillerie du 22 août », et il est également souvent désigné dans les études américaines et internationales comme la « seconde crise du détroit de Taïwan ». Cette différence de dénomination nous rappelle que cette même bataille d'artillerie était à la fois une catastrophe locale pour Kinmen et un point de bascule au sein de l'ordre de la guerre froide, capable d'entraîner les États-Unis, la Chine et leurs alliés dans un conflit global. [^2]
+Ce conflit a par la suite été nommé « bataille du 23 août » (八二三砲戰), tandis que les études américaines et internationales y font souvent référence sous le nom de « deuxième crise du détroit de Taïwan » (第二次臺海危機). La différence de dénomination nous rappelle que ce même bombardement fut à la fois un désastre local pour Kinmen et un point de bascule dans l'ordre de la guerre froide, susceptible d'entraîner les États-Unis, la Chine et les alliés américains.[^2]
 
 ## Une bataille qui ne tenait pas en une seule journée
 
