@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-19T11:49:15.508397+00:00'
+translatedAt: '2026-11-28T23:12:03.070813+00:00'
 ---
 
-> **Resumen en 30 segundos:** El 15 de junio de 1949, Taiwán cambió 40.000 dólares taiwaneses antiguos por uno nuevo, intentando poner en pausa una inflación descontrolada. Curiosamente, esta moneda, utilizada en la práctica todos los días, no se convirtió oficialmente en la moneda de la República de China en la legislación hasta el año 2000. La historia del dólar taiwanés, por tanto, no es solo un cambio de billetes, sino una historia sobre cómo la confianza, el nombre legal y la vida cotidiana se fueron alcanzando mutuamente.
+**Resumen en 30 segundos:** El 15 de junio de 1949, Taiwán cambió 40 000 dólares taiwaneses antiguos por 1 nuevo dólar taiwanés, intentando poner freno a una hiperinflación ya descontrolada. Curiosamente, esta moneda que de hecho se usaba a diario no se convirtió oficialmente en la moneda de la República de China (Taiwán) hasta el año 2000. La historia del nuevo dólar taiwanés no trata, pues, solo de cambiar billetes, sino también de cómo la confianza, el nombre legal y la vida cotidiana se fueron alcanzando mutuamente.
 
 ## Cuatro mil billetes, incapaces de devolver la vida original
 

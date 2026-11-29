@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-19T18:14:57+08:00'
+translatedAt: '2026-11-28T23:10:39.715409+00:00'
 ---
 
-> **Resumen en 30 segundos:** El Taller de Taipéi (臺北機廠), fundado en 1930 y puesto en marcha en 1935, fue responsable del mantenimiento, ensamblaje y conservación de los vehículos ferroviarios de Taiwán. Después de 2012, los trenes se marcharon, pero este recinto industrial de casi 17 hectáreas no desapareció con ellos. En 2015, toda la zona fue designada monumento nacional y en 2025 abrió su primera fase como Museo Nacional del Ferrocarril. Aquí no solo se vienen a ver trenes antiguos, sino cómo los talleres, las herramientas, los baños y las técnicas laborales preservan juntos la memoria del movimiento de una isla.
+**Resumen en 30 segundos:** Creado en 1930 e inaugurado en 1935, el Taller de Taipéi fue responsable del mantenimiento, ensamblaje y conservación del material rodante de los ferrocarriles de Taiwán. Después de 2012, los trenes se fueron, pero este terreno industrial de casi 17 hectáreas no desapareció con ellos. En 2015, toda la zona fue designada como monumento nacional, y en 2025 abrió sus puertas la primera fase del Museo Nacional del Ferrocarril. Lo que hay que ver aquí no son solo trenes antiguos, sino cómo los talleres, las herramientas, los baños y las técnicas laborales preservan juntos la memoria del movimiento de una isla.
 
-En 1930, comenzó la construcción del Taller Ferroviario de Taipéi en la zona de Songshan. Entró en funcionamiento oficialmente en 1935. No era un edificio diseñado para el público, sino una fábrica cuya existencia se justificaba por la necesidad de que los trenes regresaran a las vías puntualmente. En aquel entonces, el núcleo del recinto era el mantenimiento, ensamblaje, conservación y reparación, convirtiéndose más tarde en uno de los talleres de reparación de vehículos ferroviarios más grandes y con mayor trayectoria histórica de Taiwán. [^1]
+En 1930, el Taller Ferroviario de Taipéi comenzó su construcción en la zona de Songshan. Entró en operación oficialmente en 1935. No era un edificio diseñado para visitantes, sino una fábrica que existía para que los trenes volvieran a las vías a tiempo. En aquel entonces, el área de la fábrica se centraba en el mantenimiento, ensamblaje, conservación y reparación, convirtiéndose más tarde en uno de los talleres de reparación de material rodante ferroviario de mayor escala y más antigua que aún existen en Taiwán.[^1]
 
-Tras 2012, el Taller de Taipéi fue retirándose gradualmente de sus funciones originales; la página oficial de historia en inglés indica que el traslado se completó a finales de 2013. Los investigadores entienden este traslado en el contexto de la modernización de los Ferrocarriles de Taiwán (TRA) y la puesta en marcha de la Base de Vehículos de Fuguang. [^2] Los trenes se fueron, dejando tras de sí un recinto industrial de casi 17 hectares, junto con las marcas de desgaste, manchas de aceite, vías, maquinaria e instalaciones de vida cotidiana dejadas por décadas de trabajo. [^3]
+Después de 2012, el Taller de Taipéi fue abandonando gradualmente su misión original; la página histórica oficial en inglés registra que el traslado se completó a finales de 2013. Los investigadores sitúan este traslado en el contexto de la modernización de los Ferrocarriles de Taiwán y la puesta en marcha de la Base de Vehículos de Fugang.[^2] Los trenes se marcharon, dejando atrás un terreno industrial de casi 17 hectáreas, junto con el desgaste, las manchas de aceite, las vías, las máquinas y las instalaciones de vida acumuladas durante décadas de trabajo.[^3]
 
-> 📝 **Nota del curador:** En un museo del ferrocarril, lo más fácil de ver es la locomotora; lo más fácil de olvidar son las personas que permiten que esa locomotora funcione. El Taller de Taipéi invierte el orden de observación: primero mira el taller, luego comprende el tren.
+> 📝 **Nota del curador:** Lo que más se ve en un museo de trenes es la locomotora; lo que más se olvida son las personas que hacen que la locomotora funcione. El Taller de Taipéi invierte el orden de la visita: primero se mira el taller, luego se comprende el tren.
 
 ## No se trata de poner trenes en vitrinas
 
