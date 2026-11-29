@@ -340,3 +340,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-30 | 051516-twmd-embeddings-nightly | 完整重建：13 語 15,416 向量零失敗、verify PASS，`d58246f3de`；三篇候選人條目十一語已翻完追平中文，hi 與 ru 各差一篇 | 昨晚的差距一天內收斂，向量數順手量了翻譯線 | [→](memory/2026-11-30-051516-twmd-embeddings-nightly.md) |
 | 2026-11-30 | 060309-twmd-data-refresh-am | 早班刷新十四步全過、15 個 dashboard 0 stale；404 單日跳到 11,484 撞取數上限，八成是 ArchiveBot 抓不存在的 Markdown 路徑；排程器直讀沒變；過期指標第三班沒重查；甦醒檔沒讀完照實記 | 知道誰在抓，還不知道連結從哪來 | [→](memory/2026-11-30-060309-twmd-data-refresh-am.md) |
 | 2026-11-30 | 064132-twmd-spore-harvest-am | Chrome 擴充功能未連線，兩個動態頁這班沒看到；內建瀏覽器登出視角讀 #29、#87，留言格換了尺（#87 18 對 22），零寫入零回覆 | 沒看到跟看了不用回，帳本上長得一樣 | [→](memory/2026-11-30-064132-twmd-spore-harvest-am.md) |
+| 2026-11-30 | 071212-twmd-feedback-triage | 第二十輪：零 issue 開出；排除清單維持 82 筆，差集新進零筆離開零筆，窗口外零位真實讀者；兩道對賬全綠，HG12 staged 零檔 | 名單沒長大的那天，才量得出是誰在推它長 | [→](memory/2026-11-30-071212-twmd-feedback-triage.md) |
