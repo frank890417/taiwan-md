@@ -1,15 +1,15 @@
 ---
-title: 'Thái Hoàng Cự: Hai lần mù, lại dùng "không người trong mắt" để phục hồi đường đi của ngôi vương ca sĩ Đài Loan'
-description: 'Năm 1976 sinh ra, Thái Hoàng Cự (Xiao Huang Qi) là ca sĩ sáng tác Đài Loan sinh ra có bệnh nền mặt nguyên sinh dẫn đến mù hai lần. Ông không chỉ là vị tựu trữ cho thấy bất kỳ thách thức nào, mà còn từng là vận động viên võ đề APEC đồng hạng. Ông với phong cách "không người trong mắt" đã thay đổi cách xã hội nhìn nhận người khuyết tật, trở thành cá nhân huyền thoại trong lĩnh vực âm nhạc Hoa ngữ.'
+title: 'Tiêu Hoàng Kỳ: Hai lần mù lòa, dùng sự hài hước "ngạo mạn" để tạo nên đường cong nghịch cảnh trở thành Ca vương Kim Khúc'
+description: 'Nam ca sĩ sáng tác người Đài Loan từng hai lần mất thị lực do đục thủy tinh thể bẩm sinh, bốn lần giành giải Nam ca sĩ nhạc Đài ngữ xuất sắc nhất tại Giải thưởng Âm nhạc Kim Khúc, đồng thời sở hữu ba album đoạt giải Album nhạc Đài ngữ xuất sắc nhất. Ông còn từng giành huy chương đồng môn Judo tại Đại hội Thể thao Người khuyết tật châu Á (APCA) năm 1994 tại Bắc Kinh và tham dự Đại hội Thể thao Người khuyết tật Atlanta năm 1996. Năm 1995, ông thành lập "Ban nhạc Toàn diện" (All-around Band) - ban nhạc pop dành cho người khiếm thị đầu tiên tại Đài Loan, mở ra con đường chuyên nghiệp hóa cho các nghệ sĩ khiếm thị. Những năm gần đây, ông sử dụng phong cách hài hước đen tối (dark humor) để tự giễu, nhằm thay đổi cái nhìn bi lụy của xã hội đối với người khuyết tật. Các tác phẩm như 〈Lời bà dặn〉 và 〈Không đơn giản thế đâu〉 viết cho Hoàng Tiểu Hủ đều là do ông sáng tác.'
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Thái Hoàng Cự',
-    'Ban Nhạc Cầm Toàn Diện',
-    'Giải Golden Melody',
-    'Vận động viên võ đề APEC',
-    'Nhạc cụ "Địa Hỗn"',
+    'Tiêu Hoàng Kỳ',
+    'Ban nhạc Toàn diện',
+    'Giải thưởng Âm nhạc Kim Khúc',
+    'Vận động viên Judo quốc gia',
+    'Hài hước đen tối',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T21:44:03.944058+00:00'
+translatedAt: '2026-11-29T05:04:37.257117+00:00'
 ---
 
 > Năm 1976, Thái Hoàng Cự sinh ra tại Bảo Khóa, bệnh nền mặt nguyên sinh dẫn đến ông mù hai lần. Tuy nhiên, kinh nghiệm "không thể nhìn thấy" này đã trở thành nguồn sống cho sự nghiệp âm nhạc và cuộc đời ông. Ông không chỉ là người giữ kỷ lục bốn lần xuất hiện giải thưởng Golden Melody cho ca sĩ nam nhạc truyền thống Đài Loan, mà còn từng đại diện cho Đài Loan dâng hộ tại APEC, giành hạng ba võ đề. Vào năm 1995, ông thành lập "Ban Nhạc Cầm Toàn Diện", mở đường chuyên nghiệp hóa cho các nghệ sĩ mù. Gần đây, ông đã sử dụng phong cách "địa hỗn" độc đáo để phản biện xã hội, chứng minh rằng dù sống trong bóng tối, con người vẫn có thể tỏa sáng qua tiếng hát và tư duy rộng mở.

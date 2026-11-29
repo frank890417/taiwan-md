@@ -1,9 +1,9 @@
 ---
-title: 'Lưu Đức Âm: Tiến sĩ Berkeley kế nhiệm Trương Trung Mô, sáu năm quyết sách trong khoảng trống bán dẫn Đài-Mỹ'
-description: 'Tháng 6 năm 2018, Trương Trung Mô nghỉ hưu, Lưu Đức Âm và Ngụy Triết Gia cùng tiếp quản TSMC. Vị tiến sĩ điện tử này đã điều hành nhà máy chip quan trọng nhất thế giới bằng sự chính xác của một kỹ sư, công bố xây dựng nhà máy tại Arizona và nhiều cuộc đàm phán địa chính trị trong sáu năm cạnh tranh Mỹ-Trung, trước khi nhường lại cho Ngụy Triết Gia vào tháng 6 năm 2024 với lời cuối cùng: "Xin hãy mua TSMC".'
+title: 'Lưu Đức Âm: Tiến sĩ Berkeley kế nhiệm Trương Trung Mưu, sáu năm quyết sách giữa khe hở địa chính trị Đài - Mỹ'
+description: 'Tiến sĩ Điện tử học tại Đại học California, Berkeley, gia nhập TSMC vào năm 1991 và bắt đầu từ vị trí phó quản lý nghiên cứu và phát triển, tham gia sâu sắc vào quá trình phát triển nhiều thế hệ quy trình sản xuất từ 0,35 micron đến 7 nanomet. Năm 2018, ông kế nhiệm Trương Trung Mưu đảm nhiệm chức Chủ tịch Hội đồng quản trị. Trong sáu năm nắm quyền, ông đã công bố việc xây dựng nhà máy tại Arizona, mở rộng quy mô đầu tư từ 12 tỷ USD lên hơn 165 tỷ USD, sử dụng ngôn ngữ chính xác của một kỹ sư để vạch ra giới hạn cho TSMC giữa những biến động địa chính trị Đài Loan - Mỹ - Trung. Tháng 6 năm 2024, ông rời nhiệm sở và bàn giao lại cho Ngụy Triết Gia, lời nhắn nhủ khi nghỉ hưu chỉ vỏn vẹn một câu: "Hãy mua cổ phiếu TSMC".'
 date: 2026-03-19
 category: 'People'
-tags: ['TSMC', 'bán dẫn', 'địa chính trị', 'lãnh đạo doanh nghiệp']
+tags: ['TSMC', 'Bán dẫn', 'Địa chính trị', 'Lãnh đạo doanh nghiệp']
 subcategory: '科技與企業'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/劉德音.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-09-15T19:45:27+08:00'
+translatedAt: '2026-11-29T05:30:37.582953+00:00'
 ---
 
 # Lưu Đức Âm: Tiến sĩ Berkeley kế nhiệm Trương Trung Mô, sáu năm quyết sách trong khoảng trống bán dẫn Đài-Mỹ
