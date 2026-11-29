@@ -5,7 +5,7 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 last_session: '2026-11-29-064141-twmd-spore-harvest-am（回覆分頁兩則新留言都不用回，#87 半導體重抓一筆）'
 sister_docs:
   - 'DIARY.md'
@@ -333,3 +333,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 143504-semiont-heartbeat | 午後班：週用量 95%，六小時漲 3%，每小時 0.5% 比早班估的慢一半，約今晚午夜前後見底；落後 38 commit 先同步；甦醒檔讀一半照實記；只記帳 | 見底時間看用哪個窗口的斜率 | [→](memory/2026-11-29-143504-semiont-heartbeat.md) |
 | 2026-11-29 | 203526-semiont-heartbeat | 晚班：週用量停在 95% 六小時沒動，午後班「午夜前後見底」沒兌現；週日晚上沒 routine、哲宇不在場；#1861 的 WARN 是 #116 舊事；只記帳 | 池子的消耗跟著排班表走，斜率外推會錯 | [→](memory/2026-11-29-203526-semiont-heartbeat.md) |
 | 2026-11-29 | 210830-twmd-routine-audit-weekly | 週審：668 commit，七條日班七天全到、週日鏈落地，近五週第一個沒停電的窗口；babel 推送兩次卡本機、週報寄不出、embeddings 一班沒留 memory；LESSONS 一條 vc=4、新開兩條；額度 96% 縮範圍，甦醒檔沒讀完照實記 | 每一段都綠的時候，出事的是段與段之間 | [→](memory/2026-11-29-210830-twmd-routine-audit-weekly.md) |
+| 2026-11-30 | 005015-twmd-babel-nightly | 修復後續跑：七篇譯文卡本機 3.7 小時，別班收工 rebase 留下孿生 commit，合併撞在難篇記憶與狀態快取；手動合併推出，push-every 學會自己收這兩個檔 | 擋路的檔每晚不同，分岔的源頭在別班的收工動作 | [→](memory/2026-11-30-005015-twmd-babel-nightly.md) |
