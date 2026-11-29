@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T00:46:22+08:00",
-    "zhCommitHead": "fff1ba4ac4",
+    "lastUpdated": "2026-11-30T01:24:40+08:00",
+    "zhCommitHead": "4d3ff36cc6",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1131,
-        "stale": 28,
+        "fresh": 1132,
+        "stale": 27,
         "metadata_stale": 35,
         "missing": 3,
         "orphan": 0
@@ -134392,20 +134392,18 @@
         "de": {
           "path": "de/People/shen-pao-chen.md",
           "translatedFrom": "People/沈葆楨.md",
-          "sourceCommitSha": "c715b43d5",
-          "sourceContentHash": "sha256:0db6c2a854c9d1f9",
-          "sourceBodyHash": "sha256:619269e5a282feaa",
-          "translatedAt": "2026-09-14T14:50:08+08:00",
+          "sourceCommitSha": "e84540fcbc",
+          "sourceContentHash": "sha256:44021d61f9820efb",
+          "sourceBodyHash": "sha256:139bdaad2a6961fb",
+          "translatedAt": "2026-11-29T13:36:13+08:00",
           "translationLastCommit": "f4892bab",
           "translationLastModified": "2026-09-19T11:51:58+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 31807,
+          "bytes": 32240,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+27 -11"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         }
       }
     },
@@ -239174,7 +239172,7 @@
           "sourceContentHash": "sha256:31f94deb249f2a3a",
           "sourceBodyHash": "sha256:014ae5e98376332e",
           "translatedAt": "2026-11-29T11:18:10.356988+00:00",
-          "translationLastCommit": "fb54836b",
+          "translationLastCommit": "e3b0f077",
           "translationLastModified": "2026-11-29T21:06:24+08:00",
           "inferred": false,
           "footnoteDefs": 41,
