@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:03:49.613568+00:00",
+  "lastUpdated": "2026-11-29T00:17:25.018420+00:00",
   "sourcesUsed": ["ga", "searchConsole24h", "cloudflare24h", "sense-cache"],
   "ga": {
     "label": "2026-11-01 to 2026-11-29",
@@ -7,77 +7,77 @@
     "endDate": "2026-11-29",
     "days": 28,
     "totals": {
-      "activeUsers": 176613,
-      "newUsers": 168707,
-      "avgEngagementSeconds": 146.4,
-      "events": 1454052,
-      "screenPageViews": 209760,
-      "engagementRate": 0.3479,
-      "bounceRate": 0.6521
+      "activeUsers": 177238,
+      "newUsers": 169376,
+      "avgEngagementSeconds": 145.8,
+      "events": 1460066,
+      "screenPageViews": 210573,
+      "engagementRate": 0.3481,
+      "bounceRate": 0.6519
     },
     "topPages": [
       {
         "path": "/elections/2026/candidates/",
         "title": "2026 九合一選舉：22 縣市長候選人名冊（81 人完整名單）",
-        "views": 7555,
-        "users": 5977,
-        "events": 51986
+        "views": 7592,
+        "users": 6003,
+        "events": 52198
       },
       {
         "path": "/elections/2026/",
         "title": "台灣 2026 九合一選舉：11/28 投票、各縣市候選人、選舉公報 11/25 前送達、投票所查詢",
-        "views": 5586,
+        "views": 5590,
         "users": 3366,
-        "events": 31625
+        "events": 31647
       },
       {
         "path": "/",
         "title": "開源台灣知識庫",
-        "views": 5408,
-        "users": 3735,
-        "events": 36786
+        "views": 5421,
+        "users": 3745,
+        "events": 36846
       },
       {
         "path": "/terminology/converter/",
         "title": "台灣用語轉換器：中國用語一鍵轉台灣說法",
-        "views": 2785,
-        "users": 1067,
-        "events": 22378
+        "views": 2789,
+        "users": 1068,
+        "events": 22389
       },
       {
         "path": "/companies/",
         "title": "台灣市值前 50 大企業排名（2026/10 快照）：AI 時代的洗牌",
-        "views": 2346,
-        "users": 1669,
-        "events": 14017
-      },
-      {
-        "path": "/ja/elections/2026/",
-        "title": "台湾 2026 統一地方選挙（九合一）：11/28投票・県市別の候補者・公報は11/25までに配達・投票所の調べ方",
-        "views": 1489,
-        "users": 892,
-        "events": 7660
+        "views": 2351,
+        "users": 1671,
+        "events": 14037
       },
       {
         "path": "/en/elections/2026/candidates/",
         "title": "2026 Taiwan Local Elections: Mayor and Magistrate Candidates (All 81)",
-        "views": 1481,
-        "users": 1181,
-        "events": 8432
+        "views": 1492,
+        "users": 1192,
+        "events": 8482
+      },
+      {
+        "path": "/ja/elections/2026/",
+        "title": "台湾 2026 統一地方選挙（九合一）：11/28投票・県市別の候補者・公報は11/25までに配達・投票所の調べ方",
+        "views": 1490,
+        "users": 892,
+        "events": 7670
       },
       {
         "path": "/taiwan-shape/",
         "title": "台灣地圖免費下載：縣市地圖 SVG、GeoJSON、TopoJSON 開源資料",
-        "views": 1332,
-        "users": 1037,
-        "events": 8770
+        "views": 1334,
+        "users": 1039,
+        "events": 8781
       },
       {
         "path": "/about/",
         "title": "關於 Taiwan.md",
-        "views": 1172,
-        "users": 670,
-        "events": 7378
+        "views": 1175,
+        "users": 673,
+        "events": 7415
       },
       {
         "path": "/elections/2026/timeline/",
@@ -89,30 +89,30 @@
       {
         "path": "/politics/議員制度/",
         "title": "議員制度：跟立委差在哪，地方選舉為什麼還用 SNTV 舊制",
-        "views": 998,
-        "users": 911,
-        "events": 5173
+        "views": 1015,
+        "users": 928,
+        "events": 5262
       },
       {
         "path": "/politics/九合一選舉是什麼/",
         "title": "九合一選舉是什麼？九種職位、四次升格、三十年的地方自治演化史",
-        "views": 765,
-        "users": 671,
-        "events": 4317
+        "views": 771,
+        "users": 677,
+        "events": 4354
       },
       {
         "path": "/en/elections/2026/",
         "title": "Taiwan 2026 Local Elections: Vote Nov 28, Candidates, Gazette by Nov 25, Polling Stations",
-        "views": 726,
+        "views": 727,
         "users": 416,
-        "events": 3576
+        "events": 3580
       },
       {
         "path": "/terminology/",
         "title": "用語保存計畫：兩岸用語對照與台灣說法",
-        "views": 696,
-        "users": 403,
-        "events": 3403
+        "views": 697,
+        "users": 404,
+        "events": 3408
       },
       {
         "path": "/people/楊維哲/",
@@ -122,25 +122,25 @@
         "events": 3956
       },
       {
-        "path": "/en/elections/2026/timeline/",
-        "title": "2026 Taiwan Election Timeline: Vote Nov 28, Ballot Draw Oct 23–27",
-        "views": 606,
-        "users": 523,
-        "events": 3026
-      },
-      {
         "path": "/en/",
         "title": "Open-Source Taiwan Knowledge Base",
-        "views": 605,
-        "users": 445,
-        "events": 3992
+        "views": 613,
+        "users": 447,
+        "events": 4070
+      },
+      {
+        "path": "/en/elections/2026/timeline/",
+        "title": "2026 Taiwan Election Timeline: Vote Nov 28, Ballot Draw Oct 23–27",
+        "views": 607,
+        "users": 524,
+        "events": 3030
       },
       {
         "path": "/timeline/",
         "title": "台灣歷史時間軸：史前、荷西、明鄭、清領、日治、戒嚴到民主化",
-        "views": 554,
-        "users": 396,
-        "events": 3667
+        "views": 557,
+        "users": 397,
+        "events": 3678
       },
       {
         "path": "/id/data/",
@@ -152,25 +152,25 @@
       {
         "path": "/map/",
         "title": "用地圖找文章：點縣市讀台灣各地的美食、歷史與自然",
-        "views": 513,
-        "users": 366,
-        "events": 2123
+        "views": 514,
+        "users": 367,
+        "events": 2130
       }
     ],
     "topArticles7d": [
       {
-        "path": "/people/張峻/",
-        "title": "張峻：從光復鄉議員到花蓮議長，地方權力與個人爭議交會的政治路徑",
-        "views": 404,
-        "users": 372,
-        "events": 2501
-      },
-      {
         "path": "/people/唐新民/",
         "title": "唐新民：316 票之後，他又回到臺北市長選戰",
-        "views": 395,
-        "users": 368,
-        "events": 2054
+        "views": 410,
+        "users": 383,
+        "events": 2145
+      },
+      {
+        "path": "/people/張峻/",
+        "title": "張峻：從光復鄉議員到花蓮議長，地方權力與個人爭議交會的政治路徑",
+        "views": 406,
+        "users": 374,
+        "events": 2519
       },
       {
         "path": "/society/台灣的道德課去哪了/",
@@ -182,16 +182,16 @@
       {
         "path": "/society/太陽花學運/",
         "title": "太陽花學運——那三十秒之後的十二年",
-        "views": 174,
-        "users": 159,
-        "events": 1274
+        "views": 177,
+        "users": 161,
+        "events": 1293
       },
       {
         "path": "/nature/黑冠麻鷺/",
         "title": "黑冠麻鷺：賞鳥者的夢幻物種，校園裡的大笨鳥、地瓜鳥",
-        "views": 164,
-        "users": 155,
-        "events": 1090
+        "views": 166,
+        "users": 157,
+        "events": 1107
       },
       {
         "path": "/people/沈伯洋/",
@@ -201,25 +201,25 @@
         "events": 626
       },
       {
-        "path": "/history/大罷免/",
-        "title": "大罷免：三十三案全數未過的史上最大罷免潮，量出台灣民主的每一道刻度",
-        "views": 123,
-        "users": 105,
-        "events": 763
-      },
-      {
         "path": "/people/蔡英文/",
         "title": "蔡英文：從敗選之夜到 817 萬票，安靜走過總統八年",
-        "views": 117,
-        "users": 110,
-        "events": 797
+        "views": 126,
+        "users": 117,
+        "events": 839
+      },
+      {
+        "path": "/history/大罷免/",
+        "title": "大罷免：三十三案全數未過的史上最大罷免潮，量出台灣民主的每一道刻度",
+        "views": 124,
+        "users": 106,
+        "events": 769
       },
       {
         "path": "/people/徐巧芯/",
         "title": "徐巧芯：從早餐店女兒到「8000 億軍購」立委的流量年輕化",
-        "views": 106,
-        "users": 96,
-        "events": 703
+        "views": 109,
+        "users": 99,
+        "events": 731
       },
       {
         "path": "/technology/數位身分證與數位政府/",
@@ -236,18 +236,18 @@
         "events": 517
       },
       {
+        "path": "/people/陳致中/",
+        "title": "陳致中：三次被選進高雄市議會，兩次的任期結束在法條裡",
+        "views": 86,
+        "users": 83,
+        "events": 516
+      },
+      {
         "path": "/geography/用數據看台灣22縣市/",
         "title": "用數據看台灣 22 縣市：最擠和最空差 151 倍，老人和小孩從一比一到將近三比一",
         "views": 85,
         "users": 78,
         "events": 617
-      },
-      {
-        "path": "/people/陳致中/",
-        "title": "陳致中：三次被選進高雄市議會，兩次的任期結束在法條裡",
-        "views": 85,
-        "users": 82,
-        "events": 511
       },
       {
         "path": "/people/傅崐萁/",
@@ -259,9 +259,9 @@
       {
         "path": "/people/賴瑞隆/",
         "title": "賴瑞隆：從高雄市府到立法院的政治人物",
-        "views": 76,
-        "users": 67,
-        "events": 448
+        "views": 77,
+        "users": 68,
+        "events": 454
       },
       {
         "path": "/people/三毛/",
@@ -287,9 +287,9 @@
       {
         "path": "/people/蔣萬安/",
         "title": "蔣萬安：律師出身的台北市長，第一次以現任身分求連任",
-        "views": 67,
-        "users": 59,
-        "events": 317
+        "views": 68,
+        "users": 60,
+        "events": 327
       },
       {
         "path": "/people/陳映真/",
@@ -301,95 +301,95 @@
     ],
     "byLang": {
       "zh-TW": {
-        "views": 122968,
-        "users": 108361,
-        "sessions": 120358,
-        "avgEngagementSeconds": 173.5,
+        "views": 123467,
+        "users": 108820,
+        "sessions": 120818,
+        "avgEngagementSeconds": 173.3,
         "pageCount": 3659
       },
       "en": {
-        "views": 21131,
-        "users": 17616,
-        "sessions": 20218,
-        "avgEngagementSeconds": 202.2,
-        "pageCount": 1525
+        "views": 21254,
+        "users": 17711,
+        "sessions": 20324,
+        "avgEngagementSeconds": 201.6,
+        "pageCount": 1528
       },
       "ja": {
-        "views": 11241,
-        "users": 9109,
-        "sessions": 10369,
-        "avgEngagementSeconds": 228.4,
+        "views": 11269,
+        "users": 9132,
+        "sessions": 10397,
+        "avgEngagementSeconds": 228.1,
         "pageCount": 1109
       },
       "ko": {
-        "views": 2508,
-        "users": 2183,
-        "sessions": 2369,
-        "avgEngagementSeconds": 150.6,
-        "pageCount": 679
+        "views": 2519,
+        "users": 2194,
+        "sessions": 2380,
+        "avgEngagementSeconds": 150.1,
+        "pageCount": 685
       },
       "es": {
-        "views": 2425,
-        "users": 2164,
-        "sessions": 2384,
+        "views": 2437,
+        "users": 2175,
+        "sessions": 2397,
         "avgEngagementSeconds": 155.1,
-        "pageCount": 725
+        "pageCount": 727
       },
       "fr": {
-        "views": 2724,
-        "users": 2509,
-        "sessions": 2698,
-        "avgEngagementSeconds": 117.8,
+        "views": 2740,
+        "users": 2522,
+        "sessions": 2714,
+        "avgEngagementSeconds": 117.7,
         "pageCount": 705
       },
       "vi": {
-        "views": 24021,
-        "users": 25341,
-        "sessions": 25571,
+        "views": 24113,
+        "users": 25441,
+        "sessions": 25672,
         "avgEngagementSeconds": 18.8,
-        "pageCount": 1234
+        "pageCount": 1235
       },
       "id": {
-        "views": 6639,
-        "users": 6669,
-        "sessions": 6909,
-        "avgEngagementSeconds": 30.4,
+        "views": 6641,
+        "users": 6670,
+        "sessions": 6911,
+        "avgEngagementSeconds": 30.5,
         "pageCount": 1005
       },
       "pt": {
-        "views": 963,
-        "users": 893,
-        "sessions": 971,
-        "avgEngagementSeconds": 109.6,
+        "views": 965,
+        "users": 895,
+        "sessions": 973,
+        "avgEngagementSeconds": 109.4,
         "pageCount": 500
       },
       "hi": {
-        "views": 690,
-        "users": 687,
-        "sessions": 689,
+        "views": 692,
+        "users": 689,
+        "sessions": 691,
         "avgEngagementSeconds": 10.6,
         "pageCount": 387
       },
       "ar": {
-        "views": 833,
-        "users": 732,
-        "sessions": 748,
-        "avgEngagementSeconds": 53.2,
+        "views": 834,
+        "users": 733,
+        "sessions": 749,
+        "avgEngagementSeconds": 53.1,
         "pageCount": 375
       },
       "ru": {
-        "views": 11616,
-        "users": 12394,
-        "sessions": 12467,
+        "views": 11630,
+        "users": 12407,
+        "sessions": 12481,
         "avgEngagementSeconds": 11.0,
         "pageCount": 970
       },
       "de": {
-        "views": 2001,
-        "users": 1770,
-        "sessions": 1973,
-        "avgEngagementSeconds": 224.7,
-        "pageCount": 601
+        "views": 2012,
+        "users": 1780,
+        "sessions": 1984,
+        "avgEngagementSeconds": 223.9,
+        "pageCount": 602
       }
     },
     "byLangSource": "by_lang_pages"
@@ -1724,444 +1724,328 @@
     ]
   },
   "cloudflare7d": {
-    "label": "2026-11-21 to 2026-11-28 (7d)",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-28",
-    "days": 7,
+    "label": "2026-11-28 to 2026-11-29 (1d)",
+    "startDate": "2026-11-28",
+    "endDate": "2026-11-29",
+    "days": 1,
     "summary": {
-      "requests": 12973332,
-      "pageViews": 11671365,
-      "uniques": 366199,
-      "cachedRequests": 553200,
-      "threats": 367,
-      "bytes": 107834567947
+      "requests": 1170049,
+      "pageViews": 892035,
+      "uniques": 66178,
+      "cachedRequests": 179490,
+      "threats": 25,
+      "bytes": 15724829256
     },
     "statusBreakdown": [
       {
         "status": 200,
-        "count": 12431649
+        "count": 1077822
       },
       {
         "status": 301,
-        "count": 363527
+        "count": 31497
       },
       {
         "status": 204,
-        "count": 97061
-      },
-      {
-        "status": 404,
-        "count": 35366
-      },
-      {
-        "status": 304,
-        "count": 16170
-      },
-      {
-        "status": 206,
-        "count": 11684
+        "count": 27840
       },
       {
         "status": 307,
-        "count": 11271
+        "count": 14802
+      },
+      {
+        "status": 304,
+        "count": 12114
+      },
+      {
+        "status": 404,
+        "count": 3950
+      },
+      {
+        "status": 206,
+        "count": 1138
       },
       {
         "status": 202,
-        "count": 3483
+        "count": 404
       },
       {
         "status": 499,
-        "count": 1940
+        "count": 311
       },
       {
         "status": 405,
-        "count": 550
+        "count": 132
       },
       {
         "status": 403,
-        "count": 367
+        "count": 25
       },
       {
         "status": 503,
-        "count": 140
-      },
-      {
-        "status": 400,
-        "count": 100
-      },
-      {
-        "status": 522,
-        "count": 16
+        "count": 6
       },
       {
         "status": 530,
         "count": 6
       },
       {
-        "status": 523,
+        "status": 522,
         "count": 1
       },
       {
-        "status": 416,
+        "status": 523,
         "count": 1
       }
     ],
-    "fourOhFourRate": 0.27,
+    "fourOhFourRate": 0.34,
     "traffic": {
       "topCountries": [
         {
           "country": "Taiwan",
           "code": "TW",
-          "requests": 11414283
+          "requests": 921080
         },
         {
           "country": "United States",
           "code": "US",
-          "requests": 626639
+          "requests": 79926
         },
         {
           "country": "China",
           "code": "CN",
-          "requests": 199508
-        },
-        {
-          "country": "Singapore",
-          "code": "SG",
-          "requests": 145178
+          "requests": 28022
         },
         {
           "country": "Japan",
           "code": "JP",
-          "requests": 78168
+          "requests": 25363
         },
         {
-          "country": "Germany",
-          "code": "DE",
-          "requests": 68442
+          "country": "Singapore",
+          "code": "SG",
+          "requests": 17421
         },
         {
           "country": "Brazil",
           "code": "BR",
-          "requests": 44677
-        },
-        {
-          "country": "France",
-          "code": "FR",
-          "requests": 38617
+          "requests": 11779
         },
         {
           "country": "Hong Kong",
           "code": "HK",
-          "requests": 23157
+          "requests": 6903
+        },
+        {
+          "country": "South Korea",
+          "code": "KR",
+          "requests": 5729
         },
         {
           "country": "Vietnam",
           "code": "VN",
-          "requests": 21630
+          "requests": 4829
+        },
+        {
+          "country": "Canada",
+          "code": "CA",
+          "requests": 4718
         }
       ]
     },
     "dailyBreakdown": [
       {
+        "date": "2026-11-29",
+        "requests": 9057,
+        "pageViews": 6265,
+        "cachedRequests": 2505,
+        "threats": 0,
+        "bytes": 118936392,
+        "uniques": 736,
+        "status200": 8167,
+        "status404": 14,
+        "status4xx": 23,
+        "status5xx": 0
+      },
+      {
         "date": "2026-11-28",
-        "requests": 1082324,
-        "pageViews": 827521,
-        "cachedRequests": 158890,
+        "requests": 1160992,
+        "pageViews": 885770,
+        "cachedRequests": 176985,
         "threats": 25,
-        "bytes": 14508264471,
-        "uniques": 60780,
-        "status200": 998543,
-        "status404": 3670,
-        "status4xx": 4109,
+        "bytes": 15605892864,
+        "uniques": 65442,
+        "status200": 1069655,
+        "status404": 3936,
+        "status4xx": 4395,
         "status5xx": 14
-      },
-      {
-        "date": "2026-11-27",
-        "requests": 1619351,
-        "pageViews": 1446989,
-        "cachedRequests": 76070,
-        "threats": 25,
-        "bytes": 13194911121,
-        "uniques": 45612,
-        "status200": 1551717,
-        "status404": 6111,
-        "status4xx": 6437,
-        "status5xx": 23
-      },
-      {
-        "date": "2026-11-26",
-        "requests": 1335781,
-        "pageViews": 1188633,
-        "cachedRequests": 57975,
-        "threats": 34,
-        "bytes": 12279875585,
-        "uniques": 47497,
-        "status200": 1274758,
-        "status404": 5280,
-        "status4xx": 5692,
-        "status5xx": 23
-      },
-      {
-        "date": "2026-11-25",
-        "requests": 1513082,
-        "pageViews": 1353878,
-        "cachedRequests": 60481,
-        "threats": 32,
-        "bytes": 13592220990,
-        "uniques": 42329,
-        "status200": 1444791,
-        "status404": 4785,
-        "status4xx": 5132,
-        "status5xx": 21
-      },
-      {
-        "date": "2026-11-24",
-        "requests": 1376310,
-        "pageViews": 1198474,
-        "cachedRequests": 65748,
-        "threats": 96,
-        "bytes": 14032015270,
-        "uniques": 47880,
-        "status200": 1292801,
-        "status404": 4710,
-        "status4xx": 5075,
-        "status5xx": 43
-      },
-      {
-        "date": "2026-11-23",
-        "requests": 2082061,
-        "pageViews": 1949780,
-        "cachedRequests": 50154,
-        "threats": 36,
-        "bytes": 12780540204,
-        "uniques": 32013,
-        "status200": 2027905,
-        "status404": 3256,
-        "status4xx": 3604,
-        "status5xx": 13
-      },
-      {
-        "date": "2026-11-22",
-        "requests": 1912345,
-        "pageViews": 1778076,
-        "cachedRequests": 45957,
-        "threats": 66,
-        "bytes": 14046911889,
-        "uniques": 42757,
-        "status200": 1848780,
-        "status404": 3789,
-        "status4xx": 4198,
-        "status5xx": 9
-      },
-      {
-        "date": "2026-11-21",
-        "requests": 2052078,
-        "pageViews": 1928014,
-        "cachedRequests": 37925,
-        "threats": 53,
-        "bytes": 13399828417,
-        "uniques": 47331,
-        "status200": 1992354,
-        "status404": 3765,
-        "status4xx": 4077,
-        "status5xx": 17
       }
     ],
     "aiCrawlers": {
-      "detectedRequests": 202310,
-      "http200": 160315,
-      "allowedRequests": 202310,
-      "unsuccessfulRequests": 41995,
+      "detectedRequests": 26658,
+      "http200": 22344,
+      "allowedRequests": 26658,
+      "unsuccessfulRequests": 4314,
       "topCrawler": {
-        "name": "Googlebot",
-        "requests": 53565,
-        "http200": 41731,
-        "category": "Google",
-        "http3xx": 11600,
-        "http4xx": 231,
-        "http5xx": 3,
-        "successRateExcl3xx": 99.4
+        "name": "Bytespider",
+        "requests": 5937,
+        "http200": 4703,
+        "category": "ByteDance",
+        "http3xx": 25,
+        "http4xx": 1,
+        "http5xx": 0,
+        "successRateExcl3xx": 79.6
       },
       "crawlers": [
         {
-          "name": "Googlebot",
-          "requests": 53565,
-          "http200": 41731,
-          "category": "Google",
-          "http3xx": 11600,
-          "http4xx": 231,
-          "http5xx": 3,
-          "successRateExcl3xx": 99.4
+          "name": "Bytespider",
+          "requests": 5937,
+          "http200": 4703,
+          "category": "ByteDance",
+          "http3xx": 25,
+          "http4xx": 1,
+          "http5xx": 0,
+          "successRateExcl3xx": 79.6
         },
         {
-          "name": "Bytespider",
-          "requests": 40448,
-          "http200": 29763,
-          "category": "ByteDance",
-          "http3xx": 223,
-          "http4xx": 69,
+          "name": "Googlebot",
+          "requests": 5897,
+          "http200": 4637,
+          "category": "Google",
+          "http3xx": 1247,
+          "http4xx": 13,
           "http5xx": 0,
-          "successRateExcl3xx": 74.0
+          "successRateExcl3xx": 99.7
         },
         {
           "name": "BingBot",
-          "requests": 29391,
-          "http200": 25596,
+          "requests": 5138,
+          "http200": 4525,
           "category": "Microsoft",
-          "http3xx": 801,
-          "http4xx": 2725,
-          "http5xx": 1,
-          "successRateExcl3xx": 89.5
+          "http3xx": 192,
+          "http4xx": 318,
+          "http5xx": 0,
+          "successRateExcl3xx": 91.5
         },
         {
           "name": "FacebookBot",
-          "requests": 18352,
-          "http200": 17676,
+          "requests": 2804,
+          "http200": 2730,
           "category": "Meta",
-          "http3xx": 249,
-          "http4xx": 118,
+          "http3xx": 34,
+          "http4xx": 19,
           "http5xx": 0,
-          "successRateExcl3xx": 97.6
-        },
-        {
-          "name": "Applebot",
-          "requests": 12676,
-          "http200": 11470,
-          "category": "Apple",
-          "http3xx": 1101,
-          "http4xx": 105,
-          "http5xx": 0,
-          "successRateExcl3xx": 99.1
+          "successRateExcl3xx": 98.6
         },
         {
           "name": "PetalBot",
-          "requests": 10753,
-          "http200": 7085,
+          "requests": 1543,
+          "http200": 1017,
           "category": "Huawei",
-          "http3xx": 3657,
-          "http4xx": 11,
+          "http3xx": 520,
+          "http4xx": 6,
           "http5xx": 0,
-          "successRateExcl3xx": 99.8
+          "successRateExcl3xx": 99.4
         },
         {
-          "name": "ClaudeBot",
-          "requests": 10730,
-          "http200": 6752,
-          "category": "Anthropic",
-          "http3xx": 3849,
-          "http4xx": 121,
-          "http5xx": 8,
-          "successRateExcl3xx": 98.1
-        },
-        {
-          "name": "PerplexityBot",
-          "requests": 7837,
-          "http200": 7156,
-          "category": "Perplexity",
-          "http3xx": 646,
-          "http4xx": 35,
+          "name": "Applebot",
+          "requests": 1530,
+          "http200": 1482,
+          "category": "Apple",
+          "http3xx": 40,
+          "http4xx": 8,
           "http5xx": 0,
           "successRateExcl3xx": 99.5
         },
         {
-          "name": "OAI-SearchBot",
-          "requests": 4667,
-          "http200": 3746,
-          "category": "OpenAI",
-          "http3xx": 870,
-          "http4xx": 51,
+          "name": "PerplexityBot",
+          "requests": 1049,
+          "http200": 974,
+          "category": "Perplexity",
+          "http3xx": 72,
+          "http4xx": 3,
           "http5xx": 0,
-          "successRateExcl3xx": 98.7
+          "successRateExcl3xx": 99.7
+        },
+        {
+          "name": "OAI-SearchBot",
+          "requests": 744,
+          "http200": 682,
+          "category": "OpenAI",
+          "http3xx": 55,
+          "http4xx": 7,
+          "http5xx": 0,
+          "successRateExcl3xx": 99.0
         },
         {
           "name": "Amazonbot",
-          "requests": 4007,
-          "http200": 2374,
+          "requests": 541,
+          "http200": 398,
           "category": "Amazon",
-          "http3xx": 899,
-          "http4xx": 734,
+          "http3xx": 81,
+          "http4xx": 62,
           "http5xx": 0,
-          "successRateExcl3xx": 76.4
-        },
-        {
-          "name": "GPTBot",
-          "requests": 3028,
-          "http200": 1711,
-          "category": "OpenAI",
-          "http3xx": 1228,
-          "http4xx": 89,
-          "http5xx": 0,
-          "successRateExcl3xx": 95.1
-        },
-        {
-          "name": "Meta-ExternalAgent",
-          "requests": 2949,
-          "http200": 2007,
-          "category": "Meta",
-          "http3xx": 455,
-          "http4xx": 487,
-          "http5xx": 0,
-          "successRateExcl3xx": 80.5
-        },
-        {
-          "name": "YandexBot",
-          "requests": 1855,
-          "http200": 1407,
-          "category": "Yandex",
-          "http3xx": 439,
-          "http4xx": 9,
-          "http5xx": 0,
-          "successRateExcl3xx": 99.4
+          "successRateExcl3xx": 86.5
         },
         {
           "name": "ChatGPT-User",
-          "requests": 1348,
-          "http200": 1306,
+          "requests": 361,
+          "http200": 357,
           "category": "OpenAI",
-          "http3xx": 31,
-          "http4xx": 11,
+          "http3xx": 4,
+          "http4xx": 0,
           "http5xx": 0,
-          "successRateExcl3xx": 99.2
+          "successRateExcl3xx": 100.0
+        },
+        {
+          "name": "ClaudeBot",
+          "requests": 354,
+          "http200": 255,
+          "category": "Anthropic",
+          "http3xx": 89,
+          "http4xx": 10,
+          "http5xx": 0,
+          "successRateExcl3xx": 96.2
+        },
+        {
+          "name": "GPTBot",
+          "requests": 246,
+          "http200": 172,
+          "category": "OpenAI",
+          "http3xx": 59,
+          "http4xx": 15,
+          "http5xx": 0,
+          "successRateExcl3xx": 92.0
+        },
+        {
+          "name": "YandexBot",
+          "requests": 239,
+          "http200": 190,
+          "category": "Yandex",
+          "http3xx": 46,
+          "http4xx": 3,
+          "http5xx": 0,
+          "successRateExcl3xx": 98.4
+        },
+        {
+          "name": "Meta-ExternalAgent",
+          "requests": 175,
+          "http200": 143,
+          "category": "Meta",
+          "http3xx": 22,
+          "http4xx": 10,
+          "http5xx": 0,
+          "successRateExcl3xx": 93.5
         },
         {
           "name": "DuckDuckBot",
-          "requests": 622,
-          "http200": 487,
+          "requests": 97,
+          "http200": 76,
           "category": "DuckDuckGo",
-          "http3xx": 132,
+          "http3xx": 21,
           "http4xx": 0,
           "http5xx": 0,
-          "successRateExcl3xx": 99.4
-        },
-        {
-          "name": "CCBot",
-          "requests": 29,
-          "http200": 16,
-          "category": "CommonCrawl",
-          "http3xx": 0,
-          "http4xx": 13,
-          "http5xx": 0,
-          "successRateExcl3xx": 55.2
-        },
-        {
-          "name": "cohere-ai",
-          "requests": 27,
-          "http200": 18,
-          "category": "Cohere",
-          "http3xx": 0,
-          "http4xx": 9,
-          "http5xx": 0,
-          "successRateExcl3xx": 66.7
-        },
-        {
-          "name": "Perplexity-User",
-          "requests": 23,
-          "http200": 11,
-          "category": "Perplexity",
-          "http3xx": 0,
-          "http4xx": 12,
-          "http5xx": 0,
-          "successRateExcl3xx": 47.8
+          "successRateExcl3xx": 100.0
         },
         {
           "name": "Diffbot",
@@ -2175,256 +2059,244 @@
         }
       ],
       "period": {
-        "start": "2026-11-21T22:03:16Z",
-        "end": "2026-11-28T22:03:16Z",
-        "days": 7,
-        "daysFetched": 7,
+        "start": "2026-11-28T00:17:05Z",
+        "end": "2026-11-29T00:17:05Z",
+        "days": 1,
+        "daysFetched": 1,
         "daysFailed": 0
       },
-      "http3xx": 26180,
-      "http4xx": 4830,
-      "http5xx": 12,
-      "successRateExcl3xx": 91.0,
+      "http3xx": 2507,
+      "http4xx": 475,
+      "http5xx": 0,
+      "successRateExcl3xx": 92.5,
       "perLanguage": {
-        "days": 3,
-        "daysFetched": 3,
+        "days": 1,
+        "daysFetched": 1,
         "rowsTruncated": true,
         "byLanguage": {
           "en": {
-            "requests": 1043,
+            "requests": 439,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 434
+                "requests": 242
+              },
+              {
+                "name": "FacebookBot",
+                "requests": 48
               },
               {
                 "name": "Googlebot",
-                "requests": 209
-              },
-              {
-                "name": "OAI-SearchBot",
-                "requests": 132
+                "requests": 47
               }
             ]
           },
           "ja": {
-            "requests": 641,
+            "requests": 406,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 364
+                "requests": 225
               },
               {
                 "name": "FacebookBot",
-                "requests": 121
+                "requests": 101
               },
               {
-                "name": "Googlebot",
-                "requests": 99
+                "name": "Bytespider",
+                "requests": 54
               }
             ]
           },
           "ko": {
-            "requests": 132,
+            "requests": 38,
             "topCrawlers": [
               {
                 "name": "Googlebot",
-                "requests": 64
+                "requests": 13
               },
               {
-                "name": "Applebot",
-                "requests": 32
+                "name": "BingBot",
+                "requests": 11
               },
               {
-                "name": "OAI-SearchBot",
-                "requests": 16
+                "name": "FacebookBot",
+                "requests": 7
               }
             ]
           },
           "es": {
-            "requests": 179,
+            "requests": 32,
             "topCrawlers": [
               {
                 "name": "Googlebot",
-                "requests": 115
+                "requests": 32
+              }
+            ]
+          },
+          "fr": {
+            "requests": 47,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 27
               },
+              {
+                "name": "ChatGPT-User",
+                "requests": 10
+              },
+              {
+                "name": "Bytespider",
+                "requests": 5
+              }
+            ]
+          },
+          "vi": {
+            "requests": 24,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 9
+              },
+              {
+                "name": "Googlebot",
+                "requests": 9
+              },
+              {
+                "name": "OAI-SearchBot",
+                "requests": 6
+              }
+            ]
+          },
+          "id": {
+            "requests": 65,
+            "topCrawlers": [
+              {
+                "name": "Googlebot",
+                "requests": 35
+              },
+              {
+                "name": "BingBot",
+                "requests": 19
+              },
+              {
+                "name": "OAI-SearchBot",
+                "requests": 6
+              }
+            ]
+          },
+          "pt": {
+            "requests": 39,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 21
+              },
+              {
+                "name": "ChatGPT-User",
+                "requests": 18
+              }
+            ]
+          },
+          "hi": {
+            "requests": 38,
+            "topCrawlers": [
+              {
+                "name": "BingBot",
+                "requests": 17
+              },
+              {
+                "name": "PetalBot",
+                "requests": 10
+              },
+              {
+                "name": "ChatGPT-User",
+                "requests": 6
+              }
+            ]
+          },
+          "ar": {
+            "requests": 47,
+            "topCrawlers": [
               {
                 "name": "BingBot",
                 "requests": 30
               },
               {
-                "name": "Applebot",
-                "requests": 18
-              }
-            ]
-          },
-          "fr": {
-            "requests": 175,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 72
-              },
-              {
-                "name": "Applebot",
-                "requests": 40
-              },
-              {
-                "name": "Googlebot",
-                "requests": 35
-              }
-            ]
-          },
-          "vi": {
-            "requests": 119,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 39
-              },
-              {
-                "name": "BingBot",
-                "requests": 29
-              },
-              {
-                "name": "Applebot",
-                "requests": 26
-              }
-            ]
-          },
-          "id": {
-            "requests": 230,
-            "topCrawlers": [
-              {
-                "name": "Googlebot",
-                "requests": 111
-              },
-              {
-                "name": "BingBot",
-                "requests": 64
-              },
-              {
-                "name": "OAI-SearchBot",
-                "requests": 15
-              }
-            ]
-          },
-          "pt": {
-            "requests": 110,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 44
-              },
-              {
-                "name": "Applebot",
-                "requests": 26
-              },
-              {
                 "name": "ChatGPT-User",
-                "requests": 25
-              }
-            ]
-          },
-          "hi": {
-            "requests": 92,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 50
+                "requests": 8
               },
               {
                 "name": "OAI-SearchBot",
-                "requests": 14
-              },
-              {
-                "name": "Applebot",
-                "requests": 14
-              }
-            ]
-          },
-          "ar": {
-            "requests": 115,
-            "topCrawlers": [
-              {
-                "name": "BingBot",
-                "requests": 64
-              },
-              {
-                "name": "Applebot",
-                "requests": 21
-              },
-              {
-                "name": "OAI-SearchBot",
-                "requests": 15
+                "requests": 5
               }
             ]
           },
           "ru": {
-            "requests": 145,
+            "requests": 26,
             "topCrawlers": [
               {
                 "name": "PetalBot",
-                "requests": 44
+                "requests": 10
+              },
+              {
+                "name": "ChatGPT-User",
+                "requests": 6
               },
               {
                 "name": "BingBot",
-                "requests": 31
-              },
-              {
-                "name": "Googlebot",
-                "requests": 29
+                "requests": 5
               }
             ]
           },
           "de": {
-            "requests": 148,
+            "requests": 88,
             "topCrawlers": [
               {
                 "name": "BingBot",
-                "requests": 71
+                "requests": 59
               },
               {
-                "name": "Googlebot",
-                "requests": 19
+                "name": "Bytespider",
+                "requests": 13
               },
               {
-                "name": "Applebot",
-                "requests": 18
+                "name": "ChatGPT-User",
+                "requests": 6
               }
             ]
           },
           "zh-TW": {
-            "requests": 7232,
+            "requests": 1759,
             "topCrawlers": [
               {
-                "name": "Bytespider",
-                "requests": 2292
-              },
-              {
                 "name": "FacebookBot",
-                "requests": 2251
+                "requests": 666
               },
               {
                 "name": "BingBot",
-                "requests": 1016
+                "requests": 504
+              },
+              {
+                "name": "Bytespider",
+                "requests": 262
               }
             ]
           },
           "non-article": {
-            "requests": 24846,
+            "requests": 8326,
             "topCrawlers": [
               {
                 "name": "Bytespider",
-                "requests": 11570
-              },
-              {
-                "name": "FacebookBot",
-                "requests": 5371
+                "requests": 3701
               },
               {
                 "name": "Googlebot",
-                "requests": 4878
+                "requests": 1744
+              },
+              {
+                "name": "FacebookBot",
+                "requests": 1553
               }
             ]
           }
@@ -2432,428 +2304,428 @@
         "topPaths": [
           {
             "path": "/elections/2026/",
-            "requests": 4199,
-            "aiRequests": 745
+            "requests": 2947,
+            "aiRequests": 378
           },
           {
             "path": "/elections/2026/candidates/",
-            "requests": 3846,
-            "aiRequests": 226
+            "requests": 1876,
+            "aiRequests": 102
           },
           {
             "path": "/en/elections/2026/",
-            "requests": 1539,
-            "aiRequests": 229
-          },
-          {
-            "path": "/en/elections/2026/candidates/",
-            "requests": 1234,
-            "aiRequests": 97
+            "requests": 1075,
+            "aiRequests": 180
           },
           {
             "path": "/politics/議員制度/",
-            "requests": 1137,
-            "aiRequests": 24
+            "requests": 835,
+            "aiRequests": 7
           },
           {
             "path": "/ja/elections/2026/",
-            "requests": 1011,
-            "aiRequests": 255
+            "requests": 827,
+            "aiRequests": 212
           },
           {
             "path": "/people/張峻/",
-            "requests": 858,
-            "aiRequests": 30
+            "requests": 803,
+            "aiRequests": 31
           },
           {
-            "path": "/en/elections/2026/timeline/",
-            "requests": 584,
-            "aiRequests": 91
+            "path": "/en/elections/2026/candidates/",
+            "requests": 775,
+            "aiRequests": 37
           },
           {
             "path": "/people/唐新民/",
-            "requests": 513,
-            "aiRequests": 13
+            "requests": 521,
+            "aiRequests": 10
           },
           {
             "path": "/politics/九合一選舉是什麼/",
-            "requests": 478,
-            "aiRequests": 14
-          },
-          {
-            "path": "/lifestyle/台灣高鐵/",
-            "requests": 389,
-            "aiRequests": 0
-          },
-          {
-            "path": "/terminology/converter/",
-            "requests": 308,
-            "aiRequests": 89
-          },
-          {
-            "path": "/nature/黑冠麻鷺/",
-            "requests": 296,
-            "aiRequests": 91
-          },
-          {
-            "path": "/elections/2026/timeline/",
-            "requests": 262,
-            "aiRequests": 134
-          },
-          {
-            "path": "/people/施明德/",
-            "requests": 229,
-            "aiRequests": 0
-          },
-          {
-            "path": "/society/太陽花學運/",
-            "requests": 196,
-            "aiRequests": 2
-          },
-          {
-            "path": "/.well-known/openid-configuration/",
-            "requests": 193,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/oauth-protected-resource/",
-            "requests": 192,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/oauth-authorization-server/",
-            "requests": 187,
-            "aiRequests": 0
-          },
-          {
-            "path": "/.well-known/traffic-advice/",
-            "requests": 183,
-            "aiRequests": 0
-          },
-          {
-            "path": "/ja/elections/2026/candidates/",
-            "requests": 180,
-            "aiRequests": 12
-          },
-          {
-            "path": "/politics/村里長制度/",
-            "requests": 175,
+            "requests": 299,
             "aiRequests": 6
           },
           {
-            "path": "/geography/台灣五大地形與地理結構/",
-            "requests": 167,
-            "aiRequests": 84
+            "path": "/en/elections/2026/timeline/",
+            "requests": 223,
+            "aiRequests": 54
           },
           {
-            "path": "/people/魏如萱/",
-            "requests": 165,
-            "aiRequests": 88
+            "path": "/ja/elections/2026/candidates/",
+            "requests": 146,
+            "aiRequests": 6
           },
           {
-            "path": "/ja/politics/nine-in-one-elections-explained/",
-            "requests": 143,
-            "aiRequests": 28
-          },
-          {
-            "path": "/ja/elections/2026/timeline/",
-            "requests": 143,
-            "aiRequests": 40
-          },
-          {
-            "path": "/food/台灣早餐文化/",
-            "requests": 142,
-            "aiRequests": 82
-          },
-          {
-            "path": "/en/politics/nine-in-one-elections-explained/",
-            "requests": 138,
-            "aiRequests": 11
-          },
-          {
-            "path": "/terminology/deeply_disturbing/",
-            "requests": 136,
-            "aiRequests": 0
-          },
-          {
-            "path": "/people/徐熙媛/",
-            "requests": 133,
-            "aiRequests": 78
-          },
-          {
-            "path": "/terminology/鬆弛感/",
-            "requests": 130,
-            "aiRequests": 72
-          },
-          {
-            "path": "/people/蔡英文/",
+            "path": "/lifestyle/台灣高鐵/",
             "requests": 129,
             "aiRequests": 0
           },
           {
-            "path": "/history/大罷免/",
-            "requests": 124,
-            "aiRequests": 3
+            "path": "/ja/politics/nine-in-one-elections-explained/",
+            "requests": 118,
+            "aiRequests": 29
           },
           {
-            "path": "/vi/people/puma-shen/",
-            "requests": 120,
+            "path": "/elections/2026/timeline/",
+            "requests": 107,
+            "aiRequests": 62
+          },
+          {
+            "path": "/en/politics/nine-in-one-elections-explained/",
+            "requests": 104,
+            "aiRequests": 8
+          },
+          {
+            "path": "/politics/村里長制度/",
+            "requests": 97,
+            "aiRequests": 0
+          },
+          {
+            "path": "/ko/elections/2026/",
+            "requests": 95,
+            "aiRequests": 6
+          },
+          {
+            "path": "/people/蔡英文/",
+            "requests": 95,
             "aiRequests": 0
           },
           {
             "path": "/pt/elections/2026/",
-            "requests": 119,
-            "aiRequests": 56
+            "requests": 90,
+            "aiRequests": 39
           },
           {
-            "path": "/politics/來來來怎麼樣怎麼樣/",
-            "requests": 119,
-            "aiRequests": 2
+            "path": "/terminology/converter/",
+            "requests": 84,
+            "aiRequests": 22
+          },
+          {
+            "path": "/people/施明德/",
+            "requests": 83,
+            "aiRequests": 0
+          },
+          {
+            "path": "/.well-known/traffic-advice/",
+            "requests": 68,
+            "aiRequests": 0
+          },
+          {
+            "path": "/de/elections/2026/",
+            "requests": 67,
+            "aiRequests": 49
+          },
+          {
+            "path": "/geography/用數據看台灣22縣市/",
+            "requests": 65,
+            "aiRequests": 0
+          },
+          {
+            "path": "/nature/黑冠麻鷺/",
+            "requests": 61,
+            "aiRequests": 0
+          },
+          {
+            "path": "/ja/elections/2026/timeline/",
+            "requests": 54,
+            "aiRequests": 18
+          },
+          {
+            "path": "/history/大罷免/",
+            "requests": 48,
+            "aiRequests": 0
+          },
+          {
+            "path": "/fr/elections/2026/",
+            "requests": 46,
+            "aiRequests": 37
+          },
+          {
+            "path": "/en/people/puma-shen/",
+            "requests": 44,
+            "aiRequests": 0
+          },
+          {
+            "path": "/society/台灣統獨光譜/",
+            "requests": 40,
+            "aiRequests": 0
+          },
+          {
+            "path": "/ar/elections/2026/",
+            "requests": 40,
+            "aiRequests": 32
+          },
+          {
+            "path": "/people/豬哥亮/",
+            "requests": 39,
+            "aiRequests": 0
+          },
+          {
+            "path": "/ja/technology/taiwan-television-industry-history/",
+            "requests": 38,
+            "aiRequests": 38
           },
           {
             "path": "/people/沈伯洋/",
-            "requests": 118,
-            "aiRequests": 28
+            "requests": 38,
+            "aiRequests": 7
+          },
+          {
+            "path": "/id/elections/2026/timeline/",
+            "requests": 37,
+            "aiRequests": 11
           },
           {
             "path": "/people/蔣萬安/",
-            "requests": 114,
-            "aiRequests": 28
+            "requests": 36,
+            "aiRequests": 6
           },
           {
-            "path": "/semiont/newsroom/",
-            "requests": 111,
-            "aiRequests": 2
+            "path": "/politics/來來來怎麼樣怎麼樣/",
+            "requests": 34,
+            "aiRequests": 0
           },
           {
-            "path": "/ko/elections/2026/",
-            "requests": 108,
+            "path": "/society/太陽花學運/",
+            "requests": 34,
+            "aiRequests": 0
+          },
+          {
+            "path": "/politics/選舉過程/",
+            "requests": 34,
+            "aiRequests": 0
+          },
+          {
+            "path": "/people/陳水扁/",
+            "requests": 33,
             "aiRequests": 0
           }
         ],
         "topAiPaths": [
           {
             "path": "/elections/2026/",
-            "aiRequests": 745,
-            "requests": 4199
+            "aiRequests": 378,
+            "requests": 2947
           },
           {
             "path": "/ja/elections/2026/",
-            "aiRequests": 255,
-            "requests": 1011
+            "aiRequests": 212,
+            "requests": 827
           },
           {
             "path": "/en/elections/2026/",
-            "aiRequests": 229,
-            "requests": 1539
+            "aiRequests": 180,
+            "requests": 1075
           },
           {
             "path": "/elections/2026/candidates/",
-            "aiRequests": 226,
-            "requests": 3846
+            "aiRequests": 102,
+            "requests": 1876
           },
           {
             "path": "/elections/2026/timeline/",
-            "aiRequests": 134,
-            "requests": 262
-          },
-          {
-            "path": "/en/elections/2026/candidates/",
-            "aiRequests": 97,
-            "requests": 1234
+            "aiRequests": 62,
+            "requests": 107
           },
           {
             "path": "/en/elections/2026/timeline/",
-            "aiRequests": 91,
-            "requests": 584
+            "aiRequests": 54,
+            "requests": 223
           },
           {
-            "path": "/nature/黑冠麻鷺/",
-            "aiRequests": 91,
-            "requests": 296
-          },
-          {
-            "path": "/terminology/converter/",
-            "aiRequests": 89,
-            "requests": 308
-          },
-          {
-            "path": "/people/魏如萱/",
-            "aiRequests": 88,
-            "requests": 165
-          },
-          {
-            "path": "/geography/台灣五大地形與地理結構/",
-            "aiRequests": 84,
-            "requests": 167
-          },
-          {
-            "path": "/food/台灣早餐文化/",
-            "aiRequests": 82,
-            "requests": 142
-          },
-          {
-            "path": "/people/徐熙媛/",
-            "aiRequests": 78,
-            "requests": 133
-          },
-          {
-            "path": "/terminology/鬆弛感/",
-            "aiRequests": 72,
-            "requests": 130
-          },
-          {
-            "path": "/fr/elections/2026/",
-            "aiRequests": 57,
+            "path": "/de/elections/2026/",
+            "aiRequests": 49,
             "requests": 67
           },
           {
             "path": "/pt/elections/2026/",
-            "aiRequests": 56,
-            "requests": 119
+            "aiRequests": 39,
+            "requests": 90
+          },
+          {
+            "path": "/ja/technology/taiwan-television-industry-history/",
+            "aiRequests": 38,
+            "requests": 38
+          },
+          {
+            "path": "/fr/elections/2026/",
+            "aiRequests": 37,
+            "requests": 46
+          },
+          {
+            "path": "/en/elections/2026/candidates/",
+            "aiRequests": 37,
+            "requests": 775
           },
           {
             "path": "/ar/elections/2026/",
-            "aiRequests": 55,
-            "requests": 75
-          },
-          {
-            "path": "/en/politics/2026-local-elections-taiwan/",
-            "aiRequests": 52,
-            "requests": 75
-          },
-          {
-            "path": "/people/田馥甄/",
-            "aiRequests": 52,
-            "requests": 68
-          },
-          {
-            "path": "/economy/台灣企業：和碩聯合/",
-            "aiRequests": 50,
-            "requests": 71
-          },
-          {
-            "path": "/id/elections/2026/",
-            "aiRequests": 45,
-            "requests": 69
-          },
-          {
-            "path": "/de/elections/2026/",
-            "aiRequests": 42,
-            "requests": 62
-          },
-          {
-            "path": "/ja/elections/2026/timeline/",
-            "aiRequests": 40,
-            "requests": 143
-          },
-          {
-            "path": "/health/nhi-premium-calculator/",
-            "aiRequests": 40,
-            "requests": 84
-          },
-          {
-            "path": "/lifestyle/洗腎與透析/",
-            "aiRequests": 40,
-            "requests": 55
+            "aiRequests": 32,
+            "requests": 40
           },
           {
             "path": "/people/張峻/",
-            "aiRequests": 30,
-            "requests": 858
-          },
-          {
-            "path": "/people/陳樹菊/",
-            "aiRequests": 30,
-            "requests": 67
-          },
-          {
-            "path": "/hi/elections/2026/",
-            "aiRequests": 29,
-            "requests": 45
+            "aiRequests": 31,
+            "requests": 803
           },
           {
             "path": "/ja/politics/nine-in-one-elections-explained/",
-            "aiRequests": 28,
-            "requests": 143
-          },
-          {
-            "path": "/people/蔣萬安/",
-            "aiRequests": 28,
-            "requests": 114
-          },
-          {
-            "path": "/people/沈伯洋/",
-            "aiRequests": 28,
+            "aiRequests": 29,
             "requests": 118
           },
           {
-            "path": "/en/soundscape/",
+            "path": "/en/politics/2026-local-elections-taiwan/",
             "aiRequests": 27,
-            "requests": 29
+            "requests": 27
+          },
+          {
+            "path": "/terminology/converter/",
+            "aiRequests": 22,
+            "requests": 84
+          },
+          {
+            "path": "/de/people/chen-shui-bian-controversial-president/",
+            "aiRequests": 21,
+            "requests": 21
+          },
+          {
+            "path": "/ja/elections/2026/timeline/",
+            "aiRequests": 18,
+            "requests": 54
           },
           {
             "path": "/ja/politics/2026-local-elections-taiwan/",
-            "aiRequests": 26,
-            "requests": 26
+            "aiRequests": 17,
+            "requests": 17
           },
           {
-            "path": "/elections/2026/donations/",
-            "aiRequests": 25,
-            "requests": 45
+            "path": "/en/economy/taiwan-self-media-creator-economy/",
+            "aiRequests": 16,
+            "requests": 20
           },
           {
-            "path": "/society/台灣的道德課去哪了/",
-            "aiRequests": 25,
-            "requests": 64
+            "path": "/id/elections/2026/",
+            "aiRequests": 16,
+            "requests": 22
           },
           {
-            "path": "/es/timeline/",
-            "aiRequests": 24,
-            "requests": 28
+            "path": "/hi/elections/2026/",
+            "aiRequests": 15,
+            "requests": 19
           },
           {
-            "path": "/politics/議員制度/",
-            "aiRequests": 24,
-            "requests": 1137
+            "path": "/health/nhi-premium-calculator/",
+            "aiRequests": 13,
+            "requests": 17
           },
           {
             "path": "/ja/food/military-dependents-village-cuisine/",
-            "aiRequests": 24,
-            "requests": 24
+            "aiRequests": 11,
+            "requests": 11
           },
           {
-            "path": "/en/industry/",
-            "aiRequests": 23,
-            "requests": 70
+            "path": "/ru/elections/2026/",
+            "aiRequests": 11,
+            "requests": 28
           },
           {
             "path": "/id/elections/2026/timeline/",
-            "aiRequests": 22,
-            "requests": 79
+            "aiRequests": 11,
+            "requests": 37
+          },
+          {
+            "path": "/art/金馬獎/",
+            "aiRequests": 10,
+            "requests": 10
+          },
+          {
+            "path": "/en/society/breakfast-shops-and-community-intelligence-network/",
+            "aiRequests": 10,
+            "requests": 10
+          },
+          {
+            "path": "/ja/geography/administrative-divisions-of-taiwan/",
+            "aiRequests": 10,
+            "requests": 10
+          },
+          {
+            "path": "/ru/people/lin-chi-er-astronaut/",
+            "aiRequests": 10,
+            "requests": 10
+          },
+          {
+            "path": "/hi/food/din-tai-fung/",
+            "aiRequests": 10,
+            "requests": 10
+          },
+          {
+            "path": "/people/唐新民/",
+            "aiRequests": 10,
+            "requests": 521
+          },
+          {
+            "path": "/people/八炯/",
+            "aiRequests": 10,
+            "requests": 16
+          },
+          {
+            "path": "/people/陳樹菊/",
+            "aiRequests": 10,
+            "requests": 14
+          },
+          {
+            "path": "/vi/elections/2026/",
+            "aiRequests": 9,
+            "requests": 9
+          },
+          {
+            "path": "/en/politics/nine-in-one-elections-explained/",
+            "aiRequests": 8,
+            "requests": 104
+          },
+          {
+            "path": "/id/elections/2026/candidates/",
+            "aiRequests": 8,
+            "requests": 13
+          },
+          {
+            "path": "/es/timeline/",
+            "aiRequests": 8,
+            "requests": 14
+          },
+          {
+            "path": "/en/politics/taiwan-election-process/",
+            "aiRequests": 8,
+            "requests": 20
+          },
+          {
+            "path": "/food/嘉義火雞肉飯/",
+            "aiRequests": 8,
+            "requests": 8
           }
         ]
       }
     },
     "aiCrawlersStale": false
   },
-  "generatedAt": "2026-11-28T22:03:50.160764+00:00",
+  "generatedAt": "2026-11-29T00:17:25.333378+00:00",
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-11-28T22:03:40.866979+00:00",
+      "fetchedAt": "2026-11-29T00:17:16.479121+00:00",
       "dataThrough": "2026-11-29",
       "status": "fresh",
       "error": null
     },
     "searchConsole7d": {
-      "fetchedAt": "2026-11-28T22:03:49.613568+00:00",
+      "fetchedAt": "2026-11-29T00:17:25.018420+00:00",
       "dataThrough": "2026-11-27",
       "status": "fresh",
       "error": null
     },
     "cloudflare7d": {
-      "fetchedAt": "2026-11-28T22:03:30.527553+00:00",
-      "dataThrough": "2026-11-28",
+      "fetchedAt": "2026-11-29T00:17:09.851892+00:00",
+      "dataThrough": "2026-11-29",
       "status": "fresh",
       "error": null
     }
