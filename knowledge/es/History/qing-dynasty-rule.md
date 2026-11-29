@@ -18,17 +18,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-19T00:47:11.269708+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:32:38.775282+00:00'
 ---
 
-# El período de gobierno Qing
+# Período de la dinastía Qing
 
-> **Resumen en 30 segundos:** En 1683, la dinastía Qing anexionó el régimen de los Zheng y gobernó Taiwán durante 212 años, período en el que pasó de una política restrictiva de prohibición marítima a una administración activa con la apertura de puertos al comercio. Se estableció el sistema de prefecturas y condados, se impulsó la migración masiva de población Han, se desarrolló la economía agrícola y se llevaron a cabo reformas de modernización bajo presiones externas, sentando las bases para la formación de la sociedad y la cultura taiwanesas posteriores.
+> **Resumen en 30 segundos:** Tras la anexión del régimen de Zheng de Ming en 1683, la dinastía Qing gobernó Taiwán durante 212 años, periodo en el que pasó de una política pasiva de prohibición marítima a una gestión activa de apertura de puertos y comercio. El sistema de prefecturas y condados establecido durante esta época, junto con la migración masiva de la etnia Han, sentó las bases de la división administrativa y la estructura social han de Taiwán en los años posteriores; sin embargo, la inversión oficial fue limitada durante las fases inicial y media, por lo que el orden local se formó mayoritariamente de manera autónoma mediante la colonización y la competencia entre grupos étnicos, impulsándose las reformas de modernización solo en la etapa final debido a las presiones externas.
 
-Los 212 años de gobierno Qing sobre Taiwán (1683-1895) pueden dividirse a grandes rasgos en tres etapas: una fase inicial de control pasivo, una fase intermedia de maduración de la sociedad migratoria y una fase tardía de modernización forzada bajo la presión de amenazas externas. Este período consolidó el patrón de una sociedad migratoria dominada por la etnia Han y dejó la división administrativa y la cultura popular que aún son visibles en Taiwán hoy en día.[^1]
+Los 212 años de dominio Qing en Taiwán (1683-1895) pueden dividirse aproximadamente en tres etapas: la fase inicial de control pasivo, la fase media de maduración de la sociedad de inmigrantes y la fase final de modernización forzada por las presiones de amenazas externas. Esta historia consolidó una estructura social de inmigración con la etnia Han como eje principal, y dejó un legado de divisiones administrativas y cultura popular que aún es visible en Taiwán hoy en día. [^1]
 
 ## La conquista de Taiwán por Shi Lang y la administración inicial
 
