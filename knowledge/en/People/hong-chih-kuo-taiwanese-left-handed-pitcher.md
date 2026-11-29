@@ -1,20 +1,20 @@
 ---
-title: "Hong-Chih Kuo: Taiwan's First MLB Home Run and All-Star, His Elbow Said No but He Kept Pitching"
-description: 'Born July 23, 1981, Hong-Chih Kuo was the fourth Taiwanese baseball player to reach MLB and the first Taiwanese player in history to hit a home run in the majors and the first to be selected for the MLB All-Star Game. He served as a key left-handed reliever for the Los Angeles Dodgers, posting an elite ERA of 1.20 in 2010, but injuries repeatedly forced his elbow to stop — and every time, he came back.'
+title: "Chih-Wei Kuo: Taiwan's First MLB Home Run Hitter and All-Star, Whose Elbow Refused to Quit"
+description: "A left-handed pitcher from Tainan, he made his MLB debut with the Los Angeles Dodgers in 2005, becoming Taiwan's fourth Major League player. In 2010, he delivered a top-tier season with a 1.20 ERA, setting an MLB record by facing 36 consecutive left-handed batters without allowing a hit. He holds the distinction of being the first Taiwanese player to be selected for the MLB All-Star Game and the first to hit a home run in the Major Leagues. Despite undergoing five elbow surgeries during his professional career, he successfully returned after every procedure. Since retiring, he has dedicated himself to baseball education, turning his injury experiences into a cautionary roadmap for the next generation of pitchers."
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags: ['Sports', 'Baseball', 'MLB', 'Dodgers', 'Left-handed pitcher']
 subcategory: '體育'
-tags: ['體育', '棒球', 'MLB', '道奇隊', '左投']
-readingTime: 7
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-05-25T21:06:51Z'
+translatedAt: '2026-11-29T04:32:54.052181+00:00'
 ---
 
 # Hong-Chih Kuo: Taiwan's First MLB Home Run and All-Star, His Elbow Said No but He Kept Pitching

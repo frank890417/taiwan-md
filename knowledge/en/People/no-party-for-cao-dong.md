@@ -1,31 +1,69 @@
 ---
-title: 'No Party for Cao Dong: Twelve Years from Cao Dong Street on Yangmingshan to Two Golden Melody Best Band Wins'
-description: "At the 28th Golden Melody Awards in 2017, a four-piece band that had self-funded a pressing of 2,000 CDs overwhelmingly defeated Mayday and won three awards. They disappeared for seven years, a period that spanned drummer Fanfan's death in a quarantine hotel in 2021 and two years of silence. In 2023 they returned with The Clod; at the 35th Golden Melody Awards in 2024 they won the triple crown of Album of the Year, Best Mandarin Album, and Best Band, with their manager accepting on their behalf: “No Party for Cao Dong has never been only the four people standing onstage.”"
+title: "No Party for Cao Dong: Twelve Years from Yangmingshan's Cao Dong Street to Two Golden Melody Awards for Best Band"
+description: 'Formed in 2012 on Cao Dong Street in Yangmingshan, Taipei, this four-member indie band self-funded the pressing of 2,000 handmade copies of their CD "Chou Nu Er," which sold out in three days. In 2017, with the song "Da Feng Chui," they overwhelmingly defeated Mayday in the first round to win three Golden Melody Awards. Following the passing of drummer Fanfan in a quarantine hotel in 2021, the band remained silent for nearly two years. They returned in 2023 with "Wa He," dedicated to Fanfan, and secured another three Golden Melody Awards in 2024. On the night of the ceremony, no one went on stage; instead, their manager accepted the awards and declared: "No Party for Cao Dong has never just been about the four people standing on the stage."'
 date: 2026-04-18
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '音樂與表演'
 tags:
   [
     'People',
     'No Party for Cao Dong',
-    'Wudu',
+    'Wu Du',
     'Fanfan',
     'Tsai Yi-fan',
     'Yang Shih-hsuan',
     'Band',
     'Golden Melody Awards',
     'Best Band',
-    'The Servile',
-    'The Clod',
-    'Independent Music',
-    'Post-rock',
+    'Chou Nu Er',
+    'Wa He',
+    'Indie Music',
+    'Post-Rock',
     'Loser Generation',
   ]
-readingTime: 18
+subcategory: '音樂與表演'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-22
 lastHumanReview: true
-featured: false
+researchReport: 'reports/research/2026-04/草東沒有派對.md'
+readingTime: 18
+image: '/article-images/people/caodong-the-servile-2016.webp'
+imageCredit: '© 石皮有限公司／草東沒有派對'
+imageLicense: 'Fair use editorial commentary'
+imageSource: 'https://music.apple.com/tw/album/1676735354'
+perspectives:
+  - author: 'songstoryworks（采郁）'
+    text: '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。'
+    dimension: '典故考證（專業樂評人）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'
+  - author: 'ste_ven_1487'
+    text: '貝斯黃世暄是誰 不是楊世暄嗎'
+    dimension: '事實修正（讀者抓錯）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'
+  - author: 'r3dlin'
+    text: '破瓦相合，雖聚而不齊'
+    dimension: '典故擴寫（讀者補充）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'
+  - author: 'tiongkhola'
+    text: '看 AI 寫自己的故事 🤔'
+    dimension: 'AI 書寫質疑 × Tag 當事人'
+    source: 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'
+  - author: 'guangze_zunwang_'
+    text: '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂'
+    dimension: '詩意共鳴（讀者自述情境）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'
+  - author: 'qzop78335'
+    text: '又想聽草東了'
+    dimension: '擴散回饋（聽音意願觸發）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00'
+  - author: 'yang__1211'
+    text: '看不懂最後一段要表達什麼'
+    dimension: '讀者困惑（結尾理解障礙）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'
+  - author: 'ceider_01101'
+    text: '留友聽好音樂😌'
+    dimension: '擴散推薦'
+    source: 'Threads 孢子 #33 留言 2026-04-18 16:39'
 sporeLinks:
   - id: 33
     platform: 'threads'
@@ -36,14 +74,10 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187a'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:62a474db99f7907b'
 sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-06-23T00:40:05+08:00'
-image: '/article-images/people/caodong-the-servile-2016.webp'
-imageCredit: '© 石皮有限公司／草東沒有派對'
-imageLicense: 'Fair use editorial commentary'
-imageSource: 'https://music.apple.com/tw/album/1676735354'
+translatedAt: '2026-11-29T03:12:39.181278+00:00'
 ---
 
 > **30-second overview:** No Party for Cao Dong is a four-piece independent band founded in 2012 at the "intersection of Jianxian Street and Cao Dong Street" on Yangmingshan in Taipei. In 2016, they self-funded 2,000 handmade CDs and sold them out in three days; at the 28th Golden Melody Awards in 2017, they won Best Band, defeating Mayday, Best New Artist, and Song of the Year, [“Simon Says”](https://www.youtube.com/watch?v=HqmpIQ9l-uA), by overwhelming first-round vote counts of 19, 19, and 18. On October 30, 2021, drummer Fanfan (Tsai Yi-fan, age 26) died in a Taipei quarantine hotel, and the band fell into nearly two years of silence. On May 20, 2023, they released their second album, _The Clod_. The term _wahe_ appears in “Biographies of Confucian Scholars” in _Records of the Grand Historian_; its extended meaning, “broken tiles joined together, gathered but not made uniform,” comes from the Tang dynasty scholar Yan Shigu’s annotation to “Biographies of Li, Lu, Zhu, Liu, Shusun” in the _Book of Han_.[^19] In 2024, _The Clod_ won the 35th Golden Melody Awards triple crown of Album of the Year, Best Mandarin Album, and Best Band; the band was absent on the night of the ceremony, and their manager accepted on their behalf, declaring: “No Party for Cao Dong has never been only the four people standing onstage.” This is a twelve-year story whose core is **loss, silence, return; then loss again, silence again, return again**.
