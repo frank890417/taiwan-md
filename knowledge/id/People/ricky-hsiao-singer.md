@@ -1,15 +1,15 @@
 ---
-title: "Ricky Hsiao: Kehilangan Penglihatan Dua Kali, Tetapi Menggunakan Humor 'Tidak Ada yang Dilihat', Mengubah Narasi Kehidupan Musisi Penjuara Golden Melody"
-description: "Lahir pada tahun 1976, Ricky Hsiao adalah penyanyi penyusun Taiwan yang memiliki kelainan internal mata congenital yang mengakibatkan dua kali kehilangan penglihatan. Ia bukan hanya empat kali pemenang Golden Melody penyanyi laki-laki Taiwan, tetapi juga pernah menjadi atlet judo bronze medal di Asian Games. Ia mendirikan 'Life Line Band' untuk memulai profesionalisasi musisi tunanetra, dan menggunakan 'joke tentang neraka' untuk memutar balik stereotip masyarakat terhadap penyandang disabilitas, menjadi salah satu tokoh legendaris di industri musik berbahasa Tionghoa."
+title: "Xiao Huangqi: Dua Kali Kebutaan, Tapi dengan Humor 'Tak Ada Orang di Matanya', Ia Mengukir Lintasan Kebangkitan sebagai Raja Golden Melody"
+description: "Penyanyi kreator Taiwan yang mengalami kebutaan dua kali akibat katarak kongenital, empat kali memenangkan Golden Melody Award untuk Penyanyi Pria Terbaik Bahasa Taiwan, serta dengan tiga album meraih Penghargaan Album Terbaik Bahasa Taiwan. Ia juga pernah meraih medali perunggu judo di Para Asian Games Beijing 1994 dan berpartisipasi di Paralimpiade Atlanta 1996. Pada 1995 ia mendirikan grup pop pertama Taiwan yang sepenuhnya penyandang disabilitas visual 'Grup Full Dimension', membuka jalan profesional bagi musisi penyandang disabilitas visual. Belakangan ini ia menggunakan humor 'neraka' untuk mengejek diri sendiri, membalikkan imajinasi sedih masyarakat terhadap penyandang disabilitas; lagu 'Kata-kata Nenek' dan 'Tidak Segampang Itu' yang ditulis untuk Huang Xiaohu semuanya karyanya."
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Ricky Hsiao',
-    'Life Line Band',
-    'Golden Melody',
-    'Atlet Judo',
-    'Joke tentang Neraka',
+    'Xiao Huangqi',
+    'Grup Full Dimension',
+    'Golden Melody Award',
+    'Atlet Judo Nasional',
+    'Humor Neraka',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T21:05:05.394374+00:00'
+translatedAt: '2026-11-29T19:16:14.740478+00:00'
 ---
 
 > Pada tahun 1976, Ricky Hsiao lahir di Taipei, dengan kelainan internal mata congenital yang mengakibatkan dua kali kehilangan penglihatan. Namun, pengalaman tersebut "tidak dapat dilihat" justru menjadi nutrisi bagi musik dan kehidupannya. Ia bukan hanya orang pertama di Taiwan yang meraih Golden Melody penyanyi laki-laki Taiwan empat kali, tetapi juga pernah mewakedi Taiwan di Asian Games, memenangkan medali tembakau judo. Pada tahun 1995, ia mendirikan "Life Line Band", membuka jalan profesionalisasi musisi tunanetra. Beberapa tahun terakhir, ia lebih menggunakan humor khas "joke tentang neraka" untuk memutar balik stereotip masyarakat terhadap penyandang disabilitas, menjadi salah satu tokoh legendaris di industri musik berbahasa Tionghoa.

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T03:13:53+08:00",
-    "zhCommitHead": "dbfaa3c713",
+    "lastUpdated": "2026-11-30T03:22:27+08:00",
+    "zhCommitHead": "15ca86887e",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -60,42 +60,42 @@
       },
       "vi": {
         "total_zh": 1197,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 12,
         "metadata_stale": 0,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 8,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1197,
-        "fresh": 1188,
-        "stale": 6,
+        "fresh": 1189,
+        "stale": 5,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1197,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 13,
         "metadata_stale": 5,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 6,
         "metadata_stale": 1,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "ru": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1134,
+        "fresh": 1135,
         "stale": 27,
         "metadata_stale": 35,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       }
     },
@@ -98688,8 +98688,8 @@
           "sourceContentHash": "sha256:ea2ca70c7a97b179",
           "sourceBodyHash": "sha256:086061fa27edc0cb",
           "translatedAt": "2026-11-29T17:40:32.434593+00:00",
-          "translationLastCommit": "3761dd4c",
-          "translationLastModified": "2026-10-24T01:20:17+08:00",
+          "translationLastCommit": "15ca8688",
+          "translationLastModified": "2026-11-30T03:13:53+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 27991,
@@ -117678,7 +117678,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:36:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 24951,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/tang-hsin-min.md",
@@ -117703,8 +117716,8 @@
           "sourceContentHash": "sha256:253902eb7f578ed6",
           "sourceBodyHash": "sha256:d91374b4ef135422",
           "translatedAt": "2026-11-29T13:36:04+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "15ca8688",
+          "translationLastModified": "2026-11-30T03:13:53+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 18183,
@@ -117716,7 +117729,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:36:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 25953,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/tang-hsin-min.md",
@@ -117735,7 +117761,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T19:08:32.254250+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 20530,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -122908,20 +122947,18 @@
         "id": {
           "path": "id/People/ricky-hsiao-singer.md",
           "translatedFrom": "People/蕭煌奇.md",
-          "sourceCommitSha": "22286539e",
+          "sourceCommitSha": "963668c44b",
           "sourceContentHash": "sha256:566f9f83e753fc69",
           "sourceBodyHash": "sha256:2a6df4f467257ee5",
-          "translatedAt": "2026-11-04T21:05:05.394374+00:00",
+          "translatedAt": "2026-11-29T19:16:14.740478+00:00",
           "translationLastCommit": "5e454445",
           "translationLastModified": "2026-11-05T05:08:08+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 11802,
+          "bytes": 12026,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/ricky-hsiao-singer.md",
@@ -124752,8 +124789,8 @@
           "sourceContentHash": "sha256:9a1d3d824f5eb818",
           "sourceBodyHash": "sha256:8653842c92c38043",
           "translatedAt": "2026-11-29T13:36:04+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "15ca8688",
+          "translationLastModified": "2026-11-30T03:13:53+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 23071,
@@ -124762,7 +124799,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 47502,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/huang-hung-cheng.md",
@@ -125953,8 +126003,8 @@
           "sourceContentHash": "sha256:4a03c0006898436c",
           "sourceBodyHash": "sha256:b58b4ce4e2944db1",
           "translatedAt": "2026-11-29T13:36:04+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "15ca8688",
+          "translationLastModified": "2026-11-30T03:13:53+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 27996,
@@ -165405,18 +165455,18 @@
         "pt": {
           "path": "pt/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-07-25T03:42:45+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-29T13:36:04+08:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 13703,
+          "footnoteDefs": 14,
+          "bytes": 16557,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Food/chiayi-turkey-rice.md",

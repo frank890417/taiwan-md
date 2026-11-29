@@ -1,18 +1,18 @@
 ---
-title: 'Turkey Rice Chiayi: Kartu Identitas Kota dengan Satu Mangkuk yang Hanya Rp30.000'
-description: "Setelah Perang Dunia II, tentara Amerika Serikat membawa turkey ke Chiayi. Seorang chef bernama Lin Tianshou mengiris daging turkey, menyiramnya dengan saus bumbu, lalu menutupnya di atas nasi putih. Tujuh dekade kemudian, mangkuk nasi tersebut menjadi juara pertama dalam daftar 10 makanan khas Taiwan yang dipilih oleh Kementerian Pertanian. Warga Chiayi bisa berdebat selama Tahun Baru tentang 'makanan mana yang paling enak', tetapi ada satu hal yang tidak pernah mereka debat: Turkey Rice adalah identitas Chiayi."
+title: 'Nasi Ayam Kalkun Chiayi: Satu Mangkok Tiga Puluh Yuan sebagai KTP Kota'
+description: 'Pasca Perang Dunia II, pasukan AS membawa ayam kalkun ke Chiayi; seorang pengrajin bernama Lin Tian-shou mengiris daging ayam, menyiramnya dengan saus lu, dan menutupi nasi putih — kemudian pedagang beralih ke ayam kalkun. Tujuh puluh tahun kemudian, mangkok nasi tiga puluh yuan ini dipilih sebagai nasi andalan teratas sepuluh besar Taiwan oleh Badan Pertanian.'
 date: 2026-04-24
 category: 'Food'
-subcategory: '地方美食'
 tags:
   [
     'Chiayi',
-    'Turkey Rice',
-    'Makanan Khas Taiwan',
-    'Bantuan Amerika Serikat',
-    'Turkey Rice Piping',
-    'Makanan Khas Chiayi',
+    'nasi ayam kalkun',
+    'jajanan Taiwan',
+    'bantuan AS',
+    'nasi ayam Pen-shui',
+    'kuliner Chiayi',
   ]
+subcategory: '地方美食'
 author: 'zaious'
 featured: false
 lastVerified: 2026-04-24
@@ -21,127 +21,139 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/嘉義火雞肉飯.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:961c8a81a8f8c3f1'
-sourceBodyHash: 'sha256:2b1f54ba6f041643'
-translatedAt: '2026-07-25T09:23:05+08:00'
+sourceCommitSha: '504ca79ad3'
+sourceContentHash: 'sha256:b4a75ac70f58469c'
+sourceBodyHash: 'sha256:585533d05d06c77d'
+translatedAt: '2026-11-29T13:36:02+08:00'
 ---
 
-> Asal-usul Turkey Rice Chiayi adalah warisan Perang Dingin. Setelah Perang Dunia II, tentara Amerika Serikat menempati Chiayi, membawa turkey massal. Di masa yang berat sumber daya terbatas, turkey lebih besar dan lebih murah daripada ayam biasa. Seorang chef bernama Lin Tianshou di Pasar Utama Chiayi mengiris daging turkey, menyiramnya dengan saus bumbu ayam panggang, lalu menutupnya di atas nasi putih dengan taburan bawang prei goreng. Tujuh dekade kemudian, mangkuk nasi tersebut dipilih sebagai makanan khas Taiwan pertama dalam daftar 10 makanan andalan yang dipilih oleh Kementerian Pertanian, bahkan pernah muncul di acara resmi pemerintah, tetapi tetap dijual dengan harga Rp30.000 di pinggir jalan Chiayi. Tidak ada kota kedua di Taiwan yang begitu erat dengan satu hidangan.
+> Asal-usul nasi ayam kalkun Chiayi adalah warisan Perang Dingin. Setelah Perang Dunia II, pasukan AS bermarkas di Chiayi, membawa sejumlah besar ayam kalkun. Seorang pengrajin bernama Lin Tian-shou (林添壽) di Pusat Perbelanjaan Pertama mengiris daging ayam, menyiramnya dengan saus lu, dan menutupi nasi putih. Di era kelangkaan barang, ayam kalkun lebih besar dan lebih murah dari ayam biasa, sehingga nasi ayam ini kemudian beralih menggunakan ayam kalkun. Tujuh puluh tahun kemudian, mangkok nasi ini dipilih sebagai nasi andalan teratas sepuluh besar Taiwan oleh Badan Pertanian, pernah disajikan dalam jamuan negara, namun di jalanan Chiayi tetap dijual tiga puluh yuan. Seluruh Taiwan tidak ada kota kedua yang terikat begitu erat dengan satu hidangan.
 
 ---
 
-## Turkey yang Ditinggalkan oleh Tentara Amerika
+## Ayam Kalkun yang Ditinggalkan Pasukan AS
 
-Sejarah turkey di Taiwan lebih panjang daripada yang orang biasanya kira. Catatan pemeliharaan ada sejak masa penjajahan Jepang, namun pada masa itu turkey hanya dipelihara sebagai hewan pamerangan, tidak ada yang pikir untuk dimakan.[^1]
+Sejarah ayam kalkun di Taiwan lebih lama dari yang dibayangkan kebanyakan orang. Pada era kolonial Jepang sudah ada catatan pembudidayaan, tetapi saat itu ayam kalkun adalah hewan peliharaan hiasan, tidak ada yang memikirkan untuk memakannya. [^1]
 
-Yang berubah adalah setelah Perang Dunia II berakhir dan tentara Amerika Serikat datang.
+Yang mengubah segalanya adalah pasukan AS setelah berakhirnya Perang Dunia II.
 
-Lapangan Udara Laut Chiayi menjadi salah satu pangkalan utama tentara Amerika Serikat (terutama Tentera Udara) pasca-perang. Tentara Amerika membawa turkey, peternak di sekitar Chiayi mulai memeliharakannya secara massal. Selama periode bantuan Amerika Serikat dari 1951 hingga 1965, Taiwan mengimpor turkey betina putih dari Amerika Serikat, menggantikan varietas hitam yang sebelumnya berukuran lebih kecil, dan skala pemeliharaan semakin besar.[^2]
+Bandara Shueishang Chiayi pasca perang menjadi salah satu markas pasukan AS di Taiwan (utama angkatan udara). Pasukan AS membawa ayam kalkun, dan peternak di sekitar Chiayi mulai membudidayakannya secara massal. Selama periode bantuan AS 1951–1965, Taiwan mengimpor ayam kalkun putih dari AS, menggantikan ras hitam berukuran lebih kecil, dan skala pembudidayaan semakin diperluas. [^2]
 
-Setelah perang, inflasi mata uang membuat harga ayam biasa naik dan pasokan tidak stabil. Turkey berukuran besar, berdaging melimpah, dan lebih murah. Di sekitar tahun 1949 (Masakah 38), chef senior di Pasar Utama Chiayi bernama Lin Tianshou mengiris daging turkey, menyiramnya dengan saus bumbu ayam panggang, lalu menutupnya di atas nasi putih dengan taburan bawang prei goreng.
+Kira-kira tahun Minguo 38 (sekitar 1949), pengrajin senior di Pusat Perbelanjaan Pertama Chiayi, Lin Tian-shou (林添壽), mengiris daging ayam yang dibeli untuk persembahan, menaruhnya di atas nasi putih, menyiram saus lu, dan mulai menjual nasi ayam di Jalan Zhongshan — saat itu masih menggunakan ayam pedaging. [^3]
 
-Satu mangkuk nasi seperti ini beranjalan dari meja berbagi kebahagiaan tentara Amerika Serikat ke pinggir jalan Chiayi.
+Pasca perang inflasi melanda, harga ayam biasa tinggi dan pasokan tidak stabil, sedangkan ayam kalkun berukuran besar dengan kandungan daging melimpah. [^1][^3] Harga ayam kalkun juga murah, sehingga pedagang jajanan Chiayi menerapkan teknik mengolah ayam ke ayam kalkun, menggantikan ayam pedaging dengan ayam kalkun, dan nasi ayam就这样 menjadi nasi ayam kalkun. [^9][^10]
+
+Satu mangkok nasi, begitulah dari meja makan Thanksgiving pasukan AS, melangkah ke kaki lima Chiayi.
 
 > **📝 Catatan Kurator**
-> Lahirnya turkey rice memiliki logika yang khas Taiwan: bahan asing (turkey dari tentara Amerika), teknik memasak lokal (mengiris lalu menyiram dengan saus, mirip dengan logic nasi goreng), dan dorongan ekonomi (turkey lebih murah daripada ayam). Ini adalah makanan khas campuran, dan campuran adalah keahlian utama budaya makanan Taiwan.
+> Logika kelahiran nasi ayam kalkun sangat khas Taiwan: bahan asing (ayam kalkun pasukan AS), teknik lokal (mengiris dan menyiram saus lu, logika sama dengan nasi babi lu), dorongan ekonomi (ayam kalkun lebih murah dari ayam). Ini hidangan campuran, dan pencampuran itulah keahlian terbesar budaya kuliner Taiwan.
 
 ---
 
-## Kartu Identitas Kota dengan Satu Mangkuk yang Hanya Rp30.000
+## Tiga Puluh Yuan: KTP Kota
 
-Taiwan memiliki banyak kota yang terhubung dengan makanan. Tainan terkenal dengan sup daging sapi, Changhua dengan bakso, Kepuluan Bintang dengan hidangan di pasar. Tetapi tidak ada kota kedua yang begitu erat dengan satu hidangan seperti Chiayi dan turkey rice.
+Banyak kota di Taiwan terikat dengan makanan. Tainan punya sup sapi, Changhua punya bakso (肉圓), Keelung punya pasar malam Miao Kou. Tapi tidak ada kota kedua yang terikat dengan satu hidangan sebegitu erat seperti Chiayi dengan nasi ayam kalkun.
 
-Jika kamu membuka restoran "Sup Daging Sapi Tainan" di Taipei, warga Tainan tidak akan terlalu marah meski tidak sepenuhnya tradisional. Tetapi jika membuka restoran "Turkey Rice Chiayi" di Taipei, warga Chiayi akan datang secara pribadi untuk makan, lalu menulis esai tiga ratus kata di Google Review untuk mengatakan apa yang tidak sesuai.
+Anda buka "Sup Sapi Tainan" di Taipei, orang Tainan akan bilang asli atau tidak tapi tidak terlalu marah. Anda buka "Nasi Ayam Kalkun Chiayi" di Taipei, orang Chiayi akan datang makan sendiri, lalu menulis esai tiga ratus karakter di ulasan Google memberitahu Anda mana yang salah.
 
-Satu mangkuk nasi hanya Rp30.000–40.000, ditambah satu mangkuk sop atau sup kuah, total tidak melebihi Rp100.000. Meski harga makanan naik beberapa kali, turkey rice tetap menjadi pilihan makanan hangat yang paling murah di Chiayi.
+Satu mangkok nasi tiga puluh hingga empat puluh yuan, ditambah semangkuk sup miso atau sup usus, satu porsi penuh tidak melebihi seratus yuan. Harga naik beberapa putaran, nasi ayam kalkun ikut menyesuaikan, tapi di jalanan Chiayi tetap menjadi pilihan makan termurah.
 
-Dipilih sebagai makanan khas Taiwan pertama dalam daftar 10 makanan andalan yang dipilih oleh Kementerian Pertanian. Dari pinggir jalan hingga acara resmi pemerintah, turkey rice melalui fase dramatisasi dari makanan khas lokal ke makanan mewah. Namun bagi warga Chiayi, peringkat ini tidak sepenting bagi rumah yang berada di pinggir jalan.
-
----
-
-## Perang untuk Turkey yang Berbuih
-
-Jika kamu bertanya pada warga Chiayi "makanan mana yang paling enak", kamu akan mendapatkan debat panjang.
-
-Tapi kalau kamu bertanya "apakah turkey rice yang berbuih enak?", kamu akan mendapatkan perang.
-
-Turkey Rice Piping adalah merek turkey rice dengan tingkat kepopuleran tertinggi di Chiayi, berlokasi di sebelah kolam berbuih, memiliki sejarah yang lama. Ini juga adalah salah satu yang paling kontroversial. Dulu, ada cerita yang menyebar di media sosial: "Orang Chiayi yang sebenar-benar tidak akan makan turkey yang berbuih, jadi turkey yang berbuih tidak enak."[^5]
-
-Tapi kebanyakan warga Chiayi akan mengangguk kepala saat mendengar itu.
-
-Keadaan sebenarnya lebih rumit: toko berbuih berada di sebelah kolam, memiliki sejarah, dan rasa yang lebih ramah umum. Cabang-cabangnya memiliki lokasi yang luas, pendingin ruangan, meja bersih, dan area parkir untuk wisatawan. Secara alami, menjadi pilihan pertama wisatawan dari luar. Warga Chiayi yang membangun reputasi kepada teman-temannya, merekomendasikan turkey yang berbuih sebagai pilihan aman. Kekurangannya hanya satu: lebih mahal daripada yang lain.
-
-Warga Chiayi memang memiliki preferensi pribadi untuk turkey rice mereka masing-masing, tetapi itu tidak sama dengan pertanyaan "enak atau tidak". Ada yang suka saus dari Jhou Li Chang, yang suka bawang prei dari A Lou Shih, yang memilih turkey rice demokratis dengan rasa klasik. Ada jawaban yang tidak menghamparkan: turkey rice dari Lin Chong-ming yang terkenal dengan fish head clay pot. Toko ini awalnya hanya menjual nasi goreng, namun sekitar dua dekade yang lalu, saat epidiem buru-buru menyebabkan penjualan daging babi dihentikan, pemilik mengganti turkey sebagai alternatif untuk terus menyediakan nasi, "tidak terpekaan dengan senang hati diterima oleh banyak pelanggan dewasa dan anak muda."[^8] Turkey dipilih dengan ukuran dewasa, dimasak selama minimal 12 jam, sausnya dimasak selama 8 jam. Pemilik menggambarkan saus itu sebagai "pembantu romantis di antara nasi dan turkey." Lin Chong-ming kemudian bekerja sama dengan 7-Eleven untuk meluncurkan turkey rice di toko konsumsi, membawa hidangan ini dari pinggir jalan Chiayi ke toko konsumsi di seluruh Taiwan. Setiap warga Chiayi memiliki daftar favorit pribadi, dan tidak ada yang sama.
-
-Setelah wisatawan dari Tiongkok bebas berkunjung dihentikan, cabang-cabang turkey yang berbuih menutup sebagian besar. Wisatawan berkurang, tetapi toko utama di sebelah kolam tetap berjalan.
-
-> **💡 Kamu Tahu Apa?**
-> Keragaman toko turkey rice di Chiayi sangat tinggi, bahkan di pusat kota ada lebih dari empat puluh toko. Hampir setiap kawasan memiliki setidaknya satu toko, beberapa jalan berdekatan memiliki dua toko yang bersaing di samping mata, masing-masing dengan peminat setianya masing-masing.
+Dipilih sebagai juara satu "Sepuluh Besar Nasi Andalan Taiwan" oleh Badan Pertanian. [^4] Dari gerobak kaki lima ke jamuan negara, nasi ayam kalkun menyelesaikan lompatan kelas paling dramatis di antara jajanan Taiwan. Tapi bagi orang Chiayi, peringkat ini jauh kalah penting dari warung di ujung gang.
 
 ---
 
-## Mangkuk Nasi di Tengah Malam
+## Perang Pen-shui
 
-Salah satu aspek khas turkey rice Chiayi adalah toko yang disebut "Senyum Turkey Rice".
+Jika Anda tanya ke orang Chiayi "Warung nasi ayam kalkun mana paling enak", Anda akan mendapat perdebatan.
 
-Jam operasional toko senyum adalah membuka pintu pada pukul 02.30 pagi, menutup pada pukul 07.00 pagi.[^6]
+Jika Anda tanya "Nasi ayam Pen-shui (噴水雞肉飯) enak tidak", Anda akan mendapat perang.
 
-Mengapa menjual turkey rice di tengah malam? Karena daerah sekitan dulu didatangi banyak pekerja konstruksi, dengan jam kerja yang konsisten di malam hari dan pagi. Senyum turkey rice memilih membuka toko di tengah malam untuk memberikan makanan hangat kepada pekerja konstruksi setelah selesai bekerja.
+Nasi ayam Pen-shui adalah merek nasi ayam kalkun paling terkenal di Chiayi, cabang utamanya di dekat kolam air mancur bundaran, berusia puluhan tahun. Ia juga yang paling kontroversial. Di internet pernah beredar pendapat: "Orang Chiayi asli tidak makan di Pen-shui, jadi Pen-shui tidak begitu bagus." [^5]
 
-Setelah pekerja konstruksi berkurang, tetapi kelompok pelanggan di malam hari tidak berhenti. Karena itu, toko diteruskan oleh saudara-saudara lainnya—tempat yang dibutuhkan oleh orang yang pulang dari malam hari untuk istirahat dengan makanan. Kemudian datangnya mahasiswa, yang menggunakan toko ini sebagai titik akhir perjalanan mereka di malam hari. Dua jalan pertama dari toko sudah dipenuhi orang, para saudara dan mahasiswa berbaur dalam satu antrian bersama. Ada yang beli untuk dibawa ke rumah untuk menonton pertandingan Piala Dunia malam itu.
+Tapi kebanyakan orang Chiayi mendengar kalimat itu akan memutar bola mata.
 
-Kemudian pemilik toko tidak sehat, toko dipindahkan ke Mingchung, dengan jam operasional berubah menjadi pagi 06.00 hingga sore 14.00. Legenda malam dihentikan. Tetapi sebelum itu, Chiayi pernah memiliki reputasi "24 jam dapat turkey rice"—toko di siang hari, toko di malam hari di sini.
+Kenyataannya lebih kompleks: Cabang utama Pen-shui di dekat bundaran, punya konteks sejarah, rasa yang mengarah ke selera umum. Cabang-cabangnya punya ruang luas, AC, meja bersih, parkir yang muat bus pariwisata, sehingga jadi pilihan pertama wisatawan luar kota. Orang Chiayi merekomendasikan teman main, merekomendasikan Pen-shui itu pilihan aman. Kekurangannya hanya satu: lebih mahal dari warung lain.
 
-> **✦** Pekerja konstruksi, saudara-saudara lainnya, mahasiswa, penonton pertandingan Piala Dunia. Satu mangkuk turkey rice di tengah malam, merawat semua orang di Chiayi yang tidak tidur.
+Orang Chiayi memang masing-masing punya warung favorit rahasia, tapi itu urusan terpisah dari enak atau tidaknya Pen-shui. Ada yang suka saus Liu Li-zhang (劉里長), ada yang cinta bawang goreng Alou Shi (阿樓師), ada yang menganut rasa kuno Demokrat (民主火雞肉飯). Masih ada jawaban lebih mengejutkan: Lin Tsung-ming (林聰明) yang terkenal dengan kepala ikan gurame sandang. Warung ini awalnya hanya jual nasi babi lu, kira-kira dua puluh tahun lalu Taiwan meledak wabah mulut dan kuku, daging babi dihentikan jual, pemilik untuk tetap bisa menjual nasi beralih ke daging ayam kalkun, "tidak disangka cukup disukai orang tua muda, dijual sampai sekarang". [^8] Ayam kalkun disembelih segar, dimasak minimal 12 jam, saus dimasak terpisah 8 jam. Pemilik menyebut saus itu "bahan pemicu gairah antara nasi dan daging ayam kalkun". Lin Tsung-ming kemudian bahkan kolaborasi dengan 7-Eleven merilis bento nasi ayam, membawa mangkok nasi ini dari jalanan Chiayi ke seluruh minimarket Taiwan. Setiap orang Chiayi punya peringkat sendiri di hati, dan setiap peringkat berbeda.
 
----
+Larangan wisatawan bebas dari Daratan setelahnya, cabang-cabang Pen-shui tutup besar-besaran. Wisatawan berkurang, tapi cabang utama di bundaran tetap berdiri.
 
-## Mengapa Menggunakan Turkey
-
-Para pengunjung turkey rice Chiayi sering bertanya: tekstur turkey justru lebih kasar dan lebih kering daripada ayam biasa, mengapa warga Chiayi tetap memilih turkey?
-
-Jawabannya ada di saus dan bawang prei.
-
-Daging turkey memiliki serat yang lebih kasar, jika dimakan mentuk tidak seerat ayam. Tetapi setelah diiris dan disiram dengan saus bumbu ayam panggang, serat kasar itu menjadi keunggulan—menguap saus, setiap helai daging terlapisi rasa garam dan manis bawang prei yang menggoreng. ayam goreng terlalu lembut, tidak mampu menahan sausnya. Diiringi dengan ketebalan nasi putih Taiwan, satu suapan mengandung helai daging dan saus bersamaan masuk ke mulut, tiga tekstur bersamaan meledak.[^7]
-
-Itu sebabnya toko cabangan di Taipei yang membuat versi turkey rice dengan ayam goreng selalu terasa tidak sama. Jika bahan diganti, seluruh struktur mekaniknya akan runtuh.
+> **💡 Tahukah Anda**
+> Kepadatan warung nasi ayam kalkun Chiayi sangat tinggi, hanya di area kota Chiayi saja ada lebih dari empat puluh warung. Hampir setiap blok punya minimal satu warung, ada gang yang dua warung berhadapan, masing-masing punya pelanggan setia sendiri.
 
 ---
 
-## Satu Mangkuk Nasi di dalam Chiayi
+## Mangkok Nasi Jam 2.30 Subuh
 
-Cerita turkey rice Chiayi mengemas sejarah kelas menengah selama tujuh dekade kota ini.
+Halaman paling istimewa nasi ayam kalkun Chiayi tertulis di warung bernama "Nasi Ayam Kalkun Senyum (微笑火雞肉飯)".
 
-Tentara Amerika Serikat datang, turkey datang. Di masa yang berat sumber daya terbatas, chef Lin Tianshou membuat satu mangkuk nasi yang dapat diterima oleh pekerja. Di tengah malam, pekerja konstruksi menunggu. Di malam hari, mahasiswa menunggu. Wisatawan menunggu di toko berbuih. Warga Chiayi menunggu di toko pinggir jalan mereka masing-masing.
+Senyum buka jam 2.30 dini hari, sebelum jam 7 pagi habis terjual. [^6]
 
-Pernah muncul di acara resmi, menjadi juara pertama dalam daftar 10 makanan andalan Taiwan, tetapi yang paling penting bagi warga Chiayi adalah satu hal: apakah hari ini sausnya cukup, apakah bawang prei gorengnya matang, apakah nasiinya berwarna merata.
+Kenapa jual nasi ayam kalkun jam 2.30 dini hari? Karena daerah ini dulu banyak pekerja jalan, jam kerja terkonsentrasi malam dan subuh. Senyum untuk biarkan pekerja ini makan nasi hangat setelah lembur, memilih buka di dini hari.
 
-Rp30.000. Tujuh dekade. Sebuah kota.
+Kemudian pekerja jalan berkurang, tapi pelanggan dini hari tidak putus. Yang ambil alih adalah saudara-saudara dunia malam — setelah malam hidup selesai butuh tempat singgah makan. Kemudian mahasiswa, jadikan Senyum titik akhir malam begadang. Sebelum buka dua persimpangan sudah penuh antrian, saudara dunia malam dan mahasiswa bercampur di satu antrian sama. Ada yang beli pulang temenin siaran MLB Wang Chien-ming (王建民) tengah malam.
+
+Kemudian pemilik sakit, pindah ke Minxiong (民雄), jam buka jadi pagi 6 sampai sore 2. Legenda dini hari berakhir. Tapi sebelum itu, Chiayi punya segmen waktu diklaim "24 jam bisa makan nasi ayam kalkun" — siang ada warung siang, malam ada Senyum.
+
+> **✦** Pekerja jalan, saudara dunia malam, mahasiswa, penonton siaran bola. Satu mangkok nasi ayam kalkun jam 2.30 dini hari, pernah menopang setiap tipe orang Chiayi yang tak bisa tidur.
+
+---
+
+## Mengapa Ayam Kalkun
+
+Ayam kalkun menggantikan ayam pedaging berkat daging banyak, biaya rendah, [^9] tapi ayam kalkun punya kelemahan: masa pemeliharaan ayam kalkun lebih lama dari ayam biasa, jadi teksturnya lebih kering. [^14] Pemilik Nasi Ayam Kalkun Hsing-an (興安火雞肉飯), Chiu Hung-lin (邱宏霖), bilang: "Kalau biar jadi seret, ayam kalkun dimakan akan lebih seret lebih keras dari dada ayam biasa." [^12]
+
+Warung Chiayi pakai teknik rebus-rendam (燜泡) atasi: seluruh ayam kalkun dimasukkan panci besar, air menutupi seluruh ayam, rebus sampai mendidih lalu matikan api, biarkan ayam di dalam sup perlahan masak, angkat dinginkan baru potong. [^10][^11] Berapa lama direndam tiap warung beda, ada yang rendam seluas belas jam, [^10][^11] Hsing-an rebus kira-kira setengah jam, matikan api rendam dua sampai tiga jam. [^12] Buku panduan nasi ayam kalkun Dinas Kesehatan Kota Chiayi begini: "Dengan cara rebus-rendam air, mempertahankan tekstur daging ayam kalkun licin juicy, tidak seret tidak kasar." [^7] Ada juga warung pakai kukus lama, tapi itu minoritas. [^13]
+
+Sisa air rebus ayam kalkun juga dipakai: saus umumnya pakai kaldu rebusan ayam kalkun, ditambah kecap hitam (黑豆醬油), minyak ayam atau minyak babi. [^7] Minyak mengapung dan air rebusan ayam sisa rendaman juga direbus jadi saus, atau ditambah tulang ayam direbus jadi kaldu, jadi kuah sup. [^10] Saus disiram ke atas ayam kalkun yang sudah dipotong, terakhir biasanya ditabur segenggam bawang goreng minyak babi untuk wangi. [^7]
+
+---
+
+## Chiayi di Dalam Satu Mangkok
+
+Kisah nasi ayam kalkun Chiayi, memadatkan tujuh puluh tahun sejarah rakyat kota ini.
+
+Pasukan AS datang, ayam kalkun datang. Era kelangkaan, pengrajin Lin Tian-shou mengiris ayam siram saus lu, kemudian warung-warung ganti ayam kalkun murah, bikin satu mangkok nasi yang bisa menopang buruh. Pekerja jalan antri jam 2.30 dini hari. Mahasiswa begadang antri. Wisatawan antri di Pen-shui. Orang Chiayi antri di warung langganan gang sendiri.
+
+Pernah naik jamuan negara, dapat juara satu sepuluh besar nasi andalan, tapi yang diperhatikan orang Chiayi selalu hal yang sama: hari ini saus warung itu pas nggak, bawang goreng matang nggak, nasi butir-butirnya terpisah nggak.
+
+Tiga puluh yuan. Tujuh puluh tahun. Satu kota.
 
 ---
 
 ## Bacaan Lanjutan
 
-- [Makanan Khas Jalanan Taiwan](/id/food/taiwan-specialty-home-cooking) — Konteks budaya dalam masakan rumah tangga Taiwan
-- [Budaya Makanan di Meja Taiwan](/id/food/taiwan-banquet-culture) — Tradisi makanan yang lahir dari lapisan bawah Taiwan
+- [Makanan Rumahan Taiwan (台灣手路菜)](/id/food/taiwan-specialty-home-cooking) — Konteks budaya masakan rumahan Taiwan
+- [Budaya Banquet Taiwan (台灣辦桌文化)](/id/food/taiwan-banquet-culture) — Tradisi kuliner lain yang tumbuh dari rakyat biasa
 
 ---
 
 ## Referensi
 
-[^1]: [Cerita StoryStudio: Asal-usul Turkey Rice Chiayi](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Turkey sebagai hewan pamerangan pada masa penjajahan Jepang, berubah menjadi makanan setelah perang
+[^1]: [StoryStudio: Kenapa Chiayi Punya Nasi Ayam Kalkun? Makanan Rakyat Evolusi Jadi Hidangan Negara, dari Kisah Pembudidayaan Ayam Kalkun Taiwan](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Era Jepang ayam kalkun hewan peliharaan hiasan, evolusi pembudidayaan pasca perang, serta latar belakang inflasi pasca perang awal dan lonjakan harga
 
-[^2]: [Berita Kritis: Pengaruh Kebiasaan Makan Turkey Amerika Serikat terhadap Turkey Rice Chiayi?](https://www.thenewslens.com/article/125649) — Penempatan tentara Amerika Serikat di Chiayi, penyebaran pemeliharaan turkey, penggantian varietas
+[^2]: [The News Lens: Apakah Nasi Ayam Kalkun Chiayi Enak Berkaitan dengan Kebiasaan Makan Ayam Kalkun Orang Amerika?](https://www.thenewslens.com/article/125649) — Pasukan AS bermarkas Chiayi, pembudidayaan ayam kalkun memperluas, ras putih menggantikan ras hitam
 
-[^3]: [Situs Pariwisata Chiayi: Asal-usul Turkey Rice](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Chef Lin Tianshou menciptakan turkey rice, Masakah 38, Pasar Utama Chiayi
+[^3]: [Situs Pariwisata Kota Chiayi: Asal-usul Nasi Ayam Kalkun](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Pengrajin Lin Tian-shou pionir, tahun Minguo 38, Pusat Perbelanjaan Pertama, saat itu pakai ayam pedaging, kemudian evolusi jadi nasi ayam kalkun
 
-[^4]: [Situs Pariwisata Chiayi: Asal-usul Turkey Rice](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Menjadi juara pertama dalam daftar 10 makanan andalan Taiwan oleh Kementerian Pertanian
+[^4]: [Situs Pariwisata Kota Chiayi: Asal-usul Nasi Ayam Kalkun](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Badan Pertanian pilih sepuluh besar nasi andalan Taiwan juara satu
 
-[^5]: [Wikipedia: Turkey Rice Chiayi](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Sejarah dan profil toko turkey rice Chiayi
+[^5]: [Wikipedia: Nasi Ayam Kalkun Chiayi](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Budaya nasi ayam kalkun Chiayi dan gambaran warung
 
-[^6]: [blog.pepe.tw: Senyum Turkey Rice](https://blog.pepe.tw/6952) — Operasional 02.30–07.00, asal usul pekerja konstruksi, harga
+[^6]: [blog.pepe.tw: Nasi Ayam Kalkun Senyum](https://blog.pepe.tw/6952) — Buka jam 2:30 dini hari, asal-usul pekerja jalan, harga
 
-[^7]: [Blog Kulinera Taiwan: Makanan Khas Campuran yang Lahir dari Kebakaran](https://www.kirin.com.tw/blog/article/1601) — Karakteristik dan analisis rasa turkey rice
+[^7]: [Situs Pariwisata Kota Chiayi: Ensiklopedia Kecil Nasi Ayam Kalkun](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature) — Kutipan dari buku panduan Dinas Kesehatan Kota Chiayi "Wisata Ayam Kalkun Chiayi, Keamanan Pangan Saya Paling Keren", mencatat daging ayam kalkun direbus-rendam air menjaga licin juicy tidak seret tidak kasar, saus pakai kaldu rebusan ayam kalkun ditambah kecap, serta cara bawang goreng minyak babi
 
-[^8]: [Lin Chong-ming Clay Pot Fish Head: Pengenalan Turkey Rice](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Mengganti daging babi akibat epidiem, pemilihan turkey dewasa, memasak 12 jam, saus 8 jam, kutipan "pembantu romantis"
+[^8]: [Lin Tsung-ming Sandang Kepala Ikan Gurame: Perkenalan Nasi Ayam Kalkun](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Wabah mulut dan kuku ganti jual ayam kalkun, sembelih segar masak 12 jam, saus masak 8 jam, kutipan "bahan pemicu gairah"
+
+[^9]: [foodNEXT: Kelahiran Rasa Chiayi: dari Nasi Ayam Kalkun ke Mie Dingin Cuka Putih Jejak Budaya Pangan Pertanian](https://www.foodnext.net/life/education/paper/6851124748) — Kutip buku panduan kota Chiayi asal-usul nasi ayam Lin Tian-shou, serta jelas awal nasi ayam banyak pakai ayam pedaging, kemudian pedagang jajanan因 ayam kalkun besar, daging banyak, biaya hemat ganti pakai ayam kalkun
+
+[^10]: [Agri Media: Patokan Rasa Chiayi, Nasi Ayam Kalkun yang Membuat Hati Terguncang](https://www.agriharvest.tw/archives/86284/) — Liputan Li Chia-fang edisi Agustus 2022 majalah "Jalan Kecil Desa" penerbit Fengnian She, mencatat pengrajin terapkan teknik ayam ke ayam kalkun, seluruh ayam air dingin rebus mendidih matikan api rendam 12–15 jam lalu dinginkan potong, serta minyak mengapung dan air rebusan ayam sisa rendaman diolah jadi saus dan kaldu
+
+[^11]: [Youth Daily: Makan Satu Mangkok Nasi Ayam Kalkun](https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=623041) — Esai kuliner Chiayi edisi Desember 2025, tulis seluruh ayam kalkun rebus sampai mendidih matikan api, rendam seluas belas jam, serta tulang ayam direbus jadi kaldu untuk saus
+
+[^12]: [USTV: Nasi Ayam Kalkun Pesaing Baru Daging Empuk Bawang Wangi CP Value Super Tinggi](https://news.ustv.com.tw/newsdetail/20230602A001025) — Liputan Nasi Ayam Kalkun Hsing-an, pemilik Chiu Hung-lin jelas ayam kalkun rebus kira-kira setengah jam, matikan api rendam dua tiga jam lalu dinginkan potong, serta ayam kalkun yang jadi seret dimakan akan lebih seret lebih keras dari dada ayam
+
+[^13]: [Smile Taiwan: 10 Pilihan Nasi Ayam Kalkun Lokal Chiayi! "Warung Makan Lokal" Wajib Potongan Daging Manis Segar, Legenda Lokal "Nasi Ayam Kalkun A-rong" Menaklukkan Selera](https://smiletaiwan.cw.com.tw/article/7887) — Kolom "Orang Asing Chiayi" majalah Tian Xia Smile Taiwan, tulis mayoritas warung pakai rebus-rendam air olah ayam kalkun, A-rong nasi ayam kalkun kukus lama adalah teknik jarang
+
+[^14]: [Common Health Magazine: Ayam Kalkun Dijuluki "Daging Putih Terkuat"　Selain Dipanggang Masih Bisa Dimasak Apa?](https://www.commonhealth.com.tw/article/83274) — Perkenalan nutrisi dan cara makan ayam kalkun, sebut masa pemeliharaan ayam kalkun lebih lama dari ayam biasa, mencapai lima sampai enam bulan, jadi tekstur lebih kering
