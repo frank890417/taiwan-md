@@ -1,16 +1,16 @@
 ---
-title: 'Tsai A-ga: Dari Pelopor Influencer hingga Misi Sosial, Pria yang Mengubah Nasib dalam 18 Tahun Traffic'
-description: 'Tsai A-ga, YouTuber pelopor Taiwan dengan satu juta pelanggan, mengubah 18 tahun pengaruh menjadi misi sosial melalui Asosiasi Kesejahteraan Sosial. Dari video 2008 hingga pencapaian putra sulungnya Tsai Tao-kuei, dia tetap menjaga komitmen sosialnya di tengah kontroversi industri.'
+title: 'A-Ga Tsai: Dari Pionir Influencer hingga Pengabdian Pekerja Sosial, Pria yang Mengubah Takdir Melalui Trafik Selama 18 Tahun'
+description: 'Kreator pertama di Taiwan yang menembus satu juta pelanggan, lulusan Magister Kesejahteraan Sosial, ia mendadak populer pada tahun 2008 karena video pembakaran bendera, dan sejak saat itu telah melewati 18 tahun penuh kontroversi, serangan jalanan, hingga pengkhianatan karyawan senior. Pada tahun 2022, ia membawa putra sulungnya yang berusia 4 tahun, Tao-Gui Tsai, mencetak rekor influencer termuda dengan satu juta pelanggan; di tahun yang sama, ia menjual rumah tempat tinggalnya selama 6 tahun untuk mendirikan "Asosiasi Kesejahteraan Sosial Hao Li Jia", yang setiap tahun mengucurkan dana beasiswa jutaan NT$ untuk membantu anak-anak berbakat dari latar belakang sederhana seperti dirinya—di puncak popularitas, ia kembali ke panggilan jiwa sebagai pekerja sosial dari dunia influencer.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-kuei',
+    'A-Ga Tsai',
+    'Tao-Gui Tsai',
     'YouTuber',
-    'pekerja sosial',
-    'kesejahteraan sosial',
-    'budaya Taiwan',
+    'Pekerja Sosial',
+    'Kesejahteraan Sosial',
+    'Budaya Taiwan',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-05T16:43:52.505017+00:00'
+translatedAt: '2026-11-29T05:02:12.482421+00:00'
 ---
 
 > **Tinjauan 30 detik:**

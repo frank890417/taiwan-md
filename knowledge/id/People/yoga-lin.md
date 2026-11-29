@@ -1,6 +1,6 @@
 ---
-title: 'Yoga Lin (林宥嘉): Dari 25 Poin Sempurna "Creep" hingga Mengakui Dirinya Tidak Membutuhkan Kesempurnaan dalam 17 Tahun'
-description: 'Pada 6 Juli 2007, Yoga Lin yang berusia 20 tahun memenangkan gelar juara musim pertama "Super Idol" dengan skor sempurna 25 poin untuk "Creep" milik Radiohead. Setelah itu, dia tiga kali masuk daftar Golden Melody Award untuk penyanyi pria terbaik tetapi kehilangan semuanya. Sejak 2018, dia dipaksa berhenti enam tahun karena sindrom iritasi usus. Hingga 2024, dengan album "Love, Lord", dia menjadi salah satu dari empat produser dan baru mengakui: "Diri saya yang lalu sangat cerewet, selalu ingin menampilkan performa terbaik." Satu hal yang dia pelajari dalam 17 tahun adalah tidak mengejar kesempurnaan.'
+title: 'Yoga Lin: Dari 〈Creep〉 dengan Skor Sempurna 25 Poin, Hingga Mengakui Bahwa Ia Tidak Membutuhkan Kesempurnaan Selama 17 Tahun'
+description: 'Juara pertama musim pertama Super Star Avenue, yang bangkit dari kekalahan pada usia 20 tahun di tahun 2007 dengan membawakan 〈Creep〉 milik Radiohead dan meraih skor sempurna 25 poin. Ia mendefinisikan satu generasi lagu Mandarin melankolis melalui 〈Saying Lies〉 dan 〈Waste〉, namun tiga kali gagal meraih gelar Best Mandarin Male Singer di Golden Melody Awards. Sejak tahun 2018, ia terpaksa berhenti sejenak karena sindrom iritasi usus besar (IBS), hingga delapan tahun kemudian baru merilis album berikutnya; pada tahun 2024, dalam proyek 《Wang Love, Lord》, ia menjabat sebagai salah satu dari empat produser dan mengakui bahwa "Dulu saya sangat pemilih, selalu ingin memberikan performa terbaik", serta mulai mempertimbangkan kesehatan tidur rekan-rekannya dalam pengambilan keputusan—sesuatu yang baru ia pelajari setelah 17 tahun: berhenti mengejar kesempurnaan.'
 date: 2026-04-20
 category: 'People'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Tokoh',
     'Yoga Lin',
     'Yoga Lin',
-    'Super Idol',
+    'Super Star Avenue',
     'Musik Pop Mandarin',
-    'Golden Melody Award',
-    'Love, Lord',
+    'Golden Melody Awards',
+    'Wang Love Lord',
     'Penyanyi',
     'Produser',
     'Pingtung',
@@ -21,15 +21,15 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-18
 lastHumanReview: false
-researchReport: reports/research/2026-04/林宥嘉.md
+researchReport: 'reports/research/2026-04/林宥嘉.md'
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: People/林宥嘉.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'People/林宥嘉.md'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-11-29T05:30:51.779952+00:00'
 ---
 
 > **Ringkasan 30 detik:**
