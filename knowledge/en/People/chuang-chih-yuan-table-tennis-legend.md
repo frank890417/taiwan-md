@@ -1,22 +1,29 @@
 ---
-title: 'Chuang Chih-Yuan: Six Olympics, 2013 World Champion, and the Olympic Medal That Was One Step Away'
-description: "Born April 2, 1981, Chuang Chih-Yuan is the longest-serving competitor in the history of table tennis in Taiwan. From Sydney 2000 to Paris 2024, he represented Taiwan at six consecutive Olympic Games. At the 2013 World Table Tennis Championships, he and Chen Chien-an won the men's doubles world title. An Olympic medal remained the one regret of his career — the closest he came was falling short in the bronze medal match at London 2012. After retiring, he became an associate professor of physical education at National Sun Yat-sen University."
+title: 'Chuang Chih-yuan: Six Olympic Games, 2013 World Champion, and the Olympic Medal That Was Just One Step Away'
+description: 'The longest-serving player in Taiwan''s table tennis history. Coming from a regular school background and practicing hard after classes, he moved to the German professional leagues alone at age 18 and played there for over a decade, developing a technical system that fuses European playing styles with Asian fast attacks. Competing in six consecutive Olympics from Sydney 2000 to Paris 2024, he won the World Championships Men''s Doubles title with Chen Chien-an in 2013, yet has never secured an Olympic medal—his greatest regret, which he frequently mentions, was falling short in the bronze medal match at London 2012. After retiring, he invested his savings into training the next generation and transitioned to becoming an Associate Professor of Physical Education at National Sun Yat-sen University, earning him the nickname "Table Tennis Godfather."'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags:
+  [
+    'Sports',
+    'Table Tennis',
+    'Olympics',
+    'World Champion',
+    'Professional Table Tennis',
+  ]
 subcategory: '體育'
-tags: ['體育', '桌球', '奧運', '世界冠軍', '職業桌球']
-readingTime: 7
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: false
-featured: false
+readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-05-09T14:29:09+08:00'
+translatedAt: '2026-11-29T04:51:58.227727+00:00'
 ---
 
 # Chuang Chih-Yuan: Six Olympics, 2013 World Champion, and the Olympic Medal That Was One Step Away
