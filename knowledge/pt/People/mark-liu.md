@@ -1,9 +1,9 @@
 ---
-title: 'Mark Liu (劉德音): Doutor de Berkeley sucede Morris Chang (張忠謀), seis anos de decisões no entalhe entre chips de Taiwan e EUA'
-description: 'Em junho de 2018, Morris Chang (張忠謀) aposentou-se e Mark Liu (劉德音) assumiu conjuntamente com C.C. Wei (魏哲家) a TSMC; este doutor em engenharia elétrica de Berkeley, com a precisão de um engenheiro, comandou a fábrica de chips mais importante do mundo, anunciou a construção no Arizona e negociou a geopolítica durante seis anos de competição tecnológica EUA-China, deixando o cargo em junho de 2024 e passando o bastão a C.C. Wei (魏哲家) com a frase final: «Por favor, comprem ações da TSMC».'
+title: 'Morris Chang: O Doutor de Berkeley que sucedeu a Zhang Zhong-mou e as seis decisões estratégicas entre Taiwan e os EUA no setor de chips'
+description: 'Doutor em Engenharia Elétrica pela UC Berkeley, ingressou na TSMC em 1991, começando como gerente de P&D e participando profundamente do desenvolvimento de processos de múltiplas gerações, de 0,35 micrômetros a 7 nanômetros. Em 2018, sucedeu Zhang Zhong-mou como presidente do conselho; durante seus seis anos de liderança, anunciou a fábrica no Arizona e expandiu os investimentos de US$ 12 bilhões para mais de US$ 165 bilhões, utilizando a linguagem precisa de um engenheiro para definir os limites da TSMC em meio às tensões geopolíticas entre Taiwan, EUA e China. Em junho de 2024, deixou o cargo passando o bastão para C.C. Wei, deixando como mensagem de aposentadoria apenas uma frase: "Por favor, comprem TSMC".'
 date: 2026-03-19
 category: 'People'
-tags: ['TSMC', 'semicondutores', 'geopolítica', 'liderança empresarial']
+tags: ['TSMC', 'semicondutores', 'geopolítica', 'liderança corporativa']
 subcategory: '科技與企業'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/劉德音.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-07-26T15:32:46+08:00'
+translatedAt: '2026-11-29T04:45:46.224622+00:00'
 ---
 
 # Mark Liu (劉德音): Doutor de Berkeley sucede Morris Chang (張忠謀), seis anos de decisões no entalhe entre chips de Taiwan e EUA

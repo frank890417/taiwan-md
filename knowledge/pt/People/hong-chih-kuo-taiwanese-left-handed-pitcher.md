@@ -1,9 +1,9 @@
 ---
-title: 'Kuo Hong-chih: o primeiro home run e All-Star de Taiwan na MLB, o cotovelo disse não mas ele continuou a arremessar'
-description: 'Nascido a 23 de julho de 1981, Kuo Hong-chih foi o quarto jogador de beisebol de Taiwan a chegar à MLB, e o primeiro na história de Taiwan a rebater um home run nas grandes ligas e o primeiro a ser selecionado para o All-Star da MLB. Na carreira, atuou como relevista canhoto-chave pelos Los Angeles Dodgers, registrando ERA 1.20 de elite em 2010, mas lesões forçaram seu cotovelo a parar várias vezes, e ele sempre voltou.'
+title: 'Kuo Hong-chih: O primeiro taiwanês com home run e seleção para o All-Star da MLB; seu cotovelo disse que ele não pararia de lançar'
+description: 'Arremessador canhoto natural de Tainan, ele chegou à MLB em 2005 representando o Los Angeles Dodgers, sendo o quarto jogador taiwanês na liga principal. Em 2010, teve uma temporada excepcional com ERA de 1.20, estabelecendo um recorde da MLB ao enfrentar 36 rebatedores canhotos consecutivos sem permitir rebatidas, tornando-se também o primeiro taiwanês a ser selecionado para o All-Star Game da MLB e o primeiro a rebater um home run na liga. Apesar de ter passado por cinco cirurgias no cotovelo durante sua carreira, ele sempre retornou após cada procedimento. Após a aposentadoria, dedicou-se à educação no beisebol, transformando suas experiências com lesões em um guia de prevenção para jovens arremessadores.'
 date: 2026-03-19
 category: 'People'
-tags: ['Esportes', 'Beisebol', 'MLB', 'Dodgers', 'Canhoto']
+tags: ['Esportes', 'Beisebol', 'MLB', 'Dodgers', 'Arremessador canhoto']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-07-26T14:23:27+08:00'
+translatedAt: '2026-11-29T04:40:40.547819+00:00'
 ---
 
 # Kuo Hong-chih: o primeiro home run e All-Star de Taiwan na MLB, o cotovelo disse não mas ele continuou a arremessar
