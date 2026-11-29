@@ -1,15 +1,15 @@
 ---
-title: 'Chuang Chih-yuan : six Jeux olympiques, champion du monde 2013, cette médaille olympique à un pas'
-description: "Né le 2 avril 1981, Chuang Chih-yuan est le joueur de tennis de table ayant eu la carrière la plus longue de l'histoire taïwanaise. De Sydney 2000 à Paris 2024, il a représenté Taïwan à six éditions consécutives des Jeux olympiques. En 2013, il a remporté le titre mondial en double masculin aux Championnats du monde de tennis de table avec Chen Chien-an. La médaille olympique reste le seul regret de sa carrière, la dernière occasion ayant échoué lors du match pour la bronze à Londres 2012. Après sa retraite, il est devenu professeur associé en éducation physique à l'université Sun Yat-sen."
+title: 'Chuang Chih-yuan : Six Jeux Olympiques, champion du monde en 2013 et cette médaille olympique manquée de peu'
+description: "Le joueur ayant disputé le plus grand nombre de compétitions dans l'histoire du tennis de table taïwanais. Issu d'une école ordinaire, il s'est entraîné avec acharnement après les cours avant de partir seul en Allemagne à 18 ans pour évoluer dans la ligue professionnelle pendant plus de dix ans, développant un style technique fusionnant l'approche européenne et l'attaque rapide asiatique. De Sydney 2000 à Paris 2024, il a participé à six Jeux Olympiques consécutifs. En 2013, il a remporté le titre de champion du monde en double masculin avec Chen Chien-an, mais n'a jamais réussi à décrocher de médaille olympique — son plus grand regret, qu'il évoque souvent, est d'avoir échoué lors de la petite finale pour le bronze aux Jeux de Londres en 2012. Après sa retraite, il a investi toutes ses économies dans la formation de la prochaine génération et est devenu professeur adjoint de sport à l'Université de Sun Yat-sen, ce qui lui vaut d'être surnommé le « parrain du tennis de table »."
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Sport',
-    'Tennis de table',
+    'sport',
+    'tennis de table',
     'Jeux olympiques',
-    'Champion du monde',
-    'Tennis de table professionnel',
+    'champion du monde',
+    'tennis de table professionnel',
   ]
 subcategory: '體育'
 author: 'Taiwan.md'
@@ -17,17 +17,13 @@ featured: false
 lastVerified: 2026-05-07
 lastHumanReview: false
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "從2012年倫敦那場銅牌戰切入——他贏得過世界冠軍，走過六屆奧運，卻始終與奧運獎牌擦身。這個張力比任何數字都更能定義莊智淵。"
-#   whats_excluded: "各屆奧運的細部比分；與中國選手對戰的完整紀錄；德國聯賽逐年球隊移轉細節"
-#   where_it_hedges: "2000年雪梨是否確為第一屆（P0 confirms 六屆 2000-2024，部分資料有爭議）；2012年銅牌戰對手與比分待確認"
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-05-09T14:29:10+08:00'
+translatedAt: '2026-11-29T05:01:47.559990+00:00'
 ---
 
 # Chuang Chih-yuan : six Jeux olympiques, champion du monde 2013, cette médaille olympique à un pas
