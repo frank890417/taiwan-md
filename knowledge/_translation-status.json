@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T01:26:42+08:00",
-    "zhCommitHead": "b20e76a969",
+    "lastUpdated": "2026-11-30T01:29:53+08:00",
+    "zhCommitHead": "b79d245c81",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 7,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "ko": {
@@ -124545,7 +124545,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:35:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 22808,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -190898,8 +190911,8 @@
           "sourceContentHash": "sha256:9d19f83707f318f6",
           "sourceBodyHash": "sha256:d4d1f058fca35e5e",
           "translatedAt": "2026-11-29T15:55:28.700560+00:00",
-          "translationLastCommit": "d7a712f3",
-          "translationLastModified": "2026-11-06T02:07:53+08:00",
+          "translationLastCommit": "b79d245c",
+          "translationLastModified": "2026-11-30T01:26:43+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 31050,
