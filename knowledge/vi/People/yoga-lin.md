@@ -1,18 +1,19 @@
 ---
-title: 'Yoga Lin: Từ 25 điểm tuyệt đối《Creep》, đến chấp nhận bản thân không cần hoàn hảo trong 17 năm'
-description: 'Ngày 6 tháng 7 năm 2007, Yoga Lin 20 tuổi đã chinh phục bài hát《Creep》của Radiohead với 25 điểm tuyệt đối tại cuộc thi Siêu sao âm nhạc mùa đầu tiên. Sau đó, anh ba lần tranh cua vương miện Golden Melody Awards đều thất bại. Từ năm 2018 trở đi, anh bị bệnh ruột kích thích tấn công và phải dừng ca hát sáu năm. Cho đến năm 2024 với《王 Love, Lord》khi anh tự mình là một trong bốn nhà sản xuất, anh mới nói ra: "Bản thân tôi ở quá khứ rất khó tính, lúc nào cũng hy vọng mang đến màn trình diễn tốt nhất." Điều mà anh học được sau 17 năm là không cần chạy theo hoàn hảo.'
+title: 'Lâm Hựu Gia: Từ bản 〈Creep〉 đạt điểm tuyệt đối 25/25, đến hành trình 17 năm thừa nhận bản thân không cần sự hoàn hảo'
+description: 'Quán quân mùa đầu tiên của 《Siêu cấp Tinh quang đại đạo》, năm 2007 ở tuổi 20 đã hồi sinh từ nhóm thua cuộc và giành trọn 25 điểm tuyệt đối với ca khúc 〈Creep〉 của Radiohead. Anh dùng 〈Nói dối〉 và 〈Lãng phí〉 để định nghĩa cả một thế hệ nhạc tình ca Hoa ngữ, nhưng cũng ba lần lỡ hẹn với danh hiệu Ca vương tại Giải Kim Khúc. Từ năm 2018, hội chứng ruột kích thích đã buộc anh phải tạm dừng hoạt động, mất tám năm mới ra mắt album tiếp theo; năm 2024, trong dự án 《Wang Love, Lord》, anh trực tiếp đảm nhận một trong bốn vai trò nhà sản xuất, thừa nhận rằng "Lâm Hựu Gia của quá khứ rất khó tính, luôn hy vọng đưa ra màn trình diễn tốt nhất", đồng thời đặt sức khỏe giấc ngủ của cộng sự vào quá trình ra quyết định — điều mà phải mất 17 năm anh mới học được: không chạy theo sự hoàn hảo.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'nhân vật',
+    'Nhân vật',
+    'Lâm Hựu Gia',
     'Yoga Lin',
-    'Siêu sao âm nhạc',
-    'nhạc pop tiếng Hoa',
-    'Golden Melody Awards',
-    'Vương Love Lord',
-    'ca sĩ',
-    'nhà sản xuất',
+    'Siêu cấp Tinh quang đại đạo',
+    'Nhạc Pop Hoa ngữ',
+    'Giải Kim Khúc',
+    'Wang Love Lord',
+    'Ca sĩ',
+    'Nhà sản xuất',
     'Bình Đông',
   ]
 subcategory: '流行音樂'
@@ -20,15 +21,15 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-18
 lastHumanReview: false
-researchReport: reports/research/2026-04/林宥嘉.md
+researchReport: 'reports/research/2026-04/林宥嘉.md'
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林宥嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-11-29T04:40:16.622377+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

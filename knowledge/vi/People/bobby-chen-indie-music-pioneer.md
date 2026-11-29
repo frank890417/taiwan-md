@@ -1,16 +1,16 @@
 ---
-title: 'Chen Sheng: Khởi nguồn từ Chương Hóa, đĩa đầu tiên năm 1988, ba mươi năm đêm giao thừa là tấm danh thiếp của ông trên thị trường âm nhạc'
-description: 'Sinh ngày 29 tháng 10 năm 1958 tại xã Tân Chương, tỉnh Chương Hóa, Chen Sheng (Chen Chih-sheng) là một nhà sáng tác, ca sĩ âm nhạc độc lập mang dấu ấn cá nhân rõ nét nhất ở Đài Loan. Năm 1988, ông ra mắt với đĩa đầu tiên “Khu Vui Chơi Đông Đúc”, và từ năm 1994, ông liên tục tổ chức các buổi biểu diễn năm mới, trở thành nghi lễ hàng năm của làng nhạc Đài Loan. Sau khi phẫu thuật un tiểu đường miệng năm 2020, ông trở lại sân khấu; năm 2025, ông sẽ tổ chức buổi biểu diễn lần thứ 31 với chủ đề “Sóng Lớn”.'
+title: 'Trần Thăng: Xuất phát từ Chương Hóa, album đầu tay năm 1988, ba mươi năm đêm giao thừa là danh thiếp giang hồ của ông'
+description: 'Ca sĩ sáng tác bước ra từ Khê Châu, Chương Hóa, phát hành album đầu tay "Thiên đường đông đúc" vào năm 1988, khẳng định vị thế tại làng nhạc Đài Loan bằng dòng nhạc folk rock và ca từ đầy chất thơ. Từ năm 1994, ông đã liên tục tổ chức concert đêm giao thừa trong suốt 30 năm, kiên trì biểu diễn vào thời điểm cảm xúc âm nhạc thăng hoa thay vì chỉ đếm ngược đúng khoảnh khắc chuyển giao. Sau cuộc phẫu thuật ung thư vòm họng vào năm 2020, ông đã trở lại sân khấu, và tại đêm giao thừa thứ 31 mang tên "Sóng lớn" vào năm 2025, ông đã công khai tự đàn tự hát sau 22 năm vắng bóng, biến đêm cuối cùng của mỗi năm thành một nghi thức thường niên không thể thay thế của làng nhạc Đài Loan.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Âm nhạc',
-    'âm nhạc độc lập',
-    'nhà sáng tác ca khúc',
-    'buổi biểu diễn năm mới',
-    'nhạc dân gian',
-    'nhạc rock',
+    'Nhạc độc lập',
+    'Ca sĩ sáng tác',
+    'Concert đêm giao thừa',
+    'Dân ca',
+    'Rock',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/陳昇.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:62dd044f9d1285a1'
 sourceBodyHash: 'sha256:b39a89251e94292a'
-translatedAt: '2026-09-15T19:45:27+08:00'
+translatedAt: '2026-11-29T04:45:22.283094+00:00'
 ---
 
 # Chen Sheng: Khởi nguồn từ Chương Hóa, đĩa đầu tiên năm 1988, ba mươi năm đêm giao thừa là tấm danh thiếp của ông trên thị trường âm nhạc

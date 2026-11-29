@@ -1,14 +1,14 @@
 ---
-title: 'Chuang Chih-yuan: Sáu kỳ Thế vận hội, Vô địch thế giới 2013, Tấm huy chương Thế vận hội thiếu một bước'
-description: 'Sinh năm 1981, ngày 2 tháng 4, Chuang Chih-yuan là vận động viên bóng bàn thi đấu lâu nhất trong lịch sử Đài Loan. Từ năm 2000 ở Sydney cho đến 2024 ở Paris, anh liên tiếp tham dự sáu kỳ Thế vận hội đại diện cho Đài Loan; năm 2013 giải vô địch bóng bàn thế giới, anh cùng Trần Kiến An giành chức vô địch đôi nam. Tấm huy chương Thế vận hội là mối tiếc duy nhất của sự nghiệp, lần gần nhất vào năm 2012 ở London khi dừng lại ở trận tranh huy chương đồng. Sau khi giải nghệ, anh trở thành phó giáo sư Thể dục tại Đại học Trung Sơn.'
+title: 'Trang Trí Uyên: Sáu kỳ Thế vận hội, nhà vô địch thế giới năm 2013 và tấm huy chương Olympic đầy tiếc nuối'
+description: 'Vận động viên có thâm niên thi đấu lâu nhất trong lịch sử bóng bàn Đài Loan. Xuất thân từ một trường học bình thường, dành thời gian rảnh để khổ luyện, năm 18 tuổi anh đã một mình sang Đức thi đấu tại giải chuyên nghiệp và gắn bó hơn mười năm, từ đó rèn luyện nên hệ thống kỹ thuật kết hợp giữa lối đánh kiểu châu Âu và lối tấn công nhanh của châu Á. Từ Sydney 2000 đến Paris 2024, anh đã liên tiếp tham dự sáu kỳ Thế vận hội. Năm 2013, anh cùng Trần Kiến An giành chức vô địch đôi nam thế giới tại Giải vô địch bóng bàn thế giới, nhưng vẫn chưa một lần chạm tay vào huy chương Olympic — việc dừng bước ở trận tranh huy chương đồng tại London 2012 là điều nuối tiếc lớn nhất mà anh luôn nhắc đến. Sau khi giải nghệ, anh đã dành hết tiền tiết kiệm để đào tạo thế hệ kế cận, chuyển sang làm phó giáo sư thể dục tại Đại học Trung Sơn và được mệnh danh là "cha đẻ của bóng bàn".'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Thể thao',
     'Bóng bàn',
-    'Thế vận hội',
-    'Vô địch thế giới',
+    'Olympic',
+    'Nhà vô địch thế giới',
     'Bóng bàn chuyên nghiệp',
   ]
 subcategory: '體育'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-08-09T12:06:28+08:00'
+translatedAt: '2026-11-29T04:55:09.620676+00:00'
 ---
 
 # Chuang Chih-yuan: Sáu kỳ Thế vận hội, Vô địch thế giới 2013, Tấm huy chương Thế vận hội thiếu một bước
