@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -18,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T08:53:29+08:00'
+translatedAt: '2026-11-29T00:24:40.313073+00:00'
 ---
 
 > **30초 요약:** 철창화는 일제강점기 타이완 건축에 이미 등장했으나, 전시 중 금속 회수령으로 인해 중단되었다가 1960년대 말부터 1970년대 사이 주거 및 철강 공급과 함께 보급되었다. 방범, 채광, 장식 기능을 겸비하며 집주인의 직업, 신앙, 가족의 기억을 거리에 남긴다. 본 글은 1958년 타이완 성 의회의 48개 창살부터 '노후 가옥의 얼굴(老屋顏)'의 현장 기록, 루강의 노후 가옥 및 역사적 건축물 보존에 이르기까지, 이름 없는 철제 장식이 어떻게 서민 생활사의 일부가 되었는지 설명한다.

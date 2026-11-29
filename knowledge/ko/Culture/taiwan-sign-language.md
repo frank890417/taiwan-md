@@ -11,12 +11,16 @@ featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
 researchReport: 'reports/research/2026-08/台灣手語.md'
+image: '/article-images/culture/sign-language-teaching-taipei-2007.webp'
+imageCredit: 'Rico Shen / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007TaipeiOlympicDayRun_Deaflympics2009_SignLanguage.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/台灣手語.md'
-sourceCommitSha: '88c8f03b3'
-sourceContentHash: 'sha256:01678a90a6beb87a'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b51109d5c425b6fe'
 sourceBodyHash: 'sha256:4eaa3ae985aa0bf5'
-translatedAt: '2026-09-13T00:26:56+08:00'
+translatedAt: '2026-11-28T23:53:36.868277+00:00'
 ---
 
 # 타이완 수화: 청각장애인 학교의 커뮤니티 언어에서 법률로 인정된 국가 언어로
@@ -107,38 +111,38 @@ _그림: Rico Shen/Wikimedia Commons, CC BY-SA 4.0, 3.0, 2.5 Generic, 2.0 Generi
 
 국가어 정책이 나열한 도구는 또한 언어 부흥이 교실 시간만 증가시키는 것이 아님을 보여준다. 동시에 조사와 데이터베이스가 필요하여 연구자와 커뮤니티가 언어가 어디에서 사용되고 있는지 알 수 있어야 하며, 학전 노출을 보장하여 아이가 완전한 언어 자극 없이 초기 성장을 보내는 것을 피해야 하며, 교재, 교원, 과정이 언어가 특수 교육의 단일 영역에 갇히지 않도록 해야 하며, 서사 참고, 디지털 입력 방법, 온라인 학습, 통역 교육이 필요하여 타이완 수어가 현대 행정과 정보 환경에 진입할 수 있어야 한다[^7]. 이러한 작업은 서로 연결되어 있다: 어료가 없으면 교재를 업데이트하기 어렵고, 교원이 없으면 교육과정을 착지하기 어렵고, 디지털 도구가 없으면 언어가 일상 정보에서 보기 어렵다.
 
-## 타이완 수화는 앞으로 누가 사용할 것인가?
+## 대만 수어는 앞으로 누가 사용하게 될 것인가?
 
-![2007년 타이베이 101 등반 대회 준비 활동의 수어 공연, 타이완 수어가 공연, 스포츠, 집단 문화의 일부가 될 수 있음을 보여준다.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
+![2007년 타이베이 101 타워 달리기 대회 준비 운동 중 수어 공연으로, 대만 수어가 공연, 스포츠, 공동체 문화의 일부가 될 수 있음을 보여준다.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
 
-_그림: Rico Shen/Wikimedia Commons, CC BY-SA 4.0, 3.0, 2.5 Generic, 2.0 Generic or 1.0 Generic; [이미지 페이지](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [라이선스 정보](https://creativecommons.org/licenses/by-sa/4.0/). 수정되지 않은 원본._
+_사진: Rico Shen／Wikimedia Commons, CC BY-SA 4.0、3.0、2.5 Generic、2.0 Generic 또는 1.0 Generic; [이미지 페이지](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [라이선스 정보](https://creativecommons.org/licenses/by-sa/4.0/). 이미지 미수정._
 
-이 사진의 의미는 타이완 수화를 행사 프로그램으로 장식하는 데 있는 것이 아니라, 우리에게 일깨워주는 바: 청각장애인 문화에는 '돕힘을 받아야 하는' 면만 있는 것이 아니다. 수화는 언어 수업, 공공 통역이 될 수 있고, 공연, 스포츠 대회, 커뮤니티 모임, 창작이 될 수도 있다. 문화 활동이 청각장애인을 서비스받는 위치에만 놓으면, 타이완 수화는 여전히 축소된다. 청각장애인이 자신의 언어로 공연자, 조직자, 지식 생산자가 될 때, 공공 공간은 진정한 의미로 소리以外的 표현 방식을 하나 얻는다.
+이 사진의 의미는 대만 수어를 하나의 행사 프로그램으로 꾸미는 데 있는 것이 아니라, 우리에게 상기시키는 데 있다: 농인 문화는 단지 '도움이 필요한' 측면만 있는 것이 아니다. 수어는 언어 수업, 공공 통역이 될 수도 있고, 공연, 스포츠 경기, 커뮤니티 모임, 창작이 될 수도 있다. 문화 활동이 농인을 오직 서비스받는 위치에만 둘 때, 대만 수어는 여전히 축소된다. 농인이 자신의 언어로 공연자, 주최자, 지식 생산자가 될 때, 공공 공간은 비로소 소리 이외의 또 다른 표현 방식을 갖게 된다.
 
-타이완 수화가 청각장애인만 사용하고, 소수 통역원이 중요한 순간에 대변한다면, 그 법적 지위는 여전히 종이에 머물 것이다. 이것은 모든 청각정상인이 유창하게 배워야 하기 때문이 아니라, 언어 권리가 다층적인 진입로를 가져야 하기 때문이다: 청각장애인 아동은 완전한 언어를 조기에 접해야 하며, 부모는 부담 가능한 학습 지원을 받아야 하며, 교원은 타이완 수어로 교육할 수 있어야 하며, 의료와 공공 서비스는 직접적이거나 신뢰할 수 있는 소통을 제공할 수 있어야 하며, 사회 대중은 자신이 마주한 것이 '말을 못하는 사람'이 아니라 다른 언어를 사용하는 사람임을 알아야 한다.
+만약 대만 수어를 오직 농인만 사용하고, 소수의 통역사가 중요한 순간에 대신 통역해 주는 것에 그친다면, 그 법적 지위는 여전히 종이 위에 머물게 될 것이다. 이는 모든 청인이 반드시 유창하게 배워야 하기 때문이 아니라, 언어 권리에는 다층적인 진입로가 필요하기 때문이다: 농아동은 조기에 완전한 언어에 접근할 수 있어야 하고, 부모는 감당할 수 있는 학습 지원을 받아야 하며, 교사는 대만 수어로 수업할 수 있어야 하고, 의료와 공공 서비스는 직접적이거나 신뢰할 수 있는 소통을 제공해야 하며, 사회 대중도 자신이 마주한 대상이 '말을 못 하는 사람'이 아니라 다른 언어를 사용하는 사람임을 알아야 한다.
 
-타이완 수화의 이야기에서 가장 강력한 점은 그것이 마침내 정부에 의해 국가어로 명명되었다는 것이 아니라, 명명되기 전에 이미 오랫동안 살아왔다는 점이다. 두 초기 학교는 흩어진 아이들을 커뮤니티로 모았고, 남·북 방언은 교육 네트워크의 차이를 보존했으며, 전후의 언어 접촉은 새로운 어휘를 남겼으며, 연구자, 교원, 청각장애인 커뮤니티는 그것을 다시 학습, 기록, 계승할 수 있는 언어로 정리했다.
+대만 수어 이야기에서 가장 힘 있는 대목은 그것이 마침내 정부에 의해 국가 언어로 명명된 것이 아니라, 명명되기 훨씬 이전부터 이미 오랫동안 살아 있었다는 점이다. 두 개의 초기 학교가 흩어진 아이들을 모아 공동체를 만들었고, 남북 방언은 교육 네트워크의 차이를 보존했으며, 전후의 언어 접촉은 새로운 어휘를 남겼고, 연구자, 교사, 농인 공동체가 그것을 배우고 기록하며 전승할 수 있는 언어로 정리했다.
 
-따라서 2019년은 타이완 수화의 시작점이 아니라, 늦은 공공 인정이다. 진정한 종착점도 기자회견 옆에 통역원이 한 명 더 있는 것이 아니다. 타이완 수화가 한 청각장애인 아동이 '성인이 되어야 언어를 배운다'고 강요받기 전에 먼저 그의 가정과 학교에 나타날 때. 공공 기관이 대형 사건이 있기 전에 정보 평등을 기억하지 않을 때. 연구와 교재가 청각장애인을 서비스받는 대상만 보는 것이 아니라, 그들이 언어 사용자, 교원, 지식 생산자임을 인정할 때 — 그때야 법의 '모두 평등'이 조문에서 생활로 바뀔 것이다.
+따라서 2019년은 대만 수어의 기점이 아니라, 늦게나마 이루어진 공적 인정이다. 진정한 종점은 기자회견장에 통역사 한 명이 더 서는 것이 아니다. 대만 수어가 한 농아동이 '커서야 언어를 배운다'는 식으로 강제로 기다려야 하기 전에, 이미 그의 가정과 학교에 나타날 때. 공공기관이 중대 사건이 터져야 정보 평등을 떠올리는 것이 아닐 때. 연구와 교재가 농인을 단지 서비스 대상자로만 보지 않고, 언어의 사용자, 교사, 지식 생산자로 인정할 때 — 그때서야 법률 속의 '일률적 평등'이 조문에서 삶으로 변하게 된다.
 
-타이완 수화는 조용한 타이완이 아니다. 그것은 단지 눈으로 우리에게 도달할 뿐이다. 그리고 한 사회가 진정으로 듣는지는 그것이 자신의 제도를 그 방향으로 돌릴 의사가 있는지 여부에 달려 있다.
+대만 수어는 조용한 대만이 아니다. 그것은 단지 눈으로 우리에게 닿을 뿐이다. 그리고 한 사회가 진정으로 들리는지 여부는, 그 사회가 자신의 제도마저 그 방향으로 돌릴 의지가 있는지에 달려 있다.
 
-[^1]: [타이완 수어 소개](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — 국립 중정대학 타이완 수어 연구 관련 웹사이트, 수어의 시각-동작 채널, 자연어 특성, 청각장애인 커뮤니티, 타이완 수어 간략사를 설명한다.
+[^1]: [대만 수어 소개](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — 국립중정대학 대만 수어 연구 관련 웹사이트로, 수어의 시각-동작 통로, 자연언어 특성, 농인 공동체 및 대만 수어의 간략한 역사를 설명한다.
 
-[^2]: [The Status of Taiwan Sign Language in Current Taiwanese Language Policies](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — Jane Tsay가 집필한 언어 정책 기사, 타이완 수어의 문법, 청각장애인 아동 언어 접촉, 2020년 설문, 2019년 법률 후 교육 정책을 설명한다.
+[^2]: [현재 대만 언어 정책에서의 대만 수어의 위상](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — Jane Tsay가 쓴 언어 정책 글로, 대만 수어의 문법, 농아동 언어 접촉, 2020년 설문조사 및 2019년 법률 이후의 교육 정책을 설명한다.
 
-[^3]: [Taiwan Sign Language Research: An Historical Overview](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — Wayne H. Smith의 중앙연구원 언어학연구소 역사적 검토, 타이완 수어의 학교 기원, 남·북 방언, 전후 언어 접촉, 연구사를 정리한다.
+[^3]: [대만 수어 연구: 역사적 개관](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — Wayne H. Smith의 중앙연구원 언어학연구소 역사 회고로, 대만 수어의 학교 기원, 남북 방언, 전후 언어 접촉 및 연구사를 정리한다.
 
-[^4]: [정적 무성 중, 여전히 의미를 표현하는 방법이 있다: 중정 다이 하오이(戴浩一)의 수어 언어학 개척 길](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — 정인 인문도의 특별 기사, 중정대학 수어 언어학 연구 센터와 타이완 수어 온라인 사전의 연구 맥락을 소개한다.
+[^4]: [침묵 속에서도 의미를 전하는 방법이 있다: 중정대 다이하오이의 수어 언어학 개척길](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — 정치대 인문도(政大人文島)의 특집 기사로, 중정대학 수어언어학연구센터와 대만 수어 온라인 사전의 연구 맥락을 소개한다.
 
-[^5]: [타이완 수어 연수 추진, 친화 학습 환경 조성](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — 교육부 국교처 보도, 국립 타이난대학 부속 청명학교 교원과 직원의 수어 교육, 문법과 청각장애인 문화 연수를 보도한다.
+[^5]: [대만 수어 연수 추진, 친화적 학습 환경 조성](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — 교육부 국교서(國教署) 보도로, 국립타이난대학 부속 계총학교(啟聰學校) 교직원의 수어 훈련, 문법 및 농인 문화 연수를 다룬다.
 
-[^6]: [국가어 발전 추진 상황](https://www.ey.gov.tw/File/3793C13722880806) — 행정원 정책 자료, 국가어 추진의 부처 간 분업과 교육, 어료 및 부흥 방향을 설명한다.
+[^6]: [국가언어 발전 추진 현황](https://www.ey.gov.tw/File/3793C13722880806) — 행정원 정책 자료로, 국가언어 추진의 부처 분담과 교육, 언어자료 및 부흥 방향을 설명한다.
 
-[^7]: [국가어 발전법](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — 전국 법규 데이터베이스 전체 조문, 국가어 정의, 평등 원칙, 교육 과정, 통역, 교재, 능력 인증 규정을 포함한다.
+[^7]: [국가언어발전법](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — 전국법규데이터베이스 전조문으로, 국가언어 정의, 평등 원칙, 교육과정, 통역, 교재 및 능력 인증 규정을 포함한다.
 
-[^8]: [National languages development plan](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — 행정원 영어 정책 페이지, 2022–2026년 국가어 전체 발전 계획의 정책 방향과 부처 간 추진 구조를 설명한다.
+[^8]: [국가언어 발전 계획](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — 행정원 영문 정책 페이지로, 2022–2026년 국가언어 종합발전계획의 정책 방향과 부처 간 추진 체계를 설명한다.
 
-[^9]: [Taiwan Sign Language](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — James Tai와 Jane Tsay의 언어학 장, 타이완 수어의 남·북 방언, 수화 중국어, 교육 언어 접촉, 표준화, 청각장애인 커뮤니티 참여를 정리한다.
+[^9]: [대만 수어](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — James Tai와 Jane Tsay의 언어학 장으로, 대만 수어의 남북 방언, 수어중문(手語中文), 교육 언어 접촉, 표준화 및 농인 공동체 참여를 정리한다.
 
-[^10]: [Deaf Education in Taiwan: History, Policies, Practices, and Outcomes](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — Chun-Jung Liu, Hsiu Tan Liu, Jean F. Andrews의 책 장 페이지, 타이완 청각장애인 교육의 역사적 단계, 정책, 교실 방법, 가정/학교 언어 환경을 정리한다.
+[^10]: [대만의 농교육: 역사, 정책, 실천 및 결과](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — Chun-Jung Liu, Hsiu Tan Liu, Jean F. Andrews의 책 장으로, 대만 농교육의 역사 단계, 정책, 수업 방법 및 가정/학교 언어 환경을 정리한다.

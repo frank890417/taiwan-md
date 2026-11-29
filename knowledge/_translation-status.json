@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T08:45:07+08:00",
-    "zhCommitHead": "fd3868b316",
+    "lastUpdated": "2026-11-29T09:26:28+08:00",
+    "zhCommitHead": "e84540fcbc",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,97 +20,97 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1181,
-        "stale": 7,
-        "metadata_stale": 6,
+        "fresh": 1172,
+        "stale": 8,
+        "metadata_stale": 14,
         "missing": 3,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1182,
-        "stale": 7,
-        "metadata_stale": 5,
+        "fresh": 1173,
+        "stale": 8,
+        "metadata_stale": 13,
         "missing": 3,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1181,
-        "stale": 9,
-        "metadata_stale": 4,
+        "fresh": 1172,
+        "stale": 10,
+        "metadata_stale": 12,
         "missing": 3,
         "orphan": 0
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1179,
-        "stale": 10,
-        "metadata_stale": 5,
+        "fresh": 1171,
+        "stale": 11,
+        "metadata_stale": 12,
         "missing": 3,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1197,
-        "fresh": 1183,
-        "stale": 7,
-        "metadata_stale": 4,
+        "fresh": 1175,
+        "stale": 8,
+        "metadata_stale": 11,
         "missing": 3,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1197,
-        "fresh": 1182,
-        "stale": 11,
-        "metadata_stale": 1,
+        "fresh": 1173,
+        "stale": 12,
+        "metadata_stale": 9,
         "missing": 3,
         "orphan": 0
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1179,
-        "stale": 9,
-        "metadata_stale": 6,
+        "fresh": 1171,
+        "stale": 10,
+        "metadata_stale": 13,
         "missing": 3,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1197,
-        "fresh": 1184,
-        "stale": 6,
-        "metadata_stale": 4,
+        "fresh": 1176,
+        "stale": 7,
+        "metadata_stale": 11,
         "missing": 3,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1197,
-        "fresh": 1175,
-        "stale": 13,
-        "metadata_stale": 6,
+        "fresh": 1166,
+        "stale": 14,
+        "metadata_stale": 14,
         "missing": 3,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1185,
-        "stale": 6,
-        "metadata_stale": 3,
+        "fresh": 1176,
+        "stale": 7,
+        "metadata_stale": 11,
         "missing": 3,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1185,
-        "stale": 6,
-        "metadata_stale": 3,
+        "fresh": 1176,
+        "stale": 7,
+        "metadata_stale": 11,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1132,
-        "stale": 27,
-        "metadata_stale": 35,
+        "fresh": 1123,
+        "stale": 28,
+        "metadata_stale": 43,
         "missing": 3,
         "orphan": 0
       }
@@ -52124,8 +52124,8 @@
           "sourceContentHash": "sha256:5f00da1138d0a958",
           "sourceBodyHash": "sha256:3422a46a0cbc8816",
           "translatedAt": "2026-11-29T00:17:31.510400+00:00",
-          "translationLastCommit": "ef4e4a22",
-          "translationLastModified": "2026-10-10T23:03:56+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 23560,
@@ -96576,8 +96576,8 @@
           "sourceContentHash": "sha256:585807acc89b5597",
           "sourceBodyHash": "sha256:f114fc7180bbb45a",
           "translatedAt": "2026-11-29T00:24:36.984342+00:00",
-          "translationLastCommit": "1456fd39",
-          "translationLastModified": "2026-09-26T00:58:57+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 22097,
@@ -114563,8 +114563,8 @@
     },
     "People/陳昇.md": {
       "zh": {
-        "lastCommit": "0f8fae0a",
-        "lastModified": "2026-05-17T18:46:40+08:00",
+        "lastCommit": "963668c4",
+        "lastModified": "2026-11-28T21:32:06+08:00",
         "contentHash": "sha256:62dd044f9d1285a1",
         "bodyHash": "sha256:b39a89251e94292a"
       },
@@ -114582,8 +114582,10 @@
           "footnoteDefs": 6,
           "bytes": 15512,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/bobby-chen-indie-music-pioneer.md",
@@ -114598,8 +114600,10 @@
           "footnoteDefs": 6,
           "bytes": 17633,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/bobby-chen-indie-music-pioneer.md",
@@ -114614,8 +114618,10 @@
           "footnoteDefs": 6,
           "bytes": 17187,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/bobby-chen-indie-music-pioneer.md",
@@ -114630,8 +114636,10 @@
           "footnoteDefs": 6,
           "bytes": 17352,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/bobby-chen-indie-music-pioneer.md",
@@ -114646,8 +114654,10 @@
           "footnoteDefs": 6,
           "bytes": 17265,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/bobby-chen-indie-music-pioneer.md",
@@ -114662,8 +114672,10 @@
           "footnoteDefs": 6,
           "bytes": 21312,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/bobby-chen-indie-music-pioneer.md",
@@ -114678,8 +114690,10 @@
           "footnoteDefs": 6,
           "bytes": 14404,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/bobby-chen-indie-music-pioneer.md",
@@ -114694,8 +114708,10 @@
           "footnoteDefs": 6,
           "bytes": 15277,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/bobby-chen-indie-music-pioneer.md",
@@ -114710,8 +114726,10 @@
           "footnoteDefs": 6,
           "bytes": 32775,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/bobby-chen-indie-music-pioneer.md",
@@ -114726,8 +114744,10 @@
           "footnoteDefs": 6,
           "bytes": 22137,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/bobby-chen-indie-music-pioneer.md",
@@ -114742,8 +114762,10 @@
           "footnoteDefs": 6,
           "bytes": 27487,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/bobby-chen-indie-music-pioneer.md",
@@ -114758,8 +114780,10 @@
           "footnoteDefs": 6,
           "bytes": 15886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -116995,8 +117019,8 @@
     },
     "People/草東沒有派對.md": {
       "zh": {
-        "lastCommit": "ac1d187a",
-        "lastModified": "2026-06-28T09:52:29+08:00",
+        "lastCommit": "5af60752",
+        "lastModified": "2026-11-28T23:46:54+08:00",
         "contentHash": "sha256:62a474db99f7907b",
         "bodyHash": "sha256:df0b89348caf6487"
       },
@@ -117014,8 +117038,10 @@
           "footnoteDefs": 19,
           "bytes": 42393,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/no-party-for-cao-dong.md",
@@ -117030,8 +117056,10 @@
           "footnoteDefs": 19,
           "bytes": 45317,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/no-party-for-cao-dong.md",
@@ -117046,8 +117074,10 @@
           "footnoteDefs": 19,
           "bytes": 43684,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/no-party-for-cao-dong.md",
@@ -117062,8 +117092,10 @@
           "footnoteDefs": 19,
           "bytes": 45547,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/no-party-for-cao-dong.md",
@@ -117078,8 +117110,10 @@
           "footnoteDefs": 19,
           "bytes": 45631,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/no-party-for-cao-dong.md",
@@ -117094,8 +117128,10 @@
           "footnoteDefs": 19,
           "bytes": 54406,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/no-party-for-cao-dong.md",
@@ -117110,8 +117146,10 @@
           "footnoteDefs": 19,
           "bytes": 43064,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/no-party-for-cao-dong.md",
@@ -117126,8 +117164,10 @@
           "footnoteDefs": 19,
           "bytes": 44721,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/no-party-for-cao-dong.md",
@@ -117142,8 +117182,10 @@
           "footnoteDefs": 19,
           "bytes": 86173,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/no-party-for-cao-dong.md",
@@ -117158,8 +117200,10 @@
           "footnoteDefs": 19,
           "bytes": 58608,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/no-party-for-cao-dong.md",
@@ -117174,8 +117218,10 @@
           "footnoteDefs": 19,
           "bytes": 65007,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/no-party-for-cao-dong.md",
@@ -117190,8 +117236,10 @@
           "footnoteDefs": 19,
           "bytes": 45722,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -122709,8 +122757,8 @@
     },
     "People/蕭煌奇.md": {
       "zh": {
-        "lastCommit": "22286539",
-        "lastModified": "2026-11-04T08:33:28+08:00",
+        "lastCommit": "963668c4",
+        "lastModified": "2026-11-28T21:32:06+08:00",
         "contentHash": "sha256:566f9f83e753fc69",
         "bodyHash": "sha256:2a6df4f467257ee5"
       },
@@ -122728,8 +122776,10 @@
           "footnoteDefs": 13,
           "bytes": 12062,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/ricky-hsiao-singer.md",
@@ -122744,8 +122794,10 @@
           "footnoteDefs": 13,
           "bytes": 12496,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/ricky-hsiao-singer.md",
@@ -122760,8 +122812,10 @@
           "footnoteDefs": 13,
           "bytes": 12365,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/ricky-hsiao-singer.md",
@@ -122776,8 +122830,10 @@
           "footnoteDefs": 13,
           "bytes": 13182,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/ricky-hsiao-singer.md",
@@ -122792,8 +122848,10 @@
           "footnoteDefs": 13,
           "bytes": 13402,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/ricky-hsiao-singer.md",
@@ -122808,8 +122866,10 @@
           "footnoteDefs": 13,
           "bytes": 14130,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/ricky-hsiao-singer.md",
@@ -122824,8 +122884,10 @@
           "footnoteDefs": 13,
           "bytes": 11802,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/ricky-hsiao-singer.md",
@@ -122840,8 +122902,10 @@
           "footnoteDefs": 13,
           "bytes": 12593,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/ricky-hsiao-singer.md",
@@ -122856,8 +122920,10 @@
           "footnoteDefs": 13,
           "bytes": 20658,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/ricky-hsiao-singer.md",
@@ -122872,8 +122938,10 @@
           "footnoteDefs": 13,
           "bytes": 16101,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/ricky-hsiao-singer.md",
@@ -122888,8 +122956,10 @@
           "footnoteDefs": 13,
           "bytes": 17485,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/ricky-hsiao-singer.md",
@@ -122904,15 +122974,17 @@
           "footnoteDefs": 13,
           "bytes": 12707,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
     "People/劉德音.md": {
       "zh": {
-        "lastCommit": "0f8fae0a",
-        "lastModified": "2026-05-17T18:46:40+08:00",
+        "lastCommit": "963668c4",
+        "lastModified": "2026-11-28T21:32:06+08:00",
         "contentHash": "sha256:5e90feeafc19360c",
         "bodyHash": "sha256:81e4bcfc4e50e127"
       },
@@ -122930,8 +123002,10 @@
           "footnoteDefs": 10,
           "bytes": 14199,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/mark-liu.md",
@@ -122946,8 +123020,10 @@
           "footnoteDefs": 10,
           "bytes": 16811,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/mark-liu.md",
@@ -122962,8 +123038,10 @@
           "footnoteDefs": 10,
           "bytes": 15053,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/mark-liu.md",
@@ -122978,8 +123056,10 @@
           "footnoteDefs": 10,
           "bytes": 16485,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/mark-liu.md",
@@ -122994,8 +123074,10 @@
           "footnoteDefs": 10,
           "bytes": 16658,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/mark-liu.md",
@@ -123010,8 +123092,10 @@
           "footnoteDefs": 10,
           "bytes": 18210,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/mark-liu.md",
@@ -123026,8 +123110,10 @@
           "footnoteDefs": 10,
           "bytes": 13260,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/mark-liu.md",
@@ -123042,8 +123128,10 @@
           "footnoteDefs": 10,
           "bytes": 15734,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/mark-liu.md",
@@ -123058,8 +123146,10 @@
           "footnoteDefs": 10,
           "bytes": 36620,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/mark-liu.md",
@@ -123074,8 +123164,10 @@
           "footnoteDefs": 10,
           "bytes": 20829,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/mark-liu.md",
@@ -123090,8 +123182,10 @@
           "footnoteDefs": 10,
           "bytes": 24364,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/mark-liu.md",
@@ -123106,8 +123200,10 @@
           "footnoteDefs": 10,
           "bytes": 16159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -127455,8 +127551,8 @@
     },
     "People/郭泓志.md": {
       "zh": {
-        "lastCommit": "0f8fae0a",
-        "lastModified": "2026-05-17T18:46:40+08:00",
+        "lastCommit": "963668c4",
+        "lastModified": "2026-11-28T21:32:06+08:00",
         "contentHash": "sha256:e02695ed5dc8f6ea",
         "bodyHash": "sha256:adcefdbac44146e6"
       },
@@ -127474,8 +127570,10 @@
           "footnoteDefs": 5,
           "bytes": 16192,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127490,8 +127588,10 @@
           "footnoteDefs": 5,
           "bytes": 19423,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127506,8 +127606,10 @@
           "footnoteDefs": 5,
           "bytes": 18044,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127522,8 +127624,10 @@
           "footnoteDefs": 5,
           "bytes": 18512,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127538,8 +127642,10 @@
           "footnoteDefs": 5,
           "bytes": 19550,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127554,8 +127660,10 @@
           "footnoteDefs": 5,
           "bytes": 22016,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127570,8 +127678,10 @@
           "footnoteDefs": 5,
           "bytes": 13892,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127586,8 +127696,10 @@
           "footnoteDefs": 5,
           "bytes": 16736,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127602,8 +127714,10 @@
           "footnoteDefs": 5,
           "bytes": 36083,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127618,8 +127732,10 @@
           "footnoteDefs": 5,
           "bytes": 24554,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127634,8 +127750,10 @@
           "footnoteDefs": 5,
           "bytes": 26543,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md",
@@ -127650,8 +127768,10 @@
           "footnoteDefs": 5,
           "bytes": 15855,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -133333,8 +133453,8 @@
     },
     "People/蔡阿嘎.md": {
       "zh": {
-        "lastCommit": "22286539",
-        "lastModified": "2026-11-04T08:33:28+08:00",
+        "lastCommit": "5af60752",
+        "lastModified": "2026-11-28T23:46:54+08:00",
         "contentHash": "sha256:2fc7b754782e2c72",
         "bodyHash": "sha256:3835f3eeb33c205d"
       },
@@ -133352,8 +133472,10 @@
           "footnoteDefs": 13,
           "bytes": 11985,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/tsai-a-ga-youtuber.md",
@@ -133368,8 +133490,10 @@
           "footnoteDefs": 13,
           "bytes": 13825,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/tsai-a-ga-youtuber.md",
@@ -133384,8 +133508,10 @@
           "footnoteDefs": 13,
           "bytes": 12572,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/tsai-a-ga-youtuber.md",
@@ -133400,8 +133526,10 @@
           "footnoteDefs": 13,
           "bytes": 13750,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/tsai-a-ga-youtuber.md",
@@ -133416,8 +133544,10 @@
           "footnoteDefs": 13,
           "bytes": 13940,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/tsai-a-ga-youtuber.md",
@@ -133432,8 +133562,10 @@
           "footnoteDefs": 13,
           "bytes": 16181,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/tsai-a-ga-youtuber.md",
@@ -133448,8 +133580,10 @@
           "footnoteDefs": 13,
           "bytes": 13108,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/tsai-a-ga-youtuber.md",
@@ -133464,8 +133598,10 @@
           "footnoteDefs": 13,
           "bytes": 13274,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/tsai-a-ga-youtuber.md",
@@ -133480,8 +133616,10 @@
           "footnoteDefs": 13,
           "bytes": 27977,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/tsai-a-ga-youtuber.md",
@@ -133496,8 +133634,10 @@
           "footnoteDefs": 13,
           "bytes": 16463,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/tsai-a-ga-youtuber.md",
@@ -133512,8 +133652,10 @@
           "footnoteDefs": 13,
           "bytes": 19218,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/tsai-a-ga-youtuber.md",
@@ -133528,8 +133670,10 @@
           "footnoteDefs": 13,
           "bytes": 12950,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -134141,10 +134285,10 @@
     },
     "People/沈葆楨.md": {
       "zh": {
-        "lastCommit": "c715b43d",
-        "lastModified": "2026-08-18T18:52:30+08:00",
-        "contentHash": "sha256:0db6c2a854c9d1f9",
-        "bodyHash": "sha256:619269e5a282feaa"
+        "lastCommit": "5af60752",
+        "lastModified": "2026-11-28T23:46:54+08:00",
+        "contentHash": "sha256:44021d61f9820efb",
+        "bodyHash": "sha256:139bdaad2a6961fb"
       },
       "translations": {
         "en": {
@@ -134160,8 +134304,10 @@
           "footnoteDefs": 16,
           "bytes": 31449,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "ja": {
           "path": "ja/People/shen-pao-chen.md",
@@ -134176,8 +134322,10 @@
           "footnoteDefs": 16,
           "bytes": 29501,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "ko": {
           "path": "ko/People/shen-pao-chen.md",
@@ -134192,8 +134340,10 @@
           "footnoteDefs": 16,
           "bytes": 29157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "es": {
           "path": "es/People/shen-pao-chen.md",
@@ -134208,8 +134358,10 @@
           "footnoteDefs": 16,
           "bytes": 33609,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "fr": {
           "path": "fr/People/shen-pao-chen.md",
@@ -134224,8 +134376,10 @@
           "footnoteDefs": 16,
           "bytes": 36909,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "vi": {
           "path": "vi/People/shen-pao-chen.md",
@@ -134240,8 +134394,10 @@
           "footnoteDefs": 16,
           "bytes": 38628,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "id": {
           "path": "id/People/shen-pao-chen.md",
@@ -134256,8 +134412,10 @@
           "footnoteDefs": 16,
           "bytes": 30380,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "pt": {
           "path": "pt/People/shen-pao-chen.md",
@@ -134272,8 +134430,10 @@
           "footnoteDefs": 16,
           "bytes": 32322,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "hi": {
           "path": "hi/People/shen-pao-chen.md",
@@ -134288,8 +134448,10 @@
           "footnoteDefs": 16,
           "bytes": 67248,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "ar": {
           "path": "ar/People/shen-pao-chen.md",
@@ -134304,8 +134466,10 @@
           "footnoteDefs": 16,
           "bytes": 40653,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "ru": {
           "path": "ru/People/shen-pao-chen.md",
@@ -134320,8 +134484,10 @@
           "footnoteDefs": 16,
           "bytes": 52096,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         },
         "de": {
           "path": "de/People/shen-pao-chen.md",
@@ -134336,8 +134502,10 @@
           "footnoteDefs": 16,
           "bytes": 31807,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+27 -11"
         }
       }
     },
@@ -136163,8 +136331,8 @@
     },
     "People/林宥嘉.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "5af60752",
+        "lastModified": "2026-11-28T23:46:54+08:00",
         "contentHash": "sha256:81084f8c4d60488a",
         "bodyHash": "sha256:e37ed40c36801365"
       },
@@ -136182,8 +136350,10 @@
           "footnoteDefs": 16,
           "bytes": 19809,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/yoga-lin.md",
@@ -136198,8 +136368,10 @@
           "footnoteDefs": 16,
           "bytes": 22636,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/yoga-lin.md",
@@ -136214,8 +136386,10 @@
           "footnoteDefs": 16,
           "bytes": 21655,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/yoga-lin.md",
@@ -136230,8 +136404,10 @@
           "footnoteDefs": 16,
           "bytes": 22152,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/yoga-lin.md",
@@ -136246,8 +136422,10 @@
           "footnoteDefs": 16,
           "bytes": 23032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/yoga-lin.md",
@@ -136262,8 +136440,10 @@
           "footnoteDefs": 16,
           "bytes": 24864,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/yoga-lin.md",
@@ -136278,8 +136458,10 @@
           "footnoteDefs": 16,
           "bytes": 21116,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/yoga-lin.md",
@@ -136294,8 +136476,10 @@
           "footnoteDefs": 16,
           "bytes": 21456,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/yoga-lin.md",
@@ -136310,8 +136494,10 @@
           "footnoteDefs": 16,
           "bytes": 42321,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/yoga-lin.md",
@@ -136326,8 +136512,10 @@
           "footnoteDefs": 16,
           "bytes": 30025,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/yoga-lin.md",
@@ -136342,8 +136530,10 @@
           "footnoteDefs": 16,
           "bytes": 32606,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/yoga-lin.md",
@@ -136358,8 +136548,10 @@
           "footnoteDefs": 16,
           "bytes": 21920,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -162473,8 +162665,8 @@
     },
     "People/莊智淵.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "5af60752",
+        "lastModified": "2026-11-28T23:46:54+08:00",
         "contentHash": "sha256:8f24d65425473ad4",
         "bodyHash": "sha256:1216e697fc7e6c44"
       },
@@ -162492,8 +162684,10 @@
           "footnoteDefs": 9,
           "bytes": 14221,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162508,8 +162702,10 @@
           "footnoteDefs": 9,
           "bytes": 16730,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162524,8 +162720,10 @@
           "footnoteDefs": 9,
           "bytes": 16023,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162540,8 +162738,10 @@
           "footnoteDefs": 9,
           "bytes": 17027,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162556,8 +162756,10 @@
           "footnoteDefs": 9,
           "bytes": 17194,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162572,8 +162774,10 @@
           "footnoteDefs": 9,
           "bytes": 19040,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162588,8 +162792,10 @@
           "footnoteDefs": 9,
           "bytes": 14610,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162604,8 +162810,10 @@
           "footnoteDefs": 9,
           "bytes": 14761,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162620,8 +162828,10 @@
           "footnoteDefs": 9,
           "bytes": 30602,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162636,8 +162846,10 @@
           "footnoteDefs": 9,
           "bytes": 19182,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162652,8 +162864,10 @@
           "footnoteDefs": 9,
           "bytes": 24075,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/chuang-chih-yuan-table-tennis-legend.md",
@@ -162668,8 +162882,10 @@
           "footnoteDefs": 9,
           "bytes": 15028,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -184330,8 +184546,8 @@
           "sourceContentHash": "sha256:1e5370e62033b4b2",
           "sourceBodyHash": "sha256:68c0d956335b9413",
           "translatedAt": "2026-11-28T23:54:27.565839+00:00",
-          "translationLastCommit": "2d064aef",
-          "translationLastModified": "2026-11-03T01:01:53+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 28460,
@@ -195040,8 +195256,8 @@
           "sourceContentHash": "sha256:902179e6f5db87f0",
           "sourceBodyHash": "sha256:0367fe0da1bfd005",
           "translatedAt": "2026-11-29T00:12:05.082479+00:00",
-          "translationLastCommit": "74349bb6",
-          "translationLastModified": "2026-09-24T01:05:06+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 25361,
@@ -195068,20 +195284,18 @@
         "es": {
           "path": "es/History/xiluo-bridge.md",
           "translatedFrom": "History/西螺大橋.md",
-          "sourceCommitSha": "4f3974f86",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:902179e6f5db87f0",
           "sourceBodyHash": "sha256:0367fe0da1bfd005",
-          "translatedAt": "2026-09-21T23:34:04+08:00",
+          "translatedAt": "2026-11-29T00:59:26.026981+00:00",
           "translationLastCommit": "2063e500",
           "translationLastModified": "2026-09-22T02:39:14+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 24845,
+          "bytes": 25169,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/xiluo-bridge.md",
@@ -197490,8 +197704,8 @@
           "sourceContentHash": "sha256:96c0f852ba085365",
           "sourceBodyHash": "sha256:889401675c45d56b",
           "translatedAt": "2026-11-29T00:05:29.806279+00:00",
-          "translationLastCommit": "2d064aef",
-          "translationLastModified": "2026-11-03T01:01:53+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 26385,
@@ -205776,8 +205990,8 @@
           "sourceContentHash": "sha256:2935ce10538c2b78",
           "sourceBodyHash": "sha256:79946e3edca12d9c",
           "translatedAt": "2026-11-29T00:29:36.914821+00:00",
-          "translationLastCommit": "66e8626f",
-          "translationLastModified": "2026-08-09T07:49:34+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 12334,
@@ -212038,8 +212252,8 @@
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
           "translatedAt": "2026-11-28T23:13:31.191050+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 54800,
@@ -212084,20 +212298,18 @@
         "fr": {
           "path": "fr/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-03T16:55:52Z",
+          "translatedAt": "2026-11-29T00:59:29.755028+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 57951,
+          "bytes": 58081,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Geography/penghu-county.md",
@@ -216904,8 +217116,8 @@
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
           "translatedAt": "2026-11-29T00:34:07.166810+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 62723,
@@ -216982,38 +217194,34 @@
         "id": {
           "path": "id/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-22T15:37:41.542322+00:00",
+          "translatedAt": "2026-11-29T00:59:53.833435+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 59374,
+          "bytes": 65309,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-24T03:28:12.266911+00:00",
+          "translatedAt": "2026-11-29T01:10:45.686333+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 61789,
+          "bytes": 65522,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/chiayi-county.md",
@@ -217320,8 +217528,8 @@
           "sourceContentHash": "sha256:373c365c77c6b0b9",
           "sourceBodyHash": "sha256:dc5113e65f4b7030",
           "translatedAt": "2026-11-28T23:50:21.414879+00:00",
-          "translationLastCommit": "81983f80",
-          "translationLastModified": "2026-09-24T20:45:31+08:00",
+          "translationLastCommit": "55991c95",
+          "translationLastModified": "2026-11-29T08:45:08+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 32234,

@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
 lastHumanReview: false
+image: '/article-images/nature/mikado-pheasant-male-taiwan.webp'
+imageCredit: 'pondhawk / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Syrmaticus_mikado_male_Taiwan.jpg'
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Nature/帝雉.md'
-sourceCommitSha: '0b38889d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:585807acc89b5597'
 sourceBodyHash: 'sha256:f114fc7180bbb45a'
-translatedAt: '2026-09-14T09:03:43+08:00'
+translatedAt: '2026-11-29T00:29:40.195578+00:00'
 ---
 
 # 제비: 1,000원 지폐 뒷면의 왕, 더 쉽게 만날수록 한 발 물러서야 하는 이유
