@@ -9,20 +9,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-12T19:57:24+08:00'
+translatedAt: '2026-11-28T23:11:36.516509+00:00'
 ---
 
-> **30 секунд обзор:** В 1888 году ЛЮ Мыньцюань основал Главное управление почты Тайваня в префектуре Тайбэй. В 1895 году почта была включена в японскую колониальную сеть транспорта и телеграфной связи. Сегодня «Чжунхوا Пост» одновременно доставляет письма, управляет сбережениями, продаёт страховку, занимается логистикой и изобретает себя заново в круглосуточных iПочтовых ящиках и передвижных почтовых отделениях. Эта статья хочет сказать: главная функция почты никогда не заключалась только в доставке писем, а в том, чтобы дать возможность удалённому человеку, небольшому вкладу или государственной услуге добраться до конкретного человека по адресу на конверте.
+**Суть за 30 секунд:** В 1888 году Лю Миньчуань основал Генеральное почтовое управление Тайваня в Тайбэйь фучэн. После 1895 года почта была включена в транспортную и телекоммуникационную сеть японской колониальной администрации. Сегодня Чжунхва Пост одновременно доставляет письма, управляет сбережениями, продаёт страховку, занимается логистикой и изобретает себя заново в круглосуточных почтовых ящиках iPost и передвижных почтовых отделениях. Эта статья хочет сказать: главная функция почтового отделения никогда не заключалась лишь в доставке писем, а в том, чтобы дать возможность удалённому человеку, небольшому вкладу или государственной услуге достичь конкретного человека по адресу.
 
-![Вид Тайбэйского почтового отделения, 2019 год.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
+![Внешний вид Тайбэйского почтового отделения, 2019 год.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_Изображение: Solomon203／[страница файла Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
+_Изображение: Solomon203／[файл на Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 
 ## Письмо без адреса
 

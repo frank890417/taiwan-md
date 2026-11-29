@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T17:21:08.531930+00:00'
+translatedAt: '2026-11-28T23:48:30.162226+00:00'
 ---
 
 > **30 секунд обзор:** Линь Ань Тай гу цзо (Lin An Tai Historical House) изначально стоял на улице Сивэй (Sīwéi Lù) в районе Даан (Даан). В 1977 году его снесли из-за расширения Дунхуа Наньлу (Dunhua Nanlu). Прошу он через Аньхэньлу (Anhe Lu) склад, под эстакадой Пэньхуа Западной (Pinghe Xi Lu) и, наконец, в парке Бинцзянь (Bìnhjiāng Gōngyuán), где был собран заново. Здание сохранило часть материальных свидетельств китайских иммигрантов из Аньси (Anxi) и миньского гу цзо (húdié) эпохи Чинг, но также оставило вопрос неполного перенесения исходного ландшафта и быта при переселении.

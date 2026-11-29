@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T12:04:03+08:00'
+translatedAt: '2026-11-29T00:29:08.399654+00:00'
 ---
 
 > **30-секундный обзор:** Железные оконные решетки (tiewenhua) появились в архитектуре Тайваня еще в японский колониальный период, но их производство было прервано из-за сбора металлов во время войны. Популярность они обрели в конце 1960-х — 1970-х годах вместе с ростом жилищного строительства и снабжения сталью. Сочетая функции защиты, освещения и декора, они вынесли на улицы профессии, верования и семейную историю владельцев. Статья прослеживает путь от 48 секций решеток здания Законодательного Юаня в 1958 году до полевых исследований проекта «Лик старого дома» (Lao Wu Yan), объясняя, как анонимное изделие из железа стало частью истории повседневной жизни обычных людей.
