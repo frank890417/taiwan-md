@@ -1,31 +1,69 @@
 ---
-title: 'No Party for Cao Dong: doce años desde la calle Caodong de Yangmingshan hasta dos Premios Golden Melody a Mejor Banda'
-description: 'En los Golden Melody 28 de 2017, una banda de cuatro integrantes que había financiado por cuenta propia 2.000 CD derrotó de manera abrumadora a Mayday y se llevó tres premios. Desaparecieron durante siete años, atravesando la muerte de la baterista Fanfan en 2021 en un hotel de cuarentena y dos años de silencio. En 2023 regresaron con The Clod; en los Golden Melody 35 de 2024 obtuvieron la triple corona de Álbum del Año + Mejor Álbum en Mandarín + Mejor Banda, y su mánager recibió los premios en su nombre: «No Party for Cao Dong nunca ha sido solamente las 4 personas que están sobre el escenario».'
+title: 'No Party Grass East: Doce años desde la calle Caodong en Yangmingshan hasta dos premios a Mejor Banda de los Golden Melody Awards'
+description: 'Banda independiente de cuatro integrantes formada en 2012 en la calle Caodong, Yangmingshan, Taipei. En 2016, agotaron en tres días su edición limitada de 2,000 CD hechos a mano de «Chunuer». En 2017, con la canción «Da Feng Chui», vencieron contundentemente a Mayday en la primera ronda, llevándose tres premios Golden Melody. Tras el fallecimiento de la baterista Fanfan en un hotel de cuarentena en 2021, la banda guardó silencio durante casi dos años, regresando en 2023 con «Wahe», dedicada a Fanfan. En 2024, obtuvieron nuevamente tres premios Golden Melody; esa noche, nadie subió al escenario y su representante aceptó los galardones declarando: «No Party Grass East nunca ha sido solo las cuatro personas que están sobre el escenario».'
 date: 2026-04-18
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '音樂與表演'
 tags:
   [
-    'personas',
-    'No Party for Cao Dong',
+    'Personajes',
+    'No Party Grass East',
     'Wudu',
     'Fanfan',
     'Tsai Yi-fan',
     'Yang Shih-hsuan',
-    'banda',
-    'Premios Golden Melody',
+    'Banda',
+    'Golden Melody Awards',
     'Mejor Banda',
-    'The Servile',
-    'The Clod',
-    'música independiente',
-    'post-rock',
-    'generación loser',
+    'Chunuer',
+    'Wahe',
+    'Música independiente',
+    'Post-rock',
+    'Generación Loser',
   ]
-readingTime: 18
+subcategory: '音樂與表演'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-22
 lastHumanReview: true
-featured: false
+researchReport: 'reports/research/2026-04/草東沒有派對.md'
+readingTime: 18
+image: '/article-images/people/caodong-the-servile-2016.webp'
+imageCredit: '© 石皮有限公司／草東沒有派對'
+imageLicense: 'Fair use editorial commentary'
+imageSource: 'https://music.apple.com/tw/album/1676735354'
+perspectives:
+  - author: 'songstoryworks（采郁）'
+    text: '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。'
+    dimension: '典故考證（專業樂評人）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'
+  - author: 'ste_ven_1487'
+    text: '貝斯黃世暄是誰 不是楊世暄嗎'
+    dimension: '事實修正（讀者抓錯）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'
+  - author: 'r3dlin'
+    text: '破瓦相合，雖聚而不齊'
+    dimension: '典故擴寫（讀者補充）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'
+  - author: 'tiongkhola'
+    text: '看 AI 寫自己的故事 🤔'
+    dimension: 'AI 書寫質疑 × Tag 當事人'
+    source: 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'
+  - author: 'guangze_zunwang_'
+    text: '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂'
+    dimension: '詩意共鳴（讀者自述情境）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'
+  - author: 'qzop78335'
+    text: '又想聽草東了'
+    dimension: '擴散回饋（聽音意願觸發）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00'
+  - author: 'yang__1211'
+    text: '看不懂最後一段要表達什麼'
+    dimension: '讀者困惑（結尾理解障礙）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'
+  - author: 'ceider_01101'
+    text: '留友聽好音樂😌'
+    dimension: '擴散推薦'
+    source: 'Threads 孢子 #33 留言 2026-04-18 16:39'
 sporeLinks:
   - id: 33
     platform: 'threads'
@@ -36,14 +74,10 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187a'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:62a474db99f7907b'
 sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-06-23T00:40:06+08:00'
-image: '/article-images/people/caodong-the-servile-2016.webp'
-imageCredit: '© 石皮有限公司／草東沒有派對'
-imageLicense: 'Fair use editorial commentary'
-imageSource: 'https://music.apple.com/tw/album/1676735354'
+translatedAt: '2026-11-29T03:25:45.878957+00:00'
 ---
 
 > **Resumen en 30 segundos:** No Party for Cao Dong es una banda independiente de cuatro integrantes formada en 2012 en el “cruce de las calles Jianxian y Caodong”, en Yangmingshan, Taipéi. En 2016 financiaron por cuenta propia 2.000 CD hechos a mano y los vendieron todos en tres días; en la 28.ª edición de los Golden Melody Awards de 2017 ganaron de forma abrumadora, en la primera ronda, Mejor Banda (derrotando a Mayday), Mejor Artista Nuevo y Canción del Año ([〈Simon Says〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA)), con 19, 19 y 18 votos, respectivamente. El 30 de octubre de 2021, la baterista Fanfan (Tsai Yi-fan, de 26 años) murió en un hotel de cuarentena en Taipéi, y la banda entró en casi dos años de silencio. El 20 de mayo de 2023 publicaron su segundo álbum, The Clod: el término “wahé” aparece en las _Memorias históricas_, “Biografías de los eruditos confucianos”, mientras que el sentido extendido de “trozos de teja rota que encajan; aunque se junten, no quedan uniformes” proviene de la anotación de Yan Shigu, de la dinastía Tang, al _Libro de Han_, “Biografía de Li, Lu, Zhu, Liu y Shusun”.[^19] En 2024 ganaron con The Clod la triple corona de la 35.ª edición de los Golden Melody: Álbum del Año + Mejor Álbum en Mandarín + Mejor Banda. La noche de la premiación, la banda estuvo ausente y su mánager declaró al recibir el premio: “No Party for Cao Dong nunca ha sido solamente las 4 personas que están sobre el escenario”. Esta es una historia de doce años cuyo núcleo es **perder, callar, volver; volver a perder, volver a callar, volver de nuevo**.

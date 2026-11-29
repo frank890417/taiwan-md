@@ -1,16 +1,16 @@
 ---
-title: 'Bobby Chen: de Changhua al primer álbum en 1988, treinta años de Nochevieja como tarjeta de presentación'
-description: 'Nacido el 29 de octubre de 1958 en el municipio de Xizhou, condado de Changhua, Bobby Chen es el cantautor de música independiente más singular de Taiwán. En 1988 lanzó su primer álbum en solitario, *Paradise Crowded*, y desde 1994 ha celebrado conciertos de Nochevieja de forma ininterrumpida, convirtiéndose en el ritual anual de la última noche del año en la escena musical taiwanesa. Tras una cirugía por cáncer oral en 2020, regresó al escenario; en 2025, su 31.º concierto de Nochevieja, "Gran Ola", volvió a celebrarse.'
+title: 'Chen Sheng: Partiendo de Changhua, su primer álbum en 1988 y sus treinta años de conciertos de fin de año como su carta de presentación'
+description: 'Cantautor originario de Xizhou, Changhua, que lanzó su primer álbum «El paraíso abarrotado» en 1988, consolidándose en la escena musical taiwanesa con su folk rock y letras poéticas. Desde 1994, ha celebrado conciertos de fin de año durante treinta años consecutivos, manteniendo la filosofía de actuar en el momento emocional adecuado de la canción en lugar de simplemente hacer la cuenta regresiva a medianoche. Tras regresar al escenario después de una cirugía de cáncer oral en 2020, su 31.ª celebración de fin de año «Gran Ola» en 2025 marcó su regreso al canto y la interpretación con instrumentos tras 22 años, convirtiendo la última noche de cada año en un ritual anual insustituible de la música en Taiwán.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Música',
-    'Música independiente',
-    'Cantautor',
-    'Concierto de Nochevieja',
-    'Folk',
-    'Rock',
+    'música',
+    'música independiente',
+    'cantautor',
+    'concierto de fin de año',
+    'folk',
+    'rock',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -18,15 +18,11 @@ featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "從2020年口腔癌術後重返舞台切入——他不是一帆風順的傳奇，是一個連身體都說不、但還是繼續站上跨年舞台的頑固音樂人。"
-#   whats_excluded: "各張專輯的完整曲目列表；與其他藝人合作細節；新格局合唱團時期的完整記錄"
-#   where_it_hedges: "跨年演唱會精確起始年（P0確認為1994，部分媒體說1993，本文採1994）；2020年病情細節以公開資訊為準"
 translatedFrom: 'People/陳昇.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:62dd044f9d1285a1'
 sourceBodyHash: 'sha256:b39a89251e94292a'
-translatedAt: '2026-05-20T05:08:32+08:00'
+translatedAt: '2026-11-29T04:42:16.408190+00:00'
 ---
 
 # Bobby Chen: de Changhua al primer álbum en 1988, treinta años de Nochevieja como tarjeta de presentación
