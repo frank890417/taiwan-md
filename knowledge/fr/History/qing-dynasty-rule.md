@@ -12,17 +12,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-19T00:47:28.063867+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T18:55:59.225190+00:00'
 ---
 
-# Période de domination Qing
+# L'époque de la domination Qing
 
-> **Aperçu en 30 secondes :** En 1683, après l'annexion du régime des Zheng par la dynastie Qing, celle-ci a gouverné Taïwan pendant 212 ans, passant d'une politique restrictive d'interdiction maritime à une gouvernance active d'ouverture commerciale. Le système des préfectures et districts a été établi, la migration massive de populations han a été encouragée, l'économie agricole s'est développée, et des réformes de modernisation ont été entreprises sous la pression extérieure, posant les bases de la formation de la société et de la culture taïwanaises ultérieures.
+> **Aperçu en 30 secondes :** Après l'annexion du régime de Zheng Jing par la dynastie Qing en 1683, celle-ci a régné sur Taïwan pendant 212 ans, passant d'une politique passive d'interdiction maritime à une gouvernance active caractérisée par l'ouverture des ports au commerce. Le système de préfectures et de comtés établi durant cette période, ainsi que les migrations massives de Han, ont façonné les futures divisions administratives et la structure de la société han de Taïwan ; toutefois, l'implication officielle fut limitée durant la première moitié de cette période, l'ordre local s'étant largement auto-organisé à travers la colonisation des terres et les rivalités ethniques. Ce n'est qu'à la fin de cette ère que des réformes de modernisation furent impulsées sous la pression extérieure.
 
-Les 212 ans de domination Qing sur Taïwan (1683-1895) peuvent être grossièrement divisés en trois phases : une période initiale de contrôle passif, une période intermédiaire marquée par la maturation de la société d'immigration, et une période tardive de modernisation forcée sous la pression des menaces extérieures. Cette histoire a établi le modèle d'une société d'immigration à prédominance han et a laissé des traces encore visibles aujourd'hui dans la division administrative et la culture populaire de Taïwan.[^1]
+Les 212 ans de domination Qing sur Taïwan (1683-1895) peuvent être approximativement divisés en trois phases : une phase initiale de contrôle passif, une phase intermédiaire marquée par la maturité de la société d'immigrants, et une phase tardive où la modernisation fut imposée par les pressions des menaces extérieures. Cette période historique a établi la structure d'une société d'immigrants dont le pivot est la population han, et a laissé un héritage de divisions administratives et de culture populaire encore visibles à Taïwan aujourd'hui. [^1]
 
 ## Conquête par Shi Lang et gouvernance initiale
 

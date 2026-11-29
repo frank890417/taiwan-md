@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T03:08:30+08:00",
-    "zhCommitHead": "2fb70ac092",
+    "lastUpdated": "2026-11-30T03:10:42+08:00",
+    "zhCommitHead": "7fa456b6e3",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 5,
         "metadata_stale": 5,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "ja": {
@@ -117598,7 +117598,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:35:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 18269,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/tang-hsin-min.md",
@@ -117639,8 +117652,8 @@
           "sourceContentHash": "sha256:253902eb7f578ed6",
           "sourceBodyHash": "sha256:d91374b4ef135422",
           "translatedAt": "2026-11-29T13:35:57+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7fa456b6",
+          "translationLastModified": "2026-11-30T03:08:30+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 18762,
@@ -124675,8 +124688,8 @@
           "sourceContentHash": "sha256:9a1d3d824f5eb818",
           "sourceBodyHash": "sha256:8653842c92c38043",
           "translatedAt": "2026-11-29T13:35:57+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7fa456b6",
+          "translationLastModified": "2026-11-30T03:08:30+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 23812,
@@ -125876,8 +125889,8 @@
           "sourceContentHash": "sha256:4a03c0006898436c",
           "sourceBodyHash": "sha256:b58b4ce4e2944db1",
           "translatedAt": "2026-11-29T13:35:57+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7fa456b6",
+          "translationLastModified": "2026-11-30T03:08:30+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28271,
