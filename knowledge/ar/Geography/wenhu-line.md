@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-11T05:40:18+08:00'
+translatedAt: '2026-11-29T00:21:05.198420+00:00'
 ---
 
 > **نظرة عامة في 30 ثانية:** خط ونهو اليوم هو الخط البني المألوف لدى سكان تايبيه، لكن سلفه خط موزا مرّ قبل الافتتاح بحرائق، وانفجار إطارات، وشقوق في العتبات، وأزمة ثقة. تتعقب هذه المقالة منذ عام 1996 أول مترو في تايوان، وتتابع كيف أعاد فريق تايواني فهم نظام أجنبي وصيانته بعد انسحاب الشركة المصنعة الأصلية، ليصير في النهاية البنية التحتية التي تنقل الركاب يوميًا عبر المدينة. المحور ليس وسام «أول مترو» الفخري، بل كيف يحول نظام عام المعرفة المتروكة من الفشل إلى القطار التالي.

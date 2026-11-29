@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T10:32:50+08:00'
+translatedAt: '2026-11-29T00:30:54.516438+00:00'
 ---
 
 > **نظرة عامة في 30 ثانية:** ظهرت زخارف النوافذ الحديدية في عمارة تايوان خلال فترة الحكم الياباني، وانقطعت أثناء الحرب بسبب إعادة تدوير المعادن، ثم انتشرت من أواخر الستينيات إلى السبعينيات مع توفر المساكن والصلب. تجمع هذه الزخارف بين وظائف الحماية من السرقة، والإضاءة، والزينة، كما تترك بصمة لمهنة صاحب المنزل ومعتقداته وذكريات عائلته في الشارع. يتناول هذا المقال رحلة تبدأ من الـ 48 نافذة في مجلس تايوان التشريعي عام 1958، وصولاً إلى التوثيق الميداني لـ "وجوه المنازل القديمة" (老屋顏) وحفظ المباني التاريخية في لوكاغانغ، موضحًا كيف يمكن لقطع حديدية مجهولة الهوية أن تصبح تاريخًا للحياة اليومية للناس العاديين.

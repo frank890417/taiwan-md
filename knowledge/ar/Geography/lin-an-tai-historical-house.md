@@ -10,6 +10,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -18,10 +22,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T18:46:09.031377+00:00'
+translatedAt: '2026-11-29T00:02:58.322343+00:00'
 ---
 
 > **ملخص في 30 ثانية:** كان منزل لين آن تاي التاريخي (Lin An-tai Historic House) يقع في شارع سي وي، حي الدان، تايبيه. تم هدمه في عام 1977 بسبب توسيع شارع دون تشاو نان، وبعد نقله عبرعدة مراحل مؤقتة مثل المستودع في شارع أن هيا والجسر الفوقي في شارع بينغ، في النهاية أعيد بناؤه في حديقة بين جيانغ. لقد حفظ هذا الموقع بعض الأدلة المادية المتعلقة بسكن المهاجرين الأنشيين والبيوت المتعددة العائلات من العصر القينغ، لكنه أيضًا ترك خلفه مشكلة عدم القدرة على نقل المشهد الجغرافي والبيئي الأصلي بشكل كامل.

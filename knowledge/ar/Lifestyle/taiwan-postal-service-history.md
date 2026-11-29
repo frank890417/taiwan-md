@@ -9,20 +9,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-11T05:40:18+08:00'
+translatedAt: '2026-11-28T23:02:56.793392+00:00'
 ---
 
-> **نظرة عامة في 30 ثانية:** في عام 1888، أنشأ ليو مينغ تشوان مكتب بريد تايوان العام في مدينة تايبيه فو. بعد عام 1895، دُمج البريد في شبكة المواصلات والاتصالات السلكية واللاسلكية للحكم الاستعماري الياباني. تشونغوا بوست اليوم توصل الرسائل، وتدير الادخار، وتبيع التأمين، وتتولى الخدمات اللوجستية، وتعيد اختراع نفسها في صناديق i البريدية المتاحة 24 ساعة وفي مكاتب البريد المتنقلة. هذه المقالة تريد أن تقول: أهم وظيفة لمكتب البريد لم تكن أبداً مجرد توصيل الرسائل، بل منح شخص بعيد، أو وديعة صغيرة، أو خدمة عامة، فرصة للوصول إلى ذلك الشخص المحدد عند العنوان.
+> **نظرة عامة في 30 ثانية:** في عام 1888، أسس ليو مينغ-تشوان مكتب البريد العام لتايوان في مدينة تايبيه فو. بعد عام 1895، دُمج البريد في شبكة النقل والاتصالات التابعة للحكم الاستعماري الياباني. إن بريد تشونغوا اليوم يوصل الرسائل، ويدير الودائع، ويبيع التأمين، وينفذ الخدمات اللوجستية، ويعيد اختراع نفسه في صناديق البريد i على مدار 24 ساعة وفي مكاتب البريد المتنقلة. ما تريد هذه المقالة قوله هو: إن أهم وظيفة لمكتب البريد لم تكن أبدًا مجرد توصيل الرسائل، بل تمكين شخص بعيد، أو وديعة صغيرة، أو خدمة عامة، من الوصول إلى ذلك الشخص المحدد عند العنوان.
 
-![مظهر مكتب بريد تايبيه، 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
+![واجهة مكتب بريد تايبيه، 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_الصورة: Solomon203／[صفحة ملف ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg)، CC BY-SA 4.0. _
+_الصورة: Solomon203／[صفحة ملف ويكيميديا كومنز](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg)، CC BY-SA 4.0._
 
 ## رسالة بلا رقم باب
 
