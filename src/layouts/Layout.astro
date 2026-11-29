@@ -210,6 +210,11 @@ const appBanner = smartBannerContent(
     ? new URL(Astro.url.pathname, 'https://taiwan.md').href
     : undefined,
 );
+
+// Cloudflare 訪客分析的信標。正式站搬到 Cloudflare Workers 之後，Cloudflare 不會
+// 再自動把它插進頁面（那只對「經過 Cloudflare 回源站」的網域生效），所以改成
+// 建置時寫進版面。token 從環境變數來：沒設就不輸出，fork 不會帶到本站的統計。
+const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
 ---
 
 <!doctype html>
@@ -1399,6 +1404,16 @@ const appBanner = smartBannerContent(
          data-ga-section. 2026-06-14 cross-page rollout. */
     }
     <EventTracker pageType={pageType} />
+    {
+      cfBeaconToken && (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: cfBeaconToken })}
+        />
+      )
+    }
   </body>
 </html>
 

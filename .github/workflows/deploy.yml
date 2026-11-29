@@ -6,6 +6,10 @@ on:
     # iOS App 原始碼不影響網站，只改 App 時不重建（同一個 push 碰到網站檔就照常建）
     paths-ignore:
       - 'apps/**'
+  # 2026-11-29：正式站在 Cloudflare。GitHub Pages 只當冷備份，每天更新一次
+  # （台北 04:30），手動觸發時也會更新。push 的時候不再打包、上傳、部署 GitHub Pages。
+  schedule:
+    - cron: '30 20 * * *'
   workflow_dispatch:
 
 permissions:
@@ -233,6 +237,8 @@ jobs:
           PUBLIC_SUPABASE_URL: ${{ vars.PUBLIC_SUPABASE_URL }}
           PUBLIC_SUPABASE_ANON_KEY: ${{ vars.PUBLIC_SUPABASE_ANON_KEY }}
           PUBLIC_FEEDBACK_PROVIDERS: ${{ vars.PUBLIC_FEEDBACK_PROVIDERS }}
+          # Cloudflare 訪客分析的信標 token（見 Layout.astro）。沒設就不輸出信標。
+          PUBLIC_CF_BEACON_TOKEN: ${{ vars.PUBLIC_CF_BEACON_TOKEN }}
           # Lets prebuild generators (contributors + dashboard stars/forks) call the
           # GitHub API authenticated (5000 req/hr) instead of the 60/hr anonymous cap.
           # Without it, the stats fetch was rate-limited and stars went None → about
@@ -275,12 +281,15 @@ jobs:
       #   - upload-artifact 釘同一個 SHA（v7.0.0）、同名 github-pages、retention 1 天
       # deploy-pages 照舊從 github-pages 這個 artifact 取 artifact.tar。
       # 還原：換回上一版的 upload-pages-artifact@v5 步驟即可。
+      # 下面兩步是給 GitHub Pages 冷備份用的，push 時不跑（見檔頭 schedule 的說明）
       - name: Archive artifact
+        if: github.event_name != 'push'
         run: |
           tar --dereference --hard-dereference --directory ./dist \
             -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git --exclude=.github .
           ls -l "$RUNNER_TEMP/artifact.tar"
       - name: Upload artifact
+        if: github.event_name != 'push'
         uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
         with:
           name: github-pages
@@ -345,7 +354,10 @@ jobs:
         # one for explicit release review (fails on WARN too).
         run: python3 scripts/tools/article-health.py --all --profile=ci-deploy --quiet
 
+  # GitHub Pages 冷備份：只在每天的排程與手動觸發時更新。
+  # 正式站要退回 GitHub Pages 時，這裡有最多一天前的一份。
   deploy:
+    if: github.event_name != 'push'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -373,7 +385,9 @@ jobs:
     # 閘門在 install 階段就死、正式站的字型檢查等於沒跑。build job 用
     # ubuntu-24.04-arm + 同版本 playwright 是綠的（run 41281536831），這裡跟著釘。
     runs-on: ubuntu-24.04
-    needs: deploy
+    # 2026-11-29：正式站是在 build job 裡部署到 Cloudflare 的，所以掛在 build 後面
+    # （原本掛在 GitHub Pages 的 deploy job 後面）。
+    needs: build
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
