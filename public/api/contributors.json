@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:06:17.697Z",
+  "lastUpdated": "2026-11-29T22:06:54.023Z",
   "totals": {
     "contributors": 81,
     "activeWindow": "last 30d"
@@ -7,15 +7,15 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 10916,
+      "commits": 10929,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-11-29 02:35:53 +0800",
+      "lastCommitAt": "2026-11-30 02:36:04 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 1845,
-        "system": 5558,
+        "system": 5566,
         "translation": 2521
       }
     },
@@ -35,14 +35,14 @@
     },
     {
       "login": "tboydar",
-      "commits": 235,
+      "commits": 237,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-11-27 08:44:03 +0800",
+      "lastCommitAt": "2026-11-28 23:46:54 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 132,
+        "content": 134,
         "system": 21,
         "translation": 101
       }
@@ -872,14 +872,14 @@
     },
     {
       "login": "tboydar",
-      "commits": 235,
+      "commits": 237,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-11-27 08:44:03 +0800",
+      "lastCommitAt": "2026-11-28 23:46:54 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 132,
+        "content": 134,
         "system": 21,
         "translation": 101
       }
@@ -930,15 +930,15 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 10916,
+      "commits": 10929,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-11-29 02:35:53 +0800",
+      "lastCommitAt": "2026-11-30 02:36:04 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 1845,
-        "system": 5558,
+        "system": 5566,
         "translation": 2521
       }
     },
@@ -1071,7 +1071,7 @@
       }
     }
   ],
-  "weeklyActive": 5,
+  "weeklyActive": 3,
   "monthlyActive": 7,
   "recentlyJoined": [
     {

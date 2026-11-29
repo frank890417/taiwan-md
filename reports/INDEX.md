@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-11-29 06:07
+last_generated: 2026-11-30 06:07
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,7 +12,7 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-11-29 06:07** · 頂層 \*.md 共 **333** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-11-30 06:07** · 頂層 \*.md 共 **335** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
@@ -46,12 +46,12 @@ type: auto-index
 | `music-media-audit/`             |     4 | 115.5 KB | Music 條目 media audit (json + md)                   |
 | `terminology-trends/`            |     3 | 36.2 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 222.8 KB | —                                                    |
+| `404-monitor/`                   |     2 | 197.3 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
-| `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
+| `fork-census/`                   |     2 | 39.8 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 138.2 KB | —                                                    |
+| `newsroom/`                      |     2 | 138.3 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -202,8 +202,9 @@ type: auto-index
 - `2026-04-17` [cron-schedule-snapshot-2026-04-17](cron-schedule-snapshot-2026-04-17.md)
 - `2026-04-12` [i18n-qa-audit-2026-04-12](i18n-qa-audit-2026-04-12.md)
 
-### audit-routine (35)
+### audit-routine (36)
 
+- `2026-11-29` [routine-audit-2026-11-29](routine-audit-2026-11-29.md) — Routine audit 2026-11-29 (W48)
 - `2026-11-22` [routine-audit-2026-11-22](routine-audit-2026-11-22.md) — Routine audit 2026-11-22 (W47)
 - `2026-10-25` [routine-audit-2026-10-25](routine-audit-2026-10-25.md) — Routine audit 2026-10-25 (W43)
 - `2026-10-18` [routine-audit-2026-10-18](routine-audit-2026-10-18.md) — Routine audit 2026-10-18 (W42)
@@ -268,8 +269,9 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (151)
+### ops (152)
 
+- `2026-11-28` [incremental-build-prep-2026-11-28](incremental-build-prep-2026-11-28.md)
 - `2026-11-25` [threads-x-reach-research-2026-11-25](threads-x-reach-research-2026-11-25.md) — Threads 與 X 上的 Taiwan.md：誰用了它、拿去做什麼
 - `2026-11-19` [cover-image-health-2026-11-19](cover-image-health-2026-11-19.md) — 封面圖與內文視覺健檢（2026-11-19）
 - `2026-11-19` [design-homepage-about-implementation-2026-11-19](design-homepage-about-implementation-2026-11-19.md) — 首頁與「關於」頁進化：實作報告
@@ -430,13 +432,15 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-11 (26 files)
+### 2026-11 (28 files)
 
-- Type breakdown: ops: 17 / plan: 5 / evolution: 2 / analysis: 1 / audit-routine: 1
+- Type breakdown: ops: 18 / plan: 5 / evolution: 2 / audit-routine: 2 / analysis: 1
   - `2026-11-29` [evolution-roadmap-2026-11-29](evolution-roadmap-2026-11-29.md)
+  - `2026-11-29` [routine-audit-2026-11-29](routine-audit-2026-11-29.md)
   - `2026-11-28` [cicd-speed-evaluation-2026-11-28](cicd-speed-evaluation-2026-11-28.md)
   - `2026-11-28` [cloudflare-migration-plan-2026-11-28](cloudflare-migration-plan-2026-11-28.md)
   - `2026-11-28` [election-night-live-plan-2026-11-28](election-night-live-plan-2026-11-28.md)
+  - `2026-11-28` [incremental-build-prep-2026-11-28](incremental-build-prep-2026-11-28.md)
   - `2026-11-25` [threads-x-reach-research-2026-11-25](threads-x-reach-research-2026-11-25.md)
   - `2026-11-22` [routine-audit-2026-11-22](routine-audit-2026-11-22.md)
   - `2026-11-19` [cover-image-health-2026-11-19](cover-image-health-2026-11-19.md)

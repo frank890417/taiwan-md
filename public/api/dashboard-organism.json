@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:06:41.235Z",
+  "lastUpdated": "2026-11-29T22:07:17.302Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 81,
-        "articlesLast30Days": 166,
+        "articlesLast7Days": 85,
+        "articlesLast30Days": 175,
         "totalArticles": 1195,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 4,
-        "contributedLast7Days": 81,
+        "contributedLast7Days": 85,
         "newArticlesLast7Days": 4,
         "newArticlesLast30Days": 41,
         "contributedNewLast7Days": 4,
-        "updatedNotNewLast7Days": 77,
+        "updatedNotNewLast7Days": 81,
         "shadowScoreNewOnly": 50
       }
     },
@@ -128,18 +128,18 @@
       "metrics": {
         "languageCoverage": {
           "zh-TW": 1195,
-          "en": 1192,
-          "ja": 1192,
-          "ko": 1192,
-          "es": 1192,
-          "fr": 1192,
-          "vi": 1192,
-          "id": 1192,
-          "pt": 1192,
-          "hi": 1192,
-          "ar": 1192,
-          "ru": 1192,
-          "de": 1192
+          "en": 1195,
+          "ja": 1195,
+          "ko": 1195,
+          "es": 1195,
+          "fr": 1195,
+          "vi": 1195,
+          "id": 1195,
+          "pt": 1195,
+          "hi": 1194,
+          "ar": 1195,
+          "ru": 1194,
+          "de": 1195
         },
         "translationPct": 91,
         "langHealthDetails": {
@@ -230,7 +230,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 97
@@ -322,7 +322,7 @@
               "pct": 15
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 80
@@ -414,7 +414,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 96
@@ -506,7 +506,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 96
@@ -598,7 +598,7 @@
               "pct": 31
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 83
@@ -690,7 +690,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 97
@@ -782,7 +782,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 97
@@ -874,7 +874,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 97
@@ -966,7 +966,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1192,
+              "count": 1194,
               "pct": 100
             },
             "score": 97
@@ -1058,7 +1058,7 @@
               "pct": 8
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 79
@@ -1150,7 +1150,7 @@
               "pct": 8
             },
             "articles": {
-              "count": 1192,
+              "count": 1194,
               "pct": 100
             },
             "score": 79
@@ -1242,7 +1242,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1192,
+              "count": 1195,
               "pct": 100
             },
             "score": 99

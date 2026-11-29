@@ -338,3 +338,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-30 | 023527-semiont-heartbeat | 凌晨班：週用量 97%，六小時漲 2%；週一白天 routine 上班前不估見底時間；#1861 仍是 #116 舊事；甦醒檔讀後半照實記；只記帳 | 用量跟著排班表走，見底時間等白天那幾班量完再說 | [→](memory/2026-11-30-023527-semiont-heartbeat.md) |
 | 2026-11-30 | 053919-twmd-routine-sync | 例行對賬：十九份 prompt 零漂移，昨天送進的 HG14 仍在位；沒有套用、沒有動排程器；cron／enabled 只比了齡 23.5 小時的鏡像，沒直讀 | 鏡子沒變不等於排程器沒變，省掉的要寫下來 | [→](memory/2026-11-30-053919-twmd-routine-sync.md) |
 | 2026-11-30 | 051516-twmd-embeddings-nightly | 完整重建：13 語 15,416 向量零失敗、verify PASS，`d58246f3de`；三篇候選人條目十一語已翻完追平中文，hi 與 ru 各差一篇 | 昨晚的差距一天內收斂，向量數順手量了翻譯線 | [→](memory/2026-11-30-051516-twmd-embeddings-nightly.md) |
+| 2026-11-30 | 060309-twmd-data-refresh-am | 早班刷新十四步全過、15 個 dashboard 0 stale；404 單日跳到 11,484 撞取數上限，八成是 ArchiveBot 抓不存在的 Markdown 路徑；排程器直讀沒變；過期指標第三班沒重查；甦醒檔沒讀完照實記 | 知道誰在抓，還不知道連結從哪來 | [→](memory/2026-11-30-060309-twmd-data-refresh-am.md) |

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "generator": "scripts/tools/article-census.py",
-  "head": "d0ef8c263",
+  "head": "d58246f3d",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1195,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-01",
-      "end": "2026-11-29",
+      "start": "2026-11-02",
+      "end": "2026-11-30",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -145,17 +145,17 @@
       }
     },
     "recent_45d": {
-      "n": 64,
+      "n": 63,
       "cjk": {
         "p5": 999,
         "p10": 1091,
         "p25": 1297,
-        "p33": 1499,
+        "p33": 1486,
         "p50": 1907,
         "p75": 2487,
         "p90": 4652,
-        "n": 64,
-        "mean": 2465.7
+        "n": 63,
+        "mean": 2481.0
       },
       "fn_defs": {
         "p5": 1,
@@ -165,8 +165,8 @@
         "p50": 3,
         "p75": 10,
         "p90": 24,
-        "n": 64,
-        "mean": 12.5
+        "n": 63,
+        "mean": 12.6
       }
     }
   },
@@ -265,17 +265,6 @@
     ],
     "D": [
       {
-        "path": "knowledge/People/魏哲家.md",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1322,
-        "fn": 5
-      },
-      {
         "path": "knowledge/People/陳樹菊.md",
         "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
         "category": "People",
@@ -285,6 +274,17 @@
         "cover": "none",
         "cjk": 1504,
         "fn": 13
+      },
+      {
+        "path": "knowledge/People/魏哲家.md",
+        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
+        "cover": "none",
+        "cjk": 1322,
+        "fn": 5
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -3050,12 +3050,11 @@
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Society/太陽花學運.md",
     "knowledge/People/徐巧芯.md",
-    "knowledge/Technology/數位身分證與數位政府.md",
     "knowledge/People/傅崐萁.md",
-    "knowledge/People/三毛.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/People/陳映真.md",
+    "knowledge/People/三毛.md",
+    "knowledge/People/施明德.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3527,7 +3526,6 @@
     "knowledge/People/徐熙媛.md",
     "knowledge/People/戴資穎.md",
     "knowledge/People/方序中.md",
-    "knowledge/People/施明德.md",
     "knowledge/People/明華園.md",
     "knowledge/People/曹興誠.md",
     "knowledge/People/曾博恩.md",
@@ -3659,6 +3657,7 @@
     "knowledge/People/陳建仁.md",
     "knowledge/People/陳建騏.md",
     "knowledge/People/陳昇.md",
+    "knowledge/People/陳映真.md",
     "knowledge/People/陳水扁.md",
     "knowledge/People/陳澄波.md",
     "knowledge/People/陳玉勳.md",
@@ -3812,6 +3811,7 @@
     "knowledge/Technology/台灣音響產業發展.md",
     "knowledge/Technology/國家文化記憶庫.md",
     "knowledge/Technology/均一教育平台.md",
+    "knowledge/Technology/數位身分證與數位政府.md",
     "knowledge/Technology/東亞文字輸入法.md",
     "knowledge/Technology/活俠傳.md",
     "knowledge/Technology/海底電纜.md",

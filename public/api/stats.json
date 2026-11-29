@@ -1,12 +1,12 @@
 {
-  "totalArticles": 15525,
+  "totalArticles": 15559,
   "totalCategories": 15,
   "estimatedContributors": 81,
-  "totalTags": 9156,
+  "totalTags": 9189,
   "categories": [
     {
       "name": "people",
-      "count": 3890
+      "count": 3924
     },
     {
       "name": "society",
@@ -96,7 +96,7 @@
     },
     {
       "name": "原住民族",
-      "count": 26
+      "count": 27
     },
     {
       "name": "AI",
@@ -143,44 +143,44 @@
       "count": 20
     },
     {
-      "name": "原住民",
-      "count": 19
+      "name": "TSMC",
+      "count": 20
     }
   ],
   "languageDistribution": {
-    "vi": 1194,
-    "es": 1194,
-    "hi": 1194,
-    "ko": 1194,
-    "en": 1194,
-    "ja": 1194,
-    "de": 1194,
-    "fr": 1194,
-    "ru": 1194,
+    "vi": 1197,
+    "es": 1197,
+    "hi": 1196,
+    "ko": 1197,
+    "en": 1197,
+    "ja": 1197,
+    "de": 1197,
+    "fr": 1197,
+    "ru": 1196,
     "zh-TW": 1197,
-    "id": 1194,
-    "ar": 1194,
-    "pt": 1194
+    "id": 1197,
+    "ar": 1197,
+    "pt": 1197
   },
-  "lastUpdated": "2026-11-28T22:06:18.632Z",
+  "lastUpdated": "2026-11-29T22:06:53.051Z",
   "stars": 1255,
   "forks": 191,
   "zhPages": 1195,
   "languagePages": {
     "zh-TW": 1195,
-    "en": 1194,
-    "ja": 1194,
-    "ko": 1194,
-    "es": 1194,
-    "fr": 1194,
-    "vi": 1194,
-    "id": 1194,
-    "pt": 1194,
-    "hi": 1194,
-    "ar": 1194,
-    "ru": 1194,
-    "de": 1194
+    "en": 1197,
+    "ja": 1197,
+    "ko": 1197,
+    "es": 1197,
+    "fr": 1197,
+    "vi": 1197,
+    "id": 1197,
+    "pt": 1197,
+    "hi": 1196,
+    "ar": 1197,
+    "ru": 1196,
+    "de": 1197
   },
-  "enPages": 1194,
+  "enPages": 1197,
   "totalPages": 1195
 }

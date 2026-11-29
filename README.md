@@ -98,26 +98,26 @@ a human — that boundary is the design, not a limitation. The full contract is
 | ------------------------------ | ----- |
 | 📄 Total articles (zh-TW SSOT) | 1195  |
 | 🇹🇼 Chinese (zh-TW)             | 1195  |
-| 🇺🇸 English (en)                | 1194  |
-| 🇯🇵 日本語 (ja)                 | 1194  |
-| 🇰🇷 한국어 (ko)                 | 1194  |
-| 🇪🇸 Español (es)                | 1194  |
-| 🇫🇷 Français (fr)               | 1194  |
-| 🇻🇳 Tiếng Việt (vi)             | 1194  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1194  |
-| 🇵🇹 Português (pt)              | 1194  |
-| 🇮🇳 हिन्दी (hi)                 | 1194  |
-| 🇸🇦 العربية (ar)                | 1194  |
-| 🇷🇺 Русский (ru)                | 1194  |
-| 🌐 Deutsch (de)                | 1194  |
+| 🇺🇸 English (en)                | 1197  |
+| 🇯🇵 日本語 (ja)                 | 1197  |
+| 🇰🇷 한국어 (ko)                 | 1197  |
+| 🇪🇸 Español (es)                | 1197  |
+| 🇫🇷 Français (fr)               | 1197  |
+| 🇻🇳 Tiếng Việt (vi)             | 1197  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1197  |
+| 🇵🇹 Português (pt)              | 1197  |
+| 🇮🇳 हिन्दी (hi)                 | 1196  |
+| 🇸🇦 العربية (ar)                | 1197  |
+| 🇷🇺 Русский (ru)                | 1196  |
+| 🌐 Deutsch (de)                | 1197  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 81    |
 | ⭐ GitHub Stars                | 1255  |
 | 🍴 Forks                       | 191   |
-| 📅 Articles last 7 days        | 81    |
-| 📅 Articles last 30 days       | 166   |
+| 📅 Articles last 7 days        | 85    |
+| 📅 Articles last 30 days       | 175   |
 
 <!-- STATS:END -->
 

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T22:07:31.791Z",
+  "lastUpdated": "2026-11-29T22:08:31.441Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 3,
@@ -23,7 +23,7 @@
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 698 天）、nhi-coverage（年資料，期間到 2024-12-31，已 698 天）、rd-gdp（年資料，期間到 2024-12-31，已 698 天）、ghg-emissions（年資料，期間到 2024-12-31，已 698 天）、museums（年資料，期間到 2024-12-31，已 698 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 699 天）、nhi-coverage（年資料，期間到 2024-12-31，已 699 天）、rd-gdp（年資料，期間到 2024-12-31，已 699 天）、ghg-emissions（年資料，期間到 2024-12-31，已 699 天）、museums（年資料，期間到 2024-12-31，已 699 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
