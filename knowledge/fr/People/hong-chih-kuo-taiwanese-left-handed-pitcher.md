@@ -1,24 +1,20 @@
 ---
-title: 'Hong-Chih Kuo : premier coup de circuit et premier All-Star Game en MLB pour Taïwan, son coude disait non mais il continuait à lancer'
-description: "Né le 23 juillet 1981, Hong-Chih Kuo est le quatrième joueur de baseball taïwanais à atteindre la MLB et le premier joueur de l'histoire de Taïwan à frapper un coup de circuit en Ligues majeures ainsi qu'à être sélectionné au All-Star Game de la MLB. Il a joué un rôle clé comme lanceur gaucher de relève pour les Los Angeles Dodgers, affichant une ERA de 1,20 en 2010, mais les blessures ont à plusieurs reprises forcé son coude à s'arrêter — et chaque fois, il est revenu."
+title: 'Kuo Hong-chih : le premier Taïwanais à frapper un home run et à participer au All-Star Game de la MLB, malgré les blessures au coude'
+description: "Ce lanceur gaucher originaire de Tainan a rejoint la MLB en 2005 avec les Dodgers de Los Angeles, devenant le quatrième joueur taïwanais à évoluer dans la Ligue majeure. En 2010, il a réalisé une saison exceptionnelle avec une ERA de 1,20, établissant un record de la MLB en enchaînant 36 retraits sur des batteurs gauchers sans accorder de coup sûr. Il est entré dans l'histoire comme le premier Taïwanais sélectionné pour le All-Star Game de la MLB et le premier à frapper un home run dans la ligue. Malgré cinq opérations au coude au cours de sa carrière, il est toujours revenu après chaque chirurgie. Depuis sa retraite, il se consacre à l'enseignement du baseball, transformant son expérience des blessures en une véritable carte de prévention pour les jeunes lanceurs."
 date: 2026-03-19
 category: 'People'
-tags: ['Sport', 'Baseball', 'MLB', 'Dodgers', 'Lanceur gaucher']
+tags: ['sport', 'baseball', 'MLB', 'Dodgers', 'lanceur gaucher']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "從傷病和里程碑的對立切入——他不是一帆風順的英雄，他是一個手肘一再說不、卻還是投出台灣第一的選手。"
-#   whats_excluded: "各次手術的醫療細節；回台後各球隊生涯的逐年記錄；個人資產與薪資"
-#   where_it_hedges: "道奇簽約確切年份（部分資料說2001，另有說法不同）；中華職棒選秀年份細節"
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-05-25T21:07:36Z'
+translatedAt: '2026-11-29T04:42:28.136595+00:00'
 ---
 
 # Hong-Chih Kuo : premier coup de circuit et premier All-Star Game en MLB pour Taïwan, son coude disait non mais il continuait à lancer
