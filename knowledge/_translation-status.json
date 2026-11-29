@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T01:54:27+08:00",
-    "zhCommitHead": "ec6758c49c",
+    "lastUpdated": "2026-11-30T02:55:10+08:00",
+    "zhCommitHead": "c6e4349880",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,66 +20,66 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1184,
+        "fresh": 1186,
         "stale": 5,
-        "metadata_stale": 6,
-        "missing": 2,
+        "metadata_stale": 5,
+        "missing": 1,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1185,
-        "stale": 7,
+        "fresh": 1188,
+        "stale": 5,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 8,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1197,
-        "fresh": 1187,
-        "stale": 6,
-        "metadata_stale": 4,
+        "fresh": 1189,
+        "stale": 5,
+        "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1197,
-        "fresh": 1182,
+        "fresh": 1184,
         "stale": 12,
-        "metadata_stale": 1,
-        "missing": 2,
+        "metadata_stale": 0,
+        "missing": 1,
         "orphan": 0
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1181,
+        "fresh": 1183,
         "stale": 9,
         "metadata_stale": 5,
-        "missing": 2,
+        "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1197,
-        "fresh": 1185,
+        "fresh": 1187,
         "stale": 6,
         "metadata_stale": 3,
-        "missing": 3,
+        "missing": 1,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 6,
         "metadata_stale": 2,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1187,
+        "fresh": 1189,
         "stale": 5,
         "metadata_stale": 2,
-        "missing": 3,
+        "missing": 1,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1132,
+        "fresh": 1134,
         "stale": 27,
         "metadata_stale": 35,
-        "missing": 3,
+        "missing": 1,
         "orphan": 0
       }
     },
@@ -52102,20 +52102,18 @@
         "en": {
           "path": "en/Lifestyle/taiwan-postal-service-history.md",
           "translatedFrom": "Lifestyle/台灣郵政.md",
-          "sourceCommitSha": "f64069ec0",
-          "sourceContentHash": "sha256:8099a54c43948775",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:5f00da1138d0a958",
           "sourceBodyHash": "sha256:3422a46a0cbc8816",
-          "translatedAt": "2026-09-11T05:08:02+08:00",
+          "translatedAt": "2026-11-29T18:26:10.196846+00:00",
           "translationLastCommit": "ba080405",
           "translationLastModified": "2026-09-11T05:56:17+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 22403,
+          "bytes": 22636,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Lifestyle/taiwan-postal-service-history.md",
@@ -52184,20 +52182,18 @@
         "vi": {
           "path": "vi/Lifestyle/taiwan-postal-service-history.md",
           "translatedFrom": "Lifestyle/台灣郵政.md",
-          "sourceCommitSha": "f64069ec0",
-          "sourceContentHash": "sha256:8099a54c43948775",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:5f00da1138d0a958",
           "sourceBodyHash": "sha256:3422a46a0cbc8816",
-          "translatedAt": "2026-09-15T06:51:28+08:00",
+          "translatedAt": "2026-11-29T13:36:00+08:00",
           "translationLastCommit": "23f8c108",
           "translationLastModified": "2026-10-10T23:30:52+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 28077,
+          "bytes": 29679,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Lifestyle/taiwan-postal-service-history.md",
@@ -117609,10 +117605,36 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:35:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 20528,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:35:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 19255,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -117637,7 +117659,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:36:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 19348,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -117649,7 +117684,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:36:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 27129,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -122997,20 +123045,18 @@
         "fr": {
           "path": "fr/People/mark-liu.md",
           "translatedFrom": "People/劉德音.md",
-          "sourceCommitSha": "0f8fae0a",
+          "sourceCommitSha": "963668c44b",
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
-          "translatedAt": "2026-05-25T21:07:36Z",
+          "translatedAt": "2026-11-29T13:35:59+08:00",
           "translationLastCommit": "425a1d47",
           "translationLastModified": "2026-07-25T10:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 16658,
+          "bytes": 16287,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/mark-liu.md",
@@ -124553,7 +124599,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:35:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 20100,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/huang-hung-cheng.md",
@@ -124562,8 +124621,8 @@
           "sourceContentHash": "sha256:9a1d3d824f5eb818",
           "sourceBodyHash": "sha256:8653842c92c38043",
           "translatedAt": "2026-11-29T13:35:53+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c6e43498",
+          "translationLastModified": "2026-11-30T01:54:28+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 22808,
@@ -124588,7 +124647,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:35:57+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23812,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/huang-hung-cheng.md",
@@ -124607,13 +124679,52 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 28534,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23172,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23071,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -124622,10 +124733,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 34913,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:36:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 24421,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -125672,8 +125809,8 @@
           "sourceContentHash": "sha256:4a03c0006898436c",
           "sourceBodyHash": "sha256:b58b4ce4e2944db1",
           "translatedAt": "2026-11-29T16:02:20.290594+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c6e43498",
+          "translationLastModified": "2026-11-30T01:54:28+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30639,
@@ -125762,19 +125899,58 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-29T13:36:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 27996,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-29T13:36:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 36922,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-29T13:36:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 28283,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -165085,18 +165261,18 @@
         "ja": {
           "path": "ja/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-06-12T00:53:02+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-29T13:35:53+08:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 12733,
+          "footnoteDefs": 14,
+          "bytes": 19209,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/chiayi-turkey-rice.md",
@@ -165133,18 +165309,18 @@
         "fr": {
           "path": "fr/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-06-11T16:39:06Z",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-29T13:35:59+08:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 14725,
+          "footnoteDefs": 14,
+          "bytes": 18524,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Food/chiayi-turkey-rice.md",
@@ -196609,20 +196785,18 @@
         "ja": {
           "path": "ja/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:4e4c9423a96b1316",
-          "sourceBodyHash": "sha256:74eb6966230843b2",
-          "translatedAt": "2026-11-19T00:46:42.188878+00:00",
+          "sourceCommitSha": "c0bd2a3557",
+          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceBodyHash": "sha256:77effd51e1ab1dde",
+          "translatedAt": "2026-11-29T18:54:47.872876+00:00",
           "translationLastCommit": "bfc0a629",
           "translationLastModified": "2026-11-19T09:15:06+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12458,
+          "bytes": 12616,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/qing-dynasty-rule.md",
