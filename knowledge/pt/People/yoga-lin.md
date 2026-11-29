@@ -1,16 +1,17 @@
 ---
-title: 'Yoga Lin: Dos 25 pontos perfeitos de 〈Creep〉 aos 17 anos aceitando que não precisa ser perfeito'
-description: 'Em 6 de julho de 2007, o jovem Yoga Lin conquistou a pontuação máxima de 25 em 《Super Star》 com 〈Creep〉. Após três tentativas fracassadas no prêmio de canções mais vendidas e seis anos paralisado pelo síndrome do intestino irritável a partir de 2018, ele disse: "Eu era muito exigente no passado, sempre querendo dar o meu melhor." Em 17 anos, aprendeu que não é preciso correr atrás da perfeição.'
+title: "Yoga Lin: De um 'Creep' com nota máxima de 25, aos 17 anos admitindo que não precisa da perfeição"
+description: 'Campeão da primeira temporada do ''Super Star Avenue'', em 2007, aos 20 anos, ele ressurgiu após uma derrota e conquistou a nota máxima de 25 com ''Creep'' do Radiohead. Com músicas como ''Lying'' e ''Wasting Love'', definiu uma geração inteira de baladas sentimentais do Mandopop, embora tenha tentado conquistar o prêmio de Melhor Cantor três vezes sem sucesso. A partir de 2018, foi forçado a parar devido à síndrome do intestino irritável, levando oito anos para lançar seu próximo álbum; em 2024, no projeto ''Wang Love, Lord'', ele atuou como um dos quatro produtores, admitindo que "no passado eu era muito exigente e sempre queria entregar a melhor performance possível", e passou a considerar a saúde do sono de seus parceiros em suas decisões — algo que levou 17 anos para aprender: não correr atrás da perfeição.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'Pessoa',
+    'Personalidade',
     'Yoga Lin',
-    'Super Star',
-    'Música Pop Mandarim',
-    'Prêmio de Canções Mais Vendidas',
-    'Love Lord',
+    'Yoga Lin',
+    'Super Star Avenue',
+    'Música Pop Chinesa',
+    'Golden Melody Awards',
+    'Wang Love Lord',
     'Cantor',
     'Produtor',
     'Pingtung',
@@ -25,10 +26,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林宥嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: '2026-09-18T00:53:08+08:00'
+translatedAt: '2026-11-29T05:31:04.788033+00:00'
 ---
 
 > **Resumo em 30 segundos:**
