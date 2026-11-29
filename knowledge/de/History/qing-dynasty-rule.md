@@ -12,17 +12,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-18T23:04:59.039928+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:34:27.976578+00:00'
 ---
 
-# Die Qing-Regierungszeit
+# Die Qing-Herrschaft
 
-> **30-Sekunden-Zusammenfassung:** Nach der Eroberung des Ming-Cheng-Regimes durch die Qing im Jahr 1683 regierten diese über Taiwan für 212 Jahre. Diese Zeit war geprägt vom Wandel von einer passiven Seeschließung hin zu aktiver Handelsförderung. Die Etablierung eines Bezirksverwaltungssystems, die massive Einwanderung der Han-Bevölkerung und die Entwicklung der Landwirtschaft bildeten die Grundlage für die spätere gesellschaftliche Kultur Taiwans unter externem Druck moderner Reformen.
+> **30-Sekunden-Überblick:** Nach der Annexion des Ming-Zheng-Regimes durch die Qing-Dynastie im Jahr 1683 regierten sie Taiwan für 212 Jahre. In dieser Zeit vollzog sich ein Wandel von einer passiven Politik der Seeblockaden hin zu einer aktiven Verwaltung mit der Öffnung von Häfen für den Handel. Das in dieser Ära etablierte System der Präfekturen und Landkreise sowie die großflächige Migration von Han-Chinesen legten den Grundstein für die spätere Verwaltungsgliederung und die soziale Struktur der Han-Gesellschaft in Taiwan. In der Früh- und Mittelphase war das offizielle Engagement jedoch begrenzt; die lokale Ordnung bildete sich größtenteils durch Landerschließung und ethnische Konkurrenz selbst heraus, während Modernisierungsreformen erst in der Spätphase unter externem Druck vorangetrieben wurden.
 
-Die 212 Jahre der Qing-Herrschaft in Taiwan (1683–1895) lassen sich grob in drei Phasen einteilen: die frühe Phase der passiven Kontrolle, die mittlere Phase der Reifung der Einwandererszene und die späte Phase der erzwungenen Modernisierung unter externem Druck. Diese Epoche etablierte eine durch Han-Bevölkerung dominierte Migrationsgesellschaft und hinterließ die bis heute sichtbaren administrativen Strukturen und Volkskulturen Taiwans.[^1]
+Die 212 Jahre der Qing-Herrschaft über Taiwan (1683–1895) lassen sich grob in drei Phasen unterteilen: die Frühphase der passiven Kontrolle, die Mittelphase mit einer gereiften Migrationsgesellschaft und die Spätphase, in der eine Modernisierung infolge externen Drucks erzwungen wurde. Diese historische Periode festigte das Gefüge einer Migrationsgesellschaft mit Han-Chinesen als Hauptakteur und hinterließ die Verwaltungsgliederung sowie die Volkskultur, die in Taiwan bis heute sichtbar sind. [^1]
 
 ## Shi Langs Plattform und die frühe Verwaltung
 
