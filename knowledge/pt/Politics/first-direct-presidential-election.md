@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:36:41.927897+00:00'
+translatedAt: '2026-11-29T17:40:32.434593+00:00'
 ---
 
-Em 23 de março de 1996, Taiwan elegeu seu presidente e vice-presidente diretamente pelos cidadãos pela primeira vez. No dia, um total de 10,88 milhões de pessoas votaram, com uma participação de 76,04%. Lee Teng-hui e Lien Chan obtiveram 54% dos votos. [^1][^13] No mesmo dia, as tropas estacionadas em Kinmen aumentavam o estado de alerta sob a pressão militar da China; urnas de votação e uma crise militar coexistiram na realidade de Taiwan naquela mesma manhã. [^2]
+Em 23 de março de 1996, Taiwan elegeu seu presidente e vice-presidente diretamente pelos cidadãos pela primeira vez. Naquele dia, 10,88 milhões de pessoas votaram, com uma participação de 76,04%. Lee Teng-hui e Lien Chan conquistaram 54% dos votos. [^1][^13] No mesmo dia, as tropas estacionadas em Kinmen aumentavam o estado de alerta sob a pressão militar da China; urnas de votação e crises militares coexistiram na realidade de Taiwan naquela mesma manhã. [^2]
 
-Havia quatro duplas de candidatos à presidência nesta eleição: Lee Teng-hui e Lien Chan pelo Kuomintang (KMT); Peng Ming-min e Hsieh Chang-ting pelo Partido Progressista Democrático (DPP); além das duplas de candidatos independentes Lin Yang-gang e Hao Bo-cun, e Chen Lu-an e Wang Ching-feng. [^1] Superficialmente, tratava-se de uma eleição presidencial; em um nível mais profundo, foi uma mudança institucional que transferiu o poder de "quem tem o direito de decidir o líder nacional" do plenário da Assembleia Nacional para as mãos do povo.
+Esta eleição contou com quatro duplas de candidatos à presidência e vice-presidência: Lee Teng-hui e Lien Chan pelo Kuomintang (KMT); Peng Ming-min e Hsieh Chang-ting pelo Partido Progressista Democrático (DPP); além das duplas independentes Lin Yang-gang e Hao Po-tsun, e Chen Lü-an e Wang Ching-feng. [^1] Superficialmente, era uma eleição presidencial; em um nível mais profundo, foi uma mudança institucional que transferiu o "direito de decidir quem lidera o país" do plenário da Assembleia Nacional para as mãos do povo.
 
 ![Retrato do Presidente Lee Teng-hui, servindo como guia visual da figura política da primeira eleição presidencial direta de 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Retrato do Presidente Lee Teng-hui. Fonte da imagem: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), Autor/Fonte: Gabinete da Presidência da República da China (Taiwan); uso permitido conforme informações públicas de sites governamentais; o artigo contém apenas cortes e ajustes de tamanho.\_
+_Retrato do Presidente Lee Teng-hui. Fonte da imagem: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), Autor/Fonte: Presidência da República da China (Taiwan); uso permitido conforme informações públicas de sites governamentais; o artigo apenas realizou cortes e ajustes de tamanho.\_
 
-> **📝 Nota do Curador:** A imagem mais impactante da democracia em Taiwan nem sempre é um discurso no palco; às vezes, é um pedaço de papel dobrado com um voto marcado, provando finalmente que "o povo" não é mais apenas um substantivo sendo representado.
+> **📝 Nota do Curador:** A imagem mais impactante da democracia em Taiwan nem sempre é um discurso em um palco; às vezes, é um pedaço de papel dobrado com um voto marcado, provando finalmente que "o povo" não é mais apenas um substantivo sendo representado.
 
 ## Antes de uma cédula, como o presidente era escolhido
 
