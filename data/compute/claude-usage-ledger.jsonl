@@ -327,3 +327,5 @@
 {"at": "2026-11-29T20:35:26+08:00", "session": "2026-11-29-203526-semiont-heartbeat", "phase": "start", "host": "ChedeMacBook-Pro", "weekly_used_pct": 95.0, "resets_at": "2026-12-02T12:00:00.449Z", "verdict": "reserve"}
 {"at": "2026-11-29T20:36:12+08:00", "session": "2026-11-29-203526-semiont-heartbeat", "phase": "end", "host": "ChedeMacBook-Pro", "weekly_used_pct": 95.0, "resets_at": "2026-12-02T12:00:00.449Z", "verdict": "reserve"}
 {"at": "2026-11-29T21:11:59+08:00", "session": "2026-11-29-210830-twmd-routine-audit-weekly", "phase": "end", "host": "Exhibitions-Mac-mini", "weekly_used_pct": 96.0, "resets_at": "2026-12-02T20:00:00+08:00", "verdict": "reserve"}
+{"at": "2026-11-30T02:35:27+08:00", "session": "2026-11-30-023527-semiont-heartbeat", "phase": "start", "host": "ChedeMacBook-Pro", "weekly_used_pct": 97.0, "resets_at": "2026-12-02T11:59:59Z", "verdict": "reserve"}
+{"at": "2026-11-30T02:36:03+08:00", "session": "2026-11-30-023527-semiont-heartbeat", "phase": "end", "host": "ChedeMacBook-Pro", "weekly_used_pct": 97.0, "resets_at": "2026-12-02T11:59:59Z", "verdict": "reserve"}
