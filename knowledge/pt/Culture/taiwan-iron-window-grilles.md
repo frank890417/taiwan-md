@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T10:32:48+08:00'
+translatedAt: '2026-11-28T23:10:53.619028+00:00'
 ---
 
 > **Resumo em 30 segundos:** As grades de ferro (tiechuanghua) já apareciam na arquitetura de Taiwan durante o período colonial japonês, mas foram interrompidas pela reciclagem de metais durante a guerra. Elas se popularizaram entre o final da década de 1960 e a de 1970, acompanhando o aumento das residências e do suprimento de aço. Além de funções de segurança, iluminação e decoração, elas registram as profissões, crenças e memórias familiares dos moradores nas ruas. Este artigo percorre desde as 48 grades do Legislativo de Taiwan em 1958 até os registros de campo de Lao Wu Yan (老屋顏), a preservação de casas antigas em Lukang e a compreensão da tensão entre conservação e uso.

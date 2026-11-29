@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-06T04:48:14.265900+00:00'
+translatedAt: '2026-11-28T23:12:14.215184+00:00'
 ---
 
 **Visão geral de 30 segundos:** Em 1997, a orquídea-borboleta de Taiwan começou a registrar desempenho de exportação; em 2011, o valor de exportação oficial já havia subido de US$ 3,533 mil para US$ 98,474 mil, mas esse caminho não é tão simples quanto colher as flores e enviá-las. Taiwan conectou melhoramento genético, cultura de tecidos, gestão de estufas, quarentena, transporte marítimo, forçamento de floração no exterior e direitos de variedade em uma única cadeia de suprimentos, transformando uma planta que exige cuidados em um produto agrícola que pode ser transferido entre países.

@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-19T19:53:28+08:00'
+translatedAt: '2026-11-29T00:19:42.686377+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Criadas em 1930 e inauguradas em 1935, as Oficinas de Taipé eram responsáveis pela manutenção, montagem e conservação do material circulante das ferrovias de Taiwan. Após 2012, os trens partiram, mas esta área industrial de quase 17 hectares não desapareceu com eles. Em 2015, todo o conjunto foi designado monumento nacional; em 2025, o Museu Nacional Ferroviário abriu a sua primeira fase. O que se vê aqui não são apenas trens antigos, mas como os galpões, as ferramentas, os balneários e a técnica do trabalho preservam em conjunto a memória do movimento de uma ilha.
+> **Resumo em 30 segundos:** Criada em 1930 e inaugurada em 1935, a Oficina de Taipé foi responsável pela manutenção, montagem e conservação dos veículos ferroviários de Taiwan. Após 2012, os comboios partiram, mas este complexo industrial de quase 17 hectares não desapareceu com eles. Em 2015, toda a área foi designada como Monumento Nacional e, em 2025, abriu a sua primeira fase como Museu Nacional Ferroviário. O que se vê aqui não são apenas comboios antigos, mas sim como as oficinas, ferramentas, casas de banho e técnicas laborais preservam, em conjunto, a memória da mobilidade de uma ilha.
 
-1930, as Oficinas Ferroviárias de Taipé iniciaram a construção na zona de Songshan. 1935, entraram oficialmente em operação. Não era uma arquitetura pensada para o público, mas uma fábrica existente para que os trens regressassem pontualmente aos trilhos. Na época, o complexo tinha como núcleo a manutenção, montagem, conservação e reparação, tornando-se mais tarde uma das maiores e mais antigas oficinas de reparação de material circulante ferroviário ainda existentes em Taiwan. [^1]
+Em 1930, as obras da Oficina Ferroviária de Taipé começaram na zona de Songshan. Em 1935, entrou oficialmente em funcionamento. Não era um edifício concebido para o público, mas sim uma fábrica que existia para garantir que os comboios voltassem aos carris pontualmente. Na época, o núcleo da área industrial centrava-se na manutenção, montagem, conservação e reparação, tornando-se mais tarde uma das oficinas de reparação de veículos ferroviários com maior escala e história ainda existentes em Taiwan. [^1]
 
-Após 2012, as Oficinas de Taipé retiraram-se progressivamente da sua missão original; a página histórica oficial em inglês regista a conclusão da mudança no final de 2013. Investigadores enquadram esta mudança no contexto da modernização da TRA e da entrada em operação da Base de Material Circulante de Fugang. [^2] Os trens partiram, deixando para trás uma área industrial de quase 17 hectares, e as marcas de décadas de trabalho: desgaste, manchas de óleo, trilhos, máquinas e instalações de vida quotidiana. [^3]
+Após 2012, a Oficina de Taipé retirou-se gradualmente das suas funções originais; o registo histórico oficial em inglês indica que a mudança foi concluída no final de 2013. Os investigadores interpretam esta mudança no contexto da modernização da Taiwan Railway e da inauguração da Base de Veículos de Fugen. [^2] Os comboios partiram, deixando para trás um complexo industrial de quase 17 hectares, bem como o desgaste, as manchas de óleo, os carris, o maquinário e as instalações de apoio à vida deixados por décadas de trabalho. [^3]
 
-> 📝 **Nota do curador:** Num museu de trens, o que mais salta à vista é a locomotiva; o que mais facilmente se esquece são as pessoas que a faziam funcionar. As Oficinas de Taipé invertem a ordem do olhar: primeiro vê-se a oficina, depois compreende-se o trem.
+> 📝 **Nota do Curador:** Num museu ferroviário, o que é mais fácil de ver são as locomotivas; o que é mais fácil de esquecer são as pessoas que permitiam que essas locomotivas funcionassem. A Oficina de Taipé inverte a ordem de observação: primeiro vê-se a oficina, para depois compreender o comboio.
 
 ## Não é colocar o trem numa vitrina
 
