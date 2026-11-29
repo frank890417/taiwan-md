@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef5'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-19T23:44:15+08:00'
+translatedAt: '2026-11-29T00:14:39.779810+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada sore 23 Agustus 1958, ratusan meriam menembak Kinmen secara bersamaan, gelombang pertama selama 85 menit saja sudah menjatuhkan lebih dari 30.000 granat. Setelah 44 hari pertempuran artileri intensif, Kinmen tidak kembali ke kedamaian sehari-hari, melainkan memasuki pola "satu hari tembak, dua hari tidak" yang berlanjut hingga 1979. Memahami 823 tidak bisa hanya melihat siapa yang mempertahankan pulau. Harus juga melihat bagaimana pulau berukuran kurang dari 150 kilometer persegi memungkinkan strategi militer, pengungsian warga, dan preservasi medan perang kemudian tumpang tindih dalam satu ruang hidup yang sama.
+> **Ringkasan 30 Detik:** Pada sore hari 23 Agustus 1958, ratusan meriam menembak secara bersamaan ke Kinmen, gelombang pertama selama 85 menit menjatuhkan lebih dari tiga puluh ribu granat. Empat puluh empat hari perang artileri intensif kemudian, Kinmen tidak kembali ke kehidupan damai, melainkan memasuki pola tembak menyelang "hari ganjil tembak, hari genap tidak tembak", yang baru berhenti pada 1979. Memahami 823 tidak hanya soal siapa yang mempertahankan pulau. Juga soal bagaimana sebuah pulau berukuran kurang dari 150 kilometer persegi, membuat strategi militer, pengungsian warga, dan pelestarian medan perang kemudian bertumpuk dalam satu ruang hidup yang sama.
 
-Pada 23 Agustus 1958 pukul 17.30, Kepulauan Kinmen besar-kecil serta Dadan dan Erdan diserang granat secara masif. Gelombang pertama berlangsung 85 menit, granat melebihi 30.000 butir. Mayor Jenderal Ji Xingwen, Wakil Komandan Pusat Pertahanan Kinmen, dan lainnya gugur pada hari itu. Itu bukan sekadar "krisis" yang terjadi di peta, melainkan sore di mana markas komando, desa, rumah sakit, dan pelabuhan dihentikan secara bersamaan.[^1]
+Pada 23 Agustus 1958 pukul 17.30, Kinmen Besar, Kinmen Kecil, serta Dadan dan Erdan serta pulau-pulau lain diserang secara bersamaan oleh tembakan meriam yang padat. Gelombang pertama berlangsung 85 menit, granat lebih dari tiga puluh ribu. Mayor Jenderal Chi Hsing-wen, Wakil Komandan Pusat Pertahanan Kinmen, dan lainnya gugur pada hari itu. Itu bukan sekadar "krisis" yang terjadi di atas peta, melainkan sebuah sore hari di mana markas komando, desa, rumah sakit, dan pelabuhan semuanya terhenti sekaligus.[^1]
 
 ![Musium Perang 823, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Gambar: Foto Seasurfer, CC BY-SA 3.0. Gambar dari [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Gambar: Seasurfer, CC BY-SA 3.0. Gambar dari [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-Peristiwa ini kemudian disebut "Perang Artileri 823", dalam penelitian Amerika dan internasional juga sering disebut "Krisis Selat Taiwan Kedua". Perbedaan nama mengingatkan kita: pertempuran artileri yang sama既是 bencana lokal Kinmen,也是 titik nodal dalam tatanan Perang Dingin yang bisa menyeret Amerika, Tiongkok, dan sekutu Amerika ke dalamnya.[^2]
+Perang ini kemudian disebut "Perang Artileri 823", dalam penelitian AS dan internasional juga sering disebut "Krisis Selat Taiwan Kedua". Perbedaan nama mengingatkan kita: perang artileri yang sama itu baik bencana lokal di Kinmen, maupun sebuah titik kritis dalam tata tertib Perang Dingin yang berpotensi menyeret AS, Tiongkok, dan sekutu AS ke dalamnya.[^2]
 
 ## Bukan Perang Sehari
 

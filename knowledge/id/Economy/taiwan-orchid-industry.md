@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-19T19:53:26+08:00'
+translatedAt: '2026-11-28T23:12:10.883005+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada tahun 1997, anggrek Phalaenopsis Taiwan mulai mencatatkan rekam jejak ekspor; hingga tahun 2011, nilai ekspor resmi meningkat dari NT$3,53 juta menjadi NT$98,47 juta. Namun, jalan ini tidak sesederhana memetik bunga lalu mengirimkannya. Taiwan menyambungkan pemuliaan, kultur jaringan, manajemen rumah kaca, karantina, pengiriman laut, stimulasi pembungaan di luar negeri, dan hak varietas menjadi satu rantai pasok, mengubah tanaman yang butuh perawatan intensif menjadi produk pertanian yang dapat diserahterimakan secara internasional.
