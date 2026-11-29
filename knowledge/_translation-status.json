@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T10:05:48+08:00",
-    "zhCommitHead": "1ea0a1b5c9",
+    "lastUpdated": "2026-11-29T10:44:06+08:00",
+    "zhCommitHead": "a836418d4b",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -36,9 +36,9 @@
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 10,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 3,
         "orphan": 0
       },
@@ -68,9 +68,9 @@
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 10,
-        "metadata_stale": 13,
+        "metadata_stale": 12,
         "missing": 3,
         "orphan": 0
       },
@@ -100,17 +100,17 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 7,
-        "metadata_stale": 11,
+        "metadata_stale": 10,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1123,
+        "fresh": 1124,
         "stale": 28,
-        "metadata_stale": 43,
+        "metadata_stale": 42,
         "missing": 3,
         "orphan": 0
       }
@@ -61518,8 +61518,8 @@
           "sourceContentHash": "sha256:ab11b395c6923e7b",
           "sourceBodyHash": "sha256:96f21cbf7e1ee69e",
           "translatedAt": "2026-11-29T00:30:12.334822+00:00",
-          "translationLastCommit": "b19f7d5e",
-          "translationLastModified": "2026-11-22T23:53:17+08:00",
+          "translationLastCommit": "a836418d",
+          "translationLastModified": "2026-11-29T10:05:48+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 16081,
@@ -212264,20 +212264,18 @@
         "ko": {
           "path": "ko/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-03T16:55:52Z",
+          "translatedAt": "2026-11-29T02:18:29.776504+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 52214,
+          "bytes": 52344,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Geography/penghu-county.md",
@@ -212330,20 +212328,18 @@
         "id": {
           "path": "id/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-03T19:20:06.266923+00:00",
+          "translatedAt": "2026-11-29T02:18:56.462447+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 50520,
+          "bytes": 58620,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/penghu-county.md",
@@ -212402,20 +212398,18 @@
         "ru": {
           "path": "ru/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-03T23:10:22.999652+00:00",
+          "translatedAt": "2026-11-29T02:05:54.081041+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 85665,
+          "bytes": 85783,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/penghu-county.md",
@@ -217214,8 +217208,8 @@
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
           "translatedAt": "2026-11-29T01:10:45.686333+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "a836418d",
+          "translationLastModified": "2026-11-29T10:05:48+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 65522,
@@ -217278,20 +217272,18 @@
         "de": {
           "path": "de/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-26T02:49:50.897043+00:00",
+          "translatedAt": "2026-11-29T02:06:17.363312+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 62654,
+          "bytes": 67728,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
