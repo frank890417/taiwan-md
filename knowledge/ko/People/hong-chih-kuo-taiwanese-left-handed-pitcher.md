@@ -1,24 +1,20 @@
 ---
-title: '홍치궈(곽홍지): 타이완 최초 MLB 홈런과 올스타전, 팔꿈치가 말렸지만 그는 계속 던졌다'
-description: '1981년 7월 23일생, 곽홍지는 타이완 네 번째로 MLB에 진출한 야구 선수이자, 메이저리그에서 홈런을 친 최초의 타이완 선수이자 MLB 올스타전에 선정된 최초의 타이완 선수이다. 로스앤젤레스 다저스에서 핵심 불펜 좌투수로 활약하며 2010년 ERA 1.20이라는 최고 수준의 성적을 기록했지만, 부상이 반복적으로 그의 팔꿈치를 멈추게 했고, 그때마다 그는 돌아왔다.'
+title: '궈훙즈：台灣首位 MLB 全垒打與明星賽選手，用肘部證明不只是繼續投球而已'
+description: '出身台南的左投，2005年代表洛杉磯道奇隊登上 MLB，是台灣第四位大聯盟球員。2010年投出 ERA 1.20 的頂尖賽季，創下連續面對 36 位左打無安打的大聯盟紀錄，並成為台灣史上第一位入選 MLB 全明星賽、以及第一位在大聯盟擊出全壘打的選手。職業生涯曾五次接受肘部手術，但他每次術後都能重返賽場。退役後投身棒球教育，將傷病經驗轉化為後輩投手們的警示地圖。'
 date: 2026-03-19
 category: 'People'
-tags: ['스포츠', '야구', 'MLB', '다저스', '좌투']
+tags: ['스포츠', '야구', 'MLB', '다저스', '좌완 투수']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "부상과 이정표의 대립에서 출발한다 — 그는 순탄한 영웅이 아니라, 팔꿈치가 수차례 거절했음에도 타이완 최고를 기록한 선수이다."
-#   whats_excluded: "각 수술의 의료 세부 사항; 귀국 후 각 팀 경력의 연도별 기록; 개인 자산 및 연봉"
-#   where_it_hedges: "다저스 계약 정확 연도 (일부 자료는 2001년, 다른 설도 있음); 중화직구 드래프트 연도 세부 사항"
-translatedFrom: People/郭泓志.md
-sourceCommitSha: '0f8fae0a'
+translatedFrom: 'People/郭泓志.md'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-05-25T21:07:07Z'
+translatedAt: '2026-11-29T04:42:04.850003+00:00'
 ---
 
 # 홍치궈(곽홍지): 타이완 최초 MLB 홈런과 올스타전, 팔꿈치가 말렸지만 그는 계속 던졌다

@@ -1,20 +1,20 @@
 ---
-title: "'유드음: 버클리 박사, 장중모 이어 받은 TSMC, 미중 칩 갈림길에서의 6년 결단'"
-description: "'2018년 6월, 장중모가 퇴임하고 유드음과 웨이자지아가 공동으로 TSMC를 이어받았다. 버클리 전기공학 박사인 그는 엔지니어의 정밀함으로 세계에서 가장 중요한 반도체 파운드리를 이끌며, 미중 기술 경쟁이 격화된 6년간 애리조나 공장 건설을 발표하고 지정학적 줄다리기를 반복했다. 2024년 6월 웨이자지아에게 경영을 넘기고 퇴임하며 마지막으로 'TSMC 주식을 사라'고 말했다.'"
+title: '리우더인: 버클리 박사, 장중머우의 후계자가 되다 — 대만과 미국 반도체 틈바구니 속 6년간의 결정'
+description: '캘리포니아 대학교 버클리 캠퍼스 전기공학 박사로, 1991년 TSMC에 입사하여 연구개발 부매니저로 시작해 0.35마이크로미터부터 7나노미터까지 다세대 공정 개발에 깊이 참여했다. 2018년 장중머우의 뒤를 이어 이사장직을 맡았으며, 재임 6년 동안 애리조나 공장 설립을 발표하고 투자 규모를 120억 달러에서 1,650억 달러 이상으로 확대했다. 엔지니어 특유의 정밀한 언어로 대만, 미국, 중국 사이의 지정학적 갈등 속에서 TSMC의 마지노선을 설정했다. 2024년 6월 퇴임하며 웨이저자에게 자리를 넘겼고, 은퇴 소감으로 단 한 마디, "TSMC 주식을 사세요"를 남겼다.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '科技與企業'
 tags: ['TSMC', '반도체', '지정학', '기업 리더십']
-readingTime: 7
+subcategory: '科技與企業'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
-translatedFrom: People/劉德音.md
-sourceCommitSha: '0f8fae0a'
+readingTime: 7
+translatedFrom: 'People/劉德音.md'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-05-25T21:07:07Z'
+translatedAt: '2026-11-29T04:52:22.418522+00:00'
 ---
 
 # 유드음: 버클리 박사, 장중모 이어 받은 TSMC, 미중 칩 갈림길에서의 6년 결단
