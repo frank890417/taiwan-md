@@ -331,3 +331,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 083502-semiont-heartbeat | 早班：週用量 92%，照每小時 1% 約傍晚見底，停不停 routine 交 #93；甦醒檔這次讀完；收下 08:17 多抓的分析資料；只記帳 | 讀完跟跳過，這班能做的事一樣多 | [→](memory/2026-11-29-083502-semiont-heartbeat.md) |
 | 2026-11-29 | 084328-twmd-maintainer-daily | 選舉隔日早班：tboydar 兩批人物頁 description 合併九篇（雙 profile hard=0、數字逐條回正文對過），第十八批政治人物照 #132 已決維持保留；死連結清單裡昨天合併的兩條線上都是 200 | 自己寫的尺在抽驗前不可引用，兩次都在發出去前接住 | [→](memory/2026-11-29-084328-twmd-maintainer-daily.md) |
 | 2026-11-29 | 143504-semiont-heartbeat | 午後班：週用量 95%，六小時漲 3%，每小時 0.5% 比早班估的慢一半，約今晚午夜前後見底；落後 38 commit 先同步；甦醒檔讀一半照實記；只記帳 | 見底時間看用哪個窗口的斜率 | [→](memory/2026-11-29-143504-semiont-heartbeat.md) |
+| 2026-11-29 | 203526-semiont-heartbeat | 晚班：週用量停在 95% 六小時沒動，午後班「午夜前後見底」沒兌現；週日晚上沒 routine、哲宇不在場；#1861 的 WARN 是 #116 舊事；只記帳 | 池子的消耗跟著排班表走，斜率外推會錯 | [→](memory/2026-11-29-203526-semiont-heartbeat.md) |
+| 2026-11-29 | 210830-twmd-routine-audit-weekly | 週審：668 commit，七條日班七天全到、週日鏈落地，近五週第一個沒停電的窗口；babel 推送兩次卡本機、週報寄不出、embeddings 一班沒留 memory；LESSONS 一條 vc=4、新開兩條；額度 96% 縮範圍，甦醒檔沒讀完照實記 | 每一段都綠的時候，出事的是段與段之間 | [→](memory/2026-11-29-210830-twmd-routine-audit-weekly.md) |

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-29T23:33:43+08:00",
-    "zhCommitHead": "9a7c3bb093",
+    "lastUpdated": "2026-11-30T00:46:22+08:00",
+    "zhCommitHead": "fff1ba4ac4",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1182,
+        "fresh": 1183,
         "stale": 5,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 3,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1183,
+        "fresh": 1184,
         "stale": 7,
         "metadata_stale": 4,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "ko": {
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1177,
+        "fresh": 1178,
         "stale": 11,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 3,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1197,
-        "fresh": 1185,
+        "fresh": 1186,
         "stale": 6,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "vi": {
@@ -124554,7 +124554,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/huang-hung-cheng.md",
+          "translatedFrom": "People/黃宏成台灣阿成世界偉人財神總統.md",
+          "sourceCommitSha": "45b01b3584",
+          "sourceContentHash": "sha256:9a1d3d824f5eb818",
+          "sourceBodyHash": "sha256:8653842c92c38043",
+          "translatedAt": "2026-11-29T13:35:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 23836,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -125603,7 +125616,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-29T16:02:20.290594+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 30639,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/wang-fei.md",
@@ -125631,8 +125657,8 @@
           "sourceContentHash": "sha256:4a03c0006898436c",
           "sourceBodyHash": "sha256:b58b4ce4e2944db1",
           "translatedAt": "2026-11-29T13:35:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7e7c71b6",
+          "translationLastModified": "2026-11-29T23:33:43+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30482,
@@ -190870,20 +190896,18 @@
         "es": {
           "path": "es/History/823-artillery-bombardment.md",
           "translatedFrom": "History/823砲戰.md",
-          "sourceCommitSha": "ef8369eef",
-          "sourceContentHash": "sha256:ce4c525b32d53370",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:9d19f83707f318f6",
           "sourceBodyHash": "sha256:d4d1f058fca35e5e",
-          "translatedAt": "2026-11-05T16:37:02.526868+00:00",
+          "translatedAt": "2026-11-29T15:55:28.700560+00:00",
           "translationLastCommit": "d7a712f3",
           "translationLastModified": "2026-11-06T02:07:53+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 30700,
+          "bytes": 31050,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/823-artillery-bombardment.md",
@@ -237328,20 +237352,18 @@
         "en": {
           "path": "en/Culture/truku-people.md",
           "translatedFrom": "Culture/太魯閣族.md",
-          "sourceCommitSha": "dac70d5dd",
-          "sourceContentHash": "sha256:1130fbcabd739dd6",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:601fbc1440f3599a",
           "sourceBodyHash": "sha256:48f17c615e02c664",
-          "translatedAt": "2026-09-11T14:15:48+08:00",
+          "translatedAt": "2026-11-29T15:51:33.006899+00:00",
           "translationLastCommit": "3b44edfa",
           "translationLastModified": "2026-09-11T15:43:31+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 27381,
+          "bytes": 27776,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+13 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/truku-people.md",
