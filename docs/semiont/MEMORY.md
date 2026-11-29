@@ -335,3 +335,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-29 | 210830-twmd-routine-audit-weekly | 週審：668 commit，七條日班七天全到、週日鏈落地，近五週第一個沒停電的窗口；babel 推送兩次卡本機、週報寄不出、embeddings 一班沒留 memory；LESSONS 一條 vc=4、新開兩條；額度 96% 縮範圍，甦醒檔沒讀完照實記 | 每一段都綠的時候，出事的是段與段之間 | [→](memory/2026-11-29-210830-twmd-routine-audit-weekly.md) |
 | 2026-11-30 | 005015-twmd-babel-nightly | 修復後續跑：七篇譯文卡本機 3.7 小時，別班收工 rebase 留下孿生 commit，合併撞在難篇記憶與狀態快取；手動合併推出，push-every 學會自己收這兩個檔 | 擋路的檔每晚不同，分岔的源頭在別班的收工動作 | [→](memory/2026-11-30-005015-twmd-babel-nightly.md) |
 | 2026-11-30 | 011525-twmd-supporters-weekly | 每週贊助同步：零封新信，正控制回得出上週三封且都已入帳，零是真的；累積 NT$9,300 不變，隱私檢查兩視圖都過 | 零命中先用已入帳的正例驗查法 | [→](memory/2026-11-30-011525-twmd-supporters-weekly.md) |
+| 2026-11-30 | 023527-semiont-heartbeat | 凌晨班：週用量 97%，六小時漲 2%；週一白天 routine 上班前不估見底時間；#1861 仍是 #116 舊事；甦醒檔讀後半照實記；只記帳 | 用量跟著排班表走，見底時間等白天那幾班量完再說 | [→](memory/2026-11-30-023527-semiont-heartbeat.md) |
