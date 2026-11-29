@@ -18,17 +18,17 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:4e4c9423a96b1316'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-11-19T00:00:01.397728+00:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:26:20.551767+00:00'
 ---
 
-# Periode Pemerintahan Qing
+# Era Pemerintahan Qing
 
-> **Ringkasan 30 detik:** Setelah Dinasti Qing menelan rezim Ming-Zheng pada tahun 1683, mereka memerintah Taiwan selama 212 tahun. Selama periode ini terjadi peralihan dari kebijakan larangan laut yang konsumtif ke pengelolaan aktif melalui pembukaan pelabuhan dan perdagangan. Ditetapkan sistem prefectur-distrik, didorong migrasi massal orang Han, dikembangkan ekonomi pertanian, dan di bawah tekanan eksternal dilakukan reformasi modernisasi, yang memberikan fondasi bagi terbentuknya masyarakat dan budaya Taiwan di kemudian hari.
+> **Ringkasan 30 Detik:** Setelah Dinasti Qing menganneksikan Rezim Ming-Zheng pada tahun 1683, mereka memerintah Taiwan selama 212 tahun, mengalami transisi dari kebijakan larangan laut yang konsumtif ke pengelolaan aktif melalui pembukaan pelabuhan dan perdagangan. Selama periode ini dibangunnya sistem prefectur dan kabupaten serta migrasi massal orang Han, melanjutkan menjadi pembagian administrasi dan struktur masyarakat orang Han di Taiwan yang terlihat hingga hari ini; namun pada awal dan pertengahan periode, investasi resmi terbatas, tatanan lokal mayoritas terbentuk secara mandiri di tengah pembukaan lahan dan kompetisi antar kelompok etnis, dan baru pada akhir periode didorong oleh tekanan ancaman eksternal dilakukan reformasi modernisasi.
 
-212 tahun pemerintahan Qing di Taiwan (1683–1895) besarnya dapat dibagi menjadi tiga tahap: tahap awal pengendalian konsumtif, tahap tengah kematangan masyarakat migran, dan tahap akhir modernisasi terpaksa di bawah tekanan ancaman eksternal. Sejarah ini menegaskan pola masyarakat migran dengan orang Han sebagai subjek utamanya, serta mewariskan pembagian wilayah administrasi dan budaya rakyat yang masih terlihat di Taiwan hingga kini.[^1]
+212 tahun pemerintahan Qing di Taiwan (1683-1895) besarnya dapat dibagi menjadi tiga tahap: tahap awal pengendalian konsumtif, tahap tengah kematangan masyarakat migran, serta tahap akhir modernisasi terpaksa di bawah tekanan ancaman eksternal. Sejarah ini meneguhkan struktur masyarakat migran berpusat pada orang Han, serta mewariskan pembagian administrasi dan budaya rakyat yang terlihat di Taiwan hingga kini.[^1]
 
 ## Platform Shi Lang dan Pemerintahan Awal
 
