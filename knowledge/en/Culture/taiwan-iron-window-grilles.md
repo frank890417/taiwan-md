@@ -17,6 +17,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/culture/beitun-houses-window-grills.webp'
+imageCredit: 'Dquai / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Houses_with_window_grills_in_Beitun.jpg'
 rationale:
   why_this_hook: '鐵窗花表面是防盜設備，實際上常保存屋主、工匠與地方記憶，反差能讓讀者重新看待熟悉街景。'
   whats_excluded: '不把台灣所有防盜窗、鋁窗或鐵工產業史全部納入，集中處理具裝飾性與常民記憶的鐵窗花。'
@@ -26,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:def335d4114c8b87'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-19T10:32:40+08:00'
+translatedAt: '2026-11-29T00:24:33.355466+00:00'
 ---
 
 > **30-second overview:** Iron window grilles appeared in Taiwanese architecture during the Japanese colonial period; wartime metal recycling interrupted their use; from the late 1960s through the 1970s they proliferated alongside housing and steel supply. They combined anti-theft, daylighting, and decorative functions, while also inscribing homeowners' occupations, beliefs, and family memories onto the street. This article traces a path from the 1958 Taiwan Provincial Assembly's 48 grille panels, through Lao-wu-yan Studio's field records, to historic preservation in Lukang and Anping, explaining how an unsigned iron component became a history of ordinary people's lives.

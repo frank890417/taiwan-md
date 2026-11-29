@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-06T17:04:12+08:00'
+translatedAt: '2026-11-29T00:16:51.303794+00:00'
 ---
 
-> **30-second overview:** Established in 1930 and commissioned in 1935, the Taipei Railway Workshop once handled maintenance, assembly, and upkeep of Taiwan's railway rolling stock. After 2012, the trains left, but this nearly 17-hectare industrial site did not disappear with them. Designated a national historic site in 2015, it reopened in 2025 as the first phase of the National Railway Museum. What you see here is not just vintage locomotives, but how workshops, tools, bathhouses, and labor techniques together preserve an island's memory of movement.
+> **30-Second Overview:** Established in 1930 and commissioned in 1935, the Taipei Railway Workshop was once responsible for the maintenance, assembly, and upkeep of Taiwan's railway rolling stock. After 2012, the trains moved out, but this nearly 17-hectare industrial site did not disappear with them. Designated as a National Historic Site in 2015, it will open in 2025 as the first phase of the National Railway Museum. What you see here is not just old trains, but how workshops, tools, bathhouses, and labor skills come together to preserve an island's mobile memory.
 
-In 1930, the Taipei Railway Workshop broke ground in the Songshan area. It officially commenced operations in 1935. It was not a building designed for visitors, but a factory that existed to keep trains running on schedule. At the time, the workshop's core functions were repair, assembly, maintenance, and overhaul; it later became one of Taiwan's largest and oldest surviving railway rolling stock repair facilities. [^1]
+In 1930, construction began on the Taipei Railway Workshop in the Songshan area. It officially commenced operations in 1935. This was not a building designed for spectators, but a factory that existed to ensure trains returned to the tracks on time. At the time, the site focused on maintenance, assembly, upkeep, and repair, eventually becoming one of the largest and oldest railway rolling stock repair facilities still existing in Taiwan. [^1]
 
-After 2012, the Taipei Railway Workshop gradually withdrew from its original mission; the official English history page records that relocation was completed by the end of 2013. Researchers situate this move within the context of TRA modernization and the commissioning of the Fugang Vehicle Depot. [^2] The trains departed, leaving behind a nearly 17-hectare industrial site, along with decades of wear, oil stains, tracks, machinery, and living facilities left by work. [^3]
+After 2012, the Taipei Railway Workshop gradually phased out its original duties; official English historical pages record that the relocation was completed at the end of 2013. Researchers understand this relocation within the context of the modernization of the Taiwan Railways Administration (TRA) and the commissioning of the Fuguang Rolling Stock Depot. [^2] The trains left, leaving behind a nearly 17-hectare industrial site, along with decades of wear, oil stains, tracks, machinery, and living facilities left by years of labor. [^3]
 
-> 📝 **Curator's note:** What is most visible in a train museum is the locomotive; what is most easily forgotten are the people who kept the locomotive running. The Taipei Railway Workshop reverses the viewing order: see the workshop first, then understand the train.
+> 📝 **Curator's Note:** In a railway museum, the locomotives are the easiest things to see, but the people who made those locomotives run are the easiest to forget. The Taipei Railway Workshop reverses the order of observation: first look at the workshop, then understand the train.
 
 ## Not Just Placing Trains in Display Cases
 

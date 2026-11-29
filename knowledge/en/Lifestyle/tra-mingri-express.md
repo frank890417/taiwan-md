@@ -17,13 +17,16 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
-imageNote: '原 Wikimedia 卡片圖（Kazehayashi，CC BY-SA 4.0，File:TRA_E405_with_Future_passenger_cars_at_Taitung_Station_20210117.jpg）2026-09-05 收庫時連續四次 HTTP 429 未抓到，授權已核實可收，待重跑 image-ingest.mjs 補圖'
+image: '/article-images/lifestyle/tra-e405-future-train.webp'
+imageCredit: 'Kazehayashi / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TRA_E405_with_Future_passenger_cars_at_Taitung_Station_20210117.jpg'
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台鐵鳴日號.md'
-sourceCommitSha: 'f775f9835c'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:ab11b395c6923e7b'
 sourceBodyHash: 'sha256:96f21cbf7e1ee69e'
-translatedAt: '2026-11-22T21:58:08+08:00'
+translatedAt: '2026-11-29T00:29:33.597273+00:00'
 ---
 
 ![臺灣鐵路管理局電力機車E405牽引鳴日號列車夕景塗裝，停靠臺東車站](https://upload.wikimedia.org/wikipedia/commons/2/27/TRA_E405_with_Future_passenger_cars_at_Taitung_Station_20210117.jpg)
