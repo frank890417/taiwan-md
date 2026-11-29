@@ -332,6 +332,36 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-11-29 twmd-routine-audit-weekly — exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute：見底時間連三班估錯，因為帳本記得到百分比、記不到那幾個小時是誰在用
+
+- **pattern**: `exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute`
+- **原則**：額度見底時間是拿前一段漲速往後推的，而漲速由「那幾個小時誰在場」決定（哲宇的手動 session、選舉夜的支線、夜間產線）。帳本只有時間與百分比兩欄，推估沒有東西可以把觀察者在場的那一段除掉，於是每一班的估算都背著前一班的特殊情況。估錯的那句話還會寫進給哲宇的佇列項。
+- **觸發**：2026-11-29。早班 92% 估「傍晚見底」、午後班 95% 估「午夜前後」、晚班仍 95%、本班 21:08 讀到 96%。OBSERVER-QUEUE #93 的升級文字用的是午後班那個斜率。→ `reports/routine-audit-2026-11-29.md` §3C
+- **instances**：
+  - 2026-11-27 午後班：週用量一班跳 16 點，查到是哲宇作品首演日的手動 session。→ [memory/2026-11-27-143540-semiont-heartbeat.md](memory/2026-11-27-143540-semiont-heartbeat.md)
+  - 2026-11-28 晚班：58%→73%，達升級條件，漲幅是哲宇在場的開票夜。當班自己寫「條件量得到速度，量不到是誰在用」。→ [memory/2026-11-28-203602-semiont-heartbeat.md](memory/2026-11-28-203602-semiont-heartbeat.md)
+  - 2026-11-29 早班、午後班：兩次見底時間都沒兌現，見觸發。
+- **可能層級**：操作規則（HEARTBEAT 起班讀額度那一步；`budget-pace.py` 與 `claude-usage-ledger.jsonl` 的欄位）
+- **候選機械化**：帳本每行多記「上一筆到這一筆之間有沒有非 routine handle 的 memory 檔或哲宇的 commit」（`observer-presence.py` 已有這兩個訊號）；推估分開印「只算 routine 的斜率」與「全部的斜率」
+- **相關**：`usage-reading-from-a-host-that-is-not-the-one-that-stalls`（2026-10-18，同一個讀數的另一個盲點）；REFLEXES #38 混維度
+- **verification_count**: 3
+- **distill_ready**: true
+
+---
+
+### 2026-11-29 twmd-routine-audit-weekly — routine-commit-without-memory-lights-no-lamp：有 commit 沒有 memory 的那一班，沒有任何燈會亮
+
+- **pattern**: `routine-commit-without-memory-lights-no-lamp`
+- **原則**：存活檢查看的是 git 痕跡，索引檢查看的是已經存在的 memory 檔有沒有列進索引。一班 routine 做完事、推了 commit、沒寫 memory，兩邊都過。缺的那份交接只有下一班同席位自己想起來去數才會被發現。
+- **觸發**：2026-11-27 embeddings-nightly 有索引 commit `25fb1a56a0`、沒有 memory 檔；11-28 同席位數出來交給本班。本班手排「七條日班 × 七天」四十九格，只缺這一格。→ `reports/routine-audit-2026-11-29.md` §3C
+- **instances**：
+  - 2026-11-27 twmd-embeddings-nightly：見觸發
+- **可能層級**：儀器（`routine-audit.py` 多一個輸出欄：每條 routine 每天的 commit 數對 memory 檔數）
+- **相關**：2026-09-11 feedback-triage 量到的「memory 檔寫了但索引沒補列」是同一張表的另一個方向；REFLEXES #85「不知道」需要自己的符號
+- **verification_count**: 1
+
+---
+
 ### 2026-11-29 twmd-feedback-triage — the-close-that-resolves-a-report-reopens-its-twin：維護者關掉 issue 這個正確動作，讓同一位讀者的孿生列復活成全新回報
 
 - **pattern**: the-close-that-resolves-a-report-reopens-its-twin
@@ -549,9 +579,12 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：2026-11-03 babel-nightly。`data/compute/claude-usage-ledger.jsonl` 的工作樹版是一份舊版（掉 11-02 兩筆、多 10-24 維護班兩筆從未 commit 的紀錄），`babel-push-every.py` 從 11-02 中午起每兩分鐘合併失敗，本機 ahead 71／182 篇譯文沒上 origin 約十三小時；log 全檔同一則訊息累積 638 次（九月、十月已有舊例）。修法是以 HEAD 為準插回那兩筆再 commit（`81e02b481`），不能直接 checkout 還原。→ [memory/2026-11-03-010003-twmd-babel-nightly.md](memory/2026-11-03-010003-twmd-babel-nightly.md)
 - **instances**：
   - 2026-11-07 twmd-babel-nightly：同一份帳本，這次工作樹少兩行、同班 memory 檔被刪，連 263 次失敗約九小時，128 篇卡住（修時 131 篇）。diff 只有刪除，`git restore` 後推出。靠 `git pull` 失敗才撞見，上面提議的 pulse 🔴 行至今沒做。→ [memory/2026-11-07-004919-twmd-babel-nightly.md](memory/2026-11-07-004919-twmd-babel-nightly.md)
+  - 2026-11-27 twmd-maintainer-daily：擋路的換成 `MEMORY.md` 衝突，03:37 起推送停五個半小時，由 08:56 的維護班順手解開（merge `3131b133cd`）。→ [memory/2026-11-27-085625-twmd-maintainer-daily.md](memory/2026-11-27-085625-twmd-maintainer-daily.md)
+  - 2026-11-29 twmd-babel-nightly：又是用量帳本，一行沒 commit 的紀錄擋住合併，12 個譯文 commit 卡本機 14 小時。帳本這一側已改成聯集合併（`12707e493`）；`MEMORY.md` 那一側沒有對應修法。→ [memory/2026-11-29-004518-twmd-babel-nightly.md](memory/2026-11-29-004518-twmd-babel-nightly.md)；兩筆由 `reports/routine-audit-2026-11-29.md` §3A 計數
 - **可能層級**：操作規則（BABEL-VORTEX §三重巡檢加一問「做好的有沒有離開這台機器」：ahead 數與最後一次推送成功距今；push-every 擋住超過 N 輪時把擋路檔與它的 diff 摘要寫進 babel-pulse 的 🔴 行）
 - **相關**：REFLEXES #38 (f) 存活≠生產，本條是再往下一層的「生產≠交付」；#85「不知道」需要自己的符號（🔴 等人看是一個沒有收件人的符號）；`gitlock` v1.99 的冒牌鎖是同一條推送線上另一種「等不到」
-- **verification_count**: 2
+- **verification_count**: 4
+- **distill_ready**: true
 
 ### 2026-11-02 twmd-maintainer-daily — verification-reflex-points-outward-only：往外查證三個來源，往自己的佇列一次都沒查
 
