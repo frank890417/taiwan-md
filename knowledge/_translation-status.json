@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T01:24:40+08:00",
-    "zhCommitHead": "4d3ff36cc6",
+    "lastUpdated": "2026-11-30T01:26:42+08:00",
+    "zhCommitHead": "b20e76a969",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1186,
-        "stale": 6,
+        "fresh": 1187,
+        "stale": 5,
         "metadata_stale": 2,
         "missing": 3,
         "orphan": 0
@@ -213466,18 +213466,18 @@
         "ru": {
           "path": "ru/Geography/chiayi-city.md",
           "translatedFrom": "Geography/嘉義市.md",
-          "sourceCommitSha": "cb9b03dad5",
-          "sourceContentHash": "sha256:3c26fdbf6ae8c1e1",
-          "sourceBodyHash": "sha256:de7eeb7836899ba7",
-          "translatedAt": "2026-11-27T19:40:47.699411+00:00",
+          "sourceCommitSha": "e62486bb50",
+          "sourceContentHash": "sha256:b6adc2d6dc1fc049",
+          "sourceBodyHash": "sha256:5ee0d26a37e40625",
+          "translatedAt": "2026-11-29T17:15:31.019621+00:00",
           "translationLastCommit": "038f232e",
           "translationLastModified": "2026-11-28T05:28:10+08:00",
           "inferred": false,
-          "footnoteDefs": 33,
-          "bytes": 92035,
+          "footnoteDefs": 37,
+          "bytes": 94469,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (37→33)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/chiayi-city.md",
@@ -237354,8 +237354,8 @@
           "sourceContentHash": "sha256:601fbc1440f3599a",
           "sourceBodyHash": "sha256:48f17c615e02c664",
           "translatedAt": "2026-11-29T15:51:33.006899+00:00",
-          "translationLastCommit": "3b44edfa",
-          "translationLastModified": "2026-09-11T15:43:31+08:00",
+          "translationLastCommit": "b20e76a9",
+          "translationLastModified": "2026-11-30T01:24:40+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 27776,
