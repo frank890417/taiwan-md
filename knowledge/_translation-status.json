@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T02:55:10+08:00",
-    "zhCommitHead": "c6e4349880",
+    "lastUpdated": "2026-11-30T02:57:24+08:00",
+    "zhCommitHead": "e79c60020f",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -36,24 +36,24 @@
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1185,
-        "stale": 8,
+        "fresh": 1186,
+        "stale": 7,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 11,
         "metadata_stale": 5,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1197,
-        "fresh": 1189,
-        "stale": 5,
+        "fresh": 1190,
+        "stale": 4,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 6,
-        "metadata_stale": 2,
+        "metadata_stale": 1,
         "missing": 2,
         "orphan": 0
       },
@@ -58510,20 +58510,18 @@
         "ar": {
           "path": "ar/Lifestyle/taipei-bus-307.md",
           "translatedFrom": "Lifestyle/307taipeibus.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:c1027a26b2054b2e",
           "sourceBodyHash": "sha256:48c6ab2b08ee901b",
-          "translatedAt": "2026-09-10T20:25:01+08:00",
+          "translatedAt": "2026-11-29T13:36:08+08:00",
           "translationLastCommit": "e0d888ab",
           "translationLastModified": "2026-09-22T01:04:14+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 30723,
+          "bytes": 34796,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Lifestyle/taipei-bus-307.md",
@@ -117637,7 +117635,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/tang-hsin-min.md",
+          "translatedFrom": "People/唐新民.md",
+          "sourceCommitSha": "cb8bbb1fb3",
+          "sourceContentHash": "sha256:253902eb7f578ed6",
+          "sourceBodyHash": "sha256:d91374b4ef135422",
+          "translatedAt": "2026-11-29T13:35:57+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 18762,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/tang-hsin-min.md",
@@ -124755,8 +124766,8 @@
           "sourceContentHash": "sha256:9a1d3d824f5eb818",
           "sourceBodyHash": "sha256:8653842c92c38043",
           "translatedAt": "2026-11-29T13:36:13+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e79c6002",
+          "translationLastModified": "2026-11-30T02:55:10+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 24421,
@@ -125943,8 +125954,8 @@
           "sourceContentHash": "sha256:4a03c0006898436c",
           "sourceBodyHash": "sha256:b58b4ce4e2944db1",
           "translatedAt": "2026-11-29T13:36:13+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e79c6002",
+          "translationLastModified": "2026-11-30T02:55:10+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28283,
@@ -134661,8 +134672,8 @@
           "sourceContentHash": "sha256:44021d61f9820efb",
           "sourceBodyHash": "sha256:139bdaad2a6961fb",
           "translatedAt": "2026-11-29T13:36:13+08:00",
-          "translationLastCommit": "f4892bab",
-          "translationLastModified": "2026-09-19T11:51:58+08:00",
+          "translationLastCommit": "e79c6002",
+          "translationLastModified": "2026-11-30T02:55:10+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 32240,
@@ -196801,20 +196812,18 @@
         "ko": {
           "path": "ko/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:4e4c9423a96b1316",
-          "sourceBodyHash": "sha256:74eb6966230843b2",
-          "translatedAt": "2026-11-19T00:46:55.057531+00:00",
+          "sourceCommitSha": "c0bd2a3557",
+          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceBodyHash": "sha256:77effd51e1ab1dde",
+          "translatedAt": "2026-11-29T18:55:34.267675+00:00",
           "translationLastCommit": "a040f511",
           "translationLastModified": "2026-11-19T09:15:25+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12721,
+          "bytes": 12952,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/qing-dynasty-rule.md",
@@ -196837,20 +196846,18 @@
         "fr": {
           "path": "fr/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:4e4c9423a96b1316",
-          "sourceBodyHash": "sha256:74eb6966230843b2",
-          "translatedAt": "2026-11-19T00:47:28.063867+00:00",
+          "sourceCommitSha": "c0bd2a3557",
+          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceBodyHash": "sha256:77effd51e1ab1dde",
+          "translatedAt": "2026-11-29T18:55:59.225190+00:00",
           "translationLastCommit": "6d38655d",
           "translationLastModified": "2026-11-19T10:06:08+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 15595,
+          "bytes": 15866,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/qing-dynasty-rule.md",
