@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T01:32:49.848009+00:00'
+translatedAt: '2026-11-29T00:02:54.756754+00:00'
 ---
 
 > **30 सेकंड में अवलोकन:** लिन आन ताई गुज़ू का मूल स्थान सड़क चार मीटर पर था, जिसे एक 1977 में गलेबाज़ी के कारण गुज़रना पड़ा। इसे आन-हे-लू के गोदाम में रखा गया, फिर हवा-पूर्व रास्ते में ले जाया गया, और अंत में प्राप्ति पार्क में फिर से इकट्ठा किया गया। इसने मिंग-युग के आन-हे-लू आवास और ताइवान के मिल-हिन में से भाग लेने वाले सामग्रिक सबूत को सुरक्षित रखा है, साथ ही इस बात की समस्या को भी छोड़ दिया है कि मूल स्थान के परिदृश्य और ज़िंदगी को पूरी तरह से नहीं ले जाया जा सकता।

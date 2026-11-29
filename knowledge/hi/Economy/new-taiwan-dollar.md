@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-19T19:53:29+08:00'
+translatedAt: '2026-11-28T23:11:07.721849+00:00'
 ---
 
-> **30 सेकंड का अवलोकन:** 15 जून, 1949 को, ताइवान ने अनियंत्रित होती मुद्रास्फीति को रोकने के प्रयास में पुराने ताइवानी डॉलर के 40,000 के बदले एक न्यू ताइवान डॉलर (New Taiwan Dollar) जारी किया। अजीब बात यह है कि यह मुद्रा, जिसका वास्तव में रोज़ाना उपयोग किया जाता था, वर्ष 2000 तक कानूनी रूप से चीन गणराज्य (ताइवान) की आधिकारिक मुद्रा नहीं बन पाई थी। इसलिए, न्यू ताइवान डॉलर की कहानी केवल नोट बदलने के बारे में नहीं है, बल्कि यह विश्वास, कानूनी नाम और दैनिक जीवन के एक-दूसरे के साथ तालमेल बिठाने के इतिहास का एक हिस्सा है।
+**30 सेकंड का अवलोकन:** 15 जून 1949 को, ताइवान ने 40,000 पुराने ताइवानी डॉलर के बदले 1 न्यू ताइवान डॉलर की विनिमय दर से, पहले से ही बेकाबू हो चुकी मुद्रास्फीति पर रोक लगाने की कोशिश की। अजीब बात है, यह मुद्रा जो वास्तव में हर रोज इस्तेमाल होती थी, 2000 तक कानून में औपचारिक रूप से चीन गणराज्य (ताइवान) की मुद्रा नहीं बनी। इसलिए न्यू ताइवान डॉलर की कहानी सिर्फ नोट बदलने की नहीं, बल्कि विश्वास, कानूनी नाम और दैनिक जीवन के एक-दूसरे से जुड़ने के इतिहास की भी है।
 
 ## 40,000 नोटों से पुरानी ज़िंदगी वापस नहीं मिल सकी
 
