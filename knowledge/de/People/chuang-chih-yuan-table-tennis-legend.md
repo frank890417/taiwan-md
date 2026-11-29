@@ -1,6 +1,6 @@
 ---
-title: 'Chuang Chih-yuan: Sechs Olympische Spiele, Weltmeister 2013, die eine verpasste Olympiamedaille'
-description: 'Geboren am 2. April 1981, ist Chuang Chih-yuan der am längsten aktive Tischtennisspieler Taiwans. Von Sydney 2000 bis Paris 2024 vertrat er Taiwan bei sechs aufeinanderfolgenden Olympischen Spielen; 2013 gewann er mit Chen Chien-an den Weltmeistertitel im Herrendoppel. Die Olympiamedaille blieb sein einziger Karrierebedauern, zuletzt verpasste er sie 2012 in London im Bronzematch. Nach seinem Rücktritt wurde er 2025 Associate Professor für Sport an der Nationalen Sun-Yat-sen-Universität.'
+title: 'Chuang Chih-yuan: Sechs Olympische Spiele, Weltmeister 2013 und die Olympiamedaille, die nur einen Schritt entfernt war'
+description: 'Der Spieler mit der längsten Karriere in der Geschichte des taiwanesischen Tischtennis. Aufgewachsen an einer regulären Schule und in seiner Freizeit hart trainiert, ging er mit 18 Jahren allein nach Deutschland, um über zehn Jahre in der Profiliga zu spielen. Dort entwickelte er ein technisches System, das den europäischen Spielstil mit dem asiatischen schnellen Angriff kombiniert. Von Sydney 2000 bis Paris 2024 nahm er an sechs aufeinanderfolgenden Olympischen Spielen teil. Im Jahr 2013 gewann er zusammen mit Chen Chien-an den Weltmeistertitel im Männerdoppel, blieb jedoch stets ohne olympische Medaille – sein größtes Bedauern, das er immer wieder erwähnt, war das Ausscheiden im Bronzespiel bei den Olympischen Spielen 2012 in London. Nach seinem Rücktritt investierte er seine gesamten Ersparnisse in die Ausbildung der nächsten Generation und wechselte an die National Sun Yat-sen University als außerordentlicher Professor für Sport; er wird als „Godfather des Tischtennis“ bezeichnet.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-09-11T16:37:41+08:00'
+translatedAt: '2026-11-29T05:00:40.140697+00:00'
 ---
 
 # Chuang Chih-yuan: Sechs Olympische Spiele, Weltmeister 2013, die eine verpasste Olympiamedaille

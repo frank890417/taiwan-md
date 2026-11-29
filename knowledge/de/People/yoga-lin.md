@@ -1,16 +1,17 @@
 ---
-title: 'Yoga Lin: Von der 25-Punkte-Perfektion von „Creep“ zur Erkenntnis, dass Perfektion nicht nötig ist – eine 17-jährige Reise'
-description: 'Am 6. Juli 2007 gewann Yoga Lin (林宥嘉) mit dem Radiohead-Song „Creep“ den ersten Preis der Show „Super Star Road“ (超級星光大道) mit vollen 25 Punkten. Nach drei erfolglosen Golden Melody Awards und sechs Jahren, die durch Reizdarmsyndrom unterbrochen wurden, sagte er 2024: „Ich war früher sehr anspruchsvoll und wollte immer das Beste geben.“ Was er in 17 Jahren gelernt hat, ist, dem Perfektionismus nicht hinterherzujagen.'
+title: 'Yoga Lin: Von der 25-Punkte-Perfektion in „Creep“ bis zur Erkenntnis nach 17 Jahren, dass Perfektion nicht alles ist'
+description: 'Der Gewinner der ersten Staffel von „Super Star Avenue“ erlebte 2007 im Alter von 20 Jahren ein Comeback aus dem Ausscheiden und erreichte mit Radioheads „Creep“ die volle Punktzahl von 25. Mit Songs wie „Lying“ und „Wasting Time“ prägte er eine ganze Generation von Mandopop-Balladen, scheiterte jedoch dreimal am begehrten Titel des Golden Melody Songkönigs. Seit 2018 zwang ihn das Reizdarmsyndrom zum Innehalten, woraufhin es acht Jahre dauerte, bis sein nächstes Album erschien. Im Jahr 2024 übernahm er bei „Wang Love, Lord“ selbst die Rolle eines von vier Produzenten und gestand: „Früher war ich sehr anspruchsvoll und wollte immer die beste Leistung abliefern“. Er begann zudem, die Schlafgesundheit seiner Partner in Entscheidungen einzubeziehen – eine Lektion, die er erst nach 17 Jahren lernte: Nicht der Perfektion hinterherjagen zu müssen.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'Persönlichkeit',
+    'Personen',
     'Yoga Lin',
-    'Super Star Road',
-    'Mandarin-Pop',
-    'Golden Melody Award',
-    'Wang Love Lord',
+    'Yoga Lin',
+    'Super Star Avenue',
+    'Mandopop',
+    'Golden Melody Awards',
+    'Wang Love, Lord',
     'Sänger',
     'Produzent',
     'Pingtung',
@@ -25,10 +26,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林宥嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: '2026-09-23T18:41:12+08:00'
+translatedAt: '2026-11-29T04:32:44.136684+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:**

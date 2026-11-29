@@ -1,15 +1,15 @@
 ---
-title: 'Xiao Huang-chi: Mit dem Humor des „Niemand im Blick“ die widrigen Umstände zum Golden Melody Award durchbrochen'
-description: 'Der in Taiwan geborene Künstler Xiao Huang-chi, der aufgrund von Katarakt zweimal blind wurde. Er ist nicht nur viermaliger Gewinner des Golden Melody Awards für Taigi-Sänger, sondern auch ehemaliger Bronzeanwärter im Judo bei den Paralympics. Mit seiner „Allround-Band“ ebnete er den Weg für professionelle blinde Musiker und durch seine „Höllen-Gags“ hinterfragte er Klischees über Menschen mit Behinderungen in der chinesischen Musikszene und wurde zu einer Legende.'
+title: 'Hsiao Huang-chi: Zweimal erblindet, doch mit dem Humor des „Überheblichen“ eine Resilienzkurve zum Goldenen Chanson-König geformt'
+description: 'Der taiwanesische Singer-Songwriter, der aufgrund von angeborener Katarakt zweimal erblindete, gewann viermal den Goldenen Chanson-Preis als bester männlicher taiwanesischsprachiger Sänger und erhielt zudem drei Auszeichnungen für das beste taiwanesischsprachige Album. Er gewann 1994 die Bronzemedaille im Judo bei den Asia Pacific Games für Menschen mit Behinderungen in Peking und nahm 1996 an den Paralympischen Spielen in Atlanta teil. 1995 gründete er mit der „All-Around Band“ die erste taiwanesische Popband für Blinde und ebnete damit den Weg zur Professionalisierung für Musikschaffende mit Sehbehinderung. In den letzten Jahren nutzt er schwarzen Humor („Hell Jokes“), um das gesellschaftliche Bild des Mitleids gegenüber Menschen mit Behinderungen umzukehren. Zu seinen Werken gehören unter anderem „Großmutters Worte“ sowie der Song „Nicht so einfach“, den er für Huang Hsiao-hu schrieb.'
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Xiao Huang-chi',
-    'Allround-Band',
-    'Golden Melody Award',
-    'Judo-Nationalheld',
-    'Höllen-Gag',
+    'Hsiao Huang-chi',
+    'All-Around Band',
+    'Golden Chanson Awards',
+    'Nationaler Judo-Athlet',
+    'Schwarzer Humor',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T20:14:55.994827+00:00'
+translatedAt: '2026-11-29T05:06:08.835145+00:00'
 ---
 
 > Im Jahr 1976 wurde Xiao Huang-chi in Banqiao geboren, wobei Katarakt ihn zweimal blinde machte. Doch diese Erfahrung des „Nichtsehens“ wurde zum Nährboden für seine Musik und sein Leben. Er ist nicht nur der erste in Taiwan, der viermal den Golden Melody Award als bester Taigi-Sänger gewonnen hat, sondern war auch ein Judo-Nationalheld, der Taiwan bei den Paralympics vertrat. 1995 gründete er die „Allround-Band“ (Life Line Band) und ebnete damit einen professionellen Weg für blinde Musiker. In jüngerer Zeit drehte er durch seinen einzigartigen Humor des „Höllen-Gags“ das tragische Bild von Menschen mit Behinderungen um und bewies mit seinem Gesang und seiner gelassenen Lebenseinstellung, dass selbst im Dunkeln ein wunderbares Leben gelebt werden kann.

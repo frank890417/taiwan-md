@@ -1,15 +1,15 @@
 ---
-title: 'Chen Sheng: Von Changhua ins Rennen, 1988 das erste Album, drei Jahrzehnte Silvester – Seine Karte im Musikgeschäft'
-description: 'Geboren am 29. Oktober 1958 in der County-Town Xizhou in Changhua, ist Chen Sheng einer der unverwechselbarsten Schöpfer der taiwanesischen Unabhängigen Musik. 1988 veröffentlichte er sein erstes persönliches Album "Der überfüllte Paradies", seit 1994 veranstaltet er jährlich Silvester-Konzerte und wurde zur traditionsreichsten Silvesterzeremonie der taiwanesischen Musikszene. Nach seiner Kehlkopfoperation 2020 kehrte er zurück auf die Bühne, und 2025 trat er beim 31. "Großen Wellen" auf.'
+title: 'Chen Sheng: Aufbruch in Changhua, Debütalbum 1988, dreißig Jahre Silvester als seine Visitenkarte der Musikwelt'
+description: 'Ein Singer-Songwriter aus Xizhou, Changhua, der 1988 mit seinem Debütalbum „Crowded Paradise“ die taiwanesische Musikszene mit Folk-Rock und poetischen Texten eroberte. Seit 1994 veranstaltet er dreißig Jahre in Folge Silvesterkonzerte und legt Wert darauf, zum richtigen emotionalen Moment der Lieder zu singen statt nur auf den Countdown zu warten. Nach einer Operation wegen Mundhöhlenkrebs im Jahr 2020 kehrte er auf die Bühne zurück; sein 31. Silvesterkonzert „Big Wave“ im Jahr 2025 markiert zudem seine erste öffentliche Performance am Klavier und mit Gesang seit 22 Jahren und macht die letzte Nacht des Jahres zu einem unersetzlichen Ritual der taiwanesischen Musikszene.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Musik',
-    'Unabhängige Musik',
-    'Songwriter',
-    'Silvester-Konzert',
-    'Volksmusik',
+    'Independent Music',
+    'Singer-Songwriter',
+    'Silvesterkonzert',
+    'Folk',
     'Rock',
   ]
 subcategory: '音樂'
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/陳昇.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:62dd044f9d1285a1'
 sourceBodyHash: 'sha256:b39a89251e94292a'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-11-29T04:44:11.636331+00:00'
 ---
 
 # Chen Sheng: Von Changhua ins Rennen, 1988 das erste Album, drei Jahrzehnte Silvester – Seine Karte im Musikgeschäft

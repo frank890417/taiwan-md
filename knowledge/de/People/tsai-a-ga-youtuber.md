@@ -1,16 +1,16 @@
 ---
-title: 'Tsai A-ga: Vom Urvater der Influencer zum Sozialarbeiter aus Berufung – der Mann, der 18 Jahre Reichweite in Schicksalwandel verwandelte'
-description: '2022 verkaufte Taiwans erster Millionär-Influencer Tsai A-ga sein Haus und gründete die „Hao Li Jia Sozialwohlfahrtsvereinigung“, um 18 Jahre angesammelten Einfluss in eine soziale Lebensaufgabe umzuwandeln. Vom Flaggenverbrennungs-Video 2008 bis zum Weltrekord seines Sohnes Tsai Tao-kuei als jüngstem Millionär-Influencer 2022 bewahrte Tsai A-ga mitten in Reichweite, Kontroversen und Verrat stets die Seele eines Sozialarbeiters, der benachteiligten Kindern Hoffnung schenken will.'
+title: 'A-ga Tsai: Vom Urvater der Influencer zum Sozialarbeiter – Der Mann, der sein Schicksal mit 18 Jahren Reichweite wendete'
+description: 'Der erste Creator Taiwans, der die Marke von einer Million Abonnenten durchbrach. Mit einem Master in Sozialer Arbeit erlangte er 2008 durch ein Video über das Verbrennen der Nationalflagge unerwartete Berühmtheit. In den folgenden 18 Jahren durchlebte er Kontroversen, Straßenüberfälle und den Verrat langjähriger Mitarbeiter. Im Jahr 2022 führte er seinen vierjährigen ältesten Sohn Tsai Tao-gui zum Rekord als jüngster Influencer mit einer Million Abonnenten. Im selben Jahr verkaufte er sein seit sechs Jahren bewohntes Haus, um die „Hao Li Jia Sozialwohlfahrtsvereinigung“ zu gründen, in die er jährlich Millionenbeträge an Stipendien investiert, um talentierte Kinder aus einfachen Verhältnissen wie er selbst zu unterstützen – auf dem Höhepunkt seiner Reichweite kehrte er vom Influencer zum Beruf des Sozialarbeiters zurück.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-kuei',
+    'A-ga Tsai',
+    'Tsai Tao-gui',
     'YouTuber',
     'Sozialarbeiter',
-    'Sozialwesen',
-    'Taiwan-Kultur',
+    'Sozialwohlfahrt',
+    'Taiwanische Kultur',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-04T19:49:15.602734+00:00'
+translatedAt: '2026-11-29T05:03:23.319230+00:00'
 ---
 
 > **30-Sekunden-Überblick:**
