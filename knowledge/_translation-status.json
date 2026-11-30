@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T13:07:42+08:00",
-    "zhCommitHead": "e5d7f35a9c",
+    "lastUpdated": "2026-11-30T13:44:53+08:00",
+    "zhCommitHead": "d47cf9d5c3",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1189,
-        "stale": 5,
+        "fresh": 1190,
+        "stale": 4,
         "metadata_stale": 2,
         "missing": 1,
         "orphan": 0
@@ -128395,8 +128395,8 @@
           "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
           "sourceBodyHash": "sha256:29069fca59d63cc8",
           "translatedAt": "2026-11-30T03:21:04.379632+00:00",
-          "translationLastCommit": "8f939af3",
-          "translationLastModified": "2026-11-02T16:19:12+08:00",
+          "translationLastCommit": "d47cf9d5",
+          "translationLastModified": "2026-11-30T13:07:42+08:00",
           "inferred": false,
           "footnoteDefs": 62,
           "bytes": 91492,
@@ -197035,20 +197035,18 @@
         "ru": {
           "path": "ru/History/qing-dynasty-rule.md",
           "translatedFrom": "History/清治時期.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:4e4c9423a96b1316",
-          "sourceBodyHash": "sha256:74eb6966230843b2",
-          "translatedAt": "2026-11-19T00:00:12.083308+00:00",
+          "sourceCommitSha": "c0bd2a3557",
+          "sourceContentHash": "sha256:69c6b6d1e07b3c07",
+          "sourceBodyHash": "sha256:77effd51e1ab1dde",
+          "translatedAt": "2026-11-30T05:08:10.570594+00:00",
           "translationLastCommit": "3d473f6a",
           "translationLastModified": "2026-11-19T09:24:08+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 22532,
+          "bytes": 22908,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/qing-dynasty-rule.md",
