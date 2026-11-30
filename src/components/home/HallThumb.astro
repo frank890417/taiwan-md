@@ -389,14 +389,26 @@ const pct = (n: number) => `${n.toFixed(2)}%`;
   .h1-fig {
     position: relative;
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr) 2.4rem;
+    /* 第一軌用 minmax(0, auto)：auto 軌會長到內容的固有尺寸，排版引擎把
+       width:auto 的 svg 算大時，那個尺寸會反過來把整個 grid 撐出容器。
+       minmax(0, auto) 讓這一軌縮得比內容小，撐不開外面那張卡。 */
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr) 2.4rem;
     column-gap: clamp(0.6rem, 2vw, 1.25rem);
     height: 300px;
+    /* 最後一道防線：萬一還是有引擎把圖算歪，夾回卡片裡，不要壓到下面的正文。
+       留 0.35rem 讓緯度線標籤（translateY(-50%)，最多溢出一兩個 px）不被切到。 */
+    overflow: clip;
+    overflow-clip-margin: 0.35rem;
   }
   .h1-map {
     position: relative;
     width: auto;
     height: 100%;
+    /* width:auto 的 svg 由 viewBox 比例與高度推算固有寬度，沒有上限時算得出
+       比自己那一格大的尺寸（Safari 在這個組合上最容易算歪）。這兩條讓它
+       無論怎麼算都不會超過自己的格子。 */
+    max-inline-size: 100%;
+    max-block-size: 100%;
   }
   .h1-dots {
     opacity: 0.78;
