@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T06:47:28+08:00",
-    "zhCommitHead": "f0e6d67e33",
+    "lastUpdated": "2026-11-30T13:07:42+08:00",
+    "zhCommitHead": "e5d7f35a9c",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -44,9 +44,9 @@
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1185,
+        "fresh": 1187,
         "stale": 8,
-        "metadata_stale": 4,
+        "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
       },
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1197,
-        "fresh": 1187,
-        "stale": 10,
+        "fresh": 1188,
+        "stale": 9,
         "metadata_stale": 0,
         "missing": 0,
         "orphan": 0
@@ -84,16 +84,16 @@
       },
       "hi": {
         "total_zh": 1197,
-        "fresh": 1181,
+        "fresh": 1182,
         "stale": 11,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1197,
-        "fresh": 1192,
-        "stale": 4,
+        "fresh": 1193,
+        "stale": 3,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1137,
-        "stale": 25,
+        "fresh": 1138,
+        "stale": 24,
         "metadata_stale": 35,
         "missing": 0,
         "orphan": 0
@@ -20726,20 +20726,18 @@
         "de": {
           "path": "de/Economy/new-taiwan-dollar.md",
           "translatedFrom": "Economy/新台幣.md",
-          "sourceCommitSha": "a8354bde0",
-          "sourceContentHash": "sha256:4d797183a6dc8cc5",
-          "sourceBodyHash": "sha256:8d5699b86714ee17",
-          "translatedAt": "2026-09-15T06:51:35+08:00",
+          "sourceCommitSha": "28abca0209",
+          "sourceContentHash": "sha256:82ff83a5974bef45",
+          "sourceBodyHash": "sha256:f0e09241a66b11bc",
+          "translatedAt": "2026-11-30T06:58:09+08:00",
           "translationLastCommit": "6fbf8718",
           "translationLastModified": "2026-09-15T10:01:02+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 21346,
+          "bytes": 21614,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+21 -7"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -126024,7 +126022,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-30T06:58:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 60367,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/wang-fei.md",
@@ -128380,20 +128391,18 @@
         "vi": {
           "path": "vi/People/chen-chih-chung.md",
           "translatedFrom": "People/陳致中.md",
-          "sourceCommitSha": "fa7059f7a",
-          "sourceContentHash": "sha256:4de98c280e186c57",
-          "sourceBodyHash": "sha256:560772bbc10e04f9",
-          "translatedAt": "2026-09-25T09:36:51.159541+00:00",
+          "sourceCommitSha": "be13f04522",
+          "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
+          "sourceBodyHash": "sha256:29069fca59d63cc8",
+          "translatedAt": "2026-11-30T03:21:04.379632+00:00",
           "translationLastCommit": "8f939af3",
           "translationLastModified": "2026-11-02T16:19:12+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 83723,
+          "bytes": 91492,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+8 -16"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/chen-chih-chung.md",
@@ -128450,20 +128459,18 @@
         "ar": {
           "path": "ar/People/chen-chih-chung.md",
           "translatedFrom": "People/陳致中.md",
-          "sourceCommitSha": "fa7059f7a",
-          "sourceContentHash": "sha256:4de98c280e186c57",
-          "sourceBodyHash": "sha256:560772bbc10e04f9",
-          "translatedAt": "2026-09-26T12:20:27.922532+00:00",
+          "sourceCommitSha": "be13f04522",
+          "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
+          "sourceBodyHash": "sha256:29069fca59d63cc8",
+          "translatedAt": "2026-11-30T03:33:59.862610+00:00",
           "translationLastCommit": "8f939af3",
           "translationLastModified": "2026-11-02T16:19:12+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 96581,
+          "bytes": 105649,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+8 -16"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/chen-chih-chung.md",
@@ -134634,8 +134641,8 @@
           "sourceContentHash": "sha256:44021d61f9820efb",
           "sourceBodyHash": "sha256:139bdaad2a6961fb",
           "translatedAt": "2026-11-30T04:58:45+08:00",
-          "translationLastCommit": "a1355f5a",
-          "translationLastModified": "2026-10-31T08:41:46+08:00",
+          "translationLastCommit": "42bed1a2",
+          "translationLastModified": "2026-11-30T06:47:28+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 33832,
@@ -136658,20 +136665,18 @@
         "es": {
           "path": "es/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-05-01T20:54:23+08:00",
+          "translatedAt": "2026-11-30T06:58:00+08:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 22152,
+          "bytes": 20932,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/yoga-lin.md",
@@ -217334,20 +217339,18 @@
         "es": {
           "path": "es/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-24T01:43:52.710987+00:00",
+          "translatedAt": "2026-11-30T03:47:42.562750+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 62685,
+          "bytes": 68511,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Geography/chiayi-county.md",
