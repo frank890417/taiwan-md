@@ -1470,12 +1470,13 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - (b) ANATOMY §資源地圖 新增一格「驗證引擎」：playwright chromium（真實引擎，支援完整 CSS 與捲動）／Browser pane（內嵌，已知不實作 `0fr→1fr`、無法捲動）／iOS Simulator，各自能做什麼、什麼時候該用哪個。
 - (c) MAINTAINER §Step 3.6「修完必驗證」旁補一句：UI 驗證優先用 playwright 對本機 build 跑，Browser pane 用於需要人眼看的場合。
 
-**verification_count**: 2
+**verification_count**: 3
 
 **instances**：
 
 - 2026-09-03 twmd-maintainer-am — 宣告「要真手機」而同一台機器的 devDependencies 早有 playwright
 - 2026-10-01 twmd-maintainer-am — 宣告「這個席位取不到靜默窗」（LESSONS `maintainer-seat-cannot-obtain-a-quiet-window-so-window-dependent-gates-never-run`），而同一份 build 有一個不觸發 `prebuild` 的入口（`npm run sync:build`），競用的共用檔從頭到尾不在 `astro build` 的路徑上。**第一例盤點的是工具，第二例盤點的是同一個工具的不同入口**——「量不到」的宣告在兩層都需要先盤點
+- 2026-11-30 twmd-maintainer-daily — issue #615 首頁地圖縮圖溢出卡片，11-23 那班查對了根因、寫好了修法，然後因為「我手上能開的瀏覽器跟你截圖那台不是同一個引擎」而沒有動手，七天沒有人再碰。本班同樣沒有那個引擎（dev server 這次還被權限閘擋下），但量得到另一個東西：拿同結構、viewBox 刻意做成 1200×300 的重現頁，讓 `width:auto` 推算出遠大於格子的固有寬度，直接比對護欄改前改後——改前穿出卡片跑到畫面外，改後完整留在卡片裡。**前兩例盤點的是「還有沒有別把尺」，這一例要盤點的是「我手上的尺能回答哪個問題」**：原問題「那台 Safari 的算法 bug 會不會重現」確實量不到，但真正擋著動手的是另一個問題——「這道護欄夾不夾得住一張算過頭的圖、而且在正常情況下會不會改變顯示」——那一個完全量得到（真實 viewBox 641.5×960，高 300px 時寬約 200px，新加的上限非綁定）。**加行為**（08-28 那層 `window.open` 保險，護欄自己就是 bug）跟**加約束**（只在失敗路徑生效、正常路徑可證非綁定）不是同一種風險，REFLEXES #16 環境代表性那條「重現不了就不要動手」管的是前者，不該連後者一起擋住 → `4e0727946a`
 
 **對應**：[REFLEXES #73](REFLEXES.md)（查證反射 < 建造反射，本條是工具庫層）／[REFLEXES #16](REFLEXES.md)（環境代表性）／[REFLEXES #24](REFLEXES.md)（工具在說謊）／LESSONS `verification-tool-lacks-the-feature-it-must-verify`（2026-09-02，本條是它的更正）。
 
