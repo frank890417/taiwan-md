@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-01T19:43:07+08:00",
-    "zhCommitHead": "ed82955c0d",
+    "lastUpdated": "2026-12-02T02:14:55+08:00",
+    "zhCommitHead": "e4b38eca7c",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1187,
-        "stale": 8,
+        "fresh": 1188,
+        "stale": 7,
         "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1187,
-        "stale": 6,
+        "fresh": 1188,
+        "stale": 5,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -123242,8 +123242,8 @@
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
           "translatedAt": "2026-12-01T10:03:13.635341+00:00",
-          "translationLastCommit": "94a36ec6",
-          "translationLastModified": "2026-09-23T10:28:28+08:00",
+          "translationLastCommit": "e4b38eca",
+          "translationLastModified": "2026-12-01T19:43:07+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 16370,
@@ -128418,20 +128418,18 @@
         "id": {
           "path": "id/People/chen-chih-chung.md",
           "translatedFrom": "People/陳致中.md",
-          "sourceCommitSha": "fa7059f7a",
-          "sourceContentHash": "sha256:4de98c280e186c57",
-          "sourceBodyHash": "sha256:560772bbc10e04f9",
-          "translatedAt": "2026-09-22T21:57:22.483072+00:00",
+          "sourceCommitSha": "be13f04522",
+          "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
+          "sourceBodyHash": "sha256:29069fca59d63cc8",
+          "translatedAt": "2026-12-01T17:11:21.248733+00:00",
           "translationLastCommit": "8f939af3",
           "translationLastModified": "2026-11-02T16:19:12+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 69461,
+          "bytes": 75565,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+8 -16"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/chen-chih-chung.md",
@@ -239566,18 +239564,18 @@
         "es": {
           "path": "es/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:48+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-01T16:12:54.788502+00:00",
           "translationLastCommit": "f810c9a1",
           "translationLastModified": "2026-10-21T01:11:03+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11725,
+          "footnoteDefs": 41,
+          "bytes": 74061,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/china-term-misjudgment.md",
