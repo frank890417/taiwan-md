@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T15:03:34+08:00",
-    "zhCommitHead": "c4682818d5",
+    "lastUpdated": "2026-12-01T08:32:24+08:00",
+    "zhCommitHead": "4fbf971a6a",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 3,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1188,
-        "stale": 5,
+        "fresh": 1189,
+        "stale": 4,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -136613,20 +136613,18 @@
         "en": {
           "path": "en/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-05-01T12:53:58+08:00",
+          "translatedAt": "2026-11-30T06:57:57+08:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 19809,
+          "bytes": 19160,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/yoga-lin.md",
@@ -197039,8 +197037,8 @@
           "sourceContentHash": "sha256:69c6b6d1e07b3c07",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-11-30T05:08:10.570594+00:00",
-          "translationLastCommit": "3d473f6a",
-          "translationLastModified": "2026-11-19T09:24:08+08:00",
+          "translationLastCommit": "4fbf971a",
+          "translationLastModified": "2026-11-30T15:03:34+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 22908,
@@ -239529,18 +239527,18 @@
         "ja": {
           "path": "ja/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:46+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-11-30T22:34:11.682567+00:00",
           "translationLastCommit": "0a2b1e09",
           "translationLastModified": "2026-10-21T01:12:11+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11357,
+          "footnoteDefs": 41,
+          "bytes": 70017,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/china-term-misjudgment.md",
