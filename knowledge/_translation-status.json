@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-01T14:28:01+08:00",
-    "zhCommitHead": "7cd57b05a7",
+    "lastUpdated": "2026-12-01T15:21:15+08:00",
+    "zhCommitHead": "c630e4771b",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -100,9 +100,9 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1190,
+        "fresh": 1191,
         "stale": 4,
-        "metadata_stale": 2,
+        "metadata_stale": 1,
         "missing": 1,
         "orphan": 0
       },
@@ -165387,8 +165387,8 @@
           "sourceContentHash": "sha256:b4a75ac70f58469c",
           "sourceBodyHash": "sha256:585533d05d06c77d",
           "translatedAt": "2026-11-30T06:57:59+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "c630e477",
+          "translationLastModified": "2026-12-01T14:28:01+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 16444,
@@ -217447,20 +217447,18 @@
         "ru": {
           "path": "ru/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-08T02:05:55.694362+00:00",
+          "translatedAt": "2026-12-01T06:28:58.952586+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 91993,
+          "bytes": 94882,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/chiayi-county.md",
