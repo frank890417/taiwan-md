@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T02:14:55+08:00",
-    "zhCommitHead": "e4b38eca7c",
+    "lastUpdated": "2026-12-02T03:02:34+08:00",
+    "zhCommitHead": "808dc4ddb2",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1193,
-        "stale": 3,
+        "fresh": 1194,
+        "stale": 2,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -239568,8 +239568,8 @@
           "sourceContentHash": "sha256:31f94deb249f2a3a",
           "sourceBodyHash": "sha256:014ae5e98376332e",
           "translatedAt": "2026-12-01T16:12:54.788502+00:00",
-          "translationLastCommit": "f810c9a1",
-          "translationLastModified": "2026-10-21T01:11:03+08:00",
+          "translationLastCommit": "808dc4dd",
+          "translationLastModified": "2026-12-02T02:14:56+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 74061,
@@ -239676,18 +239676,18 @@
         "ru": {
           "path": "ru/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:58:13+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-01T18:15:24.461636+00:00",
           "translationLastCommit": "5de55948",
           "translationLastModified": "2026-10-21T01:12:45+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 18102,
+          "footnoteDefs": 41,
+          "bytes": 114705,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/china-term-misjudgment.md",
