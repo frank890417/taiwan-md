@@ -1,106 +1,337 @@
 ---
-title: 'Epistemologi Kesalahan Dialek Pendukung: Mengapa Satu Kata Bisa Sekaligus Menjadi Bahasa Taiwan dan Bahasa Tiongkok'
-description: '"Tanah kacang" (土豆) dalam Kamus Nasional Edisi Revisi Kementerian Pendidikan muncul sebagai nama lain untuk kacang tanah, kentang di wilayah daratan Tiongkok, dan sejenis tanaman. Tabel Perbandingan Istilah Lintas Selat resmi menempatkannya di bawah entri "kentang" bersama istilah lain seperti "umbi gunung". Ketika daftar "dialek pendukung" yang beredar bertemu dengan dua sumber resmi ini, terungkap bahwa sumber ketidakstabilan penilaian bukan dari pertengkaran daring, melainkan dari polisemi kamus itu sendiri dan tujuan desain tabel perbandingan.'
+title: 'Studi Salah Identifikasi Bahasa: "Perkiraan" yang Dilingkari Pena Merah'
+description: 'Sebuah foto buku penghubung siswa viral di internet pada tahun 2024, memperlihatkan tulisan siswa bahwa sepatunya berlubang besar, dan guru melingkari kata "perkiraan" dengan pena merah. Kamus Kementerian Pendidikan memasukkan istilah ini, Menteri Kebudayaan Li Yuan menyatakan di Parlemen bahwa ia juga menggunakannya, sementara daftar contoh dari ETTV menunjukkan tujuh dari 12 contoh adalah bahasa Hong Kong. Standar akurasi enam alat ekstraksi kata sumber terbuka tidak konsisten; satu kata "data" saja memiliki tiga jawaban berbeda, namun semuanya menanyakan hal yang sama: apakah kata ini terdaftar dalam kamus atau tidak.'
 date: 2026-10-19
 category: 'Culture'
 tags:
   [
     'bahasa',
-    'dialek pendukung',
-    'kamus kementerian pendidikan',
+    'bahasa Mandarin Tiongkok',
+    'kamus Kementerian Pendidikan',
     'istilah lintas selat',
-    'aliran kosakata',
+    'mobilitas kosakata',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-10-19
+lastVerified: 2026-11-14
 lastHumanReview: false
-readingTime: 9
+readingTime: 24
+image: '/article-images/culture/zhiyu-misread-cover.svg'
+imageAlt: 'Kalimat terakhir di buku penghubung berbunyi "Jadi jika tidak diganti, perkiraan tidak akan berhasil", dengan kata "perkiraan" dilingkari pena merah dan diberi catatan di sampingnya "Lebih baik jangan gunakan istilah Tiongkok". Di sebelah kanan adalah entri kata "perkiraan" dalam Edisi Revisi Kamus Bahasa Mandarin Kementerian Pendidikan, yang mencantumkan dua makna: memperkirakan jumlah atau nilai, dan memprediksi situasi.'
+imageCredit: 'Taiwan.md Contributors（自製圖解）'
+imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 terminology_exempt: true
 rationale:
-  why_this_hook: '從教育部辭典「土豆」單一條目的三種釋義開場，讓讀者先看到官方資料本身就不只一個答案，再談民間清單的判定問題。'
-  whats_excluded: '不列「支語清單」的完整詞表，不評價任何一個詞該不該用，也不寫社群平台上誰出征誰的個案。日源詞、方言詞與港澳詞的爭議案例沒有在本次查證的官方頁面上出現，因此不寫入。'
-  where_it_hedges: '全文只採用兩個可直接查閱的官方頁面：教育部《重編國語辭典修訂本》「土豆」條，與《國語辭典簡編本》附錄「兩岸常用詞語對照表」。對照表只讀到第 1 頁（共 7 頁），因此列舉的例子也限於第 1 頁看得到的詞條。'
-  whos_pushing_back: '認為「支語」確實有明確判準、清單只是提醒用語變化的讀者；認為官方辭典與對照表本來就不該承擔判定功能的讀者；以及主張語言本來就會流動、不需要區分來源的讀者。'
+  why_this_hook: '從被紅筆圈住的兩個字進場，讓讀者先握住一個具體的人與一個具體的動作，再往外推到清單、辭典與工具的互相矛盾。官方辭典那一軸退出開場，壓進內文。'
+  whats_excluded: '不列任何「支語清單」的完整詞表，不評價單一詞該不該用。月台誤傳那一節收了一個具名個案，因為官方用詞就是從那則新聞進到報導裡的，其餘社群出征個案不收。四百年語言地層見〈台灣華語的演化〉，外來語層次見〈台灣外來語與語言接觸〉。「佛系」兩次進入中文的路徑寫到詞源分層為止，不展開日本雜誌企畫的內容細節，也不評價「佛系＋X」在台灣的使用正當性。'
+  where_it_hedges: '台灣基進黨主席王興煥 2026 年 9 月關於支語警察的發言，原始報導所在站台拒絕抓取，整段不寫入。「第一時間」在教育部《重編國語辭典修訂本》查詞目為 0 則，只記錄辭典這一側的結果，未查中國方面的來源。「貓膩」的波斯語詞源與老北京話歸屬都轉引自百度百科，正文標明引介來源，未另找語言學文獻覆核。「打call」的日語コール說只在中文維基〈御宅藝〉條找到，該句未掛行內註，文內據實標明。教育部兩岸常用詞語對照表共 7 頁，只讀到第 1 頁，舉例限於該頁。聯絡簿照片無具名師生，2020 年已流傳、2024 年再轉一輪。工具詞庫條數會變動，以查閱當下的 README 為準。'
+  whos_pushing_back: '認為支語確實有明確判準、清單只是提醒用語變化的讀者；認為辭典與對照表本來就不該承擔判定功能的讀者；主張語言本來就會流動、不必區分來源的讀者；以及認為語言滲透是國安問題、不該用誤判率淡化的讀者。本文站查證與保存，不站出征。'
 translatedFrom: 'Culture/支語誤判學.md'
-sourceCommitSha: '17c050aea'
-sourceContentHash: 'sha256:1e30defdc682821b'
-sourceBodyHash: 'sha256:dfb2654e36f7acb2'
-translatedAt: '2026-10-21T00:46:51+08:00'
+sourceCommitSha: '87e57fdd70'
+sourceContentHash: 'sha256:31f94deb249f2a3a'
+sourceBodyHash: 'sha256:014ae5e98376332e'
+translatedAt: '2026-12-01T19:03:01.087677+00:00'
 ---
 
-# Epistemologi Kesalahan Dialek Pendukung: Mengapa Satu Kata Bisa Sekaligus Menjadi Bahasa Taiwan dan Bahasa Tiongkok
+# Studi Kasus Salah Tafsir Bahasa: "Gūjì" yang Dilingkari Pulpen Merah
 
-> **Ringkasan 30 detik:** Entri "tanah kacang" (土豆) dalam Kamus Nasional Edisi Revisi Kementerian Pendidikan memberikan tiga makna sekaligus: nama lain untuk kacang tanah, kentang di wilayah daratan Tiongkok, dan nama lain untuk sejenis tanaman yang disebut teh labu. Sementara itu, "Tabel Perbandingan Istilah Lintas Selat" dalam Kamus Nasional Edisi Ringkas menempatkan "tanah kacang" di bawah entri "kentang" sebagai cara penuturan daratan, dengan entri yang sama juga mencantumkan "umbi gunung" dan "umbi pegunungan". Ketika dua sumber resmi ini disandingkan, cukup jelas mengapa pertanyaan "apakah ini dialek pendukung?" tidak memiliki jawaban tunggal.
+> **Ringkasan 30 Detik:** Sebuah foto buku penghubung dari tahun 2024 memicu perdebatan daring mengenai kata "gūjì" (估計; estimasi/mungkin), padahal kata ini memiliki dua makna dalam 《Kamus Bahasa Mandarin Revisi Kementerian Pendidikan》, dengan bukti literatur klasik mulai dari 《Jiu Tangshu》 hingga novel bahasa vernakular. Jika melihat daftar kesalahan tafsir, ada berbagai bentuknya: "māonì" (猫膩) dalam penjelasan Baidu Baike adalah kata serapan bahasa Persia dalam dialek Beijing lama; "wōxīn" (窩心) memiliki dua makna yang berlawanan di Tiongkok daratan; istilah "fóxì" (佛系; gaya Buddha) pertama kali diterjemahkan dari majalah Jepang oleh media Taiwan pada tahun 2014, lalu masuk kembali melalui internet Tiongkok pada akhir 2017. Pada Agustus 2026, seseorang yang sedang mengikuti kelas daring dengan laptop di peron Stasiun Taipei, karakter sederhana (simplified Chinese) di layarnya dianggap sebagai bukti pengumpulan intelijen agen komunis. Setiap penilaian menggunakan standar yang sama: apakah kata tersebut terdaftar dalam tabel atau tidak.
 
 ---
 
-## Satu Kata, Tiga Makna
+Seorang siswa menulis di buku penghubungnya bahwa ia berencana membeli sepatu karena sepatunya sudah berlubang besar, dan saat hujan, sepatu itu tampak seperti kolam bakteri. Kalimat terakhirnya adalah "Jadi kalau tidak ganti, gūjì (mungkin) tidak bisa." [^1]
 
-Mari kita lihat bagaimana kamus menulisnya. Entri "tanah kacang" dalam Kamus Nasional Edisi Revisi Kementerian Pendidikan mendefinisikannya sebagai: "Nama lain untuk 'kacang tanah'. Lihat entri 'kacang tanah'. Di wilayah daratan Tiongkok merujuk pada kentang. Nama lain untuk 'teh labu'. Semak abadi setengah tahunan. Daun majemuk tunggal. Rangkaian bunga berbentuk tandan, bunga berwarna ungu pucat. Polong buah dengan lima hingga delapan ruas."[^1]
+Guru tersebut melingkari kata "gūjì" dengan pulpen merah, lalu menulis di sampingnya: "Sebaiknya jangan gunakan istilah Tiongkok." [^1]
 
-Dalam satu entri ini, tiga hal berlaku sekaligus. Di Taiwan, "tanah kacang" merujuk pada kacang tanah, ini adalah cara penuturan sehari-hari. Di seberang selat, "tanah kacang" merujuk pada kentang. Dan dalam klasifikasi botani, "tanah kacang" juga merupakan nama lain untuk teh labu.
+Pada Mei 2024, foto ini viral di internet. Judul pertanyaan di papan PTT Bagua adalah "Apakah gūjì itu istilah dari seberang?". Foto yang sama sebenarnya sudah beredar di internet sejak tahun 2020 dan sempat memicu perdebatan saat itu. [^1][^2]
 
-Dengan kata lain, kata yang sama menempati satu posisi dalam masing-masing dari tiga sistem referensi yang berbeda. Setiap daftar yang kurang kolom "dalam konteks apa", berpotensi menganggap salah satu makna ini sebagai keseluruhan.
+《Kamus Bahasa Mandarin Revisi Kementerian Pendidikan》 mencantumkan kata "gūjì". Dalam definisinya, terdapat makna memperkirakan jumlah atau nilai suatu barang, serta memperkirakan situasi atau keadaan, dengan bukti literatur klasik mulai dari 《Jiu Tangshu》 hingga novel bahasa vernakular. [^3]
 
-## Seperti Apa Tabel Perbandingan Resmi
+Sebulan kemudian, Menteri Kebudayaan Li Yuan ditanya mengenai hal yang sama di Komite Pendidikan dan Kebudayaan Legislatif. Anggota legislatif menggunakan buku penghubung tersebut sebagai bahan interogasi. Li Yuan menjawab, "Saya agak sulit membayangkan guru mengkritik seperti itu." Ketika anggota legislatif menanyakan apakah istilah seperti _xiǎoránròu_ (idola tampan), _jiēdìqì_ (merakyat), _guīmì_ (sahabat karib), atau _pèngcí_ (memeras/menjebak) akan menjadi bagian dari perang budaya Tiongkok, ia menjawab, "Saya tidak merasa demikian." Dalam sesi yang sama, ia memberi contoh Jack Huang: "Anda akan mendapati (Jack Huang) berpidato dalam bahasa Inggris, diselingi bahasa Taiwan, dan juga mencoba berbicara bahasa Mandarin; itu semua adalah bahasa." Wartawan mencatat maksud lainnya: bahasa setiap generasi akan berubah, ia sendiri pun menggunakan kata "gūjì", dan kebudayaan harus diperkaya dengan penambahan, bukan dibatasi oleh bahasa. [^4]
 
-Sumber resmi lainnya adalah lampiran "Tabel Perbandingan Istilah Lintas Selat" dalam Kamus Nasional Edisi Ringkas Kementerian Pendidikan. Sumber datanya ditulis dengan sangat jelas: pertama adalah "Istilah Perbedaan Lintas Selat" dari Pusat Pengetahuan Bahasa Tionghoa, kedua adalah "Tabel Perbandingan Istilah Lintas Selat Harian • Istilah Umum", keduanya disediakan dengan izin dari Asosiasi Budaya Tionghoa.[^2]
+Dalam gelombang diskusi yang sama, guru bahasa Mandarin Chang Hsuan muncul di televisi untuk membedah penggunaannya. Laporan tersebut menulis bahwa ia menjelaskan "gūjì" lebih cocok digunakan untuk menghitung jumlah, dan menyarankan agar di Taiwan diganti menjadi "yīnggāi" (seharusnya). Ia juga pernah melihat siswa menulis _yyds_, _xiǎnyǎnbāo_, _shìpín_, _chōngdiànbǎo_, dan _suānnǎi_; kesimpulan dari laporan tersebut adalah bahwa guru tidak salah dalam mengoreksi siswanya. [^5]
 
-Format tabel ini adalah dua kolom: "Istilah Taiwan" di sebelah kiri, "Istilah Daratan" di sebelah kanan. Contoh yang dapat dilihat di halaman 1 meliputi:
+_Chōngdiànbǎo_ adalah power bank, _suānnǎi_ adalah yogurt; kata-kata tersebut masuk bersamaan dengan barangnya. "Gūjì" tidak membawa barang, hanya membawa nada bicara. Kamus mencantumkan makna estimasi, guru melingkari karena dianggap istilah Tiongkok, Li Yuan mengatakan ia juga menggunakannya, dan Chang Hsuan menyarankan untuk menggantinya menjadi "yīnggāi". Kata yang sama, empat cara pandang berbeda.
 
-| Istilah Taiwan | Istilah Daratan                                        |
-| -------------- | ------------------------------------------------------ |
-| Bekal nasi     | Kotak nasi                                             |
-| Blog           | Blog                                                   |
-| Laptop         | Komputer genggam / Notebook                            |
-| Garansi        | Garansi pabrik                                         |
-| Kentang        | Umbi gunung / Umbi pegunungan / Kentang / Tanah kacang |
-| Panda          | Panda raksasa / Panda / Panda besar                    |
-| Bowling        | Bowling / Bola gulir                                   |
-| Mangga         | Mangga / Mangga liar / Mangga                          |
+> **📝 Catatan Kurator:** Tindakan melingkari kata dengan pulpen merah secara implisit mengasumsikan bahwa orang yang melingkarinya memegang daftar yang lebih tepercaya daripada siswa. Namun, tidak ada kolom dalam daftar tersebut yang menuliskan siapa penyusunnya atau atas dasar apa kata tersebut dimasukkan. Beberapa daftar yang paling jujur justru mengakui ketidakakuratan mereka: tabel perbandingan milik Kementerian Pendidikan hanya menuliskan bagaimana kedua belah pihak mungkin mengucapkannya, tanpa menulis mana yang salah.
 
-Memahami format ini, akan terlihat bahwa tujuannya adalah "perbandingan" bukan "larangan". Tabel ini mengasumsikan bahwa masing-masing pihak memiliki satu set cara penuturan, menyandingkan keduanya, dan membiarkan pembaca tahu bagaimana pihak lain mungkin berbicara. Ini adalah sesuatu yang sama sekali berbeda dari daftar yang mengatakan "melihat kata-kata ini berarti Anda sedang dipengaruhi secara politis".[^2]
+Bagaimana bahasa Mandarin lintas selat bisa terbagi seperti sekarang, [evolusi bahasa Mandarin di Taiwan](/id/culture/taiwan-mandarin-evolution/) telah menuliskan lapisan-lapisannya. Kapan kata serapan menjadi milik sendiri, lihat [bahasa asing dan kontak bahasa di Taiwan](/id/culture/loanwords-and-language-contact-in-taiwan/). Di atas lapisan tersebut, terdapat satu tindakan yang lebih sempit: seseorang mulai melakukan "penangkapan", unit yang ditangkap adalah kata, dan ketika terjadi kesalahan penangkapan, itu pun berupa kata.
 
-## Satu Entri, Banyak Cara Penuturan
+## Satu Kata "Tǔdòu", Dua Jenis Tanaman
 
-Entri "kentang" dalam tabel mencantumkan empat cara penuturan daratan: umbi gunung, umbi pegunungan, kentang, tanah kacang. Ini berarti bahkan di seberang selat, hal yang sama tidak hanya memiliki satu cara penuturan, dan salah satunya "kentang" juga umum digunakan di Taiwan.
+Dalam 《Kamus Bahasa Mandarin Revisi Kementerian Pendidikan》, entri "tǔdòu" terbagi menjadi tiga makna: 「Nama lain dari 'luòhuāshēng' (kacang tanah). Lihat entri 'luòhuāshēng'.」、「Di Tiongkok daratan merujuk pada kentang (mǎlíngshǔ).」、「Nama lain dari 'húlúchá'. Tanaman semak menahun. Daun majemuk tunggal. Perbungaan tipe tandan, bunga berwarna ungu muda. Polong buah memiliki lima hingga delapan ruas.」[^6]
 
-Entri "panda" bahkan lebih menjelaskan masalahnya. Kolom cara penuturan daratan mencantumkan "panda raksasa / panda / panda besar", tiga kata berdampingan, salah satunya "panda" sama persis dengan penggunaan Taiwan. Jika sebuah daftar hanya memilih "panda raksasa" sebagai istilah Tiongkok dan membiarkan "panda" untuk Taiwan, akan menciptakan batas yang tidak ada dalam satu entri yang sama.[^2]
+Di Taiwan, "tǔdòu" merujuk pada kacang tanah, dan ini adalah penyebutan sehari-hari. Di seberang selat, "tǔdòu" merujuk pada kentang. Dalam klasifikasi botani, "tǔdòu" juga merupakan nama lain dari húlúchá. Satu kata yang sama memiliki posisi di tiga sistem referensi yang berbeda; daftar apa pun yang tidak menyertakan kolom "dalam konteks apa" berisiko menganggap salah satu makna tersebut sebagai satu-satunya arti.
 
-Entri "mangga" mencantumkan "mangga / mangga liar / mangga", tiga adalah cara penulisan buah yang sama dengan perbedaan dalam karakter alternatif dan kebiasaan regional, bukan posisi politik. Entri "bowling" menampilkan "bola gulir", ini adalah cara penuturan di beberapa wilayah di daratan, disandingkan dengan "bowling" Taiwan.[^2]
+![Tanaman dan bunga kacang tanah, yang merupakan tǔdòu dalam ucapan banyak orang Taiwan](https://commons.wikimedia.org/wiki/Special:FilePath/Arachis_hypogaea_002.JPG)
 
-Contoh-contoh ini menunjuk pada kesimpulan yang sama: tabel perbandingan mencatat "perbedaan", bukan "musuh". Menggunakannya sebagai alat penilaian akan menghadapi banyak kasus satu entri dengan banyak kata, dan setiap entri memerlukan penilaian ulang tentang "mana yang benar-benar dihitung".
+_Sumber gambar: [Wikimedia Commons: Arachis hypogaea 002.JPG](https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_002.JPG), penulis H. Zell, lisensi CC BY-SA 3.0. Gambar disematkan melalui URL eksternal, atribusi dan tautan lisensi harus tetap dicantumkan saat digunakan._
 
-## Mengapa Penilaian Menjadi Tidak Akurat
+![Berbagai varietas kentang. Tǔdòu dalam bahasa lisan di seberang selat sering kali merujuk pada ini](https://commons.wikimedia.org/wiki/Special:FilePath/Patates.jpg)
 
-Dari dua sumber di atas, dapat dirangkum tiga mekanisme yang menyebabkan penilaian menjadi tidak akurat, dan semuanya dapat diverifikasi tanpa perlu mengutip perdebatan daring.
+_Sumber gambar: [Wikimedia Commons: Patates.jpg](https://commons.wikimedia.org/wiki/File:Patates.jpg), difoto oleh Scott Bauer/ARS Departemen Pertanian AS, domain publik. Gambar disematkan melalui URL eksternal._
 
-Mekanisme pertama adalah polisemi. "Tanah kacang" adalah kacang tanah di Taiwan, kentang di seberang selat, dan kamus menempatkan kedua makna dalam satu entri. Mengatakan "ini adalah dialek pendukung" ketika melihat kata ini sama dengan mengabaikan penggunaan aslinya di Taiwan.[^1]
+Pada April 2023, buku teks biologi SMP terbitan Kang Hsuan menggunakan istilah "tǔdòu" untuk menyebut kentang, yang kemudian dibawa ke Legislatif untuk ditanyakan apakah itu merupakan operasi kognitif. Saat menjawab pertanyaan tersebut, Menteri Pendidikan Pan Wen-chung mengatakan, "Tǔdòu kami merujuk pada kacang tanah," dan juga menyatakan bahwa tidak mungkin proses peninjauan Kementerian Pendidikan meloloskan hal tersebut; buku teks yang telah disahkan oleh Institut Penelitian Pendidikan Nasional di bawah Kementerian Pendidikan pasti akan menggunakan istilah umum yang biasa digunakan di negara kita, dan jika penerbit melakukan kesalahan penulisan, Kementerian Pendidikan akan melakukan koreksi. Pernyataan Kang Hsuan menyebutkan bahwa tujuan penyusunan adalah untuk "menunjukkan beberapa kosakata berbeda yang digunakan dalam kehidupan sehari-hari, yang semuanya merujuk pada hal yang sama," dan menunjukkan bahwa definisi "tǔdòu" dalam 《Kamus Bahasa Mandarin Revisi Kementerian Pendidikan》 juga mencakup kentang. Kang Hsuan juga meminta maaf atas kontroversi opini publik yang dipicu oleh penggunaan istilah dalam buku teks tersebut, serta menyatakan bahwa konten buku teks harus melalui peninjauan oleh Institut Penelitian Pendidikan Nasional, dan selanjutnya akan mengirimkan konten revisi untuk ditinjau sesuai dengan prosedur administratif yang ditetapkan dalam peraturan pengesahan buku teks pendidikan. [^7]
 
-Mekanisme kedua adalah satu konsep memiliki banyak cara penuturan. Entri "kentang" mencantumkan empat cara, setiap daftar yang hanya mengakui salah satunya akan salah menilai tiga cara lainnya sebagai "bukan cara penuturan Tiongkok". Sebaliknya, mungkin juga salah menilai "kentang" yang sudah digunakan Taiwan sebagai istilah Tiongkok.[^2]
+Menteri tersebut menyampaikan dua hal dalam sesi itu: tǔdòu dalam ucapan orang Taiwan adalah kacang tanah, dan istilah ini seharusnya tidak lolos peninjauan. Namun, halaman di buku teks tersebut sebenarnya ingin mengajarkan hal ketiga: bahwa di beberapa konteks, kedua kata ini merujuk pada tanaman yang berbeda. Setelah dibaca sebagai operasi kognitif, prosedur peninjauan dan status kacang tanah tetap terjaga, sementara Kang Hsuan mengirimkan konten revisi kembali untuk ditinjau.
 
-Mekanisme ketiga adalah varian alternatif dan varian regional. "Mangga / mangga liar / mangga" dan "panda / panda raksasa / panda besar" semuanya adalah cara penulisan atau penamaan berbeda untuk hal yang sama, menyebarkan mereka ke dua kubu akan membuat daftar semakin panjang, namun semakin sulit digunakan.[^2]
+Saat membahas kosakata lintas selat, Asisten Profesor Wan Tsung-lun dari Departemen Bahasa Asing Universitas Yang Ming Chiao Tung menyebutkan drama tentang desa veteran Taiwan tahun 2008 berjudul 《Guāngyīn de gùshì》 (Kisah Waktu), di mana istilah "tǔdòu" digunakan untuk kentang. Beberapa kata mungkin sudah masuk ke Taiwan bersama keluarga dari luar provinsi (wàishěng) jauh sebelum era video pendek, bahkan belasan tahun sebelumnya. [^8]
 
-Ketiga mekanisme memiliki kesamaan: semuanya terjadi di bawah tingkat "kata". Untuk menilai sebuah kata, Anda harus terlebih dahulu tahu dalam konteks apa, merujuk pada apa, dan siapa yang menggunakannya, dan informasi ini tidak ada dalam daftar.
+## Ada Enam Cara Penyebutan dalam Kolom Parkinson
 
-## Mengubah "Apakah Ini" Menjadi "Bagaimana Menggunakannya"
+Dokumen resmi lainnya adalah lampiran "Tabel Perbandingan Istilah Umum Lintas Selat" dari 《Kamus Mandarin Ringkas》 yang diterbitkan oleh Kementerian Pendidikan. Sumber datanya tertulis dengan sangat jelas: pertama adalah "Perbedaan Penggunaan Istilah Lintas Selat" dari Basis Pengetahuan Bahasa Tionghoa, dan kedua adalah 《Tabel Perbandingan Kata Benda Umum Lintas Selat Setiap Hari》; keduanya disediakan atas izin dari Asosiasi Kebudayaan Tionghoa. [^9]
 
-Artikel ini tidak bermaksud mengklaim "dialek pendukung tidak ada" atau "tidak masalah menggunakan dialek pendukung". Apa yang ingin dikemukakan adalah hal lain: menggunakan daftar tanpa konteks untuk menilai sebuah kata akan memiliki tingkat kesalahan yang tinggi, dan arah kesalahannya tidak harus berpihak pada siapa pun.
+Tabel ini memiliki tiga kolom: paling kiri adalah indeks Zhuyin, tengah adalah "Istilah Taiwan", dan kanan adalah "Istilah Tiongkok daratan". Contoh yang dapat dilihat pada halaman 1 meliputi:
 
-Apa yang dapat dilakukan sumber resmi adalah menyediakan titik awal yang dapat dicari. Kamus Kementerian Pendidikan memberi tahu Anda berapa banyak makna yang dimiliki kata ini, tabel perbandingan memberi tahu Anda bagaimana kedua belah pihak mungkin berbicara. Mereka tidak dapat memberi tahu Anda "apakah harus digunakan", karena itu tidak pernah menjadi pekerjaan kamus.
+| Istilah Taiwan   | Istilah Tiongkok daratan                  |
+| ---------------- | ----------------------------------------- |
+| Biàndāng (Bento) | Héfàn                                     |
+| Blog             | Bókè                                      |
+| Laptop           | Shǒutí diànnǎo／Bǐjìběn／Bǐjìxíng diànnǎo |
+| Garansi          | Bǎoxiū                                    |
+| Kentang          | Yángyù／Shānyàdàn／Mǎlíngshǔ／Tǔdòu       |
+| Panda            | Xióngmāo／Māoxióng／Dàxióngmāo            |
+| Bowling          | Bǎolíngqiú／Dìguǎnqiú                     |
+| Mangga           | Mángguǒ／Méngguǒ／Múguǒ                   |
 
-Pendekatan yang benar-benar dapat dioperasionalkan adalah mengubah pertanyaan dari "apakah ini dialek pendukung" menjadi "bagaimana kata ini digunakan di Taiwan, dari mana asalnya, apakah ada cara penuturan yang lebih presisi". Jawaban pertanyaan pertama akan berubah sesuai versi daftar, jawaban pertanyaan kedua dapat diverifikasi satu per satu, dan setelah selesai, Anda akan tahu apa yang Anda katakan.
+Tujuannya adalah untuk perbandingan, bukan untuk pelarangan. Tabel ini berasumsi bahwa kedua belah pihak memiliki satu set penyebutan masing-masing, menempatkan keduanya berdampingan agar orang yang memeriksanya tahu bagaimana pihak lain mungkin mengatakannya. [^9]
 
-**Bacaan Lanjutan**:
+Pada kolom "Kentang", tercantum empat cara penyebutan di Tiongkok daratan, di mana salah satunya adalah "Mǎlíngshǔ" yang juga umum digunakan di Taiwan. Pada kolom "Panda", tercantum "Xióngmāo／Māoxióng／Dàxióngmāo", ketiga istilah tersebut ada bersamaan, dan "Māoxióng" sepenuhnya konsisten dengan penggunaan di Taiwan. Jika sebuah daftar hanya memilih "Xióngmāo" sebagai istilah Tiongkok dan menyisakan "Māoxióng" untuk Taiwan, maka hal itu akan menciptakan batasan yang tidak ada dalam satu entri kata yang sama. [^9]
 
-- [Evolusi Bahasa Mandarin Taiwan](/id/culture/taiwan-mandarin-evolution) — Kebijakan Bahasa Nasional Pasca-Perang dan Perubahan Bahasa Mandarin di Taiwan
-- [Bahasa Asing Taiwan dan Kontak Bahasa](/id/culture/loanwords-and-language-contact-in-taiwan) — Jalur Masuknya Kata Asing ke Bahasa Mandarin Taiwan
+Pada kolom "Mangga", tercantum "Mángguǒ／Méngguǒ／Múguǒ", ketiganya adalah cara penulisan berbeda untuk buah yang sama, perbedaannya terletak pada variasi karakter dan kebiasaan regional. Pada kolom "Bowling", muncul istilah "Dìguǎnqiú" yang disejajarkan dengan "Bǎolíngqiú" di Taiwan. Memisahkan variasi semacam ini menjadi dua kubu hanya akan membuat daftar semakin panjang namun semakin sulit digunakan. [^9]
+
+Seluruh tabel terdiri dari 7 halaman, dan indeks Zhuyin pada halaman 1 berhenti di huruf ㄈ (f), sehingga kata-kata yang terlihat terkonsentrasi pada beberapa konsonan awal. Dalam satu halaman terdapat pasangan satu-lawan-satu seperti "Bāoxiāng" berpasangan dengan "Bāojiān", "Bǎomǔ" dengan "Bǎoyùyuán", dan "Bù'èrjià" dengan "Yīkǒujià". Jenis lainnya adalah kolom Tiongkok daratan yang dimulai dengan istilah Taiwan: "Bēibāokè" berpasangan dengan "Bēibāokè／Bèinángkè", "Bālè" dengan "Bālè／Jīshǐguǒ", dan "Bǎitān" dengan "Bǎitān／Bǎitānzi／Bǎidìtān／Liàntānr". [^9]
+
+Pada kolom istilah Tiongkok daratan untuk "Penyakit Parkinson", tercantum: "Pàjīnsēn bìng／Bǎijīnsǔn zhèng／Bājīnsēn shì zhèng／Pàjīnsēn shì zhèng／Pàjīnsēn zònghézhèng／Zhènchàn mábì zònghézhèng". Ada enam cara penyebutan, dan salah satunya adalah istilah yang digunakan di Taiwan itu sendiri. [^9] Jika menggunakan tabel ini sebagai alat penilaian, seseorang akan menemui banyak kasus di mana satu kolom memiliki banyak istilah, dan setiap kolom memerlukan penilaian ulang untuk menentukan mana yang dianggap benar. Tanpa perlu mengutip perdebatan internet apa pun, halaman resmi Kementerian Pendidikan sendiri sudah mencantumkan hal tersebut di sana.
+
+## Stroberi Tidak Berasal dari Beijing
+
+Pada 27 Juli 2026, 《ETtoday News》 mengunggah sebuah kiriman berita yang disertai ilustrasi AI, memperingatkan untuk "waspada terhadap _zhīyǔ_ (istilah Tiongkok)". Entri Wikipedia bahasa Mandarin mengenai "_zhīyǔ_" mencantumkan komposisi daftar tersebut: "Dari 12 contoh yang tercantum, 7 pertama adalah istilah Hong Kong, termasuk 『dìtiě』 (MRT), 『biànlìdiàn』 (toko kelontong/minimarket), 『jìcāng』 (memasukkan bagasi), 『diàndānchē』 (sepeda motor), 『bōluó』 (nanas), 『shìduōbēilí』 (stroberi), dan 『jíshímiàn』 (mi instan)."[^10]
+
+Entri yang sama menuliskan kelanjutannya: "Kiriman ini segera memicu ketidakpuasan dari banyak netizen Hong Kong, yang mengecamnya sebagai 'omong kosong'." Serta "《ETtoday News》 hanya menghapus kiriman tersebut secara diam-diam tanpa melakukan koreksi."[^10]
+
+![Stroberi yang dipotong. Dalam bahasa Hong Kong disebut *shìduōbēilí*, merupakan transliterasi bunyi dari bahasa Kanton, bukan istilah Tiongkok daratan](https://commons.wikimedia.org/wiki/Special:FilePath/Strawberry_sliced.jpg)
+
+_Sumber gambar: [Wikimedia Commons: Strawberry sliced.jpg](https://commons.wikimedia.org/wiki/File:Strawberry_sliced.jpg), penulis Paolo Neo telah merilisnya sebagai domain publik. Gambar disematkan melalui URL eksternal._
+
+Wikipedia dalam entri yang sama memberikan definisi yang dapat digunakan untuk verifikasi: "Oleh karena itu, definisi '_zhīyǔ_' adalah istilah yang berasal atau bermula dari Tiongkok daratan, merupakan istilah khusus yang hanya digunakan di wilayah Tiongkok daratan, serta mencerminkan karakteristik penulisan dan tata bahasa Tiongkok daratan." Diikuti dengan pernyataan, "Namun, istilah-istilah yang ditunjuk oleh netizen sebagai '_zhīyǔ_' sering kali tidak sesuai dengan definisi tersebut." Contoh yang diberikan dalam entri adalah 『shìdì』 (Aktor Terbaik), 『qīngtí』 (anggur hijau), dan 『sānwényú』 (salmon); disebutkan bahwa kosakata Hong Kong dan Makau yang dituduh sebagai _zhīyǔ_ ini "semuanya dapat ditemukan jalur masuknya ke Taiwan di luar media sosial Tiongkok daratan".[^10]
+
+Kritik akademisi yang dicatat dalam entri tersebut adalah pola pikir "jika bukan Taiwan, maka itu Tiongkok", yang merujuk pada kecenderungan menganggap istilah apa pun yang tidak biasa digunakan oleh netizen Taiwan sebagai _zhīyǔ_. Kosakata Hong Kong dan Makau tepat berada di celah antara definisi dan praktik tersebut. Contoh "shìduōbēilí" yang disebutkan Wikipedia, baik di Taiwan maupun Tiongkok daratan, menyebutnya sebagai 「cǎoméi」 (stroberi). "Tízi" (termasuk 「qīngtí」/anggur hijau dan 「hēití」/anggur hitam) "selalu menjadi sebutan di wilayah berbahasa Kanton", sementara Tiongkok daratan biasanya menyebutnya 「pútáo」 (anggur), dan "hanya sedikit varietas yang diperkenalkan dari Hong Kong atau Makau" yang digunakan sebagai nama produk karena taktik pemasaran pedagang. Yang dikotak-kotakkan tersebut sebenarnya adalah bahasa sehari-hari dari tempat ketiga.[^10]
+
+![Sepeda motor dengan pelat hijau di jalanan Kaohsiung. *Diàndānchē* adalah istilah Hong Kong, yang termasuk dalam tujuh pertama daftar ETtoday](https://commons.wikimedia.org/wiki/Special:FilePath/Motorbikes_with_green_plates_in_Taiwan_2026_03_26_091449.jpg)
+
+_Sumber gambar: [Wikimedia Commons: Motorbikes with green plates in Taiwan 2026 03 26 091449.jpg](https://commons.wikimedia.org/wiki/File:Motorbikes_with_green_plates_in_Taiwan_2026_03_26_091449.jpg), penulis The Nature Box, menggunakan kontribusi domain publik CC0 1.0. Gambar disematkan melalui URL eksternal._
+
+## Nama Toko di Taipei yang Berasal dari Siaran Langsung "Lǎotiě" dari Timur Laut
+
+Istilah 「lǎotiě」 (老鐵) telah dimasukkan ke dalam daftar bahasa Tiongkok. Namun, rangkuman dari Feng Media pada Mei 2024 justru menelusuri asal-usulnya hingga ke wilayah Timur Laut: 「Istilah 『lǎotiě』 berasal dari dialek Timur Laut yaitu 『tiě gēmen』 (sahabat karib), yang digunakan sebagai panggilan untuk teman baik. Selain itu, terdapat istilah lain yang dapat saling menggantikan seperti _tiězi_, _gēmen_, dan _sǐdǎng_. Istilah ini awalnya digunakan oleh para penyiar (_streamer_) dari wilayah Timur Laut saat berinteraksi dengan penggemar mereka, dan secara bertahap menyebar luas di internet.」 Dalam artikel yang sama, dicatat pula istilah turunannya 「lǎotiě méi máobìng」 (老鐵沒毛病), dan disebutkan bahwa ada sebuah restoran di Taipei bernama 「Lǎotiě Méi Máobìng Suāncài Yú」 (老铁沒毛病酸菜魚).[^11]
+
+Karakter 「铁」 dalam nama toko tersebut adalah karakter Mandarin Sederhana. Perjalanan kata dari dialek Timur Laut ke siaran langsung internet, lalu masuk ke nama toko di Taipei, menunjukkan bahwa setiap tahapan dalam jalur ini terjadi di ranah masyarakat umum.
+
+Dalam artikel yang sama, di bawah entri 「Māonì」 (貓膩), diberikan definisi dan etimologi secara berurutan dengan kalimat pengantar 「berdasarkan Baidu Baike」. Definisinya tertulis: 「『Māonì』 termasuk dalam dialek Beijing lama, yang berarti celah atau ketidakwajaran dalam suatu hal.」 Selanjutnya disebutkan bahwa istilah ini awalnya berasal dari bahasa Persia _Ma'nee_, yang pada mulanya ditulis sebagai 「mǎ'nì」 (嗎兒逆) atau 「mǎ'nī」 (碼兒妮), yang berarti rahasia tersembunyi atau konspirasi. Hanya etimologi folklor di bagian akhir yang diberi label 「pendapat lain mengatakan」: bahwa kata 「nì」 (膩) berasal dari kata 「niào」 (尿/urin) kucing, dengan alasan bahwa kucing akan menggunakan serpihan atau pasir untuk menutupi kotoran dan urin mereka.[^11]
+
+Sebuah kata yang ditangkap sebagai istilah internet baru Tiongkok, dalam penjelasan asal-usulnya sendiri justru disebut sebagai kata serapan bahasa Persia yang masuk ke dialek Beijing lama, dengan tambahan teori folklor di sampingnya.
+
+Entri 「Dāzi」 (搭子) pada Wikipedia bahasa Mandarin menuliskan kata ini sebagai fenomena kontemporer: 「_Dāzi_ adalah mitra sosial terbatas yang dibentuk berdasarkan skenario khusus atau kebutuhan jangka pendek. Budaya _dāzi_ adalah sebuah model sosial yang mulai populer di Tiongkok pada tahun 2020-an」. Bagian latar belakang mengatribusikannya pada rasa muak kaum muda terhadap ketidaksetaraan dan pemerasan emosional dalam hubungan tradisional, serta rasa kesepian dan pengejaran efisiensi dalam urbanisasi. Asal-usul yang diberikan dalam entri tersebut hanya sampai tahun 2020-an, tanpa menelusuri lebih jauh ke dialek daerah.[^12]
+
+Sebuah artikel tambahan dari READr pada tahun 2021 mencatat sekumpulan salah tafsir yang berlawanan arah: 「Istilah 『qípā』 (奇葩) dan 『hǎopíng』 (好評) sebenarnya sudah digunakan di Taiwan dan tidak berasal dari Tiongkok, namun di forum internet Tiongkok, istilah-istilah ini berkembang menjadi makna yang sangat berbeda dengan konteks bahasa di Taiwan.」 Wartawan tersebut kemudian menjelaskan bahwa 「qípā」 di Taiwan memiliki penggunaan positif untuk menggambarkan seseorang yang luar biasa atau menonjol, sedangkan di internet Tiongkok telah menjadi kata bermakna negatif yang berarti aneh atau sulit dipahami.[^13]
+
+Entri 「Wōxīn」 (窩心) pada Wiktionary menuliskan perpecahan makna ini secara langsung ke dalam dua kolom definisi adjektiva: definisi pertama diberi label 「(bahasa lisan, Tiongkok utara) merasa tidak nyaman di hati, tertekan」, sedangkan definisi kedua diberi label 「(Taiwan, Tiongkok selatan, bahasa Kantonis Hong Kong) menyentuh hati, merasa hangat atau perhatian di hati」.[^14] Penulisan yang sama memiliki dua makna yang berlawanan di dalam wilayah Tiongkok, dan garis pemisahnya bukanlah selat: penggunaan di Taiwan berada di sisi yang sama dengan Tiongkok selatan dan bahasa Kantonis Hong Kong, serta berlawanan dengan Tiongkok utara.
+
+Semua jenis salah tafsir ini memiliki satu titik temu: semuanya terjadi pada lapisan di bawah kata itu sendiri. Untuk istilah dari Hong Kong atau Makau, perlu dilihat dari mana istilah tersebut masuk; untuk kata yang bentuknya sama tetapi maknanya berbeda (_homograf_), perlu dilihat apa yang dimaksud dalam kalimat tersebut; sedangkan karakter varian hanyalah cara penulisan lain dari hal yang sama. Satu kolom dalam daftar hanya dapat menampung satu bentuk kata, dan informasi-informasi ini tetap berada di luar kolom tersebut.
+
+## Fenomena "Buddhis" Pernah Datang ke Taiwan Dua Kali
+
+Majalah mode wanita Jepang 《non-no》 edisi Maret 2014 (dirilis 20 Januari) membuat sebuah proyek khusus sebanyak tiga halaman yang memperkenalkan tipe pria baru, dalam bahasa Jepang ditulis sebagai 「仏男子」 (_Butsu Danshi_), sementara istilah lain di majalah tersebut adalah 「僧職系男子」 (_Sōshoku-kei Danshi_). Laporan J-CAST News pada 15 Februari 2014 menyebutkan bahwa istilah tersebut hanyalah perubahan satu karakter dari istilah 「草食系」 (_Sōshoku-kei_ / tipe herbivora).[^35] Pada September tahun yang sama, China Times News menerjemahkannya ke dalam bahasa Mandarin dengan menulis bahwa 《non-no》 "bahkan memberikan kode 'Pria Buddhis' (佛系男) untuk tipe pria ini", dan menyambungkannya dengan "'Pria Herbivora' yang diciptakan oleh penulis Maki Fukasawa pada tahun 2006", serta menyatakan bahwa "setelah selang 8 tahun, majalah tersebut menganalisis adanya kemungkinan evolusi dari pria herbivora".[^36]
+
+Lebih dari tiga tahun kemudian, fenomena ini muncul kembali dengan jalur yang sepenuhnya berbeda. Laporan _Vision_ pada Januari 2018 menulis bahwa titik awal gelombang di Tiongkok adalah sebuah rumor: "Munculnya istilah baru ini bersumber dari sebuah rumor di internet", di mana Billie Wang (Dou Jingtong) dirumorkan telah mencukur rambut untuk menjadi biarawati, yang kemudian diikuti oleh rangkaian artikel bertajuk 《Gelombang pertama generasi 90-an sudah menjadi biksu》 yang mempopulerkan "Pemuda Buddhis" sebagai sebuah label.[^37] _Vision_ menempatkan titik awal ini sepenuhnya pada internet Tiongkok. Pada bulan yang sama, kolom opini di _Critical Watch_ menjelaskan perbedaan antara kedua kemunculan tersebut: istilah "Buddhis" di Jepang ditujukan untuk urusan percintaan, sedangkan istilah "Buddhis" yang kemudian muncul ini merujuk pada sikap apatis atau "masa bodoh" yang lebih luas.[^38] Di sisi Taiwan, _Dragon Mandarin_ (Fangyan) mengutip survei dari READr pada tahun 2021, menempatkan "Buddhis" dalam daftar 15 istilah populer Tiongkok yang paling sering digunakan pada tahun 2020, terselip di antara "Xueba" (pelajar berprestasi) dan "Video".[^17]
+
+Jadi, apakah "Buddhis" dapat dianggap sebagai bahasa slang (Zhīyǔ), jawabannya tergantung pada lapisan mana yang ditanyakan. Istilah proyek 「仏男子」 berasal dari Jepang dan pernah masuk ke Taiwan melalui media Taiwan sekali pada tahun 2014. Namun, konstruksi kata produktif 「佛系 + X」 serta makna semantik "masa bodoh" baru tumbuh di internet Tiongkok pada akhir tahun 2017. Pernyataan _Vision_ pada tahun 2021 yang menulis bahwa istilah tersebut "bersumber dari istilah 'Buddhis' di Tiongkok daratan yang digunakan untuk menggambarkan mentalitas kaum muda, yang kemudian populer hingga ke Taiwan" dapat diterima jika dibatasi pada konteks "menggambarkan mentalitas kaum muda".[^18] Kolom daftar hanya mampu menampung dua karakter, sehingga tidak cukup ruang untuk memasukkan pembagian lapisan makna ini.
+
+Entri Wikipedia bahasa Mandarin untuk 〈Otaku Gei〉 menuliskan 「打call, bahasa Jepang 『コール』」, di mana kalimat ini merupakan pernyataan editor itu sendiri.[^39] Di sisi media Taiwan, definisi yang diberikan oleh kedua media tersebut sama-sama merujuk pada konser musik. CNA pada 20 Desember 2017 melaporkan sepuluh istilah internet terbesar tahunan dari Kementerian Pendidikan Tiongkok, di mana "da call" menempati peringkat pertama. Definisinya sendiri menuliskan "bukan berarti menelepon, melainkan bagian dari budaya pendukung (_cheering culture_), sering digunakan dalam kalimat 'memberikan da call untuk seseorang', yang berarti memberi semangat atau bersorak untuk seseorang". Informasi selanjutnya mengenai sumbernya adalah: "berasal dari penggemar di bawah panggung yang mengikuti ritme musik pada konser, melakukan interaksi spontan dengan penampil melalui teriakan, melambaikan tongkat cahaya (_glow stick_), dan sebagainya". CNA menempatkan asal-usulnya pada lokasi konser, bukan pada bahasa Jepang.[^16] Sebulan kemudian, _Vision_ juga menulis bahwa "da call berasal dari konser".[^37]
+
+Saat mencari entri "dì yī shíjiān" (segera/saat itu juga) dalam 《《重編國語辭典修訂本》》, halaman hasil menunjukkan: "Masukkan 'dì yī shíjiān' untuk mencari 'entri', ditemukan 0 hasil di teks utama, dan 0 data terkait di lampiran".[^19]
+
+Wikipedia menuliskan asal-usul sebutan "zhīyǔ" (bahasa Tiongkok/Cina) sebagai berikut: "Asal-usul istilah ini tidak diketahui, kemungkinan merupakan singkatan dari 'zhīnà yòngyǔ' (istilah Zhina), catatan tertua yang dapat diverifikasi saat ini merujuk pada diskusi di 'Forum Asosiasi Yueyu' pada tahun 2010".[^10] Kolom dalam 《Taipei University Social Report》 pada November 2024 memberikan titik awal yang berbeda; ia menjelaskan terlebih dahulu bahwa Zhina awalnya adalah sebutan India kuno untuk Tiongkok, kemudian digunakan oleh Jepang dengan sikap merendahkan selama Perang Dunia II, sebelum akhirnya berubah menjadi kata bermakna negatif. Artikel tersebut selanjutnya menyebutkan bahwa setelah industri hiburan Tiongkok berkembang pesat dalam beberapa tahun terakhir dan banyak istilah populer mengalir ke Taiwan, seseorang di forum anonim Komica mulai menyingkat "Zhina" dengan "yòngyǔ" (istilah) menjadi "zhīyǔ" untuk merujuk pada istilah populer Tiongkok; kata-kata umum yang tercantum setelahnya adalah shìpín (video), nèijuǎn (persaingan internal yang berlebihan), zhìliàng (kualitas), dan yíngmále (menang sampai mati/sangat menang).[^20]
+
+"Zūndū jiǎdū" ditempatkan di kotak yang berlawanan dalam daftar dari kedua belah pihak. Ini adalah homofon dari "zhēnde jiǎde" (benar atau tidak/serius?), dengan titik awal yang jelas: laporan Hongwang yang dimuat ulang oleh China Economic Net pada Agustus 2023 menulis, "'Zūndū jiǎdū' adalah meme yang berasal dari blogger 'Bernese Mountain Bot', merupakan jenis teks lucu yang meniru cara bicara anak kucing atau anak anjing, yang berarti 'benar atau tidak?'".[^40] Pada 11 Oktober 2024, Kantor Urusan Siber Tiongkok dan Kementerian Pendidikan menerbitkan pemberitahuan untuk mengerahkan operasi khusus "Qīnglǎng: Menstandarisasi Penggunaan Bahasa dan Tulisan Internet", dengan tujuan memberantas masalah menonjol seperti "penyimpangan bunyi, bentuk, dan makna, pembuatan slang internet yang buruk (meme), serta penyalahgunaan ekspresi yang ambigu".[^21] Dua hari kemudian, "People's Comment" dari People's Daily menyebutkan istilah tersebut: "'Yǔ nǚ wú guā', 'zūndū jiǎdū', 'nǐ gè lǎo liù', 'wán là', 'xì gǒu'... selama beberapa waktu terakhir, berbagai slang internet dan meme buruk sering muncul".[^41]
+
+Pada bulan Desember tahun yang sama, Net Temperature di Taiwan menempatkannya di peringkat ke-9 dalam daftar istilah populer yang meledak pada tahun 2024, dengan deskripsi "salah satu istilah homofon yang populer tahun ini".[^42] Di sisi Taiwan, empat kata ini tidak dapat ditemukan dalam entri Wikipedia untuk "zhīyǔ", dan bahkan tidak ada entri untuk "bèn tā qīnlüè" (bodoh karena agresi). Daftar Beijing ingin menghapusnya, sementara daftar Taiwan menganggapnya sebagai istilah populer lokal.
+
+## Radar Ingin Mengubah "Huāshēng" Menjadi "Mǎlíngshǔ"
+
+Menangkap istilah kini tidak perlu lagi menunggu orang mengetik "Zhīyǔ" di kolom komentar.
+
+Ekstensi Chrome "China Terminology Radar" memindai halaman web, dan istilah yang cocok akan ditandai dengan warna kuning. Penulisnya membuka kode daftar padanannya secara sumber terbuka (open source), dan juga menuliskan tujuannya dalam README: untuk meningkatkan sensitivitas masyarakat Taiwan terhadap penggunaan bahasa, itulah sebabnya dinamakan "China Terminology Radar", "dan bukan 'Zhīyǔ Radar' yang bermakna peyoratif". Dalam tabel tersebut, "gūjì" (estimasi) dipadankan dengan "kěnéng, dàgài, yùgū" (mungkin, kira-kira, perkiraan), dan "tǔdòu" (kentang) dipadankan dengan "mǎlíngshǔ" (kentang/kentang goreng).[^22] Penanda kuning tidak membaca kalimat sebelum atau sesudahnya; ia hanya bertanya apakah istilah tersebut ada dalam daftar. Jika memindai buku penghubung siswa, ia akan menyarankan siswa untuk menggantinya dengan aktivitas yang sebenarnya mereka lakukan. Jika memindai "huāshēng" (kacang) yang diucapkan orang Taiwan, ia akan menyarankan penggantian dengan jenis tanaman lain.
+
+Proyek sumber terbuka taiwanizer secara terang-terangan menyebut dirinya sebagai "polisi Zhīyǔ", dan membagi penilaian menjadi empat tingkat. Istilah yang pada dasarnya tidak digunakan di Taiwan akan langsung diubah: _ruǎnjiàn_ (perangkat lunak) menjadi _ruǎntǐ_, _shìpín_ (video) menjadi _yǐngpiàn_, _mòrèn_ (default) menjadi _yùshè_. Istilah yang juga digunakan di Taiwan namun sudah masuk ke sana akan dimasukkan ke dalam "zona abu-abu", hanya dicantumkan untuk meminta orang melakukan pengecekan tanpa paksaan. Untuk istilah lintas selat yang memiliki kata yang sama tetapi makna berbeda, tidak akan pernah diubah secara otomatis, melainkan hanya diberi peringatan; _tǔdòu_ adalah salah satu contohnya. Istilah yang terlihat seperti istilah Tiongkok namun sebenarnya sudah digunakan di Taiwan akan dimasukkan ke dalam daftar putih (whitelist). README bahasa Inggris menjelaskan celahnya dengan sangat gamblang: sebagian besar korpus bahasa Mandarin pada model-model tersebut berbasis aksara sederhana dan sumber dari Tiongkok, sehingga output aksara tradisional sering kali berupa bentuk karakter tradisional yang dipadukan dengan kosakata Tiongkok; konversi sederhana-tradisional pada tingkat karakter tidak dapat memperbaiki masalah ini.[^23]
+
+Ekstensi penerjemah web Shinkansen menetapkan 26 kata terlarang secara default untuk "Bahasa Mandarin Tradisional (Taiwan)", yang ditulis di bagian akhir _system prompt_, dengan permintaan eksplisit agar hasil terjemahan tidak menggunakan kosakata di kolom kiri. _shìpín_ menjadi _yǐngpiàn_, _ruǎnjiàn_ menjadi _ruǎntǐ_, _yònghù_ (pengguna) menjadi _yòngshǐzhě_, _shùjù_ (data) menjadi _zīliào_, _yīnpín_ (audio) menjadi _yīnxùn_, dan _jiànzhǐ_ (menargetkan) menjadi _zhēnduì_.[^24]
+
+Untuk dua kata "shùjù" (data), laporan statistik, laporan penelitian, dan judul berita di Taiwan menggunakannya setiap hari. Namun, 26 aturan tersebut memasukkannya ke dalam daftar kata yang wajib diganti. taiwanizer memasukkannya ke dalam zona abu-abu dan tidak mengubahnya secara otomatis. Tabel padanan Radar tidak mencakup kata ini; yang akan ditandai kuning adalah "shùjùkù" (database). Untuk satu istilah "shùjù" yang sama, tiga alat memberikan tiga jawaban berbeda.[^22][^23][^24]
+
+Proyek keterampilan sumber terbuka localization-tw mengintegrasikan perbedaan kosakata lintas selat dari basis pengetahuan bahasa Mandarin ke dalam proses penerjemahan. Catatan pada contoh perintah di README menyebutkan pengambilan seluruh sekitar 4.800 kosakata. Kumpulan kosakata tersebut harus diambil sendiri menggunakan skrip; daftar padanan yang disertakan dalam proyek tersebut dinyatakan dalam README sebagai "tabel referensi asli" dan "tidak mewakili sumber yang lengkap". Proyek ini menuliskan padanannya sendiri dalam bentuk contoh kalimat: kalimat istilah Tiongkok adalah 「请您通过以下链接获取软件的默认配置信息」, sedangkan istilah Taiwan diubah menjadi 「請透過以下連結取得軟體的預設設定資訊」.[^25] _tōngguò_ (melalui), _liànjiē_ (tautan), _huòqǔ_ (mendapatkan), _ruǎnjiàn_ (perangkat lunak), _mòrèn_ (default), _pèizhì_ (konfigurasi), _xìnxī_ (informasi); setelah seluruh kalimat diganti, rasanya seperti membaca buku panduan dari Taiwan. Kata "gūjì" yang dilingkari dalam kalimat buku penghubung dipadankan dengan tiga kata pengganti dari tabel Radar; dengan mengambil "dàgài" (kira-kira), kalimatnya menjadi: 「不換大概是不行的了」 (Sepertinya tidak bisa jika tidak diganti).[^22] Maknanya tetap sama, namun perasaan "dikoreksi" itu tetap ada.
+
+README bahasa Inggris OpenCC menjelaskan bahwa proyek ini menangani variasi karakter sekaligus kebiasaan penggunaan kata di berbagai wilayah, dengan contoh "shǔbiāo" (mouse komputer) dan "huáshǔ" (mouse).[^26] Kata _huáshǔ_ muncul setiap hari di daftar harga toko komputer di Taiwan, dan tidak ada orang yang akan menandainya sebagai Zhīyǔ. Mengganti karakter menjadi bentuk Taiwan dan mengganti kosakata menjadi istilah umum di Taiwan sering dianggap sebagai satu hal yang sama. Masalah dengan "gūjì" terletak pada fakta bahwa kedua belah pihak menggunakan penulisan yang sama, namun fungsinya dalam kalimat berbeda.
+
+Basis data sumber terbuka Taiwan, 「Ben Ta Qin Lü」, mendefinisikan "lǎotiě" sebagai 「berasal dari Tiongkok timur laut, berarti 'teman dekat', panggilan untuk sahabat」, dengan contoh kalimat yang disusun berdampingan dalam dua kolom: 「Taiwan」 dan 「Tiongkok」. Proyek ini juga membuat label terpisah bernama "kosakata agresif", yang didefinisikan sebagai 「kosakata yang digunakan melalui sensor opini Tiongkok dan ideologi Partai Komunis Tiongkok」, dengan contoh penggunaan di mana Tiongkok sering menggunakan istilah "lǐngdǎo" (pemimpin) untuk merujuk pada Presiden Taiwan, atau menggunakan "Taiwan dìqū" (wilayah Taiwan) untuk menyiratkan bahwa Taiwan bukanlah sebuah negara. Di bagian kaki halaman disebutkan bahwa proyek ini berasal dari Taiwan, kode sumbernya menggunakan lisensi MIT, dan paragraf teksnya dirilis di bawah CC0.[^27]
+
+> **📝 Catatan Kurator:** Tabel padanan dari Kementerian Pendidikan dan basis kosakata localization-tw berasal dari sumber hulu yang sama, yaitu perbedaan penggunaan kosakata lintas selat dalam basis pengetahuan bahasa Mandarin. Kumpulan entri yang sama, di pihak resmi dianggap sebagai "bagaimana kedua belah pihak mungkin mengatakannya", namun di tangan alat-alat ini, berubah menjadi aturan untuk penggantian otomatis.
+
+## Berjalan ke Utara dengan Tenang
+
+Kosakata juga akan berjalan ke utara.
+
+Pada 12 Juni 2017, Wang Shih-chien yang saat itu menjabat sebagai anggota dewan, dalam sesi tanya jawab di parlemen mengenai kemajuan pembangunan arena Universiade kepada Wali Kota Taipei saat itu, Ko Wen-je, mengejek Ko Wen-je: "Seharusnya awalnya dilakukan dengan tenang dan penuh kemudahan, tapi sekarang malah terburu-buru dan merangkak kesana-kemari!" [^28] Versi TVBS mencatat bahwa ia mengkritik Pemerintah Kota Taipei telah menghabiskan NT$17 miliar untuk persiapan Universiade. [^29]
+
+![Ruang sidang Dewan Kota Taipei. Tanya jawab Wang Shih-chien pada tahun 2017 dilakukan di ruang sidang ini, foto diambil pada tahun 2022](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_City_Council_Hall_Assembly_Hall.jpg)
+
+_Sumber gambar: [Wikimedia Commons: Taipei City Council Hall Assembly Hall.jpg](https://commons.wikimedia.org/wiki/File:Taipei_City_Council_Hall_Assembly_Hall.jpg), diambil oleh Pemerintah Kota Taipei pada 17 Agustus 2022, digunakan berdasarkan deklarasi informasi terbuka situs web pemerintah, wajib mencantumkan sumber sebagai Taipei City Government._
+
+Pada 5 Oktober 2025, musisi Tiongkok Wang Bo mengedit ulang video tanya jawab tersebut dengan potongan video lain yang berbunyi "Bicara bohong sambil melek! Apa yang kau sesali? Apa yang kau tangisi? Payah sekali!" lalu menggubah musiknya menjadi lagu berjudul 〈Méichūxī〉 (Tidak Berguna). [^29] Versi Feng Media menulis pengubahnya sebagai "blogger musik 'Wang Bo'", dan lagunya ditulis sebagai single elektronik. [^30]
+
+Pada 21 Desember 2025, aktor pria Tiongkok Zhang Linghe memenangkan penghargaan Artis Menawan Tahunan di "2025 Tencent Video Star Awards" di Kota Haikou, Provinsi Hainan. [^29] Saat menerima wawancara di belakang panggung untuk program hiburan Tencent Video 《CHUXI》, pembawa acara memintanya berbagi tren internet yang paling berkesan pada tahun 2025, dan jawabannya adalah: "Di internet sering ada itu... cōngcóngróngróng (dengan tenang), yóurènyǒuyú (penuh kemudahan)..." [^28]
+
+Dari podium tanya jawab Dewan Kota Taipei hingga belakang panggung upacara penghargaan di Haikou, ungkapan ini telah menempuh perjalanan selama lebih dari delapan tahun, tanpa ada satu pun daftar yang mencatat perjalanannya ke utara.
+
+Kosakata yang masuk dari selatan juga akan diserap, dan hambatan pertamanya sering kali adalah tidak adanya padanan kata yang sesuai di Taiwan. Kolom dalam _Taipei University Social Report_ pada November 2024 menulis: "Sebagian istilah Tiongkok mencerminkan fenomena sosial budaya setempat di Tiongkok, seperti 'pòfáng' (pertahanan mental ditembus), 'nèijuǎn' (persaingan internal yang tidak berarti), 'tǎngpíng' (sikap pasif melawan persaingan sengit), dan lain-lain. Kata-kata ini tidak memiliki kata pengganti langsung di Taiwan, sehingga dimasukkan ke dalam masyarakat Taiwan apa adanya, dan oleh sebagian orang dianggap sebagai 'kata serapan'." [^20] _Vision_ pada tahun 2021 menulis bahwa istilah "tǎngpíng" di Tiongkok daratan "dapat menjadi fenomena kata populer yang meledak selama lebih dari dua bulan tanpa perlu dorongan pemerintah atau promosi perusahaan". [^18]
+
+_Net Temperature_ pada April 2023 merangkum diskusi daftar bahasa slang di PTT, di mana istilah "jiēdìqì" (membumi/relate) termasuk di dalamnya; jurnalis menulis bahwa "banyak orang menunjukkan bahwa istilah seperti 'jiēdìqì', 'gěilì' (keren/bertenaga), 'zhìliàng' (kualitas), 'shuǐpíng' (level), dan 'zǒuxīn' (tulus/dengan hati) adalah istilah Tiongkok yang membuat mereka merasa risih". [^31] Penulis Chu Yu-hsun dalam wawancara dengan Radio Central juga sering menggunakan istilah ini, tetapi dengan arah yang berlawanan: "Taiwan tidak memiliki kata yang sama dengan 'jiēdìqì', konsep itu sangat indah." Ia berpendapat bahwa sesekali menggunakannya tidak masalah, namun sesuatu yang sudah dimiliki sendiri seharusnya konsepnya dilindungi. Berdasarkan standar penilaiannya hingga ke tingkat kata: "Setiap kata itu berbeda, tidak ada satu pun kata yang dapat saling menggantikan". [^8]
+
+Profesor He Wan-shun dari Departemen Sastra Asing Universitas Tunghai dalam wawancara yang sama berpendapat untuk menjadikan hal-hal yang dipinjam sebagai milik sendiri. Ia mengatakan bahwa penggunaan "OK" oleh orang Taiwan sudah bukan bahasa Inggris lagi, "fu" adalah bahasa Mandarin, dan "feel" adalah bahasa Inggris. "Eh, saya OK kok," kata beliau, di mana "OK" tersebut telah terlokalisasi, "Anda tinggal menyerapnya, maka itu akan menjadi bahasa Anda!" [^8]
+
+Chu Yu-hsun memberikan contoh lain dari lagu Tiongkok 〈Tiàolóujī〉 (Roller Coaster). Liriknya membandingkan perasaan dengan roller coaster; jika diganti dengan istilah "zìyóuluòtǐ" (jatuh bebas), secara tata bahasa benar, tetapi Radio Central mencatat pendapatnya bahwa hal itu akan membawa kesan istilah akademis yang lebih rasional dan dingin, sehingga bahaya dari wahana permainan tersebut menjadi luntur. Penggantian dalam daftar semacam itu akan ikut menggantikan "suhu" atau rasa dari kata tersebut. Dai Yu-hui kemudian menyebutkan tentang "tǎngpíng": kata ini datang dari Tiongkok, dan pemerintah Tiongkok tidak menyukainya karena kata tersebut menggambarkan protes diam pemuda terhadap tekanan. [^8]
+
+## Audio Pembelajaran yang Terbuka di Peron
+
+Pada siang hari tanggal 29 Agustus 2026, seorang pria bermarga Kao sedang menunggu temannya di peron MRT Stasiun Taipei. Saat ia menggunakan laptop untuk mendengarkan file audio, aktivitasnya direkam dan diunggah ke internet. Tulisan aksara Tionghoa Sederhana yang muncul di layar adalah "Sistem Fotosintesis Zona Perang 2". Netizen mencurigai bahwa ia adalah agen komunis yang sedang mengumpulkan intelijen di Taiwan. Anggota Legislatif dari Partai Progresif Demokratik (DPP), Lin Chu-yin, segera mengunggah pernyataan di media sosial, menyatakan bahwa jika pengumpulan intelijen tersebut benar adanya, maka itu merupakan masalah keamanan nasional yang serius, dan mendesak otoritas keamanan untuk melakukan penyelidikan ketat. Polisi dari Sektor Xinyi menelusuri kasus ini dan menemukan bahwa pria bermarga Kao tersebut telah membeli kursus manajemen keuangan investasi daring; ia biasanya menggunakan nama pengguna dan kata sandi untuk masuk ke situs pembelajaran tersebut. Saat kejadian, ia sedang mendengarkan materi pelajaran sambil menunggu temannya, dan rangkaian kata tersebut hanyalah "kode grup untuk pakar investasi dan kursus", tidak ada hubungannya dengan perang intelijen. Pada malam tanggal 30 Agustus, Lin Chu-yin mengunggah siaran pers dari Sektor Xinyi yang menyatakan bahwa kasus ini adalah sebuah "insiden salah informasi". Saat reporter menyampaikan pernyataan polisi, istilah yang digunakan adalah "membuka audio pembelajaran".[^32]
+
+![Peron 1 MRT Stasiun Taipei. Posisi layar laptop tersebut terpotret berada di peron stasiun ini](https://commons.wikimedia.org/wiki/Special:FilePath/MRT_Taipei_Main_Station_Platform_1_20070503.jpg)
+
+_Sumber gambar: [Wikimedia Commons: MRT Taipei Main Station Platform 1 20070503.jpg](https://commons.wikimedia.org/wiki/File:MRT_Taipei_Main_Station_Platform_1_20070503.jpg), penulis Taiwan Junior (台灣少年), lisensi ganda termasuk CC BY-SA 3.0. Gambar disematkan dari URL eksternal._
+
+Setelah diklarifikasi, istilah yang dipersoalkan diganti dengan istilah yang digunakan oleh pihak kepolisian. Kata "audio" (音頻) yang ditulis reporter saat menyampaikan pernyataan Sektor Xinyi sebenarnya sudah tercantum dalam 26 daftar di Shinkansen, dan secara default harus diubah menjadi "audio/suara" (音訊).[^24][^32]
+
+Pada 9 September 2026, konferensi pers rutin Kantor Urusan Taiwan (TAO) menanggapi pertanyaan media Tiongkok daratan. Reporter khusus United Daily News, Chen Yu-sung, mencatat perkataan juru bicara Chen Bin-hua: bahwa otoritas DPP dan kekuatan kemerdekaan Taiwan semakin "mozheng" (terobsesi/mengalami delusi) dalam hal "selalu menentang Tiongkok" dan "melawan Tiongkok". Ia melanjutkan dengan mengatakan, mulai dari menganggap penggunaan istilah Tiongkok daratan oleh warga Taiwan sebagai ancaman besar, hingga berimajinasi bahwa karakter aksara Tionghoa Sederhana tertentu adalah infiltrasi mata-mata, "ini bisa dikatakan sebagai sikap paranoid yang melihat bayangan busur sebagai ular atau mengira semak-semak adalah tentara".[^33]
+
+Pada konferensi pers rutin Komisi Urusan Tiongkok (MAC) keesokan harinya, Wakil Ketua Liang Wen-chieh menyatakan bahwa ketidakmampuan untuk saling memahami kosakata bukanlah hal yang aneh. Mengingat meningkatnya gangguan pesawat dan kapal militer Tiongkok di sekitar Taiwan serta banyaknya kasus keamanan nasional dalam beberapa tahun terakhir, wajar jika masyarakat merasa waspada atau tidak senang; apa yang disebut sebagai "polisi bahasa Zhī Yǔ" kemungkinan besar adalah reaksi alami tersebut. Pernyataan aslinya adalah: "Saya berpendapat bahwa ini disebabkan oleh perilaku arogan dari pihak seberang (Tiongkok daratan), dan ini adalah sesuatu yang harus direfleksikan oleh pihak seberang sendiri".[^34]
+
+Dalam peristiwa yang sama, Beijing mengatakan Taiwan bersikap paranoid, sementara Taipei mengatakan ini disebabkan oleh keangkuhan pihak seberang. Kedua belah pihak membahas tentang penggunaan bahasa itu sendiri, namun dengan arah yang berlawanan.
+
+## Setelah Beiping Berganti Nama Menjadi Beijing
+
+He Wan-shun menelusuri daftar tersebut hingga ke ujungnya dalam wawancara di CNR. Apakah istilah "Beiping" yang digunakan Kuomintang sebelumnya, lalu kemudian diganti menjadi "Beijing", dapat dianggap sebagai terminologi Tiongkok? Apakah "Sabuk dan Jalan" (_Belt and Road Initiative_), Xi Jinping, atau Partai Komunis Tiongkok juga termasuk? Jika daftar tersebut ingin konsisten dari awal hingga akhir, maka nama diri (proper noun) pun harus dimasukkan ke dalam tabel. Ia juga membedah penggunaan istilah "Zhīyǔ" itu sendiri. _Zhishi_ adalah istilah yang digunakan oleh rezim militerisme Jepang selama Perang Dunia II. Saat ini, ketika rudal Tiongkok daratan membidik Taiwan, ada orang yang merasa bahwa menggunakan istilah "istilah Tiongkok" atau "istilah Tiongkok daratan" tidak cukup menunjukkan kebencian dan niat jahat; oleh karena itu, mereka meminjam bahasa dari rezim yang dulu menindas Tiongkok, dengan mengatakan, "Jadi Anda bersembunyi di balik militerisme Jepang." Ia tidak mendukung tindakan mengoreksi penggunaan kata orang lain di mana-mana, dan perkataan aslinya adalah: "Populisme dan demokrasi hanya dibatasi oleh sehelai benang tipis".[^8]
+
+Dai Yu-hui mengalihkan kewaspadaan dari kata itu sendiri: "Yang benar-benar perlu diwaspadai adalah penggunaan kosakata tertentu yang disertai dengan penerimaan kerangka politik tertentu." Istilah _nèidì_ (pedalaman) dan _dàlù_ (daratan) merujuk pada cakupan geografis yang sama, namun kerangkanya berbeda.[^8]
+
+Wan Zong-lun mengamati bahwa diskusi terkait hal ini sudah ada sejak tahun 2004 hingga 2014. Sekitar setelah tahun 2018, seiring dengan menegangnya hubungan lintas selat dan mulai munculnya video pendek, pengawasan terhadap istilah menjadi semakin nyata. Pada tingkat kosakata, hal-hal baru yang muncul setelah hilangnya interaksi biasanya akan bercabang; di Taiwan disebut _guāngdī_ (CD), sementara di seberang disebut "guāngpán"; USB disebut _suíxiǎnshè_ di Taiwan, sedangkan di seberang adalah "U-pán". Pada tingkat sintaksis, bahasa Mandarin di Taiwan terbiasa menggunakan "yǒu méiyǒu" untuk menunjukkan penyelesaian, seperti "nǐ yǒu chī bǎo ma", sementara cara standar di seberang adalah "nǐ chī bǎo le ma". Ia mengakui bahwa bahasa Mandarin pada dasarnya adalah unsur asing bagi Taiwan, sehingga secara praktis sangat sulit untuk menarik garis batas yang jelas mengenai apa itu terminologi Tiongkok.[^8] Bagaimana ungkapan sehari-hari berkembang menjadi sebuah metode identifikasi telah ditulis dalam artikel lain tentang [Karakteristik Bahasa Lisan Taiwan](/id/culture/taiwanese-colloquial-speech/).
+
+Kategori "Zhīyǔ" memang ada, dan orang-orang yang peduli pun benar-benar memperhatikannya. Namun, hal yang tidak bisa dipertahankan adalah menggunakan daftar tanpa konteks untuk menghakimi sebuah kata: tingkat kesalahannya sangat tinggi, dan arah kesalahannya belum tentu memihak ke sisi mana pun. Dari 12 contoh milik EBC, 7 di antaranya adalah bahasa Hong Kong; kata "qípā" (aneh/unik) sebenarnya sudah digunakan oleh orang di Taiwan; kata "wōxīn" (menyentuh hati) memiliki dua makna yang berlawanan hanya di dalam wilayah Tiongkok; istilah "zūndū jiǎdū" masuk dalam daftar bahasa gaul populer tahunan di Taiwan, namun di Beijing justru masuk dalam daftar bahasa slang yang harus ditertibkan; bahkan istilah "dì yī shíjiān" (segera/pada kesempatan pertama) tidak memiliki entri dalam kamus Kementerian Pendidikan.
+
+Kamus Kementerian Pendidikan memberi tahu Anda beberapa makna dari sebuah kata, sementara tabel perbandingan memberi tahu Anda bagaimana kedua belah pihak mungkin mengucapkannya. Mereka tidak dapat memberi tahu Anda apakah suatu kata sebaiknya digunakan atau tidak, karena itu bukanlah tugas sebuah kamus.
+
+Jika pertanyaannya diubah menjadi "bagaimana kata ini digunakan di Taiwan, dari mana asalnya, dan apakah ada cara penyebutan yang lebih akurat", maka kamus Kementerian Pendidikan, tabel perbandingan, maupun bagian README pada alat bantu dapat menjawabnya. Namun, untuk pertanyaan "apakah ini termasuk Zhīyǔ", tidak satu pun dari mereka yang bisa menjawab.
+
+Pena merah berhenti pada dua kata. Kalimatnya masih ada, lubang besar pada sepatu itu pun masih ada. Stabilo kuning, 26 kata terlarang, dan interogasi di Legislatif, semuanya menggunakan penggaris yang sama: apakah kata ini ada dalam daftar atau tidak. Ketika hanya ada satu penggaris, ia dapat mengukur kata, tetapi tidak dapat mengukur air di dalam sepatu.
+
+## Bacaan Lanjutan
+
+- [Evolusi Bahasa Mandarin di Taiwan](/id/culture/taiwan-mandarin-evolution): Kebijakan bahasa nasional pasca-perang dan perubahan bahasa Mandarin di Taiwan.
+- [Kata Serapan dan Kontak Bahasa di Taiwan](/id/culture/loanwords-and-language-contact-in-taiwan): Jalur masuknya kata serapan ke dalam bahasa Mandarin di Taiwan.
+- [Karakteristik Bahasa Lisan Taiwan](/id/culture/taiwanese-colloquial-speech): _Bù hǎoyìsi_, _há_, _xiǎo lǎoshǔ_; bagaimana ungkapan sehari-hari berkembang menjadi metode identifikasi.
+
+## Sumber Gambar
+
+- Sampul 〈紅筆圈住的「估計」〉: SVG buatan kontributor Taiwan.md, CC BY-SA 4.0, disimpan di `public/article-images/culture/zhiyu-misread-cover.svg`. Kalimat terakhir dan anotasi pena merah pada buku penghubung adalah konten verbatim dari sumbernya; beberapa baris sebelumnya digambarkan dengan garis tulisan tangan tanpa memulihkan tulisan aslinya. Dua makna dan cakupan bukti tekstual pada kartu kamus berasal dari 《重編國語辭典修訂本》.[^1][^3]
+- [Wikimedia Commons: Arachis hypogaea 002.JPG](https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_002.JPG) — Tanaman dan bunga kacang tanah, difoto oleh H. Zell, CC BY-SA 3.0.
+- [Wikimedia Commons: Patates.jpg](https://commons.wikimedia.org/wiki/File:Patates.jpg) — Berbagai varietas kentang, difoto oleh Scott Bauer／ARS Departemen Pertanian AS, domain publik.
+- [Wikimedia Commons: Strawberry sliced.jpg](https://commons.wikimedia.org/wiki/File:Strawberry_sliced.jpg) — Stroberi yang diiris, dirilis oleh Paolo Neo sebagai domain publik.
+- [Wikimedia Commons: Motorbikes with green plates in Taiwan 2026 03 26 091449.jpg](https://commons.wikimedia.org/wiki/File:Motorbikes_with_green_plates_in_Taiwan_2026_03_26_091449.jpg) — Sepeda motor dengan pelat hijau di jalanan Kaohsiung, difoto oleh The Nature Box, CC0 1.0.
+- [Wikimedia Commons: Taipei City Council Hall Assembly Hall.jpg](https://commons.wikimedia.org/wiki/File:Taipei_City_Council_Hall_Assembly_Hall.jpg) — Ruang sidang Dewan Kota Taipei, difoto oleh Pemerintah Kota Taipei pada 17 Agustus 2022, pernyataan informasi terbuka situs web pemerintah, atas nama Taipei City Government.
+- [Wikimedia Commons: MRT Taipei Main Station Platform 1 20070503.jpg](https://commons.wikimedia.org/wiki/File:MRT_Taipei_Main_Station_Platform_1_20070503.jpg) — Peron 1 Stasiun Utama Taipei MRT, difoto oleh Taiwan Junior (台灣少年), lisensi ganda termasuk CC BY-SA 3.0.
 
 ## Referensi
 
-[^1]: [Tanah kacang (Kamus Nasional Edisi Revisi Kementerian Pendidikan)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=54254&word=%E5%9C%9F%E8%B1%86) — Teks definisi asli: "Nama lain untuk 'kacang tanah'. Lihat entri 'kacang tanah'. Di wilayah daratan Tiongkok merujuk pada kentang. Nama lain untuk 'teh labu'. Semak abadi setengah tahunan. Daun majemuk tunggal. Rangkaian bunga berbentuk tandan, bunga berwarna ungu pucat. Polong buah dengan lima hingga delapan ruas."
+[^1]: [Sanli News: Sepertinya tidak bisa jika tidak ganti sepatu, dua kata dikritik karena menggunakan istilah Tiongkok](https://www.setn.com/news/1463978) — Pada 6 Mei 2024, memuat teks asli buku penghubung, komentar guru dengan pulpen merah, dan judul pertanyaan di PTT.
 
-[^2]: [Tabel Perbandingan Istilah Lintas Selat (Lampiran Kamus Nasional Edisi Ringkas Kementerian Pendidikan)](https://dict.concised.moe.edu.tw/appendix.jsp?ID=54&powerMode=1) — Sumber data adalah "Istilah Perbedaan Lintas Selat" dari Pusat Pengetahuan Bahasa Tionghoa dan "Tabel Perbandingan Istilah Lintas Selat Harian • Istilah Umum" (dengan izin dari Asosiasi Budaya Tionghoa); entri yang dikutip dalam artikel ini termasuk bekal nasi / kotak nasi, blog / blog, laptop, garansi / garansi pabrik, kentang, panda, bowling, mangga, dan sebagainya semuanya berasal dari halaman 1 tabel tersebut.
+[^2]: [Mirror News: Buku penghubung 'sepertinya tidak bisa jika tidak ganti sepatu', guru mengoreksi istilah Tiongkok yang memicu perdebatan](https://www.mnews.tw/story/20240506nm011) — Pada 6 Mei 2024, mencatat bahwa foto ini telah beredar di internet satu putaran pada tahun 2020.
+
+[^3]: [Kamus Bahasa Mandarin Revisi Kementerian Pendidikan: Gūjì (Estimasi)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=70688&q=1&word=%E4%BC%B0%E8%A8%88) — Entri kamus resmi, definisi mencakup perkiraan jumlah atau nilai serta perhitungan situasi, disertai bukti tekstual dari "Jiu Tang Shu".
+
+[^4]: [The News Lens: Jangan menjadi polisi bahasa, Li Yuan: Budaya itu sendiri adalah perpaduan](https://www.cmmedia.com.tw/home/articles/47322) — Interogasi Komite Pendidikan dan Kebudayaan Legislatif pada 6 Juni 2024; kutipan langsung Li Yuan dengan tanda petik dan narasi wartawan keduanya terdapat dalam artikel yang sama.
+
+[^5]: [TTV News: Sepertinya tidak bisa jika tidak ganti sepatu, istilah Tiongkok dalam buku penghubung siswa dikoreksi](https://news.ttv.com.tw/news/11305060013700I) — Pada 6 Mei 2024, guru bahasa Mandarin Zhang Xuan menjelaskan penggunaan kata tersebut dan memberikan contoh kata yang muncul dalam tugas siswa.
+
+[^6]: [Kamus Bahasa Mandarin Revisi Kementerian Pendidikan: Tǔdòu (Kentang)](https://dict.revised.moe.edu.tw/dictView.jsp?ID=54254&word=%E5%9C%9F%E8%B1%86) — Definisi mencakup tiga makna sekaligus: nama lain kacang tanah, istilah untuk kentang di wilayah Tiongkok daratan, dan nama lain teh labu.
+
+[^7]: [CommonWealth Magazine: Buku teks Kang Hsuan memicu kontroversi karena munculnya kata 'tǔdòu', begini cara kamus Kementerian Pendidikan menuliskannya](https://www.businesstoday.com.tw/article/category/183027/post/202304180013/) — Pada 18 April 2023, memuat penjelasan Pan Wen-chung mengenai kacang tanah dan posisinya bahwa "pemeriksaan Kementerian Pendidikan tidak mungkin lolos", serta pernyataan, permintaan maaf, dan penjelasan pengajuan buku dari Kang Hsuan.
+
+[^8]: [Radio Central (RCA): Polisi bahasa dikhawatirkan menjadi bentuk penindasan kebebasan berpendapat jenis baru](https://www.rti.org.tw/news?pid=204732&uid=3) — Pada 24 April 2026, wawancara dengan penulis Rao Chen-shu. Mencakup pernyataan dari empat orang: He Wan-shun, Zhu You-xun, Dai Yu-hui, dan Wan Zong-lun.
+
+[^9]: [Tabel Perbandingan Istilah Umum Lintas Selat (Lampiran Kamus Mandarin Ringkas Kementerian Pendidikan)](https://dict.concised.moe.edu.tw/appendix.jsp?ID=54&powerMode=1) — Sumber data berasal dari basis pengetahuan bahasa Mandarin "Perbedaan Istilah Lintas Selat" dan "Satu Kata Setiap Hari Lintas Selat • Tabel Perbandingan Kata Benda Umum", keduanya disediakan dengan lisensi dari Asosiasi Kebudayaan Tionghoa. Seluruh tabel terdiri dari 7 halaman, dibagi menjadi tiga kolom: indeks Zhuyin, istilah Taiwan, dan istilah Tiongkok daratan. Halaman pertama memuat 100 baris, cakupan indeks Zhuyin dari bā hingga fā; kata-kata seperti penyakit Parkinson (Bājīnsēnsī zhèng), jambu biji (bālè), berjualan di pinggir jalan (bǎitān), backpacker (bēibāokè), ruang privat (bǎoxiāng), pengasuh (bǎomǔ), bowling (bǎolíngqiú), garansi (bǎogù), laptop (bǐdiàn), bento (biàndāng), harga pas (bù'èrjià), blog (bùluògé), kentang (mǎlíngshǔ), panda (māoxióng), mangga (mángguǒ) semuanya ada di halaman ini, sesuai urutan halaman tersebut.
+
+[^10]: [Wikipedia: Zhīyǔ (Bahasa Tionghoa)](https://zh.wikipedia.org/zh-tw/%E6%94%AF%E8%AA%9E) — Memuat daftar 12 contoh dari berita EBC pada 27 Juli 2026, reaksi orang Hong Kong dan penghapusan postingan, serta definisi tiga komponen utama dan etimologi Zhīyǔ. Bagian kontroversial ditandai dengan "mungkin mengandung penelitian asli atau konten yang belum diverifikasi", dan terdapat tiga templat pemeliharaan lainnya di tingkat entri.
+
+[^11]: [The Storm Media: Istilah Tiongkok daratan yang paling populer digunakan anak muda tahun 2024](https://www.storm.mg/lifestyle/5121411) — Pada 15 Mei 2024, memuat asal-usul dialek Dongbei untuk 'lǎotiě', istilah 'lǎotiě méi máobìng' dan nama toko di Taipei, serta definisi Baidu Baike untuk 'māonì', etimologi bahasa Persia, dan teori 'māoniào' yang ditandai sebagai penjelasan lain.
+
+[^12]: [Wikipedia: Dāzi (Partner)](https://zh.wikipedia.org/zh-tw/%E6%90%AD%E5%AD%90) — Mendefinisikan dāzi sebagai mitra sosial terbatas yang terbentuk karena kebutuhan jangka pendek; bagian latar belakang mengatribusikannya pada rasa kesepian dan pengejaran efisiensi, seluruh teks tidak menyebutkan asal-usul dialek.
+
+[^13]: [READr: Apakah 'qípā' dan 'guīmì' juga termasuk bahasa populer Tiongkok? Pahami semuanya dalam satu ringkasan](https://www.readr.tw/post/2553) — Pada 14 April 2021, penulis Liao Yuan-ling. Memuat penjelasan bahwa kata 'qípā' dan 'hǎopíng' aslinya ada di Taiwan namun mengalami pergeseran makna di Tiongkok.
+
+[^14]: [Wiktionary: Wōxīn (Menyentuh hati)](https://zh.wiktionary.org/wiki/%E7%AA%9D%E5%BF%83) — Kata sifat dengan dua makna yang dibedakan menjadi "Tiongkok Utara" dan "Taiwan, Tiongkok Selatan, Kanton Hong Kong", dengan arti yang berlawanan.
+
+[^16]: [CNA: Kementerian Pendidikan Tiongkok merilis sepuluh istilah internet terbesar tahun 2017](https://www.cna.com.tw/news/acn/201712200366.aspx) — Pada 20 Desember 2017, posisi pertama dalam daftar adalah 'dǎcall', definisinya mengarah pada interaksi dukungan di konser, seluruh teks tidak menyebutkan Jepang.
+
+[^17]: [Fayan: Istilah Tiongkok Menginvasi Taiwan](https://www.fountmedia.io/article/108385) — 13 April 2021, mengutip daftar 15 besar berdasarkan tahun 2020 dan metode survei dari READr.
+
+[^18]: [Vista: Berbaring Saja Maka Tidak Akan Jatuh! Mengapa Anak Muda Tiongkok Tidak Lagi Kompetitif dan Hanya Ingin Bermalas-malasan?](https://www.gvm.com.tw/article/80732) — 6 Juli 2021, penulis Qiu Liyan. Menjelaskan bahwa istilah 'tangping' menjadi populer bukan karena promosi resmi, dan menyebutkan bahwa istilah 'foxi' berasal dari Tiongkok daratan.
+
+[^19]: [Kamus Bahasa Mandarin Revisi Kementerian Pendidikan: Hasil Pencarian Langsung](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E7%AC%AC%E4%B8%80%E6%99%82%E9%96%93) — Halaman hasil menunjukkan 0 entri teks utama, 0 entri lampiran, dan kolom hasil menyatakan tidak ada data ditemukan.
+
+[^20]: [Taipei University Social Report: Istilah Tiongkok di Taiwan, Konflik, Identitas, dan Perspektif Mahasiswa Perantauan](https://ntusocjournal.wordpress.com/2024/11/09/%E3%80%90%E5%B0%88%E6%AC%84%E3%80%91%E4%B8%AD%E5%9C%8B%E7%94%A8%E8%AA%9E%E5%9C%A8%E5%8F%B0%E7%81%A3%EF%BC%9A%E8%A1%9D%E7%AA%81%E3%80%81%E8%AA%8D%E5%90%8C%E8%88%87%E5%83%91%E7%94%9F%E7%9A%84%E8%A6%96/) — 9 November 2024, penulis Li Yizhen dan Gu Caitong. Menjelaskan bahwa istilah 'zhiyu' bermula dari Komica, serta menjelaskan fenomena ketiadaan padanan kata.
+
+[^21]: [Mirror Media: Apakah Humor Homofon 'Zundu Jiadu' Mengikis Kaum Muda? Tiongkok Mengumumkan Penertiban Bahasa Gaul Internet](https://www.mirrormedia.mg/story/20241015edi062) — 15 Oktober 2024, memuat cakupan penertiban proyek aksi Qinglang dari CAC. Artikel ini mengatribusikan contoh tersebut kepada People's Daily, padahal sumber aslinya adalah 'People's Hot Comments' di People.cn pada 13 Oktober 2024.
+
+[^22]: [aronhack/Chinese-Vocabulary-Radar](https://github.com/aronhack/Chinese-Vocabulary-Radar) — README dan tabel perbandingan ekstensi Chrome 'China Vocabulary Radar', mencakup alasan penamaan serta entri seperti estimasi, tudou, dan basis data.
+
+[^23]: [Hans-Hanlin/taiwanizer](https://github.com/Hans-Hanlin/taiwanizer) — README alat sumber terbuka, memuat empat tingkat penilaian: kesalahan keras, zona abu-abu, nama sama makna berbeda, dan daftar putih, serta penjelasan korpus dalam versi bahasa Inggris.
+
+[^24]: [jimmysu0309/shinkansen](https://github.com/jimmysu0309/shinkansen) — README ekstensi penerjemah, dengan target Bahasa Mandarin Tradisional (Taiwan) yang secara default membatasi 26 kata terlarang, termasuk video, perangkat lunak, data, dan audio.
+
+[^25]: [Qmo37/localization-tw](https://github.com/Qmo37/localization-tw) — README dan skrip keterampilan lokalisasi Bahasa Mandarin Tradisional, mengintegrasikan perbedaan penggunaan istilah antara kedua sisi selat dari basis pengetahuan bahasa Mandarin; catatan pada contoh perintah README menyatakan pengambilan seluruh sekitar 4.800 kosakata, namun README yang sama menyebutkan bahwa tabel perbandingan di dalam proyek adalah tabel referensi asli dan bukan sumber lengkap.
+
+[^26]: [BYVoid/OpenCC](https://github.com/BYVoid/OpenCC) — README bahasa Inggris Open Chinese Convert, menjelaskan bahwa proyek ini menangani varian karakter sekaligus penggunaan kata sesuai kebiasaan wilayah, dengan contoh 'shubiao' (mouse) dan 'shu-lao' (mouse).
+
+[^27]: [caris-events/invade (Ben Ta Qin Lü)](https://invade.tw/v/%E8%80%81%E9%90%B5) — Entri istilah 'laotie' dalam basis data sumber terbuka zhiyu di Taiwan, mencakup definisi, perbandingan contoh kalimat kedua sisi selat, serta definisi label 'kosakata agresif' dan penjelasan lisensi MIT/CC0.
+
+[^28]: [NOWnews: Kalimat Emas Wang Shih-chien Menjadi Populer di Seberang](https://www.nownews.com/news/6857986) — 18 Juli 2026. Memuat jabatan, subjek, dan kalimat asli dari interpelasi pada 12 Juni 2017, serta kutipan langsung wawancara Zhang Linghe.
+
+[^29]: [TVBS News: Aktor Pria Tiongkok Mengucapkan Kata-kata Klasik Wang Shih-chien](https://news.tvbs.com.tw/entertainment/variety/3261653) — 19 Juli 2026. Memuat kritik mengenai biaya NT$17 miliar untuk penyelenggaraan Universiade, tanggal adaptasi Wang Bo, dan kesempatan di acara Star Awards.
+
+[^30]: [Feng Media: Tokoh Meme yang Meledak pada Tahun 2025](https://www.storm.mg/lifestyle/11091801) — 31 Desember 2025, reproduksi berlisensi dari Net Temperature. Menuliskan pengadaptasi sebagai blogger musik dan lagu sebagai single elektronik.
+
+[^31]: [Net Temperature: Dia Mencantumkan 'Daftar Zhiyu' yang Sering Digunakan di Internet, Netizen Marah Saat Mendengarnya](https://dailyview.tw/popular/detail/21332) — 19 April 2023, penulis Xu Yangning. Wartawan mengutip netizen yang menyebutkan istilah jiediqi, geili, zhiliang, shuiping, dan zouxin.
+
+[^32]: [United Daily News: Kekeliruan, Pria Laptop Diduga Mata-mata Komunis oleh Anggota Legislatif Hijau](https://udn.com/news/story/6656/9725962) — 1 September 2026. Memuat rekaman video pria dengan laptop di peron Stasiun Taipei pada 29 Agustus yang diunggah, unggahan anggota legislatif DPP Lin Chu-yin yang menyerukan penyelidikan ketat oleh unit keamanan nasional, hasil verifikasi dari Sektor Xinyi, perubahan pernyataan Lin Chu-yin menjadi insiden salah informasi, serta penggunaan istilah "audio".
+
+[^33]: [United Daily News: Sensitif terhadap Istilah Tiongkok? Kantor Urusan Taiwan Menyerang Pihak Hijau yang Semakin "Obsesif" dalam Melawan Segala Hal Berbau Tiongkok](https://udn.com/news/story/7331/9743816) — 9 September 2026, reporter khusus Chen You-song. Memuat istilah obsesif dari Chen Bin-hua, seperti merasa menghadapi musuh besar dan kecurigaan yang berlebihan terhadap hal sekecil apa pun.
+
+[^34]: [United Daily News: Apakah Kurangnya Polisi Berbahasa Zhī Yǔ Adalah Hal yang Aneh? Liang Wen-jie: Disebabkan oleh Perilaku Agresif dari Seberang](https://udn.com/news/story/7331/9747036) — Konferensi pers rutin Komite Urusan Daratan pada 10 September 2026, memuat kutipan asli Liang Wen-jie dan penjelasannya mengenai sumber kewaspadaan.
+
+[^35]: [J-CAST News: Proyek "Pria Buddha" di majalah 《non-no》](https://www.j-cast.com/2014/02/15196666.html?p=all) — 15 Februari 2014, memuat proyek tiga halaman dari edisi Maret 2014 majalah 《non-no》 (diterbitkan 20 Januari), istilah asli bahasa Jepang "Butsu Danshi" dan sebutan lain di majalah tersebut yaitu "Soshoku-kei Danshi".
+
+[^36]: [China Times: Tren "Pria Herbivora" di Jepang Meredup, "Pria Buddhis" Mulai Muncul](https://www.chinatimes.com/realtimenews/20140902002076-260408?chdtv) — 2 September 2014, penulis Lin Yi-ching. Media Taiwan menerjemahkan istilah ini sebagai "Pria Buddhis" (Fóxì nán) dan menghubungkannya dengan konsep "Pria Herbivora" dari Fukazawa Maki tahun 2006. Teks asli menyebutkan 《non-no》 mengusulkannya "baru-baru ini", tanpa mencantumkan tahun dan nomor edisi.
+
+[^37]: [Vision: Istilah Populer Baru di Tiongkok: Pemuda Buddhis, Yòu Shuāng Ruò Zhuó, Dǎ Call](https://www.gvm.com.tw/article/42491) — 24 Januari 2018, penulis Qiu Li-yan. Menuliskan awal mula tren Buddhis di Tiongkok dimulai dari rumor pencukuran rambut Le Xueton dan seri artikel 《Gelombang pertama generasi 90-an telah menjadi biksu》, tanpa menyebut Jepang dalam seluruh teks. Artikel yang sama juga menulis bahwa "Dǎ call berasal dari konser".
+
+[^38]: [Critical Watch: "Buddhis" di Jepang dan Tiongkok Bukanlah Hal yang Sama](https://www.thenewslens.com/article/87774) — 28 Januari 2018, penulis Liu Xuan. Kolom opini, bukan laporan berita. Menuliskan bahwa istilah ini berasal dari Jepang pada tahun 2014, dan membedakan antara konsep Buddhis di Jepang yang merujuk pada percintaan, dengan konsep Buddhis kemudian yang merujuk pada sikap masa bodoh secara luas.
+
+[^39]: [Wikipedia Bahasa Mandarin: Otaku Gei](https://zh.wikipedia.org/zh-tw/%E5%BE%A1%E5%AE%85%E8%97%9D) — /wiki/打call mengarah ke artikel ini. Entri menulis "Dǎ call, bahasa Jepang 'Call'", kalimat tersebut tidak menyertakan catatan kaki dalam teks.
+
+[^40]: [China Economic Net (Mengutip Hongwang): "Zūn Dū Jiǎ Dū" Populer di Internet](http://views.ce.cn/view/ent/202308/10/t20230810_38666713.shtml) — 10 Agustus 2023, mengarahkan asal-usul meme ini kepada blogger "Bernese Mountain Dog bot".
+
+[^41]: [People's Daily "Komentar Rakyat": Menertibkan Bahasa Slang dan Meme Buruk di Internet](http://opinion.people.com.cn/n1/2024/1013/c436867-40338162.html) — 13 Oktober 2024, penulis Lin Feng, kolom ini adalah "Komentar Rakyat" dari saluran opini People's Daily, bukan surat kabar 《People's Daily》, juga bukan kolom "People's Daily Comment". Memuat daftar yang mencakup "Zūn Dū Jiǎ Dū" serta pemberitahuan dari Kantor Urusan Siber dan Informasi serta Kementerian Pendidikan. Surat kabar 《People's Daily》 sendiri menyebutkan istilah ini dalam rubrik "Jīntái Suíbǐ" pada 5 Agustus 2025.
+
+[^42]: [Internet Thermometer: Top 10 Kata Populer yang Meledak di Tahun 2024](https://dailyview.tw/daily/4405) — 24 Desember 2024, penulis Xu Yang-ning. Selama periode statistik volume suara KEYPO dari 1 Januari hingga 5 Desember 2024, "Zūn Dū Jiǎ Dū" menempati peringkat ke-9, ditulis sebagai "salah satu kata populer homofon yang meledak tahun ini".
