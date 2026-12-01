@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-01T16:35:01+08:00",
-    "zhCommitHead": "d1cd7fc7e9",
+    "lastUpdated": "2026-12-01T18:17:50+08:00",
+    "zhCommitHead": "641a239d35",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -100,17 +100,17 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1191,
-        "stale": 4,
+        "fresh": 1193,
+        "stale": 3,
         "metadata_stale": 1,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1139,
+        "fresh": 1140,
         "stale": 24,
-        "metadata_stale": 34,
+        "metadata_stale": 33,
         "missing": 0,
         "orphan": 0
       }
@@ -123238,20 +123238,18 @@
         "de": {
           "path": "de/People/mark-liu.md",
           "translatedFrom": "People/劉德音.md",
-          "sourceCommitSha": "0f8fae0ae",
+          "sourceCommitSha": "963668c44b",
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
-          "translatedAt": "2026-09-23T08:41:09+08:00",
+          "translatedAt": "2026-12-01T10:03:13.635341+00:00",
           "translationLastCommit": "94a36ec6",
           "translationLastModified": "2026-09-23T10:28:28+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 16159,
+          "bytes": 16370,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -126054,7 +126052,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-30T06:58:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 43289,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/wang-fei.md",
@@ -165511,18 +165522,18 @@
         "ru": {
           "path": "ru/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-07-25T09:23:19+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-30T06:58:08+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 20072,
+          "footnoteDefs": 14,
+          "bytes": 27173,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/chiayi-turkey-rice.md",
@@ -217451,8 +217462,8 @@
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
           "translatedAt": "2026-12-01T06:28:58.952586+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "641a239d",
+          "translationLastModified": "2026-12-01T16:35:01+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 94882,
