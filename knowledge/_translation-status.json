@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-03T00:58:24+08:00",
-    "zhCommitHead": "abdf065f67",
+    "lastUpdated": "2026-12-03T01:26:12+08:00",
+    "zhCommitHead": "d7a595ac9a",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,61 +20,13 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 7,
-        "metadata_stale": 6,
+        "metadata_stale": 5,
         "missing": 1,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1200,
-        "fresh": 1176,
-        "stale": 10,
-        "metadata_stale": 11,
-        "missing": 3,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1200,
-        "fresh": 1176,
-        "stale": 10,
-        "metadata_stale": 11,
-        "missing": 3,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1200,
-        "fresh": 1175,
-        "stale": 14,
-        "metadata_stale": 8,
-        "missing": 3,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1200,
-        "fresh": 1176,
-        "stale": 9,
-        "metadata_stale": 12,
-        "missing": 3,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1200,
-        "fresh": 1174,
-        "stale": 17,
-        "metadata_stale": 6,
-        "missing": 3,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1200,
-        "fresh": 1174,
-        "stale": 15,
-        "metadata_stale": 8,
-        "missing": 3,
-        "orphan": 0
-      },
-      "pt": {
         "total_zh": 1200,
         "fresh": 1178,
         "stale": 9,
@@ -82,35 +34,83 @@
         "missing": 3,
         "orphan": 0
       },
+      "ko": {
+        "total_zh": 1200,
+        "fresh": 1177,
+        "stale": 10,
+        "metadata_stale": 10,
+        "missing": 3,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1200,
+        "fresh": 1176,
+        "stale": 14,
+        "metadata_stale": 7,
+        "missing": 3,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1200,
+        "fresh": 1178,
+        "stale": 9,
+        "metadata_stale": 10,
+        "missing": 3,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1200,
+        "fresh": 1176,
+        "stale": 16,
+        "metadata_stale": 5,
+        "missing": 3,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1200,
+        "fresh": 1176,
+        "stale": 14,
+        "metadata_stale": 7,
+        "missing": 3,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1200,
+        "fresh": 1180,
+        "stale": 9,
+        "metadata_stale": 8,
+        "missing": 3,
+        "orphan": 0
+      },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1164,
+        "fresh": 1166,
         "stale": 23,
-        "metadata_stale": 10,
+        "metadata_stale": 8,
         "missing": 3,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1177,
+        "fresh": 1179,
         "stale": 13,
-        "metadata_stale": 7,
+        "metadata_stale": 5,
         "missing": 3,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1182,
+        "fresh": 1184,
         "stale": 9,
-        "metadata_stale": 6,
+        "metadata_stale": 4,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1130,
+        "fresh": 1131,
         "stale": 29,
-        "metadata_stale": 38,
+        "metadata_stale": 37,
         "missing": 3,
         "orphan": 0
       }
@@ -34744,8 +34744,8 @@
           "sourceContentHash": "sha256:e9392e4cc5595fb2",
           "sourceBodyHash": "sha256:a1b5cb8f0824e11b",
           "translatedAt": "2026-12-02T16:36:55.806190+00:00",
-          "translationLastCommit": "e641a704",
-          "translationLastModified": "2026-10-03T01:01:54+08:00",
+          "translationLastCommit": "d7a595ac",
+          "translationLastModified": "2026-12-03T00:58:25+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 36130,
@@ -34824,20 +34824,18 @@
         "id": {
           "path": "id/Technology/taiwan-tech-storytelling.md",
           "translatedFrom": "Technology/台灣科技說故事.md",
-          "sourceCommitSha": "18585807b",
-          "sourceContentHash": "sha256:056a94a81916a22b",
-          "sourceBodyHash": "sha256:805b10284be61867",
-          "translatedAt": "2026-10-03T01:02:12+08:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:e9392e4cc5595fb2",
+          "sourceBodyHash": "sha256:a1b5cb8f0824e11b",
+          "translatedAt": "2026-12-02T16:59:32.112978+00:00",
           "translationLastCommit": "f84e695b",
           "translationLastModified": "2026-10-03T01:11:13+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 34658,
+          "bytes": 35132,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/taiwan-tech-storytelling.md",
@@ -56353,20 +56351,18 @@
         "vi": {
           "path": "vi/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "8790dbf1a",
-          "sourceContentHash": "sha256:241f6e09e82258d9",
-          "sourceBodyHash": "sha256:8b4f70704fe27d7e",
-          "translatedAt": "2026-08-09T09:26:48+08:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-02T23:21:45+08:00",
           "translationLastCommit": "12f09560",
           "translationLastModified": "2026-10-10T23:20:50+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 31735,
+          "bytes": 39809,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+66 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Lifestyle/transportation-system.md",
@@ -122538,20 +122534,18 @@
         "en": {
           "path": "en/People/lin-chia-chen-singer.md",
           "translatedFrom": "People/林佳辰.md",
-          "sourceCommitSha": "2187c1c9c",
+          "sourceCommitSha": "19ed30a279",
           "sourceContentHash": "sha256:11fc2d2ddbeac051",
           "sourceBodyHash": "sha256:ecc6d9a502536bda",
-          "translatedAt": "2026-09-13T00:43:58+08:00",
+          "translatedAt": "2026-12-02T17:05:20.054400+00:00",
           "translationLastCommit": "693671f6",
           "translationLastModified": "2026-10-10T23:26:05+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25608,
+          "bytes": 25831,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/lin-chia-chen-singer.md",
@@ -122696,20 +122690,18 @@
         "ar": {
           "path": "ar/People/lin-chia-chen-singer.md",
           "translatedFrom": "People/林佳辰.md",
-          "sourceCommitSha": "2187c1c9c",
+          "sourceCommitSha": "19ed30a279",
           "sourceContentHash": "sha256:11fc2d2ddbeac051",
           "sourceBodyHash": "sha256:ecc6d9a502536bda",
-          "translatedAt": "2026-09-12T19:57:22+08:00",
+          "translatedAt": "2026-12-02T17:19:24.259180+00:00",
           "translationLastCommit": "5b0f4129",
           "translationLastModified": "2026-10-10T23:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 33959,
+          "bytes": 34277,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/lin-chia-chen-singer.md",
@@ -138164,20 +138156,18 @@
         "ja": {
           "path": "ja/People/ruby-lin.md",
           "translatedFrom": "People/林心如.md",
-          "sourceCommitSha": "13c7fbcdb",
-          "sourceContentHash": "sha256:57b0bfdd960a74ba",
+          "sourceCommitSha": "d0a3d68bdb",
+          "sourceContentHash": "sha256:c1b202e80c7e4a1d",
           "sourceBodyHash": "sha256:74473841bc53291c",
-          "translatedAt": "2026-09-13T23:15:05.399088+00:00",
+          "translatedAt": "2026-12-02T23:21:40+08:00",
           "translationLastCommit": "004b98ac",
           "translationLastModified": "2026-10-10T23:46:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 27666,
+          "bytes": 26931,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/ruby-lin.md",
@@ -138200,38 +138190,34 @@
         "es": {
           "path": "es/People/ruby-lin.md",
           "translatedFrom": "People/林心如.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:c1b202e80c7e4a1d",
           "sourceBodyHash": "sha256:74473841bc53291c",
-          "translatedAt": "2026-09-11T03:48:48+08:00",
+          "translatedAt": "2026-12-02T17:13:31.705657+00:00",
           "translationLastCommit": "db8c390c",
           "translationLastModified": "2026-09-22T00:50:12+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 24656,
+          "bytes": 24875,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/ruby-lin.md",
           "translatedFrom": "People/林心如.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:c1b202e80c7e4a1d",
           "sourceBodyHash": "sha256:74473841bc53291c",
-          "translatedAt": "2026-09-11T06:46:16+08:00",
+          "translatedAt": "2026-12-02T16:58:45.580009+00:00",
           "translationLastCommit": "27cd14fc",
           "translationLastModified": "2026-09-22T00:50:19+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 25744,
+          "bytes": 25848,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/ruby-lin.md",
@@ -138336,20 +138322,18 @@
         "de": {
           "path": "de/People/ruby-lin.md",
           "translatedFrom": "People/林心如.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:c1b202e80c7e4a1d",
           "sourceBodyHash": "sha256:74473841bc53291c",
-          "translatedAt": "2026-09-18T00:53:15+08:00",
+          "translatedAt": "2026-12-02T23:21:54+08:00",
           "translationLastCommit": "4bd82ef6",
           "translationLastModified": "2026-09-22T01:04:31+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 24384,
+          "bytes": 24794,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -141058,20 +141042,18 @@
         "fr": {
           "path": "fr/People/lin-hwai-min.md",
           "translatedFrom": "People/林懷民.md",
-          "sourceCommitSha": "2ad8c8cc2",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:42fcc41544e48198",
           "sourceBodyHash": "sha256:13ac312ffbbbdc9b",
-          "translatedAt": "2026-10-15T12:42:49+08:00",
+          "translatedAt": "2026-12-02T17:13:43.717065+00:00",
           "translationLastCommit": "30880028",
           "translationLastModified": "2026-10-15T15:44:23+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 13989,
+          "bytes": 14327,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/lin-hwai-min.md",
@@ -141108,20 +141090,18 @@
         "pt": {
           "path": "pt/People/lin-hwai-min.md",
           "translatedFrom": "People/林懷民.md",
-          "sourceCommitSha": "2ad8c8cc2",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:42fcc41544e48198",
           "sourceBodyHash": "sha256:13ac312ffbbbdc9b",
-          "translatedAt": "2026-10-15T12:42:59+08:00",
+          "translatedAt": "2026-12-02T17:18:57.488015+00:00",
           "translationLastCommit": "27defe37",
           "translationLastModified": "2026-10-15T15:19:01+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 13241,
+          "bytes": 13784,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/lin-hwai-min.md",
@@ -145626,20 +145606,18 @@
         "ru": {
           "path": "ru/People/chia-yung-chieh.md",
           "translatedFrom": "People/賈永婕.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
-          "translatedAt": "2026-08-09T22:56:54.504394+00:00",
+          "translatedAt": "2026-12-02T17:19:37.685110+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 52926,
+          "bytes": 53104,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/chia-yung-chieh.md",
@@ -148024,20 +148002,18 @@
         "hi": {
           "path": "hi/People/rainie-yang.md",
           "translatedFrom": "People/楊丞琳.md",
-          "sourceCommitSha": "4b6d28c54",
+          "sourceCommitSha": "0511ada513",
           "sourceContentHash": "sha256:3b0bbef1a2a8fb6f",
           "sourceBodyHash": "sha256:89629de55a5721c1",
-          "translatedAt": "2026-09-14T06:58:46+08:00",
+          "translatedAt": "2026-12-02T17:00:11.008803+00:00",
           "translationLastCommit": "0e249950",
           "translationLastModified": "2026-10-10T23:16:36+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 71945,
+          "bytes": 72269,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/rainie-yang.md",
@@ -148320,20 +148296,18 @@
         "ja": {
           "path": "ja/People/zhuge-si-lang-comic.md",
           "translatedFrom": "People/諸葛四郎.md",
-          "sourceCommitSha": "67c4c72fc",
-          "sourceContentHash": "sha256:b2501899e99db9e7",
-          "sourceBodyHash": "sha256:1b666fa0ae47a4ce",
-          "translatedAt": "2026-11-05T19:46:01+08:00",
+          "sourceCommitSha": "e582c201f0",
+          "sourceContentHash": "sha256:a809dd8f915cb127",
+          "sourceBodyHash": "sha256:60ed544cd359bcc3",
+          "translatedAt": "2026-12-02T17:25:54.046240+00:00",
           "translationLastCommit": "6a2accf8",
           "translationLastModified": "2026-11-05T22:36:23+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 17778,
+          "bytes": 17991,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ko": {
           "path": "ko/People/zhuge-si-lang-comic.md",
@@ -152794,8 +152768,8 @@
           "sourceContentHash": "sha256:c0c68a7d30d1ac37",
           "sourceBodyHash": "sha256:ff65be9cb90549d3",
           "translatedAt": "2026-12-02T15:24:24.936790+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "d7a595ac",
+          "translationLastModified": "2026-12-03T00:58:25+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 60853,
@@ -154846,20 +154820,18 @@
         "ko": {
           "path": "ko/People/lim-giong.md",
           "translatedFrom": "People/林強.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "0511ada513",
           "sourceContentHash": "sha256:a8fc4383d9d485f8",
           "sourceBodyHash": "sha256:d49e5d04c317a204",
-          "translatedAt": "2026-05-02T11:00:00+08:00",
+          "translatedAt": "2026-12-02T23:21:41+08:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 19346,
+          "bytes": 19687,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/lim-giong.md",
@@ -154928,20 +154900,18 @@
         "pt": {
           "path": "pt/People/lim-giong.md",
           "translatedFrom": "People/林強.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "0511ada513",
           "sourceContentHash": "sha256:a8fc4383d9d485f8",
           "sourceBodyHash": "sha256:d49e5d04c317a204",
-          "translatedAt": "2026-07-25T06:34:18+08:00",
+          "translatedAt": "2026-12-02T16:59:53.645247+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 17006,
+          "bytes": 17151,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/lim-giong.md",
@@ -158486,8 +158456,8 @@
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
           "translatedAt": "2026-12-02T16:08:44.180014+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "d7a595ac",
+          "translationLastModified": "2026-12-03T00:58:25+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 45194,
@@ -158630,20 +158600,18 @@
         "ru": {
           "path": "ru/People/chi-huai-hsin.md",
           "translatedFrom": "People/紀懷新.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
-          "translatedAt": "2026-10-15T01:07:32+08:00",
+          "translatedAt": "2026-12-02T17:00:39.532561+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 55225,
+          "bytes": 55870,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/chi-huai-hsin.md",
@@ -160790,20 +160758,18 @@
         "vi": {
           "path": "vi/People/wu-ming-yi.md",
           "translatedFrom": "People/吳明益.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:4084ed4b3480a75a",
           "sourceBodyHash": "sha256:70f421624b5717be",
-          "translatedAt": "2026-11-18T14:35:04.766320+00:00",
+          "translatedAt": "2026-12-02T16:58:59.748189+00:00",
           "translationLastCommit": "fb926536",
           "translationLastModified": "2026-11-18T23:52:50+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 50525,
+          "bytes": 50861,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/wu-ming-yi.md",
@@ -162232,20 +162198,18 @@
         "id": {
           "path": "id/People/lin-yu-ting-boxer.md",
           "translatedFrom": "People/林郁婷.md",
-          "sourceCommitSha": "28abca0209",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:09760565d9bd5a64",
           "sourceBodyHash": "sha256:985c4de8119ecefa",
-          "translatedAt": "2026-11-29T00:01:07.212948+00:00",
+          "translatedAt": "2026-12-02T17:18:45.877862+00:00",
           "translationLastCommit": "dfa0a8c2",
           "translationLastModified": "2026-11-29T08:30:06+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 29014,
+          "bytes": 29304,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/lin-yu-ting-boxer.md",
@@ -162266,38 +162230,34 @@
         "hi": {
           "path": "hi/People/lin-yu-ting-boxer.md",
           "translatedFrom": "People/林郁婷.md",
-          "sourceCommitSha": "28abca0209",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:09760565d9bd5a64",
           "sourceBodyHash": "sha256:985c4de8119ecefa",
-          "translatedAt": "2026-11-29T00:19:16.928286+00:00",
+          "translatedAt": "2026-12-02T17:19:10.346633+00:00",
           "translationLastCommit": "8de6fcfc",
           "translationLastModified": "2026-11-29T08:33:13+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 69777,
+          "bytes": 70405,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/lin-yu-ting-boxer.md",
           "translatedFrom": "People/林郁婷.md",
-          "sourceCommitSha": "28abca0209",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:09760565d9bd5a64",
           "sourceBodyHash": "sha256:985c4de8119ecefa",
-          "translatedAt": "2026-11-28T22:35:11.069565+00:00",
+          "translatedAt": "2026-12-02T17:00:26.101658+00:00",
           "translationLastCommit": "ba3a7eb6",
           "translationLastModified": "2026-11-29T06:54:32+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 45694,
+          "bytes": 45965,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/lin-yu-ting-boxer.md",

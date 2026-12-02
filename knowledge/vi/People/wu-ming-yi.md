@@ -1,22 +1,22 @@
 ---
-title: 'Nguyên Minh Nghĩa: Dùng đôi mắt phức hợp viết lại Đài Loan bị mất'
-description: 'Từ tạp chí bướm đến chiếc xe đạp mất, từ chợ Trung Hoa biến mất đến danh sách dài Giải Booker — giáo sư Bộ Văn học tiếng Hoa Đại học Đông Hoa Nguyên Minh Nghĩa dùng thị giác đa mắt để viết lại các vật biến mất của một hòn đảo. Hóa ra quốc tế và liên thể là hậu quả mọc lên từ cách nhìn phức hợp, không phải tìm cúp rồi lấp lửng lại lịch sử đảo; dân tộc chỉ là một dòng viết, là độ sâu thôi.'
+title: 'Ngô Minh Ích: Dùng mắt kép viết lại một Đài Loan đã mất'
+description: 'Là con trai út của một cửa hàng giày da lớn lên giữa những dãy hành lang và cầu vượt của Trung Hoa Thương Sảnh, ở tuổi 29 ông đã bắt đầu sự nghiệp viết về tự nhiên với tác phẩm "Mê Điệp Chí", hiện là giáo sư khoa Văn học Trung Hoa tại Đại học Đông Hoa. Ông đưa côn trùng, xe đạp, những khu thương mại đã biến mất và đảo rác Thái Bình Dương vào cùng một đôi mắt kép: Tác phẩm "Ảo thuật gia trên cầu vượt" năm 2011 đã tái hiện Trung Hoa Thương Sảnh đã bị dỡ bỏ lên trang giấy, và bản dịch tiếng Anh của cuốn "Vụ trộm xe đạp" xuất bản năm 2015 đã lọt vào danh sách dài giải Booker Quốc tế năm 2018, trở thành nhà văn Đài Loan đầu tiên tiến vào danh sách này.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
-    'Nguyên Minh Nghĩa',
+    'Ngô Minh Ích',
     'Văn học Đài Loan',
-    'Viết tự nhiên',
-    'Mắt phức hợp',
-    'Chiếc xe đạp mất',
-    'Thợ múa trên cầu trời',
-    'Chợ Trung Hoa',
-    'Giải Booker quốc tế',
-    'Đá Tái Lún',
+    'Viết về tự nhiên',
+    'Người mắt kép',
+    'Vụ trộm xe đạp',
+    'Ảo thuật gia trên cầu vượt',
+    'Trung Hoa Thương Sảnh',
+    'Giải Booker Quốc tế',
+    'Thạch Đãi Luân',
     'Hoa Liên',
     'Đại học Đông Hoa',
-    'Sinh thái văn học',
+    'Văn học sinh thái',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-11-18T14:35:04.766320+00:00'
+translatedAt: '2026-12-02T16:58:59.748189+00:00'
 ---
 
 # Nguyên Minh Nghĩa: Dùng đôi mắt phức hợp viết lại Đài Loan bị mất
