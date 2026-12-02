@@ -1,4 +1,5 @@
 ---
+import { useEmbedT } from '../i18n/embed';
 import Banner from './Banner.astro';
 import BrandMark from './BrandMark.astro';
 import {
@@ -131,6 +132,7 @@ const navConfig = [
       active ||
       currentPath.startsWith('/mcp') ||
       currentPath.startsWith(mcpPath) ||
+      currentPath.startsWith('/embed') ||
       isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
@@ -182,6 +184,8 @@ const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
   '/resources': [
     { href: navHref('/tools'), label: t('nav.tools') },
     { href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` },
+    // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name
+    { href: navHref('/embed'), label: `⧉ ${useEmbedT(lang)('center.name')}` },
   ],
   '/semiont': [
     // cognitive / newsroom 的 i18n 字串已內含字尾 emoji，不重複加

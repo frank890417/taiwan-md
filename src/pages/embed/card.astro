@@ -6,7 +6,8 @@
  * 資料在瀏覽器端讀 /api/embed/cards/{lang}/{分片}.json（scripts/core/build-embed-data.mjs）。
  *   ?p=people/林宥嘉          指定文章（也接完整網址）
  *   ?p=today&lang=en          今天的台灣：每天換一篇（只抽非進化中的文章），同一天所有網站看到同一篇
- *   ?v=compact                精簡版（不顯示描述與封面）
+ *   ?size=auto|s|m|l          通用尺寸：小＝無封面＋兩行描述、中＝左圖右文＋三行、
+ *                             大＝封面在上＋四行；auto（預設）依卡片寬度自動換（舊 v=compact＝s）
  *   ?theme=light|dark         固定深淺色（EmbedLayout 處理）
  *
  * 我們修正文章，嵌了這張卡的網站下一次載入就是新的——這是做成 iframe 而不是
@@ -75,6 +76,8 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
     showEmpty,
     setDocLang,
     fetchJson,
+    sizeParam,
+    watchSize,
   } from '../../utils/embed/runtime';
 
   type Dict = {
@@ -104,7 +107,7 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
   }>('twmd-card-dict');
   const root = document.querySelector<HTMLElement>('[data-ec]')!;
   const params = new URLSearchParams(location.search);
-  const compact = params.get('v') === 'compact';
+  const size = sizeParam(params);
   const dictOf = (lang: string) => dict[lang] || dict['zh-TW'];
 
   function fail(lang: string) {
@@ -148,10 +151,11 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
 
     const link = externalLink(href, 'ec-link');
     root.style.setProperty('--ec-cat', cat.c);
-    if (compact) root.classList.add('is-compact');
+    watchSize(root, size);
 
-    if (entry.img && !compact) {
-      const fig = el('div', 'ec-cover');
+    // 封面：中尺寸在左、大尺寸在上、小尺寸不放（CSS 依 .emb-s／m／l 排版）
+    if (entry.img) {
+      const fig = el('div', 'ec-cover emb-hide-s');
       const img = el('img');
       img.src = entry.img;
       img.alt = '';
@@ -163,11 +167,16 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
     }
 
     const body = el('div', 'ec-body');
-    const meta = el('p', 'ec-meta');
+    // 眉標：識別橫條＋分類（分類色只出現在橫條中間那一條）＋閱讀分鐘
+    const meta = el('p', 'emb-eyebrow ec-meta');
+    const bars = el('span', 'emb-bars');
+    bars.setAttribute('aria-hidden', 'true');
+    bars.append(el('i'), el('i'), el('i'));
+    meta.append(bars);
     if (daily) meta.append(el('span', 'ec-today', d.today));
-    meta.append(el('span', 'ec-cat', `${cat.i} ${cat.n}`.trim()));
+    meta.append(el('span', 'ec-cat', cat.n));
     if (entry.rt)
-      meta.append(el('span', '', d.rt.replace('{n}', String(entry.rt))));
+      meta.append(el('span', 'ec-rt', d.rt.replace('{n}', String(entry.rt))));
     body.append(meta);
 
     if (entry.cur === 'incubating') {
@@ -177,8 +186,8 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
       body.append(el('p', 'emb-pill', `🔎 ${d.verified}`));
     }
 
-    body.append(el('h1', 'ec-title', entry.t));
-    if (!compact && entry.d) body.append(el('p', 'ec-desc', entry.d));
+    body.append(el('h1', 'emb-title ec-title', entry.t));
+    if (entry.d) body.append(el('p', 'ec-desc', entry.d));
     body.append(el('span', 'emb-more', d.readFull));
     link.append(body);
 
@@ -196,10 +205,14 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
 </script>
 
 <style is:global>
-  /* 文章卡獨有的版面；框、查證小標、骨架、空狀態在 styles/embed-cards.css */
+  /* 文章卡獨有的版面（識別系統 v2；共用部分在 styles/embed-cards.css）。
+   * 三種尺寸：小＝無封面、兩行描述；中＝左圖右文、三行；大＝封面在上、四行。描述每種尺寸都有。
+   * 分類色只用在眉標橫條的中間那一條，不再畫整條色帶。 */
   .ec {
-    --ec-cat: #4b5563;
-    border-top: 4px solid var(--ec-cat);
+    --ec-cat: var(--id-brand);
+  }
+  .ec .emb-bars i:nth-child(2) {
+    background: var(--ec-cat);
   }
   .ec-link {
     display: flex;
@@ -209,66 +222,102 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
   }
   .ec-link:hover .ec-title,
   .ec-link:focus-visible .ec-title {
-    color: var(--color-accent);
+    color: var(--id-brand-strong);
   }
   .ec-link:focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--id-brand);
     outline-offset: -2px;
   }
   .ec-cover {
-    aspect-ratio: 16 / 9;
-    max-height: 220px;
     overflow: hidden;
-    background: var(--color-bg-soft);
+    background: var(--id-paper-3);
+    flex: none;
   }
   .ec-cover img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: transform 400ms ease;
+  }
+  .ec-link:hover .ec-cover img {
+    transform: scale(1.03);
   }
   .ec-body {
-    padding: 0.9rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1rem 1.2rem 0.2rem;
     min-width: 0;
+    flex: 1 1 auto;
   }
   .ec-meta {
-    display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 0.75rem;
-    margin: 0 0 0.4rem;
-    font-size: 0.78rem;
-    color: var(--color-ink-soft);
+    row-gap: 0.2rem;
   }
   .ec-cat {
-    color: var(--ec-cat);
-    font-weight: 700;
+    color: var(--id-ink-2);
   }
-  [data-theme='dark'] .ec-cat {
-    color: var(--color-ink);
+  .ec-rt {
+    font-weight: 500;
+    color: var(--id-ink-3);
   }
   .ec-today {
-    font-weight: 700;
-    color: var(--color-ink);
+    color: var(--id-signal);
   }
   .ec-title {
-    margin: 0;
-    font-size: 1.12rem;
-    line-height: 1.45;
-    font-weight: 800;
-    color: var(--color-ink);
-    overflow-wrap: anywhere;
-  }
-  .ec.is-compact .ec-title {
-    font-size: 1rem;
+    font-size: 1.18rem;
   }
   .ec-desc {
-    margin: 0.45rem 0 0;
+    margin: 0;
     font-size: 0.88rem;
-    line-height: 1.7;
-    color: var(--color-ink-soft);
+    line-height: 1.75;
+    color: var(--id-ink-2);
     display: -webkit-box;
     -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
+  }
+  .ec .emb-more {
+    margin-top: 0.15rem;
+  }
+
+  /* 小：側欄、手機 */
+  .ec.emb-s .ec-title {
+    font-size: 1.02rem;
+  }
+  .ec.emb-s .ec-desc {
+    -webkit-line-clamp: 2;
+  }
+  .ec.emb-s .ec-body {
+    padding: 0.9rem 1rem 0.1rem;
+  }
+
+  /* 中：左圖右文 */
+  .ec.emb-m .ec-link {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .ec.emb-m .ec-cover {
+    width: 34%;
+    max-width: 220px;
+  }
+  .ec.emb-m .ec-title {
+    font-size: 1.08rem;
+  }
+  .ec.emb-m .ec-desc {
+    -webkit-line-clamp: 3;
+  }
+
+  /* 大：封面在上 */
+  .ec.emb-l .ec-cover {
+    aspect-ratio: 16 / 9;
+    max-height: 320px;
+  }
+  .ec.emb-l .ec-title {
+    font-size: 1.32rem;
+  }
+  .ec.emb-l .ec-body {
+    padding: 1.15rem 1.4rem 0.2rem;
   }
 </style>

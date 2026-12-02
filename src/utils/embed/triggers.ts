@@ -14,6 +14,9 @@ export interface EmbedTriggerAttrs {
   'data-embed-src': string;
   'data-embed-title': string;
   'data-embed-height': number;
+  /** GA：沿用 EventTracker 的 content_click（section／label 已是註冊過的維度，不新增） */
+  'data-ga-section': 'embed';
+  'data-ga-label': string;
 }
 
 function attrs(
@@ -28,6 +31,8 @@ function attrs(
     'data-embed-src': `${k.path}?${query}`,
     'data-embed-title': k.snippetTitle,
     'data-embed-height': k.height,
+    'data-ga-section': 'embed',
+    'data-ga-label': `open_${kind}`,
   };
 }
 

@@ -27,11 +27,30 @@ export function readJson<T>(id: string): T {
   return JSON.parse(node?.textContent || '{}') as T;
 }
 
-/** 連回 Taiwan.md 的網址，帶 utm 讓 GA4 分得出從哪一種小卡來。 */
+/**
+ * 嵌了這張卡的那個網站（iframe 的 document.referrer 是宿主頁）。拿不到就 'unknown'。
+ * 只取主機名，不帶路徑與參數。
+ */
+export function hostSite(): string {
+  try {
+    return document.referrer ? new URL(document.referrer).hostname : 'unknown';
+  } catch {
+    return 'unknown';
+  }
+}
+
+/**
+ * 連回 Taiwan.md 的網址，帶 utm 讓 GA4 把「從嵌入小卡點進來的讀者」跟一般流量分開：
+ *   utm_source=embed（自成一個來源）、utm_medium=card／card-today／term／stat（哪一種卡）、
+ *   utm_campaign=embed-cards、utm_content=宿主網站主機名（哪個網站帶來的）。
+ * 小卡本身不載 GA：不在別人網站設 cookie，也不讓嵌入曝光混進全站瀏覽數；曝光看 Cloudflare。
+ */
 export function trackedUrl(path: string, medium: string, hash = ''): string {
   const u = new URL(path, location.origin);
   u.searchParams.set('utm_source', 'embed');
   u.searchParams.set('utm_medium', medium);
+  u.searchParams.set('utm_campaign', 'embed-cards');
+  u.searchParams.set('utm_content', hostSite());
   if (hash) u.hash = hash;
   return u.toString();
 }
@@ -99,5 +118,47 @@ export async function fetchJson<T>(url: string): Promise<T | null> {
     return (await res.json()) as T;
   } catch {
     return null;
+  }
+}
+
+// ── 通用尺寸（RWD）────────────────────────────────────────────────────────────
+// 三種卡共用一套尺寸：小（側欄、手機）、中（文章欄）、大（寬版）。預設 auto：
+// 依卡片實際寬度換版面，iframe 被放進多寬的欄位就長成哪一種。每種卡自己決定各尺寸
+// 顯示多少內容（例如文章卡：小＝無封面＋兩行描述、中＝左圖右文＋三行、大＝封面在上＋四行）。
+// 共用的顯示規則在 styles/embed-cards.css（.emb-s／.emb-m／.emb-l、.emb-hide-s 等）。
+
+export type EmbedSize = 's' | 'm' | 'l';
+
+/** auto 模式的斷點（卡片寬度，px）：< S_MAX 是小、< M_MAX 是中、其餘是大。 */
+export const SIZE_BREAKPOINTS = { S_MAX: 360, M_MAX: 640 } as const;
+
+/** 網址參數 → 尺寸。接受 s／m／l／auto，舊的 v=compact 視同 s。 */
+export function sizeParam(params: URLSearchParams): EmbedSize | 'auto' {
+  const v = (params.get('size') || '').toLowerCase();
+  if (v === 's' || v === 'm' || v === 'l') return v;
+  if (params.get('v') === 'compact') return 's';
+  return 'auto';
+}
+
+/** 給卡片根節點掛上 emb-s／emb-m／emb-l；auto 時跟著寬度變。 */
+export function watchSize(root: HTMLElement, pref: EmbedSize | 'auto') {
+  const apply = () => {
+    const w = root.getBoundingClientRect().width;
+    const size: EmbedSize =
+      pref !== 'auto'
+        ? pref
+        : w < SIZE_BREAKPOINTS.S_MAX
+          ? 's'
+          : w < SIZE_BREAKPOINTS.M_MAX
+            ? 'm'
+            : 'l';
+    if (root.dataset.size === size) return;
+    root.classList.remove('emb-s', 'emb-m', 'emb-l');
+    root.classList.add(`emb-${size}`);
+    root.dataset.size = size;
+  };
+  apply();
+  if (pref === 'auto' && typeof ResizeObserver === 'function') {
+    new ResizeObserver(apply).observe(root);
   }
 }

@@ -44,7 +44,7 @@ for (const ind of indicatorsData.indicators) {
     asOf: ind.asOf,
     basis: ind.basis ?? 'official',
     url: ind.source.url,
-    spark: spark ? { d: spark.d, last: spark.last } : null,
+    spark: spark ? { d: spark.d, first: spark.first, last: spark.last } : null,
     years:
       ind.series && ind.series.length > 1
         ? [ind.series[0][0], ind.series[ind.series.length - 1][0]]
@@ -91,6 +91,8 @@ const payload = JSON.stringify({ stats, strings, W, H });
     finishCard,
     showEmpty,
     setDocLang,
+    sizeParam,
+    watchSize,
   } from '../../utils/embed/runtime';
 
   type Per = {
@@ -105,7 +107,11 @@ const payload = JSON.stringify({ stats, strings, W, H });
     asOf: string;
     basis: string;
     url: string;
-    spark: { d: string; last: [number, number] } | null;
+    spark: {
+      d: string;
+      first: [number, number];
+      last: [number, number];
+    } | null;
     years: [number, number] | null;
     'zh-TW': Per;
     en: Per;
@@ -144,10 +150,15 @@ const payload = JSON.stringify({ stats, strings, W, H });
       `ind-${id}`,
     );
 
-    root.append(el('p', 'es-title', p.title));
+    const eyebrow = el('p', 'emb-eyebrow es-title');
+    const bars = el('span', 'emb-bars');
+    bars.setAttribute('aria-hidden', 'true');
+    bars.append(el('i'), el('i'), el('i'));
+    eyebrow.append(bars, document.createTextNode(p.title));
+    root.append(eyebrow);
     const row = el('div', 'es-row');
     const num = el('div', 'es-num');
-    num.append(el('p', 'es-value', p.value));
+    num.append(el('p', 'emb-title es-value', p.value));
     num.append(el('p', 'es-period', p.period));
     row.append(num);
     if (s.spark) {
@@ -156,13 +167,21 @@ const payload = JSON.stringify({ stats, strings, W, H });
       svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
       svg.setAttribute('class', 'es-spark');
       svg.setAttribute('aria-hidden', 'true');
+      // 折線下方淡淡一層面積（臺灣青淡色），最新一點用九重葛
+      const area = document.createElementNS(NS, 'path');
+      area.setAttribute('class', 'es-area');
+      area.setAttribute(
+        'd',
+        `${s.spark.d}L${s.spark.last[0]},${H}L${s.spark.first[0]},${H}Z`,
+      );
       const path = document.createElementNS(NS, 'path');
+      path.setAttribute('class', 'es-line');
       path.setAttribute('d', s.spark.d);
       const dot = document.createElementNS(NS, 'circle');
       dot.setAttribute('cx', String(s.spark.last[0]));
       dot.setAttribute('cy', String(s.spark.last[1]));
       dot.setAttribute('r', '3');
-      svg.append(path, dot);
+      svg.append(area, path, dot);
       const fig = el('figure', 'es-spark-wrap');
       fig.append(svg);
       if (s.years)
@@ -171,7 +190,9 @@ const payload = JSON.stringify({ stats, strings, W, H });
     }
     root.append(row);
     if (p.compare)
-      root.append(el('p', 'es-compare', `${L.compare}：${p.compare}`));
+      root.append(
+        el('p', 'es-compare emb-hide-s', `${L.compare}：${p.compare}`),
+      );
     if (p.insight) root.append(el('p', 'es-insight', p.insight));
     const foot = el('p', 'es-meta');
     if (s.basis !== 'official' && L.basis[s.basis]) {
@@ -180,6 +201,7 @@ const payload = JSON.stringify({ stats, strings, W, H });
     foot.append(el('span', '', `${L.asOf} ${s.asOf}`));
     root.append(foot);
     root.append(externalLink(pageUrl, 'emb-more', L.more));
+    watchSize(root, sizeParam(params));
     finishCard(root, {
       openHref: pageUrl,
       source: externalLink(s.url, '', p.agency),
@@ -191,35 +213,37 @@ const payload = JSON.stringify({ stats, strings, W, H });
 </script>
 
 <style is:global>
-  /* 數據卡獨有的版面；框、連結、空狀態在 styles/embed-cards.css */
+  /* 數據卡獨有的版面（識別系統 v2；共用部分在 styles/embed-cards.css）。
+   * 大數字用標題字體與等寬數字；折線臺灣青、面積淡青、最新一點九重葛。
+   * 「資料截至」每種尺寸都在，比較值小尺寸收起。 */
   .es {
-    padding: 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.1rem 1.2rem 0.2rem;
   }
   .es-title {
-    margin: 0 0 0.4rem;
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: var(--color-ink);
+    color: var(--id-ink-2);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
   }
   .es-row {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 0.5rem 1rem;
+    gap: 0.5rem 1.2rem;
   }
   .es-value {
-    margin: 0;
-    font-size: 2.1rem;
-    line-height: 1.15;
-    font-weight: 800;
-    color: var(--color-ink);
-    font-variant-numeric: tabular-nums;
+    font-size: 2.3rem;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums lining-nums;
+    letter-spacing: 0;
   }
   .es-period {
-    margin: 0.15rem 0 0;
+    margin: 0.3rem 0 0;
     font-size: 0.8rem;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
   }
   .es-spark-wrap {
     margin: 0;
@@ -230,41 +254,65 @@ const payload = JSON.stringify({ stats, strings, W, H });
     display: block;
     width: 100%;
     height: auto;
+    overflow: visible;
   }
-  .es-spark path {
+  .es-spark .es-area {
+    fill: var(--id-brand-soft);
+    stroke: none;
+  }
+  .es-spark .es-line {
     fill: none;
-    stroke: var(--color-accent);
+    stroke: var(--id-brand);
     stroke-width: 2;
     stroke-linejoin: round;
     stroke-linecap: round;
   }
   .es-spark circle {
-    fill: var(--color-accent);
+    fill: var(--id-signal);
+    stroke: var(--id-paper-2);
+    stroke-width: 2;
   }
   .es-years {
-    font-size: 0.72rem;
-    color: var(--color-ink-soft);
+    margin-top: 0.2rem;
+    font-size: 0.7rem;
+    color: var(--id-ink-3);
     text-align: end;
+    font-variant-numeric: tabular-nums;
   }
   .es-compare,
   .es-insight {
-    margin: 0.6rem 0 0;
+    margin: 0;
     font-size: 0.88rem;
-    line-height: 1.7;
-    color: var(--color-ink-soft);
+    line-height: 1.75;
+    color: var(--id-ink-2);
   }
   .es-insight {
-    color: var(--color-ink);
+    color: var(--id-ink-1);
   }
   .es-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 0.3rem 0.75rem;
-    margin: 0.6rem 0 0;
-    font-size: 0.76rem;
-    color: var(--color-ink-soft);
+    margin: 0;
+    font-size: 0.75rem;
+    color: var(--id-ink-3);
   }
   .es-basis {
     font-weight: 700;
+    color: var(--id-signal);
+  }
+  /* 小尺寸：數字與折線上下排、比較值不顯示（insight 每種尺寸都在） */
+  .es.emb-s .es-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .es.emb-s .es-spark-wrap {
+    flex-basis: auto;
+  }
+  .es.emb-s .es-value {
+    font-size: 1.9rem;
+  }
+  .es.emb-l .es-value {
+    font-size: 2.8rem;
   }
 </style>

@@ -85,6 +85,9 @@ const termExamples = [
       <ul>
         <li>還沒查證完的文章，卡片上會標「進化中」，跟站上一樣。</li>
         <li>
+          卡片有小、中、大三種版面，預設依你放進去的欄位寬度自動換：側欄放小卡、文章欄放左圖右文、寬版放大封面，每種都看得到描述。
+        </li>
+        <li>
           用語卡以台灣說法為主角；來源還沒查證的詞條，卡片會照實說「來源待查證」。
         </li>
         <li>
@@ -139,13 +142,6 @@ const termExamples = [
             <span>「今天的台灣」用哪個語言</span>
             <select name="lang">
               {langOptions.map((l) => <option value={l.code}>{l.name}</option>)}
-            </select>
-          </label>
-          <label class="eb-field">
-            <span>樣式</span>
-            <select name="v">
-              <option value="">完整（封面＋描述）</option>
-              <option value="compact">精簡（只有標題）</option>
             </select>
           </label>
         </fieldset>
@@ -227,6 +223,16 @@ const termExamples = [
           </p>
         </fieldset>
 
+        <label class="eb-field" data-size-field>
+          <span>尺寸</span>
+          <select name="size">
+            <option value="">自動：依放進去的欄位寬度換版面（建議）</option>
+            <option value="s">小：側欄、手機（約 360px 以下）</option>
+            <option value="m">中：文章欄（360–640px，左圖右文）</option>
+            <option value="l">大：寬版（640px 以上，封面在上）</option>
+          </select>
+        </label>
+
         <label class="eb-field">
           <span>深淺色</span>
           <select name="theme">
@@ -238,7 +244,16 @@ const termExamples = [
       </form>
 
       <div class="eb-out">
-        <p class="eb-label">預覽</p>
+        <div class="eb-preview-head">
+          <p class="eb-label">預覽</p>
+          <div class="eb-widths" role="group" aria-label="預覽寬度">
+            <button type="button" data-width="320">手機 320</button>
+            <button type="button" data-width="560" aria-pressed="true"
+              >文章欄 560</button
+            >
+            <button type="button" data-width="800">寬版 800</button>
+          </div>
+        </div>
         <div class="eb-preview" data-eb-preview-wrap>
           <iframe
             data-eb-preview
@@ -257,7 +272,13 @@ const termExamples = [
             wrap="off"></textarea>
         </label>
         <p class="eb-actions">
-          <button type="button" class="eb-copy" data-eb-copy>複製程式碼</button>
+          <button
+            type="button"
+            class="eb-copy"
+            data-eb-copy
+            data-ga-section="embed"
+            data-ga-label="copy_center">複製程式碼</button
+          >
           <span class="eb-status" data-eb-status aria-live="polite"></span>
         </p>
         <p class="eb-hint">
@@ -342,7 +363,6 @@ const termExamples = [
         : raw;
       u.searchParams.set('p', p);
       if (p === 'today') u.searchParams.set('lang', field('lang').value);
-      if (field('v').value) u.searchParams.set('v', field('v').value);
     } else if (kind === 'term') {
       const id = termIdFrom(field('id').value);
       if (!id) return null;
@@ -351,6 +371,8 @@ const termExamples = [
       u.searchParams.set('id', field('stat').value);
       u.searchParams.set('lang', field('statLang').value);
     }
+    if (kind !== 'tool' && field('size').value)
+      u.searchParams.set('size', field('size').value);
     if (theme) u.searchParams.set('theme', theme);
     // 給別人的程式碼一律指正式站；本機預覽用目前的網域
     // 斜線不必編碼（%2F 讓人看不懂貼的是哪一篇）
@@ -372,6 +394,8 @@ const termExamples = [
         frame.removeAttribute('src');
         return;
       }
+      root.querySelector<HTMLElement>('[data-eb-copy]')!.dataset.gaLabel =
+        `copy_center_${kind}`;
       code.value = buildEmbedSnippet({
         src: cur.src,
         title: cur.title,
@@ -383,8 +407,33 @@ const termExamples = [
     }, 250);
   }
 
+  // 預覽寬度：同一張卡放進不同寬的欄位會長成不同尺寸（auto），這裡讓人直接看到
+  const wrap = root.querySelector<HTMLElement>('[data-eb-preview-wrap]')!;
+  const widthBtns = [
+    ...root.querySelectorAll<HTMLButtonElement>('[data-width]'),
+  ];
+  function setWidth(px: number) {
+    wrap.style.setProperty('--eb-w', `${px}px`);
+    widthBtns.forEach((b) =>
+      b.setAttribute('aria-pressed', String(Number(b.dataset.width) === px)),
+    );
+  }
+  widthBtns.forEach((b) =>
+    b.addEventListener('click', () => setWidth(Number(b.dataset.width))),
+  );
+  setWidth(560);
+
+  // 每個分頁切過去時，空欄位先帶一個範例，打開就看得到預覽（2026-12-02 哲宇：用語小卡跑不出來）
+  const DEFAULTS: Record<string, [string, string]> = {
+    card: ['p', 'people/草東沒有派對'],
+    term: ['id', 'video'],
+  };
   function selectTab(next: string) {
     kind = next;
+    const d = DEFAULTS[next];
+    if (d && !field(d[0]).value.trim()) field(d[0]).value = d[1];
+    root.querySelector<HTMLElement>('[data-size-field]')!.hidden =
+      next === 'tool';
     tabs.forEach((b) =>
       b.setAttribute('aria-selected', String(b.dataset.tab === next)),
     );
@@ -447,11 +496,11 @@ const termExamples = [
     max-width: 46rem;
     font-size: 1rem;
     line-height: 1.85;
-    color: var(--color-ink);
+    color: var(--id-ink-1);
   }
   .eb-intro ul {
     padding-inline-start: 1.2rem;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
   }
   .eb-tabs {
     display: flex;
@@ -462,16 +511,16 @@ const termExamples = [
   .eb-tabs button {
     padding: 0.45rem 1rem;
     border-radius: 999px;
-    border: 1px solid var(--color-border);
-    background: var(--color-bg);
-    color: var(--color-ink);
+    border: 1px solid var(--id-line);
+    background: var(--id-paper);
+    color: var(--id-ink-1);
     font-weight: 700;
     cursor: pointer;
   }
   .eb-tabs button[aria-selected='true'] {
-    background: var(--color-ink);
-    color: var(--color-bg);
-    border-color: var(--color-ink);
+    background: var(--id-brand);
+    color: var(--id-on-brand);
+    border-color: var(--id-brand);
   }
   .eb-grid {
     display: grid;
@@ -500,7 +549,7 @@ const termExamples = [
     margin: 0 0 0.3rem;
     font-size: 0.78rem;
     font-weight: 700;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
   }
   .eb-field input,
   .eb-field select,
@@ -508,17 +557,17 @@ const termExamples = [
     box-sizing: border-box;
     width: 100%;
     padding: 0.55rem 0.7rem;
-    border: 1px solid var(--color-border);
+    border: 1px solid var(--id-line);
     border-radius: 10px;
-    background: var(--color-bg);
-    color: var(--color-ink);
+    background: var(--id-paper);
+    color: var(--id-ink-1);
     font: inherit;
   }
   .eb-field textarea {
     font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
     font-size: 0.74rem;
     line-height: 1.6;
-    background: var(--color-bg-soft);
+    background: var(--id-paper-2);
     white-space: pre;
     resize: vertical;
   }
@@ -531,21 +580,60 @@ const termExamples = [
   .eb-chips button {
     padding: 0.25rem 0.7rem;
     border-radius: 999px;
-    border: 1px dashed var(--color-border);
+    border: 1px dashed var(--id-line);
     background: transparent;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
     font-size: 0.82rem;
     cursor: pointer;
   }
   .eb-chips button:hover {
-    color: var(--color-ink);
+    color: var(--id-ink-1);
     border-style: solid;
   }
+  .eb-preview-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    margin-bottom: 0.4rem;
+  }
+  .eb-preview-head .eb-label {
+    margin: 0;
+  }
+  .eb-widths {
+    display: flex;
+    gap: 0.3rem;
+  }
+  .eb-widths button {
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--id-line);
+    background: var(--id-paper);
+    color: var(--id-ink-3);
+    font-size: 0.76rem;
+    cursor: pointer;
+  }
+  .eb-widths button[aria-pressed='true'] {
+    background: var(--id-ink-1);
+    border-color: var(--id-ink-1);
+    color: var(--id-paper);
+  }
+  .eb-preview iframe {
+    display: block;
+    max-width: var(--eb-w, 100%);
+    margin: 0 auto;
+  }
   .eb-preview {
+    overflow-x: auto;
+    background:
+      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
+        0 / 14px 14px,
+      var(--id-paper) !important;
     padding: 1rem;
     border-radius: 14px;
-    background: var(--color-bg-soft);
-    border: 1px solid var(--color-border);
+    background: var(--id-paper-2);
+    border: 1px solid var(--id-line);
     margin-bottom: 1rem;
   }
   .eb-actions {
@@ -555,21 +643,21 @@ const termExamples = [
     margin: 0;
   }
   .eb-copy {
-    padding: 0.45rem 1rem;
+    padding: 0.55rem 1.2rem;
     border-radius: 999px;
-    border: 1px solid var(--color-ink);
-    background: var(--color-ink);
-    color: var(--color-bg);
+    border: 0;
+    background: var(--id-brand);
+    color: var(--id-on-brand);
     font-weight: 700;
     cursor: pointer;
   }
   .eb-status {
     font-size: 0.85rem;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
   }
   .eb-hint {
     font-size: 0.85rem;
     line-height: 1.7;
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
   }
 </style>

@@ -60,6 +60,8 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
     finishCard,
     showEmpty,
     fetchJson,
+    sizeParam,
+    watchSize,
   } from '../../utils/embed/runtime';
 
   type Entry = {
@@ -130,8 +132,13 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
     );
 
     const head = el('div', 'et-head');
-    head.append(el('p', 'et-eyebrow', L['term.eyebrow']));
-    head.append(el('p', 'et-tw', taiwanTerms.join(' / ')));
+    const eyebrow = el('p', 'emb-eyebrow');
+    const bars = el('span', 'emb-bars');
+    bars.setAttribute('aria-hidden', 'true');
+    bars.append(el('i'), el('i'), el('i'));
+    eyebrow.append(bars, document.createTextNode(L['term.eyebrow']));
+    head.append(eyebrow);
+    head.append(el('p', 'emb-title et-tw', taiwanTerms.join(' / ')));
     const cn = el('p', 'et-cn');
     cn.append(el('span', 'et-label', L['term.china']));
     cn.append(el('span', 'et-cn-word', e.cnRaw || e.cn));
@@ -148,9 +155,10 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
       body.append(el('p', 'emb-pill is-caution', L['term.unverified']));
     }
     body.append(el('p', 'et-lead', wording.lead));
-    if (gloss.gloss) body.append(el('p', 'et-gloss', gloss.gloss));
+    // 小尺寸只留台灣說法、對岸說法與一句答案；字義與例句在中、大尺寸出現
+    if (gloss.gloss) body.append(el('p', 'et-gloss emb-hide-s', gloss.gloss));
     if (fields.usageExample) {
-      const ex = el('p', 'et-ex');
+      const ex = el('p', 'et-ex emb-hide-s');
       ex.append(el('span', 'et-label', L['term.example']));
       ex.append(document.createTextNode(fields.usageExample));
       body.append(ex);
@@ -158,6 +166,7 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
     body.append(externalLink(pageUrl, 'emb-more', L['term.more']));
 
     root.replaceChildren(head, body);
+    watchSize(root, sizeParam(new URLSearchParams(location.search)));
     root.dataset.bucket = wording.bucket;
     finishCard(root, {
       openHref: pageUrl,
@@ -170,55 +179,59 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
 </script>
 
 <style is:global>
-  /* 用語卡獨有的版面；框、待查證小標、骨架、空狀態在 styles/embed-cards.css */
+  /* 用語卡獨有的版面（識別系統 v2；共用部分在 styles/embed-cards.css）。
+   * 主角是台灣說法：大字、標題字體；對岸常見說法退成一行小字，不加刪除線、不下判斷，
+   * 判斷交給下面那句 termWording 的四層說法。小尺寸只留詞與一句答案。 */
   .et-head {
-    padding: 1rem 1.1rem 0.85rem;
-    background: var(--color-bg-soft);
-    border-bottom: 1px solid var(--color-border);
-  }
-  .et-eyebrow {
-    margin: 0;
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    color: var(--color-accent);
+    padding: 1.1rem 1.2rem 0.2rem;
   }
   .et-tw {
-    margin: 0.15rem 0 0.35rem;
-    font-size: 2rem;
-    line-height: 1.25;
-    font-weight: 800;
-    color: var(--color-ink);
-    overflow-wrap: anywhere;
+    margin: 0.35rem 0 0.4rem;
+    font-size: 2.1rem;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+  }
+  .et.emb-s .et-tw {
+    font-size: 1.7rem;
+  }
+  .et.emb-l .et-tw {
+    font-size: 2.6rem;
   }
   .et-cn {
     margin: 0.1rem 0 0;
-    font-size: 0.9rem;
-    color: var(--color-ink-soft);
+    font-size: 0.88rem;
+    color: var(--id-ink-3);
   }
   .et-label {
     display: inline-block;
-    margin-inline-end: 0.5em;
-    font-size: 0.74rem;
+    margin-inline-end: 0.6em;
+    font-size: 0.72rem;
     font-weight: 700;
-    color: var(--color-ink-soft);
+    letter-spacing: 0.06em;
+    color: var(--id-ink-3);
   }
   .et-cn-word {
-    color: var(--color-ink);
+    color: var(--id-ink-2);
   }
   .et-body {
-    padding: 0.85rem 1.1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 0.8rem 1.2rem 0.2rem;
   }
   .et-lead,
   .et-gloss,
   .et-ex {
-    margin: 0 0 0.5rem;
+    margin: 0;
     font-size: 0.92rem;
-    line-height: 1.75;
-    color: var(--color-ink);
+    line-height: 1.8;
+    color: var(--id-ink-1);
   }
   .et-gloss,
   .et-ex {
-    color: var(--color-ink-soft);
+    color: var(--id-ink-2);
+  }
+  .et .emb-more {
+    margin-top: 0.1rem;
   }
 </style>

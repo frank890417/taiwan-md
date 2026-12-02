@@ -98,37 +98,56 @@ const selfEmbedLabel = useEmbedT(lang)('self.embed');
       })();
     </script>
   </head>
-  <body class="tf-embed">
-    <div class="tf-embed-body">
-      <slot />
-    </div>
-    <footer class="tf-embed-foot">
-      {
-        (sourceNote || dynamic) && (
-          <p class="tf-embed-source" hidden={!sourceNote}>
-            <span class="tf-embed-source-label" dir={ui.dir} lang={ui.lang}>
-              {t('embed.footer.source')}
-            </span>
-            <span data-embed-source>{sourceNote}</span>
-          </p>
-        )
-      }
-      <p class="tf-embed-self">
-        <a data-embed-self href={selfEmbedHref} target="_blank" rel="noopener"
-          >⧉ {selfEmbedLabel}</a
-        >
-      </p>
-      <p class="tf-embed-brand" dir={ui.dir} lang={ui.lang}>
+  <body class:list={['tf-embed', dynamic && 'tf-embed--sheet']}>
+    <div class="tf-embed-frame">
+      <div class="tf-embed-body">
+        <slot />
+      </div>
+      <footer class="tf-embed-foot">
         <a
+          class="tf-embed-brand"
           data-embed-open
           href={canonicalUrl}
           target="_blank"
           rel="noopener"
           aria-label={t('embed.footer.open')}
-          title={t('embed.footer.open')}>Taiwan.md</a
+          title={t('embed.footer.open')}
         >
-      </p>
-    </footer>
+          <img
+            class="tf-mark tf-mark--light"
+            src="/brand/taiwanmd-mark.svg"
+            alt=""
+            width="9"
+            height="16"
+          />
+          <img
+            class="tf-mark tf-mark--dark"
+            src="/brand/taiwanmd-mark-dark.svg"
+            alt=""
+            width="9"
+            height="16"
+          />
+          <span>Taiwan.md</span>
+        </a>
+        {
+          (sourceNote || dynamic) && (
+            <p class="tf-embed-source" hidden={!sourceNote}>
+              <span class="tf-embed-source-label" dir={ui.dir} lang={ui.lang}>
+                {t('embed.footer.source')}
+              </span>
+              <span data-embed-source>{sourceNote}</span>
+            </p>
+          )
+        }
+        <a
+          class="tf-embed-self"
+          data-embed-self
+          href={selfEmbedHref}
+          target="_blank"
+          rel="noopener">⧉ {selfEmbedLabel}</a
+        >
+      </footer>
+    </div>
     <script is:inline define:vars={{ messageType: EMBED_MESSAGE_TYPE }}>
       (function () {
         if (window.parent === window) return;
@@ -152,16 +171,32 @@ const selfEmbedLabel = useEmbedT(lang)('self.embed');
 </html>
 
 <style>
-  /* 內嵌板不要站上 body 的漸層底，也不要撐滿視窗高（高度由內容決定）。 */
+  /*
+   * 內嵌板外殼，照識別系統 v2（tokens.css 的 --id-*；SSOT src/data/brand/identity.json）。
+   * 工具內嵌板：一般底色、內容自己排版，底部一列品牌。
+   * 內容小卡（dynamic）：iframe 背景透明，卡片與底部包成一張「紙」（paper-2、圓角、無框線），
+   * 放在任何網站上都是一個完整的 Taiwan.md 物件。
+   * 不要站上 body 的漸層底，也不要撐滿視窗高（高度由內容決定，送給外層調 iframe）。
+   */
   .tf-embed {
     margin: 0;
     padding: 0.75rem;
-    background: var(--color-bg);
+    background: var(--id-paper);
     background-image: none;
-    color: var(--color-ink);
+    color: var(--id-ink-1);
     font-family: var(--font-interface);
     font-size: 0.95rem;
     line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .tf-embed--sheet {
+    padding: 2px;
+    background: transparent;
+  }
+  .tf-embed--sheet .tf-embed-frame {
+    background: var(--id-paper-2);
+    border-radius: 18px;
+    overflow: hidden;
   }
   .tf-embed-body {
     min-width: 0;
@@ -169,51 +204,74 @@ const selfEmbedLabel = useEmbedT(lang)('self.embed');
   .tf-embed-foot {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 0.25rem 1rem;
+    align-items: center;
+    gap: 0.3rem 0.9rem;
     margin-top: 0.75rem;
-    padding-top: 0.5rem;
-    border-top: 1px solid var(--color-border);
-    font-size: 0.78rem;
-    color: var(--color-ink-soft);
+    font-size: 0.76rem;
+    line-height: 1.5;
+    color: var(--id-ink-3);
+  }
+  .tf-embed--sheet .tf-embed-foot {
+    margin-top: 0;
+    padding: 0.6rem 1rem 0.75rem;
   }
   .tf-embed-foot p {
     margin: 0;
   }
+  .tf-embed-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--id-ink-1);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-decoration: none;
+  }
+  .tf-mark {
+    display: block;
+    width: 9px;
+    height: 16px;
+  }
+  .tf-mark--dark {
+    display: none;
+  }
+  :global([data-theme='dark']) .tf-mark--light {
+    display: none;
+  }
+  :global([data-theme='dark']) .tf-mark--dark {
+    display: block;
+  }
+  .tf-embed-brand:hover span,
+  .tf-embed-brand:focus-visible span {
+    color: var(--id-brand);
+  }
   .tf-embed-source {
-    flex: 1 1 14rem;
+    flex: 1 1 10rem;
     min-width: 0;
     overflow-wrap: anywhere;
+  }
+  .tf-embed-source :global(a) {
+    color: var(--id-ink-2);
   }
   .tf-embed-source-label {
     margin-inline-end: 0.4em;
     font-weight: 700;
   }
-  .tf-embed-brand {
-    margin-inline-start: 0;
-  }
   .tf-embed-self {
     margin-inline-start: auto;
-  }
-  .tf-embed-self a {
-    color: var(--color-ink-soft);
+    color: var(--id-ink-3);
     text-decoration: none;
+    white-space: nowrap;
   }
-  .tf-embed-self a:hover,
-  .tf-embed-self a:focus-visible {
-    color: var(--color-accent);
+  .tf-embed-self:hover,
+  .tf-embed-self:focus-visible {
+    color: var(--id-brand);
     text-decoration: underline;
+    text-underline-offset: 3px;
   }
-  .tf-embed-brand a {
-    color: var(--color-ink);
-    font-weight: 700;
-    text-decoration: none;
-    border-bottom: 1px solid var(--color-border);
-  }
-  .tf-embed-brand a:hover,
-  .tf-embed-brand a:focus-visible {
-    color: var(--color-accent);
-    border-bottom-color: currentColor;
+  .tf-embed :global(a:focus-visible) {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+    border-radius: 4px;
   }
 </style>

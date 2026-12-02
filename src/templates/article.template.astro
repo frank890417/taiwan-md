@@ -695,8 +695,6 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             </button>
             <a
               {...embedTrigger}
-              data-ga-section="article_signature"
-              data-ga-label="embed"
               class="inline-flex items-center gap-[0.4rem] rounded-full border border-[rgba(26,60,52,0.2)] bg-transparent px-[0.9rem] py-[0.45rem] font-['Inter',system-ui,sans-serif] text-[0.8rem] font-medium text-[#1a3c34] no-underline transition-all duration-200 hover:bg-[rgba(26,60,52,0.06)]"
             >
               <Fragment set:html={iconSvg('code')} />
@@ -841,7 +839,6 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               class="inline-flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full border-none bg-[rgba(26,60,52,0.06)] text-[#1a3c34] no-underline transition-[background,color] duration-200 hover:bg-[#1a3c34] hover:text-[#f8f1e9]"
               aria-label={embedLabel}
               title={embedLabel}
-              data-ga-label="embed"
             >
               <Fragment set:html={iconSvg('code')} />
             </a>

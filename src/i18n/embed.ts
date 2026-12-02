@@ -21,6 +21,8 @@ const zh = {
   'pop.preview': '預覽',
   'pop.more': '更多樣式與選項 →',
   'pop.close': '關閉',
+  'pop.size': '尺寸',
+  'pop.theme': '深淺色',
   'self.embed': '嵌入到你的網站',
   'link.embedStat': '嵌入這個數字',
   'link.embedTerm': '嵌入這個詞條',
@@ -59,6 +61,8 @@ const en: Record<EmbedKey, string> = {
   'pop.preview': 'Preview',
   'pop.more': 'More styles and options →',
   'pop.close': 'Close',
+  'pop.size': 'Size',
+  'pop.theme': 'Theme',
   'self.embed': 'Embed on your site',
   'link.embedStat': 'Embed this figure',
   'link.embedTerm': 'Embed this term',
@@ -89,6 +93,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'プレビュー',
     'pop.more': 'その他のスタイルと設定 →',
     'pop.close': '閉じる',
+    'pop.size': 'サイズ',
+    'pop.theme': 'テーマ',
     'self.embed': 'サイトに埋め込む',
   },
   ko: {
@@ -102,6 +108,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': '미리보기',
     'pop.more': '더 많은 스타일과 옵션 →',
     'pop.close': '닫기',
+    'pop.size': '크기',
+    'pop.theme': '테마',
     'self.embed': '내 사이트에 임베드',
   },
   es: {
@@ -115,6 +123,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Vista previa',
     'pop.more': 'Más estilos y opciones →',
     'pop.close': 'Cerrar',
+    'pop.size': 'Tamaño',
+    'pop.theme': 'Tema',
     'self.embed': 'Insertar en tu sitio',
   },
   fr: {
@@ -128,6 +138,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Aperçu',
     'pop.more': 'Plus de styles et d’options →',
     'pop.close': 'Fermer',
+    'pop.size': 'Taille',
+    'pop.theme': 'Thème',
     'self.embed': 'Intégrer sur votre site',
   },
   vi: {
@@ -141,6 +153,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Xem trước',
     'pop.more': 'Thêm kiểu và tùy chọn →',
     'pop.close': 'Đóng',
+    'pop.size': 'Kích thước',
+    'pop.theme': 'Giao diện',
     'self.embed': 'Nhúng vào trang của bạn',
   },
   id: {
@@ -154,6 +168,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Pratinjau',
     'pop.more': 'Gaya dan opsi lainnya →',
     'pop.close': 'Tutup',
+    'pop.size': 'Ukuran',
+    'pop.theme': 'Tema',
     'self.embed': 'Sematkan di situs Anda',
   },
   pt: {
@@ -167,6 +183,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Pré-visualização',
     'pop.more': 'Mais estilos e opções →',
     'pop.close': 'Fechar',
+    'pop.size': 'Tamanho',
+    'pop.theme': 'Tema',
     'self.embed': 'Incorporar no seu site',
   },
   hi: {
@@ -180,6 +198,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'पूर्वावलोकन',
     'pop.more': 'और शैलियाँ व विकल्प →',
     'pop.close': 'बंद करें',
+    'pop.size': 'आकार',
+    'pop.theme': 'थीम',
     'self.embed': 'अपनी साइट पर एम्बेड करें',
   },
   ar: {
@@ -193,6 +213,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'معاينة',
     'pop.more': 'المزيد من الأنماط والخيارات ←',
     'pop.close': 'إغلاق',
+    'pop.size': 'الحجم',
+    'pop.theme': 'المظهر',
     'self.embed': 'تضمين في موقعك',
   },
   ru: {
@@ -206,6 +228,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Предпросмотр',
     'pop.more': 'Другие стили и настройки →',
     'pop.close': 'Закрыть',
+    'pop.size': 'Размер',
+    'pop.theme': 'Тема',
     'self.embed': 'Встроить на свой сайт',
   },
   de: {
@@ -219,6 +243,8 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.preview': 'Vorschau',
     'pop.more': 'Weitere Stile und Optionen →',
     'pop.close': 'Schließen',
+    'pop.size': 'Größe',
+    'pop.theme': 'Design',
     'self.embed': 'Auf deiner Website einbetten',
   },
 };

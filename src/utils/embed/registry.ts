@@ -31,7 +31,8 @@ export const CONTENT_EMBEDS: readonly ContentEmbed[] = [
     path: '/embed/card/',
     label: '文章小卡',
     snippetTitle: 'Taiwan.md 文章小卡',
-    height: 420,
+    // auto 尺寸在一般文章欄（360–640px）是左圖右文，實際高度約 200–260，收到高度訊息會再調
+    height: 260,
   },
   {
     id: 'term',
