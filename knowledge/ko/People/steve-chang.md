@@ -1,28 +1,28 @@
 ---
-title: '장정명: 보인대학 수학과 출신, 바이러스 백신 소프트웨어를 세계에 판 사람'
-description: '1954년생, 장정명은 보인대학 수학과를 졸업한 뒤 미국 리하이대학교에서 컴퓨터 석사학위를 취득했다. 1988년 34세 때 진이화와 함께 미국 로스앤젤레스에서 트렌드마이크로를 창립했으며, 1998년 8월 18일 도쿄증권거래소에 상장(종목코드 4704)하고 같은 년도에 나스닥에도 상장하며 일본에 상장한 최대의 대만 소프트웨어 기업이 되었다. 2007년 약수국제를 창립하고 2019년 명이재단을 설립하며 정보보안 분야에서 사회적 기업으로 전환했다.'
+title: '장밍정: 푸런대학교 수학과 출신, 전 세계에 백신 소프트웨어를 판매하다'
+description: '푸런대학교 수학과를 졸업하고 미국 리하이 대학교에서 컴퓨터 공학 석사 학위를 취득한 대만 기업가이다. 1988년 34세의 나이에 천이화와 함께 미국 로스앤젤레스에서 트렌드 마이크로시스템즈(Trend Micro)를 설립했다. 1991년 PC-cillin 백신 소프트웨어를 출시하며 소비자 시장을 개척했으며, 1998년 8월 18일 도쿄 증권거래소 상장에 이어 같은 해 나스닥(Nasdaq)에도 입성하여 일본에 상장된 최초의 대만 소프트웨어 기업이 되었다. 2008년에는 Smart Protection Network를 출시하며 로컬 백신 검사에서 클라우드 보안으로의 전환을 완성했다. 2007년 루오수이 국제(Ruoshui International)를 창립하고 2019년 명이 재단(Ming-Yi Foundation)을 설립하는 등, 전 세계에 백신 소프트웨어를 판매한 이후에는 비즈니스 수단을 통해 사회 문제를 해결하는 데 집중하고 있다.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '科技與企業'
 tags:
   [
-    '科技與企業',
-    '트렌드마이크로',
-    '정보보안 산업',
+    '기술과 기업',
+    '트렌드 마이크로시스템즈',
+    '정보 보안 산업',
     '소프트웨어 산업',
     '국제화',
     '사회적 기업',
   ]
-readingTime: 7
+subcategory: '科技與企業'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-05-25T21:07:07Z'
+translatedAt: '2026-12-02T17:30:31.735439+00:00'
 ---
 
 # 장정명: 보인대학 수학과 출신, 바이러스 백신 소프트웨어를 세계에 판 사람
