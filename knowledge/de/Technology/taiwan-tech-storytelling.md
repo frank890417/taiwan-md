@@ -36,12 +36,12 @@ rationale:
   where_it_hedges: '張忠謀「護國神山」2021 原始報導與張忠謀自傳銷量標「待補來源」；蘋果手機利潤占比以「高峰估計」軟化；示意歸納的引語在文內明示非逐字。'
   whos_pushing_back: '認為低調是代工生意命脈、吹牛會傷信任的供應鏈從業者；認為台灣工程師文化不需要向矽谷敘事投降的人；被拿來當負面教材的公司員工。'
 sporeLinks: []
-curation: incubating
-translatedFrom: Technology/台灣科技說故事.md
-sourceCommitSha: 18585807b
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: 2026-10-03T01:02:11+08:00
+curation: 'incubating'
+translatedFrom: 'Technology/台灣科技說故事.md'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T08:11:57.052793+00:00'
 ---
 
 # Taiwans Technologie erzählt ihre Geschichte: Ein 100er in Chips, ein 60er beim Mikrofon
@@ -192,27 +192,27 @@ _Die Sätze in TSMC, Taiwan Ingenieur, zwei Start-ups und Qualcomm Zellen sind T
 
 Diese Tabelle ist nicht Hohn-Lachen. Bescheidenheit auf Ingenieur ist sehr nützlich: es macht Zusammen-Arbeit funktioniert, lässt Qualität nicht zu weit-gehen. Aber Bescheidenheit über Konferenzraum weg wird zu Rabatt-Schein. Taiwan lernen muss: Bescheidenheit in Lab halten – Selbst-Vertrauen auf Bühne bringen.
 
-## Zurück zur National Taiwan University Sports Center
+## Zurück in die National Taiwan University Arena
 
-Jede Folie, die Jensen Huang diese Nacht erzählt – der physische Platz ist in Hsinchu, Taichung, Tainan Reinräumen. Geschichte erzählt, ganze Welt kauft. Reinraum-Leute weiter Schicht – Konferenzcall weiter vorsichtig.
+Jede einzelne Folie, die Jensen Huang in jener Nacht präsentierte, fand physisch gesehen in den Reinräumen von Hsinchu, Taichung und Tainan statt. Nachdem die Geschichte erzählt war, zahlte die ganze Welt dafür. Die Menschen in den Reinräumen arbeiten weiter in Schichten; die Finanzkonferenzen bleiben weiterhin konservativ.
 
-100 Punkte Technologie wird nicht auto 100 Punkte Erzählung. Diese 40 Punkte brauchen jemanden auf der Bühne – die Lederjacke Kriegs-Jacke machen – Chip erzählen als Zeit.
+Eine 100-Punkte-Technologie wird nicht automatisch zu einer 100-Punkte-Erzählung. Diese restlichen 40 Punkte erfordern jemanden, der die Bühne betritt, die Lederjacke wie eine Rüstung trägt und Chips als das Zeitalter selbst verkauft.
 
-Taiwans nächste Wächterin-der-Nation – vielleicht nicht welcher neue Chip – welche neue Geschichte ist.
+Der nächste „Schutzberg der Nation“ (護國神山) Taiwans wird vielleicht nicht ein neuer Chip sein, sondern eine neue Geschichte.
 
-> ✦ Qualcomm macht einen SoC zur rot-Teppich-Marke, Jensen Huang macht TSMC-Chip zur Zeit-Erzählung, Morris Chang mit vier Worten ganz Taiwan räumt für Halbleiter-Weg. Taiwan Technologie hat 100 Punkte-Sache – fehlt wer auf Bühne – macht es 100 Punkte-Erzählung – Person.
+> ✦ Qualcomm hat es geschafft, einen SoC zu einer Marke zu machen, die den roten Teppich betritt; Jensen Huang erzählt von den Chips von TSMC als ob sie eine Ära definieren; Morris Chang nutzte nur vier Worte, um ganz Taiwan dazu zu bringen, Platz für die Halbleiterindustrie zu machen. Die taiwanische Technologie hat 100-Punkte-Produkte – was fehlt, sind die Menschen, die bereit sind, auf die Bühne zu treten und sie als 100-Punkte-Erfolge zu präsentieren.
 
 ---
 
-**Weiteres Lesen**:
+**Weiterführende Literatur**:
 
-- [Halbleiter-Industrie: Von RCA Technologie-Transfer bis Galliumnitrid und Quantum Encapsulation – 50 Jahren Material-Revolution](/de/technology/taiwan-semiconductor-industry) — Wächterin-der-Nation volle Technologie-Erzählung – und die „NVIDIA macht CoWoS Kapazität" die Bindungs-Zusammenhang
-- [Taiwan Unternehmung: Taiwan Semiconductor Manufacturing Company](/de/economy/tsmc) — Diese Firma macht Ruhe in Geschäfts-Modell geschrieben hat – Verwaltung und Finanz-Struktur
-- [Taiwan Unternehmung: MediaTek](/de/economy/mediatek) — Welt Versenkungs-Menge größter Handy-Chip-Hersteller – Erzählung warum noch nachfolgen
-- [Taiwan Unternehmung: HTC](/de/economy/htc-android-pioneer-vr-transformation) — Quietly Brilliant gestorben vollständig Unternehmungs-Geschichte
-- [Jensen Huang](/de/people/jensen-huang) — Tainan geboren – Amerika aufwachsen – Welt besten Chip-Geschichteerzähler
-- [NVIDIA in Taiwan](/de/technology/nvidia-in-taiwan) — Diese Lederjacke und Taiwan-Lieferungs-Kette Bezug
-- [Computex: Drei Internationale Computer-Show, zwei geschlossen, Eins bleibt in Taipeh](/de/technology/computex) — Jeder Mai, Welt AI-Giganten Rollenwechsel in Taipei gleicher Erzähl-Taktik mit
+- [Halbleiterindustrie: Eine 50-jährige Materialrevolution vom RCA-Technologietransfer bis hin zu Galliumnitrid und Quantenverpackung](/de/technology/taiwan-semiconductor-industry) — Die vollständige technische Erzählung des „Schutzbergs der Nation“ und die Verknüpfung mit der Meldung „NVIDIA sichert sich CoWoS-Kapazitäten“.
+- [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Governance und Finanzstruktur dieses Unternehmens, das Bescheidenheit in sein Geschäftsmodell integriert hat.
+- [Taiwanische Unternehmen: MediaTek](/de/economy/mediatek) — Der weltweit führende Lieferant von Smartphone-Chipsätzen; warum die Erzählung noch hinterherhinkt.
+- [Taiwanische Unternehmen: HTC](/de/economy/htc-android-pioneer-vr-transformation) — Die vollständige Unternehmensgeschichte vom Ende der „Quietly Brilliant“-Ära.
+- [Jensen Huang](/de/people/jensen-huang) — In Tainan geboren, in den USA aufgewachsen; der Mensch, der weltweit am besten Chipsgeschichten erzählen kann.
+- [NVIDIA in Taiwan](/de/technology/nvidia-in-taiwan) — Die Verbindung zwischen jener Lederjacke und der taiwanischen Lieferkette.
+- [Computex: Von den drei großen internationalen Computer-Messen hat man zwei erwischt, die letzte wächst in Taipeh](/de/technology/computex) — Jedes Jahr um den Juni herum fliegen Tech-CEOs aus der ganzen Welt nach Taipeh, um die taiwanischen Fabriken hinter den Messeständen zu treffen, die die Waren tatsächlich produzieren.
 
 ## Bildquellen
 
@@ -248,7 +248,7 @@ Dieser Artikel verwendet 5 CC-lizenzierte Bilder, cached in `public/article-imag
 
 [^10]: [Wikipedia — Qualcomm Snapdragon](https://en.wikipedia.org/wiki/Qualcomm_Snapdragon) — Snapdragon Summit 2024 auf Maui, Hawaii durchgeführt, Snapdragon 8 Elite vorgestellt (offizielle Pressemitteilung URL nicht mehr erreichbar, Wikipedia Zweitmittel verwendet)
 
-[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) ／ [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Foxconn 2025 Geschäftsjahr Umsatz 8,103 Billionen NT$, Nettogewinn 1,893,5 Milliarden NT$ (Gewinnmarge etwa 2,3 %); Apple FY2025 Umsatz 416,2 Milliarden US-Dollar, Nettogewinn 112 Milliarden US-Dollar (Gewinnmarge etwa 26,9 %). iPhone-Gewinn-Anteil Spitzenschätzung über 80 %: Counterpoint Jahresschätzung (Quelle-Link noch zu ergänzen)
+[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) — ／ [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Foxconn 2025 Geschäftsjahr Umsatz 8,103 Billionen NT$, Nettogewinn 1,893,5 Milliarden NT$ (Gewinnmarge etwa 2,3 %); Apple FY2025 Umsatz 416,2 Milliarden US-Dollar, Nettogewinn 112 Milliarden US-Dollar (Gewinnmarge etwa 26,9 %). iPhone-Gewinn-Anteil Spitzenschätzung über 80 %: Counterpoint Jahresschätzung (Quelle-Link noch zu ergänzen)
 
 [^12]: [Wikipedia — Wächterin der Nation](https://zh.wikipedia.org/wiki/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1) — TSMC Alias (Silizium-Schild); „Halbleiter ist Taiwans Wächterin-der-Nation" ist Morris Chang 2021 öffentliche Aussage (Nachrichten-Quell-Link noch zu ergänzen)
 
