@@ -102,6 +102,13 @@ _他演講裡的「DAY 0」：把一份 CSV 轉成 GeoJSON 拖進 Kepler.gl，�
 
 _Mini Taipei：捷運、台鐵、高鐵三套軌道同框，三百多班列車照著班表在線上跑。他說這是他第一次「體驗到動態的魅力」。圖：Migu / sciwork 2026（fair use 編輯評論用途）。_
 
+```tw-map
+同一張地圖上，一整天的航班、船舶、列車照真實紀錄重播
+全台一日：航班、船舶、列車 | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+台北軌道：捷運、台鐵、高鐵同框 | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+來源：Mini Taiwan Pulse（Migu，程式碼 MIT）；交通部 TDX 時刻表、AIS 船舶訊號、FlightRadar24 航跡
+```
+
 從那之後，他像上了癮一樣，把同一套「資料變動態」的做法套到越來越大的尺度上。海面上，他接了航港局的 AIS 即時點位，用青藍色的光球加上三十分鐘的漸層拖尾，畫出台灣周邊海域那些船的去向。
 
 ![用航港局 AIS 即時點位畫出的台灣周邊海域船舶，青藍光球加三十分鐘漸層拖尾](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
