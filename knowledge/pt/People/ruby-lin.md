@@ -1,10 +1,16 @@
 ---
-title: 'Ruby Lin: do rosto de Ziwei à calculadora da produtora'
-description: 'Em 1998, "Princesas das Pérolas" tornou Ruby Lin em Ziwei; em 2009 ela fundou seu estúdio; em 2015 ganhou o Golden Bell de Melhor Série com "16 Verões"; em 2021 investiu 2,5 bilhões para levar a rua Lin Sen North Road ao Netflix. Das aulas de atuação em Nova York ao mestrado na Shih Hsin, de volta ao set, sua verdadeira virada não foi sair da frente das câmeras, mas começar a responder por cada plano e cada pessoa de uma produção inteira.'
+title: 'Ruby Lin: Do rosto de Ziwei ao cálculo de uma produtora'
+description: "Atriz que estreou aos 17 anos como modelo publicitária e assinou com a produtora de Qiong Yao aos 20 anos. Dois anos depois, ganhou reconhecimento popular como Ziwei em 'Beleza de A Princesa', mas escolheu ir para Nova York estudar atuação, desprendendo-se das expectativas do público. Em 2009, fundou seu próprio estúdio e tornou-se produtora; em 2015, venceu o Golden Bell Award de Melhor Série com '16 Summers'; e em 2021, investiu NT$ 250 milhões para levar a história da Linsen North Road de 1988 para a Netflix, permitindo que histórias de bairros de Taiwan fossem vistas em 190 países e regiões."
 date: 2026-08-21
 category: 'People'
 tags:
-  ['Ruby Lin', 'drama taiwanês', 'produtora', 'Light the Night', '16 Verões']
+  [
+    'Ruby Lin',
+    'Séries de TV de Taiwan',
+    'Produtora',
+    'Light the Night',
+    '16 Summers',
+  ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +24,10 @@ rationale:
   whos_pushing_back: '文章保留製作成本、田調限制與女性角色再現等問題，避免把轉型寫成單純勵志故事。'
 curation: 'incubating'
 translatedFrom: 'People/林心如.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:c1b202e80c7e4a1d'
 sourceBodyHash: 'sha256:74473841bc53291c'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-12-02T16:47:00.222799+00:00'
 ---
 
 > **Resumo em 30 segundos:** A virada decisiva de Ruby Lin não foi a troca de título de atriz para produtora, mas o momento em que ela passou a responder pelo roteiro, pelo orçamento, pelo elenco, pelas locações e por toda a equipe em conjunto. De "16 Verões" a "Light the Night", ela transformou a sensibilidade de atriz pelos personagens em julgamento de produção, fazendo com que uma história de Taiwan primeiro se sustentasse no set, para depois ser vista por audiências de diferentes lugares.

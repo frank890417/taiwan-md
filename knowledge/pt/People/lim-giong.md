@@ -1,15 +1,15 @@
 ---
-title: 'Lin Qiang: Da plataforma de «Xiang Qian Zou» a Cannes com «A Assassina Nie Yinniang», Trinta Anos do Desertor do Rock Taiwanês'
-description: 'Em 7 de dezembro de 1990, o changhuaense Lin Chih-feng, aos 26 anos, usou «Xiang Qian Zou» para transformar a canção taiwanesa do tom melodramático para o rock; três anos depois, ele quase parou de cantar. De «Adeus ao Sul, Adeus» a «A Assassina Nie Yinniang», quatro Cavalos de Ouro, prêmio de trilha sonora de Cannes, Prêmio Nacional de Artes de 2018, ele usou trinta anos para dobrar sua identidade de superestrela, tornando-se aquele que toca o sintetizador por trás de Hou Hsiao-hsien e Jia Zhangke.'
+title: 'Lin Chiang: Da plataforma de «Avante» ao Festival de Cannes com «Lady Budda», os trinta anos do desertor do rock em taiwanês'
+description: 'O porta-voz do rock em taiwanês partiu da imagem do jovem na plataforma de «Avante» em 1990, destruiu o seu arquétipo de ídolo em 1994 com o álbum de ruído eletrónico «Mundo do Entretenimento» e, desde então, entrou na sala de montagem de Hou Hsiao-hsien — de «Adeus ao Sul» a «Millennium Mambo» —, estendendo-se também às obras de Jia Zhangke como «Still Life» e «A Tempestade». Com seis prémios Golden Horse, um prémio de banda sonora em Cannes e o National Cultural Award (concedido pela primeira vez a compositores de música para cinema em 2018), ele completou a fuga de identidade mais rara na história da música popular de Taiwan.'
 date: 2026-03-31
 category: 'People'
 tags:
   [
-    'Música',
-    'Música Eletrônica',
-    'Trilha Sonora de Cinema',
-    'Arte Sonora',
-    'Taiwanês (Hokkien)',
+    'música',
+    'música eletrónica',
+    'banda sonora de filmes',
+    'arte sonora',
+    'taiwanês',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林強.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:a8fc4383d9d485f8'
 sourceBodyHash: 'sha256:d49e5d04c317a204'
-translatedAt: '2026-07-25T06:34:18+08:00'
+translatedAt: '2026-12-02T16:59:53.645247+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 7 de dezembro de 1990, o changhuaense Lin Chih-feng, aos 26 anos, usou «Xiang Qian Zou» para transformar a canção taiwanesa do tom melodramático para o rock; as vendas desse disco fizeram o depósito da Rock Records mal conseguir repor o estoque. Quatro anos depois, ele queimou sua própria persona de ídolo com um álbum de ruído eletrônico e depois quase desapareceu da vista do público. Ele não desapareceu, apenas entrou na sala de edição de Hou Hsiao-hsien. Nos trinta anos seguintes, ele passou de porta-voz do movimento Nova Canção Taiwanesa para pioneiro da música eletrônica, conquistou quatro Cavalos de Ouro de melhor música original para cinema, um prêmio de trilha sonora do Festival de Cannes, um Prêmio Nacional de Artes, atravessou as duas cenas cinematográficas de Taiwan e da China, completando a mais rara fuga de identidade na história da música popular taiwanesa.

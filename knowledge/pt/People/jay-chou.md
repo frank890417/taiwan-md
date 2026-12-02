@@ -1,6 +1,6 @@
 ---
 title: 'Jay Chou'
-description: 'Um jovem tímido que tocava piano em programas de talentos, ele reescreveu a história do Mandopop com seu primeiro álbum. Com seu estilo original, ele provou à indústria musical que composições autorais podem ser comercialmente bem-sucedidas; através de múltiplos álbuns, demonstrou que a música de língua chinesa pode manter suas características orientais e, ao mesmo tempo, conquistar o palco mundial. De um jovem compositor cujas obras eram constantemente rejeitadas, ele se tornou um verdadeiro revolucionário musical que transformou a indústria.'
+description: 'Um pianista tímido que acompanhava seus colegas de escola em um programa de talentos na TV em 1997. Suas composições foram rejeitadas por artistas como Andy Lau e A-Mei, até que o lançamento de seu primeiro álbum, "Jay", em 2000, reescreveu a história do Mandopop. Ele criou o estilo pop de influência chinesa (Zhongguofeng), acumulou 15 prêmios Golden Melody, passou de artista a dono de gravadora e expandiu sua carreira para a direção de filmes. Em 2022, seu álbum "Greatest Works of Art" tornou-se um campeão mundial de vendas certificado pela IFPI, sendo o primeiro álbum em língua chinesa a alcançar o topo dessa lista, provando que composições originais podem ser comercialmente bem-sucedidas.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -194,10 +194,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:49:14.742496+00:00'
+translatedAt: '2026-12-02T16:24:17.662797+00:00'
 ---
 
 # Jay Chou

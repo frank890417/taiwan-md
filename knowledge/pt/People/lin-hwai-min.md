@@ -1,14 +1,14 @@
 ---
-title: 'Lin Hwai-min (林懷民)'
-description: 'Um romancista sem formação profissional em dança que, ao estudar escrita nos EUA, entrou em uma sala de aula e fundou o Cloud Gate Dance Theatre, a primeira companhia de dança moderna do mundo de língua chinesa.'
+title: 'Lin Hwai-min'
+description: 'Nascido em 1947 em uma família de intelectuais em Xingang, Chiayi, este romancista tornou-se um jovem escritor de destaque no cenário literário taiwanês ao publicar "Cicada" aos 22 anos. No entanto, enquanto estudava escrita criativa em Iowa, ele entrou em uma sala de dança e, ao retornar a Taiwan em 1973, fundou o Cloud Gate Dance Theatre, a primeira companhia de dança contemporânea do mundo de língua chinesa. Através de "Legacy", ele utilizou o corpo para contar as histórias desta terra, levando a dança moderna do zero ao reconhecimento internacional. Ele se tornou o primeiro coreógrafo asiático a receber o prêmio Lifetime Achievement Award no Festival de Dança dos EUA e encerrou seu ciclo após criar 90 obras ao longo de 46 anos.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
-    'Pessoas',
+    'Personalidade',
     'Dança',
     'Arte',
-    'Artes Performáticas',
+    'Artes performáticas',
     'Cloud Gate Dance Theatre',
   ]
 subcategory: '藝術與創作'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:59+08:00'
+translatedAt: '2026-12-02T17:18:57.488015+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 1973, Lin Hwai-min (林懷民), um romancista de 26 anos sem formação profissional em dança, fundou a "Cloud Gate Dance Theatre" (雲門舞集), a primeira companhia de dança moderna profissional de Taiwan. A companhia não apenas se tornou a primeira de dança contemporânea no mundo de língua chinesa, mas também atuou no cenário internacional por mais de 50 anos, sendo descrita pelo _The New York Times_ como "a companhia de dança contemporânea mais importante da Ásia".
