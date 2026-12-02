@@ -1424,6 +1424,15 @@
   .timeline-nav-link:not([class~='text-[var(--id-brand-strong)]']) {
   color: var(--color-ink-soft);
 }
+/* 目前位置仍要明寫：連結的 hover class（hover:bg-[#f1f5f9] / hover:text-[#1e293b]）
+ * 會被下方 [class*='bg-[#f1f5f9]'] / [class*='text-[#1e293b]'] 兩條子字串規則
+ * 命中，把作用中的那一條蓋成白字淡底（2026-12-02 驗收時量到）。 */
+:root[data-theme='dark']
+  .changelog-page
+  .timeline-nav-link[class~='text-[var(--id-brand-strong)]'] {
+  background-color: var(--id-brand-soft);
+  color: var(--id-brand-strong);
+}
 :root[data-theme='dark'] .changelog-page .timeline-nav-count {
   color: var(--color-ink-soft);
 }
