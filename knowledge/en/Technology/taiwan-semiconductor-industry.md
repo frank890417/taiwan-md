@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: 'f024e87e7'
-sourceContentHash: 'sha256:a50aa44ff04babb9'
-sourceBodyHash: 'sha256:729d7ab175048563'
-translatedAt: '2026-11-19T09:30:18.587116+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:53204fc8cdcc05a0'
+sourceBodyHash: 'sha256:308aaeecf6d9f871'
+translatedAt: '2026-12-02T08:32:05.238636+00:00'
 ---
 
 # Semiconductor Industry: A 50-Year Materials Revolution from RCA Technology Transfer to GaN and Quantum Packaging
@@ -254,32 +254,32 @@ What about competitors? South Korea's Samsung's vertical integration strategy in
 
 A Nokia 3310 charger delivers 4.56 watts; a fast charger in 2025 delivers 240 watts. That is a 52-fold difference. Silicon took 30 years to travel this path, while Gallium Nitride (GaN) completed it in just five.
 
-In the quantum laboratories of Academia Sinica, superconducting quantum chips must operate at 15 millikelvins (approximately -273°C). Using TSMC's 28nm process, the Industrial Technology Research Institute (ITRI) has developed a control chip that compresses the "control instrument volume" required for these ultra-low temperatures from an entire building down to a small box. Taiwan's semiconductor capabilities are inching forward, steadily pushing the boundaries of quantum computing.
+In the quantum laboratories of Academia Sinica, superconducting quantum chips must operate at 15 millikelvins (approximately -273°C). Using TSMC's 28nm process, ITRI has developed a control chip that compresses the "control instrument volume" required for these ultra-low temperatures from an entire building down to a small box. Taiwan's semiconductor capabilities are inch by inch pushing the boundaries of quantum computing.
 
-But no one can say exactly where that boundary lies. Quantum bit (qubit) coherence times range from 15 microseconds to 530 microseconds—and this is only the beginning. The 19 engineers sent out by RCA 50 years ago might not have known that their work in 1973 would crystallize into the 2nm technology of 2025.
+But no one can say exactly where that boundary lies. Quantum bit (qubit) coherence times range from 15 microseconds to 530 microseconds, and this is only the beginning. The 19 engineers sent out by RCA 50 years ago might not have known that their year, 1973, would crystallize into the 2nm technology of 2025.
 
-The "Protector of the Nation" (TSMC) has dominated the present by relying on 50 years of foundry experience. For the next 50 years, Taiwan has yet to secure its position in the quantum era's foundry market.
+The "Protector of the Nation" (TSMC) has dominated the present through 50 years of foundry experience. For the next 50 years, Taiwan has yet to secure its position in the quantum era's foundry market.
 
-> ✦ Jensen Huang's Blackwell powers the cloud inference above your head; GlobalWafers' SiC wafers generate heat inside the EV charging pile at your doorstep; Suntora's first ALD thin film produced in Finland in 1974 seals the gate dielectric layer in your smartphone chip—semiconductors have always been a 50-year climb up the material spectrum along energy gap physics, and it does not belong to TSMC alone. Physics will tell us where the next stage lies, but whether or not to make the climb is Taiwan's choice.
+> ✦ Jensen Huang's Blackwell powers the cloud inference above your head; GlobalWafers' SiC wafers generate heat inside the EV charging piles at your doorstep; Suntora's first ALD thin film produced in Finland in 1974 seals the gate dielectric layer in your smartphone chip—semiconductors have always been a 50-year climb through the material spectrum along the physics of energy gaps, and it does not belong to TSMC alone. Where the next stage lies will be told by physics, but whether or not to climb is Taiwan's choice.
 
 ---
 
 **Further Reading**:
 
-- [Taiwan Industry Special](/industry/) — Mapping industrial structures through official statistics: 70 years of exports and GDP, science parks, factories by county/city, top ten market caps over the years, plus six perspectives on public debates.
+- [Taiwan Industry Special](/industry/) — Mapping industrial structures through official statistics: 70 years of exports and GDP, science parks, factories by county/city, top ten market caps through the years, plus six perspectives on public debates.
 - [Supply Chain Map](/industry/supply-chain-map/) — Examining three chains—semiconductors, AI servers, and tungsten—link by link to see which companies are in Taiwan and which links rely on foreign sources.
 - [Taiwanese Enterprise: TSMC](/en/economy/tsmc) — Corporate governance, financial structure, and capital expenditure scale of the "Protector of the Nation."
 - [Taiwanese Enterprise: MediaTek](/en/economy/mediatek) — How the IC design leader secures its position in smartphone chips and AI edge computing.
 - [Taiwanese Enterprise: ASE Group](/en/economy/taiwan-enterprise-ase-semiconductor) — The world leader in OSAT (Outsourced Semiconductor Assembly and Test), and the back-end process ecosystem beyond CoWoS.
-- [The Makers: A Century's Bet](/en/art/mountain-makers-tsmc-documentary) — Chang Chu-chen's 2025 documentary; featuring interviews with over 80 semiconductor veterans over five years, visiting CHIPS Act investment hubs in Purdue, Wisconsin, and Michigan in 2026.
-- [Wu Ta-you](/en/people/tai-yu-wu) — While Taiwan was fighting for its semiconductor foothold in the 1980s, he served as President of Academia Sinica, insisting on the importance of basic science and laying the foundation for Taiwan's research system.
-- [Huang Tsung-jen](/en/people/frank-huang-psmc) — Founder of Powerchip and PSMC; his path of building own fabs while relying on others' process licenses for Taiwan's DRAM—a period where market share dropped from 23.2% to 6.3%, one of the least discussed chapters in this industry.
-- [Taiwan's Robotics Industry](/en/technology/taiwan-robotics-industry) — Why an island that is number one in the semiconductor world is a "remedial student" in the robotics era? Looking at industrial gaps through the unveiling of NCAIR.
-- [Taiwan's Stock and Capital Markets](/en/economy/taiwan-stock-market) — How the entire supply chain ecosystem supporting Taiwan's status as the world's 6th largest stock market in 2026 is presented in the capital markets.
-- [Taiwan's Tungsten Supply Chain](/en/technology/taiwan-tungsten-supply-chain) — Tungsten hexafluoride fills contact windows and 3D NAND feature lines; despite having no tungsten mines, Taiwan has reached the midstream of this material source through recycling and refining.
-- [Taiwan AI Academy](/en/technology/taiwan-ai-academy) — How the thousands of AI engineers trained by AIA over eight years return to the existing semiconductor/ICT chain to strengthen Taiwan's software side.
-- [Computex: Of the three major international computer shows, two are elsewhere, and the remaining one grows in Taipei](/en/technology/computex) — TSMC's CoWoS and advanced processes shake hands with global AI giants every year at the end of May at this 45-year-old Taipei computer show.
-- [Taiwan Science Parks](/en/technology/science-park-development) — The Hsinchu, Southern, and Central Taiwan Science Parks: the physical carriers of semiconductor clusters and the geographic center of the "Silicon Shield."
+- [The Makers: A Century's Bet](/en/art/mountain-makers-tsmc-documentary) — Hsiao Chu-chen's 2025 documentary; interviewing over 80 semiconductor veterans over five years, visiting three CHIPS Act investment hubs in Purdue, Wisconsin, and Michigan in 2026.
+- [Wu Ta-you](/en/people/tai-yu-wu) — While Taiwan was fighting for its semiconductor industry in the 1980s, he served as President of Academia Sinica, insisting on the importance of basic science and laying the foundation for Taiwan's research system.
+- [Huang Tsung-jen](/en/people/frank-huang-psmc) — Founder of Powerchip and PSMC; the story of Taiwan's DRAM path—building own fabs while relying on others' process licenses: a period where market share dropped from 23.2% to 6.3%, one of the least discussed chapters in this industry.
+- [Taiwan's Robotics Industry](/en/technology/taiwan-robotics-industry) — Why is the world's number one semiconductor island playing catch-up in the robotics era? Looking at industrial gaps through the unveiling of NCAIR.
+- [Taiwan's Stock and Capital Markets](/en/economy/taiwan-stock-market) — How the entire supply chain ecosystem that supports Taiwan's status as the world's 6th largest stock market in 2026 is presented in the capital markets.
+- [Taiwan's Tungsten Supply Chain](/en/technology/taiwan-tungsten-supply-chain) — Tungsten hexafluoride fills contact windows and 3D NAND feature lines; although Taiwan has no tungsten mines, it has reached the midstream of this material source through recycling and refining.
+- [Taiwan AI Academy](/en/technology/taiwan-ai-academy) — How the tens of thousands of AI engineers trained by AIA over eight years are returning to the existing semiconductor/ICT chain to strengthen Taiwan's software side.
+- [Computex: Of the three major international computer shows, two are elsewhere, and the remaining one grows in Taipei](/en/technology/computex) — The advanced chips made by TSMC eventually become entire racks of AI servers at the booths of foundries during this Taipei computer show.
+- [Taiwan Science Parks](/en/technology/science-park-development) — Hsinchu, Southern, and Central Taiwan Science Parks: the physical carriers of semiconductor clusters and the geographic center of the "Silicon Shield."
 
 ## Image Sources
 
