@@ -1,12 +1,12 @@
 ---
-title: 'Chu Tsung-ching (朱宗慶)'
-description: 'Percusionista formado en el Conservatorio de Viena que dedicó cuarenta años a introducir un arte de nicho en la escena musical principal de Taiwán; fundó la primera agrupación profesional de percusión y estableció un sistema educativo integral, desde conciertos profesionales hasta iniciación musical infantil.'
+title: 'Chu Chung-ching'
+description: 'Percusionista formado en el Conservatorio de Música de Viena, fundó en 1986 la primera agrupación profesional de percusión en Taiwán. En 1991, estableció un sistema educativo integral con más de 60 centros de enseñanza en todo el país, formando a más de 200,000 estudiantes. Su orquesta ha recorrido 35 países y acumulado más de 3,000 actuaciones. Durante cuarenta años, ha logrado llevar la percusión, antes un género de nicho, desde los márgenes de las salas de conciertos hacia el mainstream. Ha desempeñado cargos como director artístico de la National Theater & Concert Hall y rector de la Taipei Arts University. En el año 2000 recibió el Premio Nacional de las Artes y es conocido como el "Padre de la percusión en Taiwán".'
 date: 2026-03-21
 category: 'People'
 tags:
   [
     'Personajes',
-    'Chu Tsung-ching',
+    'Chu Chung-ching',
     'Músico',
     'Percusión',
     'Educación',
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:46+08:00'
+translatedAt: '2026-12-02T12:58:21.316505+00:00'
 ---
 
 # Chu Tsung-ching (朱宗慶)

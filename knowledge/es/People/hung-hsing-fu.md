@@ -1,21 +1,21 @@
 ---
-title: 'Hung Hsing-fu: la estrella gigante de la literatura nativista que cayó demasiado pronto'
-description: 'Nacido en una familia campesina pobre de Erlin, Changhua, Hung Hsing-fu (1949–1982) enseñaba de día en las escuelas primarias Ta-nan y She-kou en Taichung, y de noche escribía bajo la lámpara para dar testimonio de la desintegración de la Taiwán rural en la transformación industrial y comercial, y de la integridad de la gente humilde. Con «El rostro oscuro de Ching-a» y «La función final» estremeció la escena literaria de posguerra, sus obras entraron en los libros de texto de secundaria y bachillerato, pero murió a los treinta y dos años en una noche de tifón a causa de un accidente de tráfico, dejando el retrato más sincero y profundo de las aldeas de la isla.'
+title: 'Hung Hsing-fu: La estrella de la literatura local que cayó prematuramente'
+description: 'Uno de los novelistas más importantes de la literatura local en el Taiwán de la posguerra. Nacido en una familia de campesinos pobres en Erlin, Changhua, enseñaba en una escuela primaria básica en Taichung durante el día y escribía por la noche para documentar la rápida desintegración del entorno rural taiwanés. Sus obras como "Heimian Qingzai", "Sanxi" y "Wutu" ganaron sucesivamente importantes premios literarios; "Sanxi" y su ensayo "Impresión de un barco de papel" han sido incluidos en los libros de texto de secundaria durante años. Sin recurrir a consignas políticas, logró dar voz a los campesinos y a las personas comunes de la base social únicamente mediante el uso de detalles vitales y profundos. En la noche del tifón Andy en 1982, falleció repentinamente en un accidente de tráfico mientras regresaba a casa, a la edad de treinta y dos años.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
     'Hung Hsing-fu',
-    'literatura nativista',
-    'literatura taiwanesa',
-    'La función final',
-    'El rostro oscuro de Ching-a',
-    'Leyendas del mercado',
-    'Gente de la aldea',
-    'Impresión de barquitos de papel',
-    'literatura de Changhua',
+    'Literatura local',
+    'Literatura taiwanesa',
+    'Sanxi',
+    'Heimian Qingzai',
+    'Leyendas urbanas',
+    'Gente del campo',
+    'Impresión de un barco de papel',
+    'Literatura de Changhua',
     'Erlin',
-    'escuela primaria She-kou',
+    'Escuela Primaria Shekou',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: 'e413aa732'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-02T12:37:54.241246+00:00'
 ---
 
 # Hung Hsing-fu: la estrella gigante de la literatura nativista que cayó demasiado pronto

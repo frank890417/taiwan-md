@@ -1,17 +1,17 @@
 ---
-title: 'Wang Kuan-hung: Su entrenador es el último nadador taiwanés que subió al podio de los Juegos Asiáticos'
-description: 'En la final de 200 metros mariposa masculino de los Juegos Asiáticos de Nagoya 2026, Wang Kuan-hung tocó la pared con 1:55.05, ganando la primera medalla de oro en natación masculina en la historia de Taiwán en los Juegos Asiáticos, y la segunda medalla de oro en natación de los Juegos Asiáticos en 28 años para los nadadores taiwaneses. Su entrenador en la piscina, Huang Chih-yung, ganó bronce en los Juegos Asiáticos de Bangkok 1998 y fue el último nadador masculino taiwanés en subir al podio de los Juegos Asiáticos; maestro y alumno conectaron la misma línea.'
+title: 'Wang Kuan-hung: Su entrenador fue el último nadador taiwanés en subir al podio de los Juegos Asiáticos'
+description: 'En la final de los 200 metros mariposa masculino de los Juegos Asiáticos de Nagoya 2026, Wang Kuan-hung tocó la pared con un tiempo de 1:55.05, logrando la primera medalla de oro en natación masculina en la historia de Taiwán en los Juegos Asiáticos, y la segunda medalla de oro en natación de estos juegos tras 28 años. Antes de la competición, sufría una inflamación aguda de los tendones en la zona lumbar que casi le impedía hacer fuerza; a su lado en el borde de la piscina estaba su entrenador, Huang Chih-yung, medallista de bronce en los Juegos Asiáticos de Bangkok 1998 y el último nadador masculino taiwanés en subir al podio asiático. Wang dedicó esta medalla de oro a su entrenador, uniendo así el legado de maestro y discípulo.'
 date: 2026-10-12
 category: 'People'
 tags:
   [
     'Personajes',
     'Wang Kuan-hung',
-    'natación',
+    'Natación',
     'Juegos Asiáticos',
     'Juegos Asiáticos de Nagoya',
     'Huang Chih-yung',
-    'deporte taiwanés',
+    'Deportes de Taiwán',
   ]
 subcategory: '體育'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:38+08:00'
+translatedAt: '2026-12-02T13:03:54.022987+00:00'
 ---
 
 # Wang Kuan-hung: Su entrenador es el último nadador taiwanés que subió al podio de los Juegos Asiáticos

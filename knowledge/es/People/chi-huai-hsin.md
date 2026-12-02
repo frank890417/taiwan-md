@@ -1,18 +1,18 @@
 ---
-title: 'Chi Huai-hsin: el taiwanés que enseñó a la IA a "pensar paso a paso" y llevó la psicología cognitiva a las máquinas'
-description: 'Chi Huai-hsin es vicepresidente de investigación en Google DeepMind y coautor del artículo sobre cadena de pensamiento que enseñó a la IA a "razonar paso a paso". Este taiwanés criado en Tamsui convirtió una idea de la psicología cognitiva sobre "cómo aprenden las personas" -la teoría de los esquemas de Piaget- en un método para enseñar a las máquinas a razonar. Y ese avance que transformó la IA costó apenas unos cinco mil dólares, porque nunca fue un problema que pudiera resolverse con poder de cómputo.'
+title: 'Ed Chi: El taiwanés que enseñó a la IA a «pensar paso a paso», aplicando la psicología cognitiva a las máquinas'
+description: 'Coautor del artículo sobre la cadena de pensamiento (Chain of Thought) que permite a la IA razonar paso a paso, y vicepresidente de investigación en Google DeepMind. Este taiwanese, criado en Tamsui, emigró con su familia a Estados Unidos a los quince años siguiendo a su madre, quien cursaba un doctorado; mientras ayudaba a su madre con sus artículos de psicología educativa, aprendió la teoría de los esquemas de Piaget. Treinta años después, ha trasladado este concepto de «cómo aprende el ser humano» a las máquinas, enseñando a la IA a razonar por pasos. Este avance que está transformando la IA solo requirió unos NT$160,000 (5,000 dólares) en capacidad de cómputo, porque nunca fue un problema que pudiera resolverse únicamente con potencia de cálculo.'
 date: 2026-06-27
 category: 'People'
 tags:
   [
-    'Personas',
-    'Chi Huai-hsin',
+    'Personajes',
+    'Ed Chi',
     'Ed Chi',
     'IA',
     'Google DeepMind',
-    'cadena de pensamiento',
+    'Cadena de pensamiento',
     'Chain of Thought',
-    'psicología cognitiva',
+    'Psicología cognitiva',
     'Tamsui',
   ]
 subcategory: '科技與企業'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T15:51:08.372095+00:00'
+translatedAt: '2026-12-02T12:32:20.011428+00:00'
 ---
 
 Cuando el mundo entero perseguía la IA con cientos de millones de dólares en poder de cómputo, hubo un artículo que cambió la forma en que las máquinas razonan. Costó aproximadamente cinco mil dólares.
