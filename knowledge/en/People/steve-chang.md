@@ -1,20 +1,28 @@
 ---
-title: 'Steve Chang: A Fu Jen Catholic University Math Graduate Who Sold Antivirus Software to the World'
-description: "Born in 1954, Steve Chang graduated from the Department of Mathematics at Fu Jen Catholic University, then went to the United States to earn a master's degree in computer science from Lehigh University. In 1988, at age 34, he co-founded Trend Micro with Eva Chen in Los Angeles. On August 18, 1998, Trend Micro listed on the Tokyo Stock Exchange (ticker: 4704) and on Nasdaq the same year, becoming the first Taiwanese software company to list in Japan. In 2007 he founded Social Ventures Taiwan, and in 2019 established the Ming-Yi Foundation, pivoting from information security to social enterprise."
+title: 'Steve Chang: Fu Jen Catholic University Mathematics Graduate Who Sold Antivirus Software Worldwide'
+description: "A Taiwanese entrepreneur who graduated from the Department of Mathematics at Fu Jen Catholic University and earned a master's degree in computer science from Lehigh University in the U.S., Steve Chang co-founded Trend Micro with Eva Chen in Los Angeles in 1988 at age 34. In 1991, they launched PC-cillin antivirus software, opening the consumer market. On August 18, 1998, the company listed on the Tokyo Stock Exchange and later that year on NASDAQ, becoming the first Taiwanese software company listed in Japan. In 2008, Trend Micro launched the Smart Protection Network, completing the transformation from on-premise scanning to cloud-based protection. In 2007, Chang founded the Ruoshui International Foundation, and in 2019 established the Ming-Yi Foundation. After selling antivirus software worldwide, he turned to using business methods to solve social problems."
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags:
+  [
+    'Technology & Enterprise',
+    'Trend Micro',
+    'Cybersecurity Industry',
+    'Software Industry',
+    'Internationalization',
+    'Social Enterprise',
+  ]
 subcategory: '科技與企業'
-tags: ['科技與企業', '趨勢科技', '資安產業', '軟體業', '國際化', '社會企業']
-readingTime: 7
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-05-25T21:06:51Z'
+translatedAt: '2026-12-02T15:20:27.768934+00:00'
 ---
 
 # Steve Chang: A Fu Jen Catholic University Math Graduate Who Sold Antivirus Software to the World
