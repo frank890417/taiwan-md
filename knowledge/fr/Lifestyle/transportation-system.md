@@ -2,6 +2,7 @@
 title: "Le système de transport taïwanais : comment une île s'est compressée en 90 minutes"
 description: "En 1946, Taïwan est passé du volant à gauche au volant à droite en une seule nuit. La chaîne de montagnes centrale traverse l'île du nord au sud sur 273 kilomètres, coupant les 36 000 km² en deux moitiés est et ouest. Soixante ans plus tard, le train à grande vitesse a réduit 394 km à 90 minutes, et le tunnel du mont Xue a ramené le trajet vers Yilan de 2 heures à 40 minutes. Dix ans encore, et quatorze millions de scooters ont saturé chaque carrefour. L'histoire des transports de cette île est l'histoire de son identité."
 date: 2026-04-26
+category: 'Lifestyle'
 tags:
   [
     'transport',
@@ -21,12 +22,6 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
-translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '8790dbf1'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-06-25T16:41:02Z'
-category: Lifestyle
 datasets:
   - id: '14208'
     name: '機動車輛登記數統計'
@@ -42,6 +37,11 @@ datasets:
     update_freq: '每1年'
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
+translatedFrom: 'Lifestyle/台灣交通系統.md'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:2c219e346ff9d935'
+sourceBodyHash: 'sha256:be88d712b2f83b31'
+translatedAt: '2026-12-02T12:38:48.274031+00:00'
 ---
 
 # Le système de transport taïwanais : comment une île s'est compressée en 90 minutes
@@ -154,22 +154,29 @@ Cette décision brutale de 1946, changer de côté du jour au lendemain, a donn�
 
 ## L'aéroport de Taoyuan et le port de Kaohsiung : les deux portes de l'île
 
-Le réseau routier intérieur relie Taïwan à elle-même, mais la relation de l'île avec le monde passe par deux portes : l'aéroport international de Taoyuan et le port de Kaohsiung.
+Si le réseau terrestre relie l'intérieur de Taïwan, la relation entre cette île et le reste du monde repose sur deux portes : l'aéroport international de Taoyuan et le port de Kaohsiung.
 
-L'aéroport de Taoyuan est le plus grand aéroport international de Taïwan. En 2024, son trafic passager a atteint environ 44 millions de personnes, le classant 35e aéroport mondial[^24]. La structure principale de la phase 1 du terminal 3 a été achevée fin 2025 et est entrée en phase de test, avec une mise en service prévue au second semestre 2026 ; une fois entièrement terminé, la capacité de l'aéroport passera de 45 à 82 millions de passagers par an, replaçant Taïwan dans la course pour le statut de plaque tournante asiatique[^25]. L'aéroport de Songshan, en centre-ville de Taipei, dessert les vols intérieurs et les liaisons avec la Chine continentale, tandis que l'aéroport international de Kaohsiung Xiaogang couvre le sud — trois aéroports, plus quelques aéroports d'îles périphériques, couvrant tous les besoins de vols internationaux de Taïwan.
+L'aéroport de Taoyuan est la plus grande plateforme aéroportuaire internationale de Taïwan. En 2024, son trafic passagers s'élevait à environ 44 millions de personnes, ce qui le classe au 35e rang mondial des aéroports[^24]. La première phase des travaux de construction du Terminal 3 s'est achevée fin 2025 pour entrer en phase de test, avec une mise en service prévue pour le second semestre 2026 ; une fois l'ensemble des travaux terminé, la capacité de l'aéroport passera de 45 millions à 82 millions de passagers par an, replaçant Taïwan dans l'arène concurrentielle des hubs asiatiques[^25]. Le centre de Taipei dispose également de l'aéroport de Songshan pour les lignes domestiques et les liaisons inter-détroit, tandis que le sud compte l'aéroport de Kaohsiung (Siaogang) — ces trois aéroports, complétés par quelques aéroports sur des îles isolées, couvrent l'ensemble des besoins de vol internationaux de Taïwan.
 
-L'histoire maritime est encore plus spectaculaire. Des années 1980 aux années 2000, le port de Kaohsiung fut le troisième port à conteneurs mondial, derrière Hong Kong et Singapour, un pilier du transport maritime asiatique[^26]. Mais après 2000, les ports chinois montèrent rapidement en puissance, et Kaohsiung fut dépassé l'un après l'autre par Shanghai, Ningbo, Shenzhen, Guangzhou et Qingdao. En 2024, le port de Kaohsiung est tombé à la 18e place mondiale, avec un débit d'environ 9,43 millions d'EVP[^27]. Ce changement de classement reflète bien plus que le port lui-même — c'est un effet secondaire de la transition de la structure économique taïwanaise, de « l'usine du monde » vers « le centre de la chaîne d'approvisionnement en semi-conducteurs ». Le port de Keelung, quant à lui, s'est reconverti en port d'attache pour navires de croisière, accueillant en 2024 plus de 100 escales de navires de croisière internationaux, devenant l'un des nœuds émergents de la croisière en Asie[^28].
+L'histoire du transport maritime est plus dramatique. Des années 1980 aux années 2000, le port de Kaohsiung fut le troisième plus grand port de conteneurs au monde, juste après Hong Kong et Singapour, constituant un pilier du transport maritime en Asie[^26]. Cependant, après l'an 2000, l'ascension rapide des ports chinois a vu Kaohsiung se faire dépasser successivement par Shanghai, Ningbo, Shenzhen, Guangzhou et Qingdao. En 2024, le port de Kaohsiung est tombé au 18e rang mondial, avec un trafic de conteneurs d'environ 9,43 millions d'EVP (équivalent vingt pieds)[^27]. Ce changement de classement dépasse la simple question portuaire : il reflète l'effet secondaire de la mutation de la structure économique de Taïwan, passant de « l'usine du monde » à un « centre de la chaîne d'approvisionnement des semi-conducteurs ». Quant au port de Keelung, il s'est transformé pour devenir un port de croisière, accueillant plus de 100 navires de croisière internationaux en 2024, ce qui en fait l'un des nouveaux nœuds de croisière émergents en Asie[^28].
 
 > **⚠️ Observation structurelle**
-> Le déséquilibre des transports extérieurs de Taïwan : un seul aéroport (Taoyuan) absorbe 80 % du trafic international, un seul port (Kaohsiung) traite 60 % des conteneurs. Cette conception « à porte unique » lie directement le sort de la ville aérienne de Taoyuan et de la zone portuaire de Kaohsiung aux évolutions industrielles de Taïwan. Quand TSMC décide d'ouvrir une usine en Arizona, le trafic d'affaires de l'aéroport de Taoyuan diminue en conséquence. Les infrastructures ne se contentent pas de servir l'économie — elles sont redéfinies avec elle.
+> Un déséquilibre dans les transports extérieurs de Taïwan : le transport aérien repose sur un seul aéroport (Taoyuan) qui absorbe 80 % du trafic international, tandis que le transport maritime repose sur un seul port (Kaohsiung) qui gère 60 % des conteneurs. Cette conception à « porte unique » lie directement le destin de la _Taoyuan Aerotropolis_ et de la zone portuaire de Kaohsiung aux évolutions industrielles de Taïwan. Lorsque TSMC a décidé d'implanter une usine en Arizona, le flux de voyageurs d'affaires à l'aéroport de Taoyuan a également diminué. Les infrastructures dépassent leur rôle de service économique — elles sont redéfinies au rythme de l'économie elle-même.
 
-**Pour aller plus loin** :
+```tw-map
+Relecture du 6 août 2026 : les vols et navires autour de Taïwan suivent leurs trajectoires réelles, les trains sur l'île suivent leurs horaires
+Vols et navires : autour de Taïwan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Réseau ferroviaire national : TRA, HSR, Métro | rail | 120.9,23.8,7 | 2026-08-06 8
+Source : Mini Taiwan Pulse (Migu) ; horaires du ministère des Transports TDX, signaux AIS, FlightRadar24
+```
 
-- [Le système de bus de Taïwan](/fr/lifestyle/taiwan-bus-system) — comment se déplacent les « personnes sans volant » sur une île à scooters, et pourquoi ce système s'effondre d'abord dans les zones rurales
-- [La culture des supérettes taïwanaises](/fr/lifestyle/convenience-store-culture) — une autre infrastructure qui tourne 24 heures sur 24, comme le système de transport
-- [La culture du scooter à Taïwan](/fr/lifestyle/taiwan-scooter-culture) — derrière 14 millions de scooters : conception urbaine, politique de classe et guerre des droits routiers
-- [Le développement de la chaîne industrielle des véhicules électriques à Taïwan](/fr/technology/taiwan-electric-vehicle-industry-chain) — au-delà de Gogoro, le rôle de Taïwan dans la chaîne d'approvisionnement mondiale des véhicules électriques
-- [Les caractéristiques géographiques et la formation de l'île de Taïwan](/fr/geography/geography-and-geology) — la chaîne de montagnes centrale, la divergence est-ouest, et les origines géologiques des plaques tectoniques
+**Lectures complémentaires** :
+
+- [Le système de bus à Taïwan](/fr/lifestyle/taiwan-bus-system) — Comment se déplacent « ceux qui n'ont pas de guidon » sur l'île des scooters, et l'histoire d'un système qui est en train de s'effondrer dans les zones rurales.
+- [La culture des supérettes à Taïwan](/fr/lifestyle/convenience-store-culture) — Une autre infrastructure qui fonctionne 24h/24, tout comme le système de transport.
+- [La culture du scooter à Taïwan](/fr/lifestyle/taiwan-scooter-culture) — L'urbanisme, la politique de classe et la guerre du droit de passage derrière les 14 millions de scooters.
+- [Le développement de la chaîne industrielle des véhicules électriques à Taïwan](/fr/technology/taiwan-electric-vehicle-industry-chain) — Au-delà de Gogoro, le rôle de Taïwan dans la chaîne d'approvisionnement mondiale des VE.
+- [Caractéristiques géographiques et formation de l'île de Taïwan](/fr/geography/geography-and-geology) — La chaîne centrale des montagnes et les origines géologiques de la division est-ouest.
 
 ## Données publiques
 

@@ -1,21 +1,21 @@
 ---
-title: 'Hong Hsin-fu : une étoile montante de la littérature rurale, éteinte prématurément'
-description: "Né en 1949 dans une famille paysanne pauvre à Eryin (Zhanghua), Hong Hsin-fu (1949–1982) enseignait le jour dans les écoles primaires de Dahan et Shekou à Taichung, tandis que dans la nuit, à la lumière d'une lampe de poche dans sa modeste chambre, il consignait avec brio la décomposition des villages taïwanais en pleine mutation économique et les âmes de leurs gens ordinaires. À travers *Black Face Qingzi* et *Sans spectacle*, il secoua l'opinion littéraire post-guerre ; ses œuvres furent intégrées aux manuels scolaires, mais il trouva la mort prématurément à l'âge de 32 ans lors d’un accident de la route pendant la nuit de l’ouragan Andi, laissant derrière lui un legs profondément sincère et poignant de la vie rurale."
+title: 'Hung Sing-fu : une étoile déclinée prématurément de la littérature terrienne'
+description: "L'un des romanciers les plus importants de la littérature terrienne de Taïwan d'après-guerre. Issu d'une famille de paysans pauvres à Erlin, Changhua, il enseignait dans une école primaire de base à Taichung le jour et écrivait la nuit pour témoigner de la décomposition rapide du monde rural taïwanais. Avec des œuvres telles que « Heimian Qingzai », « Sanxi » et « Wutu », il a remporté successivement de nombreux prix littéraires. Ses textes « Sanxi » et l'essai « Impression du bateau en papier » ont été intégrés pendant de nombreuses années aux manuels scolaires du secondaire. Sans jamais brandir de slogans politiques, il a permis aux paysans et aux petites figures de la base de s'exprimer grâce à la richesse de ses détails de vie. Il est décédé tragiquement dans un accident de voiture lors de la nuit du typhon Andy en 1982, à l'âge de trente-deux ans."
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hong Hsin-fu',
-    'littérature rurale',
+    'Hung Sing-fu',
+    'littérature terrienne',
     'littérature taïwanaise',
-    '*Sans spectacle*',
-    '*Black Face Qingzi*',
-    'récits populaires',
-    'habitants des campagnes',
-    'image de la barque en papier',
-    'littérature de Zhanghua',
-    'Eryin',
-    'école de Shekou',
+    'Sanxi',
+    'Heimian Qingzai',
+    'légendes urbaines',
+    'gens de la campagne',
+    'Impression du bateau en papier',
+    'littérature de Changhua',
+    'Erlin',
+    'École primaire Shekou',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: 'e413aa732'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-09-19T11:59:05+08:00'
+translatedAt: '2026-12-02T12:35:18.610760+00:00'
 ---
 
 # Hong Hsin-fu : une étoile montante de la littérature rurale, éteinte prématurément

@@ -1,11 +1,12 @@
 ---
-title: "Ed Chi : le Taïwanais qui a appris à l'IA à « réfléchir étape par étape » en transposant la psychologie cognitive dans les machines"
-description: "Ed Chi, vice-président de recherche chez Google DeepMind, est coauteur de l'article sur la chaîne de pensée (Chain of Thought). Cet enfant de Tamsui a transformé la théorie des schémas de Piaget en méthode de raisonnement pour machines."
+title: "Ed Chi : Le Taïwanais qui enseigne à l'IA à « réfléchir étape par étape » en intégrant la psychologie cognitive dans les machines"
+description: "Co-auteur de la recherche sur la chaîne de pensée (Chain of Thought) permettant à l'IA d'apprendre le raisonnement pas à pas, et vice-président de recherche chez Google DeepMind. Ayant grandi à Tamsui, ce Taïwanais a immigré aux États-Unis avec sa famille vers l'âge de quinze ans pour suivre sa mère en doctorat. C'est en aidant sa mère à rédiger des thèses en psychologie de l'éducation qu'il a découvert la théorie des schèmes de Piaget. Trente ans plus tard, il a transposé ce concept de « comment l'humain apprend » dans les machines pour apprendre à l'IA le raisonnement séquentiel. Cette percée majeure dans l'évolution de l'IA n'a nécessité qu'environ 5 000 dollars NT$ de puissance de calcul, car la solution ne résidait jamais dans la simple force brute de calcul."
 date: 2026-06-27
 category: 'People'
 tags:
   [
-    'Personnalités',
+    'Personnalité',
+    'Ed Chi',
     'Ed Chi',
     'IA',
     'Google DeepMind',
@@ -34,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T16:23:55.746728+00:00'
+translatedAt: '2026-12-02T12:22:00.826085+00:00'
 ---
 
 Alors que le monde entier dépense des centaines de millions de dollars en puissance de calcul pour poursuivre l'IA, un article a changé la manière dont les machines raisonnent pour un coût d'environ 5 000 dollars.

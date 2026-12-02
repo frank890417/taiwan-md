@@ -38,10 +38,10 @@ rationale:
 sporeLinks: []
 curation: 'incubating'
 translatedFrom: 'Technology/台灣科技說故事.md'
-sourceCommitSha: '18585807'
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: '2026-09-12T05:28:17+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T11:41:47.133509+00:00'
 ---
 
 # Taïwan, conteuse de technologie : une puce à 100 points, un micro à 60 points
@@ -192,27 +192,27 @@ Après la traduction, vous constaterez que la différence entre bien et mal raco
 
 Ce tableau n'est pas destiné à se moquer de qui que ce soit. La modestie est très utile en ingénierie : elle permet à la coopération de fonctionner, empêche le contrôle qualité de relâcher la pression. Mais une fois la modestie sortie de la salle de réunion, elle devient un bon de réduction. Ce que Taïwan doit apprendre, c'est de laisser la modestie dans le laboratoire et d'apporter la confiance sur la scène.
 
-## Retour à l'Université nationale de Taïwan
+## Retour au stade de l'Université nationale de Taïwan
 
-Chaque diapositive que Jensen Huang a présentée ce soir-là avait un site physique dans les salles blanches de Hsinchu, Taichung et Tainan. L'histoire est racontée, le monde paie. Les gens des salles blanches continuent les quarts de travail, les conférences aux investisseurs restent prudentes.
+Chacune des diapositives présentées par Jensen Huang ce soir-là trouvait son écho physique dans les salles blanches de Hsinchu, Taichung et Tainan. Une fois l'histoire terminée, le monde entier a suivi. Dans les salles blanches, les équipes continuent leurs rotations ; lors des conférences de résultats, la prudence reste de mise.
 
-Une technologie à 100 points ne devient pas automatiquement une narration à 100 points. Ces 40 points nécessitent que quelqu'un monte sur la scène, porte le blouson en cuir comme une armure de guerre, et transforme la puce en ère.
+Une technologie parfaite ne se transforme pas automatiquement en un récit parfait. Ces 40 points manquants nécessitent quelqu'un pour monter sur scène, transformer son blouson de cuir en armure de combat et faire d'une puce le symbole d'une époque.
 
-La prochaine divine montagne protectrice de la nation de Taïwan pourrait ne pas être une nouvelle puce, mais une nouvelle histoire.
+Le prochain « mont protecteur de la nation » (護國神山, _hùguó shénshān_) de Taïwan ne sera peut-être pas une nouvelle puce, mais une nouvelle histoire.
 
-> ✦ Qualcomm a transformé un SoC en une marque qui marche sur le tapis rouge, Jensen Huang a transformé la puce fabriquée par TSMC en une ère, Morris Chang a utilisé quatre mots pour faire en sorte que toute Taïwan cède la route aux semi-conducteurs. La technologie taïwanaise a des choses à 100 points, il manque des personnes prêtes à monter sur la scène pour les raconter à 100 points.
+> ✦ Qualcomm a transformé un SoC en une marque capable de marcher sur le tapis rouge ; Jensen Huang a fait de la puce fabriquée par TSMC le récit d'une époque ; Morris Chang a utilisé quatre mots pour que tout Taïwan s'efface devant les semi-conducteurs. La technologie taïwanaise possède des éléments à 100 points, mais il lui manque ceux qui sont prêts à monter sur scène pour en faire un récit à 100 points.
 
 ---
 
-**Pour aller plus loin** :
+**Lectures complémentaires** :
 
-- [Industrie des semi-conducteurs : 50 ans de révolution des matériaux, du transfert de technologie RCA au nitrure de gallium et à l'emballage quantique](/fr/technology/taiwan-semiconductor-industry) — La narration technique complète de la divine montagne protectrice de la nation, et le lien avec « NVIDIA réserve la capacité CoWoS »
-- [Entreprise taïwanaise : TSMC](/fr/economy/tsmc) — La gouvernance et la structure financière de cette entreprise qui a écrit la discrétion dans son modèle commercial
-- [Entreprise taïwanaise : MediaTek](/fr/economy/mediatek) — Le plus grand fabricant de puces pour smartphones au monde en volume d'expéditions, pourquoi la narration rattrape encore le retard
-- [Entreprise taïwanaise : HTC](/fr/economy/htc-android-pioneer-vr-transformation) — L'histoire d'entreprise complète de la mort de « Quietly Brilliant »
-- [Jensen Huang](/fr/people/jensen-huang) — Né à Tainan, grandi aux États-Unis, la personne qui sait le mieux raconter des histoires de puces au monde
-- [NVIDIA à Taïwan](/fr/technology/nvidia-in-taiwan) — La relation entre ce blouson en cuir et la chaîne d'approvisionnement taïwanaise
-- [Computex : trois grands salons informatiques internationaux en ont fermé deux, celui qui reste est né à Taipei](/fr/technology/computex) — Chaque mai, les géants mondiaux de l'IA racontent tour à tour des histoires à Taipei avec le même discours
+- [L'industrie des semi-conducteurs : 50 ans de révolution des matériaux, du transfert de technologie de RCA au nitrure de gallium et au packaging quantique](/fr/technology/taiwan-semiconductor-industry) — Le récit technique complet du « mont protecteur de la nation » et le lien avec l'annonce « NVIDIA accapare la capacité CoWoS ».
+- [Entreprises taïwanaises : TSMC](/fr/economy/tsmc) — Gouvernance et structure financière de cette entreprise qui a inscrit la discrétion dans son modèle commercial.
+- [Entreprises taïwanaises : MediaTek](/fr/economy/mediatek) — Le plus grand fournisseur mondial de puces pour smartphones, et pourquoi son récit est encore en phase de rattrapage.
+- [Entreprises taïwanaises : HTC](/fr/economy/htc-android-pioneer-vr-transformation) — L'histoire complète de la fin du concept « Quietly Brilliant ».
+- [Jensen Huang](/fr/people/jensen-huang) — Né à Tainan et ayant grandi aux États-Unis, l'homme qui sait le mieux raconter l'histoire des puces au monde.
+- [NVIDIA à Taïwan](/fr/technology/nvidia-in-taiwan) — Le lien entre ce blouson de cuir et la chaîne d'approvisionnement taïwanaise.
+- [Computex : sur les trois grands salons mondiaux de l'informatique, deux sont passés, le dernier est né à Taipei](/fr/technology/computex) — Chaque année, autour du mois de juin, les PDG technologiques du monde entier volent vers Taipei pour rencontrer les usines taïwanaises qui fabriquent les produits derrière les stands.
 
 ## Sources des images
 

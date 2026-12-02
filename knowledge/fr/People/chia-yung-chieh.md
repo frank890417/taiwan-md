@@ -1,24 +1,25 @@
 ---
 title: "Chia Yung-chieh : l'expérience taïwanaise de conversion du capital social de célébrité en force de mobilisation publique"
-description: "Du début de sa carrière en 2000 dans la série du soir de CTS, à la collecte de 68,04 millions de dollars taïwanais en deux jours en 2021 pour équiper les hôpitaux de première ligne de 252 HFNC, puis à sa nomination en 2024 comme sixième présidente du conseil d'administration de Taipei 101, jusqu'au 25 janvier 2026 où elle a fait grimper Alex Honnold en solo intégral les 508 mètres de Taipei 101 en direct mondial — Chia Yung-chieh a tracé un chemin sans précédent à Taïwan : convertir à plusieurs reprises le capital social de célébrité en force de mobilisation publique transsectorielle, chaque franchissement s'accompagnant d'un volume équivalent de contestations, auquel elle répond par une mobilisation encore plus grande."
+description: "Ancienne animatrice de variétés ayant débuté en 2000 sur la chaîne CTS, elle a tracé une voie inédite à Taïwan : convertir successivement son capital social de célébrité en capacité de mobilisation publique. En 2021, elle a récolté NT$68,04 millions en deux jours pour obtenir 252 appareils HFNC pour les hôpitaux de première ligne ; en 2024, elle est devenue la sixième présidente de Taipei 101 ; le 25 janvier 2026, elle organisera la diffusion mondiale de l'ascension libre par Alex Honnold des 508 mètres de Taipei 101. Chaque étape s'accompagne de doutes proportionnels, mais sa réponse est toujours une mobilisation encore plus grande, un cycle qui perdure depuis vingt-six ans."
 date: 2026-05-02
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '藝術、娛樂與媒體'
 tags:
   [
     'Chia Yung-chieh',
     'Taipei 101',
     'HFNC',
-    'gouvernance à capitaux publics',
-    'femmes taïwanaises',
-    'transsectorialité',
-    'mobilisation publique',
+    'Gouvernance publique',
+    'Femmes taïwanaises',
+    'Transversalité',
+    'Mobilisation publique',
     'Alex Honnold',
   ]
+subcategory: '藝術、娛樂與媒體'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-05/賈永婕-deep-evolve.md'
 sporeLinks:
   - id: 57
     platform: 'threads'
@@ -31,10 +32,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/賈永婕.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:a92f6a6b22257ffa'
 sourceBodyHash: 'sha256:3a5ef98d636f1bfa'
-translatedAt: '2026-06-07T02:26:08+08:00'
+translatedAt: '2026-12-02T12:32:32.716781+00:00'
 ---
 
 > **En 30 secondes :** La plupart des gens ne connaissent qu'une seule version d'elle : l'animatrice de variétés des années 2000, la mobilisatrice citoyenne qui a collecté 68,04 millions de dollars taïwanais en deux jours en 2021 pour fournir des HFNC aux hôpitaux de première ligne, ou la gouvernante à capitaux publics devenue sixième présidente du conseil d'administration de Taipei 101 en 2024. C'est en reliant ces épisodes qu'apparaît un chemin sans précédent à Taïwan : utiliser le « capital social de célébrité » pour convertir à plusieurs reprises la « force de mobilisation publique », puis transformer cette force de mobilisation en « siège de gouvernance à capitaux publics ». Chaque franchissement s'accompagne d'un volume équivalent de contestations (mère de la « peau de donateur », détournement de bien public, licenciements abusifs, vanité superficielle, parcours d'exposition aux allures de salle funéraire), et sa réponse est toujours une mobilisation encore plus grande. De la série du soir de CTS en 2020 au 25 janvier 2026, jour où elle a fait grimper Alex Honnold en solo intégral les 508 mètres de Taipei 101 en direct mondial, ce cycle a duré vingt-six ans.
