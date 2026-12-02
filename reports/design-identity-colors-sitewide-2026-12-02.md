@@ -1,0 +1,148 @@
+---
+title: '整站換成識別系統 v2 色彩：設計報告'
+date: 2026-12-02
+session: '2026-12-02-205320-identity-colors'
+type: 'design'
+mode: 'EVOLVE Mode 4（THINK → DIVERGE → REPORT → IMPLEMENT）'
+status: 'implementing'
+---
+
+# 整站換成識別系統 v2 色彩
+
+## 一、目標
+
+哲宇 12-02 的決定：「站上其他地方要不要整體換成識別系統的顏色（現在還是舊的藍色）。要」。
+
+識別系統 v2 的色彩 SSOT 是 `src/data/brand/identity.json` 的 `tokens.modes`（淺、深兩組），CSS 版今天由嵌入模組 session 收進 `src/styles/tokens.css` 的 `--id-*`。嵌入小卡、內嵌板、`/brand` 頁已經讀它；站上其他元件讀的是 2026-05 留下來的 `--color-*`，其中 `--color-accent` 是 Tailwind 的 blue-500（`#3b82f6`，深色 `#60a5fa`）。這次要讓整站的介面色跟識別系統對齊。
+
+## 二、現況盤點（2026-12-02 晚，worktree `admiring-meninsky-4bf8fa`，HEAD `4fa2ac5668`）
+
+### 2.1 `--color-*` 七個 token 的引用量
+
+| token              | 引用檔數 | 引用次數 | 舊值（淺／深）                                  |
+| ------------------ | -------: | -------: | ----------------------------------------------- |
+| `--color-accent`   |       22 |      177 | `#3b82f6` ／ `#60a5fa`                          |
+| `--color-ink`      |       45 |      424 | `#1a1a2e` ／ `#f1f5f9`                          |
+| `--color-ink-soft` |       44 |      330 | `#475569` ／ `#cbd5e1`                          |
+| `--color-border`   |       30 |      225 | `rgba(15,23,42,.08)` ／ `rgba(241,245,249,.16)` |
+| `--color-surface`  |       25 |      102 | `#ffffff` ／ `#141418`                          |
+| `--color-bg`       |       19 |       69 | `#ffffff` ／ `#050505`                          |
+| `--color-bg-soft`  |       11 |       29 | `#f8fafc` ／ `#0d0d0f`                          |
+
+`--color-accent` 的 177 次裡，98 次在 `dark-polish.css`（深色模式的覆寫層），其餘散在 `article-modules.css`、`health.css`、`ReaderSettings.astro`、`ArticleCard.astro` 等。
+
+`tokens.css` 以外有兩處在局部重新定義 `--color-*`：`data-hub.css:69-72`（數據頁的深色面，值已經是識別色）、`home-bands.css:53-54`（首頁夜色帶，讀 `--surface-band-night-ink`）。兩處都不需要改。
+
+### 2.2 寫死的藍色
+
+| 寫法                                             | 檔數 | 次數 |
+| ------------------------------------------------ | ---: | ---: |
+| `#3b82f6`                                        |   24 |   55 |
+| `#2563eb`                                        |   12 |   15 |
+| `#1e40af`                                        |    4 |   19 |
+| `#1d4ed8`                                        |    5 |   11 |
+| `rgba(59,130,246,…)`                             |    6 |   17 |
+| `#93c5fd` ／ `#60a5fa` ／ `#eff6ff` ／ `#bfdbfe` |  3–4 |   16 |
+| Tailwind `*-blue-NNN` class                      |    0 |    1 |
+
+按用途分兩堆：
+
+- **介面色（這次要換）**：鍵盤焦點框（`global.css` 兩處）、文章腳註上標（`article.template.astro`）、搜尋「看全部結果」連結（`Header.astro`）、首頁繁中宣言內文連結（`LanguageStatement.astro`）、提交紀錄連結（`CommitLog.astro`）、更新日誌的連結、篩選膠囊、時間軸目前位置（`changelog.template.astro`）、關於頁整頁的藍色系（`about.template.astro` 約 25 處）、分類頁一個引言框（`category-hub.template.astro`）、分類卡 hover（`CategoryGrid.astro`）、產業頁深色面板的按鈕與連結（`companies.template.astro`）、意見回饋的第二強調色（`FeedbackWidget.astro`）。
+- **資料色（不動）**：`categoryConfig.ts` 與 `--cat-technology`（科技分類的類別色）、`dataConfig.ts`（產業別）、`EconCharts.astro`、dashboard 的 js／css、`graph.astro`、聲景頁、`--status-vital-cells`、`ReaderDoors` 的 blue 門、`TimelineDay` 的 `accent="blue"`、`dark-polish.css` 裡 dashboard 貢獻者分區的三色。這些是「這一類資料用這個顏色」，換掉會讓圖例跟其他頁對不上，屬於類別色收斂那條線（四套色盤待決），這次不碰。`brand.template.astro:336` 是識別頁展示舊版的示意，保留。
+
+### 2.3 其他舊色系（只記錄，這次不改）
+
+站上還有一套更早的綠色系：`#1a3c34`（29 檔 112 次，多半是標題與深色字）、`#2d5016`（10 檔 76 次）、`#006d77`（8 檔 29 次）、`#065f46`（13 檔 44 次）。換完之後它們會跟臺灣青 `#007864` 並存，色相接近但不同。另外 slate 系的中性色（`#64748b` 138 次、`#94a3b8` 116 次、`#1a1a2e` 145 次等）跟新的 ink 色幾乎同值，視覺上不會跳。這兩批都列為後續待決，見 §八。
+
+## 三、發散：三個方案
+
+| 方案                       | 做法                                                                           | 改動面                              | 好處                                                         | 代價                                                                                                                          |
+| -------------------------- | ------------------------------------------------------------------------------ | ----------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| **A｜token 改指向**        | `tokens.css` 裡 `--color-*` 的值改成 `var(--id-*)`，淺深兩組各自對應；元件不動 | 1 檔改值，177＋1,179 處引用自動跟上 | 一處改、全站生效；回滾只要還原一個檔；跟 `/brand` 頁同一組值 | 寫死藍色的地方不會跟上；`--color-*` 跟 `--id-*` 兩套名字並存                                                                  |
+| **B｜逐元件改讀 `--id-*`** | 把 1,356 處 `var(--color-*)` 全部改寫成 `var(--id-*)`，再刪掉 `--color-*`      | 約 60 檔                            | 只剩一套名字                                                 | 超過 50 檔（§自主權邊界的大規模重構線）；跟分類表收斂 session 大面積撞檔；回滾要還原 60 檔；換來的只是命名統一，畫面跟 A 一樣 |
+| **C｜A＋介面寫死藍色掃除** | A，再加上 §2.2「介面色」那一堆寫死藍色改讀 `--id-*`                            | 約 15 檔                            | 畫面上看得到的舊藍色全部消失；資料色維持原樣                 | 比 A 多碰 14 個檔，其中 `CategoryGrid`、`category-hub` 也在分類表 session 的範圍裡（只動顏色那幾個字，衝突以 rebase 處理）    |
+
+**判準**：
+
+1. 改動面要能回滾（MANIFESTO §8 有 SOP 就跑 ＋ 神經迴路「批次修正必須先 dry-run」）；
+2. 不碰 §自主權邊界 >50 檔重構線；
+3. 資料色跟介面色分開（REFLEXES #38 混維度：同一個 `#3b82f6` 在焦點框是介面色，在科技分類是資料色，處置相反）；
+4. 驗收量的是實際渲染，不只是 token 表（REFLEXES #82 量替身）。
+
+**定案：C（以 A 為核心）**。A 單獨做的話，文章腳註、關於頁、更新日誌、產業頁、鍵盤焦點框都還是藍的，哲宇要的「整體換掉」不成立；B 的成本全花在命名，畫面沒有比 C 多得到什麼。`--color-*` 這個名字留著當語意層（bg／ink／surface／accent），值由識別系統提供，日後要統一命名再另案處理。
+
+## 四、對照表（舊 token → 新 token）
+
+| 舊 token           | 淺色指向       | 深色指向       | 新值（淺／深）         |
+| ------------------ | -------------- | -------------- | ---------------------- |
+| `--color-bg`       | `--id-paper`   | `--id-paper`   | `#ffffff` ／ `#0f1b1f` |
+| `--color-bg-soft`  | `--id-paper-2` | `--id-paper-2` | `#f3f6f5` ／ `#152429` |
+| `--color-surface`  | `--id-paper`   | `--id-paper-2` | `#ffffff` ／ `#152429` |
+| `--color-ink`      | `--id-ink-1`   | `--id-ink-1`   | `#13222a` ／ `#e9f0ee` |
+| `--color-ink-soft` | `--id-ink-2`   | `--id-ink-2`   | `#435258` ／ `#b9c6c5` |
+| `--color-border`   | `--id-line`    | `--id-line`    | `#dce3e1` ／ `#26383e` |
+| `--color-accent`   | `--id-brand`   | `--id-brand`   | `#007864` ／ `#45c2ab` |
+
+`--color-surface` 刻意分模式：淺色的卡片跟頁面同為白、靠邊框分層；深色若也指 `paper`，卡片會跟頁面同色，所以深色指 `paper-2` 抬一階，跟舊值（`#141418` 比 `#050505` 亮一階）的關係一致。
+
+**新增的 token**（都在 `tokens.css`）：
+
+- `--id-ok` ／ `--id-warn` ／ `--id-bad`：identity.json 有、CSS 版漏收的三個狀態色，補齊。
+- `--id-night-brand`（`#45c2ab`）、`--id-night-brand-strong`（`#7dd8c6`）、`--id-night-on-brand`（`#0b1517`）：給「不論淺深模式底都是深色」的面用（產業頁深色面板、首頁夜色帶）。值取 identity.json 深色那組，淺深模式同值。
+- `--color-accent-on-ink`：放在 `--color-ink` 底上的強調色。右下角三顆浮動鈕（`.md`、Aa、回到頂端）是 ink 底配 accent 字，臺灣青比舊藍暗，直接沿用會掉到 3.0（淺）與 1.9（深），所以這個 token 取相反模式那組的 brand：淺色 `#45c2ab`、深色 `#007864`。
+
+## 五、對比度（identity.json `text_pairs` ＋ 實際組合）
+
+`text_pairs` 17 組在淺、深兩個模式全部過 AA（最低是 `line-strong` 對 surface 3.45／3.56，屬大字標準 3.0）。表外、這次改動會產生的實際組合：
+
+| 組合                            | 模式   |   舊 | 新（未處理） |                        新（處理後） |
+| ------------------------------- | ------ | ---: | -----------: | ----------------------------------: |
+| accent 字 on 白底（連結、腳註） | 淺     | 3.68 |         5.43 |                                5.43 |
+| 浮動鈕：accent on ink           | 淺     | 4.64 |         3.00 | 7.4（改用 `--color-accent-on-ink`） |
+| 浮動鈕：accent on ink           | 深     | 2.32 |         1.90 |                         4.7（同上） |
+| skip link：bg 字 on accent 底   | 淺／深 |    — | 5.43 ／ 7.99 |                                同左 |
+| 品牌色 on 夜色帶 `#102119`      | 淺     |    — |         3.09 |     7.62（改用 `--id-night-brand`） |
+
+舊藍色在白底上本來就只有 3.68，沒過 AA；換成臺灣青反而升到 5.43。實作後的驗收以 Playwright 量 computed style 為準（§七）。
+
+## 六、實作清單
+
+**Commit 1｜accent 與介面藍色**（可單獨回滾）
+
+1. `tokens.css`：`--color-accent` 淺深兩處改指 `--id-brand`；加 `--color-accent-on-ink`、`--id-ok/warn/bad`、`--id-night-*`；更新檔頭那句「不在這裡默默改」的註解。
+2. `global.css`：焦點框兩處改 `var(--color-accent)`；`.floating-md` 字色改 `--color-accent-on-ink`。
+3. `ReaderSettings.astro`：Aa 與回到頂端兩顆浮動鈕的字色改 `--color-accent-on-ink`。
+4. `article.template.astro`：腳註上標三處改 `--color-accent`。
+5. `Header.astro`、`LanguageStatement.astro`、`CommitLog.astro`、`CategoryGrid.astro`、`category-hub.template.astro`、`FeedbackWidget.astro`：寫死藍色改讀 token。
+6. `changelog.template.astro` ＋ `dark-polish.css`：連結、搜尋框焦點、篩選膠囊、時間軸目前位置。**三處連動**：模板的 class 字串、`classList.toggle()`、`dark-polish.css` 的屬性選擇器用同一串字，三處同一個 commit 改齊。
+7. `about.template.astro`：整頁藍色系改 `--id-brand`／`--id-brand-strong`／`--id-brand-soft`。
+8. `companies.template.astro`：深色面板的按鈕、連結、數字改 `--id-night-*`。
+9. `dark-polish.css`：註解裡描述「accent 是淺藍」的句子跟著改。
+
+**Commit 2｜中性色與深色底**（可單獨回滾）
+
+1. `tokens.css`：bg／bg-soft／surface／ink／ink-soft／border 改指 `--id-*`（§四）。
+2. 深色底從 `#050505` 變 `#0f1b1f` 之後，照「近黑」調的深色 token 要一起重調，否則首頁色帶的節奏會被吃掉：`--surface-band-sage`、`--surface-band-mist`、`--surface-paper`、`--surface-band-night`、`--scene-nature-bg`。
+
+## 七、驗收
+
+1. `npx astro build` 通過。
+2. Playwright 截圖：首頁、文章頁（〈從張懸到安溥〉）、分類頁（歷史）、`/data/`、`/terminology/`、`/dashboard/`、`/about/`，各 1440 與 390 寬、淺色與深色，共 28 張；改前拍正式站、改後拍本機 build，逐張自己看過。
+3. 對比度：`text_pairs` 全過，加上 §五表外組合以 computed style 實量。
+4. 推之前 `npm run check:types`、`npm run test:contracts`。
+
+截圖存放：`reports/assets/identity-colors-2026-12-02/before/`、`after/`（WebP）。
+
+## 八、範圍外與後續待決
+
+- **類別色與資料視覺化**：照任務邊界不動（§2.2 資料色那一堆）。
+- **舊綠色系**（`#1a3c34`、`#2d5016`、`#006d77`、`#065f46`，合計約 260 處）：換完之後跟臺灣青並存。要不要收斂成 `--id-ink-1`／`--id-brand-strong` 是下一個設計決定。
+- **slate 系寫死中性色**：跟新 ink 色接近，暫留。
+- **`--color-*` 與 `--id-*` 兩套名字並存**：方案 B 的命名統一另案。
+- **dark-polish.css 的寫死深色面**（`#1e293b` 等少數）：深色底改成帶青的 `#0f1b1f` 後，這些 slate 面會略偏冷，實作後看截圖決定要不要順手處理。
+
+## 九、風險
+
+- 深色模式整體底色從近黑變成帶青的深色，是這次最大的視覺變化；Commit 2 可單獨回滾。
+- `--color-border` 從 8% 透明改成不透明 `#dce3e1`，淺色邊框會略深一點。
+- 分類表收斂 session 同時在改 `CategoryGrid.astro`、`category-hub.template.astro` 等檔；這次只動顏色那幾個字，衝突以 rebase 處理。
