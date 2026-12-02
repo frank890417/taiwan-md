@@ -12,7 +12,11 @@
  * 純 JS：node 腳本、Astro、瀏覽器端都能 import。
  */
 
-/** 全部 14 個分類，順序即站上慣用順序（about 在最前）。 */
+/**
+ * 全部 14 個分類，順序即站上慣用順序（about 在最前）。
+ * 型別刻意放寬成 string 索引：呼叫端多半拿網址或資料夾字串來查，查不到就退回原值。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const CATEGORY_FOLDERS = Object.freeze({
   about: 'About',
   history: 'History',
@@ -30,14 +34,20 @@ export const CATEGORY_FOLDERS = Object.freeze({
   politics: 'Politics',
 });
 
-/** 內容分類：不含 about（關於 Taiwan.md 自己的頁面，不進「最新」「隨機」這類內容清單）。 */
+/**
+ * 內容分類：不含 about（關於 Taiwan.md 自己的頁面，不進「最新」「隨機」這類內容清單）。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const CONTENT_CATEGORY_FOLDERS = Object.freeze(
   Object.fromEntries(
     Object.entries(CATEGORY_FOLDERS).filter(([slug]) => slug !== 'about'),
   ),
 );
 
-/** 資料夾名 → slug（'People' → 'people'）。 */
+/**
+ * 資料夾名 → slug（'People' → 'people'）。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const FOLDER_TO_CATEGORY = Object.freeze(
   Object.fromEntries(
     Object.entries(CATEGORY_FOLDERS).map(([slug, folder]) => [folder, slug]),

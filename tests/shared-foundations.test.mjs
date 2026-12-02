@@ -39,6 +39,23 @@ test('categories：14 類、每一類在 knowledge/ 都有資料夾，about 不�
   assert.equal(Object.keys(CONTENT_CATEGORY_FOLDERS).length, 13);
 });
 
+test('categories.json（Python／shell 讀的那份）與 categories.mjs 一致，含鍵的順序', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const json = JSON.parse(
+    await readFile(resolve('src/config/categories.json'), 'utf-8'),
+  );
+  // 比解析後的物件與鍵順序，不比位元組（prettier 會在 commit 時重排空白）
+  assert.deepEqual(
+    Object.entries(json.categoryFolders),
+    Object.entries(CATEGORY_FOLDERS),
+    'categories.json 過期：跑 node scripts/core/generate-categories-json.mjs',
+  );
+  assert.deepEqual(
+    Object.entries(json.contentCategoryFolders),
+    Object.entries(CONTENT_CATEGORY_FOLDERS),
+  );
+});
+
 test('article-url：中文沒有語言前綴、slug 編碼、結尾斜線', () => {
   assert.equal(
     articleHref('en', 'people', 'lin-yu-chia'),

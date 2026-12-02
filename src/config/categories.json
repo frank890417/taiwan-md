@@ -1,0 +1,34 @@
+{
+  "_generated": "由 scripts/core/generate-categories-json.mjs 從 src/config/categories.mjs 產生，勿手改",
+  "categoryFolders": {
+    "about": "About",
+    "history": "History",
+    "geography": "Geography",
+    "culture": "Culture",
+    "food": "Food",
+    "art": "Art",
+    "music": "Music",
+    "technology": "Technology",
+    "nature": "Nature",
+    "people": "People",
+    "society": "Society",
+    "economy": "Economy",
+    "lifestyle": "Lifestyle",
+    "politics": "Politics"
+  },
+  "contentCategoryFolders": {
+    "history": "History",
+    "geography": "Geography",
+    "culture": "Culture",
+    "food": "Food",
+    "art": "Art",
+    "music": "Music",
+    "technology": "Technology",
+    "nature": "Nature",
+    "people": "People",
+    "society": "Society",
+    "economy": "Economy",
+    "lifestyle": "Lifestyle",
+    "politics": "Politics"
+  }
+}
