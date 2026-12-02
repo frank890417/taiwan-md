@@ -1,16 +1,16 @@
 ---
-title: 'Chu Tsung-ching (朱宗慶)'
-description: 'O percussionista que retornou da Academia de Música de Viena para levar uma arte de nicho ao mainstream em Taiwan; fundador da primeira orquestra de percussão profissional do país e criador de um sistema educacional completo.'
+title: 'Chu Tsun-nin'
+description: 'Percussionista formado na Academia de Música de Viena, fundou em 1986 a primeira orquestra de percussão profissional de Taiwan. Em 1991, estabeleceu um sistema de ensino completo, com mais de 60 centros de aprendizagem espalhados por todo o país, tendo formado mais de 200 mil alunos. A sua orquestra já percorreu 35 países, acumulando mais de 3.000 apresentações. Ao longo de quarenta anos, ele trouxe a percussão, antes um nicho, para o mainstream das salas de concerto. Exerceu cargos como Diretor Artístico do Centro Nacional de Artes Performativas e Reitor da Universidade de Artes de Taipei, tendo sido laureado com o Prémio Nacional de Artes em 2000. É conhecido como o "Pai da Percussão de Taiwan".'
 date: 2026-03-21
 category: 'People'
 tags:
   [
-    'Pessoas',
-    'Chu Tsung-ching',
+    'Personalidade',
+    'Chu Tsun-nin',
     'Músico',
     'Percussão',
     'Educação',
-    'Artes Performáticas',
+    'Artes Performativas',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:59+08:00'
+translatedAt: '2026-12-02T13:05:33.871476+00:00'
 ---
 
 # Chu Tsung-ching (朱宗慶)

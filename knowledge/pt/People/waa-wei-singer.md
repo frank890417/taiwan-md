@@ -1,25 +1,26 @@
 ---
-title: 'Waa Wei: da vocalista dos Natural Q "Wawa" a duas vezes vencedora do Golden Melody de Melhor Cantora Mandarim — vinte anos querendo apenas ser ouvida'
-description: 'Em 2003, vocalista "Wawa" dos Natural Q; em 2006, lesão nas cordas vocais e carreira solo como "Waa Wei"; em 2020 e 2025, duas vitórias no Golden Melody de Melhor Cantora Mandarim. De "Aquele Lugar" em quatro línguas homenageando Lu Kai-tong, à resistência feminina na versão infantil de "Ophelia", até "Pérola Punitiva" nascendo da dor — ela percorreu o caminho mais contra-intuitivo do pop mandarim: fazer a voz mais famosa que o rosto, fazer a obra viver mais que a persona.'
+title: "Wei Ru-xuan: da vocalista do Natural Roll 'Wawa' a duas vezes vencedora do prêmio de Melhor Cantora de Mandarim no Golden Melody, vinte anos apenas querendo ser ouvida"
+description: "Da vocalista do Natural Roll 'Wawa' a duas vezes vencedora do prêmio de Melhor Cantora de Mandarim no Golden Melody, esta cantora nascida em Taitung e criada pela avó materna hakka de Hualien, após lesionar as cordas vocais em 2006, seguiu carreira solo como Waa Wei; em 2019, na música 'Aquele Lugar', usou taiwanês, mandarim, inglês e cantonês para lamentar a amiga falecida Lu Kai-ting; em 2020, com o álbum 'Esconder Não É Esquecer' conquistou pela primeira vez o título de Melhor Cantora de Mandarim no Golden Melody; no final de 2024 lançou 'A Punição da Pérola', com a metáfora central da pérola formada na dor; em 2025 ganhou novamente o prêmio de Melhor Cantora de Mandarim na 36ª edição do Golden Melody; vinte anos trilhando um caminho onde a voz é mais conhecida que o rosto e as obras vivem mais que a pessoa."
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Personalidades',
+    'Wei Ru-xuan',
     'Waa Wei',
-    'Natural Q',
+    'Natural Roll',
     'Cantora',
-    'Golden Melody',
-    'Melhor Cantora Mandarim',
+    'Golden Melody Awards',
+    'Melhor Cantora de Mandarim',
     'Música Independente',
     'Hakka',
     'Taitung',
     'Hualien',
     'Chen Chien-chi',
     'Cheer Chen',
-    'Lu Kai-tong',
-    'Simple Life Festival',
-    'Pérola Punitiva',
+    'Lu Kai-ting',
+    'Festival Vida Simples',
+    'A Punição da Pérola',
     'Ophelia',
   ]
 subcategory: '音樂與表演'
@@ -30,10 +31,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/魏如萱.md'
 readingTime: 22
 translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc8'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-07-28T03:07:44+08:00'
+translatedAt: '2026-12-02T13:53:36.790120+00:00'
 ---
 
 > **Resumo em 30 segundos:** Waa Wei é a cantora taiwanesa que venceu o Golden Melody de Melhor Cantora Mandarim em 2020 e 2025. Da vocalista "Wawa" dos Natural Q em _C'est La Vie_ (2003), à carreira solo como "Waa Wei" em 2007, à homenagem em quatro línguas a Lu Kai-tong em "Aquele Lugar" (2019), até _Pérola Punitiva_ (2024) fazer da pérola formada no sofrimento o núcleo do álbum — ela trilhou nos últimos vinte anos uma rota raríssima no pop mandarim: tornar a voz mais conhecida que o rosto, fazer a obra durar mais que a pessoa. A frase que disse no palco do 36º Golden Melody em 2025 — «Há certas coragens e certas ternuras que nascem da dor» — comprime vinte anos de trabalho numa só sentença.

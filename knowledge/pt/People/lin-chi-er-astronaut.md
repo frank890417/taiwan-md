@@ -1,15 +1,15 @@
 ---
-title: 'Lin Kuei-er: de nascido em Taipé à órbita terrestre baixa, o médico taiwanês-americano que tocou gaita de foles no espaço'
-description: 'Nascido em Taipé em 1973, Lin Kuei-er (Kjell N. Lindgren) é o primeiro astronauta da NASA nascido em Taiwan. Após um diagnóstico errado de asma interromper sua carreira de piloto na Força Aérea, ele reverteu o laudo 11 anos depois, foi selecionado entre 3.565 candidatos para a 20.ª turma de astronautas da NASA e acumulou 312 dias em órbita. Em abril de 2026, visitou Taiwan com a delegação "Freedom 250" e declarou no Palácio Presidencial: "Minha carreira como astronauta da NASA começou em Taiwan."'
+title: 'Lin Chien-chi: De Taipei à Órbita Terrestre Baixa, o Médico de Ascendência Taiwanesa que Tocou Flauta na Espaço'
+description: 'A primeira astronauta da NASA nascida em Taiwan, Lin Chien-chi, nasceu em Taipei em 1973; seu pai era um oficial da Força Aérea dos EUA estacionado em Qingquan Gang, Taichung. Após se formar na academia da força aérea e iniciar o treinamento de voo, um diagnóstico errado de asma encerrou sua carreira como piloto. Onze anos depois, um novo teste reverteu o diagnóstico, e em 2009, ela foi selecionada entre 3.565 candidatos para ser uma das 9 astronautas da 20ª turma. Com um total de 312 dias em órbita, ela chegou a tocar flauta dentro da estação para homenagear seu instrutor. Ao retornar a Taiwan em abril de 2026, disse na Presidência: "Minha carreira como astronauta da NASA começou em Taiwan."'
 date: 2026-04-24
 category: 'People'
 tags:
   [
-    'exploração espacial',
+    'Exploração Espacial',
     'NASA',
-    'personalidades taiwanesas',
-    'medicina',
-    'história da imigração',
+    'Personalidades de Ascendência Taiwanesa',
+    'Medicina',
+    'História da Imigração',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
@@ -23,17 +23,21 @@ imageLicense: 'Public domain (NASA)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
 readingTime: 14
 sporeLinks:
-  [
-    "{'id': 49, 'platform': 'threads', 'date': '2026-04-28', 'url': 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'}",
-    "{'id': 50, 'platform': 'x', 'date': '2026-04-28', 'url': 'https://x.com/taiwandotmd/status/2049079839244828881'}",
-  ]
+  - id: 49
+    platform: 'threads'
+    date: '2026-04-28'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'
+  - id: 50
+    platform: 'x'
+    date: '2026-04-28'
+    url: 'https://x.com/taiwandotmd/status/2049079839244828881'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-07-29T04:32:47+08:00'
+translatedAt: '2026-12-02T13:32:10.551541+00:00'
 ---
 
 > **Resumo em 30 segundos:** Lin Kuei-er (Kjell N. Lindgren) nasceu em 1973 em Taipé, filho de um oficial da Força Aérea americana estacionado na base de Ching Chuan Kang, em Taichung, e de mãe Chang Chu-chun (張楚筠), natural de Wuhan e chegada a Taiwan na infância com o governo da República da China. Ele deixou a ilha aos dois anos e meio e passou a infância entre a Inglaterra e a Virgínia. Formado na Academia da Força Aérea dos EUA (USAFA), teve a carreira de piloto abortada por um diagnóstico errado de asma; migrou para a medicina e, 11 anos depois, foi aprovado no exame médico da NASA. Em 2009, foi um dos 9 escolhidos entre 3.565 candidatos para a 20.ª turma de astronautas. Na Estação Espacial Internacional (ISS), cultivou alface romana vermelha, tocou gaita de foles plástica em homenagem a um colega falecido e comandou a missão SpaceX Crew-4 "Freedom", somando 312 dias, 5 horas e 11 minutos no espaço. Em abril de 2026, visitou Taiwan com a delegação "Freedom 250" e disse no Palácio Presidencial: "Minha carreira como astronauta da NASA começou em Taiwan."
