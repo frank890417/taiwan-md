@@ -1,15 +1,15 @@
 ---
-title: 'Lin Hsin-yu: De la cara de Ziwei a la calculadora de la productora'
-description: 'En 1998, la serie "My Fair Princess" convirtió a Lin Hsin-yu en Ziwei; en 2009 fundó su propio estudio; en 2015 ganó el Premio a la Mejor Serie Dramática en los Golden Bell Awards con "16 Summer Days"; y en 2021 trasladó la calle de entretenimiento de Lin Sen Norte a Netflix por 250 millones de NT$. Su verdadero giro no fue alejarse de la cámara, sino empezar a asumir la responsabilidad de cada plano y de cada persona en toda la producción.'
+title: 'Ruby Lin: De la cara de Ziwei a la mente calculadora de una productora'
+description: "Actriz que comenzó su carrera como modelo publicitaria a los 17 años y firmó con la compañía de Qiong Yao a los 20. Dos años después, alcanzó el reconocimiento popular como Ziwei en 'Huan Zhu Ge Ge', pero decidió viajar a Nueva York para estudiar actuación, desmarcándose de las expectativas establecidas. En 2009 fundó su propio estudio para convertirse en productora; en 2015 ganó el premio Golden Bell de programas dramáticos por '16 Summers' y en 2021 invirtió NT$250 millones para llevar la historia de la calle Linsen North Road de 1988 a Netflix, permitiendo que personas en 190 países y regiones vean las historias de los barrios de Taiwán."
 date: 2026-08-21
 category: 'People'
 tags:
   [
-    'Lin Hsin-yu',
-    'series de televisión taiwanesas',
-    'productora',
+    'Ruby Lin',
+    'Series de televisión taiwanesas',
+    'Productora',
     'Light the Night',
-    '16 Summer Days',
+    '16 Summers',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   whos_pushing_back: '文章保留製作成本、田調限制與女性角色再現等問題，避免把轉型寫成單純勵志故事。'
 curation: 'incubating'
 translatedFrom: 'People/林心如.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:c1b202e80c7e4a1d'
 sourceBodyHash: 'sha256:74473841bc53291c'
-translatedAt: '2026-09-11T03:48:48+08:00'
+translatedAt: '2026-12-02T17:13:31.705657+00:00'
 ---
 
 > **Resumen en 30 segundos:** El punto de inflexión clave de Lin Hsin-yu no es el cambio de título de actriz a productora, sino que ella comenzó a hacerse responsable conjuntamente del guion, el presupuesto, el elenco, los escenarios y todo el equipo. Desde "16 Summer Days" hasta "Light the Night", transformó la sensibilidad de la actriz hacia los personajes en juicios de producción, permitiendo que una historia taiwanesa se consolidara primero en el set de rodaje antes de ser vista por audiencias en diferentes lugares.

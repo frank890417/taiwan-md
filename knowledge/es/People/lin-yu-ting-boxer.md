@@ -1,6 +1,6 @@
 ---
 title: 'Lin Yu-ting: del equipo de boxeo de la escuela secundaria Yingge a la medalla de oro en los Juegos Olímpicos de París'
-description: 'En agosto de 2024, Lin Yu-ting derrotó a la boxeadora polaca 5-0 en la final de los 57 kg femeninos de los Juegos Olímpicos de París, ganando la primera medalla de oro olímpica en boxeo para Taiwán. Este artículo recopila su trayectoria desde el equipo de boxeo de la escuela secundaria Yingge, su derrota en los Juegos Olímpicos de Tokio, la revocación de su medalla de bronce en el Campeonato Mundial de 2023, la controversia de género durante los Juegos Olímpicos de París, así como su puesto docente, premios y situación competitiva de 2026 tras ganar el oro; cada afirmación incluye su fuente.'
+description: 'Comenzando desde el equipo de boxeo de la escuela secundaria Yingge, entrenada por el entrenador Zeng Ziqiang durante aproximadamente 15 años, la boxeadora en 2024 en la final de los 57 kg femeninos de los Juegos Olímpicos de París derrotó a la boxeadora polaca 5-0, ganando la primera medalla de oro olímpica en boxeo para Taiwán. Después de la competición, como es costumbre, cargó a su entrenador y caminó un tramo. Desde la derrota en la primera ronda de los Juegos Olímpicos de Tokio, la cancelación de su medalla de bronce en el Campeonato Mundial de 2023, hasta la controversia de género durante los Juegos Olímpicos de París, aún así ganó el oro con compostura. Después de ganar el oro, ella enseña en el Departamento de Educación Física de la Universidad de Cultura China, y fue nombrada embajadora nacional de beneficencia contra el acoso escolar.'
 date: 2026-08-12
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Lin Yu-ting',
     'Juegos Olímpicos de París',
     'Boxeo',
-    'Tseng Tzu-chiang',
-    'Lee Cheng-wei',
+    'Zeng Ziqiang',
+    'Li Cheng-wei',
     'Controversia de género',
     'Luz de Taiwán',
     'World Boxing',
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-11-28T22:23:41.101697+00:00'
+translatedAt: '2026-12-02T16:38:03.204921+00:00'
 ---
 
 El 11 de agosto de 2024 (hora de Taiwán), Lin Yu-ting derrotó a la boxeadora polaca Julia Szeremeta por 5-0 en la final de boxeo femenino de 57 kg de los Juegos Olímpicos de París, ganando la primera medalla de oro olímpica en boxeo para Taiwán[^1][^2]. Tras el combate, siguiendo la tradición de «cargar al entrenador tras ganar el oro», cargó a su entrenador Tseng Tzu-chiang y caminó un trecho[^3]. Durante estos Juegos, ella y la boxeadora argelina Imane Khelif se vieron envueltas en una controversia de género; el presidente del COI, Thomas Bach, reiteró que ambas nacieron mujeres y tienen derecho a competir[^4].

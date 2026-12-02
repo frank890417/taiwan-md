@@ -1,15 +1,10 @@
 ---
-title: 'Zhuge Siliang: Cómo el joven de rojo atravesó la censura y regresó a la infancia de los taiwaneses'
-description: 'En 1958, Ye Hongjia dibujó a Zhuge Siliang en la revista *Manhua Dawang*. Este joven de rojo con espada, primero se convirtió en héroe infantil en el mercado editorial posterior al Terror Blanco, y luego fue silenciado por el sistema de censura de cómics. Desde los manuscritos y las tarjetas de juego (wangzibiao) hasta la animación de 2022, lo que deja Zhuge Siliang no es solo nostalgia, sino una historia de cómo la creatividad taiwanesa fue reprimida, preservada y finalmente redescubierta.'
+title: 'Zhuge Silang: cómo el joven de rojo cruzó la censura y regresó a la infancia de los taiwaneses'
+description: "En 1958, Ye Hongjia serializó en 'Rey del Cómic' al joven héroe vestido de rojo y armado con una espada mágica, Zhuge Silang, recibiendo más de diez mil cartas de lectores con adivinanzas. La obra primero arrasó en el mercado editorial posterior al Terror Blanco en toda Taiwán, acumulando nueve series y 55 volúmenes, pero luego fue silenciada por el sistema de censura de cómics de 1967, obligando al protagonista a perder sus habilidades sobrenaturales. Desde los manuscritos y las figuritas de 'ang-a-piau' hasta la animación 3D de 2022, este joven de rojo dejó no solo nostalgia, sino una historia de la creación original taiwanesa que fue suprimida, preservada y finalmente redescubierta."
 date: 2026-08-17
 category: 'People'
 tags:
-  [
-    'Zhuge Siliang',
-    'Ye Hongjia',
-    'Cómics de Taiwán',
-    'Museo Nacional de Cómics de Taiwán',
-  ]
+  ['Zhuge Silang', 'Ye Hongjia', 'Cómic taiwanés', 'Museo Nacional del Cómic']
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -22,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-06T08:39:33.564946+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T17:27:37.472583+00:00'
 ---
 
 > **Resumen en 30 segundos:** Ye Hongjia fusionó el miedo posterior al Terror Blanco, la lealtad de las novelas por entregas, los mecanismos del misterio japonés y la escena editorial taiwanesa en un muchacho llamado Zhuge Siliang. La obra llegó a arrasar en toda Taiwán, pero también desapareció debido a la censura y los cambios del mercado. Hoy volver a mirarlo no es solo recuperar un personaje, sino ver cómo el cómic taiwanés llegó a desarrollar su propia gramática.
@@ -86,15 +81,15 @@ Ye Jialong dijo: "Las personas comunes también pueden hacer cosas extraordinari
 
 ## De la memoria a la cultura pública
 
-Zhuge Siliang fue adaptado al cine en la década de 1970, a serie de televisión en la década de 1980, y en 2022 se estrenó la película de animación 3D «Zhuge Siliang: El héroe de los héroes».[^1] En 2024, el Museo Nacional de Cómics presentó tres exposiciones — «Zhuge Siliang 100», «Convertirse en Zhuge Siliang» y «Alma de héroe» — que reunieron en un mismo recinto los manuscritos originales, la animación, la memoria de los lectores y la historia del cómic.[^1] [^7]
+Zhuge Siliang fue adaptado al cine en los años 70, a serie de televisión en los años 80, y en 2022 se estrenó la película de animación 3D 《Zhuge Siliang: El héroe de los héroes》.[^1] En 2024, el Museo Nacional de Cómics de Taiwán presentó tres exposiciones —《Zhuge Siliang 100》, 《Convertirse en Zhuge Siliang》 y 《Alma de héroe》— que reunieron en un mismo recinto los manuscritos originales, la animación, la memoria de los lectores y la historia del cómic.[^1] [^7]
 
-Estas adaptaciones no equivalen a que la obra original se haya preservado íntegramente. Cada recoloración, adaptación, exposición o mercantilización vuelve a elegir qué personajes, tonos y valores se conservan. Lo que la investigación académica señala como «lealtad filial, rectitud, ingenio y valor» constituye el importante esqueleto ético de la obra, pero no es todo. Zhuge Siliang también contiene máscaras, confusiones de identidad, apropiaciones transculturales, trabajo editorial y los vacíos dejados por la censura.[^5]
+Estas adaptaciones no equivalen a que la obra original se haya preservado íntegramente. Cada recoloración, adaptación, exposición o mercantilización vuelve a elegir qué personajes, tonos y valores quedan. Los «lealtad, piedad filial, rectitud, ingenio y valor» que señala la investigación académica son el importante esqueleto ético de la obra, pero no son todo. Zhuge Siliang también contiene máscaras, errores de identidad, apropiaciones transculturales, trabajo editorial y los huecos dejados por la censura.[^5]
 
-La fotografía del Museo Nacional de Cómics en Wikimedia Commons muestra un edificio de la época colonial japonesa que se ha conservado. No son los manuscritos originales de Zhuge Siliang, ni pueden hacerse pasar por evidencia histórica de la obra. En el artículo solo cumple una función: señalar que la preservación del cómic requiere espacio, y que el espacio también reconfigura la forma de mirar la obra.[^8]
+La foto del Museo Nacional de Cómics en Wikimedia Commons muestra un edificio de la época colonial japonesa que se ha conservado. No es el manuscrito original de Zhuge Siliang, ni puede hacerse pasar por evidencia histórica de la obra. En el artículo solo sirve para señalar una cosa: la preservación del cómic necesita espacio, y el espacio también reconfigura la forma de mirar la obra.[^8]
 
 ![Edificio del recinto del Museo Nacional de Cómics, escenario moderno para la colección y reexhibición de Zhuge Siliang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Descripción de la imagen: Foto de Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. La imagen solo ilustra el escenario del Museo Nacional de Cómics; no presenta el edificio como los originales de Zhuge Siliang. Fuente: [página de la imagen en Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
+_Descripción de la imagen: Foto de Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. La imagen solo ilustra el escenario del Museo Nacional de Cómics; no presenta el edificio como manuscrito original de Zhuge Siliang. Fuente: [página de la imagen en Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## No se trata de sellar la infancia
 
