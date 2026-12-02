@@ -281,7 +281,8 @@ def _resolve_path(path: str, valid: set[str]) -> tuple[str | None, list[tuple[st
     `case`（2026-10-02）：目標存在，但連結的大小寫跟頁面不一樣——分類寫成
     `/Society/颱風假`（頁面是 `/society/颱風假`），或 slug 寫成
     `/technology/ai人工智慧產業`（檔名是 `AI人工智慧產業`）。macOS 檔案系統不分大小寫，
-    維護者本機預覽點得到；部署在 GitHub Pages（Linux，分大小寫）上是 404。
+    維護者本機預覽點得到；正式站上是 404（原本的 GitHub Pages 跟 2026-11-29 起的
+    Cloudflare 都分大小寫，12-02 實測 `/People/黃仁勳/` 回 404）。
     404-monitor 2026-09-30 就有 `/People/陳致中`、`/en/technology/Threads-in-Taiwan`
     這類讀者實際撞到的紀錄。以前分類大小寫先被 `_canonicalize_path` 轉小寫才比對，
     所以中文連結（沒有語言前綴、Phase 1 正則管不到）一律判 ok；slug 大小寫則掉進
@@ -399,7 +400,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                 severity=Severity.WARN,
                 message=(
                     f"link 路徑大小寫跟頁面不符：{path} → {resolved}"
-                    f"（macOS 本機點得到，部署到 GitHub Pages 會 404；--fix 可修）"
+                    f"（macOS 本機點得到，正式站上會 404；--fix 可修）"
                 ),
                 line=line,
                 col=col,

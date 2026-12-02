@@ -274,7 +274,7 @@ taiwan-md/
 └── CODE_OF_CONDUCT / SECURITY  ← 社群規範
 ```
 
-**Tech:** Astro v6 · GitHub Pages · marked.js · D3.js · Google Fonts (Noto Serif TC)<br>
+**Tech:** Astro v6 · Cloudflare Workers · marked.js · D3.js · Google Fonts (Noto Serif TC)<br>
 **SSOT:** All content lives in `knowledge/`. Website is a projection. `scripts/core/sync.sh` syncs to `src/content/`.<br>
 **SEO:** JSON-LD · Open Graph · per-article OG cards (`/og/[category]/[slug]`) · Twitter Cards · RSS · `<meta ai-summary>`<br>
 **i18n:** zh-TW (default SSOT) + en + ja + ko + es + fr + vi + id + pt + hi + ar + ru + de — 13 languages via the translation cascade<br>

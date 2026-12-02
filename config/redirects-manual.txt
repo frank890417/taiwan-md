@@ -185,6 +185,8 @@
 # scripts/core/emit-sitemap-alias.mjs 在 postbuild 把 sitemap-index.xml 複製成
 # sitemap.xml，接住這個網址的是那個檔案，不是下面這條規則。下面這條留著，是因為
 # 若哪天搬回會讀 _redirects 的平台，它仍然是對的意圖；但它現在不是生效的那一層。
+# 🔄 2026-12-02：搬到 Cloudflare（2026-11-29）之後 _redirects 會被讀，這條現在是
+# 生效的那一層（線上 /sitemap.xml 回 301 → /sitemap-index.xml），複製檔退居備援。
 /sitemap.xml /sitemap-index.xml 301
 
 # 2026-09-22 maintainer-am：en 六組同源雙檔收斂成一個 canonical 檔名（check-slug-consistency --all 第一段）。

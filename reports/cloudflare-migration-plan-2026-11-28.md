@@ -174,3 +174,30 @@ GitHub Pages 預設幫忙做、Cloudflare 要自己確認的事，逐項拿預�
 - `dashboard-build-perf` 讀的是 Build 步驟的時間，不受影響；但「push 到上線」的定義變了（現在是 build job 完成），報表要跟著改。
 - Cloudflare 後台是否重新收到信標的資料，還沒進後台看。
 - 排程那次備份跟一般 push 共用同一個併發群組，剛好有人 push 時會被取消，當天的備份就不更新。
+
+## 九、結案：拿掉 GitHub Pages 冷備份（2026-12-02）
+
+哲宇 12-02：「GitHub Pages 只剩每天一次的冷備份 -> 這好像也不必要了，如果功能都正常的，那就拿掉這個機制交給 cloudflare 就好」。
+
+**拿掉之前先驗功能**（12-02 上午，對正式站 `https://taiwan.md` 實測）：
+
+- 首頁、中文路徑文章（`/people/黃仁勳/`）、`/history/`、12 語首頁（en ja ko es fr de pt vi id hi ar ru）全部 200。
+- 不存在的網址回 404，內容是自家的 404 頁；不帶斜線的網址 307 到帶斜線。`http://` 與 `www.` 都 301 回 `https://taiwan.md/`。
+- 轉址兩層都通：meta-refresh 小頁（如 `/food/台灣豆漿與早餐店/`）指到的目標回 200；`public/_redirects` 這次搬家後才開始被讀，268 條規則逐條打過，全部 301 到會回 200 的頁面。
+- `sitemap-index.xml`、兩份分檔、`feed.xml`、`rss.xml` 型別是 XML；`/sitemap.xml` 由 `_redirects` 301 到 sitemap-index。
+- `/api/*.json` 是 `application/json; charset=utf-8`、帶 `access-control-allow-origin: *`；`llms.txt`、`robots.txt` 是 UTF-8 純文字；iOS 通用連結檔是 JSON。
+- 分析信標在頁面上（`static.cloudflareinsights.com/beacon.min.js`）。
+- `deploy.yml` 11-30 以來的 10 次 run：9 次成功（7 次 push、2 次排程），1 次被下一次 push 取代而取消；9 次成功的 log 都有 `[deploy-cloudflare] 完成`（59～87 秒），字型閘門 9 次都過。
+
+**驗出一項不正常、先修掉才拆**：譯文的 raw 檔在語言前綴底下（`/en/raw/`、`/ja/raw/`、`/ko/raw/`），`_headers` 只寫了 `/raw/*`，這些路徑只回 `text/markdown`、沒有 charset（GitHub Pages 原本會帶）。補一條 `/:lang/raw/*`（`191a7d73bc`），部署後重驗。
+
+**拿掉了什麼**：`deploy.yml` 的每日排程、`pages: write` 與 `id-token: write` 權限、打包與上傳 artifact 兩步、整個 `deploy`（GitHub Pages）job。workflow 改名 Deploy to Cloudflare；併發群組名 `"pages"` 刻意不改（改名那一次舊群組的部署不會被取消，較舊的 commit 可能較晚部署完）。現在每次 run 是 build（內含 Cloudflare 部署）、validate、font-gate 三個 job。
+
+**退回的路變了**：
+
+- 小問題：Cloudflare 自己能退回前 100 個版本。
+- 整個退回 GitHub Pages：冷備份那一版的 job 在 `191a7d73bc` 的 `deploy.yml` 裡，照抄回來、手動觸發一次讓 Pages 有最新的一份，再把本機存的四筆 A 紀錄建回 DNS。拿掉之後 GitHub Pages 上的內容會停在最後一次排程（12-02 台北 04:40 那次，commit `e4b38eca7c`）並逐漸過時，不能當成「隨時可切」的備援。
+
+**fork 的路徑跟原規劃不同了**：第五節風險表寫「GitHub Pages 路徑保留」、第 4 階段寫「fork 預設仍用 GitHub Pages」，這兩句從 11-29 起其實就已經不成立（GitHub Pages 只在排程時部署，而 fork 預設不跑排程），12-02 之後更是完全沒有。沒設 Cloudflare secrets 的 fork 現在每次 run 都是綠的，但什麼都沒部署出去。要不要替 fork 留一條 GitHub Pages 的路，留給哲宇決定。
+
+**帳號與網域層，沒有動**（要哲宇自己處理）：repo 的 Pages 設定還開著（來源 workflow、自訂網域 `taiwan.md`、強制 HTTPS）、`github-pages` environment 還在、`public/CNAME` 還在。目前 `frank890417.github.io/taiwan-md/` 會 301 到 `taiwan.md`。
