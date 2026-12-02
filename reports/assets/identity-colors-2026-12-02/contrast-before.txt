@@ -1,0 +1,121 @@
+ok  light home        main p                             bg-image oklab(0.999994 0.0000455678 0.0000200868 / 0.85) on 
+ok  light home        main a                             bg-image rgb(0, 77, 64) on 
+ok  light home        .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light home        .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light home        .article-card-title                12.07 rgb(26, 60, 52) on rgb(255,255,255)
+ok  light home        nav a                              bg-image rgb(255, 255, 255) on 
+ok  light article     main p                             6.84 rgba(248, 241, 233, 0.75) on rgb(26,60,52)
+ok  light article     main a                             5.54 rgba(248, 241, 233, 0.65) on rgb(26,60,52)
+ok  light article     .prose a                           4.61 rgb(37, 99, 235) on rgb(248,241,233)
+ok  light article     .prose .footnote-ref               4.61 rgb(37, 99, 235) on rgb(248,241,233)
+ok  light article     .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light article     .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light article     .article-card-title                12.07 rgb(26, 60, 52) on rgb(255,255,255)
+ok  light article     nav a                              bg-image rgb(71, 85, 105) on 
+ok  light category    main p                             bg-image rgb(71, 85, 105) on 
+ok  light category    main a                             bg-image rgb(146, 64, 14) on 
+ok  light category    .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light category    .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light category    .article-card-title                12.07 rgb(26, 60, 52) on rgb(255,255,255)
+ok  light category    nav a                              bg-image rgb(71, 85, 105) on 
+ok  light data        main p                             7.99 rgb(69, 194, 171) on rgb(15,27,31)
+ok  light data        main a                             15.18 rgb(233, 240, 238) on rgb(15,27,31)
+ok  light data        .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light data        .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light data        .article-card-title                17.06 rgb(26, 26, 46) on rgb(255,255,255)
+ok  light data        nav a                              bg-image rgb(71, 85, 105) on 
+ok  light terminology main p                             17.06 rgb(255, 255, 255) on rgb(26,26,46)
+ok  light terminology main a                             12.66 rgb(255, 255, 255) on rgb(49,49,67)
+ok  light terminology .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light terminology .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light terminology nav a                              bg-image rgb(71, 85, 105) on 
+ok  light dashboard   main p                             bg-image rgb(255, 255, 255) on 
+ok  light dashboard   main a                             bg-image rgb(148, 163, 184) on 
+ok  light dashboard   .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light dashboard   .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light dashboard   .section-subtitle                  14.12 rgb(30, 41, 59) on rgb(250,251,252)
+ok  light dashboard   nav a                              bg-image rgb(71, 85, 105) on 
+ok  light about       main p                             bg-image rgb(100, 116, 139) on 
+ok  light about       main a                             bg-image color(srgb 0.0407843 0.31302 0.253804) on 
+ok  light about       .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light about       .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light about       .btn-primary                       11.56 rgb(255, 255, 255) on rgb(15,64,59)
+ok  light about       .btn-outline                       11.56 color(srgb 0.0588235 0.250784 0.232157) on rgb(255,255,255)
+ok  light about       .team-link                         9.39 color(srgb 0.0407843 0.31302 0.253804) on rgb(255,255,255)
+ok  light about       .section-subtitle                  7.24 rgb(71, 85, 105) on rgb(248,250,252)
+ok  light about       nav a                              bg-image rgb(26, 26, 46) on 
+ok  light changelog   main p                             bg-image rgb(100, 116, 139) on 
+ok  light changelog   main a                             bg-image rgb(59, 130, 246) on 
+ok  light changelog   .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light changelog   .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+BAD light changelog   .filter-pill                       3.68 rgb(255, 255, 255) on rgb(59,130,246)
+ok  light changelog   nav a                              bg-image rgb(71, 85, 105) on 
+ok  light companies   main p                             bg-image rgb(255, 255, 255) on 
+ok  light companies   main a                             bg-image rgb(11, 18, 32) on 
+ok  light companies   .floating-md                       4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light companies   .reader-settings-toggle            4.64 rgb(59, 130, 246) on rgb(26,26,46)
+ok  light companies   .company-link                      bg-image rgb(147, 197, 253) on 
+BAD light companies   .toggle-btn.active                 3.68 rgb(255, 255, 255) on rgb(59,130,246)
+ok  light companies   .insight-number                    bg-image rgb(96, 165, 250) on 
+ok  light companies   nav a                              bg-image rgb(71, 85, 105) on 
+ok  dark  home        main p                             bg-image oklab(0.999994 0.0000455678 0.0000200868 / 0.85) on 
+ok  dark  home        main a                             bg-image rgb(0, 77, 64) on 
+BAD dark  home        .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  home        .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  home        .article-card-title                16.77 rgb(241, 245, 249) on rgb(20,20,24)
+ok  dark  home        nav a                              20.38 rgb(255, 255, 255) on rgb(5,5,5)
+ok  dark  article     main p                             10.17 rgba(248, 241, 233, 0.75) on rgb(5,5,5)
+ok  dark  article     main a                             7.71 rgba(248, 241, 233, 0.65) on rgb(5,5,5)
+ok  dark  article     .prose a                           8.02 rgb(96, 165, 250) on rgb(5,5,5)
+ok  dark  article     .prose .footnote-ref               8.02 rgb(96, 165, 250) on rgb(5,5,5)
+BAD dark  article     .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  article     .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  article     .article-card-title                1.04 rgb(26, 60, 52) on rgb(56,56,62)
+ok  dark  article     nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  category    main p                             bg-image rgb(203, 213, 225) on 
+ok  dark  category    main a                             bg-image rgb(146, 64, 14) on 
+BAD dark  category    .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  category    .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  category    .article-card-title                bg-image rgb(241, 245, 249) on 
+ok  dark  category    nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  data        main p                             7.99 rgb(69, 194, 171) on rgb(15,27,31)
+ok  dark  data        main a                             15.18 rgb(233, 240, 238) on rgb(15,27,31)
+BAD dark  data        .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  data        .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  data        .article-card-title                16.99 rgb(241, 245, 249) on rgb(19,19,20)
+ok  dark  data        nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  terminology main p                             17.06 rgb(255, 255, 255) on rgb(26,26,46)
+ok  dark  terminology main a                             12.66 rgb(255, 255, 255) on rgb(49,49,67)
+BAD dark  terminology .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  terminology .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  terminology nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  dashboard   main p                             bg-image rgb(255, 255, 255) on 
+ok  dark  dashboard   main a                             bg-image rgb(148, 163, 184) on 
+BAD dark  dashboard   .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  dashboard   .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  dashboard   .section-subtitle                  18.6 rgb(241, 245, 249) on rgb(5,5,5)
+ok  dark  dashboard   nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  about       main p                             bg-image rgb(100, 116, 139) on 
+ok  dark  about       main a                             bg-image color(srgb 0.521177 0.690196 0.653569) on 
+BAD dark  about       .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  about       .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  about       .btn-primary                       11.41 rgb(5, 5, 5) on rgb(170,200,195)
+ok  dark  about       .btn-outline                       9.7 color(srgb 0.668627 0.784314 0.765882) on rgb(26,26,29)
+ok  dark  about       .team-link                         7.23 color(srgb 0.521177 0.690196 0.653569) on rgb(26,26,29)
+ok  dark  about       .section-subtitle                  13.08 rgb(203, 213, 225) on rgb(13,13,15)
+ok  dark  about       nav a                              16.26 rgb(241, 245, 249) on rgb(24,24,25)
+ok  dark  changelog   main p                             bg-image rgb(100, 116, 139) on 
+ok  dark  changelog   main a                             bg-image rgb(59, 130, 246) on 
+BAD dark  changelog   .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  changelog   .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  changelog   .filter-pill                       3.68 rgb(255, 255, 255) on rgb(59,130,246)
+ok  dark  changelog   nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+ok  dark  companies   main p                             bg-image rgb(255, 255, 255) on 
+ok  dark  companies   main a                             bg-image rgb(11, 18, 32) on 
+BAD dark  companies   .floating-md                       2.32 rgb(96, 165, 250) on rgb(241,245,249)
+BAD dark  companies   .reader-settings-toggle            2.32 rgb(96, 165, 250) on rgb(241,245,249)
+ok  dark  companies   .company-link                      bg-image rgb(147, 197, 253) on 
+BAD dark  companies   .toggle-btn.active                 3.68 rgb(255, 255, 255) on rgb(59,130,246)
+ok  dark  companies   .insight-number                    bg-image rgb(96, 165, 250) on 
+ok  dark  companies   nav a                              13.73 rgb(203, 213, 225) on rgb(5,5,5)
+FAILS 23

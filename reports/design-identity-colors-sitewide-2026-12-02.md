@@ -4,7 +4,7 @@ date: 2026-12-02
 session: '2026-12-02-205320-identity-colors'
 type: 'design'
 mode: 'EVOLVE Mode 4（THINK → DIVERGE → REPORT → IMPLEMENT）'
-status: 'implementing'
+status: 'shipped'
 ---
 
 # 整站換成識別系統 v2 色彩
@@ -146,3 +146,31 @@ status: 'implementing'
 - 深色模式整體底色從近黑變成帶青的深色，是這次最大的視覺變化；Commit 2 可單獨回滾。
 - `--color-border` 從 8% 透明改成不透明 `#dce3e1`，淺色邊框會略深一點。
 - 分類表收斂 session 同時在改 `CategoryGrid.astro`、`category-hub.template.astro` 等檔；這次只動顏色那幾個字，衝突以 rebase 處理。
+
+## 十、實作後記與驗收結果（2026-12-02 21:00–21:10）
+
+**落地的 commit**：`d665de2d93`（accent 與介面藍色，14 檔）、`0abcbab661`（中性色與深色底，只動 `tokens.css`）、第三個 commit 補兩個「本來就是深底」的區塊。
+
+**實作中多出來的一件事**：`data-hub.css` 的 `.dh-section.is-dark` 跟首頁夜色帶 `.home-band--night` 都在區塊內重新定義了 ink 與 surface，但沒重新定義 accent。舊藍色放深底約 4.6，臺灣青淺色值放深底只剩約 3，所以兩處各加一行 `--color-accent: var(--id-night-brand)`。這兩行是在第一次 build 打包 CSS 之後才改的，第二次 `astro build` 才進 `dist/`，用 grep 打包檔確認過。
+
+**build**：`npm run prebuild && npx astro build` 通過（20,607 頁）；補完上面兩行後再 `npx astro build` 一次，通過。`npm run check:types` 0 errors，`npm run test:contracts` 全過。
+
+**對比度實量**（`contrast-live.mjs`，Playwright 讀 computed style、往上疊背景色算實際對比；9 頁 × 淺深 × 19 個選擇器）：
+
+| 量測對象                 | 不到 AA 的數量 | 主要是哪些                                                           |
+| ------------------------ | -------------: | -------------------------------------------------------------------- |
+| 改前（正式站 taiwan.md） |             23 | 深色模式右下浮動鈕 2.32（每頁兩顆）、更新日誌與產業頁的白字藍底 3.68 |
+| 改後（本機 build）       |              1 | 深色文章頁「你可能也想讀」卡片標題 1.23（改前 1.04，見下方既有問題） |
+
+原始紀錄：`reports/assets/identity-colors-2026-12-02/contrast-before.txt`、`contrast-after.txt`；腳本 `contrast-live.mjs`、`shots.mjs` 一起放在同一個資料夾（在 repo 根目錄跑，import `playwright`）。
+
+**截圖**：`reports/assets/identity-colors-2026-12-02/before/`（正式站）與 `after/`（本機 build），檔名 `{before|after}-{home|article|category|data|terminology|dashboard|about}-{1440|390}-{light|dark}.webp`，各 28 張，逐張看過。主要差異：
+
+- 強調色：導覽、連結、腳註上標、Aa 與 `.md` 浮動鈕從藍變臺灣青；關於頁的按鈕、標籤、引言從藍變臺灣青。
+- 深色底：從近黑 `#050505` 變深青黑 `#0f1b1f`，卡片抬一階到 `#152429`。
+- 首頁與文章頁的大標題字型在本機截圖跟正式站不同，是 justfont 網路字型只對正式網域授權，跟這次改色無關。
+
+**換色過程撞見、但改前就存在的問題**（不在這次範圍，留給後續）：
+
+1. 深色模式文章頁底部「你可能也想讀」卡片：標題寫死舊綠 `#1a3c34`，放在深色卡片上幾乎看不見（改前 1.04、改後 1.23），每行字後面還有一塊淺色底。屬於 §2.3 舊綠色系那一批，`dark-polish.css` 有替 explore／latest／category 頁的卡片補深色規則，文章頁沒有。
+2. 分類頁（歷史）手機寬度的語言切換鈕顯示「HI」，正式站一樣。
