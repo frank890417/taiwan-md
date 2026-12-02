@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T21:00:02+08:00",
-    "zhCommitHead": "dd6b58b25c",
+    "lastUpdated": "2026-12-02T21:01:54+08:00",
+    "zhCommitHead": "274fd40b2b",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1171,
-        "stale": 11,
+        "fresh": 1170,
+        "stale": 12,
         "metadata_stale": 17,
         "missing": 1,
         "orphan": 0
@@ -36,24 +36,24 @@
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1166,
-        "stale": 11,
+        "fresh": 1165,
+        "stale": 12,
         "metadata_stale": 20,
         "missing": 3,
         "orphan": 0
       },
       "es": {
         "total_zh": 1200,
-        "fresh": 1165,
-        "stale": 16,
+        "fresh": 1164,
+        "stale": 17,
         "metadata_stale": 16,
         "missing": 3,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1200,
-        "fresh": 1166,
-        "stale": 11,
+        "fresh": 1165,
+        "stale": 12,
         "metadata_stale": 20,
         "missing": 3,
         "orphan": 0
@@ -68,33 +68,33 @@
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1165,
-        "stale": 17,
+        "fresh": 1164,
+        "stale": 18,
         "metadata_stale": 15,
         "missing": 3,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1168,
-        "stale": 9,
+        "fresh": 1167,
+        "stale": 10,
         "metadata_stale": 20,
         "missing": 3,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1155,
+        "fresh": 1156,
         "stale": 26,
-        "metadata_stale": 16,
+        "metadata_stale": 15,
         "missing": 3,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1200,
         "fresh": 1167,
-        "stale": 13,
-        "metadata_stale": 17,
+        "stale": 14,
+        "metadata_stale": 16,
         "missing": 3,
         "orphan": 0
       },
@@ -56282,10 +56282,10 @@
     },
     "Lifestyle/台灣交通系統.md": {
       "zh": {
-        "lastCommit": "21cf7bc1",
-        "lastModified": "2026-12-02T09:33:37+08:00",
-        "contentHash": "sha256:2c219e346ff9d935",
-        "bodyHash": "sha256:be88d712b2f83b31"
+        "lastCommit": "43e4f0bd",
+        "lastModified": "2026-12-02T20:47:47+08:00",
+        "contentHash": "sha256:4d9178ed213c2c69",
+        "bodyHash": "sha256:6af5218200c9be2b"
       },
       "translations": {
         "en": {
@@ -56301,8 +56301,10 @@
           "footnoteDefs": 28,
           "bytes": 25172,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "ja": {
           "path": "ja/Lifestyle/transportation-system.md",
@@ -56319,8 +56321,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 3,
+          "diffSummary": "+66 -0"
         },
         "ko": {
           "path": "ko/Lifestyle/transportation-system.md",
@@ -56335,8 +56337,10 @@
           "footnoteDefs": 28,
           "bytes": 26705,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "es": {
           "path": "es/Lifestyle/transportation-system.md",
@@ -56351,8 +56355,10 @@
           "footnoteDefs": 28,
           "bytes": 29608,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "fr": {
           "path": "fr/Lifestyle/transportation-system.md",
@@ -56367,8 +56373,10 @@
           "footnoteDefs": 28,
           "bytes": 29162,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "vi": {
           "path": "vi/Lifestyle/transportation-system.md",
@@ -56385,8 +56393,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 3,
+          "diffSummary": "+66 -0"
         },
         "id": {
           "path": "id/Lifestyle/transportation-system.md",
@@ -56401,8 +56409,10 @@
           "footnoteDefs": 28,
           "bytes": 27994,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "pt": {
           "path": "pt/Lifestyle/transportation-system.md",
@@ -56417,8 +56427,10 @@
           "footnoteDefs": 28,
           "bytes": 26276,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "hi": {
           "path": "hi/Lifestyle/transportation-system.md",
@@ -56435,8 +56447,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 3,
+          "diffSummary": "+66 -0"
         },
         "ar": {
           "path": "ar/Lifestyle/transportation-system.md",
@@ -56451,8 +56463,10 @@
           "footnoteDefs": 28,
           "bytes": 38575,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "ru": {
           "path": "ru/Lifestyle/transportation-system.md",
@@ -56467,8 +56481,10 @@
           "footnoteDefs": 28,
           "bytes": 43438,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+59 -0"
         },
         "de": {
           "path": "de/Lifestyle/transportation-system.md",
@@ -56485,8 +56501,8 @@
           "armorResidue": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 3,
+          "diffSummary": "+66 -0"
         }
       }
     },
@@ -95952,8 +95968,8 @@
           "sourceContentHash": "sha256:5616eb944eda27e1",
           "sourceBodyHash": "sha256:9f12a58ad47b2325",
           "translatedAt": "2026-12-02T11:52:01.506731+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 19182,
@@ -119508,8 +119524,8 @@
           "sourceContentHash": "sha256:f8714fa7aaa92375",
           "sourceBodyHash": "sha256:a256bcff3da876ac",
           "translatedAt": "2026-12-02T11:29:03.003738+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 21304,
@@ -122778,8 +122794,8 @@
           "sourceContentHash": "sha256:11fc2d2ddbeac051",
           "sourceBodyHash": "sha256:ecc6d9a502536bda",
           "translatedAt": "2026-12-02T12:56:56.326339+00:00",
-          "translationLastCommit": "d9fb4ef6",
-          "translationLastModified": "2026-10-10T23:28:21+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 28535,
@@ -132068,20 +132084,18 @@
         "ar": {
           "path": "ar/People/zhu-zong-qing.md",
           "translatedFrom": "People/朱宗慶.md",
-          "sourceCommitSha": "afc244ca1",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:0eba5bba0f89e085",
           "sourceBodyHash": "sha256:7f55711687ee2aed",
-          "translatedAt": "2026-10-15T12:43:06+08:00",
+          "translatedAt": "2026-12-02T13:00:42.180209+00:00",
           "translationLastCommit": "169e61a8",
           "translationLastModified": "2026-10-15T15:56:08+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 21986,
+          "bytes": 22435,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/zhu-zong-qing.md",
@@ -132106,8 +132120,8 @@
           "sourceContentHash": "sha256:0eba5bba0f89e085",
           "sourceBodyHash": "sha256:7f55711687ee2aed",
           "translatedAt": "2026-12-02T12:19:00.990857+00:00",
-          "translationLastCommit": "8c9642ac",
-          "translationLastModified": "2026-10-15T16:26:13+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 17182,
@@ -133538,8 +133552,8 @@
           "sourceContentHash": "sha256:f58a33f97c50539d",
           "sourceBodyHash": "sha256:21b9be483a88d65c",
           "translatedAt": "2026-12-02T12:34:05.627746+00:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 35970,
@@ -139996,20 +140010,18 @@
         "hi": {
           "path": "hi/People/wang-kuan-hung.md",
           "translatedFrom": "People/王冠閎.md",
-          "sourceCommitSha": "6f925b92c",
+          "sourceCommitSha": "19ed30a279",
           "sourceContentHash": "sha256:cb82e7bd7932045a",
           "sourceBodyHash": "sha256:4135aa79157a28a5",
-          "translatedAt": "2026-10-14T04:51:46+08:00",
+          "translatedAt": "2026-12-02T13:00:30.395600+00:00",
           "translationLastCommit": "14cf248a",
           "translationLastModified": "2026-10-14T06:39:32+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 27352,
+          "bytes": 27757,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/wang-kuan-hung.md",
@@ -142720,8 +142732,8 @@
           "sourceContentHash": "sha256:01f29f97ef180820",
           "sourceBodyHash": "sha256:85e505009fb05c24",
           "translatedAt": "2026-12-02T12:23:30.314979+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 39501,
@@ -148212,8 +148224,8 @@
           "sourceContentHash": "sha256:3b0bbef1a2a8fb6f",
           "sourceBodyHash": "sha256:89629de55a5721c1",
           "translatedAt": "2026-12-02T12:36:57.422457+00:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 32790,
@@ -148610,20 +148622,18 @@
         "ru": {
           "path": "ru/People/zhuge-si-lang-comic.md",
           "translatedFrom": "People/諸葛四郎.md",
-          "sourceCommitSha": "67c4c72fc",
-          "sourceContentHash": "sha256:b2501899e99db9e7",
-          "sourceBodyHash": "sha256:1b666fa0ae47a4ce",
-          "translatedAt": "2026-11-04T15:34:29.107014+00:00",
+          "sourceCommitSha": "e582c201f0",
+          "sourceContentHash": "sha256:a809dd8f915cb127",
+          "sourceBodyHash": "sha256:60ed544cd359bcc3",
+          "translatedAt": "2026-12-02T13:01:35.015743+00:00",
           "translationLastCommit": "5deb22b7",
           "translationLastModified": "2026-11-05T00:40:34+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 27824,
+          "bytes": 28629,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "de": {
           "path": "de/People/zhuge-si-lang-comic.md",
@@ -148632,8 +148642,8 @@
           "sourceContentHash": "sha256:a809dd8f915cb127",
           "sourceBodyHash": "sha256:60ed544cd359bcc3",
           "translatedAt": "2026-12-02T12:07:35.576751+00:00",
-          "translationLastCommit": "a7176040",
-          "translationLastModified": "2026-11-05T00:11:01+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 17530,
@@ -158430,8 +158440,8 @@
           "sourceContentHash": "sha256:be170ef9f4f5cc61",
           "sourceBodyHash": "sha256:d6a7dab1ca8fcb0c",
           "translatedAt": "2026-12-02T12:47:20.440990+00:00",
-          "translationLastCommit": "7301eca5",
-          "translationLastModified": "2026-11-05T08:08:03+08:00",
+          "translationLastCommit": "b9aea92c",
+          "translationLastModified": "2026-12-02T21:00:02+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 33109,
