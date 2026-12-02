@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-03",
   "generator": "scripts/tools/article-census.py",
-  "head": "d58246f3d",
+  "head": "a1d090078",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1195,
+  "n": 1198,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -20,12 +20,12 @@
   },
   "health_profile": "file:scripts/tools/.health-sweep.json",
   "git_available": true,
-  "curation_dates_available": true,
+  "curation_dates_available": false,
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-02",
-      "end": "2026-11-30",
+      "start": "2026-11-04",
+      "end": "2026-12-02",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,34 +38,34 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 3, "C": 883, "D": 243 },
-  "curation_counts": { "none": 141, "incubating": 1052, "verified": 2 },
-  "curation_reason_counts": { "none": 372, "unverified": 568, "thin": 112 },
-  "cover_counts": { "local": 312, "none": 883 },
-  "c_subtypes": { "C3": 777, "C2": 100, "C1": 6 },
+  "tier_counts": { "A": 5, "B": 0, "C": 885, "D": 243 },
+  "curation_counts": { "none": 141, "incubating": 1054, "verified": 3 },
+  "curation_reason_counts": { "none": 374, "unverified": 568, "thin": 112 },
+  "cover_counts": { "local": 313, "none": 885 },
+  "c_subtypes": { "C3": 778, "C2": 101, "C1": 6 },
   "distribution": {
     "all": {
-      "n": 1186,
+      "n": 1189,
       "cjk": {
-        "p5": 1258,
+        "p5": 1257,
         "p10": 1496,
         "p25": 2020,
         "p33": 2392,
-        "p50": 3114,
-        "p75": 4625,
+        "p50": 3110,
+        "p75": 4624,
         "p90": 6043,
-        "n": 1186,
-        "mean": 3547.5
+        "n": 1189,
+        "mean": 3544.6
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 0,
+        "p10": 1,
         "p25": 7,
         "p33": 9,
         "p50": 11,
         "p75": 20,
         "p90": 36,
-        "n": 1186,
+        "n": 1189,
         "mean": 15.9
       }
     },
@@ -80,7 +80,7 @@
         "p75": 6082,
         "p90": 7355,
         "n": 408,
-        "mean": 4791.3
+        "mean": 4793.2
       },
       "fn_defs": {
         "p5": 5,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 610,
+      "n": 613,
       "cjk": {
         "p5": 1214,
-        "p10": 1364,
+        "p10": 1363,
         "p25": 1798,
         "p33": 1998,
         "p50": 2657,
-        "p75": 3765,
+        "p75": 3760,
         "p90": 4704,
-        "n": 610,
-        "mean": 2903.4
+        "n": 613,
+        "mean": 2900.2
       },
       "fn_defs": {
         "p5": 0,
@@ -115,58 +115,58 @@
         "p50": 10,
         "p75": 14,
         "p90": 20,
-        "n": 610,
+        "n": 613,
         "mean": 10.9
       }
     },
     "incubating": {
-      "n": 1052,
+      "n": 1054,
       "cjk": {
-        "p5": 1247,
+        "p5": 1245,
         "p10": 1457,
-        "p25": 1962,
-        "p33": 2316,
-        "p50": 3114,
-        "p75": 4626,
-        "p90": 6062,
-        "n": 1052,
-        "mean": 3540.1
+        "p25": 1957,
+        "p33": 2315,
+        "p50": 3102,
+        "p75": 4625,
+        "p90": 6046,
+        "n": 1054,
+        "mean": 3534.0
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 0,
+        "p10": 1,
         "p25": 7,
         "p33": 9,
         "p50": 12,
         "p75": 20,
         "p90": 36,
-        "n": 1052,
-        "mean": 16.1
+        "n": 1054,
+        "mean": 16.0
       }
     },
     "recent_45d": {
-      "n": 63,
+      "n": 58,
       "cjk": {
         "p5": 999,
         "p10": 1091,
-        "p25": 1297,
-        "p33": 1486,
-        "p50": 1907,
-        "p75": 2487,
+        "p25": 1245,
+        "p33": 1331,
+        "p50": 1816,
+        "p75": 2535,
         "p90": 4652,
-        "n": 63,
-        "mean": 2481.0
+        "n": 58,
+        "mean": 2507.9
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
-        "p25": 2,
+        "p25": 1,
         "p33": 2,
-        "p50": 3,
-        "p75": 10,
+        "p50": 4,
+        "p75": 11,
         "p90": 24,
-        "n": 63,
-        "mean": 12.6
+        "n": 58,
+        "mean": 13.6
       }
     }
   },
@@ -228,41 +228,7 @@
         "fn": 8
       }
     ],
-    "B": [
-      {
-        "path": "knowledge/Art/馬祖國際藝術島.md",
-        "title": "馬祖國際藝術島：一座沒有展館的美術館，把整座列島借來當展場",
-        "category": "Art",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 48、字數 7798",
-        "cover": "local",
-        "cjk": 7798,
-        "fn": 48
-      },
-      {
-        "path": "knowledge/Nature/台灣黑熊.md",
-        "title": "台灣黑熊",
-        "category": "Nature",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "標記於 2026-08-23 之後走過 FACTCHECK 2026-09-21；腳註 11、字數 5413",
-        "cover": "local",
-        "cjk": 5413,
-        "fn": 11
-      },
-      {
-        "path": "knowledge/People/楊維哲.md",
-        "title": "楊維哲：數學教授先把台語課開出來，爭論才跟上來",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-11-10；腳註 37、字數 5989",
-        "cover": "local",
-        "cjk": 5989,
-        "fn": 37
-      }
-    ],
+    "B": [],
     "D": [
       {
         "path": "knowledge/People/陳樹菊.md",
@@ -274,17 +240,6 @@
         "cover": "none",
         "cjk": 1504,
         "fn": 13
-      },
-      {
-        "path": "knowledge/People/魏哲家.md",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1322,
-        "fn": 5
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -633,10 +588,10 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2211、腳註 0、零媒體、段落 23 段／中位 19 字",
+        "reason": "3 軸弱：字數 2088、零媒體、段落 25 段／中位 21 字",
         "cover": "none",
-        "cjk": 2211,
-        "fn": 0
+        "cjk": 2088,
+        "fn": 9
       },
       {
         "path": "knowledge/Economy/台灣企業：中鋼.md",
@@ -677,10 +632,10 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2171、腳註 0、零媒體、段落 43 段／中位 38 字",
+        "reason": "4 軸弱：字數 2093、腳註 5、零媒體、段落 43 段／中位 38 字",
         "cover": "none",
-        "cjk": 2171,
-        "fn": 0
+        "cjk": 2093,
+        "fn": 5
       },
       {
         "path": "knowledge/Economy/台灣企業：日月光半導體.md",
@@ -688,10 +643,10 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2124、腳註 0、零媒體、段落 34 段／中位 44 字",
+        "reason": "4 軸弱：字數 2071、腳註 5、零媒體、段落 34 段／中位 44 字",
         "cover": "none",
-        "cjk": 2124,
-        "fn": 0
+        "cjk": 2071,
+        "fn": 5
       },
       {
         "path": "knowledge/Economy/台灣企業：玉山金控.md",
@@ -809,10 +764,10 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 0、零媒體、段落 57 段／中位 39 字",
+        "reason": "3 軸弱：腳註 4、零媒體、段落 57 段／中位 39 字",
         "cover": "none",
-        "cjk": 2646,
-        "fn": 0
+        "cjk": 2561,
+        "fn": 4
       },
       {
         "path": "knowledge/Economy/天然氣.md",
@@ -1329,17 +1284,6 @@
         "reason": "3 軸弱：字數 2020、腳註 0、零媒體",
         "cover": "none",
         "cjk": 2020,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/Lifestyle/台灣捷運發展史.md",
-        "title": "台灣捷運發展史：一部用血與錢寫成的城市進化論",
-        "category": "Lifestyle",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 0、零媒體、段落 69 段／中位 54 字",
-        "cover": "none",
-        "cjk": 5364,
         "fn": 0
       },
       {
@@ -2465,6 +2409,17 @@
         "fn": 0
       },
       {
+        "path": "knowledge/People/魏哲家.md",
+        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
+        "cover": "none",
+        "cjk": 1322,
+        "fn": 5
+      },
+      {
         "path": "knowledge/People/魏德聖.md",
         "title": "魏德聖：永康1969，《海角七號》破億票房到威尼斯主競賽的台灣史詩導演",
         "category": "People",
@@ -2550,6 +2505,17 @@
         "reason": "3 軸弱：字數 2042、腳註 7、零媒體",
         "cover": "none",
         "cjk": 2042,
+        "fn": 7
+      },
+      {
+        "path": "knowledge/Politics/2026 台北市長選舉.md",
+        "title": "2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%",
+        "category": "Politics",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "4 軸弱：字數 1140、腳註 7、零媒體、段落 25 段／中位 40 字",
+        "cover": "none",
+        "cjk": 1140,
         "fn": 7
       },
       {
@@ -3000,6 +2966,7 @@
     "knowledge/History/美援.md",
     "knowledge/History/蓬萊米.md",
     "knowledge/Lifestyle/中華民國台灣護照.md",
+    "knowledge/Lifestyle/八仙海岸.md",
     "knowledge/Lifestyle/台灣進屋脫鞋.md",
     "knowledge/Lifestyle/吉祥物.md",
     "knowledge/Lifestyle/小綠人.md",
@@ -3050,11 +3017,12 @@
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Society/太陽花學運.md",
     "knowledge/People/徐巧芯.md",
-    "knowledge/People/傅崐萁.md",
-    "knowledge/People/陳樹菊.md",
-    "knowledge/People/三毛.md",
     "knowledge/People/施明德.md",
-    "knowledge/People/魏哲家.md",
+    "knowledge/People/傅崐萁.md",
+    "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
+    "knowledge/People/陳樹菊.md",
+    "knowledge/People/陳菊.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3393,7 +3361,6 @@
     "knowledge/Lifestyle/分級醫療.md",
     "knowledge/Lifestyle/台北橋機車瀑布.md",
     "knowledge/Lifestyle/台灣YouBike文化與城市微交通革命.md",
-    "knowledge/Lifestyle/台灣交通系統.md",
     "knowledge/Lifestyle/台灣便利商店文化.md",
     "knowledge/Lifestyle/台灣公園與日常休閒.md",
     "knowledge/Lifestyle/台灣回收與資源循環文化.md",
@@ -3418,6 +3385,7 @@
     "knowledge/Lifestyle/溫泉文化.md",
     "knowledge/Lifestyle/糖尿病.md",
     "knowledge/Lifestyle/自付差額特材.md",
+    "knowledge/Lifestyle/臺北市立兒童新樂園.md",
     "knowledge/Lifestyle/護理人力與三班護病比.md",
     "knowledge/Lifestyle/遊覽車.md",
     "knowledge/Lifestyle/醫療滿意度.md",
@@ -3483,6 +3451,7 @@
     "knowledge/People/Hello-Nico.md",
     "knowledge/People/Ray.md",
     "knowledge/People/VH.md",
+    "knowledge/People/三毛.md",
     "knowledge/People/伍佰.md",
     "knowledge/People/何飛鵬.md",
     "knowledge/People/侯孝賢.md",
@@ -3581,7 +3550,6 @@
     "knowledge/People/波特王.md",
     "knowledge/People/王冠閎.md",
     "knowledge/People/王大閎.md",
-    "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
     "knowledge/People/王小棣.md",
     "knowledge/People/王建民.md",
     "knowledge/People/王永慶.md",
@@ -3661,11 +3629,11 @@
     "knowledge/People/陳水扁.md",
     "knowledge/People/陳澄波.md",
     "knowledge/People/陳玉勳.md",
-    "knowledge/People/陳菊.md",
     "knowledge/People/陽岱鋼.md",
     "knowledge/People/韓國瑜.md",
     "knowledge/People/馬偕.md",
     "knowledge/People/高俊明.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/People/魏如萱.md",
     "knowledge/People/魏德聖.md",
     "knowledge/People/魚條.md",
@@ -3673,7 +3641,6 @@
     "knowledge/People/黃光雄.md",
     "knowledge/People/黃國珍.md",
     "knowledge/People/黃土水.md",
-    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
     "knowledge/People/黃少雍.md",
     "knowledge/People/黃春明.md",
     "knowledge/People/黃氏兄弟.md",
@@ -3683,6 +3650,7 @@
     "knowledge/People/黑貓老師.md",
     "knowledge/People/龍應台.md",
     "knowledge/Politics/2026 九合一選舉.md",
+    "knowledge/Politics/2026 台北市長選舉.md",
     "knowledge/Politics/309本里長帳簿.md",
     "knowledge/Politics/中央政府總預算.md",
     "knowledge/Politics/中選會制度.md",
@@ -3911,7 +3879,7 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 20,
+      "m": 21,
       "d": 17,
       "f": 0
     },
@@ -6271,7 +6239,7 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 0,
+      "m": 1,
       "d": 0,
       "f": 0
     },
@@ -9275,6 +9243,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Lifestyle/八仙海岸.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 0,
+      "ir": 1,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Lifestyle/六福村.md": {
       "c": "local",
       "cr": true,
@@ -9316,13 +9294,13 @@
       "f": 0
     },
     "knowledge/Lifestyle/台灣交通系統.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Lifestyle/台灣便利商店文化.md": {
@@ -9381,7 +9359,7 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 0,
+      "m": 1,
       "d": 0,
       "f": 0
     },
@@ -9713,6 +9691,16 @@
       "ir": 0,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/Lifestyle/臺北市立兒童新樂園.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Lifestyle/護理人力與三班護病比.md": {
@@ -10301,7 +10289,7 @@
       "i": 0,
       "il": 0,
       "ir": 0,
-      "m": 0,
+      "m": 1,
       "d": 0,
       "f": 0
     },
@@ -13595,6 +13583,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Politics/2026 台北市長選舉.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Politics/309本里長帳簿.md": {
       "c": "none",
       "cr": false,
@@ -15128,12 +15126,12 @@
     "knowledge/Technology/Computex.md": {
       "c": "local",
       "cr": true,
-      "i": 4,
-      "il": 4,
+      "i": 8,
+      "il": 8,
       "ir": 0,
-      "m": 0,
-      "d": 0,
-      "f": 2
+      "m": 4,
+      "d": 3,
+      "f": 3
     },
     "knowledge/Technology/Facebook.md": {
       "c": "none",
@@ -15201,7 +15199,7 @@
       "i": 11,
       "il": 11,
       "ir": 0,
-      "m": 3,
+      "m": 4,
       "d": 3,
       "f": 0
     },

@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-11-29T22:07:17.302Z",
-  "totalArticles": 1195,
+  "lastUpdated": "2026-12-02T18:38:31.371Z",
+  "totalArticles": 1198,
   "contributors": 81,
-  "stars": 1255,
-  "forks": 191,
-  "articlesLast7Days": 85,
-  "articlesLast30Days": 175,
+  "stars": 1260,
+  "forks": 192,
+  "articlesLast7Days": 121,
+  "articlesLast30Days": 212,
   "humanReviewedPercent": 16.4,
   "curation": {
-    "verified": 2,
-    "incubating": 1052,
+    "verified": 3,
+    "incubating": 1054,
     "unmarked": 141
   },
-  "featuredPercent": 15,
-  "avgRevision": 7.8,
+  "featuredPercent": 14.9,
+  "avgRevision": 7.9,
   "languageCoverage": {
-    "zh-TW": 1195,
-    "en": 1195,
+    "zh-TW": 1198,
+    "en": 1197,
     "ja": 1195,
     "ko": 1195,
     "es": 1195,
@@ -24,14 +24,14 @@
     "vi": 1195,
     "id": 1195,
     "pt": 1195,
-    "hi": 1194,
+    "hi": 1195,
     "ar": 1195,
-    "ru": 1194,
+    "ru": 1195,
     "de": 1195
   },
   "bodyInternalLinks": {
-    "zero_count": 993,
-    "total": 1195,
+    "zero_count": 995,
+    "total": 1198,
     "median": 0,
     "p25": 0
   }
