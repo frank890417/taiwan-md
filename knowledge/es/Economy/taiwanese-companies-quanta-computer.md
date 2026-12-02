@@ -1,16 +1,16 @@
 ---
 title: 'Empresas de Taiwán: Quanta Computer'
-description: 'Un incendio en 1987 hizo que Lin Pai-li renunciara a Compal Electronics; al año siguiente fundó Quanta en Shilin, Taipéi. Tras 36 años, es el mayor fabricante de portátiles del mundo con ingresos de NT$1,08 billones en 2023.'
+description: 'Un incendio en una fábrica en 1987 llevó a Barry Lam a renunciar a Kinpo Electronics; al año siguiente fundó Quanta en Shilin, Taipéi, con un capital de 30 millones; 36 años después, la empresa se convirtió en el mayor fabricante ODM de portátiles del mundo, con ingresos de NT$1,08 billones en 2023, produciendo uno de cada tres portátiles a nivel global. Con la llegada de la era de la IA, Quanta se transformó nuevamente, convirtiéndose en el socio de ensamblaje de servidores más importante de NVIDIA.'
 date: 2026-03-21
 category: 'Economy'
 tags:
   [
     'Economía',
-    'Empresa',
-    'Fabricación electrónica',
+    'Empresas',
+    'Fabricación electrónica por contrato',
     'ODM',
-    'IA y la nube',
-    'Ordenadores portátiles',
+    'Nube de IA',
+    'Portátiles',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
@@ -20,164 +20,169 @@ lastVerified: 2026-03-21
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：廣達電腦.md'
-sourceCommitSha: 'dba1a13f6'
-sourceContentHash: 'sha256:917f1503c2ff61d8'
-sourceBodyHash: 'sha256:8336e4cef45a1444'
-translatedAt: '2026-10-15T20:17:56+08:00'
+sourceCommitSha: 'a14b69e3c2'
+sourceContentHash: 'sha256:ad8cd6f372ac1b76'
+sourceBodyHash: 'sha256:03ed3d94843d83f1'
+translatedAt: '2026-12-02T14:53:17+08:00'
 ---
 
-> **Resumen en 30 segundos:** Un incendio en una fábrica en 1987 provocó que Lin Pai-li (林百里) renunciara a Compal Electronics.
-> En 1988, alquiló un edificio de dos plantas en Shilin, Taipéi, y fundó Quanta con un capital de NT$30 millones.
-> 36 años después, Quanta se ha convertido en el mayor fabricante de portátiles del mundo; en 2023 sus ingresos alcanzaron los NT$1,08 billones, y uno de cada tres portátiles del planeta es fabricado por ellos. Con la llegada de la era de la IA, Quanta ha vuelto a transformarse para convertirse en el socio de ensamblaje de servidores más importante de NVIDIA.
+> **Resumen en 30 segundos:** Un incendio en una fábrica en 1987 llevó a Barry Lam a renunciar a Kinpo Electronics.
+> En 1988 alquiló dos plantas en Shilin, Taipéi, y con un capital de 30 millones fundó Quanta.
+> 36 años después, Quanta se convirtió en el mayor fabricante ODM de portátiles del mundo, con ingresos de NT$1,08 billones en 2023,
+> produciendo uno de cada tres portátiles a nivel global. Con la llegada de la era de la IA, Quanta se transformó nuevamente,
+> convirtiéndose en el socio de ensamblaje de servidores más importante de NVIDIA.
 
-## Una vida cambiada por un incendio
+## Un incendio que cambió una vida
 
 En 1987, un gran incendio en la fábrica de Compal Electronics en Pingzhen dio origen a otra leyenda de la industria tecnológica de Taiwán.
 
-Lin Pai-li, que entonces tenía 39 años, era el director general de Compal Electronics. Tras el incendio, decidió dimitir para asumir su responsabilidad. Muchos pensaron que fue una decisión errónea: Lin ya llevaba 15 años en Compal (la empresa matriz de Compal Electronics) y había ascendido de ingeniero a director general. ¿Por qué arriesgar su carrera por un accidente?
+En ese momento, Barry Lam, de 39 años, era gerente general de Compal Electronics. Tras el incendio, decidió renunciar para asumir la responsabilidad. Esta decisión hizo que muchas personas pensaran que no valía la pena: Barry Lam ya llevaba 15 años trabajando en Kinpo Electronics (empresa matriz de Compal), habiendo ascendido de ingeniero a gerente general, ¿por qué arruinar su carrera por un accidente?[^5]
 
-Pero Lin tenía un objetivo claro: quería dedicarse a lo que realmente le apasionaba: el diseño de ordenadores portátiles.
+Pero Barry Lam tenía una idea en mente: quería hacer lo que realmente deseaba: diseñar computadoras portátiles.
 
-En mayo de 1988, Lin Pai-li y su viejo amigo Liang Ci-zhen alquilaron un edificio de dos plantas cerca de la estación de Jiatan, en Shilin, Taipéi. Junto a un grupo de colaboradores que habían dejado empresas como Compal, Inventec y Wang's Computer, fundaron "Quanta Computer". El capital inicial era de solo NT$30 millones y el objetivo era único: fabricar los mejores ordenadores portátiles.
+En mayo de 1988, Barry Lam y su viejo amigo Liang Chi-chen alquilaron dos plantas cerca de Jiantan en Shilin, Taipéi, y junto con una quincena de socios que saltaron desde Kinpo, Inventec y Wang Laboratories, fundaron «Quanta Computer». El capital inicial era de solo 30 millones, con un único objetivo: fabricar las mejores computadoras portátiles.[^4]
 
-En aquella época, los portátiles eran artículos de lujo con precios de cientos de miles de dólares que la gente común no podía permitirse. Sin embargo, Lin creía que, con el avance tecnológico, los portátiles acabarían siendo universales.
+En aquella época, las computadoras portátiles seguían siendo artículos de lujo, con precios de cientos de miles de dólares, inalcanzables para la gente común. Pero Barry Lam creía que, con el avance tecnológico, los portátiles terminarían por popularizarse.
 
-## Del ensamblaje al diseño: La innovación del modelo ODM
+## De la fabricación por contrato al diseño: la innovación del modelo ODM
 
-Quanta no es solo una "fábrica de ensamblaje", sino una empresa "ODM" (_Original Design Manufacturer_, fabricante de diseño original). ¿Cuál es la diferencia?
+Quanta no es solo una «fábrica por contrato», sino una «fábrica ODM» (Original Design Manufacturer, fabricante de diseño original). ¿Cuál es la diferencia?
 
-**OEM (Fabricante de equipo original):** La marca te da los planos y tú los fabricas.
-**ODM (Fabricante de diseño original):** Tú diseñas el producto y la marca lo elige para ponerle su logotipo.
+**Fabricación por contrato (OEM):** La marca te da los planos de diseño, tú los sigues
+**ODM:** Tú diseñas el producto, la marca lo elige y lo produce bajo su etiqueta
 
-Este modelo fue innovador en la década de 1990. Tradicionalmente, grandes empresas como IBM o HP tenían sus propios departamentos de diseño y fabricación. Pero Lin sostenía que la "división especializada del trabajo" sería la tendencia: las marcas se centrarían en el marketing y los canales de venta, mientras que la tecnología y la fabricación quedarían en manos de fabricantes ODM especializados.
+Este modelo era innovador en los años 90. Tradicionalmente, grandes empresas como IBM o HP tenían sus propios departamentos de diseño y fabricación. Pero Barry Lam pensaba que la «especialización profesional» sería la tendencia del futuro: las marcas se centrarían en marketing y canales, mientras la tecnología y la fabricación quedarían en manos de fábricas ODM profesionales.
 
-En 1999, Quanta recibió un pedido que cambiaría su destino: el Apple iBook.
+En 1999, Quanta obtuvo un pedido que cambió su destino: el Apple iBook.
 
-Era el primer portátil con diseño translúcido y colorido, con una estética vanguardista y una tecnología compleja. Muchos fabricantes ODM pensaron que era demasiado difícil y arriesgado, pero solo Quanta se atrevió a aceptarlo. El juicio de Lin fue: si podemos fabricar un producto que cumpla los estándares de Apple, cualquier otro cliente será pan comido.
+Era el primer portátil semitransparente y colorido, con un diseño vanguardista y técnicamente complejo. En ese momento, muchas fábricas ODM consideraban que era demasiado difícil y arriesgado; solo Quanta se atrevió a aceptarlo. El juicio de Barry Lam fue: si lográbamos fabricar un producto con los estándares de Apple, ningún otro cliente supondría un problema.
 
-El resultado demostró que tenía razón. El iBook fue un éxito rotundo y Quanta se convirtió en socio a largo plazo de Apple, fabricando productos icónicos como el PowerBook G4, el MacBook Air y el MacBook Pro.
+El resultado le dio la razón. El iBook fue un gran éxito, y Quanta se convirtió así en socio a largo plazo de Apple, fabricando luego el PowerBook G4, el MacBook Air, el MacBook Pro y otros productos icónicos.
 
-## Número uno mundial: Los números hablan
+## El número uno global: las cifras hablan
 
-**Mercado mundial de ODM de portátiles en 2024:**
+**Mercado global ODM de portátiles 2024:**
 
-1. Quanta: aprox. 30% de cuota de mercado
-2. Compal: aprox. 25%
-3. Pegatron: aprox. 20%
-4. Wistron: aprox. 15%
-5. Otros: 10%
+1. Quanta: ~30 % de cuota
+2. Compal: ~25 %
+3. Pegatron: ~20 %
+4. Wistron: ~15 %
+5. Otros: 10 %
 
 **Datos básicos de Quanta:**
 
-- Ingresos en 2023: NT$1,08 billones (una disminución anual del 15,3%)
-- Empleados en todo el mundo: aprox. 90.000
-- Volumen de envíos anuales: entre 45 y 47 millones de portátiles
-- Principales clientes: Apple, HP, Dell, Lenovo, Google, NVIDIA
+- Ingresos 2023: NT$1,08 billones (caída interanual del 15,3 %)[^1]
+- Empleados globales: ~90 000
+- Envíos anuales: 45-47 millones de portátiles
+- Clientes principales: Apple, HP, Dell, Lenovo, Google, NVIDIA
 
-**Comparativa con otros gigantes tecnológicos de Taiwán:**
+**Comparación con otros gigantes tecnológicos de Taiwán:**
 
-- TSMC: ingresos en 2023 de NT$2,17 billones (fabricación de semiconductores)
-- Foxconn: ingresos en 2023 de NT$6,26 billones (ensamblaje electrónico)
-- Quanta: ingresos en 2023 de NT$1,08 billones (ODM de portátiles)
+- TSMC: ingresos 2023 NT$2,17 billones (fundición de obleas)
+- Foxconn: ingresos 2023 NT$6,26 billones (fabricación electrónica por contrato)
+- Quanta: ingresos 2023 NT$1,08 billones (ODM de portátiles)
 
-Aunque no es la más grande en términos absolutos, Quanta es el rey indiscutible en el sector de los ordenadores portátiles.
+Aunque Quanta no es la mayor, en el ámbito de los portátiles es el rey indiscutible.
 
 ## La tecnología oculta tras el MacBook
 
-¿Por qué Apple elige a Quanta? Porque Quanta puede resolver problemas técnicos que otros no pueden.
+¿Por qué elige Apple a Quanta? Porque Quanta resuelve problemas técnicos que otros no pueden.
 
-**El desafío del MacBook Air:**
-En 2008, Steve Jobs exigió crear "el portátil más delgado del mundo". Los ingenieros pensaron que era imposible: ¿cómo meter la CPU, la memoria, la batería y el sistema de refrigeración en un espacio tan reducido?
+**El reto del MacBook Air:**
+En 2008, Steve Jobs exigió fabricar «el portátil más delgado del mundo». Los ingenieros de entonces lo consideraban imposible: en un espacio tan reducido, ¿cómo meter CPU, memoria, batería y módulo de refrigeración?
 
-Los ingenieros de Quanta dedicaron medio año a rediseñar la disposición de todos los componentes internos. Diseñaron la placa base con forma de cuña, reinventaron los conductos de refrigeración e incluso fabricaron tornillos especiales. Finalmente, crearon el MacBook Air con solo 1,9 cm de grosor, dejando atónita a la industria tecnológica.
+Los ingenieros de Quanta emplearon medio año en rediseñar completamente la disposición de todos los componentes internos. Convirtieron la placa base en forma de cuña, rediseñaron la tubería de refrigeración, hasta los tornillos hubo que fabricarlos a medida. Finalmente lograron un grosor de solo 1,9 cm para el MacBook Air,震撼 toda la industria tecnológica.
 
-**El problema térmico del MacBook Pro:**
-Los procesadores de alto rendimiento generan mucho calor, y cómo disiparlo en un chasis delgado ha sido siempre un reto técnico. Quanta desarrolló tecnología de refrigeración líquida, utilizando tubos de calor para llevar el calor de la CPU hacia los bordes del dispositivo para que los ventiladores lo expulsaran. Esta tecnología es hoy un estándar en portátiles de gama alta.
+**El problema de refrigeración del MacBook Pro:**
+Los procesadores de alto rendimiento generan mucho calor; cómo disiparlo en un chasis ligero y delgado siempre fue un punto técnico difícil. Quanta desarrolló la «tecnología de refrigeración líquida», usando heat pipes para llevar el calor de la CPU al borde del chasis y expulsarlo con ventiladores. Esta tecnología se ha convertido hoy en estándar en portátiles de gama alta.
 
 **Diseño de antenas inalámbricas:**
-El cuerpo metálico interfiere con las señales Wi-Fi y Bluetooth. Los ingenieros de Quanta encontraron un "espacio invisible" en la zona de la pantalla para ocultar las antenas donde el metal no las bloqueara. Este diseño ha sido adoptado por toda la industria.
+El chasis metálico afecta las señales Wi-Fi y Bluetooth; los ingenieros de Quanta hallaron un «espacio invisible» en la tapa de la pantalla para esconder las antenas donde el metal no las bloquea. Este diseño lo adopta ahora toda la industria.
 
-## Una transformación espectacular en la era de la IA
+## La espectacular transformación en la era de la IA
 
-El auge de ChatGPT en 2023 desató la fiebre de la IA en todo el mundo. Para Quanta, esto no fue una sorpresa, sino una oportunidad para la que se había preparado durante diez años.
+En 2023, ChatGPT estalló en popularidad, desatando una fiebre global de IA. Pero para Quanta no fue una sorpresa, sino una oportunidad preparada durante diez años.
 
-Ya en 2015, Lin Pai-li propuso el concepto "3C": _Cloud Computing_ (computación en la nube), _Connecting_ (conectividad) y _Client Device_ (dispositivos de cliente). Predijo que los PC evolucionarían hacia la computación en la nube y que Quanta debía posicionarse con antelación.
+Ya en 2015, Barry Lam propuso el concepto «3C»: Cloud Computing (computación en la nube), Connecting (conexión), Client Device (dispositivo cliente). Predijo que la PC evolucionaría hacia la computación en la nube, y Quanta debía adelantarse.
 
-En 2024, el negocio de servidores de Quanta ya representa el 35% de sus ingresos, y dentro de su división de servicios en la nube, los servidores de IA superan el 70%. Actualmente, Quanta es el socio de ensamblaje de servidores GPU más importante de NVIDIA; casi todas las grandes empresas de la nube son clientes de Quanta.
+En 2024, el negocio de servidores de Quanta ya representaba el 35 % de los ingresos, de los cuales los servidores de IA superaban el 70 % del negocio en la nube. Quanta es ahora el socio de ensamblaje de servidores GPU más importante de NVIDIA; prácticamente todas las grandes empresas de la nube son clientes de Quanta.
 
-**¿Qué diferencia a un servidor de IA de uno convencional?**
+**¿En qué se diferencia un servidor de IA de uno convencional?**
 
-- **Mayor consumo energético**: Un servidor de IA puede consumir entre 10 y 20 kW, diez veces más que un servidor normal.
-- **Refrigeración más compleja**: Requiere sistemas de refrigeración líquida en lugar de ventiladores tradicionales.
-- **Ensamblaje más preciso**: Las GPU valen cientos de miles de dólares; un pequeño error supone una pérdida enorme.
-- **Necesidades de personalización**: Cada cliente tiene requisitos distintos según sus algoritmos de IA.
+- **Consumo mayor:** Un servidor de IA puede consumir 10-20 kW, 10 veces más que uno convencional
+- **Refrigeración más compleja:** Requiere sistemas de refrigeración líquida, no valen los ventiladores tradicionales
+- **Ensamblaje más preciso:** Una GPU vale cientos de miles; un pequeño error supone una pérdida enorme
+- **Necesidades de personalización:** Cada cliente tiene distintos requisitos de algoritmos de IA
 
-Estos desafíos técnicos juegan a favor de la ventaja competitiva de Quanta en la fabricación de precisión.
+Estos retos técnicos explotan precisamente las ventajas de Quanta en fabricación de precisión.
 
-## ¿Por qué Quanta sigue liderando?
+## ¿Por qué Quanta logra mantener el liderazgo?
 
 **Profundidad tecnológica:**
-Quanta cuenta con 15.000 investigadores y desarrolladores (I+D), lo que representa el 17% de su plantilla. Tiene centros de I+D en Taoyuan, Shanghái y Silicon Valley, e invierte anualmente entre el 2,5% y el 3% de sus ingresos en investigación.
+Quanta cuenta con 15 000 personas en I+D, el 17 % de la plantilla total. Tiene centros de I+D en Taoyuan, Shanghái y Silicon Valley, con una inversión anual en I+D del 2,5-3 % de los ingresos.
 
-**Fidelidad del cliente:**
-Una característica del modelo ODM es que los clientes no cambian de proveedor fácilmente. Una vez que el diseño está definido, cambiar de proveedor implica rediseñar todo, lo que conlleva altos costes y riesgos. La colaboración de más de 20 años con Apple es el mejor ejemplo.
+**Fidelidad de clientes:**
+La característica del modelo ODM es que «los clientes no cambian fácilmente de proveedor». Una vez fijado el diseño, cambiar de proveedor implica rediseñar, con altos costes y riesgos. La colaboración de más de 20 años con Apple es el mejor ejemplo.
 
 **Calidad de fabricación:**
-El control de la tasa de defectos en Quanta es de los más estrictos de la industria. El estándar de calidad de Apple es de "seis sigma" (99,9997% de rendimiento), y Quanta no solo cumple con ello, sino que busca la mejora continua.
+El control de tasa de defectos de Quanta es de los más estrictos del sector. El estándar de calidad de Apple es «seis sigma» (99,9997 % de buen rendimiento); Quanta no solo lo cumple, sino que sigue mejorando.
 
-**Presencia global:**
-Quanta tiene fábricas en Taiwán, China, Tailandia y México, lo que le permite servir a sus clientes localmente y diversificar los riesgos geopolíticos.
+**Despliegue global:**
+Quanta tiene fábricas en Taiwán, China, Tailandia y México, lo que permite servir a los clientes de cerca y diversificar el riesgo geopolítico.
 
-## Nuevos desafíos
+## Enfrentando nuevos retos
 
-**Declive del mercado de PC:**
-En 2023, los envíos de portátiles de Quanta cayeron un 20%, reflejando la debilidad del mercado general de PC. Aunque los "AI PC" traen nuevas oportunidades, no compensan totalmente el declive de los PC tradicionales.
+**Caída del mercado PC:**
+En 2023, los envíos de portátiles de Quanta cayeron un 20 % interanual, reflejando la debilidad general del mercado PC. Aunque los PC con IA aportan nuevas oportunidades, no pueden compensar del todo el retroceso del PC tradicional.
 
 **Riesgo de concentración de clientes:**
-Los cinco principales clientes de Quanta representan el 75% de sus ingresos. Si un cliente importante reduce sus pedidos o cambia de proveedor, el impacto para Quanta sería masivo. Por ello, la empresa está diversificando activamente hacia el negocio de la IA.
+Los cinco mayores clientes de Quanta representan el 75 % de los ingresos; si un cliente principal recorta pedidos o cambia de proveedor, el impacto es enorme. Por eso Quanta impulsa activamente el negocio de IA para diversificar.
 
-**Guerra tecnológica entre China y EE. UU.:**
-Los principales clientes de Quanta son empresas estadounidenses, pero sus fábricas principales están en China. Encontrar un equilibrio en medio del conflicto entre China y EE. UU. es una prueba para la sabiduría de Lin Pai-li.
+**Guerra tecnológica China-EE. UU.:**
+Los principales clientes de Quanta son empresas estadounidenses, mientras que sus fábricas principales están en China. Cómo hallar el equilibrio en la confrontación sino-estadounidense pone a prueba la sabiduría de Barry Lam.
 
 **Presión de costes:**
-El aumento del precio de las materias primas, el incremento de los costes laborales y normativas ambientales más estrictas están reduciendo los márgenes de beneficio en la industria de la fabricación. Quanta debe aumentar constantemente su nivel de automatización para mantener su competitividad.
+El encarecimiento de materias primas, el alza de costes laborales y normativas ambientales más estrictas comprimen el margen de la fabricación por contrato. Quanta debe elevar constantemente su nivel de automatización para mantener la competitividad.
 
 ## Nuevas oportunidades en la era de la IA
 
-El mercado de servidores de IA está apenas comenzando. Se estima que entre 2024 y 2026, las cuatro grandes empresas de la nube (Amazon, Microsoft, Google y Meta) invertirán 370.000 millones de dólares en infraestructura de IA, lo que equivale a NT$11,6 billones.
+El mercado de servidores de IA apenas comienza. Se estima que en 2024-2025 las cuatro grandes empresas de la nube (Amazon, Microsoft, Google, Meta) invertirán 370 000 millones de dólares en infraestructura de IA, equivalentes a NT$11,6 billones.[^3]
 
-Quanta ocupa una posición privilegiada en esta ola:
+Quanta está en posición ventajosa en esta ola:
 
-- Relación estrecha con NVIDIA.
-- Ventajas en fabricación de precisión y tecnología de refrigeración.
-- Capacidad de fabricación y servicio globalizada.
+- Relación estrecha con NVIDIA
+- Ventajas en fabricación de precisión y tecnología de refrigeración
+- Capacidad global de fabricación y servicio
+- Amplia experiencia en equipos de centros de datos
 
-* Experiencia abundante en equipos para centros de datos.
+Barry Lam prevé que el próximo año los ingresos por servidores de IA tendrán un «crecimiento de tres dígitos», superando el 70 % del negocio en la nube.[^2]
 
-Lin Pai-li estima que los ingresos por servidores de IA tendrán un "crecimiento de tres dígitos" el próximo año, representando más del 70% de su negocio en la nube.
+## ¿Por qué importa Quanta?
 
-## ¿Por qué es importante Quanta?
+La historia de Quanta es un microcosmos de la evolución de Taiwán, de «isla de la fabricación por contrato» a «isla del diseño».
 
-La historia de Quanta es un microcosmos de la evolución de Taiwán: de ser una "isla de ensamblaje" a convertirse en una "isla de diseño".
+**Capacidad de innovación:** Desde el diseño ultradelgado del MacBook Air hasta la refrigeración líquida de servidores de IA, Quanta demuestra que Taiwán no solo sabe fabricar, sino también innovar.
 
-**Capacidad de innovación:** Desde el diseño ultra delgado del MacBook Air hasta la tecnología de refrigeración líquida para servidores de IA, Quanta demuestra que Taiwán no solo sabe fabricar, sino también innovar.
+**Posición en la cadena de suministro:** Quanta es un nodo clave de la cadena de suministro tecnológica global; tanto en la era PC como en la era IA, desempeña un papel insustituible.
 
-**Posición en la cadena de suministro:** Quanta es un nodo crítico en la cadena de suministro tecnológica mundial; desempeña un papel insustituible tanto en la era del PC como en la de la IA.
+**Formación de talento:** Quanta ha formado a innumerables ingenieros y directivos; su movilidad hacia otras empresas impulsa el desarrollo de toda la industria tecnológica taiwanesa.
 
-**Formación de talento:** Quanta ha formado a innumerables ingenieros y gestores que, al moverse hacia otras empresas, impulsan el desarrollo de toda la industria tecnológica taiwanesa.
+**Ejemplo de actualización industrial:** Desde el reemprendimiento tras el incendio hasta la transformación en la era de la IA, Quanta muestra la resiliencia y adaptabilidad de las empresas taiwanesas.
 
-**Modelo de ascenso industrial:** Desde su reinvención tras aquel incendio hasta su transformación en la era de la IA, Quanta ejemplifica la resiliencia y adaptabilidad de las empresas de Taiwán.
+El incendio de 1987 quemó la carrera de Barry Lam en Compal, pero también forjó el futuro de Quanta. 36 años después, este «niño terrible de la tecnología» de 75 años sigue planeando la próxima década.
 
-Aquel incendio de 1987 quemó el futuro profesional de Lin Pai-li en Compal, pero también forjó el futuro de Quanta. 36 años después, este "eterno aprendiz tecnológico" de 75 años sigue preparando el terreno para la próxima década.
-
-En una era donde la IA lo redefine todo, Quanta vuelve a situarse en la vanguardia del cambio. Esta vez, no solo ensamblará ordenadores; ensamblará el futuro.
+En la era en que la IA lo redefine todo, Quanta vuelve a situarse en la vanguardia del cambio. Esta vez, no solo ensambla computadoras, sino que ensambla el futuro.
 
 ---
 
 ## Referencias
 
-- [Los cuatro grandes fabricantes de computadoras de Taiwán ven caer sus ingresos en 2023 - Financial Report Dog](https://statementdog.com/news/3644)
-- [Conferencia de resultados de Quanta / Los ingresos por servidores de IA crecerán a "tres dígitos" el próximo año - Economic Daily News](https://money.udn.com/money/story/5612/8360302)
-- [La cadena de servidores de IA se mantendrá fuerte hasta 2025 - TechNews](https://technews.tw/2024/03/07/ai-server-supply-chain-orders-are-booming/)
-- [Verdad sobre la persona: Lin Pai-li, el hombre más rico de Taiwán que salió de la pobreza - The Epoch Times](https://www.epochtimes.com/b5/24/8/21/n14314930.htm)
-- [Lin Pai-li - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E7%99%BE%E9%87%8C)
+[^1]: [Cuatro grandes fábricas taiwanesas de fabricación por contrato: ingresos 2023 a la baja - 財報狗](https://statementdog.com/news/3644) — 財報狗 recopila el desempeño de ingresos 2023 de las cuatro grandes fábricas taiwanesas de fabricación por contrato, Quanta ingresos NT$1,08 billones, caída interanual del 15,3 %
+
+[^2]: [Conferencia de Quanta / Ingresos de servidores de IA «crecimiento de tres dígitos» el próximo año - 經濟日報](https://money.udn.com/money/story/5612/8360302) — 經濟日報 informa sobre la conferencia de Quanta, Barry Lam prevé crecimiento de tres dígitos en ingresos de servidores de IA
+
+[^3]: [Cadena de servidores de IA próspera hasta 2025 - TechNews 科技新報](https://technews.tw/2024/03/07/ai-server-supply-chain-orders-are-booming/) — TechNews analiza la escala de inversión en infraestructura de IA de las cuatro grandes empresas de la nube y oportunidades para la cadena de suministro de servidores
+
+[^4]: [La verdad del personaje: Barry Lam, desde el barrio pobre hasta el primer rico de Taiwán - 大紀元](https://www.epochtimes.com/b5/24/8/21/n14314930.htm) — 大紀元 reportaje biográfico, registra la trayectoria de Barry Lam tras dejar Kinpo y fundar Quanta con 30 millones
+
+[^5]: [Barry Lam - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E7%99%BE%E9%87%8C) — Entrada de Wikipedia, recoge los 15 años de Barry Lam en Kinpo Electronics y su renuncia tras el incendio de Compal

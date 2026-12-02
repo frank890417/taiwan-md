@@ -1,24 +1,25 @@
 ---
-title: 'Chia Yung-chieh: el experimento taiwanés de convertir repetidamente el capital social de una celebridad en poder de movilización pública'
-description: 'Desde su debut en 2000 en un drama de horario estelar de CTV, pasando por recaudar 68,04 millones de dólares taiwaneses en dos días en 2021 para adquirir 252 unidades de HFNC para hospitales de primera línea, asumir en 2024 como sexta presidenta del Taipei 101, hasta lograr que Alex Honnold escalara a mano desnuda los 508 metros del Taipei 101 en transmisión global el 25 de enero de 2026 — Chia Yung-chieh ha recorrido un camino sin precedentes en Taiwán: convertir una y otra vez el capital social de celebridad en poder de movilización pública transfronteriza, donde cada paso viene acompañado de un volumen equivalente de cuestionamientos, y cada respuesta es una movilización aún mayor.'
+title: 'Chia Yung-chieh: El experimento taiwanés de convertir el capital social de celebridad en capacidad de movilización pública'
+description: 'De presentadora de variedades que debutó en 2000, ha trazado un camino sin precedentes en Taiwán: transformar su capital social como celebridad en una constante capacidad de movilización pública. En 2021, recaudó NT$68.04 millones en dos días para conseguir 252 equipos HFNC para hospitales de primera línea; en 2024, asumió el cargo de sexta presidenta de Taipei 101; y el 25 de enero de 2026, transmitirá globalmente la escalada libre de Alex Honnold por los 508 metros de la torre Taipei 101. Cada paso ha ido acompañado de dudas proporcionales, pero su respuesta siempre es una movilización aún mayor; un ciclo que lleva funcionando veintiséis años.'
 date: 2026-05-02
+category: 'People'
 tags:
   [
     'Chia Yung-chieh',
     'Taipei 101',
     'HFNC',
-    'gobernanza de acciones públicas',
-    'mujeres taiwanesas',
-    'transfronterizo',
-    'movilización pública',
+    'Gobernanza pública',
+    'Mujeres taiwanesas',
+    'Transversalidad',
+    'Movilización pública',
     'Alex Honnold',
   ]
-category: People
 subcategory: '藝術、娛樂與媒體'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/賈永婕-deep-evolve.md'
 sporeLinks:
   - id: 57
     platform: 'threads'
@@ -30,11 +31,11 @@ sporeLinks:
     url: 'https://x.com/taiwandotmd/status/2050601653792047479'
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: People/賈永婕.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'People/賈永婕.md'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:a92f6a6b22257ffa'
 sourceBodyHash: 'sha256:3a5ef98d636f1bfa'
-translatedAt: '2026-05-16T22:35:47Z'
+translatedAt: '2026-12-02T11:10:02.105197+00:00'
 ---
 
 > **Resumen en 30 segundos:** La mayoría de la gente solo conoce una de sus versiones: la presentadora de variedades de los años 2000, la movilizadora civil que en 2021 recaudó 68,04 millones de dólares taiwaneses en dos días para conseguir HFNC para hospitales de primera línea, o la gobernadora de acciones públicas que asumió como sexta presidenta del Taipei 101 en 2024. Solo al conectar estos episodios se revela un camino sin precedentes en Taiwán: usar el «capital social de celebridad» para canjearlo una y otra vez por «poder de movilización pública», y luego convertir ese poder de movilización en un «escaño de gobernanza de acciones públicas». Cada paso viene acompañado de un volumen equivalente de cuestionamientos (madre de la piel cadavérica, uso indebido de recursos públicos, despido impropio de empleados, vanidad superficial, recorrido de exposición estilo funeraria), y su respuesta es siempre la siguiente movilización, aún mayor. Desde el drama de horario estelar de CTV en 2000 hasta lograr que Alex Honnold escalara a mano desnuda los 508 metros del Taipei 101 en transmisión global el 25 de enero de 2026, este ciclo lleva veintiséis años en marcha.

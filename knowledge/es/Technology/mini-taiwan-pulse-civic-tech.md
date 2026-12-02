@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-06-25'
     url: 'https://x.com/taiwandotmd/status/2070173370118000879'
 translatedFrom: 'Technology/mini-taiwan-pulse.md'
-sourceCommitSha: 'f4ae4fb8f'
-sourceContentHash: 'sha256:0128d89b548611d1'
-sourceBodyHash: 'sha256:ce5c6e11aac7eea6'
-translatedAt: '2026-10-21T00:59:06.949563+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:f93c520009732448'
+sourceBodyHash: 'sha256:0f39c814d64280da'
+translatedAt: '2026-12-02T11:00:30.791813+00:00'
 ---
 
 # Mini Taiwan Pulse: Con los ojos de un curador, dibujar Taiwán como un mapa que respira
@@ -92,31 +92,38 @@ El segundo error reside en las palabras «una sola persona», algo que analizare
 Fuente: Registro de proyectos de GitHub de Migu (cronología y estrellas) y contenido de la conferencia sciwork 2026[^2][^3]
 ```
 
-## La misma metodología, del metro al sistema solar
+## El mismo método, del metro al sistema solar
 
-El buque insignia mismo también está creciendo. El _mini-taiwan-pulse_ original tenía tres capas: cielo, océano y tierra. En la versión de su charla, ya es «cinco pulsos en movimiento»: aviones en el cielo, barcos en el mar, trenes en tierra, autobuses en las calles y camiones de basura en la limpieza. Cinco tipos de datos en tiempo real de frecuencias diferentes superpuestos en un mapa que respira. En su presentación dijo que este proyecto fue la primera vez que «evolucionó de un JSON estático a una base de datos espacial y temporal»[^3]. Solo en la capa de calles, dijo que conectó más de 5.700 autobuses de TDX, actualizando su posición cada 30 segundos.
+El proyecto insignia también ha ido creciendo. La versión inicial de mini-taiwan-pulse constaba de tres capas: cielo, océano y tierra. En la versión que presentó durante su charla, ya se trataba de «cinco pulsos en movimiento»: aviones en el cielo, barcos en el océano, trenes en la tierra, autobuses en las calles y camiones de basura en la recogida de residuos; cinco tipos de datos en tiempo real con diferentes frecuencias superpuestos en un mismo mapa que parece respirar. En su presentación, afirmó que este fue el momento en que el proyecto «evolucionó de un JSON estático a una base de datos espacio-temporal»[^3]. Solo en la capa de las calles, mencionó que se conectaron más de 5700 autobuses a través de TDX, con actualizaciones de posición cada 30 segundos.
 
-![DÍA 0 Primer mapa: convertir un CSV en GeoJSON y arrastrarlo a Kepler.gl, sin código aparece el primer mapa de Taiwán](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
+![Mapa del DÍA 0: convertir un CSV en GeoJSON y arrastrarlo a Kepler.gl para obtener el primer mapa de Taiwán sin escribir código](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
 
-_El «DÍA 0» en su charla: convertir un CSV en GeoJSON y arrastrarlo a Kepler.gl, con cero líneas de código se obtuvo el primer mapa de Taiwán, el punto de partida de toda la galaxia. Foto: Migu / sciwork 2026 (uso justo para crítica editorial)._
+_El «DÍA 0» de su charla: convertir un CSV en GeoJSON y arrastrarlo a Kepler.gl para obtener el primer mapa de Taiwán con cero líneas de código; el punto de partida de todo este sistema solar. Foto: Migu / sciwork 2026 (uso legítimo para comentarios editoriales)._
 
-La chispa más temprana de esta galaxia fue su visualización del transporte ferroviario de Taipéi, llamada «Mini Taipéi». Superpuso tres sistemas ferroviarios: el metro, el tren de alta velocidad (Taichung Railway) y el tren de alta velocidad (HSR), en un mapa animado. Los vehículos se mueven según el horario en las vías. Dijo que en ese momento «experimentó el encanto de lo dinámico», con más de trescientos trenes moviéndose simultáneamente en la pantalla[^3]. Un horario estático se convirtió así en la respiración de una ciudad.
+La primera chispa de este sistema solar fue su visualización de las rutas de transporte de Taipéi, llamada «Mini Taipei». Superpuso tres sistemas ferroviarios —el Metro de Taipéi, el Ferrocarril de Administración de Ferrocarriles (TRA) y el Tren de Alta Velocidad (THSR)— en un mapa dinámico donde los vehículos se movían siguiendo sus horarios. Dijo que fue en ese instante cuando pudo «experimentar el encanto de lo dinámico», con más de trescientos trenes moviéndose simultáneamente en la pantalla[^3]. Así, un horario estático se convirtió en el latido de una ciudad.
 
-![Mini Taipéi superpone metro, tren de alta velocidad y HSR en un mapa animado, más de 300 trenes corriendo en las vías según el horario](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
+![Mini Taipei superpone los tres sistemas ferroviarios (Metro, TRA y THSR) en un mapa dinámico, con más de trescientos trenes circulando según sus horarios](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
 
-_Mini Taipéi: metro, tren de alta velocidad y HSR en el mismo cuadro, más de 300 trenes corriendo en las vías según el horario. Dijo que fue la primera vez que «experimentó el encanto de lo dinámico». Foto: Migu / sciwork 2026 (uso justo para crítica editorial)._
+_Mini Taipei: los tres sistemas ferroviarios (Metro, TRA y THSR) en una misma pantalla, con más de trescientos trenes moviéndose según su horario. Dijo que fue la primera vez que «experimentó el encanto de lo dinámico». Foto: Migu / sciwork 2026 (uso legítimo para comentarios editoriales)._
 
-Desde entonces, como si le hubiera dado un gusto, aplicó la misma metodología de «datos a dinámico» a escalas cada vez mayores. Sobre el mar, conectó los puntos en tiempo real AIS de la Administración Portuaria, usando esferas de luz azul verdoso con estelas degradadas de treinta minutos para dibujar la dirección de los barcos en las aguas circundantes de Taiwán.
+```tw-map
+Reproducción de todo un día en un mismo mapa: vuelos y barcos según sus rutas reales, trenes según su horario
+Un día en Taiwán: vuelos, barcos, trenes | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+Rutas de Taipéi: Metro, TRA y THSR en una misma pantalla | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+Fuente: Mini Taiwan Pulse (Migu, código MIT); horarios de TDX del Ministerio de Transporte, señales AIS de barcos, rutas de FlightRadar24
+```
 
-![Buques en las aguas circundantes de Taiwán dibujados con puntos en tiempo real AIS de la Administración Portuaria, esferas de luz azul verdoso con estelas degradadas de treinta minutos](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
+A partir de entonces, como si fuera una obsesión, aplicó este mismo método de «convertir datos en movimiento» a escalas cada vez mayores. En el mar, conectó las posiciones en tiempo real de la señal AIS de la Administración de Puertos para dibujar, mediante esferas de luz azul cian con una estela degradada de treinta minutos, la trayectoria de los barcos en las aguas que rodean Taiwán.
 
-_El pulso del océano: puntos en tiempo real AIS de la Administración Portuaria, esferas de luz azul verdoso con estelas degradadas de treinta minutos, dibujando los barcos en las aguas circundantes de Taiwán. Foto: Migu / sciwork 2026 (uso justo para crítica editorial)._
+![Barcos en las aguas de Taiwán dibujados con posiciones AIS en tiempo real de la Administración de Puertos, usando esferas azul cian con estelas degradadas de treinta minutos](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
 
-Luego llevó la misma metodología más allá de la Tierra. Usando parámetros orbitales TLE públicos para calcular la posición de los satélites, dibujó las trayectorias de los satélites sobrevolando Taiwán y, de paso, lo extendió a todo el sistema solar. En su presentación lo dijo claro: «La misma metodología, siempre que haya datos, puede extenderse infinitamente»[^3]. En ese momento te das cuenta de que lo que le obsesiona es en realidad el acto mismo de «convertir datos en algo visible»; el mapa es solo su forma más temprana.
+_El pulso del océano: posiciones AIS en tiempo real de la Administración de Puertos, esferas azul cian con estelas degradadas de treinta minutos para mostrar el movimiento de los barcos en las aguas de Taiwán. Foto: Migu / sciwork 2026 (uso legítimo para comentarios editoriales)._
 
-![Visualización de órbitas de satélites calculadas con TLE público, la misma metodología se extiende desde la superficie de Taiwán hasta el espacio](/article-images/technology/mini-taiwan-satellite-2026.webp)
+Después, llevó este mismo método más allá de la Tierra. Utilizando parámetros orbitales TLE públicos para calcular la posición de los satélites, dibujó sus trayectorias al pasar sobre Taiwán y, de paso, extendió la visualización a todo el sistema solar. En su presentación lo explicó con total sencillez: «Con el mismo método, siempre que haya datos, se puede extender infinitamente»[^3]. En ese momento te das cuenta de que lo que realmente le fascina es el acto de «convertir los datos en algo visible»; el mapa es solo su forma más temprana.
 
-_La misma metodología llevada más allá de la Tierra: cálculo de órbitas de satélites con TLE público, extendido a todo el sistema solar. Foto: Migu / sciwork 2026 (uso justo para crítica editorial)._
+![Visualización de órbitas satelitales calculadas con TLE públicos; el mismo método se extiende desde la superficie de Taiwán hasta el espacio](/article-images/technology/mini-taiwan-satellite-2026.webp)
+
+_El mismo método llevado fuera de la Tierra: usar TLE públicos para calcular órbitas satelitales y extenderlo a todo el sistema solar. Foto: Migu / sciwork 2026 (uso legítimo para comentarios editoriales)._
 
 ## Superponer islas: las lagunas aparecen solas
 

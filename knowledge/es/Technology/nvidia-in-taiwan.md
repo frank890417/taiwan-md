@@ -27,10 +27,10 @@ image: '/article-images/technology/computex-jensen-huang-2016.webp'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/NVIDIA在台灣.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:533b8db87f48f6de'
-sourceBodyHash: 'sha256:8a6bcaa4a83cff70'
-translatedAt: '2026-11-18T12:24:17.786779+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:6b7167435cce6612'
+sourceBodyHash: 'sha256:fbb78c00e4d22a5b'
+translatedAt: '2026-12-02T10:42:20.212992+00:00'
 ---
 
 # NVIDIA en Taiwán: la empresa más valiosa del mundo no fabrica ni uno solo de sus chips
@@ -256,35 +256,35 @@ Pero lo sugerente fue otra cosa. CNA observó entonces que los medios financiero
 
 > 📝 **Nota curatorial**: Ese silencio revela dónde está realmente el poder. China necesita los chips de NVIDIA. Por eso, aunque Huang dijo algo que Beijing no puede aceptar, los medios continentales eligieron no informarlo ni amplificarlo, por temor a dañar la relación con este “gurú de la IA”. Circula una frase muy extendida: China necesita a NVIDIA, pero NVIDIA no necesita a China[^65]. En esta relación, incluso el enorme mercado del otro lado del estrecho tiene, en cierta medida, el cuello atrapado por la cadena de suministro de una empresa estadounidense. Esa es la posición extraña de esta isla: todo el mundo, incluida la parte que más quiere cambiar su estatus, no puede prescindir de los chips que se fabrican aquí. Pero “el mundo no puede prescindir de ti” y “por eso estás seguro y tienes la última palabra” siguen siendo dos cosas distintas. Este artículo no dicta una conclusión política para Taiwán, pero la tensión misma merece que cada lector la pese por su cuenta.
 
-## Dependencia, no significa control
+## Ser indispensable no significa tener la última palabra
 
-Volviendo a la pared de logotipos con esas 55 empresas.
+Volvamos a esa pared de logotipos de 55 empresas.
 
-Cada nombre en esa pared es real. Son el cuerpo físico de la revolución de la IA terrestre; sin ellos, NVIDIA, valorada en cinco billones de dólares, ni siquiera puede entregar un solo chip. Esta irremplazabilidad es un hecho ingenieril, no una retórica. Taiwán debería estar orgulloso de esto.
+Cada nombre en esa pared es real: son el cuerpo de la revolución de la IA en la superficie terrestre; sin ellas, la NVIDIA de cinco billones de dólares no podría entregar ni un solo chip. Esa irremplazabilidad es un hecho de ingeniería, no retórica. Taiwán tiene motivos para enorgullecerse.
 
-Pero al observar el camino recorrido, el halo, la valoración y la toma de decisiones recaen en quienes construyeron esa pared; mientras que el 5% del margen de beneficio, los servicios públicos agotados, los precios inmobiliarios inflados hasta lo inalcanzable y el riesgo de guerra atado a la isla, recaen sobre los nombres en la pared. Taiwán sostiene un interruptor que el mundo no puede apagar, pero eso no le da el poder absoluto. Y este activo tiene una fecha de caducidad cercana al 2028.
+Pero a lo largo de este recorrido, el halo, la valoración, el poder de decisión recaen en manos de quien levantó esa pared; el 5 % de margen bruto, la electricidad y el agua agotadas, los precios de la vivienda disparados hasta volverse inalcanzables, el riesgo de guerra apostado en la isla, recaen sobre los nombres de la pared. Taiwán sostiene el interruptor que el mundo no puede apagar, pero eso no le da la última palabra. Y esa baza tiene una fecha de caducidad escrita alrededor de 2028.
 
-Taiwán sí está moviéndose. Lai Ching-te propuso en 2025 convertir a Taiwán en uno de los "cinco principales centros de computación globales", desarrollando la "IA soberana" [^66]; Foxconn está construyendo una supercomputadora nacional en Kaohsiung que utiliza diez mil chips Blackwell [^67]; el "Nuevo Plan Decenal de IA" del Ejecutivo planea invertir más de 100.000 millones, con un objetivo de 15 billones de valor añadido [^68]. Esto es la aspiración de pasar de "fabricar para otros" a "computar para sí mismo": ascender desde el fondo de la curva de la sonrisa.
+Taiwán no se ha quedado quieto: Lai Ching-te propuso en 2025 convertir a Taiwán en uno de los «cinco mayores centros de computación del mundo» y desarrollar la «IA soberana»[^66]; Foxconn está construyendo en Kaohsiung un superordenador nacional con 10 000 chips Blackwell[^67]; los «Nueve diez grandes construcciones de IA» del Yuan Ejecutivo prevén invertir más de 100 000 millones con una meta de 15 billones en valor de producción[^68]. Es el intento de hacer crecer «computar para uno mismo» dentro del «fabricar para otros»: subir un peldaño desde la base de la curva de la sonrisa.
 
-Sin embargo, todavía queda mucho camino por recorrer. El modelo de lenguaje propio de Taiwán, TAIDE, ha sido descrito como de nivel de "estudiante de secundaria", mientras que las grandes empresas internacionales ya están en nivel de "posgrado" [^69]. El gobierno surcoreano compró 260.000 unidades de GPU de una sola vez, y aquí en Taiwán todavía se está negociando por un terreno y una indemnización [^70]. Desde recibir la llamada de Morris Chang hasta manejar la capacidad de cómputo del mundo entero, Taiwán tardó casi treinta años en llegar a esa pared. Pero pararse sobre ella y tomar el lápiz son dos cosas diferentes.
+Pero el camino aún es largo: el propio modelo de lenguaje de Taiwán, TAIDE, se describe como de nivel «estudiante de secundaria», mientras que los grandes internacionales ya están en nivel «estudiante de posgrado»[^69]. El gobierno de Corea del Sur compró de golpe 260 000 GPU, mientras Taiwán sigue forcejeando por un terreno y una indemnización por rescisión[^70]. Desde recibir una llamada de Morris Chang hasta recibir la capacidad de cómputo del mundo entero, Taiwán tardó casi treinta años en llegar a la pared. Pero subirse a la pared y recuperar el lápiz son dos cosas distintas.
 
-Esa pared seguirá brillando. En la próxima Computex, habrá más logotipos detrás de Jensen Huang. En 2026, él reveló que NVIDIA gasta alrededor de 150.000 millones de dólares en Taiwán anualmente; hace cinco años eran solo entre 10 y 15 mil millones [^71]. La pregunta de si "Taiwán es importante" ya tiene una respuesta. Lo que Taiwán debe responder es lo más difícil: cuando el mundo no puede prescindir de lo que haces, ¿cómo logras que la "indispensabilidad" se convierta lentamente en "poder de decisión"?
+Esa pared seguirá brillando: en el próximo Computex, el telón de fondo de Jensen Huang mostrará aún más logotipos. En 2026 reveló que el gasto anual de NVIDIA en Taiwán ya ronda los 150 000 millones de dólares, cuando cinco años antes eran solo 10 000 a 15 000 millones[^71]. La pregunta «¿es importante Taiwán?» ya tiene respuesta. La que Taiwán debe responder es la más difícil: cuando el mundo entero depende de lo que tú haces, ¿cómo haces que esa dependencia se convierta poco a poco en poder de decisión?
 
-Los nombres en la pared siguen aumentando. ¿Será que quien sostiene el lápiz será propio? Taiwán apenas está comenzando a tocar ese lápiz.
+Los nombres en la pared son cada vez más. ¿Acabará siendo uno mismo quien sostenga el lápiz? —este lápiz, Taiwán apenas empieza a buscarlo.
 
 ---
 
-**Lecturas relacionadas**:
+**Lecturas recomendadas**:
 
-- [Jensen Huang: del joven que limpiaba baños al gurú de un imperio de cinco billones](/es/people/jensen-huang) — La biografía personal del fundador de NVIDIA; este artículo solo toca superficialmente su historia familiar en Tainan y su crecimiento.
-- [Industria de semiconductores](/es/technology/taiwan-semiconductor-industry) — ¿Por qué Taiwán puede ser el centro mundial de la fabricación de chips? Aquí se aborda la cadena de suministro con un contexto más completo.
-- [Empresa taiwanesa: TSMC](/es/economy/tsmc) — La "montaña sagrada" que fabrica cada chip para NVIDIA, y la otra cara agotada.
-- [Morris Chang: el destinatario de esa carta y el imperio de fundición que construyó](/es/people/tsmc-morris-chang) — El fundador de TSMC, quien recibió una carta de Jensen Huang en 1996.
-- [Computex: la feria informática de Taipéi se convierte en la ceremonia de apertura de la IA mundial](/es/technology/computex) — El escenario donde brilla esa pared de logotipos, el evento anual del sector tecnológico de Taiwán.
-- [Industria de inteligencia artificial](/es/technology/artificial-intelligence-industry) — Desde fabricar chips para NVIDIA hasta construir un ecosistema de IA, la posición de Taiwán en la ola de la IA.
-- [Desarrollo y estrategia de IA de Taiwán](/es/technology/artificial-intelligence-development-strategy) — IA soberana, TAIDE y el intento nacional de Taiwán por ascender desde la fabricación.
-- [Historias tecnológicas de Taiwán: chips con 100 puntos, micrófono con 60](/es/technology/taiwan-tech-storytelling) — Dos formas de contar sobre el mismo chip: la prima del beneficio que se lleva NVIDIA y cómo debe aprender la tecnología taiwanesa.
-- [Empresa taiwanesa: Foxconn Precision Industry](/es/economy/foxconn-precision-industry) — El gigante de la fabricación que ensambla el 40% de los racks de IA a nivel mundial, las manos más grandes en el fondo de la curva de la sonrisa.
+- [Jensen Huang: del chico que limpiaba baños al gurú de la chaqueta de cuero del imperio de cinco billones](/es/people/jensen-huang) — Historia vital del fundador de NVIDIA, este artículo solo la roza; su familia de Tainan y su trayectoria están aquí
+- [Industria de semiconductores](/es/technology/taiwan-semiconductor-industry) — Por qué Taiwán se convirtió en el centro mundial de fabricación de chips, la cadena de suministro que aquí se trata tiene su contexto completo
+- [Empresa taiwanesa: TSMC](/es/economy/tsmc) — Esa «montaña sagrada que protege al país» que fabrica cada chip de NVIDIA, y su otra cara agotada
+- [Morris Chang: el destinatario de esa carta y el imperio de fundición de obleas que construyó](/es/people/tsmc-morris-chang) — Quien recibió la carta de Jensen Huang en 1996, el fundador de TSMC
+- [Computex: de las tres grandes ferias internacionales de informática se cerraron dos, la que queda crece en Taipéi](/es/technology/computex) — NVIDIA antes solo ocupaba un rincón en los stands de sus socios; esos stands detrás de los ejecutivos que cada año van a Taipéi a ver son las fábricas taiwanesas
+- [Industria de IA inteligencia artificial](/es/technology/artificial-intelligence-industry) — De fabricar chips de NVIDIA a construir un ecosistema de IA, la posición de Taiwán en la ola de la IA
+- [Desarrollo y estrategia futura de la inteligencia artificial en Taiwán](/es/technology/artificial-intelligence-development-strategy) — IA soberana, TAIDE y la ambición nacional de Taiwán para subir desde la fabricación por encargo
+- [Taiwán tech cuenta historias: chip de 100 puntos, micrófono de 60](/es/technology/taiwan-tech-storytelling) — La misma chip, dos formas de contarla: el sobreprecio narrativo que se lleva NVIDIA, ¿cómo aprende la tech taiwanesa?
+- [Empresa taiwanesa: Foxconn Precision](/es/economy/foxconn-precision-industry) — El gigante de la fabricación por encargo que ensambla cuatro de cada diez racks de IA del mundo, esas manos más grandes en la base de la curva de la sonrisa
 
 ## Fuentes de imágenes
 

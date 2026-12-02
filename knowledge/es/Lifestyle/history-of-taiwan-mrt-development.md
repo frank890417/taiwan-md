@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '650297302f'
-sourceContentHash: 'sha256:a2625abf2f2c9ac6'
-sourceBodyHash: 'sha256:be7ef9d711a97133'
-translatedAt: '2026-11-20T08:23:50.027305+00:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T11:18:48.480796+00:00'
 ---
 
 # Historia del desarrollo del metro de Taiwán: una evolución urbana escrita con sangre y dinero
@@ -235,26 +235,34 @@ Desde otro ángulo, el metro taiwanés es también un caso de éxito de «experi
 > **💡 Perspectiva internacional**
 > Cuando el metro de Singapur entró en bache, pidió ayuda al de Taipéi; este envió un equipo encabezado por un vicepresidente con experiencia de mantenimiento. El metro de Taipéi pasó de «alumno» en los 90 a «profesor» de otras ciudades en los 2010. Ese cambio de rol marca la madurez de Taiwán en infraestructuras públicas.
 
-## Perspectiva: red en expansión y retos futuros
+## Perspectivas: una red en expansión y desafíos futuros
 
-A 2026, el sistema de metro de Taiwán sigue creciendo:
+Para 2026, el sistema de metro de Taiwán continúa expandiéndose:
 
-1. **Nueva apertura 2026**: línea Sanying (三鶯線) de Nuevo Taipéi (pruebas operativas desde 30 junio).
-2. **En construcción**: línea verde de Taoyuan (1.ª fase prevista 2026), tramo sur-norte de la línea circular de Taipéi, línea Wanda (萬大線) de Nuevo Taipéi, línea amarilla de Kaohsiung, línea azul de Taichung (inicio obras cocheras junio 2025).
-3. **En planificación**: metro de Keelung, tranvía de Hsinchu, metro de Tainan.
+1. **Nuevas aperturas en 2026**: Línea Sanyin de Nuevo Taipéi (operación de prueba a partir del 30 de junio).
+2. **En construcción**: Línea Verde de Taoyuan (se espera que la primera fase finalice en 2026), los tramos norte y sur de la Línea Circular de Taipéi, la Línea Wandai de Nuevo Taipéi, la Línea Amarilla de Kaohsiung y la Línea Azul de Taichung (el taller de mantenimiento comenzará su construcción en junio de 2025).
+3. **En planificación**: Metro de Keelung, tranvía de Hsinchu y metro de Tainan.
 
-Una tendencia interesante: las nuevas líneas adoptan cada vez más sistemas sin conductor. Desde el sistema VAL de la línea Muzha hasta la operación totalmente automática de la línea circular, Taiwán avanza de «importar tecnología extranjera» a «capacidad de integración autónoma».
+```tw-map
+El metro de las tres áreas metropolitanas del norte, centro y sur funcionando según el horario del 6 de agosto de 2026
+Área metropolitana de Taipéi: TRTC, MRT Aeropuerto, Metro de Nuevo Taipéi | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: Metro y tranvía | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Línea Verde del metro | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Fuente: Mini Taiwan Pulse (Migu); horarios TDX del Ministerio de Transporte
+```
 
-Pero el verdadero reto está en: al entrar Taiwán en sociedad superenvejecida, ¿cómo adaptará el metro? ¿La accesibilidad seguirá el ritmo de la demanda? ¿El mecanismo de ajuste tarifario es justo? Y la pregunta más de fondo: en tendencia de disminución poblacional, ¿cuánto podrán sostener su afluencia estas líneas?
+Una tendencia interesante es que las nuevas líneas emplean cada vez más sistemas de conducción autónoma. Desde el sistema VAL de la Línea Wuzhi hasta la operación totalmente automatizada de la Línea Circular, Taiwán está pasando de «importar tecnología extranjera» a desarrollar una «capacidad de integración propia».
+
+Sin embargo, el verdadero desafío reside en cómo responderá el sistema de metro cuando Taiwán entre en una sociedad de superenvejecimiento. ¿Podrán las instalaciones de accesibilidad seguir el ritmo de la demanda? ¿Son razonables los mecanismos de ajuste de tarifas? Y la pregunta más fundamental: ante la tendencia de disminución de la población, ¿cuánto tiempo podrán mantenerse los volúmenes de pasajeros en estas rutas?
 
 > **📝 Nota del curador**
-> Hace 30 años Taiwán no tenía ni un kilómetro de metro. Hoy el metro es la tarjeta de visita más convincente de la civilización urbana taiwanesa. Cada vagón silencioso y ordenado, cada andén limpio y luminoso, cuentan cómo esta isla aprendió la «vida pública».
+> Hace 30 años, Taiwán no tenía ni un kilómetro de metro. Hoy, el metro es la carta de presentación más convincente de la civilización urbana de Taiwán. Cada vagón silencioso y ordenado, cada andén limpio y luminoso, narra cómo esta isla ha aprendido a desarrollar una «vida pública».
 >
-> El precio: más de 2 billones y varias vidas. ¿Valió la pena? No hay respuesta estándar. Pero al menos hemos mirado de frente ese precio, en vez de olvidarlo.
+> El coste ha sido de más de NT$2 billones y varias vidas humanas. ¿Ha valido la pena el precio? No hay una respuesta estándar para esta pregunta. Pero, al menos, hemos afrontado el coste con honestidad.
 
-Desde los 1.640 millones de «matrícula» de la francesa Matra, hasta las 4 vidas de la viga de Taichung, y hasta el metro de hoy célebre por su puntualidad —la historia del metro de Taiwán es una evolución urbana escrita con sangre y dinero.
+Desde los NT$1.640 millones pagados en concepto de formación a Matra (Francia), pasando por las 4 vidas perdidas tras la caída de una viga de acero en Taichung, hasta llegar al sistema de metro actual, famoso por su puntualidad: la historia del desarrollo del metro en Taiwán es una teoría de la evolución urbana escrita con sangre y dinero.
 
-Demuestra una cosa: una sociedad puede aprender de sus errores, puede construir mejores sistemas desde costes dolorosos. La condición es ser honrados con esos costes, no enterrarlos en el olvido.
+Esto demuestra una cosa: una sociedad puede aprender de sus errores y puede construir mejores sistemas a partir de costes dolorosos. Pero el requisito previo es que debemos afrontar esos costes con honestidad, en lugar de olvidarlos.
 
 ## Lecturas complementarias
 
