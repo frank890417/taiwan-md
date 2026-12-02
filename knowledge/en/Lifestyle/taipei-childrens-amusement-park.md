@@ -1,15 +1,23 @@
 ---
-title: 'Taipei Children''s Amusement Park: From Yuanshan to Shilin, Childhood Moved to a New Address'
-description: 'Taipei Children''s Amusement Park opened in Shilin in 2014, heir to a 1934 Yuanshan playground. The address changed; its low fares and public spirit did not.'
+title: "Taipei Children's Amusement Park: From Yuanshan to Shilin, Childhood Moved to a New Address"
+description: "Taipei Children's Amusement Park opened in Shilin in 2014, heir to a 1934 Yuanshan playground. The address changed; its low fares and public spirit did not."
 date: 2026-12-02
 category: 'Lifestyle'
-tags: ['Taipei Children''s Amusement Park', 'Theme Park', 'Shilin', 'Yuanshan', 'Taipei', 'Family']
+tags:
+  [
+    "Taipei Children's Amusement Park",
+    'Theme Park',
+    'Shilin',
+    'Yuanshan',
+    'Taipei',
+    'Family',
+  ]
 subcategory: '休閒與娛樂'
 rationale:
-  why_this_hook: 'From the move from Yuanshan to Shilin, understand how a publicly run children''s amusement park changed address under the limits of heritage sites, flight-height restrictions, and a floodplain, yet kept the same affordable, shared childhood.'
+  why_this_hook: "From the move from Yuanshan to Shilin, understand how a publicly run children's amusement park changed address under the limits of heritage sites, flight-height restrictions, and a floodplain, yet kept the same affordable, shared childhood."
   whats_excluded: 'Not a directory of theme parks across Taiwan, nor a real-time guide to current ticket prices and opening hours; prices and hours follow the official website and on-site notices.'
-  where_it_hedges: 'The 1934 starting point follows the China Times and TVBS accounts; details of the Yuanshan playground''s expansion in the 1930s are not expanded here because the sources disagree.'
-  whos_pushing_back: 'The park operator''s and Taipei City Government''s official accounts, checked against mainstream media reporting on the reasons for the move and the scale of the opening.'
+  where_it_hedges: "The 1934 starting point follows the China Times and TVBS accounts; details of the Yuanshan playground's expansion in the 1930s are not expanded here because the sources disagree."
+  whos_pushing_back: "The park operator's and Taipei City Government's official accounts, checked against mainstream media reporting on the reasons for the move and the scale of the opening."
 author: 'Taiwan.md Contributors'
 difficulty: 'beginner'
 featured: false
@@ -43,7 +51,7 @@ On October 30, 1958, the Taipei City Zhongshan Children's Amusement Park, built 
 
 ## The Zoo Moved Away, and the Park Stayed and Grew
 
-In 1970, the children's park was merged into the zoo and renamed the Children's Playground attached to the zoo, though everyone still called it the children's park. [^1] In 1986, the Yuanshan Zoo moved to Muzha, and the vacant land it left behind was folded entirely into the children's park, expanding the site from 3 hectares to 9.8 hectares. [^1]
+In 1970, the children's park was merged into the zoo and renamed the Children's Playground attached to the zoo, though everyone still called it the children's park. [^1] In 1986, the Yuanshan Zoo moved to Muzha, and the vacant land it left behind was folded entirely into the children's park, and the site kept growing until it reached 9.8 hectares when the Children's Recreation Center opened in 1991. [^1]
 
 On July 1, 1991, the Taipei Children's Recreation Center was formally established, divided into three worlds: Play World, devoted to fun and learning; Yesterday World, devoted to folk traditions; and Tomorrow World, devoted to introducing new science. Tomorrow World opened in 1992, with a science exhibition hall, a space theater, and a parent-child garden. [^1] This three-way division shows that the children's park of that era did not only want children to play; it wanted them to learn something while playing. School field trips brought students here precisely because the park could hold play, folk culture, and science at the same time.
 
@@ -51,7 +59,7 @@ This stretch of history also leaves behind a contrast that is easy to miss. Afte
 
 ## Why It Had to Move
 
-In November 2008, the Taipei City Government said that, because of heritage preservation and the river floodplain, the children's park would move to reclaimed land along the Keelung River in Shilin District, next to the Taipei Astronomical Museum, the National Taiwan Science Education Center, and Meilun Park. The city chose a site of about 5 hectares and spent NT$2 billion (roughly US$65 million) to build Taipei Children's Amusement Park. [^5]
+The Taipei City Government later decided that, because of heritage preservation and the river floodplain, the children's park would move to reclaimed land along the Keelung River in Shilin District, next to the Taipei Astronomical Museum, the National Taiwan Science Education Center, and Meilun Park. [^4] The new park covers about 5 hectares and cost NT$2 billion (roughly US$65 million) to build. [^5][^6]
 
 The decision was not made because Yuanshan was not good enough, but because Yuanshan could no longer grow. The archaeological site had to be protected, the river floodplain could not be casually developed, and the flight path imposed height limits. Staying put would have meant slowly growing old in place. Moving to Shilin meant placing the children's park inside a larger plan, together with the astronomical museum, the science education center, Meilun Park, and the Shuangxi River, forming a science and arts park district where a family could spend a whole day. [^4]
 
