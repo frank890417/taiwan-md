@@ -52,6 +52,8 @@
   --band-bg: var(--surface-band-night);
   --color-ink: var(--surface-band-night-ink);
   --color-ink-soft: var(--surface-band-night-ink-soft);
+  /* 識別色換裝（2026-12-02）：夜色帶裡讀 --color-accent 的字改用深底那組臺灣青 */
+  --color-accent: var(--id-night-brand);
   --home-accent: var(--status-tier-excellent);
   --home-rule: color-mix(
     in srgb,

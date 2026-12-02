@@ -70,6 +70,8 @@
   --color-ink: #e9f0ee;
   --color-ink-soft: #b9c6c5;
   --color-border: #26383e;
+  /* 深底上的強調色：識別色換裝後 --color-accent 淺色是 #007864，放深底只有約 3:1 */
+  --color-accent: var(--id-night-brand);
   background: var(--dh-hero-bg);
   color: var(--dh-ink);
 }
