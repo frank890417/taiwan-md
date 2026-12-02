@@ -74,7 +74,7 @@ This path is uncommon among Taiwan’s theme parks. Leofoo Village started with 
 
 ### After the Closure, What Did the Park Become?
 
-On June 27, 2015, Formosa Fun Coast rented part of its grounds to Color Play Asia (玩色創意) for a color party, during which colored powder flashed and caught fire, killing fifteen people and injuring several hundred. [^10] The park was immediately ordered to close indefinitely, and the lawsuits that followed went all the way to the Supreme Administrative Court. On November 30, 2020, the Supreme Administrative Court rejected Formosa Fun Coast’s appeal, ruling that the Tourism Bureau’s order to shut the entire park until the investigation was complete and the deficiencies were corrected was necessary and proportionate, and the case was settled. [^7]
+On June 27, 2015, Formosa Fun Coast rented part of its grounds to Color Play Asia (玩色創意) for a color party, during which colored powder flashed and caught fire, killing fifteen people and injuring several hundred. [^11] The park was immediately ordered to close indefinitely, and the lawsuits that followed went all the way to the Supreme Administrative Court. On November 30, 2020, the Supreme Administrative Court rejected Formosa Fun Coast’s appeal, ruling that the Tourism Bureau’s order to shut the entire park until the investigation was complete and the deficiencies were corrected was necessary and proportionate, and the case was settled. [^7]
 
 This section stops here, because the accident itself, the medical rescue, and the legal reckoning already have a complete article on this site. [^10] This article is about the park itself, and the accident matters here because it cut short a park that was still expanding. On June 23, 2019, the park began demolishing buildings that encroached on state-owned land. After the closure, the grounds were repeatedly broken into and vandalized, most staff were laid off, and only a small crew remained for maintenance. [^2] [^8]
 
@@ -121,3 +121,5 @@ After Formosa Fun Coast closed, northern Taiwan lost a large water park. That ga
 [^9]: [Time for Speedos and bikinis — Taipei Times，2004 年 8 月 21 日](https://www.taipeitimes.com/News/feat/archives/2004/08/21/2003199669) — Taiwan’s first water park, built in 1989, with about 500,000 visitors a year at the time, as a record of the park’s scale fifteen years after opening.
 
 [^10]: [八仙塵爆：那一夜，彩色派對燒出的台灣傷痕 — Taiwan.md，knowledge/History/八仙塵爆.md](https://github.com/frank890417/taiwan-md/blob/main/knowledge/History/八仙塵爆.md) — The site’s existing article on the accident, the medical rescue, and the legal reckoning; see that article for the full story, which this article does not rewrite.
+
+[^11]: [八仙樂園彩色派對火災 — Wikipedia (Chinese)](https://zh.wikipedia.org/zh-hant/%E5%85%AB%E4%BB%99%E6%A8%82%E5%9C%92%E5%BD%A9%E8%89%B2%E6%B4%BE%E5%B0%8D%E7%81%AB%E7%81%BD) — Account of the accident and casualty figures: 15 dead and nearly 500 burned.
