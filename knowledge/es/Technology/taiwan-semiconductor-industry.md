@@ -36,10 +36,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: 'f024e87e7a'
-sourceContentHash: 'sha256:a50aa44ff04babb9'
-sourceBodyHash: 'sha256:729d7ab175048563'
-translatedAt: '2026-11-20T03:57:02+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:53204fc8cdcc05a0'
+sourceBodyHash: 'sha256:308aaeecf6d9f871'
+translatedAt: '2026-12-02T20:33:19.959657+00:00'
 ---
 
 # Industria de semiconductores: 50 años de revolución material, desde la transferencia tecnológica de RCA hasta el nitruro de galio y el empaquetado cuántico
@@ -249,36 +249,36 @@ Parque Científico de Hsinchu 1980, 40+ años, 500+ empresas, 170 000 empleados.
 
 ¿Competencia? Samsung Corea, estrategia vertical 2022-2026 invierte 230 000 M USD, pero rendimiento de proceso avanzado sigue detrás de TSMC[^4]. Intel estancada en 10 nm años, 2021 lanza IDM 2.0 queriendo compaginar diseño y foundry, pero en 2025 su negocio foundry aún sin clientes mayores —lo más irónico: algunos chips de gama alta de la propia Intel ahora los fabrica TSMC.
 
-## La plaza cuántica sigue vacía
+## El espacio cuántico sigue vacío
 
-Cargador Nokia 3310: 4,56 W. Cargador rápido 2025: 240 W. 52×. El silicio tardó 30 años en recorrer esa ruta; el nitruro de galio la completó en 5.
+El cargador de un Nokia 3310 tiene una potencia de 4,56 vatios; un cargador rápido de 2025 es de 240 vatios. Una diferencia de 52 veces. En este camino, el silicio tardó 30 años, mientras que el nitruro de galio lo completó en 5 años.
 
-En el laboratorio cuántico de la Academia Sinica, los chips superconductores necesitan operar a 15 mK (–273 °C). El ITRI, con proceso de 28 nm de TSMC, hizo chips de control que comprimen el «instrumento de control» de extrema baja temperatura de un edificio entero a una cajita. La capacidad de semiconductores de Taiwán está moviendo, poco a poco, la frontera de la computación cuántica.
+En el laboratorio cuántico de la Academia Sinica, los chips cuánticos superconductores necesitan operar a 15 milikelvin (aprox. -273 °C). El Instituto de Investigación de ITRI ha utilizado el proceso de 28 nm de TSMC para fabricar un chip de control que reduce el «volumen del instrumento de control» necesario para estas temperaturas criogénicas, pasando de ocupar un edificio entero a caber en una pequeña caja. La capacidad de semiconductores de Taiwán está desplazando, poco a poco, la frontera de la computación cuántica.
 
-Pero dónde está esa frontera, nadie lo dice claro. Tiempo de coherencia de qubits de 15 µs a 530 µs, esto solo es el principio. Hace 50 años, aquellos 19 ingenieros que RCA envió fuera quizá tampoco sabían que su 1973 cuajaría en el 2 nm de 2025.
+Pero nadie tiene claro dónde está esa frontera. El tiempo de coherencia de los cúbits varía desde 15 microsegundos hasta 530 microsegundos; y esto es solo el comienzo. Es posible que esos 19 ingenieros que RCA envió hace 50 años ni siquiera supieran que su año 1973 se cristalizaría en los 2 nm de 2025.
 
-La montaña sagrada reinó el presente con 50 años de experiencia industrial. Los próximos 50, la plaza de foundry en la era cuántica, Taiwán aún no la ha tomado.
+La «Montaña Sagrada de la Protección Nacional» ha dominado el presente gracias a 50 años de experiencia en la fabricación por contrato (foundry). En los próximos 50 años, Taiwán aún no ha asegurado su posición en la era cuántica.
 
-> ✦ La Blackwell de Huang Renxun infiere en la nube sobre tu cabeza; el SiC de GlobalWafers calienta en el poste de carga de tu coche eléctrico; la primera película ALD que Suntola hizo en 1974 en Finlandia sella hoy el dieléctrico del gate en tu chip de móvil —el semiconductor siempre ha sido toda una genealogía de materiales trepando peldaño a peldaño por la física de la banda prohibida durante 50 años, no pertenece solo a TSMC. ¿Dónde está el siguiente peldaño? La física nos lo dirá; ¿subir o no? Es elección de Taiwán.
+> ✦ El Blackwell de Jensen Huang realiza inferencia en la nube sobre tu cabeza; las obleas de SiC de GlobalWafers generan calor en el poste de carga del vehículo eléctrico frente a tu casa; la primera película ALD creada por Suntora en Finlandia en 1974 sella la capa aislante de la compuerta en el chip de tu móvil —los semiconductores siempre han sido una progresión de 50 años donde toda la familia de materiales escala peldaño a peldaño siguiendo la física de la banda prohibida (bandgap), y no pertenecen solo a TSMC. Dónde está el siguiente peldaño nos lo dirá la física, pero decidir si escalarlo es una elección de Taiwán.
 
 ---
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Temáticas industriales de Taiwán](/industry/) — Dibuja la estructura industrial con estadísticas oficiales: exportaciones y PIB 70 años, parques científicos, fábricas por condado, top 10 capitalización histórica, más seis debates públicos con posturas varias
-- [Mapa de cadena de suministro](/industry/supply-chain-map/) — Semiconductores, servidores IA, wolframio, tres cadenas, eslabón a eslabón ver qué empresas están en Taiwán, cuál depende del exterior
-- [Empresa taiwanesa: TSMC](/es/economy/tsmc) — Gobernanza corporativa, estructura financiera, escala de capex de la montaña sagrada
-- [Empresa taiwanesa: MediaTek](/es/economy/mediatek) — Cómo el líder de diseño IC se posiciona en chips móviles y IA edge
-- [Empresa taiwanesa: ASE](/es/economy/taiwan-enterprise-ase-semiconductor) — Empaquetado y prueba Nº1 global, ecosistema backend más allá de CoWoS
-- [Los creadores de montaña: la apuesta del siglo](/es/art/mountain-makers-tsmc-documentary) — Documental 2025 de Xiao Ju-zhen, 5 años, 80+ veteranos de semiconductores, 2026 entra en Purdue / Wisconsin / Michigan, tres polos de inversión CHIPS Act
-- [Wu Ta-you](/es/people/tai-yu-wu) — Mientras Taiwán apostaba por semiconductores en los 80, como presidente de Academia Sinica defendió la ciencia básica, sentando bases del sistema de I+D taiwanés
-- [Huang Chong-jen](/es/people/frank-huang-psmc) — Fundador de Mosel / Powerchip, la ruta DRAM de Taiwán que en licencia ajena construyó su propia fab: cuota de 23,2 % a 6,3 %, el tramo menos contado de la industria
-- [Industria robótica de Taiwán](/es/technology/taiwan-robotics-industry) — Isla Nº1 en semiconductores, ¿por qué en era robótica es alumna repetidora? Desde inauguración de NCAIR mira la fractura industrial
-- [Bolsa y mercado de capitales de Taiwán](/es/economy/taiwan-stock-market) — Cómo la cadena de suministro que sostiene el top 6 global 2026 se refleja en el mercado de capitales
-- [Cadena de suministro de wolframio de Taiwán](/es/technology/taiwan-tungsten-supply-chain) — Hexafluoruro de wolframio rellena contactos y wordlines de 3D NAND; Taiwán sin minas de wolframio pero sube al midstream por reciclaje y refinación
-- [Escuelas de IA de Taiwán](/es/technology/taiwan-ai-academy) — 8 años de AIA formando 10 000 ingenieros IA, ¿cómo vuelven a la cadena ICT de semiconductores a reforzar el flanco software?
-- [Computex: tres grandes ferias internacionales, dos se fueron, quedó la de Taipéi](/es/technology/computex) — CoWoS y proceso avanzado de TSMC, cada mayo estrechan manos con gigantes globales de IA en esta feria de 45 años
-- [Parques científicos de Taiwán](/es/technology/science-park-development) — Hsinchu, Tainan, Taichung, tres parques, cuerpo físico del clúster de semiconductores, también centro geográfico del escudo de silicio
+- [Especial sobre la industria de Taiwán](/industry/) — Utiliza estadísticas oficiales para trazar la estructura industrial: 70 años de exportaciones y PIB, parques científicos, fábricas por condado y ciudad, el top 10 de capitalización bursátil histórica, junto con las posturas de las seis partes en debates públicos.
+- [Mapa de la cadena de suministro](/industry/supply-chain-map/) — Tres cadenas: semiconductores, servidores de IA y tungsteno; analiza eslabón por eslabón qué empresas están en Taiwán y qué parte depende del extranjero.
+- [Empresas de Taiwán: TSMC](/es/economy/tsmc) — El gobierno corporativo, la estructura financiera y la escala de inversión de capital de la «Montaña Sagrada de la Protección Nacional».
+- [Empresas de Taiwán: MediaTek](/es/economy/mediatek) — Cómo el líder en diseño de circuitos integrados (IC) se posiciona en chips para móviles y computación de borde (edge computing) con IA.
+- [Empresas de Taiwán: ASE Group](/es/economy/taiwan-enterprise-ase-semiconductor) — El número uno mundial en la industria de ensamblaje, prueba y empaquetado (OSAT); el ecosistema de procesos posteriores más allá del CoWoS.
+- [Creadores: La apuesta del siglo](/es/art/mountain-makers-tsmc-documentary) — Documental de Hsiao Ju-chen (2025), con entrevistas a más de 80 veteranos de la industria durante cinco años; en 2026 recorre los tres centros clave de inversión de la Ley CHIPS en Purdue, Wisconsin y Michigan.
+- [Wu Ta-you](/es/people/tai-yu-wu) — Mientras Taiwán luchaba por su industria de semiconductores en la década de 1980, como director de la Academia Sinica defendió la importancia de la ciencia básica, sentando las bases del sistema de investigación de Taiwán.
+- [Huang Tsung-jen](/es/people/frank-huang-psmc) — Fundador de Powerchip y PSMC; el camino de Taiwán en la DRAM construyendo fábricas propias sobre licencias de procesos ajenos: una etapa de la industria de la que menos se habla, donde la cuota de mercado cayó del 23,2 % al 6,3 %.
+- [Industria robótica de Taiwán](/es/technology/taiwan-robotics-industry) — Siendo la isla número uno en semiconductores, ¿por qué es una estudiante rezagada en la era de la robótica? Un análisis de la brecha industrial desde la inauguración del NCAIR.
+- [Bolsa y mercado de capitales de Taiwán](/es/economy/taiwan-stock-market) — Cómo se presenta en el mercado de capitales todo el ecosistema de la cadena de suministro que sostiene la identidad de Taiwán como la 6ª mayor economía mundial en 2026.
+- [Cadena de suministro de tungsteno en Taiwán](/es/technology/taiwan-tungsten-supply-chain) — El hexafluoruro de tungsteno rellena las ventanas de contacto y las líneas de grabado de 3D NAND; Taiwán no tiene minas de tungsteno, pero se ha posicionado en la etapa intermedia de este suministro mediante plantas de reciclaje y refinado.
+- [Escuela de Inteligencia Artificial de Taiwán](/es/technology/taiwan-ai-academy) — Cómo los miles de ingenieros de IA formados durante ocho años por la AIA regresan a la cadena existente de TIC y semiconductores para reforzar el lado del software en Taiwán.
+- [Computex: De las tres grandes ferias internacionales de informática, se han recogido dos; la restante crece en Taipéi](/es/technology/computex) — Los chips avanzados fabricados por TSMC terminan, en esta feria de Taipéi, convirtiéndose en cargamentos enteros de servidores de IA en los estands de las fundiciones.
+- [Parques Científicos de Taiwán](/es/technology/science-park-development) — Los tres parques: Hsinchu, Chunan y Central; el soporte físico de los clústeres de semiconductores y el centro geográfico del «Escudo de Silicio».
 
 ## Fuentes de imágenes
 
