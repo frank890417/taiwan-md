@@ -27,10 +27,10 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b5ded8b5494f423c'
-sourceBodyHash: 'sha256:fb56cb60a16b87a7'
-translatedAt: '2026-11-18T14:11:03.395184+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:c0c68a7d30d1ac37'
+sourceBodyHash: 'sha256:ff65be9cb90549d3'
+translatedAt: '2026-12-02T11:02:17.406167+00:00'
 ---
 
 > **30 giây tóm tắt:** Stan Shih (sinh 1944) là con của gia đình làm hương ở Lộc Hải, cha mất vì quá sức lao động khi ông ba tuổi, mẹ nuôi ông bằng cách bán dạo trứng vịt, văn phòng phẩm, vé số độc lập. Ông tốt nghiệp Đại học Giao thông, khoa Kỹ thuật Điện tử rồi tiếp lấy thạc sĩ, sau làm kỹ sư. Năm 1976, ông cùng vợ và bạn hợp tác bỏ vốn một triệu đô la Đài Loan mới sáng lập Acer, đưa nó lên thành một trong năm hãng PC hàng đầu toàn cầu, vẽ ra "đường cong nười cười" được viết vào sách giáo khoa và cả học giới kinh tế quốc tế cũng lấy làm chủ đề nghiên cứu. Ông cũng là một trong những cha đẻ ngành công nghệ Đài Loan sẵn sàng đứng trước camera nói về những thất bại: công ty bán dẫn Đức Kỳ từng tạo kỷ lục mất lỗ lớn nhất của một công ty đơn lẻ ở Đài Loan, Acer năm 2013 lỗ hơn hai trăm tỷ, ông đã tám mươi tuổi, trái tim lắp hơn mười cái khung đỡ, vẫn tiếp tục làm đầu tư mạo hiểm và phát triển AI thân phân. Điều ông quan tâm nhất suốt đời là những thứ vô hình, cần rất lâu để tính toán: nhân tài, thương hiệu, và cái ông gọi là "Vương đạo".
@@ -175,25 +175,25 @@ Nhưng ông không bao giờ coi những cổ phiếu này là tài sản để 
 
 Ông thậm chí nói một dòng, khiến lựa chọn này trở nên rất trắng trợn: "Nếu suốt đời tôi chỉ hướng tới kiếm tiền, hôm nay tôi kiếm được tiền sẽ hơn họ rất nhiều." Câu này không có vị ngót ngao, chỉ là một người rõ ràng biết mình đang tìm kiếm cái gì.
 
-## Một cái AI thân phân tên là Ahhdan
+## Một bản sao mang tên A-đan
 
-Năm 2026, Stan Shih 81 tuổi.
+Năm 2026, Stan Shih (施振榮) 81 tuổi.
 
-Sức khỏe của ông thực tế đã rất không dễ: trái tim cài tới hơn mười cái khung đỡ, còn từng trải qua nhồi máu cơ tim và đột quỵ, hai lần bị nguy kịch. Nhưng ông hoàn toàn không có ý định rút khỏi sân khấu. Ông nói với ký giả rất thẳng thắn: "Hiện tại tôi đang tận hưởng cuộc sống, mặc dù người khác nhìn có vẻ thách thức khá nhiều, nhưng cuộc sống không thách thức thì chán quá rồi." Thậm chí nói đùa rằng, nhờ công nghệ AI, ông tin chắc sống tới 120 tuổi.
+Cơ thể ông thực sự đã trải qua nhiều khó khăn: trái tim được đặt hơn mười chiếc stent, từng trải qua nhồi máu cơ tim và đột quỵ, hai lần rơi vào tình trạng nguy kịch[^65b]. Thế nhưng, ông hoàn toàn không có ý định rời khỏi sân khấu. Ông nói thẳng thắn với phóng viên: "Hiện tại tôi đang tận hưởng cuộc sống, dù người khác nhìn vào thấy có vẻ nhiều thử thách, nhưng một cuộc đời thiếu đi thử thách thì thật vô vị."[^66] Thậm chí ông còn nói đùa rằng, nhờ vào công nghệ AI, ông tự tin có thể sống đến 120 tuổi[^67].
 
-Mà tác phẩm đặc biệt nhất của ông những năm cuối, là ông còn "sản xuất" chính mình ra: một AI thân phân tên là Ahhdan.
+Và tác phẩm đặc biệt nhất trong những năm cuối đời của ông chính là việc "tạo ra" chính bản thân mình: một bản sao AI mang tên "A-đan" (A-dan).
 
-Đội ngũ ông đã cho tất cả tác phẩm viết bằng tiếng Trung và tiếng Anh của ông vào kho dữ liệu kiến thức, Stan Shih chính người còn tham gia trực tiếp trong vài lần huấn luyện hỏi đáp, tạo ra một cái có thể trả lời câu hỏi, là bản AI của Stan Shih. Tháng 1 năm 2026, Ahhdan chính thức lên sàn tại GPT Store, miễn phí toàn cầu sử dụng. Ông còn viết một cuốn sách mới "Thời Khắc Tỉnh Ngộ của Lãnh đạo: Stan Anh và AI Đối thoại", sách này chín mươi phần trăm nội dung là AI thân phân viết, lưu lại ba mươi câu hỏi-đáp, trong đó một đề hỏi chính là: "Bạn muốn người khác nhớ tới bạn như thế nào?"
+Đội ngũ của ông đã đưa toàn bộ các tác phẩm, bài viết bằng cả tiếng Trung và tiếng Anh của ông vào kho tri thức. Bản thân Stan Shih còn đích thân tham gia vài buổi huấn luyện hỏi đáp để tạo ra một phiên bản AI của chính mình có khả năng trả lời câu hỏi. Vào tháng 1 năm 2026, A-đan chính thức ra mắt trên GPT Store và được sử dụng miễn phí trên toàn cầu[^68]. Ông thậm chí còn xuất bản một cuốn sách mới mang tên 《Khoảnh khắc tỉnh thức của nhà lãnh đạo: Cuộc đối thoại giữa Stan và AI》. Chín mươi phần trăm nội dung trong sách là do bản sao AI đó viết, bao gồm 30 câu hỏi đáp, trong đó có một câu chính là: "Bạn muốn người khác nhớ về mình như thế nào?"[^69]
 
-Hãy nghĩ về ý nghĩa của việc này. Một người suốt đời nói về "giá trị ẩn hàm" "vô hình" "tương lai", những thứ vô hình, mất rất lâu mới tính toán được, tới cuối cùng, ông còn biến chính mình thành một cái vô hình, nhưng có thể kéo dài mãi mãi. Khi ngày nào đó mà người làm máy tính Tiểu Giáo Sư số một, người vẽ đường cong nười cười, người già qua chi hơn một ngàn tỷ vẫn cười nói của ghế chủ tịch già, lúc đó không còn, một cái AI tên Ahhdan, vẫn sẽ ở đâu đó trên mây, từ từ, lại lần lần, trả lời những câu hỏi của người lạ.
+Ngẫm về ý nghĩa của việc này, thực sự rất cảm động. Một con người cả đời luôn nói về "giá trị ẩn", "vô hình" và "tương lai" — những thứ không thể nhìn thấy bằng mắt thường và phải mất rất lâu sau mới tính toán được — đến cuối cùng, đã biến chính mình thành một sự tồn tại vô hình nhưng có thể tiếp nối mãi mãi. Khi người kỹ sư tạo ra "Tiểu Giáo Sư số một", người doanh nhân đề xuất "Đường cong nụ cười", vị cựu Chủ tịch từng mất hàng trăm tỷ đồng nhưng vẫn mỉm cười khi bàn luận về nó, một ngày nào đó không còn nữa, thì bản sao mang tên A-đan vẫn sẽ ở đâu đó trên đám mây, chậm rãi và lặp đi lặp lại việc trả lời những câu hỏi của người lạ.
 
-Từ chiếc máy tính năm 1981 có thể gập lại được, gọi mọi nhà phân phối Mỹ hỏi quyền đại lý, tới năm 2026 cái được nhét vào GPT Store, ai cũng có thể hỏi là cái AI thân phân, giữa lại bốn mươi lăm năm. Bốn mươi lăm năm trước, ông muốn thế giới thấy được một chiếc máy tính Đài Loan làm; bốn mươi lăm năm sau, ông muốn thế giới nhớ một cách suy nghĩ Đài Loan.
+Từ chiếc máy tính nhỏ nhắn đóng lại trông như một cuốn sách, từng bị các nhà phân phối Mỹ vây quanh hỏi han vào năm 1981, đến bản sao AI được đưa lên GPT Store mà bất kỳ ai cũng có thể đặt câu hỏi vào năm 2026, khoảng cách là bốn mươi lăm năm. Bốn mươi lăm năm trước, ông muốn thế giới nhìn thấy một chiếc máy tính do Đài Loan chế tạo; bốn mươi lăm năm sau, ông muốn thế giới ghi nhớ một cách tư duy của người Đài Loan.
 
-Ông lên kế hoạch tuổi tám mươi lăm lần thứ hai nghỉ hưu, sẽ giao chức chủ tịch hoạt động kinh doanh có lợi nhuận, rồi tiếp tục làm công ích. Nhưng nhìn vài năm gần đây của ông: thăm viếng Nhật để phát hành luận án vương đạo mới, lên sàn AI thân phân, chấp nhận một phỏng vấn này lại phỏng vấn kia, cái ngày nghỉ hưu đó, có lẽ sẽ lại tiếp tục kéo dài.
+Ông có kế hoạch sẽ nghỉ hưu lần thứ hai ở tuổi 85[^70], bàn giao chức vụ Chủ tịch tại các doanh nghiệp vì lợi nhuận để tiếp tục làm từ thiện. Nhưng nhìn vào dáng vẻ của ông trong những năm gần đây: sang Nhật Bản công bố Sách trắng Vương đạo mới, ra mắt bản sao AI, nhận hết cuộc phỏng vấn này đến cuộc phỏng vấn khác, có lẽ ngày nghỉ hưu đó sẽ còn phải lùi lại xa hơn nữa.
 
-Đứa trẻ lớn lên theo dõi mẹ bán dạo trứng vịt ở Lộc Hải, tới cuối cùng, vẫn là người làm vườn muốn trồng một cái vườn to.
+Đứa trẻ lớn lên tại Lộc Cảng (Lukang) khi nhìn mẹ bán trứng vịt năm nào, cuối cùng vẫn là người làm vườn muốn trồng cả một khu vườn rộng lớn.
 
-**Đọc thêm**: [Acer](/vi/economy/công-ty-Đài-Loan-Acer) (thương hiệu Stan Shih tự tay tạo, đưa lên sân khấu thế giới, ở đây là toàn bộ câu chuyện hoàn chỉnh của nó), [Trương Trung Mưu](/vi/people/trương-trung-mưu) (người mời Stan Shih làm thành viên hội đồng quản trị độc lập TSMC suốt hai mươi mốt năm, đi theo một con đường khác của ngành công nghệ Đài Loan), [TSMC](/vi/economy/công-ty-Đài-Loan-TSMC) (công ty sản xuất "ở giữa" nhưng trở thành "Thần bảo vệ đất nước" của Đài Loan, cũng là chỗ Stan Shih nắm giữ cổ phiếu lớn nhất), [Chuyển đổi ngành công nghiệp Đài Loan](/vi/economy/chuyển-đổi-ngành-công-nghiệp-Đài-Loan) (đường cong nười cười và vương đạo phía sau, bốn mươi năm Đài Loan trong sự lựa chọn giữa sản xuất và thương hiệu).
+**Đọc thêm**: [Acer](/vi/economy/acer-pc-industry-pioneer) (Thương hiệu do Stan Shih sáng lập và đưa ra đấu trường thế giới, đây là câu chuyện đầy đủ về chính nó), [Trương Trung Mưu (Morris Chang)](/vi/people/tsmc-morris-chang) (Người đã mời Stan Shih làm thành viên Hội đồng quản trị TSMC trong 21 năm, người đi theo một con đường công nghệ khác của Đài Loan), [TSMC](/vi/economy/tsmc) (Công ty làm "sản xuất trung gian" nhưng đã trở thành "ngọn núi hộ quốc", cũng là nơi Stan Shih nắm giữ cổ phần nhiều nhất), [Chuyển đổi và nâng cấp ngành công nghiệp Đài Loan](/vi/economy/industrial-transformation-from-manufacturing-to-innovation) (Đằng sau Đường cong nụ cười và Vương đạo là con đường bốn mươi năm của Đài Loan giữa sản xuất và thương hiệu), [Hoàng Sùng Nhân (Huang Chung-jen)](/vi/people/frank-huang-psmc) (Công ty liên doanh giữa Acer và Texas Instruments năm 1989 là Deqi Semiconductor, nhà máy DRAM đầu tiên của Đài Loan, ra đời sớm hơn Pháp Linh (Powerchip) của ông năm năm), [Computex: Trong ba triển lãm máy tính quốc tế lớn thì thu về được hai, cái còn lại nằm ở Đài Bắc](/vi/technology/computex) (Năm 1984, với tư cách là Chủ tịch Hiệp hội Máy tính Thành phố Đài Bắc, ông đã đặt tên cho triển lãm dành cho các thành viên này là COMPUTEX TAIPEI).
 
 ## Nguồn hình ảnh
 
