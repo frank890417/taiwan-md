@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-06-25'
     url: 'https://x.com/taiwandotmd/status/2070173370118000879'
 translatedFrom: 'Technology/mini-taiwan-pulse.md'
-sourceCommitSha: 'f4ae4fb8f'
-sourceContentHash: 'sha256:0128d89b548611d1'
-sourceBodyHash: 'sha256:ce5c6e11aac7eea6'
-translatedAt: '2026-10-21T01:07:38.138470+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:f93c520009732448'
+sourceBodyHash: 'sha256:0f39c814d64280da'
+translatedAt: '2026-12-02T14:30:11.036300+00:00'
 ---
 
 # Mini Taiwan Pulse: Mit kuratorischer Sicht das atmende Taiwan-Kartenwerk
@@ -92,31 +92,38 @@ Der zweite Fehler in der Annahme verbirgt sich hinter dem Begriff „eine Person
 Quelle: Migus GitHub-Projektverlauf (Zeitstrahl und Sterne) sowie Inhalte des sciwork 2026 Vortrags[^2][^3]
 ```
 
-## Dasselbe Verfahren: von der Eisenbahn bis zum Sonnensystem
+## Derselbe Ansatz: Vom Nahverkehr bis zum Sonnensystem
 
-Das Flaggschiff selbst wächst auch. Das früheste mini-taiwan-pulse war Himmel, Meer, Land in drei Schichten. Bis zu seiner Rede-Version: „Fünf Pulse bewegen sich zusammen" – Flugzeuge im Himmel, Schiffe im Meer, Züge auf der Erde, Busse auf der Straße, Müllwagen bei der Müllabfuhr – fünf verschiedene Frequenzechtzeitdaten geschichtet auf derselben atmen den Karte. Er sagte in seiner Präsentation, dies ist das erste Mal, dass dieses Projekt „von statischem JSON zu einer Echtzeit-räumlichen Datenbank" wurde[^3]. Allein die Straßenschicht hat über 5.700 Busse von TDX verbunden, alle 30 Sekunden positionsaktualisiert.
+Auch das Flaggschiff-Projekt selbst wächst stetig. Die früheste Version von „mini-taiwan-pulse“ bestand aus drei Ebenen: Himmel, Ozean und Land. In der Version seiner Präsentation war es bereits eine „Bewegung von fünf Pulsströmen“: Flugzeuge am Himmel, Schiffe auf dem Meer, Züge auf dem Land, Busse auf den Straßen und Müllwagen bei der Abholung – fünf verschiedene Arten von Echtzeitdaten, die auf einer einzigen, „atmenden“ Karte übereinandergelegt wurden. In seiner Präsentation erklärte er, dass dies das erste Mal sei, dass das Projekt „von statischen JSON-Daten zu einer raumzeitlichen Datenbank evolviert“[^3]. Allein für die Straßenebene gab er an, über 5.700 Busse via TDX zu integrieren, deren Positionen alle 30 Sekunden aktualisiert werden.
 
-![TAG 0 die erste Karte: eine CSV in GeoJSON umwandelt, in Kepler.gl gezogen, ohne Code entsteht die erste Taiwankarte](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
+![DAY 0 Die erste Karte: Eine CSV-Datei in GeoJSON umwandeln und in Kepler.gl ziehen – ohne Programmierung die erste Karte Taiwans erstellen](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
 
-_Seine Rede zeigte „TAG 0": eine CSV in GeoJSON konvertiert, in Kepler.gl gezogen – null Code für die erste Taiwankarte. Der Startpunkt des ganzen Sternensystems. Bild: Migu / sciwork 2026 (fair use Editorialkommentar)._
+_Sein „DAY 0“ aus der Präsentation: Eine CSV-Datei in GeoJSON umwandeln und in Kepler.gl ziehen; ohne eine einzige Zeile Code entstand die erste Karte Taiwans – der Ausgangspunkt des gesamten Systems. Bild: Migu / sciwork 2026 (Fair Use für redaktionelle Kommentare)._
 
-Der frühe Funke des Sternensystems war seine Mini-Taipeh genannte Taipeh-Schienenvisualisierung. Er schichtete U-Bahn, Taiwan-Bahn, Hochgeschwindigkeitsbahn in eine bewegte Karte, die Züge laufen nach Plan auf den Linien, in diesem Moment „erlebte er die Faszination der Bewegung", über dreihundert Züge bewegten sich gleichzeitig[^3]. Ein statischer Fahrplan wurde so zur Atmung einer Stadt.
+Der erste Funke dieses Systems war seine als „Mini Taipei“ bekannte Visualisierung des Schienenverkehrs in Taipeh. Er legte die drei Schienensysteme der MRT, der TRA und des HSR übereinander zu einer dynamischen Karte, auf der sich die Fahrzeuge gemäß ihrem Fahrplan bewegten. Er sagte, dass er in diesem Moment „den Charme der Dynamik spürte“, während gleichzeitig über 300 Züge auf dem Bildschirm unterwegs waren[^3]. Ein statischer Fahrplan wurde so zum Atemzug einer Stadt.
 
-![Mini Taipeh schichtet U-Bahn, Taiwan-Bahn, Hochgeschwindigkeitsbahn zu einer bewegten Karte, über dreihundert Züge laufen nach Plan](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
+![Mini Taipei legt die drei Schienensysteme MRT, TRA und HSR übereinander zu einer dynamischen Karte, auf der über 300 Züge nach Fahrplan verkehren](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
 
-_Mini Taipeh: U-Bahn, Taiwan-Bahn, Hochgeschwindigkeitsbahn im gleichen Rahmen – über dreihundert Züge laufen nach Plan. Er sagte, dies war sein erstes Mal, die „Faszination von Bewegung" zu erleben. Bild: Migu / sciwork 2026 (fair use Editorialkommentar)._
+_Mini Taipei: MRT, TRA und HSR in einem Bild; über 300 Züge fahren gemäß ihrem Fahrplan. Er sagte, dies sei das erste Mal gewesen, dass er „den Charme der Dynamik spürte“. Bild: Migu / sciwork 2026 (Fair Use für redaktionelle Kommentare)._
 
-Seither, wie besessen, wendet er dasselbe „Daten werden dynamisch"-Verfahren auf immer größere Skalen an. Auf der Meeresoberfläche nutzt er die Echtzeit-AIS-Positionen des Hafenbüros, nutzt hell-blaue Lichtkugeln plus 30-Minuten Farbverlauf, um die Richtung der Schiffe rund um Taiwan zu zeigen.
+```tw-map
+Ein ganzer Tag in einer Karte: Flüge und Schiffe folgen realen Routen, Züge dem Fahrplan
+Ein Tag in Taiwan: Flüge, Schiffe, Züge | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+Taipehs Schienenverkehr: MRT, TRA und HSR im Überblick | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+Quelle: Mini Taiwan Pulse (Migu, Code unter MIT); TDX-Fahrpläne des Verkehrsministeriums, AIS-Schiffsdaten, FlightRadar24-Routen
+```
 
-![Taiwans Küstenschiffe von den AIS-Positionen des Hafenbüros mit hell-blauen Lichtkugeln und 30-Minuten-Farbverlauf](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
+Von da an wendete er denselben Ansatz der „Daten-Dynamisierung“ wie besessen auf immer größere Maßstäbe an. Auf dem Meer integrierte er die Echtzeit-AIS-Positionen der Hafenbehörde und nutzte cyanblaue Lichtkugeln mit einem dreißigminütigen, verblassenden Schweif, um die Bewegungen der Schiffe in den Gewässern um Taiwan darzustellen.
 
-_Der Meeresstrang: AIS-Echtzeit-Positionen des Hafenbüros, hell-blaue Lichtkugeln mit 30-Minuten-Farbverlauf zeigen Schiffe rund um Taiwan. Bild: Migu / sciwork 2026 (fair use Editorialkommentar)._
+![Schiffe in den Gewässern um Taiwan, visualisiert durch AIS-Echtzeitdaten der Hafenbehörde, mit cyanblauen Lichtkugeln und einem dreißigminütigen Schweif](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
 
-Dann erweiterte er dasselbe Verfahren ins Weltall. Mit öffentlichen TLE-Umlaufbahnparametern berechnete er Satellitenpositionen, zeichnete die Flugbahn des Satelliten über Taiwan, dann erstreckte er es locker bis zum ganzen Sonnensystem. Er sagte in seiner Präsentation sehr direkt: „Dasselbe Verfahren, sobald es Daten gibt, kann unendlich erweitert werden."[^3] In diesem Moment erkannte man, dass ihn eigentlich „Daten zu sichtbaren Dingen machen" fasziniert, nicht die Karte selbst.
+_Der Ozean-Puls: AIS-Echtzeitdaten der Hafenbehörde, cyanblaue Lichtkugeln mit einem dreißigminütigen Schweif, die die Schiffe in den Gewässern um Taiwan zeigen. Bild: Migu / sciwork 2026 (Fair Use für redaktionelle Kommentare)._
 
-![Mit öffentlichen TLE berechnete Satellitenumlaufbahnen-Visualisierung – dieselbe Methode von der Erdoberfläche bis ins Weltall](/article-images/technology/mini-taiwan-satellite-2026.webp)
+Dann weitete er denselben Ansatz über die Erde hinaus aus. Mithilfe öffentlicher TLE-Orbitalparameter berechnete er die Positionen von Satelliten, zeichnete deren Flugbahnen über Taiwan und dehnte dies schließlich auf das gesamte Sonnensystem aus. In seiner Präsentation formulierte er es ganz schlicht: „Mit demselben Ansatz kann man, solange Daten vorhanden sind, unendlich weit expandieren.“[^3] In diesem Moment wird einem klar, dass es ihm eigentlich um die Sache selbst geht: „Daten in etwas Sichtbares zu verwandeln“ – die Karte war lediglich die erste Form davon.
 
-_Dieselbe Methode bis ins Weltall hinaus: Mit öffentlichen TLE berechnete Satellitenumlaufbahnen, erweitert zum ganzen Sonnensystem. Bild: Migu / sciwork 2026 (fair use Editorialkommentar)._
+![Visualisierung von Satellitenbahnen mittels öffentlicher TLE-Daten; derselbe Ansatz reicht von der Erdoberfläche Taiwans bis weit in den Weltraum](/article-images/technology/mini-taiwan-satellite-2026.webp)
+
+_Derselbe Ansatz über die Erde hinaus: Mit öffentlichen TLE-Daten Satellitenbahnen berechnen und auf das gesamte Sonnensystem ausweiten. Bild: Migu / sciwork 2026 (Fair Use für redaktionelle Kommentare)._
 
 ## Inseln übereinander schichten: Lücken tauchen selbst auf
 
