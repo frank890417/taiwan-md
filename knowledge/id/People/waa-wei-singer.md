@@ -1,15 +1,16 @@
 ---
-title: 'Waa Wei: Dari Vokalis Natural Q "Wawa" ke Dua Kali Juara Lagu Emas, Dua Puluh Tahun Hanya Ingin Didengar'
-description: 'Pada 2003 menjadi vokalis Natural Q "Wawa", 2006 patah suara lalu terbang solo sebagai "Waa Wei", 2020 dan 2025 dua kali meraih Penyanyi Wanita Mandarin Terbaik Anugerah Lagu Emas. Dari 〈彼個所在〉 empat bahasa meratapi Lu Kai-tung, 〈Ophelia〉 versi suara anak-anak sebagai perlawanan perempuan, hingga 《珍珠刑》 keberanian tumbuh dari rasa sakit — dia menempuh jalur paling tak terduga di pop Mandarin: membuat suaranya lebih terkenal dari wajahnya, membuat karyanya hidup lebih lama dari kepribadiannya.'
+title: 'Waa Wei: Dari Vokalis "Wawa" grup Natural Curl hingga dua kali meraih Golden Melody Awards, dua puluh tahun keinginan untuk didengar'
+description: 'Dari vokalis grup Natural Curl bernama "Wawa" hingga menjadi pemenang dua penghargaan Penyanyi Wanita Mandarin Terbaik, penyanyi yang lahir di Taitung dan dibesarkan oleh nenek Hakka di Hualien ini memulai karier solonya dengan nama Waa Wei setelah cedera pita suara pada tahun 2006. Pada tahun 2019, ia menggunakan empat bahasa—Taiwan, Mandarin, Inggris, dan Kanton—dalam lagu "That Place" untuk mengenang mendiang rekannya, Lulu Lu Kai-tung. Tahun 2020, ia memenangkan Golden Melody Awards kategori Penyanyi Wanita Terbaik untuk album "Hiding Does Not Mean Forgetting". Pada akhir tahun 2024, ia merilis "Pearl Punishment" yang menggunakan metafora pembentukan mutiara di tengah rasa sakit. Pada tahun 2025, ia kembali meraih penghargaan Penyanyi Wanita Mandarin Terbaik ke-36. Selama dua puluh tahun, ia telah menempuh jalan di mana suaranya lebih dikenal daripada wajahnya, dan karyanya bertahan lebih lama daripada kepribadiannya.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Tokoh',
     'Waa Wei',
-    'Natural Q',
+    'Waa Wei',
+    'Natural Curl',
     'Penyanyi',
-    'Anugerah Lagu Emas',
+    'Golden Melody Awards',
     'Penyanyi Wanita Mandarin Terbaik',
     'Musik Independen',
     'Hakka',
@@ -17,8 +18,8 @@ tags:
     'Hualien',
     'Chen Chien-chi',
     'Cheer Chen',
-    'Lu Kai-tung',
-    'Festival Hidup Sederhana',
+    'Lulu Lu Kai-tung',
+    'Simple Life Festival',
     'Pearl Punishment',
     'Ophelia',
   ]
@@ -30,10 +31,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/魏如萱.md'
 readingTime: 22
 translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc8'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-09-18T22:35:10+08:00'
+translatedAt: '2026-12-02T16:46:48.210744+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Waa Wei adalah penyanyi Taiwan yang dua kali meraih Anugerah Lagu Emas Penyanyi Wanita Mandarin Terbaik pada 2020 dan 2025. Dari vokalis Natural Q 〈C'est La Vie〉 "Wawa" pada 2003, hingga 2007 terbang solo sebagai "Waa Wei" setelah patah suara, 2019 〈彼個所在〉 menggunakan empat bahasa meratapi Lu Kai-tung, 2024 《珍珠刑》 menjadikan mutiara yang terbentuk dalam penderitaan sebagai inti album — dia menempuh jalur yang sangat jarang dilalui di pop Mandarin selama dua puluh tahun: membuat suaranya lebih terkenal dari wajahnya, membuat karyanya hidup lebih lama dari kepribadiannya. Kalimat di panggung penerimaan Anugerah Lagu Emas ke-36 tahun 2025: "Ada beberapa keberanian dan beberapa kelembutan, yang tumbuh dari dalam rasa sakit", adalah kompresi dua puluh tahun karyanya menjadi satu kalimat.

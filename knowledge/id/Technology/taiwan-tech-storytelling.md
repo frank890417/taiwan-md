@@ -36,12 +36,12 @@ rationale:
   where_it_hedges: '張忠謀「護國神山」2021 原始報導與張忠謀自傳銷量標「待補來源」；蘋果手機利潤占比以「高峰估計」軟化；示意歸納的引語在文內明示非逐字。'
   whos_pushing_back: '認為低調是代工生意命脈、吹牛會傷信任的供應鏈從業者；認為台灣工程師文化不需要向矽谷敘事投降的人；被拿來當負面教材的公司員工。'
 sporeLinks: []
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Technology/台灣科技說故事.md'
-sourceCommitSha: '18585807b'
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: '2026-10-03T01:02:12+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T16:59:32.112978+00:00'
 ---
 
 # Cerita Teknologi Taiwan: Chip Sempurna 100 Poin, Mikrofon 60 Poin
@@ -192,27 +192,27 @@ Setelah terjemahan, Anda akan menemukan, perbedaan antara bercerita baik dan ber
 
 Tabel ini bukan untuk menertawakan siapa pun. Kerendahan hati sangat berguna dalam teknik: itu membuat kerja sama berjalan lancar, membuat kontrol kualitas tidak berani longgar. Tapi kerendahan hati sekali keluar dari ruang rapat, berubah menjadi kupon diskon. Taiwan perlu belajar, simpan kerendahan hati di lab, bawa kepercayaan diri ke panggung.
 
-## Kembali ke Auditorium Olahraga Taiwan University
+## Kembali ke Arena Olahraga NTU
 
-Setiap slide yang Jensen Huang ceritakan malam itu, lokasi fisiknya berada di ruang bersih Hsinchu, Taichung, Tainan. Cerita selesai, dunia membelinya. Orang di ruang bersih terus bergantian shift, konferensi hasil tetap konservatif.
+Setiap slide yang dipresentasikan Jensen Huang malam itu, secara fisik hadir di dalam ruang bersih (_cleanroom_) di Hsinchu, Taichung, dan Tainan. Setelah cerita selesai disampaikan, seluruh dunia bersedia membayar. Orang-orang di ruang bersih terus melanjutkan giliran kerja mereka, sementara rapat investor tetap berjalan dengan konservatif.
 
-Teknologi 100 poin tidak akan otomatis menjadi narasi 100 poin. 40 poin itu butuh ada orang naik panggung, buat jaket kulit jadi perlengkapan perang, ceritakan chip menjadi era.
+Teknologi bernilai 100 poin tidak akan secara otomatis berubah menjadi narasi bernilai 100 poin. 40 poin sisanya membutuhkan seseorang untuk naik ke atas panggung, mengenakan jaket kulit sebagai baju zirah, dan menceritakan tentang chip sebagai sebuah era.
 
-Gunung Pelindung Negara berikutnya Taiwan, mungkin bukan chip baru mana pun, tapi cerita baru mana pun.
+"Gunung Pelindung Negara" berikutnya bagi Taiwan mungkin bukan berupa chip baru, melainkan sebuah cerita baru.
 
-> ✦ Qualcomm membuat satu SoC menjadi merek yang berjalan di red carpet, Jensen Huang membuat chip yang dibuat TSMC menjadi era, Morris Chang dengan empat kata buat semua Taiwan mau kasih jalan untuk semikonduktor. Taiwan punya sesuatu yang 100 poin, kekurangan orang yang mau naik panggung, menceritakannya menjadi 100 poin.
+> ✦ Qualcomm berhasil membangun sebuah merek SoC yang bisa berjalan di karpet merah; Jensen Huang menceritakan chip buatan TSMC sebagai sebuah era; Morris Chang menggunakan empat kata untuk membuat seluruh Taiwan memberi jalan bagi industri semikonduktor. Teknologi Taiwan memiliki hal-hal bernilai 100 poin, namun yang kurang adalah orang-orang yang bersedia naik ke panggung dan menceritakannya menjadi 100 poin.
 
 ---
 
 **Bacaan Lanjutan**:
 
-- [Industri Semikonduktor: Dari Transfer Teknologi RCA ke Nitrida Gallium dan Kemasan Kuantum, 50 Tahun Revolusi Material](/id/technology/taiwan-electricity-and-semiconductors) — Narasi teknis lengkap Gunung Pelindung Negara, dan "NVIDIA mengosongkan kapasitas CoWoS" yang mengikat itu
-- [Taiwan: TSMC](/id/economy/tsmc) — Perusahaan yang membuat kerendahan hati menjadi model bisnis ini, struktur tata kelola dan keuangannya
-- [Taiwan: MediaTek](/id/economy/mediatek) — Pabrik chip ponsel volume terbesar dunia, mengapa narasi masih tertinggal
-- [Taiwan: HTC](/id/economy/htc-android-pioneer-vr-transformation) — Cerita bisnis perusahaan lengkap Quietly Brilliant yang mati
-- [Jensen Huang](/id/people/jensen-huang) — Lahir di Tainan, tumbuh besar di Amerika, orang paling mahir bercerita tentang chip di dunia
-- [NVIDIA di Taiwan](/id/technology/nvidia-in-taiwan) — Hubungan jaket kulit itu dengan rantai pasokan Taiwan
-- [Computex: Tiga Pameran Komputer Internasional Besar, Dua Tertutup, Sisanya Tumbuh di Taipei](/id/technology/computex) — Setiap Mei, raksasa AI global secara bergilir di Taipei menggunakan cara bercerita yang sama
+- [Industri Semikonduktor: Revolusi Material 50 Tahun dari Transfer Teknologi RCA hingga GaN dan Pengemasan Kuantum](/id/technology/taiwan-semiconductor-industry) — Narasi teknis lengkap dari Gunung Pelindung Negara, serta berita tentang "NVIDIA memborong kapasitas produksi CoWoS"
+- [Perusahaan Taiwan: TSMC](/id/economy/tsmc) — Tata kelola dan struktur keuangan perusahaan yang menjadikan kerendahan hati sebagai bagian dari model bisnisnya
+- [Perusahaan Taiwan: MediaTek](/id/economy/mediatek) — Produsen chipset ponsel dengan volume pengiriman terbesar di dunia, mengapa narasinya masih terus mengejar?
+- [Perusahaan Taiwan: HTC](/id/economy/htc-android-pioneer-vr-transformation) — Sejarah lengkap perusahaan mengenai kematian "Quietly Brilliant"
+- [Jensen Huang](/id/people/jensen-huang) — Lahir di Tainan, besar di Amerika Serikat, orang yang paling mahir menceritakan kisah tentang chip di seluruh dunia
+- [NVIDIA di Taiwan](/id/technology/nvidia-in-taiwan) — Hubungan antara jaket kulit tersebut dengan rantai pasok Taiwan
+- [Computex: Dari tiga pameran komputer internasional terbesar, dua sudah didapatkan, sisanya tumbuh di Taipei](/id/technology/computex) — Sekitar bulan Juni setiap tahunnya, para CEO teknologi global terbang ke Taipei untuk menemui pabrik-pabrik Taiwan yang memproduksi barang di balik stan pameran
 
 ## Sumber Gambar
 
@@ -248,7 +248,7 @@ Artikel ini menggunakan 5 gambar berlisensi CC, di-cache di `public/article-imag
 
 [^10]: [Wikipedia — Qualcomm Snapdragon](https://en.wikipedia.org/wiki/Qualcomm_Snapdragon) — Snapdragon Summit 2024 diadakan di Maui, Hawaii, meluncurkan Snapdragon 8 Elite (URL siaran pers resmi sudah hilang, menggunakan sumber sekunder Wikipedia sebagai gantinya)
 
-[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) / [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Pendapatan tahun fiskal 2025 Foxconn 8,103 triliun NTD, laba bersih 189,35 miliar NTD (margin laba bersih sekitar 2,3%); pendapatan FY2025 Apple $416,2 miliar, laba bersih $112 miliar (margin laba bersih sekitar 26,9%). Pangsa keuntungan ponsel Apple periode puncak melebihi 80%: estimasi sejarah Counterpoint (menunggu link sumber komplementer)
+[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) — / [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Pendapatan tahun fiskal 2025 Foxconn 8,103 triliun NTD, laba bersih 189,35 miliar NTD (margin laba bersih sekitar 2,3%); pendapatan FY2025 Apple $416,2 miliar, laba bersih $112 miliar (margin laba bersih sekitar 26,9%). Pangsa keuntungan ponsel Apple periode puncak melebihi 80%: estimasi sejarah Counterpoint (menunggu link sumber komplementer)
 
 [^12]: [Wikipedia — Gunung Pelindung Negara](https://zh.wikipedia.org/wiki/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1) — Nama alternatif TSMC (silicon shield); "Semikonduktor adalah Gunung Pelindung Negara Taiwan" adalah pernyataan publik Morris Chang tahun 2021 (menunggu link sumber berita komplementer)
 

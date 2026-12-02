@@ -1,6 +1,6 @@
 ---
-title: 'Lin Yu-ting: Dari Tim Tinju SMP Yingge ke Medali Emas Olimpiade Paris'
-description: 'Pada Agustus 2024, Lin Yu-ting di Olimpiade Paris mengalahkan atlet Polandia 5-0 di final putri 57 kg, meraih medali emas tinju Olimpiade pertama bagi Taiwan. Artikel ini merangkum perjalanannya dari tim tinju SMP Yingge, kekalahan di Olimpiade Tokyo, pencabutan medali perunggu Kejuaraan Dunia 2023, kontroversi gender selama Olimpiade Paris, serta jabatan pengajar, penghargaan, dan perkembangan kejuaraan 2026 pasca kemenangan—setiap pernyataan disertai sumber.'
+title: 'Lin Yu-ting: Dari Tim Tinju SMP Yingge hingga Medali Emas Olimpiade Paris'
+description: 'Seorang atlet tinju yang memulai kariernya dari tim tinju SMP Yingge dan dilatih oleh pelatih Tseng Tzu-chiang selama sekitar 15 tahun. Pada Olimpiade Paris 2024, ia memenangkan medali emas kelas 57 kg putri setelah mengalahkan petinju Polandia dengan skor 5-0, membawa pulang medali emas tinju pertama untuk Taiwan di Olimpiade. Sesuai tradisi, ia menggendong pelatihnya berjalan sejenak setelah pertandingan. Dari kekalahan di babak pertama Olimpiade Tokyo dan pembatalan medali perunggu Kejuaraan Dunia 2023, hingga tetap tenang meraih emas di tengah kontroversi gender selama Olimpiade Paris, setelah memenangkan medali, ia mengajar di Departemen Pendidikan Jasmani Universitas Culture dan ditunjuk sebagai Duta Publik Nasional Anti-Perundungan.'
 date: 2026-08-12
 category: 'People'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Olimpiade Paris',
     'Tinju',
     'Tseng Tzu-chiang',
-    'Lee Cheng-wei',
+    'Li Cheng-wei',
     'Kontroversi Gender',
-    'Cahaya Taiwan',
+    'Kebanggaan Taiwan',
     'World Boxing',
   ]
 subcategory: '體育'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-11-29T00:01:07.212948+00:00'
+translatedAt: '2026-12-02T17:18:45.877862+00:00'
 ---
 
 Pada 11 Agustus 2024 (waktu Taiwan), Lin Yu-ting di final emas tinju putri 57 kg Olimpiade Paris mengalahkan atlet Polandia Julia Szeremeta dengan skor 5-0, meraih medali emas Olimpiade tinju pertama bagi Taiwan[^1][^2]. Usai laga, ia mengikuti tradisi «mendapat emas lalu menggendong pelatih» dengan menggendong pelatihnya Zeng Zi-qiang berjalan sejenak[^3]. Selama Olimpiade ini, ia bersama atlet Aljazair Imane Khelif terseret kontroversi gender; Ketua IOC Thomas Bach menegaskan keduanya lahir sebagai perempuan dan berhak berkompetisi[^4].
