@@ -1,32 +1,28 @@
 ---
-title: 'Chien-Ming Wang: desde la Escuela Secundaria Jianxing, un sinker que hizo ganar a los Yankees durante dos temporadas'
-description: 'Nacido en Tainan en 1980, Chien-Ming Wang es el lanzador más representativo en la historia del béisbol taiwanés en Estados Unidos. Estudió en la Escuela Secundaria Jianxing de Tainan y debutó en Grandes Ligas en 2005. En 2006, con marca de 19 victorias y 6 derrotas, empató con Santana como líder de victorias de la Liga Americana (el primero de Asia); en 2007 volvió a registrar 19 victorias y 7 derrotas. Tras lesionarse corriendo las bases en junio de 2008, su carrera cambió de rumbo. En 2018 se estrenó el documental _Late Life: The Chien-Ming Wang Story_; en el WBC 2023 y en el Premier12 WBSC 2024 fue coach de bullpen de la selección de Chinese Taipei.'
+title: 'Chien-Ming Wang: Desde la escuela secundaria Jianxing hasta ganar dos temporadas para los Yankees con su slider'
+description: 'Este lanzador derecho que partió de la escuela secundaria Jianxing en Tainan llegó a las Grandes Ligas con los Yankees de Nueva York en 2005. En 2006, empató como líder de victorias de la Liga Americana con Santana tras registrar 19 victorias y 6 derrotas, convirtiéndose en el primer lanzador asiático en la historia de la MLB en ganar un título de victorias, y logró la primera victoria de un lanzador asiático en la postemporada de la MLB durante la Serie de División. En 2007, sumó otras 19 victorias y 7 derrotas, siendo incluido en la lista de las 100 personas más influyentes de la revista TIME. Tras sufrir una lesión de tobillo derecho en junio de 2008 que marcó un punto de inflexión en su carrera, regresó a las Grandes Ligas a los 36 años en 2016. En 2024, participó en el Clásico Mundial de Béisbol como entrenador del bullpen de la selección de Chinese Taipei para alcanzar el campeonato, completando una trayectoria de cuatro etapas: apogeo, lesión, regreso y legado.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '體育'
 tags:
   [
-    'deportes',
-    'béisbol',
+    'Deportes',
+    'Béisbol',
     'MLB',
     'Yankees',
-    'lanzador taiwanés en Estados Unidos',
-    'selección de Chinese Taipei',
+    'Lanzador en EE. UU.',
+    'Chinese Taipei',
   ]
-readingTime: 9
-# design_rationale:
-#   why_this_hook: "從『並列勝投王』而非『亞軍』切入，這個細節的精確度代表了王建民整個職業生涯的質感：他不是第二，他是並列第一，只是台灣媒體報錯了。"
-#   whats_excluded: "各球隊小聯盟細節；薪資合約數字；商業代言完整列表"
-#   where_it_hedges: "麥當勞球員卡套卡張數細節以「成套發行」表述，非具體數字"
+subcategory: '體育'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 9
 translatedFrom: 'People/王建民.md'
-sourceCommitSha: '0f8fae0ae'
-sourceContentHash: 'sha256:88ba1e028cceec90'
-sourceBodyHash: 'sha256:d72e85599f59782f'
-translatedAt: '2026-05-20T05:08:32+08:00'
+sourceCommitSha: 'a68b05946f'
+sourceContentHash: 'sha256:6e820d74f0971c6c'
+sourceBodyHash: 'sha256:a28d05a823931c55'
+translatedAt: '2026-12-02T09:15:55.821136+00:00'
 ---
 
 # Chien-Ming Wang: desde la Escuela Secundaria Jianxing, un sinker que hizo ganar a los Yankees durante dos temporadas
@@ -97,27 +93,27 @@ El 14 de diciembre de 2018 se estrenó en Taiwán el documental _Late Life: The 
 
 El núcleo del documental no es el marco narrativo heroico habitual, sino ese “después” que quedó sepultado bajo el resplandor del apogeo: que un lanzador que alguna vez estuvo cerca de la cima eligiera seguir lanzando después de las lesiones es, por sí mismo, la respuesta.
 
-## 2023-2024: coach de bullpen de Chinese Taipei
+## 2023-2024: Entrenador del bullpen de la selección de Taipéi Chino
 
-En el Clásico Mundial de Béisbol de 2023 (WBC), Chien-Ming Wang fue coach de bullpen de la selección de Chinese Taipei.[^5] Durante la concentración, subió personalmente a lanzar práctica para ayudar a los bateadores en su entrenamiento; después del torneo bromeó diciendo que le “dolía todo el cuerpo”.
+En el Clásico Mundial de Béisbol (WBC) de 2023, Chien-Ming Wang se desempeñó como entrenador del bullpen de la selección de Taipéi Chino. [^5] Durante el campamento de entrenamiento, él mismo se encargó de lanzar para ayudar en el entrenamiento de los bateadores, comentando con humor tras la sesión que "le dolía todo el cuerpo".
 
-En el Premier12 WBSC 2024, Wang volvió a desempeñarse como coach de bullpen de Chinese Taipei. Junto con el mánager Tseng Hao-chu, el coach principal y de receptores Kao Chih-kang, los coaches de bateo Peng Cheng-min y Lin Yueh-ping, entre otros, integró una formación que los medios llamaron “cuerpo técnico de héroes”.[^5] En esa edición del Premier12, Chinese Taipei ganó el campeonato: fue la primera vez en la historia del béisbol taiwanés que el país obtuvo el título en un torneo mundial de béisbol adulto. El papel de Wang como coach de bullpen fue uno de los componentes tras bambalinas de ese resultado histórico.
+En el WBSC Premier12 de 2024, Chien-Ming Wang volvió a ocupar el puesto de entrenador del bullpen de la selección de Taipéi Chino, formando parte de un cuerpo técnico que los medios denominaron el «grupo de entrenadores héroes», junto al manager Tseng Hao-chu, el entrenador principal y de receptores Kao Chih-kang, y los entrenadores de bateo Peng Cheng-min y Lin Yueh-ping. [^5] En esa edición del Premier12, la selección de Taipéi Chino se coronó campeona, marcando la primera vez en la historia del béisbol taiwanés que se ganaba un título en un torneo internacional de este nivel; el papel de Chien-Ming Wang como entrenador del bullpen fue uno de los elementos clave tras bambalinas para lograr este resultado histórico.
 
-Del abridor de 19 victorias que aparecía en los televisores de las tiendas de desayuno a la figura de pie junto al montículo como coach de bullpen de Chinese Taipei, el rol de Wang cambió, pero su distancia con el béisbol taiwanés nunca lo hizo.
+De ser el lanzador abridor de 19 victorias que aparecía en las televisiones de las tiendas de desayunos, a ser la figura junto al montículo como entrenador del bullpen de la selección de Taipéi Chino, el rol de Chien-Ming Wang ha cambiado, pero su conexión con el béisbol de Taiwán permanece intacta.
 
-**Formulación habitual → lectura más precisa**: Chien-Ming Wang suele ser ubicado como “el lanzador trágico cuya carrera terminó tras lesionarse corriendo las bases en 2008”. Pero una lectura más precisa es esta: fue **uno de los pocos jugadores taiwaneses en Estados Unidos que, después de lesionarse, regresó dos veces a Grandes Ligas, luego se transformó en coach de Chinese Taipei y participó en un equipo campeón**. Su carrera no fue una curva de “caída lineal tras el apogeo”, sino una trayectoria completa en cuatro actos: apogeo, lesión, regreso y transmisión. Esa integridad de la curva es poco común en la historia del béisbol taiwanés en Estados Unidos.
+**Interpretación común vs. interpretación precisa**: A menudo se define a Chien-Ming Wang como «el trágico lanzador cuya carrera terminó tras lesionarse al correr bases en 2008». Sin embargo, una lectura más precisa es que fue **uno de los pocos jugadores taiwaneses en EE. UU. que, tras sufrir lesiones, logró regresar dos veces a las Grandes Ligas y, posteriormente, se transformó en entrenador de la selección de Taipéi Chino participando en un equipo campeón**. Su carrera no es una curva de «caída libre tras alcanzar la cima», sino una trayectoria completa de cuatro etapas: «cima, lesión, regreso y legado». La integridad de esta trayectoria es poco común en la historia del béisbol taiwanés en Estados Unidos.
 
-> 🎙️ **Nota curatorial**: El término “alineación de las tiendas de desayuno” nació como un apodo de aficionados, pero capturó con precisión la relación entre Wang y Taiwán en 2006-2007: no era una adoración unilateral de los fanáticos hacia una estrella, sino un ritual de dos direcciones. La estructura temporal de las mañanas taiwanesas fue reorganizada por un tiempo por el ciclo de aperturas de un lanzador al otro lado del Pacífico.
+> 🎙️ **Nota del curador**: El término 「línea de bateo de las tiendas de desayunos」 empezó como un apodo de los aficionados, pero captura con precisión la relación entre Chien-Ming Wang y Taiwán durante 2006-2007; no era solo la adoración unidireccional de los fans hacia una estrella, sino un ritual bidireccional. La estructura de las mañanas en Taiwán se vio brevemente reorganizada por el ciclo de lanzamientos de un lanzador al otro lado del Pacífico.
 >
-> La historia de las tarjetas de jugador de McDonald’s explica mejor que las 19 victorias en sí la singularidad de aquella época. Un combo de desayuno de una marca extranjera se convirtió en las calles de Taiwán, por obra de un zurdo de Tainan, en un medio de transmisión de cultura beisbolera. Esa superposición de “comercio × emoción × nación” fue difícil de reproducir después en otros atletas.
+> La historia de las tarjetas de McDonald's explica la singularidad de esa época mejor que sus propias 19 victorias. Un combo de desayuno de una marca extranjera se convirtió en un vehículo de cultura del béisbol en las calles de Taiwán gracias a un lanzador diestro de Tainan. Esta superposición de «comercio × emoción × identidad nacional» es algo difícil de replicar en otros deportistas posteriormente.
 >
-> La carrera de bases del 15 de junio de 2008 es uno de los “pequeños acontecimientos con grandes consecuencias” más discutidos en la historia del béisbol. Un movimiento normal al correr las bases cambió todo el resto de la carrera de un lanzador. Pero Wang no dejó que ese día lo definiera: su regreso de 2016, el documental de 2018 y su identidad como parte del cuerpo técnico campeón del Premier12 2024 son las respuestas que siguió escribiendo.
+> La carrera de base del 15 de junio de 2008 es uno de los «pequeños incidentes con grandes consecuencias» más discutidos en la historia del béisbol. Un movimiento normal de carrera cambió el resto de la carrera profesional de un lanzador. Pero Chien-Ming Wang no permitió que ese día lo definiera; su regreso en 2016, el documental de 2018 y su papel en el cuerpo técnico campeón del Premier12 en 2024 son las respuestas continuas que ha ido escribiendo.
 
-La presencia de lanzadores taiwaneses en Grandes Ligas después de Chen Wei-yin heredó la posibilidad que Wang había abierto: que un lanzador asiático pudiera sobrevivir en la AL East. Pero la posición de Wang dentro del relato del béisbol taiwanés supera la de un precursor técnico. Fue el punto de ignición que llevó la fiebre nacional por el béisbol taiwanés a su máximo histórico; esa energía se transformó después en atención sostenida hacia lanzadores taiwaneses en Estados Unidos como [Chen Wei-yin](/es/people/chen-wei-yin-mlb-pitcher/) y [Hong-Chih Kuo](/es/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), y también en la resonancia nacional de la noche del campeonato del Premier12.
+La presencia de los lanzadores taiwaneses en las Grandes Ligas tras Chen Wei-yin heredó la posibilidad abierta por Chien-Ming Wang de que «un lanzador asiático puede sobrevivir en la División Este de la Liga Americana (AL East)». Sin embargo, el lugar de Chien-Ming Wang en la narrativa del béisbol taiwanés trasciende su papel como predecesor técnico; él fue el punto de ignición que llevó el entusiasmo popular por el béisbol a su punto más alto en la historia. Ese fervor se transformó después en un interés continuo por lanzadores en EE. UU. como [Chen Wei-yin](/es/people/chen-wei-yin-mlb-pitcher/) y [Kuo Hong-chih](/es/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), y también en la resonancia nacional de aquella noche del campeonato del Premier12.
 
-Desde la Escuela Secundaria Jianxing de Tainan, el Yankee Stadium, aquel segundo de torcedura corriendo las bases, los Kansas City Royals, el documental _Late Life_ y el puesto de coach de bullpen de Chinese Taipei, la carrera de Wang es una línea que se extendió pese a múltiples subidas y bajadas, no una historia de un solo pico. Aquella lista de nombres de la alineación que las abuelas de las tiendas de desayuno llegaron a memorizar es hoy una marca fija en la memoria beisbolera de Taiwán; y al frente de esa lista está un zurdo de Tainan que salió de Jianxing, hizo ganar a los Yankees durante dos temporadas con su sinker y luego siguió permaneciendo junto al béisbol.
+Desde la escuela secundaria Jianxing en Tainan, pasando por el Yankee Stadium, el segundo de torcerse los tobillos al correr bases, los Kansas City Royals, el documental 《後勁》, hasta convertirse en entrenador del bullpen de la selección de Taipéi Chino, la carrera profesional de Chien-Ming Wang es una línea que continúa extendiéndose a pesar de sus múltiples altibajos; no es una historia de un solo pico. Los nombres de esa alineación que las abuelas de las tiendas de desayunos memorizaban son ahora una marca fija en la memoria del béisbol taiwanés; y al frente de esa lista de nombres se encuentra el lanzador diestro de Tainan que partió de la secundaria Jianxing, usó su _sinker_ para darle dos temporadas de victorias a los Yankees y que, aun así, sigue estando presente en el corazón del béisbol.
 
-**Lecturas complementarias**: [Chien-Ming Wang — Wikipedia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Tráiler del documental _Late Life: The Chien-Ming Wang Story_](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision: aquellos años en que nos volvimos locos por Chien-Ming Wang](https://www.sportsv.net/articles/72833)
+**Lectura adicional**: [Chien-Ming Wang — Wikipedia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Tráiler del documental 《後勁：王建民》](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision: aquellos años en que nos volvimos locos por Chien-Ming Wang](https://www.sportsv.net/articles/72833)
 
 ## Referencias
 
