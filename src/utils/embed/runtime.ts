@@ -127,38 +127,53 @@ export async function fetchJson<T>(url: string): Promise<T | null> {
 // 顯示多少內容（例如文章卡：小＝無封面＋兩行描述、中＝左圖右文＋三行、大＝封面在上＋四行）。
 // 共用的顯示規則在 styles/embed-cards.css（.emb-s／.emb-m／.emb-l、.emb-hide-s 等）。
 
-export type EmbedSize = 's' | 'm' | 'l';
+/**
+ * s 小、m 中、l 大，加上 v 直式（上圖下文，2026-12-02 哲宇：手機上不一定都要橫式）。
+ * v 只對有封面的文章卡有意義；用語卡、數據卡收到 v 當 s 處理（narrowAs 不設就不會出現）。
+ */
+export type EmbedSize = 's' | 'm' | 'l' | 'v';
 
 /** auto 模式的斷點（卡片寬度，px）：< S_MAX 是小、< M_MAX 是中、其餘是大。 */
 export const SIZE_BREAKPOINTS = { S_MAX: 360, M_MAX: 640 } as const;
 
-/** 網址參數 → 尺寸。接受 s／m／l／auto，舊的 v=compact 視同 s。 */
+/** 網址參數 → 尺寸。接受 s／m／l／v／auto，舊的 v=compact 視同 s。 */
 export function sizeParam(params: URLSearchParams): EmbedSize | 'auto' {
   const v = (params.get('size') || '').toLowerCase();
-  if (v === 's' || v === 'm' || v === 'l') return v;
+  if (v === 's' || v === 'm' || v === 'l' || v === 'v') return v;
   if (params.get('v') === 'compact') return 's';
   return 'auto';
 }
 
-/** 給卡片根節點掛上 emb-s／emb-m／emb-l；auto 時跟著寬度變。 */
-export function watchSize(root: HTMLElement, pref: EmbedSize | 'auto') {
+/**
+ * 給卡片根節點掛上 emb-s／emb-m／emb-l／emb-v；auto 時跟著寬度變。
+ * opts.narrowAs：auto 模式下窄寬（< S_MAX）要用哪一種。文章卡有封面時傳 'v'
+ * （手機、側欄上圖下文），沒封面維持 's'。
+ * opts.allowV：這張卡支不支援直式；不支援時明確指定的 v 退成 s。
+ */
+export function watchSize(
+  root: HTMLElement,
+  pref: EmbedSize | 'auto',
+  opts: { narrowAs?: EmbedSize; allowV?: boolean } = {},
+) {
+  const narrow = opts.narrowAs ?? 's';
+  const fixed: EmbedSize | 'auto' = pref === 'v' && !opts.allowV ? 's' : pref;
   const apply = () => {
     const w = root.getBoundingClientRect().width;
     const size: EmbedSize =
-      pref !== 'auto'
-        ? pref
+      fixed !== 'auto'
+        ? fixed
         : w < SIZE_BREAKPOINTS.S_MAX
-          ? 's'
+          ? narrow
           : w < SIZE_BREAKPOINTS.M_MAX
             ? 'm'
             : 'l';
     if (root.dataset.size === size) return;
-    root.classList.remove('emb-s', 'emb-m', 'emb-l');
+    root.classList.remove('emb-s', 'emb-m', 'emb-l', 'emb-v');
     root.classList.add(`emb-${size}`);
     root.dataset.size = size;
   };
   apply();
-  if (pref === 'auto' && typeof ResizeObserver === 'function') {
+  if (fixed === 'auto' && typeof ResizeObserver === 'function') {
     new ResizeObserver(apply).observe(root);
   }
 }
