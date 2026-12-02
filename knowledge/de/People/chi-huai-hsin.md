@@ -1,16 +1,18 @@
 ---
-title: 'Ed H. Chi: Der Taiwanese, der der KI das „Schritt-für-Schritt-Denken“ beibrachte – und kognitive Psychologie in die Maschine brachte'
-description: 'Ed H. Chi, Forschungs-Vizepräsident bei Google DeepMind und Co-Autor der Chain-of-Thought-Arbeit, ließ KI über kognitive Psychologie (Piagets Schema-Theorie) schrittweise schließen – ein Durchbruch, der nur rund 5.000 Dollar Rechenleistung kostete.'
+title: 'Ed Chi: Der Taiwaner, der KI beibrachte, „Schritt für Schritt zu denken“, und die kognitive Psychologie in Maschinen übertrug'
+description: 'Mitautor der wegweisenden Arbeit zum Chain-of-Thought-Verfahren, das KIs befähigt, „Schritt für Schritt zu schlussfolgern“, und Vizepräsident bei Google DeepMind. Dieser in Tamsui aufgewachsene Taiwaner emigrierte im Alter von etwa fünfzehn Jahren mit seiner Mutter, die promovierte, in die USA. Beim Schreiben der pädagogisch-psychologischen Arbeiten seiner Mutter lernte er Piagets Schematheorie kennen; dreißig Jahre später brachte er dieses Konzept des „menschlichen Lernens“ in Maschinen ein und lehrte die KI das schrittweise Schlussfolgern. Dieser Durchbruch, der die KI verändert hat, kostete lediglich etwa 5.000 US-Dollar an Rechenleistung, da es nie ein Problem war, das allein durch Rechenkapazität gelöst werden konnte.'
 date: 2026-06-27
 category: 'People'
 tags:
   [
-    'Persönlichkeiten',
-    'Ed H. Chi',
+    'Personen',
+    'Ed Chi',
+    'Ed Chi',
     'KI',
     'Google DeepMind',
+    'Chain-of-Thought',
     'Chain of Thought',
-    'kognitive Psychologie',
+    'Kognitive Psychologie',
     'Tamsui',
   ]
 subcategory: '科技與企業'
@@ -33,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T06:06:29.037451+00:00'
+translatedAt: '2026-12-02T10:57:08.793793+00:00'
 ---
 
 Während die ganze Welt mit hunderten Millionen Dollar Rechenleistung der KI hinterherjagte, veränderte ein Paper die Art, wie Maschinen schließen – für etwa fünftausend Dollar.
