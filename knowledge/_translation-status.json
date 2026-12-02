@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T04:55:59+08:00",
-    "zhCommitHead": "4eb2559717",
+    "lastUpdated": "2026-12-02T11:50:00+08:00",
+    "zhCommitHead": "104bba9f1f",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -36,9 +36,9 @@
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 6,
-        "metadata_stale": 4,
+        "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1140,
-        "stale": 24,
+        "fresh": 1142,
+        "stale": 22,
         "metadata_stale": 33,
         "missing": 0,
         "orphan": 0
@@ -136654,20 +136654,18 @@
         "ko": {
           "path": "ko/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-05-01T20:54:10+08:00",
+          "translatedAt": "2026-12-02T05:44:25+08:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 21655,
+          "bytes": 20067,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/yoga-lin.md",
@@ -213834,18 +213832,18 @@
         "de": {
           "path": "de/Geography/chiayi-city.md",
           "translatedFrom": "Geography/嘉義市.md",
-          "sourceCommitSha": "cb9b03dad5",
-          "sourceContentHash": "sha256:3c26fdbf6ae8c1e1",
-          "sourceBodyHash": "sha256:de7eeb7836899ba7",
-          "translatedAt": "2026-11-28T01:28:41.764044+00:00",
+          "sourceCommitSha": "e62486bb50",
+          "sourceContentHash": "sha256:b6adc2d6dc1fc049",
+          "sourceBodyHash": "sha256:5ee0d26a37e40625",
+          "translatedAt": "2026-12-02T02:21:20.420125+00:00",
           "translationLastCommit": "b453b191",
           "translationLastModified": "2026-11-28T10:58:32+08:00",
           "inferred": false,
-          "footnoteDefs": 33,
-          "bytes": 55857,
+          "footnoteDefs": 37,
+          "bytes": 56571,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (37→33)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -239616,8 +239614,8 @@
           "sourceContentHash": "sha256:31f94deb249f2a3a",
           "sourceBodyHash": "sha256:014ae5e98376332e",
           "translatedAt": "2026-12-01T19:03:01.087677+00:00",
-          "translationLastCommit": "dd5dba3e",
-          "translationLastModified": "2026-10-21T01:11:59+08:00",
+          "translationLastCommit": "104bba9f",
+          "translationLastModified": "2026-12-02T04:55:59+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 70450,
@@ -239692,18 +239690,18 @@
         "de": {
           "path": "de/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T01:13:31+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-02T02:02:42.544005+00:00",
           "translationLastCommit": "af0f3f97",
           "translationLastModified": "2026-10-21T01:25:04+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 12190,
+          "footnoteDefs": 41,
+          "bytes": 75761,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
