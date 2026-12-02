@@ -1,192 +1,196 @@
 ---
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d707615db91a024a'
-sourceBodyHash: 'sha256:7e08a20853bbe066'
-translatedAt: '2026-06-10T16:43:34Z'
-title: 'Night Market Economics: A Commercial Miracle Without Brands'
-description: "Exploring how Taiwan's night markets create an annual output value of nearly NT$400 billion without brands, decor, or fixed locations"
-datasets:
-  - id: '10918'
-    name: 'Vendor Operating Status Survey'
-    url: 'https://data.gov.tw/dataset/10918'
-    agency: 'Directorate-General of Budget, Accounting and Statistics (DGBAS)'
-    update_freq: 'Every 5 years'
-    why: 'Source census for the 233,000 stalls, 357,000 workers, and NT$395.4 billion revenue cited in this article'
-    verified: 2026-06-10
-  - id: '85028'
-    name: 'Taichung City Registered Night Markets'
-    url: 'https://data.gov.tw/dataset/85028'
-    agency: 'Taichung City Economic Development Bureau'
-    update_freq: 'Irregularly updated'
-    why: 'A city-level slice of a "business model that shouldn''t exist in theory" being inventoried by the government'
-    verified: 2026-06-10
+title: 'Night Market Economics: A Brandless Commercial Miracle'
+description: "Explore how Taiwan's night markets create an economic miracle with nearly NT$400 billion in annual output without brands, decor, or fixed locations."
+date: 2026-03-21
+category: 'Economy'
 tags:
   [
-    'economy',
-    'night market',
+    'Economics',
+    'Night Markets',
     'Taiwan',
-    'business model',
-    'tourism',
-    'street food',
+    'Business Models',
+    'Tourism',
+    'Street Food',
   ]
 subcategory: '經濟發展'
-date: 2026-03-21
-category: Economy
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: false
+datasets:
+  - id: '10918'
+    name: '攤販經營概況調查'
+    url: 'https://data.gov.tw/dataset/10918'
+    agency: '行政院主計總處'
+    update_freq: '每5年'
+    why: '文中 23.3 萬攤、35.7 萬從業人員、3,954 億營收的源頭普查'
+    verified: 2026-06-10
+  - id: '85028'
+    name: '臺中市列管夜市'
+    url: 'https://data.gov.tw/dataset/85028'
+    agency: '臺中市政府經濟發展局'
+    update_freq: '不定期更新'
+    why: '「理論上不該存在的商業模式」被政府列管成正式清單的城市切片'
+    verified: 2026-06-10
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Economy/夜市經濟學.md'
+sourceCommitSha: 'a14b69e3c2'
+sourceContentHash: 'sha256:da244b88fbe07468'
+sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
+translatedAt: '2026-12-02T14:53:08+08:00'
 ---
 
-> Every evening at six o'clock, 233,000 stalls across Taiwan light up simultaneously. No unified brand, no lavish decor, not even a fixed location — yet these seemingly "unprofessional" small stalls create an annual output value of nearly NT$400 billion, supporting 470,000 families. This is the world's strangest business model, and Taiwan's most successful economic experiment.
+> Every evening at six o'clock, 233,000 stalls across Taiwan light up simultaneously. There is no unified branding, no luxury decor, and not even fixed locations; yet these seemingly "unprofessional" little stalls generate nearly NT$400 billion in annual output and support 470,000 families. This is the strangest business model in the world, and Taiwan's most successful economic experiment.
 
-On a winter night in 2024, Shilin Night Market is packed with people. A business school professor from Germany, while savoring oyster vermicelli (oh-ah-jian), asks his guide in bewilderment: "These stalls have no brand identity, no standardized processes, not even a decent sign. Why can they still attract so many people? In Europe, a business like this would have folded long ago."
+On a winter night in 2024, Shilin Night Market was teeming with crowds. A business school professor from Germany, while tasting _o-a-chian_ (oyster omelet), asked his guide in confusion: "These stalls have no brand identity, no standardized processes, and not even decent signage. Why do they still attract so many people? In Europe, this kind of business would have gone bankrupt long ago."
 
-This question cuts straight to the core paradox of Taiwan's night markets.
+This question strikes at the core paradox of Taiwan's night markets.
 
-## A Business Model That Theoretically Should Not Exist
+## A Business Model That Theoretically Shouldn't Exist
 
-From the perspective of business theory, night market vendors violate almost every basic principle of a "successful enterprise":
+From a business theory perspective, night market vendors violate almost every fundamental principle of a "successful enterprise":
 
-**No brand strategy**: Most stalls have only handwritten signs, or even no formal name at all. Shilin Night Market has more than 500 stalls, but fewer than one in ten are known by name.
+**No branding strategy**: Most stalls have only handwritten signs and even lack formal names. Shilin Night Market has over 500 stalls, but fewer than one-tenth can be named.
 
-**No standardization**: The same oyster vermicelli (oh-ah-jian) can have entirely different flavors, portion sizes, and prices at different stalls. This is unimaginable in McDonald's world of standardization.
+**No standardization**: The same dish of _o-a-chian_ might have completely different flavors, portions, and prices at different stalls. This is unimaginable in the standardized world of McDonald's.
 
-**No fixed location**: Many night markets themselves are "wandering." Keelung Miaokou Night Market has relocated three times due to urban renewal; the boundary of Ningxia Night Market has continuously changed over time.
+**No fixed locations**: Many night markets themselves are "nomadic." Keelung Miaokou Night Market has relocated three times due to urban renewal, and the boundaries of Ningxia Night Market change over time.
 
-Yet this "should-not-exist" business model has created a stunning economic scorecard.
+However, it is precisely this "shouldn't exist" business model that has produced an astonishing economic report card.
 
 ## The Numerical Secrets Behind NT$400 Billion in Output
 
-According to 2023 government statistics, there are 233,000 stalls nationwide with 357,000 employees and total revenue of approximately NT$395.4 billion. What does this figure mean?
+According to 2023 government statistics, the total number of stalls across Taiwan reached 233,000, with 357,000 employees and a total revenue of approximately NT$395.4 billion. What does this figure represent?
 
-**A job machine bigger than TSMC**: 472,000 people make their living from stalls, accounting for 4.36% of total employment. This is more than the total global headcount of Taiwan's largest company, TSMC.
+**An employment engine larger than TSMC**: 472,000 people make a living by running stalls, accounting for 4.36% of the total workforce. This is more than the total global headcount of Taiwan's largest company, TSMC.
 
-**Fengjia Night Market's monetary code**: Fengjia Night Market alone created NT$9.39 billion in revenue in 2017. On weekdays it draws 30,000 visitors; on holidays more than 100,000. This figure surpasses the annual revenue of many shopping malls.
+**The money code of Feng Chia Night Market**: In 2017 alone, a single Feng Chia Night Market generated NT$9.39 billion in revenue. On weekdays, it sees 30,000 visitors; on weekends, over 100,000. This figure exceeds the annual revenue of many shopping malls. [^2]
 
-**Michelin-certified roadside stalls**: Of the 37 restaurants in the 2025 Taipei Michelin Bib Gourmand recommendations, 7 are night market street snacks. A stall selling oyster vermicelli appears on the same food guide as five-star restaurants.
+**Michelin-certified roadside stalls**: Among the 37 restaurants recommended in the 2025 Taipei Michelin Bib Gourmand guide, seven are night market street food stalls. An _o-a-chian_ stall sits alongside five-star restaurants in the same culinary guide. [^4]
 
-But numbers are only the surface. What is truly interesting is how this system works.
+But numbers are just the surface. What is truly interesting is how this system operates.
 
-## From Carrying-Pole Economy to Mobile Payment
+## From Shoulder Pole Economics to Mobile Payments
 
-The history of Taiwan's night markets can be traced back 200 years. At that time, Han settlers were opening up forests and mountains; food vendors would carry loads on shoulder poles and hawk their wares along the streets, delivering hot and cold foods to the field and mountain edges for the pioneers.
+The history of Taiwan's night markets can be traced back 200 years. At that time, Han Chinese immigrants were reclaiming mountains and forests; street food vendors would carry goods on shoulder poles (_biandàn_), shouting as they walked to deliver various hot and cold foods to the edges of fields and mountains for the workers. [^1]
 
-This DNA of "mobile dining" is still engraved in night market culture today.
+This DNA of "mobile catering" is still etched into night market culture today.
 
-In 1963, Feng Chia University moved from Beitun to Situn in Taichung, bringing 20,000 students. Food stalls began to appear on Wenhua Road, gradually evolving into what is today Taiwan's largest night market.
+In 1963, Feng Chia University moved from Beitun to Xitun in Taichung, bringing 20,000 students with it. Food stalls began appearing on Wenhua Road, gradually developing into the largest night market in Taiwan today.
 
-This is no coincidence. The rise of night markets is always related to "gathering of people flows": temples (worshippers), universities (students), transportation hubs (travelers), residential areas (residents).
+This is no coincidence. The rise of a night market is always linked to "human flow aggregation": temples (believers), universities (students), transportation hubs (travelers), and residential areas (residents).
 
-**The modern night market evolution formula: People flow + cheap + diversity = economic magnet**
+**The Modern Night Market Evolution Formula: Human Flow + Affordability + Diversity = Economic Magnetic Field**
 
-But over the past decade, this formula is being rewritten.
+However, over the past decade, this formula has been being rewritten.
 
-## The Survival Battle of Digital Transformation
+## The Survival War of Digital Transformation
 
-One little-known fact: the number of Taiwanese vendors has been falling rapidly.
+An untold fact is that the number of vendors in Taiwan is rapidly declining.
 
-From 2018 to 2023, the total number of stalls nationwide plummeted from 330,000 to 233,000 — a reduction of nearly 100,000 stalls in five years. The vendor population has declined in parallel.
+From 2018 to 2023, the number of stalls across Taiwan plummeted from 330,000 to 233,000—a reduction of nearly 100,000 stalls in five years. The working population has declined in tandem. [^3]
 
-This is not a short-term business cycle issue, but structural reorganization.
+This is not a short-term economic issue, but a structural reorganization.
 
-**Delivery platforms: a double-edged sword**: Young people are accustomed to swiping their phones to order, rather than strolling night markets. But simultaneously, savvy vendors have started listing on delivery platforms to reach larger trading areas.
+**The double-edged sword of delivery platforms**: Young people are accustomed to ordering via smartphone rather than strolling through night markets. At the same time, savvy vendors have begun listing on delivery platforms to reach larger commercial districts.
 
-**Upgraded consumer expectations**: A new generation of consumers has higher requirements for food safety, environmental hygiene, and payment convenience. The traditionally "dirty and messy" night market is gradually losing its appeal.
+**Upgraded consumer expectations**: The new generation of consumers has higher demands for food safety, environmental hygiene, and payment convenience. Traditional "messy" night markets are gradually losing their appeal.
 
-**Urban renewal pressure**: Many night markets in Taipei face land development pressures. Cheap land is becoming increasingly scarce.
+**Urban renewal pressure**: Many night markets in Taipei face land development pressure. Cheap land is becoming increasingly scarce.
 
-Night markets that have survived are undergoing a transformation toward "fewer but better."
+The surviving night markets are undergoing a transformation toward being "fewer but better."
 
-Taichung's government has pushed a "star certification" system — nearly half of Fengjia Night Market's vendors have received three stars or higher. Ningxia Night Market has been praised by netizens as "the finest night market in Taiwan" and attracts international tourists with its refined approach.
+The Taichung government has promoted a "star rating" system; nearly half of the vendors in Feng Chia Night Market have obtained a three-star rating or higher. Ningxia Night Market has been praised by netizens as "the top night market in Taiwan," attracting international tourists through a refined approach.
 
 ## A Marketing Empire with No Marketing Budget
 
-But the strangest survival mechanism of night markets may not be government certification but a completely spontaneous network of evaluation and advertising.
+But the most peculiar survival mechanism of night markets might not be government certification, but a completely spontaneous network of reviews and advertising.
 
-No vendor can afford an advertising agency, but they don't need one. Taiwan's food YouTubers and Instagram influencers will come on their own — because night markets are inherently great content. A video titled "Shilin Night Market's 10 Must-Eat Stalls" easily passes one million views, with production costs approaching zero and effects better than any TV advertisement.
+No vendor can afford an advertising agency, but they don't need one. Taiwan's food YouTubers and Instagram influencers come on their own—because night markets are naturally "good content." A video titled "Ten Must-Eat Stalls in Shilin Night Market" easily reaches millions of views with near-zero production costs, performing better than any television advertisement.
 
-Then there are Google Maps reviews. Taiwanese people's faith in "how many Google stars" may be the highest in the world. A night market stall that accumulates 4.5 stars or higher with over a thousand reviews has effectively obtained a free permanent advertisement board. Vendors don't need to understand algorithms — consumers will complete everything for them.
+Then there are Google Maps reviews. The level of faith Taiwanese people place in "Google stars" may be the highest in the world. As long as a night market stall accumulates over 4.5 stars and more than a thousand reviews, it is equivalent to having a free, permanent advertising billboard. Vendors don't need to understand algorithms; consumers do everything for them.
 
-The last link is queuing itself. When Taiwanese see a queue, their instinctive reaction is not "it'll take too long, forget it" but rather "it must be delicious." A queue is social proof, free street advertising, and a self-reinforcing cycle — the more people queue, the more people want to queue.
+The final link is the queue itself. The intuitive reaction of Taiwanese people when seeing a line is not "it's taking too long, forget it," but rather "it must be delicious." Queuing is social proof, free street advertising, and a self-reinforcing cycle—the more people queue, the more people want to queue.
 
-Influencer videos → Google reviews accumulate → queuing crowds → more influencers come to film. This system was designed by no one, managed by no one, yet it is more effective than any brand marketing strategy.
+Influencer filming $\rightarrow$ Accumulation of Google reviews $\rightarrow$ Crowds queuing $\rightarrow$ More influencers coming to film. No one designed or manages this system, yet it is more effective than any brand marketing strategy.
 
-This is probably the world's largest "zero-budget marketing ecosystem."
+This is perhaps the world's largest "zero-budget marketing ecosystem."
 
-## A Tourism Policy Miracle Unique to the World
+## A Unique Global Tourism Policy Miracle
 
-Here is where Taiwan's night markets are truly unique: they are written into the core of government tourism policy.
+This is where Taiwan's night markets are truly unique: they are written into the core of government tourism policy.
 
-Very few countries in the world use "roadside stalls" as their official tourism calling card. France has Michelin-starred restaurants, Thailand has massage spas, Taiwan has night markets.
+Few countries in the world treat "roadside stalls" as an official tourism calling card. France has Michelin restaurants, Thailand has massage spas, and Taiwan has night markets.
 
-In 2010, the Tourism Bureau of the Ministry of Transportation held the "Taiwan's Distinctive Night Market Selection," with the president personally presenting awards. Fengjia Night Market and Keelung Miaokou Night Market received the title of "Taiwan's Most Flavorful Night Markets."
+In 2010, the Tourism Bureau of the Ministry of Transportation and Communications held a "Taiwan Specialty Night Market Selection," with the President personally presenting awards. Feng Chia Night Market and Keelung Miaokou Night Market were awarded the title of "Taiwan's Most Delicious Night Market."
 
-What does this mean? The government officially recognized "informal economy" as national soft power.
+What does this mean? The government officially recognizes the "informal economy" as national soft power.
 
-**A tourist's first impression of Taiwan**: Will Smith, Matsushige Yutaka (the solitary gourmet Goro), and director Ang Lee have all visited Ningxia Night Market. For foreigners, night markets represent "real Taiwan" better than Taipei 101.
+**The first impression for tourists**: Figures like Will Smith, Matsushige Yutaka (from _Solitary Gourmet_), and director Ang Lee have all visited Ningxia Night Market. For foreigners, night markets represent "real Taiwan" even more than Taipei 101.
 
-**Post-pandemic recovery indicator**: After the 2022 epidemic eased, night market visitor flows recovered faster than department stores. Because night markets represent the return of "normal life."
+**An indicator of pandemic recovery**: After the easing of the pandemic in 2022, the flow of people in night markets recovered faster than in department stores. This is because night markets represent the return to "normal life."
 
-But this miracle also has a shadow.
+But this miracle also has shadows.
 
-## The Hidden Dangers of "Tourism Nuclear Power Plants"
+## The Hidden Concerns of a "Tourism Nuclear Power Plant"
 
-In 2022, Uho News published a report calling Taiwan's night markets a "dietary cancer" and "tourism nuclear power plant." Though the wording was extreme, it pointed to real problems.
+In 2022, _U-Live Health_ published a report calling Taiwan's night markets "dietary tumors" and "tourism nuclear power plants." While the wording was intense, it pointed out real problems.
 
-**Food safety's gray zone**: In 2016, the government launched "National Night Market Joint Inspections" and found that sauce manufacturers were using expired raw materials, starch products failed hygiene standards, and preservative levels exceeded limits.
+**The periphery of food safety management**: In 2016, the government launched a "National Night Market Joint Inspection," discovering issues such as sauce vendors using expired ingredients, starch products failing hygiene standards, and excessive preservatives.
 
-**Environmental hygiene challenges**: Narrow aisles, mixed fumes, waste collection — these are perennial night market problems. Younger generations are increasingly sensitive to these issues.
+**Environmental hygiene challenges**: Narrow aisles, mixed oil fumes, and garbage collection are perennial problems for night markets. Younger generations are increasingly sensitive to these issues.
 
-**Aging of vendors**: Many stalls have been family-operated for generations; young people are unwilling to take over. Worries about lost skills and declining quality are gradually emerging.
+**Aging workforce**: Many stalls are family-run across generations, but young people are unwilling to take over the business. The concerns of lost skills and declining quality are gradually emerging.
 
-These challenges are compelling night markets to evolve.
+These challenges are forcing night markets to evolve.
 
-## The Next Decade: Digitalization and Refinement in Parallel
+## The Next Decade: Parallel Digitalization and Refinement
 
 The future of Taiwan's night markets is not disappearance, but metamorphosis.
 
-**Technologically empowered new vendors**: An increasing number of vendors are using mobile payment, online ordering, and food traceability systems. Technology allows even small stalls to achieve "big enterprise" management standards.
+**New vendors empowered by technology**: More and more vendors are starting to use mobile payments, online ordering, and ingredient traceability systems. Technology allows small stalls to achieve "large enterprise" management standards.
 
-**Thematic new night markets**: No longer just eating and drinking, but integrating cultural creativity, performances, and experiential activities. Taichung's cultural creative markets and Kaohsiung's Pier-2 night markets are experimenting in this direction.
+**Themed new night markets**: They are no longer just about eating and drinking, but are integrating cultural creativity, performances, and experiential activities. Taichung's cultural creative markets and Kaohsiung's Pier-2 Night Market are both attempting this direction.
 
-**New international standards**: To attract international tourists, night markets are introducing multilingual menus, exotic cuisine, halal certification, and other international elements.
+**New international standards**: To attract international tourists, night markets are beginning to introduce multi-language menus, foreign cuisines, and Halal certification.
 
-**New sustainable thinking**: Reduced plastic packaging, local ingredients, energy conservation — these ESG concepts are changing night markets' operational models.
+**New thinking on sustainable development**: Plastic reduction, local ingredients, and energy saving—these ESG concepts are changing the operating models of night markets.
 
-Most importantly, night markets are still proving an ancient business truth: **what makes customers queue is not a brand, but value.**
+Most importantly, night markets continue to prove an ancient commercial truth: **It is not the brand that makes customers queue, but the value.**
 
-## The Brand Power Without a Brand
+## The Power of a Brandless Brand
 
-The German professor's bewilderment has an answer: Taiwan's night markets don't need a unified brand, because each stall is itself a brand.
+The German professor's confusion has an answer: Taiwan's night markets do not need a unified brand because every stall is a brand in itself.
 
-The owner's craft, the freshness of ingredients, the warmth of service — these unstandardizable "human touches" are precisely the night market's greatest competitive strength.
+The owner's skill, the freshness of ingredients, and the warmth of service—this unstandardizable "human touch" is precisely the greatest competitive advantage of the night market.
 
-In the age of AI and automation, Taiwan's night markets have paradoxically become more precious. They remind us that some commercial values cannot be replicated by algorithms:
+In the era of AI and automation, Taiwan's night markets actually become more precious. They remind us that some commercial values cannot be replicated by algorithms:
 
-Real human interactions, the warmth of handcrafted work, and that unique experience of "only available here."
+The authentic interaction between people, the warmth of handmade production, and that unique experience of "you can only eat this here."
 
-Behind NT$400 billion in output value are 470,000 families' livelihoods, 200 years of continuously evolving commercial wisdom, and the finest demonstration of Taiwan's social resilience.
+Behind the NT$400 billion in output are the livelihoods of 470,000 families, 200 years of evolving commercial wisdom, and the best demonstration of Taiwan's societal resilience.
 
-Night market economics tells us: sometimes, the most "unprofessional" approach turns out to be the most successful business model.
+Night market economics tells us: sometimes, the most "unprofessional" approach is actually the most successful business model.
 
 ---
 
 ## Open Data
 
-The government open data below lets you verify or rebut the claims in this article. Links point to persistent pages on [data.gov.tw](https://data.gov.tw/); readers working with AI can also query the same datasets through Taiwan's open data MCP gateway, [Twinkle Hub](https://hub.twinkleai.tw/).
+The following government open data can allow you to verify or refute the arguments in this article. Links point to persistent pages on [data.gov.tw](https://data.gov.tw/); readers working with AI can also query the same datasets via Taiwan's Open Data MCP gateway, [Twinkle Hub](https://hub.twinkleai.tw/).
 
-- [Vendor Operating Status Survey](https://data.gov.tw/dataset/10918) (DGBAS, surveyed every five years) — The 233,000 stalls, 357,000 workers, and NT$395.4 billion revenue cited in this article come straight from this once-every-five-years census; the next round will rewrite this article directly
-- [Taichung City Registered Night Markets](https://data.gov.tw/dataset/85028) (Taichung City Economic Development Bureau, irregularly updated) — What a "business model that shouldn't exist in theory" looks like once a city government turns it into a formal registry, the slice of a single city
+- [Survey on Stall Operations](https://data.gov.tw/dataset/10918) (Directorate-General of Budget, Accounting and Statistics, R.O.C., surveyed every five years) — The 233,000 stalls, 357,000 employees, and NT$395.4 billion revenue mentioned in the text originate from this quinquennial census; the next survey's figures will directly rewrite this article.
+- [Managed Night Markets in Taichung City](https://data.gov.tw/dataset/85028) (Economic Development Bureau, Taichung City Government, updated irregularly) — A slice of a city showing what a "business model that theoretically shouldn't exist" looks like when officially managed by the government.
 
 ## References
 
-- [Taiwan Panorama: Non-Romantic Legend — Taiwan's Night Market Culture](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10&postname=非浪漫傳奇-──台灣夜市文化)
-- [Taiwan Panorama: Night Market Economy Cash Cow](https://www.taiwan-panorama.com/Articles/Details?Guid=3e79a43b-f9cb-4e69-a202-4746480ee1a1)
-- [FoodNext: Vendor Count Down Nearly 100,000 in 5 Years — Why Is Taiwan's Night Market Economy Undergoing Structural Reorganization?](https://www.foodnext.net/column/columnist/paper/6351135395)
-- Fengjia Night Market Wikipedia entry
-- Ministry of Health and Welfare: Phase Three Food Safety Inspection — Strengthening Night Market Food Safety
-- [Margaret: 2025 Taipei Michelin Bib Gourmand 37 Value Dining Complete List](https://margaret.tw/taipei-bib-gourmand-2018/)
+- Feng Chia Night Market Wikipedia entry
+- Ministry of Health and Welfare: Third Stage Food Safety Inspection to Strengthen Night Market Food Safety
+
+[^1]: [Taiwan Glory Magazine: Non-Romantic Legends—Taiwan's Night Market Culture](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10&postname=非浪漫傳奇-──台灣夜市文化) — A cultural feature from _Taiwan Glory Magazine_ reviewing the evolution of night markets from shoulder-pole shouting to their modern form.
+
+[^2]: [Taiwan Glory Magazine: The Night Market Economic Money Tree](https://www.taiwan-panorama.com/Articles/Details?Guid=3e79a43b-f9cb-4e69-a202-4746480ee1a1) — A report from _Taiwan Glory Magazine_ analyzing the economic output and business models of night markets.
+
+[^3]: [Shi Li: Stall numbers decrease by nearly 100,000 in 5 years; why is Taiwan's night market economy undergoing structural reorganization?](https://www.foodnext.net/column/columnist/paper/6351135395) — An analysis by _Shi Li_ on the reasons behind the structural reorganization causing a near-100,000 stall reduction over five years.
+
+[^4]: [Marie Claire: Complete List of 37 Value-for-Money Michelin Bib Gourmand Restaurants in Taipei 2025](https://margaret.tw/taipei-bib-gourmand-2018/) — A compilation of the 2025 Taipei Michelin Bib Gourmand recommendations, including seven night market street food stalls.

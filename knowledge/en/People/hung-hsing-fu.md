@@ -1,18 +1,18 @@
 ---
-title: 'Hong Ching-fu: The Early Fallen Literary Giant of Local Color Literature'
-description: "Hong Ching-fu (1949–1982), who came from a poor farming family in Erlin, Changhua, taught at Danan Elementary School and Shekou Elementary School in Taichung during the day, while at night he documented the disintegration of traditional Taiwanese villages amidst industrial transformation and the spirit of ordinary people. His works, such as *Black-Faced Qingzai* and *Sanxi*, shook the post-war literary scene, and his writings were selected for high school textbooks, yet he passed away suddenly in a car accident on a typhoon night at age thirty-two, leaving behind one of Taiwan's most sincere and profound rural portraits."
+title: 'Hung Hsing-fu: The Fallen Superstar of Nativist Literature'
+description: 'One of the most important representative novelists of post-war Taiwanese Nativist literature. Born into a poor farming family in Erlin, Changhua, he taught at a primary school in Taichung by day and wrote by night, chronicling the rapidly disintegrating Taiwanese countryside. His works, such as "Black-faced Qing-zai," "Playing Games," and "My Land," won numerous major literary awards. "Playing Games" and his essay "Paper Boat Impressions" have been included in national middle and high school textbooks for many years. Eschewing political slogans, he gave voice to farmers and grassroots figures through rich, vivid life details. He died suddenly in a car accident on the night of Typhoon Andy in 1982 while returning home, at the age of thirty-two.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hong Ching-fu',
-    'Local Color Literature',
+    'Hung Hsing-fu',
+    'Nativist Literature',
     'Taiwanese Literature',
-    'Sanxi',
-    'Black-Faced Qingzai',
+    'Playing Games',
+    'Black-faced Qing-zai',
     'Urban Legends',
-    'Rural Portrait',
-    'Paper Boat Impression',
+    'People of the Countryside',
+    'Paper Boat Impressions',
     'Changhua Literature',
     'Erlin',
     'Shekou Elementary School',
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: 'e413aa732'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-09-19T11:59:01+08:00'
+translatedAt: '2026-12-02T11:16:37.193555+00:00'
 ---
 
 # Hong Ching-fu: The Early Fallen Literary Giant of Local Color Literature

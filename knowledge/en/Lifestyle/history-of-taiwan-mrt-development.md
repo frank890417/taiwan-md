@@ -1,20 +1,21 @@
 ---
-title: "The History of Taiwan's MRT: A Theory of Urban Evolution Written in Blood and Money"
-description: "From the NT$1.64 billion lawsuit involving 209-ton steel beams that claimed four lives, to the fact that even Taipei MRT—the busiest system—cannot cover operating costs from ticket sales—this is the true cost behind Taiwan's entire MRT network."
+title: "Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money"
+description: "A 209-tonne steel beam fell from the sky, claiming 4 lives, with NT$1.64 billion in compensation; even the Taipei MRT with the highest ridership cannot cover its operating costs with fare revenue alone — the true cost behind Taiwan's MRT systems"
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
     'MRT',
-    'transportation',
+    'MRT',
+    'Transportation',
     'Taipei',
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
-    'urban development',
-    'life',
-    'industrial safety',
-    'finance',
+    'Urban Development',
+    'Life',
+    'Occupational Safety',
+    'Finance',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
@@ -25,254 +26,264 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '650297302f'
-sourceContentHash: 'sha256:a2625abf2f2c9ac6'
-sourceBodyHash: 'sha256:be7ef9d711a97133'
-translatedAt: '2026-11-20T08:18:53.226291+00:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T11:37:02.452261+00:00'
 ---
 
-# The History of Taiwan's MRT: A Theory of Urban Evolution Written in Blood and Money
+# Taiwan's MRT Development History: An Urban Evolution Written in Blood and Money
 
-> **30-Second Summary:** Over 1 trillion NTD has been spent on Taiwan's MRT over 30 years, yet even Taipei MRT, the busiest system, relies on advertising revenue to turn a profit.
-> From the NT$1.64 billion lawsuit involving French company Matra, to the tragic incident of a 209-ton steel beam in Taichung, this is a story about ambition, cost, and learning.
+> **30-Second Overview:** Taiwan's MRT systems have cost over NT$1 trillion over 30 years, yet even the Taipei Metro — with the highest ridership — relies on advertising revenue to turn a profit.
+> From the NT$1.64 billion lawsuit with France's Matra, to the deadly 209-tonne steel beam in Taichung,
+> this is a story about ambition, cost, and hard-won lessons.
 
-At 4:58 PM on April 10, 2015, at the intersection of Beitun Road and Wenxin Road in Taichung City, a 209-ton MRT steel girder fell from mid-air. The steel beam crushed two cars, killing four people and injuring four others.
+At 4:58 PM on April 10, 2015, at the intersection of Beitun Road and Wenxin Road in Taichung City, a 209-tonne MRT steel beam fell from mid-air. The beam crushed two cars, killing four people and injuring four others.
 
-At the time, it was evening rush hour, yet the construction site only used traffic cones for "protection," with no road closure or traffic control in place. More absurdly, the Traffic Maintenance Plan stated that "steel box girder construction must be carried out between 11:30 PM and 5:30 AM," but the construction unit began ground support and hoisting of the steel box girder that morning, only faxing a construction notice to the Transportation Bureau at 3:15 PM, stating it would hoist at 4 o'clock—this was not an application, merely a notification.
+The incident occurred during the evening rush hour, yet the construction site was only "protected" by traffic cones, with no road closure or traffic control. Even more absurdly, the traffic maintenance plan explicitly stated that "steel box girder construction must be carried out between 23:30 and 05:30 at night," but the contractor began ground assembly and lifting of the steel box girder that morning, only faxing a construction notice to the Transportation Bureau at 3:15 PM stating that lifting would occur at 4 PM — not an application, merely a notification.
 
-This tragedy forced the complete shutdown of the Taichung MRT Green Line for four months, with the line finally opening in April 2021. It also serves as a mirror reflecting the true face of Taiwan's MRT development: frenzied ambition, astonishing costs, and the difficult process of learning from mistakes.
+This tragedy halted all construction on the Taichung MRT Green Line for four months; the line finally opened in April 2021. It serves as a mirror reflecting the true face of Taiwan's MRT development: reckless ambition, staggering costs, and a painful process of learning from mistakes.
 
-## The Matra Battle: The Expensive Tuition Fee of Taiwan's First MRT
+## The Matra Battle: The Costly Tuition of Taiwan's First Metro
 
-On March 28, 1996, the Muzha Line opened: the beginning of Taiwan's first MRT year officially started. But this beginning was bittersweet.
+March 28, 1996, the Muzha Line opened: Taiwan's metro era officially began. But this beginning was filled with bitterness.
 
-In 1988, French company Matra contracted with the Taipei City MRT Bureau to construct the Muzha Line. Later, civil contractors delayed construction, dragging out Matra’s schedule and leading Matra to demand compensation exceeding two billion NTD. This arbitration and lawsuit dragged on for over twelve years. The city government's final defense was that Matra's claim had expired; in 2005, the Supreme Court ruled against the city government, resulting in a debt of approximately NT$1.64 billion, including interest.
+French company Matra signed a contract with the Taipei Rapid Transit Corporation in 1988 to undertake the Muzha Line. Later, civil construction contractors delayed, which in turn extended Matra's schedule. Matra demanded compensation of over NT$2 billion. This arbitration and litigation dragged on for over twelve years. The city government's final defense was that Matra's statute of limitations had expired. In 2005, the Supreme Court ruled against the city government, finalizing the judgment at approximately NT$1.64 billion including principal and interest.
 
-Beyond the lawsuit, the Muzha Line itself proceeded with bumps and stumbles. In May and September 1993, during testing periods, the Muzha Line suffered two train fires: system integration issues caused one axle to brake while another was still moving; the brakes locked up, causing tire overheating and fire, which brought public confidence in the MRT to rock bottom. By late May 1996, only two months after the Muzha Line opened, Matra abruptly withdrew due to contractual disputes and also prohibited subcontractors from selling parts to Taipei MRT, leading to a temporary system crash. The then-Mayor of Taipei, Chen Shui-bian, famously declared: "If Matra won't pull it, we will pull it ourselves!"
+Beyond the lawsuit, the Muzha Line itself stumbled. In May and September 1993, during testing, the Muzha Line caught fire twice: system integration issues caused one set of axles to brake while the other was still moving; brakes locked up, tires overheated from friction and caught fire. Public confidence in the metro plummeted. In late May 1996, just two months after the Muzha Line opened, Matra withdrew without warning due to contract disputes, even prohibiting subcontractors from selling parts to Taipei Metro. The Muzha Line nearly ground to a halt. Then-Taipei Mayor Chen Shui-bian declared: "Matra won't pull, we'll pull it ourselves!"
 
 > **📝 Curator's Note**
-> When Matra withdrew, they took away critical maintenance manuals and software passwords. North MRT was forced to develop its own operating and maintenance capabilities without original manufacturer support. "Pulling it ourselves" was more than just a slogan.
+> When Matra withdrew, they took the critical maintenance manuals and software passwords with them. Taipei Metro had to develop its own operational and maintenance capabilities without OEM support. "We'll pull it ourselves" was more than just a slogan.
 
-Was this NT$1.64 billion lesson worth it? Looking back today, the Muzha Line (now the Wenhu Line) proved one crucial thing: **Taiwanese people can build an MRT.** Despite its bumpy journey, it is running, and it has been for 30 years.
+Was this NT$1.64 billion lesson worth it? Looking back today, the Muzha Line (now the Wenhu Line) proved one crucial thing: **Taiwanese people can build a metro.** Despite the stumbling process, it runs, and has been running for 30 years.
 
 ## The Tamsui Line Miracle: The True Starting Point of MRT Culture
 
-In 1997, the Tamsui Line opened, and the Taipei MRT truly took flight.
+In 1997, the Tamsui Line opened, and the Taipei Metro truly took off.
 
-Unlike the French technology used for the Muzha Line, the Tamsui Line was built by repurposing the existing Taiwan Railways Administration (TRA) Tamsui Branch Line. The combination of ready-made right-of-way and the learning achievements of Taiwanese engineers finally allowed people in Taiwan to experience a "world-class MRT"—air-conditioned carriages, electronic displays, punctual arrivals, and barrier-free design.
+Unlike the Muzha Line's French technology, the Tamsui Line was rebuilt using the old TRA Tamsui Branch Line right-of-way. The existing right-of-way combined with the learning outcomes of Taiwan's engineers finally let Taiwanese people experience the taste of a "world-class metro"—air-conditioned cars, electronic displays, on-time arrivals, and accessible design.
 
-More importantly, the Tamsui Line established a uniquely Taiwanese "MRT civilization." Eating and drinking are prohibited throughout the entire train, with fines of up to NT$7,500 for violators; passengers must stand on the right when using escalators; and the carriages are as quiet as a library. These rules, which seem like common sense today, were revolutionary social experiments in the 1990s.
+More importantly, the Tamsui Line established Taiwan's unique "MRT civilization." Eating and drinking are prohibited throughout all train cars, with violators facing fines up to NT$7,500; on escalators, everyone stands on the right; inside train cars, it's as quiet as a library. These rules that seem obvious today were revolutionary social experiments in the 1990s.
 
 > **💡 Did You Know?**
-> The ban on eating and drinking in the Taipei MRT is one of the strictest subway regulations in the world. According to Article 50 of the Mass Rapid Transit Act, consuming food or drink in prohibited areas carries a fine between NT$1,500 and NT$7,500; the boundary is marked by the yellow line before the station gates. Yet, it is precisely this persistence that has made the cleanliness of Taipei MRT carriages one of the most lasting impressions for international travelers.
+> The Taipei Metro's ban on eating and drinking is one of the strictest subway regulations in the world. Under Article 50 of the Mass Rapid Transit Act, eating or drinking in prohibited areas carries a fine of NT$1,500 to NT$7,500, with the boundary drawn at the yellow line just before the entry fare gates. Yet it is precisely this insistence that has made the cleanliness of Taipei Metro train cars the most lasting impression for international visitors.
 
-There is a key piece of data regarding the success of the Tamsui Line: it connected Taipei's most densely populated residential areas (Beitou, Shilin, and Datong) with the city center, creating massive commuting demand. When only the Muzha Line was operational, the Taipei MRT carried only 40,000 people per day; after the Tamsui Line joined, that number rose to 85,000. It was only as more lines were connected into the network that passenger volume truly began to scale.
+A key figure behind the Tamsui Line's success: it connected Taipei's densest residential areas (Beitou, Shilin, Datong) with the city center, creating massive commuter demand. When only the Muzha Line existed, the Taipei Metro carried just 40,000 passengers a day; after the Tamsui Line joined, that figure rose to 85,000, and only as the network expanded line by line did ridership truly take off.
 
-**Geographic Advantage + Technical Learning + Cultural Construction = The Tamsui Line Miracle.** This formula has since been imitated by countless cities, but few have successfully replicated it.
+**Geographic advantage + technical learning + cultural construction = the Tamsui Line miracle.** This formula has since been imitated by countless cities, but few have succeeded in replicating it.
 
-## Bannan Line Cross-Network: A Strategic Turning Point for Taipei MRT
+## The Bannan Line's Cross Network: A Strategic Turning Point for the Taipei Metro
 
-In 1999, the Bannan Line opened, and Taipei finally had its first "cross" MRT backbone.
+In 1999, the Bannan Line opened, and Taipei finally had its first "cross-shaped" metro backbone.
 
-The strategic significance of the Bannan Line transcended mere transportation function. It ran through the most prime east-west axis of Taipei—connecting Banqiao, Ximending, Taipei Station, Zhongxiao Fuxing, and Nangang, linking core commercial, political, and transport hubs. More importantly, it began to "redefine" the real estate map of Taipei.
+The Bannan Line's strategic significance transcended its transport function. It runs through Taipei's most vital east-west axis—from Banqiao, Ximending, Taipei Main Station, Zhongxiao Fuxing to Nangang—linking the core zones of commerce, politics, and transportation. Even more importantly, it began to "redefine" Taipei's real estate map.
 
-"MRT housing" became a powerful keyword in property advertisements, causing the city's development focus to shift along the MRT lines.
+"MRT-adjacent housing" became the most powerful keyword in property ads, and the entire city's development center of gravity began shifting toward areas along the MRT lines.
 
-In 2008, Taipei MRT surpassed 3 billion passenger trips cumulatively. The MRT was no longer a "novelty"; it had become a basic infrastructure for Taipei residents.
+In 2008, the Taipei Metro's cumulative ridership surpassed 3 billion trips. The metro was no longer a "novelty" but a fundamental piece of infrastructure for Taipei residents' daily lives.
 
-But the truly shocking data comes later.
+But the truly shocking figures come later.
 
-## The North MRT Paradox: Even Taiwan's Most Successful MRT is Losing Money
+## The Taipei Metro Paradox: Even Taiwan's Most Successful Metro System Loses Money
 
-Taipei MRT is the system with the highest ridership and one of the few that makes money in Taiwan, carrying approximately 2 million passengers daily before the pandemic. But there is a little-known fact: **Taipei MRT’s core business is unprofitable.**
+The Taipei Metro is the highest-ridership metro system in Taiwan and one of the few that turns a profit. Before the pandemic, it carried about 2 million passenger trips per day. But there is a little-known fact: **the Taipei Metro's core business loses money.**
 
-In an interview in 2022, Taipei MRT General Manager Huang Qingxin reviewed financial reports to explain: In 2019, when North MRT reached its peak ridership, ticket revenue was NT$16.74 billion, but operating costs were as high as NT$18 billion, resulting in a **core business loss of NT$1.26 billion**.
+Taipei Metro General Manager Huang Ching-hsin explained while flipping through financial statements in a 2022 interview: in 2019, when Taipei Metro ridership peaked, fare box revenue reached NT$16.74 billion, but operating costs ran as high as NT$18 billion, **resulting in a core business loss of NT$1.26 billion**.
 
-How does Taipei MRT make a profit? The answer is **side businesses**. In 2019, station advertising revenue was about NT$2.5 billion, and rental income from ATMs and telecom companies was about NT$0.5 billion. Through these ancillary businesses, North MRT made a small profit of NT$640 million in 2018 and NT$830 million in 2019. In other words, Taipei MRT is sustained by the billboards and ATMs inside its stations.
+So how does the Taipei Metro make a profit? The answer is **side businesses**. In 2019, station advertising revenue was about NT$2.5 billion, and rent from ATMs, telecom operators, etc. was about NT$500 million. Relying on these ancillary businesses, the Taipei Metro posted overall profits of NT$640 million and NT$830 million in 2018 and 2019 respectively. In other words, the Taipei Metro is kept alive by the advertising billboards and bank ATMs inside its stations.
 
 > **⚠️ Counter-intuitive Truth**
-> According to _Xin News_, only seven subway or MRT systems worldwide—including Hong Kong, Tokyo, Singapore, and Taipei—are profitable. Taipei relies on station advertising and rentals, not ticket sales.
+> According to _New News Weekly_, only seven metro/subway systems in the world — Hong Kong, Tokyo, Singapore, Taipei, and three others — turn a profit. Taipei's seat at this table also relies on station advertising and rent, not the fare box.
 
-This "North MRT Paradox" reveals a cruel reality: **if even Taipei MRT needs advertising revenue to survive, the MRTs of other cities are destined to be loss-making ventures.**
+This "Taipei Metro Paradox" reveals a brutal reality: **if even the Taipei Metro has to rely on advertising revenue to survive, other cities' metro systems are doomed to be money-losers.**
 
-| Highest Ridership but Still Losing (2019 Data) | 2022 _Xin News_ Tally               |
-| :--------------------------------------------- | :---------------------------------- |
-| Taipei MRT: 2 million passengers               | Core business loss: NT$1.26 billion |
-| Kaohsiung MRT: 180,000 passengers              | Cumulative loss: NT$750 million     |
-| Taoyuan Airport MRT: 40,000 passengers         | Cumulative loss: NT$2 billion       |
-| Taichung MRT: 26,000 passengers                | First-year loss: NT$600 million     |
+| Ridership Leader Still Loses Money (2019 Ridership) | 2022 _New News Weekly_ Roundup     |
+| --------------------------------------------------- | ---------------------------------- |
+| Taipei Metro 2 million trips                        | Core business loss NT$1.26 billion |
+| Kaohsiung Metro 180,000 trips                       | Cumulative loss NT$750 million     |
+| Taoyuan Airport MRT 40,000 trips                    | Cumulative loss NT$2 billion       |
+| Taichung Metro 26,000 trips                         | First-year loss NT$600 million     |
 
-## The Kaohsiung Lesson: A Difficult Experiment in Southern Taiwan
+## Kaohsiung Lessons: Southern Taiwan's Difficult Experiment
 
-In 2008, the Kaohsiung MRT Red/Orange Line opened, giving birth to Taiwan's second major MRT city. But Kaohsiung’s fate is distinctly different from Taipei’s.
+In 2008, the Kaohsiung MRT Red and Orange Lines opened, and Taiwan's second MRT city was born. But Kaohsiung's fate was starkly different from Taipei's.
 
-The designed capacity of Kaohsiung MRT was 500,000 passengers per day, but in reality, before the pandemic, it only reached 180,000—only 36% of the expectation. The reasons were structural: lower population density in the Kaohsiung metropolitan area, extremely high motorcycle ownership rates, and an incomplete bus feeder system. More critically, Kaohsiung residents were already accustomed to door-to-door motorcycling; the "last mile" problem is particularly severe in Kaohsiung.
+The Kaohsiung MRT's designed capacity was 500,000 daily trips, but pre-pandemic actual ridership peaked at only 180,000 — just 36% of expectations. The reasons are structural: the Kaohsiung metropolitan area has lower population density, extremely high scooter ownership, and an incomplete bus feeder system. More critically, Kaohsiung residents have long been accustomed to riding scooters door-to-door, making the "last mile" problem especially severe in Kaohsiung.
 
-The Kaohsiung MRT company once faced bankruptcy. In 2013, the Kaohsiung municipal government was forced to amend the BOT contract, taking over the mechanical and electrical assets early, thus assuming the burden of assets that were originally on the MRT company. This was equivalent to the government directly injecting life-saving funds.
+The Kaohsiung Rapid Transit Corporation once faced a bankruptcy crisis. In 2013, the Kaohsiung City Government was forced to amend the BOT contract, taking over the electromechanical assets early and assuming the asset burden originally placed on the KRTC. This amounted to a direct government bailout.
 
-But Kaohsiung did not give up. The light rail ring line opened in sections starting in 2015, completing the full loop in 2024. By supplementing network density with lower construction costs (light rail at about NT$1 billion/km vs. MRT at NT$5 billion/km) and integrating YouBike smiles bicycles, it gradually formed a complex transport model of "MRT + Light Rail + Bicycle."
+But Kaohsiung did not give up. The Circular Light Rail opened in stages starting in 2015, completing the full loop in 2024. Using lower construction costs (light rail at ~NT$1 billion/km vs. MRT at NT$5 billion/km) to strengthen network density, paired with YouBike smile bikes, it gradually formed a "MRT + light rail + bike" composite transport model.
 
-Kaohsiung's experience proves: **the MRT is not a panacea; it requires the complementary transformation of overall transportation policy, urban planning, and lifestyle habits.**
+Kaohsiung's experience proves: **The MRT is no panacea; it requires complementary transformation across overall transport policy, urban planning, and lifestyle habits.**
 
-## Airport MRT and Taoyuan: A Dual Test of Gateway and Commuting
+## Airport MRT and Taoyuan: Dual Test of the International Gateway and Commuter Traffic
 
-In 2017, the Taoyuan Airport MRT opened, giving Taiwan its first "gateway-level" rail transit. Traveling from Taipei Station to Taoyuan Airport in 35 minutes solved the long-standing problem of "gateway transportation."
+In 2017, the Taoyuan Airport MRT began operations, and Taiwan finally had "international gateway-grade" rail transit. The 35-minute ride from Taipei Main Station to Taoyuan Airport solved the long-criticized "gateway transportation" problem.
 
-The Airport MRT offers "pre-check-in" at Taipei Station: travelers can complete baggage check-in and check-in at Taipei Station, then take the MRT lightly to the airport for departure.
+The Airport MRT offers "in-town check-in" at Taipei Main Station: passengers can complete baggage check-in and flight check-in at Taipei Main Station first, then take the MRT lightly to the airport for departure.
 
-However, the Airport MRT also exposed another problem: **the risk of over-reliance on a specific customer base.** Before the pandemic, travelers going to the gateway accounted for 60% of the Taoyuan MRT revenue. After the outbreak, daily ridership dropped from 70,000 to 40,000, resulting in a cumulative loss of about NT$2 billion. Zheng Defa, CEO of the Taoyuan MRT company, stated: "A month when the gateway is closed results in at least NT$100 million in reduced income."
+But the Airport MRT also exposed another problem: **the risk of over-reliance on a specific ridership**. Before the pandemic, passengers heading to the international gateway accounted for 60% of Taoyuan Metro's revenue. After the pandemic broke out, daily ridership fell from 70,000 to 40,000, with accumulated losses of about NT$2 billion. Taoyuan Metro Corporation General Manager Cheng Te-fa said: "Closing the international gateway for one month would reduce revenue by at least NT$100 million."
 
-More embarrassingly, there are many "ghost stations" along the Airport MRT line. At Hengshan Station, daily passenger traffic was only about 300 people in the first half of 2022; within a half-hour, three trains passed with no passengers boarding or alighting. The bus waiting area outside showed "last train has passed," and the surrounding area was an overgrown empty lot.
+More embarrassingly, there are quite a few "ghost stations" along the Airport MRT line. In the first half of 2022, Hengshan Station saw only about 300 daily entries and exits; three trains passed in half an hour with no passengers boarding or alighting. The bus stop outside the station displayed "last bus has departed," surrounded by vacant lots overgrown with weeds.
 
-This scene brings to mind a cruel question: **Are we building an MRT, or are we building a mosquito museum?**
+This scene recalls a cruel question: **Are we building an MRT, or are we building white elephants?**
 
-## The Taichung Tragedy: After the 209-Ton Steel Beam Fell
+## The Taichung Tragedy: After the 209-Tonne Steel Beam Fell
 
-Returning to the tragedy at the beginning of this article.
+Let us return to the tragedy at the beginning of the article.
 
-The investigation report on the Taichung MRT Green Line steel beam collapse reads like an industrial safety disaster textbook:
+The investigation report into the Taichung Metro Green Line steel beam collapse reads like a textbook on industrial safety disasters:
 
-- Cranes did not use wooden planks to distribute pressure from hydraulic supports, causing the asphalt road surface to sink under the weight.
-- The curved girder's center of gravity shifted; excessive "eccentric moment" caused torsion and overturning.
-- The construction site only used traffic cones for protection, with no road closure or control.
-- Construction was originally scheduled for nighttime, but it operated during daytime peak hours.
-- The brother of the deceased foreman, Xie Guanghui, pointed out that a support frame had been requested at the time but rejected by the contractor.
+- The crane's hydraulic outriggers were not fitted with wooden pads to distribute pressure, and the asphalt pavement could not bear the weight and subsided
+- The curved steel beam's center of gravity was offset, and the excessive 「偏心力矩」 caused twisting and toppling
+- The construction site used only traffic cones for protection, with no road closure controls
+- Nighttime construction was originally mandated, yet work was carried out during daytime rush hour
+- The brother of the deceased foreman Hsieh Kuang-hui noted that a request for shoring had been made at the time, but was refused by the contractor
 
-The four victims were: Su Jiazhen (42), Xie Guanghui (57), Du Yao (60), and Liang Xiaokai (26). The youngest, Liang Xiaokai, was only 26, in his prime years.
+Four victims: Su Chia-chen (age 42), Hsieh Kuang-hui (57), Tu Ya-yu (60), Liang Hsiao-kai (26). The youngest, Liang Hsiao-kai, was only 26, in the prime of life.
 
-The legal consequence of this tragedy was: In the first trial, Wang Qisen, a deputy engineer at Taipei MRT Civil Engineering Office II, received an 8-month sentence; Chen Songyan and Du Fangming from Zhonggang Construction Company, along with 7 others, were sentenced to 10 months to 1 year and 6 months, all suspended. Huiyi Engineering Co. was fined NT$200,000. One of the reasons cited by the judge was that Zhonggang Construction had reached a settlement and paid compensation to all families.
+The legal outcome of this tragedy: in the 2018 first-instance ruling, Wang Chi-sen, Deputy Chief Engineer of the Taipei Metro's Second Civil Engineering Division, was sentenced to 8 months; Chen Sung-yen of Far Glory Company, Tu Fang-ming of China Steel Structure Company, and five others received sentences of 10 months to 1 year 6 months, all suspended; and Jinyi Engineering Company was fined NT$200,000. One of the reasons the judge considered was that China Steel Structure had reached settlements with all victims' families and paid compensation.
 
-**After the first trial verdict, four lives were exchanged for probation and a fine of NT$200,000.**
+**The first-instance verdict: four lives lost in exchange for suspended sentences and a NT$200,000 fine.**
 
-On April 25, 2021, the Taichung MRT Green Line finally opened. In its first year of operation, it carried about 26,000 passengers per day, far short of the initial estimate of 80,000.
+On April 25, 2021, the Taichung Metro Green Line finally officially opened for service. Daily ridership in the first year was about 26,000 trips, whereas the original estimate was 80,000.
 
 > **📝 Curator's Note**
-> When the Taichung steel beam collapse occurred, a similar steel box girder hoisting was underway on the ring line project in New Taipei. The difference is that the ring line strictly enforced "night construction + road closure." The same technology, different management, determined life and death.
+> When the Taichung steel beam collapse occurred, the Circular Line project in faraway New Taipei was conducting similar steel box girder lifting operations. The difference: the Circular Line strictly enforced "nighttime construction + road closures." Same technology, different management — the difference between life and death.
 
-## The Secret of Punctuality: A Quality Revolution of 13.92 Million Kilometers
+## The Secret Behind Punctuality: A Quality Revolution of 13.92 Million Kilometers
 
-After experiencing these bloody lessons, an often-overlooked "quality revolution" occurred in Taiwan's MRT industry.
+After enduring these painful lessons, Taiwan's metro industry underwent a largely unnoticed "quality revolution."
 
-Reports indicate that by August 2023, Taipei MRT achieved an average operational distance of **13.92 million kilometers** before a delay exceeding five minutes. How astonishing is this number?
+According to reports, as of August 2023, the Taipei Metro achieved an average of **13.92 million kilometers** before a delay exceeding 5 minutes occurred. How remarkable is this figure?
 
-For comparison: In 2016, the Singapore subway experienced such a delay every 160,000 kilometers; Hong Kong's was every 520,000 kilometers; at that time, Taipei MRT was every 800,000 kilometers. By 2022, the Singapore subway had improved to 2.09 million kilometers.
+For comparison: in 2016, the Singapore MRT experienced such a delay every 160,000 kilometers, the Hong Kong MTR every 520,000 kilometers, and the Taipei Metro at the time every 800,000 kilometers. By 2022, the Singapore MRT had improved to 2.09 million kilometers.
 
-The punctuality rate of various lines in Taipei consistently exceeded **99%**, ranking among the top global public transport systems. This "culture of timeliness" changed the sense of time for Taiwanese people—the phrase "next train arrives in 3 minutes" transformed from a verbal promise into a reliable fact.
+The punctuality rate across all Taipei Metro lines has long exceeded **99%**, placing it among the top in global mass transit systems. This "culture of punctuality" has transformed Taiwanese people's sense of time—"the next train arrives in 3 minutes" has gone from a verbal promise to a reliable fact.
 
-How did this quality revolution happen? A 2018 report by _Asia News Agency_ summarized five key factors:
+How did this quality revolution come about? A 2018 report by 《Asia News Network》 summarized five key factors:
 
-1. **Weekly technical meetings**: Compiling over 7,000 SOPs for various issues.
-2. **Regular simulation drills**: Crisis response capabilities.
-3. **Thorough regular maintenance**: Supervision to ensure quality.
-4. **Long-term employees**: Most of the 5,700 North MRT employees have been with the company for about 10 years, double that of SMRT employees in Singapore.
-5. **Public acceptance**: Under good quality, citizens are willing to ride the MRT with a more civic mindset.
+1. **Weekly technical meetings**: Compiling over 7,000 SOPs addressing various issues
+2. **Regular simulation drills**: Crisis response capability
+3. **Solid regular maintenance**: Supervisory review ensures quality
+4. **Long-tenured staff**: Most of the Taipei Metro's 5,700 employees have about 10 years of tenure, roughly double that of Singapore SMRT staff
+5. **Civic identification**: Under excellent quality, the public is willing to ride the metro with greater civic-mindedness
 
-> **✦** "Every train arriving on time speaks silently: this island takes public life seriously."
+> **✦** "Every train that arrives on time silently tells a story: this island takes public life seriously."
 
-## The Grand Leap of Taiwan's MRT: A Gamble Exceeding 2 Trillion NTD
+## Taiwan's MRT Great Leap Forward: A NT$2 Trillion Gamble
 
-Today, Taiwan is in the "Great MRT Era."
+Today's Taiwan is in the midst of a "Great MRT Era."
 
-According to a 2022 survey by _Xin News_, the total cost of operational and planned MRT lines across Taiwan exceeds over 1 trillion NTD. There are over 20 lines under construction or evaluation, with an estimated investment of another 1.1 trillion NTD, totaling about 500 kilometers—equivalent to building three times the length of Taipei MRT.
+According to a 2022 investigation by 《新新聞》, Taiwan's operational MRT lines have cost over NT$1 trillion, with more than 20 lines under construction or evaluation slated to absorb another NT$1.1 trillion, totaling approximately 500-plus kilometers — equivalent to building three times the length of the Taipei MRT.
 
-| Astonishing Investment Scale                                               | Cruel Operational Reality                                            |
-| :------------------------------------------------------------------------- | :------------------------------------------------------------------- |
-| Over 2 trillion NTD in operational and planned projects                    | Only Taipei makes a small profit; core business is still loss-making |
-| 20+ lines under construction or evaluation                                 | Kaohsiung cumulative loss during the pandemic: NT$750 million        |
-| Underground MRT with high ridership costs about NT$5 billion per kilometer | Taoyuan Airport MRT cumulative loss: approx. NT$2 billion            |
+| Staggering Investment Scale                                      | Harsh Operational Reality                                                 |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Operational + under construction/evaluation exceed NT$2 trillion | Only Taipei overall slightly profitable; core business still losing money |
+| 20+ lines under construction/evaluation                          | Kaohsiung accumulated NT$750 million loss over two pandemic years         |
+| High-capacity underground MRT ~NT$5 billion per km               | Taoyuan Airport MRT accumulated losses ~NT$2 billion                      |
 
-"MRT and light rail" are among the most popular topics in the agendas of county mayors. One senior political figure said, "Currently, calling for an MRT or light rail in various places only adds points to election votes; it never subtracts."
+In county and city chiefs' platforms, "MRT, light rail" are arguably the hottest items. A veteran political figure said: "Now everywhere calls for building MRT, light rail — for votes it only adds points, never subtracts."
 
-The question is: do these new lines truly have demand?
+The question is: do these new lines really have demand?
 
-Take the Tanhai Light Rail in New Taipei as an example. The initial estimated ridership was 44,000 people per day, but in 2021, the actual number was only 19,000 per day, less than half. This is because the population development of the Tanhai new town has been far below expectations: when planned in 1992, it was estimated that 300,000 people would move there by 2014; later, the development scope was reduced to 130,000, and only about 40,000 have actually moved in.
+Take New Taipei's Danhai Light Rail for example. Initial ridership was estimated at 44,000 per day, but 2021 actual daily ridership was only 19,000, less than half. The reason: Danhai New Town's population development fell far short of expectations. When planned in 1992, it estimated 300,000 residents by 2014; later the development scope shrank and was revised down to 130,000, but actually only 40,000-plus moved in.
 
 > **⚠️ Expert Warning**
-> Li Yuxin, director of the Graduate Institute of Transportation at National Cheng Kung University, pointed out that local governments often operate with a "build an MRT" mindset, outsourcing feasibility studies and comprehensive plans to consulting firms; these firms, without contradicting the "owner's" vision, will list "feasible" conditions even when they are impossible, such as developing industrial zones or reducing parking spaces. "However, in the process of constructing and operating transportation infrastructure, these premises are ignored, which is why ridership is considered inflated."
+> National Cheng Kung University Rail Transportation Center Director Li Yu-hsin points out that local governments often have a "build MRT" mentality, outsourcing feasibility studies and comprehensive planning reports to consulting firms; consulting firms don't contradict the "owner's" vision, and even when encountering infeasible situations will list "feasible" conditions, such as developing industrial zones or reducing parking spaces. "But during the transportation construction and operation process, these prerequisite assumptions are ignored, and that's when ridership gets accused of being inflated."
 
-## The Resistance of the Motorcycle Kingdom: Why MRT Cannot Change Traffic Habits?
+## The Motorcycle Kingdom's Resistance: Why the MRT Can't Change Transportation Habits
 
-There is one confusing phenomenon: Taiwan spent 1 trillion NTD building an MRT, yet the number of cars and motorcycles continues to grow.
+There is a puzzling phenomenon: Taiwan spent NT$1 trillion building the MRT, but the number of cars and motorcycles continues to grow.
 
-Despite the dense Taipei MRT network, the public transport usage rate only increased from 39.5% in 2009 to 40.4% in 2020—with almost no change. Former Minister of Transportation He Chen-tan analyzed: "Even in Greater Taipei, it is only a portion of people who originally took the bus switching to the MRT; the overall public transport usage rate remains around 40%."
+The Taipei MRT network is so extensive, yet public transport usage only increased from 39.5% in 2009 to 40.4% in 2020 — almost no change. Former Minister of Transportation and Communications Ho Chen-tan analyzed: "Even in Greater Taipei, it's just that some of the original bus riders switched to the MRT; overall public transport usage remains around 40%."
 
-The situation in Kaohsiung is even worse. After the Kaohsiung MRT opened, the public transport usage rate rose from 9.1% in 2009 to only 9.3% in 2016—still lower than the national average of 18% at that time. During this period, the number of cars in Kaohsiung increased from 790,000 to 930,000, an increase of 140,000 vehicles.
+Kaohsiung's situation is even more severe. After the Kaohsiung MRT opened, public transport usage only rose from 9.1% in 2009 to 9.3% in 2016 — still below the national average of 18% at that time. During the same period, the number of cars in Kaohsiung increased from 790,000 to 930,000, an increase of 140,000 vehicles.
 
-The public transport usage rates in Taichung and Taoyuan have also been consistently below the national average.
+Taichung and Taoyuan's public transport usage rates have long been below the national average.
 
-What is the reason? Zhong Huiyu, deputy director of the Center for Smart Transportation and Innovation at Feng Chia University, summarized it: **"This is a lack of vehicle management policy!"**
+What is the reason? Feng Chia University Smart Transportation and Innovation Center Deputy Director Chung Hui-yu hit the nail on the head: **"This is the lack of car and motorcycle management policies!"**
 
-She pointed out that after Taipei and Kaohsiung built their MRTs, they did not introduce appropriate vehicle management measures. The MRT provided a new option, but the old options were still too convenient.
+She pointed out that after Taipei and Kaohsiung built their MRT systems, neither introduced appropriate vehicle management measures. The MRT provided a new option, but the old option remains too convenient.
 
-**Building an MRT alone cannot change traffic habits. It requires "carrot + stick": the MRT is the carrot; vehicle control is the stick.** Taipei has strengthened car towing and roadside parking fees, and the number of cars has genuinely decreased, but most cities have only offered the carrot.
+**Simply building the MRT cannot change transportation habits. We need "carrot and stick": the MRT is the carrot, car and motorcycle regulation is the stick.** Taipei once strengthened car towing and roadside parking fees, and car numbers actually dropped, but most cities only offered the carrot.
 
-## The Fate of Loss-Making Ventures: Who Will Pay the Bill Exceeding 2 Trillion NTD?
+## The Fate of Money-Losing Ventures: Who Will Foot the Over NT$2 Trillion Bill?
 
-Since even Taipei MRT relies on advertising for profit, other cities' MRTs are destined to lose money—so who will pay these bills?
+Since even the Taipei Metro has to rely on advertising to turn a profit, other cities' metro systems are destined to lose money — so who pays for it?
 
-The answer is: all citizens.
+The answer: the public picks up the tab.
 
-If an MRT line incurs losses exceeding its capital, the local government must inject funds through capital increases, meaning the entire public bears the cost. This is especially true for Taoyuan Airport MRT, which spans three cities (Taipei, New Taipei, and Taoyuan). If it needs to raise capital in the future, it must gain consent from three city councils—a complex political game.
+If a metro's losses exceed its capital, local governments must allocate funds for a capital increase — which amounts to the public bearing the cost. This is especially true for the Taoyuan Airport MRT, which spans Taipei, New Taipei, and Taoyuan. Should it need a capital increase in the future, approval from all three city councils will be required — and behind that lies complex political wrangling.
 
-A person in the MRT industry pointed out: "This involves politics; if the majority parties in the Taipei and New Taipei councils are different from the ruling party of Taoyuan's mayor, they may be unwilling to inject funds for Taoyuan MRT, leading to a crisis for Taoyuan MRT."
+An MRT industry insider noted: "This involves political issues. If the majority parties in the Taipei and New Taipei city councils differ from the ruling mayor's party in Taoyuan, they may well refuse to approve a capital increase to help the Taoyuan Metro out. At that point, the Taoyuan Metro will face a crisis."
 
-Cheng Yongxiang, director of the Department of Transportation Science at National Cheng Kung University, stated bluntly: "The fundamental problem is that there are not enough people": transportation construction must incorporate urban planning from the beginning; economic activity around the MRT is what brings sufficient crowds; otherwise, all debt will be left to future generations.
+National Cheng Kung University Department of Transportation and Communication Management Science Chair Cheng Yung-hsiang bluntly stated that "the root of the problem is simply not enough people": transportation infrastructure must incorporate urban planning from the start; there must be economic activity around metro stations to generate sufficient ridership — otherwise, the debt is all left to future generations.
 
-**Taiwan is betting a certain urban vision on the tax revenue of the next 30 years.**
+**Taiwan is betting the next 30 years of tax revenue on an uncertain urban vision.**
 
-## The Dome of Light in Belle Island: MRT as a Cultural Landmark
+## The Dome of Light at Formosa Boulevard: MRT as Cultural Landmark
 
-But the value of the MRT is not just transportation. They also serve as cultural coordinates for cities.
+But the MRT's value is not just transportation. They have also become cultural coordinates of the city.
 
-The "Dome of Light" at Kaohsiung's Liberty Square Station, created by Italian artist Narcissus Quagliata, is claimed by the Kaohsiung MRT company to be the world's largest single piece of glass art. In 2012, the American travel website BootsnAll ranked it as the second most beautiful subway station in the world.
+The "Dome of Light" at Kaohsiung's Formosa Boulevard Station, created by Italian artist Narcissus Quagliata, is described by the Kaohsiung Rapid Transit Corporation as the world's largest single piece of glass art. In 2012, U.S. travel website BootsnAll selected the world's 15 most beautiful subway stations, with Formosa Boulevard Station ranking second.
 
-Taipei Tamsui Station is an icon for weekend tourism, and the area around Zhongshan Station has developed a unique bookstore street and artistic space. These stations are not just transport nodes; they are symbols of urban identity.
+Taipei's Tamsui Station is synonymous with weekend tourism, while the area around Zhongshan Station has formed a unique bookstore street and arts and culture spaces. These MRT stations are not just transportation hubs, but symbols of urban identity.
 
-From another perspective, Taiwan's MRT is also a successful case study in "civilization experiments." The quiet order inside the carriages, the insistence on a complete ban on eating, and the establishment of a culture of punctuality—these have become showcases for Taiwan's "soft power" internationally.
+From another perspective, Taiwan's MRT is also a successful case of a "civilizational experiment." The quiet order inside train cars, the insistence on a total ban on eating and drinking, the establishment of a punctuality culture—these have all become showcases of "Taiwan's soft power" internationally.
 
 > **💡 International Perspective**
-> When the Singapore subway was in decline, it sought assistance from North MRT, which dispatched senior personnel to Singapore to offer maintenance experience. Taipei MRT transitioned from being a "student" in the 1990s to a "teacher" for other cities in the 2010s. This role change marked Taiwan's maturity in public construction.
+> When the Singapore MRT hit a low point, it sought help from the Taipei Metro, which dispatched a team led by a deputy general manager to Singapore to share maintenance experience. The Taipei Metro transformed from a "student" in the 1990s to a "teacher" for other cities in the 2010s. This role reversal marks Taiwan's maturity in the field of public infrastructure.
 
-## Outlook: Expanding Networks and Future Challenges
+## Outlook: Expanding Network and Future Challenges
 
-As of 2026, Taiwan's MRT system is continuously expanding:
+As of 2026, Taiwan's metro systems continue to expand:
 
-1. **New Opening in 2026**: The San-ying Line in New Taipei (trial operation starts June 30).
-2. **Under Construction**: Taoyuan Green Line (Phase 1 expected completion in 2026), Taipei Ring Line North and South loops, Wanda Line in New Taipei, Yellow Line in Kaohsiung, Blue Line in Taichung (factory work begins June 2025).
-3. **In Planning**: Keelung MRT, Hsinchu Light Rail, Tainan MRT.
+1. **New lines opening in 2026**: New Taipei Sanying Line (trial operation from June 30)
+2. **Under construction**: Taoyuan Green Line (first phase expected to complete in 2026), Taipei Circular Line north-south sections, New Taipei Wanda Line, Kaohsiung Yellow Line, Taichung Blue Line (depot groundbreaking in June 2025)
+3. **In planning**: Keelung Metro, Hsinchu LRT, Tainan Metro
 
-An interesting trend is that newer lines increasingly adopt driverless systems. From the VAL system on the Muzha Line to the fully automated operation of the Ring Line, Taiwan is moving from "adopting foreign technology" toward "independent integration capability."
+```tw-map
+Metros of the three northern, central, and southern metropolitan areas running together per the August 6, 2026 timetable
+Taipei Metropolitan: Taipei Metro, Airport MRT, New Taipei Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: Metro and LRT | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Metro Green Line | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Source: Mini Taiwan Pulse (Migu); Ministry of Transportation TDX Timetable
+```
 
-But the real challenge lies in: how will the MRT system cope when Taiwan enters a super-aged society? Can accessibility facilities keep up with demand? Is the fare adjustment mechanism reasonable? And the most fundamental question—how long can these lines maintain ridership amid population decline?
+An interesting trend is that new lines are increasingly adopting driverless systems. From the Muzha Line's VAL system to the Circular Line's fully automated operation, Taiwan is moving from "importing foreign technology" toward "autonomous integration capability."
+
+But the real challenge lies in: as Taiwan enters a super-aged society, how will the metro systems adapt? Can barrier-free facilities keep up with demand? Is the fare adjustment mechanism reasonable? And the most fundamental question — amid population decline, how long can these lines maintain their ridership?
 
 > **📝 Curator's Note**
-> 30 years ago, Taiwan did not even have one kilometer of MRT. Today, the MRT is the most convincing calling card of Taiwanese urban civilization. Every quiet and orderly carriage, every clean and bright platform, speaks to how this island has learned "public life."
-> The cost is over 2 trillion NTD and several lives. Is the cost worth it? There is no standard answer. But at least we face the cost honestly.
+> Thirty years ago, Taiwan didn't have a single kilometer of metro. Today, the metro is the most persuasive calling card of Taiwan's urban civilization. Every quiet, orderly carriage and every clean, bright platform tells the story of how this island learned "public life."
+>
+> The cost: over NT$2 trillion and several lives. Was the cost worth it? There is no standard answer. But at least we have honestly faced the cost.
 
-From the NT$1.64 billion tuition fee of Matra, to the four lives lost in the Taichung steel beam collapse, and finally to the MRT system known for its punctuality today—the history of Taiwan's MRT development is a theory of urban evolution written in blood and money.
+From the NT$1.64 billion "tuition" paid to France's Matra, to the four lives lost in the Taichung steel beam collapse, to today's metro system renowned for punctuality — the history of Taiwan's metro development is a treatise on urban evolution written in blood and money.
 
-It proves one thing: a society can learn from mistakes and build better systems from painful costs. But the prerequisite is that we must face those costs honestly, not forget them.
+It proves one thing: a society can learn from its mistakes, and can build better systems from painful costs. But the premise is that we must honestly face those costs, not forget them.
 
 ## Further Reading
 
-- [Taiwanese Motorcycle Culture](/en/lifestyle/taiwan-scooter-culture) — How Taiwan's biggest competitor shapes urban life
+- [Taiwan's Motorcycle Culture](/en/lifestyle/taiwan-scooter-culture) — How the metro's biggest competitor shapes urban life
 
 ## References
 
-- [Taipei MRT Corporation Annual Report (2024)](https://www.metro.taipei/)
-- [Kaohsiung MRT Corporation Operating Statistics](https://corp.krtc.com.tw/)
-- [Ministry of Transportation Statistics Query Network: Monthly Passenger Volume of Mass Transit Systems](https://stat.motc.gov.tw/)
-- [Taichung MRT Green Line Steel Beam Collapse - Wikipedia](https://zh.wikipedia.org/zh-tw/臺中捷運綠線鋼梁墜落事故)
-- [Delays Exceeding 5 Minutes After 13.92 Million Kilometers Traveled - Key Commentary Net](https://www.thenewslens.com/article/193682)
-- [MRT Pitfall 1: All of Taiwan Goes Crazy for MRT, Spending Over 2 Trillion to Build a Pile of Loss-Makers? - Xin News](https://new7.storm.mg/article/4499383)
-- [Muzha Line Matra Wins Lawsuit, Taipei Must Pay NT$1.64 Billion - Da Kijuan](https://www.epochtimes.com/b5/5/7/23/n995027.htm)
-- [How Did Taipei MRT Become a "Patchwork MRT"? - Alleyway Sociology](https://twstreetcorner.org/)
-- [Legislative Yuan: Kaohsiung MRT Contract Modification and Early Transfer of M&E Assets Plan](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625)
-- [Taipei Mass Transit Corporation - Regulations on No Eating in the MRT System](https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&sms=87415A8B9CE81B16&s=CBB430D2363C29FC)
-- [North MRT Opens 30 Years: Train Fires, Matra Personnel Withdrawal - TVBS](https://news.tvbs.com.tw/life/3161302)
-- [Train Fire Accident, Foreign Object Crushing Tire! Muzha Line's Difficult Destiny Before Opening - United Daily News Times](https://time.udn.com/udntime/story/122833/7899496)
-- [Taipei MRT Annual Passenger Volume Milestones - TVBS](https://news.tvbs.com.tw/life/1094779)
-- [Taichung Steel Beam Collapse First Trial Verdict - C-News Network](https://news.pts.org.tw/article/404511)
-- [Liberty Square Station - Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99)
-- [New Taipei MRT San-ying Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E4%B8%89%E9%B6%AF%E7%B7%9A)
-- [Taichung MRT Blue Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A)
+- [Taipei Metro Annual Report (2024)](https://www.metro.taipei/)
+- [Kaohsiung Metro Operating Statistics](https://corp.krtc.com.tw/)
+- [Ministry of Transportation and Communications Statistics Query: Monthly Ridership of Mass Rapid Transit Systems](https://stat.motc.gov.tw/)
+- [Taichung Metro Green Line Steel Beam Collapse Accident - Wikipedia](https://zh.wikipedia.org/zh-tw/臺中捷運綠線鋼梁墜落事故)
+- [Only One Delay Over 5 Minutes Every 13.92 Million Kilometers Traveled - The Critical Review Network](https://www.thenewslens.com/article/193682)
+- [Metro Money Pit 1: All Taiwan Crazy for Metro, Spent Over 2 Trillion Why Build So Many Money-Losing Projects? - New News](https://new7.storm.mg/article/4499383)
+- [Muzha Metro Line Matra Wins Lawsuit, Taipei City to Pay NT$1.64 Billion - The Epoch Times](https://www.epochtimes.com/b5/5/7/23/n995027.htm)
+- [How Did Taipei Metro Become "Assembled Metro"? - Alley Mouth Sociology](https://twstreetcorner.org/)
+- [Legislative Yuan: Kaohsiung Metro Contract Amendment Early Transfer of Electromechanical Assets Plan](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10077&pid=139625)
+- [Taipei Rapid Transit Corporation - Regulations Prohibiting Eating and Drinking in Metro System](https://www.metro.taipei/News_Content.aspx?n=566DA580861CEE77&sms=87415A8B9CE81B16&s=CBB430D2363C29FC)
+- [Taipei Metro 30 Years Since Opening: Train Fire, Matra Technical Personnel Withdrawal - TVBS](https://news.tvbs.com.tw/life/3161302)
+- [Train Fire Accident, Foreign Object Causes Tire Blowout! Taipei Metro Muzha Line Fraught with Fate Before Opening - United Daily News Time](https://time.udn.com/udntime/story/122833/7899496)
+- [Taipei Metro Historical Ridership Milestones - TVBS](https://news.tvbs.com.tw/life/1094779)
+- [Taichung Metro Steel Beam Collapse Case First Instance Verdict - PTS News](https://news.pts.org.tw/article/404511)
+- [Formosa Boulevard Station - Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99)
+- [New Taipei Metro Sanying Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E5%8C%97%E6%8D%B7%E9%81%8B%E4%B8%89%E9%B6%AF%E7%B7%9A)
+- [Taichung Metro Blue Line - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A)
