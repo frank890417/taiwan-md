@@ -43,7 +43,14 @@ from pathlib import Path
 from typing import Any, Iterator
 
 from ..types import FileTarget, Severity, Violation
-from ...categories import CATEGORY_FOLDERS
+# 這個套件有兩種載入根：article-health.py 走 `lib.article_health`（相對 import 可用），
+# generate-dashboard-immune.py／prose-flow.py 把 scripts/tools/lib 放進 sys.path 後走頂層
+# `article_health`（相對 import 越界）。registry 會把 import 失敗的 check 靜默剔除，
+# 所以兩條路都要能載入。
+try:
+    from ...categories import CATEGORY_FOLDERS
+except ImportError:
+    from categories import CATEGORY_FOLDERS  # type: ignore  # noqa: E402
 
 
 CHECK_NAME = "viz-health"

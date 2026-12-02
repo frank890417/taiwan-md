@@ -47,3 +47,20 @@ def test_no_python_tool_rewrites_its_own_category_table():
         "`from categories import FOLDER_TO_CATEGORY`（scripts/tools/lib/categories.py）："
         + ", ".join(offenders)
     )
+
+
+def test_viz_health_loads_under_top_level_article_health_root():
+    """generate-dashboard-immune.py 以頂層 `article_health` 載入 registry；
+    import 失敗的 check 會被靜默剔除。2026-12-02 viz_health 改讀共用分類表時
+    一度只寫了相對 import，在這條路上掉出 registry（39 → 38）。"""
+    import subprocess
+
+    code = (
+        "import sys; sys.path.insert(0, 'scripts/tools/lib'); "
+        "from article_health.registry import discover_checks; "
+        "print('viz-health' in discover_checks())"
+    )
+    out = subprocess.run(
+        [sys.executable, "-c", code], cwd=REPO, capture_output=True, text=True
+    )
+    assert out.stdout.strip() == "True", out.stderr[-500:]
