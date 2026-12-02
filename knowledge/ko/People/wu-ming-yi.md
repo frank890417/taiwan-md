@@ -1,19 +1,19 @@
 ---
-title: '우밍이: 복안으로 사라진 타이완을 다시 써내다'
-description: '『미접지』부터 『자전거 도난기』까지 — 우밍이는 복안(複眼)이라는 방법으로 섬의 곤충과 자전거, 전쟁의 기억을 동시에 써낸다. 국제적 번역과 수상은 그 결과일 뿐, 상부터 찾은 뒤 섬을 채운 것이 아니다. 국적 한 줄은 두께일 뿐이다.'
+title: '우밍이: 겹눈으로 사라진 대만을 다시 써 내려가다'
+description: '중화상가(中華商場)의 회랑과 육교 사이에서 자란 구두 가게의 막내아들로, 29세에 《미접지(迷蝶誌)》를 통해 자연 문학 쓰기를 시작하여 현재는 동화대학교 화문학과 교수로 재직 중이다. 그는 곤충, 자전거, 사라진 상가, 그리고 태평양 쓰레기 섬을 하나의 겹눈 안에 담아낸다. 2011년 발표한 《육교 위의 마술사》를 통해 이미 철거된 중화상가를 다시 종이 위에 불러냈으며, 2015년에 출간된 《자전거 도둑(單車失竊記)》의 영문 번역본은 2018년 국제 부커상 롱리스트에 올랐는데, 이는 해당 상의 롱리스트에 이름을 올린 최초의 대만 작가이다.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
     '우밍이',
-    '타이완 문학',
-    '자연 글쓰기',
-    '복안인',
-    '자전거 도난기',
+    '대만 문학',
+    '자연 쓰기',
+    '겹눈을 가진 사람',
+    '자전거 도둑',
     '육교 위의 마술사',
-    '중화상장',
+    '중화상가',
     '국제 부커상',
-    '대릴 스터크',
+    '스다룬',
     '화롄',
     '동화대학교',
     '생태 문학',
@@ -23,7 +23,7 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-07-28
 lastHumanReview: false
-researchReport: reports/research/2026-07/吳明益.md
+researchReport: 'reports/research/2026-07/吳明益.md'
 image: '/article-images/people/zhonghua-market-1965.jpg'
 imageCredit: '行政院新聞局（Public Domain）'
 imageLicense: 'Public Domain'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-09-26T19:10:22+08:00'
+translatedAt: '2026-12-02T20:32:20.764978+00:00'
 ---
 
 # 우밍이: 복안으로 사라진 타이완을 다시 써내다
