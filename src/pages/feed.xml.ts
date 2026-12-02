@@ -1,26 +1,19 @@
 import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
+import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 // RSS Feed generation for Taiwan.md
 export async function GET() {
   const siteUrl = 'https://taiwan.md';
 
-  // Category mapping to folder names
-  const categoryMapping: Record<string, string> = {
-    history: 'History',
-    geography: 'Geography',
-    culture: 'Culture',
-    food: 'Food',
-    art: 'Art',
-    music: 'Music',
-    technology: 'Technology',
-    nature: 'Nature',
-    people: 'People',
-    society: 'Society',
-    economy: 'Economy',
-    lifestyle: 'Lifestyle',
-  };
+  // 分類 slug ↔ 資料夾：src/config/categories.mjs。about 不是內容分類，不進 RSS。
+  // 舊表漏了 politics（2026-05-27 才新增的分類），這一步先照舊排除，下一個 commit 補上。
+  const categoryMapping: Record<string, string> = Object.fromEntries(
+    Object.entries(CONTENT_CATEGORY_FOLDERS).filter(
+      ([slug]) => slug !== 'politics',
+    ),
+  );
 
   const allArticles: any[] = [];
 

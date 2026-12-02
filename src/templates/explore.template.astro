@@ -32,6 +32,10 @@ import {
 import matter from 'gray-matter';
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, join, basename } from 'node:path';
+import {
+  CATEGORY_FOLDERS,
+  CONTENT_CATEGORY_FOLDERS,
+} from '../config/categories.mjs';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -65,20 +69,8 @@ try {
   articlesLast30Days = Number(v.articlesLast30Days) || 0;
 } catch {
   // Fallback — count zh-TW articles directly
-  const folders = [
-    'History',
-    'Geography',
-    'Culture',
-    'Food',
-    'Art',
-    'Music',
-    'Technology',
-    'Nature',
-    'People',
-    'Society',
-    'Economy',
-    'Lifestyle',
-  ];
+  // vitals 讀不到時的退路：數全部內容分類（src/config/categories.mjs；舊表漏 politics）
+  const folders = Object.values(CONTENT_CATEGORY_FOLDERS);
   for (const f of folders) {
     try {
       const dir = resolve(process.cwd(), 'knowledge', f);
@@ -108,20 +100,27 @@ interface PickArticle {
   curationReason?: 'unverified' | 'thin';
 }
 
-const categoryFolders: Array<[string, string, string]> = [
-  ['history', 'History', '📜'],
-  ['geography', 'Geography', '🏞️'],
-  ['culture', 'Culture', '🎭'],
-  ['food', 'Food', '🍜'],
-  ['art', 'Art', '🖌️'],
-  ['music', 'Music', '🎵'],
-  ['technology', 'Technology', '💻'],
-  ['nature', 'Nature', '🌿'],
-  ['people', 'People', '👤'],
-  ['society', 'Society', '👥'],
-  ['economy', 'Economy', '🪙'],
-  ['lifestyle', 'Lifestyle', '🛵'],
+// 探索頁精選的 12 個分類與圖示（照舊不含 about、politics）；資料夾名從 src/config/categories.mjs 查
+const EXPLORE_CATEGORY_EMOJI: Array<[string, string]> = [
+  ['history', '📜'],
+  ['geography', '🏞️'],
+  ['culture', '🎭'],
+  ['food', '🍜'],
+  ['art', '🖌️'],
+  ['music', '🎵'],
+  ['technology', '💻'],
+  ['nature', '🌿'],
+  ['people', '👤'],
+  ['society', '👥'],
+  ['economy', '🪙'],
+  ['lifestyle', '🛵'],
 ];
+const categoryFolders: Array<[string, string, string]> =
+  EXPLORE_CATEGORY_EMOJI.map(([slug, emoji]) => [
+    slug,
+    CATEGORY_FOLDERS[slug],
+    emoji,
+  ]);
 
 const allPicks: PickArticle[] = [];
 for (const [slug, folder, emoji] of categoryFolders) {

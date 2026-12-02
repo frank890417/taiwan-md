@@ -22,6 +22,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
 import { slugifyHeadingId } from './article-render';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 export const QUANT_MODULES = [
   'tw-bars',
@@ -40,23 +41,6 @@ export const QUANT_MODULES = [
 ] as const;
 export type QuantModule = (typeof QUANT_MODULES)[number];
 const QUANT_SET = new Set<string>(QUANT_MODULES);
-
-const CATEGORY_FOLDERS: Record<string, string> = {
-  about: 'About',
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  politics: 'Politics',
-};
 
 export interface CorpusChart {
   /** `${category}/${slug}#${n}`，n 是該篇第幾個量化模組（從 1 起） */
