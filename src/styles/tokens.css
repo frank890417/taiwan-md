@@ -68,12 +68,14 @@
    * body ink, soft ink, surface card, accent link). global.css @layer
    * base reads them; the dark override below flips them in one place.
    */
-  --color-bg: #ffffff;
-  --color-bg-soft: #f8fafc;
-  --color-ink: #1a1a2e;
-  --color-ink-soft: #475569;
-  --color-surface: #ffffff;
-  --color-border: rgba(15, 23, 42, 0.08);
+  /* 2026-12-02 起這組語意 token 的值都由識別系統 v2 提供（下方 --id-*），
+   * 名字留著當語意層；對照表見 reports/design-identity-colors-sitewide-2026-12-02.md §四。 */
+  --color-bg: var(--id-paper);
+  --color-bg-soft: var(--id-paper-2);
+  --color-ink: var(--id-ink-1);
+  --color-ink-soft: var(--id-ink-2);
+  --color-surface: var(--id-paper);
+  --color-border: var(--id-line);
   /* 2026-12-02 起 accent 讀識別系統的臺灣青（原本是 Tailwind 藍 #3b82f6）。
    * 設計報告：reports/design-identity-colors-sitewide-2026-12-02.md */
   --color-accent: var(--id-brand);
@@ -307,16 +309,15 @@
 }
 
 :root[data-theme='dark'] {
-  --color-bg: #050505;
-  --color-bg-soft: #0d0d0f;
-  --color-ink: #f1f5f9;
-  /* slate-300 not slate-400 — at 4-5% body bg the slate-400 (#94a3b8)
-   * read as too dim for sidebar metadata / TOC chrome / "share" labels
-   * etc. slate-300 stays clearly secondary against --color-ink while
-   * remaining legible on near-black. */
-  --color-ink-soft: #cbd5e1;
-  --color-surface: #141418;
-  --color-border: rgba(241, 245, 249, 0.16);
+  /* 2026-12-02 起深色底改成識別系統的 #0f1b1f（原本近黑 #050505）。
+   * surface 刻意指 paper-2：深色卡片要比頁面亮一階，跟舊值的關係一致。
+   * ink-soft 用 ink-2（#b9c6c5，對 paper 9.98:1），比舊的 slate-300 略暗但仍清楚。 */
+  --color-bg: var(--id-paper);
+  --color-bg-soft: var(--id-paper-2);
+  --color-ink: var(--id-ink-1);
+  --color-ink-soft: var(--id-ink-2);
+  --color-surface: var(--id-paper-2);
+  --color-border: var(--id-line);
   --color-accent: var(--id-brand);
   --color-accent-on-ink: #007864;
 
@@ -356,14 +357,16 @@
   --surface-glass-backdrop: rgba(255, 255, 255, 0.04);
   --scene-nature-bg: linear-gradient(
     135deg,
-    #0d1f16 0%,
-    #0a1912 100%
-  ); /* light-mint section → dark forest green */
-  /* 首頁底色節奏的深色對應：在近黑的底上各自抬一點、帶一點色相 */
-  --surface-band-sage: #0f1913;
-  --surface-band-mist: #10141c;
-  --surface-paper: #1a160e;
-  --surface-band-night: #0c2119;
+    #12291e 0%,
+    #0f2219 100%
+  ); /* light-mint section → dark forest green（2026-12-02 隨深色底 #0f1b1f 抬一階） */
+  /* 首頁底色節奏的深色對應：在深色底 #0f1b1f 上各自抬一點、帶一點色相。
+   * 2026-12-02 深色底從近黑 #050505 換成識別系統的 #0f1b1f，舊值（#0f1913 等）
+   * 跟新底幾乎同亮度，色帶節奏會消失，所以整組往上抬；夜色帶反過來壓得比底更深。 */
+  --surface-band-sage: #15291f;
+  --surface-band-mist: #15202c;
+  --surface-paper: #231e14;
+  --surface-band-night: #08130f;
   color-scheme: dark;
 }
 
