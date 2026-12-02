@@ -1,8 +1,8 @@
 ---
 title: 'Energi Angin Lepas Pantai Taiwan: Dari Uji Cobaan Badai di Selat Taiwan, ke Perang Kelangsungan Hidup Rantai Pasokan Energi Hijau Global'
 description: 'Akhir 2025 kapasitas terpasang energi angin lepas pantai Taiwan melebihi 4,4 GW, menghadapi tantangan geologi, penyesuaian kebijakan domestikasi, kontroversi pemilihan pengembang blok, serta kelaparan energi hijau dari raksasa teknologi global — bagaimana eksperimen energi hijau laut ini membentuk ulang urat nadi energi pulau ini?'
+date: 2026-08-12
 category: 'Economy'
-subcategory: '能源與永續'
 tags:
   [
     'energi angin lepas pantai',
@@ -12,18 +12,18 @@ tags:
     'pembangunan berkelanjutan',
     'keamanan energi',
   ]
-date: 2026-08-12
+subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-08-12
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/台灣離岸風電.md'
-sourceCommitSha: '566429f3b'
-sourceContentHash: 'sha256:700b0aadc287b607'
-sourceBodyHash: 'sha256:6479c4ef0aacb1a4'
-translatedAt: '2026-09-12T22:36:22.626634+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:d13b77f8abb90785'
+sourceBodyHash: 'sha256:3a28520e9ce68d26'
+translatedAt: '2026-12-02T09:45:17.411411+00:00'
 ---
 
 Pada Oktober 1999, ketika turbin angin darat pertama berputar di Kecamatan Huxi, Penghu, imajinasi energi hijau Taiwan masih terjebak pada eksperimen skala kecil yang tersebar. Lebih dari dua dekade kemudian, muson timur laut musim dingin di Selat Taiwan tidak lagi sekadar ketakutan dalam mulut para nelayan, melainkan telah menjadi laboratorium alami dengan kepadatan pengembangan tenaga angin lepas pantai tertinggi di dunia dan tantangan teknis paling ekstrem. Per akhir 2025, kapasitas terpasang kumulatif tenaga angin lepas pantai Taiwan telah resmi melampaui ambang 4,4 GW, dengan investasi energi hijau menembus 3 miliar dolar AS [^2]. Pulau ini dengan kecepatan mengejutkan menancapkan lebih dari lima ratus turbin raksasa di lautan [^8], namun pada saat yang sama juga menghadapi gelombang ganda batas geologi, transformasi rantai pasok domestik, konflik hak nelayan, dan geopolitik.
@@ -31,21 +31,30 @@ Pada Oktober 1999, ketika turbin angin darat pertama berputar di Kecamatan Huxi,
 > 📝 **Catatan Kurator:**
 > Banyak orang mengira tenaga angin lepas pantai hanyalah memindahkan kincir angin darat ke laut. Namun di Selat Taiwan, ini adalah pertunjukan jalan tali di bidang rekayasa—di sini ada ancaman taufan paling ketat di dunia, geologi dasar laut yang kompleks, serta permintaan masif akan listrik hijau yang hampir tak terpuaskan dari raksasa teknologi global.
 
-## Ujian Angin Kencang dan Air Dalam: Teknik Laut Terberat di Dunia
+## Ujian Angin Kencang dan Perairan Dalam: Rekayasa Lepas Pantai Paling Berbahaya di Dunia
 
-Untuk mendirikan turbin lepas pantai yang tingginya bisa mencapai ratusan meter di Selat Taiwan, para insinyur menghadapi tantangan paling keras dari alam. Meskipun kedalaman rata-rata Selat Taiwan tidak terlalu ekstrem, dasar lautnya yang berpasir dan longgar, zona gempa yang sering terjadi, serta badai topan yang hebat setiap pergantian musim panas ke gugur, membuat pengalaman pembangunan ladang angin yang matang di Eropa dan Amerika tidak dapat langsung ditiru.
+Untuk mendirikan turbin angin lepas pantai setinggi ratusan meter di Selat Taiwan, para insinyur harus menghadapi tantangan alam yang paling keras. Meskipun kedalaman rata-rata Selat Taiwan tidak dianggap ekstrem, dasar lautnya yang berpasir lunak, zona gempa yang sering terjadi, serta topan kuat yang menerjang setiap pergantian musim panas ke musim gugur, membuat pengalaman pembangunan ladang angin yang matang di Eropa dan Amerika tidak dapat langsung direplikasi.
 
-"Tantangan teknis yang kami hadapi di perairan dalam dan geologi yang kompleks jauh melampaui pengalaman awal di Laut Utara Eropa," kenang seorang manajer proyek senior yang terlibat dalam proyek tenaga angin lepas pantai, "Setiap penancangan fondasi bawah air harus dihitung dengan presisi dalam celah kondisi laut yang buruk; kesalahan kecil saja akan membuat seluruh kapal konstruksi dan peralatannya terjebak dalam kebuntuan."
+"Tantangan teknis yang kami hadapi di perairan dalam dan geologi yang kompleks jauh melampaui pengalaman awal di Laut Utara, Eropa," kenang seorang manajer proyek senior yang terlibat dalam rekayasa angin lepas pantai. "Setiap pemancangan fondasi bawah laut harus dihitung dengan presisi di sela-sela kondisi laut yang buruk; sedikit saja kesalahan, seluruh kapal konstruksi dan peralatan akan terjebak dalam situasi yang tidak bisa bergerak."
 
-Untuk mengatasi tantangan ini, proyek tenaga angin lepas pantai Taiwan secara bertahap maju ke perairan yang lebih dalam, yang tidak hanya memerlukan dukungan kebijakan nasional yang lebih masif, tetapi juga mengubah secara fundamental batas teknis teknik laut Taiwan [^6]. Dari eksplorasi ladang angin demonstrasi awal, hingga penyebaran skala besar di tahap pengembangan blok, Selat Taiwan dalam beberapa tahun singkat telah menjadi arena uji tekanan teknologi teknik laut global.
+Untuk mengatasi tantangan ini, proyek angin lepas pantai Taiwan secara bertahap bergerak menuju perairan yang lebih dalam. Hal ini tidak hanya membutuhkan dukungan kebijakan negara yang lebih besar, tetapi juga mengubah batas teknis rekayasa kelautan Taiwan secara menyeluruh [^6]. Dari tahap eksplorasi ladang angin percontohan di masa awal hingga penyebaran skala besar pada tahap pengembangan blok, Selat Taiwan telah menjadi tempat uji tekanan bagi teknologi rekayasa kelautan global hanya dalam beberapa tahun terakhir.
 
-### Menuju medan perang berikutnya di lautan dalam: Garis depan teknologi turbin mengapung
+```tw-map
+36 lokasi potensial angin lepas pantai membentang dari lepas pantai New Taipei hingga Pingtung, dengan 21 lokasi berada di lepas pantai Changhua
+Wilayah Laut Barat: Lokasi Potensial Angin Lepas Pantai dan Turbin Darat | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Tampilan Dekat Lepas Pantai Changhua | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Sumber: Lapisan lokasi potensial angin lepas pantai Mini Taiwan Pulse (Migu) (diakses pada 2026-12-02, total 36 lokasi); Posisi turbin darat © Kontributor OpenStreetMap
+```
 
-Saat pengembangan fondasi bawah air tipe tetap semakin mendekati batas fisik kedalaman dan geologi, tenaga angin lepas pantai Taiwan terpaksa melangkah ke wilayah tidak diketahui berikutnya—tenaga angin lepas pantai mengapung (Floating Offshore Wind). Berbeda dengan turbin konvensional yang ditanam di dasar laut, turbin mengapung menggunakan platform raksasa dan tali jangkar laut dalam untuk menegakkan turbin di permukaan air, memungkinkan penangkapan energi angin yang lebih kuat dan stabil di perairan luar dengan kedalaman melebihi 50 meter. Namun, hal ini juga menimbulkan tantangan baru bagi teknik laut Taiwan, desain sistem jangkar, dan infrastruktur pelabuhan masa depan, menguji apakah pemerintah dan pengembang mampu menyeimbangkan biaya dan teknologi masa depan [^6].
+### Menuju Medan Perang Berikutnya di Laut Dalam: Garis Depan Teknologi Turbin Terapung
 
-### Tenaga Angin Lepas Pantai dan Keamanan Energi Taiwan
+Ketika pengembangan fondasi bawah laut tipe tetap (fixed-bottom) mulai mendekati batas fisik kedalaman air dan geologi, proyek angin lepas pantai Taiwan dipaksa untuk melangkah ke wilayah tak dikenal berikutnya—angin lepas pantai terapung (_Floating Offshore Wind_). Berbeda dengan turbin tradisional yang terpaku pada dasar laut, turbin terapung menggunakan platform apung raksasa dan kabel jangkar laut dalam untuk menambatkan turbin di permukaan laut, sehingga mampu menangkap energi angin laut dalam yang lebih kuat dan stabil di perairan dengan kedalaman lebih dari 50 meter. Namun, hal ini juga menghadirkan tantangan baru bagi rekayasa kelautan Taiwan, desain sistem tambat (_mooring system_), serta infrastruktur pelabuhan di masa depan, menguji apakah pemerintah dan pengembang dapat mencapai keseimbangan antara biaya dan teknologi mutakhir [^6].
 
-Di era geopolitik global yang sangat tegang, tenaga angin lepas pantai bukan sekadar alat pengurangan karbon, melainkan bagian dari keamanan nasional. Lebih dari 97% energi Taiwan bergantung pada impor, jalur hayat bahan bakar fosil sangat rentan terhadap blokir atau gangguan dalam situasi ekstrim. Ratusan turbin raksasa yang tersebar di perairan lepas pantai pantai barat, lebih tepat disebut sebagai jaringan pembangkitan laut terdistribusi daripada sekadar fasilitas pembangkitan. Namun, struktur terdistribusi ini juga membawa tantangan baru bagi keamanan dan pertahanan. Bagaimana melindungi infrastruktur kritis ini yang terletak di permukaan laut selama perang, serta memastikan ketahanan jaringan transmisi, telah menjadi pertimbangan strategis yang tidak terhindarkan bagi unit keamanan nasional dan Badan Energi dalam mengejar target 13 GW pada 2030 [^7].
+### Angin Lepas Pantai dan Keamanan Energi Taiwan
+
+Di era ketegangan geopolitik global yang tinggi, angin lepas pantai bukan sekadar alat pengurangan karbon, melainkan juga bagian dari keamanan nasional. Lebih dari 97% energi Taiwan bergantung pada impor, sehingga jalur pasokan bahan bakar fosil sangat rentan terhadap blokade atau gangguan dalam situasi ekstrem. Ratusan turbin raksasa yang tersebar di lepas pantai pantai barat lebih tepat disebut sebagai jaringan pembangkit listrik laut terdistribusi daripada sekadar fasilitas pembangkit listrik biasa.
+
+Namun, struktur terdistribusi ini juga membawa tantangan baru dalam hal keamanan dan pertahanan. Bagaimana melindungi infrastruktur kritis yang terletak di permukaan laut ini selama masa perang, serta memastikan ketahanan jaringan transmisi listrik, telah menjadi pemikiran strategis yang tidak dapat dihindari oleh unit keamanan nasional dan Biro Energi saat mendorong target 13GW pada tahun 2030 [^7].
 
 ## Titik Balik Kebijakan In-Country: Melindungi Domestik ke Arah Panggung Internasional
 

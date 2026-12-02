@@ -1,6 +1,6 @@
 ---
 title: 'Ed Chi: Orang Taiwan yang Mengajarkan AI untuk "Berpikir Langkah demi Langkah", Membawa Psikologi Kognitif ke dalam Mesin'
-description: 'Ed Chi adalah Wakil Presiden Penelitian Google DeepMind, serta penulis bersama makalah Chain of Thought yang membuat AI belajar "berpikir langkah demi langkah". Orang Taiwan yang besar di Tamsui ini mengubah konsep "bagaimana manusia belajar" dalam psikologi kognitif (teori skema Piaget) menjadi metode mengajarkan mesin berpenalar. Terobosan yang mengubah AI ini hanya menghabiskan sekitar $5.000 AS, karena masalah itu memang bukanlah sesuatu yang bisa diselesaikan dengan kekuatan komputasi.'
+description: 'Salah satu penulis pendamping makalah tentang Chain of Thought (Rantai Pemikiran) yang memungkinkan AI belajar "bernalar langkah demi langkah", serta Wakil Presiden Riset di Google DeepMind. Orang Taiwan yang tumbuh besar di Tamsui ini bermigrasi ke Amerika Serikat bersama keluarganya pada usia sekitar lima belas tahun mengikuti ibunya yang sedang menempuh studi doktoral; saat membantu ibunya menulis makalah psikologi pendidikan, ia mempelajari teori skema Piaget. Tiga puluh tahun kemudian, ia membawa konsep "bagaimana manusia belajar" ini ke dalam mesin, mengajarkan AI untuk bernalar secara bertahap, dan terobosan yang mengubah AI ini hanya membutuhkan biaya komputasi sekitar NT$5.000, karena masalah tersebut memang bukan tentang kapasitas komputasi.'
 date: 2026-06-27
 category: 'People'
 tags:
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T10:55:26.012052+00:00'
+translatedAt: '2026-12-02T11:02:42.227457+00:00'
 ---
 
 Saat seluruh dunia mengejar AI dengan kekuatan komputasi ratusan juta dolar, ada satu paper yang mengubah cara mesin berpenalar, dengan biaya hanya sekitar lima ribu dolar.

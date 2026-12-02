@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T18:54:29+08:00",
-    "zhCommitHead": "328f234129",
+    "lastUpdated": "2026-12-02T19:15:56+08:00",
+    "zhCommitHead": "a191fc56a6",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,61 +20,37 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1158,
-        "stale": 16,
-        "metadata_stale": 25,
+        "fresh": 1160,
+        "stale": 15,
+        "metadata_stale": 24,
         "missing": 1,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1200,
-        "fresh": 1154,
-        "stale": 17,
+        "fresh": 1155,
+        "stale": 16,
         "metadata_stale": 26,
         "missing": 3,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1154,
-        "stale": 19,
+        "fresh": 1156,
+        "stale": 17,
         "metadata_stale": 24,
         "missing": 3,
         "orphan": 0
       },
       "es": {
         "total_zh": 1200,
-        "fresh": 1153,
-        "stale": 20,
-        "metadata_stale": 24,
+        "fresh": 1155,
+        "stale": 19,
+        "metadata_stale": 23,
         "missing": 3,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1200,
-        "fresh": 1155,
-        "stale": 18,
-        "metadata_stale": 24,
-        "missing": 3,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1200,
-        "fresh": 1152,
-        "stale": 23,
-        "metadata_stale": 22,
-        "missing": 3,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1200,
-        "fresh": 1153,
-        "stale": 19,
-        "metadata_stale": 25,
-        "missing": 3,
-        "orphan": 0
-      },
-      "pt": {
         "total_zh": 1200,
         "fresh": 1157,
         "stale": 16,
@@ -82,35 +58,59 @@
         "missing": 3,
         "orphan": 0
       },
+      "vi": {
+        "total_zh": 1200,
+        "fresh": 1154,
+        "stale": 21,
+        "metadata_stale": 22,
+        "missing": 3,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1200,
+        "fresh": 1155,
+        "stale": 19,
+        "metadata_stale": 23,
+        "missing": 3,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1200,
+        "fresh": 1159,
+        "stale": 14,
+        "metadata_stale": 24,
+        "missing": 3,
+        "orphan": 0
+      },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1144,
+        "fresh": 1147,
         "stale": 27,
-        "metadata_stale": 26,
+        "metadata_stale": 23,
         "missing": 3,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1156,
-        "stale": 18,
-        "metadata_stale": 23,
+        "fresh": 1159,
+        "stale": 16,
+        "metadata_stale": 22,
         "missing": 3,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1159,
-        "stale": 15,
+        "fresh": 1162,
+        "stale": 12,
         "metadata_stale": 23,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1110,
+        "fresh": 1112,
         "stale": 34,
-        "metadata_stale": 53,
+        "metadata_stale": 51,
         "missing": 3,
         "orphan": 0
       }
@@ -9472,8 +9472,8 @@
           "sourceContentHash": "sha256:07b49e94d8bb00c4",
           "sourceBodyHash": "sha256:6a5cae772372b549",
           "translatedAt": "2026-12-02T14:53:14+08:00",
-          "translationLastCommit": "50445860",
-          "translationLastModified": "2026-10-31T08:37:20+08:00",
+          "translationLastCommit": "2f4dbef7",
+          "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 13075,
@@ -12704,8 +12704,8 @@
           "sourceContentHash": "sha256:c3a4908a0251609d",
           "sourceBodyHash": "sha256:cbc4ef323a278cf9",
           "translatedAt": "2026-12-02T14:53:14+08:00",
-          "translationLastCommit": "50445860",
-          "translationLastModified": "2026-10-31T08:37:20+08:00",
+          "translationLastCommit": "2f4dbef7",
+          "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 13640,
@@ -15952,8 +15952,8 @@
           "sourceContentHash": "sha256:ad8cd6f372ac1b76",
           "sourceBodyHash": "sha256:03ed3d94843d83f1",
           "translatedAt": "2026-12-02T14:53:14+08:00",
-          "translationLastCommit": "c9920da9",
-          "translationLastModified": "2026-10-16T00:34:36+08:00",
+          "translationLastCommit": "2f4dbef7",
+          "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 14339,
@@ -21410,8 +21410,8 @@
           "sourceContentHash": "sha256:da244b88fbe07468",
           "sourceBodyHash": "sha256:98c5fe7951ec5d9d",
           "translatedAt": "2026-12-02T14:53:14+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "2f4dbef7",
+          "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
           "footnoteDefs": 4,
           "bytes": 16303,
@@ -36398,20 +36398,18 @@
         "ja": {
           "path": "ja/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:533b8db87f48f6de",
-          "sourceBodyHash": "sha256:8a6bcaa4a83cff70",
-          "translatedAt": "2026-11-17T16:53:01.652998+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:6b7167435cce6612",
+          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
+          "translatedAt": "2026-12-02T10:58:49.730257+00:00",
           "translationLastCommit": "68f9fec4",
           "translationLastModified": "2026-11-18T02:03:33+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 79268,
+          "bytes": 79677,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/nvidia-in-taiwan.md",
@@ -36420,8 +36418,8 @@
           "sourceContentHash": "sha256:6b7167435cce6612",
           "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
           "translatedAt": "2026-12-02T10:39:59.154413+00:00",
-          "translationLastCommit": "e69af44d",
-          "translationLastModified": "2026-11-18T21:16:55+08:00",
+          "translationLastCommit": "2f4dbef7",
+          "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 75233,
@@ -37484,20 +37482,18 @@
         "fr": {
           "path": "fr/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "f024e87e7",
-          "sourceContentHash": "sha256:a50aa44ff04babb9",
-          "sourceBodyHash": "sha256:729d7ab175048563",
-          "translatedAt": "2026-11-19T06:16:26.963646+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:53204fc8cdcc05a0",
+          "sourceBodyHash": "sha256:308aaeecf6d9f871",
+          "translatedAt": "2026-12-02T11:11:00.879376+00:00",
           "translationLastCommit": "a7ae3306",
           "translationLastModified": "2026-11-19T15:18:17+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 60291,
+          "bytes": 60333,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Technology/taiwan-semiconductor-industry.md",
@@ -37538,20 +37534,18 @@
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "f024e87e7",
-          "sourceContentHash": "sha256:a50aa44ff04babb9",
-          "sourceBodyHash": "sha256:729d7ab175048563",
-          "translatedAt": "2026-11-19T16:30:31+08:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:53204fc8cdcc05a0",
+          "sourceBodyHash": "sha256:308aaeecf6d9f871",
+          "translatedAt": "2026-12-02T11:13:17.959995+00:00",
           "translationLastCommit": "27e1caed",
           "translationLastModified": "2026-11-19T17:37:31+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 48852,
+          "bytes": 49792,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-semiconductor-industry.md",
@@ -38042,20 +38036,18 @@
         "en": {
           "path": "en/Technology/mini-taiwan-pulse-civic-tech.md",
           "translatedFrom": "Technology/mini-taiwan-pulse.md",
-          "sourceCommitSha": "f4ae4fb8f",
-          "sourceContentHash": "sha256:0128d89b548611d1",
-          "sourceBodyHash": "sha256:ce5c6e11aac7eea6",
-          "translatedAt": "2026-10-21T00:58:41.106460+00:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:f93c520009732448",
+          "sourceBodyHash": "sha256:0f39c814d64280da",
+          "translatedAt": "2026-12-02T10:57:52.246120+00:00",
           "translationLastCommit": "33b35cf9",
           "translationLastModified": "2026-10-21T10:30:08+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 41277,
+          "bytes": 41814,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/mini-taiwan-pulse-civic-tech.md",
@@ -38078,38 +38070,34 @@
         "ko": {
           "path": "ko/Technology/mini-taiwan-pulse-civic-tech.md",
           "translatedFrom": "Technology/mini-taiwan-pulse.md",
-          "sourceCommitSha": "f4ae4fb8f",
-          "sourceContentHash": "sha256:0128d89b548611d1",
-          "sourceBodyHash": "sha256:ce5c6e11aac7eea6",
-          "translatedAt": "2026-10-21T00:58:53.724622+00:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:f93c520009732448",
+          "sourceBodyHash": "sha256:0f39c814d64280da",
+          "translatedAt": "2026-12-02T10:59:43.380829+00:00",
           "translationLastCommit": "09b7db4c",
           "translationLastModified": "2026-10-21T10:30:20+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 47307,
+          "bytes": 48106,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/mini-taiwan-pulse-civic-tech.md",
           "translatedFrom": "Technology/mini-taiwan-pulse.md",
-          "sourceCommitSha": "f4ae4fb8f",
-          "sourceContentHash": "sha256:0128d89b548611d1",
-          "sourceBodyHash": "sha256:ce5c6e11aac7eea6",
-          "translatedAt": "2026-10-21T00:59:06.949563+00:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:f93c520009732448",
+          "sourceBodyHash": "sha256:0f39c814d64280da",
+          "translatedAt": "2026-12-02T11:00:30.791813+00:00",
           "translationLastCommit": "cba43997",
           "translationLastModified": "2026-10-21T10:30:32+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 46664,
+          "bytes": 47413,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/mini-taiwan-pulse-civic-tech.md",
@@ -38132,20 +38120,18 @@
         "vi": {
           "path": "vi/Technology/mini-taiwan-pulse-civic-tech.md",
           "translatedFrom": "Technology/mini-taiwan-pulse.md",
-          "sourceCommitSha": "f4ae4fb8f",
-          "sourceContentHash": "sha256:0128d89b548611d1",
-          "sourceBodyHash": "sha256:ce5c6e11aac7eea6",
-          "translatedAt": "2026-10-21T00:59:37.462650+00:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:f93c520009732448",
+          "sourceBodyHash": "sha256:0f39c814d64280da",
+          "translatedAt": "2026-12-02T11:11:55.960695+00:00",
           "translationLastCommit": "88fdfbe4",
           "translationLastModified": "2026-10-21T10:30:55+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 55049,
+          "bytes": 55925,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/mini-taiwan-pulse-civic-tech.md",
@@ -38222,20 +38208,18 @@
         "ru": {
           "path": "ru/Technology/mini-taiwan-pulse-civic-tech.md",
           "translatedFrom": "Technology/mini-taiwan-pulse.md",
-          "sourceCommitSha": "f4ae4fb8f",
-          "sourceContentHash": "sha256:0128d89b548611d1",
-          "sourceBodyHash": "sha256:ce5c6e11aac7eea6",
-          "translatedAt": "2026-10-21T01:07:24.743512+00:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:f93c520009732448",
+          "sourceBodyHash": "sha256:0f39c814d64280da",
+          "translatedAt": "2026-12-02T10:56:47.007098+00:00",
           "translationLastCommit": "5a8a3f00",
           "translationLastModified": "2026-10-21T10:39:19+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 60298,
+          "bytes": 62354,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/mini-taiwan-pulse-civic-tech.md",
@@ -53415,10 +53399,10 @@
     },
     "Lifestyle/八仙海岸.md": {
       "zh": {
-        "lastCommit": "c3086aef",
-        "lastModified": "2026-12-02T14:45:16+08:00",
-        "contentHash": "sha256:e3570fbffeac3296",
-        "bodyHash": "sha256:1e6a27ef2caa2f05"
+        "lastCommit": "2f70fdfc",
+        "lastModified": "2026-12-02T14:52:34+08:00",
+        "contentHash": "sha256:cfb51b6fe4e19819",
+        "bodyHash": "sha256:2b13237e3bf933e6"
       },
       "translations": {
         "en": {
@@ -53428,16 +53412,16 @@
           "sourceContentHash": "",
           "sourceBodyHash": "",
           "translatedAt": "2026-12-02T00:00:00.000000+00:00",
-          "translationLastCommit": "c3086aef",
-          "translationLastModified": "2026-12-02T14:45:16+08:00",
+          "translationLastCommit": "2f70fdfc",
+          "translationLastModified": "2026-12-02T14:52:34+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 16918,
+          "footnoteDefs": 11,
+          "bytes": 17189,
           "armorResidue": 0,
           "status": "stale",
           "reason": "zh-moved-forward",
-          "commitsBehind": 1,
-          "diffSummary": "+15 -3"
+          "commitsBehind": 2,
+          "diffSummary": "+17 -3"
         },
         "ja": {
           "status": "missing"
@@ -55541,20 +55525,18 @@
         "ko": {
           "path": "ko/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "650297302f",
-          "sourceContentHash": "sha256:a2625abf2f2c9ac6",
-          "sourceBodyHash": "sha256:be7ef9d711a97133",
-          "translatedAt": "2026-11-20T08:23:00.338605+00:00",
+          "sourceCommitSha": "a4f368cf73",
+          "sourceContentHash": "sha256:d899977bf03dba22",
+          "sourceBodyHash": "sha256:f811f7974ab8aa39",
+          "translatedAt": "2026-12-02T11:09:36.820810+00:00",
           "translationLastCommit": "3c1b3118",
           "translationLastModified": "2026-11-20T17:30:24+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 30574,
+          "bytes": 31262,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+8 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Lifestyle/history-of-taiwan-mrt-development.md",
@@ -55685,20 +55667,18 @@
         "ru": {
           "path": "ru/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "650297302f",
-          "sourceContentHash": "sha256:a2625abf2f2c9ac6",
-          "sourceBodyHash": "sha256:be7ef9d711a97133",
-          "translatedAt": "2026-11-20T08:35:24.913373+00:00",
+          "sourceCommitSha": "a4f368cf73",
+          "sourceContentHash": "sha256:d899977bf03dba22",
+          "sourceBodyHash": "sha256:f811f7974ab8aa39",
+          "translatedAt": "2026-12-02T11:04:50.841168+00:00",
           "translationLastCommit": "313c98ce",
           "translationLastModified": "2026-11-20T17:43:38+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 48210,
+          "bytes": 49252,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+8 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Lifestyle/history-of-taiwan-mrt-development.md",
@@ -56497,38 +56477,34 @@
         "ar": {
           "path": "ar/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "8790dbf1a",
-          "sourceContentHash": "sha256:241f6e09e82258d9",
-          "sourceBodyHash": "sha256:8b4f70704fe27d7e",
-          "translatedAt": "2026-07-27T20:51:38+08:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:2c219e346ff9d935",
+          "sourceBodyHash": "sha256:be88d712b2f83b31",
+          "translatedAt": "2026-12-02T11:14:36.705206+00:00",
           "translationLastCommit": "f1daf600",
           "translationLastModified": "2026-10-10T23:14:31+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 37114,
+          "bytes": 38575,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "8790dbf1a",
-          "sourceContentHash": "sha256:241f6e09e82258d9",
-          "sourceBodyHash": "sha256:8b4f70704fe27d7e",
-          "translatedAt": "2026-07-28T03:07:49+08:00",
+          "sourceCommitSha": "21cf7bc167",
+          "sourceContentHash": "sha256:2c219e346ff9d935",
+          "sourceBodyHash": "sha256:be88d712b2f83b31",
+          "translatedAt": "2026-12-02T11:15:24.924822+00:00",
           "translationLastCommit": "7d2147b6",
           "translationLastModified": "2026-10-10T23:19:55+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 42044,
+          "bytes": 43438,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Lifestyle/transportation-system.md",
@@ -100095,10 +100071,10 @@
     },
     "Politics/2026 台北市長選舉.md": {
       "zh": {
-        "lastCommit": "979985e9",
-        "lastModified": "2026-12-02T14:42:14+08:00",
-        "contentHash": "sha256:209a55411eb98eb2",
-        "bodyHash": "sha256:b66f26d34e29963d"
+        "lastCommit": "2f70fdfc",
+        "lastModified": "2026-12-02T14:52:34+08:00",
+        "contentHash": "sha256:0a2e9d34ed77d047",
+        "bodyHash": "sha256:638fdd68f8ea4f60"
       },
       "translations": {
         "en": {
@@ -115702,20 +115678,18 @@
         "hi": {
           "path": "hi/People/yang-dechang.md",
           "translatedFrom": "People/楊德昌.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:c2aa8f15ab2b1700",
           "sourceBodyHash": "sha256:7119ad62eb825546",
-          "translatedAt": "2026-11-17T21:50:55.989530+00:00",
+          "translatedAt": "2026-12-02T10:54:56.147528+00:00",
           "translationLastCommit": "118f867d",
           "translationLastModified": "2026-11-18T07:25:01+08:00",
           "inferred": false,
           "footnoteDefs": 92,
-          "bytes": 134794,
+          "bytes": 134921,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/yang-dechang.md",
@@ -117801,8 +117775,8 @@
     },
     "People/沈伯洋.md": {
       "zh": {
-        "lastCommit": "979985e9",
-        "lastModified": "2026-12-02T14:42:14+08:00",
+        "lastCommit": "2f70fdfc",
+        "lastModified": "2026-12-02T14:52:34+08:00",
         "contentHash": "sha256:b43736aa4e6fcbc1",
         "bodyHash": "sha256:1cc5266e5fcd69be"
       },
@@ -145748,20 +145722,18 @@
         "en": {
           "path": "en/People/chia-yung-chieh.md",
           "translatedFrom": "People/賈永婕.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
-          "translatedAt": "2026-05-16T22:19:17Z",
+          "translatedAt": "2026-12-02T11:05:28.814915+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 31728,
+          "bytes": 31765,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/chia-yung-chieh.md",
@@ -145802,20 +145774,18 @@
         "es": {
           "path": "es/People/chia-yung-chieh.md",
           "translatedFrom": "People/賈永婕.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
-          "translatedAt": "2026-05-16T22:35:47Z",
+          "translatedAt": "2026-12-02T11:10:02.105197+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 35412,
+          "bytes": 35433,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/chia-yung-chieh.md",
@@ -145910,20 +145880,18 @@
         "ar": {
           "path": "ar/People/chia-yung-chieh.md",
           "translatedFrom": "People/賈永婕.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
-          "translatedAt": "2026-07-30T22:54:35+08:00",
+          "translatedAt": "2026-12-02T11:04:10.598079+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 42108,
+          "bytes": 42325,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/chia-yung-chieh.md",
@@ -150259,8 +150227,8 @@
     },
     "People/蔣萬安.md": {
       "zh": {
-        "lastCommit": "979985e9",
-        "lastModified": "2026-12-02T14:42:14+08:00",
+        "lastCommit": "2f70fdfc",
+        "lastModified": "2026-12-02T14:52:34+08:00",
         "contentHash": "sha256:0febee70bf014a8a",
         "bodyHash": "sha256:b82b3f6f28a00750"
       },
@@ -153196,38 +153164,34 @@
         "fr": {
           "path": "fr/People/stan-shih.md",
           "translatedFrom": "People/施振榮.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b5ded8b5494f423c",
-          "sourceBodyHash": "sha256:fb56cb60a16b87a7",
-          "translatedAt": "2026-11-18T16:17:28.115139+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:c0c68a7d30d1ac37",
+          "sourceBodyHash": "sha256:ff65be9cb90549d3",
+          "translatedAt": "2026-12-02T11:01:24.487460+00:00",
           "translationLastCommit": "71410254",
           "translationLastModified": "2026-11-19T01:42:38+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 67763,
+          "bytes": 68175,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/stan-shih.md",
           "translatedFrom": "People/施振榮.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b5ded8b5494f423c",
-          "sourceBodyHash": "sha256:fb56cb60a16b87a7",
-          "translatedAt": "2026-11-18T14:11:03.395184+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:c0c68a7d30d1ac37",
+          "sourceBodyHash": "sha256:ff65be9cb90549d3",
+          "translatedAt": "2026-12-02T11:02:17.406167+00:00",
           "translationLastCommit": "1533fabc",
           "translationLastModified": "2026-11-18T22:12:33+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 71192,
+          "bytes": 72283,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/stan-shih.md",
@@ -153250,20 +153214,18 @@
         "pt": {
           "path": "pt/People/stan-shih.md",
           "translatedFrom": "People/施振榮.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b5ded8b5494f423c",
-          "sourceBodyHash": "sha256:fb56cb60a16b87a7",
-          "translatedAt": "2026-11-18T16:21:37.226677+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:c0c68a7d30d1ac37",
+          "sourceBodyHash": "sha256:ff65be9cb90549d3",
+          "translatedAt": "2026-12-02T11:03:31.039995+00:00",
           "translationLastCommit": "576fb1dd",
           "translationLastModified": "2026-11-19T00:33:07+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 58062,
+          "bytes": 58430,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/stan-shih.md",
@@ -153286,20 +153248,18 @@
         "ar": {
           "path": "ar/People/stan-shih.md",
           "translatedFrom": "People/施振榮.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b5ded8b5494f423c",
-          "sourceBodyHash": "sha256:fb56cb60a16b87a7",
-          "translatedAt": "2026-11-18T15:05:38.420946+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:c0c68a7d30d1ac37",
+          "sourceBodyHash": "sha256:ff65be9cb90549d3",
+          "translatedAt": "2026-12-02T10:55:53.661776+00:00",
           "translationLastCommit": "1bbf9a1d",
           "translationLastModified": "2026-11-19T00:00:25+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 91516,
+          "bytes": 91797,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/stan-shih.md",
@@ -158796,20 +158756,18 @@
         "id": {
           "path": "id/People/hung-hsing-fu.md",
           "translatedFrom": "People/洪醒夫.md",
-          "sourceCommitSha": "e413aa732",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:7a0754dc62002a77",
           "sourceBodyHash": "sha256:f80ea3550618f493",
-          "translatedAt": "2026-09-23T02:56:16+08:00",
+          "translatedAt": "2026-12-02T11:12:18.500450+00:00",
           "translationLastCommit": "2287660c",
           "translationLastModified": "2026-09-23T04:35:52+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 27020,
+          "bytes": 27352,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/hung-hsing-fu.md",
@@ -158832,20 +158790,18 @@
         "hi": {
           "path": "hi/People/hung-hsing-fu.md",
           "translatedFrom": "People/洪醒夫.md",
-          "sourceCommitSha": "e413aa732",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:7a0754dc62002a77",
           "sourceBodyHash": "sha256:f80ea3550618f493",
-          "translatedAt": "2026-09-23T01:05:23+08:00",
+          "translatedAt": "2026-12-02T11:13:41.729043+00:00",
           "translationLastCommit": "0e249950",
           "translationLastModified": "2026-10-10T23:16:36+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 64973,
+          "bytes": 65390,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/hung-hsing-fu.md",
@@ -158886,20 +158842,18 @@
         "de": {
           "path": "de/People/hung-hsing-fu.md",
           "translatedFrom": "People/洪醒夫.md",
-          "sourceCommitSha": "e413aa732",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:7a0754dc62002a77",
           "sourceBodyHash": "sha256:f80ea3550618f493",
-          "translatedAt": "2026-09-23T21:26:33+08:00",
+          "translatedAt": "2026-12-02T11:05:17.785601+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 30851,
+          "bytes": 31135,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -159022,20 +158976,18 @@
         "id": {
           "path": "id/People/chi-huai-hsin.md",
           "translatedFrom": "People/紀懷新.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
-          "translatedAt": "2026-11-18T10:55:26.012052+00:00",
+          "translatedAt": "2026-12-02T11:02:42.227457+00:00",
           "translationLastCommit": "d0771fe2",
           "translationLastModified": "2026-11-18T20:40:12+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 33334,
+          "bytes": 33601,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/chi-huai-hsin.md",
@@ -159058,20 +159010,18 @@
         "hi": {
           "path": "hi/People/chi-huai-hsin.md",
           "translatedFrom": "People/紀懷新.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
-          "translatedAt": "2026-11-18T13:55:13.360053+00:00",
+          "translatedAt": "2026-12-02T11:03:56.300436+00:00",
           "translationLastCommit": "e1c74ffe",
           "translationLastModified": "2026-11-18T22:47:16+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 75569,
+          "bytes": 76168,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/chi-huai-hsin.md",
@@ -159112,20 +159062,18 @@
         "de": {
           "path": "de/People/chi-huai-hsin.md",
           "translatedFrom": "People/紀懷新.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "6e8928c624",
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
-          "translatedAt": "2026-11-18T06:06:29.037451+00:00",
+          "translatedAt": "2026-12-02T10:57:08.793793+00:00",
           "translationLastCommit": "2718ffe7",
           "translationLastModified": "2026-11-18T14:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 34984,
+          "bytes": 35499,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
