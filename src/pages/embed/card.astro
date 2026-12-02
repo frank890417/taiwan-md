@@ -1,0 +1,266 @@
+---
+/**
+ * /embed/card/?p=<文章路徑> — 文章小卡（給別的網站用 iframe 嵌入）。
+ *
+ * 一張殼頁服務全部文章、全部 13 語：文章語言由路徑決定（en/people/… 就是英文卡），
+ * 資料在瀏覽器端讀 /api/embed/cards/{lang}/{分片}.json（scripts/core/build-embed-data.mjs）。
+ *   ?p=people/林宥嘉          指定文章（也接完整網址）
+ *   ?p=today&lang=en          今天的台灣：每天換一篇（只抽非進化中的文章），同一天所有網站看到同一篇
+ *   ?v=compact                精簡版（不顯示描述與封面）
+ *   ?theme=light|dark         固定深淺色（EmbedLayout 處理）
+ *
+ * 我們修正文章，嵌了這張卡的網站下一次載入就是新的——這是做成 iframe 而不是
+ * 「複製一段 HTML」的理由。未查證的文章照站上同一欄位標「進化中」。
+ * 設計：reports/design-embed-modules-2026-12-02.md
+ */
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+import '../../styles/embed-cards.css';
+import { LANGUAGES, ENABLED_LANGUAGE_CODES } from '../../config/languages.mjs';
+import { useTranslations } from '../../i18n/utils';
+import { getCategoryConfigs } from '../../utils/categoryConfig';
+import { useEmbedT } from '../../i18n/embed';
+import type { Lang } from '../../config/languages';
+
+// 13 語的卡片字典：全部從既有 SSOT 取（ui.ts／latest.ts／categoryConfig），新字住 i18n/embed.ts。
+const dict: Record<string, unknown> = {};
+for (const code of ENABLED_LANGUAGE_CODES) {
+  const t = useTranslations(code as Lang);
+  const e = useEmbedT(code);
+  const cats = getCategoryConfigs(t);
+  dict[code] = {
+    dir: LANGUAGES.find((l) => l.code === code)?.dir ?? 'ltr',
+    rt: t('article.sidebar.readingTimeTemplate' as any),
+    incUnverified: t('curation.stage.incubating.unverified' as any),
+    incThin: t('curation.stage.incubating.thin' as any),
+    verified: t('curation.stage.verified' as any),
+    readFull: e('card.readFull'),
+    notFound: e('card.notFound'),
+    today: e('card.today'),
+    cats: Object.fromEntries(
+      Object.entries(cats).map(([k, c]) => [
+        k,
+        { n: c.name, c: c.color, i: c.icon },
+      ]),
+    ),
+  };
+}
+const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
+---
+
+<EmbedLayout title="文章小卡" lang="zh-TW" canonical="/embed/" dynamic>
+  <script type="application/json" id="twmd-card-dict" set:html={payload} />
+  <article class="emb-card ec" data-ec aria-busy="true">
+    <div class="emb-skeleton" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </article>
+</EmbedLayout>
+
+<script>
+  import {
+    parseArticleRef,
+    articleHref,
+    cardShardUrl,
+    pickDaily,
+    taipeiDay,
+    type ArticleRef,
+  } from '../../utils/embed/client';
+  import {
+    el,
+    readJson,
+    trackedUrl,
+    externalLink,
+    finishCard,
+    showEmpty,
+    setDocLang,
+    fetchJson,
+  } from '../../utils/embed/runtime';
+
+  type Dict = {
+    dir: string;
+    rt: string;
+    incUnverified: string;
+    incThin: string;
+    verified: string;
+    readFull: string;
+    notFound: string;
+    today: string;
+    cats: Record<string, { n: string; c: string; i: string }>;
+  };
+  type Entry = {
+    t: string;
+    d: string;
+    img?: string;
+    rt?: number;
+    cur?: 'incubating' | 'verified';
+    cr?: 'thin' | 'unverified';
+  };
+
+  const { langs, dict } = readJson<{
+    langs: string[];
+    dict: Record<string, Dict>;
+  }>('twmd-card-dict');
+  const root = document.querySelector<HTMLElement>('[data-ec]')!;
+  const params = new URLSearchParams(location.search);
+  const compact = params.get('v') === 'compact';
+  const dictOf = (lang: string) => dict[lang] || dict['zh-TW'];
+
+  function fail(lang: string) {
+    setDocLang(lang, dictOf(lang).dir);
+    showEmpty(root, dictOf(lang).notFound);
+  }
+
+  async function resolveRef(): Promise<{
+    ref: ArticleRef | null;
+    daily: boolean;
+    lang: string;
+  }> {
+    const p = (params.get('p') || '').trim();
+    const qLang = params.get('lang') || 'zh-TW';
+    if (p === 'today') {
+      const lang = langs.includes(qLang) ? qLang : 'zh-TW';
+      const data = await fetchJson<{ pool: string[] }>(
+        `/api/embed/today/${lang}.json`,
+      );
+      const path = pickDaily(data?.pool || [], lang, taipeiDay());
+      const ref = path
+        ? parseArticleRef(lang === 'zh-TW' ? path : `${lang}/${path}`, langs)
+        : null;
+      return { ref, daily: true, lang };
+    }
+    const ref = parseArticleRef(p, langs);
+    return { ref, daily: false, lang: ref?.lang || qLang };
+  }
+
+  async function main() {
+    const { ref, daily, lang } = await resolveRef();
+    if (!ref) return fail(lang);
+    const shard = await fetchJson<Record<string, Entry>>(cardShardUrl(ref));
+    const entry = shard?.[ref.slug];
+    if (!entry) return fail(ref.lang);
+
+    const d = dictOf(ref.lang);
+    setDocLang(ref.lang, d.dir);
+    const cat = d.cats[ref.cat] || { n: ref.cat, c: '#4b5563', i: '' };
+    const href = trackedUrl(articleHref(ref), daily ? 'card-today' : 'card');
+
+    const link = externalLink(href, 'ec-link');
+    root.style.setProperty('--ec-cat', cat.c);
+    if (compact) root.classList.add('is-compact');
+
+    if (entry.img && !compact) {
+      const fig = el('div', 'ec-cover');
+      const img = el('img');
+      img.src = entry.img;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.addEventListener('error', () => fig.remove());
+      fig.append(img);
+      link.append(fig);
+    }
+
+    const body = el('div', 'ec-body');
+    const meta = el('p', 'ec-meta');
+    if (daily) meta.append(el('span', 'ec-today', d.today));
+    meta.append(el('span', 'ec-cat', `${cat.i} ${cat.n}`.trim()));
+    if (entry.rt)
+      meta.append(el('span', '', d.rt.replace('{n}', String(entry.rt))));
+    body.append(meta);
+
+    if (entry.cur === 'incubating') {
+      const label = entry.cr === 'thin' ? d.incThin : d.incUnverified;
+      body.append(el('p', 'emb-pill is-caution', `🌱 ${label}`));
+    } else if (entry.cur === 'verified') {
+      body.append(el('p', 'emb-pill', `🔎 ${d.verified}`));
+    }
+
+    body.append(el('h1', 'ec-title', entry.t));
+    if (!compact && entry.d) body.append(el('p', 'ec-desc', entry.d));
+    body.append(el('span', 'emb-more', d.readFull));
+    link.append(body);
+
+    root.replaceChildren(link);
+    finishCard(root, { openHref: href, title: entry.t });
+  }
+
+  main();
+</script>
+
+<style is:global>
+  /* 文章卡獨有的版面；框、查證小標、骨架、空狀態在 styles/embed-cards.css */
+  .ec {
+    --ec-cat: #4b5563;
+    border-top: 4px solid var(--ec-cat);
+  }
+  .ec-link {
+    display: flex;
+    flex-direction: column;
+    color: inherit;
+    text-decoration: none;
+  }
+  .ec-link:hover .ec-title,
+  .ec-link:focus-visible .ec-title {
+    color: var(--color-accent);
+  }
+  .ec-link:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: -2px;
+  }
+  .ec-cover {
+    aspect-ratio: 16 / 9;
+    max-height: 220px;
+    overflow: hidden;
+    background: var(--color-bg-soft);
+  }
+  .ec-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .ec-body {
+    padding: 0.9rem 1rem 1rem;
+    min-width: 0;
+  }
+  .ec-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    margin: 0 0 0.4rem;
+    font-size: 0.78rem;
+    color: var(--color-ink-soft);
+  }
+  .ec-cat {
+    color: var(--ec-cat);
+    font-weight: 700;
+  }
+  [data-theme='dark'] .ec-cat {
+    color: var(--color-ink);
+  }
+  .ec-today {
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  .ec-title {
+    margin: 0;
+    font-size: 1.12rem;
+    line-height: 1.45;
+    font-weight: 800;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+  }
+  .ec.is-compact .ec-title {
+    font-size: 1rem;
+  }
+  .ec-desc {
+    margin: 0.45rem 0 0;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: var(--color-ink-soft);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+</style>

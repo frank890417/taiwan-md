@@ -8,6 +8,7 @@
  * 複製按鈕是原生 <button>，鍵盤（Tab、Enter、空白鍵）可操作；程式碼區是唯讀
  * textarea，點進去或 Tab 進去會全選，剪貼簿 API 不能用時可以手動複製。
  * 同一頁可以放多個：不寫死 id，腳本從按鈕往上找自己的根節點。
+ * 複製走 src/utils/clipboard.ts（嵌入中心 /embed/ 用同一支）。
  */
 import type { Lang } from '../../config/languages';
 import { useTopicsT } from '../../i18n/topics';
@@ -67,15 +68,7 @@ const rows = code.split('\n').length + 1;
 </div>
 
 <script>
-  function fallbackCopy(field: HTMLTextAreaElement): boolean {
-    field.focus();
-    field.select();
-    try {
-      return document.execCommand('copy');
-    } catch {
-      return false;
-    }
-  }
+  import { copyText } from '../../utils/clipboard';
 
   document
     .querySelectorAll<HTMLElement>('[data-tf-snippet]')
@@ -94,17 +87,7 @@ const rows = code.split('\n').length + 1;
       field.addEventListener('focus', () => field.select());
 
       button.addEventListener('click', async () => {
-        let ok = false;
-        try {
-          if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(field.value);
-            ok = true;
-          } else {
-            ok = fallbackCopy(field);
-          }
-        } catch {
-          ok = fallbackCopy(field);
-        }
+        const ok = await copyText(field.value, field);
         status.textContent = ok
           ? root.dataset.copied || ''
           : root.dataset.failed || '';

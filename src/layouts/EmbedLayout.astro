@@ -36,9 +36,15 @@ export interface Props {
   canonical: string;
   /** 底部一行「資料來源與截止日期」。 */
   sourceNote?: string;
+  /**
+   * 內容由瀏覽器端依網址參數決定的殼頁（/embed/card/、/embed/term/、/embed/stat/）。
+   * 開了之後出處列一定會輸出（沒內容時 hidden），殼頁用 data-embed-source／
+   * data-embed-open 改出處文字與「連回原頁」網址。既有工具內嵌板不傳，外觀不變（出處文字多包一層 span）。
+   */
+  dynamic?: boolean;
 }
 
-const { title, lang, canonical, sourceNote } = Astro.props;
+const { title, lang, canonical, sourceNote, dynamic = false } = Astro.props;
 const t = useTopicsT(lang);
 const ui = uiDir(lang);
 const dir = getLanguage(lang)?.dir ?? 'ltr';
@@ -86,17 +92,18 @@ const canonicalUrl = absoluteUrl(canonical);
     </div>
     <footer class="tf-embed-foot">
       {
-        sourceNote && (
-          <p class="tf-embed-source">
+        (sourceNote || dynamic) && (
+          <p class="tf-embed-source" hidden={!sourceNote}>
             <span class="tf-embed-source-label" dir={ui.dir} lang={ui.lang}>
               {t('embed.footer.source')}
             </span>
-            {sourceNote}
+            <span data-embed-source>{sourceNote}</span>
           </p>
         )
       }
       <p class="tf-embed-brand" dir={ui.dir} lang={ui.lang}>
         <a
+          data-embed-open
           href={canonicalUrl}
           target="_blank"
           rel="noopener"

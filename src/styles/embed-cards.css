@@ -1,0 +1,77 @@
+/*
+ * embed-cards.css — 內容小卡（/embed/card/、/embed/term/、/embed/stat/）共用樣式。
+ *
+ * 卡片由瀏覽器端組出來，Astro 的 scoped style 碰不到動態元素，所以這裡是全域樣式、
+ * class 一律 emb- 開頭。殼頁只放自己獨有的版面（文章卡封面、用語卡大字、數據卡折線）。
+ * 顏色全部走站上的 CSS 變數，深淺色跟著 EmbedLayout 的 ?theme= 與系統設定。
+ * 設計：reports/design-embed-modules-2026-12-02.md §九
+ */
+
+.emb-card {
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+/* 查證狀態小標：進化中／待查證（黃）、深度查證（中性） */
+.emb-pill {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-soft);
+  color: var(--color-ink-soft);
+}
+.emb-pill.is-caution {
+  border-color: #f59e0b66;
+  color: #92400e;
+  background: #fef3c7;
+}
+[data-theme='dark'] .emb-pill.is-caution {
+  color: #fcd34d;
+  background: #78350f55;
+}
+
+/* 卡片底部「看全文／完整詞條／資料台灣」 */
+.emb-more {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.emb-more:hover,
+.emb-more:focus-visible {
+  text-decoration: underline;
+}
+
+.emb-empty {
+  margin: 0;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
+
+/* 讀取中骨架 */
+.emb-skeleton {
+  padding: 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+.emb-skeleton span {
+  height: 0.9rem;
+  border-radius: 6px;
+  background: var(--color-bg-soft);
+}
+.emb-skeleton span:nth-child(2) {
+  height: 1.4rem;
+  width: 75%;
+}
+.emb-skeleton span:nth-child(3) {
+  width: 55%;
+}

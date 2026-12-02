@@ -1,0 +1,575 @@
+---
+/**
+ * /embed/ — 嵌入中心：把 Taiwan.md 的文章、台灣用語、台灣數據放進你的網站。
+ *
+ * 貼網址或選項目 → 下方即時預覽（真的 iframe）→ 複製程式碼。
+ * 程式碼由 src/utils/tools/embed.ts 的 buildEmbedSnippet() 在瀏覽器端產生，
+ * 跟工具頁「嵌入這個工具」同一個形狀（iframe＋收高度訊息的小段 script）。
+ * 也接 ?p=（文章）、?term=（詞條 id）、?stat=（指標 id）、?tool=（內嵌板路徑）直接帶入——文章頁與詞條頁的
+ * 「嵌入」連結就是帶這些參數過來。
+ *
+ * 分頁與殼頁路徑來自 src/utils/embed/registry.ts：內容小卡＋專題登記檔裡的 15 個互動工具內嵌板，
+ * 兩套嵌入在同一張頁找得到。目前只有中文版頁面；卡片本身跟著文章語言走（13 語）。
+ * 設計：reports/design-embed-modules-2026-12-02.md §5.4
+ */
+import Layout from '../../layouts/Layout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { indicatorsData, loc } from '../../utils/data-hub';
+import { getCategoryConfigs } from '../../utils/categoryConfig';
+import { useTranslations } from '../../i18n/utils';
+import { ENABLED_LANGUAGE_CODES, LANGUAGES } from '../../config/languages.mjs';
+import { CONTENT_EMBEDS, listToolEmbeds } from '../../utils/embed/registry';
+
+const t = useTranslations('zh-TW');
+const cats = getCategoryConfigs(t);
+const groups = new Map<string, { id: string; title: string }[]>();
+for (const ind of indicatorsData.indicators) {
+  const key = ind.category;
+  if (!groups.has(key)) groups.set(key, []);
+  groups.get(key)!.push({ id: ind.id, title: loc(ind.title, 'zh-TW') });
+}
+const langOptions = ENABLED_LANGUAGE_CODES.map((code) => ({
+  code,
+  name: LANGUAGES.find((l) => l.code === code)?.displayName ?? code,
+}));
+
+const articleExamples = [
+  { label: '草東沒有派對', value: 'people/草東沒有派對' },
+  { label: '沈葆楨', value: 'people/沈葆楨' },
+  { label: '今天的台灣（每天換一篇）', value: 'today' },
+];
+// 互動工具內嵌板：從專題登記檔讀，專題加了工具這裡就自動多一個選項
+const toolGroups = new Map<
+  string,
+  { path: string; title: string; height: number }[]
+>();
+for (const tool of listToolEmbeds('zh-TW')) {
+  if (!toolGroups.has(tool.topic)) toolGroups.set(tool.topic, []);
+  toolGroups.get(tool.topic)!.push(tool);
+}
+// 分頁＝內容小卡登記表＋互動工具；殼頁路徑、iframe 標題、初始高度都從登記表來
+const tabs = [
+  ...CONTENT_EMBEDS.map((k) => ({ id: k.id, label: k.label })),
+  { id: 'tool', label: '互動工具' },
+];
+const kindMeta = Object.fromEntries(
+  CONTENT_EMBEDS.map((k) => [
+    k.id,
+    { path: k.path, title: k.snippetTitle, height: k.height },
+  ]),
+);
+
+const termExamples = [
+  { label: '影片／視頻', value: 'video' },
+  { label: '計程車／出租車', value: 'taxi' },
+  { label: '頭貼／頭像', value: '頭貼' },
+];
+---
+
+<Layout
+  title="嵌入中心：把台灣放進你的網站"
+  description="把 Taiwan.md 的文章、台灣用語、台灣數據做成小卡，貼一段程式碼就能放進你的網站或部落格。我們修正內容，你網站上的卡片也會跟著更新。"
+  lang="zh-TW"
+>
+  <PageHero
+    eyebrow="EMBED"
+    title="嵌入中心"
+    subtitle="把一篇文章、一個台灣說法、一個台灣數字或一個計算工具，放進你的網站。"
+  />
+  <section class="eb" data-eb>
+    <div class="eb-intro">
+      <p>
+        卡片放在你的網頁上，內容每次都從 Taiwan.md
+        讀。我們修正一個錯字、更新一個數字，你網站上的卡片下一次打開就是新的，不用你重貼。
+      </p>
+      <ul>
+        <li>還沒查證完的文章，卡片上會標「進化中」，跟站上一樣。</li>
+        <li>
+          用語卡以台灣說法為主角；來源還沒查證的詞條，卡片會照實說「來源待查證」。
+        </li>
+        <li>
+          數據卡一律印「資料截至」哪一天，以及出處機關。內容授權 CC BY-SA 4.0。
+        </li>
+      </ul>
+    </div>
+
+    <div class="eb-tabs" role="tablist" aria-label="小卡種類">
+      {
+        tabs.map((tab, i) => (
+          <button
+            type="button"
+            role="tab"
+            data-tab={tab.id}
+            aria-selected={i === 0 ? 'true' : 'false'}
+          >
+            {tab.label}
+          </button>
+        ))
+      }
+    </div>
+    <script
+      type="application/json"
+      id="twmd-embed-kinds"
+      set:html={JSON.stringify(kindMeta)}
+    />
+
+    <div class="eb-grid">
+      <form class="eb-form" data-eb-form onsubmit="return false">
+        <fieldset data-panel="card">
+          <label class="eb-field">
+            <span>文章網址或路徑</span>
+            <input
+              type="text"
+              name="p"
+              inputmode="url"
+              autocomplete="off"
+              placeholder="https://taiwan.md/people/草東沒有派對/"
+            />
+          </label>
+          <p class="eb-chips">
+            {
+              articleExamples.map((x) => (
+                <button type="button" data-fill="p" data-value={x.value}>
+                  {x.label}
+                </button>
+              ))
+            }
+          </p>
+          <label class="eb-field" data-today-only hidden>
+            <span>「今天的台灣」用哪個語言</span>
+            <select name="lang">
+              {langOptions.map((l) => <option value={l.code}>{l.name}</option>)}
+            </select>
+          </label>
+          <label class="eb-field">
+            <span>樣式</span>
+            <select name="v">
+              <option value="">完整（封面＋描述）</option>
+              <option value="compact">精簡（只有標題）</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset data-panel="term" hidden>
+          <label class="eb-field">
+            <span>詞條網址或 id</span>
+            <input
+              type="text"
+              name="id"
+              autocomplete="off"
+              placeholder="https://taiwan.md/terminology/video/"
+            />
+          </label>
+          <p class="eb-chips">
+            {
+              termExamples.map((x) => (
+                <button type="button" data-fill="id" data-value={x.value}>
+                  {x.label}
+                </button>
+              ))
+            }
+          </p>
+          <p class="eb-hint">
+            在<a href="/terminology/">台灣用語詞庫</a
+            >任一詞條頁按「嵌入這個詞條」，會直接帶到這裡。
+          </p>
+        </fieldset>
+
+        <fieldset data-panel="stat" hidden>
+          <label class="eb-field">
+            <span>指標</span>
+            <select name="stat">
+              {
+                [...groups.entries()].map(([cat, list]) => (
+                  <optgroup label={cats[cat]?.name ?? cat}>
+                    {list.map((i) => (
+                      <option value={i.id}>{i.title}</option>
+                    ))}
+                  </optgroup>
+                ))
+              }
+            </select>
+          </label>
+          <label class="eb-field">
+            <span>語言</span>
+            <select name="statLang">
+              <option value="zh-TW">中文</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset data-panel="tool" hidden>
+          <label class="eb-field">
+            <span>工具</span>
+            <select name="tool">
+              {
+                [...toolGroups.entries()].map(([topic, list]) => (
+                  <optgroup label={topic}>
+                    {list.map((x) => (
+                      <option
+                        value={x.path}
+                        data-title={x.title}
+                        data-height={x.height}
+                      >
+                        {x.title}
+                      </option>
+                    ))}
+                  </optgroup>
+                ))
+              }
+            </select>
+          </label>
+          <p class="eb-hint">
+            計算機與查詢工具，資料來源與截止日期印在工具底部。完整清單在<a
+              href="/tools/">工具總覽</a
+            >。
+          </p>
+        </fieldset>
+
+        <label class="eb-field">
+          <span>深淺色</span>
+          <select name="theme">
+            <option value="">跟著訪客的系統設定</option>
+            <option value="light">固定淺色</option>
+            <option value="dark">固定深色</option>
+          </select>
+        </label>
+      </form>
+
+      <div class="eb-out">
+        <p class="eb-label">預覽</p>
+        <div class="eb-preview" data-eb-preview-wrap>
+          <iframe
+            data-eb-preview
+            title="小卡預覽"
+            loading="lazy"
+            style="width:100%;border:0;"
+            height="360"></iframe>
+        </div>
+        <label class="eb-field">
+          <span>嵌入程式碼</span>
+          <textarea
+            data-eb-code
+            readonly
+            rows="10"
+            spellcheck="false"
+            wrap="off"></textarea>
+        </label>
+        <p class="eb-actions">
+          <button type="button" class="eb-copy" data-eb-copy>複製程式碼</button>
+          <span class="eb-status" data-eb-status aria-live="polite"></span>
+        </p>
+        <p class="eb-hint">
+          把程式碼貼進網頁的 HTML。後面那一小段 script
+          會讓外框跟著卡片高度調整；不放也能用，只是高度固定。
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  import {
+    buildEmbedSnippet,
+    EMBED_MESSAGE_TYPE,
+  } from '../../utils/tools/embed';
+  import { parseArticleRef } from '../../utils/embed/client';
+  import { ENABLED_LANGUAGE_CODES } from '../../config/languages.mjs';
+  import { copyText } from '../../utils/clipboard';
+  import { readJson } from '../../utils/embed/runtime';
+
+  const kinds =
+    readJson<Record<string, { path: string; title: string; height: number }>>(
+      'twmd-embed-kinds',
+    );
+
+  const root = document.querySelector<HTMLElement>('[data-eb]')!;
+  const form = root.querySelector<HTMLFormElement>('[data-eb-form]')!;
+  const frame = root.querySelector<HTMLIFrameElement>('[data-eb-preview]')!;
+  const code = root.querySelector<HTMLTextAreaElement>('[data-eb-code]')!;
+  const status = root.querySelector<HTMLElement>('[data-eb-status]')!;
+  const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-tab]')];
+  const panels = [
+    ...root.querySelectorAll<HTMLFieldSetElement>('[data-panel]'),
+  ];
+  const field = (name: string) =>
+    form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+  let kind = 'card';
+
+  function termIdFrom(input: string): string {
+    const s = input.trim();
+    const m = s.match(/\/terminology\/([^/?#]+)/);
+    if (m) {
+      try {
+        return decodeURIComponent(m[1]);
+      } catch {
+        return m[1];
+      }
+    }
+    return s;
+  }
+
+  type Current = {
+    src: string;
+    preview: string;
+    title: string;
+    height: number;
+  };
+  function currentSrc(): Current | null {
+    const theme = field('theme').value;
+    let title = kinds[kind]?.title || 'Taiwan.md';
+    let height = kinds[kind]?.height || 640;
+    let u: URL;
+    if (kind === 'tool') {
+      const sel = field('tool') as HTMLSelectElement;
+      const opt = sel.selectedOptions[0];
+      if (!opt) return null;
+      u = new URL(opt.value, location.origin);
+      title = `Taiwan.md ${opt.dataset.title || ''}`.trim();
+      height = Number(opt.dataset.height) || 640;
+    } else {
+      u = new URL(kinds[kind].path, location.origin);
+    }
+    if (kind === 'card') {
+      const raw = field('p').value.trim();
+      if (!raw) return null;
+      // 貼什麼網址都正規化成「[語言/]分類/slug」，給別人的程式碼才好讀
+      const ref =
+        raw === 'today' ? null : parseArticleRef(raw, ENABLED_LANGUAGE_CODES);
+      const p = ref
+        ? `${ref.lang === 'zh-TW' ? '' : `${ref.lang}/`}${ref.cat}/${ref.slug}`
+        : raw;
+      u.searchParams.set('p', p);
+      if (p === 'today') u.searchParams.set('lang', field('lang').value);
+      if (field('v').value) u.searchParams.set('v', field('v').value);
+    } else if (kind === 'term') {
+      const id = termIdFrom(field('id').value);
+      if (!id) return null;
+      u.searchParams.set('id', id);
+    } else if (kind === 'stat') {
+      u.searchParams.set('id', field('stat').value);
+      u.searchParams.set('lang', field('statLang').value);
+    }
+    if (theme) u.searchParams.set('theme', theme);
+    // 給別人的程式碼一律指正式站；本機預覽用目前的網域
+    // 斜線不必編碼（%2F 讓人看不懂貼的是哪一篇）
+    u.search = u.search.replace(/%2F/gi, '/');
+    const pub = new URL(u.pathname + u.search, 'https://taiwan.md');
+    return { src: pub.toString(), preview: u.toString(), title, height };
+  }
+
+  let timer = 0;
+  function update() {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      const cur = currentSrc();
+      root.querySelector<HTMLElement>('[data-today-only]')!.hidden = !(
+        kind === 'card' && field('p').value.trim() === 'today'
+      );
+      if (!cur) {
+        code.value = '';
+        frame.removeAttribute('src');
+        return;
+      }
+      code.value = buildEmbedSnippet({
+        src: cur.src,
+        title: cur.title,
+        height: cur.height,
+      });
+      code.rows = code.value.split('\n').length + 1;
+      if (frame.getAttribute('src') !== cur.preview) frame.src = cur.preview;
+      status.textContent = '';
+    }, 250);
+  }
+
+  function selectTab(next: string) {
+    kind = next;
+    tabs.forEach((b) =>
+      b.setAttribute('aria-selected', String(b.dataset.tab === next)),
+    );
+    panels.forEach((p) => (p.hidden = p.dataset.panel !== next));
+    update();
+  }
+
+  tabs.forEach((b) =>
+    b.addEventListener('click', () => selectTab(b.dataset.tab!)),
+  );
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  root.querySelectorAll<HTMLButtonElement>('[data-fill]').forEach((b) =>
+    b.addEventListener('click', () => {
+      field(b.dataset.fill!).value = b.dataset.value || '';
+      update();
+    }),
+  );
+
+  // 預覽 iframe 的高度訊息（同一份 EmbedLayout 送的）
+  window.addEventListener('message', (e) => {
+    if (e.origin !== location.origin || e.source !== frame.contentWindow)
+      return;
+    if (!e.data || e.data.type !== EMBED_MESSAGE_TYPE) return;
+    frame.style.height = `${e.data.height}px`;
+  });
+
+  code.addEventListener('focus', () => code.select());
+  root
+    .querySelector<HTMLButtonElement>('[data-eb-copy]')!
+    .addEventListener('click', async () => {
+      const ok = await copyText(code.value, code);
+      status.textContent = ok ? '已複製' : '複製失敗，請手動選取程式碼後複製。';
+    });
+
+  // 從文章頁／詞條頁帶參數過來
+  const q = new URLSearchParams(location.search);
+  if (q.get('term')) {
+    field('id').value = q.get('term')!;
+    selectTab('term');
+  } else if (q.get('stat')) {
+    field('stat').value = q.get('stat')!;
+    selectTab('stat');
+  } else if (q.get('tool')) {
+    field('tool').value = q.get('tool')!;
+    selectTab('tool');
+  } else {
+    field('p').value = q.get('p') || 'people/草東沒有派對';
+    selectTab('card');
+  }
+</script>
+
+<style>
+  .eb {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 4rem;
+  }
+  .eb-intro {
+    max-width: 46rem;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: var(--color-ink);
+  }
+  .eb-intro ul {
+    padding-inline-start: 1.2rem;
+    color: var(--color-ink-soft);
+  }
+  .eb-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0 1rem;
+  }
+  .eb-tabs button {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .eb-tabs button[aria-selected='true'] {
+    background: var(--color-ink);
+    color: var(--color-bg);
+    border-color: var(--color-ink);
+  }
+  .eb-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .eb-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .eb-form fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+  }
+  .eb-field {
+    display: block;
+    margin: 0 0 0.9rem;
+  }
+  .eb-field > span,
+  .eb-label {
+    display: block;
+    margin: 0 0 0.3rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--color-ink-soft);
+  }
+  .eb-field input,
+  .eb-field select,
+  .eb-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font: inherit;
+  }
+  .eb-field textarea {
+    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    line-height: 1.6;
+    background: var(--color-bg-soft);
+    white-space: pre;
+    resize: vertical;
+  }
+  .eb-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: -0.4rem 0 1rem;
+  }
+  .eb-chips button {
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    border: 1px dashed var(--color-border);
+    background: transparent;
+    color: var(--color-ink-soft);
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+  .eb-chips button:hover {
+    color: var(--color-ink);
+    border-style: solid;
+  }
+  .eb-preview {
+    padding: 1rem;
+    border-radius: 14px;
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-border);
+    margin-bottom: 1rem;
+  }
+  .eb-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0;
+  }
+  .eb-copy {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-bg);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .eb-status {
+    font-size: 0.85rem;
+    color: var(--color-ink-soft);
+  }
+  .eb-hint {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: var(--color-ink-soft);
+  }
+</style>

@@ -16,6 +16,8 @@
  * INCLUSION RULE (mirrors converter ~1,800-pair ruleset):
  *   needs display.taiwan + a display.china that, after cleanChinaSource(),
  *   is non-empty, differs from taiwan, and isn't N/A / （無…）.
+ *   The rule itself lives in src/utils/terminology-load.mjs, shared with
+ *   scripts/core/build-embed-data.mjs (the /embed/term/ card shards).
  *
  * BUILD PERF (this template generates ~2,300 static pages):
  *   - all YAML is read ONCE in getStaticPaths; nothing is re-read in the body.
@@ -73,34 +75,6 @@ const forkTypeBlurbs: Record<string, string> = {
 //  where the build-time parse needs them; the body receives already-normalized
 //  props so it doesn't re-declare them.)
 
-interface RawEntry {
-  id?: string;
-  category?: string;
-  subcategory?: string;
-  fork_type?: string;
-  type?: string;
-  display?: { taiwan?: string; china?: string; hongkong?: string };
-  taiwan?: string;
-  china?: string;
-  english?: string;
-  etymology?: {
-    origin?: string;
-    taiwan_path?: string;
-    china_path?: string;
-    fork_point?: string;
-    fork_cause?: string;
-  };
-  usage?: {
-    example?: string; // a natural Taiwan-context example sentence
-    note?: string; // register / exception note
-    exceptions?: string; // legacy field name → folded into note
-  };
-  notes?: string;
-  sources?: string[];
-  added?: string;
-  updated?: string;
-}
-
 // Props shape passed from getStaticPaths → body. Pre-flattened so the body does
 // no digging into nested/legacy shapes.
 interface TermProps {
@@ -128,110 +102,16 @@ interface TermProps {
 
 export async function getStaticPaths() {
   // NOTE: Astro runs getStaticPaths in an isolated module context, so the
-  // helpers above are NOT visible here — everything getStaticPaths needs is
-  // (re)declared inline below. This is the same constraint [category]/[slug]
-  // documents. Keep the two cleanChinaSource / normalizeForkType copies in sync.
-  const { readdir, readFile } = await import('fs/promises');
-  const { resolve, join } = await import('path');
-  const { parse: parseYaml } = await import('yaml');
-
-  function cleanChina(raw: string): string {
-    if (!raw || raw.startsWith('N/A') || raw.startsWith('（無')) return raw;
-    let s = raw;
-    s = s.replace(/（[^）]*）/g, '');
-    s = s.replace(/\([^)]*\)/g, '');
-    if (s.includes('/')) s = s.split('/')[0];
-    return s.trim();
-  }
-  function normForkKey(raw: string): string {
-    const v = (raw || '').trim();
-    if (['A', 'B', 'C', 'D', 'E', 'F'].includes(v)) return v;
-    if (v === 'semantic') return 'C';
-    if (v === 'orthographic') return 'D';
-    return '';
-  }
-  const flat = (s: unknown) =>
-    String(s ?? '')
-      .split('\n')
-      .join(' ')
-      .trim();
-
-  const RESERVED = new Set(['converter', 'index']);
-  const termDir = resolve(process.cwd(), 'data/terminology');
-  const files = await readdir(termDir);
-
-  // First pass: parse every YAML, keep only valid CN≠TW pairs, dedup by id.
-  interface Parsed {
-    id: string;
-    taiwan: string;
-    chinaClean: string;
-    chinaRaw: string;
-    hongkong: string;
-    english: string;
-    category: string;
-    subcategory: string;
-    forkKey: string;
-    origin: string;
-    taiwanPath: string;
-    chinaPath: string;
-    forkPoint: string;
-    forkCause: string;
-    usageExample: string;
-    usageNote: string;
-    notes: string;
-    sources: string[];
-    updated: string;
-  }
-  const entries: Parsed[] = [];
-  const seenId = new Set<string>();
-  const fileOfId = new Map<string, string>(); // 頁面輸入帳：詞條 id → 來源 yaml 檔名
-
-  for (const file of files.sort()) {
-    if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
-    let d: RawEntry | null = null;
-    try {
-      d = parseYaml(await readFile(join(termDir, file), 'utf-8')) as RawEntry;
-    } catch {
-      continue; // malformed → skip
-    }
-    if (!d) continue;
-
-    const taiwan = (d.display?.taiwan ?? d.taiwan ?? '').toString().trim();
-    const chinaRaw = (d.display?.china ?? d.china ?? '').toString().trim();
-    if (!taiwan || !chinaRaw || chinaRaw === taiwan) continue;
-
-    const chinaClean = cleanChina(chinaRaw);
-    if (!chinaClean || chinaClean === taiwan) continue;
-    if (chinaClean.startsWith('N/A') || chinaClean.startsWith('（無')) continue;
-
-    const id = (d.id || file.replace(/\.yaml$/, '')).toString();
-    if (RESERVED.has(id)) continue; // never shadow /terminology/{converter,index}
-    if (seenId.has(id)) continue; // first-wins dedup (matches converter rule order)
-    seenId.add(id);
-    fileOfId.set(id, file);
-
-    entries.push({
-      id,
-      taiwan,
-      chinaClean,
-      chinaRaw,
-      hongkong: (d.display?.hongkong ?? '').toString().trim(),
-      english: (d.english ?? '').toString().trim(),
-      category: (d.category ?? '').toString().trim(),
-      subcategory: (d.subcategory ?? '').toString().trim(),
-      forkKey: normForkKey(d.fork_type || d.type || ''),
-      origin: flat(d.etymology?.origin),
-      taiwanPath: flat(d.etymology?.taiwan_path),
-      chinaPath: flat(d.etymology?.china_path),
-      forkPoint: flat(d.etymology?.fork_point),
-      forkCause: flat(d.etymology?.fork_cause),
-      usageExample: flat(d.usage?.example),
-      usageNote: flat(d.usage?.note || d.usage?.exceptions),
-      notes: flat(d.notes),
-      sources: (d.sources ?? []).filter(Boolean).map((s) => String(s)),
-      updated: (d.updated ?? d.added ?? '').toString().trim(),
-    });
-  }
+  // helpers above are NOT visible here; anything it needs is imported inside.
+  // 讀檔與收錄規則住 src/utils/terminology-load.mjs（/embed/term/ 用語小卡的分片也用它），
+  // 這裡只拿結果。fileOfId 是頁面輸入帳（詞條 id → 來源 yaml 檔名）。
+  const { resolve } = await import('path');
+  const { loadTerminology } = await import('../../utils/terminology-load.mjs');
+  const entries = await loadTerminology(
+    resolve(process.cwd(), 'data/terminology'),
+  );
+  type Parsed = (typeof entries)[number];
+  const fileOfId = new Map<string, string>(entries.map((e) => [e.id, e.file]));
 
   // Build a category → sorted-member index ONCE for deterministic related-term
   // picking (no Math.random; nearest neighbours by zh-TW collation of taiwan).
@@ -726,6 +606,15 @@ const faqLD = {
         </div>
         <span class="whitespace-nowrap text-[1.4rem]">🔄</span>
       </a>
+
+      <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
+      <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
+        想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
+        <a
+          href={`/embed/?term=${encodeURIComponent(p.id)}`}
+          class="font-bold text-[#1a1a2e] underline">嵌入這個詞條 →</a
+        >
+      </p>
 
       <!-- related terms (internal linking) -->
       {

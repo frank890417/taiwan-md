@@ -15,7 +15,8 @@
 
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
-import { cardFields } from './article-summary-core.mjs';
+import { cardFields, resolveCuration } from './article-summary-core.mjs';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import {
   DEPS_ENABLED,
   recordDep,
@@ -51,22 +52,8 @@ export interface ArticleSummary {
   translatedFrom?: string;
 }
 
-const CATEGORY_MAPPING: Record<string, string> = {
-  about: 'About',
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  politics: 'Politics',
-};
+// 單一真相：src/config/categories.mjs（14 類，含 about）
+const CATEGORY_MAPPING: Record<string, string> = CATEGORY_FOLDERS;
 
 // ── 頁面輸入帳（build-deps.ts）──────────────────────────────────────────────
 // 每筆 ArticleSummary 是從哪些檔算出來的：自己的 .md，加上（非 zh 語言）它的
@@ -132,15 +119,19 @@ async function buildIndex(
           const card = cardFields(fileContent);
           // card.footnotes：Footnote definitions ([^n]:) — citation-depth signal,
           // same count explore.template uses for its featured deep-dive cards.
-          let curation = card.curation;
-          let curationReason = card.curationReason;
-          if (!curation && zhCurationMap && card.translatedFrom) {
-            const zhKey = card.translatedFrom.replace(/\.md$/, '');
-            curation = zhCurationMap.get(zhKey);
-            if (curation === 'incubating' && !curationReason)
-              curationReason = zhReasonMap?.get(zhKey);
-          }
-          if (curation !== 'incubating') curationReason = undefined;
+          const { curation, curationReason } = resolveCuration(
+            card,
+            card.translatedFrom,
+            zhCurationMap
+              ? (key) => ({
+                  curation: zhCurationMap!.get(key),
+                  curationReason: zhReasonMap?.get(key),
+                })
+              : undefined,
+          ) as {
+            curation?: 'incubating' | 'verified';
+            curationReason?: 'unverified' | 'thin';
+          };
           const summary: ArticleSummary = {
             title: card.title || articleSlug,
             slug: articleSlug,

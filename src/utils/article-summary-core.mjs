@@ -27,6 +27,30 @@ export function normalizeCuration(value) {
   return value === 'incubating' || value === 'verified' ? value : undefined;
 }
 
+/**
+ * 譯文的查證狀態繼承（單一規則；articles-index 的卡片與 /embed/card/ 的分片都用這支）：
+ *   - 自己有標 curation 就用自己的；
+ *   - 沒標、但有 translatedFrom（'History/蓬萊米.md'）且查得到 zh 來源 → 沿用來源狀態，
+ *     reason 只有在 incubating 且自己沒寫時才從來源補；
+ *   - 最後狀態不是 incubating 就不帶 reason。
+ * @param {{curation?: string, curationReason?: string}} own 已 normalize 過的自己的欄位
+ * @param {string|undefined} translatedFrom
+ * @param {(key: string) => ({curation?: string, curationReason?: string}|undefined)} zhLookup
+ *        key 是去掉 .md 的 'Folder/slug'
+ */
+export function resolveCuration(own, translatedFrom, zhLookup) {
+  let curation = own.curation;
+  let curationReason = own.curationReason;
+  if (!curation && translatedFrom && zhLookup) {
+    const zh = zhLookup(translatedFrom.replace(/\.md$/, ''));
+    curation = zh?.curation;
+    if (curation === 'incubating' && !curationReason)
+      curationReason = zh?.curationReason;
+  }
+  if (curation !== 'incubating') curationReason = undefined;
+  return { curation, curationReason };
+}
+
 /** 從原始 Markdown 取出索引會用到的欄位（尚未做 zh 來源的 curation 繼承）。 */
 export function cardFields(raw) {
   const { data: fm } = safeMatter(raw);

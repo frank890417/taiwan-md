@@ -1,0 +1,266 @@
+---
+/**
+ * /embed/stat/?id=<指標 id>&lang=zh-TW|en — 數據小卡（資料台灣 66 個指標，iframe 嵌入）。
+ *
+ * 指標只有 66 個，建置時就把每個指標的卡片資料算好內嵌在殼頁裡（數字格式、比較值、
+ * 迷你折線都用 src/utils/data-hub.ts 既有的 formatIndicator／formatCompare／sparkPath，
+ * 跟 /data/ 頁同一套），瀏覽器端只依 ?id= 挑一張組起來，不用再發請求。
+ * 卡上一律印「資料截至」：66 個裡有幾個資料已過期（data-refresh 黃燈），讓過期看得見。
+ * 指標文字只有中英兩語，?lang= 其他值一律退英文。
+ * 設計：reports/design-embed-modules-2026-12-02.md §5.3
+ */
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+import '../../styles/embed-cards.css';
+import {
+  indicatorsData,
+  loc,
+  formatIndicator,
+  formatCompare,
+  sparkPath,
+} from '../../utils/data-hub';
+import { dataHubUI } from '../../i18n/dataHub';
+import { useEmbedT } from '../../i18n/embed';
+
+const W = 240;
+const H = 56;
+const LANGS = ['zh-TW', 'en'] as const;
+const stats: Record<string, unknown> = {};
+for (const ind of indicatorsData.indicators) {
+  const spark = sparkPath(ind.series ?? [], W, H);
+  const per: Record<string, unknown> = {};
+  for (const lang of LANGS) {
+    per[lang] = {
+      title: loc(ind.title, lang),
+      value: formatIndicator(ind, lang).text,
+      period: loc(ind.period, lang),
+      compare: ind.compare
+        ? `${formatCompare(ind, lang)}（${loc(ind.compare.period, lang)}）`
+        : '',
+      insight: loc(ind.insight, lang),
+      agency: loc(ind.source.agency, lang),
+    };
+  }
+  stats[ind.id] = {
+    asOf: ind.asOf,
+    basis: ind.basis ?? 'official',
+    url: ind.source.url,
+    spark: spark ? { d: spark.d, last: spark.last } : null,
+    years:
+      ind.series && ind.series.length > 1
+        ? [ind.series[0][0], ind.series[ind.series.length - 1][0]]
+        : null,
+    ...per,
+  };
+}
+const dhUI = dataHubUI as Record<string, Record<string, string>>;
+const strings = Object.fromEntries(
+  LANGS.map((lang) => {
+    const e = useEmbedT(lang);
+    return [
+      lang,
+      {
+        asOf: e('stat.asOf'),
+        compare: e('stat.compare'),
+        more: e('stat.more'),
+        notFound: e('stat.notFound'),
+        basis: {
+          official: dhUI[lang]?.['dh.basis.official'] ?? '',
+          estimate: dhUI[lang]?.['dh.basis.estimate'] ?? '',
+          projection: dhUI[lang]?.['dh.basis.projection'] ?? '',
+          ranking: dhUI[lang]?.['dh.basis.ranking'] ?? '',
+        },
+      },
+    ];
+  }),
+);
+const payload = JSON.stringify({ stats, strings, W, H });
+---
+
+<EmbedLayout title="數據小卡" lang="zh-TW" canonical="/data/" dynamic>
+  <script type="application/json" id="twmd-stat-data" set:html={payload} />
+  <article class="emb-card es" data-es aria-busy="true"></article>
+</EmbedLayout>
+
+<script>
+  import {
+    el,
+    readJson,
+    trackedUrl,
+    externalLink,
+    finishCard,
+    showEmpty,
+    setDocLang,
+  } from '../../utils/embed/runtime';
+
+  type Per = {
+    title: string;
+    value: string;
+    period: string;
+    compare: string;
+    insight: string;
+    agency: string;
+  };
+  type Stat = {
+    asOf: string;
+    basis: string;
+    url: string;
+    spark: { d: string; last: [number, number] } | null;
+    years: [number, number] | null;
+    'zh-TW': Per;
+    en: Per;
+  };
+  type S = {
+    asOf: string;
+    compare: string;
+    more: string;
+    notFound: string;
+    basis: Record<string, string>;
+  };
+  const { stats, strings, W, H } = readJson<{
+    stats: Record<string, Stat>;
+    strings: Record<string, S>;
+    W: number;
+    H: number;
+  }>('twmd-stat-data');
+
+  const params = new URLSearchParams(location.search);
+  const id = (params.get('id') || '').trim();
+  const lang =
+    params.get('lang') === 'zh-TW' || !params.get('lang') ? 'zh-TW' : 'en';
+  const root = document.querySelector<HTMLElement>('[data-es]')!;
+  const L = strings[lang];
+  setDocLang(lang);
+
+  const s = stats[id];
+  if (!s) {
+    showEmpty(root, L.notFound);
+  } else {
+    const p = s[lang];
+    const pageUrl = trackedUrl(
+      lang === 'en' ? '/en/data/' : '/data/',
+      'stat',
+      `ind-${id}`,
+    );
+
+    root.append(el('p', 'es-title', p.title));
+    const row = el('div', 'es-row');
+    const num = el('div', 'es-num');
+    num.append(el('p', 'es-value', p.value));
+    num.append(el('p', 'es-period', p.period));
+    row.append(num);
+    if (s.spark) {
+      const NS = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+      svg.setAttribute('class', 'es-spark');
+      svg.setAttribute('aria-hidden', 'true');
+      const path = document.createElementNS(NS, 'path');
+      path.setAttribute('d', s.spark.d);
+      const dot = document.createElementNS(NS, 'circle');
+      dot.setAttribute('cx', String(s.spark.last[0]));
+      dot.setAttribute('cy', String(s.spark.last[1]));
+      dot.setAttribute('r', '3');
+      svg.append(path, dot);
+      const fig = el('figure', 'es-spark-wrap');
+      fig.append(svg);
+      if (s.years)
+        fig.append(el('figcaption', 'es-years', `${s.years[0]}–${s.years[1]}`));
+      row.append(fig);
+    }
+    root.append(row);
+    if (p.compare)
+      root.append(el('p', 'es-compare', `${L.compare}：${p.compare}`));
+    if (p.insight) root.append(el('p', 'es-insight', p.insight));
+    const foot = el('p', 'es-meta');
+    if (s.basis !== 'official' && L.basis[s.basis]) {
+      foot.append(el('span', 'es-basis', L.basis[s.basis]));
+    }
+    foot.append(el('span', '', `${L.asOf} ${s.asOf}`));
+    root.append(foot);
+    root.append(externalLink(pageUrl, 'emb-more', L.more));
+    finishCard(root, {
+      openHref: pageUrl,
+      source: externalLink(s.url, '', p.agency),
+      title: p.title,
+    });
+  }
+</script>
+
+<style is:global>
+  /* 數據卡獨有的版面；框、連結、空狀態在 styles/embed-cards.css */
+  .es {
+    padding: 1rem 1.1rem;
+  }
+  .es-title {
+    margin: 0 0 0.4rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+  .es-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+  }
+  .es-value {
+    margin: 0;
+    font-size: 2.1rem;
+    line-height: 1.15;
+    font-weight: 800;
+    color: var(--color-ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .es-period {
+    margin: 0.15rem 0 0;
+    font-size: 0.8rem;
+    color: var(--color-ink-soft);
+  }
+  .es-spark-wrap {
+    margin: 0;
+    flex: 0 1 240px;
+    min-width: 140px;
+  }
+  .es-spark {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .es-spark path {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  .es-spark circle {
+    fill: var(--color-accent);
+  }
+  .es-years {
+    font-size: 0.72rem;
+    color: var(--color-ink-soft);
+    text-align: end;
+  }
+  .es-compare,
+  .es-insight {
+    margin: 0.6rem 0 0;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: var(--color-ink-soft);
+  }
+  .es-insight {
+    color: var(--color-ink);
+  }
+  .es-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.75rem;
+    margin: 0.6rem 0 0;
+    font-size: 0.76rem;
+    color: var(--color-ink-soft);
+  }
+  .es-basis {
+    font-weight: 700;
+  }
+</style>

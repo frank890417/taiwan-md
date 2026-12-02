@@ -1,0 +1,223 @@
+---
+/**
+ * /embed/term/?id=<詞條 id> — 用語小卡（台灣用語詞庫，給別的網站用 iframe 嵌入）。
+ *
+ * 主角是台灣說法。「算不算中國用語」那句話不在這裡寫：瀏覽器端呼叫
+ * src/utils/terminology-wording.ts 的 termWording()／termGloss()，跟 /terminology/{id}
+ * 同一支函式（四層說法，OBSERVER-QUEUE #76 C）。零佐證的條目（unverified）照實降級
+ * 措辭並標「來源待查證」。資料：/api/embed/terms/{分片}.json（build-embed-data.mjs）。
+ *
+ * 取向是保存台灣說法，不是抓支語：卡片標題寫「台灣說法」，不寫「中國用語」
+ * （diary/2026-11-25-221405-reach-mining 那則「如果不是支語我就轉發了」）。
+ * 設計：reports/design-embed-modules-2026-12-02.md §5.3
+ */
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+import '../../styles/embed-cards.css';
+import { useEmbedT, type EmbedKey } from '../../i18n/embed';
+
+const keys: EmbedKey[] = [
+  'term.eyebrow',
+  'term.china',
+  'term.hongkong',
+  'term.example',
+  'term.unverified',
+  'term.more',
+  'term.notFound',
+  'term.source',
+];
+const t = useEmbedT('zh-TW');
+const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
+---
+
+<EmbedLayout
+  title="用語小卡"
+  lang="zh-TW"
+  canonical="/terminology/"
+  sourceNote={t('term.source')}
+  dynamic
+>
+  <script type="application/json" id="twmd-term-dict" set:html={payload} />
+  <article class="emb-card et" data-et aria-busy="true">
+    <div class="emb-skeleton" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+  </article>
+</EmbedLayout>
+
+<script>
+  import { termShard } from '../../utils/embed/shard.mjs';
+  import {
+    scrubTermField,
+    hasTermEvidence,
+    termWording,
+    termGloss,
+  } from '../../utils/terminology-wording';
+  import {
+    el,
+    readJson,
+    trackedUrl,
+    externalLink,
+    finishCard,
+    showEmpty,
+    fetchJson,
+  } from '../../utils/embed/runtime';
+
+  type Entry = {
+    tw: string;
+    cn: string;
+    cnRaw?: string;
+    hk?: string;
+    cat?: string;
+    fk?: string;
+    origin?: string;
+    twPath?: string;
+    cnPath?: string;
+    forkPoint?: string;
+    forkCause?: string;
+    ex?: string;
+    note?: string;
+  };
+
+  const L = readJson<Record<string, string>>('twmd-term-dict');
+  const root = document.querySelector<HTMLElement>('[data-et]')!;
+  const id = (new URLSearchParams(location.search).get('id') || '')
+    .trim()
+    .normalize('NFC');
+
+  const fail = () => showEmpty(root, L['term.notFound']);
+
+  async function main() {
+    if (!id) return fail();
+    const shard = await fetchJson<Record<string, Entry>>(
+      `/api/embed/terms/${termShard(id)}.json`,
+    );
+    const e = shard?.[id];
+    if (!e) return fail();
+
+    // 跟 /terminology/[id].astro body 同一套前處理
+    const origin = scrubTermField(e.origin);
+    const fields = {
+      origin,
+      taiwanPath: scrubTermField(e.twPath),
+      chinaPath: scrubTermField(e.cnPath),
+      forkPoint: scrubTermField(e.forkPoint),
+      forkCause: scrubTermField(e.forkCause),
+      usageExample: scrubTermField(e.ex),
+      usageNote: scrubTermField(e.note),
+    };
+    const taiwanTerms = e.tw.split(/\s*\/\s*/).filter(Boolean);
+    const taiwanPrimary = taiwanTerms[0] || e.tw;
+    const evidenced = hasTermEvidence(fields);
+    const forkKey = e.fk || '';
+    const wording = termWording({
+      china: e.cn,
+      taiwanPrimary,
+      taiwanAlts: taiwanTerms.slice(1).join('、'),
+      forkKey,
+      evidenced,
+    });
+    const gloss = termGloss({
+      origin,
+      china: e.cn,
+      taiwanTerms,
+      forkKey,
+      category: e.cat || '',
+    });
+
+    const pageUrl = trackedUrl(
+      `/terminology/${encodeURIComponent(id)}/`,
+      'term',
+    );
+
+    const head = el('div', 'et-head');
+    head.append(el('p', 'et-eyebrow', L['term.eyebrow']));
+    head.append(el('p', 'et-tw', taiwanTerms.join(' / ')));
+    const cn = el('p', 'et-cn');
+    cn.append(el('span', 'et-label', L['term.china']));
+    cn.append(el('span', 'et-cn-word', e.cnRaw || e.cn));
+    head.append(cn);
+    if (e.hk) {
+      const hk = el('p', 'et-cn');
+      hk.append(el('span', 'et-label', L['term.hongkong']));
+      hk.append(el('span', 'et-cn-word', e.hk));
+      head.append(hk);
+    }
+
+    const body = el('div', 'et-body');
+    if (wording.bucket === 'unverified') {
+      body.append(el('p', 'emb-pill is-caution', L['term.unverified']));
+    }
+    body.append(el('p', 'et-lead', wording.lead));
+    if (gloss.gloss) body.append(el('p', 'et-gloss', gloss.gloss));
+    if (fields.usageExample) {
+      const ex = el('p', 'et-ex');
+      ex.append(el('span', 'et-label', L['term.example']));
+      ex.append(document.createTextNode(fields.usageExample));
+      body.append(ex);
+    }
+    body.append(externalLink(pageUrl, 'emb-more', L['term.more']));
+
+    root.replaceChildren(head, body);
+    root.dataset.bucket = wording.bucket;
+    finishCard(root, {
+      openHref: pageUrl,
+      title: `${taiwanPrimary}（台灣說法）`,
+    });
+  }
+
+  main();
+</script>
+
+<style is:global>
+  /* 用語卡獨有的版面；框、待查證小標、骨架、空狀態在 styles/embed-cards.css */
+  .et-head {
+    padding: 1rem 1.1rem 0.85rem;
+    background: var(--color-bg-soft);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .et-eyebrow {
+    margin: 0;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--color-accent);
+  }
+  .et-tw {
+    margin: 0.15rem 0 0.35rem;
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 800;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+  }
+  .et-cn {
+    margin: 0.1rem 0 0;
+    font-size: 0.9rem;
+    color: var(--color-ink-soft);
+  }
+  .et-label {
+    display: inline-block;
+    margin-inline-end: 0.5em;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--color-ink-soft);
+  }
+  .et-cn-word {
+    color: var(--color-ink);
+  }
+  .et-body {
+    padding: 0.85rem 1.1rem 1rem;
+  }
+  .et-lead,
+  .et-gloss,
+  .et-ex {
+    margin: 0 0 0.5rem;
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--color-ink);
+  }
+  .et-gloss,
+  .et-ex {
+    color: var(--color-ink-soft);
+  }
+</style>

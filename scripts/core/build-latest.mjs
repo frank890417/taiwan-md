@@ -28,27 +28,15 @@ import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
 import { ENABLED_LANGUAGE_CODES } from '../../src/config/languages.mjs';
+import { CONTENT_CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 
 const ROOT = process.cwd();
 const LANGS = ENABLED_LANGUAGE_CODES;
 const PER_LANG = 30;
 
-// category slug (lowercase, matches URL + content-dates key) → knowledge/ folder
-const CATEGORIES = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  politics: 'Politics',
-};
+// category slug (lowercase, matches URL + content-dates key) → knowledge/ folder.
+// 單一真相：src/config/categories.mjs（這裡不含 about，跟原本一樣）。
+const CATEGORIES = CONTENT_CATEGORY_FOLDERS;
 
 // content-dates.json key: zh-TW → `/${cat}/${slug}/`, else `/${lang}/${cat}/${slug}/`
 function urlKey(lang, cat, slug) {
