@@ -1,9 +1,9 @@
 ---
-title: 'Zhuge Silang: Bagaimana Anak Muda Berbaju Merah Menembus Sensor, Kembali ke Masa Kanak-kanak Orang Taiwan'
-description: 'Pada 1958, Yeh Hung-chia menciptakan Zhuge Silang di "Manhua Dawang". Anak muda berbaju merah dan bermahkota pedang ini menjadi pahlawan anak-anak di pasar penerbitan pasca-Teror Putih, lalu diamkan oleh sistem sensor komik. Dari naskah tangan, kartu mainan (ang-a-piau), hingga animasi 2022, Zhuge Silang meninggalkan bukan sekadar kenangan, melainkan sejarah bagaimana komik asli Taiwan ditekan, diselamatkan, dan dilihat kembali.'
+title: 'Zhuge Silang: Bagaimana Pemuda Berbaju Merah Melewati Sensor dan Kembali ke Masa Kecil Masyarakat Taiwan'
+description: "Pada tahun 1958, Ye Hongjia mulai melukis pahlawan muda berpakaian merah dengan pedang pusaka bernama Zhuge Silang dalam serial 'Manhua King', yang memicu lebih dari sepuluh ribu surat teka-teki dari pembaca. Karya ini awalnya sangat populer di seluruh Taiwan pada pasar penerbitan pasca-Teror Putih, dengan total sembilan seri sebanyak 55 volume, namun kemudian dibungkam oleh sistem sensor komik tahun 1967 yang memaksa sang tokoh utama kehilangan kemampuan supranaturalnya. Dari manuskrip dan stiker hingga animasi 3D pada tahun 2022, pemuda berbaju merah ini tidak hanya meninggalkan nostalgia, melainkan sebuah sejarah tentang karya orisinal Taiwan yang sempat ditekan, dilestarikan, dan akhirnya ditemukan kembali."
 date: 2026-08-17
 category: 'People'
-tags: ['Zhuge Silang', 'Yeh Hung-chia', 'Komik Taiwan', 'Museum Komik Nasional']
+tags: ['Zhuge Silang', 'Ye Hongjia', 'Komik Taiwan', 'Museum Komik Nasional']
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-05T11:42:08.111063+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T14:36:25.553983+00:00'
 ---
 
 > **30 detik ringkasan:** Yeh Hung-chia menggabungkan ketakutan pasca-White Terror, kesetiaan novel berbabak, mekanisme misteri bergaya Jepang, dan lanskap penerbitan Taiwan, menjadi seorang remaja bernama Zhuge Silang. Karya ini pernah merajalela seluruh Taiwan, namun juga pernah hilang karena sensor dan perubahan pasar. Hari ini meninjau kembali dia, bukan hanya menemukan kembali seorang karakter, melainkan menyaksikan bagaimana komik Taiwan pernah menumbuhkan tata bahasa sendiri.
@@ -78,17 +78,17 @@ Sama pentingnya adalah naskah tangan. Pameran Ulang Tahun Ke-100 Yeh Hung-chia 2
 
 Yeh Chia-lung berkata: "Orang biasa, juga bisa melakukan hal tidak biasa." [^1] Kalau kalimat ini hanya dijadikan slogan motivasi, terlalu ringan. Ditaruh kembali konteks pameran, ia menunjuk pada seorang kreator yang ditekan era, bagaimana lewat penyimpanan keluarga, pengoleksian museum, pengaturan peneliti, dan adaptasi generasi baru, karya itu kembali memasuki ruang publik.
 
-## Dari Memori Menuju Budaya Publik
+## Dari Memori Kembali ke Budaya Publik
 
-Zhuge Silang pernah diadaptasi menjadi film tahun 1970-an, serial TV tahun 1980-an, dan pada 2022 hadir film animasi 3D 《Zhuge Silang: Pahlawan para Pahlawan》。[^1] Pada 2024, Museum Komik Nasional menggelar tiga pameran — 《Zhuge Silang 100》、《Menjadi Zhuge Silang》, dan 《Jiwa Pahlawan》 — yang menempatkan naskah asli, animasi, kenangan pembaca, dan sejarah komik dalam satu kawasan yang sama.[^1] [^7]
+Zhuge Silang pernah diadaptasi menjadi film pada tahun 1970-an, serial televisi pada tahun 1980-an, dan juga merilis film animasi 3D 《Zhuge Silang: Pahlawan Sang Pahlawan》 pada tahun 2022. [^1] Pada tahun 2024, Museum Komik Nasional menghadirkan tiga rangkaian pameran bertajuk 《Zhuge Silang 100》, 《Menjadi Zhuge Silang》, dan 《Jiwa Pahlawan》, yang menempatkan naskah asli, animasi, memori pembaca, serta sejarah komik dalam satu kawasan yang sama. [^1] [^7]
 
-Adaptasi-adaptasi ini tidak berarti karya asli telah terselamatkan utuh. Setiap pewarnaan ulang, adaptasi, pameran, atau komersialisasi, memaksa pemilihan ulang tokoh, nada, dan nilai apa yang disimpan. «Ketaatan, keadilan, kecerdikan, keberanian» yang dikemukakan penelitian akademis, adalah kerangka etika penting karya ini, namun bukan keseluruhannya. Zhuge Silang juga mengandung topeng, kesalahan identitas, peminjaman lintas budaya, tenaga kerja penerbitan, dan celah pasca-sensor.[^5]
+Adaptasi ini tidak berarti karya aslinya telah tersimpan secara utuh. Setiap proses pewarnaan ulang, adaptasi, pameran, atau komersialisasi akan kembali memilih karakter, nada, dan nilai mana yang akan dipertahankan. "Kesetiaan, bakti, kehormatan, kecerdasan, dan keberanian" yang sering disebut dalam penelitian akademis merupakan kerangka etika penting dari karya tersebut, namun bukan segalanya. Zhuge Silang juga mencakup elemen topeng, salah identitas, pinjaman lintas budaya, kerja keras penerbitan, serta celah-celah yang muncul akibat sensor. [^5]
 
-Foto Museum Komik Nasional di Wikimedia Commons memperlihatkan sebuah bangunan era pendudukan Jepang yang terselamatkan. Bangunan itu bukan naskah asli Zhuge Silang, dan tidak boleh dijadikan bukti sejarah palsu karya tersebut. Dalam artikel ini, foto itu hanya bertugas menunjuk pada satu hal: penyimpanan komik memerlukan ruang, dan ruang itu sendiri mengatur ulang cara karya dilihat.[^8]
+Foto Museum Komik Nasional di Wikimedia Commons menampilkan sebuah bangunan era penjajahan Jepang yang telah dilestarikan. Bangunan ini bukanlah naskah asli Zhuge Silang, dan tidak boleh dianggap sebagai bukti sejarah dari karya tersebut. Di dalam artikel ini, foto tersebut hanya berfungsi untuk menunjukkan satu hal: pelestarian komik membutuhkan ruang, dan ruang tersebut juga akan mengatur ulang cara masyarakat menikmati sebuah karya. [^8]
 
-![Bangunan kawasan Museum Komik Nasional, sebagai ruang modern penampilan ulang dan koleksi Zhuge Silang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
+![Bangunan kawasan Museum Komik Nasional, sebagai latar modern untuk pengarsipan dan eksibisi ulang Zhuge Silang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Keterangan gambar: Foto Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Gambar hanya sebagai ilustrasi场景 Museum Komik Nasional, bukan menggambarkan bangunan sebagai karya asli Zhuge Silang. Sumber: [halaman gambar Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>)。\_
+_Keterangan gambar: Difoto oleh Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Gambar hanya berfungsi sebagai ilustrasi suasana di Museum Komik Nasional, bukan mengklaim bangunan tersebut sebagai karya asli Zhuge Silang. Sumber: [Halaman gambar Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Bukan Menyegel Masa Kanak-kanak
 
