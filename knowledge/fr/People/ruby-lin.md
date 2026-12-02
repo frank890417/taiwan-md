@@ -1,15 +1,15 @@
 ---
-title: 'Lin Hsin-yu : Du visage de Ziwei à la calculatrice de la productrice'
-description: "En 1998, *Huan Zhu Ge Ge* fait d'elle Ziwei ; en 2009, elle fonde son studio ; en 2015, elle remporte le prix du meilleur programme dramatique aux Golden Bell Awards avec *16 ans plus tard* ; en 2021, elle investit 250 millions de dollars taïwanais pour transporter la rue nocturne de Lin Sen sur Netflix. Son retour sur les plateaux, après ses cours à New York et sa maîtrise à Shih Hsin University, marque un tournant véritable : non pas quitter la caméra, mais assumer la responsabilité de chaque plan et de chaque position au sein de l'ensemble de la production."
+title: "Ruby Lin : du visage de Ziwei à la rigueur d'une productrice"
+description: "Actrice ayant débuté comme mannequin publicitaire à 17 ans, elle signe chez Qiong Yao à 20 ans. Deux ans plus tard, elle acquiert une reconnaissance populaire grâce au rôle de Ziwei dans « My Fair Princess », mais choisit de partir étudier le jeu d'acteur à New York pour s'extraire des attentes du public. En 2009, elle fonde son propre studio et devient productrice. En 2015, elle remporte le Golden Bell Award pour la série « 16 Summers ». En 2021, avec un investissement de NT$250 millions, elle adapte l'histoire de l'hôtel Lin Sen Road de 1988 sur Netflix, permettant à 190 pays et régions du monde de découvrir les récits de quartier de Taïwan."
 date: 2026-08-21
 category: 'People'
 tags:
   [
-    'Lin Hsin-yu',
-    'drames taïwanais',
-    'productrice',
+    'Ruby Lin',
+    'Séries télévisées taïwanaises',
+    'Productrice',
     'Light the Night',
-    '16 ans plus tard',
+    '16 Summers',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   whos_pushing_back: '文章保留製作成本、田調限制與女性角色再現等問題，避免把轉型寫成單純勵志故事。'
 curation: 'incubating'
 translatedFrom: 'People/林心如.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:c1b202e80c7e4a1d'
 sourceBodyHash: 'sha256:74473841bc53291c'
-translatedAt: '2026-09-11T06:46:16+08:00'
+translatedAt: '2026-12-02T16:58:45.580009+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le tournant clé de Lin Hsin-yu ne réside pas dans le changement de titre, passant d'actrice à productrice, mais dans le fait qu'elle commence à assumer collectivement la responsabilité du scénario, du budget, du casting, des décors et de toute l'équipe. De _16 ans plus tard_ à _Light the Night_, elle transforme la sensibilité de l'actrice envers ses personnages en jugement de production, permettant à une histoire taïwanaise de s'ancrer d'abord sur le plateau avant d'être vue par des publics de différents horizons.

@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '650297302f'
-sourceContentHash: 'sha256:a2625abf2f2c9ac6'
-sourceBodyHash: 'sha256:be7ef9d711a97133'
-translatedAt: '2026-11-20T08:29:27.142737+00:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T16:11:00.848830+00:00'
 ---
 
 # L'histoire du métro de Taïwan : une théorie de l'évolution urbaine écrite avec le sang et l'argent
@@ -235,26 +235,34 @@ D'un autre point de vue, le métro à Taïwan est aussi un cas réussi d'« exp�
 > **💡 Perspective internationale**
 > Lorsque le métro de Singapour a traversé des difficultés, il a sollicité l'aide du MRT de Taipei. Le MRT de Taipei a envoyé un haut dirigeant en mission à Singapour pour partager son expérience de maintenance. Le métro de Taipei est passé d'« étudiant » dans les années 1990 à « professeur » pour d'autres villes dans les années 2010. Ce changement de rôle marque la maturité de Taïwan dans le domaine des infrastructures publiques.
 
-## Perspectives : réseau en expansion et défis futurs
+## Perspectives : un réseau en expansion et les défis futurs
 
-Jusqu'en 2026, le système du métro de Taïwan continue de s'étendre :
+À l'horizon 2026, le système de métro de Taïwan continue de s'étendre :
 
-1. **Inauguration prévue en 2026** : Ligne San-Ying à New Taipei (essais opérationnels à partir du 30 juin).
-2. **En construction** : Ligne verte de Taoyuan (première phase prévue pour la fin en 2026), segments nord et sud de la ligne circulaire de Taipei, ligne Wanda à New Taipei, ligne jaune de Kaohsiung, ligne bleue de Taichung (démarrage de l'usine en juin 2025).
-3. **En planification** : Métro de Keelung, léger de Hsinchu, métro de Tainan.
+1. **Mise en service en 2026** : Ligne Sanying de New Taipei (exploitation d'essai à partir du 30 juin).
+2. **En construction** : Ligne verte de Taoyuan (phase 1 prévue pour 2026), segments nord et sud de la ligne circulaire de Taipei, ligne Wandai de New Taipei, ligne jaune de Kaohsiung, ligne bleue de Taichung (début des travaux du dépôt en juin 2025).
+3. **En planification** : Métro de Keelung, tramway de Hsinchu, métro de Tainan.
 
-Une tendance intéressante est que les nouvelles lignes utilisent de plus en plus des systèmes sans conducteur. Du système VAL de la ligne Xindian à l'opération entièrement automatique de la ligne circulaire, Taïwan passe de « l'importation de technologie étrangère » à une « capacité d'intégration autonome ».
+```tw-map
+Les métros des trois grandes zones métropolitaines (Nord, Centre, Sud) fonctionnent selon les horaires du 6 août 2026
+Zone métropolitaine de Taipei : TRTC, Airport MRT, New Taipei Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung : Métro et tramway | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung : Ligne verte du métro | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Source : Mini Taiwan Pulse (Migu) ; Horaires TDX du Ministère des Transports
+```
 
-Mais le vrai défi réside dans : comment le système du métro s'adaptera-t-il lorsque Taïwan entrera dans une société ultra-vieillissante ? Les installations accessibles pourront-elles suivre les besoins ? Le mécanisme d'ajustement des tarifs est-il raisonnable ? Et la question la plus fondamentale — combien de temps ces lignes pourront-elles maintenir leur volume face à la tendance au déclin démographique ?
+Une tendance intéressante émerge : les nouvelles lignes adoptent de plus en plus de systèmes de conduite autonome. Du système VAL de la ligne Wuzhou à l'exploitation entièrement automatisée de la ligne circulaire, Taïwan passe de « l'importation de technologies étrangères » à une capacité d'« intégration autonome ».
 
-> **📝 Note du curateur**
-> Il y a 30 ans, Taïwan n'avait pas un seul kilomètre de métro. Aujourd'hui, le métro est la carte de visite la plus convaincante de la civilisation urbaine taïwanaise. Chaque cabine calme et ordonnée, chaque quai propre et lumineux, raconte comment cette île a appris à gérer la « vie publique ».
+Cependant, le véritable défi réside dans la réponse du système de métro face au passage de Taïwan vers une société super-âgée. Les installations d'accessibilité pourront-elles répondre à la demande ? Le mécanisme d'ajustement des tarifs est-il raisonnable ? Et enfin, la question fondamentale : dans un contexte de déclin démographique, combien de temps le volume de passagers sur ces lignes pourra-t-il se maintenir ?
+
+> **📝 Note du conservateur**
+> Il y a 30 ans, Taïwan n'avait pas même un kilomètre de métro. Aujourd'hui, le métro est la carte de visite la plus convaincante de la civilisation urbaine taïwanaise. Chaque wagon calme et ordonné, chaque quai propre et lumineux, raconte comment cette île a appris la « vie publique ».
 >
-> Le prix est de plus de 2 billions de NT$ et plusieurs vies humaines. Ce prix en vaut-il la peine ? Il n'y a pas de réponse standard. Mais au moins, nous faisons face honnêtement au coût.
+> Le prix à payer s'élève à plus de NT$2 billions et à plusieurs vies humaines. Ce prix en valait-il la peine ? Il n'y a pas de réponse standard à cette question. Mais au moins, nous avons affronté ce coût avec honnêteté.
 
-De les frais de scolarité de Matra (1,64 milliard de NT$), à la chute des poutres de Taichung (les 4 vies perdues), jusqu'au système de métro réputé pour sa ponctualité aujourd'hui — l'histoire du développement du métro de Taïwan est une théorie de l'évolution urbaine écrite avec le sang et l'argent.
+Des 1,64 milliard de dollars de frais d'études auprès de Matra en France, aux quatre vies perdues lors de la chute d'une poutre d'acier à Taichung, jusqu'au système de métro réputé pour sa ponctualité aujourd'hui — l'histoire du développement du métro à Taïwan est une théorie de l'évolution urbaine écrite avec du sang et de l'argent.
 
-Elle prouve une chose : une société peut apprendre de ses erreurs, elle peut construire un meilleur système à partir d'un prix douloureux. Mais la condition est que nous fassions face honnêtement à ces coûts, au lieu de les oublier.
+Elle prouve une chose : une société peut apprendre de ses erreurs et bâtir de meilleurs systèmes à partir de coûts douloureux. Mais à la condition que nous affrontions ces coûts avec honnêteté, au lieu de les oublier.
 
 ## Lectures complémentaires
 

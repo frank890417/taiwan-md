@@ -1,6 +1,6 @@
 ---
 title: 'Lin Hwai-min'
-description: "Un romancier sans formation professionnelle en danse entre dans un studio de danse pendant ses études d'écriture créative aux États-Unis, revient à Taïwan pour fonder la première compagnie professionnelle de danse moderne du monde sinophone, le Cloud Gate Dance Theatre, qui reste actif sur la scène internationale depuis plus d'un demi-siècle et est salué par le New York Times comme la plus importante compagnie de danse contemporaine d'Asie, accomplissant ainsi une aventure artistique du texte au corps."
+description: "Écrivain né en 1947 dans une famille de lettrés à Xingang, Chiayi, il était déjà un jeune auteur remarqué sur la scène littéraire taïwanaise dès la publication de son œuvre « La Cigale » à l'âge de 22 ans. Alors qu'il étudiait l'écriture en Iowa, il a poussé la porte d'un studio de danse, pour revenir à Taïwan en 1973 et fonder Cloud Gate Dance Theatre, la première compagnie de danse contemporaine du monde chinois. À travers sa pièce emblématique « Legacy », il raconte l'histoire de cette terre par le corps, faisant passer la danse moderne de l'inexistence à une reconnaissance internationale. Il est devenu le premier chorégraphe asiatique à recevoir un prix d'ensemble pour l'ensemble de sa carrière lors d'un festival de danse américain, avant de passer le relais après avoir créé 90 œuvres en 46 ans."
 date: 2026-03-23
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Personnalité',
     'Danse',
     'Art',
-    'Arts de la scène',
+    'Arts du spectacle',
     'Cloud Gate Dance Theatre',
   ]
 subcategory: '藝術與創作'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:49+08:00'
+translatedAt: '2026-12-02T17:13:43.717065+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 1973, un romancier de 26 ans sans formation professionnelle en danse, Lin Hwai-min, fonde la première compagnie professionnelle de danse moderne de Taïwan, le « Cloud Gate Dance Theatre ». Cette troupe devient non seulement la première compagnie de danse contemporaine du monde sinophone, mais reste active sur la scène internationale depuis plus de 50 ans, étant qualifiée par le _New York Times_ de « plus importante compagnie de danse contemporaine d'Asie ».
