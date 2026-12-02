@@ -74,13 +74,19 @@
   --color-ink-soft: #475569;
   --color-surface: #ffffff;
   --color-border: rgba(15, 23, 42, 0.08);
-  --color-accent: #3b82f6;
+  /* 2026-12-02 起 accent 讀識別系統的臺灣青（原本是 Tailwind 藍 #3b82f6）。
+   * 設計報告：reports/design-identity-colors-sitewide-2026-12-02.md */
+  --color-accent: var(--id-brand);
+  /* 放在 --color-ink 底上的強調色（右下角 .md／Aa／回到頂端三顆浮動鈕）。
+   * 臺灣青比舊藍暗，ink 底配 accent 會掉到 3.0，所以取相反模式那組 brand。 */
+  --color-accent-on-ink: #45c2ab;
 
   /* === 識別系統 v2 色彩（2026-12-02 起收進這裡）===
    * SSOT：src/data/brand/identity.json tokens.modes（/brand 頁展示同一組）。這裡是 CSS 版，
    * 名稱照 identity.json 加 --id- 前綴；深色在下方 [data-theme='dark'] 覆寫。
-   * 第一批使用者：嵌入式小卡與內嵌板（styles/embed-cards.css、layouts/EmbedLayout.astro）。
-   * 站上其他元件仍用 --color-*（舊藍色 accent），要不要整站換成識別色是設計決定，不在這裡默默改。 */
+   * 2026-12-02 晚起整站跟上：上面的 --color-* 改指向這裡（哲宇決定「要」），
+   * 對照表在 reports/design-identity-colors-sitewide-2026-12-02.md §四。
+   * 類別色（--cat-*）與資料視覺化配色不讀這組，維持原樣。 */
   --id-paper: #ffffff;
   --id-paper-2: #f3f6f5;
   --id-paper-3: #e8eeec;
@@ -95,6 +101,14 @@
   --id-on-brand: #ffffff;
   --id-signal: #b0125f;
   --id-signal-soft: #fbe7f0;
+  --id-ok: #2f7a3e;
+  --id-warn: #9a5b00;
+  --id-bad: #b3261e;
+  /* 不論淺深模式底都是深色的面（產業頁深色面板、首頁夜色帶）用這組：
+   * 值取 identity.json 深色那組的 brand，淺深模式同值，所以 dark 區塊不覆寫。 */
+  --id-night-brand: #45c2ab;
+  --id-night-brand-strong: #7dd8c6;
+  --id-night-on-brand: #0b1517;
 
   /* === Reader font-size scale (2026-05-01 γ-late) ===
    * data-text-size on <html>: '' (default) | 'large' | 'xlarge'.
@@ -303,7 +317,8 @@
   --color-ink-soft: #cbd5e1;
   --color-surface: #141418;
   --color-border: rgba(241, 245, 249, 0.16);
-  --color-accent: #60a5fa;
+  --color-accent: var(--id-brand);
+  --color-accent-on-ink: #007864;
 
   /* 識別系統 v2 深色（identity.json tokens.modes.dark） */
   --id-paper: #0f1b1f;
@@ -320,6 +335,9 @@
   --id-on-brand: #0b1517;
   --id-signal: #f27cb4;
   --id-signal-soft: #3a1a2a;
+  --id-ok: #7cc68a;
+  --id-warn: #e2a64b;
+  --id-bad: #f08a82;
 
   /* Phase 2 token dark overrides (2026-07-06 dark rollout).
    * Only the tokens whose LIGHT value breaks on a near-black bg get an

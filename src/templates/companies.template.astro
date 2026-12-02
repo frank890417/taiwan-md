@@ -714,7 +714,7 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
 
     .story-text p:first-child {
       font-size: 1.1rem;
-      color: #93c5fd;
+      color: var(--id-night-brand-strong);
       font-weight: 600;
     }
 
@@ -735,9 +735,9 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
     }
 
     .toggle-btn.active {
-      background: #3b82f6;
-      color: #fff;
-      border-color: #3b82f6;
+      background: var(--id-night-brand);
+      color: var(--id-night-on-brand);
+      border-color: var(--id-night-brand);
     }
 
     .sector-btn {
@@ -829,7 +829,7 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
     .insight-number {
       font-size: 2rem;
       font-weight: 800;
-      color: #60a5fa;
+      color: var(--id-night-brand);
       margin-bottom: 0.3rem;
     }
 
@@ -895,13 +895,13 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
     }
 
     .company-link {
-      color: #93c5fd;
+      color: var(--id-night-brand-strong);
       text-decoration: none;
       font-weight: 600;
     }
 
     .company-link:hover {
-      color: #bfdbfe;
+      color: color-mix(in srgb, var(--id-night-brand-strong) 60%, #ffffff);
       text-decoration: underline;
     }
 

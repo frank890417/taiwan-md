@@ -1202,10 +1202,10 @@ const otherCategories = categories
 
   /* Callout blockquotes */
   .hub-prose :global(blockquote.callout-note) {
-    border-inline-start-color: #3b82f6;
+    border-inline-start-color: var(--color-accent);
     background: linear-gradient(
       to var(--hub-fade-to),
-      rgba(59, 130, 246, 0.06),
+      color-mix(in srgb, var(--color-accent) 6%, transparent),
       transparent
     );
     font-style: normal;

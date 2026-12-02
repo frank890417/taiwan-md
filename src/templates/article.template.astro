@@ -1644,7 +1644,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   }
 
   .prose :global(.footnote-ref) {
-    color: #2563eb;
+    color: var(--color-accent);
     font-weight: 600;
     text-decoration: none;
     border-bottom: none;
@@ -1654,9 +1654,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       text-decoration-color 0.15s;
   }
   .prose :global(.footnote-ref:hover) {
-    color: #1d4ed8;
+    color: var(--id-brand-strong);
     text-decoration: underline;
-    text-decoration-color: #2563eb;
+    text-decoration-color: var(--color-accent);
   }
 
   /* Back-arrow (↩)。同一條腳註被引用多次時，第一個是 ↩、其餘是上標序號，
