@@ -8,12 +8,8 @@ export async function GET() {
   const siteUrl = 'https://taiwan.md';
 
   // 分類 slug ↔ 資料夾：src/config/categories.mjs。about 不是內容分類，不進 RSS。
-  // 舊表漏了 politics（2026-05-27 才新增的分類），這一步先照舊排除，下一個 commit 補上。
-  const categoryMapping: Record<string, string> = Object.fromEntries(
-    Object.entries(CONTENT_CATEGORY_FOLDERS).filter(
-      ([slug]) => slug !== 'politics',
-    ),
-  );
+  // 2026-12-02 前的手抄表漏了 politics，政治類文章一直不在 RSS 裡。
+  const categoryMapping: Record<string, string> = CONTENT_CATEGORY_FOLDERS;
 
   const allArticles: any[] = [];
 

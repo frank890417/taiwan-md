@@ -69,11 +69,9 @@ const outDir = join(repoRoot, 'public', 'og-images');
 const translationsPath = join(knowledgeDir, '_translations.json');
 const faviconPath = join(repoRoot, 'public', 'favicon.png');
 
-// 資料夾 → 網址 slug：src/config/categories.mjs。舊表漏了 politics（2026-05-27 才新增），
-// 這一步先照舊排除，下一個 commit 補上。
-const CATEGORY_MAP = Object.fromEntries(
-  Object.entries(FOLDER_TO_CATEGORY).filter(([, slug]) => slug !== 'politics'),
-);
+// 資料夾 → 網址 slug：src/config/categories.mjs（14 類）。2026-12-02 前的手抄表漏了 Politics，
+// 政治類文章一直沒有自己的 OG 圖，分享時退回全站預設圖。
+const CATEGORY_MAP = FOLDER_TO_CATEGORY;
 
 const LANGUAGES = ['zh-TW', 'en', 'ja', 'ko'];
 const DEFAULT_LANG = 'zh-TW';
