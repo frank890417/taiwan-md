@@ -1,25 +1,25 @@
 ---
-title: 'Yang Cheng-lin: Kolom Produser dari Rainie Girl Group hingga Pembuat 〈Ambiguous 2025〉'
-description: 'Pada tanggal 9 September 2025, Yang Cheng-lin merilis 〈Ambiguous 2025〉 yang ia produksi sendiri, bertepatan dengan peringatan 20 tahun versi asli 〈Ambiguous〉. Penyanyi ini, yang debut dari grup virtual BMG pada tahun 2000, populer di dunia berbahasa Mandarin pada tahun 2005, dan dikenal karena penampilan ekstremnya pada tahun 2012, menghabiskan dua puluh lima tahun bernegosiasi dengan "siapa yang mendefinisikannya"—hingga namanya tertulis di kolom produser.'
+title: "Rainie Yang: Dari grup gadis cuaca Rainie hingga kredit produser album mandiri 'Ambiguous 2025'"
+description: "Dari 'Rainie' grup gadis virtual BMG 4 in Love hingga kredit produser album mandiri, penyanyi wanita ini yang lahir di Taipei pada 1984 debut pada usia 16 tahun, pada 2005 menjadi terkenal di seluruh dunia berbahasa Mandarin berkat drama 'Devil Beside You' dan lagu 'Ambiguous', albumnya terjual lebih dari satu juta kopi di Asia, pada 2010 memenangkan penghargaan Aktris Utama Program Drama ke-45 Golden Bell Awards dengan 'Hi My Sweetheart', pada 2012 menyanyikan 'Take Me Away' sambil tergantung terbalik tiga meter di Hong Kong Coliseum (Hung Hom), pada 2019 album 'Delete Reset Grow' pertama kali melibatkan dirinya sepenuhnya sebagai produser, pada 9 September 2025 tepat pada ulang tahun ke-20 rilis 'Ambiguous' dia merilis versi mandiri 'Ambiguous 2025 Version', menggunakan dua puluh lima tahun untuk merebut kembali dirinya sedikit demi sedikit dari tangan 'siapa yang mendefinisikannya'."
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Tokoh',
-    'Yang Cheng-lin',
+    'Rainie Yang',
     'Rainie Yang',
     '4 in Love',
     'Ambiguous',
-    'Iblis di Samping',
-    'Haisai Sweetheart',
-    'Tu Mi',
+    'Devil Beside You',
+    'Hi My Sweetheart',
+    'Mu Xi',
     'Golden Bell Awards',
     'Li Ronghao',
-    'Musik Pop Mandarin',
-    'Drama Idol',
+    'Mandopop',
+    'Drama Idola',
     'Penyanyi Wanita',
-    'Kakak Pemberani',
-    'Menciptakan Demi Cinta',
+    'Sisters Who Make Waves',
+    'For Love, Start Cheng',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/楊丞琳.md'
 readingTime: 22
 translatedFrom: 'People/楊丞琳.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
 sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: '2026-09-21T00:58:31+08:00'
+translatedAt: '2026-12-02T20:42:01.980492+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Yang Cheng-lin lahir di Taipei pada tahun 1984. Ayahnya meninggalkan utang sebesar 9 juta setelah kegagalan bisnis, sementara ibunya pernah bekerja tiga kali. Pada tahun 2000, ia bergabung dengan grup virtual BMG, 4 in Love, dan bubar dua tahun kemudian. Pada tahun 2005, 〈Iblis di Samping〉 + [〈Ambiguous〉](https://www.youtube.com/watch?v=mebzXfWi87E) membuatnya populer di dunia berbahasa Mandarin; album 《Ambiguous》 terjual lebih dari satu juta di Asia dan meraih perak emas IFPI. Pada tahun 2010, ia memenangkan peran utama drama pada ke-45 Golden Bell Awards dengan _Haisai Sweetheart_. CD2 versi perayaan yang berwarna-warni dari _Rainie & Love…? Yu Ai_ adalah edisi terbatas single Jepang, dan ini adalah pertama kalinya ia menyanyikan lagu Taiwan dalam bahasa Jepang. Pada tahun 2012, konser tur dunia 《Untuk Menciptakan Cinta》 mengadakan tiga pertunjukan di Hong Kong Coliseum; ia menantang untuk bernyanyi sambil berayun dari ketinggian 3 meter [〈Bawa Aku Pergi〉](https://www.youtube.com/watch?v=KOLDiXnQC7Q), dan efek samping pembuluh darah yang pecah di seluruh wajahnya baru bisa ia ceritakan sembilan tahun kemudian. Pada tahun 2016, ia memerankan Zheng Ruwei dalam dua alur cerita drama televisi CCTV _Tu Mi_, dan masuk nominasi peran utama wanita ke-52 Golden Bell Awards namun tidak menang (gagal). Pada tahun 2019, ia melamar di Okinawa dan mendaftar di Hefei; pada bulan yang sama, dengan 《Delete, Reset》, ini adalah pertama kalinya ia berpartisipasi penuh dalam albumnya sebagai produser. Pada tahun 2021, ia merekam untuk musim kedua _Kakak Pemberani_ di Changsha, menempati posisi ketiga X-SISTER dengan 1,9 juta suara. Pada tanggal 9 September 2025, pada hari yang sama dengan perilisan versi asli 〈Ambiguous〉 20 tahun lalu, ia merilis 《Ambiguous 2025 Version》 yang diproduksi sendiri. Ini adalah kisah selama 25 tahun, inti dari cerita ini adalah **setiap panggung, setiap album, dan setiap penampilan lintas batas adalah negosiasi antara dirinya dengan "siapa yang mendefinisikannya"**.
