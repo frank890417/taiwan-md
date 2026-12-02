@@ -1,29 +1,17 @@
 {
-  "generated_at": "2026-11-29T22:08:32.416Z",
+  "generated_at": "2026-12-02T18:38:45.066Z",
   "routines": {
     "fetched_at": "2026-11-30T06:08:30+08:00",
-    "stale_hours": 0,
+    "stale_hours": 68.5,
     "items": [
       {
         "id": "twmd-feedback-triage",
         "cron": "0 7 * * *",
         "cadence_human": "每天 07:00",
         "enabled": true,
-        "status": "operational",
-        "last_fire": "2026-11-29T07:14:43+08:00",
+        "status": "down",
+        "last_fire": "2026-11-30T07:12:12+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -66,6 +54,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -75,21 +75,9 @@
         "cron": "30 0 * * *",
         "cadence_human": "每天 00:30",
         "enabled": true,
-        "status": "operational",
+        "status": "down",
         "last_fire": "2026-11-30T00:50:15+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -133,6 +121,18 @@
           {
             "date": "2026-11-30",
             "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
+            "state": "idle"
           }
         ]
       },
@@ -141,21 +141,9 @@
         "cron": "0 6 * * *",
         "cadence_human": "每天 06:00",
         "enabled": true,
-        "status": "operational",
-        "last_fire": "2026-11-29T06:03:03+08:00",
+        "status": "down",
+        "last_fire": "2026-11-30T06:03:09+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -198,6 +186,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -211,18 +211,6 @@
         "last_fire": "2026-11-29T03:17:29+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -264,6 +252,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -273,21 +273,9 @@
         "cron": "0 5 * * *",
         "cadence_human": "每天 05:00",
         "enabled": true,
-        "status": "operational",
-        "last_fire": "2026-11-29T05:15:19+08:00",
+        "status": "down",
+        "last_fire": "2026-11-30T05:15:16+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -330,6 +318,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -343,18 +343,6 @@
         "last_fire": null,
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -396,6 +384,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -405,21 +405,9 @@
         "cron": "30 8 * * *",
         "cadence_human": "每天 08:30",
         "enabled": true,
-        "status": "operational",
-        "last_fire": "2026-11-29T08:43:28+08:00",
+        "status": "down",
+        "last_fire": "2026-11-30T08:44:49+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -462,6 +450,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -475,18 +475,6 @@
         "last_fire": "2026-11-29T01:03:01+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -528,6 +516,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -541,18 +541,6 @@
         "last_fire": "2026-07-18T19:09:26+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-20",
             "state": "missed"
           },
@@ -594,6 +582,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -607,18 +607,6 @@
         "last_fire": "2026-11-29T21:08:30+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -660,6 +648,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -669,21 +669,9 @@
         "cron": "30 5 * * *",
         "cadence_human": "每天 05:30",
         "enabled": true,
-        "status": "operational",
+        "status": "down",
         "last_fire": "2026-11-30T05:39:19+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -727,6 +715,18 @@
           {
             "date": "2026-11-30",
             "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
+            "state": "idle"
           }
         ]
       },
@@ -739,18 +739,6 @@
         "last_fire": "2026-11-29T04:08:14+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -792,6 +780,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -801,21 +801,9 @@
         "cron": "30 6 * * *",
         "cadence_human": "每天 06:30",
         "enabled": true,
-        "status": "operational",
-        "last_fire": "2026-11-29T06:41:41+08:00",
+        "status": "down",
+        "last_fire": "2026-11-30T06:41:32+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "fired"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "fired"
-          },
           {
             "date": "2026-11-20",
             "state": "fired"
@@ -858,6 +846,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -871,18 +871,6 @@
         "last_fire": "2026-06-14T08:03:52+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-20",
             "state": "missed"
           },
@@ -924,6 +912,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -937,18 +937,6 @@
         "last_fire": "2026-06-14T17:40:39+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "missed"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-20",
             "state": "missed"
           },
@@ -990,6 +978,18 @@
           },
           {
             "date": "2026-11-30",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-03",
             "state": "idle"
           }
         ]
@@ -1003,18 +1003,6 @@
         "last_fire": "2026-11-30T01:15:25+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -1057,6 +1045,18 @@
           {
             "date": "2026-11-30",
             "state": "fired"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
+            "state": "idle"
           }
         ]
       },
@@ -1069,18 +1069,6 @@
         "last_fire": "2026-11-05T11:00:53+08:00",
         "grid14": [
           {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-20",
             "state": "idle"
           },
@@ -1123,6 +1111,18 @@
           {
             "date": "2026-11-30",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
+            "state": "idle"
           }
         ]
       },
@@ -1134,18 +1134,6 @@
         "status": "operational",
         "last_fire": "2026-11-29T02:06:19+08:00",
         "grid14": [
-          {
-            "date": "2026-11-17",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-18",
-            "state": "idle"
-          },
-          {
-            "date": "2026-11-19",
-            "state": "idle"
-          },
           {
             "date": "2026-11-20",
             "state": "idle"
@@ -1189,108 +1177,126 @@
           {
             "date": "2026-11-30",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-01",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-02",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-03",
+            "state": "idle"
           }
         ]
       }
     ]
   },
   "babel": {
-    "snapshot_ts": "2026-11-28T00:44:05+08:00",
-    "total_zh": 1194,
+    "snapshot_ts": "2026-11-22T01:10:46+08:00",
+    "total_zh": 1193,
     "langs": [
       {
         "lang": "en",
-        "fresh": 1185,
-        "stale": 9,
+        "fresh": 1189,
+        "stale": 4,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "ja",
-        "fresh": 1184,
-        "stale": 10,
+        "fresh": 1187,
+        "stale": 6,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "ko",
-        "fresh": 1184,
-        "stale": 10,
+        "fresh": 1185,
+        "stale": 8,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "es",
-        "fresh": 1184,
-        "stale": 10,
+        "fresh": 1185,
+        "stale": 8,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "fr",
-        "fresh": 1185,
+        "fresh": 1184,
         "stale": 9,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "vi",
-        "fresh": 1183,
-        "stale": 11,
-        "missing": 0,
-        "coverage_pct": 100
+        "fresh": 1179,
+        "stale": 13,
+        "missing": 1,
+        "coverage_pct": 99.9
       },
       {
         "lang": "id",
-        "fresh": 1183,
-        "stale": 11,
+        "fresh": 1185,
+        "stale": 8,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "pt",
-        "fresh": 1189,
+        "fresh": 1188,
         "stale": 5,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "hi",
-        "fresh": 1181,
-        "stale": 13,
-        "missing": 0,
-        "coverage_pct": 100
+        "fresh": 1177,
+        "stale": 14,
+        "missing": 2,
+        "coverage_pct": 99.8
       },
       {
         "lang": "ar",
-        "fresh": 1189,
-        "stale": 5,
-        "missing": 0,
-        "coverage_pct": 100
+        "fresh": 1186,
+        "stale": 6,
+        "missing": 1,
+        "coverage_pct": 99.9
       },
       {
         "lang": "ru",
         "fresh": 1190,
-        "stale": 4,
+        "stale": 3,
         "missing": 0,
         "coverage_pct": 100
       },
       {
         "lang": "de",
-        "fresh": 1133,
-        "stale": 61,
+        "fresh": 1162,
+        "stale": 31,
         "missing": 0,
         "coverage_pct": 100
       }
     ],
-    "gap_total": 158,
-    "gap_delta_vs_prev": 35,
+    "gap_total": 119,
+    "gap_delta_vs_prev": 0,
     "fresh_delta_24h": 0,
     "nodes": [
       {
+        "name": "worker:haiku3",
+        "ok": 0,
+        "fail": 6,
+        "avg_s": null
+      },
+      {
         "name": "worker:haiku2",
         "ok": 0,
-        "fail": 4,
+        "fail": 5,
         "avg_s": null
       },
       {
@@ -1301,20 +1307,20 @@
       },
       {
         "name": "worker:macm4max",
-        "ok": 813,
-        "fail": 203,
-        "avg_s": 55.5
+        "ok": 1514,
+        "fail": 230,
+        "avg_s": 108.3
       },
       {
         "name": "worker:nemo",
-        "ok": 525,
-        "fail": 179,
-        "avg_s": 114.2
+        "ok": 831,
+        "fail": 245,
+        "avg_s": 147.5
       },
       {
         "name": "worker:?",
         "ok": 0,
-        "fail": 11,
+        "fail": 20,
         "avg_s": null
       },
       {
@@ -1341,6 +1347,12 @@
   },
   "incidents": [
     {
+      "ts": "2026-12-02",
+      "level": "yellow",
+      "text": "routine-live-state.json dump 齡 68.5h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
+      "source": "routine-live-state.json"
+    },
+    {
       "ts": "2026-11-28",
       "level": "red",
       "text": "對外通道 resend 的憑證不能用（服務拒絕這把 key：This API key is suspended）— 週報廣播會寄不出去；要哲宇到服務後台處理，在那之前別等寄信那一步才發現",
@@ -1349,7 +1361,7 @@
     {
       "ts": "2026-10-23",
       "level": "yellow",
-      "text": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 699 天）、nhi-coverage（年資料，期間到 2024-12-31，已 699 天）、rd-gdp（年資料，期間到 2024-12-31，已 699 天）、ghg-emissions（年資料，期間到 2024-12-31，已 699 天）、museums（年資料，期間到 2024-12-31，已 699 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "text": "資料台灣 10/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 702 天）、nhi-coverage（年資料，期間到 2024-12-31，已 702 天）、rd-gdp（年資料，期間到 2024-12-31，已 702 天）、ghg-emissions（年資料，期間到 2024-12-31，已 702 天）、museums（年資料，期間到 2024-12-31，已 702 天） 等 10 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json"
     },
     {
@@ -1361,29 +1373,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-11-29T22:07:44Z",
-      "conclusion": "in_progress",
-      "title": "Deploy to GitHub Pages: 🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-11-30 06:06"
-    },
-    {
-      "ts": "2026-11-29T22:07:44Z",
-      "conclusion": "in_progress",
-      "title": "Engineering contracts: 🧬 [routine] embeddings: nightly bge-m3 rebuild — 2026-11-30 06:06"
-    },
-    {
-      "ts": "2026-11-29T21:41:00Z",
+      "ts": "2026-12-02T18:31:37Z",
       "conclusion": "success",
-      "title": "Deploy to GitHub Pages: 🧬 [routine] memory: twmd-routine-sync 對賬零漂移，十九份 prompt 都一致，本班沒有動任何排程"
+      "title": "Translation PR Check: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
     },
     {
-      "ts": "2026-11-29T20:33:49Z",
+      "ts": "2026-12-02T18:31:37Z",
       "conclusion": "success",
-      "title": "Deploy to GitHub Pages: Deploy to GitHub Pages"
+      "title": "PR Content Review: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
     },
     {
-      "ts": "2026-11-29T20:26:05Z",
+      "ts": "2026-12-02T18:31:37Z",
+      "conclusion": "failure",
+      "title": "PR Frontmatter Gate: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
+    },
+    {
+      "ts": "2026-12-02T18:31:12Z",
+      "conclusion": "failure",
+      "title": "PR Frontmatter Gate: translate(id): 八仙海岸 -> formosa-fun-coast"
+    },
+    {
+      "ts": "2026-12-02T18:31:12Z",
       "conclusion": "success",
-      "title": "Deploy to GitHub Pages: Merge remote-tracking branch 'origin/main'"
+      "title": "PR Content Review: translate(id): 八仙海岸 -> formosa-fun-coast"
     }
   ]
 }

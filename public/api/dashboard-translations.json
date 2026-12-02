@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:07:17.302Z",
+  "lastUpdated": "2026-12-02T18:38:31.371Z",
   "languages": [
     "zh-TW",
     "en",
@@ -17,156 +17,156 @@
   ],
   "summary": {
     "zh-TW": {
-      "total": 1195,
+      "total": 1198,
       "percentage": 100,
-      "fresh": 1195,
+      "fresh": 1198,
       "stale": 0,
       "missing": 0,
       "deficit": 0
     },
     "en": {
-      "total": 1197,
-      "percentage": 100,
-      "fresh": 1189,
+      "total": 1199,
+      "percentage": 99.9,
+      "fresh": 1188,
       "metadataStale": 5,
-      "stale": 3,
-      "missing": 0,
+      "stale": 6,
+      "missing": 1,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.3,
-      "bodyFreshPct": 99.7
+      "deficit": 1,
+      "freshPct": 99,
+      "bodyFreshPct": 99.4
     },
     "ja": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1188,
-      "metadataStale": 4,
-      "stale": 5,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1180,
+      "metadataStale": 9,
+      "stale": 8,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.2,
-      "bodyFreshPct": 99.6
+      "deficit": 3,
+      "freshPct": 98.3,
+      "bodyFreshPct": 99.1
     },
     "ko": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1186,
-      "metadataStale": 4,
-      "stale": 7,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1179,
+      "metadataStale": 8,
+      "stale": 10,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.1,
-      "bodyFreshPct": 99.4
+      "deficit": 3,
+      "freshPct": 98.3,
+      "bodyFreshPct": 98.9
     },
     "es": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1185,
-      "metadataStale": 4,
-      "stale": 8,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1178,
+      "metadataStale": 7,
+      "stale": 12,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99,
-      "bodyFreshPct": 99.3
+      "deficit": 3,
+      "freshPct": 98.2,
+      "bodyFreshPct": 98.8
     },
     "fr": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1190,
-      "metadataStale": 3,
-      "stale": 4,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1180,
+      "metadataStale": 8,
+      "stale": 9,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.4,
-      "bodyFreshPct": 99.7
+      "deficit": 3,
+      "freshPct": 98.3,
+      "bodyFreshPct": 99
     },
     "vi": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1187,
-      "metadataStale": 0,
-      "stale": 10,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1177,
+      "metadataStale": 5,
+      "stale": 15,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.2,
-      "bodyFreshPct": 99.2
+      "deficit": 3,
+      "freshPct": 98.1,
+      "bodyFreshPct": 98.5
     },
     "id": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1186,
-      "metadataStale": 4,
-      "stale": 7,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1178,
+      "metadataStale": 7,
+      "stale": 12,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.1,
-      "bodyFreshPct": 99.4
+      "deficit": 3,
+      "freshPct": 98.2,
+      "bodyFreshPct": 98.8
     },
     "pt": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1191,
-      "metadataStale": 2,
-      "stale": 4,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1182,
+      "metadataStale": 6,
+      "stale": 9,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.5,
-      "bodyFreshPct": 99.7
+      "deficit": 3,
+      "freshPct": 98.5,
+      "bodyFreshPct": 99
     },
     "hi": {
-      "total": 1196,
-      "percentage": 99.9,
-      "fresh": 1181,
-      "metadataStale": 4,
-      "stale": 11,
-      "missing": 1,
+      "total": 1197,
+      "percentage": 99.8,
+      "fresh": 1168,
+      "metadataStale": 7,
+      "stale": 22,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 1,
-      "freshPct": 98.7,
-      "bodyFreshPct": 99
+      "deficit": 3,
+      "freshPct": 97.3,
+      "bodyFreshPct": 97.9
     },
     "ar": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1192,
-      "metadataStale": 1,
-      "stale": 4,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1181,
+      "metadataStale": 4,
+      "stale": 12,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 99.6,
-      "bodyFreshPct": 99.7
+      "deficit": 3,
+      "freshPct": 98.4,
+      "bodyFreshPct": 98.8
     },
     "ru": {
-      "total": 1196,
-      "percentage": 99.9,
-      "fresh": 1189,
-      "metadataStale": 2,
-      "stale": 5,
-      "missing": 1,
+      "total": 1197,
+      "percentage": 99.8,
+      "fresh": 1186,
+      "metadataStale": 3,
+      "stale": 8,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 1,
-      "freshPct": 99.3,
-      "bodyFreshPct": 99.5
+      "deficit": 3,
+      "freshPct": 98.8,
+      "bodyFreshPct": 99.1
     },
     "de": {
       "total": 1197,
-      "percentage": 100,
-      "fresh": 1137,
-      "metadataStale": 35,
-      "stale": 25,
-      "missing": 0,
+      "percentage": 99.8,
+      "fresh": 1131,
+      "metadataStale": 37,
+      "stale": 29,
+      "missing": 3,
       "orphan": 0,
-      "deficit": 0,
-      "freshPct": 95,
-      "bodyFreshPct": 97.9
+      "deficit": 3,
+      "freshPct": 94.3,
+      "bodyFreshPct": 97.3
     }
   },
   "matrix": {
@@ -209,22 +209,22 @@
       },
       "vi": {
         "count": 9,
-        "fresh": 9,
-        "stale": 0,
+        "fresh": 8,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "id": {
         "count": 9,
-        "fresh": 9,
-        "stale": 0,
+        "fresh": 8,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "pt": {
         "count": 9,
-        "fresh": 9,
-        "stale": 0,
+        "fresh": 8,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
@@ -237,8 +237,8 @@
       },
       "ar": {
         "count": 9,
-        "fresh": 9,
-        "stale": 0,
+        "fresh": 8,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
@@ -251,8 +251,8 @@
       },
       "de": {
         "count": 9,
-        "fresh": 9,
-        "stale": 0,
+        "fresh": 8,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       }
@@ -355,8 +355,8 @@
       },
       "ja": {
         "count": 118,
-        "fresh": 117,
-        "stale": 1,
+        "fresh": 118,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -369,8 +369,8 @@
       },
       "es": {
         "count": 118,
-        "fresh": 117,
-        "stale": 1,
+        "fresh": 118,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -390,8 +390,8 @@
       },
       "id": {
         "count": 118,
-        "fresh": 117,
-        "stale": 1,
+        "fresh": 118,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -418,15 +418,15 @@
       },
       "ru": {
         "count": 118,
-        "fresh": 117,
-        "stale": 1,
+        "fresh": 118,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
       "de": {
         "count": 118,
-        "fresh": 117,
-        "stale": 1,
+        "fresh": 118,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       }
@@ -463,50 +463,50 @@
       },
       "fr": {
         "count": 89,
-        "fresh": 89,
-        "stale": 0,
+        "fresh": 88,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "vi": {
         "count": 89,
-        "fresh": 87,
-        "stale": 2,
+        "fresh": 85,
+        "stale": 4,
         "missing": 0,
         "deficit": 0
       },
       "id": {
         "count": 88,
-        "fresh": 88,
-        "stale": 0,
+        "fresh": 87,
+        "stale": 1,
         "missing": 0,
         "deficit": 1
       },
       "pt": {
-        "count": 89,
-        "fresh": 89,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
-      },
-      "hi": {
         "count": 89,
         "fresh": 88,
         "stale": 1,
         "missing": 0,
         "deficit": 0
       },
+      "hi": {
+        "count": 89,
+        "fresh": 85,
+        "stale": 4,
+        "missing": 0,
+        "deficit": 0
+      },
       "ar": {
         "count": 89,
-        "fresh": 89,
-        "stale": 0,
+        "fresh": 88,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ru": {
         "count": 89,
-        "fresh": 89,
-        "stale": 0,
+        "fresh": 87,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       },
@@ -536,8 +536,8 @@
       },
       "ko": {
         "count": 91,
-        "fresh": 90,
-        "stale": 1,
+        "fresh": 91,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -592,8 +592,8 @@
       },
       "ru": {
         "count": 91,
-        "fresh": 90,
-        "stale": 1,
+        "fresh": 91,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -629,11 +629,11 @@
         "deficit": 0
       },
       "es": {
-        "count": 84,
-        "fresh": 84,
+        "count": 85,
+        "fresh": 85,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "fr": {
         "count": 85,
@@ -651,8 +651,8 @@
       },
       "id": {
         "count": 85,
-        "fresh": 84,
-        "stale": 1,
+        "fresh": 85,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -678,18 +678,18 @@
         "deficit": 1
       },
       "ru": {
-        "count": 84,
-        "fresh": 84,
+        "count": 85,
+        "fresh": 85,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "de": {
-        "count": 84,
-        "fresh": 83,
-        "stale": 1,
+        "count": 85,
+        "fresh": 85,
+        "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       }
     },
     "history": {
@@ -766,8 +766,8 @@
       },
       "ru": {
         "count": 94,
-        "fresh": 93,
-        "stale": 1,
+        "fresh": 94,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -780,90 +780,90 @@
       }
     },
     "lifestyle": {
-      "zh-TW": 58,
+      "zh-TW": 60,
       "en": {
-        "count": 58,
-        "fresh": 58,
-        "stale": 0,
+        "count": 60,
+        "fresh": 57,
+        "stale": 3,
         "missing": 0,
         "deficit": 0
       },
       "ja": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "ko": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "es": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "fr": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "vi": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "id": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "pt": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "hi": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 56,
+        "stale": 2,
+        "missing": 2,
+        "deficit": 2
       },
       "ar": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 56,
+        "stale": 2,
+        "missing": 2,
+        "deficit": 2
       },
       "ru": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       },
       "de": {
         "count": 58,
-        "fresh": 58,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 57,
+        "stale": 1,
+        "missing": 2,
+        "deficit": 2
       }
     },
     "music": {
@@ -947,8 +947,8 @@
       },
       "de": {
         "count": 37,
-        "fresh": 37,
-        "stale": 0,
+        "fresh": 36,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       }
@@ -1050,168 +1050,168 @@
         "deficit": 4
       },
       "ja": {
-        "count": 300,
-        "fresh": 296,
+        "count": 295,
+        "fresh": 291,
         "stale": 4,
         "missing": 0,
-        "deficit": 2
+        "deficit": 7
       },
       "ko": {
-        "count": 301,
-        "fresh": 296,
-        "stale": 5,
+        "count": 297,
+        "fresh": 291,
+        "stale": 6,
         "missing": 0,
-        "deficit": 1
+        "deficit": 5
       },
       "es": {
-        "count": 301,
-        "fresh": 296,
+        "count": 297,
+        "fresh": 292,
         "stale": 5,
         "missing": 0,
-        "deficit": 1
+        "deficit": 5
       },
       "fr": {
-        "count": 302,
-        "fresh": 299,
-        "stale": 3,
+        "count": 297,
+        "fresh": 292,
+        "stale": 5,
         "missing": 0,
-        "deficit": 0
+        "deficit": 5
       },
       "vi": {
-        "count": 302,
-        "fresh": 298,
+        "count": 297,
+        "fresh": 293,
         "stale": 4,
         "missing": 0,
-        "deficit": 0
+        "deficit": 5
       },
       "id": {
-        "count": 301,
-        "fresh": 297,
+        "count": 298,
+        "fresh": 294,
         "stale": 4,
         "missing": 0,
-        "deficit": 1
+        "deficit": 4
       },
       "pt": {
-        "count": 302,
-        "fresh": 299,
+        "count": 298,
+        "fresh": 295,
         "stale": 3,
         "missing": 0,
-        "deficit": 0
+        "deficit": 4
       },
       "hi": {
-        "count": 300,
-        "fresh": 298,
-        "stale": 2,
-        "missing": 1,
-        "deficit": 2
-      },
-      "ar": {
-        "count": 302,
-        "fresh": 299,
+        "count": 298,
+        "fresh": 295,
         "stale": 3,
         "missing": 0,
-        "deficit": 0
+        "deficit": 4
+      },
+      "ar": {
+        "count": 299,
+        "fresh": 296,
+        "stale": 3,
+        "missing": 0,
+        "deficit": 3
       },
       "ru": {
-        "count": 300,
-        "fresh": 298,
+        "count": 299,
+        "fresh": 297,
         "stale": 2,
-        "missing": 1,
-        "deficit": 2
+        "missing": 0,
+        "deficit": 3
       },
       "de": {
-        "count": 269,
-        "fresh": 252,
-        "stale": 17,
+        "count": 266,
+        "fresh": 247,
+        "stale": 19,
         "missing": 0,
-        "deficit": 33
+        "deficit": 36
       }
     },
     "politics": {
-      "zh-TW": 21,
+      "zh-TW": 22,
       "en": {
         "count": 21,
         "fresh": 21,
         "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "missing": 1,
+        "deficit": 1
       },
       "ja": {
         "count": 21,
         "fresh": 21,
         "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "missing": 1,
+        "deficit": 1
       },
       "ko": {
         "count": 21,
         "fresh": 21,
         "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "missing": 1,
+        "deficit": 1
       },
       "es": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "fr": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "vi": {
         "count": 21,
         "fresh": 21,
         "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "missing": 1,
+        "deficit": 1
       },
       "id": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "pt": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "hi": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "ar": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "ru": {
         "count": 21,
-        "fresh": 21,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "fresh": 20,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
       },
       "de": {
         "count": 21,
         "fresh": 21,
         "stale": 0,
-        "missing": 0,
-        "deficit": 0
+        "missing": 1,
+        "deficit": 1
       }
     },
     "society": {
@@ -1312,22 +1312,22 @@
       },
       "ja": {
         "count": 67,
-        "fresh": 67,
-        "stale": 0,
+        "fresh": 64,
+        "stale": 3,
         "missing": 0,
         "deficit": 2
       },
       "ko": {
         "count": 66,
-        "fresh": 65,
-        "stale": 1,
+        "fresh": 63,
+        "stale": 3,
         "missing": 0,
         "deficit": 3
       },
       "es": {
         "count": 67,
-        "fresh": 66,
-        "stale": 1,
+        "fresh": 63,
+        "stale": 4,
         "missing": 0,
         "deficit": 2
       },
@@ -1340,61 +1340,113 @@
       },
       "vi": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 68,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "id": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 66,
+        "stale": 3,
         "missing": 0,
         "deficit": 0
       },
       "pt": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 68,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "hi": {
         "count": 69,
-        "fresh": 68,
-        "stale": 1,
+        "fresh": 64,
+        "stale": 5,
         "missing": 0,
         "deficit": 0
       },
       "ar": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 66,
+        "stale": 3,
         "missing": 0,
         "deficit": 0
       },
       "ru": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 67,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       },
       "de": {
         "count": 69,
-        "fresh": 68,
-        "stale": 1,
+        "fresh": 67,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       }
     }
   },
   "missing": {
+    "en": [
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "ja": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "ko": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "es": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "fr": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "vi": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "id": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "pt": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
     "hi": [
-      "People/王妃天崩開局：她把「反霸凌」寫進自己的選票姓名.md"
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "ar": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
     ],
     "ru": [
-      "People/王妃天崩開局：她把「反霸凌」寫進自己的選票姓名.md"
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
+    ],
+    "de": [
+      "Lifestyle/八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天.md",
+      "Lifestyle/臺北市立兒童新樂園：從圓山到士林，童年換了一個地址.md",
+      "Politics/2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%.md"
     ]
   },
   "statusSource": "translation-status.json",

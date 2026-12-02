@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T22:08:31.441Z",
+  "lastUpdated": "2026-12-02T18:38:42.590Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 3,
+  "count": 4,
   "alerts": [
     {
       "id": "outbound-resend-dead",
@@ -21,9 +21,17 @@
       "firstSeen": "2026-07-05"
     },
     {
+      "id": "routine-livestate-stale",
+      "severity": "yellow",
+      "message": "routine-live-state.json dump 齡 68.5h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
+      "source": "routine-live-state.json",
+      "owner": "twmd-data-refresh",
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 699 天）、nhi-coverage（年資料，期間到 2024-12-31，已 699 天）、rd-gdp（年資料，期間到 2024-12-31，已 699 天）、ghg-emissions（年資料，期間到 2024-12-31，已 699 天）、museums（年資料，期間到 2024-12-31，已 699 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 10/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 702 天）、nhi-coverage（年資料，期間到 2024-12-31，已 702 天）、rd-gdp（年資料，期間到 2024-12-31，已 702 天）、ghg-emissions（年資料，期間到 2024-12-31，已 702 天）、museums（年資料，期間到 2024-12-31，已 702 天） 等 10 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"

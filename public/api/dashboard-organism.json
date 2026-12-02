@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:07:17.302Z",
+  "lastUpdated": "2026-12-02T18:38:31.371Z",
   "organs": [
     {
       "id": "heart",
@@ -10,17 +10,17 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 85,
-        "articlesLast30Days": 175,
-        "totalArticles": 1195,
+        "articlesLast7Days": 121,
+        "articlesLast30Days": 212,
+        "totalArticles": 1198,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 4,
-        "contributedLast7Days": 85,
-        "newArticlesLast7Days": 4,
-        "newArticlesLast30Days": 41,
-        "contributedNewLast7Days": 4,
-        "updatedNotNewLast7Days": 81,
-        "shadowScoreNewOnly": 50
+        "contributedLast7Days": 121,
+        "newArticlesLast7Days": 6,
+        "newArticlesLast30Days": 43,
+        "contributedNewLast7Days": 6,
+        "updatedNotNewLast7Days": 115,
+        "shadowScoreNewOnly": 70
       }
     },
     {
@@ -34,14 +34,14 @@
       "version": "v2-2026-05-16",
       "metrics": {
         "humanReviewedCount": 196,
-        "totalArticles": 1195,
+        "totalArticles": 1198,
         "humanReviewedPercent": 16.4,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
           "review_coverage": 17.3,
           "plugin_pass_rate": 70.3,
           "plugin_health": 100,
-          "citation_density": 94.7,
+          "citation_density": 94.9,
           "tool_freshness": 60,
           "drift_velocity": 90,
           "external_rulers": 9.1
@@ -54,7 +54,7 @@
       "nameZh": "遺傳密碼",
       "metaphor": "品質基因",
       "emoji": "🧬",
-      "score": 95,
+      "score": 80,
       "scoreKind": "recency-indicator",
       "scoreBasis": "Days since EDITORIAL.md was last modified; not quality health",
       "trend": "up",
@@ -97,7 +97,7 @@
       "score": 100,
       "trend": "up",
       "metrics": {
-        "recentContributors": 13,
+        "recentContributors": 12,
         "recentSpores": 7,
         "topPerformerCount": 5,
         "topPerformerAvgViews": 239179,
@@ -123,12 +123,12 @@
       "nameZh": "語言器官",
       "metaphor": "多語言複製",
       "emoji": "🌐",
-      "score": 91,
+      "score": 92,
       "trend": "up",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1195,
-          "en": 1195,
+          "zh-TW": 1198,
+          "en": 1197,
           "ja": 1195,
           "ko": 1195,
           "es": 1195,
@@ -136,12 +136,12 @@
           "vi": 1195,
           "id": 1195,
           "pt": 1195,
-          "hi": 1194,
+          "hi": 1195,
           "ar": 1195,
-          "ru": 1194,
+          "ru": 1195,
           "de": 1195
         },
-        "translationPct": 91,
+        "translationPct": 92,
         "langHealthDetails": {
           "en": {
             "ui": {
@@ -230,7 +230,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1195,
+              "count": 1197,
               "pct": 100
             },
             "score": 97
@@ -317,15 +317,15 @@
               ]
             },
             "hubs": {
-              "filled": 2,
+              "filled": 3,
               "total": 13,
-              "pct": 15
+              "pct": 23
             },
             "articles": {
               "count": 1195,
               "pct": 100
             },
-            "score": 80
+            "score": 82
           },
           "ko": {
             "ui": {
@@ -593,15 +593,15 @@
               ]
             },
             "hubs": {
-              "filled": 4,
+              "filled": 5,
               "total": 13,
-              "pct": 31
+              "pct": 38
             },
             "articles": {
               "count": 1195,
               "pct": 100
             },
-            "score": 83
+            "score": 85
           },
           "vi": {
             "ui": {
@@ -966,7 +966,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1194,
+              "count": 1195,
               "pct": 100
             },
             "score": 97
@@ -1053,15 +1053,15 @@
               ]
             },
             "hubs": {
-              "filled": 1,
+              "filled": 2,
               "total": 13,
-              "pct": 8
+              "pct": 15
             },
             "articles": {
               "count": 1195,
               "pct": 100
             },
-            "score": 79
+            "score": 80
           },
           "ru": {
             "ui": {
@@ -1150,7 +1150,7 @@
               "pct": 8
             },
             "articles": {
-              "count": 1194,
+              "count": 1195,
               "pct": 100
             },
             "score": 79
