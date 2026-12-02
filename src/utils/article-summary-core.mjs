@@ -34,9 +34,10 @@ export function normalizeCuration(value) {
  *     reason 只有在 incubating 且自己沒寫時才從來源補；
  *   - 最後狀態不是 incubating 就不帶 reason。
  * @param {{curation?: string, curationReason?: string}} own 已 normalize 過的自己的欄位
- * @param {string|undefined} translatedFrom
- * @param {(key: string) => ({curation?: string, curationReason?: string}|undefined)} zhLookup
- *        key 是去掉 .md 的 'Folder/slug'
+ * @param {string} [translatedFrom]
+ * @param {(key: string) => ({curation?: string, curationReason?: string}|undefined)} [zhLookup]
+ *        key 是去掉 .md 的 'Folder/slug'；zh-TW 自己不傳
+ * @returns {{curation: string|undefined, curationReason: string|undefined}}
  */
 export function resolveCuration(own, translatedFrom, zhLookup) {
   let curation = own.curation;
