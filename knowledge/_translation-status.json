@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T17:41:24+08:00",
-    "zhCommitHead": "1e07b66a4c",
+    "lastUpdated": "2026-12-02T17:44:06+08:00",
+    "zhCommitHead": "14093e3dea",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1200,
-        "fresh": 1149,
-        "stale": 26,
+        "fresh": 1150,
+        "stale": 25,
         "metadata_stale": 22,
         "missing": 3,
         "orphan": 0
@@ -6148,8 +6148,8 @@
           "sourceContentHash": "sha256:fcba920b4b1dd60a",
           "sourceBodyHash": "sha256:196678b77f10940a",
           "translatedAt": "2026-12-02T09:07:03.687119+00:00",
-          "translationLastCommit": "31181570",
-          "translationLastModified": "2026-11-18T02:23:07+08:00",
+          "translationLastCommit": "14093e3d",
+          "translationLastModified": "2026-12-02T17:41:24+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 31705,
@@ -21460,18 +21460,18 @@
         "vi": {
           "path": "vi/Economy/night-market-economics.md",
           "translatedFrom": "Economy/夜市經濟學.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:d707615db91a024a",
-          "sourceBodyHash": "sha256:7e08a20853bbe066",
-          "translatedAt": "2026-07-31T00:00:00Z",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:da244b88fbe07468",
+          "sourceBodyHash": "sha256:98c5fe7951ec5d9d",
+          "translatedAt": "2026-12-02T14:53:23+08:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 18219,
+          "footnoteDefs": 4,
+          "bytes": 19644,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/night-market-economics.md",
@@ -34916,8 +34916,8 @@
           "sourceContentHash": "sha256:e9392e4cc5595fb2",
           "sourceBodyHash": "sha256:a1b5cb8f0824e11b",
           "translatedAt": "2026-12-02T08:10:22.206519+00:00",
-          "translationLastCommit": "f84e695b",
-          "translationLastModified": "2026-10-03T01:11:13+08:00",
+          "translationLastCommit": "14093e3d",
+          "translationLastModified": "2026-12-02T17:41:24+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 45830,
