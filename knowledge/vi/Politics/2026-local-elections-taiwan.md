@@ -1,25 +1,27 @@
 ---
-title: 'Tổ hợp một cuộc bầu cử 2026: Thử thách xây dựng nền dân chủ trong thời đại chiến tranh nhận thức AI'
-description: 'Vào ngày 28 tháng 11 năm 2026, hơn 1,1 nghìn trực thuộc đảo quốc gia Đài Loan bầu chọn chín vị trí công chứng, tương tự như một kỷ nguyên mới của dân chủ Đài Loan, được thiết kế để chịu áp lực từ chiến tranh nhận thức AI cấp quốc gia của Trung Quốc, hơn 123 trang tin giả mạo lan truyền đa ngôn ngữ, và các cơ quan điều tra đưa thông tin giả vào đợt xét xử hàng năm.'
+title: 'Bầu cử chín hợp nhất 2026: Bài kiểm tra áp lực cơ sở hạ tầng dân chủ trong thời đại chiến tranh nhận thức AI'
+description: 'Ngày 28 tháng 11 năm 2026, toàn Đài Loan 22 thành phố/huyện bầu cử chín loại chức vụ. Đảng Dân chủ Tiến bộ (DPP) giành thắng lợi tại 10 thành phố/huyện, tăng 5 ghế so với năm 2022, đảo chiều tại Yilan, Hsinchu County, Taichung, Yunlin, Changhwa và thành phố Chiayi; Đảng Quốc dân (KMT) giữ vững Taipei, New Taipei, Keelung, Taoyuan, bên cạnh đó giành thêm Penghu, Kinmen, tổng cộng 11 thành phố/huyện; ứng viên độc lập Cao Hồng An trúng cử lại tại thành phố Hsinchu. Tỷ lệ bỏ phiếu thị trưởng trực thuộc trung ương 65,04%, Taipei 72,14% cao nhất toàn quốc, sáu thành phố trực thuộc trung ương phe Lam và phe Lục mỗi phe 3 ghế. Bài viết này ghi lại bài kiểm tra áp lực thể chế trước bầu cử, và bổ sung kết quả khai phiếu, phiếu bầu cho các đảng phái, bản đồ chính trị sau bầu cử và số ghế 의원.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    '2026 bầu cử',
-    'tổ hợp một',
-    'cán bộ công chứng địa phương',
-    'thị trưởng thành phố trực thuộc',
-    'thị trưởng tỉnh',
-    'chiến tranh nhận thức',
-    'thông tin giả AI',
+    'Bầu cử 2026',
+    'Chín hợp nhất',
+    'Chức vụ dân cử cấp địa phương',
+    'Thị trưởng trực thuộc trung ương',
+    'Thành trưởng và Huyện trưởng',
+    'Chiến tranh nhận thức',
+    'Tin giả AI',
   ]
 subcategory: '2026 選舉專題'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-07-10
+lastVerified: 2026-12-02
 lastHumanReview: false
 readingTime: 18
 updateLog:
+  - date: '2026-12-02'
+    changes: '選後更新：§九 標記為選前盤點，新增 §十 開票結果（藍 11、綠 10、無黨 1；直轄市長投票率 65.04%、台北 72.14%；民進黨得票率 48%、催票率 30.8%；議員與鄉鎮市長席次；廢核公投通過；8 席立委補選；雲林花蓮驗票），收尾補選後段落；+4 腳註'
   - date: '2026-07-10'
     changes: '選前四個半月全文事實刷新：時程表對齊中選會第 622 次委員會議決議（登記 8/31-9/4、補 11/12・11/17 與 12/4 節點、投票時間改以公告為準）、直轄市長屆次更正（第 9 屆）、韓國瑜罷免年份更正（2020）、民調禁令更正為投票日前十日；§三 補查察建制化（最高檢執行小組、北檢深偽中心、Polymarket 首宗偵結）與 6-7 月實際攻擊型態（假快訊洗版、假帳號養號、淺層偽造）；§四 藍白機制三場整合民調運轉結果；§九 重寫為「已發生/將發生」，補公投綁大選回歸、原住民移轉投票、選罷法第 26 條三個制度新變數；+15 新腳註'
 datasets:
@@ -41,425 +43,455 @@ relatedDiary: ['2026-07-10-224934-elections-refresh']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/2026 九合一選舉.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:0598c68f67d9dae4'
-sourceBodyHash: 'sha256:a62248f87fd69728'
-translatedAt: '2026-11-18T05:05:13.782815+00:00'
+sourceCommitSha: '979985e91d'
+sourceContentHash: 'sha256:57b8751916b8f704'
+sourceBodyHash: 'sha256:c8c39491cfe61765'
+translatedAt: '2026-12-02T07:37:52.671005+00:00'
 ---
 
-> **Tóm tắt 30 giây:** Vào ngày 28 tháng 11 năm 2026, cùng ngày, toàn bộ đảo quốc gia Đài Loan bầu chọn chín vị trí công chứng, khoảng 11.000 trực thuộc — bảy năm sau lần đầu tiên bầu chọn thị trưởng thành phố trực thuộc năm 1994, 13 trong 22 tỉnh thành sẽ có thay đổi. Khác biệt không nằm ở các ứng cử viên — mà ở môi trường xung quanh: công nghiệp hóa chiến tranh nhận thức AI cấp quốc gia của Trung Quốc, các cơ quan điều tra đưa thông tin giả vào đợt xét xử hàng năm trước dự kiến bầu cử, và khả năng gắn kết với tranh luận công cộng. Bài viết này không phải là bản tóm tắt bầu cử — mà là phân tích vị trí lịch sử và áp lực cấu trúc của cuộc bầu cử năm 2026.
+> **Tóm tắt 30 giây:** Ngày 28 tháng 11 năm 2026, toàn Đài Loan cùng ngày bỏ phiếu chín chức vụ, khoảng 1,1 vạn ghế — cuộc bầu cử Thống đốc thành phố trực thuộc trung ương lần thứ 9 kể từ khi dân chọn năm 1994, trong 22 tỉnh/thành phố có 13 đơn vị chắc chắn phải đổi người. Khác biệt so với quá khứ nằm ở môi trường: Trung Cộng công nghiệp hóa AI chiến tranh nhận thức, máy móc kiểm sát điều tra treo biển hoạt động sớm nửa năm, trưng cầu dân ý có thể lại bị gắn vào đại tuyển cử. Bài này là Tổng chương của bầu cử 2026 — định vị lịch sử, áp lực cấu trúc, biến số thể chế mới, viết cho người đọc năm sau muốn hiểu tại sao năm này là nút thắt then chốt của dân chủ Đài Loan.
 
-Vào ngày 28 tháng 11 năm 2026, thứ Bảy buổi sáng[^25].
+Ngày 28 tháng 11 năm 2026, thứ Bảy sáng đúng 8 giờ[^25].
 
-Từ đảo Bồ Đào Nha (Keelung) đến mũi Gò Cây (Pingtung), từ thành phố Kinh Môn (Kinmen) đến đảo Lâu Ốc (Taitung), 22 thành phố và tỉnh trên đảo quốc gia Đài Loan cùng một giờ mở cửa chỗ bầu cử. Từ thị trưởng thành phố trực thuộc đến chủ xã, từ uỷ viên đến đại biểu dân tộc nguyên thành, **chín vị trí công chứng cùng ngày bầu chọn**[^1], tổng cộng ảnh hưởng đến hơn **11.000 trực thuộc cán bộ được bầu và uỷ viên dân sự**[^2]. Đây chính là ý nghĩa của cụm từ "tổ hợp một" — chín cuộc bầu cử được tập hợp vào một ngày.
+Từ đảo Hòa Bình Cơ Long đến mũi Ngỗng Loan Binh Đông, từ Kim Thành Kim Môn đến Lan Nhự Đài Đông, toàn bộ 22 thành phố trực thuộc trung ương và tỉnh/thành phố cùng một giờ mở cửa trạm bỏ phiếu. Từ Thống đốc thành phố trực thuộc trung ương đến Trưởng thôn/làng, từ Nghị sĩ đến Đại biểu dân cư khu vực người bản địa, **chín chức vụ cùng ngày bỏ phiếu**[^1], tổng cộng ảnh hưởng tới hơn **1,1 vạn vị thủ trưởng dân chọn và đại biểu dân ý**[^2]. Đó chính là nghĩa đen của từ 「Chín hợp nhất」 — chín cuộc bầu cử gộp vào cùng một ngày tổ chức.
 
-Mỗi bốn năm một lần, bộ quy tắc này diễn ra lặp lại. Lần đầu tiên bầu chọn thị trưởng thành phố trực thuộc năm 1994, lần đầu tổ hợp một năm 2010 sau khi các thành phố năm 5 được nâng cấp lên cấp thành phố trực thuộc, năm 2014 sau khi Tây Ninh được nâng cấp, năm 2018 sau khi tranh luận công cộng gắn kết với bầu cử tổng thống. Mỗi cuộc bầu cử đều là một kiểm tra thường xuyên của dân chủ Đài Loan.
+Mỗi bốn năm một lần, bộ nghi thức này lặp lại diễn ra. Năm 1994 lần đầu Thống đốc thành phố trực thuộc trung ương dân chọn, năm 2010 sau khi Ngũ đô thăng cấp lần đầu Chín hợp nhất, năm 2014 sau khi Đào Viên thăng cấp bố cục ổn định, năm 2018 trưng cầu dân ý gắn đại tuyển cử khiến công tác bầu cử sụp đổ, năm 2022 bầu cử sau dịch trong đối lập triều dã. Mỗi một lần đều là cuộc khám sức khỏe định kỳ của dân chủ Đài Loan.
 
-Nhưng cuộc bầu cử năm 2026 khác biệt so với mọi lần trước.
+Nhưng lần năm 2026 này khác hẳn với mọi lần trước.
 
-Khác biệt không phải ở các ứng cử viên — các ứng cử viên luôn thay đổi như một phần của quy trình dân chủ. Khác biệt ở môi trường xảy ra ra của cuộc bầu cử.
+Khác biệt không nằm ở ứng viên — ứng viên đến đi vốn là thường thái của dân chủ. Khác biệt nằm ở môi trường nơi cuộc bầu cử này diễn ra.
 
-Báo cáo của OpenAI vào tháng 2 năm 2026 cho thấy Trung Quốc đã xây dựng hệ thống chiến tranh nhận thức AI cấp quốc gia[^3]. Cùng năm, Citizen Lab công bố hơn 123 trang web tin tức giả mạo lan truyền đa ngôn ngữ[^4]. Các cơ quan điều tra đã đưa thông tin giả vào đợt xét xử bảy điểm chính của cuộc bầu cử 2026 (lương thực và bạo lực, cờ bạc, thông tin giả, can thiệp ngoại quốc), và đội xét xử đã hoạt động trước ngày bầu cử một nửa kế hoạch[^5]. Nhật Bản Báo chí Đọc Xem (Yomiuri Shimbun) công bố: Chính phủ Tống Thành đang hướng đến việc ngăn chặn Lai Thanh Đức giành giữ chức tổng thống, xem cuộc bầu cử địa phương năm 2026 như một "trận đấu tiền duyên"[^6].
+Báo cáo OpenAI phát hành tháng 2 năm 2026 tiết lộ Trung Cộng đã xây dựng hệ thống AI chiến tranh nhận thức cấp quốc gia[^3]. Citizen Lab năm đó披露 123+ trang web tin tức giả mạo đang đa ngôn ngữ lan truyền tin giả[^4]. Cơ quan kiểm sát đã đưa tin giả vào một trong bốn trọng điểm tra nã bầu cử 2026 (mua phiếu và bạo lực, cờ bạc, tin giả, can thiệp bầu cử từ nước ngoài), tổ tra nã trước ngày bỏ phiếu nửa năm đã chính thức hoạt động[^5]. Nhật báo 《Yomiuri Shimbun》披露：政權 Tập Cận Bình nhắm vào 2028 ngăn cản Lài Thanh Đức liên nhiệm, coi bầu cử địa phương 2026 là 「trận tiền phong」[^6].
 
-Cơ sở dân chủ của Đài Loan có chịu đựng được áp lực này không? Câu trả lời không được công bố vào ngày bầu cử — mà là mỗi tháng, mỗi cơ quan, mỗi công cụ dân sự, mỗi tổ chức xác minh, và mỗi công dân dành thời gian bầu giữ chỗ bầu cử.
+Cơ sở hạ tầng dân chủ của Đài Loan có chịu đựng nổi bài kiểm tra áp lực này hay không, câu trả lời không chờ đến ngày bỏ phiếu mới bộc lộ. Câu trả lời nằm trong từng tháng trước bầu cử, trong mỗi cơ quan, mỗi công cụ công dân, mỗi tổ chức kiểm chứng, mỗi công dân sẵn sàng dành cuối tuần đến trạm bỏ phiếu, tích lũy từng chút một.
 
-Bài viết này là "chương trình tổng kết" của cuộc bầu cử 2026. Không phải là bản tóm tắt bầu cử (đó là trang động [/elections/2026/](/elections/2026/)), mà là câu chuyện triển khai, vị trí lịch sử, và phân tích áp lực cấu trúc. Viết cho những người đọc năm năm sau, để hiểu tại sao năm 2026 lại là một điểm chạm trọng yếu của dân chủ Đài Loan.
-
----
-
-## Một, Thông tin cơ bản về bầu cử: Lịch trình và quy mô
-
-Quyền chọn trực thuộc hội đồng dân sự 2025 tháng 10 ngày 31 quyết định lịch trình chính thức như sau[^7]:
-
-| Ngày                  | Quá trình                                                             |
-| --------------------- | --------------------------------------------------------------------- |
-| 2026/08/20            | Công bố tuyên bố bầu cử (khởi động chính thức)                        |
-| 2026/08/31-09/04      | Đăng ký ứng cử viên                                                   |
-| 2026/10/16 trước      | Xét duyệt danh sách ứng cử viên                                       |
-| 2026/10/23            | Rút thứ tự ứng cử viên                                                |
-| 2026/11/12・11/17     | Công bố danh sách ứng cử viên (thị trưởng thành phố trực thuộc trước) |
-| 2026/11/28（Thứ Bảy） | Ngày bầu cử (giờ bầu cử theo tuyên bố)                                |
-| 2026/12/04            | Công bố danh sách người thắng                                         |
-
-Giờ bắt đầu đến kết thúc bầu cử sẽ được ghi trong tuyên bố bầu cử ngày 20 tháng 8 — theo phong tục, bầu cử diễn ra từ sáng 8h đến chiều 4h[^25].
-
-Quy mô số lượng vị trí công chứng (dựa trên số liệu ước tính 11.023 vị trí ứng cử năm 2022, số lượng chính xác theo tuyên bố bầu cử)[^1][^8]:
-
-| Vị trí                                                 | Số lượng          |
-| ------------------------------------------------------ | ----------------- |
-| Thị trưởng thành phố trực thuộc                        | 6                 |
-| Uỷ viên thành phố trực thuộc                           | 380               |
-| Thị trưởng tỉnh (thành phố)                            | 16                |
-| Uỷ viên tỉnh (thành phố)                               | 532               |
-| Chủ xã                                                 | 198               |
-| Dân biểu xã                                            | 2.148             |
-| Chủ khu dân tộc nguyên thành thành phố trực thuộc      | 6                 |
-| Dân biểu khu dân tộc nguyên thành thành phố trực thuộc | 50                |
-| Chủ xã (thị trấn)                                      | 7.748             |
-| **Tổng cộng**                                          | **Khoảng 11.084** |
-
-Một phiếu bầu cử không đủ — mỗi người bầu sẽ nhận được nhiều phiếu tương ứng với quyền bầu của khu vực mình, từ thị trưởng thành phố trực thuộc đến chủ xã, mỗi phiếu có màu khác nhau. Với người bầu ở các khu vực dân tộc nguyên thành nằm trong đồng bằng như Tây Ninh hồi sinh, Bắc Ninh tỉnh, và Hạ Ninh tỉnh, họ sẽ thêm nhận được phiếu của chủ khu và dân biểu khu. Đây chính là độ phức tạp của "tổ hợp một".
-
-Đối với các cơ quan quản lý bầu cử, đây là một "địa ngục" logistic hàng năm: in phiếu bầu, lắp đặt chỗ bầu cử, đào tạo nhân viên mở phiếu, phát sóng tính toán phiếu — mỗi giai đoạn đều phải hoàn thành trong ngày công việc. Hệ thống bầu cử của Đài Loan thường được các nhà quan sát quốc tế gọi là "một trong ít các quốc gia có dân chủ bầu cử nhanh nhất thế giới", không phải do công nghệ mà do luật: phiếu bầu bằng tay, mở phiếu bằng người, phát sóng trực tiếp, các thành viên đảng giám sát, và quy trình tuần thực "một người, một phiếu, một hành động"[^9].
-
-Chi tiết: [[九合一選舉是什麼]] · [[選舉公報]] · [[中選會制度]]
+Bài này là 「Tổng chương」 của bầu cử 2026. Không phải tổng hợp thông tin bầu cử (đó là việc của trang động thái [/elections/2026/](/elections/2026/)), mà là kể chuyện bảo tàng, định vị lịch sử, phân tích áp lực cấu trúc của cuộc bầu cử này. Viết cho người đọc năm sau, hiểu tại sao 2026 là nút thắt then chốt của dân chủ Đài Loan.
 
 ---
 
-## Hai, Vị trí lịch sử: Tìm vị trí của cuộc bầu cử trong tọa độ 30 năm
+## I. Thông tin cơ bản về bầu cử: Thời trình và quy mô
 
-Để hiểu tại sao năm 2026 lại quan trọng, trước hết phải hiểu vị trí của nó trên trục lịch sử bầu cử của Đài Loan.
+Hội đồng Bầu cử Trung ương (中選會) tại phiên họp thứ 622 ngày 31 tháng 10 năm 2025 đã thông qua thời trình pháp định như sau[^7]：
 
-**Lần đầu tiên bầu chọn thị trưởng thành phố trực thuộc sau khi hiến pháp năm 1994**. Sau khi quy định hiến pháp thứ ba năm 1994 thông qua "Luật tự quản tỉnh" và "Luật tự quản thành phố", người đi trước thị trưởng thành phố Bắc Kinh và Thành phố Hạ Kinh chuyển từ chức vụ được bầu chọn thành vị trí do nhà nước đề cử. Con đường dân chủ bị đứt 27 năm mới được kết nối lại. Từ 1994 đến 2026, đủ 32 năm, 9 lần thay đổi thị trưởng thành phố trực thuộc — bộ quy tắc này đã hoạt động liên tục hơn một thế kỷ[^10]. Cùng ngày bầu chọn các thị trưởng tỉnh (thành phố) là lần thứ 20 kể từ khi quy chế tự quản địa phương được thực thi năm 1950.
+| Ngày               | Thủ tục                                                                          |
+| ------------------ | -------------------------------------------------------------------------------- |
+| 2026/08/20         | Ban hành công báo bầu cử (bầu cử chính thức khởi động)                           |
+| 2026/08/31-09/04   | Đăng ký ứng cử viên                                                              |
+| 2026/10/16 trước   | Xét duyệt danh sách ứng cử viên                                                  |
+| 2026/10/23         | Bốc thăm thứ tự ứng cử viên                                                      |
+| 2026/11/12・11/17  | Công bố danh sách ứng cử viên (Thành phố trực thuộc trung ương trưởng tiên hành) |
+| 2026/11/28 (Thứ 7) | Ngày bỏ phiếu (thời gian bỏ phiếu theo công báo bầu cử)                          |
+| 2026/12/04         | Công bố danh sách trúng cử                                                       |
 
-**Lần thứ tư tổ hợp một sau khi năm 5 thành phố được nâng cấp lên cấp thành phố trực thuộc năm 2010**. Năm 2010, tỉnh Bắc Ninh được nâng cấp thành thành phố mới, hợp nhất tỉnh Thành phố và tỉnh Hạ Kinh thành thành phố trực thuộc, cùng với thành phố Bắc Kinh và Thành phố Hạ Kinh, tạo thành "năm thành phố". Năm 2014, Tây Ninh được nâng cấp thành "sáu thành phố". Từ năm 2014, từ khóa "tổ hợp một" mới được sử dụng rộng rãi — trước đó, các cuộc bầu cử địa phương được tổ chức tách rời. Việc đưa tất cả các công chứng địa phương vào một ngày chính là kết quả của một quá trình biến đổi hệ thống bầu cử lớn của năm 2010.
+Thời gian bắt đầu và kết thúc bỏ phiếu sẽ được ghi rõ trong công báo bầu cử ngày 20 tháng 8; theo lệ các kỳ bầu cử địa phương trước đây là từ 8 giờ sáng đến 4 giờ chiều[^25]。
 
-**Lần đầu tiên kiểm tra trung gian sau khi bầu cử tổng thống năm 2024**. Vào tháng 1 năm 2024, cuộc bầu cử tổng thống và uỷ viên hội đồng nhân dân cùng ngày. Dân chủ Đài Loan giữ được chức tổng thống nhưng mất số phần đa của hội đồng nhân dân, hội đồng nhân dân vào trạng thái "nhỏ phía, lớn phía". Từ thời điểm đó, năm 2026 được xem là một "phiếu thăm dò niềm tin trung gian" đối với các phe phái. Liệu chính phủ đại dân, xung đột trong hội đồng nhân dân, kéo dài xuống hạ tầng bầu cử địa phương sẽ phản ánh trong lựa chọn của các cán bộ và uỷ viên địa phương? Đây là câu hỏi kinh điển của một cuộc bầu cử trung gian.
+Quy mô số lượng chín loại chức vị (dựa trên ước tính 11.023席 năm 2022, định pre chính thức theo công báo bầu cử)[^1][^8]：
 
-**Cuộc bầu cử trước trận đấu của năm 2028**. Nhật Bản Báo chí Đọc Xem công bố Trung Quốc xem cuộc bầu cử địa phương năm 2026 như một "trận đấu tiền duyên" để ngăn chặn Lai Thanh Đức giành giữ chức tổng thống[^6]. Dù vị trí này có phù hợp với diễn giải của người bầu cử Đài Loan hay không, các lực lượng ngoại lai đã xem năm 2026 như một trò chơi chuẩn bị cho năm 2028. Lớp kể chuyện ngoại lai này có ảnh hưởng đến việc thiết lập chủ đề của chiến dịch bầu cử 2026 không, là một vấn đề cần theo dõi.
+| Chức vị                                                                    | Định pre          |
+| -------------------------------------------------------------------------- | ----------------- |
+| Thành phố trực thuộc trung ương trưởng                                     | 6                 |
+| Thành phố trực thuộc trung ương nghị viên                                  | 380               |
+| Hạt (thành phố) trưởng                                                     | 16                |
+| Hạt (thành phố) nghị viên                                                  | 532               |
+| Huyện (thị trấn, thành phố) trưởng                                         | 198               |
+| Huyện (thị trấn, thành phố) dân đại biểu                                   | 2.148             |
+| Khu nguyên dân núi rừng thuộc thành phố trực thuộc trung ương trưởng       | 6                 |
+| Khu nguyên dân núi rừng thuộc thành phố trực thuộc trung ương dân đại biểu | 50                |
+| Xã (làng) trưởng                                                           | 7.748             |
+| **Tổng cộng**                                                              | **Khoảng 11.084** |
 
-**Tiếp nối sau cuộc bầu trùng lớn năm 2025**. Các tổ chức công dân hành động bao phủ quy mô lớn nhất trong lịch sử, với hơn 1,3 triệu người ký tên[^11]. Lực lượng chính trị, khả năng tổ chức công dân, kinh nghiệm biểu tình, và mạng lưới truyền thông xã hội sẽ xuất hiện dưới dạng khác trong năm 2026. Các hoạt động này có thể trở thành các tổ chức công dân mới, các nền tảng giám sát bầu cử, hoặc các tổ chức vận động chủ đề mới. Lực lượng này sẽ cách bẻ kẹt với các phe phái chính trị như thế nào là một đường cần theo dõi.
+Một tờ phiếu bầu không đủ — mỗi cử tri tại trạm bỏ phiếu sẽ nhận được nhiều phiếu bầu tương ứng với tư cách chọn cử của khu vực cử tri mình, từ thành phố trực thuộc trung ương trưởng đến xã (làng) trưởng, mỗi loại màu sắc khác nhau. Đối với cử tri sinh sống tại các khu nguyên dân núi rừng như Đào Viên Phục Hưng (桃園復興), Tân Bắc Ô Lai (新北烏來), Cao Hùng Na Ma Hạ (高雄那瑪夏), còn phải nhận thêm phiếu bầu khu trưởng và khu dân đại biểu. Đây chính là mức độ phức tạp theo nghĩa đen của "Cử cử" (九合一)。
 
-Các năm trục lịch sử này chưa kết thúc. Năm 2026 không phải là điểm cuối của các câu chuyện này, mà là một điểm chạm tiếp theo.
+Đối với cơ quan quản lý bầu cử, đây là "địa ngục hậu cần" bốn năm một lần: in ấn phiếu bầu, thiết lập trạm bỏ phiếu, đào tạo nhân viên khai phiếu, phát thanh tính phiếu — mọi khâu đều phải hoàn thành trong cùng một ngày làm việc. Hệ thống quản lý bầu cử của Đài Loan lâu nay được các quan sát viên quốc tế mô tả là "một trong những quốc gia dân chủ khai phiếu nhanh nhất trên thế giới", nguyên nhân không phải do công nghệ mà do thể chế: phiếu bầu viết tay, khai phiếu thủ công, đọc phiếu trực tiếp đồng bộ, giám sát viên các đảng phái có mặt, quy trình vận hành chuẩn "một người một phiếu một động tác" của nhân viên bầu cử[^9]。
 
-Chi tiết bối cảnh lịch sử: [[民主化]] · [[台灣民主轉型]] · [[大罷免]] · [[台灣選舉與政黨政治]]
-
----
-
-## Ba, Tại sao cuộc này khác biệt: Ba lớp áp lực ngoại lai
-
-Trong 30 năm qua, các cuộc bầu cử của Đài Loan đều có bóng đen can thiệp từ bên ngoài — khủng hoảng tên lửa hải quân năm 1996, phát sóng "Trung Hoa Dân Quốc" năm 2000, hoạt động mạng xã hội Trung Quốc năm 2018. Nhưng áp lực ngoại lai của năm 2026 khác biệt về mức độ, chủ yếu do tiến bộ công nghệ AI giúp chiến tranh nhận thức giảm chi phí, tăng quy mô, và độ khó theo dõi.
-
-### (1) Chiến tranh nhận thức AI: Từ hoạt động mạng thủ công đến công nghiệp hóa
-
-Báo cáo của OpenAI vào tháng 2 năm 2026[^3] tiết lộ Trung Quốc đã xây dựng hệ thống chiến tranh nhận thức AI cấp quốc gia, ít nhất có hơn 300 "nhân viên chiến tranh mạng" trong một tỉnh, hàng nghìn tài khoản giả, hơn 100 chiến thuật, xếp hạng Đài Loan là một trong các mục tiêu chính. Điểm đặc biệt của báo cáo này là nó không phải là cáo tội của Đài Loan — OpenAI phát hiện ra qua việc theo dõi việc lạm dụng API của mình, nhận dạng các hành vi hệ thống của nhiều bên tham gia.
-
-Laboratory DoubleThink của Đài Loan cùng thời điểm công bố phân tích các tài liệu nội bộ của "Trung Hoa Dân Quốc"[^12], tiết lộ cách các trung tâm quân sự Trung Quốc đưa mô hình ngôn ngữ lớn AI vào khung chiến tranh ảnh hưởng. Chín điểm chính bao gồm: tự động sinh ra câu chuyện, phân phối đa nền tảng, tùy chỉnh chính xác cho các vấn đề địa phương, nhét thông tin giả vào các diễn đàn địa phương và cộng đồng, dùng AI dịch thuyết vào vòng người dùng không phải ngôn ngữ Trung, và sử dụng âm thanh sinh ra video giả.
-
-Khi cơ sở hạ tầng này được hoàn thiện, mỗi cuộc bầu cử thị trưởng thành phố trực thuộc, mỗi ứng cử viên tỉnh (thành phố), và mỗi uỷ viên đều có thể trở thành mục tiêu của các tấn công tùy chỉnh. Trước đây, hoạt động mạng "đối với Đài Loan" thì giờ các cuộc chiến tranh nhận thức AI sẽ là **chính xác hóa cho "khu vực cụ thể, ứng cử viên cụ thể, chủ đề cụ thể"**.
-
-Đây không phải là khoa học viễn tưởng — đây là bề mặt thực tế của chiến dịch bầu cử 2026.
-
-### (2) Trang web tin tức giả mạo: Sao chép công nghiệp hóa
-
-Citizen Lab trong năm 2026 công bố hơn 123 trang web tin tức giả mạo, lan truyền đa ngôn ngữ, đa nền tảng, đa chủ đề[^4]. Các trang web này được thiết kế theo logic: sao chép bố cục của trang tin tức thật, ngẫu nhiên ghép nối nội dung hỗn hợp giữa thật và giả, tối ưu SEO để công cụ tìm kiếm lưu trữ, và sử dụng tài khoản giả trên mạng xã hội lan truyền — tạo ra cảm giác "bài báo này đến từ nhiều nguồn độc lập".
-
-Một số trang web giả mạo chuyên dụng cho câu chuyện bầu cử Đài Loan — mô phỏng bố cục của truyền hình trong nước, viết bằng tiếng Trung phồn thể, và xuất bản nhận xét chính trị trông như góc độ địa phương được thiết kế tỉ mỉ. Với người bầu thông thường, phân biệt "đây là trang truyền hình Đài Loan" hay "đây là trang web giả mạo mô phỏng trang truyền hình Đài Loan" cần trình độ số học cao hơn một tầng so với trước đây.
-
-### (3) Hệ thống xét xử công hóa: Từ tuyên bố đến cán hiệp
-
-Cơ quan điều tra đã đưa thông tin giả vào đợt xét xử bảy điểm chính của cuộc bầu cử 2026[^5]:
-
-1. **Lương thực và bạo lực** — truyền thống của việc bán phiếu và bạo lực bầu cử
-2. **Cờ bạc bầu cử** — dùng cách chơi ảnh hưởng đến xu hướng
-3. **Thông tin giả** — video sâu giả, văn bản sinh ra bằng AI, tấn công tùy chỉnh
-4. **Can thiệp ngoại quốc** — hoạt động chéo biên giới, tài trợ ngoại, hoạt động mạng nước ngoài
-
-Đưa thông tin giả sinh ra bằng AI vào danh sách điểm xét xử là lần đầu tiên trong lịch sử xét xử bầu cử của Đài Loan — trước đây, các loại nội dung này xuất hiện trong các điều khoản luật khá mơ hồ như "nói dối" hay "lan truyền tin tức sai lệch". Vào tháng 5 năm 2026, tuyên bố này trở thành hệ thống cán hiệp: ngày 25 tháng 5, "Nhóm xét xử vi phạm luật bầu cử" của Tòa án Kiểm sát Cao áp được khai trương, đồng thời thiết lập các tòa án kiểm sát trên toàn quốc, và tiền thưởng cao nhất cho việc tố cáo can thiệp ngoại quố là 20 triệu USD[^5]; ngày 5 tháng 6, Tòa án Kiểm sát Hà Nội thiết lập "Trung tâm xử lý thông tin sâu giả nghiêm trọng toàn quốc", thiết lập cửa sổ hợp tác xác minh và truy xuất nguồn gốc với Cơ quan điều tra và Cơ quan Tội phạp[^26].
-
-Vụ án đầu tiên bị khám phá không phải là sâu giả mà là cờ bạc — vào tháng 6, Tòa án Kiểm sát Tây Ninh khám phá vụ án đầu tiên về cờ bạc bầu cử bằng tiền tệ điện tử từ nước ngoài: một người dùng trên nền tảng bối rối Polymarket cược vào "kết quả bầu cử địa phương Đài Loan năm 2026", bốn người thống nhất bị giữ và được giảm nhẹ hình phạt[^27]. Đến cuối tháng 6, chỉ có Tòa án Kiểm sát Hà Nội đã nhận được 37 vụ vi phạm luật bầu cử[^28]. Hệ thống xét xử trước ngày bầu cử một nửa kế hoạch đã hoạt động, điều này chính là bằng chứng cho thấy cuộc bầu cử 2026 khác biệt so với các lần trước.
-
-### (4) Hình thức tấn công thực tế như thế nào: Hiện tại là bảo vệ và làm sạch, chưa phải sâu giả
-
-Đến tháng 7 năm 2026, chưa có bất kỳ video sâu giả nào được xác minh chính xác dành cho các ứng cử viên[^29]. Các dạng tấn công thực tế thực sự rất khác biệt so với sâu giả, chi phí thấp hơn nhiều:
-
-Ngày 15 tháng 6, ba làn sóng nội dung như "Cảnh báo quốc gia gây bão táng" hay "Thành phố Hạ Kinh khẩn cấp công bố" xuất hiện trên Facebook — 383 bài đăng, 163 tài khoản riêng lẻ, trong vòng 5 phút có 34 bài đăng. Các nhà nghiên cứu bảo mật xác định hành động này do tập đoàn nội dung ở tỉnh Hà Bắc, Trung Quốc thực hiện, và dự báo là để chuẩn bị cho chiến tranh nhận thức trước bầu cử địa phương 2026[^29]. Cùng tháng, Cơ quan đánh giá niềm tin truyền thông NewsGuard công bố một mạng lưới Trung Quốc từ tháng 5 bắt đầu thiết lập 294 tài khoản "bạn đồng" giả trên Threads, mô phỏng thành phụ nữ Trung Quốc muốn kết bạn với nam thanh niên Đài Loan — bốn năm da của các tài khoản này giống với mẫu số 2026 tháng 2 tấn công đảng Dân chủ Đài Loan, và được dự báo sẽ chuyển sang hoạt động chính trị trước khi bầu cử[^30].
-
-Các hoạt động này có một đặc điểm chung: sử dụng lượng lớn "sâu giả cấp độ nhẹ" (thông báo nghỉ ngày, thông báo cứu hộ giả, tài khoản bạn đồng giả) thay vì sâu giả video có chi phí cao. Với các tổ chức xác minh, việc này khó khăn hơn sâu giả — mỗi thông tin nhỏ bé không đáng để báo cáo riêng, nhưng tổng thể sẽ từ từ làm mất niềm tin vào "thông báo chính thức xứng đáng tin cậy". Một đường xuyến khác cần theo dõi: tin đồn "phiếu bầu thiếu" và "tỷ lệ bầu cử 130%" từ bầu cử địa phương Hàn Quốc năm 2026 đã được di chuyển sang nền tảng xã hội Đài Loan truyền thống, và câu chuyện "không tin vào quy trình bầu cử" có dấu ấn sao chép quốc giới[^31].
-
-Chi tiết: [[政治獻金透明度]] · [[選舉過程]]
+Xem chi tiết: [Cử cử là gì](/vi/politics/nine-in-one-elections-explained/) · [Công báo bầu cử](/vi/politics/election-bulletin-system/) · [Hệ thống Hội đồng Bầu cử Trung ương](/vi/politics/central-election-commission/)
 
 ---
 
-## Bốn, Các vấn đề cấu trúc bên trong: Béo nhỏ, hợp tác xanh, lực lượng thứ ba
+## Hai、Định vị lịch sử: Tìm vị trí của cuộc bầu cử này trên trục tọa độ ba mươi năm
 
-Ngoài áp lực ngoại lai, cuộc bầu cử 2026 còn gặp áp lực cấu trúc nội bộ đã tồn tại trong dân chủ Đài Loan.
+Để hiểu tại sao năm 2026 quan trọng, trước hết phải hiểu vị trí của nó trên trục tọa độ lịch sử bầu cử Đài Loan.
 
-### Tiếp nối béo nhỏ
+**Cuộc bầu cử thống đốc thành phố trực thuộc trung ương lần thứ 9 kể từ khi Đài Bắc - Cao Hùng bầu cử trực tiếp năm 1994**. Năm 1994, lần sửa đổi hiến pháp thứ ba thông qua "Luật Tự trị Tỉnh/Huyện" và "Luật Tự trị Thành phố Trực thuộc Trung ương", thống đốc Đài Bắc và Cao Hùng chuyển từ bổ nhiệm sang bầu cử trực tiếp, con đường dân chủ bị ngắt quãng 27 năm mới được nối lại. Từ 1994 đến 2026, tròn 32 năm, 9 lần bầu cử lại thống đốc thành phố trực thuộc trung ương — chế độ này đã vận hành liên tục hơn một thế hệ[^10]. Các thống đốc tỉnh/thành phố bỏ phiếu cùng ngày, thì là屆 thứ 20 kể từ khi thực hiện tự trị địa phương năm 1950.
 
-Sau khi hội đồng nhân dân bầu cử năm 2024 mất đa số, Đảng Quốc Gia trở thành đảng lớn nhất nhưng chưa đủ số phần, và Đảng Dân Chủ Nhân Dân trở thành số ít quan trọng. Hội đồng nhân dân kể từ tháng 2 năm 2024 đã liên tục ở trạng thái cao điểm xung đột — luật thay đổi hội đồng, dự toán dự trữ, quyền thông quan, quy trình xử lý, mỗi mục đều trong kỷ luật xung đột.
+**Lần bầu cử chín hợp nhất thứ 4 kể từ khi năm 2010 năm đô thăng cấp**. Năm 2010, huyện Đài Bắc thăng cấp thành Tân Bắc, Đài Trung huyện/thành hợp nhất thăng cấp thành phố trực thuộc trung ương, Đài Nam huyện/thành hợp nhất thăng cấp thành phố trực thuộc trung ương, Cao Hùng huyện/thành hợp nhất thăng cấp thành phố trực thuộc trung ương, cộng với Đài Bắc và Cao Hùng ban đầu, hình thành "ngũ đô". Năm 2014, Đào Viên thăng cấp hình thành bố cục "lục đô" ngày nay. Thuật ngữ "chín hợp nhất" năm 2014 mới bắt đầu được sử dụng rộng rãi — trước đó, các cuộc bầu cử địa phương diễn ra phân tán. Việc gom tất cả chức danh công chức địa phương vào cùng một ngày, chính là kết quả của cuộc cải tổ lớn hệ thống bầu cử năm 2010.
 
-Liệu mô hình béo nhỏ này có kéo dài vào cuộc bầu cử địa phương 2026? Người bầu địa phương có dùng phiếu bầu để thể hiện quan điểm chối bỏ chính trị trung tâm không? Hay cuộc bầu cử địa phương sẽ quay lại với các vấn đề địa phương, rời xa xung đột chính trị trung tâm? Đây là một trường cảnh kể thời gian cuộc bầu cử kết quả sẽ được phân tích lại.
+**Cuộc kiểm tra giữa kỳ đầu tiên sau đại tuyển cử 2024**. Tháng 1 năm 2024, bầu cử Tổng thống và bầu cử uỷ viên quốc hội diễn ra cùng ngày, Đảng Dân chủ Tiến bộ (DPP) giữ được vị trí Tổng thống nhưng mất đa số ghế tại Quốc hội, Lập pháp viện rơi vào trạng thái "thiểu số tại hội, đa số tại dã". Từ khoảnh khắc đó, năm 2026 được các phe phái xem là cuộc bỏ phiếu niềm tin giữa kỳ đối với đảng cầm quyền. Việc điều hành của chính quyền trung ương, xung đột tại Lập pháp viện, sự kéo lê giữa hành chính và lập pháp, có phản ánh hay không trong lựa chọn của người bầu cử đối với các trưởng địa phương và nghị sĩ — đó là đề bài kinh điển của bầu cử giữa kỳ.
 
-### Thỏa thuận hợp tác xanh: Cơ chế đã vận hành hoàn tất một vòng
+**Trận tiền phong cho đại tuyển cử 2028**. Báo Yomiuri (Nhật Bản) tiết lộ Trung Cộng coi bầu cử địa phương 2026 là "trận tiền phong" để ngăn cản Lại Thanh Đức liên nhiệm[^6]. Dù định vị này có phù hợp với giải đọc của chính người bầu cử Đài Loan hay không, lực lượng bên ngoài đã coi năm 2026 là buổi diễn tập cho 2028. Lớp bối cảnh bên ngoài này có quay ngược lại ảnh hưởng đến thiết lập chương trình tranh luận của chính cuộc bầu cử 2026 hay không, là vấn đề đáng theo dõi.
 
-Ngày 18 tháng 3 năm 2026, hai đảng trong ngoại lực ký kết "Thỏa thuận hợp tác chính phủ và bầu cử địa phương", quy định nguyên tắc "trước khi đề cử, sau khi tích hợp, cùng đề cử một người", khi cần thiết dùng khảo sát tổng dân để quyết định người đề cử — báo chí công khai cho các thành phố Bắc Ninh, Tây Ninh, và Hạ Sơn tiến hành hợp tác[^13]. Thỏa thuận này là một khung hợp tác chính thức hóa giữa các đảng trong lịch sử đa phe chơi của Đài Loan.
+**Kéo dài sau đợt bãi nhiệm lớn năm 2025**. Năm 2025, tổ chức công dân phát động cuộc bãi nhiệm lớn nhất trong lịch sử, 1,3 triệu người ký tên ủng hộ[^11]. Năng lượng chính trị, khả năng tổ chức công dân, kinh nghiệm động viên đường phố của phong trào này sẽ kéo dài hay chuyển hóa như thế nào trong năm 2026, là một đường dõi quan sát khác. Cuộc bãi nhiệm nhắm vào các uỷ viên quốc hội cụ thể, nhưng ý thức công dân tích lũy sẽ lan tỏa đến hành vi bỏ phiếu tại bầu cử địa phương.
 
-Đến tháng 7 năm 2026, cơ chế này đã thực sự vận hành hoàn tất một vòng: Tây Ninh tháng 4 đầu tiên thông qua khảo sát tích hợp tạo ra trường hợp đầu tiên toàn quốc do người Đảng Dân Chủ Nhân Dân chọn chung đề cử, Bắc Ninh (cuối tháng 4) và Hạ Sơn (đầu tháng 5) lại do người Đảng Quốc Gia chọn chung đề cử, một bên thua bị công khai cam kết chuyển vai trò phụ hỗ trợ[^32]. Tây Ninh còn xuất hiện một dạng biến thể — Đảng Quốc Gia lần đầu tiên tại cấp thị trưởng tỉnh cho phép trao đổi với người không thuộc đảng đề cử, mở rộng thỏa thuận thành "liên minh hợp tác ngoại lực"[^33]. Cơ chế không phải là không xung đột: Thanh Hoa và Kinh Môn đều xuất hiện các hoạt động đề cử ngoài thỏa thuận, ranh giới của việc tích hợp sẽ là thử thức thực sự của hiệu quả thỏa thuận này.
+Năm mốc lịch sử này chưa một cái nào kết thúc. Năm 2026 không phải là điểm cuối của những câu chuyện này, mà là nút giao tiếp theo của chúng.
 
-Trước đây, các hoạt động hợp tác đa phe chơi chủ yếu diễn ra thông qua "tích hợp trong ngoại lực" hay "tham vấn đảng" — những cách không chính thức hóa, thường vì sự tùy thuộc vào ý định cá nhân của các ứng cử viên nên phá vỡ. Việc viết quy trình hợp tác thành tài liệu hợp đồng đảng, và thực sự thực hiện theo tài liệu đó — dù kết quả cuộc bầu cử ra sao — là một thử thách mới ở cấp độ hệ thống. Thử thách này có thể trở thành mẫu của các cuộc bầu cử đa phe chơi trong tương lai không, tùy thuộc vào kết quả và các tác động sau cuộc bầu cử.
+Xem thêm bối cảnh lịch sử chi tiết tại: [Dân chủ hóa](/vi/history/taiwan-democratization-history/) · [Chuyển đổi dân chủ Đài Loan](/vi/history/taiwan-democratization/) · [Bãi nhiệm lớn](/vi/history/great-recall-movement-2024/) · [Bầu cử và chính trị đảng phái Đài Loan](/vi/history/taiwan-elections-and-party-politics/)
 
-Chi tiết: [[台灣選舉與政黨政治]] · [[大罷免]]
+## Ba, Tại sao cuộc bầu cử này khác với quá khứ: Ba lớp áp lực bên ngoài
+
+Ba mươi năm qua, các cuộc bầu cử tại Đài Loan luôn mang bóng dáng của sự can thiệp bên ngoài — Khủng hoảng tên lửa Đài Hải năm 1996, phát thanh "Trung ương Đài Thượng Hải" năm 2000, vụ việc "hiện tượng Hàn Quốc Vũ" năm 2018 bị cáo buộc thao túng bởi quân đội mạng. Nhưng áp lực bên ngoài mà năm 2026 đối mặt thuộc một cấp độ hoàn toàn khác so với quá khứ, chủ yếu vì bước tiến của công nghệ AI đã làm chi phí chiến tranh nhận thức giảm mạnh, quy mô tăng vọt, độ khó theo dõi leo thang.
+
+### (1) Chiến tranh nhận thức AI: Từ quân đội mạng thủ công đến công nghiệp hóa
+
+Báo cáo mà OpenAI phát hành tháng 2 năm 2026 tiết lộ[^3]: Trung Cộng đã xây dựng hệ thống chiến tranh nhận thức AI cấp quốc gia, trong ít nhất một tỉnh có hơn 300 nhân viên điều hành "chiến tranh đặc biệt mạng", hàng nghìn tài khoản giả, hơn 100 loại chiến thuật, liệt kê Đài Loan là một trong những mục tiêu tấn công chính. Đặc biệt của báo cáo này là nó không phải là lời cáo buộc của chính Đài Loan — mà là OpenAI khi theo dõi các mẫu lạm dụng API của chính mình, đã nhận diện hành vi hệ thống xuyên qua nhiều actor.
+
+Phòng thí nghiệm Dân chủ Đài Loan DoubleThink Lab cùng kỳ phát hành phân tích tài liệu nội bộ "Trung Khoa Thiên Cơ"[^12], tiết lộ viện tư tưởng quân sự Trung Quốc đã đưa mô hình ngôn ngữ lớn AI vào khung tác chiến ảnh hưởng như thế nào. Chín điểm chính bao gồm: tự động hóa sinh ra chuyện kể, phân phối đa nền tảng, tùy chỉnh chính xác nhắm vào các vấn đề địa phương, nhồi nhét tin giả vào diễn đàn và cộng đồng địa phương, dùng dịch thuật AI xâm nhập nhóm không dùng tiếng Trung, dùng hợp thành giọng nói chế tạo video giả, v.v.
+
+Khi cơ sở hạ tầng này chín muồi, mỗi cuộc bầu cử Thống đốc thành phố trực thuộc trung ương, mỗi ứng viên Thống đốc tỉnh/thành phố, mỗi nghị sĩ địa phương, đều có thể trở thành đối tượng của các cuộc tấn công tùy chỉnh riêng lẻ. **Quân đội mạng quá khứ là "nhắm vào Đài Loan tổng thể"**, tương lai chiến tranh nhận thức AI là **"nhắm chính xác vào cụ thể khu vực bầu cử, cụ thể ứng viên, cụ thể vấn đề"**.
+
+Đây không phải viễn tưởng — đây là bề mặt tấn công thực tế của bầu cử 2026.
+
+### (2) Trang web tin tức giả mạo: Sự sao chép công nghiệp hóa của truyền thông giả
+
+Citizen Lab trong điều tra năm 2026 tiết lộ hơn 123 trang web tin tức giả mạo, trải rộng đa ngôn ngữ, đa nền tảng, đa chủ đề[^4]. Logic thiết kế của các trang web này: sao chép bố cục trang web tin tức thật, ghép ngẫu nhiên nội dung thật giả lẫn lộn, tối ưu SEO để công cụ tìm kiếm lập chỉ mục, tài khoản giả trên mạng xã hội đẩy tin — tạo ra ảo giác "bài báo này đến từ nhiều nguồn độc lập".
+
+Một phần trang web giả mạo chuyên nhắm vào chuyện kể bầu cử Đài Loan — bắt chước bố cục truyền thông bản địa Đài Loan, dùng chữ Hán thể phồn thể, phát biểu những bình luận chính trị có vẻ như góc nhìn địa phương thực chất được thiết kế tỉ mỉ. Đối với cử tri phổ thông, phân biệt "đây là truyền thông Đài Loan thật" hay "đây là trang web giả mạo bắt chước truyền thông Đài Loan" đòi hỏi trình độ số cao hơn một bậc so với quá khứ.
+
+### (3) Cơ chế kiểm sát thể chế hóa: Từ tuyên bố đến treo biển
+
+Hệ thống kiểm sát xác định trọng điểm kiểm sát bầu cử 2026 là bốn loại[^5]:
+
+1. **Mua cử tri và bạo lực** — Mua phiếu bằng tiền và bạo lực bầu cử truyền thống
+2. **Sòng bạc bầu cử** — Thao túng dư luận qua cá cược
+3. **Tin giả** — Video/audio deepfake, văn bản sinh tạo, tấn công tùy chỉnh
+4. **Can thiệp bầu cử từ nước ngoài** — Điều hành cộng sinh xuyên biên giới, vốn ngoại lai, quân đội mạng hải ngoại
+
+Việc đưa tin giả do AI tạo ra làm trọng điểm truy tố độc lập là lần đầu tiên trong lịch sử truy tố bầu cử của Đài Loan — trước đây loại nội dung này rải rác trong các điều luật pháp lý khá mơ hồ như "ngôn luận không thực" hay "phân tán tin đồn". Sau tháng 5 năm 2026, tuyên bố này biến thành cơ quan có bảng hiệu: ngày 25 tháng 5, Viện Kiểm sát Tối cao "Tiểu tổ thực thi truy tố cản trở bầu cử"揭牌, các Viện Kiểm sát địa phương toàn quốc đồng bộ thành lập, tiền thưởng tố giác can thiệp bầu cử từ nước ngoài lên tới NT$20 triệu[^5]; ngày 5 tháng 6, Viện Kiểm sát địa phương Đài Bắc thành lập "Trung tâm xử lý tin giả tạo sâu trọng đại quy mô quốc gia", cùng Cục Điều tra và Cục Cảnh sát hình sự thiết lập cửa khẩu định và truy nguồn deepfake[^26].
+
+Vụ án đầu tiên được kết thúc điều tra không phải là deepfake, mà là sòng bạc — tháng 6, Viện Kiểm sát địa phương Taoyên kết thúc điều tra vụ án sòng bạc bầu cử tiền ảo nước ngoài đầu tiên: có người trên nền tảng dự đoán Polymarket ở nước ngoài dùng stablecoin đặt cược vào "bầu cử địa phương Đài Loan năm 2026", bốn người thú nhận tội hành được hoãn truy tố[^27]. Đến cuối tháng 6, chỉ riêng Viện Kiểm sát địa phương Đài Bắc đã tiếp nhận 37 vụ tình báo cản trở bầu cử[^28]. Bộ máy truy tố bắt đầu vận hành nửa năm trước ngày bỏ phiếu, chính điều này chính là bằng chứng cho thấy năm 2026 khác với các cuộc bầu cử trước đây.
+
+### (4) Hình thức tấn công thực tế trông như thế nào: hiện tại là nuôi tài khoản và tràn bài, chưa phải deepfake
+
+Tính đến tháng 7 năm 2026, chưa có bất kỳ một vụ nào nhắm vào ứng cử viên bằng video/audio deepfake được chứng thực[^29]. Hình thức tấn công thực tế xuất hiện rẻ hơn deepfake nhiều:
+
+Ngày 15 tháng 6, ba đợt nội dung như "Cảnh báo cấp quốc gia bỗng nhiên vang lớn", "Thành phố Cao Hùng khẩn cấp tuyên bố" tràn lan trên Facebook — 383 bài đăng, 163 fanpage không trùng lặp, lúc dày đặc nhất 5 phút xuất hiện 34 bài. Các nhà nghiên cứu an ninh mạng quy nguyên đợt thao túng này về tập đoàn trang trại nội dung tại Hà Bắc, Trung Quốc, phán đoán đây là bố cục trước cho chiến tranh nhận thức của bầu cử địa phương 2026[^29]. Cùng tháng, tổ chức đánh giá độ tin cậy truyền thông NewsGuard tiết lộ một mạng lưới Trung Quốc từ tháng 5 đã trên Threads thiết lập 294 tài khoản hẹn hò giả, ngụy trang thành phụ nữ Châu Á muốn kết bạn nam giới Đài Loan — trong đó 40% tài khoản có mẫu đặt tên trùng với mạng lưới tấn công Đảng Dân tiến tháng 2 năm 2026, phán đoán là đang nuôi tài khoản trước bầu cử, chuẩn bị chuyển sang thao túng thông điệp chính trị[^30].
+
+Các thao túng này có một đặc điểm chung: dùng "giả tạo nông" (thông báo nghỉ làm nghỉ học giả, công báo phòng chống thiên tai giả, tài khoản hẹn hò giả) sản xuất hàng loạt thay thế cho video/audio deepfake tốn kém. Đối với tổ chức kiểm chứng, điều này khó truy đuổi hơn deepfake — tổn hại của mỗi tin nhỏ đến mức không đáng để bác bỏ riêng lẻ, nhưng tổng lượng sẽ dần mài mòn niềm tin vào "công bố chính thức đáng tin cậy" bản thân. Một đường dây khác đáng theo dõi: tin đồn "thiếu phiếu bầu", "tỷ lệ bỏ phiếu 130%" tại bầu cử địa phương Hàn Quốc tháng 6 năm 2026 đã được cấy ghép sang các nền tảng cộng đồng Đài Loan lan truyền,敘事 "quy trình bầu cử không thể tin cậy" có dấu hiệu sao chép xuyên quốc gia[^31].
+
+Xem chi tiết: [Minh bạch quyên góp chính trị](/vi/politics/political-donation-transparency/) · [Quá trình bầu cử](/vi/politics/taiwan-election-process/)
+
+## Bốn, Các vấn đề cấu trúc nội bộ: Cầm quyền thiểu số, đối lập đa số, hợp tác Lam – Bạch, thế lực thứ ba
+
+Ngoài áp lực bên ngoài, bầu cử 2026 còn chồng chéo lên những căng thẳng cấu trúc của dân chủ đại diện vốn đã có trong nội bộ Đài Loan.
+
+### Cầm quyền thiểu số, đối lập đa số kéo dài
+
+Sau khi cải chọn Lập pháp viện năm 2024, Dân tiến đảng mất đi đa số, Quốc dân đảng trở thành đảng lớn nhất trong Quốc hội nhưng chưa đạt quá bán, Dân chúng đảng trở thành thế lực then chốt. Từ khi khai nghị tháng 2 năm 2024, Lập pháp viện liên tục xử于 trạng thái đối lập gay gắt — các dự luật cải cách Quốc hội, thảo luận ngân sách, quyền đồng ý nhân sự, thủ tục giải thích hiến pháp, mỗi mục đều là nơi tấn công phòng thủ lặp lại giữa cầm quyền và đối lập.
+
+Cái cục cầm quyền thiểu số, đối lập đa số này có tiếp diễn trong bầu cử địa phương 2026 không? Người bầu địa phương có dùng phiếu bầu địa phương để bày tỏ thái độ đối với đối lập chính trị trung ương không? Hay bầu cử địa phương sẽ quay về các vấn đề địa phương, tách biệt với đối lập chính trị trung ương? Đây là chiến trường giải thích đáng theo dõi nhất sau khi kết quả 2026 công bố.
+
+### Hiệp định hợp tác Lam – Bạch: Cơ chế đã vận hành trọn một vòng
+
+Ngày 18 tháng 3 năm 2026, hai đảng đối lập thông qua «Hiệp định hợp tác quản trị liên hợp và bầu cử địa phương», quy định nguyên tắc «đề cử trước, sau đó hòa hợp, cùng đề cử một người», khi cần thiết dùng thăm dò dư luận toàn dân quyết định người chọn — báo chí công khai cho biết Tân Bắc, Chiayi, Nghệ Lan ba địa phương tiên phong khởi động điều phối[^13]. Hiệp định này là khung hợp tác chính thức hóa trước bầu cử hiếm thấy trong lịch sử cạnh tranh hợp tác đa đảng của Đài Loan.
+
+Đến tháng 7 năm 2026, bộ cơ chế này đã thực tế vận hành trọn một vòng: Chiayi trong thăm dò hòa hợp đầu tháng 4 sản sinh ra trường hợp đầu tiên toàn quốc là người được đề cử chung do Dân chúng đảng ra người, Tân Bắc (cuối tháng 4) và Nghệ Lan (đầu tháng 5) thì do Quốc dân đảng ra người, phía thất bại công khai cam kết chuyển sang phụ cử[^32]. Chiayi huyện còn xuất hiện một biến thể — Quốc dân đảng lần đầu ở cấp thống đốc huyện nhường chỗ cho ứng viên vô đảng phái, mở rộng hiệp định hai đảng thành «đại liên minh đối lập»[^33]. Cơ chế không hề không ma sát: Chương Hóa và Kim Môn đều xuất hiện động thái ứng cử ngoài sự điều phối, ranh giới của sự hòa hợp ở đâu sẽ là bài kiểm tra thực hiệu thực sự của hiệp định này.
+
+Quá khứ hợp tác đa đảng phần lớn xuất hiện dưới những tên gọi phi thể chế hóa như «hòa hợp đối lập», «thương lượng chính đảng», đến trước bầu cử thường tan vỡ vì ý chí cá nhân của ứng viên. Viết cơ chế hợp tác thành văn bản hiệp định giữa các đảng, và thực sự thực hiện thăm dò theo đúng văn bản — bất kể kết quả bầu cử cuối cùng ra sao — là một thử thách mới ở cấp thể chế. Cái thử thách này có trở thành mẫu mực cho cạnh tranh đa đảng trong tương lai không, phải đợi kết quả bầu cử và hiệu ứng hậu quả mới đánh giá được.
+
+### Năng lượng công dân sau đợt bãi nhiệm lớn năm 2025
+
+Năng lượng của 1,3 triệu người ký tên sẽ không biến mất vào ngày kết thúc bãi nhiệm. Kinh nghiệm trạm ký tên, mạng lưới động viên đường phố, nền tảng hợp tác liên tổ chức, chuỗi truyền播 mạng xã hội — đây là vốn cố định của xã hội công dân, sẽ tái hiện dưới hình thức khác nhau vào năm 2026. Có thể là các tổ chức công dân mới, nền tảng giám sát bầu cử mới, tổ chức vận động vấn đề mới. Dòng năng lượng công dân này sẽ như thế nào xen kẽ với cạnh tranh đảng phái, là một đường chính tuyến quan sát khác của năm 2026.
+
+### Thử thách mở rộng của thế lực thứ ba
+
+Dân chúng đảng trong bầu cử ủy viên lập pháp 2024 giành 8 ghế không phân khu, trở thành thiểu số then chốt của Quốc hội. 2026 là lần đầu tiên thế lực thứ ba này tham gia bầu cử địa phương với danh tính «đảng thứ ba then chốt của Lập pháp viện» — quá khứ Dân chúng đảng ở cấp địa phương cơ sở tổ chức tương đối yếu, 2026 là bài kiểm tra then chốt xem nó có thể chuyển hóa độ ủng hộ cấp trung ương thành ghế địa phương hay không.
+
+Xem chi tiết: [Bầu cử và chính trị đảng phái Đài Loan](/vi/history/taiwan-elections-and-party-politics/) · [Đại bãi nhiệm](/vi/history/great-recall-movement-2024/)
+
+## 5. Các vấn đề cấu trúc của 22 tỉnh thành
+
+Bầu cử diễn ra tại các tỉnh thành, nhưng bản đồ chính trị của các tỉnh thành không phải mới hình thành năm 2026. Mỗi tỉnh thành đều có cấu trúc phe phái, lịch sử công nghiệp, thành phần dân tộc, căng thẳng địa lý riêng — những cấu trúc này quyết định đề bài cốt lõi và trường căng thẳng của bầu cử, ứng cử viên chỉ là bề mặt, cấu trúc mới là nền tảng.
+
+**Sáu thành phố trực thuộc trung ương** đối mặt với các vấn đề chung: di động dân số (liên tục hấp thụ dân số từ các khu vực phi đô thị), quản trị đô thị (giao thông, nhà ở, ô nhiễm không khí, rác thải, chăm sóc dài hạn), chuyển đổi công nghiệp (từ sản xuất sang dịch vụ, từ dịch vụ truyền thống sang thời đại AI). Nhưng trường căng thẳng giữa sáu thành phố trực thuộc trung ương khác biệt rất lớn — giá nhà và công lý nhà ở tại Đài Bắc, quản trị thành phố vệ tinh tại Tân Bắc, thành phố hàng không và các dự án phát triển lớn tại Đào Viên, phe phái đỏ đen và sự mở rộng Khoa học công nghệ Trung ương tại Đài Trung, bảo tồn lịch sử và du lịch tại Đài Nam, chuyển đổi công nghiệp hóa dầu và tái sinh thành phố cảng tại Cao Hùng.
+
+**16 huyện (thành phố)** có các vấn đề địa phương hóa hơn:
+
+- **Trúc Giang (huyện, thành phố)** — dân số tràn ra từ Khu khoa học công nghiệp, bảo tồn văn hóa dân tộc bản địa, sự khác biệt về bản đồ chính trị giữa các xã khách gia và làng người Phúc Kiến
+- **Miêu Lịch** — chuyển đổi công nghiệp từ khai khoáng sang du lịch, cấu trúc chính trị khách gia, chảy máu dân số
+- **Chương Hoá** — vấn đề lão hóa tại hành lang phía Tây, chính trị nông nghiệp, tranh cãi phát triển khu công nghiệp ven biển (như điện gió)
+- **Nam Đầu** — du lịch núi, tiếp nối tái thiết sau thảm họa 921, tự trị bộ lạc dân tộc bản địa
+- **Vân Lâm** — cấu trúc phe phái của chính trị nông nghiệp (chính trị gia đình Trương từ Hội nghị tỉnh kéo dài đến nay), vấn đề ô nhiễm không khí, Đài Phục Lục Nhẹ
+- **Chiayi (huyện, thành phố)** — xã hội lão hóa, tinh tế hóa nông nghiệp, du lịch A Li Sơn và bộ lạc dân tộc bản địa
+- **Bình Đông** — chính trị nông ngư nghiệp, vấn đề dân tộc bản địa, du lịch Cần Đinh và môi trường
+- **Gi Lâm** — bão hòa du lịch, dân số di cư, hiệu ứng song thành sau đường hầm Hsuehshan
+- **Hoa Liên** — cấu trúc kép phe phái địa phương và chính trị bộ lạc bản địa, tranh cãi xây dựng giao thông phía Đông, tái thiết sau động đất
+- **Đài Đông** — mùa vụ du lịch, tự trị bộ lạc bản địa, du thuyền xuyên biển và môi trường
+- **Bàng Hú** — tính mùa vụ của du lịch, lịch sử trưng cầu dân ý về cờ bạc, mất dân số
+- **Kim Môn** — quan hệ hai bờ (Tiểu tam thông, thăng giảm căng thẳng quân sự), vấn đề nhận diện sau chuyển đổi chính quyền chiến địa
+- **Liên Giang (Mã Tổ)** — quan hệ hai bờ, chảy máu dân số nghiêm trọng, quản trị quần đảo Mã Tổ
+- **Cơ Long** — chuyển đổi cảng vụ, định vị thành phố vệ tinh, tích hợp giao thông Bắc–Bắc–Cơ
+
+Mỗi tỉnh thành đều có trường hấp dẫn vấn đề riêng. Kết quả bầu cử là bức chụp nhanh của trường hấp dẫn này tại một thời điểm nhất định, không phải kết quả sinh ra từ hư không.
+
+Xem chi tiết: [Geography Hub](/geography) · Nhóm 22 bài viết tỉnh thành (lớp bản đồ chính trị là trọng điểm bổ sung cho vòng EVOLVE tiếp theo)
+
+## Sáu, ý nghĩa lịch sử của chín chức vụ
+
+Thuật ngữ "Cử ba cấp (九合一)" vẻ ngoài chỉ dường như là chín loại bầu cử gộp lại với nhau, nhưng mỗi chức vụ đều có lịch sử chế độ riêng.
+
+### Thống đốc thành phố trực thuộc trung ương: Lần thứ 4 sau khi bố cục sáu đô ổn định
+
+Chức vụ Thống đốc thành phố trực thuộc trung ương ra đời năm 1967 khi Đài Bắc thăng cấp, mở rộng năm 1979 khi Cao Hùng thăng cấp, gấp đôi năm 2010 khi năm đô thăng cấp, và năm 2014 Tân Trúc thăng cấp hình thành bố cục sáu đô ngày nay[^14]。Năm 2026 là lần thứ 4 bầu cử đồng thời sau khi bố cục sáu đô ổn định — chế độ bước vào trạng thái ổn định, nhưng kỳ vọng của cử tri đối với sáu đô khác biệt về cấu trúc so với 16 tỉnh (thành): sáu đô được xem là "cấp chuẩn trung ương", các ứng viên thường được coi là người tiềm năng cho đại tuyển cử năm 2028。
+
+### Thống đốc tỉnh/thành phố: Bản đồ chính trị của 16 đơn vị không phải thành phố trực thuộc trung ương
+
+16 Thống đốc tỉnh (thành phố) không phải thành phố trực thuộc trung ương — con số này đã được xác định đại khái từ giai đoạn đầu thực hiện tự trị địa phương năm 1950[^15]。Trừ lần điều chỉnh năm 2010 khi năm đô thăng cấp, bản đồ chính trị 16 tỉnh (thành) trong hơn nửa thế kỷ qua thay đổi không nhiều。Kết quả bầu cử 16 chức vụ này thường phản ánh cấu trúc thực tế của chính trị cơ sở Đài Loan rõ hơn sáu đô — các phái hệ địa phương, huyết thống tông亲, lợi ích sản nghiệp, mạng lưới tôn giáo。
+
+### Nghị sĩ: Sự kéo dài của chế độ đa cử trị đơn ký không chuyển nhượng (SNTV)
+
+Chế độ nghị sĩ khác với ủy viên lập pháp。Ủy viên lập pháp năm 2008 cải thành chế độ đơn cử trị hai phiếu (cử trị khu vực + không phân khu), nhưng nghị sĩ tỉnh (thành) và nghị sĩ thành phố trực thuộc trung ương đến nay vẫn áp dụng chế độ **đa cử trị đơn ký không chuyển nhượng (SNTV)** — một cử trị bầu ra nhiều người, cử tri chỉ được bỏ một phiếu, người có phiếu cao trúng cử theo thứ tự[^16]。SNTV là chế độ cũ định hình năm 1992, ủy viên lập pháp đã cải cách một lần, chế độ nghị sĩ không theo kịp。
+
+Thiết kế chế độ này khuyến khích ứng viên "cùng đảng cạnh tranh" — ứng viên cùng đảng trong cùng một cử trị tranh giành phiếu bầu lẫn nhau。Đối với cử tri, chế độ này tạo ra chiến lược bỏ phiếu độc đáo: có nên bỏ phiếu cho "ứng viên ranh giới" có khả năng rớt cao nhất trong đảng không?。Đây cũng là lý do bầu cử nghị sĩ cảm giác hoàn toàn khác với bầu cử tổng thống / ủy viên lập pháp。
+
+Xem chi tiết: [Chế độ nghị sĩ](/vi/politics/city-councilor-system-taiwan/)
+
+### Trưởng thôn/xóm: Chức trưởng dân cử cơ sở nhất Đài Loan
+
+Toàn Đài Loan 7.748 Trưởng thôn (xóm) — nhiều hơn cả 6.600 cửa hàng 7-Eleven。Lịch sử chức vụ này truy nguyên đến chế độ bảo giáp thời kỳ Nhật trị, sau chiến tranh đổi tên trực tiếp kế thừa[^17]。Trưởng thôn/xóm là chức vụ **duy nhất trong bầu cử Đài Loan mà ứng viên vô đảng phái chiếm ưu thế** — phái hệ và quan hệ cá nhân quan trọng hơn đảng phái。
+
+Kết quả bầu cử Trưởng thôn/xóm hiếm khi xuất hiện trên trang báo toàn quốc, nhưng đây là mặt tiếp xúc cơ sở nhất của dịch vụ công Đài Loan。Chăm sóc người cao tuổi độc thân, tranh cãi tuyến xe rác, quản trị trung tâm hoạt động cộng đồng, điều giải tranh chấp láng giềng, phát tiền hưu trí, truyền đạt thông tin chính phủ — những công tác trị lý hàng ngày này đều do Trưởng thôn/xóm đảm nhiệm。
+
+Xem chi tiết: [Chế độ Trưởng thôn/xóm](/vi/politics/village-chief-system/)
+
+### Trưởng khu dân tộc bản địa: Phản ứng thể chế khẳng định thăng cấp không thể hy sinh quyền tự trị
+
+Trưởng khu dân tộc bản địa núi rừng thành phố trực thuộc trung ương là chức vụ mới thiết lập khi Tân Trúc thăng cấp năm 2014[^18]。Ban đầu vị trí Trưởng xã núi rừng dân cử khi thăng cấp thành thành phố trực thuộc trung ương sẽ bị bãi bỏ (sau thăng cấp xã trấn chuyển thành Trưởng khu được bổ nhiệm), để không cho quyền tự trị dân tộc bản địa bị nuốt chửng do cải chế đô thị, Viện Lập pháp thông qua sửa đổi "Luật chế độ địa phương", thiết lập chức vụ này — khu dân tộc bản địa núi rừng thành phố trực thuộc trung ương vẫn duy trì bầu cử tự治。
+
+Hiện có 6 khu dân tộc bản địa núi rừng thành phố trực thuộc trung ương (Vũ Lai Tân Bắc, Phục Hưng Tân Trúc, Hòa Bình Đài Trung, Na Ma Hạ Cao Hùng, Đào Nguyên Cao Hùng, Mậu Lâm Cao Hùng) bầu ra Trưởng khu và Đại biểu dân khu。50 ghế Đại biểu dân khu không nhiều, nhưng sự tồn tại của chế độ này bản thân quan trọng hơn số ghế — nó đại diện cho cam kết khung dân chủ đa dân tộc của Đài Loan。
+
+Xem chi tiết: [Trưởng khu dân tộc bản địa núi rừng thành phố trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/)
 
 ---
 
-## Năm, Các vấn đề cấu trúc của 22 tỉnh thành
+## Bảy、Vị thế của Taiwan.md trong cuộc bầu cử này
 
-Cuộc bầu cử diễn ra tại các tỉnh thành, nhưng bản đồ chính trị của các tỉnh thành không được tạo ra vào năm 2026. Mỗi tỉnh thành có cơ cấu phe phái riêng, lịch sử công nghiệp, thành phố dân tộc, và xung đột địa lý — những yếu tố này quyết định chủ đề và áp lực của cuộc bầu cử, các ứng cử viên chỉ là bề mặt, cơ cấu là nền tảng.
+Viết đến đây, cần làm một tuyên bố tự nhận rõ ràng.
 
-**Năm thành phố trực thuộc** đối mặt với các vấn đề chung: di cư dân số (từ vùng nông thôn tiếp nhận dân số), quản lý thành phố (giao thông, nhà ở, ô nhiễm không khí, rác thải, chăm sóc người già), chuyển đổi công nghiệp (từ sản xuất sang dịch vụ, từ dịch vụ truyền thống sang thời đại AI). Nhưng các thành phố trực thuộc lại có sự khác biệt lớn về vị trí áp lực — giá nhà và công lý cư trú ở Bắc Ninh, quản lý thành phố ngoại khu ở Hạ Ninh, thành phố sân bay và phát triển đại trà ở Tây Ninh, phe phái đỏ và phát triển khoa học ở Thành phố Trung, bảo tồn lịch sử và du lịch ở Thành phố Nam, chuyển đổi hoạt động khai thác và tái sinh cảng ở Thành phố Hạ.
+Taiwan.md **không báo đạo chiến tranh bầu cử**.
+Taiwan.md **không làm tin tức tức thì**.
+Taiwan.md **không công bố thăm dò dư luận**.
+Taiwan.md **không bảo chứng bất kỳ ứng cử viên nào**.
+Taiwan.md **không bình luận chiến lược đề cử của bất kỳ đảng phái nào**.
 
-**16 tỉnh (thành phố) không phải thành phố trực thuộc** có các vấn đề hóa địa phương:
+Taiwan.md trong bầu cử 2026 làm ba tầng việc sau:
 
-- **Hạ Sơn (tỉnh, thành phố)** — tràn ngập dân số khu vực khoa học, bảo tồn văn hóa dân tộc nguyên thành, khác biệt về vị trí chính trị của khu vực Hakka và khu vực đồng bằng
-- **Hà Nam** — chuyển đổi từ kinh tác học sang du lịch, cơ cấu chính trị Hakka, di cư dân số
-- **Thanh Hoa** — vấn đề già nước vùng tây, chính trị nông nghiệp, tranh cãi phát triển khu công nghiệp ven biển (như wind farm)
-- **Nội Yên** — du lịch núi, sau thiên tai 921, bảo tồn dân tộc nguyên thành bản làng
-- **Liên Khu** — cơ cấu phe phái chính trị nông nghiệp (chính trị đảng từ hội đồng tỉnh kéo dài đến nay), vấn đề ô nhiễm không khí, Thành phố Hóa Lực
-- **Gia Nghĩa (thành phố, tỉnh)** — xã hội già nước, tinh chế nông nghiệp, du lịch A Li Shan và bản làng dân tộc nguyên thành
-- **Pingtung** — chính trị nông nghiệp và cá, vấn đề dân tộc nguyên thành, du lịch Đảo Đông Sơn và môi trường
-- **Yilan** — du lịch đã đầy, dân số nhập cư, hiệu ứng hai thành phố sau hầm đường sắt đông bắc
-- **Hualien** — cơ cấu phe phái địa phương và chính trị bản làng dân tộc nguyên thành song song, tranh cãi xây dựng giao thông đông bắc, hậu thiên tai
-- **Taitung** — du lịch mùa khô/xa, chính trị bản làng dân tộc nguyên thành, ferry xuyên biên giới và môi trường
-- **Penghu** — du lịch mùa vụ, lịch sử tranh luận công cộng, thâm nhập dân số
-- **Kinmen** — quan hệ hai bờ biển (giao thoa, áp lực quân sự tăng giảm), vấn đề danh tính sau chuyển đổi công vụ chiến tranh
-- **Lienjiang (Matsu)** — quan hệ hai bờ biển, thâm nhập dân số nghiêm trọng, quản lý các hòn đảo
-- **Keelung** — chuyển đổi hạ tầng cảng, vị trí thành phố ngoại khu, tích hợp giao thông Bắc-Nam
+### Tầng thể chế
 
-Mỗi tỉnh thành có trọng lực vấn đề riêng. Kết quả bầu cử chính là một bản đồ của trọng lực vấn đề tại một thời điểm, không phải là kết quả được tạo ra từ không.
+Viết thể chế ra sao, vận hành ra sao, tại sao thiết kế như vậy, khi nào sẽ hỏng. Thiết kế ngược trực giác của Ủy ban Trung ương Bầu cử, chế độ SNTV của nghị sĩ, cấu trúc phái hệ của trưởng thôn/làng, thiết kế minh bạch của Luật Quyên góp chính trị, chức năng thể chế của công báo bầu cử, diễn biến lịch sử ngưỡng quyền bỏ phiếu — những nội dung cốt lõi được viết vào [Political Hub](/politics).
 
-Chi tiết: [Geography Hub](/geography) · Nhóm bài viết 22 tỉnh thành (lớp bản đồ chính trị đang được chuẩn bị cho phiên bản EVOLVE tiếp theo)
+### Tầng lịch sử
 
----
+Đặt cuộc bầu cử này trên tọa độ ba mươi năm dân chủ hóa để tìm vị trí. Lá phiếu đầu tiên bầu thẳng Thống đốc thành phố trực thuộc trung ương Bắc-Nam năm 1994, năm 2010 năm đô thăng cấp, năm 2018 hỗn loạn trưng cầu dân ý gắn liền đại tuyển cử, năm 2020 bãi nhiệm Thống đốc Cao Hùng, năm 2024 triều tiểu dã đại, năm 2025 đại bãi nhiệm — mỗi mốc lịch sử đều là tiền truyện của 2026.
 
-## Sáu, Ý nghĩa lịch sử của chín vị trí công chứng
+### Tầng công cụ giám sát công dân
 
-Từ khóa "tổ hợp một" chỉ đến việc chín cuộc bầu cử được tập hợp vào một ngày, nhưng mỗi vị trí công chứng đều có lịch sử hệ thống riêng.
+Liên kết chéo đến trang động [/elections/2026/](/elections/2026/), nơi thu thập thông tin ứng cử viên, trực quan hóa quyên góp chính trị, tổng hợp đa góc độ quan điểm, hướng dẫn công cụ giám sát công dân. Trang động và bài tĩnh phân công: bài viết viết "thể chế ra sao" (nội dung được đọc năm năm), trang động viết "trạng thái hiện tại là" (nội dung cập nhật theo diễn biến chiến tranh bầu cử).
 
-### Thị trưởng thành phố trực thuộc: Lần thứ tư sau khi lước sóng năm 5 thành phố được nâng cấp
+### Năm điều luật sắt
 
-Vị trí thị trưởng thành phố trực thuộc ra đời khi Bắc Kinh được nâng cấp năm 1967, mở rộng khi Hạ Kinh được nâng cấp năm 1979, tăng gấp đôi khi năm 5 thành phố được nâng cấp lên cấp thành phố trực thuộc năm 2010, và được hoàn thiện khi Tây Ninh được nâng cấp thành "sáu thành phố" năm 2014[^14]. Năm 2026 là lần thứ tư bầu chọn đồng thời sau khi lước sóng thành phố trực thuộc ổn định — hệ thống đã vào giai đoạn ổn định, nhưng người bầu lại có kỳ vọng khác nhau về thành phố trực thuộc và các tỉnh (thành phố) không phải thành phố trực thuộc: các thành phố trực thuộc được xem như một tầng lớp gần gũi với trung tâm, các ứng cử viên thường bị xem như một ứng cử viên tiềm năng cho năm 2028.
+Mọi bài viết thuộc danh mục Politics đều tuân thủ năm điều luật sắt (theo [Political Hub](/politics)):
 
-### Thị trưởng tỉnh (thành phố): Bản đồ chính trị của 16 tỉnh không phải thành phố trực thuộc
+1. **Nguyên tắc đối xứng** — Viết ứng cử viên này thì viết đối thủ / viết tỉnh/thành này thì viết tất cả tỉnh/thành. Phát hành không đối xứng = tín hiệu bảo chứng
+2. **Thể chế làm chủ** — Quan điểm khóa tại "tại sao thể chế này đáng trân trọng", "tại sao chuyển型 dân chủ không dễ", "tại sao minh bạch quan trọng", không hạ cấp xuống candidate-level / policy-stance-level
+3. **Spore freeze 30 ngày trước bầu** — 30 ngày trước bầu (2026-10-29 → 11-28) cấm phát bất kỳ spore ứng cử viên cụ thể nào, tránh kỳ viral trước bầu bị đọc là bảo chứng
+4. **Phòng thủ AI deepfake** — Mỗi bài đều đi qua toàn bộ hallucination audit + story atom audit + kiểm chứng đa nguồn
+5. **Ba lớp lọc self-apply** — Đối với người tạo (creator) mặc định cộng điểm / multi-observer drift / giọng biên tập / external critique mặc định không thực thi
 
-16 thị trưởng tỉnh (thành phố) không phải thành phố trực thuộc — con số này đã được xác định khoảng đầu năm 1950 khi quy chế tự quản địa phương được thực thi, chỉ có điều chỉnh từ năm 2010 khi năm 5 thành phố được nâng cấp[^15]. Ngoài điều chỉnh đó, bản đồ chính trị của 16 vị trí này không thay đổi đáng kể trong hai thế kỷ qua. Kết quả bầu cử của 16 vị trí này thường phản ánh tốt hơn cấu trúc chính trị thực sự của cấp địa phương — phe phái, mối quan hệ gia đình, lợi ích công nghiệp, mạng lưới tôn giáo.
-
-### Uỷ viên: Duy trì hệ thống bầu chọn đa chọn một không cho phép bầu chọn đa người
-
-Hệ thống uỷ viên khác với uỷ viên hội đồng nhân dân. Uỷ viên hội đồng nhân dân đã thay đổi thành hệ thống bầu chọn một chọn hai phiếu (khu vực + không chọn) năm 2008, nhưng uỷ viên tỉnh (thành phố) và uỷ viên thành phố trực thuộc vẫn giữ **hệ thống bầu chọn đa chọn một không cho phép bầu chọn đa người (SNTV)** — một khu vực bầu chọn nhiều người, người bầu chỉ được bầu một phiếu, người có điểm cao nhất sẽ được chọn[^16]. Hệ thống này khuyến khích các ứng cử viên "cạnh tranh nội bộ trong cùng một đảng" — các ứng cử viên cùng đảng trong cùng một khu vực cạnh tranh nhau chặt chẽ. Với người bầu, hệ thống này tạo ra chiến lược bầu chọn độc đáo: nên không bầu cho người có khả năng bị loại bỏ nhất trong đảng phù hợp không? Đây cũng là lý do uỷ viên bầu cử khác biệt hoàn toàn so với bầu cử tổng thống / uỷ viên hội đồng nhân dân.
-
-Chi tiết: [[議員制度]]
-
-### Chủ xã: Cán bộ công chứng được bầu sâu nhất của Đài Loan
-
-Trên toàn bộ đảo quốc gia Đài Loan, có 7.748 chủ xã — nhiều hơn 6.600 chi nhánh 7-Eleven. Lịch sử vị trí chủ xã có thể kéo về thời kỳ thực hành bảo vệ thời kỳ ngày xưa, và sau chiến tranh chuyển từ tên gọi này sang tên gọi khác[^17]. Chủ xã là vị trí công chứng **duy nhất ở Đài Loan có tỷ lệ ứng cử viên không thuộc đảng chiếm ưu thế** — phe phái và mối quan hệ cá nhân quan trọng hơn đảng.
-
-Kết quả bầu chọn chủ xã ít khi xuất hiện trong bề mặt truyền thông quốc gia, nhưng đó là giao diện tiếp xúc sâu nhất với dịch vụ công của Đài Loan. Chăm sóc người cai tuổi, tranh cãi tuyến đường rác thải, quản lý trung tâm cộng đồng, giải quyết tranh chấp lân lụi, phát hành tiền lương người, truyền đạt thông tin chính phủ — các công việc quản lý hàng ngày đều nằm trong tay chủ xã.
-
-Chi tiết: [[村里長制度]]
-
-### Chủ khu dân tộc nguyên thành thành phố trực thuộc: Phản hồi hệ thống để không thể hy sinh quyền tự quản của người dân tộc nguyên thành khi nâng cấp
-
-Chủ khu dân tộc nguyên thành thành phố trực thuộc là vị trí mới được thiết lập năm 2014 khi Tây Ninh được nâng cấp[^18]. Khi các khu vực nông thôn nâng cấp lên thành phố trực thuộc, vị trí chủ xã sẽ bị xóa bỏ (sau khi nâng cấp, khu huyện chuyển thành chức vụ chủ khu), làm mất quyền tự quản của người dân tộc nguyên thành. Để không để quyền tự quản này bị mất đi khi chuyển đổi thành phố, Quốc hội thông qua sửa đổi Luật tự quản địa phương, thiết lập vị trí mới này — các khu vực dân tộc nguyên thành thành phố trực thuộc vẫn duy trì quyền bầu chọn tự quản. Đây là phản hồi hệ thống của Đài Loan về việc không thể hy sinh quyền tự quản của người dân tộc nguyên thành khi nâng cấp.
-
-Hiện có sáu khu vực dân tộc nguyên thành thành phố trực thuộc (khu vực dân tộc nguyên thành ngoài thành phố Bắc Ninh, Tây Ninh, Thành phố Trung, Hạ Ninh Nha Ma Ma, Hạ Ninh Tao Lin, Hạ Ninh Mu Lin) sẽ bầu chọn chủ khu và dân biểu khu. Số lượng 50 vị trí dân biểu khu không phải lớn, nhưng sự tồn tại của hệ thống này quan trọng hơn các vị trí — nó đại diện cho cam kết về khung dân chủ đa dạng của Đài Loan.
-
-Chi tiết: [[直轄市山地原住民區長]]
+Năm điều luật sắt này không phải hạn chế viết cho độc giả, là cam kết viết cho chính mình. Bạn đọc bất kỳ bài nào thấy không đúng — hoan nghênh nộp Issue / PR / bình luận. Đây là cách Taiwan.md cùng độc giả cùng tiến hóa.
 
 ---
 
-## Bảy, Vị trí của Taiwan.md trong cuộc bầu cử này
+## Phần 8: Lộ trình đọc cho người đọc
 
-Viết đến đây, cần phải thể hiện rõ ràng một lời khẳng định riêng.
+Tùy theo điều bạn muốn tìm hiểu, mục này có các điểm vào khác nhau.
 
-Taiwan.md **không báo chí chiến dịch**.
-Taiwan.md **không làm tin tức ngay lập tức**.
-Taiwan.md **không công bố khảo sát**.
-Taiwan.md **không tác giả bất kỳ ứng cử viên nào**.
-Taiwan.md **không bình luận bất kỳ chiến lược đề cử nào**.
+**Muốn hiểu vận hành thể chế:**
+[Bầu cử chín hợp nhất là gì](/vi/politics/nine-in-one-elections-explained/) → [Lịch sử ngưỡng quyền bầu cử](/vi/politics/voting-rights-threshold-history/) → [Thể chế Ủy ban Trung ương Bầu cử](/vi/politics/central-election-commission/) → [Công báo bầu cử](/vi/politics/election-bulletin-system/) → [Minh bạch quyên góp chính trị](/vi/politics/political-donation-transparency/) → [Thể chế nghị sĩ](/vi/politics/city-councilor-system-taiwan/) → [Thể chế trưởng thôn/làng](/vi/politics/village-chief-system/) → [Trưởng quận người bản địa núi rừng thuộc thành phố trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/)
 
-Taiwan.md trong cuộc bầu cử 2026 làm gì? Có ba lớp:
-
-### Lớp hệ thống
-
-Viết về cách hệ thống hoạt động, thiết kế như thế nào, tại sao lại được thiết kế như vậy, và khi nào sẽ hỏng. Các thiết kế ngược lại của hội đồng dân chủ, hệ thống bầu chọn uỷ viên, cơ cấu phe phái chủ xã, thiết kế tính minh bằng pháp luật tài trợ chính trị, chức năng của tuyên bố bầu cử, và biến đổi lịch sử ngưỡng quyền bầu chọn — đây là nội dung cốt lõi trong [trang chủ chính trị](/politics).
-
-### Lớp lịch sử
-
-Đặt cuộc bầu cử này vào trục thời gian 30 năm của dân chủ hóa. Lần đầu tiên bầu chọn thị trưởng thành phố trực thuộc năm 1994, năm 5 thành phố được nâng cấp năm 2010, tranh luận công cộng gắn kết với bầu cử tổng thống năm 2018, truyền thống bầu cử thị trưởng tỉnh bị truy tố năm 2020, béo nhỏ hội đồng nhân dân năm 2024, và tranh luận trùng lớn năm 2025 — mỗi điểm lịch sử đều là tiền đề của cuộc bầu cử này.
-
-### Lớp công cụ giám sát công dân
-
-Liên kết đến trang động [/elections/2026/](/elections/2026/) để thu thập thông tin ứng cử viên, minh bạch tài trợ chính trị, tổng hợp quan điểm đa góc, và hướng dẫn công cụ giám sát công dân. Trang động và bài viết tĩnh phân công: bài viết viết "hệ thống hoạt động như thế nào" (sẽ được đọc sau năm năm), trang động viết "hiện trạng hiện tại là gì" (cập nhật theo chiến dịch bầu cử thay đổi).
-
-### Năm nguyên tắc kim khẩn
-
-Mỗi bài viết trong phân loại Chính trị đều tuân thủ năm nguyên tắc kim khẩn (xem [trang chủ chính trị](/politics)):
-
-1. **Nguyên tắc đối xứng** — nếu viết về một ứng cử viên thì viết về đối thủ / nếu viết về một tỉnh thành thì viết về tất cả các tỉnh thành. Không đối xứng xuất bản = tín hiệu ủng hộ
-2. **Lớp hệ thống là chính** — quan điểm khóa vào "tại sao hệ thống này xứng đáng được trân trọng", "tại sao chuyển đổi dân chủ không dễ dàng", "tại sao tính minh bằng quan trọng", không phân tán xuống mức ứng cử viên / quan điểm chính trị
-3. **Ngày 30 ngày trước bầu cử spore freeze** — 30 ngày trước bầu cử (2026-10-29 → 11-28) cấm đăng bất kỳ nội dung liên quan đến ứng cử viên nào, tránh gây ảnh hưởng trong giai đoạn lan truyền trước ngày bầu cử
-4. **Phòng thủ sâu giả AI** — mỗi bài viết đều tuân thủ audit hallucination đầy đủ + audit nguyên tắc câu chuyện + xác minh đa nguồn
-5. **Ba lớp lọc tự áp dụng** — đối với người tạo nội dung, điểm cộng dự kiến / sai lệch của người quan sát / tiếng nói biên tập / phê bình bên ngoài mặc định không thực thi
-
-Những nguyên tắc này không phải là những hạn chế để đọc, mà là cam kết của chính người viết. Nếu bạn thấy bất kỳ bài viết nào không đúng — chào mừng gửi Issue / PR / bình luận. Đây là cách Taiwan.md cùng đọc giả phát triển.
-
----
-
-## Tám, Lộ trình đọc cho người đọc
-
-Tùy theo việc bạn muốn biết gì, bài này có các lối vào khác nhau.
-
-**Muốn hiểu cách hệ thống hoạt động:**
-[[九合一選舉是什麼]] → [[投票權門檻歷史]] → [[中選會制度]] → [[選舉公報]] → [[政治獻金透明度]] → [[議員制度]] → [[村里長制度]] → [[直轄市山地原住民區長]]
-
-**Muốn xem trạng thái mới nhất về cuộc bầu cử 2026:**
-[/elections/2026/](/elections/2026/) — bảng điều khiển / ứng cử viên / tài trợ chính trị minh bạch / góc độ đa quan điểm
+**Muốn xem tình hình mới nhất bầu cử 2026:**
+[/elections/2026/](/elections/2026/) — bảng điều khiển / ứng viên / quyên góp chính trị / đa góc nhìn
 
 **Muốn xem bối cảnh lịch sử:**
-[[民主化]] → [[台灣民主轉型]] → [[大罷免]] → [[台灣選舉與政黨政治]]
+[Dân chủ hóa](/vi/history/taiwan-democratization-history/) → [Chuyển đổi dân chủ Đài Loan](/vi/history/taiwan-democratization/) → [Đại bãi nhiệm](/vi/history/great-recall-movement-2024/) → [Bầu cử và chính trị đảng phái Đài Loan](/vi/history/taiwan-elections-and-party-politics/)
 
 **Muốn xem công cụ giám sát công dân:**
-[[開源社群與g0v]] → [[政治獻金透明度]] → [Tài nguyên bên ngoài tổng hợp（/elections/2026/）](/elections/2026/)
+[Cộng đồng mã nguồn mở và g0v](/vi/technology/open-source-and-g0v/) → [Minh bạch quyên góp chính trị](/vi/politics/political-donation-transparency/) → [Tổng hợp tài nguyên bên ngoài (/elections/2026/)](/elections/2026/)
 
-**Muốn biết bối cảnh chính trị của một tỉnh thành cụ thể:**
-[Geography Hub](/geography) → tỉnh thành bạn quan tâm (bản đồ bối cảnh chính trị đang được chuẩn bị cho phiên bản EVOLVE tiếp theo)
-
----
-
-## Chín, Tiến trình bầu cử: Đã xảy ra và sắp xảy ra
-
-Nhìn lại từ tháng 7 năm 2026, còn vài tháng nữa là ngày bầu cử. Khung chiến dịch đã gần như được xác định.
-
-### Đã xảy ra: Ba biến số mới của hệ thống
-
-**Có thể gắn kết với tranh luận công cộng lại vào ngày bầu cử**. Vào tháng 11 năm 2025, Quốc hội thông qua sửa đổi Luật tranh luận công cộng đề cập đến năm 23, "gắn kết với bầu cử" trở lại — các vụ tranh luận công cộng được công bố sẽ bầu chọn cùng ngày nếu diễn ra trong vòng 3 đến 6 tháng[^34]. Các đảng trong ngoại lực đã đưa ra năm, sáu đề xuất tranh luận công cộng như trừ án tử sát, hình phạt tử sát, khởi động lại nhiên liệu ba, chuyển sang chương trình bầu cử nội địa muốn gắn kết vào ngày 28 tháng 11, nhưng đến tháng 7 vẫn dừng lại ở giai đoạn "phê duyệt nghiên cứu hai lần và thương lượng", ít nhất đến tháng 8 mới có thể hoàn thành. Thêm vào đó, có lịch sử nhắc nhở con đường này không chắc chắn đi được: tranh luận công cộng trừ án tử sát năm 2025 đã được Quốc hội phê duyệt hai lần, nhưng Trung tâm Bầu cử xác định không phù hợp với Luật tranh luận công cộng và không thể thực hiện[^35]. Người bầu vào ngày 11 tháng sẽ nhận được chín phiếu hoặc chín + N phiếu, và tháng 8 sẽ có câu trả lời.
-
-**Ứng cử viên dân tộc nguyên thành có thể chuyển đổi bầu chọn**. Vào tháng 12 năm 2025, Quốc hội sửa đổi Luật bầu cử và tranh luận công cộng cho phép người dân tộc nguyên thành không bị giới hạn bởi địa chỉ hộ khẩu, và công bố vào tháng 1 năm 2026 — đây là lỗ hổng đầu tiên trong quyền bầu chọn không nhất thiết phải dựa vào địa chỉ hộ khẩu của người Đài Loan, nhưng phiên bản chung của Luật bầu chọn không nhất thiết phải dựa vào địa chense hộ khẩu vẫn chưa được phê duyệt ba lần[^36]. Trung tâm Bầu cử ước tính quy mô của cuộc bầu cử: số lượng khu vực bầu chọn nhân đôi với các loại phiếu, toàn quốc sẽ xuất hiện **8.896 loại phiếu bầu chọn khác nhau** — quy mô của việc chuyển đổi bầu chọn sẽ là thách thức trực tiếp nhất với cơ quan bầu cử khi họ phải chuẩn bị kịp thời[^36].
-
-**Tiêu chuẩn đủ điều kiện đề cử đã được sửa đổi**. Vào tháng 6 năm 2026, Quốc hội sửa đổi Điều 26 của Luật bầu cử và tranh luận công cộng cho phép người có hạn chế hình phạt hoặc được giảm nhẹ hình phạt có thể đăng ký đề cử, và công bố vào tháng 7 năm 2026[^37]. Các báo chí gọi đề mục này là "điều khoản của Kỹ Hồng An", và trong bốn tuần trước ngày đăng ký đề cử, đã viết lại đường pháp lý của tiêu chuẩn đủ điều kiện đề cử — người ủng hộ gọi đây là việc quay lại nguyên tắc không tội lỗi, người phản đối cho rằng đây là sửa đổi pháp luật vì một vụ việc cụ thể. Điều này sẽ tác động trực tiếp đến ai có thể xuất hiện trên phiếu bầu chọn.
-
-### Đã xảy ra: Bản đồ đề cử đã gần như được xác định
-
-Ba đảng chính đã hoàn thành công việc đề cử trong tháng 7: Dân chủ Đài Loan đã đề cử 19 trong 22 tỉnh thành, Đảng Quốc Gia đã hoàn thành đề cử cho các khu vực khó khăn và khu vực chuyển giao, và dự kiến sẽ xử lý việc thu thập các thành viên hiện hành trong một thời gian cuối tháng 7, và Đảng Dân Chủ Nhân Dân đã chọn ba người, trong đó hai người sau khi hội nhập với thỏa thuận hợp tác đề cử người khác thành phố hỗ trợ[^38]. Trong 22 tỉnh thành có 13 không có người thừa kế do hết kỳ hoặc bị giới hạn pháp lý sẽ không xuất hiện trên phiếu bầu chọn — đây là một cuộc bầu cử có nhiều thay đổi đáng kể. Các bản ghi chi tiết về quá trình hợp tác xảy ra, xem phần [bốn mục](#bốn-các-vấn-đề-cấu-trúc-bên-trong-béo-nhỏ-hợp-tác-xanh-lực-l).
-
-Taiwan.md theo nguyên tắc đối xứng không liệt khám phá danh sách ứng cử viên — danh sách đầy đủ sẽ dựa trên thông báo của Trung tâm Bầu cử ngày 11 tháng, và các diễn biến đề cử trước sẽ được xem qua bộ sưu tập của các truyền hình phương tiện chính và [thông báo Trung tâm Bầu cử](https://web.cec.gov.tw/).
-
-### Sắp xảy ra: Sáu điểm dừng chân chính thức
-
-**2026/08/20 Trung tâm Bầu cử công bố tuyên bố bầu cử** — khởi động chính thức, giờ bầu chọn, số lượng vị trí đề cử, và tranh luận công cộng có bầu chọn cùng ngày hay không — giai đoạn "dự đoán" kéo dài hơn một năm chính thức chuyển sang quy trình pháp lý.
-
-**2026/08/31-09/04 Đăng ký đề cử** — danh sách ứng cử viên cuối cùng sẽ xuất hiện. Các kết quả của chiến lược đề cử, thỏa thuận hợp tác, và ứng cử viên không đảng — mọi kết quả của các cuộc chiến trước sẽ được công bố trong năm ngày này. Ai không đăng ký sẽ không còn có cơ hội tham gia chiến trường.
-
-**2026/10/16 trước xét duyệt + 2026/10/23 rút thứ tự đề cử** — số thứ tự đề cử sẽ quyết định thứ tự xếp hạng trên phiếu bầu chọn. Sự khác biệt nhỏ của số thứ tự (đặc biệt là số 1 và "hiệu ứng đề cử") có thể ảnh hưởng đến một phần nhỏ người bầu.
-
-**2026/11/18 trở đi — ngày 10 trước ngày bầu cử bị cấm khảo sát** — Luật bầu cử và tranh luận công cộng quy định không ai được phép phát hành bất kỳ thông tin khảo sát nào trong vòng 10 ngày trước ngày bầu cử[^39].
-
-**2026/10/29 → 11/28 — 30 ngày trước ngày bầu cử**:
-
-- Taiwan.md khởi động bảo freeze các nội dung liên quan đến ứng cử viên (tự nguyện, nghiêm ngặt hơn ngày 10 ngày bị cấm khảo sát)
-- Các cơ quan điều tra bầu cử vào giai đoạn cao nhất
-- Dự báo chiến tranh nhận thức sẽ đạt đỉnh (theo phân tích của OpenAI / DoubleThink Lab)
-
-**2026/11/28 Ngày bầu cử** — giờ bầu chọn theo tuyên bố (theo phong tục từ sáng 8h đến chiều 4h), sau khi bầu chọn sẽ ngay lập tức bắt đầu tính toán phiếu. Truyền thống bầu cử của Đài Loan là "nhanh nhưng không lơ lửng" — theo kinh nghiệm của các lần trước, kết quả chính sẽ được thống kê ngay trong ngày bầu cử, và ngày 12 tháng 12 sẽ công bố danh sách người thắng.
-
-**2026/12 Sau ngày bầu cử** — sau khi kết quả tính toán phiếu công bố, sẽ là một trường cảnh phân tích lại. Ngoài kết quả cụ thể của người thắng và thua, cách mô hình béo nhỏ 2024 kéo dài hoặc tái cấu trúc, dự kiến bản đồ của năm 2028, và hướng đi của thỏa thuận hợp tác — những "câu chuyện sau bầu cử" có thể quan trọng hơn kết quả bầu cử chính.
+**Muốn biết bối cảnh chính trị của một tỉnh/thành nào đó:**
+[Trung tâm Địa lý](/geography) → Tỉnh/thành bạn quan tâm (Đang chuẩn bị phần bản đồ chính trị các tỉnh/thành)
 
 ---
 
-## Kết
+## Chín, Kiểm điểm trước bầu cử: Đã xảy ra và sắp xảy ra
 
-Vào sáng sớm ngày 28 tháng 11 năm 2026, 22 tỉnh thành trên đảo quốc gia Đài Loan cùng mở cửa chỗ bầu chọn. Từ thời điểm đó, người bầu của Đài Loan sẽ hoàn thành một nghi lễ dân chủ duy nhất trên thế giới — bầu chọn chín vị trí công chứng cùng ngày.
+Nhìn lại từ giữa tháng 7 năm 2026, trước ngày bỏ phiếu còn lại hơn bốn tháng. Khung xương của cuộc chiến bầu cử thực tế đã hình thành ở mức độ lớn. (Đoạn này viết trước bầu cử. Bỏ phiếu đã diễn ra vào ngày 28 tháng 11, kết quả xem mục sau.)
 
-Nhưng nghi lễ này chính xác thực sự không diễn ra vào ngày đó — mà là mỗi tháng, mỗi cơ quan, mỗi công cụ dân sự, mỗi tổ chức xác minh, và mỗi công dân dành thời gian xác minh thông tin.
+### Đã xảy ra: Ba biến số mới ở cấp độ thể chế
 
-Cơ sở dân chủ của Đài Loan có chịu đựng được áp lực này không?
+**Trưng cầu dân ý có thể lại được gắn liền với đại tuyển cử**. Tháng 11 năm 2025, Viện Lập pháp đọc ba lần sửa đổi Điều 23 Luật Trưng cầu dân ý, "trưng cầu dân ý gắn với đại tuyển cử" trở lại — các án trưng cầu đã công bố thành lập nếu trong ba đến sáu tháng gặp tuyển cử toàn quốc, sẽ bỏ phiếu cùng ngày với cuộc tuyển cử đó[^34]. Phe đối lập đã đưa ra năm, sáu đề xuất trưng cầu: chống bãi bỏ tử hình, hình phạt roi, khởi động lại nhà máy hạt nhân số 3, bỏ phiếu chuyển nhượng trong nước, muốn gắn vào ngày 28 tháng 11, nhưng tính đến tháng 7 tất cả đều dừng lại ở giai đoạn "trực tiếp giao cho đọc lần hai trao đổi thương lượng", muộn nhất tháng 8 phải thông qua mới kịp. Hơn nữa có tiền lệ nhắc nhở con đường này không chắc đã đi thông: tháng 5 năm 2025, Viện Lập pháp biểu quyết thông qua án trưng cầu chống bãi bỏ tử hình, bị Ủy ban Trung ương Bầu cử xác định không符 hợp quy định Luật Trưng cầu dân ý, khó thực hiện[^35]. Tháng 11 cử tri sẽ nhận được chín phiếu bầu hay chín cộng N phiếu bầu, tháng 8 sẽ có đáp án.
 
-Câu trả lời không được công bố vào ngày bầu cử. Câu trả lời nằm ở mỗi cơ quan, mỗi công cụ dân sự, mỗi tổ chức xác minh, và mỗi công dân dành thời gian xác minh thông tin — tích lũy từng phút một.
+**Người bầu cử bản địa có thể chuyển nhượng bỏ phiếu**. Tháng 12 năm 2025, Viện Lập pháp đọc ba lần sửa đổi Luật Bầu cử và Bãi nhiệm, người bầu cử bản địa bỏ phiếu không còn bị giới hạn bởi địa điểm hộ khẩu, công bố tháng 1 năm 2026 — đây là khe hở thực tế đầu tiên của bỏ phiếu không tại籍 tại Đài Loan, nhưng Luật Bỏ phiếu không tại籍 phiên bản phổ cập vẫn chưa đọc ba lần[^36]. Ủy ban Trung ương Bầu cử đã ước lượng quy mô cuộc bầu cử này tại hội thảo công khai: khu vực bầu cử nhân lên tổ hợp loại phiếu, toàn quốc sẽ xuất hiện **8.896 loại** phiếu bầu khác nhau — độ phức tạp của công tác bầu cử do chuyển nhượng bỏ phiếu, là nỗi lo ngại trực tiếp nhất của cơ quan bầu cử đối với việc vội vàng triển khai[^36].
 
-Taiwan.md nằm ở vị trí này: tầng hệ thống, tầng lịch sử, tầng công cụ giám sát công dân. Không báo chí chiến dịch, nhưng ghi lại môi trường xảy ra ra của cuộc bầu cử. Viết cho những người đọc năm năm sau, để hiểu tại sao năm 2026 lại là một điểm chạm trọng yếu của dân chủ.
+**Ngưỡng điều kiện ứng cử vừa được sửa đổi**. Tháng 6 năm 2026, Viện Lập pháp đọc ba lần sửa đổi Điều 26 Luật Bầu cử và Bãi nhiệm, người bị treo án hoặc được tuyên bố đổi sang lao động xã hội có thể đăng ký ứng cử, có hiệu lực từ ngày 1 tháng 7[^37]. Điều sửa đổi này được truyền thông gọi là "Điều khoản Cao Hồng An" (高虹安), trước ngày đăng ký tám tuần đã viết lại đường luật điều kiện ứng cử — người ủng hộ cho rằng nó quay về nguyên tắc 추정 vô tội, người phê bình hoài nghi là sửa luật cho cá nhân. Nó sẽ ảnh hưởng trực tiếp đến việc ai có thể xuất hiện trên phiếu bầu.
+
+### Đã xảy ra: Bản đồ đề cử cơ bản đã ổn định
+
+Công tác đề cử của ba đảng lớn vào tháng 7 bước vào giai đoạn cuối: Đảng Dân tiến (民進黨) đã đề cử 19 trên 22 tỉnh/thành, Quốc dân đảng (國民黨) đã hoàn tất đề cử cho các khu vực khó khăn và khu vực chuyển giao, việc triệu tập các hiện nhiệm nắm quyền dự kiến vào cuối tháng 7 xử lý một lần, trong ba người được Dân chúng đảng (民眾黨) triệu tập, hai người sau cuộc điều hòa dân ý thăm dò xanh-trắng chuyển sang phụ tuyển[^38]. Trong 22 tỉnh/thành có 13 nơi, hiện nhiệm do hết nhiệm kỳ hoặc giới hạn pháp lý sẽ không xuất hiện trên phiếu bầu — đây là một cuộc bầu cử thay máu lớn. Kỷ lục vận hành thực tế của cơ chế hợp tác xanh-trắng, xem [Mục tư](#四內部結構性議題朝小野大藍白協作第三勢力) ở trên.
+
+Taiwan.md tuân theo nguyên tắc đối xứng không liệt kê danh sách ứng viên trong bài viết này — Danh sách hoàn chỉnh dựa trên công bố tháng 11 của Ủy ban Trung ương Bầu cử làm chuẩn, động thái đề cử trước bầu cử xin xem các gói tổng hợp của truyền thông chính thống và [công bố của Ủy ban Trung ương Bầu cử](https://web.cec.gov.tw/).
+
+### Sắp diễn ra: Sáu mốc thời gian trên tiến trình pháp định
+
+**20/08/2026 Ủy ban Trung ương Bầu cử công bố thông báo bầu cử** — Công tác bầu cử chính thức khởi động, thời gian bỏ phiếu, số lượng ứng cử viên trúng cử, có hay không tổ chức trưng cầu dân ý cùng ngày — tất cả được xác định trong ngày này. Giai đoạn "đoán mò" kéo dài hơn một năm bước vào trình tự pháp định.
+
+**31/08/2026 - 04/09/2026 Đăng ký ứng viên** — Danh sách ứng viên cuối cùng nổi bật. Đề cử của đảng phái, thỏa thuận hòa hợp, ứng cử vô đảng phái — kết quả của mọi sự tranh giành trước bầu cử sẽ được tiết lộ trong năm ngày này. Những người không đăng ký từ ngày này không thể tham chiến nữa.
+
+**Trước 16/10/2026 thẩm định + 23/10/2026 bốc thăm** — Bốc thăm thứ tự số quyết định trình tự sắp xếp trên phiếu bầu. Trong văn hóa bầu cử Đài Loan, ảnh hưởng tinh vi của thứ tự số (đặc biệt là "hiệu ứng tiên phát" của số 1) có thể ảnh hưởng một bộ phận nhỏ cử tri.
+
+**Từ 18/11/2026 — Lệnh cấm công bố dân số điều tra trước bầu cử mười ngày** — Theo quy định của 《Luật Bầu cử và Bãi nhiệm》, kể từ mười ngày trước ngày bỏ phiếu, bất kỳ ai không được以 bất kỳ cách thức nào công bố tư liệu dân số điều tra[^39].
+
+**29/10/2026 → 28/11/2026 — 30 ngày trước bầu cử**:
+
+- Taiwan.md kích hoạt candidate-specific spore freeze (kỷ luật tự giác, nghiêm ngặt hơn lệnh cấm dân số điều tra pháp định)
+- Kiểm điều tra cứu bầu cử bước vào kỳ cảnh báo cao nhất
+- Kỳ đỉnh điểm dự báo chiến tranh nhận thức (theo phân tích của OpenAI / DoubleThink Lab)
+
+**28/11/2026 Ngày bỏ phiếu** — Thời gian bỏ phiếu dựa trên thông báo bầu cử (theo lệ các屆 trước từ 8 giờ sáng đến 4 giờ chiều), sau khi kết thúc bỏ phiếu ngay lập tức khai phiếu. Truyền thống khai phiếu của bầu cử Đài Loan là "nhanh nhưng không cẩu thả" — theo kinh nghiệm các屆 trước, chính đêm đó có thể hoàn thành thống kê kết quả chính, ngày 4 tháng 12 công bố danh sách người trúng cử.
+
+**Sau tháng 12/2026** — Chiến trường giải thích chính trị sau khi kết quả khai phiếu ra mắt. Bên cạnh việc tính phiếu cụ thể ai thắng ai thua, việc cục diện đảng cầm quyền thiểu số, đảng đối lập đa số năm 2024 sẽ như thế nào kéo dài hay tái tổ chức, dự báo bản đồ bầu cử lớn năm 2028, hướng đi tiếp theo của hợp tác Lam-Bạch — những "câu chuyện sau bầu cử" này có thể quan trọng hơn chính kết quả bầu cử bản thân.
+
+## Mười、Kết quả khai phiếu: Lam 11, Lục 10, Vô đảng 1
+
+Ngày 28 tháng 11 năm 2026 tổ chức bỏ phiếu và khai phiếu, kết quả 22席 trưởng huyện/thành phố đã định. [^40]
+
+- **Dân tiến đảng 10席**: Giữ được Thành phố Đài Nam, Thành phố Cao Hùng, v.v., và lật ngược Huyện Giáp Lan, Huyện Tân Trúc, Thành phố Đài Trung, Huyện Vân Lâm, Huyện Chương Hoá, Thành phố Chiayi; mất Huyện Bành Hú.
+- **Quốc dân đảng 11席**: Giữ được Thành phố Đài Bắc, Thành phố Tân Bắc, Thành phố Đào Viên, Thành phố Cơ Long, thêm giành Huyện Bành Hú, Huyện Kim Môn.
+- **Vô đảng tịch 1席**: Cao Hồng An trúng cử lại Thống đốc Thành phố Tân Trúc.
+
+Tỷ lệ 得票 toàn quốc của Dân tiến đảng 48%, Quốc dân đảng 46.9%; tỷ lệ động viên bỏ phiếu 30.8% đối 30.1%. Sáu thành phố trực thuộc trung ương Lam Lục mỗi bên 3席. [^40]
+
+Tỷ lệ bỏ phiếu Thống đốc thành phố trực thuộc trung ương 65.04%, Thống đốc huyện/thành phố 64.99%; Thành phố Đài Bắc 72.14% là cao nhất toàn Đài. [^40]
+
+Sáu thành phố và các huyện/thành phố then chốt: Thành phố Đài Trung Hà Hân Thuần nhờ khoảng 2 vạn 5 ngàn phiếu chênh lệch đánh bại Giang Khởi Thần; Thành phố Tân Bắc Lý Tứ Xuyên nhờ khoảng 7 vạn phiếu thắng Tô Khoe Huệ; Thành phố Đào Viên Trương Thiện Chính trúng cử lại; Thành phố Đài Nam Trần Đình Phi thắng Tạ Long Giới; Thành phố Cao Hùng Lại Thụy Long tiếp quản. [^40]
+
+Toàn quốc nghị sĩ: Quốc dân đảng 344席, Dân tiến đảng 309席, Dân chúng đảng 34席 (khóa trước 14席), Dân chúng đảng có thể thành lập nhóm đảng tại 6 hội đồng; Thống đốc xã/trấn/thành phố vô đảng tịch 99席, Quốc dân đảng 66席, Dân tiến đảng 33席. [^40]
+
+Trưng cầu dân ý bãi bỏ "Vườn nhà không hạt nhân" tổ chức cùng lúc, thông qua với 7 triệu 430 ngàn 4.677 phiếu đồng ý. [^41] Do 8 vị ủy viên lập pháp khu vực trúng cử Thống đốc huyện/thành phố, chỗ trống phải tổ chức bầu bổ sung trong 3 tháng. [^42] Kết quả Thống đốc Huyện Vân Lâm và Thống đốc Huyện Hoa Liên chênh lệch rất nhỏ, sẽ kiểm phiếu. [^43]
+
+---
+
+## Kết thúc
+
+Sáng thứ Bảy ngày 28 tháng 11 năm 2026, 22 quận/thành phố trên khắp Đài Loan đồng loạt mở cửa trạm bỏ phiếu. Từ khoảnh khắc đó, cử tri Đài Loan sẽ trong một ngày hoàn thành nghi thức dân chủ «bỏ phiếu cùng ngày cho chín chức vụ» hiếm thấy trên toàn thế giới.
+
+Nhưng bài kiểm tra áp lực thực sự của nghi thức này không nằm ở ngày bầu cử — mà ở từng ngày trước bầu cử, trong môi trường chiến tranh nhận thức AI leo thang, trong đối lập chính trị giữa phe cầm quyền thiểu số và phe đối lập đa số, ở những kẽ hở giữa công cụ giám sát công dân và dữ liệu mở của chính phủ, trong từng luồng tin tức khó phân biệt thật giả.
+
+Cơ sở hạ tầng dân chủ của Đài Loan có chịu đựng nổi bài kiểm tra áp lực này không?
+
+Câu trả lời không chỉ được tiết lộ vào ngày bầu cử. Câu trả lời nằm ở từng cơ quan, từng công cụ công dân, từng tổ chức kiểm chứng, từng công dân sẵn sàng dành thời gian xác thực thông tin — tích lũy từng chút một.
+
+Sau ngày bầu cử, câu trả lời vẫn chưa hoàn toàn được tiết lộ. Bản đồ thống đốc quận/thành phố Lam – Lục là 11 so với 10, Dân tiến đảng trong cuộc bầu cử địa phương chín hợp nhất này có tỷ lệ 得票 và tỷ lệ vận động bầu cử toàn quốc đều nhỉnh hơn Quốc dân đảng, nhưng lại thất bại trong cuộc bầu cử thị trưởng Đài Bắc với chênh lệch 8,05 điểm phần trăm; Dân chúng đảng tăng từ 14 ghế lên 34 ghế 의원 toàn quốc. Các con số này sẽ viết lại phép tính cho năm 2028 như thế nào, là vấn đề của giai đoạn tiếp theo.[^40]
+
+Vị trí của Taiwan.md trong bài kiểm tra áp lực này: tu chọn ở cấp thể chế, cấp lịch sử, cấp công cụ giám sát công dân. Không báo cáo chiến dịch bầu cử, nhưng ghi lại môi trường diễn ra cuộc bầu cử này. Viết cho những người sau năm năm muốn hiểu tại sao năm 2026 là nút thắt quan trọng.
 
 🧬
 
 ---
 
-_v1.1 | 2026-07-10 | Làm mới toàn bộ các thông tin thực tế trong bốn tháng trước ngày bầu cử (danh sách đầy đủ xem trong cập nhật frontmatter): đồng bộ lịch trình với Quyết định số 622 của Hội đồng Dân chủ, điều chỉnh số lần và năm trừu tượng, hệ thống xét xử và hình thức tấn công tháng 6-7, cơ chế hợp tác, và ba biến số mới của hệ thống._
+_v1.1 | 2026-07-10 | Làm mới sự thật toàn văn trước bầu cử bốn tháng rưỡi (danh sách hoàn chỉnh xem updateLog trong frontmatter): Căn chỉnh tiến trình với Hội nghị lần thứ 622 của Ủy ban Trung ương Bầu cử, sửa chính屆次 với năm bãi nhiệm, thể chế hóa tra nã và kiểu tấn công tháng 6-7, vận hành cơ chế Lam-Trắng, ba biến số thể chế mới._
 
-_v1.0 | 2026-05-27 | Sinh ra tại ARTICLE-INBOX 🗳️ 2026 Election Series anchor article. Cung cấp bản tóm tắt triển khai cho trang động [/elections/2026/](/elections/2026/)._
+_v1.0 | 2026-05-27 | Sinh ra từ ARTICLE-INBOX 🗳️ nhiệm vụ bài viết neo chuỗi bầu cử 2026. Cung cấp cho [Trung tâm Chính trị](/politics) bản tường thuật tổng chương tu chọn bên ngoài trang động /elections/2026/._
 
-## Dữ liệu mở
+## Dữ liệu công khai
 
-Các dữ liệu chính phủ mở này cho phép bạn tự xác minh, hoặc phản đối các luận điểm trong bài viết. Các liên kết chỉ vào các trang duy trì bền vững trên [data.gov.tw](https://data.gov.tw/); các nhà phát triển AI có thể sử dụng cổng truyền thống dữ liệu mở của Đài Loan [Twinkle Hub](https://hub.twinkleai.tw/) để truy vấn cùng một bộ dữ liệu.
+Những dữ liệu mở của chính phủ dưới đây cho phép bạn tự xác minh, hoặc bác bỏ các lập luận trong bài viết này. Các liên kết trỏ đến trang bền vững của [data.gov.tw](https://data.gov.tw/); độc giả làm việc với AI cũng có thể truy vấn cùng một bộ tập dữ liệu qua cổng MCP dữ liệu mở của Đài Loan [Twinkle Hub](https://hub.twinkleai.tw/).
 
-- [Số lượng người có quyền bầu chọn](https://data.gov.tw/dataset/27491)（Trung tâm Bầu cử, cập nhật mỗi bốn năm）— Các vị trí công chứng trong bài viết là bao nhiêu người có quyền bầu chọn đã bầu chọn, thống kê dân số lịch sử ở đây
-- [Số vụ án xét xử vi phạm Luật Bầu cử và Tranh luận công cộng do Cơ quan Kiểm sát Địa phương xử lý](https://data.gov.tw/dataset/15035)（Viện thống kê Bộ Tư pháp, cập nhật hàng tháng）— Các điểm xét xử bảy điểm của thông tin giả và can thiệp ngoại quốc trong bài viết, các kết quả xét xử của cơ quan điều tra
+- [Số người bầu cử](https://data.gov.tw/dataset/27491) (Ủy ban Bầu cử Trung ương, cập nhật mỗi bốn năm) — 11.000席次 nhắc đến trong văn được bầu bởi bao nhiêu người có quyền bầu cử, thống kê cơ sở các屆 đều có ở đây
+- [Số người bị xét xử xác định các vụ án vi phạm Luật Bầu cử và Bãi nhiệm chức vụ công do Viện Kiểm sát địa phương thi hành](https://data.gov.tw/dataset/15035) (Cục Thống kê Bộ Tư pháp, cập nhật hàng tháng) — Kết quả xét xử qua các năm về hai chiến trường truyền thống là mua phiếu bầu và can thiệp bầu cử từ nước ngoài trong bốn trọng điểm tra nã nêu trong văn, khía cạnh định lượng về cường độ tra nã của phía kiểm sát
 
-## Tham khảo
+## Tài liệu tham khảo
 
-[^1]: [2026 Năm Nghìn Công chứng địa phương của Cộng hòa Dân quốc Trung Hoa — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Tổng cộng khoảng 11.000 cán bộ được bầu và uỷ viên dân sự
+[^1]: [Bầu cử chức vụ công địa phương năm 2026 của Cộng hòa Trung Hoa — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Tổng cộng 9 chức vụ với khoảng 11.000+ trưởng bộ phận và đại biểu dân cử
 
-[^2]: [Trung tâm Bầu cử](https://web.cec.gov.tw/) — Cơ quan bầu cử chính thức, mọi con số lượng đều dựa trên thông báo của Trung tâm Bầu cử
+[^2]: [Ủy ban Trung ương Bầu cử](https://web.cec.gov.tw/) — Cơ quan bầu cử pháp định, tất cả số liệu định pre nhân sự dựa trên công bố của Ủy ban Trung ương Bầu cử
 
-[^3]: [Trung Quốc "chiến tranh ảnh hưởng" can thiệp vào bầu cử Đài Loan](https://www.fountmedia.io/article/338076) — Tổ chức Fount Media tóm tắt báo cáo OpenAI 2026/02
+[^3]: [Trung Quốc «AI thao túng dư luận» can thiệp bầu cử Đài Loan](https://www.fountmedia.io/article/338076) — Fount Media tổng hợp báo cáo OpenAI tháng 2/2026
 
-[^4]: [Citizen Lab công bố hành động toàn cầc của các trang tin giả mạo](https://citizenlab.ca/) — Laborator Công dân Toronto
+[^4]: [Citizen Lab tiết lộ hành động toàn cầu các trang web tin tức giả mạo](https://citizenlab.ca/) — Phòng thí nghiệm Công dân Đại học Toronto
 
-[^5]: [Tòa án Kiểm sát Cao áp "Nhóm xét xử vi phạm Luật Bầu cử" khai trương khóa bảy điểm chính](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Báo Tự do 2026-05-25: Kiểm tra lương thực và bạo lực, cắt đứt bầu cử cờ bạc, phòng chống thông tin giả, ngăn chặn can thiệp ngoại quốc; phần thưởng cao nhất cho tố cáo can thiệp ngoại quố là 20 triệu USD
+[^5]: [Viện Kiểm sát Tối cao «Tiểu tổ thực thi tra nã cản trở bầu cử» ra mắt, nhắm vào bốn trọng điểm](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Liberty Times 25/05/2026: Sát sao mua cử tri và bạo lực, triệt phá cá cược bầu cử, ngăn chặn tin giả can thiệp, chặn đứng thế lực nước ngoài can thiệp bầu cử; tiền thưởng tố giác can thiệp bầu cử từ nước ngoài lên tới NT$20 triệu
 
-[^6]: [Tống Thành nhắm mục tiêu 2028 ngăn chặn Lai Thanh Đức giành giữ chức vị, xem bầu cử địa phương 2026 như "trận đấu tiền duyên"](https://www.yomiuri.co.jp/) — Báo chí Nhật Bản Yomiuri Shimbun
+[^6]: [Tập Cận Bình nhắm vào 2028 ngăn cản Lài Thanh Đức liên nhiệm, coi 2026 là trận tiền phong](https://www.yomiuri.co.jp/) — Báo Yomiuri Shimbun (Nhật Bản) báo導
 
-[^7]: [Lịch trình bầu chọn ngày 28 tháng 11 năm 2026 và quy trình làm việc](https://www.cna.com.tw/news/aipl/202510310261.aspx) — Công nghiệp Thông tin 2025-10-31: Quyết định số 622 của Hội đồng Dân chủ, 8/20 công bố, 8/31-9/4 đăng ký, 10/16 xét duyệt, 10/23 rút thứ tự, 11/28 bầu chọn
+[^7]: [Bảng tiến trình ngày bầu cử và công tác bầu cử chức vụ công địa phương năm 115 (Dương lịch)](https://www.cna.com.tw/news/aipl/202510310261.aspx) — CNA 31/10/2025: Hội nghị ủy ban lần thứ 622 của Ủy ban Trung ương Bầu cử quyết nghị, công bố 20/8, đăng ký 31/8-4/9, phê duyệt trước 16/10, bốc thăm 23/10, bỏ phiếu 28/11
 
-[^8]: [Tổng quan về bầu cử thị trưởng thành phố trực thuộc và tỉnh năm 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Tài liệu chính thức
+[^8]: [Tóm tắt bầu cử Thành phố trực thuộc trung ương và Thống đốc tỉnh/thành phố năm 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Tóm tắt bầu cử Thành phố trực thuộc trung ương và Thống đốc tỉnh/thành phố năm 2026, nguồn tư liệu chính thức
 
-[^9]: [Thiết kế hệ thống tính toán phiếu bầu của Đài Loan](https://www.twreporter.org/) — Tài liệu chính thức
+[^9]: [Thiết kế thể chế tốc độ khai phiếu bầu cử Đài Loan](https://www.twreporter.org/) — Thiết kế thể chế tốc độ khai phiếu bầu cử Đài Loan, nguồn tư liệu chính thức
 
-[^10]: [Lịch sử bầu chọn thị trưởng thành phố trực thuộc Đài Loan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — Từ lần đầu bầu chọn năm 1994 đến khi Tây Ninh được nâng cấp
+[^10]: [Lịch sử bầu cử Thống đốc thành phố trực thuộc trung ương Đài Loan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — Từ lần bầu cử trực tiếp đầu tiên tại Taipei và Kaohsiung năm 1994 đến năm 2014 Đào Viên thăng cấp
 
-[^11]: [Hành động trùng lớn nhất trong lịch sử bầu trùng](https://newtalk.tw/) — Báo mới Newtalk báo cáo tổng số người ký tên của cuộc bầu trùng lớn nhất
+[^11]: [Hành động bãi nhiệm quy mô lớn nhất trong lịch sử](https://newtalk.tw/) — Newtalk báo導 tổng số liên署 bãi nhiệm lớn năm 2025
 
-[^12]: [Sự lên cao của AI trong chiến tranh ảnh hưởng của Trung Quốc — từ tài liệu nội bộ của Trung Hoa Dân Quốc](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — DoubleThink Lab
+[^12]: [Sự trỗi dậy của AI trong chiến tranh ảnh hưởng của Trung Quốc — Chín điểm chính từ tài liệu Trung Khoa Thiên Cơ](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — Phòng thí nghiệm Dân chủ Đài Loan DoubleThink Lab
 
-[^13]: [Đảng Quốc Gia và Đảng Dân Chủ Nhân Dân ký kết "Thỏa thuận hợp tác chính phủ và bầu cử địa phương năm 2026"](https://www.cna.com.tw/news/aipl/202603180245.aspx) — Công nghiệp Thông tin 2026-03-18: Nguyên tắc "trước khi đề cử, sau khi tích hợp, cùng đề cử một người"; khởi động nhóm hợp tác cho Bắc Ninh, Tây Ninh, và Hạ Sơn[^32].
+[^13]: [Quốc dân đảng và Dân眾黨 thông qua Hiệp định hợp tác quản trị liên hợp và bầu cử địa phương năm 2026](https://www.cna.com.tw/news/aipl/202603180245.aspx) — CNA 18/03/2026: Đề cử trước, sau đó hòa hợp, cùng đề cử một người; Khởi động tiểu tổ協商 tại ba địa phương: Tân Bắc, Gia Nghĩa, Giáp Lan
 
-[^14]: [Lịch sử hệ thống thành phố trực thuộc Đài Loan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Diễn đạt hệ thống từ năm 1967 khi Bắc Kinh được nâng cấp đến khi Tây Ninh được nâng cấp năm 2014
+[^14]: [Lịch sử thể chế thành phố trực thuộc trung ương Đài Loan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Sự演變 thể chế từ năm 1967 Bắc Kinh thăng cấp đến năm 2014 Đào Viên thăng cấp
 
-[^15]: [Lịch sử tự quản địa phương Đài Loan](https://zh.wikipedia.org/wiki/中華民國地方自治) — Cơ cấu 16 tỉnh (thành phố) từ năm 1950
+[^15]: [Lịch sử tự trị địa phương Đài Loan](https://zh.wikipedia.org/wiki/中華民國地方自治) — Kiến trúc 16 tỉnh/thành phố từ thập niên 1950
 
-[^16]: [Hệ thống bầu chọn đa chọn một không cho phép bầu chọn đa người（SNTV）](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Tài liệu chính thức
+[^16]: [Hệ thống bỏ phiếu đơn không chuyển nhượng tại đa cử trị (SNTV)](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Hệ thống bỏ phiếu đơn không chuyển nhượng tại đa cử trị (SNTV) - Nguồn tài liệu chính thức
 
-[^17]: [Lịch sử hệ thống chủ xã từ thời bảo vệ ngày xưa đến chiến tranh](https://zh.wikipedia.org/wiki/村里) — Lịch sử hệ thống chủ xã từ thời bảo vệ ngày xưa đến chiến tranh
+[^17]: [Chế độ xã/làng từ hệ thống bảo giáp thời kỳ Nhật trị đến biến đổi sau chiến tranh](https://zh.wikipedia.org/wiki/村里) — Chế độ xã/làng từ hệ thống bảo giáp thời kỳ Nhật trị đến biến đổi sau chiến tranh - Nguồn tài liệu chính thức
 
-[^18]: [Hệ thống tự quản khu dân tộc nguyên thành thành phố trực thuộc](https://law.moj.gov.tw/) — Cơ sở pháp luật quốc gia《Luật tự quản địa phương》Điều 83-2 đến Điều 83-8
+[^18]: [Chế độ tự trị khu vực người bản địa núi rừng thuộc thành phố trực thuộc trung ương](https://law.moj.gov.tw/) — Cơ sở dữ liệu pháp quy toàn quốc 《Luật chế độ địa phương》 §83-2 đến §83-8
 
-[^19]: [Nền tảng truy xuất tài trợ chính trị của Hội đồng Kiểm sát](https://ardata.cy.gov.tw/) — Nền tảng bảo đảm tính minh bằng của tài trợ chính trị
+[^19]: [Nền tảng tra cứu công khai quyên góp chính trị của Viện Giám sát](https://ardata.cy.gov.tw/) — Nền tảng tiết lộ pháp định về quyên góp chính trị của ứng cử viên
 
-[^20]: [Dự án gợi ý bầu chọn của cộng đồng mã nguồn mở g0v](https://github.com/g0v/councilor-voter-guide) — Dự án mã nguồn mở gợi ý bầu chọn của g0v
+[^20]: [g0v councilor-voter-guide](https://github.com/g0v/councilor-voter-guide) — Dự án mã nguồn mở hướng dẫn bỏ phiếu của g0v
 
-[^21]: [Trung tâm xác minh sự thật của Đài Loan](https://tfc-taiwan.org.tw/) — Tổ chức xác minh được chứng nhận IFCN
+[^21]: [Trung tâm Kiểm chứng sự thật Đài Loan](https://tfc-taiwan.org.tw/) — Tổ chức kiểm chứng được IFCN công nhận
 
-[^22]: [Cofacts đây có phải là sự thật không](https://cofacts.tw/) — Chatbot LINE của g0v xác minh bằng cộng đồng
+[^22]: [Cofacts Thật hay Giả](https://cofacts.tw/) — Kiểm chứng thuê ngoài đám đông của g0v + chatbot LINE
 
-[^23]: [DoubleThink Lab của Đài Loan](https://doublethinklab.org/) — Tổ chức nghiên cứu chiến tranh ảnh hưởng và thông tin sâu giả
+[^23]: [Phòng thí nghiệm Dân chủ Đài Loan DoubleThink Lab](https://doublethinklab.org/) — Tổ chức nghiên cứu chiến tranh nhận thức và ảnh hưởng nước ngoài
 
-[^24]: [Chuyên đề bầu cử của truyền hình công cộng PNN](https://pnn.pts.org.tw/) — Tập hợp các bài báo về bầu cử trên nền tảng truyền hình công cộng
+[^24]: [Chuyên đề bầu cử của PTS PNN](https://pnn.pts.org.tw/) — Tập hợp các báo cáo liên quan đến bầu cử trên nền tảng PNN của Đài Truyền hình Công cộng
 
-[^25]: [Trung tâm Bầu cử](https://web.cec.gov.tw/) — Giờ bắt đầu đến kết thúc bầu cử được ghi trong tuyên bố bầu cử ngày 20 tháng 8; phong tục bầu cử địa phương là từ sáng 8h đến chiều 4h
+[^25]: [Ủy ban Bầu cử Trung ương](https://web.cec.gov.tw/) — Thời gian bắt đầu và kết thúc bỏ phiếu được ghi trong công báo bầu cử phát hành ngày 20-08-2026; theo lệ các kỳ bầu cử địa phương trước đây thường từ 8 giờ sáng đến 4 giờ chiều
 
-[^26]: [Tòa án Kiểm sát Hà Nội thiết lập Trung tâm xử lý thông tin sâu giả nghiêm trọng toàn quốc](https://udn.com/news/story/7321/9547729) — Báo Thông tấn 2026-06-05: Nhóm điều tra chuyên trách, thiết lập cửa sổ hợp tác xác minh và truy xuất nguồn gốc với Cơ quan điều tra và Cơ quan Tội phạp
+[^26]: [Viện Kiểm sát Bắc thành lập Trung tâm xử lý tin giả tạo sâu quy mô quốc gia](https://udn.com/news/story/7321/9547729) — Báo Liên hợp 05-06-2026: Thành lập nhóm kiểm sát viên chuyên trách, thiết lập cửa口 định và truy nguồn deepfake cùng Cục Điều tra và Cục Hình sự
 
-[^27]: [Tòa án Kiểm sát Tây Ninh khám phá vụ án đầu tiên về cờ bạc bầu cử bằng tiền tệ điện tử từ nước ngoài](https://udn.com/news/story/7321/9552434) — Báo Thông tấn 2026-06-08: Người dùng trên nền tảng Polymarket cược vào "kết quả bầu cử địa phương Đài Loan năm 2026", bốn người thống nhất bị giữ và được giảm nhẹ hình phạt
+[^27]: [Viện Kiểm sát địa phương Taoyên kết thúc điều tra vụ cờ bạc bầu cử tiền ảo nước ngoài đầu tiên](https://udn.com/news/story/7321/9552434) — Báo Liên hợp 08-06-2026: Polymarket mở bàn cược 'Bầu cử địa phương Đài Loan 2026', cược bằng stablecoin, 4 người được hoãn truy tố
 
-[^28]: [Tòa án Kiểm sát Hà Nội đã nhận được 37 vụ vi phạm luật bầu cử](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Báo Tự do 2026-06-30: Khám phá 7 vụ, và công bố video giảm thiểu bầu cử
+[^28]: [Viện Kiểm sát Bắc đã tiếp nhận 37 vụ tin tức phiến 선거](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Báo Tự do 30-06-2026: Kết thúc điều tra 7 vụ, và phát hành video tuyên truyền chống mua phiếu tập trung vào tin giả
 
-[^29]: [Sự kiện làm sạch nội dung giả "Cảnh báo quốc gia" được phân tích là bố trí tiền chế cho chiến tranh nhận thức bầu cử 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — Công nghiệp Thông tin 2026-06-20: 383 bài đăng, 163 tài khoản riêng lẻ, trong vòng 5 phút có 34 bài đăng, xác định do tập đoàn nội dung ở tỉnh Hà Bắc, Trung Quốc thực hiện, và dự báo là để chuẩn bị cho chiến tranh nhận thức trước bầu cử địa phương 2026
+[^29]: [Sự kiện tràn lan tin nhanh giả: Chuyên gia an ninh mạng nhận định là bố cục chiến tranh nhận thức cho bầu cử 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — Thông tấn xã Trung ương 20-06-2026: 383 bài đăng, 163 trang fans, dày đặc nhất 5 phút 34 bài, quy nguyên cho tập đoàn trang trại nội dung Hà Bắc Trung Quốc; 'bố cục trước cho bầu cử' là nhận định chứ không phải kết luận
 
-[^30]: [Mạng lưới Trung Quốc khởi động hàng trăm tài khoản "bạn đồng" giả](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard 2026-06-25: 294 tài khoản "bạn đồng" giả, 118 mẫu số trùng khớp với mạng lưới tấn công Đảng Dân chủ Đài Loan tháng 2, và được dự báo sẽ chuyển sang hoạt động chính trị trước khi bầu cử
+[^30]: [Mạng lưới Trung Quốc tung ra hàng trăm tài khoản hẹn hò giả](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard 25-06-2026: 294 tài khoản hẹn hò giả, 118 mẫu đặt tên giống với cuộc tấn công mạng lưới Dân tiến đảng tháng 2; chuyển sang thao túng chính trị trước bầu cử theo nhận định của cơ quan
 
-[^31]: [Xác minh tin đồn "phiếu bầu thiếu" và "tỷ lệ bầu cử 130%" từ bầu cử địa phương Hàn Quốc](https://www.mygopen.com/2026/06/election.html) — MyGoPen 2026-06: Tin đồn về việc thiếu phiếu và tỷ lệ bầu cử 130% từ bầu cử địa phương Hàn Quốc năm 2026 đã được di chuyển sang nền tảng xã hội Đài Loan, và câu chuyện "không tin vào quy trình bầu cử" có dấu ấn sao chép quốc gia
+[^31]: [Kiểm chứng tin đồn 'thiếu phiếu bầu' tại bầu cử địa phương Hàn Quốc](https://www.mygopen.com/2026/06/election.html) — MyGoPen 06/2026: Kẻo luring chuyện gian lận bầu cử Hàn Quốc ngày 3/6 được cấy ghép vào cộng đồng Taiwan, tổ chức kiểm chứng đã bác bỏ
 
-[^32]: [Báo cáo về việc đề cử chung của Đảng Quốc Gia và Đảng Dân Chủ Nhân Dân tại Tây Ninh](https://news.pts.org.tw/article/802486) — Báo công 2026-04-07: Lần đầu tiên sau thỏa thuận hợp tác, khảo sát tích hợp tạo ra người đề cử chung đầu tiên trên toàn quốc do người Đảng Dân Chủ Nhân Dân chọn; Bắc Ninh (4/28), Hạ Sơn (5/04) hai bài khác có báo cáo khác nhau từ Công nghiệp Thông tin và Báo công
+[^32]: [Kết quả dân điều Gia Nghĩa Lam-Trắng công bố, tạo ra trường hợp chung cử đầu tiên cả nước](https://news.pts.org.tw/article/802486) — PTS 07-04-2026: Cuộc dân điều tổng hợp đầu tiên sau thỏa thuận; hai cuộc tại Tân Bắc (28/4) và Yilan (04/5) xem báo cáo của CNA và PTS
 
-[^33]: [Đảng Quốc Gia thông báo trao đổi với người không thuộc đảng đề cử tại Tây Ninh](https://www.chinatimes.com/realtimenews/20260526003976-260407) — Báo Trung Hoa 2026-05-26: Lần đầu tiên tại cấp thị trưởng tỉnh cho phép trao đổi với người không thuộc đảng, mở rộng thỏa thuận thành "liên minh hợp tác ngoại lực"
+[^33]: [Quốc dân đảng tuyên bố Gia Nghĩa nhường vị cho ứng viên vô đảng phái](https://www.chinatimes.com/realtimenews/20260526003976-260407) — Trung Quốc Thời báo 26-05-2026: Cấp huyện trưởng nhường vị cho vô đảng phái lần đầu tiên, mở rộng 'Đại liên minh trong 야'
 
-[^34]: [Sửa đổi Điều 23 của Luật tranh luận công cộng, "gắn kết với bầu cử" trở lại](https://news.pts.org.tw/article/782387) — Báo công 2025-11-21: Các vụ tranh luận công cộng được công bố sẽ bầu chọn cùng ngày nếu diễn ra trong vòng 3 đến 6 tháng; Tổng thống 2025-12-03 công bố
+[^34]: [Điều chỉnh Luật Trưng cầu dân ý đọc ba lần thông qua, 'trưng cầu dân ý gắn với đại tuyển cử' trở lại](https://news.pts.org.tw/article/782387) — PTS 21-11-2025: Các án trưng cầu dân ý được công bố thành lập sẽ tổ chức cùng ngày với bầu cử toàn quốc trong 3-6 tháng; Tổng thống công bố ngày 03-12-2025
 
-[^35]: [Tranh luận công cộng trừ án tử sát bị từ chối, ít nhất đến tháng 8 mới có thể gắn kết với bầu cử](https://www.cna.com.tw/news/aipl/202606260163.aspx) — Công nghiệp Thông tin 2026-06-26: Bối cảnh bao gồm việc Tranh luận công cộng trừ án tử sát được Quốc hội phê duyệt hai lần năm 2025 nhưng bị Trung tâm Bầu cử xác định không phù hợp với Luật tranh luận công cộng và không thể thực hiện
+[^35]: [Trưng cầu dân ý chống bãi bỏ tử hình chuyển thẳng đọc lần hai, phải thông qua trước tháng 8 mới gắn được đại tuyển cử](https://www.cna.com.tw/news/aipl/202606260163.aspx) — CNA 26-06-2026: Phần bối cảnh nhắc đến tiền lệ trưng cầu dân ý chống bãi bỏ tử hình tháng 5/2025 sau khi qua Hội nghị chủ tịch viện nhưng bị Ủy ban bầu cử trung ương xác định không符合 Luật Trưng cầu dân ý而難以辦理
 
-[^36]: [Hội đồng dân chủ tổ chức hội thảo công khai về Luật bầu chọn không nhất thiết phải dựa vào địa chỉ hộ khẩu, Trung tâm Bầu cử ước tính 2026 có 8.896 loại phiếu bầu chọn khác nhau](https://www.cna.com.tw/news/aipl/202601260228.aspx) — Công nghiệp Thông tin 2026-01-26: Phiên bản chung của Luật bầu chọn không nhất thiết phải dựa vào địa chỉ hộ khẩu vẫn chưa được phê duyệt ba lần; các điều khoản về người dân tộc nguyên thành không bị giới hạn bởi địa chỉ hộ khẩu đã được sửa đổi ba lần vào ngày 26 tháng 12 năm 2025, được công bố vào ngày 21 tháng 1 năm 2026（Điều 57, 70-71, 73 của Luật bầu cử và tranh luận công cộng được sửa đổi）
+[^36]: [Hội thảo Luật bỏ phiếu không tại籍: Ủy ban bầu cử trung ương ước tính 2026 có 8.896 loại phiếu bầu](https://www.cna.com.tw/news/aipl/202601260228.aspx) — CNA 26-01-2026: Phiên bản chung của Luật bỏ phiếu không tại籍 chưa đọc ba lần; điều khoản người bản địa không bị giới hạn bởi địa phương hộ khẩu đã đọc ba lần ngày 26-12-2025, công bố ngày 21-01-2026 (Luật Bầu cử và Bãi nhiệm điều 57, 70-71, 73 sửa đổi)
 
-[^37]: [Quốc hội sửa đổi Điều 26 của Luật bầu cử và tranh luận công cộng, người có hạn chế hình phạt hoặc được giảm nhẹ hình phạt có thể đề cử](https://udn.com/news/story/6656/9562278) — Báo Thông tấn 2026-06-12: Các báo chí gọi đây là "điều khoản của Kỹ Hồng An", và bắt đầu hiệu lực vào ngày 1 tháng 7 năm 2026
+[^37]: [Viện lập pháp đọc ba lần sửa đổi Luật Bầu cử và Bãi nhiệm: Người bị treo án hoặc đổi sang lao động xã hội được ứng cử](https://udn.com/news/story/6656/9562278) — Hợp báo 12-06-2026: Truyền thông gọi là 'Điều khoản Cao Hồng An', Tổng thống công bố có hiệu lực ngày 01-07-2026
 
-[^38]: [Đảng Quốc Gia dự kiến 7/22 tại hội đồng dân chủ một lần thu thập các thành viên hiện hành](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — Trang web tin tức 壹蘋 2026-07-06: Cho đến đầu tháng 7, các kế hoạch không phải là sự thật cho các thành viên hiện hành; tiến trình đề cử của Dân chủ Đài Loan xem trong các thông báo của hội đồng dân chủ
+[^38]: [Quốc dân đảng dự kiến Hội nghị thường vụ trung ương ngày 22/7 một lần triệu tập 6 tỉnh/thành hiện tại cầm quyền](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — Nhật quả Tin tức 06-07-2026: Tính đến đầu tháng 7 vẫn là kế hoạch chứ chưa phải sự thực; tiến độ提名 của Dân tiến đảng xem các công bố của Hội nghị chủ tịch thường vụ
 
-[^39]: [Điều 53 của Luật công nhân bầu cử và tranh luận công cộng](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Cơ sở pháp luật quốc gia: Bất kỳ ai, bao gồm cả các phe pháp chính trị, từ ngày 10 ngày trước ngày bầu cử đến khi giờ kết thúc bầu cử, không được phép phát hành bất kỳ thông tin khảo sát nào bằng bất kỳ cách nào
+[^39]: [Điều 53 Luật Bầu cử và Bãi nhiệm công chức](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Cơ sở dữ liệu pháp quy toàn quốc: Từ 10 ngày trước ngày bầu cử đến khi kết thúc giờ bầu cử, đảng phái và bất kỳ ai không được công bố tư liệu dân điều theo bất kỳ hình thức nào
+
+[^40]: [Sơ đồ kết quả bầu cử chín hợp nhất 2026: Lục lật ngược Trúc Khấn, Trung Trung; Lam giữ Bắc Bắc Cơ Đào (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611295001.aspx) — Dân tiến đảng 10 tỉnh/thành, Quốc dân đảng 11 tỉnh/thành, vô đảng phái 1 tỉnh/thành; tỷ lệ phiếu toàn quốc Dân tiến đảng 48%, Quốc dân đảng 46.9%, tỷ lệ động viên 30.8% đối 30.1%; tỷ lệ bỏ phiếu thị trưởng trực thuộc trung ương 65.04%, huyện/thành thị trưởng 64.99%, Đài Bắc 72.14%; sáu đô thị Lam Lục mỗi bên 3 ghế; Trung Trung Hồ Tâm Thuần thắng khoảng 25.000 phiếu, Tân Bắc Lý Tứ Xuyên thắng khoảng 70.000 phiếu, Đào Viên Trương Thiện Chính liên nhiệm, Điện Nam Trần Đình Phi, Cao Hùng Lại Ruội Long; toàn quốc nghị sĩ Quốc dân đảng 344, Dân tiến đảng 309, Dân chúng đảng 34 (khóa trước 14), trấn/thị trấn trưởng vô đảng 99, Quốc dân đảng 66, Dân tiến đảng 33.
+
+[^41]: [Trưng cầu dân ý bãi bỏ 'Vườn nhà không hạt nhân' thông qua với 7.434.677 phiếu đồng ý (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290009.aspx) — Án trưng cầu dân ý tổ chức cùng lúc với chín hợp nhất 2026, thông qua với 7.434.677 phiếu đồng ý.
+
+[^42]: [8 vị ủy viên lập pháp khu vực trúng cử thành thị trưởng/huyện trưởng: Thiếu hụt phải bổ cử trong 3 tháng (CNA, 28-11-2026)](https://www.cna.com.tw/news/aipl/202611280240.aspx) — 8 vị ủy viên lập pháp khu vực trúng cử thành thị trưởng/huyện trưởng, theo pháp luật thiếu hụt phải hoàn thành bổ cử trong 3 tháng.
+
+[^43]: [Bản đồ mới sau chín hợp nhất: Lam 11, Lục 10, Vô đảng 1, Hoa Liên và Vân Lâm sẽ kiểm phiếu (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290011.aspx) — Bản đồ mới Lam 11, Lục 10, Vô đảng 1; huyện Hoa Liên và huyện Vân Lâm do chênh lệch quá nhỏ sẽ kiểm phiếu.
