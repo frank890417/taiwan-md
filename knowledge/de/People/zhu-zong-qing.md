@@ -1,16 +1,16 @@
 ---
-title: 'Chu Tsung-ching (朱宗慶)'
-description: 'Der Schlagzeuger, der aus dem Wiener Konservatorium zurückkehrte und über vier Jahrzehnte hinweg eine Nischenkunst in den taiwanischen Mainstream brachte; er gründete das erste professionelle Schlagzeugensemble Taiwans, etablierte ein umfassendes Bildungssystem und prägte die Gesellschaft durch Musik von der Kleinkindförderung bis zum Konzertsaal – als „Vater des Schlagzeugspiels in Taiwan“ mit dem Nationalen Kulturpreis ausgezeichnet.'
+title: 'Chou Tsun-nin'
+description: 'Ein Schlagzeuger, der vom Wiener Konservatorium zurückkehrte und 1986 das erste professionelle Schlagzeugensemble Taiwans gründete. 1991 etablierte er ein umfassendes Bildungssystem mit über 60 Lehrzentren in ganz Taiwan und bildete mehr als 200.000 Schüler aus. Das Ensemble ist in 35 Ländern weltweit aufgetreten und hat über 3.000 Auftritte absolviert. In den letzten vierzig Jahren hat er das Nischeninstrument Schlagzeug von den Rändern der Konzertsäle in den Mainstream geführt. Er war künstlerischer Leiter des National Theater & Concert Hall sowie Präsident der Taipei Arts University, erhielt im Jahr 2000 den Nationalen Kulturpreis und wird als „Vater des taiwanesischen Schlagzeugs“ bezeichnet.'
 date: 2026-03-21
 category: 'People'
 tags:
   [
-    'Personen',
-    'Chu Tsung-ching',
+    'Person',
+    'Chou Tsun-nin',
     'Musiker',
     'Schlagzeug',
     'Bildung',
-    'darstellende Kunst',
+    'Darstellende Kunst',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:43:12+08:00'
+translatedAt: '2026-12-02T12:19:00.990857+00:00'
 ---
 
 # Chu Tsung-ching (朱宗慶)

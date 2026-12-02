@@ -1,24 +1,24 @@
 ---
-title: 'Huang Shaoyong: Verzicht auf Biochemie, die Muttersprache mit Elektronik in ein Golden Melody Album verwandelt'
-description: 'Auf den Backstage-Bereich der 33. Golden Melody Awards im Jahr 2022 stach Huang Shaoyong nach dem Preis für beste Arrangements eine Trompete aus seiner Tasche. Der Produzent, Sohn von Huang Rong-chun (Präsident des Prüfungsausschusses) und Absolvent der Biochemie an NTU, der seit etwa 30 Jahren seine Promotion beendet hat, gründete Dark Paradise Records vor zehn Jahren und produzierte das Golden Melody Album „kinakaian Mütterliche Zunge“ für A-Bao im Jahr 2020. Seine Arbeit war immer dieselbe: einen Weg zum Mainstream für die kleinsten Stimmen zu ebnen.'
+title: 'Huang Shao-yong: Verzicht auf Biochemie-Doktorat, bringt Muttersprache mit elektronischer Musik zum Album des Jahres der Golden Melody Awards'
+description: "Bei den 33. Golden Melody Awards 2022 gewann er mit dem Amis-Elektro-Song „fu'is – Sternenlied“ den Preis für den besten Arrangement. Nach der Preisverleihung zog er eine Blockflöte aus der Tasche und spielte ein Duett mit Lu Guang-zhong, der im Publikum ebenfalls eine Blockflöte hervorholte. Der Sohn des Prüfungsyuans-Präsidenten Huang Rong-cun und Masterabsolvent der Biochemie der Nationalen Universität Taiwan brach Ende 20 / Anfang 30 sein Doktoratsstudium ab, um professioneller Musiker zu werden, gründete vor zehn Jahren das Label Pure Music und produzierte 2020 das Album des Jahres bei den Golden Melody Awards, „kinakaian – Muttersprache“ von A-Bao. Seine Arbeit verfolgt stets dasselbe Ziel: mit elektronischer Musik den marginalisierten Stimmen einen Weg in den Mainstream zu ebnen."
 date: 2026-04-20
 category: 'People'
 tags:
   [
     'Person',
-    'Huang Shaoyong',
+    'Huang Shao-yong',
     'Musikproduzent',
-    'elektronische Musik',
-    'Golden Melody Award',
-    'Goldene Stimme',
-    'Dark Paradise Records',
-    'Lin Madai',
+    'Elektronische Musik',
+    'Golden Melody Awards',
+    'Golden Indie Music Awards',
+    'Pure Music',
+    'Lin Ma-dai',
     'Oberka',
     'A-Bao',
-    'Wei Ru-hsuan',
+    'Wei Ru-xuan',
     'Xia Zi',
-    'indigene Sprachenmusik',
-    'unabhängige Musik',
+    'Musik in indigenen Sprachen',
+    'Indie-Musik',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/黃少雍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1eec88247d62dc4f'
+sourceCommitSha: '6e8928c624'
+sourceContentHash: 'sha256:f8714fa7aaa92375'
 sourceBodyHash: 'sha256:a256bcff3da876ac'
-translatedAt: '2026-09-11T07:09:36+08:00'
+translatedAt: '2026-12-02T11:29:03.003738+00:00'
 ---
 
 > **30 Sekunden Überblick:** Huang Shaoyong ist Gründer des taiwanesischen Independent-Labels Dark Paradise Records, Gewinner des Golden Melody Awards für beste Arrangements (33. Ausgabe, 2022) und Co-Produzent des Golden Melody Albums „kinakaian Mütterliche Zunge“ von A-Bao im Jahr 2020. Er ist der Sohn von Huang Rong-chun, einem Absolventen der Biochemie an NTU, der seine Promotion vor seinem Dreißigsten beendete und zum professionellen Musiker wechselte. Seine Kompositionsphilosophie ist eine kontraintuitive These: elektronische Musik ist kein Werkzeug zur Massenvermarktung, sondern eine Sprache, die den Mainstream für die kleinsten Stimmen öffnet. Von Amis zu Paiwan, von Japanisch bis Taiwanesisch – er übersetzt diese Sprachen, die von der chinesischen Popmusikindustrie als „nicht kommerziell“ abgetan werden, in Klänge, die einen Albumpreis gewinnen können.

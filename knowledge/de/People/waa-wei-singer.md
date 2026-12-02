@@ -1,24 +1,24 @@
 ---
-title: 'Waa Wei: Von der „Wawa“-Sängerin von Sodagreen zu zweifacher Golden-Melody-Königin – zwanzig Jahre, in denen sie nur gehört werden wollte'
-description: '2003 Sängerin „Wawa“ von Sodagreen, 2006 nach Stimmbandverletzung Solokarriere als „Waa Wei“, 2020 und 2025 zweimal Golden Melody Award für die beste Mandarin-Sängerin. Vom viersprachigen Gedenksong „Bi Ge Suo Zai“ für Lu Kai-tong über den weiblichen Widerstand in der Kinderstimmen-Version von „Ophelia“ bis zum Mut, der in „Pearl Punishment“ aus Schmerz erwächst – sie ging zwanzig Jahre lang einen der gegenintuitivsten Pfade des chinesischsprachigen Pop: die Stimme berühmter machen als das Gesicht, die Werke länger leben lassen als die Person.'
+title: 'Waa Wei: Von der Sängerin von Sodagreen bis zur zweifachen Golden-Song-Award-Gewinnerin – zwanzig Jahre, in denen sie nur gehört werden wollte'
+description: 'Von der Sängerin „Wawa“ der Band Sodagreen bis hin zu zwei Auszeichnungen als beste Mandarin-Sängerin: Diese in Taitung geborene und von einer Hakka-Großmutter in Hualien großgezogene Künstlerin startete nach einer Stimmbandverletzung im Jahr 2006 unter dem Namen Waa Wei ihre Solokarriere. Mit dem Song „That Place“ im Jahr 2019 gedachte sie ihre verstorbene Freundin Lulu in vier Sprachen – Taiwanesisch, Mandarin, Englisch und Kantonesisch. 2020 gewann sie ihren ersten Golden Song Award für das Album „Hiding Does Not Mean Forgetting“. Ende 2024 veröffentlichte sie „Pearl Punishment“, das die Metapher der Entstehung einer Perle durch Schmerz nutzt, und sicherte sich 2025 erneut den Preis als beste Mandarin-Sängerin bei der 36. Golden Song Awards. In zwanzig Jahren hat sie einen Weg beschritten, auf dem ihre Stimme bekannter ist als ihr Gesicht und ihre Werke länger leben als ihre öffentliche Persona.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'Person',
+    'Personen',
     'Waa Wei',
     'Waa Wei',
     'Sodagreen',
     'Sängerin',
-    'Golden Melody Award',
+    'Golden Song Awards',
     'Beste Mandarin-Sängerin',
-    'Independent-Musik',
+    'Independent Music',
     'Hakka',
     'Taitung',
     'Hualien',
     'Chen Chien-chi',
     'Cheer Chen',
-    'Lu Kai-tong',
+    'Lulu',
     'Simple Life Festival',
     'Pearl Punishment',
     'Ophelia',
@@ -31,10 +31,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/魏如萱.md'
 readingTime: 22
 translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc8'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-09-12T09:12:49+08:00'
+translatedAt: '2026-12-02T12:34:05.627746+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Waa Wei ist die taiwanesische Sängerin, die 2020 und 2025 zweimal den Golden Melody Award für die beste Mandarin-Sängerin gewann. Von der Sängerin „Wawa“ von Sodagreens „C'est La Vie“ 2003, über die Solokarriere als „Waa Wei“ 2007, das viersprachige Gedenklied „Bi Ge Suo Zai“ 2019 für Lu Kai-tong, bis zu „Pearl Punishment“ 2024, das die Perlenbildung im Leid zum Albumkern macht – sie ging zwanzig Jahre lang einen Pfad, den im chinesischsprachigen Pop kaum jemand geht: die Stimme berühmter machen als das Gesicht, die Werke länger leben lassen als die Person. Jener Satz auf der Bühne der 36. Golden Melody Awards 2025 – „Es gibt einen Mut und eine Zärtlichkeit, die aus dem Schmerz herauswachsen“ – ist die Kompression ihrer zwanzigjährigen Arbeit in einen Satz.

@@ -1,24 +1,25 @@
 ---
-title: 'Rainie Yang: Vom Wetter-Mädchen zu „Ambiguous 2025“ – die Autorin, die sich selbst definiert'
-description: 'Am 9. September 2025, zum 20-jährigen Jubiläum von Rainie Yangs Durchbruch mit „Ambiguous“, veröffentlicht sie eine von ihr selbst produzierte Neuauflage. Eine 25-jährige Karriere, in der sie immer wieder mit „wer ich bin“ verhandelte – bis sie die Produktionszeile selbst in Besitz nahm.'
+title: 'Rainie Yang: Vom Wetter-Idol „Rainie“ zur Produzentin ihrer eigenen „Ambiguity 2025“'
+description: 'Von „Rainie“ aus der BMG-Virtual-Girlgroup 4 in Love bis hin zur Rolle als Produzentin ihres eigenen Albums – die 1984 in Taipeh geborene Sängerin debütierte im Alter von 16 Jahren. Im Jahr 2005 wurde sie mit der Serie „The Devil Beside You“ und dem Song „Ambiguity“ im chinesischsprachigen Raum berühmt; ihre Alben verkauften sich in Asien millionenfach. 2010 gewann sie für „Hi My Sweetheart“ den 45. Golden Bell Award als beste Hauptdarstellerin in einer Fernsehserie. 2012 trat sie im Hung Hom Stadium auf und sang „Take Me Away“, während sie drei Meter über der Bühne hing. 2019 beteiligte sie sich mit dem Album „Delete·Pick Up“ erstmals vollständig als Produzentin am Werk. Am 9. September 2025, zum 20. Jahrestag von „Ambiguity“, veröffentlicht sie am selben Tag ihr Eigenprojekt „Ambiguity 2025 Version“ – ein Prozess, bei dem sie sich in 25 Jahren Stück für Stück die Selbstbestimmung zurückerobert hat, die zuvor von anderen definiert wurde.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'Person',
+    'Personen',
+    'Rainie Yang',
     'Rainie Yang',
     '4 in Love',
-    'Ambiguous',
-    'Dämon in meiner Nähe',
-    'Meeresstrand-Herz',
-    'Tee',
-    'Goldglöckchen-Preis',
-    'Lee Jeng-hao',
-    'taiwanesische Popmusik',
-    'Idol-Serie',
+    'Ambiguity',
+    'The Devil Beside You',
+    'Hi My Sweetheart',
+    'Tu Mi',
+    'Golden Bell Awards',
+    'Li Ronghao',
+    'Mandopop',
+    'Idol-Drama',
     'Sängerin',
-    'Die stärksten Schwestern',
-    'Für immer verbunden',
+    'Sisters Who Make Waves',
+    'Wei Ai Qi Cheng',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -28,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/楊丞琳.md'
 readingTime: 22
 translatedFrom: 'People/楊丞琳.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
 sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: '2026-09-11T07:09:36+08:00'
+translatedAt: '2026-12-02T12:36:57.422457+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Rainie Yang, geb. 4. Juni 1984 in Taipeh. Vater geschäftlich gescheitert, 900.000 NT$ Schulden; Mutter drei Jobs. 2000, 16, trat sie der BMG-Virtual-Girlgroup 4 in Love bei, 2002 ausgelöst. 2005: „Dämon in meiner Nähe“ + [„Ambiguous“](https://www.youtube.com/watch?v=mebzXfWi87E) macht sie berühmt, Album verkauft über eine Million, IFPI-Platin. 2010: „Meeresstrand-Herz“ bringt ihr den 45. Goldglöckchen-Preis für beste Hauptdarstellerin – ihren einzigen wichtigen Preis. 2010: Die Jubiläums-CD2 von „Rainie & Love…? Regen und Liebe“ enthält japanische Singles – ihr erster Versuch, taiwanesische Musik ins Japanische zu übersetzen. 2012: Erster Auftritt in Hongkong Rotendamm, drei Konzerte, sie singt [„Bring Me Away“](https://www.youtube.com/watch?v=KOLDiXnQC7Q) in 3 Metern Höhe – mikrovaskuläre Blutungen am ganzen Gesicht, neun Jahre lang unbehandelt. 2016: Rolle in „Tee“ als A/B-Parallele, nominiert für 52. Goldglöckchen ohne Gewinn. 2019: Okinawa-Fest, Heifei-Registrierung, November: „Löschen & Wiederholen“ – erste komplette Produktionsbeteiligung. 2021: „Die stärksten Schwestern“ Staffel 2, X-SISTER, dritter Platz, 1,9 Mio. Stimmen. 2025, 9. September: Zum 20-Jahrestag der Originalversion veröffentlicht sie „Ambiguous 2025 Version“ selbständig. Eine 25-jährige Geschichte – ein Verhandlungsraum, in dem jede Bühne, jedes Album, jeder Auftritt ein Verhandlung über „wer ich bin“ war.

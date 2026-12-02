@@ -1,15 +1,15 @@
 ---
-title: 'Kjell N. Lindgren: Vom Geburtsort Taipeh zur Erdumlaufbahn – Der taiwanesische Arzt, der im All eine Pfeife blies'
-description: 'Kjell N. Lindgren, 1973 in Taipeh geboren, ist der erste taiwanesische Astronaut der NASA. Nach dem Abschluss der Militärakademie und einem falschen Asthma-Diagnose, die ihn vom Flugdienst ausschloss, widerlegte er die Diagnose nach elf Jahren erneut und wurde unter 3.565 Bewerbern als einer der neun Astronauten der 20. NASA-Klasse ausgewählt. Er verbrachte insgesamt 312 Tage in der Erdumlaufbahn. Im April 2026 kehrte er mit „Freedom 250“ nach Taiwan zurück und erklärte am Präsidentenpalast: „Meine Karriere als NASA-Astronaut begann in Taiwan.“'
+title: 'Chihaya Lim: Von der Geburt in Taipeh bis in den erdnahen Orbit – die taiwanesischstämmige Ärztin, die im Weltraum Dudelsack spielte'
+description: 'Die erste in Taiwan geborene NASA-Astronautin Chihaya Lim wurde 1973 in Taipeh geboren; ihr Vater war US-Air-Force-Offizier auf der Luftwaffenbasis Chung Shan. Nach ihrem Abschluss an der Air Force Academy begann sie die Pilotenausbildung, doch eine Fehldiagnose von Asthma beendete ihre Karriere als Pilotin. Elf Jahre später wurde die Diagnose durch eine erneute Untersuchung widerlegt. Im Jahr 2009 wurde sie aus 3.565 Bewerbern als eine von neun Astronauten für die 20. Astronautengruppe ausgewählt. Sie verbrachte insgesamt 312 Tage im Orbit und spielte an Bord Dudelsack, um einen Trainer zu ehren. Bei ihrer Rückkehr nach Taiwan im April 2026 sagte sie im Präsidialamt: „Meine Karriere als NASA-Astronautin begann in Taiwan.“'
 date: 2026-04-24
 category: 'People'
 tags:
   [
     'Weltraumforschung',
     'NASA',
-    'Taiwanesische Persönlichkeit',
+    'Personen taiwanesischer Abstammung',
     'Medizin',
-    'Einwanderungsgeschichte',
+    'Migrationsgeschichte',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
@@ -23,17 +23,21 @@ imageLicense: 'Public domain (NASA)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
 readingTime: 14
 sporeLinks:
-  [
-    "{'id': 49, 'platform': 'threads', 'date': '2026-04-28', 'url': 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'}",
-    "{'id': 50, 'platform': 'x', 'date': '2026-04-28', 'url': 'https://x.com/taiwandotmd/status/2049079839244828881'}",
-  ]
+  - id: 49
+    platform: 'threads'
+    date: '2026-04-28'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'
+  - id: 50
+    platform: 'x'
+    date: '2026-04-28'
+    url: 'https://x.com/taiwandotmd/status/2049079839244828881'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-09-12T05:35:16.130091+00:00'
+translatedAt: '2026-12-02T12:23:30.314979+00:00'
 ---
 
 **30-Sekunden-Überblick:** Lindgren (Kjell N. Lindgren) wurde 1973 in Taipeh geboren, sein Vater war ein US-Air-Force-Offizier im Stellvertretenden Stab Ching Chuan Kang in Taipeh, seine Mutter Zhang Chunqin stammt aus Wuhan und zog als Kind mit der Regierung nach Taiwan. Er verließ Taiwan im Alter von zweieinhalb Jahren und verbrachte seine Kindheit in England und Virginia. Nach dem Abschluss der Luftwaffenakademie und dem Beginn der Flugtraining wurde er aufgrund eines fehlerhaften Asthma-Diagnosen von der Flugbahn ausgeschlossen (medically discharged from the Air Force). Lindgren beschreibt diese Zeit später als „dream obliterated“[^32]. Er wandte sich der Medizin zu, erlangte 2002 einen Doktortitel in Medizin an der Universität von Colorado und arbeitete anschließend im Luftfahrtmedizinbereich. 2007 trat er in die NASA ein als Flugmediziner, 2008 absolvierte er die Ausbildung zum Facharzt für Luftfahrtmedizin[^3]. 2009 wurde er bei 3.565 Bewerbern als 20. Kandidatenklasse ausgewählt. Er kommandierte die SpaceX Crew-4-Mission „Freedom“ und verbrachte insgesamt 312 Tage, 5 Stunden und 11 Minuten im All. Bei einem Besuch in Taiwan im April 2026 sagte er: „Meine NASA-Karriere begann in Taiwan.“
