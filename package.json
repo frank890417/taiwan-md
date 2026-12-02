@@ -43,6 +43,7 @@
     "test:heading-id": "node --experimental-strip-types --test tests/article-heading-id.test.mjs",
     "test:anchors": "node --experimental-strip-types --test tests/article-anchor-integrity.test.mjs",
     "test:footnote": "node --experimental-strip-types --test tests/article-footnote.test.mjs",
+    "test:map": "node --experimental-strip-types --test tests/article-map.test.mjs",
     "test:terminology-wording": "node --experimental-strip-types --test tests/terminology-wording.test.mjs",
     "postbuild": "node scripts/core/emit-sitemap-alias.mjs && node scripts/tools/check-url-contract.mjs --strict",
     "postbuild:smoke": "node scripts/core/post-build-check.mjs",
