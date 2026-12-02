@@ -1,6 +1,6 @@
 ---
-title: 'Chia Yung-chieh: Das taiwanesische Experiment, Prominenten-Sozialkapital immer wieder in öffentliche Mobilisierungskraft umzuwandeln'
-description: 'Vom Debüt 2000 im CTS-20-Uhr-Drama über die Beschaffung von 252 HFNC-Geräten für Frontspitäler durch eine 68,04-Millionen-Spendenaktion binnen zwei Tagen 2021, bis zur Übernahme des Vorsitzes von Taipei 101 als sechste Vorsitzende 2024 und der weltweiten Live-Übertragung von Alex Honnolds Free-Solo-Besteigung des 508 Meter hohen Taipei 101 am 25. Januar 2026 – Chia Yung-chieh geht einen in Taiwan beispiellosen Weg: Sie wandelt Prominenten-Sozialkapital immer wieder grenzüberschreitend in öffentliche Mobilisierungskraft um, wobei jeder Schritt von entsprechendem Skeptizismus begleitet wird, den sie mit der nächsten, noch größeren Mobilisierung beantwortet.'
+title: 'Chia Yung-chieh: Ein taiwanisches Experiment, das das soziale Kapital von Prominenten immer wieder in öffentliche Mobilisierungskraft umwandelt'
+description: 'Von ihrem Debüt als Varieté-Moderatorin in der Prime-Time von CTS im Jahr 2000 hat sie einen Weg eingeschlagen, für den es in Taiwan kein Vorbild gibt: das soziale Kapital eines Stars immer wieder in öffentliche Mobilisierungskraft einzulösen. Im Jahr 2021 sammelte sie innerhalb von zwei Tagen NT$68,04 Millionen und sicherte den Krankenhäusern an der Front 252 HFNC-Geräte; 2024 wurde sie zur sechsten Vorsitzenden des Taipei 101 ernannt; am 25. Januar 2026 wird sie die weltweite Live-Übertragung von Alex Honnolds Free Solo-Klettertour auf den 508 Meter hohen Taipei 101 ermöglichen. Jeder Schritt ist mit ebenso großen Zweifeln verbunden, doch ihre Antwort ist stets eine noch größere Mobilisierung – ein Kreislauf, der nun schon seit sechsundzwanzig Jahren besteht.'
 date: 2026-05-02
 category: 'People'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Chia Yung-chieh',
     'Taipei 101',
     'HFNC',
-    'Staatsbeteiligungs-Governance',
-    'Taiwanesische Frauen',
-    'Cross-Sector',
+    'Public Governance',
+    'Taiwanische Frauen',
+    'Interdisziplinär',
     'Öffentliche Mobilisierung',
     'Alex Honnold',
   ]
@@ -32,10 +32,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/賈永婕.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:a92f6a6b22257ffa'
 sourceBodyHash: 'sha256:3a5ef98d636f1bfa'
-translatedAt: '2026-09-23T00:56:39.199233+00:00'
+translatedAt: '2026-12-02T16:48:16.560017+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die meisten Menschen kennen nur eine ihrer Rollen: die Unterhaltungsmoderatorin der 2000er, die zivilgesellschaftliche Mobilisatorin, die 2021 in zwei Tagen 68,04 Millionen NT$ aufbrachte, um Frontspitäler mit HFNC-Geräten zu versorgen, oder die staatliche Governance-Beauftragte, die 2024 als sechste Vorsitzende von Taipei 101 antrat. Erst im Zusammenhang offenbart sich ein in Taiwan beispielloser Werdegang: Sie setzte „Prominenten-Sozialkapital“ immer wieder in „öffentliche Mobilisierungskraft“ um und tauschte diese wiederum gegen „Posten in der staatlichen Unternehmensführung“ ein. Jeder Schritt ging mit gleichstarker Kritik einher (‚Mutter der Körperspendehaut‘, Missbrauch öffentlicher Ämter, unrechtmäßige Entlassungen, Oberflächlichkeit und Eitelkeit, ein Ausstellungsrundgang wie in einer Aufbahrungshalle), ihre Antwort war stets die nächste, noch größere Mobilisierung. Von der CTS-Primetime-Show 2000 bis zum 25. Januar 2026, als Alex Honnold das Taipei 101 im Free-Solo-Stil 508 Meter hoch freihändig bestieg und dies weltweit live übertragen wurde, dauert dieser Zyklus bereits sechsundzwanzig Jahre an.
