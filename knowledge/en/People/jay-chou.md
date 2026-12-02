@@ -1,6 +1,6 @@
 ---
 title: 'Jay Chou'
-description: 'A shy young man playing the piano on a talent show, his debut album rewrote the history of Mandopop. Through his original musical style, he proved to the music industry that songwriting could be commercially successful. With multiple albums, he demonstrated that Mandopop can maintain its Eastern identity while conquering the global stage. From a young creator whose manuscripts were repeatedly rejected, he has become a true musical revolutionary who disrupted the entire industry.'
+description: 'A shy pianist who once accompanied high school classmates on a TV talent show in 1997, his songs were repeatedly rejected by stars like Andy Lau and A-Mei. It wasn''t until the release of his debut album "Jay" in 2000 that he rewrote the history of Mandopop. He pioneered the Chinese-style pop genre, accumulated 15 Golden Melody Awards, transitioned from an artist to a record label boss, and crossed over into film directing. In 2022, his album "Greatest Works of Art" became an IFPI-certified global top-selling album—the first Mandopop album to reach the top of this list—proving that originality can be commercially successful.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Jay Chou',
     'Mandopop',
     'Singer',
-    'Songwriting',
+    'Composition',
     'R&B',
-    'Zhongguofeng',
+    'Chinese Style',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -194,10 +194,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:42:28.347366+00:00'
+translatedAt: '2026-12-02T14:20:07.571209+00:00'
 ---
 
 # Jay Chou

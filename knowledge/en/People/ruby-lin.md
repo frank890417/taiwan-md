@@ -1,15 +1,15 @@
 ---
-title: 'Ruby Lin: From the Face of Ziwei to the Calculator of a Producer'
-description: 'In 1998, *My Fair Princess* made Ruby Lin the face of Ziwei; in 2009, she established her own studio; in 2015, she won the Golden Bell Award for Drama Program with *16 Summer Days*; and in 2021, she brought the Tiaotong of Lin Sen North Road to Netflix with a NT$250 million budget. Her journey from New York acting classes and a Shih Hsin University master’s degree back to the set reveals that her true transformation was not leaving the camera, but beginning to bear responsibility for every frame and every person in a production.'
+title: "Ruby Lin: From the Face of Ziwei to a Producer's Strategic Mind"
+description: "An actress who entered the industry as an advertising model at 17 and signed with Qiong Yao at 20, she gained widespread recognition two years later as Ziwei in 'My Fair Princess.' However, she chose to pursue acting studies in New York to detach herself from established public perceptions. In 2009, she established her own studio and transitioned into producing; in 2015, she won a Golden Bell Award for Best Drama Series with '16 Summers.' In 2021, she invested NT$250 million to bring the 1988 Linsen North Road story to Netflix, allowing audiences in 190 countries and regions to witness the street stories of Taiwan."
 date: 2026-08-21
 category: 'People'
 tags:
   [
     'Ruby Lin',
-    'Taiwanese Drama',
+    'Taiwanese TV Dramas',
     'Producer',
     'Light the Night',
-    '16 Summer Days',
+    '16 Summers',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   whos_pushing_back: '文章保留製作成本、田調限制與女性角色再現等問題，避免把轉型寫成單純勵志故事。'
 curation: 'incubating'
 translatedFrom: 'People/林心如.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:c1b202e80c7e4a1d'
 sourceBodyHash: 'sha256:74473841bc53291c'
-translatedAt: '2026-09-11T03:48:47+08:00'
+translatedAt: '2026-12-02T14:30:29.746623+00:00'
 ---
 
 > **30-Second Overview:** Ruby Lin’s key turning point was not a title change from actor to producer, but her decision to take joint responsibility for the script, budget, cast, locations, and the entire team. From _16 Summer Days_ to _Light the Night_, she translated an actor’s sensitivity to characters into production judgment, ensuring a Taiwanese story first took hold on set before being seen by audiences in different places.

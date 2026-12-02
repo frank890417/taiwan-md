@@ -1,36 +1,38 @@
 ---
-title: 'Rainie Yang: From Weather-Girl Avatar to Self-Produced Ambiguous 2025'
-description: 'On September 9, 2025, on the exact 20th anniversary of the original release of "Ambiguous," Rainie Yang released a self-produced remake. This singer who debuted in 2000 with BMG virtual girl group 4 in Love, broke through in 2005 with "Ambiguous," hung upside down three meters above the Hong Kong Coliseum in 2012 until blood vessels burst across her face — spent twenty-five years negotiating on every stage who got to define her. Then she put her own name in the producer credit.'
+title: 'Rainie Yang: From the girl group member of 4 in Love to a self-produced artist with "Ambiguous 2025"'
+description: 'From being "Rainie" in BMG''s virtual girl group 4 in Love to becoming a producer for her own albums, this Taipei-born singer (born 1984) debuted at age 16. She rose to fame across the Mandopop world in 2005 with the drama "The Fierce Wife" and the hit song "Ambiguous," with album sales exceeding one million copies in Asia. In 2010, she won Best Actress at the 45th Golden Bell Awards for "Hi My Sweetheart." In 2012, she performed "Take Me Away" while suspended three meters above the stage at the Hong Kong Coliseum. In 2019, with the album "Delete · Pick Up," she first fully participated in an album as a producer. On September 9, 2025—the 20th anniversary of the original "Ambiguous"—she released her self-produced "Ambiguous 2025 Version," marking twenty-five years of reclaiming herself from being "defined by others."'
 date: 2026-04-18
+category: 'People'
 tags:
   [
     'People',
     'Rainie Yang',
+    'Rainie Yang',
     '4 in Love',
     'Ambiguous',
-    'Devil Beside You',
+    'The Fierce Wife',
     'Hi My Sweetheart',
-    'Thorn Birds',
+    'Tu Mi',
     'Golden Bell Awards',
     'Li Ronghao',
     'Mandopop',
-    'idol drama',
-    'singer',
+    'Idol Dramas',
+    'Female Singer',
     'Sisters Who Make Waves',
-    'Rainie in Love',
+    'For Love, Cheng',
   ]
-category: People
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
-readingTime: 22
 lastVerified: 2026-04-18
 lastHumanReview: true
+researchReport: 'reports/research/2026-04/楊丞琳.md'
+readingTime: 22
 translatedFrom: 'People/楊丞琳.md'
-sourceCommitSha: '4b6d28c5'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
 sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: '2026-04-30T22:50:13+08:00'
+translatedAt: '2026-12-02T13:47:23.696253+00:00'
 ---
 
 > **30-second overview:** Rainie Yang was born on June 4, 1984, in Taipei. Her father's failed business left a NT$9 million debt; her mother worked three jobs. At 16 she joined BMG virtual girl group 4 in Love, which disbanded two years later. In 2005, _Devil Beside You_ and ["Ambiguous"](https://www.youtube.com/watch?v=mebzXfWi87E) made her a Mandopop star — the album sold over one million copies across Asia and earned IFPI platinum. In 2010, _Hi My Sweetheart_ won her the 45th Golden Bell Award for Best Actress in a Drama Series (still her only major Golden Bell win). In 2010, the deluxe bonus disc of _Rainie & Love...? Rain Love_ was a Japan-only single, the first time she brought her music into a Japanese-language context. In 2012, at the Hong Kong Coliseum, she hung three meters upside down singing ["Take Me Away"](https://www.youtube.com/watch?v=KOLDiXnQC7Q) — the burst blood vessels that covered her face afterward stayed with her for nine years before she spoke about it. In 2016, she played the dual-timeline Zheng Ruwei in the PTS Plant Drama Project _Thorn Birds_, receiving a nomination but not winning at the 52nd Golden Bell Awards. In 2019, she received a proposal in Okinawa and registered the marriage in Hefei; that November, _Delete, Reset_ became the first album in which she participated as producer. In 2021, she appeared on _Sisters Who Make Waves_ Season 2, finishing third for the newly formed group X-SISTER with 1.9 million votes. On September 9, 2025, on the exact 20th anniversary of the original release of _Ambiguous_, she self-produced and released _Ambiguous: Rewoven_. This is a 25-year story. At its core: **every stage, every album, every cross-border performance was a negotiation over who got to define her**.
