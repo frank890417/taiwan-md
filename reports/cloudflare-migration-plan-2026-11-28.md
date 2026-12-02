@@ -200,4 +200,4 @@ GitHub Pages 預設幫忙做、Cloudflare 要自己確認的事，逐項拿預�
 
 **fork 的路徑跟原規劃不同了**：第五節風險表寫「GitHub Pages 路徑保留」、第 4 階段寫「fork 預設仍用 GitHub Pages」，這兩句從 11-29 起其實就已經不成立（GitHub Pages 只在排程時部署，而 fork 預設不跑排程），12-02 之後更是完全沒有。沒設 Cloudflare secrets 的 fork 現在每次 run 都是綠的，但什麼都沒部署出去。要不要替 fork 留一條 GitHub Pages 的路，留給哲宇決定。
 
-**帳號與網域層，沒有動**（要哲宇自己處理）：repo 的 Pages 設定還開著（來源 workflow、自訂網域 `taiwan.md`、強制 HTTPS）、`github-pages` environment 還在、`public/CNAME` 還在。目前 `frank890417.github.io/taiwan-md/` 會 301 到 `taiwan.md`。
+**帳號與網域層，沒有動**（要哲宇自己處理）：repo 的 Pages 設定還開著（來源 workflow、自訂網域 `taiwan.md`、強制 HTTPS）、`github-pages` environment 還在、`public/CNAME` 還在。目前 `frank890417.github.io/taiwan-md/` 會 301 到 `taiwan.md`。哲宇 12-02 決定：Pages 設定先留著不關。
