@@ -162,6 +162,7 @@ const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
     finishCard(root, {
       openHref: pageUrl,
       title: `${taiwanPrimary}（台灣說法）`,
+      selfQuery: `term=${encodeURIComponent(id)}`,
     });
   }
 

@@ -27,6 +27,7 @@ import { uiDir } from '../utils/topics/ui-dir';
 import { withBrand } from '../utils/pageTitle';
 import { absoluteUrl } from '../utils/tools/jsonld';
 import { EMBED_MESSAGE_TYPE } from '../utils/tools/embed';
+import { useEmbedT } from '../i18n/embed';
 
 export interface Props {
   /** 工具名稱，寫進 <title>。 */
@@ -49,6 +50,17 @@ const t = useTopicsT(lang);
 const ui = uiDir(lang);
 const dir = getLanguage(lang)?.dir ?? 'ltr';
 const canonicalUrl = absoluteUrl(canonical);
+// 「嵌入到你的網站」：在別人網站上看到這張卡／這個工具的人，也能一路嵌下去。
+// 工具內嵌板：/embed/?tool=<中文版內嵌板路徑>；內容小卡（dynamic）由殼頁在 client 端改成
+// ?p= / ?term= / ?stat=（runtime.ts finishCard）。
+const toolPath = Astro.url.pathname.replace(
+  /^\/[a-z]{2}(?:-[A-Z]{2})?\/(?=embed\/)/,
+  '/',
+);
+const selfEmbedHref = absoluteUrl(
+  dynamic ? '/embed/' : `/embed/?tool=${encodeURIComponent(toolPath)}`,
+);
+const selfEmbedLabel = useEmbedT(lang)('self.embed');
 ---
 
 <!doctype html>
@@ -101,6 +113,11 @@ const canonicalUrl = absoluteUrl(canonical);
           </p>
         )
       }
+      <p class="tf-embed-self">
+        <a data-embed-self href={selfEmbedHref} target="_blank" rel="noopener"
+          >⧉ {selfEmbedLabel}</a
+        >
+      </p>
       <p class="tf-embed-brand" dir={ui.dir} lang={ui.lang}>
         <a
           data-embed-open
@@ -174,7 +191,19 @@ const canonicalUrl = absoluteUrl(canonical);
     font-weight: 700;
   }
   .tf-embed-brand {
+    margin-inline-start: 0;
+  }
+  .tf-embed-self {
     margin-inline-start: auto;
+  }
+  .tf-embed-self a {
+    color: var(--color-ink-soft);
+    text-decoration: none;
+  }
+  .tf-embed-self a:hover,
+  .tf-embed-self a:focus-visible {
+    color: var(--color-accent);
+    text-decoration: underline;
   }
   .tf-embed-brand a {
     color: var(--color-ink);

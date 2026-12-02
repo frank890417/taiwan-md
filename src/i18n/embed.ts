@@ -3,7 +3,8 @@
  *
  * 能從既有模組拿的一律不在這裡重寫：閱讀分鐘（ui.ts article.sidebar.readingTimeTemplate）、
  * 查證狀態（latest.ts curation.*）、分類名（categoryConfig）、複製程式碼（topics.ts embed.*）。
- * 這裡只放小卡新出現的字。文章卡跟著文章語言走，所以 card.* 與 link.* 十三語齊；
+ * 這裡只放小卡新出現的字。文章卡與嵌入面板跟著文章語言走，所以 card.*、pop.*、self.embed、
+ * link.embedArticle 十三語齊；
  * 用語卡（詞庫只有中文）、數據卡（指標只有中英）與嵌入中心只寫 zh-TW／en。
  * 非中英的譯文是本 session 起草，待母語者校。
  *
@@ -15,6 +16,14 @@ const zh = {
   'card.notFound': '找不到這篇文章。它可能換了網址，或還沒有這個語言的版本。',
   'card.today': '今天的台灣',
   'link.embedArticle': '嵌入這篇',
+  'center.name': '嵌入中心',
+  'pop.title': '嵌入到你的網站',
+  'pop.preview': '預覽',
+  'pop.more': '更多樣式與選項 →',
+  'pop.close': '關閉',
+  'self.embed': '嵌入到你的網站',
+  'link.embedStat': '嵌入這個數字',
+  'link.embedTerm': '嵌入這個詞條',
   'term.eyebrow': '台灣說法',
   'term.china': '對岸常見',
   'term.hongkong': '香港',
@@ -30,7 +39,14 @@ const zh = {
 } as const;
 
 export type EmbedKey = keyof typeof zh;
-type CardKey = Extract<EmbedKey, `card.${string}` | 'link.embedArticle'>;
+type CardKey = Extract<
+  EmbedKey,
+  | `card.${string}`
+  | `pop.${string}`
+  | 'self.embed'
+  | 'center.name'
+  | 'link.embedArticle'
+>;
 
 const en: Record<EmbedKey, string> = {
   'card.readFull': 'Read the full article →',
@@ -38,6 +54,14 @@ const en: Record<EmbedKey, string> = {
     'Article not found. It may have moved, or it has no version in this language yet.',
   'card.today': 'Taiwan today',
   'link.embedArticle': 'Embed this article',
+  'center.name': 'Embed',
+  'pop.title': 'Embed on your site',
+  'pop.preview': 'Preview',
+  'pop.more': 'More styles and options →',
+  'pop.close': 'Close',
+  'self.embed': 'Embed on your site',
+  'link.embedStat': 'Embed this figure',
+  'link.embedTerm': 'Embed this term',
   'term.eyebrow': 'Said in Taiwan',
   'term.china': 'Common in China',
   'term.hongkong': 'Hong Kong',
@@ -60,6 +84,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       '記事が見つかりません。URLが変わったか、この言語版がまだありません。',
     'card.today': '今日の台湾',
     'link.embedArticle': 'この記事を埋め込む',
+    'center.name': '埋め込み',
+    'pop.title': 'サイトに埋め込む',
+    'pop.preview': 'プレビュー',
+    'pop.more': 'その他のスタイルと設定 →',
+    'pop.close': '閉じる',
+    'self.embed': 'サイトに埋め込む',
   },
   ko: {
     'card.readFull': '전문 읽기 →',
@@ -67,6 +97,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       '글을 찾을 수 없습니다. 주소가 바뀌었거나 아직 이 언어 버전이 없습니다.',
     'card.today': '오늘의 대만',
     'link.embedArticle': '이 글 임베드하기',
+    'center.name': '임베드',
+    'pop.title': '내 사이트에 임베드',
+    'pop.preview': '미리보기',
+    'pop.more': '더 많은 스타일과 옵션 →',
+    'pop.close': '닫기',
+    'self.embed': '내 사이트에 임베드',
   },
   es: {
     'card.readFull': 'Leer el artículo completo →',
@@ -74,6 +110,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'No encontramos este artículo. Puede que haya cambiado de dirección o que aún no exista en este idioma.',
     'card.today': 'Taiwán hoy',
     'link.embedArticle': 'Insertar este artículo',
+    'center.name': 'Insertar',
+    'pop.title': 'Insertar en tu sitio',
+    'pop.preview': 'Vista previa',
+    'pop.more': 'Más estilos y opciones →',
+    'pop.close': 'Cerrar',
+    'self.embed': 'Insertar en tu sitio',
   },
   fr: {
     'card.readFull': 'Lire l’article complet →',
@@ -81,6 +123,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Article introuvable. Il a peut-être changé d’adresse ou n’existe pas encore dans cette langue.',
     'card.today': 'Taïwan aujourd’hui',
     'link.embedArticle': 'Intégrer cet article',
+    'center.name': 'Intégrer',
+    'pop.title': 'Intégrer sur votre site',
+    'pop.preview': 'Aperçu',
+    'pop.more': 'Plus de styles et d’options →',
+    'pop.close': 'Fermer',
+    'self.embed': 'Intégrer sur votre site',
   },
   vi: {
     'card.readFull': 'Đọc toàn bài →',
@@ -88,6 +136,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Không tìm thấy bài viết. Có thể địa chỉ đã đổi hoặc chưa có bản ngôn ngữ này.',
     'card.today': 'Đài Loan hôm nay',
     'link.embedArticle': 'Nhúng bài viết này',
+    'center.name': 'Nhúng',
+    'pop.title': 'Nhúng vào trang của bạn',
+    'pop.preview': 'Xem trước',
+    'pop.more': 'Thêm kiểu và tùy chọn →',
+    'pop.close': 'Đóng',
+    'self.embed': 'Nhúng vào trang của bạn',
   },
   id: {
     'card.readFull': 'Baca artikel lengkap →',
@@ -95,6 +149,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Artikel tidak ditemukan. Alamatnya mungkin berubah, atau belum ada versi bahasa ini.',
     'card.today': 'Taiwan hari ini',
     'link.embedArticle': 'Sematkan artikel ini',
+    'center.name': 'Sematkan',
+    'pop.title': 'Sematkan di situs Anda',
+    'pop.preview': 'Pratinjau',
+    'pop.more': 'Gaya dan opsi lainnya →',
+    'pop.close': 'Tutup',
+    'self.embed': 'Sematkan di situs Anda',
   },
   pt: {
     'card.readFull': 'Ler o artigo completo →',
@@ -102,6 +162,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Artigo não encontrado. O endereço pode ter mudado ou ainda não há versão neste idioma.',
     'card.today': 'Taiwan hoje',
     'link.embedArticle': 'Incorporar este artigo',
+    'center.name': 'Incorporar',
+    'pop.title': 'Incorporar no seu site',
+    'pop.preview': 'Pré-visualização',
+    'pop.more': 'Mais estilos e opções →',
+    'pop.close': 'Fechar',
+    'self.embed': 'Incorporar no seu site',
   },
   hi: {
     'card.readFull': 'पूरा लेख पढ़ें →',
@@ -109,6 +175,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'लेख नहीं मिला। हो सकता है पता बदल गया हो, या इस भाषा में अभी संस्करण न हो।',
     'card.today': 'आज का ताइवान',
     'link.embedArticle': 'यह लेख एम्बेड करें',
+    'center.name': 'एम्बेड',
+    'pop.title': 'अपनी साइट पर एम्बेड करें',
+    'pop.preview': 'पूर्वावलोकन',
+    'pop.more': 'और शैलियाँ व विकल्प →',
+    'pop.close': 'बंद करें',
+    'self.embed': 'अपनी साइट पर एम्बेड करें',
   },
   ar: {
     'card.readFull': 'اقرأ المقال كاملًا ←',
@@ -116,6 +188,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'لم نعثر على هذا المقال. ربما تغيّر عنوانه أو لا توجد نسخة بهذه اللغة بعد.',
     'card.today': 'تايوان اليوم',
     'link.embedArticle': 'تضمين هذا المقال',
+    'center.name': 'التضمين',
+    'pop.title': 'تضمين في موقعك',
+    'pop.preview': 'معاينة',
+    'pop.more': 'المزيد من الأنماط والخيارات ←',
+    'pop.close': 'إغلاق',
+    'self.embed': 'تضمين في موقعك',
   },
   ru: {
     'card.readFull': 'Читать статью целиком →',
@@ -123,6 +201,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Статья не найдена. Возможно, изменился адрес или версии на этом языке ещё нет.',
     'card.today': 'Тайвань сегодня',
     'link.embedArticle': 'Встроить статью',
+    'center.name': 'Встраивание',
+    'pop.title': 'Встроить на свой сайт',
+    'pop.preview': 'Предпросмотр',
+    'pop.more': 'Другие стили и настройки →',
+    'pop.close': 'Закрыть',
+    'self.embed': 'Встроить на свой сайт',
   },
   de: {
     'card.readFull': 'Ganzen Artikel lesen →',
@@ -130,6 +214,12 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
       'Artikel nicht gefunden. Vielleicht hat sich die Adresse geändert, oder es gibt noch keine Fassung in dieser Sprache.',
     'card.today': 'Taiwan heute',
     'link.embedArticle': 'Diesen Artikel einbetten',
+    'center.name': 'Einbetten',
+    'pop.title': 'Auf deiner Website einbetten',
+    'pop.preview': 'Vorschau',
+    'pop.more': 'Weitere Stile und Optionen →',
+    'pop.close': 'Schließen',
+    'self.embed': 'Auf deiner Website einbetten',
   },
 };
 

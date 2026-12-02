@@ -28,6 +28,8 @@
 import { defineGroup, depsProp, recordPropDeps } from '../../utils/build-deps';
 import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
+import EmbedPopover from '../../components/embed/EmbedPopover.astro';
+import { termEmbedTrigger } from '../../utils/embed/triggers';
 // 「算不算中國用語」四層說法 + 佐證判定住在 src/utils/terminology-wording.ts，
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
@@ -308,6 +310,7 @@ const isUrl = (s: string) => /^https?:\/\//i.test(s.trim());
 // intent in plain, non-judgmental language. Which sentence it is depends on the
 // bucket (E / F / evidenced / unverified), see terminology-wording.ts.
 const leadAnswer = wording.lead;
+const termTrigger = termEmbedTrigger(p.id);
 const leadExtra = showFork && forkBlurb ? forkBlurb : '';
 
 // ── FAQ (2026-06-22) ────────────────────────────────────────────────────────
@@ -456,6 +459,23 @@ const faqLD = {
         <span class="font-semibold text-[#1a1a2e]">{leadAnswer}</span>
         {leadExtra && <span class="text-[#555]">{leadExtra}</span>}
       </p>
+
+      <!-- 分享與嵌入：複製連結、在原地開嵌入面板（reports/design-embed-modules-2026-12-02.md §十一） -->
+      <div class="-mt-4 mb-8 flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          class="term-copy-link inline-flex items-center gap-1.5 rounded-full border border-[#d4d4d8] bg-white px-3.5 py-1.5 text-[0.82rem] font-medium text-[#1a1a2e] hover:bg-[#f4f4f5]"
+          data-copied="已複製連結"
+        >
+          🔗 <span>複製連結</span>
+        </button>
+        <a
+          {...termTrigger}
+          class="inline-flex items-center gap-1.5 rounded-full border border-[#1a1a2e] bg-[#1a1a2e] px-3.5 py-1.5 text-[0.82rem] font-medium text-white no-underline hover:bg-[#2d2d50] hover:no-underline"
+        >
+          ⧉ <span>把這張台灣說法小卡放進你的網站</span>
+        </a>
+      </div>
 
       <!-- Scope / exception callout (issue #1286) — rendered high and loud so a
            reader never walks away thinking the WHOLE word is a China-usage when
@@ -610,9 +630,8 @@ const faqLD = {
       <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
       <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
         想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
-        <a
-          href={`/embed/?term=${encodeURIComponent(p.id)}`}
-          class="font-bold text-[#1a1a2e] underline">嵌入這個詞條 →</a
+        <a {...termTrigger} class="font-bold text-[#1a1a2e] underline"
+          >嵌入這個詞條 →</a
         >
       </p>
 
@@ -703,4 +722,18 @@ const faqLD = {
     type="application/ld+json"
     set:html={JSON.stringify(faqLD, null, 2)}
   />
+  <EmbedPopover lang="zh-TW" />
 </Layout>
+
+<script>
+  import { copyText } from '../../utils/clipboard';
+  document
+    .querySelectorAll<HTMLButtonElement>('.term-copy-link')
+    .forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const label = btn.querySelector('span');
+        const ok = await copyText(location.origin + location.pathname);
+        if (ok && label) label.textContent = btn.dataset.copied || '';
+      });
+    });
+</script>

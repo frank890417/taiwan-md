@@ -123,6 +123,8 @@ const normalizedContributors = contributors.map((contributor) => {
   };
 });
 import { iconSvg } from '../icons/taiwan-icons.mjs';
+import { useEmbedT } from '../i18n/embed';
+import { articleEmbedTrigger } from '../utils/embed/triggers';
 ---
 
 <!--
@@ -321,6 +323,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         <Fragment set:html={iconSvg('link')} />
         <span class="copy-link-text whitespace-nowrap">{copyLinkLabel}</span>
       </button>
+      <a {...articleEmbedTrigger(Astro.url.pathname)} class="share-row">
+        <Fragment set:html={iconSvg('code')} />
+        <span class="whitespace-nowrap"
+          >{useEmbedT(lang)('link.embedArticle')}</span
+        >
+      </a>
     </div>
   </div>
 </aside>

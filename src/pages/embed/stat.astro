@@ -63,6 +63,7 @@ const strings = Object.fromEntries(
         compare: e('stat.compare'),
         more: e('stat.more'),
         notFound: e('stat.notFound'),
+        self: e('self.embed'),
         basis: {
           official: dhUI[lang]?.['dh.basis.official'] ?? '',
           estimate: dhUI[lang]?.['dh.basis.estimate'] ?? '',
@@ -114,6 +115,7 @@ const payload = JSON.stringify({ stats, strings, W, H });
     compare: string;
     more: string;
     notFound: string;
+    self: string;
     basis: Record<string, string>;
   };
   const { stats, strings, W, H } = readJson<{
@@ -182,6 +184,8 @@ const payload = JSON.stringify({ stats, strings, W, H });
       openHref: pageUrl,
       source: externalLink(s.url, '', p.agency),
       title: p.title,
+      selfQuery: `stat=${encodeURIComponent(id)}`,
+      selfLabel: L.self,
     });
   }
 </script>

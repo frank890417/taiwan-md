@@ -36,6 +36,7 @@ for (const code of ENABLED_LANGUAGE_CODES) {
     readFull: e('card.readFull'),
     notFound: e('card.notFound'),
     today: e('card.today'),
+    self: e('self.embed'),
     cats: Object.fromEntries(
       Object.entries(cats).map(([k, c]) => [
         k,
@@ -85,6 +86,7 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
     readFull: string;
     notFound: string;
     today: string;
+    self: string;
     cats: Record<string, { n: string; c: string; i: string }>;
   };
   type Entry = {
@@ -181,7 +183,13 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
     link.append(body);
 
     root.replaceChildren(link);
-    finishCard(root, { openHref: href, title: entry.t });
+    const p = `${ref.lang === 'zh-TW' ? '' : `${ref.lang}/`}${ref.cat}/${encodeURIComponent(ref.slug)}`;
+    finishCard(root, {
+      openHref: href,
+      title: entry.t,
+      selfQuery: `p=${p}`,
+      selfLabel: d.self,
+    });
   }
 
   main();

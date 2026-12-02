@@ -31,6 +31,8 @@ import RelatedDiaries from '../components/RelatedDiaries.astro';
 import FootnoteCard from '../components/FootnoteCard.astro';
 import { useTranslations } from '../i18n/utils';
 import { useEmbedT } from '../i18n/embed';
+import EmbedPopover from '../components/embed/EmbedPopover.astro';
+import { articleEmbedTrigger } from '../utils/embed/triggers';
 import {
   categoryList as categories,
   getCategoryConfigs,
@@ -177,11 +179,11 @@ const commitHash = _renderGitInfo.commitHash;
 const revisionCount = _renderGitInfo.revisionCount;
 
 const t = useTranslations(lang);
-// 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4）：只放一個連結，
-// 預覽與程式碼在 /embed/ 那一張頁，不把 textarea 塞進每篇文章。
+// 「嵌入這篇」：分享列、簽名區、側欄三處都是同一個觸發點，點了在原地開 EmbedPopover
+// （預覽＋程式碼＋複製），程式碼點擊時才產生、不寫進每篇文章的 HTML。
+// reports/design-embed-modules-2026-12-02.md §十一
 const embedLabel = useEmbedT(lang)('link.embedArticle');
-// pathname 在 build 時已經是 percent-encode 過的（中文 slug），不要再編一次，否則變成 %25E8…
-const embedHref = `/embed/?p=${Astro.url.pathname}`;
+const embedTrigger = articleEmbedTrigger(Astro.url.pathname);
 
 // ── 查證狀態（reports/design-curation-tier-2026-08-04.md＋全站普查 2026-11-04 §五.5）──
 // 自己的 frontmatter 優先；譯文沒標時從 zh 來源繼承（跟 articles-index 給卡片的規則同一條，
@@ -692,6 +694,15 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               </span>
             </button>
             <a
+              {...embedTrigger}
+              data-ga-section="article_signature"
+              data-ga-label="embed"
+              class="inline-flex items-center gap-[0.4rem] rounded-full border border-[rgba(26,60,52,0.2)] bg-transparent px-[0.9rem] py-[0.45rem] font-['Inter',system-ui,sans-serif] text-[0.8rem] font-medium text-[#1a3c34] no-underline transition-all duration-200 hover:bg-[rgba(26,60,52,0.06)]"
+            >
+              <Fragment set:html={iconSvg('code')} />
+              <span>{embedLabel}</span>
+            </a>
+            <a
               href={lang === 'zh-TW' ? '/contribute' : `/${lang}/contribute`}
               data-ga-section="article_signature"
               data-ga-label="contribute"
@@ -826,7 +837,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               <Fragment set:html={iconSvg('link')} />
             </button>
             <a
-              href={embedHref}
+              {...embedTrigger}
               class="inline-flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full border-none bg-[rgba(26,60,52,0.06)] text-[#1a3c34] no-underline transition-[background,color] duration-200 hover:bg-[#1a3c34] hover:text-[#f8f1e9]"
               aria-label={embedLabel}
               title={embedLabel}
@@ -1220,6 +1231,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       });
     })();
   </script>
+  <EmbedPopover lang={lang} />
 </Layout>
 
 <!-- Screenshot mode (?shot=1) 的 JS toggle + CSS 已搬到 src/layouts/Layout.astro

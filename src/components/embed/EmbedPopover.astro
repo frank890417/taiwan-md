@@ -1,0 +1,247 @@
+---
+/**
+ * EmbedPopover — 站上任何地方的「嵌入」按鈕共用的彈出面板（一頁放一次）。
+ *
+ * 用法：在頁面任何位置放一個觸發點，再在頁面底部放一次 <EmbedPopover lang={lang} />：
+ *   <a href="/embed/?p=…" data-embed-trigger
+ *      data-embed-src="/embed/card/?p=people/草東沒有派對"
+ *      data-embed-title="Taiwan.md 文章小卡" data-embed-height="420">嵌入這篇</a>
+ * 點下去在原地打開面板：即時預覽（真的 iframe）、嵌入程式碼、一鍵複製、「更多樣式與選項」
+ * 連到嵌入中心。觸發點本身是連到嵌入中心的普通連結，JS 沒載入時照樣能用。
+ *
+ * 程式碼在點擊時才於瀏覽器端產生（buildEmbedSnippet），不寫進 HTML：文章頁約一萬五千頁，
+ * 每頁多一段 textarea 是白白增加站體。面板本身是一個 <dialog>，一頁只有一個，
+ * 所有觸發點共用（文章頁、詞條頁、資料台灣每個指標）。
+ * 設計：reports/design-embed-modules-2026-12-02.md §十一
+ */
+import type { Lang } from '../../config/languages';
+import { useEmbedT } from '../../i18n/embed';
+import { useTopicsT } from '../../i18n/topics';
+import { getLanguage } from '../../config/languages';
+
+export interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const e = useEmbedT(lang);
+const t = useTopicsT(lang);
+const dir = getLanguage(lang)?.dir ?? 'ltr';
+---
+
+<dialog
+  class="emp"
+  data-embed-popover
+  dir={dir}
+  data-copied={t('embed.copied')}
+  data-failed={t('embed.copyFailed')}
+  aria-labelledby="emp-title"
+>
+  <div class="emp-head">
+    <h2 id="emp-title" class="emp-title">{e('pop.title')}</h2>
+    <button
+      type="button"
+      class="emp-close"
+      data-emp-close
+      aria-label={e('pop.close')}>×</button
+    >
+  </div>
+  <p class="emp-label">{e('pop.preview')}</p>
+  <div class="emp-preview">
+    <iframe
+      data-emp-frame
+      title={e('pop.preview')}
+      style="width:100%;border:0;"
+      height="300"></iframe>
+  </div>
+  <label class="emp-field">
+    <span class="emp-label">{t('embed.codeLabel')}</span>
+    <textarea
+      data-emp-code
+      readonly
+      rows="6"
+      spellcheck="false"
+      wrap="off"
+      dir="ltr"></textarea>
+  </label>
+  <div class="emp-actions">
+    <button type="button" class="emp-copy" data-emp-copy
+      >{t('embed.copy')}</button
+    >
+    <span class="emp-status" data-emp-status aria-live="polite"></span>
+    <a class="emp-more" data-emp-more href="/embed/">{e('pop.more')}</a>
+  </div>
+  <p class="emp-hint">{t('embed.intro')}</p>
+</dialog>
+
+<script>
+  import {
+    buildEmbedSnippet,
+    EMBED_MESSAGE_TYPE,
+  } from '../../utils/tools/embed';
+  import { copyText } from '../../utils/clipboard';
+
+  const dlg = document.querySelector<HTMLDialogElement>('[data-embed-popover]');
+  if (dlg && typeof dlg.showModal === 'function') {
+    const frame = dlg.querySelector<HTMLIFrameElement>('[data-emp-frame]')!;
+    const code = dlg.querySelector<HTMLTextAreaElement>('[data-emp-code]')!;
+    const status = dlg.querySelector<HTMLElement>('[data-emp-status]')!;
+    const more = dlg.querySelector<HTMLAnchorElement>('[data-emp-more]')!;
+
+    document.addEventListener('click', (ev) => {
+      const trigger = (ev.target as Element | null)?.closest<HTMLElement>(
+        '[data-embed-trigger]',
+      );
+      if (!trigger || ev.defaultPrevented) return;
+      if (ev instanceof MouseEvent && (ev.metaKey || ev.ctrlKey || ev.shiftKey))
+        return;
+      const src = trigger.dataset.embedSrc;
+      if (!src) return;
+      ev.preventDefault();
+      // 給別人的程式碼一律指正式站；預覽用目前網域（本機開發也看得到）
+      const pub = new URL(src, 'https://taiwan.md').toString();
+      const preview = new URL(src, location.origin).toString();
+      code.value = buildEmbedSnippet({
+        src: pub,
+        title: trigger.dataset.embedTitle || 'Taiwan.md',
+        height: Number(trigger.dataset.embedHeight) || 420,
+      });
+      code.rows = code.value.split('\n').length + 1;
+      frame.style.height = `${Number(trigger.dataset.embedHeight) || 300}px`;
+      frame.src = preview;
+      status.textContent = '';
+      const href = trigger.getAttribute('href');
+      if (href) more.href = href;
+      dlg.showModal();
+    });
+
+    dlg
+      .querySelector('[data-emp-close]')!
+      .addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (ev) => {
+      if (ev.target === dlg) dlg.close(); // 點背景關閉
+    });
+    dlg.addEventListener('close', () => frame.removeAttribute('src'));
+    code.addEventListener('focus', () => code.select());
+    dlg
+      .querySelector('[data-emp-copy]')!
+      .addEventListener('click', async () => {
+        const ok = await copyText(code.value, code);
+        status.textContent = ok
+          ? dlg.dataset.copied || ''
+          : dlg.dataset.failed || '';
+      });
+    window.addEventListener('message', (e) => {
+      if (e.origin !== location.origin || e.source !== frame.contentWindow)
+        return;
+      if (!e.data || e.data.type !== EMBED_MESSAGE_TYPE) return;
+      frame.style.height = `${e.data.height}px`;
+    });
+  }
+</script>
+
+<style>
+  .emp {
+    /* global.css 把元素 margin 歸零，<dialog> 會貼左上；這裡把它擺回正中 */
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+    width: min(560px, calc(100vw - 2rem));
+    max-height: calc(100vh - 2rem);
+    padding: 1.1rem 1.2rem 1.2rem;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  }
+  .emp::backdrop {
+    background: rgba(15, 23, 42, 0.45);
+  }
+  .emp-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.6rem;
+  }
+  .emp-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+  }
+  .emp-close {
+    border: 0;
+    background: transparent;
+    color: var(--color-ink-soft);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .emp-label {
+    display: block;
+    margin: 0 0 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-ink-soft);
+  }
+  .emp-preview {
+    padding: 0.75rem;
+    margin-bottom: 0.8rem;
+    border-radius: 12px;
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-border);
+    max-height: 46vh;
+    overflow: auto;
+  }
+  .emp-field {
+    display: block;
+  }
+  .emp-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-bg-soft);
+    color: var(--color-ink);
+    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    line-height: 1.55;
+    white-space: pre;
+    resize: vertical;
+  }
+  .emp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.9rem;
+    margin-top: 0.6rem;
+  }
+  .emp-copy {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-bg);
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .emp-status {
+    font-size: 0.82rem;
+    color: var(--color-ink-soft);
+  }
+  .emp-more {
+    margin-inline-start: auto;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    text-decoration: none;
+  }
+  .emp-hint {
+    margin: 0.6rem 0 0;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--color-ink-soft);
+  }
+</style>

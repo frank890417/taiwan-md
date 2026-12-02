@@ -48,9 +48,23 @@ export function externalLink(href: string, cls: string, text?: string) {
 /** 卡片組好之後：換掉 EmbedLayout 底部連結、出處、分頁標題。 */
 export function finishCard(
   root: HTMLElement,
-  opts: { openHref?: string; source?: Node | string; title?: string },
+  opts: {
+    openHref?: string;
+    source?: Node | string;
+    title?: string;
+    /** 嵌入中心要帶的參數（'p=…'、'term=…'、'stat=…'），給底部「嵌入到你的網站」 */
+    selfQuery?: string;
+    /** 底部「嵌入到你的網站」換成卡片語言的字 */
+    selfLabel?: string;
+  },
 ) {
   root.removeAttribute('aria-busy');
+  const self = document.querySelector<HTMLAnchorElement>('[data-embed-self]');
+  if (self) {
+    if (opts.selfQuery)
+      self.href = `${location.origin}/embed/?${opts.selfQuery}`;
+    if (opts.selfLabel) self.textContent = `⧉ ${opts.selfLabel}`;
+  }
   if (opts.openHref) {
     const open = document.querySelector<HTMLAnchorElement>('[data-embed-open]');
     if (open) open.href = opts.openHref;
