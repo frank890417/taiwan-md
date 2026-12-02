@@ -1,21 +1,21 @@
 ---
-title: 'Lim Giong: Dari Peron "Xiang Qian Zou" ke Cannes "Ci Ke Nie Yin Niang", Tiga Puluh Tahun Pemberontak Rock Bahasa Taiwan'
-description: '7 Desember 1990, Lin Zhi-feng berusia 26 tahun dari Changhua menggunakan "Xiang Qian Zou" mengubah lagu bahasa Taiwan dari alunan sedih menjadi rock, tiga tahun kemudian ia hampir tidak lagi bernyanyi. Dari "Nan Guo Zai Jian, Nan Guo" ke "Ci Ke Nie Yin Niang", empat Penghargaan Kuda Emas, Penghargaan Original Soundtrack Cannes, Penghargaan Seni Nasional 2018, ia menghabiskan tiga puluh tahun melipat identitas bintang besarnya, menjadi orang di balik synthesizer bagi Hou Hsiao-hsien dan Jia Zhangke.'
+title: 'Lin Chiang: Dari Peron Lagu Maju ke Cannes dalam Film Assassin Nie Yinniang, Tiga Puluh Tahun Sang Pembelot Rock Hokkien'
+description: 'Juru bicara rock Hokkien ini memulai perjalanannya dari sosok pemuda di peron lagu Maju pada tahun 1990, lalu menghancurkan citra idolanya melalui album noise elektronik Entertainment World pada tahun 1994. Setelah itu, ia memasuki ruang penyuntingan Hou Hsiao-hsien, mulai dari Goodbye South, Goodbye hingga Millennium Mambo, hingga merambah ke karya Jia Zhangke seperti Still Life dan A Touch of Sin. Dengan enam penghargaan Golden Horse, penghargaan soundtrack film Cannes, serta Penghargaan Seni Nasional yang pertama kali diberikan kepada pencipta musik film pada tahun 2018, ia telah menyelesaikan pelarian identitas paling langka dalam sejarah musik populer Taiwan.'
 date: 2026-03-31
-author: 'Taiwan.md'
 category: 'People'
+tags: ['Musik', 'Musik Elektronik', 'Skor Film', 'Seni Suara', 'Bahasa Hokkien']
 subcategory: '音樂'
-tags: ['Musik', 'Musik Elektronik', 'Musik Film', 'Seni Suara', 'Bahasa Taiwan']
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林強.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:a8fc4383d9d485f8'
 sourceBodyHash: 'sha256:d49e5d04c317a204'
-translatedAt: '2026-07-25T15:39:15+08:00'
+translatedAt: '2026-12-02T12:55:11.800699+00:00'
 ---
 
 > **Ringkasan 30 Detik:** 7 Desember 1990, Lin Zhi-feng berusia 26 tahun dari Changhua menggunakan "Xiang Qian Zou" mengubah lagu bahasa Taiwan dari alunan sedih menjadi rock, penjualan album tersebut membuat gudang Rock Records kesulitan mengejar restok. Empat tahun kemudian ia membakar citra idolenya sendiri dengan album noise elektronik, lalu hampir menghilang dari pandangan publik. Ia tidak hilang, hanya masuk ke ruang sunting Hou Hsiao-hsien. Selama tiga puluh tahun berikutnya, ia bertransformasi dari duta Gerakan Lagu Bahasa Taiwan Baru menjadi perintis musik elektronik, meraih empat Penghargaan Kuda Emas Musik Film Original Terbaik, satu Penghargaan Original Soundtrack Cannes, satu Penghargaan Seni Nasional, melintasi dua lanskap film Taiwan dan Tiongkok, menyelesaikan pelarian identitas paling langka dalam sejarah musik populer Taiwan.

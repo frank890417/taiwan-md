@@ -1,16 +1,16 @@
 ---
-title: 'Steve Chang: Lulusan Departemen Matematika Universitas Fu Jen, menjual perangkat lunak antivirus ke seluruh dunia'
-description: 'Lahir pada 1954, Steve Chang lulus dari Departemen Matematika Universitas Fu Jen, kemudian meraih gelar Master Ilmu Komputer dari Universitas Lehigh di AS. Pada 1988, berusia 34 tahun, ia bersama Eva Chen mendirikan Trend Micro di Los Angeles, AS. Pada 18 Agustus 1998, perusahaan tercatat di Bursa Efek Tokyo (4704) dan tahun yang sama melakukan IPO di Nasdaq, menjadi perusahaan perangkat lunak Taiwan pertama yang tercatat di Jepang. Pada 2007 ia mendirikan Ruoshui International, dan 2019 mendirikan Yayasan Mingyi, beralih dari keamanan siber ke perusahaan sosial.'
+title: 'Chang Ming-cheng: Lulusan Matematika Fu Jen Catholic University, Menjual Perangkat Lunak Antivirus ke Seluruh Dunia'
+description: 'Wirausahawan Taiwan lulusan jurusan Matematika Fu Jen Catholic University yang meraih gelar Master Ilmu Komputer dari Lehigh University di Amerika Serikat. Pada tahun 1988 di usia 34 tahun, ia bersama Chen Yi-hua mendirikan Trend Micro di Los Angeles, AS. Pada tahun 1991, mereka meluncurkan perangkat lunak antivirus PC-cillin yang membuka pasar konsumen. Pada 18 Agustus 1998, perusahaan ini mencatatkan sahamnya di Bursa Efek Tokyo dan pada tahun yang sama melantai di Nasdaq, menjadi perusahaan perangkat lunak Taiwan pertama yang terdaftar di Jepang. Pada tahun 2008, mereka meluncurkan Smart Protection Network untuk menyelesaikan transformasi dari pemindaian antivirus lokal ke perlindungan berbasis cloud. Ia mendirikan Ruoshui International pada tahun 2007 dan mendirikan Ming-Yi Foundation pada tahun 2019. Setelah berhasil menjual perangkat lunak antivirus ke seluruh dunia, ia beralih menggunakan metode bisnis untuk menyelesaikan masalah sosial.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Teknologi dan Bisnis',
+    'Teknologi & Perusahaan',
     'Trend Micro',
     'Industri Keamanan Siber',
     'Industri Perangkat Lunak',
     'Internasionalisasi',
-    'Perusahaan Sosial',
+    'Wirausaha Sosial',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0ae'
-sourceContentHash: 'sha256:b0cb0f622b66732f'
+sourceCommitSha: '0511ada513'
+sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-08-04T03:21:25.584442+00:00'
+translatedAt: '2026-12-02T13:05:23.096982+00:00'
 ---
 
 # Steve Chang (張明正): Lulusan Jurusan Matematika Universitas Fu Jen, Menjual Antivirus ke Seluruh Dunia
