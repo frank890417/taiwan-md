@@ -23,15 +23,25 @@ featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
 datasets:
-  [
-    "{'id': '14208', 'name': '機動車輛登記數統計', 'url': 'https://data.gov.tw/dataset/14208', 'agency': '交通部公路局', 'update_freq': '每1月', 'why': '文中 1,400 萬輛機車、每千人 678 輛，逐月登記數可自己算成長曲線', 'verified': datetime.date(2026, 6, 10)}",
-    "{'id': '25932', 'name': '桃園市A1及A2類道路交通事故每年統計-傷亡人數統計(91至114年)', 'url': 'https://data.gov.tw/dataset/25932', 'agency': '桃園市政府警察局', 'update_freq': '每1年', 'why': '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列', 'verified': datetime.date(2026, 6, 10)}",
-  ]
+  - id: '14208'
+    name: '機動車輛登記數統計'
+    url: 'https://data.gov.tw/dataset/14208'
+    agency: '交通部公路局'
+    update_freq: '每1月'
+    why: '文中 1,400 萬輛機車、每千人 678 輛，逐月登記數可自己算成長曲線'
+    verified: 2026-06-10
+  - id: '25932'
+    name: '桃園市A1及A2類道路交通事故每年統計-傷亡人數統計(91至114年)'
+    url: 'https://data.gov.tw/dataset/25932'
+    agency: '桃園市政府警察局'
+    update_freq: '每1年'
+    why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
+    verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '8790dbf1a'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-07-27T12:01:18+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:2c219e346ff9d935'
+sourceBodyHash: 'sha256:be88d712b2f83b31'
+translatedAt: '2026-12-02T12:03:09.712698+00:00'
 ---
 
 # Sistema de transporte de Taiwan: como uma ilha se comprimiu em 90 minutos
@@ -142,24 +152,31 @@ Imperfeito, mas funciona. Às vezes lotado, às vezes lento, às vezes perigoso 
 
 Aquela decisão brusca de 1946 que trocou o lado dos carros, setenta anos depois gerou trem de alta velocidade, metrô, YouBike, Gogoro, EasyCard. As ferramentas mudaram todas, mas aquele espírito de «tanto faz, vamos para a estrada primeiro» não mudou desde o primeiro dia.
 
-## Aeroporto de Taoyuan e Porto de Kaohsiung: as duas portas da ilha
+## Aeroporto de Taoyuan e Porto de Kaohsiung: Os dois portais da ilha
 
-A rede terrestre costura o interior de Taiwan, mas a relação da ilha com o mundo passa por duas portas: o Aeroporto Internacional de Taoyuan e o Porto de Kaohsiung.
+A rede terrestre conecta o interior de Taiwan, mas a relação desta ilha com o mundo é realizada através de dois portais: o Aeroporto Internacional de Taoyuan e o Porto de Kaohsiung.
 
-Taoyuan é o maior aeroporto internacional de Taiwan. Em 2024, movimento de cerca de 44 milhões de passageiros, 35º no ranking mundial de aeroportos[^24]. A primeira fase do Terminal 3 teve obra principal concluída no fim de 2025, entrando em fase de testes; previsão de operação no segundo semestre de 2026; quando totalmente pronto, a capacidade anual subirá de 45 para 82 milhões, recolocando Taiwan na disputa de hub asiático[^25]. Na cidade de Taipé, o Aeroporto Songshan cuida de voos domésticos e cross-strait; no sul, o Aeroporto de Kaohsiung (Xiaogang) — três aeroportos principais mais alguns de ilhas afastadas cobrem toda a necessidade de voos internacionais de Taiwan.
+O Aeroporto de Taoyuan é o maior aeroporto internacional de Taiwan. Em 2024, o volume de passageiros foi de aproximadamente 44 milhões, ocupando a 35ª posição no ranking mundial de aeroportos[^24]. A fase principal da primeira etapa do Terminal 3 foi concluída no final de 2025 e entrou em fase de testes, com previsão de operação para o segundo semestre de 2026; após a conclusão total, a capacidade do aeroporto saltará de 45 milhões para 82 milhões de passageiros por ano, colocando Taiwan de volta no campo de competição como um hub asiático[^25]. Na área urbana de Taipé, o Aeroporto de Songshan é responsável pelas rotas domésticas e as rotas entre os dois lados do estreito; ao sul, há o Aeroporto de Kaohsiung (Xiaogang) — esses três aeroportos, somados a alguns aeroportos em ilhas remotas, cobrem todas as necessidades de voos internacionais de Taiwan.
 
-A história marítima é mais dramática. Dos anos 1980 a 2000, Kaohsiung foi o 3º maior porto de contêineres do mundo, atrás apenas de Hong Kong e Singapura, pilar do transporte marítimo asiático[^26]. Mas após 2000, portos chineses cresceram rápido e Kaohsiung foi ultrapassado um a um por Xangai, Ningbo, Shenzhen, Guangzhou, Qingdao. Em 2024, Kaohsiung caiu para 18º no ranking global, volume de cerca de 9,43 milhões de TEU[^27]. Essa mudança de ranking reflete mais que o porto — é efeito colateral da transformação da estrutura econômica de Taiwan de «fábrica do mundo» para «centro da cadeia de suprimentos de semicondutores». O Porto de Keelung virou-se para cruzeiros, recebendo mais de 100 navios internacionais em 2024, tornando-se um dos novos nós de cruzeiros da Ásia[^28].
+A história do transporte marítimo é ainda mais dramática. Entre as décadas de 1980 e 2000, o Porto de Kaohsiung foi o terceiro maior porto de contêineres do mundo, atrás apenas de Hong Kong e Singapura, sendo um pilar do transporte marítimo na Ásia[^26]. No entanto, após os anos 2000, com a rápida ascensão dos portos da China continental, o Porto de Kaohsiung foi ultrapassado sucessivamente por Xangai, Ningbo, Shenzhen, Guangzhou e Qingdao. Em 2024, o ranking global de Kaohsiung caiu para a 18ª posição, com um volume de movimentação de contêineres de cerca de 9,43 milhões de TEU[^27]. Essa mudança no ranking reflete algo que vai além do próprio porto — é um efeito colateral da transição da estrutura econômica de Taiwan de uma "fábrica do mundo" para um "centro da cadeia de suprimentos de semicondutores". Já o Porto de Keelung transformou-se seguindo a rota de porto de cruzeiros, recebendo mais de 100 navios de cruzeiro internacionais em 2024, consolidando-se como um dos novos nós de cruzeiros na Ásia[^28].
 
-> **⚠️ Observação estrutural**
-> Desequilíbrio do transporte externo de Taiwan: aviação, Taoyuan sozinho absorve 80% do movimento internacional; marítimo, Kaohsiung sozinho responde por 60% dos contêineres. Esse desenho de «porta única» faz o destino da Aerotrópole de Taoyuan e da zona portuária de Kaohsiung depender diretamente das mudanças na indústria taiwanesa. Quando a TSMC decide construir fábrica no Arizona, o fluxo de executivos em Taoyuan também cai. Infraestrutura ultrapassa o papel de servir a economia — ela é redefinida junto com a economia.
+> **⚠️ Observação Estrutural**
+> Há um desequilíbrio no transporte externo de Taiwan: no modal aéreo, um único aeroporto (Taoyuan) absorve 80% do volume internacional; no marítimo, um único porto (Kaohsiung) absorve 60% dos contêineres. Esse design de "portal único" faz com que o destino da Cidade Aeronáutica de Taoyuan e da zona portuária de Kaohsiung esteja diretamente atrelado às mudanças industriais de Taiwan. Quando a TSMC decidiu construir uma fábrica no Arizona, o fluxo de passageiros de negócios no Aeroporto de Taoyuan também diminuiu. A infraestrutura transcende o papel de serviço econômico — ela é redefinida junto com a própria economia.
+
+```tw-map
+Reprodução em 6 de agosto de 2026: Voos e navios ao redor de Taiwan seguem as rotas reais; trens em toda a ilha seguem os horários.
+Voos e navios: Ao redor de Taiwan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Ferrovias de Taiwan: TRA, HSR, Metro | rail | 120.9,23.8,7 | 2026-08-06 8
+Fonte: Mini Taiwan Pulse (Migu); Horários do Ministério dos Transportes TDX, sinais AIS de navios, FlightRadar24
+```
 
 **Leitura complementar**:
 
-- [Sistema de ônibus de Taiwan](/pt/lifestyle/taiwan-bus-system) — Como se movem os «sem volante» na ilha das motos, e por que este sistema colapsa primeiro nas áreas remotas
-- [Cultura das lojas de conveniência de Taiwan](/pt/lifestyle/convenience-store-culture) — Outra infraestrutura que roda 24 horas como o sistema de transporte
-- [Cultura das motocicletas de Taiwan](/pt/lifestyle/taiwan-scooter-culture) — Por trás dos 14 milhões de motos: desenho urbano, política de classe e guerra pelo direito de via
-- [Desenvolvimento da cadeia de veículos elétricos de Taiwan](/pt/technology/taiwan-electric-vehicle-industry-chain) — Além da Gogoro, o papel de Taiwan na cadeia global de veículos elétricos
-- [Geografia e formação da ilha de Taiwan](/pt/geography/geography-and-geology) — A Cordilheira Central, a divisão leste-oeste e sua origem tectônica
+- [O sistema de ônibus de Taiwan](/pt/lifestyle/taiwan-bus-system) — Como as "pessoas sem guidão" se movem na ilha das motocicletas, e a história de como este sistema está colapsando primeiro nas áreas rurais.
+- [A cultura das lojas de conveniência em Taiwan](/pt/lifestyle/convenience-store-culture) — Outra infraestrutura que, assim como o sistema de transporte, funciona 24 horas por dia.
+- [A cultura das motocicletas em Taiwan](/pt/lifestyle/taiwan-scooter-culture) — O design urbano, a política de classes e as guerras pelo direito de via por trás dos 14 milhões de motocicletas.
+- [O desenvolvimento da cadeia de suprimentos de veículos elétricos em Taiwan](/pt/technology/taiwan-electric-vehicle-industry-chain) — Além da Gogoro, o papel de Taiwan na cadeia de suprimentos global de veículos elétricos.
+- [Características geográficas e formação da ilha de Taiwan](/pt/geography/geography-and-geology) — A Cordilheira Central e as raízes geológicas das placas que dividem o leste e o oeste.
 
 ## Dados públicos
 

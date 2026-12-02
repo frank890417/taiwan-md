@@ -1,15 +1,15 @@
 ---
-title: 'Jenny Jia: O experimento taiwanês de transformar capital social de celebridades em mobilização pública, repetidamente'
-description: 'Da estreia em 2000 na série de oito horas da CTV, à arrecadação de NT$ 68,04 milhões em dois dias em 2021 para adquirir 252 unidades de HFNC para hospitais de primeira linha, à posse como sexta presidente do Taipei 101 em 2024, até 25 de janeiro de 2026, quando Alex Honnold escalou o Taipei 101 de 508 metros ao vivo globalmente — Jenny Jia trilha um caminho sem precedentes em Taiwan: o capital social de celebridades é convertido repetidamente em mobilização pública, e cada passo é acompanhado por ceticismo equivalente, respondido pela próxima mobilização ainda maior.'
+title: 'Chia Yung-chieh: O experimento taiwanês de converter capital social de celebridade em poder de mobilização pública'
+description: 'De apresentadora de programas de variedades que estreou na CTS em 2000, ela trilhou um caminho sem precedentes em Taiwan: converter repetidamente seu capital social de celebridade em capacidade de mobilização pública. Em 2021, arrecadou NT$ 68,04 milhões em dois dias, garantindo 252 aparelhos de HFNC para hospitais na linha de frente; em 2024, assumiu o cargo de sexta presidente do Taipei 101; e em 25 de janeiro de 2026, transmitirá globalmente a escalada livre de Alex Honnold nos 508 metros do Taipei 101. Cada passo é acompanhado por questionamentos proporcionais, mas sua resposta é sempre uma mobilização ainda maior — um ciclo que já dura vinte e seis anos.'
 date: 2026-05-02
 category: 'People'
 tags:
   [
-    'Jenny Jia',
+    'Chia Yung-chieh',
     'Taipei 101',
     'HFNC',
-    'Governança de Capital Público',
-    'Mulheres em Taiwan',
+    'Governança Pública',
+    'Mulheres de Taiwan',
     'Transversalidade',
     'Mobilização Pública',
     'Alex Honnold',
@@ -21,17 +21,21 @@ lastVerified: 2026-05-02
 lastHumanReview: false
 researchReport: 'reports/research/2026-05/賈永婕-deep-evolve.md'
 sporeLinks:
-  [
-    "{'id': 57, 'platform': 'threads', 'date': '2026-05-02', 'url': 'https://www.threads.com/@taiwandotmd/post/DX13hccE6U6'}",
-    "{'id': 58, 'platform': 'x', 'date': '2026-05-02', 'url': 'https://x.com/taiwandotmd/status/2050601653792047479'}",
-  ]
+  - id: 57
+    platform: 'threads'
+    date: '2026-05-02'
+    url: 'https://www.threads.com/@taiwandotmd/post/DX13hccE6U6'
+  - id: 58
+    platform: 'x'
+    date: '2026-05-02'
+    url: 'https://x.com/taiwandotmd/status/2050601653792047479'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/賈永婕.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:a92f6a6b22257ffa'
 sourceBodyHash: 'sha256:3a5ef98d636f1bfa'
-translatedAt: '2026-07-26T23:43:20+08:00'
+translatedAt: '2026-12-02T12:35:59.265842+00:00'
 ---
 
 > **Resumo em 30 segundos:** A maioria das pessoas conhece apenas uma de suas versões: a apresentadora de variedades dos anos 2000, a mobilizadora civil que arrecadou NT$ 68,04 milhões em dois dias em 2021 para adquirir HFNC para hospitais de primeira linha, ou a gestora de capital público que assumiu a presidência do Taipei 101 em 2024. Só ao conectar esses fatos é possível descobrir um caminho sem precedentes em Taiwan: usar o "capital social de celebridades" para trocar repetidamente por "mobilização pública", e depois trocar essa mobilização por "assentos de governança de capital público". Cada passo é acompanhado por ceticismo equivalente (a "mãe da pele de cadáver", uso indevido de recursos públicos, demissão inadequada de funcionários, superficialidade e vaidade, fluxo de exposição estilo sala de luto), e sua resposta é sempre a próxima mobilização ainda maior. De 2000, na série de oito horas da CTV, até 25 de janeiro de 2026, quando Alex Honnold escalou o Taipei 101 de 508 metros ao vivo globalmente, esse ciclo já rodou por vinte e seis anos.

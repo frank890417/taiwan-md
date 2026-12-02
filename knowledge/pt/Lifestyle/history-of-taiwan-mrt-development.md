@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '650297302f'
-sourceContentHash: 'sha256:a2625abf2f2c9ac6'
-sourceBodyHash: 'sha256:be7ef9d711a97133'
-translatedAt: '2026-11-20T08:24:44.310110+00:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T11:50:38.869360+00:00'
 ---
 
 # História do desenvolvimento do metro de Taiwan: uma evolução urbana escrita com sangue e dinheiro
@@ -235,26 +235,34 @@ Sob outro ângulo, o metro de Taiwan é também um caso de sucesso de "experimen
 > **💡 Perspetiva internacional**
 > Quando o metro de Singapura entrou em crise, pediu ajuda ao Metro de Taipé; este enviou uma equipe chefiada por vice-presidentes a Singapura para compartilhar experiência de manutenção. O Metro de Taipé passou de "aluno" nos anos 1990 a "professor" de outras cidades nos anos 2010. Essa inversão de papéis marca a maturidade de Taiwan na área de obras públicas.
 
-## Perspetiva: a rede em expansão e os desafios futuros
+## Perspectivas: A rede em expansão e os desafios futuros
 
-Até 2026, o sistema de metro de Taiwan continua em expansão:
+Até 2026, o sistema de metrô de Taiwan continua em expansão:
 
-1. **Nova inauguração em 2026**: Linha Sanying de Nova Taipé (operação experimental a partir de 30 de junho)
-2. **Em construção**: Linha Verde de Taoyuan (1ª fase prevista para 2026), trechos sul e norte da Linha Circular de Taipé, Linha Wanda de Nova Taipé, Linha Amarela de Kaohsiung, Linha Azul de Taichung (início das obras do depósito em junho de 2025)
-3. **Em planejamento**: Metro de Keelung, VLT de Hsinchu, Metro de Tainan
+1. **Novas inaugurações em 2026**: Linha Sanyin de New Taipei (operação experimental a partir de 30 de junho).
+2. **Em construção**: Linha Verde de Taoyuan (fase 1 prevista para conclusão em 2026), trechos norte e sul da Linha Circular de Taipé, Linha Wandai de New Taipei, Linha Amarela de Kaohsiung e Linha Azul de Taichung (início das obras do depósito em junho de 2025).
+3. **Em planejamento**: Metrô de Keelung, VLT de Hsinchu e metrô de Tainan.
 
-Uma tendência interessante: as novas linhas adotam cada vez mais sistemas sem condutor. Do sistema VAL da Linha Muzha à operação totalmente automática da Linha Circular, Taiwan caminha da "importação de tecnologia estrangeira" para a "capacidade de integração autônoma".
+```tw-map
+Metrôs das três grandes áreas metropolitanas (Norte, Centro e Sul) operando conforme o cronograma de 6 de agosto de 2026
+Área Metropolitana de Taipé: TRTC, Airport MRT, New Taipei Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung: Metrô e VLT | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung: Linha Verde do metrô | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Fonte: Mini Taiwan Pulse (Migu); Cronogramas TDX do Ministério dos Transportes
+```
 
-Mas o verdadeiro desafio está em: quando Taiwan entrar na sociedade superenvelhecida, como o sistema de metro vai se adaptar? A acessibilidade acompanhará a demanda? O mecanismo de reajuste de tarifa é razoável? E a questão mais fundamental — numa tendência de declínio populacional, por quanto tempo essas linhas conseguirão manter seu movimento?
+Uma tendência interessante é que as novas linhas estão adotando cada vez mais sistemas de condução autônoma. Do sistema VAL da Linha Wuzhi à operação totalmente automatizada da Linha Circular, Taiwan está passando da fase de "importação de tecnologia estrangeira" para a de "capacidade de integração autônoma".
 
-> **📝 Nota do curador**
-> Há 30 anos, Taiwan nem um quilômetro de metro tinha. Hoje, o metro é o cartão de visita mais convincente da civilização urbana de Taiwan. Cada carro silencioso e ordenado, cada plataforma limpa e iluminada, conta como esta ilha aprendeu a "vida pública".
+Mas o verdadeiro desafio reside em: como o sistema de metrô deve se adaptar quando Taiwan entrar em uma sociedade superenvelhecida? As instalações de acessibilidade conseguirão acompanhar a demanda? Os mecanismos de ajuste de tarifas são razoáveis? E há a questão mais fundamental — diante da tendência de declínio populacional, por quanto tempo o volume de passageiros nessas linhas poderá se manter?
+
+> **📝 Nota do Curador**
+> Há 30 anos, Taiwan não tinha sequer um quilômetro de metrô. Hoje, o metrô é o cartão de visitas mais convincente da civilização urbana de Taiwan. Cada vagão silencioso e ordenado, cada plataforma limpa e iluminada, narra como esta ilha aprendeu a ter uma "vida pública".
 >
-> O preço foi mais de 2 trilhões e várias vidas. Valeu a pena? Não há resposta padrão. Mas pelo menos enfrentamos honestamente esses custos.
+> O custo foi superior a NT$ 2 trilhões e várias vidas humanas. Valeu a pena? Não há resposta padrão para essa pergunta. Mas, pelo menos, enfrentamos o custo com honestidade.
 
-Dos 16,4 bilhões de "mensalidade" da francesa Matra, às 4 vidas ceifadas pela viga em Taichung, até o sistema de metro famoso pela pontualidade de hoje — a história do desenvolvimento do metro de Taiwan é uma evolução urbana escrita com sangue e dinheiro.
+Dos NT$ 1,6 bilhão pagos em taxas à empresa francesa Matra, às quatro vidas perdidas na queda de uma viga de aço em Taichung, até chegar ao sistema de metrô conhecido hoje por sua pontualidade — a história do desenvolvimento do metrô em Taiwan é uma teoria da evolução urbana escrita com sangue e dinheiro.
 
-Ela prova uma coisa: uma sociedade pode aprender com os erros, pode construir sistemas melhores a partir de custos dolorosos. A condição é que tenhamos a coragem de encarar honestamente esses custos, em vez de esquecê-los.
+Ela prova uma coisa: uma sociedade pode aprender com os erros e construir sistemas melhores a partir de custos dolorosos. Mas o pré-requisito é que devemos encarar esses custos com honestidade, em vez de esquecê-los.
 
 ## Leitura complementar
 
