@@ -1,15 +1,15 @@
 ---
-title: 'Tsai Chung-jen et Tsai Chung-i : après avoir été séparés, la vie ne commence vraiment que là'
-description: "Nés en 1976 à Kaohsiung, Tsai Chung-jen et Tsai Chung-i ont grandi à l'hôpital Zhongshan jusqu'à l'âge de trois ans. En 1979, une équipe de 36 personnes de l'Université nationale de Taïwan a effectué une opération de séparation de 12 heures. L'histoire véritable commence après l'opération : douleurs, prothèses, travail, famille et regards médiatiques ont progressivement façonné deux vies distinctes sur 40 ans, poussant Taïwan à reconsidérer l'écart entre progrès médical et autonomie individuelle."
+title: 'Chang Chung-jen et Chang Chung-yi : une nouvelle vie après la séparation'
+description: "En 1979, une équipe multidisciplinaire de 36 personnes de l'hôpital de l'Université nationale de Taïwan a réalisé une opération de 12 heures pour séparer les frères Chang Chung-jen et Chang Chung-yi, nés à Kaohsiung en 1976. Ces deux garçons étaient des jumeaux siamois partageant le bassin et une troisième jambe, marquant ainsi la première séparation réussie de ce type en Asie. Mais l'opération n'était pas la fin de l'histoire : les maladies, les prothèses, la rééducation, le travail, la famille et le regard des médias ont permis aux deux frères de construire leurs propres vies au cours des 40 dernières années, tout en poussant Taïwan à repenser la distance entre les percées médicales et l'autonomie individuelle."
 date: 2026-08-20
 category: 'People'
 tags:
   [
-    'Tsai Chung-jen',
-    'Tsai Chung-i',
-    'jumeaux jumeaux',
-    'séparation chirurgicale',
-    "hôpital national de l'Université de Taïwan",
+    'Chang Chung-jen',
+    'Chang Chung-yi',
+    'jumeaux siamois',
+    'chirurgie de séparation',
+    "Hôpital de l'Université nationale de Taïwan",
   ]
 subcategory: '社會與公益'
 rationale:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-11-05T12:35:54.273420+00:00'
+translatedAt: '2026-12-02T14:23:35.264391+00:00'
 ---
 
 > **Résumé en 30 secondes** : En 1979, l'hôpital de l'Université nationale de Taïwan a effectué une opération de séparation de 12 heures sur Tsai Chung-jen et Tsai Chung-i, avec une équipe pluridisciplinaire de 36 personnes. C'est une avancée majeure dans l'histoire médicale de Taïwan, mais ce n'est pas la fin de l'histoire des deux frères. Les douleurs post-opératoires, la rééducation, le travail, la vie familiale et les regards médiatiques ont transformé "être séparés en deux personnes" en une route à parcourir toute sa vie.

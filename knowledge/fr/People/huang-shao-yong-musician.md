@@ -1,38 +1,39 @@
 ---
-title: "Huang Shao-yong : abandonner le doctorat en biochimie pour porter les langues maternelles à l'album de l'année des Golden Melody Awards"
-description: "Dans les coulisses des 33ᵉ Golden Melody Awards en 2022, Huang Shao-yong reçoit le prix du meilleur arrangeur et sort une flûte à bec de sa poche pour en jouer un passage. Fils du président du Yuan des Examens Huang Jung-tsun, ce producteur qui a interrompu son doctorat en biochimie à l'NTU vers la trentaine a fondé Dark Paradise Records il y a dix ans et coproduit l'album de l'année 2020 des Golden Melody avec Abao, « kinakaian — La langue de la mère ». Son travail tient toujours en une seule phrase : ouvrir une voie vers le mainstream aux voix les plus marginales."
+title: "Huang Shao-yong : de doctorat en biochimie à l'électro, propulsant sa langue maternelle vers l'album de l'année aux Golden Melody Awards"
+description: "Lors de la 33e édition des Golden Melody Awards en 2022, il a remporté le prix du meilleur arrangeur pour son titre électro en langue Amis 〈fu'is Chanson des étoiles〉. Après avoir reçu son prix, il a sorti une flûte droite de sa poche pour jouer en duo avec crowd-sourcing Lu Guangzhong qui avait fait de même. Fils de Huang Rong-cun, président de l'Académie de l'Examen, et titulaire d'un master en biochimie de l'Université nationale de Taïwan, il a décidé d'interrompre son doctorat vers la trentaine pour devenir musicien professionnel. Fondateur du label Play Music depuis dix ans, il a contribué à l'album de l'année 2020 avec « kinakaian La langue de ma mère » d'A Bao. Sa mission reste constante : utiliser l'électro pour tracer une voie grand public aux voix les plus minoritaires."
 date: 2026-04-20
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '音樂與表演'
 tags:
   [
-    'personnalité',
+    'Personnalité',
     'Huang Shao-yong',
-    'producteur de musique',
-    'musique électronique',
+    'Producteur de musique',
+    'Musique électronique',
     'Golden Melody Awards',
     'Golden Indie Music Awards',
-    'Dark Paradise Records',
-    'MATELIN',
+    'Play Music',
+    'Lin Ma-dai',
     'Oberka',
-    'Abao',
-    'Waa Wei',
-    'Natsuko',
-    'musique en langues autochtones',
-    'musique indépendante',
+    'A Bao',
+    'Wu Su-khuan',
+    'Xia Zi',
+    'Musique des langues autochtones',
+    'Musique indépendante',
   ]
-readingTime: 15
+subcategory: '音樂與表演'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-20
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-04/黃少雍.md'
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/黃少雍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1eec88247d62dc4f'
+sourceCommitSha: '6e8928c624'
+sourceContentHash: 'sha256:f8714fa7aaa92375'
 sourceBodyHash: 'sha256:a256bcff3da876ac'
-translatedAt: '2026-05-09T14:29:10+08:00'
+translatedAt: '2026-12-02T12:58:35.308773+00:00'
 ---
 
 > **En 30 secondes :** Huang Shao-yong est le fondateur du label indépendant de musique électronique Dark Paradise Records, lauréat du prix du meilleur arrangeur aux 33ᵉ Golden Melody Awards (2022), et coproducteur de l'album de l'année 2020 des Golden Melody, « kinakaian — La langue de la mère » d'Abao. Fils du président du Yuan des Examens Huang Jung-tsun, titulaire d'un master en biochimie de l'NTU, il a interrompu son doctorat vers la trentaine pour devenir musicien professionnel. Sa philosophie d'arrangeur repose sur un paradoxe : la musique électronique n'est pas un outil de popularisation, c'est une langue qui ouvre la porte du mainstream aux voix les plus marginales. Du amis au paiwan, du japonais au taïwanais, il traduit par l'arrangement électronique ces langues que l'industrie de la pop mandarine considère par défaut comme « non commerciales » en paysages sonores capables de remporter l'album de l'année.

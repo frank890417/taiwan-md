@@ -2,6 +2,7 @@
 title: 'Sources chaudes et géothermie à Taïwan'
 description: "D'une centrale géothermique en échec il y a 30 ans à la hokutolite, seul minéral au monde nommé d'après Taïwan : comment une île transforme la chaleur des profondeurs en soin et en énergie verte"
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
     'sources chaudes',
@@ -13,19 +14,17 @@ tags:
     'culture des bains thermaux',
   ]
 subcategory: '地質與地熱'
-category: Nature
 author: 'Taiwan.md'
-readingTime: 12
 featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-lastVerified: 2026-03-23
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:c950b0e6980af7aa'
-sourceBodyHash: 'sha256:76aaf6bdf8e233fe'
-translatedAt: '2026-04-14T19:22:44+08:00'
-lastHumanReview: false
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:5616eb944eda27e1'
+sourceBodyHash: 'sha256:9f12a58ad47b2325'
+translatedAt: '2026-12-02T13:04:45.096493+00:00'
 ---
 
 # Sources chaudes et géothermie à Taïwan
@@ -122,28 +121,34 @@ Dans les années 1990, avec l'essor économique de Taïwan, les bains thermaux e
 
 Ce modèle permet une exploitation à l'année, sans dépendance aux saisons.
 
-## L'énergie géothermique : état des lieux et perspectives
+## Présent et avenir de l'énergie géothermique
 
-**Le potentiel géothermique de Taïwan équivaut à 30 centrales nucléaires.**
+**Le potentiel géothermique de Taïwan équivaut à celui de 30 centrales nucléaires.**
 
-Selon le ministère des Affaires économiques, les ressources géothermiques de l'île atteindraient 30 GW, mais moins de 1 % est actuellement exploité. Outre Qingshui, plusieurs zones font l'objet d'évaluations :
+Selon les enquêtes du ministère de l'Économie, les réserves géothermiques de Taïwan s'élèvent à environ 30 GW, mais moins de 1 % est actuellement exploité. Outre la centrale géothermique de Qingshui, plusieurs régions sont en phase d'évaluation pour un futur développement :
 
-### Projets en développement
+### Projets géothermiques en cours de développement
 
-- **Renze, Yilan** : CPC Corporation a achevé les forages des puits n° 3 et 4 et évalue le potentiel de production
-- **Ruisui, Hualien** : prospection des ressources dans la zone de Fuyuan
-- **Jinlun, Taitung** : projet mixte alliant tourisme thermal et production énergétique
+- **Renzé (Yilan)** : CPC (_CPC Corporation, Taiwan_) a terminé l'exploration des puits n° 3 et 4 afin d'évaluer le potentiel de production d'électricité.
+- **Ruisui (Hualien)** : Des études sur les ressources géothermiques sont menées dans la région de Fuyuan.
+- **Jinlun (Taitung)** : Un développement hybride combinant tourisme thermal et exploitation énergétique.
 
-### Défis techniques et avancées
+```tw-map
+Sur 36 puits d'exploration géothermique, 20 se trouvent à Yilan, les autres étant répartis à Taitung, dans le massif de Datun, à Lushan (Nantou) et à Ruisui (Hualien).
+Puits d'exploration géothermique à Taïwan | geothermalWells | 121.3,23.85,6.8
+Source : Couche des puits géothermiques de Mini Taiwan Pulse (Migu), compilée à partir des rapports géologiques annuels des puits (consulté le 02-12-2026, total de 36 puits).
+```
 
-**Le coût de forage reste le principal obstacle.** Un puits géothermique de 1 500 à 3 000 mètres coûte environ 60 millions de NT$, avec le risque de tomber sur un « puits sec » — insuffisamment chaud ou peu productif.
+### Défis techniques et percées
 
-**Le soutien public se renforce :** tarif de rachat dégressif (6,17 NT$/kWh sur 10 ans, puis 3,56 NT$), subventions au forage, simplification de l'évaluation environnementale pour les centrales de moins de 10 MW. En 2026, un cadre réglementaire consolidé doit clarifier les règles du secteur.
+**Le principal obstacle demeure le coût du forage.** Chaque puits géothermique atteint une profondeur de 1 500 à 3 000 mètres pour un coût d'environ NT$6 millions, avec en plus le risque de « puits sec » — l'eau chaude peut ne pas être présente en quantité suffisante après le forage.
 
-**Les systèmes géothermiques améliorés (EGS)** représentent la prochaine rupture : on injecte de l'eau dans des roches sèches et chaudes pour créer un réservoir artificiel. Cette technologie peut étendre considérablement le périmètre exploitable.
+**Le soutien politique se renforce :** Le ministère de l'Économie propose des tarifs d'électricité progressifs (6,17 NT$ par kWh pendant les 10 premières années), des subventions pour le forage et une simplification des procédures d'évaluation de l'impact environnemental pour les centrales géothermiques de moins de 10 MW. En 2026, la consolidation des réglementations sur le développement géothermique sera achevée afin de rendre le cadre juridique plus clair.
+
+La technologie des **systèmes géothermiques stimulés (EGS)** est la clé des percées futures : elle consiste à injecter artificiellement de l'eau dans des roches chaudes et sèches pour créer un système géothermique anthropique. Cette technologie pourrait étendre considérablement le champ d'application de la production d'électricité géothermique.
 
 > **💡 Le saviez-vous ?**
-> La géothermie est la seule énergie renouvelable capable de produire 24 h/24, indépendamment des conditions météorologiques. La durée de vie d'une centrale géothermique atteint 30 à 50 ans, bien au-delà des 20-25 ans d'un panneau solaire.
+> La géothermie est la seule énergie renouvelable capable de produire de l'électricité de manière stable 24 heures sur 24, sans être affectée par la météo. La durée de vie d'une centrale géothermique peut atteindre 30 à 50 ans, ce qui dépasse largement les 20 à 25 ans des panneaux solaires.
 
 ## La gestion durable des sources thermales
 
