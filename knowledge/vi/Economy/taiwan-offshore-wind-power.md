@@ -1,111 +1,118 @@
 ---
-title: 'Điện gió ven biển Đài Loan: Từ thử thách mưa gió trên eo biển Đài Loan đến cuộc chiến sinh tồn trong chuỗi cung ứng năng lượng xanh toàn cầu'
-description: 'Vào cuối năm 2025, công suất lắp đặt điện gió ven biển Đài Loan vượt qua mốc 4.4GW, đối mặt với thách thức địa chất, điều chỉnh chính sách nội địa hóa, tranh cãi lựa chọn nhà phát triển khối và nhu cầu điện xanh của các tập đoàn công nghệ toàn cầu — cuộc thí nghiệm năng lượng biển này sẽ cách xa lòng sống mạng năng lượng của đảo quốc như thế nào?'
+title: 'Điện gió ngoài khơi Đài Loan: Từ thử thách gió bão Eo biển Đài Loan, đến cuộc chiến sinh tồn của chuỗi cung ứng năng lượng xanh toàn cầu'
+description: 'Cuối năm 2025, dung lượng lắp đặt điện gió ngoài khơi Đài Loan vượt quá 4,4 GW. Đối mặt với thách thức địa chất, điều chỉnh chính sách nội địa hóa, tranh cãi chọn nhà thầu phát triển theo khu vực và sự khát khao điện xanh của các tập đoàn công nghệ toàn cầu, thử nghiệm năng lượng xanh trên biển này sẽ tái cấu trúc mạch máu năng lượng của đảo như thế nào?'
+date: 2026-08-12
 category: 'Economy'
-subcategory: '能源與永續'
 tags:
   [
-    'Điện gió ven biển',
-    'chuyển đổi năng lượng',
-    'eo biển Đài Loan',
-    'chuỗi cung ứng',
-    'phát triển bền vững',
-    'an ninh năng lượng',
+    'Điện gió ngoài khơi',
+    'Chuyển đổi năng lượng',
+    'Eo biển Đài Loan',
+    'Chuỗi cung ứng',
+    'Phát triển bền vững',
+    'An ninh năng lượng',
   ]
-date: 2026-08-12
+subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-08-12
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/台灣離岸風電.md'
-sourceCommitSha: '566429f3b'
-sourceContentHash: 'sha256:b1ed4dc9af013a20'
-sourceBodyHash: 'sha256:6479c4ef0aacb1a4'
-translatedAt: '2026-09-17T06:43:40+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:d13b77f8abb90785'
+sourceBodyHash: 'sha256:3a28520e9ce68d26'
+translatedAt: '2026-12-02T21:11:03.333738+00:00'
 ---
 
-Năm 10 tháng 1999, khi động cơ điện gió đầu tiên trên bờ bắt đầu quay tại thị trấn Hư Vịnh, Pescadores, tầm nhìn năng lượng xanh của Đài Loan mới chỉ là những thử nghiệm nhỏ rời rạc. Hơn hai thập kỷ sau, cơn gió mùa đông bắc của eo biển Đài Loan không chỉ còn là nỗi đe dắt trong lời kể của ngư dân mà đã trở thành một sân thử nghiệm tự nhiên với mật độ phát triển gió ven biển cao nhất và công nghệ khó khăn nhất trên thế giới. Đến cuối năm 2025, tổng công suất lắp đặt điện gió ven biển của Đài Loan chính thức vượt qua ngưỡng 4.4GW, vốn đầu tư năng lượng xanh vượt 3 tỷ USD [^2]. Đảo quốc này đã lắp đặt hơn 500 cánh quạt khổng lồ trên mặt nước với tốc độ đáng ngạ cức, đồng thời phải đối mặt với dòng sóng dày đặc của giới hạn địa chất, chuỗi cung ứng nội địa cần cải tổ, xung đột quyền lợi ngư nghiệp và dòng chảy địa chính trị đa dạng.
+Tháng 10 năm 1999, khi chiếc máy phát điện gió trên đất liền đầu tiên quay móc tại xã Hú Tây, huyện Binh Hồ, hình dung về năng lượng xanh của Đài Loan vẫn chỉ dừng lại ở những thử nghiệm nhỏ lẻ, rời rạc. Hơn hai chục năm sau, gió mùa đông bắc vào mùa đông tại Biển Đài Loan không còn chỉ là nỗi sợ hãi trong miệng các ngư dân, mà đã trở thành thử nghiệm tự nhiên có mật độ phát triển điện gió ngoài khơi cao nhất và thách thức kỹ thuật gay gắt nhất trên toàn cầu. Tính đến cuối năm 2025, dung lượng lắp đặt tích lũy của điện gió ngoài khơi Đài Loan đã chính thức vượt qua ngưỡng 4,4 GW, đầu tư năng lượng xanh đột phá 3 tỷ USD [^2]. Đảo quốc này đã dùng một tốc độ kinh người "cắm" xuống mặt biển hơn năm trăm chiếc tuabin khổng lồ [^8], nhưng đồng thời cũng đâm đầu vào nhiều làn sóng thử thách: cực hạn địa chất, chuỗi cung ứng bản địa phải chuyển型 đau đớn, xung đột quyền đánh cá và chính trị địa lý.
 
-> 📝 **Ghi chú biên tập:**
-> Nhiều người cho rằng điện gió ven biển chỉ là việc chuyển những cái máy gió từ bờ sang biển. Nhưng trên eo biển Đài Loan, đây là một cuộc biểu diễn điêu luyện trong kỹ thuật — nơi đây có những cơn bão siêu mạnh khắc nghiệt nhất thế giới, địa chất đáy biển phức tạp và nhu cầu điện xanh của các tập đoàn công nghệ khổng lồ gần như là cơn khát.
+> 📝 **Ghi chú người biên soạn:**
+> Nhiều người tưởng điện gió ngoài khơi chỉ là đưa cối xay gió từ đất liền ra biển. Nhưng tại Biển Đài Loan, đây là một màn trình diễn đi dây trên cao của kỹ thuật — nơi đây có mối đe dọa bão nhiệt đới khắt khe nhất thế giới, địa chất đáy biển phức tạp, cùng nhu cầu khổng lồ gần như khao khát đối với điện xanh từ các tập đoàn công nghệ toàn cầu.
 
-## Cơn bão và nỗi đau của nước sâu: Dự án kỹ thuật biển khó khăn nhất thế giới
+## Thử thách của gió bão và nước sâu: Công trình biển đầy rủi ro nhất toàn cầu
 
-Để đứng một cái cột gió ven biển cao hàng trăm mét trên eo biển Đài Loan, các kỹ sư phải đối mặt với sức mạnh của thiên nhiên. Dù độ sâu trung bình của eo biển Đài Loan chưa thực sự cực đoan, nhưng địa chất đáy biển mỏng manh, dải đất đứng trơn trượt và những cơn bão mạnh thổ hậu hàng năm vẫn khiến kinh nghiệm xây dựng dự án gió đã được chứng minh ở châu Âu và Bắc Mỹ không thể sao chép trực tiếp.
+Để dựng lên một chiếc tuabin gió ngoài khơi cao hàng trăm mét tại Eo biển Đài Loan, các kỹ sư phải đối mặt với sự khắt khe nhất của thiên nhiên. Mặc dù độ sâu trung bình của Eo biển Đài Loan không quá cực đoan, nhưng mặt biển cát lỏng lẻo, các dải động đất thường xuyên, cũng như những cơn bão mạnh đập mặt vào mỗi mùa thu - hạ, khiến kinh nghiệm xây dựng trang trại gió trưởng thành của Âu - Mỹ không thể sao chép trực tiếp.
 
-«Thách thức kỹ thuật mà chúng tôi gặp phải ở khu vực nước sâu và địa chất phức tạp vượ trội hẳn so với kinh nghiệm ban đầu ở Biển Bắc Âu,» một quản lý dự án giàu kinh nghiệm trong lĩnh vực gió ven biển nhớ lại, «mỗi lần đâm cọc nền dưới nước, chúng tôi phải tính toán chính xác trong thời gian biển động xấu — một sai lầm nhỏ nhỏ có thể khiến cả con thuyền thi công và thiết bị rơi vào thế bất lợi hoàn toàn.»
+「Chúng tôi đối mặt với những thách thức kỹ thuật ở vùng nước sâu và địa chất phức tạp, vượt xa quá trình kinh nghiệm ban đầu tại Bắc Hải châu Âu,» một nhà quản lý dự án dày dạn kinh nghiệm tham gia công trình điện gió ngoài khơi hồi ký, «Mỗi lần đ打 cọc nền dưới nước đều phải tính toán chính xác trong khe hở của điều kiện biển xấu, chỉ cần một chút bất cẩn, toàn bộ tàu thi công và thiết bị sẽ rơi vào tình trạng bất động.」
 
-Để vượt qua những thách thức này, các dự án gió ven biển của Đài Loan đã dần hướng tới vùng biển sâu hơn, điều này không chỉ đòi hỏi sự hỗ trợ mạnh mẽ từ chính sách quốc gia mà còn hoàn toàn thay đổi ranh giới kỹ thuật của kỹ thuật biển Đài Loan [^6]。 Từ những dự án thử nghiệm ban đầu cho đến giai đoạn triển khai quy mô lớn trong chọn lựa khối, eo biển Đài Loan đã trở thành một sân thử áp lực kỹ thuật hàng đầu thế giới trong vòng vài năm.
+Để khắc phục những thách thức này, kế hoạch điện gió ngoài khơi của Đài Loan dần tiến về vùng nước sâu hơn, điều này không chỉ đòi hỏi sự hỗ trợ chính sách quốc gia lớn hơn, mà còn thay đổi hoàn toàn ranh giới kỹ thuật của ngành công trình biển Đài Loan [^6]. Từ việc tò mò khám phá ở các trang trại gió trình diễn giai đoạn đầu, đến triển khai quy mô lớn ở giai đoạn phát triển theo khu vực, Eo biển Đài Loan trong vòng vài năm ngắn đã trở thành sân thử áp lực công nghệ công trình biển toàn cầu.
 
-### Trận chiến kế tiếp ở biển sâu: Tiên phong công nghệ gió trôi nổi
+```tw-map
+36 vị trí tiềm năng điện gió ngoài khơi từ Tân Bắc đến ngoại hải Binh Đông, trong đó 21 vị trí ở ngoại hải Trạch Hoa
+Vùng biển phía Tây: Vị trí tiềm năng điện gió ngoài khơi và tuabin gió trên đất liền | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Cận cảnh ngoại hải Trạch Hoa | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Nguồn: Lớp dữ liệu vị trí tiềm năng điện gió ngoài khơi Mini Taiwan Pulse (Migu) (đọc ngày 02-12-2026, tổng cộng 36 vị trí); Vị trí tuabin gió trên đất liền © Người đóng góp OpenStreetMap
+```
 
-Khi sự phát triển của nền tảng nền dưới nước cố định dần tiến tới giới hạn vật lý của độ sâu và địa chất, gió ven biển của Đài Loan buộc phải bước vào một lĩnh vực hoàn toàn mới — Điện gió ven biển trôi nổi (Floating Offshore Wind)。 Khác với những cái cột cố định trên đáy biển, cái cột gió trôi nổi sử dụng nền tảng trôi lớn và dây neo sâu để giữ cột ở mặt nước, cho phép thu thập năng lượng gió mạnh và ổn định hơn ở những vùng biển sâu hơn 50 mét。 Tuy nhiên, điều này cũng đặt ra những thách thức mới cho kỹ thuật biển Đài Loan, thiết kế hệ thống neo, và hạ tầng cảng biển trong tương lai, thử thách khả năng của chính phủ và nhà phát triển trong việc cân bằng chi phí và công nghệ tiên phong [^6]。
+### Hướng về chiến trường tiếp theo ở biển sâu: Tiền phong kỹ thuật tuabin gió nổi
 
-### Gió ven biển và an ninh năng lượng của Đài Loan
+Khi việc phát triển nền móng dưới nước cố định dần tiếp cận giới hạn vật lý về độ sâu và địa chất, điện gió ngoài khơi của Đài Loan đang bị buộc phải bước vào lĩnh vực chưa biết tiếp theo — điện gió ngoài khơi nổi (Floating Offshore Wind). Khác với tuabin gió truyền thống cố định trên đáy biển, tuabin gió nổi thông qua các bè phao khổng lồ và dây neo biển sâu cố định tuabin trên mặt biển, có thể khai thác năng lượng gió mạnh hơn, ổn định hơn ở vùng biển sâu vượt quá 50 mét. Tuy nhiên, điều này cũng đặt ra những thách thức hoàn mới cho công trình biển Đài Loan, thiết kế hệ thống neo và cơ sở hạ tầng cảng biển trong tương lai, kiểm tra xem chính phủ và nhà phát triển có thể cân bằng giữa chi phí và công nghệ tiền phong hay không [^6].
 
-Trong thời kỳ địa chính trị căng thẳng cao, gió ven biển không chỉ là công cụ giảm phát thải mà còng là một phần của an ninh quốc gia. Đài Loan phụ thuộc tới 97% nguồn năng lượng nhập khẩu, và dây chuyền cung cấp nhiên liệu hóa thạch dễ bị cắt đứt hoặc can thiệp trong những tình huống cực đoan. Những cái cột khổng lồ phân tán trên biển phía tây không chỉ là cơ sở hạ tầng sản xuất điện mà là một mạng lưới điện biển phân tán.
+### Điện gió ngoài khơi và an ninh năng lượng của Đài Loan
 
-Tuy nhiên, cấu trúc phân tản này cũng mang lại những thách thức mới về bảo trì và phòng thủ. Cách bảo vệ những cơ sở hạ tầng then chốt nằm trên mặt nước trong thời chiến và đảm bảo độ bền của lưới truyền điện trở thành một suy nghĩ chiến technique không thể tránh khỏi khi các cơ quan an ninh và Sở Năng lượng thúc đẩy mục tiêu 13GW vào năm 2030 [^7]。
+Trong kỷ nguyên địa chính trị toàn cầu căng thẳng cao độ, điện gió ngoài khơi không chỉ là công cụ giảm carbon, mà còn là một khâu của an ninh quốc gia. Đài Loan có hơn 97% năng lượng phụ thuộc vào nhập khẩu, đường sống nhiên liệu hóa thạch cực dễ bị phong tỏa hoặc can thiệp trong tình huống cực đoan. Những trăm chiếc tuabin gió khổng lồ phân rải ở ngoại hải bờ biển phía Tây, chứ không phải là các thiết施 phát điện, đúng hơn là một mạng lưới phát điện biển phân tán.
 
-## Chuyển hướng chính sách nội địa hóa: Từ bảo vệ nội địa đến chuẩn bị cho sân đấu quốc tế
+Tuy nhiên, cấu trúc phân tán này cũng mang lại những bài toán mới về an ninh và phòng vệ. Làm thế nào để bảo vệ những cơ sở hạ tầng then chốt nằm trên mặt biển này trong chiến tranh, và đảm bảo độ bền của mạng lưới truyền tải điện, đã trở thành suy nghĩ chiến lược không thể tránh khỏi của các đơn vị an ninh quốc gia và Cục Năng lượng khi thúc đẩy mục tiêu 13 GW năm 2030 [^7].
 
-Trong khi theo đuổi mục tiêu chuyển đổi năng lượng, Đài Loan từng tham vọng xây dựng một chuỗi cung ứng nội địa hoàn chỉnh (Local Content), hy vọng rằng thông qua bảo vệ chính sách, các nhà sản xuất nội địa có thể thâm nhập trực tiếp vào dải đỏ của ngành công nghiệp gió ven biển toàn cầu。 Tuy nhiên, cuộc thử nghiệm nội địa hóa kéo dài nhiều năm này nhanh chóng phải đối mặt với thử thách khắc nghiệt về chi phí, thời gian và khả năng cạnh tranh quốc tế。
+## Điểm ngoặt chính sách quốc sản hóa: Từ bảo vệ bản địa đến hướng tới sân chơi quốc tế
 
-«Năm 2019, từ khóa "nội địa hóa" gần như là trọng tâm của mọi cuộc đàm phán giữa nhà phát triển dự án và Bộ Kinh tế,» một nhà phân tích ngành chỉ ra, «nhưng khi chuỗi cung ứng toàn cầu chịu áp lực từ lạm phát và mực giá nguyên liệu tăng vọt, những quy định mua sắm nội địa quá cứng nhắc đã khiến tiến độ một số dự án bị trì hoãn.»
+Trong khi theo đuổi chuyển đổi năng lượng xanh, Đài Loan cũng từng tham vọng xây dựng chuỗi cung ứng bản địa hoàn chỉnh (Local Content), hy vọng thông qua bảo hộ chính sách để các nhà sản xuất bản địa Đài Loan trực tiếp tham gia vào sân chơi cạnh tranh gay gắt của ngành điện gió ngoài khơi toàn cầu. Tuy nhiên, cuộc thử nghiệm quốc sản hóa kéo dài nhiều năm này ngay lập tức phải đối mặt với thử thách khắc nghiệt về chi phí, tiến độ giao hàng và khả năng cạnh tranh quốc tế.
 
-Đối mặt với những thách thức thực tế này, Bộ Kinh tế Đài Loan đã điều chỉnh chính sách nội địa hóa trong các dự án chọn lựa khối vào khoảng năm 2025, thay thế những quy định cứng nhắc bằng cơ chế ESG linh hoạt và quản lý thực hiện, buộc chuỗi cung ứng nội địa phải chứng minh bản thân trên thị trường quốc tế về giá cả và chất lượng [^4] [^5]。 Sự chuyển hướng này không chỉ là sửa đổi pháp lý mà còn là một bài học trưởng thành nhưng cần thiết: ngành công nghiệp sản xuất của Đài Loan phải học cách cạnh tranh trực tiếp với các nhà cung cấp hàng đầu thế giới mà không có chiếc ô bảo hiểm.
+「Năm 2019, ba chữ 'quốc sản hóa' gần như là trọng tâm cốt lõi trên bàn đàm phán của tất cả các nhà phát triển trường gió với Bộ Kinh tế,」 nhà quan sát ngành công nghiệp chỉ ra, 「nhưng khi chuỗi cung ứng toàn cầu đối mặt với lạm phát và giá nguyên vật liệu tăng vọt, các quy định mua sắm bản địa quá cứng nhắc đã khiến tiến độ một số trường gió rơi vào trạng thái trì hoãn.」
 
-| Giai đoạn phát triển                                        | Lõi chính sách                                   | Thách thức chính                               | Tổng công suất lắp đặt (đến 2025-2026)         |
-| :---------------------------------------------------------- | :----------------------------------------------- | :--------------------------------------------- | :--------------------------------------------- |
-| **Giai đoạn khảo sát tiềm năng**                            | Chủ động của chính phát, khuyến khích thử nghiệm | Thiếu kinh nghiệm, phối hợp vùng biển khó khăn | Khoảng 2.3 GW                                  |
-| **Giai đoạn chọn lựa khối đầu tiên (R3.1)**                 | Yêu cầu nội địa hóa, cạnh tranh kết nối lưới     | Đại dịch, lạm phát và trì hoãn chuỗi cung ứng  | Vượt qua 4.4 GW [^2]                           |
-| **Giai đoạn chọn lựa khối thứ hai và tương lai (R3.2/3.3)** | ESG linh hoạt, bản đồ dài hạn                    | Công nghệ vùng biển sâu, cơn khát điện xanh    | Dự kiến đạt 5.3 GW vào cuối năm 2026 [^1] [^2] |
+Đối mặt với thách thức thực tế, Bộ Kinh tế vào khoảng năm 2025 đã thực hiện điều chỉnh quan trọng đối với chính sách quốc sản hóa trong phát triển theo khu vực, thay thế các quy định cứng nhắc bằng cơ chế quản lý ESG và thi hành hợp đồng linh hoạt hơn, buộc chuỗi cung ứng bản địa phải tự chứng minh mình trong bài kiểm tra về giá cả và chất lượng trên thị trường quốc tế [^4] [^5]. Cuộc chuyển hướng chính sách này không chỉ là sửa đổi pháp quy, mà còn là một lễ trưởng thành đau đớn nhưng cần thiết: ngành chế tạo Đài Loan phải học cách đối đầu trực tiếp với các nhà cung ứng hàng đầu toàn cầu mà không có chỗ che chở.
 
-> 📝 **Ghi chú biên tập:**
-> Ý định bảo vệ ngành công nghiệp nội địa là hoàn toàn đáng thông cảm, nhưng thị trường không chờ đợi người chậm lại. Khi các tập đoàn công nghệ như TSMC — núi Thái Bảo — cần gấp điện xanh để đáp ứng tiêu chuẩn thuế cacbon quốc tế và yêu cầu chuỗi cung ứng, sự cân bằng giữa hiệu quả và chi phí trở thành bài toán khó nhất cho những người soạn chính sách.
+| Giai đoạn phát triển                                            | Cốt lõi chính sách                           | Thách thức chính                                    | Dung lượng lắp đặt tích lũy (tính đến 2025-2026) |
+| :-------------------------------------------------------------- | :------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------- |
+| **Kỳ trình diễn tiềm năng**                                     | Chính phủ chủ đạo, khuyến khích trình diễn   | Thiếu kinh nghiệm, khó khăn phối hợp khu vực biển   | Khoảng 2,3 GW                                    |
+| **Giai đoạn 1 phát triển theo khu vực (R3.1)**                  | Yêu cầu quốc sản hóa, đấu thầu kết nối lưới  | Dịch bệnh, lạm phát và trễ nải chuỗi cung ứng       | Vượt 4,4 GW [^2]                                 |
+| **Giai đoạn 2 phát triển theo khu vực và tương lai (R3.2/3.3)** | ESG linh hoạt, bản đồ đường trung và dài hạn | Công nghệ vùng nước sâu, khát khao điện xanh cực độ | Dự kiến cuối 2026 đạt 5,3 GW [^1] [^2]           |
 
-### Tranh cãi lựa chọn nhà phát triển và cuộc đua chi phí điện
+> 📝 **Ghi chú người bảo tàng:**
+> Khát vọng bảo vệ ngành công nghiệp bản địa không thể chê vào đâu được, nhưng thị trường không chờ đợi những người chậm chân. Khi "thần sơn bảo quốc" TSMC và các ông lớn công nghệ khác cấp thiết cần điện xanh để đáp ứng yêu cầu về thuế carbon quốc tế và chuỗi cung ứng, việc cân bằng giữa hiệu quả và chi phí đã trở thành bài toán khó nhất đối với người lập chính sách.
 
-Khi gió ven biển của Đài Loan bước vào giai đoạn chọn lựa khối thứ hai (R3.2) và các bản nháp điều chỉnh sau này, mâu thuẫn cốt lõi của thị trường chuyển từ "có thể xây dựng được không" sang "ai sẽ chịu chi phí xây dựng cao". Các nhà phát triển quốc tế khi đối mặt với môi trường lãi suất cao toàn cầu, chi phí vay vốn tăng và thỏa thuận mua bán điện doanh nghiệp nội địa (CPPA) của Đài Loan, đã nhiều lần bày tỏ lo ngại về tỷ suất lợi nhuận. Một số công ty nước ngoài thậm chí đã chậm lại tốc độ đầu tư trong giai đoạn chuyển giao chính sách, buộc chính phủ phải cân bằng giữa "giữ giá điện xanh phải chăng" và "thu hút vốn quốc tế tiếp tục đầu tư". Sự phát triển của cơ chế lựa chọn này không chỉ quyết định số phận tài chính của dự án mà còn ảnh hưởng trực tiếp tới đường cong chi phí mà các doanh nghiệp công nghệ cao trong nước có thể tiếp cận được [^2]。
+### Trò chơi lựa chọn nhà thầu và sự kéo co chi phí điện giá trong phát triển theo khu vực
 
-## Hội thoại giữa ngư nghiệp và biển: Con đường đồng hành giữa người và cái cột gió
+Khi điện gió ngoài khơi Đài Loan bước vào giai đoạn 2 phát triển theo khu vực (R3.2) và các điều chỉnh tiếp theo của bản nháp lựa chọn nhà thầu, mâu thuẫn cốt lõi của thị trường đã chuyển từ "có xây dựng được hay không" sang "ai sẽ gánh vác chi phí xây dựng đắt đỏ". Các nhà phát triển quốc tế đối mặt với môi trường lãi suất cao toàn cầu, chi phí vốn tăng cao cũng như sự kéo co giữa giá mua điện cố định (FiT) bản địa Đài Loan và cơ chế hợp đồng mua bán điện doanh nghiệp (CPPA), nhiều lần bày tỏ lo ngại về tỷ suất lợi nhuận. Một số nhà đầu tư nước ngoài thậm chí làm chậm bước đầu tư trong giai đoạn chuyển giao chính sách, buộc chính phủ phải đi dây giữa "duy trì giá điện xanh thân thiện với người dân" và "thu hút vốn quốc tế tiếp tục afflux". Sự diễn biến của cơ chế lựa chọn nhà thầu này không chỉ quyết định sinh tử tài chính của các trường gió, mà còn tác động trực tiếp đến đường cong chi phí để ngành công nghệ cao trong nước tiếp cận được điện xanh giá cả phải chăng [^2].
 
-Điện gió ven biển không chỉ là những cấu trúc thép lạnh lùng và con số sản xuất điện, mà nó trực tiếp gắn liền với mạch sống hàng trăm năm của ngư dân ven biển phía tây của Đài Loan. Vùng biển ngoài khơi tỉnh Chương Đầu, Hà Lan và Tiêu Đông từng là trung tâm ngư nghiệp ven biển của Đài Loan. Khi những cái cột khổng lồ bừng xuất hiện, những ngư dân đầu tiên lo lắng: Cuộc sống của tôi ở đâu?
+## Đối thoại giữa ngư nghiệp và biển: Con đường cộng sinh của người đánh cá và những chiếc cối xay gió khổng lồ
 
-Trong quá trình thúc đẩy các dự án thử nghiệm ban đầu của Tập đoàn Điện lực Đài Loan, sự giao tiếp với hợp tác xã ngư nghiệp khu vực Chương Đầu đã trải qua bao lần tranh cãi và thương thảo [^3]。 Từ sự phản đối ban đầu, nghi ngờ cho đến các cuộc họp thảo luận và tham quan thực địa, hai bên dần tìm ra con đường có thể cùng tồn tại. Một số dự án đã bắt đầu thử nghiệm phát triển trại biển và phục hồi sinh thái trong khu vực xung quanh cột gió, biến những vùng biển từng bị cấm đánh cá thành nơi trú ẩn cho sinh vật biển.
+Điện gió ngoài khơi không chỉ là những cấu trúc thép lạnh lẽo và con số phát điện, nó trực tiếp xen kẽ vào mạch sống của dân đánh cá dọc bờ biển Tây Đài Loan suốt trăm năm qua. Biển ngoài khơi Trạch Hoa, Vân Lâm và Miêu Lịch từ xưa là trọng trấn của ngư nghiệp ven bờ Đài Loan. Khi những chiếc cối xay gió khổng lồ mọc lên từ mặt đất, nỗi lo đầu tiên của dân đánh cá là: Sinh kế của tôi ở đâu?
 
-Tuy nhiên, xung đột và đối thoại chưa hoàn toàn kết thúc. Cách tìm ra một đường thẳng bền vững giữa phát triển năng lượng xanh, quyền lợi ngư nghiệp địa phương và bảo vệ sinh thái biển vẫn là chi phí xã hội mà Đài Loan phải liên tục đối mặt khi hướng tới mục tiêu 2030 (dự kiến đạt 13GW) [^6]。
+Trong quá trình Công ty Điện lực Đài Loan (Taipower) thúc đẩy các trường gió thử điểm sớm, việc giao tiếp với Hội ngư nghiệp Trạch Hoa và các địa phương khác đã trải qua vô số lần kéo dài và đàm phán [^3]. Từ sự kháng cự, hoài nghi ban đầu, đến các buổi tọa đàm và thực địa khảo sát sau này, hai bên đã từng bước tìm ra con đường có thể cho "ngư nghiệp cộng sinh". Một số trường gió bắt đầu thử thúc đẩy trang trại biển và phục hồi sinh thái ở các vùng biển quanh cối xay gió, khiến những vùng biển vốn yên tĩnh do cấm khai thác, ngược lại trở thành nơi trú ẩn cho sinh vật biển.
 
-### Đối mặt với tuổi thọ 20 năm và triển khai tuần hoàn kinh tế
+Tuy nhiên, xung đột và đối thoại chưa kết thúc hoàn toàn. Làm thế nào để tìm ra một đường cân bằng bền vững giữa phát triển năng lượng xanh, quyền đánh cá在地 và bảo vệ sinh thái biển, vẫn là chi phí xã hội mà Đài Loan phải liên tục đối mặt khi tiến tới mục tiêu lắp đặt năm 2030 (dự kiến đạt 13 GW) [^6].
 
-Khi những cái cột gió ven biển đầu tiên trên eo biển Đài Loan hoạt động vượt qua một thập kỷ, một thách thức tiềm ẩn khác bắt đầu bề mặt — quản lý vòng đời và thu hồi của cột gió。 Tuổi thọ thiết kế của cột gió ven biển thường là từ 20 đến 25 năm, và những lá cánh khổng lồ thường sử dụng vật liệu tổng hợp (như sợi thủy tinh và nhựa phụ), rất khó phân hủy tự nhiên hoặc tái chế truyền thống。
+### Đón đầu việc tháo dỡ và kinh tế tuần hoàn sau 20 năm役期
 
-Trong khi Đài Loan đang vội vã lắp đặt cột gió, việc xử lý lượng chất thải lá cánh khổng lồ trong tương lai, tháo dỡ nền tảng dưới nước hoặc tái sử dụng tại chỗ, hiện vẫn ở giai đoạn ban đầu của quy định pháp lý và kỹ thuật。 Làm thế nào để xây dựng một nền kinh tế tuần hoàn năng lượng xanh nội địa sẽ trở thành thử thách kéo dài tiếp theo của gió ven biển Đài Loan sau khi sản lượng điện được tạo ra。
+Khi lô đầu tiên các cối xay gió ngoài khơi ở Biển Đài Loan vận hành hơn mười năm, một thách thức ẩn hiện đang nổi lên — quản trị vòng đời và tháo dỡ tái chế cối xay gió. Thiết kế tuổi thọ của cối xay gió ngoài khơi đa số từ 20 đến 25 năm, cánh quạt khổng lồ đa dùng vật liệu tổng hợp (như sợi thủy tinh và nhựa epoxy), rất khó phân hủy tự nhiên hoặc tái chế truyền thống.
 
-## Kết luận: Số phận của một đảo quốc được thổi bởi cơn gió biển
+Trong khi đẩy nhanh việc triển khai cối xay gió, đối với việc xử lý lượng lớn rác thải cánh quạt trong tương lai, tháo dỡ cơ sở dưới nước hoặc tái sử dụng tại chỗ, Đài Loan hiện vẫn ở giai đoạn đầu xây dựng quy định pháp luật và kỹ thuật. Làm thế nào để xây dựng kinh tế tuần hoàn xanh bản địa, sẽ là bài kiểm tra dài hạn tiếp theo mà điện gió ngoài khơi Đài Loan phải đối mặt sau sản lượng phát điện.
 
-Đứng ở bờ biển Thung Chương hay Chương Đầu và nhìn xa xa, những cái cột gió ven biển trong ánh hoàng hôn như một hàng dài những người canh giữ khổng lồ im lặng, quay đều quay tròn. Chúng không chỉ cung cấp cho Đài Loan một nguồn điện xanh ổn định cho các doanh nghiệp công nghệ cao mà còn chứng kiến sự thông minh sống còn của một quốc gia biển khi phải đối mặt với cơn gió của biến đổi khí hậu toàn cầu và áp lực địa chính trị kép.
+## Kết语: Số phận đảo quốc dưới gió biển
 
-Từ những sự khám phá ban đầu, va chạm chính sách cho đến bây giờ khi bước vào biển xa hơn, câu chuyện của gió ven biển Đài Loan chưa bao giờ kết thúc. Đây không chỉ là một dự án chuyển đổi năng lượng mà còn là một bản thái thoại hiện đại về can đảm, sự hy sinh và sự biến đổi trên biển.
+Đứng nhìn xa từ đường bờ biển Đài Trung hay Trạch Hoa, những cối xay gió ngoài khơi trong tàn dương như một hàng rào những người canh gác khổng lồ im lặng, quay mượt mà. Chúng không chỉ liên tục cung cấp điện xanh then chốt cho ngành công nghệ cao Đài Loan, còn chứng kiến sự khôn ngoan求生 của một quốc gia đảo trước sự vây hãm kép của biến đổi khí hậu toàn cầu và chính trị địa lý.
+
+Từ sự摸索 ban đầu, va chạm chính sách, đến nay tiến về biển sâu xa hơn, câu chuyện điện gió ngoài khơi Đài Loan còn rất xa mới kết thúc. Đây không chỉ là một công trình chuyển đổi năng lượng, mà là một sử thi hải dương đương đại về lòng dũng cảm, sự thỏa hiệp và sự biến đổi.
 
 ---
 
 ## Tài liệu tham khảo
 
-[^1]: [Bộ Kinh tế — Kế hoạch phát triển dài hạn của gió ven biển Đài Loan tăng trưởng vữ chắc](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123431) — Bộ Kinh tế tóm tắt hợp tác liên bộ về không gian biển có thể lắp đặt gió ven biển, dự kiến thêm 15-18GW công suất khả dụng.
+[^1]: [Bộ Kinh tế — Quốc gia chúng ta quy hoạch bản đồ đường phát triển trung và dài hạn cho điện gió ngoài khơi, ổn định tăng cường điện xanh cho ngành công nghiệp](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123431) — Bộ Kinh tế giải thích hợp tác liên bộ hội thẩm định không gian biển có thể lắp đặt điện gió ngoài khơi, dự kiến mới tăng 15 đến 18 GW dung lượng có thể khai thác.
 
-[^2]: [Bộ Kinh tế — Hội thảo giải thích dự thảo lựa chọn khối thứ ba sẽ đánh giá khả năng thực hiện của nhà phát triển](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=121567) — Đến cuối năm 2025, tổng công suất lắp đặt gió ven biển của Đài Loan đạt 4.4GW, tổng đầu tư năng lượng xanh đạt 3 tỷ USD.
+[^2]: [Bộ Kinh tế — Triển khai hội thảo giải thích bản nháp lựa chọn nhà thầu kỳ phát triển khu vực lần thứ 3, tập trung vào năng lực thực hiện hợp đồng của doanh nghiệp](https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=121567) — Tính đến cuối năm 2025, dung lượng lắp đặt điện gió ngoài khơi của Đài Loan đạt 4,4 GW, tổng đầu tư năng lượng xanh tích lũy đạt 3 tỷ USD.
 
-[^3]: [Tập đoàn Điện lực Đài Loan — 【Kết nối địa phương】Con đường đồng hành giữa người và gió ven biển hướng tới phát triển bền vững đa dạng](https://service.taipower.com.tw/tpcjournal/article/7822) — Tập đoàn Điện lực Đài Loan thúc đẩy dự án thử nghiệm gió ven biển đầu tiên, giao tiếp với hợp tác xã ngư nghiệp khu vực Chương Đầu và ngư dân địa phương.
+[^3]: [Công ty Điện lực Đài Loan — 【Điện thông tại địa】 Con đường cộng sinh điện gió ngoài khơi, ngành thủy sản tiến tới phát triển bền vững đa dạng](https://service.taipower.com.tw/tpcjournal/article/7822) — Điện lực Đài Loan thúc đẩy khu vực điện gió ngoài khơi giai đoạn đầu tiên, chia sẻ kinh nghiệm giao tiếp cộng sinh với Hội thủy sản khu vực Tràng Hoa và ngư dân địa phương.
 
-[^4]: [Báo cáo — Nội địa hóa trước khi thả nở: Chuỗi cung ứng gió ven biển nội địa của Đài Loan có đứng vững trên sân đấu quốc tế?](https://www.twreporter.org/a/after-relaxing-local-content-requirements-challenges-for-offshore-wind-supply-chain) — Khám phá cơ hội và thách thức khi chính sách nội địa hóa gió ven biển của Đài Loan được thả nở sau 7 năm thực hiện.
+[^4]: [The Reporter — Quốc gia hóa tháo gỡ sớm: Chuỗi cung ứng điện gió ngoài khơi bản địa có đứng vững trên đường đua quốc tế không?](https://www.twreporter.org/a/after-relaxing-local-content-requirements-challenges-for-offshore-wind-supply-chain) — Thảo luận cơ hội và thách thức khi chính sách quốc gia hóa điện gió ngoài khơi của Đài Loan sau 7 năm thực hiện được tháo gỡ sớm.
 
-[^5]: [Tự do Thời báo — Chỉ có một trận đấu này! Nhìn nhận xu hướng tương lai của thị trường gió ven biển Đài Loan không thể bỏ lỡ](https://market.ltn.com.tw/article/7921) — Khám phá quản lý bảo trì và khả năng cạnh tranh của chuỗi cung ứng địa phương, mở rộng quy mô gió ven biển của Đài Loan.
+[^5]: [Tự do Thời báo — Chỉ có duy nhất buổi này! Thấu hiểu xu hướng tương lai thị trường điện gió ngoài khơi Đài Loan không thể bỏ lỡ](https://market.ltn.com.tw/article/7921) — Thảo luận quản lý vận hành bảo trì khu vực gió và khả năng cạnh tranh phát triển bản địa hóa chuỗi cung ứng ngành, mở rộng quy mô điện gió ngoài khơi Đài Loan.
 
-[^6]: [Reuters — Các dự án gió ven biển của Đài Loan sẽ chuyển sang vùng biển sâu đòi hỏi sự hỗ trợ nhà nước thêm](https://www.reuters.com/sustainability/climate-energy/taiwans-offshore-wind-projects-to-move-deeper-waters-requiring-more-state-support) — Khám phá những thách thức kỹ thuật và tài chính khi các dự án gió ven biển của Đài Loan chuyển sang vùng biển sâu.
+[^6]: [Reuters — Các dự án điện gió ngoài khơi Đài Loan chuyển sang nước sâu hơn, cần thêm hỗ trợ từ nhà nước](https://www.reuters.com/sustainability/climate-energy/taiwans-offshore-wind-projects-to-move-deeper-waters-requiring-more-state-support) — Thảo luận thách thức kỹ thuật và tài chính khi các dự án điện gió ngoài khơi Đài Loan tiến về vùng nước sâu hơn.
 
-[^7]: [Norton Rose Fulbright — Toàn cảnh chính sách gió ven biển toàn cầu: Đài Loan](https://www.nortonrosefulbright.com/en/knowledge/publications/e50b5c34/global-offshore-wind-taiwan) — Tổng quan chính sách gió ven biển của Đài Loan, mục tiêu đạt 5.3GW vào cuối năm 2026 và 13GW vào năm 2030.
+[^7]: [Norton Rose Fulbright — Điện gió ngoài khơi toàn cầu: Đài Loan](https://www.nortonrosefulbright.com/en/knowledge/publications/e50b5c34/global-offshore-wind-taiwan) — Tổng quan chính sách điện gió ngoài khơi với mục tiêu chính phủ Đài Loan đạt 5,3 GW vào cuối năm 2026 và 13 GW vào năm 2030.
 
-[^8]: [Tự do Thời báo — Điện gió ven biển vượt qua 10 tỷ kWh, công suất xếp hạng thứ năm toàn cầu, Tổng thống Lai tiết lộ 3 chiến lược cốt lõi](https://news.ltn.com.tw/news/politics/breakingnews/5515344) — Đài Loan lắp đặt tổng cộng 508 cái cột gió ven biển, tổng công suất lắp đặt đạt 4.9GW, xếp hạng thứ năm toàn cầu.
+[^8]: [Tự do Thời báo — Điện gió ngoài khơi phát điện vượt 10 tỷ kWh, dung lượng nhảy lên thứ 5 toàn cầu; Tổng thống Lai công bố 3 chiến lược cốt lõi](https://news.ltn.com.tw/news/politics/breakingnews/5515344) — Đài Loan lắp đặt tổng cộng 508 máy điện gió ngoài khơi, tổng dung lượng lắp đặt tích lũy đạt 4,9 GW, xếp hạng thứ 5 toàn cầu.

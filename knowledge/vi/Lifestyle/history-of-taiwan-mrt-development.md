@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '650297302f'
-sourceContentHash: 'sha256:a2625abf2f2c9ac6'
-sourceBodyHash: 'sha256:be7ef9d711a97133'
-translatedAt: '2026-11-20T08:30:00.384433+00:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T20:35:00.042029+00:00'
 ---
 
 # Lịch sử phát triển hệ thống tàu điện ngầm Đài Loan: Một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc
@@ -235,26 +235,34 @@ Nhìn từ một góc độ khác, tàu điện ngầm Đài Loan cũng là mộ
 > **💡 Quan điểm quốc tế**
 > Khi tàu điện ngầm Singapore gặp khó khăn, họ đã tìm kiếm sự giúp đỡ từ Tàu điện ngầm Đài Bắc; Tàu điện ngầm Đài Bắc đã cử các nhân viên cấp phó dẫn đoàn đến Singapore để cung cấp kinh nghiệm bảo trì. Tàu điện ngầm Đài Bắc đã chuyển mình từ "sinh viên" trong những năm 1990 thành "giáo viên" của các thành phố khác trong những năm 2010. Sự thay đổi vai trò này đánh dấu sự trưởng thành của Đài Loan trong lĩnh vực xây dựng công cộng.
 
-## Triển vọng: Mạng lưới mở rộng và thách thức tương lai
+## Triển vọng: Mạng lưới đang mở rộng và những thách thức tương lai
 
-Tính đến năm 2026, hệ thống tàu điện ngầm Đài Loan vẫn đang tiếp tục mở rộng:
+Tính đến năm 2026, hệ thống đường sắt đô thị (MRT) của Đài Loan vẫn đang tiếp tục mở rộng:
 
-1. **Khai trương mới vào năm 2026**: Tuyến Tam Anh (Xinbei Sanying) của Tân Bắc (thử nghiệm từ ngày 30 tháng 6).
-2. **Đang thi công**: Tuyến Xanh Đào Viên (giai đoạn đầu dự kiến hoàn thành vào năm 2026), tuyến vòng quanh Nam-Bắc của Đài Bắc, tuyến Vạn Đại (Wan Da) của Tân Bắc, tuyến Vàng Cao Hùng, tuyến Lam Đài Trung (bắt đầu lắp ráp tại nhà máy vào tháng 6 năm 2025).
-3. **Đang quy hoạch**: Tàu điện ngầm Keelung, đường sắt nhẹ Tân Trúc, tàu điện ngầm Đài Nam.
+1. **Khánh thành mới vào năm 2026**: Tuyến Sanyin (New Taipei) (vận hành thử nghiệm từ ngày 30 tháng 6).
+2. **Đang thi công**: Tuyến Xanh (Green Line) tại Đào Viên (giai đoạn 1 dự kiến hoàn thành vào năm 2026), các đoạn vòng cung Bắc-Nam của Tuyến Vòng quanh (Circular Line) tại Đài Bắc, tuyến Wandai (New Taipei), tuyến Vàng (Yellow Line) tại Cao Hùng, và tuyến Xanh dương (Blue Line) tại Đài Trung (khởi công xưởng bảo dưỡng vào tháng 6 năm 2025).
+3. **Đang quy hoạch**: MRT Cơ Long, đường sắt nhẹ Tân Trúc, MRT Đài Nam.
 
-Một xu hướng thú vị là: các tuyến mới ngày càng áp dụng hệ thống không người lái. Từ hệ thống VAL của tuyến Mộc Sách đến hoạt động tự động hoàn toàn của tuyến vòng quanh, Đài Loan đang chuyển từ "nhập khẩu công nghệ nước ngoài" sang "năng lực tích hợp độc lập".
+```tw-map
+Hệ thống MRT của ba vùng đô thị Bắc, Trung, Nam hoạt động theo lịch trình ngày 6 tháng 8 năm 2026
+Vùng đô thị Đài Bắc: MRT Đài Bắc, MRT Sân bay Đào Viên, MRT Tân Bắc | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Cao Hùng: MRT và đường sắt nhẹ | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Đài Trung: Tuyến Xanh (Green Line) | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Nguồn: Mini Taiwan Pulse (Migu); Lịch trình TDX của Bộ Giao thông
+```
 
-Nhưng thách thức thực sự là: khi Đài Loan bước vào xã hội siêu lão hóa, hệ thống tàu điện ngầm sẽ ứng phó như thế nào? Cơ sở vật chất không rào cản có theo kịp nhu cầu không? Cơ chế điều chỉnh giá vé có hợp lý không? Và vấn đề cơ bản nhất—trong xu hướng dân số giảm, các tuyến này có thể duy trì lượng hành khách được bao lâu?
+Một xu hướng thú vị là: ngày càng có nhiều tuyến đường mới áp dụng hệ thống lái tự động không người lái. Từ hệ thống VAL của tuyến Wuzhou đến vận hành hoàn toàn tự động của Tuyến Vòng quanh, Đài Loan đang chuyển mình từ việc "nhập khẩu công nghệ nước ngoài" sang "năng lực tích hợp tự chủ".
 
-> **📝 Ghi chú của người biên tập**
-> 30 năm trước, Đài Loan thậm chí còn chưa có một km tàu điện ngầm nào. Ngày nay, tàu điện ngầm là danh thiếp thuyết phục nhất về văn minh đô thị của Đài Loan. Mỗi toa xe yên tĩnh và trật tự, mỗi sân ga sạch sẽ và sáng sủa đều đang kể câu chuyện hòn đảo này đã học cách "sống công cộng".
+Tuy nhiên, thách thức thực sự nằm ở chỗ: khi Đài Loan bước vào xã hội siêu già, hệ thống MRT sẽ phải ứng phó như thế nào? Liệu các cơ sở hạ tầng không rào cản có kịp đáp ứng nhu cầu? Cơ chế điều chỉnh giá vé có hợp lý hay không? Và vấn đề cốt lõi nhất — trong xu hướng giảm dân số, lưu lượng hành khách của các tuyến này có thể duy trì được bao lâu?
+
+> **📝 Ghi chú của người biên soạn**
+> 30 năm trước, Đài Loan thậm chí còn chưa có nổi một km đường sắt đô thị. Ngày nay, MRT đã trở thành tấm danh thiếp thuyết phục nhất cho nền văn minh đô thị của Đài Loan. Mỗi toa tàu yên tĩnh, trật tự, mỗi sân ga sạch sẽ và sáng sủa đều đang kể câu chuyện về cách hòn đảo này học được khái niệm "đời sống công cộng".
 >
-> Cái giá phải trả là hơn 2 nghìn tỷ NTD và nhiều sinh mạng. Liệu cái giá đó có xứng đáng không? Câu hỏi này không có câu trả lời tiêu chuẩn. Nhưng ít nhất, chúng ta đã đối mặt một cách trung thực với cái giá đó.
+> Cái giá phải trả là hơn NT$2 nghìn tỷ và sinh mạng của nhiều người. Liệu cái giá đó có xứng đáng? Câu hỏi này không có đáp án tiêu chuẩn. Nhưng ít nhất, chúng ta đã đối mặt với những mất mát đó một cách trung thực.
 
-Từ học phí 1.64 tỷ NTD của công ty Matra người Pháp, đến 4 sinh mạng thiệt mạng trong vụ dầm thép Đài Trung, và cho đến hệ thống tàu điện ngầm nổi tiếng về sự đúng giờ ngày nay—lịch sử phát triển tàu điện ngầm Đài Loan là một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc.
+Từ khoản học phí 1,64 tỷ franc Pháp cho công nghệ Matra, đến 4 sinh mạng mất đi do sự cố rơi dầm thép tại Đài Trung, và giờ đây là hệ thống MRT nổi tiếng với sự đúng giờ — lịch sử phát triển MRT của Đài Loan là một cuốn biên niên sử về sự tiến hóa đô thị được viết bằng máu và tiền bạc.
 
-Nó đã chứng minh một điều: một xã hội có thể học hỏi từ sai lầm, có thể xây dựng nên một hệ thống tốt hơn từ cái giá phải trả đau đớn. Nhưng điều kiện tiên quyết là chúng ta phải đối mặt trung thực với những cái giá đó, chứ không được quên chúng.
+Nó chứng minh một điều: một xã hội có thể học hỏi từ những sai lầm, có thể xây dựng những chế độ tốt hơn từ những cái giá đắt đỏ. Nhưng với điều kiện tiên quyết là chúng ta phải trung thực đối mặt với những cái giá đó, thay vì lãng quên chúng.
 
 ## Đọc thêm
 

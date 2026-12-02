@@ -1,15 +1,15 @@
 ---
-title: 'Lâm Gia Trần: Từ viết lời cho nhóm Địa Cầu đến vũ đạo quán cơm tấm, biến sự ngăn nắp của thần tượng thành cách hát thả lỏng của riêng mình'
-description: 'Năm 2022, Lâm Gia Trần vào tầm mắt công chúng với vai trò thành viên nhóm Địa Cầu trong chương trình {Ngôi Sao Nguyên Tử}, đồng thời tham gia viết lời bài hát chung kết. Năm 2026, anh hoàn thành bản Demo 「Love Me Again」 trong phòng riêng, từ tiếng gầm rock sang những bước nhảy quán cơm tấm ở các ngõ Đài Bắc ban đêm. Điều thú vị nhất trong con đường này là anh không rời khỏi khuôn khổ thần tượng, mà cách anh viết lại cảm giác sống sót trở lại sân khấu, biến kinh nghiệm nhóm trở thành màu sắc cơ bản của sáng tạo cá nhân.'
+title: 'Lâm Gia Thân: Từ viết lời cho đội Earth đến vũ điệu meme tại quán ăn sáng, biến sự chỉnh chu của thần tượng thành sự thư giãn của chính mình'
+description: 'Thành viên nam nhóm Đài Loan Ozone, sáng tác cá nhân Lâm Gia Thân, năm 2022 từ "Nguyên tử thiếu niên" đội Earth bước vào tầm nhìn đại chúng, tham gia viết lời bài hát chung kết, và chính thức ra mắt với tư cách thành viên Ozone. Năm 2026 anh hoàn thành Demo "Love Me Again" trong phòng, từ la hét rock tiến về đêm phố Taipei và các bước nhảy quán ăn sáng, cùng năm tháng 8 một ngày hoàn thành hai buổi Fan Concert cá nhân đầu tiên, vé mở bán lập tức hết. Anh không bỏ qua sự chỉnh chu của thần tượng, mà là đưa kinh nghiệm nhóm và cảm nhận cuộc sống viết lại lên sân khấu, biến thành sự thư giãn của riêng mình.'
 date: 2026-08-21
 category: 'People'
 tags:
   [
-    'Lâm Gia Trần',
+    'Lâm Gia Thân',
     'Ozone',
-    'Ngôi Sao Nguyên Tử',
-    'Âm nhạc pop Đài Loan',
-    'Sáng tạo thần tượng',
+    'Nguyên tử thiếu niên',
+    'Nhạc pop Đài Loan',
+    'Sáng tác thần tượng',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -22,16 +22,16 @@ imageLicense: 'Attribution'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan.nch.ntnu.apo-hsu.2005-10a.altonthompson.jpg'
 readingTime: 6
 rationale:
-  why_this_hook: 'Kết nối vũ đạo quán cơm tấm, bản Demo phòng riêng và phần trình diễn không cắm điện để theo dõi sự chuyển đổi của Lâm Gia Trần từ thành viên nhóm đến người sáng tạo cá nhân.'
-  whats_excluded: 'Không đặt chuyện tình cảm cá nhân hay tin tức chưa được chính bản thân hoặc công ty ghi âm xác nhận vào cốt lõi của nhân vật.'
-  where_it_hedges: 'Áp dụng phân tích giáo dục cho ý nghĩa của công việc, yêu cầu sự kiên bền về sự kiện chỉ sử dụng trang bài viết cụ thể và trang công việc chính thức.'
-  whos_pushing_back: 'Chuyển đổi thần tượng không bằng rời khỏi nhóm, bài viết giữ lại mối quan hệ thành viên Ozone và bối cảnh sáng tạo nhóm.'
-curation: incubating
+  why_this_hook: '以早餐店舞步、房間 Demo 與不插電演出串起林佳辰從團體成員到個人創作者的轉向。'
+  whats_excluded: '不把未經本人或唱片公司證實的私人戀情與八卦作為人物核心。'
+  where_it_hedges: '對作品意義採策展分析，事實主張只使用具體文章頁與官方作品頁。'
+  whos_pushing_back: '偶像轉型不等於離開團體，文章保留 Ozone 成員關係與團體創作脈絡。'
+curation: 'incubating'
 translatedFrom: 'People/林佳辰.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:11fc2d2ddbeac051'
 sourceBodyHash: 'sha256:ecc6d9a502536bda'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-02T20:40:01.715174+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Lâm Gia Trần đầu tiên tham gia viết lời cho nhóm Địa Cầu trong chương trình {Ngôi Sao Nguyên Tử}, sau đó ra mắt với vai trò thành viên Ozone. Năm 2026, anh đặt sáng tạo cá nhân vào bản Demo phòng riêng, Đài Bắc ban đêm và buổi Fan Concert cá nhân đầu tiên: từ tác phẩm rock, nhạc nền phim đến 「Love Me Again」, anh không từ bỏ sự ngăn nắp của thần tượng, mà viết lại cảm giác thả lỏng vào sân khấu.
