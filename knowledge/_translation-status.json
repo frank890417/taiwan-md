@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-02T16:25:32+08:00",
-    "zhCommitHead": "c83013b7d4",
+    "lastUpdated": "2026-12-02T16:38:11+08:00",
+    "zhCommitHead": "a8abae0b5c",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1150,
-        "stale": 24,
+        "fresh": 1151,
+        "stale": 23,
         "metadata_stale": 25,
         "missing": 1,
         "orphan": 0
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1148,
-        "stale": 25,
+        "fresh": 1149,
+        "stale": 24,
         "metadata_stale": 24,
         "missing": 3,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1200,
-        "fresh": 1147,
-        "stale": 28,
+        "fresh": 1148,
+        "stale": 27,
         "metadata_stale": 22,
         "missing": 3,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1153,
-        "stale": 21,
+        "fresh": 1154,
+        "stale": 20,
         "metadata_stale": 23,
         "missing": 3,
         "orphan": 0
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1104,
-        "stale": 40,
+        "fresh": 1105,
+        "stale": 39,
         "metadata_stale": 53,
         "missing": 3,
         "orphan": 0
@@ -6032,18 +6032,18 @@
         "ko": {
           "path": "ko/Music/taiwan-music-festival-culture.md",
           "translatedFrom": "Music/台灣音樂祭文化.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:05a94f16d833d02e",
-          "sourceBodyHash": "sha256:7c772c535d0e1d4c",
-          "translatedAt": "2026-11-17T18:23:53.264149+00:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:fcba920b4b1dd60a",
+          "sourceBodyHash": "sha256:196678b77f10940a",
+          "translatedAt": "2026-12-02T14:53:14+08:00",
           "translationLastCommit": "2e8d5092",
           "translationLastModified": "2026-11-18T03:52:23+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 20660,
+          "footnoteDefs": 10,
+          "bytes": 20928,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (10→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Music/taiwan-music-festival-culture.md",
@@ -14590,18 +14590,18 @@
         "vi": {
           "path": "vi/Economy/largan-precision-when-craftsmanship-meets-architectural-revolution.md",
           "translatedFrom": "Economy/台灣企業：大立光電.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:74469a54ad5b9ae3",
-          "sourceBodyHash": "sha256:4ac8e9cdef3a165c",
-          "translatedAt": "2026-07-31T00:00:00Z",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:fa03907b86ce65da",
+          "sourceBodyHash": "sha256:73c0ec0bf4cc33ed",
+          "translatedAt": "2026-12-02T08:23:56.107449+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 28129,
+          "footnoteDefs": 5,
+          "bytes": 30662,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/largan-precision-when-craftsmanship-meets-architectural-revolution.md",
@@ -34930,20 +34930,18 @@
         "ru": {
           "path": "ru/Technology/taiwan-tech-storytelling.md",
           "translatedFrom": "Technology/台灣科技說故事.md",
-          "sourceCommitSha": "18585807",
-          "sourceContentHash": "sha256:056a94a81916a22b",
-          "sourceBodyHash": "sha256:805b10284be61867",
-          "translatedAt": "2026-09-12T11:18:17+08:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:e9392e4cc5595fb2",
+          "sourceBodyHash": "sha256:a1b5cb8f0824e11b",
+          "translatedAt": "2026-12-02T08:30:33.203891+00:00",
           "translationLastCommit": "7d2147b6",
           "translationLastModified": "2026-10-10T23:19:55+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 51403,
+          "bytes": 51824,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taiwan-tech-storytelling.md",
@@ -36398,8 +36396,8 @@
           "sourceContentHash": "sha256:6b7167435cce6612",
           "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
           "translatedAt": "2026-12-02T08:12:45.960722+00:00",
-          "translationLastCommit": "bc2d83a7",
-          "translationLastModified": "2026-11-18T01:58:45+08:00",
+          "translationLastCommit": "a8abae0b",
+          "translationLastModified": "2026-12-02T16:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 69907,
@@ -37434,20 +37432,18 @@
         "en": {
           "path": "en/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "f024e87e7",
-          "sourceContentHash": "sha256:a50aa44ff04babb9",
-          "sourceBodyHash": "sha256:729d7ab175048563",
-          "translatedAt": "2026-11-19T09:30:18.587116+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:53204fc8cdcc05a0",
+          "sourceBodyHash": "sha256:308aaeecf6d9f871",
+          "translatedAt": "2026-12-02T08:32:05.238636+00:00",
           "translationLastCommit": "d84214f4",
           "translationLastModified": "2026-11-19T17:35:23+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 52876,
+          "bytes": 52812,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-semiconductor-industry.md",
@@ -55725,20 +55721,18 @@
         "de": {
           "path": "de/Lifestyle/history-of-taiwan-mrt-development.md",
           "translatedFrom": "Lifestyle/台灣捷運發展史.md",
-          "sourceCommitSha": "650297302f",
-          "sourceContentHash": "sha256:a2625abf2f2c9ac6",
-          "sourceBodyHash": "sha256:be7ef9d711a97133",
-          "translatedAt": "2026-11-20T08:26:27.223868+00:00",
+          "sourceCommitSha": "a4f368cf73",
+          "sourceContentHash": "sha256:d899977bf03dba22",
+          "sourceBodyHash": "sha256:f811f7974ab8aa39",
+          "translatedAt": "2026-12-02T08:31:18.419630+00:00",
           "translationLastCommit": "241f0abd",
           "translationLastModified": "2026-11-20T16:38:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 26960,
+          "bytes": 27922,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+8 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -122314,8 +122308,8 @@
           "sourceContentHash": "sha256:a7dc8d1152c0f436",
           "sourceBodyHash": "sha256:5272c869278fa371",
           "translatedAt": "2026-12-02T06:54:03.945332+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "a8abae0b",
+          "translationLastModified": "2026-12-02T16:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 68,
           "bytes": 76695,
