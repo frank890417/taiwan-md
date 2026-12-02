@@ -1558,6 +1558,7 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **為什麼這批**：v3.0 全站審計——867 篇只有 5.8% 用視覺模組，這 8 篇是「數字最密集卻零模組」的深度文，每篇已標出最該視覺化的段落與適配模組（如高教大學數量表→tw-line、颱風氣候情境表→tw-heatmap、淨零現況-目標→tw-slope）。模組工具鏈 v3.0 已備齊（19 模組＋viz-health 結構閘門）
   - 執行方式：不專門開 batch session；這 8 篇任何一篇因其他訊號進 REWRITE/EVOLVE 時，Stage 2 視覺化思考照報告 §3.3 的段落標記做，做完在本條 Dev log 劃記
   - **Dev log 2026-07-17**：~~台灣高等教育擴張與退場~~ ✅ 完成（session highered-evolve 全程 EVOLVE 時一併做，`2bd1d5e03`）——報告 §3.3 標記的「大學數量表→tw-line」如實執行，另加碼 tw-line 學生數鐘形＋tw-timeline 退場機制遲到史＋tw-stat 三帳單數字，共 4 模組。**驗證了本條的執行方式假設**（不開 batch session、搭其他訊號的順風車）真的會發生。剩 7 篇：台灣醫療與全民健保、公視、Computex、台灣氣候危機與淨零轉型、營養午餐、颱風、台灣鐵道史
+  - **Dev log 2026-12-02**：~~Computex~~ ✅ 完成（session computex-rewrite 因查證觸發整篇重寫時一併做）：tw-timeline 四個轉折、tw-bars 歷年參展廠商數、tw-stat 2026 規模、tw-note 買主口徑說明，共 4 模組。剩 6 篇：台灣醫療與全民健保、公視、台灣氣候危機與淨零轉型、營養午餐、颱風、台灣鐵道史
   - 判準提醒：數值矩陣／趨勢／現況-目標才轉模組；質性對照表留表格（graph.md §九）
 - **Reference**: reports/viz-module-evolution-2026-07-16.md §3.3（8 篇逐段標記）＋ §3.2（Politics 12 篇零模組，選舉內容進場時一併吃）
 

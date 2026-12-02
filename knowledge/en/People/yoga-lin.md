@@ -1,164 +1,165 @@
 ---
-title: "Yoga Lin: From a 25/25 'Creep,' to 17 Years Learning He Didn't Need to Be Perfect"
-description: "On July 6, 2007, 20-year-old Yoga Lin scored a perfect 25 out of 25 from judges with Radiohead's 'Creep' to win the first season of 'Super Star Avenue.' He then failed three times to win the Golden Melody Best Male Vocalist award, and from 2018 was stopped by irritable bowel syndrome for six years. Not until 2024's 'Love, Lord' — on which he co-produced with three others — did he finally say: 'The old me was very demanding, always hoping to deliver the best performance.' It took 17 years to learn one thing: stop chasing perfection."
-category: People
+title: 'Yoga Lin: From a Perfect 25-Point "Creep" to Admitting He Doesn''t Need Perfection — 17 Years Later'
+description: 'First-season champion of *One Million Star*, Yoga Lin scored a perfect 25 with Radiohead''s "Creep" at age 20 in 2007, defining a generation of Mandopop heartbreak anthems with "Liar" and "Waste," yet came up short for Best Male Singer at the Golden Melody Awards three times. Sidelined by IBS from 2018, he took eight years to release his next album; in 2024''s *Love, Lord* he served as one of four producers, admitting "the old me was picky, always wanting the best performance" — and factoring his collaborators'' sleep health into decisions. The lesson of 17 years: stop chasing perfection.'
+date: 2026-04-20
+category: 'People'
 tags:
-  - 'People'
-  - 'Yoga Lin'
-  - 'Lin You-jia'
-  - 'Super Star Avenue'
-  - 'Mandopop'
-  - 'Golden Melody Awards'
-  - 'Love Lord'
-  - 'singer'
-  - 'producer'
-  - 'Pingtung'
+  [
+    'People',
+    'Yoga Lin',
+    'One Million Star',
+    'Mandopop',
+    'Golden Melody Awards',
+    'Love Lord',
+    'Singer',
+    'Producer',
+    'Pingtung',
+  ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
-date: 2026-04-20
-readingTime: 10
+featured: false
 lastVerified: 2026-05-18
 lastHumanReview: false
-researchReport: reports/research/2026-04/林宥嘉.md
+researchReport: 'reports/research/2026-04/林宥嘉.md'
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林宥嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:81084f8c4d60488a'
 sourceBodyHash: 'sha256:e37ed40c36801365'
-translatedAt: '2026-05-01T12:53:58+08:00'
-featured: false
+translatedAt: '2026-11-30T06:57:57+08:00'
 ---
 
-> **30-second overview:**
-> Yoga Lin is the champion of the first season of "Super Star Avenue," winning with a perfect 25/25 score on "Creep" on July 6, 2007. He defined an entire generation of Mandopop heartbreak songs with "Lies," "Waste," and "Heartache," yet failed three times in his bids for the Golden Melody Best Male Vocalist award. In 2016 he served as executive producer on his own album "Today Is Open" for the first time; from 2018 severe irritable bowel syndrome stopped him for eight years; in 2024's "Love, Lord" he served as one of four producers, and told a reporter: "The old me was very demanding, always hoping to deliver the best performance." That was the first time in 17 years he admitted that perfectionism was the problem, not the goal.
+> **30-Second Overview:**
+> Yoga Lin is the first-season champion of _One Million Star_. On July 6, 2007, he earned a perfect 25 from the judges with "Creep." With "Liar," "Waste," and "Heartbreak," he defined an entire generation of Mandopop heartbreak ballads, yet fell short three times as a Golden Melody Best Male Singer nominee. In 2016, he served as album production coordinator for the first time with _Today Is Another Day_; from 2018, severe IBS forced a hiatus, and eight years passed before his next release. In 2024's _Love, Lord_, he was one of four producers, telling reporters: "The old me was picky, always wanting the best performance." That was the first time in 17 years he admitted perfection isn't the goal — it's the problem.
 
-### July 6, 2007: That Perfect 25/25 "Creep"
+### July 6, 2007: That 25-Point "Creep"
 
-The show was broadcast live. A 20-year-old from Chaozhou, Pingtung[^1] walked onto the CTV studio stage and sang Radiohead's 1992 "Creep." Before he finished the chorus line "I'm a creep, I'm a weirdo," all five judges had given perfect scores in the room. That night he won the first season of "Super Star Avenue" with 25 points, accumulating 11 perfect scores throughout the competition.[^2]
+The show was broadcast live. A 20-year-old from Chaozhou, Pingtung[^1] stepped onto the CTV studio stage and sang Radiohead's 1992 "[Creep](https://www.youtube.com/watch?v=qiiJ8KdZsQc)." Before the chorus line "I'm a creep, I'm a weirdo" had even finished, all five judges gave perfect scores on the spot. That night, he claimed the _One Million Star_ Season 1 championship with 25 points, accumulating 11 perfect scores throughout the competition.[^2]
 
-That season wasn't originally his to win. The frontrunner Yang Zong-wei was later reported to have falsified his age and withdrew in apology; Yoga Lin clawed his way to the championship from a "PK elimination loser's bracket revival," not someone who had been favored from the start — he came back through the cracks of elimination.[^2]
+That season wasn't originally his. The favorite, Yoga Lin (楊宗緯), was later exposed for lying about his age and withdrew with an apology; Lin fought his way from the "PK elimination loser's bracket" all the way to the crown — not a frontrunner from the start, but someone who crawled back through the cracks of elimination.[^2]
 
-This was the peak year of Taiwan's talent competition shows. That season's program set off a phenomenon-level wave in the Mandopop industry, shifting the entire industry from traditional A&R models toward "TV star-making."[^3] In other words, the first thing Yoga Lin did upon debuting was to be caught by a massive narrative framework: champion, national idol, the next King of Mandopop.
+This was the most explosive year for Taiwanese talent shows. The season sparked a phenomenon-level craze across the Mandopop scene, shifting the entire industry from traditional A&R to "TV-made stars."[^3] In other words, the very first thing Lin did upon debut was get caught by a massive narrative frame: champion, national idol, the next heavenly king.
 
-And the thing he spent the next 17 years doing was slowly dismantling that framework.
+And what he spent the next 17 years doing was slowly dismantling that frame.
 
-### Tao Jing-ying Said the Word "Hypnotic"
+### Tanya Chua Said One Word: "Psychedelic"
 
-On March 9, 2007 — four months before the championship night — he sang Li Quan's "Tightrope Walker" in the PK elimination round. Host Tao Jing-ying immediately described his voice as "hypnotic." That was the first time those four characters — "hypnotic vocal style" — landed on him.[^2]
+On March 9, 2007 — four months before the championship night — he sang Phil Chang's "[The Tightrope Walker](https://www.youtube.com/watch?v=CzC385GULeQ)" in the PK elimination round. Host Tanya Chua (陶晶瑩) described his voice on the spot as "psychedelic." That was the first time the four characters "psychedelic vocal style" (迷幻唱腔) landed on him.[^2]
 
-After that, the label followed him for life. Mid-to-low register with gravelly texture, high register smooth as silk, effortlessly switching between breath voice and falsetto — his voice genuinely had those qualities, but once "hypnotic" was named, it became a sentence readers could use to categorize him.
+After that, the label stuck for life. His mid-low range carries a grainy rasp, his high notes glide like silk, and he switches freely between breathy tone and falsetto — his voice genuinely possesses that quality. But once "psychedelic" was named, it became a sentence readers could use to file him away.
 
-His 2008 debut "Mystery Guest" — [Chen Hsiao-hsia](https://www.youtube.com/watch?v=LgvBXXLC5AI) took the rare step of serving as his producer, bringing out her treasured "Cruel Moonlight" and enlisting arranger Chen Hui-yang and pianist Wai Ming, who had worked with her on Eason Chan albums.[^15] The lyricists and composers on that same album included Lin Xi, Wong Wai-man, Yao Jo-lung, and Shih Jen-cheng — a textbook lineup of Mandopop's finest. He was the champion being cradled into his debut by an entire industry.
+His 2008 debut _Mystery Guest_[^15] saw the rarely producing [Chen Hsiao-hsia](https://www.youtube.com/watch?v=LgvBXXLC5AI) take the producer's chair, offering up her treasured "Cruel Moonlight" and enlisting arranger Chen Hui-yang and pianist Wai Ming from her work with Eason Chan. The same album's songwriter credits read like a Mandopop textbook: Albert Leung (林夕), Wyman Wong (黃偉文), Yao Ruo-long (姚若龍), Shih Jen-cheng (施人誠) — all the heavyweights showed up. He was a champion cradled by the entire industry.
 
-The 2009 "Senses/World" featured "Lies," written by Shih Jen-cheng and composed by Li Shuang-fei — accumulating over 60 million views on YouTube.[^7] The lyric "life is already so hard, some things are better left unspoken" was shortened in China to "rén jiān bù chāi" and became an internet meme. From the same album, "Heartache" (lyrics Shih Jen-cheng, composed by Ding Shi-guang) and "Waste" (lyrics Chen Hsin-yen, composed by Cheng Nan) successively topped KTV chart requests.[^2]
+In 2009's _Senses Around_, "[Liar](https://www.youtube.com/watch?v=ftfJRzW0MPo)" (lyrics by Shih Jen-cheng, music by Lee Shuang-fei) has amassed over 60 million YouTube views.[^7] The line "Life is already this hard; some things are better left unexposed" was abbreviated in China to "ren jian bu chai" (人艱不拆) and became an internet meme. The same album's "Heartbreak" (lyrics by Shih, music by Ding Shih-kuang) and "[Waste](https://www.youtube.com/watch?v=LTzy8NF3BDo)" (lyrics by Chen Hsin-yen, music by Cheng Nan) consecutively dominated KTV charts.[^2]
 
-The entire Mandopop world was feeding him the best lyricists and composers. He was treated as a transcendent vessel — but the vessel had no voice of its own.
+The whole Mandopop scene fed him the best songwriters. He was treated as a peerless vessel — but the vessel had no voice of its own.
 
 ### From Songs Written for Him to His Own Songs
 
-The 2012 "The Great Novelist" was an advance scouting party for change. Wang Zhi-ping, Chen San-ni, Chen Jian-qi, Lu Zhen-huang, Guo Wen-zhong, SKOT, and Yoga Lin himself co-produced it, and for the first time his name appeared on the producers list.[^2] That year, the album earned him nominations for Best Mandarin Male Singer, Best Arranger, and Best Composer at the Golden Melody Awards — all came up empty.
+2012's _Fiction_ was the harbinger of a turn. Six veterans — Wang Chih-ping (王治平), Sandee Chan (陳珊妮), Chen Chien-chi (陳建騏), Lu Cheng-huang (呂禎晃), Kuo Wen-tsung (郭文宗), SKOT — plus Lin himself shared production credits; it was his first appearance on a producer list.[^2] That year, the album earned him three Golden Melody nominations — Best Male Singer, Best Arranger, Best Composer — and he came up empty on all.
 
-His 2016 "Today Is Open" was the first time he served as "executive album producer." From concept, song selection, arrangement, lyrics, backing vocals, recording, mixing, through to mastering — he oversaw everything personally.[^16] The album enlisted Nagaoka Ryosuke, Eason Chan, Lin Xi, Wong Wai-man, Wu Ching-feng, and Chen San-ni; the cover was shot at a fishing port in Chiba, Japan, designed by Nod Young and photographed by Shimada Daisuke. He had transformed himself into a curator.
+2016's _Today Is Another Day_ marked his first turn as "album production coordinator." From concept, song solicitation and selection, arrangement, lyrics and backing vocals, recording and vocal production, to mixing and mastering, he was hands-on throughout.[^16] The album recruited Ryosuke Nagaoka (長岡亮介), Eason Chan, Albert Leung, Wyman Wong, Wu Qing-feng (吳青峰), Sandee Chan; the cover was shot at Chiba Fishing Port, Japan, designed by Nieh Yung-chen (聶永真) and photographed by Daisuke Shimada (島田大介). He turned himself into a curator.
 
-He was 29 at the time — this was his first deliberate step away from the identity of "singer being produced." The 28th Golden Melody Awards "Today Is Open" earned nominations for Best Mandarin Male Singer and Song of the Year, and came up empty again.[^2]
+He was 29. This was his first active step out of the "produced singer" identity. At the 28th Golden Melody Awards, _Today Is Another Day_ was nominated for Best Male Singer and Song of the Year — and came up short again.[^2]
 
-> **📝 Curator's note**
-> Yoga Lin's difficulty was not that he sang poorly — it was that he sang too well. So well that the entire industry was willing to give him the strongest lyricists and composers, and the very act of "being fed the best things by others" locks a person into a position. Over the eight years from "Mystery Guest" to "Today Is Open," what he was doing was slowly swapping "the best things others gave" for "just good enough for what he wanted."
+> **📝 Curator's Note**
+> Lin's dilemma wasn't that he sang badly — it was that he sang too well. Well enough that the entire industry was willing to give him the strongest songwriters. But "being fed the best" is exactly what locks a person in place. From _Mystery Guest_ to _Today Is Another Day_, across eight years, what he did was slowly swap "the best others gave" for "the just-right I want."
 
-On January 4, 2017, he registered his marriage with singer-songwriter Ding Wen-qi; the Karuizawa wedding was May 9, and a Taipei reception on June 26.[^2] Ding Wen-qi is three years his senior and had accompanied him through military service and career low points since 2014. After marriage he had two children.
+On January 4, 2017, he registered marriage with singer-turned-actress Ding Wen-chi (丁文琪); a Karuizawa wedding on May 9, a Taipei banquet on June 26.[^2] Ding is three years older; from 2014 she accompanied him through military service and career lows. Two children followed.
 
-From the outside, this looked like a full plate of happiness. From the inside, he was about to enter the longest pause of his career.
+From the outside, a picture of domestic bliss. From the inside, he was about to enter the longest pause of his career.
 
-### Irritable Bowel Syndrome: His Body's Letter of Resignation
+### IBS: The Body's Resignation Letter
 
-In March 2022, after an online concert, he disclosed his body had given out: severe organ inflammation, diagnosed as irritable bowel syndrome, unable to eat normally, confined to protein, cucumber, potato, carrot, and blueberries every day.[^9] Media calculated the timeline: he said "sick for 4 years," tracing back to the onset around 2018 — two years after "Today Is Open."
+In March 2022, after an online concert, he revealed his body had broken down: severe organ inflammation, diagnosed as irritable bowel syndrome (IBS), unable to eat normally, limited daily to protein, cucumber, potato, carrot, and blueberries.[^9] Media back-calculated: he said "seriously ill for 4 years," placing onset around 2018 — two years after _Today Is Another Day_.
 
-In September 2023 he further revealed: the most important person in his life (later publicly identified as his father) had been diagnosed with stage three pancreatic cancer and given two months. He described that period as "rock bottom," and IBS symptoms worsened accordingly.[^10]
+In September 2023, he disclosed further: the most important person in his life (later confirmed to be his father) was diagnosed with stage 3 pancreatic cancer, given two months. He described that period as "hit rock bottom," with IBS symptoms worsening in tandem.[^10]
 
-The eight years between "Today Is Open" and the next album "Love, Lord" looked from outside like a "blank period"; what his own body saw was six continuous years of inflammation. He hadn't disappeared during these six years. The "idol" world tour launched in late 2018 and ran through to its close in late 2024 — 81 performances, spanning 30+ cities, winning an iF DESIGN AWARD 2021.[^13] He was touring, eating restricted food, and waiting for something he himself couldn't quite articulate.
+Between _Today Is Another Day_ and the next album _Love, Lord_ lay eight years the world saw as a "blank period"; his own body saw six years of sustained inflammation. He didn't disappear those six years. The "idol" world tour launched late 2018 and ran through late 2024 — 81 shows across 30+ cities, winning an iF DESIGN AWARD 2021.[^13] He toured while eating restricted food, waiting for something he couldn't even name.
 
-An album is the shell of one's identity; the body is the organ beneath that shell that refuses to comply. IBS, medically, has long-term stress as one of its primary causes.[^9] A man who was placed in the "perfect" position from age 20 — his organs started refusing first. That is a rupture point in 17 years of working logic, not an anomaly.
+Albums were the shell of his identity; his body was the organ beneath the shell that refused to cooperate. One medical root cause of IBS is chronic stress.[^9] A young man placed on the "perfection" pedestal since age 20 — his organs quit first. This was the fracture point of 17 years of work logic, not an exception.
 
-> **✦** "The old me was very demanding, always hoping to deliver the best performance."
+> **✦** "The old me was picky, always wanting the best performance."
 
-### "If I Were Huayan Records"
+### "What If I Were HIM International"
 
-On March 19, 2024, his sixth album "Love, Lord" was released worldwide.[^11] 16 songs, from the anger and hatred of the opening tracks "Punishment" and "White," through the mid-album healing of "Who Doesn't Want To" and "Mary Goodnight," to the final "To Forgive 宥" which reinterprets the opening track on piano. This is an album about self-forgiveness.[^8]
+On March 19, 2024, his sixth album _Love, Lord_ was released worldwide.[^11] Sixteen tracks: from the opening rage and resentment of "Punishment" and "White," through the mid-album healing of "[Who Doesn't Want To](https://www.youtube.com/watch?v=B_J1SAwx7kw)" and "Goodnight Mary," to the closing "To Forgive You" (宥) reinterpreting the opener on piano. This is an album about self-forgiveness.[^8]
 
-"What is the King of your life? Is it confusion, fear, perfection, or hatred?" he said at a listening session. "Don't let these become the King of our lives. Love is King."[^6]
+"What is the king of your life? Confusion, fear, perfection, or hate?" he said at the listening session. "Don't let these become the kings of our lives. Love is king."[^6]
 
-The production credits list four names: Yoga Lin, Han Li-kang, Tsai Cheng-hsun, Huang Wen-hsuan.[^4] The mixing engineer was Greg Koller (who collaborated with Mac Miller and Blake Mills), and the mastering engineer was Patricia Sullivan (who collaborated with Hans Zimmer and John Williams). For the first time he brought world-class foreign engineers into the production chain of a pure Mandarin ballad album.
+The production credits list four names: Yoga Lin, Han Li-kang (韓立康), Tsai Cheng-hsun (蔡政勳), Huang Wen-hsuan (黃文萱).[^4] Mix engineer: Greg Koller (collaborator with Mac Miller, Blake Mills); mastering engineer: Patricia Sullivan (worked with Hans Zimmer, John Williams). First time he brought world-class foreign engineers into a pure Mandopop ballad album's production chain.
 
-When discussing the lead single "Who Doesn't Want To," his verbatim account was: "One day I was thinking — if I were Huayan Records, having invested all that money, I'd at least hope Lin You-jia's album would have one song that hits, right?"[^4] He framed "writing one song that can land" as a posture of returning a favor to the company, not as the pursuit of perfection. Janine Chang appeared in the MV, quietly boxing up the things an old lover left behind, one by one — the most tender passage in the entire album.
+Speaking of the lead single "Who Doesn't Want To," his verbatim: "One day I thought: what if I were HIM International, invested this much money — at least I'd hope Lin's album has one hit song, right?"[^4] He framed "writing one hit song" as a gesture of return to the label, not a pursuit of perfection. Actress Kuei Lun-mei (桂綸鎂) stars in the MV, quietly packing away an ex-lover's belongings piece by piece — the album's gentlest passage.
 
-To a VERSE reporter, he delivered the more essential passage: "The old me was very demanding, always hoping to deliver the best performance. But in producing this album, the biggest breakthrough — the biggest difference — is that when making every decision, I factor in each collaborator's sleep health and emotional state."[^5]
+To VERSE reporters, he went deeper: "The old me was picky, always wanting the best performance. But producing this album, the biggest breakthrough — and the biggest difference — was that in every decision, I factored in each collaborator's sleep health and emotional state."[^5]
 
-Factoring a collaborator's sleep into the decision chain. That sentence doesn't sound like something a Golden Melody champion would say — it sounds more like a boss talking about team management. But that's exactly the point. For the first time in 17 years he admitted: that self who chased perfection was a self who could burn everyone else out too.
+Putting collaborators' sleep into the decision chain. That doesn't sound like something a Golden Melody king would say; it sounds like a boss talking team management. But that's the point. For the first time in 17 years, he admitted the perfection-chasing self was a self that would burn everyone else out too.
 
-### Eight Years Later, One Album Per Year
+### Eight Years Later: One Album a Year
 
-On July 29, 2025, his seventh album ["Apples of Thy Eye"](https://www.youtube.com/watch?v=bgHKVJ9ZSus) was released.[^14] Sixteen months after "Love, Lord" — he went from "eight years to make one album" to "one album per year." The album title draws on the biblical concept of "apple of thy eye" (the pupil of one's eye); "Fandom," "Haunted House," "Strange Love Song," "God Loves All People," "Writing a Future Diary," and "The Groom" each present one person's state, each in a different production style. This was his first time using the curatorial logic of "each song is a character" across an entire album.
+On July 29, 2025, his seventh album _[Apples of Thy Eye](https://www.youtube.com/watch?v=bgHKVJ9ZSus)_ dropped.[^14] Sixteen months after _Love, Lord_, he went from "eight years per album" to "one album a year." The title comes from the biblical "apple of thy eye" (瞳仁) concept; he lets six songs — "Fan," "Haunted House," "Strange Love Song," "God So Loved the World," "Diary of the Future," "Groom" — present six human states, each with a distinct production style. First time he curated an entire album on the logic of "each song is a character."
 
-From May 3, 2025, his idol tour was installed in a permanent exhibition at Taipei Music Center, "Sing Our Songs."[^13] The stage set, lighting, and haptic technology were permanently preserved there, becoming a museum-grade exhibit. A singer donating his concert to a museum is something that rarely happens in Taiwan.
+Starting May 3, 2025, his idol tour moved into the Taipei Music Center's permanent exhibition _"Sing Our Songs."_[^13] Stage design, lighting, motion-capture tech preserved there as museum-grade artifacts. A singer donating his own concert to a museum — rare in Taiwan.
 
-He still is not a Golden Melody Best Male Vocalist. Three times he ran, three times he came up empty — at the 24th, 28th, and 36th awards;[^3] in the final round of the 36th in 2025, he was discussed alongside the late Coco Lee, and ultimately was not among the nominees. The label "Golden Melody's biggest miss" has followed him longer than "hypnotic vocal style."
+He still isn't a Golden Melody King. 24th, 28th, 36th ceremonies — three attempts, three misses;[^3] at the 36th in 2025, he and the late A-Mei (李玟) were discussed in the final round, but neither made the nominee list. The "Golden Melody's biggest snub" label has clung longer than "psychedelic vocal style."
 
-> **📝 Curator's note**
-> He didn't get the Golden Melody Best Male Vocalist. But observing the change in his rhythm from 2024 to 2025, he seems not to need it anymore. For someone who was crowned with a perfect score at age 20, the hardest thing is not winning — it's allowing himself not to win. That posture of "letting go of being the Vocalist King" is itself proof of his divorce from perfectionism.
+> **📝 Curator's Note**
+> He never got the Golden Melody King title, but watching his 2024–2025 tempo shift, it seems he doesn't need it anymore. For someone crowned with perfect scores at 20, the hardest thing isn't winning — it's allowing yourself not to win. That "letting go of the King" posture is itself proof of his divorce from perfectionism.
 
-### Conclusion: A Champion's Letter of Resignation
+### Ending: A Champion's Resignation Letter
 
-The last track on "Love, Lord" is called "To Forgive 宥" — 宥 is his given name, and forgive means just that. It's a closing period on his 17 years, and also the start of the next chapter.[^8]
+The final track of _Love, Lord_ is "To Forgive You" (宥) — "You" (宥) is his given name; "forgive" is 寬恕. A period on his 17 years, and the starting point of the next chapter.[^8]
 
-In 2007 he sang "Creep" on the Star Avenue stage. The original's chorus also has another line: "I don't belong here." Perhaps those lyrics were more accurate than the score: he truly did not belong to "the place a champion was supposed to belong to."
+In 2007, he sang "Creep" on the _One Million Star_ stage. The original chorus holds another line: "I don't belong here." The judges gave 25 perfect points that night, but that lyric may have been more accurate than the score: he truly didn't belong in "the place a champion belongs."
 
-17 years later he finally learned: not belonging can also be a form of belonging. He didn't become the next Jay Chou, the next Wang Leehom. He became that Yoga Lin who is willing to say "the old me was very demanding" — a musician who stepped back from the champion position, went to produce for himself, and allowed his team to sleep properly.
+17 years later, he learned: not belonging can also be a kind of belonging. He didn't become the next Jay Chou (周杰倫) or the next Wang Leehom (王力宏). He became the Yoga Lin willing to say "the old me was picky" — a musician who stepped down from the champion's pedestal, became a producer himself, and lets his team sleep well.
 
-The letter of resignation his body wrote — he answered it in the end with an album called "Love, Lord."
+That resignation letter written by his body — he finally answered it with an album called _Love, Lord_.
 
 ---
 
-**Further reading**:
+**Further Reading**:
 
-- [Wei Ru-Xuan](/en/people/waa-wei-singer) (zh only: 魏如萱) — A contemporary female singer, two-time Golden Melody Best Female Vocalist, twenty years from Natural Roll lead singer to being mistaken for a random passerby in a street interview
-- [Chang Yu-sheng](/en/people/chang-yu-sheng-singer) (zh only: 張雨生) — An early case of "idol vs. musician" identity tension in Mandopop
-- [Chen Chien-chi](/en/people/chen-chien-chi-music-producer) (zh only: 陳建騏) — Producer subgenre: he is the guardian of sonic boundaries in Mandopop
-- [Enno Cheng](/en/people/cheng-i-nung) — A same-generation singer-songwriter who writes the most honest songs in the most unfamiliar language
-- [Taiwan Variety Shows](/en/culture/taiwan-variety-shows) (zh only: 台灣綜藝節目) — Taiwan's TV star-making history, half a century from "Star Show" to "Super Star Avenue"
+- [Waa Wei (魏如萱)](/en/people/waa-wei-singer) — Contemporary female singer, two-time Golden Melody Queen, twenty years from Natural Q lead to being street-interview-labeled "ordinary citizen"
+- [Tom Chang (張雨生)](/en/people/chang-yu-sheng-singer) — Another early case of the "idol vs. musician" identity tug-of-war in Mandopop
+- [Chen Chien-chi (陳建騏)](/en/people/chen-chien-chi-music-producer) — Producer subgenre; guardian of Mandopop's sonic boundaries
+- [Cheng Yi-nung (鄭宜農)](/en/people/cheng-i-nung) — Same-generation singer-songwriter, writing the most honest songs in the most unfamiliar language
+- [Taiwan Variety Shows (台灣綜藝節目)](/en/culture/taiwan-variety-shows) — Half-century of Taiwan's TV star-making, from _All Star Show_ to _One Million Star_
 
 ---
 
 ## References
 
-[^1]: [Mirror Media: Yoga Lin's wealthy family background revealed — "landowner grandfather" gifted daughter-in-law a home worth tens of millions (2020-12-03)](https://mirrormedia.mg/story/20201203ent010) — The Lin family of Chaozhou, Pingtung, ran a building materials business before moving into real estate; explains Yoga Lin's background as a large landowner family. (Original Apple Daily URL is defunct; cites same-day Mirror Media report.)
+[^1]: [Mirror Media: Yoga Lin's Wealthy Background Exposed — "Grandpa the Big Landlord" Generously Gifts Daughter-in-Law NT$10M Mansion (2020-12-03)](https://mirrormedia.mg/story/20201203ent010) — The Lin family of Chaozhou, Pingtung ran building materials then moved into real estate; explains Lin's big-landlord family background. (Original Apple Daily link dead; replaced with same-day Mirror Media report.)
 
-[^2]: [Wikipedia: Yoga Lin](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%AE%A5%E5%98%89) — Contains the complete records of the 2007-07-06 Star Champion Finals "Creep" + "Last Order" perfect 25 points, 11 perfect scores, Tao Jing-ying's 2007-03-09 PK round naming of "hypnotic," yearly album producers lists, and marriage timeline.
+[^2]: [Wikipedia: Yoga Lin](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%AE%A5%E5%98%89) — Complete records of 2007-07-06 _One Million Star_ finale "Creep" + "Last Order" 25 perfect points, 11 perfect scores total, Tanya Chua's March 9, 2007 PK "psychedelic" naming, yearly album producer lists, marriage timeline.
 
-[^3]: [Juksy: How Has Yoga Lin Come This Far — Dark Horse Champion, Golden Melody's Biggest Miss?](https://www.juksy.com/article/123382) — Reports on Yoga Lin's "biggest miss" positioning after three Golden Melody Best Male Vocalist nominations all coming up empty, and Super Star Avenue's influence on Mandopop.
+[^3]: [Juksy: _One Million Star_ Dark Horse Champion, Golden Melody's Biggest Snub — How Did Yoga Lin Get Here?](https://www.juksy.com/article/123382) — Reports on Lin's three-time Best Male Singer shutout as "biggest snub," and _One Million Star_'s impact on Mandopop.
 
-[^4]: [Blow Music: The Six Behind-the-Scenes Keywords of Yoga Lin's Sixth Album "Love, Lord"](https://blow.streetvoice.com/72948/) — Full record of the 2024 new album listening session; contains verbatim "if I were Huayan Records, having invested all that money" and details of the four producers, Greg Koller, and Patricia Sullivan collaboration.
+[^4]: [Blow Music: Six Behind-the-Scenes Keywords of Yoga Lin's Sixth Album _Love, Lord_](https://blow.streetvoice.com/72948/) — Complete 2024 listening session record, including "what if I were HIM International" verbatim and details on four producers, Greg Koller, Patricia Sullivan collaboration.
 
-[^5]: [VERSE: Interview — Yoga Lin: Let Love Be the "King" of Life](https://www.verse.com.tw/article/yoga-lin-love-lord) — Full interview; source of the verbatim "the old me was very demanding" and "factoring in each collaborator's sleep health and emotional state."
+[^5]: [VERSE: [Interview] Yoga Lin — Let Love Be the "King" of Life](https://www.verse.com.tw/article/yoga-lin-love-lord) — Full interview; source of "the old me was picky" and "factored in each collaborator's sleep health and emotional state" verbatim.
 
-[^6]: [Blow Music: Yoga Lin's Sixth Album "Love, Lord" Reveals Inner Faith — "Don't Let These Become the King of Our Lives, Love Is King"](https://blow.streetvoice.com/72910/) — Complete "King" concept verbatim, 16-track arrangement, analysis of the narrative arc from hatred to love.
+[^6]: [Blow Music: Yoga Lin's Sixth Album _Love, Lord_ Reveals Inner Faith: "Don't Let These Become the Kings of Our Lives, Love Is King"](https://blow.streetvoice.com/72910/) — Complete "king" concept verbatim, 16-track sequencing, narrative arc analysis from hate to love.
 
-[^7]: [The News Lens: How Did "Lies" Become Yoga Lin's Signature Song?](https://www.thenewslens.com/article/205260) — "Lies" lyrics by Shih Jen-cheng, composed by Li Shuang-fei, 60 million YouTube views, full context of the "rén jiān bù chāi" meme.
+[^7]: [The News Lens: How "Liar" Became Yoga Lin's Signature Song](https://www.thenewslens.com/article/205260) — Complete context of "Liar" (lyrics Shih Jen-cheng, music Lee Shuang-fei), 60M YouTube views, "ren jian bu chai" meme origin.
 
-[^8]: [The News Lens: Yoga Lin "Love, Lord" — "Love Is King" as Core Concept](https://www.thenewslens.com/article/200491) — Album structure analysis, complete interpretation from opening "Punishment" and "White" to closing "To Forgive 宥" piano remake.
+[^8]: [The News Lens: Yoga Lin's _Love, Lord_ — Core Concept "Love Is King"](https://www.thenewslens.com/article/200491) — Album structure analysis, complete interpretation from opening "Punishment"/"White" to closing "To Forgive You" piano reimagining.
 
-[^9]: [China Times: Yoga Lin's Organ Inflammation Body SOS (2022-03-03)](https://www.chinatimes.com/newspapers/20220303000555-260112) — March 2022 first-hand report of the initial public disclosure of irritable bowel syndrome diagnosis, organ inflammation, and dietary restrictions (protein, cucumber, potato, carrot, blueberries).
+[^9]: [China Times: Yoga Lin Organ Inflammation Body SOS (2022-03-03)](https://www.chinatimes.com/newspapers/20220303000555-260112) — First-hand March 2022 report on IBS diagnosis, organ inflammation, dietary restrictions (protein, cucumber, potato, carrot, blueberry).
 
-[^10]: [ETtoday: A Loved One Declared Two Months Left! Yoga Lin "Sick for 4 Years" Rarely Opens Up (2023-09)](https://star.ettoday.net/news/2586449) — September 2023 first-hand interview first disclosing the loved one's stage three pancreatic cancer diagnosis and IBS worsening accordingly.
+[^10]: [ETtoday: Loved One Given Only 2 Months! Yoga Lin "Seriously Ill 4 Years" Rarely Opens Up (2023-09)](https://star.ettoday.net/news/2586449) — September 2023 exclusive interview first revealing important person diagnosed with stage 3 pancreatic cancer, IBS worsening.
 
-[^11]: [TVBS News: Yoga Lin reveals eight years of work, declares "love is king" (2024)](https://news.tvbs.com.tw/entertainment/2424666) — Coverage of _Love, Lord_ after an eight-year gap, album themes, and his role as producer. (Original UDN Economic Daily URL is defunct; cites TVBS 2024 album report.)
+[^11]: [TVBS News: Yoga Lin Reveals 8 Years of Heart's Blood! Mindset Shift Proclaims "Love Is King" Reveals Healing Insider Story](https://news.tvbs.com.tw/entertainment/2424666) — Post-eight-year-blank release context of _Love, Lord_, album theme, and creative journey as producer. (Original UDN Economic Daily link dead; replaced with TVBS 2024 album report.)
 
-[^12]: [KKBOX: Interview — 500 Songs / Yoga Lin — A Singer Performing His Own Life](https://www.kkbox.com/tw/en/column/showbiz-0-10151-1.html) — Yoga Lin's in-depth interview recounting 10 key songs in his personal life as a "playlist that defines himself" chosen by himself.
+[^12]: [KKBOX: [Interview] 500 Songs / Yoga Lin — Singers Sing Their Own Lives](https://www.kkbox.com/tw/en/column/showbiz-0-10151-1.html) — Deep-dive interview where Lin reviews 10 key songs of his life, serving as his self-chosen "defining playlist."
 
-[^13]: [Wikipedia: Yoga Lin idol World Tour](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%AE%A5%E5%98%89_idol_%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83) — 81 performances from late 2018 to late 2024, 30+ cities, iF DESIGN AWARD 2021, and the May 2025 installation in the Taipei Music Center permanent exhibition.
+[^13]: [Wikipedia: Yoga Lin idol World Tour](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%AE%A5%E5%98%89_idol_%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83) — Complete record of 81 shows across 30+ cities from late 2018 to late 2024, iF DESIGN AWARD 2021 win, and May 2025 move into Taipei Music Center permanent exhibition.
 
-[^14]: [KKBOX: Yoga Lin "Apples of Thy Eye" Album Page (2025-07-29)](https://www.kkbox.com/tw/en/album/8oUkE9OQ3_AF4ka-vj) — Seventh album full tracklist and producer information; album concept drawn from the biblical "apple of thy eye"; the curatorial logic of each song representing a character.
+[^14]: [KKBOX: Yoga Lin _Apples of Thy Eye_ Album Page (2025-07-29)](https://www.kkbox.com/tw/en/album/8oUkE9OQ3_AF4ka-vj) — Seventh album full tracklist and producer credits; album concept from biblical "apple of thy eye," curatorial logic of each song as a character.
 
-[^15]: [Wikipedia: Mystery Guest](https://zh.wikipedia.org/zh-tw/%E7%A5%9E%E7%A7%98%E5%98%89%E8%B3%93) — First album released 2008-06-03; Chen Hsiao-hsia's rare role as producer, using arranger Chen Hui-yang and pianist Wai Ming from her Eason Chan collaboration era.
+[^15]: [Wikipedia: Mystery Guest](https://zh.wikipedia.org/zh-tw/%E7%A5%9E%E7%A7%98%E5%98%89%E8%B3%93) — 2008-06-03 debut album; Chen Hsiao-hsia rarely producing, enlisting arranger Chen Hui-yang and pianist Wai Ming from Eason Chan collaboration.
 
-[^16]: [Wikipedia: Today Is Open](https://zh.wikipedia.org/zh-hant/%E4%BB%8A%E6%97%A5%E7%87%9F%E6%A5%AD%E4%B8%AD) — Full record of Yoga Lin's first role as executive album producer in 2016; includes the production roster of Eason Chan, Lin Xi, Wong Wai-man, Wu Ching-feng, Chen San-ni, and the visual design details by Nod Young and Shimada Daisuke.
+[^16]: [Wikipedia: Today Is Another Day](https://zh.wikipedia.org/zh-hant/%E4%BB%8A%E6%97%A5%E7%87%9F%E6%A5%AD%E4%B8%AD) — Complete record of Lin's 2016 first turn as album production coordinator, including Eason Chan, Albert Leung, Wyman Wong, Wu Qing-feng, Sandee Chan production participation and Nieh Yung-chen, Daisuke Shimada visual design details.

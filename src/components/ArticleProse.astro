@@ -88,3 +88,119 @@ function fmtDate(iso: string): string | undefined {
     );
   })
 }
+
+<script>
+  // tw-map（```tw-map 外部互動地圖，2026-12-02）：點擊才載入。
+  // renderer 已把每個視角的 /embed 網址放在 data-tw-map-src，host 由 renderer 寫死；
+  // 這裡再驗一次 origin，只接受那一個 host 的網址與 postMessage。
+  // 沒有 .tw-map 的頁面這段只做一次 querySelectorAll 就結束。
+  const HOST = 'https://mini-taiwan-pulse.itsmigu.com';
+  const figs = Array.from(
+    document.querySelectorAll<HTMLElement>('figure[data-tw-map]'),
+  );
+  const fmt = (n: unknown, d: number) =>
+    typeof n === 'number' && Number.isFinite(n) ? n.toFixed(d) : '';
+  const safeSrc = (u: string | null) => {
+    if (!u) return null;
+    try {
+      return new URL(u).origin === HOST ? u : null;
+    } catch {
+      return null;
+    }
+  };
+
+  for (const fig of figs) {
+    const stage = fig.querySelector<HTMLElement>('.tw-map-stage');
+    const btn = fig.querySelector<HTMLButtonElement>('.tw-map-load');
+    const links = Array.from(
+      fig.querySelectorAll<HTMLAnchorElement>(
+        '.tw-map-views a[data-tw-map-src]',
+      ),
+    );
+    const cam = fig.querySelector<HTMLElement>('.tw-map-cam');
+    const camTxt = fig.querySelector<HTMLElement>('.tw-map-cam-txt');
+    const open = fig.querySelector<HTMLAnchorElement>('.tw-map-open');
+    const current = fig.querySelector<HTMLElement>('.tw-map-current');
+    if (!stage || !btn || links.length === 0) continue;
+    let active = links[0];
+    let frame: HTMLIFrameElement | null = null;
+
+    const select = (a: HTMLAnchorElement) => {
+      active = a;
+      for (const l of links) {
+        const on = l === a;
+        l.closest('li')?.classList.toggle('is-active', on);
+        if (on) l.setAttribute('aria-current', 'true');
+        else l.removeAttribute('aria-current');
+      }
+      if (current) current.textContent = a.textContent;
+      if (open) open.href = a.href;
+    };
+
+    const load = () => {
+      const src = safeSrc(active.getAttribute('data-tw-map-src'));
+      if (!src) return;
+      if (!frame) {
+        frame = document.createElement('iframe');
+        frame.className = 'tw-map-frame';
+        frame.loading = 'lazy';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.setAttribute(
+          'sandbox',
+          'allow-scripts allow-same-origin allow-popups',
+        );
+        frame.allow = 'fullscreen';
+        stage.appendChild(frame);
+        fig.classList.add('is-loaded');
+        if (cam) cam.hidden = false;
+      }
+      frame.title = `${btn.dataset.twMapTitle || ''} — ${active.textContent || ''}`;
+      frame.src = src;
+    };
+
+    btn.hidden = false;
+    btn.addEventListener('click', load);
+    for (const a of links) {
+      a.addEventListener('click', (e) => {
+        // ⌘／Ctrl／Shift／中鍵：照常開新分頁看完整版
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        select(a);
+        load();
+      });
+    }
+
+    // Pulse /embed 在載入完成與每次 moveend 後回報相機（其 README「文章端相機事件」）
+    window.addEventListener('message', (e) => {
+      if (!frame || e.source !== frame.contentWindow || e.origin !== HOST)
+        return;
+      const d = e.data;
+      if (!d || d.type !== 'mini-taiwan-pulse:camera' || d.version !== 1)
+        return;
+      const c = d.camera || {};
+      const lng = fmt(c.lng, 3);
+      const lat = fmt(c.lat, 3);
+      const z = fmt(c.zoom, 1);
+      if (!lng || !lat || !z) return;
+      if (camTxt)
+        camTxt.textContent = `${fig.dataset.twMapCam || ''} · ${lat}, ${lng} · z${z}`;
+      if (open) {
+        try {
+          const u = new URL(active.href);
+          u.searchParams.set('lng', lng);
+          u.searchParams.set('lat', lat);
+          u.searchParams.set('z', z);
+          const p = fmt(c.pitch, 0);
+          const b = fmt(c.bearing, 0);
+          if (p && p !== '0') u.searchParams.set('pitch', p);
+          else u.searchParams.delete('pitch');
+          if (b && b !== '0' && b !== '-0') u.searchParams.set('bearing', b);
+          else u.searchParams.delete('bearing');
+          open.href = u.toString();
+        } catch {
+          /* 保留原連結 */
+        }
+      }
+    });
+  }
+</script>

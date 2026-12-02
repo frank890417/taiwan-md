@@ -2,7 +2,7 @@
  * 404-mojibake.uxtest.mjs — 404 頁的雙重編碼救援（browser 測）。
  *
  * 自帶伺服器：對 dist/ 起一支靜態 server，找不到的路徑回 404 + dist/404.html
- * （GitHub Pages 的行為），再用 Playwright chromium 真的走一遍。跟
+ * （正式站的行為：GitHub Pages 與 2026-11-29 起的 Cloudflare 都這樣），再用 Playwright chromium 真的走一遍。跟
  * tests/feedback/widget.uxtest.mjs 同一個自足模式。
  *
  * Run: node tests/404-mojibake.uxtest.mjs
@@ -54,7 +54,7 @@ async function readIfFile(p) {
   return null;
 }
 
-// 靜態 server：命中就回檔，沒命中回 404 + dist/404.html（GitHub Pages 行為）
+// 靜態 server：命中就回檔，沒命中回 404 + dist/404.html（正式站行為，Cloudflare 的 not_found_handling: 404-page）
 function startServer() {
   const notFoundPage = readFile(join(DIST, '404.html'));
   const server = createServer(async (req, res) => {

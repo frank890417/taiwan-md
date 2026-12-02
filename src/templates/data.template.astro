@@ -15,6 +15,7 @@
  * 內容一樣全部看得到（graph.md §三.9、§六）。
  */
 import Layout from '../layouts/Layout.astro';
+import EmbedPopover from '../components/embed/EmbedPopover.astro';
 import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
 import IndicatorCard, {
@@ -1279,4 +1280,5 @@ const datasetLd = {
       window.addEventListener('hashchange', reveal);
     }
   </script>
+  <EmbedPopover lang={lang} />
 </Layout>

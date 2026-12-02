@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-11-30T15:03:34+08:00",
-    "zhCommitHead": "c4682818d5",
+    "lastUpdated": "2026-12-02T04:55:59+08:00",
+    "zhCommitHead": "4eb2559717",
     "totalZh": 1197,
     "activeLanguages": [
       "en",
@@ -20,32 +20,32 @@
     "summary": {
       "en": {
         "total_zh": 1197,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 3,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1197,
-        "fresh": 1188,
-        "stale": 5,
+        "fresh": 1189,
+        "stale": 4,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1197,
-        "fresh": 1186,
-        "stale": 7,
+        "fresh": 1187,
+        "stale": 6,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "es": {
         "total_zh": 1197,
-        "fresh": 1187,
-        "stale": 8,
+        "fresh": 1188,
+        "stale": 7,
         "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1197,
-        "fresh": 1186,
-        "stale": 7,
+        "fresh": 1189,
+        "stale": 4,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -100,17 +100,17 @@
       },
       "ru": {
         "total_zh": 1197,
-        "fresh": 1190,
-        "stale": 4,
-        "metadata_stale": 2,
-        "missing": 1,
+        "fresh": 1194,
+        "stale": 2,
+        "metadata_stale": 1,
+        "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1197,
-        "fresh": 1138,
+        "fresh": 1140,
         "stale": 24,
-        "metadata_stale": 35,
+        "metadata_stale": 33,
         "missing": 0,
         "orphan": 0
       }
@@ -123238,20 +123238,18 @@
         "de": {
           "path": "de/People/mark-liu.md",
           "translatedFrom": "People/劉德音.md",
-          "sourceCommitSha": "0f8fae0ae",
+          "sourceCommitSha": "963668c44b",
           "sourceContentHash": "sha256:5e90feeafc19360c",
           "sourceBodyHash": "sha256:81e4bcfc4e50e127",
-          "translatedAt": "2026-09-23T08:41:09+08:00",
-          "translationLastCommit": "94a36ec6",
-          "translationLastModified": "2026-09-23T10:28:28+08:00",
+          "translatedAt": "2026-12-01T10:03:13.635341+00:00",
+          "translationLastCommit": "e4b38eca",
+          "translationLastModified": "2026-12-01T19:43:07+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 16159,
+          "bytes": 16370,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -126054,7 +126052,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/wang-fei.md",
+          "translatedFrom": "People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
+          "sourceCommitSha": "f6e364d591",
+          "sourceContentHash": "sha256:4a03c0006898436c",
+          "sourceBodyHash": "sha256:b58b4ce4e2944db1",
+          "translatedAt": "2026-11-30T06:58:08+08:00",
+          "translationLastCommit": "ed82955c",
+          "translationLastModified": "2026-12-01T18:17:50+08:00",
+          "inferred": false,
+          "footnoteDefs": 12,
+          "bytes": 43289,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/wang-fei.md",
@@ -128407,20 +128418,18 @@
         "id": {
           "path": "id/People/chen-chih-chung.md",
           "translatedFrom": "People/陳致中.md",
-          "sourceCommitSha": "fa7059f7a",
-          "sourceContentHash": "sha256:4de98c280e186c57",
-          "sourceBodyHash": "sha256:560772bbc10e04f9",
-          "translatedAt": "2026-09-22T21:57:22.483072+00:00",
-          "translationLastCommit": "8f939af3",
-          "translationLastModified": "2026-11-02T16:19:12+08:00",
+          "sourceCommitSha": "be13f04522",
+          "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
+          "sourceBodyHash": "sha256:29069fca59d63cc8",
+          "translatedAt": "2026-12-01T17:11:21.248733+00:00",
+          "translationLastCommit": "2da201d0",
+          "translationLastModified": "2026-12-02T03:02:35+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 69461,
+          "bytes": 75565,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+8 -16"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/chen-chih-chung.md",
@@ -136613,20 +136622,18 @@
         "en": {
           "path": "en/People/yoga-lin.md",
           "translatedFrom": "People/林宥嘉.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5af60752ce",
           "sourceContentHash": "sha256:81084f8c4d60488a",
           "sourceBodyHash": "sha256:e37ed40c36801365",
-          "translatedAt": "2026-05-01T12:53:58+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translatedAt": "2026-11-30T06:57:57+08:00",
+          "translationLastCommit": "493dc42d",
+          "translationLastModified": "2026-12-01T08:32:24+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 19809,
+          "bytes": 19160,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/yoga-lin.md",
@@ -165385,18 +165392,18 @@
         "ko": {
           "path": "ko/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-06-12T00:53:42+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-30T06:57:59+08:00",
+          "translationLastCommit": "c630e477",
+          "translationLastModified": "2026-12-01T14:28:01+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 12616,
+          "footnoteDefs": 14,
+          "bytes": 16444,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Food/chiayi-turkey-rice.md",
@@ -165513,18 +165520,18 @@
         "ru": {
           "path": "ru/Food/chiayi-turkey-rice.md",
           "translatedFrom": "Food/嘉義火雞肉飯.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:961c8a81a8f8c3f1",
-          "sourceBodyHash": "sha256:2b1f54ba6f041643",
-          "translatedAt": "2026-07-25T09:23:19+08:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "sourceCommitSha": "504ca79ad3",
+          "sourceContentHash": "sha256:b4a75ac70f58469c",
+          "sourceBodyHash": "sha256:585533d05d06c77d",
+          "translatedAt": "2026-11-30T06:58:08+08:00",
+          "translationLastCommit": "ed82955c",
+          "translationLastModified": "2026-12-01T18:17:50+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 20072,
+          "footnoteDefs": 14,
+          "bytes": 27173,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/chiayi-turkey-rice.md",
@@ -197039,8 +197046,8 @@
           "sourceContentHash": "sha256:69c6b6d1e07b3c07",
           "sourceBodyHash": "sha256:77effd51e1ab1dde",
           "translatedAt": "2026-11-30T05:08:10.570594+00:00",
-          "translationLastCommit": "3d473f6a",
-          "translationLastModified": "2026-11-19T09:24:08+08:00",
+          "translationLastCommit": "4fbf971a",
+          "translationLastModified": "2026-11-30T15:03:34+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 22908,
@@ -212615,20 +212622,18 @@
         "de": {
           "path": "de/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-04T00:44:36.683020+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translatedAt": "2026-12-01T03:59:20.964873+00:00",
+          "translationLastCommit": "7cd57b05",
+          "translationLastModified": "2026-12-01T14:27:48+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 56166,
+          "bytes": 57084,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -213749,18 +213754,18 @@
         "id": {
           "path": "id/Geography/chiayi-city.md",
           "translatedFrom": "Geography/嘉義市.md",
-          "sourceCommitSha": "cb9b03dad5",
-          "sourceContentHash": "sha256:3c26fdbf6ae8c1e1",
-          "sourceBodyHash": "sha256:de7eeb7836899ba7",
-          "translatedAt": "2026-11-27T22:47:23.296135+00:00",
-          "translationLastCommit": "02e90853",
-          "translationLastModified": "2026-11-28T08:50:05+08:00",
+          "sourceCommitSha": "e62486bb50",
+          "sourceContentHash": "sha256:b6adc2d6dc1fc049",
+          "sourceBodyHash": "sha256:5ee0d26a37e40625",
+          "translatedAt": "2026-12-01T05:19:49.435113+00:00",
+          "translationLastCommit": "d1cd7fc7",
+          "translationLastModified": "2026-12-01T15:21:15+08:00",
           "inferred": false,
-          "footnoteDefs": 33,
-          "bytes": 50741,
+          "footnoteDefs": 37,
+          "bytes": 52008,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (37→33)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/chiayi-city.md",
@@ -217451,20 +217456,18 @@
         "ru": {
           "path": "ru/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-08T02:05:55.694362+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translatedAt": "2026-12-01T06:28:58.952586+00:00",
+          "translationLastCommit": "641a239d",
+          "translationLastModified": "2026-12-01T16:35:01+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 91993,
+          "bytes": 94882,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/chiayi-county.md",
@@ -239529,18 +239532,18 @@
         "ja": {
           "path": "ja/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:46+08:00",
-          "translationLastCommit": "0a2b1e09",
-          "translationLastModified": "2026-10-21T01:12:11+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-11-30T22:34:11.682567+00:00",
+          "translationLastCommit": "2fc057a4",
+          "translationLastModified": "2026-12-01T09:16:39+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11357,
+          "footnoteDefs": 41,
+          "bytes": 70017,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/china-term-misjudgment.md",
@@ -239561,18 +239564,18 @@
         "es": {
           "path": "es/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:48+08:00",
-          "translationLastCommit": "f810c9a1",
-          "translationLastModified": "2026-10-21T01:11:03+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-01T16:12:54.788502+00:00",
+          "translationLastCommit": "808dc4dd",
+          "translationLastModified": "2026-12-02T02:14:56+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11725,
+          "footnoteDefs": 41,
+          "bytes": 74061,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/china-term-misjudgment.md",
@@ -239609,18 +239612,18 @@
         "id": {
           "path": "id/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:51+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-01T19:03:01.087677+00:00",
           "translationLastCommit": "dd5dba3e",
           "translationLastModified": "2026-10-21T01:11:59+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11223,
+          "footnoteDefs": 41,
+          "bytes": 70450,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/china-term-misjudgment.md",
@@ -239673,18 +239676,18 @@
         "ru": {
           "path": "ru/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:58:13+08:00",
-          "translationLastCommit": "5de55948",
-          "translationLastModified": "2026-10-21T01:12:45+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-01T18:15:24.461636+00:00",
+          "translationLastCommit": "4eb25597",
+          "translationLastModified": "2026-12-02T04:00:43+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 18102,
+          "footnoteDefs": 41,
+          "bytes": 114705,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/china-term-misjudgment.md",

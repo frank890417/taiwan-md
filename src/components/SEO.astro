@@ -422,7 +422,8 @@ const homepageCollectionLD = isHomepage
             item: {
               '@type': 'CollectionPage',
               // trailing slash = the hub's canonical; without it every
-              // structured-data URL here is a 301 on GitHub Pages.
+              // structured-data URL here is a redirect (301 on GitHub Pages,
+              // 307 on Cloudflare since 2026-11-29).
               '@id': `${siteUrl}${langPrefix}/${slug}/`,
               url: `${siteUrl}${langPrefix}/${slug}/`,
               name: slug,

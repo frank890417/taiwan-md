@@ -16,6 +16,11 @@
  * 刻意不寫成 meta-refresh HTML 或自己組 XML：前者不是 XML、爬蟲讀不懂，後者等於
  * 多一份會跟 Astro 產物漂移的手寫副本。複製才保證兩邊永遠逐字相同。
  *
+ * 2026-12-02 補記：2026-11-29 起正式站在 Cloudflare，會讀 `_redirects`，
+ * `/sitemap.xml` 現在由那條 301 接住（實測 301 → sitemap-index.xml），比這份
+ * 複製檔先生效。這支留著：退回不讀 `_redirects` 的平台、或 fork 部署到
+ * GitHub Pages 時，它仍然是接住這個網址的那一層。
+ *
  * fail-loud：找不到來源就 exit 1。安靜跳過等於讓 404 再活一輪，而這正是上一次
  * 修補失敗時沒有人發現的原因。
  *

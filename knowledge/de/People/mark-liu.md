@@ -1,6 +1,6 @@
 ---
-title: 'Liu Der-yon: Der Berkeley-Doktor, der Morris Chang ablöste – sechs Jahre strategischer Entscheidungen in der Taiwitschmelze der Halbleiter'
-description: 'Im Juni 2018 trat Morris Chang zurück, und Liu Der-yon und CC Wei übernahmen gemeinsam das Ruder bei TSMC. Der Elektrotechnik-Doktor von Berkeley steuerte mit ingenieurmäßiger Präzision das wichtigste Halbleiterfabrik der Welt durch den US-China-Technologiekrieg: Erweiterung des Arizona-Investments von 12 Milliarden auf über 165 Milliarden US-Dollar, wiederholte diplomatische Aktionen zur Unverzichtbarkeit von TSMC, und 2024 übergab er das Zepter an CC Wei mit den Worten: „Bitte kaufen Sie TSMC.“'
+title: 'Mark Liu: Berkeley-Doktor beerbt Morris Chang, sechs Jahre Entscheidungen im Spannungsfeld der taiwanisch-US-amerikanischen Chip-Beziehungen'
+description: 'Doktor der Elektrotechnik der University of California, Berkeley, trat 1991 in TSMC ein, begann als stellvertretender Forschungsleiter und war tief in die Entwicklung mehrerer Prozessgenerationen von 0,35 Mikrometer bis 7 Nanometer involviert. 2018 übernahm er von Morris Chang den Vorsitz, kündigte in seinen sechs Amtsjahren den Bau einer Fabrik in Arizona an, wobei die Investition von 12 Milliarden US-Dollar auf über 165 Milliarden US-Dollar anwuchs. Mit der präzisen Sprache eines Ingenieurs zog er in den geopolitischen Spannungen zwischen Taiwan, den USA und China eine rote Linie für TSMC. Im Juni 2024 trat er ab und übergab an C. C. Wei; sein Abschiedssatz lautete lediglich: „Bitte kauft TSMC“.'
 date: 2026-03-19
 category: 'People'
 tags: ['TSMC', 'Halbleiter', 'Geopolitik', 'Unternehmensführung']
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/劉德音.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-09-23T08:41:09+08:00'
+translatedAt: '2026-12-01T10:03:13.635341+00:00'
 ---
 
 # Liu Der-yon: Der Berkeley-Doktor, der Morris Chang ablöste – sechs Jahre strategischer Entscheidungen in der Taiwitschmelze der Halbleiter

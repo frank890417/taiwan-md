@@ -1039,6 +1039,11 @@
 .data-hub .dh-ind-dl::before {
   content: '↓ ';
 }
+/* 嵌入這個數字：推到出處列最右邊，在原地開 EmbedPopover */
+.data-hub .dh-ind-embed {
+  margin-inline-start: auto;
+  font-weight: 700;
+}
 
 /* 迷你折線 */
 .data-hub .dh-spark {

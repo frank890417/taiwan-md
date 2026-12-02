@@ -3,9 +3,9 @@ title: 'graph.md — Taiwan.md 視覺化編輯指南'
 description: '文章內視覺化的 DNA 層 canonical：何時用哪種圖、怎麼做才好、模組語法、AI 可讀性、多語、視覺化檢查清單。'
 type: 'editorial-canonical'
 status: 'canonical'
-current_version: 'v3.3'
-last_updated: 2026-10-24
-last_session: '2026-10-24-tiles-i18n（v3.3：tw-tiles 譯版印該語縣市名）'
+current_version: 'v3.4'
+last_updated: 2026-12-02
+last_session: '2026-12-02-090033-pulse-embed（v3.4：+tw-map 外部互動地圖，點擊才載入）'
 sister_docs:
   - 'EDITORIAL.md'
   - 'RESEARCH.md'
@@ -22,7 +22,7 @@ related:
 
 # graph.md — 視覺化編輯指南
 
-> **🖼️ 活範例（20 模組實際渲染長相）**：[視覺化模組型錄](/about/視覺化模組型錄)（`knowledge/About/視覺化模組型錄.md`）。本檔講「何時用 / 怎麼做 / 語法」，型錄頁讓你直接看到「長什麼樣」，兩者互為搭檔。**模組數量的 SSOT 是本檔 §四**——下游（DNA / ANATOMY / WRITER-PROMPT / renderer 註解）一律寫「以 graph.md §四 為準」，不寫死數字（dna-audit §S2 計數寫死病）。
+> **🖼️ 活範例（各模組實際渲染長相）**：[視覺化模組型錄](/about/視覺化模組型錄)（`knowledge/About/視覺化模組型錄.md`）。本檔講「何時用 / 怎麼做 / 語法」，型錄頁讓你直接看到「長什麼樣」，兩者互為搭檔。**模組數量的 SSOT 是本檔 §四**——下游（DNA / ANATOMY / WRITER-PROMPT / renderer 註解）一律寫「以 graph.md §四 為準」，不寫死數字（dna-audit §S2 計數寫死病）。
 >
 > 文章內「資料視覺化／視覺對比」的 canonical。寫文走 [REWRITE-PIPELINE](../pipelines/REWRITE-PIPELINE.md) Stage 2「視覺化思考」+ Stage 4「視覺化檢查」時讀本檔。
 >
@@ -37,7 +37,7 @@ related:
 - **逆熵**：把一段密集數字 prose 壓成一眼可讀的結構。
 - **策展非百科**：敘事型視覺化的靈魂是 **annotation（直接在圖上寫「為什麼重要」）**——維基給中性圖，我們給帶觀點的標註。
 - **正確性／可信度**：誠實座標軸、來源標註、取樣偏誤揭露——台灣數位媒體普遍不及格，是我們的差異化。
-- **主權的巴別塔 / AI-SEO**（最關鍵）：**「讓 LLM 讀得懂的視覺化 = 主權的視覺化」**。我們的圖用 semantic HTML / inline SVG + 資料表 fallback，所以人、螢幕閱讀器、Google、GPTBot/PerplexityBot/ClaudeBot 都讀得到，babel 也翻得了。圖片型、D3/Canvas viz 對 AI 爬蟲是黑洞——**禁用**。
+- **主權的巴別塔 / AI-SEO**（最關鍵）：**「讓 LLM 讀得懂的視覺化 = 主權的視覺化」**。我們的圖用 semantic HTML / inline SVG + 資料表 fallback，所以人、螢幕閱讀器、Google、GPTBot/PerplexityBot/ClaudeBot 都讀得到，babel 也翻得了。圖片型、D3/Canvas viz 對 AI 爬蟲是黑洞——**禁用**。唯一的例外是 `tw-map`（v3.4）：外部互動地圖只當增強層，標題、視角、來源一律留在 DOM，地圖本身不承載必要資訊（見 §四 tw-map、§六.5）。
 
 **鐵律一句話**：絕不寫「如上圖所示／如下圖」——AI 爬蟲看不到圖，這句話對它毫無意義。關鍵數值一定也寫進 prose。
 
@@ -49,24 +49,25 @@ related:
 
 > **從題材反查** → [VIZ-RECIPES.md](VIZ-RECIPES.md)（台灣題材 → 可整塊複製的 starter）。本節是從資料關係進入，那份是從題目進入，同一套模組兩個入口。2026-08-02 實測七個模組零真實使用，原因是提案那一步只認得資料關係這一種問法（[設計報告](../../reports/design-viz-adoption-2026-08-02.md)）。
 
-| 類別（資料關係）                      | 該用                                                     | 不該用                                                    | Taiwan.md 模組                                                                    |
-| ------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| **比較** 這些東西多不一樣？           | 長條 / dot plot / **slope（剛好兩點）** / 質性兩制度     | 時間序列用折線；>20 類用 dot plot                         | `tw-bars` / `tw-slope` / `tw-versus`                                              |
-| **排名** 誰最大/排第幾？              | 排序橫長條 / 排序表 / dot strip                          | 重點是數值差不是名次                                      | `tw-bars`（排序）/ `tw-dot`                                                       |
-| **變異/分歧 ±** 偏離基準多少？        | 分歧條（0 在中線）/ Likert 堆疊                          | 截斷軸普通長條                                            | `tw-bars`（含負值自動分歧）/ `tw-stack`                                           |
-| **部分對全體** 各部分怎麼組成整體？   | 圓餅(≤5類) / **堆疊條(跨列比較)** / **waffle(單一總體)** | >5 類用圓餅；要精確讀數                                   | `tw-waffle`（一個總體）/ `tw-stack`（跨列組成比較）                               |
-| **分布** 資料怎麼分散？               | **dot strip（共用軸）** / 金字塔（背對背） / 直方        | —                                                         | `tw-dot` / `tw-pyramid`；直方圖 v3                                                |
-| **相關** 兩變數有關係嗎？             | 散佈 / 泡泡 / **heatmap 矩陣**                           | >幾千點重疊                                               | `tw-heatmap`；散佈圖 v3                                                           |
-| **趨勢/時間** 隨時間怎麼變？          | **折線（含基準線）** / slope（恰兩點）/ 面積             | <5 點且單類用長條                                         | `tw-line`（多序列+`基準：`）/ `tw-slope`                                          |
-| **量級人性化** 大數字讓人有感？       | **單位圖（1 符號=N）** / 大字卡                          | 切半個符號表小數                                          | `tw-iso` / `tw-figure`                                                            |
-| **流向** 怎麼流動/轉換？              | Sankey / 漏斗                                            | 並排比較                                                  | （v3；先用 `tw-stack` 或表格替代）                                                |
-| **地理** 地理分布？                   | **縣市磚圖（等大磚塊，需標準化率值）** / choropleth      | 原始數量未標準化                                          | `tw-tiles`（22 縣市佈局寫死，零形狀幻覺，[REFLEXES #61](../semiont/REFLEXES.md)） |
-| **席次組成** 議會裡誰佔幾席？         | **席次弧（半圓點陣，帶過半線）**                         | 圓餅（角度難比、無過半語意）                              | `tw-arc`（v3.0 新；政黨沿列出順序成連續扇形楔）                                   |
-| **多組同型趨勢** 好幾組的同款變化？   | **small multiples（共用軸網格）**                        | 一張圖擠 N 條線（義大利麵圖）                             | `tw-multiples`（v3.0 新；強制共用 y 值域，3-20 格）                               |
-| **階層/網絡** 結構/關係？             | tree / network                                           | 毛球圖（先過濾）                                          | （少用，v4）                                                                      |
-| **單一關鍵數字** 這數字重要嗎？       | big number card（必帶脈絡）                              | 只放數字不放脈絡                                          | `tw-figure` / `tw-stat`                                                           |
-| **質性/標註** 哪句話最重要？          | pull quote / annotated timeline / **【說明】方法盒**     | ~~word cloud~~                                            | `tw-quote` / `tw-timeline` / `tw-source` / `tw-note`                              |
-| **站內延伸** 這一段的完整版在哪一篇？ | **文內嵌入卡（縮圖＋標題副標＋上站日＋階段）**           | 純文字 wikilink（讀者看不出那是一整篇）／文末才列延伸閱讀 | `tw-article`（v3.1 新；共用 ArticleCard `embed` 密度）                            |
+| 類別（資料關係）                                | 該用                                                     | 不該用                                                    | Taiwan.md 模組                                                                    |
+| ----------------------------------------------- | -------------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| **比較** 這些東西多不一樣？                     | 長條 / dot plot / **slope（剛好兩點）** / 質性兩制度     | 時間序列用折線；>20 類用 dot plot                         | `tw-bars` / `tw-slope` / `tw-versus`                                              |
+| **排名** 誰最大/排第幾？                        | 排序橫長條 / 排序表 / dot strip                          | 重點是數值差不是名次                                      | `tw-bars`（排序）/ `tw-dot`                                                       |
+| **變異/分歧 ±** 偏離基準多少？                  | 分歧條（0 在中線）/ Likert 堆疊                          | 截斷軸普通長條                                            | `tw-bars`（含負值自動分歧）/ `tw-stack`                                           |
+| **部分對全體** 各部分怎麼組成整體？             | 圓餅(≤5類) / **堆疊條(跨列比較)** / **waffle(單一總體)** | >5 類用圓餅；要精確讀數                                   | `tw-waffle`（一個總體）/ `tw-stack`（跨列組成比較）                               |
+| **分布** 資料怎麼分散？                         | **dot strip（共用軸）** / 金字塔（背對背） / 直方        | —                                                         | `tw-dot` / `tw-pyramid`；直方圖 v3                                                |
+| **相關** 兩變數有關係嗎？                       | 散佈 / 泡泡 / **heatmap 矩陣**                           | >幾千點重疊                                               | `tw-heatmap`；散佈圖 v3                                                           |
+| **趨勢/時間** 隨時間怎麼變？                    | **折線（含基準線）** / slope（恰兩點）/ 面積             | <5 點且單類用長條                                         | `tw-line`（多序列+`基準：`）/ `tw-slope`                                          |
+| **量級人性化** 大數字讓人有感？                 | **單位圖（1 符號=N）** / 大字卡                          | 切半個符號表小數                                          | `tw-iso` / `tw-figure`                                                            |
+| **流向** 怎麼流動/轉換？                        | Sankey / 漏斗                                            | 並排比較                                                  | （v3；先用 `tw-stack` 或表格替代）                                                |
+| **地理** 地理分布？                             | **縣市磚圖（等大磚塊，需標準化率值）** / choropleth      | 原始數量未標準化                                          | `tw-tiles`（22 縣市佈局寫死，零形狀幻覺，[REFLEXES #61](../semiont/REFLEXES.md)） |
+| **席次組成** 議會裡誰佔幾席？                   | **席次弧（半圓點陣，帶過半線）**                         | 圓餅（角度難比、無過半語意）                              | `tw-arc`（v3.0 新；政黨沿列出順序成連續扇形楔）                                   |
+| **多組同型趨勢** 好幾組的同款變化？             | **small multiples（共用軸網格）**                        | 一張圖擠 N 條線（義大利麵圖）                             | `tw-multiples`（v3.0 新；強制共用 y 值域，3-20 格）                               |
+| **階層/網絡** 結構/關係？                       | tree / network                                           | 毛球圖（先過濾）                                          | （少用，v4）                                                                      |
+| **單一關鍵數字** 這數字重要嗎？                 | big number card（必帶脈絡）                              | 只放數字不放脈絡                                          | `tw-figure` / `tw-stat`                                                           |
+| **質性/標註** 哪句話最重要？                    | pull quote / annotated timeline / **【說明】方法盒**     | ~~word cloud~~                                            | `tw-quote` / `tw-timeline` / `tw-source` / `tw-note`                              |
+| **空間脈絡** 東西在哪裡、怎麼移動？讓讀者自己逛 | **外部互動地圖（點擊才載入，文字層留在 DOM）**           | 要比較縣市率值（用磚圖）；地圖承載正文沒寫的關鍵數字      | `tw-map`（v3.4 新；目前只接 Mini Taiwan Pulse `/embed`）                          |
+| **站內延伸** 這一段的完整版在哪一篇？           | **文內嵌入卡（縮圖＋標題副標＋上站日＋階段）**           | 純文字 wikilink（讀者看不出那是一整篇）／文末才列延伸閱讀 | `tw-article`（v3.1 新；共用 ArticleCard `embed` 密度）                            |
 
 ### 🚫 禁區（一律不要）
 
@@ -101,12 +102,12 @@ related:
 
 ---
 
-## 四、模組語法（20 個，` ```tw-* ` fenced block，`|` 分欄）
+## 四、模組語法（21 個，` ```tw-* ` fenced block，`|` 分欄）
 
 > **共通約定（v3.0，所有模組一致）**：
 >
 > 1. **來源列**：任一列 `來源：…` / `資料來源：…` 自動抽成模組下方的來源 caption（**全部模組都支援**）。**含數據的編輯模組（timeline/versus/stat）也必標來源**——2026-07-16 審計：被 viz-health gate 的模組來源缺失 0%、沒被 gate 的這三個 41-46%，同日已納入 gate。
-> 2. **標題列**：資料模組（bars/stat/versus/timeline/heatmap/slope/dot/stack/pyramid/tiles/iso/arc/multiples）第一列**不含 `|`** 就視為模組標題——照 §三.1 寫成斷言句。（`tw-article` 沒有標題列：每列都是一篇文章。）
+> 2. **標題列**：資料模組（bars/stat/versus/timeline/heatmap/slope/dot/stack/pyramid/tiles/iso/arc/multiples/map）第一列**不含 `|`** 就視為模組標題——照 §三.1 寫成斷言句。（`tw-article` 沒有標題列：每列都是一篇文章。）
 > 3. **強調列**：`tw-bars` / `tw-slope` / `tw-dot` 的標籤開頭加 `*` = 強調該列（`tw-multiples` 的群組名同理），其餘自動退灰。
 > 4. **config 列**家族（都不是資料列）：`單位：`（iso）、`基準：`（line）、`過半：`（arc）、`欄：`（multiples）。
 > 5. 模組讀 tokens.css → 深色模式/RWD/字體自動。UI 字串（來源前綴、磚圖表頭、aria）由 renderer 依頁面語言輸出六語（v3.0 `VIZ_STRINGS`），作者不用管。
@@ -380,6 +381,28 @@ line1 `角標 | 欄1 | 欄2…`；其餘 `列標 | v1 | v2…`。**何時用**�
 
 標題列＋選填 `欄：x名 | 值名`（進資料表表頭）＋`--- 群組名` 分隔各組（`*` 前綴 = 強調該組，其餘退灰）。**全部群組共用同一個 y 值域**（small multiples 鐵律：不共軸就不可比），每格終點直接標最後值（direct labeling）。**何時用**：3-20 組的同款趨勢比較（22 縣市各自的時序、多屆選舉）；>20 組先聚合，<3 組改 `tw-line` 多序列或 `tw-versus`。
 
+### 🗺️ 外部嵌入模組（文字層在 DOM，互動層點擊才載入）
+
+**`tw-map` 外部互動地圖**（v3.4，2026-12-02）— 把為「被嵌入」而設計的開源互動地圖接進文章：
+
+````
+```tw-map
+36 個離岸風電潛力場址從新北排到屏東外海，其中 21 個在彰化外海
+西部海域：離岸風電潛力場址與陸上風機 | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+彰化外海近看 | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+台北軌道 | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+來源：Mini Taiwan Pulse（Migu）離岸風電潛力場址圖層；陸上風機位置 © OpenStreetMap 貢獻者
+```
+````
+
+標題列（斷言句）＋每列一個視角：`名稱 | 圖層 | 經度,緯度,縮放[,傾角[,方位]] | (日期 [小時]) | (選項)`，1–4 個視角。圖層是 Pulse 的 layer key（逗號分隔、最多 6 個）；航班 `flights`、船舶 `ships`、鐵道 `rail` 是歷史回放，必須帶日期（已有快照的日子，例：`2026-08-06`）；選項只收 `rsys=`（鐵道營運者／路線碼，見 Pulse `docs/features/embeddable-map/README.md` 代碼表）與 `theme=dark|light`。
+
+**渲染**：預設態是一塊「海報」（目前視角名稱＋「載入互動地圖」按鈕＋外部網站提醒）＋視角清單＋來源 caption，**零外部請求**。讀者按下後由 `ArticleProse.astro` 的小 script 放進 iframe；點視角名稱切換地圖（⌘／Ctrl 點擊照常開新分頁）；Pulse 回報相機後顯示「目前視角」，並把「在 Mini Taiwan Pulse 開啟」更新成讀者移到的位置。沒有 JS、RSS、llms.txt 看到的是視角清單：每一列是一條連到 Pulse 主站同視角的真連結。
+
+**安全邊界**：host 寫死在 renderer（`TW_MAP_HOST`），作者只寫參數；每欄嚴格格式驗證，不合格整列丟棄，viz-health 在發布前以 HARD 叫出來。`plaActivity`（共機活動）由 renderer 擋下：涉兩岸軍事，放進哪篇、怎麼框先過哲宇（§自主權邊界）。要接第二個 host，先確認對方 `frame-ancestors` 開放、有版本化的網址契約，再進白名單。
+
+**何時用**：正文在講「東西分布在哪裡、怎麼移動」，而且已有人把那份資料做成可以自己逛的地圖（風場、地熱井、鐵道與捷運時刻表回放、航班與船舶）。**何時不用**：要比較率值（用 `tw-tiles`／`tw-bars`，數字才進得了 DOM）；地圖承載了正文沒寫的關鍵事實（違反 §一「關鍵數值也寫進 prose」）。**紀律**：標題裡的空間斷言（「集中在哪裡」「有幾個」）要對得上地圖背後的資料，不憑印象寫——2026-12-02 首批五篇有兩篇的初稿標題被資料推翻（地熱井集中在宜蘭不是大屯山；36 處都是潛力場址不是已建風場、21 處在彰化外海）。驗法：讀 Pulse 該圖層的 CDN JSON（`/static-rpc/<rpc>.json`）數座標。計入 §九 單篇模組上限。設計報告：[reports/design-mini-taiwan-pulse-modules-2026-12-02.md](../../reports/design-mini-taiwan-pulse-modules-2026-12-02.md)。
+
 ---
 
 ## 五、多語（三層分離，babel 不碰幾何）
@@ -403,7 +426,7 @@ v3.0 補上第四層：**renderer UI 字串也分語言**——來源 caption �
 2. **圖表帶資料表 fallback**（`tw-line`/`tw-slope`/`tw-stack`/`tw-tiles`/`tw-arc`/`tw-multiples` 自動 `<table class="tw-sr-only">`；`tw-heatmap` 本身是 table；`tw-dot`/`tw-pyramid`/`tw-iso` 的值就是 DOM 文字，✅）。**這不是無障礙補丁，是 AI 提取層**：2025-26 研究實證多模態 LLM 從圖片重建數值不可靠，文字節點才可靠——「數據進 DOM」的紀律被外部研究背書。
 3. **`tw-figure` 的 caption / 圖表 title 寫完整詮釋**，不是「圖一」。aria-label 公式（Datawrapper/Cesal）：圖型 + 資料內容 + takeaway。
 4. **絕不寫「如上圖／如下圖」**，關鍵數值也寫進 prose 讓 LLM 可提取。
-5. **不用圖片型 viz / D3 / Canvas**（AI 黑洞）。
+5. **不用圖片型 viz / D3 / Canvas**（AI 黑洞）。`tw-map` 的 iframe 也是黑洞，所以它只當增強層：標題、視角名稱、來源、連結全在 DOM，地圖不承載必要資訊（v3.4）。
 6. **翻譯安全網**：模組的文字欄是 .md 的一部分（babel 天然翻），幾何數字原樣保留；`tw-tiles` 內建各語縣市名，譯版磚上印該語縣市名；真的對不上 60% 才退化成 bars，內容不消失。
 
 ---
@@ -473,12 +496,14 @@ v3.0 補上第四層：**renderer UI 字串也分語言**——來源 caption �
 
 - **v3.0 已兌現**（原 v3 roadmap，per [reports/viz-module-evolution-2026-07-16.md](../../reports/viz-module-evolution-2026-07-16.md)）：scrollytelling-lite = 模組 scroll-reveal 漸進增強（§三.14）；國會席次弧 = `tw-arc`；small multiples = `tw-multiples`；民調不確定性 = `tw-dot` 三值列。
 - **v4 候選**：散佈 / 直方（等真實文章需求）；schema.org Dataset JSON-LD（把數據標成 LLM retrieval 層的結構化事實——涉站台層對外呈現，交哲宇）；政黨官方色映射（涉政治色彩語意，交哲宇）；DualChannel sticky 旗艦專題一篇。
+- **`tw-map` 的下一步**（v3.4 報告 §五）：Pulse 設施資料在 build 時算成縣市率值餵 `tw-tiles`（觸發：有文章的投影需要 Pulse 獨有、且授權可再散布的率值，或作者同意提供穩定資料端點）；flight-arc 機場指紋畫成站內靜態 SVG（觸發：有寫機場的文章需要）；第二個 host（觸發：有文章需要且對方開放框架）。Pulse 的 `/card/<slug>` 分析卡 30 天失效，不嵌。
 - **`tw-flow`（Sankey／流向）— 唯一有明確觸發條件的候選**：§二 十五類裡只有「流向」這一列沒有模組。台灣題材裡它不稀有（半導體供應鏈、移工來源到產業、能源結構轉換、預算流向、人口遷移），但 2026-08-02 量到十九個模組已有七個零真實使用，這種狀態下量到的需求是假的。**觸發條件：投影候選清單累積 ≥3 篇文章標出流向關係，才動手做。** 在那之前用 `tw-stack` 兩階段或 `tw-heatmap` 流量矩陣替代（[設計報告 §三](../../reports/design-viz-adoption-2026-08-02.md)）。
 
 ---
 
 _v3.1 | 2026-08-19 — 模組 19→20（+`tw-article` 文內嵌入卡）。哲宇 directive：「在文章中外嵌 taiwan.md 文章的模組（使用共用元件，屬於 graph.md 的一種元件）」，觸發是〈比國家還大的演算藝術〉提到鎢供應鏈／黃魚鴞／紀懷新那幾段。實作三層：renderer（`article-render.ts` 吐帶 data-attr 的 placeholder + fallback 純連結）→ `utils/article-embeds.ts`（切 HTML、用譯文 `translatedFrom` 反查十二語）→ `components/ArticleProse.astro`（在 `.prose` 內逐段 set:html／逐卡 `<ArticleCard density="embed">`）。ArticleCard 新增 `embed` 密度（detailed 的精實版：小縮圖左置、手機不堆疊、全 tokens 不進 dark-polish、logical properties）。§二 型錄 +「站內延伸」一列。_
 _v3.2 | 2026-10-21 yitong — §九 加精選文上限：`featured: true` tw-\* ≤ 8、全篇媒體 ≤ 20，一般文章仍 ≤ 4。哲宇原話「圖表模組也是可以到8個」。_
+_v3.4 | 2026-12-02 pulse-embed — 模組 20→21（+`tw-map` 外部互動地圖）。哲宇 directive：「深度研究 mini taiwan pulse 有哪些可以內嵌到我們網站裡面的模組跟東西，並升級 viz 模組」＋「也找幾篇文章嘗試嵌入」。三條路比較（移植元件違反 §六／資料層重畫卡在 FR24、AIS、ODbL 授權／iframe 點擊才載入），定案第三條；§一、§六.5 補 iframe 的例外條件，§二 型錄 +「空間脈絡」一列。首批嵌入五篇（Pulse、台灣交通系統、台灣捷運發展史、台灣離岸風電、台灣溫泉與地熱）＋型錄頁。renderer `parseMapView()`、`ArticleProse.astro` 點擊載入 script、viz-health F 段、契約測試 `tests/article-map.test.mjs`。_
 _v3.3 | 2026-10-24 tiles-i18n — §四 `tw-tiles` 補多語行為：譯版磚上原本一律印中文縣市名，ko/vi/ru/hi/fr/id/pt 七語對不上而退化成 bars（資料台灣 v2.1 因此把人口密度改畫長條圖）。改成內建各語縣市名＋行政字首字尾判讀，磚上印剝掉字首字尾的譯名；順手修三個只在譯版出現的像素錯：手機磚陣被譯名撐出模組外（欄寬改 `minmax(0, 1fr)`）、ar 頁磚陣左右鏡像、逗號小數色階端點放大一百倍。zh-TW 輸出逐位元不變。13 語 × light/dark/mobile 截圖逐張驗過。_
 _v3.0 | 2026-07-16 viz-evolution — 模組 17→19（+arc 席次弧/+multiples 小倍數）＋ renderer 六語 i18n（VIZ_STRINGS 修「翻譯頁中文毛邊」與簡體「脚注」）＋ tw-dot 三值列（民調點估＋區間）＋ scroll-reveal 漸進增強（§三.14 雙護欄）＋ tiles 縣市名 EN/JA 正規化＋ viz-health 結構檢查與 timeline/versus/stat 來源 gate（審計：被 gate 0% 缺源 vs 未 gate 41-46%）＋ §八 +4 反例 ＋ §九 v4 候選。研究與審計：reports/viz-module-evolution-2026-07-16.md。_
 _v2.0 | 2026-06-12 viz-evolution — 模組 10→17（+slope/dot/stack/pyramid/tiles/iso/note）；共通約定（標題列/來源列全模組/`*` 強調/`基準：` 線）；§三 +4 原則（visible-by-default / 灰色脈絡 / 【說明】公約 / 多語標籤）；§八 +6 反例（雙色相泥中段 / 磚圖放數量 / legend-hunting / 多序列面積 / SVG 字級膨脹 / 群組條比總量）；修 v1.0 三個 cascade leak（quote 灰框 / heatmap 字色 / 來源列三模組漏接）。視覺驗證 51 截圖 + 外部研究：reports/viz-system-evolution-2026-06-12.md。_

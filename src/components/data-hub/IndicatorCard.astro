@@ -6,8 +6,11 @@
  * 值、參考期間、性質（官方統計／業界估計／推估）、十年對照、迷你折線、
  * 數字說了什麼、為什麼重要、出處與下載、站上相關文章。全部預設看得見，沒有 hover 才
  * 出現的資訊（graph.md §三.9）。id="ind-{id}" 是永久錨點。
+ * 出處列尾端的「嵌入這個數字」在原地開 EmbedPopover（頁面要放一次 <EmbedPopover />）。
  */
 import Sparkline from './Sparkline.astro';
+import { statEmbedTrigger } from '../../utils/embed/triggers';
+import { useEmbedT } from '../../i18n/embed';
 import {
   type Indicator,
   formatIndicator,
@@ -145,6 +148,9 @@ const unitFor = (x: number) => {
               {labels.download}
             </a>
           )}
+          <a class="dh-ind-embed" {...statEmbedTrigger(ind.id, lang)}>
+            ⧉ {useEmbedT(lang)('link.embedStat')}
+          </a>
         </p>
         {reads.length > 0 && (
           <p class="dh-ind-reads">

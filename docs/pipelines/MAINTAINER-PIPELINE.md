@@ -1656,7 +1656,7 @@ Branch protection：需 1 approval，`enforce_admins: false`。目前策略：�
 
 ### CI/CD silent gap（2026-05-11 PM cycle 教訓）
 
-- **PR-side CI ≠ main deploy CI**：PR Content Review workflow 跑的 check 跟 main branch Deploy to GitHub Pages 跑的不一樣。footnote-format / image-health hard plugin 只在後者跑。Maintainer B 路徑 hard gate 必跑 `article-health.py` 全 plugin 對 changed files，不能只靠 PR-side CI
+- **PR-side CI ≠ main deploy CI**：PR Content Review workflow 跑的 check 跟 main branch 的部署 workflow（`deploy.yml`，2026-12-02 起名為 Deploy to Cloudflare）跑的不一樣。footnote-format / image-health hard plugin 只在後者跑。Maintainer B 路徑 hard gate 必跑 `article-health.py` 全 plugin 對 changed files，不能只靠 PR-side CI
 
 ---
 

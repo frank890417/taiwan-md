@@ -76,6 +76,26 @@
   --color-border: rgba(15, 23, 42, 0.08);
   --color-accent: #3b82f6;
 
+  /* === 識別系統 v2 色彩（2026-12-02 起收進這裡）===
+   * SSOT：src/data/brand/identity.json tokens.modes（/brand 頁展示同一組）。這裡是 CSS 版，
+   * 名稱照 identity.json 加 --id- 前綴；深色在下方 [data-theme='dark'] 覆寫。
+   * 第一批使用者：嵌入式小卡與內嵌板（styles/embed-cards.css、layouts/EmbedLayout.astro）。
+   * 站上其他元件仍用 --color-*（舊藍色 accent），要不要整站換成識別色是設計決定，不在這裡默默改。 */
+  --id-paper: #ffffff;
+  --id-paper-2: #f3f6f5;
+  --id-paper-3: #e8eeec;
+  --id-line: #dce3e1;
+  --id-line-strong: #7f8d8c;
+  --id-ink-1: #13222a;
+  --id-ink-2: #435258;
+  --id-ink-3: #5d6c71;
+  --id-brand: #007864;
+  --id-brand-strong: #005a4b;
+  --id-brand-soft: #e0f0eb;
+  --id-on-brand: #ffffff;
+  --id-signal: #b0125f;
+  --id-signal-soft: #fbe7f0;
+
   /* === Reader font-size scale (2026-05-01 γ-late) ===
    * data-text-size on <html>: '' (default) | 'large' | 'xlarge'.
    * Multiplied into body font-size in global.css.
@@ -284,6 +304,22 @@
   --color-surface: #141418;
   --color-border: rgba(241, 245, 249, 0.16);
   --color-accent: #60a5fa;
+
+  /* 識別系統 v2 深色（identity.json tokens.modes.dark） */
+  --id-paper: #0f1b1f;
+  --id-paper-2: #152429;
+  --id-paper-3: #1c2e34;
+  --id-line: #26383e;
+  --id-line-strong: #5f7479;
+  --id-ink-1: #e9f0ee;
+  --id-ink-2: #b9c6c5;
+  --id-ink-3: #8d9d9e;
+  --id-brand: #45c2ab;
+  --id-brand-strong: #7dd8c6;
+  --id-brand-soft: #173a36;
+  --id-on-brand: #0b1517;
+  --id-signal: #f27cb4;
+  --id-signal-soft: #3a1a2a;
 
   /* Phase 2 token dark overrides (2026-07-06 dark rollout).
    * Only the tokens whose LIGHT value breaks on a near-black bg get an

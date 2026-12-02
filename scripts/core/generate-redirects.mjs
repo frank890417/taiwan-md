@@ -400,9 +400,10 @@ async function main() {
   const output = `${manualBlock}${dataDrivenBlock}`;
   await writeFile(OUT_PATH, output);
 
-  // 4b. Astro config 版本（部署平台真相：GitHub Pages，_redirects 不被支援。
-  // astro.config.mjs 讀這份 JSON 生成 meta-refresh + canonical stub 頁——
-  // GH Pages 上唯一的原生 redirect 路徑。只收 HTML 導覽路徑：帶副檔名的
+  // 4b. Astro config 版本（寫的時候部署在 GitHub Pages，不讀 _redirects，
+  // astro.config.mjs 讀這份 JSON 生成 meta-refresh + canonical stub 頁是唯一的
+  // 原生 redirect 路徑。2026-11-29 起正式站在 Cloudflare，上面寫出的
+  // public/_redirects 也會被讀，兩層並存。只收 HTML 導覽路徑：帶副檔名的
   // 資產請求不會跟 meta-refresh，交給真檔案處理）
   const astroRedirects = {};
   const parseRuleLine = (line) => {
