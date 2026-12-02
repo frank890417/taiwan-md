@@ -1,19 +1,19 @@
 ---
-title: '주종경(朱宗慶)'
-description: "빈 국립음악원에서 돌아온 타악기 연주가로, 40년 동안 비주류 예술을 타이완 주류 음악계로 이끌었다. 타이완 최초의 전문 타악단 창설 및 교육 체계를 구축하여 공연부터 유아 음악 교육까지 사회 전반에 리듬과 활력을 심었으며, 국가문예상을 수상한 '타이완 타악기의 아버지'이다."
+title: '주종경 (Chu Tsun-nin)'
+description: "빈 국립음악원에서 돌아온 타악기 연주가로, 1986년 대만 최초의 전문 타악기단을 창단했다. 1991년에는 체계적인 교육 시스템을 구축하여 대만 전역에 60여 개의 교육 센터를 설립하고 20만 명 이상의 학생을 양성했으며, 단체의 공연은 전 세계 35개국에서 3,000회 이상 진행되었다. 지난 40년 동안 그는 비주류였던 타악기를 콘서트홀의 중심으로 끌어올렸으며, 국립 타이베이 예술센터 예술감독과 타이베이 예술대학교 총장을 역임했다. 2000년 국가예술상을 수상하였으며 '대만 타악기의 아버지'로 불린다."
 date: 2026-03-21
 category: 'People'
-tags: ['인물', '주종경', '음악가', '타악기', '교육', '공연 예술']
+tags: ['인물', '주종경', '음악가', '타악기', '교육', '공연예술']
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:42+08:00'
+translatedAt: '2026-12-02T13:03:41.818179+00:00'
 ---
 
 # 주종경(朱宗慶)
