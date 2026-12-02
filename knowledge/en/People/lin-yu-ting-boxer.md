@@ -1,6 +1,6 @@
 ---
 title: 'Lin Yu-ting: From Yingge Junior High School Boxing Team to Paris Olympic Gold Medalist'
-description: "In August 2024, Lin Yu-ting defeated a Polish athlete with a 5-0 score in the women's 57kg gold medal match at the Paris Olympics, winning Taiwan's first Olympic boxing gold. This article summarizes her journey starting from the Yingge Junior High School boxing team, her defeat at the Tokyo Olympics, the disqualification of her 2023 World Championships bronze medal, and the gender controversy during the Paris Olympics, as well as her teaching career, awards after winning gold, and recent competition status for 2026. Every claim includes a source."
+description: "A boxer who started with the Yingge Junior High School boxing team and was coached by Tseng Tzu-chiang for approximately 15 years, Lin Yu-ting defeated a Polish athlete 5-0 in the women's 57kg gold medal match at the 2024 Paris Olympics, winning Taiwan's first Olympic boxing gold. Following tradition, she carried her coach on her back for a distance after the match. Her journey includes losing in the first round of the Tokyo Olympics and having her 2023 World Championship bronze medal revoked, yet she remained composed to win gold despite gender controversies during the Paris Olympics. After winning, she began teaching in the Department of Physical Education at Chinese Culture University and was appointed as a National Anti-Bullying Public Interest Ambassador."
 date: 2026-08-12
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Paris Olympics',
     'Boxing',
     'Tseng Tzu-chiang',
-    'Lee Chia-ling',
-    'Gender Controversy',
+    'Lee Cheng-wei',
+    'Gender controversy',
     'Pride of Taiwan',
     'World Boxing',
   ]
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-11-28T21:21:03.255311+00:00'
+translatedAt: '2026-12-02T12:47:31.479931+00:00'
 ---
 
 On August 11, 2024 (Taiwan time), Lin Yu-ting defeated Poland's Julia Szeremeta with a 5-0 score in the women's 57kg boxing gold medal match at the Paris Olympics, winning Taiwan's first Olympic boxing gold medal[^1][^2]. Following her tradition of "carrying the coach once the gold is won," she carried her coach, Tseng Tzu-chiang, for a distance after the match[^3]. During these Olympics, she and Algeria's Imane Khelif were both embroiled in gender controversies; IOC President Thomas Bach reaffirmed that both women were born female and had the right to compete[^4].

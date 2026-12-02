@@ -1,14 +1,16 @@
 ---
-title: 'Ed Chi: The Taiwanese Man Who Taught AI to "Think Step-by-Step" by Bringing Cognitive Psychology into Machines'
-description: 'Ed Chi is a Research Vice President at Google DeepMind and a co-author of the Chain of Thought paper. This man, raised in Tamsui, turned Piaget''s schema theory into a method for machine reasoning—a breakthrough that cost only about \$5,000 because it was never a problem of computing power.'
+title: 'Ed Chi: The Taiwanese Man Teaching AI to "Think Step-by-Step" by Bringing Cognitive Psychology into Machines'
+description: 'Co-author of the Chain-of-Thought paper that taught AI to "reason step-by-step," and Vice President at Google DeepMind. Growing up in Tamsui, this Taiwanese man immigrated to the US with his mother, a PhD student, around age fifteen. While helping his mother write educational psychology papers, he learned Piaget''s schema theory; thirty years later, he brought this concept of "how humans learn" into machines, teaching AI step-by-step reasoning. This breakthrough that changed AI cost only about NT$160,000 in computing power, because it was never a problem that computing power alone could solve.'
 date: 2026-06-27
 category: 'People'
 tags:
   [
     'People',
     'Ed Chi',
+    'Ed Chi',
     'AI',
     'Google DeepMind',
+    'Chain of Thought',
     'Chain of Thought',
     'Cognitive Psychology',
     'Tamsui',
@@ -33,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T16:56:03.522317+00:00'
+translatedAt: '2026-12-02T12:34:16.704318+00:00'
 ---
 
 While the world spends hundreds of millions of dollars on computing power to chase AI, one paper changed the way machines reason for only about \$5,000.

@@ -1,38 +1,40 @@
 ---
-title: 'Waa Wei: Twenty Years of Wanting to Be Heard, from Naturally Curly''s "Wawa" to Two-Time Golden Melody Queen'
-description: "Vocalist 'Wawa' of Naturally Curly in 2003, going solo as 'Waa Wei' after a vocal cord injury in 2006, and winning Best Mandarin Female Singer at the Golden Melody Awards in both 2020 and 2025. From the four-language elegy 'That Place' mourning Ellen Loo, to the female resistance of the children's-voice version of 'Ophelia', to the courage grown from pain in Pearl Punishment — twenty years on the most counter-intuitive path in Mandopop: making her voice more famous than her face, letting her work outlive her persona."
-translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc'
-sourceContentHash: 'sha256:f58a33f97c50539d'
-sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-05-01T12:53:58+08:00'
+title: 'Waa Wei: From Natural Curl''s Vocalist "Wa Wa" to Two-time Golden Melody Queen, Twenty Years of Simply Wanting to Be Heard'
+description: 'From being the lead singer "Wa Wa" of Natural Curl to winning two Golden Melody Awards for Best Mandarin Female Singer, this singer was born in Taitung and raised by a Hakka grandmother in Hualien. After suffering a vocal cord injury in 2006, she pursued a solo career under the name Waa Wei. In 2019, she used four languages—Taiwanese, Mandarin, English, and Cantonese—in "That Place" to mourn her late friend Lu Kutong. She won her first Golden Melody Award for Best Mandarin Female Singer in 2020 with "Hidden Does Not Mean Forgotten," released "Pearl Punishment" at the end of 2024 using pearls forming through pain as a core metaphor, and secured the Best Mandarin Female Singer award at the 36th Golden Melody Awards in 2025. Over twenty years, she has carved out a path where her voice is more famous than her face, and her works live longer than her persona.'
 date: 2026-04-18
+category: 'People'
 tags:
-  - 'People'
-  - 'Waa Wei'
-  - 'Wei Ru-xuan'
-  - 'Naturally Curly'
-  - 'singer'
-  - 'Golden Melody Awards'
-  - 'Best Mandarin Female Singer'
-  - 'independent music'
-  - 'Hakka'
-  - 'Taitung'
-  - 'Hualien'
-  - 'Chen Chien-chi'
-  - 'Cheer Chen'
-  - 'Ellen Loo'
-  - 'Simple Life Festival'
-  - 'Pearl Punishment'
-  - 'Ophelia'
-category: People
-subcategory: 音樂與表演
+  [
+    'People',
+    'Waa Wei',
+    'Waa Wei',
+    'Natural Curl',
+    'Singer',
+    'Golden Melody Awards',
+    'Best Mandarin Female Singer',
+    'Indie Music',
+    'Hakka',
+    'Taitung',
+    'Hualien',
+    'Chen Chien-chi',
+    'Cheer Chen',
+    'Lu Kutong',
+    'Simply Live Festival',
+    'Pearl Punishment',
+    'Ophelia',
+  ]
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
-readingTime: 22
 lastVerified: 2026-04-18
 lastHumanReview: true
-researchReport: reports/research/2026-04/魏如萱.md
+researchReport: 'reports/research/2026-04/魏如萱.md'
+readingTime: 22
+translatedFrom: 'People/魏如萱.md'
+sourceCommitSha: '0511ada513'
+sourceContentHash: 'sha256:f58a33f97c50539d'
+sourceBodyHash: 'sha256:21b9be483a88d65c'
+translatedAt: '2026-12-02T12:37:11.786572+00:00'
 ---
 
 > **30-second overview:** Waa Wei (Wei Ru-xuan) is a Taiwanese singer who won Best Mandarin Female Singer at the Golden Melody Awards in both 2020 and 2025. From vocalist "Wawa" on Naturally Curly's 2003 debut _C'est La Vie_, to going solo as "Waa Wei" in 2007, to the four-language elegy "That Place" mourning Ellen Loo in 2019, to the 2024 album _Pearl Punishment_ making the pearl's formation through pain its core — twenty years on a path rarely taken in Mandopop: making her voice more famous than her face, letting her work outlive her persona. At the 36th Golden Melody Awards ceremony in June 2025, she compressed those twenty years into a single sentence: "Some courage and some tenderness grow out of pain."

@@ -1,18 +1,19 @@
 ---
-title: "Stefanie Sun: Beat Jay Chou by One Vote, AI Cloned 1,000 Songs, She Said 'Being Yourself Is Enough'"
-description: "On June 9, 2000, a Singaporean woman debuted in Taiwan with 'Rainy Day,' and her first album sold 330,000 copies to top the year's chart. The following year at the Golden Melody Awards, she beat Jay Chou for Best New Artist by a single vote; four years later, with Stefanie, she became the first artist in Golden Melody history to win both Best New Artist and Best Female Vocalist. In 2023, AI used her voice to sing over 1,000 songs. Her answer was: 'Being yourself is enough.'"
+title: "Stefanie Sun: Defeating Jay Chou by a Single Vote, AI Replicating 1000 Songs with Her Voice, She Says 'Being Myself is Enough'"
+description: 'A Singaporean singer who debuted in Taiwan with "Tian Hei Hei," an adaptation of a Hokkien nursery rhyme. Her debut album in 2000 sold 330,000 copies, making her the sales champion of the year. The following year, she won Best New Artist at the Golden Melody Awards, defeating Jay Chou by just one vote. In 2002, Asiaweek dedicated a 15-page report to defining the "Stefanie Sun Phenomenon." In 2005, with her album "Stefanie," she became the first artist in history to win both Best New Artist and Best Female Mandarin Singer. She made her comeback in 2014 with "Kepler" and launched a world tour. In 2023, AI used her voice to sing over 1,000 songs; her response was: being myself is enough.'
 date: 2026-04-19
+category: 'People'
 tags:
   [
-    'music',
-    'pop music',
-    'singer',
+    'Music',
+    'Pop Music',
+    'Singer',
     'Golden Melody Awards',
     'Singapore',
-    'Mandopop',
-    'artificial intelligence',
+    'Mandarin Pop',
+    'Artificial Intelligence',
   ]
-category: 'People'
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-19
@@ -20,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/孫燕姿.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:5d0b586f39d87683'
 sourceBodyHash: 'sha256:22d5eb111a89acdd'
-translatedAt: '2026-04-30T22:50:13+08:00'
+translatedAt: '2026-12-02T12:57:07.848256+00:00'
 ---
 
 > **30-second overview:** Stefanie Sun (Sun Yanzi) was born in Singapore in 1978, debuted in Taiwan in 2000 with "Rainy Day," and her first album sold 330,000 copies to top the year's chart. In 2001 she beat [Jay Chou](/en/people/jay-chou/) for Best New Artist at the Golden Melody Awards by a single vote; in 2005 she became the first artist in Golden Melody history to hold both Best New Artist and Best Female Vocalist. Her voice is the auditory memory of a generation in Taiwan, but she herself has always been Singaporean. In 2023, AI used her voice to sing over 1,000 songs. She chose philosophy over litigation: "Being yourself is enough."

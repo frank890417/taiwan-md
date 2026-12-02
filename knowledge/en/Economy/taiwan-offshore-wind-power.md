@@ -1,8 +1,8 @@
 ---
 title: "Taiwan's Offshore Wind: From the Typhoon Trials of the Taiwan Strait to the Survival Battle of the Global Green Supply Chain"
 description: 'By the end of 2025, Taiwan’s offshore wind installed capacity surpassed 4.4GW. Facing geological challenges, adjustments in localization policies, disputes over block development tendering, and the insatiable green power hunger of global tech giants, how is this offshore green energy experiment reshaping the island’s energy lifeline?'
+date: 2026-08-12
 category: 'Economy'
-subcategory: '能源與永續'
 tags:
   [
     'Offshore Wind',
@@ -12,18 +12,18 @@ tags:
     'Sustainable Development',
     'Energy Security',
   ]
-date: 2026-08-12
+subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-08-12
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/台灣離岸風電.md'
-sourceCommitSha: '566429f3b'
-sourceContentHash: 'sha256:b1ed4dc9af013a20'
-sourceBodyHash: 'sha256:6479c4ef0aacb1a4'
-translatedAt: '2026-09-11T17:49:31+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:d13b77f8abb90785'
+sourceBodyHash: 'sha256:3a28520e9ce68d26'
+translatedAt: '2026-12-02T12:20:08.388844+00:00'
 ---
 
 In October 1999, when the first onshore wind turbine turned in Huxi Township, Penghu, Taiwan’s vision for green energy remained confined to scattered, small-scale experiments. Twenty-plus years later, the winter monsoon winds of the Taiwan Strait are no longer just a source of fear for fishermen; they have become the world’s most densely developed offshore wind resource and the most technically perilous natural testing ground. By the end of 2025, Taiwan’s cumulative offshore wind installed capacity had officially crossed the 4.4GW threshold, with green energy investments exceeding $3 billion USD [^2]. This island has planted more than 500 giant turbines on the sea surface at an astonishing speed [^8], but it has also collided with multiple waves of geological limits, the restructuring of local supply chains, fishery rights conflicts, and geopolitical currents.
@@ -31,23 +31,30 @@ In October 1999, when the first onshore wind turbine turned in Huxi Township, Pe
 > 📝 **Curator’s Note:**
 > Many believe offshore wind is simply moving onshore windmills into the sea. But in the Taiwan Strait, this is an engineering tightrope walk—here lie the world’s harshest typhoon threats, complex seabed geology, and the massive, nearly insatiable demand for green power from global tech giants.
 
-## The Test of Gale-Force Winds and Deep Waters: The World’s Most Perilous Offshore Engineering
+## Challenges of Gale-Force Winds and Deep Waters: The World's Most Treacherous Offshore Engineering
 
-To erect an offshore turbine, often over a hundred meters tall, in the Taiwan Strait, engineers face nature’s most severe trials. Although the average water depth of the Taiwan Strait is not extreme, its soft sandy seabed, frequent seismic belts, and the fierce typhoons that sweep in during the summer-autumn transition make it impossible to directly replicate mature wind farm construction experiences from Europe and the United States.
+To erect offshore wind turbines standing hundreds of meters tall in the Taiwan Strait, engineers must face nature's harshest provocations. While the average water depth of the Taiwan Strait is not extreme, its soft sandy seabed, frequent seismic activity, and the intense typhoons that strike every year during the transition from summer to autumn mean that mature offshore wind construction experience from Europe and the United States cannot be directly replicated.
 
-"The technical challenges we face in deep waters and complex geology far exceed early experiences from the North Sea in Europe," recalled a senior project manager involved in offshore wind engineering. "Every underwater foundation piling must be precisely calculated within narrow windows of favorable sea conditions; a slight misstep could leave the entire construction vessel and its equipment immobilized."
+"The technical challenges we face in deep waters and complex geology far exceed the early experiences in the North Sea," recalled a senior project manager involved in offshore wind engineering. "Every time we drive underwater foundation piles, we must calculate with precision during narrow windows of favorable sea conditions; one slight mistake, and the entire construction vessel and its equipment could be left stranded and immobile."
 
-To overcome these challenges, Taiwan’s offshore wind projects have gradually pushed into deeper waters. This requires not only larger-scale national policy support but also fundamentally reshapes the technological boundaries of Taiwan’s marine engineering [^6]. From early demonstration wind farms to the large-scale deployment of the block development phase, the Taiwan Strait has become a pressure-testing ground for global marine engineering technology in just a few short years.
+To overcome these challenges, Taiwan's offshore wind projects are gradually pushing into deeper waters. This requires not only massive state policy support but also fundamentally shifts the technical boundaries of Taiwan's marine engineering [^6]. From early exploratory demonstration farms to large-scale deployment during the zonal development phase, the Taiwan Strait has become a global pressure test site for marine engineering technology in just a few short years.
 
-### The Next Battlefield in the Deep Sea: The Technological Frontier of Floating Turbines
+```tw-map
+36 offshore wind potential sites stretching from off the coast of New Taipei to Pingtung, with 21 located off the coast of Changhua
+Western waters: Offshore wind potential sites and onshore turbines | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Close-up of waters off Changhua | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Source: Mini Taiwan Pulse (Migu) offshore wind potential site layer (accessed 2026-12-02, 36 sites total); onshore turbine locations © OpenStreetMap contributors
+```
 
-As the development of fixed underwater foundations gradually approaches the physical limits of depth and geology, Taiwan’s offshore wind is being forced into the next unknown domain—Floating Offshore Wind. Unlike traditional turbines fixed to the seabed, floating turbines are anchored to the sea surface via massive floating platforms and deep-sea mooring lines, enabling the capture of stronger, more stable deep-sea wind energy in waters exceeding 50 meters in depth. However, this also presents entirely new challenges to Taiwan’s marine engineering, mooring system design, and future port infrastructure, testing whether the government and developers can strike a balance between cost and forward-looking technology [^6].
+### Facing the Next Battlefield in the Deep Sea: The Technical Frontier of Floating Wind
 
-### Offshore Wind and Taiwan’s Energy Security
+As the development of fixed-bottom underwater foundations approaches the physical limits of water depth and geology, Taiwan's offshore wind industry is being forced into the next unknown territory—Floating Offshore Wind. Unlike traditional turbines fixed to the seabed, floating turbines are secured to the sea surface via massive floating platforms and deep-sea mooring lines, allowing them to capture stronger and more stable deep-sea wind energy in waters deeper than 50 meters. However, this also presents entirely new challenges for Taiwan's marine engineering, mooring system design, and future port infrastructure, testing whether the government and developers can strike a balance between cost and cutting-edge technology [^6].
 
-In an era of heightened global geopolitical tension, offshore wind is not merely a decarbonization tool but a component of national security. Taiwan relies on imports for over 97% of its energy; the lifeline of fossil fuels is highly vulnerable to blockades or disruptions in extreme scenarios. The hundreds of giant turbines scattered in the outer seas off the west coast are less power generation facilities and more a distributed offshore power network.
+### Offshore Wind and Taiwan's Energy Security
 
-However, this decentralized structure brings new security and defense challenges. How to protect these critical infrastructures located on the sea surface during wartime, and ensure the resilience of the transmission network, has become an inescapable strategic consideration for national security agencies and the Energy Administration as they push toward the 2030 target of 13GW [^7].
+In an era of high geopolitical tension, offshore wind is more than just a tool for carbon reduction; it is a component of national security. With over 97% of Taiwan's energy relying on imports, the lifeline of fossil fuels is highly susceptible to blockades or disruptions in extreme scenarios. The hundreds of giant turbines scattered off the west coast are perhaps better described as a distributed offshore power generation network rather than mere power facilities.
+
+However, this distributed structure also brings new issues regarding security and defense. How to protect these critical pieces of infrastructure located on the sea surface during wartime, and how to ensure the resilience of the power transmission network, has become an unavoidable strategic consideration for national security agencies and the Energy Administration as they push toward the 2030 goal of 13GW [^7].
 
 ## The Pivot of Localization Policy: From Protecting the Local to Entering the Global Track
 

@@ -1,15 +1,10 @@
 ---
-title: 'Zhuge Silang: How the Red-Clothed Boy Survived Censorship and Returned to Taiwanese Childhoods'
-description: 'In 1958, Ye Hongjia drew Zhuge Silang in *Manga King*. This red-clothed, sword-wielding youth first became a child hero in the post-White Terror publishing market, then was forced into silence by comic censorship. From manuscripts and *wangzai* (paper) cards to the 2022 animation, Zhuge Silang leaves behind not just nostalgia, but a history of how Taiwanese originality was suppressed, preserved, and is now being seen again.'
+title: 'Zhuge Silang: How the Boy in Red Navigated Censorship to Return to the Childhoods of Taiwanese People'
+description: "In 1958, Yeh Hung-chia began serializing the story of Zhuge Silang—a young hero clad in red and wielding a precious sword—in 'Manhua King,' receiving over ten thousand letters from readers solving mysteries. The work first swept Taiwan's publishing market following the White Terror era, accumulating nine series across 55 volumes. However, it was later silenced by the 1967 manga censorship system, which forced the protagonist to lose his supernatural abilities. From original manuscripts and traditional street advertisements to the 2022 3D animation, this boy in red leaves behind more than just nostalgia; he represents a history of Taiwanese original works being suppressed, preserved, and rediscovered."
 date: 2026-08-17
 category: 'People'
 tags:
-  [
-    'Zhuge Silang',
-    'Ye Hongjia',
-    'Taiwanese Comics',
-    'National Taiwan Museum of Comics',
-  ]
+  ['Zhuge Silang', 'Yeh Hung-chia', 'Taiwanese Manga', 'National Manga Museum']
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -22,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-04T16:02:50.400275+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T13:02:55.098800+00:00'
 ---
 
 > **30-Second Overview:** Ye Hongjia blended the fears following the White Terror, the loyalty found in episodic novels, the intricate mechanisms of Japanese mystery, and the reality of Taiwan's publishing scene to create a youth named _Zhuge Silang_. His works once swept across Taiwan but disappeared due to censorship and market shifts. Re-examining him today is not just about reclaiming a character, but about seeing how Taiwanese comics once developed their own unique grammar.
@@ -86,15 +81,15 @@ Ye Jialong said: “Ordinary people can also do extraordinary things.” [^1] If
 
 ## From Memory Back to Public Culture
 
-_Zhuge Silang_ was adapted into films in the 1970s and television series in the 1980s, and a 3D animated film titled _Zhuge Silang: Hero of Heroes_ was released in 2022. [^1] In 2024, the National Taiwan Museum of Comics presented three exhibition series—_Zhuge Silang 100_, _Becoming Zhuge Silang_, and _Heroic Soul_—bringing original manuscripts, animation, reader memories, and comic book history together within the same campus. [^1] [^7]
+_Zhuge Silang_ was once adapted into films in the 1970s and television series in the 1980s, and a 3D animated film titled _Zhuge Silang: Hero of Heroes_ was released in 2022. [^1] In 2024, the National Taiwan Museum of Comics presented three exhibitions—_Zhuge Silang 100_, _Becoming Zhuge Silang_, and _Heroic Soul_—bringing original manuscripts, animation, reader memories, and comic book history together within the same campus. [^1] [^7]
 
-These adaptations do not equate to the complete preservation of the original work. Every instance of recoloring, adaptation, exhibition, or commercialization involves a new selection of which characters, tones, and values are to be retained. The "filial piety, righteousness, wit, and courage" cited by academic researchers form an important ethical backbone of the work, but they are not everything. _Zhuge Silang_ also encompasses masks, mistaken identity, cross-cultural borrowing, publishing labor, and the gaps left behind by censorship. [^5]
+These adaptations do not equate to the complete preservation of the original work. Every instance of recoloring, adaptation, exhibition, or merchandising involves a new selection of which characters, tones, and values are to be retained. The "filial piety, righteousness, wit, and courage" discussed in academic research form an important ethical framework for the work, but they are not everything. _Zhuge Silang_ also encompasses masks, mistaken identity, cross-cultural borrowing, publishing labor, and the gaps left by censorship. [^5]
 
-The photograph of the National Taiwan Museum of Comics on Wikimedia Commons depicts a preserved building from the Japanese colonial period. It is not an original _Zhuge Silang_ manuscript, nor can it serve as historical evidence of the work itself. In this article, it serves only to point toward one thing: comic book preservation requires space, and that space reconfigures how works are viewed. [^8]
+The photograph of the National Taiwan Museum of Comics on Wikimedia Commons depicts a preserved building from the Japanese colonial period. It is not an original _Zhuge Silang_ manuscript, nor can it serve as historical evidence of the work itself. In this article, it serves only to point toward one thing: comic book preservation requires space, and that space also rearranges how a work is viewed. [^8]
 
 ![The campus building of the National Taiwan Museum of Comics, serving as a modern setting for the collection and re-exhibition of *Zhuge Silang*.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Image caption: Photo by Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. The image is used only to illustrate the setting of the National Taiwan Museum of Comics and is not intended to misrepresent the building as an original *Zhuge Silang* work. Source: [Wikimedia Commons image page](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
+_Image caption: Photo by Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. The image is used only to illustrate the setting of the National Taiwan Museum of Comics and does not misrepresent the building as an original work of *Zhuge Silang*. Source: [Wikimedia Commons image page](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Not Sealing Childhood in Amber
 
