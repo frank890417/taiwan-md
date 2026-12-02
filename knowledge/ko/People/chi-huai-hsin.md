@@ -1,19 +1,19 @@
 ---
-title: '지화이신: AI에게 ‘한 걸음씩 생각하기’를 가르친 타이완인, 인지심리학을 기계 안으로 옮기다'
-description: '지화이신은 Google DeepMind 연구 부사장이자, AI가 ‘한 걸음씩 추론하기’를 배우게 한 사고의 연쇄 논문의 공동 저자이다. 단수이에서 자란 이 타이완인은 인지심리학에서 말하는 ‘인간은 어떻게 학습하는가’라는 개념, 곧 피아제의 도식 이론을 기계에 추론을 가르치는 방법으로 바꾸었다. 그리고 AI를 바꾼 이 돌파구에는 약 5천 달러밖에 들지 않았다. 애초에 그것은 연산력으로 해결할 수 있는 문제가 아니었기 때문이다.'
+title: "지회신(Ed Chi): AI에게 '차근차근 생각하기'를 가르친 대만인, 인지 심리학을 머신러닝에 접목하다"
+description: "AI가 '단계별로 추론'하도록 만드는 사고의 사슬(Chain of Thought) 논문의 공동 저자이자 Google DeepMind 연구 부사장. 단수에서 자란 이 대만인은 약 15세 때 박사 과정을 밟던 어머니를 따라 미국으로 이민을 떠났다. 어머니의 교육 심리학 논문을 도와주며 피아제(Piaget)의 도식 이론을 접했던 그는, 30년 후 '인간이 학습하는 방식'이라는 개념을 기계에 도입하여 AI가 단계별로 추론할 수 있게 만들었다. AI를 변화시킨 이 돌파구에는 약 NT$5,000 상당의 컴퓨팅 비용만이 소요되었는데, 이는 애초에 연산 능력만으로 해결할 수 있는 문제가 아니었기 때문이다."
 date: 2026-06-27
 category: 'People'
 tags:
   [
     '인물',
-    '지화이신',
+    '지회신',
     'Ed Chi',
     'AI',
     'Google DeepMind',
-    '사고의 연쇄',
+    '사고의 사슬',
     'Chain of Thought',
-    '인지심리학',
-    '단수이',
+    '인지 심리학',
+    '단수',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T16:55:14.887813+00:00'
+translatedAt: '2026-12-02T12:21:35.426317+00:00'
 ---
 
 전 세계가 수억 달러어치 연산력으로 AI를 쫓고 있을 때, 기계 추론의 방식을 바꾼 한 편의 논문은 약 5천 달러밖에 들이지 않았다.
