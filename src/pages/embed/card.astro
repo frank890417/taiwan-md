@@ -6,8 +6,9 @@
  * 資料在瀏覽器端讀 /api/embed/cards/{lang}/{分片}.json（scripts/core/build-embed-data.mjs）。
  *   ?p=people/林宥嘉          指定文章（也接完整網址）
  *   ?p=today&lang=en          今天的台灣：每天換一篇（只抽非進化中的文章），同一天所有網站看到同一篇
- *   ?size=auto|s|m|l          通用尺寸：小＝無封面＋兩行描述、中＝左圖右文＋三行、
- *                             大＝封面在上＋四行；auto（預設）依卡片寬度自動換（舊 v=compact＝s）
+ *   ?size=auto|s|m|l|v        通用尺寸：小＝無封面＋兩行描述、中＝左圖右文＋三行、
+ *                             大＝封面在上＋四行、直式 v＝窄版上圖下文＋三行；auto（預設）依寬度換，
+ *                             窄寬時有封面用直式、沒封面用小（舊 v=compact＝s）
  *   ?theme=light|dark         固定深淺色（EmbedLayout 處理）
  *
  * 我們修正文章，嵌了這張卡的網站下一次載入就是新的——這是做成 iframe 而不是
@@ -151,7 +152,8 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
 
     const link = externalLink(href, 'ec-link');
     root.style.setProperty('--ec-cat', cat.c);
-    watchSize(root, size);
+    // 有封面的文章，窄寬（手機、側欄）用直式上圖下文；沒封面維持小卡
+    watchSize(root, size, { allowV: true, narrowAs: entry.img ? 'v' : 's' });
 
     // 封面：中尺寸在左、大尺寸在上、小尺寸不放（CSS 依 .emb-s／m／l 排版）
     if (entry.img) {
@@ -307,6 +309,20 @@ const payload = JSON.stringify({ langs: ENABLED_LANGUAGE_CODES, dict });
   }
   .ec.emb-m .ec-desc {
     -webkit-line-clamp: 3;
+  }
+
+  /* 直式：手機、側欄的上圖下文（窄寬而且有封面時 auto 會選它） */
+  .ec.emb-v .ec-cover {
+    aspect-ratio: 16 / 10;
+  }
+  .ec.emb-v .ec-title {
+    font-size: 1.04rem;
+  }
+  .ec.emb-v .ec-desc {
+    -webkit-line-clamp: 3;
+  }
+  .ec.emb-v .ec-body {
+    padding: 0.9rem 1rem 0.1rem;
   }
 
   /* 大：封面在上 */

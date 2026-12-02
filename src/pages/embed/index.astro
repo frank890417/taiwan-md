@@ -59,6 +59,108 @@ const kindMeta = Object.fromEntries(
   ]),
 );
 
+// 範例牆（2026-12-02 哲宇：多給一些範例，看起來很豐富）。每張示範一種卡或一種尺寸，
+// 「用這張」把設定帶進下方產生器。文章都挑有封面、已過查證流程（非進化中）的。
+type Example = {
+  label: string;
+  note: string;
+  src: string;
+  height: number;
+  wide?: boolean;
+  use: Record<string, string>;
+};
+const enc = (s: string) => encodeURIComponent(s);
+const examples: Example[] = [
+  {
+    label: '文章・大',
+    note: '寬版欄位，封面在上',
+    src: `/embed/card/?p=geography/${enc('金瓜石')}&size=l`,
+    height: 560,
+    wide: true,
+    use: { tab: 'card', p: 'geography/金瓜石', size: 'l' },
+  },
+  {
+    label: '文章・直式',
+    note: '手機、側欄，上圖下文',
+    src: `/embed/card/?p=people/${enc('黃崇仁')}&size=v`,
+    height: 520,
+    use: { tab: 'card', p: 'people/黃崇仁', size: 'v' },
+  },
+  {
+    label: '用語',
+    note: '台灣說法是主角',
+    src: '/embed/term/?id=video',
+    height: 300,
+    use: { tab: 'term', id: 'video' },
+  },
+  {
+    label: '文章・中・English',
+    note: '文章欄，左圖右文',
+    src: '/embed/card/?p=en/music/sodagreen&size=m',
+    height: 280,
+    wide: true,
+    use: { tab: 'card', p: 'en/music/sodagreen', size: 'm' },
+  },
+  {
+    label: '數據',
+    note: '出處與資料日期都在卡上',
+    src: '/embed/stat/?id=population',
+    height: 420,
+    use: { tab: 'stat', stat: 'population', statLang: 'zh-TW' },
+  },
+  {
+    label: '文章・直式・日本語',
+    note: '十三種語言都能嵌',
+    src: '/embed/card/?p=ja/food/braised-pork-rice&size=v',
+    height: 500,
+    use: { tab: 'card', p: 'ja/food/braised-pork-rice', size: 'v' },
+  },
+  {
+    label: '用語',
+    note: '香港說法也一起列',
+    src: '/embed/term/?id=taxi',
+    height: 300,
+    use: { tab: 'term', id: 'taxi' },
+  },
+  {
+    label: '數據・中・English',
+    note: '指標有中英兩語',
+    src: '/embed/stat/?id=fertility-rate&lang=en&size=m',
+    height: 320,
+    wide: true,
+    use: { tab: 'stat', stat: 'fertility-rate', statLang: 'en', size: 'm' },
+  },
+  {
+    label: '今天的台灣',
+    note: '每天換一篇，同一天大家看到同一篇',
+    src: '/embed/card/?p=today&lang=zh-TW&size=v',
+    height: 520,
+    use: { tab: 'card', p: 'today', lang: 'zh-TW', size: 'v' },
+  },
+  {
+    label: '文章・小・العربية',
+    note: '側欄小卡，右到左排版',
+    src: '/embed/card/?p=ar/history/1895-taiwan-resistance-war&size=s',
+    height: 300,
+    use: { tab: 'card', p: 'ar/history/1895-taiwan-resistance-war', size: 's' },
+  },
+  {
+    label: '數據・小',
+    note: '窄欄自動上下排',
+    src: '/embed/stat/?id=life-expectancy&size=s',
+    height: 420,
+    use: { tab: 'stat', stat: 'life-expectancy', statLang: 'zh-TW', size: 's' },
+  },
+  {
+    label: '互動工具',
+    note: '15 個計算機也能嵌',
+    src: '/embed/names/name-romanization/',
+    height: 640,
+    wide: true,
+    use: { tab: 'tool', tool: '/embed/names/name-romanization/' },
+  },
+];
+
 const termExamples = [
   { label: '影片／視頻', value: 'video' },
   { label: '計程車／出租車', value: 'taxi' },
@@ -95,6 +197,40 @@ const termExamples = [
         </li>
       </ul>
     </div>
+
+    <h2 class="eb-h2">放在網站上長這樣</h2>
+    <p class="eb-lede">
+      下面每一張都是真的嵌入卡片，跟你貼到自己網站上的一模一樣。喜歡哪一張，按「用這張」就帶到下方直接改。
+    </p>
+    <div class="eg" data-eg>
+      {
+        examples.map((x) => (
+          <figure class:list={['eg-tile', x.wide && 'is-wide']}>
+            <figcaption class="eg-cap">
+              <span class="eg-label">{x.label}</span>
+              <span class="eg-note">{x.note}</span>
+            </figcaption>
+            <iframe
+              data-eg-frame
+              data-src={x.src}
+              title={`範例：${x.label}`}
+              loading="lazy"
+              style="width:100%;border:0;"
+              height={x.height}
+            />
+            <button
+              type="button"
+              class="eg-use"
+              data-eg-use={JSON.stringify(x.use)}
+            >
+              用這張 →
+            </button>
+          </figure>
+        ))
+      }
+    </div>
+
+    <h2 class="eb-h2" id="make">做一張你的</h2>
 
     <div class="eb-tabs" role="tablist" aria-label="小卡種類">
       {
@@ -226,10 +362,13 @@ const termExamples = [
         <label class="eb-field" data-size-field>
           <span>尺寸</span>
           <select name="size">
-            <option value="">自動：依放進去的欄位寬度換版面（建議）</option>
+            <option value=""
+              >自動：依欄位寬度換版面，手機自動直式（建議）</option
+            >
             <option value="s">小：側欄、手機（約 360px 以下）</option>
             <option value="m">中：文章欄（360–640px，左圖右文）</option>
             <option value="l">大：寬版（640px 以上，封面在上）</option>
+            <option value="v">直式：上圖下文（手機、側欄；只有文章卡）</option>
           </select>
         </label>
 
@@ -469,6 +608,44 @@ const termExamples = [
       status.textContent = ok ? '已複製' : '複製失敗，請手動選取程式碼後複製。';
     });
 
+  // ── 範例牆 ──
+  // iframe 的 src 在這裡才補上：跟著頁面目前的深淺色（不然系統深色、頁面淺色時會混搭）
+  const pageTheme =
+    document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  const egFrames = [
+    ...root.querySelectorAll<HTMLIFrameElement>('[data-eg-frame]'),
+  ];
+  egFrames.forEach((f) => {
+    const u = new URL(f.dataset.src || '', location.origin);
+    u.searchParams.set('theme', pageTheme);
+    f.src = u.toString();
+  });
+  window.addEventListener('message', (e) => {
+    if (
+      e.origin !== location.origin ||
+      !e.data ||
+      e.data.type !== EMBED_MESSAGE_TYPE
+    )
+      return;
+    const f = egFrames.find((x) => x.contentWindow === e.source);
+    if (f) f.style.height = `${e.data.height}px`;
+  });
+  root.querySelectorAll<HTMLButtonElement>('[data-eg-use]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const use = JSON.parse(b.dataset.egUse || '{}') as Record<string, string>;
+      const { tab, ...vals } = use;
+      for (const [k, v] of Object.entries(vals)) {
+        const f = field(k);
+        if (f) f.value = v;
+      }
+      if (!('size' in vals)) field('size').value = '';
+      selectTab(tab);
+      document
+        .getElementById('make')
+        ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }),
+  );
+
   // 從文章頁／詞條頁帶參數過來
   const q = new URLSearchParams(location.search);
   if (q.get('term')) {
@@ -501,6 +678,87 @@ const termExamples = [
   .eb-intro ul {
     padding-inline-start: 1.2rem;
     color: var(--id-ink-3);
+  }
+  .eb-h2 {
+    margin: 2.6rem 0 0.4rem;
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    color: var(--id-ink-1);
+  }
+  .eb-lede {
+    margin: 0 0 1.2rem;
+    max-width: 46rem;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--id-ink-3);
+  }
+  /* 範例牆：三欄，寬卡跨兩欄；手機一欄。底色用點陣，像把卡片放在別人的頁面上 */
+  .eg {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: row dense;
+    gap: 1.2rem;
+    align-items: start;
+    padding: 1.2rem;
+    border-radius: 22px;
+    background:
+      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
+        0 / 16px 16px,
+      var(--id-paper);
+    box-shadow: inset 0 0 0 1px var(--id-line);
+  }
+  .eg-tile {
+    margin: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .eg-tile.is-wide {
+    grid-column: span 2;
+  }
+  @media (max-width: 860px) {
+    .eg {
+      grid-template-columns: minmax(0, 1fr);
+      padding: 0.8rem;
+    }
+    .eg-tile.is-wide {
+      grid-column: auto;
+    }
+  }
+  .eg-cap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.6rem;
+  }
+  .eg-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--id-brand-strong);
+  }
+  .eg-note {
+    font-size: 0.78rem;
+    color: var(--id-ink-3);
+  }
+  .eg-tile iframe {
+    display: block;
+  }
+  .eg-use {
+    align-self: flex-start;
+    padding: 0.3rem 0.85rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--id-brand-soft);
+    color: var(--id-brand-strong);
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .eg-use:hover {
+    background: var(--id-brand);
+    color: var(--id-on-brand);
   }
   .eb-tabs {
     display: flex;
