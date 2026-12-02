@@ -27,10 +27,10 @@ image: '/article-images/technology/computex-jensen-huang-2016.webp'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/NVIDIA在台灣.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:533b8db87f48f6de'
-sourceBodyHash: 'sha256:8a6bcaa4a83cff70'
-translatedAt: '2026-11-17T16:53:01.315181+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:6b7167435cce6612'
+sourceBodyHash: 'sha256:fbb78c00e4d22a5b'
+translatedAt: '2026-12-02T08:12:45.960722+00:00'
 ---
 
 # NVIDIA in Taiwan: The World's Most Valuable Company Does Not Make a Single Chip Itself
@@ -256,35 +256,35 @@ But what is more intriguing is something else. CNA noted at the time that Chines
 
 > 📝 **Curator's note:** This muting reveals where power really sits. China needs NVIDIA's chips, so even after Jensen Huang said the thing Beijing finds most unacceptable, Chinese media chose not to report it or amplify it, fearing damage to the relationship with this "AI godfather." A widely circulated line says: China needs NVIDIA, but NVIDIA does not need China[^65]. In this relationship, even the vast market across the Taiwan Strait has, to some degree, had its neck caught by an American company's supply chain. This is the island of Taiwan's strange position: the entire world, including the side that most wants to change its status, cannot do without the chips made here. But "the whole world cannot leave you" and "you are therefore safe and get to decide" remain two different things. This article does not draw a political conclusion for Taiwan, but the tension itself is worth every reader weighing for themselves.
 
-## Indispensable, Not Necessarily Decisive
+## Indispensable, but not in Control
 
-Returning to the wall of logos featuring 55 companies.
+Returning to that logo wall of 55 companies.
 
-Every name on that wall is real. They are the flesh and blood of the global AI revolution; without them, NVIDIA could not deliver even a single chip worth five billion dollars. This irreplaceable nature is an engineering fact, not rhetoric. Taiwan ought to be proud of this.
+Every name on that wall is real: they are the physical embodiment of the global AI revolution; without them, a $5 trillion NVIDIA could not deliver a single chip. This indispensability is an engineering fact, not a rhetorical device. Taiwan has every reason to be proud of this.
 
-However, looking at the journey so far, the halo, the valuation, and the decision-making power rest with those who built this wall; while the 5% gross margin, the drawn-down utilities, the housing prices pushed beyond reach, and the geopolitical risk tied to the island fall upon the names on the wall. Taiwan holds a global switch that cannot be turned off, yet it has not been able to dictate terms because of it. Furthermore, this bargaining chip has an expiration date around 2028.
+But looking at the journey so far, the glory, the valuations, and the decision-making power fall into the hands of those who built that wall; while the 5% gross margins, the drained water and electricity, the skyrocketing housing prices, and the war risks staked on the island fall upon the names written on the wall. Taiwan holds a switch that the entire world cannot turn off, yet this does not mean Taiwan has the final say. Furthermore, this leverage has an expiration date written somewhere around 2028.
 
-Taiwan is not static. Lai Ching-te proposed in 2025 to make Taiwan one of the "top five global computing centers" and develop "sovereign AI" [^66]; Foxconn is building a national supercomputer in Kaohsiung using ten thousand Blackwell chips [^67]; and the Executive Yuan's "AI New Ten Great Projects" aims to invest over NT$100 billion, targeting an output value of 15 trillion [^68]. This is an ambition to grow "own computing" from "contract manufacturing" for others: climbing one step up the smile curve.
+Taiwan is not standing still: in 2025, Lai Ching-te proposed making Taiwan one of the "top five global computing centers" and developing "Sovereign AI" [^66]; Foxconn is building a national supercomputer in Kaohsiung using 10,000 Blackwell chips [^67]; the Executive Yuan's "Ten New Major AI Construction Projects" aims to invest over NT$100 billion with a target output value of NT$15 trillion [^68]. This represents an ambition to grow from "manufacturing for others" toward "computing for oneself": climbing one step up from the bottom of the smile curve.
 
-Yet, this path is still long. Taiwan's own language model, TAIDE, has been described as being at a "high school student" level, while international giants are already at the "graduate student" level [^69]. The South Korean government purchased 260,000 GPUs in one go, while Taiwan is still haggling over land and severance pay [^70]. From receiving a call from Morris Chang to handling the computing power of the entire world, Taiwan spent nearly thirty years to reach this wall. But standing on the wall and taking the pen are two different things.
+However, the road ahead is long: Taiwan's own large language model, TAIDE, has been described as being at a "high school student" level, while international giants have already reached "graduate student" proficiency [^69]. While the South Korean government purchased 260,000 GPUs in one go, Taiwan is still locked in a tug-of-war over land and contract termination fees [^70]. From answering a single phone call from Morris Chang to handling the computing power of the entire world, it has taken Taiwan nearly thirty years to reach that wall. But standing on the wall and holding the pen are two different things.
 
-That wall will continue to shine. At the next Computex, Jensen Huang's backboard will feature more logos. In 2026, he revealed that NVIDIA's annual expenditure in Taiwan was about $150 billion, up from only $10–$15 billion five years ago [^71]. The question of "how important is Taiwan?" has long had an answer. What Taiwan must answer is the harder one: when the whole world cannot do without what you produce, how do you make "indispensable" slowly turn into "decisive"?
+That wall will continue to glow: at the next Computex, more logos will appear behind Jensen Huang. In 2026, he revealed that NVIDIA's annual spending in Taiwan has reached approximately US$150 billion, compared to only US$10 to 15 billion five years ago [^71]. The question of "is Taiwan important" was answered long ago. The question Taiwan must answer is the harder one: when the whole world cannot do without what you make, how do you turn being "indispensable" into having "the final say"?
 
-The names on the wall are growing more numerous. Will the person holding the pen eventually be Taiwan itself—this pen, Taiwan has only just begun to grasp.
+The names on the wall are increasing. Whether the person holding the pen will change to oneself—that is a pen Taiwan has only just begun to reach for.
 
 ---
 
 **Further Reading**:
 
-- [Jensen Huang: From Young Man Cleaning Toilets to CEO of a Trillion-Dollar Empire](/en/people/jensen-huang) — The personal life story of NVIDIA's founder; this article touches lightly on his Tainan roots and growth story.
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — Why Taiwan became the global center for chip manufacturing; this article discusses the supply chain in more detail.
-- [Taiwanese Company: TSMC](/en/economy/tsmc) — The "national treasure" that manufactures every chip for NVIDIA, and the other side of it being drained.
-- [Morris Chang: The Recipient of That Letter and the Foundry Empire He Built](/en/people/tsmc-morris-chang) — The founder of TSMC who received a letter from Jensen Huang in 1996.
-- [Computex: Taipei's Computer Show Becomes Global AI Opening Ceremony](/en/technology/computex) — The stage where the wall of logos shines, Taiwan technology industry's annual main event.
-- [Artificial Intelligence Industry](/en/technology/artificial-intelligence-industry) — From manufacturing NVIDIA chips to building an AI ecosystem, Taiwan's position in the AI wave.
-- [Taiwan's AI Development and Future Strategy](/en/technology/artificial-intelligence-development-strategy) — Sovereign AI, TAIDE, and Taiwan's national ambition to climb up from contract manufacturing.
-- [Taiwan Tech Stories: 100-Point Chips, 60-Point Microphones](/en/technology/taiwan-tech-storytelling) — Two ways of telling the story of the same chip: the premium earned by NVIDIA, and what Taiwan's technology needs to learn.
-- [Taiwanese Company: Foxconn Precision Industry](/en/economy/foxconn-precision-industry) — The manufacturing giant assembling 40% of global AI racks, the biggest hands at the bottom of the smile curve.
+- [Jensen Huang: From a Boy Sweeping Toilets to the Leather-Jacketed Leader of a $5 Trillion Empire](/en/people/jensen-huang) — The personal life history of NVIDIA's founder; this article only touches on it, but his Tainan roots and growth story are here.
+- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — Why Taiwan became the global center for chip manufacturing; this article provides more complete context regarding the supply chain.
+- [Taiwanese Companies: TSMC](/en/economy/tsmc) — The "Protector of the Nation" that manufactures every single chip for NVIDIA, and the other side of its resource depletion.
+- [Morris Chang: The Recipient of That Letter, and the Foundry Empire He Built](/en/people/tsmc-morris-chang) — The man who received that letter from Jensen Huang in 1996, the founder of TSMC.
+- [Computex: Of the Three Major International Computer Shows, Two are Held Elsewhere, and the Remaining One is in Taipei](/en/technology/computex) — NVIDIA used to occupy only a small corner in its partners' booths; those Taiwanese factories behind the booths are the people CEOs come to see in Taipei every year.
+- [AI Artificial Intelligence Industry](/en/technology/artificial-intelligence-industry) — From manufacturing NVIDIA chips to building an AI ecosystem, Taiwan's position in the AI wave.
+- [Taiwan's AI Development and Future Strategy](/en/technology/artificial-intelligence-development-strategy) — Sovereign AI, TAIDE, and Taiwan's national ambition to climb up from OEM/ODM.
+- [Taiwan Tech Storytelling: A 100-Point Chip, a 60-Point Microphone](/en/technology/taiwan-tech-storytelling) — Two ways of looking at the same chip: how Taiwanese tech can learn from the "story premium" NVIDIA earns.
+- [Taiwanese Companies: Foxconn](/en/economy/foxconn-precision-industry) — The manufacturing giant assembling 40% of the world's AI racks, the largest hand at the bottom of the smile curve.
 
 ## Image Sources
 

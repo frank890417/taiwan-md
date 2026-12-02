@@ -1,10 +1,8 @@
 ---
-title: 'Hsu Cho-yun: Ninety-Five Years of History, Written with Two Fingers—and Wang Leehom’s Maternal Granduncle'
-description: 'Born in Xiamen in 1930, Hsu Cho-yun came to Taiwan with the Nationalist government in 1949 and moved to Pittsburgh in 1970. Born with limb disabilities and a lifelong wheelchair user, the historian nevertheless typed nearly forty books with the only two fingers through which he could exert force. Winner of the sixth Tang Prize in Sinology in 2024, he donated the entire NT$50 million award to establish the Hsu-Sun Scholarship. He was Wang Leehom’s seventh maternal granduncle and Li Chien-fu’s uncle. Before his death in August 2025, he left one final declaration: “At the moment I draw my last breath, I will still be learning.”'
+title: "Cho Tak-wun: Writing a Long River of Chinese History with Two Fingers, the Ninety-Five Years of Wang Leehom's Great-Uncle"
+description: 'A historian who wrote a long river of Chinese history using only two fingers. Born in Xiamen in 1930, he moved to Taiwan with the Kuomintang in 1949 and arrived in Pittsburgh in 1970. Despite living his entire life in a wheelchair due to a congenital disability, he used two functional fingers to type nearly forty works. He introduced social science methodologies into Taiwanese historical studies and rejected "Sinocentrism," writing a history of China for the common people in his work "River of Eternity." The winner of the 2024 sixth Tang Prize in Sinology, he donated the entire NT$5 million prize to establish the "Cho-Sun Scholarship." Before passing away in 2025, he left behind one final sentence: "At the moment I draw my last breath, I am still learning."'
 date: 2026-05-22
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '科學與學術'
 tags:
   [
     'Historian',
@@ -12,16 +10,20 @@ tags:
     'Chinese History',
     'Cultural History',
     'Scholar',
-    'The Everlasting River',
+    'River of Eternity',
     'Tang Prize',
     'University of Pittsburgh',
-    'Academician of Academia Sinica',
+    'Academia Sinica Academician',
     'Wang Leehom',
-    'Li Chien-fu',
+    'Lee Chien-fu',
   ]
+subcategory: '科學與學術'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-22
 lastHumanReview: false
-featured: false
+image: '/article-images/people/hsu-cho-yun-academia-sinica-hero.webp'
+imageCredit: 'Academia Sinica'
 imageLicense: 'Attribution (Wikimedia Commons)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Cho-Yun_Hsu_%E8%A8%B1%E5%80%AC%E9%9B%B2.jpg'
 sporeLinks:
@@ -36,12 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a68b05946f'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-07-24T10:19:54+08:00'
-image: '/article-images/people/hsu-cho-yun-academia-sinica-hero.webp'
-imageCredit: 'Academia Sinica'
+translatedAt: '2026-12-02T06:54:03.945332+00:00'
 ---
 
 # Hsu Cho-yun: Ninety-Five Years of History, Written with Two Fingers—and Wang Leehom’s Maternal Granduncle
