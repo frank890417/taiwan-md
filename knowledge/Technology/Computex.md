@@ -118,7 +118,7 @@ COMPUTEX 沒死，因為它長在供給端。台北這座城市背後有 1500 �
 
 媒體當下不太相信。PC Perspective 當天的報導標題是「Here It Is! Your Moment of Zen!」，內文卻嫌她在台上沒秀出多少東西[^39]。AMD 在 Bulldozer 那一代被 Intel 海打，這幾年只剩低階市場、品牌價值跌到谷底，從零重來、IPC 多四成這種承諾，聽起來像在賭一把。
 
-然後 Zen 真的兌現了。2017 年，Ryzen 處理器上市[^41]，Intel 的高階桌上型市場開始流血。蘇姿丰 2014 年接任時，AMD 的市值還不到 30 億美元。到了 2022 年，AMD 的市值與營收都超過了 Intel[^41]。COMPUTEX 的攤位上，主機板廠重新有東西可賣，散熱廠重新有訂單可接，PC DIY 玩家重新有理由每年五月飛來台北。
+然後 Zen 真的兌現了。2017 年，Ryzen 處理器上市[^41]，Intel 的高階桌上型市場開始流血。蘇姿丰 2014 年接任時，AMD 的市值還不到 30 億美元。到了 2022 年，AMD 的市值一度超過 Intel[^41]。COMPUTEX 的攤位上，主機板廠重新有東西可賣，散熱廠重新有訂單可接，PC DIY 玩家重新有理由每年五月飛來台北。
 
 蘇姿丰在台南出生（1969 年），三歲跟著家人移居美國，在紐約皇后區長大，父親是市政府的統計學家[^41]。順帶一提，黃仁勳跟她是 first cousins once removed：黃仁勳的祖父，就是蘇姿丰的曾祖父，照輩分他算她的長一輩表親[^42]。兩個改寫運算產業地形的執行長，家族同源於台南。
 
@@ -209,7 +209,7 @@ Newsweek 同年 1 月 22 日刊出 Kerry Brown 的書摘，先引中研院學者
 
 同一塊不可取代性，一年內換了符號。
 
-台廠的回應是「中國加 N」。緯穎產能 7 成已經在墨西哥。仁寶的生產據點從台灣、中國一路擴到越南、泰國、印度、波蘭、巴西、墨西哥和美國[^15]。鴻海 2024 年 8 月在墨西哥契瓦瓦州的華雷斯城廠加碼 2.41 億美元擴產 AI 伺服器[^56]。同年 10 月，鴻海資深副總丁朗哲在鴻海科技日上宣布，他們正在墨西哥「building the largest GB200 production facility on the planet」（打造地球上最大的 GB200 生產廠）[^57]，廠址在瓜達拉哈拉[^58]。廣達也在墨西哥蒙特雷加碼擴產 AI 伺服器與電動車零件[^58]。
+台廠的回應是「中國加 N」。緯穎產能 7 成已經在墨西哥。仁寶的生產據點從台灣、中國一路擴到越南、泰國、印度、波蘭、巴西、墨西哥和美國[^15]。鴻海 2024 年 8 月在墨西哥契瓦瓦州的華雷斯城廠加碼 2.41 億美元擴產 AI 伺服器[^56]。同年 10 月，鴻海資深副總 Benjamin Ting 在鴻海科技日上宣布，他們正在墨西哥「building the largest GB200 production facility on the planet」（打造地球上最大的 GB200 生產廠）[^57]，廠址在瓜達拉哈拉[^58]。廣達也在墨西哥蒙特雷加碼擴產 AI 伺服器與電動車零件[^58]。
 
 供應鏈研究公司 Z2Data 在 2025 年 3 月的報告下了標題：「Why "China Plus One" Has Become "Anywhere but China"」（「中國加一」為什麼變成「除了中國去哪都好」）[^59]。
 
@@ -336,7 +336,7 @@ EVOLVE 新增節（蘇姿丰 2016 主舞台預告 Zen / 資訊月對照 / Tom's 
 
 [^24]: [TradingKey：Jensen Huang GTC Taipei 2026 Keynote: AI Enters Agentic Era（2026-06-01）](https://www.tradingkey.com/analysis/stocks/us-stocks/261938407-nvda-verarubin-ai-jensenhuang-nvidia-tradingkey) — 財經網站整理黃仁勳 GTC Taipei 2026 主題演講重點，含 Vera Rubin 平台已有 150 家台灣供應鏈夥伴參與量產、會中宣布的合作夥伴包括台積電、鴻海、廣達、緯創、華碩、技嘉等近 20 家台灣企業。該文所引黃仁勳英文語句與官方影片字幕不完全一致，逐字引語以官方影片為準。
 
-[^25]: [NVIDIA 官方 YouTube：NVIDIA GTC Taipei 2026 Keynote | Full Replay（2026-06-01）](https://www.youtube.com/watch?v=wSp6AiNIrsY) — 黃仁勳 GTC Taipei 2026 主題演講完整影片（一手來源）。本文中文引語逐字取自 NVIDIA 上傳的官方繁體中文字幕：「歡迎參加 GTC 台灣大會」「回到家感覺真好」「我帶著爸媽回家」「涵蓋我們在台的所有供應鏈 這是一切的起點」「最豐富的生態系，全球最佳供應鏈生態系」「代理 AI 已經到來 實用的 AI 已經到來」「Vera Rubin 已全面量產」「這是全世界有史以來打造最驚人的晶片 這是我們與 MediaTek 合作打造的 N1X」；英文字幕為 YouTube 自動產生（如「Very good to be home」「Vera Rubin is in full production」「This is the most amazing chip the world has ever built」），僅作對照。
+[^25]: [NVIDIA 官方 YouTube：NVIDIA GTC Taipei 2026 Keynote | Full Replay（2026-06-01）](https://www.youtube.com/watch?v=wSp6AiNIrsY) — 黃仁勳 GTC Taipei 2026 主題演講完整影片（一手來源）。黃仁勳以英語演講；本文中文引語逐字取自 NVIDIA 頻道上傳的繁體中文字幕（非自動產生）：「歡迎參加 GTC 台灣大會」「回到家感覺真好」「我帶著爸媽回家」「涵蓋我們在台的所有供應鏈 這是一切的起點」「最豐富的生態系，全球最佳供應鏈生態系」「代理 AI 已經到來 實用的 AI 已經到來」「Vera Rubin 已全面量產」「這是全世界有史以來打造最驚人的晶片 這是我們與 MediaTek 合作打造的 N1X」；英文字幕為 YouTube 自動產生（如「Very good to be home」「Vera Rubin is in full production」「This is the most amazing chip the world has ever built」），僅作對照。
 
 [^26]: [MarketBeat（TradingView 轉載）：Qualcomm Says 2026 Is the 'Year of Agents,' Unveils Dragonfly AI Data Center Brand（2026）](https://www.tradingview.com/news/marketbeat:3e38e4ea4094b:0-qualcomm-says-2026-is-the-year-of-agents-unveils-dragonfly-ai-data-center-brand/) — MarketBeat 以自動化新聞系統產生的快訊，報導 Cristiano Amon 以 COMPUTEX 2026 開幕主題演講闡述代理 AI 時代、稱高通把 2026 年視為「the year of agents」，並在演講最後宣布資料中心產品新品牌 Dragonfly；同文記錄外貿協會董事長黃志芳介紹的 CEO 主題演講陣容（Amon、Matt Murphy、陳立武、Rafael Sotomayor）。
 
@@ -368,7 +368,7 @@ EVOLVE 新增節（蘇姿丰 2016 主舞台預告 Zen / 資訊月對照 / Tom's 
 
 [^40]: [TweakTown：AMD will unveil its new Polaris GPUs and Zen APUs on June 1（2016-05-20）](https://www.tweaktown.com/news/52205/amd-unveil-new-polaris-gpus-zen-apus-june-1/index.html) — 預告 AMD 將於 2016 年 6 月 1 日在 COMPUTEX 舉行記者會，發表 Polaris 顯卡與 Zen 相關產品。
 
-[^41]: [Wikipedia：Lisa Su](https://en.wikipedia.org/wiki/Lisa_Su) — 收錄蘇姿丰 1969 年生於台南、3 歲隨父母移居美國、在紐約皇后區長大、父親為市政府統計學家，2014 年接任 AMD 執行長時公司市值不到 30 億美元、2017 年起推出 Ryzen，以及 AMD 市值於 2026 年 9 月首度突破一兆美元。
+[^41]: [Wikipedia：Lisa Su](https://en.wikipedia.org/wiki/Lisa_Su) — 收錄蘇姿丰 1969 年生於台南、3 歲隨父母移居美國、在紐約皇后區長大、父親為市政府統計學家，2014 年接任 AMD 執行長時公司市值不到 30 億美元、2017 年起推出 Ryzen，以及 2022 年 AMD 市值超越 Intel。
 
 [^42]: [Tom's Hardware：Jensen Huang and Lisa Su Family Tree Shows How Closely They Are Related（2023-07-01）](https://www.tomshardware.com/news/jensen-huang-and-lisa-su-family-tree-shows-how-closely-they-are-related) — 依台灣家族研究者整理的家譜，說明黃仁勳的祖父即蘇姿丰的曾祖父，兩人為 first cousins once removed，兩人皆生於台南（該文說法）。
 
