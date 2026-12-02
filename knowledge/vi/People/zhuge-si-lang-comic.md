@@ -1,13 +1,13 @@
 ---
-title: 'Gia Cát Tứ Lang: Thiếu niên áo đỏ như thế nào vượt qua sự kiểm duyệt, trở về tuổi thơ của người Taiwan'
-description: 'Năm 1958, Diệp Hồng Giáp vẽ ra Gia Cát Tứ Lang trên "Vua Truyện Tranh". Chàng thiếu niên mặc áo đỏ, cầm bảo kiếm này, trước trở thành anh hùng của trẻ em trên thị trường xuất bản sau thời kỳ Bạch sắc khủng bố, sau lại bị chế độ kiểm duyệt truyện tranh ép buộc im lặng. Từ bản thảo tay, Ang-á-biau đến phim hoạt hình năm 2022, Gia Cát Tứ Lang để lại không chỉ là sự hoài niệm, mà là một đoạn lịch sử về cách nguyên tạo của Taiwan bị đè bẹp, được bảo tồn, rồi lại được nhìn thấy trở lại.'
+title: 'Gia Cát Tứ Lang: Thiếu niên áo đỏ đã vượt qua kiểm duyệt để trở lại tuổi thơ của người Đài Loan như thế nào'
+description: 'Năm 1958, Diệp Hoành Giáp đã đăng tải trên tạp chí "Manhua Đại Vương" hình ảnh về anh hùng thiếu niên Gia Cát Tứ Lang mặc áo đỏ, tay cầm bảo kiếm, thu hút hơn mười nghìn bức thư giải đố từ độc giả. Tác phẩm từng gây bão khắp Đài Loan trong thị trường xuất bản sau thời kỳ Khủng bố Trắng, với series tích lũy được 9 phần gồm 55 tập, nhưng sau đó đã bị chế độ kiểm duyệt truyện tranh năm 1967 dập tắt, khiến nhân vật chính buộc phải mất đi năng lực siêu nhiên. Từ những bản thảo, nhãn dán cho đến phim hoạt hình 3D năm 2022, thiếu niên áo đỏ này không chỉ để lại sự hoài niệm, mà còn là một đoạn lịch sử về sự kìm hãm, bảo tồn và tái hiện của các tác phẩm sáng tạo gốc tại Đài Loan.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
     'Gia Cát Tứ Lang',
-    'Diệp Hồng Giáp',
-    'Truyện tranh Taiwan',
+    'Diệp Hoành Giáp',
+    'Truyện tranh Đài Loan',
     'Bảo tàng Truyện tranh Quốc gia',
   ]
 subcategory: '藝術與設計'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-04T16:21:09.925216+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T12:54:49.911039+00:00'
 ---
 
 **Tóm tắt 30 giây:** Diệp Hồng Giáp đã dung hợp nỗi sợ hãi sau Bạch khủng bố, tinh thần trung nghĩa của tiểu thuyết chương hồi, các cơ quan của truyện trinh thám phong cách Nhật Bản và hiện trường xuất bản Đài Loan, tạo nên một thiếu niên tên Gia Cát Tứ Lang. Tác phẩm từng cuồng nhiệt toàn Đài Loan, cũng từng biến mất do kiểm duyệt và thay đổi thị trường. Ngày nay nhìn lại nhân vật này, không chỉ là tìm lại một vai diễn, mà là thấy truyện tranh Đài Loan từng như thế nào phát triển ra cú pháp riêng của mình.
@@ -86,15 +86,15 @@ Diệp Gia Long nói: 「Người bình thường, cũng có thể làm ra nhữ
 
 ## Từ ký ức trở lại văn hóa công cộng
 
-Gia Cát Tứ Lang đã từng được chuyển thể thành phim điện ảnh thập niên 1970, phim truyền hình thập niên 1980, và cũng ra mắt phim hoạt hình 3D 《Gia Cát Tứ Lang：英雄的英雄》 vào năm 2022.[^1] Năm 2024, Bảo tàng Truyện tranh Quốc gia tổ chức ba triển lãm 《Gia Cát Tứ Lang 100》、《Trở thành Gia Cát Tứ Lang》 và 《Hồn anh hùng》, đặt bản gốc, hoạt hình, ký ức người đọc và lịch sử truyện tranh cùng một khu vực.[^1] [^7]
+Gia Cát Tứ Lang từng được chuyển thể thành phim điện ảnh vào thập niên 1970, phim truyền hình vào thập niên 1980, và cũng đã ra mắt bộ phim hoạt hình 3D 《Gia Cát Tứ Lang: Anh hùng của những anh hùng》 vào năm 2022. [^1] Năm 2024, Bảo tàng Truyện tranh Quốc gia đã tổ chức ba nhóm triển lãm gồm 《Gia Cát Tứ Lang 100》, 《Trở thành Gia Cát Tứ Lang》 và 《Linh hồn anh hùng》, đưa các bản thảo gốc, hoạt hình, ký ức của độc giả và lịch sử truyện tranh vào cùng một khuôn viên. [^1] [^7]
 
-Những chuyển thể này không đồng nghĩa với việc tác phẩm gốc được bảo toàn trọn vẹn. Mỗi lần tô màu lại, chuyển thể, triển lãm hoặc thương mại hóa, đều lựa chọn lại những nhân vật, giọng văn và giá trị nào được giữ lại. "Trung hiếu, trọng nghĩa, cơ trí, dũng khí" như những nghiên cứu học thuật nêu ra, là khung đạo đức quan trọng của tác phẩm, nhưng không phải là tất cả. Gia Cát Tứ Lang đồng thời cũng chứa đựng mặt nạ, sự nhầm lẫn, mượn dụng xuyên văn hóa, lao động xuất bản và những khoảng trống sau khi bị kiểm duyệt.[^5]
+Những sự chuyển thể này không đồng nghĩa với việc nguyên tác được bảo tồn nguyên vẹn. Mỗi lần tô màu lại, chuyển thể, triển lãm hay thương mại hóa đều là một quá trình lựa chọn lại xem nhân vật, giọng điệu và giá trị nào cần được giữ lại. Những khái niệm mà giới nghiên cứu học thuật thường nhắc đến như "trung hiếu, thượng nghĩa, mưu trí, dũng cảm" là khung đạo đức quan trọng của tác phẩm, nhưng không phải là tất cả. Gia Cát Tứ Lang đồng thời còn bao hàm cả những chiếc mặt nạ, sự nhầm lẫn, sự vay mượn xuyên văn hóa, lao động xuất bản và cả những khoảng trống sau khi bị kiểm duyệt. [^5]
 
-Ảnh Bảo tàng Truyện tranh Quốc gia trên Wikimedia Commons chụp một tòa nhà thời kỳ Nhật trị được bảo tồn. Nó không phải là bản gốc Gia Cát Tứ Lang, cũng không thể làm bằng chứng lịch sử của tác phẩm. Trong bài viết, nó chỉ có nhiệm vụ chỉ ra một điều: bảo tồn truyện tranh cần không gian, và không gian cũng sẽ sắp xếp lại cách nhìn tác phẩm.[^8]
+Bức ảnh về Bảo tàng Truyện tranh Quốc gia trên Wikimedia Commons chụp một tòa nhà từ thời kỳ Nhật thuộc được bảo tồn lại. Đây không phải là bản thảo gốc của Gia Cát Tứ Lang, cũng không thể giả mạo làm bằng chứng lịch sử của tác phẩm. Trong bài viết này, nó chỉ đóng vai trò dẫn dắt đến một sự thật: việc bảo tồn truyện tranh cần có không gian, và không gian cũng sẽ sắp xếp lại cách thức thưởng thức tác phẩm. [^8]
 
-![Kiến trúc khu vực Bảo tàng Truyện tranh Quốc gia, đóng vai trò hiện trường điển藏 và tái trình diễn Gia Cát Tứ Lang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
+![Kiến trúc khuôn viên Bảo tàng Truyện tranh Quốc gia, đóng vai trò là bối cảnh hiện đại cho việc lưu trữ và tái trưng bày Gia Cát Tứ Lang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Chú thích ảnh: Chụp bởi Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Ảnh chỉ mang tính minh họa không gian Bảo tàng Truyện tranh Quốc gia, không nhầm lẫn tòa nhà với tác phẩm gốc Gia Cát Tứ Lang. Nguồn: [Trang ảnh Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>)。\_
+_Chú thích ảnh: Chụp bởi Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Hình ảnh chỉ mang tính chất minh họa bối cảnh của Bảo tàng Truyên tranh Quốc gia, không nhằm mục đích nhầm lẫn kiến trúc này là nguyên tác của Gia Cát Tứ Lang. Nguồn: [Trang hình ảnh trên Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Không phải phong ấn tuổi thơ
 

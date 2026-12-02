@@ -1,39 +1,39 @@
 ---
-title: 'Hoàng Thiểu Dung: Từ bỏ tiến sĩ Hóa sinh để đưa ngôn ngữ mẹ đẻ lên album âm nhạc của năm tại Giải Vàng'
-description: 'Năm 2022, ở hậu trường Giải Vàng lần thứ 33, Hoàng Thiểu Dung nhận giải thưởng Biên khúc xuất sắc nhất, rồi lấy ra một cây sáo từ trong túi và thổi một đoạn. Đây là con trai của Hoàng Vinh Thôn (Chủ tịch Viện Thi cử), nhà sản xuất âm nhạc đã dừng chương trình tiến sĩ Hóa sinh của Đại Học Đài Loan vào khoảng 30 tuổi, từng thành lập Dark Paradise Records được 10 năm, là nhà sản xuất chung của album 《Kinakaian Tiếng mẹ đẻ》 của A Bao (album âm nhạc của năm 2020 tại Giải Vàng). Công việc của anh luôn là một điều: tạo đường dẫn chính luồng cho những tiếng nói nhỏ nhất của người dân.'
+title: 'Hoàng Thiếu Ong: Bỏ lớp tiến sĩ sinh hóa, dùng nhạc điện tử đưa tiếng mẹ đẻ vươn tới Album của Năm tại Giải Golden Melody'
+description: 'Tại Giải Golden Melody lần thứ 33 năm 2022, anh giành giải Người Biên Tấu Xuất Sắc nhờ bài nhạc điện tử tiếng Amis "fu''is Star Song"; sau khi nhận giải, từ ngực lôi ra một cây sáo thẳng cùng thổi hòa với Lư Quang Trùng ở dưới khán đài cũng lôi ra sáo thẳng. Con trai Viện trưởng Viện Kiểm tra Hoàng Vinh Thôn, thạc sĩ sinh hóa Đại học Đài Loan, khoảng 30 tuổi bỏ tiến sĩ chuyển sang nhạc sĩ chuyên nghiệp, thành lập hãng thu âm Parody Records mười năm, giúp A-Bao làm ra Album của Năm Golden Melody 2020 "kinakaian Mẹ Lưỡi". Công việc của anh luôn chỉ là một việc: dùng nhạc điện tử cho những tiếng nói nhỏ bé nhất mở ra một con đường đại chúng.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'người vật',
-    'Hoàng Thiểu Dung',
-    'nhà sản xuất âm nhạc',
-    'âm nhạc điện tử',
-    'Giải Vàng',
-    'Giải Kim Âm',
-    'Dark Paradise Records',
-    'Lâm Mã Đột',
+    'Nhân vật',
+    'Hoàng Thiếu Ong',
+    'Nhà sản xuất âm nhạc',
+    'Nhạc điện tử',
+    'Giải Golden Melody',
+    'Giải Golden Indie Music Awards',
+    'Hãng thu âm Parody Records',
+    'Lâm Ma Đai',
     'Oberka',
-    'A Bao',
-    'Vi Như Tuyên',
+    'A-Bao',
+    'Ngụy Như Huyền',
     'Hạ Tử',
-    'âm nhạc ngôn ngữ người bản địa',
-    'âm nhạc độc lập',
+    'Nhạc tiếng dân tộc nguyên cư',
+    'Nhạc độc lập',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-20
 lastHumanReview: false
-researchReport: reports/research/2026-04/黃少雍.md
+researchReport: 'reports/research/2026-04/黃少雍.md'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/黃少雍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1eec88247d62dc4f'
+sourceCommitSha: '6e8928c624'
+sourceContentHash: 'sha256:f8714fa7aaa92375'
 sourceBodyHash: 'sha256:a256bcff3da876ac'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-02T11:58:32.532972+00:00'
 ---
 
 > **30 giây tóm tắt:** Hoàng Thiểu Dung là người sáng lập Dark Paradise Records (một nhãn đĩa âm nhạc điện tử độc lập của Đài Loan), giải thưởng Biên khúc xuất sắc nhất tại Giải Vàng lần thứ 33 (2022), nhà sản xuất chung của album 《Kinakaian Tiếng mẹ đẻ》 của A Bao - album âm nhạc của năm 2020 tại Giải Vàng. Con trai của Hoàng Vinh Thôn (Chủ tịch Viện Thi cử), Hoàng Thiểu Dung là thạc sĩ Hóa sinh từ Đại Học Đài Loan, người đã dừng chương trình tiến sĩ vào khoảng 30 tuổi để theo đuổi sự nghiệp âm nhạc chuyên nghiệp. Triết lý biên khúc của anh là một mệnh đề trái ngược với trực giác: âm nhạc điện tử không phải là công cụ để phổ biến hóa, mà là ngôn ngữ để mở cửa chính luồng cho những tiếng nói tối thiểu. Từ ngôn ngữ A Mei, ngôn ngữ Paiwan, cho đến tiếng Nhật, tiếng Đài, anh đã dùng biên khúc âm nhạc điện tử để dịch những ngôn ngữ được công nghiệp nhạc pop Hoa ngữ mặc định là "không thương mại", thành những tiếng nói có thể giành giải thưởng album của năm.

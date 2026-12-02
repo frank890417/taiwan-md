@@ -1,16 +1,16 @@
 ---
-title: 'Lâm Kỳ Nhi: Từ Đài Bắc ra quỹ đạo gần địa cầu, vị bác sĩ người Đài Loan thổi sáo ở vũ trụ'
-description: 'Lâm Kỳ Nhi (Kjell N. Lindgren) sinh năm 1973 tại Đài Bắc, là nhà du hành vũ trụ NASA đầu tiên sinh ra ở Đài Loan. Sau khi tốt nghiệp Học viện Không quân Hoa Kỳ, một chẩn đoán hen suyễn sai lầm đã chấm dứt con đường phi công của anh, 11 năm sau tái kiểm tra lật ngược chẩn đoán đó, anh được chọn là một trong 9 người của đoàn nhà du hành vũ trụ lần thứ 20 của NASA từ 3.565 ứng viên, tích lũy 312 ngày ở quỹ đạo. Tháng 4 năm 2026, anh quay trở về Đài Loan với tên gọi "Freedom 250" và nói tại Phủ Tổng thống: "Sự nghiệp nhà du hành vũ trụ NASA của tôi bắt đầu ở Đài Loan."'
+title: 'Lin Chi-er: Từ khi sinh ra tại Đài Bắc đến quỹ đạo tầm thấp, vị bác sĩ gốc Đài Châu thổi sáo trong không gian'
+description: 'Lin Chi-er, phi hành gia NASA đầu tiên sinh ra tại Đài Loan, sinh năm 1973 tại Đài Bắc, có cha là sĩ quan Không quân Hoa Kỳ đóng quân tại căn cứ Qingquan, Đài Trung. Sau khi tốt nghiệp học viện không quân và bước vào huấn luyện bay, một chẩn đoán nhầm về bệnh hen suyễn đã khiến ông phải từ bỏ con đường phi công. 11 năm sau, kết quả tái khám đã bác bỏ chẩn đoán cũ, giúp ông trở lại. Năm 2009, ông được chọn là một trong 9 phi hành gia của khóa thứ 20 từ 3.565 ứng viên, với tổng cộng 312 ngày lưu trú trên quỹ đạo, và thậm chí đã thổi sáo trong khoang tàu để tưởng nhớ người huấn luyện viên. Trở về Đài Loan vào tháng 4 năm 2026, ông phát biểu tại Phủ Tổng thống: "Sự nghiệp phi hành gia NASA của tôi bắt đầu từ Đài Loan."'
 date: 2026-04-24
 category: 'People'
 tags:
-  ['Khám phá vũ trụ', 'NASA', 'Nhân vật gốc Đài Loan', 'Y học', 'Lịch sử di cư']
+  ['Khám phá không gian', 'NASA', 'Nhân vật gốc Đài', 'Y học', 'Lịch sử di cư']
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-researchReport: reports/research/2026-04/lin-qi-er.md
+researchReport: 'reports/research/2026-04/lin-qi-er.md'
 image: '/article-images/people/lindgren-emu-2014.webp'
 imageCredit: 'NASA/Bill Stafford'
 imageLicense: 'Public domain (NASA)'
@@ -25,14 +25,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2049079839244828881'
-relatedDiary: []
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-02T12:22:13.722404+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Lâm Kỳ Nhi (Kjell N. Lindgren) sinh năm 1973 tại Đài Bắc, cha anh là sỹ quan Không quân Hoa Kỳ đóng quân tại Thanh Tuyền Canh, mẹ là Trương Sở Tuân (quê quán Vũ Hán, tuổi thơ theo chính phủ Trung Hoa Dân Quốc di cư tới Đài Loan. Anh rời Đài Loan khi 2 tuổi rưỡi, tuổi thơ sống ở Anh và Virginia. Sau khi tốt nghiệp Học viện Không quân Hoa Kỳ, một chẩn đoán hen suyễn sai lầm khiến anh bỏ cuộc phi công, chuyển sang y học, 11 năm sau anh vượt qua kiểm tra sức khỏe NASA, năm 2009 được chọn là một trong 9 người của đoàn nhà du hành vũ trụ lần thứ 20 từ 3.565 người. Anh trồng rau diếp xà lách đỏ trên trạm vũ trụ, thổi sáo nhựa trong buồng để tưởng nhớ bạn bè, đảm nhận vai trò chỉ huy viên của tàu Crew Dragon SpaceX "Freedom", tích lũy 312 ngày 5 giờ 11 phút ở quỹ đạo. Tháng 4 năm 2026, anh quay trở về Đài Loan với tên gọi "Freedom 250" và nói tại Phủ Tổng thống: "Sự nghiệp nhà du hành vũ trụ NASA của tôi, bắt đầu từ Đài Loan."
