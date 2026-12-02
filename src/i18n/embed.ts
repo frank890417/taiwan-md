@@ -24,6 +24,9 @@ const zh = {
   'pop.size': '尺寸',
   'pop.vertical': '直式：上圖下文（文章卡）',
   'pop.theme': '深淺色',
+  'theme.auto': '自動',
+  'theme.light': '淺色',
+  'theme.dark': '深色',
   'self.embed': '嵌入到你的網站',
   'link.embedStat': '嵌入這個數字',
   'link.embedTerm': '嵌入這個詞條',
@@ -46,6 +49,7 @@ type CardKey = Extract<
   EmbedKey,
   | `card.${string}`
   | `pop.${string}`
+  | `theme.${string}`
   | 'self.embed'
   | 'center.name'
   | 'link.embedArticle'
@@ -65,6 +69,9 @@ const en: Record<EmbedKey, string> = {
   'pop.size': 'Size',
   'pop.vertical': 'Portrait: image on top (articles)',
   'pop.theme': 'Theme',
+  'theme.auto': 'Auto',
+  'theme.light': 'Light',
+  'theme.dark': 'Dark',
   'self.embed': 'Embed on your site',
   'link.embedStat': 'Embed this figure',
   'link.embedTerm': 'Embed this term',
@@ -98,6 +105,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'サイズ',
     'pop.vertical': '縦型：画像が上（記事）',
     'pop.theme': 'テーマ',
+    'theme.auto': '自動',
+    'theme.light': 'ライト',
+    'theme.dark': 'ダーク',
     'self.embed': 'サイトに埋め込む',
   },
   ko: {
@@ -114,6 +124,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': '크기',
     'pop.vertical': '세로형: 이미지 위 (글)',
     'pop.theme': '테마',
+    'theme.auto': '자동',
+    'theme.light': '라이트',
+    'theme.dark': '다크',
     'self.embed': '내 사이트에 임베드',
   },
   es: {
@@ -130,6 +143,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Tamaño',
     'pop.vertical': 'Vertical: imagen arriba (artículos)',
     'pop.theme': 'Tema',
+    'theme.auto': 'Auto',
+    'theme.light': 'Claro',
+    'theme.dark': 'Oscuro',
     'self.embed': 'Insertar en tu sitio',
   },
   fr: {
@@ -146,6 +162,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Taille',
     'pop.vertical': 'Portrait : image en haut (articles)',
     'pop.theme': 'Thème',
+    'theme.auto': 'Auto',
+    'theme.light': 'Clair',
+    'theme.dark': 'Sombre',
     'self.embed': 'Intégrer sur votre site',
   },
   vi: {
@@ -162,6 +181,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Kích thước',
     'pop.vertical': 'Dọc: ảnh ở trên (bài viết)',
     'pop.theme': 'Giao diện',
+    'theme.auto': 'Tự động',
+    'theme.light': 'Sáng',
+    'theme.dark': 'Tối',
     'self.embed': 'Nhúng vào trang của bạn',
   },
   id: {
@@ -178,6 +200,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Ukuran',
     'pop.vertical': 'Potret: gambar di atas (artikel)',
     'pop.theme': 'Tema',
+    'theme.auto': 'Otomatis',
+    'theme.light': 'Terang',
+    'theme.dark': 'Gelap',
     'self.embed': 'Sematkan di situs Anda',
   },
   pt: {
@@ -194,6 +219,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Tamanho',
     'pop.vertical': 'Retrato: imagem em cima (artigos)',
     'pop.theme': 'Tema',
+    'theme.auto': 'Auto',
+    'theme.light': 'Claro',
+    'theme.dark': 'Escuro',
     'self.embed': 'Incorporar no seu site',
   },
   hi: {
@@ -210,6 +238,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'आकार',
     'pop.vertical': 'पोर्ट्रेट: ऊपर चित्र (लेख)',
     'pop.theme': 'थीम',
+    'theme.auto': 'स्वतः',
+    'theme.light': 'हल्का',
+    'theme.dark': 'गहरा',
     'self.embed': 'अपनी साइट पर एम्बेड करें',
   },
   ar: {
@@ -226,6 +257,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'الحجم',
     'pop.vertical': 'عمودي: الصورة في الأعلى (المقالات)',
     'pop.theme': 'المظهر',
+    'theme.auto': 'تلقائي',
+    'theme.light': 'فاتح',
+    'theme.dark': 'داكن',
     'self.embed': 'تضمين في موقعك',
   },
   ru: {
@@ -242,6 +276,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Размер',
     'pop.vertical': 'Вертикально: картинка сверху (статьи)',
     'pop.theme': 'Тема',
+    'theme.auto': 'Авто',
+    'theme.light': 'Светлая',
+    'theme.dark': 'Тёмная',
     'self.embed': 'Встроить на свой сайт',
   },
   de: {
@@ -258,6 +295,9 @@ const cardOnly: Record<string, Record<CardKey, string>> = {
     'pop.size': 'Größe',
     'pop.vertical': 'Hochformat: Bild oben (Artikel)',
     'pop.theme': 'Design',
+    'theme.auto': 'Auto',
+    'theme.light': 'Hell',
+    'theme.dark': 'Dunkel',
     'self.embed': 'Auf deiner Website einbetten',
   },
 };
