@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: 'f024e87e7a'
-sourceContentHash: 'sha256:a50aa44ff04babb9'
-sourceBodyHash: 'sha256:729d7ab175048563'
-translatedAt: '2026-11-20T09:53:27.181078+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:53204fc8cdcc05a0'
+sourceBodyHash: 'sha256:308aaeecf6d9f871'
+translatedAt: '2026-12-02T19:52:00.185776+00:00'
 ---
 
 # Industri Semikonduktor: Dari Transfer Teknologi RCA ke Nitrogen Galium dan Kemasan Kuantum dalam 50 Tahun Revolusi Material
@@ -252,34 +252,34 @@ Bagaimana dengan pesaing? Strategi integrasi vertikal Samsung Korea Selatan 2022
 
 ## Posisi Kuantum Masih Kosong
 
-Charger Nokia 3310 berdaya 4,56 watt, sedangkan charger cepat 2025 mencapai 240 watt. Selisihnya 52 kali. Perjalanan ini ditempuh silikon dalam 30 tahun, dan nitrida gallium menyelesaikannya dalam 5 tahun.
+Charger Nokia 3310 berdaya 4,56 watt, sedangkan charger cepat 2025 mencapai 240 watt. Selisihnya 52 kali. Jalur ini ditempuh silikon selama 30 tahun, sedangkan nitida galium (GaN) menyelesaikannya dalam 5 tahun.
 
-Di laboratorium kuantum Akademi Sinica, chip kuantum superkonduktor memerlukan suhu 15 milikelvin (sekitar -273°C) untuk beroperasi. Lembaga Penelitian Teknologi Industri (ITRI) menggunakan proses 28 nm TSMC untuk membuat chip kontrol, yang memampatkan 'volume instrumen kontrol' yang dibutuhkan suhu sangat rendah tersebut dari satu gedung menjadi satu kotak kecil. Kemampuan semikonduktor Taiwan sedang sedikit demi sedikit menggeser batas komputer kuantum.
+Di laboratorium kuantum Akademi Sinica, chip kuantum superkonduktor memerlukan suhu 15 milikelvin (sekitar -273°C) untuk beroperasi. ITRI menggunakan proses 28 nm TSMC untuk membuat chip kontrol, yang memampatkan 'volume instrumen kontrol' yang dibutuhkan suhu sangat rendah tersebut dari satu gedung menjadi satu kotak kecil. Kemampuan semi konduktor Taiwan sedang sedikit demi sedikit menggeser batas komputer kuantum.
 
-Namun tidak ada yang bisa jelaskan batas itu di mana. Waktu koherensi qubit berkisar dari 15 mikrodetik hingga 530 mikrodetik — ini baru permulaan. 19 insinyur yang dikirim RCA 50 tahun lalu mungkin tak menyangka bahwa tahun 1973 mereka akan mengkristalisasi menjadi 2 nm tahun 2025.
+Namun tidak ada yang bisa jelas mengatakan batas itu di mana. Waktu koherensi qubit berkisar dari 15 mikrodetik hingga 530 mikrodetik — ini baru permulaan. 19 insinyur yang dikirim RCA 50 tahun lalu mungkin tak menyangka bahwa tahun 1973 mereka akan mengkristalisasi menjadi 2 nm pada 2025.
 
-Gunung Penyelamat Negeri mengandalkan pengalaman industri era 1950-an untuk mendominasi masa kini. 50 tahun ke depan, posisi foundry era kuantum, Taiwan belum meraihnya.
+TSMC (Gunung Suci Penjaga Negara) mendominasi masa kini berkat pengalaman 50 tahun. Untuk 50 tahun mendatang, posisi foundry di era kuantum belum tercapai oleh Taiwan.
 
-> ✦ Blackwell milik Jensen Huang berinferens di cloud di atas kepalamu, wafer SiC milik GlobalWafers memanaskan charging station EV di depan rumahmu, film tipis ALD pertama buatan Suntola 1974 di Finlandia menutup lapisan isolasi gerbang di chip HP-mu — semikonduktor selalu memanjat tangga fisika band gap satu per satu selama 50 tahun, bukan milik TSMC semata. Di mana tangga selanjutnya, fisika yang akan memberitahu kita, tapi apakah mau memanjat, itu pilihan Taiwan.
+> ✦ Blackwell buatan Jensen Huang melakukan inferensi cloud di atas kepalamu, wafer SiC GlobalWafers memanaskan charging station EV di depan rumahmu, film tipis ALD pertama buatan Suntola di Finlandia 1974 mengunci lapisan isolasi gerbang di chip HP-mu — semi konduktor sejak selalu adalah seluruh spektrum material yang memanjat fisika bandgap stage demi stage selama 50 tahun, bukan milik TSMC semata. Di mana stage berikutnya, fisika yang akan memberitahu kita, tapi apakah mau memanjat, itu pilihan Taiwan.
 
 ---
 
 **Bacaan Lanjutan**:
 
-- [Topik Industri Taiwan](/industry/) — Menggambar struktur industri dengan statistik resmi: ekspor dan GDP tujuh puluh tahun, kawasan sains, pabrik tiap kabupaten/kota, peringkat sepuluh kapitalisasi pasar tertinggi tiap tahun, ditambah pandangan berbagai pihak dalam enam perdebatan publik
-- [Peta Rantai Pasokan](/industry/supply-chain-map/) — Tiga rantai: semikonduktor, server AI, tungsten, lihat tiap link perusahaan mana di Taiwan, link mana bergantung pada luar negeri
-- [Perusahaan Taiwan: TSMC](/id/economy/tsmc) — Tata kelola perusahaan, struktur keuangan, skala capex Gunung Penyelamat Negeri
-- [Perusahaan Taiwan: MediaTek](/id/economy/mediatek) — Bagaimana pemimpin desain IC menempati posisi di chip ponsel dan komputasi tepi AI
-- [Perusahaan Taiwan: ASE](/id/economy/taiwan-enterprise-ase-semiconductor) — Industri assembly & test nomor satu global, ekosistem proses pasca-CoWoS
-- [Pembangun Gunung: Taruhan Abad](/id/art/mountain-makers-tsmc-documentary) — Dokumenter Xiao Ju-zhen 2025, lima tahun wawancara 80+ veteran semikonduktor, 2026 masuk ke tiga pusat investasi CHIPS Act: Purdue, Wisconsin, Michigan
-- [Wu Ta-you](/id/people/tai-yu-wu) — Saat Taiwan berjuang di semikonduktor era 1980-an, ia sebagai ketua Akademi Sinica menegaskan pentingnya sains dasar, meletakkan fondasi sistem penelitian Taiwan
-- [Huang Chong-jen](/id/people/frank-huang-psmc) — Pendiri Mosel/Vanguard, jalan DRAM Taiwan yang membangun pabrik sendiri di atas lisensi proses orang lain: pangsa pasar turun dari 23,2% ke 6,3%, kisah paling jarang dibicarakan industri ini
-- [Industri Robot Taiwan](/id/technology/taiwan-robotics-industry) — Pulau nomor satu semikonduktor dunia, kenapa jadi murid remedial di era robot? Melihat kesenjangan industri dari peluncuran NCAIR
-- [Pasar Saham & Modal Taiwan](/id/economy/taiwan-stock-market) — Bagaimana seluruh ekosistem rantai pasokan yang menopang posisi ke-6 global IHSG 2026 terefleksi di pasar modal
-- [Rantai Pasokan Tungsten Taiwan](/id/technology/taiwan-tungsten-supply-chain) — Hexafluorida tungsten mengisi contact plug dan word line 3D NAND, Taiwan tak punya tambang tungsten tapi lewat daur ulang & pemurnian menduduki hulu tengah sumber daya ini
-- [Sekolah Kecerdasan Buatan Taiwan](/id/technology/taiwan-ai-academy) — Bagaimana puluhan ribu insinyur AI latih AIA 8 tahun kembali ke rantai ICT semikonduktor既有, memperkuat sisi perangkat lunak Taiwan
-- [Computex: Tiga Pameran Komputer Internasional Tutup Dua, Yang Tersisa Tumbuh di Taipei](/id/technology/computex) — CoWoS dan proses lanjutan TSMC, tiap akhir Mei berjabat tangan dengan raksasa AI global di pameran komputer Taipei berusia 45 tahun ini
-- [Kawasan Sains Taiwan](/id/technology/science-park-development) — Tiga kawasan: Hsinchu, Tainan, Taichung, badan fisik klaster semikonduktor, juga pusat geografis Silicon Shield
+- [Topik Industri Taiwan](/industry/) — Menggambar struktur industri dengan statistik resmi: ekspor dan GDP tujuh puluh tahun, taman sains, pabrik tiap kabupaten/kota, peringkat kapitalisasi pasar tiap tahun, ditambah enam perdebatan publik dengan argumen masing-masing pihak
+- [Peta Rantai Pasokan](/industry/supply-chain-map/) — Semi konduktor, server AI, tungsten tiga rantai, lingkaran demi lingkaran melihat perusahaan mana di Taiwan, lingkaran mana bergantung pada luar negeri
+- [Perusahaan Taiwan: TSMC](/id/economy/tsmc) — Tata kelola perusahaan, struktur keuangan, skala belanja modal Gunung Suci Penjaga Negara
+- [Perusahaan Taiwan: MediaTek](/id/economy/mediatek) — Bagaimana raja desain IC menempati posisi di chip ponsel dan komputasi edge AI
+- [Perusahaan Taiwan: ASE](/id/economy/taiwan-enterprise-ase-semiconductor) — Industri sealing/testing global nomor satu, ekosistem proses pasca-CoWoS
+- [Pembangun Gunung: Taruhan Abad](/id/art/mountain-makers-tsmc-documentary) — Dokumenter 2025 karya Xiao Ju-zhen, lima tahun wawancara 80+ veteran semi konduktor, 2026 masuk ke tiga kota investasi CHIPS Act: Purdue/Wisconsin/Michigan
+- [Wu Ta-you](/id/people/tai-yu-wu) — Pada 1980-an saat Taiwan berjuang di semi konduktor, ia sebagai ketua Akademi Sinica menegaskan pentingnya sains dasar, meletakkan fondasi sistem penelitian Taiwan
+- [Huang Chong-jen](/id/people/frank-huang-psmc) — Pendiri Powerchip/Powerchip Semiconductor, jalan DRAM Taiwan yang membangun pabrik sendiri di atas lisensi proses orang lain: pangsa pasar turun dari 23,2% ke 6,3%, segmen paling jarang dibicarakan industri ini
+- [Industri Robot Taiwan](/id/technology/taiwan-robotics-industry) — Pulau nomor satu dunia semi konduktor, kenapa di era robot jadi murid belajar? Melihat kesenjangan industri dari peluncuran NCAIR
+- [Pasar Saham & Modal Taiwan](/id/economy/taiwan-stock-market) — Bagaimana seluruh ekosistem rantai pasokan yang menopang identitas Taiwan sebagai pasar saham global nomor 6 tahun 2026 terefleksi di pasar modal
+- [Rantai Pasokan Tungsten Taiwan](/id/technology/taiwan-tungsten-supply-chain) — WF6 mengisi contact plug dan word line 3D NAND, Taiwan tak punya tambang tungsten tapi berkat daur ulang & pemurnian menduduki hulu tengah sumber daya ini
+- [Sekolah AI Taiwan](/id/technology/taiwan-ai-academy) — 8 tahun AIA melatih puluhan ribu insinyur AI, bagaimana mereka kembali ke rantai ICT semi konduktor yang ada, memperkuat sisi perangkat lunak Taiwan
+- [Computex: Tiga Pameran Komputer Internasional Dua Terkunci, Yang Tersisa Tumbuh di Taipei](/id/technology/computex) — Chip canggihan buatan TSMC, akhirnya di pameran komputer Taipei ini, berubah jadi satu lemari penuh server AI di stand foundry
+- [Taman Sains Taiwan](/id/technology/science-park-development) — Hsinchu, Tainan, Taichung tiga taman, wadah fisik kluster semi konduktor, sekaligus titik tengah geografis Perisai Silikon
 
 ## Sumber Gambar
 
