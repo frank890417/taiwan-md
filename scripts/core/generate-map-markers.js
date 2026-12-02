@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -158,21 +159,8 @@ function getCategoryFromPath(filePath) {
       return inferCategoryFromFilename(path.basename(filePath, '.md'));
     }
     // 轉成小寫英文
-    const categoryMap = {
-      Food: 'food',
-      History: 'history',
-      Nature: 'nature',
-      Culture: 'culture',
-      Technology: 'technology',
-      Economy: 'economy',
-      Lifestyle: 'lifestyle',
-      Art: 'art',
-      Music: 'music',
-      Geography: 'geography',
-      Society: 'society',
-      People: 'people',
-    };
-    return categoryMap[category] || category.toLowerCase();
+
+    return FOLDER_TO_CATEGORY[category] || category.toLowerCase();
   }
 
   // 如果在根目錄，從檔名推測

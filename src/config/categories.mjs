@@ -45,6 +45,30 @@ export const CONTENT_CATEGORY_FOLDERS = Object.freeze(
 );
 
 /**
+ * 照指定順序取出分類表，給「走訪順序會進輸出」的地方用（例如搜尋索引的文件編號）。
+ * 順序由呼叫端決定，但清單必須剛好涵蓋共用表（扣掉 exclude）：少一類或多一類都直接丟錯，
+ * 新增分類時建置會當場叫，不會像舊抄本一樣靜默漏掉。
+ * @param {readonly string[]} order
+ * @param {{ exclude?: readonly string[] }} [opts]
+ * @returns {Record<string, string>}
+ */
+export function categoryFoldersInOrder(order, { exclude = [] } = {}) {
+  const expected = Object.keys(CATEGORY_FOLDERS).filter(
+    (slug) => !exclude.includes(slug),
+  );
+  const missing = expected.filter((slug) => !order.includes(slug));
+  const extra = order.filter((slug) => !expected.includes(slug));
+  if (missing.length || extra.length || order.length !== expected.length) {
+    throw new Error(
+      `categoryFoldersInOrder: 順序清單跟 src/config/categories.mjs 對不上（缺 ${missing.join(',') || '無'}；多 ${extra.join(',') || '無'}）`,
+    );
+  }
+  return Object.fromEntries(
+    order.map((slug) => [slug, CATEGORY_FOLDERS[slug]]),
+  );
+}
+
+/**
  * 資料夾名 → slug（'People' → 'people'）。
  * @type {Readonly<Record<string, string>>}
  */

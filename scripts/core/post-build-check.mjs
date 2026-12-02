@@ -9,6 +9,7 @@
  * Exit code 1 = CI should NOT deploy.
  */
 
+import { CONTENT_CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { resolve, join, relative } from 'node:path';
 import { LANGUAGES } from '../../src/config/languages.mjs';
@@ -16,21 +17,8 @@ import { LANGUAGES } from '../../src/config/languages.mjs';
 const DIST = resolve(process.cwd(), 'dist');
 const MIN_TOTAL_PAGES = 300;
 const MIN_ARTICLES_PER_CATEGORY = 3;
-const CATEGORIES = [
-  'history',
-  'geography',
-  'culture',
-  'food',
-  'art',
-  'music',
-  'technology',
-  'nature',
-  'people',
-  'politics',
-  'society',
-  'economy',
-  'lifestyle',
-];
+// 內容分類（不含 about）：src/config/categories.mjs
+const CATEGORIES = Object.keys(CONTENT_CATEGORY_FOLDERS);
 
 // i18n route smoke (audit 2026-06-10 D-8): REFLEXES #19 要求大型 refactor 後
 // 人工 smoke test 多語頁面 — 這段把它自動化進每次 CI。每語言驗：目錄存在、

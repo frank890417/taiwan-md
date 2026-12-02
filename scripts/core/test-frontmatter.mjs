@@ -13,29 +13,15 @@
  * Exit 1 = validation failed (block commit/deploy)
  */
 
+import { CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
 import { ALL_LANGUAGE_CODES } from '../../src/config/languages.mjs';
 
 const KNOWLEDGE = resolve(process.cwd(), 'knowledge');
-const CATEGORIES = [
-  'About',
-  'History',
-  'Geography',
-  'Culture',
-  'Food',
-  'Art',
-  'Music',
-  'Technology',
-  'Nature',
-  'People',
-  'Politics',
-  'Society',
-  'Economy',
-  'Lifestyle',
-  'Resources',
-];
+// 分類資料夾：src/config/categories.mjs；Resources 不是文章分類，只在這裡補
+const CATEGORIES = [...Object.values(CATEGORY_FOLDERS), 'Resources'];
 const LANGS = ALL_LANGUAGE_CODES.map((code) => (code === 'zh-TW' ? '' : code));
 
 const STRICT = process.argv.includes('--strict');

@@ -21,6 +21,7 @@
  *   EMBED_HOST=http://<fleet 節點位址>:11434 node scripts/core/build-embeddings.mjs --langs zh-TW,en
  *   node scripts/core/build-embeddings.mjs --langs all --limit 20   # test
  */
+import { categoryFoldersInOrder } from '../../src/config/categories.mjs';
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
@@ -29,21 +30,26 @@ import {
   DEFAULT_LANGUAGE,
 } from '../../src/config/languages.mjs';
 
-const CATEGORY_MAP = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  politics: 'Politics',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-};
+// 資料夾名從 src/config/categories.mjs 來；about 不進語意鄰居。順序維持舊表（決定向量檔的排列），
+// 少列或多列一類會直接丟錯。
+const CATEGORY_MAP = categoryFoldersInOrder(
+  [
+    'history',
+    'geography',
+    'culture',
+    'food',
+    'art',
+    'music',
+    'technology',
+    'nature',
+    'people',
+    'politics',
+    'society',
+    'economy',
+    'lifestyle',
+  ],
+  { exclude: ['about'] },
+);
 
 const EMBED_HOST = (process.env.EMBED_HOST || 'http://localhost:11434').replace(
   /\/$/,

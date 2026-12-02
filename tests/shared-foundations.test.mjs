@@ -39,6 +39,19 @@ test('categories：14 類、每一類在 knowledge/ 都有資料夾，about 不�
   assert.equal(Object.keys(CONTENT_CATEGORY_FOLDERS).length, 13);
 });
 
+test('categoryFoldersInOrder：照指定順序取表，少列或多列一類就丟錯', async () => {
+  const { categoryFoldersInOrder } =
+    await import('../src/config/categories.mjs');
+  const order = [...Object.keys(CONTENT_CATEGORY_FOLDERS)].reverse();
+  const picked = categoryFoldersInOrder(order, { exclude: ['about'] });
+  assert.deepEqual(Object.keys(picked), order);
+  assert.equal(picked.politics, 'Politics');
+  assert.throws(() => categoryFoldersInOrder(order)); // 少 about
+  assert.throws(() =>
+    categoryFoldersInOrder([...order, 'resources'], { exclude: ['about'] }),
+  );
+});
+
 test('categories.json（Python／shell 讀的那份）與 categories.mjs 一致，含鍵的順序', async () => {
   const { readFile } = await import('node:fs/promises');
   const json = JSON.parse(

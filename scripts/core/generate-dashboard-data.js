@@ -6,6 +6,7 @@
  * Usage: node scripts/generate-dashboard-data.js
  */
 
+import { CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 import fs from 'fs';
 import { keyCoverage, coverage } from './lib/dashboard-coverage.mjs';
 import { loadCensusMedia, mediaFields } from './lib/dashboard-media.mjs';
@@ -112,22 +113,8 @@ function countSelfProducedSince(sinceDateStr, nowDateStr) {
 }
 
 // PascalCase category directories (zh-TW SSOT)
-const CATEGORIES = [
-  'About',
-  'Art',
-  'Culture',
-  'Economy',
-  'Food',
-  'Geography',
-  'History',
-  'Lifestyle',
-  'Music',
-  'Nature',
-  'People',
-  'Politics',
-  'Society',
-  'Technology',
-];
+// 依字母排序，跟舊表同一個順序（dashboard 各表照這個順序列）
+const CATEGORIES = Object.values(CATEGORY_FOLDERS).sort();
 
 // Translation language directories — sourced from registry so adding a
 // language only requires editing src/config/languages.json.
