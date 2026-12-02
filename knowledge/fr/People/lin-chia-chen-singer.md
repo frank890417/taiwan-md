@@ -1,16 +1,10 @@
 ---
-title: 'Lin Jiachen : De la composition pour Earth Team aux danses virales des déjeuners, transformer la rigueur idol en décontraction personnelle'
-description: "En 2022, Lin Jiachen entre dans la sphère publique en tant que membre de Earth Team dans Atomic Boy, participant à l'écriture des paroles de la chanson finale. En 2026, il compose sa démo « Love Me Again » dans sa chambre, passant du rock hurlant aux pas de danse des ruelles nocturnes de Taipei. Ce qui rend ce parcours fascinant, c'est qu'il ne quitte pas le cadre idol, mais y réintègre le sentiment du quotidien, faisant de l'expérience de groupe la toile de fond de sa création personnelle."
+title: "Lin Jia-chen : de l'écriture de chansons pour Earth Group à la danse mème des petits-déjeuners, transformer la rigueur d'une idole en une décontraction personnelle"
+description: "Membre du boys band taïwanais Ozone et créateur de contenu, Lin Jia-chen est entré dans le champ visuel du public en 2022 via l'unité Earth Group du groupe Atom Age, en participant à l'écriture des paroles de la chanson de la finale, avant de faire ses débuts officiels en tant que membre d'Ozone. En 2026, il a terminé la démo de 〈Love Me Again〉 dans sa chambre, passant des cris du rock aux pas de danse des ruelles nocturnes et des échoppes de petit-déjeuner de Taipei ; le même mois d'août, il a enchaîné deux premiers concerts de fans (Fan Concert) en une seule journée, dont les billets se sont vendus instantanément. Il n'a pas abandonné la discipline de l'idole, mais a réinjecté son expérience de groupe et sa sensibilité quotidienne sur scène, transformant cela en une présence décontractée et authentique."
 date: 2026-08-21
 category: 'People'
 tags:
-  [
-    'Lin Jiachen',
-    'Ozone',
-    'Atomic Boy',
-    'Musique pop taïwanaise',
-    'Création idol',
-  ]
+  ['Lin Jia-chen', 'Ozone', 'Atom Age', 'Pop taïwanaise', "Création d'idoles"]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -28,10 +22,10 @@ rationale:
   whos_pushing_back: '偶像轉型不等於離開團體，文章保留 Ozone 成員關係與團體創作脈絡。'
 curation: 'incubating'
 translatedFrom: 'People/林佳辰.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:11fc2d2ddbeac051'
 sourceBodyHash: 'sha256:ecc6d9a502536bda'
-translatedAt: '2026-09-11T01:53:10+08:00'
+translatedAt: '2026-12-02T20:49:19.162558+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Lin Jiachen a d'abord participé à l'écriture des paroles au sein de Earth Team dans _Atomic Boy_, avant de faire ses débuts en tant que membre de Ozone. En 2026, il intègre sa création personnelle dans les démos de sa chambre, les ruelles nocturnes de Taipei et son premier Fan Concert : des œuvres rock aux bandes originales de séries, en passant par « Love Me Again », il n'a pas abandonné la rigueur idol, mais a réécrit la décontraction du quotidien sur scène.

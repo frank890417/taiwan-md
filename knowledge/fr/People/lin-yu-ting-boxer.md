@@ -1,6 +1,6 @@
 ---
-title: "Lin Yu-ting : de l'équipe de boxe du collège de Yingge à la médaille d'or olympique de Paris"
-description: "En août 2024, Lin Yu-ting a remporté la médaille d'or olympique dans la catégorie des 57 kg féminins à Paris en battant une athlète polonaise 5 à 0, offrant ainsi à Taïwan sa première médaille d'or olympique en boxe. Cet article retrace son parcours, depuis ses débuts dans l'équipe de boxe du collège de Yingge, sa défaite aux Jeux olympiques de Tokyo, l'annulation de sa médaille de bronze aux Championnats du monde 2023 et la controverse sur le genre lors des JO de Paris, ainsi que ses activités d'enseignement, ses récompenses après sa victoire et ses actualités sportives pour 2026. Chaque affirmation est accompagnée de sa source."
+title: "Lin Yu-ting : de l'équipe de boxe du collège Yingge à la médaille d'or aux Jeux olympiques de Paris"
+description: "Partie de l'équipe de boxe du collège Yingge, entraînée pendant environ 15 ans par l'entraîneur Zeng Ziqiang, la boxeuse a remporté la médaille d'or dans la catégorie des 57 kg femmes aux Jeux olympiques de Paris 2024 en battant la Polonaise 5-0, offrant à Taïwan sa première médaille d'or olympique en boxe. Après la finale, conformément à la tradition, elle a porté son entraîneur sur son dos pour une courte marche. De sa défaite au premier tour aux Jeux de Tokyo à l'annulation de sa médaille de bronze aux Championnats du monde 2023, en passant par la controverse sur son genre lors des Jeux de Paris, elle est restée calme et a décroché l'or. Après sa victoire, elle enseigne au département d'éducation physique de l'Université chinoise de la culture et a été nommée ambassadrice nationale de bienfaisance contre le harcèlement."
 date: 2026-08-12
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Lin Yu-ting',
     'Jeux olympiques de Paris',
     'Boxe',
-    'Tseng Tzu-chiang',
-    'Lee Chia-ling',
+    'Zeng Ziqiang',
+    'Li Cheng-wei',
     'Controverse sur le genre',
     'Fierté de Taïwan',
     'World Boxing',
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-11-28T23:15:20.737021+00:00'
+translatedAt: '2026-12-02T20:39:35.679425+00:00'
 ---
 
 Le 11 août 2024 (heure de Taïwan), Lin Yu-ting a remporté la médaille d'or olympique dans la catégorie des 57 kg féminins lors des Jeux olympiques de Paris, en battant la Polonaise Julia Szeremeta sur le score de 5 à 0, décrochant ainsi la première médaille d'or olympique de Taïwan en boxe[^1][^2]. Conformément à sa tradition consistant à « porter son entraîneur sur son dos dès qu'elle remporte l'or », elle a porté son entraîneur Tseng Tzu-chiang sur une certaine distance après le combat[^3]. Durant ces Jeux olympiques, elle a été impliquée dans une controverse sur le genre aux côtés de l'Algérienne Imane Khelif ; le président du CIO, Thomas Bach, a réitéré que toutes deux étaient nées femmes et avaient le droit de participer à la compétition[^4].

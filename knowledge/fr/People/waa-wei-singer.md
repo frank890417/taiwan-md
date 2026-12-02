@@ -1,26 +1,26 @@
 ---
-title: 'Wei Ru-xuan : De la chanteuse principale « Wawa » de Natural Vault aux deux reines du chant mandarin aux Golden Melody Awards, n’avoir été que celle qui voulait être écoutée pendant vingt ans'
-description: 'En 2003, chanteuse principale de Natural Vault sous le nom de « Wawa » ; après une blessure des cordes vocales en 2006, elle entame une carrière solo sous le nom de « Waa Wei » ; elle remporte deux fois le prix de la meilleure chanteuse mandarin aux Golden Melody Awards, en 2020 et 2025. De la dédicace quadri-langue à Lu Kaifeng dans *Ce lieu-là* à la résistance féminine dans la version enfantine d’*Ophelia*, jusqu’au courage né de la douleur dans *La Peine de la perle* — son parcours de vingt ans suit la voie la plus contre-intuitive de la musique pop mandarine : faire en sorte que la voix soit plus célèbre que le visage, et que les œuvres survivent plus longtemps que la personnalité.'
+title: 'Waa Wei : de la chanteuse de Sodagreen « Wa Wa » à deux titres de Meilleure interprète féminine aux Golden Melody Awards, vingt ans pour simplement vouloir être entendue'
+description: "De la chanteuse du groupe Sodagreen « Wa Wa » à deux prix de Meilleure interprète féminine de mandarin aux Golden Melody Awards, cette chanteuse née à Taitung et élevée par sa grand-mère Hakka à Hualien a entamé une carrière solo sous le nom de Waa Wei après s'être blessée aux cordes vocales en 2006. En 2019, elle a rendu hommage à son amie défunte Lulu Lu en utilisant quatre langues (taïwanais, mandarin, anglais et cantonais) dans la chanson « That Place ». En 2020, elle a remporté pour la première fois le titre de Meilleure interprète féminine avec l'album « Hiding Does Not Mean Forgetting ». Fin 2024, elle a sorti « Pearl Punishment », dont la métaphore centrale est la formation des perles à travers la douleur. En 2025, elle a de nouveau remporté le prix de la Meilleure interprète féminine de mandarin aux 36e Golden Melody Awards, traçant en vingt ans un chemin où sa voix est devenue plus célèbre que son visage et ses œuvres plus durables que sa propre personnalité."
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Personnalité',
-    'Wei Ru-xuan',
     'Waa Wei',
-    'Natural Vault',
+    'Waa Wei',
+    'Sodagreen',
     'Chanteuse',
     'Golden Melody Awards',
-    'Meilleure chanteuse mandarin',
+    'Meilleure interprète féminine de mandarin',
     'Musique indépendante',
     'Hakka',
     'Taitung',
     'Hualien',
     'Chen Chien-chi',
-    'Chen Chih-chen',
-    'Lu Kaifeng',
+    'Cheer Chen',
+    'Lulu Lu',
     'Simple Life Festival',
-    'La Peine de la perle',
+    'Pearl Punishment',
     'Ophelia',
   ]
 subcategory: '音樂與表演'
@@ -31,10 +31,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/魏如萱.md'
 readingTime: 22
 translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc8'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-08-01T01:04:44+08:00'
+translatedAt: '2026-12-02T20:33:45.398614+00:00'
 ---
 
 > **En 30 secondes :** Wei Ru-xuan est une chanteuse taïwanaise qui a remporté le prix de la meilleure chanteuse mandarin aux Golden Melody Awards à deux reprises, en 2020 et en 2025. De « Wawa », chanteuse principale de Natural Vault en 2003 avec _C'est La Vie_, à son retour en solo sous le nom de « Waa Wei » en 2007, en passant par la dédicace quadri-langue à Lu Kaifeng dans _Ce lieu-là_ en 2019 et l’album _La Peine de la perle_ (2024) qui place la formation de la perle dans la douleur au cœur de sa réflexion — elle a emprunté en vingt ans une voie rare dans la musique pop mandarine : faire en sorte que la voix soit plus célèbre que le visage, et que les œuvres survivent plus longtemps que la personnalité. La phrase prononcée sur la scène des 36e Golden Melody Awards en 2025, « Il y a une certaine bravoure et une certaine douceur qui naissent de la douleur », est la condensation de vingt ans de travail.
