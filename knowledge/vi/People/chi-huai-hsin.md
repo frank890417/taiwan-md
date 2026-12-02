@@ -1,18 +1,19 @@
 ---
-title: 'Chi Huai-hsin: Người Đài Loan dạy AI "suy nghĩ từng bước một", đưa tâm lý học nhận thức vào máy'
-description: 'Chi Huai-hsin là phó tổng giám đốc nghiên cứu tại Google DeepMind, đồng tác giả bài báo Chain of Thought (Chuỗi suy luận) giúp AI "suy luận từng bước một". Người lớn lên ở Đạm Thủy này đã biến khái niệm từ tâm lý học nhận thức—lý thuyết schema của Piaget—thành phương pháp dạy máy lập luận. Bước đột phá thay đổi AI này chỉ tốn khoảng năm nghìn đô la, vì đó không bao giờ là vấn đề có thể giải quyết bằng sức mạnh tính toán.'
+title: 'Kỷ Hoài Tân: Người Đài Loan dạy AI cách "suy nghĩ từng bước một", đưa tâm lý học nhận thức vào máy móc'
+description: 'Đồng tác giả của luận văn về Chuỗi suy nghĩ (Chain of Thought) giúp AI học được tư duy "suy luận từng bước một", hiện là Phó Chủ tịch nghiên cứu tại Google DeepMind. Người con của vùng Tamsui này đã cùng gia đình di cư sang Mỹ năm 15 tuổi theo mẹ đi học tiến sĩ; trong quá trình hỗ trợ mẹ viết luận văn tâm lý học giáo dục, ông đã tiếp cận với lý thuyết lược đồ của Piaget. Ba mươi năm sau, ông mang khái niệm "con người học tập như thế nào" này vào máy móc, dạy AI khả năng suy luận từng bước, và bước đột phá thay đổi AI này chỉ tiêu tốn khoảng 5.000 đô la Mỹ chi phí tính toán, bởi vì đó chưa bao giờ là vấn đề có thể giải quyết chỉ bằng sức mạnh tính toán.'
 date: 2026-06-27
 category: 'People'
 tags:
   [
-    'nhân vật',
-    'Chi Huai-hsin',
+    'Nhân vật',
+    'Kỷ Hoài Tân',
     'Ed Chi',
     'AI',
     'Google DeepMind',
+    'Chuỗi suy nghĩ',
     'Chain of Thought',
-    'tâm lý học nhận thức',
-    'Đạm Thủy',
+    'Tâm lý học nhận thức',
+    'Tamsui',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -34,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-10-15T01:13:07.805005+00:00'
+translatedAt: '2026-12-02T19:03:28.365593+00:00'
 ---
 
 Khi cả thế giới dùng hàng tỷ đô la tiền sức mạnh tính toán để đuổi theo AI thì có một bài báo đã thay đổi cách máy lập luận, chỉ tốn khoảng năm nghìn đô la.

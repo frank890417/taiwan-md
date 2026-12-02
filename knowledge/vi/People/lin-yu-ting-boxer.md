@@ -1,17 +1,17 @@
 ---
-title: 'Lin Yu-ting: Từ đội quyền anh trường trung học Yingge đến huy chương vàng Olympic Paris'
-description: 'Vào tháng 8 năm 2024, Lin Yu-ting đã đánh bại đối thủ người Ba Lan với tỷ số 5-0 trong trận tranh huy chương vàng hạng cân 57kg nữ tại Olympic Paris, mang về tấm huy chương vàng quyền anh đầu tiên cho Đài Loan tại Thế vận hội. Bài viết này tổng hợp hành trình của cô từ khi bắt đầu tại đội quyền anh trường trung học Yingge, thất bại tại Olympic Tokyo, việc bị tước huy chương đồng tại Giải vô địch thế giới 2023 và những tranh cãi về giới tính trong thời gian diễn ra Olympic Paris, cũng như các thông tin về công tác giảng dạy, giải thưởng sau khi giành vàng và tình hình thi đấu gần đây vào năm 2026; mọi thông tin đều có nguồn dẫn cụ thể.'
+title: 'Lâm Úc Đình: Từ đội boxing trường trung học Ưng Ca đến huy chương vàng Olympic Paris'
+description: 'Là vận động viên boxing bắt đầu từ đội tuyển của trường trung học Ưng Ca và được huấn luyện viên Tăng Tự cường dìu dắt khoảng 15 năm, cô đã giành chiến thắng 5-0 trước đối thủ người Ba Lan trong trận chung kết hạng cân 57kg nữ tại Olympic Paris 2024, mang về huy chương vàng boxing đầu tiên cho Đài Loan. Sau trận đấu, theo lệ thường, cô đã cõng huấn luyện viên đi một đoạn đường. Từ thất bại ở vòng đầu Olympic Tokyo, việc bị tước huy chương đồng Giải vô địch thế giới 2023, cho đến khi vướng vào tranh cãi về giới tính trong kỳ Olympic Paris nhưng vẫn giữ được sự bình tĩnh để giành vàng; sau khi đoạt giải, cô hiện đang giảng dạy tại khoa Thể dục Đại học Văn Hóa và đảm nhận vai trò Đại sứ Công ích Quốc gia chống bắt nạt.'
 date: 2026-08-12
 category: 'People'
 tags:
   [
-    'Lin Yu-ting',
+    'Lâm Úc Đình',
     'Olympic Paris',
-    'Quyền anh',
-    'Tseng Tzu-chiang',
-    'Li Cheng-wei',
+    'Boxing',
+    'Tăng Tự Cường',
+    'Lý Thừa Uy',
     'Tranh cãi giới tính',
-    'Niềm tự hào Đài Loan',
+    'Ánh sáng Đài Loan',
     'World Boxing',
   ]
 subcategory: '體育'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-11-28T23:54:05.291965+00:00'
+translatedAt: '2026-12-02T19:51:05.042185+00:00'
 ---
 
 Vào ngày 11 tháng 8 năm 2024 (giờ Đài Loan), Lâm Úc Đình (Lin Yu-ting) đã đánh bại vận động viên người Ba Lan Julia Szeremeta với tỉ số 5-0 trong trận chung kết quyền anh hạng cân 57kg nữ tại Olympic Paris, mang về tấm huy chương vàng quyền anh Olympic đầu tiên cho Đài Loan[^1][^2]. Sau trận đấu, theo truyền thống "có huy chương vàng là cõng huấn luyện viên", cô đã cõng huấn luyện viên Tăng Tự-cường (Tseng Tzu-chiang) đi một đoạn đường[^3]. Trong kỳ Olympic này, cô cùng với vận động viên người Algeria Imane Khelif đã bị cuốn vào những tranh cãi về giới tính; Chủ tịch Ủy ban Olympic Quốc tế Thomas Bach đã tái khẳng định rằng cả hai là phụ nữ từ khi sinh ra và có quyền tham gia thi đấu[^4].
