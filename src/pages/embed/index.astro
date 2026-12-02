@@ -2,19 +2,30 @@
 /**
  * /embed/ — 嵌入中心：把 Taiwan.md 的文章、台灣用語、台灣數據放進你的網站。
  *
+ * 頁面順序（2026-12-02 改版，哲宇：「頁面做好看一點，UI UX 視覺化等」）：
+ *   首屏（大標＋一張假部落格裡嵌著真的卡片）→ 三種小卡 → 修正會跟著走（三步圖）
+ *   → 四種版面（尺寸剪影＋寬度尺）→ 範例牆 → 產生器（#make）→ 常見問題。
+ * 首屏與範例牆的 iframe 都掛 data-eg-frame，由下方同一段 script 補 src、收高度訊息；
+ * 「三種小卡」的按鈕沿用 data-eg-use，按了就帶進產生器。
+ *
  * 貼網址或選項目 → 下方即時預覽（真的 iframe）→ 複製程式碼。
  * 程式碼由 src/utils/tools/embed.ts 的 buildEmbedSnippet() 在瀏覽器端產生，
  * 跟工具頁「嵌入這個工具」同一個形狀（iframe＋收高度訊息的小段 script）。
- * 也接 ?p=（文章）、?term=（詞條 id）、?stat=（指標 id）、?tool=（內嵌板路徑）直接帶入——文章頁與詞條頁的
+ * 也接 ?p=（文章）、?term=（詞條 id）、?stat=（指標 id）、?tool=（內嵌板路徑）直接帶入：文章頁與詞條頁的
  * 「嵌入」連結就是帶這些參數過來。
  *
- * 分頁與殼頁路徑來自 src/utils/embed/registry.ts：內容小卡＋專題登記檔裡的 15 個互動工具內嵌板，
- * 兩套嵌入在同一張頁找得到。目前只有中文版頁面；卡片本身跟著文章語言走（13 語）。
+ * 分頁與殼頁路徑來自 src/utils/embed/registry.ts：內容小卡＋專題登記檔裡的互動工具內嵌板，
+ * 兩套嵌入在同一張頁找得到。目前只有中文版頁面；卡片本身跟著文章語言走。
+ * 顏色只用識別系統 v2 的 --id-*（tokens.css），深色跟著 [data-theme='dark'] 換。
  * 設計：reports/design-embed-modules-2026-12-02.md §5.4
  */
 import Layout from '../../layouts/Layout.astro';
-import PageHero from '../../components/PageHero.astro';
-import { indicatorsData, loc } from '../../utils/data-hub';
+import {
+  indicatorsData,
+  loc,
+  formatIndicator,
+  sparkPath,
+} from '../../utils/data-hub';
 import { getCategoryConfigs } from '../../utils/categoryConfig';
 import { useTranslations } from '../../i18n/utils';
 import { ENABLED_LANGUAGE_CODES, LANGUAGES } from '../../config/languages.mjs';
@@ -39,11 +50,12 @@ const articleExamples = [
   { label: '今天的台灣（每天換一篇）', value: 'today' },
 ];
 // 互動工具內嵌板：從專題登記檔讀，專題加了工具這裡就自動多一個選項
+const toolEmbeds = listToolEmbeds('zh-TW');
 const toolGroups = new Map<
   string,
   { path: string; title: string; height: number }[]
 >();
-for (const tool of listToolEmbeds('zh-TW')) {
+for (const tool of toolEmbeds) {
   if (!toolGroups.has(tool.topic)) toolGroups.set(tool.topic, []);
   toolGroups.get(tool.topic)!.push(tool);
 }
@@ -58,6 +70,36 @@ const kindMeta = Object.fromEntries(
     { path: k.path, title: k.snippetTitle, height: k.height },
   ]),
 );
+
+// 頁面上的數字一律從資料算，不寫死
+const langCount = ENABLED_LANGUAGE_CODES.length;
+const toolCount = toolEmbeds.length;
+const indicatorCount = indicatorsData.indicators.length;
+
+// 島形標誌的十條橫條（public/brand/taiwanmd-mark.svg 的幾何；第六條是臺灣青）
+const islandBars: [number, number, number][] = [
+  [457, 29.38, 223],
+  [314, 164.78, 339],
+  [214, 300.18, 433],
+  [130, 435.58, 455],
+  [51, 570.98, 506],
+  [35, 706.38, 495],
+  [19, 841.78, 464],
+  [68, 977.18, 340],
+  [176, 1112.58, 145],
+  [238, 1247.98, 81.24],
+];
+
+// 「三種小卡」的數據示意用真的指標（總人口），數字、出處、日期都從資料來
+const pop = indicatorsData.indicators.find((i) => i.id === 'population');
+const popValue = pop ? formatIndicator(pop, 'zh-TW') : null;
+const popSpark = pop?.series ? sparkPath(pop.series, 160, 44) : null;
+const popAsOf = pop?.asOf
+  ? `${Number(pop.asOf.slice(0, 4))} 年 ${Number(pop.asOf.slice(5, 7))} 月`
+  : '';
+const popAgency = pop ? loc(pop.source.agency, 'zh-TW') : '';
+
+const toolExample = toolEmbeds[0];
 
 // 範例牆（2026-12-02 哲宇：多給一些範例，看起來很豐富）。每張示範一種卡或一種尺寸，
 // 「用這張」把設定帶進下方產生器。文章都挑有封面、已過查證流程（非進化中）的。
@@ -110,7 +152,7 @@ const examples: Example[] = [
   },
   {
     label: '文章・直式・日本語',
-    note: '十三種語言都能嵌',
+    note: `${langCount} 種語言都能嵌`,
     src: '/embed/card/?p=ja/food/braised-pork-rice&size=v',
     height: 500,
     use: { tab: 'card', p: 'ja/food/braised-pork-rice', size: 'v' },
@@ -153,7 +195,7 @@ const examples: Example[] = [
   },
   {
     label: '互動工具',
-    note: '15 個計算機也能嵌',
+    note: `${toolCount} 個計算機也能嵌`,
     src: '/embed/names/name-romanization/',
     height: 640,
     wide: true,
@@ -166,6 +208,33 @@ const termExamples = [
   { label: '計程車／出租車', value: 'taxi' },
   { label: '頭貼／頭像', value: '頭貼' },
 ];
+
+const faqs: { q: string; a: string }[] = [
+  {
+    q: '卡片會在我的網站放追蹤碼嗎？',
+    a: '不會。小卡本身不載入分析工具，不在你的網站放追蹤碼，也不設 cookie。你貼上去的只有一個 iframe，和一小段調整高度用的 script。',
+  },
+  {
+    q: '可以免費用嗎？內容的授權是什麼？',
+    a: '免費。內容採 CC BY-SA 4.0 授權，卡片上已經附了出處和回到 Taiwan.md 的連結。',
+  },
+  {
+    q: '程式碼後面那一小段 script 一定要放嗎？',
+    a: '可以不放。那段只負責讓外框跟著卡片的高度伸縮；不放卡片照樣顯示，只是高度固定，可能留一點空白或切掉底部。有些部落格平台不允許貼 script，只貼 iframe 那一行就好。',
+  },
+  {
+    q: '支援哪些語言？',
+    a: `文章卡有 ${langCount} 種語言，貼哪一個語言版本的網址，卡片就顯示那個語言；「今天的台灣」可以自己選語言。數據卡有中文和英文。用語卡以台灣說法為主，並列中國和香港的說法。`,
+  },
+  {
+    q: '文章還沒查證完，卡片會怎麼顯示？',
+    a: '跟站上一樣，卡片會標「進化中」。用語卡的來源還沒查證時，卡片會照實寫「來源待查證」。查證完成後，卡片下一次打開就會換成新的狀態。',
+  },
+  {
+    q: '卡片會配合我網站的深色模式嗎？',
+    a: '預設跟著訪客的系統設定換深淺色。如果你的網站只有淺色或只有深色，可以在產生器裡固定其中一種。',
+  },
+];
 ---
 
 <Layout
@@ -173,260 +242,703 @@ const termExamples = [
   description="把 Taiwan.md 的文章、台灣用語、台灣數據做成小卡，貼一段程式碼就能放進你的網站或部落格。我們修正內容，你網站上的卡片也會跟著更新。"
   lang="zh-TW"
 >
-  <PageHero
-    eyebrow="EMBED"
-    title="嵌入中心"
-    subtitle="把一篇文章、一個台灣說法、一個台灣數字或一個計算工具，放進你的網站。"
-  />
-  <section class="eb" data-eb>
-    <div class="eb-intro">
-      <p>
-        卡片放在你的網頁上，內容每次都從 Taiwan.md
-        讀。我們修正一個錯字、更新一個數字，你網站上的卡片下一次打開就是新的，不用你重貼。
-      </p>
-      <ul>
-        <li>還沒查證完的文章，卡片上會標「進化中」，跟站上一樣。</li>
-        <li>
-          卡片有小、中、大三種版面，預設依你放進去的欄位寬度自動換：側欄放小卡、文章欄放左圖右文、寬版放大封面，每種都看得到描述。
-        </li>
-        <li>
-          用語卡以台灣說法為主角；來源還沒查證的詞條，卡片會照實說「來源待查證」。
-        </li>
-        <li>
-          數據卡一律印「資料截至」哪一天，以及出處機關。內容授權 CC BY-SA 4.0。
-        </li>
-      </ul>
-    </div>
+  <div class="eb" data-eb>
+    {/* ── 首屏 ── */}
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            Taiwan.md 嵌入中心
+          </p>
+          <h1 class="hero-h1">
+            把台灣<br /><span class="nw">放進你的網站</span>
+          </h1>
+          <p class="hero-sub">
+            一篇文章、一個台灣說法、一個台灣數字，做成小卡貼進你的部落格或網站。內容由
+            Taiwan.md 維護，我們修正，你的卡片也跟著更新。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#make">做一張小卡</a>
+            <a class="btn btn-ghost" href="#examples">先看範例</a>
+          </div>
+          <ul class="hero-facts">
+            <li><b>{langCount}</b> 種語言</li>
+            <li><b>{indicatorCount}</b> 項台灣數據</li>
+            <li><b>{toolCount}</b> 個互動工具</li>
+            <li><b>0</b> 個追蹤碼</li>
+          </ul>
+        </div>
 
-    <h2 class="eb-h2">放在網站上長這樣</h2>
-    <p class="eb-lede">
-      下面每一張都是真的嵌入卡片，跟你貼到自己網站上的一模一樣。喜歡哪一張，按「用這張」就帶到下方直接改。
-    </p>
-    <div class="eg" data-eg>
-      {
-        examples.map((x) => (
-          <figure class:list={['eg-tile', x.wide && 'is-wide']}>
-            <figcaption class="eg-cap">
-              <span class="eg-label">{x.label}</span>
-              <span class="eg-note">{x.note}</span>
-            </figcaption>
+        <div class="hero-art" aria-hidden="true">
+          <svg
+            class="hero-island"
+            viewBox="0 0 700 1360"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            {
+              islandBars.map(([x, y, w], i) => (
+                <rect
+                  x={x}
+                  y={y}
+                  width={w}
+                  height="81.24"
+                  rx="6"
+                  class={i === 5 ? 'is-brand' : undefined}
+                  style={`--i:${i}`}
+                />
+              ))
+            }
+          </svg>
+          <div class="mock">
+            <div class="mock-bar">
+              <span class="mock-dots"><i></i><i></i><i></i></span>
+              <span class="mock-url">你的部落格 ／ 旅行筆記</span>
+            </div>
+            <div class="mock-page">
+              <p class="mock-kicker">旅行筆記</p>
+              <p class="mock-h">從九份再往上走一點</p>
+              <span class="mock-line"></span>
+              <span class="mock-line"></span>
+              <span class="mock-line is-short"></span>
+              <div class="mock-embed">
+                <iframe
+                  data-eg-frame
+                  data-src={`/embed/card/?p=geography/${enc('金瓜石')}`}
+                  title="示意：嵌在部落格裡的文章小卡"
+                  tabindex="-1"
+                  loading="eager"
+                  style="width:100%;border:0;"
+                  height="230"></iframe>
+              </div>
+              <span class="mock-line"></span>
+              <span class="mock-line is-mid"></span>
+            </div>
+          </div>
+          <div class="float-card">
             <iframe
               data-eg-frame
-              data-src={x.src}
-              title={`範例：${x.label}`}
-              loading="lazy"
+              data-src="/embed/term/?id=taxi&size=s"
+              title="示意：用語小卡"
+              tabindex="-1"
+              loading="eager"
               style="width:100%;border:0;"
-              height={x.height}
-            />
-            <button
-              type="button"
-              class="eg-use"
-              data-eg-use={JSON.stringify(x.use)}
-            >
-              用這張 →
-            </button>
-          </figure>
-        ))
-      }
-    </div>
-
-    <h2 class="eb-h2" id="make">做一張你的</h2>
-
-    <div class="eb-tabs" role="tablist" aria-label="小卡種類">
-      {
-        tabs.map((tab, i) => (
-          <button
-            type="button"
-            role="tab"
-            data-tab={tab.id}
-            aria-selected={i === 0 ? 'true' : 'false'}
-          >
-            {tab.label}
-          </button>
-        ))
-      }
-    </div>
-    <script
-      type="application/json"
-      id="twmd-embed-kinds"
-      set:html={JSON.stringify(kindMeta)}
-    />
-
-    <div class="eb-grid">
-      <form class="eb-form" data-eb-form onsubmit="return false">
-        <fieldset data-panel="card">
-          <label class="eb-field">
-            <span>文章網址或路徑</span>
-            <input
-              type="text"
-              name="p"
-              inputmode="url"
-              autocomplete="off"
-              placeholder="https://taiwan.md/people/草東沒有派對/"
-            />
-          </label>
-          <p class="eb-chips">
-            {
-              articleExamples.map((x) => (
-                <button type="button" data-fill="p" data-value={x.value}>
-                  {x.label}
-                </button>
-              ))
-            }
-          </p>
-          <label class="eb-field" data-today-only hidden>
-            <span>「今天的台灣」用哪個語言</span>
-            <select name="lang">
-              {langOptions.map((l) => <option value={l.code}>{l.name}</option>)}
-            </select>
-          </label>
-        </fieldset>
-
-        <fieldset data-panel="term" hidden>
-          <label class="eb-field">
-            <span>詞條網址或 id</span>
-            <input
-              type="text"
-              name="id"
-              autocomplete="off"
-              placeholder="https://taiwan.md/terminology/video/"
-            />
-          </label>
-          <p class="eb-chips">
-            {
-              termExamples.map((x) => (
-                <button type="button" data-fill="id" data-value={x.value}>
-                  {x.label}
-                </button>
-              ))
-            }
-          </p>
-          <p class="eb-hint">
-            在<a href="/terminology/">台灣用語詞庫</a
-            >任一詞條頁按「嵌入這個詞條」，會直接帶到這裡。
-          </p>
-        </fieldset>
-
-        <fieldset data-panel="stat" hidden>
-          <label class="eb-field">
-            <span>指標</span>
-            <select name="stat">
-              {
-                [...groups.entries()].map(([cat, list]) => (
-                  <optgroup label={cats[cat]?.name ?? cat}>
-                    {list.map((i) => (
-                      <option value={i.id}>{i.title}</option>
-                    ))}
-                  </optgroup>
-                ))
-              }
-            </select>
-          </label>
-          <label class="eb-field">
-            <span>語言</span>
-            <select name="statLang">
-              <option value="zh-TW">中文</option>
-              <option value="en">English</option>
-            </select>
-          </label>
-        </fieldset>
-
-        <fieldset data-panel="tool" hidden>
-          <label class="eb-field">
-            <span>工具</span>
-            <select name="tool">
-              {
-                [...toolGroups.entries()].map(([topic, list]) => (
-                  <optgroup label={topic}>
-                    {list.map((x) => (
-                      <option
-                        value={x.path}
-                        data-title={x.title}
-                        data-height={x.height}
-                      >
-                        {x.title}
-                      </option>
-                    ))}
-                  </optgroup>
-                ))
-              }
-            </select>
-          </label>
-          <p class="eb-hint">
-            計算機與查詢工具，資料來源與截止日期印在工具底部。完整清單在<a
-              href="/tools/">工具總覽</a
-            >。
-          </p>
-        </fieldset>
-
-        <label class="eb-field" data-size-field>
-          <span>尺寸</span>
-          <select name="size">
-            <option value=""
-              >自動：依欄位寬度換版面，手機自動直式（建議）</option
-            >
-            <option value="s">小：側欄、手機（約 360px 以下）</option>
-            <option value="m">中：文章欄（360–640px，左圖右文）</option>
-            <option value="l">大：寬版（640px 以上，封面在上）</option>
-            <option value="v">直式：上圖下文（手機、側欄；只有文章卡）</option>
-          </select>
-        </label>
-
-        <label class="eb-field">
-          <span>深淺色</span>
-          <select name="theme">
-            <option value="">跟著訪客的系統設定</option>
-            <option value="light">固定淺色</option>
-            <option value="dark">固定深色</option>
-          </select>
-        </label>
-      </form>
-
-      <div class="eb-out">
-        <div class="eb-preview-head">
-          <p class="eb-label">預覽</p>
-          <div class="eb-widths" role="group" aria-label="預覽寬度">
-            <button type="button" data-width="320">手機 320</button>
-            <button type="button" data-width="560" aria-pressed="true"
-              >文章欄 560</button
-            >
-            <button type="button" data-width="800">寬版 800</button>
+              height="260"></iframe>
           </div>
         </div>
-        <div class="eb-preview" data-eb-preview-wrap>
-          <iframe
-            data-eb-preview
-            title="小卡預覽"
-            loading="lazy"
-            style="width:100%;border:0;"
-            height="360"></iframe>
+      </div>
+    </section>
+
+    {/* ── 三種小卡 ── */}
+    <section class="band">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            可以嵌什麼
+          </p>
+          <h2 class="sec-h2">三種小卡，加上互動工具</h2>
+          <p class="sec-lede">
+            每一種卡都從 Taiwan.md 即時讀內容，也都附著回到原文的連結。
+          </p>
+        </header>
+
+        <div class="kinds">
+          <article class="kind">
+            <div class="kind-viz" aria-hidden="true">
+              <div class="kp kp-card">
+                <div class="kp-cover">
+                  <span class="kp-cover-bars"
+                    ><i></i><i></i><i></i><i></i><i></i></span
+                  >
+                </div>
+                <div class="kp-body">
+                  <span class="kp-eyebrow"
+                    ><span class="bars"><i></i><i></i><i></i></span>地理</span
+                  >
+                  <b class="kp-title">金瓜石</b>
+                  <span class="kp-line"></span>
+                  <span class="kp-line is-short"></span>
+                  <span class="kp-more">閱讀全文</span>
+                </div>
+              </div>
+            </div>
+            <h3 class="kind-h">文章小卡</h3>
+            <p class="kind-p">
+              標題、摘要、封面和分類，一眼看出這篇在講什麼。貼哪一個語言版本的網址，卡片就顯示那個語言。
+            </p>
+            <button
+              type="button"
+              class="kind-use"
+              data-eg-use={JSON.stringify({
+                tab: 'card',
+                p: 'geography/金瓜石',
+              })}>做一張文章小卡 →</button
+            >
+          </article>
+
+          <article class="kind">
+            <div class="kind-viz" aria-hidden="true">
+              <div class="kp kp-term">
+                <span class="kp-eyebrow"
+                  ><span class="bars"><i></i><i></i><i></i></span>台灣用語</span
+                >
+                <b class="kp-word">計程車</b>
+                <span class="kp-alt"><em>中國</em>出租車<em>香港</em>的士</span>
+                <span class="kp-more">看完整詞條</span>
+              </div>
+            </div>
+            <h3 class="kind-h">用語小卡</h3>
+            <p class="kind-p">
+              台灣說法放最大，中國、香港的說法列在旁邊，再用一句話說明台灣平常怎麼講。
+            </p>
+            <button
+              type="button"
+              class="kind-use"
+              data-eg-use={JSON.stringify({ tab: 'term', id: 'taxi' })}
+              >做一張用語小卡 →</button
+            >
+          </article>
+
+          <article class="kind">
+            <div class="kind-viz" aria-hidden="true">
+              <div class="kp kp-stat">
+                <span class="kp-eyebrow"
+                  ><span class="bars"><i></i><i></i><i></i></span>總人口</span
+                >
+                {
+                  popValue && (
+                    <b class="kp-num">
+                      {popValue.prefix}
+                      {popValue.number}
+                      <small>{popValue.unit}</small>
+                    </b>
+                  )
+                }
+                {
+                  popSpark && (
+                    <svg
+                      class="kp-spark"
+                      viewBox="0 0 160 44"
+                      preserveAspectRatio="none"
+                    >
+                      <path d={popSpark.d} />
+                      <circle
+                        cx={popSpark.last[0]}
+                        cy={popSpark.last[1]}
+                        r="3"
+                      />
+                    </svg>
+                  )
+                }
+                <span class="kp-src">{popAgency}・資料截至 {popAsOf}</span>
+              </div>
+            </div>
+            <h3 class="kind-h">數據小卡</h3>
+            <p class="kind-p">
+              {indicatorCount}
+              項台灣指標，數字旁邊一定印出處機關和資料日期，有年度資料的還會畫出走勢。
+            </p>
+            <button
+              type="button"
+              class="kind-use"
+              data-eg-use={JSON.stringify({
+                tab: 'stat',
+                stat: 'population',
+                statLang: 'zh-TW',
+              })}>做一張數據小卡 →</button
+            >
+          </article>
         </div>
-        <label class="eb-field">
-          <span>嵌入程式碼</span>
-          <textarea
-            data-eb-code
-            readonly
-            rows="10"
-            spellcheck="false"
-            wrap="off"></textarea>
-        </label>
-        <p class="eb-actions">
-          <button
-            type="button"
-            class="eb-copy"
-            data-eb-copy
-            data-ga-section="embed"
-            data-ga-label="copy_center">複製程式碼</button
-          >
-          <span class="eb-status" data-eb-status aria-live="polite"></span>
-        </p>
-        <p class="eb-hint">
-          把程式碼貼進網頁的 HTML。後面那一小段 script
-          會讓外框跟著卡片高度調整；不放也能用，只是高度固定。
+
+        <div class="tools-note">
+          <span class="tools-note-mark" aria-hidden="true">
+            <span class="bars"><i></i><i></i><i></i></span>
+          </span>
+          <p>
+            <b>互動工具</b>：{toolCount}
+            個計算機與查詢工具也能整個嵌進去{
+              toolExample && <>，例如「{toolExample.title}」</>
+            }。資料來源和截止日期印在工具底部。
+          </p>
+          {
+            toolExample && (
+              <button
+                type="button"
+                class="kind-use"
+                data-eg-use={JSON.stringify({
+                  tab: 'tool',
+                  tool: toolExample.path,
+                })}
+              >
+                挑一個工具 →
+              </button>
+            )
+          }
+        </div>
+      </div>
+    </section>
+
+    {/* ── 修正會跟著走 ── */}
+    <section class="band band-tint">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            內容一直是新的
+          </p>
+          <h2 class="sec-h2">我們修正，你網站上的卡片也跟著更新</h2>
+          <p class="sec-lede">
+            卡片的內容不存在你的網站上。每次有人打開你的網頁，卡片才去 Taiwan.md
+            讀一次，所以不用回來重貼程式碼。
+          </p>
+        </header>
+
+        <ol class="sync">
+          <li class="sync-step">
+            <div class="sync-viz" aria-hidden="true">
+              <div class="sv-doc">
+                <span class="sv-row"><em>−</em><i class="is-old"></i></span>
+                <span class="sv-row"><em>+</em><i class="is-new"></i></span>
+                <span class="sv-row"><em></em><i></i></span>
+                <span class="sv-row"><em></em><i class="is-short"></i></span>
+              </div>
+            </div>
+            <p class="sync-n">1</p>
+            <h3 class="sync-h">Taiwan.md 修正</h3>
+            <p class="sync-p">
+              改了一個錯字、換上新公布的數字，或一篇文章查證完成。
+            </p>
+          </li>
+          <li class="sync-step">
+            <div class="sync-viz" aria-hidden="true">
+              <svg class="sv-loop" viewBox="0 0 64 64">
+                <path d="M50 22a20 20 0 1 0 4 14"></path>
+                <path class="sv-arrow" d="M52 10v13H39"></path>
+              </svg>
+            </div>
+            <p class="sync-n">2</p>
+            <h3 class="sync-h">卡片下次打開時讀最新的</h3>
+            <p class="sync-p">訪客打開你的網頁，卡片就去拿最新的那一版。</p>
+          </li>
+          <li class="sync-step">
+            <div class="sync-viz" aria-hidden="true">
+              <div class="sv-site">
+                <span class="sv-site-bar"><i></i><i></i><i></i></span>
+                <span class="sv-site-card">
+                  <i class="is-cover"></i>
+                  <span
+                    ><i class="is-new"></i><i></i><i class="is-short"></i></span
+                  >
+                </span>
+                <svg class="sv-check" viewBox="0 0 24 24"
+                  ><circle cx="12" cy="12" r="11"></circle><path
+                    d="M7 12.5l3.2 3.2L17 9"></path></svg
+                >
+              </div>
+            </div>
+            <p class="sync-n">3</p>
+            <h3 class="sync-h">你的網站跟著更新</h3>
+            <p class="sync-p">你什麼都不用做，讀者看到的就是改好的版本。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    {/* ── 四種版面 ── */}
+    <section class="band">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            尺寸
+          </p>
+          <h2 class="sec-h2">四種版面，看欄位寬度自動換</h2>
+          <p class="sec-lede">
+            尺寸選「自動」時，卡片會量自己被放進多寬的地方，再挑合適的版面。同一段程式碼，在手機的窄欄和電腦的寬欄各自長成好讀的樣子。也可以在產生器裡固定一種。
+          </p>
+        </header>
+
+        <div class="sizes">
+          <div class="size-col">
+            <div class="size-figs">
+              <figure class="size-fig">
+                <div class="sil sil-s">
+                  <span class="sil-eb"></span>
+                  <span class="sil-t"></span>
+                  <span class="sil-t is-short"></span>
+                  <span class="sil-ln"></span>
+                  <span class="sil-ln is-short"></span>
+                </div>
+                <figcaption><b>小 S</b>窄欄、沒有封面時</figcaption>
+              </figure>
+              <figure class="size-fig">
+                <div class="sil sil-v">
+                  <span class="sil-img"></span>
+                  <span class="sil-t"></span>
+                  <span class="sil-ln"></span>
+                  <span class="sil-ln is-short"></span>
+                </div>
+                <figcaption><b>直式 V</b>窄欄、有封面的文章</figcaption>
+              </figure>
+            </div>
+            <p class="size-range"><span>卡片寬度 360px 以下</span></p>
+          </div>
+          <div class="size-col">
+            <div class="size-figs">
+              <figure class="size-fig">
+                <div class="sil sil-m">
+                  <span class="sil-img"></span>
+                  <span class="sil-txt">
+                    <span class="sil-eb"></span>
+                    <span class="sil-t"></span>
+                    <span class="sil-ln"></span>
+                    <span class="sil-ln is-short"></span>
+                  </span>
+                </div>
+                <figcaption><b>中 M</b>文章欄，左圖右文</figcaption>
+              </figure>
+            </div>
+            <p class="size-range"><span>360–640px</span></p>
+          </div>
+          <div class="size-col">
+            <div class="size-figs">
+              <figure class="size-fig">
+                <div class="sil sil-lg">
+                  <span class="sil-img"></span>
+                  <span class="sil-eb"></span>
+                  <span class="sil-t"></span>
+                  <span class="sil-ln"></span>
+                  <span class="sil-ln is-short"></span>
+                </div>
+                <figcaption><b>大 L</b>寬版欄位，封面在上</figcaption>
+              </figure>
+            </div>
+            <p class="size-range"><span>640px 以上</span></p>
+          </div>
+        </div>
+        <p class="sizes-note">
+          產生器的預覽可以切換 320／560／800
+          三種寬度，直接看同一張卡在不同欄位裡的樣子。
         </p>
       </div>
-    </div>
-  </section>
+    </section>
+
+    {/* ── 範例牆 ── */}
+    <section class="band band-tint" id="examples">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            範例
+          </p>
+          <h2 class="sec-h2">放在網站上長這樣</h2>
+          <p class="sec-lede">
+            下面 {examples.length}
+            張都是真的嵌入卡片，跟貼到你網站上的一模一樣。看到喜歡的，按「用這張」就帶到產生器直接改。
+          </p>
+        </header>
+        <div class="eg" data-eg>
+          {
+            examples.map((x) => (
+              <figure class:list={['eg-tile', x.wide && 'is-wide']}>
+                <figcaption class="eg-cap">
+                  <span class="eg-label">{x.label}</span>
+                  <span class="eg-note">{x.note}</span>
+                </figcaption>
+                <iframe
+                  data-eg-frame
+                  data-src={x.src}
+                  title={`範例：${x.label}`}
+                  loading="lazy"
+                  style="width:100%;border:0;"
+                  height={x.height}
+                />
+                <button
+                  type="button"
+                  class="eg-use"
+                  data-eg-use={JSON.stringify(x.use)}
+                >
+                  用這張 →
+                </button>
+              </figure>
+            ))
+          }
+          <a class="eg-more" href="#make">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            <b>沒看到想要的？</b>
+            <span>任何一篇文章、一個詞條、一項指標，都能做成你自己的小卡。</span
+            >
+            <span class="eg-more-cta">自己做一張 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    {/* ── 產生器 ── */}
+    <section class="band" id="make">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            產生器
+          </p>
+          <h2 class="sec-h2">做一張你的</h2>
+          <p class="sec-lede">
+            選種類、填內容，旁邊會即時預覽。滿意了就複製程式碼，貼進網頁的
+            HTML。
+          </p>
+        </header>
+
+        <div class="maker">
+          <div class="maker-step">
+            <p class="step-label"><span>1</span>選種類</p>
+            <div class="eb-tabs" role="tablist" aria-label="小卡種類">
+              {
+                tabs.map((tab, i) => (
+                  <button
+                    type="button"
+                    role="tab"
+                    data-tab={tab.id}
+                    aria-selected={i === 0 ? 'true' : 'false'}
+                  >
+                    {tab.label}
+                  </button>
+                ))
+              }
+            </div>
+          </div>
+          <script
+            type="application/json"
+            id="twmd-embed-kinds"
+            set:html={JSON.stringify(kindMeta)}
+          />
+
+          <div class="eb-grid">
+            <form class="eb-form" data-eb-form onsubmit="return false">
+              <p class="step-label"><span>2</span>填內容</p>
+              <fieldset data-panel="card">
+                <label class="eb-field">
+                  <span>文章網址或路徑</span>
+                  <input
+                    type="text"
+                    name="p"
+                    inputmode="url"
+                    autocomplete="off"
+                    placeholder="https://taiwan.md/people/草東沒有派對/"
+                  />
+                </label>
+                <p class="eb-chips">
+                  <span class="eb-chips-label">試試</span>
+                  {
+                    articleExamples.map((x) => (
+                      <button type="button" data-fill="p" data-value={x.value}>
+                        {x.label}
+                      </button>
+                    ))
+                  }
+                </p>
+                <label class="eb-field" data-today-only hidden>
+                  <span>「今天的台灣」用哪個語言</span>
+                  <select name="lang">
+                    {
+                      langOptions.map((l) => (
+                        <option value={l.code}>{l.name}</option>
+                      ))
+                    }
+                  </select>
+                </label>
+              </fieldset>
+
+              <fieldset data-panel="term" hidden>
+                <label class="eb-field">
+                  <span>詞條網址或 id</span>
+                  <input
+                    type="text"
+                    name="id"
+                    autocomplete="off"
+                    placeholder="https://taiwan.md/terminology/video/"
+                  />
+                </label>
+                <p class="eb-chips">
+                  <span class="eb-chips-label">試試</span>
+                  {
+                    termExamples.map((x) => (
+                      <button type="button" data-fill="id" data-value={x.value}>
+                        {x.label}
+                      </button>
+                    ))
+                  }
+                </p>
+                <p class="eb-hint">
+                  在<a href="/terminology/">台灣用語詞庫</a
+                  >任一詞條頁按「嵌入這個詞條」，會直接帶到這裡。
+                </p>
+              </fieldset>
+
+              <fieldset data-panel="stat" hidden>
+                <label class="eb-field">
+                  <span>指標</span>
+                  <select name="stat">
+                    {
+                      [...groups.entries()].map(([cat, list]) => (
+                        <optgroup label={cats[cat]?.name ?? cat}>
+                          {list.map((i) => (
+                            <option value={i.id}>{i.title}</option>
+                          ))}
+                        </optgroup>
+                      ))
+                    }
+                  </select>
+                </label>
+                <label class="eb-field">
+                  <span>語言</span>
+                  <select name="statLang">
+                    <option value="zh-TW">中文</option>
+                    <option value="en">English</option>
+                  </select>
+                </label>
+              </fieldset>
+
+              <fieldset data-panel="tool" hidden>
+                <label class="eb-field">
+                  <span>工具</span>
+                  <select name="tool">
+                    {
+                      [...toolGroups.entries()].map(([topic, list]) => (
+                        <optgroup label={topic}>
+                          {list.map((x) => (
+                            <option
+                              value={x.path}
+                              data-title={x.title}
+                              data-height={x.height}
+                            >
+                              {x.title}
+                            </option>
+                          ))}
+                        </optgroup>
+                      ))
+                    }
+                  </select>
+                </label>
+                <p class="eb-hint">
+                  計算機與查詢工具，資料來源與截止日期印在工具底部。完整清單在<a
+                    href="/tools/">工具總覽</a
+                  >。
+                </p>
+              </fieldset>
+
+              <div class="eb-form-row">
+                <label class="eb-field" data-size-field>
+                  <span>尺寸</span>
+                  <select name="size">
+                    <option value=""
+                      >自動：依欄位寬度換版面，手機自動直式（建議）</option
+                    >
+                    <option value="s">小：側欄、手機（約 360px 以下）</option>
+                    <option value="m">中：文章欄（360–640px，左圖右文）</option>
+                    <option value="l">大：寬版（640px 以上，封面在上）</option>
+                    <option value="v"
+                      >直式：上圖下文（手機、側欄；只有文章卡）</option
+                    >
+                  </select>
+                </label>
+
+                <label class="eb-field">
+                  <span>深淺色</span>
+                  <select name="theme">
+                    <option value="">跟著訪客的系統設定</option>
+                    <option value="light">固定淺色</option>
+                    <option value="dark">固定深色</option>
+                  </select>
+                </label>
+              </div>
+            </form>
+
+            <div class="eb-out">
+              <div class="eb-preview-head">
+                <p class="step-label"><span>3</span>預覽與複製</p>
+                <div class="eb-widths" role="group" aria-label="預覽寬度">
+                  <button type="button" data-width="320">手機 320</button>
+                  <button type="button" data-width="560" aria-pressed="true"
+                    >文章欄 560</button
+                  >
+                  <button type="button" data-width="800">寬版 800</button>
+                </div>
+              </div>
+              <div class="eb-browser">
+                <div class="mock-bar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">你的網站</span>
+                </div>
+                <div class="eb-preview" data-eb-preview-wrap>
+                  <iframe
+                    data-eb-preview
+                    title="小卡預覽"
+                    loading="lazy"
+                    style="width:100%;border:0;"
+                    height="360"></iframe>
+                </div>
+              </div>
+              <label class="eb-field eb-code-field">
+                <span>嵌入程式碼</span>
+                <textarea
+                  data-eb-code
+                  readonly
+                  rows="10"
+                  spellcheck="false"
+                  wrap="off"></textarea>
+              </label>
+              <p class="eb-actions">
+                <button
+                  type="button"
+                  class="eb-copy"
+                  data-eb-copy
+                  data-ga-section="embed"
+                  data-ga-label="copy_center">複製程式碼</button
+                >
+                <span class="eb-status" data-eb-status aria-live="polite"
+                ></span>
+              </p>
+              <p class="eb-hint">
+                把程式碼貼進網頁的 HTML。後面那一小段 script
+                會讓外框跟著卡片高度調整；不放也能用，只是高度固定。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* ── 常見問題 ── */}
+    <section class="band band-tint">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            常見問題
+          </p>
+          <h2 class="sec-h2">貼之前你可能想知道</h2>
+        </header>
+        <div class="faq">
+          {
+            faqs.map((f) => (
+              <details class="faq-item">
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))
+          }
+        </div>
+        <p class="faq-more">
+          還有問題，或想要一種新的卡片？到 <a
+            href="https://github.com/frank890417/taiwan-md/issues"
+            rel="noopener">GitHub</a
+          > 告訴我們。
+        </p>
+      </div>
+    </section>
+  </div>
 </Layout>
 
 <script>
@@ -664,67 +1176,988 @@ const termExamples = [
 </script>
 
 <style>
+  /* ── 骨架 ──
+   * 整頁用識別系統 v2 的 --id-*；頁面自己鋪 paper 底，深色時跟著 tokens 換。
+   * JS 會切 [hidden]（分頁面板、尺寸欄、「今天的台灣」語言欄），任何 display 都不能蓋過它。 */
   .eb {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 1rem 1.25rem 4rem;
-  }
-  .eb-intro {
-    max-width: 46rem;
-    font-size: 1rem;
-    line-height: 1.85;
+    --shadow-c: color-mix(in srgb, var(--id-ink-1) 22%, transparent);
+    --shadow-soft: color-mix(in srgb, var(--id-ink-1) 10%, transparent);
+    background: var(--id-paper);
     color: var(--id-ink-1);
+    font-family: var(--font-interface);
+    overflow-x: clip;
   }
-  .eb-intro ul {
-    padding-inline-start: 1.2rem;
+  .eb :global([hidden]) {
+    display: none !important;
+  }
+  .wrap {
+    box-sizing: border-box;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-inline: 1.5rem;
+  }
+  .band {
+    padding-block: 5rem;
+  }
+  .band-tint {
+    background: var(--id-paper-2);
+  }
+  #make,
+  #examples {
+    scroll-margin-top: 4.5rem;
+  }
+
+  /* 三條橫條眉標（取自島形標誌；同 embed-cards.css 的 .emb-bars） */
+  .bars {
+    display: inline-grid;
+    gap: 2px;
+    flex: none;
+  }
+  .bars i {
+    display: block;
+    height: 2px;
+    border-radius: 1px;
+    background: var(--id-ink-1);
+  }
+  .bars i:nth-child(1) {
+    width: 10px;
+    margin-inline-start: 4px;
+  }
+  .bars i:nth-child(2) {
+    width: 14px;
+    background: var(--id-brand);
+  }
+  .bars i:nth-child(3) {
+    width: 9px;
+    margin-inline-start: 1px;
+  }
+  .kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin: 0 0 0.9rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
     color: var(--id-ink-3);
   }
-  .eb-h2 {
-    margin: 2.6rem 0 0.4rem;
+
+  .sec-head {
+    max-width: 44rem;
+    margin-bottom: 2.6rem;
+  }
+  .sec-h2 {
+    margin: 0 0 0.8rem;
     font-family: var(--font-title);
-    font-size: 1.5rem;
+    font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+    color: var(--id-ink-1);
+    text-wrap: balance;
+  }
+  .sec-lede {
+    margin: 0;
+    font-size: 1.02rem;
+    line-height: 1.9;
+    color: var(--id-ink-2);
+  }
+
+  /* ── 按鈕 ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding: 0 1.5rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease,
+      transform 160ms ease;
+  }
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+  .btn-primary {
+    background: var(--id-brand);
+    color: var(--id-on-brand);
+  }
+  .btn-primary:hover {
+    background: var(--id-brand-strong);
+  }
+  .btn-ghost {
+    color: var(--id-ink-1);
+    background: var(--id-paper);
+    box-shadow: inset 0 0 0 1.5px var(--id-line-strong);
+  }
+  .btn-ghost:hover {
+    box-shadow: inset 0 0 0 1.5px var(--id-ink-1);
+  }
+  .btn:focus-visible,
+  .kind-use:focus-visible,
+  .eg-use:focus-visible,
+  .eb-copy:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 3px;
+  }
+
+  /* ── 首屏 ── */
+  .hero {
+    position: relative;
+    padding-block: 4.5rem 5.5rem;
+    background:
+      linear-gradient(var(--id-paper-2), var(--id-paper-2)) top / 100%
+        calc(100% - 3rem) no-repeat,
+      var(--id-paper);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3rem;
+    align-items: center;
+  }
+  .hero-h1 {
+    margin: 0 0 1.4rem;
+    font-family: var(--font-title);
+    font-size: clamp(2.3rem, 4.6vw, 4.1rem);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: 0.02em;
     color: var(--id-ink-1);
   }
-  .eb-lede {
-    margin: 0 0 1.2rem;
-    max-width: 46rem;
+  .hero-h1 .nw {
+    white-space: nowrap;
+  }
+  .hero-sub {
+    max-width: 30rem;
+    margin: 0 0 2rem;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--id-ink-2);
+  }
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 2.4rem;
+  }
+  .hero-facts {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: start;
+    gap: 0.6rem 2.2rem;
+    margin: 0;
+    padding: 1.2rem 0 0;
+    list-style: none;
+    border-top: 1px solid var(--id-line);
+    font-size: 0.85rem;
+    color: var(--id-ink-3);
+  }
+  .hero-facts li {
+    display: grid;
+    gap: 0.1rem;
+  }
+  .hero-facts b {
+    font-family: var(--font-title);
+    font-size: 1.7rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+
+  .hero-art {
+    position: relative;
+    min-height: 470px;
+    padding: 1.5rem 0 2.5rem;
+  }
+  .hero-island {
+    position: absolute;
+    top: -0.5rem;
+    right: 0.5rem;
+    height: 56%;
+    width: auto;
+    pointer-events: none;
+  }
+  .hero-island rect {
+    fill: var(--id-line);
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: bar-in 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i) * 45ms);
+  }
+  .hero-island rect.is-brand {
+    fill: var(--id-brand-soft);
+  }
+  @keyframes bar-in {
+    from {
+      transform: scaleX(0.2);
+      opacity: 0;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
+  }
+
+  /* 假瀏覽器：別人的部落格頁面，中間嵌著真的卡片 */
+  .mock,
+  .eb-browser {
+    position: relative;
+    border-radius: 16px;
+    background: var(--id-paper);
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 28px 60px -28px var(--shadow-c),
+      0 8px 18px -10px var(--shadow-soft);
+    overflow: hidden;
+  }
+  .mock {
+    width: min(100%, 430px);
+  }
+  .mock-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    height: 2.3rem;
+    padding: 0 0.9rem;
+    background: var(--id-paper-3);
+  }
+  .mock-dots {
+    display: inline-flex;
+    gap: 5px;
+  }
+  .mock-dots i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--id-line-strong);
+    opacity: 0.55;
+  }
+  .mock-url {
+    flex: 1;
+    min-width: 0;
+    padding: 0.15rem 0.8rem;
+    border-radius: 999px;
+    background: var(--id-paper);
+    font-size: 0.72rem;
+    color: var(--id-ink-3);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mock-page {
+    display: grid;
+    gap: 0.55rem;
+    padding: 1.4rem 1.6rem 1.6rem;
+  }
+  .mock-kicker {
+    margin: 0;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--id-ink-3);
+  }
+  .mock-h {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-title);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+  .mock-line {
+    display: block;
+    height: 7px;
+    border-radius: 4px;
+    background: var(--id-paper-3);
+  }
+  .mock-line.is-short {
+    width: 62%;
+  }
+  .mock-line.is-mid {
+    width: 80%;
+  }
+  .mock-embed {
+    position: relative;
+    margin: 0.6rem 0;
+    border-radius: 14px;
+  }
+  .mock-embed::after {
+    content: '嵌入的小卡';
+    position: absolute;
+    top: -0.7rem;
+    left: 0.9rem;
+    padding: 0.05rem 0.55rem;
+    border-radius: 999px;
+    background: var(--id-brand);
+    color: var(--id-on-brand);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+  .mock-embed iframe,
+  .float-card iframe {
+    display: block;
+    pointer-events: none;
+  }
+  .float-card {
+    position: absolute;
+    right: -0.5rem;
+    top: 50%;
+    width: 210px;
+    border-radius: 16px;
+    background: var(--id-paper);
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 24px 50px -20px var(--shadow-c);
+    overflow: hidden;
+    transform: rotate(2deg);
+  }
+
+  /* ── 三種小卡 ── */
+  .kinds {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+  .kind {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 0;
+  }
+  .kind-viz {
+    display: grid;
+    place-items: center;
+    height: 230px;
+    margin-bottom: 0.8rem;
+    border-radius: 20px;
+    background:
+      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
+        0 / 14px 14px,
+      var(--id-paper-2);
+  }
+  .kind-h {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+  .kind-p {
+    flex: 1;
+    margin: 0;
     font-size: 0.95rem;
+    line-height: 1.85;
+    color: var(--id-ink-2);
+  }
+  .kind-use,
+  .eg-use {
+    align-self: flex-start;
+    padding: 0.4rem 1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--id-brand-soft);
+    color: var(--id-brand-strong);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease;
+  }
+  .kind-use:hover,
+  .eg-use:hover {
+    background: var(--id-brand);
+    color: var(--id-on-brand);
+  }
+
+  /* 小示意卡（純 CSS，不載 iframe） */
+  .kp {
+    box-sizing: border-box;
+    width: min(84%, 280px);
+    padding: 1rem 1.1rem;
+    border-radius: 14px;
+    background: var(--id-paper);
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 16px 32px -20px var(--shadow-c);
+    display: grid;
+    gap: 0.45rem;
+    text-align: start;
+  }
+  .kp-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--id-ink-3);
+  }
+  .kp-more {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--id-brand);
+  }
+  .kp-line {
+    display: block;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--id-paper-3);
+  }
+  .kp-line.is-short {
+    width: 64%;
+  }
+  .kp-card {
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 0.9rem;
+    align-items: stretch;
+  }
+  .kp-cover {
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--id-brand-soft);
+  }
+  .kp-cover-bars {
+    display: grid;
+    gap: 4px;
+    justify-items: end;
+  }
+  .kp-cover-bars i {
+    display: block;
+    height: 5px;
+    border-radius: 2px;
+    background: var(--id-brand);
+    opacity: 0.7;
+  }
+  .kp-cover-bars i:nth-child(1) {
+    width: 18px;
+  }
+  .kp-cover-bars i:nth-child(2) {
+    width: 30px;
+  }
+  .kp-cover-bars i:nth-child(3) {
+    width: 38px;
+    opacity: 1;
+  }
+  .kp-cover-bars i:nth-child(4) {
+    width: 32px;
+    margin-inline-end: 6px;
+  }
+  .kp-cover-bars i:nth-child(5) {
+    width: 14px;
+    margin-inline-end: 14px;
+  }
+  .kp-body {
+    display: grid;
+    gap: 0.45rem;
+    align-content: start;
+  }
+  .kp-title {
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    color: var(--id-ink-1);
+  }
+  .kp-word {
+    font-family: var(--font-title);
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: var(--id-ink-1);
+  }
+  .kp-alt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.4rem;
+    font-size: 0.85rem;
+    color: var(--id-ink-2);
+  }
+  .kp-alt em {
+    font-style: normal;
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    background: var(--id-paper-3);
+    color: var(--id-ink-3);
+  }
+  .kp-alt em:not(:first-child) {
+    margin-inline-start: 0.4rem;
+  }
+  .kp-num {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    line-height: 1.15;
+    color: var(--id-ink-1);
+  }
+  .kp-num small {
+    margin-inline-start: 0.15rem;
+    font-size: 0.95rem;
+    color: var(--id-ink-2);
+  }
+  .kp-spark {
+    width: 100%;
+    height: 44px;
+    overflow: visible;
+  }
+  .kp-spark path {
+    fill: none;
+    stroke: var(--id-brand);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+  .kp-spark circle {
+    fill: var(--id-brand);
+  }
+  .kp-src {
+    font-size: 0.7rem;
+    color: var(--id-ink-3);
+  }
+
+  .tools-note {
+    display: flex;
+    align-items: center;
+    gap: 1rem 1.2rem;
+    flex-wrap: wrap;
+    margin-top: 2.2rem;
+    padding: 1.1rem 1.4rem;
+    border-radius: 16px;
+    background: var(--id-paper-2);
+  }
+  .tools-note-mark {
+    display: grid;
+    place-items: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 50%;
+    background: var(--id-paper);
+  }
+  .tools-note p {
+    flex: 1 1 20rem;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--id-ink-2);
+  }
+  .tools-note b {
+    color: var(--id-ink-1);
+  }
+  .tools-note .kind-use {
+    align-self: center;
+  }
+
+  /* ── 修正會跟著走：三步圖 ── */
+  .sync {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: none;
+  }
+  .sync-step {
+    position: relative;
+    min-width: 0;
+  }
+  /* 步驟之間的連線，上面有一顆往右走的點 */
+  .sync-step:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    top: 80px;
+    left: calc(50% + 92px);
+    width: calc(100% - 184px + 2.5rem);
+    height: 2px;
+    background: repeating-linear-gradient(
+      90deg,
+      var(--id-line-strong) 0 6px,
+      transparent 6px 12px
+    );
+    opacity: 0.6;
+  }
+  .sync-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 76px;
+    left: calc(50% + 92px);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--id-brand);
+    animation: sync-travel 3.2s ease-in-out infinite;
+  }
+  .sync-step:nth-child(2)::after {
+    animation-delay: 1.6s;
+  }
+  @keyframes sync-travel {
+    0% {
+      left: calc(50% + 92px);
+      opacity: 0;
+    }
+    15% {
+      opacity: 1;
+    }
+    55% {
+      opacity: 1;
+    }
+    70%,
+    100% {
+      left: calc(150% - 92px + 2.5rem - 10px);
+      opacity: 0;
+    }
+  }
+  .sync-viz {
+    display: grid;
+    place-items: center;
+    width: 184px;
+    height: 160px;
+    margin: 0 auto 1.4rem;
+    border-radius: 24px;
+    background: var(--id-paper);
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 18px 36px -24px var(--shadow-c);
+  }
+  .sync-n {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-title);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--id-brand);
+    text-align: center;
+  }
+  .sync-h {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--id-ink-1);
+  }
+  .sync-p {
+    max-width: 18rem;
+    margin: 0 auto;
+    font-size: 0.93rem;
+    line-height: 1.8;
+    text-align: center;
+    color: var(--id-ink-2);
+  }
+  /* 1：修改紀錄 */
+  .sv-doc {
+    display: grid;
+    gap: 9px;
+    width: 120px;
+  }
+  .sv-row {
+    display: grid;
+    grid-template-columns: 12px 1fr;
+    align-items: center;
+    gap: 6px;
+  }
+  .sv-row em {
+    font-style: normal;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--id-ink-3);
+  }
+  .sv-row i {
+    display: block;
+    height: 8px;
+    border-radius: 4px;
+    background: var(--id-paper-3);
+  }
+  .sv-row i.is-short {
+    width: 60%;
+  }
+  .sv-row i.is-old {
+    background: var(--id-signal-soft);
+    box-shadow: inset 0 0 0 1px var(--id-signal);
+    opacity: 0.8;
+  }
+  .sv-row:first-child em {
+    color: var(--id-signal);
+  }
+  .sv-row i.is-new,
+  .sv-site-card i.is-new {
+    background: var(--id-brand);
+  }
+  .sv-row:nth-child(2) em {
+    color: var(--id-brand);
+  }
+  /* 2：重新讀取 */
+  .sv-loop {
+    width: 72px;
+    height: 72px;
+    animation: sv-spin 3.2s linear infinite;
+  }
+  .sv-loop path {
+    fill: none;
+    stroke: var(--id-brand);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  @keyframes sv-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  /* 3：你的網站 */
+  .sv-site {
+    position: relative;
+    width: 128px;
+    border-radius: 10px;
+    background: var(--id-paper);
+    box-shadow: 0 0 0 1px var(--id-line);
+    overflow: visible;
+  }
+  .sv-site-bar {
+    display: flex;
+    gap: 3px;
+    padding: 6px 8px;
+    border-radius: 10px 10px 0 0;
+    background: var(--id-paper-3);
+  }
+  .sv-site-bar i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--id-line-strong);
+    opacity: 0.6;
+  }
+  .sv-site-card {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 8px;
+    margin: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    background: var(--id-paper-2);
+  }
+  .sv-site-card > span {
+    display: grid;
+    gap: 5px;
+    align-content: center;
+  }
+  .sv-site-card i {
+    display: block;
+    height: 5px;
+    border-radius: 3px;
+    background: var(--id-paper-3);
+  }
+  .sv-site-card i.is-cover {
+    height: 34px;
+    border-radius: 5px;
+    background: var(--id-brand-soft);
+  }
+  .sv-site-card i.is-short {
+    width: 60%;
+  }
+  .sv-check {
+    position: absolute;
+    right: -12px;
+    bottom: -12px;
+    width: 30px;
+    height: 30px;
+  }
+  .sv-check circle {
+    fill: var(--id-brand);
+  }
+  .sv-check path {
+    fill: none;
+    stroke: var(--id-on-brand);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* ── 四種版面 ── */
+  .sizes {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1.3fr;
+    gap: 0;
+    align-items: end;
+  }
+  .size-col {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .size-figs {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 1.2rem;
+    padding: 0 1rem 1.4rem;
+    flex: 1;
+  }
+  .size-fig {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 0;
+  }
+  .size-fig figcaption {
+    display: grid;
+    gap: 0.15rem;
+    max-width: 11rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    text-align: center;
+    color: var(--id-ink-3);
+  }
+  .size-fig figcaption b {
+    font-family: var(--font-title);
+    font-size: 1.02rem;
+    color: var(--id-ink-1);
+  }
+  /* 卡片剪影：paper-2 的紙，封面用臺灣青淡色 */
+  .sil {
+    box-sizing: border-box;
+    display: grid;
+    gap: 6px;
+    align-content: start;
+    padding: 10px;
+    border-radius: 10px;
+    background: var(--id-paper-2);
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 12px 24px -18px var(--shadow-c);
+  }
+  .sil span {
+    display: block;
+    border-radius: 3px;
+  }
+  .sil-eb {
+    width: 32%;
+    height: 4px;
+    background: var(--id-brand);
+  }
+  .sil-t {
+    height: 8px;
+    background: var(--id-ink-3);
+    opacity: 0.75;
+  }
+  .sil-ln {
+    height: 5px;
+    background: var(--id-line-strong);
+    opacity: 0.45;
+  }
+  .sil .is-short {
+    width: 62%;
+  }
+  .sil-img {
+    background: var(--id-brand-soft);
+    box-shadow: inset 0 0 0 1px
+      color-mix(in srgb, var(--id-brand) 25%, transparent);
+  }
+  .sil-s {
+    width: 96px;
+    height: 110px;
+  }
+  .sil-v {
+    width: 96px;
+    height: 160px;
+  }
+  .sil-v .sil-img {
+    height: 70px;
+  }
+  .sil-m {
+    width: 180px;
+    height: 96px;
+    grid-template-columns: 64px 1fr;
+    gap: 9px;
+  }
+  .sil-m .sil-img {
+    height: 100%;
+  }
+  .sil.sil-m .sil-txt {
+    display: grid;
+    gap: 6px;
+    align-content: center;
+  }
+  .sil-lg {
+    width: 260px;
+    height: 200px;
+  }
+  .sil-lg .sil-img {
+    height: 112px;
+  }
+  /* 寬度尺 */
+  .size-range {
+    position: relative;
+    margin: 0;
+    padding-top: 0.9rem;
+    border-top: 3px solid var(--id-paper-3);
+    text-align: center;
+  }
+  .size-col + .size-col .size-range::before {
+    content: '';
+    position: absolute;
+    top: -9px;
+    left: -1px;
+    width: 2px;
+    height: 15px;
+    background: var(--id-ink-3);
+  }
+  .size-col:nth-child(1) .size-range {
+    border-top-color: var(--id-brand-soft);
+  }
+  .size-col:nth-child(2) .size-range {
+    border-top-color: color-mix(in srgb, var(--id-brand) 45%, var(--id-paper));
+  }
+  .size-col:nth-child(3) .size-range {
+    border-top-color: var(--id-brand);
+  }
+  .size-range span {
+    display: inline-block;
+    padding: 0.15rem 0.7rem;
+    border-radius: 999px;
+    background: var(--id-paper-2);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--id-ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .sizes-note {
+    margin: 1.8rem 0 0;
+    font-size: 0.9rem;
     line-height: 1.8;
     color: var(--id-ink-3);
   }
-  /* 範例牆：三欄，寬卡跨兩欄；手機一欄。底色用點陣，像把卡片放在別人的頁面上 */
+
+  /* ── 範例牆：三欄，寬卡跨兩欄；底色用點陣，像把卡片放在別人的頁面上 ── */
   .eg {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-auto-flow: row dense;
-    gap: 1.2rem;
+    gap: 1.5rem 1.3rem;
     align-items: start;
-    padding: 1.2rem;
-    border-radius: 22px;
+    padding: 1.6rem;
+    border-radius: 24px;
     background:
       radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
         0 / 16px 16px,
       var(--id-paper);
-    box-shadow: inset 0 0 0 1px var(--id-line);
+    box-shadow: 0 24px 60px -40px var(--shadow-c);
   }
   .eg-tile {
     margin: 0;
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 0.45rem;
+    gap: 0.55rem;
   }
   .eg-tile.is-wide {
     grid-column: span 2;
-  }
-  @media (max-width: 860px) {
-    .eg {
-      grid-template-columns: minmax(0, 1fr);
-      padding: 0.8rem;
-    }
-    .eg-tile.is-wide {
-      grid-column: auto;
-    }
   }
   .eg-cap {
     display: flex;
@@ -733,63 +2166,148 @@ const termExamples = [
     gap: 0.2rem 0.6rem;
   }
   .eg-label {
-    font-size: 0.78rem;
-    font-weight: 800;
+    padding: 0.05rem 0.55rem;
+    border-radius: 999px;
+    background: var(--id-ink-1);
+    color: var(--id-paper);
+    font-size: 0.74rem;
+    font-weight: 700;
     letter-spacing: 0.04em;
-    color: var(--id-brand-strong);
   }
   .eg-note {
-    font-size: 0.78rem;
+    font-size: 0.8rem;
     color: var(--id-ink-3);
   }
   .eg-tile iframe {
     display: block;
   }
   .eg-use {
-    align-self: flex-start;
-    padding: 0.3rem 0.85rem;
-    border: 0;
-    border-radius: 999px;
-    background: var(--id-brand-soft);
-    color: var(--id-brand-strong);
-    font-size: 0.8rem;
-    font-weight: 700;
-    cursor: pointer;
+    font-size: 0.82rem;
+    padding: 0.32rem 0.9rem;
   }
-  .eg-use:hover {
-    background: var(--id-brand);
-    color: var(--id-on-brand);
+  .eg-more {
+    display: grid;
+    align-content: start;
+    gap: 0.6rem;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 18px;
+    background: var(--id-brand-soft);
+    color: var(--id-ink-2);
+    text-decoration: none;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    transition: transform 160ms ease;
+  }
+  .eg-more b {
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    color: var(--id-ink-1);
+  }
+  .eg-more-cta {
+    font-weight: 700;
+    color: var(--id-brand-strong);
+  }
+  .eg-more:hover {
+    transform: translateY(-2px);
+  }
+  .eg-more:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 3px;
+  }
+  @media (min-width: 901px) {
+    .eb-form {
+      position: sticky;
+      top: 5rem;
+    }
+  }
+
+  /* ── 產生器 ── */
+  .maker {
+    padding: 1.8rem;
+    border-radius: 28px;
+    background: var(--id-paper-2);
+  }
+  .maker-step {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.8rem 1.2rem;
+    margin-bottom: 1.4rem;
+  }
+  .maker-step .step-label {
+    margin: 0;
+  }
+  .step-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+  .step-label span {
+    display: inline-grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: var(--id-ink-1);
+    color: var(--id-paper);
+    font-family: var(--font-title);
+    font-size: 0.82rem;
   }
   .eb-tabs {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin: 1.5rem 0 1rem;
+    gap: 0.4rem;
+    padding: 0.3rem;
+    border-radius: 999px;
+    background: var(--id-paper);
+    box-shadow: 0 0 0 1px var(--id-line);
   }
   .eb-tabs button {
-    padding: 0.45rem 1rem;
+    padding: 0.5rem 1.1rem;
+    border: 0;
     border-radius: 999px;
-    border: 1px solid var(--id-line);
-    background: var(--id-paper);
-    color: var(--id-ink-1);
+    background: transparent;
+    color: var(--id-ink-2);
+    font: inherit;
+    font-size: 0.92rem;
     font-weight: 700;
     cursor: pointer;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease;
+  }
+  .eb-tabs button:hover {
+    color: var(--id-ink-1);
+    background: var(--id-paper-2);
   }
   .eb-tabs button[aria-selected='true'] {
     background: var(--id-brand);
     color: var(--id-on-brand);
-    border-color: var(--id-brand);
+  }
+  .eb-tabs button:focus-visible,
+  .eb-widths button:focus-visible,
+  .eb-chips button:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
   }
   .eb-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
-    gap: 1.5rem;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr);
+    gap: 1.4rem;
     align-items: start;
   }
-  @media (max-width: 860px) {
-    .eb-grid {
-      grid-template-columns: minmax(0, 1fr);
-    }
+  .eb-form,
+  .eb-out {
+    min-width: 0;
+    padding: 1.4rem;
+    border-radius: 20px;
+    background: var(--id-paper);
+    box-shadow: 0 0 0 1px var(--id-line);
   }
   .eb-form fieldset {
     border: 0;
@@ -797,15 +2315,19 @@ const termExamples = [
     padding: 0;
     min-width: 0;
   }
+  .eb-form-row {
+    margin-top: 0.4rem;
+    padding-top: 1.1rem;
+    border-top: 1px dashed var(--id-line);
+  }
   .eb-field {
     display: block;
-    margin: 0 0 0.9rem;
+    margin: 0 0 1rem;
   }
-  .eb-field > span,
-  .eb-label {
+  .eb-field > span {
     display: block;
-    margin: 0 0 0.3rem;
-    font-size: 0.78rem;
+    margin: 0 0 0.35rem;
+    font-size: 0.8rem;
     font-weight: 700;
     color: var(--id-ink-3);
   }
@@ -814,85 +2336,110 @@ const termExamples = [
   .eb-field textarea {
     box-sizing: border-box;
     width: 100%;
-    padding: 0.55rem 0.7rem;
+    padding: 0.6rem 0.75rem;
     border: 1px solid var(--id-line);
-    border-radius: 10px;
+    border-radius: 12px;
     background: var(--id-paper);
     color: var(--id-ink-1);
     font: inherit;
+    font-size: 0.95rem;
   }
-  .eb-field textarea {
+  .eb-field input:focus,
+  .eb-field select:focus,
+  .eb-field textarea:focus {
+    outline: none;
+    border-color: var(--id-brand);
+    box-shadow: 0 0 0 3px var(--id-brand-soft);
+  }
+  .eb-code-field textarea {
     font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
     font-size: 0.74rem;
-    line-height: 1.6;
+    line-height: 1.65;
     background: var(--id-paper-2);
+    color: var(--id-ink-2);
     white-space: pre;
     resize: vertical;
   }
   .eb-chips {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 0.4rem;
     margin: -0.4rem 0 1rem;
   }
-  .eb-chips button {
-    padding: 0.25rem 0.7rem;
-    border-radius: 999px;
-    border: 1px dashed var(--id-line);
-    background: transparent;
+  .eb-chips-label {
+    font-size: 0.76rem;
     color: var(--id-ink-3);
+  }
+  .eb-chips button {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    border: 1px dashed var(--id-line-strong);
+    background: transparent;
+    color: var(--id-ink-2);
+    font: inherit;
     font-size: 0.82rem;
     cursor: pointer;
   }
   .eb-chips button:hover {
-    color: var(--id-ink-1);
+    color: var(--id-brand-strong);
     border-style: solid;
+    border-color: var(--id-brand);
+    background: var(--id-brand-soft);
   }
   .eb-preview-head {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.4rem;
-    margin-bottom: 0.4rem;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
   }
-  .eb-preview-head .eb-label {
+  .eb-preview-head .step-label {
     margin: 0;
   }
   .eb-widths {
     display: flex;
-    gap: 0.3rem;
+    gap: 0.25rem;
+    padding: 0.2rem;
+    border-radius: 999px;
+    background: var(--id-paper-2);
   }
   .eb-widths button {
-    padding: 0.2rem 0.6rem;
+    padding: 0.25rem 0.7rem;
+    border: 0;
     border-radius: 999px;
-    border: 1px solid var(--id-line);
-    background: var(--id-paper);
+    background: transparent;
     color: var(--id-ink-3);
+    font: inherit;
     font-size: 0.76rem;
+    font-weight: 700;
     cursor: pointer;
   }
   .eb-widths button[aria-pressed='true'] {
     background: var(--id-ink-1);
-    border-color: var(--id-ink-1);
     color: var(--id-paper);
+  }
+  .eb-browser {
+    margin-bottom: 1.2rem;
+    box-shadow:
+      0 0 0 1px var(--id-line),
+      0 18px 40px -30px var(--shadow-c);
+  }
+  .eb-preview {
+    overflow-x: auto;
+    padding: 1.2rem;
+    min-height: 200px;
+    background:
+      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
+        0 / 14px 14px,
+      var(--id-paper);
   }
   .eb-preview iframe {
     display: block;
     max-width: var(--eb-w, 100%);
     margin: 0 auto;
-  }
-  .eb-preview {
-    overflow-x: auto;
-    background:
-      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
-        0 / 14px 14px,
-      var(--id-paper) !important;
-    padding: 1rem;
-    border-radius: 14px;
-    background: var(--id-paper-2);
-    border: 1px solid var(--id-line);
-    margin-bottom: 1rem;
+    transition: max-width 240ms ease;
   }
   .eb-actions {
     display: flex;
@@ -901,21 +2448,295 @@ const termExamples = [
     margin: 0;
   }
   .eb-copy {
-    padding: 0.55rem 1.2rem;
+    min-height: 2.75rem;
+    padding: 0 1.5rem;
     border-radius: 999px;
     border: 0;
     background: var(--id-brand);
     color: var(--id-on-brand);
+    font: inherit;
     font-weight: 700;
     cursor: pointer;
   }
+  .eb-copy:hover {
+    background: var(--id-brand-strong);
+  }
   .eb-status {
-    font-size: 0.85rem;
-    color: var(--id-ink-3);
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--id-brand-strong);
   }
   .eb-hint {
+    margin: 0.8rem 0 0;
     font-size: 0.85rem;
-    line-height: 1.7;
+    line-height: 1.75;
     color: var(--id-ink-3);
+  }
+  .eb-hint a,
+  .faq-more a {
+    color: var(--id-brand);
+    text-underline-offset: 3px;
+  }
+
+  /* ── 常見問題 ── */
+  .faq {
+    max-width: 860px;
+    display: grid;
+    gap: 0.7rem;
+  }
+  .faq-item {
+    border-radius: 16px;
+    background: var(--id-paper);
+    box-shadow: 0 0 0 1px var(--id-line);
+  }
+  .faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.05rem 1.3rem;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--id-ink-1);
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-item summary::after {
+    content: '+';
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: var(--id-brand-soft);
+    color: var(--id-brand-strong);
+    font-size: 1.1rem;
+    line-height: 1;
+    transition: transform 200ms ease;
+  }
+  .faq-item[open] summary::after {
+    transform: rotate(45deg);
+  }
+  .faq-item summary:focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+    border-radius: 16px;
+  }
+  .faq-item p {
+    margin: 0;
+    padding: 0 1.3rem 1.2rem;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    color: var(--id-ink-2);
+  }
+  .faq-more {
+    margin: 1.6rem 0 0;
+    font-size: 0.92rem;
+    color: var(--id-ink-3);
+  }
+
+  /* ── 響應式 ── */
+  @media (max-width: 1080px) {
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+    .hero-art {
+      max-width: 620px;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+  @media (max-width: 900px) {
+    .band {
+      padding-block: 3.5rem;
+    }
+    .kinds {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.4rem;
+    }
+    .sync {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.6rem;
+    }
+    .sync-step {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      grid-template-rows: auto auto 1fr;
+      column-gap: 1.2rem;
+      align-items: start;
+    }
+    .sync-viz {
+      grid-row: 1 / 4;
+      width: 120px;
+      height: 112px;
+      margin: 0;
+      border-radius: 18px;
+    }
+    .sync-viz > * {
+      transform: scale(0.72);
+    }
+    .sync-n,
+    .sync-h,
+    .sync-p {
+      text-align: start;
+      margin-inline: 0;
+    }
+    .sync-step:not(:last-child)::before {
+      top: 112px;
+      left: 59px;
+      width: 2px;
+      height: calc(100% - 112px + 1.6rem);
+      background: repeating-linear-gradient(
+        180deg,
+        var(--id-line-strong) 0 6px,
+        transparent 6px 12px
+      );
+    }
+    .sync-step:not(:last-child)::after {
+      top: 112px;
+      left: 55px;
+      animation-name: sync-travel-v;
+    }
+    @keyframes sync-travel-v {
+      0% {
+        top: 112px;
+        opacity: 0;
+      }
+      15%,
+      55% {
+        opacity: 1;
+      }
+      70%,
+      100% {
+        top: calc(100% + 1.6rem - 10px);
+        opacity: 0;
+      }
+    }
+    .sizes {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+    .size-figs {
+      padding-inline: 0;
+    }
+    .size-range {
+      border-top-width: 3px;
+    }
+    .size-col + .size-col .size-range::before {
+      display: none;
+    }
+    .eg {
+      grid-template-columns: minmax(0, 1fr);
+      padding: 0.9rem;
+      border-radius: 18px;
+    }
+    .eg-tile.is-wide {
+      grid-column: auto;
+    }
+    .eb-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .maker {
+      padding: 1rem;
+      border-radius: 22px;
+    }
+  }
+  @media (max-width: 640px) {
+    .wrap {
+      padding-inline: 1rem;
+    }
+    .hero {
+      padding-block: 2.5rem 3.5rem;
+    }
+    .hero-sub {
+      font-size: 1rem;
+    }
+    .hero-art {
+      min-height: 0;
+      padding: 0.5rem 0 0;
+    }
+    .hero-island {
+      top: -1rem;
+      right: -2.5rem;
+      height: 75%;
+      opacity: 0.8;
+    }
+    .mock {
+      width: 100%;
+      margin: 0;
+    }
+    .mock-page {
+      padding: 1.1rem 1rem 1.2rem;
+    }
+    .float-card {
+      display: none;
+    }
+    .btn {
+      flex: 1 1 auto;
+    }
+    .eb-form,
+    .eb-out {
+      padding: 1rem;
+      border-radius: 16px;
+    }
+    .eb-preview {
+      padding: 0.7rem;
+    }
+    .sil-lg {
+      width: 220px;
+      height: 172px;
+    }
+    .sil-lg .sil-img {
+      height: 92px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero-island {
+      display: none;
+    }
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .maker-step {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .eb-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-radius: 18px;
+    }
+    .eb-tabs button {
+      border-radius: 14px;
+    }
+    .eg-more {
+      margin-top: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-island rect,
+    .sv-loop,
+    .sync-step::after {
+      animation: none !important;
+    }
+    .sync-step:not(:last-child)::after {
+      display: none;
+    }
+    .btn,
+    .btn:hover {
+      transform: none;
+    }
+    .eb-preview iframe,
+    .eg-more {
+      transition: none;
+    }
   }
 </style>
