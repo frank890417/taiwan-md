@@ -1,6 +1,6 @@
 ---
 title: 'COMPUTEX：三大國際電腦展收了兩個，剩下的那個長在台北'
-description: '2026 年 6 月，時任輝達執行長黃仁勳在台北說回到家真好，背板上印著肉粽店和豬腳店。COMPUTEX 從 1981 年松山機場旁的會員展長大，1991 年起攤位按外銷實績分配。桌機退燒那幾年外商只派副總，美國 COMDEX、德國 CeBIT 先後收攤。等 AI 伺服器和機器人零件成了世界搶的貨，執行長們又回到台北，2026 年展場擴成南港加世貿兩地。台北這場留下來，因為攤位後面那群做東西的台灣廠還在。'
+description: '2026 年 6 月，輝達執行長黃仁勳在台北說回到家真好，背板上印著肉粽店和豬腳店。COMPUTEX 從 1981 年松山機場旁的會員展長大，1991 年起攤位按外銷實績分配。桌機退燒那幾年外商只派副總，美國 COMDEX、德國 CeBIT 先後收攤。等 AI 伺服器和機器人零件成了世界搶的貨，執行長們又回到台北，2026 年展場擴成南港加世貿兩地。台北這場留下來，因為攤位後面那群做東西的台灣廠還在。'
 date: 2026-06-01
 category: 'Technology'
 tags:
@@ -24,7 +24,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-06-12
+lastVerified: 2026-12-02
 lastHumanReview: false
 researchReport: reports/research/2026-12/computex-rewrite-2026-12-02.md
 difficulty: 'intermediate'
@@ -44,13 +44,12 @@ sporeLinks:
     url: 'https://x.com/taiwandotmd/status/2061379958304584103'
 relatedDiary:
   - 2026-06-01-130850-manual
-curation: incubating
-curationReason: unverified
+curation: verified
 ---
 
-2026 年 6 月 1 日上午，時任輝達執行長黃仁勳走上 GTC Taipei 的舞台[^1]。這是輝達趁 COMPUTEX 那一週在台北自己辦的大會[^2]，他的父母坐在台下。開場沒多久，他就說，回到家感覺真好[^3]。他生在台北，童年住過台南，九歲那年去了美國[^4]。身後的背板上，除了一整排高科技廠商，還印著王記府城肉粽、富霸王豬腳這些店的名字[^5]。
+2026 年 6 月 1 日上午，輝達執行長黃仁勳走上 GTC Taipei 的舞台[^1]。這是輝達趁 COMPUTEX 那一週在台北自己辦的大會[^2]，他的父母坐在台下。開場沒多久，他就說，回到家感覺真好[^3]。他生在台北，童年住過台南，九歲那年去了美國[^4]。身後的背板上，除了一整排高科技廠商，還印著王記府城肉粽、富霸王豬腳這些店的名字[^5]。
 
-隔天，COMPUTEX 台北國際電腦展在南港展覽館和世貿一館開幕，展前公布的規模是一千五百家廠商、六千個攤位[^2]。鴻海、廣達、緯創、緯穎、和碩、英業達、仁寶、神達這些代工廠的展區，立著整櫃的 Vera Rubin NVL72 伺服器平台[^6]。各國執行長每年六月飛來台北，要見的多半是這樣的廠。
+隔天，COMPUTEX 台北國際電腦展在南港展覽館和世貿一館開幕，展前公布的規模是一千五百家廠商、六千個攤位[^2]。台灣的伺服器代工廠早就預告，要在展區擺出 Vera Rubin NVL72 這類新一代 AI 伺服器平台[^6]。各國執行長每年六月飛來台北，要見的多半是這樣的廠。
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
   <iframe src="https://www.youtube.com/embed/wSp6AiNIrsY" title="NVIDIA GTC Taipei 2026 Keynote | Full Replay" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -58,7 +57,7 @@ curationReason: unverified
 
 _NVIDIA 官方頻道：2026 年 6 月 1 日 GTC Taipei 主題演講完整重播。這場演講由輝達自辦，在 COMPUTEX 開幕前一天登場。_
 
-> **30 秒概覽：** COMPUTEX 台北國際電腦展 1981 年由台北市電腦公會在松山機場旁辦起第一屆。1985 年外貿協會加入主辦，1991 年起攤位按外銷實績分配。它的冷熱一直跟著台灣廠手上的貨走。桌上型電腦退燒那幾年，外商只派副總來台北，停留時間不到前一年的一半。等 AI 伺服器和機器人零件成了世界搶的貨，2026 年它擴成南港加世貿的雙展區。主辦方說，這是史上規模最大的一屆。同一段時間，美國的 COMDEX、德國的 CeBIT 先後收攤。台北這場留下來，因為攤位後面那群做東西的台灣廠還在。
+> **30 秒概覽：** COMPUTEX 台北國際電腦展 1981 年由台北市電腦公會在松山機場旁辦起第一屆。1985 年外貿協會加入主辦，1991 年起攤位按外銷實績分配。它的冷熱一直跟著台灣廠手上的貨走。桌上型電腦退燒那幾年，外商只派副總來台北，停留時間不到前一年的一半。等 AI 伺服器和機器人零件成了世界搶的貨，2026 年它擴成南港加世貿的雙展區。主辦方說，這是史上規模最大的一屆。美國的 COMDEX 在 2004 年、德國的 CeBIT 在 2018 年先後收攤。台北這場留下來，因為攤位後面那群做東西的台灣廠還在。
 
 ```tw-timeline
 四個轉折：會員的小展，長成世界每年來報到的地方
@@ -77,33 +76,33 @@ _NVIDIA 官方頻道：2026 年 6 月 1 日 GTC Taipei 主題演講完整重播�
 
 多年後，公會負責 COMPUTEX 的副總幹事張笠在政治大學一份研究這個展的論文訪談裡，回想那個起點：「我們是商會，很自然的大家都想做生意」。他說那時 Apple II、IBM PC 剛出來，台灣廠商靠著做 PC 和主機板，有機會切進一個時髦的領域，大家都想找一個做生意的場合。前兩屆「剛開始的時候就只是會員之間把照片拿出來展，根本沒有分所謂的外銷、內銷」[^8]。1982 年第二屆，參展廠商是 40 家[^9]。
 
-1984 年，理事長施振榮主持理監事聯席會，把展覽的英文名定為 COMPUTEX TAIPEI，中文仍叫台北市電腦展[^8]，那時他創立宏碁已經八年[^9]。隔年中文名改成「台北國際電腦展」，外貿協會加入主辦[^7][^11]。外貿協會在官網介紹自己是「由經濟部結合民間工商團體成立之公益性財團法人」[^12]，手上有展館，也有一個專門辦展的部門。
+1984 年，理事長施振榮主持理監事聯席會，把展覽的英文名定為 COMPUTEX TAIPEI，中文仍叫台北市電腦展[^8]，那時他創立宏碁已經八年[^59]。隔年中文名改成「台北國際電腦展」，外貿協會加入主辦[^7][^11]。外貿協會在官網介紹自己是「由經濟部結合民間工商團體成立之公益性財團法人」[^12]，手上有展館，也有一個專門辦展的部門。
 
 1984 年那一屆有 143 家廠商、298 個攤位，七天展期近十萬人參觀，前三天憑參觀證入場，來了大約 1,500 位海外人士[^8]。1985 年第五屆擴到 172 家、425 個攤位，海外買主 554 名，會後的檢討寫著一句：內銷和外銷的展品應該分開[^8]。
 
 1986 年，展覽從松山搬進剛完工的台北世界貿易中心[^8]，外貿協會的大事記形容這座展館一度是世界上使用率第一的展覽館[^7]。張笠說，搬進新展館後，公會「必須要跟擁有展覽館的貿協做一個更緊密的結合，所以從這時候開始我們跟貿協就算是綁在一塊了」[^8]。論文記下的分工是公會管國內廠商與買家，貿協管場地、海外招展、宣傳和邀請國外買主，專案團隊由公會海外拓銷服務群約 30 名同仁和貿協展覽業務處十幾位同仁組成[^8]。貿協的展覽處一年要辦一、二十檔專業展，公會不一樣，張笠說：「我們就是一年就以這個展為主。」[^8]
 
 ![2004 年 COMPUTEX 台北世貿中心中庭，多層迴廊環繞挑高展場，地面密密排滿展位與人潮](/article-images/technology/computex-twtc-atrium-2004.webp)
-_2004 年 6 月的台北世貿中心中庭。1986 年起，這棟樓是 COMPUTEX 的主場。Photo: CheNing101 / Wikimedia Commons, CC BY 2.5._
+_2004 年 6 月的台北世貿中心展場。1986 年起，這棟樓是 COMPUTEX 的主場。Photo: CheNing101 / Wikimedia Commons, CC BY 2.5._
 
 ## 一個攤位，要用外銷成績換
 
-搬進世貿那一年，展覽第一次開放一般民眾買票進場，參展廠商 220 家、攤位 556 個，國外買主來了 1,900 人[^8]。隔年廠商一口氣增加到 471 家、1,201 個攤位，軟體區也移出去另辦軟體展[^8]。海外買主此後一路增加，到 2006 年已有 30,275 人[^8]。
+搬進世貿那一年，展覽第一次開放一般民眾買票進場，參展廠商 220 家、攤位 556 個，國外買主來了 1,900 人[^8]。隔年廠商一口氣增加到 471 家、1,201 個攤位，軟體區也移出去另辦軟體展[^8]。海外買主此後大致逐年增加，到 2006 年已有 30,275 人[^8]。
 
-1987 年播出的一集美國公共電視節目《Computer Chronicles》專程到台灣，拜訪了宏碁（當時還叫 Multitech）、神達、全友、大同，也去看了台灣主要的電腦展 Computex[^13]。節目旁白形容展場裡有幾十個小攤位，掛著陌生的產品與牌子，買主想替貨貼上什麼品牌都可以自己挑[^13]。
+1987 年播出的一集美國電視節目《Computer Chronicles》專程到台灣，拜訪了宏碁（當時還叫 Multitech）、神達、全友、大同，也去看了台灣主要的電腦展 Computex[^13]。節目旁白形容展場裡有幾十個小攤位，掛著陌生的產品與牌子，買主想替貨貼上什麼品牌都可以自己挑[^13]。
 
-那幾年台灣冒出的主機板廠長得很快。數位時代整理過旭青的故事：1982 年以資本額 100 萬元、24 名員工起家，轉做 Apple II 與 IBM PC 的相容主機板，1988 年員工超過 700 人，1990 年營業額破 50 億元、主機板出貨超過百萬片，有 12 家分公司[^14]。一家 24 人的小廠，八年後一年出貨超過百萬片主機板。
+那幾年台灣冒出的主機板廠長得很快。數位時代整理過旭青的故事：1982 年以資本額 100 萬元、24 名員工起家，轉做 Apple II 與 IBM PC 的相容主機板，1988 年員工超過 700 人，1990 年營業額破 50 億元、主機板出貨超過百萬片，有 12 家分公司[^14]。一家 24 人的小廠，八年後主機板出貨超過百萬片。
 
 1988 年國外買主已經來到 4,260 人，1989 年攤位開始不夠分，展覽長得比場地快，1990 年乾脆拆成兩館：世貿當國際館，松山留給內銷，那一年 850 家廠商用了 2,139 個攤位，海外買主 6,520 人，參觀人次 13 萬[^8]。1991 年起，COMPUTEX 改成純外銷展，原本的內銷館移到 8 月另辦電腦應用展，攤位改按廠商的外銷實績分配[^8]。
 
-這條規則把每個攤位變成一張成績單。一家廠能在這裡占多大的位置，看的是它把多少貨賣到國外，站在攤位後面的，是要接海外訂單的工廠。1999 年第 19 屆，912 家國內外廠商用了 1,922 個攤位，主辦方說是歷來規模最大，一般民眾要等每天下午 1 點才能買票入場，門票 200 元[^15]。
+這條規則把每個攤位變成一張成績單。一家廠能在這裡占多大的位置，看的是它把多少貨賣到國外，站在攤位後面的，是要接海外訂單的工廠。1999 年第 19 屆，912 家國內外廠商用了 1,922 個攤位，iThome 當時寫這是歷來規模最大，一般民眾要等每天下午 1 點才能買票入場，門票 200 元[^15]。
 
 買主在這個展裡的位置一直被往前排。2002 年起，國內的上下游專業人士也可以在展前申請入場。2003 年 SARS 爆發，展期延到 9 月，那一年仍有 1,228 家廠商參展[^8][^9]。2005 年，展覽的第一天被規劃成「買主日」[^8]。
 
 ![2007 年 COMPUTEX 世貿一館二樓走道，拖著行李箱的參觀者與買主穿梭在一排排小型展位之間](/article-images/technology/computex-twtc-buyers-2007.webp)
 _2007 年 COMPUTEX 第二天，世貿一館的走道上有人拖著行李箱逛攤位。Photo: Rico Shen / Wikimedia Commons, CC BY-SA 3.0._
 
-讓買主找到廠，後來變成外貿協會的一套服務。2008 年，貿協在展期辦了兩天的採購洽談會，帶出約 2 億美元的生意。2009 年擴成三天，讓台灣的中小企業跟潛在買主一對一坐下來談[^16]。南港展覽館一館也在 2008 年啟用，可以容納 2,467 個標準攤位[^7]，展場從此分散在南港與信義兩地。外貿協會的大事記說，南港一館是全台第一座大型專業化展覽館，也是台灣第一座拿到綠建築標章的展覽館[^7]。
+讓買主找到廠，後來變成外貿協會的一套服務。2008 年，貿協在展期辦了兩天的採購洽談會，帶出約 2 億美元的生意。2009 年擴成三天，讓台灣的中小企業跟潛在買主一對一坐下來談[^16]。南港展覽館一館也在 2008 年啟用，可以容納 2,467 個標準攤位[^7]，展場從此分散在南港與信義兩地[^9]。外貿協會的大事記說，南港一館是全台第一座大型專業化展覽館，也是台灣第一座拿到綠建築標章的展覽館[^7]。
 
 > **📝 策展人筆記**
 > 1987 年那集節目拍到的攤位，多半掛著外國觀眾沒聽過的牌子，買主還能自己決定貨上要貼誰的名字。這是 COMPUTEX 從第一天就有的本性：一年裡開出幾天，讓叫不出名字的工廠被找到。三十九年後，黃仁勳身後那面背板列出一長排高科技廠商，用另一種方式把同一件事印在牆上。
@@ -117,16 +116,16 @@ _2008 年 COMPUTEX，台北國際會議中心裡的華碩 Eee PC 展位。Photo:
 
 到了 2015 年，CES 消費電子展首度到上海辦亞洲展，日子就排在 COMPUTEX 開幕前一週。《商業周刊》那年寫，來台北的「外商業者多半只派出副總裁階級應戰」，這些過去至少在台灣待一週的外商高階主管，「停留時間不到去年的一半」，原因是「該談的生意，上禮拜在上海就談好了」。跟上海熱鬧的車聯網話題比起來，緊接著登場的台北電腦展「卻顯得冷清」[^19]。九年後中央社回頭寫這一年，用的詞是「頓時COMPUTEX失去了昔日光彩」[^20]。
 
-外商高層待得短，攤位數卻跟兩年前差不多：那一年 1,702 家廠商用了 5,072 個攤位，國際買主 38,550 人，比前一年多 1.6%[^21]。台灣美國商會的刊物《Taiwan Business TOPICS》算過，這 1,702 家裡大約一千家是台灣的中小企業，記者形容這些廠是做連接線、PC 電源、感測器這類不起眼卻少不了的東西的「unsung heroes」（無名英雄）[^22]。
+外商高層待得短，攤位數卻跟兩年前差不多：那一年 1,702 家廠商用了 5,072 個攤位，國際買主 38,550 人，比前一年多 1.6%[^21]。台灣美國商會的刊物《Taiwan Business TOPICS》算過，這 1,702 家裡大約一千家是台灣的中小企業，記者形容台灣許多科技廠是做連接線、PC 電源、感測器這類不起眼卻少不了的東西的「unsung heroes」（無名英雄）[^22]。
 
 記者在展場訪問了做車用電子的 Acrosser，行銷人員 Eric Chang 說：「This year is very good」（今年很好）。很多人在他們攤位停下來，對產品很有興趣。專做電競零組件與配件的台灣廠 Avexir，行銷人員 Nala Tsai 也說生意「is better than last year」（比去年好）[^22]。
 
 另一家做高速連接器的台灣廠 All Best Electronics，線材賣給台灣和中國的代工廠，最後裝進 Amazon、Google 這些品牌的機器。公司代表 Sebastian Hsieh 說：「The cloud is good for us」（雲端對我們有利）。「People need higher speed, and we provide the cables.」（大家要更快的速度，線由我們來做。）[^22]
 
-PC 那批貨退燒時，最先離開的是外商高層的時間與注意力。攤位後面的廠還在接單，手上的貨已經從桌機零件換成雲端機房要的線材。Hsieh 那句話說得早，十一年後，雲端機房要的整櫃伺服器成了展場的主角[^23]。回溫也比 AI 熱潮早來，2016 年 AMD 選在 COMPUTEX 第一次公開展示全新的 Zen 處理器架構[^24]，同一年參展廠商 1,602 家、攤位 5,009 個，其中 23% 是第一次參展，188 家國外大買主跟國內參展商談了 822 場[^25]。科技媒體愛范兒那年觀察，國際大牌不會提前一天跑去上海的 CES 亞洲展發表新品，華碩、NVIDIA、戴爾、微軟卻願意在 COMPUTEX 期間花錢包下台北幾乎最貴的場地開發表會[^26]。
+PC 那批貨退燒時，最先離開的是外商高層的時間與注意力。攤位後面的廠還在接單，手上的貨已經從桌機零件換成雲端機房要的線材。Hsieh 那句話說得早，十一年後，雲端機房要的整櫃伺服器成了展場的主角[^23]。高層的注意力也比 AI 熱潮更早回來，2016 年 AMD 選在 COMPUTEX 第一次公開展示全新的 Zen 處理器架構[^24]。同一年參展廠商 1,602 家、攤位 5,009 個，其中 23% 是第一次參展，188 家國外大買主跟國內參展商談了 822 場[^25]。科技媒體愛范兒那年觀察，國際大牌不會提前一天跑去上海的 CES 亞洲展發表新品，華碩、NVIDIA、戴爾、微軟卻願意在 COMPUTEX 期間花錢包下台北幾乎最貴的場地開發表會[^26]。
 
 ```tw-bars
-參展廠商家數：1984 到 2013 年長到十二倍，之後停在一千五到一千七百家
+參展廠商家數：1984 到 2013 年長到十二倍，之後在一千五到一千八百家之間
 1984 | 143 家
 1990 | 850 家
 2000 | 1,030 家
@@ -143,9 +142,9 @@ _2015 年 6 月 2 日的南港展覽館展場。外商高層這一年待得短�
 
 1989 年，第九屆 COMPUTEX 已經是亞洲第一、世界第三的電腦展，前面只有德國漢諾威的 CeBIT 和美國拉斯維加斯的 COMDEX[^9]。業界那時有個共同的認知：十一月到 COMDEX Fall 看趨勢，三月到 CeBIT 找應用，六月到 COMPUTEX 買產品[^8]。三個展各管一段，台北管的是貨。
 
-COMDEX 1979 年在拉斯維加斯起家，1996 年巔峰時有 22.5 萬人參觀，最盛時參展商超過兩千三百家[^27]。2000 年 IBM、Apple、Compaq 退出，九一一之後，大廠改在飯店裡開邀請制的套房見客[^27]。2003 年最後一屆剩 500 家廠商、4 萬人。2004 年 6 月，主辦單位 MediaLive 取消了當年的展，用的英文字是 postponement（延期），這個展從此沒有再辦[^27][^28]。
+COMDEX 1979 年在拉斯維加斯起家，1996 年巔峰時有 22.5 萬人參觀，2000 年參展商還有 2,350 家[^27]。2000 年 IBM、Apple、Compaq 退出，九一一之後，大廠改在飯店裡開邀請制的套房見客[^27]。2003 年最後一屆剩 500 家廠商、4 萬人。2004 年 6 月，主辦單位 MediaLive 取消了當年的展，用的英文字是 postponement（延期），拉斯維加斯的 COMDEX 從此沒有再辦[^27][^28]。
 
-CeBIT 1986 年從漢諾威工業展獨立出來，巔峰時一屆有 85 萬人參觀[^29]。2018 年 11 月 28 日，主辦的德國展覽公司 Deutsche Messe 宣布停辦，理由是參展商與參觀人數持續下滑（declining exhibitor and visitor numbers）。Broadband TV News 的報導寫：「This year's event was the last」（今年那一屆就是最後一屆）[^30]。前後一共辦了 32 年[^29]。
+CeBIT 1986 年從漢諾威工業展獨立出來，巔峰時一屆有 85 萬人參觀[^29]。2018 年 11 月 28 日，主辦的德國展覽公司 Deutsche Messe 宣布停辦，理由是參展商與參觀人數持續下滑（declining exhibitor and visitor numbers）。Broadband TV News 的報導寫：「This year's event was the last」（今年那一屆就是最後一屆）[^30]。前後一共辦了 32 年[^30]。
 
 ![德國漢諾威展覽中心戶外廣場，CeBIT 展期間參觀者走在展館之間，遠處是鋼索結構屋頂的展館入口](/article-images/technology/cebit-hannover-2005.webp)
 _漢諾威展覽中心，CeBIT 展期間的戶外廣場，2005 年 3 月攝。這個展在 2018 年宣布停辦。Photo: Florian K / Wikimedia Commons, CC BY-SA 3.0._
@@ -163,19 +162,19 @@ _漢諾威展覽中心，CeBIT 展期間的戶外廣場，2005 年 3 月攝。�
 
 公會副總幹事楊櫻姿在 2026 年開展前對中央社說，輝達以前在 COMPUTEX 的參展方式類似「Intel Inside」，規模不大，只在合作廠商的攤位裡設一個小角落，從來沒有包下整棟場館。就算在 PC 最興盛的年代，英特爾、微軟也很少包場。她也說，現在廠商會要求展區的名稱冠上 AI[^34]。
 
-到了 AI 時代，貨照樣出自夥伴的工廠：資策會產業情報研究所 2024 年 1 月的說法是，台灣「AI伺服器的生產組裝代工更已佔全球九成」[^35]。2026 年 COMPUTEX 前夕，鴻海、廣達、緯創這些代工廠在展區擺出 Vera Rubin NVL72 這類整櫃伺服器平台，也大秀機器人[^6]。專欄作家 Tim Culpan 在 6 月 1 日的專欄副標寫：「Tech execs aren't joining the parade for the glam. They're in Taipei to impress partners and curry favor with those who determine their fate.」（科技業高層來湊這場熱鬧，圖的不是排場。他們來台北，要討好夥伴、巴結那些決定他們命運的人。）[^36]
+到了 AI 時代，貨照樣出自夥伴的工廠：資策會產業情報研究所 2024 年 1 月的說法是，台灣「AI伺服器的生產組裝代工更已佔全球九成」[^35]。2026 年 COMPUTEX 前夕，鴻海、廣達、緯創這些代工廠預告要在展區展示 Vera Rubin NVL72 這類新一代伺服器平台，也要大秀機器人[^6]。專欄作家 Tim Culpan 在 6 月 1 日的專欄副標寫：「Tech execs aren't joining the parade for the glam. They're in Taipei to impress partners and curry favor with those who determine their fate.」（科技業高層來湊這場熱鬧，圖的不是排場。他們來台北，要討好夥伴、巴結那些決定他們命運的人。）[^36]
 
-輝達官方部落格記下的 GTC Taipei 演講，也把重心放在供應鏈上。黃仁勳在台上說，為 Vera Rubin 打造的供應鏈是上一代 Grace Blackwell 的兩倍大，輝達的生態系一路往上游延伸到台灣的供應鏈，「where it all begins」（一切從這裡開始）[^37]。那天的開場影片，打出的字是「台北就是這一切的起點」[^5]。
+輝達官方部落格記下的 GTC Taipei 演講，也把重心放在供應鏈上。黃仁勳在台上說，為 Vera Rubin 打造的供應鏈是上一代 Grace Blackwell 的兩倍大，輝達的生態系一路往上游延伸到台灣的供應鏈，「where it all begins」（一切從這裡開始）[^37]。經濟日報記下那天的開場影片，用的句子是「台北就是這一切的起點」[^5]。
 
 ![2026 年 COMPUTEX 和碩展區，貴賓在 NVIDIA Vera Rubin NVL72 伺服器機櫃前聽取介紹](/article-images/technology/computex-vera-rubin-rack-2026.webp)
 _2026 年 COMPUTEX 和碩展區裡的 Vera Rubin NVL72 伺服器機櫃，也就是 6 月 1 日講台上說已全面量產的那一代。Photo: Taiwan Presidential Office / Wikimedia Commons, CC BY 4.0._
 
-2026 年講台那一邊也排得更滿，COMPUTEX 有四場 CEO 主題演講，主講的是高通的 Cristiano Amon、英特爾的陳立武、Marvell 的 Matt Murphy 和恩智浦執行長[^38]。外貿協會算過，四場主題演講加上論壇近 30 位講者，背後企業的市值合計 10 兆美元[^39]。官方的開幕主題演講，是 Amon 在 6 月 1 日下午於南港展覽館 2 館 7 樓那一場[^40]。英特爾的新聞稿說，陳立武在主題演講裡主張，運算必須跨出單一插槽、在機櫃的尺度上重新發明（beyond the socket to rackscale）[^41]。AMD 執行長蘇姿丰這一屆沒有主題演講，她 5 月 20 日就到了台灣，隔天宣布在台灣產業體系投資超過 100 億美元[^42]。
+2026 年講台那一邊也排得更滿，COMPUTEX 有四場 CEO 主題演講，主講的是高通的 Cristiano Amon、英特爾的陳立武、Marvell 的 Matt Murphy 和恩智浦執行長[^38]。外貿協會算過，四場主題演講加上論壇近 30 位講者，背後企業的市值合計 10 兆美元[^39]。官方的開幕主題演講，是 Amon 在 6 月 1 日下午於南港展覽館 2 館 7 樓那一場[^40]。英特爾的新聞稿說，陳立武在主題演講裡主張，運算必須跨出單一插槽、在機櫃的尺度上重新發明（beyond the socket to rackscale）[^41]。AMD 執行長蘇姿丰不在這一屆的主題演講名單裡[^38]，她 5 月 20 日就到了台灣，隔天宣布在台灣產業體系投資超過 100 億美元[^42]。
 
 攤位後面那群廠的財報倒是很安靜，緯創 2025 年第四季毛利率 5.62%，廣達同季 6.33%[^43]。
 
 > **📝 策展人筆記**
-> 十兆美元是講台上那些公司的市值，五、六趴是攤位後面那些廠的毛利率。兩個數字出現在同一個禮拜、同一座城。展場的熱度量到的，是世界多想要這批貨，量不到誰賺得多。執行長們回來找的夥伴，多半是這樣一群在薄利裡把機櫃組出來的廠。
+> 十兆美元是講台上那些公司的市值，五、六趴是攤位後面那些廠的毛利率。兩個數字出現在同一年、同一座城。展場的熱度量到的，是世界多想要這批貨，量不到誰賺得多。執行長們回來找的夥伴，多半是這樣一群在薄利裡把機櫃組出來的廠。
 
 ## 上銀把滾珠螺桿搬進世貿一館
 
@@ -194,7 +193,7 @@ _2010 年的世貿一館。2026 年 COMPUTEX 回到這座老館，在這裡設�
 
 1981 年那群會員做的是 PC 和主機板[^8]，2026 年走進世貿一館的，多了做感測器、馬達、減速機和滾珠螺桿的廠[^45]。攤位上的貨換了好幾輪，從相容機、主機板到伺服器機櫃，再到機器人的關節，攤位後面站的，一直是把貨做出來的台灣廠。
 
-同一屆，前面那幾家伺服器代工廠的展區也擺出了機器人[^6]。主辦方事後剪的官方回顧影片，片名就叫〈Robots Take Over〉。
+同一屆，前面那幾家伺服器代工廠也預告要在展區秀機器人[^6]。主辦方事後剪的官方回顧影片，片名就叫〈Robots Take Over〉。
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
   <iframe src="https://www.youtube.com/embed/iL2EJLJu5iw" title="Robots Take Over | COMPUTEX 2026" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -219,7 +218,7 @@ _COMPUTEX TAIPEI 官方頻道：InnoVEX 2026 精華。2016 年開辦的新創展
 ```tw-stat
 2026 年 COMPUTEX：雙展區的第一年
 1,500 家 | 參展廠商 | 展前數，來自 33 國
-6,000 個 | 攤位 | 分布在四個展館
+6,000 個 | 攤位 | 分布在南港、世貿與國際會議中心四處場地
 111,312 位 | 國內外買主 | 來自 152 個國家／地區
 來源：經濟日報 2026-05、工商時報 2026-06-05（外貿協會閉幕統計）
 ```
@@ -235,7 +234,7 @@ _COMPUTEX TAIPEI 官方頻道：InnoVEX 2026 精華。2016 年開辦的新創展
 ![2026 年 COMPUTEX 南港展覽館華碩大型展區，頂棚懸掛 ASUS 標誌，媒體與人群擠在展區前](/article-images/technology/computex-asus-booth-2026.webp)
 _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential Office / Wikimedia Commons, CC BY 4.0._
 
-老玩家那一邊的失落，Tom's Hardware 顯示卡分析師 Jeffrey Kampman 開展前一天就寫下了：在一個「nobody is launching truly new graphics cards」（沒有人發表真正全新顯示卡）的年頭，他這一週的重心會是資料中心產品、整合顯示晶片和各式 AI 加速器[^1]。同一週，Tom's Hardware 從顯示卡廠商那裡聽到，AMD 的下一代遊戲顯示卡要到 2027 年下半年才會出[^55]。IDC 更早就預估，記憶體短缺會讓 2026 年的 PC 均價最多上漲 8%[^56]。
+老玩家那一邊的失落，Tom's Hardware 顯示卡分析師 Jeffrey Kampman 開展前一天就寫下了：在一個「nobody is launching truly new graphics cards」（沒有人發表真正全新顯示卡）的年頭，他這一週的重心會是資料中心產品、整合顯示晶片和各式 AI 加速器[^1]。荷蘭科技媒體 Tweakers 在展場問了幾家顯示卡板卡廠，Tom's Hardware 轉述他們的說法：AMD 的下一代遊戲顯示卡大約要到 2027 年下半年才會出[^55]。IDC 更早就預估，記憶體短缺最嚴重的情況下，2026 年的 PC 均價最多會漲 8%[^56]。
 
 展期最後一天他又寫：「It’s getting harder and harder to find examples of earnest whimsy among booth after sprawling booth of Vera Rubin NVL72 racks and their supporting infrastructure.」（在一個接一個擺滿 Vera Rubin NVL72 機櫃的大攤位之間，越來越難找到認真好玩的東西。）他跟技嘉的員工聊起，從他上次來 COMPUTEX 到現在將近十年，這個展和整個產業變了多少[^23]。PC Gamer 的標題則說，這屆展覽讓人看清 PC 電競硬體已經跨出了遊戲的範圍[^57]。攤位上的貨換成機櫃，買主找到要的東西，逛展的玩家少了驚喜，兩種感受都是真的。
 
@@ -271,7 +270,7 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 ## 參考資料
 
-[^1]: [Tom's Hardware Unfiltered: Computex 2026, Day 0](https://www.tomshardware.com/tech-industry/toms-hardware-unfiltered-computex-2026-day-0-peek-behind-the-curtain-to-see-how-were-covering-the-biggest-trade-show-of-the-year) — Tom's Hardware 編輯群 2026 年 6 月 1 日的現場日記，記下黃仁勳 GTC Taipei 主題演講在當天上午 11 點，以及顯示卡分析師 Jeffrey Kampman 預告這一週沒有新顯示卡、重心在資料中心產品。
+[^1]: [Tom's Hardware Unfiltered: Computex 2026, Day 0](https://www.tomshardware.com/tech-industry/toms-hardware-unfiltered-computex-2026-day-0-peek-behind-the-curtain-to-see-how-were-covering-the-biggest-trade-show-of-the-year) — Tom's Hardware 編輯群 2026 年 6 月 1 日的現場日記，記下黃仁勳當天上午 11 點的主題演講，以及顯示卡分析師 Jeffrey Kampman 預告這一週沒有新顯示卡、重心在資料中心產品。
 
 [^2]: [經濟日報：COMPUTEX 2026 展前報導](https://money.udn.com/money/story/5612/9525595) — 2026 年 5 月展前稿，列出展期 6 月 2 日至 5 日、四個展館、33 國 1,500 家廠商 6,000 個攤位，以及 NVIDIA GTC Taipei 於 6 月 1 日至 4 日同期在台北舉行。
 
@@ -287,7 +286,7 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 [^8]: [政治大學論文：COMPUTEX Taipei 個案研究（901808.pdf）](https://ah.lib.nccu.edu.tw/bitstream/140.119/34346/8/901808.pdf) — 以台北國際電腦展為個案的政治大學論文，收錄台北市電腦公會副總幹事張笠的訪談逐字，以及引自公會會訊的歷屆發展表（1981 至 2006 年的展期、廠商數、攤位數、買主數與制度轉折）。
 
-[^9]: [維基百科：台北國際電腦展覽會](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E9%9B%BB%E8%85%A6%E5%B1%95%E8%A6%BD%E6%9C%83) — 整理 COMPUTEX 沿革：1981 年首屆在松山機場旁外貿協會展覽館、1982 年第二屆 40 家廠商、1989 年第九屆為亞洲第一世界第三，以及施振榮 1976 年創立宏碁等背景。
+[^9]: [維基百科：台北國際電腦展覽會](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E9%9B%BB%E8%85%A6%E5%B1%95%E8%A6%BD%E6%9C%83) — 整理 COMPUTEX 沿革：1981 年首屆在松山機場旁外貿協會展覽館、1982 年第二屆 40 家廠商、1989 年第九屆為亞洲第一世界第三，以及世貿一館與南港展館的場館沿革。
 
 [^10]: [台北市電腦公會：本會簡介](https://www.tca.org.tw/about_tca_txt.php) — 公會官網自我介紹，寫明 1974 年由 15 家會員立會，現有 3,100 餘家企業會員，在台雇用員工逾 74 萬人，產值佔台灣資通訊產業 85% 以上。
 
@@ -333,9 +332,9 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 [^31]: [中央社：專訪台北市電腦公會理事長彭双浪](https://www.cna.com.tw/news/afe/202404210028.aspx) — 2024 年 4 月 21 日獨家專訪，彭双浪談疫情期間公會約七成收入來自會展、COMPUTEX 改線上，並預告 2024 年各國 AI 大咖都會來台。
 
-[^32]: [NVIDIA Blog: COMPUTEX keynote on generative AI](https://blogs.nvidia.com/blog/computex-keynote-generative-ai/) — 輝達官方部落格記錄 2023 年 5 月 29 日黃仁勳在 COMPUTEX 疫情後首場實體主題演講，引述他在台上說「We're back」。
+[^32]: [NVIDIA Blog: COMPUTEX keynote on generative AI](https://blogs.nvidia.com/blog/computex-keynote-generative-ai/) — 輝達官方部落格記錄 2023 年 5 月底黃仁勳在 COMPUTEX 疫情後首場實體主題演講，引述他在台上說「We're back」。
 
-[^33]: [經濟日報：黃仁勳台大演講](https://money.udn.com/money/story/5612/8009818) — 2024 年 6 月 2 日報導黃仁勳在台大的演講，記下他形容台灣是無名的英雄、世界的支柱的段落。
+[^33]: [經濟日報：黃仁勳台大演講](https://money.udn.com/money/story/5612/8009818) — 2024 年 6 月報導黃仁勳 6 月 2 日在台大的演講，記下他形容台灣是無名的英雄、世界的支柱的段落。
 
 [^34]: [聯合新聞網（中央社稿）：COMPUTEX 變身 AI 武林大會](https://udn.com/news/story/7240/9420451) — 2026 年展前專訪台北市電腦公會副總幹事楊櫻姿，轉述展位缺口五、六百個、研華隔 12 年回歸、三星顯示首度獨立參展，以及輝達早年只在合作廠商攤位設一個小角落。
 
@@ -347,13 +346,13 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 [^38]: [工商時報：COMPUTEX 2026 展前總覽](https://www.ctee.com.tw/news/20260531700013-430105) — 2026 年 5 月 31 日報導，列出四場 CEO 主題演講講者、預期國際買主可望達 4 萬人，以及睽違七年再度使用世貿一館規劃 AI、機器人專館。
 
-[^39]: [今周刊：COMPUTEX 2026 講者市值十兆美元](https://www.businesstoday.com.tw/article/category/183009/post/202605260033/) — 2026 年 5 月 26 日報導，說明「企業市值 10 兆美元」是外貿協會以四場 CEO 主題演講加論壇近 30 位講者計算，不含輝達自辦的 GTC Taipei。
+[^39]: [今周刊：COMPUTEX 2026 講者市值十兆美元](https://www.businesstoday.com.tw/article/category/183009/post/202605260033/) — 2026 年 5 月 26 日報導，說明「企業市值 10 兆美元」是外貿協會以四場 CEO 主題演講加論壇近 30 位講者計算。
 
 [^40]: [自由時報：高通 Amon 擔任 COMPUTEX 2026 開幕主題演講](https://ec.ltn.com.tw/article/breakingnews/5373035) — 報導高通執行長 Cristiano Amon 的主題演講於 6 月 1 日下午在南港展覽館 2 館 7 樓登場。
 
 [^41]: [Intel Newsroom: Computex 2026 — An Intelligent World Built on Silicon](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/computex-2026-an-intelligent-world-built-on-silicon.html) — 英特爾官方新聞稿，轉述陳立武在 COMPUTEX 2026 主題演講主張運算必須「beyond the socket to rackscale」重新發明（新聞稿轉述，非完整講稿）。
 
-[^42]: [自由時報：蘇姿丰宣布在台投資逾 100 億美元](https://ec.ltn.com.tw/article/breakingnews/5444818) — 2026 年 5 月報導，AMD 執行長蘇姿丰 5 月 20 日來台、21 日宣布在台灣產業體系投資超過 100 億美元，2026 年沒有 COMPUTEX 主題演講。
+[^42]: [自由時報：蘇姿丰宣布在台投資逾 100 億美元](https://ec.ltn.com.tw/article/breakingnews/5444818) — 2026 年 5 月報導，AMD 執行長蘇姿丰 5 月 20 日來台、21 日宣布在台灣產業體系投資超過 100 億美元。
 
 [^43]: [工商時報：代工廠第四季毛利率](https://www.ctee.com.tw/news/20260316700466-430502) — 2026 年 3 月 16 日報導，緯創 2025 年第四季毛利率 5.62%（前季 7.39%），廣達同季 6.33%，反映 AI 伺服器代工的薄利結構。
 
@@ -373,16 +372,18 @@ _2026 年 COMPUTEX 南港展覽館的華碩展區。Photo: Taiwan Presidential O
 
 [^51]: [工商時報：COMPUTEX 2026 閉幕](https://www.ctee.com.tw/news/20260605701696-430503) — 2026 年 6 月 5 日報導，引外貿協會統計展期吸引 152 個國家／地區、11 萬 1,312 位國內外買主，較前一年成長 28.67%，InnoVEX 參展新創突破 500 家、來自 23 國。
 
-[^52]: [聯合新聞網：好食好事加速器首度參展 InnoVEX 2026](https://udn.com/news/story/7241/9537849) — 新聞稿報導好食好事加速器首度參展 InnoVEX，在南港展覽館 2 館打造「HAOSHi Foodture Hub｜好食好事未來食農創新館」。
+[^52]: [聯合新聞網：好食好事加速器首度參展 InnoVEX 2026](https://udn.com/news/story/7241/9537849) — 聯合新聞網報導好食好事加速器首度參展 InnoVEX，在南港展覽館 2 館打造「HAOSHi Foodture Hub｜好食好事未來食農創新館」。
 
 [^53]: [工商時報：COMPUTEX 2026 首日人潮](https://www.ctee.com.tw/news/20260602701447-430503) — 2026 年 6 月 2 日開展首日報導，記下首日有 6 萬人預約參觀、創下新高，南港與世貿兩區同步登場。
 
 [^54]: [Focus Taiwan: Computex 2025 wraps up](https://focustaiwan.tw/sci-tech/202505230024) — 中央社英文新聞網 2025 年 5 月 23 日報導，引外貿協會統計 2025 年 COMPUTEX 吸引來自 152 國的 86,521 位買主。
 
-[^55]: [Tom's Hardware：板卡廠稱 AMD 下一代遊戲顯示卡 2027 下半年推出](https://www.tomshardware.com/pc-components/gpus/amds-rdna-5-gaming-gpus-are-coming-late-next-year-according-to-aibs-at-computex-manufacturers-expect-new-team-red-cards-in-the-second-half-of-2027-alongside-nvidia) — COMPUTEX 2026 期間報導，顯示卡板卡廠表示 AMD 下一代遊戲顯示卡預計 2027 年下半年才推出，與輝達新卡的時程相近。
+[^55]: [Tom's Hardware：板卡廠稱 AMD 下一代遊戲顯示卡 2027 下半年推出](https://www.tomshardware.com/pc-components/gpus/amds-rdna-5-gaming-gpus-are-coming-late-next-year-according-to-aibs-at-computex-manufacturers-expect-new-team-red-cards-in-the-second-half-of-2027-alongside-nvidia) — 2026 年 6 月 7 日報導，轉述荷蘭媒體 Tweakers 在 COMPUTEX 展場訪問顯示卡板卡廠的說法，板卡廠表示 AMD 下一代遊戲顯示卡預計 2027 年下半年才推出，與輝達新卡的時程相近。
 
 [^56]: [Tom's Hardware: IDC expects average PC prices to jump by up to 8 percent in 2026](https://www.tomshardware.com/tech-industry/idc-expects-average-pc-prices-to-jump-by-up-to-8-percent-in-2026-due-to-crushing-memory-shortages-some-vendors-already-selling-pre-builts-without-ram) — 2025 年 12 月報導，引 IDC 預估記憶體短缺將使 2026 年 PC 平均售價最多上漲 8%。
 
 [^57]: [PC Gamer: Computex 2026 has really highlighted the fact that PC gaming tech isn't all about gaming anymore](https://www.pcgamer.com/hardware/computex-2026-has-really-highlighted-the-fact-that-pc-gaming-tech-isnt-all-about-gaming-anymore/) — PC Gamer 2026 年展會評論，標題指出 PC 電競硬體已經跨出遊戲的範圍。
 
 [^58]: [中央社訊息平台：COMPUTEX 2027 招商新聞稿](https://www.cna.com.tw/postwrite/chi/444817) — 外貿協會與台北市電腦公會 2026 年 9 月 21 日發布，宣布 COMPUTEX 2027 將於 6 月 1 日至 4 日在南港展覽館 1、2 館、世貿一館與台北國際會議中心舉行，並以「海內外專業人士」稱 2026 年的 111,312 位到場者。
+
+[^59]: [維基百科：宏碁](https://zh.wikipedia.org/zh-tw/%E5%AE%8F%E7%A2%81) — 宏碁公司條目，記載宏碁 1976 年 8 月 1 日成立、創辦人為施振榮，以及公司在台灣個人電腦產業中的發展沿革與現任經營團隊。
