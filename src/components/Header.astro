@@ -526,12 +526,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           {t('nav.resources')}
                         </a>
                         <div class="dropdown-divider" />
-                        <a href={navHref('/tools')} class="dropdown-item">
-                          {t('nav.tools')}
-                        </a>
-                        <a href={navHref('/mcp')} class="dropdown-item">
-                          🔌 {t('nav.mcp')}
-                        </a>
+                        {/* 子項目跟手機選單讀同一張 mobileSubLinks['/resources']，加項目只改一處
+                            （2026-12-02：嵌入中心加進清單後，桌面版因為這裡手寫而漏掉） */}
+                        {mobileSubLinks['/resources'].map((sub) => (
+                          <a href={sub.href} class="dropdown-item">
+                            {sub.label}
+                          </a>
+                        ))}
                       </div>
                     </div>
                   </Fragment>
