@@ -1,6 +1,6 @@
 ---
 title: 'COMPUTEX：三大國際電腦展收了兩個，剩下的那個長在台北'
-description: '2026 年 6 月，黃仁勳站上台北的舞台說「回到家真好」，背板上印的是肉粽和豬腳。同一個禮拜，三位執行長在這裡接力開講，台中的上銀首度跨界把減速機接上人形機器人的關節。德國 CeBIT、美國 COMDEX 都收攤了，這個 45 歲的台北電腦展卻越辦越大，因為它長在全世界近九成 AI 伺服器真正被組裝出來的島上。'
+description: '2026 年 6 月，黃仁勳站上台北的舞台說回到家真好，背板上印著肉粽和豬腳的店名。同一個禮拜，三位執行長在這裡接力開講，台中的上銀首度跨界參展，把減速機和人形機器人的關節模組帶進電腦展。德國 CeBIT、美國 COMDEX 都收攤了，這個 45 歲的台北電腦展卻越辦越大，因為它長在資策會估計組裝了全球九成 AI 伺服器的島上。'
 date: 2026-06-01
 category: 'Technology'
 tags:
@@ -50,19 +50,19 @@ curationReason: unverified
 
 # COMPUTEX：三大國際電腦展收了兩個，剩下的那個長在台北
 
-> **30 秒概覽：** COMPUTEX 台北國際電腦展今年 45 歲。它從 1981 年松山機場旁一場給中小企業看的出口商展，長成全球 AI 巨頭每年五月底六月初必到的舞台。同期的兩大對手，德國漢諾威 CeBIT 和美國拉斯維加斯 COMDEX，都收攤了。2026 年的主題叫「AI Together」，黃仁勳站上台北的舞台，第一句話是「回到家真好」。那個禮拜，NVIDIA、Qualcomm、Intel 三家 CEO 接力開講，台中的上銀首度跨界把減速機接上人形機器人的關節。45 年從賣電容到賣關節，這座島只在做同一件事，就是把先進國家外包出去的「製造」做到全世界繞不過去。
+> **30 秒概覽：** COMPUTEX 台北國際電腦展今年 45 歲。它從 1981 年松山機場旁一場給中小企業看的出口商展，長成全球 AI 巨頭每年五月底六月初必到的舞台。同期的兩大對手，德國漢諾威 CeBIT 和美國拉斯維加斯 COMDEX，都收攤了。2026 年的主題叫「AI Together」，黃仁勳站上台北的舞台，開場就說回到家真好。那個禮拜，NVIDIA、Qualcomm、Intel 三家 CEO 接力開講，台中的上銀首度跨界參展，把減速機和人形機器人的關節模組帶進電腦展。45 年從賣電容到賣關節，這座島只在做同一件事，就是把先進國家外包出去的「製造」做到全世界繞不過去。
 
 ## 回到家真好
 
-2026 年 6 月 1 日上午，台北。黃仁勳站上 GTC Taipei 的舞台，開口第一句話是「It is great to be back home」[^1][^24]。
+2026 年 6 月 1 日上午，台北。黃仁勳站上 GTC Taipei 的舞台，開口先說「歡迎參加 GTC 台灣大會」，接著是「回到家感覺真好」，還說他把爸媽也帶回家了，人就坐在台下[^1][^25]。
 
-他背後那塊偌大的簡報背板上，列的是王記府城肉粽、富霸王豬腳這些台灣小吃的店名，沒有任何一行晶片型號[^1]。一個九歲就移居美國、後來在加州創辦全球市值最高公司的台南囝仔[^2]，回到台北，把這裡叫做「家」，叫做「這一切的起點」[^1]。
+他背後那塊偌大的簡報背板上，除了高科技合作夥伴，還列著王記府城肉粽、富霸王豬腳這些台灣餐飲店的店名[^1]。一個在台南度過童年、九歲就移居美國、後來在加州創辦輝達的台灣囝仔[^2]，回到台北，把這裡叫做家，說 NVIDIA 的生態系一路延伸到在台灣的所有供應鏈，「這是一切的起點」[^25]。
 
-那場演講他端出了代號 Vera Rubin 的新一代運算晶片，宣布「已全面投產」，又秀出一顆叫 N1X 的晶片，形容它是「世界最驚人晶片」。他談「有用的 AI 已來臨」，談「代理 AI 來臨」（agentic AI has arrived）[^1][^25]。他講了一句後來被反覆引用的話：「AI agents will be the largest users of computing.」AI 代理會是運算的最大用戶[^24]。但讓全場記得最牢的，可能還是那塊放了肉粽和豬腳的背板。
+那場演講他端出了代號 Vera Rubin 的新一代運算平台，宣布「Vera Rubin 已全面量產」，又秀出一顆跟聯發科合作的 N1X 晶片，說它是「全世界有史以來打造最驚人的晶片」[^25]。他說「代理 AI 已經到來，實用的 AI 已經到來」[^25]。但讓全場記得最牢的，可能還是那塊放了肉粽和豬腳的背板。
 
-他站的這個展，叫 COMPUTEX，台北國際電腦展。今年 45 歲。而那個禮拜湧進台北的不只他一個。同一天上午稍早，高通的 Cristiano Amon 在南港展覽館二館開幕演講，把今年定為「Year of Agents」，宣布資料中心新品牌 Dragonfly[^26]。再隔幾個小時，剛接 Intel CEO 三個月的陳立武，第一次以英特爾掌門人身份站上 COMPUTEX，開口談「x86 has powered data centers for more than five decades」（x86 已經支撐資料中心超過五十年）[^27]。三家公司，三場 keynote，市值合計逾十兆美元[^3]。
+那個禮拜在台北登場的這個展，叫 COMPUTEX，台北國際電腦展。今年 45 歲。而那個禮拜湧進台北的不只他一個。同一天下午，高通的 Cristiano Amon 在南港展覽館二館發表 COMPUTEX 開幕主題演講[^65][^66]，把今年定為「the year of agents」，宣布資料中心新品牌 Dragonfly[^26]。同一個禮拜，英特爾執行長陳立武也站上 COMPUTEX 主題演講台，談運算要從單一處理器插槽一路重新設計到整座機櫃，才接得住代理 AI 的工作量[^27]。COMPUTEX 官方排出的四場 CEO 主題演講（高通、英特爾、Marvell、恩智浦）[^17]，加上論壇近 30 位講者，所屬企業市值合計約十兆美元[^3][^14]。
 
-AMD 的蘇姿丰今年沒有 keynote，連續第二年缺席這個位置。但她在 5 月底訪台五天，宣布在台灣加碼一百億美元的投資計畫[^28]。
+AMD 的蘇姿丰今年沒有 COMPUTEX 主題演講[^3]。但她 5 月 20 日就來台，隔天宣布在台灣產業體系投資超過一百億美元[^28]。
 
 > **📝 策展人筆記**
 > 一個值得停下來想的問題：全世界市值最高的幾家科技公司，為什麼選在台北、選在一個 1981 年從松山機場旁起家的電腦展，公布它們最關鍵的產品？通行的解釋是「黃仁勳旋風」，一個台裔明星 CEO 把全球目光帶來台灣。但這個解釋把因果搞反了。黃仁勳回到的，是一個本來就無法繞過的地方。要看懂這件事，得從 45 年前那場沒人看好的小展覽說起。
@@ -80,25 +80,25 @@ AMD 的蘇姿丰今年沒有 keynote，連續第二年缺席這個位置。但�
 ![施振榮在 2014 年台北資訊月活動上接受多家媒體聯訪，身穿深色西裝，面前圍著一排麥克風與攝影機，背景是資訊月的展場](/article-images/technology/stan-shih-taipei-it-month-2014.webp)
 _宏碁創辦人施振榮。1984 年他把「台北市電腦展」正名為 COMPUTEX TAIPEI，替這個展掛上面向世界的招牌；圖為 2014 年他在台北資訊月受訪。Photo: Tony Tseng, 2014-12-05. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stan_Shih_at_Taipei_IT_Month_20141205a.jpg)._
 
-1984 年是個轉捩點。據維基百科與多家報導，當時的台北市電腦商業同業公會理事長施振榮（也就是後來宏碁的創辦人）拍板把這個展的英文名字正名為「COMPUTEX TAIPEI」[^4][^5]。一個本土工程師的命名動作，替這場原本只給台灣廠商看的展覽，掛上了一塊面向世界的招牌。
+1984 年是個轉捩點。據維基百科與多家報導，當時的台北市電腦商業同業公會理事長施振榮（宏碁的創辦人）拍板把這個展的英文名字正名為「COMPUTEX TAIPEI」[^4][^5]。一個本土工程師的命名動作，替這場原本只給台灣廠商看的展覽，掛上了一塊面向世界的招牌。
 
 隔年，1985 年第五屆起，半官方的中華民國對外貿易發展協會（外貿協會，TAITRA）加入主辦，中文名也跟著改成「台北國際電腦展」[^4]。從此它有了兩個引擎：一個是懂產業、貼著廠商需求的民間公會，一個是有資源、能把展覽推向國際的貿易推廣機構。兩個引擎一起轉，展覽開始往上爬。
 
 到了 1989 年，業界普遍認為它已經是亞洲規模最大的電腦展，世界排名僅次於德國漢諾威的 CeBIT 和美國的 COMDEX[^4]。那是台灣 PC 代工的黃金年代，華碩、技嘉、微星這些日後的全球品牌，都是從這個展的攤位走出去的。
 
 > **💡 你知道嗎**
-> COMPUTEX 的場館是一塊一塊「長」出來的。1981 年松山機場旁起家，1986 年固定在信義路的世貿一館，2003 年因 SARS 延期到 9 月、首度納入世貿三館，2004 年四館同開，2008 年起把南港展覽館一館（總投資約 1.1 億美元）也納進來[^4][^29]。它像一棵陸續增生枝幹的樹，沒換過盆。2026 年又「重返世貿一館」首設 AI 機器人專區，雙展區同開[^14]。
+> COMPUTEX 的場館是一塊一塊「長」出來的。1981 年松山機場旁起家，1986 年固定在信義路的世貿一館，2003 年因 SARS 延期到 9 月、首度納入世貿三館，形成四館同時展出，2008 年起把南港展覽館一館（總投資約 1.1 億美元）也納進來[^4][^29]。它像一棵陸續增生枝幹的樹，沒換過盆。2026 年又「重返世貿一館」首設 AI 機器人專區，雙展區同開[^14][^23]。
 
 ## 三大電腦展，死了兩個
 
 進入兩千年，世界三大電腦展的天平開始傾斜。
 
-先倒下的是美國的 COMDEX。它 1979 年在拉斯維加斯起家，1996 年攀上巔峰：22.5 萬名訪客、2,337 家參展商[^30]。但網路泡沫破裂、九一一之後，IBM、Apple、Compaq 這些大廠陸續改辦私下邀請制的發表會，原本要靠這個展接觸經銷商的需求端整個瓦解。2003 年那一屆只剩 500 家參展商、4 萬名訪客，自巔峰崩了八成[^30][^31]。隔年六月主辦方 MediaLive 公告「延期」，這個展從此再也沒有開過[^32]。
+先倒下的是美國的 COMDEX。它 1979 年在拉斯維加斯起家，巔峰時期吸引 22.5 萬名訪客（1996 年）、2,337 家參展商[^30][^31]。但 IBM、Apple、Compaq 這些大廠從 2000 年起陸續退出、改辦自家發表會，接著網路泡沫破裂、九一一，許多廠商不再租展位，改在附近飯店開私人套房見客，原本要靠這個展接觸經銷商的需求端整個瓦解[^30][^32]。2003 年那一屆只剩 500 家參展商、4 萬名訪客，自巔峰崩了八成[^30][^31]。隔年六月主辦方 MediaLive 公告「延期」，這個展從此再也沒有開過[^32]。
 
 ![德國漢諾威 CeBIT 2005 展場內人潮洶湧，寬闊的展館走道兩側排滿各家資訊廠商的攤位，天花板挑高、看板林立，呈現當年世界第一大電腦展的規模](/article-images/technology/cebit-hannover-2005.webp)
 _德國漢諾威 CeBIT 2005 年的展場。網路泡沫全盛期，它一度衝到 85 萬參觀人次，是不折不扣的世界第一；2018 年它宣布走入歷史。Photo: Florian K, 2005-03-16. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cebit_Hannover_2004.JPG)._
 
-CeBIT 的死法慢一點，但結局相同。它 1986 年從漢諾威工業展（Hannover Messe）分割出來獨立辦展，曾經是世界第一[^33]。32 年後的 2018 年 11 月 28 日，主辦方 Deutsche Messe 公告：「due to declining visitor and exhibitioner attendance, CeBIT would be canceled for the foreseeable future」（因參觀者與參展商人數持續下滑，CeBIT 無限期取消）[^7][^34]。
+CeBIT 的死法慢一點，但結局相同。它 1986 年從漢諾威工業展（Hannover Messe）分割出來獨立辦展，曾經是世界第一[^33]。32 年後的 2018 年 11 月 28 日，主辦方 Deutsche Messe 宣布停辦，理由是參觀與參展人數逐年下滑，2018 年那一屆就是最後一屆[^7][^34]。
 
 兩場展，死因不一樣，結構性的位置卻一致：兩個都是「需求端」的展。COMDEX 賣給美國的買家、媒體、經銷商。CeBIT 賣給歐洲。當半導體與 PC 的製造重心一寸一寸遷往亞洲，歐洲的買家飛漢諾威不如直接飛台北，美國的記者寫產品發表會也不必擠到拉斯維加斯，需求端的展先空了下來。
 
@@ -108,36 +108,36 @@ COMPUTEX 沒死，因為它長在供給端。台北這座城市背後有 1500 �
 
 ## 2016 那場「Your Moment of Zen」
 
-回頭看，COMPUTEX 從來不是一條筆直向上的線。2012 年全球 PC 出貨量首次年減，智慧型手機把消費端的注意力整碗端走[^35]。Intel 的 14 奈米 Broadwell 製程從原訂的 2014 年第二季拖到第四季才出貨，「Tick-Tock」節奏從此被改成三年週期[^36][^37]。那幾年的 COMPUTEX 攤位上瀰漫一股「PC 已死」的陰影。
+回頭看，COMPUTEX 從來不是一條筆直向上的線。2012 年全球 PC 出貨量年減 3.2%，平板與智慧型手機把消費端的注意力整碗端走[^61]。Intel 的 14 奈米 Broadwell 也傳出部分行動版處理器延到 2014 年第四季[^35][^36]，2016 年 3 月 Intel 在年報裡把「Tick-Tock」節奏改成製程、架構、優化三步走[^37]。那幾年的 COMPUTEX 攤位上瀰漫一股「PC 已死」的陰影。
 
-而 PC 寒冬最深的那一年，2016 年 6 月 1 日的星期三上午，AMD 的執行長蘇姿丰走上 COMPUTEX 主舞台。
+而 PC 寒冬最深的那一年，2016 年 6 月 1 日的星期三上午，AMD 的執行長蘇姿丰在 COMPUTEX 期間的 AMD 記者會上走上舞台[^38][^40]。
 
 她不是來救火的。她是來換引擎的。
 
-她在舞台上掀出一塊 8 核心的處理器，代號 Summit Ridge，要做給桌上型電腦用，架構叫 Zen。然後她講了那句後來在 PC 玩家圈被當成轉骨宣言的話：「Zen is delivering 40 percent more IPC than our previous processor.」Zen 的單位週期執行指令數，比上一代多 40%[^38]。她接著補一句：「Zen is a from scratch architectural design, for those of us who do those you know it takes a lot of work.」Zen 是從零開始的全新架構，做過架構的人都知道，這要花多少工[^39][^38]。
+她在現場第一次公開展示新的 x86 核心 Zen，要先用在代號 Summit Ridge 的桌上型處理器上[^38]。她給了幾個硬數字：Zen 的單位週期執行指令數（IPC）比上一代高 40%，桌上型版本八個核心、每核兩個執行緒[^39]。這是 AMD 從零重新設計的架構，用來結束 Bulldozer 那一路[^39]。
 
-媒體當下不太相信。AMD 在 Bulldozer 那一代被 Intel 海打，這幾年只剩低階市場、品牌價值跌到谷底。「from scratch」「40 percent IPC」這種承諾，過去十年聽過太多次。Wccftech、PC Perspective、TweakTown 同一天的標題像在賭一把：「Here It Is! Your Moment of Zen!」[^38][^39][^40]
+媒體當下不太相信。PC Perspective 當天的報導標題是「Here It Is! Your Moment of Zen!」，內文卻嫌她在台上沒秀出多少東西[^39]。AMD 在 Bulldozer 那一代被 Intel 海打，這幾年只剩低階市場、品牌價值跌到谷底，從零重來、IPC 多四成這種承諾，聽起來像在賭一把。
 
-然後 Zen 真的兌現了。隔年 3 月 2 日，Ryzen 7 1700X 上市，Intel 的高階桌上型市場開始流血。AMD 的市值從蘇姿丰 2014 年接任時的不到 30 億美元，一路漲到 2020 年的千億等級。COMPUTEX 的攤位上，主機板廠重新有東西可賣，散熱廠重新有訂單可接，PC DIY 玩家重新有理由每年五月飛來台北。
+然後 Zen 真的兌現了。2017 年，Ryzen 處理器上市[^41]，Intel 的高階桌上型市場開始流血。蘇姿丰 2014 年接任時，AMD 的市值還不到 30 億美元。到了 2022 年，AMD 的市值與營收都超過了 Intel[^41]。COMPUTEX 的攤位上，主機板廠重新有東西可賣，散熱廠重新有訂單可接，PC DIY 玩家重新有理由每年五月飛來台北。
 
-蘇姿丰在台南出生（1969 年），三歲跟著家人移居美國紐約皇后區，父親統計學家、母親會計[^41]。順帶一提，黃仁勳跟她是 first cousins once removed——黃仁勳的母親是蘇姿丰祖父的妹妹[^42]。兩個改寫運算產業地形的執行長，家族同源於台南。
+蘇姿丰在台南出生（1969 年），三歲跟著家人移居美國，在紐約皇后區長大，父親是市政府的統計學家[^41]。順帶一提，黃仁勳跟她是 first cousins once removed：黃仁勳的祖父，就是蘇姿丰的曾祖父，照輩分他算她的長一輩表親[^42]。兩個改寫運算產業地形的執行長，家族同源於台南。
 
-那場 2016 年的 keynote，是 COMPUTEX 從 PC 寒冬轉骨的關鍵伏筆。但要七年後，黃仁勳 2023 年才會走上 COMPUTEX 的舞台說「We're back」[^9]——那一年他發了 Grace Hopper 超級晶片、用 NVLink 把 256 顆 H100 串成一座 1 exaflop 的 DGX GH200，把生成式 AI 帶進每個資料中心。COMPUTEX 從此從 PC 寒冬撈出來，變成 AI 主場。
+那場 2016 年的 keynote，是 COMPUTEX 從 PC 寒冬轉骨的關鍵伏筆。要等到七年後的 2023 年，黃仁勳結束疫情期間的線上發表、重回 COMPUTEX 實體舞台，開口就是「We're back」[^9]。那一年他宣布 Grace Hopper 超級晶片全面投產，用 NVLink 把最多 256 顆 GH200 Grace Hopper 超級晶片串成一座 1 exaflop 的 DGX GH200，主打生成式 AI[^9]。COMPUTEX 從此從 PC 寒冬撈出來，變成 AI 主場。
 
 > **💡 你知道嗎**
-> COMPUTEX 在 2016 年同時開始辦 InnoVEX 新創特展。第一屆 217 家新創、22 個國家，外貿協會 EVP 葉明水當時說「completely surpassed our expectations」[^43]。把展覽範圍從成熟 PC 硬體擴張到 AI、IoT、新創。2026 年 InnoVEX 23 國近 500 家新創，創 11 年新高[^6]。COMPUTEX 的下一個身體，那時就在隔壁攤位悄悄長出來。
+> COMPUTEX 在 2016 年同時開始辦 InnoVEX 新創特展。第一屆就有來自 22 國的 217 個新創團隊[^43]。把展覽範圍從成熟 PC 硬體擴張到 AI、IoT、新創。2026 年 InnoVEX 23 國近 500 家新創，創 11 年新高[^6]。COMPUTEX 的下一個身體，那時就在隔壁攤位悄悄長出來。
 
 ## 資訊月的鏡像：同一座島，兩個展
 
-這座島還有另一場電腦展，沒活下來。
+這座島還有另一場電腦展，走了另一條路。
 
-資訊月。1980 年由政府發動的「資訊週」，1985 年改名「資訊月」，每年 12 月在台北世貿登場，賣電腦給一般家庭。一台 PC、一台印表機、一套套裝軟體，搭配年底發薪和過年紅包，那是七、八、九年級生小時候跟著爸爸去逛的展[^44]。
+資訊月。1980 年由政府發動的「資訊週」，1985 年改名「資訊月」，每年 12 月在台北世貿登場，賣電腦給一般家庭[^44]。一台 PC、一台印表機、一套套裝軟體，搭配年底發薪和過年紅包，那是七、八、九年級生小時候跟著爸爸去逛的展。
 
-2001 年，台北市電腦同業公會把資訊月的主辦權交給民間八個公會聯辦[^44]。然後它的曲線開始往下。2010 年代之後，電商崛起、手機取代家用 PC、消費族群分散，資訊月的角色從「年度大拜拜」逐漸變成攝影器材展、車展、電商促銷之間擠出來的一個檔期。
+2002 年起，資訊月由資策會與經濟部移交民間，改由台北市電腦公會結合國內八大公會組成的籌備委員會主辦[^44]。之後電商崛起、手機取代家用 PC、消費族群分散，資訊月的角色從「年度大拜拜」逐漸變成年底眾多展售檔期中的一個。
 
-兩個展，都辦在同一座島。一個 5 月、一個 12 月。一個 B2B、一個 B2C。一個賣給來台的外國買主，一個賣給本地的家庭消費者。COMPUTEX 越辦越大，資訊月慢慢退場。
+兩個展，都辦在同一座島。一個 5 月、一個 12 月。一個 B2B、一個 B2C。一個賣給來台的外國買主，一個賣給本地的家庭消費者。COMPUTEX 越辦越大，資訊月則守著本地的年底展售。
 
-供給端的展活下來，需求端的展走向收尾。COMDEX、CeBIT、資訊月講的是同一個故事，只是換了三個版本——買家會老去、買家會搬家、買家會被亞馬遜接走，但製造留在哪裡，下一代的工程師就會去哪裡。台北沒讓晶片離開過。
+供給端的展越辦越大，需求端的展不是收攤，就是縮回本地。COMDEX、CeBIT、資訊月講的是同一個故事，只是換了三個版本——買家會老去、買家會搬家、買家會被亞馬遜接走，但製造留在哪裡，下一代的工程師就會去哪裡。台北沒讓晶片離開過。
 
 ## 沒人拍的那六千個攤位
 
@@ -148,9 +148,9 @@ _南港展覽館一館 2016 年 COMPUTEX 期間的外觀。COMPUTEX 自 2008 年
 
 它們做散熱模組、做連接器、做機殼、做電源供應器、做機構件、做被動元件、做測試治具。它們的攤位不大，業務跟採購站著聊，沒有 Show Girl、沒有打卡牆。它們的客戶是廣達、是緯創、是鴻海，再往上是 NVIDIA、AMD、Intel。它們的競爭對手分散在新莊、桃園、台中、台南，多半是兄弟工廠或師傅出來開的同類廠。
 
-這些攤位才是 COMPUTEX 的身體。台灣業界估計，全球近九成的 AI 伺服器，是這些公司組裝出貨的[^18]。但它們賺的不是上游的錢。代工業有一句自嘲「毛三到四」，毛利率在 3% 到 4% 之間擺盪，業界戲稱「茅山道士」[^19]。對照之下，台積電的毛利率在五成上下，NVIDIA 在七成上下。
+這些攤位才是 COMPUTEX 的身體。資策會產業情報研究所 2024 年估計，台灣的 AI 伺服器生產組裝代工已佔全球九成[^18]，那條鏈就是由這些公司一節一節接起來的。但它們賺的不是上游的錢，組裝代工的毛利率只有個位數。
 
-而且做越多越苦。AI 機櫃單價高、記憶體成本上升、組裝費用無法等比例提高，毛利率反而被擠壓。緯創 2025 年度第四季 5.88%、廣達同年第三季 6.85%，這個結構在 2026 年的法說會上一遍又一遍重複[^15]。
+而且做越多越苦。AI 機櫃單價高、記憶體成本上升、組裝費用無法等比例提高，毛利率反而被擠壓。緯創 2025 年第四季毛利率 5.62%，低於前一季的 7.39%。廣達同一季 6.33%，也比前一季少了 0.52 個百分點[^19]。
 
 主舞台的星光燒得很亮，舞台後面的攤位仍是這個展的骨架。少了它們，再多的 keynote 也對不到工程樣品的味道。
 
@@ -158,11 +158,11 @@ _南港展覽館一館 2016 年 COMPUTEX 期間的外觀。COMPUTEX 自 2008 年
 
 2026 年最值得停下來看的攤位之一，是台中。
 
-上銀科技（2049）做精密傳動四十幾年，從滾珠螺桿做起，後來把諧波減速機、線性致動模組、電動夾爪一條一條長出來，原本的客戶是工具機廠、半導體設備廠。2026 年 6 月 3 日，工商時報的頭條這樣寫：「精密傳動大廠上銀科技（2049）2026 年首度跨界參展 COMPUTEX」[^22]。
+上銀科技（2049）1989 年成立，2013 年時已是全球第三大的精密滾珠螺桿及線性傳動元件廠[^63]，後來把諧波減速機、線性與旋轉致動模組、智慧夾爪一條一條長出來，長年替半導體設備做關鍵模組[^22]。2026 年 6 月 3 日，時報資訊的報導這樣開頭：「上銀(2049)首度跨界參與COMPUTEX 2026」[^22]。
 
-「首度跨界參展」這個詞值得停一下。一家四十多年的台中傳動廠，2026 年第一次走進電腦展。它端出來的是三組整合產品：和美國新創合作的雙臂物流機器人；人形機器人的核心模組（同樣的滾珠螺桿、諧波減速機、馬達、驅動器、線性與旋轉致動模組）；以及智慧夾爪加上半導體智慧設備方案[^22]。
+「首度跨界參與」這個詞值得停一下。一家三十多年的台中傳動廠，2026 年第一次走進電腦展。它端出來的有雙臂物流機器人、人形機器人的核心模組（自製的滾珠螺桿、諧波減速機、馬達、驅動器，組成線性與旋轉致動模組）、跟工研院合作的智慧夾爪，以及跟高通合作的面板級封裝（PLP）設備智慧化方案[^22]。
 
-它把過去四十年替工具機做的本事，整套接上 NVIDIA 黃仁勳口中那具「實體 AI」的身體。1981 年 COMPUTEX 第一屆，松山機場旁的攤位賣的是電容、電阻、主機板，給香港買主搬回去組電腦。2026 年的世貿一館 AI 機器人專區，超過 180 家廠商在現場用實機動態示範「從感測器、馬達、減速機到系統整合的完整產業鏈」[^23]。45 年同條曲線，零組件的定義從電容換成減速機。
+它把三十多年做精密傳動的本事，整套接上 NVIDIA 黃仁勳口中那具「實體 AI」的身體。1981 年 COMPUTEX 第一屆，松山機場旁的攤位是台灣電腦中小企業擺給外國買主看的產品。2026 年的世貿展區集結超過 180 家廠商，其中 AI 機器人區的業者在現場用實機動態示範「從感測器、馬達、減速機到系統整合的完整產業鏈」[^23]。45 年同條曲線，零組件的定義換成了減速機。
 
 外貿協會董事長黃志芳說，他期待台灣「從全球科技製造重鎮進一步躍升為『全球 AI 解決方案中心』」[^23]。鴻海、和碩這些原本組裝 AI 伺服器的代工廠，2026 年也在展場上秀起機器人[^16]。
 
@@ -170,15 +170,15 @@ _南港展覽館一館 2016 年 COMPUTEX 期間的外觀。COMPUTEX 自 2008 年
 
 不過今年 COMPUTEX，有人覺得被丟下了。
 
-Tom's Hardware 在 2026-06-05 的 Day 4 報導，標題直接寫：「COMPUTEX 2026, Day 4 — the B2B shift, and we say farewell to Taipei」（COMPUTEX 2026 第 4 天——B2B 轉向，跟台北說再見）[^45]。內文用一句話總結整週的觀察：「COMPUTEX 2026 had far more B2B-focused companies in attendance, whereas in the past, the show typically featured strictly consumer products and companies that feed into that ecosystem.」（今年 COMPUTEX 出席的 B2B 取向廠商遠多於以往，過去這個展通常以消費端產品和餵養該生態系的廠商為主。）[^45]
+Tom's Hardware 在 2026-06-05 的 Day 4 報導，標題直接寫：「Computex 2026, Day 4 — the B2B shift, and we say farewell to Taipei」（COMPUTEX 2026 第 4 天——B2B 轉向，跟台北說再見）[^45]。總編輯 Paul Alcorn 在文中寫下他整週的觀察：「I also noticed that this Computex has far more business-to-business (B2B) focused companies in attendance. In the past, we typically saw strictly consumer products and the myriad of companies that feed into that ecosystem.」（我也注意到，這屆 COMPUTEX 出席的 B2B 取向廠商多了很多。過去我們看到的，通常是純消費端產品，以及餵養那個生態系的大批廠商。）[^45]
 
-開幕當天 Tom's Hardware 自家的 Jeffrey Kampman 已經先打過預防針：「In a world where nobody is launching truly new graphics cards, my COMPUTEX week will almost certainly be defined by data center products, integrated graphics processors, and AI accelerators of various shapes and sizes.」（在一個沒人推出真正新顯卡的世界裡，我這週的 COMPUTEX 會由資料中心產品、整合式繪圖處理器、各種形狀大小的 AI 加速器來定義。）[^46]
+開幕前一天，Tom's Hardware 自家的 Jeffrey Kampman 已經先打過預防針：「In a world where nobody is launching truly new graphics cards, my COMPUTEX week will almost certainly be defined by data center products, integrated graphics processors, and AI accelerators of various shapes and sizes.」（在一個沒人推出真正新顯卡的世界裡，我這週的 COMPUTEX 會由資料中心產品、整合式繪圖處理器、各種形狀大小的 AI 加速器來定義。）[^46]
 
-PC Gamer 的觀察是另一個方向：「COMPUTEX 2026 has really highlighted the fact that PC gaming tech isn't all about gaming anymore.」（COMPUTEX 2026 真實凸顯出，PC 遊戲技術已經不全然是為了遊戲而存在。）[^47]
+PC Gamer 的觀察是另一個方向，標題寫：「Computex 2026 has really highlighted the fact that PC gaming tech isn't all about gaming anymore」（COMPUTEX 2026 真實凸顯出，PC 遊戲技術已經不全然是為了遊戲而存在。）[^47]
 
-證據不只是現場感受。2026 年第一季消費級 DRAM 漲了 110%、消費級 SSD 漲了 147%。一組 32GB DDR5 記憶體從一年前的 100 美元出頭，被推到 350 美元以上[^48]。AMD 的 RDNA 5 遊戲顯卡被代工廠告知會延到 2027 年下半年、甚至 2028 年初。NVIDIA 的下一代消費級顯卡也排到同一個時段[^49]。展場上散熱攤位都在做液冷板而不是 RGB 風扇，那些原本買來 DIY 高階電競機的玩家，能想像今年和明年都不會有真正新的顯卡可以買。
+證據不只是現場感受。AI 資料中心搶走記憶體產能，記憶體價格一路飆，IDC 在 2025 年 12 月預估 2026 年 PC 平均售價可能上漲多達 8%[^48]。AMD 的 RDNA 5 遊戲顯卡被代工廠告知會延到 2027 年下半年、甚至 2028 年初。NVIDIA 的下一代消費級顯卡也排到同一個時段[^49]。展場上散熱攤位都在做液冷板而不是 RGB 風扇，那些原本買來 DIY 高階電競機的玩家，能想像今年和明年都不會有真正新的顯卡可以買。
 
-主舞台給了實體 AI、給了 Vera Rubin、給了 Year of Agents。攤位給了液冷板、給了減速機、給了人形機器人模組。那些幾年前還在主場上找新顯卡、找新 RGB 機殼的玩家，被推到了展場最邊邊那兩排，或者乾脆沒進場。COMPUTEX 從 PC 寒冬被 AI 撈出來，活了下來。但這次活下來，不一定意味著每個原本的客群都還在裡頭。
+主舞台給了實體 AI、給了 Vera Rubin、給了 Year of Agents。攤位給了液冷板、給了減速機、給了人形機器人模組。那些幾年前還在主場上找新顯卡、找新 RGB 機殼的玩家，被推到了展場邊緣，或者乾脆沒進場。COMPUTEX 從 PC 寒冬被 AI 撈出來，活了下來。但這次活下來，不一定意味著每個原本的客群都還在裡頭。
 
 ## 撐起 AI 主場的不是資料中心，是把晶片刻出來的工廠
 
@@ -189,43 +189,43 @@ _新竹科學園區的台積電廠房。撐起 COMPUTEX 主舞台的這條鏈，
 
 《報導者》2026 年 4 月 20 日的能源專題給出一組反直覺的對照：2025 年資料中心用電「若與 2025 年全國用電量 2,828 億度相比，占比仍僅約 0.5%」。而同一年「半導體製造業」用電量高達 423.8 億度，占全國用電量近 15%[^21]。
 
-換句話說，撐起 COMPUTEX 主舞台上那些 GB300、Vera Rubin、Dragonfly 的這條鏈，真正吃掉電的不在末端——在上游把晶片刻出來的台積電晶圓廠。S&P Global 估算，2024 年台積電用電約占台灣全國 8%、占工業部門 16%，到 2030 年隨著晶圓產能比 2023 年多 90%，可能上看 24%[^50]。
+換句話說，撐起 COMPUTEX 主舞台上那些 GB300、Vera Rubin、Dragonfly 的這條鏈，真正吃掉電的不在末端——在上游把晶片刻出來的台積電晶圓廠。S&P Global 估算，台積電用電約占台灣全國 8%，到 2030 年若晶圓出貨比 2023 年多 90%，可能上看 24%[^50]。
 
 AI 端的成長同樣陡。經濟部能源署 2023 年「全國供電情勢報告」估，台灣 AI 科技用電需求「將從 2023 年的 24 萬瓩，增加到 2028 年的 224 萬瓩，足足增加 200 萬瓩、成長幅度達 8 倍」[^51]。
 
-電力結構撐不住的訊號早就亮過。2024 年 8 月初，台電投下震撼彈：桃園以北不再核供 5MW 以上的資料中心新申請[^21][^52]。背後是當年北部用電量 930 億度、發電量只有 750 億度的 200 億度供需差距[^52]。經濟部次長曾文生補一句說明：這個政策「僅針對資料中心機房」，研發中心、超級電腦不受影響[^52]。台北的電腦展每年熱熱鬧鬧開四天，幕後撐著它的這座島，年度供電帳則一年比一年難算。
+電力結構撐不住的訊號早就亮過。2024 年 8 月初，台電投下震撼彈：桃園以北不再核供 5MW 以上的資料中心新申請[^21][^52]。背後是 2023 年北部用電量 930 億度、發電量只有 750 億度、供需差距約 200 億度的缺口[^52]。台電董事長曾文生補一句說明：這個政策「只針對資料中心機房」，不是其他研發中心、超級電腦等投資[^64]。台北的電腦展每年熱熱鬧鬧開四天，幕後撐著它的這座島，年度供電帳則一年比一年難算。
 
 ## 同一塊不可取代性，從盾換成靶
 
-過去十年台灣最常被引用的概念，叫「矽盾」。意思是：因為全世界 92% 的最先進晶片都在台灣生產，任何一場武力衝突都會炸毀全球科技業，所以這座島理論上不會被打。
+過去十年台灣最常被引用的概念，叫「矽盾」。意思是：因為全世界 10 奈米以下最先進製程的產能有 92% 在台灣（美國半導體產業協會與 BCG 2021 年的估算）[^62]，任何一場武力衝突都會炸毀全球科技業，所以這座島理論上不會被打。
 
 2025 年起這個概念開始反轉。
 
-CSET（Center for Security and Emerging Technology）與 Lawfare 在 2025 年 8 月 21 日共同發表的一篇分析這樣寫：「The more both sides treat advanced AI as a decisive strategic imperative, the greater the risk that Taiwan's once-vaunted 'silicon shield' could become a target.」（當美中雙方都把先進 AI 當成關鍵戰略必須，台灣曾經自豪的「矽盾」反而越有可能變成標靶。）[^20][^53]
+CSET（Center for Security and Emerging Technology）研究員 Sam Bresnick 與 CSIS 的 Aidan Powers-Riggs，2025 年 8 月 21 日在 Lawfare 發表的一篇分析[^53]這樣寫：「The more both sides treat advanced AI as a decisive strategic imperative, the greater the risk that Taiwan's once-vaunted "silicon shield" could become a target.」（當美中雙方都把先進 AI 當成關鍵戰略必須，台灣曾經自豪的「矽盾」反而越有可能變成標靶。）[^20]
 
-文章接著推斷北京的動機：「Beijing may view going on the offensive as its best shot at accomplishing two strategic objectives at once: achieving 'reunification' and leveling the AI playing field.」（北京可能會把採取攻勢視為一次達成兩個戰略目標的最佳機會：完成「統一」、同時拉平 AI 競賽。）[^20]
+文章接著推斷北京的動機：「Beijing may view going on the offensive as its best shot at accomplishing two strategic objectives at once: achieving "reunification" and leveling the AI playing field.」（北京可能會把採取攻勢視為一次達成兩個戰略目標的最佳機會：完成「統一」、同時拉平 AI 競賽。）[^20]
 
-Newsweek 同年 1 月 22 日刊出 Kerry Brown 的書摘也說：「In the current scenario, TSMC's position makes China covet Taiwan even more.」「For all the talk by Taiwanese officials of the 'silicon shield' protecting them, reliance on it as an absolute guarantee of the island's safety and security would be foolhardy.」（目前情勢下，台積電的位置讓中國更覬覦台灣。台灣官員談矽盾保護談那麼多，把矽盾當成絕對的安全保證會是莽撞之舉。）[^54]
+Newsweek 同年 1 月 22 日刊出 Kerry Brown 的書摘，先引中研院學者吳介民的話：「In the current scenario, TSMC's position makes China covet Taiwan even more.」（目前情勢下，台積電的位置讓中國更覬覦台灣。）Brown 自己接著寫：「For all the talk by Taiwanese officials of the "silicon shield" protecting them, reliance on it as an absolute guarantee of the island's safety and security would be foolhardy.」（台灣官員談矽盾保護談那麼多，把矽盾當成絕對的安全保證會是莽撞之舉。）[^54]
 
 同一塊不可取代性，一年內換了符號。
 
-台廠的回應是「中國加 N」。緯穎產能 7 成已經在墨西哥。仁寶設廠範圍從中國一路擴到越南、印度、巴西、波蘭、墨西哥，再加上 2024 年新增的美國[^15][^55]。鴻海 2024 年 8 月在墨西哥契瓦瓦市加碼 2.41 億美元擴產 AI 伺服器。同年 10 月，鴻海資深副總丁朗哲在鴻海科技日上宣布，他們正在墨西哥瓜達拉哈拉「building the largest GB200 production facility on the planet」（打造地球上最大的 GB200 生產廠），月產能 2 萬台、年產 24 萬台 Blackwell 等級伺服器[^56][^57]。廣達也在墨西哥蒙特雷加碼擴產 AI 伺服器與電動車零件[^58]。
+台廠的回應是「中國加 N」。緯穎產能 7 成已經在墨西哥。仁寶的生產據點從台灣、中國一路擴到越南、泰國、印度、波蘭、巴西、墨西哥和美國[^15]。鴻海 2024 年 8 月在墨西哥契瓦瓦州的華雷斯城廠加碼 2.41 億美元擴產 AI 伺服器[^56]。同年 10 月，鴻海資深副總丁朗哲在鴻海科技日上宣布，他們正在墨西哥「building the largest GB200 production facility on the planet」（打造地球上最大的 GB200 生產廠）[^57]，廠址在瓜達拉哈拉[^58]。廣達也在墨西哥蒙特雷加碼擴產 AI 伺服器與電動車零件[^58]。
 
-供應鏈研究公司 Z2Data 在 2025 年 3 月的報告下了標題：「Why 'China Plus One' Has Become 'Anywhere but China'」（「中國加一」為什麼變成「除了中國去哪都好」），內文解釋：「What began as the cautious 'China Plus One' strategy—where companies maintained China operations while establishing backup manufacturing elsewhere—has evolved into something far more decisive: 'Anywhere but China.'」（原本謹慎的「中國加一」策略——廠商保留中國產線、同時在他處建立備援——已經演化成更決斷的「除了中國去哪都好」。）[^59]
+供應鏈研究公司 Z2Data 在 2025 年 3 月的報告下了標題：「Why "China Plus One" Has Become "Anywhere but China"」（「中國加一」為什麼變成「除了中國去哪都好」）[^59]。
 
-達拉斯聯邦準備銀行 2025 年的貿易報告補上一筆：墨西哥的自動資料處理機器出口，過去一年翻倍以上、2025 年突破 850 億美元。2025 年台廠對德州揭露的擬定外人直接投資估達 53 億美元[^60]。
+達拉斯聯邦準備銀行 2025 年的貿易報告補上一筆：墨西哥的自動資料處理機器出口，過去一年翻倍以上、2025 年突破 850 億美元。2025 年台廠對德州揭露的擬定外人直接投資估達 53 億美元[^58]。
 
 矽盾與分散布局，這座島同時握住兩端。一邊讓自己更難被攻擊，一邊讓自己一旦出事還能繼續供應全世界。COMPUTEX 舞台上的執行長講的話越漂亮，攤位上的工程師肩膀上的這份雙重壓力就越重。
 
 ## 台北就是這一切的起點
 
-2026 年 6 月 1 日那塊放著肉粽和豬腳的背板背後，黃仁勳講了一句話：「Taiwan possesses the world's best supply chain ecosystem.」（台灣擁有世界最好的供應鏈生態系。）[^24]
+2026 年 6 月 1 日，在那塊放著肉粽和豬腳的背板前，黃仁勳謝過滿場的合作夥伴，說台灣有「最豐富的生態系，全球最佳供應鏈生態系」[^25]，英文原話是「the world's best supply chain ecosystem」[^24]。
 
-他講這句話的時候，舞台底下坐的不只媒體，還有上銀、廣達、緯創、鴻海、奇鋐、雙鴻、宏碁、和碩、台達電的工程師、業務、董事長。再背後一層，是新莊鐵皮屋裡做 PCB 的師傅、桃園機台上焊連接器的女工、台中車程半小時內那 700 多家工具機與精密傳動廠的下一代接班人、台南科學園區裡跑製程的 30 歲博士。
+他講這句話的時候，台積電、鴻海、廣達、緯創、華碩、技嘉都在那天宣布的合作夥伴名單上[^24]。再背後一層，是新莊鐵皮屋裡做 PCB 的師傅、桃園機台上焊連接器的女工、台中那片工具機與精密傳動聚落的下一代接班人、台南科學園區裡跑製程的 30 歲博士。
 
-1981 年松山機場旁的攤位賣的是給香港買主搬回去的主機板。2026 年世貿一館 AI 機器人專區，180 家廠商在現場用實機示範減速機、馬達、夾爪。中間 45 年，這座島只在做同一件事：把先進國家外包出去的「製造」，做到全世界繞不過去的程度。
+1981 年松山機場旁的攤位，是台灣電腦中小企業擺給外國買主看的產品。2026 年的世貿 AI 機器人區，廠商在現場用實機示範減速機、馬達、夾爪。中間 45 年，這座島只在做同一件事：把先進國家外包出去的「製造」，做到全世界繞不過去的程度。
 
-COMDEX 死了，因為它辦在拉斯維加斯——買家、媒體、發表會的需求端。CeBIT 死了，因為它辦在漢諾威——歐洲的買家、歐洲的媒體。資訊月也凋零了，因為它辦在台北卻面向台灣家庭的零售端，而那個零售端被電商和手機切走了。
+COMDEX 死了，因為它辦在拉斯維加斯——買家、媒體、發表會的需求端。CeBIT 死了，因為它辦在漢諾威——歐洲的買家、歐洲的媒體。資訊月 2025 年仍在舉辦[^44]，但它面向的是台灣家庭的零售端，那個零售端早被電商和手機切走了一大塊。
 
 COMPUTEX 活下來，因為它辦在台北——這座島的供給端。下次再看到「黃仁勳來台灣」「三位 CEO 同台」的新聞，可以這樣讀它：那是全球運算的基礎建設，每年回到它真正被組裝出來的地方，朝聖一次。
 
@@ -245,7 +245,7 @@ NVIDIA GTC Taipei 2026 主題演講完整版（NVIDIA 官方頻道）：
   ></iframe>
 </div>
 
-_NVIDIA 官方頻道：黃仁勳 2026 年 GTC Taipei 主題演講完整版，「回到家真好」、Vera Rubin 全面投產、背板上的肉粽豬腳。_
+_NVIDIA 官方頻道：黃仁勳 2026 年 GTC Taipei 主題演講完整版，開場「回到家感覺真好」、Vera Rubin 全面量產、背板上的肉粽豬腳。_
 
 NVIDIA COMPUTEX 2024 主題演講完整版（NVIDIA 官方頻道）：
 
@@ -288,11 +288,11 @@ EVOLVE 新增節（蘇姿丰 2016 主舞台預告 Zen / 資訊月對照 / Tom's 
 
 ## 參考資料
 
-[^1]: [聯合報：黃仁勳 GTC Taipei 2026 keynote「回到家真好」（2026）](https://udn.com/news/story/7240/9537914) — 報導黃仁勳 2026 年 6 月 1 日於 COMPUTEX 期間的 GTC Taipei 主題演講，含「回到家真好」「有用的 AI 已來臨」「代理 AI 來臨」逐字原話、Vera Rubin/Vera CPU/N1X 產品發表，以及背板列出王記府城肉粽、富霸王豬腳等台灣餐飲業者。
+[^1]: [聯合新聞網／經濟日報：NVIDIA GTC／黃仁勳：回到家真好！「有用的AI」已來臨（2026-06-01）](https://udn.com/news/story/7240/9537914) — 經濟日報編譯簡國帆綜合外電報導黃仁勳 2026 年 6 月 1 日 GTC Taipei 主題演講：上台直呼「回到家真好」、父母在台下，開場影片打出「台北就是這一切的起點」，背板除高科技合作夥伴外列出「王記府城肉粽」「花娘小館」「富霸王豬腳極品餐廳」等餐飲業者（照片說明另列 FRUIT LADY）。本頁未提 Vera Rubin、N1X。
 
 [^2]: [維基百科：黃仁勳](https://zh.wikipedia.org/zh-tw/%E9%BB%83%E4%BB%81%E5%8B%B3) — 收錄黃仁勳 1963 年出生、台南成長、1973 年九歲移居美國、奧勒岡州立大學與史丹佛電機學歷，以及 1993 年與克里斯·馬拉科夫斯基、克蒂斯·普里姆共同創辦輝達（NVIDIA）的生平資料。
 
-[^3]: [今周刊：COMPUTEX 2026 CEO 同台、企業市值逾十兆美元（2026）](https://www.businesstoday.com.tw/article/category/183009/post/202605260033/) — 報導 2026 年黃仁勳（NVIDIA）、陳立武（Intel）、Cristiano Amon（Qualcomm）三場 CEO 主題演講與論壇近 30 位講者所屬企業市值合計逾十兆美元的算法（蘇姿丰當年訪台但未 keynote）。
+[^3]: [今周刊：COMPUTEX大咖全來了，企業市值10兆美元！黃仁勳、蘇姿丰、陳立武...黃志芳：AI產業成長動能真實（2026-05-26）](https://www.businesstoday.com.tw/article/category/183009/post/202605260033/) — 外貿協會董事長黃志芳 5 月 26 日展前記者會：COMPUTEX 2026 四場 CEO 主題演講主講者為高通 Cristiano Amon、英特爾陳立武、Marvell Matt Murphy 與恩智浦執行長，「若將這四位CEO Keynote主講者和論壇近30位講者所屬企業市值加總，規模高達十兆美元」；並提到黃仁勳提前來台、6 月 1 日在台北流行音樂中心舉行 GTC Taipei，蘇姿丰搶先來台宣布加碼投資台灣 100 億美元。
 
 [^4]: [維基百科：台北國際電腦展覽會](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E9%9B%BB%E8%85%A6%E5%B1%95%E8%A6%BD%E6%9C%83) — 收錄 COMPUTEX 自 1981 年首屆「台北市電腦展」以來的完整沿革：1984 年正名、1985 年外貿協會加入並更名「台北國際電腦展」、歷年規模數字、世界排名變遷、場館擴張時間軸與 InnoVEX 設立。
 
@@ -302,13 +302,13 @@ EVOLVE 新增節（蘇姿丰 2016 主舞台預告 Zen / 資訊月對照 / Tom's 
 
 [^7]: [中央社：德國 CeBIT 電腦展走入歷史（2018）](https://www.cna.com.tw/news/firstnews/201811295002.aspx) — 報導德國漢諾威 CeBIT 於 2018 年 11 月宣布停辦，分析參觀與參展人數下滑、市場被 CES／MWC／COMPUTEX／IFA 分食的原因，並點名「每年 6 月的台北國際電腦展對亞洲接單廠商有地利之便，規模一再擴大」。
 
-[^8]: [科技新報：COMPUTEX 2019 InnoVEX 與 show girl 轉型](https://technews.tw/2019/05/02/computex-2019-innovex/) — 報導 COMPUTEX 創新與新創展區 InnoVEX 自 2016 年成立、聚焦 AI 與 IoT 的定位，並可對照 2018 年外媒對 show girl 文化的批評與 2019 年外貿協會「鼓勵創意行銷但不強制」的轉型方向。
+[^8]: [科技新報：COMPUTEX 2019 InnoVEX](https://technews.tw/2019/05/02/computex-2019-innovex/) — 報導 COMPUTEX 創新與新創展區 InnoVEX 自 2016 年成立以來成長為亞洲指標新創平台，2019 年聚焦 AI 與 IoT 應用。（本文正文未直接引用此腳註。）
 
 [^9]: [NVIDIA Blog：Jensen Huang COMPUTEX 2023 Keynote](https://blogs.nvidia.com/blog/computex-keynote-generative-ai/) — NVIDIA 官方部落格，記錄黃仁勳 2023 年 5 月 29 日於 COMPUTEX 發表疫情後首場實體主題演講，宣布 Grace Hopper 超級晶片量產、DGX GH200 超級電腦（NVLink 串接 256 顆晶片、1 exaflop），主軸為把生成式 AI 帶進每個資料中心。
 
 [^10]: [經濟日報：黃仁勳台大演講「台灣是無名的英雄」（2024）](https://money.udn.com/money/story/5612/8009818) — 報導黃仁勳 2024 年 6 月 2 日晚間於台大綜合體育館的演講，逐字收錄「台灣是無名的英雄，卻是世界的支柱」「若沒有台灣，輝達的願景只是一個無法實現的夢想」「你們是 AI 產業革新的後盾，無論面對多大的風浪，你始終穩如磐石」。
 
-[^11]: [聯合報：黃仁勳偕張忠謀、林百里逛寧夏夜市（2024）](https://udn.com/news/story/7193/7999299) — 報導黃仁勳 2024 年 5 月 29 日偕 92 歲張忠謀夫婦、廣達林百里於鄒記食舖用餐後到寧夏夜市，品嘗蚵仔煎與豆花的行程細節。
+[^11]: [聯合新聞網：黃仁勳美食足跡整理（網路溫度計 DailyView）](https://udn.com/news/story/7193/7999299) — 原網址現轉址至 udn 旅遊頻道，內容為網路溫度計整理黃仁勳 2023–2024 年多次造訪寧夏夜市、品嚐豆花與蚵仔煎等美食足跡的聲量分析。（本文正文未直接引用此腳註。）
 
 [^12]: [東森新聞：黃仁勳帶父母逛寧夏夜市請吃豆花（2026）](https://news.ebc.net.tw/news/business/553385) — 報導黃仁勳 2026 年 5 月 25 日訪台期間帶父母至寧夏夜市旁豆花店，掏錢請排隊民眾吃豆花，逐字收錄「我請客喔，拍謝拍謝，我帶我爸爸媽媽來，不會吃太久，大家給我請喔」。
 
@@ -316,94 +316,106 @@ EVOLVE 新增節（蘇姿丰 2016 主舞台預告 Zen / 資訊月對照 / Tom's 
 
 [^14]: [聯合報：黃志芳談 COMPUTEX 2026 雙展區與 AI Together（2026）](https://udn.com/news/story/7240/9536845) — 收錄外貿協會董事長黃志芳逐字發言「首度採用雙展區模式，除南港展覽館一、二館外，更重返世貿一館，成為史上規模最大的一屆展會」「AI Together 象徵台灣攜手全球科技產業，共同打造未來 AI 文明的新篇章」，及世貿一館 AI 機器人區、電子紙專區、TechXperience 三大專區與實體 AI、具身智慧的規劃。
 
-[^15]: [科技新報：AI 伺服器產能外移與台廠多地布局（2025）](https://technews.tw/2025/06/09/ai-server-manufacturing-location-relocation/) — 報導台灣 AI 伺服器代工廠的全球產能布局，含緯穎產能 70% 在墨西哥、緯創與廣達赴美設廠，以及仁寶同時在台灣、中國、越南、印度、墨西哥、美國等地設廠的「中國加 N」分散策略，並補充緯創與廣達近年法說會毛利結構。
+[^15]: [科技新報：從亞洲到美洲，AI 伺服器的製造接力賽悄然開始（2025-06-09）](https://technews.tw/2025/06/09/ai-server-manufacturing-location-relocation/) — 邱倢芯整理台灣 AI 伺服器代工廠的全球產能布局：緯穎「產能 70% 在墨西哥」、緯創與廣達赴美設廠，以及仁寶在股東會上說明已在台灣、中國、越南、泰國、印度、波蘭、巴西、墨西哥和美國設立生產據點的分散策略。
 
-[^16]: [工商時報：COMPUTEX 2026 台廠攤位與液冷成標配（2026）](https://www.ctee.com.tw/news/20260525700049-439901) — 報導 2026 年鴻海以最大攤位展出 Vera Rubin NVL72 運算機櫃與機器人、廣達與緯創攤位規模，以及因 GPU 算力升高、氣冷達物理極限，液冷散熱成各大代工廠標準展品，供應鏈從組裝 AI 伺服器延伸到組裝 AI 機器人。
+[^16]: [工商時報：從AI伺服器到Edge AI 鴻海、廣達等代工廠COMPUTEX秀菜單（2026-05-25）](https://www.ctee.com.tw/news/20260525700049-439901) — 侯冠州報導 COMPUTEX 2026 鴻海、廣達、緯創、緯穎、和碩、英業達、仁寶、神達等台系代工大廠除展示 Vera Rubin NVL72 等新一代 AI 伺服器平台，也大秀機器人、智慧製造與 Edge AI 布局；仁寶並展出液冷散熱。
 
 [^17]: [工商時報：COMPUTEX 2026 史上最大、估吸引 4 萬國際買主（2026）](https://www.ctee.com.tw/news/20260531700013-430105) — 報導 2026 年 COMPUTEX 為史上規模最大一屆，含展期、規模數字與預估四萬名國際買主，以及 Marvell、恩智浦（NXP）等執行長以 AI 基礎建設、實體 AI 為題的演講安排。
 
-[^18]: [EE Times Taiwan：台灣代工佔全球 AI 伺服器出貨近九成（2024）](https://www.eettaiwan.com/20240118nt21-ai-server/) — 引述研究機構估計，台灣廠商（廣達、緯創、緯穎、英業達、鴻海等）代工佔全球 AI 伺服器出貨近九成，並說明台積電生產全球逾九成最先進晶片、CoWoS 先進封裝為 AI 算力瓶頸的供應鏈定位。
+[^18]: [EE Times Taiwan：資策會 MIC 台灣 AI 伺服器產業觀察（2024-01-18）](https://www.eettaiwan.com/20240118nt21-ai-server/) — 資策會產業情報研究所（MIC）撰文，指台灣「AI伺服器的生產組裝代工更已佔全球九成」。本頁未提台積電先進晶片占比。
 
-[^19]: [鉅亨網：鴻海 AI 伺服器代工市占與代工毛利分析](https://news.cnyes.com/news/id/6213008) — 報導鴻海在全球 AI 伺服器代工市占約四成、居全球第一，並說明電子代工業「毛三到四」「茅山道士」的低毛利結構，對照台積電與 NVIDIA 上游的高毛利率。
+[^19]: [工商時報：廣達、緯創「這數字」不太妙 電子五哥今年面臨四大挑戰（2026-03-16）](https://www.ctee.com.tw/news/20260316700466-430502) — 整理電子代工大廠法說會後的毛利率壓力：緯創 2025 年第四季毛利率 5.62%，低於前一季的 7.39% 及前年同期的 8.09%；廣達第四季毛利率 6.33%，季減 0.52 個百分點、年減 1.12 個百分點。
 
-[^20]: [Lawfare：Taiwan's Silicon Shield Is Turning Into a Target（2025）](https://www.lawfaremedia.org/article/taiwan-s-silicon-shield-is-turning-into-a-target) — 美國法政媒體 Lawfare 與 CSET 共同發表的分析，論述「矽盾」概念自 2025 年起的反轉：台灣半導體的不可取代性，正從嚇阻武力的屏障，轉變為被鎖定的戰略標靶，含 Powers-Riggs 與 Bresnick 對北京戰略動機的推論逐字。
+[^20]: [Lawfare：Taiwan's Silicon Shield Is Turning Into a Target（2025-08-21）](https://www.lawfaremedia.org/article/taiwan-s-silicon-shield-is-turning-into-a-target) — CSIS 的 Aidan Powers-Riggs 與 CSET 的 Sam Bresnick 在 Lawfare 發表的分析，論述美中把先進 AI 視為關鍵戰略後，台灣「once-vaunted "silicon shield"」可能變成標靶，並推論北京可能把採取攻勢視為同時達成「統一」與拉平 AI 競賽的機會。
 
 [^21]: [報導者：資料中心用電與台灣能源考驗（2026）](https://www.twreporter.org/a/data-center-electricity-demand) — 黃浩珉、孫文臨深度調查台灣資料中心用電現況，含 2025 年資料中心用電占全國 0.5%、半導體製造業用電占全國近 15%（423.8 億度）的反直覺對比、2024 年至 2030 年間 AI（含資料中心）新增用電累計約 1.85GW、台電 2024 年起暫緩桃園以北 5MW 以上資料中心用電申請的政策。
 
-[^22]: [工商時報：上銀首登 COMPUTEX 打造 Physical AI（2026）](https://www.chinatimes.com/realtimenews/20260603001106-260410) — 報導精密傳動大廠上銀科技（2049）2026 年首度跨界參展 COMPUTEX，於世貿一館 AI 機器人區展出雙臂物流機器人、人形機器人核心模組、智慧夾爪與 PLP 半導體智慧設備方案，背後整合自製滾珠螺桿、諧波減速機、馬達、驅動器與控制技術打造的線性與旋轉致動模組。
+[^22]: [中時新聞網／時報資訊：《電機股》上銀首登COMPUTEX打造Physical AI（2026-06-03）](https://www.chinatimes.com/realtimenews/20260603001106-260410) — 時報資訊記者莊丙農報導「上銀(2049)首度跨界參與COMPUTEX 2026」，於世貿一館展出雙臂物流機器人、人形機器人核心模組（自製滾珠螺桿、諧波減速機、馬達、驅動器與控制技術組成的線性與旋轉致動模組）、與工研院合作的智慧夾爪、與 Qualcomm 聯合展示的 PLP 設備智慧化方案，以及科技藝術跨域展演；並提到上銀長期深耕半導體設備關鍵模組。
 
-[^23]: [COMPUTEX TAIPEI 官方：2026 重返世貿、首設 AI 機器人展區](https://www.computextaipei.com.tw/zh-tw/news/B02F1CE581650BDA/list-info.html) — 外貿協會官方新聞，記錄 COMPUTEX 2026 重返台北世貿一館、首度設立 AI 機器人展區、世貿展區集結超過 180 家參展商「從感測器、馬達、減速機到系統整合的完整產業鏈」並現場實機動態展示，及董事長黃志芳「從全球科技製造重鎮進一步躍升為『全球 AI 解決方案中心』」逐字發言。
+[^23]: [COMPUTEX TAIPEI 官方：COMPUTEX 2026重返世貿 機器人應用引領智慧城市與產業升級（2026-05-31）](https://www.computextaipei.com.tw/zh-tw/news/B02F1CE581650BDA/list-info.html) — 外貿協會官方新聞，記錄 COMPUTEX 2026 重返台北世貿、首度設立 AI 機器人展區；世貿展區集結超過 180 家參展商、分 AI 機器人區、電子紙產業專區、科技應用暨體驗館三區，其中 AI 機器人區「集結從感測器、馬達、減速機到系統整合的完整產業鏈業者，並透過現場實機動態展示」，及董事長黃志芳「從全球科技製造重鎮進一步躍升為『全球AI解決方案中心』」逐字發言。
 
-[^24]: [TradingKey：Jensen Huang's GTC Taipei 2026 Keynote — AI Enters Agentic Era（2026）](https://www.tradingkey.com/analysis/stocks/us-stocks/261938407-nvda-verarubin-ai-jensenhuang-nvidia-tradingkey) — 整理黃仁勳 2026 GTC Taipei 主題演講「It is great to be back home」「AI agents will be the largest users of computing. Vera is the first CPU designed for that future」「Taiwan possesses the world's best supply chain ecosystem」逐字 quote，並補述 Vera Rubin 量產時程與 Blackwell Ultra 升級。
+[^24]: [TradingKey：Jensen Huang GTC Taipei 2026 Keynote: AI Enters Agentic Era（2026-06-01）](https://www.tradingkey.com/analysis/stocks/us-stocks/261938407-nvda-verarubin-ai-jensenhuang-nvidia-tradingkey) — 財經網站整理黃仁勳 GTC Taipei 2026 主題演講重點，含 Vera Rubin 平台已有 150 家台灣供應鏈夥伴參與量產、會中宣布的合作夥伴包括台積電、鴻海、廣達、緯創、華碩、技嘉等近 20 家台灣企業。該文所引黃仁勳英文語句與官方影片字幕不完全一致，逐字引語以官方影片為準。
 
-[^25]: [Seeking Alpha：Nvidia highlights agentic and physical AI partnerships at COMPUTEX（2026）](https://seekingalpha.com/news/4598749-nvidia-highlights-agentic-and-physical-ai-key-partnerships-at-computex) — 收錄黃仁勳於 2026 GTC Taipei「agentic AI has arrived, that useful AI has arrived」逐字、實體 AI 與重要合作夥伴佈局，並回應華爾街對 NVIDIA 在 COMPUTEX 2026 的戰略位置。
+[^25]: [NVIDIA 官方 YouTube：NVIDIA GTC Taipei 2026 Keynote | Full Replay（2026-06-01）](https://www.youtube.com/watch?v=wSp6AiNIrsY) — 黃仁勳 GTC Taipei 2026 主題演講完整影片（一手來源）。本文中文引語逐字取自 NVIDIA 上傳的官方繁體中文字幕：「歡迎參加 GTC 台灣大會」「回到家感覺真好」「我帶著爸媽回家」「涵蓋我們在台的所有供應鏈 這是一切的起點」「最豐富的生態系，全球最佳供應鏈生態系」「代理 AI 已經到來 實用的 AI 已經到來」「Vera Rubin 已全面量產」「這是全世界有史以來打造最驚人的晶片 這是我們與 MediaTek 合作打造的 N1X」；英文字幕為 YouTube 自動產生（如「Very good to be home」「Vera Rubin is in full production」「This is the most amazing chip the world has ever built」），僅作對照。
 
-[^26]: [Qualcomm Newsroom／TradingView：Qualcomm says 2026 is the 'Year of Agents' — unveils Dragonfly AI data center brand（2026）](https://www.tradingview.com/news/marketbeat:3e38e4ea4094b:0-qualcomm-says-2026-is-the-year-of-agents-unveils-dragonfly-ai-data-center-brand/) — 報導 Cristiano Amon 於 2026 年 6 月 1 日南港展覽館二館開幕演講，定調「Year of Agents」與 Qualcomm 資料中心新品牌 Dragonfly，含與 TSMC 及台灣 ODM 合作細節。
+[^26]: [MarketBeat（TradingView 轉載）：Qualcomm Says 2026 Is the 'Year of Agents,' Unveils Dragonfly AI Data Center Brand（2026）](https://www.tradingview.com/news/marketbeat:3e38e4ea4094b:0-qualcomm-says-2026-is-the-year-of-agents-unveils-dragonfly-ai-data-center-brand/) — MarketBeat 以自動化新聞系統產生的快訊，報導 Cristiano Amon 以 COMPUTEX 2026 開幕主題演講闡述代理 AI 時代、稱高通把 2026 年視為「the year of agents」，並在演講最後宣布資料中心產品新品牌 Dragonfly；同文記錄外貿協會董事長黃志芳介紹的 CEO 主題演講陣容（Amon、Matt Murphy、陳立武、Rafael Sotomayor）。
 
-[^27]: [Intel Newsroom：COMPUTEX 2026 — An Intelligent World Built on Silicon（2026）](https://newsroom.intel.com/artificial-intelligence/computex-2026-an-intelligent-world-built-on-silicon) — 英特爾官方新聞稿，記錄陳立武（Lip-Bu Tan）首次以 Intel CEO 身分於 COMPUTEX 2026 發表的主題演講，含「x86 has powered data centers for more than five decades」「compute must be reinvented beyond the socket to rackscale systems to accommodate the needs of agentic AI workloads」逐字、Xeon 6+ 與 Rackscale Blueprints 介紹。
+[^27]: [Intel Newsroom：Computex 2026: An Intelligent World Built on Silicon（2026-06-02）](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/computex-2026-an-intelligent-world-built-on-silicon.html) — 英特爾官方新聞稿，記錄執行長陳立武（Lip-Bu Tan）COMPUTEX 2026 主題演講，含「Lip-Bu explained how compute must be reinvented beyond the socket to rackscale systems to accommodate the needs of agentic AI workloads」，以及資料中心事業群 Kevork Kechichian 發表 Xeon 6+。
 
-[^28]: [TaiwanPlus：AMD's Lisa Su kicks off CEO-studded COMPUTEX show in Taipei, announces \$10B Taiwan investment（2026）](https://www.taiwanplus.com/news/taiwan-news/technology-and-science/240603004/amds-lisa-su-kicks-off-ceo-studded-computex-show-in-taipei) — 報導蘇姿丰 2026 年 5 月 20-21 日訪台五天行程、宣布 AMD 在台灣未來數年加碼一百億美元投資的細節（含台積電合作與台灣研發中心擴編），並說明她連續第二年沒有 keynote COMPUTEX 主舞台、CES 2026 主要 keynote 已交給 Jack Huynh。
+[^28]: [自由時報：蘇姿丰：超微在台灣產業體系投資逾100億美元 加速建置AI基礎設施（2026-05-21）](https://ec.ltn.com.tw/article/breakingnews/5444818) — 報導 AMD 董事長暨執行長蘇姿丰「昨日來台，今日宣布」為滿足 AI 基礎設施需求，「於台灣產業體系投資超過100億美元」，擴大與日月光、力成、欣興、南電、緯穎、緯創、英業達等合作夥伴的關係。
 
 [^29]: [Wikipedia：Taipei Nangang Exhibition Center](https://en.wikipedia.org/wiki/Taipei_Nangang_Exhibition_Center) — 收錄南港展覽館一館 2005 年 3 月動土、2008 年 3 月啟用、總投資約 1.1 億美元，以及二館後續加蓋的場館建設史與 COMPUTEX 進駐時序。
 
-[^30]: [Wikipedia：COMDEX](https://en.wikipedia.org/wiki/COMDEX) — 收錄 COMDEX 自 1979 年於拉斯維加斯起家，1996 年達 22.5 萬訪客／2,337 家參展商巔峰，2003 年崩跌至 500 家參展商／4 萬訪客，2004 年 MediaLive 公告延期後從未重開的完整時間軸。
+[^30]: [Wikipedia：COMDEX](https://en.wikipedia.org/wiki/COMDEX) — 收錄 COMDEX 1979 年於拉斯維加斯起家、1996 年 22.5 萬參觀人次的巔峰，2000 年 IBM、Apple、Compaq 退出改辦自家活動、九一一後廠商改在飯店開邀請制套房，2003 年最後一屆拉斯維加斯展只剩 500 家參展商、4 萬名參觀者，2004 年 6 月取消當年展覽。
 
-[^31]: [Exhibit City News：The Rise and Fall of COMDEX 1979-2006](https://exhibitcitynews.com/the-rise-and-fall-of-comdex-1979-2006/) — 業界專題回顧 COMDEX 從 1979 年起家到 2003 年崩盤、2004 年宣布延期的 27 年完整興衰史，含逐年訪客與參展商規模對照、網路泡沫破裂與 911 對 IT 展的衝擊分析。
+[^31]: [Exhibit City News：The Rise and Fall of COMDEX 1979-2006](https://exhibitcitynews.com/the-rise-and-fall-of-comdex-1979-2006/) — 業界專題回顧 COMDEX 興衰，記載其巔峰時期「attracted 2,337 exhibitors, 225,000 attendees」，以及 2003 年最後一屆美國場只剩 500 家參展商、4 萬名參觀者。
 
-[^32]: [Tampa Bay Times：COMDEX tech show called off this year（2004-06-28）](https://www.tampabay.com/archive/2004/06/28/comdex-tech-show-called-off-this-year/) — 報導 2004 年 6 月主辦方 MediaLive（Key3Media 重組後）正式公告 COMDEX 延期、IBM 與 Apple 等大廠改辦邀請制發表會的細節，是 COMDEX 退場的關鍵一手新聞。
+[^32]: [Tampa Bay Times：Comdex tech show called off this year（2004-06-28）](https://www.tampabay.com/archive/2004/06/28/comdex-tech-show-called-off-this-year/) — 報導主辦方 MediaLive International 取消 2004 年 COMDEX、並把取消稱為「postponement」，回顧 Dell、IBM、Intel 等大廠停租展位、改在附近飯店租套房接待客戶，以及網路泡沫破裂後主辦單位 Key3Media 破產。
 
-[^33]: [Wikipedia：CeBIT](https://en.wikipedia.org/wiki/CeBIT) — 收錄 CeBIT 自 1986 年從漢諾威工業展（Hannover Messe）獨立、1980-90 年代成為世界第一大 IT 展、2001 年達巔峰 850K 訪客、2018 年 Deutsche Messe 公告停辦的 32 年生命週期，與 Hannover Messe 1984-11 拍板分割的決定背景。
+[^33]: [Wikipedia：CeBIT](https://en.wikipedia.org/wiki/CeBIT) — 收錄 CeBIT 1986 年自漢諾威工業展（Hannover Messe）獨立成展、一度被視為世界最大電腦展、網路泡沫時期巔峰 85 萬參觀人次，以及 Deutsche Messe 2018 年 11 月 28 日宣布因參觀與參展人數下滑停辦、2018 年為最後一屆。
 
-[^34]: [BroadbandTVNews：German trade fair CeBIT cancelled（2018-11-28）](https://www.broadbandtvnews.com/2018/11/28/german-trade-fair-cebit-cancelled/) — Deutsche Messe AG 2018 年 11 月 28 日宣布停辦 CeBIT 的官方新聞，含「due to declining visitor and exhibitioner attendance, CeBIT would be canceled for the foreseeable future」公告逐字。
+[^34]: [BroadbandTVNews：German trade fair CeBIT cancelled（2018-11-28）](https://www.broadbandtvnews.com/2018/11/28/german-trade-fair-cebit-cancelled/) — Jörn Krieger 報導 Deutsche Messe AG 宣布 CeBIT 走過 32 年後停辦、今年即最後一屆，曾經的世界最大電腦展多年來參展與參觀人數持續下滑，數位議題將併入 Hannover Messe。
 
-[^35]: [Wccftech：Intel 14nm Broadwell Q4 2014 delay confirmed](https://wccftech.com/intel-14nm-broadwell-q4-2014-delay-rumor-confirmed/) — 報導 Intel 14 奈米 Broadwell 製程從原訂 Q2 2014 量產延到 Q4 2014、Q1 2015 才完整上市，含製程良率問題與 Tick-Tock 節奏從此被打亂改為 Process-Architecture-Optimization 三年週期的內幕。
+[^35]: [Wccftech：Intel 14nm Broadwell Q4 2014 Delay Rumor Confirmed（2014-02-18）](https://wccftech.com/intel-14nm-broadwell-q4-2014-delay-rumor-confirmed/) — 依外流路線圖報導 Intel 14 奈米 Broadwell 的 Y、U、H 行動版處理器延到 2014 年第四季，M 系列與桌上型版本則維持原時程。
 
-[^36]: [Guru3D：More on Intel 14nm Broadwell Q4 2014 delay](https://www.guru3d.com/news-story/more-on-intel-14nm-broadwell-q4-2014-delay.html) — 補述 Intel 14 奈米 Broadwell 延期的供應鏈影響、原本應該登場的 COMPUTEX 時間點，以及 AMD 在 Intel 卡關期間擬定 Zen 翻盤計劃的時序對照。
+[^36]: [Guru3D：More on Intel 14nm Broadwell Q4 2014 Delay（2014-02-18）](https://www.guru3d.com/news-story/more-on-intel-14nm-broadwell-q4-2014-delay.html) — 補述 Broadwell 延期只限部分行動版處理器（Y、U、H 系列延到 2014 年第四季），並非整個 Broadwell 家族。
 
-[^37]: [Wikipedia：COMPUTEX](https://en.wikipedia.org/wiki/Computex) — 英文維基 COMPUTEX 條目，收錄 2012 全球 PC 出貨首次年減、PC 寒冬時期 COMPUTEX 在媒體敘事中地位下滑、2016 InnoVEX 設立、2018 CeBIT 停辦後 COMPUTEX 重新被注意到等關鍵節點。
+[^37]: [Wikipedia：Tick–tock model](https://en.wikipedia.org/wiki/Tick%E2%80%93tock_model) — 英特爾 Tick-Tock 研發節奏條目，記載 Intel 於 2016 年 3 月的 Form 10-K 年報中放棄 tick–tock，改採製程、架構、優化（process–architecture–optimization）三步走。
 
-[^38]: [Wccftech：AMD Announces Zen 40% IPC Improvement Over Excavator（2016）](https://wccftech.com/amd-zen-architecture-release-schedule-revealed-rolled-server-market/) — 報導 2016 年 6 月 1 日蘇姿丰於 COMPUTEX AMD keynote 主舞台預告 Zen 架構，含「Zen is delivering 40 percent more IPC than our previous processor」逐字、Summit Ridge 8 核工作矽展示與 2017 Q1 Ryzen 消費端時程。
+[^38]: [AMD 新聞稿：AMD Showcases New High-Performance Solutions at COMPUTEX TAIPEI 2016（2016-05-31 EDT）](https://ir.amd.com/news-events/press-releases/detail/691/amd-showcases-new-high-performance-solutions-at-computex-taipei-2016) — AMD 官方新聞稿（台北電，美東時間 5 月 31 日晚間發布，即台北 6 月 1 日），記載 AMD 在 COMPUTEX 2016 首次公開展示高效能 x86 核心「Zen」，並將先用於代號「Summit Ridge」的 AM4 桌上型處理器。
 
-[^39]: [PC Perspective：COMPUTEX 2016 — Here It Is! Your Moment of Zen!（2016-06-01）](https://pcper.com/2016/06/computex-2016-here-it-is-your-moment-of-zen/) — 現場一手報導蘇姿丰 2016 年 6 月 1 日 COMPUTEX keynote 結尾預告 Zen 架構，含「Zen is a from scratch architectural design, for those of us who do those you know it takes a lot of work」逐字、現場 demo 與當時媒體質疑 AMD 「from scratch」承諾的氛圍。
+[^39]: [PC Perspective：Computex 2016: Here It Is! Your Moment of Zen!（2016-06-01）](https://pcper.com/2016/06/computex-2016-here-it-is-your-moment-of-zen/) — Scott Michaud 報導蘇姿丰在 AMD COMPUTEX 2016 keynote 尾聲公布 Zen 架構細節：結束 Bulldozer 路線、Zen「starts from scratch」，AMD 宣稱 IPC 比上一代高 40%，桌上型版本八核心、每核兩個執行緒；並批評台上展示內容不多。
 
-[^40]: [TweakTown：AMD will unveil Polaris GPUs and Zen APUs on June 1（2016）](https://www.tweaktown.com/news/52205/amd-unveil-new-polaris-gpus-zen-apus-june-1/index.html) — 預告 AMD 於 2016 年 6 月 1 日 COMPUTEX 公布 Polaris 顯卡與 Zen APU 的時程，回顧時可對照 AMD 從 2014 蘇姿丰接任到 2016 Zen 預告的兩年戰略佈局。
+[^40]: [TweakTown：AMD will unveil its new Polaris GPUs and Zen APUs on June 1（2016-05-20）](https://www.tweaktown.com/news/52205/amd-unveil-new-polaris-gpus-zen-apus-june-1/index.html) — 預告 AMD 將於 2016 年 6 月 1 日在 COMPUTEX 舉行記者會，發表 Polaris 顯卡與 Zen 相關產品。
 
-[^41]: [Wikipedia：Lisa Su](https://en.wikipedia.org/wiki/Lisa_Su) — 收錄蘇姿丰 1969 年生於台南、3 歲隨家移美紐約皇后區、父親蘇春槐統計學家、母親會計、麻省理工博士、IBM 與 Freescale 經歷、2014 接任 AMD CEO 後推動 Zen 翻盤的完整生平。
+[^41]: [Wikipedia：Lisa Su](https://en.wikipedia.org/wiki/Lisa_Su) — 收錄蘇姿丰 1969 年生於台南、3 歲隨父母移居美國、在紐約皇后區長大、父親為市政府統計學家，2014 年接任 AMD 執行長時公司市值不到 30 億美元、2017 年起推出 Ryzen，以及 AMD 市值於 2026 年 9 月首度突破一兆美元。
 
-[^42]: [Tom's Hardware：Jensen Huang and Lisa Su Family Tree](https://www.tomshardware.com/news/jensen-huang-and-lisa-su-family-tree-shows-how-closely-they-are-related) — 整理黃仁勳與蘇姿丰家族關係：黃仁勳的母親是蘇姿丰祖父的妹妹，兩人為 first cousins once removed，家族同源於台南，並從家族世代角度說明這條罕見的科技 CEO 親屬鏈。
+[^42]: [Tom's Hardware：Jensen Huang and Lisa Su Family Tree Shows How Closely They Are Related（2023-07-01）](https://www.tomshardware.com/news/jensen-huang-and-lisa-su-family-tree-shows-how-closely-they-are-related) — 依台灣家族研究者整理的家譜，說明黃仁勳的祖父即蘇姿丰的曾祖父，兩人為 first cousins once removed，兩人皆生於台南（該文說法）。
 
-[^43]: [BusinessWire：COMPUTEX 2016 InnoVEX 217 startups 22 countries（2016-06-03）](https://www.businesswire.com/news/home/20160603005941/en/COMPUTEX-2016-Exhibit-InnoVEX-Showcasing-Tech-startup-Ecosystem) — 外貿協會 2016 年首屆 InnoVEX 新創特展官方新聞稿，含 217 家新創、22 個國家參展數據與外貿協會 EVP 葉明水「completely surpassed our expectations」逐字。
+[^43]: [科技新報：COMPUTEX 2016 閉幕（2016-06-04）](https://technews.tw/2016/06/04/computex-2016-close/) — 報導 COMPUTEX 2016 閉幕，首屆 InnoVEX「217 個來自全球 22 國的新創團隊」，以及外貿協會副秘書長葉明水在閉幕記者會的談話。
 
-[^44]: [維基百科：資訊月](https://zh.wikipedia.org/wiki/%E8%B3%87%E8%A8%8A%E6%9C%88) — 收錄資訊月由 1980 年「資訊週」起家、1985 年改名「資訊月」、2001 年由台北市電腦同業公會交給民間八個公會聯辦的沿革，以及 2010 年代後參觀與展銷規模逐漸萎縮的觀察。
+[^44]: [維基百科：資訊月](https://zh.wikipedia.org/wiki/%E8%B3%87%E8%A8%8A%E6%9C%88) — 收錄資訊月 1980 年首創時稱「資訊週」、1985 年正式定名「資訊月」，2002 年起主辦單位由資策會與經濟部移交由台北市電腦公會結合國內八大公會籌組的資訊月籌備委員會，以及台北、台中、台南、高雄各區沿革；2025 年仍以「看見AI進行式」為主題舉辦。
 
-[^45]: [Tom's Hardware：Unfiltered COMPUTEX 2026 Day 4 — the B2B shift, and we say farewell to Taipei（2026-06-05）](https://www.tomshardware.com/tech-industry/toms-hardware-unfiltered-computex-2026-day-4-the-b2b-shift-and-we-say-farewell-to-taipei) — Shields/Kampman/Roach/Alcorn 共筆收尾文，整週觀察結論「COMPUTEX 2026 had far more B2B-focused companies in attendance, whereas in the past, the show typically featured strictly consumer products and companies that feed into that ecosystem」逐字。
+[^45]: [Tom's Hardware：Tom's Hardware Unfiltered: Computex 2026, Day 4 — the B2B shift, and we say farewell to Taipei（2026-06-05）](https://www.tomshardware.com/tech-industry/toms-hardware-unfiltered-computex-2026-day-4-the-b2b-shift-and-we-say-farewell-to-taipei) — Shields／Kampman／Roach／Alcorn 共筆收尾文（會員專屬），總編輯 Paul Alcorn 寫道「I also noticed that this Computex has far more business-to-business (B2B) focused companies in attendance. In the past, we typically saw strictly consumer products and the myriad of companies that feed into that ecosystem.」
 
 [^46]: [Tom's Hardware：Unfiltered COMPUTEX 2026 Day 0 — peek behind the curtain（2026-06-01）](https://www.tomshardware.com/tech-industry/toms-hardware-unfiltered-computex-2026-day-0-peek-behind-the-curtain-to-see-how-were-covering-the-biggest-trade-show-of-the-year) — Jeffrey Kampman 開幕前撰文，「In a world where nobody is launching truly new graphics cards, my COMPUTEX week will almost certainly be defined by data center products, integrated graphics processors, and AI accelerators of various shapes and sizes」逐字，為消費端被拋棄敘事提供開幕前的預兆。
 
 [^47]: [PC Gamer：COMPUTEX 2026 has really highlighted the fact that PC gaming tech isn't all about gaming anymore（2026）](https://www.pcgamer.com/hardware/computex-2026-has-really-highlighted-the-fact-that-pc-gaming-tech-isnt-all-about-gaming-anymore/) — PC Gamer 現場觀察文，從遊戲玩家角度回看 COMPUTEX 2026「PC gaming tech isn't all about gaming anymore」的展場景象與感受。
 
-[^48]: [Tom's Hardware：IDC expects PC prices to jump 8% in 2026 due to memory shortages（2026）](https://www.tomshardware.com/tech-industry/idc-expects-average-pc-prices-to-jump-by-up-to-8-percent-in-2026-due-to-crushing-memory-shortages-some-vendors-already-selling-pre-builts-without-ram) — 引 IDC 報告，2026 年第一季消費級 DRAM 漲 110%、SSD 漲 147%、32GB DDR5 套組從 100 美元上下推到 350 美元以上的市場數據。
+[^48]: [Tom's Hardware：IDC expects average PC prices to jump by up to 8% in 2026 due to crushing memory shortages（2025-12-21）](https://www.tomshardware.com/tech-industry/idc-expects-average-pc-prices-to-jump-by-up-to-8-percent-in-2026-due-to-crushing-memory-shortages-some-vendors-already-selling-pre-builts-without-ram) — 引 IDC 更新預測：記憶體短缺下 2026 年 PC 市場可能萎縮 2.4% 至 8.9%，悲觀情境 PC 價格上漲多達 8%；短缺源於 AI 資料中心的 HBM 需求排擠消費級記憶體產能。
 
 [^49]: [Tom's Hardware：AMD RDNA 5 gaming GPUs coming late 2027 according to AIBs at COMPUTEX](https://www.tomshardware.com/pc-components/gpus/amds-rdna-5-gaming-gpus-are-coming-late-next-year-according-to-aibs-at-computex-manufacturers-expect-new-team-red-cards-in-the-second-half-of-2027-alongside-nvidia) — COMPUTEX 2026 現場代工廠透露 AMD RDNA 5 遊戲顯卡推遲至 2027 年下半年、NVIDIA 下一代消費級顯卡同期登場的時程，是消費端被拋棄敘事的硬證據。
 
-[^50]: [DCD：TSMC could account for 24% of Taiwan's electricity consumption by 2030（cite S&P Global）](https://www.datacenterdynamics.com/en/news/tsmc-could-account-for-24-of-taiwans-electricity-consumption-by-2030/) — 引 S&P Global 模型估算：台積電在 2024 年用電約占台灣全國 8%、占工業部門 16%，到 2030 年因晶圓產能比 2023 年多 90% 達 794GW，可能上看 24%。
+[^50]: [DCD：TSMC could account for 24% of Taiwan's electricity consumption by 2030（2024-10-07，引 S&P Global）](https://www.datacenterdynamics.com/en/news/tsmc-could-account-for-24-of-taiwans-electricity-consumption-by-2030/) — 引 S&P Global 報告：台積電用電目前約占台灣總用電 8%，到 2030 年可能升至近 24%；若晶圓出貨比 2023 年多 90%，用電將達 794GW（原文單位）。
 
 [^51]: [公視 PTS：2030 年全台用電量估成長 13% AI 電力需求增 8 倍（2024-07-15）](https://news.pts.org.tw/article/705029) — 引經濟部能源署 2023 年全國供電情勢報告，「AI 科技用電需求，預估也將從 2023 年的 24 萬瓩，增加到 2028 年的 224 萬瓩，足足增加 200 萬瓩、成長幅度達 8 倍」逐字。
 
-[^52]: [數位時代 bnext：台電下令桃園以北拒供資料中心用電（2024-08-26）](https://www.bnext.com.tw/article/80273/taipower-denied-power-provide-to-data-centre-north-of-taoyuan) — 報導 2024 年 8 月初台電投下震撼彈、桃園以北不再核供 5MW 以上資料中心用電的政策，含 2023 年北部用電量 930 億度／發電量 750 億度／供需差距約 200 億度的關鍵數據與曾文生補充「政策僅針對資料中心機房」逐字。
+[^52]: [數位時代（RECCESSARY）：台電下令桃園以北拒供資料中心用電！北台灣為何陷供電瓶頸？（2024-08-26）](https://www.bnext.com.tw/article/80273/taipower-denied-power-provide-to-data-centre-north-of-taoyuan) — 報導 2024 年 8 月初台電投下震撼彈、桃園以北不再核供 5MW 以上資料中心用電，引政院資料「2023年北部用電量930億度，發電量只有750億度，供需差距約200億度」。
 
-[^53]: [CSET Georgetown：Taiwan's Silicon Shield Is Turning Into a Target（2025）](https://cset.georgetown.edu/article/taiwans-silicon-shield-is-turning-into-a-target/) — CSET 與 Lawfare 共同發表的同篇分析，Powers-Riggs 與 Bresnick 撰文，含「Beijing may view going on the offensive as its best shot at accomplishing two strategic objectives at once: achieving 'reunification' and leveling the AI playing field」逐字推論北京戰略動機。
+[^53]: [CSET Georgetown：Taiwan's Silicon Shield Is Turning Into a Target（In The News，2025-08-21）](https://cset.georgetown.edu/article/taiwans-silicon-shield-is-turning-into-a-target/) — CSET 對 Lawfare 同名分析的介紹頁，說明作者為 CSET 的 Sam Bresnick 與 CSIS 的 Aidan Powers-Riggs，並連回 Lawfare 全文。
 
-[^54]: [Newsweek：Is Taiwan's Silicon Shield a Security Guarantee or a Target?（2025-01-22 Kerry Brown 書摘）](https://www.newsweek.com/2025/01/31/taiwans-silicon-shield-security-guarantee-target-2016959.html) — Kerry Brown 著作《Why Taiwan Matters》書摘，含「In the current scenario, TSMC's position makes China covet Taiwan even more」「For all the talk by Taiwanese officials of the 'silicon shield' protecting them, reliance on it as an absolute guarantee of the island's safety and security would be foolhardy」逐字。
+[^54]: [Newsweek：Is Taiwan's Silicon Shield a Security Guarantee or a Target?（2025-01-22，Kerry Brown 書摘）](https://www.newsweek.com/2025/01/31/taiwans-silicon-shield-security-guarantee-target-2016959.html) — Kerry Brown 著作《Why Taiwan Matters》書摘，引中研院吳介民「In the current scenario, TSMC's position makes China covet Taiwan even more」，並由 Brown 寫下「reliance on it as an absolute guarantee of the island's safety and security would be foolhardy」。
 
-[^55]: [Wikipedia：Compal Electronics](https://en.wikipedia.org/wiki/Compal_Electronics) — 仁寶電腦條目，收錄中國昆山、越南、美國、巴西、波蘭、墨西哥、印度（2024 新增）七國產線布局，是「中國加 N」分散策略的台廠代表案例。
+[^55]: [Wikipedia：Compal Electronics](https://en.wikipedia.org/wiki/Compal_Electronics) — 仁寶電腦條目，記載總部在台北、主要生產基地在中國昆山，並在中國、南韓、波蘭、巴西、越南、英國、美國設有據點。（本文正文未直接引用此腳註。）
 
-[^56]: [Mexico News Daily：Foxconn to invest US\$241M in AI server manufacturing in Chihuahua（2024-08-22）](https://mexiconewsdaily.com/business/foxconn-invest-ai-servers-manufacturing-chihuahua/) — 報導鴻海集團旗下 Foxconn Industrial Internet（FII）2024 年 8 月在墨西哥契瓦瓦州華雷斯城（Ciudad Juárez）加碼 2.412 億美元擴產 AI 伺服器的官方新聞，工廠原始啟用於 2005 年。
+[^56]: [Mexico News Daily：Foxconn to invest US$241M in AI server manufacturing in Chihuahua（2024-08-22）](https://mexiconewsdaily.com/business/foxconn-invest-ai-servers-manufacturing-chihuahua/) — 報導鴻海旗下 Foxconn Industrial Internet（FII）投資 2.41 億美元，擴充墨西哥契瓦瓦州華雷斯城（Ciudad Juárez）Óscar Flores 廠的 AI 伺服器產能，該廠 2005 年設立。
 
-[^57]: [SCMP／Reuters：Foxconn builds world's largest Nvidia superchip production facility in Mexico（2024-10-08）](https://www.scmp.com/tech/big-tech/article/3281550/foxconn-builds-worlds-largest-nvidia-superchip-production-facility-mexico-amid-ai-boom) — 報導鴻海資深副總丁朗哲（Benjamin Ting）於 2024 年 10 月 8 日鴻海科技日宣布「We're building the largest GB200 production facility on the planet」「The demand is awfully huge」，投資約 9 億美元、月產能 2 萬台 Blackwell 伺服器、年產 24 萬台，墨西哥瓜達拉哈拉廠 2025-26 上線。
+[^57]: [SCMP：Foxconn builds world's largest Nvidia superchip production facility in Mexico amid AI boom（2024-10-08）](https://www.scmp.com/tech/big-tech/article/3281550/foxconn-builds-worlds-largest-nvidia-superchip-production-facility-mexico-amid-ai-boom) — 報導鴻海資深副總 Benjamin Ting 在鴻海科技日說「We're building the largest GB200 production facility on the planet」「The demand is awfully huge」，董事長劉揚偉稱墨西哥新廠產能將「very, very enormous」但未細說。
 
 [^58]: [Dallas Fed：Taiwan firms key to nearshoring and reshoring to support AI boom（2025）](https://www.dallasfed.org/research/pubs/25trade/a4) — 達拉斯聯邦準備銀行 2025 年貿易報告，收錄英業達／和碩／緯穎於墨西哥華雷斯城設廠 7,500 萬到 2.5 億美元、廣達於蒙特雷加碼 AI 伺服器與電動車零件、墨西哥自動資料處理機器出口 2025 年突破 850 億美元、台廠 2025 年對德州揭露 53 億美元擬定 FDI 等數據。
 
-[^59]: [Z2Data：Why 'China Plus One' Has Become 'Anywhere but China'（2025-03-13 Michael Mariani）](https://www.z2data.com/insights/why-china-plus-one-has-become-anywhere-but-china) — 供應鏈研究公司 Z2Data 分析文，含「What began as the cautious 'China Plus One' strategy—where companies maintained China operations while establishing backup manufacturing elsewhere—has evolved into something far more decisive: 'Anywhere but China'」逐字、台廠分散布局的關鍵時序與動機。
+[^59]: [Z2Data：Why "China Plus One" Has Become "Anywhere but China"（2025-03-13，Michael Mariani）](https://www.z2data.com/insights/why-china-plus-one-has-become-anywhere-but-china) — 供應鏈研究公司 Z2Data 兩篇系列的第一篇，梳理 2020 年代「中國加一」採購策略在貿易戰與地緣緊張下的演變。
 
-[^60]: [The Diplomat：Taiwan Is Rewiring North America's AI Hardware Chain（2025-08）](https://thediplomat.com/2025/08/taiwan-is-rewiring-north-americas-ai-hardware-chain/) — 從地緣戰略角度分析台灣 AI 硬體鏈如何重組北美生產地理（墨西哥／德州／威斯康辛州），補述 Dallas Fed 2025 數據之外的政策推動力與台廠投資決策模式。
+[^60]: [The Diplomat：Taiwan Is Rewiring North America's AI Hardware Chain（2025-08-21）](https://thediplomat.com/2025/08/taiwan-is-rewiring-north-americas-ai-hardware-chain/) — Jorge F. Vuelvas Lomeli 分析鴻海、和碩、廣達把 AI 相關產能移往墨西哥，廣達在新萊昂州承諾投資 10 億美元等布局，以及川普關稅威脅與墨西哥外交的角力。（本文正文未直接引用此腳註。）
+
+[^61]: [The World（PRI）：Global PC shipments down 6.4% in Q4: IDC report](https://theworld.org/stories/2016/07/31/global-pc-shipments-down-64-q4-idc-report) — 原為 2013 年 1 月報導（頁面日期為網站搬遷日），引 IDC：「Global shipments of PCs for all of 2012 were down 3.2 percent to 352.4 million」，並指 2012 年第四季出貨年減 6.4%。
+
+[^62]: [SIA × BCG：Strengthening the Global Semiconductor Supply Chain in an Uncertain Era（2021，兩頁摘要）](https://www.semiconductors.org/wp-content/uploads/2021/03/SIA-BCG_Global-Value-Chain_2-pager.pdf) — 美國半導體產業協會與波士頓顧問公司 2021 年報告摘要：「100% of the world's most advanced (below 10 nanometers) semiconductor manufacturing capacity is currently located in Taiwan (92%) and South Korea (8%)」。
+
+[^63]: [數位時代：知道自己的位置，才知道跟別人差多遠（一）（2013-04-15）](https://www.bnext.com.tw/article/27351/BN-ARTICLE-27351) — 介紹上銀科技「成立於1989年，全球第三大精密滾珠螺桿及線性傳動元件廠」，研發中心遍布台灣、日本、德國、俄國與以色列。
+
+[^64]: [公視新聞：台電董事長曾文生談桃園以北資料中心供電（2024-08-15）](https://news.pts.org.tw/article/710156) — 報導台電董事長曾文生說明「桃園以北5MW資料中心不供電是只針對資料中心機房」，「而非其他研發中心、超級電腦等投資」。
+
+[^65]: [自由時報：COMPUTEX 2026開幕主題演講 高通總裁暨執行長打頭陣（2026-03-17）](https://ec.ltn.com.tw/article/breakingnews/5373035) — 外貿協會宣布高通總裁暨執行長 Cristiano Amon 擔任 COMPUTEX 2026 開幕主題演講主講人，「主題演講將於6月1日下午在南港展覽館2館7樓登場」。
+
+[^66]: [工商時報：高通艾蒙 COMPUTEX 2026 主題演講（2026-06-01 15:44）](https://www.ctee.com.tw/news/20260601701471-430503) — 當天報導「高通（Qualcomm）執行長艾蒙（Cristiano Amon）1日在台北國際電腦展（COMPUTEX 2026）發表主題演講」，確認演講於 6 月 1 日舉行。
