@@ -24,24 +24,12 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent.parent.parent
 
-# Path → Category 推導（capitalized folder name 對應 12 大主題）
-PATH_TO_CATEGORY = {
-    "About": "About",
-    "History": "History",
-    "Geography": "Geography",
-    "Culture": "Culture",
-    "Food": "Food",
-    "Art": "Art",
-    "Music": "Music",
-    "Technology": "Technology",
-    "Nature": "Nature",
-    "People": "People",
-    "Society": "Society",
-    "Economy": "Economy",
-    "Lifestyle": "Lifestyle",
-    "Resources": "Resources",
-    "Language": "Language",
-}
+# Path → Category 推導（src/config/categories.json 的 14 個資料夾）
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_NAMES  # noqa: E402
+
+# 資料夾名就是 frontmatter category 值；Resources、Language 不是文章分類，只在這裡補
+PATH_TO_CATEGORY = {f: f for f in (*FOLDER_NAMES, "Resources", "Language")}
 
 
 def parse_frontmatter(text: str):

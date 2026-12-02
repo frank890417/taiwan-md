@@ -43,6 +43,7 @@ from pathlib import Path
 from typing import Any, Iterator
 
 from ..types import FileTarget, Severity, Violation
+from ...categories import CATEGORY_FOLDERS
 
 
 CHECK_NAME = "viz-health"
@@ -159,16 +160,10 @@ def _known_modules() -> frozenset[str]:
     return found if len(found) >= _MIN_EXPECTED_MODULES else frozenset()
 
 # tw-article（2026-08-19）：每列 `分類/slug[ | 摘要]`，目標檔必須存在
-# knowledge/<Cat>/<slug>.md。分類對照與 src/utils/articles-index.ts CATEGORY_MAPPING
-# 一致（URL 段小寫 → 資料夾名）；不 import TS，這裡是 python 側的鏡像。
+# knowledge/<Cat>/<slug>.md。分類對照（URL 段小寫 → 資料夾名）讀 src/config/categories.json，
+# 跟站體同一張表（scripts/tools/lib/categories.py）。
 _KNOWLEDGE_ROOT = Path(__file__).resolve().parents[5] / "knowledge"
-_TW_ARTICLE_CATS = {
-    "about": "About", "history": "History", "geography": "Geography",
-    "culture": "Culture", "food": "Food", "art": "Art", "music": "Music",
-    "technology": "Technology", "nature": "Nature", "people": "People",
-    "society": "Society", "economy": "Economy", "lifestyle": "Lifestyle",
-    "politics": "Politics",
-}
+_TW_ARTICLE_CATS = dict(CATEGORY_FOLDERS)
 
 # 來源列：標籤清單從 renderer 的 VIZ_STRINGS.srcPrefix + _SRC_EXTRA_LABELS 推導，
 # 不在本檔維護第二份語言清單（跟 _known_modules() 同一個 SSOT 原則）。

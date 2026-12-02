@@ -77,10 +77,11 @@ sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lang-sync"))
 from langs import ALL_TRANSLATION_LANGS  # noqa: E402
 
 LANG_DIRS = set(ALL_TRANSLATION_LANGS)
-CATEGORIES = {
-    "About", "Art", "Culture", "Economy", "Food", "Geography", "History",
-    "Lifestyle", "Music", "Nature", "People", "Politics", "Society", "Technology",
-}
+# 分類資料夾名：src/config/categories.json（經 scripts/tools/lib/categories.py）
+sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lib"))
+from categories import FOLDER_NAMES  # noqa: E402
+
+CATEGORIES = set(FOLDER_NAMES)
 SERIES_MARKERS = ("系列", "batch", "umbrella", "series", "共通說明", "pick list",
                   "Tier", "Round 2", "P0×5", "P0x5", "候選）", "Peek")
 
