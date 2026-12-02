@@ -1,22 +1,22 @@
 ---
-title: 'Wu Ming-yi: usando olhos compostos para escrever de volta o Taiwan que desapareceu'
-description: 'De "Registro das Borboletas Perdidas" a "Crônicas da Bicicleta Roubada", do desaparecido Zhonghua Mall à lista longa do Booker — como o professor do Departamento de Literatura Chinesa da Universidade Nacional Dong Hwa, Wu Ming-yi, usa erudição e romance para fazer o mundo ver simultaneamente os insetos, as bicicletas e as memórias de guerra de uma ilha. A tradução internacional e a transmídia são consequências dos olhos compostos, não o contrário; a linha da nacionalidade serve apenas para dar espessura.'
+title: 'Wu Ming-yi: Escrevendo de volta a Taiwan desaparecida através de olhos compostos'
+description: 'O filho caçula de uma loja de sapatos, que cresceu entre as arcadas e passarelas do Shopping Zhonghua, iniciou sua escrita sobre a natureza aos 29 anos com "O Diário das Borboletas Perdidas" e hoje é professor no Departamento de Língua e Literatura Chinesa da Universidade Dong Hwa. Ele coloca insetos, bicicletas, o shopping desaparecido e a ilha de lixo do Pacífico sob o mesmo par de olhos compostos: em 2011, "O Mágico na Passarela" trouxe de volta ao papel o extinto Shopping Zhonghua; em 2018, a tradução para o inglês de seu livro de 2015, "O Roubo da Bicicleta", foi selecionada para a longa lista do International Booker Prize, tornando-o o primeiro escritor taiwanense a alcançar tal feito.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'literatura de Taiwan',
-    'escrita da natureza',
-    'O Homem de Olhos Compostos',
-    'Crônicas da Bicicleta Roubada',
-    'O Mágico da Passarela',
-    'Zhonghua Mall',
-    'Prêmio Booker Internacional',
-    'Shi Dailun',
+    'Literatura Taiwanesa',
+    'Escrita sobre a Natureza',
+    'Homem de Olhos Compostos',
+    'O Roubo da Bicicleta',
+    'O Mágico na Passarela',
+    'Shopping Zhonghua',
+    'International Booker Prize',
+    'Shidailun',
     'Hualien',
-    'Universidade Nacional Dong Hwa',
-    'literatura ecológica',
+    'Universidade Dong Hwa',
+    'Literatura Ecológica',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-11-18T16:31:33.749739+00:00'
+translatedAt: '2026-12-02T20:35:36.851013+00:00'
 ---
 
 # Wu Ming-yi: usando olhos compostos para escrever de volta o Taiwan que desapareceu
