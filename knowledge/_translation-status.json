@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-03T03:50:24+08:00",
-    "zhCommitHead": "516c6a5fa0",
+    "lastUpdated": "2026-12-03T04:04:54+08:00",
+    "zhCommitHead": "2daeba8813",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -52,32 +52,32 @@
       },
       "fr": {
         "total_zh": 1200,
-        "fresh": 1182,
+        "fresh": 1183,
         "stale": 8,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 3,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1200,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 15,
-        "metadata_stale": 3,
+        "metadata_stale": 2,
         "missing": 3,
         "orphan": 0
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1180,
-        "stale": 10,
+        "fresh": 1181,
+        "stale": 9,
         "metadata_stale": 7,
         "missing": 3,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1184,
-        "stale": 8,
+        "fresh": 1185,
+        "stale": 7,
         "metadata_stale": 5,
         "missing": 3,
         "orphan": 0
@@ -37464,20 +37464,18 @@
         "id": {
           "path": "id/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "f024e87e7a",
-          "sourceContentHash": "sha256:a50aa44ff04babb9",
-          "sourceBodyHash": "sha256:729d7ab175048563",
-          "translatedAt": "2026-11-20T09:53:27.181078+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:53204fc8cdcc05a0",
+          "sourceBodyHash": "sha256:308aaeecf6d9f871",
+          "translatedAt": "2026-12-02T19:52:00.185776+00:00",
           "translationLastCommit": "5d926110",
           "translationLastModified": "2026-11-20T19:44:04+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 52652,
+          "bytes": 52720,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
@@ -100492,8 +100490,8 @@
           "sourceContentHash": "sha256:57b8751916b8f704",
           "sourceBodyHash": "sha256:c8c39491cfe61765",
           "translatedAt": "2026-12-02T19:02:34.936448+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "2daeba88",
+          "translationLastModified": "2026-12-03T03:50:24+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 70805,
@@ -100536,18 +100534,18 @@
         "pt": {
           "path": "pt/Politics/2026-local-elections-taiwan.md",
           "translatedFrom": "Politics/2026 九合一選舉.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:0598c68f67d9dae4",
-          "sourceBodyHash": "sha256:a62248f87fd69728",
-          "translatedAt": "2026-08-04T06:18:09+08:00",
+          "sourceCommitSha": "979985e91d",
+          "sourceContentHash": "sha256:57b8751916b8f704",
+          "sourceBodyHash": "sha256:c8c39491cfe61765",
+          "translatedAt": "2026-12-02T19:51:20.119669+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 39,
-          "bytes": 56155,
+          "footnoteDefs": 43,
+          "bytes": 72543,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (43→39)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Politics/2026-local-elections-taiwan.md",
@@ -115474,11 +115472,11 @@
           "sourceContentHash": "sha256:c2aa8f15ab2b1700",
           "sourceBodyHash": "sha256:7119ad62eb825546",
           "translatedAt": "2026-12-02T18:17:45.958313+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "2daeba88",
+          "translationLastModified": "2026-12-03T03:50:24+08:00",
           "inferred": false,
           "footnoteDefs": 92,
-          "bytes": 74176,
+          "bytes": 74190,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -160682,20 +160680,18 @@
         "fr": {
           "path": "fr/People/wu-ming-yi.md",
           "translatedFrom": "People/吳明益.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "d0a3d68bdb",
           "sourceContentHash": "sha256:4084ed4b3480a75a",
           "sourceBodyHash": "sha256:70f421624b5717be",
-          "translatedAt": "2026-09-18T10:03:15.006598+00:00",
+          "translatedAt": "2026-12-02T19:50:51.266387+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 49834,
+          "bytes": 50048,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/wu-ming-yi.md",
@@ -162122,20 +162118,18 @@
         "vi": {
           "path": "vi/People/lin-yu-ting-boxer.md",
           "translatedFrom": "People/林郁婷.md",
-          "sourceCommitSha": "28abca0209",
+          "sourceCommitSha": "3a631dabd5",
           "sourceContentHash": "sha256:09760565d9bd5a64",
           "sourceBodyHash": "sha256:985c4de8119ecefa",
-          "translatedAt": "2026-11-28T23:54:05.291965+00:00",
+          "translatedAt": "2026-12-02T19:51:05.042185+00:00",
           "translationLastCommit": "36db6617",
           "translationLastModified": "2026-11-29T08:19:03+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 41066,
+          "bytes": 41201,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/lin-yu-ting-boxer.md",
