@@ -20,6 +20,7 @@
  * 在 iframe 裡會讓回報的高度跟著外框一路長高。
  */
 import '../styles/global.css';
+import '../styles/embed-layout.css';
 import type { Lang } from '../config/languages';
 import { getLanguage } from '../config/languages';
 import { useTopicsT } from '../i18n/topics';
@@ -28,6 +29,7 @@ import { withBrand } from '../utils/pageTitle';
 import { absoluteUrl } from '../utils/tools/jsonld';
 import { EMBED_MESSAGE_TYPE } from '../utils/tools/embed';
 import { useEmbedT } from '../i18n/embed';
+import identity from '../data/brand/identity.json';
 
 export interface Props {
   /** 工具名稱，寫進 <title>。 */
@@ -61,6 +63,14 @@ const selfEmbedHref = absoluteUrl(
   dynamic ? '/embed/' : `/embed/?tool=${encodeURIComponent(toolPath)}`,
 );
 const selfEmbedLabel = useEmbedT(lang)('self.embed');
+// 底部的島形標誌：直接用識別系統 SSOT（identity.json 的 px32 小尺寸版本）畫，
+// 橫條用文字色、t=1 那條用臺灣青；深淺色跟著 --id-* 自動換，不必兩張圖。
+// 16px 以下時大標誌的細條會糊成一條斜線，所以用專為小尺寸設計的 32 格版本。
+const markRects = (
+  identity as {
+    px32: { x: number; y: number; w: number; h: number; t: number }[];
+  }
+).px32;
 ---
 
 <!doctype html>
@@ -113,20 +123,26 @@ const selfEmbedLabel = useEmbedT(lang)('self.embed');
           aria-label={t('embed.footer.open')}
           title={t('embed.footer.open')}
         >
-          <img
-            class="tf-mark tf-mark--light"
-            src="/brand/taiwanmd-mark.svg"
-            alt=""
-            width="9"
-            height="16"
-          />
-          <img
-            class="tf-mark tf-mark--dark"
-            src="/brand/taiwanmd-mark-dark.svg"
-            alt=""
-            width="9"
-            height="16"
-          />
+          <svg
+            class="tf-mark"
+            viewBox="8 4 15 25"
+            width="12"
+            height="20"
+            aria-hidden="true"
+            shape-rendering="crispEdges"
+          >
+            {
+              markRects.map((r) => (
+                <rect
+                  x={r.x}
+                  y={r.y}
+                  width={r.w}
+                  height={r.h}
+                  class={r.t ? 'tf-mark-tropic' : undefined}
+                />
+              ))
+            }
+          </svg>
           <span>Taiwan.md</span>
         </a>
         {
@@ -169,109 +185,3 @@ const selfEmbedLabel = useEmbedT(lang)('self.embed');
     </script>
   </body>
 </html>
-
-<style>
-  /*
-   * 內嵌板外殼，照識別系統 v2（tokens.css 的 --id-*；SSOT src/data/brand/identity.json）。
-   * 工具內嵌板：一般底色、內容自己排版，底部一列品牌。
-   * 內容小卡（dynamic）：iframe 背景透明，卡片與底部包成一張「紙」（paper-2、圓角、無框線），
-   * 放在任何網站上都是一個完整的 Taiwan.md 物件。
-   * 不要站上 body 的漸層底，也不要撐滿視窗高（高度由內容決定，送給外層調 iframe）。
-   */
-  .tf-embed {
-    margin: 0;
-    padding: 0.75rem;
-    background: var(--id-paper);
-    background-image: none;
-    color: var(--id-ink-1);
-    font-family: var(--font-interface);
-    font-size: 0.95rem;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  .tf-embed--sheet {
-    padding: 2px;
-    background: transparent;
-  }
-  .tf-embed--sheet .tf-embed-frame {
-    background: var(--id-paper-2);
-    border-radius: 18px;
-    overflow: hidden;
-  }
-  .tf-embed-body {
-    min-width: 0;
-  }
-  .tf-embed-foot {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.3rem 0.9rem;
-    margin-top: 0.75rem;
-    font-size: 0.76rem;
-    line-height: 1.5;
-    color: var(--id-ink-3);
-  }
-  .tf-embed--sheet .tf-embed-foot {
-    margin-top: 0;
-    padding: 0.6rem 1rem 0.75rem;
-  }
-  .tf-embed-foot p {
-    margin: 0;
-  }
-  .tf-embed-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    color: var(--id-ink-1);
-    font-weight: 700;
-    letter-spacing: 0.01em;
-    text-decoration: none;
-  }
-  .tf-mark {
-    display: block;
-    width: 9px;
-    height: 16px;
-  }
-  .tf-mark--dark {
-    display: none;
-  }
-  :global([data-theme='dark']) .tf-mark--light {
-    display: none;
-  }
-  :global([data-theme='dark']) .tf-mark--dark {
-    display: block;
-  }
-  .tf-embed-brand:hover span,
-  .tf-embed-brand:focus-visible span {
-    color: var(--id-brand);
-  }
-  .tf-embed-source {
-    flex: 1 1 10rem;
-    min-width: 0;
-    overflow-wrap: anywhere;
-  }
-  .tf-embed-source :global(a) {
-    color: var(--id-ink-2);
-  }
-  .tf-embed-source-label {
-    margin-inline-end: 0.4em;
-    font-weight: 700;
-  }
-  .tf-embed-self {
-    margin-inline-start: auto;
-    color: var(--id-ink-3);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .tf-embed-self:hover,
-  .tf-embed-self:focus-visible {
-    color: var(--id-brand);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .tf-embed :global(a:focus-visible) {
-    outline: 2px solid var(--id-brand);
-    outline-offset: 2px;
-    border-radius: 4px;
-  }
-</style>

@@ -29,13 +29,7 @@ const t = useEmbedT('zh-TW');
 const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
 ---
 
-<EmbedLayout
-  title="用語小卡"
-  lang="zh-TW"
-  canonical="/terminology/"
-  sourceNote={t('term.source')}
-  dynamic
->
+<EmbedLayout title="用語小卡" lang="zh-TW" canonical="/terminology/" dynamic>
   <script type="application/json" id="twmd-term-dict" set:html={payload} />
   <article class="emb-card et" data-et aria-busy="true">
     <div class="emb-skeleton" aria-hidden="true">

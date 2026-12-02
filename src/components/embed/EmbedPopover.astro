@@ -31,6 +31,7 @@ const dir = getLanguage(lang)?.dir ?? 'ltr';
 
 <dialog
   class="emp"
+  tabindex="-1"
   data-embed-popover
   dir={dir}
   data-copied={t('embed.copied')}
@@ -221,6 +222,8 @@ const dir = getLanguage(lang)?.dir ?? 'ltr';
       copyBtn.dataset.gaLabel = `copy_${kind}`;
       render();
       dlg.showModal();
+      // 焦點放在面板本身（不讓關閉鈕一打開就亮一圈外框），Tab 一下就進到控制項
+      dlg.focus({ preventScroll: true });
     });
 
     dlg
@@ -468,6 +471,9 @@ const dir = getLanguage(lang)?.dir ?? 'ltr';
     font-size: 0.76rem;
     line-height: 1.65;
     color: var(--id-ink-3);
+  }
+  .emp:focus {
+    outline: none;
   }
   .emp :focus-visible {
     outline: 2px solid var(--id-brand);
