@@ -1360,8 +1360,8 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .naming-card code {
-    background: #e0e7ff;
-    color: #1e40af;
+    background: var(--id-brand-soft);
+    color: var(--id-brand-strong);
     padding: 0.1em 0.4em;
     border-radius: 4px;
     font-size: 0.9em;
@@ -1369,7 +1369,7 @@ const today = new Date().toISOString().slice(0, 10);
 
   /* Vision */
   .vision-block {
-    background: linear-gradient(135deg, #eff6ff, #f0fdf4);
+    background: linear-gradient(135deg, var(--id-brand-soft), #f0fdf4);
     border-radius: 16px;
     padding: 2.5rem;
     margin-top: 3rem;
@@ -1414,7 +1414,7 @@ const today = new Date().toISOString().slice(0, 10);
   .stat-number {
     font-size: 2rem;
     font-weight: 800;
-    color: #1e40af;
+    color: var(--id-brand-strong);
     line-height: 1;
   }
 
@@ -1696,8 +1696,8 @@ const today = new Date().toISOString().slice(0, 10);
 
   .guide-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 24px rgba(30, 64, 175, 0.1);
-    border-color: #1e40af;
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--id-brand) 10%, transparent);
+    border-color: var(--id-brand);
   }
 
   .guide-icon {
@@ -1723,7 +1723,7 @@ const today = new Date().toISOString().slice(0, 10);
 
   .guide-card-cta {
     font-weight: 600;
-    color: #1e40af;
+    color: var(--id-brand-strong);
     font-size: 0.95rem;
   }
 
@@ -1755,7 +1755,7 @@ const today = new Date().toISOString().slice(0, 10);
     border-radius: 16px;
     object-fit: cover;
     object-position: center;
-    box-shadow: 0 8px 24px rgba(30, 64, 175, 0.15);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--id-brand) 15%, transparent);
   }
 
   .founder-info h3 {
@@ -1772,7 +1772,7 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .founder-tagline {
-    color: #1e40af;
+    color: var(--id-brand-strong);
     font-size: 1rem;
     margin-bottom: 1.5rem;
     font-weight: 500;
@@ -1787,8 +1787,8 @@ const today = new Date().toISOString().slice(0, 10);
 
   .founder-quote {
     font-style: italic;
-    color: #1e40af;
-    border-left: 3px solid #1e40af;
+    color: var(--id-brand-strong);
+    border-left: 3px solid var(--id-brand);
     padding: 0.5rem 0 0.5rem 1.25rem;
     margin: 1.25rem 0 1.5rem;
     font-size: 1.05rem;
@@ -1817,8 +1817,8 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .tag {
-    background: #e0e7ff;
-    color: #1e40af;
+    background: var(--id-brand-soft);
+    color: var(--id-brand-strong);
     padding: 0.35rem 0.85rem;
     border-radius: 20px;
     font-size: 0.9rem;
@@ -1908,9 +1908,9 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .link-inline:hover {
-    border-color: #1e40af;
+    border-color: var(--id-brand);
     transform: translateY(-1px);
-    box-shadow: 0 2px 8px rgba(30, 64, 175, 0.1);
+    box-shadow: 0 2px 8px color-mix(in srgb, var(--id-brand) 10%, transparent);
   }
 
   .link-inline .link-icon {
@@ -1987,7 +1987,7 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .team-role {
-    color: #1e40af;
+    color: var(--id-brand-strong);
     font-size: 1rem;
     margin-bottom: 1.5rem;
     font-weight: 500;
@@ -2006,7 +2006,7 @@ const today = new Date().toISOString().slice(0, 10);
 
   .team-link {
     display: inline-block;
-    color: #1e40af;
+    color: var(--id-brand-strong);
     font-weight: 500;
     text-decoration: none;
     transition: color 0.3s ease;
@@ -2014,7 +2014,7 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .team-link:hover {
-    color: #1d4ed8;
+    color: var(--id-brand);
   }
 
   /* 貢獻者整合到協作團隊 */
@@ -2105,7 +2105,7 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .contributors-cta a {
-    color: #3b82f6;
+    color: var(--color-accent);
     font-weight: 500;
   }
 
@@ -2193,7 +2193,7 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .contact-card a {
-    color: #1e40af;
+    color: var(--id-brand-strong);
     text-decoration: none;
     font-weight: 500;
     font-size: 0.95rem;
@@ -2240,25 +2240,25 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .btn-primary {
-    background: #1e40af;
-    color: white;
+    background: var(--id-brand);
+    color: var(--id-on-brand);
   }
 
   .btn-primary:hover {
-    background: #1d4ed8;
+    background: var(--id-brand-strong);
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(30, 64, 175, 0.2);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--id-brand) 20%, transparent);
   }
 
   .btn-outline {
-    background: white;
-    color: #1e40af;
-    border: 2px solid #1e40af;
+    background: var(--id-paper);
+    color: var(--id-brand-strong);
+    border: 2px solid var(--id-brand);
   }
 
   .btn-outline:hover {
-    background: #1e40af;
-    color: white;
+    background: var(--id-brand);
+    color: var(--id-on-brand);
     transform: translateY(-1px);
   }
 
@@ -2439,7 +2439,7 @@ const today = new Date().toISOString().slice(0, 10);
     margin-top: 1rem;
   }
   .sponsor-note a {
-    color: #3b82f6;
+    color: var(--color-accent);
   }
 
   .supporter-link {
@@ -2676,13 +2676,13 @@ const today = new Date().toISOString().slice(0, 10);
   }
 
   .faq-answer a {
-    color: #2563eb;
+    color: var(--color-accent);
     text-decoration: underline;
     text-underline-offset: 2px;
   }
 
   .faq-answer a:hover {
-    color: #1d4ed8;
+    color: var(--id-brand);
   }
 
   .faq-answer strong {

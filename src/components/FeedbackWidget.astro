@@ -52,7 +52,7 @@ const url =
 <style is:global>
   #twmd-feedback {
     --twmd-fb-accent: #1a3c34;
-    --twmd-fb-accent2: #2563eb;
+    --twmd-fb-accent2: var(--color-accent);
   }
   /* ── UI chrome 字體固定走系統 stack（issue #1316）──
    *
@@ -235,7 +235,8 @@ const url =
   .twmd-fb-input:focus {
     outline: none;
     border-color: var(--twmd-fb-accent2);
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    box-shadow: 0 0 0 3px
+      color-mix(in srgb, var(--color-accent) 12%, transparent);
   }
   .twmd-fb-primary {
     display: inline-flex;

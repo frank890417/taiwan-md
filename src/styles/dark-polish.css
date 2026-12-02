@@ -932,7 +932,7 @@
 }
 /* 查證狀態 pill (.article-card-stage，2026-08-18) — 沿用 §curation 深色面
  * 同一套 color-mix(accent) 配方（見上方 .curation-notice / .curation-badge
- * dark 規則），accent 在 dark token 是淺藍 #60a5fa，跟 --color-ink 的近白
+ * dark 規則），accent 在 dark token 是臺灣青 #45c2ab（2026-12-02 前是淺藍 #60a5fa），跟 --color-ink 的近白
  * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。 */
 :root[data-theme='dark'] .explore-page .article-card-stage.is-incubating,
 :root[data-theme='dark'] .latest-page .article-card-stage.is-incubating,
@@ -1373,7 +1373,8 @@
   color: var(--color-ink-soft);
 }
 /* Inactive filter pills (bg-white / #e2e8f0 border / #64748b text). The
- * active pill keeps its #3b82f6 blue fill (JS-toggled, reads on dark). */
+ * active pill reads --color-accent / --id-on-brand (JS-toggled), which
+ * flip with the theme on their own（2026-12-02 識別色換裝）. */
 :root[data-theme='dark'] .changelog-page .filter-pill[class~='bg-white'] {
   background-color: var(--color-surface);
   border-color: var(--color-border);
@@ -1412,16 +1413,25 @@
   border-color: var(--color-border);
 }
 /* TimelineDayNav (.timeline-nav-*: #64748b link / #94a3b8 month+count).
- * IntersectionObserver toggles bg-[#eff6ff]/text-[#1e40af] active — that
- * light-blue active tint vanishes on dark, rebuild as accent tint. */
-:root[data-theme='dark'] .changelog-page .timeline-nav-link {
-  color: var(--color-ink-soft);
-}
+ * IntersectionObserver toggles bg-[var(--id-brand-soft)] /
+ * text-[var(--id-brand-strong)] on the active link（2026-12-02 起，原本是
+ * 淺藍 #eff6ff／#1e40af）. Both tokens have dark values, so the active state
+ * needs no override here; only the inactive link color is lifted.
+ * The active link carries both classes, so it must not fall under the
+ * inactive rule below — :not() keeps the token color winning. */
 :root[data-theme='dark']
   .changelog-page
-  .timeline-nav-link[class~='bg-[#eff6ff]'] {
-  background-color: color-mix(in srgb, var(--color-accent) 16%, transparent);
-  color: var(--color-accent);
+  .timeline-nav-link:not([class~='text-[var(--id-brand-strong)]']) {
+  color: var(--color-ink-soft);
+}
+/* 目前位置仍要明寫：連結的 hover class（hover:bg-[#f1f5f9] / hover:text-[#1e293b]）
+ * 會被下方 [class*='bg-[#f1f5f9]'] / [class*='text-[#1e293b]'] 兩條子字串規則
+ * 命中，把作用中的那一條蓋成白字淡底（2026-12-02 驗收時量到）。 */
+:root[data-theme='dark']
+  .changelog-page
+  .timeline-nav-link[class~='text-[var(--id-brand-strong)]'] {
+  background-color: var(--id-brand-soft);
+  color: var(--id-brand-strong);
 }
 :root[data-theme='dark'] .changelog-page .timeline-nav-count {
   color: var(--color-ink-soft);
