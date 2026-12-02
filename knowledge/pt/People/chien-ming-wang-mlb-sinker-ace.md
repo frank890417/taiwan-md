@@ -1,6 +1,6 @@
 ---
-title: 'Chien-Ming Wang: da Jianxing Junior High, sinker fez os Yankees vencerem duas temporadas'
-description: 'Nascido em Tainan em 1980, Chien-Ming Wang é o arremessador mais representativo da história do beisebol taiwanês nos EUA. Estudou na Jianxing Junior High em Tainan, estreou nas Grandes Ligas em 2005. Em 2006, com 19 vitórias e 6 derrotas, dividiu o título de maior vencedor da Liga Americana com Santana (primeiro asiático a consegui-lo); em 2007, repetiu 19 vitórias e 7 derrotas. Em junho de 2008, uma lesão ao correr as bases mudou sua carreira. O documentário "Late Life: The Chien-Ming Wang Story" estreou em 2018; foi coach de bullpen da seleção de Taipé Chinesa no WBC 2023 e no WBSC Premier12 2024.'
+title: 'Chien-Ming Wang: De Jianxing Junior High School para o mundo, seu slider garantiu duas temporadas de vitórias para os Yankees'
+description: 'O arremessador destro que partiu da escola Jianxing em Tainan e chegou à MLB pelo New York Yankees em 2005. Em 2006, com um recorde de 19 vitórias e 6 derrotas, empatou como líder de vitórias da Liga Americana com Santana, tornando-se o primeiro arremessador asiático na história da MLB a conquistar esse título, além de conseguir a primeira vitória de um arremessador asiático em uma série de divisão nos playoffs. Em 2007, registrou novamente 19 vitórias e 7 derrotas, sendo incluído na lista de 100 pessoas mais influentes da revista Time. Após uma reviravolta em sua carreira devido a uma entorse no tornoito direito em junho de 2008, ele retornou à MLB aos 36 anos em 2016 e, em 2024, participou da conquista do campeonato no WBSC Premier12 como treinador de bullpen da seleção de Taiwan, traçando uma trajetória de quatro etapas: auge, lesão, retorno e legado.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Beisebol',
     'MLB',
     'Yankees',
-    'Arremessador nos EUA',
-    'Seleção de Taipé Chinesa',
+    'Arremessadores na MLB',
+    'Seleção de Taiwan',
   ]
 subcategory: '體育'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 9
 translatedFrom: 'People/王建民.md'
-sourceCommitSha: '0f8fae0ae'
-sourceContentHash: 'sha256:88ba1e028cceec90'
-sourceBodyHash: 'sha256:d72e85599f59782f'
-translatedAt: '2026-07-30T03:55:56+08:00'
+sourceCommitSha: 'a68b05946f'
+sourceContentHash: 'sha256:6e820d74f0971c6c'
+sourceBodyHash: 'sha256:a28d05a823931c55'
+translatedAt: '2026-12-02T09:18:30.725515+00:00'
 ---
 
 # Chien-Ming Wang: da Jianxing Junior High, sinker fez os Yankees vencerem duas temporadas
@@ -93,27 +93,27 @@ Em 14 de dezembro de 2018, o documentário "Late Life: The Chien-Ming Wang Story
 
 O cerne do documentário não é a estrutura narrativa heroica de praxe, mas justamente o "depois" que foi submerso pelo halo do auge: um arremessador que esteve perto do topo, mas mesmo após a lesão escolheu continuar arremessando — essa escolha em si já é a resposta.
 
-## 2023-2024: coach de bullpen da seleção de Taipé Chinesa
+## 2023-2024: Treinador de bullpen da Equipe de Taiwan
 
-No World Baseball Classic (WBC) de 2023, Wang Chien-Ming atuou como coach de bullpen da seleção de Taipé Chinesa. [^5] Durante o período de treinamento, ele mesmo entrava em campo para arremessar batting practice aos rebatedores, e depois brincou dizendo que "o corpo todo doía".
+No World Baseball Classic (WBC) de 2023, Wang Chien-Ming atuou como treinador de bullpen da Equipe de Taiwan. [^5] Durante o período de treinamento, ele pessoalmente entrou em campo para lançar bolas de aquecimento e auxiliar no treino dos batedores; após a sessão, brincou dizendo que estava "com o corpo todo dolorido".
 
-No WBSC Premier12 de 2024, Wang Chien-Ming voltou a ser coach de bullpen da seleção de Taipé Chinesa, compondo com o manager Tseng Hao-chu (曾豪駒), o chefe de comissão técnica e coach de catchers Kao Chih-kang (高志綱), os coaches de rebatida Peng Cheng-min (彭政閔) e Lin Yueh-ping (林岳平) o que a mídia chamou de "comissão técnica de heróis". [^5] Naquela edição do Premier12, a seleção de Taipé Chinesa conquistou o título, o primeiro campeonato mundial de beisebol adulto na história de Taiwan; a função de coach de bullpen de Wang Chien-Ming foi um dos bastidores desse resultado histórico.
+No WBSC Premier12 de 2024, Wang Chien-Ming assumiu novamente o cargo de treinador de bullpen da Equipe de Taiwan, compondo uma comissão técnica chamada pela mídia de "Corpo de Treinadores Heróis", ao lado do técnico principal Tseng Hao-chu, do treinador principal e catcher Kao Chih-kang, e dos treinadores de rebatida Peng Cheng-min e Lin Yueh-ping. [^5] Naquela edição do Premier12, a Equipe de Taiwan conquistou o título, marcando a primeira vez na história do beisebol taiwanês que um campeonato mundial de beisebol amador foi vencido; o papel de Wang Chien-Ming como treinador de bullpen foi um dos elementos fundamentais por trás desse resultado histórico.
 
-Do arremessador abridor de 19 vitórias na televisão da lanchonete de café da manhã, ao coach de bullpen da seleção de Taipé Chinesa ao lado do montículo, o papel de Wang Chien-Ming mudou, mas sua distância do beisebol de Taiwan nunca mudou.
+Do arremessador de 19 vitórias visto na televisão das lanchonetes ao vulto ao lado do montinho de arremesso como treinador de bullpen da Equipe de Taiwan, o papel de Wang Chien-Ming mudou, mas sua proximidade com o beisebol de Taiwan permaneceu a mesma.
 
-**Dito comum → leitura mais precisa**: Wang Chien-Ming costuma ser rotulado como "o arremessador trágico cuja carreira acabou após a lesão ao correr bases em 2008". Mas a leitura mais precisa é: ele é **um dos poucos jogadores taiwaneses nos EUA que voltou duas vezes às Grandes Ligas após a lesão, e depois se transformou em coach da seleção de Taipé Chinesa participando de uma equipe campeã**. Sua carreira não é uma curva de "queda livre após o auge", mas uma trajetória completa em quatro atos: "auge, lesão, retorno, legado"; a completude desse arco é rara na história do beisebol taiwanês nos EUA.
+**Expressão comum → Leitura mais precisa**: Wang Chien-Ming é frequentemente rotulado como "o jogador trágico cuja carreira terminou após uma lesão ao correr bases em 2008". Mas a leitura mais precisa é: ele foi um dos **poucos jogadores que atuaram nos EUA e, após a lesão, conseguiram retornar às Grandes Ligas por duas vezes e, posteriormente, transitar para a carreira de treinador na Equipe de Taiwan, participando de uma conquista de título**. Sua carreira não foi uma curva de "queda livre após o auge", mas sim uma trajetória completa em quatro estágios: "auge, lesão, retorno e legado". A integridade dessa trajetória é rara na história do beisebol taiwanês nos EUA.
 
-> 🎙️ **Nota do curador**: "Linha de rebatedores da lanchonete de café da manhã" era originalmente um apelido de torcedores, mas capturou com precisão a relação entre Wang Chien-Ming e Taiwan em 2006-2007: não era adoração unidirecional de fãs por uma estrela, mas um ritual bidirecional. A estrutura temporal das manhãs de Taiwan foi temporariamente reorganizada pelo ciclo de aberturas de um arremessador do outro lado do Pacífico.
+> 🎙️ **Nota do Curador**: O termo "lineup das lanchonetes" era originalmente apenas um apelido usado pelos fãs, mas ele captura com precisão a relação entre Wang Chien-Ming e Taiwan entre 2006 e 2007; não era uma adoração unilateral dos fãs por um jogador estrela, mas um ritual de via dupla. A estrutura temporal das manhãs em Taiwan foi brevemente reorganizada pelo ciclo de partidas de um arremessador do outro lado do Pacífico.
 >
-> A história do card do McDonald's explica a especialidade daquela época mais do que as 19 vitórias em si. Um combo de café da manhã de uma marca estrangeira, por causa de um canhoto de Tainan, virou veículo de transmissão da cultura beisebolística nas ruas de Taiwan. Essa sobreposição de "comércio × emoção × nação" dificilmente se replicaria em outros atletas depois.
+> A história dos cartões colecionáveis do McDonald's explica a singularidade daquela era melhor do que as próprias 19 vitórias. Um combo de café da manhã de uma marca estrangeira tornou-se, por causa de um arremessador destro de Tainan, um meio de transmissão da cultura do beisebol nas ruas de Taiwan. Essa sobreposição de "comércio × emoção × identidade nacional" dificilmente foi replicada em outros atletas posteriormente.
 >
-> A corrida de bases de 15 de junho de 2008 é um dos "pequenos eventos, grandes consequências" mais discutidos da história do beisebol. Uma ação normal de correr bases mudou o resto da carreira de um arremessador. Mas Wang Chien-Ming não deixou que aquele dia o definisse; o retorno em 2016, o documentário de 2018, a posição de coach na comissão técnica campeã do Premier12 2024 são as respostas posteriores que ele continuou escrevendo.
+> A corrida de bases em 15 de junho de 2008 é um dos casos de "pequeno evento, grandes consequências" mais discutidos na história do beisebol. Um movimento normal de corrida alterou todo o restante da carreira profissional de um arremessador. Mas Wang Chien-Ming não permitiu que aquele dia o definisse; seu retorno em 2016, o documentário de 2018 e seu papel no corpo técnico campeão do Premier12 em 2024 são as respostas contínuas que ele escreveu.
 
-Os arremessadores taiwaneses nos EUA após Chen Wei-yin (陳偉殷) herdaram a possibilidade aberta por Wang Chien-Ming de que "arremessadores asiáticos podem sobreviver na AL East". Mas a posição de Wang Chien-Ming na narrativa do beisebol de Taiwan vai além de predecessor técnico: ele foi o ponto de ignição que levou o entusiasmo nacional pelo beisebol a um pico histórico; esse entusiasmo depois se converteu na atenção contínua a arremessadores nos EUA como [Chen Wei-yin](/pt/people/chen-wei-yin-mlb-pitcher/) e [Ku Hung-chih (郭泓志)](/pt/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), e também na ressonância nacional daquela noite do título do Premier12.
+A presença de arremessadores taiwaneses na MLB após Chen Wei-yin herdou a possibilidade aberta por Wang Chien-Ming de que "arremessadores asiáticos podem sobreviver na AL East". No entanto, o lugar de Wang Chien-Ming na narrativa do beisebol de Taiwan vai além de ser um veterano técnico; ele foi o ponto de ignição que elevou o entusiasmo popular pelo beisebol ao ápice histórico. Esse entusiasmo transformou-se posteriormente no interesse contínuo por arremessadores nos EUA como [Chen Wei-yin](/pt/people/chen-wei-yin-mlb-pitcher/) e [Kuo Hong-chih](/pt/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), e também na ressonância nacional durante a noite da conquista do título no Premier12.
 
-Da Jianxing Junior High em Tainan, ao Yankee Stadium, ao segundo da torção ao correr bases, ao Kansas City Royals, ao documentário "Late Life", ao coach de bullpen da seleção de Taipé Chinesa, a carreira de Wang Chien-Ming é uma linha que, apesar de múltiplos altos e baixos, continua se estendendo; não é uma história de pico único. A sequência de nomes da linha de rebatedores que a avó da lanchonete decorou agora é marca fixa na memória do beisebol de Taiwan; e na frente dessa sequência, está um canhoto que partiu da Jianxing Junior High, usou o sinker para fazer os Yankees vencerem duas temporadas, e depois continuou à beira do beisebol.
+Da escola secundária Jianxing em Tainan, ao Yankee Stadium, pelo segundo de torção ao correr bases, passando pelos Kansas City Royals, o documentário 《後勁》 (Late Life) e chegando ao cargo de treinador de bullpen da Equipe de Taiwan, a carreira de Wang Chien-Ming é uma linha que continua se estendendo apesar das diversas oscilações, não sendo apenas uma história de um único pico. Os nomes dos jogadores que as senhoras das lanchonetes decoravam agora são marcas fixas na memória do beisebol de Taiwan; e à frente dessa lista de nomes está o arremessador destro de Tainan que partiu da Jianxing Junior High, usou seu _sinker_ para dar duas temporadas de vitórias aos Yankees e continua, até hoje, presente no beisebol.
 
-**Leitura adicional**: [Chien-Ming Wang — Wikipédia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Trailer do documentário "Late Life: The Chien-Ming Wang Story"](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision: aqueles anos em que enlouquecemos juntos com Wang Chien-Ming](https://www.sportsv.net/articles/72833)
+**Leitura complementar**: [Wang Chien-Ming — Wikipédia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Trailer do documentário 《後勁：王建民》 (Late Life: Wang Chien-Ming)](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision: Aqueles anos em que enlouquecemos juntos com Wang Chien-Ming](https://www.sportsv.net/articles/72833)
 
 ## Referências
 
