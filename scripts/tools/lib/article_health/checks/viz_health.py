@@ -83,7 +83,55 @@ _DATA_MODULES = {
     "tw-stat",
     "tw-arc",
     "tw-multiples",
+    # 2026-12-02 pulse-embed：外部互動地圖也要標來源（資料由對方的站提供，
+    # 署名在 iframe 裡；文章這一側仍要寫清楚是誰的地圖、資料從哪來）。
+    "tw-map",
 }
+
+# tw-map 視角列格式（2026-12-02）：鏡像 article-render.ts `parseMapView()` 的驗證。
+# 這是第二把尺（REFLEXES #83）：renderer 改格式時這裡要同步，契約測試
+# tests/article-map.test.mjs 用同一組合格／不合格樣本鎖住 renderer 那一側。
+_MAP_LAYER_RE = re.compile(r"^[A-Za-z][A-Za-z0-9]{1,40}$")
+_MAP_NUM_RE = re.compile(r"^-?\d+(\.\d+)?$")
+_MAP_WHEN_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(\s+\d{1,2})?$")
+_MAP_OPT_RE = re.compile(r"^(rsys=[a-z0-9-]+(,[a-z0-9-]+)*|theme=(dark|light))$")
+_MAP_BLOCKED = {"plaActivity"}
+
+
+def _map_row_problem(line: str) -> str | None:
+    """回傳這列 tw-map 視角列的問題描述；合格回 None。"""
+    cols = [c.strip() for c in line.split("|")]
+    if not 3 <= len(cols) <= 5:
+        return "欄位數要 3–5 欄：`名稱 | 圖層 | 經度,緯度,縮放 | (日期 小時) | (選項)`"
+    name, layers, cam = cols[0], cols[1], cols[2]
+    if not name:
+        return "缺視角名稱"
+    keys = [k.strip() for k in layers.split(",") if k.strip()]
+    if not keys or len(keys) > 6:
+        return "圖層要 1–6 個，逗號分隔"
+    for k in keys:
+        if k in _MAP_BLOCKED:
+            return f"圖層 `{k}` 由 renderer 擋下（涉政治敏感，先過哲宇）"
+        if not _MAP_LAYER_RE.match(k):
+            return f"圖層 key `{k}` 格式不合"
+    nums = [c.strip() for c in cam.split(",")]
+    bounds = [(-180, 180), (-85, 85), (0, 20), (0, 85), (-180, 180)]
+    if not 3 <= len(nums) <= 5:
+        return "相機要寫 `經度,緯度,縮放[,傾角[,方位]]`"
+    for v, (lo, hi) in zip(nums, bounds):
+        if not _MAP_NUM_RE.match(v) or not lo <= float(v) <= hi:
+            return f"相機數值 `{v}` 不合格或超出範圍"
+    if len(cols) >= 4 and cols[3]:
+        if not _MAP_WHEN_RE.match(cols[3]):
+            return "日期欄要寫 `YYYY-MM-DD` 或 `YYYY-MM-DD 小時`"
+        parts = cols[3].split()
+        if len(parts) == 2 and int(parts[1]) > 23:
+            return "小時要 0–23"
+    if len(cols) == 5:
+        for opt in cols[4].split():
+            if not _MAP_OPT_RE.match(opt):
+                return f"選項 `{opt}` 不認得（只收 rsys= 與 theme=dark|light）"
+    return None
 
 # fenced tw-* block：```tw-xxx\n …內容… \n```
 # `[a-z-]` 而非 `[a-z]`：翻壞的名字可能帶額外連字號，要抓得到才報得出來。
@@ -345,6 +393,47 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                     "fence 的語言標識當文字翻掉了（例：tw-bars → tw-vars）——"
                     "模組名屬於語法，任何語言都保持原樣。"
                 ),
+            )
+
+    # ── F. tw-map 視角列格式（2026-12-02）──────────────────────────────────
+    # 放在只跑 zh 的 return 之前：babel 會翻視角名稱，也可能把圖層 key 或相機
+    # 數字翻壞，譯文壞列一樣只會被 renderer 靜默丟掉，所以全語系都要驗。
+    # renderer 對不合格列靜默丟棄（安全邊界，不能讓作者寫出任意 iframe 網址），
+    # 所以寫錯的視角在頁面上只會「少一個」，沒有任何訊息。這裡在 commit 前叫出來。
+    for m in _FENCE_RE.finditer(body):
+        if m.group(1) != "tw-map":
+            continue
+        content = m.group(2)
+        block_line = body[: m.start()].count("\n") + 1
+        rows = 0
+        for i, raw in enumerate(content.split("\n")):
+            line = raw.strip()
+            if not line or "|" not in line or _SRC_RE.search(line):
+                continue
+            rows += 1
+            problem = _map_row_problem(line)
+            if problem:
+                yield Violation(
+                    check=CHECK_NAME,
+                    severity=Severity.HARD,
+                    message=f"`tw-map` 視角列不合格，renderer 會整列丟掉：{problem}",
+                    line=block_line + 1 + i,
+                    snippet=line,
+                    editorial_ref=EDITORIAL_REF_SHAPE,
+                    fix_suggestion=(
+                        "照 graph.md §四 tw-map：`名稱 | flights,ships | 120.9,23.7,6.6 "
+                        "| 2026-08-06 8 | rsys=trtc`"
+                    ),
+                )
+        if rows > 4:
+            yield Violation(
+                check=CHECK_NAME,
+                severity=DEFAULT_SEVERITY,
+                message=f"`tw-map` 有 {rows} 個視角，renderer 只取前 4 個。",
+                line=block_line,
+                snippet="```tw-map …",
+                editorial_ref=EDITORIAL_REF_SHAPE,
+                fix_suggestion="一個模組回答一件事；多出來的視角拆到另一段或刪掉。",
             )
 
     # A/B/C 是中文 SSOT 的檢查（來源、指示語、幾何），翻譯沿用同一份幾何，

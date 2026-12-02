@@ -1,6 +1,6 @@
 # Taiwan.md feedback 子系統 — Supabase 設定
 
-> 這層是「隔離失敗域」。掛了只影響登入/留言,主站（GitHub Pages 靜態）無感。
+> 這層是「隔離失敗域」。掛了只影響登入/留言,主站（Cloudflare 上的靜態檔）無感。
 > 完整架構：[reports/feedback-login-system-design-2026-06-01.md](../reports/feedback-login-system-design-2026-06-01.md)
 
 ## 哲宇要做的事（一次性,~15 分鐘）

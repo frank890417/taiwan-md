@@ -1,6 +1,6 @@
 """link-target：只差大小寫的站內連結（2026-10-02）。
 
-GitHub Pages 跑在分大小寫的 Linux 上，macOS 本機不分。`/Society/颱風假`、
+正式站分大小寫（原本的 GitHub Pages 與 2026-11-29 起的 Cloudflare 都是），macOS 本機不分。`/Society/颱風假`、
 `/technology/ai人工智慧產業` 在維護者本機點得到、部署上去是 404。以前分類大小寫
 先被轉小寫才比對（中文連結沒有語言前綴，Phase 1 正則管不到），一律判 ok。
 """

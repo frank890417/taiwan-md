@@ -249,7 +249,7 @@ bun dev           # 或 npm run dev — 啟動前自動 sync (~16s) → http://l
 >
 > - `npm install` → postinstall hook
 > - `npm run dev` → 啟動前 sync
-> - `npm run build` → prebuild 第一步（CF Pages CI 自動 cover）
+> - `npm run build` → prebuild 第一步（部署 CI 也自動跑）
 >
 > 平常 dev 開著 + Astro HMR 自動 reload。手動重 sync：`npm run sync`。完整背景：[reports/sync-architecture-evolution-2026-05-12.md](./reports/sync-architecture-evolution-2026-05-12.md) + [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
@@ -274,7 +274,7 @@ taiwan-md/
 └── CODE_OF_CONDUCT / SECURITY  ← 社群規範
 ```
 
-**Tech:** Astro v6 · GitHub Pages · marked.js · D3.js · Google Fonts (Noto Serif TC)<br>
+**Tech:** Astro v6 · Cloudflare Workers · marked.js · D3.js · Google Fonts (Noto Serif TC)<br>
 **SSOT:** All content lives in `knowledge/`. Website is a projection. `scripts/core/sync.sh` syncs to `src/content/`.<br>
 **SEO:** JSON-LD · Open Graph · per-article OG cards (`/og/[category]/[slug]`) · Twitter Cards · RSS · `<meta ai-summary>`<br>
 **i18n:** zh-TW (default SSOT) + en + ja + ko + es + fr + vi + id + pt + hi + ar + ru + de — 13 languages via the translation cascade<br>

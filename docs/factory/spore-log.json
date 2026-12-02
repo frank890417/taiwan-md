@@ -1857,6 +1857,28 @@
       "template": "B (冷知識型 — 認知衝突 reveal，meta 公告變體)",
       "url": "https://x.com/taiwandotmd/status/2091212353874678264",
       "highlight": "同 #175 內容，X 單則 inline 連結"
+    },
+    {
+      "id": 177,
+      "date": "2026-12-02",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "embed-嵌入式小卡上線",
+      "category": "meta",
+      "template": "站方公告（新功能上線，你知道嗎開場短版）",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
+      "highlight": "嵌入式小卡上線公告：文章／台灣用語／台灣數據三種小卡＋嵌入中心，配圖五張（1080 方形，真卡片截圖）；連 /embed/。草稿與圖在 reports/announcements/embed-launch-2026-12-02/"
+    },
+    {
+      "id": 178,
+      "date": "2026-12-02",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "embed-嵌入式小卡上線",
+      "category": "meta",
+      "template": "站方公告（新功能上線，你知道嗎開場短版）",
+      "url": "https://x.com/taiwandotmd/status/2128011875770343745",
+      "highlight": "同 Threads 版：嵌入式小卡上線公告，連 /embed/"
     }
   ]
 }

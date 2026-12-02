@@ -1,5 +1,6 @@
-# 回應標頭規則（Cloudflare Workers 靜態資產會讀這個檔；GitHub Pages 不讀，放著無害）。
-# 目的是讓 Cloudflare 上的行為跟原本在 GitHub Pages 上一致。
+# 回應標頭規則（Cloudflare Workers 靜態資產會讀這個檔）。
+# 寫的時候目的是讓 Cloudflare 上的行為跟原本在 GitHub Pages 上一致；
+# 2026-12-02 起 GitHub Pages 冷備份也拿掉了，正式站只在 Cloudflare。
 # 背景：reports/cloudflare-migration-plan-2026-11-28.md
 
 # 這是公開的靜態站，所有檔案都允許別的網站讀（GitHub Pages 原本就是這樣）。
@@ -13,6 +14,11 @@
 
 # 文字類的檔要明講是 UTF-8，不然中文在某些瀏覽器與工具裡會變亂碼
 /raw/*
+  Content-Type: text/markdown; charset=utf-8
+
+# 譯文的 raw 檔在語言前綴底下（/en/raw/、/ja/raw/⋯），上面那條比對不到。
+# 2026-12-02 實測：這些路徑只回 text/markdown、沒帶 charset，補上。
+/:lang/raw/*
   Content-Type: text/markdown; charset=utf-8
 
 /api/*

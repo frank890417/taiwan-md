@@ -536,9 +536,11 @@ export default defineConfig({
   // 2026-07-17: generated redirects merged in from config/redirects-generated
   // .json (slug-unification renames + monitor-404 observed dead URLs with
   // resolvable targets; producer: scripts/core/generate-redirects.mjs, runs in
-  // prebuild). Deploy platform truth is GitHub Pages — _redirects files are
-  // NOT supported there, meta-refresh stubs are the only native redirect path.
-  // Inline entries below win on key collision (spread order).
+  // prebuild). Inline entries below win on key collision (spread order).
+  // 2026-12-02：當初寫這段時部署在 GitHub Pages，不讀 _redirects，meta-refresh
+  // stub 是唯一的導向方式。2026-11-29 起正式站在 Cloudflare，public/_redirects
+  // 也會被讀（真的 301）。兩層現在同時存在、沒有互相打架（12-02 實測 268 條
+  // _redirects 全部 301 到 200）；要不要收成一層是另一件事，這裡先照舊。
   //
   // 2026-07-24: 整張表過 resolveRedirectTargets() existence-aware 解析 —
   // 語言文章型目標的譯文被 quarantine 暫時刪除時，stub canonical 會指向

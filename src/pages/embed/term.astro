@@ -1,0 +1,231 @@
+---
+/**
+ * /embed/term/?id=<詞條 id> — 用語小卡（台灣用語詞庫，給別的網站用 iframe 嵌入）。
+ *
+ * 主角是台灣說法。「算不算中國用語」那句話不在這裡寫：瀏覽器端呼叫
+ * src/utils/terminology-wording.ts 的 termWording()／termGloss()，跟 /terminology/{id}
+ * 同一支函式（四層說法，OBSERVER-QUEUE #76 C）。零佐證的條目（unverified）照實降級
+ * 措辭並標「來源待查證」。資料：/api/embed/terms/{分片}.json（build-embed-data.mjs）。
+ *
+ * 取向是保存台灣說法，不是抓支語：卡片標題寫「台灣說法」，不寫「中國用語」
+ * （diary/2026-11-25-221405-reach-mining 那則「如果不是支語我就轉發了」）。
+ * 設計：reports/design-embed-modules-2026-12-02.md §5.3
+ */
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+import '../../styles/embed-cards.css';
+import { useEmbedT, type EmbedKey } from '../../i18n/embed';
+
+const keys: EmbedKey[] = [
+  'term.eyebrow',
+  'term.china',
+  'term.hongkong',
+  'term.example',
+  'term.unverified',
+  'term.more',
+  'term.notFound',
+  'term.source',
+];
+const t = useEmbedT('zh-TW');
+const payload = JSON.stringify(Object.fromEntries(keys.map((k) => [k, t(k)])));
+---
+
+<EmbedLayout title="用語小卡" lang="zh-TW" canonical="/terminology/" dynamic>
+  <script type="application/json" id="twmd-term-dict" set:html={payload} />
+  <article class="emb-card et" data-et aria-busy="true">
+    <div class="emb-skeleton" aria-hidden="true">
+      <span></span><span></span>
+    </div>
+  </article>
+</EmbedLayout>
+
+<script>
+  import { termShard } from '../../utils/embed/shard.mjs';
+  import {
+    scrubTermField,
+    hasTermEvidence,
+    termWording,
+    termGloss,
+  } from '../../utils/terminology-wording';
+  import {
+    el,
+    readJson,
+    trackedUrl,
+    externalLink,
+    finishCard,
+    showEmpty,
+    fetchJson,
+    sizeParam,
+    watchSize,
+  } from '../../utils/embed/runtime';
+
+  type Entry = {
+    tw: string;
+    cn: string;
+    cnRaw?: string;
+    hk?: string;
+    cat?: string;
+    fk?: string;
+    origin?: string;
+    twPath?: string;
+    cnPath?: string;
+    forkPoint?: string;
+    forkCause?: string;
+    ex?: string;
+    note?: string;
+  };
+
+  const L = readJson<Record<string, string>>('twmd-term-dict');
+  const root = document.querySelector<HTMLElement>('[data-et]')!;
+  const id = (new URLSearchParams(location.search).get('id') || '')
+    .trim()
+    .normalize('NFC');
+
+  const fail = () => showEmpty(root, L['term.notFound']);
+
+  async function main() {
+    if (!id) return fail();
+    const shard = await fetchJson<Record<string, Entry>>(
+      `/api/embed/terms/${termShard(id)}.json`,
+    );
+    const e = shard?.[id];
+    if (!e) return fail();
+
+    // 跟 /terminology/[id].astro body 同一套前處理
+    const origin = scrubTermField(e.origin);
+    const fields = {
+      origin,
+      taiwanPath: scrubTermField(e.twPath),
+      chinaPath: scrubTermField(e.cnPath),
+      forkPoint: scrubTermField(e.forkPoint),
+      forkCause: scrubTermField(e.forkCause),
+      usageExample: scrubTermField(e.ex),
+      usageNote: scrubTermField(e.note),
+    };
+    const taiwanTerms = e.tw.split(/\s*\/\s*/).filter(Boolean);
+    const taiwanPrimary = taiwanTerms[0] || e.tw;
+    const evidenced = hasTermEvidence(fields);
+    const forkKey = e.fk || '';
+    const wording = termWording({
+      china: e.cn,
+      taiwanPrimary,
+      taiwanAlts: taiwanTerms.slice(1).join('、'),
+      forkKey,
+      evidenced,
+    });
+    const gloss = termGloss({
+      origin,
+      china: e.cn,
+      taiwanTerms,
+      forkKey,
+      category: e.cat || '',
+    });
+
+    const pageUrl = trackedUrl(
+      `/terminology/${encodeURIComponent(id)}/`,
+      'term',
+    );
+
+    const head = el('div', 'et-head');
+    const eyebrow = el('p', 'emb-eyebrow');
+    const bars = el('span', 'emb-bars');
+    bars.setAttribute('aria-hidden', 'true');
+    bars.append(el('i'), el('i'), el('i'));
+    eyebrow.append(bars, document.createTextNode(L['term.eyebrow']));
+    head.append(eyebrow);
+    head.append(el('p', 'emb-title et-tw', taiwanTerms.join(' / ')));
+    const cn = el('p', 'et-cn');
+    cn.append(el('span', 'et-label', L['term.china']));
+    cn.append(el('span', 'et-cn-word', e.cnRaw || e.cn));
+    head.append(cn);
+    if (e.hk) {
+      const hk = el('p', 'et-cn');
+      hk.append(el('span', 'et-label', L['term.hongkong']));
+      hk.append(el('span', 'et-cn-word', e.hk));
+      head.append(hk);
+    }
+
+    const body = el('div', 'et-body');
+    if (wording.bucket === 'unverified') {
+      body.append(el('p', 'emb-pill is-caution', L['term.unverified']));
+    }
+    body.append(el('p', 'et-lead', wording.lead));
+    // 小尺寸只留台灣說法、對岸說法與一句答案；字義與例句在中、大尺寸出現
+    if (gloss.gloss) body.append(el('p', 'et-gloss emb-hide-s', gloss.gloss));
+    if (fields.usageExample) {
+      const ex = el('p', 'et-ex emb-hide-s');
+      ex.append(el('span', 'et-label', L['term.example']));
+      ex.append(document.createTextNode(fields.usageExample));
+      body.append(ex);
+    }
+    body.append(externalLink(pageUrl, 'emb-more', L['term.more']));
+
+    root.replaceChildren(head, body);
+    watchSize(root, sizeParam(new URLSearchParams(location.search)));
+    root.dataset.bucket = wording.bucket;
+    finishCard(root, {
+      openHref: pageUrl,
+      title: `${taiwanPrimary}（台灣說法）`,
+      selfQuery: `term=${encodeURIComponent(id)}`,
+    });
+  }
+
+  main();
+</script>
+
+<style is:global>
+  /* 用語卡獨有的版面（識別系統 v2；共用部分在 styles/embed-cards.css）。
+   * 主角是台灣說法：大字、標題字體；對岸常見說法退成一行小字，不加刪除線、不下判斷，
+   * 判斷交給下面那句 termWording 的四層說法。小尺寸只留詞與一句答案。 */
+  .et-head {
+    padding: 1.1rem 1.2rem 0.2rem;
+  }
+  .et-tw {
+    margin: 0.35rem 0 0.4rem;
+    font-size: 2.1rem;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+  }
+  .et.emb-s .et-tw {
+    font-size: 1.7rem;
+  }
+  .et.emb-l .et-tw {
+    font-size: 2.6rem;
+  }
+  .et-cn {
+    margin: 0.1rem 0 0;
+    font-size: 0.88rem;
+    color: var(--id-ink-3);
+  }
+  .et-label {
+    display: inline-block;
+    margin-inline-end: 0.6em;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--id-ink-3);
+  }
+  .et-cn-word {
+    color: var(--id-ink-2);
+  }
+  .et-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 0.8rem 1.2rem 0.2rem;
+  }
+  .et-lead,
+  .et-gloss,
+  .et-ex {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    color: var(--id-ink-1);
+  }
+  .et-gloss,
+  .et-ex {
+    color: var(--id-ink-2);
+  }
+  .et .emb-more {
+    margin-top: 0.1rem;
+  }
+</style>

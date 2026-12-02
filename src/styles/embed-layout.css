@@ -1,0 +1,104 @@
+/*
+ * embed-layout.css — EmbedLayout（/embed/ 底下所有內嵌板）的外殼樣式。
+ * 原本寫在 EmbedLayout.astro 的 <style>；2026-12-02 搬出來成獨立全域樣式（class 一律 tf-embed 前綴），
+ * 理由：astro dev 對這個 layout 的 scoped style 兩次送出舊版快取，改樣式看不到；搬出來也讓
+ * 工具內嵌板與內容小卡共用同一份外殼樣式更清楚。
+ */
+/*
+   * 內嵌板外殼，照識別系統 v2（tokens.css 的 --id-*；SSOT src/data/brand/identity.json）。
+   * 工具內嵌板：一般底色、內容自己排版，底部一列品牌。
+   * 內容小卡（dynamic）：iframe 背景透明，卡片與底部包成一張「紙」（paper-2、圓角、無框線），
+   * 放在任何網站上都是一個完整的 Taiwan.md 物件。
+   * 不要站上 body 的漸層底，也不要撐滿視窗高（高度由內容決定，送給外層調 iframe）。
+   */
+.tf-embed {
+  margin: 0;
+  padding: 0.75rem;
+  background: var(--id-paper);
+  background-image: none;
+  color: var(--id-ink-1);
+  font-family: var(--font-interface);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.tf-embed--sheet {
+  padding: 2px;
+  background: transparent;
+}
+.tf-embed--sheet .tf-embed-frame {
+  background: var(--id-paper-2);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.tf-embed-body {
+  min-width: 0;
+}
+.tf-embed-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.9rem;
+  margin-top: 0.75rem;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--id-ink-3);
+}
+.tf-embed--sheet .tf-embed-foot {
+  margin-top: 0;
+  padding: 0.6rem 1rem 0.75rem;
+}
+.tf-embed-foot p {
+  margin: 0;
+}
+.tf-embed-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--id-ink-1);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+.tf-mark {
+  display: block;
+  width: 12px;
+  height: 20px;
+  fill: var(--id-ink-1);
+}
+.tf-mark-tropic {
+  fill: var(--id-brand);
+}
+.tf-embed-brand:hover span,
+.tf-embed-brand:focus-visible span {
+  color: var(--id-brand);
+}
+.tf-embed-source {
+  flex: 1 1 10rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tf-embed-source a {
+  color: var(--id-ink-2);
+}
+.tf-embed-source-label {
+  margin-inline-end: 0.4em;
+  font-weight: 700;
+}
+.tf-embed-self {
+  margin-inline-start: auto;
+  color: var(--id-ink-3);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tf-embed-self:hover,
+.tf-embed-self:focus-visible {
+  color: var(--id-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tf-embed a:focus-visible {
+  outline: 2px solid var(--id-brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

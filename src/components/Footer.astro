@@ -1,4 +1,5 @@
 ---
+import { useEmbedT } from '../i18n/embed';
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
 import { resolveStaticHref } from '../utils/staticRoutes';
 import { appStoreUrl, appStoreBadge } from '../config/ios-app';
@@ -445,6 +446,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         <a href={navHref('/terminology')}>{t('nav.terminology')}</a>
         <a href={navHref('/terminology/converter')}>{label.converter}</a>
         <a href={navHref('/tools')}>{label.tools}</a>
+        <a href={navHref('/embed')}>{useEmbedT(lang)('center.name')}</a>
       </div>
       {/* 資料室 · data & instruments */}
       <div class={COL_CLASS}>

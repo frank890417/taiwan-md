@@ -248,7 +248,7 @@ renderFooter()              → timestamp
 ```bash
 npm run dev             # 開 dev server 即時預覽
 npx astro build         # 完整 build（~80-90s, 939 pages）
-git add -A && git push  # push 後 GitHub Pages 自動部署
+git add -A && git push  # push 後 deploy.yml 自動部署到 Cloudflare
 ```
 
 ---

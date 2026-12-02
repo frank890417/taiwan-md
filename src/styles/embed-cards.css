@@ -1,0 +1,156 @@
+/*
+ * embed-cards.css — 內容小卡（/embed/card/、/embed/term/、/embed/stat/）共用樣式。
+ *
+ * 視覺照識別系統 v2（tokens.css 的 --id-*，SSOT src/data/brand/identity.json）：
+ *   - 卡片沒有框線、沒有色條。外層 EmbedLayout 的 .tf-embed--sheet 把卡片和底部包成一張
+ *     paper-2 圓角的「紙」，放在任何網站上都是一個完整的物件。
+ *   - 標題用站上的標題字（--font-title，宋體系），內文 --font-interface。
+ *   - 動作（閱讀全文、看完整詞條）用臺灣青 --id-brand；「還在進化／待查證」用九重葛 --id-signal。
+ *   - 標誌語彙：識別標誌是十條等高的橫條（島形）。這裡用三條長短不一的橫條當小眉標（.emb-bars），
+ *     只出現在眉標前，不拿來當裝飾框。
+ * 卡片由瀏覽器端組出來，Astro 的 scoped style 碰不到動態元素，所以是全域樣式、class 一律 emb- 開頭。
+ * 設計：reports/design-embed-modules-2026-12-02.md §九、§十二
+ */
+
+.emb-card {
+  color: var(--id-ink-1);
+  background: transparent;
+  animation: emb-in 260ms ease-out both;
+}
+@keyframes emb-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .emb-card {
+    animation: none;
+  }
+}
+
+/* 眉標：三條橫條（取自島形標誌的等高橫條）＋小字 */
+.emb-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--id-ink-3);
+}
+.emb-bars {
+  display: inline-grid;
+  gap: 2px;
+  flex: none;
+}
+.emb-bars i {
+  display: block;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--emb-bar, var(--id-ink-1));
+}
+.emb-bars i:nth-child(1) {
+  width: 10px;
+  margin-inline-start: 4px;
+}
+.emb-bars i:nth-child(2) {
+  width: 14px;
+  background: var(--id-brand);
+}
+.emb-bars i:nth-child(3) {
+  width: 9px;
+  margin-inline-start: 1px;
+}
+
+.emb-title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 700;
+  line-height: 1.38;
+  letter-spacing: 0.01em;
+  color: var(--id-ink-1);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+/* 查證狀態小標：進化中／待查證（九重葛）、深度查證（臺灣青） */
+.emb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0.12rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.6;
+  background: var(--id-brand-soft);
+  color: var(--id-brand-strong);
+  width: fit-content;
+}
+.emb-pill.is-caution {
+  background: var(--id-signal-soft);
+  color: var(--id-signal);
+}
+
+/* 卡片底部「閱讀全文／看完整詞條／看資料台灣」 */
+.emb-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--id-brand);
+  text-decoration: none;
+}
+.emb-more::after {
+  content: '';
+}
+a.emb-more:hover,
+a.emb-more:focus-visible,
+a:hover .emb-more,
+a:focus-visible .emb-more {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.emb-empty {
+  margin: 0;
+  padding: 1.1rem 1.2rem;
+  font-size: 0.9rem;
+  color: var(--id-ink-3);
+}
+
+/* 讀取中骨架 */
+.emb-skeleton {
+  padding: 1.1rem 1.2rem;
+  display: grid;
+  gap: 0.55rem;
+}
+.emb-skeleton span {
+  height: 0.85rem;
+  border-radius: 6px;
+  background: var(--id-paper-3);
+}
+.emb-skeleton span:nth-child(2) {
+  height: 1.4rem;
+  width: 78%;
+}
+.emb-skeleton span:nth-child(3) {
+  width: 52%;
+}
+
+/* ── 通用尺寸（runtime.ts watchSize 掛 .emb-s／.emb-m／.emb-l）──
+ * 各卡用這兩個工具類決定「這一段在哪些尺寸出現」，版面差異寫在各殼頁。 */
+.emb-s .emb-hide-s,
+.emb-s .emb-only-l,
+.emb-m .emb-only-l {
+  display: none !important;
+}

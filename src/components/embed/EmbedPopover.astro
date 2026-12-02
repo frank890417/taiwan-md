@@ -1,0 +1,482 @@
+---
+/**
+ * EmbedPopover — 站上任何地方的「嵌入」按鈕共用的彈出面板（一頁放一次）。
+ *
+ * 用法：在頁面任何位置放一個觸發點，再在頁面底部放一次 <EmbedPopover lang={lang} />：
+ *   <a href="/embed/?p=…" data-embed-trigger
+ *      data-embed-src="/embed/card/?p=people/草東沒有派對"
+ *      data-embed-title="Taiwan.md 文章小卡" data-embed-height="420">嵌入這篇</a>
+ * 點下去在原地打開面板：即時預覽（真的 iframe）、嵌入程式碼、一鍵複製、「更多樣式與選項」
+ * 連到嵌入中心。觸發點本身是連到嵌入中心的普通連結，JS 沒載入時照樣能用。
+ *
+ * 程式碼在點擊時才於瀏覽器端產生（buildEmbedSnippet），不寫進 HTML：文章頁約一萬五千頁，
+ * 每頁多一段 textarea 是白白增加站體。面板本身是一個 dialog 元素，一頁只有一個，
+ * 所有觸發點共用（文章頁、詞條頁、資料台灣每個指標）。面板裡可以直接選尺寸（Auto／S／M／L）
+ * 與深淺色，預覽與程式碼即時跟著變。視覺照識別系統 v2（tokens.css --id-*）。
+ * 設計：reports/design-embed-modules-2026-12-02.md §十一、§十二
+ */
+import type { Lang } from '../../config/languages';
+import { useEmbedT } from '../../i18n/embed';
+import { useTopicsT } from '../../i18n/topics';
+import { getLanguage } from '../../config/languages';
+
+export interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const e = useEmbedT(lang);
+const t = useTopicsT(lang);
+const dir = getLanguage(lang)?.dir ?? 'ltr';
+---
+
+<dialog
+  class="emp"
+  tabindex="-1"
+  data-embed-popover
+  dir={dir}
+  data-copied={t('embed.copied')}
+  data-failed={t('embed.copyFailed')}
+  aria-labelledby="emp-title"
+>
+  <div class="emp-head">
+    <p class="emp-eyebrow" aria-hidden="true">
+      <span class="emp-bars"><i></i><i></i><i></i></span>Taiwan.md
+    </p>
+    <h2 id="emp-title" class="emp-title">{e('pop.title')}</h2>
+    <button
+      type="button"
+      class="emp-close"
+      data-emp-close
+      aria-label={e('pop.close')}>×</button
+    >
+  </div>
+
+  <div class="emp-controls">
+    <div
+      class="emp-seg"
+      role="radiogroup"
+      aria-label={e('pop.size')}
+      data-emp-size
+    >
+      <span class="emp-seg-label">{e('pop.size')}</span>
+      <button type="button" role="radio" aria-checked="true" data-value=""
+        >Auto</button
+      >
+      <button type="button" role="radio" aria-checked="false" data-value="s"
+        >S</button
+      >
+      <button type="button" role="radio" aria-checked="false" data-value="m"
+        >M</button
+      >
+      <button type="button" role="radio" aria-checked="false" data-value="l"
+        >L</button
+      >
+    </div>
+    <div
+      class="emp-seg"
+      role="radiogroup"
+      aria-label={e('pop.theme')}
+      data-emp-theme
+    >
+      <span class="emp-seg-label">{e('pop.theme')}</span>
+      <button
+        type="button"
+        role="radio"
+        aria-checked="true"
+        data-value=""
+        title="Auto">◐</button
+      >
+      <button
+        type="button"
+        role="radio"
+        aria-checked="false"
+        data-value="light"
+        title="Light">☀</button
+      >
+      <button
+        type="button"
+        role="radio"
+        aria-checked="false"
+        data-value="dark"
+        title="Dark">☾</button
+      >
+    </div>
+  </div>
+
+  <div class="emp-preview">
+    <iframe
+      data-emp-frame
+      title={e('pop.preview')}
+      style="width:100%;border:0;"
+      height="300"></iframe>
+  </div>
+
+  <label class="emp-field">
+    <span class="emp-label">{t('embed.codeLabel')}</span>
+    <textarea
+      data-emp-code
+      readonly
+      rows="4"
+      spellcheck="false"
+      wrap="off"
+      dir="ltr"></textarea>
+  </label>
+  <div class="emp-actions">
+    <button
+      type="button"
+      class="emp-copy"
+      data-emp-copy
+      data-ga-section="embed"
+      data-ga-label="copy">{t('embed.copy')}</button
+    >
+    <span class="emp-status" data-emp-status aria-live="polite"></span>
+    <a
+      class="emp-more"
+      data-emp-more
+      href="/embed/"
+      data-ga-section="embed"
+      data-ga-label="more_options">{e('pop.more')}</a
+    >
+  </div>
+  <p class="emp-hint">{t('embed.intro')}</p>
+</dialog>
+
+<script>
+  import {
+    buildEmbedSnippet,
+    EMBED_MESSAGE_TYPE,
+  } from '../../utils/tools/embed';
+  import { copyText } from '../../utils/clipboard';
+
+  const dlg = document.querySelector<HTMLDialogElement>('[data-embed-popover]');
+  if (dlg && typeof dlg.showModal === 'function') {
+    const frame = dlg.querySelector<HTMLIFrameElement>('[data-emp-frame]')!;
+    const code = dlg.querySelector<HTMLTextAreaElement>('[data-emp-code]')!;
+    const status = dlg.querySelector<HTMLElement>('[data-emp-status]')!;
+    const more = dlg.querySelector<HTMLAnchorElement>('[data-emp-more]')!;
+    const copyBtn = dlg.querySelector<HTMLElement>('[data-emp-copy]')!;
+    const sizeSeg = dlg.querySelector<HTMLElement>('[data-emp-size]')!;
+    const themeSeg = dlg.querySelector<HTMLElement>('[data-emp-theme]')!;
+
+    // 目前這一次打開的狀態：觸發點給的殼頁網址＋使用者在面板裡選的尺寸與深淺色
+    let base = '';
+    let title = 'Taiwan.md';
+    let height = 300;
+    let size = '';
+    let theme = '';
+
+    function withOptions(src: string, origin: string): string {
+      const u = new URL(src, origin);
+      if (size) u.searchParams.set('size', size);
+      else u.searchParams.delete('size');
+      if (theme) u.searchParams.set('theme', theme);
+      else u.searchParams.delete('theme');
+      return u.toString().replace(/%2F/gi, '/');
+    }
+    function render() {
+      // 給別人的程式碼一律指正式站；預覽用目前網域（本機開發也看得到）
+      code.value = buildEmbedSnippet({
+        src: withOptions(base, 'https://taiwan.md'),
+        title,
+        height,
+      });
+      const preview = withOptions(base, location.origin);
+      if (frame.getAttribute('src') !== preview) frame.src = preview;
+      status.textContent = '';
+    }
+    function bindSeg(seg: HTMLElement, set: (v: string) => void) {
+      seg.addEventListener('click', (ev) => {
+        const b = (ev.target as Element).closest<HTMLButtonElement>(
+          'button[data-value]',
+        );
+        if (!b) return;
+        seg
+          .querySelectorAll('button[data-value]')
+          .forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+        set(b.dataset.value || '');
+        render();
+      });
+    }
+    bindSeg(sizeSeg, (v) => (size = v));
+    bindSeg(themeSeg, (v) => (theme = v));
+
+    document.addEventListener('click', (ev) => {
+      const trigger = (ev.target as Element | null)?.closest<HTMLElement>(
+        '[data-embed-trigger]',
+      );
+      if (!trigger || ev.defaultPrevented) return;
+      if (ev instanceof MouseEvent && (ev.metaKey || ev.ctrlKey || ev.shiftKey))
+        return;
+      const src = trigger.dataset.embedSrc;
+      if (!src) return;
+      ev.preventDefault();
+      base = src;
+      title = trigger.dataset.embedTitle || 'Taiwan.md';
+      height = Number(trigger.dataset.embedHeight) || 300;
+      frame.style.height = `${height}px`;
+      const href = trigger.getAttribute('href');
+      if (href) more.href = href;
+      // GA：複製也記是哪一種卡（open_card → copy_card）
+      const kind =
+        (trigger.dataset.gaLabel || '').replace(/^open_/, '') || 'unknown';
+      copyBtn.dataset.gaLabel = `copy_${kind}`;
+      render();
+      dlg.showModal();
+      // 焦點放在面板本身（不讓關閉鈕一打開就亮一圈外框），Tab 一下就進到控制項
+      dlg.focus({ preventScroll: true });
+    });
+
+    dlg
+      .querySelector('[data-emp-close]')!
+      .addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (ev) => {
+      if (ev.target === dlg) dlg.close(); // 點背景關閉
+    });
+    dlg.addEventListener('close', () => frame.removeAttribute('src'));
+    code.addEventListener('focus', () => code.select());
+    copyBtn.addEventListener('click', async () => {
+      const ok = await copyText(code.value, code);
+      status.textContent = ok
+        ? dlg.dataset.copied || ''
+        : dlg.dataset.failed || '';
+      copyBtn.dataset.state = ok ? 'ok' : 'fail';
+      window.setTimeout(() => delete copyBtn.dataset.state, 1600);
+    });
+    window.addEventListener('message', (e) => {
+      if (e.origin !== location.origin || e.source !== frame.contentWindow)
+        return;
+      if (!e.data || e.data.type !== EMBED_MESSAGE_TYPE) return;
+      frame.style.height = `${e.data.height}px`;
+    });
+  }
+</script>
+
+<style>
+  /* 識別系統 v2（tokens.css --id-*）。面板跟小卡同一套顏色：臺灣青是動作、紙色是底。 */
+  .emp {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+    width: min(600px, calc(100vw - 1.5rem));
+    max-height: calc(100vh - 1.5rem);
+    overflow: auto;
+    padding: 1.2rem 1.3rem 1.3rem;
+    border: 0;
+    border-radius: 22px;
+    background: var(--id-paper);
+    color: var(--id-ink-1);
+    font-family: var(--font-interface);
+    box-shadow:
+      0 1px 0 rgba(19, 34, 42, 0.04),
+      0 24px 70px rgba(19, 34, 42, 0.28);
+  }
+  .emp[open] {
+    animation: emp-in 200ms ease-out;
+  }
+  @keyframes emp-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.99);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .emp[open] {
+      animation: none;
+    }
+  }
+  .emp::backdrop {
+    background: rgba(19, 34, 42, 0.5);
+    backdrop-filter: blur(2px);
+  }
+  .emp-head {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    margin-bottom: 0.9rem;
+  }
+  .emp-eyebrow {
+    grid-column: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.25rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--id-ink-3);
+  }
+  .emp-bars {
+    display: inline-grid;
+    gap: 2px;
+  }
+  .emp-bars i {
+    display: block;
+    height: 2px;
+    border-radius: 1px;
+    background: var(--id-ink-1);
+  }
+  .emp-bars i:nth-child(1) {
+    width: 10px;
+    margin-inline-start: 4px;
+  }
+  .emp-bars i:nth-child(2) {
+    width: 14px;
+    background: var(--id-brand);
+  }
+  .emp-bars i:nth-child(3) {
+    width: 9px;
+    margin-inline-start: 1px;
+  }
+  .emp-title {
+    grid-column: 1;
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+  .emp-close {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 2.2rem;
+    height: 2.2rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--id-paper-2);
+    color: var(--id-ink-2);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .emp-close:hover {
+    background: var(--id-paper-3);
+    color: var(--id-ink-1);
+  }
+  .emp-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.8rem;
+  }
+  .emp-seg {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--id-paper-2);
+  }
+  .emp-seg-label {
+    padding: 0 0.55rem 0 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--id-ink-3);
+  }
+  .emp-seg button {
+    min-width: 2.2rem;
+    padding: 0.28rem 0.65rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--id-ink-2);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .emp-seg button[aria-checked='true'] {
+    background: var(--id-paper);
+    color: var(--id-brand-strong);
+    box-shadow: 0 1px 3px rgba(19, 34, 42, 0.14);
+  }
+  .emp-label {
+    display: block;
+    margin: 0 0 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--id-ink-3);
+  }
+  .emp-preview {
+    padding: 1rem;
+    margin-bottom: 0.9rem;
+    border-radius: 16px;
+    background:
+      radial-gradient(circle at 1px 1px, var(--id-line) 1px, transparent 0) 0
+        0 / 14px 14px,
+      var(--id-paper);
+    box-shadow: inset 0 0 0 1px var(--id-line);
+    max-height: 46vh;
+    overflow: auto;
+  }
+  .emp-field {
+    display: block;
+  }
+  .emp-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 0;
+    border-radius: 12px;
+    background: var(--id-paper-2);
+    color: var(--id-ink-2);
+    font-family:
+      'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    line-height: 1.6;
+    white-space: pre;
+    resize: vertical;
+  }
+  .emp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.9rem;
+    margin-top: 0.75rem;
+  }
+  .emp-copy {
+    padding: 0.55rem 1.2rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--id-brand);
+    color: var(--id-on-brand);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 150ms ease;
+  }
+  .emp-copy:hover {
+    background: var(--id-brand-strong);
+  }
+  .emp-copy[data-state='ok'] {
+    background: var(--id-brand-strong);
+  }
+  .emp-status {
+    font-size: 0.82rem;
+    color: var(--id-ink-3);
+  }
+  .emp-more {
+    margin-inline-start: auto;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--id-brand);
+    text-decoration: none;
+  }
+  .emp-more:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .emp-hint {
+    margin: 0.7rem 0 0;
+    font-size: 0.76rem;
+    line-height: 1.65;
+    color: var(--id-ink-3);
+  }
+  .emp:focus {
+    outline: none;
+  }
+  .emp :focus-visible {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 2px;
+  }
+</style>
