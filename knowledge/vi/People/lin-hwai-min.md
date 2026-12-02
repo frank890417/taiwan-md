@@ -1,16 +1,10 @@
 ---
-title: 'Lâm Hoài Dân (Lin Hwai-min)'
-description: 'Một tiểu thuyết gia không có nền tảng múa chuyên nghiệp đã bước vào phòng tập khi đang du học sáng tác tại Mỹ, sau đó trở về Đài Loan thành lập Cloud Gate Dance Theatre - đoàn múa hiện đại chuyên nghiệp đầu tiên của thế giới Hoa ngữ, hoạt động trên các sân khấu quốc tế hơn nửa thế kỷ và được tờ The New York Times ca ngợi là đoàn múa đương đại quan trọng nhất châu Á.'
+title: 'Lâm Hoài Dân'
+description: 'Tiểu thuyết gia sinh năm 1947 tại một gia đình có truyền thống học thuật ở Tân Cảng, Gia Nghĩa. Ở tuổi 22, ông đã là một nhà văn trẻ được văn đàn Đài Loan chú ý khi xuất bản tác phẩm "Thiền". Tuy nhiên, trong thời gian theo học sáng tác tại Iowa, ông đã bước chân vào phòng tập nhảy và trở về Đài Loan vào năm 1973 để thành lập Vân Môn Vũ Tập (Cloud Gate Dance Theatre) - đoàn múa đương đại đầu tiên trong thế giới Hoa ngữ. Thông qua tác phẩm "Tân Truyền", ông đã dùng cơ thể để kể câu chuyện về vùng đất này, đưa múa hiện đại đi từ con số không đến khi vươn tầm quốc tế. Ông là biên đạo múa châu Á đầu tiên nhận được Giải thưởng Thành tựu trọn đời của Liên hoan Vũ đạo Hoa Kỳ. Sau 46 năm với 90 tác phẩm biên đạo, ông đã chính thức bàn giao lại trọng trách và rời khỏi vị trí.'
 date: 2026-03-23
 category: 'People'
 tags:
-  [
-    'Nhân vật',
-    'Khiêu vũ',
-    'Nghệ thuật',
-    'Nghệ thuật biểu diễn',
-    'Cloud Gate Dance Theatre',
-  ]
+  ['Nhân vật', 'Vũ đạo', 'Nghệ thuật', 'Nghệ thuật biểu diễn', 'Vân Môn Vũ Tập']
 subcategory: '藝術與創作'
 author: 'Taiwan.md'
 featured: false
@@ -18,10 +12,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:53+08:00'
+translatedAt: '2026-12-02T15:00:46.277822+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Năm 1973, Lâm Hoài Dân (Lin Hwai-min), một tiểu thuyết gia 26 tuổi không có nền tảng múa chuyên nghiệp, đã thành lập "Cloud Gate Dance Theatre" (Vân Môn Vũ Tập) - đoàn múa hiện đại chuyên nghiệp đầu tiên của Đài Loan. Đoàn múa này không chỉ trở thành đoàn múa đương đại đầu tiên trong thế giới Hoa ngữ mà còn hoạt động trên đấu trường quốc tế hơn 50 năm, được tờ _The New York Times_ gọi là "đoàn múa đương đại quan trọng nhất châu Á".

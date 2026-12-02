@@ -1,13 +1,13 @@
 ---
-title: 'Chu Kiệt Luân'
-description: 'Một chàng trai nhút nhát chơi piano trên chương trình tuyển chọn, album đầu tay đã viết lại lịch sử nhạc pop tiếng Hoa; anh ấy nhờ phong cách sáng tác độc đáo khiến làng nhạc tin rằng sáng tác có thể mang lại thu nhập, dùng nhiều album chứng minh nhạc tiếng Hoa có thể giữ nguyên đặc sắc phương Đông đồng thời chinh phục sân khấu thế giới, từ một người trẻ sáng tác bài viết liên tục bị từ chối, nay đã trở thành một nhà cách mạng âm nhạc thực sự lật đổ làng nhạc.'
+title: 'Châu Kiệt Luân'
+description: 'Năm 1997, anh là một nghệ sĩ piano nhút nhát từng đệm nhạc cho bạn học trung học trong một chương trình truyền hình thực tế. Những ca khúc anh viết từng nhiều lần bị Lưu Đức Hoa và Trương Huệ Muội từ chối, cho đến khi album đầu tay mang tên "Jay" ra mắt vào năm 2000, ông mới viết lại lịch sử âm nhạc Pop Hoa ngữ. Anh là người tiên phong trong dòng nhạc Pop phong cách Trung Hoa, tích lũy được 15 giải Kim Khúc, từ một nghệ sĩ trở thành chủ hãng thu âm và lấn sân sang vai trò đạo diễn điện ảnh; năm 2022, album "Tác phẩm vĩ đại nhất" đã trở thành album đạt chứng nhận doanh số toàn cầu của IFPI, là album Hoa ngữ đầu tiên đứng đầu bảng xếp hạng này, minh chứng rằng sự sáng tạo nguyên bản có thể mang lại giá trị thương mại.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'Nhân vật',
-    'Chu Kiệt Luân',
-    'Nhạc pop tiếng Hoa',
+    'Châu Kiệt Luân',
+    'Âm nhạc Pop Hoa ngữ',
     'Ca sĩ',
     'Sáng tác',
     'R&B',
@@ -194,10 +194,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:48:44.357991+00:00'
+translatedAt: '2026-12-02T14:23:49.083076+00:00'
 ---
 
 # Châu Kiệt Luân

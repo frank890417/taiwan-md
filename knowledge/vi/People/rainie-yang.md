@@ -1,38 +1,38 @@
 ---
-title: 'Rainie Yang: Từ 4 in Love đến nhà sản xuất với tên mình trên 〈Ambiguous 2025〉'
-description: 'Ngày 9 tháng 9 năm 2025, Rainie Yang tự sản xuất〈Ambiguous 2025〉ngay cùng ngày cùng tháng 20 năm sau khi phát hành bản gốc. Từ việc debut năm 2000 với nhóm nhạc ảo 4 in Love ở tuổi 16, qua hit〈Ambiguous〉 năm 2005 tuyaran khắp vùng Hoa ngữ, đến năm 2012 biểu diễn lủng lẳng 3 mét ở Hong Kong và gây tổn thương mao mạch trên toàn mặt, nữ ca sĩ này đã dành hai mươi lăm năm để đàm phán với \"bị ai định nghĩa\" ở mọi sân khấu - cho đến khi cô ghi tên mình vào hàng nhà sản xuất.'
-translatedFrom: People/楊丞琳.md
-sourceCommitSha: 4b6d28c54
-sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
-sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: '2026-08-09T11:16:34+08:00'
+title: 'Dương Thừa Lâm: Từ thành viên nhóm nhạc Rainie đến vai trò nhà sản xuất tự thân trong 〈Ái Muội 2025〉'
+description: 'Từ "Rainie" của nhóm nhạc ảo BMG 4 in Love đến vị trí nhà sản xuất trong album tự thực hiện, nữ ca sĩ sinh năm 1984 tại Đài Bắc này đã ra mắt từ năm 16 tuổi. Năm 2005, cô trở nên nổi tiếng khắp giới Hoa ngữ với bộ phim 《Ác ma ở bên cạnh》 và ca khúc 〈Ái muội〉, với doanh số album vượt mốc triệu bản khắp châu Á. Năm 2010, cô giành giải Nữ diễn viên chính xuất sắc nhất tại Giải Kim Chung lần thứ 45 cho phim 《Hải phái điềm tâm》. Năm 2012, cô từng biểu diễn ca khúc 〈Mang em đi〉 trong tư thế treo ngược cách mặt đất 3 mét tại Hồng Khắc. Năm 2019, với album 《San • Thập Dĩ Hậu》, lần đầu tiên cô tham gia trọn vẹn vai trò nhà sản xuất. Vào ngày 9 tháng 9 năm 2025, đúng dịp kỷ niệm 20 năm phát hành 〈Ái muội〉, cô đã tự mình phát hành 《Ái muội 2025 Version》, dùng 25 năm để từng bước giành lại bản thân từ tay "những kẻ định nghĩa mình".'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'nhân vật',
-    'Rainie Yang',
+    'Nhân vật',
     'Dương Thừa Lâm',
+    'Rainie Yang',
     '4 in Love',
-    'Ambiguous',
-    'Thiên Ác Ở Bên Thân',
-    'Thượng Hải Ngọt Ngào',
-    'Trà Đủ',
+    'Ái muội',
+    'Ác ma ở bên cạnh',
+    'Hải phái điềm tâm',
+    'Đồ Mi',
     'Giải Kim Chung',
-    'Li Rồng Hào',
-    'nhạc pop Hoa ngữ',
-    'phim truyền hình lãng mạn',
-    'nữ ca sĩ',
-    'Phối Hợp Phục Vụ Gió Phá Sóng Cô Gái',
-    'Cho Yêu Khởi Thành',
+    'Lý Vinh Hạo',
+    'Nhạc Pop Hoa ngữ',
+    'Phim thần tượng',
+    'Nữ ca sĩ',
+    'Tỷ tỷ vượt sóng gió',
+    'Vì yêu khởi Thừa',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-18
 lastHumanReview: true
-researchReport: reports/research/2026-04/楊丞琳.md
+researchReport: 'reports/research/2026-04/楊丞琳.md'
 readingTime: 22
+translatedFrom: 'People/楊丞琳.md'
+sourceCommitSha: '0511ada513'
+sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
+sourceBodyHash: 'sha256:89629de55a5721c1'
+translatedAt: '2026-12-02T13:49:02.433772+00:00'
 ---
 
 > **Tổng quan 30 giây:** Rainie Yang sinh năm 1984 ở Đài Bắc, bố nợ 9 triệu (tiền tệ địa phương), mẹ làm ba công việc. Năm 2000 vào nhóm nhạc ảo 4 in Love lúc 16 tuổi, hai năm sau giải tán. Năm 2005 《Thiên Ác Ở Bên Thân》 + [〈Ambiguous〉](https://www.youtube.com/watch?v=mebzXfWi87E) giúp cô nổi tiếng khắp vùng Hoa ngữ, album 《Ambiguous》 vượt quá 1 triệu bản ở Châu Á, chứng chỉ bạch kim IFPI. Năm 2010 《Thượng Hải Ngọt Ngào》 giải Kim Chung lần thứ 45 cho diễn viên chính (là giải Kim Chung chính thức duy nhất của cô). Năm 2010 《Rainie & Love…? Mưa Tình Yêu》 phiên bản kỷ niệm rực rỡ CD2 là đĩa đơn tiếng Nhật giới hạn, lần đầu cô đưa bài hát Đài Loan vào ngữ cảnh tiếng Nhật. Năm 2012 《Vì Yêu Khởi Thành Thế Giới Lưu Diễn Hòa Nhạc》 đi đầu tại Hong Kong Red Box ba đêm liên tiếp, cô chấp nhận lủng lẳng 3 mét để hát [〈Đưa Em Đi〉](https://www.youtube.com/watch?v=KOLDiXnQC7Q), toàn bộ mặt cô bị vỡ mao mạch nhỏ, di chứng kéo dài chín năm trước khi cô nói ra. Năm 2016 cô đóng 《Trà Đủ》 A/B song tuyến của Trịnh Như Vi, vào vòng chung kết Kim Chung lần thứ 52 cho diễn viên chính nhưng không đạt (thất bại). Năm 2019 cầu hôn ở Okinawa, đăng ký kết hôn ở Hợp Phế, cùng năm tháng 11《Xoá·Thu Từ Đó Trở Đi》 lần đầu cô tham gia đầy đủ tư cách nhà sản xuất album của riêng mình. Năm 2021 cô đi Trường Sơn ghi hình 《Phối Hợp Phục Vụ Gió Phá Sóng Cô Gái》 mùa thứ hai, X-SISTER thành lập thứ ba, 1.9 triệu phiếu. Năm 2025 ngày 9 tháng 9,〈Ambiguous〉 bản gốc 20 năm cùng ngày cùng tháng, cô tự sản xuất phát hành 《Ambiguous 2025 Version》. Đây là một câu chuyện 25 năm, cốt lõi là **ở mỗi sân khấu, mỗi album, mỗi lần vượt biên giới biểu diễn, đều là nơi cô đàm phán với \"bị ai định nghĩa\"**.
