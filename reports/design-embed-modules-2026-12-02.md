@@ -225,6 +225,7 @@ A 跟 B 的差別再說清楚一次：A 唯一多給的是「每張卡有固定�
 每一階段都是「改 import、重建、比對 dist 雜湊不變」，可以獨立出 PR：
 
 1. **分類表剩下約 45 份**：JS／Astro 改 import `categories.mjs`；Python 與 shell 讀一份由它產生的 `categories.json`。刻意少 about／politics 的地方改成從共用表過濾，順便把兩支寫成 `Economics` 的 Python 修正。牽動約 45 檔、含建置關鍵路徑，接近 §自主權邊界的 50 檔線，**建議哲宇點頭後開獨立 session 做**。
+   - ✅ **結案（2026-12-02 categories-ssot）**：哲宇點頭後開子 session 完成。47 個檔改讀共用表（JS／Astro import `categories.mjs`，Python 經 `scripts/tools/lib/categories.py`、shell 讀 `src/config/categories.json`，由 `scripts/core/generate-categories-json.mjs` 產生、測試比對鍵與順序）。走訪順序會進輸出的地方（搜尋索引、語意鄰居、app pack）用 `categoryFoldersInOrder()` 維持舊順序，清單少一類就建置失敗。五批遷移扣掉雜訊後 dist 逐位元相同。`Economics` 那兩支查過用法，靠 `.lower()` 退路從沒寫錯路徑；真正影響讀者的是 Politics（5/27 出生）在 OG 圖、RSS、兩道連結檢查、GA 文章路徑都漏掉，另開三個 commit 補上。沒遷的：顏色／標籤／圖示等顯示表（歸 `categoryConfig.ts`）、`cli/` 與 `workers/mcp/` 兩個獨立套件、`scripts/deprecated/`、沒人用的 `scripts/utils/*wikilinks*`。紀錄：`docs/semiont/memory/2026-12-02-204902-categories-ssot.md`。
 2. **詞庫另外 4 份**：詞庫首頁可直接換 `loadTerminology`（順便得到排序與去重）；轉換器的規則本來就不同（`auto_convert`、按來源字去重），要先決定「轉換器收錄」與「詞條頁收錄」是不是同一個概念，再決定共用到哪一層；fork-graph 的 semantic→F 對照要跟 JS 對齊，這會改圖上的分類，是內容決定。
 3. **前端小工具**：剪貼簿剩下的 7 處、16 份相同的圖表 id 雜湊、22 處文章網址。純機械，風險低，可以分批做。
 4. **13 個語言路由包裝檔**合成一個工廠或參數化路由：牽動路由，要 URL 契約對賬，放最後。

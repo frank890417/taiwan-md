@@ -2,6 +2,10 @@
 // /lifetree — landing page，列出所有有 lifeTree 的人物條目
 // 實驗型功能 index
 
+import {
+  CATEGORY_FOLDERS,
+  FOLDER_TO_CATEGORY,
+} from '../../config/categories.mjs';
 import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
@@ -15,37 +19,9 @@ const safeMatter = (fileContent: string) => {
   }
 };
 
-const KNOWLEDGE_FOLDERS = [
-  'About',
-  'History',
-  'Geography',
-  'Culture',
-  'Food',
-  'Art',
-  'Music',
-  'Technology',
-  'Nature',
-  'People',
-  'Society',
-  'Economy',
-  'Lifestyle',
-];
-
-const FOLDER_TO_CATEGORY: Record<string, string> = {
-  About: 'about',
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-};
+// 分類資料夾與反查表：src/config/categories.mjs。舊表少了 Politics（2026-05-27 才新增），
+// 現在一起掃；目前沒有政治類生命樹，輸出不變。
+const KNOWLEDGE_FOLDERS = Object.values(CATEGORY_FOLDERS);
 
 interface TreeListItem {
   slug: string;

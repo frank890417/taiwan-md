@@ -9,6 +9,7 @@ import matter from 'gray-matter';
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, join, basename } from 'node:path';
 import type { HallId } from '../../data/halls';
+import { CONTENT_CATEGORY_FOLDERS } from '../../config/categories.mjs';
 
 export interface PickArticle {
   title: string;
@@ -34,20 +35,12 @@ export const HALL_PROSE_CATEGORIES: Record<HallId, readonly string[]> = {
   4: ['technology', 'economy', 'food'],
 };
 
-const categoryFolders: Record<string, string> = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-};
+// 精選只看有散文段落的 12 類：about 不是內容分類，政治沒有散文段落、不參與精選（見上方註解）
+const categoryFolders: Record<string, string> = Object.fromEntries(
+  Object.entries(CONTENT_CATEGORY_FOLDERS).filter(
+    ([slug]) => slug !== 'politics',
+  ),
+);
 
 const picksMemo = new Map<string, Record<string, PickArticle[]>>();
 

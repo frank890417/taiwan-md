@@ -2,25 +2,18 @@
  * Remark plugin: convert [[wikilinks]] to <a> tags pointing to the correct article URL.
  * Builds a title→URL map from knowledge/ directory at startup.
  */
+import { CONTENT_CATEGORY_FOLDERS } from '../src/config/categories.mjs';
 import { readdirSync, readFileSync, statSync } from 'fs';
 import { join, basename } from 'path';
 import { visit } from 'unist-util-visit';
 
-const categorySlugMap = {
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-  Politics: 'politics',
-};
+// 內容分類的資料夾 → 網址 slug（不含 about）：src/config/categories.mjs
+const categorySlugMap = Object.fromEntries(
+  Object.entries(CONTENT_CATEGORY_FOLDERS).map(([slug, folder]) => [
+    folder,
+    slug,
+  ]),
+);
 
 let titleToUrl = null;
 

@@ -34,6 +34,9 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+from categories import CONTENT_CATEGORY_SLUGS  # noqa: E402
+
 CONFIG_DIR = Path.home() / ".config" / "taiwan-md"
 CREDENTIALS_DIR = CONFIG_DIR / "credentials"
 CACHE_DIR = CONFIG_DIR / "cache"
@@ -216,11 +219,9 @@ def main():
     # content-article paths only — excludes /, /about, /graph, /map, /dashboard,
     # category hubs (/food/, /history/), etc).
     # Article path shape: /[lang/]?{category}/{slug}/?
-    # Categories come from src/content/zh-TW/ top-level dirs.
-    ARTICLE_CATEGORIES = (
-        "food|culture|history|society|nature|technology|"
-        "economy|lifestyle|people|geography|art|music"
-    )
+    # 分類讀 src/config/categories.json 的內容分類（不含 about）；2026-12-02 前這裡
+    # 手寫且漏了 politics，政治類文章不會出現在「本週熱門文章」。
+    ARTICLE_CATEGORIES = "|".join(CONTENT_CATEGORY_SLUGS)
     article_regex = rf"^/(en/|ja/|ko/)?({ARTICLE_CATEGORIES})/[^/]+/?$"
     articles_7d_req = RunReportRequest(
         property=f"properties/{property_id}",

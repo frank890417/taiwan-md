@@ -30,20 +30,12 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent.parent.parent
 KNOWLEDGE = REPO / "knowledge"
 
+# 分類資料夾 → 網址 slug：src/config/categories.json；Resources、Language 不是文章分類，只在這裡補
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
 CATEGORY_FOLDER_TO_SLUG = {
-    "About": "about",
-    "History": "history",
-    "Geography": "geography",
-    "Culture": "culture",
-    "Food": "food",
-    "Art": "art",
-    "Music": "music",
-    "Technology": "technology",
-    "Nature": "nature",
-    "People": "people",
-    "Society": "society",
-    "Economy": "economy",
-    "Lifestyle": "lifestyle",
+    **FOLDER_TO_CATEGORY,
     "Resources": "resources",
     "Language": "language",
 }

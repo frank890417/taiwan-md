@@ -19,22 +19,10 @@ import { defineGroup, depsProp, recordDep, untracked } from './build-deps';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
+import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
-const CATEGORY_MAPPING: Record<string, string> = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  politics: 'Politics',
-};
+// 分類總覽頁只有內容分類：about 沒有 /about/ 分類總覽頁，所以用不含 about 的那張（src/config/categories.mjs）
+const CATEGORY_MAPPING: Record<string, string> = CONTENT_CATEGORY_FOLDERS;
 
 const CATEGORY_LIST = Object.keys(CATEGORY_MAPPING);
 

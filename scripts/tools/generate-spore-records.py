@@ -55,14 +55,11 @@ TPE = timezone(timedelta(hours=8))
 METRIC_KEYS = ("views", "likes", "reposts", "comments", "shares")
 LANG_DIRS = {"en", "ja", "ko", "es", "fr", "zh-TW"}
 
-# knowledge/ category dir (Capitalized) → URL slug (matches content-dates keys)
-CAT_TO_SLUG = {
-    "About": "about", "Art": "art", "Culture": "culture", "Economy": "economy",
-    "Food": "food", "Geography": "geography", "History": "history",
-    "Lifestyle": "lifestyle", "Music": "music", "Nature": "nature",
-    "People": "people", "Politics": "politics", "Society": "society",
-    "Technology": "technology",
-}
+# knowledge/ 分類資料夾 → 網址 slug：src/config/categories.json（跟 content-dates 同一張）
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
+CAT_TO_SLUG = FOLDER_TO_CATEGORY
 
 
 def _normalize_slug(slug):

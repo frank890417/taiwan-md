@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { readdir, readFile } from 'fs/promises';
 import { resolve, join } from 'path';
+import { CATEGORY_FOLDERS } from '../../config/categories.mjs';
 
 const categories = [
   'history',
@@ -240,20 +241,10 @@ for (const [tag, articleIds] of Object.entries(tagMap)) {
 }
 
 // Parse Hub wikilinks to create Hub→article edges
-const categoryMapping: Record<string, string> = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-};
+// Hub 連線只連圖上畫出來的分類節點（上方 categories），資料夾名從 src/config/categories.mjs 查
+const categoryMapping: Record<string, string> = Object.fromEntries(
+  categories.map((c) => [c, CATEGORY_FOLDERS[c]]),
+);
 const nodeIds = new Set(nodes.map((n) => n.id));
 
 for (const [cat, folder] of Object.entries(categoryMapping)) {

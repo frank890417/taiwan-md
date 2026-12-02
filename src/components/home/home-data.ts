@@ -11,6 +11,10 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { ENABLED_LANGUAGE_CODES } from '../../config/languages';
+import {
+  CATEGORY_FOLDERS,
+  CONTENT_CATEGORY_FOLDERS,
+} from '../../config/categories.mjs';
 import { TAIWAN_BBOX, projectToOutline, outlineYToLat } from './taiwan-outline';
 
 function readJson<T = any>(relPath: string): T | null {
@@ -88,22 +92,6 @@ export function getWriters(): Writer[] {
 
 /* ── 分類篇數 ──────────────────────────────────────────────────────── */
 
-const CATEGORY_DIR: Record<string, string> = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  politics: 'Politics',
-};
-
 /** 該語言在某分類底下有幾篇（跟 CategoryGrid 同一個算法：數 knowledge/ 的檔）。 */
 export function countCategoryArticles(lang: string, slug: string): number {
   return once(`count:${lang}:${slug}`, () => {
@@ -111,7 +99,7 @@ export function countCategoryArticles(lang: string, slug: string): number {
       process.cwd(),
       'knowledge',
       lang === 'zh-TW' ? '' : lang,
-      CATEGORY_DIR[slug] || slug,
+      CATEGORY_FOLDERS[slug] || slug,
     );
     try {
       return readdirSync(dir).filter(
@@ -151,7 +139,8 @@ export function countRecentByCategory(
       } else if (seg.length === 3 && seg[0] === lang) {
         cat = seg[1];
       }
-      if (!cat || !(cat in CATEGORY_DIR)) continue;
+      // 只算內容分類（舊表不含 about）
+      if (!cat || !(cat in CONTENT_CATEGORY_FOLDERS)) continue;
       const t = Date.parse(iso);
       if (t > start && t <= end) out[cat] = (out[cat] || 0) + 1;
     }

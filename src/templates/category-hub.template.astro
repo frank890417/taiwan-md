@@ -32,6 +32,7 @@ import type { Lang } from '../config/languages';
 import type { SubcategoryGroup } from '../utils/category-static-paths';
 import subcatJson from '../data/subcategory-i18n.json';
 import { getArticlesIndex } from '../utils/articles-index';
+import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 interface ArticleSummary {
   slug: string;
@@ -166,21 +167,8 @@ const articleUrlSet = new Set(
   articles.map((a: any) => `/${category}/${a.slug}`),
 );
 // Also add cross-category hub URLs
-const categoryKeys = Object.keys({
-  history: 1,
-  geography: 1,
-  culture: 1,
-  food: 1,
-  art: 1,
-  music: 1,
-  technology: 1,
-  nature: 1,
-  people: 1,
-  society: 1,
-  economy: 1,
-  lifestyle: 1,
-  politics: 1,
-});
+// 內容分類 slug（不含 about）：src/config/categories.mjs
+const categoryKeys = Object.keys(CONTENT_CATEGORY_FOLDERS);
 
 // Broken image fallback + topic-pill link for hub pages
 const hubRenderer = new marked.Renderer();

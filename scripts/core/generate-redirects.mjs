@@ -27,6 +27,7 @@
  * Usage: node scripts/core/generate-redirects.mjs
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync, readFileSync } from 'node:fs';
 import { readdir } from 'node:fs/promises';
@@ -85,25 +86,10 @@ const isAliasOwned = (source) =>
   ALIAS_OWNED.has(source.replace(/\/$/, '')) ||
   ALIAS_OWNED.has(decodeURIComponent(source).replace(/\/$/, ''));
 
-// 抄自 scripts/core/generate-lang-switch-map.mjs 的 CATEGORY_FOLDER_TO_SLUG
-// （category 資料夾 → URL slug 對照表）。folder 不在表內時 fallback 用
-// folder.toLowerCase()，跟 generate-lang-switch-map.mjs / generate-api.js
-// 既有 route 產生邏輯一致（例如 Politics folder 不在表內，但 lowercase 剛好
-// 就是正確 slug）。
+// category 資料夾 → URL slug：src/config/categories.mjs；Resources 不是文章分類，只在這裡補。
+// folder 不在表內時 fallback 用 folder.toLowerCase()，跟 generate-api.js 一致。
 const CATEGORY_FOLDER_TO_SLUG = {
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-  About: 'about',
+  ...FOLDER_TO_CATEGORY,
   Resources: 'resources',
 };
 

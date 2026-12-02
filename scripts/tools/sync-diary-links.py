@@ -69,13 +69,13 @@ DIARY_DIR = REPO / "docs/semiont/diary"
 KNOWLEDGE_ROOT = REPO / "knowledge"
 SRC_CONTENT_ROOT = REPO / "src/content/zh-TW"  # mirror target
 
-# Map knowledge/ category dir → src/content/zh-TW/ slug dir (Capitalized → lower)
-_CAT_MAP = {
-    "Art": "art", "Culture": "culture", "Economics": "economics",
-    "History": "history", "Music": "music", "Nature": "nature",
-    "People": "people", "Society": "society", "Technology": "technology",
-    "Geography": "geography",
-}
+# knowledge/ 分類資料夾 → src/content/zh-TW/ 小寫資料夾：src/config/categories.json。
+# 2026-12-02 前這裡是手抄表，寫成 "Economics" 且少 Economy／Food／Lifestyle／Politics／
+# About；靠 .lower() 的退路才沒出錯。
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
+_CAT_MAP = FOLDER_TO_CATEGORY
 _MIRROR_LANG_DIRS = {"en", "ja", "ko", "es", "fr", "zh-TW"}
 
 

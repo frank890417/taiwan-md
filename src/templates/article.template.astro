@@ -28,6 +28,7 @@ import SporeFootprint from '../components/SporeFootprint.astro';
 import DiaryTeaser from '../components/DiaryTeaser.astro';
 import NewsroomTrail from '../components/NewsroomTrail.astro';
 import RelatedDiaries from '../components/RelatedDiaries.astro';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import FootnoteCard from '../components/FootnoteCard.astro';
 import { useTranslations } from '../i18n/utils';
 import { useEmbedT } from '../i18n/embed';
@@ -117,25 +118,8 @@ const proseFontMap: Record<string, string> = {
 const proseFont = proseFontMap[lang] ?? proseFontMap['zh-TW'];
 
 // ── Category → folder mapping ─────────────────────────────────────────────────
-const categoryMapping: Record<string, string> = {
-  about: 'About',
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  // 2026-06-13 補：先前漏 politics → ~67 篇 politics 頁 render-time git 查找
-  // 靜默跳過、走 props fallback（輸出相同，但路徑不一致）。wrapper 的
-  // CATEGORY_MAPPING 一直有 politics，兩張表應同步。
-  politics: 'Politics',
-};
+// 分類 slug ↔ knowledge/ 資料夾：唯一真相在 src/config/categories.mjs（14 類含 about）
+const categoryMapping: Record<string, string> = CATEGORY_FOLDERS;
 
 // ── Git info ─────────────────────────────────────────────────────────────────
 // buildGitInfoCache 在 utils/contributors.ts 內按 knowledgePath memoize：

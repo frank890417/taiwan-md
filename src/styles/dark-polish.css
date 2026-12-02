@@ -930,6 +930,47 @@
 :root[data-theme='dark'] .category-page .article-card-stat {
   color: var(--color-ink-soft);
 }
+/* 文章頁底部「你可能也想讀」（2026-12-02 補）— 上面那組只認 explore / latest /
+ * timeline / category 四個頁面外殼，文章頁的 premium 卡漏掉：標題寫死 #1a3c34
+ * 落在深色卡上對比 1.23，卡片底也還是白的。這一段只掛在區塊自己的
+ * data-ga-view 上，不碰文章內嵌的 is-embed 卡。 */
+:root[data-theme='dark'] [data-ga-view='related_articles'] .article-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+:root[data-theme='dark'] [data-ga-view='related_articles'] .article-card:hover {
+  background: var(--color-surface);
+  border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+:root[data-theme='dark']
+  [data-ga-view='related_articles']
+  .article-card.is-premium
+  .article-card-hero {
+  background-color: color-mix(in srgb, var(--color-ink) 8%, transparent);
+}
+:root[data-theme='dark']
+  [data-ga-view='related_articles']
+  .article-card
+  .article-card-title {
+  color: var(--color-ink);
+}
+:root[data-theme='dark']
+  [data-ga-view='related_articles']
+  .article-card:hover
+  .article-card-title {
+  color: var(--color-accent);
+}
+:root[data-theme='dark']
+  [data-ga-view='related_articles']
+  .article-card
+  .article-card-desc,
+:root[data-theme='dark']
+  [data-ga-view='related_articles']
+  .article-card
+  .article-card-premdate {
+  color: var(--color-ink-soft);
+}
+
 /* 查證狀態 pill (.article-card-stage，2026-08-18) — 沿用 §curation 深色面
  * 同一套 color-mix(accent) 配方（見上方 .curation-notice / .curation-badge
  * dark 規則），accent 在 dark token 是臺灣青 #45c2ab（2026-12-02 前是淺藍 #60a5fa），跟 --color-ink 的近白

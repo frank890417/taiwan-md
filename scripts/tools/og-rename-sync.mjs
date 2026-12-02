@@ -22,6 +22,7 @@
  *   node scripts/tools/og-rename-sync.mjs --dry-run
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { execSync } from 'node:child_process';
 import { existsSync, statSync, renameSync, utimesSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -38,20 +39,9 @@ const dryRun = args.includes('--dry-run');
 const sinceIdx = args.indexOf('--since');
 const since = sinceIdx >= 0 ? args[sinceIdx + 1] : '30 days ago';
 
+// 資料夾 → 網址 slug：src/config/categories.mjs；Resources、Language 不是文章分類，只在這裡補
 const CATEGORY_FOLDER_TO_SLUG = {
-  About: 'about',
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
+  ...FOLDER_TO_CATEGORY,
   Resources: 'resources',
   Language: 'language',
 };

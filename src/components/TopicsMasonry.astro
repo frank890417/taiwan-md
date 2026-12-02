@@ -9,6 +9,7 @@ import {
 } from '../i18n/utils';
 import { defaultLang } from '../i18n/ui';
 import { getCategoryConfigs } from '../utils/categoryConfig';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -17,21 +18,7 @@ const categoryConfigs = getCategoryConfigs(t);
 
 // Count articles from knowledge/ directory
 function countArticles(categorySlug: string): number {
-  const categoryMap: Record<string, string> = {
-    history: 'History',
-    geography: 'Geography',
-    culture: 'Culture',
-    food: 'Food',
-    art: 'Art',
-    music: 'Music',
-    technology: 'Technology',
-    nature: 'Nature',
-    people: 'People',
-    society: 'Society',
-    economy: 'Economy',
-    lifestyle: 'Lifestyle',
-  };
-  const dirName = categoryMap[categorySlug] || categorySlug;
+  const dirName = CATEGORY_FOLDERS[categorySlug] || categorySlug;
   const langDir = lang === defaultLang ? '' : lang;
   const dirPath = path.join(process.cwd(), 'knowledge', langDir, dirName);
   try {

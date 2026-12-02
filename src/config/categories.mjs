@@ -12,7 +12,11 @@
  * 純 JS：node 腳本、Astro、瀏覽器端都能 import。
  */
 
-/** 全部 14 個分類，順序即站上慣用順序（about 在最前）。 */
+/**
+ * 全部 14 個分類，順序即站上慣用順序（about 在最前）。
+ * 型別刻意放寬成 string 索引：呼叫端多半拿網址或資料夾字串來查，查不到就退回原值。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const CATEGORY_FOLDERS = Object.freeze({
   about: 'About',
   history: 'History',
@@ -30,14 +34,44 @@ export const CATEGORY_FOLDERS = Object.freeze({
   politics: 'Politics',
 });
 
-/** 內容分類：不含 about（關於 Taiwan.md 自己的頁面，不進「最新」「隨機」這類內容清單）。 */
+/**
+ * 內容分類：不含 about（關於 Taiwan.md 自己的頁面，不進「最新」「隨機」這類內容清單）。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const CONTENT_CATEGORY_FOLDERS = Object.freeze(
   Object.fromEntries(
     Object.entries(CATEGORY_FOLDERS).filter(([slug]) => slug !== 'about'),
   ),
 );
 
-/** 資料夾名 → slug（'People' → 'people'）。 */
+/**
+ * 照指定順序取出分類表，給「走訪順序會進輸出」的地方用（例如搜尋索引的文件編號）。
+ * 順序由呼叫端決定，但清單必須剛好涵蓋共用表（扣掉 exclude）：少一類或多一類都直接丟錯，
+ * 新增分類時建置會當場叫，不會像舊抄本一樣靜默漏掉。
+ * @param {readonly string[]} order
+ * @param {{ exclude?: readonly string[] }} [opts]
+ * @returns {Record<string, string>}
+ */
+export function categoryFoldersInOrder(order, { exclude = [] } = {}) {
+  const expected = Object.keys(CATEGORY_FOLDERS).filter(
+    (slug) => !exclude.includes(slug),
+  );
+  const missing = expected.filter((slug) => !order.includes(slug));
+  const extra = order.filter((slug) => !expected.includes(slug));
+  if (missing.length || extra.length || order.length !== expected.length) {
+    throw new Error(
+      `categoryFoldersInOrder: 順序清單跟 src/config/categories.mjs 對不上（缺 ${missing.join(',') || '無'}；多 ${extra.join(',') || '無'}）`,
+    );
+  }
+  return Object.fromEntries(
+    order.map((slug) => [slug, CATEGORY_FOLDERS[slug]]),
+  );
+}
+
+/**
+ * 資料夾名 → slug（'People' → 'people'）。
+ * @type {Readonly<Record<string, string>>}
+ */
 export const FOLDER_TO_CATEGORY = Object.freeze(
   Object.fromEntries(
     Object.entries(CATEGORY_FOLDERS).map(([slug, folder]) => [folder, slug]),

@@ -15,6 +15,7 @@
  * 新語言出生時本檔零改動）。
  */
 
+import { categoryFoldersInOrder } from '../../src/config/categories.mjs';
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
@@ -56,26 +57,26 @@ function dateKeyForUrl(u) {
   return `${u.normalize('NFC')}/`;
 }
 
-const CATEGORY_MAP = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  politics: 'Politics',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  // 2026-08-18 哲宇 directive「搜尋索引納入 about」：About 類（緣起故事／
-  // Taiwan.md 寫 Taiwan.md／文章如何誕生／創作者長文…）之前整個資料夾不進
-  // 索引，站內搜「珊瑚礁」「晶種」找不到自己是怎麼來的。URL 走 /about/<slug>，
-  // client 只拿 u 當 href，不依 category 分流，加這一列零副作用。
-  about: 'About',
-};
+// 資料夾名從 src/config/categories.mjs 來。順序維持舊表：走訪順序決定搜尋索引的文件編號，
+// 換順序等於全部重編；少列或多列一類會直接丟錯。
+// 2026-08-18 哲宇 directive「搜尋索引納入 about」：About 類（緣起故事／Taiwan.md 寫
+// Taiwan.md／文章如何誕生…）排在最後，URL 走 /about/<slug>，client 只拿 u 當 href。
+const CATEGORY_MAP = categoryFoldersInOrder([
+  'history',
+  'geography',
+  'culture',
+  'food',
+  'art',
+  'music',
+  'technology',
+  'nature',
+  'people',
+  'politics',
+  'society',
+  'economy',
+  'lifestyle',
+  'about',
+]);
 
 // ── CJK bigram tokenizer ──
 

@@ -14,6 +14,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import { createJiti } from 'jiti';
+import { categoryFoldersInOrder } from '../../src/config/categories.mjs';
 
 const ROOT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -24,23 +25,26 @@ const { renderArticleHtml } = await jiti.import(
   path.join(ROOT, 'src/utils/article-render.ts'),
 );
 
-// 跟 src/utils/rawArticle.ts CATEGORY_TO_FOLDER 同一份分類（網址用小寫）
-const CATEGORIES = [
-  'About',
-  'History',
-  'Geography',
-  'Culture',
-  'Food',
-  'Art',
-  'Music',
-  'Technology',
-  'Nature',
-  'People',
-  'Politics',
-  'Society',
-  'Economy',
-  'Lifestyle',
-];
+// 分類資料夾：src/config/categories.mjs（跟 rawArticle.ts 同一張）。順序維持舊表，
+// 決定 pack 內文章的排列；少列或多列一類會直接丟錯。
+const CATEGORIES = Object.values(
+  categoryFoldersInOrder([
+    'about',
+    'history',
+    'geography',
+    'culture',
+    'food',
+    'art',
+    'music',
+    'technology',
+    'nature',
+    'people',
+    'politics',
+    'society',
+    'economy',
+    'lifestyle',
+  ]),
+);
 const ALL_LANGS = [
   'zh-TW',
   'en',

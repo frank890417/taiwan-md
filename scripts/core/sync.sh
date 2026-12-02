@@ -28,11 +28,21 @@ set -euo pipefail
 readonly REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
 cd "$REPO_ROOT"
 
-# Categories（跟 knowledge/ 目錄結構對齊；新增分類時這裡 + knowledge/ 一起加）
-readonly CATEGORIES=(
-  About Art Culture Economy Food Geography History
-  Lifestyle Music Nature People Politics Society Technology
-)
+# Categories 從 src/config/categories.json 讀（由 categories.mjs 產生，分類的唯一真相）。
+# 依字母排序，跟舊的寫死清單同一個順序。
+CATEGORIES_STR=$(node -e "
+  const c = require('./src/config/categories.json');
+  console.log(Object.values(c.categoryFolders).sort().join(' '));
+" 2>&1) || {
+  echo "❌ 無法從 src/config/categories.json 讀取分類：$CATEGORIES_STR" >&2
+  exit 2
+}
+read -r -a CATEGORIES <<< "$CATEGORIES_STR"
+if [ "${#CATEGORIES[@]}" -lt 14 ]; then
+  echo "❌ src/config/categories.json 只讀到 ${#CATEGORIES[@]} 類" >&2
+  exit 2
+fi
+readonly CATEGORIES
 
 # Enabled lang codes 從 SSOT 讀取
 ENABLED_LANGS=$(node -e "

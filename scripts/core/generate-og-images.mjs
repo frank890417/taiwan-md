@@ -51,6 +51,7 @@
  * Diary 輸出：public/og-images/semiont/diary/[slug].jpg
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { chromium } from 'playwright';
 import { execSync } from 'node:child_process';
 import { statSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
@@ -68,22 +69,9 @@ const outDir = join(repoRoot, 'public', 'og-images');
 const translationsPath = join(knowledgeDir, '_translations.json');
 const faviconPath = join(repoRoot, 'public', 'favicon.png');
 
-// 13 categories — keys match URL slug, folder names mapped from frontmatter category
-const CATEGORY_MAP = {
-  About: 'about',
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-};
+// 資料夾 → 網址 slug：src/config/categories.mjs（14 類）。2026-12-02 前的手抄表漏了 Politics，
+// 政治類文章一直沒有自己的 OG 圖，分享時退回全站預設圖。
+const CATEGORY_MAP = FOLDER_TO_CATEGORY;
 
 const LANGUAGES = ['zh-TW', 'en', 'ja', 'ko'];
 const DEFAULT_LANG = 'zh-TW';

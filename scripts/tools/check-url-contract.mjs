@@ -39,6 +39,7 @@ import {
   readFileSync,
 } from 'node:fs';
 import { LANGUAGES, DEFAULT_LANGUAGE } from '../../src/config/languages.mjs';
+import { CONTENT_CATEGORY_FOLDERS } from '../../src/config/categories.mjs';
 import { join, relative, extname, sep } from 'node:path';
 
 const SITE_ORIGIN = 'https://taiwan.md';
@@ -407,20 +408,9 @@ function main() {
   // 正向對賬抓「公告了不存在的」，這裡抓「存在了卻沒公告的」——對爬蟲與
   // SC 隱形的頁面。黃燈起步：報告但不計入 totalDead（strict 不擋），
   // 收數據確認無 false positive 後再升。
-  const CATS = new Set([
-    'history',
-    'geography',
-    'culture',
-    'food',
-    'art',
-    'music',
-    'technology',
-    'nature',
-    'people',
-    'society',
-    'economy',
-    'lifestyle',
-  ]);
+  // 內容分類（不含 about）：src/config/categories.mjs。2026-12-02 前的手抄表漏了 politics，
+  // 政治類文章頁有沒有進 sitemap 一直沒被這道反向檢查看到。
+  const CATS = new Set(Object.keys(CONTENT_CATEGORY_FOLDERS));
   const LANG_PREFIXES = new Set(
     LANGUAGES.filter((l) => l.enabled && !l.isDefault).map((l) => l.code),
   );

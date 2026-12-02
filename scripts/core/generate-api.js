@@ -6,6 +6,7 @@
  * Usage: node scripts/generate-api.js
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -275,20 +276,9 @@ function generateArticleIndex() {
       `   ⚠️  Skipped ${_staleEntries} stale _translations.json entries (zh file missing)`,
     );
   }
+  // 資料夾 → 網址 slug：src/config/categories.mjs；Resources 不是文章分類，只在這裡補
   const categoryFolderToSlug = {
-    History: 'history',
-    Geography: 'geography',
-    Culture: 'culture',
-    Food: 'food',
-    Art: 'art',
-    Music: 'music',
-    Technology: 'technology',
-    Nature: 'nature',
-    People: 'people',
-    Society: 'society',
-    Economy: 'economy',
-    Lifestyle: 'lifestyle',
-    About: 'about',
+    ...FOLDER_TO_CATEGORY,
     Resources: 'resources',
   };
 
