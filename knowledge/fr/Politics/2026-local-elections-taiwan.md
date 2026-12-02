@@ -1,25 +1,27 @@
 ---
-title: "Élections de septembre 2026 : Test de résilience des infrastructures démocratiques à l'ère de la guerre cognitive par IA"
-description: "Le 28 novembre 2026, les 22 villes et comtés de Taïwan ouvriront leurs bureaux de vote pour élire neuf types de postes, représentant plus de 11 000 chefs locaux et représentants du peuple. Cette élection n'est pas comme les précédentes ; la différence ne réside pas dans les candidats, mais dans l'environnement dans lequel elle se déroule : une montée en puissance des opérations cognitives par IA à l'échelle nationale par le PCC, plus de 123 sites d'actualités frauduleuses, et les procureurs classent les fausses informations par IA parmi leurs quatre points clés. Ceci n'est pas un résumé des informations électorales, mais une analyse du positionnement historique et des pressions structurelles de cette élection."
+title: "Élections locales de 2026 : un test de résistance des infrastructures démocratiques à l'ère de la guerre cognitive par l'IA"
+description: "Le 28 novembre 2026, neuf types de postes ont été pourvus dans les 22 comtés et villes de Taïwan. Le DPP a remporté 10 localités, soit 5 de plus qu'en 2022, en inversant la tendance à Yilan, Hsinchu, Taichung, Yunlin, Changhua et la ville de Chiayi ; le KMT a conservé Taipei, New Taipei, Keelung et Taoyuan, tout en gagnant Penghu et Kinmen, totalisant ainsi 11 localités ; l'indépendante Kao Hung-an a été réélue maire de Hsinchu. Le taux de participation pour les maires des municipalités spéciales était de 65,04 %, avec un maximum national de 72,14 % à Taipei, et une répartition égale de 3 sièges par camp (bleu et vert) dans les six grandes métropoles. Cet article documente le test de résistance institutionnel avant l'élection, ainsi que les résultats du dépouillement, les votes par parti et la nouvelle configuration politique incluant les sièges des conseillers."
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'élections 2026',
-    'septembre uni',
-    'fonctionnaires locaux',
-    'maires métropolitains',
-    'maires de comté',
-    'guerre cognitive',
-    'fausses nouvelles IA',
+    'Élections 2026',
+    'Élections locales',
+    'Fonctionnaires locaux',
+    'Maires de municipalités spéciales',
+    'Gouverneurs et maires',
+    'Guerre cognitive',
+    "Désinformation par l'IA",
   ]
 subcategory: '2026 選舉專題'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-07-10
+lastVerified: 2026-12-02
 lastHumanReview: false
 readingTime: 18
 updateLog:
+  - date: '2026-12-02'
+    changes: '選後更新：§九 標記為選前盤點，新增 §十 開票結果（藍 11、綠 10、無黨 1；直轄市長投票率 65.04%、台北 72.14%；民進黨得票率 48%、催票率 30.8%；議員與鄉鎮市長席次；廢核公投通過；8 席立委補選；雲林花蓮驗票），收尾補選後段落；+4 腳註'
   - date: '2026-07-10'
     changes: '選前四個半月全文事實刷新：時程表對齊中選會第 622 次委員會議決議（登記 8/31-9/4、補 11/12・11/17 與 12/4 節點、投票時間改以公告為準）、直轄市長屆次更正（第 9 屆）、韓國瑜罷免年份更正（2020）、民調禁令更正為投票日前十日；§三 補查察建制化（最高檢執行小組、北檢深偽中心、Polymarket 首宗偵結）與 6-7 月實際攻擊型態（假快訊洗版、假帳號養號、淺層偽造）；§四 藍白機制三場整合民調運轉結果；§九 重寫為「已發生/將發生」，補公投綁大選回歸、原住民移轉投票、選罷法第 26 條三個制度新變數；+15 新腳註'
 datasets:
@@ -41,10 +43,10 @@ relatedDiary: ['2026-07-10-224934-elections-refresh']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/2026 九合一選舉.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:0598c68f67d9dae4'
-sourceBodyHash: 'sha256:a62248f87fd69728'
-translatedAt: '2026-09-24T03:22:48.380485+00:00'
+sourceCommitSha: '979985e91d'
+sourceContentHash: 'sha256:57b8751916b8f704'
+sourceBodyHash: 'sha256:c8c39491cfe61765'
+translatedAt: '2026-12-02T19:02:34.936448+00:00'
 ---
 
 ## Aperçu en 30 secondes :
@@ -292,82 +294,83 @@ Chaque article publié dans la catégorie Politique respecte les cinq lois invio
 
 Ces cinq lois inviolables ne sont pas des restrictions destinées aux lecteurs, mais un engagement envers soi-même. Si vous lisez un article et trouvez quelque chose d'incorrect, nous vous invitons à soumettre une Issue / un PR / un commentaire. C'est ainsi que Taiwan.md évolue avec ses lecteurs.
 
-## VIII. Parcours de lecture pour le lecteur
+## IX. Bilan avant l'élection : ce qui s'est passé et ce qui va se passer
 
-Selon ce que vous souhaitez savoir, cette classification propose différentes portes d'entrée.
+En regardant depuis la mi-juillet 2026, il reste plus de quatre mois avant le jour du scrutin. L'ossature de la campagne a déjà pris forme dans les grandes lignes. (Cette section a été rédigée avant l'élection. Le vote a eu lieu le 28 novembre ; les résultats figurent dans la section suivante.)
 
-**Pour comprendre comment fonctionne le système :**
-[Qu'est-ce que l'élection unifiée (Jiǔhéyī)?](/fr/politics/nine-in-one-elections-explained/) → [Historique du seuil de droit de vote](/fr/politics/voting-rights-threshold-history/) → [Système de la CECM](/fr/politics/central-election-commission/) → [Bulletin électoral](/fr/politics/election-bulletin-system/) → [Transparence des dons politiques](/fr/politics/political-donation-transparency/) → [Système des conseillers municipaux](/fr/politics/city-councilor-system-taiwan/) → [Système du chef de village](/fr/politics/village-chief-system/) → [Chef autochtone en zone montagneuse des municipalités directes](/fr/politics/indigenous-district-chief-system/)
+### Ce qui s'est passé : trois nouveaux paramètres institutionnels
 
-**Pour voir l'état actuel des élections de 2026 :**
-[/elections/2026/](/elections/2026/) — tableau de bord / candidats / dons politiques / perspectives multiples
+**Le référendum pourrait être de nouveau lié aux élections générales**. En novembre 2025, le Legislative Yuan a adopté en troisième lecture l'amendement à l'article 23 de la 《Loi sur les référendums》, marquant le retour du « référendum lié aux élections » : si une proposition de référendum annoncée rencontre une élection nationale dans un délai de trois à six mois, elle est mise aux urnes le même jour[^34]. Les partis d'opposition ont déjà proposé cinq ou six référendums (contre l'abolition de la peine de mort, les châtiments corporels, la relance du nucléaire de type n°3, le transfert des votes à l'intérieur du pays, etc.) dans l'espoir de les coupler au scrutin du 28 novembre. Cependant, jusqu'en juillet, tous sont restés bloqués à l'étape de la « deuxième lecture pour consultation » ; ils devront être adoptés au plus tard en août pour être effectifs. Des précédents rappellent que cette voie n'est pas garantie : le référendum contre la peine de mort voté par le Legislative Yuan en mai 2025 a été jugé non conforme aux dispositions de la 《Loi sur les référendums》 par la Commission électorale centrale, rendant son organisation impossible[^35]. Les électeurs sauront en août s'ils recevront neuf bulletins ou « neuf plus N » bulletins en novembre.
 
-**Pour voir le contexte historique :**
-[Démocratisation](/fr/history/taiwan-democratization-history/) → [Transition démocratique à Taïwan](/fr/history/taiwan-democratization/) → [Grand référendum (Dàbàimiǎn)](/fr/history/great-recall-movement-2024/) → [Élections et politique partisane à Taïwan](/fr/history/taiwan-elections-and-party-politics/)
+**Le vote par transfert est désormais possible pour les électeurs autochtones**. En décembre 2025, le Legislative Yuan a adopté en troisième lecture l'amendement à la 《Loi sur les élections et les révocations》, levant la restriction liée au lieu de résidence pour les électeurs autochtones. Cette mesure, publiée en janvier 2026, constitue la première véritable brèche dans le système du vote hors domicile à Taïwan, bien que la version généralisée de la 《Loi sur le vote hors domicile》 n'ait pas encore été adoptée en troisième lecture[^36]. Lors d'une audience publique, la Commission électorale a estimé l'ampleur de ce scrutin : en multipliant les circonscriptions par les types de bulletins, **8 896 types** de bulletins de vote différents pourraient apparaître à l'échelle nationale — la complexité logistique du vote par transfert est la préoccupation majeure des autorités électorales face à une mise en œuvre précipitée[^36].
 
-**Pour voir les outils de surveillance citoyenne :**
-[Communauté open-source et g0v](/fr/technology/open-source-and-g0v/) → [Transparence des dons politiques](/fr/politics/political-donation-transparency/) → [Ressources externes ( /elections/2026/ )](/elections/2026/)
+**Le seuil d'éligibilité vient d'être modifié**. En juin 2026, le Legislative Yuan a adopté en troisième lecture l'amendement à l'article 26 de la 《Loi sur les élections et les révocations》, permettant aux personnes sous sursis ou faisant l'objet d'une condamnation à des travaux d'intérêt général de se présenter, mesure entrée en vigueur le 1er juillet[^37]. Cet amendement, surnommé par les médias la « clause Kao Hung-an », a redéfini la ligne juridique de l'éligibilité huit semaines avant la date d'enregistrement des candidatures. Ses partisans y voient un retour à la présomption d'innocence, tandis que ses détracteurs y voient une loi sur mesure pour un cas particulier. Cela influencera directement qui figurera sur les bulletins de vote.
 
-**Pour connaître le contexte politique d'un comté ou d'une ville :**
-[Hub Géographique](/geography) → Le comté ou la ville qui vous intéresse (la carte politique de chaque comté est en préparation)
+### Ce qui s'est passé : le paysage des nominations est globalement fixé
 
-## IX. Où en est la campagne électorale : ce qui s'est passé et ce qui va se passer
+Le processus de nomination des trois grands partis a touché à sa fin en juillet : le DPP a déjà nommé des candidats dans 19 des 22 municipalités et comtés ; le KMT a terminé ses nominations pour les circonscriptions difficiles et celles impliquant une passation de pouvoir, tandis que la mobilisation des sortants au pouvoir devrait être traitée d'un bloc fin juillet ; parmi les trois candidats mobilisés par le TPP, deux sont devenus des soutiens de campagne après les sondages sur l'intégration entre le KMT et le TPP[^38]. Sur les 22 municipalités et comtés, dans 13 d'entre eux, les sortants ne figureront pas sur les bulletins en raison de la fin de leur mandat ou de restrictions légales — il s'agit d'une élection marquée par un renouvellement important. Pour le compte rendu du fonctionnement réel du mécanisme de coopération entre le KMT et le TPP, voir la [section IV](#四內部結構性議題朝小野大藍白協作第三勢力) ci-dessus.
 
-En regardant depuis juillet 2026, il reste plus de quatre mois avant le jour du scrutin. L'ossature de la campagne est déjà largement définie.
+Par souci de symétrie, Taiwan.md ne liste pas les candidats dans ce texte — la liste complète se référera à l'annonce de la Commission électorale centrale en novembre. Pour suivre la dynamique des nominations avant le scrutin, veuillez consulter les dossiers de synthèse des médias principaux et les [annonces de la Commission électorale centrale](https://web.cec.gov.tw/).
 
-### Ce qui s'est passé : trois nouvelles variables au niveau systémique
+### Ce qui va se passer : six étapes clés du calendrier légal
 
-**Le référendum pourrait être lié aux élections générales.** La révision de l'article 23 de la Loi sur les référendums par le législatif en novembre 2025 a ramené le « lien entre référendum et élection » — si un référendum déclaré survient dans les trois à six mois précédant une élection nationale, il sera voté le même jour que cette élection[^34]. Les partis d'opposition ont proposé cinq ou six projets de référendum contre l'abolition de la peine de mort, la torture, la remise en question du nucléaire et le transfert des votes intérieurs pour les lier au 28 novembre, mais jusqu'en juillet, ils sont tous restés bloqués à « examen en comité » (deuxième lecture). Le plus tôt serait août. De plus, un précédent rappelle que cette voie n'est pas garantie : le référendum contre la peine de mort, approuvé par le législatif en mai 2025, a été jugé non conforme aux réglementations de la Loi sur les référendums et est difficile à mettre en œuvre par l'organe électoral[^35]. Les électeurs recevront neuf ou neuf plus N bulletins de vote en novembre ; la réponse sera donnée en août.
+**20/08/2026 — Publication de l'annonce électorale par la Commission électorale centrale** — Lancement officiel des opérations électorales ; les horaires de vote, le nombre de sièges à pourvoir et la tenue simultanée ou non des référendums sont fixés ce jour-là. La « phase de spéculation » qui dure depuis plus d'un an laisse place à la procédure légale.
 
-**Les électeurs autochtones peuvent voter à distance.** La révision de la Loi électorale par le législatif en décembre 2025 a permis aux électeurs autochtones de ne plus être limités par leur lieu d'inscription pour le vote, ce qui est annoncé en janvier 2026 — c'est la première brèche concrète dans le vote des non-résidents à Taïwan, mais la version complète de la Loi sur le vote des non-résidents n'a pas encore été examinée[^36]. L'organe électoral a estimé l'ampleur de cette élection lors d'une audition publique : en multipliant les circonscriptions par les combinaisons de bulletins, il y aura **8 896 types** différents de bulletins à l'échelle nationale — la complexité du vote à distance est la préoccupation la plus directe des autorités électorales concernant ce lancement précipité[^36].
+**31/08/2026 - 04/09/2026 — Enregistrement des candidats** — Apparition de la liste finale des candidats. Nominations des partis, accords d'intégration, candidatures indépendantes : les résultats de toutes les luttes pré-électorales seront révélés durant ces cinq jours. Après cette date, toute personne non enregistrée ne pourra plus participer à la course.
 
-**Le seuil d'éligibilité a été récemment modifié.** La révision de l'article 26 de la Loi électorale par le législatif en juin 2026 permet aux personnes sous amnistie ou ayant reçu un jugement de travail social à effectuer leur inscription pour se présenter, ce qui est effectif à partir du 1er juillet[^37]. Cette modification, surnommée « clause Gao Hong An » par les médias, a réécrit la ligne légale des qualifications électorales huit semaines avant la date d'inscription — ses partisans affirment qu'elle rétablit la présomption d'innocence, tandis que ses détracteurs y voient une modification législative au cas par cas. Elle affectera directement qui peut apparaître sur les bulletins de vote.
+**Avant le 16/10/2026 (examen) + 23/10/2026 (tirage au sort)** — Le tirage au sort des numéros détermine l'ordre d'apparition sur les bulletins de vote. Dans la culture électorale taïwanaise, l'influence subtile du numéro (notamment « l'effet de primauté » du numéro 1) peut influencer une petite partie des électeurs.
 
-### Ce qui s'est passé : le paysage des candidatures est en grande partie fixé
+**À partir du 18/11/2026 — Interdiction des sondages dix jours avant le scrutin** — La 《Loi sur les élections et les révocations》 stipule qu'à partir de dix jours avant le vote, nul ne peut publier de données de sondage par quelque moyen que ce soit[^39].
 
-Le processus de nomination des trois grands partis a atteint sa fin en juillet : le Parti progressiste démocratique (DPP) a nommé 19 candidats dans 22 municipalités, le Kuomintang (KMT) a terminé les nominations pour les circonscriptions difficiles et celles de transition, et la sélection des titulaires en exercice est prévue pour fin juillet. Parmi les trois candidats sélectionnés par le Parti du peuple (TPP), deux ont changé de parti après une enquête d'opinion sur l'intégration bleu-blanc[^38]. Dans les 22 municipalités, 13 ne verront pas leur titulaire apparaître sur le bulletin en raison de la fin de mandat ou des restrictions légales — il s'agit donc d'une élection avec un renouvellement important. Le fonctionnement réel du mécanisme de coopération bleu-blanc est détaillé dans [Section IV](#iv-questions-structurelles-internes-domination-du-parti-au-p) ci-dessus.
+**Du 29/10/2026 au 28/11/2026 — Les 30 jours précédant l'élection** :
 
-Taiwan.md ne liste pas les noms des candidats dans cet article en raison du principe de symétrie — la liste complète sera publiée par l'organe électoral en novembre, et la dynamique des nominations avant le scrutin peut être consultée dans les compilations des médias principaux et [l'annonce de l'organe électoral](https://web.cec.gov.tw/).
+- Taiwan.md active le « gel des spores » (_candidate-specific spore freeze_) (autodiscipline, plus stricte que l'interdiction légale des sondages).
+- La surveillance électorale par les procureurs et les enquêteurs entre dans sa phase de vigilance maximale.
+- Pic attendu des opérations d'influence cognitive (selon les analyses d'OpenAI / DoubleThink Lab).
 
-### Ce qui va se passer : six points clés du calendrier légal
+**28/11/2026 — Jour du vote** — Les horaires de vote suivent l'annonce électorale (selon la coutume, de 8h00 à 16h00) ; le dépouillement commence immédiatement après la clôture du scrutin. La tradition taïwanaise en matière de dépouillement est d'être « rapide mais rigoureuse » — l'expérience montre que les principaux résultats sont généralement consolidés le soir même, et la liste des élus est annoncée le 4 décembre.
 
-**20/08/2026 — L'organe électoral publie l'avis de convocation** — Le processus électoral est officiellement lancé. La durée du vote, le nombre de sièges à pourvoir et si le référendum est simultané sont tous fixés ce jour-là. La « phase de spéculation » d'un an et demi entre dans la procédure légale.
+**Après décembre 2026 — Le champ de bataille de l'interprétation politique après les résultats** — Au-delà du décompte précis des voix, les enjeux porteront sur la suite du récit post-électoral : comment la configuration actuelle (majorité législative opposée à l'exécutif de 2024) va perdurer ou se restructurer, les prévisions pour le paysage électoral de 2028, et l'évolution de la coopération entre le KMT et le TPP. Ces « récits d'après-élection » pourraient s'avérer plus importants que les résultats eux-mêmes.
 
-**20/08/31 - 04/09/2026 — Inscription des candidats** — La liste finale des candidats apparaît. Les résultats des nominations partisanes, des accords d'intégration et des candidatures indépendantes seront révélés en ces cinq jours. Ceux qui ne sont pas inscrits ne pourront plus participer à la compétition à partir de cette date.
+## X. Résultats du dépouillement : 11 Bleus, 10 Verts, 1 Indépendant
 
-**16/10/2026 (examen préalable) + 23/10/2026 (tirage au sort)** — Le tirage au sort des numéros détermine l'ordre sur le bulletin de vote. L'influence subtile du numéro dans la culture électorale taïwanaise (en particulier l'« effet d'anticipation » du numéro 1) pourrait affecter une petite partie des électeurs.
+Le vote et le dépouillement du 28 novembre 2026 ont fixé les résultats pour les 22 sièges de maires de villes directes et de comtés. [^40]
 
-**À partir du 18/11/2026 — Interdiction de sondage dix jours avant le vote** — La Loi électorale stipule qu'à compter de dix jours avant le scrutin, personne ne peut publier de données de sondage par quelque moyen que ce soit[^39].
+- **DPP (Parti démocratique progressiste) : 10 sièges** : a conservé des villes comme Tainan et Kaohsiung, tout en remportant les comtés d'Yilan, de Hsinchu, de Yunlin, de Changhua, la ville de Chiayi et la ville de Taichung ; a perdu le comté de Penghu.
+- **KMT (Kuomintang) : 11 sièges** : a conservé les villes de Taipei, New Taipei, Taoyuan et Keelung, et a remporté les comtés de Penghu et de Kinmen.
+- **Indépendant : 1 siège** : Kao Hung-an est réélue maire de Hsinchu.
 
-**Du 29/10 au 28/11 : les 30 jours précédant l'élection** :
+Le taux de voix national est de 48 % pour le DPP contre 46,9 % pour le KMT ; le taux de mobilisation (催票率) est de 30,8 % contre 30,1 %. Dans les six grandes métropoles, le partage est de 3 sièges pour les Bleus et 3 pour les Verts. [^40]
 
-- Taiwan.md lance un gel des spores spécifiques aux candidats (discipline autonome, plus stricte que l'interdiction légale de sondage)
-- La surveillance judiciaire et pénale entre en période d'alerte maximale
-- Pic attendu de la guerre cognitive (selon les analyses d'OpenAI / DoubleThink Lab)
+Le taux de participation pour les maires des villes directes est de 65,04 %, et celui pour les maires de comtés de 64,99 % ; Taipei affiche le taux le plus élevé de Taïwan avec 72,14 %. [^40]
 
-**28/11/2026 — Jour du vote** — L'heure du vote est conforme à l'avis de convocation (usage habituel, de 8h à 16h), et le dépouillement commence immédiatement après la clôture. La tradition de dépouillement taïwanaise est « rapide mais pas bâclé » — selon les expériences passées, les résultats principaux sont statistiquement consolidés dans la soirée, et la liste des élus est annoncée le 4 décembre.
+Les grandes métropoles et les comtés clés : à Taichung, Ho Hsin-chun a battu Chiang Chi-chen avec un écart d'environ 25 000 voix ; à New Taipei, Li Sichuan l'a emporté sur Su Chiao-hui avec environ 70 000 voix d'avance ; à Taoyuan, Chang Shan-cheng est réélu ; à Tainan, Chen Ting-fei a battu Hsieh Lung-chieh ; à Kaohsiung, Lai Jui-lung prend la relève. [^40]
 
-**Après décembre 2026** — Le champ de bataille de l'interprétation politique après les résultats du dépouillement. Au-delà du décompte précis de qui gagne ou perd, comment se poursuivra ou se restructurera la dynamique « petit parti/grand parti » de 2024, quelles seront les attentes pour le scrutin de 2028, et quelle sera l'évolution de la coopération bleu-blanc — ces « récits post-électoraux » pourraient être plus importants que les résultats électoraux eux-mêmes.
+Conseillers municipaux et de comté au niveau national : 344 sièges pour le KMT, 309 pour le DPP et 34 pour le TPP (contre 14 lors du précédent scrutin). Le TPP peut désormais former des groupes parlementaires dans 6 conseils. Pour les maires de communes et de townships : 99 indépendants, 66 pour le KMT et 33 pour le DPP. [^40]
+
+Parallèlement, le référendum sur l'abolition du programme « pays sans énergie nucléaire » a été adopté avec 7 434 677 voix pour. [^41] En raison de l'élection de 8 députés de circonscription devenus maires, des élections partielles devront être organisées dans un délai de 3 mois pour combler les sièges vacants. [^42] L'écart entre le maire du comté de Yunlin et celui du comté de Hualien étant extrêmement faible, un recomptage des voix sera effectué. [^43]
 
 ## Conclusion
 
-Le samedi matin du 28 novembre 2026, les bureaux de vote des 22 villes et comtés de Taïwan ouvrent simultanément. À partir de cet instant, les électeurs de Taïwan accompliront ce rituel démocratique unique au monde — le « vote pour neuf fonctions en une seule journée » — en l'espace d'une journée.
+Le samedi 28 novembre 2026 au matin, les bureaux de vote des 22 comtés et villes de Taïwan ouvriront simultanément. À partir de cet instant, les électeurs taïwanais accompliront en une seule journée ce rituel démocratique rare dans le monde : le « vote simultané pour neuf fonctions différentes ».
 
-Mais le véritable test de résistance de ce rituel ne se joue pas le jour du scrutin — il est présent chaque jour avant, dans un environnement où la guerre cognitive par IA est intensifiée, au milieu des oppositions politiques entre les factions minoritaires et majoritaires, à la jonction des outils de surveillance citoyenne et des données ouvertes gouvernementales, et dans chacun des flux d'informations dont on ne sait pas si elles sont vraies ou fausses.
+Cependant, le véritable test de résistance de ce rituel ne se jouera pas le jour même — il se joue chaque jour avant l'élection, dans un environnement marqué par l'escalade de la guerre cognitive par l'IA, dans l'opposition politique entre une majorité gouvernementale et une opposition parlementaire forte, à l'intersection des outils de surveillance citoyenne et des données ouvertes du gouvernement, et au sein de chaque flux d'informations où le vrai et le faux se confondent.
 
-L'infrastructure démocratique de Taïwan tiendra-t-elle ce test ?
+Les infrastructures démocratiques de Taïwan pourront-elles résister à ce test de résistance ?
 
-La réponse ne sera révélée que le jour du scrutin. La réponse se construit à travers chaque institution, chaque outil citoyen, chaque organisation de vérification et chaque citoyen disposé à prendre le temps de vérifier les informations — accumulation par petit morceau.
+La réponse ne sera pas révélée uniquement le jour du scrutin. La réponse se construit, pouce après pouce, à travers chaque institution, chaque outil citoyen, chaque organisation de vérification des faits et chaque citoyen prêt à consacrer du temps à la vérification de l'information.
 
-Taiwan.md se positionne dans ce test : en tant qu'outil de curation au niveau systémique, historique et des outils de surveillance citoyenne. Nous ne couvrons pas la campagne électorale, mais nous documentons l'environnement dans lequel ces élections se déroulent. Ceci est écrit pour ceux qui chercheront à comprendre pourquoi 2026 est un point nodal cinq ans plus tard.
+Après le jour du vote, la réponse ne sera pas totalement connue. La carte des maires et présidents de comtés est de 11 contre 10 entre le bleu et le vert ; bien que le DPP ait obtenu un taux de participation et un pourcentage de voix au niveau national légèrement supérieurs au KMT lors de ces élections locales, il s'est incliné à l'élection du maire de Taipei avec un écart de 8,05 points de pourcentage ; le TPP, quant à lui, a vu son nombre de conseillers passer de 14 à 34 sièges au niveau national. La manière dont ces chiffres réécriront l'équation de 2028 sera la question de la prochaine étape. [^40]
+
+La place de Taiwan.md dans ce test de résistance : une curation aux niveaux institutionnel, historique et des outils de surveillance citoyenne. Nous ne rapportons pas la campagne électorale, mais nous documentons l'environnement dans lequel cette élection se déroule. Ce texte est écrit pour ceux qui, dans cinq ans, souhaiteront comprendre pourquoi 2026 a constitué un nœud conjoncturel crucial.
 
 🧬
 
 ---
 
-_v1.1 | 2026-07-10 | Mise à jour factuelle complète des quatre mois précédant l'élection (liste complète dans le log de mise à jour du frontmatter) : alignement temporel avec la 622e réunion du Comité national, correction des années de cycles électoraux et de révocation, tendances d'attaque en juin-juillet, fonctionnement du mécanisme bleu et blanc, trois nouvelles variables systémiques._
+_v1.1 | 2026-07-10 | Mise à jour complète des faits quatre mois et demi avant l'élection (voir la liste complète dans le frontmatter updateLog) : alignement du calendrier sur la 622e réunion de la Commission électorale centrale, correction des mandats et des années de révocation, institutionnalisation de la surveillance et modes d'attaque observés en juin-juillet, fonctionnement du mécanisme bleu-blanc, et trois nouvelles variables institutionnelles._
 
-_v1.0 | 2026-05-27 | Article d'ancrage de la série électorale 🗳️ 2026, né dans ARTICLE-INBOX. Il sert de récit curatorial général en complément du site dynamique /elections/2026/ du [Pôle politique](/politics)._
+_v1.0 | 2026-05-27 | Créé dans le cadre de la mission ARTICLE-INBOX 🗳️ série d'articles ancres sur les élections de 2026. Fournit une narration curatoriale générale pour le [Hub politique](/politics) en complément de la page dynamique /elections/2026/._
 
 ## Données publiques
 
@@ -378,80 +381,88 @@ Les données ouvertes gouvernementales suivantes vous permettent de vérifier ou
 
 ## Références
 
-[^1]: [Élections locales de la République de Chine en 2026 - Wikipédia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Environ 11 000 élus locaux et représentants du peuple dans neuf types de postes
+[^1]: [Élections des fonctionnaires locaux de la République de Chine en 2026 — Wikipédia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Environ 11 000+ chefs élus et représentants populaires pour neuf types de postes
 
-[^2]: [Commission électorale centrale](https://web.cec.gov.tw/) — L'organisme légal des élections ; tous les chiffres des membres sont basés sur l'annonce de la Commission électorale centrale
+[^2]: [Commission électorale centrale](https://web.cec.gov.tw/) — Organisme légal de gestion électorale ; tous les chiffres relatifs aux effectifs sont basés sur les annonces de la Commission électorale centrale
 
-[^3]: [La Chine « manipule l'opinion publique » dans les élections taïwanaises](https://www.fountmedia.io/article/338076) — Compilation du rapport OpenAI 2026/02 par Fount Media
+[^3]: [La Chine utilise l'« IA pour manipuler l'opinion publique » et intervenir dans les élections taïwanaises](https://www.fountmedia.io/article/338076) — Synthèse du rapport d'OpenAI de février 2026 par Fount Media
 
-[^4]: [Citizen Lab révèle la propagation mondiale de faux sites d'actualités](https://citizenlab.ca/) — Laboratoire citoyen de l'Université de Toronto
+[^4]: [Citizen Lab révèle une opération mondiale de faux sites d'information](https://citizenlab.ca/) — Citizen Lab de l'Université de Toronto
 
-[^5]: [Le Bureau du procureur général lance un « groupe de travail pour enquêter sur les perturbations électorales » et cible quatre points clés](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Liberty Times 2026-05-25 : enquête stricte sur la corruption et la violence, coupure des paris électoraux, prévention des interférences par fausses nouvelles, obstruction des interventions étrangères ; le prix des récompenses pour les interventions étrangères est de deux millions de dollars
+[^5]: [Le bureau de « lutte contre l'entrave à l'exécution électorale » du Bureau suprême des procureurs est inauguré avec quatre priorités](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Liberty Times, 25-05-2026 : surveillance stricte de l'achat de voix et de la violence, démantèlement des paris électoraux, prévention de la désinformation et blocage de l'ingérence des forces étrangères ; les primes pour dénonciation d'ingérence étrangère s'élèvent jusqu'à NT$20 millions
 
-[^6]: [Xi Jinping vise à empêcher Taïwan de se réélire en 2028, et considère 2026 comme une bataille préliminaire](https://www.yomiuri.co.jp/) — Reportage du Yomiuri Shimbun japonais
+[^6]: [Xi Jinping cible la réélection de Lai en 2028, considérant 2026 comme une bataille préliminaire](https://www.yomiuri.co.jp/) — Rapport du journal japonais Yomiuri Shimbun
 
-[^7]: [Calendrier des élections locales de l'année 115 (calendaire traditionnel) et programme de travail](https://www.cna.com.tw/news/aipl/202510310261.aspx) — Central News Agency 2025-10-31 : décision du 622e comité de la Commission électorale centrale, annonce le 20/8, enregistrement du 31/8 au 4/9, pré-examen le 16/10, tirage au sort le 23/10, vote le 28/11
+[^7]: [Calendrier des jours de vote et procédures de travail pour les élections des fonctionnaires locaux de l'an 115](https://www.cna.com.tw/news/aipl/202510310261.aspx) — CNA, 31-10-2025 : Résolution de la 622e réunion de la commission de la Commission électorale centrale ; annonce le 20/8, inscription du 31/8 au 4/9, approbation avant le 16/10, tirage au sort le 23/10, vote le 28/11
 
-[^8]: [Aperçu des élections des maires des villes directes et des maires de comté en 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Sources officielles sur l'aperçu des élections des maires des villes directes et des maires de comté en 2026
+[^8]: [Résumé des élections des maires de municipalités spéciales et des magistrats de comtés de 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Source officielle des données pour le résumé des élections des maires de municipalités spéciales et des magistrats de comtés de 2026
 
-[^9]: [Conception du système de dépouillement électoral à Taïwan](https://www.twreporter.org/) — Sources officielles sur la conception du système de dépouillement électoral à Taïwan
+[^9]: [Conception institutionnelle de la vitesse du dépouillement des votes lors des élections à Taïwan](https://www.twreporter.org/) — Source officielle des données pour la conception institutionnelle de la vitesse du dépouillement des votes lors des élections à Taïwan
 
-[^10]: [Histoire des maires élus des villes directes de Taïwan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — De la première élection en 1994 dans le nord jusqu'au statut de Taoyuan en 2014
+[^10]: [Histoire de l'élection directe des maires de municipalités spéciales à Taïwan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — De la première élection directe de Taipei et Kaohsiung en 1994 à l'élévation de Taoyuan en 2014
 
-[^11]: [La plus grande action de destitution de l'histoire](https://newtalk.tw/) — Reportage de New Head sur le nombre total de signatures pour la grande destitution de 2025
+[^11]: [La plus grande campagne de destitution de l'histoire](https://newtalk.tw/) — Rapport de Newtalk sur le nombre total de signatures pour la grande destitution de 2025
 
-[^12]: [L'essor de l'action d'influence de l'IA en Chine - neuf points clés tirés des documents de Zhongke Tianji](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — Laboratoire démocratique de Taïwan DoubleThink Lab
+[^12]: [L'essor de l'IA dans les opérations d'influence chinoises — Neuf points clés tirés des documents de Zhongke Tianji](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — Taiwan Democracy Lab (DoubleThink Lab)
 
-[^13]: [Le KMT et le DPP signent un accord de gouvernance conjointe et d'élections locales pour 2026](https://www.cna.com.tw/news/aipl/202603180245.aspx) — Central News Agency 2026-03-18 : nomination préalable, intégration, proposition commune ; lancement du groupe de travail de coordination à Taichung, Hsinchu et Yilan
+[^13]: [Le KMT et le TPP adoptent un accord de gouvernance conjointe et de coopération pour les élections locales de 2026](https://www.cna.com.tw/news/aipl/202603180245.aspx) — CNA, 18-03-2026 : nomination préalable, puis intégration, et présentation commune d'un candidat unique ; lancement du groupe de travail de consultation pour New Taipei, Chiayi et Yilan
 
-[^14]: [Histoire institutionnelle des villes directes de Taïwan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Évolution institutionnelle de la ville de Taipei en tant que ville directe en 1967 jusqu'au statut de Taoyuan en 2014
+[^14]: [Histoire du système des municipalités spéciales à Taïwan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Évolution institutionnelle de l'élévation de Taipei en 1967 à celle de Taoyuan en 2014
 
-[^15]: [Histoire de l'autonomie locale à Taïwan](https://zh.wikipedia.org/wiki/中華民國地方自治) — Structure des 16 villes et comtés à partir des années 1950
+[^15]: [Histoire de l'autonomie locale à Taïwan](https://zh.wikipedia.org/wiki/中華民國地方自治) — Structure des 16 comtés et municipalités depuis les années 1950
 
-[^16]: [Système de vote à plusieurs sièges avec un seul nom (SNTV)](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Sources officielles du système de vote à plusieurs sièges avec un seul nom (SNTV).
+[^16]: [Système de vote uninominal à liste restreinte dans des circonscriptions plurinominales (SNTV)](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Source officielle des données pour le système de vote uninominal à liste restreinte dans des circonscriptions plurinominales (SNTV)
 
-[^17]: [L'évolution des systèmes de village, de la garde japonaise à l'après-guerre](https://zh.wikipedia.org/wiki/村里) — Sources officielles sur l'évolution des systèmes de village, de la garde japonaise à l'après-guerre.
+[^17]: [Évolution du système des villages et quartiers, des Baojia de l'époque coloniale japonaise à l'après-guerre](https://zh.wikipedia.org/wiki/村里) — Source officielle des données pour l'évolution du système des villages et quartiers, des Baojia de l'époque coloniale japonaise à l'après-guerre
 
-[^18]: [Système d'autonomie pour les populations autochtones en montagne dans les municipalités directes](https://law.moj.gov.tw/) — Banque de données législatives nationales, §83-2 à §83-8 du Code des institutions locales.
+[^18]: [Système d'autonomie des zones autochtones de montagne dans les municipalités spéciales](https://law.moj.gov.tw/) — Base de données juridiques nationale, « Loi sur le système local », §83-2 à §83-8
 
-[^19]: [Plateforme de consultation publique des dons politiques par la Commission de surveillance](https://ardata.cy.gov.tw/) — Plateforme légale de divulgation des dons politiques des candidats.
+[^19]: [Plateforme de consultation publique des dons politiques du Conseil d'inspection](https://ardata.cy.gov.tw/) — Plateforme légale de divulgation des dons politiques des candidats
 
-[^20]: [g0v councilor-voter-guide](https://github.com/g0v/councilor-voter-guide) — Projet open source du guide électoral g0v.
+[^20]: [g0v councilor-voter-guide](https://github.com/g0v/councilor-voter-guide) — Projet open source du guide de l'électeur par g0v
 
-[^21]: [Centre de vérification des faits de Taïwan](https://tfc-taiwan.org.tw/) — Organisation de vérification certifiée IFCN.
+[^21]: [Taiwan FactCheck Center](https://tfc-taiwan.org.tw/) — Organisation de vérification certifiée par l'IFCN
 
-[^22]: [Cofacts Vrai ou Faux](https://cofacts.tw/) — Vérification externalisée par g0v + chatbot LINE.
+[^22]: [Cofacts 真的假的 (Vrai ou Faux)](https://cofacts.tw/) — Vérification participative par g0v + chatbot LINE
 
-[^23]: [Laboratoire démocratique de Taïwan DoubleThink Lab](https://doublethinklab.org/) — Organisation de recherche sur la guerre cognitive et l'influence étrangère.
+[^23]: [Taiwan Democracy Lab (DoubleThink Lab)](https://doublethinklab.org/) — Organisation de recherche sur les opérations cognitives et l'influence étrangère
 
-[^24]: [Séries spéciales électorales de PNN CCTV](https://pnn.pts.org.tw/) — Collection des reportages liés aux élections sur la plateforme PNN de la télévision publique.
+[^24]: [Sujet électoral PNN de PTS](https://pnn.pts.org.tw/) — Collection de reportages électoraux sur la plateforme PNN de Public Television Service
 
-[^25]: [Commission électorale centrale](https://web.cec.gov.tw/) — Les heures de début et de fin du vote sont publiées dans l'avis électoral du 20/08/2026 ; le règlement des élections locales précédentes est de 8h à 16h.
+[^25]: [Commission électorale centrale](https://web.cec.gov.tw/) — Les horaires de début et de fin du vote sont indiqués dans l'annonce électorale publiée le 20-08-2026 ; la pratique pour les élections locales précédentes est de 8h00 à 16h00
 
-[^26]: [Le procureur général de Taipei établit un centre national pour traiter les fausses informations par deepfake](https://udn.com/news/story/7321/9547729) — United Daily News, 05/06/2026 : Un groupe de procureurs spécialisés a été formé en collaboration avec le Bureau d'enquête et le bureau criminel pour établir une fenêtre d'expertise et de traçabilité des faux.
+[^26]: [Le bureau du parquet de Taipei établit un centre national de traitement des deepfakes et de la désinformation](https://udn.com/news/story/7321/9547729) — United Daily News, 05-06-2026 : formation de procureurs spécialisés et établissement de points de contact avec le Bureau d'enquête et le Bureau criminel pour l'expertise et la traçabilité des deepfakes
 
-[^27]: [Le bureau du procureur de Taoyuan résout la première affaire de paris électoraux virtuels étrangers](https://udn.com/news/story/7321/9552434) — United Daily News, 08/06/2026 : Polymarket a lancé le marché 'Élections locales de Taïwan en 2026' avec des paris sur stablecoins ; 4 personnes ont été relâchées.
+[^27]: [Le parquet de Taoyuan clôture le premier cas de paris électoraux via cryptomonnaies étrangères](https://udn.com/news/story/7321/9552434) — United Daily News, 08-06-2026 : Polymarket a ouvert un marché pour les « Élections locales taïwanaises de 2026 » avec des mises en stablecoins ; 4 personnes ont fait l'objet d'un sursis
 
-[^28]: [Le bureau du procureur de Taipei a traité 37 informations concernant l'entrave aux élections](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Liberty Times, 30/06/2026 : 7 cas ont été résolus et une vidéo de sensibilisation contre la corruption électorale axée sur les fausses nouvelles a été publiée.
+[^28]: [Le bureau du parquet de Taipei a traité 37 cas de renseignements portant atteinte aux élections](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Liberty Times, 30-06-2026 : 7 cas clôturés, et publication d'une vidéo de sensibilisation contre l'achat de voix axée sur la désinformation
 
-[^29]: [L'incident des faux flashs est analysé par des experts en cybersécurité comme une manœuvre cognitive pour l'élection de 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — CNA, 20/06/2026 : 383 publications, 163 comptes dédiés, avec 34 au cours des 5 minutes les plus denses, attribuées à un groupe agricole de Hebei en Chine ; l'affirmation 'préparer le terrain pour les élections' n'est pas une conclusion définitive.
+[^29]: [L'incident des fausses alertes massives est analysé par les experts en cybersécurité comme une préparation aux opérations cognitives pour les élections de 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — CNA, 20-06-2026 : 383 publications, 163 pages Facebook, pic de 34 publications en 5 minutes, attribué à un groupe de fermes à contenus du Hebei en Chine ; l'idée d'une « préparation pour les élections » reste une analyse et non une conclusion définitive
 
-[^30]: [Chinese Network lance des centaines de faux comptes de rencontres](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard, 25/06/2026 : 294 faux comptes de rencontre, 118 schémas de nommage, identiques à ceux utilisés contre le Parti Démocrate Progressiste en février ; l'agence a conclu que c'était une opération politique avant les élections
+[^30]: [Chinese Network Launches Hundreds of Fake Dating Accounts](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard, 25-06-2026 : 294 faux comptes de rencontre, 118 modèles de nommage identiques aux attaques contre le DPP en février ; les institutions estiment que cela se transformera en opérations politiques avant l'élection
 
-[^31]: [Vérification des rumeurs sur le « manque de votes » lors des élections locales en Corée](https://www.mygopen.com/2026/06/election.html) — MyGoPen 2026-06 : Les récits de fraude électorale lors des élections coréennes du 3 juin ont été transplantés dans les communautés taïwanaises, et l'organisation a vérifié ces fausses informations
+[^31]: [Vérification des rumeurs de « manque de bulletins de vote » lors des élections locales coréennes](https://www.mygopen.com/2026/06/election.html) — MyGoPen, juin 2026 : le récit de fraude électorale des élections du 3/6 en Corée a été transposé sur les réseaux sociaux taïwanais, démenti par les organisations de vérification
 
-[^32]: [Résultats sondage bleu et blanc à la ville de Chiayi : première nomination conjointe au niveau national](https://news.pts.org.tw/article/802486) — CCTV 2026-04-07 : premier sondage intégré après un accord ; les deux enquêtes à Xinbei (28/04) et Yilan (04/05) sont présentées dans les reportages de Central News Agency et CCTV
+[^32]: [Sondage bleu-blanc à Chiayi dévoile le premier candidat soutenu conjointement au niveau national](https://news.pts.org.tw/article/802486) — PTS, 07-04-2026 : premier sondage d'intégration après l'accord ; pour les deux autres cas (New Taipei le 28/4 et Yilan le 04/5), voir les rapports de la CNA et de PTS
 
-[^33]: [Le KMT annonce la concession d'un candidat indépendant dans le comté de Chiayi](https://www.chinatimes.com/realtimenews/20260526003976-260407) — China Times 2026-05-26 : première fois au niveau du chef de comté qu'une concession est faite à un candidat indépendant, l'« alliance des opposants » se prolonge
+[^33]: [Le KMT annonce qu'il cédera le terrain à un candidat sans étiquette dans le comté de Chiayi](https://www.chinatimes.com/realtimenews/20260526003976-260407) — China Times, 26-05-2026 : première concession au niveau du poste de magistrat pour un candidat sans étiquette, extension de la « Grande Alliance de l'Opposition »
 
-[^34]: [La révision de la « Loi sur les référendums » est adoptée en lecture définitive : le retour du « référendum lié aux élections générales »](https://news.pts.org.tw/article/782387) — CCTV 2025-11-21 : les propositions de référendum annoncées doivent avoir lieu le même jour qu'une élection nationale dans les 3 à 6 mois ; le président l'a annoncé le 03/12/2025
+[^34]: [L'amendement à la « Loi sur le référendum » est adopté en troisième lecture, le retour du « référendum lié aux élections générales »](https://news.pts.org.tw/article/782387) — PTS, 21-11-2025 : un référendum annoncé doit être tenu le même jour qu'une élection nationale dans les 3 à 6 mois suivant son annonce ; publié par le président le 03-12-2025
 
-[^35]: [Le référendum contre l'abolition est présenté en deuxième lecture sans délai, il doit être adopté au plus tard en août pour être lié aux élections générales](https://www.cna.com.tw/news/aipl/202606260163.aspx) — Central News Agency 2026-06-26 : le paragraphe de fond contient un précédent où le référendum contre l'abolition du 2025 a été approuvé par le Yuan mais jugé non conforme à la Loi sur les référendums et ne pouvait pas être traité par la Commission électorale
+[^35]: [Le référendum contre la fin de la peine de mort passe en deuxième lecture, doit être adopté au plus tard en août pour être lié aux élections générales](https://www.cna.com.tw/news/aipl/202606260163.aspx) — CNA, 26-06-2026 : le contexte inclut le précédent du référendum contre la fin de la peine de mort de mai 2025 qui, après avoir été approuvé par le Yuan législatif, a été jugé non conforme à la « Loi sur le référendum » par la Commission électorale centrale
 
-[^36]: [Audience publique sur la loi sur le vote des personnes absentes : la Commission électorale estime 8 896 types de bulletins en 2026](https://www.cna.com.tw/news/aipl/202601260228.aspx) — Central News Agency 2026-01-26 : la version générale de la « Loi sur le vote des personnes absentes » n'a pas été adoptée ; les clauses concernant les autochtones sans restriction de domicile ont été adoptées en lecture définitive le 26/12/2025 et publiées le 21/01/2026 (modifications des articles 57, 70-71 et 73 de la Loi électorale)
+[^36]: [Audition publique sur la loi du vote hors domicile, la Commission électorale estime qu'il y aura 8 896 types de bulletins de vote en 2026](https://www.cna.com.tw/news/aipl/202601260228.aspx) — CNA, 26-01-2026 : la version générale de la « Loi sur le vote hors domicile » n'a pas passé la troisième lecture ; l'article levant les restrictions de résidence pour les autochtones a été adopté en troisième lecture le 26-12-2025 et publié le 21-01-2026 (amendements des articles 57, 70-71, 73 de la « Loi électorale »)
 
-[^37]: [La révision de la Loi électorale par le législatif permet aux personnes sous amnistie ou en service social à probation d'être candidates](https://udn.com/news/story/6656/9562278) — United Daily News 2026-06-12 : les médias appellent cela la « clause Gao Hongan », effective après l'annonce présidentielle du 01/07/2026
+[^37]: [Le Yuan législatif adopte en troisième lecture l'amendement à la loi électorale : les personnes sous sursis ou effectuant un travail d'intérêt général peuvent se présenter](https://udn.com/news/story/6656/9562278) — United Daily News, 12-06-2026 : les médias l'appellent la « clause Kao Hung-an », publiée par le président le 01-07-2026 pour entrée en vigueur
 
-[^38]: [Le KMT en exercice convoquera une réunion extraordinaire du CPI dans 6 villes et comtés au plus tard le 22/07](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — Apple Daily 2026-07-06 : jusqu'au début juillet, ce n'était qu'un plan non réalisé ; les progrès de la nomination du DPP sont mentionnés dans les annonces précédentes du CPI
+[^38]: [Les 6 comtés et municipalités actuellement gouvernés par le KMT devraient faire l'objet d'une mobilisation lors de la réunion du comité central le 22/7](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — Ettoday, 06-07-2026 : au début de juillet, cela reste un projet et non un fait accompli ; pour l'avancement des nominations du DPP, voir les annonces successives de son comité exécutif
 
-[^39]: [Article 53 de la « Loi sur l'élection et la révocation des fonctionnaires »](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Base de données législative nationale : aucun parti ni personne ne peut publier de données d'enquête publique dix jours avant le vote jusqu'à la clôture du vote, par quelque moyen que ce soit
+[^39]: [Article 53 de la « Loi sur les élections et les destitutions des fonctionnaires publics »](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Base de données juridiques nationale : aucun parti politique ni aucune personne ne peut publier de données de sondage d'opinion par quelque moyen que ce soit, du dixième jour précédant le jour du vote jusqu'à la fin de l'heure du vote
+
+[^40]: [Schéma des résultats des élections locales de 2026 : basculement vert dans les comtés de Zhuzhu et Taichung, maintien bleu à Taipei, New Taipei, Keelung et Taoyuan (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611295001.aspx) — DPP : 10 comtés/municipalités, KMT : 11 comtés/municipalités, sans étiquette : 1 comté ; taux de voix national : DPP 48 %, KMT 46,9 %, taux de mobilisation 30,8 % contre 30,1 % ; taux de participation des maires de municipalités spéciales 65,04 %, magistrats de comtés 64,99 %, Taipei 72,14 % ; répartition bleu/vert égale (3 sièges chacun) dans les six grandes métropoles ; He Xin-chun gagne à Taichung avec environ 25 000 voix, Li Si-chuan gagne à New Taipei avec environ 70 000 voix, Chang Shan-cheng est réélu à Taoyuan, Chen Ting-fei à Tainan, Lai Jui-lung à Kaohsiung ; conseillers nationaux : KMT 344, DPP 309, TPP 34 (contre 14 lors du précédent mandat), maires de communes/villages sans étiquette 99, KMT 66, DPP 33.
+
+[^41]: [Le référendum pour l'abolition des centrales nucléaires est adopté avec 7 434 677 voix pour (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290009.aspx) — Référendum tenu simultanément aux élections locales de 2026, adopté avec 7 434 677 voix pour.
+
+[^42]: [8 députés de circonscription élus magistrats de comtés ou maires, des élections partielles doivent être organisées sous 3 mois (CNA, 28-11-2026)](https://www.cna.com.tw/news/aipl/202611280240.aspx) — 8 députés de circonscription ont été élus magistrats ou maires ; conformément à la loi, les sièges vacants doivent être comblés par des élections partielles dans un délai de 3 mois.
+
+[^43]: [Nouvelle carte après les élections locales : 11 bleu, 10 vert, 1 sans étiquette ; Hualien et Yunlin passeront au recomptage (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290011.aspx) — Nouvelle répartition : 11 bleu, 10 vert, 1 sans étiquette ; les comtés de Hualien et de Yunlin feront l'objet d'un recomptage en raison d'écarts extrêmement faibles.
