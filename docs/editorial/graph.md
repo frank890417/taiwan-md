@@ -387,11 +387,11 @@ line1 `角標 | 欄1 | 欄2…`；其餘 `列標 | v1 | v2…`。**何時用**�
 
 ````
 ```tw-map
-36 個離岸風場區塊從新北排到屏東外海，其中 21 個在彰化外海
-西部海域：離岸風場區塊與陸上風機 | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+36 個離岸風電潛力場址從新北排到屏東外海，其中 21 個在彰化外海
+西部海域：離岸風電潛力場址與陸上風機 | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
 彰化外海近看 | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
 台北軌道 | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm
-來源：Mini Taiwan Pulse（Migu）離岸風場區塊圖層；陸上風機位置 © OpenStreetMap 貢獻者
+來源：Mini Taiwan Pulse（Migu）離岸風電潛力場址圖層；陸上風機位置 © OpenStreetMap 貢獻者
 ```
 ````
 
@@ -401,7 +401,7 @@ line1 `角標 | 欄1 | 欄2…`；其餘 `列標 | v1 | v2…`。**何時用**�
 
 **安全邊界**：host 寫死在 renderer（`TW_MAP_HOST`），作者只寫參數；每欄嚴格格式驗證，不合格整列丟棄，viz-health 在發布前以 HARD 叫出來。`plaActivity`（共機活動）由 renderer 擋下：涉兩岸軍事，放進哪篇、怎麼框先過哲宇（§自主權邊界）。要接第二個 host，先確認對方 `frame-ancestors` 開放、有版本化的網址契約，再進白名單。
 
-**何時用**：正文在講「東西分布在哪裡、怎麼移動」，而且已有人把那份資料做成可以自己逛的地圖（風場、地熱井、鐵道與捷運時刻表回放、航班與船舶）。**何時不用**：要比較率值（用 `tw-tiles`／`tw-bars`，數字才進得了 DOM）；地圖承載了正文沒寫的關鍵事實（違反 §一「關鍵數值也寫進 prose」）。**紀律**：標題裡的空間斷言（「集中在哪裡」「有幾個」）要對得上地圖背後的資料，不憑印象寫——2026-12-02 首批五篇有兩篇的初稿標題被資料推翻（地熱井集中在宜蘭不是大屯山；風場區塊 36 個、21 個在彰化外海）。驗法：讀 Pulse 該圖層的 CDN JSON（`/static-rpc/<rpc>.json`）數座標。計入 §九 單篇模組上限。設計報告：[reports/design-mini-taiwan-pulse-modules-2026-12-02.md](../../reports/design-mini-taiwan-pulse-modules-2026-12-02.md)。
+**何時用**：正文在講「東西分布在哪裡、怎麼移動」，而且已有人把那份資料做成可以自己逛的地圖（風場、地熱井、鐵道與捷運時刻表回放、航班與船舶）。**何時不用**：要比較率值（用 `tw-tiles`／`tw-bars`，數字才進得了 DOM）；地圖承載了正文沒寫的關鍵事實（違反 §一「關鍵數值也寫進 prose」）。**紀律**：標題裡的空間斷言（「集中在哪裡」「有幾個」）要對得上地圖背後的資料，不憑印象寫——2026-12-02 首批五篇有兩篇的初稿標題被資料推翻（地熱井集中在宜蘭不是大屯山；36 處都是潛力場址不是已建風場、21 處在彰化外海）。驗法：讀 Pulse 該圖層的 CDN JSON（`/static-rpc/<rpc>.json`）數座標。計入 §九 單篇模組上限。設計報告：[reports/design-mini-taiwan-pulse-modules-2026-12-02.md](../../reports/design-mini-taiwan-pulse-modules-2026-12-02.md)。
 
 ---
 

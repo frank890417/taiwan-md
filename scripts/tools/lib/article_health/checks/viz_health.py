@@ -395,6 +395,47 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                 ),
             )
 
+    # ── F. tw-map 視角列格式（2026-12-02）──────────────────────────────────
+    # 放在只跑 zh 的 return 之前：babel 會翻視角名稱，也可能把圖層 key 或相機
+    # 數字翻壞，譯文壞列一樣只會被 renderer 靜默丟掉，所以全語系都要驗。
+    # renderer 對不合格列靜默丟棄（安全邊界，不能讓作者寫出任意 iframe 網址），
+    # 所以寫錯的視角在頁面上只會「少一個」，沒有任何訊息。這裡在 commit 前叫出來。
+    for m in _FENCE_RE.finditer(body):
+        if m.group(1) != "tw-map":
+            continue
+        content = m.group(2)
+        block_line = body[: m.start()].count("\n") + 1
+        rows = 0
+        for i, raw in enumerate(content.split("\n")):
+            line = raw.strip()
+            if not line or "|" not in line or _SRC_RE.search(line):
+                continue
+            rows += 1
+            problem = _map_row_problem(line)
+            if problem:
+                yield Violation(
+                    check=CHECK_NAME,
+                    severity=Severity.HARD,
+                    message=f"`tw-map` 視角列不合格，renderer 會整列丟掉：{problem}",
+                    line=block_line + 1 + i,
+                    snippet=line,
+                    editorial_ref=EDITORIAL_REF_SHAPE,
+                    fix_suggestion=(
+                        "照 graph.md §四 tw-map：`名稱 | flights,ships | 120.9,23.7,6.6 "
+                        "| 2026-08-06 8 | rsys=trtc`"
+                    ),
+                )
+        if rows > 4:
+            yield Violation(
+                check=CHECK_NAME,
+                severity=DEFAULT_SEVERITY,
+                message=f"`tw-map` 有 {rows} 個視角，renderer 只取前 4 個。",
+                line=block_line,
+                snippet="```tw-map …",
+                editorial_ref=EDITORIAL_REF_SHAPE,
+                fix_suggestion="一個模組回答一件事；多出來的視角拆到另一段或刪掉。",
+            )
+
     # A/B/C 是中文 SSOT 的檢查（來源、指示語、幾何），翻譯沿用同一份幾何，
     # 在 12 個語系重複報同一件事只會稀釋訊號。
     if target.lang != _SSOT_LANG:
@@ -448,45 +489,6 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                         "knowledge/<Cat>/ 下的檔名（不含 .md）。"
                     ),
                 )
-
-    # ── F. tw-map 視角列格式（2026-12-02）──────────────────────────────────
-    # renderer 對不合格列靜默丟棄（安全邊界，不能讓作者寫出任意 iframe 網址），
-    # 所以寫錯的視角在頁面上只會「少一個」，沒有任何訊息。這裡在 commit 前叫出來。
-    for m in _FENCE_RE.finditer(body):
-        if m.group(1) != "tw-map":
-            continue
-        content = m.group(2)
-        block_line = body[: m.start()].count("\n") + 1
-        rows = 0
-        for i, raw in enumerate(content.split("\n")):
-            line = raw.strip()
-            if not line or "|" not in line or _SRC_RE.search(line):
-                continue
-            rows += 1
-            problem = _map_row_problem(line)
-            if problem:
-                yield Violation(
-                    check=CHECK_NAME,
-                    severity=Severity.HARD,
-                    message=f"`tw-map` 視角列不合格，renderer 會整列丟掉：{problem}",
-                    line=block_line + 1 + i,
-                    snippet=line,
-                    editorial_ref=EDITORIAL_REF_SHAPE,
-                    fix_suggestion=(
-                        "照 graph.md §四 tw-map：`名稱 | flights,ships | 120.9,23.7,6.6 "
-                        "| 2026-08-06 8 | rsys=trtc`"
-                    ),
-                )
-        if rows > 4:
-            yield Violation(
-                check=CHECK_NAME,
-                severity=DEFAULT_SEVERITY,
-                message=f"`tw-map` 有 {rows} 個視角，renderer 只取前 4 個。",
-                line=block_line,
-                snippet="```tw-map …",
-                editorial_ref=EDITORIAL_REF_SHAPE,
-                fix_suggestion="一個模組回答一件事；多出來的視角拆到另一段或刪掉。",
-            )
 
     # ── A. 資料視覺化模組缺來源 ──────────────────────────────────────────
     for m in _FENCE_RE.finditer(body):

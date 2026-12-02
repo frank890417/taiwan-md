@@ -103,7 +103,7 @@ _他演講裡的「DAY 0」：把一份 CSV 轉成 GeoJSON 拖進 Kepler.gl，�
 _Mini Taipei：捷運、台鐵、高鐵三套軌道同框，三百多班列車照著班表在線上跑。他說這是他第一次「體驗到動態的魅力」。圖：Migu / sciwork 2026（fair use 編輯評論用途）。_
 
 ```tw-map
-同一張地圖上，一整天的航班、船舶、列車照真實紀錄重播
+同一張地圖上重播一整天：航班與船舶照真實航跡，列車照時刻表
 全台一日：航班、船舶、列車 | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
 台北軌道：捷運、台鐵、高鐵同框 | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
 來源：Mini Taiwan Pulse（Migu，程式碼 MIT）；交通部 TDX 時刻表、AIS 船舶訊號、FlightRadar24 航跡

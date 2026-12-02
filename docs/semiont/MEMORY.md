@@ -343,4 +343,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-11-30 | 071212-twmd-feedback-triage | 第二十輪：零 issue 開出；排除清單維持 82 筆，差集新進零筆離開零筆，窗口外零位真實讀者；兩道對賬全綠，HG12 staged 零檔 | 名單沒長大的那天，才量得出是誰在推它長 | [→](memory/2026-11-30-071212-twmd-feedback-triage.md) |
 | 2026-11-30 | 084449-twmd-maintainer-daily | 六則 issue 五則是只有哲宇按得到的保留件；動的是 #615 首頁地圖溢出——七天前查對根因卻因「驗不了」沒動手，本班補三道護欄並證明正常路徑非綁定；斷鏈重 build 後 0.05% | 重現不了擋得住加行為，不該連加約束一起擋住 | [→](memory/2026-11-30-084449-twmd-maintainer-daily.md) |
 | 2026-12-02 | 091626-cf-pages-retire | 拿掉 GitHub Pages 冷備份：先驗正式站，譯文 raw 缺 charset 先修再拆；\_redirects 搬家後首次逐條驗 268 條全通；帳號層與 fork 路徑留哲宇 | 換平台時代勞的行為會無聲消失、被忽略的設定會無聲生效 | [→](memory/2026-12-02-091626-cf-pages-retire.md) |
-| 2026-12-02 | 090033-pulse-embed | Mini Taiwan Pulse 只有 /embed 能進站：新增 tw-map（點擊才載入、文字層留 DOM），嵌入五篇加型錄頁；graph.md v3.4 | 標題的空間斷言要對過圖層資料，兩篇初稿被推翻 | [→](memory/2026-12-02-090033-pulse-embed.md) |
+| 2026-12-02 | 090033-pulse-embed | Mini Taiwan Pulse 只有 /embed 能進站：新增 tw-map（點擊才載入、文字層留 DOM），嵌入五篇加型錄頁；graph.md v3.4 | 標題斷言要對過圖層資料與欄位意思，初稿與複核共推翻四句 | [→](memory/2026-12-02-090033-pulse-embed.md) |
