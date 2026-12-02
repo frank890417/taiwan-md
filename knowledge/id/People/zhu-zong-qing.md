@@ -1,13 +1,13 @@
 ---
 title: 'Chu Tsung-ching'
-description: 'Pemusik perkusi yang lulus dari Konservatorium Musik Wina, selama empat puluh tahun membawa seni yang minim peminat ke panggung utama musik Taiwan; ia mendirikan kelompok perkusi profesional pertama Taiwan dan membangun sistem pendidikan lengkap, dari pertunjukan profesional hingga pendidikan musik anak usia dini, dari aula konser ke sekolah-sekolah di seluruh negeri, menanamkan irama dan vitalitas ke dalam masyarakat, meraih Penghargaan Seni Budaya Nasional, dan dijuluki "Bapak Perkusi Taiwan".'
+description: 'Ahli perkusi yang kembali dari Konservatorium Musik Vienna, pada tahun 1986 mendirikan grup perkusi profesional pertama di Taiwan, pada tahun 1991 membangun sistem pengajaran yang lengkap, mendirikan lebih dari 60 pusat pengajaran di seluruh Taiwan serta mendidik lebih dari 200.000 siswa. Grup ini telah menginjakkan kaki di 35 negara di seluruh dunia, dengan total pertunjukan lebih dari 3.000 kali. Selama empat puluh tahun, ia membawa perkusi yang jarang diminati dari pinggiran konser ke aliran utama, pernah menjabat Direktur Artistik National Theater and Concert Hall serta Rektor Universitas Seni Taipei, pada tahun 2000 menerima Penghargaan Seni Nasional, dan dikenal sebagai "Ayah Perkusi Taiwan".'
 date: 2026-03-21
 category: 'People'
 tags:
   [
     'Tokoh',
     'Chu Tsung-ching',
-    'Pemusik',
+    'Musisi',
     'Perkusi',
     'Pendidikan',
     'Seni Pertunjukan',
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:56+08:00'
+translatedAt: '2026-12-02T12:16:40.833264+00:00'
 ---
 
 # Chu Tsung-ching

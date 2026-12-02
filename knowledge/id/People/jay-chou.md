@@ -1,6 +1,6 @@
 ---
 title: 'Jay Chou'
-description: 'Seorang pemuda pemalu yang bermain piano di acara pencarian bakat, album pertamanya langsung mengubah sejarah musik pop Mandarin; melalui gaya musik orisinalnya, ia meyakinkan industri musik bahwa karya ciptaan sendiri dapat bernilai komersial, dan melalui berbagai albumnya, ia membuktikan bahwa musik Mandarin dapat mempertahankan karakteristik Timur sekaligus menaklukkan panggung dunia. Dari seorang kreator muda yang sering ditolak naskahnya, kini ia telah menjadi revolusioner musik yang benar-benar mengubah lanskap industri musik.'
+description: 'Seorang pemain piano pemalu yang mengiringi teman sekolah menengahnya dalam acara pencarian bakat televisi pada tahun 1997. Lagu-lagunya sempat berkali-kali ditolak oleh Andy Lau dan A-Mei, hingga akhirnya album pertamanya, "Jay", dirilis pada tahun 2000 dan mengubah sejarah musik pop Mandarin. Ia mempelopori genre musik pop bergaya Tiongkok (Zhongguofeng), mengumpulkan 15 penghargaan Golden Melody, bertransformasi dari seorang artis menjadi pemilik label rekaman, hingga merambah ke dunia penyutradaraan film; pada tahun 2022, "Greatest Works of Art" menjadi album pemenang penjualan global yang disertifikasi oleh IFPI, menjadikannya album Mandarin pertama yang menduduki posisi puncak ini dan membuktikan bahwa karya orisinal dapat bernilai komersial.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -194,10 +194,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:47:53.164194+00:00'
+translatedAt: '2026-12-02T12:32:58.017329+00:00'
 ---
 
 # Jay Chou

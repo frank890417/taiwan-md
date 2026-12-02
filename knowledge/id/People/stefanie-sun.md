@@ -1,6 +1,6 @@
 ---
-title: 'Stefanie Sun: 1 Suara Mengalahkan Jay Chou, AI Menduplikasi 1000 Suara, Dia Bilang "Jadi Diri Sendiri Sudah Cukup"'
-description: '9 Juni 2000, seorang gadis Singapura debut di Taiwan dengan "Tian Hei Hei", album pertamanya terjual 330 ribu kopi merebut juara penjualan tahunan. Tahun berikutnya di Anugerah Emas, dia mengalahkan Jay Chou hanya dengan selisih 1 suara meraih Penyanyi Baru Terbaik; 4 tahun kemudian, dengan album "Stefanie" dia menjadi penyanyi pertama dalam sejarah Anugerah Emas yang meraih gelar ganda "Penyanyi Baru Terbaik dan Penyanyi Wanita Terbaik". 2023, AI menggunakan suaranya menyanyikan lebih dari 1000 lagu, jawabannya hanya satu kalimat: "Jadi diri sendiri, sudah cukup."'
+title: 'Stefanie Sun: Mengalahkan Jay Chou dengan Selisih 1 Suara, AI Mereplikasi 1.000 Lagunya, Ia Berkata "Menjadi Diri Sendiri Sudah Cukup"'
+description: 'Penyanyi asal Singapura yang memulai debutnya di Taiwan dengan lagu "Tian Hei Hei" yang diadaptasi dari lagu anak-anak Hokkien. Album pertamanya pada tahun 2000 terjual sebanyak 330.000 kopi dan meraih gelar juara penjualan tahunan. Setahun kemudian, ia mengalahkan Jay Chou dengan selisih hanya satu suara untuk memenangkan Penghargaan Pendatang Baru Terbaik di Golden Melody Awards. Pada tahun 2002, Weekly Asia menerbitkan laporan 15 halaman yang mendefinisikan "Fenomena Stefanie Sun". Pada tahun 2005, melalui album "Stefanie", ia menjadi pemenang ganda pertama dalam sejarah untuk kategori Pendatang Baru Terbaik dan Penyanyi Wanita Terbaik. Ia kembali pada tahun 2014 dengan lagu "Kepler" dan memulai tur dunia. Pada tahun 2023, AI menggunakan suaranya untuk menyanyikan lebih dari 1.000 lagu, dan jawabannya adalah: menjadi diri sendiri sudah cukup.'
 date: 2026-04-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Musik',
     'Musik Pop',
     'Penyanyi',
-    'Anugerah Emas',
+    'Golden Melody Awards',
     'Singapura',
     'Musik Mandarin',
     'Kecerdasan Buatan',
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/孫燕姿.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:5d0b586f39d87683'
 sourceBodyHash: 'sha256:22d5eb111a89acdd'
-translatedAt: '2026-07-28T21:27:52+08:00'
+translatedAt: '2026-12-02T12:39:25.771545+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Stefanie Sun lahir 1978 di Singapura, 2000 debut di Taiwan dengan "Tian Hei Hei", album pertamanya 330 ribu kopi menduduki puncak penjualan tahunan. 2001 Anugerah Emas mengalahkan Jay Chou selisih 1 suara meraih Penyanyi Baru Terbaik; 2005 menjadi yang pertama dalam sejarah meraih gelar ganda "Penyanyi Baru Terbaik dan Penyanyi Wanita Terbaik". Suaranya adalah kenangan pendengaran generasi Taiwan itu, tapi dia sendiri tetap orang Singapura. 2023, AI menggunakan suaranya menyanyikan lebih dari 1000 lagu, dia memilih filsafat bukan gugatan: "Jadi diri sendiri, sudah cukup."

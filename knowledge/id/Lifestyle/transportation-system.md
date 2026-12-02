@@ -1,10 +1,8 @@
 ---
 title: 'Sistem Transportasi Taiwan: Bagaimana Sebuah Pulau Memadatkan Dirinya Menjadi 90 Menit'
 description: 'Pada tahun 1946, Taiwan berubah dari mengemudi di sisi kiri menjadi kanan dalam semalam. Pegunungan Tengah membentang 273 kilometer dari utara ke selatan, membelah pulau seluas 36.000 kilometer persegi menjadi dua bagian timur dan barat. Enam puluh tahun kemudian, kereta cepat (HSR) memadatkan jarak 394 kilometer menjadi 90 menit, dan Terowongan Xue Shan memangkas waktu tempuh ke Yilan dari 2 jam menjadi 40 menit. Sepuluh tahun kemudian, 14 juta sepeda motor memenuhi setiap persimpangan jalan. Kisah transportasi pulau ini adalah kisah identitasnya.'
-date: '2026-04-26'
-author: 'Taiwan.md Contributors'
+date: 2026-04-26
 category: 'Lifestyle'
-subcategory: '交通與移動'
 tags:
   [
     'Transportasi',
@@ -18,15 +16,32 @@ tags:
     'Pelayaran',
     'Terowong Xue Shan',
   ]
+subcategory: '交通與移動'
+author: 'Taiwan.md Contributors'
 readingTime: 16
-lastVerified: '2026-04-26'
-lastHumanReview: 'true'
 featured: true
+lastVerified: 2026-04-26
+lastHumanReview: true
+datasets:
+  - id: '14208'
+    name: '機動車輛登記數統計'
+    url: 'https://data.gov.tw/dataset/14208'
+    agency: '交通部公路局'
+    update_freq: '每1月'
+    why: '文中 1,400 萬輛機車、每千人 678 輛，逐月登記數可自己算成長曲線'
+    verified: 2026-06-10
+  - id: '25932'
+    name: '桃園市A1及A2類道路交通事故每年統計-傷亡人數統計(91至114年)'
+    url: 'https://data.gov.tw/dataset/25932'
+    agency: '桃園市政府警察局'
+    update_freq: '每1年'
+    why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
+    verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '8790dbf1a'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-07-25T01:11:51+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:2c219e346ff9d935'
+sourceBodyHash: 'sha256:be88d712b2f83b31'
+translatedAt: '2026-12-02T11:20:10.241698+00:00'
 ---
 
 # Sistem Transportasi Taiwan: Bagaimana Sebuah Pulau Memadatkan Dirinya Menjadi 90 Menit
@@ -135,24 +150,31 @@ Tidak sempurna, tapi berfungsi. Terkadang sangat padat, terkadang lambat, dan te
 
 Keputusan drastis tahun 1946 yang memindahkan sisi kemudi dalam semalam telah melahirkan HSR, MRT, YouBike, Gogoro, dan EasyCard tujuh puluh tahun kemudian. Alat-alatnya berubah, tetapi semangat "yang penting jalan dulu" tetap tidak berubah sejak hari pertama.
 
-## Bandara Taoyuan dan Pelabuhan Kaohsiung: Dua Pintu Pulau
+## Bandara Taoyuan dan Pelabuhan Kaohsiung: Dua Gerbang Pulau
 
-Jaringan darat menghubungkan bagian dalam Taiwan, namun hubungan pulau ini dengan dunia luar diselesaikan oleh dua pintu: Bandara Internasional Taoyuan dan Pelabuhan Kaohsiung.
+Jaringan darat menghubungkan bagian dalam Taiwan, tetapi hubungan pulau ini dengan dunia diselesaikan melalui dua gerbang: Bandara Internasional Taoyuan dan Pelabuhan Kaohsiung.
 
-Bandara Taoyuan adalah bandara internasional terbesar di Taiwan. Pada tahun 2024, volume penumpang mencapai sekitar 44 juta orang, menempatkannya di peringkat ke-35 secara global [^24]. Konstruksi utama Terminal Ketiga Fase I telah selesai pada akhir 2025 dan memasuki tahap pengujian, diperkirakan akan beroperasi pada paruh kedua 2026; setelah selesai sepenuhnya, kapasitas bandara akan meningkat dari 45 juta menjadi 82 juta penumpang per tahun, mengembalikan Taiwan ke kompetisi sebagai pusat logistik di Asia [^25]. Di area kota Taipei, Bandara Songshan menangani penerbangan domestik dan rute lintas selat, sementara di selatan terdapat Bandara Kaohsiung Xiaogang—tiga bandara ditambah beberapa bandara pulau kecil mencakup semua kebutuhan penerbangan luar negeri Taiwan.
+Bandara Taoyuan adalah bandara internasional terbesar di Taiwan. Dengan volume penumpang sekitar 44 juta orang pada tahun 2024, bandara ini menempati peringkat ke-35 di dunia[^24]. Proyek utama tahap pertama Terminal 3 telah selesai pada akhir tahun 2025 dan memasuki fase pengujian, yang diharapkan akan mulai beroperasi pada paruh kedua tahun 2026; setelah selesai sepenuhnya, kapasitas bandara akan meningkat dari 45 juta menjadi 82 juta orang per tahun, menempatkan kembali Taiwan ke dalam arena kompetisi pusat hub Asia[^25]. Di area kota Taipei, terdapat Bandara Songshan yang melayani rute domestik dan lintas selat, sementara di selatan terdapat Bandara Kaohsiung Xiaogang—tiga bandara ini ditambah beberapa bandara di pulau-pulau terluar mencakup seluruh kebutuhan penerbangan luar negeri Taiwan.
 
-Cerita pelayaran lebih dramatis. Dari tahun 1980-an hingga 2000-an, Pelabuhan Kaohsiung pernah menjadi pelabuhan peti kemas terbesar ketiga di dunia, hanya kalah dari Hong Kong dan Singapura, sebagai pilar logistik maritim Asia [^26]. Namun setelah tahun 2000, pelabuhan-pelabuhan di Tiongkok berkembang pesat, dan Pelabuhan Kaohsiung disalip satu per satu oleh Shanghai, Ningbo, Shenzhen, Guangzhou, dan Qingdao. Pada tahun 2024, peringkat global Pelabuhan Kaohsiung turun ke posisi ke-18 dengan volume bongkar muat sekitar 9,43 juta TEU [^27]. Perubahan peringkat ini mencerminkan lebih dari sekadar kondisi pelabuhan itu sendiri—ia adalah efek samping dari transisi struktur ekonomi Taiwan dari "pabrik dunia" menuju "pusat rantai pasok semikonduktor". Pelabuhan Keelung bertransformasi menjadi pusat kapal pesiar, pada tahun 2024 menerima lebih dari 100 kapal pesiar internasional untuk bersandar, menjadikannya salah satu titik baru kapal pesiar di Asia [^28].
+Kisah transportasi laut jauh lebih dramatis. Dari tahun 1980-an hingga 2000-an, Pelabuhan Kaohsiung pernah menjadi pelabuhan peti kemas terbesar ketiga di dunia, hanya kalah dari Hong Kong dan Singapura, serta menjadi pilar pelayaran Asia[^26]. Namun setelah tahun 2000, pelabuhan-pelabuhan di Tiongkok bangkit dengan cepat, dan Pelabuhan Kaohsiung satu per satu disalip oleh Shanghai, Ningbo, Shenzhen, Guangzhou, dan Qingdao. Pada tahun 2024, peringkat global Pelabuhan Kaohsiung turun ke posisi ke-18, dengan volume bongkar muat peti kemas sekitar 9,43 juta TEU[^27]. Perubahan peringkat ini mencerminkan sesuatu yang lebih besar dari sekadar pelabuhan itu sendiri—ini adalah efek samping dari pergeseran struktur ekonomi Taiwan dari "pabrik dunia" menjadi "pusat rantai pasok semikonduktor". Sementara itu, Pelabuhan Keelung telah bertransformasi mengikuti jalur pelabuhan utama kapal pesiar (cruise homeport), dengan menerima lebih dari 100 kapal pesiar internasional yang bersandar pada tahun 2024, menjadikannya salah satu titik simpul kapal pesiar baru di Asia[^28].
 
 > **⚠️ Observasi Struktural**
-> Ketidakseimbangan transportasi luar Taiwan: Udara dengan satu bandara Taoyuan menyerap 80% volume internasional, dan laut dengan Pelabuhan Kaohsiung menyerap 60% peti kemas. Desain "satu pintu besar" ini membuat nasib kawasan ekonomi Taoyuan dan Pelabuhan Kaohsiung terikat langsung pada perubahan industri Taiwan. Ketika TSMC memutuskan untuk membangun pabrik di Arizona, arus penumpang bisnis di Bandara Taoyuan juga berkurang. Infrastruktur dasar melampaui peran ekonominya—ia didefinisikan ulang seiring dengan perkembangan ekonomi.
+> Ketidakseimbangan transportasi luar negeri Taiwan: dalam transportasi udara, satu bandara di Taoyuan menyerap 80% volume internasional; dalam transportasi laut, satu pelabuhan di Kaohsiung menyerap 60% peti kemas. Desain "gerbang tunggal" ini membuat nasib Kota Dirgantara Taoyuan dan kawasan Pelabuhan Kaohsiung terikat langsung pada perubahan industri Taiwan. Ketika TSMC memutuskan untuk membangun pabrik di Arizona, arus penumpang bisnis di Bandara Taoyuan pun ikut berkurang. Infrastruktur melampaui peran ekonomi layanannya—ia didefinisikan ulang seiring dengan perkembangan ekonomi.
 
-**Bacaan Lanjutan:**
+```tw-map
+Putar ulang 6 Agustus 2026: Penerbangan dan kapal di sekitar Taiwan sesuai jejak asli, kereta seluruh pulau sesuai jadwal
+Penerbangan dan Kapal: Sekitar Taiwan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Rel Seluruh Taiwan: TRA, HSR, MRT | rail | 120.9,23.8,7 | 2026-08-06 8
+Sumber: Mini Taiwan Pulse (Migu); Jadwal TDX Kementerian Transportasi, Sinyal Kapal AIS, Jejak FlightRadar24
+```
 
-- [Sistem Bus di Taiwan](/id/lifestyle/taiwan-bus-system) — Bagaimana orang tanpa "kemudi" di pulau sepeda motor bergerak, dan kisah sistem ini mulai goyah di daerah pedesaan
-- [Budaya Toko Kelontong di Taiwan](/id/lifestyle/convenience-store-culture) — Infrastruktur dasar lain yang beroperasi 24 jam seperti sistem transportasi
+**Bacaan Lanjutan**:
+
+- [Sistem Bus di Taiwan](/id/lifestyle/taiwan-bus-system) — Bagaimana "orang tanpa setir" bergerak di pulau sepeda motor, dan kisah tentang sistem ini yang mulai runtuh di daerah pedesaan
+- [Budaya Minimarket di Taiwan](/id/lifestyle/convenience-store-culture) — Infrastruktur lain yang beroperasi 24 jam nonstop layaknya sistem transportasi
 - [Budaya Sepeda Motor di Taiwan](/id/lifestyle/taiwan-scooter-culture) — Desain kota, politik kelas, dan perang hak jalan di balik 14 juta sepeda motor
-- [Perkembangan Rantai Pasok Kendaraan Listrik di Taiwan](/id/technology/taiwan-electric-vehicle-industry-chain) — Peran Taiwan dalam rantai pasok kendaraan listrik global selain Gogoro
-- [Karakteristik Geografis dan Pembentukan Pulau Taiwan](/id/geography/geography-and-geology) — Pegunungan Tengah, pembelahan timur-barat, dan asal mula geologi lempeng
+- [Pengembangan Rantai Industri Kendaraan Listrik di Taiwan](/id/technology/taiwan-electric-vehicle-industry-chain) — Selain Gogoro, peran Taiwan dalam rantai pasok kendaraan listrik global
+- [Geografi dan Pembentukan Pulau Taiwan](/id/geography/geography-and-geology) — Pegunungan Tengah, asal-usul geologi lempeng yang memisahkan timur dan barat
 
 ## Data Publik
 

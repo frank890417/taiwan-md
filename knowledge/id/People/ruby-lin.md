@@ -1,16 +1,9 @@
 ---
-title: 'Lin Xinru: Dari Wajah Ziwei ke Kalkulator Produser'
-description: 'Pada 1998, *Huan Zhu Ge Ge* membuat Lin Xinru menjadi Ziwei; 2009 ia mendirikan studionya, 2015 meraih Penghargaan Drama Golden Bell dengan *16 Individual Summers*, dan 2021 menginvestasikan 2,5 miliar untuk menghidupkan Lorong Lin Sen Bei di Netflix. Dari kelas akting New York hingga program Magister Shih Hsin, ia kembali ke set — bukan meninggalkan kamera, melainkan mulai menanggung jawab setiap adegan dan setiap orang dalam satu drama utuh.'
+title: 'Ruby Lin: Dari Wajah Ziwei hingga Menjadi Produser yang Terencana'
+description: 'Aktris yang memulai karier sebagai model iklan pada usia 17 tahun, menandatangani kontrak dengan Qiong Yao pada usia 20 tahun, dan dua tahun kemudian meraih popularitas luas melalui peran Ziwei dalam "My Fair Princess". Namun, ia memilih untuk melanjutkan studi akting di New York guna membebaskan dirinya dari ekspektasi publik yang ada. Pada tahun 2009, ia mendirikan studio sendiri dan beralih menjadi produser. Pada tahun 2015, ia memenangkan Golden Bell Award untuk kategori drama dengan "16 Summers". Pada tahun 2021, ia kembali menggebrak dengan membawa kisah jalanan Linsen North Road tahun 1988 ke Netflix senilai NT$250 juta, memungkinkan 190 negara dan wilayah di seluruh dunia menyaksikan cerita lingkungan khas Taiwan.'
 date: 2026-08-21
 category: 'People'
-tags:
-  [
-    'Lin Xinru',
-    'drama televisi Taiwan',
-    'produser',
-    'Light the Night',
-    '16 Individual Summers',
-  ]
+tags: ['Ruby Lin', 'Drama Taiwan', 'Produser', 'Light the Night', '16 Summers']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -24,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留製作成本、田調限制與女性角色再現等問題，避免把轉型寫成單純勵志故事。'
 curation: 'incubating'
 translatedFrom: 'People/林心如.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:c1b202e80c7e4a1d'
 sourceBodyHash: 'sha256:74473841bc53291c'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-02T12:35:46.825373+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Titik balik kunci Lin Xinru bukan gelar yang berubah dari aktris jadi produser, melainkan dia mulai menanggung bersama naskah, anggaran, pemeran, lokasi, dan seluruh tim. Dari _16 Individual Summers_ ke _Light the Night_, ia mengubah kepekaan aktris terhadap tokoh menjadi penilaian produksi, agar sebuah cerita Taiwan dulu成立 di set, baru dilihat penonton di berbagai tempat.

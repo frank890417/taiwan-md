@@ -2,9 +2,7 @@
 title: 'Mata Air Panas dan Energi Geothermal Taiwan'
 description: 'Dari pabrik tenaga geothermal yang gagal 30 tahun lalu hingga Hokutolite satu-satunya di dunia: bagaimana sebuah pulau mengubah api di bawah bumi menjadi penyembuhan dan listrik hijau'
 date: 2026-03-23
-author: 'Taiwan.md'
 category: 'Nature'
-subcategory: '地質與地熱'
 tags:
   [
     'Mata Air Panas',
@@ -15,16 +13,18 @@ tags:
     'Ilmu Geologi',
     'Budaya Mata Air Panas',
   ]
+subcategory: '地質與地熱'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:c950b0e6980af7aa'
-sourceBodyHash: 'sha256:76aaf6bdf8e233fe'
-translatedAt: '2026-07-26T03:58:07+08:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:5616eb944eda27e1'
+sourceBodyHash: 'sha256:9f12a58ad47b2325'
+translatedAt: '2026-12-02T12:05:36.817754+00:00'
 ---
 
 # Mata Air Panas dan Energi Geothermal Taiwan
@@ -123,28 +123,34 @@ Orang Jepang bawa budaya mandi ke Taiwan, tapi harus adaptasi dengan iklim subtr
 
 Model ini membuat industri mata air panas Taiwan bisa operasi empat musim, tak terpengaruh iklim subtropis.
 
-## Energi Geothermal Sekarang dan Masa Depan
+## Energi Geothermal Saat Ini dan Masa Depan
 
-**Potensi geothermal Taiwan setara 30 PLTN.**
+**Potensi geothermal Taiwan setara dengan 30 PLTN.**
 
-Menurut survei Kementerian Ekonomi, cadangan geothermal Taiwan ~30 GW, tapi dikembangkan <1%. Selain Pembangkit Geothermal Chingshui, beberapa wilayah dievaluasi pengembangan:
+Menurut survei Kementerian Ekonomi, cadangan geothermal Taiwan sekitar 30 GW, namun saat ini pengembangannya kurang dari 1%. Selain PLT Geothermal Chingshui, beberapa daerah lain sedang dievaluasi untuk pengembangan:
 
-### Proyek dalam Pengembangan
+### Proyek Geothermal yang Sedang Dikembangkan
 
-- **Renze Yilan**: CPC sudah selesai bor sumur 3 dan 4, evaluasi potensi pembangkitan
-- **Ruisui Hualien**: Wilayah Fuyuan survei sumber daya geothermal
-- **Jinlun Taitung**: Pengembangan komposit gabungan wisata mata air panas
+- **Renze Yilan**: CPC telah menyelesaikan eksplorasi sumur ke-3 dan ke-4, menilai potensi pembangkitan listrik
+- **Ruisui Hualien**: Daerah Fuyuan melakukan survei sumber daya geothermal
+- **Jinlun Taitung**: Pengembangan campuran yang menggabungkan pariwisata mata air panas
 
-### Tantangan Teknologi dan Terobosan
+```tw-map
+36 sumur eksplorasi geothermal ada 20 di Yilan, sisanya tersebar di Taitung, Gunung Datun, Lushan Nantou, dan Ruisui Hualien
+Sumur Eksplorasi Geothermal Seluruh Taiwan | geothermalWells | 121.3,23.85,6.8
+Sumber: Lapisan Sumur Eksplorasi Geothermal Mini Taiwan Pulse (Migu), disusun dari laporan geologi eksplorasi sumur selama bertahun-tahun (2026-12-02 dibaca, total 36 sumur)
+```
 
-**Hambatan terbesar tetap biaya bor.** Tiap sumur geothermal kedalaman 1.500-3.000 meter, biaya ~60 juta elemen, ada risiko "sumur kering" — bor turun mungkin tak cukup air panas.
+### Tantangan dan Terobosan Teknis
 
-**Dukungan kebijakan memperkuat:** Kementerian Ekonomi menyediakan tarif listrik bertingkat (10 tahun pertama 6,17 elemen/kWh), subsidi bor, menyederhanakan proses AMDAL pembangkit geothermal <10 MW. 2026 akan selesai penyusunan regulasi pengembangan geothermal, aturan lebih jelas.
+**Hambatan terbesar tetap biaya pengeboran.** Setiap sumur geothermal memiliki kedalaman 1.500-3.000 meter, biaya sekitar NT$60 juta, dan ada risiko "sumur kering" — pengeboran mungkin tidak menemukan air panas yang cukup.
 
-**Sistem Geothermal Diperkaya (EGS)** jadi kunci terobosan masa depan: suntik air buatan ke batuan panas kering, ciptakan sistem geothermal buatan. Teknologi ini bisa perluas jangkau pembangkitan geothermal drastis.
+**Dukungan kebijakan sedang diperkuat:** Kementerian Ekonomi menyediakan tarif listrik bertingkat (6,17 NT$/kWh untuk 10 tahun pertama), subsidi pengeboran, dan penyederhanaan prosedur AMDAL untuk PLT geothermal di bawah 10 MW. Tahun 2026 akan menyelesaikan penyusunan regulasi pengembangan geothermal, membuat peraturan lebih jelas.
 
-> **💡 Tahukah Kamu**
-> Geothermal satu-satunya energi terbarukan bisa pembangkitan stabil 24 jam, tak terpengaruh cuaca. Umur pembangkit geothermal 30-50 tahun, jauh melebihi panel surya 20-25 tahun.
+**Teknologi Sistem Geothermal Diperkuat (EGS)** adalah kunci terobosan masa depan: injeksi air buatan ke lapisan batuan kering panas, menciptakan sistem geothermal buatan. Teknologi ini dapat memperluas secara signifikan cakupan pembangkitan listrik geothermal.
+
+> **💡 Tahukah Anda**
+> Geothermal adalah satu-satunya energi terbarukan yang dapat menghasilkan listrik stabil 24 jam, tidak terpengaruh cuaca. Umur sebuah PLT geothermal dapat mencapai 30-50 tahun, jauh melebihi panel surya yang 20-25 tahun.
 
 ## Manajemen Mata Air Panas Berkelanjutan
 

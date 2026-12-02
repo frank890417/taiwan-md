@@ -1,9 +1,9 @@
 ---
-title: 'Lin Chia-chen: Dari Menulis Lirik untuk Tim Earth hingga Tarian Meme Warung Sarapan, Menyanyikan Ketertiban Idol Menjadi Kesantainya Sendiri'
-description: 'Pada 2022, Lin Chia-chen masuk ke perhatian publik sebagai anggota Tim Earth di "Atom Boy", dan berpartisipasi menulis lirik lagu final. Pada 2026, ia menyelesaikan Demo "Love Me Again" di kamarnya, beralih dari teriakan rock ke langkah tarian warung sarapan di lorong malam Taipei. Bagian paling menarik dari jalannya ini adalah ia tidak meninggalkan kerangka idol, melainkan menuliskan rasa kehidupan kembali ke panggung di dalam kerangka itu, menjadikan pengalaman grup sebagai latar belakang kreasi pribadinya.'
+title: 'Lin Jia-chen: Dari Penulis Lagu Grup Earth hingga Tarian Meme Kedai Sarapan, Mengubah Kerapian Idola Menjadi Kebebasan Diri'
+description: "Anggota boyband Taiwan Ozone sekaligus kreator konten individu, Lin Jia-chen, mulai menarik perhatian publik pada tahun 2022 melalui grup Earth dari 'Atom Boyz', di mana ia berpartisipasi dalam penulisan lirik lagu final sebelum resmi debut sebagai anggota Ozone. Pada tahun 2026, ia menyelesaikan demo 〈Love Me Again〉 di kamarnya, bertransformasi dari teriakan rock menuju suasana gang malam Taipei dan tarian kedai sarapan; pada bulan Agustus tahun yang sama, ia sukses menyelenggarakan dua konser penggemar (Fan Concert) perdana dalam satu hari dengan tiket yang langsung terjual habis. Ia tidak meninggalkan kerapian khas seorang idola, melainkan membawa pengalaman grup dan nuansa kehidupan nyata kembali ke atas panggung, mengubahnya menjadi ekspresi diri yang santai."
 date: 2026-08-21
 category: 'People'
-tags: ['Lin Chia-chen', 'Ozone', 'Atom Boy', 'Pop Taiwan', 'Kreasi Idol']
+tags: ['Lin Jia-chen', 'Ozone', 'Atom Boyz', 'Musik Pop Taiwan', 'Kreasi Idola']
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
   whos_pushing_back: '偶像轉型不等於離開團體，文章保留 Ozone 成員關係與團體創作脈絡。'
 curation: 'incubating'
 translatedFrom: 'People/林佳辰.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:11fc2d2ddbeac051'
 sourceBodyHash: 'sha256:ecc6d9a502536bda'
-translatedAt: '2026-09-10T07:58:49+08:00'
+translatedAt: '2026-12-02T12:22:26.090277+00:00'
 ---
 
 > **30 Detik Ringkasan:** Lin Chia-chen terlebih dahulu berpartisipasi menulis lirik di Tim Earth "Atom Boy", lalu debut sebagai anggota Ozone. Pada 2026, ia memasukkan kreasi pribadinya ke dalam Demo kamar, lorong malam Taipei, dan Fan Concert pertamanya: dari karya rock, soundtrack serial, hingga "Love Me Again", ia tidak membuang ketertiban idol, melainkan menuliskan kesantai kehidupan kembali ke panggung.
