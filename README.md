@@ -249,7 +249,7 @@ bun dev           # 或 npm run dev — 啟動前自動 sync (~16s) → http://l
 >
 > - `npm install` → postinstall hook
 > - `npm run dev` → 啟動前 sync
-> - `npm run build` → prebuild 第一步（CF Pages CI 自動 cover）
+> - `npm run build` → prebuild 第一步（部署 CI 也自動跑）
 >
 > 平常 dev 開著 + Astro HMR 自動 reload。手動重 sync：`npm run sync`。完整背景：[reports/sync-architecture-evolution-2026-05-12.md](./reports/sync-architecture-evolution-2026-05-12.md) + [CONTRIBUTING.md](./CONTRIBUTING.md)。
 

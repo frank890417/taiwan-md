@@ -3,7 +3,7 @@ title: '把部署從 GitHub Pages 搬到 Cloudflare 的規劃'
 date: 2026-11-28
 session: '2026-11-28-191052-cicd-speed-eval'
 type: 'migration-plan'
-status: '已切換：2026-11-29 01:03 起正式站由 Cloudflare 送出；GitHub Pages 留作冷備份'
+status: '結案：2026-11-29 01:03 起正式站由 Cloudflare 送出；2026-12-02 拿掉 GitHub Pages 冷備份（§九）'
 related:
   - 'reports/cicd-speed-evaluation-2026-11-28.md（§十一：為什麼要搬）'
   - 'reports/site-health-2026-11-04.md'
@@ -186,7 +186,7 @@ GitHub Pages 預設幫忙做、Cloudflare 要自己確認的事，逐項拿預�
 - 轉址兩層都通：meta-refresh 小頁（如 `/food/台灣豆漿與早餐店/`）指到的目標回 200；`public/_redirects` 這次搬家後才開始被讀，268 條規則逐條打過，全部 301 到會回 200 的頁面。
 - `sitemap-index.xml`、兩份分檔、`feed.xml`、`rss.xml` 型別是 XML；`/sitemap.xml` 由 `_redirects` 301 到 sitemap-index。
 - `/api/*.json` 是 `application/json; charset=utf-8`、帶 `access-control-allow-origin: *`；`llms.txt`、`robots.txt` 是 UTF-8 純文字；iOS 通用連結檔是 JSON。
-- 分析信標在頁面上（`static.cloudflareinsights.com/beacon.min.js`）。
+- 分析信標的 script 標籤在頁面上（`static.cloudflareinsights.com/beacon.min.js`）；Cloudflare 後台有沒有收到資料沒進後台看。
 - `deploy.yml` 11-30 以來的 10 次 run：9 次成功（7 次 push、2 次排程），1 次被下一次 push 取代而取消；9 次成功的 log 都有 `[deploy-cloudflare] 完成`（59～87 秒），字型閘門 9 次都過。
 
 **驗出一項不正常、先修掉才拆**：譯文的 raw 檔在語言前綴底下（`/en/raw/`、`/ja/raw/`、`/ko/raw/`），`_headers` 只寫了 `/raw/*`，這些路徑只回 `text/markdown`、沒有 charset（GitHub Pages 原本會帶）。補一條 `/:lang/raw/*`（`191a7d73bc`），部署後重驗。
