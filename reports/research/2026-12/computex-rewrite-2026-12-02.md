@@ -1510,6 +1510,7 @@ YouTube（yt-dlp ytsearch／channel search／單頁 metadata）：`COMPUTEX TAIP
 
 - 第一輪錯誤率 0.9%，低於 10% 退回門檻；❌ 3 個與全部 ⚠️（含推前補驗）已處置，沒有未處置的 ❌／🔴。
 - 依任務指示轉 `curation: verified`、刪 `curationReason`、`lastVerified: 2026-12-02`；`lastHumanReview` 維持 false。
+- verified 由 AI Full Mode 查證，人工審閱待哲宇（COMPUTEX 簡報線 2026-12-02 確認維持 `lastHumanReview: false`，article-health 的 WARN 照留；日後哲宇親自看過再改 true）。
 
 ### 查證員原始紀錄（verbatim）
 

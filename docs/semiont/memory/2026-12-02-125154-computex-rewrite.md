@@ -37,7 +37,7 @@
 本 session 新 handoff：
 
 - [x] ~~Computex 重寫、Full Mode、轉 verified、push main~~
-- ⏳ blocked（席位：COMPUTEX 簡報線／哲宇）`lastHumanReview` 維持 false：設計稿 `reports/design-curation-tier-2026-08-04.md` 說轉 verified 時同步改 true，article-health 印 WARN（CI 不擋）；任務指示寫維持 false，已發訊息問簡報線，等回覆
+- [x] ~~`lastHumanReview` 維持 false：簡報線 12:52 確認（AI 查證、沒人審，改 true 等於宣稱有人審）；研究檔記「人工審閱待哲宇」~~
 - [ ] pending（席位：babel 產線）Computex 十二語譯本仍是舊版，含被證偽的說法，等下一輪 babel 同步
 - [ ] pending（席位：下一個碰 NVIDIA 的 rewrite 或 factcheck）`knowledge/Technology/NVIDIA在台灣.md` 的「毛三到四」「茅山道士」查無出處，本輪沒動
 - [ ] pending（席位：COMPUTEX 簡報線）簡報第 17–19 頁截圖是舊版正文，要重截
