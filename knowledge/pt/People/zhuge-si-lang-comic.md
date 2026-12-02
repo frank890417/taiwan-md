@@ -1,14 +1,14 @@
 ---
-title: 'Chu-ko Ssu-lang: como o jovem de vermelho atravessou a censura e voltou à infância dos taiwaneses'
-description: 'Em 1958, Yeh Hung-chia criou Chu-ko Ssu-lang na revista "Manga King". Este jovem de roupa vermelha e espada mágica tornou-se primeiro o herói das crianças no mercado editorial após o Terror Branco, para depois ser silenciado pelo sistema de censura de quadrinhos. Dos manuscritos, *ang-á-piau* até a animação de 2022, o legado de Chu-ko Ssu-lang não é apenas nostalgia, mas a história de como uma criação original de Taiwan foi suprimida, preservada e redescoberta.'
+title: 'Zhuge Silang: Como o jovem de vermelho atravessou a censura e retornou à infância dos taiwaneses'
+description: "Em 1958, Yeh Hung-chia começou a publicar na revista 'Manhua King' as aventuras do herói juvenil Zhuge Silang, que vestia roupas vermelhas e empunhava uma espada mágica, recebendo mais de dez mil cartas de leitores tentando decifrar seus mistérios. A obra tornou-se um fenômeno em toda Taiwan no mercado editorial pós-Terror Branco, acumulando nove séries com 55 volumes, mas foi silenciada pela censura de quadrinhos de 1967, que forçou o protagonista a perder seus poderes sobrenaturais. Dos manuscritos e adesivos infantis à animação 3D de 2022, este jovem de vermelho deixou mais do que nostalgia: ele representa uma história da criação original taiwanesa que foi reprimida, preservada e, finalmente, redescoberta."
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'Chu-ko Ssu-lang',
+    'Zhuge Silang',
     'Yeh Hung-chia',
-    'quadrinhos de Taiwan',
-    'Museu Nacional de Quadrinhos de Taiwan',
+    'Quadrinhos de Taiwan',
+    'Museu Nacional de Quadrinhos',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-04T15:22:45.454865+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T15:03:17.818406+00:00'
 ---
 
 > **Resumo de 30 segundos:** Yeh Hung-chia fundiu o medo do Terror Branco, a lealdade dos romances clássicos, os mecanismos do mistério japonês e o cenário editorial de Taiwan para criar um jovem chamado Chu-ko Ssu-lang. Suas obras já foram um fenômeno em todo o país, mas desapareceram devido à censura e às mudanças de mercado. Revisitá-lo hoje não é apenas recuperar um personagem, mas observar como os quadrinhos de Taiwan chegaram a desenvolver sua própria gramática.
@@ -86,15 +86,15 @@ Yeh Chia-lung disse: "Pessoas comuns também podem fazer coisas extraordinárias
 
 ## Do retorno da memória à cultura pública
 
-Chu-ko Ssu-lang foi adaptado para filmes na década de 1970 e séries de televisão na década de 1980, além de ter recebido o filme de animação 3D 《Chu-ko Ssu-lang: O Herói dos Heróis》 em 2022. [^1] Em 2024, o Museu Nacional de Quadrinhos apresentou três conjuntos de exposições — 《Chu-ko Ssu-lang 100》, 《Tornando-se Chu-ko Ssu-lang》 e 《Alma de Herói》 — reunindo os manuscritos originais, as animações, as memórias dos leitores e a história dos quadrinhos no mesmo complexo. [^1] [^7]
+Chu-ko Ssu-lang foi adaptado para filmes na década de 1970, séries de televisão na década de 1980 e, em 2022, lançou o filme de animação 3D 《Chu-ko Ssu-lang: O Herói dos Heróis》. [^1] Em 2024, o Museu Nacional de Quadrinhos apresentou três conjuntos de exposições — 《Chu-ko Ssu-lang 100》, 《Tornando-se Chu-ko Ssu-lang》 e 《Alma de Herói》 — reunindo os manuscritos originais, as animações, a memória dos leitores e a história das histórias em quadrinhos no mesmo complexo. [^1] [^7]
 
-Essas adaptações não significam que a obra original foi preservada integralmente. Cada processo de colorização, adaptação, exposição ou comercialização envolve uma nova escolha sobre quais personagens, tons e valores devem ser mantidos. Os conceitos de "lealdade filial, justiça, astúcia e coragem" mencionados em pesquisas acadêmicas formam a importante estrutura ética da obra, mas não são tudo. Chu-ko Ssu-lang também engloba máscaras, equívocos de identidade, empréstimos transculturais, o trabalho editorial e as lacunas deixadas pela censura. [^5]
+Essas adaptações não significam que a obra original foi preservada integralmente. Cada nova colorização, adaptação, exposição ou comercialização envolve uma nova escolha sobre quais personagens, tons e valores devem ser mantidos. Os conceitos de "lealdade, piedade filial, justiça, astúcia e coragem" mencionados em pesquisas acadêmicas formam a importante estrutura ética da obra, mas não são tudo. Chu-ko Ssu-lang também engloba máscaras, equívocos de identidade, empréstimos transculturais, o trabalho editorial e as lacunas deixadas pela censura. [^5]
 
-A foto do Museu Nacional de Quadrinhos no Wikimedia Commons mostra um edifício preservado da era do domínio japonês. Não se trata dos manuscritos originais de Chu-ko Ssu-lang, nem deve ser confundida com evidência histórica da obra em si. No contexto deste artigo, ela serve apenas para apontar um fato: a preservação dos quadrinhos exige espaço, e esse espaço também reorganiza a maneira como a obra é consumida. [^8]
+A foto do Museu Nacional de Quadrinhos no Wikimedia Commons mostra um edifício preservado do período de ocupação japonesa. Não se trata dos manuscritos originais de Chu-ko Ssu-lang, nem deve ser confundida com evidência histórica da obra em si. No contexto deste artigo, ela serve apenas para apontar uma coisa: a preservação das histórias em quadrinhos requer espaço, e esse espaço também reorganiza a maneira como a obra é consumida. [^8]
 
-![Arquitetura do complexo do Museu Nacional de Quadrinhos, servindo como cenário moderno para a coleção e reexposição de Chu-ko Ssu-lang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
+![Edifício do complexo do Museu Nacional de Quadrinhos, servindo como cenário moderno para a preservação e reexibição de Chu-ko Ssu-lang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Legenda: Foto por Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. A imagem serve apenas como ilustração do cenário do Museu Nacional de Quadrinhos, não pretendendo apresentar o edifício como uma obra original de Chu-ko Ssu-lang. Fonte: [Página da imagem no Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
+_Legenda: Foto de Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. A imagem serve apenas como ilustração do cenário do Museu Nacional de Quadrinhos, não pretendendo apresentar o edifício como a obra original de Chu-ko Ssu-lang. Fonte: [Página da imagem no Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Não é guardar a infância num frasco
 

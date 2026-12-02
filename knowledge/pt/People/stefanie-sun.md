@@ -1,17 +1,17 @@
 ---
-title: 'Stefanie Sun: 1 voto derrotou Jay Chou, IA clonou 1000 vozes, ela disse "ser você mesmo já basta"'
-description: 'Em 9 de junho de 2000, uma garota de Singapura estreou em Taiwan com "Tian Hei Hei", o primeiro álbum vendeu 330 mil cópias e liderou as vendas anuais. No ano seguinte, no Golden Melody Awards, ela venceu Jay Chou por 1 voto para Melhor Artista Revelação; 4 anos depois, com "Stefanie", tornou-se a primeira na história do Golden Melody a ganhar tanto Melhor Artista Revelação quanto Melhor Cantora. Em 2023, IA usou sua voz para cantar mais de 1000 músicas, sua resposta foi apenas uma frase: "Ser você mesmo já basta."'
+title: 'Stefanie Sun: Venceu Jay Chou por apenas 1 voto; com a IA replicando sua voz em 1000 músicas, ela diz que "ser eu mesma é o suficiente"'
+description: 'Cantora de Singapura que estreou em Taiwan com a canção "Tian Hei Hei", adaptada de uma cantiga folclórica de Hokkien. Seu álbum de estreia em 2000 vendeu 330 mil cópias, tornando-se o campeão de vendas do ano; no ano seguinte, venceu Jay Chou por apenas um voto no Golden Melody Awards como Melhor Artista Revelação. Em 2002, a "Asiaweek" dedicou 15 páginas para definir o "Fenômeno Stefanie Sun". Em 2005, com o álbum "Stefanie", tornou-se a primeira artista na história a vencer simultaneamente os prêmios de Melhor Artista Revelação e Melhor Artista Feminina. Em 2014, retornou com "Kepler" e iniciou uma turnê mundial. Em 2023, a IA usou sua voz para cantar mais de 1000 músicas, e sua resposta foi: ser eu mesma já é o suficiente.'
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Música',
-    'Pop',
-    'Cantor/Cantora',
+    'música',
+    'música pop',
+    'cantora',
     'Golden Melody Awards',
     'Singapura',
-    'Mandopop',
-    'Inteligência Artificial',
+    'música cantonesa',
+    'inteligência artificial',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/孫燕姿.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:5d0b586f39d87683'
 sourceBodyHash: 'sha256:22d5eb111a89acdd'
-translatedAt: '2026-07-28T21:27:53+08:00'
+translatedAt: '2026-12-02T14:49:27.004845+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Stefanie Sun nasceu em 1978 em Singapura, estreou em Taiwan em 2000 com "Tian Hei Hei", o primeiro álbum vendeu 330 mil cópias e liderou as vendas anuais. No Golden Melody Awards de 2001, venceu Jay Chou por 1 voto para Melhor Artista Revelação; em 2005, tornou-se a primeira na história a ganhar tanto Melhor Artista Revelação quanto Melhor Cantora. Sua voz é a memória auditiva daquela geração em Taiwan, mas ela sempre foi singapurense. Em 2023, IA usou sua voz para cantar mais de 1000 músicas, ela escolheu a filosofia em vez do processo judicial: "Ser você mesmo já basta."
