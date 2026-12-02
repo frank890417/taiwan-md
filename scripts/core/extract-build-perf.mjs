@@ -97,7 +97,8 @@ function fetchRuns() {
 }
 
 // ── Step 2: per run: fetch build job timing log ─────────────────────────────
-// 每個 run 有 build job + deploy job。我們只看 build。
+// 每個 run 有 build、validate、font-gate 三個 job（2026-12-02 拿掉 GitHub Pages 的
+// deploy job 之後）。Cloudflare 部署在 build job 裡。我們只看 build。
 // 從 jobs API 拿到 build job 的 started_at / completed_at + step 細項。
 function fetchJobs(runId) {
   const resp = ghApi(`/repos/frank890417/taiwan-md/actions/runs/${runId}/jobs`);

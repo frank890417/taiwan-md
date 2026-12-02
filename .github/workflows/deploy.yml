@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy to Cloudflare
 
 on:
   push:
@@ -6,20 +6,20 @@ on:
     # iOS App 原始碼不影響網站，只改 App 時不重建（同一個 push 碰到網站檔就照常建）
     paths-ignore:
       - 'apps/**'
-  # 2026-11-29：正式站在 Cloudflare。GitHub Pages 只當冷備份，每天更新一次
-  # （台北 04:30），手動觸發時也會更新。push 的時候不再打包、上傳、部署 GitHub Pages。
-  schedule:
-    - cron: '30 20 * * *'
+  # 2026-11-29 起正式站在 Cloudflare Workers 靜態資產。GitHub Pages 曾經留著當
+  # 每天一次的冷備份，2026-12-02 哲宇決定拿掉，整個流程只部署到 Cloudflare。
+  # 要退回 GitHub Pages 的話，冷備份那一版的 job 在 commit 191a7d73bc 的
+  # deploy.yml 裡（見 reports/cloudflare-migration-plan-2026-11-28.md §九 結案）。
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
   # Cloudflare 部署前要讀同一次 run 裡 validate job 的結果
   actions: read
 
 concurrency:
+  # 群組名沿用 GitHub Pages 時代的 "pages"：改名的那一次，舊群組裡還在跑的部署
+  # 不會被取消，較舊的 commit 可能比較晚部署完、蓋掉新的。名字只是標籤，不必改。
   group: "pages"
   cancel-in-progress: true
 
@@ -257,9 +257,10 @@ jobs:
           npm run postbuild
       # 2026-11-29 正式站在 Cloudflare Workers 靜態資產（搬遷規劃：
       # reports/cloudflare-migration-plan-2026-11-28.md）。建置一完成就在背景開始部署，
-      # 跟下面的打包、上傳（GitHub Pages 冷備份用）同時跑。Cloudflare 只收內容有變的檔。
+      # Cloudflare 只收內容有變的檔。
       # 先等同一次 run 的 validate job 過了才真的部署（scripts/ci/deploy-cloudflare-gated.sh）。
-      # secrets 沒設時腳本自己跳過，fork 仍然只用 GitHub Pages。
+      # secrets 沒設時腳本自己跳過、結束碼 0：沒設 secrets 的 fork 這次 run 會是綠的，
+      # 但沒有部署到任何地方（2026-12-02 拿掉 GitHub Pages 之後）。
       - name: Deploy to Cloudflare (background)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -271,34 +272,8 @@ jobs:
         run: |
           nohup bash scripts/ci/deploy-cloudflare-gated.sh dist > "$RUNNER_TEMP/cloudflare-deploy.log" 2>&1 &
           echo $! > "$RUNNER_TEMP/cloudflare-deploy.pid"
-      # 2026-11-17 CI 加速：upload-pages-artifact@v5 是「tar 打包＋upload-artifact」
-      # 兩步的組合，但不開放壓縮等級，內部固定用 6。站體 tar 是 6.1GB，等級 6
-      # 壓成 1.96GB 要 100–107 秒；等級 1 壓成 2.13GB 只要 63 秒（同 commit 實測，
-      # run 44030979991）。這裡把那兩步照原樣拆開寫，只改壓縮等級：
-      #   - tar 參數同 v5 的 action.yml（include-hidden-files: true 那一支，
-      #     即不加 --exclude=.[^/]*，放行 public/.well-known/ 給 iOS Universal Links）
-      #   - 拿掉 -v：逐檔列出三萬多行只是 log 噪音，tar 內容不變
-      #   - upload-artifact 釘同一個 SHA（v7.0.0）、同名 github-pages、retention 1 天
-      # deploy-pages 照舊從 github-pages 這個 artifact 取 artifact.tar。
-      # 還原：換回上一版的 upload-pages-artifact@v5 步驟即可。
-      # 下面兩步是給 GitHub Pages 冷備份用的，push 時不跑（見檔頭 schedule 的說明）
-      - name: Archive artifact
-        if: github.event_name != 'push'
-        run: |
-          tar --dereference --hard-dereference --directory ./dist \
-            -cf "$RUNNER_TEMP/artifact.tar" --exclude=.git --exclude=.github .
-          ls -l "$RUNNER_TEMP/artifact.tar"
-      - name: Upload artifact
-        if: github.event_name != 'push'
-        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
-        with:
-          name: github-pages
-          path: ${{ runner.temp }}/artifact.tar
-          retention-days: 1
-          if-no-files-found: error
-          compression-level: 1
       # 等背景的 Cloudflare 部署跑完並印出結果。正式站在 Cloudflare，所以這一步失敗
-      # 就是這次部署失敗（後面的 GitHub Pages 冷備份也不會更新）。
+      # 就是這次部署失敗。
       - name: Deploy to Cloudflare (result)
         if: always()
         run: |
@@ -313,7 +288,8 @@ jobs:
   # 2026-11-17 CI 加速：這三道驗證原本排在 build job 的最前面、依序跑（約 33 秒），
   # 它們不讀 build 的任何產物，build 也不讀它們的。搬成同時跑的 job，
   # 步驟、指令、環境（完整歷史 blobless clone＋mtime 還原＋同一份 node_modules
-  # 快取）照舊；deploy 的 needs 同時掛 build 與 validate，任一道紅就不部署。
+  # 快取）照舊；Cloudflare 部署會先等 validate 的結果（deploy-cloudflare-gated.sh），
+  # validate 紅就不部署。
   validate:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
@@ -354,24 +330,6 @@ jobs:
         # one for explicit release review (fails on WARN too).
         run: python3 scripts/tools/article-health.py --all --profile=ci-deploy --quiet
 
-  # GitHub Pages 冷備份：只在每天的排程與手動觸發時更新。
-  # 正式站要退回 GitHub Pages 時，這裡有最多一天前的一份。
-  deploy:
-    if: github.event_name != 'push'
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: [build, validate]
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
-        with:
-          # 2026-11-10：部署包同步常貼著預設 10 分鐘上限逾時（當天 12:59、14:41、15:04 連三次）。
-          # 站體大是根因，另案處理；這裡先把等待上限放寬到 30 分鐘，讓部署走得完。
-          timeout: 1800000
-
   # 2026-09-04 (#1666)：站上是不是空白頁，只有站上答得出來。
   # Layout.astro 把整頁的 visibility 綁在字型事件上；那道閘門曾經一個逾時
   # 出口都沒有，字型檔一慢，正式站就是永久空白，而所有既有 workflow 全綠
@@ -386,7 +344,7 @@ jobs:
     # ubuntu-24.04-arm + 同版本 playwright 是綠的（run 41281536831），這裡跟著釘。
     runs-on: ubuntu-24.04
     # 2026-11-29：正式站是在 build job 裡部署到 Cloudflare 的，所以掛在 build 後面
-    # （原本掛在 GitHub Pages 的 deploy job 後面）。
+    # （原本掛在 GitHub Pages 的 deploy job 後面，那個 job 2026-12-02 已拿掉）。
     needs: build
     timeout-minutes: 10
     steps:
