@@ -2,7 +2,7 @@
 // 之後可以直接改這個檔；若要從 Design 原稿重新轉，跑 tools/README.md 的流程（會覆蓋本檔）。
 import type { DesignSystem, Page, SlideMeta } from '@open-slide/core';
 import { useIsActivePage, useSlidePageNumber } from '@open-slide/core';
-import { type ReactNode, useEffect, useState } from 'react';
+import { type ReactNode, type SyntheticEvent, useEffect, useRef, useState } from 'react';
 import historySnapshot from './analytics-history.snapshot.json';
 import { IDENTITY } from './identity.gen';
 import img_ai_taiwan_wrong from './assets/ai-taiwan-wrong.svg';
@@ -5298,6 +5298,62 @@ const WebEmbed = ({
   );
 };
 
+/**
+ * 網站上的即時圖：iframe 載入 taiwan.md 的頁面，把頁面其他部分藏起來，只留 select 指到的元素撐滿。
+ * 只有同網域（簡報放在 taiwan.md/deck/）才碰得到 iframe 裡的頁面；下載的 HTML、本機 dev 一律顯示 poster。
+ */
+const SiteFigure = ({ src, select, poster, alt, className }: { src: string; select: string; poster: string; alt: string; className?: string }) => {
+  useReturnFocus();
+  const active = useIsActivePage();
+  const theme = useDeckTheme();
+  const box = useRef<HTMLDivElement>(null);
+  const styleEl = useRef<HTMLStyleElement | null>(null);
+  const [shown, setShown] = useState(false);
+  const sameOrigin = (() => {
+    try {
+      return typeof location !== 'undefined' && new URL(src, location.href).origin === location.origin;
+    } catch {
+      return false;
+    }
+  })();
+  // 底色跟著投影片走（深淺色切換時重算）
+  const isoCss = () => {
+    const bg = (box.current && getComputedStyle(box.current.closest('section') ?? box.current).backgroundColor) || '#08130f';
+    return `html,body{margin:0!important;height:100%!important;overflow:hidden!important;background:${bg}!important}
+body *{visibility:hidden!important}
+${select},${select} *{visibility:visible!important}
+${select}{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;z-index:2147483647!important}`;
+  };
+  useEffect(() => {
+    if (!active) setShown(false);
+  }, [active]);
+  useEffect(() => {
+    if (styleEl.current) styleEl.current.textContent = isoCss();
+  }, [theme]);
+  const onLoad = (e: SyntheticEvent<HTMLIFrameElement>) => {
+    try {
+      const doc = e.currentTarget.contentDocument;
+      if (!doc?.querySelector(select)) return; // 頁面改版、找不到圖：留著 poster
+      const st = doc.createElement('style');
+      st.textContent = isoCss();
+      doc.head.appendChild(st);
+      styleEl.current = st;
+      setShown(true);
+    } catch {
+      /* 跨網域：留著 poster */
+    }
+  };
+  const fill = { position: 'absolute', inset: 0, width: '100%', height: '100%', transition: 'opacity .4s' } as const;
+  return (
+    <div ref={box} className={className}>
+      <img src={poster} alt={alt} style={{ ...fill, objectFit: 'contain', display: 'block', opacity: shown ? 0 : 1 }} />
+      {active && sameOrigin && (
+        <iframe src={src} title={alt} tabIndex={-1} onLoad={onLoad} style={{ ...fill, border: 0, background: 'transparent', opacity: shown ? 1 : 0 }} />
+      )}
+    </div>
+  );
+};
+
 // 01 開場
 const P01: Page = () => (
   <Deck>
@@ -5335,7 +5391,7 @@ const P01: Page = () => (
         </div>
         <div className="s01-right">
           <div className="s01-graph">
-            <WebEmbed src="https://taiwan.md/" title="taiwan.md 首頁" w="100%" h="100%" scale={0.5} poster={img_site_hero} radius={0} bg="#0d1830" />
+            <WebEmbed src="https://taiwan.md/" title="taiwan.md 首頁" w="100%" h="100%" scale={0.72} poster={img_site_hero} radius={0} bg="#0d1830" />
           </div>
           <div className="cap"><a className="tx-link" href="https://taiwan.md">taiwan.md ／ 首頁</a></div>
         </div>
@@ -7376,7 +7432,7 @@ const P22: Page = () => (
       </div>
       <div className="frame s08-frame">
         <div className="frame s16fb-frame">
-          <img className="s16fb-img" src={img_full_system_diagram_v2} alt="Taiwan.md 全景生命系統流程圖" />
+          <SiteFigure className="s16fb-img" src="https://taiwan.md/semiont/" select=".semiont-organism-svg" poster={img_full_system_diagram_v2} alt="Taiwan.md 全景生命系統流程圖" />
           <div className="s16fb-cap">
             <div className="eyebrow">THE WHOLE ORGANISM IN ONE VIEW</div>
             <h1 className="title s16fb-title">Taiwan.md 生命體 — <em>一張圖看完</em></h1>

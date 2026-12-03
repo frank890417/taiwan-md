@@ -68,6 +68,9 @@ GA、Search Console 兩頁畫上線以來每一天的讀者、曝光與點擊，
 `<WebEmbed>` 只在播到那一頁時載入 iframe，其他時候（縮圖、講者模式的下一頁）顯示 `poster`。
 `scale` 用比較大的視窗渲染網頁再縮小，小框裡也是桌機版面。點進 iframe 之後鍵盤焦點會自動還給簡報，方向鍵照樣翻頁。
 
+`<SiteFigure>` 把 taiwan.md 某一頁裡的一個元素（例如 `/semiont/` 的生命體概念圖）單獨撐滿放進投影片：iframe 載入整頁後，
+把其他部分藏起來，只留 `select` 指到的元素。只有同網域（簡報放在 taiwan.md/deck/）做得到；下載的 HTML 與本機 dev 顯示 `poster`。
+
 ## 網址與路由
 
 open-slide 用 history 路由，簡報本體在 `/deck/s/taiwan-md/?p=N`。Cloudflare 靜態站沒有「找不到就回
