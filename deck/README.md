@@ -71,6 +71,13 @@ GA、Search Console 兩頁畫上線以來每一天的讀者、曝光與點擊，
 `<SiteFigure>` 把 taiwan.md 某一頁裡的一個元素（例如 `/semiont/` 的生命體概念圖）單獨撐滿放進投影片：iframe 載入整頁後，
 把其他部分藏起來，只留 `select` 指到的元素。只有同網域（簡報放在 taiwan.md/deck/）做得到；下載的 HTML 與本機 dev 顯示 `poster`。
 
+## 文字版（給 AI 與搜尋引擎）
+
+投影片全靠 JavaScript 畫出來，不跑 JavaScript 的爬蟲只看得到標題。`scripts/build.mjs` 建置時用
+`scripts/deck-text.mjs` 解析原稿的語法樹（不執行程式），把每頁的分幕、標題、畫面文字、圖片說明與講稿輸出成
+`/deck/outline.md`，同一份內容也放進播放頁的 `<noscript>`，`public/llms.txt` 有連結。
+文字版裡的數字是原稿裡寫的快照，開頭一段另外寫建置當天從 `public/api/dashboard-vitals.json` 讀到的實際數字。
+
 ## 網址與路由
 
 open-slide 用 history 路由，簡報本體在 `/deck/s/taiwan-md/?p=N`。Cloudflare 靜態站沒有「找不到就回

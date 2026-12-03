@@ -4940,6 +4940,18 @@ const L = {
   minLang: (d: LiveData) =>
     Math.min(...Object.entries(d.vitals.languageCoverage).filter(([k]) => k !== 'zh-TW').map(([, v]) => Number(v))),
   articles: (d: LiveData) => d.vitals.totalArticles,
+  /** 翻譯還缺幾篇：每個翻譯語言跟繁中原文差幾篇，加總 */
+  txGap: (d: LiveData) =>
+    Object.entries(d.vitals.languageCoverage)
+      .filter(([k]) => k !== 'zh-TW')
+      .reduce((a, [, v]) => a + (Number(d.vitals.languageCoverage['zh-TW']) - Number(v)), 0),
+  /** 譯文總篇數（所有翻譯語言加總） */
+  txDocs: (d: LiveData) =>
+    Object.entries(d.vitals.languageCoverage)
+      .filter(([k]) => k !== 'zh-TW')
+      .reduce((a, [, v]) => a + Number(v), 0),
+  /** 全站各語言篇數加總（原文＋譯文） */
+  allDocs: (d: LiveData) => Object.values(d.vitals.languageCoverage).reduce((a: number, v) => a + Number(v), 0),
   contributors: (d: LiveData) => d.vitals.contributors,
   stars: (d: LiveData) => d.vitals.stars,
   forks: (d: LiveData) => d.vitals.forks,
@@ -9852,7 +9864,7 @@ const P43: Page = () => (
         <span><PageNo /></span>
       </div>
       <div className="chrome-bottom">
-        <span>LIVE WAR-ROOM · dashboard.cheyuwu.com</span>
+        <span>WAR-ROOM · 2026-07-25 截圖 · dashboard.cheyuwu.com</span>
         <span>fleet-pulse 30 秒量身體 · babel-pulse 15 分鐘量產出</span>
       </div>
       <div className="frame sdb-frame">
@@ -9861,7 +9873,7 @@ const P43: Page = () => (
             <div className="eyebrow">THE FLEET, AT A GLANCE · 戰情室</div>
             <h1>一支跑在家裡的<em>主權算力軍團</em>，<br />一頁看完身體、產線與燃料。</h1>
           </div>
-          <div className="meta">此刻 <b>3 台全速運轉</b><br />4090 util 100% · 71°C · <code>gemma4:26b</code><br />3090 util 89% · 71°C · <code>gemma4:12b</code><br />M4 Max 統一記憶體 80G 在用</div>
+          <div className="meta">2026-07-25 截圖當下 <b>3 台全速運轉</b><br />4090 util 100% · 71°C · <code>gemma4:26b</code><br />3090 util 89% · 71°C · <code>gemma4:12b</code><br />M4 Max 統一記憶體 80G 在用</div>
         </div>
         <div className="sdb-shot">
           <img src={img_fleet_dashboard_20260725} alt="算力軍團戰情室 dashboard — 4090 / 3090 / M4 Max 即時狀態與 24 小時波動、雲端模型池、巴別塔同步率、key 輪替池、worker 出勤" />
@@ -9914,7 +9926,7 @@ const P44: Page = () => (
           </div>
           <div className="sop-cell">
             <span className="k">巴別塔</span>
-            <span className="v">929 篇 × 11 語 = 10,219 格<br />還缺 <b>1,701</b> · ETA <b>1.7 天</b></span>
+            <span className="v">7/25：929 篇 × 11 語，缺 <b>1,701</b><br />今天：<Live get={L.articles}>1,198</Live> 篇 × <Live get={L.txLangs}>12</Live> 語，缺 <b><Live get={L.txGap}>34</Live></b></span>
           </div>
           <div className="sop-cell">
             <span className="k">燃料</span>
@@ -10144,7 +10156,7 @@ const P46: Page = () => (
           </div>
           <div className="shy-proof">
             <div className="h">Babel 翻譯</div>
-            <div className="d">三週 <b>1,232 篇</b>新譯文 · 11 語 · 三條產線同時行軍<br />此刻缺口 <code>1,701</code> · 41.9 篇/小時 · ETA <code>1.7 天</code></div>
+            <div className="d">2026 年 7 月：三週新譯 <b>1,232 篇</b>，缺口 <code>1,701</code><br />今天：<Live get={L.txLangs}>12</Live> 語每語至少 <Live get={L.minLang}>1,195</Live> 篇，只缺 <code><Live get={L.txGap}>34</Live></code></div>
           </div>
           <div className="shy-proof">
             <div className="h">語意搜尋上線</div>
@@ -10245,10 +10257,10 @@ const P47: Page = () => (
   </Deck>
 );
 
-// 48 六語言知識圖譜
+// 48 多語知識圖譜
 const P48: Page = () => (
   <Deck>
-    <section data-orig="44" data-label="48 六語言知識圖譜">
+    <section data-orig="44" data-label="48 多語知識圖譜">
       <div className="rule-top" />
       <div className="rule-bottom" />
       <div className="chrome-top">
@@ -10272,8 +10284,8 @@ const P48: Page = () => (
             <p className="skg-lede">每個節點是一篇文章，顏色是語言、連線是語意鄰居。<strong>翻好還不夠 — 要讓人找得到。</strong></p>
             <div className="skg-stats">
               <div className="skg-stat">
-                <div className="n">9,512</div>
-                <div className="l">篇 · 929 zh-TW ＋ 8,583 篇譯文</div>
+                <div className="n"><Live get={L.allDocs}>15,540</Live></div>
+                <div className="l">篇 · 今天 <Live get={L.articles}>1,198</Live> 篇原文＋<Live get={L.txDocs}>14,342</Live> 篇譯文<br />圖中 2026-07-25：9,512 篇</div>
               </div>
               <div className="skg-stat">
                 <div className="n">1024d</div>
@@ -10281,7 +10293,7 @@ const P48: Page = () => (
               </div>
             </div>
             <div className="skg-pull">
-              <p>ja 讀者今天關鍵字搜零母語結果，<b>語意全命中</b>。意義的座標在<em>地端算、不外包</em> — 這是比翻譯更深的主權層。</p>
+              <p>ja 讀者用關鍵字搜出零筆母語結果，<b>語意搜尋仍全部命中</b>。意義的座標在<em>地端算、不外包</em> — 這是比翻譯更深的主權層。</p>
             </div>
           </div>
         </div>
@@ -10865,14 +10877,14 @@ export const notes: (string | undefined)[] = [
   "嵌入中心。翻譯讓台灣的聲音進到每一種語言，嵌入讓它進到別人的網站。一篇文章、一個台灣說法、一個台灣數字做成小卡，貼一段程式碼就好。右邊是嵌入中心的現場畫面，可以點進去示範產生器。（20 秒）",
   "這三張都是 taiwan.md 此刻的真實小卡，直接從網站讀進來。文章卡跟著文章的語言走，用語卡把中國和香港的說法並列，數據卡把出處與資料日期印在卡上。底下那一行就是要貼的程式碼。（20 秒）",
   "重點是修正會跟著走。別人的網站只貼一次程式碼，之後 Taiwan.md 每一次勘誤、補來源、查證完成，卡片下次打開就是新版。日文、阿拉伯文都一樣，阿拉伯文會自動右到左排版。（15 秒）",
-  "第七幕開場（雲地混合轉場）。**這裡放慢，這是整場的高潮入口。**\n念出來：「Taiwan.md 長到這個規模之後，我遇到下一個問題 — 哪些判斷要留在雲端，哪些工作值得搬回自己的 GPU？」\n接下來 5 張回答它：算力軍團 → 戰情室 → 主權軸 → 雲地混合 production → 六語言知識圖譜。",
+  "第七幕開場（雲地混合轉場）。**這裡放慢，這是整場的高潮入口。**\n念出來：「Taiwan.md 長到這個規模之後，我遇到下一個問題 — 哪些判斷要留在雲端，哪些工作值得搬回自己的 GPU？」\n接下來 5 張回答它：算力軍團 → 戰情室 → 主權軸 → 雲地混合 production → 多語知識圖譜。",
   "地端與系統整合的硬體底層 — 三機主權算力軍團（3090 + 4090 + 5090 + M4 Max 編排）。核心：算力是會疊的基礎設施，不是加速器；一次建索引、N 條 pipeline 同時變聰明；一行 join.ps1 接入，可複製到 air-gapped 機房。",
-  "戰情室。**這張圖是今天早上截的，不是舊圖。** 三台機器此刻全速：4090 util 100%／71°C 載 gemma4:26b，3090 89%／71°C 載 gemma4:12b，M4 Max 統一記憶體用掉 80G。下排四張卡是這三週才長出來的：雲端免費模型池（校準 10 測 5 過）、巴別塔同步率（929 篇 × 11 語）、key 輪替池（7 把、日額 7,000）、worker 出勤（通過率 35%）。一句話：**fleet-pulse 每 30 秒量身體，babel-pulse 每 15 分鐘量產出。** 這張圖現在也還在動。",
-  "統一調度器（7/24 誕生的 babel-dispatch.py）。**這是「雲地混合」從論述變成一個檔案的那一刻。**\n五個雲端免費模型 + 兩台本機 GPU，排同一條佇列、過同三道閘門（verify / 中文殘留 / 文章健康）、共用同一把 git lock。每個 worker 綁死一個 endpoint，所以永遠知道這篇是哪張卡翻的。\n**通過率 35% 要講**：2,395 批只有 807 成功，最大失敗主因是中文殘留 653 次。一場講自動化的演講最容易輸在聽眾覺得「這是 demo 不是 production」——真正的 production 長這樣。而且我蓋的守門員一度殺了自己的球隊：七個假陽性家族，ja 整條產線曾在閘門前 100% 死亡，閘門還自報正常。",
+  "戰情室。**這張是 2026 年 7 月 25 日的截圖。** 當時三台機器全速：4090 util 100%／71°C 載 gemma4:26b，3090 89%／71°C 載 gemma4:12b，M4 Max 統一記憶體用掉 80G。下排四張卡是那三週才長出來的：雲端免費模型池（校準 10 測 5 過）、巴別塔同步率（929 篇 × 11 語）、key 輪替池（7 把、日額 7,000）、worker 出勤（通過率 35%）。一句話：**fleet-pulse 每 30 秒量身體，babel-pulse 每 15 分鐘量產出。**",
+  "統一調度器（7/24 誕生的 babel-dispatch.py）。**這是「雲地混合」從論述變成一個檔案的那一刻。**\n五個雲端免費模型 + 兩台本機 GPU，排同一條佇列、過同三道閘門（verify / 中文殘留 / 文章健康）、共用同一把 git lock。每個 worker 綁死一個 endpoint，所以永遠知道這篇是哪張卡翻的。\n**通過率 35% 要講**：2,395 批只有 807 成功，最大失敗主因是中文殘留 653 次。一場講自動化的演講最容易輸在聽眾覺得「這是 demo 不是 production」——真正的 production 長這樣。而且我蓋的守門員一度殺了自己的球隊：七個假陽性家族，ja 整條產線曾在閘門前 100% 死亡，閘門還自報正常。\n**巴別塔那一格是前後對照**：7/25 還缺 1,701，下一行「今天」是即時數字，缺口剩多少，就是這條產線後來做到哪裡。",
   "整份評估最重要的一張表。同一台 5090，最快的三個模型（NVIDIA 自家 Nemotron 116.9 tok/s、兩款 Qwen）全給北京的台灣答案，連 NVIDIA 自家模型都過不了主權軸；整場只有 Gemma 4 家族與 TAIDE 安全。選模型是主權決策，不是速度決策。gemma4:26b 是唯一又快又主權安全的解。",
-  "雲地混合：雲端是 0→1 的策展大腦（editorial 品質閘、Sovereignty judge），地端是高頻寬的肌肉（babel 翻譯初稿、語意搜尋、史料轉錄）。已在 production：babel 213×5 via 5090 gemma4:26b、語意搜尋上線 RAG Phase 1、人權館史料 transcribe POC — 不能上雲的 0→1。",
+  "雲地混合：雲端是 0→1 的策展大腦（editorial 品質閘、Sovereignty judge），地端是高頻寬的肌肉（babel 翻譯初稿、語意搜尋、史料轉錄）。已在 production：babel 213×5 via 5090 gemma4:26b、語意搜尋上線 RAG Phase 1、人權館史料 transcribe POC — 不能上雲的 0→1。Babel 那格是前後對照：7 月缺口 1,701，今天的缺口看畫面上的即時數字。",
   "一篇文章的雲地履歷（紀懷新）。**講完機器要落地到作品，不然整幕只是硬體秀。**\n開場一句：**15 個腳註，13 個指向 YouTube** —— 這篇的原料是十幾個小時的人在講話。\n地端：4 支長訪談 → 10 個逐字稿檔（中英雙軌、含時間碼 vtt）→ **64.7 萬字元**，音檔不上雲。\n**最好講的一段：自動字幕會出錯，校正表第一條就是主角自己的名字（季懷新→紀懷新），還有 Danny→Denny Zhou、Daniel Cunningham→Kahneman。沒有這一步，後面每一句引用都是錯的。**\n雲端：101 次搜尋、34 個獨立來源（**含 6 個反方**）、9 個平行 agent；三層信度並明寫哪些「不寫」（8 歲寫程式無一手源→不寫、爸爸職業空白→不寫）。**查不到就留白，不是留給模型補。**\n收尾那句押韻整場：這篇文章自己的結論就是「突破不是更多算力」——思維鏈那次實驗算力成本約 5,000 美金。",
-  "六語言知識圖譜（Obsidian graph）。每個節點是一篇文章、顏色是語言、連線是語意鄰居 — 929 篇 zh-TW × 11 語。bge-m3 1024d 嵌入烘進 HTML，ja 讀者關鍵字搜零母語結果但語意全命中。翻好還不夠，要讓人找得到；意義的座標在地端算、不外包，這是比翻譯更深的主權層。",
+  "多語知識圖譜（Obsidian graph，2026-07-25）。每個節點是一篇文章、顏色是語言、連線是語意鄰居，當時是 929 篇 zh-TW × 11 語；今天的篇數看畫面上的即時數字。bge-m3 1024d 嵌入烘進 HTML，ja 讀者用關鍵字搜出零筆母語結果，語意搜尋仍全部命中。翻好還不夠，要讓人找得到；意義的座標在地端算、不外包，這是比翻譯更深的主權層。",
   "範式轉移：開源從「程式碼倉庫」變成「生命體」。六個維度全部翻轉。",
   "我不打算停在這裡。它正在長成一系列藝術品 + 學術論述 — TFAM 個展、LACMA 24 個月計畫、IRCAM 駐地、Nature Perspective 論文。",
   "2027 北美館個展《數位珊瑚礁》正在申請。一個核心問題：當數位主權變成一座可以被走入的、正在生長的礁體，台灣的觀眾會怎麼看見自己？",
