@@ -1,4 +1,4 @@
-import{A as e,F as t,j as n}from"./index-DZU1VzIj.js";var r=2,i=3e6,a=.92,o=`os-pptx-isolate`,s=`data-os-raster-target`,c=2;function l(e){let t=Math.max(1,e.w*e.h);return Math.min(r,Math.max(1,Math.sqrt(i/t)))}var u=`
+import{A as e,F as t,j as n}from"./index-C1RIigX2.js";var r=2,i=3e6,a=.92,o=`os-pptx-isolate`,s=`data-os-raster-target`,c=2;function l(e){let t=Math.max(1,e.w*e.h);return Math.min(r,Math.max(1,Math.sqrt(i/t)))}var u=`
 .${o} { background: transparent !important; }
 .${o} * { visibility: hidden !important; }
 .${o} [${s}], .${o} [${s}] * { visibility: visible !important; }

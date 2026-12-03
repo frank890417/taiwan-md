@@ -6,6 +6,7 @@ import { type ReactNode, type SyntheticEvent, useEffect, useRef, useState } from
 import historySnapshot from './analytics-history.snapshot.json';
 import { IDENTITY } from './identity.gen';
 import img_ai_taiwan_wrong from './assets/ai-taiwan-wrong.svg';
+import img_article_owl from './assets/article-owl.webp';
 import img_cheyu_perf_1 from './assets/cheyu-perf-1.webp';
 import img_cheyu_perf_2 from './assets/cheyu-perf-2.webp';
 import img_cheyu_portrait from './assets/cheyu-portrait.webp';
@@ -4608,6 +4609,12 @@ html[data-deck-theme="dark"] .tmd-root {
 .tmd-root .emb-browser { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: 0 24px 60px rgba(21,32,31,0.12); overflow: hidden; justify-self: end; }
 .tmd-root .emb-browser-bar { display: flex; align-items: center; gap: 14px; height: 48px; padding: 0 20px; background: var(--panel); border-bottom: 1px solid var(--line); font-family: "JetBrains Mono", monospace; font-size: 20px; color: var(--ink-fade); }
 .tmd-root .emb-browser-bar i { width: 13px; height: 13px; border-radius: 50%; background: var(--line); display: inline-block; }
+/* 文章範例（黃魚鴞）：瀏覽器框撐滿標題以下的整個版面 */
+.tmd-root .art-demo-head { display: flex; align-items: baseline; gap: 40px; }
+.tmd-root .art-demo-title { font-size: 60px; line-height: 1.1; margin: 0; }
+.tmd-root .art-demo-browser { flex: 1; min-height: 0; margin-top: 24px; display: flex; flex-direction: column; }
+.tmd-root .art-demo-view { flex: 1; min-height: 0; position: relative; }
+.tmd-root .art-demo-view > div { position: absolute !important; inset: 0; }
 .tmd-root .emb-cards { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 520px); justify-content: space-between; gap: 40px; margin-top: 40px; align-items: start; }
 .tmd-root .emb-card { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .tmd-root .emb-card-k { display: flex; align-items: baseline; gap: 14px; font-family: "Noto Sans TC", sans-serif; }
@@ -6414,6 +6421,36 @@ const P15: Page = () => (
             <span>夠多元</span>
             <span>夠 SSODT</span>
             <span className="note">— 四個都「夠」才有資格進雨林</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </Deck>
+);
+
+// 文章範例 黃魚鴞（2026-12-03 新增）：正式站上的文章本身，可以直接捲動、點腳註
+const PA1: Page = () => (
+  <Deck>
+    <section data-label="文章範例 黃魚鴞">
+      <div className="rule-top" />
+      <div className="rule-bottom" />
+      <div className="chrome-top">
+        <span>第二幕 ／ 媒體業的範式翻轉</span>
+        <span><PageNo /></span>
+      </div>
+      <div className="chrome-bottom">
+        <span><a className="tx-link" href="https://taiwan.md/nature/%E9%BB%83%E9%AD%9A%E9%B4%9E/">taiwan.md/nature/黃魚鴞</a> · 正式站即時畫面</span>
+        <span>可以直接往下捲、點腳註</span>
+      </div>
+      <div className="frame">
+        <div className="art-demo-head">
+          <div className="eyebrow">ARTICLE DEMO</div>
+          <h1 className="title art-demo-title">打開一篇文章：<em className="ink-teal">黃魚鴞</em></h1>
+        </div>
+        <div className="emb-browser art-demo-browser">
+          <div className="emb-browser-bar"><i /><i /><i /><span>taiwan.md/nature/黃魚鴞</span></div>
+          <div className="art-demo-view">
+            <WebEmbed src="https://taiwan.md/nature/%E9%BB%83%E9%AD%9A%E9%B4%9E/" title="Taiwan.md 文章：黃魚鴞" w="100%" h="100%" scale={1.15} poster={img_article_owl} radius={0} />
           </div>
         </div>
       </div>
@@ -10799,6 +10836,7 @@ export const notes: (string | undefined)[] = [
   "連台灣的形狀，AI 都畫錯。讓任何 AI 畫圖工具畫台灣，出來的是一顆圓圓胖胖、介於橄欖和馬鈴薯之間的東西。台灣不是橄欖 — 它是 394 公里長的番薯。如果連形狀都這麼扭曲，那記憶呢？把形狀畫對不只是設計細節 — 是身份問題。",
   "先給觀眾一個換角度的招呼 — 曹永和的「台灣島史觀」。台灣不是被反覆統治的受害者，是世界級的舞台。政權是演員，島嶼才是始終存在的舞台。400 年 8 個政權的更迭訓練出來的韌性，是我們民主轉型最隱形的基石。",
   "答案是 SSODT — 知識的原始形狀在高維度。我們習慣把它投影到一個平面看，但讀者只看到自己面前那個影子。Taiwan.md 不給單一答案，它試圖保留那個還沒被降維的容器。「有溫度」 — 每個面向仍帶著它原本的脈絡。",
+  "打開一篇文章給大家看：黃魚鴞。這不是截圖，是正式站本身，可以直接往下捲。開頭一段就把整篇的張力講完，一對黃魚鴞要六公里的溪流才養得起，已知最高的巢在海拔約 1,800 公尺的烏心石上。往下每個小標是一個場景，重要的數字和說法都有腳註，點下去連到原始出處。這篇也是我們內部寫文章的範本。下一頁講它是怎麼寫出來的。",
   "那一篇文章是怎麼誕生的？六個階段（Stage 0–5），半小時走完：觀點 → 取材 → 寫 → 驗 → 形 → 連。每階段之間都有 hard gate，不過不進下一關。最大的翻轉是：不是搜尋完才補觀點，而是先用總編輯視角想清楚觀點，再帶著問題去搜尋。寫的時候結尾先行，用峰終定律守住結尾。817 篇都跑同一條。翻譯獨立到主權的巴別塔。",
   undefined,
   "資料怎麼被策展與投影。**這頁是整個第二幕的骨架，慢慢走。**\n左到右四格：①49,343 個開放資料集，沒有人告訴你哪一個有用 → ②**策展**：選出三張表，用「行政區 × 社區名」對齊 → ③**投影**：研究報告是高維材料堆，文章是它在一條敘事線上的一維投影，用政策節點切段（1985 配售／2002 拆牆／2016 只租不售／2026 桃園回賣）→ ④文章，15 個腳註每個回到 dataset 編號。\n一句話：**策展決定用哪幾張表，投影決定它們在哪一條線上成立。**\n底下那條是三層架構：資料的家 data.gov.tw ／ 查詢的路 Twinkle Hub（台灣第一個 MCP Hub）／ 意義的層 Taiwan.md。**收尾：前兩層有人做了，第三層沒有 —— 那是我們守的。**\n⚠️ **這頁講完直接開 live demo**（成功國宅／居住正義那篇），讓他們看成品長什麼樣。",
@@ -10852,4 +10890,4 @@ export const meta: SlideMeta = {
   createdAt: '2026-09-29T04:58:29.812Z',
 };
 
-export default [P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P33, P34, P35, P36, P37, P38, P39, P40, PE1, PE2, PE3, P41, P42, P43, P44, P45, P46, P47, P48, P49, P50, P51, P52, P53, P54, P55, P56, P57, P58] satisfies Page[];
+export default [P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P11, P12, P13, P14, P15, PA1, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P33, P34, P35, P36, P37, P38, P39, P40, PE1, PE2, PE3, P41, P42, P43, P44, P45, P46, P47, P48, P49, P50, P51, P52, P53, P54, P55, P56, P57, P58] satisfies Page[];
