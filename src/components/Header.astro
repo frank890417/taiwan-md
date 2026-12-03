@@ -187,6 +187,20 @@ const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
     // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name
     { href: navHref('/embed'), label: `⧉ ${useEmbedT(lang)('center.name')}` },
   ],
+  // 手機版「關於」第二層（2026-12-03 哲宇：手機版也要有），目的地跟桌機版關於下拉選單相同
+  '/about': [
+    {
+      href: `${navHref('/about')}#story`,
+      label: `📖 ${t('nav.about.story')}`,
+    },
+    {
+      href: `${navHref('/about')}#organism`,
+      label: `🧬 ${t('nav.about.organism')}`,
+    },
+    { href: `${navHref('/about')}#team`, label: `👥 ${t('nav.about.team')}` },
+    { href: `${navHref('/about')}#faq`, label: `❓ ${t('nav.about.faq')}` },
+    { href: navHref('/changelog'), label: `📝 ${t('nav.about.changelog')}` },
+  ],
   '/semiont': [
     // cognitive / newsroom 的 i18n 字串已內含字尾 emoji，不重複加
     { href: navHref('/semiont'), label: t('nav.semiont.cognitive') },
