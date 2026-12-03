@@ -294,6 +294,27 @@ Chaque article publié dans la catégorie Politique respecte les cinq lois invio
 
 Ces cinq lois inviolables ne sont pas des restrictions destinées aux lecteurs, mais un engagement envers soi-même. Si vous lisez un article et trouvez quelque chose d'incorrect, nous vous invitons à soumettre une Issue / un PR / un commentaire. C'est ainsi que Taiwan.md évolue avec ses lecteurs.
 
+## VIII. Parcours de lecture
+
+Selon ce que vous cherchez à savoir, cette rubrique offre plusieurs portes d'entrée.
+
+**Pour comprendre le fonctionnement des institutions :**
+[Qu'est-ce que l'élection des neuf en un ?](/fr/politics/nine-in-one-elections-explained/) → [Histoire du seuil de vote](/fr/politics/voting-rights-threshold-history/) → [Le système de la Commission électorale centrale](/fr/politics/central-election-commission/) → [Le bulletin électoral](/fr/politics/election-bulletin-system/) → [Transparence des dons politiques](/fr/politics/political-donation-transparency/) → [Le système des conseillers](/fr/politics/city-councilor-system-taiwan/) → [Les chefs de village et de quartier](/fr/politics/village-chief-system/) → [Les chefs de district autochtone de montagne des municipalités spéciales](/fr/politics/indigenous-district-chief-system/)
+
+**Pour suivre l'état des élections de 2026 :**
+[/elections/2026/](/elections/2026/) : tableau de bord, candidats, dons politiques, points de vue multiples
+
+**Pour le contexte historique :**
+[Démocratisation](/fr/history/taiwan-democratization-history/) → [La transformation démocratique de Taïwan](/fr/history/taiwan-democratization/) → [La grande vague de révocation](/fr/history/great-recall-movement-2024/) → [Élections et vie politique partisane à Taïwan](/fr/history/taiwan-elections-and-party-politics/)
+
+**Pour les outils de surveillance citoyenne :**
+[Communautés open source et g0v](/fr/technology/open-source-and-g0v/) → [Transparence des dons politiques](/fr/politics/political-donation-transparency/) → [Ressources externes rassemblées (/elections/2026/)](/elections/2026/)
+
+**Pour le contexte politique d'un comté ou d'une ville :**
+[Rubrique Géographie](/geography), puis le comté ou la ville qui vous intéresse (les cartes politiques locales sont en préparation)
+
+---
+
 ## IX. Bilan avant l'élection : ce qui s'est passé et ce qui va se passer
 
 En regardant depuis la mi-juillet 2026, il reste plus de quatre mois avant le jour du scrutin. L'ossature de la campagne a déjà pris forme dans les grandes lignes. (Cette section a été rédigée avant l'élection. Le vote a eu lieu le 28 novembre ; les résultats figurent dans la section suivante.)
@@ -308,7 +329,7 @@ En regardant depuis la mi-juillet 2026, il reste plus de quatre mois avant le jo
 
 ### Ce qui s'est passé : le paysage des nominations est globalement fixé
 
-Le processus de nomination des trois grands partis a touché à sa fin en juillet : le DPP a déjà nommé des candidats dans 19 des 22 municipalités et comtés ; le KMT a terminé ses nominations pour les circonscriptions difficiles et celles impliquant une passation de pouvoir, tandis que la mobilisation des sortants au pouvoir devrait être traitée d'un bloc fin juillet ; parmi les trois candidats mobilisés par le TPP, deux sont devenus des soutiens de campagne après les sondages sur l'intégration entre le KMT et le TPP[^38]. Sur les 22 municipalités et comtés, dans 13 d'entre eux, les sortants ne figureront pas sur les bulletins en raison de la fin de leur mandat ou de restrictions légales — il s'agit d'une élection marquée par un renouvellement important. Pour le compte rendu du fonctionnement réel du mécanisme de coopération entre le KMT et le TPP, voir la [section IV](#四內部結構性議題朝小野大藍白協作第三勢力) ci-dessus.
+Le processus de nomination des trois grands partis a touché à sa fin en juillet : le DPP a déjà nommé des candidats dans 19 des 22 municipalités et comtés ; le KMT a terminé ses nominations pour les circonscriptions difficiles et celles impliquant une passation de pouvoir, tandis que la mobilisation des sortants au pouvoir devrait être traitée d'un bloc fin juillet ; parmi les trois candidats mobilisés par le TPP, deux sont devenus des soutiens de campagne après les sondages sur l'intégration entre le KMT et le TPP[^38]. Sur les 22 municipalités et comtés, dans 13 d'entre eux, les sortants ne figureront pas sur les bulletins en raison de la fin de leur mandat ou de restrictions légales — il s'agit d'une élection marquée par un renouvellement important. Pour le compte rendu du fonctionnement réel du mécanisme de coopération entre le KMT et le TPP, voir la [section IV](#iv-questions-structurelles-internes-domination-du-parti-au-p) ci-dessus.
 
 Par souci de symétrie, Taiwan.md ne liste pas les candidats dans ce texte — la liste complète se référera à l'annonce de la Commission électorale centrale en novembre. Pour suivre la dynamique des nominations avant le scrutin, veuillez consulter les dossiers de synthèse des médias principaux et les [annonces de la Commission électorale centrale](https://web.cec.gov.tw/).
 

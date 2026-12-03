@@ -41,7 +41,7 @@
     "test:ci": "npm run test:markdown && npm run test:heading-id && node scripts/core/test-frontmatter.mjs --ci",
     "test:markdown": "node --test tests/markdown-cjk.test.mjs tests/category-hub-links.test.mjs",
     "test:heading-id": "node --experimental-strip-types --test tests/article-heading-id.test.mjs",
-    "test:anchors": "node --experimental-strip-types --test tests/article-anchor-integrity.test.mjs",
+    "test:anchors": "node --experimental-strip-types --test tests/article-anchor-integrity.test.mjs tests/localize-anchors.test.mjs",
     "test:footnote": "node --experimental-strip-types --test tests/article-footnote.test.mjs",
     "test:map": "node --experimental-strip-types --test tests/article-map.test.mjs",
     "test:terminology-wording": "node --experimental-strip-types --test tests/terminology-wording.test.mjs",
