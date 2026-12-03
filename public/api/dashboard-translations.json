@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:38:08.743Z",
+  "lastUpdated": "2026-12-03T12:46:12.401Z",
   "languages": [
     "zh-TW",
     "en",
@@ -87,14 +87,14 @@
     "vi": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1183,
+      "fresh": 1185,
       "metadataStale": 1,
-      "stale": 13,
+      "stale": 11,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.6,
-      "bodyFreshPct": 98.7
+      "freshPct": 98.8,
+      "bodyFreshPct": 98.8
     },
     "id": {
       "total": 1197,
@@ -111,13 +111,13 @@
     "pt": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1188,
+      "fresh": 1189,
       "metadataStale": 3,
-      "stale": 6,
+      "stale": 5,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 99,
+      "freshPct": 99.1,
       "bodyFreshPct": 99.3
     },
     "hi": {
@@ -135,26 +135,26 @@
     "ar": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1187,
-      "metadataStale": 3,
+      "fresh": 1188,
+      "metadataStale": 2,
       "stale": 7,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.9,
+      "freshPct": 99,
       "bodyFreshPct": 99.2
     },
     "ru": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1191,
+      "fresh": 1192,
       "metadataStale": 1,
-      "stale": 5,
+      "stale": 4,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
       "freshPct": 99.3,
-      "bodyFreshPct": 99.3
+      "bodyFreshPct": 99.4
     },
     "de": {
       "total": 1197,
@@ -470,8 +470,8 @@
       },
       "vi": {
         "count": 89,
-        "fresh": 85,
-        "stale": 4,
+        "fresh": 86,
+        "stale": 3,
         "missing": 0,
         "deficit": 0
       },
@@ -484,8 +484,8 @@
       },
       "pt": {
         "count": 89,
-        "fresh": 88,
-        "stale": 1,
+        "fresh": 89,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -505,8 +505,8 @@
       },
       "ru": {
         "count": 89,
-        "fresh": 87,
-        "stale": 2,
+        "fresh": 88,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
@@ -1079,8 +1079,8 @@
       },
       "vi": {
         "count": 301,
-        "fresh": 297,
-        "stale": 4,
+        "fresh": 298,
+        "stale": 3,
         "missing": 0,
         "deficit": 1
       },
@@ -1106,11 +1106,11 @@
         "deficit": 1
       },
       "ar": {
-        "count": 300,
-        "fresh": 297,
+        "count": 301,
+        "fresh": 298,
         "stale": 3,
         "missing": 0,
-        "deficit": 2
+        "deficit": 1
       },
       "ru": {
         "count": 301,

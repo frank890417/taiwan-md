@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-03",
   "generator": "scripts/tools/article-census.py",
-  "head": "09a72b5c6",
+  "head": "ea5cb07af",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1198,
   "thresholds": {

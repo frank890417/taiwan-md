@@ -1,8 +1,8 @@
 {
-  "_generated": "2026-11-29T06:44:36+08:00",
+  "_generated": "2026-12-03T20:42:04+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 166,
+    "spores": 168,
     "articles": 77,
     "withMetrics": 156
   },
@@ -10342,6 +10342,46 @@
           "shares": 108
         }
       ]
+    },
+    {
+      "id": 177,
+      "slug": "embed-嵌入式小卡上線",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-02",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
+      "template": "站方公告（新功能上線，你知道嗎開場短版）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
+    },
+    {
+      "id": 178,
+      "slug": "embed-嵌入式小卡上線",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "x",
+      "date": "2026-12-02",
+      "url": "https://x.com/taiwandotmd/status/2128011875770343745",
+      "template": "站方公告（新功能上線，你知道嗎開場短版）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
     }
   ],
   "byArticle": {

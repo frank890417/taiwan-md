@@ -1,12 +1,12 @@
 {
-  "totalArticles": 15559,
+  "totalArticles": 15566,
   "totalCategories": 15,
-  "estimatedContributors": 81,
-  "totalTags": 9189,
+  "estimatedContributors": 82,
+  "totalTags": 9219,
   "categories": [
     {
       "name": "people",
-      "count": 3924
+      "count": 3926
     },
     {
       "name": "society",
@@ -38,7 +38,7 @@
     },
     {
       "name": "lifestyle",
-      "count": 754
+      "count": 758
     },
     {
       "name": "art",
@@ -54,7 +54,7 @@
     },
     {
       "name": "politics",
-      "count": 273
+      "count": 274
     },
     {
       "name": "about",
@@ -76,7 +76,7 @@
     },
     {
       "name": "企業",
-      "count": 52
+      "count": 53
     },
     {
       "name": "YouTuber",
@@ -132,11 +132,7 @@
     },
     {
       "name": "기업",
-      "count": 22
-    },
-    {
-      "name": "인물",
-      "count": 20
+      "count": 21
     },
     {
       "name": "高雄",
@@ -145,30 +141,34 @@
     {
       "name": "TSMC",
       "count": 20
+    },
+    {
+      "name": "인물",
+      "count": 19
     }
   ],
   "languageDistribution": {
-    "vi": 1197,
     "es": 1197,
-    "hi": 1196,
+    "hi": 1197,
     "ko": 1197,
-    "en": 1197,
+    "en": 1199,
     "ja": 1197,
+    "vi": 1197,
     "de": 1197,
     "fr": 1197,
-    "ru": 1196,
-    "zh-TW": 1197,
+    "ru": 1197,
+    "zh-TW": 1200,
     "id": 1197,
     "ar": 1197,
     "pt": 1197
   },
-  "lastUpdated": "2026-11-29T22:06:53.051Z",
-  "stars": 1255,
-  "forks": 191,
-  "zhPages": 1195,
+  "lastUpdated": "2026-12-03T12:44:47.188Z",
+  "stars": 1260,
+  "forks": 193,
+  "zhPages": 1198,
   "languagePages": {
-    "zh-TW": 1195,
-    "en": 1197,
+    "zh-TW": 1198,
+    "en": 1199,
     "ja": 1197,
     "ko": 1197,
     "es": 1197,
@@ -176,11 +176,11 @@
     "vi": 1197,
     "id": 1197,
     "pt": 1197,
-    "hi": 1196,
+    "hi": 1197,
     "ar": 1197,
-    "ru": 1196,
+    "ru": 1197,
     "de": 1197
   },
-  "enPages": 1197,
-  "totalPages": 1195
+  "enPages": 1199,
+  "totalPages": 1198
 }

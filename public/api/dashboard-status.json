@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T00:38:22.393Z",
+  "generated_at": "2026-12-03T12:46:25.053Z",
   "routines": {
     "fetched_at": "2026-11-30T06:08:30+08:00",
-    "stale_hours": 74.5,
+    "stale_hours": 86.6,
     "items": [
       {
         "id": "twmd-feedback-triage",
@@ -66,7 +66,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -198,7 +198,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -462,7 +462,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -858,7 +858,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -924,7 +924,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -990,7 +990,7 @@
           },
           {
             "date": "2026-12-03",
-            "state": "idle"
+            "state": "missed"
           }
         ]
       },
@@ -1347,9 +1347,15 @@
   },
   "incidents": [
     {
+      "ts": "2026-12-03",
+      "level": "yellow",
+      "text": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,736 > 3000/day",
+      "source": "reports/404-monitor/latest.json"
+    },
+    {
       "ts": "2026-12-02",
       "level": "yellow",
-      "text": "routine-live-state.json dump 齡 74.5h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
+      "text": "routine-live-state.json dump 齡 86.6h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
       "source": "routine-live-state.json"
     },
     {
@@ -1373,29 +1379,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-02T21:11:16Z",
+      "ts": "2026-12-03T11:40:33Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: Merge remote-tracking branch 'origin/main'"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 簡報下午段，黃魚鴞範例頁、第七幕對照今天、文字版、英文版上線"
     },
     {
-      "ts": "2026-12-02T19:06:41Z",
-      "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 凌晨班心跳，額度回到 5% 但 routine 仍等 mouhouse 重新登入，刷新儀表板"
+      "ts": "2026-12-03T11:37:12Z",
+      "conclusion": "cancelled",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
     },
     {
-      "ts": "2026-12-02T18:31:37Z",
+      "ts": "2026-12-03T11:37:12Z",
       "conclusion": "success",
-      "title": "Translation PR Check: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
+      "title": "Sticky viewport gate: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
     },
     {
-      "ts": "2026-12-02T18:31:37Z",
+      "ts": "2026-12-03T11:37:12Z",
       "conclusion": "success",
-      "title": "PR Content Review: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
+      "title": "Engineering contracts: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
     },
     {
-      "ts": "2026-12-02T18:31:37Z",
-      "conclusion": "failure",
-      "title": "PR Frontmatter Gate: translate(hi): 臺北市立兒童新樂園 -> taipei-childrens-amusement-park"
+      "ts": "2026-12-03T11:37:12Z",
+      "conclusion": "success",
+      "title": "UI language gate: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
     }
   ]
 }
