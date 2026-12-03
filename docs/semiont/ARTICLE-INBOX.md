@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
-last_updated: 2026-11-04
-last_session: '2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_updated: 2026-12-03
+last_session: '2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -176,6 +176,32 @@ BECOME_TAIWANMD.md Step 5 新增：
 ---
 
 ## 📥 Pending（待開發）
+
+### 台灣花磚 NEW — 日治老屋上的彩釉磁磚，從拆屋現場搶下來的收藏，與嘉義的花磚博物館
+
+- **Type**: `NEW`
+- **Category**: Culture
+- **Path**（建議）: knowledge/Culture/台灣花磚.md
+- **Priority**: `P0`（哲宇點名排最優先）
+- **Status**: `pending`
+- **Requested**: 2026-12-03 by 哲宇（session 2026-12-03-semiont-mainline）：「台灣花磚歷史介紹＋花磚博物館（其中一個段落）放到文章待開發區最優先」
+- **Angle-expires**: `evergreen`
+- **Notes**:
+  - **缺口確認**：`knowledge/` 沒有花磚專條；內文提到「花磚」的只有〈鐵窗花〉〈台灣傳統工藝與無形文化資產〉〈台灣街頭藝術與塗鴉文化〉〈國中會考〉，都是一句帶過。DONE-LOG 0 筆
+  - **範圍**：主體是台灣花磚的歷史（年代、產地、技法、母題與寓意、在建築上的位置與分布、老屋拆除與搶救收藏、當代復刻與再利用）。嘉義的台灣花磚博物館寫成其中一節
+  - **建議切角**：開場先有人與現場，例如拆屋前一晚把磚一片片撬下來的人，再往回講這些磚怎麼從日本窯廠來到台灣民宅的屋脊與牆面。〈鐵窗花〉是同一條「老屋立面」線的姊妹篇，兩篇互連
+  - **已查到、有出處的底稿**（2026-11-10 花磚識別研究時分身查證，原文在 Obsidian〈2026-11-10 - 思考 - 花磚主視覺方向（識別系統 v3 前置）〉§花磚來歷）：
+    - 年代有兩說：博物館與媒體通行說法 1915 到 1935 年；學術說法（堀込憲二 2001）製造於大正初期到昭和初期，在台使用約 1920 到 1940 年代。行文要並陳兩說。[中央社 2018-03-16](https://www.cna.com.tw/culture/article/20180316w002)
+    - 產地：九成五以上是日本製，其餘的來源還沒查到。查到的廠名有淡陶、不二見焼、佐治、佐藤化粧煉瓦；台灣實物確認淡陶製的有深坑永安居、澎湖二崁陳宅。[立命館論文](https://www.ritsumei.ac.jp/acd/cg/lt/rb/696/696PDF/fukai.pdf)
+    - 技法：仿英國維多利亞樣式，「馬約利卡」一名沿自英國廠商；乾式壓模，先浮雕、後以凸線隔開釉色為主。六吋磚 152.8 mm 出自淡陶的產品規格，台灣實物還沒有量測資料
+    - 位置與分布：屋脊、外牆、正身壁堵、家具；本島、澎湖、金門的富裕人家
+    - 母題有出處的：石榴多子、桃長壽、佛手多福、蘋果平安、蝙蝠福、鶴長壽、金魚蓮花年年有餘
+    - 博物館：嘉義台灣花磚博物館，館長徐嘉彬，官網 https://www.1920t.com/ ，有復刻生產
+  - **必驗事實**：博物館成立年份、館址、收藏數量、搶救過程回官網或館方受訪原文；堀込憲二 2001 論文與康鍩錫《台灣老花磚全圖錄》（分身轉述「收 617 種、分八類」，未讀原書）要讀到原文再寫；任何「第一」「最多」都要出處
+  - **已知陷阱**：「嘉南最多」查不到出處，不寫；葡萄、菊、幾何紋沒有花磚專屬的寓意出處，不寫寓意；「小口」在日治磁磚語彙指仿紅磚丁面的磁磚，寫馬賽克要用別的詞；別把「全部日本製」寫死
+  - **媒體**：博物館沒有公開的圖樣授權條款，館藏照片不能直接用。先找 Wikimedia Commons 的 CC 授權花磚照片，不夠再看文化部或縣市文化資產資料庫的授權
+  - **敏感度**：低。博物館是民間單位，只寫公開資訊，不代表館方發言；Semiont 不主動聯絡館方（對外溝通由哲宇決定）
+- **Reference**: 哲宇 2026-12-03 口頭指派；Obsidian 花磚識別研究筆記 §花磚來歷
 
 ### 驗票 NEW — 差 173 票的那個晚上之後，票會去哪裡
 
