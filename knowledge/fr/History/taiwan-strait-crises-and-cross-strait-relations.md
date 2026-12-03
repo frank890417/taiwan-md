@@ -29,7 +29,7 @@ translatedFrom: 'History/台海危機與兩岸關係發展.md'
 sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:292f82300f3a8a11'
 sourceBodyHash: 'sha256:dbb56e0c9c904d7c'
-translatedAt: '2026-12-03T15:30:00+08:00'
+translatedAt: '2026-12-03T14:44:47+08:00'
 ---
 
 # Crise du détroit de Taïwan et évolution des relations inter-détroit
@@ -122,7 +122,7 @@ Certains comparèrent l’attitude des Taïwanais à celle des Sud-Coréens face
 
 La véritable inquiétude, pourtant, se lisait sur les marchés. La Bourse de Taïwan recula. Le président de TSMC, Mark Liu, accorda à CNN un entretien d’une rare franchise sur la guerre : « Si la Chine envahit Taïwan, il n’y aura pas de vainqueur, tout le monde sera perdant »[^2][^8].
 
-Après la visite de Pelosi, la pression militaire de Pékin devint la norme. Le franchissement de la ligne médiane du détroit par des avions de l’Armée populaire de libération entra dans l’actualité quotidienne. Sur l’ensemble de 2022, près de 1 700 appareils militaires furent détectés, très au-delà des records précédents. Le niveau est resté élevé les années suivantes. L’activité des bâtiments de la marine chinoise dans les eaux entourant Taïwan s’est elle aussi nettement accrue.
+Après la visite de Pelosi, la pression militaire de Pékin devint la norme. Le franchissement de la ligne médiane du détroit par des avions de l’Armée populaire de libération entra dans l’actualité quotidienne. Sur l’ensemble de 2022, près de 1 700 sorties d’avions militaires furent détectées, très au-delà des records précédents. Le niveau est resté élevé les années suivantes. L’activité des bâtiments de la marine chinoise dans les eaux entourant Taïwan s’est elle aussi nettement accrue.
 
 Derrière ces chiffres, un changement de fond : avant 2022, la ligne médiane du détroit était une zone tampon tacitement admise par les deux parties ; ensuite, elle a pratiquement disparu.
 
@@ -170,7 +170,7 @@ Les éclats d’obus laissés dans ce granit, les forgerons de Kinmen en ont fai
 
 [^6]: Centre d’études électorales de l’Université nationale Chengchi (NCCU), « Évolution de l’identité taïwanaise ou chinoise des Taïwanais », https://esc.nccu.edu.tw/PageDoc/Detail?fid=7800&id=6960
 
-[^7]: Magazine _CommonWealth_ (天下雜誌, 2022), « Zhang Rong-feng, témoin de la crise du détroit de 1996 », https://www.cw.com.tw/article/5122255
+[^7]: Magazine _CommonWealth_ (天下雜誌, 2022), « Chang Jung-feng, témoin de la crise du détroit de 1996 », https://www.cw.com.tw/article/5122255
 
 [^8]: CNN (2022), "TSMC Chairman Mark Liu Interview," https://edition.cnn.com/videos/tv/2022/07/31/exp-731-taiwan-tech-mark-liu-tsmc.cnn
 

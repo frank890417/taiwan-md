@@ -49,9 +49,7 @@ sourceBodyHash: 'sha256:c8c39491cfe61765'
 translatedAt: '2026-12-02T19:02:34.936448+00:00'
 ---
 
-## Aperçu en 30 secondes :
-
-Le 28 novembre 2026, neuf types de mandats seront élus simultanément dans tout Taïwan, représentant environ 11 000 postes — c'est la neuvième élection des maires métropolitains depuis 1994. Parmi les 22 villes et comtés, 13 sont en passe de changer de dirigeants. Ce qui diffère des précédentes est le contexte : l'industrialisation de la guerre cognitive par l'IA du PCC, l'établissement précoce d'organismes de surveillance, et la possibilité que le référendum soit à nouveau lié aux élections générales. Cet article est un chapitre général sur les élections de 2026 — son positionnement historique, ses pressions structurelles et ses nouvelles variables institutionnelles, destiné à ceux qui voudront comprendre pourquoi cette année est un point clé pour la démocratie taïwanaise cinq ans plus tard.
+> **Aperçu en 30 secondes :** Le 28 novembre 2026, neuf types de mandats seront élus simultanément dans tout Taïwan, représentant environ 11 000 postes — c'est la neuvième élection des maires métropolitains depuis 1994. Parmi les 22 villes et comtés, 13 sont en passe de changer de dirigeants. Ce qui diffère des précédentes est le contexte : l'industrialisation de la guerre cognitive par l'IA du PCC, l'établissement précoce d'organismes de surveillance, et la possibilité que le référendum soit à nouveau lié aux élections générales. Cet article est un chapitre général sur les élections de 2026 — son positionnement historique, ses pressions structurelles et ses nouvelles variables institutionnelles, destiné à ceux qui voudront comprendre pourquoi cette année est un point clé pour la démocratie taïwanaise cinq ans plus tard.
 
 Le samedi matin à huit heures précises, le 28 novembre 2026[^25].
 
