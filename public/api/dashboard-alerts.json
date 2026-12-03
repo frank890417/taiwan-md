@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T18:51:10.805Z",
+  "lastUpdated": "2026-12-03T22:06:25.050Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 6,
+  "count": 8,
   "alerts": [
     {
       "id": "outbound-resend-dead",
@@ -23,7 +23,7 @@
     {
       "id": "cf-404-resolvable-2026-12-02",
       "severity": "yellow",
-      "message": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,660 > 3000/day",
+      "message": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,821 > 3000/day",
       "source": "reports/404-monitor/latest.json",
       "owner": "twmd-maintainer",
       "firstSeen": "2026-12-03"
@@ -31,18 +31,34 @@
     {
       "id": "memory-index-rows",
       "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 81 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "message": "MEMORY.md 索引 inline 83 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
       "source": "MEMORY.md",
       "owner": "twmd-distill-weekly",
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "routine-livestate-stale",
+      "id": "routine-silent-taiwanmd-routine-twmd-feedback-triage",
       "severity": "yellow",
-      "message": "routine-live-state.json dump 齡 92.7h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
-      "source": "routine-live-state.json",
-      "owner": "twmd-data-refresh",
-      "firstSeen": "2026-12-02"
+      "message": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-02T23:15 fire 後 22.8h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 07:07（台北），還有 1 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "taiwanmd-routine-twmd-feedback-triage",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "routine-silent-twmd-maintainer-daily",
+      "severity": "yellow",
+      "message": "routine twmd-maintainer-daily 沉默死亡：2026-12-03T00:45 fire 後 21.3h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 08:30（台北），還有 2 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "twmd-maintainer-daily",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "routine-silent-twmd-spore-harvest-am",
+      "severity": "yellow",
+      "message": "routine twmd-spore-harvest-am 沉默死亡：2026-12-02T22:45 fire 後 23.3h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 06:39（台北），還有 1 小時",
+      "source": "routine-live-state.json × git log",
+      "owner": "twmd-spore-harvest-am",
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "data-hub-stale",

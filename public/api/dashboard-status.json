@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T18:51:12.962Z",
+  "generated_at": "2026-12-03T22:06:27.402Z",
   "routines": {
-    "fetched_at": "2026-11-30T06:08:30+08:00",
-    "stale_hours": 92.7,
+    "fetched_at": "2026-12-04T06:03:06+08:00",
+    "stale_hours": 0.1,
     "items": [
       {
         "id": "twmd-feedback-triage",
@@ -669,8 +669,8 @@
         "cron": "30 5 * * *",
         "cadence_human": "每天 05:30",
         "enabled": true,
-        "status": "down",
-        "last_fire": "2026-11-30T05:39:19+08:00",
+        "status": "operational",
+        "last_fire": "2026-12-04T05:39:16+08:00",
         "grid14": [
           {
             "date": "2026-11-21",
@@ -726,7 +726,7 @@
           },
           {
             "date": "2026-12-04",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -1195,132 +1195,132 @@
     ]
   },
   "babel": {
-    "snapshot_ts": "2026-11-22T01:10:46+08:00",
-    "total_zh": 1193,
+    "snapshot_ts": "2026-12-04T00:45:26+08:00",
+    "total_zh": 1200,
     "langs": [
       {
         "lang": "en",
-        "fresh": 1189,
-        "stale": 4,
-        "missing": 0,
-        "coverage_pct": 100
-      },
-      {
-        "lang": "ja",
         "fresh": 1187,
-        "stale": 6,
-        "missing": 0,
-        "coverage_pct": 100
-      },
-      {
-        "lang": "ko",
-        "fresh": 1185,
-        "stale": 8,
-        "missing": 0,
-        "coverage_pct": 100
-      },
-      {
-        "lang": "es",
-        "fresh": 1185,
-        "stale": 8,
-        "missing": 0,
-        "coverage_pct": 100
-      },
-      {
-        "lang": "fr",
-        "fresh": 1184,
-        "stale": 9,
-        "missing": 0,
-        "coverage_pct": 100
-      },
-      {
-        "lang": "vi",
-        "fresh": 1179,
-        "stale": 13,
+        "stale": 12,
         "missing": 1,
         "coverage_pct": 99.9
       },
       {
-        "lang": "id",
+        "lang": "ja",
         "fresh": 1185,
-        "stale": 8,
-        "missing": 0,
-        "coverage_pct": 100
+        "stale": 12,
+        "missing": 3,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "ko",
+        "fresh": 1184,
+        "stale": 13,
+        "missing": 3,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "es",
+        "fresh": 1184,
+        "stale": 13,
+        "missing": 3,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "fr",
+        "fresh": 1186,
+        "stale": 11,
+        "missing": 3,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "vi",
+        "fresh": 1184,
+        "stale": 13,
+        "missing": 3,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "id",
+        "fresh": 1184,
+        "stale": 13,
+        "missing": 3,
+        "coverage_pct": 99.8
       },
       {
         "lang": "pt",
         "fresh": 1188,
-        "stale": 5,
-        "missing": 0,
-        "coverage_pct": 100
+        "stale": 9,
+        "missing": 3,
+        "coverage_pct": 99.8
       },
       {
         "lang": "hi",
-        "fresh": 1177,
-        "stale": 14,
-        "missing": 2,
+        "fresh": 1172,
+        "stale": 25,
+        "missing": 3,
         "coverage_pct": 99.8
       },
       {
         "lang": "ar",
-        "fresh": 1186,
-        "stale": 6,
-        "missing": 1,
-        "coverage_pct": 99.9
+        "fresh": 1187,
+        "stale": 10,
+        "missing": 3,
+        "coverage_pct": 99.8
       },
       {
         "lang": "ru",
-        "fresh": 1190,
-        "stale": 3,
-        "missing": 0,
-        "coverage_pct": 100
+        "fresh": 1191,
+        "stale": 6,
+        "missing": 3,
+        "coverage_pct": 99.8
       },
       {
         "lang": "de",
-        "fresh": 1162,
-        "stale": 31,
-        "missing": 0,
-        "coverage_pct": 100
+        "fresh": 1130,
+        "stale": 67,
+        "missing": 3,
+        "coverage_pct": 99.8
       }
     ],
-    "gap_total": 119,
+    "gap_total": 238,
     "gap_delta_vs_prev": 0,
     "fresh_delta_24h": 0,
     "nodes": [
       {
-        "name": "worker:haiku3",
-        "ok": 0,
-        "fail": 6,
-        "avg_s": null
-      },
-      {
         "name": "worker:haiku2",
         "ok": 0,
-        "fail": 5,
+        "fail": 2,
         "avg_s": null
       },
       {
         "name": "worker:haiku1",
         "ok": 0,
-        "fail": 6,
+        "fail": 1,
+        "avg_s": null
+      },
+      {
+        "name": "worker:haiku3",
+        "ok": 0,
+        "fail": 1,
         "avg_s": null
       },
       {
         "name": "worker:macm4max",
-        "ok": 1514,
-        "fail": 230,
-        "avg_s": 108.3
+        "ok": 437,
+        "fail": 124,
+        "avg_s": 134.9
       },
       {
         "name": "worker:nemo",
-        "ok": 831,
-        "fail": 245,
-        "avg_s": 147.5
+        "ok": 121,
+        "fail": 100,
+        "avg_s": 371.4
       },
       {
         "name": "worker:?",
         "ok": 0,
-        "fail": 20,
+        "fail": 23,
         "avg_s": null
       },
       {
@@ -1349,20 +1349,32 @@
     {
       "ts": "2026-12-03",
       "level": "yellow",
-      "text": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,660 > 3000/day",
+      "text": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,821 > 3000/day",
       "source": "reports/404-monitor/latest.json"
     },
     {
       "ts": "2026-12-03",
       "level": "yellow",
-      "text": "MEMORY.md 索引 inline 81 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "text": "MEMORY.md 索引 inline 83 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
       "source": "MEMORY.md"
     },
     {
-      "ts": "2026-12-02",
+      "ts": "2026-12-03",
       "level": "yellow",
-      "text": "routine-live-state.json dump 齡 92.7h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
-      "source": "routine-live-state.json"
+      "text": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-02T23:15 fire 後 22.8h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 07:07（台北），還有 1 小時",
+      "source": "routine-live-state.json × git log"
+    },
+    {
+      "ts": "2026-12-03",
+      "level": "yellow",
+      "text": "routine twmd-maintainer-daily 沉默死亡：2026-12-03T00:45 fire 後 21.3h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 08:30（台北），還有 2 小時",
+      "source": "routine-live-state.json × git log"
+    },
+    {
+      "ts": "2026-12-03",
+      "level": "yellow",
+      "text": "routine twmd-spore-harvest-am 沉默死亡：2026-12-02T22:45 fire 後 23.3h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-04 06:39（台北），還有 1 小時",
+      "source": "routine-live-state.json × git log"
     },
     {
       "ts": "2026-11-28",
@@ -1385,29 +1397,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-03T18:46:54Z",
-      "conclusion": "in_progress",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] rewrite: 〈金馬獎〉補上第 63 屆得獎結果，最佳劇情片是香港的《善男信女》"
+      "ts": "2026-12-03T21:40:18Z",
+      "conclusion": "success",
+      "title": "Deploy to Cloudflare: 🧬 [routine] twmd-routine-sync: 十九份 prompt 零漂移，直讀排程器確認 18 條排程跟 SSOT 一致"
     },
     {
-      "ts": "2026-12-03T18:42:59Z",
+      "ts": "2026-12-03T21:35:55Z",
       "conclusion": "cancelled",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 心跳認領〈金馬獎〉得獎段補寫，記下本班起點週用量"
+      "title": "Deploy to Cloudflare: Merge remote-tracking branch 'origin/main'"
     },
     {
-      "ts": "2026-12-03T18:40:13Z",
+      "ts": "2026-12-03T19:12:30Z",
       "conclusion": "success",
-      "title": "PR Content Review: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 心跳收官複核，補回漏掉的交接項與部署後讀數"
     },
     {
-      "ts": "2026-12-03T18:40:13Z",
+      "ts": "2026-12-03T19:02:56Z",
       "conclusion": "success",
-      "title": "Translation PR Check: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] heal: 〈金馬獎〉國別統計那一句跟著改成 2010 到 2026 年的十七屆"
     },
     {
-      "ts": "2026-12-03T18:40:13Z",
-      "conclusion": "failure",
-      "title": "PR Frontmatter Gate: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
+      "ts": "2026-12-03T18:56:36Z",
+      "conclusion": "cancelled",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 凌晨班心跳，金馬獎得獎段上線，交接把併成一行的待辦拆回來"
     }
   ]
 }

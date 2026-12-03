@@ -98,18 +98,18 @@ a human — that boundary is the design, not a limitation. The full contract is
 | ------------------------------ | ----- |
 | 📄 Total articles (zh-TW SSOT) | 1198  |
 | 🇹🇼 Chinese (zh-TW)             | 1198  |
-| 🇺🇸 English (en)                | 1199  |
-| 🇯🇵 日本語 (ja)                 | 1197  |
-| 🇰🇷 한국어 (ko)                 | 1197  |
-| 🇪🇸 Español (es)                | 1197  |
-| 🇫🇷 Français (fr)               | 1197  |
-| 🇻🇳 Tiếng Việt (vi)             | 1197  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1197  |
-| 🇵🇹 Português (pt)              | 1197  |
-| 🇮🇳 हिन्दी (hi)                 | 1197  |
-| 🇸🇦 العربية (ar)                | 1197  |
-| 🇷🇺 Русский (ru)                | 1197  |
-| 🌐 Deutsch (de)                | 1197  |
+| 🇺🇸 English (en)                | 1200  |
+| 🇯🇵 日本語 (ja)                 | 1200  |
+| 🇰🇷 한국어 (ko)                 | 1199  |
+| 🇪🇸 Español (es)                | 1200  |
+| 🇫🇷 Français (fr)               | 1200  |
+| 🇻🇳 Tiếng Việt (vi)             | 1200  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1199  |
+| 🇵🇹 Português (pt)              | 1200  |
+| 🇮🇳 हिन्दी (hi)                 | 1199  |
+| 🇸🇦 العربية (ar)                | 1200  |
+| 🇷🇺 Русский (ru)                | 1200  |
+| 🌐 Deutsch (de)                | 1199  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |

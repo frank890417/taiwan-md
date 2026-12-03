@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-04",
   "generator": "scripts/tools/article-census.py",
-  "head": "0508a3a15",
+  "head": "ca00a0982",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1198,
   "thresholds": {
@@ -20,7 +20,7 @@
   },
   "health_profile": "file:scripts/tools/.health-sweep.json",
   "git_available": true,
-  "curation_dates_available": false,
+  "curation_dates_available": true,
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
@@ -38,7 +38,7 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 0, "C": 885, "D": 243 },
+  "tier_counts": { "A": 5, "B": 4, "C": 885, "D": 243 },
   "curation_counts": { "none": 141, "incubating": 1054, "verified": 3 },
   "curation_reason_counts": { "none": 374, "unverified": 568, "thin": 112 },
   "cover_counts": { "local": 313, "none": 885 },
@@ -130,7 +130,7 @@
         "p75": 4625,
         "p90": 6046,
         "n": 1054,
-        "mean": 3534.1
+        "mean": 3534.2
       },
       "fn_defs": {
         "p5": 0,
@@ -228,7 +228,52 @@
         "fn": 8
       }
     ],
-    "B": [],
+    "B": [
+      {
+        "path": "knowledge/Art/金馬獎.md",
+        "title": "金馬獎：從只收國語片到不問國籍，自家電影常輸也不把門關上",
+        "category": "Art",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-04；腳註 100、字數 6362",
+        "cover": "local",
+        "cjk": 6362,
+        "fn": 100
+      },
+      {
+        "path": "knowledge/Art/馬祖國際藝術島.md",
+        "title": "馬祖國際藝術島：一座沒有展館的美術館，把整座列島借來當展場",
+        "category": "Art",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 48、字數 7798",
+        "cover": "local",
+        "cjk": 7798,
+        "fn": 48
+      },
+      {
+        "path": "knowledge/Nature/台灣黑熊.md",
+        "title": "台灣黑熊",
+        "category": "Nature",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-08-23 之後走過 FACTCHECK 2026-09-21；腳註 11、字數 5413",
+        "cover": "local",
+        "cjk": 5413,
+        "fn": 11
+      },
+      {
+        "path": "knowledge/People/楊維哲.md",
+        "title": "楊維哲：數學教授先把台語課開出來，爭論才跟上來",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-11-10；腳註 37、字數 5989",
+        "cover": "local",
+        "cjk": 5989,
+        "fn": 37
+      }
+    ],
     "D": [
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -3017,8 +3062,8 @@
     "knowledge/People/唐新民.md",
     "knowledge/Politics/九合一選舉是什麼.md",
     "knowledge/Society/太陽花學運.md",
-    "knowledge/Politics/村里長制度.md",
     "knowledge/People/徐巧芯.md",
+    "knowledge/Politics/村里長制度.md",
     "knowledge/People/施明德.md",
     "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
     "knowledge/People/傅崐萁.md",

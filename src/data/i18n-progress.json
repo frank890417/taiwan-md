@@ -1,66 +1,50 @@
 {
-  "total_zh": 14367,
-  "total_en": 1199,
+  "total_zh": 14396,
+  "total_en": 1200,
   "coverage_en": 8.3,
   "categories": {
-    "ja": {
-      "zh": 1197,
-      "en": 0
-    },
-    "ko": {
-      "zh": 1197,
-      "en": 0
-    },
-    "id": {
-      "zh": 1197,
+    "vi": {
+      "zh": 1200,
       "en": 0
     },
     "hi": {
-      "zh": 1197,
+      "zh": 1199,
       "en": 0
     },
-    "de": {
-      "zh": 1197,
-      "en": 0
-    },
-    "pt": {
-      "zh": 1197,
-      "en": 0
-    },
-    "People": {
-      "zh": 302,
-      "en": 302
-    },
-    "es": {
-      "zh": 1197,
+    "id": {
+      "zh": 1199,
       "en": 0
     },
     "fr": {
-      "zh": 1197,
+      "zh": 1200,
       "en": 0
-    },
-    "Nature": {
-      "zh": 41,
-      "en": 41
     },
     "ru": {
-      "zh": 1197,
+      "zh": 1200,
       "en": 0
-    },
-    "Culture": {
-      "zh": 118,
-      "en": 118
-    },
-    "vi": {
-      "zh": 1197,
-      "en": 0
-    },
-    "History": {
-      "zh": 94,
-      "en": 94
     },
     "ar": {
-      "zh": 1197,
+      "zh": 1200,
+      "en": 0
+    },
+    "ja": {
+      "zh": 1200,
+      "en": 0
+    },
+    "pt": {
+      "zh": 1200,
+      "en": 0
+    },
+    "de": {
+      "zh": 1199,
+      "en": 0
+    },
+    "Geography": {
+      "zh": 85,
+      "en": 85
+    },
+    "ko": {
+      "zh": 1199,
       "en": 0
     },
     "Technology": {
@@ -71,37 +55,53 @@
       "zh": 91,
       "en": 91
     },
+    "es": {
+      "zh": 1200,
+      "en": 0
+    },
     "Society": {
       "zh": 129,
       "en": 129
     },
-    "Economy": {
-      "zh": 89,
-      "en": 89
-    },
-    "Politics": {
-      "zh": 22,
-      "en": 21
+    "Culture": {
+      "zh": 118,
+      "en": 118
     },
     "Music": {
       "zh": 37,
       "en": 37
     },
-    "Lifestyle": {
-      "zh": 60,
-      "en": 60
+    "People": {
+      "zh": 302,
+      "en": 302
     },
     "Art": {
       "zh": 52,
       "en": 52
     },
+    "Lifestyle": {
+      "zh": 60,
+      "en": 60
+    },
+    "Economy": {
+      "zh": 89,
+      "en": 89
+    },
+    "History": {
+      "zh": 94,
+      "en": 94
+    },
+    "Politics": {
+      "zh": 22,
+      "en": 22
+    },
+    "Nature": {
+      "zh": 41,
+      "en": 41
+    },
     "About": {
       "zh": 9,
       "en": 9
-    },
-    "Geography": {
-      "zh": 85,
-      "en": 85
     },
     "resources": {
       "zh": 2,

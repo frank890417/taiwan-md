@@ -1,66 +1,66 @@
 {
   "date": "2026-12-02",
-  "total_404": 12972,
+  "total_404": 12890,
   "truncated": true,
   "families": {
     "unknown": {
-      "count": 4049,
-      "bot": 3241,
-      "browser": 807,
+      "count": 3805,
+      "bot": 2960,
+      "browser": 844,
       "empty": 1
     },
     "probe-wellknown": {
-      "count": 79,
-      "bot": 12,
-      "browser": 67,
+      "count": 75,
+      "bot": 13,
+      "browser": 62,
       "empty": 0
     },
     "stale-asset": {
-      "count": 156,
-      "bot": 73,
-      "browser": 83,
-      "empty": 0
-    },
-    "duplicated-lang-prefix": {
-      "count": 4496,
-      "bot": 4432,
-      "browser": 64,
-      "empty": 0
-    },
-    "slug-variant": {
-      "count": 152,
-      "bot": 122,
-      "browser": 30,
+      "count": 147,
+      "bot": 75,
+      "browser": 72,
       "empty": 0
     },
     "missing-asset": {
-      "count": 63,
-      "bot": 16,
-      "browser": 47,
+      "count": 73,
+      "bot": 17,
+      "browser": 56,
+      "empty": 0
+    },
+    "duplicated-lang-prefix": {
+      "count": 4667,
+      "bot": 4614,
+      "browser": 53,
       "empty": 0
     },
     "scanner": {
       "count": 3845,
-      "bot": 2769,
-      "browser": 1076,
+      "bot": 2768,
+      "browser": 1077,
       "empty": 0
     },
     "md-extension": {
-      "count": 112,
-      "bot": 82,
-      "browser": 30,
+      "count": 117,
+      "bot": 84,
+      "browser": 33,
+      "empty": 0
+    },
+    "slug-variant": {
+      "count": 144,
+      "bot": 105,
+      "browser": 39,
       "empty": 0
     },
     "renamed-or-truncated": {
-      "count": 12,
-      "bot": 5,
-      "browser": 7,
+      "count": 10,
+      "bot": 4,
+      "browser": 6,
       "empty": 0
     },
     "bad-encoding": {
-      "count": 7,
+      "count": 6,
       "bot": 1,
-      "browser": 6,
+      "browser": 5,
       "empty": 0
     },
     "phantom": {
@@ -94,14 +94,14 @@
     },
     {
       "path": "/_astro/EmbedPopover.astro_astro_type_script_index_0_lang.BtyMODni.js",
-      "hits": 32,
+      "hits": 33,
       "family": "stale-asset",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
       "suggest": null
     },
     {
       "path": "/_astro/Layout.uG57LvRq.css",
-      "hits": 19,
+      "hits": 20,
       "family": "stale-asset",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
       "suggest": null
@@ -114,6 +114,20 @@
       "suggest": null
     },
     {
+      "path": "/.env",
+      "hits": 15,
+      "family": "scanner",
+      "ua": "Mozilla/5.0",
+      "suggest": null
+    },
+    {
+      "path": "/feed",
+      "hits": 14,
+      "family": "unknown",
+      "ua": "fbai-signals/1.0",
+      "suggest": null
+    },
+    {
       "path": "/meta.json",
       "hits": 13,
       "family": "unknown",
@@ -121,52 +135,24 @@
       "suggest": null
     },
     {
-      "path": "/_astro/Layout.oJQPFJNL.css",
-      "hits": 13,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) GSA/448.4.1021463781 Mobile/15E148 Safari/604.1",
-      "suggest": null
-    },
-    {
-      "path": "/.env",
-      "hits": 13,
-      "family": "scanner",
-      "ua": "Mozilla/5.0",
-      "suggest": null
-    },
-    {
-      "path": "/frfr/people/lung-ying-tai",
-      "hits": 12,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/fr/people/lung-ying-tai"
-    },
-    {
-      "path": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%B5%B7%E9%97%9C%E5%A0%B1%E9%97%9C%E5%88%B6%E5%BA%A6%E8%88%87ezway",
+      "path": "/Alvin9999/https/fanfan1.net/daohang/",
       "hits": 11,
       "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
-      "path": "/technology/nvidia%E5%9C%A8%E5%8F%B0%E7%81%A3",
+      "path": "/assets/index/kuailian/image/favicon.ico",
       "hits": 11,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0",
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
-      "path": "/arar/technology/taiwan-ai-academy",
+      "path": "/assets/images/logo-cn-vpnweb.png",
       "hits": 11,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
-      "suggest": "/ar/technology/taiwan-ai-academy"
-    },
-    {
-      "path": "/ja/society/taiwan-pigeon-racing/null",
-      "hits": 11,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
@@ -177,11 +163,11 @@
       "suggest": null
     },
     {
-      "path": "/ansible/.env",
+      "path": "/frfr/people/lung-ying-tai",
       "hits": 11,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/fr/people/lung-ying-tai"
     },
     {
       "path": "/database/.env",
@@ -191,31 +177,24 @@
       "suggest": null
     },
     {
-      "path": "/feed",
+      "path": "/ansible/.env",
       "hits": 11,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+      "family": "scanner",
+      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/ja/people/frank-huang-psmc/null",
+      "path": "/arar/technology/taiwan-ai-academy",
       "hits": 10,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": null
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
+      "suggest": "/ar/technology/taiwan-ai-academy"
     },
     {
-      "path": "/ja/people/hong-chih-kuo-taiwanese-left-handed-pitcher/null",
+      "path": "/imgs/logox.png",
       "hits": 10,
       "family": "unknown",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": null
-    },
-    {
-      "path": "/ru/people/jj-lin-singaporean-mandopop-king/null",
-      "hits": 10,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-externalagent/1.",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
@@ -226,6 +205,62 @@
       "suggest": "/fr/food/taiwan-tea-eggs"
     },
     {
+      "path": "/themes/custom/ahaspeed/favicon.ico",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
+      "path": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%B5%B7%E9%97%9C%E5%A0%B1%E9%97%9C%E5%88%B6%E5%BA%A6%E8%88%87ezway",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0",
+      "suggest": null
+    },
+    {
+      "path": "/favicon.ico.png",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
+      "path": "/img/logo_512.png",
+      "hits": 10,
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
+      "path": "/ar/people/chien-chien-eating/null",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": null
+    },
+    {
+      "path": "/ru/people/jj-lin-singaporean-mandopop-king/null",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-externalagent/1.",
+      "suggest": null
+    },
+    {
+      "path": "/ja/people/frank-huang-psmc/null",
+      "hits": 10,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
+      "suggest": null
+    },
+    {
+      "path": "/images/favicon-196x196.png",
+      "hits": 10,
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
       "path": "/de/food/international-brand-localization-taiwan/null",
       "hits": 10,
       "family": "unknown",
@@ -233,24 +268,17 @@
       "suggest": null
     },
     {
-      "path": "/arar/people/han-kuo-yu",
+      "path": "/details/images/favicon.ico",
       "hits": 10,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
-      "suggest": "/ar/people/han-kuo-yu"
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
     },
     {
-      "path": "/en/people/%E9%9F%8B%E5%AE%97%E6%88%90",
+      "path": "/technology/nvidia%E5%9C%A8%E5%8F%B0%E7%81%A3",
       "hits": 10,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/en/people/wei-tsung-cheng-comic-artist"
-    },
-    {
-      "path": "/_astro/FeedbackWidget.D3P2fgyZ.css",
-      "hits": 10,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0",
       "suggest": null
     },
     {
@@ -261,24 +289,17 @@
       "suggest": null
     },
     {
-      "path": "/Alvin9999/https/fanfan1.net/daohang/",
-      "hits": 9,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/assets/index/kuailian/image/favicon.ico",
-      "hits": 9,
-      "family": "missing-asset",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
       "path": "/laravel.log.copy.orig.bak",
       "hits": 9,
       "family": "scanner",
       "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/theme/Bob-Theme-Argon/favicon.ico",
+      "hits": 9,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
@@ -289,6 +310,13 @@
       "suggest": null
     },
     {
+      "path": "/static/icon/bjch.png",
+      "hits": 9,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
       "path": "/api/dashboard-analytics-history.json",
       "hits": 9,
       "family": "unknown",
@@ -296,17 +324,10 @@
       "suggest": null
     },
     {
-      "path": "/assets/images/logo-cn-vpnweb.png",
+      "path": "/officialsite",
       "hits": 9,
-      "family": "missing-asset",
+      "family": "unknown",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/live/.env",
-      "hits": 9,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
@@ -317,31 +338,31 @@
       "suggest": null
     },
     {
-      "path": "/_astro/article.Cojc4Dfx.css",
+      "path": "/live/.env",
       "hits": 9,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
-      "suggest": null
-    },
-    {
-      "path": "/.git/config",
-      "hits": 9,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/mailer/laravel/phpinfo.php",
-      "hits": 8,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/details/images/favicon.ico",
-      "hits": 8,
+      "path": "/rss",
+      "hits": 9,
       "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7062.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/_astro/FeedbackWidget.D3P2fgyZ.css",
+      "hits": 9,
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+      "suggest": null
+    },
+    {
+      "path": "/.env.local",
+      "hits": 9,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
@@ -352,49 +373,21 @@
       "suggest": null
     },
     {
-      "path": "/themes/custom/ahaspeed/favicon.ico",
-      "hits": 8,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/docker/examples/compose/.env",
-      "hits": 8,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/secrets/config.bak",
-      "hits": 8,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/images/favicon-196x196.png",
-      "hits": 8,
-      "family": "missing-asset",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/vendor/github.com/gobuffalo/envy/.env",
-      "hits": 8,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/favicon.ico.png",
-      "hits": 8,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
       "path": "/mailer/dashboard/phpinfo.php",
+      "hits": 8,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/www-data/.env",
+      "hits": 8,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/engine/.env",
       "hits": 8,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -408,28 +401,42 @@
       "suggest": null
     },
     {
-      "path": "/img/logo_512.png",
-      "hits": 8,
-      "family": "missing-asset",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/imgs/logox.png",
-      "hits": 8,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/engine/.env",
+      "path": "/docker/examples/compose/.env",
       "hits": 8,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/www-data/.env",
+      "path": "/mailer/laravel/phpinfo.php",
+      "hits": 8,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/manyvoices",
+      "hits": 8,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
+      "path": "/vendor/github.com/gobuffalo/envy/.env",
+      "hits": 8,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/manyvoices/zh",
+      "hits": 8,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "suggest": null
+    },
+    {
+      "path": "/api/secrets/config.bak",
       "hits": 8,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -450,10 +457,17 @@
       "suggest": null
     },
     {
-      "path": "/.env.local",
+      "path": "/_astro/article.Cojc4Dfx.css",
+      "hits": 8,
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "suggest": null
+    },
+    {
+      "path": "/.git/config",
       "hits": 8,
       "family": "scanner",
-      "ua": "curl/8.7.1",
+      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -471,16 +485,16 @@
       "suggest": null
     },
     {
-      "path": "/theme/Bob-Theme-Argon/favicon.ico",
+      "path": "/deck/",
       "hits": 7,
       "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
-      "path": "/officialsite",
+      "path": "/assets/fire_admin/images/logo.png",
       "hits": 7,
-      "family": "unknown",
+      "family": "scanner",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
@@ -492,21 +506,14 @@
       "suggest": null
     },
     {
-      "path": "/static/icon/bjch.png",
+      "path": "/aws/.env",
       "hits": 7,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "family": "scanner",
+      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/deck/",
-      "hits": 7,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/prod/.env",
+      "path": "/docker/.env",
       "hits": 7,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -520,7 +527,7 @@
       "suggest": null
     },
     {
-      "path": "/aws/.env",
+      "path": "/prod/.env",
       "hits": 7,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -548,21 +555,14 @@
       "suggest": null
     },
     {
-      "path": "/node/.env",
-      "hits": 7,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/docker/.env",
-      "hits": 7,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/tools/.env",
+      "hits": 7,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/node/.env",
       "hits": 7,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -573,20 +573,6 @@
       "hits": 7,
       "family": "scanner",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/rss",
-      "hits": 7,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7062.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/wp-login.php",
-      "hits": 7,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.1; Trident/5.0)",
       "suggest": null
     },
     {
@@ -604,35 +590,42 @@
       "suggest": null
     },
     {
-      "path": "/politics/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89%E5%88%B6%E5%BA%A6",
-      "hits": 7,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/public/aws_credentials.php",
+      "path": "/private/aws_credentials.json",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/.backup/mysql.sql",
+      "path": "/developer/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/front-end/.env",
+      "path": "/mailer/info.php",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/profile/.env",
+      "path": "/rust-backend/dao/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/themes/.env.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/shop/.env.staging",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -646,56 +639,63 @@
       "suggest": null
     },
     {
-      "path": "/cache/error.log",
+      "path": "/mailer.xml.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/clientes/laravel/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/downloads/.vscode/sftp.json",
       "hits": 6,
       "family": "unknown",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/env/settings.bak",
+      "path": "/api/admin.sql",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/admin/config/config.bak",
+      "path": "/config/json/log.bak",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/srv/www/.env",
+      "path": "/ubuntu/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/admin/.ssh/authorized_keys",
+      "path": "/login/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/db/login.bak",
+      "path": "/data/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/static/default.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/react_app/.env.production",
+      "path": "/backups.sql",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -709,7 +709,28 @@
       "suggest": null
     },
     {
+      "path": "/config/static/default.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/home/.aws/credentials",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/Archipel/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/srv/www/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -723,13 +744,6 @@
       "suggest": null
     },
     {
-      "path": "/deploy/.env.dev",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/babel.config.ts.bak",
       "hits": 6,
       "family": "scanner",
@@ -737,14 +751,14 @@
       "suggest": null
     },
     {
-      "path": "/back/.env/app/.env",
+      "path": "/config/env/settings.bak",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/wp-content/backups/database.sql",
+      "path": "/profile/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -772,6 +786,20 @@
       "suggest": null
     },
     {
+      "path": "/front-end/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/admin/.ssh/authorized_keys",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/windows/tests/9.3.x/.env",
       "hits": 6,
       "family": "scanner",
@@ -779,49 +807,14 @@
       "suggest": null
     },
     {
-      "path": "/config/php/secret.bak",
+      "path": "/back/.env/app/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/api/admin.sql",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/home/.aws/credentials",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/env/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/flask_app/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/keys/db.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/ubuntu/.env",
+      "path": "/storage/.git/config",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -835,154 +828,7 @@
       "suggest": null
     },
     {
-      "path": "/backup_1.sqlite",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/developer/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/etc/project/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/urlmem-app/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/nuxt.config.js.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/core/config/users.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/manyvoices",
-      "hits": 6,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/config/test.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/sendinblue.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/database.yml.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/tests/default_settings/v13.0/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/secrets/debug.log",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/public/debug.log",
-      "hits": 6,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/log/debug.log",
-      "hits": 6,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/backups.sql",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/downloads/.vscode/sftp.json",
-      "hits": 6,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/config/log.sql",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/kube/configmap.yml.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/json/log.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/usr/.git/config",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/backend/.env.staging",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/node/backend/.git/config",
+      "path": "/public/aws_credentials.php",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -996,7 +842,161 @@
       "suggest": null
     },
     {
-      "path": "/private/aws_credentials.json",
+      "path": "/api/admin/v3/.git/config",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/admin/config/config.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/db/login.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/cache/error.log",
+      "hits": 6,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/wp-content/backups/database.sql",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/sendinblue.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/srv6_controller/controller/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/flask_app/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/deploy/.env.dev",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/api/keys/db.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/php/secret.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/urlmem-app/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/backup_1.sqlite",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/core/config/users.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/node/backend/.git/config",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/etc/project/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/database.yml.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/front-empathy/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/tests/default_settings/v13.0/.env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/api/public/debug.log",
+      "hits": 6,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/backend/.env.staging",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/test.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/api/config/log.sql",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1010,21 +1010,28 @@
       "suggest": null
     },
     {
-      "path": "/login/.env",
+      "path": "/api/secrets/debug.log",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/data/.env",
+      "path": "/log/debug.log",
+      "hits": 6,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/env/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/api/admin/v3/.git/config",
+      "path": "/page-editor/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1038,20 +1045,6 @@
       "suggest": null
     },
     {
-      "path": "/routes/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/db/main.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/admin/public/debug.log",
       "hits": 6,
       "family": "scanner",
@@ -1059,21 +1052,21 @@
       "suggest": null
     },
     {
-      "path": "/clientes/laravel/.env",
+      "path": "/routes/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/manyvoices/zh",
+      "path": "/webpack.config.ts.bak",
       "hits": 6,
-      "family": "unknown",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+      "family": "scanner",
+      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/webpack.config.ts.bak",
+      "path": "/usr/.git/config",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1087,10 +1080,31 @@
       "suggest": null
     },
     {
-      "path": "/themes/.env.bak",
+      "path": "/kube/configmap.yml.bak",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/db/main.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/crm/.env.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/actuator/env",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "Mozilla/5.0",
       "suggest": null
     },
     {
@@ -1098,13 +1112,6 @@
       "hits": 6,
       "family": "unknown",
       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Safari",
-      "suggest": null
-    },
-    {
-      "path": "/front-empathy/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
       "suggest": null
     },
     {
@@ -1122,84 +1129,7 @@
       "suggest": null
     },
     {
-      "path": "/mailer.xml.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/actuator/env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "Mozilla/5.0",
-      "suggest": null
-    },
-    {
-      "path": "/storage/.git/config",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/shop/.env.staging",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/src/__tests__/__fixtures__/typeScriptProject/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/upload/database.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/page-editor/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/crm/.env.bak",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/rust-backend/dao/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/public/.git/config",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/users/.env",
-      "hits": 6,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/mailer/info.php",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1213,7 +1143,7 @@
       "suggest": null
     },
     {
-      "path": "/srv6_controller/controller/.env",
+      "path": "/users/.env",
       "hits": 6,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1227,6 +1157,41 @@
       "suggest": null
     },
     {
+      "path": "/.backup/mysql.sql",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/react_app/.env.production",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/upload/database.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/public/.git/config",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/nuxt.config.js.bak",
+      "hits": 6,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/client/.env",
       "hits": 6,
       "family": "scanner",
@@ -1234,10 +1199,10 @@
       "suggest": null
     },
     {
-      "path": "/.well-known/assetlinks.json",
+      "path": "/politics/%E5%8F%B0%E7%81%A3%E9%81%B8%E8%88%89%E5%88%B6%E5%BA%A6",
       "hits": 6,
-      "family": "probe-wellknown",
-      "ua": "GoogleAssociationService",
+      "family": "unknown",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
       "suggest": null
     },
     {
@@ -1245,13 +1210,6 @@
       "hits": 6,
       "family": "unknown",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/assets/fire_admin/images/logo.png",
-      "hits": 5,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
       "suggest": null
     },
     {
@@ -1297,6 +1255,13 @@
       "suggest": null
     },
     {
+      "path": "/tmp/.env",
+      "hits": 5,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
       "path": "/.env.prod",
       "hits": 5,
       "family": "scanner",
@@ -1311,13 +1276,6 @@
       "suggest": null
     },
     {
-      "path": "/temp/.env",
-      "hits": 5,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
       "path": "/jenkins/.env",
       "hits": 5,
       "family": "scanner",
@@ -1325,7 +1283,7 @@
       "suggest": null
     },
     {
-      "path": "/drupal/.env",
+      "path": "/temp/.env",
       "hits": 5,
       "family": "scanner",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -1346,17 +1304,24 @@
       "suggest": null
     },
     {
-      "path": "/private/.env",
+      "path": "/drupal/.env",
       "hits": 5,
       "family": "scanner",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
-      "path": "/sitemaps/.env",
+      "path": "/.well-known/security.txt",
+      "hits": 5,
+      "family": "probe-wellknown",
+      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+      "suggest": null
+    },
+    {
+      "path": "/private/.env",
       "hits": 5,
       "family": "scanner",
-      "ua": "curl/8.7.1",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -1367,7 +1332,21 @@
       "suggest": null
     },
     {
+      "path": "/sitemaps/.env",
+      "hits": 5,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/buildkite/.env",
+      "hits": 5,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/wp-login.php",
       "hits": 5,
       "family": "scanner",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -1381,13 +1360,6 @@
       "suggest": null
     },
     {
-      "path": "/contact",
-      "hits": 5,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
       "path": "/.env.backup",
       "hits": 5,
       "family": "scanner",
@@ -1395,7 +1367,21 @@
       "suggest": null
     },
     {
-      "path": "/download/.env",
+      "path": "/.env.production",
+      "hits": 5,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/history/taiwans-indigenous-peoples-history-and-naming-movement",
+      "hits": 5,
+      "family": "unknown",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": null
+    },
+    {
+      "path": "/smtp.inc.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1409,28 +1395,7 @@
       "suggest": null
     },
     {
-      "path": "/wp-config.bak1",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/old/readme.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/node_modules/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/settings.bak",
+      "path": "/api/config/default.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1444,27 +1409,6 @@
       "suggest": null
     },
     {
-      "path": "/.gitlab-ci/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/config/default.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/marketing/.env.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/app/api/.env",
       "hits": 4,
       "family": "scanner",
@@ -1472,28 +1416,21 @@
       "suggest": null
     },
     {
-      "path": "/site-library/.env",
+      "path": "/download/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/data/env.bak",
+      "path": "/config/settings.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/app/.env.local",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/backups/database.sql",
+      "path": "/node_modules/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1507,49 +1444,35 @@
       "suggest": null
     },
     {
-      "path": "/config/backup/login.bak",
+      "path": "/sample/.git/config",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/test/bdd/fixtures/did-rest/.env",
+      "path": "/mailer/services/phpinfo.php",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/mailer/.env.dev",
+      "path": "/.gitlab-ci/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/testing/config.env",
+      "path": "/wp-config.bak1",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/sql/index.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/admin/public/wp-config.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/deploy/aws_credentials",
+      "path": "/config/data/env.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1563,55 +1486,6 @@
       "suggest": null
     },
     {
-      "path": "/core/config/main.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/frontend/vue/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/website/.env.staging",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/database.json.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/config/database.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/admin/backup/wp-config.sql",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/user/v2/.git/config",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/api/keys/settings.sql",
       "hits": 4,
       "family": "scanner",
@@ -1619,70 +1493,14 @@
       "suggest": null
     },
     {
-      "path": "/marketing/.env.local",
+      "path": "/app/.env.local",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/secrets/aws.json",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/nodeapi/config.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/json/main.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/docs/.vscode/sftp.json",
-      "hits": 4,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/app/Config/aws_credentials.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/dump.sql.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/logs/error/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/database/secrets/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/adm/config.env",
+      "path": "/mailer/.env.dev",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1696,21 +1514,133 @@
       "suggest": null
     },
     {
-      "path": "/media/uploads/.git/config",
+      "path": "/testing/config.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/laravel.log.original.bak",
+      "path": "/config/old/readme.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/account/.git/config",
+      "path": "/admin/public/wp-config.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/sql/index.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/dump.sql.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/core/config/main.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/website/.env.staging",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/backups/database.sql",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/database.json.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/static/settings.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/marketing/.env.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/leafer-app/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/config/database.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/backup/login.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/playground/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/json/main.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/admin/backup/wp-config.sql",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/app/Config/aws_credentials.php",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/logs/error/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1724,42 +1654,42 @@
       "suggest": null
     },
     {
-      "path": "/config/json/default.bak",
+      "path": "/admin/backup/log.sql",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/core/static/config.bak",
+      "path": "/frontend/vue/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/parcel.config.js.bak",
+      "path": "/adm/config.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/test/bdd/fixtures/sidetree-mock/.env",
+      "path": "/test/bdd/fixtures/adapter-rest/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/src/api/config.js",
+      "path": "/account/.git/config",
       "hits": 4,
-      "family": "unknown",
+      "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/apps/client/.env",
+      "path": "/media/uploads/.git/config",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1773,56 +1703,28 @@
       "suggest": null
     },
     {
-      "path": "/services/.git/config",
+      "path": "/database/secrets/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/json/settings.bak",
+      "path": "/secrets/aws.json",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/android_app/.env",
+      "path": "/src/api/config.js",
       "hits": 4,
-      "family": "scanner",
+      "family": "unknown",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/next.config.ts.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/admin/v4/.git/config",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/backup.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/Library/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/unity/.env",
+      "path": "/parcel.config.js.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1836,70 +1738,7 @@
       "suggest": null
     },
     {
-      "path": "/admins/.env.local",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/.ssh/authorized_keys",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api/keys/database.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/class.api.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/xpw.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/bot/.env.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/backup/index.sql",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/resources/lang/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/.vscode/sftp.json.save",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/config/config/test.bak",
+      "path": "/.vscode/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -1913,112 +1752,21 @@
       "suggest": null
     },
     {
-      "path": "/main.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/test/fixtures/app_types/node/.env",
+      "path": "/android_app/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/nginx-server/.env",
+      "path": "/laravel.log.original.bak",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/config/aws_credentials.json",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/product/.env.dev",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/platform/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/marijuana.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/Simple_server/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/.vscode/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/configuration.bak",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/dev-api/actuator/env",
-      "hits": 4,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/api3/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/marketing/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/scripts/aws.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/mail/config.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/babel-plugin-dotenv/test/fixtures/as-alias/.env",
+      "path": "/api/admin/v4/.git/config",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -2032,6 +1780,27 @@
       "suggest": null
     },
     {
+      "path": "/config/json/default.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/test/bdd/fixtures/sidetree-mock/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/next.config.ts.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/wp-content/backup/dbdump.sql",
       "hits": 4,
       "family": "scanner",
@@ -2039,21 +1808,231 @@
       "suggest": null
     },
     {
-      "path": "/smtp.inc.bak",
+      "path": "/Library/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/old/.git/config",
+      "path": "/apps/client/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/test/config.env",
+      "path": "/.ssh/authorized_keys",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/production/config.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/.vscode/sftp.json.save",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/bot/.env.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/php/settings.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/tests/.env.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/docs/.vscode/sftp.json",
+      "hits": 4,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/api/keys/database.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/aws_credentials.json",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/admins/.env.local",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/backup.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/admin/config/login.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/backup/index.sql",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/config/test.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/test/fixtures/app_types/node/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/unity/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/marijuana.php",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/main.php",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/themes/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/postgres_dump.sql",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/config/test/test.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/dev-api/actuator/env",
+      "hits": 4,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/Simple_server/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/conf/config.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/testing/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/wp-backup.sql",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/class.api.php",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/api3/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/services/.git/config",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/api/shared/config/config.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/blogs/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -2074,6 +2053,41 @@
       "suggest": null
     },
     {
+      "path": "/services/laravel.log",
+      "hits": 4,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/platform/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/xpw.php",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/wp-config-sample.php.bak",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/deploy/aws_credentials",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/profile/.vscode/sftp.json",
       "hits": 4,
       "family": "unknown",
@@ -2081,35 +2095,21 @@
       "suggest": null
     },
     {
-      "path": "/api/keys/info.php",
+      "path": "/protected/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/api/shared/config/config.env",
+      "path": "/ruby_app/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/docker-elk/.env",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/.aws/credentials.alpha",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/conf/config.env",
+      "path": "/finalVersion/lcomernbootcamp/projbackend/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
@@ -2123,6 +2123,20 @@
       "suggest": null
     },
     {
+      "path": "/api2/.env",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/marketing/.env.local",
+      "hits": 4,
+      "family": "scanner",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
       "path": "/stage/.env.local",
       "hits": 4,
       "family": "scanner",
@@ -2130,38 +2144,24 @@
       "suggest": null
     },
     {
-      "path": "/core/debug.log",
-      "hits": 4,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/finalVersion/lcomernbootcamp/projbackend/.env",
+      "path": "/product/.env.dev",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/hidden/.aws/credentials",
+      "path": "/django/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
       "suggest": null
     },
     {
-      "path": "/product/.env.bak",
+      "path": "/outputs/.env",
       "hits": 4,
       "family": "scanner",
       "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
-      "path": "/install.php",
-      "hits": 4,
-      "family": "scanner",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -2172,7 +2172,7 @@
       "suggest": null
     },
     {
-      "path": "/services/laravel.log",
+      "path": "/core/debug.log",
       "hits": 4,
       "family": "unknown",
       "ua": "curl/8.7.1",
@@ -2186,13 +2186,6 @@
       "suggest": null
     },
     {
-      "path": "/nacos/actuator/env",
-      "hits": 4,
-      "family": "unknown",
-      "ua": "curl/8.7.1",
-      "suggest": null
-    },
-    {
       "path": "/pt/economy/taiwan-startup-ecosystem-overview/AAMA%E5%8F%B0%E5%8C%97%E6%90%96%E7%B1%83%E8%A8%88%E7%95%AB.md",
       "hits": 4,
       "family": "md-extension",
@@ -2200,7 +2193,7 @@
       "suggest": null
     },
     {
-      "path": "/var/log/error.log",
+      "path": "/nacos/actuator/env",
       "hits": 4,
       "family": "unknown",
       "ua": "curl/8.7.1",
@@ -2208,6 +2201,13 @@
     },
     {
       "path": "/projeto/laravel.log",
+      "hits": 4,
+      "family": "unknown",
+      "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/var/log/error.log",
       "hits": 4,
       "family": "unknown",
       "ua": "curl/8.7.1",
@@ -2242,13 +2242,6 @@
       "suggest": null
     },
     {
-      "path": "/.well-known/security.txt",
-      "hits": 4,
-      "family": "probe-wellknown",
-      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
-      "suggest": null
-    },
-    {
       "path": "/_astro/Layout.C-qNyWSH.css",
       "hits": 4,
       "family": "stale-asset",
@@ -2263,18 +2256,11 @@
       "suggest": null
     },
     {
-      "path": "/food/%E9%BA%BB%E8%B1%86%E6%96%87%E6%97%A6",
+      "path": "/lifestyle/vida-nocturna-y-cultura-ktv",
       "hits": 4,
       "family": "unknown",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
       "suggest": null
-    },
-    {
-      "path": "/frfr/geography/taichung-city",
-      "hits": 3,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/fr/geography/taichung-city"
     },
     {
       "path": "/idid/society/taiwan-environmental-justice-nimby-conflicts",
@@ -2291,6 +2277,13 @@
       "suggest": "/es/culture/hla-alua-people"
     },
     {
+      "path": "/frfr/geography/taichung-city",
+      "hits": 3,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/fr/geography/taichung-city"
+    },
+    {
       "path": "/frfr/economy/taiwan-offshore-wind-power",
       "hits": 3,
       "family": "duplicated-lang-prefix",
@@ -2303,13 +2296,6 @@
       "family": "duplicated-lang-prefix",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
       "suggest": "/hi/society/taiwan-lithuania"
-    },
-    {
-      "path": "/idid/culture/donggang-king-boat-festival",
-      "hits": 3,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/id/culture/donggang-king-boat-festival"
     },
     {
       "path": "/eses/technology/east-asian-input-methods",
@@ -2368,13 +2354,6 @@
       "suggest": "/es/geography/changhua-county"
     },
     {
-      "path": "/.well-known/openid-configuration",
-      "hits": 3,
-      "family": "probe-wellknown",
-      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
-      "suggest": null
-    },
-    {
       "path": "/eses/geography/yongkang-street",
       "hits": 3,
       "family": "duplicated-lang-prefix",
@@ -2403,13 +2382,6 @@
       "suggest": null
     },
     {
-      "path": "/ptpt/geography/lin-an-tai-historical-house",
-      "hits": 3,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/pt/geography/lin-an-tai-historical-house"
-    },
-    {
       "path": "/hihi/geography/gongguan",
       "hits": 3,
       "family": "duplicated-lang-prefix",
@@ -2417,11 +2389,11 @@
       "suggest": "/hi/geography/gongguan"
     },
     {
-      "path": "/idid/people/nymphia-wind-drag-queen",
+      "path": "/ptpt/geography/lin-an-tai-historical-house",
       "hits": 3,
       "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": "/id/people/nymphia-wind-drag-queen"
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/pt/geography/lin-an-tai-historical-house"
     },
     {
       "path": "/_astro/Layout.BuWURBSx.css",
@@ -2431,25 +2403,18 @@
       "suggest": null
     },
     {
-      "path": "/enen/society/typhoon-day",
+      "path": "/idid/lifestyle/dialysis",
       "hits": 3,
       "family": "duplicated-lang-prefix",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/en/society/typhoon-day"
+      "suggest": "/id/lifestyle/dialysis"
     },
     {
-      "path": "/jaja/society/tainan-underground-railway",
+      "path": "/ruru/culture/taiwanese-life-ceremony-traditions",
       "hits": 3,
       "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
-      "suggest": "/ja/society/tainan-underground-railway"
-    },
-    {
-      "path": "/id/reports/NML-semiont-analysis-2026-05-04.md",
-      "hits": 3,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (compatible; KakaoBot/1.0; +https://cs.kakao.com/helps_html/1073213012)",
-      "suggest": null
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/ru/culture/taiwanese-life-ceremony-traditions"
     },
     {
       "path": "/enen/history/qing-dynasty-rule",
@@ -2457,6 +2422,13 @@
       "family": "duplicated-lang-prefix",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-externalag",
       "suggest": "/en/history/qing-dynasty-rule"
+    },
+    {
+      "path": "/README.md",
+      "hits": 3,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; INETDEX-BOT/2.0; +https://inetdex.com/bot.html)",
+      "suggest": null
     },
     {
       "path": "/ruru/art/ximen-red-house",
@@ -2501,13 +2473,6 @@
       "suggest": null
     },
     {
-      "path": "/.well-known/nodeinfo",
-      "hits": 2,
-      "family": "probe-wellknown",
-      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
-      "suggest": null
-    },
-    {
       "path": "/es/technology/%E6%95%B8%E4%BD%8D%E8%BA%AB%E5%88%86%E8%AD%89%E8%88%87%E6%95%B8%E4%BD%8D%E6%94%BF%E5%BA%9C/",
       "hits": 2,
       "family": "slug-variant",
@@ -2529,11 +2494,32 @@
       "suggest": "/pt/culture/indigenous-peoples-16-tribes-cultural-map"
     },
     {
+      "path": "/.well-known/nodeinfo",
+      "hits": 2,
+      "family": "probe-wellknown",
+      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+      "suggest": null
+    },
+    {
+      "path": "/ja/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E6%97%A5%E6%9C%88%E5%85%89%E5%8D%8A%E5%B0%8E%E9%AB%94/",
+      "hits": 2,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/ja/economy/taiwan-enterprise-ase-semiconductor"
+    },
+    {
       "path": "/en/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90",
       "hits": 2,
       "family": "slug-variant",
       "ua": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
       "suggest": "/en/economy/united-microelectronics-corporation"
+    },
+    {
+      "path": "/images/favicon.ico",
+      "hits": 2,
+      "family": "missing-asset",
+      "ua": "Go-http-client/2.0",
+      "suggest": null
     },
     {
       "path": "/assets/GanjingAbout-Cb73sJYd.js",
@@ -2543,10 +2529,10 @@
       "suggest": null
     },
     {
-      "path": "/images/favicon.ico",
+      "path": "/assets/geo/taiwan-country.topo.js",
       "hits": 2,
       "family": "missing-asset",
-      "ua": "Go-http-client/2.0",
+      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
       "suggest": null
     },
     {
@@ -2557,6 +2543,13 @@
       "suggest": "/ja/technology/backslash-in-cjk-fonts"
     },
     {
+      "path": "/en/history/taiwan-railway-history-en-orphan/",
+      "hits": 2,
+      "family": "renamed-or-truncated",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+      "suggest": "/en/history/taiwan-railway-history"
+    },
+    {
       "path": "/ko/people/%E5%91%A8%E6%9D%B0%E5%80%AB",
       "hits": 2,
       "family": "slug-variant",
@@ -2564,11 +2557,11 @@
       "suggest": "/ko/people/jay-chou"
     },
     {
-      "path": "/en/history/taiwan-railway-history-en-orphan/",
+      "path": "/.well-known/openid-configuration",
       "hits": 2,
-      "family": "renamed-or-truncated",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
-      "suggest": "/en/history/taiwan-railway-history"
+      "family": "probe-wellknown",
+      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+      "suggest": null
     },
     {
       "path": "/dede/nature/taiwan-environmental-movement-history",
@@ -2578,6 +2571,13 @@
       "suggest": "/de/nature/taiwan-environmental-movement-history"
     },
     {
+      "path": "/img/favicon.ico",
+      "hits": 2,
+      "family": "missing-asset",
+      "ua": "Go-http-client/2.0",
+      "suggest": null
+    },
+    {
       "path": "/en/economy/%E5%81%A5%E4%BF%9D%E8%B2%A1%E5%8B%99",
       "hits": 2,
       "family": "slug-variant",
@@ -2585,10 +2585,10 @@
       "suggest": "/en/economy/nhi-finances"
     },
     {
-      "path": "/img/favicon.ico",
+      "path": "/.well-known/assetlinks.json",
       "hits": 2,
-      "family": "missing-asset",
-      "ua": "Go-http-client/2.0",
+      "family": "probe-wellknown",
+      "ua": "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
       "suggest": null
     },
     {
@@ -2599,130 +2599,11 @@
       "suggest": "/ko/economy/taiwan-enterprise-fubon-financial"
     },
     {
-      "path": "/eses/people/red-shin-minecraft-youtuber",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/es/people/red-shin-minecraft-youtuber"
-    },
-    {
-      "path": "/frfr/society/taiwan-slash-generation-multi-job-economy",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": "/fr/society/taiwan-slash-generation-multi-job-economy"
-    },
-    {
-      "path": "/ruru/history/kaohsiung-export-processing-zone",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/ru/history/kaohsiung-export-processing-zone"
-    },
-    {
-      "path": "/dede/history/chiang-kai-shek-memorial-hall",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/de/history/chiang-kai-shek-memorial-hall"
-    },
-    {
-      "path": "/idid/nature/mikado-pheasant",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
-      "suggest": "/id/nature/mikado-pheasant"
-    },
-    {
-      "path": "/arar/food/hsinkang-taffy",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/ar/food/hsinkang-taffy"
-    },
-    {
-      "path": "/dede/culture/taiwan-iron-window-grilles",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-webindexer/1.1 (",
-      "suggest": "/de/culture/taiwan-iron-window-grilles"
-    },
-    {
-      "path": "/ruru/people/huang-zhen-nan-book-collector-historian",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-externalagent/1.",
-      "suggest": "/ru/people/huang-zhen-nan-book-collector-historian"
-    },
-    {
-      "path": "/ptpt/people/hong-chih-kuo-taiwanese-left-handed-pitcher",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
-      "suggest": "/pt/people/hong-chih-kuo-taiwanese-left-handed-pitcher"
-    },
-    {
-      "path": "/eses/people/chen-shu-chu-vegetable-vendor-philanthropist",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": "/es/people/chen-shu-chu-vegetable-vendor-philanthropist"
-    },
-    {
-      "path": "/idid/technology/taiwan-open-source-spirit",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/id/technology/taiwan-open-source-spirit"
-    },
-    {
-      "path": "/idid/economy/taiwan-machine-tool-industry",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/id/economy/taiwan-machine-tool-industry"
-    },
-    {
-      "path": "/jaja/people/yoga-lin",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/ja/people/yoga-lin"
-    },
-    {
-      "path": "/jaja/society/taiwan-tug-of-war",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
-      "suggest": "/ja/society/taiwan-tug-of-war"
-    },
-    {
-      "path": "/frfr/geography/beida-special-district-sanxia",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/fr/geography/beida-special-district-sanxia"
-    },
-    {
-      "path": "/vivi/society/volunteer-firefighters-taiwan",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": "/vi/society/volunteer-firefighters-taiwan"
-    },
-    {
       "path": "/arar/people/momofuku-ando-instant-noodle-inventor",
       "hits": 2,
       "family": "duplicated-lang-prefix",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
       "suggest": "/ar/people/momofuku-ando-instant-noodle-inventor"
-    },
-    {
-      "path": "/vivi/society/sign-language-video-relay",
-      "hits": 2,
-      "family": "duplicated-lang-prefix",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
-      "suggest": "/vi/society/sign-language-video-relay"
     },
     {
       "path": "/jaja/geography/sanying-line",
@@ -2732,10 +2613,164 @@
       "suggest": "/ja/geography/sanying-line"
     },
     {
+      "path": "/dede/people/ximurong",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
+      "suggest": "/de/people/ximurong"
+    },
+    {
+      "path": "/arar/history/black-bat-squadron",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/ar/history/black-bat-squadron"
+    },
+    {
+      "path": "/hihi/art/ximen-red-house",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
+      "suggest": "/hi/art/ximen-red-house"
+    },
+    {
+      "path": "/ptpt/history/nativist-literature-debate",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
+      "suggest": "/pt/history/nativist-literature-debate"
+    },
+    {
+      "path": "/ptpt/technology/nvidia-in-taiwan",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/pt/technology/nvidia-in-taiwan"
+    },
+    {
+      "path": "/jaja/society/taiwan-tug-of-war",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/ja/society/taiwan-tug-of-war"
+    },
+    {
+      "path": "/koko/economy/mega-financial-holding-global-banking-network",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
+      "suggest": "/ko/economy/mega-financial-holding-global-banking-network"
+    },
+    {
+      "path": "/hihi/geography/taiwan-reservoirs-and-water-resource-management",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
+      "suggest": "/hi/geography/taiwan-reservoirs-and-water-resource-management"
+    },
+    {
+      "path": "/eses/economy/taiwan-orchid-industry",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/es/economy/taiwan-orchid-industry"
+    },
+    {
+      "path": "/enen/people/stan-shih",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/en/people/stan-shih"
+    },
+    {
+      "path": "/ptpt/people/hong-chih-kuo-taiwanese-left-handed-pitcher",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
+      "suggest": "/pt/people/hong-chih-kuo-taiwanese-left-handed-pitcher"
+    },
+    {
+      "path": "/vivi/lifestyle/toll-station",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/vi/lifestyle/toll-station"
+    },
+    {
+      "path": "/arar/food/hsinkang-taffy",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/ar/food/hsinkang-taffy"
+    },
+    {
+      "path": "/eses/history/kaohsiung-export-processing-zone",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/es/history/kaohsiung-export-processing-zone"
+    },
+    {
+      "path": "/ptpt/geography/western-trunk-railway",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0 (compatible; meta-externalagent/1.",
+      "suggest": "/pt/geography/western-trunk-railway"
+    },
+    {
+      "path": "/dede/history/chiang-kai-shek-memorial-hall",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/de/history/chiang-kai-shek-memorial-hall"
+    },
+    {
+      "path": "/enen/technology/yam-yam-taiwan-portal",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": "/en/technology/yam-yam-taiwan-portal"
+    },
+    {
+      "path": "/ptpt/society/encyclopedia-of-taiwan",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+http",
+      "suggest": "/pt/society/encyclopedia-of-taiwan"
+    },
+    {
+      "path": "/frfr/history/taipei-main-station",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "suggest": "/fr/history/taipei-main-station"
+    },
+    {
+      "path": "/vivi/society/mental-health-and-suicide-prevention",
+      "hits": 2,
+      "family": "duplicated-lang-prefix",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https:/",
+      "suggest": "/vi/society/mental-health-and-suicide-prevention"
+    },
+    {
+      "path": "/ar/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 2,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": null
+    },
+    {
       "path": "/_astro/registry.EsARbnGm.css",
       "hits": 2,
       "family": "stale-asset",
       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+      "suggest": null
+    },
+    {
+      "path": "/reports/research/2026-06/%E7%AC%A0%E8%A9%A9%E7%A4%BE.md",
+      "hits": 2,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10) AppleWebKit/537.36 (KHTML, like Gecko) Safari/57.0.152.94 Safari/537.36",
       "suggest": null
     },
     {
@@ -2760,6 +2795,20 @@
       "suggest": null
     },
     {
+      "path": "/_astro/FeedbackWidget.astro_astro_type_script_index_0_lang.DRnHDvjR.js.map",
+      "hits": 2,
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0",
+      "suggest": null
+    },
+    {
+      "path": "/fr/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 2,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
       "path": "/ja/art/2026-05/taiwan-poets-3-bamboo-hat-nativism.md",
       "hits": 2,
       "family": "md-extension",
@@ -2767,10 +2816,17 @@
       "suggest": null
     },
     {
-      "path": "/ko/reports/NML-semiont-analysis-2026-05-04.md",
+      "path": "/ru/society/%E5%8F%B0%E7%81%A3%E5%AA%92%E9%AB%94%E8%88%87%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1/",
       "hits": 2,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://devel",
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "suggest": "/ru/society/media-and-press-freedom-in-taiwan"
+    },
+    {
+      "path": "/_astro/elections-2026.cTLIN6d7.css",
+      "hits": 2,
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/136.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -2781,11 +2837,18 @@
       "suggest": null
     },
     {
-      "path": "/pt/society/%E5%8F%B0%E7%81%A3%E6%94%BF%E6%B2%BB%E7%92%B0%E5%A2%83%E8%88%87%E9%81%B8%E8%88%89%E5%88%B6%E5%BA%A6/",
+      "path": "/id/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 2,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; KakaoBot/1.0; +https://cs.kakao.com/helps_html/1073213012)",
+      "suggest": null
+    },
+    {
+      "path": "/ar/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1",
       "hits": 2,
       "family": "slug-variant",
-      "ua": "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)",
-      "suggest": "/pt/society/taiwan-political-landscape-and-electoral-system"
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/ar/economy/taiwan-companies-chunghwa-telecom"
     },
     {
       "path": "/hi/reports/NML-semiont-analysis-2026-05-04.md",
@@ -2795,10 +2858,10 @@
       "suggest": null
     },
     {
-      "path": "/README.md",
+      "path": "/_astro/Layout.CavzXKPD.css",
       "hits": 2,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (compatible; INETDEX-BOT/2.0; +https://inetdex.com/bot.html)",
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15",
       "suggest": null
     },
     {
@@ -2809,39 +2872,11 @@
       "suggest": "/id/technology/digital-id-and-digital-government"
     },
     {
-      "path": "/_astro/Layout.CavzXKPD.css",
-      "hits": 2,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
-      "suggest": null
-    },
-    {
-      "path": "/reports/NML-semiont-analysis-2026-05-04.md",
-      "hits": 2,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Internet Explorer/105.0.2889.37 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/ko/geography/%E6%9E%97%E5%8F%A3%E6%96%B0%E5%B8%82%E9%8E%AE/",
+      "path": "/ja/lifestyle/%E5%8F%B0%E7%81%A3%E9%86%AB%E7%99%82%E8%88%87%E5%85%A8%E6%B0%91%E5%81%A5%E4%BF%9D",
       "hits": 1,
       "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ko/geography/linkou-new-town"
-    },
-    {
-      "path": "/ar/reports/NML-semiont-analysis-2026-05-04.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": null
-    },
-    {
-      "path": "/taiwan.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (compatible; INETDEX-BOT/2.0; +https://inetdex.com/bot.html)",
-      "suggest": null
+      "ua": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "suggest": "/ja/lifestyle/taiwan-healthcare-and-national-health-insurance"
     },
     {
       "path": "/en/food/%E6%A3%BA%E6%9D%90%E6%9D%BF",
@@ -2851,25 +2886,11 @@
       "suggest": "/en/food/coffin-bread"
     },
     {
-      "path": "/pt/geography/Geography/%E7%8E%89%E5%B1%B1.md",
+      "path": "/taiwan.md",
       "hits": 1,
       "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "ua": "Mozilla/5.0 (compatible; INETDEX-BOT/2.0; +https://inetdex.com/bot.html)",
       "suggest": null
-    },
-    {
-      "path": "/ko/society/%E5%9C%8B%E5%AE%9A%E5%81%87%E6%97%A5/",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ko/society/national-holidays"
-    },
-    {
-      "path": "/ko/technology/%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD/",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ko/technology/taiwan-semiconductor-industry"
     },
     {
       "path": "/_astro/companies.BUqT4bf-.css",
@@ -2879,11 +2900,67 @@
       "suggest": null
     },
     {
-      "path": "/ko/geography/%E5%8F%B0%E5%8C%97%E5%B8%82/",
+      "path": "/ko/technology/%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD/",
       "hits": 1,
       "family": "slug-variant",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ko/geography/taipei-city"
+      "suggest": "/ko/technology/taiwan-semiconductor-industry"
+    },
+    {
+      "path": "/ko/geography/%E6%9E%97%E5%8F%A3%E6%96%B0%E5%B8%82%E9%8E%AE/",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/ko/geography/linkou-new-town"
+    },
+    {
+      "path": "/vi/society/%E5%8F%B0%E7%81%A3%E6%94%BF%E6%B2%BB%E7%92%B0%E5%A2%83%E8%88%87%E9%81%B8%E8%88%89%E5%88%B6%E5%BA%A6/",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "suggest": "/vi/society/taiwan-political-landscape-and-electoral-system"
+    },
+    {
+      "path": "/pt/geography/Geography/%E7%8E%89%E5%B1%B1.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": null
+    },
+    {
+      "path": "/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "LinkupBot/1.0 (LinkupBot for web indexing; https://linkup.so/bot; bot@linkup.so)",
+      "suggest": null
+    },
+    {
+      "path": "/vi/reports/research/2026-05/%E7%81%BD%E9%9B%A3%E5%BF%97%E5%B7%A5%E6%96%87%E5%8C%96-evolve.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "suggest": null
+    },
+    {
+      "path": "/hi/economy/taiwan-startup-ecosystem-overview/SLP%E5%8F%B0%E5%8C%97%E5%89%B5%E6%A5%AD%E9%A0%98%E5%B0%8E%E8%A8%88%E7%95%AB.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)",
+      "suggest": null
+    },
+    {
+      "path": "/en/culture/%E8%BE%B2%E6%9B%86%E4%B8%83%E6%9C%88",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/en/culture/lunar-july-ghost-month"
+    },
+    {
+      "path": "/ru/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E8%81%AF%E7%99%BC%E7%A7%91%E6%8A%80",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+      "suggest": "/ru/economy/mediatek"
     },
     {
       "path": "/ko/people/%E6%AE%B7%E6%B5%B7%E5%85%89/",
@@ -2900,20 +2977,6 @@
       "suggest": null
     },
     {
-      "path": "/hi/economy/taiwan-startup-ecosystem-overview/SLP%E5%8F%B0%E5%8C%97%E5%89%B5%E6%A5%AD%E9%A0%98%E5%B0%8E%E8%A8%88%E7%95%AB.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)",
-      "suggest": null
-    },
-    {
-      "path": "/vi/reports/research/2026-05/%E7%81%BD%E9%9B%A3%E5%BF%97%E5%B7%A5%E6%96%87%E5%8C%96-evolve.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": null
-    },
-    {
       "path": "/ko/people/%E5%87%B9%E8%88%87%E5%B1%B1/",
       "hits": 1,
       "family": "slug-variant",
@@ -2921,11 +2984,18 @@
       "suggest": "/ko/people/ao-and-mountain-band"
     },
     {
-      "path": "/en/culture/%E8%BE%B2%E6%9B%86%E4%B8%83%E6%9C%88",
+      "path": "/ja/art/%E5%8F%B0%E7%81%A3%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93/",
       "hits": 1,
       "family": "slug-variant",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/en/culture/lunar-july-ghost-month"
+      "suggest": "/ja/art/contemporary-indigenous-art-taiwan"
+    },
+    {
+      "path": "/es/lifestyle/%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF/",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/es/lifestyle/national-highway-system"
     },
     {
       "path": "/id/people/tsai-ing-wen/%E9%A6%AC%E8%8B%B1%E4%B9%9D.md",
@@ -2939,6 +3009,20 @@
       "hits": 1,
       "family": "md-extension",
       "ua": "Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)",
+      "suggest": null
+    },
+    {
+      "path": "/vi/reports/research/2026-05/%E5%8F%B0%E7%81%A3BIM%E8%88%87%E7%87%9F%E5%BB%BA%E7%A7%91%E6%8A%80.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/119.0.6045.214 Safari/537.",
+      "suggest": null
+    },
+    {
+      "path": "/ru/people/chen-tzu-jian/%E5%BC%B5%E5%BF%97%E7%A5%BA.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
       "suggest": null
     },
     {
@@ -2963,13 +3047,6 @@
       "suggest": null
     },
     {
-      "path": "/ko/society/%E5%8F%B0%E7%81%A3%E9%95%B7%E6%9C%9F%E7%85%A7%E9%A1%A7%E5%88%B6%E5%BA%A6%E7%99%BC%E5%B1%95",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ko/society/long-term-care-system-development"
-    },
-    {
       "path": "/ko/geography/%E5%8C%97%E5%A4%A7%E7%89%B9%E5%8D%80/",
       "hits": 1,
       "family": "slug-variant",
@@ -2977,28 +3054,7 @@
       "suggest": "/ko/geography/beida-special-district-sanxia"
     },
     {
-      "path": "/es/lifestyle/%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF/",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/es/lifestyle/national-highway-system"
-    },
-    {
-      "path": "/reports/research/2026-06/%E7%AC%A0%E8%A9%A9%E7%A4%BE.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://o",
-      "suggest": null
-    },
-    {
-      "path": "/vi/reports/research/2026-05/%E5%8F%B0%E7%81%A3BIM%E8%88%87%E7%87%9F%E5%BB%BA%E7%A7%91%E6%8A%80.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot) Chrome/119.0.6045.214 Safari/537.",
-      "suggest": null
-    },
-    {
-      "path": "/ru/people/chen-tzu-jian/%E5%BC%B5%E5%BF%97%E7%A5%BA.md",
+      "path": "/id/music/hsien-ching-chen/Golden_Melody_Awards.md",
       "hits": 1,
       "family": "md-extension",
       "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
@@ -3019,13 +3075,6 @@
       "suggest": "/ko/nature/taiwan-atlas-moth"
     },
     {
-      "path": "/pt/reports/research/2026-05/%E7%8E%8B%E7%A6%8F%E7%91%9E.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
-      "suggest": null
-    },
-    {
       "path": "/es/nature/%E5%8F%B0%E7%81%A3%E6%B0%A3%E5%80%99%E5%8D%B1%E6%A9%9F%E8%88%87%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B/",
       "hits": 1,
       "family": "slug-variant",
@@ -3033,11 +3082,18 @@
       "suggest": "/es/nature/taiwan-climate-change-net-zero-transition"
     },
     {
-      "path": "/ar/art/docs/pipelines/REWRITE-PIPELINE.md",
+      "path": "/assets/geo/towns-63000.topo.json",
       "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)",
+      "family": "missing-asset",
+      "ua": "curl/8.5.0",
       "suggest": null
+    },
+    {
+      "path": "/en/art/EEWH%E7%B6%A0%E5%BB%BA%E7%AF%89%E6%A8%99%E7%AB%A0/",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/en/art/eewh-green-building-label"
     },
     {
       "path": "/fr/economy/Economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E7%A0%94%E8%8F%AF%E7%A7%91%E6%8A%80.md",
@@ -3052,13 +3108,6 @@
       "family": "md-extension",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "suggest": null
-    },
-    {
-      "path": "/ja/art/%E8%A7%A3%E5%9A%B4%E5%BE%8C%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8/",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ja/art/post-martial-law-taiwanese-literature"
     },
     {
       "path": "/ar/nature/%E5%8F%B0%E7%81%A3%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92/",
@@ -3103,17 +3152,24 @@
       "suggest": "/ru/lifestyle/taiwan-education-system"
     },
     {
-      "path": "/assets/geo/towns-63000.topo.json",
+      "path": "/en/food/%E6%84%9B%E7%8E%89",
       "hits": 1,
-      "family": "missing-asset",
-      "ua": "curl/8.5.0",
-      "suggest": null
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": "/en/food/aiyu"
     },
     {
       "path": "/_astro/_slug_.Cojc4Dfx.css",
       "hits": 1,
       "family": "stale-asset",
       "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
+      "suggest": null
+    },
+    {
+      "path": "/pt/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
       "suggest": null
     },
     {
@@ -3129,13 +3185,6 @@
       "family": "slug-variant",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
       "suggest": "/ko/nature/meiyu-stagnant-front"
-    },
-    {
-      "path": "/en/art/EEWH%E7%B6%A0%E5%BB%BA%E7%AF%89%E6%A8%99%E7%AB%A0/",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/en/art/eewh-green-building-label"
     },
     {
       "path": "/en/food/%E5%8F%B0%E7%81%A3%E5%86%B0%E5%93%81%E6%96%87%E5%8C%96/",
@@ -3159,11 +3208,11 @@
       "suggest": "/en/technology/science-park-development"
     },
     {
-      "path": "/en/food/%E6%84%9B%E7%8E%89",
+      "path": "/_astro/hall-data.Cz6nQnGR.css",
       "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/en/food/aiyu"
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "suggest": null
     },
     {
       "path": "/.well-known/ai-plugin.json",
@@ -3173,10 +3222,10 @@
       "suggest": null
     },
     {
-      "path": "/pt/reports/NML-semiont-analysis-2026-05-04.md",
+      "path": "/ar/people/chen-tzu-jian/%E5%BC%B5%E5%BF%97%E7%A5%BA.md",
       "hits": 1,
       "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
       "suggest": null
     },
     {
@@ -3201,10 +3250,10 @@
       "suggest": "/en/geography/beitou-hot-spring-street"
     },
     {
-      "path": "/_astro/hall-data.Cz6nQnGR.css",
+      "path": "/ja/reports/research/2026-06/%E7%AC%A0%E8%A9%A9%E7%A4%BE.md",
       "hits": 1,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
       "suggest": null
     },
     {
@@ -3229,10 +3278,10 @@
       "suggest": "/ko/people/tai-tzu-ying"
     },
     {
-      "path": "/ja/reports/research/2026-06/%E7%AC%A0%E8%A9%A9%E7%A4%BE.md",
+      "path": "/_astro/theme/default/layer.css",
       "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://de",
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
       "suggest": null
     },
     {
@@ -3250,6 +3299,13 @@
       "suggest": "/fr/technology/digital-id-and-digital-government"
     },
     {
+      "path": "/ko/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%9C%8B%E6%B3%B0%E9%87%91%E6%8E%A7",
+      "hits": 1,
+      "family": "slug-variant",
+      "ua": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "suggest": "/ko/economy/taiwan-enterprise-cathay-financial"
+    },
+    {
       "path": "/vi/society/%E5%8F%B0%E7%81%A3%E5%AA%92%E9%AB%94%E8%88%87%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1/",
       "hits": 1,
       "family": "slug-variant",
@@ -3257,25 +3313,11 @@
       "suggest": "/vi/society/media-and-press-freedom-in-taiwan"
     },
     {
-      "path": "/_astro/theme/default/layer.css",
+      "path": "/ar/people/chen-tzu-jian/%E9%98%BF%E6%BB%B4.md",
       "hits": 1,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
       "suggest": null
-    },
-    {
-      "path": "/music/%E5%8F%B0%E7%81%A3%E7%8D%A8%E7%AB%8B%E9%9F%B3%E6%A8%82%E5%A0%B4%E6%99%AF%E6%BC%94%E8%AE%8A",
-      "hits": 1,
-      "family": "renamed-or-truncated",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
-      "suggest": "/music/台灣獨立音樂"
-    },
-    {
-      "path": "/ko/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%9C%8B%E6%B3%B0%E9%87%91%E6%8E%A7",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
-      "suggest": "/ko/economy/taiwan-enterprise-cathay-financial"
     },
     {
       "path": "/en/history/japanese-colonial-era.md",
@@ -3348,11 +3390,11 @@
       "suggest": "/ja/music/taiwan-music-festival-culture"
     },
     {
-      "path": "/ko/technology/%E6%95%B8%E4%BD%8D%E8%BA%AB%E5%88%86%E8%AD%89%E8%88%87%E6%95%B8%E4%BD%8D%E6%94%BF%E5%BA%9C/",
+      "path": "/ar/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%9C%8B%E6%B3%B0%E9%87%91%E6%8E%A7",
       "hits": 1,
       "family": "slug-variant",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-      "suggest": "/ko/technology/digital-id-and-digital-government"
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+      "suggest": "/ar/economy/taiwan-enterprise-cathay-financial"
     },
     {
       "path": "/hi/people/chen-tzu-jian/%E5%BC%B5%E5%BF%97%E7%A5%BA.md",
@@ -3369,18 +3411,11 @@
       "suggest": "/ru/economy/foxconn-precision-industry"
     },
     {
-      "path": "/ja/people/%E5%B0%8A/",
+      "path": "/ru/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%AF%8C%E9%82%A6%E9%87%91%E6%8E%A7",
       "hits": 1,
       "family": "slug-variant",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": "/ja/people/zun"
-    },
-    {
-      "path": "/de/culture/%E5%8F%B0%E7%81%A3%E5%BB%A3%E5%91%8A%E5%8F%B2",
-      "hits": 1,
-      "family": "slug-variant",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
-      "suggest": "/de/culture/taiwan-advertising-history"
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+      "suggest": "/ru/economy/taiwan-enterprise-fubon-financial"
     },
     {
       "path": "/ja/reports/research/2026-05/%E5%8F%B0%E7%81%A3BIM%E8%88%87%E7%87%9F%E5%BB%BA%E7%A7%91%E6%8A%80.md",
@@ -3404,24 +3439,10 @@
       "suggest": null
     },
     {
-      "path": "/lifestyle/%C3%A5%C2%8F%C2%B0%C3%A7%C2%81%C2%A3%C3%A5%C2%9B%C2%9E%C3%A6%C2%94%C2%B6%C3%A8%C2%88%C2%87%C3%A8%C2%B3%C2%87%C3%A6%C2%BA%C2%90%C3%A5%C2%BE%C2%AA%C3%A7%C2%92%C2%B0%C3%A6%C2%96%C2%87%C3%A5%C2%8C%C2%96",
-      "hits": 1,
-      "family": "bad-encoding",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/vi/people/%E5%85%AB%E7%82%AF.md",
+      "path": "/ru/people/chen-tzu-jian/%E5%85%AB%E7%82%AF.md",
       "hits": 1,
       "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/ru/reports/research/2026-05/%E7%8E%8B%E7%A6%8F%E7%91%9E.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalagent/1.1 (+https://developers.f",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
       "suggest": null
     },
     {
@@ -3429,6 +3450,13 @@
       "hits": 1,
       "family": "missing-asset",
       "ua": "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133",
+      "suggest": null
+    },
+    {
+      "path": "/vi/people/%E5%85%AB%E7%82%AF.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
       "suggest": null
     },
     {
@@ -3467,20 +3495,6 @@
       "suggest": null
     },
     {
-      "path": "/ru/economy/economy/%C3%A6%E2%80%93%C2%B0%C3%A5%E2%80%B0%C2%B5%C3%A7%E2%80%9D%C5%B8%C3%A6%E2%80%A6%E2%80%B9%C3%A7%C2%B3%C2%BB.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/en/people/park-sung-eun",
-      "hits": 1,
-      "family": "renamed-or-truncated",
-      "ua": "rednote-websearch-bot",
-      "suggest": "/en/people/park-sung-eun-actress"
-    },
-    {
       "path": "/ru/economy/advantech-technology/AAMA%E5%8F%B0%E5%8C%97%E6%90%96%E7%B1%83%E8%A8%88%E7%95%AB.md",
       "hits": 1,
       "family": "md-extension",
@@ -3502,10 +3516,24 @@
       "suggest": "/technology/NVIDIA在台灣"
     },
     {
+      "path": "/hi/people/chen-tzu-jian/%E9%98%BF%E6%BB%B4.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+      "suggest": null
+    },
+    {
       "path": "/economy/%E5%8F%B0%E7%81%A3%E7%A7%91%E6%8A%80%E5%9C%92%E5%8D%80%E5%A4%96%E5%9C%8D%E5%95%86%E5%9C%88%E7%94%9F%E6%85%8B/SLP%E5%8F%B0%E5%8C%97%E5%89%B5%E6%A5%AD%E9%A0%98%E5%B0%8E%E8%A8%88%E7%95%AB.md",
       "hits": 1,
       "family": "md-extension",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/es/reports/NML-semiont-analysis-2026-05-04.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -3523,31 +3551,24 @@
       "suggest": null
     },
     {
+      "path": "/id/reports/research/2026-05/%E7%8E%8B%E7%A6%8F%E7%91%9E.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/pt/reports/research/2026-04/%E6%9E%97%E8%89%AF.md",
+      "hits": 1,
+      "family": "md-extension",
+      "ua": "Mozilla/5.0 (compatible; SemrushBot/7~bl; +http://www.semrush.com/bot.html)",
+      "suggest": null
+    },
+    {
       "path": "/ru/reports/NML-semiont-analysis-2026-05-04.md",
       "hits": 1,
       "family": "md-extension",
       "ua": "Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)",
-      "suggest": null
-    },
-    {
-      "path": "/de/reports/research/2026-06/%E7%AC%A0%E8%A9%A9%E7%A4%BE.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)",
-      "suggest": null
-    },
-    {
-      "path": "/id/People/%E5%BC%B5%E5%BF%A0%E8%AC%80.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
-      "path": "/en/people/Economy/AAMA%E5%8F%B0%E5%8C%97%E6%90%96%E7%B1%83%E8%A8%88%E7%95%AB.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
       "suggest": null
     },
     {
@@ -3558,24 +3579,10 @@
       "suggest": "/en/art/contemporary-taiwanese-literature"
     },
     {
-      "path": "/de/art/2026-05/taiwan-poets-3-bamboo-hat-nativism.md",
-      "hits": 1,
-      "family": "md-extension",
-      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)",
-      "suggest": null
-    },
-    {
       "path": "/assets/geo/taiwan-towns-63000.json",
       "hits": 1,
       "family": "missing-asset",
       "ua": "curl/8.5.0",
-      "suggest": null
-    },
-    {
-      "path": "/assets/geo/taiwan-towns.topo.json",
-      "hits": 1,
-      "family": "missing-asset",
-      "ua": "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133",
       "suggest": null
     },
     {
@@ -3586,17 +3593,17 @@
       "suggest": "/culture/台灣綜藝"
     },
     {
+      "path": "/assets/geo/taiwan-towns.topo.json",
+      "hits": 1,
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.22621.6133",
+      "suggest": null
+    },
+    {
       "path": "/_astro/css/modules/code.css",
       "hits": 1,
       "family": "stale-asset",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
-      "suggest": null
-    },
-    {
-      "path": "/assets/geo/taiwan-country.topo.js",
-      "hits": 1,
-      "family": "missing-asset",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
       "suggest": null
     },
     {
@@ -3614,10 +3621,10 @@
       "suggest": null
     },
     {
-      "path": "/.well-known/poppy.json",
+      "path": "/_astro/Layout.oJQPFJNL.css",
       "hits": 1,
-      "family": "probe-wellknown",
-      "ua": "Muse-PersonalAgent/0.3",
+      "family": "stale-asset",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
       "suggest": null
     },
     {
@@ -3625,6 +3632,13 @@
       "hits": 1,
       "family": "bad-encoding",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/.well-known/poppy.json",
+      "hits": 1,
+      "family": "probe-wellknown",
+      "ua": "Muse-PersonalAgent/0.3",
       "suggest": null
     },
     {
@@ -3643,6 +3657,13 @@
     },
     {
       "path": "/images/wiki/c18008c3ec52.jpg",
+      "hits": 1,
+      "family": "missing-asset",
+      "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
+      "suggest": null
+    },
+    {
+      "path": "/images/wiki/c3f69037472b.jpg",
       "hits": 1,
       "family": "missing-asset",
       "ua": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.1938.76 Safari/537.36",
@@ -3691,24 +3712,17 @@
       "suggest": null
     },
     {
-      "path": "/assets/geo/towns-68000.topo.json",
-      "hits": 1,
-      "family": "missing-asset",
-      "ua": "curl/8.5.0",
-      "suggest": null
-    },
-    {
-      "path": "/_astro/Layout.Dn1_Hmha.css",
-      "hits": 1,
-      "family": "stale-asset",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
-      "suggest": null
-    },
-    {
       "path": "/assets/debug.log",
       "hits": 1,
       "family": "missing-asset",
       "ua": "curl/8.7.1",
+      "suggest": null
+    },
+    {
+      "path": "/assets/geo/towns-68000.topo.json",
+      "hits": 1,
+      "family": "missing-asset",
+      "ua": "curl/8.5.0",
       "suggest": null
     }
   ],
@@ -3716,7 +3730,7 @@
     {
       "id": "cf-404-resolvable-2026-12-02",
       "severity": "yellow",
-      "message": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,660 > 3000/day"
+      "message": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,821 > 3000/day"
     }
   ]
 }

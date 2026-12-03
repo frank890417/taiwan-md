@@ -1,8 +1,8 @@
 {
-  "totalArticles": 15566,
+  "totalArticles": 15596,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9219,
+  "totalTags": 9227,
   "categories": [
     {
       "name": "people",
@@ -38,7 +38,7 @@
     },
     {
       "name": "lifestyle",
-      "count": 758
+      "count": 777
     },
     {
       "name": "art",
@@ -54,7 +54,7 @@
     },
     {
       "name": "politics",
-      "count": 274
+      "count": 285
     },
     {
       "name": "about",
@@ -87,11 +87,11 @@
       "count": 33
     },
     {
-      "name": "民主化",
-      "count": 30
+      "name": "政治",
+      "count": 29
     },
     {
-      "name": "政治",
+      "name": "民主化",
       "count": 29
     },
     {
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1197,
-    "hi": 1197,
-    "ko": 1197,
-    "en": 1199,
-    "ja": 1197,
-    "vi": 1197,
-    "de": 1197,
-    "fr": 1197,
-    "ru": 1197,
+    "es": 1200,
+    "hi": 1199,
+    "ko": 1199,
+    "en": 1200,
+    "ja": 1200,
+    "vi": 1200,
+    "de": 1199,
+    "fr": 1200,
+    "ru": 1200,
     "zh-TW": 1200,
-    "id": 1197,
-    "ar": 1197,
-    "pt": 1197
+    "id": 1199,
+    "ar": 1200,
+    "pt": 1200
   },
-  "lastUpdated": "2026-12-03T18:49:40.207Z",
+  "lastUpdated": "2026-12-03T22:05:50.674Z",
   "stars": 1261,
   "forks": 193,
   "zhPages": 1198,
   "languagePages": {
     "zh-TW": 1198,
-    "en": 1199,
-    "ja": 1197,
-    "ko": 1197,
-    "es": 1197,
-    "fr": 1197,
-    "vi": 1197,
-    "id": 1197,
-    "pt": 1197,
-    "hi": 1197,
-    "ar": 1197,
-    "ru": 1197,
-    "de": 1197
+    "en": 1200,
+    "ja": 1200,
+    "ko": 1199,
+    "es": 1200,
+    "fr": 1200,
+    "vi": 1200,
+    "id": 1199,
+    "pt": 1200,
+    "hi": 1199,
+    "ar": 1200,
+    "ru": 1200,
+    "de": 1199
   },
-  "enPages": 1199,
+  "enPages": 1200,
   "totalPages": 1198
 }
