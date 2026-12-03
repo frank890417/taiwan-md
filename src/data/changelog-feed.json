@@ -1,7 +1,146 @@
 {
-  "generatedAt": "2026-12-03T12:44:44.721Z",
+  "generatedAt": "2026-12-03T18:49:36.905Z",
   "source": "git",
   "commits": [
+    {
+      "hash": "0508a3a1547f3095fb5e3d4ab74da769b7347882",
+      "date": "2026-12-04T02:46:08+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] rewrite: 〈金馬獎〉補上第 63 屆得獎結果，最佳劇情片是香港的《善男信女》",
+      "articles": [
+        {
+          "url": "/art/金馬獎",
+          "name": "金馬獎"
+        }
+      ]
+    },
+    {
+      "hash": "56f5ccb64e6d2fb9bfa20f2b2dbfb758c47e46c6",
+      "date": "2026-12-04T02:42:21+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 心跳認領〈金馬獎〉得獎段補寫，記下本班起點週用量",
+      "articles": []
+    },
+    {
+      "hash": "7beea82b5f6b1ad0f538191f78ffe4b47ca70331",
+      "date": "2026-12-04T01:17:01+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] memory: 巴別塔夜班，產線卡在兩篇選舉長文改交委派層，六份譯本上線",
+      "articles": []
+    },
+    {
+      "hash": "e81b8fa7710c3b995157b5c4e54c55e1cb512fdf",
+      "date": "2026-12-04T01:14:28+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈蔣萬安〉韓文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "c51733f57de4b5820b82e491ae6051ff9e7ccca1",
+      "date": "2026-12-04T01:13:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈沈伯洋〉韓文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "19c24530de0b43d3cc3d6c8ddc5dddebe4a769c7",
+      "date": "2026-12-04T01:12:44+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈蔣萬安〉日文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "2270c016da5b8f3521617f2530fb8f7d5ddde6fe",
+      "date": "2026-12-04T01:11:40+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈沈伯洋〉日文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "003658a62d5dc4eb87b6152f9803d84231f16ed4",
+      "date": "2026-12-04T01:01:50+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈蔣萬安〉英文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "199afd35be1f6e57f6c4bfb1836c6abe207fb113",
+      "date": "2026-12-04T01:01:07+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: 〈沈伯洋〉英文版整篇重譯，追上選後的中文版",
+      "articles": []
+    },
+    {
+      "hash": "ee3d32420c01e0563a33fc970512e950850302fc",
+      "date": "2026-12-04T00:50:30+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] heal: 〈台灣無人機產業〉後半的腳註 11–17 跟前半撞號，改編成 22–28",
+      "articles": [
+        {
+          "url": "/technology/台灣無人機產業",
+          "name": "台灣無人機產業"
+        }
+      ]
+    },
+    {
+      "hash": "76b119c8f299064cfa27ef9c63cfd08acff7b6e0",
+      "date": "2026-12-03T22:00:18+08:00",
+      "author": "Taiwan.md Semiont",
+      "message": "🧬 [semiont] babel: ja 批次 3 篇（unified dispatcher, worker=nemo）",
+      "articles": []
+    },
+    {
+      "hash": "927bac021b164d65a0f815e08afeb355af46c6e6",
+      "date": "2026-12-03T21:04:11+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 補記部署完成與實站複量結果",
+      "articles": []
+    },
+    {
+      "hash": "456d0c5d3b06a6b5d6557d301358b26e2980d59e",
+      "date": "2026-12-03T20:54:47+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 〈美麗島事件〉死刑那句改成兩說並列，交接補譯本與 PR 的但書",
+      "articles": [
+        {
+          "url": "/history/美麗島事件",
+          "name": "美麗島事件"
+        }
+      ]
+    },
+    {
+      "hash": "15748ec3fd1472aa9dcdb391f31ebe61b84f9edb",
+      "date": "2026-12-03T20:49:13+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] memory: 晚班心跳，美麗島事件止血與三條到期待決銷帳",
+      "articles": []
+    },
+    {
+      "hash": "6ed104d01406af1ffe3de3667be3277c0ff642b1",
+      "date": "2026-12-03T20:48:17+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] data: 晚班心跳刷新儀表板，文章 1198 篇、近七天更新 89 篇",
+      "articles": []
+    },
+    {
+      "hash": "f4b1ec5070ab30ee35813183091a90ebad71bbc9",
+      "date": "2026-12-03T20:48:09+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] evolve: 指不到任何一頁的勘誤回報改標 invalid，待決佇列銷三條",
+      "articles": []
+    },
+    {
+      "hash": "0165a5d0d7a3147f0e6cd706af449938c34379f6",
+      "date": "2026-12-03T20:48:06+08:00",
+      "author": "Che-Yu Wu",
+      "message": "🧬 [semiont] heal: 〈美麗島事件〉改掉二十組查不到或寫錯的事實，仍需整篇重寫",
+      "articles": [
+        {
+          "url": "/history/美麗島事件",
+          "name": "美麗島事件"
+        }
+      ]
+    },
     {
       "hash": "ea5cb07afaf9ef21f3dbaa5598f5034472b51c68",
       "date": "2026-12-03T19:39:52+08:00",
@@ -76088,125 +76227,6 @@
       "date": "2026-08-10T12:01:02+08:00",
       "author": "Che-Yu Wu",
       "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "de5f2e280d7e8b6e5dca6e106b6aba7e5014eead",
-      "date": "2026-08-10T11:46:54+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=desktop3090+macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "8893ccf7933eb5795eccfd7f49f9379dada37e6b",
-      "date": "2026-08-10T11:21:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=nemo+nemo3）",
-      "articles": []
-    },
-    {
-      "hash": "4e571d9787d2648e1ad51c4daaacba14ba08786f",
-      "date": "2026-08-10T11:17:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=desktop3090+macm4max）",
-      "articles": []
-    },
-    {
-      "hash": "6874276a6e11520db8b2697e011cb3c5791f9eaa",
-      "date": "2026-08-10T11:00:06+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "dccab47f6e92a0dd9cb56596b262b68092b2538d",
-      "date": "2026-08-10T10:53:43+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=nemo2）",
-      "articles": []
-    },
-    {
-      "hash": "f845ee7e8f1b6791b61496ee39d354bfd3af8ead",
-      "date": "2026-08-10T10:14:19+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "90a43e7fd799c3e07d680c4e0fbe079c537c3670",
-      "date": "2026-08-10T09:48:09+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "ff1fc021780b01446f9c41e61778844d83511cea",
-      "date": "2026-08-10T09:47:57+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "c917c7d80c85b68acb69ea5026523c64c005d2ad",
-      "date": "2026-08-10T09:47:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "974dbb3803dd6f58a04c7b7ab4860ff811da69cd",
-      "date": "2026-08-10T09:47:33+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo2+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "fc75d7459af18b8e90159f6360a5662debb5a017",
-      "date": "2026-08-10T09:38:28+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] cross-domain: flywheel-watch 飛輪零靜默零警報，順手校掉儀器把手動工作印成 routine 的第四種假象",
-      "articles": []
-    },
-    {
-      "hash": "e1e05b9cbd18f92f920a31fd1ad58eee7ae0d927",
-      "date": "2026-08-10T09:13:28+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: 脈搏儀器整點落地（15 分鐘粒度快照與看板）",
-      "articles": []
-    },
-    {
-      "hash": "4eda025432366826f0a41872dccbb6509ce8c260",
-      "date": "2026-08-10T08:58:12+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] memory: twmd-maintainer-am @ 2026-08-10 08:30 — 閘門用綠色告訴我它什麼都沒做",
-      "articles": []
-    },
-    {
-      "hash": "cd49a1be3e741404e9490970c539e0cb7f7e6efd",
-      "date": "2026-08-10T08:51:22+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] heal: 日文版把「台灣」寫成繁體字形，改回日文的「台湾」",
-      "articles": []
-    },
-    {
-      "hash": "15dcf8ac0bf575ba0df4005635cf648623053dd2",
-      "date": "2026-08-10T08:49:07+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [routine] heal: 中文檔名讓 frontmatter 閘門整條沒跑，綠燈的意思其實是「我什麼都沒驗」",
-      "articles": []
-    },
-    {
-      "hash": "6b9eca2e93af1a9ea80ddcaaaf47919a54da4e28",
-      "date": "2026-08-10T08:48:45+08:00",
-      "author": "Che-Yu Wu",
-      "message": "🧬 [semiont] babel: ar 批次 9 篇（unified dispatcher, worker=nemo+nemo2+nemo3+nemo4）",
-      "articles": []
-    },
-    {
-      "hash": "422e6b2f47834a613e0edad9f1568239d2de901b",
-      "date": "2026-08-10T08:45:04+08:00",
-      "author": "Wu Che Yu",
-      "message": "Merge pull request #1305 from stantheman0128/fix/seo-meta-lang-scope-config",
       "articles": []
     }
   ]

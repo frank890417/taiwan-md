@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T12:46:25.053Z",
+  "generated_at": "2026-12-03T18:51:12.962Z",
   "routines": {
     "fetched_at": "2026-11-30T06:08:30+08:00",
-    "stale_hours": 86.6,
+    "stale_hours": 92.7,
     "items": [
       {
         "id": "twmd-feedback-triage",
@@ -13,10 +13,6 @@
         "last_fire": "2026-11-30T07:12:12+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -67,6 +63,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -75,13 +75,9 @@
         "cron": "30 0 * * *",
         "cadence_human": "每天 00:30",
         "enabled": true,
-        "status": "down",
-        "last_fire": "2026-11-30T00:50:15+08:00",
+        "status": "operational",
+        "last_fire": "2026-12-04T00:52:32+08:00",
         "grid14": [
-          {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
           {
             "date": "2026-11-21",
             "state": "fired"
@@ -133,6 +129,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "fired"
           }
         ]
       },
@@ -145,10 +145,6 @@
         "last_fire": "2026-11-30T06:03:09+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -199,6 +195,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -211,10 +211,6 @@
         "last_fire": "2026-11-29T03:17:29+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -264,6 +260,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -277,10 +277,6 @@
         "last_fire": "2026-11-30T05:15:16+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -331,6 +327,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -343,10 +343,6 @@
         "last_fire": null,
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "missed"
           },
@@ -396,6 +392,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -409,10 +409,6 @@
         "last_fire": "2026-11-30T08:44:49+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -463,6 +459,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -475,10 +475,6 @@
         "last_fire": "2026-11-29T01:03:01+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -528,6 +524,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -541,10 +541,6 @@
         "last_fire": "2026-07-18T19:09:26+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-21",
             "state": "missed"
           },
@@ -594,6 +590,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -607,10 +607,6 @@
         "last_fire": "2026-11-29T21:08:30+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -660,6 +656,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -673,10 +673,6 @@
         "last_fire": "2026-11-30T05:39:19+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -727,6 +723,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -739,10 +739,6 @@
         "last_fire": "2026-11-29T04:08:14+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -792,6 +788,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -805,10 +805,6 @@
         "last_fire": "2026-11-30T06:41:32+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-21",
             "state": "fired"
           },
@@ -859,6 +855,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -871,10 +871,6 @@
         "last_fire": "2026-06-14T08:03:52+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-21",
             "state": "missed"
           },
@@ -925,6 +921,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -937,10 +937,6 @@
         "last_fire": "2026-06-14T17:40:39+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-21",
             "state": "missed"
           },
@@ -991,6 +987,10 @@
           {
             "date": "2026-12-03",
             "state": "missed"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -1003,10 +1003,6 @@
         "last_fire": "2026-11-30T01:15:25+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -1056,6 +1052,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -1069,10 +1069,6 @@
         "last_fire": "2026-11-05T11:00:53+08:00",
         "grid14": [
           {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-21",
             "state": "idle"
           },
@@ -1123,6 +1119,10 @@
           {
             "date": "2026-12-03",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
+            "state": "idle"
           }
         ]
       },
@@ -1134,10 +1134,6 @@
         "status": "operational",
         "last_fire": "2026-11-29T02:06:19+08:00",
         "grid14": [
-          {
-            "date": "2026-11-20",
-            "state": "idle"
-          },
           {
             "date": "2026-11-21",
             "state": "idle"
@@ -1188,6 +1184,10 @@
           },
           {
             "date": "2026-12-03",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-04",
             "state": "idle"
           }
         ]
@@ -1349,13 +1349,19 @@
     {
       "ts": "2026-12-03",
       "level": "yellow",
-      "text": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,736 > 3000/day",
+      "text": "2026-12-02 可解析 404（cross-lang-slug+duplicated-lang-prefix+renamed-or-truncated+slug-variant+untranslated-demand）共 4,660 > 3000/day",
       "source": "reports/404-monitor/latest.json"
+    },
+    {
+      "ts": "2026-12-03",
+      "level": "yellow",
+      "text": "MEMORY.md 索引 inline 81 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "source": "MEMORY.md"
     },
     {
       "ts": "2026-12-02",
       "level": "yellow",
-      "text": "routine-live-state.json dump 齡 86.6h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
+      "text": "routine-live-state.json dump 齡 92.7h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
       "source": "routine-live-state.json"
     },
     {
@@ -1367,7 +1373,7 @@
     {
       "ts": "2026-10-23",
       "level": "yellow",
-      "text": "資料台灣 10/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 702 天）、nhi-coverage（年資料，期間到 2024-12-31，已 702 天）、rd-gdp（年資料，期間到 2024-12-31，已 702 天）、ghg-emissions（年資料，期間到 2024-12-31，已 702 天）、museums（年資料，期間到 2024-12-31，已 702 天） 等 10 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "text": "資料台灣 10/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 703 天）、nhi-coverage（年資料，期間到 2024-12-31，已 703 天）、rd-gdp（年資料，期間到 2024-12-31，已 703 天）、ghg-emissions（年資料，期間到 2024-12-31，已 703 天）、museums（年資料，期間到 2024-12-31，已 703 天） 等 10 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json"
     },
     {
@@ -1379,29 +1385,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-03T11:40:33Z",
-      "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 簡報下午段，黃魚鴞範例頁、第七幕對照今天、文字版、英文版上線"
+      "ts": "2026-12-03T18:46:54Z",
+      "conclusion": "in_progress",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] rewrite: 〈金馬獎〉補上第 63 屆得獎結果，最佳劇情片是香港的《善男信女》"
     },
     {
-      "ts": "2026-12-03T11:37:12Z",
+      "ts": "2026-12-03T18:42:59Z",
       "conclusion": "cancelled",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 心跳認領〈金馬獎〉得獎段補寫，記下本班起點週用量"
     },
     {
-      "ts": "2026-12-03T11:37:12Z",
+      "ts": "2026-12-03T18:40:13Z",
       "conclusion": "success",
-      "title": "Sticky viewport gate: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
+      "title": "PR Content Review: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
     },
     {
-      "ts": "2026-12-03T11:37:12Z",
+      "ts": "2026-12-03T18:40:13Z",
       "conclusion": "success",
-      "title": "Engineering contracts: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
+      "title": "Translation PR Check: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
     },
     {
-      "ts": "2026-12-03T11:37:12Z",
-      "conclusion": "success",
-      "title": "UI language gate: 🧬 [semiont] evolve: 介紹簡報有英文版了，/deck/en/，選單依語言自動連過去"
+      "ts": "2026-12-03T18:40:13Z",
+      "conclusion": "failure",
+      "title": "PR Frontmatter Gate: translate(ru): 八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天 -> formosa-fun-coast"
     }
   ]
 }

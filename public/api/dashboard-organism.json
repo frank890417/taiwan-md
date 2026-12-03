@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:46:12.401Z",
+  "lastUpdated": "2026-12-03T18:51:01.485Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 89,
-        "articlesLast30Days": 201,
+        "articlesLast7Days": 92,
+        "articlesLast30Days": 204,
         "totalArticles": 1198,
         "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 89,
+        "contributedLast7Days": 92,
         "newArticlesLast7Days": 6,
         "newArticlesLast30Days": 41,
         "contributedNewLast7Days": 6,
-        "updatedNotNewLast7Days": 83,
+        "updatedNotNewLast7Days": 86,
         "shadowScoreNewOnly": 70
       }
     },
@@ -44,7 +44,7 @@
           "citation_density": 94.9,
           "tool_freshness": 60,
           "drift_velocity": 90,
-          "external_rulers": 9.1
+          "external_rulers": 9.2
         }
       }
     },

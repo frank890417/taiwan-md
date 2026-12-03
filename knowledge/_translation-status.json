@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T05:26:39+08:00",
-    "zhCommitHead": "53160c346e",
+    "lastUpdated": "2026-12-04T05:34:57+08:00",
+    "zhCommitHead": "d5b7637178",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,24 +20,24 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1191,
-        "stale": 5,
+        "fresh": 1190,
+        "stale": 6,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1200,
-        "fresh": 1192,
-        "stale": 4,
+        "fresh": 1191,
+        "stale": 5,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1189,
-        "stale": 6,
+        "fresh": 1188,
+        "stale": 7,
         "metadata_stale": 4,
         "missing": 1,
         "orphan": 0
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1200,
-        "fresh": 1191,
-        "stale": 6,
+        "fresh": 1190,
+        "stale": 7,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
@@ -84,32 +84,32 @@
       },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1177,
-        "stale": 18,
+        "fresh": 1176,
+        "stale": 19,
         "metadata_stale": 4,
         "missing": 1,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1190,
-        "stale": 9,
+        "fresh": 1189,
+        "stale": 10,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1195,
-        "stale": 4,
+        "fresh": 1194,
+        "stale": 5,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1135,
-        "stale": 27,
+        "fresh": 1134,
+        "stale": 28,
         "metadata_stale": 37,
         "missing": 1,
         "orphan": 0
@@ -26522,20 +26522,18 @@
         "pt": {
           "path": "pt/Technology/taiwan-drone-industry.md",
           "translatedFrom": "Technology/台灣無人機產業.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:4412f50a29e8bcfe",
-          "sourceBodyHash": "sha256:6b0ed5d3cd521366",
-          "translatedAt": "2026-07-26T13:23:38+08:00",
+          "sourceCommitSha": "ee3d32420c",
+          "sourceContentHash": "sha256:010590ee74615f9e",
+          "sourceBodyHash": "sha256:5305a5360e454941",
+          "translatedAt": "2026-12-04T05:06:55+08:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 38757,
+          "bytes": 36881,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+12 -12"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-drone-industry.md",
@@ -41601,8 +41599,8 @@
       "zh": {
         "lastCommit": "be13f045",
         "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:593fb85bc3a75b2b",
-        "bodyHash": "sha256:0807c780995523b4"
+        "contentHash": "sha256:c319037b014f6d92",
+        "bodyHash": "sha256:e70331ca189709d8"
       },
       "translations": {
         "en": {
@@ -41618,8 +41616,8 @@
           "footnoteDefs": 92,
           "bytes": 81230,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "ja": {
           "path": "ja/Art/golden-horse-awards.md",
@@ -41634,8 +41632,8 @@
           "footnoteDefs": 92,
           "bytes": 91441,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "ko": {
           "path": "ko/Art/golden-horse-awards.md",
@@ -41650,8 +41648,8 @@
           "footnoteDefs": 92,
           "bytes": 80022,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "es": {
           "path": "es/Art/golden-horse-awards.md",
@@ -41667,9 +41665,7 @@
           "bytes": 91148,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "zh-moved-forward",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "reason": "footnote-loss (100→92)"
         },
         "fr": {
           "path": "fr/Art/golden-horse-awards.md",
@@ -41684,8 +41680,8 @@
           "footnoteDefs": 92,
           "bytes": 92692,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "vi": {
           "path": "vi/Art/golden-horse-awards.md",
@@ -41701,9 +41697,7 @@
           "bytes": 98216,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "zh-moved-forward",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "reason": "footnote-loss (100→92)"
         },
         "id": {
           "path": "id/Art/golden-horse-awards.md",
@@ -41719,9 +41713,7 @@
           "bytes": 85793,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "reason": "footnote-loss (100→92)"
         },
         "pt": {
           "path": "pt/Art/golden-horse-awards.md",
@@ -41736,8 +41728,8 @@
           "footnoteDefs": 92,
           "bytes": 88528,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "hi": {
           "path": "hi/Art/golden-horse-awards.md",
@@ -41752,8 +41744,8 @@
           "footnoteDefs": 92,
           "bytes": 169917,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "ar": {
           "path": "ar/Art/golden-horse-awards.md",
@@ -41768,8 +41760,8 @@
           "footnoteDefs": 92,
           "bytes": 116418,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "ru": {
           "path": "ru/Art/golden-horse-awards.md",
@@ -41784,8 +41776,8 @@
           "footnoteDefs": 92,
           "bytes": 143568,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         },
         "de": {
           "path": "de/Art/golden-horse-awards.md",
@@ -41800,8 +41792,8 @@
           "footnoteDefs": 92,
           "bytes": 87734,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (100→92)"
         }
       }
     },
@@ -53467,8 +53459,8 @@
           "sourceContentHash": "sha256:cfb51b6fe4e19819",
           "sourceBodyHash": "sha256:2b13237e3bf933e6",
           "translatedAt": "2026-12-03T20:05:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d5b76371",
+          "translationLastModified": "2026-12-04T05:26:39+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 25624,
@@ -58707,8 +58699,8 @@
           "sourceContentHash": "sha256:07abb9b1ef36b3ed",
           "sourceBodyHash": "sha256:915caa7c80782e1e",
           "translatedAt": "2026-12-03T20:05:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d5b76371",
+          "translationLastModified": "2026-12-04T05:26:39+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 27595,
@@ -100316,8 +100308,8 @@
           "sourceContentHash": "sha256:0a2e9d34ed77d047",
           "sourceBodyHash": "sha256:638fdd68f8ea4f60",
           "translatedAt": "2026-12-03T20:05:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d5b76371",
+          "translationLastModified": "2026-12-04T05:26:39+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 19087,
@@ -148290,8 +148282,8 @@
           "sourceContentHash": "sha256:3b0bbef1a2a8fb6f",
           "sourceBodyHash": "sha256:89629de55a5721c1",
           "translatedAt": "2026-12-03T20:05:21+08:00",
-          "translationLastCommit": "a1e2b6fc",
-          "translationLastModified": "2026-10-10T23:41:04+08:00",
+          "translationLastCommit": "d5b76371",
+          "translationLastModified": "2026-12-04T05:26:39+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 47085,
