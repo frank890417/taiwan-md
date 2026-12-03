@@ -64,10 +64,11 @@ for (const [from, to] of [
     fail(`index.html 找不到「${from}」，open-slide 版本可能改了模板`);
   html = html.replace(from, to);
 }
+// favicon 跟網站一樣（src/layouts/Layout.astro）：png＋ico＋apple-touch-icon（2026-12-03 哲宇：favicon 要跟 taiwan.md 相同）
 html = html.replace(/<link rel="icon"[^>]*>\n\s*/g, '');
 html = html.replace(
   '<meta charset="UTF-8" />',
-  '<meta charset="UTF-8" />\n    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />',
+  '<meta charset="UTF-8" />\n    <link rel="icon" type="image/png" href="/favicon.png" />\n    <link rel="icon" type="image/x-icon" href="/favicon.ico" />\n    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />',
 );
 
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -98,7 +99,9 @@ fs.writeFileSync(
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${TITLE}｜Taiwan.md</title>
     ${head}
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta http-equiv="refresh" content="0; url=${target}" />
     <script>location.replace(${JSON.stringify(target)} + location.search + location.hash);</script>
   </head>
