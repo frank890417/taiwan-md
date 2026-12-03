@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-04 twmd-babel-nightly — 大文章離開免費池的判準派工前就量得到，派工端卻等失敗八次才放手
+
+- **pattern**: `size-routing-rule-not-applied-at-claim`
+- **原則**：SQUEEZE §第五層寫明「單篇 > 40KB 或腳註 > 50 → 委派層，判準用篇幅不用失敗次數，因為篇幅在派工前就量得到」，dispatcher 也已經在派工時量腳註數（heavy-footnote ≥30 → structured-first），卻沒有把同一個量測接到「不派、寫進認領清單」這一步，於是超大篇照 forward 排序一路派進免費池，要累計失敗 8 次觸發 cascade_exhausted 才停
+- **觸發**：2026-12-04 00:40。dispatcher PID 82771 活著，20:00 後 14 筆只成功 1 筆、22:00 後零 commit，全卡在〈蔣萬安〉165KB／215 腳註與〈沈伯洋〉152KB／189 腳註（選舉凍結結束後十二語全 stale）。本班手動寫進 `.taiwanmd/babel-exclude-claims.tsv` 後兩個 worker 一分鐘內恢復產出 → memory/2026-12-04-005232-twmd-babel-nightly.md
+- **instances**：
+- **可能層級**：操作規則（門檻數字屬閾值調整，BECOME 鐵律 10，要 Full mode 席位定）
+- **相關**：REFLEXES #91（規則登記了但沒接到產線）；#38 (d) 的候選機械化「派前判得出必敗就不派」是同一個位置的另一種判準；差異在本條的判準是篇幅，派工前零成本可得
+- **verification_count**: 1
+
 ### 2026-11-29 twmd-routine-audit-weekly — exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute：見底時間連三班估錯，因為帳本記得到百分比、記不到那幾個小時是誰在用
 
 - **pattern**: `exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute`
