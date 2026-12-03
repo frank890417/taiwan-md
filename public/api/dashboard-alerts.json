@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:38:42.590Z",
+  "lastUpdated": "2026-12-03T00:38:20.008Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 4,
@@ -23,7 +23,7 @@
     {
       "id": "routine-livestate-stale",
       "severity": "yellow",
-      "message": "routine-live-state.json dump 齡 68.5h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
+      "message": "routine-live-state.json dump 齡 74.5h > 48h — data-refresh rider 沒跑 live dump（liveness 對賬失明）",
       "source": "routine-live-state.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-12-02"
