@@ -339,6 +339,7 @@ function wallSvg({
   attrs = '',
   mode = 'page', // page：網頁上看的（用頁面的濾鏡）；color、height：給 three.js 當貼圖（獨立 SVG，不用濾鏡）
   px = 2048,
+  ppt, // 貼圖每片磚幾像素（給了就照這個算寬高，牆用；沒給就是長邊 px）
 }) {
   const id = 'w' + (UID++).toString(36),
     Wd = cols * 100,
@@ -398,7 +399,9 @@ function wallSvg({
       : '';
     const clipT =
       clip === 'island' ? `<clipPath id="${id}c">${clipEl}</clipPath>` : '';
-    return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" width="${(px * cols) / Math.max(cols, rows)}" height="${(px * rows) / Math.max(cols, rows)}" class="${id}"><style>${st}</style><defs>${clipT}<clipPath id="isl"><path d="${coast}"/></clipPath></defs><rect width="${Wd}" height="${Ht}" fill="${H ? '#000' : cells[0][0]?.ground || CREAM}"/><g ${clipT ? `clip-path="url(#${id}c)"` : ''}>${g}${H ? '' : `<g class="fl">${content}</g>`}<g class="ln">${content}</g>${gr}</g></svg>`;
+    const tw = ppt ? cols * ppt : (px * cols) / Math.max(cols, rows),
+      th = ppt ? rows * ppt : (px * rows) / Math.max(cols, rows);
+    return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" width="${tw}" height="${th}" class="${id}"><style>${st}</style><defs>${clipT}<clipPath id="isl"><path d="${coast}"/></clipPath></defs><rect width="${Wd}" height="${Ht}" fill="${H ? '#000' : cells[0][0]?.ground || CREAM}"/><g ${clipT ? `clip-path="url(#${id}c)"` : ''}>${g}${H ? '' : `<g class="fl">${content}</g>`}<g class="ln">${content}</g>${gr}</g></svg>`;
   }
   const style = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}`;
   return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" class="${id}" ${attrs}><style>${style}</style><defs><clipPath id="${id}c">${clipEl}</clipPath></defs><g clip-path="url(#${id}c)">${grounds}<g class="fl" ${relief ? 'filter="url(#wob)"' : ''}>${content}</g><g class="ln" ${relief ? 'filter="url(#tube)"' : ''}>${content}</g>${gloss}${groutL}</g>${outline}</svg>`;
@@ -627,6 +630,14 @@ const WALLG = {
     core: t8(ZHUAN, 0.68),
     leaf: t8(XIANGSI, 0.8),
   },
+  // 12/03 傍晚加：20×8 的牆照規則輪釉底，七種才排得開（相鄰對角不重複）
+  kulian: {
+    ground: tone(KULIAN, 0.4),
+    a: BUTTER,
+    b: t8(KULIAN, 0.84),
+    core: CREAM,
+    leaf: t8(QING, 0.8),
+  },
 };
 const JC = {
   // 交會點的花色：要壓得住深底也壓得住釉白底，所以都取中間明度
@@ -754,6 +765,110 @@ function islandWall({
   });
 }
 
+// 丙：大面花磚牆（12/03 17:59 他：「繼續渲深色跟花磚牆(20*8)」）。乙的秩序放大，排法改成規則：
+//   一、棋盤：(i+j) 奇數是釉白磚，偶數是彩色磚
+//   二、標誌磚落在每隔四片的格子上（i、j 都是 4 的倍數加 2），20×8 是十片；每片是可變主視覺的一種
+//   三、彩色磚的釉底照 ((i+3j)/2) mod 7 輪，相鄰對角、隔一片都不會同色；中心花照 (i+2j) mod 8 輪，八個鄰居都不同
+//   四、標誌磚四角是玫瑰，其餘交會點棋盤輪圓扇、圓瓣；碰到標誌磚的邊不放邊花
+// 規則只看格子座標，所以牆可以一直往外長，任一塊窗口（i0、j0 起算）畫出來都跟整面牆對得上
+const WALL_GROUNDS = [
+  'qing',
+  'jiu',
+  'lanque',
+  'xiangsi',
+  'butter',
+  'kulian',
+  'zhuan',
+]; // 綠和綠、紫和紫在序列上隔三格，對角鄰居（差 1、2）不會撞色
+const mod = (a, n) => ((a % n) + n) % n;
+const isLogo = (i, j) => mod(i, 4) === 2 && mod(j, 4) === 2;
+function wallTile(i, j) {
+  if (isLogo(i, j)) {
+    const k = (i - 2) / 4 + ((j - 2) / 4) * 5;
+    const pal = WALL_GROUNDS[mod((i + 3 * j) / 2, 7)];
+    const fill = FILLS[mod(k, 4)],
+      leaves = mod(k, 2) === 0;
+    const p = PAL[pal];
+    return {
+      key: `logo|${pal}|${fill}|${leaves}`,
+      cell: {
+        ground: p.ground,
+        body: (leaves ? sprigsOf(p) : '') + islandBody(p, fill),
+      },
+    };
+  }
+  const g = mod(i + j, 2) ? 'cream' : WALL_GROUNDS[mod((i + 3 * j) / 2, 7)];
+  const b = BODY_KEYS[mod(i + 2 * j, 8)]; // 第一版用 (3i+j)，跟釉底的規則綁在一起，160 片只有 35 種；換成 (i+2j) 有 69 種
+  return { key: `${g}|${b}`, cell: bodyCell(g, b) };
+}
+function bigWall({
+  cols = 20,
+  rows = 8,
+  i0 = 0,
+  j0 = 0,
+  w = cols,
+  h = rows,
+  mode = 'page',
+  ppt,
+  attrs = '',
+} = {}) {
+  const cells = Array.from({ length: h }, (_, j) =>
+    Array.from({ length: w }, (_, i) => wallTile(i + i0, j + j0).cell),
+  );
+  const logoAt = (i, j) =>
+    i >= 0 && j >= 0 && i < cols && j < rows && isLogo(i, j);
+  const junction = (li, lj) => {
+    const i = li + i0,
+      j = lj + j0;
+    if (
+      logoAt(i - 1, j - 1) ||
+      logoAt(i, j - 1) ||
+      logoAt(i - 1, j) ||
+      logoAt(i, j)
+    )
+      return CORNERS.rose.draw(JC.rose);
+    const k = (i + j) % 2 ? 'fan' : 'daisy';
+    return CORNERS[k].draw(JC[k]);
+  };
+  const edge = (li, lj, dir) => {
+    const i = li + i0,
+      j = lj + j0;
+    if (dir === 'h')
+      return j > 0 && j < rows && !logoAt(i, j - 1) && !logoAt(i, j)
+        ? budEdge(edgeC)
+        : '';
+    return i > 0 && i < cols && !logoAt(i - 1, j) && !logoAt(i, j)
+      ? budEdge(edgeC)
+      : '';
+  };
+  return wallSvg({
+    cols: w,
+    rows: h,
+    cells,
+    junction,
+    edge,
+    mode,
+    ppt,
+    attrs,
+    // 貼圖不畫磚縫：three.js 裡磚是一片一片的，縫是真的縫
+    grout: mode === 'page' ? '#ebe4d3' : null,
+  });
+}
+function wallStats(cols = 20, rows = 8) {
+  const keys = [];
+  for (let j = 0; j < rows; j++)
+    for (let i = 0; i < cols; i++) keys.push(wallTile(i, j).key);
+  const kinds = [...new Set(keys)];
+  const n = (f) => kinds.filter(f).length;
+  return {
+    tiles: keys.length,
+    kinds: kinds.length,
+    logos: n((k) => k.startsWith('logo')),
+    cream: n((k) => k.startsWith('cream|')),
+    colored: n((k) => !k.startsWith('logo') && !k.startsWith('cream|')),
+  };
+}
+
 // ── 頁面 ───────────────────────────────────
 const word = (dark) => `<span class="lk-word">Taiwan<i>.md</i></span>`;
 const hdr = (svg, dark, label) =>
@@ -848,7 +963,7 @@ ${K.DEFS}
 </section>
 
 <section>
-  <header><span class="k">三</span><h2>兩套預設：淺色一套、深色一套</h2><p class="one">淺色預設用青釉（R5 L1 的深綠底，配色換成這一版的）。深色預設把底和島對調：釉白底、深青島。理由是深色頁首 #0f1b1f 上，任何深色的底都會融掉；釉白底也是實物花磚最常見的底色。</p></header>
+  <header><span class="k">三</span><h2>兩套預設：淺色一套、深色一套</h2><p class="one">淺色預設用青釉（R5 L1 的深綠底，配色換成這一版的）。深色預設把底和島對調：釉白底、深青島。理由是深色頁首 #0f1b1f 上，任何深色的底都會融掉。</p></header>
   <div class="presets">${PRESETS.map(presetBlock).join('')}</div>
   <div class="alt"><span class="t">${logoTile({ pal: DARK_ALT, corner: 'rose' })}</span><p>深色的另一個可能：不對調，同一片青釉把底提亮一階（${DARK_ALT.ground}，對深色頁首 ${K.contrast(DARK_ALT.ground, tokens.modes.dark.surface).toFixed(1)}:1）。好處是兩個模式是同一片；壞處是亮青底跟頁首的 .md（#45c2ab）撞色。我比較推對調那一組。</p></div>
   <p class="one" style="margin:18px 0 0;max-width:60em">favicon 做成一個檔（r6/favicon.svg），裡面兩套都有，瀏覽器在深色模式會自己換成深色那一套。這一頁的分頁就是用它。小圖示的邊怎麼處理（磚緣、內框線）是第三題，這輪先用「只有底和島」。</p>
@@ -881,6 +996,8 @@ export {
   wallSvg,
   logoTile,
   tileTexture,
+  bigWall,
+  wallStats,
   DEFS_PAGE,
 };
 const DEFS_PAGE = K.DEFS;
