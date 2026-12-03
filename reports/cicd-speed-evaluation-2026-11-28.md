@@ -848,7 +848,7 @@ CI 端要加 `actions/cache` 存兩層快取與輸出檔，照 OG 圖片那組 r
 
 ### 這一節的 commit 與 PR
 
-- PR：（待填）
+- PR：[frank890417/taiwan-md#2123](https://github.com/frank890417/taiwan-md/pull/2123)（分支 `claude/ci-content-cache`）
 - 量測用的分支 `claude/ci-content-cache-7b1cc6`（含量測 workflow 與兩個空 commit）與 `claude/ci-content-cache-bench-base` 不合併，合完刪除。PR 是另開的乾淨分支，只有程式、deploy.yml 與這份報告。
 - 還原：deploy.yml 刪掉 `Restore content cache` 與 `Save content cache` 兩步，腳本沒有快取時就是完整重算；連程式一起退就 revert 這個 PR。
 
