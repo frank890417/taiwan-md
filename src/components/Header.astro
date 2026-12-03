@@ -161,7 +161,10 @@ const navConfig = [
 // Mobile drawer sub-links per group（2026-07-24 mobile-nav redesign）：
 // data-driven，讓 drawer markup 收成單一 loop；emoji 統一放字首當視覺錨點。
 // 對應 desktop dropdown 的同一組目的地 — 兩邊改連結時要一起改。
-const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
+const mobileSubLinks: Record<
+  string,
+  { href: string; label: string; external?: boolean }[]
+> = {
   '/explore': [
     { href: navHref('/latest'), label: `🆕 ${t('nav.latest')}` },
     { href: navHref('/timeline'), label: `⏳ ${t('nav.timeline')}` },
@@ -206,6 +209,31 @@ const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
     { href: navHref('/semiont'), label: t('nav.semiont.cognitive') },
     { href: navHref('/semiont/newsroom'), label: t('nav.semiont.newsroom') },
     { href: navHref('/dashboard'), label: `🔬 ${t('nav.dashboard')}` },
+  ],
+  // 手機版「參與」第二層（2026-12-03 哲宇：一起補），目的地跟桌機版參與下拉選單相同；
+  // GitHub 不重複放，手機選單最底下已經有一列
+  '/contribute': [
+    {
+      href: `${navHref('/contribute')}#form`,
+      label: `📝 ${t('nav.contribute.submit')}`,
+    },
+    {
+      href: `${navHref('/contribute')}#token-donation`,
+      label: `🪙 ${t('nav.contribute.tokens')}`,
+    },
+    {
+      href: 'https://portaly.cc/taiwanmd/support?utm_source=taiwan.md&utm_medium=contribute_page&utm_campaign=support',
+      label: `💖 ${t('nav.contribute.support')}`,
+      external: true,
+    },
+    {
+      href: `${navHref('/contribute')}#organism`,
+      label: `🧬 ${t('nav.contribute.why')}`,
+    },
+    {
+      href: `${navHref('/contribute')}#cli`,
+      label: `🖥️ ${t('nav.contribute.cli')}`,
+    },
   ],
 };
 
@@ -796,6 +824,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                       {sub.map((s) => (
                         <a
                           href={s.href}
+                          target={s.external ? '_blank' : undefined}
+                          rel={s.external ? 'noopener' : undefined}
                           class="nav-link nav-sub-link"
                           onclick="document.querySelector('.nav-mobile').classList.remove('open')"
                         >
