@@ -224,6 +224,21 @@ jobs:
           path: public/og-images
           key: og-images-${{ hashFiles('scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
 
+      # ── 前置腳本的內容快取（2026-12-03，哲宇：「如果文章完全沒變，那就不用重算？」）──
+      # 搜尋索引：每篇文章用路徑＋內容的指紋存解析結果，每個輸出檔用輸入的指紋存上次產物
+      # （scripts/core/lib/content-manifest.mjs）。用內容當鍵，還原到哪一代都不會錯，
+      # 只差命中多少；快取壞掉或版本不符就完整重算。跟 OG 圖同樣 restore／save 拆開，
+      # 只在這次真的重算過時才存（下方 Save content cache）。
+      # 量測與產物比對：reports/cicd-speed-evaluation-2026-11-28.md 第十二節。
+      # 還原：刪掉這一步與 Save content cache（腳本沒有快取時就是完整重算）。
+      - name: Restore content cache
+        uses: actions/cache/restore@v5
+        with:
+          path: .cache/build-content
+          key: build-content-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            build-content-v1-
+
       - name: Build
         # Feedback widget config (2026-06-01). Unset → empty → resolveBackendKind()
         # falls back to 'github-only' (static GitHub-issue button), so the build is
@@ -272,6 +287,15 @@ jobs:
         run: |
           nohup bash scripts/ci/deploy-cloudflare-gated.sh dist > "$RUNNER_TEMP/cloudflare-deploy.log" 2>&1 &
           echo $! > "$RUNNER_TEMP/cloudflare-deploy.pid"
+      # 內容快取只在這次有重算時才存（腳本有更新快取就會寫 .cache/build-content.updated；
+      # 那個檔在快取資料夾外面，不會被存進去）。排在背景部署啟動之後，存檔的幾秒
+      # 藏在等部署的時間裡。Build 失敗時這一步不會跑，壞的產物不會進快取。
+      - name: Save content cache
+        if: hashFiles('.cache/build-content.updated') != ''
+        uses: actions/cache/save@v5
+        with:
+          path: .cache/build-content
+          key: build-content-v1-${{ github.run_id }}-${{ github.run_attempt }}
       # 等背景的 Cloudflare 部署跑完並印出結果。正式站在 Cloudflare，所以這一步失敗
       # 就是這次部署失敗。
       - name: Deploy to Cloudflare (result)
