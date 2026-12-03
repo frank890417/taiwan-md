@@ -22,6 +22,19 @@
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
+/*
+ * 內容小卡的 iframe 要透明，root 的 color-scheme 必須跟外層 iframe 元素一致：
+ * 兩邊不同時，瀏覽器會在 iframe 後面墊一層不透明的底色（亮色是白），
+ * 圓角和外圍 2px 就露出一圈框（2026-12-03 哲宇在深色嵌入中心看到）。
+ * 外層的配色我們管不到，多數網站沒宣告＝light，所以小卡一律宣告 light，
+ * 卡片本身的深淺色照舊由 data-theme 換 --id-*；小卡裡沒有原生表單控制項，宣告 light 不影響外觀。
+ * 對外程式碼的 iframe 也帶 color-scheme:light（buildEmbedSnippet），宣告深色的網站也對得上。
+ * 工具內嵌板的 body 不透明，不需要這條。
+ */
+:root[data-embed-sheet],
+:root[data-embed-sheet][data-theme='dark'] {
+  color-scheme: light;
+}
 .tf-embed--sheet {
   padding: 2px;
   background: transparent;

@@ -309,7 +309,7 @@ const faqs: { q: string; a: string }[] = [
                   title="示意：嵌在部落格裡的文章小卡"
                   tabindex="-1"
                   loading="eager"
-                  style="width:100%;border:0;"
+                  style="width:100%;border:0;color-scheme:light;"
                   height="230"></iframe>
               </div>
               <span class="mock-line"></span>
@@ -323,7 +323,7 @@ const faqs: { q: string; a: string }[] = [
               title="示意：用語小卡"
               tabindex="-1"
               loading="eager"
-              style="width:100%;border:0;"
+              style="width:100%;border:0;color-scheme:light;"
               height="260"></iframe>
           </div>
         </div>
@@ -652,7 +652,7 @@ const faqs: { q: string; a: string }[] = [
                   data-src={x.src}
                   title={`範例：${x.label}`}
                   loading="lazy"
-                  style="width:100%;border:0;"
+                  style="width:100%;border:0;color-scheme:light;"
                   height={x.height}
                 />
                 <button
@@ -877,7 +877,7 @@ const faqs: { q: string; a: string }[] = [
                     data-eb-preview
                     title="小卡預覽"
                     loading="lazy"
-                    style="width:100%;border:0;"
+                    style="width:100%;border:0;color-scheme:light;"
                     height="360"></iframe>
                 </div>
               </div>
@@ -1122,16 +1122,26 @@ const faqs: { q: string; a: string }[] = [
     });
 
   // ── 範例牆 ──
-  // iframe 的 src 在這裡才補上：跟著頁面目前的深淺色（不然系統深色、頁面淺色時會混搭）
-  const pageTheme =
-    document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  // iframe 的 src 在這裡才補上：跟著頁面目前的深淺色（不然系統深色、頁面淺色時會混搭）。
+  // 讀者載入後才在閱讀設定切深淺色時，也要跟著換（2026-12-03 哲宇切深色後卡片還是亮的）。
   const egFrames = [
     ...root.querySelectorAll<HTMLIFrameElement>('[data-eg-frame]'),
   ];
-  egFrames.forEach((f) => {
-    const u = new URL(f.dataset.src || '', location.origin);
-    u.searchParams.set('theme', pageTheme);
-    f.src = u.toString();
+  const pageTheme = () =>
+    document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+  function syncEgTheme() {
+    const theme = pageTheme();
+    egFrames.forEach((f) => {
+      const u = new URL(f.dataset.src || '', location.origin);
+      u.searchParams.set('theme', theme);
+      const next = u.toString();
+      if (f.src !== next) f.src = next;
+    });
+  }
+  syncEgTheme();
+  new MutationObserver(syncEgTheme).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['data-theme'],
   });
   window.addEventListener('message', (e) => {
     if (

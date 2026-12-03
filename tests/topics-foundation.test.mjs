@@ -430,6 +430,8 @@ test('buildEmbedSnippet：iframe 屬性轉義、帶調高 script、驗 origin', 
   );
   assert.ok(code.includes('title="房貸 &quot;試算&quot; &lt;2026&gt;"'));
   assert.ok(code.includes('height="700"'));
+  // 跟小卡 root 的 color-scheme 一致，iframe 背景才透明（embed-layout.css）
+  assert.ok(code.includes('color-scheme:light;'));
   assert.ok(code.includes("e.data.type !== 'twmd-embed-height'"));
   assert.ok(code.includes("e.origin !== 'https://taiwan.md'"));
   assert.ok(code.includes('frames[i].contentWindow === e.source'));

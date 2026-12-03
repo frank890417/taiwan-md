@@ -5,6 +5,7 @@
  * 內嵌板（EmbedLayout）高度變化時會對外層送
  *   { type: 'twmd-embed-height', height: <px> }
  * 這段程式碼裡的小段 script 收到後把對應的 iframe 調成同高。
+ * iframe 帶 color-scheme:light，跟內容小卡的 root 一致，背景才會透明（見 embed-layout.css）。
  */
 
 export const EMBED_MESSAGE_TYPE = 'twmd-embed-height';
@@ -36,7 +37,7 @@ export function buildEmbedSnippet(input: EmbedSnippetInput): string {
     /* 相對路徑：維持預設 origin */
   }
   return [
-    `<iframe src="${escapeAttr(input.src)}" title="${escapeAttr(input.title)}" loading="lazy" style="width:100%;border:0;" height="${height}"></iframe>`,
+    `<iframe src="${escapeAttr(input.src)}" title="${escapeAttr(input.title)}" loading="lazy" style="width:100%;border:0;color-scheme:light;" height="${height}"></iframe>`,
     '<script>',
     "window.addEventListener('message', function (e) {",
     `  if (e.origin !== '${origin}' || !e.data || e.data.type !== '${EMBED_MESSAGE_TYPE}') return;`,
