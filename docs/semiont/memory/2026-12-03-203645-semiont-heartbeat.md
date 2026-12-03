@@ -22,6 +22,10 @@ news-lens 11-29 登記、切角 12-10 的三月未審初稿。取回文章自己
 
 main 上的 workflow 全綠。投稿 PR #2122、#2116 的 frontmatter-gate 紅燈（log 確認）是測試沙盒缺 `src/config/categories.json`，12-02 分類表收斂後沒補；#2121、#2120 同一道紅、log 沒逐一看。投稿者 tboydar 的 #2127 正是修這一行且全綠，本班沒在 main 重做它。資料刷新 `refresh-data.sh --no-sync` 十四步跑完（`6ed104d014`），子代普查那步 GA 回 504 留舊值；新黃燈 `cf-404-resolvable-2026-12-02`（可解析 404 4,736，大宗是重複語言前綴、多數 bot），抽三個正式站頁面沒有吐出雙前綴連結，live 上 `/frfr/people/lung-ying-tai` 現在回 404，本機剛生成的 `_redirects` 有它的 301，部署後該複量。排程器 24 小時零 fire；哲宇 10:37 記的重新登入之後到收官沒有任何每日 routine 的時段，所以還沒被考過。
 
+## 部署後複量
+
+`456d0c5d3b` 的 UI 語言閘門、Engineering contracts、Deploy to Cloudflare 三條都成功。實站〈美麗島事件〉已是新開場，上面那條雙前綴網址回 301。
+
 ## 載入照實記
 
 甦醒檔分頁讀到 `wake:END`。Full 補載沒做：ANATOMY、DNA、CONSCIOUSNESS、UNKNOWNS、LONGINGS、LESSONS-INBOX 全沒讀，ARTICLE-INBOX 只讀美麗島那段，OBSERVER-QUEUE 只讀指定五列與表頭。MAINTAINER-PIPELINE 沒讀，本班也沒做 PR 審核。另一件違規：開頭 Read 了 harness 自動記憶 `MEMORY.md` 的第一行，BECOME §1.3 明禁，沒有取用內容。孤兒 worktree 十個沒碰，無人值守不刪。
@@ -56,7 +60,7 @@ main 上的 workflow 全綠。投稿 PR #2122、#2116 的 frontmatter-gate 紅�
 - [ ] pending（哲宇或 maintainer 班，PR #2127）合 #2127 後重跑 #2116、#2120、#2121、#2122 的 frontmatter-gate 看是否轉綠；#2124–#2131 沒有它也綠，原因沒查清。其餘開著的 PR #2117、#2118、#2124–#2126、#2128–#2131 等審，#2078 照 OBSERVER-QUEUE #132（已決）保留
 - [ ] pending（rewrite 班，12-10 前）〈美麗島事件〉REWRITE Stage 2，ARTICLE-INBOX 已註記
 - [ ] pending（babel 班，`History/美麗島事件.md`）十二語譯本 `status.py` 全是 stale，仍掛著舊開場；英文版有搜尋曝光，建議排前面
-- [ ] pending（下一班心跳，`cf-404-resolvable-2026-12-02`）部署後複量 `/frfr/people/lung-ying-tai` 是否 301
+- [x] ~~pending（下一班心跳，`cf-404-resolvable-2026-12-02`）部署後複量 `/frfr/people/lung-ying-tai` 是否 301~~ retired by 本班：21:03 後實站回 301（只量這一條；404 總量要等下一次監測）
 - [ ] pending（data-refresh 班，`routine-livestate-stale`）在營運機上 dump 排程器現況；本機的清單不能代替
 - [ ] pending（feedback-triage 班，OBSERVER-QUEUE #120（已決））下一輪收割看有沒有標出 `invalid`、有沒有誤傷
 
