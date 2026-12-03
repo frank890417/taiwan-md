@@ -64,6 +64,8 @@ public/api/random.json
 public/api/search-index.json
 public/api/search-minisearch.json
 public/api/search-minisearch-*.json
+# 前置腳本的內容定址快取（scripts/core/lib/content-manifest.mjs；CI 用 actions/cache 存）
+.cache/
 
 # ═══ 自動生成的資料檔案（由 npm run prebuild 在 CI 重生，不該進 git）═══
 # 對應 PR #551 洞察（dreamline2 誤 commit auto-generated JSON）：
