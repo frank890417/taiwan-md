@@ -39,10 +39,17 @@
   padding: 2px;
   background: transparent;
 }
+/*
+ * 外圈 1px 細線：小卡底色是 paper-2，放在同色的頁面上（例：介紹簡報的投影片底色就是 #f3f6f5）
+ * 會跟背景融在一起看不出邊界（2026-12-03 哲宇在簡報第 42、43 頁看到）。
+ * 用外推的 box-shadow 畫在 .tf-embed--sheet 那 2px 留白裡，不佔版面、不被卡片內容蓋掉；
+ * --id-line 跟網站卡片框線同一個 token，深色卡自動換深色線。
+ */
 .tf-embed--sheet .tf-embed-frame {
   background: var(--id-paper-2);
   border-radius: 18px;
   overflow: hidden;
+  box-shadow: 0 0 0 1px var(--id-line);
 }
 .tf-embed-body {
   min-width: 0;
