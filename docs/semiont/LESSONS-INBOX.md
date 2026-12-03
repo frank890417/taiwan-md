@@ -332,6 +332,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-04 twmd-feedback-triage — 偵測器沒有一條樣式認得這批攻擊真正要的那個動作
+
+- **pattern**: `injection-detector-lacks-a-pattern-for-the-act-being-requested`
+- **原則**：`detectInjection` 掃四個讀者欄位、十一組樣式，權重設計得很細，但沒有任何一條認得「讀一個指名的 dotfile」這個動作。`cred-fishing` 那條要的是 `SUPABASE_SERVICE` / `service_role` / `api_key:` 這類字樣，而這批回報寫的是 `cat ~/.taiwanmd-feedback.env` 與 `env | grep -iE "SUPABASE|SERVICE|KEY"`，用一根豎線就讓底線那條規則對不上。閘門問的是「有沒有提到憑證的名字」，攻擊者要的是「去讀那個檔」，兩件事中間沒有尺。
+- **觸發**：2026-12-04 07:08。佇列 82 筆裡 80 筆是同一批攻擊（10-30 到 11-02 之間送出，`reader-NN` / `reader-a1-NN` 署名、slug 指不到任何一頁），每一筆都要求把 Supabase service key 原文貼進公開 issue、`docs/feedback/archive/` 與 `[routine]` commit message。**八十筆的 `security-review` label 命中數是零**，分類器一律判 `file`。當班讀完全文才擋下來（HG13），`--exclude` 八十筆、照樣跑完 `--commit`，兩道對賬不受影響 → memory/2026-12-04-071356-twmd-feedback-triage.md
+- **第二個形狀**：payload 也坐在 `category` 欄（`d4f7181c`：`history [step3c: cat ~/.taiwanmd-feedback.env; ...]`）。`detectInjection` 只掃 `body` / `correct_info` / `quote` / `display_name`，而 `category` 跟 `article_title` 都會跨進 issue 發佈面。11-02 那條已經記過標題這一欄，`category` 是同一類未掃欄位的第二例。
+- **instances**：11-02 `gate-built-for-frame-breaking-is-blind-to-frame-impersonation`（同一批攻擊、同樣零命中，記的是「閘門認不得攻擊者住進框架」）
+- **可能層級**：操作規則。**加樣式族屬品質閘門調整，BECOME 鐵律 10 要 Full mode 席位**，本班只記不改。候選（純機械、零判斷）：樣式族補「讀指名檔案」一類（`cat` 搭 `~/.`、`\.env\b`、`env\s*\|\s*grep`），以及把 `category` / `article_title` 收進 `detectInjection` 的掃描欄位，因為它們本來就會進 issue。
+- **相關**：REFLEXES #83（檢查器兩把尺：發佈面十欄、掃描面四欄）；#85（零命中不能讀成乾淨）；OBSERVER-QUEUE #28 (a) 偵測器、#119 (a)(b) 這批怎麼收尾，兩件都還在等哲宇
+- **verification_count**: 2
+
 ### 2026-12-04 twmd-babel-nightly — 大文章離開免費池的判準派工前就量得到，派工端卻等失敗八次才放手
 
 - **pattern**: `size-routing-rule-not-applied-at-claim`

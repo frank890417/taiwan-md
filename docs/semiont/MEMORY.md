@@ -363,3 +363,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-04 | 060743-twmd-data-refresh-am | 早班刷新十四步全過、16 個 dashboard 零過期；排程鏡像停四天後換新，三條昨天有 fire 的 routine 第一次被看出零 git 痕跡；手抄 dump 漏 description 補回 | 鏡像過期時「不知道」長得跟「沒事」一樣 | [→](memory/2026-12-04-060743-twmd-data-refresh-am.md) |
 | 2026-12-04 | 061449-twmd-embeddings-nightly | 隔三晚重建 13 語 15,453 向量零失敗；分岔加衝突檔正被寫，改對本機 HEAD 建，看門狗途中已合併，快轉推上 `a704d35711` | 分岔的合併已有看門狗負責，pipeline 自行合併段早於它 | [→](memory/2026-12-04-061449-twmd-embeddings-nightly.md) |
 | 2026-12-04 | 064227-twmd-spore-harvest-am | Chrome 擴充功能連兩班沒連上，開視窗也救不回；登出視角讀 #177 三則留言，一則建議用語卡改「中國大陸」為「中國」，寫成 framing 待決交哲宇；零數字寫入 | 收割的眼睛只有一層，那層斷了，回覆分頁五天沒人看 | [→](memory/2026-12-04-064227-twmd-spore-harvest-am.md) |
+| 2026-12-04 | 071356-twmd-feedback-triage | 佇列 82 筆，80 筆是索取 service key 的攻擊列、偵測器零命中，HG13 讀完全文擋下；排除後開兩位真讀者 #2142〈戰鬥陀螺〉格式、#2143 清治時期論據；HG14 首次救援 | 每一步都做對，讀者還是等了三十二天 | [→](memory/2026-12-04-071356-twmd-feedback-triage.md) |
