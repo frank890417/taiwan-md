@@ -11,6 +11,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { readDeck, toMarkdown, toNoscript } from './deck-text.mjs';
 
 const DECK = path.resolve(
   path.dirname(new URL(import.meta.url).pathname),
@@ -71,6 +72,40 @@ html = html.replace(
   '<meta charset="UTF-8" />\n    <link rel="icon" type="image/png" href="/favicon.png" />\n    <link rel="icon" type="image/x-icon" href="/favicon.ico" />\n    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />',
 );
 
+// 文字版：簡報內容全靠 JavaScript 畫出來，AI 爬蟲與搜尋引擎多半讀不到。
+// 從原稿讀出每頁標題、畫面文字、講稿，輸出 /deck/outline.md，也塞進播放頁的 <noscript>。
+const OUTLINE = 'outline.md';
+const slideUrl = `https://taiwan.md${BASE}s/${SLIDE_ID}/`;
+const deckText = readDeck(path.join(DECK, 'slides', SLIDE_ID, 'index.tsx'));
+const today = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Asia/Taipei',
+}).format(new Date());
+const vitals = JSON.parse(
+  fs.readFileSync(
+    path.resolve(DECK, '../public/api/dashboard-vitals.json'),
+    'utf8',
+  ),
+);
+const textIntro = [
+  `這是 Taiwan.md 介紹簡報（https://taiwan.md${BASE}）的文字版：每一頁的標題、畫面上的文字和講稿，給搜尋引擎、AI，以及不方便看投影片的人。`,
+  `簡報播放時，數字即時讀取 taiwan.md 的公開資料；下面每頁裡的數字是寫在原稿裡的快照。建置這份文字版時（${today}）的實際數字：${vitals.totalArticles.toLocaleString('en-US')} 篇文章、${Object.keys(vitals.languageCoverage).length} 種語言、${vitals.contributors} 位貢獻者。最新數字見 https://taiwan.md/api/dashboard-vitals.json。`,
+  `內容授權 CC BY-SA 4.0。`,
+];
+const textOpts = {
+  title: `${TITLE}（文字版）`,
+  intro: textIntro,
+  slideUrl,
+  notesLabel: '講稿：',
+  mdUrl: `${BASE}${OUTLINE}`,
+  mdLabel: '文字版（Markdown）',
+};
+const outlineMd = toMarkdown(deckText, textOpts);
+const noscript = toNoscript(deckText, textOpts);
+html = html.replace(
+  '</title>',
+  `</title>\n    <link rel="alternate" type="text/markdown" href="${BASE}${OUTLINE}" title="${esc(TITLE)}（文字版）" />`,
+);
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(tmp, OUT, { recursive: true });
 fs.rmSync(tmp, { recursive: true, force: true });
@@ -78,15 +113,21 @@ for (const f of fs.readdirSync(path.join(OUT, 'assets'))) {
   if (/^favicon-/.test(f)) fs.rmSync(path.join(OUT, 'assets', f));
 }
 
-// 每個路由一份 index.html：播放、講者模式、嵌入
+// 每個路由一份 index.html：播放、講者模式、嵌入（文字版只放播放頁）
+if (!html.includes('</body>')) fail('index.html 找不到 </body>');
 for (const route of [
   `s/${SLIDE_ID}`,
   `s/${SLIDE_ID}/presenter`,
   `s/${SLIDE_ID}/embed`,
 ]) {
   fs.mkdirSync(path.join(OUT, route), { recursive: true });
-  fs.writeFileSync(path.join(OUT, route, 'index.html'), html);
+  const page =
+    route === `s/${SLIDE_ID}`
+      ? html.replace('</body>', `${noscript}\n  </body>`)
+      : html;
+  fs.writeFileSync(path.join(OUT, route, 'index.html'), page);
 }
+fs.writeFileSync(path.join(OUT, OUTLINE), outlineMd);
 
 // /deck/ 本身：轉進簡報，保留 ?p= 與 #
 const target = `${BASE}s/${SLIDE_ID}/`;
@@ -106,7 +147,7 @@ fs.writeFileSync(
     <script>location.replace(${JSON.stringify(target)} + location.search + location.hash);</script>
   </head>
   <body>
-    <p><a href="${target}">打開 Taiwan.md 介紹簡報</a></p>
+    <p><a href="${target}">打開 Taiwan.md 介紹簡報</a> · <a href="${BASE}${OUTLINE}">文字版</a></p>
   </body>
 </html>
 `,
