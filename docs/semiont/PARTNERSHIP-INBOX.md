@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'canonical'
 apoptosis: 'candidate'
 current_version: 'v1.1'
-last_updated: 2026-09-09
-last_session: '2026-09-09-140605-opentwbench'
+last_updated: 2026-12-03
+last_session: '2026-12-03-semiont-mainline（嘉義台灣花磚博物館 idea 入列：一片獨一無二的花磚＝支持 Taiwan.md）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'OBSERVER-QUEUE.md'
@@ -42,6 +42,21 @@ upstream_canonical:
 ---
 
 ## 📥 Active / Pending
+
+### 嘉義台灣花磚博物館（一片獨一無二的花磚＝支持 Taiwan.md）
+
+- **模式**: 商品／工藝合作（有交付物的支持）＋社群參與可見化
+- **階段**: `idea`（2026-12-03 哲宇提出）
+- **價值交換**: Taiwan.md 給每片不重複的花磚圖樣（花磚識別 v3 的生成文法）、站上的線上花磚牆與文章曝光 ←→ 博物館給燒製與出貨能力、花磚工藝的專業與故事。支持者付錢買一片自己的花磚，背面有 QR code，掃了看到這片磚在線上花磚牆的位置
+- **下一步**: 等花磚識別 v3 定案（tile-identity-v3 session，chief-1110-22）後，Semiont 寫合作 brief，交哲宇決定要不要、什麼時候接觸館方（owner：Semiont 備 brief，哲宇接觸）
+- **Notes**:
+  - 哲宇原話（2026-12-03 11:36）：「可以到時候跟花磚博物館合作，每個花磚都是獨一無二可以購買支持taiwan.md 然後後面有qrcode＋線上可以看到大家組成的花磚牆面」
+  - 跟參與擴展研究對得上：[design-participation-architecture-2026-12-02.md §6.3](../../reports/design-participation-architecture-2026-12-02.md) 建議「有交付物的群募」、交給專業出貨，最大的卡點是誰出貨與客服。館方有復刻生產，可能剛好補上這一塊
+  - **要先問館方的可行性**：老花磚是乾式壓模，每片換一個模具成本高。「獨一無二」比較可能做在同一組模具上的釉色組合，或用陶瓷轉印。這題決定生成文法要怎麼設計，brief 第一題就問
+  - **圖樣用我們自己生成的**：館藏圖樣沒有公開授權條款（2026-11-10 查），用識別 v3 文法生成的圖樣可以避開館藏授權問題，館方提供的是工藝與燒製
+  - **法規與錢**：有對價的商品一般不適用《公益勸募條例》，但仍在研究報告列的 8 題律師諮詢裡（`reports/research/2026-12/participation/external-funding.md`）；參與研究決定表第 6 項建議「資金政策＋諮詢先行」，這條排在那之後
+  - **線上花磚牆**：每片磚一個頁面（圖樣、編號、在牆上的位置），支持者具名要本人選擇加入，不預設公開姓名
+  - 關聯：ARTICLE-INBOX〈台灣花磚〉NEW P0（博物館寫成其中一節）；花磚識別 v3 還沒定的第 6 題就是「要不要找花磚博物館」
 
 ### 泛科學 PanSci
 
