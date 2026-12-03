@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T04:44:55+08:00",
-    "zhCommitHead": "400ee3b7b7",
+    "lastUpdated": "2026-12-04T05:05:57+08:00",
+    "zhCommitHead": "03e657e7b3",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1187,
-        "stale": 8,
+        "fresh": 1188,
+        "stale": 7,
         "metadata_stale": 4,
         "missing": 1,
         "orphan": 0
@@ -60,9 +60,9 @@
       },
       "vi": {
         "total_zh": 1200,
-        "fresh": 1187,
-        "stale": 12,
-        "metadata_stale": 1,
+        "fresh": 1189,
+        "stale": 11,
+        "metadata_stale": 0,
         "missing": 0,
         "orphan": 0
       },
@@ -92,24 +92,24 @@
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 9,
-        "metadata_stale": 2,
+        "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1194,
-        "stale": 5,
+        "fresh": 1195,
+        "stale": 4,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1134,
-        "stale": 28,
+        "fresh": 1135,
+        "stale": 27,
         "metadata_stale": 37,
         "missing": 1,
         "orphan": 0
@@ -9516,18 +9516,18 @@
         "vi": {
           "path": "vi/Economy/taiwan-smes-and-hidden-champions.md",
           "translatedFrom": "Economy/台灣中小企業與隱形冠軍.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:9e85b1332b7523ce",
-          "sourceBodyHash": "sha256:aa9670656fd12067",
-          "translatedAt": "2026-09-19T01:37:22+08:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:07b49e94d8bb00c4",
+          "sourceBodyHash": "sha256:6a5cae772372b549",
+          "translatedAt": "2026-12-03T20:05:15+08:00",
           "translationLastCommit": "907839df",
           "translationLastModified": "2026-09-19T05:34:44+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 17167,
+          "footnoteDefs": 9,
+          "bytes": 18861,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/taiwan-smes-and-hidden-champions.md",
@@ -9596,18 +9596,18 @@
         "ru": {
           "path": "ru/Economy/taiwan-smes-and-hidden-champions.md",
           "translatedFrom": "Economy/台灣中小企業與隱形冠軍.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:9e85b1332b7523ce",
-          "sourceBodyHash": "sha256:aa9670656fd12067",
-          "translatedAt": "2026-08-05T00:31:28+08:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:07b49e94d8bb00c4",
+          "sourceBodyHash": "sha256:6a5cae772372b549",
+          "translatedAt": "2026-12-03T20:58:13.678423+00:00",
           "translationLastCommit": "7b0c2b4c",
           "translationLastModified": "2026-08-05T05:32:56+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 21146,
+          "footnoteDefs": 9,
+          "bytes": 25308,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/taiwan-smes-and-hidden-champions.md",
@@ -53364,8 +53364,8 @@
           "sourceContentHash": "sha256:cfb51b6fe4e19819",
           "sourceBodyHash": "sha256:2b13237e3bf933e6",
           "translatedAt": "2026-12-03T20:05:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "03e657e7",
+          "translationLastModified": "2026-12-04T04:44:55+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 19266,
@@ -56384,20 +56384,18 @@
         "ko": {
           "path": "ko/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "21cf7bc167",
-          "sourceContentHash": "sha256:2c219e346ff9d935",
-          "sourceBodyHash": "sha256:be88d712b2f83b31",
-          "translatedAt": "2026-12-02T11:17:34.856650+00:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-03T20:05:11+08:00",
           "translationLastCommit": "25fb6532",
           "translationLastModified": "2026-12-02T20:31:39+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 26705,
+          "bytes": 30936,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+59 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Lifestyle/transportation-system.md",
@@ -56542,20 +56540,18 @@
         "de": {
           "path": "de/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "8790dbf1a",
-          "sourceContentHash": "sha256:241f6e09e82258d9",
-          "sourceBodyHash": "sha256:8b4f70704fe27d7e",
-          "translatedAt": "2026-09-22T08:09:32+08:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-03T20:05:24+08:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 27535,
+          "bytes": 30524,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+66 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -100219,8 +100215,8 @@
           "sourceContentHash": "sha256:0a2e9d34ed77d047",
           "sourceBodyHash": "sha256:638fdd68f8ea4f60",
           "translatedAt": "2026-12-03T20:05:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "03e657e7",
+          "translationLastModified": "2026-12-04T04:44:55+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13295,
@@ -148304,20 +148300,18 @@
         "ar": {
           "path": "ar/People/rainie-yang.md",
           "translatedFrom": "People/楊丞琳.md",
-          "sourceCommitSha": "4b6d28c54",
+          "sourceCommitSha": "0511ada513",
           "sourceContentHash": "sha256:3b0bbef1a2a8fb6f",
           "sourceBodyHash": "sha256:89629de55a5721c1",
-          "translatedAt": "2026-07-25T15:39:23+08:00",
+          "translatedAt": "2026-12-03T20:05:21+08:00",
           "translationLastCommit": "a1e2b6fc",
           "translationLastModified": "2026-10-10T23:41:04+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 46349,
+          "bytes": 47085,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/rainie-yang.md",
@@ -152898,20 +152892,18 @@
         "vi": {
           "path": "vi/People/chen-yu-hsun-taiwan-comedy-film-magician.md",
           "translatedFrom": "People/陳玉勳.md",
-          "sourceCommitSha": "afc244ca1",
-          "sourceContentHash": "sha256:bc132f506d9946e5",
+          "sourceCommitSha": "d0a3d68bdb",
+          "sourceContentHash": "sha256:1991c8045c2f2c40",
           "sourceBodyHash": "sha256:ae4d7d2f8418495d",
-          "translatedAt": "2026-10-15T12:42:53+08:00",
+          "translatedAt": "2026-12-03T20:05:15+08:00",
           "translationLastCommit": "a5ed9707",
           "translationLastModified": "2026-10-15T16:25:49+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 16558,
+          "bytes": 16883,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/chen-yu-hsun-taiwan-comedy-film-magician.md",
