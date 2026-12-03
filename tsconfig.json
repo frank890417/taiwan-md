@@ -1,5 +1,10 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", "docs/semiont/harvest/ui", "docs/semiont/harvest/backend"]
+  "exclude": [
+    "dist",
+    "docs/semiont/harvest/ui",
+    "docs/semiont/harvest/backend",
+    "deck"
+  ]
 }

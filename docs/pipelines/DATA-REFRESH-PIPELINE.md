@@ -176,7 +176,7 @@ bash scripts/tools/refresh-data.sh
 | Step   | 內容                                                                                   | Output                                                       |
 | ------ | -------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
 | 1      | git sync (auto-stash + rebase pull)                                                    | (sync)                                                       |
-| 2      | fetch-sense-data.sh                                                                    | dashboard-analytics.json                                     |
+| 2      | fetch-sense-data.sh（含 [3b] fetch-analytics-history.py，2026-12-03 起）               | dashboard-analytics.json＋dashboard-analytics-history.json   |
 | 3      | sync-translations-json.py                                                              | knowledge/\_translations.json                                |
 | 4      | generate-spore-records.py + generate-dashboard-spores.py (SPORE-HARVESTS body primary) | spores.json + dashboard-spores.json                          |
 | 5      | i18n-coverage-audit.sh                                                                 | dashboard-i18n.json                                          |

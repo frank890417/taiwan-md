@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taiwan.md 介紹簡報｜Taiwan.md</title>
+    <meta name="description" content="一份可以直接拿去講的 Taiwan.md 簡報：為什麼需要它、文章怎麼寫成、它怎麼自己長大、多語主權與嵌入功能。數字即時讀取 taiwan.md 公開資料。" />
+    <meta property="og:title" content="Taiwan.md 介紹簡報" />
+    <meta property="og:description" content="一份可以直接拿去講的 Taiwan.md 簡報：為什麼需要它、文章怎麼寫成、它怎麼自己長大、多語主權與嵌入功能。數字即時讀取 taiwan.md 公開資料。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://taiwan.md/deck/" />
+    <meta property="og:image" content="https://taiwan.md/images/taiwan-social.jpg" />
+    <link rel="canonical" href="https://taiwan.md/deck/" />
+    <style>html{background-color:oklch(99% 0 0)}html.dark{background-color:oklch(14.5% 0 0)}html[data-translucent]{background-color:#0000}</style>
+    <script>
+      // Apply the stored theme before first paint; next-themes only runs
+      // after the bundle loads, which flashes white for dark-mode users.
+      let stored = null;
+      try {
+        stored = localStorage.getItem('theme');
+      } catch (_) {}
+      const dark =
+        stored === 'dark' ||
+        (stored !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.classList.toggle('dark', dark);
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+      if (window.openSlideDesktop) {
+        document.documentElement.dataset.shell = 'desktop';
+        if (window.openSlideDesktop.translucent) document.documentElement.dataset.translucent = '';
+      }
+    </script>
+    <script type="module" crossorigin src="/deck/assets/index-DtJ6UKXA.js"></script>
+    <link rel="stylesheet" crossorigin href="/deck/assets/index-CDURtpUo.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

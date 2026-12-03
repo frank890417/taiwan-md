@@ -97,6 +97,18 @@ else
 fi
 echo ""
 
+# 3b. 365 天逐日歷史 → public/api/dashboard-analytics-history.json（非致命；簡報折線圖用）
+echo -e "${BLU}[3b]${RST} GA4 + SC daily history (365d)..."
+if python3 scripts/tools/fetch-analytics-history.py > /tmp/analytics-history.log 2>&1; then
+  echo -e "   ${GRN}✅ success${RST}"
+  grep -E '^✅' /tmp/analytics-history.log | sed 's/^/   /'
+else
+  echo -e "   ${YEL}⚠️  skipped${RST}"
+  head -3 /tmp/analytics-history.log
+fi
+rm -f /tmp/analytics-history.log
+echo ""
+
 echo -e "${DIM}═══════════════════════════════════${RST}"
 echo -e "${GRN}📁 Cache files:${RST}"
 ls -la "$CONFIG_DIR/cache/" 2>/dev/null | grep -E 'latest\.json$' | awk '{print "   "$NF}'

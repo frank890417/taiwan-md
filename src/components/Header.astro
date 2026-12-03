@@ -203,6 +203,8 @@ const mobileSubLinks: Record<
     { href: `${navHref('/about')}#team`, label: `👥 ${t('nav.about.team')}` },
     { href: `${navHref('/about')}#faq`, label: `❓ ${t('nav.about.faq')}` },
     { href: navHref('/changelog'), label: `📝 ${t('nav.about.changelog')}` },
+    // 介紹簡報只有中文一份、不分語言，不走 navHref
+    { href: '/deck/', label: `🎞️ ${t('nav.about.deck')}` },
   ],
   '/semiont': [
     // cognitive / newsroom 的 i18n 字串已內含字尾 emoji，不重複加
@@ -373,6 +375,10 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         </a>
                         <a href={navHref('/changelog')} class="dropdown-item">
                           📝 {t('nav.about.changelog')}
+                        </a>
+                        {/* 介紹簡報只有中文一份、不分語言（public/deck/，原始碼 deck/），所以不走 navHref */}
+                        <a href="/deck/" class="dropdown-item">
+                          🎞️ {t('nav.about.deck')}
                         </a>
                       </div>
                     </div>
