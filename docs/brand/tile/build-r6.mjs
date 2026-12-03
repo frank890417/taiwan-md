@@ -337,6 +337,8 @@ function wallSvg({
   grout = '#ebe4d3',
   relief = true,
   attrs = '',
+  mode = 'page', // page：網頁上看的（用頁面的濾鏡）；color、height：給 three.js 當貼圖（獨立 SVG，不用濾鏡）
+  px = 2048,
 }) {
   const id = 'w' + (UID++).toString(36),
     Wd = cols * 100,
@@ -385,6 +387,19 @@ function wallSvg({
     clip === 'island' && island.outline
       ? `<path d="${coast}" transform="${island.transform}" fill="none" stroke="${island.outline}" stroke-width="${island.outlineW / island.scale}" stroke-linejoin="round" vector-effect="none"/>`
       : '';
+  if (mode !== 'page') {
+    // 貼圖：color＝釉面顏色＋凸線的顏色；height＝凸線白、磚面灰、磚縫黑（three.js 拿去算凸起與法線）
+    // 不裁圓角（圓角交給 3D 的磚體），島的裁切 #isl 寫進這個檔裡，獨立可用
+    const H = mode === 'height';
+    const st = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${H ? '#fff' : line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}`;
+    const g = H ? grounds.replace(/fill="[^"]*"/g, 'fill="#3a3a3a"') : grounds;
+    const gr = groutL
+      ? groutL.replace(/stroke="[^"]*"/, `stroke="${H ? '#000' : grout}"`)
+      : '';
+    const clipT =
+      clip === 'island' ? `<clipPath id="${id}c">${clipEl}</clipPath>` : '';
+    return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" width="${(px * cols) / Math.max(cols, rows)}" height="${(px * rows) / Math.max(cols, rows)}" class="${id}"><style>${st}</style><defs>${clipT}<clipPath id="isl"><path d="${coast}"/></clipPath></defs><rect width="${Wd}" height="${Ht}" fill="${H ? '#000' : cells[0][0]?.ground || CREAM}"/><g ${clipT ? `clip-path="url(#${id}c)"` : ''}>${g}${H ? '' : `<g class="fl">${content}</g>`}<g class="ln">${content}</g>${gr}</g></svg>`;
+  }
   const style = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}`;
   return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" class="${id}" ${attrs}><style>${style}</style><defs><clipPath id="${id}c">${clipEl}</clipPath></defs><g clip-path="url(#${id}c)">${grounds}<g class="fl" ${relief ? 'filter="url(#wob)"' : ''}>${content}</g><g class="ln" ${relief ? 'filter="url(#tube)"' : ''}>${content}</g>${gloss}${groutL}</g>${outline}</svg>`;
 }
@@ -413,6 +428,33 @@ function logoTile(
     grout: null,
     attrs: `class="tile" ${attrs}`,
   }).replace(/class="(w[0-9a-z]+)" class="tile"/, 'class="$1 tile"');
+}
+// 同一片磚的 three.js 貼圖（color／height），圖樣跟 logoTile 完全同一份
+function tileTexture(
+  { pal, corner = 'rose', fill = '兩色', leaves = true },
+  mode,
+  px = 2048,
+) {
+  const p = PAL[pal] || pal;
+  return wallSvg({
+    cols: 1,
+    rows: 1,
+    cells: [
+      [
+        {
+          ground: p.ground,
+          body:
+            (leaves && corner !== 'leafx' ? sprigsOf(p) : '') +
+            islandBody(p, fill),
+        },
+      ],
+    ],
+    junction: () => CORNERS[corner].draw(p),
+    line: p.line,
+    grout: null,
+    mode,
+    px,
+  });
 }
 
 // 種子 → 一片。規則調到每一片都能用，不靠挑種子。
@@ -830,10 +872,24 @@ ${K.DEFS}
 <li>還沒做：標準字轉外框、手機寬度檢查、牆的磚數與樣式排法的規則（現在是固定的排法）。</li>
 </ul></footer>
 </main></body></html>`;
-fs.mkdirSync(path.join(HERE, 'r6/shots'), { recursive: true });
-fs.writeFileSync(path.join(HERE, 'r6/index.html'), html);
-fs.writeFileSync(path.join(HERE, 'r6/favicon.svg'), favicon);
-console.log(
-  `ok ${(html.length / 1024).toFixed(0)} KB`,
-  VARS.map(capOf).join(' | '),
-);
+// 直接執行才寫檔；被 build-r6-3d.mjs import 時只借用文法
+export {
+  PAL,
+  PALS,
+  PRESETS,
+  CORNERS,
+  wallSvg,
+  logoTile,
+  tileTexture,
+  DEFS_PAGE,
+};
+const DEFS_PAGE = K.DEFS;
+if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
+  fs.mkdirSync(path.join(HERE, 'r6/shots'), { recursive: true });
+  fs.writeFileSync(path.join(HERE, 'r6/index.html'), html);
+  fs.writeFileSync(path.join(HERE, 'r6/favicon.svg'), favicon);
+  console.log(
+    `ok ${(html.length / 1024).toFixed(0)} KB`,
+    VARS.map(capOf).join(' | '),
+  );
+}
