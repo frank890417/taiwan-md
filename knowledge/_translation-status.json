@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T06:50:05+08:00",
-    "zhCommitHead": "13de5be5cc",
+    "lastUpdated": "2026-12-04T07:06:41+08:00",
+    "zhCommitHead": "043de13c87",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1200,
-        "fresh": 1191,
-        "stale": 6,
+        "fresh": 1192,
+        "stale": 5,
         "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
@@ -26412,8 +26412,8 @@
           "sourceContentHash": "sha256:010590ee74615f9e",
           "sourceBodyHash": "sha256:5305a5360e454941",
           "translatedAt": "2026-12-04T05:06:43+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "043de13c",
+          "translationLastModified": "2026-12-04T06:50:05+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 35227,
@@ -41666,18 +41666,18 @@
         "fr": {
           "path": "fr/Art/golden-horse-awards.md",
           "translatedFrom": "Art/金馬獎.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:593fb85bc3a75b2b",
-          "sourceBodyHash": "sha256:0807c780995523b4",
-          "translatedAt": "2026-11-03T13:53:45.889678+00:00",
+          "sourceCommitSha": "bddc2c98a0",
+          "sourceContentHash": "sha256:c319037b014f6d92",
+          "sourceBodyHash": "sha256:e70331ca189709d8",
+          "translatedAt": "2026-12-03T22:50:32.776332+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 92,
-          "bytes": 92692,
+          "footnoteDefs": 100,
+          "bytes": 100416,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (100→92)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Art/golden-horse-awards.md",
@@ -193642,8 +193642,8 @@
           "sourceContentHash": "sha256:26e63cb539ad7891",
           "sourceBodyHash": "sha256:d01a1ac916e2c03d",
           "translatedAt": "2026-12-04T05:06:43+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "043de13c",
+          "translationLastModified": "2026-12-04T06:50:05+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 18784,
