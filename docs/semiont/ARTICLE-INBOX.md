@@ -447,7 +447,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Art
 - **Path**: knowledge/Art/金馬獎.md
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-04 semiont-heartbeat 認領，只補得獎段）
 - **Requested**: 2026-11-02 by twmd-desk（〈金馬獎〉NEW 頒獎前上線，結構預留補段位置）
 - **Angle-expires**: 2026-11-30（頒獎後一週內補完，晚了就成舊聞）
 - **Notes**:
