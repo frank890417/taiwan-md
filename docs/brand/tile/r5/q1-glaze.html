@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>花磚識別 Q1：釉底三選</title>
+    <!-- 2026-12-03 討論第一題用的對照頁：把 R5 樣張裡 L1、L3、L4 的同一組（R2 兩色島、只有底和島）抽出來並排。
+     內容直接從 index.html 取，不另畫；R5 改了這頁會跟著變。 -->
+    <style>
+      :root {
+        --ink: #13222a;
+        --ink2: #435258;
+        --line: #dce3e1;
+        --dark: #0f1b1f;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--ink);
+        font:
+          400 14px/1.6 'Noto Sans TC',
+          system-ui,
+          sans-serif;
+        padding: 36px 40px;
+      }
+      h1 {
+        font:
+          600 22px/1.3 'Noto Serif TC',
+          serif;
+        margin: 0 0 4px;
+      }
+      .sub {
+        color: var(--ink2);
+        margin: 0 0 24px;
+        font-size: 13px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+      }
+      .col > h2 {
+        font: 600 15px/1 system-ui;
+        margin: 0 0 12px;
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      .col > h2 b {
+        font:
+          600 20px/1 'Noto Serif TC',
+          serif;
+      }
+      .col > h2 code {
+        font:
+          400 11px/1 'IBM Plex Mono',
+          monospace;
+        color: var(--ink2);
+      }
+      .big svg {
+        width: 300px;
+        height: 300px;
+        display: block;
+      }
+      .row {
+        display: flex;
+        gap: 14px;
+        align-items: flex-end;
+        margin: 16px 0 12px;
+      }
+      .row span {
+        display: block;
+      }
+      .row svg {
+        display: block;
+      }
+      .mock {
+        display: grid;
+        gap: 6px;
+        width: 300px;
+      }
+      figure {
+        margin: 0;
+      }
+      figcaption {
+        display: none;
+      }
+      .hdr {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--line);
+        padding: 8px 10px;
+        background: #fff;
+      }
+      .hdr.dark {
+        background: var(--dark);
+        border-color: var(--dark);
+        color: #e9f0ee;
+      }
+      .hdr-logo {
+        width: 24px;
+        height: 24px;
+        display: block;
+      }
+      .hdr-logo svg {
+        width: 24px;
+        height: 24px;
+        display: block;
+      }
+      .lk-word {
+        font:
+          600 19px/1 'Noto Serif TC',
+          Georgia,
+          serif;
+      }
+      .lk-word i {
+        font-style: normal;
+        color: #007864;
+      }
+      .hdr.dark .lk-word i {
+        color: #45c2ab;
+      }
+      .tab {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: #e9ecef;
+        border-radius: 8px 8px 0 0;
+        padding: 7px 10px;
+        width: 190px;
+        font: 400 12px/1 system-ui;
+      }
+      .tab span {
+        width: 16px;
+        height: 16px;
+        display: block;
+      }
+      .tab svg {
+        display: block;
+        border-radius: 3px;
+      }
+      .tab b {
+        font-weight: 500;
+        flex: 1;
+      }
+      .tab i {
+        font-style: normal;
+        opacity: 0.5;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>釉底三選：L1 深綠、L3 海藍、L4 紅磚</h1>
+    <p class="sub">
+      同一個島（R2 兩色），同一種小圖示（只有底和島）。頁首的 .md 用 12/02
+      已上線的臺灣青（淺 #007864／深 #45c2ab），深色頁首底是站上現在的 #0f1b1f。
+    </p>
+    <div class="grid" id="grid"></div>
+    <script>
+      fetch('index.html')
+        .then((r) => r.text())
+        .then((html) => {
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          // 把 R5 頁的 <defs>（濾鏡、clipPath）帶過來，否則 svg 參照不到
+          doc
+            .querySelectorAll('body > svg')
+            .forEach((s) =>
+              document.body.prepend(document.importNode(s, true)),
+            );
+          const hexes = { L1: '#005a4b', L3: '#3b5bab', L4: '#b5651d' };
+          const grid = document.getElementById('grid');
+          doc.querySelectorAll('section').forEach((sec) => {
+            const k = sec.querySelector('.k').textContent,
+              name = sec.querySelector('h2').textContent;
+            const kind = sec.querySelector('.kind');
+            const v = kind.querySelector('.var');
+            const col = document.createElement('div');
+            col.className = 'col';
+            col.innerHTML = `<h2><b>${k}</b>${name}<code>${hexes[k] || ''}</code></h2>`;
+            const big = document.createElement('div');
+            big.className = 'big';
+            big.append(
+              document.importNode(kind.querySelector('.bigt svg'), true),
+            );
+            col.append(big);
+            const row = document.createElement('div');
+            row.className = 'row';
+            v.querySelectorAll('.sizes figure').forEach((f) => {
+              if (f.querySelector('figcaption').textContent !== '128')
+                row.append(document.importNode(f.querySelector('span'), true));
+            });
+            col.append(row);
+            col.append(document.importNode(v.querySelector('.mock'), true));
+            grid.append(col);
+          });
+          document.body.dataset.ready = '1';
+        });
+    </script>
+  </body>
+</html>
