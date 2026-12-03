@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:46:12.401Z",
+  "lastUpdated": "2026-12-03T18:51:01.485Z",
   "languages": [
     "zh-TW",
     "en",
@@ -27,21 +27,21 @@
     "en": {
       "total": 1199,
       "percentage": 99.9,
-      "fresh": 1188,
+      "fresh": 1187,
       "metadataStale": 5,
-      "stale": 6,
+      "stale": 7,
       "missing": 1,
       "orphan": 0,
       "deficit": 1,
-      "freshPct": 99,
-      "bodyFreshPct": 99.4
+      "freshPct": 98.9,
+      "bodyFreshPct": 99.3
     },
     "ja": {
       "total": 1197,
       "percentage": 99.8,
       "fresh": 1185,
-      "metadataStale": 7,
-      "stale": 5,
+      "metadataStale": 6,
+      "stale": 6,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
@@ -51,56 +51,68 @@
     "ko": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1185,
+      "fresh": 1184,
       "metadataStale": 4,
-      "stale": 8,
+      "stale": 9,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.8,
-      "bodyFreshPct": 99.1
+      "freshPct": 98.7,
+      "bodyFreshPct": 99
     },
     "es": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1185,
+      "fresh": 1183,
       "metadataStale": 4,
-      "stale": 8,
+      "stale": 10,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.8,
-      "bodyFreshPct": 99.1
+      "freshPct": 98.6,
+      "bodyFreshPct": 98.9
     },
     "fr": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1187,
+      "fresh": 1184,
       "metadataStale": 3,
-      "stale": 7,
+      "stale": 10,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.9,
-      "bodyFreshPct": 99.2
+      "freshPct": 98.7,
+      "bodyFreshPct": 98.9
     },
     "vi": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1185,
+      "fresh": 1183,
       "metadataStale": 1,
-      "stale": 11,
+      "stale": 13,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 98.8,
-      "bodyFreshPct": 98.8
+      "freshPct": 98.6,
+      "bodyFreshPct": 98.7
     },
     "id": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1185,
+      "fresh": 1183,
       "metadataStale": 4,
+      "stale": 10,
+      "missing": 3,
+      "orphan": 0,
+      "deficit": 3,
+      "freshPct": 98.6,
+      "bodyFreshPct": 98.9
+    },
+    "pt": {
+      "total": 1197,
+      "percentage": 99.8,
+      "fresh": 1186,
+      "metadataStale": 3,
       "stale": 8,
       "missing": 3,
       "orphan": 0,
@@ -108,65 +120,53 @@
       "freshPct": 98.8,
       "bodyFreshPct": 99.1
     },
-    "pt": {
-      "total": 1197,
-      "percentage": 99.8,
-      "fresh": 1189,
-      "metadataStale": 3,
-      "stale": 5,
-      "missing": 3,
-      "orphan": 0,
-      "deficit": 3,
-      "freshPct": 99.1,
-      "bodyFreshPct": 99.3
-    },
     "hi": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1173,
+      "fresh": 1170,
       "metadataStale": 4,
-      "stale": 20,
+      "stale": 23,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 97.8,
-      "bodyFreshPct": 98.1
+      "freshPct": 97.5,
+      "bodyFreshPct": 97.8
     },
     "ar": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1188,
+      "fresh": 1185,
       "metadataStale": 2,
-      "stale": 7,
+      "stale": 10,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 99,
-      "bodyFreshPct": 99.2
+      "freshPct": 98.8,
+      "bodyFreshPct": 98.9
     },
     "ru": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1192,
+      "fresh": 1189,
       "metadataStale": 1,
-      "stale": 4,
+      "stale": 7,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 99.3,
-      "bodyFreshPct": 99.4
+      "freshPct": 99.1,
+      "bodyFreshPct": 99.2
     },
     "de": {
       "total": 1197,
       "percentage": 99.8,
-      "fresh": 1131,
+      "fresh": 1128,
       "metadataStale": 37,
-      "stale": 29,
+      "stale": 32,
       "missing": 3,
       "orphan": 0,
       "deficit": 3,
-      "freshPct": 94.3,
-      "bodyFreshPct": 97.3
+      "freshPct": 94,
+      "bodyFreshPct": 97.1
     }
   },
   "matrix": {
@@ -261,22 +261,22 @@
       "zh-TW": 52,
       "en": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ja": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ko": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
@@ -289,8 +289,8 @@
       },
       "fr": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
@@ -310,36 +310,36 @@
       },
       "pt": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "hi": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ar": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ru": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "de": {
         "count": 52,
-        "fresh": 52,
-        "stale": 0,
+        "fresh": 51,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       }
@@ -696,85 +696,85 @@
       "zh-TW": 94,
       "en": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ja": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ko": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "es": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "fr": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "vi": {
         "count": 94,
-        "fresh": 93,
-        "stale": 1,
+        "fresh": 92,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       },
       "id": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "pt": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "hi": {
         "count": 94,
-        "fresh": 93,
-        "stale": 1,
+        "fresh": 92,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       },
       "ar": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ru": {
         "count": 94,
-        "fresh": 94,
-        "stale": 0,
+        "fresh": 93,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "de": {
         "count": 94,
-        "fresh": 93,
-        "stale": 1,
+        "fresh": 92,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       }
@@ -1044,22 +1044,22 @@
       "zh-TW": 302,
       "en": {
         "count": 298,
-        "fresh": 295,
-        "stale": 3,
+        "fresh": 297,
+        "stale": 1,
         "missing": 0,
         "deficit": 4
       },
       "ja": {
-        "count": 297,
-        "fresh": 293,
-        "stale": 4,
+        "count": 298,
+        "fresh": 296,
+        "stale": 2,
         "missing": 0,
-        "deficit": 5
+        "deficit": 4
       },
       "ko": {
         "count": 301,
-        "fresh": 296,
-        "stale": 5,
+        "fresh": 298,
+        "stale": 3,
         "missing": 0,
         "deficit": 1
       },
@@ -1305,85 +1305,85 @@
       "zh-TW": 69,
       "en": {
         "count": 68,
-        "fresh": 68,
-        "stale": 0,
+        "fresh": 67,
+        "stale": 1,
         "missing": 0,
         "deficit": 1
       },
       "ja": {
-        "count": 67,
-        "fresh": 67,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 2
-      },
-      "ko": {
-        "count": 66,
-        "fresh": 64,
-        "stale": 2,
-        "missing": 0,
-        "deficit": 3
-      },
-      "es": {
         "count": 67,
         "fresh": 66,
         "stale": 1,
         "missing": 0,
         "deficit": 2
       },
+      "ko": {
+        "count": 66,
+        "fresh": 63,
+        "stale": 3,
+        "missing": 0,
+        "deficit": 3
+      },
+      "es": {
+        "count": 67,
+        "fresh": 65,
+        "stale": 2,
+        "missing": 0,
+        "deficit": 2
+      },
       "fr": {
         "count": 66,
-        "fresh": 65,
-        "stale": 1,
+        "fresh": 64,
+        "stale": 2,
         "missing": 0,
         "deficit": 3
       },
       "vi": {
+        "count": 69,
+        "fresh": 67,
+        "stale": 2,
+        "missing": 0,
+        "deficit": 0
+      },
+      "id": {
+        "count": 69,
+        "fresh": 66,
+        "stale": 3,
+        "missing": 0,
+        "deficit": 0
+      },
+      "pt": {
         "count": 69,
         "fresh": 68,
         "stale": 1,
         "missing": 0,
         "deficit": 0
       },
-      "id": {
-        "count": 69,
-        "fresh": 67,
-        "stale": 2,
-        "missing": 0,
-        "deficit": 0
-      },
-      "pt": {
-        "count": 69,
-        "fresh": 69,
-        "stale": 0,
-        "missing": 0,
-        "deficit": 0
-      },
       "hi": {
         "count": 69,
-        "fresh": 65,
-        "stale": 4,
+        "fresh": 64,
+        "stale": 5,
         "missing": 0,
         "deficit": 0
       },
       "ar": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 68,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "ru": {
         "count": 69,
-        "fresh": 69,
-        "stale": 0,
+        "fresh": 68,
+        "stale": 1,
         "missing": 0,
         "deficit": 0
       },
       "de": {
         "count": 69,
-        "fresh": 67,
-        "stale": 2,
+        "fresh": 66,
+        "stale": 3,
         "missing": 0,
         "deficit": 0
       }

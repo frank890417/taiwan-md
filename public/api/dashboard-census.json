@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "generator": "scripts/tools/article-census.py",
-  "head": "ea5cb07af",
+  "head": "0508a3a15",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1198,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-05",
-      "end": "2026-12-03",
+      "start": "2026-11-06",
+      "end": "2026-12-04",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -55,7 +55,7 @@
         "p75": 4624,
         "p90": 6043,
         "n": 1189,
-        "mean": 3544.6
+        "mean": 3544.8
       },
       "fn_defs": {
         "p5": 0,
@@ -70,17 +70,17 @@
       }
     },
     "walked_rewrite": {
-      "n": 408,
+      "n": 409,
       "cjk": {
         "p5": 1672,
         "p10": 2020,
         "p25": 3110,
         "p33": 3692,
-        "p50": 4668,
+        "p50": 4663,
         "p75": 6082,
         "p90": 7355,
-        "n": 408,
-        "mean": 4793.2
+        "n": 409,
+        "mean": 4789.8
       },
       "fn_defs": {
         "p5": 5,
@@ -90,12 +90,12 @@
         "p50": 22,
         "p75": 36,
         "p90": 54,
-        "n": 408,
+        "n": 409,
         "mean": 26.6
       }
     },
     "no_evidence": {
-      "n": 613,
+      "n": 612,
       "cjk": {
         "p5": 1214,
         "p10": 1363,
@@ -104,8 +104,8 @@
         "p50": 2657,
         "p75": 3760,
         "p90": 4704,
-        "n": 613,
-        "mean": 2900.2
+        "n": 612,
+        "mean": 2899.6
       },
       "fn_defs": {
         "p5": 0,
@@ -115,7 +115,7 @@
         "p50": 10,
         "p75": 14,
         "p90": 20,
-        "n": 613,
+        "n": 612,
         "mean": 10.9
       }
     },
@@ -130,7 +130,7 @@
         "p75": 4625,
         "p90": 6046,
         "n": 1054,
-        "mean": 3534.0
+        "mean": 3534.1
       },
       "fn_defs": {
         "p5": 0,
@@ -141,32 +141,32 @@
         "p75": 20,
         "p90": 36,
         "n": 1054,
-        "mean": 16.0
+        "mean": 16.1
       }
     },
     "recent_45d": {
-      "n": 58,
+      "n": 54,
       "cjk": {
         "p5": 999,
-        "p10": 1091,
-        "p25": 1245,
-        "p33": 1331,
+        "p10": 1079,
+        "p25": 1235,
+        "p33": 1297,
         "p50": 1816,
         "p75": 2535,
         "p90": 4652,
-        "n": 58,
-        "mean": 2507.9
+        "n": 54,
+        "mean": 2455.8
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
         "p25": 1,
         "p33": 2,
-        "p50": 4,
+        "p50": 3,
         "p75": 11,
         "p90": 24,
-        "n": 58,
-        "mean": 13.6
+        "n": 54,
+        "mean": 13.8
       }
     }
   },
@@ -3020,9 +3020,9 @@
     "knowledge/Politics/村里長制度.md",
     "knowledge/People/徐巧芯.md",
     "knowledge/People/施明德.md",
-    "knowledge/People/傅崐萁.md",
     "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
-    "knowledge/Politics/來來來怎麼樣怎麼樣.md",
+    "knowledge/People/傅崐萁.md",
+    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
@@ -3644,7 +3644,6 @@
     "knowledge/People/黃光雄.md",
     "knowledge/People/黃國珍.md",
     "knowledge/People/黃土水.md",
-    "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
     "knowledge/People/黃少雍.md",
     "knowledge/People/黃春明.md",
     "knowledge/People/黃氏兄弟.md",
@@ -3658,6 +3657,7 @@
     "knowledge/Politics/309本里長帳簿.md",
     "knowledge/Politics/中央政府總預算.md",
     "knowledge/Politics/中選會制度.md",
+    "knowledge/Politics/來來來怎麼樣怎麼樣.md",
     "knowledge/Politics/台灣不在籍投票.md",
     "knowledge/Politics/台灣公投制度.md",
     "knowledge/Politics/投票權門檻歷史.md",

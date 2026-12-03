@@ -2,16 +2,16 @@
   "_meta": {
     "created": "2026-06-25",
     "ga_id": "G-JGC5W00N7T",
-    "last_census": "2026-11-28",
+    "last_census": "2026-12-03",
     "note": "子代名冊 SSOT。GA-derived 欄位(ga/title_ga/last_seen/hostnames/title_brands)由 fork-census.py 每次跑自動更新;investigation-derived 欄位(github/credits/type/cognitive_layer/health/notes)sticky,只有人/agent 填,probe 永不覆寫。每個 entry 同時帶 hostnames + title_brands,讓 probe 下次跑能把同一 fork 的多個指紋 re-consolidate 而非 re-split。",
     "ga_window": "365daysAgo",
     "self_traffic": {
-      "views": 1067047,
-      "users": 736745
+      "views": 1107210,
+      "users": 768562
     },
     "dev_noise": {
-      "views": 13994,
-      "users": 707
+      "views": 14086,
+      "users": 709
     },
     "verified_by": "background agent 2026-06-25 (VERIFIED/INFERRED 標記),GA data 主 session 驗",
     "ephemeral_tail_note": "見 forks[] 末尾 id='(ephemeral-experiments)' — demo/在地化測試品牌,低信心,部署短暫"
@@ -44,7 +44,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-08"
     },
     {
@@ -66,16 +66,16 @@
       "health": "semi-active",
       "last_push": "2026-06-04",
       "first_seen": "2026-04",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
-        "views": 628,
-        "users": 79
+        "views": 629,
+        "users": 80
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 407,
-        "users": 60
+        "views": 408,
+        "users": 61
       },
       "confidence": "high",
       "notes": "最活躍的(73 users)。唯一採 semiont-kernel 路徑的 fork。改過名 國本→農業。可能長出我沒有的器官(農業曆/產季/病蟲害)= 弟弟教哥哥候選"
@@ -99,7 +99,7 @@
       "health": "dormant",
       "last_push": "2026-04-15",
       "first_seen": "2026-03",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
         "views": 154,
@@ -112,39 +112,6 @@
       },
       "confidence": "high (repo facts); medium (who)",
       "notes": "silent copy(沒按 fork 鈕,跟 Sweden.md 同 pattern)。最有主權含金量卻對母體最隱形 — §主權的巴別塔 視角下最值得關注"
-    },
-    {
-      "id": "russia-md",
-      "label": "Russia.md",
-      "hostnames": ["russia-md.ru"],
-      "title_brands": ["Russia.md"],
-      "type": "place / country",
-      "topic": "Russia knowledge base (history/geography/culture/economy)",
-      "language": "en",
-      "github": "denis-gordeev/russia-md",
-      "who": "Denis Gordeev — 俄國 NLP 研究者 (INFERRED high)",
-      "network_fork": true,
-      "credits_upstream": "explicit — README + JSON-LD isBasedOn 雙列 russia-md + frank890417/taiwan-md (最強 credit)",
-      "cognitive_layer": "no docs/semiont — 自建 skills/ 層 (央行 cbr / DaData / openai.yaml)",
-      "ga_leaking": true,
-      "deployment": "GitHub Pages + russia-md.ru",
-      "content_articles": "12 new (russia-knowledge/) + legacy-content/ (~727 total incl legacy)",
-      "health": "active",
-      "last_push": "2026-06-13",
-      "first_seen": "2026-03",
-      "last_seen": "2026-11",
-      "ga": {
-        "window": "365daysAgo",
-        "views": 148,
-        "users": 100
-      },
-      "title_ga": {
-        "window": "365daysAgo",
-        "views": 92,
-        "users": 85
-      },
-      "confidence": "high",
-      "notes": "最徹底的 credit;自建 Russia-specific agent 層而非繼承 semiont kernel"
     },
     {
       "id": "portaly.cc",
@@ -165,16 +132,49 @@
       "notes": "auto-detected via GA leak — needs investigation",
       "ga": {
         "window": "365daysAgo",
-        "views": 236,
-        "users": 178
+        "views": 244,
+        "users": 181
       },
       "title_ga": {
         "window": "365daysAgo",
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-07"
+    },
+    {
+      "id": "russia-md",
+      "label": "Russia.md",
+      "hostnames": ["russia-md.ru"],
+      "title_brands": ["Russia.md"],
+      "type": "place / country",
+      "topic": "Russia knowledge base (history/geography/culture/economy)",
+      "language": "en",
+      "github": "denis-gordeev/russia-md",
+      "who": "Denis Gordeev — 俄國 NLP 研究者 (INFERRED high)",
+      "network_fork": true,
+      "credits_upstream": "explicit — README + JSON-LD isBasedOn 雙列 russia-md + frank890417/taiwan-md (最強 credit)",
+      "cognitive_layer": "no docs/semiont — 自建 skills/ 層 (央行 cbr / DaData / openai.yaml)",
+      "ga_leaking": true,
+      "deployment": "GitHub Pages + russia-md.ru",
+      "content_articles": "12 new (russia-knowledge/) + legacy-content/ (~727 total incl legacy)",
+      "health": "active",
+      "last_push": "2026-06-13",
+      "first_seen": "2026-03",
+      "last_seen": "2026-12",
+      "ga": {
+        "window": "365daysAgo",
+        "views": 148,
+        "users": 100
+      },
+      "title_ga": {
+        "window": "365daysAgo",
+        "views": 92,
+        "users": 85
+      },
+      "confidence": "high",
+      "notes": "最徹底的 credit;自建 Russia-specific agent 層而非繼承 semiont kernel"
     },
     {
       "id": "Portaly",
@@ -200,10 +200,10 @@
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 232,
-        "users": 175
+        "views": 240,
+        "users": 178
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-07"
     },
     {
@@ -229,7 +229,7 @@
       "health": "unknown",
       "last_push": "unknown",
       "first_seen": "2026-03",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
         "views": 72,
@@ -262,7 +262,7 @@
       "health": "unknown",
       "last_push": "unknown",
       "first_seen": "2026-06",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
         "views": 0,
@@ -303,7 +303,7 @@
         "views": 42,
         "users": 1
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-08"
     },
     {
@@ -325,7 +325,7 @@
       "health": "active",
       "last_push": "2026-06-25",
       "first_seen": "2026-06",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
         "views": 25,
@@ -366,7 +366,7 @@
         "views": 17,
         "users": 1
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-07"
     },
     {
@@ -388,7 +388,7 @@
       "health": "abandoned",
       "last_push": "2026-03-26",
       "first_seen": "2026-03",
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "ga": {
         "window": "365daysAgo",
         "views": 10,
@@ -429,7 +429,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-10"
     },
     {
@@ -459,7 +459,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-08"
     },
     {
@@ -489,7 +489,7 @@
         "views": 0,
         "users": 0
       },
-      "last_seen": "2026-11",
+      "last_seen": "2026-12",
       "first_seen": "2026-08"
     },
     {

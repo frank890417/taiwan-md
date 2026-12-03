@@ -114,10 +114,10 @@ a human — that boundary is the design, not a limitation. The full contract is
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 82    |
-| ⭐ GitHub Stars                | 1260  |
+| ⭐ GitHub Stars                | 1261  |
 | 🍴 Forks                       | 193   |
-| 📅 Articles last 7 days        | 89    |
-| 📅 Articles last 30 days       | 201   |
+| 📅 Articles last 7 days        | 92    |
+| 📅 Articles last 30 days       | 204   |
 
 <!-- STATS:END -->
 
