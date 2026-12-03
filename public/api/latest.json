@@ -1,280 +1,307 @@
 {
-  "_generated": "2026-11-29T22:07:03.767Z",
+  "_generated": "2026-12-03T12:44:59.127Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "林宥嘉：從 25 分滿分的〈Creep〉，到承認自己不需要完美的 17 年",
-        "desc": "《超級星光大道》第一屆冠軍，2007 年 20 歲從敗部復活、以 Radiohead 的〈Creep〉拿下 25 分滿分，用〈說謊〉〈浪費〉定義了一整代華語苦情歌，卻三度叩關金曲歌王落空。2018 年起被腸躁症逼停，八年才出下一張專輯；2024 年他在《王 Love, Lord》親任四位製作人之一，承認「過去的我很刁鑽，總希望拿出最好的表現」，並把夥伴的睡眠健康放進決策——17 年才學會的事，是不追著完美跑。",
-        "category": "people",
-        "href": "/people/%E6%9E%97%E5%AE%A5%E5%98%89",
-        "date": "2026-11-28T23:46:54+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "沈葆楨：一座砲臺、一條山路，和清廷被迫看見的臺灣",
-        "desc": "牡丹社事件後奉命赴臺的海防欽差大臣，曾主持福州船政局，1874 年 6 月抵達安平後，把一場外交危機翻譯成測量、築城、設縣與軍事道路：修築億載金城、設恆春縣、推動後山三路開山、奏請為鄭成功建祠。這套治理工程讓臺灣被更牢地放進清廷的國家版圖，也壓縮了原住民族的自主性。他沒有等到臺灣建省，卻先在奏摺裡寫下省制的理由——一座砲臺，連起晚清臺灣被國家重新丈量的歷史。",
-        "category": "people",
-        "href": "/people/%E6%B2%88%E8%91%86%E6%A5%A8",
-        "date": "2026-11-28T23:46:54+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "草東沒有派對：從陽明山草東街到兩座金曲最佳樂團的十二年",
-        "desc": "2012 年在台北陽明山草東街成立的四人獨立樂團，2016 年自費壓 2,000 張手工 CD《醜奴兒》三天賣光，2017 年以〈大風吹〉在第一輪壓倒性擊敗五月天、拿下金曲三座。2021 年鼓手凡凡在防疫旅館過世，樂團沉默將近兩年，2023 年以獻給凡凡的《瓦合》回歸，2024 年再奪金曲三冠——領獎當晚無人上台，經紀人代領宣告：「草東沒有派對從來都不是只有站在舞台上的 4 個人。」",
-        "category": "people",
-        "href": "/people/%E8%8D%89%E6%9D%B1%E6%B2%92%E6%9C%89%E6%B4%BE%E5%B0%8D",
-        "date": "2026-11-28T23:46:54+08:00",
-        "readingTime": 18,
-        "image": "/article-images/people/caodong-the-servile-2016.webp"
-      },
-      {
-        "title": "莊智淵：六屆奧運，2013世界冠軍，那面差一步的奧運獎牌",
-        "desc": "台灣桌球史上征戰最久的選手，一般學校出身、課餘苦練，18 歲隻身前往德國職業聯賽打了十幾年，磨出歐式打法與亞洲快攻融合的技術體系。從 2000 年雪梨到 2024 年巴黎連續六屆出征奧運，2013 年與陳建安搭檔奪得世錦賽男雙世界冠軍，卻始終與奧運獎牌無緣——2012 年倫敦銅牌戰止步是他反覆提起的最大遺憾。退役後他砸光積蓄培訓下一代，轉任中山大學體育副教授，被稱為「桌球教父」。",
-        "category": "people",
-        "href": "/people/%E8%8E%8A%E6%99%BA%E6%B7%B5",
-        "date": "2026-11-28T23:46:54+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "蔡阿嘎：從網紅始祖到社工志業，那個用 18 年流量翻轉命運的男人",
-        "desc": "台灣第一位突破百萬訂閱的創作者，社會福利碩士出身，2008 年因一支燒國旗影片意外爆紅，此後在爭議、街頭襲擊與資深員工背叛中走過 18 年。2022 年他帶領 4 歲長子蔡桃貴創下最年輕百萬網紅紀錄，同一年賣掉住了 6 年的房子成立「好里家社福協會」，每年投入百萬獎助學金，幫助像他當年一樣出身平凡、卻有才華的孩子——在流量巔峰，從網紅回歸社工師的志業。",
-        "category": "people",
-        "href": "/people/%E8%94%A1%E9%98%BF%E5%98%8E",
-        "date": "2026-11-28T23:46:54+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "劉德音：柏克萊博士接班張忠謀，台美晶片夾縫中的六年決策",
-        "desc": "加州大學柏克萊分校電機博士，1991年加入台積電，從研發副理起步，深度參與0.35微米到7奈米多世代製程開發。2018年接班張忠謀出任董事長，主政六年間宣布亞利桑那設廠，投資從120億美元擴大至逾1,650億美元，以工程師的精確語言在台美中地緣政治夾縫中替台積電劃定底線。2024年6月卸任交棒魏哲家，退休贈言僅一句「請買台積電」。",
-        "category": "people",
-        "href": "/people/%E5%8A%89%E5%BE%B7%E9%9F%B3",
-        "date": "2026-11-28T21:32:06+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "蕭煌奇：兩度失明，卻用「目中無人」的幽默，摔出金曲歌王的逆境弧線",
-        "desc": "先天性白內障導致兩度失明的台灣創作歌手，四度奪得金曲獎最佳台語男歌手，另以三張專輯獲最佳台語專輯獎，更曾奪下1994年北京亞帕運柔道銅牌、出征1996年亞特蘭大帕運。1995年創立台灣第一支全視障流行樂團「全方位樂團」，為視障音樂人開創職業化之路。近年以「地獄梗」自嘲翻轉社會對身障者的悲情想像，〈阿嬤的話〉與為黃小琥寫的〈沒那麼簡單〉皆出自他手。",
-        "category": "people",
-        "href": "/people/%E8%95%AD%E7%85%8C%E5%A5%87",
-        "date": "2026-11-28T21:32:06+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "郭泓志：台灣第一位MLB全壘打與明星賽，手肘說不但他繼續投",
-        "desc": "台南出身的左投手，2005年代表洛杉磯道奇登上MLB，是台灣第四位大聯盟球員。2010年投出ERA 1.20的頂尖賽季，創下連續面對36位左打無安打的大聯盟紀錄，並成為台灣史上第一位入選MLB明星賽、第一位在大聯盟擊出全壘打的選手。職業生涯手肘五次動刀，他每次手術後都回來了，退役後投入棒球教育，把傷病經驗化為後輩投手的警示地圖。",
-        "category": "people",
-        "href": "/people/%E9%83%AD%E6%B3%93%E5%BF%97",
-        "date": "2026-11-28T21:32:06+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "陳昇：彰化出發，首專1988，三十年跨年是他的江湖名片",
-        "desc": "從彰化溪州走出的創作歌手，1988年發行首張專輯《擁擠的樂園》，以民謠搖滾與詩意歌詞立足台灣樂壇。1994年起連續三十年舉辦跨年演唱會，堅持在歌曲情緒對的時刻而非整點倒數。2020年口腔癌手術後重返舞台，2025年第31場跨年「大波浪」更睽違22年公開自彈自唱，把每年最後一夜唱成台灣樂壇無可替代的年度儀式。",
-        "category": "people",
-        "href": "/people/%E9%99%B3%E6%98%87",
-        "date": "2026-11-28T21:32:06+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "王妃天崩開局：她把「反霸凌」寫進自己的選票姓名",
-        "desc": "從Angela寶7到桃園市議員候選人王妃，她把反霸凌訴求寫進十六字姓名，讓選票成為選戰標語。本文整理她的參選背景、政見會中的八項主張、佀廣洋對過往行為的道歉與否認，以及另一宗仍在司法程序中的選舉爭議，並說明政治口號、媒體聲量和可查證事實之間的界線。",
-        "category": "people",
-        "href": "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B",
-        "date": "2026-11-28T18:32:45+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "嘉義市：被皇帝賜名嘉義，卻成了最容易被略過的省轄市",
-        "desc": "清乾隆 52 年詔書下「諸羅」改名「嘉義」，全台唯一一座皇帝親賜名字的城。1908 年日本人在這座城西南 3.3 公里的稻田裡，立下全球第一座北回歸線標塔。1931 年嘉義農林的三族雜牌軍打進甲子園準優勝。1947 年 3 月 25 日，畫家陳澄波被綁在火車站前槍決，遺體在街上放了三天。今天嘉義市 26 萬人、60 平方公里，沒有高鐵站、被嘉義縣完整包圍，是台灣中型城市的標本。",
-        "category": "geography",
-        "href": "/geography/%E5%98%89%E7%BE%A9%E5%B8%82",
-        "date": "2026-11-28T15:23:30+08:00",
+        "title": "台灣交通系統：一座島嶼怎麼把自己壓縮成 90 分鐘",
+        "desc": "1946 年台灣一夜之間從左駕變右駕。中央山脈縱貫南北 273 公里，把 36,000 平方公里的島切成東西兩半。六十年後高鐵把 394 公里壓成 90 分鐘，雪山隧道把宜蘭從 2 小時車程縮成 40 分鐘。再十年後，一千四百萬輛機車塞滿了每一個路口。這座島嶼的交通故事，就是它的身份故事。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%B5%B1",
+        "date": "2026-12-02T20:47:47+08:00",
         "readingTime": 16,
-        "image": "/article-images/geography/chiayi-city-hero.webp"
+        "image": "/article-images/lifestyle/thsr-700t-baguashan-2013.webp"
       },
       {
-        "title": "清治時期",
-        "desc": "1683-1895年清朝統治台灣約212年，從消極治理到積極建設，奠定現代台灣行政區劃與漢人社會基礎",
-        "category": "history",
-        "href": "/history/%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F",
-        "date": "2026-11-28T15:11:49+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "黃宏成台灣阿成世界偉人財神總統：把名字帶進選票的嘉義候選人",
-        "desc": "黃宏成台灣阿成世界偉人財神總統是嘉義的無黨籍政治參與者，2014 年起多次參選縣長、立法委員與市長。十五字姓名、草根募款與舞台式競選，使他成為台灣選舉中辨識度很高的候選人；截至 2026 年 11 月 27 日，他正第六度投入公職選舉。",
+        "title": "沈伯洋：他研究中國認知戰，後來被中國公安立案偵查",
+        "desc": "犯罪學者沈伯洋大學時參觀少年監獄，兩個拖地的少年向他鞠躬道謝；他後來研究中共對台資訊戰、共同創辦黑熊學院，二〇二五年被重慶公安以涉嫌分裂國家罪立案偵查。二〇二六年他代表民進黨參選台北市長，十一月二十八日以 45.69% 落敗，是民進黨在台北市長選舉史上的第二高票。",
         "category": "people",
-        "href": "/people/%E9%BB%83%E5%AE%8F%E6%88%90%E5%8F%B0%E7%81%A3%E9%98%BF%E6%88%90%E4%B8%96%E7%95%8C%E5%81%89%E4%BA%BA%E8%B2%A1%E7%A5%9E%E7%B8%BD%E7%B5%B1",
-        "date": "2026-11-28T15:10:13+08:00",
-        "readingTime": 8,
-        "image": ""
+        "href": "/people/%E6%B2%88%E4%BC%AF%E6%B4%8B",
+        "date": "2026-12-02T14:52:34+08:00",
+        "readingTime": 30,
+        "image": "/article-images/people/puma-shen-election-2024.webp"
       },
       {
-        "title": "支語誤判學：紅筆圈住的「估計」",
-        "desc": "2024 年一張聯絡簿照片在網路上轉了一輪，學生寫鞋子破了個大洞，老師用紅筆把「估計」兩個字圈起來。教育部辭典收這個詞，文化部長李遠在立法院說自己也會用，東森那份示範清單 12 個例子前七個是香港話。六套開源抓詞工具的判準互不一致，同一個「數據」就有三種答案，而每一套問的都是同一件事：這個詞在不在表裡。",
-        "category": "culture",
-        "href": "/culture/%E6%94%AF%E8%AA%9E%E8%AA%A4%E5%88%A4%E5%AD%B8",
-        "date": "2026-11-28T15:08:30+08:00",
-        "readingTime": 24,
-        "image": "/article-images/culture/zhiyu-misread-cover.svg"
-      },
-      {
-        "title": "唐新民：316 票之後，他又回到臺北市長選戰",
-        "desc": "2022 年唐新民以共和黨籍參選臺北市長，獲 316 票；四年後，他以三勢團結促進聯盟候選人身分再次登記。選票有限，公共能見度卻不只由票數決定。",
+        "title": "蔣萬安：律師出身的台北市長，第一次以現任身分連任",
+        "desc": "2023 年 1 月，剛上任的蔣萬安戴著安全帽走進大巨蛋，說要符合法律規定才給使用執照。四年裡他經手輝達落腳北士科、都更與免費營養午餐，拆了公館圓環，提議遷走松山機場，警方搜索同志酒吧後他也出面道歉。2026 年 11 月 28 日，他代表國民黨以 78 萬 1,665 票、53.74% 連任台北市長。",
         "category": "people",
-        "href": "/people/%E5%94%90%E6%96%B0%E6%B0%91",
-        "date": "2026-11-28T08:51:44+08:00",
-        "readingTime": 5,
-        "image": ""
+        "href": "/people/%E8%94%A3%E8%90%AC%E5%AE%89",
+        "date": "2026-12-02T14:52:34+08:00",
+        "readingTime": 25,
+        "image": "/article-images/people/chiang-wan-an-council-interpellation-2023.webp"
       },
       {
-        "title": "嘉義火雞肉飯：一碗三十元的城市身分證",
-        "desc": "二戰後美軍把火雞帶進嘉義，一個叫林添壽的師傅把雞肉切絲淋上滷汁蓋在白飯上，後來店家改用火雞。七十年後，這碗三十元的飯成了農糧署票選台灣十大招牌飯第一名。嘉義人可以為了「哪家最好吃」吵一整個過年，但有一件事他們不吵：火雞肉飯就是嘉義的。",
-        "category": "food",
-        "href": "/food/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF",
-        "date": "2026-11-27T14:49:22+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "盧彥勳：溫布頓八強到五屆奧運，台灣網球走最遠的人",
-        "desc": "台灣男子網球史上最傑出的選手，1983年生，6歲開始打球，17歲決定全職投入。2010年溫布頓從資格賽挺進主賽，第四輪三比二擊敗第7種子羅迪克，成為台灣第一位闖進大滿貫男單八強的選手，他說第一次踏上那片草地是替爸爸來的。從2004年雅典到2021年東京連續五屆出征奧運，退役後在長榮大學成立國際網球學院，讓下一個台灣人走他走過的路時已經有一張地圖。",
-        "category": "people",
-        "href": "/people/%E7%9B%A7%E5%BD%A5%E5%8B%B3",
-        "date": "2026-11-27T08:44:03+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "莫那能：兩種盲，一本詩集",
-        "desc": "排灣族詩人，1956年生於台東達仁鄉阿魯威部落，是台灣第一位出版漢語現代詩集的原住民詩人。1979年貨運行車禍腦震盪後全盲，詩最早於1984年在飲酒吟唱中口傳、由李疾筆錄刊出。1989年晨星出版《美麗的稻穗》，陳映真作序稱他「台灣內部的殖民地詩人」。他拄著拐杖走過救援雛妓與還我土地的街頭，讀他的詩有兩種困難：物理上他看不見，政治上許多讀者也不願意看見。",
-        "category": "people",
-        "href": "/people/%E8%8E%AB%E9%82%A3%E8%83%BD",
-        "date": "2026-11-27T08:44:03+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/monaneng-daren-township-2011.webp"
-      },
-      {
-        "title": "蔡瑞月：從綠島牢房到一座燒不掉的舞蹈社",
-        "desc": "臺南出生的現代舞者，16歲赴日學舞，1946年返臺時在船上編出《印度之歌》。1949年因丈夫雷石榆遭政治迫害被牽連入獄，送往綠島三年；1953年出獄後重新教舞，舞蹈社落腳中山北路二段的日式宿舍，全盛時期學生三四百人。1994年因捷運工程面臨拆除，靠文化界搶救留下，1999年指定為市定古蹟後卻遭火災焚毀，她站在焦黑建物前說：「我好像失去了一個女兒。」",
-        "category": "people",
-        "href": "/people/%E8%94%A1%E7%91%9E%E6%9C%88",
-        "date": "2026-11-27T08:44:03+08:00",
+        "title": "八仙海岸：從北台灣的水上樂園，到一座正在消失的夏天",
+        "desc": "1989年夏天，八仙樂園在八里海邊開幕，滑水道、漂漂河與海水泳池讓北台灣第一次有了自己的水上樂園。後來它長出大唐溫泉與旅館，從玩水的地方變成可以住一晚的度假城。2015年一場派對意外之後，它停業至今，滑水道拆了，商圈散了，留下一座正在消失的夏天。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%85%AB%E4%BB%99%E6%B5%B7%E5%B2%B8",
+        "date": "2026-12-02T14:52:34+08:00",
         "readingTime": 9,
         "image": ""
       },
       {
-        "title": "許淑淨：崙背1991，台灣首位奧運雙金的53公斤舉重選手",
-        "desc": "雲林崙背客家家庭出身的女子舉重選手，沿台灣基層體育體系一關一關靠成績往上走。2012年倫敦奧運53公斤級以總計219kg獲銀牌，因金牌得主藥檢未過，2020年12月才正式遞補為金牌；2016年里約奧運抓舉三把全成功、總計212kg直接奪金，成為台灣首位奧運雙金得主。2018年因膝傷退役後轉任教練，第一面金牌等了八年才到手，是國際體育禁藥問題留給她的特殊位置。",
-        "category": "people",
-        "href": "/people/%E8%A8%B1%E6%B7%91%E6%B7%A8",
-        "date": "2026-11-27T08:44:03+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "鍾肇政：一個沒有完成大學學位的人，寫完了台灣人的長河",
-        "desc": "桃園龍潭九座寮出生的作家，日治時期受日語教育，1948年進臺大中文系卻因語言隔閡與健康中途離校，從國小教師走成小說家、編輯與客家運動者。他寫出《魯冰花》與《濁流三部曲》《臺灣人三部曲》，把客家庄、原住民族群與二二八放進大河小說，也替鍾理和等作家保存作品、以《文友通訊》串起被主流出版排除的寫作者。他的文學不只在書架上，還留在龍潭的生活園區裡。",
-        "category": "people",
-        "href": "/people/%E9%8D%BE%E8%82%87%E6%94%BF",
-        "date": "2026-11-27T08:44:03+08:00",
+        "title": "2026 台北市長選舉：72.14% 的投票率，與蔣萬安的 53.74%",
+        "desc": "2026 年 11 月 28 日，藍綠對決的台北市長選舉投票率 72.14%，蔣萬安以 78 萬 1,665 票、53.74% 連任，沈伯洋拿下 66 萬 4,586 票、45.69%，是民進黨在台北市長選舉史上第二高票。蔣在 12 個行政區拿下 10 區，沈只贏大同與士林；文山區蔣得票率 60.42%，士林兩人的差距只有 1.81 個百分點。這篇用中選會開票資料拆開得票、行政區與投票率，並回顧蔣從 2022 年四成二到連任的四年。",
+        "category": "politics",
+        "href": "/politics/2026%20%E5%8F%B0%E5%8C%97%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
+        "date": "2026-12-02T14:52:34+08:00",
         "readingTime": 8,
         "image": ""
       },
       {
-        "title": "嚴長壽：郵件室小弟到觀光教父，然後他把一切都丟了",
-        "desc": "從美國運通郵件室小弟做到亞都麗緻總裁，只有高中學歷的他發明「客人還沒下車就叫出名字」的服務系統，創下65%回客率，寫出暢銷超過60萬本的《總裁獅子心》。62歲從飯店業巔峰辭職赴台東，創辦公益平台文化基金會、接手均一中小學推動偏鄉教育，切除一顆腎後仍深耕花東，78歲再推動江賢二藝術園區在台東金樽海岸開幕。",
-        "category": "people",
-        "href": "/people/%E5%9A%B4%E9%95%B7%E5%A3%BD",
-        "date": "2026-11-26T19:03:58+08:00",
-        "readingTime": 12,
+        "title": "臺北市立兒童新樂園：從圓山到士林，童年換了一個地址",
+        "desc": "1934 年在圓山出現的兒童遊園地，經過中山兒童樂園與兒童育樂中心三個名字，2014 年 12 月 16 日在士林重新開幕。地址換了，收費方式與公辦精神沒換，從碰碰車到摩天輪，變的是地點與遊具，沒變的是它始終屬於每一個孩子與家庭。這不只是一次搬家，也是一座城市對孩子的承諾。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92",
+        "date": "2026-12-02T14:45:16+08:00",
+        "readingTime": 9,
         "image": ""
       },
       {
-        "title": "洪倪：從芳苑圖書館到哈哈台街頭，三個名字共用一支筆",
-        "desc": "以「傑尼」在哈哈台做節目企劃、主持街訪向陌生人提問，以「洪倪」把母親、北漂與麵包學徒歲月寫成散文——1996年生於彰化芳苑、世新公廣系畢業、拍過幾年電視節目後轉向網路影像的她，以〈西瓜甜不甜〉獲林榮三文學獎小品文獎，又以醞釀七年的〈麵包超人〉獲散文獎佳作，小學錯字留下的綽號「洪媽倪」也被寫進首部散文集《賣瓜的人》。",
-        "category": "people",
-        "href": "/people/%E6%B4%AA%E5%A9%95%E5%80%AA",
-        "date": "2026-11-26T19:03:58+08:00",
-        "readingTime": 10,
-        "image": "/article-images/people/watermelons-still-life.webp"
-      },
-      {
-        "title": "聖凱師：從蒸蛋短片到冷凍年菜，料理網紅的信任成本",
-        "desc": "從十六歲離校端盤子的餐飲學徒，到憑一支約一百秒蒸蛋短片爆紅的料理網紅，聖凱師先在永和開出十六個座位的錵鑶日本料理，再把家用料理教學、冷凍食品與電商接成同一個品牌。2020年年菜爭議中，消費者反映收到的商品與宣傳影片有落差，他向代工廠提告求償，也讓流量轉成商品之後的信任成本被公開檢驗。",
-        "category": "people",
-        "href": "/people/%E8%81%96%E5%87%B1%E5%B8%AB",
-        "date": "2026-11-26T19:03:58+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "莊朱玉女：從碼頭工人的免費餐桌到賣掉七棟房的十元便當",
-        "desc": "高雄港邊的十元自助餐阿嬤，1951年起在自家倉庫旁架爐灶，為從澎湖來討生活的碼頭工人提供免費餐點，後因開銷改收十元，仍天天供應鮮魚、爌肉、蔬菜與熱湯吃到飽。她賣掉七棟房產支撐這樁賠錢生意，攤位搬到鹽埕公園陸橋旁，2015年以96歲辭世時超過三千人到場送別，故鄉澎湖吉貝島後來為她立像、成立紀念園區。",
-        "category": "people",
-        "href": "/people/%E8%8E%8A%E6%9C%B1%E7%8E%89%E5%A5%B3",
-        "date": "2026-11-26T19:03:58+08:00",
+        "title": "台灣音樂祭文化：一座島嶼為什麼需要這麼多場戶外派對",
+        "desc": "從 1995 年墾丁沙灘上兩個美國人架起的舞台，到每年超過 50 場遍布全島的音樂祭。台灣的音樂祭密度可能是全世界最高，而開山鼻祖不是台灣人",
+        "category": "music",
+        "href": "/music/%E5%8F%B0%E7%81%A3%E9%9F%B3%E6%A8%82%E7%A5%AD%E6%96%87%E5%8C%96",
+        "date": "2026-12-02T14:43:34+08:00",
         "readingTime": 10,
         "image": ""
       },
       {
-        "title": "蕭上農：從遊戲 PM 到 INSIDE 創辦人，台灣網路圈的里長伯",
-        "desc": "從松崗科技的遊戲產品經理到網路觀察家，蕭上農2009年與五位朋友以共筆部落格創辦INSIDE硬塞的網路趨勢觀察，2011年再共同推出台灣最大食譜平台愛料理；兩間公司相隔四年先後賣給關鍵評論網媒體集團，其中INSIDE被記錄為台灣第一起網路媒體正式併購。被網路圈稱作「里長伯」的他，如今主持Podcast「塞掐」，持續為科技圈翻譯趨勢。",
-        "category": "people",
-        "href": "/people/%E8%95%AD%E4%B8%8A%E8%BE%B2",
-        "date": "2026-11-26T19:03:58+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "張惠妹：卑南族歌手，1996《姊妹》到2024大巨蛋五場",
-        "desc": "卑南族歌手，1972 年生於台東卑南鄉大巴六九部落，少年時與家人在餐廳駐唱貼補家計。1996 年由張雨生操刀的首張專輯《姊妹》在台灣賣出 121 萬張、融入卑南族傳統人聲，生涯累計銷量逾 5000 萬張；2000 年因在總統就職典禮演唱國歌遭中國封殺約四年。2015 年「烏托邦」小巨蛋連辦十場，2024 年大巨蛋演唱會連唱五場，並長年公開支持同志平權。",
-        "category": "people",
-        "href": "/people/%E5%BC%B5%E6%83%A0%E5%A6%B9",
-        "date": "2026-11-26T18:38:15+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "張雨生：從偶像到預言家，一場跨越時代的音樂實驗",
-        "desc": "創作歌手與製作人，父親是天馬藝工隊隊長、母親是泰雅族人。大妹張玉仙 15 歲溺水身亡後，他為完成妹妹的音樂夢走進樂壇，1989 年以《天天想你》賣出 35 萬張成為偶像；1994 年推出 73 分鐘樂團現場錄音專輯《卡拉OK Live‧台北‧我》，銷量慘澹卻自稱「慘的經典」。他製作的《姊妹》《Bad Boy》把張惠妹推上天后之位，1997 年《口是心非》發行四天後在淡水車禍辭世，享年 31 歲，2017 年金曲獎追頒特別貢獻獎。",
-        "category": "people",
-        "href": "/people/%E5%BC%B5%E9%9B%A8%E7%94%9F",
-        "date": "2026-11-26T18:38:15+08:00",
+        "title": "台灣中小企業與隱形冠軍：171萬家平凡無奇企業撐起的經濟奇蹟",
+        "desc": "真正支撐台灣經濟的不是護國神山，而是171萬家看似平凡、卻創造79%就業機會的中小企業，其中多間隱形冠軍掌控著全球利基市場。從1960年代黑手師傅起家，到今日的精密製造王國。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%88%87%E9%9A%B1%E5%BD%A2%E5%86%A0%E8%BB%8D",
+        "date": "2026-12-02T14:43:34+08:00",
         "readingTime": 14,
         "image": ""
       },
       {
-        "title": "徐佳瑩：從護理師到金曲歌后，把選秀冠軍寫成創作題的人",
-        "desc": "從護理師轉身的創作歌手，2008 年辭去醫院工作、瞞著家人報名《超級星光大道》第三屆，試鏡時差點買票回台中，最終拿下冠軍。〈身騎白馬〉把歌仔戲唱腔唱進選秀舞台；2018 年以《心裡學》獲金曲獎最佳國語女歌手與最佳國語專輯，2022、2023 年再拿下最佳單曲製作人與最佳作曲人，把被評分的人生慢慢寫成自己的題目。",
-        "category": "people",
-        "href": "/people/%E5%BE%90%E4%BD%B3%E7%91%A9",
-        "date": "2026-11-26T18:38:15+08:00",
+        "title": "大立光電：當工匠精神遇到架構革命",
+        "desc": "擁有全球最強塑膠鏡頭技術的台灣隱形冠軍，為何在技術最領先時被中國對手搶走iPhone訂單？",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%A4%A7%E7%AB%8B%E5%85%89%E9%9B%BB",
+        "date": "2026-12-02T14:43:34+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "台灣企業：廣達電腦",
+        "desc": "1987年一場工廠火災，讓林百里辭職離開金寶電子；隔年他在台北士林以三千萬資本創立廣達，36年後這家公司成為全球最大筆電代工廠，2023年營收達1.08兆元，全球每三台筆電就有一台出自廣達。AI時代來臨，廣達再次華麗轉身，成為NVIDIA最重要的伺服器組裝夥伴。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%BB%A3%E9%81%94%E9%9B%BB%E8%85%A6",
+        "date": "2026-12-02T14:43:34+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣企業：日月光半導體",
+        "desc": "1984年，做建設起家的張姚宏影母子三人把資金轉進半導體封測，在高雄楠梓創立日月光，1989年成為台灣第一家上市的封測公司，1998年併購韓國K&S開創「封裝＋測試」一站式服務；40年後以2024年營收101億美元、全球市占率近45%登上封測龍頭，成為讓晶片穿上衣服、做好體檢的隱形冠軍。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E6%97%A5%E6%9C%88%E5%85%89%E5%8D%8A%E5%B0%8E%E9%AB%94",
+        "date": "2026-12-02T14:43:34+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "夜市經濟學：一場沒有品牌的商業奇蹟",
+        "desc": "探索台灣夜市如何在沒有品牌、裝潢和固定地點的情況下，創造年產值近4000億的經濟奇蹟",
+        "category": "economy",
+        "href": "/economy/%E5%A4%9C%E5%B8%82%E7%B6%93%E6%BF%9F%E5%AD%B8",
+        "date": "2026-12-02T14:43:34+08:00",
         "readingTime": null,
         "image": ""
       },
       {
-        "title": "楊傳廣：台東部落、羅馬銀牌，9121分世界紀錄的亞洲鐵人",
-        "desc": "台灣第一位奧運獎牌得主，1933 年生於台東馬蘭阿美族部落，就讀台東師專與台灣師範學院，1957 年赴美進入 UCLA 訓練。1960 年羅馬奧運十項全能以 8334 分拿下銀牌，與 Rafer Johnson 的金牌僅差 58 分；1963 年以 9121 分刷新世界紀錄，撐竿跳 4.83 米的成績迫使國際田聯修改計分標準。退役後返台投入體育教育，2007 年在美國加州中風過世，享壽 73 歲；2025 年文化部將羅馬銀牌指定為台灣第一個體育類國寶。",
-        "category": "people",
-        "href": "/people/%E6%A5%8A%E5%82%B3%E5%BB%A3",
-        "date": "2026-11-26T18:38:15+08:00",
-        "readingTime": 7,
+        "title": "2026 九合一選舉：在 AI 認知作戰時代的民主基礎建設壓力測試",
+        "desc": "2026 年 11 月 28 日，全台 22 縣市選出九種職位。民進黨拿下 10 縣市，較 2022 年多 5 席，翻轉宜蘭、新竹縣、台中、雲林、彰化與嘉義市；國民黨守住北北基桃，多拿下澎湖、金門，共 11 縣市；無黨籍高虹安連任新竹市。直轄市長投票率 65.04%，台北市 72.14% 全國最高，六都藍綠各 3 席。這篇記錄選前的制度壓力測試，並補上開票結果、政黨得票與選後版圖與議員席次。",
+        "category": "politics",
+        "href": "/politics/2026%20%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89",
+        "date": "2026-12-02T14:42:14+08:00",
+        "readingTime": 18,
         "image": ""
+      },
+      {
+        "title": "王建民：建興國中出發，伸卡球讓洋基贏了兩個賽季",
+        "desc": "台南建興國中出發的旅美右投，2005年登上紐約洋基大聯盟舞台，2006年以19勝6敗與桑塔納並列美聯勝投王，成為亞洲史上第一位MLB勝投王，並在分區系列賽拿下亞洲投手大聯盟季後賽第一勝，2007年再繳19勝7敗並入選時代雜誌百大影響力人物。2008年6月跑壘扭傷右腳踝後生涯逆轉，2016年36歲重返大聯盟，2024年以中華隊牛棚教練身分參與12強賽奪冠，走出巔峰、傷、重返、傳承的四段式軌跡。",
+        "category": "people",
+        "href": "/people/%E7%8E%8B%E5%BB%BA%E6%B0%91",
+        "date": "2026-12-02T14:38:45+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "許倬雲：兩根手指寫出一條中國史的長河，王力宏外舅公的九十五年",
+        "desc": "用兩根手指寫出一條中國史長河的史學家。1930 年生於廈門、1949 年隨國府渡台、1970 年到匹茲堡，先天肢障一生坐輪椅，卻以兩根能施力的手指敲鍵盤完成近四十部著作。他把社會科學方法引進台灣史學課堂，拒絕「中國中心論」，以《萬古江河》為平民時代寫中國史；2024 年第六屆唐獎漢學獎得主，獎金 5,000 萬全捐設「許-孫獎學金」。2025 年辭世前留下一句「我嚥氣的一刻，我還在學習」。",
+        "category": "people",
+        "href": "/people/%E8%A8%B1%E5%80%AC%E9%9B%B2",
+        "date": "2026-12-02T14:38:45+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/hsu-cho-yun-academia-sinica-hero.webp"
+      },
+      {
+        "title": "COMPUTEX：三大國際電腦展收了兩個，剩下的那個長在台北",
+        "desc": "2026 年 6 月，輝達執行長黃仁勳在台北說回到家真好，背板上印著肉粽店和豬腳店。COMPUTEX 從 1981 年松山機場旁的會員展長大，1991 年起攤位按外銷實績分配。桌機退燒那幾年外商只派副總，美國 COMDEX、德國 CeBIT 先後收攤。等 AI 伺服器和機器人零件成了世界搶的貨，執行長們又回到台北，2026 年展場擴成南港加世貿兩地。台北這場留下來，因為攤位後面那群做東西的台灣廠還在。",
+        "category": "technology",
+        "href": "/technology/Computex",
+        "date": "2026-12-02T12:44:58+08:00",
+        "readingTime": 18,
+        "image": "/article-images/technology/computex-nangang-floor-2011.webp"
+      },
+      {
+        "title": "Mini Taiwan Pulse：用策展的眼睛，把台灣畫成一張會呼吸的地圖",
+        "desc": "2026 年，資料分析師 Migu 把一份 CSV 拖進 Kepler.gl，螢幕上長出第一張台灣地圖。兩年後，最紅的 mini-taiwan-pulse 在 GitHub 累積 375 顆星，把天空、海洋、大地、街道、清運五種即時資料疊成一張會動的地圖。中央五萬筆、二十幾個縣市平台的開放資料，人腦掃不完，他的解法不是多找人，而是交給一套由 AI Agent 編排、會自己長大的系統，人只負責出題與驗收。從都市計畫訓練出的策展眼睛，到 tmux 裡一條自己跑完的火災 pipeline，一個人的 GitHub 怎麼長成一片星系。",
+        "category": "technology",
+        "href": "/technology/mini-taiwan-pulse",
+        "date": "2026-12-02T09:33:37+08:00",
+        "readingTime": 20,
+        "image": "/article-images/technology/mini-taiwan-pulse-map-2026.webp"
+      },
+      {
+        "title": "台灣離岸風電：從台灣海峽的風雨試煉，到全球綠能供應鏈的生存之戰",
+        "desc": "2025年底台灣離岸風電裝置容量突破4.4GW，面對地質挑戰、國產化政策調整、區塊開發選商爭議與全球科技大廠的綠電飢渴，這場海上綠能實驗如何重塑島嶼的能源命脈？",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E9%9B%A2%E5%B2%B8%E9%A2%A8%E9%9B%BB",
+        "date": "2026-12-02T09:33:37+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣溫泉與地熱",
+        "desc": "從 30 年前失敗的地熱電廠到世界唯一北投石：一座島嶼如何把地底之火變成療癒與綠電",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E6%BA%AB%E6%B3%89%E8%88%87%E5%9C%B0%E7%86%B1",
+        "date": "2026-12-02T09:27:55+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "台灣捷運發展史：一部用血與錢寫成的城市進化論",
+        "desc": "209 噸鋼梁從天而降奪走 4 條人命，16.4 億賠款，連運量最高的台北捷運，票箱收入都付不起營運成本——全台捷運背後的真實代價",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%8D%B7%E9%81%8B%E7%99%BC%E5%B1%95%E5%8F%B2",
+        "date": "2026-12-02T09:27:55+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "洪醒夫：提早隕落的鄉土文學巨星",
+        "desc": "戰後台灣鄉土文學最重要的代表小說家之一。出身彰化二林貧農之家，白天在台中任教基層國小，夜晚伏案為急速解體的台灣農村立傳。以《黑面慶仔》、〈散戲〉、〈吾土〉接連榮獲各大文學獎，〈散戲〉與散文〈紙船印象〉長年選入國高中課本；不喊政治口號，只憑飽滿的生活細節讓農民與底層小人物發聲。1982 年安迪颱風夜，他在返家途中因車禍驟逝，得年三十二歲。",
+        "category": "people",
+        "href": "/people/%E6%B4%AA%E9%86%92%E5%A4%AB",
+        "date": "2026-12-01T17:12:50+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "紀懷新：教 AI 學會「一步一步想」的台灣人，把認知心理學搬進了機器",
+        "desc": "讓 AI 學會「一步一步推理」的思維鏈論文共同作者，Google DeepMind 研究副總裁。這個在淡水長大的台灣人，約十五歲隨著念博士的母親舉家移民美國，在幫媽媽寫教育心理學論文時學到 Piaget 的基模理論；三十年後，他把這個「人怎麼學習」的概念帶進機器，教會 AI 分步推理，而這項改變 AI 的突破只花了約五千美金算力，因為那從來就不是算力能解決的問題。",
+        "category": "people",
+        "href": "/people/%E7%B4%80%E6%87%B7%E6%96%B0",
+        "date": "2026-12-01T17:12:50+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/ed-chi-deepmind-talk-2026.webp"
+      },
+      {
+        "title": "賈永婕：把明星社會資本一次次轉換成公共動員力的台灣實驗",
+        "desc": "從 2000 年華視八點檔出道的綜藝主持人，走出一條台灣沒有先例的路：把明星社會資本一次次兌換成公共動員力。2021 年兩天募 6,804 萬、替前線醫院搶到 252 台 HFNC；2024 年就任台北 101 第六任董事長；2026 年 1 月 25 日讓 Alex Honnold 徒手獨攀 508 公尺台北 101 全球直播。每跨一步都伴隨等量質疑，她的回應永遠是下一個更大的動員，這個循環已經跑了二十六年。",
+        "category": "people",
+        "href": "/people/%E8%B3%88%E6%B0%B8%E5%A9%95",
+        "date": "2026-12-01T17:12:50+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "黃少雍：棄生化博班，用電音把母語送上金曲年度專輯",
+        "desc": "2022 年第 33 屆金曲獎，以阿美族語電音〈fu'is 星星歌〉拿下最佳編曲人獎，領獎後從懷裡掏出一支直笛，與台下跟著掏直笛的盧廣仲一吹一和。這位考試院長黃榮村之子、台大生化碩士，三十歲前後終止博士班轉行職業音樂人，創辦派樂黛唱片十年，替阿爆《kinakaian 母親的舌頭》做出 2020 金曲年度專輯。他的工作始終是同一件事：用電音替最小眾的聲音編一條主流的路。",
+        "category": "people",
+        "href": "/people/%E9%BB%83%E5%B0%91%E9%9B%8D",
+        "date": "2026-12-01T17:12:50+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "孫燕姿：1票擊敗周杰倫，AI複製1000首聲音，她說「做自己已足夠」",
+        "desc": "以閩南童謠改編的〈天黑黑〉在台灣出道的新加坡歌手，2000年首張專輯33萬張拿下年度銷量冠軍，隔年金曲獎以1票之差擊敗周杰倫奪最佳新人，2002年《亞洲週刊》以15頁報導定義「孫燕姿現象」，2005年以《Stefanie》成為史上首位最佳新人加最佳女歌手雙料得主，2014年以《克卜勒》復出並啟動世界巡迴。2023年，AI用她的聲音唱出超過1000首歌，她的回答是：做自己，已足夠。",
+        "category": "people",
+        "href": "/people/%E5%AD%AB%E7%87%95%E5%A7%BF",
+        "date": "2026-11-30T18:13:47+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "朱宗慶",
+        "desc": "從維也納音樂院歸來的打擊樂家，1986年創立台灣第一支專業打擊樂團，1991年建立完整教學系統，在全台設立60多個教學中心、培育超過20萬名學生，樂團足跡遍及全球35個國家、累積演出超過3000場。四十年來他把冷門的打擊樂從音樂廳邊緣帶入主流，歷任兩廳院藝術總監、台北藝術大學校長，2000年獲國家文藝獎，被譽為「台灣打擊樂之父」。",
+        "category": "people",
+        "href": "/people/%E6%9C%B1%E5%AE%97%E6%85%B6",
+        "date": "2026-11-30T18:13:47+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "林郁婷：從鶯歌國中拳擊隊到巴黎奧運金牌",
+        "desc": "從鶯歌國中拳擊隊起步、受教練曾自強調教約15年的拳擊選手，2024年在巴黎奧運女子57公斤級金牌戰以5比0擊敗波蘭選手，為台灣贏得第一面奧運拳擊金牌，賽後依慣例背起教練走了一段路。從東京奧運首輪落敗、2023年世錦賽銅牌被取消，到巴黎奧運期間捲入性別爭議仍沉著奪金，奪金後她任教於文化大學體育系，並獲任反霸凌國家公益大使。",
+        "category": "people",
+        "href": "/people/%E6%9E%97%E9%83%81%E5%A9%B7",
+        "date": "2026-11-30T18:13:47+08:00",
+        "readingTime": 8,
+        "image": "/article-images/people/lin-yu-ting-portrait.webp"
+      },
+      {
+        "title": "楊德昌：用工程師最冷的邏輯，拍人心最燙的孤獨",
+        "desc": "在美國當了七年潛艦軟體工程師、三十出頭放棄一切回台學拍電影的導演，以《牯嶺街少年殺人事件》《一一》等作品解剖台北中產階級的迷惘，2000年憑《一一》拿下坎城最佳導演，成為第一位獲此獎的台灣導演。但這部被全世界奉為傑作的電影，在他生前十七年沒在台灣戲院放映過——他用最冷的方法，拍下我們看不見的後腦勺。",
+        "category": "people",
+        "href": "/people/%E6%A5%8A%E5%BE%B7%E6%98%8C",
+        "date": "2026-11-30T18:13:47+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/edward-yang-beach-set-1983.webp"
+      },
+      {
+        "title": "諸葛四郎：紅衣少年如何穿過審查，走回台灣人的童年",
+        "desc": "1958年，葉宏甲在《漫畫大王》連載畫出穿紅衣、拿寶劍的少年英雄諸葛四郎，讀者猜謎信件超過一萬封。作品先在白色恐怖後的出版市場風靡全台，系列累積九部55冊，後被1967年的漫畫審查制度壓到沉默、主角被迫失去超自然能力。從手稿、尪仔標到2022年3D動畫，這位紅衣少年留下的不只是懷舊，而是一段台灣原創被壓低、保存、再被看見的歷史。",
+        "category": "people",
+        "href": "/people/%E8%AB%B8%E8%91%9B%E5%9B%9B%E9%83%8E",
+        "date": "2026-11-30T18:13:47+08:00",
+        "readingTime": 8,
+        "image": "/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp"
+      },
+      {
+        "title": "張忠仁與張忠義：分開身體之後，人生才剛開始",
+        "desc": "1979 年，臺大醫院 36 人多科團隊以 12 小時手術，分開 1976 年在高雄出生、共用骨盆與第三隻腳的張忠仁、張忠義兩兄弟，完成亞洲第一對成功分割的三肢坐骨連體男嬰紀錄。但手術不是故事的句點：之後的病痛、義肢、復健、工作、家庭與媒體注視，讓兩人在 40 年裡慢慢長出各自的人生，也讓台灣重新思考醫療突破與個人自主的距離。",
+        "category": "people",
+        "href": "/people/%E5%BC%B5%E5%BF%A0%E4%BB%81%E8%88%87%E5%BC%B5%E5%BF%A0%E7%BE%A9",
+        "date": "2026-11-30T15:10:25+08:00",
+        "readingTime": 8,
+        "image": "/article-images/people/ntu-hospital-old-building.webp"
       }
     ],
     "en": [
+      {
+        "title": "2026 Nine-in-One Elections: A Stress Test for Democratic Infrastructure in the Era of AI Cognitive Warfare",
+        "desc": "On November 28, 2026, nine different positions were elected across 22 counties and cities in Taiwan. The Democratic Progressive Party (DPP) won 10 counties/cities, an increase of 5 seats compared to 2022, flipping Yilan, Hsinchu County, Taichung, Yunlin, Changhua, and Chiayi City. The Kuomintang (KMT) held onto Taipei, New Taipei, Keelung, and Taoyuan, while also gaining Penghu and Kinmen, totaling 11 counties/cities; independent candidate Kao Hung-an was re-elected as Hsinchu City Mayor. Voter turnout for special municipality mayors was 65.04%, with Taipei City reaching a national high of 72.14%, and the six special municipalities split evenly with 3 seats each for the Blue and Green camps. This article records the pre-election institutional stress test and provides the vote counting results, party votes, post-election political landscape, and councilor seat distributions.",
+        "category": "politics",
+        "href": "/en/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Formosa Fun Coast: From Northern Taiwan’s Water Park to a Summer That Is Disappearing",
+        "desc": "Formosa Fun Coast opened on the coast of Bali, New Taipei, in the summer of 1989, giving northern Taiwan its first large water park, with five waterslides, a 730-meter lazy river, and a seawater pool for 5,000 people. It later added an adventure park, an ecology park, and a folk culture museum, then grew hot springs and a hotel, becoming a resort where visitors could swim in summer, soak in winter, and stay overnight. After a rented color party ended in disaster in 2015, the park closed indefinitely. A decade later, its slides are mostly gone, its shops have closed, and what remains is a summer that is still disappearing from the coast it once defined for a generation of Taipei families.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/formosa-fun-coast",
+        "date": "2026-12-02T14:52:34+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "Taipei Children's Amusement Park: From Yuanshan to Shilin, Childhood Moved to a New Address",
+        "desc": "Taipei Children's Amusement Park opened in Shilin in 2014, heir to a 1934 Yuanshan playground. The address changed; its low fares and public spirit did not.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/taipei-childrens-amusement-park",
+        "date": "2026-12-02T14:45:16+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
       {
         "title": "Qing Rule Period",
         "desc": "From 1683 to 1895, the Qing Dynasty ruled Taiwan for about 212 years, transitioning from passive governance to active development, laying the foundation for modern Taiwan's administrative divisions and Han Chinese society.",
@@ -517,36 +544,18 @@
         "date": "2026-11-04T08:24:26+08:00",
         "readingTime": 16,
         "image": ""
-      },
-      {
-        "title": "The Taiwanese Diaspora: Two Million Abroad, From Exiled Students to Silicon Valley Engineers",
-        "desc": "About two million Taiwanese citizens live abroad, and Taiwan still has no absentee voting, so every election they must fly home to vote. This map of the Taiwanese diaspora runs from 1960s political exiles in the US and FAPA, founded in Los Angeles in 1982, to Silicon Valley engineers who carried knowledge home and second-generation Taiwanese abroad working out who they are.",
-        "category": "society",
-        "href": "/en/society/taiwanese-overseas-and-diaspora",
-        "date": "2026-11-04T08:24:26+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "Taiwan's Fuel Pricing and CPC: The NT$36 Saved at the Pump Goes on the State Oil Company's Tab",
-        "desc": "On March 22, 2026, a woman in Yunlin saved NT$36 by filling up before a price hike — the same day the Premier said people should thank CPC at the pump. From the 2008 freeze to this year’s war-driven surge, Taiwan lets this state company, at a 93% debt ratio, absorb spikes first and recoup them via supplementary budgets. Savings split evenly per liter; who benefits most has never been tallied.",
-        "category": "economy",
-        "href": "/en/economy/taiwan-fuel-pricing-and-cpc",
-        "date": "2026-11-04T08:24:26+08:00",
-        "readingTime": 18,
-        "image": "/article-images/economy/cpc-tainan-chenggong-station-2023.webp"
-      },
-      {
-        "title": "Chen Chih-chung: Elected to the Kaohsiung City Council Three Times, Two Terms Ended Due to Legal Provisions",
-        "desc": "On August 18, 2008, as orientation began at the University of Virginia School of Law, Chen Chih-chung, who was preparing to pursue a J.D., failed to appear and lost his eligibility for admission that very day. Since then, the Qianzhen-Xiaogang district in Kaohsiung has elected him to the City Council three times; however, two of those terms ended the moment his sentences were finalized, during which time he served 272 days in prison. The final ruling in April 2023 did not include a deprivation of civil rights. Yet, the \"blacklisted\" clause of the Public Officials Election and Recall Act, which passed its third reading a month later, prevented him from registering as a candidate again.",
-        "category": "people",
-        "href": "/en/people/chen-chih-chung",
-        "date": "2026-11-02T16:19:12+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chih-chung-hero.webp"
       }
     ],
     "ja": [
+      {
+        "title": "2026年九合一選挙：AI認知戦時代における民主主義の基盤構築への圧力テスト",
+        "desc": "2026年11月28日、台湾全土の22県市で9種類の役職が選出されました。民進党は10の県市を獲得し、2022年より5議席増加、宜蘭、新竹県、台中、雲林、彰化、嘉義市の勢力図を塗り替えました。国民党は北北基桃（台北・新北・基隆・桃園）を守り抜き、澎湖と金門も獲得して計11の県市を確保しました。無所属の高虹安は新竹市長として再選を果たしました。直轄市の投票率は65.04%で、台北市の72.14%が全国最高となりました。六都では藍緑（国民党・民進党）がそれぞれ3議席ずつを分け合いました。本記事では選挙前の制度的な圧力テストを記録するとともに、開票結果、政党得票、選挙後の勢力図および議員議席数についても補足しています。",
+        "category": "politics",
+        "href": "/ja/politics/2026-local-elections-taiwan",
+        "date": "2026-12-02T19:20:02+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "8時档：一本のライターが燃え上がらせる、台湾の居間のカルト性と郷愁",
         "desc": "1990年代の瓊瑤（けいよう）風の悲恋から2000年代の「霹靂火」ミームまで。8時档は単なる生活音ではなく、現実と同期する「即撮り即放送」の産業奇跡である。",
@@ -683,15 +692,6 @@
         "image": ""
       },
       {
-        "title": "2026年九合一選挙：AI認知戦時代における民主主義インフラのストレステスト",
-        "desc": "2026年11月28日、台湾全土22県市で同日投票により9種類の職位、1.1万議席超の民選首長・民意代表が選出される。この選挙が過去と異なるのは候補者ではなく環境だ：中共の国家級AI認知戦の工業化、123以上の偽装ニュースサイト、検察がAI偽情報を取締り重点4項目に指定。本稿は選挙情報の整理ではなく、この選挙の歴史的位置づけと構造的圧力の分析である。",
-        "category": "politics",
-        "href": "/ja/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "林郁婷：鶯歌国中ボクシング部からパリ五輪金メダルへ",
         "desc": "2024年8月、林郁婷はパリ五輪女子57キロ級決勝でポーランド選手を5対0で破り、台湾に初のオリンピックボクシング金メダルをもたらしました。本稿では、鶯歌国中ボクシング部でのスタート、東京五輪での敗退、2023年世界選手権銅メダル剥奪、パリ五輪期間中の性別を巡る論争、そして金メダル獲得後の教職・表彰・2026年の大会近況までを整理し、すべての記述に出典を付けています。",
         "category": "people",
@@ -819,6 +819,15 @@
       }
     ],
     "ko": [
+      {
+        "title": "2026 9합1 선거: AI 인지전 시대의 민주주의 인프라 스트레스 테스트",
+        "desc": "2026년 11월 28일, 대만 전역 22개 현·시에서 9가지 직위를 선출했다. 민주진보당이 10개 현·시를 차지해 2022년보다 5석 늘었고, 이란·신주현·타이중·윈린·장화·자이시를 탈환했다. 국민당은 타이베이·신베이·지룽·타오위안(북북기도)을 지키고 펑후·진먼을 추가해 총 11개 현·시를 확보했으며, 무소속 가오훙안(高虹安)이 신주시장에 재선됐다. 직할시장 투표율은 65.04%로 타이베이시 72.14%가 전국 최고였고, 6대 직할시에서 여야가 각각 3석씩 나눠 가졌다. 이 글은 선거 전 제도적 스트레스 테스트를 기록하고, 개표 결과·정당 득표·선거 후 판세와 의원 의석수를 보충한다.",
+        "category": "politics",
+        "href": "/ko/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "타이베이의 흡연실: 무연 도시 속의, 숨 쉬는 유리 상자",
         "desc": "2026년 5월 7일, 시먼 MRT 6번 출구 옆에 투명한 상자 하나가 세워졌다. 대만 최초의 옥외 음압식 흡연실이다. 문을 열면 바람은 안으로 빨려 들어가고 밖으로는 나가지 않는다. 타이베이는 무연 도시를 지향하면서, 먼저 거리에 담배를 피우기 위한 유리집을 지었다. 옌다오가 폐엽을 잘라 낸 1984년부터, 실내의 간접흡연이 3.2%까지 내려가고 문밖에서는 여전히 절반 가까이가 남아 있는 현재까지. 이 상자 안에는 합법적인 담배 한 개비와, 이 도시가 아직 다 이야기하지 못한 공공 공간을 둘러싼 계약이 담겨 있다.",
@@ -1027,8 +1036,8 @@
         "image": "/article-images/culture/truku-people-mori-ushinosuke.webp"
       },
       {
-        "title": "양더창: 엔지니어의 가장 차가운 논리로, 마음의 가장 뜨거운 고독을 촬영하다",
-        "desc": "1980년대 초, 중영(中央電影公司)에 입사한 양더창은 'Herzog, Bresson, Yang'이 인쇄된 티셔츠를 입고 자신을 두 거장 뒤에 배치했다. 미국 잠수함 엔지니어 직을 포기하고 30대 초반에 돌아와 영화 공부를 시작한 이 남자는, 이후 칸 영화제 최고 감독상을 수상한 최초의 대만인이 되었지만, 《일일(一一)》은 그가 생존해 있는 동안 17년 동안 대만 극상에서 상영되지 못했다. 그는 가장 차가운 방법으로, 우리가 가장 보지 않으려 하는 뒷모습을 촬영했다.",
+        "title": "양덕창: 엔지니어의 가장 냉철한 논리로 담아낸, 사람 마음을 울리는 뜨거운 고독",
+        "desc": "미국에서 7년간 잠수함 소프트웨어 엔지니어로 일하다 서른 초반에 모든 것을 포기하고 대만으로 돌아와 영화 공부를 시작한 감독. 《고령가 소년 살인사건》, 《일일》 등의 작품을 통해 타이베이 중산층의 방황을 해부했으며, 2000년 《일일》로 칸 영화제 감독상을 수상하며 이 상을 받은 최초의 대만 감독이 되었다. 하지만 전 세계가 걸작으로 추앙하는 이 영화는 정작 그가 살아있는 17년 동안 대만 영화관에서 상영된 적이 없었다. 그는 가장 냉정한 방식으로 우리가 보지 못했던 뒷모습을 담아냈다.",
         "category": "people",
         "href": "/ko/people/yang-dechang",
         "date": "2026-11-02T15:37:02+09:00",
@@ -1079,18 +1088,18 @@
         "date": "2026-10-31T09:39:52+09:00",
         "readingTime": null,
         "image": ""
-      },
-      {
-        "title": "파인애플 통조림: 한 캔의 단맛이 어떻게 전후 대만의 외화를 획득했는가",
-        "desc": "1902년 가오슝 펑산의 첫 공장은 파인애플이 산미가 강한 재래종에서 원양 항해가 가능한 통조림으로 변모하는 계기를 마련했다. 1957년 타이둥 당공장은 미국 원조, 여성 노동자, 5개 생산라인을 통해 유럽과 미국 시장을 개척했다. 1969년 수출량은 443만 캔에 달했고, 1980년대에는 신선과일로 전환되었다. 파인애플은 사라진 것이 아니라 외환 산업에서 새로운 위치로 이동했을 뿐이다.",
-        "category": "food",
-        "href": "/ko/food/taiwan-canned-pineapple",
-        "date": "2026-10-31T09:39:52+09:00",
-        "readingTime": 8,
-        "image": "/article-images/food/jiuqutang-pineapple-cannery.webp"
       }
     ],
     "es": [
+      {
+        "title": "Elecciones locales de 2026: Prueba de resistencia de la infraestructura democrática en la era de la guerra cognitiva por IA",
+        "desc": "El 28 de noviembre de 2026, se eligieron nueve tipos de cargos en 22 condados y ciudades de toda Taiwán. El Partido Progresista Democrático obtuvo 10 condados y ciudades, 5 más que en 2022, logrando avances en Yilan, el condado de Hsinchu, Taichung, Yunlin, Changhua y la ciudad de Chiayi; el Kuomintang mantuvo el control en Taipei, Nuevo Taipei, Keelung y Taoyuan, y ganó además Penghu y Kinmen, sumando un total de 11 condados y ciudades; la independiente Kao Hung-an fue reelegida como alcaldesa de la ciudad de Hsinchu. La participación en las elecciones de alcaldes de municipios especiales fue del 65,04%, siendo Taipei la más alta con un 72,14%, y los seis municipios especiales quedaron divididos equitativamente con 3 escaños para el azul y 3 para el verde. Este artículo documenta la prueba de resistencia institucional previa a las elecciones e incluye los resultados del escrutinio, los votos por partido y el panorama político y la distribución de escaños tras la elección.",
+        "category": "politics",
+        "href": "/es/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Shen Bo-yang: investigó la guerra cognitiva de China; luego China lo marcó en imágenes satelitales",
         "desc": "En 2021, Shen Bo-yang y el académico estratégico He Cheng-hui cofundaron la Academia Black Bear; Cao Xingcheng donó NT$600 millones en apoyo, con el objetivo de entrenar a tres millones de voluntarios de defensa civil en tres años. En febrero de 2024, entró en el Parlamento como legislador at-large del Partido Democrático Progresista (PDP). El 28 de octubre de 2025, se convirtió en el primer político electo de Taiwán en ser investigado formalmente por China bajo el cargo de «secesión»; CCTV emitió un reportaje de «investigación exhaustiva» advirtiendo: «El próximo eres tú». El 1 de enero de 2026, una cuenta de Weibo china publicó las coordenadas de su residencia y lugar de trabajo en Taipéi usando imágenes satelitales comerciales; pasó el Día de San Valentín en un avión rumbo a Francia. El 13 de mayo, el PDP lo nominó oficialmente como candidato a la alcaldía de Taipéi, la misma ciudad que había sido señalada en el mapa satelital.",
@@ -1227,8 +1236,8 @@
         "image": ""
       },
       {
-        "title": "Wu Ming-yi: Reconstruyendo la Taiwán desaparecida a través de ojos compuestos",
-        "desc": "De \"Registros de mariposas\" al robo de una bicicleta, desde el desaparecido centro comercial Zhonghua hasta la lista larga del Booker: cómo el profesor Wu Ming-yi usa la historia natural y la novela para mostrar al mundo los insectos, las bicicletas y la memoria de la guerra en una isla.",
+        "title": "Wu Ming-yi: Escribiendo de nuevo la Taiwán desaparecida a través de ojos compuestos",
+        "desc": "El hijo menor de una zapatería que creció entre los soportales y puentes peatonales del Centro Comercial Chung Hua, comenzó su escritura sobre la naturaleza a los 29 años con \"Crónicas de mariposas perdidas\" y actualmente es profesor en el Departamento de Letras Chinas de la Universidad Dong Hwa. Él integra insectos, bicicletas, centros comerciales desaparecidos y la isla de basura del Pacífico bajo un mismo par de ojos compuestos: su obra de 2011, \"El mago del puente peatonal\", trajo de vuelta al papel el ya demolido Centro Comercial Chung Hua; además, la traducción al inglés de \"El robo de la bicicleta\", publicada en 2015, fue preseleccionada para el International Booker Prize en 2018, convirtiéndolo en el primer escritor taiwanés en entrar en la lista larga de dicho premio.",
         "category": "people",
         "href": "/es/people/wu-ming-yi",
         "date": "2026-11-17T10:10:33+08:00",
@@ -1299,8 +1308,8 @@
         "image": ""
       },
       {
-        "title": "Empresas de Taiwán: ASE Group",
-        "desc": "En 1984, Zhang Yao-hong y su madre y hermano, provenientes del sector de la construcción, invirtieron sus fondos en el empaquetado y prueba de semiconductores, fundando ASE en Nanzi, Kaohsiung. En 1989 se convirtió en la primera empresa de empaquetado y prueba que cotizó en bolsa en Taiwán. En 1998, adquirió la surcoreana K&S para crear un servicio integral de «empaquetado + prueba». 40 años después, con unos ingresos de 10.100 millones de dólares en 2024 y una cuota de mercado mundial cercana al 45%, se ha consolidado como el líder del sector, convirtiéndose en el campeón invisible que se encarga de «vestir» los chips y realizarles sus «chequeos médicos».",
+        "title": "Empresas de Taiwán: ASE Group (日月光半導體)",
+        "desc": "En 1984, la familia liderada por Chang Yao-hung-ying trasladó su capital del sector de la construcción al empaquetado y prueba de semiconductores, fundando ASE en Kaohsiung. En 1989 se convirtió en la primera empresa de este sector en cotizar en Taiwán y, tras adquirir la surcoreana K&S en 1998, ofreció un servicio integral de «empaquetado + prueba». Tras 40 años, con unos ingresos de 10.100 millones de dólares en 2024 y una cuota de mercado global cercana al 45 %, se ha consolidado como el líder mundial y un campeón invisible que permite a los chips «vestirse» y someterse a un «chequeo médico».",
         "category": "economy",
         "href": "/es/economy/taiwan-enterprise-ase-semiconductor",
         "date": "2026-10-31T08:41:39+08:00",
@@ -1351,18 +1360,27 @@
         "date": "2026-10-31T08:41:07+08:00",
         "readingTime": 8,
         "image": ""
-      },
-      {
-        "title": "Caminando sobre un puerto rellenado: cinco delicias locales del distrito de Centro en Tainan",
-        "desc": "Bajo las calles Guohua y Haian yacen los restos de los canales del antiguo puerto de Wujiaogang; cada bocado de sopa de ternera o fideos con anguila es un fósil de la supervivencia de los estibadores de hace cuatrocientos años.",
-        "category": "food",
-        "href": "/es/food/tainan-central-west-district-street-food-culture",
-        "date": "2026-10-31T08:40:59+08:00",
-        "readingTime": 8,
-        "image": ""
       }
     ],
     "fr": [
+      {
+        "title": "Crise du détroit de Taïwan et évolution des relations inter-détroit",
+        "desc": "Des obus dont se souvient une grand-mère de Kinmen au quotidien détaché des jeunes de Taipei : comment soixante-dix ans de crises dans le détroit ont façonné la psyché collective des Taïwanais",
+        "category": "history",
+        "href": "/fr/history/taiwan-strait-crises-and-cross-strait-relations",
+        "date": "2026-12-03T15:05:23+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "Élections locales de 2026 : un test de résistance des infrastructures démocratiques à l'ère de la guerre cognitive par l'IA",
+        "desc": "Le 28 novembre 2026, neuf types de postes ont été pourvus dans les 22 comtés et villes de Taïwan. Le DPP a remporté 10 localités, soit 5 de plus qu'en 2022, en inversant la tendance à Yilan, Hsinchu, Taichung, Yunlin, Changhua et la ville de Chiayi ; le KMT a conservé Taipei, New Taipei, Keelung et Taoyuan, tout en gagnant Penghu et Kinmen, totalisant ainsi 11 localités ; l'indépendante Kao Hung-an a été réélue maire de Hsinchu. Le taux de participation pour les maires des municipalités spéciales était de 65,04 %, avec un maximum national de 72,14 % à Taipei, et une répartition égale de 3 sièges par camp (bleu et vert) dans les six grandes métropoles. Cet article documente le test de résistance institutionnel avant l'élection, ainsi que les résultats du dépouillement, les votes par parti et la nouvelle configuration politique incluant les sièges des conseillers.",
+        "category": "politics",
+        "href": "/fr/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T15:05:23+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Entreprises taïwanaises : Acer — Ceux qui dessinent la courbe du sourire peinent à en atteindre les sommets",
         "desc": "En 1992, Shih Chih-jung a tracé une courbe s'ouvrant vers le haut au sein d'Acer, avertissant l'industrie manufacturière de Taïwan : ne restez pas bloqués dans la phase intermédiaire de l'assemblage, là où la valeur ajoutée est la plus faible, mais progressez vers les deux extrémités : la R&D et la marque. Cette phrase a marqué l'industrie taïwanaise pendant trente ans. Pourtant, celui qui avait tracé cette ligne a trébuché à trois reprises sur le chemin de la construction d'une marque — en 2000 lors d'une scission majeure, en 2011 avec une explosion des stocks après avoir atteint la deuxième place mondiale, et en 2013 avec une perte de 20,5 milliards de TWD qui a forcé le fondateur de soixante-huit ans à revenir au front. Ironiquement, son « petit frère » délaissé lors de cette scission, Wistron, a gravi le sommet de la courbe dans l'ère de l'IA.",
@@ -1607,34 +1625,25 @@
         "image": ""
       },
       {
-        "title": "Élections de septembre 2026 : Test de résilience des infrastructures démocratiques à l'ère de la guerre cognitive par IA",
-        "desc": "Le 28 novembre 2026, les 22 villes et comtés de Taïwan ouvriront leurs bureaux de vote pour élire neuf types de postes, représentant plus de 11 000 chefs locaux et représentants du peuple. Cette élection n'est pas comme les précédentes ; la différence ne réside pas dans les candidats, mais dans l'environnement dans lequel elle se déroule : une montée en puissance des opérations cognitives par IA à l'échelle nationale par le PCC, plus de 123 sites d'actualités frauduleuses, et les procureurs classent les fausses informations par IA parmi leurs quatre points clés. Ceci n'est pas un résumé des informations électorales, mais une analyse du positionnement historique et des pressions structurelles de cette élection.",
-        "category": "politics",
-        "href": "/fr/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "Lin Yu-ting : de l'équipe de boxe du collège de Yingge à la médaille d'or olympique de Paris",
-        "desc": "En août 2024, Lin Yu-ting a remporté la médaille d'or olympique dans la catégorie des 57 kg féminins à Paris en battant une athlète polonaise 5 à 0, offrant ainsi à Taïwan sa première médaille d'or olympique en boxe. Cet article retrace son parcours, depuis ses débuts dans l'équipe de boxe du collège de Yingge, sa défaite aux Jeux olympiques de Tokyo, l'annulation de sa médaille de bronze aux Championnats du monde 2023 et la controverse sur le genre lors des JO de Paris, ainsi que ses activités d'enseignement, ses récompenses après sa victoire et ses actualités sportives pour 2026. Chaque affirmation est accompagnée de sa source.",
+        "title": "Lin Yu-ting : de l'équipe de boxe du collège Yingge à la médaille d'or aux Jeux olympiques de Paris",
+        "desc": "Partie de l'équipe de boxe du collège Yingge, entraînée pendant environ 15 ans par l'entraîneur Zeng Ziqiang, la boxeuse a remporté la médaille d'or dans la catégorie des 57 kg femmes aux Jeux olympiques de Paris 2024 en battant la Polonaise 5-0, offrant à Taïwan sa première médaille d'or olympique en boxe. Après la finale, conformément à la tradition, elle a porté son entraîneur sur son dos pour une courte marche. De sa défaite au premier tour aux Jeux de Tokyo à l'annulation de sa médaille de bronze aux Championnats du monde 2023, en passant par la controverse sur son genre lors des Jeux de Paris, elle est restée calme et a décroché l'or. Après sa victoire, elle enseigne au département d'éducation physique de l'Université chinoise de la culture et a été nommée ambassadrice nationale de bienfaisance contre le harcèlement.",
         "category": "people",
         "href": "/fr/people/lin-yu-ting-boxer",
         "date": "2026-10-24T08:48:31+08:00",
         "readingTime": 8,
         "image": "/article-images/people/lin-yu-ting-portrait.webp"
-      },
-      {
-        "title": "Brigitte Lin (Lin Ching-hsia)",
-        "desc": "Née en 1954 et ayant grandi dans un village de militaires, elle fut découverte par le chasseur de têtes Yang Qi à Ximending en 1972. Choisie pour le rôle principal de *Fenêtre sur l'extérieur* adapté de l'œuvre de Qiong Yao, elle devint la déesse de l'ère des films de Qiong Yao grâce à sa pureté. Elle forma avec Qin Han et Qin Xianglin un couple d'écran légendaire qui passionna le monde chinois, ses coiffures et ses vêtements devenant des références de mode. En 1992, elle marqua l'histoire du cinéma de *wuxia* avec son rôle iconique de Dongfang Bubai vêtue de rouge, traversant ainsi deux époques : celle du film d'auteur et celle du film d'arts martiaux.",
-        "category": "people",
-        "href": "/fr/people/brigitte-lin-legendary-actress",
-        "date": "2026-10-23T00:48:55+08:00",
-        "readingTime": null,
-        "image": ""
       }
     ],
     "vi": [
+      {
+        "title": "Bầu cử chín hợp nhất 2026: Bài kiểm tra áp lực cơ sở hạ tầng dân chủ trong thời đại chiến tranh nhận thức AI",
+        "desc": "Ngày 28 tháng 11 năm 2026, toàn Đài Loan 22 thành phố/huyện bầu cử chín loại chức vụ. Đảng Dân chủ Tiến bộ (DPP) giành thắng lợi tại 10 thành phố/huyện, tăng 5 ghế so với năm 2022, đảo chiều tại Yilan, Hsinchu County, Taichung, Yunlin, Changhwa và thành phố Chiayi; Đảng Quốc dân (KMT) giữ vững Taipei, New Taipei, Keelung, Taoyuan, bên cạnh đó giành thêm Penghu, Kinmen, tổng cộng 11 thành phố/huyện; ứng viên độc lập Cao Hồng An trúng cử lại tại thành phố Hsinchu. Tỷ lệ bỏ phiếu thị trưởng trực thuộc trung ương 65,04%, Taipei 72,14% cao nhất toàn quốc, sáu thành phố trực thuộc trung ương phe Lam và phe Lục mỗi phe 3 ghế. Bài viết này ghi lại bài kiểm tra áp lực thể chế trước bầu cử, và bổ sung kết quả khai phiếu, phiếu bầu cho các đảng phái, bản đồ chính trị sau bầu cử và số ghế 의원.",
+        "category": "politics",
+        "href": "/vi/politics/2026-local-elections-taiwan",
+        "date": "2026-12-02T19:20:02+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Ủy ban Bầu cử Trung ương: Thiết kế chống trực giác với sự kiểm soát kép từ hành chính–lập pháp",
         "desc": "Ủy ban Bầu cử Trung ương được Viện Trưởng Hành pháp đề cử, Viện Lập pháp đồng ý—khi phe đối lập chiếm đa số lập pháp, việc đề cử có thể khó thông qua. Thiết kế này để cho hai bộ máy chính trị kiểm soát lẫn nhau, là chính sách bảo hiểm cấu trúc cuối cùng cho công bằng bầu cử tại Đài Loan, không phải một lỗi hệ thống.",
@@ -1744,8 +1753,8 @@
         "image": ""
       },
       {
-        "title": "Chen Chi-zhong: Ba lần được bầu vào Hội đồng Thành phố Kaohsiung, hai nhiệm kỳ kết thúc trong văn bản pháp lý",
-        "desc": "Ngày 18 tháng 8 năm 2008, đào trình sinh viên năm đầu Học viện Luật Đại học Virginia bắt đầu, nhưng Chen Chi-zhong, dự định học thư sinh J.D., không xuất hiện và tư cách nhập học của ông đã mất vào ngày đó. Sau đó, ở trước sân nhà máy cũ ở Kaohsiung, ông được bầu vào Hội đồng Thành phố ba lần, trong đó hai nhiệm kỳ kết thúc vào khoảnh khắc bản án được xác định, và ông đã phải chịu 272 ngày tù hình. Bản án do tháng 4 năm 2023 đưa ra không tước quyền công dân. Một tháng sau, dự luật Đạo luật Bầu cử và Bãi nghỉễn ứng cử viên được thông qua với ba đọc, khiến ông không thể đăng ký làm ứng cử viên nữa.",
+        "title": "Trần Trí Trung: Ba lần được bầu vào Hội đồng Thành phố Cao Hùng, hai nhiệm kỳ kết thúc vì các điều khoản pháp luật",
+        "desc": "Ngày 18 tháng 8 năm 2008, chương trình định hướng tân sinh viên tại Trường Luật Đại học Virginia bắt đầu, nhưng Trần Trí Trung, người đang chuẩn bị theo học chương trình J.D., đã không xuất hiện và mất tư cách nhập học ngay trong ngày đó. Sau đó, khu vực Tiền Trấn - Tiểu Cảng tại Cao Hùng đã ba lần bầu ông vào Hội đồng Thành phố, trong đó có hai nhiệm kỳ kết thúc ngay tại thời điểm bản án có hiệu lực pháp luật, và ông đã phải thụ án 272 ngày giữa khoảng thời gian đó. Bản án được chốt vào tháng 4 năm 2023 không bao gồm hình phạt tước quyền công dân. Tuy nhiên, điều khoản loại bỏ các thành phần liên quan đến tổ chức xã hội đen trong Luật Bầu cử và Bãi miễn Công chức được thông qua tại kỳ họp thứ ba một tháng sau đó đã khiến ông không thể đăng ký ứng cử thêm lần nào nữa.",
         "category": "people",
         "href": "/vi/people/chen-chih-chung",
         "date": "2026-11-02T16:19:12+08:00",
@@ -1834,15 +1843,6 @@
         "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
       },
       {
-        "title": "Tổ hợp một cuộc bầu cử 2026: Thử thách xây dựng nền dân chủ trong thời đại chiến tranh nhận thức AI",
-        "desc": "Vào ngày 28 tháng 11 năm 2026, hơn 1,1 nghìn trực thuộc đảo quốc gia Đài Loan bầu chọn chín vị trí công chứng, tương tự như một kỷ nguyên mới của dân chủ Đài Loan, được thiết kế để chịu áp lực từ chiến tranh nhận thức AI cấp quốc gia của Trung Quốc, hơn 123 trang tin giả mạo lan truyền đa ngôn ngữ, và các cơ quan điều tra đưa thông tin giả vào đợt xét xử hàng năm.",
-        "category": "politics",
-        "href": "/vi/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "Pinkoi: Một nền tảng Đài Loan không vội đẩy hàng vào để bán, nhưng gửi thiết kế qua biển",
         "desc": "Tháng 8 năm 2011, Nhan Quân Đình cùng hai người bạn khởi nghiệp tại Đài Bắc. Thay vì biến Pinkoi thành thị trường giá rẻ hơn, họ dùng kiểm duyệt, cộng đồng, logistics xuyên biên giới và dịch vụ dữ liệu để tìm người mua cho những sản phẩm không chuẩn. Nơi khó nhất của nó cũng chính là vấn đề nó để lại: khi nền tảng ngày càng tốt ở việc đề xuất, lựa chọn giữa con người còn bao nhiêu không gian?",
         "category": "economy",
@@ -1907,6 +1907,15 @@
       }
     ],
     "id": [
+      {
+        "title": "Pemilihan Lokal 2026: Uji Tekan Infrastruktur Demokrasi di Era Perang Kognitif AI",
+        "desc": "Pada 28 November 2026, sembilan jenis jabatan dipilih di 22 kabupaten dan kota di seluruh Taiwan. Partai Progresif Demokratik (DPP) memenangkan 10 wilayah, bertambah 5 kursi dibandingkan tahun 2022, dengan merebut Yilan, Kabupaten Hsinchu, Taichung, Yunlin, Changhua, dan Kota Chiayi; Kuomintang (KMT) mempertahankan Taipei, New Taipei, Keelung, dan Taoyuan, serta menambah kemenangan di Penghu dan Kinmen, dengan total 11 wilayah; kandidat independen Kao Hung-an terpilih kembali sebagai Walikota Hsinchu. Tingkat partisipasi pemilih untuk walikota kota metropolitan adalah 65,04%, dengan Taipei mencapai 72,14% yang tertinggi secara nasional, dan enam kota metropolitan masing-masing memiliki 3 kursi dari faksi biru dan hijau. Artikel ini mencatat uji tekan sistem sebelum pemilihan, serta melengkapi hasil penghitungan suara, perolehan suara partai, peta politik pasca-pemilihan, dan jumlah kursi anggota dewan.",
+        "category": "politics",
+        "href": "/id/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Xiao Shangnong: Dari Manajer Produk Game Menjadi Pendiri INSIDE, Sosok Tokoh Masyarakat di Lingkaran Internet Taiwan",
         "desc": "Dari manajer produk game di Songgang Technology menjadi pengamat internet, Xiao Shangnong bersama lima temannya mendirikan blog kolaboratif INSIDE pada tahun 2009 untuk mengamati tren internet; kemudian pada tahun 2011, mereka meluncurkan iCook, platform resep terbesar di Taiwan. Kedua perusahaan tersebut dijual kepada grup media The News Lens dalam rentang waktu empat tahun, di mana akuisisi INSIDE tercatat sebagai merger resmi media internet pertama di Taiwan. Dikenal oleh komunitas internet sebagai sosok tokoh masyarakat, ia kini membawakan podcast Saiqia dan terus menerjemahkan tren bagi dunia teknologi.",
@@ -2025,8 +2034,8 @@
         "image": ""
       },
       {
-        "title": "Chen Zhi Zhong: Tiga Kali Terpilih ke Dewan Kota Kaohsiung, Dua Kali Masa Jabatan Berakhir di dalam Undang-Undang",
-        "desc": "Pada 18 Agustus 2008, pelatihan baru di Fakultas Hukum Universitas Virginia dimulai, dan Chen Zhi Zhong yang akan mempelajari J.D. tidak hadir, sehingga kelayakannya untuk masuk pun hilang pada hari itu. Setelah itu, di area Xinzheng-Xiaogang di Kaohsiung, ia terpilih tiga kali ke dewan kota, di mana dua kali masa jabatannya berakhir pada saat putusan hakim menjadi tetap, dan di antara waktu itu ia menjalani hukuman selama 272 hari. Putusan yang dijadwalkan pada April 2023 tidak mencabut haknya. Sebulan kemudian, ketentuan larangan hitam dalam undang-undang pemilu disetujui dalam tiga pembacaan, yang membuatnya tidak dapat mendaftar sebagai calon lagi.",
+        "title": "Chen Chih-chung: Terpilih tiga kali ke Dewan Kota Kaohsiung, dua masa jabatan berakhir karena ketentuan hukum",
+        "desc": "Pada 18 Agustus 2008, orientasi mahasiswa baru di Fakultas Hukum Universitas Virginia dimulai, namun Chen Chih-chung yang bersiap mengambil gelar J.D. tidak muncul, dan kelayakan masuknya hilang pada hari itu juga. Setelah itu, distrik Qianzhen dan Xiaogang di Kaohsiung telah memilihnya tiga kali ke dewan kota, di mana dua masa jabatannya berakhir tepat saat putusan hukum ditetapkan, dengan ia menjalani hukuman penjara selama 272 hari di antaranya. Putusan yang berkekuatan hukum tetap pada April 2023 tidak mencakup pencabutan hak politik. Namun, klausul anti-gangster dalam Undang-Undang Pemilihan dan Pemecatan Pejabat Publik yang disahkan melalui pembacaan ketiga sebulan kemudian, membuatnya tidak dapat mendaftar kembali sebagai kandidat.",
         "category": "people",
         "href": "/id/people/chen-chih-chung",
         "date": "2026-11-02T16:19:12+08:00",
@@ -2115,15 +2124,6 @@
         "image": ""
       },
       {
-        "title": "Pemilu Sembilan Serangkai 2026: Uji Stres Infrastruktur Demokrasi di Era Perang Kognitif AI",
-        "desc": "Pada tanggal 28 November 2026, 22 kota dan kabupaten di seluruh Taiwan akan membuka tempat pemungutan suara untuk memilih sembilan posisi yang melibatkan lebih dari 11.000 kepala daerah terpilih dan perwakilan rakyat. Pemilu ini berbeda dari pemilu sebelumnya—perbedaannya bukan pada para kandidat, melainkan pada lingkungan di mana ia terjadi: peningkatan perang kognitif AI tingkat negara oleh Partai Komunis Tiongkok (PKT), situs berita palsu 123+, dan jaksa yang memasukkan disinformasi AI ke dalam empat fokus utama penyelidikan. Tulisan ini bukanlah rangkuman informasi pemilu, melainkan analisis posisi historis dan tekanan struktural dari pemilu ini.",
-        "category": "politics",
-        "href": "/id/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "Badan Promosi Konten Budaya: Sebuah Lembaga Pemerintah yang Diminta Berlari seperti Perusahaan, dan Dinding yang Sama yang Dibenturnya selama Tujuh Tahun",
         "desc": "Badan Promosi Konten Budaya yang diluncurkan pada November 2019 dipercayakan untuk melaksanakan alokasi investasi sepuluh miliar yuan dari Dana Pengembangan Nasional, dengan menempatkan uang ke dalam cerita Taiwan melalui cara investasi dan kepemilikan saham, bukan melalui subsidi. Hingga akhir 2024, badan ini telah menginvestasikan 5.737 miliar yuan atas nama Dana Pengembangan Nasional, dan bersama dengan dana swasta telah melampaui seratus miliar yuan, namun belum pernah mempublikasikan laporan rugi-laba untuk satu pun kasus. Sebuah lembaga pemerintah yang diminta berlari seperti perusahaan, bagian yang diminta untuk cepat dan bagian yang harus melambat untuk mempertanggungjawabkan diri, adalah dua sisi dari sistem yang sama.",
         "category": "economy",
@@ -2151,8 +2151,8 @@
         "image": "/article-images/food/bando-ghost-festival-banquet-2017.webp"
       },
       {
-        "title": "Lin Yu-ting: Dari Tim Tinju SMP Yingge ke Medali Emas Olimpiade Paris",
-        "desc": "Pada Agustus 2024, Lin Yu-ting di Olimpiade Paris mengalahkan atlet Polandia 5-0 di final putri 57 kg, meraih medali emas tinju Olimpiade pertama bagi Taiwan. Artikel ini merangkum perjalanannya dari tim tinju SMP Yingge, kekalahan di Olimpiade Tokyo, pencabutan medali perunggu Kejuaraan Dunia 2023, kontroversi gender selama Olimpiade Paris, serta jabatan pengajar, penghargaan, dan perkembangan kejuaraan 2026 pasca kemenangan—setiap pernyataan disertai sumber.",
+        "title": "Lin Yu-ting: Dari Tim Tinju SMP Yingge hingga Medali Emas Olimpiade Paris",
+        "desc": "Seorang atlet tinju yang memulai kariernya dari tim tinju SMP Yingge dan dilatih oleh pelatih Tseng Tzu-chiang selama sekitar 15 tahun. Pada Olimpiade Paris 2024, ia memenangkan medali emas kelas 57 kg putri setelah mengalahkan petinju Polandia dengan skor 5-0, membawa pulang medali emas tinju pertama untuk Taiwan di Olimpiade. Sesuai tradisi, ia menggendong pelatihnya berjalan sejenak setelah pertandingan. Dari kekalahan di babak pertama Olimpiade Tokyo dan pembatalan medali perunggu Kejuaraan Dunia 2023, hingga tetap tenang meraih emas di tengah kontroversi gender selama Olimpiade Paris, setelah memenangkan medali, ia mengajar di Departemen Pendidikan Jasmani Universitas Culture dan ditunjuk sebagai Duta Publik Nasional Anti-Perundungan.",
         "category": "people",
         "href": "/id/people/lin-yu-ting-boxer",
         "date": "2026-10-24T08:48:31+08:00",
@@ -2179,6 +2179,15 @@
       }
     ],
     "pt": [
+      {
+        "title": "Eleições Locais de 2026: Teste de Estresse da Infraestrutura Democrática na Era da Guerra Cognitiva por IA",
+        "desc": "Em 28 de novembro de 2026, 22 condados e cidades de Taiwan elegeram nove tipos de cargos. O Partido Progressista Democrático (DPP) conquistou 10 condados e cidades, um aumento de 5 assentos em relação a 2022, revertendo os resultados em Yilan, Condado de Hsinchu, Taichung, Yunlin, Changhua e Cidade de Chiayi; o Kuomintang (KMT) manteve o controle em Taipei, Novo Taipei, Taoyuan e Keelung, além de conquistar Penghu e Kinmen, totalizando 11 condados e cidades; a independente Kao Hung-an foi reeleita prefeita da Cidade de Hsinchu. A participação nas eleições para prefeito de municípios especiais foi de 65,04%, com Taipei registrando o maior índice nacional de 72,14%, resultando em um equilíbrio de 3 assentos para cada partido (azul e verde) nas seis grandes metrópoles. Este artigo registra os testes de estresse do sistema antes da eleição e complementa com os resultados da contagem de votos, votação por partido e o novo panorama político e distribuição de assentos no conselho após o pleito.",
+        "category": "politics",
+        "href": "/pt/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "EggPlantEgg",
         "desc": "EggPlantEgg, com seu 'romantismo taiwanês', conseguiu transformar a música popular em taiês, liberando-a das tradições melancólicas, para integrá-la à vida moderna e à identidade cultural de Taiwan. Seu sucesso nas mídias sociais e no cenário musical trouxe uma renovação contemporânea para a tradição, tornando-se um símbolo cultural importante da ilha.",
@@ -2207,8 +2216,8 @@
         "image": ""
       },
       {
-        "title": "Hong Hsin-fu: o astro do folclore rural que caiu cedo",
-        "desc": "Nascido em uma família camponosa pobre em Erin, Changhua, Hong Hsin-fu (1949–1982) ensinava nos colégios primários de Dajia e Shekou, em Taichung, durante o dia, e, à noite, escrevia com dedicação para registrar a desintegração das tradições rurais taiwanesas em meio à transformação urbana e industrial, e a dignidade dos pequenos personagens. Com \"Hong Hsin-fu\" e \"Sanxi\", suas obras sacudiram a cena literária pós-guerra, sendo incluídas nos livros didáticos de ensino fundamental e médio, mas ele faleceu tragicamente em um acidente de carro durante uma noite de tempestade, aos 32 anos, deixando para a ilha uma das visões mais sinceras e profundas da vida rural.",
+        "title": "Hung Hsing-fu: A Estrela da Literatura Regionalista que Partiu Precocemente",
+        "desc": "Um dos novelistas mais importantes da literatura regionalista de Taiwan no pós-guerra. Nascido em uma família de agricultores pobres em Erlin, Changhua, ensinava em uma escola primária básica em Taichung durante o dia e escrevia à noite para registrar a rápida desintegração das zonas rurais de Taiwan. Com obras como \"Heimian Qingzai\", \"Sanxi\" e \"Wutu\", conquistou sucessivos prêmios literários; \"Sanxi\" e o ensaio \"Impressão do Barco de Papel\" foram selecionados por muitos anos para os livros didáticos do ensino fundamental e médio. Sem apelos políticos, ele deu voz aos agricultores e às pessoas comuns das camadas mais baixas apenas através de detalhes vívidos da vida cotidiana. Em 1982, durante a noite do tufão Andy, faleceu subitamente em um acidente de carro enquanto voltava para casa, aos trinta e dois anos.",
         "category": "people",
         "href": "/pt/people/hung-hsing-fu",
         "date": "2026-11-17T10:17:48+08:00",
@@ -2405,17 +2414,8 @@
         "image": ""
       },
       {
-        "title": "2026 nove-em-um: teste de pressão da infraestrutura democrática na era da guerra cognitiva por IA",
-        "desc": "Em 28 de novembro de 2026, os 22 condados e municípios de Taiwan abrem as urnas no mesmo dia para eleger nove cargos, totalizando mais de 11 mil chefes executivos e legisladores locais. Esta eleição difere de todas as anteriores — a diferença não está nos candidatos, mas no ambiente em que ocorre: escalada da guerra cognitiva por IA de nível estatal pelo PCC, mais de 123 sites falsos de notícias, procuradores incluem desinformação por IA entre as quatro prioridades de fiscalização. Este texto não é um compilado de informações eleitorais, mas a contextualização histórica e a análise de pressão estrutural desta eleição.",
-        "category": "politics",
-        "href": "/pt/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "Lin Yu-ting: Da equipe de boxe da Escola Secundária de Yingge à medalha de ouro nas Olimpíadas de Paris",
-        "desc": "Em agosto de 2024, Lin Yu-ting derrotou a atleta polonesa por 5 a 0 na final feminina dos 57 kg nas Olimpíadas de Paris, conquistando a primeira medalha de ouro olímpica do boxe para Taiwan. Este artigo detalha sua trajetória desde o início na equipe de boxe da Escola Secundária de Yingge, a derrota nas Olimpíadas de Tóquio, a anulação da medalha de bronze no Campeonato Mundial de 2023 e as controvérsias de gênero durante as Olimpíadas de Paris, além de informações sobre sua carreira docente, prêmios após a conquista do ouro e seu status competitivo para 2026, com fontes incluídas para cada afirmação.",
+        "title": "Lin Yu-ting: Da equipe de boxe da Escola Secundária de Yingge à medalha de ouro nos Jogos Olímpicos de Paris",
+        "desc": "Atleta de boxe que começou na equipe de boxe da Escola Secundária de Yingge e foi treinada por Tseng Tzu-chiang por cerca de 15 anos. Em 2024, venceu a atleta polonesa por 5 a 0 na final da categoria de 57 kg feminino nos Jogos Olímpicos de Paris, conquistando a primeira medalha de ouro olímpica do boxe para Taiwan; após a vitória, ela seguiu a tradição de carregar seu treinador nos ombros por um trecho. De uma derrota na primeira rodada das Olimpíadas de Tóquio e da anulação de sua medalha de bronze no Campeonato Mundial de 2023, até enfrentar controvérsias de gênero durante as Olimpíadas de Paris mantendo a calma para conquistar o ouro. Após a vitória, ela passou a lecionar no Departamento de Educação Física da Universidade Cultura e foi nomeada Embaixadora Nacional de Bem Público contra o bullying.",
         "category": "people",
         "href": "/pt/people/lin-yu-ting-boxer",
         "date": "2026-10-24T08:48:31+08:00",
@@ -2451,6 +2451,15 @@
       }
     ],
     "hi": [
+      {
+        "title": "2026 नौ-इन-वन चुनाव: AI संज्ञानात्मक युद्ध युग में लोकतांत्रिक बुनियादी ढांचे का तनाव परीक्षण",
+        "desc": "28 नवंबर 2026 को, पूरे ताइवान के 22 काउंटी और शहरों में नौ प्रकार के पदों के लिए चुनाव हुए। डेमोक्रेटिक प्रोग्रेसिव पार्टी (DPP) ने 10 काउंटी/शहर जीते, 2022 की तुलना में 5 अधिक सीटें, और यिलान, ह्सिंचु काउंटी, ताइचुंग, युनलिन, चांगहुआ और चियाई शहर को पलट दिया; कुओमिंतांग (KMT) ने ताइपे, न्यू ताइपे, केलॉन्ग, ताओयुआन को बरकरार रखा, और पेंगहू, किमेन को अतिरिक्त रूप से जीता, कुल 11 काउंटी/शहर; निर्दलीय गाओ होंग-आन ने ह्सिंचु शहर में पुनर्निर्वाचन जीता। विशेष नगरपालिका मेयर मतदान दर 65.04%, ताइपे शहर 72.14% के साथ राष्ट्रीय स्तर पर सर्वाधिक, छह विशेष नगरपालिकाओं में नीले और हरे प्रत्येक को 3 सीटें मिलीं। यह लेख चुनाव पूर्व के प्रणालीगत तनाव परीक्षण को दर्ज करता है, और मतगणना परिणाम, पार्टी वोट शेयर, चुनाव बाद का राजनीतिक मानचित्र और पार्षद सीटों को पूरक करता है।",
+        "category": "politics",
+        "href": "/hi/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "ताइवान का साउंडस्केप: कूड़ा गाड़ी का शास्त्रीय संगीत, मेट्रो की पक्षी-सी आवाज़, और एक ऐसा द्वीप जिसे सुना जाता है पर कम सुना जाता है",
         "desc": "उसी वर्ष, ताइपेई मेट्रो ने प्रवेश संगीत को कला में बदलने के लिए लेई गोंग-शिया (雷光夏) और ली शिन-युन (李欣芸) को खोजा, जबकि दरवाज़ा चेतावनी टोन को हटाकर पक्षी की आवाज़ पर वापस कर दिया। ध्वनि को एक साथ सौंदर्यपरक और कार्यात्मक बना दिया गया। ये ध्वनियाँ जिन्हें ताइवान 'शोर नियंत्रण कानून' के तहत मिटाना चाहता है, वास्तव में हमारे लिए \"यह घर है\" की पहचान हैं। एक साउंडस्केप शोध मास्टर का प्रश्न: ताइवान को समझने की शुरुआत यह पूछने से हो सकती है कि \"हम कौन सी आवाज़ें नज़रअंदाज़ करना पसंद करते हैं?\"",
@@ -2677,8 +2686,8 @@
         "image": ""
       },
       {
-        "title": "वेई रुक्सुआन: 'वावा' से दो गोल्डन म्यूजिक क्वीन तक, वह बीस वर्षों तक केवल सुनी जाने की इच्छा रखती रहीं",
-        "desc": "2003 में प्राकृतिक कर्ली हेयर वाली गायिका 'वावा', 2006 में स्वर क्षति के बाद 'वावा वेई' के रूप में एकल प्रदर्शन, और 2020 तथा 2025 में गोल्डन म्यूजिक अवार्ड्स (सर्वश्रेष्ठ चीनी गायक) दो बार प्राप्त करना। 〈पीगो सोराइज़ो〉 में लू काइटोंग को श्रद्धांजलि, 〈ओफेलिया〉 में स्त्री प्रतिरोध, और 《पर्ल पनिशमेंट》 से दर्द से जन्मी बहादुरी—उन्होंने बीस वर्षों तक चीनी पॉप संगीत का सबसे अप्रत्याशित मार्ग अपनाया: आवाज़ को चेहरे से अधिक प्रसिद्ध बनाना, काम को व्यक्तित्व से अधिक लंबा जीवित रखना।",
+        "title": "वेई रूक्सुआन: 'नेचुरल कर्ल' की मुख्य गायिका 'वावा' से दो बार की गोल्डन रिकॉर्ड सर्वश्रेष्ठ महिला गायिका बनने तक, केवल सुने जाने की बीस वर्षों की यात्रा",
+        "desc": "नेचुरल कर्ल की मुख्य गायिका 'वावा' से लेकर दो बार की गोल्डन रिकॉर्ड सर्वश्रेष्ठ मंदारिन महिला गायिका बनने तक, ताइतुंग में जन्मी और हुआलियन की हाक्का दादी द्वारा पालि गई इस गायिका ने, 2006 में स्वरयंत्र की चोट के बाद वा वेई के नाम से एकल करियर शुरू किया। उन्होंने 2019 में 'द प्लेस व्हेयर ही वॉज़' में ताइवानी, मंदारिन, अंग्रेजी और कैंटोनीज़ भाषा का उपयोग करके अपने दिवंगत मित्र लू काइतोंग को श्रद्धांजलि दी। 2020 में उन्होंने 'छिपा होना भूलना नहीं है' के साथ पहली बार गोल्डन रिकॉर्ड सर्वश्रेष्ठ महिला गायिका का खिताब जीता। 2024 के अंत में उन्होंने दर्द में मोती बनने के रूपक पर आधारित एल्बम 'पर्ल पेनल्टी' जारी किया, और 2025 में उन्होंने 36वें गोल्डन रिकॉर्ड सर्वश्रेष्ठ मंदारिन महिला गायिका का पुरस्कार जीता। बीस वर्षों में उन्होंने एक ऐसा रास्ता बनाया है जहाँ उनकी आवाज़ उनके चेहरे से अधिक प्रसिद्ध है और उनका काम उनके व्यक्तित्व से अधिक लंबे समय तक जीवित रहता है।",
         "category": "people",
         "href": "/hi/people/waa-wei-singer",
         "date": "2026-10-31T08:41:46+08:00",
@@ -2711,18 +2720,18 @@
         "date": "2026-10-31T08:41:46+08:00",
         "readingTime": null,
         "image": "/article-images/society/diane-ying-magsaysay.webp"
-      },
-      {
-        "title": "एडवांटेक टेक्नोलॉजी (Advantech)",
-        "desc": "1983 में तीन पूर्व एचपी इंजीनियरों द्वारा स्थापित एक औद्योगिक कंप्यूटर कंपनी, जो अब वैश्विक औद्योगिक कंप्यूटर क्षेत्र की अग्रणी है, औद्योगिक IoT और एज कंप्यूटिंग समाधानों पर केंद्रित है।",
-        "category": "economy",
-        "href": "/hi/economy/advantech-technology",
-        "date": "2026-10-31T08:41:46+08:00",
-        "readingTime": 8,
-        "image": ""
       }
     ],
     "ar": [
+      {
+        "title": "انتخابات 2026 المحلية والشاملة: اختبار ضغط للبنية التحتية الديمقراطية في عصر الحرب المعرفية المدعومة بالذكاء الاصطناعي",
+        "desc": "في 28 نوفمبر 2026، تم انتخاب تسعة أنواع من المناصب في 22 محافظة ومدينة في جميع أنحاء تايوان. فاز الحزب الديمقراطي التقدمي بـ 10 محافظات ومدن، بزيادة قدرها 5 مقاعد عن عام 2022، حيث استعاد ييلان، ومحافظة هسينشو، وتايتشونغ، ويونلين، وتشانغوا، ومدينة جيايي. بينما حافظ حزب الكومينتانغ على مناطق تايبيه، ونيويورك، وكيلونغ، وتأويان، واستحوذ بالإضافة إلى ذلك على بنغهو وكينمن، بإجمالي 11 محافظة ومدينة؛ كما أعيد انتخاب غاو هونغ آن المستقلة في مدينة هسينشو. بلغت نسبة المشاركة في انتخابات رؤساء البلديات المباشرة 65.04%، وكانت تايبيه الأعلى وطنيًا بنسبة 72.14%، مع توزيع متساوٍ للمقاعد بين الأزرق والأخضر (3 مقاعد لكل منهما) في المدن الست الكبرى. يسجل هذا المقال اختبار الضغط المؤسسي قبل الانتخابات، ويضيف نتائج فرز الأصوات، وأصوات الأحزاب، والخريطة السياسية وتوزيع مقاعد أعضاء المجالس بعد الانتخابات.",
+        "category": "politics",
+        "href": "/ar/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "لين يو-جا: من أغنية 〈Creep〉 التي حصلت على الدرجة الكاملة 25/25، إلى الاعتراف بعد 17 عاماً بأنه لا يحتاج إلى المثالية",
         "desc": "بطل الموسم الأول من برنامج \"Super Star Avenue\"، عاد في عام 2007 وهو في العشرين من عمره من قائمة الخاسرين ليحقق الدرجة الكاملة 25/25 بأغنية Radiohead 〈Creep〉. حدد أغنيتي 〈Lying〉 و〈Wasting Time〉 ملامح جيل كامل من الأغاني العاطفية في عالم الموسيقى الصينية، لكنه فشل ثلاث مرات في الفوز بجائزة أفضل مغني في حفل جوائز غو جين. منذ عام 2018، أجبره متلازمة القولون العصبي على التوقف، ولم يصدر ألبومه التالي إلا بعد ثماني سنوات؛ وفي عام 2024، شارك كأحد المنتجين الأربعة في ألبوم \"Wang Love, Lord\"، معترفاً بأن \"كنت صعب الإرضاء في الماضي، وأرغب دائماً في تقديم أفضل أداء ممكن\"، كما وضع صحة نوم شركائه في الاعتبار عند اتخاذ القرارات — وهو الدرس الذي تعلمه بعد 17 عاماً: عدم الركض وراء المثالية.",
@@ -2841,8 +2850,8 @@
         "image": ""
       },
       {
-        "title": "تشن تشي تشونغ: انتخب ثلاث مرات لمجلس مدينة قاوشيونغ، انتهت فترتان من ولايته بموجب القانون",
-        "desc": "في 18 أغسطس 2008، بدأت جلسة التوجيه للطلاب الجدد في كلية الحقوق بجامعة فيرجينيا، لكن تشن تشي تشونغ، الذي كان يستعد لدراسة درجة الدكتوراه في القانون (J.D.)، لم يظهر، وفقد أهليته للالتحاق في نفس اليوم. بعد ذلك، انتخبته مناطق تشيانتشن وشياوغانغ بقاوشيونغ ثلاث مرات لمجلس المدينة، وانتهت فترتان من ولايته عند صدور الحكم النهائي، وقضى 272 يوماً في السجن بينهما. الحكم النهائي الصادر في أبريل 2023 لم يتضمن سحب الحقوق السياسية. بعد شهر واحد، أدى بند استبعاد السجلات الجنائية في قانون الانتخابات والاستدعاء الذي تمت الموافقة عليه في القراءة الثالثة إلى منعه من التسجيل كمرشح.",
+        "title": "تشن تشي-تشونغ: تم انتخابه ثلاث مرات في مجلس بلدية كاوهسيونغ، وانتهت فترتان منه بسبب نصوص قانونية",
+        "desc": "في 18 أغسطس 2008، بدأ التدريب التوجيهي للطلاب الجدد في كلية الحقوق بجامعة فرجينيا، لكن تشن تشي-تشونغ، الذي كان يستعد لدراسة درجة الدكتوراه في القانون (J.D.)، لم يحضر وفقد أهليته للالتحاق بالدراسة في نفس اليوم. بعد ذلك، انتخب سكان منطقتي تشيان تشن وشياو غانغ في كاوهسيونغ تشن ثلاث مرات في مجلس المدينة، إلا أن فترتين من ولايته انتهتا في اللحظة التي تأيد فيها الحكم القضائي، حيث قضى خلالها 272 يوماً في السجن. لم يتضمن نص الحكم النهائي الصادر في أبريل 2023 حرمانًا من الحقوق السياسية، ولكن البند الخاص باستبعاد العناصر غير المرغوب فيها في قانون انتخابات ومساءلة المسؤولين العموميين، والذي أُقر في القراءة الثالثة بعد شهر واحد، منعه من التسجيل كمرشح مرة أخرى.",
         "category": "people",
         "href": "/ar/people/chen-chih-chung",
         "date": "2026-11-02T16:19:12+08:00",
@@ -2967,15 +2976,6 @@
         "image": ""
       },
       {
-        "title": "انتخابات 2026 التسعة في واحد: اختبار الضغط للبنية التحتية الديمقراطية في عصر الحرب المعرفية بالذكاء الاصطناعي",
-        "desc": "في 28 نوفمبر 2026، ستفتح صناديق الاقتراع في 22 مقاطعة وبلدية في جميع أنحاء تايوان في نفس اليوم لاختيار تسعة أنواع من المناصب وأكثر من 11,000 من المسؤولين المنتخبين وممثلي الشعب. هذه الانتخابات تختلف عن أي انتخابات سابقة — الفرق ليس في المرشحين، بل في البيئة التي تحدث فيها: تصعيد الحرب المعرفية بالذكاء الاصطناعي على المستوى الوطني من قبل الحزب الشيوعي الصيني، وأكثر من 123 موقع إخباري مزيف، وإدراج الادعاء العام للأخبار الكاذبة بالذكاء الاصطناعي ضمن أربع نقاط تحقيق رئيسية. هذا المقال ليس تجميعاً لمعلومات الانتخابات، بل تحليل للموقع التاريخي والضغوط الهيكلية لهذه الانتخابات.",
-        "category": "politics",
-        "href": "/ar/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "بطاطا مميتة: خارج 200 جزء في المليون، هناك 30 جزء في المليون، 14 يومًا، وندبة أمن غذائي تعود إلى 15 عامًا",
         "desc": "في 29 أبريل 2026، انتقدت المتحدثة باسم مكتب الصين لشؤون تايوان، تشين بين هوا، الحكومة التي يرأسها لاي تشينغ دي بوصفها «بطاطا مميتة»، قائلة إنها «مرة أخرى تضحي بصحة الناس من أجل التطاول على الولاات المتحدة». ينطلق الجوهر الحقيقي للخلاف على ثلاثة مستويات: الفجوة الكبيرة بين بقاء مادة منع التخزيم CIPC في الاتحاد الأوروبي (0.2 جزء في المليون) وتايوان (30 جزء في المليون) — أي بضعف 150، وكيف تم فحص 300 مليون بطاطس بواسطة 85 موظفًا موظفين على الحدود «واحدة تلو الأخرى»، إلى جانب الندبة الأمن غذائية التي تعود إلى 15 عامًا منذ أزمة المواد البلاستيكية عام 2011 — الأساس الذي يبني عليه هذا السرد.",
         "category": "society",
@@ -2995,6 +2995,15 @@
       }
     ],
     "ru": [
+      {
+        "title": "Выборы 2026 года: стресс-тест демократической инфраструктуры в эпоху когнитивных войн с применением ИИ",
+        "desc": "28 ноября 2026 года на уровне 22 округов и городов Тайваня прошли выборы на девять различных должностей. Демократическая прогрессивная партия (ДПП) одержала победу в 10 округах, что на 5 больше, чем в 2022 году, перехватив контроль над Иланем, уездом Синьчжу, Тайчжуном, Юньлинем, Чжандэ и городом Цзяи. Гоминьдан удержал позиции в северных регионах (Тайбэй, Новый Тайбэй, Килунг, Таоюань) и дополнительно выиграл в Пэнху и Цзиньмэне, заняв в общей сложности 11 округов; независимый кандидат Гао Хунъань была переизбрана мэром города Синьчжу. Явка на выборах мэров спецсообществ составила 65,04%, при этом самый высокий показатель был зафиксирован в Тайбэе — 72,14%; в шести крупнейших городах распределение сил между синими и зелеными партиями составило по 3 места. Данная статья документирует стресс-тест институциональной системы перед выборами, а также содержит результаты подсчета голосов, данные о поддержке партий, политическую карту и распределение мест в советах после выборов.",
+        "category": "politics",
+        "href": "/ru/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Соусы и приправы Тайваня",
         "desc": "Соевый соус, сача-соус, сладкий острый соус, ферментированные пасты — эти фирменные тайваньские приправы составляют основу уникального вкуса острова, отражая философию смешения разнообразных культур.",
@@ -3158,15 +3167,6 @@
         "image": ""
       },
       {
-        "title": "Выборы 9-в-1 в 2026 году: Стресс-тест демократической инфраструктуры в эпоху когнитивной войны ИИ",
-        "desc": "28 ноября 2026 года во всех 22 уездах и городах Тайваня одновременно пройдут выборы на девять должностей, избираемые более 11 тысяч глав местных органов власти и депутатов. Эти выборы отличаются от любых предыдущих — разница не в кандидатах, а в среде, в которой они происходят: повышение уровня когнитивной войны ИИ со стороны КНР, более 123 фиктивных новостных сайтов и включение дезинформации ИИ в четыре ключевых направления расследования прокуратурой. Эта статья — не сбор информации о выборах, а историческая оценка и структурный анализ давления этих выборов.",
-        "category": "politics",
-        "href": "/ru/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "Гаосун: В тот год, когда Гаосун стал прямым муниципалитетом (1979), в тайпейской тюрьме сидели восемь человек из Гаосун",
         "desc": "1 июля 1979 года Гаосун стал вторым прямым муниципалитетом Тайваня. 10 декабря, в День прав человека, выступление журнала «Мэйличжи» («Остров красоты») на площади Мэньгбинь превратилось в столкновение под дождём слез. Восьмеро участников были осуждены. 28 февраля 1980 года в доме Линь Иксиона на проспекте Синьи в Тайпее произошло кровавое убийство. В тот же 1979 год Гаосун получил административное достоинство, но также понес острую политическую репрессию. Два миллиона семьсот тысяч человек рассеялись по тридцати восьми районам. На пляже Цзинчжуан, в бризе аборигенов народа Намария, над дымовыми трубами Чжоньшань и на крыше алюминиевых домиков Вэйвуянь — все они живут в одном городе. За сорок пять лет этот город сшил раны в свой собственный облик.",
         "category": "geography",
@@ -3195,7 +3195,7 @@
       },
       {
         "title": "Линь Юйтин: от боксерской секции средней школы Инге до золотой медали Олимпийских игр в Париже",
-        "desc": "В августе 2024 года Линь Юйтин одержала победу над польской спортсменкой со счетом 5:0 в финальном бою в женской весовой категории до 57 кг на Олимпийских играх в Париже, завоевав для Тайваня первую олимпийскую золотую медаль в боксе. В данной статье систематизирована информация о ее пути от боксерской секции средней школы Инге, поражении на Олимпийских играх в Токио, аннулировании бронзовой медали чемпионата мира 2023 года и спорах о поле во время парижской Олимпиады, а также сведения о ее преподавательской деятельности, наградах после завоевания золота и текущем состоянии соревнований в 2026 году; каждое утверждение сопровождается источником.",
+        "desc": "Боксерша, чей путь начался в секции бокса средней школы Инге и чей тренировочный процесс под руководством Цзэн Цзыцян длился около 15 лет, на Олимпийских играх 2024 года в Париже одержала победу со счетом 5:0 над соперницей из Польши в финале женской категории весом до 57 кг. Тем самым она завоевала первую золотую олимпийскую медаль Тайваня в боксе; после матча, согласно традиции, она несла своего тренера на руках некоторое время. Пройдя через поражение в первом раунде на Олимпиаде в Токио, аннулирование бронзовой медали чемпионата мира 2023 года и споры вокруг гендерной принадлежности во время парижских Игр, она сохранила хладнокровие и взяла золото. После победы она начала преподавать на факультете физического воспитания Университета Культуры и была назначена национальным послом по борьбе с буллингом.",
         "category": "people",
         "href": "/ru/people/lin-yu-ting-boxer",
         "date": "2026-10-24T08:48:31+08:00",
@@ -3267,6 +3267,15 @@
       }
     ],
     "de": [
+      {
+        "title": "Wahlen 2026: Ein Belastungstest für die demokratische Infrastruktur im Zeitalter der KI-gestützten kognitiven Kriegsführung",
+        "desc": "Am 28. November 2026 wurden in 22 Landkreisen und Städten Taiwans neun verschiedene Ämter besetzt. Die DPP gewann 10 Gebiete, was einem Zuwachs von 5 Sitzen gegenüber 2022 entspricht, wobei sie Yilan, den Landkreis Hsinchu, Taichung, Yunlin, Changhua und die Stadt Chiayi für sich entscheiden konnte. Die KMT verteidigte ihre Positionen in Taipeh, New Taipei, Taoyuan und Keelung und gewann zusätzlich Penghu und Kinmen hinzu, was insgesamt 11 Gebiete ergibt; die parteilose Kao Hung-an wurde als Bürgermeisterin von Hsinchu City wiedergewählt. Die Wahlbeteiligung bei den Bürgermeisterwahlen der regierten Städte lag bei 65,04 %, wobei Taipeh mit 72,14 % den landesweiten Höchstwert erreichte; in den sechs Metropolen entfielen jeweils 3 Sitze auf Blau und Grün. Dieser Artikel dokumentiert die systemischen Belastungstests vor der Wahl und ergänzt die Auszählungsergebnisse, die Stimmenanteile der Parteien sowie die politische Landkarte und die Sitzverteilung im Gemeinderat nach der Wahl.",
+        "category": "politics",
+        "href": "/de/politics/2026-local-elections-taiwan",
+        "date": "2026-12-03T14:44:35+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
       {
         "title": "Der Kampf der Republik Formosa: 148 Tage einer demokratischen Republik",
         "desc": "1895 wurde Taiwans Küstenregion durch den Vertrag von Shimonoseki an Japan übertragen. Auf der Insel wurde eine Republik ausgerufen – doch der Präsident floh binnen zehn Tagen, der Dichter innerhalb von vier. Der wahre Widerstand kam von einem 19-jährigen Hakka-Jungen und seiner von ihm selbst organisierten Miliz. 148 Tage später war die Republik verschwunden – und die japanische Herrschaft begonnen.",
@@ -3430,15 +3439,6 @@
         "image": ""
       },
       {
-        "title": "Nine-in-one-Wahlen 2026: Stresstest der demokratischen Infrastruktur im Zeitalter der KI-kognitiven Kriegsführung",
-        "desc": "Am 28. November 2026 öffnen in allen 22 Landkreisen und kreisfreien Städten Taiwans gleichzeitig die Wahllokale, um neun Ämter zu besetzen – mehr als 11.000 direkt gewählte Amtsinhaber und Volksvertreter. Diese Wahl unterscheidet sich von allen bisherigen – der Unterschied liegt nicht in den Kandidaten, sondern im Umfeld, in dem sie stattfindet: Eskalation der staatlichen KI-kognitiven Kriegsführung der KPCh, über 123 gefälschte Nachrichtenseiten, Staatsanwälte nehmen KI-Falschinformationen als einen von vier Untersuchungsschwerpunkten auf. Dies ist keine Wahlinformationszusammenstellung, sondern eine historische Einordnung und strukturelle Belastungsanalyse dieser Wahl.",
-        "category": "politics",
-        "href": "/de/politics/2026-local-elections-taiwan",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
         "title": "Mobiles Bezahlen in Taiwan: Warum man trotz mehrerer Zahlungs-Apps im Handy noch Bargeld mitnimmt?",
         "desc": "Im dritten Quartal 2024 hatten laut einer Online-Stichprobe von 5.000 Personen des MIC (Institute for Information Industry) 92 % bereits mobile Zahlungen genutzt, 84 % nutzten sie regelmäßig. Eine separate landesweite Erhebung der Zentralbank unter Erwachsenen zeigte jedoch, dass 73,8 % weiterhin Bargeld und bargeldlose Zahlungen parallel verwenden. Von Verbrauchern und Händlern bis hin zum gemeinsamen QR-Code von TWQR – dieser Beitrag zerlegt die verschiedenen Tools, Verträge und Bestätigungsprozesse hinter dem Bezahlen per Handy, beantwortet, warum hohe Verbreitung nicht bedeutet, dass man auf Bargeld verzichten kann – es gibt zwei Hürden – und erklärt, was der gemeinsame QR-Code bereits gelöst hat und welche Annahme- und Störungsausnahmen bestehen bleiben.",
         "category": "technology",
@@ -3493,8 +3493,8 @@
         "image": "/article-images/people/huangdawei-shouxialiuqing-1994.webp"
       },
       {
-        "title": "Lin Yu-ting: Vom Yingge Junior High School Boxteam zur Goldmedaille bei den Olympischen Spielen in Paris",
-        "desc": "Im August 2024 besiegte Lin Yu-ting im Goldmedaillenkampf der Frauen bis 57 kg bei den Olympischen Spielen in Paris die polnische Athletin mit 5:0 und gewann damit die erste olympische Boxgoldmedaille für Taiwan. Dieser Artikel fasst ihren Weg vom Boxteam der Yingge Junior High School, die Niederlage bei den Olympischen Spielen in Tokio, die Aberkennung der Bronzemedaille bei der WM 2023 und die Geschlechterkontroverse während der Olympischen Spiele in Paris sowie ihre Lehrtätigkeit, Auszeichnungen und Wettkampfupdates 2026 nach dem Goldgewinn zusammen – jede Behauptung ist mit Quellen belegt.",
+        "title": "Lin Yu-ting: Von der Boxmannschaft der Yingge-Mittelschule zur Goldmedaille bei den Olympischen Spielen in Paris",
+        "desc": "Die Boxerinn, die ihre Karriere bei der Boxmannschaft der Yingge-Mittelschule begann und etwa 15 Jahre lang von ihrem Trainer Tseng Tzu-chiang trainiert wurde, besiegte im Finale der Frauenklasse 57 kg bei den Olympischen Spielen 2024 in Paris die polnische Athletin mit 5:0. Damit gewann sie die erste olympische Goldmedaille für Taiwan im Boxen. Nach dem Sieg trug sie, wie es ihre Tradition ist, ihren Trainer ein Stück weit auf dem Rücken. Von der Niederlage in der ersten Runde bei den Olympischen Spielen in Tokio und dem Entzug ihrer Bronzemedaille bei der Weltmeisterschaft 2023 bis hin zu den geschlechtsspezifischen Kontroversen während der Spiele in Paris bewahrte sie stets die Ruhe und sicherte sich Gold. Nach ihrem Sieg unterrichtet sie am Institut für Sport der Kulturuniversität und fungiert als nationale Botschafterin gegen Mobbing.",
         "category": "people",
         "href": "/de/people/lin-yu-ting-boxer",
         "date": "2026-10-24T08:48:31+08:00",

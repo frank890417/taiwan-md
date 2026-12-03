@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T00:38:08.743Z",
+  "lastUpdated": "2026-12-03T12:46:12.401Z",
   "organs": [
     {
       "id": "heart",
@@ -145,8 +145,8 @@
         "langHealthDetails": {
           "en": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -237,8 +237,8 @@
           },
           "ja": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -329,8 +329,8 @@
           },
           "ko": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -421,8 +421,8 @@
           },
           "es": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -513,8 +513,8 @@
           },
           "fr": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -605,8 +605,8 @@
           },
           "vi": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -697,8 +697,8 @@
           },
           "id": {
             "ui": {
-              "filled": 204,
-              "total": 232,
+              "filled": 205,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -789,8 +789,8 @@
           },
           "pt": {
             "ui": {
-              "filled": 204,
-              "total": 232,
+              "filled": 205,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -881,8 +881,8 @@
           },
           "hi": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -973,8 +973,8 @@
           },
           "ar": {
             "ui": {
-              "filled": 205,
-              "total": 232,
+              "filled": 206,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1065,8 +1065,8 @@
           },
           "ru": {
             "ui": {
-              "filled": 204,
-              "total": 232,
+              "filled": 205,
+              "total": 233,
               "pct": 88,
               "kind": "explicit-key-presence",
               "qualityVerified": false
@@ -1157,8 +1157,8 @@
           },
           "de": {
             "ui": {
-              "filled": 230,
-              "total": 232,
+              "filled": 231,
+              "total": 233,
               "pct": 99,
               "kind": "explicit-key-presence",
               "qualityVerified": false

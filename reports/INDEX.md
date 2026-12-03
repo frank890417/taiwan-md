@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-11-30 06:07
+last_generated: 2026-12-03 20:46
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,18 +12,20 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-11-30 06:07** · 頂層 \*.md 共 **335** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-03 20:46** · 頂層 \*.md 共 **340** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   782 | 42.8 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   921 | 110.6 MB | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
-| `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
+| `evaluation/`                    |   187 | 5.2 MB   | —                                                    |
 | `editorial-room/`                |   116 | 1.0 MB   | —                                                    |
+| `visual/`                        |   111 | 214.5 MB | Visual smoke test 基線 (partial gitignored)          |
+| `assets/`                        |    64 | 3.6 MB   | —                                                    |
 | `weekly/`                        |    48 | 10.1 MB  | Self-evolve weekly digest                            |
-| `article-projection/`            |    46 | 821.8 KB | —                                                    |
+| `article-projection/`            |    47 | 839.7 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
 | `routine-prompt-drift/`          |    36 | 117.4 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
@@ -35,10 +37,12 @@ type: auto-index
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
 | `probe/`                         |    13 | 261.4 KB | BECOME §Step 7 探測器報告                            |
 | `cover-image-health/`            |    10 | 895.1 KB | —                                                    |
+| `scratch/`                       |    10 | 1.7 MB   | POC / 暫存 (per audit Layer 1，已 .gitignored)       |
 | `article-census/`                |     9 | 3.3 MB   | —                                                    |
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
 | `babel-tier4/`                   |     8 | 5.5 KB   | —                                                    |
 | `babel-quarantine/`              |     7 | 268.0 KB | —                                                    |
+| `announcements/`                 |     6 | 2.4 MB   | —                                                    |
 | `babel-jobs/`                    |     5 | 246.4 KB | —                                                    |
 | `babel-patches/`                 |     5 | 3.4 MB   | —                                                    |
 | `terminology-review/`            |     5 | 1.8 MB   | —                                                    |
@@ -46,14 +50,13 @@ type: auto-index
 | `music-media-audit/`             |     4 | 115.5 KB | Music 條目 media audit (json + md)                   |
 | `terminology-trends/`            |     3 | 36.2 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 197.3 KB | —                                                    |
+| `404-monitor/`                   |     2 | 205.8 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 39.8 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 138.3 KB | —                                                    |
+| `newsroom/`                      |     2 | 139.8 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
-| `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
 ## 🏷️ By type (頂層 \*.md only)
 
@@ -269,9 +272,14 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (152)
+### ops (157)
 
+- `2026-12-02` [design-embed-modules-2026-12-02](design-embed-modules-2026-12-02.md) — 嵌入式模組：把 Taiwan.md 的文章、用語、數據做成別人網站放得進去的小卡
+- `2026-12-02` [design-identity-colors-sitewide-2026-12-02](design-identity-colors-sitewide-2026-12-02.md) — 整站換成識別系統 v2 色彩：設計報告
+- `2026-12-02` [design-mini-taiwan-pulse-modules-2026-12-02](design-mini-taiwan-pulse-modules-2026-12-02.md) — Mini Taiwan Pulse 能搬進 Taiwan.md 的東西，與 tw-map 模組規格
+- `2026-12-02` [design-participation-architecture-2026-12-02](design-participation-architecture-2026-12-02.md) — 讓各式各樣的人都進得來：Taiwan.md 參與架構研究與設計
 - `2026-11-28` [incremental-build-prep-2026-11-28](incremental-build-prep-2026-11-28.md)
+- `2026-11-28` [issue-pages-impact-2026-11-28](issue-pages-impact-2026-11-28.md) — 議題頁面上線後有沒有開始有影響力
 - `2026-11-25` [threads-x-reach-research-2026-11-25](threads-x-reach-research-2026-11-25.md) — Threads 與 X 上的 Taiwan.md：誰用了它、拿去做什麼
 - `2026-11-19` [cover-image-health-2026-11-19](cover-image-health-2026-11-19.md) — 封面圖與內文視覺健檢（2026-11-19）
 - `2026-11-19` [design-homepage-about-implementation-2026-11-19](design-homepage-about-implementation-2026-11-19.md) — 首頁與「關於」頁進化：實作報告
@@ -432,15 +440,24 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-11 (28 files)
+### 2026-12 (4 files)
 
-- Type breakdown: ops: 18 / plan: 5 / evolution: 2 / audit-routine: 2 / analysis: 1
+- Type breakdown: ops: 4
+  - `2026-12-02` [design-embed-modules-2026-12-02](design-embed-modules-2026-12-02.md)
+  - `2026-12-02` [design-identity-colors-sitewide-2026-12-02](design-identity-colors-sitewide-2026-12-02.md)
+  - `2026-12-02` [design-mini-taiwan-pulse-modules-2026-12-02](design-mini-taiwan-pulse-modules-2026-12-02.md)
+  - `2026-12-02` [design-participation-architecture-2026-12-02](design-participation-architecture-2026-12-02.md)
+
+### 2026-11 (29 files)
+
+- Type breakdown: ops: 19 / plan: 5 / evolution: 2 / audit-routine: 2 / analysis: 1
   - `2026-11-29` [evolution-roadmap-2026-11-29](evolution-roadmap-2026-11-29.md)
   - `2026-11-29` [routine-audit-2026-11-29](routine-audit-2026-11-29.md)
   - `2026-11-28` [cicd-speed-evaluation-2026-11-28](cicd-speed-evaluation-2026-11-28.md)
   - `2026-11-28` [cloudflare-migration-plan-2026-11-28](cloudflare-migration-plan-2026-11-28.md)
   - `2026-11-28` [election-night-live-plan-2026-11-28](election-night-live-plan-2026-11-28.md)
   - `2026-11-28` [incremental-build-prep-2026-11-28](incremental-build-prep-2026-11-28.md)
+  - `2026-11-28` [issue-pages-impact-2026-11-28](issue-pages-impact-2026-11-28.md)
   - `2026-11-25` [threads-x-reach-research-2026-11-25](threads-x-reach-research-2026-11-25.md)
   - `2026-11-22` [routine-audit-2026-11-22](routine-audit-2026-11-22.md)
   - `2026-11-19` [cover-image-health-2026-11-19](cover-image-health-2026-11-19.md)

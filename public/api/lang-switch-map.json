@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:06:47.656Z",
+  "generated_at": "2026-12-03T12:44:43.841Z",
   "languages": [
     "en",
     "ja",
@@ -14,7 +14,7 @@
     "ru",
     "de"
   ],
-  "total_entries": 42726,
+  "total_entries": 42738,
   "registry": {
     "en": {
       "toZh": {
@@ -568,6 +568,7 @@
         "/en/lifestyle/esports": "/lifestyle/%E9%9B%BB%E7%AB%B6",
         "/en/lifestyle/ezway": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%B5%B7%E9%97%9C%E5%A0%B1%E9%97%9C%E5%88%B6%E5%BA%A6%E8%88%87EZWAY",
         "/en/lifestyle/food-delivery-platforms-taiwan": "/lifestyle/%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0",
+        "/en/lifestyle/formosa-fun-coast": "/lifestyle/%E5%85%AB%E4%BB%99%E6%B5%B7%E5%B2%B8",
         "/en/lifestyle/healthcare-satisfaction": "/lifestyle/%E9%86%AB%E7%99%82%E6%BB%BF%E6%84%8F%E5%BA%A6",
         "/en/lifestyle/history-of-taiwan-mrt-development": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%8D%B7%E9%81%8B%E7%99%BC%E5%B1%95%E5%8F%B2",
         "/en/lifestyle/hospice-palliative-care-and-patient-autonomy": "/lifestyle/%E5%AE%89%E5%AF%A7%E7%B7%A9%E5%92%8C%E9%86%AB%E7%99%82%E8%88%87%E7%97%85%E4%BA%BA%E8%87%AA%E4%B8%BB",
@@ -584,6 +585,7 @@
         "/en/lifestyle/surgical-site-infection": "/lifestyle/%E6%89%8B%E8%A1%93%E5%82%B7%E5%8F%A3%E6%84%9F%E6%9F%93",
         "/en/lifestyle/taipei-bridge-scooter-waterfall": "/lifestyle/%E5%8F%B0%E5%8C%97%E6%A9%8B%E6%A9%9F%E8%BB%8A%E7%80%91%E5%B8%83",
         "/en/lifestyle/taipei-bus-307": "/lifestyle/307taipeibus",
+        "/en/lifestyle/taipei-childrens-amusement-park": "/lifestyle/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92",
         "/en/lifestyle/taiwan-arcade-culture-and-streetscapes": "/lifestyle/%E5%8F%B0%E7%81%A3%E9%A8%8E%E6%A8%93%E6%96%87%E5%8C%96%E8%88%87%E8%A1%97%E6%99%AF",
         "/en/lifestyle/taiwan-bus-system": "/lifestyle/%E5%8F%B0%E7%81%A3%E7%9A%84%E5%85%AC%E8%BB%8A%E7%B3%BB%E7%B5%B1",
         "/en/lifestyle/taiwan-education-system": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%95%99%E8%82%B2%E5%88%B6%E5%BA%A6",
@@ -2309,6 +2311,8 @@
         "/lifestyle/台灣海關報關制度與EZWAY": "/en/lifestyle/ezway",
         "/lifestyle/%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0": "/en/lifestyle/food-delivery-platforms-taiwan",
         "/lifestyle/外送平台": "/en/lifestyle/food-delivery-platforms-taiwan",
+        "/lifestyle/%E5%85%AB%E4%BB%99%E6%B5%B7%E5%B2%B8": "/en/lifestyle/formosa-fun-coast",
+        "/lifestyle/八仙海岸": "/en/lifestyle/formosa-fun-coast",
         "/lifestyle/%E9%86%AB%E7%99%82%E6%BB%BF%E6%84%8F%E5%BA%A6": "/en/lifestyle/healthcare-satisfaction",
         "/lifestyle/醫療滿意度": "/en/lifestyle/healthcare-satisfaction",
         "/lifestyle/%E5%8F%B0%E7%81%A3%E6%8D%B7%E9%81%8B%E7%99%BC%E5%B1%95%E5%8F%B2": "/en/lifestyle/history-of-taiwan-mrt-development",
@@ -2339,6 +2343,8 @@
         "/lifestyle/%E5%8F%B0%E5%8C%97%E6%A9%8B%E6%A9%9F%E8%BB%8A%E7%80%91%E5%B8%83": "/en/lifestyle/taipei-bridge-scooter-waterfall",
         "/lifestyle/台北橋機車瀑布": "/en/lifestyle/taipei-bridge-scooter-waterfall",
         "/lifestyle/307taipeibus": "/en/lifestyle/taipei-bus-307",
+        "/lifestyle/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92": "/en/lifestyle/taipei-childrens-amusement-park",
+        "/lifestyle/臺北市立兒童新樂園": "/en/lifestyle/taipei-childrens-amusement-park",
         "/lifestyle/%E5%8F%B0%E7%81%A3%E9%A8%8E%E6%A8%93%E6%96%87%E5%8C%96%E8%88%87%E8%A1%97%E6%99%AF": "/en/lifestyle/taiwan-arcade-culture-and-streetscapes",
         "/lifestyle/台灣騎樓文化與街景": "/en/lifestyle/taiwan-arcade-culture-and-streetscapes",
         "/lifestyle/%E5%8F%B0%E7%81%A3%E7%9A%84%E5%85%AC%E8%BB%8A%E7%B3%BB%E7%B5%B1": "/en/lifestyle/taiwan-bus-system",
@@ -29496,6 +29502,7 @@
         "/hi/people/vh-band": "/people/VH",
         "/hi/people/waa-wei-singer": "/people/%E9%AD%8F%E5%A6%82%E8%90%B1",
         "/hi/people/wang-da-hong-architect": "/people/%E7%8E%8B%E5%A4%A7%E9%96%8E",
+        "/hi/people/wang-fei": "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B",
         "/hi/people/wang-kuan-hung": "/people/%E7%8E%8B%E5%86%A0%E9%96%8E",
         "/hi/people/wang-shaudi": "/people/%E7%8E%8B%E5%B0%8F%E6%A3%A3",
         "/hi/people/wanwan-taiwan-blog-cartoonist": "/people/%E5%BD%8E%E5%BD%8E",
@@ -31616,6 +31623,8 @@
         "/people/魏如萱": "/hi/people/waa-wei-singer",
         "/people/%E7%8E%8B%E5%A4%A7%E9%96%8E": "/hi/people/wang-da-hong-architect",
         "/people/王大閎": "/hi/people/wang-da-hong-architect",
+        "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B": "/hi/people/wang-fei",
+        "/people/王妃天崩開局穿越整頓霸凌者佀廣洋": "/hi/people/wang-fei",
         "/people/%E7%8E%8B%E5%86%A0%E9%96%8E": "/hi/people/wang-kuan-hung",
         "/people/王冠閎": "/hi/people/wang-kuan-hung",
         "/people/%E7%8E%8B%E5%B0%8F%E6%A3%A3": "/hi/people/wang-shaudi",
@@ -36627,6 +36636,7 @@
         "/ru/people/vh-band": "/people/VH",
         "/ru/people/waa-wei-singer": "/people/%E9%AD%8F%E5%A6%82%E8%90%B1",
         "/ru/people/wang-da-hong-architect": "/people/%E7%8E%8B%E5%A4%A7%E9%96%8E",
+        "/ru/people/wang-fei": "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B",
         "/ru/people/wang-kuan-hung": "/people/%E7%8E%8B%E5%86%A0%E9%96%8E",
         "/ru/people/wang-shaudi": "/people/%E7%8E%8B%E5%B0%8F%E6%A3%A3",
         "/ru/people/wanwan-taiwan-blog-cartoonist": "/people/%E5%BD%8E%E5%BD%8E",
@@ -38747,6 +38757,8 @@
         "/people/魏如萱": "/ru/people/waa-wei-singer",
         "/people/%E7%8E%8B%E5%A4%A7%E9%96%8E": "/ru/people/wang-da-hong-architect",
         "/people/王大閎": "/ru/people/wang-da-hong-architect",
+        "/people/%E7%8E%8B%E5%A6%83%E5%A4%A9%E5%B4%A9%E9%96%8B%E5%B1%80%E7%A9%BF%E8%B6%8A%E6%95%B4%E9%A0%93%E9%9C%B8%E5%87%8C%E8%80%85%E4%BD%80%E5%BB%A3%E6%B4%8B": "/ru/people/wang-fei",
+        "/people/王妃天崩開局穿越整頓霸凌者佀廣洋": "/ru/people/wang-fei",
         "/people/%E7%8E%8B%E5%86%A0%E9%96%8E": "/ru/people/wang-kuan-hung",
         "/people/王冠閎": "/ru/people/wang-kuan-hung",
         "/people/%E7%8E%8B%E5%B0%8F%E6%A3%A3": "/ru/people/wang-shaudi",

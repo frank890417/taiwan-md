@@ -1,0 +1,68 @@
+/* 英文版版面微調：只作用在 .tmd-en（英文版根節點），建置時接到簡報樣式最後。
+   中文版的版型照中文字寬設計，英文平均寬五成；文字能縮的在 i18n/en.json 縮，這裡只處理「欄位本身太窄」。 */
+
+/* 頁尾說明列：等寬英文比中文寬，字級 24 → 21 */
+.tmd-root.tmd-en .chrome-bottom {
+  font-size: 21px;
+}
+
+/* 第 7 頁 肉／魂／腦 → Flesh / Soul / Brain：標籤欄原本只有一個中文字寬 */
+.tmd-root.tmd-en .s-mu1b-dim .zh {
+  width: 110px;
+  font-size: 30px;
+  text-align: left;
+}
+
+/* 第 14 頁 台灣島史觀對照表：第一欄 100px → 150px */
+.tmd-root.tmd-en .s-islh-row {
+  grid-template-columns: 150px 1fr 1.3fr;
+}
+
+/* 第 22 頁 五種材料（矛盾、物件、引語、場景、細節）：標籤欄 60px → 150px */
+.tmd-root.tmd-en .s37-five-row {
+  grid-template-columns: 150px 1fr;
+}
+
+/* 第 53 頁 開源典範對照表：第一欄 140px → 190px */
+.tmd-root.tmd-en .s-para-row {
+  grid-template-columns: 190px 1fr 1.6fr;
+}
+
+/* 第 49 頁 模型主權表：英文回答常折兩行，列距 13px → 7px，結論區才不會壓到頁尾 */
+.tmd-root.tmd-en .ssv-row {
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+.tmd-root.tmd-en .ssv-ans {
+  line-height: 1.3;
+}
+
+/* 第 36 頁 夥伴卡：臺史博、泛科學兩張主卡的英文館名折兩行，logo 與標題縮一點讓出內文空間 */
+.tmd-root.tmd-en .s27-partner.core .s27-logo,
+.tmd-root.tmd-en .s27-logo.pansci {
+  height: 60px;
+}
+.tmd-root.tmd-en .s27-partner.core h4 {
+  font-size: 28px;
+}
+
+/* 第 35 頁 集體記憶圖：圓心標籤（SVG 文字 27px，圓半徑 80）英文放不下，縮到 19px */
+.tmd-root.tmd-en svg text[font-size='27'][font-weight='700'] {
+  font-size: 19px;
+}
+
+/* 第 40 頁 阿拉伯語 RTL 那行：大寫英文加 0.16em 字距太寬，會折成兩行壓到頁尾 */
+.tmd-root.tmd-en .s06-tag {
+  letter-spacing: 0.06em;
+  font-size: 22px;
+}
+
+/* 第 12 頁 「台灣其實是……」清單：英文十句折行比中文多，右欄長高後兩欄底部壓到下方註腳；字級 22 → 21、內距收窄 */
+.tmd-root.tmd-en .s10c-real {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  gap: 8px;
+}
+.tmd-root.tmd-en .s10c-real-list li {
+  font-size: 21px;
+}

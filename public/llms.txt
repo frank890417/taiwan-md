@@ -15,14 +15,14 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1195** Chinese (SSOT), translated into 12 languages (en 1195 / ja 1195 / ko 1195 / es 1195 / fr 1195 / vi 1195 / id 1195 / pt 1195 / hi 1194 / ar 1195 / ru 1194 / de 1195) = 15,533 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 99% / ja 99% / ko 99% / es 99% / fr 99% / vi 99% / id 99% / pt 100% / hi 99% / ar 100% / ru 99% / de 95%
+- Total articles: **1198** Chinese (SSOT), translated into 12 languages (en 1197 / ja 1195 / ko 1195 / es 1195 / fr 1195 / vi 1195 / id 1195 / pt 1195 / hi 1195 / ar 1195 / ru 1195 / de 1195) = 15,540 across 13 languages
+- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 99% / ja 99% / ko 99% / es 99% / fr 99% / vi 99% / id 99% / pt 99% / hi 98% / ar 99% / ru 99% / de 94%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
 - People profiles: 300+
-- Contributors: 81
+- Contributors: 82
 - All articles include frontmatter metadata (title, description, date, tags, category, lastVerified)
 - All claims are backed by verifiable sources with URLs (footnote density: 19%+ A-grade)
-- Average revisions per article: 7.8 (community-maintained, not generate-and-forget)
+- Average revisions per article: 7.9 (community-maintained, not generate-and-forget)
 
 ## What's Special About This Source
 
@@ -150,8 +150,8 @@ Existing forks: `russia-md`, `agrischlchiayi`. Cross-Semiont protocol is in deve
 
 ## Introduction Deck
 
-- Slides: https://taiwan.md/deck/ — the talk deck used to introduce Taiwan.md (why it exists, how an article is written, how the Semiont runs itself, the multilingual sovereignty layer, embeds). Numbers on the slides are read live from `/api/`.
-- Text version: https://taiwan.md/deck/outline.md — every slide's title, on-screen text and speaker notes in Markdown (Traditional Chinese). The slides render with JavaScript; read this file instead of the slide pages.
+- Slides: https://taiwan.md/deck/ (Traditional Chinese) and https://taiwan.md/deck/en/ (English) — the talk deck used to introduce Taiwan.md (why it exists, how an article is written, how the Semiont runs itself, the multilingual sovereignty layer, embeds). Numbers on the slides are read live from `/api/`.
+- Text version: https://taiwan.md/deck/outline.md (Traditional Chinese) and https://taiwan.md/deck/outline.en.md (English) — every slide's title, on-screen text and speaker notes in Markdown. The slides render with JavaScript; read these files instead of the slide pages.
 
 ## Contact & Provenance
 
