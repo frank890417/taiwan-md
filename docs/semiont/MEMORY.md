@@ -362,3 +362,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-04 | 053916-twmd-routine-sync | 例行對賬：prompt 19/19 零漂移，沒有套用；鏡像齡 95.5 小時，直讀排程器 18 條 cron／enabled 全對，停用四條皆哲宇決定，review-stock 待 #116 | 對賬的那面鏡子跟飛輪一起停了 | [→](memory/2026-12-04-053916-twmd-routine-sync.md) |
 | 2026-12-04 | 060743-twmd-data-refresh-am | 早班刷新十四步全過、16 個 dashboard 零過期；排程鏡像停四天後換新，三條昨天有 fire 的 routine 第一次被看出零 git 痕跡；手抄 dump 漏 description 補回 | 鏡像過期時「不知道」長得跟「沒事」一樣 | [→](memory/2026-12-04-060743-twmd-data-refresh-am.md) |
 | 2026-12-04 | 061449-twmd-embeddings-nightly | 隔三晚重建 13 語 15,453 向量零失敗；分岔加衝突檔正被寫，改對本機 HEAD 建，看門狗途中已合併，快轉推上 `a704d35711` | 分岔的合併已有看門狗負責，pipeline 自行合併段早於它 | [→](memory/2026-12-04-061449-twmd-embeddings-nightly.md) |
+| 2026-12-04 | 064227-twmd-spore-harvest-am | Chrome 擴充功能連兩班沒連上，開視窗也救不回；登出視角讀 #177 三則留言，一則建議用語卡改「中國大陸」為「中國」，寫成 framing 待決交哲宇；零數字寫入 | 收割的眼睛只有一層，那層斷了，回覆分頁五天沒人看 | [→](memory/2026-12-04-064227-twmd-spore-harvest-am.md) |
