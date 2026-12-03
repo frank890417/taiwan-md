@@ -26,6 +26,8 @@ const translatePath = useTranslatedPath(lang);
 // translatePath 盲目加語言前綴，對該語言不存在的靜態頁（/semiont ja/ko/es/fr、
 // /bench es/fr…）每頁生死鏈；navHref 查 src/pages 樹，不存在就退回 zh 路徑。
 const navHref = (p: string) => resolveStaticHref(lang, p);
+// 介紹簡報有繁中、英文兩份（public/deck/、public/deck/en/，原始碼 deck/）：中文介面給繁中版，其他語言給英文版
+const deckHref = lang === DEFAULT_LANGUAGE.code ? '/deck/' : '/deck/en/';
 
 const { langs } = await getLangSwitchPath(currentPath);
 
@@ -203,8 +205,7 @@ const mobileSubLinks: Record<
     { href: `${navHref('/about')}#team`, label: `👥 ${t('nav.about.team')}` },
     { href: `${navHref('/about')}#faq`, label: `❓ ${t('nav.about.faq')}` },
     { href: navHref('/changelog'), label: `📝 ${t('nav.about.changelog')}` },
-    // 介紹簡報只有中文一份、不分語言，不走 navHref
-    { href: '/deck/', label: `🎞️ ${t('nav.about.deck')}` },
+    { href: deckHref, label: `🎞️ ${t('nav.about.deck')}` },
   ],
   '/semiont': [
     // cognitive / newsroom 的 i18n 字串已內含字尾 emoji，不重複加
@@ -376,8 +377,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         <a href={navHref('/changelog')} class="dropdown-item">
                           📝 {t('nav.about.changelog')}
                         </a>
-                        {/* 介紹簡報只有中文一份、不分語言（public/deck/，原始碼 deck/），所以不走 navHref */}
-                        <a href="/deck/" class="dropdown-item">
+                        <a href={deckHref} class="dropdown-item">
                           🎞️ {t('nav.about.deck')}
                         </a>
                       </div>

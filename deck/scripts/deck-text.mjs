@@ -67,6 +67,19 @@ const jsxText = (raw) => {
   return out.join(' ');
 };
 
+// 嵌入網頁與圖片在文字版裡的標記（英文版用 LABELS.en）
+export const LABELS = {
+  zh: {
+    embed: (t, src) => `［即時網頁：${t}${src ? `（${src}）` : ''}］`,
+    img: (a) => `［圖：${a}］`,
+  },
+  en: {
+    embed: (t, src) => `[Live page: ${t}${src ? ` (${src})` : ''}]`,
+    img: (a) => `[Image: ${a}]`,
+  },
+};
+let L = LABELS.zh;
+
 /** 把一棵 JSX 攤平成一行一行的字 */
 const flatten = (node) => {
   const lines = [];
@@ -140,14 +153,14 @@ const flatten = (node) => {
       push();
       const t = attr(opening, 'title') ?? attr(opening, 'alt') ?? '';
       const src = attr(opening, 'src') ?? '';
-      lines.push(`［即時網頁：${t}${src ? `（${src}）` : ''}］`);
+      lines.push(L.embed(t, src));
       return;
     }
     if (name === 'img') {
       const a = attr(opening, 'alt');
       if (a) {
         push();
-        lines.push(`［圖：${a}］`);
+        lines.push(L.img(a));
       }
       return;
     }
@@ -195,7 +208,8 @@ const isEl = (x) => ts.isJsxElement(x);
  * 讀一份簡報原稿。
  * @returns {{ pages: { n: number, name: string, act: string, title: string, body: string[], caption: string[], notes: string }[] }}
  */
-export const readDeck = (file) => {
+export const readDeck = (file, lang = 'zh') => {
+  L = LABELS[lang] ?? LABELS.zh;
   const sf = ts.createSourceFile(
     file,
     fs.readFileSync(file, 'utf8'),

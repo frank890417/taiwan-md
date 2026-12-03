@@ -1,0 +1,3 @@
+# 簡報英文版：建置時由 deck/scripts/i18n.mjs 依 deck/i18n/en.json 產生，不要手改
+slides/taiwan-md-en/
+i18n/*.todo.json

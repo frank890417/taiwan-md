@@ -1,6 +1,6 @@
 # deck/：Taiwan.md 介紹簡報
 
-線上看：<https://taiwan.md/deck/>（網站「關於」選單裡的「介紹簡報」）。
+線上看：<https://taiwan.md/deck/>（網站「關於」選單裡的「介紹簡報」）；英文版 <https://taiwan.md/deck/en/>（其他語言介面的選單連到這裡）。
 任何人都可以拿這份簡報介紹 Taiwan.md：直接在網頁上播放，按 `P` 開講者模式（有講稿），
 或用右上角選單下載成 HTML 帶去現場離線播。
 
@@ -77,12 +77,29 @@ GA、Search Console 兩頁畫上線以來每一天的讀者、曝光與點擊，
 `scripts/deck-text.mjs` 解析原稿的語法樹（不執行程式），把每頁的分幕、標題、畫面文字、圖片說明與講稿輸出成
 `/deck/outline.md`，同一份內容也放進播放頁的 `<noscript>`，`public/llms.txt` 有連結。
 文字版裡的數字是原稿裡寫的快照，開頭一段另外寫建置當天從 `public/api/dashboard-vitals.json` 讀到的實際數字。
+英文版的文字版在 `/deck/outline.en.md`。
+
+## 英文版
+
+繁中原稿是唯一來源，英文版在建置時產生，**不要手改 `slides/taiwan-md-en/`**（gitignored，每次建置重寫）。
+
+- `i18n/en.json`：翻譯字典，key 是原稿裡的中文原句，value 是英文。行內標籤換成編號佔位（`<0>…</0>`、`<3/>`），
+  翻譯時可以換順序，但每個編號要剛好出現一次；建置時對不上就停下來報錯。
+- `scripts/i18n.mjs`：用 TypeScript 語法樹找出原稿裡所有畫面文字、圖片 alt、講稿，照字典換成英文，
+  寫出 `slides/taiwan-md-en/index.tsx`。程式算出來的字（萬→K、月份、routine 時間）由原稿裡的 `LANG` 分支處理。
+  英文版另外把字型換成 Source Serif 4／Source Sans 3（Noto Serif／Sans TC 的西文字形就是這兩套），
+  英文標點才不會吃到中文字型的全形寬度。
+- `i18n/en.css`：英文版專用的版面微調，只作用在 `.tmd-en`。英文平均比中文寬五成，能縮的字在字典裡縮，
+  這裡只處理欄位本身太窄（例如一個中文字寬的標籤欄）。
+- 原稿改了字或加了頁：`node scripts/i18n.mjs extract en` 列出還沒翻的句子（`i18n/en.todo.json`），
+  翻好補進 `en.json` 再建置。沒翻到的句子會先顯示中文，建置時會提醒句數。
+- 2026-12-03 第一版：992 句由 Claude 分身照術語表翻譯（台灣主權用語、黃魚鴞等專有名詞），再逐頁截圖比對版面、把撐破版面的句子縮短。
 
 ## 網址與路由
 
-open-slide 用 history 路由，簡報本體在 `/deck/s/taiwan-md/?p=N`。Cloudflare 靜態站沒有「找不到就回
-index.html」的設定，所以 `scripts/build.mjs` 把同一份 index.html 複製到 `s/taiwan-md/`、
-`s/taiwan-md/presenter/`、`s/taiwan-md/embed/`，`/deck/` 本身是轉址頁。
+open-slide 用 history 路由，簡報本體在 `/deck/s/taiwan-md/?p=N`（英文版 `/deck/s/taiwan-md-en/?p=N`）。
+Cloudflare 靜態站沒有「找不到就回 index.html」的設定，所以 `scripts/build.mjs` 把同一份 index.html 複製到
+`s/<id>/`、`s/<id>/presenter/`、`s/<id>/embed/`，`/deck/`、`/deck/en/` 本身是轉址頁。
 
 ## 來源
 

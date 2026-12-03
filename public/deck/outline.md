@@ -4,7 +4,7 @@
 
 簡報播放時，數字即時讀取 taiwan.md 的公開資料；下面每頁裡的數字是寫在原稿裡的快照。建置這份文字版時（2026-12-03）的實際數字：1,198 篇文章、13 種語言、81 位貢獻者。最新數字見 https://taiwan.md/api/dashboard-vitals.json。
 
-內容授權 CC BY-SA 4.0。
+英文版：https://taiwan.md/deck/en/ 。內容授權 CC BY-SA 4.0。
 
 ## TAIWAN.MD ／ SHOWCASE 2026
 

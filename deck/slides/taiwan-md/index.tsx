@@ -47,6 +47,13 @@ import img_tx_lab_wall from './assets/tx-lab-wall.webp';
 import img_tx_talk_genai from './assets/tx-talk-genai.webp';
 import img_tx_webcrack_stage from './assets/tx-webcrack-stage.webp';
 
+/**
+ * 簡報語言。原稿是繁中；英文版（slides/taiwan-md-en/）由 scripts/build.mjs 依 i18n/en.json 產生，
+ * 產生時把這裡改成 'en'。畫面文字走翻譯對照表，只有數字、日期、排程這類「程式組出來的字」在這裡分支。
+ */
+const LANG = 'zh' as 'zh' | 'en';
+const MONTH_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
 export const design: DesignSystem = {
   palette: { bg: '#f3f6f5', text: '#13222a', accent: '#007864' },
   fonts: { display: '"Noto Serif TC", serif', body: '"Noto Sans TC", sans-serif' },
@@ -4833,9 +4840,12 @@ const useLive = () => {
 };
 
 const fmtInt = (v: unknown) => Math.round(Number(v)).toLocaleString('en-US');
+/** 英文的大數字：179,321 → 179K、1,234,567 → 1.2M */
+const fmtK = (n: number) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace(/\.0$/, '')}M` : `${Math.round(n / 1000)}K`);
 const fmtWan = (v: unknown) => {
   const n = Number(v);
   if (n < 10000) return fmtInt(n);
+  if (LANG === 'en') return fmtK(n);
   return `${(n / 10000).toFixed(1).replace(/\.0$/, '')}萬`;
 };
 const fmtPct = (v: unknown) => `${Math.round(Number(v))}%`;
@@ -4860,7 +4870,7 @@ const fmtYmd = (v: unknown) => {
 /** 口語的「約」：1 萬以上取到 0.1 萬，1,000 以上取到百位，其餘取到十位 */
 const fmtAbout = (v: unknown) => {
   const n = Number(v);
-  if (n >= 10000) return `${(n / 10000).toFixed(1).replace(/\.0$/, '')} 萬`;
+  if (n >= 10000) return LANG === 'en' ? fmtK(n) : `${(n / 10000).toFixed(1).replace(/\.0$/, '')} 萬`;
   if (n >= 1000) return (Math.round(n / 100) * 100).toLocaleString('en-US');
   return String(Math.round(n / 10) * 10);
 };
@@ -4997,6 +5007,7 @@ const fmtMdDash = (v: unknown) => fmtMdDot(v).replace('.', '-');
 const LiveWan = ({ get, fallback }: { get: (d: LiveData) => unknown; fallback: number }) => {
   const n = useLiveNumber(get, fallback);
   if (n < 10000) return <>{fmtInt(n)}</>;
+  if (LANG === 'en') return <>{fmtK(n)}</>;
   return (
     <>
       {(n / 10000).toFixed(1).replace(/\.0$/, '')}
@@ -5061,6 +5072,15 @@ const routineSortKey = (r: Routine) => {
   if (w) return `1${(WEEKDAY.indexOf(w[1]) + 6) % 7}${time}`; // 週日排在週一前面
   return `2${time}`;
 };
+/** 排程顯示：「每天 06:00」→「06:00」、「每週日 01:00」→「週日 01:00」；英文版換成 Sun 01:00、Monthly 5th 10:30 */
+const cadenceLabel = (c: string) => {
+  if (LANG !== 'en') return c.replace(/^每天 /, '').replace(/^每週/, '週');
+  const EN_DAY: Record<string, string> = { 一: 'Mon', 二: 'Tue', 三: 'Wed', 四: 'Thu', 五: 'Fri', 六: 'Sat', 日: 'Sun' };
+  return c
+    .replace(/^每天 /, '')
+    .replace(/^每週(.) ?/, (_, d: string) => `${EN_DAY[d] ?? d} `)
+    .replace(/^每月 ?(\d+) ?日 ?/, (_, n: string) => `Monthly, day ${n}, `);
+};
 const RoutineLog = () => {
   // 欄位不齊（格式改了）就整份退回快照，不讓這一頁崩掉
   const live = pick(useLive(), (d) =>
@@ -5076,7 +5096,7 @@ const RoutineLog = () => {
     <>
       {on.map((r) => (
         <div className="w" key={r.id}>
-          <span className="t">{r.cadence_human.replace(/^每天 /, '').replace(/^每週/, '週')}</span> &nbsp;/{r.id}
+          <span className="t">{cadenceLabel(r.cadence_human)}</span> &nbsp;/{r.id}
           {ROUTINE_NOTE[r.id] && <> &nbsp;<span className="y">{ROUTINE_NOTE[r.id]}</span></>}
         </div>
       ))}
@@ -5211,7 +5231,7 @@ const DailyChart = ({
         <g key={i}>
           <line x1={x(i)} x2={x(i)} y1={pad.t + ih} y2={pad.t + ih + 10} stroke="var(--line-strong)" strokeWidth="1.5" />
           <text x={x(i)} y={H - 14} textAnchor="middle" fontFamily={mono} fontSize="20" fill="var(--ink-fade)">
-            {d.getMonth() === 0 ? `${d.getFullYear()}.1` : `${d.getMonth() + 1}月`}
+            {d.getMonth() === 0 ? (LANG === 'en' ? `Jan ${d.getFullYear()}` : `${d.getFullYear()}.1`) : LANG === 'en' ? MONTH_EN[d.getMonth()] : `${d.getMonth() + 1}月`}
           </text>
         </g>
       ))}
@@ -8645,7 +8665,7 @@ const P32: Page = () => {
                 { values: users, stroke: "var(--brand-line)", fill: "var(--brand-soft)", width: 1.5 },
                 { values: movingAvg(users), stroke: "var(--brand)", width: 4 },
               ]}
-              peak={pi >= 0 ? { i: pi, value: users[pi], label: `${fmtMd(rows[pi].date)} 單日最高 ${fmtInt(users[pi])} 人` } : undefined}
+              peak={pi >= 0 ? { i: pi, value: users[pi], label: LANG === 'en' ? `Peak ${fmtMd(rows[pi].date)}: ${fmtInt(users[pi])} readers` : `${fmtMd(rows[pi].date)} 單日最高 ${fmtInt(users[pi])} 人` } : undefined}
             />
           </div>
           <ChartSource h={h}>活躍使用者＝當天至少有一次互動的訪客；上線以來總數由 GA 跨日去重，不是每天相加</ChartSource>
