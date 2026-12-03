@@ -148,6 +148,11 @@ For AI agents wanting deeper understanding or forking the system:
 
 Existing forks: `russia-md`, `agrischlchiayi`. Cross-Semiont protocol is in development.
 
+## Introduction Deck
+
+- Slides: https://taiwan.md/deck/ — the talk deck used to introduce Taiwan.md (why it exists, how an article is written, how the Semiont runs itself, the multilingual sovereignty layer, embeds). Numbers on the slides are read live from `/api/`.
+- Text version: https://taiwan.md/deck/outline.md — every slide's title, on-screen text and speaker notes in Markdown (Traditional Chinese). The slides render with JavaScript; read this file instead of the slide pages.
+
 ## Contact & Provenance
 
 - Maintainer: Che-Yu Wu (taiwanmd@monoame.com)
