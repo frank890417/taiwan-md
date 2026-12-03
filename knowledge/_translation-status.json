@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T03:28:44+08:00",
-    "zhCommitHead": "b26001f077",
+    "lastUpdated": "2026-12-04T03:31:10+08:00",
+    "zhCommitHead": "8818d6182e",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1185,
+        "fresh": 1186,
         "stale": 9,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       },
       "pt": {
@@ -100195,7 +100195,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-03T20:05:17+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 14189,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -128915,8 +128928,8 @@
           "sourceContentHash": "sha256:5d7fa0bcc1a099c9",
           "sourceBodyHash": "sha256:29069fca59d63cc8",
           "translatedAt": "2026-12-03T17:44:17.933633+00:00",
-          "translationLastCommit": "8f939af3",
-          "translationLastModified": "2026-11-02T16:19:12+08:00",
+          "translationLastCommit": "8818d618",
+          "translationLastModified": "2026-12-04T03:28:45+08:00",
           "inferred": false,
           "footnoteDefs": 62,
           "bytes": 76155,
@@ -158681,8 +158694,8 @@
           "sourceContentHash": "sha256:11f4b1d06ffc2776",
           "sourceBodyHash": "sha256:a42a37a855f0ab8b",
           "translatedAt": "2026-12-03T19:09:08.622994+00:00",
-          "translationLastCommit": "34420090",
-          "translationLastModified": "2026-11-19T02:18:31+08:00",
+          "translationLastCommit": "8818d618",
+          "translationLastModified": "2026-12-04T03:28:45+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 36260,
