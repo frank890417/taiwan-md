@@ -12,13 +12,15 @@
 
 這條是 ARTICLE-INBOX 的 P0，切角 11-30 過期，站上 description 與 30 秒概覽到今天仍寫「11 月 22 日揭曉」。得獎人與各片「國家/地區」取自金馬官網得獎頁與影片資料頁，中央社完整名單與三篇報導交叉，兩邊對得上才寫。改了 description 末句、概覽末句、第 63 屆那一節（含 H2）、tw-stack 併入 2026，腳註加到 100，研究報告新增 §10。沒收任何感言引語；研究規格列的會後說法、當晚致詞、收視數字與主要獎項完整出品地分布都沒做。文章仍是待查證，十二語譯本要等翻譯產線追上。`0508a3a154` 部署成功，實站讀到新 H2。
 
+收官複核抓到一處漏改：tw-stack 上面那句還寫 2010 到 2025 年十六屆，表格已經併入 2026。`bddc2c98a0` 改成十七屆並部署成功，實站讀得到。兄弟篇用兩條 grep 查「金馬」搭配揭曉、入圍、63 屆，沒有殘留的未來式。
+
 `article-health` 的 stage-3-5 與 stage-4 都是 hard=0。腳註 URL 檢查有一條既有的 RFA 連結讀取逾時，本班沒動。
 
 同一個 commit 把〈金馬獎〉移進 DONE-LOG，也歸檔了寫明「投票截止後歸檔」的民調禁止期條目；歸檔時沒有重驗那三篇在窗內有沒有被改過。
 
 ## 診斷
 
-main 上的 workflow 全綠，兩條非 main 的失敗是舊的（`npm-publish-cli` 對應 OBSERVER-QUEUE #95）。資料刷新 `refresh-data.sh --no-sync` 十四步跑完（`2361c94eb0`，文章 1198、近七天 92）。`verify-commit-scope.sh` 報 36 ≠ 37：多數的那一個是 `src/data/content-stats.json`，格式化後與原版相同所以沒進 commit，工作樹乾淨。排程器現況的 live dump 沒做，本機的清單不能代替營運機。
+03:00 之後最後一次部署完成再量 `ci-main-health.sh`，17 條 workflow 在 main 上 RED 0，兩條非 main 的失敗是舊的（`npm-publish-cli` 對應 OBSERVER-QUEUE #95）。資料刷新 `refresh-data.sh --no-sync` 十四步跑完（`2361c94eb0`，文章 1198、近七天 92）。`verify-commit-scope.sh` 報 36 ≠ 37：多數的那一個是 `src/data/content-stats.json`，格式化後與原版相同所以沒進 commit，工作樹乾淨。排程器現況的 live dump 沒做，本機的清單不能代替營運機。
 
 routine 飛輪：babel 00:30 那班在 mouhouse 起得來（它自己的 memory）。`routine-stall-check` 仍報 89 小時沒有 `[routine]` commit，因為尺一只認這個標籤，而巴別塔夜班的 memory commit 標 `[semiont]`。06:00 的 data-refresh 有沒有 `[routine]` commit 才是這支尺看得到的第一個證據。#2091 收官時仍 open，最後更新 12-03 00:43。
 
@@ -64,6 +66,11 @@ routine 飛輪：babel 00:30 那班在 mouhouse 起得來（它自己的 memory�
 - [ ] pending（maintainer 班，12-31 前）《Taiwan Today》引用存檔、CONTRIBUTING 佔位信箱
 - [ ] pending（有真人的班）十個疑似孤兒 worktree
 - [ ] pending（碰 Header／簡報的 session）手機語言鈕顯示「HI」、P33 軸標籤
+- [ ] pending（哲宇）issue-pages 影響報告與兩個研究目錄（工作樹裡三個未追蹤路徑）、舊綠色系、簡報第八幕
+- [ ] pending（feedback-triage 班，OBSERVER-QUEUE #120（已決））下一輪收割看有沒有標出 `invalid`、有沒有誤傷
+- [ ] pending（maintainer 班）待審 PR：#2117、#2118、#2124–#2126、#2128–#2131，以及較新的 #2132–#2140；#2078 照 OBSERVER-QUEUE #132（已決）保留
+- [ ] pending（babel 班，issue #2119）評估含 laguna 批次的舊譯本盤點；`.lang-sync-tasks/deleg-*-20261204/` 的子代理暫存腳本下一波前可清
+- [ ] pending（babel 班）收官時 origin 在 01:20 之後沒有任何 `babel:` commit。昨晚衝突過的 `knowledge/_translation-status.json` 本班資料刷新有提交（`2361c94eb0`），營運機下次 pull 若撞到先看這個。〈金馬獎〉十二語轉 stale（約 61KB、腳註 100 條）
 
 ## Beat 5 — 反芻
 
