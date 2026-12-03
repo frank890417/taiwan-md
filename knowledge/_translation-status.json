@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T03:12:47+08:00",
-    "zhCommitHead": "63f600abff",
+    "lastUpdated": "2026-12-04T03:28:44+08:00",
+    "zhCommitHead": "b26001f077",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1200,
-        "fresh": 1189,
+        "fresh": 1191,
         "stale": 5,
         "metadata_stale": 4,
-        "missing": 2,
+        "missing": 0,
         "orphan": 0
       },
       "ko": {
@@ -44,26 +44,26 @@
       },
       "es": {
         "total_zh": 1200,
-        "fresh": 1185,
+        "fresh": 1187,
         "stale": 10,
-        "metadata_stale": 4,
-        "missing": 1,
+        "metadata_stale": 3,
+        "missing": 0,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1200,
-        "fresh": 1187,
-        "stale": 9,
+        "fresh": 1189,
+        "stale": 8,
         "metadata_stale": 3,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1200,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 12,
         "metadata_stale": 1,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "id": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1132,
+        "fresh": 1133,
         "stale": 29,
         "metadata_stale": 37,
-        "missing": 2,
+        "missing": 1,
         "orphan": 0
       }
     },
@@ -12732,18 +12732,18 @@
         "fr": {
           "path": "fr/Economy/taiwan-enterprise-ase-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：日月光半導體.md",
-          "sourceCommitSha": "e53f17151",
-          "sourceContentHash": "sha256:275d7b3ee56db82a",
-          "sourceBodyHash": "sha256:58739438cbba3247",
-          "translatedAt": "2026-10-15T22:39:32.591425+00:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:c3a4908a0251609d",
+          "sourceBodyHash": "sha256:cbc4ef323a278cf9",
+          "translatedAt": "2026-12-03T20:05:14+08:00",
           "translationLastCommit": "10389e81",
           "translationLastModified": "2026-10-16T07:18:11+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 13656,
+          "footnoteDefs": 5,
+          "bytes": 14565,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Economy/taiwan-enterprise-ase-semiconductor.md",
@@ -53360,7 +53360,20 @@
           "diffSummary": "+17 -3"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Lifestyle/formosa-fun-coast.md",
+          "translatedFrom": "Lifestyle/八仙海岸.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:cfb51b6fe4e19819",
+          "sourceBodyHash": "sha256:2b13237e3bf933e6",
+          "translatedAt": "2026-12-03T20:05:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19266,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Lifestyle/formosa-fun-coast.md",
@@ -53411,7 +53424,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Lifestyle/formosa-fun-coast.md",
+          "translatedFrom": "Lifestyle/八仙海岸.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:cfb51b6fe4e19819",
+          "sourceBodyHash": "sha256:2b13237e3bf933e6",
+          "translatedAt": "2026-12-03T20:05:15+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 23272,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -58551,8 +58577,8 @@
           "sourceContentHash": "sha256:07abb9b1ef36b3ed",
           "sourceBodyHash": "sha256:915caa7c80782e1e",
           "translatedAt": "2026-12-03T20:05:10+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b26001f0",
+          "translationLastModified": "2026-12-04T03:12:47+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 20803,
@@ -100115,16 +100141,55 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-03T20:05:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 13295,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-03T20:05:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 12308,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-03T20:05:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 13558,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -100158,7 +100223,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-03T20:05:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 13528,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -122259,8 +122337,8 @@
           "sourceContentHash": "sha256:a7dc8d1152c0f436",
           "sourceBodyHash": "sha256:5272c869278fa371",
           "translatedAt": "2026-12-03T17:05:06.658099+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "b26001f0",
+          "translationLastModified": "2026-12-04T03:12:47+08:00",
           "inferred": false,
           "footnoteDefs": 68,
           "bytes": 79920,
@@ -145541,8 +145619,8 @@
           "sourceContentHash": "sha256:a92f6a6b22257ffa",
           "sourceBodyHash": "sha256:3a5ef98d636f1bfa",
           "translatedAt": "2026-12-03T18:26:01.834656+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "b26001f0",
+          "translationLastModified": "2026-12-04T03:12:47+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 34604,
@@ -152653,20 +152731,18 @@
         "es": {
           "path": "es/People/chen-yu-hsun-taiwan-comedy-film-magician.md",
           "translatedFrom": "People/陳玉勳.md",
-          "sourceCommitSha": "afc244ca1",
-          "sourceContentHash": "sha256:bc132f506d9946e5",
+          "sourceCommitSha": "d0a3d68bdb",
+          "sourceContentHash": "sha256:1991c8045c2f2c40",
           "sourceBodyHash": "sha256:ae4d7d2f8418495d",
-          "translatedAt": "2026-10-15T12:42:46+08:00",
+          "translatedAt": "2026-12-03T20:05:12+08:00",
           "translationLastCommit": "c1b70b8f",
           "translationLastModified": "2026-10-15T15:42:40+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13298,
+          "bytes": 13410,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/chen-yu-hsun-taiwan-comedy-film-magician.md",
