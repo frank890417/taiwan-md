@@ -3,8 +3,8 @@ title: 'FEEDBACK-TRIAGE-PIPELINE'
 description: '讀者站上回報（Supabase）→ 分類/反 spam/去重 → GitHub issue（對齊既有 template）→ 接 MAINTAINER 飛輪。cron routine twmd-feedback-triage 的 canonical SOP。'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.19'
-last_updated: 2026-11-22
+current_version: 'v1.20'
+last_updated: 2026-12-03
 last_session: '2026-11-22-twmd-self-evolve-weekly（HG14：窗口外還有人時收官行印「未完成」並給重跑指令）'
 sister_docs:
   - 'MAINTAINER-PIPELINE.md'
@@ -362,6 +362,12 @@ env（`~/.taiwanmd-feedback.env`,**不在 repo**）：`SUPABASE_URL` + `SUPABASE
 | `newtopic`    | `[Article] {摘要}`    | `content` + `from-feedback`            | `article-proposal.yml` |
 | `idea`        | `[Idea] {摘要}`       | `enhancement` + `from-feedback`        | （無對應 template）    |
 
+**指不到任何一頁的勘誤標 `invalid`**（2026-12-03，[OBSERVER-QUEUE](../semiont/OBSERVER-QUEUE.md) #120 到期預設 B）：
+`content` 回報的 `source_url` 不是 `https://taiwan.md` 網址、`article_slug` 也對不到 `knowledge/` 任何檔名時，
+issue 照開，`needs-verification` 換成 `invalid`，不佔待查核清單。兩個欄位都指不到才算（slug 空、
+`source_url` 有效的是真讀者）；讀不到 `knowledge/` 就不判。對當時封存的 78 筆勘誤回放，命中 10 筆，
+全是 10-30 那批測試列與 canary。「不開 issue」的 A 案仍等哲宇。
+
 **每種 type 都要指得出「在講哪一頁」**（2026-09-16 v1.10）：`bug` 帶「問題頁面 URL」、
 `content` 帶 `articleRef()`、`newtopic` 講的是還不存在的頁所以帶分類——`idea` 原本三者皆無。
 讀者寫「此頁面直接寫⋯」是很自然的講法，頁名在他們眼前，不在 issue 裡；`source_url` 一路存在
@@ -500,6 +506,8 @@ justfont 共同創辦人 21 連勘誤（consolidated 進 [issue #1145](https://g
 完整 script：[scripts/feedback/triage.mjs](../../scripts/feedback/triage.mjs) + [lib/classify.mjs](../../scripts/feedback/lib/classify.mjs)。測試：`node --test scripts/feedback/triage.test.mjs`。
 
 ---
+
+_v1.20 | 2026-12-03 semiont-heartbeat — OBSERVER-QUEUE #120 到期預設 B：指不到站上任何一頁的勘誤標 `invalid`（§Stage 3）。不加 HG、不改開不開 issue。_
 
 _v1.19 | 2026-11-22 twmd-self-evolve-weekly — **窗口外還有人時，結論的位置要說「沒看完」（HG14）**。v1.16／v1.17／v1.18 三輪都把「窗口外還有 N 筆」印在報表開頭並明寫「這一行讓當班知道該撈，不代替當班去撈」；界線劃得對（窗口開多大是閾值，[OBSERVER-QUEUE](../semiont/OBSERVER-QUEUE.md) #119），但加大窗口這個動作本身從此沒有閘門。11-17 窗口外坐了七位讀者、最久六天，11-20 真讀者排在第 82 位（issue #2046），兩輪都靠當班想起交接裡那句話（[REFLEXES #15](../semiont/REFLEXES.md) 第 17 次驗證）。`formatWindowUnfinished()` 純函式＋6 unit test：窗口滿且外面還有人，或窗口滿而總數查不到，`[triage] done` 之後多印一行 `⛔ 未完成` 並直接給出重跑用的 `--limit N`；帶了 `--limit` 仍不夠大照樣印，窗口剛好等於總數不印。不自己加大窗口、不改預設值、不改 exit code、不碰判準，HG8 不動；預設值仍是 #119 的 (b)。**量得到的後續**：之後若仍有窗口外的讀者隔班才被看到，量的是 `⛔` 這一行有沒有人讀，那時候再談 exit code。_
 

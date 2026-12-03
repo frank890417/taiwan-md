@@ -50,6 +50,23 @@ const ARCHIVE_ROOT = 'docs/feedback/archive';
 
 const REPO = 'frank890417/taiwan-md';
 
+/** knowledge/ 底下所有文章檔名（含各語言版）,給 #120 的「指不指得到」比對用。 */
+export function loadKnownSlugs(root = 'knowledge') {
+  try {
+    return new Set(
+      readdirSync(root, { recursive: true })
+        .map(String)
+        .filter((f) => f.endsWith('.md'))
+        .map((f) =>
+          f.split('/').pop().slice(0, -3).normalize('NFC').toLowerCase(),
+        ),
+    );
+  } catch (e) {
+    console.warn('[triage] 讀不到 knowledge/，本輪不判 invalid:', e.message);
+    return new Set();
+  }
+}
+
 export function parseArgs(argv) {
   const a = {
     commit: false,
@@ -1052,7 +1069,9 @@ async function main() {
   }
 
   const existing = args.commit ? listOpenIssues() : [];
-  const results = triageBatch(rows, existing);
+  const results = triageBatch(rows, existing, {
+    knownSlugs: loadKnownSlugs(),
+  });
 
   const summary = { file: 0, reject: 0, skip: 0, hold: 0 };
   for (const r of results) {

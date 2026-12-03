@@ -14,6 +14,7 @@ import {
   dedupeKey,
   isDuplicate,
   triageBatch,
+  pointsNowhere,
   triageNoteFor,
   scrubSecrets,
   BATCH_CLUSTER_THRESHOLD,
@@ -1083,4 +1084,48 @@ test('parseArgs: --limit 有帶才算 limitExplicit（預設 50 不算當班加�
   const a = parseArgs(['node', 'triage.mjs', '--limit', '200']);
   assert.equal(a.limit, 200);
   assert.equal(a.limitExplicit, true);
+});
+
+// ── OBSERVER-QUEUE #120 B：指不到任何一頁的勘誤標 invalid ────────────────────
+const KNOWN = new Set(['江賢二', 'malayan-night-heron']);
+const factRow = (over) => ({
+  id: 'q120',
+  type: 'content',
+  body: '這裡的年份寫錯了，請再查一次。',
+  article_slug: '',
+  source_url: '',
+  ...over,
+});
+const labelsOf = (row, knownSlugs) =>
+  triageBatch([row], [], { knownSlugs })[0].issue.labels;
+
+test('#120: 假 slug 且沒有 source_url → 照開 issue，標 invalid', () => {
+  const row = factRow({ article_slug: 'twmd-verify-5' });
+  assert.deepEqual(labelsOf(row, KNOWN), ['invalid', 'from-feedback']);
+});
+
+test('#120: slug 空但 source_url 是站上網址 → 維持 needs-verification', () => {
+  const row = factRow({ source_url: 'https://taiwan.md/en/' });
+  assert.deepEqual(labelsOf(row, KNOWN), [
+    'needs-verification',
+    'from-feedback',
+  ]);
+});
+
+test('#120: slug 對得到文章（中文或英文）就不算指不到', () => {
+  assert.equal(
+    pointsNowhere(factRow({ article_slug: '江賢二' }), KNOWN),
+    false,
+  );
+  assert.equal(
+    pointsNowhere(factRow({ article_slug: 'Malayan-Night-Heron' }), KNOWN),
+    false,
+  );
+});
+
+test('#120: 仿冒網域不算站上網址；沒有索引就不判', () => {
+  const row = factRow({ source_url: 'https://taiwan.md.example.com/x' });
+  assert.equal(pointsNowhere(row, KNOWN), true);
+  assert.equal(pointsNowhere(row, new Set()), false);
+  assert.equal(pointsNowhere(row, undefined), false);
 });
