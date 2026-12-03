@@ -78,6 +78,7 @@ test('CONTRIBUTING sync command projects new and edited source articles', async 
   for (const file of [
     'package.json',
     'scripts/core/sync.sh',
+    'src/config/categories.json',
     'src/config/languages.mjs',
   ]) {
     await mkdir(dirname(join(sandbox, file)), { recursive: true });
