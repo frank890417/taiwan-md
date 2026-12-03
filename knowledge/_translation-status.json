@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T03:31:26+08:00",
-    "zhCommitHead": "f012b9f69d",
+    "lastUpdated": "2026-12-04T03:34:22+08:00",
+    "zhCommitHead": "3cc0d32572",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 6,
         "metadata_stale": 2,
-        "missing": 3,
+        "missing": 2,
         "orphan": 0
       },
       "hi": {
@@ -37460,8 +37460,8 @@
           "sourceContentHash": "sha256:53204fc8cdcc05a0",
           "sourceBodyHash": "sha256:308aaeecf6d9f871",
           "translatedAt": "2026-12-03T18:00:42.641424+00:00",
-          "translationLastCommit": "6fbb0832",
-          "translationLastModified": "2026-11-20T08:24:53+08:00",
+          "translationLastCommit": "3cc0d325",
+          "translationLastModified": "2026-12-04T03:31:26+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 64611,
@@ -53430,8 +53430,8 @@
           "sourceContentHash": "sha256:cfb51b6fe4e19819",
           "sourceBodyHash": "sha256:2b13237e3bf933e6",
           "translatedAt": "2026-12-03T20:05:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3cc0d325",
+          "translationLastModified": "2026-12-04T03:31:26+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 23272,
@@ -58654,7 +58654,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Lifestyle/taipei-childrens-amusement-park.md",
+          "translatedFrom": "Lifestyle/臺北市立兒童新樂園.md",
+          "sourceCommitSha": "c3086aefef",
+          "sourceContentHash": "sha256:07abb9b1ef36b3ed",
+          "sourceBodyHash": "sha256:915caa7c80782e1e",
+          "translatedAt": "2026-12-03T20:05:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 18874,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
