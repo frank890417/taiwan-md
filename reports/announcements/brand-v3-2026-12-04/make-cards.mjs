@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 識別手冊 v3 更新公告的方圖（2160 × 2160）＋ /brand 的 OG 分享圖（1200 × 630）。
+ * 識別手冊 v3 更新公告的 3:4 直式圖（2160 × 2880）＋ /brand 的 OG 分享圖（1200 × 630）。
  *
  * 用法：
- *   node reports/announcements/brand-v3-2026-12-04/make-cards.mjs          八張方圖＋OG
+ *   node reports/announcements/brand-v3-2026-12-04/make-cards.mjs          八張直式圖＋OG
  *   node reports/announcements/brand-v3-2026-12-04/make-cards.mjs 1,3      只出第 1、3 張
  *   node reports/announcements/brand-v3-2026-12-04/make-cards.mjs og       只出 OG
  *   HQ_DIR=/path/to/2x node …/make-cards.mjs                              用兩倍解析度的渲染圖
@@ -19,7 +19,7 @@
  *
  * 2026-12-04 哲宇：「第一張圖不夠漂亮，下面縮太小了，然後其他張也還是要有文字」
  *   「這個文字跟圖的距離太近排版很擠」「每一句文字都好好寫，盡可能也摘錄自我有說過的話」
- *   「識別手冊的 og 圖也要更新」「然後圖片要幫我輸出高畫質」
+ *   「識別手冊的 og 圖也要更新」「然後圖片要幫我輸出高畫質」「我們尺寸用 3:4 直式」
  */
 import { chromium } from 'playwright';
 import sharp from 'sharp';
@@ -41,10 +41,11 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'brand-cards-'));
 const want = process.argv[2] ? process.argv[2].split(',') : null;
 const pick = (n) => !want || want.includes(String(n));
 
-const S = 1080; // 版面以 1080 排，dpr 2 輸出 2160
+const W = 1080; // 版面以 1080 × 1440（3:4 直式）排，dpr 2 輸出 2160 × 2880
+const H = 1440;
 const DPR = 2;
-const BAND = 270; // 內頁文字帶高
-const AREA = S - BAND; // 內頁圖區高
+const BAND = 290; // 內頁文字帶高
+const AREA = H - BAND; // 內頁圖區高
 const url = (p) => pathToFileURL(p).href;
 
 // ── 素材 ──────────────────────────────────────────────────
@@ -139,10 +140,10 @@ const BASE_CSS = `
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{overflow:hidden;background:#fff}
   body{font-family:'Noto Sans TC',sans-serif;color:#13222a;-webkit-font-smoothing:antialiased}
-  .card{position:relative;width:${S}px;height:${S}px;overflow:hidden;background:#fff}
-  .area{position:absolute;left:0;top:0;width:${S}px;height:${AREA}px;overflow:hidden;background:#f3f6f5}
+  .card{position:relative;width:${W}px;height:${H}px;overflow:hidden;background:#fff}
+  .area{position:absolute;left:0;top:0;width:${W}px;height:${AREA}px;overflow:hidden;background:#f3f6f5}
   .area>img{width:100%;height:100%;object-fit:cover;display:block}
-  .band{position:absolute;left:0;bottom:0;width:${S}px;height:${BAND}px;padding:36px 60px 0;
+  .band{position:absolute;left:0;bottom:0;width:${W}px;height:${BAND}px;padding:44px 60px 0;
     border-top:1px solid #dce3e1;background:#fff}
   .row{display:flex;justify-content:space-between;align-items:baseline}
   .t{font-size:32px;font-weight:700;letter-spacing:.03em;color:#007864}
@@ -153,7 +154,7 @@ const BASE_CSS = `
   .by{font-size:28px;font-weight:400;color:#5d6c71;margin-left:14px;white-space:nowrap}
 `;
 
-const page = (body, css = '', w = S, h = S) => `<!doctype html>
+const page = (body, css = '', w = W, h = H) => `<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><link rel="stylesheet" href="${FONTS}">
 <style>${BASE_CSS}html,body{width:${w}px;height:${h}px}${css}</style></head><body>${body}</body></html>`;
 
@@ -174,12 +175,17 @@ async function buildCards(grab) {
   const v = TILE.version;
   const cards = [];
 
-  // 1 封面：手冊封面的標誌標準字組合＋作品名與一句作品介紹，下面花磚牆 8 × 4
+  // 1 封面：手冊封面的標誌標準字組合＋作品名與一句作品介紹，下面花磚牆 8 欄
   // 哲宇 20:3x「第一頁要有作品名稱跟牆的名稱」「作品名稱不要壓在圖上」；20:4x「第一頁還是要有一句作品介紹，不要直接是我的引言」
   // 介紹句＝cheyuwu.com 作品頁的 meta description 原句（作品頁已上線、經他看過）
   if (pick(1)) {
-    const wall = await wallCrop(5, 2, 8, 4, S * DPR);
-    const wallH = Math.round(S / wall.aspect);
+    // 哲宇 20:5x「頂欄可以縮更小或放其他地方，讓圖片比例增加」：頂欄改成標誌右側的小字，空出來的高度給牆。
+    // 直式：牆取第 1–6 列整列（上下都切在磚縫，含第 2、6 列的島嶼磚），欄數依牆區比例算，左右出血
+    const TOP_H = 476;
+    const wallH = H - TOP_H;
+    const rows = 6;
+    const cols = (rows * W) / wallH;
+    const wall = await wallCrop(5, 1, cols, rows, W * DPR);
     const LK_W = 600;
     const lkPad = Math.round(LK_W * (31 / 660)); // 截圖裡標誌左側的留白，讓標誌對齊頂欄
     cards.push({
@@ -188,7 +194,7 @@ async function buildCards(grab) {
       html: page(
         `<div class="card">
           <div class="top">
-            <div class="bar"><span>Taiwan.md 識別手冊</span><span>v${v} · ${TILE.date}</span></div>
+            <div class="meta">識別手冊 v${v}<br>${TILE.date}</div>
             <img class="lk" src="${url(grab.lockup.file)}">
             <div class="work">
               <h2>萬花磚<span>Myriad Tiles</span></h2>
@@ -197,19 +203,19 @@ async function buildCards(grab) {
           </div>
           <img class="wall" src="${url(wall.file)}">
         </div>`,
-        `.top{position:absolute;left:0;top:0;width:${S}px;height:${S - wallH}px;padding:40px 60px 0;
+        `.top{position:absolute;left:0;top:0;width:${W}px;height:${TOP_H}px;padding:40px 60px 0;
            display:flex;flex-direction:column}
-         .bar{display:flex;justify-content:space-between;
-           font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:28px;line-height:1.3;color:#5d6c71}
-         .lk{width:${LK_W}px;margin:26px 0 0 -${lkPad}px;display:block}
-         .work{margin-top:auto;margin-bottom:44px;padding-top:24px;border-top:1px solid #dce3e1}
+         .meta{position:absolute;right:60px;top:64px;text-align:right;
+           font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:22px;line-height:1.5;color:#5d6c71}
+         .lk{width:${LK_W}px;margin:12px 0 0 -${lkPad}px;display:block}
+         .work{margin-top:auto;margin-bottom:40px;padding-top:22px;border-top:1px solid #dce3e1}
          .work h2{font-family:'Noto Serif TC',serif;font-weight:700;font-size:50px;line-height:1.2;color:#13222a;
            letter-spacing:.04em;display:flex;align-items:baseline;gap:20px}
          .work h2 span{font-family:'Newsreader',serif;font-weight:400;font-style:italic;font-size:32px;
            letter-spacing:0;color:#007864}
          .work p{margin-top:12px;font-size:32px;font-weight:400;line-height:1.5;color:#3a4a50}
          .work b{font-weight:700;color:#13222a;margin:0 -.5em}
-         .wall{position:absolute;left:0;bottom:0;width:${S}px;height:${wallH}px;display:block}`,
+         .wall{position:absolute;left:0;bottom:0;width:${W}px;height:${wallH}px;object-fit:cover;display:block}`,
       ),
     });
   }
@@ -224,24 +230,25 @@ async function buildCards(grab) {
         '02',
         '標誌：一片花磚',
         '小時候在阿嬤家看過花磚，沒有特別的感覺。\n直到有人特地去策展，才發現它的美。',
-        'object-fit:cover;transform:scale(1.32);transform-origin:50% 46%',
+        'object-fit:cover;transform:scale(2.2);transform-origin:49% 49%', // 直式：放大到台灣那塊填滿圖區（磚是斜放的，縮小就會露出背景）；放大倍率高，hero-light 用三倍渲染（4800）
       ),
     });
 
   // 3 角花：mold 左半 2 × 2，裁切中心對準四片磚角交會那朵花（2400 寬時在 717,597）
   if (pick(3)) {
     const s = await src('mold');
-    const w = Math.round(950 * s.k);
-    const h = Math.round(w * (AREA / S));
+    // 直式：四片磚在 2400 寬時佔 x 226–1198、y 114–1086，裁框要整個落在磚面裡（不然下緣會露出磚邊與背景）
+    const w = Math.round(883 * s.k);
+    const h = Math.round(w * (AREA / W));
     const out = path.join(TMP, 'mold-crop.png');
     await sharp(s.file)
       .extract({
-        left: Math.round(242 * s.k),
+        left: Math.round(717 * s.k - w / 2),
         top: Math.round(597 * s.k - h / 2),
         width: w,
         height: h,
       })
-      .resize(S * DPR)
+      .resize(W * DPR)
       .png()
       .toFile(out);
     cards.push({
@@ -286,10 +293,10 @@ async function buildCards(grab) {
           '主題磚：十三大主題各燒一片',
           '它們分別代表了某一種記憶，\n大家的記憶拼湊起來，就形成集體記憶的花磚牆。',
         )}</div>`,
-        `.grid{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:18px 26px;padding:24px 40px;background:#f3f6f5}
-         .grid figure{width:170px;text-align:center}
-         .grid img{width:170px;height:170px;display:block;border-radius:3px;box-shadow:0 1px 0 #dce3e1}
-         .grid figcaption{font-size:30px;font-weight:700;line-height:1.3;margin-top:6px;color:#13222a}`,
+        `.grid{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:34px 20px;padding:24px 25px;background:#f3f6f5}
+         .grid figure{width:190px;text-align:center}
+         .grid img{width:190px;height:190px;display:block;border-radius:3px;box-shadow:0 1px 0 #dce3e1}
+         .grid figcaption{font-size:30px;font-weight:700;line-height:1.3;margin-top:8px;color:#13222a}`,
       ),
     });
   }
@@ -338,14 +345,14 @@ async function buildCards(grab) {
 
   // OG：照手冊 09 應用「OG 分享圖 1200 × 630，牆從右側出血」的版式
   if (pick('og')) {
-    const W = 1200,
-      H = 630;
+    const OW = 1200,
+      OH = 630;
     const wall = await wallCrop(5, 1, 5, 5, 1400);
     cards.push({
       n: 'og',
       file: OG_OUT,
-      w: W,
-      h: H,
+      w: OW,
+      h: OH,
       jpeg: true,
       html: page(
         `<div class="og">
@@ -357,16 +364,16 @@ async function buildCards(grab) {
           </div>
           <div class="wall"><img src="${url(wall.file)}"></div>
         </div>`,
-        `.og{width:${W}px;height:${H}px;display:grid;grid-template-columns:1.25fr 1fr;background:#fff}
+        `.og{width:${OW}px;height:${OH}px;display:grid;grid-template-columns:1.25fr 1fr;background:#fff}
          .txt{padding:56px 52px 50px 60px;display:flex;flex-direction:column;justify-content:space-between}
          .cat{font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:24px;color:#007864}
          h1{font-family:'Noto Serif TC',serif;font-weight:700;font-size:64px;line-height:1.2;color:#13222a}
          .txt p{margin-top:18px;font-size:27px;font-weight:500;line-height:1.55;color:#435258}
          .lk{width:330px;margin-left:-16px;display:block}
-         .wall{overflow:hidden;height:${H}px}
+         .wall{overflow:hidden;height:${OH}px}
          .wall img{width:100%;height:100%;object-fit:cover;object-position:0 50%;display:block}`,
-        W,
-        H,
+        OW,
+        OH,
       ),
     });
   }
@@ -379,8 +386,8 @@ const browser = await chromium.launch();
 const grab = await grabFromBrand(browser);
 const cards = await buildCards(grab);
 for (const c of cards) {
-  const w = c.w || S,
-    h = c.h || S;
+  const w = c.w || W,
+    h = c.h || H;
   const ctx = await browser.newContext({
     viewport: { width: w, height: h },
     deviceScaleFactor: DPR,
