@@ -10,11 +10,27 @@
  *   （docs/brand/source/build-identity.mjs）。
  * - 圖示來自 src/icons/taiwan-icons.mjs。
  * 規範改了，改上游再重建，這頁跟著變。
+ *
+ * 多語：讀者看得到的字全部從 src/i18n/brand-<lang>.ts 取（loader 是 src/i18n/brand.ts），
+ * 這個模板不寫死任何一國語言的介面文字。刻意留中文、不進字串表的只有三種：
+ * 花磚組合裡的中文標準字外框、字體樣張（展示中文字體本身）、應用示意裡的範例畫面。
  */
 import Layout from '../layouts/Layout.astro';
 import identity from '../data/brand/identity.json';
 import tile from '../data/brand/tile.json';
 import { emojiIcons, icons, iconGroups } from '../icons/taiwan-icons.mjs';
+import type { Lang } from '../types';
+import { brandT } from '../i18n/brand';
+import { useTranslations } from '../i18n/utils';
+
+export interface Props {
+  lang?: Lang;
+}
+const { lang = 'zh-TW' } = Astro.props;
+const t = brandT(lang);
+// 十三大主題的名字沿用全站 ui.ts 的 categoryConfig.<slug>（每個語言都有）
+const ui = useTranslations(lang);
+const sep = t('brand.list.sep');
 const emojiCount = Object.keys(emojiIcons).length;
 const T = tile as any;
 const rs = (k: string) => T.renders[k] as { src: string; w: number; h: number };
@@ -27,10 +43,17 @@ type Cat = {
   round: number;
 };
 const CATS = (T.categories ?? []) as Cat[];
+const catName = (c: Cat) => {
+  const k = `categoryConfig.${c.slug}` as Parameters<typeof ui>[0];
+  const v = ui(k);
+  return v && v !== k ? v : c.name;
+};
+const catMotif = (c: Cat) => t.data(`brand.data.motif.${c.slug}`, c.motif);
+const glazeName = (g: string) => t.term('brand.data.glaze.', g);
 const catImg = (c: Cat) => {
   const a = rs(`cat-${c.slug}-256`);
   const b = rs(`cat-${c.slug}`);
-  return `<img src="${a.src}" srcset="${a.src} 1x, ${b.src} 2x" width="${a.w}" height="${a.h}" alt="${c.name}主題磚：${c.motif}，${c.glaze}釉" loading="lazy" decoding="async"/>`;
+  return `<img src="${a.src}" srcset="${a.src} 1x, ${b.src} 2x" width="${a.w}" height="${a.h}" alt="${t('brand.categories.tile.alt', { name: catName(c), motif: catMotif(c), glaze: glazeName(c.glaze) })}" loading="lazy" decoding="async"/>`;
 };
 
 type Rect = { x: number; y: number; w: number; h: number; t: number };
@@ -82,7 +105,7 @@ const markSvg = (
     ink = 'var(--b-ink-1)',
     acc = 'var(--b-brand)',
     pad = 0.12,
-    title = 'Taiwan.md 標誌：行島',
+    title = t('brand.graphics.ridge.flat.aria'),
   } = {},
 ) => {
   const p = islandW * pad;
@@ -144,7 +167,7 @@ const lockupSvg = ({
         <line x1="${LK.textX}" x2="${LK.textX}" y1="${f(top)}" y2="${f(bottom)}"/>
       </g>`
     : '';
-  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${LK.textX} 0)">${words}${zhp}</g>${g}</svg>`;
+  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="${t('brand.lockup.aria')}">${mark}<g transform="translate(${LK.textX} 0)">${words}${zhp}</g>${g}</svg>`;
 };
 // v3 組合：正方形的花磚（預先渲染的 PNG）＋同一份標準字外框。
 // mode 'auto' 會放淺深兩張磚，由頁面主題決定顯示哪一張；放在固定底色上時指定 light／dark。
@@ -204,7 +227,7 @@ const tileLockupSvg = ({
         <line x1="${f(tx)}" x2="${f(tx)}" y1="${f(top)}" y2="${f(bottom)}"/>
       </g>`
     : '';
-  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${f(tx)} 0)">${words}${zhp}</g>${g}</svg>`;
+  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="${t('brand.lockup.aria')}">${mark}<g transform="translate(${f(tx)} 0)">${words}${zhp}</g>${g}</svg>`;
 };
 // 渲染圖：<img> 一律帶寬高，避免載入時版面跳動
 // 有 @2x 的（build-brand-v3.mjs 的 HI 表）自動帶 srcset，Retina 螢幕拿兩倍像素；k2 可指定別張當 2x
@@ -227,48 +250,62 @@ const rimg = (k: string, alt = '', lazy = true, cls = '', k2?: string) => {
 };
 // 〈花磚怎麼燒出來〉六個步驟：圖由 build-brand-v3.mjs 的 steps-* 場景燒出，圖說只寫產線真的做的事
 const FIRE_STEPS = [
-  {
-    k: 'steps-1-line',
-    t: '線稿',
-    c: '程式照每片磚在牆上的座標挑出花樣，四片交會處補上角花。白線之後會凸起成凸線。',
-    alt: '深灰底上的白色線稿，四片磚的花樣與台灣島輪廓',
-  },
-  {
-    k: 'steps-2-color',
-    t: '原色',
-    c: '每塊色面填進釉組的原色，凸線一律是奶白。',
-    alt: '四片磚填上飽和的原色：酒紅、奶白、草綠',
-  },
-  {
-    k: 'steps-3-dull',
-    t: '降彩',
-    c: '每個顏色在 OKLab 色彩空間裡往調暗後的色票移一半（DULL＝0.5），明度、彩度、色相一起內插。',
-    alt: '同樣四片磚，顏色調暗了一半',
-  },
-  {
-    k: 'steps-4-relief',
-    t: '凸線',
-    c: 'three.js 依線稿把凸線抬高、算出法線，磚與磚之間留出磚縫。這時每塊顏色仍是均勻的一片。',
-    alt: '四片立體的磁磚，凸線隆起，色面平整均勻',
-  },
-  {
-    k: 'steps-5-glaze',
-    t: '上釉',
-    c: '釉在凸線邊上變薄、在低處積厚，帶著流向、細釉粒、淡淡的開片與橘皮般的起伏。',
-    alt: '上了釉的四片磚，色面有深淺與光澤',
-  },
-  {
-    k: 'steps-6-fired',
-    t: '燒成',
-    c: '最後加上正常燒製的瑕疵：凸線粗細不一、色釉稍微偏出線外、零星鐵點，磚面也燒得微微翹曲。',
-    alt: '燒成的四片磚，凸線略有歪斜，釉面帶細小瑕疵',
-  },
-];
+  'steps-1-line',
+  'steps-2-color',
+  'steps-3-dull',
+  'steps-4-relief',
+  'steps-5-glaze',
+  'steps-6-fired',
+].map((k, i) => ({
+  k,
+  t: t(`brand.origin.steps.${i + 1}.title` as Parameters<typeof t>[0]),
+  c: t(`brand.origin.steps.${i + 1}.text` as Parameters<typeof t>[0]),
+  alt: t(`brand.origin.steps.${i + 1}.alt` as Parameters<typeof t>[0]),
+}));
 // 花磚牆滿版：渲染圖四周有一圈留白，CSS 放大 8% 裁掉；寬螢幕給 4800 寬的版本
 const wallImg = (alt: string, eager = false) =>
   `<img class="b-wall-img" src="${rs('wall-2400').src}" srcset="${rs('wall-2400').src} 2400w, ${rs('wall-4800').src} 4800w" sizes="100vw" width="2400" height="960" alt="${alt}"${eager ? '' : ' loading="lazy" decoding="async"'}/>`;
 const PL = T.presets.light;
 const PD = T.presets.dark;
+const presetName = (p: { name: string }, dark: number | boolean) =>
+  t.data(dark ? 'brand.preset.dark' : 'brand.preset.light', p.name);
+// 行內元素裡的字先算好，模板寫成一行：Prettier 把長運算式拆行時，
+// 行內元素頭尾會多出看得見的空白（span、code 內尤其明顯）
+const roleName = (r: { key: string; name: string }) =>
+  t.data(`brand.data.role.${r.key}`, r.name);
+const groundContrast = (n: number | string) =>
+  t('brand.color.glaze.contrast', { n });
+const markHeightDesc = t('brand.wordmark.ratio.markHeight.desc', {
+  n: TL.markToCap,
+});
+const clearDesc = t('brand.wordmark.ratio.clear.desc', { n: TL.clearToCap });
+const renderCap = {
+  b: t('brand.mark.sizes.render.label'),
+  t: t('brand.mark.sizes.render.text'),
+};
+// 圖說「<b>標籤</b>說明」同理，先算好才放得進一行
+const caps = {
+  flat: {
+    b: t('brand.graphics.ridge.flat.label'),
+    t: t('brand.graphics.ridge.flat.text', { n: I.spec.lines }),
+  },
+  og: { b: t('brand.apps.share.og.label'), t: t('brand.apps.share.og.text') },
+  home: t('brand.apps.devices.homeLight'),
+  slide: t('brand.apps.print.slide.label'),
+  sticker: {
+    b: t('brand.apps.print.sticker.label'),
+    t: t('brand.apps.print.sticker.text'),
+  },
+};
+const measure = {
+  a: t('brand.layout.measure.desc'),
+  z: t('brand.layout.measure.descEnd'),
+};
+const groupCount = (set: object) =>
+  t('brand.icons.group.count', { n: Object.keys(set).length });
+const iconLabel = (name: string, label: string) =>
+  t.data(`brand.icons.label.${name}`, label);
+const moldCap = (T.mold as string[]).map(glazeName).join(sep);
 const lockupMinPx = Math.round(
   ((tileGeo(false).bottom - tileGeo(false).top - 2 * tileGeo(false).c) /
     LK.capHeight) *
@@ -283,7 +320,7 @@ const wordGuideSvg = (() => {
     `<text x="${w + 110}" y="${f(y + 38)}" font-size="112" fill="var(--b-ink-3)" font-family="IBM Plex Mono, monospace">${t}</text>`;
   const line = (y: number) =>
     `<line x1="-120" x2="${w + 60}" y1="${y}" y2="${y}" stroke="var(--b-line-strong)" stroke-width="3"/>`;
-  return `<svg viewBox="-120 -900 ${w + 1240} 1060" role="img" aria-label="標準字的基線、x 字高與大寫高">${line(0)}${line(-xh)}${line(-cap)}<use href="#b-word" style="--wi:var(--b-ink-1);--wa:var(--b-brand)"/>${lab(-cap, `大寫高 ${cap}`)}${lab(-xh, `x 字高 ${xh}`)}${lab(0, '基線 0')}</svg>`;
+  return `<svg viewBox="-120 -900 ${w + 1240} 1060" role="img" aria-label="${t('brand.wordmark.guide.aria')}">${line(0)}${line(-xh)}${line(-cap)}<use href="#b-word" style="--wi:var(--b-ink-1);--wa:var(--b-brand)"/>${lab(-cap, t('brand.wordmark.guide.cap', { n: cap }))}${lab(-xh, t('brand.wordmark.guide.xh', { n: xh }))}${lab(0, t('brand.wordmark.guide.base'))}</svg>`;
 })();
 const ridgeSvg = ({
   stroke = 'var(--b-ink-1)',
@@ -292,7 +329,7 @@ const ridgeSvg = ({
 } = {}) => {
   const pad = islandW * 0.08;
   const lift = islandH * 0.1;
-  return `<svg viewBox="${-pad} ${f(-pad - lift)} ${f(islandW + 2 * pad)} ${f(islandH + 2 * pad + lift)}" role="img" aria-label="地形行：台灣本島 ${I.ridge.length} 行依真實高程抬升"><use href="#b-ridge" style="--rs:${stroke};--rb:${bg};--rw:${sw}"/></svg>`;
+  return `<svg viewBox="${-pad} ${f(-pad - lift)} ${f(islandW + 2 * pad)} ${f(islandH + 2 * pad + lift)}" role="img" aria-label="${t('brand.graphics.ridge.raised.aria', { n: I.ridge.length })}"><use href="#b-ridge" style="--rs:${stroke};--rb:${bg};--rw:${sw}"/></svg>`;
 };
 // 地形行與標準字外框各寫一次，頁面其他地方用 <use> 引用（同一份路徑出現十幾次，省下約 400 KB）
 const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -317,20 +354,22 @@ const iconSvgInline = (name: string, size = 24, extra = '') =>
   `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true" ${extra}><path d="${(icons as Record<string, string>)[name]}"/></svg>`;
 
 // ── 章節 ──────────────────────────────────────────────────────────────
-const chapters = [
-  ['origin', '緣起與概念'],
-  ['mark', '標誌'],
-  ['wordmark', '標準字'],
-  ['color', '色彩'],
-  ['type', '字體'],
-  ['icons', '圖示'],
-  ['graphics', '圖形元素'],
-  ['categories', '主題磚'],
-  ['layout', '版面與語氣'],
-  ['apps', '應用'],
-  ['use', '使用規範'],
-  ['downloads', '下載'],
-];
+const chapters = (
+  [
+    'origin',
+    'mark',
+    'wordmark',
+    'color',
+    'type',
+    'icons',
+    'graphics',
+    'categories',
+    'layout',
+    'apps',
+    'use',
+    'downloads',
+  ] as const
+).map((id) => [id, t(`brand.ch.${id}`)] as const);
 const no = (id: string) =>
   String(chapters.findIndex(([k]) => k === id) + 1).padStart(2, '0');
 
@@ -368,35 +407,42 @@ const geoSvg = (() => {
 })();
 
 // ── 色彩 ──────────────────────────────────────────────────────────────
-const primaries = [
-  { key: 'paper', name: '紙', use: '版面底色' },
-  { key: 'ink-1', name: '黑潮墨', use: '標題、內文、標準字' },
-  {
-    key: 'brand',
-    name: '臺灣青',
-    use: '.md、連結、焦點框、地形行的北迴歸線',
-    pms: 'Pantone 3295 C',
-  },
-  { key: 'signal', name: '九重葛', use: '一頁一處：勘誤、最重要的數字' },
+const tokenMeta = (key: string) => ({
+  key,
+  name: t(`brand.color.token.${key}.name` as Parameters<typeof t>[0]),
+  use: t(`brand.color.token.${key}.use` as Parameters<typeof t>[0]),
+});
+const primaries: { key: string; name: string; use: string; pms?: string }[] = [
+  tokenMeta('paper'),
+  tokenMeta('ink-1'),
+  { ...tokenMeta('brand'), pms: 'Pantone 3295 C' },
+  tokenMeta('signal'),
 ];
 const secondaries = [
-  { key: 'paper-2', name: '紙・次', use: '卡片、區塊交替' },
-  { key: 'ink-2', name: '墨・次', use: '次要文字、說明' },
-  { key: 'ink-3', name: '墨・提示', use: '圖說、時間戳' },
-  { key: 'line', name: '線', use: '框線、分隔' },
-  { key: 'ok', name: '好', use: '通過、已驗證' },
-  { key: 'warn', name: '注意', use: '待確認、過期' },
-  { key: 'bad', name: '嚴重', use: '失敗、斷鏈' },
-];
+  'paper-2',
+  'ink-2',
+  'ink-3',
+  'line',
+  'ok',
+  'warn',
+  'bad',
+].map(tokenMeta);
 const area = (
   [
-    ['paper', 70, '紙 70%'],
-    ['paper-2', 12, '紙・次 12%'],
-    ['ink-1', 12, '墨 12%'],
-    ['brand', 5, '青 5%'],
-    ['signal', 1, ''],
-  ] as [string, number, string][]
-).map(([k, w, n]) => ({ bg: LT[k], fg: onColor(LT[k]), w, n }));
+    ['paper', 70, true],
+    ['paper-2', 12, true],
+    ['ink-1', 12, true],
+    ['brand', 5, true],
+    ['signal', 1, false],
+  ] as [string, number, boolean][]
+).map(([k, w, label]) => ({
+  bg: LT[k],
+  fg: onColor(LT[k]),
+  w,
+  n: label
+    ? t(`brand.color.area.${k}` as Parameters<typeof t>[0], { n: w })
+    : '',
+}));
 const pairs = [
   ['ink-1', 'paper'],
   ['ink-2', 'paper'],
@@ -410,7 +456,9 @@ const pairs = [
   light: contrast(LT[fg], LT[bg]),
   dark: contrast(DT[fg], DT[bg]),
 }));
-const catNames: string[] = I.tokens.categorical_names;
+const catNames: string[] = (I.tokens.categorical_names as string[]).map((n) =>
+  t.term('brand.data.datacolor.', n),
+);
 const catLight: string[] = I.tokens.categorical.light;
 const catDark: string[] = I.tokens.categorical.dark;
 const seqLight: string[] = I.tokens.sequential.light;
@@ -418,52 +466,52 @@ const seqDark: string[] = I.tokens.sequential.dark;
 
 // ── 圖示 ──────────────────────────────────────────────────────────────
 const groupMeta: Record<string, string> = {
-  category: '分類',
-  interface: '介面',
-  content: '內容',
+  category: t('brand.icons.group.category'),
+  interface: t('brand.icons.group.interface'),
+  content: t('brand.icons.group.content'),
 };
 const groups = Object.entries(
   iconGroups as Record<string, Record<string, string>>,
 );
 const iconCount = Object.keys(icons).length;
-const gridDemoSvg = `<svg viewBox="0 0 24 24" role="img" aria-label="圖示格線示意"><defs><pattern id="b-g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="var(--b-line)" stroke-width=".04"/></pattern></defs><rect width="24" height="24" fill="url(#b-g1)"/><rect x="2" y="2" width="20" height="20" fill="none" stroke="var(--b-signal)" stroke-width=".06" stroke-dasharray=".4 .3"/><path d="${(icons as Record<string, string>).archive}" fill="none" stroke="var(--b-ink-1)" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M8.5 12h7 M8.5 16h5" fill="none" stroke="var(--b-brand)" stroke-width="1.75"/></svg>`;
+const gridDemoSvg = `<svg viewBox="0 0 24 24" role="img" aria-label="${t('brand.icons.grammar.aria')}"><defs><pattern id="b-g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="var(--b-line)" stroke-width=".04"/></pattern></defs><rect width="24" height="24" fill="url(#b-g1)"/><rect x="2" y="2" width="20" height="20" fill="none" stroke="var(--b-signal)" stroke-width=".06" stroke-dasharray=".4 .3"/><path d="${(icons as Record<string, string>).archive}" fill="none" stroke="var(--b-ink-1)" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M8.5 12h7 M8.5 16h5" fill="none" stroke="var(--b-brand)" stroke-width="1.75"/></svg>`;
 const sizeUse: Record<number, string> = {
-  16: '導覽列、表格、標籤',
-  20: '內文行內、按鈕',
-  24: '卡片、步驟',
-  32: '分類格、標題旁',
-  48: '大標、空狀態',
+  16: t('brand.icons.size.16'),
+  20: t('brand.icons.size.20'),
+  24: t('brand.icons.size.24'),
+  32: t('brand.icons.size.32'),
+  48: t('brand.icons.size.48'),
 };
 
 // ── 基因條：真實文章的封面圖 ─────────────────────────────────────────
 const genes = [
   {
-    title: '黃魚鴞',
+    title: t('brand.graphics.genes.owl'),
     href: '/nature/黃魚鴞',
     img: '/article-images/nature/tawny-fish-owl-gailhampshire-2009.webp',
   },
   {
-    title: '大安溪倚天劍',
+    title: t('brand.graphics.genes.taiwania'),
     href: '/nature/大安溪倚天劍',
     img: '/article-images/nature/taiwania-nantou-shihchuan.webp',
   },
   {
-    title: '颱風',
+    title: t('brand.graphics.genes.typhoon'),
     href: '/nature/颱風',
     img: '/article-images/nature/morakot-modis-satellite-2009.webp',
   },
   {
-    title: '夜市文化',
+    title: t('brand.graphics.genes.nightMarket'),
     href: '/food/夜市文化',
     img: '/article-images/food/shilin-night-market-crowd-2015.webp',
   },
   {
-    title: '台灣醬油',
+    title: t('brand.graphics.genes.soySauce'),
     href: '/food/醬油',
     img: '/article-images/food/wanjashan-soy-sauce-2006.webp',
   },
   {
-    title: '台灣早餐文化',
+    title: t('brand.graphics.genes.breakfast'),
     href: '/food/台灣早餐文化',
     img: '/article-images/food/taiwan-breakfast-hero-set.webp',
   },
@@ -475,49 +523,49 @@ const markImg = (k = 'mark-light-256', style = '') =>
 const misuses = [
   {
     html: markImg('mark-light-256', 'filter:hue-rotate(150deg) saturate(1.8)'),
-    t: '換成表外的釉色',
-    d: '釉色只從兩套預設與文法的八種釉裡選。',
+    t: t('brand.use.misuse.glaze.title'),
+    d: t('brand.use.misuse.glaze.desc'),
   },
   {
     html: markImg(),
     cls: 'is-stretch',
-    t: '拉寬或壓扁',
-    d: '花磚是正方形。',
+    t: t('brand.use.misuse.stretch.title'),
+    d: t('brand.use.misuse.stretch.desc'),
   },
   {
     html: markImg(),
     cls: 'is-rot',
-    t: '旋轉',
-    d: '島永遠北方朝上。',
+    t: t('brand.use.misuse.rotate.title'),
+    d: t('brand.use.misuse.rotate.desc'),
   },
   {
     html: markImg(),
     cls: 'is-dark',
-    t: '淺色預設放在深底',
-    d: '瓶綠的磚底在深底上看不出邊，深底改用深色預設。',
+    t: t('brand.use.misuse.dark.title'),
+    d: t('brand.use.misuse.dark.desc'),
   },
   {
     html: T.vector.flat32.replace('width="32" height="32"', ''),
-    t: '大尺寸用平塗版',
-    d: '平塗版只給 32 px 以下；64 px 以上用渲染版。',
+    t: t('brand.use.misuse.flat.title'),
+    d: t('brand.use.misuse.flat.desc'),
   },
   {
     html: markImg(),
     cls: 'is-crop',
-    t: '裁掉四角的花',
-    d: '四角各是四分之一朵花，裁掉就拼不成牆。',
+    t: t('brand.use.misuse.crop.title'),
+    d: t('brand.use.misuse.crop.desc'),
   },
   {
     html: '<span data-preserve-emoji>🇹🇼</span><span class="b-mis-word">Taiwan.md</span>',
     cls: 'is-flag',
-    t: '用國旗代替標誌',
-    d: 'Taiwan.md 不是政府也不是政黨。',
+    t: t('brand.use.misuse.flag.title'),
+    d: t('brand.use.misuse.flag.desc'),
   },
   {
     html: markImg(),
     cls: 'is-busy',
-    t: '直接壓在照片上',
-    d: '花磚放在素色底上，四周留淨空。',
+    t: t('brand.use.misuse.photo.title'),
+    d: t('brand.use.misuse.photo.desc'),
   },
 ];
 
@@ -554,51 +602,63 @@ const v2dl = (file: string, name: string, dark = false): Dl => ({
 });
 const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   {
-    title: '標誌・渲染版',
-    note: '64 px 以上用這一組，透明底 PNG。',
+    title: t('brand.downloads.render.title'),
+    note: t('brand.downloads.render.note'),
     files: [
-      rdl('mark-light-1024', '標誌・淺 1024'),
-      rdl('mark-light-512', '標誌・淺 512'),
-      rdl('mark-light-256', '標誌・淺 256'),
-      rdl('mark-dark-1024', '標誌・深 1024', true),
-      rdl('mark-dark-512', '標誌・深 512', true),
-      rdl('mark-dark-256', '標誌・深 256', true),
+      rdl('mark-light-1024', t('brand.downloads.render.light', { n: 1024 })),
+      rdl('mark-light-512', t('brand.downloads.render.light', { n: 512 })),
+      rdl('mark-light-256', t('brand.downloads.render.light', { n: 256 })),
+      rdl(
+        'mark-dark-1024',
+        t('brand.downloads.render.dark', { n: 1024 }),
+        true,
+      ),
+      rdl('mark-dark-512', t('brand.downloads.render.dark', { n: 512 }), true),
+      rdl('mark-dark-256', t('brand.downloads.render.dark', { n: 256 }), true),
     ],
   },
   {
-    title: '標誌・向量',
-    note: '印刷與雷射切割用；沒有釉面質感。',
+    title: t('brand.downloads.vector.title'),
+    note: t('brand.downloads.vector.note'),
     files: [
-      tdl('taiwanmd-tile-light.svg', '向量・淺'),
-      tdl('taiwanmd-tile-dark.svg', '向量・深', true),
-      tdl('taiwanmd-tile-mono.svg', '向量・單色'),
-      v2dl('taiwanmd-wordmark.svg', '標準字'),
+      tdl('taiwanmd-tile-light.svg', t('brand.downloads.vector.light')),
+      tdl('taiwanmd-tile-dark.svg', t('brand.downloads.vector.dark'), true),
+      tdl('taiwanmd-tile-mono.svg', t('brand.downloads.vector.mono')),
+      v2dl('taiwanmd-wordmark.svg', t('brand.downloads.vector.wordmark')),
     ],
   },
   {
-    title: '小尺寸',
-    note: '32 px 平塗、16 px 凍結版。',
+    title: t('brand.downloads.small.title'),
+    note: t('brand.downloads.small.note'),
     files: [
-      tdl('taiwanmd-tile-32.svg', '32 px・淺'),
-      tdl('taiwanmd-tile-32-dark.svg', '32 px・深', true),
-      tdl('taiwanmd-tile-16.svg', '16 px・淺'),
-      tdl('taiwanmd-tile-16-dark.svg', '16 px・深', true),
+      tdl('taiwanmd-tile-32.svg', t('brand.downloads.small.light', { n: 32 })),
+      tdl(
+        'taiwanmd-tile-32-dark.svg',
+        t('brand.downloads.small.dark', { n: 32 }),
+        true,
+      ),
+      tdl('taiwanmd-tile-16.svg', t('brand.downloads.small.light', { n: 16 })),
+      tdl(
+        'taiwanmd-tile-16-dark.svg',
+        t('brand.downloads.small.dark', { n: 16 }),
+        true,
+      ),
     ],
   },
   {
-    title: '花磚牆與色彩',
+    title: t('brand.downloads.wall.title'),
     files: [
-      rdl('wall-4800', '花磚牆 4800 × 1920'),
-      tdl('taiwanmd-tile-tokens.json', '釉色 tokens'),
-      v2dl('taiwanmd-tokens.json', '介面色彩 tokens'),
+      rdl('wall-4800', t('brand.downloads.wall.wall')),
+      tdl('taiwanmd-tile-tokens.json', t('brand.downloads.wall.glazeTokens')),
+      v2dl('taiwanmd-tokens.json', t('brand.downloads.wall.uiTokens')),
     ],
   },
   {
-    title: '地形行',
-    note: '圖形元素，資料頁與地圖頁用。v2 的行島標誌已下架。',
+    title: t('brand.downloads.ridge.title'),
+    note: t('brand.downloads.ridge.note'),
     files: [
-      v2dl('taiwanmd-ridge.svg', '地形行・淺底'),
-      v2dl('taiwanmd-ridge-dark.svg', '地形行・深底', true),
+      v2dl('taiwanmd-ridge.svg', t('brand.downloads.ridge.light')),
+      v2dl('taiwanmd-ridge-dark.svg', t('brand.downloads.ridge.dark'), true),
     ],
   },
 ].map((g) => ({
@@ -610,10 +670,10 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 ---
 
 <Layout
-  lang="zh-TW"
-  title="識別手冊"
+  lang={lang}
+  title={t('brand.meta.title')}
   image="/brand/og.jpg"
-  description="Taiwan.md 識別手冊：台灣本島嵌在一片花磚中央，四角各是四分之一朵花，拼成牆才開成整朵。標誌、標準字、色彩、字體、圖示、圖形元素、主題磚的規格與下載。"
+  description={t('brand.meta.description')}
   readerSettings={true}
   pageType="brand"
 >
@@ -627,33 +687,42 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     <!-- ═══ 封面 ═══ -->
     <header class="b-cover">
       <div class="b-cover-bar">
-        <span>Taiwan.md 識別手冊</span>
+        <span>{t('brand.manualName')}</span>
         <span>v{T.version} · {T.date}</span>
       </div>
       <div class="b-cover-main">
         <div class="b-cover-lockup" set:html={tileLockupSvg({ zh: true })} />
         <h1 class="b-cover-title">
-          台灣本島嵌在一片花磚中央，四角各是四分之一朵花；磚一片片拼起來，花才開成整朵。
+          {t('brand.cover.title')}
         </h1>
       </div>
       <figure class="b-plate b-cover-plate">
         <div
           class="b-wall"
           set:html={wallImg(
-            `花磚牆：${T.wall.cols} × ${T.wall.rows} 共 ${T.wall.tiles} 片`,
+            t('brand.cover.wall.alt', {
+              cols: T.wall.cols,
+              rows: T.wall.rows,
+              tiles: T.wall.tiles,
+            }),
             true,
           )}
         />
         <figcaption class="b-plate-cap">
-          <span class="b-plate-no">圖版 1</span>
+          <span class="b-plate-no">{t('brand.plate', { n: 1 })}</span>
           <span
-            >花磚牆 {T.wall.cols} × {T.wall.rows}，{T.wall.tiles} 片，{
-              T.wall.kinds
-            } 種花樣</span
+            >{
+              t('brand.cover.plate.caption', {
+                cols: T.wall.cols,
+                rows: T.wall.rows,
+                tiles: T.wall.tiles,
+                kinds: T.wall.kinds,
+              })
+            }</span
           >
         </figcaption>
       </figure>
-      <nav class="b-index" aria-label="手冊章節">
+      <nav class="b-index" aria-label={t('brand.cover.nav.aria')}>
         {
           chapters.map(([id, name], i) => (
             <a href={`#${id}`}>
@@ -672,10 +741,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('origin')}</span>
           <div>
-            <h2>緣起與概念</h2>
+            <h2>{t('brand.ch.origin')}</h2>
             <p class="b-ch-lede">
-              Taiwan.md 的識別出自生成藝術作品《萬花磚》，由藝術家吳哲宇與
-              Taiwan.md 共生創作。
+              <Fragment set:html={t('brand.origin.lede.html')} />
             </p>
           </div>
         </header>
@@ -698,45 +766,51 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 srcset={srcset2x('panel-1600')}
                 width="1600"
                 height="1600"
-                alt="《萬花磚》四乘四的十六片花磚，八種釉色，其中一片的磚心是台灣本島"
+                alt={t('brand.origin.panel.alt')}
                 loading="lazy"
                 decoding="async"
               />
             </picture>
             <figcaption>
-              《萬花磚》4 × 4。從《島嶼釉記》{T.wall.cols} × {T.wall.rows}
-              的牆上截出一塊，磚與磚交會處的角花拼成整朵。
+              <Fragment
+                set:html={t('brand.origin.panel.caption.html', {
+                  cols: T.wall.cols,
+                  rows: T.wall.rows,
+                })}
+              />
             </figcaption>
           </div>
         </figure>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>作品</h3>
-            <p>作品名、藝術家、版本與使用範圍。</p>
+            <h3>{t('brand.origin.work.title')}</h3>
+            <p>{t('brand.origin.work.desc')}</p>
           </div>
           <div class="b-blk-body">
             <dl class="b-spec b-spec-credit">
-              <dt>演算法</dt>
+              <dt>{t('brand.origin.work.algorithm.term')}</dt>
               <dd>
-                《萬花磚》Myriad Tiles（英文名暫定）<br
-                />一套生成台灣花磚的演算法
+                <Fragment
+                  set:html={t('brand.origin.work.algorithm.name.html')}
+                /><br />{t('brand.origin.work.algorithm.desc')}
               </dd>
-              <dt>牆</dt>
+              <dt>{t('brand.origin.work.wall.term')}</dt>
               <dd>
-                《島嶼釉記》Glazed Island Chronicles（英文名暫定）<br
-                />以《萬花磚》為 Taiwan.md 燒製的花磚牆
+                <Fragment set:html={t('brand.origin.work.wall.name.html')} /><br
+                /><Fragment set:html={t('brand.origin.work.wall.desc.html')} />
               </dd>
-              <dt>藝術家</dt>
+              <dt>{t('brand.origin.work.artist.term')}</dt>
               <dd>
-                <a href="https://cheyuwu.com" rel="noopener">吳哲宇</a>（Che-Yu
-                Wu），與 Taiwan.md 共生創作
+                <a href="https://cheyuwu.com" rel="noopener"
+                  >{t('brand.origin.work.artist.name')}</a
+                >{t('brand.origin.work.artist.rest')}
               </dd>
-              <dt>版本</dt>
-              <dd>v1.0，第一個概念版，2026 年 12 月 4 日</dd>
-              <dt>使用範圍</dt>
+              <dt>{t('brand.origin.work.version.term')}</dt>
+              <dd>{t('brand.origin.work.version.desc')}</dd>
+              <dt>{t('brand.origin.work.scope.term')}</dt>
               <dd>
-                Taiwan.md 專案範圍內自由使用，範圍以外請先聯繫作者。完整聲明：<a
+                {t('brand.origin.work.scope.desc')}<a
                   href="https://github.com/frank890417/taiwan-md/blob/main/docs/brand/tile/NOTICE.md"
                   rel="noopener">NOTICE.md</a
                 >
@@ -744,37 +818,41 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             </dl>
             <blockquote class="b-quote">
               <p>
-                我覺得是共生，就是我與台灣.md一起創造的這個藝術作品。但是因為它跟我的藝術脈絡是完整連接起來的，我希望大家也可以順便認識這整個視覺後面的理念跟故事。
+                {t('brand.origin.work.quote')}
               </p>
-              <footer>吳哲宇，2026 年 12 月 4 日的訪談</footer>
+              <footer>{t('brand.origin.quote.source')}</footer>
             </blockquote>
+            {
+              t('brand.origin.quote.note') && (
+                <p class="b-src">{t('brand.origin.quote.note')}</p>
+              )
+            }
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>從一個提問開始</h3>
-            <p>2026 年 11 月 10 日至 12 月 4 日。</p>
+            <h3>{t('brand.origin.question.title')}</h3>
+            <p>{t('brand.origin.question.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              《萬花磚》始於 2026 年 11 月 10 日的一個提問：Taiwan.md
-              的主視覺，能否改由花磚拼成？吳哲宇希望這套識別更有特色、能代表台灣，也能延伸到整個網站的各種應用。第一批樣張把標誌做成一片花磚，台灣本島成為磚心的主花。
+              <Fragment set:html={t('brand.origin.question.p1.html')} />
             </p>
             <p>
-              接下來不到一個月，作品在幾個選擇裡成形。主視覺成為一套可變的系統，像花磚的生產一樣由規則生成。取材只限台灣與日治時期的花磚。磚面從平塗改為上釉，帶出材質、凹凸與暈染，色彩的飽和度隨之收斂，並留下正常燒製會有的有機瑕疵。第一版的瑕疵過多，減量之後才定下現在的分寸。
+              {t('brand.origin.question.p2')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>老房子裡的花磚</h3>
-            <p>藝術家的記憶與教學。</p>
+            <h3>{t('brand.origin.home.title')}</h3>
+            <p>{t('brand.origin.home.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              吳哲宇童年時在阿嬤家與外婆家的老房子裡見過花磚，當時並未特別留意。多年後，花磚經過有心人一片片保存、整理與展出，他才重新看見其中的美：「當有人特地的去策展過後，才發現這件事情的美。」
+              {t('brand.origin.home.p1')}
             </p>
             <figure class="b-ofig">
               <img
@@ -782,37 +860,34 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 srcset={srcset2x('panel-oblique')}
                 width={rs('panel-oblique').w}
                 height={rs('panel-oblique').h}
-                alt="同一塊 4 × 4 花磚從斜前方看，凸線浮起，釉面反光"
+                alt={t('brand.origin.home.oblique.alt')}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption>
-                同一塊 4 × 4 從斜前方看，凸線的厚度與釉面的反光。
+                {t('brand.origin.home.oblique.caption')}
               </figcaption>
             </figure>
             <p>
-              花磚也一直出現在他的教學裡。教 p5.js
-              時，他談重複帶來的韻律，談色彩在畫面上排成視覺的詩句。在 Hahow
-              線上課程〈互動藝術程式創作入門〉講「重複」的單元，他舉的第一個例子就是台灣花磚。
+              {t('brand.origin.home.p2')}
             </p>
             <p class="b-src">
-              引句出處：吳哲宇，2026 年 12 月 4
-              日的訪談。課程：Hahow〈互動藝術程式創作入門〉5-1〈基礎的迴圈〉
+              {t('brand.origin.home.source')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>花磚裡的演算法</h3>
-            <p>《萬花磚》如何燒出一片磚。</p>
+            <h3>{t('brand.origin.algorithm.title')}</h3>
+            <p><Fragment set:html={t('brand.origin.algorithm.desc.html')} /></p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              在吳哲宇看來，花磚是人類美學裡早已存在的演算法。規則先行，每片磚的角落都能相接，「這些東西不管怎麼樣拼，它都可以形成一個完整的圖騰」。花磚因此落在人文與程式藝術的交會處，也與他多年的生成藝術創作接成同一條脈絡。
+              {t('brand.origin.algorithm.p1')}
             </p>
             <p>
-              《萬花磚》把這套工藝寫成程式。每片磚的四角各帶四分之一朵花，磚與磚拼合，花才在交會處開成整朵。台灣本島的輪廓與中央山脈由高程資料計算而成，花葉由規則生成，都沒有手描或描摹實物磚。磚心花樣、角花、釉色，以及燒製時的斑駁與積釉，由規則與種子決定。同一個模子換一種釉，就是另一款磚。
+              <Fragment set:html={t('brand.origin.algorithm.p2.html')} />
             </p>
             <figure class="b-ofig">
               <img
@@ -820,28 +895,26 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 srcset={srcset2x('junction')}
                 width={rs('junction').w}
                 height={rs('junction').h}
-                alt="四片磚交會處，四個四分之一朵花拼成一朵粉紅色的花"
+                alt={t('brand.origin.algorithm.junction.alt')}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption>
-                四片磚交會的那一角。每片磚角上各帶四分之一朵花，拼合後開成整朵。
+                {t('brand.origin.algorithm.junction.caption')}
               </figcaption>
             </figure>
-            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+            <p class="b-src">{t('brand.origin.source')}</p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>花磚怎麼燒出來</h3>
-            <p>同一塊 2 × 2，從線稿到燒成的六個步驟。</p>
+            <h3>{t('brand.origin.steps.title')}</h3>
+            <p>{t('brand.origin.steps.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              《萬花磚》的每一片磚都從同一條產線燒出來。下面六張拍的是牆上同一塊
-              2 × 2：前三步是平面的貼圖，後三步在 three.js
-              裡算出凸線、釉面與燒製的痕跡。
+              <Fragment set:html={t('brand.origin.steps.intro.html')} />
             </p>
             <ol class="b-steps">
               {
@@ -872,12 +945,12 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>不一樣的磚拼成一面牆</h3>
-            <p>花磚與台灣社會。</p>
+            <h3>{t('brand.origin.society.title')}</h3>
+            <p>{t('brand.origin.society.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              花磚是台灣重要的文化記憶。吳哲宇喜歡花磚的組合方式：每片磚的顏色與樣態各不相同，仍能拼成一面完整而好看的牆。
+              {t('brand.origin.society.p1')}
             </p>
             <figure class="b-ofig">
               <img
@@ -885,28 +958,30 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 srcset={srcset2x('field')}
                 width={rs('field').w}
                 height={rs('field').h}
-                alt="《島嶼釉記》牆上的四十八片花磚，八種釉色、各種花樣拼在一起，從斜前方看"
+                alt={t('brand.origin.society.field.alt')}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption>
-                《島嶼釉記》牆上的 8 × 6 片，從斜前方看過去。
+                <Fragment
+                  set:html={t('brand.origin.society.field.caption.html')}
+                />
               </figcaption>
             </figure>
             <p>
-              他從中看見台灣社會的樣子。人們立場與想法各異，偶爾爭吵，最後拼出來的，仍是世界眼中、也是台灣人自己記憶裡，善良而有人情味的一面。
+              {t('brand.origin.society.p2')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>釉面上的瑕疵</h3>
-            <p>記憶的參差，與在修正中成長。</p>
+            <h3>{t('brand.origin.flaws.title')}</h3>
+            <p>{t('brand.origin.flaws.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              每片磚都帶著燒製留下的斑駁與積釉，分量由種子決定。這些瑕疵對應知識庫的處境：不同族群從各自的視角看同一件事，想法與感受未必相同，資訊之間也有隔閡。吳哲宇認為，記憶裡細微的參差本來就是真實世界的狀態，瑕疵與歧義讓事情更立體，「所以我們更要讓立體的視角跟面向留下來」。
+              {t('brand.origin.flaws.p1')}
             </p>
             <figure class="b-ofig">
               <img
@@ -914,66 +989,65 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 srcset={srcset2x('flaw')}
                 width={rs('flaw').w}
                 height={rs('flaw').h}
-                alt="釉面特寫：奶白釉上的開片細紋、一顆褐色鐵點，與沿凸線積深的藍釉"
+                alt={t('brand.origin.flaws.closeup.alt')}
                 loading="lazy"
                 decoding="async"
               />
               <figcaption>
-                釉面特寫。奶白釉上的開片細紋、一顆褐色鐵點，以及沿著凸線積深的藍釉。
+                {t('brand.origin.flaws.closeup.caption')}
               </figcaption>
             </figure>
             <p>
-              瑕疵也記錄著 Taiwan.md
-              的工作方式。這個專案在嘗試、出錯與修正的迴圈裡反覆迭代，正確性逐步提升。完美的狀態永遠到不了，這個專案仍盡力把機制設計完整，讓更多人參與進來。
+              {t('brand.origin.flaws.p2')}
             </p>
-            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+            <p class="b-src">{t('brand.origin.source')}</p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>第一個概念版</h3>
-            <p>會生長、會變異的作品，與它的版本紀錄。</p>
+            <h3>{t('brand.origin.concept.title')}</h3>
+            <p>{t('brand.origin.concept.desc')}</p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              現在上線的是《萬花磚》的第一個概念版。吳哲宇把作品的範圍定在演算法能產生的所有組合：「這可能性的領域之內，都是這個作品的定義」。他也為它設想了基因與進化，讓花磚這項文化工藝重新獲得生命，持續生長、變異。
+              <Fragment set:html={t('brand.origin.concept.p1.html')} />
             </p>
             <p>
-              幾個問題留待下一版回答：文章的類別、關鍵詞、文化與時間的更新，如何對應到一片磚，上釉的工序又對應知識庫的哪一種成長。
+              {t('brand.origin.concept.p2')}
             </p>
             <dl class="b-spec b-spec-row">
-              <dt>11 月 10 日</dt>
-              <dd>R1–R5 樣張。標誌是一片花磚，島是這片磚的主花。</dd>
-              <dt>12 月 3 日</dt>
+              <dt>{t('brand.origin.concept.log.1.date')}</dt>
+              <dd>{t('brand.origin.concept.log.1.text')}</dd>
+              <dt>{t('brand.origin.concept.log.2.date')}</dt>
               <dd>
-                R6。可變主視覺、淺深兩套預設、20 × 8 花磚牆、three.js 釉面渲染。
+                {t('brand.origin.concept.log.2.text')}
               </dd>
-              <dt>12 月 4 日</dt>
+              <dt>{t('brand.origin.concept.log.3.date')}</dt>
               <dd>
-                v1.0。只取台灣與日治時期的花磚、釉面與降彩度、正常燒製的瑕疵、預先渲染、識別手冊
-                v3。作品名定為《萬花磚》與《島嶼釉記》。
+                <Fragment
+                  set:html={t('brand.origin.concept.log.3.text.html')}
+                />
               </dd>
             </dl>
-            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+            <p class="b-src">{t('brand.origin.source')}</p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>一片磚，一段記憶</h3>
-            <p>《島嶼釉記》這面牆如何生長。</p>
+            <h3>{t('brand.origin.memory.title')}</h3>
+            <p><Fragment set:html={t('brand.origin.memory.desc.html')} /></p>
           </div>
           <div class="b-blk-body b-prose">
             <p>
-              《島嶼釉記》會隨 Taiwan.md
-              一起生長。越多人帶來知識與共同的記憶，演算法就有越多材料，燒出更多樣的磚。拼合不同顏色的碎片、組成一幅完整圖像的過程，本身就帶有策展的意味。
+              <Fragment set:html={t('brand.origin.memory.p1.html')} />
             </p>
             <blockquote class="b-quote">
               <p>
-                它們分別代表了某一種記憶，當大家的記憶拼湊起來，就形成了我們的集體記憶的花磚牆。
+                {t('brand.origin.memory.quote')}
               </p>
-              <footer>吳哲宇，2026 年 12 月 4 日的訪談</footer>
+              <footer>{t('brand.origin.quote.source')}</footer>
             </blockquote>
           </div>
         </div>
@@ -984,9 +1058,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('mark')}</span>
           <div>
-            <h2>標誌</h2>
+            <h2>{t('brand.ch.mark')}</h2>
             <p class="b-ch-lede">
-              一片花磚：台灣本島在中央，四角各四分之一朵花。
+              {t('brand.mark.lede')}
             </p>
           </div>
         </header>
@@ -995,53 +1069,53 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
           <div class="b-band-art">
             <span
               class="b-tl-l"
-              set:html={rimg('hero-light', 'Taiwan.md 花磚標誌，斜看')}
+              set:html={rimg('hero-light', t('brand.mark.hero.light.alt'))}
             />
             <span
               class="b-tl-d"
-              set:html={rimg('hero-dark', 'Taiwan.md 花磚標誌，深色預設，斜看')}
+              set:html={rimg('hero-dark', t('brand.mark.hero.dark.alt'))}
             />
           </div>
           <figcaption class="b-plate-cap">
-            <span class="b-plate-no">圖版 2</span>
-            <span>標誌・淺色預設（深色模式下換深色預設）</span>
+            <span class="b-plate-no">{t('brand.plate', { n: 2 })}</span>
+            <span>{t('brand.mark.hero.caption')}</span>
           </figcaption>
         </figure>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>構造</h3>
-            <p>形式取自日治時期台灣民宅牆面上的彩色花磚。</p>
+            <h3>{t('brand.mark.structure.title')}</h3>
+            <p>{t('brand.mark.structure.desc')}</p>
           </div>
           <div class="b-blk-body b-split">
             <figure class="b-fig b-fig-tile">
               <span
                 class="b-tl-l"
-                set:html={rimg('mark-light', 'Taiwan.md 花磚標誌，淺色預設')}
+                set:html={rimg('mark-light', t('brand.mark.light.alt'))}
               />
               <span
                 class="b-tl-d"
-                set:html={rimg('mark-dark', 'Taiwan.md 花磚標誌，深色預設')}
+                set:html={rimg('mark-dark', t('brand.mark.dark.alt'))}
               />
             </figure>
             <dl class="b-spec">
-              <dt>形</dt>
+              <dt>{t('brand.mark.structure.shape.term')}</dt>
               <dd>
-                正方形。四角對稱，凸線圍出色塊；四片拼在一起，角上的花連成一朵。
+                {t('brand.mark.structure.shape.desc')}
               </dd>
-              <dt>島</dt>
+              <dt>{t('brand.mark.structure.island.term')}</dt>
               <dd>
-                台灣本島的輪廓，用冰裂紋切成小格，米白、奶油黃、玫瑰三色交錯。
+                {t('brand.mark.structure.island.desc')}
               </dd>
-              <dt>四角</dt>
-              <dd>每角四分之一朵玫瑰：兩階花瓣、花心、兩片葉。</dd>
-              <dt>凸線</dt>
-              <dd>每塊色面之間都是凸起的線，釉填在線圍起來的格子裡。</dd>
-              <dt>釉面</dt>
+              <dt>{t('brand.mark.structure.corners.term')}</dt>
+              <dd>{t('brand.mark.structure.corners.desc')}</dd>
+              <dt>{t('brand.mark.structure.lines.term')}</dt>
+              <dd>{t('brand.mark.structure.lines.desc')}</dd>
+              <dt>{t('brand.mark.structure.glaze.term')}</dt>
               <dd>
-                釉在凸線邊緣積厚，平面有輕微起伏，帶少量正常燒製的瑕疵。起伏與瑕疵由座標決定，同一片每次渲染都一樣。
+                {t('brand.mark.structure.glaze.desc')}
               </dd>
-              <dt>原始碼</dt>
+              <dt>{t('brand.mark.structure.source.term')}</dt>
               <dd>
                 <code>docs/brand/tile/</code>
               </dd>
@@ -1051,17 +1125,20 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>三種尺寸</h3>
-            <p>小到看不出釉面與四角的花，就換平塗版；16 px 另外凍結一版。</p>
+            <h3>{t('brand.mark.sizes.title')}</h3>
+            <p>{t('brand.mark.sizes.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-sizes b-sizes-tile">
               <figure>
                 <div
                   class="b-fig b-size"
-                  set:html={rimg('mark-light-256', '渲染版')}
+                  set:html={rimg(
+                    'mark-light-256',
+                    t('brand.mark.sizes.render.label'),
+                  )}
                 />
-                <figcaption><b>渲染版</b>64 px 以上，透明底 PNG</figcaption>
+                <figcaption><b>{renderCap.b}</b>{renderCap.t}</figcaption>
               </figure>
               <figure>
                 <div
@@ -1072,7 +1149,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   )}
                 />
                 <figcaption>
-                  <b>平塗</b>20–63 px：只留磚底與島，島放大、描一圈玫瑰色邊
+                  <b>{t('brand.mark.sizes.flat.label')}</b>{
+                    t('brand.mark.sizes.flat.text')
+                  }
                 </figcaption>
               </figure>
               <figure>
@@ -1084,7 +1163,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   )}
                 />
                 <figcaption>
-                  <b>16 px</b>19 px 以下：磚底與島，不描邊
+                  <b>16 px</b>{t('brand.mark.sizes.px16.text')}
                 </figcaption>
               </figure>
             </div>
@@ -1108,31 +1187,31 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   alt=""
                 />
               </span>
-              <span class="b-actual-note">實際大小 16 · 32 · 64 · 128</span>
+              <span class="b-actual-note">{t('brand.mark.sizes.actual')}</span>
             </div>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>色彩版本</h3>
-            <p>淺底用瓶綠的磚，深底把底和島對調。</p>
+            <h3>{t('brand.mark.versions.title')}</h3>
+            <p>{t('brand.mark.versions.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-monos b-monos-tile">
               <figure>
                 <div
                   style={`background:${LT.paper}`}
-                  set:html={rimg('mark-light-256', '淺色預設')}
+                  set:html={rimg('mark-light-256', t('brand.preset.light'))}
                 />
-                <figcaption>淺色預設・淺底</figcaption>
+                <figcaption>{t('brand.mark.versions.light')}</figcaption>
               </figure>
               <figure>
                 <div
                   style={`background:${DT.paper}`}
-                  set:html={rimg('mark-dark-256', '深色預設')}
+                  set:html={rimg('mark-dark-256', t('brand.preset.dark'))}
                 />
-                <figcaption>深色預設・深底</figcaption>
+                <figcaption>{t('brand.mark.versions.dark')}</figcaption>
               </figure>
               <figure>
                 <div
@@ -1142,7 +1221,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                     '',
                   )}
                 />
-                <figcaption>單色（向量，印刷與單色場合）</figcaption>
+                <figcaption>{t('brand.mark.versions.mono')}</figcaption>
               </figure>
             </div>
           </div>
@@ -1150,31 +1229,39 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>可變主視覺</h3>
+            <h3>{t('brand.mark.variable.title')}</h3>
             <p>
-              標誌是一套規則。網站與 App
-              固定用兩套預設；活動與簡報可以從同一套規則生出自己的磚。
+              {t('brand.mark.variable.desc')}
             </p>
           </div>
           <div class="b-blk-body">
             <figure class="b-fig b-render">
               <Fragment
-                set:html={rimg('grammar', '同一套規則生出的十二片花磚')}
+                set:html={rimg('grammar', t('brand.mark.variable.alt'))}
               />
             </figure>
             <dl class="b-spec b-spec-row">
-              <dt>固定</dt>
-              <dd>正方形、島在中央、四角各四分之一朵花、凸線</dd>
-              <dt>可換</dt>
+              <dt>{t('brand.mark.variable.fixed.term')}</dt>
+              <dd>{t('brand.mark.variable.fixed.desc')}</dd>
+              <dt>{t('brand.mark.variable.vary.term')}</dt>
               <dd>
-                釉 {T.grammar.glazes} 種 × 角花 {T.grammar.corners} 種（{
-                  T.grammar.cornerNames.join('、')
-                }）× 島的切法 {T.grammar.fills} 種（{
-                  T.grammar.fillNames.join('、')
-                }）× 有無葉，共 {T.grammar.combos} 種
+                {
+                  t('brand.mark.variable.vary.desc', {
+                    glazes: T.grammar.glazes,
+                    corners: T.grammar.corners,
+                    cornerNames: (T.grammar.cornerNames as string[])
+                      .map((n) => t.term('brand.data.corner.', n))
+                      .join(sep),
+                    fills: T.grammar.fills,
+                    fillNames: (T.grammar.fillNames as string[])
+                      .map((n) => t.term('brand.data.fill.', n))
+                      .join(sep),
+                    combos: T.grammar.combos,
+                  })
+                }
               </dd>
-              <dt>標誌</dt>
-              <dd>玫瑰角花、冰裂紋的島、有葉；釉用兩套預設</dd>
+              <dt>{t('brand.mark.variable.mark.term')}</dt>
+              <dd>{t('brand.mark.variable.mark.desc')}</dd>
             </dl>
           </div>
         </div>
@@ -1185,40 +1272,41 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('wordmark')}</span>
           <div>
-            <h2>標準字</h2>
-            <p class="b-ch-lede">九個字母用同一套字，.md 只換顏色。</p>
+            <h2>{t('brand.ch.wordmark')}</h2>
+            <p class="b-ch-lede">{t('brand.wordmark.lede')}</p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>字形</h3>
+            <h3>{t('brand.wordmark.glyphs.title')}</h3>
           </div>
           <div class="b-blk-body">
             <figure class="b-fig b-fig-pad b-word" set:html={wordGuideSvg} />
             <dl class="b-spec b-spec-row">
-              <dt>字體</dt>
-              <dd>Newsreader，光學尺寸 72，字重 500（OFL）</dd>
-              <dt>字距</dt>
+              <dt>{t('brand.wordmark.glyphs.font.term')}</dt>
+              <dd>{t('brand.wordmark.glyphs.font.desc')}</dd>
+              <dt>{t('brand.wordmark.glyphs.spacing.term')}</dt>
               <dd>
-                整字收 {Math.abs(WM.kern.track)}／1000 em，字偶照字體內建
+                {
+                  t('brand.wordmark.glyphs.spacing.desc', {
+                    n: Math.abs(WM.kern.track),
+                  })
+                }
               </dd>
-              <dt>交付</dt>
-              <dd>全部轉成向量外框，不需要對方裝字</dd>
+              <dt>{t('brand.wordmark.glyphs.delivery.term')}</dt>
+              <dd>{t('brand.wordmark.glyphs.delivery.desc')}</dd>
             </dl>
             <p class="b-p">
-              Newsreader 是 Production Type 為 Google Fonts
-              做的新聞閱讀襯線字，帶光學尺寸軸；標準字取最大的
-              72，筆畫對比比內文版本鮮明。用開源字，fork
-              的站才能合法重製自己的標準字。
+              {t('brand.wordmark.glyphs.note')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>組合比例</h3>
-            <p>以大寫高 X（T 的高度）為單位，放大縮小都不走樣。</p>
+            <h3>{t('brand.wordmark.ratio.title')}</h3>
+            <p>{t('brand.wordmark.ratio.desc')}</p>
           </div>
           <div class="b-blk-body b-split">
             <figure
@@ -1226,20 +1314,29 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               set:html={tileLockupSvg({ zh: true, guides: true })}
             />
             <dl class="b-spec">
-              <dt>標誌高</dt>
-              <dd>{TL.markToCap} X，垂直置中於大寫高</dd>
-              <dt>標誌到字</dt>
+              <dt>{t('brand.wordmark.ratio.markHeight.term')}</dt>
+              <dd>{markHeightDesc}</dd>
+              <dt>{t('brand.wordmark.ratio.gap.term')}</dt>
               <dd>{TL.gapToCap} X</dd>
-              <dt>淨空</dt>
-              <dd>四周 {TL.clearToCap} X，裡面不放任何東西</dd>
-              <dt>中文副標</dt>
+              <dt>{t('brand.wordmark.ratio.clear.term')}</dt>
+              <dd>{clearDesc}</dd>
+              <dt>{t('brand.wordmark.ratio.zh.term')}</dt>
               <dd>
-                思源黑體 TC 500，字級 {zhSizeX} X，字距 0.14 em，基線在 Taiwan 基線下
-                {zhBaseX} X，左緣對齊 T 的墨邊
+                {
+                  t('brand.wordmark.ratio.zh.desc', {
+                    size: zhSizeX,
+                    base: zhBaseX,
+                  })
+                }
               </dd>
-              <dt>最小</dt>
+              <dt>{t('brand.wordmark.ratio.min.term')}</dt>
               <dd>
-                組合大寫高 {TL.minCapPx} px（整組約 {lockupMinPx} px 高）；更小只用標誌
+                {
+                  t('brand.wordmark.ratio.min.desc', {
+                    cap: TL.minCapPx,
+                    px: lockupMinPx,
+                  })
+                }
               </dd>
             </dl>
           </div>
@@ -1247,8 +1344,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>組合</h3>
-            <p>中文副標用在讀者可能不認識 Taiwan.md 的場合。</p>
+            <h3>{t('brand.wordmark.lockups.title')}</h3>
+            <p>{t('brand.wordmark.lockups.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-lockups">
@@ -1302,16 +1399,16 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('color')}</span>
           <div>
-            <h2>色彩</h2>
+            <h2>{t('brand.ch.color')}</h2>
             <p class="b-ch-lede">
-              介面用墨與紙，臺灣青只當重點；花磚另有一組釉色。
+              {t('brand.color.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>主色</h3>
+            <h3>{t('brand.color.primary.title')}</h3>
           </div>
           <div class="b-blk-body">
             <div class="b-primaries">
@@ -1335,7 +1432,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                       <dd>{hexRgb(LT[c.key]).join(' ')}</dd>
                       <dt>OKLCH</dt>
                       <dd>{oklch(LT[c.key])}</dd>
-                      <dt>深色</dt>
+                      <dt>{t('brand.color.darkValue')}</dt>
                       <dd>{DT[c.key]}</dd>
                       {c.pms && (
                         <>
@@ -1354,15 +1451,17 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>釉色</h3>
+            <h3>{t('brand.color.glaze.title')}</h3>
             <p>
-              只用在花磚上。淺底用淺色預設，深底用深色預設；介面的文字、按鈕、連結不用釉色。
+              {t('brand.color.glaze.desc')}
             </p>
           </div>
           <div class="b-blk-body">
             <p class="b-p">
-              釉色取自臺灣青與九重葛的深淺，加上米白與奶油黃；彩度比介面色票低，讓它像燒過的釉。每個顏色的用途寫在
-              <code>taiwanmd-tile-tokens.json</code>。
+              {t('brand.color.glaze.note')}
+              <code>taiwanmd-tile-tokens.json</code>{
+                t('brand.color.glaze.noteEnd')
+              }
             </p>
           </div>
         </div>
@@ -1378,13 +1477,13 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   class="b-glaze-art"
                   set:html={rimg(
                     pi ? 'mark-dark-512' : 'mark-light-512',
-                    p.name,
+                    presetName(p, pi),
                   )}
                 />
                 <div class="b-glaze-info">
                   <p class="b-glaze-title">
-                    <b>{p.name}</b>
-                    <code>磚底對頁面底 {p.groundContrast}:1</code>
+                    <b>{presetName(p, pi)}</b>
+                    <code>{groundContrast(p.groundContrast)}</code>
                   </p>
                   <div class="b-glaze-roles">
                     {p.roles.map((r: any) => (
@@ -1393,7 +1492,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                           class="b-glaze-chip"
                           style={`background:${r.hex}`}
                         />
-                        <span class="b-glaze-name">{r.name}</span>
+                        <span class="b-glaze-name">{roleName(r)}</span>
                         <code>{r.hex}</code>
                         <code class="b-glaze-ok">{r.oklch}</code>
                       </div>
@@ -1407,10 +1506,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>面積</h3>
+            <h3>{t('brand.color.area.title')}</h3>
             <p>
-              綠會被讀成政黨色，原因在面積。介面上臺灣青不超過版面的
-              10%；花磚當一張圖用，釉色不拿來鋪介面的底。
+              {t('brand.color.area.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1424,17 +1522,15 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               }
             </div>
             <p class="b-p">
-              臺灣青是文化部「臺灣三顏色」裡的 Formosan Green（Pantone 3295
-              C），2007 年由國家文化總會發表，也是 Taiwan.md 一直在用的 .md
-              顏色。九重葛取同一組三色裡臺灣紅那一系的洋紅，是常見政黨用色裡沒有人用的色相。
+              {t('brand.color.area.note')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>輔助色</h3>
-            <p>狀態色一定配圖示與文字，不單靠顏色。</p>
+            <h3>{t('brand.color.secondary.title')}</h3>
+            <p>{t('brand.color.secondary.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-secondaries">
@@ -1457,10 +1553,10 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>對比</h3>
+            <h3>{t('brand.color.contrast.title')}</h3>
             <p>
-              門檻是 WCAG 正文 4.5:1。完整驗證跑
-              <code>tokens-audit.mjs</code>，兩個模式全部通過。
+              {t('brand.color.contrast.desc')}
+              <code>tokens-audit.mjs</code>{t('brand.color.contrast.descEnd')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1495,9 +1591,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>資料用色</h3>
+            <h3>{t('brand.color.data.title')}</h3>
             <p>
-              類別色固定順序、不循環。散佈圖與地圖一律加直接標籤，藍鵲藍與苦楝紫在紅綠色盲下分不清。
+              {t('brand.color.data.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1516,7 +1612,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               }
             </div>
             <div class="b-seq-wrap">
-              <span class="b-label">序列 5 階</span>
+              <span class="b-label">{t('brand.color.data.sequential')}</span>
               <div class="b-seq">
                 {seqLight.map((c) => <span style={`background:${c}`} />)}
               </div>
@@ -1533,22 +1629,22 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('type')}</span>
           <div>
-            <h2>字體</h2>
+            <h2>{t('brand.ch.type')}</h2>
             <p class="b-ch-lede">
-              基本字體全部開源；taiwan.md 網站上另用 justfont 贊助的字。
+              {t('brand.type.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>基本字體</h3>
-            <p>SIL 開源授權，fork 的站零設定就有。中文依教育部標準字形。</p>
+            <h3>{t('brand.type.base.title')}</h3>
+            <p>{t('brand.type.base.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>拉丁標題、標準字</span>
+                <span>{t('brand.type.base.latin')}</span>
                 <span>Newsreader · 400–600</span>
               </p>
               <p class="b-specimen-sample b-serif-lat">
@@ -1557,15 +1653,15 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>中文標題</span>
-                <span>Noto Serif TC／思源宋體 · 600–900</span>
+                <span>{t('brand.type.base.zhTitle')}</span>
+                <span>{t('brand.type.base.zhTitle.font')}</span>
               </p>
               <p class="b-specimen-sample b-serif-zh">策展島嶼的深度敘事</p>
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>介面、內文、中文副標</span>
-                <span>Noto Sans TC／思源黑體 · 400–700</span>
+                <span>{t('brand.type.base.sans')}</span>
+                <span>{t('brand.type.base.sans.font')}</span>
               </p>
               <p class="b-specimen-sample b-sans">
                 一九八八年，攝影師扛著機器走進雲林的鹽田。
@@ -1573,7 +1669,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>數字、腳註、程式碼</span>
+                <span>{t('brand.type.base.mono')}</span>
                 <span>IBM Plex Mono · 400–500</span>
               </p>
               <p class="b-specimen-sample b-mono-sample">
@@ -1585,15 +1681,14 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>網站用字</h3>
+            <h3>{t('brand.type.web.title')}</h3>
             <p>
-              justfont 是 Taiwan.md 的字體贊助商，網頁授權只在 taiwan.md
-              網域。每一支都有基本字體備援。
+              {t('brand.type.web.desc')}
             </p>
           </div>
           <div class="b-blk-body b-jf">
             <div>
-              <p class="b-label">內文 · 金萱那提</p>
+              <p class="b-label">{t('brand.type.web.body')}</p>
               <p
                 style="font-family:'jf-jinxuanlatte','Noto Sans TC';font-size:1.35rem"
               >
@@ -1601,7 +1696,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               </p>
             </div>
             <div>
-              <p class="b-label">小標 · 蘭陽黑體</p>
+              <p class="b-label">{t('brand.type.web.subhead')}</p>
               <p
                 style="font-family:'jf-lanyanghei','Noto Sans TC';font-size:1.6rem"
               >
@@ -1609,7 +1704,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               </p>
             </div>
             <div>
-              <p class="b-label">引言 · 蘭陽明體</p>
+              <p class="b-label">{t('brand.type.web.quote')}</p>
               <p
                 style="font-family:'jf-lanyangming','Noto Serif TC';font-size:1.6rem"
               >
@@ -1617,7 +1712,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               </p>
             </div>
             <div>
-              <p class="b-label">文章大標 · 日星宋體貳號</p>
+              <p class="b-label">{t('brand.type.web.headline')}</p>
               <p
                 style="font-family:'rixingsong-semibold','Noto Serif TC';font-size:1.6rem"
               >
@@ -1633,32 +1728,32 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('icons')}</span>
           <div>
-            <h2>圖示</h2>
+            <h2>{t('brand.ch.icons')}</h2>
             <p class="b-ch-lede">
-              {iconCount} 支行線圖示：線寬 1.75、平頭、尖角，有面積的地方畫行線不填滿。
+              {t('brand.icons.lede', { n: iconCount })}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>文法</h3>
+            <h3>{t('brand.icons.grammar.title')}</h3>
           </div>
           <div class="b-blk-body b-split">
             <figure class="b-fig b-fig-pad b-gridfig" set:html={gridDemoSvg} />
             <dl class="b-spec">
-              <dt>格線</dt>
-              <dd>24 格，圖形留在中間 20 格；座標用整數與 .5。</dd>
-              <dt>行線</dt>
-              <dd>最多兩條，行距至少 4 格；平行筆畫至少隔 3 格。</dd>
-              <dt>台灣</dt>
-              <dd>island 由海岸線算出，跟標誌同一套程式。</dd>
-              <dt>顏色</dt>
-              <dd>一律 currentColor，跟著文字走。</dd>
-              <dt>無障礙</dt>
-              <dd>裝飾用加 aria-hidden；只有圖示的按鈕才加 aria-label。</dd>
-              <dt>名字</dt>
-              <dd>英文小寫一個字，上線後不改名。</dd>
+              <dt>{t('brand.icons.grammar.grid.term')}</dt>
+              <dd>{t('brand.icons.grammar.grid.desc')}</dd>
+              <dt>{t('brand.icons.grammar.rows.term')}</dt>
+              <dd>{t('brand.icons.grammar.rows.desc')}</dd>
+              <dt>{t('brand.icons.grammar.taiwan.term')}</dt>
+              <dd>{t('brand.icons.grammar.taiwan.desc')}</dd>
+              <dt>{t('brand.icons.grammar.color.term')}</dt>
+              <dd>{t('brand.icons.grammar.color.desc')}</dd>
+              <dt>{t('brand.icons.grammar.a11y.term')}</dt>
+              <dd>{t('brand.icons.grammar.a11y.desc')}</dd>
+              <dt>{t('brand.icons.grammar.names.term')}</dt>
+              <dd>{t('brand.icons.grammar.names.desc')}</dd>
             </dl>
           </div>
         </div>
@@ -1668,14 +1763,14 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <div class="b-blk">
               <div class="b-blk-label">
                 <h3>{groupMeta[key]}</h3>
-                <p>{Object.keys(set).length} 支</p>
+                <p>{groupCount(set)}</p>
               </div>
               <div class="b-blk-body">
                 <div class="b-icons">
                   {Object.entries(set).map(([name, label]) => (
                     <div class="b-icon" title={name}>
                       <span set:html={iconSvgInline(name, 28)} />
-                      <span class="b-icon-zh">{label}</span>
+                      <span class="b-icon-zh">{iconLabel(name, label)}</span>
                       <code>{name}</code>
                     </div>
                   ))}
@@ -1687,9 +1782,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>尺寸</h3>
+            <h3>{t('brand.icons.sizes.title')}</h3>
             <p>
-              站上的 emoji 在建站時換成圖示，共 {emojiCount} 個對照；讀者留言與國旗保留原樣。
+              {t('brand.icons.sizes.desc', { n: emojiCount })}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1724,18 +1819,18 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('graphics')}</span>
           <div>
-            <h2>圖形元素</h2>
+            <h2>{t('brand.ch.graphics')}</h2>
             <p class="b-ch-lede">
-              花磚一片片拼成牆；本島的地形行與文章的基因條是另外兩種圖形。
+              {t('brand.graphics.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>花磚牆</h3>
+            <h3>{t('brand.graphics.wall.title')}</h3>
             <p>
-              四片磚的角在交會處合成一朵花。標誌磚混在牆裡，跟其他磚用同一套規則。
+              {t('brand.graphics.wall.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1743,94 +1838,105 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               <Fragment
                 set:html={rimg(
                   'wall-2400',
-                  `花磚牆 ${T.wall.cols} × ${T.wall.rows}`,
+                  t('brand.graphics.wall.alt', {
+                    cols: T.wall.cols,
+                    rows: T.wall.rows,
+                  }),
                 )}
               />
             </figure>
             <dl class="b-spec b-spec-row">
-              <dt>規格</dt>
+              <dt>{t('brand.graphics.wall.spec.term')}</dt>
               <dd>
-                {T.wall.cols} × {T.wall.rows}，{T.wall.tiles} 片，{T.wall.kinds} 種花樣
+                {
+                  t('brand.graphics.wall.spec.desc', {
+                    cols: T.wall.cols,
+                    rows: T.wall.rows,
+                    tiles: T.wall.tiles,
+                    kinds: T.wall.kinds,
+                  })
+                }
               </dd>
-              <dt>用在</dt>
-              <dd>首頁與分類的大面、簡報封面、活動背板</dd>
-              <dt>不用在</dt>
-              <dd>文章內文；也不縮到看不出一片一片的磚</dd>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.graphics.wall.useIn')}</dd>
+              <dt>{t('brand.spec.notIn')}</dt>
+              <dd>{t('brand.graphics.wall.notIn')}</dd>
             </dl>
           </div>
         </div>
 
         <figure class="b-plate b-plate-crop is-close">
-          <div set:html={rimg('wall-close', '花磚牆近看')} />
+          <div set:html={rimg('wall-close', t('brand.graphics.close.alt'))} />
           <figcaption class="b-plate-cap">
-            <span class="b-plate-no">圖版 3</span>
-            <span>花磚牆近看：四片磚的角在交會處合成一朵花</span>
+            <span class="b-plate-no">{t('brand.plate', { n: 3 })}</span>
+            <span>{t('brand.graphics.close.caption')}</span>
           </figcaption>
         </figure>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>同模換釉</h3>
-            <p>同一個模子換釉，就是另一片磚。</p>
+            <h3>{t('brand.graphics.mold.title')}</h3>
+            <p>{t('brand.graphics.mold.desc')}</p>
           </div>
           <div class="b-blk-body">
             <figure class="b-fig b-render">
-              <Fragment set:html={rimg('mold', '同一個模子換八種釉')} />
-              <figcaption>{T.mold.join('、')}</figcaption>
+              <Fragment set:html={rimg('mold', t('brand.graphics.mold.alt'))} />
+              <figcaption>{moldCap}</figcaption>
             </figure>
           </div>
         </div>
 
         <figure class="b-plate b-plate-crop is-macro">
-          <div set:html={rimg('macro', '花磚近看的釉面')} />
+          <div set:html={rimg('macro', t('brand.graphics.macro.alt'))} />
           <figcaption class="b-plate-cap">
-            <span class="b-plate-no">圖版 4</span>
-            <span>燒成：釉在凸線邊緣積厚，平面有起伏，帶少量正常燒製的瑕疵</span
-            >
+            <span class="b-plate-no">{t('brand.plate', { n: 4 })}</span>
+            <span>{t('brand.graphics.macro.caption')}</span>
           </figcaption>
         </figure>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>地形行</h3>
+            <h3>{t('brand.graphics.ridge.title')}</h3>
             <p>
-              台灣本島切成 {I.spec.lines} 行，依真實高程抬起；北迴歸線那一行用臺灣青。
+              {t('brand.graphics.ridge.desc', { n: I.spec.lines })}
             </p>
             <p>
-              v2 的標誌「行島」就是平放的這一張。v3
-              起標誌一律用花磚，行島只當圖形用。
+              {t('brand.graphics.ridge.history')}
             </p>
           </div>
           <div class="b-blk-body">
             <div class="b-states">
               <figure>
                 <div class="b-fig b-state" set:html={markSvg(I.master)} />
-                <figcaption><b>平放</b>行島，{I.spec.lines} 行</figcaption>
+                <figcaption><b>{caps.flat.b}</b>{caps.flat.t}</figcaption>
               </figure>
               <figure>
                 <div class="b-fig b-state" set:html={ridgeSvg({ sw: 6 })} />
                 <figcaption>
-                  <b>抬起</b>地形行，{I.ridge.length} 行，每一點的高度取自真實高程
+                  <b>{t('brand.graphics.ridge.raised.label')}</b>{
+                    t('brand.graphics.ridge.raised.text', {
+                      n: I.ridge.length,
+                    })
+                  }
                 </figcaption>
               </figure>
             </div>
             <dl class="b-spec b-spec-row">
-              <dt>用在</dt>
-              <dd>資料頁、地圖頁、需要講台灣地形的地方</dd>
-              <dt>不用在</dt>
-              <dd>文章內文；也不當底紋鋪滿整面</dd>
-              <dt>抬升</dt>
-              <dd>最高點不超過版面高度的 15%</dd>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.graphics.ridge.useIn')}</dd>
+              <dt>{t('brand.spec.notIn')}</dt>
+              <dd>{t('brand.graphics.ridge.notIn')}</dd>
+              <dt>{t('brand.graphics.ridge.lift.term')}</dt>
+              <dd>{t('brand.graphics.ridge.lift.desc')}</dd>
             </dl>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>基因條</h3>
+            <h3>{t('brand.graphics.genes.title')}</h3>
             <p>
-              文章卡的封面圖取一列像素拉成色帶，顏色全部來自文章自己。概念來自
-              CHEYUWU 2023 規範手冊的基因條。
+              {t('brand.graphics.genes.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1855,25 +1961,26 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('categories')}</span>
           <div>
-            <h2>主題磚</h2>
+            <h2>{t('brand.ch.categories')}</h2>
             <p class="b-ch-lede">
-              十三大主題各燒一片磚。磚心畫那一類的母題，四角與四邊跟牆上的磚同一套，十三片拼在一起，角花照樣開成整朵。
+              {t('brand.categories.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>十三片</h3>
+            <h3>{t('brand.categories.set.title')}</h3>
             <p>
               {
                 CATS.some((c) => c.round < 2)
-                  ? `${CATS.filter((c) => c.round > 1)
-                      .map((c) => c.name)
-                      .join(
-                        '、',
-                      )}已經照實物花磚的畫法重畫；標「第一輪」的 ${CATS.filter((c) => c.round < 2).length} 片會照同一套畫法重畫。`
-                  : '十三片都照實物花磚的畫法畫：主體畫大、彼此疊在一起，每一塊顏色都被凸線圍起來。'
+                  ? t('brand.categories.set.redrawn', {
+                      names: CATS.filter((c) => c.round > 1)
+                        .map(catName)
+                        .join(sep),
+                      n: CATS.filter((c) => c.round < 2).length,
+                    })
+                  : t('brand.categories.set.all')
               }
             </p>
           </div>
@@ -1888,11 +1995,18 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                         <span class="b-cat-no">
                           {String(i + 1).padStart(2, '0')}
                         </span>
-                        <span class="b-cat-name">{c.name}</span>
+                        <span class="b-cat-name">{catName(c)}</span>
                         <span class="b-cat-meta">
-                          {c.motif}・{c.glaze}
+                          {t('brand.categories.tile.meta', {
+                            motif: catMotif(c),
+                            glaze: glazeName(c.glaze),
+                          })}
                         </span>
-                        {c.round < 2 && <span class="b-cat-tag">第一輪</span>}
+                        {c.round < 2 && (
+                          <span class="b-cat-tag">
+                            {t('brand.categories.firstRound')}
+                          </span>
+                        )}
                       </figcaption>
                     </figure>
                   </li>
@@ -1904,43 +2018,42 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>畫法</h3>
-            <p>照日治時期台灣市場的花磚畫，先看實物再動筆。</p>
+            <h3>{t('brand.categories.method.title')}</h3>
+            <p>{t('brand.categories.method.desc')}</p>
           </div>
           <div class="b-blk-body">
             <ol class="b-rules">
               <li>
-                先找實物：真的花磚畫過的題材，照它的構圖與筆法；實物沒有的題材（例如科技、政治），題材沿用第一輪，畫法照同一套。
+                {t('brand.categories.method.rule.1')}
               </li>
-              <li>主體畫大、彼此疊在一起，不各自浮在底上。</li>
+              <li>{t('brand.categories.method.rule.2')}</li>
               <li>
-                形體裡有漸層與紋理：桃子從胭脂暈到淡綠，鳳梨每一格一筆亮釉。
+                {t('brand.categories.method.rule.3')}
               </li>
-              <li>葉子一半深一半淺，中間一道葉脈分開。</li>
+              <li>{t('brand.categories.method.rule.4')}</li>
               <li>
-                每一塊顏色都被凸線圍起來。凸線只有兩種粗細：外輪廓跟角花一樣粗，裡面的分界細一階；前面的東西蓋住後面的凸線。
+                {t('brand.categories.method.rule.5')}
               </li>
               <li>
-                細節用色塊，不用細線：花瓣上的紋、顏料、珠子、繩結都是一塊一塊的釉。
+                {t('brand.categories.method.rule.6')}
               </li>
             </ol>
             <dl class="b-spec b-spec-row">
-              <dt>磚心</dt>
+              <dt>{t('brand.categories.method.center.term')}</dt>
               <dd>
-                一片一個主題。母題畫在十字形的範圍裡（四角留給角花，四邊中點留給花苞），重心在磚心上下左右
-                2% 以內
+                {t('brand.categories.method.center.desc')}
               </dd>
-              <dt>釉色</dt>
+              <dt>{t('brand.categories.method.glaze.term')}</dt>
               <dd>
-                暫用六個釉：地理與自然用相思，歷史與政治用紅磚，社會與人物用藍鵲，美食與生活用奶油黃，藝術、音樂、文化用九重葛，經濟與科技用苦楝。分法還沒定
+                {t('brand.categories.method.glaze.desc')}
               </dd>
-              <dt>用在</dt>
-              <dd>首頁的十三大主題（版面還在試）</dd>
-              <dt>細則</dt>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.categories.method.useIn')}</dd>
+              <dt>{t('brand.categories.method.details.term')}</dt>
               <dd>
                 <a href={`${REPO}/blob/main/docs/brand/tile/DRAWING.md`}
                   >DRAWING.md</a
-                >：繪製原則與經驗，含重心檢查工具
+                >{t('brand.categories.method.details.desc')}
               </dd>
             </dl>
           </div>
@@ -1952,61 +2065,69 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('layout')}</span>
           <div>
-            <h2>版面與語氣</h2>
-            <p class="b-ch-lede">直角、細線、留白；說話像在跟朋友介紹台灣。</p>
+            <h2>{t('brand.ch.layout')}</h2>
+            <p class="b-ch-lede">{t('brand.layout.lede')}</p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>版心</h3>
-            <p>數值在 <code>src/styles/tokens.css</code>。</p>
+            <h3>{t('brand.layout.measure.title')}</h3>
+            <p>{measure.a} <code>src/styles/tokens.css</code>{measure.z}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-widths">
               <div style="width:57.7%">
-                <code>prose 900</code><span>首頁、關於、日記</span>
+                <code>prose 900</code><span
+                  >{t('brand.layout.measure.prose')}</span
+                >
               </div>
               <div style="width:92.3%">
-                <code>article 1440</code><span>文章雙欄</span>
+                <code>article 1440</code><span
+                  >{t('brand.layout.measure.article')}</span
+                >
               </div>
               <div style="width:100%">
-                <code>wide 1560</code><span>列表、資料、時間軸</span>
+                <code>wide 1560</code><span
+                  >{t('brand.layout.measure.wide')}</span
+                >
               </div>
             </div>
             <dl class="b-spec b-spec-row">
-              <dt>間距</dt>
-              <dd>1.5 / 2 / 2.5 / 3 / 4 rem 五階</dd>
-              <dt>圓角</dt>
-              <dd>標誌與行直角；卡片 8 px；標籤 16 px；照片不加</dd>
-              <dt>陰影</dt>
-              <dd>只給浮在內容上的選單與彈出；卡片用 1 px 線</dd>
+              <dt>{t('brand.layout.spacing.term')}</dt>
+              <dd>{t('brand.layout.spacing.desc')}</dd>
+              <dt>{t('brand.layout.radius.term')}</dt>
+              <dd>{t('brand.layout.radius.desc')}</dd>
+              <dt>{t('brand.layout.shadow.term')}</dt>
+              <dd>{t('brand.layout.shadow.desc')}</dd>
             </dl>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>語氣</h3>
-            <p>可以有立場，但要有證據。書寫節制寫在 MANIFESTO §11。</p>
+            <h3>{t('brand.layout.voice.title')}</h3>
+            <p>{t('brand.layout.voice.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-voice">
               <div>
-                <span class="b-label is-yes">這樣說</span>
-                <p>一九八八年，攝影師扛著機器走進雲林的鹽田。</p>
+                <span class="b-label is-yes">{t('brand.layout.voice.yes')}</span
+                >
+                <p>{t('brand.layout.voice.yes.1')}</p>
               </div>
               <div>
-                <span class="b-label is-no">不這樣說</span>
-                <p>歡迎來到美麗的寶島台灣，讓我們一起探索⋯⋯</p>
+                <span class="b-label is-no">{t('brand.layout.voice.no')}</span>
+                <p>{t('brand.layout.voice.no.1')}</p>
               </div>
               <div>
-                <span class="b-label is-yes">這樣說</span>
-                <p>黃魚鴞一對要六公里的溪流才養得活。</p>
+                <span class="b-label is-yes">{t('brand.layout.voice.yes')}</span
+                >
+                <p>{t('brand.layout.voice.yes.2')}</p>
               </div>
               <div>
-                <span class="b-label is-no">不這樣說</span>
-                <p>為打造更美好的知識生態，持續精進中。</p>
+                <span class="b-label is-no">{t('brand.layout.voice.no')}</span>
+                <p>{t('brand.layout.voice.no.2')}</p>
               </div>
             </div>
           </div>
@@ -2018,20 +2139,18 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('apps')}</span>
           <div>
-            <h2>應用</h2>
+            <h2>{t('brand.ch.apps')}</h2>
             <p class="b-ch-lede">
-              磚小於 64 px
-              用平塗版；大面交給花磚牆；標誌與文字一律放在素色底上。
+              {t('brand.apps.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk is-wide">
           <div class="b-blk-label">
-            <h3>網站</h3>
+            <h3>{t('brand.apps.web.title')}</h3>
             <p>
-              頁首的磚只有 22
-              px，用平塗版。首頁的大面交給花磚牆，標題放在牆下的紙上，不壓在牆上。
+              {t('brand.apps.web.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -2068,8 +2187,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 </div>
               </div>
               <figcaption>
-                <b>首頁</b
-                >花磚牆滿版，高度約首屏的三分之一；標題與按鈕在牆下的紙上
+                <b>{t('brand.apps.web.home.label')}</b>{
+                  t('brand.apps.web.home.text')
+                }
               </figcaption>
             </figure>
 
@@ -2109,8 +2229,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 </div>
               </div>
               <figcaption>
-                <b>頁首・實際大小</b>組合大寫高 13 px，磚 22 px
-                用平塗版；深色模式換深色平塗
+                <b>{t('brand.apps.web.header.label')}</b>{
+                  t('brand.apps.web.header.text')
+                }
               </figcaption>
             </figure>
 
@@ -2129,7 +2250,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 <span class="b-app-card-meta">[^24] · 13 語</span>
               </div>
               <figcaption>
-                <b>文章卡</b>封面圖與基因條，不放花磚：文章自己的顏色優先
+                <b>{t('brand.apps.web.card.label')}</b>{
+                  t('brand.apps.web.card.text')
+                }
               </figcaption>
             </figure>
           </div>
@@ -2137,10 +2260,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk is-wide">
           <div class="b-blk-label">
-            <h3>分享</h3>
+            <h3>{t('brand.apps.share.title')}</h3>
             <p>
-              分享圖要讓磚大到看得出花：組合大寫高至少 38 px，磚 64 px
-              以上，用渲染版。
+              {t('brand.apps.share.desc')}
             </p>
           </div>
           <div class="b-blk-body b-share">
@@ -2162,7 +2284,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 </div>
                 <div class="b-wall b-og-wall" set:html={wallImg('')} />
               </div>
-              <figcaption><b>OG 分享圖</b>1200 × 630，牆從右側出血</figcaption>
+              <figcaption><b>{caps.og.b}</b>{caps.og.t}</figcaption>
             </figure>
             <figure class="b-mock">
               <div class="b-spore">
@@ -2180,7 +2302,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 </div>
               </div>
               <figcaption>
-                <b>孢子方圖</b>1080 × 1080，牆在上、字在下
+                <b>{t('brand.apps.share.spore.label')}</b>{
+                  t('brand.apps.share.spore.text')
+                }
               </figcaption>
             </figure>
           </div>
@@ -2188,8 +2312,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk is-wide">
           <div class="b-blk-label">
-            <h3>App 與分頁</h3>
-            <p>App 圖示整片就是磚，不另加底色；瀏覽器分頁用 16 px 凍結版。</p>
+            <h3>{t('brand.apps.devices.title')}</h3>
+            <p>{t('brand.apps.devices.desc')}</p>
           </div>
           <div class="b-blk-body b-devices">
             <figure class="b-mock">
@@ -2201,7 +2325,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                       src={rs('mark-light-256').src}
                       srcset={srcset2x('mark-light-256')}
                       srcset={srcset2x('mark-light-256')}
-                      alt="App 圖示・淺"
+                      alt={t('brand.apps.devices.appLight.alt')}
                       width="128"
                       height="128"
                     />
@@ -2210,7 +2334,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   {Array.from({ length: 8 }, () => <i />)}
                 </div>
               </div>
-              <figcaption><b>主畫面・淺</b></figcaption>
+              <figcaption><b>{caps.home}</b></figcaption>
             </figure>
             <figure class="b-mock">
               <div class="b-phone is-dark">
@@ -2221,7 +2345,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                       src={rs('mark-dark-256').src}
                       srcset={srcset2x('mark-dark-256')}
                       srcset={srcset2x('mark-dark-256')}
-                      alt="App 圖示・深"
+                      alt={t('brand.apps.devices.appDark.alt')}
                       width="128"
                       height="128"
                     />
@@ -2230,7 +2354,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   {Array.from({ length: 8 }, () => <i />)}
                 </div>
               </div>
-              <figcaption><b>主畫面・深</b></figcaption>
+              <figcaption><b>{t('brand.apps.devices.homeDark')}</b></figcaption>
             </figure>
             <figure class="b-mock b-tabs-fig">
               <div class="b-tabs">
@@ -2287,8 +2411,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 </div>
               </div>
               <figcaption>
-                <b>分頁與圖示階梯・實際大小</b>192 · 128 · 64 渲染版，32
-                平塗，16 凍結
+                <b>{t('brand.apps.devices.tabs.label')}</b>{
+                  t('brand.apps.devices.tabs.text')
+                }
               </figcaption>
             </figure>
           </div>
@@ -2296,9 +2421,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk is-wide">
           <div class="b-blk-label">
-            <h3>簡報與印刷</h3>
+            <h3>{t('brand.apps.print.title')}</h3>
             <p>
-              簡報封面用牆當底，內容放在紙卡上；貼紙沿磚的外緣切，留一圈白邊。
+              {t('brand.apps.print.desc')}
             </p>
           </div>
           <div class="b-blk-body b-print">
@@ -2318,20 +2443,26 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   <span class="b-slide-sub">Taiwan.md 識別 v3</span>
                 </div>
               </div>
-              <figcaption><b>簡報封面</b>16:9</figcaption>
+              <figcaption><b>{caps.slide}</b>16:9</figcaption>
             </figure>
             <figure class="b-mock">
               <div class="b-sticker-desk">
                 <span
                   class="b-sticker"
-                  set:html={rimg('mark-light-512', '貼紙・淺')}
+                  set:html={rimg(
+                    'mark-light-512',
+                    t('brand.apps.print.stickerLight.alt'),
+                  )}
                 />
                 <span
                   class="b-sticker is-b"
-                  set:html={rimg('mark-dark-512', '貼紙・深')}
+                  set:html={rimg(
+                    'mark-dark-512',
+                    t('brand.apps.print.stickerDark.alt'),
+                  )}
                 />
               </div>
-              <figcaption><b>貼紙</b>沿磚外緣模切，白邊 3 mm</figcaption>
+              <figcaption><b>{caps.sticker.b}</b>{caps.sticker.t}</figcaption>
             </figure>
           </div>
         </div>
@@ -2342,59 +2473,60 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('use')}</span>
           <div>
-            <h2>使用規範</h2>
+            <h2>{t('brand.ch.use')}</h2>
             <p class="b-ch-lede">
-              內容 CC BY-SA 4.0、程式碼 MIT，識別素材一樣開放；Taiwan.md
-              這個名字要先問。
+              {t('brand.use.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>誰可以怎麼用</h3>
+            <h3>{t('brand.use.rights.title')}</h3>
           </div>
           <div class="b-blk-body b-rights">
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('check', 18)} /> 不用問
+                <span set:html={iconSvgInline('check', 18)} />
+                {t('brand.use.free.title')}
               </p>
               <ul>
-                <li>報導、評論、教學、研究裡提到 Taiwan.md</li>
-                <li>連到 taiwan.md 的按鈕、徽章、簡報頁</li>
-                <li>原樣使用下載區的檔案</li>
-                <li>行線圖示（MIT）</li>
+                <li>{t('brand.use.free.1')}</li>
+                <li>{t('brand.use.free.2')}</li>
+                <li>{t('brand.use.free.3')}</li>
+                <li>{t('brand.use.free.4')}</li>
               </ul>
             </div>
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('pen', 18)} /> 註明出處
+                <span set:html={iconSvgInline('pen', 18)} />
+                {t('brand.use.credit.title')}
               </p>
               <ul>
-                <li>Fork 的站沿用版型、圖示、地形行的產生方式</li>
-                <li>頁尾或 README 寫「Built on Taiwan.md」並連回來</li>
+                <li>{t('brand.use.credit.1')}</li>
+                <li>{t('brand.use.credit.2')}</li>
               </ul>
             </div>
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('ban', 18)} /> 要先問
+                <span set:html={iconSvgInline('ban', 18)} />
+                {t('brand.use.ask.title')}
               </p>
               <ul>
-                <li>暗示官方、背書或合作</li>
-                <li>商品、募款、選舉或政治宣傳</li>
-                <li>修改後仍叫 Taiwan.md</li>
+                <li>{t('brand.use.ask.1')}</li>
+                <li>{t('brand.use.ask.2')}</li>
+                <li>{t('brand.use.ask.3')}</li>
                 <li>
-                  在 Taiwan.md 以外使用花磚產生器或花磚圖，包括 fork
-                  出去的站與商業產品
+                  {t('brand.use.ask.4')}
                 </li>
               </ul>
               <p class="b-small">
-                花磚產生器與花磚圖：先到
+                {t('brand.use.ask.tile.before')}
                 <a href="https://cheyuwu.com" rel="noopener">cheyuwu.com</a>
-                聯繫作者吳哲宇（授權見 docs/brand/tile/NOTICE.md）。
+                {t('brand.use.ask.tile.after')}
               </p>
               <p class="b-small">
-                Taiwan.md 名稱與其他品牌使用：
+                {t('brand.use.ask.name')}
                 <a href="mailto:taiwanmd@monoame.com">taiwanmd@monoame.com</a>
               </p>
             </div>
@@ -2403,17 +2535,18 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>分支品牌列</h3>
+            <h3>{t('brand.use.forkbar.title')}</h3>
             <p>
-              給 fork
-              的站放在最上方或頁尾。想用花磚產生器做自己的標誌，先徵得作者吳哲宇同意（cheyuwu.com）。
+              {t('brand.use.forkbar.desc')}
             </p>
           </div>
           <div class="b-blk-body">
             <div class="b-forkbar">
               <span class="b-forkbar-mark" set:html={T.vector.flat32} />
               <span>
-                Japan.md 是基於 <a href="https://taiwan.md">Taiwan.md</a> 的開源知識庫架構
+                {t('brand.use.forkbar.before')}
+                <a href="https://taiwan.md">Taiwan.md</a>
+                {t('brand.use.forkbar.after')}
               </span>
             </div>
           </div>
@@ -2421,7 +2554,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>錯誤用法</h3>
+            <h3>{t('brand.use.misuse.title')}</h3>
           </div>
           <div class="b-blk-body">
             <div class="b-misuse">
@@ -2452,10 +2585,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <header class="b-ch-head">
           <span class="b-ch-no">{no('downloads')}</span>
           <div>
-            <h2>下載</h2>
+            <h2>{t('brand.ch.downloads')}</h2>
             <p class="b-ch-lede">
-              對外預設給「標誌・淺」與「標誌・深」兩張
-              PNG。向量檔沒有釉面質感，給印刷與切割用。
+              {t('brand.downloads.lede')}
             </p>
           </div>
         </header>
@@ -2489,33 +2621,31 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
       </section>
 
       <footer class="b-colophon">
-        <p class="b-colophon-h">Taiwan.md 識別手冊</p>
+        <p class="b-colophon-h">{t('brand.manualName')}</p>
         <dl>
           <dt>v3.0 · {T.date}</dt>
           <dd>
-            標誌換成花磚：台灣本島嵌在中央、冰裂紋三色、四角四分之一朵玫瑰。加入釉色兩套預設、可變主視覺、花磚牆；渲染圖預先燒好再上頁面。行島標誌下架，留作圖形元素（地形行）。
+            {t('brand.colophon.v3')}
           </dd>
           <dt>v2.2 · 2026-10-23</dt>
           <dd>
-            標準字改 Newsreader 單一家族、中文副標改思源黑體、標誌改 {
-              I.spec.lines
-            } 行。
+            {t('brand.colophon.v2_2', { n: I.spec.lines })}
           </dd>
           <dt>v2.0 · 2026-10-22</dt>
-          <dd>行島標誌、色彩 tokens 兩模式、行線圖示、本手冊。</dd>
+          <dd>{t('brand.colophon.v2_0')}</dd>
           <dt>v1.0 · 2026-08-25</dt>
-          <dd>頁首 logo 第一次抽成可交付資產。</dd>
+          <dd>{t('brand.colophon.v1_0')}</dd>
         </dl>
         <p>
-          方法參考成大 ICID 知識庫的識別系統與 CHEYUWU 2023 規範手冊。設計研究：<a
+          {t('brand.colophon.credits.before')}<a
             href={REPORT}
             target="_blank"
             rel="noopener">design-identity-system-2026-10-22</a
-          >；原始碼與字體授權：<a
+          >{t('brand.colophon.credits.mid')}<a
             href={`${REPO}/tree/main/docs/brand`}
             target="_blank"
             rel="noopener">docs/brand/</a
-          >。
+          >{t('brand.colophon.credits.end')}
         </p>
       </footer>
     </div>
