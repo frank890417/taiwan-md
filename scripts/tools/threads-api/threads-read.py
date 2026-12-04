@@ -43,6 +43,7 @@ TPE = timezone(timedelta(hours=8))
 API_BASE = os.environ.get("THREADS_API_BASE", "https://graph.threads.com").rstrip("/")
 API_VERSION = "v1.0"
 KEYCHAIN_SERVICE = os.environ.get("THREADS_KEYCHAIN_SERVICE", "taiwanmd-threads-readonly")  # 環境變數只給測試用
+KEYCHAIN_LABEL = "Taiwan.md Threads 唯讀權杖"  # threads-post.py 會換成發文權杖的 service 與 label
 KEYCHAIN_ACCOUNT = "taiwandotmd"
 OUR_USERNAME = "taiwandotmd"
 INSIGHT_METRICS = ("views", "likes", "replies", "reposts", "quotes", "shares")
@@ -85,7 +86,7 @@ def keychain_write(token, comment):
         raise SystemExit("❌ 權杖含非預期字元，不存。請重新複製一次（不要帶空白或引號）。")
     safe_comment = re.sub(r'[^0-9A-Za-z=;:\- ]', "", comment)
     line = (f'add-generic-password -U -s "{KEYCHAIN_SERVICE}" -a "{KEYCHAIN_ACCOUNT}" '
-            f'-l "Taiwan.md Threads 唯讀權杖" -j "{safe_comment}" -w "{token}"\n')
+            f'-l "{KEYCHAIN_LABEL}" -j "{safe_comment}" -w "{token}"\n')
     r = subprocess.run(["security", "-i"], input=line, capture_output=True, text=True)
     if r.returncode != 0 or keychain_read() != token:
         raise SystemExit("❌ 寫入鑰匙圈失敗（鑰匙圈可能鎖著）。" + README_HINT)
@@ -97,7 +98,7 @@ def get_token():
     tok = keychain_read()
     if not tok:
         raise SystemExit(
-            f"❌ 鑰匙圈裡沒有 Threads 權杖（service={KEYCHAIN_SERVICE}）。\n"
+            f"❌ 鑰匙圈裡沒有「{KEYCHAIN_LABEL}」（service={KEYCHAIN_SERVICE}）。\n"
             f"   先跑 setup，或照 README 用 security 指令存。{README_HINT}")
     return tok
 
@@ -183,7 +184,7 @@ def cmd_setup(args):
         raise SystemExit("fixture 模式不做 setup")
     if not sys.stdin.isatty():
         raise SystemExit("❌ setup 要在自己的終端機互動執行（輸入權杖時才不會顯示在畫面上）")
-    print("Taiwan.md Threads 唯讀權杖設定（輸入時畫面不會顯示字元）")
+    print(f"{KEYCHAIN_LABEL}設定（輸入時畫面不會顯示字元，存到 service={KEYCHAIN_SERVICE}）")
     if args.long_lived:
         long_tok = getpass.getpass("貼上長期權杖：").strip()
         try:
