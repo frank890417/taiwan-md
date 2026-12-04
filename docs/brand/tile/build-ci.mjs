@@ -17,21 +17,43 @@ const { tone, mix, toOklch, oklch, contrast, tokens, coast } = K;
 const { CREAM, BUTTER, QING, JIUCHONG } = K;
 
 // ── 釉色：一個常數 ─────────────────────────────
-// SAT：彩度倍數（明度、色相不動）。13:03 那版（q4 降彩度）＝1；13:16 他「再飽和一點點」→ 1.2。
+// 13:16 他「再飽和一點點」→ 上一版（13:4x）只把 13:03 那片的彩度乘 1.2。
+// 13:52 他：「應該說之前我們調暗淡過一次 顏色介於中間（不止飽和度」
+// DULL：調暗的量。0＝調暗前（12:45 之前那組，q3 的 A），1＝調暗後（13:03 那片，q4 降彩度）。
+// 每個顏色在兩組之間用 OKLab 內插：明度、彩度、色相一起動，不是只乘彩度。
 // 改這一個數字，標誌磚、深色預設、牆、色票、tokens.json 全部跟著重建。
-const SAT = 1.2;
-// 牆與深色預設的顏色是 12/03 調的，還沒降過彩度：用 q4 降彩度的同一個量級（彩度 0.05 以上的部分收成 35%），再乘 SAT。
-// 拿 q4 的 A → 降彩度那組對過：玫瑰 0.150→0.082（規則算 0.085）、奶油黃 0.112→0.070（0.072）、葉 0.073→0.054（0.058）。
+const DULL = 0.5;
+const PREV_SAT = 1.2; // 上一版，只為了並排對照
+const lab = (c) => {
+  const [L, C, h] = toOklch(c);
+  return [L, C * Math.cos(h), C * Math.sin(h)];
+};
+const mixOk = (c, d, t) => {
+  const p = lab(c),
+    q = lab(d);
+  const [L, a, b] = p.map((v, i) => v + (q[i] - v) * t);
+  return oklch(L, Math.hypot(a, b), Math.atan2(b, a));
+};
+// 牆與深色預設的顏色是 12/03 調的，沒有調暗過：先照 q4 調暗的同一個量級調暗（彩度 0.05 以上的部分收成 35%），
+// 再跟原色取同一個 DULL。拿 q4 的 A → 調暗那組對過：玫瑰 0.150→0.082（規則算 0.085）、奶油黃 0.112→0.070（0.072）、葉 0.073→0.054（0.058）。
 const KNEE = 0.05,
   SLOPE = 0.35;
-const sat = (c) => {
+const dulled = (c) => {
   const [L, C, h] = toOklch(c);
-  return oklch(L, C * SAT, h);
+  return oklch(L, C <= KNEE ? C : KNEE + (C - KNEE) * SLOPE, h);
 };
-const glaze = (c) => {
-  const [L, C, h] = toOklch(c);
-  return oklch(L, (C <= KNEE ? C : KNEE + (C - KNEE) * SLOPE) * SAT, h);
-};
+const glaze = (c) => mixOk(c, dulled(c), DULL);
+const blendPal = (p, q, t) =>
+  Object.fromEntries(
+    Object.entries(p).map(([k, v]) => [
+      k,
+      Array.isArray(v)
+        ? v.map((x, i) => mixOk(x, q[k][i], t))
+        : typeof v === 'string' && v[0] === '#'
+          ? mixOk(v, q[k], t)
+          : v,
+    ]),
+  );
 const mapPal = (p, f) =>
   Object.fromEntries(
     Object.entries(p).map(([k, v]) => [
@@ -46,8 +68,19 @@ const mapPal = (p, f) =>
 const recolor = (svg, f) => svg.replace(/#[0-9a-fA-F]{6}\b/g, (m) => f(m));
 const fillOnly = (svg) => svg.replace('</style>', '.ln{display:none}</style>');
 
-// 13:03 那片（q4 的降彩度 A），公式照 build-r6-q4.mjs 逐字抄
+// 調暗前（q3 的 A）與調暗後（13:03 那片，q4 的降彩度 A），公式照 build-r6-q4.mjs 逐字抄
 const WARM = mix(CREAM, BUTTER, 0.14);
+const ROSE = tone(JIUCHONG, 0.64, 0.78);
+const HIGH = {
+  island: [WARM, BUTTER],
+  line: WARM,
+  petal: ROSE,
+  petal2: tone(JIUCHONG, 0.44, 0.92),
+  core: BUTTER,
+  ground: tone(QING, 0.38, 0.62),
+  leaf: tone(QING, 0.62, 0.72),
+  cells: [WARM, BUTTER, ROSE, WARM],
+};
 const ROSE_L = tone(JIUCHONG, 0.66, 0.42);
 const BUTTER_L = tone(BUTTER, 0.87, 0.62);
 const LOW = {
@@ -60,8 +93,12 @@ const LOW = {
   leaf: tone(QING, 0.6, 0.55),
   cells: [WARM, BUTTER_L, ROSE_L, WARM],
 };
-// 淺色預設＝13:03 那片 × SAT；深色預設＝R6 的釉白組（底和島對調）走同一條規則
-const LIGHT = mapPal(LOW, sat);
+// 淺色預設＝調暗前後的中間；深色預設＝R6 的釉白組（底和島對調）走同一條規則
+const LIGHT = blendPal(HIGH, LOW, DULL);
+const PREV = mapPal(LOW, (c) => {
+  const [L, C, h] = toOklch(c);
+  return oklch(L, C * PREV_SAT, h);
+});
 const DARK = mapPal({ ...PAL.cream, cells: undefined }, glaze);
 DARK.cells = [DARK.island[0], DARK.island[1], DARK.petal, DARK.island[0]];
 const spec = (pal) => ({ pal, corner: 'rose', fill: '裂', leaves: true });
@@ -69,7 +106,9 @@ const spec = (pal) => ({ pal, corner: 'rose', fill: '裂', leaves: true });
 // ── 貼圖 ─────────────────────────────────────
 const CLOSE = { i0: 2, j0: 0, w: 9, h: 5 }; // 跟 r6/render.html 的近看同一塊
 const TEX = {
+  'high-color': tileTexture(spec(HIGH), 'color'),
   'low-color': tileTexture(spec(LOW), 'color'),
+  'prev-color': tileTexture(spec(PREV), 'color'),
   'light-color': tileTexture(spec(LIGHT), 'color'),
   'dark-color': tileTexture(spec(DARK), 'color'),
   'tile-height': tileTexture(spec(LOW), 'height'),
@@ -78,7 +117,7 @@ const TEX = {
   'close-color': recolor(bigWall({ ...CLOSE, mode: 'color', ppt: 640 }), glaze),
   'close-height': bigWall({ ...CLOSE, mode: 'height', ppt: 640 }),
 };
-for (const k of ['low', 'light', 'dark', 'wall', 'close'])
+for (const k of ['high', 'low', 'prev', 'light', 'dark', 'wall', 'close'])
   TEX[k + '-fill'] = fillOnly(TEX[k + '-color']);
 fs.mkdirSync(path.join(OUT, 'tex'), { recursive: true });
 for (const [k, v] of Object.entries(TEX))
@@ -172,8 +211,10 @@ const CLOSESC = {
 const SCENES = [
   { key: 'light', tex: 'light', line: LIGHT.line, ...ONE },
   { key: 'dark', tex: 'dark', line: DARK.line, ...ONE },
-  { key: 'sat0', tex: 'low', line: LOW.line, ...SATC },
+  { key: 'satA', tex: 'high', line: HIGH.line, ...SATC },
   { key: 'sat1', tex: 'light', line: LIGHT.line, ...SATC },
+  { key: 'sat0', tex: 'low', line: LOW.line, ...SATC },
+  { key: 'satP', tex: 'prev', line: PREV.line, ...SATC },
   { key: 'wall', ...WALLSC },
   { key: 'close', ...CLOSESC },
 ];
@@ -200,7 +241,7 @@ const fmtOk = (c) => {
 };
 const TOK = {
   name: 'Taiwan.md 識別 v3 花磚（整合版草案 2026-12-04）',
-  sat: SAT,
+  dull: DULL,
   modes: {
     light: {
       surface: SURF.light,
@@ -237,6 +278,24 @@ const flatIcon = (p, px) => {
   return `<svg viewBox="0 0 100 100" width="${px}" height="${px}" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="4" fill="${p.ground}"/><g transform="translate(50 50) scale(${k}) translate(-50 -50)"><path d="${coast}" fill="${p.island[0]}" ${sw ? `stroke="${p.line === p.island[0] ? p.petal : p.line}" stroke-width="${sw}"` : ''} stroke-linejoin="round"/></g></svg>`;
 };
 
+// 〇 節的對照表：每個角色三個值（調暗前／中間／調暗後）
+const TRIO = [
+  ['釉底', 'ground'],
+  ['島身', 'island', 0],
+  ['島的第二色', 'island', 1],
+  ['花瓣', 'petal'],
+  ['花心外圈', 'petal2'],
+  ['花心', 'core'],
+  ['葉', 'leaf'],
+];
+const trio = () =>
+  `<table class="sw trio"><thead><tr><th>角色</th><th>調暗前</th><th>中間（這一版）</th><th>調暗後（13:03）</th></tr></thead><tbody>${TRIO.map(
+    ([n, k, i]) => {
+      const g = (p) => (i === undefined ? p[k] : p[k][i]);
+      return `<tr><td>${n}</td>${[HIGH, LIGHT, LOW].map((p) => `<td><i style="background:${g(p)}"></i><code>${g(p)}</code><small>OKLCH ${fmtOk(g(p))}</small></td>`).join('')}</tr>`;
+    },
+  ).join('')}</tbody></table>`;
+
 const ST = wallStats();
 const stat = (k) => `<p class="st" id="st-${k}">量測中…</p>`;
 const cv = (k, w, h, cls = '') =>
@@ -253,7 +312,8 @@ section{margin-top:72px;border-top:1px solid #cfc8b9;padding-top:16px}
 .k{font:600 13px/1 ui-monospace,Menlo,monospace;color:#8a8273;letter-spacing:.08em}
 .one{max-width:860px;color:#3b4a4c;margin:8px 0}
 blockquote{margin:12px 0 16px;padding:10px 16px;border-left:3px solid ${LIGHT.ground};background:#ebe6db;max-width:52em;font-size:15px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;align-items:start}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;align-items:start}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:20px;align-items:start}
+table.trio td i{display:inline-block;vertical-align:middle;margin-right:8px;width:22px;height:22px}table.trio{max-width:900px;margin-top:18px}
 figure{margin:0}.stage{background:#efece6;border-radius:4px;overflow:hidden}.stage.dk{background:${SURF.dark}}.stage canvas{display:block;width:100%;height:auto}
 figcaption{margin-top:8px;font-size:14px;color:#3b4a4c}figcaption b{display:block;font-size:16px;color:#1d2a2c}
 .st{white-space:pre-line;margin:6px 0 0;font:12.5px/1.6 ui-monospace,Menlo,monospace;color:#5b6668}
@@ -275,23 +335,32 @@ table.sw small{display:block;color:#8a8273;font-size:11.5px}table.sw code{font-s
 table.state{border-collapse:collapse;width:100%;margin-top:12px;font-size:14.5px}table.state td{padding:8px 10px;border-bottom:1px solid #e0d9cb;vertical-align:top}table.state td:first-child{white-space:nowrap;width:1%}
 .two-lines{background:#ebe6db;padding:14px 18px;border-radius:4px;max-width:900px;margin-top:14px}
 .meta{margin-top:56px;font-size:13px;color:#6b7678;max-width:62em}
-@media(max-width:900px){.grid2,.cols2{grid-template-columns:1fr}}
+@media(max-width:900px){.grid2,.grid3,.cols2{grid-template-columns:1fr}}
 </style></head><body>
 <main>
 <p class="k">TAIWAN.MD · IDENTITY v3 · 花磚 · 整合版草案 2026-12-04</p>
 <h1>Taiwan.md 識別 v3：一片花磚</h1>
 <p class="one">你在 13:16 說：</p>
 <blockquote>我覺得顏色可以再飽和一點點，然後開始把這些所有結果整合成最新的一版完整的ci</blockquote>
+<p class="one">13:52 看完上一版又說：</p>
+<blockquote>應該說之前我們調暗淡過一次 顏色介於中間（不止飽和度</blockquote>
 <p class="one">這一頁把 11/10 到今天定下來的收成一份。已定的照定的做<span class="tag d">已定</span>；還沒定的照預設做、標<span class="tag t">暫定</span>，你改哪一項我就只動哪一項；還沒做的列在最後<span class="tag n">未做</span>。站上的頁首、favicon、tokens 都沒動。</p>
 
 <section id="sat">
-<p class="k">〇</p><h2>飽和度：再飽和一點點<span class="tag t">暫定</span></h2>
-<p class="one">左邊是 13:03 你說「好很多」的那片，右邊彩度乘 1.2（明度、色相不動）。同一個材質、同一組燈和鏡頭。這一頁其他地方都用右邊這一版；要多要少只改一個數字，整頁跟著重建。</p>
-<div class="grid2">
-<figure>${cv('sat0', 1000, 1000)}<figcaption><b>13:03（降彩度）</b></figcaption>${stat('sat0')}</figure>
-<figure>${cv('sat1', 1000, 1000)}<figcaption><b>再飽和一點點（彩度 ×${SAT}）</b></figcaption>${stat('sat1')}</figure>
+<p class="k">〇</p><h2>顏色：調暗前和調暗後的中間<span class="tag t">暫定</span></h2>
+<p class="one">12:45 你說飽和度太高，我把顏色調暗過一次，就是 13:03 那片。這一版每個顏色取調暗前（12:45 之前那組，q3 的 A）和調暗後（13:03）的正中間，明度、彩度、色相一起算，不只是彩度。三片同一個材質、同一組燈和鏡頭。這一頁其他地方都用中間這一版；要偏哪一邊只改一個數字，整頁跟著重建。</p>
+<div class="grid3">
+<figure>${cv('satA', 1000, 1000)}<figcaption><b>調暗前（12:45 之前）</b>q3 的 A，上同一層釉</figcaption>${stat('satA')}</figure>
+<figure>${cv('sat1', 1000, 1000)}<figcaption><b>中間（這一版）</b></figcaption>${stat('sat1')}</figure>
+<figure>${cv('sat0', 1000, 1000)}<figcaption><b>調暗後（13:03）</b>你說「好很多」的那片</figcaption>${stat('sat0')}</figure>
 </div>
-<p class="note">參考圖（你 12:45 給的兩張）量起來彩度中位 0.051–0.056、九成位 0.073–0.084。</p>
+${trio()}
+<h3>跟上一版比</h3>
+<div class="grid2">
+<figure>${cv('satP', 1000, 1000)}<figcaption><b>上一版：13:03 的彩度 ×${PREV_SAT}</b>只動彩度，明度和色相沒動</figcaption>${stat('satP')}</figure>
+<figure>${cv('sat1b', 1000, 1000)}<figcaption><b>這一版：中間</b>跟上面中間那片同一張</figcaption></figure>
+</div>
+<p class="note">參考圖（你 12:45 給的兩張）量起來彩度中位 0.051–0.056、九成位 0.073–0.084。牆和深色預設的顏色是 12/03 調的、沒調暗過，套同一條規則：先照 13:03 的量級調暗（彩度 0.05 以上的部分收成 35%），再取原色和調暗後的中間。</p>
 </section>
 
 <section id="mark">
@@ -318,7 +387,7 @@ table.state{border-collapse:collapse;width:100%;margin-top:12px;font-size:14.5px
 
 <section id="color">
 <p class="k">三</p><h2>色彩<span class="tag t">暫定</span></h2>
-<p class="one">配色是 q3 的 A（瓶綠、胭脂粉、奶油黃、釉白）降彩度再加一點，A 到 E 你沒有正式選過。每個色都是既有 token（青、九重葛）的深淺，加釉白、奶油黃；奶油黃不在站上 v2 六色裡，要不要算新色由你決定。</p>
+<p class="one">配色是 q3 的 A（瓶綠、胭脂粉、奶油黃、釉白），取調暗前後的中間；A 到 E 你沒有正式選過。每個色都是既有 token（青、九重葛）的深淺，加釉白、奶油黃；奶油黃不在站上 v2 六色裡，要不要算新色由你決定。</p>
 <div class="cols2">
 <div><h3>淺色預設</h3>${swatches(LIGHT, 'light')}</div>
 <div><h3>深色預設</h3>${swatches(DARK, 'dark')}</div>
@@ -348,7 +417,7 @@ ${['light', 'dark']
 
 <section id="wall">
 <p class="k">六</p><h2>花磚牆：20×8<span class="tag d">已定</span></h2>
-<p class="one">12/03 那面的密度（你 11:44：「白色的部分不要去掉 我不要收一版的」），160 片 69 種。這一版只換了兩件事：顏色走同一條降彩度＋飽和度的規則，磚面上釉、加瑕疵。牆上十片標誌磚還照 12/03 輪四種島的填法<span class="tag t">暫定</span>。</p>
+<p class="one">12/03 那面的密度（你 11:44：「白色的部分不要去掉 我不要收一版的」），160 片 69 種。這一版只換了兩件事：顏色走同一條規則（調暗前後的中間），磚面上釉、加瑕疵。牆上十片標誌磚還照 12/03 輪四種島的填法<span class="tag t">暫定</span>。</p>
 <figure style="margin-top:18px">${cv('wall', 3000, 1200)}<figcaption>正上方看，整面</figcaption></figure>
 <figure style="margin-top:22px">${cv('close', 2000, 1000)}<figcaption>近看：從整面切出 9×5 片（跟 12/03 近看同一塊、同一個鏡頭）</figcaption></figure>
 </section>
@@ -376,7 +445,7 @@ ${['light', 'dark']
 <tr><td><span class="tag d">已定</span></td><td>20×8 牆維持 12/03 的密度（12/04 11:44）</td></tr>
 <tr><td><span class="tag d">已定</span></td><td>材質走上釉＋降彩度（12/04 13:03「好很多！」），往精緻做、加正常的瑕疵（13:03、13:11）</td></tr>
 <tr><td><span class="tag d">已定</span></td><td>嘉義台灣花磚博物館的合作由你出面談（12/03 11:17）</td></tr>
-<tr><td><span class="tag t">暫定</span></td><td>飽和度落點：彩度 ×${SAT}（13:16「再飽和一點點」）</td></tr>
+<tr><td><span class="tag t">暫定</span></td><td>顏色落點：調暗前後的正中間（13:52「顏色介於中間（不止飽和度」）；上一版是彩度 ×${PREV_SAT}</td></tr>
 <tr><td><span class="tag t">暫定</span></td><td>配色：q3 的 A（瓶綠、胭脂粉、奶油黃、釉白）；A 到 E 你沒正式選過</td></tr>
 <tr><td><span class="tag t">暫定</span></td><td>淺／深兩套預設：淺＝瓶綠底，深＝釉白底、島和底對調（11:49 問過，你沒選）</td></tr>
 <tr><td><span class="tag t">暫定</span></td><td>瑕疵的量（第二版）；牆上標誌磚的四種填法；奶油黃、土耳其藍算不算新色</td></tr>
@@ -387,7 +456,7 @@ ${['light', 'dark']
 </table>
 </section>
 
-<p class="meta">Taiwan.md 識別 v3 · 花磚 · 整合版草案 · 2026-12-04 · 產生器 docs/brand/tile/build-ci.mjs（飽和度常數 SAT＝${SAT}）；渲染與上釉 r6/glaze.js；圖樣文法 build-r6.mjs、lib/tile-core.mjs。歷次樣張：r6/index.html（可變主視覺）、r6/render.html（three.js 與牆）、r6/q2-cuts.html（島的切法）、r6/q3-glaze.html（配色）、r6/q4-material.html（釉面）、r6/q5-glaze2.html（精緻與瑕疵）。three.js ${THREE_V}，從 jsDelivr 載入。</p>
+<p class="meta">Taiwan.md 識別 v3 · 花磚 · 整合版草案 · 2026-12-04 · 產生器 docs/brand/tile/build-ci.mjs（顏色常數 DULL＝${DULL}：0＝調暗前、1＝13:03 調暗後）；渲染與上釉 r6/glaze.js；圖樣文法 build-r6.mjs、lib/tile-core.mjs。歷次樣張：r6/index.html（可變主視覺）、r6/render.html（three.js 與牆）、r6/q2-cuts.html（島的切法）、r6/q3-glaze.html（配色）、r6/q4-material.html（釉面）、r6/q5-glaze2.html（精緻與瑕疵）。three.js ${THREE_V}，從 jsDelivr 載入。</p>
 </main>
 <script type="module">
 import { renderScenes } from '../r6/glaze.js';
@@ -395,12 +464,14 @@ renderScenes(${JSON.stringify(SCENES)}, 'tex/', async () => {
   // 分享圖：從整面牆的渲染切一塊
   const w = document.getElementById('c-wall'), o = document.getElementById('og');
   o.getContext('2d').drawImage(w, 760, 170, 1143, 600, 0, 0, 1200, 630);
+  // 「跟上一版比」右邊那張＝中間那片
+  document.getElementById('c-sat1b').getContext('2d').drawImage(document.getElementById('c-sat1'), 0, 0);
 });
 </script></body></html>
 `;
 fs.writeFileSync(path.join(OUT, 'index.html'), html);
 console.log(
-  `ok ci/index.html ${(html.length / 1024).toFixed(0)} KB · SAT ${SAT}`,
+  `ok ci/index.html ${(html.length / 1024).toFixed(0)} KB · DULL ${DULL}`,
   'light',
   LIGHT.ground,
   LIGHT.petal,
