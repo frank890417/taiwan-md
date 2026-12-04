@@ -1,0 +1,485 @@
+#!/usr/bin/env python3
+"""threads-read.py — Threads 官方 API 唯讀試做（孢子收成用）
+
+只讀：整支腳本只發 GET，沒有任何發文、回覆、隱藏、刪除的呼叫。
+不寫 spore-db：harvest 只「印出」spore-db add-metrics 指令，要不要寫入由人決定。
+權杖只住 macOS 鑰匙圈（service=taiwanmd-threads-readonly, account=taiwandotmd），
+不進 git、不印在畫面上、不放在指令參數裡。
+
+用法：
+  python3 scripts/tools/threads-api/threads-read.py setup           # 隱藏輸入短期權杖＋App 密鑰 → 換長期 → 存鑰匙圈
+  python3 scripts/tools/threads-api/threads-read.py setup --long-lived   # 已經有長期權杖，直接存
+  python3 scripts/tools/threads-api/threads-read.py whoami          # 確認權杖是誰、還剩幾天
+  python3 scripts/tools/threads-api/threads-read.py refresh         # 長期權杖換新（權杖要滿 24 小時）
+  python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
+  python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
+  python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json --out /tmp/x.json
+
+離線測試：THREADS_READ_FIXTURE=fixture.json 時不碰網路也不碰鑰匙圈，
+fixture 是 {"/me/threads": {...}, "/<id>/insights": {...}, "/<id>/conversation": {...}}，
+翻頁用 "<path>?after=<cursor>" 當 key。
+
+建 App 與授權步驟：scripts/tools/threads-api/README.md
+調查報告：reports/spore-distribution-research-2026-12-04.md §七 步驟 1
+"""
+
+import argparse
+import getpass
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[3]
+LOG_PATH = REPO / "docs/factory/spore-log.json"
+
+TPE = timezone(timedelta(hours=8))
+API_BASE = os.environ.get("THREADS_API_BASE", "https://graph.threads.com").rstrip("/")
+API_VERSION = "v1.0"
+KEYCHAIN_SERVICE = os.environ.get("THREADS_KEYCHAIN_SERVICE", "taiwanmd-threads-readonly")  # 環境變數只給測試用
+KEYCHAIN_ACCOUNT = "taiwandotmd"
+OUR_USERNAME = "taiwandotmd"
+INSIGHT_METRICS = ("views", "likes", "replies", "reposts", "quotes", "shares")
+FIXTURE = os.environ.get("THREADS_READ_FIXTURE")
+
+README_HINT = "建 App 與存權杖的步驟：scripts/tools/threads-api/README.md"
+
+
+class ApiError(Exception):
+    def __init__(self, message, code=None, subcode=None):
+        super().__init__(message)
+        self.code = code
+        self.subcode = subcode
+
+
+# ────────────────── 鑰匙圈 ──────────────────
+
+def keychain_read():
+    r = subprocess.run(
+        ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
+         "-a", KEYCHAIN_ACCOUNT, "-w"],
+        capture_output=True, text=True)
+    if r.returncode != 0:
+        return None
+    return r.stdout.strip() or None
+
+
+def keychain_comment():
+    r = subprocess.run(
+        ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
+         "-a", KEYCHAIN_ACCOUNT],
+        capture_output=True, text=True)
+    m = re.search(r'"icmt"<blob>="([^"]*)"', r.stdout or "")
+    return m.group(1) if m else ""
+
+
+def keychain_write(token, comment):
+    """經 stdin 交給 `security -i`，權杖不會出現在任何行程的指令參數裡。"""
+    if not re.fullmatch(r"[A-Za-z0-9_\-.|]+", token):
+        raise SystemExit("❌ 權杖含非預期字元，不存。請重新複製一次（不要帶空白或引號）。")
+    safe_comment = re.sub(r'[^0-9A-Za-z=;:\- ]', "", comment)
+    line = (f'add-generic-password -U -s "{KEYCHAIN_SERVICE}" -a "{KEYCHAIN_ACCOUNT}" '
+            f'-l "Taiwan.md Threads 唯讀權杖" -j "{safe_comment}" -w "{token}"\n')
+    r = subprocess.run(["security", "-i"], input=line, capture_output=True, text=True)
+    if r.returncode != 0 or keychain_read() != token:
+        raise SystemExit("❌ 寫入鑰匙圈失敗（鑰匙圈可能鎖著）。" + README_HINT)
+
+
+def get_token():
+    if FIXTURE:
+        return "FIXTURE"
+    tok = keychain_read()
+    if not tok:
+        raise SystemExit(
+            f"❌ 鑰匙圈裡沒有 Threads 權杖（service={KEYCHAIN_SERVICE}）。\n"
+            f"   先跑 setup，或照 README 用 security 指令存。{README_HINT}")
+    return tok
+
+
+# ────────────────── HTTP（只有 GET） ──────────────────
+
+def _scrub(text, token):
+    if token and token != "FIXTURE":
+        text = text.replace(token, "‹token›")
+    return re.sub(r"(access_token|client_secret)=[^&\s\"]+", r"\1=‹hidden›", text)
+
+
+def api_get(path, params=None, token=None, versioned=True):
+    params = dict(params or {})
+    if FIXTURE:
+        data = json.loads(Path(FIXTURE).read_text(encoding="utf-8"))
+        key = path + (f"?after={params['after']}" if params.get("after") else "")
+        if key not in data:
+            raise ApiError(f"fixture 沒有 {key}")
+        resp = data[key]
+        if isinstance(resp, dict) and "error" in resp:
+            err = resp["error"]
+            raise ApiError(err.get("message", "error"), err.get("code"), err.get("error_subcode"))
+        return resp
+    if token:
+        params["access_token"] = token
+    prefix = f"/{API_VERSION}" if versioned else ""
+    url = f"{API_BASE}{prefix}{path}?{urllib.parse.urlencode(params)}"
+    req = urllib.request.Request(url, method="GET", headers={"User-Agent": "taiwanmd-threads-read/0.1"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        try:
+            err = json.loads(body).get("error", {})
+            raise ApiError(_scrub(err.get("message", body[:200]), token),
+                           err.get("code"), err.get("error_subcode")) from None
+        except ValueError:
+            raise ApiError(_scrub(f"HTTP {e.code}: {body[:200]}", token)) from None
+    except urllib.error.URLError as e:
+        raise ApiError(_scrub(f"連線失敗：{e.reason}", token)) from None
+
+
+def api_pages(path, params, token, max_pages=30):
+    """跟著 paging.cursors.after 翻頁，逐頁 yield data。回空頁或游標不再前進就停。"""
+    after = None
+    fixture_keys = set(json.loads(Path(FIXTURE).read_text(encoding="utf-8"))) if FIXTURE else None
+    for _ in range(max_pages):
+        p = dict(params)
+        if after:
+            if fixture_keys is not None and f"{path}?after={after}" not in fixture_keys:
+                return
+            p["after"] = after
+        resp = api_get(path, p, token)
+        rows = resp.get("data", [])
+        if rows:
+            yield rows
+        nxt = ((resp.get("paging") or {}).get("cursors") or {}).get("after")
+        if not rows or not nxt or nxt == after:
+            return
+        after = nxt
+
+
+def token_hint(err):
+    if err.code == 190:
+        return "（權杖失效或過期：跑 refresh；過期太久就重跑 setup）"
+    if err.code in (10, 200):
+        return "（權限不夠：檢查 App 有沒有 threads_read_replies／threads_manage_insights，授權時有沒有勾）"
+    return ""
+
+
+# ────────────────── setup / whoami / refresh ──────────────────
+
+def _expiry_comment(expires_in):
+    now = datetime.now(TPE)
+    exp = now + timedelta(seconds=int(expires_in or 0))
+    return f"stored={now:%Y-%m-%d %H:%M}; expires={exp:%Y-%m-%d}"
+
+
+def cmd_setup(args):
+    if FIXTURE:
+        raise SystemExit("fixture 模式不做 setup")
+    if not sys.stdin.isatty():
+        raise SystemExit("❌ setup 要在自己的終端機互動執行（輸入權杖時才不會顯示在畫面上）")
+    print("Taiwan.md Threads 唯讀權杖設定（輸入時畫面不會顯示字元）")
+    if args.long_lived:
+        long_tok = getpass.getpass("貼上長期權杖：").strip()
+        try:
+            me = api_get("/me", {"fields": "id,username"}, long_tok)
+        except ApiError as e:
+            raise SystemExit(f"❌ 這個權杖讀不到 /me：{e} {token_hint(e)}")
+        keychain_write(long_tok, f"stored={datetime.now(TPE):%Y-%m-%d %H:%M}; expires=unknown")
+    else:
+        short_tok = getpass.getpass("貼上 Graph API Explorer 產生的短期權杖：").strip()
+        secret = getpass.getpass("貼上 App 的 Threads App 密鑰（App secret）：").strip()
+        try:
+            resp = api_get("/access_token", {"grant_type": "th_exchange_token",
+                                             "client_secret": secret,
+                                             "access_token": short_tok},
+                           token=None, versioned=False)
+        except ApiError as e:
+            raise SystemExit(f"❌ 換長期權杖失敗：{_scrub(str(e), short_tok).replace(secret, '‹secret›')}")
+        long_tok = resp.get("access_token")
+        if not long_tok:
+            raise SystemExit("❌ 換長期權杖的回應裡沒有權杖")
+        try:
+            me = api_get("/me", {"fields": "id,username"}, long_tok)
+        except ApiError as e:
+            raise SystemExit(f"❌ 換到的長期權杖讀不到 /me：{e} {token_hint(e)}")
+        keychain_write(long_tok, _expiry_comment(resp.get("expires_in")))
+        del secret, short_tok
+    print(f"✓ 已存進鑰匙圈：@{me.get('username')}（{keychain_comment()}）")
+    if me.get("username") != OUR_USERNAME:
+        print(f"⚠️ 這個權杖是 @{me.get('username')}，不是 @{OUR_USERNAME}。確認一下是不是用對帳號授權。")
+    return 0
+
+
+def cmd_whoami(args):
+    tok = get_token()
+    try:
+        me = api_get("/me", {"fields": "id,username,name"}, tok)
+    except ApiError as e:
+        print(f"❌ {e} {token_hint(e)}", file=sys.stderr)
+        return 1
+    print(f"@{me.get('username')} id={me.get('id')} name={me.get('name')}")
+    c = keychain_comment() if not FIXTURE else ""
+    if c:
+        print(f"鑰匙圈紀錄：{c}")
+        m = re.search(r"expires=(\d{4}-\d{2}-\d{2})", c)
+        if m:
+            left = (datetime.strptime(m.group(1), "%Y-%m-%d").date() - datetime.now(TPE).date()).days
+            print(f"權杖還剩約 {left} 天" + ("（建議跑 refresh）" if left < 20 else ""))
+    return 0
+
+
+def cmd_refresh(args):
+    tok = get_token()
+    if FIXTURE:
+        raise SystemExit("fixture 模式不做 refresh")
+    try:
+        resp = api_get("/refresh_access_token",
+                       {"grant_type": "th_refresh_token", "access_token": tok},
+                       token=None, versioned=False)
+    except ApiError as e:
+        msg = _scrub(str(e), tok)
+        print(f"❌ 換新失敗：{msg}", file=sys.stderr)
+        print("   長期權杖要存在滿 24 小時、而且還沒過期才能換新；過期了就重跑 setup。", file=sys.stderr)
+        return 1
+    new_tok = resp.get("access_token")
+    if not new_tok:
+        print("❌ 換新回應裡沒有權杖", file=sys.stderr)
+        return 1
+    keychain_write(new_tok, _expiry_comment(resp.get("expires_in")))
+    print(f"✓ 權杖已換新並存回鑰匙圈（{keychain_comment()}）")
+    return 0
+
+
+# ────────────────── harvest ──────────────────
+
+def load_threads_spores():
+    data = json.loads(LOG_PATH.read_text(encoding="utf-8"))
+    out = []
+    for s in data["spores"]:
+        if s.get("platform") != "threads" or not s.get("url"):
+            continue
+        m = re.search(r"/post/([A-Za-z0-9_\-]+)", s["url"])
+        if m:
+            out.append({**s, "shortcode": m.group(1)})
+    return out
+
+
+def pick_spores(args):
+    spores = load_threads_spores()
+    by_id = {s["id"]: s for s in spores}
+    picked = []
+    for sid in args.spore or []:
+        if sid not in by_id:
+            raise SystemExit(f"❌ spore #{sid} 不是有網址的 Threads 孢子（spore-log.json）")
+        picked.append(by_id[sid])
+    if args.recent:
+        for s in sorted(spores, key=lambda s: s["id"])[-args.recent:]:
+            if s not in picked:
+                picked.append(s)
+    if not picked:
+        raise SystemExit("❌ 給 --spore N 或 --recent K")
+    return sorted(picked, key=lambda s: s["id"])
+
+
+def map_media_ids(spores, token):
+    """翻 /me/threads，用 shortcode 對回 media id。翻到比最舊孢子再早兩天就停。"""
+    want = {s["shortcode"] for s in spores}
+    oldest = min(datetime.strptime(s["date"], "%Y-%m-%d") for s in spores) - timedelta(days=2)
+    found = {}
+    for rows in api_pages("/me/threads", {"fields": "id,shortcode,permalink,timestamp",
+                                          "limit": 100}, token):
+        for r in rows:
+            code = r.get("shortcode")
+            if not code:  # 沒給 shortcode 時從 permalink 的 /post/<code> 取
+                m = re.search(r"/post/([A-Za-z0-9_\-]+)", r.get("permalink") or "")
+                code = m.group(1) if m else None
+            if code in want:
+                found[code] = r
+        if want <= set(found):
+            break
+        ts = [r.get("timestamp", "") for r in rows if r.get("timestamp")]
+        if ts and datetime.strptime(min(ts)[:10], "%Y-%m-%d") < oldest:
+            break
+    return found
+
+
+def read_insights(media_id, token):
+    """一次要全部指標；某個指標不支援時退回逐一要。"""
+    def parse(resp):
+        out = {}
+        for d in resp.get("data", []):
+            v = None
+            if d.get("values"):
+                v = d["values"][0].get("value")
+            elif isinstance(d.get("total_value"), dict):
+                v = d["total_value"].get("value")
+            out[d.get("name")] = v
+        return out
+    try:
+        return parse(api_get(f"/{media_id}/insights",
+                             {"metric": ",".join(INSIGHT_METRICS)}, token)), []
+    except ApiError as e:
+        if e.code == 190:
+            raise
+        out, errs = {}, []
+        for m in INSIGHT_METRICS:
+            try:
+                out.update(parse(api_get(f"/{media_id}/insights", {"metric": m}, token)))
+            except ApiError as e2:
+                if e2.code == 190:
+                    raise
+                out[m] = None
+                errs.append(f"{m}: {e2}")
+        return out, errs
+
+
+def read_conversation(media_id, token):
+    fields = "id,text,timestamp,username,permalink,has_replies,is_reply,replied_to,root_post,hide_status"
+    rows = []
+    for page in api_pages(f"/{media_id}/conversation",
+                          {"fields": fields, "reverse": "false"}, token):
+        rows.extend(page)
+    parent = {r["id"]: (r.get("replied_to") or {}).get("id") for r in rows}
+
+    def depth(rid):
+        d, cur, seen = 0, rid, set()
+        while cur and cur != media_id and cur not in seen:
+            seen.add(cur)
+            d += 1
+            cur = parent.get(cur)
+        return d if cur == media_id else None  # None = 上層不在清單裡
+
+    for r in rows:
+        r["_depth"] = depth(r["id"])
+    return rows
+
+
+def summarize_conversation(rows):
+    depths = [r["_depth"] for r in rows]
+    return {
+        "total": len(rows),
+        "top_level": sum(1 for d in depths if d == 1),
+        "nested": sum(1 for d in depths if d and d >= 2),
+        "max_depth": max([d for d in depths if d] or [0]),
+        "orphan": sum(1 for d in depths if d is None),
+        "ours": sum(1 for r in rows if r.get("username") == OUR_USERNAME),
+        "hidden": sum(1 for r in rows
+                      if r.get("hide_status") in ("HIDDEN", "COVERED", "BLOCKED", "RESTRICTED")),
+    }
+
+
+def add_metrics_cmd(spore_id, d_plus, batch, at, metrics):
+    parts = ["python3 scripts/tools/spore-db.py add-metrics",
+             f"--spore {spore_id}", f"--d-plus {d_plus}", f"--batch {batch}", f"--at '{at}'"]
+    for k in ("views", "likes", "reposts", "comments", "shares"):
+        if metrics.get(k) is not None:
+            parts.append(f"--{k} {metrics[k]}")
+    if len(parts) == 5:
+        return None  # 一個數字都沒有，不給指令
+    parts.append("--source threads_api")
+    return " ".join(parts)
+
+
+def cmd_harvest(args):
+    tok = get_token()
+    spores = pick_spores(args)
+    now = datetime.now(TPE)
+    at = args.at or now.strftime("%Y-%m-%d %H:%M")
+    batch = args.batch or f"threads-api-poc-{now:%Y-%m-%d}"
+    try:
+        media = map_media_ids(spores, tok)
+    except ApiError as e:
+        print(f"❌ 讀 /me/threads 失敗：{e} {token_hint(e)}", file=sys.stderr)
+        return 1
+
+    results = []
+    for s in spores:
+        rec = {"spore": s["id"], "date": s["date"], "slug": s["slug"], "url": s["url"],
+               "d_plus": (now.date() - datetime.strptime(s["date"], "%Y-%m-%d").date()).days}
+        m = media.get(s["shortcode"])
+        if not m:
+            rec["error"] = "在 /me/threads 找不到這則（shortcode 對不上或太舊）"
+            results.append(rec)
+            continue
+        rec["media_id"] = m["id"]
+        try:
+            ins, ins_errs = read_insights(m["id"], tok)
+            rows = read_conversation(m["id"], tok)
+        except ApiError as e:
+            rec["error"] = f"{e} {token_hint(e)}".strip()
+            results.append(rec)
+            continue
+        rec["insights"] = ins
+        if ins_errs:
+            rec["insight_errors"] = ins_errs
+        rec["conversation"] = summarize_conversation(rows)
+        rec["metrics"] = {"views": ins.get("views"), "likes": ins.get("likes"),
+                          "reposts": ins.get("reposts"), "comments": ins.get("replies"),
+                          "shares": ins.get("shares")}
+        rec["add_metrics"] = add_metrics_cmd(s["id"], rec["d_plus"], batch, at, rec["metrics"])
+        if args.show_replies or args.json:
+            rec["replies"] = [{"depth": r["_depth"], "username": r.get("username"),
+                               "timestamp": r.get("timestamp"), "permalink": r.get("permalink"),
+                               "hide_status": r.get("hide_status"),
+                               "text": (r.get("text") or "")} for r in rows]
+        results.append(rec)
+
+    payload = {"at": at, "batch": batch, "source": "threads_api", "results": results}
+    if args.out:
+        Path(args.out).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+                                  encoding="utf-8")
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0 if all("error" not in r for r in results) else 1
+
+    print(f"# Threads API 唯讀收成 {at}（batch={batch}，不寫入 spore-db）\n")
+    for r in results:
+        print(f"## #{r['spore']} {r['date']} D+{r['d_plus']} {r['slug']}")
+        if "error" in r:
+            print(f"   ❌ {r['error']}\n")
+            continue
+        ins, cv = r["insights"], r["conversation"]
+        print("   成效：" + "  ".join(f"{k}={ins.get(k) if ins.get(k) is not None else '—'}"
+                                for k in INSIGHT_METRICS))
+        print(f"   回覆串：共 {cv['total']} 則，第一層 {cv['top_level']}、巢狀 {cv['nested']}"
+              f"（最深 {cv['max_depth']} 層），我方 {cv['ours']}，隱藏 {cv['hidden']}"
+              + (f"，上層不明 {cv['orphan']}" if cv["orphan"] else ""))
+        for err in r.get("insight_errors", []):
+            print(f"   ⚠️ 指標讀不到 {err}")
+        if args.show_replies:
+            for rp in r["replies"]:
+                ind = "  " * ((rp["depth"] or 1) - 1)
+                txt = re.sub(r"\s+", " ", rp["text"])[:80]
+                print(f"     {ind}└ @{rp['username']} {(rp['timestamp'] or '')[:16]} {txt}")
+        print(f"   {r['add_metrics'] or '（沒有讀到任何數字，不產生 add-metrics 指令）'}\n")
+    return 0 if all("error" not in r for r in results) else 1
+
+
+def main():
+    p = argparse.ArgumentParser(description="Threads 官方 API 唯讀試做（只 GET、不寫 spore-db）")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("setup", help="隱藏輸入權杖，換長期後存進鑰匙圈")
+    s.add_argument("--long-lived", action="store_true", help="手上已經是長期權杖，直接存")
+    sub.add_parser("whoami", help="確認權杖帳號與剩餘天數")
+    sub.add_parser("refresh", help="長期權杖換新（權杖要存在滿 24 小時）")
+    h = sub.add_parser("harvest", help="抓孢子的成效與回覆串，印出 add-metrics 指令")
+    h.add_argument("--spore", type=int, action="append", help="spore id，可重複")
+    h.add_argument("--recent", type=int, default=0, help="最近 K 則 Threads 孢子")
+    h.add_argument("--batch", default=None, help="預設 threads-api-poc-YYYY-MM-DD")
+    h.add_argument("--at", default=None, help="預設現在（TPE）")
+    h.add_argument("--show-replies", action="store_true", help="列出每則回覆（含巢狀縮排）")
+    h.add_argument("--json", action="store_true", help="整包 JSON 印到 stdout")
+    h.add_argument("--out", default=None, help="另存 JSON 檔（不要存進 repo）")
+    args = p.parse_args()
+    return {"setup": cmd_setup, "whoami": cmd_whoami, "refresh": cmd_refresh,
+            "harvest": cmd_harvest}[args.cmd](args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,128 @@
+# threads-api：Threads 官方 API 唯讀試做
+
+孢子收成班現在用瀏覽器點進每則貼文抄數字。這個資料夾試另一條路：用 Threads 官方 API 讀 @taiwandotmd 自己貼文的成效和回覆串。
+
+- **只讀**：`threads-read.py` 只發 GET，沒有發文、回覆、隱藏、刪除。App 也只申請讀取權限。
+- **不寫 spore-db**：`harvest` 只把 `spore-db.py add-metrics` 指令印出來，要不要寫入由人決定。
+- **權杖只住 macOS 鑰匙圈**：不進 git、不貼進對話、不放在指令參數裡。
+
+背景與路線比較：[reports/spore-distribution-research-2026-12-04.md](../../../reports/spore-distribution-research-2026-12-04.md) §七 步驟 1。
+
+---
+
+## 給哲宇：建 App 到存好權杖（約 20 分鐘）
+
+下面每一步都是你自己點。Meta 後台常改版，按鈕名稱可能跟這裡寫的不完全一樣，卡住就截圖或描述給我，我在對話裡陪你找。
+
+### 1. 建一個 Meta 開發者 App
+
+1. 用你的 Facebook 帳號登入 [developers.facebook.com](https://developers.facebook.com/)，右上角「我的應用程式」（My Apps）。第一次用會要求註冊開發者、驗證手機。
+2. 按「建立應用程式」（Create App）。
+3. 名稱填 `Taiwan.md Spore Reader` 之類一看就懂的名字，聯絡信箱用你平常收信的那個。
+4. 選使用情境時選 **「存取 Threads API」**（Access the Threads API）。其他使用情境都不要勾。
+5. 問要不要連結商家資產組合（Business portfolio）時，可以先跳過。
+6. 建好後 App 會停在「開發模式」。不要切成上線模式、也不要送審，測試者用開發模式就夠了。
+
+### 2. 只開讀取權限
+
+1. 左邊「使用案例」（Use cases）→ Threads API 那張卡片的「自訂」（Customize）。
+2. 權限清單裡：
+   - `threads_basic`：預設就有，留著（讀自己的貼文清單要用）。
+   - `threads_read_replies`：**加**（讀回覆串）。
+   - `threads_manage_insights`：**加**（讀觀看、讚、轉發這些成效數字）。
+   - 其他全部**不要加**，特別是 `threads_content_publish`（發文）、`threads_manage_replies`（管理回覆）、`threads_delete`（刪文）、`threads_manage_mentions`、`threads_keyword_search`。這一步不需要發文權限。
+3. 找到 **Threads 應用程式密鑰**（Threads app secret）在哪：通常在左邊「應用程式設定」→「基本資料」（App settings → Basic），或 Threads 使用案例的「設定」頁，跟 Threads 應用程式編號放在一起。注意不是一般的「應用程式密鑰」（App secret），要 Threads 那一組。第 5 步才會用到，先不要複製到任何地方。
+4. 如果設定頁要求填「回呼網址」（Redirect callback URL）才能存，填 `https://taiwan.md/` 即可。我們走 Graph API Explorer，不會真的用到這個網址。
+
+### 3. 把 @taiwandotmd 加成 Threads 測試者
+
+1. 左邊「應用程式角色」（App roles）→「角色」（Roles）→「新增人員」（Add People）。
+2. 角色選 **Threads 測試者**（Threads Tester），輸入 `taiwandotmd`，送出邀請。
+
+### 4. 在 Threads 接受邀請
+
+1. 用 @taiwandotmd 登入 Threads 網頁版（[threads.com](https://www.threads.com/)）或 App。
+2. 設定 →「帳號」→「網站權限」（Website permissions）→「邀請」（Invites），找到剛剛的 App，按接受。
+
+### 5. 產生權杖並存進鑰匙圈
+
+1. 打開 [Graph API Explorer](https://developers.facebook.com/tools/explorer/)。
+2. 右上角選剛建的 App，把平台從 facebook.com 切到 **threads.net**（或 Threads）。
+3. 權限勾 `threads_basic`、`threads_read_replies`、`threads_manage_insights` 三個，按「產生 Threads 存取權杖」（Generate Threads Access Token）。
+4. 跳出授權視窗時，確認登入的是 @taiwandotmd，按允許。這時拿到的是**短期權杖**（一小時內有效）。
+5. 開你自己的終端機（不要貼在 Claude 的對話裡），在 taiwan-md 資料夾跑：
+
+   ```bash
+   python3 scripts/tools/threads-api/threads-read.py setup
+   ```
+
+   它會依序問你短期權杖和 Threads 應用程式密鑰，輸入時畫面不會顯示字元。貼完它會自己換成 60 天的長期權杖、確認帳號是 @taiwandotmd、存進鑰匙圈。看到 `✓ 已存進鑰匙圈：@taiwandotmd` 就完成了。
+
+**備用做法**：如果 App 設定頁有「產生權杖」（User Token Generator）之類的按鈕，直接給了長期權杖，就跑 `setup --long-lived`，或用這一行自己存（`-w` 放最後，它會跳提示讓你貼、不會留在指令紀錄裡）：
+
+```bash
+security add-generic-password -U -s taiwanmd-threads-readonly -a taiwandotmd -w
+```
+
+### 6. 確認
+
+```bash
+python3 scripts/tools/threads-api/threads-read.py whoami
+```
+
+應該印出 `@taiwandotmd`，以及權杖大約還剩幾天。到這裡你那邊就做完了，對帳交給我。
+
+---
+
+## 指令
+
+```bash
+# 確認權杖帳號與剩餘天數
+python3 scripts/tools/threads-api/threads-read.py whoami
+
+# 抓 #177 的成效與回覆串，印出 add-metrics 指令（不寫入）
+python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
+
+# 最近 6 則 Threads 孢子，連回覆內容一起列（巢狀回覆會縮排）
+python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
+
+# 整包 JSON（另存檔請放 repo 外面）
+python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json
+
+# 長期權杖換新（權杖要存在滿 24 小時、還沒過期。60 天內要換一次）
+python3 scripts/tools/threads-api/threads-read.py refresh
+```
+
+`harvest` 的欄位對應：
+
+| spore-db 欄位 | API 來源                 | 備註                                                     |
+| ------------- | ------------------------ | -------------------------------------------------------- |
+| views         | insights `views`         | 精確數字，瀏覽器看到的是四捨五入的「2.5 萬」             |
+| likes         | insights `likes`         |                                                          |
+| reposts       | insights `reposts`       | 引用轉發另外記在 `quotes`，spore-db 目前沒有這欄         |
+| comments      | insights `replies`       | 是否只算第一層回覆，對帳時跟回覆串的第一層／全部數字比對 |
+| shares        | insights `shares`        | Meta 文件標「開發中」，可能讀不到                        |
+| （只印出）    | `/conversation` 全部回覆 | 第一層、巢狀、最深幾層、我方、被隱藏各幾則               |
+
+`--source` 一律是 `threads_api`，跟瀏覽器收成的 `harvest`／`threads` 分得開。
+
+## 對帳清單（試做的驗收）
+
+1. 同一時間：瀏覽器打開 #177 和近期幾則，抄下觀看、讚、回覆、轉發、分享。跑 `harvest --spore 177 --recent 5 --show-replies`。逐欄比對，差異寫進回報。
+2. 巢狀回覆：回覆串裡有第二層以上的回覆（例如我方回讀者、讀者再回），`--show-replies` 要看得到縮排。
+3. 權杖換新：權杖存滿 24 小時後跑一次 `refresh`，再跑 `whoami` 確認天數重置。
+
+## 離線測試
+
+不碰網路、不碰鑰匙圈：
+
+```bash
+THREADS_READ_FIXTURE=/path/to/fixture.json python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --show-replies
+```
+
+fixture 是 `{"/me/threads": {...}, "/<media_id>/insights": {...}, "/<media_id>/conversation": {...}}`，翻頁用 `"<path>?after=<cursor>"` 當 key，值是 API 原樣回應。
+
+## 之後（不在這次範圍）
+
+- 收成班改讀 API 前，權杖要搬到跑 routine 的那台機器（登入狀態下鑰匙圈才解鎖）。
+- 發文權限、App 審查、別人提到 @taiwandotmd 的貼文，都是報告 §七 後面的步驟，要哲宇另外決定。
