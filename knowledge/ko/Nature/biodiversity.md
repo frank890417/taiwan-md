@@ -1,9 +1,9 @@
 ---
-title: '생물 다양성'
-description: '대만 면적은 전 세계 육상의 0.025%에 불과하나 5만 종 이상의 생물을 자랑하며, 산림 커버율 60.71%로 전 세계에서 33위를 기록한다'
+title: '생태 다양성'
+description: '면적이 전 세계 육지의 0.025%에 불과한 섬나라에서 5만 종 이상의 생물이 기록되었으며, 포유류 고유종 비율이 71%에 달하고, 산림 피복률 60.71%는 세계 평균의 두 배입니다. 해발 0미터에서 옥산 주봉 3,952미터까지 완전한 수직 생태 기울기가 열대에서 한대까지의 기후대를 압축하고 있습니다. 하지만 이 핫스팟에도 위기가 숨어 있습니다: 석호는 약 500마리만 남았고, 대만 구름표범은 멸종 선고되었으며, 검은얼굴저어새는 288마리에서 6,162마리로 복원되어 국경을 넘는 보존이 운명을 역전시킨 이야기를 썼습니다.'
 date: 2026-03-21
 category: 'Nature'
-tags: ['생물 다양성', '특산종', '생물 보전', '생태계', '환경 보호']
+tags: ['생태 다양성', '고유종', '생물 보존', '생태계', '환경 보호']
 subcategory: '生態系統'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T01:01:17.113143+00:00'
+translatedAt: '2026-12-04T21:15:24.459109+00:00'
 ---
 
 # 생물 다양성
