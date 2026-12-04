@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T11:19:17+08:00",
-    "zhCommitHead": "e54d8fa8a4",
+    "lastUpdated": "2026-12-04T12:48:59+08:00",
+    "zhCommitHead": "c7f4d2fa20",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1200,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 5,
         "metadata_stale": 3,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "es": {
@@ -68,24 +68,24 @@
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1190,
-        "stale": 6,
+        "fresh": 1191,
+        "stale": 5,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1195,
-        "stale": 3,
+        "fresh": 1196,
+        "stale": 2,
         "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1179,
-        "stale": 17,
+        "fresh": 1180,
+        "stale": 16,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1200,
-        "fresh": 1195,
-        "stale": 4,
+        "fresh": 1197,
+        "stale": 2,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -26572,20 +26572,18 @@
         "ru": {
           "path": "ru/Technology/taiwan-drone-industry.md",
           "translatedFrom": "Technology/台灣無人機產業.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:4412f50a29e8bcfe",
-          "sourceBodyHash": "sha256:6b0ed5d3cd521366",
-          "translatedAt": "2026-07-26T23:53:52+08:00",
+          "sourceCommitSha": "ee3d32420c",
+          "sourceContentHash": "sha256:010590ee74615f9e",
+          "sourceBodyHash": "sha256:5305a5360e454941",
+          "translatedAt": "2026-12-04T11:02:16+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 48006,
+          "bytes": 51006,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+12 -12"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taiwan-drone-industry.md",
@@ -32614,20 +32612,18 @@
         "hi": {
           "path": "hi/Technology/computex.md",
           "translatedFrom": "Technology/Computex.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:dd896b223778a319",
-          "sourceBodyHash": "sha256:1cfc73d3ec3aabb4",
-          "translatedAt": "2026-11-18T12:24:38.874714+00:00",
+          "sourceCommitSha": "3d44700e69",
+          "sourceContentHash": "sha256:17cf8e95691ffdac",
+          "sourceBodyHash": "sha256:fda9605510f2f8b9",
+          "translatedAt": "2026-12-04T03:56:10.564254+00:00",
           "translationLastCommit": "e1e76aaf",
           "translationLastModified": "2026-11-18T21:09:33+08:00",
           "inferred": false,
-          "footnoteDefs": 60,
-          "bytes": 123156,
+          "footnoteDefs": 59,
+          "bytes": 144814,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 4,
-          "diffSummary": "+211 -231"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/computex.md",
@@ -36434,20 +36430,18 @@
         "id": {
           "path": "id/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:533b8db87f48f6de",
-          "sourceBodyHash": "sha256:8a6bcaa4a83cff70",
-          "translatedAt": "2026-09-18T03:12:45.855619+00:00",
+          "sourceCommitSha": "8b1c9d0b01",
+          "sourceContentHash": "sha256:6b7167435cce6612",
+          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
+          "translatedAt": "2026-12-04T03:19:43.077114+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 72415,
+          "bytes": 77737,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/nvidia-in-taiwan.md",
@@ -58710,8 +58704,8 @@
           "sourceContentHash": "sha256:07abb9b1ef36b3ed",
           "sourceBodyHash": "sha256:915caa7c80782e1e",
           "translatedAt": "2026-12-04T09:42:14+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c7f4d2fa",
+          "translationLastModified": "2026-12-04T11:19:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 40641,
@@ -100228,7 +100222,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Politics/2026-taipei-mayoral-election.md",
+          "translatedFrom": "Politics/2026 台北市長選舉.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:0a2e9d34ed77d047",
+          "sourceBodyHash": "sha256:638fdd68f8ea4f60",
+          "translatedAt": "2026-12-04T11:02:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 7,
+          "bytes": 11494,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Politics/2026-taipei-mayoral-election.md",
@@ -193821,20 +193828,18 @@
         "ru": {
           "path": "ru/History/kaohsiung-incident-formosa-incident.md",
           "translatedFrom": "History/美麗島事件.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:b6388def07095d7a",
-          "sourceBodyHash": "sha256:023966d5fd73721a",
-          "translatedAt": "2026-07-25T10:53:30+08:00",
+          "sourceCommitSha": "456d0c5d3b",
+          "sourceContentHash": "sha256:26e63cb539ad7891",
+          "sourceBodyHash": "sha256:d01a1ac916e2c03d",
+          "translatedAt": "2026-12-04T11:02:16+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 32874,
+          "footnoteDefs": 13,
+          "bytes": 33916,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+31 -63"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/kaohsiung-incident-formosa-incident.md",
@@ -240247,18 +240252,18 @@
         "pt": {
           "path": "pt/Culture/china-term-misjudgment.md",
           "translatedFrom": "Culture/支語誤判學.md",
-          "sourceCommitSha": "17c050aea",
-          "sourceContentHash": "sha256:1e30defdc682821b",
-          "sourceBodyHash": "sha256:dfb2654e36f7acb2",
-          "translatedAt": "2026-10-21T00:46:52+08:00",
+          "sourceCommitSha": "87e57fdd70",
+          "sourceContentHash": "sha256:31f94deb249f2a3a",
+          "sourceBodyHash": "sha256:014ae5e98376332e",
+          "translatedAt": "2026-12-04T04:34:07.717813+00:00",
           "translationLastCommit": "6205788e",
           "translationLastModified": "2026-10-21T01:11:37+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11148,
+          "footnoteDefs": 41,
+          "bytes": 70450,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/china-term-misjudgment.md",
