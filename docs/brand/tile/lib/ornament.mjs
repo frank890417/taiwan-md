@@ -14,12 +14,18 @@ import * as K from './tile-core.mjs';
 
 export const f1 = (v) => (+v).toFixed(2).replace(/\.?0+$/, '');
 export const G = (tf, s) => `<g transform="${tf}">${s}</g>`;
-export const W_EDGE = 0.9;
-export const W_FINE = 0.55;
+// 兩種粗細（12/04 17:1x 哲宇：「裡面的邊我覺得都要畫的好一點，像是音樂那張不錯（但有點細），可是美食那張蠻糟的」）
+// 原本 0.9／0.55，另外散落 0.4–0.8 的手寫值；細於 0.6 的線烘出來是一道淺溝，不是凸線。
+// 現在任何寫進來的粗細都歸到兩階：≥0.75 當外輪廓、其餘當細部；≥1.2 照原值（牆上角花 1.5）。
+// 外輪廓 1.5（跟角花一樣粗）、細部 1.0：12/04 17:3x 他看了 Gemini 生的參考說「生圖的花磚也太好看」，參考裡母題的線跟角花一樣粗。
+export const W_EDGE = Number(process.env.TILE_W_EDGE ?? 1.5);
+export const W_FINE = Number(process.env.TILE_W_FINE ?? 1.0);
+const lw = (w) =>
+  w === W_EDGE || w === W_FINE || w >= 1.2 ? w : w >= 0.75 ? W_EDGE : W_FINE;
 
 // 只有凸線
 export const line = (d, w = W_FINE) =>
-  `<path class="arc" d="${d}" style="stroke-width:${w}"/>`;
+  `<path class="arc" d="${d}" style="stroke-width:${lw(w)}"/>`;
 // 填色。預設＝會遮擋（occ）＋外輪廓凸線；w:0 或 nl＝只填色不描線。
 // 全部走 occ：凸線層整層疊在填色層上面，細節色塊若只畫在填色層，會被同一個物件在凸線層的遮擋色蓋掉
 // （12/04 第二輪實際發生：鳳梨的鱗、葉子的深淺、百合的紫紋一起不見）。所以凸線層照原本的前後順序把每一塊都重畫一次。

@@ -58,30 +58,26 @@ function food() {
       leafAt(0.5, -15.5, -38, 10, 3, leafL, leafD, { bend: 1.2 }),
   );
 
-  // 鳳梨：深色的身體上一格一格的鱗，每格一筆亮釉；頂上一叢冠葉（只用色塊，不描線）
+  // 鳳梨：深色的身體上凸起的菱格，每格一筆亮釉；頂上一叢冠葉，每片都有凸線
+  // （12/04 17:1x 他說美食的邊「蠻糟的」：烘出來冠葉沒有凸線、鳳梨只剩一顆顆圓點，菱格線不見了）
   const rx = 11.6,
     ry = 16.8;
-  const lat = ellipseLattice(rx, ry, 4.2, 38);
-  const crown = [-58, -38, -19, 0, 19, 38, 58]
-    .map((a, i) => {
-      const L = [9, 12, 14.5, 16, 14.5, 11.5, 8.5][i];
-      const dark = i % 2 ? leafD : tone(QING, 0.5, 0.9);
-      return leafAt(
-        0,
-        -15,
-        -90 + a,
-        L,
-        2,
-        i % 2 ? leafL : tone(QING, 0.72, 0.7),
-        dark,
-        {
-          bend: a < 0 ? -1.4 : 1.4,
-          pow: 0.5,
-          w: 0,
-          rib: false,
-        },
-      );
-    })
+  const lat = ellipseLattice(rx, ry, 4.6, 38, 0.97);
+  // 後排三片先畫、前排兩片壓在上面，葉子少一點，凸線才不會糊成一團
+  const crown = [
+    [-34, 12, tone(QING, 0.5, 0.9), leafD],
+    [34, 11.5, tone(QING, 0.5, 0.9), leafD],
+    [0, 16, leafL, leafD],
+    [-15, 14, tone(QING, 0.72, 0.7), tone(QING, 0.5, 0.9)],
+    [15, 13.5, tone(QING, 0.72, 0.7), tone(QING, 0.5, 0.9)],
+  ]
+    .map(([a, L, light, dark]) =>
+      leafAt(0, -14.5, -90 + a, L, 2.6, light, dark, {
+        bend: a < 0 ? -1.6 : a > 0 ? 1.6 : 0.6,
+        pow: 0.5,
+        rib: false,
+      }),
+    )
     .join('');
   const pineapple = G(
     'translate(-11.5 -1) rotate(-16)',
@@ -103,16 +99,21 @@ function food() {
           const k = 1 - ((x * x) / (rx * rx) + (y * y) / (ry * ry)) * 0.9; // 越外圈越暗
           return (
             `<g transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(-8)})">` +
-            fill(ellipseD(1.95, 1.45), tone(ZHUAN, 0.5 + 0.14 * k, 0.95), {
-              nl: true,
-            }) +
-            fill(ellipseD(1.05, 0.42, -0.2, -0.75), tone(BUTTER, 0.9, 0.7), {
+            fill(
+              ellipseD(1.5, 1.1, 0, 0.3),
+              tone(ZHUAN, 0.5 + 0.14 * k, 0.95),
+              {
+                nl: true,
+              },
+            ) +
+            fill(ellipseD(0.9, 0.36, -0.2, -0.45), tone(BUTTER, 0.9, 0.7), {
               nl: true,
             }) +
             '</g>'
           );
         })
-        .join(''),
+        .join('') +
+      line(lat.lines, W_FINE),
   );
 
   // 香蕉：沿曲線長的帶子，一半金黃、一半深一階的黃，兩頭帶綠，果柄一點深褐。
