@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T21:50:41+08:00",
-    "zhCommitHead": "52ba46db03",
+    "lastUpdated": "2026-12-04T23:51:51+08:00",
+    "zhCommitHead": "f6b1cd560b",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -84,9 +84,9 @@
       },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 16,
-        "metadata_stale": 4,
+        "metadata_stale": 3,
         "missing": 0,
         "orphan": 0
       },
@@ -41596,8 +41596,8 @@
           "sourceContentHash": "sha256:c319037b014f6d92",
           "sourceBodyHash": "sha256:e70331ca189709d8",
           "translatedAt": "2026-12-04T11:51:10.130987+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "f6b1cd56",
+          "translationLastModified": "2026-12-04T21:50:41+08:00",
           "inferred": false,
           "footnoteDefs": 100,
           "bytes": 81565,
@@ -218036,20 +218036,18 @@
         "hi": {
           "path": "hi/Geography/chiayi-county.md",
           "translatedFrom": "Geography/嘉義縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:8a5f68953035c21c",
           "sourceBodyHash": "sha256:a01c05f219edf7a3",
-          "translatedAt": "2026-09-26T00:52:39.482739+00:00",
+          "translatedAt": "2026-12-04T13:54:40.079078+00:00",
           "translationLastCommit": "2077c41c",
           "translationLastModified": "2026-11-19T01:18:05+08:00",
           "inferred": false,
           "footnoteDefs": 30,
-          "bytes": 123372,
+          "bytes": 134013,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Geography/chiayi-county.md",
