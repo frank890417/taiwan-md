@@ -3,12 +3,13 @@
   "shots": [
     {
       "n": 1,
-      "targets": [".b-cover-bar", ".b-cover-main", ".b-cover-plate"],
-      "viewport": 1000,
+      "targets": [".b-cover-main", ".b-cover-plate .b-wall"],
+      "viewport": 820,
       "dpr": 2,
       "margin": 0,
       "side": 1080,
-      "alt": "識別手冊 v3 封面：花磚標誌與 Taiwan.md 標準字，下方是 20 × 8 的花磚牆。"
+      "alt": "識別手冊 v3 封面：花磚標誌與 Taiwan.md 標準字、一句話說明，下方是花磚牆。",
+      "fit": "cover"
     },
     {
       "n": 2,
