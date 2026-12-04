@@ -313,7 +313,7 @@ section{margin-top:72px;border-top:1px solid #cfc8b9;padding-top:16px}
 .one{max-width:860px;color:#3b4a4c;margin:8px 0}
 blockquote{margin:12px 0 16px;padding:10px 16px;border-left:3px solid ${LIGHT.ground};background:#ebe6db;max-width:52em;font-size:15px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;align-items:start}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:20px;align-items:start}
-table.trio td i{display:inline-block;vertical-align:middle;margin-right:8px;width:22px;height:22px}table.trio{max-width:900px;margin-top:18px}
+table.sw.trio td i{display:inline-block;vertical-align:middle;margin-right:8px;width:22px;height:22px}table.trio{max-width:900px;margin-top:18px}
 figure{margin:0}.stage{background:#efece6;border-radius:4px;overflow:hidden}.stage.dk{background:${SURF.dark}}.stage canvas{display:block;width:100%;height:auto}
 figcaption{margin-top:8px;font-size:14px;color:#3b4a4c}figcaption b{display:block;font-size:16px;color:#1d2a2c}
 .st{white-space:pre-line;margin:6px 0 0;font:12.5px/1.6 ui-monospace,Menlo,monospace;color:#5b6668}
