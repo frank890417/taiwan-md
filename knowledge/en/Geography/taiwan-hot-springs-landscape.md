@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan Hot Springs Landscape'
-description: 'From "Witch''s Hot Spring" to the top 15 global hot spring destination—how tectonic collision cooks this island''s healing remedy'
+title: "Taiwan's Hot Spring Landscapes"
+description: 'In 1893, German camphor merchant Georg Ole discovered scalding sulfurous waters in Beitou, which Han Chinese locals called "Witch Soup"; three years later, Japanese businessman Genji Hirata opened "Tenguan," Taiwan''s first hot spring inn. The annual collision of the Eurasian Plate and the Philippine Sea Plate at a rate of 7 to 8 cm creates over 150 hot spring sites across the island, ranking among the top 15 densest in the world: from Beitou''s volcanic springs and Jiaoxi''s plain-land "Beauty Soup" to Zhiben''s canyon wild streams and Guanziling''s unique black mud springs, these sites collectively fuel a tourism industry worth tens of billions of NTD annually.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'hot springs',
-    'geology',
-    'volcanoes',
-    'hot spring culture',
-    'tourism',
-    'plate tectonics',
+    'Hot Springs',
+    'Geology',
+    'Volcano',
+    'Hot Spring Culture',
+    'Tourism',
+    'Plate Tectonics',
   ]
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-09-27T23:29:49+08:00'
+translatedAt: '2026-12-04T20:22:28.142675+00:00'
 ---
 
 # Taiwan Hot Springs Landscape
