@@ -1,184 +1,187 @@
 ---
 import ReadingPathStep from './ReadingPathStep.astro';
-import type { Lang } from '../config/languages';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import { getCategoryConfigs } from '../utils/categoryConfig';
 
-interface ReadingPathStep {
+interface Step {
   href: string;
   title: string;
   description: string;
-  time: string;
-}
-
-interface ReadingPathFooterItem {
-  icon: string;
-  label: string;
+  minutes: number;
+  category: string;
+  image?: string;
 }
 
 interface Props {
-  lang?: Lang;
   title: string;
   subtitle: string;
-  /** 2026-11-19 起不顯示（五篇預設全部展開）；首頁樣板仍會傳，留著不報錯 */
-  shortLabel?: string;
-  moreLabel?: string;
-  steps: ReadingPathStep[];
-  footerItems: ReadingPathFooterItem[];
+  /** 分鐘的單位字（home.readingPath.footer.minutesUnit） */
+  minutesUnit: string;
+  steps: Step[];
   continueHref: string;
   continueLabel: string;
 }
 
-const {
-  lang = 'zh-TW',
-  title,
-  subtitle,
-  steps,
-  footerItems,
-  continueHref,
-  continueLabel,
-} = Astro.props;
-
-const isEn = lang === 'en';
+const { title, subtitle, minutesUnit, steps, continueHref, continueLabel } =
+  Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const configs = getCategoryConfigs(t) as Record<string, { name: string }>;
+// 十三個語言的標題字串開頭都有 📖，建站時會換成行線圖示。書單不放圖示，
+// 在這裡去掉開頭的符號；西班牙文的 ¿ 是字的一部分，留著。
+const cleanTitle = title.replace(/^[^\p{L}\p{N}¿¡]+/u, '');
 ---
 
 {
   /*
-  Phase 4 leaf migration #6: ReadingPath.astro
-  ────────────────────────────────────────────
-  - Scoped <style> block removed entirely
-  - All classes → Tailwind atomic utilities
+  ReadingPath — 首頁「不知道從哪開始？」
 
-  Tricky bits:
-  1. The section's SVG pattern overlay (::before) is preserved via
-     the arbitrary [&::before]: variant with the exact data-URL
-  2. The vertical connector line through numbered markers (also a
-     ::before) uses a second arbitrary [&::before]: on reading-path-list
-     with the same calc()-based left position and 180deg gradient
-  3. The gradient backgrounds on container, number marker, and continue
-     button all use arbitrary bg-[linear-gradient(...)]
-  4. EN vs ZH heading weight/spacing branches on the `isEn` boolean
+  2026-12-04 花磚識別 v3（首頁方案第 1 節）：改成一份排好版的五篇書單，跟展廳扉頁的
+  目次同一種東西：數字、標題、細線。左欄是標題、副標與骰子（RandomDiscovery，由
+  `after` slot 放進來），桌機上捲動時留在視窗裡；右欄五列，每列是大數字、分類與
+  時間一行小字、襯線標題、摘要（CSS 收三行）、文章自己的封面。沒有封面的那一列
+  文字佔滿，不留空框。960px 以下單欄：標題、五列、骰子。
 
-  The 3-column grid layout (marker / content / time) with centered
-  alignment uses [grid-template-columns:...] arbitrary property because
-  Tailwind's grid-cols-N scale doesn't map to rem columns.
+  拿掉的：薄荷綠漸層容器與斜紋、綠色漸層圓圈數字與連接線、白色圓角步驟卡、
+  置中與綠字、時間膠囊、底部重複副標的統計一行。顏色全部是 token，深色模式不用
+  另寫規則。class 名字不帶 card（dark-polish.css 會在深色改帶 card 的元素底色）。
 
-  2026-11-19 首頁第一期：多一個 `after` slot。首頁把骰子（RandomDiscovery）放進來，
-  跟閱讀路徑併成同一區「不知道從哪開始？」。沒有傳 slot 的地方輸出不變。
-
-  2026-11-19 哲宇回饋：「展開完整路徑，這個不要藏起來」。五篇預設全部顯示，
-  拿掉 <details> 收合與「短程閱讀」「展開完整路徑」兩行標籤（字串鍵還在
-  src/i18n/reading-path.ts，沒有刪）。底部整理成一致的置中結構：統計一行小字，
-  有 `after` slot 時兩個行動（骰子、繼續探索）排在骰子元件裡同一排，這裡就不另外
-  輸出綠色漸層的繼續按鈕；沒有 slot 時照舊輸出繼續連結，但樣式改成 token 色的細框。
-  底部的顏色都換成 token（--color-ink、--color-ink-soft、--home-rule），深色模式不靠
-  dark-polish.css 的色碼抓法。上半的綠色場景底與步驟卡沒有動。
+  沒有傳 `after` slot 時，左欄放一個「繼續探索」文字連結（追蹤標記照舊）。
 */
 }
-<section
-  class:list={[
-    'relative mx-auto my-24 max-w-[900px] overflow-hidden rounded-[20px] border border-[rgba(34,197,94,0.1)] bg-[image:var(--scene-nature-bg)] px-8 py-12',
-    "before:absolute before:inset-0 before:content-[''] before:opacity-40 before:[background:url(\"data:image/svg+xml,%3Csvg_width='40'_height='40'_viewBox='0_0_40_40'_xmlns='http://www.w3.org/2000/svg'%3E%3Cg_fill='%2322c55e'_fill-opacity='0.03'_fill-rule='evenodd'%3E%3Cpath_d='m0_40_40-40h-40z'/%3E%3Cpath_d='m0_40_40-40h-40z'_transform='scale(.5)_translate(40_0)'/%3E%3C/g%3E%3C/svg%3E\")]",
-    'max-[768px]:mx-4 max-[768px]:my-16 max-[768px]:px-4 max-[768px]:py-8',
-  ]}
->
-  <div class="relative z-[2] mb-12 text-center">
-    <h2
-      class:list={[
-        "mb-4 font-['jf-lanyangming','Noto_Serif_TC','Source_Han_Serif_TC',serif] text-[2.2rem] font-light text-[#166534] max-[768px]:text-[1.8rem]",
-        { 'font-extrabold tracking-[0.05em]': isEn },
-      ]}
-    >
-      {title}
-    </h2>
-    <p
-      class="text-[1.2rem] font-semibold leading-relaxed text-[#16a34a] max-[768px]:text-base"
-    >
-      {subtitle}
-    </p>
-  </div>
-
-  <div
-    class="relative z-[2] [--step-marker-column:4.5rem] [--step-content-column:28rem] [--step-time-column:6rem] [--step-column-gap:1.5rem] [--step-layout-width:calc(var(--step-marker-column)+var(--step-content-column)+var(--step-time-column)+(var(--step-column-gap)*2))] before:absolute before:left-[calc(50%-(var(--step-layout-width)/2)+(var(--step-marker-column)/2))] before:top-16 before:bottom-16 before:z-[1] before:w-[3px] before:rounded-[2px] before:bg-[image:var(--scene-nature-step-line)] before:content-[''] max-[768px]:before:hidden"
-  >
-    {steps.map((step, index) => <ReadingPathStep step={step} index={index} />)}
-  </div>
-
-  <div class="rp-foot">
-    <p class="rp-stats">
-      {
-        footerItems.map((item, index) => (
-          <span class="rp-stat">
-            {index > 0 && (
-              <span class="rp-sep" aria-hidden="true">
-                {' '}
-                |{' '}
-              </span>
-            )}
-            {item.icon} <strong>{item.label}</strong>
-          </span>
-        ))
-      }
-    </p>
-    {
-      Astro.slots.has('after') ? (
-        <slot name="after" />
-      ) : (
-        <a
-          href={continueHref}
-          data-ga-section="reading_path"
-          data-ga-label="continue"
-          class="rp-continue-btn"
-        >
-          {continueLabel}
-        </a>
-      )
-    }
+<section class="rp" aria-labelledby="rp-heading">
+  <div class="home-wrap">
+    <div class="rp-grid">
+      <header class="rp-head">
+        <div class="rp-headtext">
+          <h2 id="rp-heading" class="home-title">{cleanTitle}</h2>
+          <p class="home-lead">{subtitle}</p>
+        </div>
+        <div class="rp-aside">
+          {
+            Astro.slots.has('after') ? (
+              <slot name="after" />
+            ) : (
+              <a
+                href={continueHref}
+                class="home-link"
+                data-ga-section="reading_path"
+                data-ga-label="continue"
+              >
+                {continueLabel}
+              </a>
+            )
+          }
+        </div>
+      </header>
+      <ol class="rp-list">
+        {
+          steps.map((step, index) => (
+            <li class="rp-item">
+              <ReadingPathStep
+                step={step}
+                index={index}
+                meta={`${configs[step.category]?.name ?? step.category} · ${step.minutes} ${minutesUnit}`}
+              />
+            </li>
+          ))
+        }
+      </ol>
+    </div>
   </div>
 </section>
 
 <style>
-  /* 底部：整區置中，跟上面的步驟卡同一條中線 */
-  .rp-foot {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-5);
-    margin-block-start: var(--space-6);
+  .rp {
+    margin-block: var(--home-gap-lg);
+  }
+  .rp-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    column-gap: clamp(2rem, 5vw, 6rem);
+    align-items: start;
     border-block-start: 1px solid var(--home-rule);
-    padding-block-start: var(--space-6);
-    text-align: center;
+    padding-block-start: var(--home-gap-sm);
   }
-  .rp-foot > :global(div) {
-    align-self: stretch;
+  .rp-head {
+    position: sticky;
+    top: 6rem;
   }
-  .rp-stats {
+  .rp-head .home-lead {
+    max-width: 22em;
+  }
+  .rp-aside {
+    margin-block-start: var(--space-6);
+  }
+  .rp-list {
     margin: 0;
-    font-family: var(--font-interface);
-    font-size: 0.88rem;
-    font-weight: 500;
-    line-height: 1.7;
+    padding: 0;
+    list-style: none;
+  }
+  .rp-item {
+    margin: 0;
+    border-block-end: 1px solid var(--home-rule);
+  }
+  .rp-item:first-child :global(.rp-step) {
+    padding-block-start: 0.35rem;
+  }
+
+  /* 骰子那一組搬進左欄：靠起點對齊、兩顆上下排、圓角收到 4px */
+  .rp-aside :global(.rd) {
+    align-items: flex-start;
+    gap: var(--space-4);
+    text-align: start;
+  }
+  .rp-aside :global(.rd-lead) {
+    max-width: 22em;
+    font-size: 0.95rem;
+    font-weight: 400;
     color: var(--color-ink-soft);
   }
-  .rp-stats strong {
-    font-weight: 600;
-    color: var(--color-ink-soft);
+  .rp-aside :global(.rd-actions) {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
   }
-  .rp-sep {
-    color: var(--home-rule-strong);
+  .rp-aside :global(.rd-btn),
+  .rp-aside :global(.rd-actions > a) {
+    width: min(19rem, 100%);
+    min-height: 56px;
+    border-radius: 4px;
   }
-  .rp-continue-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: auto;
-    min-height: 48px;
-    border: 1px solid var(--home-rule-strong);
-    border-radius: var(--radius-chip);
-    padding: 0.7rem 1.5rem;
-    font-family: var(--font-interface);
-    font-weight: 700;
-    color: var(--color-ink);
-    text-decoration: none;
+
+  @media (max-width: 960px) {
+    .rp-grid {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: var(--home-gap-md);
+    }
+    .rp-head {
+      position: static;
+      display: contents;
+    }
+    .rp-headtext {
+      order: 1;
+    }
+    .rp-list {
+      order: 2;
+    }
+    .rp-aside {
+      order: 3;
+      margin-block-start: 0;
+    }
+    .rp-aside :global(.rd-actions) {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+  @media (max-width: 640px) {
+    .rp-aside :global(.rd-actions) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .rp-aside :global(.rd-btn),
+    .rp-aside :global(.rd-actions > a) {
+      width: 100%;
+    }
   }
 </style>

@@ -17,7 +17,7 @@
  *    4 直接能用的        tools_band          ToolsBand（新）
  *    5 分類格            category_grid       TopicIndex（同大小的主題索引，含一格總覽）
  *    6 四展廳            exhibition_halls    HallBook（第三期：四章一本書，見下）
- *    7 不知道從哪開始？  reading_path        ReadingPath + RandomDiscovery（併成一區）
+ *    7 不知道從哪開始？  reading_path        ReadingPath + RandomDiscovery（併成一區；12-04 改書單）
  *                        random_discovery
  *    8 人                people              PeopleSection（新；內含 community_feedback）
  *    9 最近              recent_updates      RecentUpdates（改成最近新進的文章）
@@ -53,7 +53,6 @@
  * （改版前首頁帶著 20 KB 的程式註解）。
  */
 import { categoryList } from '../utils/categoryConfig';
-import { readingPathLabels } from '../i18n/reading-path';
 import '../styles/home-sections.css';
 import '../styles/home-halls.css';
 import '../styles/home-bands.css';
@@ -114,32 +113,18 @@ const readingPathSteps = readingCandidates
     return true;
   })
   .slice(0, 5)
+  // 2026-12-04 書單改版：多帶分類與封面；摘要不在這裡截（英文 60 個字元只剩
+  // 半句），改由 ReadingPathStep 的 CSS 收三行。
   .map((a) => ({
     href: a.href,
     title: a.title,
-    description:
-      a.description.length > 60
-        ? a.description.slice(0, 57) + '...'
-        : a.description,
-    time: `${a.readingTime} min`,
+    description: a.description,
+    minutes: a.readingTime,
+    category: a.cat,
+    image: a.image || undefined,
   }));
 
-const totalTime = readingPathSteps.reduce(
-  (sum, s) => sum + parseInt(s.time),
-  0,
-);
-
-const readingPathFooterItems = [
-  {
-    icon: '⏱️',
-    label: `${t('home.readingPath.footer.totalLabel')} ${totalTime} ${t('home.readingPath.footer.minutesUnit')}`,
-  },
-  {
-    icon: '🎯',
-    label: `${readingPathSteps.length} ${t('home.readingPath.footer.domainsLabel')}`,
-  },
-  { icon: '🌟', label: t('home.readingPath.footer.getToKnow') },
-];
+const totalTime = readingPathSteps.reduce((sum, s) => sum + s.minutes, 0);
 ---
 
 <Layout
@@ -206,16 +191,14 @@ const readingPathFooterItems = [
         subtitle={t('home.readingPath.subtitle')
           .replace('{count}', String(readingPathSteps.length))
           .replace('{minutes}', String(totalTime))}
-        shortLabel={`${readingPathLabels[lang][0]} · ${readingPathSteps.slice(0, 2).reduce((sum, step) => sum + parseInt(step.time), 0)} ${t('home.readingPath.footer.minutesUnit')}`}
-        moreLabel={`${readingPathLabels[lang][1]} · ${totalTime} ${t('home.readingPath.footer.minutesUnit')}`}
+        minutesUnit={t('home.readingPath.footer.minutesUnit')}
         steps={readingPathSteps}
-        footerItems={readingPathFooterItems}
         continueHref="#categories"
         continueLabel={t('home.readingPath.continue')}
       >
         <div slot="after" id="random-discovery" data-ga-view="random_discovery">
           {
-            /* 閱讀路徑底部的兩個行動排在同一排：骰子（主要）＋繼續探索（次要）。
+            /* 書單左欄的兩個行動：骰子（主要）＋繼續探索（次要），桌機上下排。
               繼續探索的追蹤標記照舊是 reading_path／continue。 */
           }
           <RandomDiscovery>
