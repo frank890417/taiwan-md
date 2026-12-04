@@ -94,8 +94,20 @@ fi
 # re-stamp，不是登入（2026-08-26 07:37 與 13:48 各一次，當時登入其實沒恢復，停到 08-27）。
 # 掃全部 main*.log 而不是只看最近 70 分鐘：機器睡著或本檔沒跑到的那一小時，不該讓一次登入
 # 永遠被漏掉。每個檔各自掃（檔內時間是順的），取最新的日期。
+#
+# 2026-12-04 補第三種形狀：12-03 哲宇在 mouhouse 重新登入後，routine 照常產出，看門狗卻一直
+# 沒認出這次登入（#2091 開著、登入日卡在 11-02、只記「登入日可能過時」，也就不會在第 25 天
+# 預警下一次過期）。`clearing latched` 那行只在 app 記憶體裡還留著過期紀錄時才印，app 重開或
+# 更新過（12-02 有新版）就整行不出現。新版每次真的登入都會印：
+#   [signin] cookie sessionKey set: key seen for the first time since the app started; 672 h left
+# 新登入拿到滿額（672 h）；每六小時的 `sessionKeyV3 … 666 h left` 是同一把 key 的重蓋，不是登入，
+# 字面上就不會被 `sessionKey set` 對到。門檻放 600 h，舊 key 重設不算。
 real_login_dates(){
   awk '
+    /\[signin\] cookie sessionKey set: key seen for the first time since the app started; [0-9]+ h left/ {
+      if (match($0, /; [0-9]+ h left/) && substr($0, RSTART + 2, RLENGTH - 9) + 0 >= 600) print $1
+      next
+    }
     /ASWebAuth completed: \{ success: true/ { print $1; next }
     /\[Auth\] Using system browser for: \/login\// { bday=$1; next }
     /\[oauth\] clearing latched session_stale_relogin failures/ {
@@ -108,15 +120,39 @@ real_login_dates(){
     }
     END { if (pend != "") print pday }' "$1" 2>/dev/null
 }
+# ── 二之二、log 認不出登入那一行時，用結果推（2026-12-04 補）──────────────────────
+# 上面三種形狀都是 app 的 log 字樣，app 一改版就可能全部失效（12-03 就是這樣）。
+# 有效的尺是結果：`session_stale_relogin`（伺服器說這次登入太舊）不會自己好，只有人登入才會好。
+# 所以「最後一筆 stale_relogin 之後，排程有 3 筆以上 Confirmed task run、0 筆 Cleared stale
+# pending dispatch，而且最後一筆已經是 2 小時前」＝ 中間一定有人登入過。
+# 日期取最後一筆 stale_relogin 那天（登入在它之後，取早的那端，估早比估晚安全）。
+# 只認 stale_relogin，不認 `Refresh token expired`：後者 app 會自己換 token（09-11 那次）。
+# 還在發生的過期（最後一筆在 2 小時內）一律不推，那時該走的是上面的 critical。
+recovered_login_date(){
+  local logs=("$HOME"/Library/Logs/Claude/main*.log) last last_epoch ok_n bad_n
+  last=$(cat "${logs[@]}" 2>/dev/null | grep -F 'session_stale_relogin' \
+    | awk '{print $1" "$2}' | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9:]{8}$' | sort | tail -1)
+  [ -n "$last" ] || return 0
+  last_epoch=$(date -j -f '%Y-%m-%d %H:%M:%S' "$last" +%s 2>/dev/null) || return 0
+  [ $(( NOW - last_epoch )) -ge 7200 ] || return 0
+  ok_n=$(cat "${logs[@]}" 2>/dev/null | awk -v s="$last" '($1" "$2) > s' | grep -c -F 'Confirmed task run' || true)
+  bad_n=$(cat "${logs[@]}" 2>/dev/null | awk -v s="$last" '($1" "$2) > s' | grep -c -F 'Cleared stale pending dispatch' || true)
+  [ "${ok_n:-0}" -ge 3 ] && [ "${bad_n:-0}" -eq 0 ] && echo "${last%% *}"
+  return 0
+}
 NEW_LOGIN=0
-LOG_LOGIN=$(for f in "$HOME"/Library/Logs/Claude/main*.log; do real_login_dates "$f"; done | sort | tail -1)
+SEEN_LOGIN=$(for f in "$HOME"/Library/Logs/Claude/main*.log; do real_login_dates "$f"; done | sort | tail -1)
+INFERRED_LOGIN=$(recovered_login_date)
+LOG_LOGIN=$(printf '%s\n%s\n' "$SEEN_LOGIN" "$INFERRED_LOGIN" | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | sort | tail -1)
+LOGIN_HOW="在 log 裡看到"
+[ -n "$LOG_LOGIN" ] && [ "$LOG_LOGIN" != "$SEEN_LOGIN" ] && LOGIN_HOW="由最後一次登入過期之後排程連續成功推得"
 FILE_LOGIN=""; [ -r "$LOGIN_FILE" ] && FILE_LOGIN=$(cat "$LOGIN_FILE")
 LOGIN_DATE=$(printf '%s\n%s\n' "$FILE_LOGIN" "$LOG_LOGIN" | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | sort | tail -1)
 if [ -n "$LOG_LOGIN" ] && [ "$LOG_LOGIN" = "$LOGIN_DATE" ] && [ "$LOG_LOGIN" != "$FILE_LOGIN" ]; then
   if [ "$DRY" = 1 ]; then
-    say "[dry-run] log 裡有比登入日檔更新的登入（${FILE_LOGIN:-無} → $LOG_LOGIN），正式跑會回寫"
+    say "[dry-run] ${LOGIN_HOW}比登入日檔更新的登入（${FILE_LOGIN:-無} → ${LOG_LOGIN}），正式跑會回寫"
   else
-    echo "$LOG_LOGIN" > "$LOGIN_FILE"; say "偵測到新登入，登入日由 ${FILE_LOGIN:-無} 改為 $LOG_LOGIN"; NEW_LOGIN=1
+    echo "$LOG_LOGIN" > "$LOGIN_FILE"; say "偵測到新登入（${LOGIN_HOW}），登入日由 ${FILE_LOGIN:-無} 改為 $LOG_LOGIN"; NEW_LOGIN=1
   fi
 fi
 DAYS_SINCE=""; if [ -n "${LOGIN_DATE:-}" ]; then
@@ -157,7 +193,7 @@ say "level=$LEVEL hits=$HIT_N confirmed_after=$CONFIRMED_AFTER stale_after=$STAL
 if [ "$NEW_LOGIN" = 1 ] && [ "$LEVEL" = "ok" ] && command -v gh >/dev/null; then
   NEXT_EXPIRY=$(date -j -v+"${EXPIRY_DAYS}"d -f '%Y-%m-%d' "$LOGIN_DATE" '+%Y-%m-%d' 2>/dev/null || echo "約 ${EXPIRY_DAYS} 天後")
   for N in $(gh issue list -R "$REPO" --label auth-stale --state open --json number --jq '.[].number' 2>/dev/null); do
-    gh issue close "$N" -R "$REPO" --comment "看門狗在 log 裡看到 ${LOGIN_DATE} 重新登入，登入日已更新，這張先關。下次預估 ${NEXT_EXPIRY} 前後過期，第 ${WARN_AT_DAYS} 天會再開一張提醒。🧬" >/dev/null 2>&1 \
+    gh issue close "$N" -R "$REPO" --comment "看門狗${LOGIN_HOW} ${LOGIN_DATE} 重新登入，登入日已更新，這張先關。下次預估 ${NEXT_EXPIRY} 前後過期，第 ${WARN_AT_DAYS} 天會再開一張提醒。🧬" >/dev/null 2>&1 \
       && say "登入已續，關閉 auth-stale issue #$N"
   done
 fi
