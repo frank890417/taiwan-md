@@ -93,6 +93,12 @@ export interface Props {
   /** 是否顯示查證狀態 pill。預設：premium / detailed / row 顯示，compact 不顯示
    * （sidebar 密度太窄，塞徽章會擠壓標題）。呼叫端通常不用傳，讓 density 決定。 */
   stageBadge?: boolean;
+  /** row 變體最前面的小方形縮圖 URL（選用，預設沒有，其他 row 使用處不受影響）。
+   * 2026-12-04 首頁書頁延伸閱讀（哲宇：「有可能可以有排得很漂亮的小縮圖嗎？」）。
+   * 呼叫端給已經裁好的小圖（scripts/tools/article-thumbs.mjs），沒有封面就給分類花磚 */
+  rowThumb?: string;
+  /** rowThumb 是分類花磚而不是文章自己的圖（加 is-tile，樣式可以分開處理） */
+  rowThumbIsTile?: boolean;
 }
 
 const {
@@ -117,6 +123,8 @@ const {
   curation = null,
   curationReason = null,
   stageBadge,
+  rowThumb,
+  rowThumbIsTile = false,
 } = Astro.props;
 
 // 2026-07-26: the citation-count tooltip was a hardcoded zh-TW「引用」, so every
@@ -206,6 +214,23 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         style={`background: ${categoryColor};`}
         aria-hidden="true"
       />
+    )
+  }
+  {
+    density === 'row' && rowThumb && (
+      <span
+        class:list={['article-card-rowthumb', { 'is-tile': rowThumbIsTile }]}
+        aria-hidden="true"
+      >
+        <img
+          src={rowThumb}
+          alt=""
+          width="160"
+          height="160"
+          loading="lazy"
+          decoding="async"
+        />
+      </span>
     )
   }
   {
@@ -653,6 +678,25 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   }
   .article-card.is-row .article-card-pillgroup .article-card-pill {
     margin-top: 0;
+  }
+  /* row 小縮圖（rowThumb）：固定方形，蓋掉全站 img 的 400px 上限與 12px 圓角 */
+  .article-card.is-row .article-card-rowthumb {
+    flex-shrink: 0;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    overflow: hidden;
+    border-radius: 3px;
+    background: #f1f5f9;
+  }
+  .article-card.is-row .article-card-rowthumb img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
   }
   .article-card.is-row .article-card-stage {
     font-size: 0.68rem;

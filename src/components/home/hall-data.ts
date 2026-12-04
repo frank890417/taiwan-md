@@ -6,7 +6,7 @@
  * 依語言的快取：13 個語言的首頁加上 65 個展廳頁都要用，一個語言只掃一次。
  */
 import matter from 'gray-matter';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve, join, basename } from 'node:path';
 import type { HallId } from '../../data/halls';
 import { CONTENT_CATEGORY_FOLDERS } from '../../config/categories.mjs';
@@ -21,6 +21,27 @@ export interface PickArticle {
   description: string;
   image: string;
   featured?: boolean;
+  /** 小方形縮圖：封面的 160px 版（scripts/tools/article-thumbs.mjs 產生）；
+   *  沒有封面或還沒產生時是那個分類的花磚 */
+  thumb: string;
+  /** thumb 是分類花磚（不是文章自己的圖） */
+  thumbIsTile: boolean;
+}
+
+// 縮圖路徑規則跟 scripts/tools/article-thumbs.mjs 的 thumbPathOf 一樣，兩邊要一起改
+const RASTER = /\.(webp|jpe?g|png|avif|gif)$/i;
+function thumbOf(image: string, category: string) {
+  if (image.startsWith('/article-images/') && RASTER.test(image)) {
+    const thumb = image
+      .replace(/^\/article-images\//, '/article-images/_thumbs/')
+      .replace(RASTER, '.webp');
+    if (existsSync(resolve(process.cwd(), 'public', thumb.slice(1))))
+      return { thumb, thumbIsTile: false };
+  }
+  return {
+    thumb: `/brand/tile/render/cat-${category}-256.webp`,
+    thumbIsTile: true,
+  };
 }
 
 /**
@@ -45,8 +66,8 @@ const categoryFolders: Record<string, string> = Object.fromEntries(
 const picksMemo = new Map<string, Record<string, PickArticle[]>>();
 
 /**
- * 每個分類最多 max 篇精選（預設兩篇；首頁書頁的延伸閱讀取三篇，2026-12-04 哲宇
- * 「延伸閱讀可以每個有三篇」）：腳註 15 則以上（標成 featured 的 8 則以上），
+ * 每個分類最多 max 篇精選（預設兩篇；首頁書頁的延伸閱讀取五篇，2026-12-04 哲宇
+ * 「延伸閱讀可以每個有三篇」→「五篇好了」）：腳註 15 則以上（標成 featured 的 8 則以上），
  * featured 優先、再依腳註數；同一廳裡標題前四個字相同的只留一篇。
  */
 export function getHallPicks(
@@ -78,6 +99,7 @@ export function getHallPicks(
         // Two-tier threshold: featured articles at ≥8fn, others at ≥15fn
         const threshold = data.featured ? 8 : 15;
         if (fnCount >= threshold) {
+          const image = typeof data.image === 'string' ? data.image : '';
           picks.push({
             title: data.title || basename(file, '.md'),
             href: `${langUrlPrefix}/${slug}/${encodeURIComponent(basename(file, '.md'))}`,
@@ -85,8 +107,9 @@ export function getHallPicks(
             footnotes: fnCount,
             readingTime: data.readingTime || 10,
             description: data.description || '',
-            image: typeof data.image === 'string' ? data.image : '',
+            image,
             featured: data.featured || false,
+            ...thumbOf(image, slug),
           });
         }
       }
@@ -97,8 +120,8 @@ export function getHallPicks(
         if (a.featured !== b.featured) return a.featured ? -1 : 1;
         return b.footnotes - a.footnotes;
       })
-      // 多留一篇候補，同廳去重刪掉的位置才補得回來（max=2 時跟原本的 3 一樣，其他頁不變）
-      .slice(0, max + 1);
+      // 多留候補，同廳去重刪掉的位置才補得回來（max=2 時跟原本一樣留 3 篇，其他頁不變）
+      .slice(0, max === 2 ? 3 : max + 3);
   }
 
   // Hall-level dedup: remove near-duplicate titles across categories in same hall

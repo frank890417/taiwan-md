@@ -1,10 +1,12 @@
 // 紙紋：Paper001（ambientCG，CC0）的顏色貼圖明暗 × 法線貼圖打左上光，輸出灰階、平均約 0.96 的 multiply 圖。
-// 用法：node docs/brand/paper/grain.mjs <解壓後的 Paper001_1K-JPG 資料夾> public/brand/paper/paper-grain.webp [強度，預設 2.4]
+// 用法：node docs/brand/paper/grain.mjs <解壓後的 Paper001_1K-JPG 資料夾> public/brand/paper/paper-grain.webp [強度，預設 2.4] [濃淡，預設 0.7]
+// 濃淡：每一點離白色的距離乘上這個倍數。1＝第一版；20:3x 哲宇「背景的紙材質淡30%」→ 0.7。
 // 來源與授權：README.md（同資料夾）。2026-12-04 首頁四展廳那段換紙的材質時做的。
 import { createRequire } from 'node:module';
 const sharp = createRequire(import.meta.url)('sharp');
-const [dir, out, gain = '2.4'] = process.argv.slice(2);
-const G = +gain;
+const [dir, out, gain = '2.4', fade = '0.7'] = process.argv.slice(2);
+const G = +gain,
+  F = +fade;
 const c = await sharp(`${dir}/Paper001_1K-JPG_Color.jpg`)
   .greyscale()
   .raw()
@@ -37,7 +39,8 @@ let sum = 0,
   sq = 0;
 for (let i = 0; i < N; i++) {
   const g = (lum[i] / ml) * (0.55 + 0.45 * (sh[i] / ms)); // 纖維的明暗＋紙面起伏
-  const v = Math.min(1, Math.max(0, 0.965 + G * 0.5 * (g - 1)));
+  const v0 = Math.min(1, Math.max(0, 0.965 + G * 0.5 * (g - 1)));
+  const v = 1 - F * (1 - v0); // 淡一點：離白色的距離縮成 F 倍
   o[i] = Math.round(v * 255);
   sum += v;
   sq += v * v;
