@@ -95,14 +95,14 @@ python3 scripts/tools/threads-api/threads-read.py refresh
 
 `harvest` 的欄位對應（依 2026-12-04 對帳結果）：
 
-| spore-db 欄位 | API 來源                       | 跟 Threads 畫面比                                                   |
-| ------------- | ------------------------------ | ------------------------------------------------------------------- |
-| views         | insights `views`               | 一致。畫面滿一萬會四捨五入成「2.6 萬」，API 給精確數字              |
-| likes         | insights `likes`               | API 比畫面多 0–5%，舊貼文差比較多，原因未查證                       |
-| reposts       | insights `reposts` ＋ `quotes` | 畫面的「轉發」是兩者相加，六則有四則完全一致、兩則差 1              |
-| comments      | insights `replies`             | 一致。包含巢狀回覆，不是只算第一層                                  |
-| shares        | insights `shares`              | 一致（Meta 文件標「開發中」，實測讀得到）                           |
-| （只印出）    | `/conversation` 全部回覆       | 第一層、巢狀、最深幾層、我方、被隱藏各幾則，可能比 `replies` 少幾則 |
+| spore-db 欄位 | API 來源                       | 跟 Threads 畫面比                                                    |
+| ------------- | ------------------------------ | -------------------------------------------------------------------- |
+| views         | insights `views`               | 一致。畫面滿一萬會四捨五入成「2.6 萬」，API 給精確數字               |
+| likes         | insights `likes`               | 差 −1 到 +21 則（API 減畫面），最多約 5%，舊貼文差比較多，原因未查證 |
+| reposts       | insights `reposts` ＋ `quotes` | 畫面的「轉發」是兩者相加，六則有四則完全一致、兩則差 1               |
+| comments      | insights `replies`             | 一致。包含巢狀回覆，不是只算第一層                                   |
+| shares        | insights `shares`              | 一致（Meta 文件標「開發中」，實測讀得到）                            |
+| （只印出）    | `/conversation` 全部回覆       | 第一層、巢狀、最深幾層、我方、被隱藏各幾則，可能比 `replies` 少幾則  |
 
 `--source` 一律是 `threads_api`，跟瀏覽器收成的 `harvest`／`threads` 分得開。
 
@@ -121,8 +121,8 @@ python3 scripts/tools/threads-api/threads-read.py refresh
 
 - #177 的觀看與讚 API 少一點點，可能是 insights 比畫面晚幾分鐘更新（未查證）。
 - 巢狀回覆讀得到：#175 回覆串最深 6 層、#165 最深 5 層，`--show-replies` 照母子關係排。
-- #175 insights 說 79 則回覆，`/conversation` 只回 75 則，少的幾則可能是私人帳號或已刪除的回覆。
-- 權杖換新：12/4 21:25 跑 `refresh` 成功，`whoami` 確認新權杖可用。Meta 文件寫權杖要存在滿 24 小時才能換，實測未滿也成功。
+- #175 insights 說 79 則回覆，`/conversation` 只回 75 則。翻頁沒漏（25 則一頁翻三頁、或一次要 100 則，都是 75），少的幾則可能是私人帳號或已刪除的回覆（未查證）。
+- 權杖換新：12/4 21:25 `refresh` 呼叫成功，換回的權杖 `whoami` 可用。Meta 文件寫權杖要存在滿 24 小時才能換，實測未滿也呼叫成功；到期日本來就在 60 天後，看不出有沒有真的延長。
 
 ## 離線測試
 

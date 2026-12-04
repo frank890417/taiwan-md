@@ -436,7 +436,7 @@ def cmd_harvest(args):
             rec["insight_errors"] = ins_errs
         rec["conversation"] = summarize_conversation(rows)
         # 對帳（2026-12-04，6 則）：Threads 畫面上的「轉發」＝API 的 reposts＋quotes，
-        # 畫面的「回覆」＝insights replies（含巢狀），觀看與分享一致。讚 API 會多 0–5%。
+        # 畫面的「回覆」＝insights replies（含巢狀），觀看與分享一致。讚差 −1 到 +21 則（最多約 5%）。
         reposts = ins.get("reposts")
         if reposts is not None and ins.get("quotes") is not None:
             reposts += ins["quotes"]
