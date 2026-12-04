@@ -34,11 +34,14 @@ const {
 
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
+// 子分類：frontmatter 是 zh-TW 原值，非中文頁查對照表；查不到就不顯示這一格
+const subcategoryText = subcategoryLabel(subcategory, lang);
 
 const homeLabel = t('article.home');
 const homeUrl = translatePath('/');
 const categoryUrl = translatePath(`/${category}`);
 import { iconSvg } from '../icons/taiwan-icons.mjs';
+import { subcategoryLabel } from '../utils/subcategory-label';
 ---
 
 <!--
@@ -91,7 +94,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         style={`color:${categoryColor};`}>{categoryName}</a
       >
       {
-        subcategory && (
+        subcategoryText && (
           <>
             <Fragment
               set:html={iconSvg(
@@ -101,7 +104,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               )}
             />
             <span class="whitespace-nowrap font-['Inter','Satoshi',system-ui,sans-serif] text-[0.78rem] text-[rgba(248,241,233,0.75)]">
-              {subcategory}
+              {subcategoryText}
             </span>
           </>
         )
