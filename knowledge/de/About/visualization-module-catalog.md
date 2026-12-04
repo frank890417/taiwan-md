@@ -1,10 +1,15 @@
 ---
-title: 'Visuelle Modul-Referenz: 19 Wege, Taiwan-Daten zu visualisieren'
-description: 'Live-Beispiele für Taiwans visuelle Artikel-Module — mit echten Taiwan-Daten zu Wohnsituation, Bevölkerung, Gesundheitsversorgung und Parlamentssitzen. Jedes tw-* Modul wird gerendert, zusammen mit den Syntax- und Designprinzipien aus graph.md.'
+title: 'Visualisierungskatalog: Neunzehn Wege, Taiwans Daten zu sehen'
+description: 'Taiwan.mds lebende Beispiele für Artikel-Visualisierungsmodule – rendert jedes der neunzehn tw-* Module einmal mit echten taiwanesischen Wohn-, Bevölkerungs-, Gesundheits- und Parlamentsdaten, als Begleiter zu graph.mds Syntax und Designprinzipien.'
 date: 2026-06-06
 category: 'About'
 tags:
-  ['Datenvisualisierung', 'Wohngerechtigkeit', 'Wohnungspolitik', 'Open Data']
+  [
+    'Datenvisualisierung',
+    'Wohnungsgerechtigkeit',
+    'Wohnpolitik',
+    'Offene Daten',
+  ]
 author: 'Taiwan.md'
 readingTime: 11
 featured: false
@@ -16,340 +21,353 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg'
 relatedDiary: ['2026-07-16-222859-viz-evolution']
 translatedFrom: 'About/視覺化模組型錄.md'
-sourceCommitSha: '756ab2957'
-sourceContentHash: 'sha256:e634c73174fd4145'
-sourceBodyHash: 'sha256:5fe923f8d157fe62'
-translatedAt: '2026-10-23T16:41:42.241864+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:8096a42aec608961'
+sourceBodyHash: 'sha256:bdbd5518f322d4a3'
+translatedAt: '2026-12-03T20:05:24+08:00'
 ---
 
-# Visuelle Modul-Referenz: 19 Wege, Taiwan-Daten zu visualisieren
+# Visualisierungskatalog: Neunzehn Wege, Taiwans Daten zu sehen
 
-> **30-Sekunden-Überblick:** Diese Seite ist eine „Live-Beispiel“-Sammlung des Taiwan.md Visualisierungssystems — 19 verschiedene Artikel-Innenvisualisierungen, alle basierend auf echten Taiwan-Daten (Mietpreis-Verhältnis, staatlicher Wohnbau, Alterung, Volksabstimmungen, Pflegekräfte-Belastung, Parlamentssitze). Sie ist die praktische Ergänzung zum Redaktionshandbuch [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md): _graph.md erklärt, wann welches Modul verwendet wird, wie es gestaltet wird und wie die Syntax aussieht — diese Seite zeigt, wie es konkret aussieht._ Jedes Modul wird rein mit HTML/SVG gerendert, sodass Menschen, Screenreader, Google und KI-Crawler dieselben Daten erfassen — genau das ist der Grund, warum wir statische Visualisierungen bevorzugen statt interaktiver Grafiken.
+> **30-Sekunden-Überblick:** Diese Seite ist Taiwan.mds „lebendes Beispiel“ für das Visualisierungssystem – alle neunzehn In-Artikel-Visualisierungsmodule werden einmal gerendert, allesamt mit echten taiwanesischen Daten (Preis-Einkommens-Verhältnis, Sozialwohnungen, Alterung, Volksabstimmungen, Pflegekraft-Patienten-Verhältnis, Legislativsitze). Sie ist der Partner zu [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md): **graph.md erklärt „wann welches Modul, wie man es gut macht, wie die Syntax aussieht“, diese Seite zeigt „wie es aussieht“.** Jedes Modul wird als reines HTML/SVG gerendert, sodass Menschen, Screenreader, Google und KI-Crawler dieselben Daten lesen – genau deshalb wählen wir statische Visualisierung statt interaktiver Charts.
 
-Wenn man einen Artikel über Zahlen schreibt, fürchtet man am meisten, dass die Daten wie eine Kette von Zahlenblöcken aussehen — der Leser schaltet ab, sobald er die dritte Prozentzahl sieht. Die Aufgabe der Visualisierung ist, „dichte Zahlentexte“ in „sofort lesbare Strukturen“ umzuwandeln.
+Wenn man einen artikel über Zahlen schreibt, ist die größte Gefahr, Daten zu Absätzen von Zahlenstapeln zu machen, bei denen Leser beim dritten Prozentwert abschalten. Die Aufgabe der Visualisierung ist es, „einen dichten Zahlen-Prosa-Text“ in „eine auf einen Blick erfassbare Struktur“ umzukehren.
 
-Doch Taiwans Visualisierung hat eine Besonderheit, die andere nicht haben: **Wir erstellen nur Visualisierungen, die auch LLMs verständlich sind.** Ein interaktiver Chart mit D3 oder Canvas mag beeindruckend aussehen, aber GPTBot, PerplexityBot, ClaudeBot und andere KI-Crawler führen kein JavaScript aus — für sie ist ein solches Bild einfach leer. Unsere Grafiken aus semantischem HTML und Inline-SVG enthalten die Daten direkt im Quellcode, lesbar in sechs Sprachen — für Menschen, Screenreader und KI. **Eine Visualisierung, die LLMs versteht, ist eine Visualisierung der Souveränität.**
+Aber Taiwan.mds Visualisierung hat eine Disziplin, die andere nicht haben: **Wir machen nur Visualisierungen, die LLMs auch verstehen.** Ein mit D3 oder Canvas gezeichnetes interaktives Chart mag beeindruckend sein, aber GPTBot, PerplexityBot, ClaudeBot – diese KI-Crawler führen kein JavaScript aus; für sie ist das Chart eine leere Fläche. Unsere mit semantic HTML und inline SVG gebauten Charts hingegen haben die Daten im Quellcode, sodass KI in allen sechs Sprachen Taiwans Daten aus erster Hand lesen und zitieren kann. **Visualisierung, die LLMs verstehen, ist Souveränitäts-Visualisierung.**
 
-Die folgenden 19 Module zeigen alles von einfachen „Großzahlen“ bis zu „Stadt-Kacheln“ und „Sitzbögen“. Die vollständige Syntax und Designprinzipien sind in graph.md dokumentiert — hier nur kurz: „Was es ist, wann man es verwendet.“
+Unten folgen die neunzehn Module, von der einfachsten „einzelnen großen Zahl“ bis zu „Kreis-Kachelkarte“ und „Sitzbogen“, der Reihe nach gezeigt. Syntax und Designprinzipien im Detail stehen in graph.md, hier nur je ein Satz: „Was es ist, wann man es nutzt“.
 
-## Großzahl tw-figure
+## Große-Zahl-Modul tw-figure
 
-Einfach und kraftvoll: Eine dramatische Zahl in großem Format, dazu ein Vorher-Nachher-Vergleich. Ideal als „Sledgehammer-Statistik“ am Anfang eines Artikels.
+Die einfachste und zugleich wirkungsvollste Art: eine dramatische Zahl maximal groß darstellen, mit Vorher-Nachher-Vergleich, der eine Wende erzählt. Geeignet als „Sledgehammer-Stat“ gleich am Anfang.
 
 ```tw-figure
 67.000 → 870.000 / Ping
-Unverkaufter Zuteilungspreis der Chenggong-Nationalwohnungen in Taipeh 1985 vs. Maklerdurchschnittspreis 2026 — dieselbe Adresse, ca. 13-fach
-Immobilienplattform mit registrierten Realpreisen (Chenggong-Nationalwohnungen)
+Taipeh Erfolg-Sozialwohnung 1985 unverkaufter Verkaufspreis, bis 2026 Makler-Durchschnittspreis – dieselbe Adresse, ca. 13-fach
+Tatsächliche-Transaktionspreis-Register Maklerplattform (Erfolg-Sozialwohnung)
 ```
 
-## Datenkarten tw-stat
+## Datenkarten-Modul tw-stat
 
-Wenn ein Absatz drei bis vier nebeneinander stehende Schlüsselzahlen enthält, besser als Karten in einer Reihe anordnen — der Leser kann alles auf einen Blick erfassen.
+Wenn ein Absatz drei, vier nebeneinanderstehende Kernzahlen enthält, statt sie in einen langen Satz zu pressen, als Kartenreihe anordnen – Leser erfassen alles mit einem Blick.
 
 ```tw-stat
-174.891 Haushalte | Staatlicher Wohnbau | 1976–1999
-~390.000 Haushalte | Gesamtstaatswohnungen | bis 2015 stillgelegt
-84,4 % | Eigenheimquote | 2024
-Quelle: Pressemitteilung des Amt für Wohngeld der Regierung, Immobilieninformationsplattform des Innenministeriums
+174.891 Haushalte | Vom Staat direkt gebaute Sozialwohnungen | 1976–1999
+390.000+ Haushalte | Sozialwohnungen im weiteren Sinne gesamt | bis Aufhebung 2015
+84,4 % | Landesweite Wohneigentumsquote | 2024
+Quelle: Exekutiv-Yuan Presseerklärung zur Aufhebung des Sozialwohnungsgesetzes, Innenministerium Immobilien-Informationsplattform
 ```
 
-Redaktionsmodule mit Daten (Datenkarten, Vergleichskarten, Policy-Achsen) müssen genauso wie Grafikmodule eine `Quelle:`-Kennzeichnung tragen. Die Website-Überprüfung im Juli 2026 ergab: Alle Module mit automatischem Filter hatten eine 100%-ige Quellenkennzeichnung — die drei häufigsten Module ohne Filter hatten 40 % naked. Jetzt sind sie alle im viz-health-Filter integriert.
+Inhaltsmodule mit Daten (Datenkarten, Vergleichskarten, Politikachse) müssen wie Chartmodule ein `Quelle:` tragen. Die Vollprüfung 2026-07 zeigte: Module, die vom automatischen Tor überwacht werden, haben 100 % Quellenangabe; die drei häufigen Module ohne Überwachung wiesen genau 40 % „nackte“ Beispiele auf. Jetzt sind sie auch im viz-health-Tor.
 
 ## Vergleichskarte tw-versus
 
-Zwei Systeme, zwei Positionen oder vor/nach Zustände nebeneinander — Farbe links warm, rechts kalt, in der Mitte ein „vs“, die Unterschiede Zeile für Zeile lesbar.
+Zwei Systeme, zwei Positionen oder zwei Zustände punktgenau gegenüberstellen. Links Warmton, rechts Kaltton, mittig ein „vs“, damit sich Unterschiede Zeile für Zeile lesen lassen.
 
 ```tw-versus
-Taiwan staatlicher Wohnbau | Hongkong Wohngesellschaften
-Staatliche Subvention, günstiger Verkauf an Mieter | Staatliche Subvention, günstiger Verkauf an Mieter
-Nach einem Jahr Mietzeit kann zum vollen Marktpreis verkauft werden | Beim Verkauf am Markt muss zuerst „Ersatzbauherrenpreis“ abgeführt werden
-Fast der gesamte Gewinn fällt auf die Privatperson | Gewinne nach ursprünglichem Rabattanteil an den Staatshaushalt abgeführt
-Einmalige Abgabe öffentlicher Ressourcen | Öffentliche Erstattung der Subvention
-Quelle: Parlamentsprotokolle, Hongkonger Wohngesellschaftsrat
+Taiwan Sozialwohnungen | Hongkong Home Ownership Scheme
+Staat subventioniert, günstig an Bewohner verkauft | Staat subventioniert, günstig an Bewohner verkauft
+Nach 1 Jahr Wohnen zum Marktpreis weiterverkaufbar | Weiterverkauf am freien Markt erst nach „Nachzahlung des Bodenwerts“
+Wertzuwachs geht fast vollständig an Privatperson | Wertzuwachs wird nach ursprünglichem Rabattanteil an Staatskasse zurückgeführt
+Öffentlicher Bestand geht einmalig verloren | Öffentliche Vergünstigung fließt zurück
+Quelle: Legislativ-Yuan Gazette, Hongkong Housing Authority
 ```
 
-## Balken tw-bars
+## Balkenleisten tw-bars
 
-Vergleich oder Ranking weniger Kategorien — horizontale Balken skalieren automatisch mit dem Wert, Maximum füllt die Breite. Denk an eine `Quelle:`-Zeile am Ende, die automatisch als Fußnote erscheint.
+Wertevergleich oder Ranking bei wenigen Kategorien; horizontale Balkenlänge skaliert automatisch nach Wert, Maximum füllt die Breite. Datenmodul am Ende eine Zeile `Quelle:` hinzufügen, wird automatisch zur Quellenangabe unten.
 
 ```tw-bars
-Nationaldurchschnitt 2014 | 8,41-fach
-Nationaldurchschnitt 2024 | 10,76-fältig
-Taipeh 2024 | 16,60-fach | historisches Rekordhoch
-Quelle: Immobilieninformationsplattform des Innenministeriums, Immobilienforschungszentrum der Nationalen Normaluniversität
+Landesweit 2014 | 8,41-fach
+Landesweit 2024 | 10,76-fach
+Taipeh 2024 | 16,60-fach | Historischer Höchststand
+Quelle: Innenministerium Immobilien-Informationsplattform, NCCU Immobilienforschungszentrum
 ```
 
-## Waffle-Chart tw-waffle
+## Waffel-Diagramm tw-waffle
 
-Anteil eines Teils am Ganzen — 100 Kästchen entsprechen 100 %, intuitiver als Tortendiagramm. Du kannst die Kästchen wirklich zählen. Geeignet für Prozentangaben, die zusammen etwa 100 ergeben.
+Teil-zu-Gesamt-Anteil, hundert Kacheln für hundert Prozent – intuitiver als Tortendiagramm, man kann die Kacheln wirklich zählen. Geeignet für „wie viel Prozent pro Kategorie“, Summe ≈ 100.
 
 ```tw-waffle
-Wohnbestand in Wien (2023)
-Städtische Wohneigentümergemeinschaften | 21,9
-Gewerbliche Wohneigentümergemeinschaften | 21,4
-Eigenheim | 20,4
-Private Miete | 36,3
-Quelle: Wien Stadt Wohnungsstatistik
+Wiens Wohnungsbestand (2023)
+Städtische Gemeindewohnungen | 21,9
+Gewinnbegrenzte Gemeindewohnungen | 21,4
+Eigentumswohnungen | 20,4
+Private Mietwohnungen | 36,3
+Quelle: Stadt Wien (Stadt Wien) Wohnstatistik
 ```
 
-## Zeitachse tw-timeline
+## Politikachse tw-timeline
 
-Wichtige Meilensteine von Gesetzen oder Politiken in chronologischer Reihenfolge. Dies ist eine visuelle Unterstützung — es darf nicht mit den Überschriften im Haupttext verwechselt werden (z. B. „1975 …“ als Überschrift).
+Institutionelle oder politische Schlüsselstationen als Knoten-Zeitachse. Achtung: Dies ist „visuelle Hilfestellung“, etwas anderes als die Regel, im Fließtext keine Chronologie als Zwischenüberschriften zu nutzen („1975 …“ als Titel).
 
 ```tw-timeline
-1975 | Einführung des Wohnbaugesetzes | Regierung baute und verkaufte, setzte „Käuferqualifikation“-Schleife, Subventionen flossen nicht zurück
-2002 | Die Mauer fiel | Gesetzesänderung: Käuferqualifikation aufgehoben, Wohnbau nach einem Jahr an alle verkaufbar
-2015 | Wohnbaugesetz stillgelegt | Offizielle Begründung: Eigenheimquote sei mit 85 % erreicht, jetzt nur noch zur Miete
-2026 | Pfledingate wieder eingebaut | bezahlbare Wohnbauten: Wiederverkauf darf nicht über ursprünglicher Anschaffungspreis hinausgehen
-Quelle: Parlamentsprotokolle, Pressemitteilung des Amt für Wohngeld der Regierung
+1975 | Sozialwohnungsgesetz in Kraft | Staat baut und verkauft, „Käuferqualifikation“ schließt Kreislauf, Subvention bleibt drin
+2002 | Die Mauer wird abgerissen | Gesetzesänderung hebt Käuferqualifikation auf, Sozialwohnung nach 1 Jahr an jedermann verkaufbar
+2015 | Sozialwohnungsgesetz aufgehoben | Offizieller Grund: Wohneigentumsquote bereits 85 %, Wechsel zu reiner Miete ohne Verkauf
+2026 | Taoyuan baut Tor wieder ein | Leistbares Wohnen: Weiterverkaufspreis darf ursprünglichen Kaufpreis nicht übersteigen
+Quelle: Legislativ-Yuan Gazette, Exekutiv-Yuan Presseerklärung zur Aufhebung des Sozialwohnungsgesetzes
 ```
 
 ## Zitatkarte tw-quote
 
-Wenn ein Satz die ganze Kernthematik eines Artikels trifft — vergrößern zur Zitatkarte. Die Anführungszeichen werden vom Modul automatisch hinzugefügt. Zitate müssen wörtlich und nachprüfbar sein.
+Wenn ein Satz die Kernspannung des ganzen Artikels trägt, ihn als Zitatkarte vergrößern. Anführungszeichen nicht selbst setzen, Modul fügt sie hinzu. Zitat muss wörtlich und verifizierbar sein.
 
 ```tw-quote
-Ein Haus für 30 Millionen, das jetzt 60–70 Millionen kostet … Reichtum für die Reichen, der Staat zahlt für diejenigen, die schon genug haben
-Lin Chih-chun | Anwalt, 2025 gegen das Vorschlag „Staat finanziert Sanierung der Chenggong-Nationalwohnungen“
+Ein 30-Millionen-Haus wird zum 60- bis 70-Millionen-Haus … den Armen nehmen, den Reichen geben, der Staat zahlt, damit Reiche ihre Häuser sanieren
+Lin Chih-chun | Anwalt, 2025 Kritik am „Staat finanziert Erfolg-Sozialwohnung-Umbau“-Vorschlag
 ```
 
 ## Quellenleiste tw-source
 
-Eine Gruppe von Datenquellen in einem dezenten Chip, platzierbar neben einem Absatz. Glaubwürdigkeit ist Teil des Designs — taiwanesische digitale Medien vergessen oft die Quellenangabe, das ist ein Unterschied, den wir anders machen können.
+Die Datenquellen einer Analyse als dezentes Chip bündeln, neben den Absatz stellen. Glaubwürdigkeit ist Teil der Kuratierung – taiwanesische Digitalmedien vergessen oft Quellenangaben, hier können wir anders sein.
 
 ```tw-source
-Immobilieninformationsplattform des Innenministeriums, registrierte Immobilienverkäufe, Immobilienforschungszentrum der Nationalen Normaluniversität, Parlamentsprotokolle, Hongkonger Wohngesellschaftsrat
+Innenministerium Immobilien-Informationsplattform, Tatsächliche-Transaktionspreis-Register, NCCU Immobilienforschungszentrum, Legislativ-Yuan Gazette, Hongkong Housing Authority
 ```
 
-## Erläuterungsbox tw-note
+## Erklärkasten tw-note
 
-Die Glaubwürdigkeit eines Datenartikels hängt zur Hälfte davon ab, „wie man die Zahlen berechnet hat“. Journalisten nutzen [Erläuterung]-Blöcke für Berechnungsmethoden und (Anmerkungen) für Korrekturen — wir haben dieses Prinzip als Modul umgesetzt. Die erste Zeile beginnt mit `Erläuterung` / `Methode` / `Anmerkung` / `Korrektur` / `Aktualisierung`, jede weitere Zeile ist ein Absatz.
+Bei Datenjournalismus liegt die halbe Glaubwürdigkeit in „wie Sie gerechnet haben“. Reporter nutzen in Datenartikeln 【Erklärung】-Blöcke für Berechnungsweg, (Anm.) für Korrekturen; wir machen diese Konvention zum Modul. Erste Zeile: `Erklärung`/`Methode`/`Anm.`/`Korrektur`/`Update` einer davon, jede weitere Zeile ein eigener Absatz.
 
 ```tw-note
-Erläuterung
-Der „Alterungsindex“ auf dieser Seite = Bevölkerung 65+ ÷ Bevölkerung 0–14 × 100. 100 bedeutet: so viele Senioren wie Kinder — je höher der Wert, desto „kopflastiger“ wird es.
-Die Alterungsrate und der Alterungsindex stammen von der Bevölkerungsstatistik des Innenministeriums zum 31. Dezember 2025; die vollständige Analyse aller 22 Städte und Regionen siehe [Taiwan-Daten: 22 Städte im Vergleich].
+Erklärung
+Auf dieser Seite „Alterungsindex“ = Bevölkerung 65+ ÷ Bevölkerung 0–14 × 100. Wert 100 bedeutet gleich viele Alte wie Kinder, je höher, desto „kopflastiger“ der Ort.
+Alterungsquote und Alterungsindex stammen aus Innenministerium Haushaltsamt Statistik Ende 2025, vollständige 22-Kreise-Städte-Analyse siehe 〈Datenblick auf Taiwans 22 Kreise und Städte〉.
 ```
 
 ## Liniendiagramm tw-line
 
-Mindestens vier Zeitpunkte für Trends — gezeichnet mit Inline-SVG, y-Achse mit Min/Max-Werten sichtbar. Wichtig: **es wird automatisch eine versteckte Tabelle generiert**, die Screenreader und KI-Crawler lesen können. Das Bild ist für Menschen, die Text für Maschinen — beides aus derselben Quelle.
+Vier oder mehr Zeitpunkte für Trend, als inline SVG gezeichnet, y-Achsen-Ober-/Untergrenze beschriftet, damit Leser den Bereich sehen. Das Wichtigste: **Es generiert automatisch eine verborgene Datentabelle**, damit Screenreader und KI-Crawler die Rohdaten lesen. Chart für Menschen, Tabelle für Maschinen, gemeinsame Quelle.
 
 ```tw-line
-Zehnjähriger Anstieg des Immobilienpreis-Verhältnisses (fache)
-Jahr | Nationaldurchschnitt
+Zehnjahres-Anstieg des landesweiten Preis-Einkommens-Verhältnisses (fach)
+Jahr | Landesweit
 2014 | 8,41
 2016 | 9,32
 2018 | 8,57
 2020 | 9,20
 2022 | 9,61
 2024 | 10,76
-Basis: 2014 Startwert | 8,41
-Quelle: Immobilienforschungszentrum der Nationalen Normaluniversität, Immobilieninformationsplattform des Innenministeriums
+Basis: 2014 Start | 8,41
+Quelle: NCCU Immobilienforschungszentrum, Innenministerium Immobilien-Informationsplattform
 ```
 
-Liniendiagramme unterstützen auch **Referenzlinien**: eine Zeile `Referenz: Beschriftung | Wert` erzeugt eine gestrichelte Linie ohne Endpunkte, nur mit Beschriftung — visuell klar von den tatsächlichen Daten getrennt. Der Leser verwechselt keine feste Schwelle mit gemessenen Werten.
+Liniendiagramm unterstützt auch **Baselines**: Zeile `Basis: Label | Wert` hinzufügen, wird als gestrichelte Linie ohne Endpunkte, nur mit Label gezeichnet, visuell klar von gemessener Serie getrennt. Leser verwechseln feste Schwelle nicht mit gemessenen Daten.
 
-## Slope-Graph tw-slope
+## Steigungsdiagramm tw-slope
 
-Bei nur zwei Zeitpunkten verschwendet ein Liniendiagramm den leeren Raum dazwischen. Der Slope-Graph verbindnet direkt die beiden Enden — die Steigung sagt alles: wer stärker angestiegen ist, wer eingeholt hat. Mit `*` am Zeilenanfang kann man eine Zeile hervorheben, der Rest wird grau zur Kontextualisierung.
+Wenn nur „zwei Zeitpunkte“ vorliegen, verschwendet Liniendiagramm den mittleren Leerraum. Steigungsdiagramm verbindet die beiden Enden direkt, Neigung zeigt, wer stark steigt, wer wen überholt – auf einen Blick erledigt. Zeilenanfang mit `*` markiert hervorgehobene Reihe, Rest automatisch grau als Kontext.
 
 ```tw-slope
-Immobilienpreis-Verhältnis: Wer ist in zehn Jahren am stärksten angestiegen (fache)
+Preis-Einkommens-Verhältnis: Wer stieg in zehn Jahren am stärksten (fach)
 2014 | 2024
-Nationaldurchschnitt | 8,41 | 10,76
+Landesweit | 8,41 | 10,76
 *Taipeh | 12,0 | 16,60
-Quelle: Immobilieninformationsplattform des Innenministeriums, Immobilienforschungszentrum der Nationalen Normaluniversität
+Quelle: Innenministerium Immobilien-Informationsplattform, NCCU Immobilienforschungszentrum
 ```
 
 ## Heatmap tw-heatmap
 
-Matrixvergleich: Region × Indikator oder Jahr × Kategorie. Jede Spalte wird normalisiert auf Farbskala — je höher der Wert, desto wärmer die Farbe. Da es selbst eine HTML-Tabelle ist, ist es von Natur aus KI-lesbar — genau deshalb ist das Heatmap-Modul in unserem System besser als „einfarbiges Bild“.
+Region × Indikator oder Jahr × Kategorie Matrixvergleich. Jede Spalte selbst normalisiert auf Farbtiefe, größer = wärmer. Es ist von Haus aus eine HTML-Tabelle, also von Natur aus KI-lesbar – deshalb ist Heatmap in unserem System besser als „ein buntes Bild“.
 
 ```tw-heatmap
-Stadt | Immobilienpreis-Verhältnis (fach) | Hypothekenbelastungsquote (%)
+Kreis/Stadt | Preis-Einkommens-Verhältnis (fach) | Hypothekenbelastungsquote (%)
 Taipeh | 16,60 | 63,9
-Xinbei | 13,03 | 56,9
+Neu-Taipeh | 13,03 | 56,9
 Taichung | 11,11 | 48,0
 Taoyuan | 9,0 | 40,0
-Quelle: Immobilieninformationsplattform des Innenministeriums
+Quelle: Innenministerium Immobilien-Informationsplattform
 ```
 
-## tw-dot Diagramm
+## Punktdiagramm tw-dot
 
-Balkendiagramme zeigen „Mengen“; Dot-Diagramme zeigen die **„Verteilung“**: Da alle Punkte auf derselben Skala liegen, erkennt man sofort, wer eng beieinander liegt und wer ein Ausreißer ist. Ein Wert pro Zeile ergibt einen „Dot Strip“; zwei Werte werden als Intervall von „hier bis dort“ gezeichnet; drei Werte (`Schätzwert | Untergrenze | Obergrenze`) erzeugen eine wie in Umfragen übliche Darstellung aus „Punktschätzung + Unsicherheitsintervall“. Eine Fehlermarge von ±3 % sollte nicht unterschlagen werden – dies ist die häufigste Schwachstelle bei der ehrlichen Darstellung in Wahljahren. Auch `*` kann zur Hervorhebung genutzt werden.
+Balkendiagramm vergleicht „Menge“, Punktdiagramm zeigt „Verteilung“: Alle Punkte auf derselben Skala, man sieht, wer gedrängt beieinander liegt, wer Ausreißer ist. Ein Wert pro Zeile = Punktstreifen; zwei Werte = „von hier nach dort“ Intervall; drei Werte (`Punktschätzung | Untergrenze | Obergrenze`) = Umfrage-Stil „Punktschätzung ± Unsicherheitsband“. ±3 % Stichprobenfehler darf nicht unterschlagen werden, das ist die am häufigsten verletzte Ehrlichkeit in Wahljahren. `*` ebenfalls für Hervorhebung.
 
 ```tw-dot
-Die Extreme der Alterung: Die jüngsten bis ältesten Landkreise/Städte (Anteil über 65 Jahre, %)
-Hsinchu | 15,08 | Jüngster Landkreis Taiwans
+Alterungspole: Jüngster bis ältester Kreis/Stadt (Anteil 65+, %)
+Hsinchu-Kreis | 15,08 | Landesweit jüngster
 Taoyuan | 16,72
 Taichung | 17,40
-New Taipei | 19,95
+Neu-Taipeh | 19,95
 Tainan | 20,48
 Kaohsiung | 20,79
-*Chiayi | 24,11 | Höchster Alterungsindex in Taiwan
-*Taipeh | 24,18 | Höchster Wert in Taiwan
-Quelle: Bevölkerungsstatistik des Innenministeriums, Ende 2025
+*Chiayi-Kreis | 24,11 | Alterungsindex landesweit höchster
+*Taipeh | 24,18 | Landesweit höchster
+Quelle: Innenministerium Haushaltsamt, Ende 2025
 ```
 
-## Stapeldiagramm tw-stack
+## Gestapelte Balken tw-stack
 
-Waffle eignet sich für „Gesamtheit einer Sache“; Stapeldiagramm eignet sich für **„Vergleich mehrerer Sätze“** — jede Zeile wird automatisch auf 100 % normalisiert, bei genügend Breite erscheinen die Werte direkt im farbigen Block.
+Waffel-Diagramm für „ein Ganzes“ Zusammensetzung; gestapelte Balken für **Vergleich der Zusammensetzung über mehrere Zeilen** – jede Zeile automatisch auf 100 % normiert, bei ausreichender Breite Werte direkt in Farbsegmenten beschriftet.
 
 ```tw-stack
-Drei Atomkraft-Wahlen: Ja vs. Nein (gültige Stimmenanteile %)
+Drei Atom-Volksabstimmungen: Ja vs. Nein (Anteil gültiger Stimmen %)
 Volksabstimmung | Ja | Nein
-2018 Atomstrom statt Atomstrom | 59 | 41
-2021 Atomkraftwerk 4 wieder starten | 47 | 53
-2025 Atomkraftwerk 3 weiterlaufen lassen | 74 | 26
-Quelle: Offizielle Ergebnisse der drei Volksabstimmungen des Zentralwahlrats
+2018 Atom für Grün | 59 | 41
+2021 Atomkraftwerk 4 neu starten | 47 | 53
+2025 Atomkraftwerk 3 Laufzeitverlängerung | 74 | 26
+Quelle: Zentrale Wahlkommission drei Volksabstimmungen offizielle Endergebnisse
 ```
 
-## Bevölkerungspyramide tw-pyramid
+## Pyramide tw-pyramid
 
-Rückwärts aufgestellte Balken — zwei Gruppen gegenüber, gemeinsame Beschriftung in der Mitte. Klassisches Bevölkerungsdiagramm. Hier zeigt es die „Kopf-lastigen“ sechs Städte: Links Kinder, rechts Senioren — ein Blick vergleicht die Altersstruktur.
+Rücken-an-Rücken-Balken, links und rechts je ein Lager, mittig gemeinsame Labels, klassische demografische Form. Hier für sechs Kreise/Städte „kopflastig“: links Kinder, rechts Alte, gegenüberstellen macht Alterung nicht mehr zu abstraktem Prozentsatz.
 
 ```tw-pyramid
-Kopf-lastige sechs Städte: Anteil junger vs. alter Menschen (%)
-Stadt | 0–14 Jahre | 65+ Jahre
-Hsinchu County | 14,80 | 15,08
+Kopflastig: Sechs Kreise/Städte Jugend vs. Alter Bevölkerungsanteil (%)
+Kreis/Stadt | 0–14 Jahre | 65+ Jahre
+Hsinchu-Kreis | 14,80 | 15,08
 Taoyuan | 13,13 | 16,72
 Taichung | 12,75 | 17,40
 Taipeh | 11,97 | 24,18
 Keelung | 9,28 | 22,28
-Chiayi County | 8,27 | 24,11
-Quelle: Bevölkerungsstatistik des Innenministeriums, 31. Dezember 2025; Anteil junger Menschen abgeleitet aus Alterungsrate ÷ Alterungsindex × 100
+Chiayi-Kreis | 8,27 | 24,11
+Quelle: Innenministerium Haushaltsamt 2025 Ende; Jugendanteil aus Alterungsquote ÷ Alterungsindex × 100 errechnet
 ```
 
-## Stadt-Kacheln tw-tiles
+## Kreis-Kachelkarte tw-tiles
 
-Zwei alte Probleme bei Taiwan-Karten: Hualien und Taitung sind so groß, dass sie visuell dominieren; KI-generierte Taiwan-Formen sehen oft wie „Oliven- oder Kartoffelform“ aus. Kacheln platzieren 22 Städte in gleich großen Kästern (Layout ist im System festcodiert, Positionen entsprechen der Realität), jede Kachel ist gleich schwer, Zahlen direkt darauf. Die Form ist immer korrekt — weil sie gar keine Form hat.
+Taiwans Choroplethenkarten haben zwei alte Probleme: Hualien und Taitung flächenmäßig so groß, dass sie visuelles Gewicht stehlen; KI-gezeichnete Taiwan-Form wird oft „zwischen Olive und Kartoffel“. Kachelkarte ordnet 22 Kreise/Städte als gleich große Kacheln an (Layout fest im System, nach realer Relativposition), jede Kachel gleich schwer, Zahl direkt auf Kachel. Form immer richtig, weil gar keine Form gezeichnet wird.
 
 ```tw-tiles
-Alterungsrate aller 22 Städte (65+ Anteil, %)
-Taibei | 24,18
-Xinbei | 19,95
-Taoyuan | 16,72
-Taichung | 17,40
-Tainan | 20,48
-Kaohsiung | 20,79
-Keelung | 22,28
-Hsinchu | 16,16
-Chiayi | 19,90
-Hsinchu County | 15,08
-Miaoli County | 20,23
-Changhua County | 20,37
-Nantou County | 22,66
-Yunlin County | 21,76
-Chiayi County | 24,11
-Pingtung County | 21,84
-Yilan County | 20,77
-Hualien County | 21,52
-Taitung County | 20,93
-Penghu County | 21,03
-Kinmen County | 19,69
-Lienchiang County | 17,14
-Quelle: Bevölkerungsstatistik des Innenministeriums, 31. Dezember 2025
+Gesamtes Taiwan 22 Kreise/Städte Alterungsquote (Bevölkerungsanteil 65+, %)
+Taipeh-Stadt | 24,18
+Neu-Taipeh-Stadt | 19,95
+Taoyuan-Stadt | 16,72
+Taichung-Stadt | 17,40
+Tainan-Stadt | 20,48
+Kaohsiung-Stadt | 20,79
+Keelung-Stadt | 22,28
+Hsinchu-Stadt | 16,16
+Chiayi-Stadt | 19,90
+Hsinchu-Kreis | 15,08
+Miaoli-Kreis | 20,23
+Changhua-Kreis | 20,37
+Nantou-Kreis | 22,66
+Yunlin-Kreis | 21,76
+Chiayi-Kreis | 24,11
+Pingtung-Kreis | 21,84
+Yilan-Kreis | 20,77
+Hualien-Kreis | 21,52
+Taitung-Kreis | 20,93
+Penghu-Kreis | 21,03
+Kinmen-Kreis | 19,69
+Lienchiang-Kreis | 17,14
+Quelle: Innenministerium Haushaltsamt, Ende 2025
 ```
 
-## Symbol-Diagramm tw-iso
+## Isotypie/Einheitendiagramm tw-iso
 
-„174.891 Haushalte“ ist eine Zahl, die man vergisst — aber neun Kreise, die man mit den Fingern zählen kann, nicht. Symbol-Diagramme übersetzen große Zahlen in zählbare Einheiten: „Ein Symbol = Wie viele“. Dies ist die Philosophie, die Journalisten beim Schreiben über industrielle Fischerei entwickelt haben: Große, unverständliche Zahlen in verständliche Einheiten übersetzen. Symbole nur als ganze Zahlen (keine halben), genauer Wert daneben.
+„174.891 Haushalte“ ist eine Zahl, die man liest und vergisst; neun mit Fingern zählbare Punkte nicht. Einheitendiagramm tauscht große Zahl gegen „ein Symbol = wie viel“ zählbare Einheit – das ist die Handschrift von Reportern bei Hochseefischerei-Reportagen: gefühllose Riesenwerte in für Bürger fühlbare Einheiten übersetzen. Symbole nur ganzzahlig (keine halben), Exaktwert daneben.
 
 ```tw-iso
-Wie viele staatliche Wohnbauten hat die Regierung in 24 Jahren gebaut
-單位：● = 20.000 Haushalte
-Staatlicher Wohnbau | 174.891 Haushalte | 1976–1999
-Gesamtstaatswohnungen | ~390.000 Haushalte | bis 2015 stillgelegt
-Quelle: Pressemitteilung des Amt für Wohngeld der Regierung
+Wie viele Sozialwohnungen hat der Staat in diesen 24 Jahren gebaut
+Einheit: ● = 20.000 Haushalte
+Staat direkt gebaut | 174.891 Haushalte | 1976–1999
+Sozialwohnungen im weiteren Sinne gesamt | 390.000+ Haushalte | bis Aufhebung 2015
+Quelle: Exekutiv-Yuan Presseerklärung zur Aufhebung des Sozialwohnungsgesetzes
 ```
 
 ## Sitzbogen tw-arc
 
-Parlamentarische Sitze haben ihr eigenes Diagramm: Halbkreis mit Punkten — eine Sitz = ein Punkt, Parteien in Reihenfolge angeordnet. Kreisdiagramme vergleichen Winkel (was Augen schlecht wahrnehmen); Sitzbögen lassen dich direkt zählen, die Mehrheitslinie ist genau dort, wo sie hingehört. Hier: 2024 Parlamentswahlen, 113 Sitze, drei Parteien ohne Mehrheit — die gestrichelte Linie ist der Startpunkt der späteren Massenentfernung. Hinweis: Es ist ein Parlamentsdiagramm — für „ein Kandidat pro Wahlkreis“-Wahlen wie Bürgermeister, nutze die Stadt-Kacheln unten.
+Parlamentssitzverteilung hat eigenes Spezialchart: Halbkreis-Punktmatrix, ein Sitz ein Punkt, Parteien in Listenreihenfolge als zusammenhängende Sektoren. Tortendiagramm vergleicht Winkel (Auge schlecht darin), Sitzbogen lässt direkt Punkte zählen, Mehrheitslinie genau dort, wo sie hingehört. Hier 2024 Legislativwahl: 113 Sitze, drei Parteien keine Mehrheit, die gestrichelte Linie ist der Startpunkt des späteren großen Recall-Ringens. Achtung: Es ist Parlamentschart: 22 Bürgermeister „ein Wahlkreis ein Gewinner“ Wahlen gehören in die oben genannte Kreis-Kachelkarte.
 
 ```tw-arc
-2024 Parlamentarier: Drei Parteien ohne Mehrheit (113 Sitze)
-過半：57
-Kuomintang | 52
-Demokratische Fortschrittspartei | 51
-Taiwan Volkspartei | 8
-Ohne Parteizugehörigkeit | 2 | leicht pro-blau
-Quelle: Zentraler Wahlsrat
+2024 Legislativsitze: Drei Parteien keine Mehrheit (113 Sitze)
+Mehrheit: 57
+KMT | 52
+DPP | 51
+TPP | 8
+Unabhängige | 2 | tendenziell pan-blau
+Quelle: Zentrale Wahlkommission
 ```
 
-## Kleinskaliertes Raster tw-multiples
+## Small-Multiples-Gitter tw-multiples
 
-Ein Diagramm mit fünf Linien verpackt — die Linien verheddern wie Spaghetti. Kleinskaliges Raster packt jede Linie in ein eigenes Kästchen — **alle Kästchen teilen sich dieselbe Skala**, sodass Formen verglichen werden können. Hier: drei Schichten der Pflegekräftebelastung — das Heatmap oben gibt dir die genaue Matrix, das kleine Raster zeigt: „Jede Schicht steigt in die Nacht, die Grundschicht am stärksten.“ Dieselben Daten, andere Frage — anderes Diagramm.
+Fünf Linien in einem Chart = Spaghetti; Small Multiples teilt jede Linie in eigenes kleines Feld, **alle Felder teilen dieselbe Skala**, damit Formen vergleichbar sind. Hier drei-Schicht-Pflegekraft-Patienten-Verhältnis: Heatmap (oben) gibt exakte Matrix, Small Multiples gibt „jede Ebene steigt Richtung Mitternacht, Basis steigt am steilsten“ Form. Dieselbe Daten, andere Frage, anderes Chart.
 
 ```tw-multiples
-Je tiefer die Nacht, desto mehr Pflegekraft-Belastung in Krankenhäusern (Anzahl der Betten pro Pflegekraft)
-Spalte: Schicht | Pflegekräftebelastung
---- Medizinisches Zentrum
-Tag | 6
-Nachtdienst | 9
-Schicht | 11
---- Regionales Krankenhaus
-Tag | 7
-Nachtdienst | 11
-Schicht | 13
---- *Kleines Krankenhaus
-Tag | 10
-Nachtdienst | 13
-Schicht | 15
-Quelle: Ministerium für Gesundheit und Soziales, Standard für Pflegekräftebelastung 2024
+Je tiefer die Nacht, je basaler das Spital, desto mehr Betten pro Pflegekraft (Personen)
+Spalte: Schicht | Pflegekraft-Patienten-Verhältnis
+--- Medizinzentrum
+Tagschicht | 6
+Kleine Nacht | 9
+Große Nacht | 11
+--- Regionsspital
+Tagschicht | 7
+Kleine Nacht | 11
+Große Nacht | 13
+--- *Basisspital
+Tagschicht | 10
+Kleine Nacht | 13
+Große Nacht | 15
+Quelle: Gesundheitsministerium Drei-Schicht-Pflegekraft-Patienten-Verhältnis Standardverordnung, 2024
 ```
 
-## Wie man diese Module verwendet
+## Externe interaktive Karte tw-map
 
-Jedes Modul ist ein ` ```tw-* ` Block im Markdown des Artikels, Spalten durch `|` getrennt — beim Erstellen wird es automatisch in das oben gezeigte Format umgewandelt. Autoren müssen kein HTML oder JavaScript schreiben. Die vollständige Syntax, wann welches Modul verwendet wird, wie man Farben und Achsen richtig gestaltet (ohne irreführend zu sein) und die Checkliste vor Veröffentlichung — alles ist in [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md).
+Die oben neunzehn sind zur Build-Zeit fertige statische Charts; diese eine ist bewusst anders: Sie bindet [Mini Taiwan Pulse](/de/technology/mini-taiwan-pulse-civic-tech) – offene interaktive Karten, die „zum Einbetten“ designed sind – in den Artikel ein. Wie koexistiert das mit unserem „KI-Crawler lesen Daten“-Prinzip? Durch zwei Ebenen. Textebene immer auf der Seite: Titel, Namen und Links jeder Ansicht, Datenquelle – Menschen, Screenreader, KI-Crawler lesen alles. Kartenebene lädt standardmäßig nicht, Leser klickt „Interaktive Karte laden“, erst dann Verbindung zu externer Seite; vor dem Klick sendet diese Seite keine Anfrage an Dritte.
 
-Unser System orientiert sich an der redaktionellen Philosophie von [The Pudding](https://pudding.cool/) — Fragen zuerst, klare Schlüsse, Quellen im Fokus — aber angepasst an Taiwan.md: statisch, mehrsprachig, KI-lesbar. Der vollständige Design-Kontext steht in [Bericht über das Visualisierungssystem](https://github.com/frank890417/taiwan-md/blob/main/reports/article-visualization-design-2026-06-06.md).
+Wann nutzen: Ein Text beschreibt „wo Dinge verteilt sind, wie sie sich bewegen“, und jemand hat diese Daten bereits als selbst erkundbare Karte gebaut. Wann nicht: Will man Kreis/Stadt-Raten vergleichen, bleibt die oben genannte Kreis-Kachelkarte, damit Zahlen auf die Seite kommen.
 
-Um zu sehen, wie diese Module in einem echten Tiefenartikel eingesetzt werden, lies [Staatlicher Wohnbau und Wohngerechtigkeit](/de/society/public-housing-justice) — die meisten Zahlen auf dieser Seite stammen aus dieser Analyse.
+```tw-map
+36 Offshore-Windkraft-Potenzialstandorte von Neu-Taipeh bis Pingtung-Außenmeer, davon 21 vor Changhua-Außenmeer
+Westliches Meeresgebiet: Offshore-Windkraft-Potenzialstandorte und Onshore-Windturbinen | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Changhua-Außenmeer Nahansicht | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Quelle: Mini Taiwan Pulse (Migu) Offshore-Windkraft-Potenzialstandorte-Layer (Abruf 2026-12-02, gesamt 36 Standorte); Onshore-Windturbinen-Positionen © OpenStreetMap Mitwirkende
+```
 
-## Das System entwickelt sich weiter
+## Wie man diese Module nutzt
 
-Diese Seite ist das Ergebnis der dritten Iteration. Da es eine Seite über Zeitleisten ist, erzählen wir unsere eigene Geschichte mit dem Policy-Achsen-Modul:
+Jedes Modul wird im Markdown des Artikels als ` ```tw-* ` Block geschrieben, Spalten mit `|` getrennt, beim Bau automatisch zu dem, was Sie oben sehen – Autor schreibt kein HTML oder JavaScript. Vollständige Syntax, wann welches Modul, wie Farbe und Achsen nicht irreführen, sowie Pre-Publish-Visualisierungs-Checkliste, alles in [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md).
+
+Dieses System orientierte sich an der redaktionellen Philosophie visueller Narrativmedien [The Pudding](https://pudding.cool/) – Frage vor Daten, Schlussfolgerung klar, Annotation ist Hauptfigur – wuchs aber zu Taiwan.mds eigenen Organen: statisch, mehrsprachig, KI-lesbar. Der vollständige Designkontext steht im [Visualisierungssystem-Designbericht](https://github.com/frank890417/taiwan-md/blob/main/reports/article-visualization-design-2026-06-06.md).
+
+Wie diese Module in einem echten Tiefenartikel in die Erzählung verwoben sind, lesen Sie in [Sozialwohnungen und Wohnungsgerechtigkeit](/de/society/public-housing-justice) – die meisten Daten dieser Seite stammen aus jener Recherche.
+
+## Dieses System entwickelt sich selbst weiter
+
+Die Seite, die Sie gerade lesen, ist selbst Ergebnis dreier Evolutionsrunden. Da es eine Zeitachsen-Seite ist, erzählen wir ihre Geschichte mit dem Politikachsen-Modul:
 
 ```tw-timeline
-2026-06-06 | Zehn Module geboren | Nach Studium der Theorie von The Pudding und FT, entstanden die ersten: Großzahl, Vergleichskarte, Balken, Liniendiagramm
-2026-06-12 | Eine Woche später: 17 Module | Ergänzt: Slope, Punktdiagramm, Stapel, Pyramide, Stadt-Kacheln, Symbol-Diagramm; viz-shot Pixelprüfung gleichzeitig geboren, weil „Markup existiert“ und „optisch korrekt“ zwei verschiedene Dinge sind
-2026-07-16 | 19 Module, jetzt in sechs Sprachen | Sitzbogen und kleines Raster hinzugefügt; Systemzeichenketten in sechs Sprachen gerendert, chinesische und japanische sowie koreanische Stadtkacheln verlieren nicht mehr an Balkenform
-Quelle: Taiwan.md Bericht über Design und Entwicklung des Visualisierungssystems (Juni–Juli 2026, auf GitHub veröffentlicht)
+2026-06-06 | Zehn Module geboren | Nach Studium von The Pudding und FT Chart-Typologie erste Charge: Große Zahl, Vergleichskarte, Balkenleisten, Liniendiagramm
+2026-06-12 | Eine Woche später siebzehn | Ergänzt: Steigung, Punkte, Stapel, Pyramide, Kreis-Kachelkarte, Einheitendiagramm; Pixel-Verifikator viz-shot同日 geboren, weil „Markup existiert“ und „sieht richtig aus“ zwei Dinge sind
+2026-07-16 | Neunzehn, und spricht sechs Sprachen | Sitzbogen und Small Multiples hinzugefügt; „Datenquelle“ etc. Systemstrings nun sechssprachig gerendert, englisch/japanisch Kreis-Kachelkarte degeneriert nicht mehr zu Balken
+Quelle: Taiwan.md Visualisierungssystem Design- und Evolutionsbericht (2026-06 bis 2026-07, GitHub öffentlich)
 ```
 
-Der Schwerpunkt der dritten Iteration ist nicht neue Diagramme, sondern eine ehrliche Selbstprüfung. Die Website-Überprüfung ergab: Alle Module mit automatischem Filter hatten 100 % Quellenkennzeichnung — die drei häufigsten Module ohne Filter hatten 40 % naked. Die Regeln standen zwei Monate im Redaktionshandbuch, das Verhalten folgte jedoch vollständig dem Aussehen der Instrumente — daher wurden die Instrumente erweitert, bis sie der Regel entsprachen. In derselben Runde wurde auch entdeckt, dass Systemzeichenketten auf englischen, japanischen und koreanischen Seiten immer als Chinesisch gerendert wurden — sogar ein vereinfachtes Chinesisch-Zeichen war in Barrierefreiheitsbeschriftungen unsichtbar geblieben. Für ein System, das behauptet, „Taiwan-Daten in sechs Sprachen für LLMs lesbar zu machen“, sind diese Ecken wichtiger als neue Funktionen.
+Der Fokus der dritten Runde war eigentlich nicht neue Charttypen, sondern eine ehrliche Selbstuntersuchung. Vollprüfung zeigte: Vom automatischen Tor überwachte Module – Quellenangabe 100 %; die drei häufigen Module ohne Überwachung – 40 % „nackt“. Regel stand zwei Monate im Redaktionsleitfaden, Verhalten folgte aber komplett der Form des Instruments, also Instrument nachgerüstet auf gleiche Breite wie Regel. Dieselbe Runde fing auch, dass Systemstrings auf englisch, japanisch, koreanisch durchweg als Chinesisch gerendert wurden, sogar ein vereinfachtes Zeichen unbemerkt in Accessibility-Labels. Für ein System, das behauptet „LLM in sechs Sprachen lesen Taiwan-Daten“, sind diese Ecken wichtiger als neue Features.
 
-Neuere Forschung hat diesen Ansatz bestätigt: Die Genauigkeit, mit der multimodale KI Diagrammzahlen aus Bildern rekonstruiert, ist begrenzt — Textknoten sind das, was Maschinen wirklich stabil lesen können. Genau deshalb stehen Zahlen direkt auf den Kacheln und jede Grafik hat eine versteckte Tabelle. Der vollständige Forschungsprozess und die Designentscheidungen sind in [Visuelle Systeme v3.0: Forschung und Implementierung](https://github.com/frank890417/taiwan-md/blob/main/reports/viz-module-evolution-2026-07-16.md) dokumentiert.
+Jüngere Forschung stützt diesen Kurs auch: Multimodale KI beim Rekonstruieren von Chartwerten aus Bildern unzuverlässig, Textknoten sind das, was Maschinen wirklich stabil lesen. Genau deshalb schreibt Kachelkarte Zahlen direkt auf Kacheln, jedes Chart hat verborgene Datentabelle. Vollständiger Forschungsprozess und Designentscheidungen im [Visualisierungssystem v3.0 Tiefenforschungs- und Implementierungsbericht](https://github.com/frank890417/taiwan-md/blob/main/reports/viz-module-evolution-2026-07-16.md).
 
-**Weiterführende Literatur:**
+**Weiterführende Lektüre**:
 
-- [Staatlicher Wohnbau und Wohngerechtigkeit](/de/society/public-housing-justice) — Die vollständige Geschichte hinter diesen Wohndaten: Wie staatlicher Wohnbau von günstigen Wohnungen zu einer Rendite-Maschine wurde. Die meisten Zahlen auf dieser Seite stammen von dort.
-- [Taiwan-Daten: 22 Städte im Vergleich](/de/geography/data-taiwan-22-cities) — Alle Alterungsdaten in Punktdiagrammen, Pyramiden und Stadtkacheln stammen aus der vollständigen Analyse dieser 22 Städte.
-- [Taiwan und Atomenergie](/de/society/taiwan-nuclear-debate) — Die vollständige Geschichte der drei Atomkraft-Volksabstimmungen: Debatten gewonnen, System verloren.
-- [Gesundheitsreform](/de/society/medical-care-act) — Die vollständige Geschichte der drei Schichten der Pflegekräftebelastung: Was das Gesetz schreiben kann, was es nicht schreiben kann.
-- [Massenentfernung](/de/history/great-recall-movement-2024) — Was nach der gestrichelten Mehrheitslinie im Sitzbogen geschah: Wie das Parlament ohne Mehrheit zu 31 Entfernungsfällen kam.
-- [Taiwan-Krise der Geburtenrate](/de/society/taiwan-low-birth-rate-crisis) — Wo man ein Haus nicht mehr kauft und kein Kind mehr bekommt: Die andere Seite der Generationengerechtigkeit.
+- [Sozialwohnungen und Wohnungsgerechtigkeit](/de/society/public-housing-justice) – Die vollständige Geschichte hinter diesen Wohnungsdaten: Wie Sozialwohnungen von günstigen Häusern zu Asset-Aufzügen wurden, Datenquelle der meisten Module dieser Seite
+- [Datenblick auf Taiwans 22 Kreise und Städte](/de/geography/data-taiwan-22-cities) – Punktdiagramm, Pyramide, Kreis-Kachelkarte dieser Seite: Alterungsdaten alle aus der 22-Kreise-Städte-Vollanalyse dieses Artikels
+- [Taiwans Atomkraft-Diskussion](/de/society/taiwan-nuclear-debate) – Die vollständige Geschichte zu den drei Volksabstimmungen im Stapelbalken: Debatte gewonnen, System verloren
+- [Medizingesetz](/de/society/medical-care-act) – Die vollständige Geschichte zu den Drei-Schicht-Pflegekraft-Patienten-Zahlen im Small Multiples: Gesetz schreibt vor, wie viele Betten betreut werden, nicht ob die Hände dafür da sind
+- [Groß-Recall](/de/history/great-recall-movement-2024) – Die Fortsetzung der Mehrheitslinie im Sitzbogen: Wie das Drei-Parteien-keine-Mehrheit-Parlament zu 31 Recall-Fällen kam
+- [Taiwans Geburtenkrise](/de/society/taiwan-low-birth-rate-crisis) – Wohnung unleistbar und Kinder nicht machbar, die andere Seite der Generationengerechtigkeit
 
-## Bildnachweise
+## Bildquellen
 
-Dieser Artikel verwendet 1 Bild unter Creative Commons-Lizenz, im Cache unter `public/article-images/society/`:
+Dieser Artikel nutzt 1 CC-lizenziertes Bild, gecacht in `public/article-images/society/`:
 
-- [Taipeher Wohnturm-Horizont (von Xiulin Berg)](https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg) — Foto: Heeheemalu, 2026, CC BY-SA 4.0 (Hero-Bild)
+- [Taipeh Wohn-Skyline (Xiangshan-Perspektive)](https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg) — Photo: Heeheemalu, 2026, CC BY-SA 4.0 (Hero)
 
-## Quellenangaben
+## Referenzen
 
-[^1]: [Immobilieninformationsplattform des Innenministeriums](https://pip.moi.gov.tw/Publicize/Info/E1050) — Offizielle Wohnungsstatistiken wie Immobilienpreis-Verhältnis, Hypothekenbelastungsquote, Eigenheimquote.
+[^1]: [Innenministerium Immobilien-Informationsplattform](https://pip.moi.gov.tw/Publicize/Info/E1050) — Offizielle Wohnstatistiken wie Preis-Einkommens-Verhältnis, Hypothekenbelastungsquote, Wohneigentumsquote.
 
-[^2]: [Immobilienforschungszentrum der Nationalen Normaluniversität](https://rer.nccu.edu.tw/article/detail/2210058908437) — Jahresindizes der Wohngeld- und Immobilienbelastung; die Liniendiagramme und Balken auf dieser Seite stammen von dort.
+[^2]: [NCCU Immobilienforschungszentrum](https://rer.nccu.edu.tw/article/detail/2210058908437) — Jährliche Wohnleistbarkeitsindikatoren, Quelle der landesweiten Preis-Einkommens-Verhältnis-Reihen in Liniendiagramm und Balkenleisten dieser Seite.
 
-[^3]: [Pressemitteilung des Amt für Wohngeld der Regierung](https://www.ey.gov.tw/Page/9277F759E41CCD91/d4afaf10-ece5-4b4f-9482-35ce16bdc657) — Offizielle Statistik der staatlichen Wohnbauten (ca. 390.000 Haushalte).
+[^3]: [Exekutiv-Yuan Presseerklärung zur Aufhebung des Sozialwohnungsgesetzes](https://www.ey.gov.tw/Page/9277F759E41CCD91/d4afaf10-ece5-4b4f-9482-35ce16bdc657) — Kumulierte Sozialwohnungs-Haushalte (ca. 390.000+) etc. offizielle Daten.
 
-[^4]: [Bevölkerungsstatistik des Innenministeriums](https://www.ris.gov.tw/app/portal/346) — Alterungsrate und Alterungsindex aller 22 Städte zum 31. Dezember 2025; die Daten für Punktdiagramme, Pyramiden, Stadtkacheln und Erläuterungsboxen stammen von dort. Vollständige Quellenkette siehe [Taiwan-Daten: 22 Städte im Vergleich](/de/geography/data-taiwan-22-cities).
+[^4]: [Innenministerium Haushaltsamt Bevölkerungsstatistik](https://www.ris.gov.tw/app/portal/346) — Ende 2025 65+-Bevölkerungsanteil und Alterungsindex je Kreis/Stadt, Datenquelle für Punktdiagramm, Pyramide, Kreis-Kachelkarte, Erklärkasten dieser Seite; vollständige Verifikationskette siehe 〈[Datenblick auf Taiwans 22 Kreise und Städte](/de/geography/data-taiwan-22-cities)〉.
 
-[^5]: [Zentraler Wahlsrat: Volksabstimmung 2018, Fall 16 (PDF)](https://web.cec.gov.tw/api/file/0132581c-18b5-4951-bc24-3cc083924666.pdf) — Offizielle Ergebnisse der drei Atomkraft-Volksabstimmungen (59 % / 47 % / 74 % Ja-Anteile). Vollständige Quellenkette siehe [Taiwan und Atomenergie](/de/society/taiwan-nuclear-debate).
+[^5]: [Zentrale Wahlkommission 2018 16. Fall Volksabstimmung Ergebnis (PDF)](https://web.cec.gov.tw/api/file/0132581c-18b5-4951-bc24-3cc083924666.pdf) — Drei Atom-Volksabstimmungen Ja-Anteil (59 % / 47 % / 74 %) als offizielle Endergebnisse der ZWK, fallweise Verifikationskette siehe 〈[Taiwans Atomkraft-Diskussion](/de/society/taiwan-nuclear-debate)〉.
 
-[^6]: [Zentrales Nachrichteninstitut: 2024 Parlamentswahlen — Drei Parteien ohne Mehrheit](https://www.cna.com.tw/news/aipl/202401130361.aspx) — Die 113 Sitze (Kuomintang 52, DPP 51, TPP 8, unabhängig 2) sind offiziell vom Zentralen Wahlsrat bestätigt. Vollständige Quellenkette siehe [Massenentfernung](/de/history/great-recall-movement-2024).
+[^6]: [Zentrale Nachrichtenagentur: 2024 Legislativwahl drei Parteien keine Mehrheit](https://www.cna.com.tw/news/aipl/202401130361.aspx) — Sitzbogen 113 Sitze Verteilung (KMT 52, DPP 51, TPP 8, Unabhängige 2) als ZWK-Endergebnis, Verifikationskette siehe 〈[Groß-Recall](/de/history/great-recall-movement-2024)〉.
 
-[^7]: [Ministerium für Gesundheit und Soziales: Standard für Pflegekräftebelastung 2024](https://www.mohw.gov.tw/) — Die drei Schichten der Pflegekräftebelastung in drei Krankenhaus-Typen. Vollständige Quellenkette siehe [Gesundheitsreform](/de/society/medical-care-act).
+[^7]: [Gesundheitsministerium Drei-Schicht-Pflegekraft-Patienten-Verhältnis Standardverordnung (2024)](https://www.mohw.gov.tw/) — Small Multiples drei Ebenen × drei Schichten Standardwerte, Verifikationskette siehe 〈[Medizingesetz](/de/society/medical-care-act)〉.

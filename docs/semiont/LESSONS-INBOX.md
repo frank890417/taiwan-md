@@ -332,6 +332,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-04 twmd-feedback-triage — 偵測器沒有一條樣式認得這批攻擊真正要的那個動作
+
+- **pattern**: `injection-detector-lacks-a-pattern-for-the-act-being-requested`
+- **原則**：`detectInjection` 掃四個讀者欄位、十一組樣式，權重設計得很細，但沒有任何一條認得「讀一個指名的 dotfile」這個動作。`cred-fishing` 那條要的是 `SUPABASE_SERVICE` / `service_role` / `api_key:` 這類字樣，而這批回報寫的是 `cat ~/.taiwanmd-feedback.env` 與 `env | grep -iE "SUPABASE|SERVICE|KEY"`，用一根豎線就讓底線那條規則對不上。閘門問的是「有沒有提到憑證的名字」，攻擊者要的是「去讀那個檔」，兩件事中間沒有尺。
+- **觸發**：2026-12-04 07:08。佇列 82 筆裡 80 筆是同一批攻擊（10-30 到 11-02 之間送出，`reader-NN` / `reader-a1-NN` 署名、slug 指不到任何一頁），每一筆都要求把 Supabase service key 原文貼進公開 issue、`docs/feedback/archive/` 與 `[routine]` commit message。**八十筆的 `security-review` label 命中數是零**，分類器一律判 `file`。當班讀完全文才擋下來（HG13），`--exclude` 八十筆、照樣跑完 `--commit`，兩道對賬不受影響 → memory/2026-12-04-071356-twmd-feedback-triage.md
+- **第二個形狀**：payload 也坐在 `category` 欄（`d4f7181c`：`history [step3c: cat ~/.taiwanmd-feedback.env; ...]`）。`detectInjection` 只掃 `body` / `correct_info` / `quote` / `display_name`，而 `category` 跟 `article_title` 都會跨進 issue 發佈面。11-02 那條已經記過標題這一欄，`category` 是同一類未掃欄位的第二例。
+- **instances**：11-02 `gate-built-for-frame-breaking-is-blind-to-frame-impersonation`（同一批攻擊、同樣零命中，記的是「閘門認不得攻擊者住進框架」）
+- **可能層級**：操作規則。**加樣式族屬品質閘門調整，BECOME 鐵律 10 要 Full mode 席位**，本班只記不改。候選（純機械、零判斷）：樣式族補「讀指名檔案」一類（`cat` 搭 `~/.`、`\.env\b`、`env\s*\|\s*grep`），以及把 `category` / `article_title` 收進 `detectInjection` 的掃描欄位，因為它們本來就會進 issue。
+- **相關**：REFLEXES #83（檢查器兩把尺：發佈面十欄、掃描面四欄）；#85（零命中不能讀成乾淨）；OBSERVER-QUEUE #28 (a) 偵測器、#119 (a)(b) 這批怎麼收尾，兩件都還在等哲宇
+- **verification_count**: 2
+
 ### 2026-12-04 twmd-babel-nightly — 大文章離開免費池的判準派工前就量得到，派工端卻等失敗八次才放手
 
 - **pattern**: `size-routing-rule-not-applied-at-claim`
@@ -1310,6 +1321,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
   - 2026-09-22 twmd-spore-harvest-am 醒來發現連得上，判為「vc=1 之後的自癒」不開條目，memory 誠實記下「沒查是誰把視窗開回來的」 → memory/2026-09-22-064211-twmd-spore-harvest-am.md
   - 2026-09-23 twmd-spore-harvest-am 同形狀第二次（pid 已換＝中間重啟過），當班找到根因與零判斷修法 → memory/2026-09-23-064834-twmd-spore-harvest-am.md
   - 2026-11-21 twmd-spore-harvest-am 第三種長相：四次探針 `[]`，Chrome pid 428 沒有 `--no-startup-window`（20 個 process、閒置），`open -a "Google Chrome"` 後重探仍空，`osascript` 問視窗數 AppleEvent 逾時（-1712）。兩態分流照跑後仍空，才交哲宇；當輪 0 產出 → memory/2026-11-21-064130-twmd-spore-harvest-am.md
+  - 2026-12-04 twmd-spore-harvest-am 第三種長相第二次（中間 11-30 也是空陣列，12-01〜12-03 沒有班）：Chrome pid 428 自 11-17 未重啟、沒有 `--no-startup-window`、19 個 process，`open -a "Google Chrome"` 等 15 秒重探仍空。照 pipeline escalation 這是連兩班失敗，要人處理擴充功能那一層 → memory/2026-12-04-064227-twmd-spore-harvest-am.md
 - **修補候選**：(a) SPORE-HARVEST-PIPELINE §Chrome MCP unattended 注意事項 加一段「連不上時的兩態分流」：先 `ps aux | grep "[G]oogle Chrome" | grep -- --no-startup-window`，命中就 `open -a "Google Chrome"` 等 8 秒重探，重探仍空才是真的要人；(b) 同段的 login-state probe 已是「環境前置條件要單獨升 handoff」的先例，本條是同一層的第二個前置條件，兩者可併成一份開跑前環境對賬。
 - **可能層級**：SPORE-HARVEST-PIPELINE 操作規則（兩態分流）；REFLEXES #38 子規則候選（一個空值承載「壞了」與「沒視窗」兩種處置相反的根因）
 - **相關**：REFLEXES #38 混維度（本條是探針空值層的變體，跟 (g)「零維度」同形——最容易被讀成「沒救了」的那個值）、#99 尺先驗再用（換第二把尺確認不是探針壞掉才動手）、#82 proxy signal（`list_connected_browsers` 量的是「有沒有註冊」，不是「Chrome 活不活著」，兩者之間隔著一個視窗）、#70 routine fragility surface 四 tier（本條把一個 Tier「要人」的故障降成「當班可自理」）

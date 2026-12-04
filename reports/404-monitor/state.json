@@ -4255,71 +4255,77 @@
     },
     {
       "date": "2026-12-02",
-      "total_404": 12686,
+      "total_404": 12890,
       "truncated": true,
       "families": {
-        "probe-wellknown": {
-          "count": 82,
-          "bot": 12,
-          "browser": 70,
-          "empty": 0
-        },
         "unknown": {
-          "count": 4150,
-          "bot": 3468,
-          "browser": 682,
-          "empty": 0
+          "count": 3805,
+          "bot": 2960,
+          "browser": 844,
+          "empty": 1
         },
-        "missing-asset": {
-          "count": 81,
-          "bot": 10,
-          "browser": 71,
-          "empty": 0
-        },
-        "duplicated-lang-prefix": {
-          "count": 4583,
-          "bot": 4504,
-          "browser": 79,
-          "empty": 0
-        },
-        "slug-variant": {
-          "count": 137,
-          "bot": 111,
-          "browser": 26,
+        "probe-wellknown": {
+          "count": 75,
+          "bot": 13,
+          "browser": 62,
           "empty": 0
         },
         "stale-asset": {
-          "count": 136,
-          "bot": 41,
-          "browser": 95,
+          "count": 147,
+          "bot": 75,
+          "browser": 72,
+          "empty": 0
+        },
+        "missing-asset": {
+          "count": 73,
+          "bot": 17,
+          "browser": 56,
+          "empty": 0
+        },
+        "duplicated-lang-prefix": {
+          "count": 4667,
+          "bot": 4614,
+          "browser": 53,
           "empty": 0
         },
         "scanner": {
-          "count": 3361,
-          "bot": 2775,
-          "browser": 586,
+          "count": 3845,
+          "bot": 2768,
+          "browser": 1077,
           "empty": 0
         },
         "md-extension": {
-          "count": 124,
-          "bot": 101,
-          "browser": 23,
+          "count": 117,
+          "bot": 84,
+          "browser": 33,
+          "empty": 0
+        },
+        "slug-variant": {
+          "count": 144,
+          "bot": 105,
+          "browser": 39,
           "empty": 0
         },
         "renamed-or-truncated": {
-          "count": 16,
-          "bot": 6,
-          "browser": 10,
+          "count": 10,
+          "bot": 4,
+          "browser": 6,
           "empty": 0
         },
         "bad-encoding": {
-          "count": 16,
+          "count": 6,
           "bot": 1,
-          "browser": 15,
+          "browser": 5,
+          "empty": 0
+        },
+        "phantom": {
+          "count": 1,
+          "bot": 0,
+          "browser": 1,
           "empty": 0
         }
       }
     }
   ],
-  "updated": "2026-12-03T12:42:00.855499+00:00"
+  "updated": "2026-12-03T22:03:20.475404+00:00"
 }

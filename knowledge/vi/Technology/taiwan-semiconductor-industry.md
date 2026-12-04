@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: 'f024e87e7a'
-sourceContentHash: 'sha256:a50aa44ff04babb9'
-sourceBodyHash: 'sha256:729d7ab175048563'
-translatedAt: '2026-11-19T23:40:39.102297+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:53204fc8cdcc05a0'
+sourceBodyHash: 'sha256:308aaeecf6d9f871'
+translatedAt: '2026-12-03T18:00:42.641424+00:00'
 ---
 
 # Ngành công nghiệp bán dẫn: Cuộc cách mạng vật liệu 50 năm từ chuyển giao công nghệ RCA đến GaN và đóng gói lượng tử
@@ -252,34 +252,34 @@ Công viên khoa học Tân Trúc thành lập 1980, tích lũy 40 năm cộng t
 
 ## Vị thế lượng tử vẫn còn bỏ ngỏ
 
-Công suất bộ sạc của Nokia 3310 là 4,56 W, trong khi các đầu sạc nhanh năm 2025 đã đạt tới 240 W. Chênh lệch gấp 52 lần. Con đường này Silicon đã đi suốt 30 năm, và Gallium Nitride (GaN) đã mất 5 năm để hoàn thiện.
+Công suất sạc của Nokia 3310 là 4,56 W, trong khi củ sạc nhanh của năm 2025 là 240 W. Chênh lệch tới 52 lần. Con đường này ngành silicon đã đi suốt 30 năm, và Gallium Nitride (GaN) đã mất 5 năm để hoàn thiện.
 
-Trong phòng thí nghiệm lượng tử của Viện Nghiên cứu Trung ương (Academia Sinica), các chip lượng tử siêu dẫn cần được vận hành ở mức 15 mK (khoảng -273°C). Nhờ sử dụng quy trình 28 nm của TSMC, các chip điều khiển do Viện Nghiên cứu Công nghiệp (ITRI) chế tạo đã giúp nén "kích thước thiết bị điều khiển" cần thiết cho nhiệt độ cực thấp này từ một tòa nhà xuống còn một chiếc hộp nhỏ. Năng lực bán dẫn của Đài Loan đang từng bước dịch chuyển ranh giới của máy tính lượng tử.
+Trong phòng thí nghiệm lượng tử của Viện Nghiên cứu Trung ương (Academia Sinica), các chip lượng tử siêu dẫn cần hoạt động ở mức 15 millikelvin (khoảng -273°C). Viện Nghiên cứu Công nghiệp (ITRI) đã sử dụng tiến trình 28 nm của TSMC để chế tạo chip điều khiển, giúp nén "kích thước thiết bị điều khiển" cần thiết cho nhiệt độ cực thấp này từ quy mô một tòa nhà xuống còn một chiếc hộp nhỏ. Năng lực bán dẫn của Đài Loan đang từng bước dịch chuyển ranh giới của máy tính lượng tử.
 
-Nhưng ranh giới đó nằm ở đâu thì chưa ai nói rõ được. Thời gian duy trì trạng thái kết hợp (coherence time) của qubit dao động từ 15 micro giây đến 530 micro giây, và đây mới chỉ là sự khởi đầu. Có lẽ 19 kỹ sư mà RCA cử đi từ 50 năm trước cũng không thể ngờ rằng những gì họ làm vào năm 1973 sẽ kết tinh thành quy trình 2 nm của năm 2025.
+Nhưng ranh giới đó nằm ở đâu thì chưa ai nói rõ được. Thời gian duy trì trạng thái kết hợp (coherence time) của qubit dao động từ 15 micro giây đến 530 micro giây, và đây mới chỉ là sự khởi đầu. Có lẽ 19 kỹ sư mà RCA cử đi từ 50 năm trước cũng không thể ngờ rằng những gì họ làm vào năm 1973 sẽ kết tinh thành tiến trình 2 nm của năm 2025.
 
-"Ngọn núi hộ quốc" đã thống trị hiện tại nhờ kinh nghiệm gia công trong suốt 50 năm qua. Nhưng trong 50 năm tới, vị thế gia công trong kỷ nguyên lượng tử, Đài Loan vẫn chưa chiếm lĩnh được.
+"Ngọn núi hộ quốc" đã dựa vào 50 năm kinh nghiệm gia công để thống trị hiện tại. Nhưng trong 50 năm tới, vị thế gia công trong kỷ nguyên lượng tử, Đài Loan vẫn chưa chiếm lĩnh được.
 
-> ✦ Blackwell của Jensen Huang đang thực hiện suy luận đám mây ngay trên đầu bạn, tấm wafer SiC của GlobalWafers đang tỏa nhiệt trong các trụ sạc xe điện trước cửa nhà bạn, và lớp màng mỏng ALD đầu tiên mà Suntora chế tạo tại Phần Lan năm 1974 đang đóng kín lớp cách điện cổng (gate dielectric) trong chip điện thoại của bạn — ngành bán dẫn chưa bao giờ chỉ thuộc về riêng TSMC; đó là thành quả của 50 năm mà toàn bộ phổ vật liệu đã leo lên từng nấc thang theo vật lý vùng cấm (bandgap physics). Bước tiếp theo nằm ở đâu, vật lý sẽ cho chúng ta câu trả lời, nhưng có leo lên hay không, đó là lựa chọn của Đài Loan.
+> ✦ Blackwell của Jensen Huang đang thực hiện suy luận đám mây ngay trên đầu bạn, tấm wafer SiC của GlobalWafers đang tỏa nhiệt trong các trụ sạc xe điện trước cửa nhà bạn, và màng mỏng ALD đầu tiên mà Suntora chế tạo tại Phần Lan năm 1974 đang phong tỏa lớp cách điện cổng (gate dielectric) trong chip điện thoại của bạn — bán dẫn chưa bao giờ chỉ thuộc về riêng TSMC; đó là thành quả của 50 năm mà toàn bộ hệ phổ vật liệu đã leo lên từng nấc thang theo vật lý khe năng lượng (bandgap physics). Nấc thang tiếp theo ở đâu, vật lý sẽ cho chúng ta biết, nhưng có leo lên hay không, đó là lựa chọn của Đài Loan.
 
 ---
 
 **Đọc thêm**:
 
-- [Chuyên đề ngành công nghiệp Đài Loan](/industry/) — Sử dụng thống kê chính thức để phác họa cấu trúc ngành: 70 năm xuất khẩu và GDP, các khu khoa học, nhà máy tại các huyện thành, top 10 vốn hóa thị trường qua các năm, cùng quan điểm của các bên trong sáu cuộc tranh luận công cộng.
-- [Bản đồ chuỗi cung ứng](/industry/supply-chain-map/) — Ba chuỗi liên kết: bán dẫn, máy chủ AI và vonfram; xem xét từng mắt xích để biết công ty nào ở Đài Loan và mắt xích nào phụ thuộc vào nước ngoài.
-- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — Quản trị doanh nghiệp, cấu trúc tài chính và quy mô chi tiêu vốn của "Ngọn núi hộ quốc".
-- [Doanh nghiệp Đài Loan: MediaTek](/vi/economy/mediatek) — Cách gã khổng lồ thiết kế IC chiếm lĩnh vị thế trong chip điện thoại và tính toán biên AI (AI edge computing).
-- [Doanh nghiệp Đài Loan: ASE Group](/vi/economy/taiwan-enterprise-ase-semiconductor) — Đứng đầu thế giới về đóng gói và kiểm thử, hệ sinh thái quy trình hậu kỳ ngoài CoWoS.
-- [Người kiến tạo: Ván cược thế kỷ](/vi/art/mountain-makers-tsmc-documentary) — Phim tài liệu năm 2025 của Tiêu Cúc Trân (Hsiao Ju-chen), phỏng vấn hơn 80 tiền bối ngành bán dẫn trong 5 năm, năm 2026 sẽ đến thăm ba trọng điểm đầu tư Đạo luật CHIPS tại Purdue, Wisconsin và Michigan.
-- [Ngô Đại Du (Wu Da-you)](/vi/people/tai-yu-wu) — Trong khi Đài Loan nỗ lực phát triển bán dẫn vào những năm 1980, ông với tư cách Viện trưởng Viện Nghiên cứu Trung ương đã kiên trì khẳng định tầm quan trọng của khoa học cơ bản, đặt nền móng cho hệ thống nghiên cứu khoa học của Đài Loan.
-- [Hoàng Sùng Nhân (Huang Chung-jen)](/vi/people/frank-huang-psmc) — Người sáng lập Powerchip/PSMC, người đã chọn con đường tự xây nhà máy dựa trên việc cấp phép quy trình DRAM của chính mình thay vì đi theo người khác: thị phần giảm từ 23,2% xuống còn 6,3%, một giai đoạn ít được nhắc đến nhất trong ngành này.
-- [Ngành công nghiệp robot Đài Loan](/vi/technology/taiwan-robotics-industry) — Tại sao một hòn đảo đứng đầu thế giới về bán dẫn lại là "học sinh bổ túc" trong kỷ nguyên robot? Nhìn từ sự ra đời của NCAIR để thấy khoảng trống ngành nghề.
-- [Thị trường chứng khoán và vốn Đài Loan](/vi/economy/taiwan-stock-market) — Hệ sinh thái chuỗi cung ứng nâng đỡ vị thế đứng thứ 6 toàn cầu của thị trường chứng khoán Đài Loan vào năm 2026 được thể hiện như thế nào trên thị trường vốn.
-- [Chuỗi cung ứng vonfram Đài Loan](/vi/technology/taiwan-tungsten-supply-chain) — Tungsten hexafluoride (WF6) lấp đầy các cửa sổ tiếp xúc và đường nét 3D NAND; dù không có mỏ vonfram nhưng Đài Loan vẫn đứng vững ở phân khúc trung lưu của nguồn nguyên liệu này nhờ các trạm tinh chế tái chế.
-- [Trường học Trí tuệ nhân tạo Đài Loan](/vi/technology/taiwan-ai-academy) — Cách hàng vạn kỹ sư AI được đào tạo trong 8 năm bởi AIA quay trở lại chuỗi ICT bán dẫn sẵn có để củng cố mảng phần mềm của Đài Loan.
-- [Computex: Thu về hai trong ba triển lãm máy tính quốc tế lớn, cái còn lại nằm ở Đài Bắc](/vi/technology/computex) — Công nghệ CoWoS và quy trình tiên tiến của TSMC mỗi năm vào cuối tháng 5 đều bắt tay với các gã khổng lồ AI toàn cầu tại triển lãm máy tính Đài Bắc 45 tuổi này.
-- [Khu khoa học Đài Loan](/vi/technology/science-park-development) — Ba khu khoa học Tân Trúc, Đài Nam và Đài Trung: vật mang vật lý của cụm bán dẫn, cũng là tâm địa lý của "Lá chắn Silicon".
+- [Chuyên đề công nghiệp Đài Loan](/industry/) — Sử dụng thống kê chính thức để phác họa cấu trúc ngành: 70 năm xuất khẩu và GDP, các khu khoa học, nhà máy tại các huyện thành, top 10 vốn hóa thị trường qua các năm, cùng quan điểm của các bên trong sáu cuộc tranh luận công cộng.
+- [Bản đồ chuỗi cung ứng](/industry/supply-chain-map/) — Ba chuỗi ngành: bán dẫn, máy chủ AI và vonfram; xem xét từng mắt xích để biết công ty nào ở Đài Loan và mắt xích nào phụ thuộc vào nước ngoài.
+- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — Quản trị doanh nghiệp, cấu trúc tài chính và quy mô chi tiêu vốn của "ngọn núi hộ quốc".
+- [Doanh nghiệp Đài tử: MediaTek](/vi/economy/mediatek) — Cách ông lớn thiết kế IC chiếm lĩnh vị thế trong chip điện thoại và tính toán biên AI (AI edge computing).
+- [Doanh nghiệp Đài Loan: ASE Group](/vi/economy/taiwan-enterprise-ase-semiconductor) — Đứng đầu thế giới về ngành đóng gói và kiểm thử, hệ sinh thái quy trình hậu kỳ ngoài CoWoS.
+- [Người kiến tạo: Ván cược thế kỷ](/vi/art/mountain-makers-tsmc-documentary) — Phim tài liệu năm 2025 của Tiêu Cúc Trân (Hsiao Ju-chen), phỏng vấn hơn 80 tiền bối ngành bán dẫn trong 5 năm, năm 2026 sẽ đi qua ba trọng điểm đầu tư của Đạo luật CHIPS tại Purdue, Wisconsin và Michigan.
+- [Ngô Đại Du (Wu Da-you)](/vi/people/tai-yu-wu) — Trong khi Đài Loan nỗ lực phát triển bán dẫn vào những năm 1980, ông giữ chức Viện trưởng Viện Nghiên cứu Trung ương, kiên trì với tầm quan trọng của khoa học cơ bản, đặt nền móng cho hệ thống nghiên cứu khoa học của Đài Loan.
+- [Hoàng Sùng Nhân (Huang Chung-jen)](/vi/people/frank-huang-psmc) — Người sáng lập Powerchip/PSMC, con đường tự xây nhà máy dựa trên việc cấp phép quy trình của người khác trong ngành DRAM tại Đài Loan: thị phần giảm từ 23,2% xuống 6,3%, là một giai đoạn ít được nhắc đến nhất của ngành này.
+- [Ngành công nghiệp robot Đài Loan](/vi/technology/taiwan-robotics-industry) — Tại sao hòn đảo đứng đầu thế giới về bán dẫn lại là "học sinh bổ túc" trong kỷ nguyên robot? Nhìn từ sự ra đời của NCAIR để thấy đứt gãy ngành.
+- [Thị trường chứng khoán và vốn Đài Loan](/vi/economy/taiwan-stock-market) — Hệ sinh thái chuỗi cung ứng nâng đỡ vị thế đứng thứ 6 toàn cầu của chứng khoán Đài Loan vào năm 2026 được thể hiện như thế nào trên thị trường vốn.
+- [Chuỗi cung ứng vonfram Đài Loan](/vi/technology/taiwan-tungsten-supply-chain) — Tungsten hexafluoride lấp đầy cửa sổ tiếp xúc và đường dây ký tự 3D NAND; dù không có mỏ vonfram nhưng Đài Loan vẫn đứng vững ở phân khúc trung lưu của nguồn nguyên liệu này nhờ các trạm tái chế và tinh luyện.
+- [Trường học Trí tuệ nhân tạo Đài Loan](/vi/technology/taiwan-ai-academy) — Cách hàng vạn kỹ sư AI được đào tạo trong 8 năm bởi AIA quay trở lại chuỗi ICT bán dẫn sẵn có, củng cố mảng phần mềm của Đài Loan.
+- [Computex: Thu về hai trong ba triển lãm máy tính quốc tế lớn, cái còn lại nằm ở Đài Bắc](/vi/technology/computex) — Những chip tiên tiến do TSMC chế tạo, cuối cùng tại triển lãm máy tính Đài Bắc này, đã trở thành những tủ máy chủ AI đầy ắp tại các gian hàng gia công.
+- [Khu khoa học Đài Loan](/vi/technology/science-park-development) — Ba khu khoa học Tân Trúc (Hsinchu), Đài Nam (Tainan) và Đài Trung (Taichung), vật mang vật lý của các cụm bán dẫn, cũng là tâm địa lý của "lá chắn silicon".
 
 ## Nguồn ảnh
 
