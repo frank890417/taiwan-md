@@ -1,5 +1,5 @@
 {
-  "_comment": "Display-layer translations for subcategory group headings on non-zh hub pages AND per-language subcategory frontmatter values. Grouping keys remain the zh-TW frontmatter values; unmapped values render as-is. Originally generated 2026-07-10 (hub-template session, 103 entries, en/ja/ko/es/fr only); extended 2026-07-24 (babel-fleet-dispatch session) to full 229-entry zh subcategory coverage across all 9 non-zh languages (en/ja/ko/es/fr/vi/id/pt/hi) — see docs/pipelines/SQUEEZE-MODELS-MAX-PIPELINE.md and LANGUAGE-BIRTH-CHECKLIST.md for the pipeline stage that keeps this in sync when new subcategories appear.",
+  "_comment": "Display labels for zh-TW subcategory values on non-zh pages: the article breadcrumb (src/utils/subcategory-label.ts) and the group headings of category hub pages. Keys are the zh-TW frontmatter values, which stay the grouping key in every language (translations copy them verbatim; article-health subcategory-translation-parity enforces it). A Chinese value with no entry for a language is hidden from that language's breadcrumb and shown as-is in hub headings; Latin-script values render as-is. History: 2026-07-10 first 103 entries (en/ja/ko/es/fr); 2026-07-24 extended to 229 keys x 9 languages; 2026-12-04 added the ar/ru/de columns and the 33 subcategories created since July, and corrected 46 existing labels (left in English or Chinese, duplicated within one category, or using an Indigenous-peoples term the language guide rules out). When a new language is born, LANGUAGE-BIRTH-CHECKLIST Stage 4 adds its column here.",
   "map": {
     "2026 選舉專題": {
       "en": "2026 Election Special",
@@ -10,7 +10,10 @@
       "vi": "Chuyên đề bầu cử 2026",
       "id": "Topik Pemilu 2026",
       "pt": "Especial Eleições 2026",
-      "hi": "2026 चुनाव विशेष"
+      "hi": "2026 चुनाव विशेष",
+      "ar": "ملف انتخابات 2026",
+      "ru": "Спецпроект о выборах 2026 года",
+      "de": "Schwerpunkt Wahlen 2026"
     },
     "Culture": {
       "ko": "문화",
@@ -98,18 +101,24 @@
       "vi": "Thế hệ và xã hội",
       "id": "Generasi dan Masyarakat",
       "pt": "Gerações e Sociedade",
-      "hi": "पीढ़ी और समाज"
+      "hi": "पीढ़ी और समाज",
+      "ar": "الأجيال والمجتمع",
+      "ru": "Поколения и общество",
+      "de": "Generationen und Gesellschaft"
     },
     "世代與社會變遷": {
       "en": "Generations and Social Change",
-      "ja": "Generations and Social Change",
-      "ko": "Generations and Social Change",
-      "es": "Generations and Social Change",
-      "fr": "Generations and Social Change",
+      "ja": "世代と社会の変化",
+      "ko": "세대와 사회 변화",
+      "es": "Generaciones y cambio social",
+      "fr": "Générations et changement social",
       "vi": "Thế hệ và biến đổi xã hội",
       "id": "Generasi dan Perubahan Sosial",
       "pt": "Gerações e Mudança Social",
-      "hi": "पीढ़ी और सामाजिक परिवर्तन"
+      "hi": "पीढ़ी और सामाजिक परिवर्तन",
+      "ar": "الأجيال والتحول الاجتماعي",
+      "ru": "Поколения и социальные перемены",
+      "de": "Generationen und sozialer Wandel"
     },
     "主食與米麵": {
       "en": "Rice & Noodle Staples",
@@ -120,7 +129,10 @@
       "vi": "Món chính từ gạo và mì",
       "id": "Makanan Pokok, Beras, dan Mi",
       "pt": "Alimentos Básicos: Arroz e Massas",
-      "hi": "मुख्य भोजन और चावल-नूडल"
+      "hi": "मुख्य भोजन और चावल-नूडल",
+      "ar": "الأطعمة الأساسية من الأرز والنودلز",
+      "ru": "Рис и лапша как основа рациона",
+      "de": "Grundnahrungsmittel, Reis und Nudeln"
     },
     "主食與麵食": {
       "ko": "주식과 면 요리",
@@ -131,7 +143,10 @@
       "vi": "Món chính và món mì",
       "id": "Makanan Pokok dan Mi",
       "pt": "Alimentos Básicos e Massas",
-      "hi": "मुख्य भोजन और नूडल"
+      "hi": "मुख्य भोजन और नूडल",
+      "ar": "الأطعمة الأساسية وأطباق النودلز",
+      "ru": "Основа рациона и мучные блюда",
+      "de": "Grundnahrungsmittel und Nudelgerichte"
     },
     "交通與移動": {
       "en": "Transportation & Mobility",
@@ -142,7 +157,10 @@
       "vi": "Giao thông và di chuyển",
       "id": "Transportasi dan Mobilitas",
       "pt": "Transporte e Mobilidade",
-      "hi": "यातायात और आवागमन"
+      "hi": "यातायात और आवागमन",
+      "ar": "النقل والتنقل",
+      "ru": "Транспорт и мобильность",
+      "de": "Verkehr und Mobilität"
     },
     "人口與世代": {
       "en": "Population & Generations",
@@ -153,7 +171,10 @@
       "vi": "Dân số và thế hệ",
       "id": "Populasi dan Generasi",
       "pt": "População e Gerações",
-      "hi": "जनसंख्या और पीढ़ी"
+      "hi": "जनसंख्या और पीढ़ी",
+      "ar": "السكان والأجيال",
+      "ru": "Население и поколения",
+      "de": "Bevölkerung und Generationen"
     },
     "人口與區域": {
       "en": "Population & Regions",
@@ -164,7 +185,10 @@
       "vi": "Dân số và khu vực",
       "id": "Populasi dan Wilayah",
       "pt": "População e Região",
-      "hi": "जनसंख्या और क्षेत्र"
+      "hi": "जनसंख्या और क्षेत्र",
+      "ar": "السكان والمناطق",
+      "ru": "Население и регионы",
+      "de": "Bevölkerung und Regionen"
     },
     "人工智慧": {
       "en": "Artificial Intelligence",
@@ -175,7 +199,10 @@
       "vi": "Trí tuệ nhân tạo",
       "id": "Kecerdasan Buatan",
       "pt": "Inteligência Artificial",
-      "hi": "कृत्रिम बुद्धिमत्ता"
+      "hi": "कृत्रिम बुद्धिमत्ता",
+      "ar": "الذكاء الاصطناعي",
+      "ru": "Искусственный интеллект",
+      "de": "Künstliche Intelligenz"
     },
     "人權與平等": {
       "en": "Human Rights & Equality",
@@ -186,7 +213,10 @@
       "vi": "Nhân quyền và bình đẳng",
       "id": "HAM dan Kesetaraan",
       "pt": "Direitos Humanos e Igualdade",
-      "hi": "मानवाधिकार और समानता"
+      "hi": "मानवाधिकार और समानता",
+      "ar": "حقوق الإنسان والمساواة",
+      "ru": "Права человека и равенство",
+      "de": "Menschenrechte und Gleichheit"
     },
     "企業列傳": {
       "en": "Company Profiles",
@@ -197,7 +227,10 @@
       "vi": "Chân dung doanh nghiệp",
       "id": "Profil Perusahaan",
       "pt": "Perfis de Empresas",
-      "hi": "उद्यम गाथाएँ"
+      "hi": "उद्यम गाथाएँ",
+      "ar": "قصص الشركات",
+      "ru": "Профили компаний",
+      "de": "Unternehmensporträts"
     },
     "企業家": {
       "en": "Entrepreneurs",
@@ -208,7 +241,10 @@
       "vi": "Doanh nhân",
       "id": "Pengusaha",
       "pt": "Empreendedores",
-      "hi": "उद्यमी"
+      "hi": "उद्यमी",
+      "ar": "رواد الأعمال",
+      "ru": "Предприниматели",
+      "de": "Unternehmerinnen und Unternehmer"
     },
     "休閒與娛樂": {
       "en": "Leisure & Entertainment",
@@ -219,7 +255,10 @@
       "vi": "Giải trí và thư giãn",
       "id": "Rekreasi dan Hiburan",
       "pt": "Lazer e Entretenimento",
-      "hi": "अवकाश और मनोरंजन"
+      "hi": "अवकाश और मनोरंजन",
+      "ar": "أوقات الفراغ والترفيه",
+      "ru": "Досуг и развлечения",
+      "de": "Freizeit und Unterhaltung"
     },
     "保育與環境": {
       "en": "Conservation & Environment",
@@ -230,7 +269,10 @@
       "vi": "Bảo tồn và môi trường",
       "id": "Konservasi dan Lingkungan",
       "pt": "Conservação e Meio Ambiente",
-      "hi": "संरक्षण और पर्यावरण"
+      "hi": "संरक्षण और पर्यावरण",
+      "ar": "حماية الطبيعة والبيئة",
+      "ru": "Охрана природы и окружающая среда",
+      "de": "Naturschutz und Umwelt"
     },
     "傳統工藝": {
       "en": "Traditional Crafts",
@@ -241,7 +283,10 @@
       "vi": "Thủ công truyền thống",
       "id": "Kerajinan Tradisional",
       "pt": "Artesanato Tradicional",
-      "hi": "पारंपरिक शिल्प"
+      "hi": "पारंपरिक शिल्प",
+      "ar": "الحرف التقليدية",
+      "ru": "Традиционные ремёсла",
+      "de": "Traditionelles Kunsthandwerk"
     },
     "傳統產業": {
       "en": "Traditional Industries",
@@ -252,10 +297,13 @@
       "vi": "Ngành nghề truyền thống",
       "id": "Industri Tradisional",
       "pt": "Indústrias Tradicionais",
-      "hi": "पारंपरिक उद्योग"
+      "hi": "पारंपरिक उद्योग",
+      "ar": "القطاعات الصناعية التقليدية",
+      "ru": "Традиционная индустрия",
+      "de": "Traditionelle Industrien"
     },
     "傳統與民族音樂": {
-      "ja": "傳統與民族音楽",
+      "ja": "伝統音楽と民族音楽",
       "ko": "전통 및 민족 음악",
       "fr": "Musiques traditionnelles et ethniques",
       "en": "Traditional & Folk Music",
@@ -263,7 +311,10 @@
       "vi": "Âm nhạc truyền thống và dân tộc",
       "id": "Musik Tradisional dan Etnis",
       "pt": "Música Tradicional e Étnica",
-      "hi": "पारंपरिक और लोक संगीत"
+      "hi": "पारंपरिक और लोक संगीत",
+      "ar": "الموسيقى التقليدية والفولكلورية",
+      "ru": "Традиционная и народная музыка",
+      "de": "Traditionelle Musik und Volksmusik"
     },
     "傳統音樂": {
       "en": "Traditional Music",
@@ -274,18 +325,24 @@
       "vi": "Âm nhạc truyền thống",
       "id": "Musik Tradisional",
       "pt": "Música Tradicional",
-      "hi": "पारंपरिक संगीत"
+      "hi": "पारंपरिक संगीत",
+      "ar": "الموسيقى التقليدية",
+      "ru": "Традиционная музыка",
+      "de": "Traditionelle Musik"
     },
     "兩岸關係": {
-      "ja": "Cross-Strait Relations",
+      "ja": "中台関係",
       "ko": "양안관계",
-      "es": "Cross-Strait Relations",
-      "fr": "Cross-Strait Relations",
+      "es": "Relaciones a través del estrecho de Taiwán",
+      "fr": "Relations sino-taïwanaises",
       "en": "Cross-Strait Relations",
       "vi": "Quan hệ hai bờ eo biển",
       "id": "Hubungan Lintas Selat",
       "pt": "Relações entre os dois lados do estreito",
-      "hi": "जलडमरूमध्य के दोनों ओर के संबंध"
+      "hi": "जलडमरूमध्य के दोनों ओर के संबंध",
+      "ar": "العلاقات عبر مضيق تايوان",
+      "ru": "Отношения между сторонами Тайваньского пролива",
+      "de": "Beziehungen über die Taiwanstraße hinweg"
     },
     "公民監督": {
       "en": "Civic Oversight",
@@ -296,10 +353,13 @@
       "vi": "Giám sát công dân",
       "id": "Pengawasan Warga",
       "pt": "Fiscalização Cidadã",
-      "hi": "नागरिक निगरानी"
+      "hi": "नागरिक निगरानी",
+      "ar": "المساءلة المدنية",
+      "ru": "Общественный контроль",
+      "de": "Kontrolle durch die Zivilgesellschaft"
     },
     "公民社會": {
-      "en": "'公民社會'",
+      "en": "Civil Society",
       "ja": "市民社会",
       "ko": "시민사회",
       "es": "Sociedad civil",
@@ -307,7 +367,10 @@
       "vi": "Xã hội dân sự",
       "id": "Masyarakat Sipil",
       "pt": "Sociedade Civil",
-      "hi": "नागरिक समाज"
+      "hi": "नागरिक समाज",
+      "ar": "المجتمع المدني",
+      "ru": "Гражданское общество",
+      "de": "Zivilgesellschaft"
     },
     "公民科技": {
       "en": "Civic Tech",
@@ -318,7 +381,10 @@
       "vi": "Công nghệ công dân",
       "id": "Teknologi Sipil",
       "pt": "Tecnologia Cívica",
-      "hi": "नागरिक प्रौद्योगिकी"
+      "hi": "नागरिक प्रौद्योगिकी",
+      "ar": "تكنولوجيا المشاركة المدنية",
+      "ru": "Цивик-тех",
+      "de": "Civic Tech"
     },
     "出版與媒體": {
       "en": "Publishing & Media",
@@ -329,7 +395,10 @@
       "vi": "Xuất bản và truyền thông",
       "id": "Penerbitan dan Media",
       "pt": "Publicação e Mídia",
-      "hi": "प्रकाशन और मीडिया"
+      "hi": "प्रकाशन और मीडिया",
+      "ar": "النشر والإعلام",
+      "ru": "Издательское дело и медиа",
+      "de": "Verlagswesen und Medien"
     },
     "制度與政策": {
       "en": "Institutions & Policy",
@@ -340,7 +409,10 @@
       "vi": "Thể chế và chính sách",
       "id": "Sistem dan Kebijakan",
       "pt": "Instituições e Políticas",
-      "hi": "संस्थान और नीति"
+      "hi": "संस्थान और नीति",
+      "ar": "الأنظمة والسياسات",
+      "ru": "Институты и государственная политика",
+      "de": "Institutionen und Politik"
     },
     "動物與倫理": {
       "en": "Animals & Ethics",
@@ -351,7 +423,10 @@
       "vi": "Động vật và đạo đức",
       "id": "Hewan dan Etika",
       "pt": "Animais e Ética",
-      "hi": "पशु और नैतिकता"
+      "hi": "पशु और नैतिकता",
+      "ar": "الحيوانات والأخلاقيات",
+      "ru": "Животные и этика",
+      "de": "Tiere und Ethik"
     },
     "區域特色": {
       "en": "Regional Specialties",
@@ -362,7 +437,10 @@
       "vi": "Đặc trưng vùng miền",
       "id": "Ciri Khas Daerah",
       "pt": "Características Regionais",
-      "hi": "क्षेत्रीय विशेषता"
+      "hi": "क्षेत्रीय विशेषता",
+      "ar": "السمات الإقليمية",
+      "ru": "Региональные особенности",
+      "de": "Regionale Besonderheiten"
     },
     "半導體與硬體": {
       "en": "Semiconductors & Hardware",
@@ -373,7 +451,10 @@
       "vi": "Bán dẫn và phần cứng",
       "id": "Semikonduktor dan Perangkat Keras",
       "pt": "Semicondutores e Hardware",
-      "hi": "सेमीकंडक्टर और हार्डवेयर"
+      "hi": "सेमीकंडक्टर और हार्डवेयर",
+      "ar": "أشباه الموصلات والعتاد الحاسوبي",
+      "ru": "Полупроводники и аппаратное обеспечение",
+      "de": "Halbleiter und Hardware"
     },
     "博物學": {
       "en": "Natural History",
@@ -384,18 +465,24 @@
       "vi": "Khoa học tự nhiên",
       "id": "Sejarah Alam",
       "pt": "História Natural",
-      "hi": "प्रकृति विज्ञान"
+      "hi": "प्रकृति विज्ञान",
+      "ar": "التاريخ الطبيعي",
+      "ru": "Естественная история",
+      "de": "Naturkunde"
     },
     "原住民文化人 / 文學與詩人": {
       "en": "Indigenous Cultural Figures / Literature & Poets",
-      "ja": "先住民文化人 / 文学と詩人",
+      "ja": "原住民族の文化人 / 文学と詩人",
       "ko": "원주민 문화인 / 문학과 시인",
       "es": "Figuras culturales indígenas / Literatura y poetas",
       "fr": "Figures culturelles autochtones / Littérature et poètes",
       "vi": "Người văn hóa bản địa / Văn học và nhà thơ",
-      "id": "Tokoh Budaya Pribumi / Sastra dan Penyair",
+      "id": "Tokoh Budaya Masyarakat Adat / Sastra dan Penyair",
       "pt": "Figuras Culturais Indígenas / Literatura e Poetas",
-      "hi": "आदिवासी संस्कृतिकर्मी / साहित्य और कवि"
+      "hi": "मूल निवासी संस्कृतिकर्मी / साहित्य और कवि",
+      "ar": "مثقفو السكان الأصليين / الأدب والشعراء",
+      "ru": "Деятели культуры коренных народов / литература и поэты",
+      "de": "Indigene Kulturschaffende / Literatur und Lyrik"
     },
     "原住民生態智慧": {
       "en": "Indigenous Ecological Knowledge",
@@ -404,9 +491,12 @@
       "es": "Sabiduría ecológica indígena",
       "fr": "Savoirs écologiques autochtones",
       "vi": "Trí tuệ sinh thái của người bản địa",
-      "id": "Kearifan Ekologis Pribumi",
+      "id": "Kearifan Ekologis Masyarakat Adat",
       "pt": "Sabedoria Ecológica Indígena",
-      "hi": "आदिवासी पारिस्थितिक ज्ञान"
+      "hi": "मूल निवासी पारिस्थितिक ज्ञान",
+      "ar": "المعارف الإيكولوجية للسكان الأصليين",
+      "ru": "Экологическая мудрость коренных народов",
+      "de": "Ökologisches Wissen indigener Völker"
     },
     "台灣小吃": {
       "en": "Taiwanese Snacks",
@@ -417,7 +507,10 @@
       "vi": "Món ăn vặt Đài Loan",
       "id": "Jajanan Taiwan",
       "pt": "Comida de Rua Taiwanesa",
-      "hi": "ताइवानी स्नैक्स"
+      "hi": "ताइवानी स्नैक्स",
+      "ar": "أطعمة الشارع التايوانية",
+      "ru": "Тайваньские уличные закуски",
+      "de": "Taiwanesische Straßenküche"
     },
     "史前與原住民": {
       "en": "Prehistory & Indigenous Peoples",
@@ -426,9 +519,12 @@
       "es": "Prehistoria y pueblos indígenas",
       "fr": "Préhistoire et peuples autochtones",
       "vi": "Thời tiền sử và người bản địa",
-      "id": "Prasejarah dan Pribumi",
+      "id": "Prasejarah dan Masyarakat Adat",
       "pt": "Pré-História e Povos Indígenas",
-      "hi": "प्रागैतिहासिक काल और आदिवासी"
+      "hi": "प्रागैतिहासिक काल और मूल निवासी",
+      "ar": "ما قبل التاريخ والسكان الأصليون",
+      "ru": "Доисторическая эпоха и коренные народы",
+      "de": "Vorgeschichte und indigene Völker"
     },
     "史觀與方法論": {
       "en": "Historiography and Method",
@@ -439,7 +535,10 @@
       "vi": "Quan điểm và phương pháp sử học",
       "id": "Perspektif Sejarah dan Metodologi",
       "pt": "Historiografia e Metodologia",
-      "hi": "इतिहास-दृष्टि और कार्यप्रणाली"
+      "hi": "इतिहास-दृष्टि और कार्यप्रणाली",
+      "ar": "المنظور التاريخي والمنهجية",
+      "ru": "Концепции истории и методология",
+      "de": "Geschichtsauffassung und Methodologie"
     },
     "司法與人權": {
       "ja": "司法と人権",
@@ -450,7 +549,10 @@
       "vi": "Tư pháp và nhân quyền",
       "id": "Peradilan dan HAM",
       "pt": "Justiça e Direitos Humanos",
-      "hi": "न्यायपालिका और मानवाधिकार"
+      "hi": "न्यायपालिका और मानवाधिकार",
+      "ar": "القضاء وحقوق الإنسان",
+      "ru": "Правосудие и права человека",
+      "de": "Justiz und Menschenrechte"
     },
     "國家公園與步道": {
       "en": "National Parks & Trails",
@@ -461,7 +563,10 @@
       "vi": "Công viên quốc gia và đường mòn",
       "id": "Taman Nasional dan Jalur Pendakian",
       "pt": "Parques Nacionais e Trilhas",
-      "hi": "राष्ट्रीय उद्यान और पगडंडियाँ"
+      "hi": "राष्ट्रीय उद्यान और पगडंडियाँ",
+      "ar": "المتنزهات الوطنية ومسارات المشي",
+      "ru": "Национальные парки и тропы",
+      "de": "Nationalparks und Wanderwege"
     },
     "國際關係": {
       "en": "International Relations",
@@ -472,7 +577,10 @@
       "vi": "Quan hệ quốc tế",
       "id": "Hubungan Internasional",
       "pt": "Relações Internacionais",
-      "hi": "अंतरराष्ट्रीय संबंध"
+      "hi": "अंतरराष्ट्रीय संबंध",
+      "ar": "العلاقات الدولية",
+      "ru": "Международные отношения",
+      "de": "Internationale Beziehungen"
     },
     "地形與地質": {
       "en": "Landforms & Geology",
@@ -483,7 +591,10 @@
       "vi": "Địa hình và địa chất",
       "id": "Bentang Alam dan Geologi",
       "pt": "Relevo e Geologia",
-      "hi": "भू-आकृति और भूविज्ञान"
+      "hi": "भू-आकृति और भूविज्ञान",
+      "ar": "التضاريس والجيولوجيا",
+      "ru": "Рельеф и геология",
+      "de": "Landschaftsformen und Geologie"
     },
     "地方美食": {
       "en": "Regional Cuisine",
@@ -494,7 +605,10 @@
       "vi": "Ẩm thực địa phương",
       "id": "Kuliner Lokal",
       "pt": "Gastronomia Local",
-      "hi": "स्थानीय व्यंजन"
+      "hi": "स्थानीय व्यंजन",
+      "ar": "المأكولات المحلية",
+      "ru": "Местная кухня",
+      "de": "Regionale Kulinarik"
     },
     "地標": {
       "en": "Landmarks",
@@ -505,7 +619,10 @@
       "vi": "Địa danh nổi bật",
       "id": "Landmark",
       "pt": "Marcos",
-      "hi": "स्थल-चिह्न"
+      "hi": "स्थल-चिह्न",
+      "ar": "المعالم البارزة",
+      "ru": "Достопримечательности",
+      "de": "Wahrzeichen"
     },
     "地理概論": {
       "ko": "지리 개론",
@@ -516,7 +633,10 @@
       "vi": "Tổng quan địa lý",
       "id": "Pengantar Geografi",
       "pt": "Introdução à Geografia",
-      "hi": "भूगोल परिचय"
+      "hi": "भूगोल परिचय",
+      "ar": "مدخل إلى الجغرافيا",
+      "ru": "Обзор географии",
+      "de": "Grundlagen der Geografie"
     },
     "地質與地熱": {
       "ko": "지질과 지열",
@@ -527,7 +647,10 @@
       "vi": "Địa chất và địa nhiệt",
       "id": "Geologi dan Panas Bumi",
       "pt": "Geologia e Geotermia",
-      "hi": "भूविज्ञान और भू-तापीय ऊर्जा"
+      "hi": "भूविज्ञान और भू-तापीय ऊर्जा",
+      "ar": "الجيولوجيا والحرارة الجوفية",
+      "ru": "Геология и геотермальные ресурсы",
+      "de": "Geologie und Geothermie"
     },
     "城市生活": {
       "en": "Urban Life",
@@ -538,7 +661,10 @@
       "vi": "Đời sống đô thị",
       "id": "Kehidupan Kota",
       "pt": "Vida Urbana",
-      "hi": "शहरी जीवन"
+      "hi": "शहरी जीवन",
+      "ar": "حياة المدينة",
+      "ru": "Городская жизнь",
+      "de": "Stadtleben"
     },
     "城市與人文地理": {
       "en": "Urban & Human Geography",
@@ -549,7 +675,10 @@
       "vi": "Đô thị và địa lý nhân văn",
       "id": "Kota dan Geografi Manusia",
       "pt": "Cidade e Geografia Humana",
-      "hi": "शहर और मानव भूगोल"
+      "hi": "शहर और मानव भूगोल",
+      "ar": "المدن والجغرافيا البشرية",
+      "ru": "Города и гуманитарная география",
+      "de": "Stadt- und Humangeografie"
     },
     "大眾文化": {
       "en": "Popular Culture",
@@ -560,7 +689,10 @@
       "vi": "Văn hóa đại chúng",
       "id": "Budaya Populer",
       "pt": "Cultura de Massa",
-      "hi": "जन संस्कृति"
+      "hi": "जन संस्कृति",
+      "ar": "الثقافة الجماهيرية",
+      "ru": "Массовая культура",
+      "de": "Populärkultur"
     },
     "太空與前沿": {
       "en": "Space & Frontier Tech",
@@ -571,7 +703,10 @@
       "vi": "Vũ trụ và lĩnh vực tiên phong",
       "id": "Antariksa dan Ilmu Terdepan",
       "pt": "Espaço e Fronteiras",
-      "hi": "अंतरिक्ष और अग्रिम क्षेत्र"
+      "hi": "अंतरिक्ष और अग्रिम क्षेत्र",
+      "ar": "الفضاء والتكنولوجيا الرائدة",
+      "ru": "Космос и передовые технологии",
+      "de": "Raumfahrt und Zukunftstechnologien"
     },
     "媒體": {
       "ja": "メディア",
@@ -582,7 +717,10 @@
       "vi": "Truyền thông",
       "id": "Media",
       "pt": "Mídia",
-      "hi": "मीडिया"
+      "hi": "मीडिया",
+      "ar": "الإعلام",
+      "ru": "Медиа",
+      "de": "Medien"
     },
     "媒體與傳播": {
       "ko": "미디어와 커뮤니케이션",
@@ -593,7 +731,10 @@
       "vi": "Truyền thông và truyền bá",
       "id": "Media dan Komunikasi",
       "pt": "Mídia e Comunicação",
-      "hi": "मीडिया और संचार"
+      "hi": "मीडिया और संचार",
+      "ar": "الإعلام والاتصال",
+      "ru": "Медиа и коммуникации",
+      "de": "Medien und Kommunikation"
     },
     "媒體與出版": {
       "en": "Media and Publishing",
@@ -604,7 +745,10 @@
       "vi": "Truyền thông và xuất bản",
       "id": "Media dan Penerbitan",
       "pt": "Mídia e Publicação",
-      "hi": "मीडिया और प्रकाशन"
+      "hi": "मीडिया और प्रकाशन",
+      "ar": "الإعلام والنشر",
+      "ru": "Медиа и издательское дело",
+      "de": "Medien und Verlagswesen"
     },
     "媒體與新聞": {
       "en": "Media & Journalism",
@@ -615,7 +759,10 @@
       "vi": "Truyền thông và báo chí",
       "id": "Media dan Berita",
       "pt": "Mídia e Jornalismo",
-      "hi": "मीडिया और पत्रकारिता"
+      "hi": "मीडिया और पत्रकारिता",
+      "ar": "الإعلام والصحافة",
+      "ru": "Медиа и журналистика",
+      "de": "Medien und Journalismus"
     },
     "媒體與言論": {
       "en": "Media & Free Speech",
@@ -626,7 +773,10 @@
       "vi": "Truyền thông và ngôn luận",
       "id": "Media dan Kebebasan Berpendapat",
       "pt": "Mídia e Liberdade de Expressão",
-      "hi": "मीडिया और अभिव्यक्ति"
+      "hi": "मीडिया और अभिव्यक्ति",
+      "ar": "الإعلام وحرية التعبير",
+      "ru": "Медиа и свобода слова",
+      "de": "Medien und Meinungsfreiheit"
     },
     "學術與教育": {
       "en": "Academia and Education",
@@ -637,7 +787,10 @@
       "vi": "Học thuật và giáo dục",
       "id": "Akademik dan Pendidikan",
       "pt": "Academia e Educação",
-      "hi": "शिक्षा-जगत और शिक्षा"
+      "hi": "शिक्षा-जगत और शिक्षा",
+      "ar": "الأوساط الأكاديمية والتعليم",
+      "ru": "Академическая среда и образование",
+      "de": "Akademische Welt und Bildung"
     },
     "宗教與信仰": {
       "en": "Religion & Faith",
@@ -648,7 +801,10 @@
       "vi": "Tôn giáo và tín ngưỡng",
       "id": "Agama dan Kepercayaan",
       "pt": "Religião e Fé",
-      "hi": "धर्म और आस्था"
+      "hi": "धर्म और आस्था",
+      "ar": "الدين والمعتقدات",
+      "ru": "Религия и вера",
+      "de": "Religion und Glaube"
     },
     "宗教與民俗": {
       "en": "Religion & Folk Customs",
@@ -659,7 +815,10 @@
       "vi": "Tôn giáo và phong tục dân gian",
       "id": "Agama dan Adat Istiadat",
       "pt": "Religião e Folclore",
-      "hi": "धर्म और लोक परंपरा"
+      "hi": "धर्म और लोक परंपरा",
+      "ar": "الدين والتقاليد الشعبية",
+      "ru": "Религия и народные обычаи",
+      "de": "Religion und Brauchtum"
     },
     "客家文化": {
       "en": "Hakka Culture",
@@ -670,7 +829,10 @@
       "vi": "Văn hóa Khách Gia",
       "id": "Budaya Hakka",
       "pt": "Cultura Hakka",
-      "hi": "हक्का संस्कृति"
+      "hi": "हक्का संस्कृति",
+      "ar": "ثقافة الهاكا",
+      "ru": "Культура хакка",
+      "de": "Hakka-Kultur"
     },
     "小吃": {
       "en": "Street Food",
@@ -681,7 +843,10 @@
       "vi": "Món ăn vặt",
       "id": "Jajanan",
       "pt": "Comida de Rua",
-      "hi": "स्नैक्स"
+      "hi": "स्नैक्स",
+      "ar": "أطعمة الشارع",
+      "ru": "Уличные закуски",
+      "de": "Straßenküche"
     },
     "居住環境": {
       "fr": "Environnement de vie",
@@ -692,7 +857,10 @@
       "vi": "Môi trường sinh sống",
       "id": "Lingkungan Tempat Tinggal",
       "pt": "Ambiente Residencial",
-      "hi": "आवासीय वातावरण"
+      "hi": "आवासीय वातावरण",
+      "ar": "البيئة السكنية",
+      "ru": "Жилая среда",
+      "de": "Wohnumfeld"
     },
     "山岳與登山": {
       "ja": "山岳と登山",
@@ -703,7 +871,10 @@
       "vi": "Núi non và leo núi",
       "id": "Gunung dan Pendakian",
       "pt": "Montanhas e Montanhismo",
-      "hi": "पर्वत और पर्वतारोहण"
+      "hi": "पर्वत और पर्वतारोहण",
+      "ar": "الجبال وتسلقها",
+      "ru": "Горы и горные походы",
+      "de": "Berge und Bergsteigen"
     },
     "島嶼與海洋": {
       "en": "Islands & Oceans",
@@ -714,7 +885,10 @@
       "vi": "Đảo và đại dương",
       "id": "Pulau dan Laut",
       "pt": "Ilhas e Oceano",
-      "hi": "द्वीप और समुद्र"
+      "hi": "द्वीप और समुद्र",
+      "ar": "الجزر والبحار",
+      "ru": "Острова и море",
+      "de": "Inseln und Meer"
     },
     "工藝與美學": {
       "en": "Craft & Aesthetics",
@@ -725,7 +899,10 @@
       "vi": "Thủ công và mỹ học",
       "id": "Kerajinan dan Estetika",
       "pt": "Artesanato e Estética",
-      "hi": "शिल्प और सौंदर्यशास्त्र"
+      "hi": "शिल्प और सौंदर्यशास्त्र",
+      "ar": "الحرف اليدوية والجماليات",
+      "ru": "Ремёсла и эстетика",
+      "de": "Kunsthandwerk und Ästhetik"
     },
     "庶民文化": {
       "ko": "서민 문화",
@@ -736,7 +913,10 @@
       "vi": "Văn hóa bình dân",
       "id": "Budaya Rakyat",
       "pt": "Cultura Popular",
-      "hi": "जनसाधारण संस्कृति"
+      "hi": "जनसाधारण संस्कृति",
+      "ar": "الثقافة الشعبية",
+      "ru": "Культура простых людей",
+      "de": "Alltagskultur"
     },
     "建築": {
       "ko": "건축",
@@ -747,10 +927,13 @@
       "vi": "Kiến trúc",
       "id": "Arsitektur",
       "pt": "Arquitetura",
-      "hi": "वास्तुकला"
+      "hi": "वास्तुकला",
+      "ar": "العمارة",
+      "ru": "Архитектура",
+      "de": "Architektur"
     },
     "建築科技": {
-      "ko": "Construction Technology",
+      "ko": "건축 기술",
       "en": "Building Technology",
       "ja": "建築テクノロジー",
       "es": "Tecnología de la construcción",
@@ -758,10 +941,13 @@
       "vi": "Công nghệ kiến trúc",
       "id": "Teknologi Bangunan",
       "pt": "Tecnologia da Construção",
-      "hi": "वास्तुकला प्रौद्योगिकी"
+      "hi": "वास्तुकला प्रौद्योगिकी",
+      "ar": "تكنولوجيا البناء",
+      "ru": "Строительные технологии",
+      "de": "Bautechnologie"
     },
     "影視與媒體": {
-      "ja": "影視與メディア",
+      "ja": "映像とメディア",
       "ko": "영상과 미디어",
       "fr": "Audiovisuel et médias",
       "en": "Film, TV & Media",
@@ -769,7 +955,10 @@
       "vi": "Điện ảnh, truyền hình và truyền thông",
       "id": "Film dan Media",
       "pt": "Cinema, TV e Mídia",
-      "hi": "फिल्म-टीवी और मीडिया"
+      "hi": "फिल्म-टीवी और मीडिया",
+      "ar": "السينما والتلفزيون والإعلام",
+      "ru": "Кино, телевидение и медиа",
+      "de": "Film, Fernsehen und Medien"
     },
     "慈善與社會": {
       "ja": "慈善と社会",
@@ -780,7 +969,10 @@
       "vi": "Từ thiện và xã hội",
       "id": "Amal dan Masyarakat",
       "pt": "Filantropia e Sociedade",
-      "hi": "परोपकार और समाज"
+      "hi": "परोपकार और समाज",
+      "ar": "العمل الخيري والمجتمع",
+      "ru": "Благотворительность и общество",
+      "de": "Wohltätigkeit und Gesellschaft"
     },
     "戰後與威權": {
       "en": "Postwar & Authoritarian Era",
@@ -791,7 +983,10 @@
       "vi": "Thời hậu chiến và chế độ độc tài",
       "id": "Pascaperang dan Otoritarianisme",
       "pt": "Pós-guerra e Autoritarismo",
-      "hi": "युद्धोत्तर काल और सत्तावाद"
+      "hi": "युद्धोत्तर काल और सत्तावाद",
+      "ar": "حقبة ما بعد الحرب وعهد الحكم السلطوي",
+      "ru": "Послевоенная эпоха и авторитаризм",
+      "de": "Nachkriegszeit und autoritäre Herrschaft"
     },
     "政治": {
       "en": "Politics",
@@ -802,7 +997,10 @@
       "vi": "Chính trị",
       "id": "Politik",
       "pt": "Política",
-      "hi": "राजनीति"
+      "hi": "राजनीति",
+      "ar": "السياسة",
+      "ru": "Политика",
+      "de": "Politik"
     },
     "政治人物": {
       "en": "Political Figures",
@@ -813,7 +1011,10 @@
       "vi": "Nhân vật chính trị",
       "id": "Tokoh Politik",
       "pt": "Figuras Políticas",
-      "hi": "राजनीतिक हस्तियाँ"
+      "hi": "राजनीतिक हस्तियाँ",
+      "ar": "الشخصيات السياسية",
+      "ru": "Политические деятели",
+      "de": "Politikerinnen und Politiker"
     },
     "政治文化": {
       "en": "Political Culture",
@@ -824,7 +1025,10 @@
       "vi": "Văn hóa chính trị",
       "id": "Budaya Politik",
       "pt": "Cultura Política",
-      "hi": "राजनीतिक संस्कृति"
+      "hi": "राजनीतिक संस्कृति",
+      "ar": "الثقافة السياسية",
+      "ru": "Политическая культура",
+      "de": "Politische Kultur"
     },
     "政治與民主": {
       "en": "Politics & Democracy",
@@ -835,7 +1039,10 @@
       "vi": "Chính trị và dân chủ",
       "id": "Politik dan Demokrasi",
       "pt": "Política e Democracia",
-      "hi": "राजनीति और लोकतंत्र"
+      "hi": "राजनीति और लोकतंत्र",
+      "ar": "السياسة والديمقراطية",
+      "ru": "Политика и демократия",
+      "de": "Politik und Demokratie"
     },
     "政治與社會運動": {
       "ko": "정치와 사회운동",
@@ -846,10 +1053,13 @@
       "vi": "Chính trị và phong trào xã hội",
       "id": "Politik dan Gerakan Sosial",
       "pt": "Política e Movimentos Sociais",
-      "hi": "राजनीति और सामाजिक आंदोलन"
+      "hi": "राजनीति और सामाजिक आंदोलन",
+      "ar": "السياسة والحركات الاجتماعية",
+      "ru": "Политика и общественные движения",
+      "de": "Politik und soziale Bewegungen"
     },
     "政策與制度": {
-      "ko": "'政策與制度'",
+      "ko": "정책과 제도",
       "en": "Policy & Institutions",
       "ja": "政策と制度",
       "es": "Políticas e instituciones",
@@ -857,7 +1067,10 @@
       "vi": "Chính sách và thể chế",
       "id": "Kebijakan dan Sistem",
       "pt": "Políticas e Instituições",
-      "hi": "नीति और व्यवस्था"
+      "hi": "नीति और व्यवस्था",
+      "ar": "السياسات والأنظمة",
+      "ru": "Государственная политика и институты",
+      "de": "Politik und Institutionen"
     },
     "教育": {
       "en": "Education",
@@ -868,7 +1081,10 @@
       "vi": "Giáo dục",
       "id": "Pendidikan",
       "pt": "Educação",
-      "hi": "शिक्षा"
+      "hi": "शिक्षा",
+      "ar": "التعليم",
+      "ru": "Образование",
+      "de": "Bildung"
     },
     "教育與社會": {
       "en": "Education & Society",
@@ -879,7 +1095,10 @@
       "vi": "Giáo dục và xã hội",
       "id": "Pendidikan dan Masyarakat",
       "pt": "Educação e Sociedade",
-      "hi": "शिक्षा और समाज"
+      "hi": "शिक्षा और समाज",
+      "ar": "التعليم والمجتمع",
+      "ru": "Образование и общество",
+      "de": "Bildung und Gesellschaft"
     },
     "數位娛樂": {
       "ja": "デジタルエンターテインメント",
@@ -890,7 +1109,10 @@
       "vi": "Giải trí kỹ thuật số",
       "id": "Hiburan Digital",
       "pt": "Entretenimento Digital",
-      "hi": "डिजिटल मनोरंजन"
+      "hi": "डिजिटल मनोरंजन",
+      "ar": "الترفيه الرقمي",
+      "ru": "Цифровые развлечения",
+      "de": "Digitale Unterhaltung"
     },
     "數位治理與公民科技": {
       "en": "Digital Governance & Civic Tech",
@@ -901,7 +1123,10 @@
       "vi": "Quản trị số và công nghệ công dân",
       "id": "Tata Kelola Digital dan Teknologi Sipil",
       "pt": "Governo Digital e Tecnologia Cívica",
-      "hi": "डिजिटल शासन और नागरिक प्रौद्योगिकी"
+      "hi": "डिजिटल शासन और नागरिक प्रौद्योगिकी",
+      "ar": "الحوكمة الرقمية وتكنولوجيا المشاركة المدنية",
+      "ru": "Цифровое госуправление и цивик-тех",
+      "de": "Digitale Governance und Civic Tech"
     },
     "數位生活": {
       "ja": "デジタル生活",
@@ -912,7 +1137,10 @@
       "vi": "Đời sống số",
       "id": "Kehidupan Digital",
       "pt": "Vida Digital",
-      "hi": "डिजिटल जीवन"
+      "hi": "डिजिटल जीवन",
+      "ar": "الحياة الرقمية",
+      "ru": "Цифровая жизнь",
+      "de": "Digitales Leben"
     },
     "數位與媒體": {
       "en": "Digital & Media",
@@ -923,7 +1151,10 @@
       "vi": "Kỹ thuật số và truyền thông",
       "id": "Digital dan Media",
       "pt": "Digital e Mídia",
-      "hi": "डिजिटल और मीडिया"
+      "hi": "डिजिटल और मीडिया",
+      "ar": "المحتوى الرقمي والإعلام",
+      "ru": "Цифровые технологии и медиа",
+      "de": "Digitale Welt und Medien"
     },
     "數位與網路": {
       "en": "Digital & Internet",
@@ -934,7 +1165,10 @@
       "vi": "Kỹ thuật số và Internet",
       "id": "Digital dan Internet",
       "pt": "Digital e Internet",
-      "hi": "डिजिटल और इंटरनेट"
+      "hi": "डिजिटल और इंटरनेट",
+      "ar": "الرقمنة والإنترنت",
+      "ru": "Цифровые технологии и интернет",
+      "de": "Digitale Welt und Internet"
     },
     "文化地理": {
       "en": "Cultural Geography",
@@ -945,7 +1179,10 @@
       "vi": "Địa lý văn hóa",
       "id": "Geografi Budaya",
       "pt": "Geografia Cultural",
-      "hi": "सांस्कृतिक भूगोल"
+      "hi": "सांस्कृतिक भूगोल",
+      "ar": "الجغرافيا الثقافية",
+      "ru": "Культурная география",
+      "de": "Kulturgeografie"
     },
     "文化機構": {
       "en": "Cultural Institutions",
@@ -956,10 +1193,13 @@
       "vi": "Tổ chức văn hóa",
       "id": "Lembaga Budaya",
       "pt": "Instituições Culturais",
-      "hi": "सांस्कृतिक संस्थान"
+      "hi": "सांस्कृतिक संस्थान",
+      "ar": "المؤسسات الثقافية",
+      "ru": "Учреждения культуры",
+      "de": "Kultureinrichtungen"
     },
     "文化產業": {
-      "en": "Industry & Economy",
+      "en": "Cultural Industries",
       "ja": "文化産業",
       "ko": "문화 산업",
       "fr": "Industries culturelles",
@@ -967,18 +1207,24 @@
       "vi": "Ngành công nghiệp văn hóa",
       "id": "Industri Budaya",
       "pt": "Indústrias Culturais",
-      "hi": "सांस्कृतिक उद्योग"
+      "hi": "सांस्कृतिक उद्योग",
+      "ar": "الصناعات الثقافية",
+      "ru": "Культурная индустрия",
+      "de": "Kulturwirtschaft"
     },
     "文化與創作": {
       "en": "Culture and Creation",
-      "ja": "Culture and Creation",
-      "ko": "Culture and Creation",
-      "es": "Culture and Creation",
-      "fr": "Culture and Creation",
+      "ja": "文化と創作",
+      "ko": "문화와 창작",
+      "es": "Cultura y creación",
+      "fr": "Culture et création",
       "vi": "Văn hóa và sáng tạo",
       "id": "Budaya dan Kreativitas",
       "pt": "Cultura e Criação",
-      "hi": "संस्कृति और सृजन"
+      "hi": "संस्कृति और सृजन",
+      "ar": "الثقافة والإبداع",
+      "ru": "Культура и творчество",
+      "de": "Kultur und kreatives Schaffen"
     },
     "文字與工具": {
       "ja": "文字とツール",
@@ -989,7 +1235,10 @@
       "vi": "Chữ viết và công cụ",
       "id": "Tulisan dan Alat Bantu",
       "pt": "Escrita e Ferramentas",
-      "hi": "लिपि और उपकरण"
+      "hi": "लिपि और उपकरण",
+      "ar": "الكتابة والأدوات",
+      "ru": "Письменность и инструменты",
+      "de": "Schrift und Werkzeuge"
     },
     "文學": {
       "en": "Literature",
@@ -1000,7 +1249,10 @@
       "vi": "Văn học",
       "id": "Sastra",
       "pt": "Literatura",
-      "hi": "साहित्य"
+      "hi": "साहित्य",
+      "ar": "الأدب",
+      "ru": "Литература",
+      "de": "Literatur"
     },
     "文學作品": {
       "en": "Literary Works",
@@ -1011,7 +1263,10 @@
       "vi": "Tác phẩm văn học",
       "id": "Karya Sastra",
       "pt": "Obras Literárias",
-      "hi": "साहित्यिक कृतियाँ"
+      "hi": "साहित्यिक कृतियाँ",
+      "ar": "الأعمال الأدبية",
+      "ru": "Литературные произведения",
+      "de": "Literarische Werke"
     },
     "文學與詩人": {
       "en": "Literature & Poets",
@@ -1022,7 +1277,10 @@
       "vi": "Văn học và nhà thơ",
       "id": "Sastra dan Penyair",
       "pt": "Literatura e Poetas",
-      "hi": "साहित्य और कवि"
+      "hi": "साहित्य और कवि",
+      "ar": "الأدب والشعراء",
+      "ru": "Литература и поэты",
+      "de": "Literatur und Lyrik"
     },
     "文學與詩人 / 客家文化人": {
       "en": "Literature and Poets / Hakka Cultural Figures",
@@ -1033,7 +1291,10 @@
       "vi": "Văn học và nhà thơ / Người văn hóa Khách Gia",
       "id": "Sastra dan Penyair / Tokoh Budaya Hakka",
       "pt": "Literatura e Poetas / Figuras da Cultura Hakka",
-      "hi": "साहित्य और कवि / हक्का संस्कृतिकर्मी"
+      "hi": "साहित्य और कवि / हक्का संस्कृतिकर्मी",
+      "ar": "الأدب والشعراء / مثقفو الهاكا",
+      "ru": "Литература и поэты / деятели культуры хакка",
+      "de": "Literatur und Lyrik / Hakka-Kulturschaffende"
     },
     "新創經濟": {
       "en": "Startup Economy",
@@ -1044,10 +1305,13 @@
       "vi": "Kinh tế khởi nghiệp",
       "id": "Ekonomi Startup",
       "pt": "Economia de Startups",
-      "hi": "स्टार्टअप अर्थव्यवस्था"
+      "hi": "स्टार्टअप अर्थव्यवस्था",
+      "ar": "اقتصاد الشركات الناشئة",
+      "ru": "Экономика стартапов",
+      "de": "Start-up-Wirtschaft"
     },
     "新媒體與數位藝術": {
-      "ja": "New Media and Digital Art",
+      "ja": "ニューメディアとデジタルアート",
       "en": "New Media & Digital Art",
       "ko": "뉴미디어와 디지털 아트",
       "es": "Nuevos medios y arte digital",
@@ -1055,7 +1319,10 @@
       "vi": "Truyền thông mới và nghệ thuật số",
       "id": "Media Baru dan Seni Digital",
       "pt": "Novas Mídias e Arte Digital",
-      "hi": "नव मीडिया और डिजिटल कला"
+      "hi": "नव मीडिया और डिजिटल कला",
+      "ar": "الوسائط الجديدة والفن الرقمي",
+      "ru": "Новые медиа и цифровое искусство",
+      "de": "Neue Medien und digitale Kunst"
     },
     "新媒體藝術": {
       "en": "New Media Art",
@@ -1066,7 +1333,10 @@
       "vi": "Nghệ thuật truyền thông mới",
       "id": "Seni Media Baru",
       "pt": "Arte de Novas Mídias",
-      "hi": "नव मीडिया कला"
+      "hi": "नव मीडिया कला",
+      "ar": "فن الوسائط الجديدة",
+      "ru": "Искусство новых медиа",
+      "de": "Medienkunst"
     },
     "族群文化": {
       "en": "Ethnic Cultures",
@@ -1077,7 +1347,10 @@
       "vi": "Văn hóa tộc người",
       "id": "Budaya Etnis",
       "pt": "Cultura Étnica",
-      "hi": "जातीय संस्कृति"
+      "hi": "जातीय संस्कृति",
+      "ar": "ثقافات الجماعات الإثنية",
+      "ru": "Культура этнических групп",
+      "de": "Ethnische Kulturen"
     },
     "族群與身份": {
       "ko": "족군과 정체성",
@@ -1088,7 +1361,10 @@
       "vi": "Tộc người và bản sắc",
       "id": "Etnis dan Identitas",
       "pt": "Etnia e Identidade",
-      "hi": "जातीयता और पहचान"
+      "hi": "जातीयता और पहचान",
+      "ar": "الجماعات الإثنية والهوية",
+      "ru": "Этнические группы и идентичность",
+      "de": "Ethnizität und Identität"
     },
     "族群飲食": {
       "en": "Ethnic Cuisines",
@@ -1099,18 +1375,24 @@
       "vi": "Ẩm thực tộc người",
       "id": "Kuliner Etnis",
       "pt": "Culinária Étnica",
-      "hi": "जातीय व्यंजन"
+      "hi": "जातीय व्यंजन",
+      "ar": "مأكولات الجماعات الإثنية",
+      "ru": "Кухни этнических групп",
+      "de": "Küchen der Volksgruppen"
     },
     "日常娛樂": {
       "en": "Everyday Entertainment",
-      "ko": "Daily Entertainment",
+      "ko": "일상 오락",
       "ja": "日常の娯楽",
       "es": "Entretenimiento cotidiano",
       "fr": "Divertissement quotidien",
       "vi": "Giải trí thường ngày",
       "id": "Hiburan Sehari-hari",
       "pt": "Entretenimento Cotidiano",
-      "hi": "रोज़मर्रा का मनोरंजन"
+      "hi": "रोज़मर्रा का मनोरंजन",
+      "ar": "الترفيه اليومي",
+      "ru": "Повседневные развлечения",
+      "de": "Unterhaltung im Alltag"
     },
     "東北角・礦業聚落": {
       "ja": "東北角・鉱業聚落",
@@ -1121,21 +1403,27 @@
       "vi": "Đông Bắc Giác - Khu định cư khai thác mỏ",
       "id": "Pesisir Timur Laut · Permukiman Tambang",
       "pt": "Costa Nordeste · Povoados Mineiros",
-      "hi": "पूर्वोत्तर तट · खनन बस्ती"
+      "hi": "पूर्वोत्तर तट · खनन बस्ती",
+      "ar": "الساحل الشمالي الشرقي · قرى التعدين",
+      "ru": "Северо-восточное побережье · горняцкие посёлки",
+      "de": "Nordostküste · Bergbausiedlungen"
     },
     "果品": {
-      "ja": "食材與調味",
-      "ko": "식재료와 조미료",
-      "es": "食材與調味",
-      "fr": "Ingrédients et saveurs",
+      "ja": "果物",
+      "ko": "과일",
+      "es": "Frutas",
+      "fr": "Fruits",
       "en": "Fruits",
       "vi": "Trái cây",
       "id": "Buah-buahan",
       "pt": "Frutas",
-      "hi": "फल"
+      "hi": "फल",
+      "ar": "الفواكه",
+      "ru": "Фрукты",
+      "de": "Obst"
     },
     "植物": {
-      "es": "'植物'",
+      "es": "Plantas",
       "en": "Plants",
       "ja": "植物",
       "ko": "식물",
@@ -1143,7 +1431,10 @@
       "vi": "Thực vật",
       "id": "Tumbuhan",
       "pt": "Plantas",
-      "hi": "पौधे"
+      "hi": "पौधे",
+      "ar": "النباتات",
+      "ru": "Растения",
+      "de": "Pflanzen"
     },
     "樂器與製造": {
       "en": "Instruments & Making",
@@ -1154,7 +1445,10 @@
       "vi": "Nhạc cụ và chế tác",
       "id": "Alat Musik dan Pembuatannya",
       "pt": "Instrumentos Musicais e Fabricação",
-      "hi": "वाद्य यंत्र और निर्माण"
+      "hi": "वाद्य यंत्र और निर्माण",
+      "ar": "الآلات الموسيقية وتصنيعها",
+      "ru": "Музыкальные инструменты и их изготовление",
+      "de": "Instrumente und Instrumentenbau"
     },
     "次文化與青年文化": {
       "ja": "次文化と青年文化",
@@ -1165,7 +1459,10 @@
       "vi": "Văn hóa nhánh và văn hóa giới trẻ",
       "id": "Subkultur dan Budaya Anak Muda",
       "pt": "Subcultura e Cultura Jovem",
-      "hi": "उपसंस्कृति और युवा संस्कृति"
+      "hi": "उपसंस्कृति और युवा संस्कृति",
+      "ar": "الثقافات الفرعية وثقافة الشباب",
+      "ru": "Субкультуры и молодёжная культура",
+      "de": "Subkultur und Jugendkultur"
     },
     "歌手": {
       "ko": "가수",
@@ -1176,7 +1473,10 @@
       "vi": "Ca sĩ",
       "id": "Penyanyi",
       "pt": "Cantores",
-      "hi": "गायक"
+      "hi": "गायक",
+      "ar": "المغنون",
+      "ru": "Певцы",
+      "de": "Sängerinnen und Sänger"
     },
     "歷史人物": {
       "en": "Historical Figures",
@@ -1187,7 +1487,10 @@
       "vi": "Nhân vật lịch sử",
       "id": "Tokoh Sejarah",
       "pt": "Figuras Históricas",
-      "hi": "ऐतिहासिक व्यक्तित्व"
+      "hi": "ऐतिहासिक व्यक्तित्व",
+      "ar": "الشخصيات التاريخية",
+      "ru": "Исторические личности",
+      "de": "Historische Persönlichkeiten"
     },
     "歷史與探險": {
       "ja": "歴史と探検",
@@ -1198,7 +1501,10 @@
       "vi": "Lịch sử và khám phá",
       "id": "Sejarah dan Eksplorasi",
       "pt": "História e Exploração",
-      "hi": "इतिहास और अन्वेषण"
+      "hi": "इतिहास और अन्वेषण",
+      "ar": "التاريخ والاستكشاف",
+      "ru": "История и экспедиции",
+      "de": "Geschichte und Expeditionen"
     },
     "歷史街區": {
       "en": "Historic Districts",
@@ -1209,7 +1515,10 @@
       "vi": "Khu phố lịch sử",
       "id": "Kawasan Bersejarah",
       "pt": "Bairro Histórico",
-      "hi": "ऐतिहासिक इलाका"
+      "hi": "ऐतिहासिक इलाका",
+      "ar": "الأحياء التاريخية",
+      "ru": "Исторические кварталы",
+      "de": "Historische Viertel"
     },
     "歷史街區 / 台北市中正區": {
       "en": "Historic District / Zhongzheng District, Taipei",
@@ -1220,7 +1529,10 @@
       "vi": "Khu phố lịch sử / Quận Zhongzheng, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Zhongzheng, Taipei",
       "pt": "Bairro Histórico / Distrito de Zhongzheng, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, झोंगझंग ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, झोंगझंग ज़िला",
+      "ar": "الأحياء التاريخية / تشونغ تشنغ، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Чжунчжэн",
+      "de": "Historische Viertel / Taipeh, Bezirk Zhongzheng"
     },
     "歷史街區 / 台北市信義區": {
       "en": "Historic District / Xinyi District, Taipei",
@@ -1231,7 +1543,10 @@
       "vi": "Khu phố lịch sử / Quận Xinyi, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Xinyi, Taipei",
       "pt": "Bairro Histórico / Distrito de Xinyi, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, शिन्यी ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, शिन्यी ज़िला",
+      "ar": "الأحياء التاريخية / شينيي، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Синьи",
+      "de": "Historische Viertel / Taipeh, Bezirk Xinyi"
     },
     "歷史街區 / 台北市士林區": {
       "en": "Historic District / Shilin District, Taipei",
@@ -1242,7 +1557,10 @@
       "vi": "Khu phố lịch sử / Quận Shilin, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Shilin, Taipei",
       "pt": "Bairro Histórico / Distrito de Shilin, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, शीलिन ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, शीलिन ज़िला",
+      "ar": "الأحياء التاريخية / شيلين، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Шилинь",
+      "de": "Historische Viertel / Taipeh, Bezirk Shilin"
     },
     "歷史街區 / 台北市大同區": {
       "en": "Historic District / Datong District, Taipei",
@@ -1253,7 +1571,10 @@
       "vi": "Khu phố lịch sử / Quận Datong, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Datong, Taipei",
       "pt": "Bairro Histórico / Distrito de Datong, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दातोंग ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दातोंग ज़िला",
+      "ar": "الأحياء التاريخية / داتونغ، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Датун",
+      "de": "Historische Viertel / Taipeh, Bezirk Datong"
     },
     "歷史街區 / 台北市大同區、中山區邊界": {
       "ja": "歴史街区 / 台北市大同区・中山区境界",
@@ -1264,7 +1585,10 @@
       "vi": "Khu phố lịch sử / Ranh giới quận Datong và quận Zhongshan, Đài Bắc",
       "id": "Kawasan Bersejarah / Perbatasan Distrik Datong dan Zhongshan, Taipei",
       "pt": "Bairro Histórico / Fronteira entre os Distritos de Datong e Zhongshan, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दातोंग और झोंगशान ज़िलों की सीमा"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दातोंग और झोंगशान ज़िलों की सीमा",
+      "ar": "الأحياء التاريخية / حدود داتونغ وتشونغشان، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, граница районов Датун и Чжуншань",
+      "de": "Historische Viertel / Taipeh, Grenze Datong–Zhongshan"
     },
     "歷史街區 / 台北市大安區": {
       "en": "Historic District / Da'an District, Taipei",
@@ -1275,7 +1599,10 @@
       "vi": "Khu phố lịch sử / Quận Da'an, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Da'an, Taipei",
       "pt": "Bairro Histórico / Distrito de Da'an, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दाआन ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दाआन ज़िला",
+      "ar": "الأحياء التاريخية / دا آن، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Даань",
+      "de": "Historische Viertel / Taipeh, Bezirk Da'an"
     },
     "歷史街區 / 台北市大安區、中正區": {
       "en": "Historic District / Da'an–Zhongzheng Districts, Taipei",
@@ -1286,7 +1613,10 @@
       "vi": "Khu phố lịch sử / Quận Da'an và quận Zhongzheng, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Da'an dan Zhongzheng, Taipei",
       "pt": "Bairro Histórico / Distritos de Da'an e Zhongzheng, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दाआन और झोंगझंग ज़िले"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, दाआन और झोंगझंग ज़िले",
+      "ar": "الأحياء التاريخية / دا آن وتشونغ تشنغ، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, районы Даань и Чжунчжэн",
+      "de": "Historische Viertel / Taipeh, Bezirke Da'an und Zhongzheng"
     },
     "歷史街區 / 台北市萬華區": {
       "en": "Historic District / Wanhua District, Taipei",
@@ -1297,7 +1627,10 @@
       "vi": "Khu phố lịch sử / Quận Wanhua, Đài Bắc",
       "id": "Kawasan Bersejarah / Distrik Wanhua, Taipei",
       "pt": "Bairro Histórico / Distrito de Wanhua, Taipei",
-      "hi": "ऐतिहासिक इलाका / ताइपे शहर, वानहुआ ज़िला"
+      "hi": "ऐतिहासिक इलाका / ताइपे शहर, वानहुआ ज़िला",
+      "ar": "الأحياء التاريخية / وانهوا، تايبيه",
+      "ru": "Исторические кварталы / Тайбэй, район Ваньхуа",
+      "de": "Historische Viertel / Taipeh, Bezirk Wanhua"
     },
     "殖民地史": {
       "en": "Colonial History",
@@ -1308,7 +1641,10 @@
       "vi": "Lịch sử thuộc địa",
       "id": "Sejarah Kolonial",
       "pt": "História Colonial",
-      "hi": "औपनिवेशिक इतिहास"
+      "hi": "औपनिवेशिक इतिहास",
+      "ar": "تاريخ الحقبة الاستعمارية",
+      "ru": "Колониальная история",
+      "de": "Kolonialgeschichte"
     },
     "殖民與帝國": {
       "en": "Colonialism & Empire",
@@ -1319,7 +1655,10 @@
       "vi": "Chủ nghĩa thực dân và đế chế",
       "id": "Kolonialisme dan Kekaisaran",
       "pt": "Colonialismo e Império",
-      "hi": "उपनिवेशवाद और साम्राज्य"
+      "hi": "उपनिवेशवाद और साम्राज्य",
+      "ar": "الاستعمار والإمبراطورية",
+      "ru": "Колониализм и империи",
+      "de": "Kolonialismus und Imperium"
     },
     "民主與政治": {
       "en": "Democracy & Politics",
@@ -1330,7 +1669,10 @@
       "vi": "Dân chủ và chính trị",
       "id": "Demokrasi dan Politik",
       "pt": "Democracia e Política",
-      "hi": "लोकतंत्र और राजनीति"
+      "hi": "लोकतंत्र और राजनीति",
+      "ar": "الديمقراطية والسياسة",
+      "ru": "Демократия и политика",
+      "de": "Demokratie und Politik"
     },
     "民主與治理": {
       "en": "Democracy & Governance",
@@ -1341,7 +1683,10 @@
       "vi": "Dân chủ và quản trị",
       "id": "Demokrasi dan Tata Kelola",
       "pt": "Democracia e Governança",
-      "hi": "लोकतंत्र और शासन"
+      "hi": "लोकतंत्र और शासन",
+      "ar": "الديمقراطية والحوكمة",
+      "ru": "Демократия и управление",
+      "de": "Demokratie und Governance"
     },
     "民俗信仰": {
       "en": "Folk Beliefs",
@@ -1352,7 +1697,10 @@
       "vi": "Tín ngưỡng dân gian",
       "id": "Kepercayaan Rakyat",
       "pt": "Crenças Populares",
-      "hi": "लोक आस्था"
+      "hi": "लोक आस्था",
+      "ar": "المعتقدات الشعبية",
+      "ru": "Народные верования",
+      "de": "Volksglaube"
     },
     "氣候與溫泉": {
       "en": "Climate & Hot Springs",
@@ -1363,7 +1711,10 @@
       "vi": "Khí hậu và suối nước nóng",
       "id": "Iklim dan Pemandian Air Panas",
       "pt": "Clima e Fontes Termais",
-      "hi": "जलवायु और गर्म झरने"
+      "hi": "जलवायु और गर्म झरने",
+      "ar": "المناخ والينابيع الحارة",
+      "ru": "Климат и горячие источники",
+      "de": "Klima und heiße Quellen"
     },
     "氣候與災害": {
       "en": "Climate & Disasters",
@@ -1374,7 +1725,10 @@
       "vi": "Khí hậu và thiên tai",
       "id": "Iklim dan Bencana",
       "pt": "Clima e Desastres",
-      "hi": "जलवायु और आपदाएँ"
+      "hi": "जलवायु और आपदाएँ",
+      "ar": "المناخ والكوارث",
+      "ru": "Климат и стихийные бедствия",
+      "de": "Klima und Naturkatastrophen"
     },
     "水文與水資源": {
       "en": "Hydrology & Water Resources",
@@ -1385,7 +1739,10 @@
       "vi": "Thủy văn và tài nguyên nước",
       "id": "Hidrologi dan Sumber Daya Air",
       "pt": "Hidrologia e Recursos Hídricos",
-      "hi": "जल विज्ञान और जल संसाधन"
+      "hi": "जल विज्ञान और जल संसाधन",
+      "ar": "الهيدرولوجيا والموارد المائية",
+      "ru": "Гидрология и водные ресурсы",
+      "de": "Hydrologie und Wasserressourcen"
     },
     "法律與制度": {
       "en": "Law & Institutions",
@@ -1396,7 +1753,10 @@
       "vi": "Pháp luật và thể chế",
       "id": "Hukum dan Sistem",
       "pt": "Direito e Instituições",
-      "hi": "कानून और व्यवस्था"
+      "hi": "कानून और व्यवस्था",
+      "ar": "القانون والأنظمة",
+      "ru": "Право и институты",
+      "de": "Recht und Institutionen"
     },
     "流行人物": {
       "en": "Popular Figures",
@@ -1407,18 +1767,24 @@
       "vi": "Nhân vật nổi tiếng",
       "id": "Tokoh Populer",
       "pt": "Personalidades Pop",
-      "hi": "लोकप्रिय हस्तियाँ"
+      "hi": "लोकप्रिय हस्तियाँ",
+      "ar": "الشخصيات المشهورة",
+      "ru": "Популярные личности",
+      "de": "Prominente"
     },
     "流行文化": {
-      "en": "Popular Culture",
+      "en": "Pop Culture",
       "ja": "ポップカルチャー",
       "ko": "유행 문화",
       "es": "Cultura pop",
-      "fr": "Culture populaire",
+      "fr": "Culture pop",
       "vi": "Văn hóa thời thượng",
       "id": "Budaya Pop",
       "pt": "Cultura Pop",
-      "hi": "लोकप्रिय संस्कृति"
+      "hi": "लोकप्रिय संस्कृति",
+      "ar": "ثقافة البوب",
+      "ru": "Популярная культура",
+      "de": "Popkultur"
     },
     "流行音樂": {
       "en": "Pop Music",
@@ -1429,7 +1795,10 @@
       "vi": "Nhạc pop",
       "id": "Musik Pop",
       "pt": "Música Pop",
-      "hi": "लोकप्रिय संगीत"
+      "hi": "लोकप्रिय संगीत",
+      "ar": "موسيقى البوب",
+      "ru": "Популярная музыка",
+      "de": "Popmusik"
     },
     "烘焙與甜點": {
       "en": "Baking & Desserts",
@@ -1440,7 +1809,10 @@
       "vi": "Làm bánh và tráng miệng",
       "id": "Panggangan dan Makanan Penutup",
       "pt": "Panificação e Doces",
-      "hi": "बेकिंग और मिठाई"
+      "hi": "बेकिंग और मिठाई",
+      "ar": "المخبوزات والحلويات",
+      "ru": "Выпечка и десерты",
+      "de": "Backwaren und Desserts"
     },
     "烘焙與糕點": {
       "en": "Baking & Pastries",
@@ -1451,7 +1823,10 @@
       "vi": "Làm bánh và bánh ngọt",
       "id": "Panggangan dan Kue",
       "pt": "Panificação e Confeitaria",
-      "hi": "बेकिंग और केक-पेस्ट्री"
+      "hi": "बेकिंग और केक-पेस्ट्री",
+      "ar": "المخبوزات والمعجنات",
+      "ru": "Выпечка и кондитерские изделия",
+      "de": "Backwaren und Feingebäck"
     },
     "無障礙與共融": {
       "ko": "무장벽과 통합",
@@ -1462,7 +1837,10 @@
       "vi": "Không rào cản và hòa nhập",
       "id": "Aksesibilitas dan Inklusi",
       "pt": "Acessibilidade e Inclusão",
-      "hi": "सुगम्यता और समावेशन"
+      "hi": "सुगम्यता और समावेशन",
+      "ar": "إتاحة الوصول لذوي الإعاقة والإدماج",
+      "ru": "Доступная среда и инклюзия",
+      "de": "Barrierefreiheit und Inklusion"
     },
     "獨立與搖滾": {
       "en": "Indie & Rock",
@@ -1473,7 +1851,10 @@
       "vi": "Nhạc indie và rock",
       "id": "Musik Indie dan Rock",
       "pt": "Indie e Rock",
-      "hi": "इंडी और रॉक"
+      "hi": "इंडी और रॉक",
+      "ar": "الموسيقى المستقلة والروك",
+      "ru": "Инди и рок",
+      "de": "Indie und Rock"
     },
     "現代歷史": {
       "en": "Modern History",
@@ -1484,7 +1865,10 @@
       "vi": "Lịch sử hiện đại",
       "id": "Sejarah Modern",
       "pt": "História Moderna",
-      "hi": "आधुनिक इतिहास"
+      "hi": "आधुनिक इतिहास",
+      "ar": "التاريخ المعاصر",
+      "ru": "Новейшая история",
+      "de": "Zeitgeschichte"
     },
     "生態地理": {
       "en": "Ecological Geography",
@@ -1495,7 +1879,10 @@
       "vi": "Địa lý sinh thái",
       "id": "Geografi Ekologi",
       "pt": "Geografia Ecológica",
-      "hi": "पारिस्थितिक भूगोल"
+      "hi": "पारिस्थितिक भूगोल",
+      "ar": "الجغرافيا الإيكولوجية",
+      "ru": "Экологическая география",
+      "de": "Ökologische Geografie"
     },
     "生態系統": {
       "en": "Ecosystems",
@@ -1506,7 +1893,10 @@
       "vi": "Hệ sinh thái",
       "id": "Ekosistem",
       "pt": "Ecossistemas",
-      "hi": "पारिस्थितिकी तंत्र"
+      "hi": "पारिस्थितिकी तंत्र",
+      "ar": "النظم الإيكولوجية",
+      "ru": "Экосистемы",
+      "de": "Ökosysteme"
     },
     "生態與保育": {
       "ko": "생태와 보전",
@@ -1517,7 +1907,10 @@
       "vi": "Sinh thái và bảo tồn",
       "id": "Ekologi dan Konservasi",
       "pt": "Ecologia e Conservação",
-      "hi": "पारिस्थितिकी और संरक्षण"
+      "hi": "पारिस्थितिकी और संरक्षण",
+      "ar": "الإيكولوجيا وحماية الطبيعة",
+      "ru": "Экология и охрана природы",
+      "de": "Ökologie und Naturschutz"
     },
     "生成藝術": {
       "en": "Generative Art",
@@ -1528,7 +1921,10 @@
       "vi": "Nghệ thuật tạo sinh",
       "id": "Seni Generatif",
       "pt": "Arte Generativa",
-      "hi": "जनरेटिव कला"
+      "hi": "जनरेटिव कला",
+      "ar": "الفن التوليدي",
+      "ru": "Генеративное искусство",
+      "de": "Generative Kunst"
     },
     "產業園區與商圈": {
       "en": "Industrial Parks & Commercial Districts",
@@ -1539,7 +1935,10 @@
       "vi": "Khu công nghiệp và khu thương mại",
       "id": "Kawasan Industri dan Kawasan Bisnis",
       "pt": "Parques Industriais e Distritos Comerciais",
-      "hi": "औद्योगिक पार्क और वाणिज्यिक क्षेत्र"
+      "hi": "औद्योगिक पार्क और वाणिज्यिक क्षेत्र",
+      "ar": "المجمعات الصناعية والأحياء التجارية",
+      "ru": "Индустриальные парки и торговые районы",
+      "de": "Industrieparks und Geschäftsviertel"
     },
     "產業與經濟": {
       "en": "Industry & Economy",
@@ -1550,18 +1949,24 @@
       "vi": "Ngành công nghiệp và kinh tế",
       "id": "Industri dan Ekonomi",
       "pt": "Indústria e Economia",
-      "hi": "उद्योग और अर्थव्यवस्था"
+      "hi": "उद्योग और अर्थव्यवस्था",
+      "ar": "الصناعة والاقتصاد",
+      "ru": "Индустрия и экономика",
+      "de": "Industrie und Wirtschaft"
     },
     "當代原住民音樂": {
       "en": "Contemporary Indigenous Music",
-      "ja": "現代先住民音楽",
+      "ja": "現代原住民族音楽",
       "ko": "현대 원주민 음악",
       "es": "Música indígena contemporánea",
       "fr": "Musique autochtone contemporaine",
       "vi": "Âm nhạc bản địa đương đại",
-      "id": "Musik Pribumi Kontemporer",
+      "id": "Musik Masyarakat Adat Kontemporer",
       "pt": "Música Indígena Contemporânea",
-      "hi": "समकालीन आदिवासी संगीत"
+      "hi": "समकालीन मूल निवासी संगीत",
+      "ar": "موسيقى السكان الأصليين المعاصرة",
+      "ru": "Современная музыка коренных народов",
+      "de": "Zeitgenössische indigene Musik"
     },
     "當代樂團 / 出海樂團": {
       "en": "Contemporary Bands / Bands Going Global",
@@ -1572,7 +1977,10 @@
       "vi": "Ban nhạc đương đại / Ban nhạc vươn ra quốc tế",
       "id": "Band Kontemporer / Chhut-Hai",
       "pt": "Bandas Contemporâneas / Bandas Internacionais",
-      "hi": "समकालीन बैंड / विदेशगामी बैंड"
+      "hi": "समकालीन बैंड / विदेशगामी बैंड",
+      "ar": "الفرق المعاصرة / فرق تنطلق عالميا",
+      "ru": "Современные группы / группы на мировой сцене",
+      "de": "Zeitgenössische Bands / Bands mit Auslandserfolg"
     },
     "當代藝術": {
       "en": "Contemporary Art",
@@ -1583,7 +1991,10 @@
       "vi": "Nghệ thuật đương đại",
       "id": "Seni Kontemporer",
       "pt": "Arte Contemporânea",
-      "hi": "समकालीन कला"
+      "hi": "समकालीन कला",
+      "ar": "الفن المعاصر",
+      "ru": "Современное искусство",
+      "de": "Zeitgenössische Kunst"
     },
     "當代藝術家": {
       "en": "Contemporary Artists",
@@ -1594,7 +2005,10 @@
       "vi": "Nghệ sĩ đương đại",
       "id": "Seniman Kontemporer",
       "pt": "Artistas Contemporâneos",
-      "hi": "समकालीन कलाकार"
+      "hi": "समकालीन कलाकार",
+      "ar": "الفنانون التشكيليون المعاصرون",
+      "ru": "Современные художники",
+      "de": "Zeitgenössische Kunstschaffende"
     },
     "當代音樂人": {
       "ja": "当代音楽人",
@@ -1605,7 +2019,10 @@
       "vi": "Nghệ sĩ âm nhạc đương đại",
       "id": "Musisi Kontemporer",
       "pt": "Músicos Contemporâneos",
-      "hi": "समकालीन संगीतकार"
+      "hi": "समकालीन संगीतकार",
+      "ar": "الموسيقيون المعاصرون",
+      "ru": "Современные музыканты",
+      "de": "Zeitgenössische Musikschaffende"
     },
     "社區與日常": {
       "en": "Community & Daily Life",
@@ -1616,7 +2033,10 @@
       "vi": "Cộng đồng và đời thường",
       "id": "Komunitas dan Kehidupan Sehari-hari",
       "pt": "Comunidade e Cotidiano",
-      "hi": "समुदाय और रोज़मर्रा जीवन"
+      "hi": "समुदाय और रोज़मर्रा जीवन",
+      "ar": "المجتمع المحلي والحياة اليومية",
+      "ru": "Местные сообщества и повседневность",
+      "de": "Gemeinschaft und Alltag"
     },
     "社會制度": {
       "en": "Social Systems",
@@ -1627,7 +2047,10 @@
       "vi": "Thể chế xã hội",
       "id": "Sistem Sosial",
       "pt": "Instituições Sociais",
-      "hi": "सामाजिक व्यवस्था"
+      "hi": "सामाजिक व्यवस्था",
+      "ar": "الأنظمة الاجتماعية",
+      "ru": "Социальные институты",
+      "de": "Gesellschaftliche Institutionen"
     },
     "社會福利": {
       "ja": "社会福祉",
@@ -1638,7 +2061,10 @@
       "vi": "Phúc lợi xã hội",
       "id": "Kesejahteraan Sosial",
       "pt": "Bem-Estar Social",
-      "hi": "सामाजिक कल्याण"
+      "hi": "सामाजिक कल्याण",
+      "ar": "الرعاية الاجتماعية",
+      "ru": "Социальное обеспечение",
+      "de": "Soziale Wohlfahrt"
     },
     "社會與公益": {
       "en": "Society & Public Good",
@@ -1649,7 +2075,10 @@
       "vi": "Xã hội và công ích",
       "id": "Masyarakat dan Kegiatan Amal",
       "pt": "Sociedade e Causas Públicas",
-      "hi": "समाज और जनकल्याण"
+      "hi": "समाज और जनकल्याण",
+      "ar": "المجتمع والعمل الخيري",
+      "ru": "Общество и общественное благо",
+      "de": "Gesellschaft und Gemeinwohl"
     },
     "社會與日常史": {
       "en": "Social & Everyday History",
@@ -1660,7 +2089,10 @@
       "vi": "Xã hội và lịch sử đời thường",
       "id": "Masyarakat dan Sejarah Sehari-hari",
       "pt": "Sociedade e História do Cotidiano",
-      "hi": "समाज और रोज़मर्रा का इतिहास"
+      "hi": "समाज और रोज़मर्रा का इतिहास",
+      "ar": "التاريخ الاجتماعي واليومي",
+      "ru": "История общества и повседневности",
+      "de": "Sozial- und Alltagsgeschichte"
     },
     "社會運動": {
       "en": "Social Movements",
@@ -1671,7 +2103,10 @@
       "vi": "Phong trào xã hội",
       "id": "Gerakan Sosial",
       "pt": "Movimentos Sociais",
-      "hi": "सामाजिक आंदोलन"
+      "hi": "सामाजिक आंदोलन",
+      "ar": "الحركات الاجتماعية",
+      "ru": "Общественные движения",
+      "de": "Soziale Bewegungen"
     },
     "社會韌性": {
       "en": "Social Resilience",
@@ -1682,7 +2117,10 @@
       "vi": "Sức bền xã hội",
       "id": "Ketahanan Sosial",
       "pt": "Resiliência Social",
-      "hi": "सामाजिक लचीलापन"
+      "hi": "सामाजिक लचीलापन",
+      "ar": "الصمود المجتمعي",
+      "ru": "Жизнестойкость общества",
+      "de": "Gesellschaftliche Resilienz"
     },
     "社群與數位文化": {
       "en": "Community & Digital Culture",
@@ -1693,7 +2131,10 @@
       "vi": "Cộng đồng và văn hóa số",
       "id": "Komunitas dan Budaya Digital",
       "pt": "Comunidade e Cultura Digital",
-      "hi": "समुदाय और डिजिटल संस्कृति"
+      "hi": "समुदाय और डिजिटल संस्कृति",
+      "ar": "مجتمعات الإنترنت والثقافة الرقمية",
+      "ru": "Онлайн-сообщества и цифровая культура",
+      "de": "Soziale Medien und digitale Kultur"
     },
     "科學與學術": {
       "en": "Science & Academia",
@@ -1704,7 +2145,10 @@
       "vi": "Khoa học và học thuật",
       "id": "Sains dan Akademik",
       "pt": "Ciência e Academia",
-      "hi": "विज्ञान और शिक्षा-जगत"
+      "hi": "विज्ञान और शिक्षा-जगत",
+      "ar": "العلوم والأوساط الأكاديمية",
+      "ru": "Наука и академическая среда",
+      "de": "Wissenschaft und akademische Welt"
     },
     "科學與研究": {
       "ko": "과학과 연구",
@@ -1715,7 +2159,10 @@
       "vi": "Khoa học và nghiên cứu",
       "id": "Sains dan Penelitian",
       "pt": "Ciência e Pesquisa",
-      "hi": "विज्ञान और अनुसंधान"
+      "hi": "विज्ञान और अनुसंधान",
+      "ar": "العلوم والبحث",
+      "ru": "Наука и исследования",
+      "de": "Wissenschaft und Forschung"
     },
     "科技園區": {
       "en": "Tech Parks",
@@ -1726,7 +2173,10 @@
       "vi": "Khu công nghệ",
       "id": "Kawasan Teknologi",
       "pt": "Parque Tecnológico",
-      "hi": "प्रौद्योगिकी पार्क"
+      "hi": "प्रौद्योगिकी पार्क",
+      "ar": "المجمعات التكنولوجية",
+      "ru": "Технопарки",
+      "de": "Technologieparks"
     },
     "科技產業": {
       "en": "Technology Industry",
@@ -1737,7 +2187,10 @@
       "vi": "Ngành công nghệ",
       "id": "Industri Teknologi",
       "pt": "Indústria de Tecnologia",
-      "hi": "प्रौद्योगिकी उद्योग"
+      "hi": "प्रौद्योगिकी उद्योग",
+      "ar": "صناعة التكنولوجيا",
+      "ru": "Технологическая индустрия",
+      "de": "Technologieindustrie"
     },
     "科技與企業": {
       "en": "Tech & Business",
@@ -1748,18 +2201,24 @@
       "vi": "Công nghệ và doanh nghiệp",
       "id": "Teknologi dan Perusahaan",
       "pt": "Tecnologia e Empresas",
-      "hi": "प्रौद्योगिकी और उद्यम"
+      "hi": "प्रौद्योगिकी और उद्यम",
+      "ar": "التكنولوجيا والشركات",
+      "ru": "Технологии и бизнес",
+      "de": "Technologie und Unternehmen"
     },
     "科技與創業": {
       "ko": "기술과 창업",
-      "es": "'科技與創業'",
+      "es": "Tecnología y emprendimiento",
       "fr": "Technologie et entrepreneuriat",
       "en": "Technology & Entrepreneurship",
       "ja": "テクノロジーと起業",
       "vi": "Công nghệ và khởi nghiệp",
       "id": "Teknologi dan Kewirausahaan",
       "pt": "Tecnologia e Empreendedorismo",
-      "hi": "प्रौद्योगिकी और स्टार्टअप"
+      "hi": "प्रौद्योगिकी और स्टार्टअप",
+      "ar": "التكنولوجيا وريادة الأعمال",
+      "ru": "Технологии и предпринимательство",
+      "de": "Technologie und Unternehmertum"
     },
     "策展與教育": {
       "en": "Curation & Education",
@@ -1770,7 +2229,10 @@
       "vi": "Giám tuyển và giáo dục",
       "id": "Kurasi dan Pendidikan",
       "pt": "Curadoria e Educação",
-      "hi": "क्यूरेशन और शिक्षा"
+      "hi": "क्यूरेशन और शिक्षा",
+      "ar": "تنسيق المعارض والتعليم",
+      "ru": "Кураторство и образование",
+      "de": "Kuratierung und Bildung"
     },
     "策展與當代藝術": {
       "ja": "キュレーションと現代美術",
@@ -1781,7 +2243,10 @@
       "vi": "Giám tuyển và nghệ thuật đương đại",
       "id": "Kurasi dan Seni Kontemporer",
       "pt": "Curadoria e Arte Contemporânea",
-      "hi": "क्यूरेशन और समकालीन कला"
+      "hi": "क्यूरेशन और समकालीन कला",
+      "ar": "تنسيق المعارض والفن المعاصر",
+      "ru": "Кураторство и современное искусство",
+      "de": "Kuratierung und zeitgenössische Kunst"
     },
     "策展與藝術評論": {
       "en": "Curation & Art Criticism",
@@ -1792,7 +2257,10 @@
       "vi": "Giám tuyển và phê bình nghệ thuật",
       "id": "Kurasi dan Kritik Seni",
       "pt": "Curadoria e Crítica de Arte",
-      "hi": "क्यूरेशन और कला आलोचना"
+      "hi": "क्यूरेशन और कला आलोचना",
+      "ar": "تنسيق المعارض والنقد الفني",
+      "ru": "Кураторство и арт-критика",
+      "de": "Kuratierung und Kunstkritik"
     },
     "節慶與禮俗": {
       "en": "Festivals & Rites",
@@ -1803,7 +2271,10 @@
       "vi": "Lễ hội và phong tục",
       "id": "Perayaan dan Adat Istiadat",
       "pt": "Festivais e Costumes",
-      "hi": "त्योहार और रीति-रिवाज़"
+      "hi": "त्योहार और रीति-रिवाज़",
+      "ar": "الأعياد والطقوس",
+      "ru": "Праздники и обряды",
+      "de": "Feste und Riten"
     },
     "節慶飲食": {
       "ko": "명절 음식",
@@ -1814,7 +2285,10 @@
       "vi": "Ẩm thực lễ hội",
       "id": "Kuliner Perayaan",
       "pt": "Culinária Festiva",
-      "hi": "त्योहारी भोजन"
+      "hi": "त्योहारी भोजन",
+      "ar": "أطعمة الأعياد",
+      "ru": "Праздничная еда",
+      "de": "Festtagsessen"
     },
     "精緻餐飲": {
       "en": "Fine Dining",
@@ -1825,7 +2299,10 @@
       "vi": "Ẩm thực cao cấp",
       "id": "Kuliner Mewah",
       "pt": "Alta Gastronomia",
-      "hi": "फाइन डाइनिंग"
+      "hi": "फाइन डाइनिंग",
+      "ar": "المطبخ الراقي",
+      "ru": "Высокая кухня",
+      "de": "Gehobene Gastronomie"
     },
     "紀錄片": {
       "en": "Documentary",
@@ -1836,7 +2313,10 @@
       "vi": "Phim tài liệu",
       "id": "Film Dokumenter",
       "pt": "Documentário",
-      "hi": "वृत्तचित्र"
+      "hi": "वृत्तचित्र",
+      "ar": "الأفلام الوثائقية",
+      "ru": "Документальное кино",
+      "de": "Dokumentarfilm"
     },
     "經典小吃": {
       "en": "Classic Street Food",
@@ -1847,7 +2327,10 @@
       "vi": "Món ăn vặt kinh điển",
       "id": "Jajanan Klasik",
       "pt": "Comida de Rua Clássica",
-      "hi": "क्लासिक स्नैक्स"
+      "hi": "क्लासिक स्नैक्स",
+      "ar": "أطعمة الشارع الكلاسيكية",
+      "ru": "Классические уличные закуски",
+      "de": "Klassiker der Straßenküche"
     },
     "經濟發展": {
       "en": "Economic Development",
@@ -1858,7 +2341,10 @@
       "vi": "Phát triển kinh tế",
       "id": "Pembangunan Ekonomi",
       "pt": "Desenvolvimento Econômico",
-      "hi": "आर्थिक विकास"
+      "hi": "आर्थिक विकास",
+      "ar": "التنمية الاقتصادية",
+      "ru": "Экономическое развитие",
+      "de": "Wirtschaftsentwicklung"
     },
     "經濟發展史": {
       "en": "Economic History",
@@ -1869,7 +2355,10 @@
       "vi": "Lịch sử phát triển kinh tế",
       "id": "Sejarah Pembangunan Ekonomi",
       "pt": "História do Desenvolvimento Econômico",
-      "hi": "आर्थिक विकास का इतिहास"
+      "hi": "आर्थिक विकास का इतिहास",
+      "ar": "تاريخ التنمية الاقتصادية",
+      "ru": "История экономического развития",
+      "de": "Wirtschaftsgeschichte"
     },
     "網路文化": {
       "en": "Internet Culture",
@@ -1880,7 +2369,10 @@
       "vi": "Văn hóa mạng",
       "id": "Budaya Internet",
       "pt": "Cultura da Internet",
-      "hi": "इंटरनेट संस्कृति"
+      "hi": "इंटरनेट संस्कृति",
+      "ar": "ثقافة الإنترنت",
+      "ru": "Интернет-культура",
+      "de": "Internetkultur"
     },
     "網路與數位文化": {
       "en": "Internet & Digital Culture",
@@ -1891,7 +2383,10 @@
       "vi": "Internet và văn hóa số",
       "id": "Internet dan Budaya Digital",
       "pt": "Internet e Cultura Digital",
-      "hi": "इंटरनेट और डिजिटल संस्कृति"
+      "hi": "इंटरनेट और डिजिटल संस्कृति",
+      "ar": "الإنترنت والثقافة الرقمية",
+      "ru": "Интернет и цифровая культура",
+      "de": "Internet und digitale Kultur"
     },
     "縣市": {
       "en": "Counties & Cities",
@@ -1902,7 +2397,10 @@
       "vi": "Huyện và thành phố",
       "id": "Kabupaten dan Kota",
       "pt": "Municípios",
-      "hi": "काउंटी और शहर"
+      "hi": "काउंटी और शहर",
+      "ar": "المقاطعات والمدن",
+      "ru": "Уезды и города",
+      "de": "Landkreise und Städte"
     },
     "美食總覽": {
       "en": "Food Overview",
@@ -1913,10 +2411,13 @@
       "vi": "Tổng quan ẩm thực",
       "id": "Ikhtisar Kuliner",
       "pt": "Panorama Gastronômico",
-      "hi": "व्यंजन सिंहावलोकन"
+      "hi": "व्यंजन सिंहावलोकन",
+      "ar": "نظرة عامة على المأكولات",
+      "ru": "Обзор кухни",
+      "de": "Kulinarik im Überblick"
     },
     "老街與商圈": {
-      "ja": "老街と商圈",
+      "ja": "老街と商店街",
       "en": "Old Streets & Commercial Districts",
       "ko": "옛 거리와 상권",
       "es": "Calles históricas y zonas comerciales",
@@ -1924,7 +2425,10 @@
       "vi": "Phố cổ và khu thương mại",
       "id": "Jalan Tua dan Kawasan Bisnis",
       "pt": "Ruas Antigas e Distritos Comerciais",
-      "hi": "पुरानी गली और वाणिज्यिक क्षेत्र"
+      "hi": "पुरानी गली और वाणिज्यिक क्षेत्र",
+      "ar": "الشوارع القديمة والأحياء التجارية",
+      "ru": "Старые улицы и торговые районы",
+      "de": "Altstadtstraßen und Geschäftsviertel"
     },
     "聲音與新媒體藝術": {
       "en": "Sound & New Media Art",
@@ -1935,7 +2439,10 @@
       "vi": "Nghệ thuật âm thanh và truyền thông mới",
       "id": "Seni Suara dan Media Baru",
       "pt": "Arte Sonora e Novas Mídias",
-      "hi": "ध्वनि और नव मीडिया कला"
+      "hi": "ध्वनि और नव मीडिया कला",
+      "ar": "فن الصوت والوسائط الجديدة",
+      "ru": "Звук и искусство новых медиа",
+      "de": "Klang- und Medienkunst"
     },
     "聲音藝術": {
       "en": "Sound Art",
@@ -1946,7 +2453,10 @@
       "vi": "Nghệ thuật âm thanh",
       "id": "Seni Suara",
       "pt": "Arte Sonora",
-      "hi": "ध्वनि कला"
+      "hi": "ध्वनि कला",
+      "ar": "فن الصوت",
+      "ru": "Звуковое искусство",
+      "de": "Klangkunst"
     },
     "能源與永續": {
       "en": "Energy & Sustainability",
@@ -1957,7 +2467,10 @@
       "vi": "Năng lượng và bền vững",
       "id": "Energi dan Keberlanjutan",
       "pt": "Energia e Sustentabilidade",
-      "hi": "ऊर्जा और स्थिरता"
+      "hi": "ऊर्जा और स्थिरता",
+      "ar": "الطاقة والاستدامة",
+      "ru": "Энергетика и устойчивое развитие",
+      "de": "Energie und Nachhaltigkeit"
     },
     "能源與環境政策": {
       "en": "Energy & Environmental Policy",
@@ -1968,10 +2481,13 @@
       "vi": "Chính sách năng lượng và môi trường",
       "id": "Kebijakan Energi dan Lingkungan",
       "pt": "Energia e Política Ambiental",
-      "hi": "ऊर्जा और पर्यावरण नीति"
+      "hi": "ऊर्जा और पर्यावरण नीति",
+      "ar": "سياسات الطاقة والبيئة",
+      "ru": "Энергетическая и экологическая политика",
+      "de": "Energie- und Umweltpolitik"
     },
     "藝術、娛樂與媒體": {
-      "ja": "Arts, Entertainment and Media",
+      "ja": "芸術・娯楽・メディア",
       "en": "Art, Entertainment & Media",
       "ko": "예술·오락·미디어",
       "es": "Arte, entretenimiento y medios",
@@ -1979,7 +2495,10 @@
       "vi": "Nghệ thuật, giải trí và truyền thông",
       "id": "Seni, Hiburan, dan Media",
       "pt": "Arte, Entretenimento e Mídia",
-      "hi": "कला, मनोरंजन और मीडिया"
+      "hi": "कला, मनोरंजन और मीडिया",
+      "ar": "الفن والترفيه والإعلام",
+      "ru": "Искусство, развлечения и медиа",
+      "de": "Kunst, Unterhaltung und Medien"
     },
     "藝術園區": {
       "en": "Arts Spaces & Districts",
@@ -1990,7 +2509,10 @@
       "vi": "Khu nghệ thuật",
       "id": "Kawasan Seni",
       "pt": "Parque de Artes",
-      "hi": "कला पार्क"
+      "hi": "कला पार्क",
+      "ar": "المجمعات الفنية",
+      "ru": "Арт-кластеры",
+      "de": "Kunstareale"
     },
     "藝術家": {
       "ko": "예술가",
@@ -2001,7 +2523,10 @@
       "vi": "Nghệ sĩ",
       "id": "Seniman",
       "pt": "Artistas",
-      "hi": "कलाकार"
+      "hi": "कलाकार",
+      "ar": "الفنانون التشكيليون",
+      "ru": "Художники",
+      "de": "Kunstschaffende"
     },
     "藝術與創作": {
       "en": "Art & Creation",
@@ -2012,10 +2537,13 @@
       "vi": "Nghệ thuật và sáng tạo",
       "id": "Seni dan Kreativitas",
       "pt": "Arte e Criação",
-      "hi": "कला और सृजन"
+      "hi": "कला और सृजन",
+      "ar": "الفن والإبداع",
+      "ru": "Искусство и творчество",
+      "de": "Kunst und kreatives Schaffen"
     },
     "藝術與文化人物": {
-      "ja": "藝術と文化人物",
+      "ja": "芸術と文化人",
       "ko": "예술 및 문화 인물",
       "fr": "Figures artistiques et culturelles",
       "en": "Arts & Culture Figures",
@@ -2023,7 +2551,10 @@
       "vi": "Nhân vật nghệ thuật và văn hóa",
       "id": "Tokoh Seni dan Budaya",
       "pt": "Figuras da Arte e Cultura",
-      "hi": "कला और संस्कृति हस्तियाँ"
+      "hi": "कला और संस्कृति हस्तियाँ",
+      "ar": "شخصيات الفن والثقافة",
+      "ru": "Деятели искусства и культуры",
+      "de": "Persönlichkeiten aus Kunst und Kultur"
     },
     "藝術與設計": {
       "en": "Art & Design",
@@ -2034,7 +2565,10 @@
       "vi": "Nghệ thuật và thiết kế",
       "id": "Seni dan Desain",
       "pt": "Arte e Design",
-      "hi": "कला और डिज़ाइन"
+      "hi": "कला और डिज़ाइन",
+      "ar": "الفن والتصميم",
+      "ru": "Искусство и дизайн",
+      "de": "Kunst und Design"
     },
     "藝評平台 / 媒體研究": {
       "es": "Plataformas de crítica de arte / estudios de medios",
@@ -2045,7 +2579,10 @@
       "vi": "Nền tảng phê bình nghệ thuật / Nghiên cứu truyền thông",
       "id": "Platform Kritik Seni / Studi Media",
       "pt": "Plataforma de Crítica de Arte / Estudos de Mídia",
-      "hi": "कला समीक्षा मंच / मीडिया अध्ययन"
+      "hi": "कला समीक्षा मंच / मीडिया अध्ययन",
+      "ar": "منصات النقد الفني / دراسات الإعلام",
+      "ru": "Платформы арт-критики / медиаисследования",
+      "de": "Kunstkritik-Plattformen / Medienforschung"
     },
     "表演藝術": {
       "en": "Performing Arts",
@@ -2056,7 +2593,10 @@
       "vi": "Nghệ thuật biểu diễn",
       "id": "Seni Pertunjukan",
       "pt": "Artes Cênicas",
-      "hi": "प्रदर्शन कला"
+      "hi": "प्रदर्शन कला",
+      "ar": "الفنون الأدائية",
+      "ru": "Сценические искусства",
+      "de": "Darstellende Kunst"
     },
     "視覺藝術": {
       "en": "Visual Arts",
@@ -2067,7 +2607,10 @@
       "vi": "Nghệ thuật thị giác",
       "id": "Seni Visual",
       "pt": "Artes Visuais",
-      "hi": "दृश्य कला"
+      "hi": "दृश्य कला",
+      "ar": "الفنون البصرية",
+      "ru": "Визуальные искусства",
+      "de": "Bildende Kunst"
     },
     "設計與公共治理": {
       "en": "Design & Public Governance",
@@ -2078,7 +2621,10 @@
       "vi": "Thiết kế và quản trị công",
       "id": "Desain dan Tata Kelola Publik",
       "pt": "Design e Governança Pública",
-      "hi": "डिज़ाइन और सार्वजनिक शासन"
+      "hi": "डिज़ाइन और सार्वजनिक शासन",
+      "ar": "التصميم والحوكمة العامة",
+      "ru": "Дизайн и публичное управление",
+      "de": "Design und öffentliche Governance"
     },
     "設計與媒體": {
       "ko": "디자인과 미디어",
@@ -2089,7 +2635,10 @@
       "vi": "Thiết kế và truyền thông",
       "id": "Desain dan Media",
       "pt": "Design e Mídia",
-      "hi": "डिज़ाइन और मीडिया"
+      "hi": "डिज़ाइन और मीडिया",
+      "ar": "التصميم والإعلام",
+      "ru": "Дизайн и медиа",
+      "de": "Design und Medien"
     },
     "設計與工藝": {
       "en": "Design & Craft",
@@ -2100,7 +2649,10 @@
       "vi": "Thiết kế và thủ công",
       "id": "Desain dan Kerajinan",
       "pt": "Design e Artesanato",
-      "hi": "डिज़ाइन और शिल्प"
+      "hi": "डिज़ाइन और शिल्प",
+      "ar": "التصميم والحرف اليدوية",
+      "ru": "Дизайн и ремёсла",
+      "de": "Design und Kunsthandwerk"
     },
     "語言與命名": {
       "en": "Language & Naming",
@@ -2111,7 +2663,10 @@
       "vi": "Ngôn ngữ và cách đặt tên",
       "id": "Bahasa dan Penamaan",
       "pt": "Língua e Nomenclatura",
-      "hi": "भाषा और नामकरण"
+      "hi": "भाषा और नामकरण",
+      "ar": "اللغة والتسمية",
+      "ru": "Язык и названия",
+      "de": "Sprache und Namensgebung"
     },
     "語言與文字": {
       "en": "Language & Script",
@@ -2122,7 +2677,10 @@
       "vi": "Ngôn ngữ và chữ viết",
       "id": "Bahasa dan Aksara",
       "pt": "Língua e Escrita",
-      "hi": "भाषा और लिपि"
+      "hi": "भाषा और लिपि",
+      "ar": "اللغة والكتابة",
+      "ru": "Язык и письменность",
+      "de": "Sprache und Schrift"
     },
     "財政與稅制": {
       "en": "Fiscal Policy & Taxation",
@@ -2133,7 +2691,10 @@
       "vi": "Tài chính và thuế",
       "id": "Keuangan dan Sistem Pajak",
       "pt": "Finanças e Sistema Tributário",
-      "hi": "राजकोष और कर व्यवस्था"
+      "hi": "राजकोष और कर व्यवस्था",
+      "ar": "المالية العامة والنظام الضريبي",
+      "ru": "Государственные финансы и налоги",
+      "de": "Staatsfinanzen und Steuersystem"
     },
     "貿易與全球化": {
       "en": "Trade & Globalization",
@@ -2144,18 +2705,24 @@
       "vi": "Thương mại và toàn cầu hóa",
       "id": "Perdagangan dan Globalisasi",
       "pt": "Comércio e Globalização",
-      "hi": "व्यापार और वैश्वीकरण"
+      "hi": "व्यापार और वैश्वीकरण",
+      "ar": "التجارة والعولمة",
+      "ru": "Торговля и глобализация",
+      "de": "Handel und Globalisierung"
     },
     "資訊環境": {
       "en": "Information Environment",
-      "ja": "Information Environment",
+      "ja": "情報環境",
       "ko": "정보 환경",
       "es": "Entorno informativo",
       "fr": "Environnement informationnel",
       "vi": "Môi trường thông tin",
       "id": "Lingkungan Informasi",
       "pt": "Ambiente de Informação",
-      "hi": "सूचना पर्यावरण"
+      "hi": "सूचना पर्यावरण",
+      "ar": "بيئة المعلومات والإعلام",
+      "ru": "Информационная среда",
+      "de": "Informations- und Medienumfeld"
     },
     "軍事歷史": {
       "en": "Military History",
@@ -2166,7 +2733,10 @@
       "vi": "Lịch sử quân sự",
       "id": "Sejarah Militer",
       "pt": "História Militar",
-      "hi": "सैन्य इतिहास"
+      "hi": "सैन्य इतिहास",
+      "ar": "التاريخ العسكري",
+      "ru": "Военная история",
+      "de": "Militärgeschichte"
     },
     "農業經濟": {
       "en": "Agricultural Economy",
@@ -2177,10 +2747,13 @@
       "vi": "Kinh tế nông nghiệp",
       "id": "Ekonomi Pertanian",
       "pt": "Economia Agrícola",
-      "hi": "कृषि अर्थव्यवस्था"
+      "hi": "कृषि अर्थव्यवस्था",
+      "ar": "الاقتصاد الزراعي",
+      "ru": "Аграрная экономика",
+      "de": "Agrarwirtschaft"
     },
     "通訊與基礎建設": {
-      "ko": "Communication and Infrastructure",
+      "ko": "통신과 인프라",
       "en": "Communications & Infrastructure",
       "ja": "通信とインフラ",
       "es": "Comunicaciones e infraestructura",
@@ -2188,7 +2761,10 @@
       "vi": "Viễn thông và hạ tầng",
       "id": "Telekomunikasi dan Infrastruktur",
       "pt": "Comunicações e Infraestrutura",
-      "hi": "संचार और बुनियादी ढाँचा"
+      "hi": "संचार और बुनियादी ढाँचा",
+      "ar": "الاتصالات والبنية التحتية",
+      "ru": "Связь и инфраструктура",
+      "de": "Telekommunikation und Infrastruktur"
     },
     "遊戲產業": {
       "en": "Gaming Industry",
@@ -2199,7 +2775,10 @@
       "vi": "Ngành công nghiệp trò chơi",
       "id": "Industri Game",
       "pt": "Indústria de Jogos",
-      "hi": "गेमिंग उद्योग"
+      "hi": "गेमिंग उद्योग",
+      "ar": "صناعة ألعاب الفيديو",
+      "ru": "Игровая индустрия",
+      "de": "Spieleindustrie"
     },
     "運動文化": {
       "en": "Sports Culture",
@@ -2210,7 +2789,10 @@
       "vi": "Văn hóa thể thao",
       "id": "Budaya Olahraga",
       "pt": "Cultura Esportiva",
-      "hi": "खेल संस्कृति"
+      "hi": "खेल संस्कृति",
+      "ar": "الثقافة الرياضية",
+      "ru": "Спортивная культура",
+      "de": "Sportkultur"
     },
     "選舉制度": {
       "en": "Electoral System",
@@ -2221,7 +2803,10 @@
       "vi": "Chế độ bầu cử",
       "id": "Sistem Pemilu",
       "pt": "Sistema Eleitoral",
-      "hi": "चुनाव प्रणाली"
+      "hi": "चुनाव प्रणाली",
+      "ar": "النظام الانتخابي",
+      "ru": "Избирательная система",
+      "de": "Wahlsystem"
     },
     "都市文化": {
       "ko": "도시 문화",
@@ -2232,7 +2817,10 @@
       "vi": "Văn hóa đô thị",
       "id": "Budaya Perkotaan",
       "pt": "Cultura Urbana",
-      "hi": "शहरी संस्कृति"
+      "hi": "शहरी संस्कृति",
+      "ar": "الثقافة الحضرية",
+      "ru": "Городская культура",
+      "de": "Stadtkultur"
     },
     "醫療與健保": {
       "en": "Healthcare & Insurance",
@@ -2243,7 +2831,10 @@
       "vi": "Y tế và bảo hiểm y tế",
       "id": "Kesehatan dan Jaminan Kesehatan",
       "pt": "Saúde e Seguro de Saúde",
-      "hi": "चिकित्सा और स्वास्थ्य बीमा"
+      "hi": "चिकित्सा और स्वास्थ्य बीमा",
+      "ar": "الطب والتأمين الصحي",
+      "ru": "Медицина и медстрахование",
+      "de": "Medizin und Krankenversicherung"
     },
     "醫療體系": {
       "ja": "医療体系",
@@ -2254,7 +2845,10 @@
       "vi": "Hệ thống y tế",
       "id": "Sistem Kesehatan",
       "pt": "Sistema de Saúde",
-      "hi": "स्वास्थ्य सेवा प्रणाली"
+      "hi": "स्वास्थ्य सेवा प्रणाली",
+      "ar": "المنظومة الطبية",
+      "ru": "Медицинская система",
+      "de": "Gesundheitssystem"
     },
     "重金屬 / 台灣史": {
       "en": "Heavy Metal / Taiwanese History",
@@ -2265,7 +2859,10 @@
       "vi": "Nhạc kim loại / Lịch sử Đài Loan",
       "id": "Musik Metal / Sejarah Taiwan",
       "pt": "Heavy Metal / História de Taiwan",
-      "hi": "हेवी मेटल / ताइवान इतिहास"
+      "hi": "हेवी मेटल / ताइवान इतिहास",
+      "ar": "الميتال الثقيل / تاريخ تايوان",
+      "ru": "Хеви-метал / история Тайваня",
+      "de": "Heavy Metal / Geschichte Taiwans"
     },
     "野生動物": {
       "en": "Wildlife",
@@ -2276,18 +2873,24 @@
       "vi": "Động vật hoang dã",
       "id": "Satwa Liar",
       "pt": "Vida Selvagem",
-      "hi": "वन्यजीव"
+      "hi": "वन्यजीव",
+      "ar": "الحياة البرية",
+      "ru": "Дикие животные",
+      "de": "Wildtiere"
     },
     "金融與科技": {
-      "ja": "Finance and Technology",
-      "ko": "Finance and Technology",
+      "ja": "金融とテクノロジー",
+      "ko": "금융과 기술",
       "en": "Finance & Technology",
       "es": "Finanzas y tecnología",
       "fr": "Finance et technologie",
       "vi": "Tài chính và công nghệ",
       "id": "Keuangan dan Teknologi",
       "pt": "Finanças e Tecnologia",
-      "hi": "वित्त और प्रौद्योगिकी"
+      "hi": "वित्त और प्रौद्योगिकी",
+      "ar": "التمويل والتكنولوجيا",
+      "ru": "Финансы и технологии",
+      "de": "Finanzwesen und Technologie"
     },
     "開源社群": {
       "en": "Open Source Community",
@@ -2298,7 +2901,10 @@
       "vi": "Cộng đồng mã nguồn mở",
       "id": "Komunitas Open Source",
       "pt": "Comunidade Open Source",
-      "hi": "ओपन-सोर्स समुदाय"
+      "hi": "ओपन-सोर्स समुदाय",
+      "ar": "مجتمع المصادر المفتوحة",
+      "ru": "Сообщество открытого кода",
+      "de": "Open-Source-Community"
     },
     "離島": {
       "en": "Outlying Islands",
@@ -2309,7 +2915,10 @@
       "vi": "Đảo xa",
       "id": "Pulau Terluar",
       "pt": "Ilhas Remotas",
-      "hi": "बाहरी द्वीप"
+      "hi": "बाहरी द्वीप",
+      "ar": "الجزر النائية",
+      "ru": "Отдалённые острова",
+      "de": "Außeninseln"
     },
     "離島文化": {
       "ko": "이도서문화",
@@ -2320,7 +2929,10 @@
       "vi": "Văn hóa đảo xa",
       "id": "Budaya Pulau Terluar",
       "pt": "Cultura das Ilhas Remotas",
-      "hi": "बाहरी द्वीप संस्कृति"
+      "hi": "बाहरी द्वीप संस्कृति",
+      "ar": "ثقافة الجزر النائية",
+      "ru": "Культура отдалённых островов",
+      "de": "Kultur der Außeninseln"
     },
     "電子與實驗": {
       "ja": "電子と実験",
@@ -2331,7 +2943,10 @@
       "vi": "Điện tử và thử nghiệm",
       "id": "Elektronik dan Eksperimental",
       "pt": "Eletrônica e Experimental",
-      "hi": "इलेक्ट्रॉनिक और प्रायोगिक"
+      "hi": "इलेक्ट्रॉनिक और प्रायोगिक",
+      "ar": "الموسيقى الإلكترونية والتجريبية",
+      "ru": "Электронная и экспериментальная музыка",
+      "de": "Elektronische und experimentelle Musik"
     },
     "電影": {
       "en": "Film",
@@ -2342,7 +2957,10 @@
       "vi": "Điện ảnh",
       "id": "Film",
       "pt": "Cinema",
-      "hi": "फ़िल्म"
+      "hi": "फ़िल्म",
+      "ar": "السينما",
+      "ru": "Кино",
+      "de": "Film"
     },
     "電影與戲劇": {
       "en": "Film & Theater",
@@ -2353,7 +2971,10 @@
       "vi": "Điện ảnh và kịch nghệ",
       "id": "Film dan Drama",
       "pt": "Cinema e Teatro",
-      "hi": "फ़िल्म और नाटक"
+      "hi": "फ़िल्म और नाटक",
+      "ar": "السينما والمسرح",
+      "ru": "Кино и театр",
+      "de": "Film und Theater"
     },
     "音樂": {
       "en": "Music",
@@ -2364,7 +2985,10 @@
       "vi": "Âm nhạc",
       "id": "Musik",
       "pt": "Música",
-      "hi": "संगीत"
+      "hi": "संगीत",
+      "ar": "الموسيقى",
+      "ru": "Музыка",
+      "de": "Musik"
     },
     "音樂人": {
       "en": "Musicians",
@@ -2375,7 +2999,10 @@
       "vi": "Nhạc sĩ",
       "id": "Musisi",
       "pt": "Músicos",
-      "hi": "संगीतकार"
+      "hi": "संगीतकार",
+      "ar": "الموسيقيون",
+      "ru": "Музыканты",
+      "de": "Musikschaffende"
     },
     "音樂產業": {
       "en": "Music Industry",
@@ -2386,7 +3013,10 @@
       "vi": "Ngành công nghiệp âm nhạc",
       "id": "Industri Musik",
       "pt": "Indústria Musical",
-      "hi": "संगीत उद्योग"
+      "hi": "संगीत उद्योग",
+      "ar": "صناعة الموسيقى",
+      "ru": "Музыкальная индустрия",
+      "de": "Musikindustrie"
     },
     "音樂產業與獎項": {
       "en": "Music Industry & Awards",
@@ -2397,7 +3027,10 @@
       "vi": "Ngành âm nhạc và giải thưởng",
       "id": "Industri Musik dan Penghargaan",
       "pt": "Indústria Musical e Prêmios",
-      "hi": "संगीत उद्योग और पुरस्कार"
+      "hi": "संगीत उद्योग और पुरस्कार",
+      "ar": "صناعة الموسيقى والجوائز",
+      "ru": "Музыкальная индустрия и премии",
+      "de": "Musikindustrie und Auszeichnungen"
     },
     "音樂與公共人物": {
       "en": "Music and Public Figures",
@@ -2408,7 +3041,10 @@
       "vi": "Âm nhạc và nhân vật công chúng",
       "id": "Musik dan Tokoh Publik",
       "pt": "Música e Figuras Públicas",
-      "hi": "संगीत और सार्वजनिक हस्तियाँ"
+      "hi": "संगीत और सार्वजनिक हस्तियाँ",
+      "ar": "الموسيقى والشخصيات العامة",
+      "ru": "Музыка и публичные персоны",
+      "de": "Musik und öffentliche Persönlichkeiten"
     },
     "音樂與表演": {
       "en": "Music & Performance",
@@ -2419,7 +3055,10 @@
       "vi": "Âm nhạc và biểu diễn",
       "id": "Musik dan Pertunjukan",
       "pt": "Música e Performance",
-      "hi": "संगीत और प्रदर्शन"
+      "hi": "संगीत और प्रदर्शन",
+      "ar": "الموسيقى والأداء",
+      "ru": "Музыка и выступления",
+      "de": "Musik und Bühne"
     },
     "音響產業": {
       "ja": "音響産業",
@@ -2430,7 +3069,10 @@
       "vi": "Ngành công nghiệp âm thanh",
       "id": "Industri Audio",
       "pt": "Indústria de Áudio",
-      "hi": "ऑडियो उद्योग"
+      "hi": "ऑडियो उद्योग",
+      "ar": "صناعة الأجهزة الصوتية",
+      "ru": "Аудиоиндустрия",
+      "de": "Audioindustrie"
     },
     "食材與調味": {
       "en": "Ingredients & Seasoning",
@@ -2441,7 +3083,10 @@
       "vi": "Nguyên liệu và gia vị",
       "id": "Bahan Makanan dan Bumbu",
       "pt": "Ingredientes e Temperos",
-      "hi": "सामग्री और मसाला"
+      "hi": "सामग्री और मसाला",
+      "ar": "المكونات والتوابل",
+      "ru": "Продукты и приправы",
+      "de": "Zutaten und Würzmittel"
     },
     "飲品文化": {
       "en": "Drink Culture",
@@ -2452,7 +3097,10 @@
       "vi": "Văn hóa đồ uống",
       "id": "Budaya Minuman",
       "pt": "Cultura das Bebidas",
-      "hi": "पेय संस्कृति"
+      "hi": "पेय संस्कृति",
+      "ar": "ثقافة المشروبات",
+      "ru": "Культура напитков",
+      "de": "Getränkekultur"
     },
     "飲食哲學": {
       "ja": "飲食哲学",
@@ -2463,7 +3111,10 @@
       "vi": "Triết lý ẩm thực",
       "id": "Filosofi Makanan",
       "pt": "Filosofia Gastronômica",
-      "hi": "भोजन दर्शन"
+      "hi": "भोजन दर्शन",
+      "ar": "فلسفة الطعام",
+      "ru": "Философия еды",
+      "de": "Philosophie des Essens"
     },
     "飲食場景": {
       "en": "Dining Scenes",
@@ -2474,18 +3125,24 @@
       "vi": "Bối cảnh ẩm thực",
       "id": "Suasana Kuliner",
       "pt": "Cenário Gastronômico",
-      "hi": "भोजन दृश्य"
+      "hi": "भोजन दृश्य",
+      "ar": "أماكن الأكل ومناسباته",
+      "ru": "Где и как едят",
+      "de": "Schauplätze des Essens"
     },
     "飲食文化": {
       "en": "Food Culture",
-      "ja": "Food Culture",
-      "ko": "Food Culture",
+      "ja": "食文化",
+      "ko": "음식 문화",
       "fr": "Culture gastronomique",
       "es": "Cultura gastronómica",
       "vi": "Văn hóa ẩm thực",
       "id": "Budaya Kuliner",
       "pt": "Cultura Gastronômica",
-      "hi": "भोजन संस्कृति"
+      "hi": "भोजन संस्कृति",
+      "ar": "ثقافة الطعام",
+      "ru": "Культура еды",
+      "de": "Esskultur"
     },
     "飲食生活": {
       "ko": "음식과 생활",
@@ -2496,7 +3153,10 @@
       "vi": "Đời sống ẩm thực",
       "id": "Kehidupan Kuliner",
       "pt": "Vida Gastronômica",
-      "hi": "भोजन जीवनशैली"
+      "hi": "भोजन जीवनशैली",
+      "ar": "الطعام والحياة اليومية",
+      "ru": "Еда и быт",
+      "de": "Essen im Alltag"
     },
     "餐飲與職人": {
       "en": "Food & Artisans",
@@ -2507,7 +3167,10 @@
       "vi": "Ẩm thực và nghệ nhân",
       "id": "Kuliner dan Perajin",
       "pt": "Gastronomia e Artesãos",
-      "hi": "खानपान और कारीगर"
+      "hi": "खानपान और कारीगर",
+      "ar": "المطبخ والحرفيون",
+      "ru": "Кулинария и мастера",
+      "de": "Gastronomie und Handwerkskunst"
     },
     "體育": {
       "en": "Sports",
@@ -2518,7 +3181,472 @@
       "vi": "Thể thao",
       "id": "Olahraga",
       "pt": "Esporte",
-      "hi": "खेल"
+      "hi": "खेल",
+      "ar": "الرياضة",
+      "ru": "Спорт",
+      "de": "Sport"
+    },
+    "交通與基礎設施": {
+      "en": "Transportation & Infrastructure",
+      "ja": "交通とインフラ",
+      "ko": "교통과 인프라",
+      "es": "Transporte e infraestructura",
+      "fr": "Transport et infrastructures",
+      "vi": "Giao thông và hạ tầng",
+      "id": "Transportasi dan Infrastruktur",
+      "pt": "Transporte e Infraestrutura",
+      "hi": "यातायात और बुनियादी ढाँचा",
+      "ar": "النقل والبنية التحتية",
+      "ru": "Транспорт и инфраструктура",
+      "de": "Verkehr und Infrastruktur"
+    },
+    "電動車與移動": {
+      "en": "Electric Vehicles & Mobility",
+      "ja": "電気自動車とモビリティ",
+      "ko": "전기차와 이동성",
+      "es": "Vehículos eléctricos y movilidad",
+      "fr": "Véhicules électriques et mobilité",
+      "vi": "Xe điện và di chuyển",
+      "id": "Kendaraan Listrik dan Mobilitas",
+      "pt": "Veículos Elétricos e Mobilidade",
+      "hi": "इलेक्ट्रिक वाहन और आवागमन",
+      "ar": "المركبات الكهربائية والتنقل",
+      "ru": "Электромобили и мобильность",
+      "de": "Elektrofahrzeuge und Mobilität"
+    },
+    "台灣建築": {
+      "en": "Taiwanese Architecture",
+      "ja": "台湾の建築",
+      "ko": "대만 건축",
+      "es": "Arquitectura taiwanesa",
+      "fr": "Architecture taïwanaise",
+      "vi": "Kiến trúc Đài Loan",
+      "id": "Arsitektur Taiwan",
+      "pt": "Arquitetura Taiwanesa",
+      "hi": "ताइवानी वास्तुकला",
+      "ar": "العمارة التايوانية",
+      "ru": "Тайваньская архитектура",
+      "de": "Taiwanesische Architektur"
+    },
+    "語言與社群": {
+      "en": "Language & Communities",
+      "ja": "言語とコミュニティ",
+      "ko": "언어와 커뮤니티",
+      "es": "Lengua y comunidades",
+      "fr": "Langue et communautés",
+      "vi": "Ngôn ngữ và cộng đồng",
+      "id": "Bahasa dan Komunitas",
+      "pt": "Língua e Comunidade",
+      "hi": "भाषा और समुदाय",
+      "ar": "اللغة والمجتمعات",
+      "ru": "Язык и сообщества",
+      "de": "Sprache und Community"
+    },
+    "出版文化": {
+      "en": "Publishing Culture",
+      "ja": "出版文化",
+      "ko": "출판 문화",
+      "es": "Cultura editorial",
+      "fr": "Culture de l'édition",
+      "vi": "Văn hóa xuất bản",
+      "id": "Budaya Penerbitan",
+      "pt": "Cultura Editorial",
+      "hi": "प्रकाशन संस्कृति",
+      "ar": "ثقافة النشر",
+      "ru": "Издательская культура",
+      "de": "Verlagskultur"
+    },
+    "網路文化與原創角色": {
+      "en": "Internet Culture & Original Characters",
+      "ja": "ネット文化とオリジナルキャラクター",
+      "ko": "인터넷 문화와 창작 캐릭터",
+      "es": "Cultura de internet y personajes originales",
+      "fr": "Culture internet et personnages de création originale",
+      "vi": "Văn hóa mạng và nhân vật tự sáng tác",
+      "id": "Budaya Internet dan Karakter Orisinal",
+      "pt": "Cultura da Internet e Personagens Originais",
+      "hi": "इंटरनेट संस्कृति और मौलिक पात्र",
+      "ar": "ثقافة الإنترنت والشخصيات الكرتونية المبتكرة",
+      "ru": "Интернет-культура и оригинальные персонажи",
+      "de": "Internetkultur und Originalcharaktere"
+    },
+    "原住民族文化與工藝": {
+      "en": "Indigenous Culture & Crafts",
+      "ja": "原住民族の文化と工芸",
+      "ko": "원주민 문화와 공예",
+      "es": "Cultura y artesanía indígenas",
+      "fr": "Culture et artisanat autochtones",
+      "vi": "Văn hóa và nghề thủ công các dân tộc bản địa",
+      "id": "Budaya dan Kerajinan Masyarakat Adat",
+      "pt": "Cultura e Artesanato Indígenas",
+      "hi": "मूल निवासी संस्कृति और शिल्प",
+      "ar": "ثقافة الشعوب الأصلية وحرفها",
+      "ru": "Культура и ремёсла коренных народов",
+      "de": "Kultur und Kunsthandwerk indigener Völker"
+    },
+    "廟宇建築與地方民俗": {
+      "en": "Temple Architecture & Local Folk Customs",
+      "ja": "廟建築と地域の民俗",
+      "ko": "사원 건축과 지역 민속",
+      "es": "Arquitectura de templos y costumbres populares locales",
+      "fr": "Architecture des temples et coutumes populaires locales",
+      "vi": "Kiến trúc đền miếu và phong tục địa phương",
+      "id": "Arsitektur Kelenteng dan Adat Istiadat Lokal",
+      "pt": "Arquitetura de Templos e Folclore Local",
+      "hi": "मंदिर वास्तुकला और स्थानीय लोक परंपरा",
+      "ar": "عمارة المعابد والتقاليد الشعبية المحلية",
+      "ru": "Храмовая архитектура и местные обычаи",
+      "de": "Tempelarchitektur und regionales Brauchtum"
+    },
+    "港口、城市與產業史": {
+      "en": "Ports, Cities & Industrial History",
+      "ja": "港湾・都市・産業史",
+      "ko": "항구·도시·산업사",
+      "es": "Puertos, ciudades e historia industrial",
+      "fr": "Ports, villes et histoire industrielle",
+      "vi": "Cảng biển, đô thị và lịch sử công nghiệp",
+      "id": "Pelabuhan, Kota, dan Sejarah Industri",
+      "pt": "Portos, Cidades e História Industrial",
+      "hi": "बंदरगाह, शहर और औद्योगिक इतिहास",
+      "ar": "الموانئ والمدن وتاريخ الصناعة",
+      "ru": "Порты, города и история индустрии",
+      "de": "Hafen-, Stadt- und Industriegeschichte"
+    },
+    "企業發展史": {
+      "en": "Corporate History",
+      "ja": "企業発展史",
+      "ko": "기업 발전사",
+      "es": "Historia empresarial",
+      "fr": "Histoire des entreprises",
+      "vi": "Lịch sử phát triển doanh nghiệp",
+      "id": "Sejarah Perkembangan Perusahaan",
+      "pt": "História Empresarial",
+      "hi": "उद्यम विकास का इतिहास",
+      "ar": "تاريخ تطور الشركات",
+      "ru": "История развития компаний",
+      "de": "Unternehmensgeschichte"
+    },
+    "產業與地方社會": {
+      "en": "Industry & Local Society",
+      "ja": "産業と地域社会",
+      "ko": "산업과 지역 사회",
+      "es": "Industria y sociedad local",
+      "fr": "Industrie et société locale",
+      "vi": "Ngành công nghiệp và xã hội địa phương",
+      "id": "Industri dan Masyarakat Lokal",
+      "pt": "Indústria e Sociedade Local",
+      "hi": "उद्योग और स्थानीय समाज",
+      "ar": "الصناعة والمجتمع المحلي",
+      "ru": "Индустрия и местное общество",
+      "de": "Industrie und regionale Gesellschaft"
+    },
+    "機構列傳": {
+      "en": "Institution Profiles",
+      "ja": "機関列伝",
+      "ko": "기관 열전",
+      "es": "Perfiles de instituciones",
+      "fr": "Profils d'institutions",
+      "vi": "Chân dung tổ chức",
+      "id": "Profil Lembaga",
+      "pt": "Perfis de Instituições",
+      "hi": "संस्थान गाथाएँ",
+      "ar": "قصص المؤسسات",
+      "ru": "Профили учреждений",
+      "de": "Porträts von Einrichtungen"
+    },
+    "飲食與地方": {
+      "en": "Food & Place",
+      "ja": "食と地域",
+      "ko": "음식과 지역",
+      "es": "Gastronomía y territorio",
+      "fr": "Alimentation et territoire",
+      "vi": "Ẩm thực và vùng miền",
+      "id": "Kuliner dan Daerah",
+      "pt": "Gastronomia e Regiões",
+      "hi": "भोजन और स्थानीयता",
+      "ar": "الطعام والمناطق المحلية",
+      "ru": "Еда и местные традиции",
+      "de": "Essen und Region"
+    },
+    "地方小吃": {
+      "en": "Regional Street Food",
+      "ja": "ご当地屋台料理",
+      "ko": "지역 먹거리",
+      "es": "Comida callejera regional",
+      "fr": "Cuisine de rue régionale",
+      "vi": "Món ăn vặt địa phương",
+      "id": "Jajanan Daerah",
+      "pt": "Comida de Rua Local",
+      "hi": "स्थानीय स्नैक्स",
+      "ar": "أطعمة الشارع المحلية",
+      "ru": "Местные уличные закуски",
+      "de": "Regionale Straßenküche"
+    },
+    "發酵文化": {
+      "en": "Fermentation Culture",
+      "ja": "発酵文化",
+      "ko": "발효 문화",
+      "es": "Cultura de la fermentación",
+      "fr": "Culture de la fermentation",
+      "vi": "Văn hóa lên men",
+      "id": "Budaya Fermentasi",
+      "pt": "Cultura da Fermentação",
+      "hi": "किण्वन संस्कृति",
+      "ar": "ثقافة التخمير",
+      "ru": "Культура ферментации",
+      "de": "Kultur des Fermentierens"
+    },
+    "飲品與酒文化": {
+      "en": "Drinks & Alcohol Culture",
+      "ja": "飲み物と酒文化",
+      "ko": "음료와 주류 문화",
+      "es": "Bebidas y licores",
+      "fr": "Boissons et alcools",
+      "vi": "Đồ uống và văn hóa rượu",
+      "id": "Minuman dan Budaya Minuman Beralkohol",
+      "pt": "Bebidas e Cultura do Álcool",
+      "hi": "पेय और शराब संस्कृति",
+      "ar": "المشروبات وثقافة الكحول",
+      "ru": "Напитки и алкогольная культура",
+      "de": "Getränke und Trinkkultur"
+    },
+    "品牌史": {
+      "en": "Brand History",
+      "ja": "ブランド史",
+      "ko": "브랜드 역사",
+      "es": "Historia de marcas",
+      "fr": "Histoire des marques",
+      "vi": "Lịch sử thương hiệu",
+      "id": "Sejarah Merek",
+      "pt": "História das Marcas",
+      "hi": "ब्रांड इतिहास",
+      "ar": "تاريخ العلامات التجارية",
+      "ru": "История брендов",
+      "de": "Markengeschichte"
+    },
+    "民主化與選舉政治": {
+      "en": "Democratization & Electoral Politics",
+      "ja": "民主化と選挙政治",
+      "ko": "민주화와 선거 정치",
+      "es": "Democratización y política electoral",
+      "fr": "Démocratisation et politique électorale",
+      "vi": "Dân chủ hóa và chính trị bầu cử",
+      "id": "Demokratisasi dan Politik Pemilu",
+      "pt": "Democratização e Política Eleitoral",
+      "hi": "लोकतंत्रीकरण और चुनावी राजनीति",
+      "ar": "التحول الديمقراطي والسياسة الانتخابية",
+      "ru": "Демократизация и электоральная политика",
+      "de": "Demokratisierung und Wahlpolitik"
+    },
+    "殖民治理與城市現代化": {
+      "en": "Colonial Governance & Urban Modernization",
+      "ja": "植民地統治と都市の近代化",
+      "ko": "식민 통치와 도시 근대화",
+      "es": "Gobierno colonial y modernización urbana",
+      "fr": "Administration coloniale et modernisation urbaine",
+      "vi": "Cai trị thuộc địa và hiện đại hóa đô thị",
+      "id": "Pemerintahan Kolonial dan Modernisasi Kota",
+      "pt": "Administração Colonial e Modernização Urbana",
+      "hi": "औपनिवेशिक शासन और शहरी आधुनिकीकरण",
+      "ar": "الحكم الاستعماري وتحديث المدن",
+      "ru": "Колониальное управление и модернизация городов",
+      "de": "Kolonialverwaltung und Stadtmodernisierung"
+    },
+    "媒體與社會": {
+      "en": "Media & Society",
+      "ja": "メディアと社会",
+      "ko": "미디어와 사회",
+      "es": "Medios y sociedad",
+      "fr": "Médias et société",
+      "vi": "Truyền thông và xã hội",
+      "id": "Media dan Masyarakat",
+      "pt": "Mídia e Sociedade",
+      "hi": "मीडिया और समाज",
+      "ar": "الإعلام والمجتمع",
+      "ru": "Медиа и общество",
+      "de": "Medien und Gesellschaft"
+    },
+    "農村與制度": {
+      "en": "Rural Society & Institutions",
+      "ja": "農村と制度",
+      "ko": "농촌과 제도",
+      "es": "Mundo rural e instituciones",
+      "fr": "Monde rural et institutions",
+      "vi": "Nông thôn và thể chế",
+      "id": "Pedesaan dan Kelembagaan",
+      "pt": "Meio Rural e Instituições",
+      "hi": "ग्रामीण क्षेत्र और व्यवस्था",
+      "ar": "الريف ومؤسساته",
+      "ru": "Село и его институты",
+      "de": "Ländlicher Raum und seine Institutionen"
+    },
+    "媒體史與公共思想": {
+      "en": "Media History & Public Thought",
+      "ja": "メディア史と公共思想",
+      "ko": "미디어 역사와 공공 사상",
+      "es": "Historia de los medios y pensamiento público",
+      "fr": "Histoire des médias et pensée publique",
+      "vi": "Lịch sử truyền thông và tư tưởng xã hội",
+      "id": "Sejarah Media dan Pemikiran Publik",
+      "pt": "História da Mídia e Pensamento Público",
+      "hi": "मीडिया इतिहास और सार्वजनिक विमर्श",
+      "ar": "تاريخ الإعلام والنقاش العام",
+      "ru": "История медиа и общественная мысль",
+      "de": "Mediengeschichte und öffentlicher Diskurs"
+    },
+    "生活與日常": {
+      "en": "Everyday Life",
+      "ja": "暮らしと日常",
+      "ko": "생활과 일상",
+      "es": "Vida cotidiana",
+      "fr": "Vie quotidienne",
+      "vi": "Đời sống thường ngày",
+      "id": "Kehidupan Sehari-hari",
+      "pt": "Vida Cotidiana",
+      "hi": "रोज़मर्रा का जीवन",
+      "ar": "الحياة والتفاصيل اليومية",
+      "ru": "Быт и повседневность",
+      "de": "Leben und Alltag"
+    },
+    "消費與生活制度": {
+      "en": "Consumption & Everyday Systems",
+      "ja": "消費と生活制度",
+      "ko": "소비와 생활 제도",
+      "es": "Consumo y sistemas cotidianos",
+      "fr": "Consommation et systèmes du quotidien",
+      "vi": "Tiêu dùng và quy định đời sống",
+      "id": "Konsumsi dan Aturan Sehari-hari",
+      "pt": "Consumo e Regras do Cotidiano",
+      "hi": "उपभोग और रोज़मर्रा की व्यवस्थाएँ",
+      "ar": "الاستهلاك وأنظمة الحياة اليومية",
+      "ru": "Потребление и бытовые правила",
+      "de": "Konsum und Alltagsregeln"
+    },
+    "街景與公共空間": {
+      "en": "Streetscapes & Public Space",
+      "ja": "街並みと公共空間",
+      "ko": "거리 풍경과 공공 공간",
+      "es": "Paisaje urbano y espacio público",
+      "fr": "Paysage urbain et espace public",
+      "vi": "Cảnh quan đường phố và không gian công cộng",
+      "id": "Lanskap Jalan dan Ruang Publik",
+      "pt": "Paisagem Urbana e Espaço Público",
+      "hi": "सड़क परिदृश्य और सार्वजनिक स्थान",
+      "ar": "مشاهد الشوارع والفضاء العام",
+      "ru": "Улицы и общественные пространства",
+      "de": "Straßenbild und öffentlicher Raum"
+    },
+    "交通與美學": {
+      "en": "Transportation & Aesthetics",
+      "ja": "交通と美学",
+      "ko": "교통과 미학",
+      "es": "Transporte y estética",
+      "fr": "Transport et esthétique",
+      "vi": "Giao thông và mỹ học",
+      "id": "Transportasi dan Estetika",
+      "pt": "Transporte e Estética",
+      "hi": "यातायात और सौंदर्यशास्त्र",
+      "ar": "النقل والجماليات",
+      "ru": "Транспорт и эстетика",
+      "de": "Verkehr und Ästhetik"
+    },
+    "媒體與創作": {
+      "en": "Media & Content Creation",
+      "ja": "メディアと創作",
+      "ko": "미디어와 창작",
+      "es": "Medios y creación de contenidos",
+      "fr": "Médias et création de contenu",
+      "vi": "Truyền thông và sáng tạo",
+      "id": "Media dan Kreativitas",
+      "pt": "Mídia e Criação",
+      "hi": "मीडिया और सृजन",
+      "ar": "الإعلام والإبداع",
+      "ru": "Медиа и творчество",
+      "de": "Medien und kreatives Schaffen"
+    },
+    "文學與創作": {
+      "en": "Literature & Creation",
+      "ja": "文学と創作",
+      "ko": "문학과 창작",
+      "es": "Literatura y creación",
+      "fr": "Littérature et création",
+      "vi": "Văn học và sáng tạo",
+      "id": "Sastra dan Kreativitas",
+      "pt": "Literatura e Criação",
+      "hi": "साहित्य और सृजन",
+      "ar": "الأدب والإبداع",
+      "ru": "Литература и творчество",
+      "de": "Literatur und kreatives Schaffen"
+    },
+    "醫療與公共溝通": {
+      "en": "Healthcare & Public Communication",
+      "ja": "医療と公共コミュニケーション",
+      "ko": "의료와 공공 소통",
+      "es": "Salud y comunicación pública",
+      "fr": "Santé et communication publique",
+      "vi": "Y tế và truyền thông công chúng",
+      "id": "Kesehatan dan Komunikasi Publik",
+      "pt": "Saúde e Comunicação Pública",
+      "hi": "चिकित्सा और सार्वजनिक संवाद",
+      "ar": "الطب والتواصل مع الجمهور",
+      "ru": "Медицина и публичная коммуникация",
+      "de": "Medizin und öffentliche Kommunikation"
+    },
+    "雕塑": {
+      "en": "Sculpture",
+      "ja": "彫刻",
+      "ko": "조각",
+      "es": "Escultura",
+      "fr": "Sculpture",
+      "vi": "Điêu khắc",
+      "id": "Seni Patung",
+      "pt": "Escultura",
+      "hi": "मूर्तिकला",
+      "ar": "النحت",
+      "ru": "Скульптура",
+      "de": "Bildhauerei"
+    },
+    "原住民族政治與憲政": {
+      "en": "Indigenous Peoples & Constitutional Politics",
+      "ja": "原住民族の政治と憲政",
+      "ko": "원주민 정치와 헌정",
+      "es": "Pueblos indígenas y política constitucional",
+      "fr": "Peuples autochtones et politique constitutionnelle",
+      "vi": "Các dân tộc bản địa trong chính trị và hiến pháp",
+      "id": "Masyarakat Adat dalam Politik dan Konstitusi",
+      "pt": "Povos Indígenas na Política e na Constituição",
+      "hi": "राजनीति और संविधान में मूल निवासी",
+      "ar": "سياسة الشعوب الأصلية والحكم الدستوري",
+      "ru": "Коренные народы в политике и конституции",
+      "de": "Indigene Völker in Politik und Verfassung"
+    },
+    "學術與研究體制": {
+      "en": "Academic & Research Institutions",
+      "ja": "学術・研究体制",
+      "ko": "학술·연구 체제",
+      "es": "Instituciones académicas y de investigación",
+      "fr": "Institutions académiques et de recherche",
+      "vi": "Học thuật và thể chế nghiên cứu",
+      "id": "Dunia Akademik dan Sistem Penelitian",
+      "pt": "Academia e Instituições de Pesquisa",
+      "hi": "शिक्षा-जगत और अनुसंधान व्यवस्था",
+      "ar": "الأوساط الأكاديمية ومنظومة البحث",
+      "ru": "Академические и исследовательские институты",
+      "de": "Akademische Welt und Forschungssystem"
+    },
+    "防災科技": {
+      "en": "Disaster Prevention Technology",
+      "ja": "防災テクノロジー",
+      "ko": "방재 기술",
+      "es": "Tecnología de prevención de desastres",
+      "fr": "Technologie de prévention des catastrophes",
+      "vi": "Công nghệ phòng chống thiên tai",
+      "id": "Teknologi Mitigasi Bencana",
+      "pt": "Tecnologia de Prevenção de Desastres",
+      "hi": "आपदा प्रबंधन प्रौद्योगिकी",
+      "ar": "تكنولوجيا الوقاية من الكوارث",
+      "ru": "Технологии защиты от стихийных бедствий",
+      "de": "Technologie für den Katastrophenschutz"
     }
   }
 }
