@@ -1,6 +1,6 @@
 ---
-title: 'El sistema de transporte de Taiwán: cómo una isla se comprimió a 90 minutos'
-description: 'En 1946, Taiwán pasó de conducir por la izquierda a la derecha de la noche a la mañana. La Cordillera Central recorre 273 km de norte a sur y divide la isla de 36.000 km² en dos mitades. Sesenta años después, el tren de alta velocidad comprimió 394 km en 90 minutos, y el Túnel de Xueshan redujo el trayecto a Yilan de 2 horas a 40 minutos. Diez años más tarde, catorce millones de motocicletas saturaron cada intersección. La historia del transporte de esta isla es la historia de su identidad.'
+title: 'El sistema de transporte de Taiwán: cómo una isla se comprimió a sí misma en 90 minutos'
+description: 'En 1946 Taiwán cambió de la noche a la mañana de circular por la izquierda a circular por la derecha. La Cordillera Central recorre 273 km de norte a sur, partiendo la isla de 36 000 km² en dos mitades. Sesenta años después, el tren de alta velocidad comprimió 394 km en 90 minutos, y el túnel de Xueshan redujo el trayecto a Yilan de 2 horas a 40 minutos. Una década más tarde, 14 millones de motocicletas saturaban cada cruce. La historia del transporte de esta isla es la historia de su identidad.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
@@ -8,13 +8,13 @@ tags:
     'transporte',
     'tren de alta velocidad',
     'metro',
-    'motocicleta',
+    'motocicletas',
     'YouBike',
     'Gogoro',
     'EasyCard',
     'aviación',
     'transporte marítimo',
-    'Túnel de Xueshan',
+    'túnel de Xueshan',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -22,6 +22,10 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
+image: '/article-images/lifestyle/thsr-700t-baguashan-2013.webp'
+imageCredit: 'Rsa / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg'
 datasets:
   - id: '14208'
     name: '機動車輛登記數統計'
@@ -38,207 +42,262 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '21cf7bc167'
-sourceContentHash: 'sha256:2c219e346ff9d935'
-sourceBodyHash: 'sha256:be88d712b2f83b31'
-translatedAt: '2026-12-02T11:41:09.208281+00:00'
+sourceCommitSha: '43e4f0bd21'
+sourceContentHash: 'sha256:4d9178ed213c2c69'
+sourceBodyHash: 'sha256:6af5218200c9be2b'
+translatedAt: '2026-12-03T20:05:12+08:00'
 ---
 
-# El sistema de transporte de Taiwán: cómo una isla se comprimió a 90 minutos
+# El sistema de transporte de Taiwán: cómo una isla se comprimió a sí misma en 90 minutos
 
-> **Panorama en 30 segundos:** El tren de alta velocidad de Taiwán transporta a 210.000 personas al día a 300 km/h a lo largo de los 394 km de la isla. El metro de Taipéi conecta 117 estaciones en la vida cotidiana de dos millones de personas. Sobre la superficie, catorce millones de motocicletas convierten cada intersección en lo que parece una revuelta estática. La Cordillera Central divide la isla de norte a sur en dos mitades; el corredor occidental concentra al 90 % de la población; el este se sostiene con una carretera mejorada (Suhua) y una vía férrea (línea Norte-Sur). Al exterior, la isla se conecta a través del aeropuerto de Taoyuan y el puerto de Kaohsiung. Pero el punto de partida de todo esto fue el día de 1946 en que todos los coches cambiaron de lado de la calzada. Este artículo no habla solo de medios de transporte, sino de cómo una isla usó la velocidad para redefinir su propio tamaño.
+> **Resumen en 30 segundos:** El tren de alta velocidad de Taiwán transporta a diario a 210 000 personas a 300 km/h a lo largo de 394 km de isla; el metro de Taipéi, con 117 estaciones, articula la vida diaria de 2 millones de personas; en la calzada, 14 millones de motocicletas convierten cada cruce en lo que parece un motín en pausa. La Cordillera Central parte la isla en dos mitades distintas: el corredor occidental concentra el 90 % de la población, mientras que el este depende de una sola línea ferroviaria (la Línea Norte / Sur) y una sola carretera (la Suhua / Sur) para mantenerse comunicado; hacia el exterior, dos puertas: el aeropuerto de Taoyuan y el puerto de Kaohsiung. Pero el origen de todo esto fue un día de 1946 en que todos los vehículos cambiaron repentinamente de lado. Este artículo no habla solo de medios de transporte, sino de cómo una isla usó la velocidad para redefinir su propia escala.
 
 El 8 de junio de 1946, todos los vehículos de Taiwán pasaron de circular por la izquierda a circular por la derecha[^1].
 
-El día anterior, la isla todavía conducía por la izquierda —una norma heredada de cincuenta años de dominación japonesa. A la mañana siguiente, el gobierno nacionalista promulgó una nueva ley y toda la isla cambió al lado derecho de la noche a la mañana. Sin período de transición, sin zona piloto. Los conductores, en las mismas calles, frente a vehículos que el día anterior venían por el otro lado, tuvieron que reaprender a conducir.
+El día anterior, la isla aún seguía la circulación por la izquierda: la norma heredada de cincuenta años de dominio japonés. A la mañana siguiente, el Gobierno nacionalista promulgó la nueva ley y, de la noche a la mañana, toda la isla cambió a la circulación por la derecha. Sin período de transición, sin zona de prueba. Los conductores, en las mismas carreteras, frente a los vehículos que venían en dirección contraria y que el día anterior circulaban por el otro lado, tuvieron que reaprender a conducir.
 
-Este cambio de dirección fue el momento más abrupto de la historia del transporte taiwanés. Pero también es una metáfora: el sistema de transporte de esta isla nunca se desarrolló de forma gradual, sino que fue moldeado una y otra vez por decisiones impuestas.
+Este giro especular es el momento más brutal de la historia del transporte en Taiwán. Pero también es una metáfora: el sistema de transporte de esta isla nunca ha crecido despacio; ha sido remodelado una y otra vez por decisiones sucesivas.
 
 ## La Cordillera Central: el muro que parte la isla en dos
 
-Para entender el transporte de Taiwán, primero hay que entender la forma de la isla.
+Para entender el transporte en Taiwán, hay que entender primero la forma de la isla.
 
-394 km de largo, 144 km de ancho, 36.193 km² de superficie. La Cordillera Central recorre aproximadamente 273 km de norte a sur, con una altitud media superior a 2.000 metros, dividiendo la isla en dos mitades completamente diferentes[^21]. El oeste es un corredor de llanuras por debajo de los 100 metros de altitud, llano de Keelung a Kaohsiung, que concentra al 90 % de la población taiwanesa, cinco de las seis ciudades especiales y todas las fábricas de procesos avanzados de TSMC. El este lo forman los condados de Hualien y Taitung, cuya población combinada no alcanza los 600.000 habitantes, conectados al resto por una vía férrea (línea Norte-Sur / Sur-Norte) y una carretera (Suhua / Nanhai).
+394 km de largo, 144 km de ancho, 36 193 km² de superficie. La Cordillera Central recorre de norte a sur unos 273 km, con una altitud media superior a 2 000 m, y parte la isla en dos mitades completamente distintas[^21]. Al oeste, un corredor de llanuras por debajo de los 100 m de altitud, llano desde Keelung hasta Kaohsiung, donde se concentra el 90 % de la población, cinco de las seis ciudades especiales y todas las fábricas de procesos avanzados de TSMC. Al este, los condados de Hualien y Taitung, con una población conjunta inferior a 600 000 habitantes, sostenidos por una sola línea ferroviaria (Línea Norte / Sur) y una sola carretera (la Suhua / Sur) que los conecta con el exterior.
 
-Este muro geográfico determinó la prioridad de todas las grandes obras de transporte. Antes de la inauguración del Túnel de Xueshan en 2006, el trayecto de Taipéi a Yilan requería tomar la carretera Beiyi o la línea férrea del norte, con una duración cercana a las 2 horas. El Túnel de Xueshan, de 12,9 km de longitud y segundo túnel de carretera más largo de Asia en su momento, redujo ese recorrido a 40 minutos[^22]. En 2020 se completó la mejora integral de la carretera Suhua: el peligroso tramo costero de Su'ao a Chongde fue rectificado y dotado de túneles, reduciendo el trayecto de 2,5 horas a 1 hora, aunque generando controversia ambiental —no hay consenso sobre cuánto coste natural es aceptable pagar por la accesibilidad[^23].
+![Boca del túnel de Xueshan de la Autopista Nacional n.º 5, un vehículo entra en el túnel, junto a la entrada hay un edificio de gestión a rayas rojas y blancas y una ladera](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+
+_La boca del túnel de Xueshan en 2008, dos años después de su apertura. 12,9 km de montaña, que transformaron el trayecto Taipéi-Yilan de cruzar la montaña a atravesarla. Foto: pacificmorningpost. [CC BY 2.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+
+Este muro geográfico ha dictado la prioridad de todas las grandes infraestructuras de transporte. Antes de la apertura del túnel de Xueshan en 2006, el trayecto Taipéi-Yilan exigía rodear por la carretera Beiyi o tomar la Línea Norte, con un tiempo de viaje cercano a 2 horas. El túnel de Xueshan, de 12,9 km y entonces el segundo túnel carretero más largo de Asia, redujo ese tramo a 40 minutos[^22]. En 2020, la apertura completa de la mejora de la Suhua (Suhua Improvement) enderezó y tunelizó el peligroso tramo costero entre Su'ao y Chongde, reduciendo el viaje de 2,5 horas a 1 hora, pero desatando a la vez controversias medioambientales: cuánto coste natural debe pagarse por la comodidad del transporte, no hay consenso[^23].
+
+```tw-slope
+Túnel de Xueshan (2006) y mejora de la Suhua (2020), cada uno recortó más del 60 % del tiempo de viaje (minutos)
+Antes | Después
+Taipéi → Yilan | 120 | 40
+Su'ao → Chongde | 150 | 60
+Fuente: Datos de ingeniería del túnel de Xueshan de la Autopista Nacional n.º 5 y de la mejora de la Provincial n.º 9 (compilados de Wikipedia)
+```
 
 > **📝 Nota del curador**
-> La Cordillera Central es el «parámetro innegociable» de la construcción de transporte en Taiwán. La dificultad de ingeniería de cada túnel transmontano multiplica los costes y alarga los plazos más de una década. Por eso el tren de alta velocidad sigue el corredor occidental (terreno llano), por eso la velocidad norte-sur es muy superior a la este-oeste, y por eso el este de Taiwán todavía no tiene autopistas. La geografía determinó la dependencia de la trayectoria.
+> La Cordillera Central es el «parámetro innegociable» de la construcción de transporte en Taiwán. Cada túnel transversal multiplica el coste y alarga el plazo más de diez años. Por eso el tren de alta velocidad discurre por el corredor occidental (llano), por eso la velocidad norte-sur supera con creces a la este-oeste, por eso Hualien y Taitung siguen sin autopista. La geografía determinó la dependencia de la ruta.
 
-## Tren de alta velocidad: la apuesta política de elegir a Japón
+## Tren de alta velocidad: una apuesta política que eligió a Japón
 
-El tren de alta velocidad de Taiwán, inaugurado en 2007, fue la compresión más costosa que la isla se impuso a sí misma: reducir los 394 km entre Taipéi y Kaohsiung a 90 minutos.
+El tren de alta velocidad de Taiwán, inaugurado en 2007, es la compresión más cara que esta isla se ha infligido a sí misma: redujo los 394 km entre Taipéi y Kaohsiung a 90 minutos.
 
-Pero la historia del tren de alta velocidad no empieza con su inauguración. En 1997, la Corporación del Tren de Alta Velocidad de Taiwán eligió inicialmente el sistema TGV del consorcio europeo (con tecnología francesa como núcleo). En 2000, en un proceso de decisión aún hoy controvertido, el sistema fue cambiado al Shinkansen japonés[^2]. La razón oficial fue «seguridad y capacidad sísmica» —Taiwán se encuentra en el cinturón de fuego del Pacífico, y el historial antisísmico del Shinkansen japonés era incomparable con el de los sistemas europeos. Pero los observadores políticos señalan que la decisión coincidió con un período de calentamiento de las relaciones Taiwán-Japón y de tensión en el estrecho de Taiwán, lo que sugiere consideraciones diplomáticas detrás de la elección técnica.
+Pero la historia del tren de alta velocidad no comienza con su inauguración. En 1997, la compañía Taiwan High Speed Rail eligió inicialmente el sistema TGV europeo (núcleo tecnológico francés). En 2000, en un proceso de decisión que sigue generando controversia, el sistema se cambió al Shinkansen japonés[^2]. La razón oficial fue la «seguridad y capacidad antisísmica»: Taiwán se halla en el Cinturón de Fuego del Pacífico, y el historial antisísmico del Shinkansen japonés no tenía parangón en los sistemas europeos. Pero observadores políticos señalan que la decisión coincidió con un calentamiento de las relaciones taiwanés-japonesas y un enfriamiento de las relaciones a ambos lados del estrecho; detrás de la elección técnica había consideraciones diplomáticas.
 
-Sea cual fuere la razón, el resultado fue que Taiwán se convirtió en el primer lugar fuera de Japón en utilizar tecnología Shinkansen.
+Sea cual fuere la causa, el resultado fue que Taiwán se convirtió en el primer lugar fuera de Japón en adoptar la tecnología Shinkansen.
 
-El tren de alta velocidad recorre las llanuras occidentales con 12 estaciones (incluidas las de Miaoli, Changhua y Yunlin, añadidas en 2025). En 2024, el número anual de pasajeros alcanzó aproximadamente 78,25 millones, con una media diaria de 214.000, cifras que batieron récords históricos[^3]. Desde su inauguración, el número acumulado de pasajeros se acerca a los 1.000 millones[^4].
+El tren de alta velocidad cuenta con 12 estaciones a lo largo de la llanura occidental (incluidas las estaciones de Miaoli, Changhua y Yunlin, añadidas en 2025). En 2024 transportó unos 78,25 millones de pasajeros, una media diaria de 214 000, ambas cifras récords históricos[^3]. Desde su apertura, el acumulado de pasajeros se acerca a los 1 000 millones[^4].
+
+```tw-stat
+La cifra de pasajeros del tren de alta velocidad en 2024 batió el récord desde su apertura
+78,25 millones | Pasajeros totales 2024 | Récord histórico
+214 000 | Pasajeros medios diarios 2024 | Récord histórico
+Cerca de 1 000 millones | Acumulado desde la apertura | A principios de 2026
+Fuente: Informe de Economic Daily News sobre el volumen del tren de alta velocidad 2024; web oficial de Taiwan High Speed Rail
+```
 
 > **📝 Nota del curador**
-> Lo que el tren de alta velocidad realmente cambió no fue el tiempo de viaje, sino la imaginación de la gente sobre «dónde vivir». «Vivir en Taichung y trabajar en Taipéi» pasó de ser imposible a ser cotidiano. Los precios de la vivienda a lo largo de la línea —Taoyuan, Hsinchu, Taichung— fueron redefinidos. Una vía férrea cambió el mapa residencial de toda la isla.
+> Lo que el tren de alta velocidad cambió de verdad no fue el tiempo de viaje, sino la imaginación de la gente sobre «dónde vivir». «Vivir en Taichung y trabajar en Taipéi» pasó de imposible a cotidiano. Los precios de la vivienda a lo largo de la línea —Taoyuan, Hsinchu, Taichung— se revalorizaron en consecuencia. Una sola línea ferroviaria redibujó el mapa residencial de una isla.
 
-## Metro de Taipéi: un ballet preciso bajo tierra
+## Metro de Taipéi: un ballet de precisión bajo tierra
 
-En 1996 se inauguró el metro de Taipéi[^5]. Para una ciudad famosa por sus atascos, fue un punto de inflexión.
+![Andén de la línea roja del metro de la estación de Taipéi, pasajeros se dirigen a escaleras mecánicas y salidas, el techo muestra señales de transbordo y el letrero de la estación](/article-images/lifestyle/taipei-main-station-mrt-2026.webp)
 
-Hoy el metro de Taipéi cuenta con 6 líneas principales, 117 estaciones y una longitud total de 131 km, con más de 2 millones de pasajeros diarios[^6]. En hora pico, en la estación de Taipéi, se puede observar una eficiencia del flujo humano difícil de creer —decenas de miles de personas hacen transbordos, salen y entran en el espacio subterráneo sin apenas chocar entre sí.
+_Andén de la línea roja del metro de la estación de Taipéi, febrero de 2026. Aquí se cruzan la línea Tamsui-Xinyi y la línea Bannan; en hora punta decenas de miles de personas se entrecruzan en un mismo espacio subterráneo. Foto: Bigmorr. [CC BY-SA 4.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Platform%201%20%26%202,%20MRT%20Taipei%20Main%20Station%2020260207.jpg)._
 
-La limpieza del metro de Taipéi es legendaria entre los sistemas de metro de Asia. Está prohibido comer y beber en los vagones (la multa oscila entre 1.500 y 7.500 dólares taiwaneses), una norma aplicada con rigor desde el primer día y sin relajación en treinta años[^7]. Lo que más sorprende a los visitantes extranjeros no es la velocidad, sino el silencio —nadie habla por teléfono en voz alta, nadie come, el suelo de los andenes está tan limpio que uno podría sentarse en él.
+En 1996, el metro de Taipéi entró en servicio[^5]. Para una ciudad famosa por sus atascos, fue un punto de inflexión.
 
-El metro y el tranvía ligero de Kaohsiung tomaron otro camino. El tranvía ligero circular de Kaohsiung serpentea por las calles de la ciudad portuaria, operando mayoritariamente en superficie, conectando el río Ai, el distrito artístico Pier-2 y el centro comercial Dream Mall. No busca la velocidad como el metro de Taipéi, sino que funciona más como un paseo urbano[^8].
+Hoy el metro de Taipéi cuenta con 6 líneas principales, 117 estaciones, 131 km de longitud total y transporta a diario más de 2 millones de pasajeros[^6]. En la hora punta de la estación de Taipéi, se ve una eficiencia de flujo humano difícil de creer: decenas de miles de personas transbordando, saliendo, entrando, casi sin rozarse.
+
+La limpieza del metro de Taipéi es legendaria entre los sistemas asiáticos. Está prohibido comer y beber en los vagones (multa de 1 500 a 7 500 NT$), norma que se aplica estrictamente desde el primer día y no se ha relajado en treinta años[^7]. Lo que más sorprende a los visitantes extranjeros no es la velocidad, sino el silencio: nadie habla a gritos por el móvil, nadie come, el suelo del andén está lo bastante limpio para sentarse.
+
+El metro y el tranvía ligero de Kaohsiung siguieron otro camino. El tranvía circular de Kaohsiung recorre las calles de la ciudad portuaria, mayormente en superficie, conectando el río Ai, el distrito artístico de Pier-2 y el centro comercial Dream Mall. No persigue la velocidad como el metro de Taipéi; se parece más a un paseo urbano[^8].
 
 > **✦** «El metro de Taipéi enseñó a los taiwaneses a hacer cola. Antes del metro, los taiwaneses no hacían cola.»
 
-## Catorce millones de motocicletas: los verdaderos vasos sanguíneos de la isla
+## Catorce millones de motocicletas: los verdaderos vasos capilares de la isla
 
-Si el metro es la arteria y el tren de alta velocidad la gran arteria, las motocicletas son los capilares que recorren todo el cuerpo —y hay tantos que resultan asfixiantes.
+![Cruce de Guanqian en Taipéi, decenas de motocicletas aguardan en la línea de detención, un agente de tráfico en el centro, al fondo la cúpula del Museo Nacional de Taiwán](/article-images/lifestyle/scooters-guanqian-road-2007.webp)
 
-En Taiwán hay más de 14 millones de motocicletas registradas, con aproximadamente 678 por cada mil habitantes, una de las densidades de motocicletas más altas del mundo[^9].
+_A las 8:41 de una mañana laborable de mayo de 2007, el pelotón de motocicletas del cruce de Guanqian espera el semáforo en rojo. Al fondo, la cúpula del Museo Nacional de Taiwán. Foto: Jim Epler. [CC BY 2.0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg)._
 
-Cada mañana, en las principales intersecciones de las ciudades taiwanesas se repite la misma escena: en rojo, cientos de motocicletas se alinean densamente ante la línea de parada; cuando el semáforo se pone en verde, todas arrancan simultáneamente, como una revuelta silenciosa. Los extranjeros graban estas imágenes y las suben a YouTube, llamándolas «cascada de motocicletas» (scooter waterfall)[^10].
+Si el metro son las arterias y el tren de alta velocidad la aorta, las motocicletas son los capilares que lo recorren todo —y en una cantidad que asfixia.
 
-La motocicleta no es una elección de transporte de los taiwaneses, sino el resultado del diseño urbano taiwanés. Callejones estrechos, escasas plazas de aparcamiento, redes de autobuses poco densas —allí donde el coche no entra y el autobús no llega, la motocicleta es la única solución. Los vendedores de puestos de mercado nocturno (夜市) las usan para transportar ingredientes, los estudiantes para llegar a primera hora, los repartidores para atravesar toda la ciudad.
+Taiwán tiene registradas más de 14 millones de motocicletas, unas 678 por cada 1 000 habitantes, una de las densidades más altas del mundo[^9].
 
-> **⚠️ Punto de vista controvertido**
-> El «derecho de vía» de las motocicletas es uno de los temas más sensibles de la política de transporte taiwanesa. Históricamente, los motociclistas han sido obligados a usar «carriles exclusivos para motocicletas» y a realizar el «giro a la izquierda en dos fases» (no se puede girar a la izquierda directamente; hay que seguir recto y luego girar), restricciones criticadas como una «ley marcial para motocicletas»[^11]. Los partidarios argumentan que son medidas de seguridad; los opositores señalan que estas normas provienen de una mentalidad regulatoria de los años 1960 y están obsoletas. En 2023, las muertes por accidente de tráfico en Taiwán superaron las 3.000, siendo las motocicletas las más afectadas; reformistas y conservadores utilizan esta cifra para respaldar sus respectivas posturas[^12].
+Cada mañana, en los cruces principales de las ciudades taiwanesas se repite la misma escena: en rojo, cientos de motocicletas se apiñan en la línea de detención; al ponerse en verde, todas arrancan a la vez, como un motín silencioso. Los extranjeros graban la escena, la suben a YouTube y la llaman «cascada de scooters»[^10].
 
-## Gogoro: una revolución eléctrica lanzada por un hongkonés en Taiwán
+La motocicleta no es una opción de transporte para los taiwaneses; es el resultado del diseño urbano. Callejones estrechos, plazas de aparcamiento escasas, red de autobuses insuficiente: donde el coche no entra y el autobús no llega, la motocicleta es la única solución. Los vendedores de los mercados nocturnos la usan para transportar ingredientes, los estudiantes para llegar a clase a las ocho, los repartidores para cruzar la ciudad entera.
 
-En 2015, una motocicleta eléctrica verde apareció en las calles de Taipéi. No necesitaba gasolina ni cargarse —introducías la batería agotada en una estación de intercambio en la acera, sacabas una batería llena seis segundos después y seguías tu camino[^13].
+> **⚠️ Punto de controversia**
+> El «derecho de vía» de las motocicletas es uno de los temas más sensibles de la política de transporte en Taiwán. A los motoristas se les obliga desde hace décadas a circular por el «carril para motocicletas» y a efectuar el «giro a la izquierda en dos tiempos» (no pueden girar directamente a la izquierda; deben cruzar recto y luego girar), restricciones que la crítica denomina «ley marcial para motocicletas»[^11]. Los defensores alegan seguridad; los opositores replican que esas normas nacieron en la mentalidad de control de los años 1960 y están obsoletas. En 2023, las muertes por accidentes de tráfico en Taiwán superaron las 3 000, con mayoría de motocicletas; reformistas y conservadores esgrimen la misma cifra para sostener posturas opuestas[^12].
 
-Era Gogoro, la marca taiwanesa de motocicletas eléctricas. Su fundador, Horace Luke (陸學森), es un diseñador nacido en Hong Kong y criado en Estados Unidos, que participó en el desarrollo de la primera Xbox en Microsoft y fue director de innovación en HTC. En 2011 llegó a Taiwán y decidió abordar un problema que nadie en el mundo había resuelto: cómo hacer que la motocicleta eléctrica fuera tan conveniente como repostar gasolina[^14].
+## Gogoro: la revolución eléctrica que un hongkonés lanzó en Taiwán
 
-Su respuesta fue una red de intercambio de baterías —no te venden la batería, te venden el derecho a intercambiarla. Hasta 2025, Gogoro ha desplegado más de 2.500 estaciones GoStation en Taiwán, una densidad superior a la de las gasolineras en muchas ciudades[^15]. En 2022, Gogoro salió a bolsa en el Nasdaq estadounidense, convirtiéndose en la primera startup unicornio taiwanesa en cotizar en Estados Unidos[^16].
+En 2015, una motocicleta eléctrica verde apareció en las calles de Taipéi. No usaba gasolina, no necesitaba enchufarse: metías la batería agotada en una estación de cambio al borde de la calle, seis segundos después sacabas una cargada y te ibas[^13].
 
-Pero los desafíos de Gogoro también son reales: pérdidas continuadas, alto coste de las baterías, resistencia de los talleres de motocicletas tradicionales, reticencia de los consumidores al modelo de cuota mensual. La cuota de mercado de las motocicletas eléctricas en Taiwán ronda el 10 %, y queda un largo camino para sustituir a las de combustión[^17].
+Era Gogoro, la marca taiwanesa de motocicletas eléctricas. Su fundador, Horace Luke (陸學森), nacido en Hong Kong, criado en EE. UU., diseñador que participó en la primera Xbox en Microsoft y fue director de innovación en HTC. En 2011 llegó a Taiwán decidido a resolver el problema que nadie en el mundo había resuelto: cómo hacer que la motocicleta eléctrica sea tan cómoda como repostar gasolina[^14].
+
+Su respuesta fue la red de cambio de baterías: no te vende la batería, te vende el derecho a cambiarla. A 2025, Gogoro ha desplegado en Taiwán más de 2 500 GoStations, una densidad superior a la de muchas redes de gasolineras urbanas[^15]. En 2022, Gogoro salió a bolsa en el Nasdaq neoyorquino, convirtiéndose en el primer unicornio taiwanés en cotizar en EE. UU.[^16].
+
+![Estación de cambio Gogoro GoStation en un aparcamiento, armarios blancos con ranuras verdes para baterías, pantalla táctil central](/article-images/lifestyle/gogoro-gostation-2020.webp)
+
+_Abril de 2020, una GoStation en el aparcamiento de la estación de bombeo de Minsheng. El motorista introduce la batería agotada en una ranura libre y extrae una cargada. Foto: 玄史生. [CC0 vía Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg).\_
+
+Pero los retos de Gogoro son reales: pérdidas continuadas, coste elevado de las baterías, resistencia de los talleres tradicionales, reticencia de los consumidores al modelo de suscripción mensual. La cuota de mercado de la motocicleta eléctrica en Taiwán ronda el 10 %; queda mucho para sustituir a la de gasolina[^17].
 
 > **💡 ¿Sabías que...?**
-> El diseño de las estaciones de intercambio de Gogoro se hizo deliberadamente para parecerse a una máquina expendedora y no a una gasolinera —porque su público objetivo eran los jóvenes y las motociclistas, no la clientela tradicional de los talleres de motocicletas. Esta filosofía de diseño proviene de la experiencia de Luke en electrónica de consumo en Microsoft y HTC.
+> Las GoStations están diseñadas a propósito como máquinas expendedoras, no como gasolineras, porque su público objetivo son jóvenes y motoristas mujeres, no la clientela de los talleres tradicionales. Esa filosofía de diseño viene de la experiencia de Luke en electrónica de consumo en Microsoft y HTC.
 
-## YouBike: la respuesta naranja para el último tramo
+## YouBike: la respuesta naranja al último kilómetro
 
-En 2012 apareció en las calles de Taipéi una fila de bicicletas naranjas. Era YouBike (微笑單車), la versión taiwanesa del sistema de bicicletas públicas[^18].
+En 2012, hileras de bicicletas naranjas aparecieron en las calles de Taipéi. Eran las YouBike (微笑單車), la versión taiwanesa de la bicicleta pública[^18].
 
-A principios de 2026, solo en la ciudad de Taipéi hay 1.745 estaciones YouBike[^19]. Se toma una bicicleta con la tarjeta EasyCard o el móvil, se pedalea hasta una estación cercana al destino y se devuelve. Los primeros 30 minutos cuestan 5 dólares taiwaneses, prácticamente gratis.
+A principios de 2026, solo la ciudad de Taipéi cuenta con 1 745 estaciones YouBike[^19]. Sacas la bici con tu EasyCard o el móvil, la devuelves en la estación más cercana a tu destino. Los primeros 30 minutos cuestan 5 NT$, prácticamente gratis.
 
-YouBike resuelve el problema del «último tramo» del transporte público. Los 800 metros desde la estación de metro hasta casa, las tres callejones desde la parada de autobús hasta la oficina —distancias que el transporte público no cubre, demasiado largas para ir a pie, demasiado cortas para un taxi. YouBike encaja exactamente en ese hueco.
+YouBike resolvió el problema del «último kilómetro» del transporte público. Los 800 metros entre la estación de metro y tu casa, los tres callejones entre la parada de autobús y la oficina: distancias que el transporte masivo no cubre, caminar es lejos, taxi es un lujo. YouBike encaja justo en ese intersticio.
 
-La introducción de YouBike 2.0 eliminó la necesidad de conectar las estaciones a cableado subterráneo, permitiendo ubicarlas con mayor flexibilidad. El resultado fue una explosión en el número de estaciones: prácticamente en cada salida de metro hay una fila de bicicletas naranjas esperando.
+El lanzamiento de YouBike 2.0 eliminó la necesidad de cableado subterráneo en las estaciones, permitiendo instalarlas en casi cualquier sitio. Resultado: explosión de estaciones, casi en cada salida de metro hay una hilera de bicicletas naranjas esperándote.
 
-## EasyCard: una tarjeta que unificó toda la isla
+## EasyCard: una tarjeta que unificó la isla entera
 
-La EasyCard (悠遊卡), lanzada en 2002, es probablemente el producto más exitoso de la digitalización del transporte taiwanés[^20].
+La EasyCard (悠遊卡), lanzada en 2002, es probablemente el producto más exitoso de la digitalización del transporte en Taiwán[^20].
 
-Una tarjeta fina y ligera que sirve para tomar el metro, el autobús, el tren de alta velocidad, el ferry, alquilar un YouBike, comprar un café en la tienda de conveniencia o pagar el aparcamiento. Más del 98 % de los taiwaneses posee al menos una EasyCard. No es solo una tarjeta de transporte; es casi una segunda identidad.
+Una tarjeta fina que sirve para metro, autobús, tren de alta velocidad, ferry, alquiler de YouBike, comprar café en la tienda de conveniencia, pagar el aparcamiento. Más del 98 % de los taiwaneses tiene al menos una EasyCard. No es solo una tarjeta de transporte; es casi un segundo documento de identidad.
 
-El éxito de la EasyCard se basó en una lógica simple: en lugar de exigir que cada sistema desarrolle su propio método de pago, una sola tarjeta conecta todos los sistemas. Suena obvio, pero antes de la EasyCard, el metro de Taipéi usaba fichas, el autobús funcionaba con monedas y el tren de alta velocidad usaba billetes de papel —cada cambio de medio de transporte requería volver a pagar.
+El éxito de EasyCard se basa en una lógica simple: en vez de exigir que cada sistema haga su propio pago, una sola tarjeta los enlaza a todos. Suena obvio, pero antes de EasyCard el metro usaba fichas, el autobús monedas, el tren de alta velocidad billetes de papel: cada cambio de medio exigía volver a sacar la cartera.
 
-La iPASS (一卡通) del sur de Taiwán desempeña un papel similar, y ambas tarjetas ya son interoperables. Los pagos móviles (Apple Pay, Google Pay, LINE Pay) también se han integrado progresivamente, haciendo que «salir de casa sin cartera» sea realmente posible en Taiwán.
+La iPASS (一卡通) del sur cumple un papel similar; ambas ya son interoperables. El pago móvil (Apple Pay, Google Pay, LINE Pay) se integra progresivamente, haciendo que «salir sin cartera» sea una realidad en Taiwán.
 
-## Cómo se mueven los taiwaneses: un rompecabezas
+## Cómo se mueven los taiwaneses: un mosaico
 
-La ruta de desplazamiento de un oficinista que vive en Taipéi podría ser así:
+El trayecto diario de un oficinista que vive en Taipéi puede ser así:
 
-Tomar un YouBike en la puerta de casa → pedalear 5 minutos hasta la estación de metro → tomar el metro 20 minutos hasta el centro → caminar 3 minutos hasta la oficina. Todo pagado con la misma EasyCard.
+Puerta de casa → YouBike 5 min → estación de metro → 20 min en metro al centro → 3 min a pie a la oficina. Todo con la misma EasyCard.
 
-La ruta de un comercial que vive en Taichung para un viaje de negocios podría ser así:
+El viaje de un comercial que vive en Taichung puede ser así:
 
-Ir en motocicleta a la estación de tren de alta velocidad → tomar el tren 47 minutos hasta Taipéi → hacer transbordo al metro → por la tarde, tras la reunión, tomar el tren de vuelta a Taichung → ir en motocicleta a casa. Ida y vuelta en el mismo día.
+Motocicleta a la estación de tren de alta velocidad → 47 min en tren a Taipéi → transbordo a metro → reunión por la tarde → tren de vuelta a Taichung → motocicleta a casa. Ida y vuelta en el mismo día.
 
-Este «desplazamiento tipo rompecabezas» es la característica distintiva del sistema de transporte taiwanés —ningún medio puede cubrir todos los desplazamientos por sí solo, pero todos juntos cubren cada rincón de la isla.
+Este «viaje en mosaico» es la marca del sistema de transporte taiwanés: ninguna herramienta por sí sola cubre todos los desplazamientos, pero todas juntas cubren cada rincón de la isla.
 
-No es perfecto, pero funciona. A veces está abarrotado, a veces es lento, a veces es peligroso (la tasa de mortalidad por accidente de tráfico en Taiwán es alta entre los países desarrollados). Pero este sistema permite que veintitrés millones de personas en una isla de 394 km de largo se encuentren mutuamente cada día.
+Imperfecto, pero funciona. A veces abarrotado, a veces lento, a veces peligroso (la tasa de mortalidad vial de Taiwán es alta entre los países desarrollados). Pero este sistema permite que 23 millones de personas se encuentren cada día en una isla de 394 km de largo.
 
-Aquella decisión abrupta de 1946 de cambiar los coches de lado de la noche a la mañana, setenta años después, dio lugar al tren de alta velocidad, el metro, YouBike, Gogoro y la EasyCard. Las herramientas cambiaron por completo, pero ese espíritu de «da igual, primero arranquemos» no ha cambiado desde el primer día.
+Aquella decisión brutal de 1946, que de la noche a la mañana cambió el lado de la circulación, setenta años después parió el tren de alta velocidad, el metro, YouBike, Gogoro, EasyCard. Las herramientas cambiaron todas, pero ese espíritu de «da igual, primero nos subimos y ya veremos» no ha cambiado desde el primer día.
 
-## El Aeropuerto de Taoyuan y el Puerto de Kaohsiung: las dos puertas de la isla
-
-La red terrestre conecta el interior de Taiwán, pero la relación de esta isla con el mundo se realiza a través de dos puertas: el Aeropuerto Internacional de Taoyuan y el Puerto de Kaohsiung.
-
-El Aeropuerto de Taoyuan es el mayor aeropuerto internacional de Taiwán. En 2024, su volumen de pasajeros fue de aproximadamente 44 millones, ocupando el puesto 35 en el ranking mundial de aeropuertos[^24]. La fase principal de la primera etapa de la Terminal 3 se completó a finales de 2025 y ha entrado en fase de pruebas, con una puesta en marcha prevista para la segunda mitad de 2026; una vez finalizada por completo, la capacidad del aeropuerto aumentará de 45 millones a 82 millones de pasajeros anuales, devolviendo a Taiwán al escenario competitivo como centro logístico de Asia[^25]. En la ciudad de Taipéi, el Aeropuerto de Songshan se encarga de las rutas nacionales y las conexiones con China continental, mientras que en el sur se encuentra el Aeropuerto de Kaohsiung (Xiaogang); estos tres aeropuertos, junto con varios aeropuertos en islas periféricas, cubren todas las necesidades de vuelos internacionales de Taiwán.
-
-La historia del transporte marítimo es aún más dramática. Entre la década de 1980 y los años 2000, el Puerto de Kaohsiung fue el tercer puerto de contenedores más grande del mundo, solo superado por Hong Kong y Singapur, siendo un pilar del transporte marítimo en Asia[^26]. Sin embargo, tras el año 2000, la rápida ascensión de los puertos de China continental hizo que el Puerto de Kaohsiung fuera superado sucesivamente por Shanghái, Ningbo, Shenzhen, Guangzhou y Qingdao. En 2024, el ranking mundial del Puerto de Kaohsiung cayó al puesto 18, con un volumen de movimiento de contenedores de aproximadamente 9,43 millones de TEU[^27]. Este cambio en la clasificación refleja algo más que el propio puerto: es un efecto secundario de la transición de la estructura económica de Taiwán de ser la «fábrica del mundo» a convertirse en un «centro de la cadena de suministro de semiconductores». Por su parte, el Puerto de Keelung se ha transformado siguiendo la ruta de puerto base para cruceros, recibiendo más de 100 cruceros internacionales en 2024, consolidándose como uno de los nuevos nodos de cruceros en Asia[^28].
-
-> **⚠️ Observación estructural**
-> Existe un desequilibrio en el transporte exterior de Taiwán: en el transporte aéreo, un solo aeropuerto (Taoyuan) absorbe el 80% del volumen internacional; en el marítimo, un solo puerto (Kaohsiung) absorbe el 60% de los contenedores. Este diseño de «puerta única» hace que el destino de la Ciudad Aeroportuaria de Taoyuan y de la zona portuaria de Kaohsiung esté directamente ligado a los cambios industriales de Taiwán. Cuando TSMC decidió establecer una fábrica en Arizona, el flujo de pasajeros de negocios en el Aeropuerto de Taoyuan también disminuyó. La infraestructura ha superado su papel de servicio económico: se está redefiniendo junto con la propia economía.
-
-```tw-map
-Replay 2026-08-06: Los vuelos y barcos alrededor de Taiwán siguen sus rutas reales, los trenes de toda la isla siguen sus horarios
-Vuelos y barcos: alrededor de Taiwán | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
-Red ferroviaria de Taiwán: TRA, HSR, Metro | rail | 120.9,23.8,7 | 2026-08-06 8
-Fuente: Mini Taiwan Pulse (Migu); Horarios TDX del Ministerio de Transporte, señales AIS de barcos, FlightRadar24
+```tw-timeline
+En ochenta años, Taiwán ha decidido una y otra vez cómo moverse
+1946 | Cambio nocturno a circulación por la derecha | 8 de junio, toda la isla pasa de izquierda a derecha[^1]
+1996 | Apertura del metro de Taipéi | Línea Muzha comienza a operar el 28 de marzo[^5]
+2002 | EasyCard en marcha | Una tarjeta une metro, autobús y luego tiendas de conveniencia[^20]
+2006 | Apertura del túnel de Xueshan | Taipéi-Yilan de ~2 h a 40 min[^22]
+2007 | Apertura del tren de alta velocidad | Taipéi-Kaohsiung comprimido a ~90 min[^2]
+2012 | YouBike inunda las calles | Cubre el último kilómetro de la estación a casa[^18]
+2015 | GoStations de Gogoro | Seis segundos para cambiar batería, sustituye repostar[^13]
+2020 | Mejora de la Suhua totalmente abierta | Su'ao-Chongde de 2,5 h a 1 h[^23]
+Fuente: Notas a pie de página de cada sección
 ```
 
-**Lecturas adicionales**:
+## Aeropuerto de Taoyuan y puerto de Kaohsiung: las dos puertas de la isla
 
-- [El sistema de autobuses de Taiwán](/es/lifestyle/taiwan-bus-system) — Cómo se mueven las «personas sin volante» en la isla de las motocicletas, y la historia de cómo este sistema está colapsando primero en las zonas rurales.
-- [La cultura de las tiendas de conveniencia en Taiwán](/es/lifestyle/convenience-store-culture) — Otra infraestructura que, al igual que el sistema de transporte, no deja de funcionar las 24 horas.
-- [La cultura de las motocicletas en Taiwán](/es/lifestyle/taiwan-scooter-culture) — El diseño urbano, la política de clases y la guerra por el derecho de paso detrás de los 14 millones de motocicletas.
-- [Desarrollo de la cadena de suministro de vehículos eléctricos en Taiwán](/es/technology/taiwan-electric-vehicle-industry-chain) — Más allá de Gogoro, el papel de Taiwán en la cadena de suministro global de vehículos eléctricos.
-- [Características geográficas y formación de la isla de Taiwán](/es/geography/geography-and-geology) — La Cordillera Central y las raíces geológicas de la división entre el este y el oeste.
+La red terrestre cose la isla por dentro, pero su relación con el mundo pasa por dos puertas: el Aeropuerto Internacional de Taoyuan y el puerto de Kaohsiung.
+
+Taoyuan es el mayor aeropuerto internacional de Taiwán. En 2024 movió unos 44 millones de pasajeros, puesto 35 mundial[^24]. La primera fase de la tercera terminal terminó su obra principal a finales de 2025 y entra en fase de pruebas; se prevé su apertura en la segunda mitad de 2026. Una vez completada, la capacidad del aeropuerto pasará de 45 a 82 millones de pasajeros/año, devolviendo a Taiwán a la competición como nudo asiático[^25]. En Taipéi, el aeropuerto de Songshan cubre vuelos domésticos y rutas a ambos lados del estrecho; al sur, el aeropuerto de Kaohsiung (Xiaogang); junto con varios aeropuertos de islas menores, cubren todas las necesidades de vuelo exterior.
+
+La historia marítima es más dramática. De los años 1980 a los 2000, el puerto de Kaohsiung fue el tercer puerto de contenedores del mundo, solo por detrás de Hong Kong y Singapur, pilar del transporte marítimo asiático[^26]. Pero a partir de 2000, el auge de los puertos chinos lo fue adelantando: Shanghái, Ningbo, Shenzhen, Guangzhou, Qingdao lo superaron uno a uno. En 2024, Kaohsiung cayó al puesto 18 mundial, con un tráfico de unos 9,43 millones de TEU[^27]. Este descenso refleja algo más que el puerto: es el efecto colateral de la transformación de la estructura económica taiwanesa, de «fábrica del mundo» a «centro de la cadena de suministro de semiconductores». El puerto de Keelung, por su parte, viró hacia puerto base de cruceros; en 2024 recibió más de 100 escalas de cruceros internacionales, convirtiéndose en uno de los nudos emergentes de cruceros en Asia[^28].
+
+> **⚠️ Observación estructural**
+> Desequilibrio del transporte exterior de Taiwán: la aviación concentra el 80 % del tráfico internacional en el único aeropuerto de Taoyuan; el marítimo, el 60 % de los contenedores en el único puerto de Kaohsiung. Este diseño de «puerta única» ata el destino de la Aerotrópolis de Taoyuan y de la zona portuaria de Kaohsiung directamente a los cambios de la industria taiwanesa. Cuando TSMC decide construir en Arizona, el tráfico de negocios de Taoyuan también baja. La infraestructura rebasa su papel de servicio a la economía: se redefine junto con ella.
+
+```tw-map
+Reproducción 6 ago 2026: vuelos y buques alrededor de Taiwán según trayectorias reales, todos los trenes de la isla según horario
+Vuelos y buques: entorno de Taiwán | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Red ferroviaria completa: TRA, HSR, metro | rail | 120.9,23.8,7 | 2026-08-06 8
+Fuente: Mini Taiwan Pulse (Migu); horarios TDX del Ministerio de Transporte, señales AIS de buques, trayectorias FlightRadar24
+```
+
+**Lecturas complementarias**:
+
+- [El sistema de autobuses de Taiwán](/es/lifestyle/taiwan-bus-system) — Cómo se mueven «los que no tienen volante» en la isla de las motocicletas, y por qué este sistema se está hundiendo primero en las zonas remotas
+- [Cultura de las tiendas de conveniencia de Taiwán](/es/lifestyle/convenience-store-culture) — La otra infraestructura que, como el transporte, funciona 24/7 sin parar
+- [Cultura de la motocicleta en Taiwán](/es/lifestyle/taiwan-scooter-culture) — Diseño urbano, política de clase y guerra por el derecho de vía detrás de 14 millones de motocicletas
+- [Desarrollo de la cadena de suministro del vehículo eléctrico en Taiwán](/es/technology/taiwan-electric-vehicle-industry-chain) — Más allá de Gogoro, el papel de Taiwán en la cadena global del vehículo eléctrico
+- [Geografía insular de Taiwán: características y formación](/es/geography/geography-and-geology) — El origen tectónico de la Cordillera Central y la división este-oeste
 
 ## Datos abiertos
 
-Los siguientes conjuntos de datos abiertos del gobierno permiten verificar —o refutar— los argumentos de este artículo. Los enlaces apuntan a páginas permanentes en [data.gov.tw](https://data.gov.tw/); los lectores que trabajen con IA pueden además consultar el mismo material a través de [Twinkle Hub](https://hub.twinkleai.tw/), la pasarela MCP taiwanesa de datos abiertos.
+Los siguientes conjuntos de datos gubernamentales abiertos te permiten verificar —o refutar— los argumentos de este artículo. Los enlaces apuntan a las páginas persistentes de [data.gov.tw](https://data.gov.tw/); los lectores que trabajen con IA también pueden consultar los mismos conjuntos a través de la puerta de enlace MCP de datos abiertos de Taiwán, [Twinkle Hub](https://hub.twinkleai.tw/).
 
-- [Estadísticas de registro de vehículos a motor](https://data.gov.tw/dataset/14208) (Dirección de Carreteras del Ministerio de Transporte, actualización mensual) — Los 14 millones de motocicletas y 678 motos por cada 1000 habitantes citados en este artículo: las cifras mensuales de registro están aquí, y permiten dibujar por uno mismo la curva que sigue subiendo
-- [Estadísticas anuales de víctimas en accidentes de tráfico de tipo A1 y A2 en Taoyuan (años 91-114)](https://data.gov.tw/dataset/25932) (Policía Municipal de Taoyuan, actualización anual) — Los "más de 3000 fallecidos en accidentes de tráfico en 2023" del artículo son la cifra nacional; esta es la serie de 24 años de víctimas en una sola ciudad bajo administración municipal directa, la misma curva con resolución local
+- [Estadísticas de vehículos de motor registrados](https://data.gov.tw/dataset/14208) (Dirección de Carreteras del Ministerio de Transporte, actualización mensual) — Aquí están los registros mensuales que sustentan los 14 millones de motocicletas y la densidad de 678 por mil habitantes citados en el texto; puedes reconstruir tú mismo la curva que sigue subiendo
+- [Estadísticas anuales de accidentes de tráfico en carreteras A1 y A2 de Taoyuan — heridos y fallecidos](https://data.gov.tw/dataset/25932) (Policía de Taoyuan, actualización anual) — La cifra «más de 3 000 muertos en 2023» es el total nacional; esta serie de 24 años de un solo municipio especial ofrece la resolución local de la misma curva
+
+## Créditos de imágenes
+
+Las 5 imágenes CC / dominio público de este artículo están en caché en `public/article-images/lifestyle/`, sin enlace en caliente a los servidores originales:
+
+- [Tren 700T del tren de alta velocidad de Taiwán, tramo de Bagua (imagen de portada)](https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg) — Foto: Rsa, 2013-09-07, CC BY-SA 3.0, Wikimedia Commons
+- [Boca del túnel de Xueshan](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg) — Foto: pacificmorningpost, 2008-06-25, CC BY 2.0, Wikimedia Commons (publicado originalmente en Flickr)
+- [Andén de la línea roja del metro de la estación de Taipéi](https://commons.wikimedia.org/wiki/File:Platform_1_%26_2,_MRT_Taipei_Main_Station_20260207.jpg) — Foto: Bigmorr, 2026-02-07, CC BY-SA 4.0, Wikimedia Commons
+- [Pelotón de motocicletas en rojo en el cruce de Guanqian](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg) — Foto: Jim Epler, 2007-05-15, CC BY 2.0, Wikimedia Commons (publicado originalmente en Flickr)
+- [Estación de cambio Gogoro GoStation](<https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg>) — Foto: 玄史生, 2020-04-03, CC0, Wikimedia Commons (publicado originalmente en Flickr)
 
 ## Referencias
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — El 8 de junio de 1946, Taiwán cambió de conducción por la izquierda a la derecha, en cumplimiento de la normativa unificada del gobierno nacionalista.
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — El 8 de junio de 1946 Taiwán cambió de circulación por la izquierda a circulación por la derecha, alineándose con la norma del Gobierno nacionalista
 
-[^2]: [台灣高鐵 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Proceso de decisión del cambio del sistema TGV europeo al Shinkansen japonés en el año 2000.
+[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Proceso de decisión de 2000 que cambió del sistema TGV europeo al Shinkansen japonés
 
-[^3]: [經濟日報：高鐵運量爆表 超越疫前高峰](https://money.udn.com/money/story/8888/7723056) — 78,25 millones de viajes en 2024, con una media diaria de 214.000 pasajeros.
+[^3]: [Economic Daily News: El volumen del tren de alta velocidad estalla, supera el pico previo a la pandemia](https://money.udn.com/money/story/8888/7723056) — 2024: 78,25 millones de pasajeros anuales, media diaria de 214 000
 
-[^4]: [台灣高鐵官方網站：企業資訊](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Pasajeros acumulados cercanos a los 1.000 millones (hasta principios de 2026).
+[^4]: [Web oficial de Taiwan High Speed Rail: Información corporativa](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Acumulado de pasajeros cercano a 1 000 millones (a principios de 2026)
 
-[^5]: [臺北捷運 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — La línea Muzha se inauguró el 28 de marzo de 1996.
+[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — La línea Muzha comenzó a operar el 28 de marzo de 1996
 
-[^6]: [臺北大眾捷運公司官方網站](https://www.metro.taipei/) — 117 estaciones, 131,1 km, más de 2 millones de pasajeros diarios.
+[^6]: [Web oficial de Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 estaciones, 131,1 km, media diaria superior a 2 millones de pasajeros
 
-[^7]: La prohibición de comer y beber en el metro de Taipéi se aplica desde su inauguración en 1996, con multas de 1.500 a 7.500 dólares taiwaneses. Es un consenso social de largo plazo.
+[^7]: La prohibición de comer y beber en el metro de Taipéi se aplica desde su apertura en 1996; los infractores se enfrentan a multas de 1 500 a 7 500 NT$. Consenso social sostenido en Taiwán durante décadas
 
-[^8]: [高雄輕軌 — 維基百科](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Ruta del tranvía ligero circular y datos operativos.
+[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Descripción general de la ruta y operación del tranvía circular
 
-[^9]: Aproximadamente 14 millones de motocicletas registradas en Taiwán, unas 678 por cada mil habitantes. Fuente: estadísticas de la Dirección General de Carreteras del Ministerio de Transportes.
+[^9]: Registros de motocicletas en Taiwán: ~14 millones, ~678 por cada 1 000 hab. Fuente: Estadísticas de la Dirección de Carreteras del Ministerio de Transporte
 
-[^10]: «Cascada de motocicletas» (scooter waterfall) es un término común entre turistas extranjeros y en redes sociales para describir las concentraciones de motocicletas en las intersecciones taiwanesas; los vídeos circulan ampliamente en YouTube.
+[^10]: «Cascada de scooters» (scooter waterfall) es la denominación común en YouTube y redes sociales por parte de visitantes extranjeros para describir los pelotones de motocicletas en los cruces taiwaneses; abundan los vídeos al respecto
 
-[^11]: [法律白話文：機車路權專題——打破機車戒嚴？](https://opinion.udn.com/opinion/story/10043/6442871) — Análisis del contexto histórico y el debate sobre la reforma de los derechos de vía de las motocicletas en Taiwán.
+[^11]: [Legalese en lenguaje llano: Especial sobre el derecho de vía de las motocicletas — ¿Romper la ley marcial para motocicletas?](https://opinion.udn.com/opinion/story/10043/6442871) — Análisis del contexto histórico y el debate reformista sobre las restricciones a las motocicletas en Taiwán
 
-[^12]: En 2023, las muertes por accidente de tráfico en Taiwán superaron las 3.000, una cifra alta entre los países desarrollados. Los accidentes de motocicleta representan la mayoría. Las cifras exactas deben consultarse en el portal de información de seguridad vial del Ministerio de Transportes.
+[^12]: En 2023, las muertes por accidentes de tráfico en Taiwán rondaron las 3 000, nivel alto entre países desarrollados; las motocicletas representan la mayoría. Las cifras exactas deben consultarse en la web de seguridad vial del Ministerio de Transporte
 
-[^13]: [Gogoro 官方網站](https://www.gogoro.com/) — Descripción del sistema de intercambio de baterías e información sobre el despliegue de GoStation.
+[^13]: [Web oficial de Gogoro](https://www.gogoro.com/) — Explicación del sistema de cambio de baterías e información sobre el despliegue de GoStations
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Trayectoria de Luke: Nike → Microsoft Xbox → Director de Innovación en HTC → Fundación de Gogoro en 2011.
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Trayectoria de Luke: Nike → Microsoft Xbox → Director de innovación HTC → Fundador de Gogoro en 2011
 
-[^15]: Número de estaciones GoStation de Gogoro superior a 2.500 en 2025. Fuente: datos oficiales de Gogoro.
+[^15]: Número de GoStations de Gogoro a 2025: más de 2 500. Fuente: Datos oficiales de Gogoro
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Salió a bolsa en el Nasdaq de EE. UU. en abril de 2022, como primera startup unicornio taiwanesa en cotizar en Estados Unidos.
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Abril de 2022: salida a bolsa en el Nasdaq neoyorquino, primer unicornio taiwanés en cotizar en EE. UU.
 
-[^17]: La cuota de mercado de las motocicletas eléctricas en Taiwán ronda el 10 % (estimación de 2024); las pérdidas continuadas de Gogoro constan en sus informes financieros públicos.
+[^17]: Cuota de mercado de la motocicleta eléctrica en Taiwán ~10 % (estimación 2024); las pérdidas continuadas de Gogoro constan en sus informes financieros públicos
 
-[^18]: [YouBike 微笑單車官方網站](https://www.youbike.com.tw/) — Presentación del sistema e información de estaciones.
+[^18]: [Web oficial de YouBike](https://www.youbike.com.tw/) — Presentación del sistema e información de estaciones: ver contenido del enlace original
 
-[^19]: [YouBike 營運成果](https://www.youbike.com.tw/region/taipei/operation/) — Número de estaciones en Taipéi: aproximadamente 1.745 en marzo de 2026.
+[^19]: [Resultados de operación de YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Estaciones en la ciudad de Taipéi a marzo de 2026: ~1 745
 
-[^20]: [悠遊卡 — 維基百科](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lanzada en 2002, integra pagos de metro, autobús, tiendas de conveniencia y otros servicios.
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Lanzada en 2002, integra metro, autobús, tiendas de conveniencia y otros pagos
 
-[^21]: [台灣 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Datos geográficos básicos: longitud de la Cordillera Central ~273 km, superficie 36.193 km², anchura este-oeste ~144 km.
+[^21]: [Taiwán — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Datos geográficos básicos: Cordillera Central ~273 km, superficie 36 193 km², ancho este-oeste ~144 km
 
-[^22]: [雪山隧道 — 維基百科](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km de longitud, inaugurado en 2006, obra central de la autopista nacional n.º 5 (Chiang Wei-shui), redujo el trayecto Taipéi-Yilan de ~2 horas a 40 minutos.
+[^22]: [Túnel de Xueshan — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km, abierto en 2006, obra central de la Autopista Nacional n.º 5 (Chiang Wei-shui); redujo Taipéi-Yilan de ~2 h a 40 min
 
-[^23]: [蘇花改 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Completado en 2020, redujo el trayecto Su'ao-Chongde de 2,5 horas a 1 hora, con controversias ambientales asociadas.
+[^23]: [Mejora de la Suhua — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Apertura total en 2020; Su'ao-Chongde de 2,5 h a 1 h; incluye controversia medioambiental de la obra
 
-[^24]: [桃園國際機場 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Aproximadamente 44 millones de pasajeros en 2024, el mayor aeropuerto internacional de Taiwán.
+[^24]: [Aeropuerto Internacional de Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024: ~44 millones de pasajeros, mayor aeropuerto internacional de Taiwán
 
-[^25]: [桃園國際機場第三航廈 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Incluye el progreso de la obra y la planificación de aumentar la capacidad del aeropuerto a 82 millones de pasajeros anuales una vez completada.
+[^25]: [Tercera terminal del Aeropuerto Internacional de Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Progreso de la obra y plan de elevación de capacidad a 82 millones de pasajeros/año tras finalización completa
 
-[^26]: [高雄港 — 維基百科](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Incluye la narrativa histórica de su posición como tercer mayor puerto de contenedores del mundo entre las décadas de 1980 y 2000.
+[^26]: [Puerto de Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Incluye relato histórico de su posición como tercer puerto de contenedores mundial en 1980-2000
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Ranking mundial de puertos de contenedores; Kaohsiung ocupó el puesto 18 en 2024, con un volumen anual de aproximadamente 9,43 millones de TEU (el ranking anual exacto está sujeto a la publicación oficial).
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Ranking mundial de puertos de contenedores; 2024: Kaohsiung puesto 18, ~9,43 millones TEU (la cifra oficial anual prevalece)
 
-[^28]: [基隆港 — 維基百科](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Incluye la estrategia de reconversión como puerto base de cruceros y el registro de escalas de cruceros internacionales en 2024.
+[^28]: [Puerto de Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Incluye estrategia de puerto base de cruceros y récord de escalas internacionales en 2024
