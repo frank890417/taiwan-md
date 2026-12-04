@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T09:30:35+08:00",
-    "zhCommitHead": "0e37f1deb6",
+    "lastUpdated": "2026-12-04T09:47:54+08:00",
+    "zhCommitHead": "13b12bbeb7",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -68,32 +68,32 @@
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1188,
-        "stale": 7,
+        "fresh": 1190,
+        "stale": 6,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1194,
-        "stale": 4,
+        "fresh": 1195,
+        "stale": 3,
         "metadata_stale": 2,
         "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1200,
-        "fresh": 1178,
+        "fresh": 1179,
         "stale": 17,
         "metadata_stale": 4,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1190,
-        "stale": 9,
+        "fresh": 1191,
+        "stale": 8,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -9532,18 +9532,18 @@
         "id": {
           "path": "id/Economy/taiwan-smes-and-hidden-champions.md",
           "translatedFrom": "Economy/台灣中小企業與隱形冠軍.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:9e85b1332b7523ce",
-          "sourceBodyHash": "sha256:aa9670656fd12067",
-          "translatedAt": "2026-08-04T14:12:35+08:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:07b49e94d8bb00c4",
+          "sourceBodyHash": "sha256:6a5cae772372b549",
+          "translatedAt": "2026-12-03T20:05:17+08:00",
           "translationLastCommit": "7c7010f9",
           "translationLastModified": "2026-08-04T15:52:41+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 12081,
+          "footnoteDefs": 9,
+          "bytes": 12563,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Economy/taiwan-smes-and-hidden-champions.md",
@@ -41766,8 +41766,8 @@
           "sourceContentHash": "sha256:c319037b014f6d92",
           "sourceBodyHash": "sha256:e70331ca189709d8",
           "translatedAt": "2026-12-03T23:24:19.308020+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "13b12bbe",
+          "translationLastModified": "2026-12-04T09:30:36+08:00",
           "inferred": false,
           "footnoteDefs": 100,
           "bytes": 149716,
@@ -53414,7 +53414,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Lifestyle/formosa-fun-coast.md",
+          "translatedFrom": "Lifestyle/八仙海岸.md",
+          "sourceCommitSha": "2f70fdfc99",
+          "sourceContentHash": "sha256:cfb51b6fe4e19819",
+          "sourceBodyHash": "sha256:2b13237e3bf933e6",
+          "translatedAt": "2026-12-04T09:42:13+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 19024,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/formosa-fun-coast.md",
@@ -56440,20 +56453,18 @@
         "pt": {
           "path": "pt/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "21cf7bc167",
-          "sourceContentHash": "sha256:2c219e346ff9d935",
-          "sourceBodyHash": "sha256:be88d712b2f83b31",
-          "translatedAt": "2026-12-02T12:03:09.712698+00:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-03T20:05:18+08:00",
           "translationLastCommit": "dd6b58b2",
           "translationLastModified": "2026-12-02T20:53:54+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 26276,
+          "bytes": 29996,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+59 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Lifestyle/transportation-system.md",
@@ -56476,20 +56487,18 @@
         "ar": {
           "path": "ar/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "21cf7bc167",
-          "sourceContentHash": "sha256:2c219e346ff9d935",
-          "sourceBodyHash": "sha256:be88d712b2f83b31",
-          "translatedAt": "2026-12-02T11:14:36.705206+00:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-03T20:05:21+08:00",
           "translationLastCommit": "3f5fe815",
           "translationLastModified": "2026-12-02T19:20:31+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 38575,
+          "bytes": 44367,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+59 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Lifestyle/transportation-system.md",
@@ -58682,7 +58691,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Lifestyle/taipei-childrens-amusement-park.md",
+          "translatedFrom": "Lifestyle/臺北市立兒童新樂園.md",
+          "sourceCommitSha": "c3086aefef",
+          "sourceContentHash": "sha256:07abb9b1ef36b3ed",
+          "sourceBodyHash": "sha256:915caa7c80782e1e",
+          "translatedAt": "2026-12-04T09:42:14+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 11,
+          "bytes": 40641,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/taipei-childrens-amusement-park.md",
