@@ -64,6 +64,9 @@ function rgb(L, a, b, o) {
 }
 
 // ── 雜訊：值雜訊，五次曲線內插（法線用得到一階導數，要連續） ──
+// 磚的格位偏移（12/04 16:2x 加）：單片場景都在 (0,0)，給 sc.seed 讓每片的斑駁、積釉、針孔落在不同位置。
+// 沒給 seed 的場景是 0，輸出跟之前一樣。
+let T0 = 0;
 function hash(x, y, s) {
   let h =
     Math.imul(x | 0, 374761393) +
@@ -215,11 +218,11 @@ function bake1(colorC, fillC, hRaw, W, Ht, sc) {
         ti = Math.floor(u),
         fu = u - ti,
         i = (y * W + x) * 4;
-      const s = 7 + ti * 31 + tj * 97;
+      const s = 7 + (ti + T0) * 31 + tj * 97;
       const n1 = fbm(fu * 2.6, fv * 2.6, s),
         n2 = noise(fu * 13, fv * 13, s + 3),
         n3 = noise(fu * 7, fv * 7, s + 5);
-      const tileDepth = hash(ti, tj, 11) * 0.18;
+      const tileDepth = hash(ti + T0, tj, 11) * 0.18;
       const la = clamp01((H[i] - 58) / 197),
         dens = clamp01((Hp[i] - 58) / 197);
       const pool = Math.min(0.7, Math.max(0, dens * 2 - la));
@@ -263,7 +266,7 @@ const wave1 = (x, y, P) => {
     tj = Math.floor(v),
     fu = u - ti,
     fv = v - tj,
-    s = 50 + ti * 31 + tj * 97;
+    s = 50 + (ti + T0) * 31 + tj * 97;
   return (
     0.25 * noise(fu * 2.2, fv * 2.2, s) + 0.035 * noise(fu * 9, fv * 9, s + 1)
   );
@@ -292,7 +295,7 @@ function handmade(colorC, fillC, hRaw, W, Ht, P, flaws) {
       const u = x / P,
         ti = Math.floor(u),
         fu = u - ti,
-        s = 300 + ti * 31 + tj * 97;
+        s = 300 + (ti + T0) * 31 + tj * 97;
       const wx =
         (A1 * noise(fu * 4, fv * 4, s + 1) +
           A2 * noise(fu * 17, fv * 17, s + 2)) *
@@ -328,8 +331,8 @@ function handmade(colorC, fillC, hRaw, W, Ht, P, flaws) {
       let fx = sx,
         fy = sy;
       if (flaws) {
-        fx += 0.55 * hash(ti, tj, 71) * amp;
-        fy += 0.55 * hash(ti, tj, 72) * amp;
+        fx += 0.55 * hash(ti + T0, tj, 71) * amp;
+        fy += 0.55 * hash(ti + T0, tj, 72) * amp;
         fx = fx < 0 ? 0 : fx > W - 1.001 ? W - 1.001 : fx;
         fy = fy < 0 ? 0 : fy > Ht - 1.001 ? Ht - 1.001 : fy;
       }
@@ -370,7 +373,7 @@ function handmade(colorC, fillC, hRaw, W, Ht, P, flaws) {
         const u = x / P,
           ti = Math.floor(u),
           fu = u - ti,
-          s = 300 + ti * 31 + tj * 97,
+          s = 300 + (ti + T0) * 31 + tj * 97,
           j = y * W + x;
         const th = 0.5 + 0.17 * noise(fu * 6, fv * 6, s + 6);
         const l = smooth(th - 0.14, th + 0.14, Hs[j]);
@@ -460,7 +463,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
         ti = Math.floor(u),
         fu = u - ti,
         i = (y * W + x) * 4;
-      const s = 7 + ti * 31 + tj * 97;
+      const s = 7 + (ti + T0) * 31 + tj * 97;
       // 斑駁有流向：先扭一次座標再取雜訊，是流開的釉，不是圓的雲
       const q1 = noise(fu * 1.7, fv * 1.7, s + 31),
         q2 = noise(fu * 1.7 + 4.1, fv * 1.7 + 2.3, s + 32);
@@ -471,7 +474,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
         0.6 * noise(fu * 48, fv * 48, s + 41) +
         0.4 * LOD.grain * noise(fu * 110, fv * 110, s + 42); // 細釉粒
       const along = noise(fu * 8, fv * 8, s + 43) * 0.5 + 0.5; // 積釉沿線有深有淺
-      const tileDepth = hash(ti, tj, 11) * 0.18;
+      const tileDepth = hash(ti + T0, tj, 11) * 0.18;
       const la = clamp01((H[i] - 58) / 197),
         dens = clamp01((Hp[i] - 58) / 197);
       const pool =
@@ -497,7 +500,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
           noise(fu * 10 + 0.6 * q1, fv * 10 + 0.6 * q2, s + 61) * 0.5 + 0.5;
         // 哲宇 13:2x 看了第一版：「那個瑕疵好像太多了XDDD」→ 縮釉只留約四分之一的磚、每片一兩處；溢線、鐵點也減
         // 縮釉減量後還是像一塊塊方形貼紙（值雜訊在高門檻的等高線是方的），預設關掉；sc.crawl 才開
-        const on = sc.crawl && hash(ti, tj, 63) > 0.5 ? 1 : 0;
+        const on = sc.crawl && hash(ti + T0, tj, 63) > 0.5 ? 1 : 0;
         crawl = on * smooth(0.915, 0.935, cn) * (1 - la);
         ring = on * smooth(0.89, 0.915, cn) * (1 - smooth(0.915, 0.935, cn));
         over = smooth(
@@ -574,7 +577,7 @@ function wave2(x, y, P) {
     tj = Math.floor(v),
     fu = u - ti,
     fv = v - tj,
-    s = 50 + ti * 31 + tj * 97;
+    s = 50 + (ti + T0) * 31 + tj * 97;
   let h =
     0.25 * noise(fu * 2.2, fv * 2.2, s) +
     0.035 * noise(fu * 9, fv * 9, s + 1) +
@@ -950,6 +953,7 @@ export async function renderScenes(scenes, texDir = 'tex/', after) {
   window.__stats = {};
   try {
     for (const sc of scenes) {
+      T0 = sc.seed | 0;
       const t0 = performance.now();
       const st = await renderScene(sc, texDir);
       if (st) window.__stats[sc.key] = st;

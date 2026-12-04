@@ -90,78 +90,90 @@ const port = srv.address().port;
 const b = await chromium.launch({
   args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'],
 });
-const page = await b.newPage({ viewport: { width: 1400, height: 900 } });
 const logs = [];
-page.on('console', (m) => logs.push(m.type() + ': ' + m.text()));
-page.on('pageerror', (e) => logs.push('pageerror: ' + e.message));
 const t0 = Date.now();
-await page.goto(
-  `http://127.0.0.1:${port}/brand/bake.html?only=${todo.map((s) => s.key).join(',')}`,
-  { waitUntil: 'networkidle' },
-);
-await page.waitForFunction(() => window.__ready === true, null, {
-  timeout: 900000,
-});
-const res = await page.evaluate(() => ({
-  err: window.__err,
-  ms: window.__ms,
-  stats: window.__stats,
-}));
-if (res.err) {
-  console.error('渲染失敗：', res.err, '\n' + logs.join('\n'));
-  await b.close();
-  srv.close();
-  process.exit(1);
-}
 fs.mkdirSync(OUT, { recursive: true });
-for (const sc of todo) {
-  for (const o of sc.out) {
-    const url = await page.evaluate(
-      ({ key, o }) => {
-        const c = document.getElementById('c-' + key);
-        const w = o.w || c.width,
-          h = Math.round((c.height * w) / c.width);
-        // 對半縮到接近目標再一次縮，小圖才不會鋸齒
-        let cur = c;
-        while (cur.width / 2 >= w) {
-          const t = document.createElement('canvas');
-          t.width = Math.round(cur.width / 2);
-          t.height = Math.round(cur.height / 2);
-          const x = t.getContext('2d');
+// 一頁最多 6 個場景：每個場景開一個 WebGL，瀏覽器同時只留約 16 個，
+// 超過時最早的會被丟掉、截出來是一片白（12/04 一次烘 22 個時實際發生過）。
+const CHUNK = 6;
+for (let ci = 0; ci < todo.length; ci += CHUNK) {
+  const chunk = todo.slice(ci, ci + CHUNK);
+  logs.length = 0;
+  // 每批開新頁、截完關掉，上一批的 WebGL 不會留到下一批
+  const page = await b.newPage({ viewport: { width: 1400, height: 900 } });
+  page.on('console', (m) => logs.push(m.type() + ': ' + m.text()));
+  page.on('pageerror', (e) => logs.push('pageerror: ' + e.message));
+  await page.goto(
+    `http://127.0.0.1:${port}/brand/bake.html?only=${chunk.map((s) => s.key).join(',')}`,
+    { waitUntil: 'networkidle' },
+  );
+  await page.waitForFunction(() => window.__ready === true, null, {
+    timeout: 900000,
+  });
+  const res = await page.evaluate(() => ({
+    err: window.__err,
+    ms: window.__ms,
+    stats: window.__stats,
+  }));
+  const lost = logs.find((l) =>
+    /WebGL context|CONTEXT_LOST|context lost/i.test(l),
+  );
+  if (res.err || lost) {
+    console.error('渲染失敗：', res.err || lost, '\n' + logs.join('\n'));
+    await b.close();
+    srv.close();
+    process.exit(1);
+  }
+  for (const sc of chunk) {
+    for (const o of sc.out) {
+      const url = await page.evaluate(
+        ({ key, o }) => {
+          const c = document.getElementById('c-' + key);
+          const w = o.w || c.width,
+            h = Math.round((c.height * w) / c.width);
+          // 對半縮到接近目標再一次縮，小圖才不會鋸齒
+          let cur = c;
+          while (cur.width / 2 >= w) {
+            const t = document.createElement('canvas');
+            t.width = Math.round(cur.width / 2);
+            t.height = Math.round(cur.height / 2);
+            const x = t.getContext('2d');
+            x.imageSmoothingQuality = 'high';
+            x.drawImage(cur, 0, 0, t.width, t.height);
+            cur = t;
+          }
+          const d = document.createElement('canvas');
+          d.width = w;
+          d.height = h;
+          const x = d.getContext('2d');
           x.imageSmoothingQuality = 'high';
-          x.drawImage(cur, 0, 0, t.width, t.height);
-          cur = t;
-        }
-        const d = document.createElement('canvas');
-        d.width = w;
-        d.height = h;
-        const x = d.getContext('2d');
-        x.imageSmoothingQuality = 'high';
-        x.drawImage(cur, 0, 0, w, h);
-        const type =
-          o.fmt === 'png'
-            ? 'image/png'
-            : o.fmt === 'jpg'
-              ? 'image/jpeg'
-              : 'image/webp';
-        return d.toDataURL(type, o.q || 0.9);
-      },
-      { key: sc.key, o },
-    );
-    fs.writeFileSync(
-      path.join(OUT, o.file),
-      Buffer.from(url.split(',')[1], 'base64'),
+          x.drawImage(cur, 0, 0, w, h);
+          const type =
+            o.fmt === 'png'
+              ? 'image/png'
+              : o.fmt === 'jpg'
+                ? 'image/jpeg'
+                : 'image/webp';
+          return d.toDataURL(type, o.q || 0.9);
+        },
+        { key: sc.key, o },
+      );
+      fs.writeFileSync(
+        path.join(OUT, o.file),
+        Buffer.from(url.split(',')[1], 'base64'),
+      );
+    }
+    manifest[sc.key] = {
+      hash: hashOf(sc),
+      ms: res.ms?.[sc.key],
+      stats: res.stats?.[sc.key] || null,
+      files: sc.out.map((o) => o.file),
+    };
+    console.log(
+      `  ${sc.key}：${sc.out.length} 檔，${((res.ms?.[sc.key] || 0) / 1000).toFixed(1)} 秒`,
     );
   }
-  manifest[sc.key] = {
-    hash: hashOf(sc),
-    ms: res.ms?.[sc.key],
-    stats: res.stats?.[sc.key] || null,
-    files: sc.out.map((o) => o.file),
-  };
-  console.log(
-    `  ${sc.key}：${sc.out.length} 檔，${((res.ms?.[sc.key] || 0) / 1000).toFixed(1)} 秒`,
-  );
+  await page.close();
 }
 fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
 console.log(`完成，共 ${((Date.now() - t0) / 1000).toFixed(1)} 秒`);

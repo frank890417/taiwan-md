@@ -33,6 +33,7 @@ import {
   DARK,
   spec,
 } from './lib/v3-palette.mjs';
+import { CATEGORY_ORDER, categoryTile } from './lib/category-tiles.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
@@ -344,6 +345,27 @@ const SCENES = [
     out: [{ file: 'grammar.webp', fmt: 'webp', q: 0.9 }],
   },
 ];
+// 主題磚（12/04 15:57 哲宇：「先把首頁的十三大主題，每個主題各燒一塊方形的花磚給他們」）
+// 一片一個場景，正上方正交、透明底，跟標誌母片同一套設定；seed 讓每片的斑駁落在不同位置（r6/glaze.js 的 T0）。
+// 首頁卡片顯示約 96 px，只存 256 與 512 兩個尺寸。
+CATEGORY_ORDER.forEach((s, k) =>
+  SCENES.push({
+    key: `cat-${s}`,
+    tex: `cat-${s}`,
+    line: glaze(CREAM),
+    ...ONE,
+    height: `cat-${s}-height`,
+    seed: 101 + k * 7,
+    w: 1024,
+    h: 1024,
+    icon: true,
+    cams: [],
+    out: [
+      { file: `cat-${s}.webp`, fmt: 'webp', q: 0.92, w: 512 },
+      { file: `cat-${s}-256.webp`, fmt: 'webp', q: 0.92, w: 256 },
+    ],
+  }),
+);
 fs.writeFileSync(
   path.join(HERE, 'brand/scenes.json'),
   JSON.stringify(SCENES, null, 2),
@@ -514,3 +536,14 @@ console.log(
   'wall',
   JSON.stringify(WS).slice(0, 160),
 );
+// 主題磚的貼圖放在最後才產生：wallSvg 每呼叫一次流水號加一，放前面會讓既有貼圖與向量下載檔的 class 名稱全部位移
+for (const s of CATEGORY_ORDER) {
+  const color = recolor(categoryTile(s, 'color'), glaze);
+  fs.writeFileSync(path.join(TEX, `cat-${s}-color.svg`), color);
+  fs.writeFileSync(path.join(TEX, `cat-${s}-fill.svg`), fillOnly(color));
+  fs.writeFileSync(
+    path.join(TEX, `cat-${s}-height.svg`),
+    categoryTile(s, 'height'),
+  );
+}
+console.log(`主題磚貼圖 ${CATEGORY_ORDER.length * 3} 張`);

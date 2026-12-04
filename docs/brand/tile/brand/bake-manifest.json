@@ -1,7 +1,7 @@
 {
   "mark-light": {
-    "hash": "dc98c053f9b3f0c2",
-    "ms": 6723,
+    "hash": "0781d55b00eddda1",
+    "ms": 6487,
     "stats": {
       "cMed": 0.062355293143714886,
       "c90": 0.12398526066307938,
@@ -21,8 +21,8 @@
     ]
   },
   "mark-dark": {
-    "hash": "d81645e2eee82dea",
-    "ms": 7609,
+    "hash": "f3df329fc8748cfd",
+    "ms": 6447,
     "stats": {
       "cMed": 0.02109104805666138,
       "c90": 0.12731084017484465,
@@ -42,45 +42,188 @@
     ]
   },
   "hero-light": {
-    "hash": "8726cc743aa7de53",
-    "ms": 5987,
+    "hash": "4f2777e0ea0c494c",
+    "ms": 5903,
     "stats": null,
     "files": ["hero-light.webp"]
   },
   "hero-dark": {
-    "hash": "3618fef9c66527a4",
-    "ms": 6081,
+    "hash": "7af58f6ce7a74667",
+    "ms": 6154,
     "stats": null,
     "files": ["hero-dark.webp"]
   },
   "macro": {
-    "hash": "0d32599c07b5462b",
-    "ms": 6536,
+    "hash": "ea64bed96f53f770",
+    "ms": 6017,
     "stats": null,
     "files": ["macro.webp"]
   },
   "wall": {
-    "hash": "b8e0fd9c2c126932",
-    "ms": 10221,
+    "hash": "16555757c7d6c2fc",
+    "ms": 10025,
     "stats": null,
     "files": ["wall-4800.webp", "wall-2400.webp"]
   },
   "wall-close": {
-    "hash": "c213fffdc402d2de",
-    "ms": 13753,
+    "hash": "5cbeb14c59fa869d",
+    "ms": 12551,
     "stats": null,
     "files": ["wall-close.webp"]
   },
   "mold": {
-    "hash": "dfced9fbad59a522",
-    "ms": 5641,
+    "hash": "6f14087809e36e55",
+    "ms": 5655,
     "stats": null,
     "files": ["mold.webp"]
   },
   "grammar": {
-    "hash": "3184957a901bb185",
-    "ms": 4552,
+    "hash": "45731c6022f9e572",
+    "ms": 4533,
     "stats": null,
     "files": ["grammar.webp"]
+  },
+  "cat-history": {
+    "hash": "ff5fa0f43972f52a",
+    "ms": 6479,
+    "stats": {
+      "cMed": 0.11163405064466402,
+      "c90": 0.11358847842113197,
+      "l10": 0.4421399866941381,
+      "l90": 0.8974391902398845
+    },
+    "files": ["cat-history.webp", "cat-history-256.webp"]
+  },
+  "cat-geography": {
+    "hash": "a52b535742a7a20e",
+    "ms": 6071,
+    "stats": {
+      "cMed": 0.09113632608162613,
+      "c90": 0.09567524932290766,
+      "l10": 0.3721382977124474,
+      "l90": 0.9064206123916363
+    },
+    "files": ["cat-geography.webp", "cat-geography-256.webp"]
+  },
+  "cat-culture": {
+    "hash": "60180046765d29e1",
+    "ms": 6245,
+    "stats": {
+      "cMed": 0.11565799374519449,
+      "c90": 0.13026016090974005,
+      "l10": 0.2881675592873537,
+      "l90": 0.7653095549140249
+    },
+    "files": ["cat-culture.webp", "cat-culture-256.webp"]
+  },
+  "cat-food": {
+    "hash": "25f68e54adcf3dc6",
+    "ms": 6356,
+    "stats": {
+      "cMed": 0.09250479277784489,
+      "c90": 0.11279563969061152,
+      "l10": 0.5284766083325583,
+      "l90": 0.8550389879806503
+    },
+    "files": ["cat-food.webp", "cat-food-256.webp"]
+  },
+  "cat-art": {
+    "hash": "aa95d441d385b4fe",
+    "ms": 6285,
+    "stats": {
+      "cMed": 0.12744807526933025,
+      "c90": 0.13478227144428975,
+      "l10": 0.3331663692135159,
+      "l90": 0.8373791805085579
+    },
+    "files": ["cat-art.webp", "cat-art-256.webp"]
+  },
+  "cat-music": {
+    "hash": "f5f8a7bf51281190",
+    "ms": 6081,
+    "stats": {
+      "cMed": 0.12604932668746918,
+      "c90": 0.13562890960850466,
+      "l10": 0.3331663692135159,
+      "l90": 0.8284937578580628
+    },
+    "files": ["cat-music.webp", "cat-music-256.webp"]
+  },
+  "cat-technology": {
+    "hash": "1d8d2168bc114dbf",
+    "ms": 6505,
+    "stats": {
+      "cMed": 0.11793395252474159,
+      "c90": 0.12202205266798735,
+      "l10": 0.29155045973268084,
+      "l90": 0.8213672169713946
+    },
+    "files": ["cat-technology.webp", "cat-technology-256.webp"]
+  },
+  "cat-nature": {
+    "hash": "f42bfb1f209c25c0",
+    "ms": 6248,
+    "stats": {
+      "cMed": 0.08996788173638642,
+      "c90": 0.09547222380669759,
+      "l10": 0.3501901177303855,
+      "l90": 0.8901564871774266
+    },
+    "files": ["cat-nature.webp", "cat-nature-256.webp"]
+  },
+  "cat-people": {
+    "hash": "3ddb235ca7b2fa84",
+    "ms": 6206,
+    "stats": {
+      "cMed": 0.11510524973732059,
+      "c90": 0.12245619295369682,
+      "l10": 0.34705531581506777,
+      "l90": 0.8445056539963494
+    },
+    "files": ["cat-people.webp", "cat-people-256.webp"]
+  },
+  "cat-society": {
+    "hash": "176a0075bd0b082a",
+    "ms": 6217,
+    "stats": {
+      "cMed": 0.11726408645322768,
+      "c90": 0.1217436363490215,
+      "l10": 0.34705531581506777,
+      "l90": 0.7947330016452067
+    },
+    "files": ["cat-society.webp", "cat-society-256.webp"]
+  },
+  "cat-economy": {
+    "hash": "2e088b823d6c1c2c",
+    "ms": 6281,
+    "stats": {
+      "cMed": 0.1174035053897241,
+      "c90": 0.12197555940712432,
+      "l10": 0.294638693776145,
+      "l90": 0.9131745135944425
+    },
+    "files": ["cat-economy.webp", "cat-economy-256.webp"]
+  },
+  "cat-lifestyle": {
+    "hash": "8d7a728e1ee20dab",
+    "ms": 6128,
+    "stats": {
+      "cMed": 0.09532142774932147,
+      "c90": 0.11419757663507145,
+      "l10": 0.42594002873592957,
+      "l90": 0.8440386491556036
+    },
+    "files": ["cat-lifestyle.webp", "cat-lifestyle-256.webp"]
+  },
+  "cat-politics": {
+    "hash": "96ace6c785dc863f",
+    "ms": 6548,
+    "stats": {
+      "cMed": 0.10983979242963963,
+      "c90": 0.11329227871126363,
+      "l10": 0.383661899295303,
+      "l90": 0.8276448133058427
+    },
+    "files": ["cat-politics.webp", "cat-politics-256.webp"]
   }
 }

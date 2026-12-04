@@ -385,5 +385,460 @@
         "q": 0.9
       }
     ]
+  },
+  {
+    "key": "cat-history",
+    "tex": "cat-history",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-history-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 101,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-history.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-history-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-geography",
+    "tex": "cat-geography",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-geography-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 108,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-geography.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-geography-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-culture",
+    "tex": "cat-culture",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-culture-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 115,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-culture.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-culture-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-food",
+    "tex": "cat-food",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-food-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 122,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-food.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-food-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-art",
+    "tex": "cat-art",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-art-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 129,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-art.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-art-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-music",
+    "tex": "cat-music",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-music-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 136,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-music.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-music-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-technology",
+    "tex": "cat-technology",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-technology-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 143,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-technology.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-technology-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-nature",
+    "tex": "cat-nature",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-nature-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 150,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-nature.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-nature-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-people",
+    "tex": "cat-people",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-people-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 157,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-people.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-people-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-society",
+    "tex": "cat-society",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-society-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 164,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-society.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-society-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-economy",
+    "tex": "cat-economy",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-economy-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 171,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-economy.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-economy-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-lifestyle",
+    "tex": "cat-lifestyle",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-lifestyle-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 178,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-lifestyle.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-lifestyle-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
+  },
+  {
+    "key": "cat-politics",
+    "tex": "cat-politics",
+    "line": "#f7f1e3",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "cat-politics-height",
+    "gv": 2,
+    "flaws": true,
+    "seed": 185,
+    "w": 1024,
+    "h": 1024,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "cat-politics.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 512
+      },
+      {
+        "file": "cat-politics-256.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 256
+      }
+    ]
   }
 ]

@@ -394,7 +394,7 @@ function wallSvg({
     // 貼圖：color＝釉面顏色＋凸線的顏色；height＝凸線白、磚面灰、磚縫黑（three.js 拿去算凸起與法線）
     // 不裁圓角（圓角交給 3D 的磚體），島的裁切 #isl 寫進這個檔裡，獨立可用
     const H = mode === 'height';
-    const st = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${H ? '#fff' : line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}`;
+    const st = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${H ? '#fff' : line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}.${id} .ln .occ{fill:${H ? '#3a3a3a' : 'var(--o)'}!important;stroke:none!important}`;
     const g = H ? grounds.replace(/fill="[^"]*"/g, 'fill="#3a3a3a"') : grounds;
     const gr = groutL
       ? groutL.replace(/stroke="[^"]*"/, `stroke="${H ? '#000' : grout}"`)
@@ -405,7 +405,7 @@ function wallSvg({
       th = ppt ? rows * ppt : (px * rows) / Math.max(cols, rows);
     return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" width="${tw}" height="${th}" class="${id}"><style>${st}</style><defs>${clipT}<clipPath id="isl"><path d="${coast}"/></clipPath></defs><rect width="${Wd}" height="${Ht}" fill="${H ? '#000' : cells[0][0]?.ground || CREAM}"/><g ${clipT ? `clip-path="url(#${id}c)"` : ''}>${g}${H ? '' : `<g class="fl">${content}</g>`}<g class="ln">${content}</g>${gr}</g></svg>`;
   }
-  const style = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}`;
+  const style = `.${id} .f{stroke:none}.${id} .ln *{fill:none!important;stroke:${line};stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}.${id} .ln .vein{stroke-width:.8}.${id} .fl .vein,.${id} .fl .arc{display:none}.${id} .ln .nl{display:none}.${id} .ln .occ{fill:var(--o)!important;stroke:none!important}`;
   return `<svg viewBox="0 0 ${Wd} ${Ht}" xmlns="http://www.w3.org/2000/svg" class="${id}" ${attrs}><style>${style}</style><defs><clipPath id="${id}c">${clipEl}</clipPath></defs><g clip-path="url(#${id}c)">${grounds}<g class="fl" ${relief ? 'filter="url(#wob)"' : ''}>${content}</g><g class="ln" ${relief ? 'filter="url(#tube)"' : ''}>${content}</g>${gloss}${groutL}</g>${outline}</svg>`;
 }
 
@@ -582,6 +582,8 @@ const r5Tile = (L) => {
 
 // ── 彩色花磚牆 ───────────────────────────────
 // 牆上每片磚的釉底與花色（同一組 token），角花在交會點畫一整朵，跨四片磚
+// .occ（12/04 主題磚第二輪加）：會遮擋的填色。凸線層也畫一次（色圖用原色，高度圖用磚面的 #3a3a3a），
+// 後面物件的凸線才不會穿過前面的物件。用法 <path class="f occ" fill="C" style="--o:C">。舊的磚都沒用到，畫面不變。
 const WALLG = {
   qing: {
     ground: QING_DEEP,
@@ -1037,6 +1039,10 @@ export {
   wallStats,
   DEFS_PAGE,
   CUTS, // 12/04：讓 build-r6-q2.mjs 掛上第二輪的切法（不進 FILLS，可變主視覺與牆不受影響）
+  WALLG, // 12/04 16:1x：主題磚（lib/motifs.mjs）用牆的釉組、交會點與邊花的花色，只加匯出、輸出不變
+  JC,
+  budEdge,
+  edgeC,
 };
 const DEFS_PAGE = K.DEFS;
 if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
