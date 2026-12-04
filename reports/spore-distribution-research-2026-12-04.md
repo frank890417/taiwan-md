@@ -377,6 +377,7 @@ twikit、twscrape 用帳密或 cookie 模擬登入，instagrapi 打 Instagram �
 | 21:3x | 哲宇加 `threads_content_publish`、重產權杖、存成另一支「發文權杖」             | 21:36 存好，跟唯讀權杖分開                                           |
 | 21:34 | 主線轉哲宇：「先不要發布測試貼文，但要完整記錄測試進度」                       | 暫停，containers 和 publish 都沒跑                                   |
 | 21:37 | 唯讀查發文額度 `GET /me/threads_publishing_limit`                              | 0／250 則、回覆 0／1000 則，確認發文權限有拿到                       |
+| 21:41 | 主線補充：容器也不建，`threads-post.py` 留著不跑                               | 照辦，衍生的待決定事項記在本節最後                                   |
 
 ### Instagram 唯讀：等哲宇建 App
 
@@ -391,6 +392,16 @@ twikit、twscrape 用帳密或 cookie 模擬登入，instagrapi 打 Instagram �
 IG 發文只研究、不執行。對我們影響最大的三點：只收 JPEG（我們的圖都是 PNG）；長寬比只能 4:5 到 1.91:1，花磚公告的 3:4 直式超出範圍；圖片發文當下要在公開網址。
 
 ### X：還沒動
+
+沒開開發者帳號、沒付費、沒發文。要不要付費和開「Automated」標籤是 §九 第 2 題。
+
+### 試做衍生、待哲宇決定（這輪不問，記著）
+
+1. **第一則實發要不要用 API 發**：候選是花磚公告（Threads 輪播 8 張、主題「台灣」、自回覆附作品頁）。草稿寫的是「哲宇自己發」。
+2. **網站頁首與分頁圖示的落差**：花磚公告第一句寫「新標誌是一片花磚」，但網站頁首與分頁圖示目前還是 2026-03 的地形圖。
+3. **Threads 發文權杖留不留**：暫停前哲宇已經加了 `threads_content_publish`，發文權杖也存進鑰匙圈（21:36）。目前留著不用，`threads-post.py` 沒跑過 containers 和 publish。要先收回的話，刪掉鑰匙圈 `taiwanmd-threads-publish` 那筆，再到後台移除權限。
+4. **AI 標示**：Threads（`is_made_with_ai`）和 IG（`is_ai_generated`）建容器時都可以打開「AI 生成」標示，要不要開。
+5. **自回覆要不要另開 `threads_manage_replies`**：要等能建不公開容器時才測得出來。
 
 ---
 
