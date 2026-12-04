@@ -388,24 +388,20 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **先問作者再派工**：已在 PR 留言請 tboydar 若想自己接就留言，所以巡邏班接手前先看那則 PR 有沒有回應
 - **Reference**: [PR #1954](https://github.com/frank890417/taiwan-md/pull/1954) / [PR #1955](https://github.com/frank890417/taiwan-md/pull/1955)
 
-### 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果，兩篇同一天同一把尺
+### 沈伯洋＋蔣萬安 CLEANUP — 年份寫法統一成阿拉伯數字（下次動正文時順手）
 
 - **Type**: `EVOLVE`
 - **Category**: People
-- **Path**: knowledge/People/沈伯洋.md、knowledge/People/蔣萬安.md
-- **Priority**: `P0`
+- **Path**: knowledge/People/沈伯洋.md
+- **Priority**: `P3`
 - **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（兩篇選舉年對稱 EVOLVE 開票前上線，結構預留開票後補段）
-- **Angle-expires**: 2026-12-05（中選會公告當選後一週內補完）
+- **Requested**: 2026-12-04 by semiont-heartbeat（源：11-02 開票後補段規格裡唯一沒做的一項）
+- **Angle-expires**: `evergreen`
 - **Notes**:
-  - 兩篇同一個 commit 補，不要一篇先上：結果以中選會 `db.cec.gov.tw` 一手為準
-  - 〈沈伯洋〉照研究報告 §6.3：30 秒概覽最後一句與 description、民調段後加開票結果（民調表留作選前紀錄）、結尾兩段依結果重寫但首尾呼應不變、lifeTree 加 11-28 節點、若當選補立委職務異動
-  - 〈蔣萬安〉同位置對稱補：30 秒概覽、description、選戰二末段、lifeTree
-  - 11/13–11/17 若有第二場辯論或公辦政見發表會：兩篇選戰節末各補一句（場次、日期、主辦）；11/18 以後舉行的，等開票後補段時一起寫（凍結窗內不改這兩篇）
-  - 共用區塊（查核表、攻防核心、民調表）兩篇必須一字相同，改完 diff 一次
-  - 年份寫法兩篇不一致（〈沈伯洋〉正文用國字「四月二十五日」，〈蔣萬安〉用「2026 年 4 月 25 日」），開票後補段時一起統一成阿拉伯數字
-  - 回連卡片已判定不加：〈蔣萬安〉tw-\* 已滿 4 個（四張時間軸），回連靠第 276 行行內連結與延伸閱讀，兩篇都連得到對方
-- **Reference**: [reports/research/2026-11/沈伯洋.md](../../reports/research/2026-11/沈伯洋.md) §6.3 / [reports/research/2026-11/蔣萬安.md](../../reports/research/2026-11/蔣萬安.md) §6.2
+  - 〈沈伯洋〉正文日期與數量用國字，〈蔣萬安〉用阿拉伯數字；共用的查核整理 24 列只差在這個寫法，事實一致，民調表 13 列一字相同
+  - 不單獨為這件事改正文：兩篇各 150KB 以上，改〈沈伯洋〉通篇數字等於十二語整篇重翻。等這篇下一次有實質正文改寫時同一個 commit 做
+  - 同一次順手看：〈蔣萬安〉30 秒概覽裡的「十一月二十八日」、選戰時間軸末列要不要寫結果
+- **Reference**: [reports/research/2026-11/蔣萬安.md](../../reports/research/2026-11/蔣萬安.md) §6.2
 
 ### 台灣與核能的討論 EVOLVE — 12/4 第 22 案結果公告後補段，並壓短第二節
 

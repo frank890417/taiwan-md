@@ -39,6 +39,15 @@ read_strategy: 'on-demand'
 
 ---
 
+### 2026-12-04 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果
+
+- **Path**: knowledge/People/沈伯洋.md、蔣萬安.md
+- **Session**: 2026-12-04-083654-semiont-heartbeat
+- **主體先前已上線**: 結果、description、30 秒概覽、結尾段由投稿者 tboydar PR #2109 補上，12-02 maintainer 班照中選會 12/1 更正對齊票數（`979985e91d`）、description 照 #132 留回原開場（`2f70fdfc99`）
+- **本班做了**: 逐項對賬後補〈沈伯洋〉lifeTree 11-28 節點與兩篇 `where_it_hedges` 的票數出處（`4cc6a7c05b`），英日韓同步節點（`db8603b0ec`，譯文的 lifeTree 站上目前不渲染）。zh 正文逐字未動
+- **對過的**: 中選會計票查詢頁有同樣的兩組票數與得票率字串；兩篇民調表 13 列一字相同；查核整理 24 列只差數字寫法
+- **沒做**: 年份寫法統一（ARTICLE-INBOX 另列 P3）；中選會 12-04 當選公告原文本班沒看到；〈蔣萬安〉沒有 lifeTree 欄位，沒有新造
+
 ### 2026-12-04 金馬獎 EVOLVE — 補第 63 屆得獎結果
 
 - **Path**: knowledge/Art/金馬獎.md
