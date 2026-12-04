@@ -1,15 +1,15 @@
 ---
 title: 'Keanekaragaman Hayati'
-description: 'Luas Taiwan hanya 0,025% dari daratan dunia, namun memiliki lebih dari 50 ribu spesies, dengan tutupan hutan 60,71%, menempatkannya di peringkat ke-33 secara global.'
+description: 'Pulau yang luasnya hanya 0,025% dari daratan global ini mencatat lebih dari 50.000 spesies makhluk hidup, dengan proporsi spesies mamalia endemik mencapai 71%, dan tingkat tutupan hutan sebesar 60,71% yang dua kali lipat dari rata-rata global. Dari permukaan laut hingga puncak Gunung Jade setinggi 3.952 meter, gradien ekologi vertikal yang lengkap ini merangkum zona iklim dari tropis hingga kutub. Namun, titik panas keanekaragaman hayati ini juga menyimpan krisis: Harimau Batu hanya tersisa sekitar 500 ekor, Macan Tutul Awan Taiwan telah dinyatakan punah, sementara Spoon-billed Sandpiper berhasil dipulihkan dari 288 menjadi 6.162 ekor, menuliskan kisah pembalikan nasib melalui konservasi lintas negara.'
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
-    'keanekaragaman hayati',
-    'spesies endemik',
-    'konservasi satwa',
-    'ekosistem',
-    'perlindungan lingkungan',
+    'Keanekaragaman Hayati',
+    'Spesies Endemik',
+    'Konservasi Biologi',
+    'Ekosistem',
+    'Perlindungan Lingkungan',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T01:02:52.684343+00:00'
+translatedAt: '2026-12-04T21:20:37.532602+00:00'
 ---
 
 # Keanekaragaman Hayati

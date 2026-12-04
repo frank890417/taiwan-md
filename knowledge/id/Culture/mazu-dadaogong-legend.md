@@ -1,6 +1,6 @@
 ---
-title: 'Legenda Cinta Mazu dan Da Dao Gong: Ramalan Cuaca Paling Romantis Taiwan'
-description: '"Hujan Mazu, Angin Da Dao Gong" bukan sekadar peribahasa cuaca, di baliknya tersimpan kisah cinta dan dendam antara para dewa'
+title: 'Legenda Cinta Mazu dan Daogong: Prakiraan Cuaca Paling Romantis di Taiwan'
+description: 'Setiap tanggal 15 bulan ketiga kalender lunar, pasti akan bertiup angin saat hari ulang tahun Daogong, dan pada tanggal 23 bulan ketiga, pasti akan turun hujan saat hari ulang tahun Mazu. Masyarakat Taiwan menggunakan pepatah "Angin Daogong, Hujan Mazu" untuk mencatat pola cuaca selama ribuan tahun. Legenda rakyat menyebutkan bahwa ini adalah kisah cinta dan benci antara dua dewa: Daogong yang lamarannya ditolak kemudian menyimpan dendam dengan menurunkan hujan lebat pada hari ulang tahun Mazu; Mazu tidak mau kalah, dan pada tahun berikutnya meniup topi resminya hingga jatuh. Di balik perang angin dan hujan selama ribuan tahun ini, sebenarnya terdapat observasi ilmiah mengenai transisi dari monsun timur laut ke monsun barat daya, serta merupakan kearifan lokal leluhur yang memadukan pengetahuan meteorologi ke dalam kepercayaan.'
 date: 2026-03-21
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Budaya Taiwan',
     'Kepercayaan Rakyat',
     'Mazu',
-    'Kaisar Baosheng',
+    'Baosheng Dadi',
     'Peribahasa Cuaca',
   ]
 subcategory: '宗教與民俗'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-08-05T00:31:24+08:00'
+translatedAt: '2026-12-04T21:34:43.790258+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Setiap tahun pada tanggal 15 bulan ketiga kalender Masehi (hari lahir Kaisar Baosheng) pasti berangin, dan tanggal 23 bulan ketiga (hari lahir Mazu) pasti hujan. Orang Taiwan menggunakan peribahasa "Angin Da Dao Gong, Hujan Mazu" untuk mencatat pola cuaca selama ribuan tahun. Namun legenda rakyat berkata, hal itu disebabkan oleh kisah cinta yang belum selesai antara dua dewa tersebut.
