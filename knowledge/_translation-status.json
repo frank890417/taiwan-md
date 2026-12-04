@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T17:56:16+08:00",
-    "zhCommitHead": "688b9402f9",
+    "lastUpdated": "2026-12-04T20:32:05+08:00",
+    "zhCommitHead": "ed374e3d96",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1192,
-        "stale": 4,
+        "fresh": 1193,
+        "stale": 3,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -76,9 +76,9 @@
       },
       "pt": {
         "total_zh": 1200,
-        "fresh": 1196,
+        "fresh": 1197,
         "stale": 2,
-        "metadata_stale": 2,
+        "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
       },
@@ -41592,18 +41592,18 @@
         "en": {
           "path": "en/Art/golden-horse-awards.md",
           "translatedFrom": "Art/金馬獎.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:593fb85bc3a75b2b",
-          "sourceBodyHash": "sha256:0807c780995523b4",
-          "translatedAt": "2026-11-03T12:39:45.486668+00:00",
+          "sourceCommitSha": "bddc2c98a0",
+          "sourceContentHash": "sha256:c319037b014f6d92",
+          "sourceBodyHash": "sha256:e70331ca189709d8",
+          "translatedAt": "2026-12-04T11:51:10.130987+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
-          "footnoteDefs": 92,
-          "bytes": 81230,
+          "footnoteDefs": 100,
+          "bytes": 81565,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (100→92)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/golden-horse-awards.md",
@@ -56440,8 +56440,8 @@
           "sourceContentHash": "sha256:4d9178ed213c2c69",
           "sourceBodyHash": "sha256:6af5218200c9be2b",
           "translatedAt": "2026-12-04T07:12:54.867301+00:00",
-          "translationLastCommit": "f887f081",
-          "translationLastModified": "2026-12-02T20:53:36+08:00",
+          "translationLastCommit": "ed374e3d",
+          "translationLastModified": "2026-12-04T17:56:16+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 32043,
@@ -213168,20 +213168,18 @@
         "pt": {
           "path": "pt/Geography/penghu-county.md",
           "translatedFrom": "Geography/澎湖縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "28abca0209",
           "sourceContentHash": "sha256:2b8d67aa5824f2f2",
           "sourceBodyHash": "sha256:cf2c3e11ea1bbb06",
-          "translatedAt": "2026-10-03T19:18:50.418608+00:00",
+          "translatedAt": "2026-12-04T10:23:46.783144+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 54957,
+          "bytes": 56129,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/penghu-county.md",
