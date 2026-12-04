@@ -33,7 +33,15 @@ import {
   DARK,
   spec,
 } from './lib/v3-palette.mjs';
-import { CATEGORY_ORDER, categoryTile } from './lib/category-tiles.mjs';
+import {
+  CATEGORY_ORDER,
+  CATEGORY_NAMES,
+  CATEGORY_GLAZE,
+  GLAZE_NAMES,
+  categoryTile,
+} from './lib/category-tiles.mjs';
+import { MOTIFS } from './lib/motifs.mjs';
+import { CRAFT } from './lib/motifs-craft.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../../..');
@@ -521,6 +529,14 @@ const data = {
     })),
   },
   mold: MOLD.map(([n]) => n),
+  // 主題磚（/brand「主題磚」一節）：round 2＝照實物花磚的畫法重畫過（DRAWING.md），1＝第一輪
+  categories: CATEGORY_ORDER.map((s) => ({
+    slug: s,
+    name: CATEGORY_NAMES[s],
+    motif: MOTIFS[s].name,
+    glaze: GLAZE_NAMES[CATEGORY_GLAZE[s]],
+    round: CRAFT[s] ? 2 : 1,
+  })),
   wall: { cols: 20, rows: 8, tiles: WS.tiles ?? 160, kinds: WS.kinds ?? null },
   // 組合比例（以標準字大寫高 X 為單位）：磚是正方形，比 v2 細長的行島矮，所以標誌高從 1.9 X 收到 1.7 X
   lockup: { markToCap: 1.7, gapToCap: 0.45, clearToCap: 0.5, minCapPx: 10 },

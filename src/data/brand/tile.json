@@ -244,6 +244,99 @@
     "奶油黃",
     "苦楝"
   ],
+  "categories": [
+    {
+      "slug": "history",
+      "name": "歷史",
+      "motif": "卷軸",
+      "glaze": "紅磚",
+      "round": 1
+    },
+    {
+      "slug": "geography",
+      "name": "地理",
+      "motif": "等高線",
+      "glaze": "相思",
+      "round": 1
+    },
+    {
+      "slug": "culture",
+      "name": "文化",
+      "motif": "廟",
+      "glaze": "九重葛",
+      "round": 1
+    },
+    {
+      "slug": "food",
+      "name": "美食",
+      "motif": "鳳梨、桃、香蕉",
+      "glaze": "奶油黃",
+      "round": 2
+    },
+    {
+      "slug": "art",
+      "name": "藝術",
+      "motif": "調色盤",
+      "glaze": "九重葛",
+      "round": 1
+    },
+    {
+      "slug": "music",
+      "name": "音樂",
+      "motif": "月琴",
+      "glaze": "九重葛",
+      "round": 2
+    },
+    {
+      "slug": "technology",
+      "name": "科技",
+      "motif": "晶片",
+      "glaze": "苦楝",
+      "round": 1
+    },
+    {
+      "slug": "nature",
+      "name": "自然",
+      "motif": "台灣百合",
+      "glaze": "相思",
+      "round": 2
+    },
+    {
+      "slug": "people",
+      "name": "人物",
+      "motif": "側臉浮雕",
+      "glaze": "藍鵲",
+      "round": 1
+    },
+    {
+      "slug": "society",
+      "name": "社會",
+      "motif": "圍成一圈",
+      "glaze": "藍鵲",
+      "round": 1
+    },
+    {
+      "slug": "economy",
+      "name": "經濟",
+      "motif": "古錢",
+      "glaze": "苦楝",
+      "round": 1
+    },
+    {
+      "slug": "lifestyle",
+      "name": "生活",
+      "motif": "機車",
+      "glaze": "奶油黃",
+      "round": 1
+    },
+    {
+      "slug": "politics",
+      "name": "政治",
+      "motif": "票匭",
+      "glaze": "紅磚",
+      "round": 1
+    }
+  ],
   "wall": {
     "cols": 20,
     "rows": 8,

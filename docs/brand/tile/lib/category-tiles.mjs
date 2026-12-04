@@ -56,6 +56,15 @@ export const CATEGORY_GLAZE = {
   economy: 'kulian',
   technology: 'kulian',
 };
+// 釉的中文名（跟 build-brand-v3.mjs 的同模換釉一致）
+export const GLAZE_NAMES = {
+  lanque: '藍鵲',
+  zhuan: '紅磚',
+  jiu: '九重葛',
+  xiangsi: '相思',
+  butter: '奶油黃',
+  kulian: '苦楝',
+};
 export const CATEGORY_CORNER = 'daisy';
 
 // set：用哪一套母題（預設是現行的 MOTIFS；對照頁會傳 MOTIFS_V2）
