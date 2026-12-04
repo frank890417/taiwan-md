@@ -15,58 +15,61 @@
  * /dashboard 172.3s — readers who go deeper engage 2.0-2.4× longer, but
  * homepage has no signage telling them where to go.
  *
- * Layout: 4-col on desktop, 2×2 on tablet, single-col on mobile.
+ * Layout: 4-col on desktop, 2×2 on tablet and mobile.
+ *
+ * 2026-12-04 花磚識別 v3（首頁方案第 3 節）：四扇門是指引，做成一條上下細線、
+ * 中間直線分四格的指引列，像美術館入口的方向牌。拿掉四色色表（TONE_BG／
+ * TONE_ICON_BG）、白底圓角陰影卡、hover 上浮與圖示色塊；圖示用站上自己的行線
+ * 圖示（iconSvg），跟著字色走，hover 時跟箭頭一起換成 --home-accent。
+ * href、gaLabel、data-ga-* 都沒動。副標結尾的「→」去掉：每格右上已經有箭頭。
  */
 import {
   useTranslations,
   getLangFromUrl,
   useTranslatedPath,
 } from '../../i18n/utils';
+import { iconSvg } from '../../icons/taiwan-icons.mjs';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
 interface Door {
+  /** taiwan-icons.mjs 的圖示名（iconSvg 遇到沒有的名字會丟錯，build 擋得下來） */
   icon: string;
   href: string;
   title: string;
   sub: string;
   /** GA4 event label (stable enum — do not rename casually) */
   gaLabel: 'first' | 'search' | 'random' | 'organism';
-  /** Tone of the accent — maps to a Tailwind color class group */
-  tone: 'green' | 'blue' | 'amber' | 'plum';
 }
 
 const doors: Door[] = [
   {
-    icon: '🚪',
+    icon: 'door',
     // 2026-11-19 首頁第一期：重排後引語時間軸在四扇門上面，原本的 #cover-story 會往
     // 上捲。副標寫的是「從導讀開始」，所以改指向「不知道從哪開始？」那一區。
     href: '#start-here',
     title: t('home.doors.first.title'),
     sub: t('home.doors.first.sub'),
     gaLabel: 'first',
-    tone: 'green',
   },
   {
-    icon: '🔍',
+    icon: 'search',
     href: translatePath('/explore'),
     title: t('home.doors.search.title'),
     sub: t('home.doors.search.sub'),
     gaLabel: 'search',
-    tone: 'blue',
   },
   {
-    icon: '🎲',
+    icon: 'dice',
     href: '#random-discovery',
     title: t('home.doors.random.title'),
     sub: t('home.doors.random.sub'),
     gaLabel: 'random',
-    tone: 'amber',
   },
   {
-    icon: '🧬',
+    icon: 'dna',
     // /semiont is zh-TW canonical (no per-lang routes yet — see semiont-landing
     // template). Link straight to it regardless of current lang. The page itself
     // i18ns via useTranslations.
@@ -74,69 +77,178 @@ const doors: Door[] = [
     title: t('home.doors.organism.title'),
     sub: t('home.doors.organism.sub'),
     gaLabel: 'organism',
-    tone: 'plum',
   },
 ];
 
-const TONE_BG: Record<Door['tone'], string> = {
-  green: 'hover:bg-[rgba(45,80,22,0.06)] hover:border-[rgba(45,80,22,0.35)]',
-  blue: 'hover:bg-[rgba(59,130,246,0.06)] hover:border-[rgba(59,130,246,0.35)]',
-  amber: 'hover:bg-[rgba(245,158,11,0.08)] hover:border-[rgba(245,158,11,0.4)]',
-  plum: 'hover:bg-[rgba(124,58,237,0.06)] hover:border-[rgba(124,58,237,0.35)]',
-};
-
-const TONE_ICON_BG: Record<Door['tone'], string> = {
-  green: 'bg-[rgba(45,80,22,0.08)]',
-  blue: 'bg-[rgba(59,130,246,0.08)]',
-  amber: 'bg-[rgba(245,158,11,0.1)]',
-  plum: 'bg-[rgba(124,58,237,0.08)]',
-};
+// 副標結尾的箭頭（十三個語言都是「 →」）交給每格右上的箭頭圖示
+for (const door of doors) door.sub = door.sub.replace(/\s*→$/, '');
 ---
 
 {
   /*
   ReaderDoors — 4 reader-intent entries (homepage evolution wave 1 / B1)
-  Inline Tailwind throughout (matches Phase 7.6 home-component convention).
-  Anchor links (#cover-story / #random-discovery) require the respective
+  Anchor links (#start-here / #random-discovery) require the respective
   sections to expose those ids — wired in home.template.astro.
+  樣式寫在下面的 scoped <style>，顏色全部是 token；方向用邏輯屬性，阿拉伯文
+  版的箭頭用 [dir='rtl'] 鏡像。class 名字不帶 card（dark-polish.css 的全站規則）。
 */
 }
-<section
-  class="home-wrap my-12 max-[768px]:my-8"
-  aria-label="Reader intent quick navigation"
->
-  <div
-    class="grid grid-cols-4 gap-3 max-[900px]:grid-cols-2 max-[900px]:gap-4 max-[480px]:grid-cols-1"
-  >
+<section class="home-wrap doors" aria-label="Reader intent quick navigation">
+  <ul class="doors-row">
     {
       doors.map((door) => (
-        <a
-          href={door.href}
-          data-ga-section="reader_door"
-          data-ga-label={door.gaLabel}
-          class:list={[
-            'group flex flex-col items-start gap-3 rounded-xl border border-[#e2e8f0] bg-white p-5 no-underline shadow-[0_1px_3px_rgba(0,0,0,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_6px_18px_rgba(0,0,0,0.08)] max-[480px]:flex-row max-[480px]:items-center max-[480px]:gap-4 max-[480px]:p-4',
-            TONE_BG[door.tone],
-          ]}
-        >
-          <div
-            class:list={[
-              'flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg text-[1.7rem] leading-none transition-transform duration-300 group-hover:scale-110 max-[480px]:h-11 max-[480px]:w-11 max-[480px]:text-[1.5rem]',
-              TONE_ICON_BG[door.tone],
-            ]}
+        <li class="doors-item">
+          <a
+            href={door.href}
+            class="door"
+            data-ga-section="reader_door"
+            data-ga-label={door.gaLabel}
           >
-            {door.icon}
-          </div>
-          <div class="flex flex-col gap-1">
-            <span class="text-[1rem] font-bold leading-tight text-[#1f2937] max-[768px]:text-[0.95rem]">
-              {door.title}
+            <span
+              class="door-icon"
+              aria-hidden="true"
+              set:html={iconSvg(door.icon)}
+            />
+            <span class="door-text">
+              <span class="door-title">{door.title}</span>
+              <span class="door-sub">{door.sub}</span>
             </span>
-            <span class="text-[0.82rem] leading-snug text-[#6b7280] max-[768px]:text-[0.8rem]">
-              {door.sub}
-            </span>
-          </div>
-        </a>
+            <span
+              class="door-arrow"
+              aria-hidden="true"
+              set:html={iconSvg('arrow')}
+            />
+          </a>
+        </li>
       ))
     }
-  </div>
+  </ul>
 </section>
+
+<style>
+  .doors {
+    margin-block: var(--space-7);
+  }
+  .doors-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-block: 1px solid var(--home-rule);
+  }
+  .doors-item {
+    margin: 0;
+  }
+  .doors-item + .doors-item {
+    border-inline-start: 1px solid var(--home-rule);
+  }
+  .door {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: 0.9rem;
+    align-items: start;
+    height: 100%;
+    border-bottom: 0;
+    padding: 1.25rem 1.25rem 1.35rem;
+    color: var(--color-ink);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+  }
+  .door-icon {
+    display: inline-flex;
+    margin-block-start: 0.1rem;
+    font-size: 1.5rem;
+    line-height: 1;
+    color: var(--color-ink-soft);
+    transition: color 0.2s ease;
+  }
+  .door-icon :global(svg) {
+    width: 1em;
+    height: 1em;
+  }
+  .door-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 0;
+  }
+  .door-title {
+    font-family: var(--font-interface);
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--color-ink);
+  }
+  .door-sub {
+    font-family: var(--font-interface);
+    font-size: 0.84rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-ink-soft);
+  }
+  .door-arrow {
+    display: inline-flex;
+    margin-block-start: 0.15rem;
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--home-rule-strong);
+    transition:
+      transform 0.2s ease,
+      color 0.2s ease;
+  }
+  .door:hover {
+    background: var(--home-faint);
+    color: var(--color-ink);
+  }
+  .door:hover .door-icon,
+  .door:hover .door-arrow {
+    color: var(--home-accent);
+  }
+  .door:hover .door-arrow {
+    transform: translateX(3px);
+  }
+  :global([dir='rtl']) .door-arrow {
+    transform: scaleX(-1);
+  }
+  :global([dir='rtl']) .door:hover .door-arrow {
+    transform: scaleX(-1) translateX(3px);
+  }
+  .door:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: -2px;
+  }
+
+  @media (max-width: 900px) {
+    .doors-row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    /* 要比上面的 .doors-item + .doors-item 權重高，第三格才不會留左線 */
+    .doors-item + .doors-item:nth-child(odd) {
+      border-inline-start: 0;
+    }
+    .doors-item:nth-child(n + 3) {
+      border-block-start: 1px solid var(--home-rule);
+    }
+  }
+  @media (max-width: 480px) {
+    .door {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0.6rem;
+      padding: 1rem 0.9rem 1.1rem;
+    }
+    .door-arrow {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .door,
+    .door-icon,
+    .door-arrow {
+      transition: none;
+    }
+    .door:hover .door-arrow {
+      transform: none;
+    }
+  }
+</style>
