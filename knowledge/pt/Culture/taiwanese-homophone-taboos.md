@@ -1,14 +1,14 @@
 ---
-title: 'Cultura dos tabus homofónicos de Taiwan: por que o "quatro" faz a sociedade inteira saltar andares'
-description: 'Da ausência do quarto andar nos hospitais ao leilão recorde da placa 8888, a sensibilidade dos taiwaneses aos homófonos atinge níveis mundiais'
+title: 'Cultura de tabus por homofonia em Taiwan: por que o "quatro" faz a sociedade inteira pular andares?'
+description: 'Botões de elevador pulam do 3º andar direto para o 5º, garçons referem-se a quatro clientes como "3+1", porque "quatro" soa parecido com "morte", levando toda a sociedade a evitar coletivamente. O Hospital Chang Gung de Linkou, localizado em Guishan, Taoyuan, empresta o nome do local; a placa "AMG-8888" foi leiloada em 2017 por NT$889.000. Envelopes vermelhos de casamento exigem números pares e evitam "4" e "8". No norte, a sensibilidade ao "quatro" é menos forte que no sul, então estabelecimentos comerciais adotam o denominador comum máximo e evitam uniformemente; de andares, cardápios a valores de envelopes vermelhos, números não são apenas números, mas veículos de esperança e medo.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'cultura de Taiwan',
-    'crenças populares',
-    'cultura homofónica',
-    'tabus numéricos',
+    'Cultura de Taiwan',
+    'Crenças populares',
+    'Cultura de homofonia',
+    'Tabus numéricos',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d88f480a1e1f7ae0'
 sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-04T21:31:30.665836+00:00'
 ---
 
 > **Resumo em 30 segundos**: em Taiwan, "quatro" = "morte" pela homofonia faz a sociedade inteira evitar colectivamente este número, elevadores saltam do 3.º para o 5.º andar, restaurantes perguntam "3+1 pessoas" em vez de "quatro pessoas". Em simultâneo, homófonos auspiciosos fazem a placa 8888 ser arrematada por 890 mil e os valores de envelopes vermelhos de casamento seguem uma numerologia complexa.

@@ -1,14 +1,14 @@
 ---
 title: 'Biodiversität'
-description: 'Taiwan macht mit einer Landfläche von nur 0,025 % der globalen Landmasse mehr als 50.000 Arten aus, die Walddecke beträgt 60,71 % und liegt mit Platz 33 im globalen Vergleich.'
+description: 'Obwohl die Insel nur 0,025 % der weltweiten Landfläche einnimmt, beherbergt sie über 50.000 Arten. Der Anteil endemischer Säugetiere liegt bei beachtlichen 71 %, und die Waldbedeckung von 60,71 % ist doppelt so hoch wie der globale Durchschnitt. Vom Meeresspiegel bis zum Gipfel des Jadebergs (Yushan) auf 3.952 Metern konzentriert ein vollständiger vertikaler ökologischer Gradient Klimazonen von den Tropen bis zur Arktis. Doch in diesem Hotspot lauern auch Krisen: Es gibt nur noch etwa 500 Steppenkatzen, und der Taiwan-Nebelparder gilt als ausgestorben. Im Gegensatz dazu konnte die Population der Spatelschwanzstörche durch internationale Schutzmaßnahmen von 288 auf 6.162 Tiere gesteigert werden – eine Erfolgsgeschichte der Artenschutzbemühungen.'
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
     'Biodiversität',
-    'endemische Arten',
-    'Naturschutz',
-    'Ökosysteme',
+    'Endemische Arten',
+    'Artenschutz',
+    'Ökosystem',
     'Umweltschutz',
   ]
 subcategory: '生態系統'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T02:40:23.581183+00:00'
+translatedAt: '2026-12-04T21:24:05.662356+00:00'
 ---
 
 # Biodiversität

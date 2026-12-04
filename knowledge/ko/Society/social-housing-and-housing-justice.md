@@ -1,9 +1,9 @@
 ---
-title: '사회주택과 주거 정의'
-description: '타이완은 사회주택 정책을 통해 어떻게 주거 정의를 실현하고 모든 사람이 안식처를 가질 수 있도록 하는가'
+title: '사회주택과 주거정의'
+description: "타이베이시 주택가격 소득비 16.43배, 일반 가정이 한 푼도 쓰지 않고 16년을 모아야 집을 살 수 있어, 주거가 대만에서 가장 시급한 정책 이슈 중 하나가 되었습니다. 2016년에 추진된 '8년 20만 호 사회주택'은 직접 건설 12만 호, 임대위탁관리 8만 호의 투트랙으로 진행되어, 정부가 2023년 말 기준으로 2024년 말까지 총 21만 3,980호, 달성률 107%에 달할 것으로 추산했습니다. 「주택법」은 사회주택의 최소 40%를 취약계층에게, 20%를 혼인·출산 가구에게 임대하도록 규정하고, 임대료는 시장 시세의 30~80%로 하며, 혼거 설계를 통해 빈곤 집중을 방지합니다."
 date: 2026-03-18
 category: 'Society'
-tags: ['사회주택', '주거정의', '주택정책', '임대관리', '도시재생']
+tags: ['사회주택', '주거정의', '주택정책', '임대위탁관리', '도시재생']
 subcategory: '人權與平等'
 author: 'Taiwan.md'
 readingTime: 13
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T07:53:56+08:00'
+translatedAt: '2026-12-04T20:07:35.005834+00:00'
 ---
 
 # 사회주택과 주거 정의

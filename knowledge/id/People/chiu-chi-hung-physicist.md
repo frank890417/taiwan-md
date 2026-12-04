@@ -1,14 +1,14 @@
 ---
-title: 'Chiu Chi-hung: Bangkit dari Kegagalan Web 2.0, Membangun Ulang Ekosistem Iklan Digital Taiwan dengan Berpikir Seperti Insinyur'
-description: 'Dokter Ilmu Komputer Universitas Jiao Tong Chiu Chi-hung, mengambil pelajaran dari kegagalan situs Web 2.0 funP, mendirikan cacaFly Holy Ocean Technology pada 2009. Ia membawa data dan teknologi ke industri iklan dengan pemikiran insinyur, menjadi agen iklan raksasa platform internasional seperti Facebook dan Google di Taiwan; sekaligus melalui peran sebagai Komite Keputusan Era Kekuatan, Penasehat Pemerintahan Kota Taipei, dan Ketua DMA, terus mendorong inovasi dan regulasi industri iklan digital Taiwan.'
+title: 'Chiu Chi-hung: Bangkit dari Kegagalan Web 2.0, Membentuk Kembali Ekosistem Iklan Digital Taiwan dengan Pola Pikir Insinyur'
+description: 'Bangkit dari kegagalan Web 2.0 yang menghabiskan hampir NT$20 juta, ia membentuk kembali industri iklan digital Taiwan dengan pola pikir seorang insinyur. Merupakan doktor Ilmu Komputer dari Universitas Nasional Chiao Tung, ia mendirikan situs jejaring sosial funP pada tahun 2006; setelah menghabiskan hampir NT$20 juta dalam tiga tahun, ia bertransformasi dan mendirikan cacaFly (Sheng Yang Technology) pada tahun 2009. Pada tahun 2011, perusahaannya menjadi agen iklan resmi Facebook di Taiwan, dan secara bertahap mendapatkan kemitraan dengan platform internasional seperti Google, LINE, Microsoft, serta Spotify, sekaligus membangun sub-merek seperti adHub dan TenMax. Ia pernah menjabat sebagai konsultan pemerintah Kota Taipei, mencalonkan diri sebagai komite pengambilan keputusan New Power Party, dan mendorong isu keamanan siber serta pemberantasan penipuan dalam kapasitasnya sebagai Ketua DMA. Belakangan ini, ia fokus pada pengembangan pemasaran AI dan Retail Media Network (RMN).'
 date: 2026-04-26
 category: 'People'
 tags:
   [
     'Iklan Digital',
-    'Startup Teknologi',
+    'Kewirausahaan Teknologi',
     'MarTech',
-    'Era Kekuatan',
+    'New Power Party',
     'Chiu Chi-hung',
     'cacaFly',
     'Pemasaran Kecerdasan Buatan',
@@ -23,10 +23,10 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-07-26T07:02:05+08:00'
+translatedAt: '2026-12-04T19:52:21.657491+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Dokter Ilmu Komputer Universitas Jiao Tong Chiu Chi-hung, dijuluki "Badak Air" (大河馬). Sejak kecil ia menunjukkan minat kuat pada pemrograman perangkat lunak, di SMA pernah meraih juara ketiga Olimpiade Sains Nasional, dan masuk Universitas Jiao Tong Nasional jurusan Teknik Informatika melalui jalur "Bakat Istimewa" [^4]. Tahun 2006, terpengaruh gelombang Web 2.0, ia bersama rekan mendirikan situs jejaring sosial funP (推推王), walau sempat gemilang namun gagal pada 2007 karena model bisnis tidak jelas, tiga tahun membakar dana hampir dua puluh juta [^8] [^10]. Tahun 2009, ia bangkit dari reruntuhan, mendirikan cacaFly Holy Ocean Technology, bermula dari agen iklan total Facebook Taiwan, berturut-turut meraih kualifikasi agen Google, LINE, Microsoft, Spotify, dan membangun adHub, TenMax, BeingDigital serta anak brand lain, membangun ekosistem iklan digital lokal Taiwan paling lengkap [^9] [^11]. Di luar pencapaian bisnis, Chiu Chi-hung juga aktif ke politik, pernah menjabat Penasehat Pemerintahan Kota Taipei, dan pada 2019 mendaftar calon Komite Keputusan Era Kekuatan, berusaha mereformasi politik dengan pemikiran teknologi sebagai "bos kiri" [^20] [^21]. Tahun-tahun terakhir, ia lebih agresif menyusun tata letak Pemasaran Kecerdasan Buatan (AI) dan Jaringan Media Ritail (RMN), terus memimpin transformasi industri MarTech Taiwan [^1] [^2] [^3].

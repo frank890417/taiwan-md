@@ -1,15 +1,15 @@
 ---
 title: 'Vivienda social y justicia habitacional'
-description: 'Cómo Taiwán logra la justicia habitacional a través de la política de vivienda social, para que todos tengan un lugar donde vivir con dignidad'
+description: 'La relación precio-ingreso de la vivienda en Taipéi es de 16,43 veces; una familia promedio necesitaría 16 años sin comer ni beber para comprar una casa, lo que convierte la vivienda en uno de los temas políticos más urgentes de Taiwán. El plan «8 años, 200 000 hogares de vivienda social» impulsado en 2016 avanza en dos vías: construcción directa de 120 000 unidades y arrendamiento gestionado de 80 000 unidades. A finales de 2023, el gobierno estimaba que para finales de 2024 se alcanzarían 213 980 hogares en total, con una tasa de cumplimiento del 107 %. La Ley de Vivienda establece que al menos el 40 % de la vivienda social se alquile a personas vulnerables, el 20 % a familias formadas por matrimonio y procreación, con alquileres del 30 % al 80 % del precio de mercado, y un diseño de convivencia mixta para evitar la concentración de pobreza.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'vivienda social',
-    'justicia habitacional',
-    'política de vivienda',
-    'arrendamiento y gestión delegada',
-    'renovación urbana',
+    'Vivienda social',
+    'Justicia habitacional',
+    'Política de vivienda',
+    'Arrendamiento gestionado',
+    'Renovación urbana',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T05:15:36+08:00'
+translatedAt: '2026-12-04T20:08:01.263400+00:00'
 ---
 
 # Vivienda social y justicia habitacional

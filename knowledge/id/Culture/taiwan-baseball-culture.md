@@ -1,17 +1,17 @@
 ---
 title: 'Budaya Bisbol Taiwan'
-description: 'Dari legenda Hongyeh hingga penderitaan dan keringat liga bisbol profesional Taiwan — bagaimana bisbol menjadi "olahraga nasional" Taiwan'
+description: 'Pada 25 Agustus 1968, anak-anak suku Bunun dari SD Hongye di Desa Yanping, Taitung, menggunakan pemukul kayu buatan sendiri untuk mengalahkan tim bintang bisbol junior Jepang dengan skor 7:0. Kemenangan ini membuka era keemasan bisbol Taiwan. Mulai dari kemenangan tim bisbol junior Jinlong dalam kejuaraan dunia tahun 1969, dimulainya liga profesional pada tahun 1990, masa sulit akibat skandal pengaturan skor, hingga panggung MLB dengan pencapaian 19 kemenangan berturut-turut oleh Wang Chien-ming; olahraga yang berasal dari Amerika Serikat ini membawa memori kolektif dan identitas masyarakat Taiwan, serta secara resmi disebut sebagai "Olahraga Nasional" sejak tahun 2000.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Bisbol',
-    'Liga Bisbol Profesional Taiwan',
-    'Hongyeh',
-    'Olahraga Nasional',
-    'Olahraga',
-    'Wang Jian-min',
-    'Efek Ohtani Shohei',
+    'bisbol',
+    'CPBL',
+    'Bisbol Junior Hongye',
+    'olahraga nasional',
+    'olahraga',
+    'Wang Chien-ming',
+    'efek Shohei Ohtani',
   ]
 subcategory: '運動文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-04T21:01:29.920533+00:00'
 ---
 
 # Budaya Bisbol Taiwan

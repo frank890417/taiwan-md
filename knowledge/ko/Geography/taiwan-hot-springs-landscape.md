@@ -1,23 +1,23 @@
 ---
 title: '대만의 온천 경관'
-description: '마녀탕에서 세계 15대 온천 왕국으로—판 충돌이 어떻게 이 섬의 치유 코드를 끓여냈는가'
+description: "1893년, 독일인 장뇌 상인 올리(Ollie)는 베이토우에서 한족들이 '마녀탕'이라 부르던 뜨거운 유황수를 발견했습니다. 3년 후, 일본인 히라타 겐고가 '텐구안'을 개업하며 대만 최초의 온천 여관이 탄생했습니다. 유라시아 판과 필리핀해 판이 매년 7~8cm씩 충돌하면서 섬 전역에 150개 이상의 온천 지점이 형성되었으며, 이는 세계 15위권 내의 높은 밀도입니다. 베이토우의 화산 온천, 자오시의 평지 미인탕, 즈번의 협곡 야외 온천, 대만 유일의 검은 진흙 온천인 관쯔링 온천 등은 연간 수백억 대의 부가가치를 창출하는 관광 산업을 이끌고 있습니다."
 date: 2026-03-23
-tags: ['온천', '지질', '화산', '온천문화', '관광', '판운동']
-subcategory: '氣候與溫泉'
 category: 'Geography'
+tags: ['온천', '지질', '화산', '온천 문화', '관광', '판 구조 운동']
+subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:5501454d0b0366dd'
-sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-04-14T19:23:57+08:00'
 lastVerified: 2026-03-23
 lastHumanReview: false
 difficulty: 'beginner'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/台灣溫泉地景.md'
+sourceCommitSha: '86c13b3fa6'
+sourceContentHash: 'sha256:5501454d0b0366dd'
+sourceBodyHash: 'sha256:7e3bd7915270078d'
+translatedAt: '2026-12-04T20:25:41.852073+00:00'
 ---
 
 # 대만의 온천 경관

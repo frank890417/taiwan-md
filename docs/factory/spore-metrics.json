@@ -7935,6 +7935,30 @@
       "comments": 21,
       "shares": 108,
       "source": "x"
+    },
+    {
+      "spore": 177,
+      "dPlus": 3,
+      "at": "2026-12-05 06:43",
+      "batch": "batch-2026-12-05-2-spores",
+      "views": 1600,
+      "likes": 73,
+      "reposts": 16,
+      "comments": null,
+      "shares": 9,
+      "source": "harvest"
+    },
+    {
+      "spore": 179,
+      "dPlus": 1,
+      "at": "2026-12-05 06:43",
+      "batch": "batch-2026-12-05-2-spores",
+      "views": 2200,
+      "likes": 141,
+      "reposts": 24,
+      "comments": null,
+      "shares": 9,
+      "source": "harvest"
     }
   ]
 }

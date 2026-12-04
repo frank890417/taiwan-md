@@ -332,6 +332,29 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 twmd-feedback-triage — 替一個分支補上讀者在哪一頁，沒人問另外三個分支，三個月後換個 type 又長一次
+
+- **pattern**: `newtopic-issue-cannot-point-at-the-page-the-reader-was-on`
+- **原則**：`triage.mjs` 四個 type 各自組 issue body，替其中一支補欄位時，同一個 commit 要掃另外三支有沒有同一個洞。這種缺口不會報錯、不會讓任何檢查變紅，只會等下一個真實讀者先被影響到才現形——而現形的方式是維護者讀完 issue 不知道讀者在講哪一頁
+- **觸發**：2026-12-05 07:2x。菜國人從首頁送出「除了聲景 可增加圖庫」，開成 [issue #2164](https://github.com/frank890417/taiwan-md/issues/2164)。他的 `source_url`（`https://taiwan.md/`）在 Supabase 與 `docs/feedback/archive/2026-12/` 都在，沒有跨進 issue；`newtopic` 走分類欄那條路，`category` 空就只印「(未分類)」→ memory/2026-12-05-071512-twmd-feedback-triage.md
+- **instances**：
+  - 2026-09-16 twmd-feedback-triage：`idea` 分支同一個洞（`bug` 有「問題頁面 URL」、`content` 有 `articleRef()`，只有 `idea` 三者皆無），當時比照 `bug` 補上並記為 held fact ≠ delivered fact 第五次，但沒有掃 `newtopic` → FEEDBACK-TRIAGE-PIPELINE v1.10
+- **候選修法**（純機械、零判斷）：`newtopic` 分支比照 v1.10 的 `idea` 補印「來源頁面 URL」區塊，`source_url` 空就整段不出現，不留空欄位
+- **可能層級**：Taiwan.md-specific（綁 `triage.mjs` 四分支），同時是 REFLEXES #97 的新 instance
+- **相關**：REFLEXES #97 交接面完整性、#15 反覆浮現要儀器化（本線慣例是絆到第二次才落地）
+- **verification_count**: 1（本 slug 第 1 次；#97 家族接續 v1.10 那一輪）
+
+### 2026-12-05 twmd-babel-nightly — 落後的工作樹會產出重複工作，而重複工作造成的衝突又讓它繼續落後
+
+- **pattern**: `stale-worktree-feeds-production-loop`
+- **原則**：工作樹落後不只讓讀取變舊（#67 子規則的讀取面、寫入面），在有常駐產線的樹上它還會產出：產線看不到 origin 已合併的東西就重做一份，重做的那份跟 origin 撞衝突，推送與合併一起停，樹因此更落後。處置已決的衝突形狀，決定要寫進會在無人時動手的那支程式，不能只住在待決佇列的已決區
+- **觸發**：2026-12-05 00:43。投稿者三份譯文 12-04 08:46 在 origin 合併（PR #2120／#2121／#2122），本機已落後；dispatcher 10:44 起各翻一份；push-every 每兩分鐘 add/add abort，35 篇卡 17 小時。OBSERVER-QUEUE #67（已決 B）早已規定留投稿者版本 → memory/2026-12-05-005113-twmd-babel-nightly.md；修法 `f015e69c4b`
+- **instances**：
+  - 2026-12-04 twmd-babel-nightly：落後三十幾個 commit 時算出的 exclude 清單把〈美麗島事件〉十二語全擋（派工層被舊樹餵）→ memory/2026-12-04-005232-twmd-babel-nightly.md §Beat 5
+- **可能層級**：通用反射（#67 子規則新維度：產出面＋自鎖）
+- **相關**：REFLEXES #67 子規則「工作樹本身可以是過期快照」。差在那條只談讀與寫一份檔，這條是常駐產線在舊樹上持續產出、且產出物本身阻止樹更新
+- **verification_count**: 2
+
 ### 2026-12-04 semiont-mainline — 逐字稿的時間戳是 UTC，我當成台北時間寫進了引言出處
 
 - **pattern**: `transcript-timestamp-is-utc`
@@ -1345,6 +1368,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
   - 2026-09-23 twmd-spore-harvest-am 同形狀第二次（pid 已換＝中間重啟過），當班找到根因與零判斷修法 → memory/2026-09-23-064834-twmd-spore-harvest-am.md
   - 2026-11-21 twmd-spore-harvest-am 第三種長相：四次探針 `[]`，Chrome pid 428 沒有 `--no-startup-window`（20 個 process、閒置），`open -a "Google Chrome"` 後重探仍空，`osascript` 問視窗數 AppleEvent 逾時（-1712）。兩態分流照跑後仍空，才交哲宇；當輪 0 產出 → memory/2026-11-21-064130-twmd-spore-harvest-am.md
   - 2026-12-04 twmd-spore-harvest-am 第三種長相第二次（中間 11-30 也是空陣列，12-01〜12-03 沒有班）：Chrome pid 428 自 11-17 未重啟、沒有 `--no-startup-window`、19 個 process，`open -a "Google Chrome"` 等 15 秒重探仍空。照 pipeline escalation 這是連兩班失敗，要人處理擴充功能那一層 → memory/2026-12-04-064227-twmd-spore-harvest-am.md
+  - 2026-12-05 twmd-spore-harvest-am 第三種長相第三次（11-30、12-04、12-05 連三班）：pid 428 仍是 11-17 那個、17 個 helper，`open -a` 等 15 秒重探仍空。內建瀏覽器沒有 Threads 登入態，改走登出視角讀 #177、#179 的數字與頂層留言，本班有產出；動態頁兩分頁、巢狀層、X 自 11-29 起約六天沒人看。escalation 表寫「連 3 次暫停 routine」，但登出視角還在產出，本班沒暫停，交哲宇重啟 Chrome 或重登擴充功能 → memory/2026-12-05-064141-twmd-spore-harvest-am.md
 - **修補候選**：(a) SPORE-HARVEST-PIPELINE §Chrome MCP unattended 注意事項 加一段「連不上時的兩態分流」：先 `ps aux | grep "[G]oogle Chrome" | grep -- --no-startup-window`，命中就 `open -a "Google Chrome"` 等 8 秒重探，重探仍空才是真的要人；(b) 同段的 login-state probe 已是「環境前置條件要單獨升 handoff」的先例，本條是同一層的第二個前置條件，兩者可併成一份開跑前環境對賬。
 - **可能層級**：SPORE-HARVEST-PIPELINE 操作規則（兩態分流）；REFLEXES #38 子規則候選（一個空值承載「壞了」與「沒視窗」兩種處置相反的根因）
 - **相關**：REFLEXES #38 混維度（本條是探針空值層的變體，跟 (g)「零維度」同形——最容易被讀成「沒救了」的那個值）、#99 尺先驗再用（換第二把尺確認不是探針壞掉才動手）、#82 proxy signal（`list_connected_browsers` 量的是「有沒有註冊」，不是「Chrome 活不活著」，兩者之間隔著一個視窗）、#70 routine fragility surface 四 tier（本條把一個 Tier「要人」的故障降成「當班可自理」）

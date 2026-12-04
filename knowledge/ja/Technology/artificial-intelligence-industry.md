@@ -1,9 +1,9 @@
 ---
 title: 'AI人工知能産業'
-description: 'NVIDIAチップの製造からAIエコシステムの構築へ、台湾はAI時代にどう自らの位置づけを見出すか'
+description: '2024年、TSMCのAI関連収益が総収益の50%を超え、NVIDIAやAMDのチップも台湾で製造されています。しかし、「他社のチップ製造を担う」ことから「自らAIを活用する」ことへの転換は容易ではありません。行政院は、計算力の拡大、フィールドの構築、人材の誘致、アプリケーションの展開という4つの戦略を打ち出していますが、依然として7割の企業が本格的なAI導入に至っていません。雲象（Cloud Vision）の病理画像診断からデルタ電子（Delta Electronics）のAI品質検査まで、台湾はハードウェアとソフトウェアの統合および垂直的な応用によって自らの立ち位置を模索しており、同時に人材獲得競争や米中科技戦という試練にも直面しています。'
 date: 2026-03-20
 category: 'Technology'
-tags: ['テクノロジー', 'AI', '人工知能', '科技産業']
+tags: ['テクノロジー', 'AI', '人工知能', 'テクノロジー産業']
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-04T21:21:44.054030+00:00'
 ---
 
 > **30秒概観：** 台湾はTSMCによるNVIDIA AIチップの製造により、世界のAIハードウェアサプライチェーンで重要な地位を占める。2023年の生成AI爆発的普及後、台湾は「他社のためにチップを作る」から「いかにAIを活用するか」へと考え始め、政府がAI四大戦略を推進するも、依然として七割の企業がAI導入のハードルを越えられていない。台湾は今、ハードウェア受託製造からAI応用イノベーションへの転換を図っている。

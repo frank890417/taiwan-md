@@ -1,15 +1,15 @@
 ---
-title: 'Logement social et justice habitationnelle'
-description: 'Comment Taïwan parvient à la justice habitationnelle grâce aux politiques de logement social, garantissant à chacun un lieu d’hébergement digne'
+title: 'Logements sociaux et justice résidentielle'
+description: "Le ratio prix de l'immobilier/revenu à Taipei est de 16,43, ce qui signifie qu'une famille ordinaire devrait épargner sans rien dépenser pendant seize ans pour pouvoir acheter un logement. Le logement est devenu l'un des enjeux politiques les plus urgents à Taïwan. Lancé en 2016, le programme « 200 000 logements sociaux en 8 ans » repose sur une double approche : la construction directe de 120 000 unités et la gestion locative de 80 000 unités. Le gouvernement prévoit qu'à la fin de 2024, le total atteindra 213 980 unités, soit un taux de réalisation de 107 %. La « Loi sur le logement » stipule qu'au moins 40 % des logements sociaux doivent être loués aux populations vulnérables et 20 % aux familles avec enfants, avec des loyers compris entre 30 % et 80 % du prix du marché, tout en adoptant une conception de mixité sociale pour éviter la concentration de la pauvreté."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'logement social',
-    'justice habitationnelle',
+    'justice résidentielle',
     'politique du logement',
-    'location publique',
-    'rénovation urbaine',
+    'gestion locative',
+    'renouvellement urbain',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T05:15:36+08:00'
+translatedAt: '2026-12-04T20:18:44.760292+00:00'
 ---
 
 # Logement social et justice habitationnelle

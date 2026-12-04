@@ -1,250 +1,250 @@
 ---
-title: 'Boletín electoral: la referencia equitativa distribuida por el Estado y la separación de la propaganda de campaña autofinanciada'
-description: "El grueso boletín que cada elector recibe antes de votar es el resultado de una evolución de diseño acumulada desde 1980. La lógica de separación entre lo distribuido por el Estado y lo autofinanciado por los candidatos desvincula lo que 'los candidatos quieren decir' de la influencia de los anunciantes, constituyendo uno de los componentes más económicos y más ignorados de la infraestructura democrática de Taiwán."
+title: 'Boletín Electoral: El estándar de equidad proporcionado por el Estado y la distinción con la propaganda financiada por los candidatos'
+description: 'Según el artículo 47 de la Ley de Elecciones y Revocaciones de Cargos Públicos, las autoridades electorales deben compilar fotos, trayectoria y propuestas de los candidatos en un boletín enviado a cada hogar dos días antes de la votación; este sistema existe desde 1980.'
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
-subcategory: '選舉制度'
 tags:
   [
-    'Boletín electoral',
-    'Ley de Elección y Destitución de Funcionarios Públicos',
-    'CEC',
-    'Propaganda de campaña',
-    'Elecciones 2026',
+    'Boletín Electoral',
+    'Ley de Elecciones y Revocaciones de Cargos Públicos',
+    'Comisión Electoral Central',
+    'propaganda electoral',
+    'elecciones 2026',
   ]
-readingTime: 10
+subcategory: '選舉制度'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-05-28T05:08:34+08:00'
+translatedAt: '2026-12-05T01:50:18+08:00'
 ---
 
-A principios de noviembre de 2026, los buzones de los votantes de todo Taiwán recibirán un grueso «boletín electoral».
+A principios de noviembre de 2026, los buzones de los votantes en todo Taiwán recibirán un grueso «Boletín Electoral».
 
-La portada lleva el sello de la CEC (Comisión Electoral Central), y en su interior se recogen las propuestas políticas, formación académica y experiencia de todos los candidatos de esa elección. Cuando un joven de 18 años que vota por primera vez abre ese boletín, está entrando en contacto con la infraestructura democrática más barata y más eficaz de Taiwán: un material impreso que desvincula lo que «los candidatos quieren decir» de la influencia de los anunciantes.
+La portada lleva el sello de la Comisión Electoral Central (CEC) y en su interior se encuentran las propuestas políticas, la formación académica, la trayectoria profesional y los planes de campaña de todos los candidatos de esta elección. En el momento en que un joven de 18 años abre este boletín por primera vez para votar, está entrando en contacto con la infraestructura democrática más económica y eficaz de Taiwán: una publicación impresa que separa lo que «el candidato quiere decir» de la influencia de los anunciantes.
 
-La gran mayoría de los votantes lo hojearán unas páginas y lo tirarán al contenedor de reciclaje. Pero este aparente folleto común esconde una evolución institucional acumulada desde 1980, una elección de diseño deliberada: el Estado asume el coste mínimo para que todos los candidatos sean «escuchados», y los propios candidatos cubren los gastos adicionales de quienes desean ser escuchados aún más. La lógica de separación entre lo distribuido por el Estado y lo autofinanciado por los candidatos lleva acumulándose desde entonces.
+La gran mayoría de los votantes pasarán unas pocas páginas y lo tirarán al contenedor de reciclaje. Sin embargo, detrás de este folleto aparentemente ordinario se encuentra una evolución institucional acumulada desde 1980; es una elección de diseño clara: el Estado asume el coste mínimo para que todos los candidatos «sean escuchados», mientras que cada candidato asume los gastos adicionales si desea ser escuchado con más fuerza. La lógica de división entre lo proporcionado por el Estado y lo financiado por el candidato se ha ido consolidando desde entonces.
 
-El boletín electoral es uno de los componentes más concretos, más visibles y más ignorados de la infraestructura democrática de Taiwán.
+El boletín electoral es la pieza más concreta, visible y, a la vez, más ignorada de la infraestructura democrática de Taiwán.
 
-## Fundamento legal: tres artículos de la Ley de Elección y Destitución
+## Base legal: tres artículos escritos en la Ley de Elecciones y Revocaciones
 
-El boletín electoral no es una costumbre administrativa, sino una obligación electoral expresamente establecida por la ley.
+El boletín electoral no es una costumbre administrativa, sino una obligación electoral establecida por ley.
 
-El artículo 47 de la _Ley de Elección y Destitución de Funcionarios Públicos_ establece: la comisión electoral deberá recopilar los datos de cada candidato —número de orden, fotografía, nombre, fecha de nacimiento, sexo, lugar de nacimiento, partido que lo respalda, formación académica, experiencia y propuestas políticas—, compilar el boletín electoral y hacerlo llegar a cada domicilio del distrito electoral dos días antes de la votación[^1].
+El artículo 47 de la Ley de Elecciones y Revocaciones de Cargos Públicos establece: la comisión electoral debe recopilar datos como el número de orden, fotografía, nombre, fecha y lugar de nacimiento, sexo, partido político de recomendación, formación académica, trayectoria profesional y propuestas políticas de cada candidato para compilar el boletín electoral y entregarlo en cada hogar del distrito electoral dos días antes del día de la votación[^1].
 
-El artículo 48 establece las normas para completar la formación y la experiencia, así como los límites de caracteres; el artículo 49 define los límites legales del contenido de las propuestas políticas —no podrá incluir contenido que «incite a otros a cometer delitos de sedición o traición», «delitos previstos en otras leyes penales» ni «situaciones que violen lo dispuesto en el artículo 51», entre otros[^2].
+El artículo 48 regula las normas de llenado y los límites de palabras para la formación y trayectoria; el artículo 49 establece los límites de legalidad del contenido de las propuestas —no pueden incluir contenidos como «incitar a otros a cometer delitos de sedición o traición», «cometer delitos tipificados en otras leyes penales» o «violar las circunstancias previstas en el artículo 51»[^2].
 
-Estos tres artículos, aparentemente áridos, constituyen el esqueleto de todo el sistema del boletín electoral: **el Estado tiene la obligación de imprimir, de entregar y de velar por un contenido mínimo; los candidatos tienen la obligación de presentar información y de ser responsables de lo que consignan**.
+Estos tres artículos pueden parecer áridos, pero son la columna vertebral de todo el sistema del boletín: **el Estado tiene la obligación de imprimir, de entregar y de supervisar el límite inferior del contenido; el candidato tiene la obligación de entregar sus datos y de ser responsable de lo que escribe**.
 
-La mayor diferencia con la propaganda de campaña radica aquí. La propaganda de campaña es expresión propia del candidato (regulada por el artículo 49 de la _Ley de Elección y Destitución_ y por la _Ley de Donaciones Políticas_, aunque con relativa flexibilidad), mientras que el boletín electoral es un documento oficial enviado por el Estado: una vez impreso y distribuido, lleva la legitimidad formal de un órgano estatal. Y precisamente por esa legitimidad, la revisión de contenido debe ser rigurosa, pero no tanto como para convertirse en censura.
+Aquí radica la mayor diferencia con la propaganda electoral. La propaganda es el discurso propio del candidato (regulado por los artículos 49 de la Ley de Elecciones y Revocaciones y la Ley de Donaciones Políticas, pero de forma relativamente flexible), mientras que el boletín electoral es un documento oficial enviado en nombre del Estado; una vez impreso y enviado, conlleva la legitimidad formal de un organismo estatal. Debido a esta legitimidad, la revisión del contenido debe ser rigurosa, pero no tanto como para convertirse en censura de la libertad de expresión.
 
-## Cómo se elabora el boletín electoral: una carrera de relevos de seis semanas
+## Cómo se elabora el boletín: una carrera de relevos de seis semanas
 
-Si se pregunta a un funcionario electoral veterano «cómo se elabora el boletín electoral», le dirá que es una carrera de relevos de aproximadamente seis semanas. Cada tramo tiene un plazo legal definido, un margen de error claro y una atribución de responsabilidad precisa.
+Si le preguntas a un veterano del personal electoral «cómo se hace el boletín», te dirá que es una carrera de relevos de unas seis semanas. Cada etapa tiene un cronograma legal definido, un margen de error claro y una asignación de responsabilidades precisa.
 
-**Primer relevo: los candidatos entregan sus textos.** Al inscribirse como candidatos, estos rellenan los campos reglamentarios de formación académica, experiencia y propuestas políticas. La formación se divide en «máximo nivel educativo» y «segundo nivel educativo más alto»; la experiencia se divide en «las dos experiencias principales más recientes»; las propuestas políticas tienen un límite de caracteres (que varía según el tipo de elección: las elecciones legislativas permiten unas 1.000 palabras, las de concejal municipal unas 600, y las de jefe de aldea aún menos)[^3].
+**Primer relevo: la entrega de datos por los candidatos.** Al registrarse para la candidatura, los aspirantes completan sus campos de formación, trayectoria y propuestas según las normas. La formación se divide en «máximo nivel académico» y «segundo nivel académico»; la trayectoria se divide en «dos experiencias principales más recientes»; y las propuestas tienen un límite de palabras (dependiendo de la categoría electoral: para legisladores son unas 1,000 palabras, para concejales municipales unas 600, y para líderes de aldea o barrio, incluso menos)[^3].
 
-Al rellenar los campos, los candidatos deben ser conscientes de que ese contenido será enviado a cada domicilio de los votantes en forma de boletín oficial del Estado. Si escriben algo demasiado genérico, nadie lo leerá; si es demasiado incendiario, será rechazado; si es falso, será denunciado. Esta tensión es, en sí misma, parte del diseño institucional.
+Al escribir, el candidato debe ser consciente de que este contenido llegará a cada hogar en forma de boletín estatal. Si es demasiado vago, nadie querrá leerlo; si es demasiado incendiario, será rechazado; si no es veraz, será denunciado. Esta tensión es parte del diseño institucional.
 
-**Segundo relevo: revisión formal por parte de la CEC y las comisiones electorales locales.** Tras recibir los textos de los candidatos, la CEC (para elecciones centrales) o las comisiones electorales locales (para elecciones locales) realizan una revisión formal. La revisión formal significa examinar «si el formato cumple la normativa», «si el número de caracteres excede el límite» y «si se incumplen las cláusulas prohibitivas», **sin evaluar «si las propuestas políticas son viables» ni «si la formación y la experiencia son reales»**[^4].
+**Segundo relevo: la revisión formal de la CEC y las comisiones locales.** Tras recibir los datos, la Comisión Electoral Central (para elecciones nacionales) o las comisiones locales (para elecciones locales) realizan una revisión formal. La llamada «revisión formal» significa verificar si «el formato cumple con la normativa», si «el número de palabras excede el límite» y si «se infringen cláusulas prohibitivas». **No se revisa si «las propuestas son viables» o si «la trayectoria es real»**[^4].
 
-Esta división es importante. Si la CEC evaluara activamente «si las propuestas políticas son viables», se convertiría en un órgano estatal que juzga qué posturas políticas pueden difundirse, lo que equivaldría a censura. Por tanto, la revisión de la CEC se queda en el plano formal: ¿las palabras que escribiste cumplen el límite de caracteres? ¿Tus propuestas no incitan a la sedición? ¿El campo de formación académica incluye el nombre de la institución? En cuanto a si ese nombre de institución es real, si las propuestas son vacías o si la experiencia está inflada, eso corresponde a los votantes, los medios de comunicación y la fiscalía verificarlo a posteriori.
+Esta división de funciones es crucial. Si la CEC decidiera proactivamente si «una propuesta es viable», se convertiría en un organismo estatal que juzga qué ideas políticas pueden ser comunicadas, lo que equivaldría a censura. Por ello, la revisión de la CEC se detiene en el plano formal: ¿tus caracteres cumplen con el límite? ¿tus propuestas incitan a la sedición? ¿tu campo académico incluye el nombre de una institución? Si el nombre de la escuela es real, si las propuestas son vacías o si la trayectoria está inflada, eso es algo que los votantes, los medios y la justicia verificarán posteriormente.
 
-**Tercer relevo: sorteo para determinar el número de orden.** El número de orden de los candidatos se determina por sorteo, y ese número también define el orden de las páginas en el boletín: el número 1 aparece primero, el número 2 después, y así sucesivamente. El formato de página de todos los candidatos es idéntico (este es el núcleo del principio de equidad), pero el orden de lectura lo determina el sorteo, de modo que «los candidatos con números más bajos tienen mayor probabilidad de ser leídos» es un hecho estructural[^5].
+**Tercer relevo: sorteo del número de orden.** El número de orden de los candidatos se decide por sorteo, lo cual determina también el orden de aparición en el boletín: el número 1 va primero, el 2 después, y así sucesivamente. El formato de la página es idéntico para todos (núcleo del principio de equidad), pero el orden de lectura viene dado por el sorteo; por tanto, es un hecho estructural que «los candidatos con números de orden bajos tienen una mayor probabilidad de ser leídos»[^5].
 
-**Cuarto relevo: impresión y corrección de pruebas.** La CEC compila los datos de todos los candidatos en un diseño de página y lo envía a la imprenta. El número de ejemplares se calcula en función del número de electores (uno por elector) más las copias para los colegios electorales y las de archivo; en elecciones nacionales se imprimen fácilmente más de 20 millones de ejemplares[^6]. La corrección de pruebas la realizan de forma conjunta el personal especializado de la CEC y la imprenta: un solo error tipográfico puede generar controversia.
+**Cuarto relevo: impresión y corrección.** La CEC compila los datos de todos los candidatos en maquetas y las envía a la imprenta. El número de copias se calcula según el número de votantes (una copia por elector) + copias para el personal de las mesas de votación + copias de archivo; en elecciones nacionales, esto supera fácilmente las 20 millones de copias[^6]. La corrección es doble: realizada por personal especializado de la CEC y por la imprenta; un solo error tipográfico puede generar controversia.
 
-**Quinto relevo: entrega.** Por ley, debe entregarse a cada domicilio del distrito electoral **dos días antes** de la votación. En la práctica, la CEC colabora con el servicio postal, movilizando a un gran número de carteros para una distribución intensiva la semana previa a la elección. La obligación legal de «entregar a cada domicilio» se refiere a la entrega según la dirección del registro de hogar (_hukou_), de modo que los votantes cuya residencia real no coincide con la dirección registrada pueden no recibirlo; este es uno de los puntos ciegos estructurales del sistema.
+**Quinto relevo: entrega.** Por ley, debe entregarse en cada hogar del distrito electoral **dos días antes** del día de la votación. En la práctica, la CEC colabora con el servicio postal para movilizar a una gran cantidad de carteros en la semana previa. La obligación legal de «entrega en cada hogar» se refiere al domicilio registrado, por lo que los votantes cuyo domicilio fiscal difiere de su residencia real podrían no recibirlo; este es uno de los puntos ciegos estructurales del sistema.
 
-**Sexto relevo: el último boletín el día de la votación.** En los colegios electorales también se exhibe una versión ampliada del boletín electoral, de modo que los votantes que no lo hayan leído o no lo hayan recibido puedan consultar la información de los candidatos en el último momento antes de votar.
+**Sexto relevo: el último boletín del día de la votación.** En las propias mesas de votación también se colocan versiones ampliadas del boletín para que aquellos votantes que no lo leyeron o no lo recibieron puedan ver la información de los candidatos en el último momento antes de votar.
 
-Seis semanas, cinco traspasos, veinte millones de ejemplares impresos, un plazo legal estricto. Esta carrera de relevos se repite aproximadamente cada cuatro años (los calendarios de elecciones de gobernador de condado/diputado legislativo/presidente se solapan) y casi nunca ha fallado gravemente.
+Seis semanas, cinco traspasos, veinte millones de impresiones y un plazo legal estricto. Esta carrera de relevos se repite cada cuatro años (con calendarios alternos para alcaldes/prefectos, legisladores y presidencia) y casi nunca comete errores graves.
 
-## ¿Por qué el contenido del boletín lo rellenan los propios candidatos?
+## ¿Por qué el contenido es completado por los propios candidatos?
 
-La formación académica, la experiencia y las propuestas políticas del boletín electoral **las rellenan íntegramente los propios candidatos**. La CEC no verifica, no corrige ni comenta; solo realiza una revisión formal.
+La formación académica, la trayectoria y las propuestas del boletín **son completadas íntegramente por los candidatos**. La CEC no verifica la veracidad, no edita el estilo ni emite juicios; solo realiza la revisión formal.
 
-Este diseño puede generar inquietud a primera vista: si los candidatos escriben su propio contenido, ¿quién garantiza que sea verdad?
+A primera vista, este diseño puede generar inquietud: si el candidato escribe lo que quiere, ¿quién garantiza que sea verdad?
 
-La respuesta es: **la ley + los medios de comunicación + las organizaciones civiles + la persecución posterior a la elección**.
+La respuesta es: **la ley + los medios + las organizaciones civiles + la persecución judicial post-electoral**.
 
-Si un candidato declara una formación académica falsa en el boletín, puede incurrir en el delito de inducir a error a un funcionario público para registrar datos falsos, previsto en el artículo 214 del _Código Penal_: dado que el boletín es un documento oficial impreso y distribuido tras la revisión de la CEC, proporcionar datos falsos equivale a inducir a ese órgano público a registrar información inexacta. De hecho, ha habido casos históricos de candidatos procesados e incluso condenados por formación académica falsa en el boletín[^7].
+Si un candidato incluye formación académica falsa en el boletín, podría incurrir en el delito de «hacer que un funcionario público registre datos falsos» según el artículo 214 del Código Penal, ya que el boletín es un documento oficial publicado tras la revisión de la CEC. Históricamente, ha habido casos de candidatos procesados o incluso condenados por información falsa en su boletín[^7].
 
-Pero este mecanismo de verificación es **posterior**. Antes de la votación, los medios de comunicación, las organizaciones civiles y las campañas rivales supervisan el contenido del boletín y, si detectan irregularidades, las hacen públicas; tras la elección, si se descubre una falsedad significativa, se puede interponer una demanda de nulidad del resultado. La verificación previa recae en la propia responsabilidad del candidato sobre la veracidad; la verificación posterior recae en la sociedad y el poder judicial.
+Sin embargo, este mecanismo de control es **posterior**. Antes de la votación, los medios, las organizaciones civiles y los rivales políticos vigilan el contenido para detectar irregularidades; tras la votación, si se descubre una falsedad grave, se puede interponer una demanda de nulidad de la elección. La responsabilidad de la veracidad recae en el candidato antes del proceso, mientras que la verificación recae en la sociedad y la justicia después de este.
 
-Esta división es coherente con la filosofía de diseño del sistema de nombramiento de los miembros de la CEC («organizar elecciones de la forma menos susceptible de ser monopolizada por cualquier fuerza política»): el órgano estatal no actúa como «juez de la verdad», sino que distribuye la responsabilidad de juicio entre distintos actores: los candidatos asumen su propia responsabilidad, los medios y las organizaciones civiles verifican a posteriori, el poder judicial persigue a posteriori. La CEC solo vela por el cumplimiento formal mínimo[^8].
+Esta filosofía es coherente con el diseño de la composición de los miembros de la CEC (diseñada para que sea «difícil que cualquier fuerza política monopolice las elecciones»): el organismo estatal no actúa como «juez de la verdad», sino que distribuye la responsabilidad de juicio entre distintos actores: el candidato asume su responsabilidad, los medios y la sociedad civil verifican después, y la justicia procesa posteriormente. La CEC solo custodia el límite formal[^8].
 
-## Boletín vs. propaganda de campaña: la separación de dos fondos de financiación
+## Boletín vs. Propaganda: la división de dos fondos de financiación
 
-Este es el diseño más fácilmente pasado por alto, pero lógicamente más refinado, del sistema electoral taiwanés: **el boletín electoral lo distribuye el Estado; la propaganda de campaña la financian los propios candidatos**.
+Este es el diseño más sofisticado y menos comprendido del sistema electoral taiwanés: **el boletín es proporcionado por el Estado y la propaganda es financiada por el candidato**.
 
-Los gastos de impresión y envío del boletín electoral se cubren con el presupuesto estatal; los candidatos no pagan ni un céntimo. Las secciones de formación, experiencia y propuestas políticas son completamente iguales para todos los candidatos: tanto si se trata de un legislador en su cuarto mandato consecutivo como de un candidato novato que se presenta por primera vez, el tamaño de la página en el boletín es el mismo.
+Los costes de impresión y envío del boletín son cubiertos por el presupuesto estatal; el candidato no paga nada. En cuanto al espacio para formación, trayectoria y propuestas, todos los candidatos son absolutamente iguales, sin importar si eres un legislador con cuatro mandatos o un principiante que se presenta por primera vez: el tamaño de tu sección es idéntico.
 
-La propaganda de campaña (volantes, vallas publicitarias, vehículos con altavoces, anuncios) corre íntegramente por cuenta de los candidatos, sujeta al límite máximo de gastos de campaña establecido en el artículo 38 de la _Ley de Elección y Destitución de Funcionarios Públicos_[^9] y a la regulación de las fuentes de ingresos de la _Ley de Donaciones Políticas_[^10]. Los candidatos con más recursos pueden gastar más en propaganda de campaña, pero sin importar cuánto gasten, su espacio en el boletín electoral es exactamente igual que el de su oponente más pobre.
+La propaganda electoral (folletos, carteles, vehículos publicitarios, anuncios) es pagada íntegramente por el candidato, sujeta al límite de gastos de campaña del artículo 38 de la Ley de Elecciones y Revocaciones[^9] y a las normas sobre fuentes de ingresos de la Ley de Donaciones Políticas[^10]. Un candidato rico puede gastar mucho más en propaganda, pero sin importar cuánto gaste, su espacio en el boletín electoral será exactamente igual al de su oponente más pobre.
 
-El espíritu de este diseño de doble vía es: **el Estado garantiza que cada candidato sea escuchado en un nivel mínimo (el boletín), y el mercado determina el volumen adicional (la propaganda autofinanciada)**. No es «igualitarismo» (exigir que todos los candidatos gasten lo mismo), ni es «laissez-faire» (dejar que los candidatos gasten lo que quieran), sino un diseño mixto de «garantía mínima + libre competencia».
+El espíritu de este diseño dual es: **el Estado garantiza que cada candidato tenga una voz mínima (el boletín), mientras que el mercado determina el volumen de voz adicional (la propaganda financiada)**. No es «igualitarismo» (exigir que todos gasten lo mismo) ni «laissez-faire» (dejar que cada uno gaste lo que quiera), sino un diseño híbrido de «garantía mínima + competencia libre».
 
-Paradójicamente, el boletín y la propaganda autofinanciada suelen usar la misma fotografía y los mismos esloganes de campaña: los candidatos toman el contenido del boletín como el «mínimo común denominador» de su discurso electoral y luego lo amplifican mediante propaganda autofinanciada. Así, lo que se lee en el boletín suele aparecer también en volantes, vallas y anuncios de Facebook. La referencia mínima distribuida por el Estado se convierte, a la inversa, en la base del contenido de la propaganda autofinanciada de los candidatos.
+Curiosamente, el boletín y la propaganda suelen usar la misma foto y el mismo eslogan; los candidatos utilizan el contenido del boletín como el «mínimo común denominador» de su discurso para luego amplificarlo mediante su propia propaganda. Por tanto, lo que lees en el boletín suele aparecer también en folletos, carteles o anuncios de Facebook. El estándar mínimo proporcionado por el Estado se convierte, a la inversa, en la base del contenido de la propaganda privada.
 
-## De 1980 a 2026: la evolución del diseño del boletín electoral
+## De 1980 a 2026: la evolución del diseño del boletín
 
-El fundamento legal del boletín electoral se remonta a la _Ley de Elección y Destitución de Funcionarios Públicos del Período de Supresión de la Rebelión_ de 1980[^11]. La versión de entonces era relativamente rudimentaria: impresión en blanco y negro, páginas reducidas, límites de caracteres más estrictos para las propuestas políticas y una resolución de fotografía de candidatos extremadamente baja.
+La base legal del boletín electoral se remonta a la Ley de Elecciones y Revocaciones de Cargos Públicos durante el Periodo de Movilización para la Supresión del Comunismo de 1980[^11]. La versión de entonces era rudimentaria: impresión en blanco y negro, espacios reducidos, límites de palabras más estrictos y fotos de muy baja resolución.
 
-En más de cuarenta años, el boletín electoral ha experimentado varias evoluciones importantes:
+En más de cuarenta años, el boletín ha experimentado varias evoluciones importantes:
 
-**Década de 1980:** El boletín electoral existía como «documento administrativo electoral», con un diseño y una estética prácticamente inexistentes. Las propuestas políticas de los candidatos eran principalmente en formato de lista, y los campos de formación y experiencia eran breves.
+**Década de 1980**: El boletín existía meramente como un «documento administrativo electoral», con poco o ningún criterio estético en su diseño. Las propuestas eran principalmente listas de puntos y los campos académicos eran muy breves.
 
-**Década de 1990:** Tras la levantamiento de la ley marcial, la competencia electoral se intensificó y el límite de caracteres para las propuestas del boletín se fue ampliando gradualmente; algunos candidatos empezaron a presentar discursos de políticas concretas en lugar de meros esloganes. La impresión en color se introdujo progresivamente a finales de la década de 1990, y las fotografías de los candidatos se convirtieron en el centro visual de la página del boletín.
+**Década de 1990**: Tras el levantamiento de la ley marcial, la competencia electoral se intensificó. El límite de palabras para las propuestas se amplió gradualmente y algunos candidatos empezaron a presentar discursos políticos concretos en lugar de simples eslóganes. La impresión a color se introdujo progresivamente a finales de los 90, convirtiendo la fotografía del candidato en el centro visual del boletín.
 
-**Década de 2000:** Tras la alternancia de partidos, el papel del boletín pasó de ser «transmisión de directrices del partido-Estado» a «plataforma de discurso personal del candidato». Los candidatos cuidaron cada vez más el diseño de su página del boletín, y algunos partidos llegaron a contratar diseñadores para ayudar con la maquetación: aunque el formato de página era fijo, aún había margo de maniobra en la combinación de colores, el estilo fotográfico y el ritmo textual de las propuestas.
+**Década de 2000**: Tras las alternancias de partidos, el papel del boletín pasó de ser un «canal de directrices estatales» a una «plataforma de discurso individual». Los candidatos empezaron a cuidar más el diseño; algunos partidos incluso contrataban diseñadores para ayudar con la maquetación, aprovechando que, aunque el formato es fijo, hay margen en la paleta de colores, el estilo fotográfico y el ritmo del texto.
 
-**Década de 2010:** Tras la popularización de los teléfonos inteligentes, la «entrega física» del boletín electoral empezó a cuestionarse. Sin embargo, la conclusión de la CEC y de la mayoría de los estudios académicos fue que **el boletín físico sigue siendo un documento de entrega legalmente obligatoria y no puede sustituirse**: porque garantiza que incluso los votantes menos familiarizados con los teléfonos inteligentes y los que menos buscan activamente información sobre los candidatos puedan acceder a las propuestas políticas.
+**Década de 2010**: Con la popularización de los smartphones, se cuestionó la necesidad del «envío físico». Sin embargo, la conclusión de la CEC y de diversos estudios académicos es que **el boletín físico sigue siendo un objeto de entrega legal insustituible**, ya que garantiza que incluso los votantes menos tecnológicos o aquellos que no buscan activamente información puedan acceder a las propuestas.
 
-**Década de 2020:** La versión electrónica del boletín se convirtió en estándar. El sitio web de la CEC ofrece descargas completas en PDF, y algunos referéndums pasaron a publicarse principalmente en formato electrónico, con versión impresa como complemento (especialmente en el referéndum de 2018, cuando el boletín se volvió extremadamente grueso al celebrarse junto con las elecciones generales, lo que disparó los costes de impresión)[^12]. Sin embargo, la obligación legal de entrega del boletín físico aún no ha sido eliminada.
+**Década de 2020**: La versión digital se ha convertido en el estándar. El sitio web de la CEC ofrece descargas completas en PDF. En algunos casos, para referéndums, se prioriza lo digital sobre lo físico (especialmente tras la enorme carga de impresión que supuso el referéndum vinculado a las elecciones de 2018)[^12]. No obstante, la obligación legal de entrega física no ha sido eliminada.
 
-Cuarenta y seis años de evolución, sin cambios en la lógica central: distribuido por el Estado, rellenado por los candidatos, formato unificado, revisión formal. El soporte tecnológico ha cambiado, la estética del diseño ha cambiado, los límites de caracteres han cambiado, el grado de digitalización ha cambiado, pero la elección de diseño fundamental nunca ha sido revocada.
+En cuarenta y seis años de evolución, la lógica no ha cambiado: provisión estatal, llenado por el candidato, formato uniforme y revisión formal. El soporte tecnológico cambia, la estética cambia, los límites de palabras cambian y la digitalización avanza, pero la elección de diseño central permanece intacta.
 
-## Comparación internacional: el boletín electoral taiwanés es relativamente raro en el mundo
+## Comparación internacional: la singularidad del boletín en Taiwán
 
-El sistema del boletín electoral no es una práctica universal en el mundo.
+Este sistema no es universal.
 
-**Japón:** El sistema del «senkyokōhō» (boletín electoral) es el más similar al de Taiwán: distribuido por el Estado, rellenado por los candidatos, formato unificado, envío a domicilio[^13]. La historia del boletín electoral japonés se remonta a la _Ley de Sufragio Universal_ de 1925, anterior a la de Taiwán. La versión japonesa es más concisa que la taiwanesa, con fotografías más pequeñas, límites de caracteres más estrictos para las propuestas y un tono casi tan sobrio como un documento gubernamental.
+**Japón**: Su sistema de _Senkyo Kōhō_ (選挙公報) es el más similar al de Taiwán: provisión estatal, llenado por el candidato, formato uniforme y entrega domiciliaria[^13]. Su historia se remonta a la Ley de Elecciones Generales de 1925, siendo anterior a la de Taiwán. Sin embargo, su contenido es más conciso, las fotos son más pequeñas y los límites de palabras son más estrictos; es casi tan sobrio como un documento gubernamental.
 
-**Corea del Sur:** El boletín electoral (선거공보) es distribuido por el Estado y la Comisión Nacional de Gestión Electoral publica la versión electrónica completa en su sitio web[^14]. El diseño del boletín coreano es más cercano al estilo de una revista moderna que los de Japón y Taiwán; los candidatos pueden presentarse de forma casi publicitaria dentro de las normas.
+**Corea del Sur**: El boletín electoral (_Seongeo Gongbo_) es proporcionado por el Estado y la Comisión Electoral Central publica versiones digitales completas en su web[^14]. Su diseño es más cercano al estilo de una revista moderna que los modelos de Japón o Taiwán, permitiendo a los candidatos presentarse de forma casi publicitaria dentro de las normas.
 
-**Estados Unidos:** **No existe un concepto de «boletín» a nivel nacional.** Cada estado decide si ofrece una «guía del votante» (_voter guide_); California, Oregón y Washington tienen guías estatales relativamente completas, pero la mayoría de los estados, como Texas o Florida, no las ofrecen[^15]. En las elecciones federales (presidenciales, al Congreso) no existe ningún boletín oficial a nivel nacional: la información sobre los candidatos depende enteramente de la cobertura mediática, los sitios web de campaña y la publicidad autofinanciada.
+**Estados Unidos**: **No existe el concepto de «boletín» a nivel nacional**. Cada estado decide si ofrece una _voter guide_ (guía del votante). Estados como California, Oregón o Washington tienen guías estatales relativamente completas, pero la mayoría, como Texas o Florida, no cuentan con ellas[^15]. En las elecciones federales (presidencia, congreso) no hay un boletín oficial nacional; la información depende totalmente de los medios, sitios web de campaña y anuncios pagados.
 
-**Reino Unido:** La «dirección electoral» (_election address_) de los candidatos es impresa y enviada por los propios candidatos a su costa; el Estado no interviene en el contenido ni asume el coste[^16]. El Parlamento otorga un subsidio a través del Royal Mail para que los candidatos puedan enviarla a menor precio (una copia por votante), pero el contenido lo deciden íntegramente los candidatos. Este diseño elimina por completo la línea divisoria entre «boletín» y «propaganda autofinanciada»: todo lo que los candidatos envían a los votantes es «propaganda autofinanciada».
+**Reino Unido**: El _election address_ es impreso y enviado por el propio candidato a su propio coste; el Estado no interviene en el contenido ni asume costes[^16]. El Parlamento permite que el servicio postal ofrezca subsidios para que los candidatos envíen información a cada votante a un coste menor, pero el contenido es decisión exclusiva del candidato. Este diseño elimina la frontera entre «boletín» y «propaganda»: todo lo que llega al hogar es propaganda financiada por el candidato.
 
-Al yuxtaponer estas cuatro comparaciones, la posición del boletín electoral taiwanés queda clara: **tiene boletín donde Estados Unidos no lo tiene, es más justo que el Reino Unido (donde los candidatos pagan), es más rico en contenido que Japón (con límites de caracteres más estrictos) y es similar a Corea del Sur, aunque con mayor énfasis en la entrega física**.
+Al comparar estos cuatro modelos, la posición de Taiwán es clara: **tiene boletín (a diferencia de EE. UU.), es más equitativo (a diferencia del Reino Unido, donde el coste es privado) y es más rico en contenido que Japón, acercándose al modelo coreano pero enfatizando la entrega física**.
 
-Esta posición no es casual, sino el resultado acumulado de una serie de decisiones de «hacerlo o no hacerlo» desde 1980. En cada ocasión se eligió el camino de «el Estado debe distribuirlo», «debe enviarse a cada domicilio», «las páginas deben ser iguales» y «el contenido debe ser rellenado por los propios candidatos».
+Esta posición no es casual; es el resultado de decisiones tomadas desde 1980: «el Estado debe proveer», «debe entregarse en el hogar», «el formato debe ser igualitario» y «el contenido debe ser del candidato».
 
-## Problemas estructurales: puntos ciegos y tensiones del sistema del boletín
+## Problemas estructurales: puntos ciegos y tensiones
 
-El sistema del boletín electoral no está exento de problemas. Desde 1980 hasta la actualidad, varias tensiones estructurales han persistido:
+El sistema no es perfecto. Desde 1980, han persistido varias tensiones estructurales:
 
-**1. Tasa de entrega: la brecha entre el registro de hogar y la residencia real**
+**1. Tasa de entrega: la brecha entre el domicilio fiscal y la residencia real**
 
-El boletín se entrega según la dirección del registro de hogar (_hukou_). Pero en Taiwán hay un gran número de votantes cuya «residencia está en otra localidad y el registro de hogar en el pueblo natal»: estudiantes que estudian en otras ciudades, trabajadores destinados en otras localidades, personas de mediana edad que se han trasladado a áreas metropolitanas sin cambiar su registro. Estas personas no reciben el boletín físico y deben consultar activamente la versión electrónica en el sitio web de la CEC para obtener la información[^17].
+El boletín se envía a la dirección del registro civil. Sin embargo, Taiwán tiene una gran población de votantes que «están en otro lugar pero tienen su domicilio en su ciudad natal»: estudiantes en otras provincias, trabajadores desplazados o personas que viven en ciudades pero no han cambiado su registro. Estas personas no reciben el boletín físico y deben buscar la versión digital en la web de la CEC[^17].
 
-Los datos de la CEC muestran que en cada elección un porcentaje considerable de boletines son devueltos por «dirección incorrecta» o «nadie recoge». Esta brecha no tiene solución a corto plazo, a menos que se modifique la ley para cambiar a «entrega según la residencia real», lo que implicaría una reforma mucho mayor de la ley de registro de hogar.
+Los datos de la CEC muestran que en cada elección un porcentaje considerable de boletines es devuelto por «ausencia de receptor» o «dirección incorrecta». Esta brecha es difícil de resolver a corto plazo, a menos que se cambie la ley para entregar según la residencia real, lo cual requeriría una reforma mayor de las leyes de registro civil.
 
-**2. Densidad de información: la carga de lectura de los votantes de las seis metrópolis**
+**2. Densidad de información: la carga de lectura en las grandes metrópolis**
 
-En los distritos de las seis metrópolis —Taipéi, Nuevo Taipéi, Taoyuan, Taichung, Tainán y Kaohsiung—, una sola elección puede tener docenas de candidatos (cuando se celebran simultáneamente elecciones de concejal municipal, legislador, gobernador de condado y jefe de aldea). El boletín se convierte en un grueso catálogo que un votante común no puede leer página por página.
+En los distritos de las seis grandes ciudades (Taipéi, Nuevo Taipéi, Taoyuan, Taichung, Tainan y Kaohsiung), un candidato puede ser uno entre decenas durante una elección combinada. El boletín se convierte en un catálogo grueso que es imposible de leer página por página para un votante promedio.
 
-Este problema no tiene una solución perfecta. Si se limita el número de caracteres de los candidatos, se comprime el espacio para expresar propuestas; si no se limita, el boletín se vuelve excesivamente grueso. El diseño actual mantiene los límites de caracteres, pero deja que los votantes decidan cuánto leer: el papel del boletín es «garantizar que la información esté disponible», no «garantizar que la información sea leída».
+No hay una solución perfecta. Limitar las palabras reduciría el espacio de expresión política; no limitarlas haría el boletín demasiado pesado. El diseño actual mantiene los límites pero deja la decisión de lectura al votante: el papel del boletín es «garantizar la disponibilidad de la información», no «garantizar que sea leída».
 
-**3. Igualdad de formato vs. tensión del sorteo de número de orden**
+**3. Tensión entre igualdad de formato y sorteo de orden**
 
-El formato de todos los candidatos es idéntico, pero el **orden** de las páginas lo determina el sorteo del número de orden. Los candidatos con números más bajos aparecen en posiciones más visibles del boletín y tienen mayor probabilidad de ser leídos. Esta es una desigualdad estructural, pero el diseño actual opta por «convertir la desigualdad en aleatoriedad mediante el sorteo», evitando que métodos predecibles como «ordenar por número de trazos del apellido» generen sesgos sistemáticos.
+Aunque el formato es idéntico, el **orden** depende del sorteo del número de orden. Los candidatos con números bajos aparecen primero y tienen más probabilidad de ser leídos. Es una desigualdad estructural, pero el diseño optó por «convertir la desigualdad en aleatoriedad mediante el sorteo» para evitar sesgos sistemáticos que podrían ocurrir si se usara, por ejemplo, el orden alfabético por apellidos.
 
-**4. Idioma del boletín: el punto ciego de la sociedad multilingüe de Taiwán**
+**4. El lenguaje del boletín: el punto ciego de una sociedad multilingüe**
 
-El boletín electoral de Taiwán se publica principalmente en chino. Con el aumento de la población de nuevos residentes y el avance del movimiento de revitalización de las lenguas indígenas, la cuestión de «si el boletín debería ofrecer versiones multilingües» ha empezado a ganar relevancia[^18]. Actualmente, algunos distritos ofrecen versiones en lenguas indígenas o resúmenes en idiomas del sudeste asiático, pero el coste y las barreras técnicas de una multilingüización completa siguen siendo elevados.
+El boletín es principalmente en chino. Con el aumento de la población de nuevos residentes y el movimiento de revitalización de las lenguas indígenas, surge el debate sobre si «el boletín debería ofrecer versiones multilingües»[^18]. Actualmente, algunos distritos ofrecen resúmenes en lenguas indígenas o del sudeste asiático, pero el coste y la barrera técnica para una multilingüidad total siguen siendo altos.
 
-## Boletín de referéndum: lógica consistente pero con aumento drástico de páginas
+## Boletines de referéndum: misma lógica, mayor volumen
 
-El boletín de referéndum sigue la misma lógica que el boletín de candidatos —distribuido por el Estado, rellenado por la parte proponente, formato unificado, revisión formal—, pero con una estructura ligeramente diferente[^19]:
+La lógica de los boletines de referéndum es la misma que la de los candidatos —provisión estatal, llenado por los proponentes, formato uniforme y revisión formal— pero con una estructura ligeramente distinta[^19]:
 
-- **Argumento a favor:** redactado por el proponente principal del referéndum.
-- **Argumento en contra:** recogido conforme a la _Ley de Referéndum_ (si hay una parte que lo presente).
-- **Explicación de la posición de la CEC:** complementa el alcance legal y las condiciones de implementación del referéndum.
+- **Documento de opinión a favor**: redactado por los líderes de la propuesta.
+- **Documento de opinión en contra**: recopilado según la Ley de Referéndum (si existe oposición).
+- **Explicación de la postura de la CEC**: aclaraciones sobre el alcance legal y las condiciones de implementación del referéndum.
 
-En 2018, cuando el referéndum se celebró junto con las elecciones generales, se votaron simultáneamente diez propuestas de referéndum (matrimonio homosexual, cambio de nombre en los Juegos Olímpicos, contaminación del aire, energía nuclear, etc.). El boletín electoral combinado con el boletín de referéndum se volvió extremadamente grueso, y algunos votantes declararon que «votaron sin haberlo terminado de leer». Tras este incidente, se reformó la _Ley de Referéndum_ para desacoplar los referéndums de las elecciones generales (pasando a una fecha de votación de referéndum cada dos años), en parte para evitar la sobrecarga de información en el boletín[^20].
+En 2018, cuando los referéndums se vincularon a las elecciones generales, hubo diez propuestas simultáneas (matrimonio igualitario, nombre de Taiwán en las Olimpiadas, contaminación, energía nuclear, etc.). El boletín se volvió extremadamente grueso y algunos votantes comentaron que «votaron sin haber terminado de leer». Tras este evento, la Ley de Referéndum se reformó para desvincular los referéndums de las elecciones generales (pasando a celebrarse cada dos años), en parte para evitar la sobrecarga de información[^20].
 
-## Puntos de observación del boletín electoral de las elecciones de 2026
+## Puntos de observación para las elecciones de 2026
 
-Las elecciones unificadas del 28 de noviembre de 2026 verán el boletín electoral llegar a cada domicilio a principios de noviembre. Si desea observar el funcionamiento del sistema del boletín en estas elecciones, hay varios aspectos dignos de atención:
+En las elecciones locales de noviembre de 2026, el boletín llegará a los hogares a principios de mes. Si quieres observar cómo funciona este sistema, hay varios puntos clave:
 
-**1. ¿Los candidatos aprovechan bien la página del boletín?**
+**1. ¿Aprovechan los candidatos el espacio del boletín?**
 
-Los candidatos tradicionales (de facciones locales, concejales en ejercicio) suelen tratar el boletín como un «documento legal puramente formal», con contenido tendenciosamente estandarizado (listas de formación y experiencia + esloganes de propuestas). Los candidatos más jóvenes (de partidos pequeños, que se presentan por primera vez) tienden a tratar el boletín como «propaganda de campaña gratuita», dedicando más cuidado al diseño del discurso de sus propuestas. Observar las diferencias entre ambos permite percibir el cambio generacional en la cultura electoral.
+Los candidatos tradicionales (clanes locales, concejales actuales) suelen ver el boletín como un «documento legal de trámite», con contenido estandarizado (lista de formación + eslóganes). Los candidatos jóvenes (partidos pequeños, primerizos) tienden a usarlo como «propaganda gratuita», dedicando más esfuerzo al diseño de su discurso. Observar esta diferencia permite ver el cambio generacional en la cultura electoral.
 
-**2. El grado de concreción de las propuestas políticas**
+**2. El nivel de concreción de las propuestas**
 
-Esloganes vagos como «impulsar la economía», «servir al pueblo» o «construir una ciudad habitable» son comunes en el boletín. Pero algunos candidatos escriben promesas verificables, como «en cuatro años, conseguir la extensión de la línea X del metro hasta el distrito Y» o «promover una ordenanza de autonomía local específica». El grado de concreción suele revelar si el candidato busca engañar votos o si realmente tiene preparación política.
+Es común ver eslóganes vagos como «impulsar la economía» o «servir al pueblo». Sin embargo, algunos candidatos escriben promesas verificables como «extender la línea del metro X a tal zona en cuatro años» o «promover tal ordenanza local». El nivel de concreción suele revelar si el candidato busca solo votos o si tiene una preparación política real.
 
-**3. Verificación de formación y experiencia**
+**3. Verificación de formación y trayectoria**
 
-Los medios de comunicación y las organizaciones civiles (como沃草, READr, PNN, entre otros) suelen verificar el contenido del boletín de los candidatos antes de la elección, especialmente la formación académica y las experiencias relevantes[^21]. Si detectan irregularidades, las hacen públicas. En las elecciones de 2026 también debería haber acciones de verificación similares; el boletín es la fuente primaria de datos para estas comprobaciones.
+Los medios y las organizaciones civiles (como Grasshopper, READr o PNN) suelen verificar el contenido del boletín antes de las elecciones, especialmente la formación académica y las trayectorias clave[^21]. Si encuentran falsedades, lo harán público. En 2026 se espera que ocurran acciones similares; el boletín es la fuente de datos primaria para estas verificaciones.
 
 **4. Tráfico de la versión digital**
 
-El número de descargas y visitas de la versión electrónica del boletín en el sitio web de la CEC se hará público después de la elección, lo que permitirá observar la proporción de uso entre «boletín físico vs. boletín electrónico». Si el tráfico de la versión electrónica sigue aumentando, podría surgir un debate sobre una reforma legal para que el boletín físico pase a ser «opcional».
+El número de descargas y visitas al boletín digital en la web de la CEC se hará público tras las elecciones, permitiendo ver la proporción de uso entre «boletín físico vs. digital». Si el tráfico digital sigue subiendo, podría surgir el debate de convertir el boletín físico en algo «opcional» en el futuro.
 
-## Conclusión: desvincular a los candidatos de la influencia de los anunciantes
+## Conclusión: separar al candidato de la influencia del anunciante
 
-El sistema del boletín electoral hace algo muy simple: dar a cada candidato un espacio del mismo tamaño, enviarlo a cada domicilio de los votantes con fondos estatales, no permitir la intervención de anunciantes y no permitir que las páginas se compren con dinero.
+Lo que hace este sistema es muy sencillo: dar a cada candidato un espacio del mismo tamaño, enviarlo a cada hogar con fondos estatales, no permitir la intervención de anunciantes y no permitir que el espacio se compre con dinero.
 
-Este diseño es barato. El coste unitario de un boletín electoral puede ser inferior a 10 dólares taiwaneses, pero es uno de los componentes de mejor relación coste-eficacia de la infraestructura democrática de Taiwán. Garantiza que:
+Es un diseño económico. El coste unitario de un boletín puede ser inferior a NT$10, pero es uno de los elementos con mejor relación calidad-precio en la infraestructura democrática de Taiwán. Garantiza que:
 
-- El candidato más pobre también pueda ser escuchado.
-- El votante menos familiarizado con los teléfonos inteligentes también pueda leer la información de los candidatos.
-- Por mucho dinero que tengan los anunciantes, no puedan comprar espacio en el boletín.
-- Lo que dicen los candidatos tiene el respaldo formal de un órgano estatal (siempre que el contenido sea legal y la formación y experiencia sean reales).
+- El candidato más pobre pueda ser escuchado.
+- El votante menos tecnológico pueda acceder a la información.
+- Ningún anunciante rico pueda comprar espacio en el boletín.
+- Lo que dice el candidato tiene el respaldo formal de un organismo estatal (siempre que sea legal y veraz).
 
-No resuelve todos los problemas. Los candidatos con más recursos aún pueden amplificar su voz mediante propaganda autofinanciada; los votantes cuya residencia real no coincide con su registro de hogar pueden no recibirlo; el sorteo del número de orden sigue dando ventaja a algunos candidatos; y la alta densidad de información del boletín sigue ahuyentando a los lectores.
+No resuelve todos los problemas. Los candidatos ricos seguirán amplificando su voz con propaganda privada, algunos votantes seguirán sin recibir el boletín físico, el sorteo seguirá beneficiando a algunos y la densidad de información puede abrumar a algunos lectores.
 
-Pero nada de esto afecta el papel del boletín como **garantía mínima**. Su filosofía de diseño es: el Estado no es responsable de que todos los candidatos sean escuchados por igual, pero sí de que todos los candidatos sean escuchados en un nivel mínimo. El resto, que lo gestionen los propios candidatos, los propios votantes y el propio mercado.
+Pero nada de esto afecta el papel del boletín como **garantía mínima**. Su filosofía es: el Estado no se encarga de que todos los candidatos sean escuchados con la misma intensidad, pero sí se encarga de que todos tengan una dosis mínima garantizada. El resto queda en manos de los candidatos, los votantes y el mercado.
 
-De 1980 a 2026, esta lógica de separación no ha cambiado. Si en noviembre de este año abre ese boletín electoral, lee unas páginas y lo tira al contenedor de reciclaje, está participando en una elección de diseño que no ha sido revocada en cuarenta y seis años: un material impreso que desvincula lo que «los candidatos quieren decir» de la influencia de los anunciantes.
+Desde 1980 hasta 2026, esta lógica de división no ha cambiado. Si este noviembre abres ese boletín y lo tiras al reciclaje tras leer un par de páginas, estarás participando en una elección de diseño que no ha sido derrocada en cuarenta y seis años: una publicación impresa que separa lo que «el candidato quiere decir» de la influencia de los anunciantes.
 
-Barato, no glamurosos, ignorado, pero siempre ha estado ahí.
-
----
-
-[Centro de Política](/politics) · 2026 九合一選舉 (zh only — 2026 九合一選舉) · 九合一選舉是什麼 (zh only — 九合一選舉是什麼) · 中選會制度 (zh only — 中選會制度) · 政治獻金透明度 (zh only — 政治獻金透明度) · 村里長制度 (zh only — 村里長制度)
+Es barato, no es ostentoso y suele ser ignorado, pero siempre está ahí.
 
 ---
 
-[^1]: [Ley de Elección y Destitución de Funcionarios Públicos, artículo 47](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — Base legal del boletín electoral, Base de Datos de Legislación Nacional
+[Political Hub](/politics) · [Elecciones locales 2026](/es/politics/2026-local-elections-taiwan/) · [Qué son las elecciones locales (九合一選舉 qué es)](/es/politics/nine-in-one-elections-explained/) · [Sistema de la CEC (中選會制度 qué es)](/es/politics/central-election-commission/) · [Transparencia de donaciones políticas (政治獻金透明度 qué es)](/es/politics/political-donation-transparency/) · [Sistema de líderes de barrio (村里長制度 qué es)](/es/politics/village-chief-system/)
 
-[^2]: [Ley de Elección y Destitución de Funcionarios Públicos, artículos 48-49](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Normas de contenido del boletín y cláusulas prohibitivas
+---
 
-[^3]: [Comisión Electoral Central — Registro de candidatos y elaboración del boletín](https://web.cec.gov.tw/central/cms/election) — Página de descripción de los procedimientos electorales de la CEC
+[^1]: [Ley de Elecciones y Revocaciones de Cargos Públicos, Artículo 47](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — Base legal del boletín electoral en la base de datos normativa nacional.
 
-[^4]: [Ley Orgánica de la Comisión Electoral Central](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Competencias de la CEC y límites de la revisión formal
+[^2]: [Ley de Elecciones y Revocaciones de Cargos Públicos, Artículos 48-49](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Normas sobre contenido y cláusulas prohibitivas.
 
-[^5]: [Reglamento de sorteo del número de orden de los candidatos](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Método y calendario para determinar el número de orden
+[^3]: [Comisión Electoral Central — Registro de candidatos y elaboración del boletín](https://web.cec.gov.tw/central/cms/election) — Página explicativa de los procedimientos electorales de la CEC.
 
-[^6]: [Comisión Electoral Central — Explicación del número de ejemplares del boletín electoral impresos](https://web.cec.gov.tw/) — Estadísticas del número de ejemplares impresos en elecciones anteriores
+[^4]: [Ley de Organización de la Comisión Electoral Central](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Competencias de la CEC y límites de la revisión formal.
 
-[^7]: [Artículo 214 del Código Penal: delito de inducir a error a un funcionario público para registrar datos falsos](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Base legal de la responsabilidad penal por formación académica falsa en el boletín del candidato
+[^5]: [Normas para el sorteo del número de orden de los candidatos](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Método y cronograma para determinar el orden.
 
-[^8]: 王業立 (Wang Yeh-lih) (2016) _Comparative Electoral Systems_ (Comparación de sistemas electorales), Wunan Publishing, sexta edición, capítulo sobre el sistema de revisión administrativa electoral en Taiwán
+[^6]: [Comisión Electoral Central — Explicación sobre el volumen de impresión del boletín](https://web.cec.gov.tw/) — Estadísticas históricas de copias impresas.
 
-[^9]: [Ley de Elección y Destitución de Funcionarios Públicos, artículo 38](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Límite máximo de gastos de campaña
+[^7]: [Código Penal, Artículo 214: Delito de registro falso por funcionario público](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Base legal para la responsabilidad penal por información falsa en el boletín.
 
-[^10]: [Ley de Donaciones Políticas](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Regulación de las fuentes de financiación de la propaganda de campaña
+[^8]: Wang Ye-li (2016), _Sistemas Electorales Comparados_ — Wunan Books, 6ª ed., capítulo sobre la revisión administrativa electoral en Taiwán.
 
-[^11]: [Ley de Elección y Destitución de Funcionarios Públicos del Período de Supresión de la Rebelión (versión legislativa de 1980)](https://law.moj.gov.tw/) — Primera base legal del sistema del boletín electoral
+[^9]: [Ley de Elecciones y Revocaciones de Cargos Públicos, Artículo 38](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Normas sobre límites de gastos de campaña.
 
-[^12]: [Comisión Electoral Central — Sección del boletín electoral electrónico](https://web.cec.gov.tw/) — Progreso de la digitalización del boletín y descarga en PDF
+[^10]: [Ley de Donaciones Políticas](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Normas sobre las fuentes de financiación de la propaganda electoral.
 
-[^13]: [Ministerio de Asuntos Internos y Comunicaciones de Japón — Sistema del boletín electoral](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Explicación oficial del boletín electoral japonés
+[^11]: [Ley de Elecciones y Revocaciones de Cargos Públicos durante el Periodo de Movilización (versión legislativa de 1980)](https://law.moj.gov.tw/) — Origen legal del sistema de boletines.
 
-[^14]: [Comisión Nacional de Gestión Electoral de la República de Corea — 선거공보](https://www.nec.go.kr/) — Sitio web del boletín electoral coreano
+[^12]: [Comisión Electoral Central — Sección de Boletines Electrónicos](https://web.cec.gov.tw/) — Progreso de la digitalización y descargas de PDF.
 
-[^15]: [Ballotpedia — Guías estatales del votante](https://ballotpedia.org/Voter_information) — Comparación de los sistemas de guías del votante en los estados de EE. UU.
+[^13]: [Ministerio de Asuntos Internos de Japón — Sistema de Boletín Electoral](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Explicación oficial del sistema japonés.
 
-[^16]: [Comisión Electoral del Reino Unido — Direcciones electorales de los candidatos](https://www.electoralcommission.org.uk/) — Sistema de propaganda electoral de los candidatos en el Reino Unido
+[^14]: [Comisión Electoral Central de la República de Corea — 선거공보](https://www.nec.go.kr/) — Sitio web del boletín electoral coreano.
 
-[^17]: 蘇彥圖 (Su Yen-tu) (2023) «Defensa democrática y integridad electoral», investigación sobre sistemas electorales del Instituto de Derecho de la Academia Sinica, capítulo sobre la tasa de entrega del boletín
+[^15]: [Ballotpedia — Guías de votantes estatales en EE. UU.](https://ballotpedia.org/Voter_information) — Comparativa de los sistemas de guías de votantes en EE. UU.
 
-[^18]: [Comisión de Asuntos Indígenas — Información electoral en lenguas indígenas](https://www.cip.gov.tw/) — Progreso en la promoción de información electoral en versiones multilingües
+[^16]: [UK Electoral Commission — Candidate election addresses](https://www.electoralcommission.org.uk/) — Sistema de propaganda electoral de los candidatos en el Reino Unido.
 
-[^19]: [Ley de Referéndum, artículo 18](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Normas para la elaboración del boletín de referéndum
+[^17]: Su Yen-tu (2023), «Defensa democrática e integridad electoral» — Estudio sobre sistemas electorales del Instituto de Investigación de Ciencias Sociales, Academia Sinica, sección sobre tasa de entrega de boletines.
 
-[^20]: [Historial de reformas de la Ley de Referéndum](https://www.ly.gov.tw/) — Registros de la enmienda a la Ley de Referéndum de 2019 en el Yuan Legislativo, desacoplamiento de referéndum y elecciones generales
+[^18]: [Consejo para los Pueblos Indígenas — Información electoral en lenguas indígenas](https://www.cip.gov.tw/) — Progreso en la promoción de información multilingüe.
 
-[^21]: [PNN de la Televisión Pública — Reportaje especial sobre el boletín electoral](https://news.pts.org.tw/) — Serie de reportajes sobre la verificación por parte de los medios de la formación y experiencia de los candidatos en el boletín
+[^19]: [Ley de Referéndum, Artículo 18](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Normas para la elaboración de boletines de referéndum.
+
+[^20]: [Historia de las reformas de la Ley de Referéndum](https://www.ly.gov.tw/) — Registro de la reforma de 2019 en el Legislativo, desvinculación de referéndums y elecciones generales.
+
+[^21]: [PNN (Public Television Service) — Especial sobre Boletines Electorales](https://news.pts.org.tw/) — Serie de reportajes mediáticos sobre la verificación de trayectorias en boletines.

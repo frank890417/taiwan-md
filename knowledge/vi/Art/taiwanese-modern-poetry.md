@@ -1,9 +1,9 @@
 ---
 title: 'Thơ hiện đại Đài Loan'
-description: 'Những thí nghiệm hiện đại chủ nghĩa xuất phát từ ba phòng làm việc đã tình cờ kích sinh cuộc cách mạng thơ ca gốc rễ nhất'
+description: 'Vào ngày 15 tháng 1 năm 1956, Kỷ Huyền (Ji Xuan) đã tuyên bố tại Đài Bắc rằng "thơ mới là sự cấy ghép theo chiều ngang chứ không phải sự kế thừa theo chiều dọc". Kể từ đó, 102 nhà thơ thuộc ba hội thơ lớn gồm Hội Thơ Mới, Lam Tinh và Sáng Thế đã bắt đầu những cuộc thử nghiệm chủ nghĩa hiện đại đầy quyết liệt. Không ai ngờ rằng, phong trào Tây hóa này sau 20 năm lại vô tình thúc đẩy một cuộc cách mạng thi ca đậm chất bản địa: cuộc tổng kết tranh luận văn học hương thổ năm 1977. Ngô Thịnh (Wu Sheng) đã trở về với đồng ruộng qua tác phẩm "Đất bùn", Hướng Dương (Xiang Yang) xây dựng lý thuyết thơ tiếng Đài, và chính trong sự phản kháng quyết liệt nhất, các nhà thơ đã tình cờ tìm thấy bản sắc bản địa sâu sắc nhất.'
 date: 2026-03-23
 category: 'Art'
-tags: ['Văn học', 'Thơ', 'Thơ hiện đại', 'Văn học đề tài đất nước']
+tags: ['Văn học', 'Thơ', 'Thơ hiện đại', 'Văn học hương thổ']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-09-18T23:44:08.723499+00:00'
+translatedAt: '2026-12-04T21:25:00.773787+00:00'
 ---
 
 # Thơ hiện đại Đài Loan: Một lời tiên tri tình cờ

@@ -1,250 +1,240 @@
 ---
-title: "Le bulletin de vote : la base équitable fournie par l'État et le financement autonome des tracts de campagne"
-description: "Ce bulletin épais que chaque électeur reçoit avant de voter est le fruit d'une évolution de conception accumulée depuis 1980. La logique de séparation entre la prise en charge par l'État et le financement autonome par les candidats isole « ce que le candidat veut dire » de l'influence des annonceurs. C'est l'un des éléments les moins chers et les plus négligés de l'infrastructure démocratique taïwanaise."
+title: "Bulletin électoral : le standard d'équité fourni par l'État et la distinction avec les campagnes financées par les candidats"
+description: "Conformément à l'article 47 de la Loi sur l'élection et le rappel des fonctionnaires, les autorités électorales compilent les photos, parcours et programmes des candidats dans un bulletin envoyé aux foyers deux jours avant le vote ; un système établi en 1980 dont les tirages dépassent 20 millions d'exemplaires lors des élections nationales."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
-subcategory: '選舉制度'
 tags:
   [
-    'bulletin de vote',
-    "Loi sur l'élection et la révocation des titulaires de fonctions publiques",
+    'Bulletin électoral',
+    "Loi sur l'élection et le rappel des fonctionnaires",
     'Commission électorale centrale',
-    'tracts de campagne',
-    'élections 2026',
+    'Matériel de campagne',
+    'Élections 2026',
   ]
-readingTime: 10
+subcategory: '選舉制度'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-05-28T05:08:35+08:00'
+translatedAt: '2026-12-05T01:50:25+08:00'
 ---
 
-Début novembre 2026, une épaisse brochure intitulée « bulletin de vote » apparaîtra dans les boîtes aux lettres de tous les électeurs de Taïwan.
+Début novembre 2026, les boîtes aux lettres des électeurs de Taïwan contiendront un épais « bulletin électoral ».
 
-En couverture, le sceau de la Commission électorale centrale (CEC) ; à l'intérieur, les programmes politiques, les parcours académiques et professionnels de tous les candidats en lice. Lorsqu'un jeune de 18 ans votant pour la première fois ouvre ce bulletin, il entre en contact avec l'infrastructure démocratique la moins chère et la plus efficace de Taïwan — un imprimé qui isole « ce que le candidat veut dire » de l'influence des annonceurs.
+La couverture porte le sceau de la Commission électorale centrale (CEC). À l'intérieur se trouvent les programmes, les parcours académiques et professionnels, ainsi que les propositions politiques de tous les candidats de cette élection. Au moment où un jeune de 18 ans ouvre ce bulletin pour son premier vote, il entre en contact avec l'infrastructure démocratique la plus abordable et la plus efficace de Taïwan : une publication imprimée qui sépare « ce que le candidat veut dire » de l'influence des annonceurs publicitaires.
 
-La grande majorité des électeurs le feuilletent quelques pages avant de le jeter au recyclage. Mais derrière ce livret en apparence banal se cache une évolution institutionnelle accumulée depuis 1980, un choix de conception clair : l'État prend en charge le coût minimum pour que chaque candidat soit « entendu », et les candidats assument eux-mêmes les dépenses supplémentaires pour être entendus davantage. La logique de séparation entre prise en charge par l'État et financement autonome par les candidats s'est construite progressivement depuis cette époque.
+La grande majorité des électeurs ne parcourront que quelques pages avant de le jeter au recyclage. Pourtant, derrière ce petit livret en apparence banal se cache une évolution institutionnelle accumulée depuis 1980. C'est un choix de conception explicite : l'État assume le coût minimal pour que tous les candidats « soient entendus », tandis que les candidats assument eux-mêmes les dépenses supplémentaires s'ils souhaitent être davantage entendus. Cette logique de distinction entre la distribution étatique et le financement privé des candidats s'est consolidée depuis lors.
 
-Le bulletin de vote est l'un des éléments les plus concrets, les plus visibles et les plus négligés de l'infrastructure démocratique taïwanaise.
+Le bulletin électoral est l'élément le plus concret, le plus visible, mais aussi le plus négligé de l'infrastructure démocratique de Taïwan.
 
-## Fondement juridique : trois articles inscrits dans la Loi sur l'élection et la révocation des titulaires de fonctions publiques
+## Fondement juridique : trois articles de la Loi sur l'élection et le rappel des fonctionnaires
 
-Le bulletin de vote n'est pas une simple pratique administrative : c'est une obligation électorale expressément prévue par la loi.
+Le bulletin électoral n'est pas une pratique administrative, mais une obligation électorale définie par la loi.
 
-L'article 47 de la _Loi sur l'élection et la révocation des titulaires de fonctions publiques_ dispose que la commission électorale doit rassembler les numéros d'ordre, photos, noms, dates de naissance, sexes, lieux de naissance, partis recommandés, parcours académiques, expériences professionnelles et programmes politiques de chaque candidat, compiler et imprimer le bulletin de vote, et le distribuer à chaque foyer de la circonscription électorale au plus tard deux jours avant le scrutin[^1].
+L'article 47 de la _Loi sur l'élection et le rappel des fonctionnaires_ stipule : la commission électorale doit compiler les numéros de liste, photos, noms, dates et lieux de naissance, sexe, partis politiques de parrainage, diplômes, expériences et programmes politiques des candidats afin d'éditer un bulletin électoral, lequel doit être livré à chaque foyer de la circonscription deux jours avant le jour du vote[^1].
 
-L'article 48 fixe les règles de remplissage et les limites de caractères pour les parcours académiques et professionnels ; l'article 49 définit les limites légales du contenu des programmes politiques — ne doivent pas figurer des contenus « incitant autrui à commettre des crimes de sédition ou de trahison », « constituant des infractions pénales au regard d'autres dispositions du droit criminel », ou « violant les dispositions de l'article 51 »[^2].
+L'article 48 définit les normes de rédaction pour les diplômes et l'expérience ainsi que les limites de mots ; l'article 49 fixe les limites de légalité des contenus politiques — il est interdit d'inclure des propos tels que « inciter à l'insurrection ou à la trahison », « enfreindre d'autres dispositions pénales » ou « violer les dispositions de l'article 51 »[^2].
 
-Ces trois articles peuvent sembler arides, mais ils constituent l'ossature de l'ensemble du système du bulletin de vote : **l'État a l'obligation d'imprimer, de distribuer et de contrôler le seuil minimal du contenu ; les candidats ont l'obligation de soumettre leurs informations et d'en assumer la responsabilité**.
+Ces trois articles peuvent paraître arides, mais ils constituent l'ossature du système : **l'État a l'obligation d'imprimer, de livrer et de surveiller le seuil minimal de contenu ; le candidat a l'obligation de soumettre ses informations et d'être responsable de ce qu'il y écrit**.
 
-C'est ici que réside la différence fondamentale avec les tracts de campagne. Les tracts de campagne relèvent de la liberté d'expression des candidats (encadrée par l'article 49 de la _Loi sur l'élection et la révocation des titulaires de fonctions publiques_ et par la _Loi sur les contributions politiques_, mais de manière relativement souple), tandis que le bulletin de vote est un document officiel envoyé par l'État — une fois imprimé et distribué, il revêt la légitimité formelle d'un organe étatique. En raison de cette légitimité, le contrôle du contenu doit être rigoureux, sans toutefois devenir une censure de l'expression.
+C'est ici que réside la différence majeure avec le matériel de campagne. Le matériel de campagne relève de la liberté d'expression propre au candidat (régie par les articles 49 de la loi électorale et la _Loi sur les dons politiques_, mais de manière relativement souple), tandis que le bulletin électoral est un document officiel envoyé par l'État — une fois imprimé et expédié, il revêt la légitimité formelle d'une institution publique. En raison de cette légitimité, le contrôle du contenu doit être rigoureux, sans pour autant devenir une censure de la parole.
 
-## Comment le bulletin de vote est produit : une course de relais de six semaines
+## Comment est produit le bulletin : un relais de six semaines
 
-Si vous demandez à un fonctionnaire électoral expérimenté « comment est produit le bulletin de vote », il vous répondra qu'il s'agit d'une course de relais d'environ six semaines. Chaque étape a un calendrier légal précis, une marge d'erreur définie et une attribution claire des responsabilités.
+Si vous demandez à un responsable électoral chevronné « comment est fabriqué le bulletin », il vous répondra qu'il s'agit d'un relais d'environ six semaines. Chaque étape possède un calendrier légal précis, une marge d'erreur définie et une attribution claire des responsabilités.
 
-**Première étape : soumission des candidats.** Lors de leur inscription, les candidats remplissent les champs réglementaires : parcours académique, expérience professionnelle, programme politique. Le parcours académique distingue le « diplôme le plus élevé » et le « deuxième diplôme le plus élevé », l'expérience professionnelle se limite aux « deux expériences principales les plus récentes », et le programme politique est soumis à un plafond de caractères (variable selon le type d'élection : environ 1 000 caractères pour les législateurs, 600 pour les conseillers municipaux de comté, moins pour les chefs de village)[^3].
+**Première étape : la soumission par les candidats.** Lors de leur enregistrement, les candidats remplissent les champs relatifs aux diplômes, à l'expérience et au programme politique. Les diplômes sont divisés en « plus haut diplôme » et « second diplôme le plus élevé », l'expérience est limitée aux « deux expériences principales les plus récentes », et le programme politique est soumis à une limite de mots (selon la catégorie électorale : environ 1 000 mots pour les membres du Legislative Yuan, environ 600 pour les conseillers municipaux/locaux, et encore moins pour les chefs de village ou de quartier)[^3].
 
-En remplissant ces champs, les candidats doivent avoir conscience que ce contenu sera envoyé sous forme de bulletin officiel à chaque foyer d'électeur. Un contenu trop vague ne retiendra personne, un contenu trop incendiaire sera rejeté, un contenu mensonger fera l'objet de dénonciations. Cette tension fait partie intégrante de la conception du système.
+Le candidat doit être conscient que ce contenu sera envoyé dans chaque foyer sous la forme d'un bulletin officiel. S'il est trop vague, personne ne le lira ; s'il est trop provocateur, il sera rejeté ; s'il est inexact, il pourra être dénoncé. Cette tension fait partie intégrante de la conception du système.
 
-**Deuxième étape : contrôle formel par la CEC et les commissions électorales locales.** Après réception des soumissions, la CEC (pour les élections nationales) ou les commissions électorales locales (pour les élections locales) procèdent à un contrôle formel. Le contrôle formel signifie vérifier que « le format est conforme aux règlements », que « le nombre de caractères ne dépasse pas le plaut » et que « le contenu ne viole pas les clauses interdites » — **sans contrôler « la faisabilité du programme politique » ni « l'authenticité du parcours académique et professionnel »**[^4].
+**Deuxième étape : le contrôle formel par la CEC et les commissions locales.** Une fois les dossiers reçus, la Commission électorale centrale (pour les élections nationales) ou les commissions locales effectuent un contrôle formel. Ce contrôle vérifie si « le format est conforme », si « le nombre de mots dépasse la limite » et s'il y a « violation des clauses d'interdiction ». **Il ne vérifie pas si « le programme est réalisable » ou si « l'expérience est authentique »**[^4].
 
-Cette répartition est cruciale. Si la CEC contrôlait activement « la faisabilité du programme politique », elle deviendrait un organe étatique jugeant quelles propositions politiques peuvent être diffusées — ce qui équivaudrait à une censure. Le contrôle de la CEC s'arrête donc au niveau formel : votre texte respecte-t-il la limite de caractères ? Votre programme n'incite-t-il pas à la sédition ? Votre champ de parcours académique indique-t-il le nom de l'établissement ? Quant à savoir si le nom de l'établissement est réel, si le programme est creux ou si l'expérience est gonflée, cela relève de la vérification a posteriori par les électeurs, les médias et les autorités judiciaires.
+Cette répartition est cruciale. Si la CEC commençait à juger de la faisabilité des programmes, elle deviendrait une institution décidant quelles idées politiques peuvent être diffusées — ce qui équivaudrait à une censure. Ainsi, le contrôle s'arrête au niveau formel : vos caractères respectent-ils la limite ? Votre programme incite-t-il à l'insurrection ? Le champ diplôme contient-il le nom de l'école ? Quant à savoir si le nom de l'école est vrai, si le programme est creux ou si l'expérience est gonflée, cela relève du contrôle ultérieur par les électeurs, les médias et la justice.
 
-**Troisième étape : tirage au sort des numéros d'ordre.** Les numéros d'ordre des candidats sont déterminés par tirage au sort, ce qui détermine également l'ordre de placement dans le bulletin — le candidat n°1 en premier, le n°2 ensuite, et ainsi de suite. La mise en page est strictement identique pour tous les candidats (c'est le cœur du principe d'équité), mais l'ordre de lecture est déterminé par tirage au sort, de sorte que « les candidats dont le numéro est en tête ont une probabilité plus élevée d'être lus » est un fait structurel[^5].
+**Troisième étape : le tirage au sort des numéros.** Le numéro de liste des candidats est déterminé par tirage au sort, ce qui décide également de leur ordre d'apparition dans le bulletin — le numéro 1 en premier, le numéro 2 ensuite, et ainsi de suite. Le format de la page est strictement identique pour tous (cœur du principe d'équité), mais l'ordre de lecture est dicté par le sort ; il est donc structurellement vrai que « les candidats ayant un numéro de liste précoce ont une probabilité plus élevée d'être lus »[^5].
 
-**Quatrième étape : impression et relecture.** La CEC compile les données de tous les candidats en pages et les envoie à l'imprimerie. Le nombre d'exemplaires est calculé en fonction du nombre d'électeurs (un exemplaire par électeur) + le nombre d'exemplaires pour les bureaux de vote + les exemplaires de conservation, les élections nationales nécessitant l'impression de plus de 20 millions d'exemplaires[^6]. La relecture est effectuée conjointement par le personnel dédié de la CEC et l'imprimerie — une seule erreur typographique peut provoquer une controverse.
+**Quatrième étape : impression et relecture.** La CEC compile les données de tous les candidats en une mise en page et l'envoie à l'imprimerie. Le nombre d'exemplaires est calculé selon le nombre d'électeurs (+ exemplaires pour les bureaux de vote + exemplaires d'archives). Pour les élections nationales, cela dépasse souvent les 20 millions d'exemplaires[^6]. La relecture est effectuée par un double contrôle entre le personnel spécialisé de la CEC et l'imprimerie — une seule erreur de caractère peut susciter une controverse.
 
-**Cinquième étape : distribution.** La loi exige que le bulletin soit distribué à chaque foyer de la circonscription électorale **au plus tard deux jours avant le scrutin**. En pratique, la CEC collabore avec la poste et mobilise un grand nombre de facteurs pour une distribution intensive la semaine précédant le scrutin. L'obligation légale de « distribution à chaque foyer » se fait à l'adresse du domicile enregistré (戶籍), de sorte que les électeurs dont le domicile enregistré diffère de leur lieu de résidence réel peuvent ne pas le recevoir — c'est l'un des angles morts structurels du système.
+**Cinquième étape : la livraison.** La loi exige que le bulletin soit livré aux foyers **deux jours avant** le vote. En pratique, la CEC collabore avec la poste pour mobiliser les facteurs lors d'une vague de distribution intense la semaine précédant l'élection. L'obligation légale de « livraison aux foyers » se base sur l'adresse du registre de résidence (_huji_) ; par conséquent, les électeurs dont l'adresse réelle diffère de leur adresse officielle pourraient ne pas recevoir le bulletin — c'est l'un des angles morts structurels du système.
 
-**Sixième étape : le dernier bulletin le jour du scrutin.** Une version agrandie du bulletin de vote est également affichée dans les bureaux de vote, permettant aux électeurs qui ne l'ont pas lu ou qui ne l'ont pas reçu de consulter les informations des candidats au dernier moment avant de voter.
+**Sixième étape : le dernier bulletin le jour du vote.** Des versions agrandies du bulletin sont également affichées dans les bureaux de vote, permettant aux électeurs n'ayant pas lu ou reçu le bulletin de consulter les informations sur les candidats au dernier moment.
 
-Six semaines, cinq étapes de transmission, plus de 20 millions d'exemplaires, une échéance légale stricte. Cette course de relais se répète environ tous les quatre ans (les calendriers des élections de comté/municipalité, législatives et présidentielles se chevauchant), sans presque jamais connaître de défaillance majeure.
+Six semaines, cinq passages de relais, vingt millions d'impressions, un délai légal strict. Ce cycle se répète tous les quatre ans (selon l'alternance des élections municipales, législatives et présidentielles) et ne présente presque jamais de faille majeure.
 
-## Pourquoi le contenu du bulletin est-il auto-rempli par les candidats ?
+## Pourquoi le contenu est-il rempli par les candidats ?
 
-Le parcours académique, l'expérience professionnelle et le programme politique du bulletin de vote sont **entièrement remplis par les candidats eux-mêmes**. La CEC ne vérifie pas, ne corrige pas, ne commente pas — elle se limite au contrôle formel.
+Les diplômes, l'expérience et le programme politique du bulletin sont **entièrement remplis par les candidats eux-mêmes**. La CEC ne vérifie pas l'exactitude, ne reformule pas et ne commente pas ; elle se contente du contrôle formel.
 
-Cette conception peut sembler déroutante de prime abord : qui garantit la véracité du contenu rédigé par les candidats eux-mêmes ?
+À première vue, ce design peut inquiéter : qui garantit la véracité de ce que le candidat écrit ?
 
-La réponse est : **la loi + les médias + les organisations civiles + les poursuites post-électorales**.
+La réponse est : **la loi + les médias + les organisations citoyennes + les poursuites post-électorales**.
 
-Si un candidat indique un parcours académique mensonger sur le bulletin, il peut être poursuivi pour le délit de « déclaration mensongère auprès d'un fonctionnaire public » (article 214 du Code pénal) — car le bulletin est un document officiel imprimé et publié après validation par la CEC, et une déclaration mensongère équivaut à faire inscrire un contenu inexact par cet organe public. Il existe dans l'histoire des cas de candidats poursuivis et même condamnés pour des parcours académiques mensongers sur le bulletin[^7].
+Un candidat inscrivant un faux diplôme peut être poursuivi en vertu de l'article 214 du Code pénal (inscription de faits inexacts par un fonctionnaire), car le bulletin est un document officiel validé et publié par la CEC. Historiquement, des candidats ont effectivement été poursuivis ou condamnés pour de fausses déclarations de diplômes dans le bulletin[^7].
 
-Mais ce mécanisme de contrôle est **a posteriori**. Avant le scrutin, les médias, les organisations civiles et les camps adverses surveillent le contenu du bulletin et dénoncent publiquement les irrégularités constatées ; après le scrutin, en cas de manquement grave, une action en nullité de l'élection peut être engagée. Le contrôle préalable de la véracité est la responsabilité du candidat lui-même ; le contrôle a posteriori est assuré par la société et la justice.
+Cependant, ce mécanisme de contrôle est **a posteriori**. Avant le vote, les médias, les groupes citoyens et les adversaires scrutent le contenu ; s'ils trouvent une anomalie, ils la dénoncent publiquement. Après le vote, si une fraude majeure est découverte, un recours en invalidation de l'élection peut être déposé. La responsabilité de la véracité incombe au candidat avant le scrutin, tandis que la société et la justice prennent le relais après.
 
-Cette répartition est cohérente avec la philosophie de conception du mode de désignation des membres de la CEC (« organiser les élections de la manière la moins susceptible d'être monopolisée par une seule force politique ») — l'organe étatique ne se pose pas en « juge de la vérité », mais répartit la responsabilité du jugement entre différents acteurs : les candidats sont responsables de leurs propres déclarations, les médias et les organisations civiles vérifient a posteriori, la justice poursuit a posteriori. La CEC ne fait que maintenir le seuil formel minimal[^8].
+Cette philosophie est cohérente avec le mode de désignation des membres de la CEC (conçu pour qu'aucune force politique ne puisse s'en emparer exclusivement) : l'institution publique ne joue pas le rôle de « juge de la vérité », mais répartit la responsabilité du jugement entre différents acteurs : les candidats assument leur propre responsabilité, les médias et citoyens contrôlent après coup, et la justice poursuit si nécessaire. La CEC se contente de garder le seuil de conformité formelle[^8].
 
-## Bulletin vs tracts de campagne : la séparation de deux circuits de financement
+## Bulletin vs Matériel de campagne : la séparation de deux réservoirs de fonds
 
-C'est la conception la plus négligée mais la plus rigoureuse du système électoral taïwanais : **le bulletin de vote est pris en charge par l'État, les tracts de campagne sont financés par les candidats**.
+C'est l'un des aspects les plus subtils et les plus précis du système électoral taïwanais : **le bulletin est fourni par l'État, le matériel de campagne est financé par le candidat**.
 
-Les frais d'impression et de distribution du bulletin de vote sont couverts par le budget de l'État, sans que les candidats n'aient à débourser un centime. La mise en page du parcours académique, de l'expérience professionnelle et du programme politique est strictement égale pour tous les candidats — que vous soyez un législateur sortant en place depuis quatre mandats ou un candidat novice se présentant pour la première fois, la taille de votre encart dans le bulletin est identique.
+Les frais d'impression et d'expédition du bulletin sont couverts par le budget de l'État ; le candidat ne paie rien. Pour les sections diplômes, expérience et programme, tous les candidats sont strictement égaux — que vous soyez un député sortant réélu quatre fois ou un novice se présentant pour la première fois, la taille de votre espace dans le bulletin est identique.
 
-Les tracts de campagne (prospectus, panneaux publicitaires, voitures sonores, publicités) sont entièrement financés par les candidats, dans la limite du plafond de dépenses de campagne fixé par l'article 38 de la _Loi sur l'élection et la révocation des titulaires de fonctions publiques_[^9] et sous réserve des règles sur les sources de financement de la _Loi sur les contributions politiques_[^10]. Les candidats fortunés peuvent dépenser davantage en tracts de campagne, mais quelle que soit la somme dépensée, leur encart dans le bulletin de vote reste strictement identique à celui de l'adversaire le plus démuni.
+Le matériel de campagne (flyers, panneaux, véhicules sonorisés, publicités) est entièrement à la charge du candidat, soumis au plafond des dépenses électorales de l'article 38 de la _Loi sur l'élection et le rappel des fonctionnaires_[^9] et aux règles sur les sources de revenus de la _Loi sur les dons politiques_[^10]. Un candidat riche peut dépenser davantage en publicité, mais peu importe son budget, son espace dans le bulletin électoral sera exactement le même que celui de son adversaire le plus pauvre.
 
-La philosophie de cette conception à double circuit est la suivante : **l'État garantit que chaque candidat peut être entendu à un niveau minimum (le bulletin), le marché détermine le volume sonore supplémentaire (les tracts autofinancés)**. Ce n'est pas de l'« égalitarisme » (exiger que tous les candidats dépensent la même chose), ni du « laissez-faire » (laisser les candidats dépenser autant qu'ils le souhaitent), mais une conception hybride de « garantie minimale + libre concurrence ».
+L'esprit de ce système à deux voies est le suivant : **l'État garantit un volume sonore minimal pour chaque candidat (le bulletin), et le marché détermine le volume supplémentaire (le matériel financé par le candidat)**. Ce n'est ni de l'« égalitarisme » (exiger que tous dépensent la même somme), ni du « laissez-faire » total (laisser les candidats dépenser sans limite), mais un modèle hybride de « socle garanti + compétition libre ».
 
-Paradoxalement, le bulletin et les tracts autofinancés utilisent souvent la même photo, les mêmes slogans de programme — les candidats utilisent le contenu du bulletin comme « dénominateur commun minimal » de leur discours de campagne, puis l'amplifient via les tracts autofinancés. Ainsi, ce que vous lisez dans le bulletin se retrouve souvent aussi sur les prospectus, les panneaux et les publicités Facebook. La base minimale fournie par l'État devient paradoxalement le socle du contenu des tracts autofinancés par les candidats.
+Paradoxalement, le bulletin et le matériel privé utilisent souvent la même photo ou le même slogan. Les candidats utilisent le contenu du bulletin comme le « plus petit dénominateur commun » de leur discours, qu'ils amplifient ensuite via leurs propres moyens. Ainsi, ce que vous lisez dans le bulletin se retrouve souvent sur les flyers, les panneaux ou les publicités Facebook. Le standard minimal fourni par l'État devient la base de contenu du matériel privé.
 
-## De 1980 à 2026 : l'évolution de la conception du bulletin de vote
+## De 1980 à 2026 : l'évolution du design du bulletin
 
-La base légale du bulletin de vote remonte à la _Loi sur l'élection et la révocation des titulaires de fonctions publiques en période de rébellion et de troubles intérieurs_ de 1980[^11]. La version d'origine était relativement rudimentaire : impression noir et blanc, mise en page étroite, limites de caractères plus strictes pour le programme politique, résolution très faible des photos des candidats.
+Le fondement juridique du bulletin remonte à la _Loi sur l'élection et le rappel des fonctionnaires en période de mobilisation contre la rébellion_ de 1980[^11]. La version de l'époque était rudimentaire : impression en noir et blanc, mise en page étroite, limites de mots plus strictes et photos de très basse résolution.
 
-En plus de quarante ans, le bulletin de vote a connu plusieurs évolutions majeures :
+En quarante ans, le bulletin a connu plusieurs évolutions majeures :
 
-**Années 1980** : Le bulletin de vote existait en tant que « document administratif électoral », sans presque aucune considération esthétique dans la mise en page. Les programmes politiques des candidats étaient principalement présentés sous forme de listes à puces, les champs de parcours académique et professionnel étaient brefs.
+**Années 1980** : Le bulletin existait comme un simple « document administratif électoral », sans considération esthétique. Les programmes étaient principalement sous forme de listes à puces et les champs d'expérience étaient très courts.
 
-**Années 1990** : Après la levée de la loi martiale, la compétition électorale s'est intensifiée. Les limites de caractères pour le programme politique ont été progressivement assouplies, et certains candidats ont commencé à présenter des argumentations politiques concrètes plutôt que de simples slogans. L'impression couleur a été introduite progressivement à la fin des années 1990, et les photos des candidats sont devenues le centre visuel de la mise en page du bulletin.
+**Années 1990** : Avec l'intensification de la compétition politique après la levée de la loi martiale, le nombre de mots autorisés a augmenté. Certains candidats ont commencé à présenter des arguments politiques concrets plutôt que de simples slogans. L'impression couleur a été introduite progressivement à la fin des années 1990, faisant de la photo du candidat le centre visuel de la page.
 
-**Années 2000** : Après l'alternance politique, le rôle du bulletin de vote est passé de « transmission de la politique du parti-État » à « plateforme d'expression personnelle du candidat ». Les candidats ont accordé une attention croissante à la mise en page du bulletin, certains partis allant jusqu'à engager des designers pour aider à la composition — bien que le format de page soit fixe, les couleurs, le style des photos et le rythme rédactionnel du programme politique offraient encore une marge de manœuvre.
+**Années 2000** : Après les alternances politiques, le rôle du bulletin est passé de « vecteur de directives étatiques » à « plateforme de discours individuel ». Les candidats ont commencé à soigner leur mise en page ; certains partis ont même engagé des designers pour l'aide au formatage — bien que la structure reste fixe, il y a désormais une marge de manœuvre sur les couleurs, le style des photos et le rythme textuel.
 
-**Années 2010** : Après la généralisation des smartphones, la « distribution physique » du bulletin de vote a commencé à être remise en question quant à sa pertinence. Mais la conclusion de la CEC et de la plupart des études universitaires est que **le bulletin physique reste un document légalement obligatoire et irremplaçable** — car il garantit que même les électeurs les moins familiers avec les smartphones, les moins enclins à rechercher activement des informations sur les candidats, peuvent accéder au programme politique de ces derniers.
+**Années 2010** : Avec la démocratisation des smartphones, l'utilité de la « livraison physique » a été remise en question. Cependant, la CEC et de nombreuses études académiques ont conclu que **le bulletin physique reste un objet de notification légale irremplaçable** — il garantit que même les électeurs peu technophiles ou ceux qui ne cherchent pas activement d'informations puissent accéder aux programmes des candidats.
 
-**Années 2020** : La version électronique du bulletin est devenue la norme. Le site officiel de la CEC propose un téléchargement PDF complet, et certains référendums ont privilégié la version électronique, le papier servant de complément (en particulier lors du référendum de 2018 couplé aux élections, lorsque le bulletin était devenu extrêmement épais, faisant exploser les coûts d'impression papier)[^12]. Mais l'obligation légale de distribution physique n'a pas été supprimée.
+**Années 2020** : La version électronique est devenue la norme. Le site officiel de la CEC propose le téléchargement complet en PDF. Pour certains référendums, la version numérique prime sur le papier (notamment en 2018 où les bulletins sont devenus extrêmement épais, faisant exploser les coûts d'impression)[^12]. Mais l'obligation légale de livraison physique demeure.
 
-Quarante-six ans d'évolution, la logique n'a pas changé : prise en charge par l'État, auto-remplissage par les candidats, format unifié, contrôle formel. Le support technologique a changé, l'esthétique de la conception a changé, les limites de caractères ont changé, le degré de numérisation a changé, mais le choix de conception fondamental n'a jamais été renversé.
+En quarante-six ans, la logique n'a pas changé : distribution étatique, remplissage par le candidat, format unifié et contrôle formel. Le support technique, l'esthétique, les limites de mots ou la numérisation changent, mais le choix de conception central est resté intact.
 
-## Comparaison internationale : le bulletin de vote taïwanais est relativement rare dans le monde
+## Comparaison internationale : la rareté du modèle taïwanais
 
-Le système du bulletin de vote n'est pas universellement répandu dans le monde.
+Ce système de bulletin électoral n'est pas universel.
 
-**Japon** : Le système du « 選挙公報 » (senkyo kōhō) est le plus proche de celui de Taïwan — prise en charge par l'État, auto-remplissage par les candidats, format unifié, distribution à domicile[^13]. L'histoire du bulletin de vote japonais remonte à la _Loi sur le suffrage universel_ de 1925, antérieure à celle de Taïwan. La version japonaise est plus concise que celle de Taïwan, avec des photos plus petites, des limites de caractères plus strictes pour le programme politique, et un ton presque aussi froid qu'un document gouvernemental.
+**Japon** : Le système _Senkyo Kōhō_ (選挙公報) est le plus proche de celui de Taïwan — distribution étatique, remplissage par le candidat, format unifié et livraison aux foyers[^13]. Son histoire remonte à la loi sur les élections générales de 1925, soit avant Taïwan. Le contenu japonais est plus concis, les photos plus petites et les limites de mots plus strictes ; il ressemble presque à un document administratif froid.
 
-**Corée du Sud** : Le bulletin de vote (선거공보) est pris en charge par l'État + la Commission électorale centrale publie intégralement la version électronique sur son site[^14]. La conception du bulletin sud-coréen est plus proche d'un style magazine moderne que celles du Japon et de Taïwan, permettant aux candidats de se présenter de manière quasi publicitaire dans le cadre des réglementations.
+**Corée du Sud** : Bulletin électoral (_seon-geo gong-bo_) distribué par l'État + version électronique complète sur le site de la Commission électorale centrale[^14]. Le design coréen est plus proche d'un magazine moderne que les modèles japonais ou taïwanais, permettant aux candidats de se présenter de manière presque publicitaire dans le cadre des règles.
 
-**États-Unis** : **Il n'existe pas de concept national de « bulletin de vote »**. Chaque État décide s'il fournit un _voter guide_ (guide de l'électeur) ; la Californie, l'Oregon et l'État de Washington disposent de guides de l'électeur relativement complets au niveau de l'État, mais la plupart des États comme le Texas ou la Floride n'en ont pas[^15]. Les élections fédérales (président, Congrès) ne disposent d'aucun bulletin officiel au niveau national — les informations sur les candidats proviennent exclusivement de la couverture médiatique, des sites de campagne et de la publicité autofinancée.
+**États-Unis** : **Il n'existe pas de concept de « bulletin » au niveau national**. Chaque État décide de fournir ou non un _voter guide_ (guide de l'électeur). La Californie, l'Oregon et l'État de Washington proposent des guides relativement complets, mais la plupart des autres États comme le Texas ou la Floride n'en ont pas[^15]. Pour les élections fédérales (présidentielles, congrès), il n'y a aucun bulletin officiel national — l'information repose sur les médias, les sites de campagne et la publicité privée.
 
-**Royaume-Uni** : L'« election address » (adresse électorale) des candidats est imprimé et envoyé aux frais des candidats eux-mêmes ; l'État n'intervient ni dans le contenu ni dans le coût[^16]. Le Parlement a accordé une subvention via la Royal Mail permettant aux candidats d'envoyer à moindre coût un exemplaire à chaque électeur, mais le contenu est entièrement déterminé par les candidats. Cette conception élimine complètement la frontière entre « bulletin » et « tracts autofinancés » — tout ce que les candidats envoient aux électeurs est du « tract autofinancé ».
+**Royaume-Uni** : L'_election address_ des candidats est imprimé et envoyé aux frais du candidat ; l'État n'intervient pas dans le contenu et ne supporte aucun coût[^16]. Le Parlement a accordé une subvention via la Royal Mail pour permettre aux candidats d'envoyer des documents à moindre coût (un par électeur), mais le contenu est totalement libre. Ce design efface la frontière entre « bulletin » et « matériel de campagne » — tout ce qui arrive chez l'électeur est du matériel financé par le candidat.
 
-En juxtaposant ces quatre comparaisons, la position du bulletin de vote taïwanais est claire : **il existe là où les États-Unis n'en ont pas, il est plus équitable que le Royaume-Uni (où les candidats paient eux-mêmes), il est plus riche que le Japon (où les limites de caractères sont plus strictes), et il est proche de la Corée du Sud tout en mettant davantage l'accent sur la distribution papier**.
+En comparant ces quatre modèles, la position de Taïwan est claire : **il possède un bulletin contrairement aux États-Unis, il est plus équitable que le Royaume-Uni (où tout est à la charge des candidats), et il est plus riche que le Japon (plus de mots) tout en étant proche de la Corée mais privilégiant la livraison papier**.
 
-Cette position n'est pas le fruit du hasard : elle résulte d'une série de décisions prises depuis 1980, à chaque fois choisissant la voie de « l'État doit fournir », « la distribution doit se faire à domicile », « la mise en page doit être égale », « le contenu doit être auto-rempli par les candidats ».
+Cette position n'est pas fortuite ; elle est le résultat d'une série de décisions prises depuis 1980. À chaque étape, le choix a été : « l'État doit distribuer », « cela doit arriver au foyer », « la mise en page doit être égale » et « le contenu doit être rempli par le candidat ».
 
-## Problèmes structurels : angles morts et tensions du système du bulletin
+## Problèmes structurels : angles morts et tensions du système
 
-Le système du bulletin de vote n'est pas exempt de problèmes. Depuis 1980, plusieurs tensions structurelles persistent :
+Le système n'est pas sans défauts. Depuis 1980, plusieurs tensions structurelles subsistent :
 
-**1. Taux de distribution : décalage entre domicile enregistré et lieu de résidence réel**
+**1. Taux de livraison : l'écart entre résidence officielle et réelle**
+Le bulletin est livré à l'adresse du registre (_huji_). Or, Taïwan compte une masse importante d'électeurs « vivant ailleurs » — étudiants, travailleurs expatriés dans d'autres comtés, ou actifs urbains n'ayant pas transféré leur domicile. Ces personnes ne reçoivent pas le bulletin physique et doivent consulter la version numérique sur le site de la CEC[^17].
+Les données de la CEC montrent qu'à chaque élection, une proportion notable de bulletins est retournée pour « absence du destinataire » ou « adresse incorrecte ». Ce problème est difficile à résoudre sans une réforme majeure de la loi sur le domicile.
 
-Le bulletin est distribué à l'adresse du domicile enregistré (戶籍). Mais de nombreux électeurs taïwanais vivent « loin de chez eux, le domicile enregistré au village natal » — étudiants poursuivant leurs études dans d'autres villes, employés en déplacement professionnel, personnes d'âge moyen ayant déménagé en métropole sans transférer leur domicile enregistré. Ces personnes ne reçoivent pas le bulletin physique et doivent consulter activement la version électronique sur le site de la CEC pour obtenir les informations[^17].
+**2. Densité d'information : la charge de lecture dans les grandes métropoles**
+Dans les six grandes municipalités (Taipei, New Taipei, Taoyuan, Taichung, Tainan, Kaohsiung), le nombre de candidats peut atteindre plusieurs dizaines lors d'élections simultanées. Le bulletin devient un catalogue épais qu'un électeur ordinaire ne peut pas lire intégralement.
+Il n'y a pas de solution parfaite. Limiter les mots compresserait l'expression politique ; ne pas limiter rendrait le bulletin trop lourd. La conception actuelle maintient une limite de mots tout en laissant l'électeur décider de sa lecture — le rôle du bulletin est d'« assurer la disponibilité de l'information » et non d'« assurer sa lecture ».
 
-Les données de la CEC montrent qu'à chaque élection, une proportion significative de bulletins est retournée en raison de « destinataire absent » ou « adresse incorrecte ». Ce décalage n'a pas de solution à court terme — à moins de modifier la loi pour passer à la « distribution au lieu de résidence réel », ce qui impliquerait une réforme plus large de la loi sur le domicile enregistré.
+**3. Équité de mise en page vs tirage au sort des numéros**
+Si le format est identique, l'**ordre** dépend du numéro de liste obtenu par tirage. Les candidats ayant un numéro précoce apparaissent plus haut et ont une probabilité de lecture supérieure. C'est une inégalité structurelle, mais le choix actuel est d'utiliser le hasard pour transformer cette inégalité en aléatoire, évitant ainsi les biais systématiques d'un classement par ordre alphabétique.
 
-**2. Densité d'information : la charge de lecture des électeurs des six métropoles**
+**4. Langue du bulletin : l'angle mort de la société multilingue**
+Le bulletin est principalement en chinois. Avec l'augmentation de la population issue de l'immigration et le renouveau des langues autochtones, la question de proposer des versions multilingues émerge[^18]. Actuellement, certaines circonscriptions proposent des résumés en langues autochtones ou en langues d'Asie du Sud-Est, mais les coûts et les barrières techniques restent élevés.
 
-Dans les circonscriptions des six métropoles (Taipei, New Taipei, Taoyuan, Taichung, Tainan, Kaohsiung), une seule élection peut compter des dizaines de candidats (lorsque les élections de conseillers municipaux, législateurs, maires de comté et chefs de village se tiennent simultanément). Le bulletin de vote devient un épais répertoire qu'un électeur ordinaire ne peut tout simplement pas lire de bout en bout.
+## Bulletins de référendum : logique identique mais volume explosif
 
-Ce problème n'a pas de solution parfaite. Limiter le nombre de caractères des candidats réduirait l'espace d'expression du programme politique ; ne pas limiter rendrait le bulletin excessivement épais. La conception actuelle maintient les plafonds de caractères tout en laissant aux électeurs le soin de décider de la quantité qu'ils souhaitent lire — le rôle du bulletin est de « garantir l'accessibilité de l'information » et non de « garantir que l'information est lue ».
+La logique des bulletins de référendum est la même que celle des candidats — distribution étatique, proposition faite par l'initiateur, format unifié, contrôle formel — mais la structure diffère légèrement[^19] :
 
-**3. Égalité de mise en page vs tension liée au tirage au sort des numéros**
+- **Argumentaire pour** : rédigé par les promoteurs du projet.
+- **Argumentaire contre** : recueilli selon la _Loi sur le référendum_ (si des opposants existent).
+- **Position de la CEC** : explications complémentaires sur l'impact juridique et les conditions d'application.
 
-Tous les candidats ont un format identique — mais l'**ordre** des pages est déterminé par le tirage au sort des numéros. Les candidats dont le numéro est en tête occupent des positions plus avancées dans le bulletin et ont une probabilité plus élevée d'être lus. C'est une inégalité structurelle, mais la conception actuelle choisit de « rendre l'inégalité aléatoire par le tirage au sort », évitant ainsi des méthodes prévisibles comme le « classement par nombre de traits du nom » qui pourraient engendrer des biais systémiques.
+En 2018, lors de l'élection couplée aux référendums, dix propositions étaient soumises simultanément. L'ajout des bulletins de référendum a rendu le document extrêmement épais, certains électeurs déclarant « avoir voté sans avoir fini de lire ». Suite à cela, la loi a été modifiée pour dissocier les référendums des élections générales afin d'éviter cette surcharge informationnelle[^20].
 
-**4. Langue du bulletin : l'angle mort de la société multilingue de Taïwan**
+## Points d'observation pour les élections de 2026
 
-Le bulletin de vote de Taïwan est principalement en mandarin. Avec l'augmentation de la population d'immigrants nouveaux et la promotion de la revitalisation des langues autochtones, la question de « savoir si le bulletin devrait proposer des versions multilingues » commence à émerger[^18]. Actuellement, certaines circonscriptions proposent des versions en langues autochtones ou des résumés en langues d'Asie du Sud-Est, mais le coût et les obstacles techniques d'une multilinguisation complète restent élevés.
+Lors des élections locales (les « neuf-en-un ») du 28 novembre 2026, les bulletins seront livrés début novembre. Voici des points à observer :
 
-## Bulletin de référendum : logique cohérente mais explosion de la pagination
+**1. Les candidats utilisent-ils bien l'espace ?**
+Les candidats traditionnels (factions locales, élus sortants) voient souvent le bulletin comme un document administratif formel au contenu standardisé. Les jeunes candidats (petits partis, nouveaux venus) ont tendance à l'utiliser comme du « matériel de campagne gratuit », soignant davantage leur discours politique. Observer cette différence permet de voir la transition générationnelle de la culture électorale.
 
-Le bulletin de référendum suit la même logique que le bulletin de candidats — prise en charge par l'État, auto-remplissage par les promoteurs, format unifié, contrôle formel — mais la structure diffère légèrement[^19] :
+**2. Le degré de précision des programmes**
+Les slogans vagues comme « booster l'économie » ou « servir le peuple » sont courants. Cependant, certains candidats proposent des promesses vérifiables (ex: « prolonger telle ligne de métro d'ici quatre ans »). Ce degré de précision révèle si le candidat cherche simplement à capter des voix ou s'il a une réelle préparation politique.
 
-- **Argumentaire pour** : rédigé par le porteur principal de la proposition de référendum
-- **Argumentaire contre** : recueilli conformément à la _Loi sur le référendum_ (si une partie adverse se manifeste)
-- **Note de position de la CEC** : explication complémentaire du champ d'application juridique et des conditions de mise en œuvre du référendum
+**3. Vérification des parcours**
+Les médias et groupes citoyens (comme WOT, READr, PNN, etc.) effectuent généralement des vérifications avant l'élection, surtout sur les diplômes[^21]. Si des inexactitudes sont trouvées, elles sont révélées publiquement. Le bulletin est la source de données primaire pour ces contrôles.
 
-Lors du référendum de 2018 couplé aux élections, dix questions de référendum (mariage homosexuel, renommage des Jeux olympiques, pollution de l'air, énergie nucléaire, etc.) ont été soumises au vote simultanément. Le bulletin de vote, augmenté du bulletin de référendum, est devenu extrêmement épais, et certains électeurs ont déclaré « avoir voté sans avoir tout lu ». Suite à cet événement, la _Loi sur le référendum_ a été modifiée pour découpler le référendum des élections générales (en le fixant à un jour de vote bisannuel dédié), en partie pour éviter la surcharge informationnelle du bulletin[^20].
+**4. Trafic des versions numériques**
+Le nombre de téléchargements et de vues des bulletins PDF sur le site de la CEC sera rendu public après l'élection, permettant d'évaluer le ratio « papier vs numérique ». Si l'usage du numérique continue de croître, la discussion sur une transition vers un modèle de bulletin « optionnel » pourrait émerger.
 
-## Points d'observation pour le bulletin de vote des élections de 2026
+## Conclusion : isoler le candidat de l'influence des annonceurs
 
-Lors des élections unifiées du 9-in-1 du 28 novembre 2026, le bulletin de vote sera distribué à chaque foyer début novembre. Si vous souhaitez observer le fonctionnement du système du bulletin lors de ces élections, voici quelques points à surveiller :
+Le système du bulletin électoral accomplit une tâche simple : donner à chaque candidat un espace de taille égale, utiliser les fonds publics pour le livrer à chaque électeur, et interdire l'intervention d'annonceurs ou l'achat d'espace.
 
-**1. Les candidats exploitent-ils pleinement l'espace du bulletin ?**
+Ce design est peu coûteux. Le coût unitaire d'un bulletin peut être inférieur à 10 NT$, mais c'est l'un des éléments au meilleur rapport qualité-prix de l'infrastructure démocratique taïwanaise. Il garantit que :
 
-Les candidats traditionnels (factions locales, conseillers sortants) considèrent généralement le bulletin comme un « document légal de pure forme », avec un contenu plutôt stéréotypé (listes de parcours académique et professionnel + slogans de programme). Les jeunes candidats (petits partis, premières candidatures) ont davantage tendance à utiliser le bulletin comme un « tract de campagne gratuit », consacrant plus d'efforts à la rédaction de leur argumentation politique. Observer la différence entre les deux permet de percevoir l'évolution générationnelle de la culture électorale.
+- Le candidat le plus pauvre puisse être entendu.
+- L'électeur le moins technophile puisse accéder aux informations.
+- Aucun annonceur, aussi riche soit-il, ne peut acheter d'espace dans le bulletin.
+- Les propos du candidat bénéficient de la légitimité formelle d'une institution (sous réserve de légalité et de véracité).
 
-**2. Le degré de spécificité des programmes politiques**
+Il ne résout pas tout. Les candidats riches peuvent amplifier leur voix via le matériel privé, les électeurs décalés peuvent manquer le courrier, le tirage au sort favorise certains numéros, et la densité peut décourager la lecture.
 
-Des slogans vagues comme « relancer l'économie », « servir le peuple » ou « construire une ville agréable à vivre » sont courants dans les bulletins. Mais certains candidats formulent des engagements vérifiables comme « obtenir en quatre ans l'extension de la ligne de métro X jusqu'au quartier Y » ou « promouvoir un règlement d'autonomie locale spécifique ». Le degré de spécificité révèle souvent si le candidat cherche à obtenir des voix par la flatterie ou s'il a réellement préparé des politiques.
+Mais cela n'affecte pas le rôle du bulletin comme **garantie minimale**. Sa philosophie est : l'État ne garantit pas que tous les candidats soient entendus de la même manière, mais il garantit que chaque candidat ait un volume sonore minimal. Le reste appartient aux candidats, aux électeurs et au marché.
 
-**3. Vérification du parcours académique et professionnel**
+De 1980 à 2026, cette logique n'a pas changé. Si en novembre prochain vous ouvrez ce bulletin et le jetez après quelques pages, vous participez à un choix de conception qui n'a jamais été renversé depuis quarante-six ans — une impression imprimée qui sépare « ce que le candidat veut dire » de l'influence des annonceurs.
 
-Les médias et les organisations civiques (comme Watcher, READr, PNN, etc.) effectuent généralement une vérification du contenu des bulletins des candidats avant le scrutin, en particulier le parcours académique et les expériences importantes[^21]. En cas d'irrégularité, celle-ci est publiquement dénoncée. Les élections de 2026 devraient également faire l'objet de telles vérifications a posteriori, le bulletin servant de source de données brute pour ces investigations.
-
-**4. Trafic de la version numérique**
-
-Le nombre de téléchargements et de consultations de la version électronique du bulletin sur le site officiel de la CEC sera publié après le scrutin, permettant d'observer la proportion d'utilisation entre le bulletin physique et le bulletin électronique. Si le trafic de la version électronique continue d'augmenter, une discussion pourrait émerger sur une modification législative visant à rendre le bulletin physique « facultatif ».
-
-## Conclusion : isoler les candidats de l'influence des annonceurs
-
-Le système du bulletin de vote fait quelque chose de simple : donner à chaque candidat un encart de taille identique, l'envoyer aux frais de l'État à chaque foyer d'électeur, interdire toute intervention des annonceurs, empêcher l'achat d'espace publicitaire par l'argent.
-
-Cette conception est peu coûteuse. Le coût unitaire d'un bulletin de vote est probablement inférieur à 10 NT$, mais il s'agit de l'un des éléments offrant le meilleur rapport qualité-prix dans l'infrastructure démocratique taïwanaise. Il garantit que :
-
-- Le candidat le plus démuni peut aussi être entendu
-- L'électeur le moins familier avec les smartphones peut aussi lire les informations sur les candidats
-- L'annonceur le plus riche ne peut pas acheter d'espace dans le bulletin
-- Les déclarations des candidats bénéficient de la garantie formelle d'un organe étatique (à condition que le contenu soit légal et le parcours académique et professionnel authentique)
-
-Il ne résout pas tous les problèmes. Les candidats fortunés peuvent toujours amplifier leur voix par des tracts autofinancés ; les électeurs dont le domicile enregistré diffère du lieu de résidence peuvent ne pas recevoir le bulletin ; le tirage au sort des numéros avantage structurellement certains candidats ; la densité d'information excessive du bulletin peut décourager les lecteurs.
-
-Mais cela n'affecte pas le rôle du bulletin en tant que **garantie minimale**. Sa philosophie de conception est la suivante : l'État ne garantit pas que tous les candidats soient entendus de manière égale, mais l'État garantit que tous les candidats soient entendus à un niveau minimum. Le reste est laissé aux candidats eux-mêmes, aux électeurs eux-mêmes, au marché lui-même.
-
-De 1980 à 2026, cette logique de séparation n'a jamais changé. Si en novembre de cette année vous ouvrez ce bulletin de vote, le feuillettez quelques pages avant de le jeter au recyclage, vous participez à un choix de conception qui n'a jamais été renversé en quarante-six ans — un imprimé qui isole « ce que le candidat veut dire » de l'influence des annonceurs.
-
-Peu coûteux, peu spectaculaire, négligé, mais toujours là.
+Peu coûteux, peu spectaculaire, souvent négligé, mais il est toujours là.
 
 ---
 
-[Hub politique](/politics) · 2026 九合一選舉（2026 九合一選舉） · 九合一選舉是什麼（九合一選舉是什麼） · 中選會制度（中選會制度） · 政治獻金透明度（政治獻金透明度） · 村里長制度（村里長制度）
+[Political Hub](/politics) · [Élections 2026 九合一選舉](/fr/politics/2026-local-elections-taiwan/) · [Qu'est-ce que les élections 九合一選舉](/fr/politics/nine-in-one-elections-explained/) · [Système de la CEC 中選會制度](/fr/politics/central-election-commission/) · [Transparence des dons politiques 政治獻金透明度](/fr/politics/political-donation-transparency/) · [Système des chefs de village 村里長制度](/fr/politics/village-chief-system/)
 
 ---
 
-[^1]: [Loi sur l'élection et la révocation des titulaires de fonctions publiques — Article 47](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — Base légale du bulletin de vote, Banque de données des lois et réglementations de la République de Chine (Taïwan)
+[^1]: [Loi sur l'élection et le rappel des fonctionnaires, article 47 公職人員選舉罷免法 第 47 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — Base de données législative nationale, texte source du bulletin électoral.
 
-[^2]: [Loi sur l'élection et la révocation des titulaires de fonctions publiques — Articles 48-49](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Normes de contenu du bulletin et clauses interdites
+[^2]: [Loi sur l'élection et le rappel des fonctionnaires, articles 48-49 公職人員選舉罷免法 第 48-49 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Normes de contenu et clauses d'interdiction.
 
-[^3]: [Commission électorale centrale — Inscription des candidats et production du bulletin](https://web.cec.gov.tw/central/cms/election) — Page d'information sur les procédures électorales de la CEC
+[^3]: [Commission électorale centrale — Enregistrement des candidats et production du bulletin 中央選舉委員會 — 候選人登記與公報製作](https://web.cec.gov.tw/central/cms/election) — Page explicative des opérations électorales de la CEC.
 
-[^4]: [Loi organique de la Commission électorale centrale](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Compétences de la CEC et limites du contrôle formel
+[^4]: [Loi sur l'organisation de la Commission électorale centrale 中央選舉委員會組織法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Compétences de la CEC et limites du contrôle formel.
 
-[^5]: [Règlement sur le tirage au sort des numéros d'ordre des candidats](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Méthode et calendrier de détermination des numéros d'ordre
+[^5]: [Méthode de tirage au sort des numéros de liste 候選人號次抽籤辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Modalités et calendrier de détermination des numéros.
 
-[^6]: [Commission électorale centrale — Explication sur le nombre de bulletins imprimés](https://web.cec.gov.tw/) — Statistiques sur le nombre de bulletins imprimés au fil des années
+[^6]: [Commission électorale centrale — Statistiques sur le volume d'impression des bulletins 中央選舉委員會 — 選舉公報印製數量說明](https://web.cec.gov.tw/) — Statistiques historiques des tirages.
 
-[^7]: [Code pénal — Article 214 : délit de déclaration mensongère auprès d'un fonctionnaire public](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Base légale de la responsabilité pénale en cas de parcours académique mensonger sur le bulletin
+[^7]: [Code pénal, article 214 (Inscription de faits inexacts par un fonctionnaire) 刑法第 214 條使公務員登載不實罪](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Base juridique de la responsabilité pénale pour fausse déclaration de diplôme.
 
-[^8]: Wang Yeli (2016), _Systèmes électoraux comparés_, Wu-Nan Book, 6e édition, chapitre sur le système de contrôle administratif des élections à Taïwan
+[^8]: Wang Ye-li (2016), _Systèmes électoraux comparés_ 《比較選舉制度》— Wunan Books, 6ème édition, chapitre sur le contrôle administratif électoral à Taïwan.
 
-[^9]: [Loi sur l'élection et la révocation des titulaires de fonctions publiques — Article 38](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Normes de plafond des dépenses de campagne
+[^9]: [Loi sur l'élection et le rappel des fonctionnaires, article 38 公職人員選舉罷免法 第 38 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Plafond des dépenses de campagne.
 
-[^10]: [Loi sur les contributions politiques](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Normes sur les sources de financement des tracts de campagne
+[^10]: [Loi sur les dons politiques 政治獻金法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Réglementation des sources de financement de campagne.
 
-[^11]: [Loi sur l'élection et la révocation des titulaires de fonctions publiques en période de rébellion et de troubles intérieurs (version législative de 1980)](https://law.moj.gov.tw/) — Base légale originelle du système du bulletin de vote
+[^11]: [Loi sur l'élection et le rappel des fonctionnaires en période de mobilisation contre la rébellion (version législative de 1980) 動員戡亂時期公職人員選舉罷免法（1980 立法版本）](https://law.moj.gov.tw/) — Source historique originelle du système.
 
-[^12]: [Commission électorale centrale — Section du bulletin de vote électronique](https://web.cec.gov.tw/) — Progrès de la numérisation du bulletin et téléchargement PDF
+[^12]: [Commission électorale centrale — Section des bulletins électoraux numériques 中央選舉委員會 — 電子版選舉公報專區](https://web.cec.gov.tw/) — État de la numérisation et téléchargements PDF.
 
-[^13]: [Ministère des Affaires intérieures et des Communications du Japon — Système du bulletin de vote](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Explication officielle du système du bulletin de vote japonais
+[^13]: [Ministère des Affaires intérieures du Japon — Système de bulletin électoral 日本 総務省 — 選挙公報制度](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Explication officielle japonaise.
 
-[^14]: [Commission électorale centrale de la République de Corée — 선거공보](https://www.nec.go.kr/) — Site du bulletin de vote sud-coréen
+[^14]: [Commission électorale centrale de la République de Corée — 선거공보 大韓民國 中央選舉管理委員會 — 선거공보](https://www.nec.go.kr/) — Site officiel des bulletins coréens.
 
-[^15]: [Ballotpedia — State Voter Guides](https://ballotpedia.org/Voter_information) — Comparaison des systèmes de guides de l'électeur dans les différents États américains
+[^15]: [Ballotpedia — State Voter Guides](https://ballotpedia.org/Voter_information) — Comparaison des guides de l'électeur par État américain.
 
-[^16]: [Commission électorale du Royaume-Uni — Election addresses des candidats](https://www.electoralcommission.org.uk/) — Système des adresses électorales des candidats au Royaume-Uni
+[^16]: [UK Electoral Commission — Candidate election addresses](https://www.electoralcommission.org.uk/) — Système de communication électorale au Royaume-Uni.
 
-[^17]: Su Yantu (2023), « Défense démocratique et intégrité électorale », recherche sur les systèmes électoraux de l'Institut de droit de l'Academia Sinica, chapitre sur le taux de distribution du bulletin
+[^17]: Su Yen-tu (2023), « Défense de la démocratie et intégrité électorale » 《民主防衛與選舉誠信》— Étude sur les systèmes électoraux de l'Academia Sinica, chapitre sur le taux de livraison.
 
-[^18]: [Commission des affaires autochtones — Information électorale en langues autochtones](https://www.cip.gov.tw/) — Progrès dans la promotion de l'information électorale multilingue
+[^18]: [Conseil des peuples autochtones — Informations électorales en langues autochtones 原住民族委員會 — 原住民族語選舉資訊](https://www.cip.gov.tw/) — Avancement de la promotion multilingue.
 
-[^19]: [Loi sur le référendum — Article 18](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Normes de production du bulletin de référendum
+[^19]: [Loi sur le référendum, article 18 公民投票法 第 18 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Normes de production des bulletins de référendum.
 
-[^20]: [Historique de la révision de la Loi sur le référendum](https://www.ly.gov.tw/) — Registres de l'amendement à la Loi sur le référendum de 2019 au Yuan législatif, découplage du référendum et des élections générales
+[^20]: [Historique des réformes de la Loi sur le référendum 公民投票法修法歷程](https://www.ly.gov.tw/) — Registre des amendements du Legislative Yuan en 2019, dissociation des référendums et des élections.
 
-[^21]: [PNN de la télévision publique — Dossier spécial sur le bulletin de vote](https://news.pts.org.tw/) — Reportages en série sur la vérification du parcours académique et professionnel des candidats par les médias
+[^21]: [Public Television PNN — Dossier spécial sur les bulletins électoraux 公視 PNN — 選舉公報專題](https://news.pts.org.tw/) — Série de reportages médiatiques sur la vérification des parcours des candidats.

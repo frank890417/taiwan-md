@@ -1,15 +1,24 @@
 ---
 title: 'E-Da World: A City on a Kaohsiung Hilltop, Where the Theme Park Is Only the Gate'
-description: 'E-Da World opened on Guanyin Mountain in Dashu, Kaohsiung, in the winter of 2010. Across about 90 hectares, one hilltop holds a Greek-themed theme park, Taiwan''s first outlet mall, two hotels, and a university town. Steel magnate Lin I-shou spent 30 years and NT$50 billion building a city to close the gap between northern and southern Taiwan. Fifteen years after opening, the New Year fireworks still go off, but the second phase is stalled and revenue fell short of the plan — a city does not grow on its own just because it was built.'
+description: "E-Da World opened on Guanyin Mountain in Dashu, Kaohsiung, in the winter of 2010. Across about 90 hectares, one hilltop holds a Greek-themed theme park, Taiwan's first outlet mall, two hotels, and a university town. Steel magnate Lin I-shou spent 30 years and NT$50 billion building a city to close the gap between northern and southern Taiwan. Fifteen years after opening, the New Year fireworks still go off, but the second phase is stalled and revenue fell short of the plan — a city does not grow on its own just because it was built."
 date: 2026-12-03
 category: 'Lifestyle'
-tags: ['E-Da World', 'Theme Park', 'Kaohsiung', 'Dashu', 'Guanyin Mountain', 'Outlet', 'New Town']
+tags:
+  [
+    'E-Da World',
+    'Theme Park',
+    'Kaohsiung',
+    'Dashu',
+    'Guanyin Mountain',
+    'Outlet',
+    'New Town',
+  ]
 subcategory: '休閒與娛樂'
 rationale:
   why_this_hook: 'From the gap between a "theme park" and a "city," understand why E-Da World is at once an amusement park, a shopping mall, hotels, and a university town — and why a new-town project can be built yet grow slowly.'
   whats_excluded: 'Not a directory of theme parks across Taiwan, nor a real-time guide to current ticket prices and opening hours; prices and hours follow the official website and on-site notices.'
-  where_it_hedges: 'Figures for the Ferris wheel''s elevation, diameter, and the total number of rides differ between sources; the article states which figure it uses and where the disagreement lies. A 2022 report said E-Da World was under 5 km from TSMC''s Kaohsiung fab; checked against map distance, that figure is not used here. The 2025 outlet revenue of NT$5 billion is the shopping mall general manager''s account.'
-  whos_pushing_back: 'The operator''s and the E-United Group''s official accounts, checked against mainstream media reporting on the scale of the opening, revenue, and the stalled second phase.'
+  where_it_hedges: "Figures for the Ferris wheel's elevation, diameter, and the total number of rides differ between sources; the article states which figure it uses and where the disagreement lies. A 2022 report said E-Da World was under 5 km from TSMC's Kaohsiung fab; checked against map distance, that figure is not used here. The 2025 outlet revenue of NT$5 billion is the shopping mall general manager's account."
+  whos_pushing_back: "The operator's and the E-United Group's official accounts, checked against mainstream media reporting on the scale of the opening, revenue, and the stalled second phase."
 author: 'Taiwan.md Contributors'
 difficulty: 'beginner'
 featured: false
@@ -106,19 +115,35 @@ On December 17, 2012, E-United Group bought the Sinon Bulls and renamed them the
 ## References
 
 [^1]: [義大世界 — 維基百科](https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%A4%A7%E4%B8%96%E7%95%8C) — Wikipedia (Chinese): trial run June 19, 2010, official opening December 18, 2010, about 90 hectares, address No. 1, Xuecheng Road, Section 1, Dashu District, Kaohsiung, more than 50 rides in the theme park, Royal Theater with 1,800 seats. Wikipedia is a secondary source; key dates have been cross-checked against the official website, the Tourism Administration, and the China Times.
+
 [^2]: [南台灣新地標 義大世界 — 中國時報，2011年1月23日](https://www.chinatimes.com/newspapers/20110123000765-260301) — China Times, January 23, 2011: Lin I-shou's idea from 30 years earlier, a projected total investment of NT$50 billion when fully built, official opening December 18, 2010, and the new-town plan of the E-Da Crowne Plaza Hotel, E-Da Skylark Hotel, E-Da Theme Park, and the Earl's District.
+
 [^3]: [義大世界 E-DA WORLD — 義大世界官網，關於義大](https://www.edaworld.com.tw/about) — E-Da World official website, "About E-Da": about 90 hectares, E-Da Royal Hotel, E-Da Skylark Hotel, E-Da Outlet Mall, E-Da Theme Park, E-Da Royal Villa, and the combination of education, healthcare, hotels, sports, entertainment, shopping, and housing.
+
 [^4]: [E-Da Outlet Mall — 英文維基百科](https://en.wikipedia.org/wiki/E-Da_Outlet_Mall) — Wikipedia (English): opened December 18, 2010, Taiwan's first outlet, total floor area 185,628.92 square meters, Royal Hotel with 656 rooms, Skylark Hotel with 358 rooms, Royal Theater with 1,800 seats; it also writes that the theme park opened on December 19, one day later than the December 18 date in the Chinese sources — this article uses December 18.
+
 [^5]: [義大遊樂世界 — 交通部觀光署](https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00088) — Tourism Administration, Ministry of Transportation and Communications: Taiwan's only Greek-themed theme park, the three districts of the Acropolis, Santorini Mountain City, and Troy Castle, address No. 10, Xuecheng Road, Section 1, Dashu District, Kaohsiung.
+
 [^6]: [義大世界 E-DA WORLD — 義大世界官網，行程與設施介紹](https://www.edaworld.com.tw/itinerary/content/266fa2f1-1eef-4388-85b3-8703be73b835) — E-Da World official website, itinerary and facilities: Heavenly Spin at 55 meters, Flying Over the Aegean with a 33-meter drop, Extreme Challenge as Asia's only U-shaped skateboard ride, the flight theater as Taiwan's first, the Ferris wheel as the highest-elevation Ferris wheel in Taiwan, 128 nighttime lighting variations, and the outlet mall's 700 brands at discounts from 20 percent year-round.
+
 [^7]: [高雄義大遊樂世界門票 — KKday](http://kkday.com/zh-tw/product/8700-taiwan-kaohsiung-e-da-theme-park-and-shoushan-zoo-ticket) — KKday: the three themed districts of the Acropolis, Santorini Mountain City, and Troy Castle; Heavenly Spin at 55 meters; Flying Over Taiwan as Taiwan's first aerial flight simulator; Ferris wheel 80 meters in diameter, about 18 minutes per revolution.
+
 [^8]: [義大世界開發 打造山中傳奇 — 中國時報，2010年6月25日](https://www.chinatimes.com/newspapers/20100625000653-260102?chdtv) — China Times, June 25, 2010: Ferris wheel elevation 215 meters, diameter 80 meters, 18 minutes per revolution, outlet mall 58,000 ping, more than 300 brands, Crowne Plaza hotel with 650 rooms. The room count differs from the current figure of 656; this article uses 656.
+
 [^9]: [義大世界 — 維基百科，義大皇家酒店沿革](https://zh.wikipedia.org/wiki/%E7%BE%A9%E5%A4%A7%E4%B8%96%E7%95%8C) — Wikipedia (Chinese), E-Da Royal Hotel history: Crowne Plaza Kaohsiung E-Da World opened December 18, 2010, managed by InterContinental Hotels Group for three years, taken back into self-operation and renamed E-Da Royal Hotel on January 1, 2014, 656 rooms, five Chinese and Western restaurants.
+
 [^10]: [當義大連年虧損，深耕高雄62年的林義守，這樣看韓流下的觀光出路 — 商業周刊，2018年12月](https://www.businessweekly.com.tw/focus/indep/37475) — Business Weekly, December 2018: revenue never reached the NT$10 billion target since opening, only about NT$6 billion at the time with losses year after year, floor-area ratio above the legal cap, the stalled second phase, the roughly 500-meter unfinished building, the second-phase plan of more than NT$20 billion, and the karaoke Ferris wheel.
+
 [^11]: [義大犀牛隊 — 台灣棒球維基館](http://twbsball.dils.tku.edu.tw/index.php?title=%E7%BE%A9%E5%A4%A7%E7%8A%80%E7%89%9B%E9%9A%8A&oldid=872897) — Taiwan Baseball Wiki: E-United Group bought the Sinon Bulls on December 17, 2012, renamed them the E-Da Rhinos, home ground Chengcing Lake Baseball Stadium, four seasons from 2013 to 2016, taken over by Fubon Financial on November 1, 2016.
+
 [^12]: [全台最長「999秒」跨年煙火秀登場！點亮義大世界夜空迎新年 — 台視新聞，2026年1月1日](https://news.ttv.com.tw/wbc/news/Views/11412310003900W) — TTV News, January 1, 2026: 2026 New Year fireworks lasting 999 seconds, 17th consecutive year, blue meteor-shower fireworks, giant fireworks tree, launched from the great lawn behind the outlet mall.
+
 [^13]: [義联集團 — 維基百科](https://zh.wikipedia.org/wiki/%E7%BE%A9%E8%81%94%E9%9B%86%E5%9C%98) — Wikipedia (Chinese), E-United Group: founder Lin I-shou, Yieh Hsing Enterprise founded in 1978, Kaohsiung Institute of Technology approved in 1985, became I-Shou University in 1997, group renamed E-United in 2003, E-Da Hospital operating from 2004.
+
 [^14]: [「經濟越不好，大家越想省錢」義大Outlet年收50億創佳績…總座：台積電進駐，這群人超會買、3品牌最旺 — 今周刊，2025年11月17日](https://www.businesstoday.com.tw/article/category/183030/post/202511150011/) — Business Today, November 17, 2025: full-year 2025 revenue passed NT$4.8 billion to reach NT$5 billion, a record; post-pandemic growth driven above all by TSMC and other high-tech manufacturers moving in; 700 to 1,000 Filipino migrant workers; queues at Nike; the top three brands Nike, Coach, and Polo; dining at 15 percent rising by another 5 percent; five restaurants contributing NT$150–200 million a year. The revenue figure is shopping mall general manager Wang Hsiang-wan's account.
+
 [^15]: [南台灣Outlet戰！台南三井「林聰明」進駐 高雄義大、SKMPark「拚精品」 — TVBS，2022年2月26日](https://news.tvbs.com.tw/life/1726158) — TVBS, February 26, 2022: E-Da World marketing planning director Chueh Yu-hsin — E-Da World sits in the vicinity of TSMC and the Renwu Industrial Park, expecting TSMC's fab in Kaohsiung's Nanzi District to bring it closer. The report also said the distance was under 5 km; checked against the map distance between E-Da World's address (No. 10, Xuecheng Road, Section 1, Dashu District) and Nanzi District, this article does not use the 5 km figure.
+
 [^16]: [台積電行動徵才前進義大 義守學子搶攻科技職涯第一步 — 產經新聞網，2025年10月29日](https://www.1111.com.tw/news/jobns/162925) — 1111 Job Bank news, October 29, 2025: TSMC's mobile recruitment vehicle entered I-Shou University on October 28, 2025; by the end of September 2025 nearly 30 I-Shou students were interning at TSMC; I-Shou University's industry-academia cooperation with TSMC, ASE, UMC, and other major manufacturers building a one-stop technical training pipeline.
+
 [^17]: [2026台積新人訓練中心（NTC）產學合作課程 — 義守大學電子工程學系，2026年5月27日](https://ene.isu.edu.tw/news/preview-tI87zoNt7PBi) — I-Shou University Department of Electronic Engineering, May 27, 2026: 21 places for I-Shou students, course August 3–6, 2026, at TSMC's Fab 15A in the Central Taiwan Science Park, on semiconductor equipment and process fundamentals.

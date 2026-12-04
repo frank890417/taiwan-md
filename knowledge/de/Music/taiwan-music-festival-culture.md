@@ -1,15 +1,15 @@
 ---
-title: 'Die Musikfestival-Kultur Taiwans: Warum diese Insel so viele Open-Air-Partys braucht'
-description: 'Von der Bühne, die 1995 auf dem Strand von Kenting von zwei Amerikanern errichtet wurde, bis zu den über 50 Festivals pro Jahr auf der ganzen Insel. Die Dichte der Musikfestivals in Taiwan ist möglicherweise weltweit am höchsten, und die Gründerväter sind keine Taiwanesen.'
+title: 'Taiwans Musikfestival-Kultur: Warum eine Insel so viele Open-Air-Partys braucht'
+description: 'Von der 1995 von zwei Amerikanern am Kenting-Strand errichteten Bühne bis zu über 50 Festivals jährlich, die die ganze Insel überziehen: Taiwans Festivaldichte ist vermutlich die höchste der Welt – und ihre Pioniere waren keine Taiwaner.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
     'Musikfestival',
     'Spring Scream',
-    'Ocean Music Festival',
-    'Megaport Concerts',
-    'Indie-Musik',
+    'Hohaiyan Rock Festival',
+    'Megaport Festival',
+    'Independent Music',
     'Jugendkultur',
   ]
 subcategory: '獨立與搖滾'
@@ -21,116 +21,128 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:05a94f16d833d02e'
-sourceBodyHash: 'sha256:7c772c535d0e1d4c'
-translatedAt: '2026-09-16T11:57:45+08:00'
+sourceCommitSha: 'a14b69e3c2'
+sourceContentHash: 'sha256:fcba920b4b1dd60a'
+sourceBodyHash: 'sha256:196678b77f10940a'
+translatedAt: '2026-12-03T20:05:24+08:00'
 ---
 
-**Die Musikfestival-Kultur Taiwans begann 1995 mit einer provisorischen Bühne, die zwei Amerikaner in Kenting errichteten. Über dreißig Jahre haben sich daraus völlig unterschiedliche Spezies entwickelt, darunter Spring Scream, Ocean Music Festival und Megaport Concerts. Bis in die 2020er Jahre hinweg veranstaltete diese Insel, deren Fläche kleiner ist als die der Niederlande, jährlich über 50 Musikfestivals. Dieses Ausmaß kann nicht durch Marktbedürfnisse erklärt werden; es gleicht eher einem kollektiven Ritual: einer Art, wie eine ganze Generation ihren eigenen Klang im Freien fand.**
+**Taiwans Musikfestival-Kultur begann 1995 mit zwei Amerikanern, die in Kenting eine improvisierte Bühne aufbauten. Über drei Jahrzehnte entwickelte sich daraus ein Ökosystem mit so unterschiedlichen Arten wie Spring Scream, Hohaiyan Rock Festival und Megaport Festival. In den 2020er-Jahren veranstaltet diese Insel – kleiner als die Niederlande – jährlich mehr als 50 Musikfestivals. Das ist keine Größenordnung, die sich allein durch Marktnachfrage erklären ließe; sie ähnelt eher einem kollektiven Ritual: einer ganzen Generation, die im Freien ihre eigene Stimme fand.**
 
-## Die beiden Fremden am Kenting-Strand
+## Zwei Ausländer am Kenting-Strand
 
-Im April 1995 errichteten Wade Davis und Jimi Moe, zwei in Taiwan lebende Amerikaner, auf dem Musikort namens „Dreamy Kenting“ in Kenting eine Bühne und luden etwa 12 Bands ein. Es gab keine Sponsoren und kein Kassensystem; die Bands verkauften selbst handgefärbte T-Shirts. Sie nannten dieses Ereignis „Spring Scream“.
+Im April 1995 errichteten Wade Davis und Jimi Moe, zwei in Taiwan lebende Amerikaner, in einem Musikraum namens „Dream Kenting“ eine Bühne und luden etwa 12 Bands ein. Keine Sponsoren, kein Ticketsystem, die Bands verkauften selbst handgefärbte T-Shirts an Ständen. Sie nannten die Veranstaltung „Spring Scream“.
 
-In diesem Jahr war Taiwan erst acht Jahre nach der Aufhebung des Kriegsrechts (戒嚴) in Taiwan. Die Underground-Musikszene hatte gerade erst begonnen: In kleinen Clubs in Taipeh schrien Bands auf Taiwanesisch, und Quartette probten vor Hexenhäusern. Aber Open-Air-Festivals? Niemand hatte das gemacht. Rockmusik war in Taiwan noch nicht aus der Indoor-Ecke gekommen.
+In jenem Jahr war das Kriegsrecht in Taiwan erst seit acht Jahren aufgehoben. Die Underground-Musikszene tauchte gerade auf: [Loh Tsui Kang Commune](/de/music/loh-tsui-kang-commune/) schrie auf Taiwanisch in kleinen Taipei-Clubs, Quarterback probte vor dem Witch Shop. Aber Open-Air-Musikfestivals? Niemand hatte je eines veranstaltet. Rockmusik in Taiwan hatte noch nicht den Schritt aus geschlossenen Räumen gewagt.
 
-Davis sagte in einem Interview mit dem Taipei Times im Jahr 2005: „Es ist eine kleine Insel, daher ist es gut, wenn etwas Neues von außen hereinkommt.“ Dieser Satz unterschätzte die Wirkung dreißig Jahre später. Spring Scream war nicht nur das „Hereinkommen von Neuem“. Es bewies etwas, was die Taiwanesen noch nicht bedacht hatten: Man kann Musik am Meer, auf einer Wiese oder unter dem Sternenhimmel hören, und es verändert dein gesamtes Gefühl für Musik.
+Davis sagte 2005 im Interview mit der _Taipei Times_: „Das ist eine kleine Insel, da ist es gut, wenn neue Dinge von außen hereinkommen.“ („It's a small island, so it's good to have some new things coming from outside.“)[^1] Rückblickend dreißig Jahre später unterschätzte dieser Satz die eigene Wirkung. Spring Scream war nicht nur „neue Dinge hereinlassen“. Es bewies etwas, woran Taiwaner nicht gedacht hatten: Man kann Musik am Meer, auf Wiesen, unter dem Sternenhimmel hören – und das verändert das gesamte Musikempfinden.
 
-> **💡 Wussten Sie**
-> Spring Scream wuchs von den ersten 12 Bands und einer Bühne zu seinem Höhepunkt mit 270 Bands und acht Bühnen, wobei das Event einmal über 11 Tage dauerte. Die Eintrittspreise stiegen von kostenlos auf 1.600 NTD, aber es wurde immer eine Regel beibehalten: Keine der Bands erhielt für ihre Auftritte Bezahlung oder musste eine Anmeldegebühr entrichten.
+> **💡 Wussten Sie schon?**
+> Spring Scream wuchs von 12 Bands und 1 Bühne bei der ersten Ausgabe auf bis zu 270 Bands und 8 Bühnen in der Blütezeit, das Festival dauerte bis zu 11 Tage. Die Ticketpreise stiegen von kostenlos auf NT$1.600, aber eine Regel blieb immer bestehen: Alle Bands treten ohne Gage auf und zahlen keine Anmeldegebühr.[^2][^3]
 
-Im Jahr 1999 setzte ein weiterer Gründer von Spring Scream, Jimi Moe, einen tiefgreifenden Maßstab: Alle auftretenden Bands mussten Originalwerke spielen und keine Coverlieder aufführen. Diese Entscheidung verwandelte Spring Scream von einem „Open-Air-Karaoke“ in eine „Probe für Originalmusik“. Moe sagte später: „Wir wollten immer klarstellen, dass Spring Scream für die Bands ist.“ (Quelle Taipei Times, Bericht vom April 2005).
+1999 setzte Spring-Scream-Mitgründer Jimi Moe eine wegweisende Hürde: Alle auftretenden Bands mussten Eigenkompositionen spielen, Coverversionen waren verboten. Diese Entscheidung verwandelte Spring Scream direkt von „Open-Air-Karaoke“ in „Testgelände für Originalmusik“. Moe sagte später: „Wir wollten immer klarstellen, dass Spring Scream für die Bands gemacht ist.“ („We've always tried to make it clear that Spring Scream is for the bands.“) (zit. nach _Taipei Times_, April 2005)
 
-## Der Strand der Behörden: Zwanzig Jahre Ocean Music Festival
+## Der offizielle Strand: Zwanzig Jahre Hohaiyan Rock Festival
 
-Spring Scream bewies, dass Musikfestivals möglich waren, aber es trug immer das Etikett „Party von Fremden“. Was die Festivals wirklich in den Mainstream Taiwans brachte, war ein völlig anderer Akteur: die Regierung.
+Spring Scream bewies, dass Festivals funktionieren – aber es trug stets das Etikett „Ausländer-Party“. Der eigentliche Durchbruch in den Mainstream kam von einer ganz anderen Kraft: der Regierung.
 
-Am 15. Juli 2000 veranstalteten die Regierung der Präfektur Taipei (heutige Stadtverwaltung von New Taipei) zusammen mit dem Indie-Label Jacktou Music das erste „Gongliao International Ocean Music Festival“ am Badeort Fulong. Die Schlüsselpersonen dahinter waren Zhang Sishisan, der Besitzer von Jacktou Music, und Liao Zhijian, der damalige Leiter des Presseräumers der Präfektur Taipei. Ihr Ehrgeiz war klar: ein taiwanesisches Woodstock zu schaffen.
+Am 15. Juli 2000 veranstalteten die Regierung von Taipei County (heute New Taipei City) und das Independent-Label Angle Head Music das erste „Gongliao Hohaiyan Rock Festival“ am Fulong-Strandbad.[^4][^5] Die Schlüsselfiguren dahinter waren Angle-Head-Chef Chang Shih-san (張四十三) und der damalige Leiter des Nachrichtenamts von Taipei County, Liao Chih-chien. Ihr Ehrgeiz war eindeutig: ein taiwanesisches Woodstock schaffen.
 
-Im ersten Jahr gab es nur einen Tag und 8.000 Besucher. Die Größe war nicht riesig, aber das Bild von Bühnen am Strand, wo Rockmusik und Meeresrauschen verschmolzen, vermittelte allen Anwesenden ein völlig neues Gefühl.
+Im ersten Jahr dauerte es nur einen Tag, 8.000 Menschen kamen. Der Umfang war bescheiden, aber das Bild einer Bühne am Strand, wo Rockmusik und Meeresrauschen verschmolzen, gab allen Anwesenden ein völlig neues Gefühl.
 
-Der wahre Wendepunkt kam mit dem „Ocean Independent Music Award“, der 2001 begann. Dieser Wettbewerb lud Indie-Bands aus ganz Taiwan zur Teilnahme ein. Nach mehreren Vorrunden wurden die Gewinner ermittelt, wobei der Hauptpreis 200.000 NTD betrug. Für die damals armen Indie-Bands, die sich nicht einmal eine Probenwohnung leisten konnten, war dieses Geld und diese Bühne lebensrettend.
+Die eigentliche Spielveränderung war der ab 2001 eingeführte „Hohaiyan Independent Music Award“. Der Wettbewerb stand allen Independent-Bands der Insel offen, nach mehreren Vorrunden wurden die Sieger gekürt, der Hauptpreis betrug NT$200.000. Für damals so arme Bands, die sich nicht einmal Proberäume leisten konnten, waren dieses Geld und diese Bühne überlebenswichtig.
 
-> **📝 Notiz des Kurators**
-> Das Paradoxon des Ocean Music Festival ist: Es wurde mit staatlichem Geld finanziert, von der Regierung organisiert und war kostenlos – eine Kombination, die in der weltweiten Musikfestival-Ökologie fast unmöglich ist. Es war das „systematischste“ Festival, das die meisten „anti-systemischen“ Bands hervorbrachte.
+> **📝 Kuratorische Notiz**
+> Die Ironie des Hohaiyan Rock Festival: Es wird vom Staat finanziert, offiziell veranstaltet, der Eintritt ist frei – in der weltweiten Festival-Landschaft eine fast unmögliche Kombination. Es ist das „systemkonformste“ Festival, brütete aber die meisten „systemkritischen“ Bands aus.
 
-Bands wie Soda Green, Wang Fu, Eighteen Barrels of Papaya und Matzka, die später bei den Golden Melody Awards glänzten, kamen alle von den Stränden des Ocean Festivals. Die Jury der zweiten Ausgabe des Ocean Award im Jahr 2001 – bestehend aus Wu Bai, Huang Yunling und Ma Shihfang – spricht für das Gewicht dieses Wettbewerbs. Wenn die Wächter der Indie-Musik bereit sind, als Juroren am Strand zu sitzen, weiß man, dass es ernst gemeint war.
+Sodagreen, Wonfu, 88 Balaz, Matzka – diese Namen, die später bei den Golden Melody Awards glänzten, kamen alle vom Hohaiyan-Strand. Die Jury der zweiten Ausgabe 2001 allein zeigt den Stellenwert: Wu Bai, Huang Yun-ling, Ma Shih-fang. Wenn die Gatekeeper der Independent-Musik bereit sind, am Strand als Juroren zu sitzen, weiß man: Das ist ernst gemeint.
 
-Doch das Schicksal des Ocean Music Festival blieb an seine Herkunft gebunden. Die Regierung finanzierte es, und die Regierung konnte es auch einstellen. Im Jahr 2020 wurde es aufgrund von COVID-19 abgesagt, und danach folgte eine dreijährige Flaute. Im Mai 2023 kündigte das Tourismusbüro der Stadtverwaltung von New Taipei vorübergehend eine dauerhafte Einstellung an, was zu einem starken Widerstand in der Musikszene und bei den lokalen Bürgern von Gongliao führte. Die Legislativabgeordnete Lai Pin-yu und lokale Dorfvorsteher forderten öffentlich die Bewahrung dieses kulturellen Erbes. Nach ein paar Tagen änderte das Rathaus seine Meinung und kündigte eine Fortsetzung an – aber das goldene Zeitalter, das jedes Jahr im Sommer Tausende mit der Bahn nach Fulong lockte, war nicht mehr zurückzukehren.
+Doch das Schicksal des Hohaiyan blieb an seine Herkunft gekettet. Der Staat zahlt, der Staat kann auch aufhören. 2020 fiel es wegen COVID-19 aus, danach folgte drei Jahre Stille. Im Mai 2023 kündigte das Tourismusamt von New Taipei die endgültige Einstellung an[^6], was heftigen Widerstand aus der Musikszene und der lokalen Bevölkerung in Gongliao auslöste; Legislativ-Yuan-Abgeordnete Lai Pin-yu und der Ortsvorsteher forderten öffentlich den Erhalt dieses Kulturguts. Tage später ruderte die Stadtregierung zurück und sprach von Fortführung – doch jene goldene Ära, in der jeden Sommer Zehntausende mit dem Zug nach Fulong pilgerten, um Meer und Musik zu genießen, ist nicht mehr zurückkehrbar.
 
-> **⚠️ Kontroverse Ansicht**
-> Die Debatte um die Einstellung des Ocean Music Festival enthüllte ein strukturelles Problem: Wenn Musikfestivals von staatlichen Budgets abhängig sind, sind sie immer nur „politische Projekte“, die durch einen Bürgermeisterwechsel, Budgetkürzungen oder eine Pandemie verschwinden können. Das kulturelle Kapital, das das Ocean Fest in zwanzig Jahren aufgebaut hat, hatte keinen entsprechenden Schutzmechanismus innerhalb des bürokratischen Systems.
+> **⚠️ Streitpunkt**
+> Der Streit um die Einstellung des Hohaiyan deckt ein strukturelles Problem auf: Solange ein Festival von Staatsgeldern abhängt, bleibt es ein „Regierungsprojekt“, das durch einen Bürgermeisterwechsel, Budgetkürzungen oder eine Pandemie verschwinden kann. Das in zwanzig Jahren aufgebaute kulturelle Kapital hat im bürokratischen System keinen entsprechenden Schutzmechanismus.
 
-## Nanba Tian: Megaport Concerts und die Stadtidentität
+## Der Süden: Megaport Festival und städtische Identität
 
-Während das Ocean Festival an den Stränden im Norden blühte, reifte im Süden Taiwans etwas völlig anderes heran.
+Während Hohaiyan im Norden am Strand blühte, braute sich im Süden etwas grundlegend Anderes zusammen.
 
-Im Oktober 2006 veranstalteten Freddy Lin Chang-chua (林昶佐) von Flashling mit dem Kuratorenteam TRA Music das erste „Megaport Concerts“ am Kai Nr. 11 und 12 in Kaohsiung. Der Taiwanesische Name „Dàgǎng“ bedeutet auf Taiwanesisch „ausreichend gefüllt“, eine Idee, die vom Gitarrist Wu Yijun von Afi inspiriert wurde. Der englische Name MEGAPORT wurde von Lin Chang-chua gewählt. Die Tatsache, dass ein Sänger einer Heavy-Metal-Band das Musikfestival benannte, spricht für die DNA von Megaport.
+Im Oktober 2006 veranstalteten Chthonic-Sänger Lin Chang-tso (Freddy) und Bassistin Yeh Hsiang-i mit dem Kuratorenteam TRA Music das erste „Megaport Festival“ an den Kaohsiung-Piers 11 und 12.[^7] Der Name „Megaport“ (大港, taiwanisch _Tuā-káng_ für „voll, erfüllt“) stammt von Gitarrist Wu Yi-chun der Band A-Fei Xi Ya. Den englischen Namen MEGAPORT wählte Lin Chang-tso. Dass ein Heavy-Metal-Sänger ein Festival benennt, sagt bereits alles über Megaports DNA.
 
-Der grundlegendste Unterschied zwischen Megaport und Ocean Festival lag in der Identität. Das Ocean Fest war eine Veranstaltung, die von der Regierung organisiert wurde; Megaport war ein Musikfestival, das die Musiker selbst in Kaohsiung für den Süden entschieden hatten. Von Anfang an bestand Megaport darauf, dass mindestens die Hälfte des Line-ups aus dem südlichen Taiwan stammen musste. Die Bühnennamen waren alle sehr „taiwanesisch“: Nanba Tian (Südherrscher), Goddess Dragon, Sea King, Chu Tou Tian und Kamomai – jeder trug den bodenständigen Geist der Hafenstadt.
+Der fundamentale Unterschied zu Hohaiyan liegt in der Identität. Hohaiyan: Regierung holt Musiker, um Event zu machen. Megaport: Musiker entscheiden selbst, im Süden ein Festival für den Süden zu machen. Von der ersten Ausgabe an bestand Megaport darauf, dass mindestens die Hälfte des Line-ups aus Südtaiwan kommt. Die Bühnennamen sind durch und durch taiwanisch-südlich: „Süd-Herrscher“, „Meeresgöttin“, „Meeresdrache“, „Aufsteiger“, „Kamomill“ – jeder trägt die Graswurzel-Atmosphäre der Hafenstadt.
 
-Megaport hatte von Anfang an politische Gene. Das erste Festival fiel mit der Bürgermeisterwahl in Kaohsiung zusammen. Die Veranstalter unternahmen etwas beispielloses: Sie forderten die Hauptkandidaten auf, lokale Musik- und Kulturpolitik zu präsentieren und dies in den Veranstaltungspublikationen zu veröffentlichen. Das Musikfestival erhielt plötzlich eine Öffentlichkeit. Es war nicht nur ein Konzert, sondern eine Plattform, um Forderungen an Politiker zu richten.
+Megaport war vom ersten Tag an politisch. Die Premiere fiel mit der Kaohsiung-Bürgermeisterwahl zusammen. Die Veranstalter taten etwas bis dahin Niegewesenes: Sie verlangten von den Hauptkandidaten öffentliche kulturpolitische Konzepte für die lokale Musik und veröffentlichten diese im Festivalprogramm. Plötzlich hatte das Festival Öffentlichkeit. Es war nicht nur Show, sondern Plattform, um Politiker in die Pflicht zu nehmen.
 
-Auch das Schicksal von Megaport war nicht geradlinig. Im Jahr 2008 wurde es eingestellt, im Jahr 2010 in der Pier-Art-Zone wieder aufgenommen und im Jahr 2013 aufgrund interner Teamänderungen für ein Jahr pausiert. Nachdem Lin Chang-chua 2016 Abgeordneter geworden war, zog er sich aus dem Management zurück, und die Schlagzeugerin Wang Ziqao und Ye Xiangyi übernahmen. Im Jahr 2019 wurde es erneut eingestellt. Der Auslöser dieses Mal war besonders sarkastisch: Der damalige Bürgermeister von Kaohsiung, Han Kuo-yu (aus der KMT), sah den Sänger Qiu Weijie (Gua Ji) vom Taiwanesischen Abgeordneten in Megaport beleidigen und kritisierte Megaport als „zweite Klasse Kultur“.
+Megaports Weg war ebenfalls steinig. 2008 Pause, 2010 Wiederbelebung im Pier-2-Kunstviertel, 2013 erneut ein Jahr Pause durch interne Umbesetzungen. 2016 zog sich Lin Chang-tso nach seiner Wahl in den Legislativ-Yuan aus dem Betrieb zurück, Schlagzeuger Wang Tzu-hsiang und Yeh Hsiang-i übernahmen. 2019 wieder Pause. Der Auslöser war diesmal besonders zynisch: Der damalige KMT-Bürgermeister Han Kuo-yu sah Aufnahmen, wie Taipei-Stadtrat Chiu Wei-chieh (Gua Ge) auf der Megaport-Bühne fluchte, und kritisierte das Festival als „Minderwertige Kultur“.
 
-> **✦** Ein Bürgermeister einer Stadt bezeichnete das wichtigste Musikfestival seiner Stadt als „zweite Klasse Kultur“. Die Antwort von Megaport war: Im Jahr 2021 wurde es wieder aufgenommen, und der Vorverkauf brach den Rekord des schnellsten Verkaufs in der Geschichte der taiwanesischen Musikfestivals. Im Jahr 2022 waren Frühbucher- und Vorverkäufe innerhalb von zehn Minuten ausverkauft.
+> **✦** Ein Bürgermeister nennt das wichtigste Festival seiner eigenen Stadt „minderwertige Kultur“. Megaports Antwort: 2021 Comeback, Vorverkauf bricht alle taiwanischen Festival-Rekorde für den schnellsten Ausverkauf. 2022 sind Early-Bird- und Vorverkaufstickets jeweils in unter zehn Minuten weg.
 
-Das Megaport Concerts der 2020er Jahre war mehr als nur ein Festival. Es erstreckte sich zwischen dem Kaohsiung Pop Music Center und der Pier-Art-Zone, wobei die Bühnen in Innenräumen, an den Kais und in Lagerhallen lagen – Rock, Elektronik, Folk, Hip-Hop, alles war dabei. Das Line-up von 2026 enthielt gleichzeitig Fallen Solar Bike, Feuerlöscher, Fleischsaftpresse und der finnische Künstler Käärijä – dieser Umfang ist die Haltung von Megaport: Wenn es gut klingt, kann es am Hafen passieren.
+Das Megaport Festival der 2020er-Jahre ist längst mehr als ein Festival. Es bespielt den Kaohsiung Popular Music Center und das Pier-2-Kunstviertel, Bühnen spannen sich über Indoor-Hallen, Hafenpier und Lagerhallen – Rock, Electronic, Folk, Hip-Hop, alles dabei. Das Line-up 2026 vereint Sunset Rollercoaster, Fire EX., Blood Meat Fruit Juice Machine und die finnische Sängerin Käärijä – diese Bandbreite ist Megaports Haltung: Solange es gut klingt, kann am Hafen alles passieren.[^8]
 
-Megaport war auch eine der wenigen Plattformen, die „Taiwanesisch“ erfolgreich von einem nostalgischen Symbol zu einer zeitgenössischen Kultursprache gemacht haben. Die Band Fallen (滅火器樂團) sang Punk auf Taiwanesisch, Pachesa Youth sang Post-Rock auf Taiwanesisch, und Beauty Group sang Cyber-Rock auf Taiwanesisch. Diese Bands „bewahrten“ nicht Dialekte; sie machten etwas völlig Neues mit ihrer Muttersprache.
+Megaport ist auch eine der wenigen Plattformen, die „Taiwanisch“ vom Nostalgie-Symbol zur zeitgenössischen Kultursprache gemacht haben. [Fire EX.](/de/music/fire-ex/) singen Punk auf Taiwanisch, No Party for Cao Dong Post-Rock auf Taiwanisch, Mei Show Group Cyber-Rock auf Taiwanisch. Diese Bands „bewahren keinen Dialekt“, sie schaffen Neues in ihrer Muttersprache.
 
-Megaport gab ihnen den lautesten Verstärker.
+Megaport gab ihnen den größten Verstärker.
 
-## Die Musikfestivals der Highschooler und ihr Bankrott
+## Das Festival der Oberschüler – und sein Bankrott
 
-Die Geschichten von Megaport und Ocean Festival handeln von Institutionen: Regierung, Labels, bekannten Künstlern. Aber das unglaublichste Kapitel der taiwanesischen Musikfestivals wurde von einer Gruppe von Highschoolern geschrieben.
+Megaport und Hohaiyan handeln von Institutionen: Regierung, Labels, bekannte Musiker. Doch das unglaublichste Kapitel der taiwanischen Festivalgeschichte schrieben eine Gruppe Oberschüler.
 
-Im Jahr 2009 veranstalteten die Highschoolstudenten von Chiayi, Yan Ting-hsien (顏廷憲), und Freunde aus verschiedenen Schulchören eine Abschlusspräsentation namens „Qilai Music Festival“. Niemand nahm es ernst; es war nur eine Abschlussparty der Schülerbands. Aber Yan Ting-hsien dachte anders. Er steigerte die Größe Jahr für Jahr und änderte den Namen in „Wake Up Festival“ (覺醒音樂祭), begann internationale Bands einzuladen und verlagerte den Veranstaltungsort von der Schule zum Chiayi Creative Industry Park.
+2009 veranstalteten Chiayi-Oberschüler Yen Ting-hsien und Freunde aus verschiedenen Schul-Rockclubs ein „Stand Up Music Festival“ als Abschlusspräsentation. Niemand nahm es ernst, nur Oberschüler-Band-Übung. Aber Yen dachte anders. Er vergrößerte Jahr für Jahr den Umfang, benannte es in „Wake Up Festival“ um[^9], holte internationale Bands, verlegte den Ort vom Schulgelände in den Chiayi Cultural and Creative Industries Park.
 
-Mitte der 2010er Jahre war das Wake Up Festival zu einem der international anerkanntesten Musikfestivals Taiwans geworden und wurde von internationalen Musikmedien wie beehype in die Liste global empfohlener Festivals aufgenommen. Ein Event, das von Highschoolern aus Chiayi organisiert wurde, stand neben Fuji Rock und Primavera Sound.
+Mitte der 2010er-Jahre war Wake Up Festival eines der internationalsten Festivals Taiwans, vom internationalen Musikmagazin _beehype_ in die globale Empfehlungsliste aufgenommen – neben Fuji Rock und Primavera Sound. Ein Festival, das ein Chiayi-Oberschüler gegründet hatte, stand auf Augenhöhe mit den Weltgroßen.
 
-Dann brach alles am 22. September 2019 zusammen. Die Wake Up Arts Company beantragte Insolvenz, und Lieferanten klagten über nicht bezahlte Forderungen in Höhe von zehn Prozent. Das Free Times berichtete detailliert über die ausstehenden Schulden, und United News verfolgte das Chaos nach der Insolvenz. Dieses Musikfestival, das aus einem Highschoolchor entstand, wurde schließlich durch Liquiditätsprobleme zum Einsturz gebracht.
+Dann brach am 22. September 2019 alles zusammen. Die Wake Up Arts Company beantragte Insolvenz, Zulieferer klagten über ausstehende Zahlungen von nicht einmal zehn Prozent. _Liberty Times_ berichtete über die Schulden, _United Daily News_ verfolgte das Chaos nach der Pleite. Dieses Festival, das aus einem Schulclub herausgewachsen war, scheiterte letztlich an Cashflow-Problemen.
 
-Die Geschichte von Wake Up ist ein perfektes Mikrokosmos der taiwanesischen Musikfestival-Kultur: Auf dieser Insel kann jeder junge Mensch mit Leidenschaft ein Festival von Grund auf gründen; die Hürden sind erstaunlich niedrig. Aber gerade weil die Hürden so niedrig sind, ist auch die Überlebensrate ebenso gering. Leidenschaft kann ein Festival hervorbringen, aber nur Betriebsfähigkeit lässt es zehn Jahre überdauern.
+Wake Ups Geschichte ist das beste Abbild der taiwanischen Festivalkultur: Auf dieser Insel kann jeder leidenschaftliche junge Mensch aus dem Nichts ein Festival starten, die Einstiegshürde ist erschreckend niedrig. Gerade weil sie so niedrig ist, ist die Überlebensrate ebenso erschreckend gering. Leidenschaft kann ein Festival gebären, aber nur Managementfähigkeit lässt es das zehnte Jahr erleben.
 
-## Warum diese Insel so viele Musikfestivals braucht
+## Warum diese Insel so viele Festivals braucht
 
-Spring Scream in Kenting, Ocean Fest in Gongliao, Megaport in Kaohsiung, Wake Up in Chiayi, Fuyan Festival in Taichung, Fireball Festival in Kaohsiung, Ronin Festival in Tainan, Organik Festival auf den Inseln, JAM JAM ASIA in Taipeh. Das sind noch nicht einmal die kleineren Veranstaltungen der jeweiligen Städte.
+Spring Scream in Kenting, Hohaiyan in Gongliao, Megaport in Kaohsiung, Wake Up in Chiayi, Emerging Festival in Taichung, Fireball Festival in Kaohsiung, Ronin Festival in Tainan, Organik Festival auf den Außeninseln, JAM JAM ASIA in Taipei. Noch nicht mitgerechnet die diversen mittelgroßen Events der Landkreise.
 
-Eine Insel von 36.000 Quadratkilometern und 23 Millionen Einwohnern hat eine außergewöhnliche Dichte an Musikfestivals weltweit. Großbritannien hat Glastonbury und Reading, Japan hat Fuji Rock und Summer Sonic, aber kaum ein Land kann auf so kleinem Raum so viele Festivals mit unterschiedlichem Charakter ernähren.
+Eine Insel von 36.000 km² mit 23 Millionen Einwohnern – die Festivaldichte ist weltweit anomal. Großbritannien hat Glastonbury und Reading, Japan Fuji Rock und Summer Sonic, aber kaum ein Land unterhält auf so engem Raum so viele Festivals mit so unterschiedlichen Charakteren.
 
-Warum? Es liegt nicht daran, dass die Taiwanesen besonders gerne zusammenkommen. Die wahre Ursache ist dreifach und weist jeweils auf einzigartige historische und geografische Bedingungen Taiwans hin.
+Warum? Nicht weil Taiwaner besonders feierfreudig wären. Die wahren Gründe haben drei Schichten, jede verweist auf Taiwans einzigartige Geschichte und Geografie.
 
-Die erste Ebene ist politisch. Nach der Aufhebung des Kriegsrechts im Jahr 1987 gab es in der taiwanesischen Gesellschaft eine Energie, die jahrzehntelang unterdrückt worden war und einen kulturellen Ausdruck brauchte. Musikfestivals, insbesondere Open-Air-, offene und laute Festivals, boten die intuitivste Entweichungsform. Spring Scream entstand im achten Jahr nach der Aufhebung des Kriegsrechts, Ocean Fest im dreizehnten Jahr, Megaport im neunzehnten Jahr. Jede Welle von Festivals fand ihren Rhythmus in der gesellschaftlichen Öffnung. Diese Insel hat einen halben Jahrhundert lang Klang unterdrückt und dann dreißig Jahre gebraucht, um den Klang auf die maximale Lautstärke zu bringen.
+Die erste Schicht ist politisch. Nach der Aufhebung des Kriegsrechts 1987 brauchte die taiwanische Gesellschaft ein Ventil für kulturelle Ausdruckskraft, die Jahrzehnte unterdrückt worden war. Open-Air-Festivals – offen, laut, draußen – boten die intuitivste Ventilform. Spring Scream entstand im achten Jahr nach der Aufhebung, Hohaiyan im dreizehnten, Megaport im neunzehnten. Jede Festivalwelle trat im Takt der gesellschaftlichen Öffnung an. Diese Insel brauchte ein halbes Jahrhundert, um Stimmen zu unterdrücken, und dreißig Jahre, um sie auf Maximum zu drehen.
 
-Die zweite Ebene ist geografisch. Die schmale Inselform Taiwans lässt jede Stadt mit einer eigenen kulturellen Visitenkarte eifersüchtig sein. Kaohsiung wollte nicht nur ein Industriehafen sein, also gab es Megaport; Chiayi wollte nicht nur der Eingang zum Alishan sein, also gab es Wake Up; Tainan brauchte das Ronin Festival, Taichung brauchte das Fuyan Festival. Musikfestivals in Taiwan sind nicht nur kulturelle Aktivitäten; sie sind Werkzeuge für die lokale Erneuerung und definieren die städtische Identität über drei Tage.
+Die zweite Schicht ist geografisch. Taiwans langgestreckte Inseltopografie lässt jede Stadt ihre eigene kulturelle Visitenkarte wollen. Kaohsiung wollte nicht nur Industriehafen bleiben – also Megaport. Chiayi nicht nur Tor zum Alishan – also Wake Up. Tainan will Ronin Festival, Taichung Emerging Festival. Festivals in Taiwan sind nicht nur Kulturveranstaltungen, sie sind Stadtmarketing-Instrumente: drei Tage Musik für ein ganzes Jahr städtische Identität.
 
-Die dritte Ebene ist ökologisch. Nachdem die taiwanesische Indie-Szene in den 2000er Jahren ein vollständiges Netzwerk von Live-Houses, eine eigene Label-Struktur und digitale Vertriebskanäle aufgebaut hatte, sank die Hürde, „eine Band zu ernähren“, drastisch. Wenn Tausende von Bands auf einer Insel proben, brauchen sie nicht nur Live-Houses, sondern auch größere Bühnen. Je mehr Bands es gibt, desto mehr Orte zum Auftreten braucht es. Musikfestivals sind sowohl eine Bereitstellung als auch ein Katalysator der Nachfrage. Auf StreetVoice warten Tausende von Indie-Musikern darauf, gehört zu werden, und jedes neue Festival ist eine neue Chance.
+Die dritte Schicht ist ökosystemisch. Nachdem Taiwans Independent-Szene in den 2000ern ein vollständiges Live-House-Netzwerk, Independent-Label-Strukturen und digitale Vertriebswege aufgebaut hatte, sank die Hürde, „eine Band am Leben zu erhalten“, drastisch. Wenn auf einer Insel gleichzeitig mehrere Tausend Bands proben, brauchen sie nicht nur Live Houses, sondern größere Bühnen. Mehr Bands → mehr Bedarf an Auftrittsorten. Festivals schaffen Angebot, das Nachfrage erzeugt, und Nachfrage, die Angebot hervorruft. Auf StreetVoice warten Tausende Independent-Musiker darauf, gehört zu werden – und jedes neue Festival ist eine neue Chance.
 
-> **📝 Notiz des Kurators**
-> Was die taiwanesischen Musikfestivals wirklich besonders macht, ist nicht die Quantität, sondern die Vielfalt. Auf derselben Insel existieren staatlich geförderte Strandpartys (Ocean Fest), Hafen-Rock-Festivals von Heavy-Metal-Sängern (Megaport), internationale Festivals, die von Highschoolern gegründet wurden (Wake Up), und intellektuelle Treffen, die das Strandsäubern integrieren (Ronin Festival). Sie sind keine Konkurrenten voneinander, sondern verschiedene Spezies desselben Ökosystems.
+> **📝 Kuratorische Notiz**
+> Das wirklich Besondere an Taiwans Festivals ist nicht die Quantität, sondern die Diversität. Auf derselben Insel koexistieren: die staatliche kostenlose Strandparty (Hohaiyan), das Hafen-Rockfestival von Metal-Musikern (Megaport), das internationale Festival aus einem Schülerclub (Wake Up), die Hipster-Versammlung mit Strandputzaktion (Ronin Festival). Sie sind keine Konkurrenten, sondern verschiedene Arten desselben Ökosystems.
 
-## Nach dem Abstieg von der Bühne
+## Nach dem Abgang von der Bühne
 
-Das Jahr 2019 war ein Wendepunkt. In diesem Jahr fand Spring Scream seine letzte Ausgabe statt und zog aus Kenting ab; Wake Up Festival ging in Insolvenz; Megaport Concerts kündigte die Einstellung (obwohl es später im Jahr 2021 wieder aufgenommen wurde). Drei Musikfestivals verschiedener Generationen verabschiedeten sich oder wurden unterbrochen, wie ein Satzzeichen einer Ära.
+2019 war eine Zäsur. In diesem Jahr endete Spring Scream nach der letzten Ausgabe, zog aus Kenting weg und kam nie zurück; Wake Up Festival ging in Insolvenz; Megaport Festival kündigte Pause an (2021 Comeback). Drei Festivals verschiedener Generationen verabschiedeten oder unterbrachen sich im selben Jahr – wie ein Punkt am Ende einer Ära.
 
-Die COVID-19-Pandemie von 2020 gab einen letzten Stoß ab. Alle Open-Air-Aktivitäten brachen zusammen, und das Ocean Music Festival kehrte nie wieder an den Strand von Fulong zurück. Das Paradoxon ist jedoch: Nach der Pandemie wurden die Musikfestivals in Taiwan sogar zahlreicher. Die jungen Menschen, die zwei Jahre lang zu Hause eingesperrt waren, sehnten sich mehr als je zuvor danach, draußen und inmitten einer Menge zu stehen. Im Jahr 2021 führte die Regierung von Pingtung das „Taiwan Festival“ ein, das die Fackel des Kenting-Festivals übernahm; Ronin Festival fand in Anping, Tainan, mit Strandreinigung und Auftritten einen Weg; JAM JAM ASIA im Kaohsiung Pop Music Center förderte den asiatischen grenzüberschreitenden Austausch und zog am ersten Tag über 40.000 Besucher an.
+2020 fügte COVID-19 einen weiteren Schlag zu. Alle Outdoor-Events standen still, Hohaiyan kehrte nie an den Fulong-Strand zurück. Doch paradoxerweise explodierte die Festivalzahl nach der Pandemie. Nach zwei Jahren Lockdown sehnten sich junge Menschen mehr denn je danach, draußen, in Menschenmassen, in lauter Musik zu stehen und sich lebendig zu fühlen. 2021 startete die Regierung von Pingtung County das „Taiwan Festival“ als Nachfolger der Kenting-Festivals; Ronin Festival bahnte sich in Anping, Tainan, mit Strandputz-plus-Konzert-Modell einen Weg; JAM JAM ASIA setzte im Taipei Music Center auf asiatischen Austausch und zog am ersten Tag über 40.000 Besucher an.[^10]
 
-Das Alte ist gestorben, das Neue ist geboren.
+Das Alte stirbt, Neues wächst nach.
 
-Dies mag die zentralste Eigenschaft der taiwanesischen Musikfestival-Kultur sein: Sie lebt nicht von einer Marke, sondern aus einem grundlegenderen Bedürfnis. Der Impuls, ein Festival zu veranstalten, kommt nicht aus kaufmännischer Kalkulation, sondern aus einem tieferen existenziellen Wunsch. Die Jugend möchte im Freien, inmitten der Menge und in lauter Musik beweisen, dass sie lebt.
+Vielleicht ist das der Kern von Taiwans Festivalkultur: Sie hängt nicht von einer einzelnen Marke ab, weil der Impuls, Festivals zu machen, nicht aus kommerzieller Kalkulation kommt, sondern aus einem fundamentaleren Bedürfnis. Junge Menschen wollen draußen, in der Menge, in lauter Musik bestätigen, dass sie leben.
 
-Der beste Beweis für die Vitalität der taiwanesischen Musikfestivals ist vielleicht nicht der schnelle Verkauf von Megaport oder die Menschenmenge von JAM JAM ASIA. Es ist vielmehr die unzählige Anzahl von Studenten und Highschoolern auf den Universitätsgeländen in ganz Taiwan, die jeden Frühling ein eigenes Festival planen, genau wie Yan Ting-hsien damals. Einige scheitern, einige überleben das zweite Jahr, nur sehr wenige werden zum nächsten Megaport oder Wake Up heranwachsen. Aber jedes Musikfestival, egal welche Größe, tut dasselbe: Es lässt die auf der Bühne Gehör finden und die Zuschauer nicht allein sein.
+Vielleicht ist der stärkste Beweis für die Lebenskraft taiwanischer Festivals nicht Megaports Zehn-Minuten-Ausverkauf, nicht JAM JAM ASIAS 40.000 Besucher. Sondern dass jeden Frühling auf Universitätsgeländen überall in Taiwan immer noch unzählige Studenten und Oberschüler wie damals Yen Ting-hsien ihr erstes eigenes Festival planen. Manche scheitern, manche überleben das zweite Jahr, ganz wenige wachsen zum nächsten Megaport oder Wake Up heran. Aber jedes Festival, egal wie groß, tut dasselbe: Die auf der Bühne werden gehört, die davor sind nicht allein.
 
-Vor dreißig Jahren, als Wade Davis eine Bühne am Kenting-Strand errichtete, waren dort vielleicht einige hundert Menschen unter dem Publikum. Er und Jimi Moe ahnten wahrscheinlich nicht, dass diese Sache sich auf einer Insel zu einem kollektiven Ritual von über 50 Veranstaltungen pro Jahr vermehren würde. Sie ahnten auch nicht, dass sie längst verschwunden waren, aber der Samen des „laut eigenen Lieder draußen singen“ war zu einem Wald herangewachsen.
+Vor dreißig Jahren baute Wade Davis in Kenting eine Bühne, vor ihm vielleicht ein paar hundert Menschen. Er und Jimi Moe hätten sich wohl nicht träumen lassen, dass diese Sache sich auf einer Insel zu über 50 jährlichen kollektiven Ritualen vermehren würde. Noch weniger ahnten sie: Sie sind längst nicht mehr da, aber der Same „draußen die eigenen Lieder laut singen“ ist bereits zu einem Wald herangewachsen.
 
 ## Referenzen
 
-- [Taipei Times - "What's that echo?" Spring Scream 2005](https://www.taipeitimes.com/News/feat/archives/2005/04/01/2003248665) (Ursprüngliche Zitate von Wade Davis und Jimi Moe)
-- [Spring Scream - Wikipedia](https://en.wikipedia.org/wiki/Spring_Scream) / [春天吶喊 - 維基百科](https://zh.wikipedia.org/wiki/%E6%98%A5%E5%A4%A9%E5%90%B6%E5%96%8A)
-- [Gongliao International Ocean Music Festival - Wikipedia](https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%AF%AE%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E9%9F%B3%E6%A8%82%E7%A5%AD) / [Hohaiyan Rock Festival - Wikipedia](https://en.wikipedia.org/wiki/Hohaiyan_Rock_Festival)
-- [Focus Taiwan - "New Taipei Gongliao music festival terminated"](https://focustaiwan.tw/culture/202305110016) (Bericht über die Einstellung des Ocean Festivals 2023)
-- [Megaport Concerts - Wikipedia](https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%B8%AF%E9%96%8B%E5%94%B1) / [Megaport Concerts offizielle Website](https://megaportfest.com/)
-- [Wake Up Festival - Wikipedia](https://zh.wikipedia.org/wiki/%E8%A6%BA%E9%86%92%E9%9F%B3%E6%A8%82%E7%A5%AD) (Gründung durch Yan Ting-hsien, Insolvenzantrag 2019)
-- [2025 TMEX & JAM JAM ASIA - Taipei Tourism Network](https://www.travel.taipei/zh-tw/news/details/65829)
+[^1]: [Taipei Times - "What's that echo?" Spring Scream 2005](https://www.taipeitimes.com/News/feat/archives/2005/04/01/2003248665) — Interview mit Spring-Scream-Gründern Wade Davis und Jimi Moe, Primärquelle für die Zitate im Text
+
+[^2]: [Spring Scream - Wikipedia](https://en.wikipedia.org/wiki/Spring_Scream) — Englischer Wikipedia-Eintrag zu Spring Scream, dokumentiert Bandzahlen, Bühnenzahlen und Ticketpreisentwicklung über die Jahre
+
+[^3]: [春天吶喊 - 維基百科](https://zh.wikipedia.org/wiki/%E6%98%A5%E5%A4%A9%E5%90%B6%E5%96%8A) — Chinesischer Wikipedia-Eintrag zu Spring Scream, enthält Regel zu Eigenkompositionen und Veranstaltungsgeschichte
+
+[^4]: [貢寮國際海洋音樂祭 - 維基百科](https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%AF%AE%E5%9C%8B%E9%9A%9B%E6%B5%B7%E6%B4%8B%E9%9F%B3%E6%A8%82%E7%A5%AD) — Chinesischer Wikipedia-Eintrag zum Hohaiyan Rock Festival, dokumentiert die Gründung 2000 am Fulong-Strandbad
+
+[^5]: [Hohaiyan Rock Festival - Wikipedia](https://en.wikipedia.org/wiki/Hohaiyan_Rock_Festival) — Englischer Wikipedia-Eintrag zum Hohaiyan Rock Festival, enthält Jury und Preisträger des Independent Music Award
+
+[^6]: [Focus Taiwan - "New Taipei Gongliao music festival terminated"](https://focustaiwan.tw/culture/202305110016) — Focus-Taiwan-Bericht vom Mai 2023 über die Einstellung des Hohaiyan Rock Festival durch New Taipei City
+
+[^7]: [大港開唱 - 維基百科](https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%B8%AF%E9%96%8B%E5%94%B1) — Chinesischer Wikipedia-Eintrag zu Megaport Festival, dokumentiert Gründung 2006, Pausen und Comebacks
+
+[^8]: [大港開唱官方網站](https://megaportfest.com/) — Offizielle Website des Megaport Festival, aktuelle Line-ups und Bühneninfos
+
+[^9]: [覺醒音樂祭 - 維基百科](https://zh.wikipedia.org/wiki/%E8%A6%BA%E9%86%92%E9%9F%B3%E6%A8%82%E7%A5%AD) — Chinesischer Wikipedia-Eintrag zu Wake Up Festival, von der Gründung durch Yen Ting-hsien in der Oberstufe bis zur Insolvenz 2019
+
+[^10]: [2025 TMEX & JAM JAM ASIA - 臺北旅遊網](https://www.travel.taipei/zh-tw/news/details/65829) — Taipei Travel Net über JAM JAM ASIA 2025, über 40.000 Besucher am ersten Tag

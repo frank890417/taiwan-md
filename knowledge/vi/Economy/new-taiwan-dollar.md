@@ -30,9 +30,9 @@ translatedAt: '2026-09-15T06:51:28+08:00'
 
 Ngày 15 tháng 6 năm 1949, Chính phủ tỉnh Đài Loan đã công bố phương thức phát hành Đồng Đài Tệ mới. Quy tắc quy đổi rất đơn giản: bốn vạn đồng cũ đổi lấy một đồng mới. Điều này không nhằm mục đích làm cho việc tính toán trở nên dễ dàng hơn, mà là vì Đồng Đài Tệ cũ đã quá khó để quản lý. [^1]
 
-Trong giai đoạn đầu tiếp nhận sau chiến tranh, Ngân hàng Đài Loan đã phát hành Đài Tệ vào năm 1946, thay thế cho các chứng chỉ ngân hàng Đài Loan vẫn còn lưu hành trên thị trường. Các mệnh giá ban đầu là 1 đồng, 5 đồng và 10 đồng, nhưng con số trên thị trường sau đó đã tăng vọt, thậm chí xuất hiện hối phiếu định kỳ trị giá mười vạn đồng. [^3]
+Trong giai đoạn đầu tiếp nhận sau chiến tranh, Ngân hàng Đài Loan đã phát hành Đài Tệ vào năm 1946, thay thế cho các chứng chỉ ngân hàng Đài Loan vẫn còn lưu hành trên thị trường. Các mệnh giá ban đầu là 1 Đài tệ, 5 Đài tệ và 10 Đài tệ, nhưng con số trên thị trường sau đó đã tăng vọt, thậm chí xuất hiện hối phiếu định kỳ trị giá mười vạn đồng. [^3]
 
-Đến cuối tháng 5 năm 1949, mức giá được ghi nhận trong hồ sơ quốc gia không còn giống giao dịch hàng ngày: mỗi trăm cân gạo cần đến 1,6 triệu đến 1,7 triệu đồng, một quả trứng vịt có giá 5.000 đồng. Người dân đang đối mặt không phải là "hàng hóa trở nên đắt hơn một chút", mà là tiền trong tay họ đang mỏng đi mỗi ngày. [^1]
+Đến cuối tháng 5 năm 1949, mức giá được ghi nhận trong hồ sơ quốc gia không còn giống giao dịch hàng ngày: mỗi trăm cân gạo cần đến 1,6 triệu đến 1,7 triệu Đài tệ, một quả trứng vịt có giá 5.000 Đài tệ. Người dân đang đối mặt không phải là "hàng hóa trở nên đắt hơn một chút", mà là tiền trong tay họ đang mỏng đi mỗi ngày. [^1]
 
 Sự sụp đổ của Đồng Đài Tệ cũ cũng không phải là một sự kiện đơn lẻ chỉ xảy ra ở Đài Loan. Áp lực tài chính do chiến tranh giữa Quốc và Cộng, sự luân chuyển ngoại tệ và hàng hóa liên vùng đã truyền sự hỗn loạn tài chính từ Trung Quốc đại lục sang Đài Loan. Các nghiên cứu học thuật coi giai đoạn 1945 đến 1952 là phạm vi nghiên cứu quan trọng về lạm phát và ổn định của Đài Loan. [^6] [^9]
 
@@ -98,7 +98,7 @@ Bảo tàng tiền tệ Ngân hàng Trung ương cũng giải thích sự thay �
 
 ## Niềm tin không phải là mệnh giá cố định
 
-Đồng Đài Tệ mới bắt đầu từ các mệnh giá 1 đồng, 5 đồng, 10 đồng, sau đó tăng lên đến 2.000 đồng, phản ánh sự thay đổi về quy mô giao dịch và đời sống kinh tế. Tài liệu lịch sử tiền tệ của Bộ Tài chính chỉ ra rằng, mệnh giá cao nhất đã được nâng dần qua các thời kỳ, từ mức ban đầu là 5 đồng cho đến 2.000 đồng. [^3]
+Đồng Đài Tệ mới bắt đầu từ các mệnh giá 1 Đài tệ, 5 Đài tệ, 10 Đài tệ, sau đó tăng lên đến 2.000 Đài tệ, phản ánh sự thay đổi về quy mô giao dịch và đời sống kinh tế. Tài liệu lịch sử tiền tệ của Bộ Tài chính chỉ ra rằng, mệnh giá cao nhất đã được nâng dần qua các thời kỳ, từ mức ban đầu là 5 Đài tệ cho đến 2.000 Đài tệ. [^3]
 
 Mệnh giá lớn hơn không có nghĩa là tiền tệ chắc chắn mất kiểm soát. Dữ liệu của Ngân hàng Trung ương cho thấy, vào cuối năm 2014, tờ một nghìn đồng chiếm 80,22% tổng giá trị tiền lưu thông, còn hai trăm và một trăm đồng lần lượt chiếm 3,99% và 5,30%. Những con số này thể hiện thói quen giao dịch của người dân ưa chuộng mang theo tiền mặt mệnh giá lớn hơn, chứ không phải là bằng chứng đơn lẻ để đánh giá sự ổn định của giá cả. [^4]
 

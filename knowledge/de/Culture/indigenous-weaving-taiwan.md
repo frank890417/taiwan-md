@@ -1,15 +1,15 @@
 ---
-title: 'Webkunst der indigenen Völker Taiwans: Das Weben der Familienerinnerung in den Stoff'
-description: 'Von der Ramie der Atayal und der hundertjährigen Kleidung der Saisiyat bis hin zur Brokattechnik der Puyuma: Ein Verständnis darüber, wie das Weben die Lebenszyklen von Frauen, Familienmuster, ethnische Identität, rituelle Ordnung und kulturelle Wiederbelebung verbindet.'
+title: 'Webkultur der indigenen Völker Taiwans: Familienerinnerungen in Stoffe weben'
+description: 'Vom Anbau und Schälen des Ramie über das Spinnen der Fäden bis hin zum Färben – jeder Schritt der Atayalu-Tradition erfordert Zeit und Erinnerung. Um das zehnjährige große Fest am Basda-Pass vorzubereiten, lernten die Saisia-Weberinnen aus Miaoli drei Jahre lang die unterbrochenen Techniken neu, indem sie sich an den vor fast hundert Jahren im Museum gesammelten Gewändern orientierten, um zehn neue Kleidungsstücke herzustellen. Die Puyuma nutzen Jacquard-Weberei und Rautenmuster, um soziale Identität auszudrücken; diese Technik wurde 2024 als traditionelles Handwerk des Landkreises Taitung registriert. Von der weiblichen Lebenswelt und den Gaga-Regeln bis hin zu Museumssammlungen und der Weitergabe im Stamm – wie diese Stoffe bewahrt werden und wer darüber entscheidet, wie sie weitergegeben werden, bleibt eine fortwährende Frage.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
     'Indigene Völker',
-    'Webkunst',
-    'traditionelles Handwerk',
+    'Weberei',
+    'Traditionelles Handwerk',
     'Kleidung',
-    'kulturelle Wiederbelebung',
+    'Kulturelle Wiederbelebung',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T15:45:19+08:00'
+translatedAt: '2026-12-04T19:14:31.121069+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Das Weben der indigenen Völker Taiwans bedeutet nicht bloß das Hinzufügen eines schönen Musters auf eine Stofffläche; es ist das Einweben von Material, Körper, Familie und lokaler Ordnung in das tägliche Leben. Die Atayal nutzen Ramie als wichtigstes Material – vom Anbau über das Schälen, Schaben, Spinnen und Färben bis hin zum Kettziehen erfordert jeder Schritt Zeit und Erinnerung. Saisiyat-Weberinnen analysierten, um ihre Familien für die Basatao-Zeremonien kleiden zu können, fast hundert Jahre alte Museumsstücke und lernten über drei Jahre lang unterbrochene Techniken neu. Die Webkunst der Puyuma zeigt durch Brokattechniken, Rautenmuster und soziale Hierarchien in der Kleidung die Ästhetik und die sozialen Beziehungen der Gruppe. Diese Geschichten verdeutlichen: Weben ist nicht nur Handwerk, sondern auch Sprache, Verwandtschaft, Geschlecht, Ritual und Wissen über das Land. Die heutige Wiederbelebung bedeutet nicht nur, alte Kleidung originalgetreu nachzubauen, sondern den Stämmen die Entscheidung zurückzugeben, welches Wissen wie und an wen weitergegeben wird.

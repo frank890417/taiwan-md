@@ -1,9 +1,9 @@
 ---
 title: '국립공원'
-description: '36,197 제곱킬로미터에 9개의 국립공원이 들어선 곳, 높은 밀도로 세계를 선도하는 보존의 기적'
+description: '컨딩, 위산에서 동사 환초에 이르기까지, 대만은 36,197km²의 토지에 9개의 국가급 보호구역과 1개의 도시형 자연공원을 지정하여 총 75만 헥타르의 면적을 보호하고 있으며, 그 밀도는 세계 최고 수준입니다. 지난 42년 동안 검은머리물떼새의 전 세계 개체 수는 288마리에서 7,746마리로 증가했으며 그중 약 60%가 대만에서 겨울을 납니다. 대만 벚꽃연어(Taiwanese Cherry Salmon)는 멸종 위기였던 200마리에서 1.6만 마리로 복원되었고, 대만반달가슴곰의 개체 수는 20년 만에 두 배로 늘어났습니다. 이러한 고밀도 보전 실험은 면적이 문제가 아니라 정밀함이 핵심이라는 것을 증명합니다.'
 date: 2026-03-17
 category: 'Nature'
-tags: ['자연', '국립공원', '생태보호', '관광', '환경보호']
+tags: ['자연', '국립공원', '생태 보전', '관광', '환경 보호']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:03+08:00'
+translatedAt: '2026-12-04T20:35:48.786320+00:00'
 ---
 
 # 국립공원

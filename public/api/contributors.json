@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T22:05:49.046Z",
+  "lastUpdated": "2026-12-04T22:06:32.259Z",
   "totals": {
     "contributors": 82,
     "activeWindow": "last 30d"
@@ -7,16 +7,16 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 11059,
+      "commits": 11208,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-04 03:11:51 +0800",
+      "lastCommitAt": "2026-12-05 02:56:46 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1861,
-        "system": 5644,
-        "translation": 2536
+        "content": 1865,
+        "system": 5741,
+        "translation": 2541
       }
     },
     {
@@ -35,21 +35,21 @@
     },
     {
       "login": "tboydar",
-      "commits": 247,
+      "commits": 265,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-02 08:40:25 +0800",
+      "lastCommitAt": "2026-12-03 23:47:54 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 144,
+        "content": 158,
         "system": 21,
         "translation": 101
       }
     },
     {
       "login": "aminzai",
-      "commits": 148,
+      "commits": 154,
       "avatarUrl": "https://avatars.githubusercontent.com/u/71848?v=4",
       "profileUrl": "https://github.com/aminzai",
       "firstCommitAt": null,
@@ -442,6 +442,13 @@
       "types": ["🖋️"]
     },
     {
+      "login": "trinity3c",
+      "name": "trinity3c",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72737044?v=4",
+      "profileUrl": "https://github.com/trinity3c",
+      "types": ["🖋️", "🌍"]
+    },
+    {
       "login": "weiso",
       "name": "weiso",
       "avatarUrl": "https://avatars.githubusercontent.com/u/19347412?v=4",
@@ -468,13 +475,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/265435204?v=4",
       "profileUrl": "https://github.com/ceruleanstring",
       "types": ["🌍"]
-    },
-    {
-      "login": "trinity3c",
-      "name": "trinity3c",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72737044?v=4",
-      "profileUrl": "https://github.com/trinity3c",
-      "types": ["🖋️", "🌍"]
     },
     {
       "login": "Ray0907",
@@ -879,14 +879,14 @@
     },
     {
       "login": "tboydar",
-      "commits": 247,
+      "commits": 265,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-02 08:40:25 +0800",
+      "lastCommitAt": "2026-12-03 23:47:54 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 144,
+        "content": 158,
         "system": 21,
         "translation": 101
       }
@@ -937,16 +937,16 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 11059,
+      "commits": 11208,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-04 03:11:51 +0800",
+      "lastCommitAt": "2026-12-05 02:56:46 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 1861,
-        "system": 5644,
-        "translation": 2536
+        "content": 1865,
+        "system": 5741,
+        "translation": 2541
       }
     },
     {
@@ -1078,7 +1078,7 @@
       }
     }
   ],
-  "weeklyActive": 4,
+  "weeklyActive": 3,
   "monthlyActive": 6,
   "recentlyJoined": [
     {
@@ -1097,16 +1097,16 @@
     },
     {
       "login": "trinity3c",
-      "commits": 3,
+      "commits": 5,
       "avatarUrl": "https://avatars.githubusercontent.com/u/72737044?v=4",
       "profileUrl": "https://github.com/trinity3c",
       "firstCommitAt": "2026-12-02 00:26:44 +0800",
-      "lastCommitAt": "2026-12-02 09:59:16 +0800",
+      "lastCommitAt": "2026-12-03 11:54:24 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 2,
+        "content": 3,
         "system": 0,
-        "translation": 1
+        "translation": 2
       }
     }
   ]

@@ -1,9 +1,9 @@
 ---
-title: 'Indústria de Inteligência Artificial (IA)'
-description: 'Da fabricação de chips da NVIDIA à construção do ecossistema de IA, como Taiwan encontra o seu posicionamento na era da IA'
+title: 'Indústria de Inteligência Artificial'
+description: 'Em 2024, a receita relacionada a IA da TSMC representou mais de 50% da receita total; os chips da NVIDIA e da AMD são fabricados em Taiwan. No entanto, o caminho de "fabricar chips para outros" para "usar IA por conta própria" não é fácil: o Yuan Executivo lançou quatro estratégias — expandir capacidade de computação, conectar ecossistemas, atrair talentos e demonstrar aplicações — ainda assim, cerca de 70% das empresas não adotaram verdadeiramente a IA. Da interpretação de imagens patológicas pela Yunxiang à inspeção de qualidade por IA da Delta Electronics, Taiwan busca seu posicionamento através da integração de hardware e software e aplicações verticais, ao mesmo tempo em que enfrenta a disputa por talentos e os desafios da guerra tecnológica entre China e EUA.'
 date: 2026-03-20
 category: 'Technology'
-tags: ['Tecnologia', 'IA', 'Inteligência Artificial', 'Indústria Tecnológica']
+tags: ['Tecnologia', 'IA', 'Inteligência Artificial', 'Indústria tecnológica']
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-04T21:20:53.765425+00:00'
 ---
 
 > **Resumo em 30 segundos:** Taiwan, graças à TSMC fabricar chips de IA da NVIDIA, ocupa uma posição chave na cadeia de fornecimento global de hardware de IA. Após a explosão da IA generativa em 2023, Taiwan começou a refletir, a partir de "fazer chips para outros", sobre "como usar a IA". O governo impulsionou quatro grandes estratégias de IA, mas ainda cerca de 70% das empresas não ultrapassaram o limiar da adoção de IA. Taiwan está a transitar da fabricação por encomenda de hardware para a inovação em aplicações de IA.

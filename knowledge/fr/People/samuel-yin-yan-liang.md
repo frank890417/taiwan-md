@@ -183,7 +183,7 @@ Dans les affaires Mega Financial (blanchiment d'argent) et OBI Pharma en 2016, i
 
 Au-delà des affaires judiciaires, des controverses politiques ont également marqué son parcours. En 2013, il a déclaré publiquement :
 
-> « La réunification est inévitable. La place historique de Ma Ying-jeou sera celle de la réunification pacifique. »[^35]
+> « L'unification est inévitable. La place historique de Ma Ying-jeou sera celle de l'unification pacifique. »[^35]
 
 Cette déclaration l'a longtemps fait classer par certains observateurs politiques comme un « homme d'affaires à casquette rouge ». Sa stratégie d'investissement des deux côtés du détroit — Guanghua à Pékin, réseau de distribution en Chine continentale, acquisition de Nan Shan Life Insurance en coentreprise avec le groupe Pou Chen — a été interprétée comme un pari commercial double.
 
@@ -321,7 +321,7 @@ Cet article utilise 5 images sous licence CC BY ou données ouvertes gouvernemen
 
 [^34]: [Samuel Yin, simple témoin dans les affaires Mega Financial et OBI Pharma](https://www.chinatimes.com/newspapers/20160331001055-260901) — Reportage de China Times 2016, documentant que Samuel Yin a comparu comme témoin, et non comme accusé, dans les affaires de blanchiment d'argent de Mega Financial et OBI Pharma en 2016.
 
-[^35]: [Déclaration de Samuel Yin sur les relations transstraitières en 2013](https://www.chinatimes.com/realtimenews/20260526004523-260407) — Reportage commémoratif de China Times du 26 mai 2026, citant la déclaration de 2013 : « La réunification est inévitable. La place historique de Ma Ying-jeou sera celle de la réunification pacifique. »
+[^35]: [Déclaration de Samuel Yin sur les relations transstraitières en 2013](https://www.chinatimes.com/realtimenews/20260526004523-260407) — Reportage commémoratif de China Times du 26 mai 2026, citant la déclaration de 2013 : « L'unification est inévitable. La place historique de Ma Ying-jeou sera celle de l'unification pacifique. »
 
 [^36]: [Run Cheng Holding acquiert Nan Shan Life Insurance pour 2,16 milliards USD](https://news.pts.org.tw/article/168570) — Reportage de Public Television Service du 2 août 2011, documentant l'acquisition de 97,57 % des actions de Nan Shan Life Insurance par Run Cheng Holding (coentreprise Ruentex-Pou Chen) auprès d'AIG pour 2,16 milliards de dollars US (environ 62,8 milliards de dollars taïwanais), ainsi que les engagements de non-cession des actions pendant dix ans et de non-licenciement pendant deux ans.
 

@@ -114,7 +114,7 @@ Tháng 1 năm 1987, kỳ 15 của _Nhân Gian_ độc quyền phỏng vấn Nhan
 
 ## «Mở Chiến Trường Khác»: Không Quốc Dân Đảng Cũng Không Phe Ngoài Đảng
 
-Lập trường chính trị của Trần Ánh Chân luôn gây tranh cãi. Ông là người ủng hộ thống nhất từ phía tả cánh, ủng hộ tái thống nhất hai bờ, phản đối độc lập Đài Loan. Lập trường này ở Đài Loan ngày nay là tuyệt đối thiểu số, ngay khi ấy cũng không được chính thống chấp nhận.
+Lập trường chính trị của Trần Ánh Chân luôn gây tranh cãi. Ông là người ủng hộ thống nhất từ phía tả cánh, ủng hộ thống nhất hai bờ, phản đối độc lập Đài Loan. Lập trường này ở Đài Loan ngày nay là tuyệt đối thiểu số, ngay khi ấy cũng không được chính thống chấp nhận.
 
 Tuy nhiên ý nghĩa của _Nhân Gian_ không nằm ở quan điểm chính trị của Trần Ánh Chân, mà nằm ở «con đường thứ ba» mà nó khai mở.
 
