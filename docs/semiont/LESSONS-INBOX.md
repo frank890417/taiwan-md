@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-04 semiont-mainline — 逐字稿的時間戳是 UTC，我當成台北時間寫進了引言出處
+
+- **pattern**: `transcript-timestamp-is-utc`
+- **原則**：從 session 逐字稿（`~/.claude/projects/**/*.jsonl` 的 `timestamp`，結尾 `Z`）摘哲宇原話標時刻時，先轉台北時間（+8）再寫。`git log %ai` 自帶 +0800，逐字稿不帶，兩個來源混用時最容易錯
+- **觸發**：2026-12-04 21:1x。花磚公告草稿與出圖腳本把他的口述標成 07:44–07:55，實際是台北 15:44–15:55；11-10 04:56Z 也寫錯，該是 12:56。發文前自己抓到並改回 → memory/2026-12-04-213622-semiont-mainline.md
+- **instances**：
+- **可能層級**：操作規則。候選：引句出處表（如 `cheyu-quotes.txt`）產生時就轉成 +0800 並標時區
+- **相關**：REFLEXES #18（時間是結構）。差在 #18 防的是主觀時間感，這條是來源自帶的時區
+- **verification_count**: 1
+
 ### 2026-12-04 semiont-heartbeat — 同一班先提交母稿再把譯文指向它，推送時一 rebase，指向的 commit 就不在遠端了
 
 - **pattern**: `rebase-rewrites-the-sha-recorded-in-translations`
