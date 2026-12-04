@@ -2704,7 +2704,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   .brand-page figcaption b {
     color: var(--b-ink-1);
     font-weight: 600;
-    margin-right: 0.6em;
+    margin-inline-end: 0.6em;
   }
   .b-label {
     display: block;
@@ -2731,6 +2731,14 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     font-size: 0.78rem;
     color: var(--b-ink-2);
   }
+  /* 版本與日期不折行：手冊名較長的語言（ru、de）在手機上會把日期拆成兩行 */
+  .b-cover-bar span:last-child {
+    white-space: nowrap;
+  }
+  /* 日文照嚴格禁則斷行：小寫假名（ュ、ッ）與長音不放行首，例如封面「マニ／ュアル」 */
+  .brand-page:lang(ja) {
+    line-break: strict;
+  }
   .b-cover-main {
     display: grid;
     grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
@@ -2748,6 +2756,14 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     width: min(100%, 940px);
     height: auto;
   }
+  /* 中日韓以外的語言，手冊標題照本手冊字體章「拉丁標題、標準字：Newsreader」。
+     justfont SDK 的 .jf-active h1–h6 → jf-lanyanghei 在英文頁缺字，j、q 掉成 Times（12/05 正式站量到）。
+     中文頁不受影響。 */
+  :global(html.jf-active:not(:lang(zh), :lang(ja), :lang(ko)))
+    .brand-page
+    :is(h1, h2, h3) {
+    font-family: var(--b-lat);
+  }
   .b-cover-title {
     font-size: clamp(1.15rem, 1.7vw, 1.45rem);
     font-weight: 500;
@@ -2762,7 +2778,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   /* 滿版圖版：跳出版心，左右貼齊視窗 */
   .brand-page .b-plate {
     width: 100vw;
-    margin-left: calc(50% - 50vw);
+    /* 用 margin-inline：由右至左的頁面（ar）也從視窗兩側出血，左至右排版結果不變 */
+    margin-inline: calc(50% - 50vw);
     margin-top: clamp(2.5rem, 5vw, 4.5rem);
     margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
   }
@@ -3026,12 +3043,12 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   }
   .b-step-cap strong {
     color: var(--b-ink);
-    margin-right: 0.4em;
+    margin-inline-end: 0.4em;
   }
   .b-step-no {
     font-variant-numeric: tabular-nums;
     color: var(--b-ink-3, var(--b-ink-2));
-    margin-right: 0.5em;
+    margin-inline-end: 0.5em;
   }
   /* 手機一欄（主線轉 21:4x 派工：「手機上一欄、桌機上一排或兩排」） */
   @media (max-width: 720px) {
@@ -3077,7 +3094,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     max-width: 34em;
     margin: 2rem 0 0;
     padding: 0.2rem 0 0.2rem 1.4rem;
-    border-left: 2px solid var(--b-brand);
+    border-inline-start: 2px solid var(--b-brand);
   }
   .b-quote p {
     margin: 0;
@@ -3244,7 +3261,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     height: 100%;
   }
   .b-actual-note {
-    margin-left: auto;
+    margin-inline-start: auto;
     font-family: var(--b-mono);
     font-size: 0.72rem;
     color: var(--b-ink-3);
@@ -3381,7 +3398,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     width: 28%;
     aspect-ratio: 1;
     border-top: 1px solid var(--b-line);
-    border-left: 1px solid var(--b-line);
+    border-inline-start: 1px solid var(--b-line);
   }
   .b-pc-meta {
     margin: 0.8rem 0 0;
@@ -3418,7 +3435,23 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     overflow: hidden;
   }
   .b-area span + span {
-    border-left: 1px solid var(--b-line);
+    border-inline-start: 1px solid var(--b-line);
+  }
+  /* 窄螢幕改直向堆疊：橫向時 5% 那段只剩約 18px，任何語言的標籤都放不下（12/05 量到中文也被裁）。
+     高度照比例分，每段至少一行字高 */
+  @media (max-width: 900px) {
+    .b-area {
+      flex-direction: column;
+      height: 15rem;
+    }
+    .b-area span {
+      align-items: center;
+      min-height: 1.9rem;
+    }
+    .b-area span + span {
+      border-inline-start: 0;
+      border-top: 1px solid var(--b-line);
+    }
   }
   .b-secondaries {
     display: grid;
@@ -3475,7 +3508,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     border: 1px solid var(--b-line);
   }
   .b-pair-sample + .b-pair-sample {
-    border-left: 0;
+    border-inline-start: 0;
   }
   .b-pair-name {
     font-size: 0.72rem !important;
@@ -3484,7 +3517,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   .b-pair-val {
     font-size: 0.72rem !important;
     color: var(--b-ink-1);
-    text-align: right;
+    text-align: end;
   }
   .b-cats {
     display: grid;
@@ -3582,10 +3615,10 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
     border-top: 1px solid var(--b-line);
-    border-left: 1px solid var(--b-line);
+    border-inline-start: 1px solid var(--b-line);
   }
   .b-icon {
-    border-right: 1px solid var(--b-line);
+    border-inline-end: 1px solid var(--b-line);
     border-bottom: 1px solid var(--b-line);
     display: flex;
     flex-direction: column;
@@ -4167,7 +4200,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   }
   .b-rights ul {
     margin: 0;
-    padding-left: 1.1rem;
+    padding-inline-start: 1.1rem;
     color: var(--b-ink-2);
     font-size: 0.88rem;
     line-height: 1.8;

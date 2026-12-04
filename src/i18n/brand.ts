@@ -15,6 +15,17 @@ import type { Lang } from '../types';
 import { getFallbackChain } from './utils';
 import { brandZhTW } from './brand-zh-TW';
 import { brandEn } from './brand-en';
+import { brandEs } from './brand-es';
+import { brandPt } from './brand-pt';
+import { brandFr } from './brand-fr';
+import { brandDe } from './brand-de';
+import { brandHi } from './brand-hi';
+import { brandAr } from './brand-ar';
+import { brandVi } from './brand-vi';
+import { brandId } from './brand-id';
+import { brandJa } from './brand-ja';
+import { brandKo } from './brand-ko';
+import { brandRu } from './brand-ru';
 
 const zh = brandZhTW['zh-TW'];
 export type BrandKey = keyof typeof zh;
@@ -24,6 +35,17 @@ type Vars = Record<string, string | number>;
 const tables: Partial<Record<Lang, Table>> = {
   ...brandZhTW,
   ...brandEn,
+  ...brandEs,
+  ...brandPt,
+  ...brandFr,
+  ...brandDe,
+  ...brandHi,
+  ...brandAr,
+  ...brandVi,
+  ...brandId,
+  ...brandJa,
+  ...brandKo,
+  ...brandRu,
 };
 
 const zhLookup = zh as Readonly<Record<string, string>>;
