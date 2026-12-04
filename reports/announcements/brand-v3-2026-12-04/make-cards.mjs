@@ -133,7 +133,7 @@ async function grabFromBrand(browser) {
 
 // ── 版型 ──────────────────────────────────────────────────
 const FONTS =
-  'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&family=Newsreader:opsz,wght@6..72,400&family=IBM+Plex+Mono:wght@400;500&display=block';
+  'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=block';
 
 const BASE_CSS = `
   *{box-sizing:border-box;margin:0;padding:0}
@@ -174,8 +174,9 @@ async function buildCards(grab) {
   const v = TILE.version;
   const cards = [];
 
-  // 1 封面：手冊封面的標誌標準字組合＋哲宇那句「不同立場仍能拼成一面牆」，下面花磚牆 8 × 4
-  // 哲宇 20:3x「第一頁要有作品名稱跟牆的名稱」「作品名稱不要壓在圖上」：放在標誌右側的署名區（名稱照 cheyuwu.com 作品頁）
+  // 1 封面：手冊封面的標誌標準字組合＋作品名與一句作品介紹，下面花磚牆 8 × 4
+  // 哲宇 20:3x「第一頁要有作品名稱跟牆的名稱」「作品名稱不要壓在圖上」；20:4x「第一頁還是要有一句作品介紹，不要直接是我的引言」
+  // 介紹句＝cheyuwu.com 作品頁的 meta description 原句（作品頁已上線、經他看過）
   if (pick(1)) {
     const wall = await wallCrop(5, 2, 8, 4, S * DPR);
     const wallH = Math.round(S / wall.aspect);
@@ -189,12 +190,10 @@ async function buildCards(grab) {
           <div class="top">
             <div class="bar"><span>Taiwan.md 識別手冊</span><span>v${v} · ${TILE.date}</span></div>
             <img class="lk" src="${url(grab.lockup.file)}">
-            <div class="credit">
-              <div><span>演算法</span><b>《萬花磚》</b></div>
-              <div><span>牆</span><b>《島嶼釉記》</b></div>
-              <em>吳哲宇與 Taiwan.md 共生創作</em>
+            <div class="work">
+              <h2>萬花磚<span>Myriad Tiles</span></h2>
+              <p>吳哲宇與 Taiwan.md 共生創作的花磚演算法，<br>第一面牆<b>《島嶼釉記》</b>共 160 片、69 種樣子。</p>
             </div>
-            <p class="title">「這麼多顏色、這麼多樣態，就像不同立場的人，<br>仍然能夠被拼起來，變成一片很漂亮的牆。」<span class="by">吳哲宇</span></p>
           </div>
           <img class="wall" src="${url(wall.file)}">
         </div>`,
@@ -202,14 +201,15 @@ async function buildCards(grab) {
            display:flex;flex-direction:column}
          .bar{display:flex;justify-content:space-between;
            font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:28px;line-height:1.3;color:#5d6c71}
-         .lk{width:${LK_W}px;margin:34px 0 0 -${lkPad}px;display:block}
-         .title{margin-top:28px;font-size:40px;font-weight:500;line-height:1.5;color:#13222a;text-indent:-.5em}
-         .wall{position:absolute;left:0;bottom:0;width:${S}px;height:${wallH}px;display:block}
-         .credit{position:absolute;right:60px;top:128px;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-         .credit div{display:flex;align-items:baseline;gap:12px}
-         .credit span{font-size:24px;color:#5d6c71;letter-spacing:.1em}
-         .credit b{font-family:'Noto Serif TC',serif;font-weight:700;font-size:38px;line-height:1.3;color:#13222a;margin-right:-.5em}
-         .credit em{font-style:normal;font-size:22px;color:#5d6c71;margin-top:8px}`,
+         .lk{width:${LK_W}px;margin:26px 0 0 -${lkPad}px;display:block}
+         .work{margin-top:auto;margin-bottom:44px;padding-top:24px;border-top:1px solid #dce3e1}
+         .work h2{font-family:'Noto Serif TC',serif;font-weight:700;font-size:50px;line-height:1.2;color:#13222a;
+           letter-spacing:.04em;display:flex;align-items:baseline;gap:20px}
+         .work h2 span{font-family:'Newsreader',serif;font-weight:400;font-style:italic;font-size:32px;
+           letter-spacing:0;color:#007864}
+         .work p{margin-top:12px;font-size:32px;font-weight:400;line-height:1.5;color:#3a4a50}
+         .work b{font-weight:700;color:#13222a;margin:0 -.5em}
+         .wall{position:absolute;left:0;bottom:0;width:${S}px;height:${wallH}px;display:block}`,
       ),
     });
   }
