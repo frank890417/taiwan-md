@@ -103,7 +103,10 @@ import { subcategoryLabel } from '../utils/subcategory-label';
                 'flex-shrink-0 text-[rgba(248,241,233,0.3)]',
               )}
             />
-            <span class="whitespace-nowrap font-['Inter','Satoshi',system-ui,sans-serif] text-[0.78rem] text-[rgba(248,241,233,0.75)]">
+            <span
+              class="max-w-full overflow-hidden text-ellipsis whitespace-nowrap font-['Inter','Satoshi',system-ui,sans-serif] text-[0.78rem] text-[rgba(248,241,233,0.75)]"
+              title={subcategoryText}
+            >
               {subcategoryText}
             </span>
           </>
