@@ -1043,6 +1043,12 @@ export {
   JC,
   budEdge,
   edgeC,
+  // 12/04 18:5x：同色系的變體牆（lib/family-wall.mjs）借用中心花、島與葉，只加匯出、輸出不變
+  BODIES,
+  BODY_KEYS,
+  FILLS,
+  islandBody,
+  sprigsOf,
 };
 const DEFS_PAGE = K.DEFS;
 if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {

@@ -1,0 +1,4 @@
+# 同色系的變體牆（lib/family-wall.mjs）的貼圖：每面 6–20 MB、合計約 190 MB，
+# build-brand-v3.mjs 每次都會重新產生，repo 只收燒好的 public/brand/tile/render/hub-*.webp、home-green.webp。
+hub-*.svg
+home-green-*.svg

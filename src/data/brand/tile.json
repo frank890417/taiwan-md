@@ -609,6 +609,76 @@
       "src": "/brand/tile/render/cat-politics-256.webp",
       "w": 256,
       "h": 256
+    },
+    "hub-history": {
+      "src": "/brand/tile/render/hub-history.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-geography": {
+      "src": "/brand/tile/render/hub-geography.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-culture": {
+      "src": "/brand/tile/render/hub-culture.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-food": {
+      "src": "/brand/tile/render/hub-food.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-art": {
+      "src": "/brand/tile/render/hub-art.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-music": {
+      "src": "/brand/tile/render/hub-music.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-technology": {
+      "src": "/brand/tile/render/hub-technology.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-nature": {
+      "src": "/brand/tile/render/hub-nature.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-people": {
+      "src": "/brand/tile/render/hub-people.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-society": {
+      "src": "/brand/tile/render/hub-society.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-economy": {
+      "src": "/brand/tile/render/hub-economy.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-lifestyle": {
+      "src": "/brand/tile/render/hub-lifestyle.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "hub-politics": {
+      "src": "/brand/tile/render/hub-politics.webp",
+      "w": 1600,
+      "h": 800
+    },
+    "home-green": {
+      "src": "/brand/tile/render/home-green.webp",
+      "w": 1600,
+      "h": 1600
     }
   },
   "downloads": [

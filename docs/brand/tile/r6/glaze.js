@@ -926,12 +926,17 @@ async function renderScene(sc, texDir) {
   }
   for (const c of sc.cams) {
     const [vx, vy, vw, vh] = c.vp;
-    const cam = new THREE.PerspectiveCamera(
-      c.fov,
-      vw / vh,
-      c.near || 1,
-      c.far || 3000,
-    );
+    // ortho：[半寬, 半高]（牆的單位，一片磚 100）。12/04 同色系的牆：外圈多燒一片、正交只取中間，鋪開來接得上
+    const cam = c.ortho
+      ? new THREE.OrthographicCamera(
+          -c.ortho[0],
+          c.ortho[0],
+          c.ortho[1],
+          -c.ortho[1],
+          c.near || 1,
+          c.far || 3000,
+        )
+      : new THREE.PerspectiveCamera(c.fov, vw / vh, c.near || 1, c.far || 3000);
     if (c.up) cam.up.set(...c.up);
     cam.position.set(...c.pos);
     cam.lookAt(...c.look);

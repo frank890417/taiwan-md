@@ -225,5 +225,89 @@
       "l90": 0.799038110509794
     },
     "files": ["cat-politics.webp", "cat-politics-256.webp"]
+  },
+  "hub-history": {
+    "hash": "66dd8bb542c15a9d",
+    "ms": 6545,
+    "stats": null,
+    "files": ["hub-history.webp"]
+  },
+  "hub-geography": {
+    "hash": "8a5ada7e252f8dd8",
+    "ms": 6265,
+    "stats": null,
+    "files": ["hub-geography.webp"]
+  },
+  "hub-culture": {
+    "hash": "dd57bc29d279d3f8",
+    "ms": 6269,
+    "stats": null,
+    "files": ["hub-culture.webp"]
+  },
+  "hub-food": {
+    "hash": "9311ff2f86ca5241",
+    "ms": 6378,
+    "stats": null,
+    "files": ["hub-food.webp"]
+  },
+  "hub-art": {
+    "hash": "675f1ac12048483f",
+    "ms": 6244,
+    "stats": null,
+    "files": ["hub-art.webp"]
+  },
+  "hub-music": {
+    "hash": "864148553e843a76",
+    "ms": 6165,
+    "stats": null,
+    "files": ["hub-music.webp"]
+  },
+  "hub-technology": {
+    "hash": "929660760d443113",
+    "ms": 6223,
+    "stats": null,
+    "files": ["hub-technology.webp"]
+  },
+  "hub-nature": {
+    "hash": "e207f12620ab5f73",
+    "ms": 6254,
+    "stats": null,
+    "files": ["hub-nature.webp"]
+  },
+  "hub-people": {
+    "hash": "f4de2cd1aec7eb9b",
+    "ms": 6465,
+    "stats": null,
+    "files": ["hub-people.webp"]
+  },
+  "hub-society": {
+    "hash": "7b6a5e590e687924",
+    "ms": 6816,
+    "stats": null,
+    "files": ["hub-society.webp"]
+  },
+  "hub-economy": {
+    "hash": "4ce0d4719b350f1f",
+    "ms": 6319,
+    "stats": null,
+    "files": ["hub-economy.webp"]
+  },
+  "hub-lifestyle": {
+    "hash": "3eb85dadb7fd5acd",
+    "ms": 6316,
+    "stats": null,
+    "files": ["hub-lifestyle.webp"]
+  },
+  "hub-politics": {
+    "hash": "4356997188edf945",
+    "ms": 6326,
+    "stats": null,
+    "files": ["hub-politics.webp"]
+  },
+  "home-green": {
+    "hash": "c5388afa2912f38d",
+    "ms": 10087,
+    "stats": null,
+    "files": ["home-green.webp"]
   }
 }

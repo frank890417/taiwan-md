@@ -41,6 +41,7 @@ import {
   categoryTile,
 } from './lib/category-tiles.mjs';
 import { MOTIFS } from './lib/motifs.mjs';
+import { categoryBlock, greenBlock, familyLine } from './lib/family-wall.mjs';
 import { CRAFT } from './lib/motifs-craft.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -374,6 +375,55 @@ CATEGORY_ORDER.forEach((s, k) =>
     ],
   }),
 );
+// 同色系的變體牆（12/04 18:44 哲宇：「我是說用類別的做變體，整片都是那個類別的顏色～」；
+// 18:5x：「首頁的綠色背景我也想要做一塊整個幾乎都是綠色的花磚牆變體」）。lib/family-wall.mjs。
+// 燒的是「可以一直往外接」的一塊：外圈多燒一片，正交相機只取中間，網頁上用 background-repeat 鋪。
+// 主題頁 header 用 hub-<slug>（8×4，每片 200 px）；首頁十三主題的色帶用 home-green（8×8）。
+const BLOCK_PX = 200;
+const block = (key, cols, rows, lineKey, seed, out) => ({
+  key,
+  tex: key,
+  height: `${key}-height`,
+  cols: cols + 2,
+  rows: rows + 2,
+  ppt: 400,
+  seg: 12,
+  disp: false,
+  gap: 1.6,
+  grout: true,
+  shadow: (Math.max(cols, rows) + 2) * 60,
+  map: 4096,
+  w: cols * BLOCK_PX,
+  h: rows * BLOCK_PX,
+  whole: true,
+  seed,
+  line: glaze(familyLine(lineKey)),
+  ...MAT,
+  cams: [
+    {
+      ortho: [cols * 50, rows * 50],
+      pos: [0, 600, 0],
+      up: [0, 0, -1],
+      look: [0, 0, 0],
+      near: 100,
+      far: 1200,
+      vp: [0, 0, cols * BLOCK_PX, rows * BLOCK_PX],
+    },
+  ],
+  out,
+});
+CATEGORY_ORDER.forEach((s, k) =>
+  SCENES.push(
+    block(`hub-${s}`, 8, 4, CATEGORY_GLAZE[s], 301 + k * 7, [
+      { file: `hub-${s}.webp`, fmt: 'webp', q: 0.84 },
+    ]),
+  ),
+);
+SCENES.push(
+  block('home-green', 8, 8, 'qing', 401, [
+    { file: 'home-green.webp', fmt: 'webp', q: 0.84 },
+  ]),
+);
 fs.writeFileSync(
   path.join(HERE, 'brand/scenes.json'),
   JSON.stringify(SCENES, null, 2),
@@ -563,3 +613,18 @@ for (const s of CATEGORY_ORDER) {
   );
 }
 console.log(`主題磚貼圖 ${CATEGORY_ORDER.length * 3} 張`);
+// 同色系的牆的貼圖：一樣放最後（理由同上）。外圈多一片：margin 1
+const blockTex = (key, f) => {
+  const color = recolor(f('color'), glaze);
+  fs.writeFileSync(path.join(TEX, `${key}-color.svg`), color);
+  fs.writeFileSync(path.join(TEX, `${key}-fill.svg`), fillOnly(color));
+  fs.writeFileSync(path.join(TEX, `${key}-height.svg`), f('height'));
+};
+for (const s of CATEGORY_ORDER)
+  blockTex(`hub-${s}`, (mode) =>
+    categoryBlock(s, { cols: 8, rows: 4, margin: 1, mode, ppt: 400 }),
+  );
+blockTex('home-green', (mode) =>
+  greenBlock({ cols: 8, rows: 8, margin: 1, mode, ppt: 400 }),
+);
+console.log(`同色系的牆貼圖 ${(CATEGORY_ORDER.length + 1) * 3} 張`);
