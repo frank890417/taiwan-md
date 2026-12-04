@@ -156,24 +156,30 @@ async function buildCards(grab) {
   const v = TILE.version;
   const cards = [];
 
-  // 1 封面：上面手冊封面的標誌標準字與那一句，下面花磚牆 9 × 5（含四片島磚）
-  const wall = await wallCrop(5, 2, 9, 5, S * 2);
+  // 1 封面：上面手冊封面的標誌標準字與那一句，下面花磚牆 8 × 4（每片 135 px，含兩片島磚）
+  // 哲宇 20:17「文字跟圖的距離太近排版很擠」：那一句與牆之間留約 80 px
+  const wall = await wallCrop(5, 2, 8, 4, S * 2);
   const wallH = Math.round(S / wall.aspect);
+  const LK_W = 600;
+  const lkPad = Math.round(LK_W * (31 / 660)); // 截圖裡標誌左側的留白，讓標誌對齊頂欄
   cards.push({
     n: 1,
     file: '1-cover.png',
     html: page(
       `<div class="card">
-        <div class="bar"><span>Taiwan.md 識別手冊</span><span>v${v} · ${TILE.date}</span></div>
-        <img class="lk" src="${url(grab.lockup.file)}">
-        <p class="title">台灣本島嵌在一片花磚中央，四角各是四分之一朵花；磚一片片拼起來，花才開成整朵。</p>
+        <div class="top">
+          <div class="bar"><span>Taiwan.md 識別手冊</span><span>v${v} · ${TILE.date}</span></div>
+          <img class="lk" src="${url(grab.lockup.file)}">
+          <p class="title">台灣本島嵌在一片花磚中央，四角各是四分之一朵花；磚一片片拼起來，花才開成整朵。</p>
+        </div>
         <img class="wall" src="${url(wall.file)}">
       </div>`,
-      `.bar{position:absolute;left:60px;right:60px;top:40px;display:flex;justify-content:space-between;
-         font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:28px;color:#5d6c71}
-       .lk{position:absolute;left:29px;top:112px;width:660px}
-       .title{position:absolute;left:60px;right:60px;top:${112 + Math.round(660 / grab.lockup.aspect) + 26}px;
-         font-size:40px;font-weight:500;line-height:1.5;color:#435258}
+      `.top{position:absolute;left:0;top:0;width:${S}px;height:${S - wallH}px;padding:40px 60px 0;
+         display:flex;flex-direction:column}
+       .bar{display:flex;justify-content:space-between;
+         font-family:'IBM Plex Mono','Noto Sans TC',monospace;font-size:28px;line-height:1.3;color:#5d6c71}
+       .lk{width:${LK_W}px;margin:34px 0 0 -${lkPad}px;display:block}
+       .title{margin-top:28px;font-size:40px;font-weight:500;line-height:1.5;color:#435258}
        .wall{position:absolute;left:0;bottom:0;width:${S}px;height:${wallH}px;display:block}`,
     ),
   });
