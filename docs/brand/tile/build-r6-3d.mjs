@@ -223,7 +223,7 @@ ${DEFS_PAGE}
 </section>
 
 <section>
-  <header><span class="k">三</span><h2>收一版（12/04）</h2><p class="one">你在 12/04 說「收一版比」。這一版只做減法：拿掉兩層，其他都沒動，包括釉底和中心花的輪法、十片標誌磚、燈、鏡頭。上面是 12/03 那面，下面是這一版。</p></header>
+  <header><span class="k">三</span><h2>收一版（12/04）</h2><p class="one">你在 12/04 說「收一版比」。這一版只做減法：拿掉兩層，其他都沒動，包括釉底和中心花的輪法、十片標誌磚、燈、鏡頭。上面是 12/03 那面，下面是這一版。</p><p class="one"><b>定了（12/04 11:44）</b>：你說「白色的部分不要去掉 我不要收一版的」。牆維持上一版的密度，這一段留著當紀錄，三個開關留在產生器裡，預設值就是上一版。</p></header>
   <div class="stack" id="calm-full">
     ${copyFig('wall', 'wall-prev', [`上一版（12/03）：中心花 ${ST.bodies - ST.logos}、邊花 ${ST.edges}、交會點的花 ${ST.junctions}（另有標誌磚 ${ST.logos} 片）`])}
     ${canvasFig('wallCalm', [`這一版（12/04）：中心花 ${STC.bodies - STC.logos}、邊花 ${STC.edges}、交會點的花 ${STC.junctions}（另有標誌磚 ${STC.logos} 片）`])}
