@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T10:44:31+08:00",
-    "zhCommitHead": "e73cbf31cb",
+    "lastUpdated": "2026-12-04T11:18:31+08:00",
+    "zhCommitHead": "2a29878fe8",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1200,
-        "fresh": 1192,
-        "stale": 4,
+        "fresh": 1193,
+        "stale": 3,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1192,
-        "stale": 7,
+        "fresh": 1193,
+        "stale": 6,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -6180,8 +6180,8 @@
           "sourceContentHash": "sha256:fcba920b4b1dd60a",
           "sourceBodyHash": "sha256:196678b77f10940a",
           "translatedAt": "2026-12-03T20:05:24+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "2a29878f",
+          "translationLastModified": "2026-12-04T10:44:32+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 19720,
@@ -41618,18 +41618,18 @@
         "ja": {
           "path": "ja/Art/golden-horse-awards.md",
           "translatedFrom": "Art/金馬獎.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:593fb85bc3a75b2b",
-          "sourceBodyHash": "sha256:0807c780995523b4",
-          "translatedAt": "2026-11-03T16:23:07.719277+00:00",
+          "sourceCommitSha": "bddc2c98a0",
+          "sourceContentHash": "sha256:c319037b014f6d92",
+          "sourceBodyHash": "sha256:e70331ca189709d8",
+          "translatedAt": "2026-12-04T03:02:31.378610+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
-          "footnoteDefs": 92,
-          "bytes": 91441,
+          "footnoteDefs": 100,
+          "bytes": 95757,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (100→92)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/golden-horse-awards.md",
@@ -53500,8 +53500,8 @@
           "sourceContentHash": "sha256:cfb51b6fe4e19819",
           "sourceBodyHash": "sha256:2b13237e3bf933e6",
           "translatedAt": "2026-12-04T09:42:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2a29878f",
+          "translationLastModified": "2026-12-04T10:44:32+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 17629,
@@ -160053,20 +160053,18 @@
         "ar": {
           "path": "ar/People/chien-ming-wang-mlb-sinker-ace.md",
           "translatedFrom": "People/王建民.md",
-          "sourceCommitSha": "0f8fae0ae",
-          "sourceContentHash": "sha256:88ba1e028cceec90",
-          "sourceBodyHash": "sha256:d72e85599f59782f",
-          "translatedAt": "2026-08-02T13:22:35+08:00",
+          "sourceCommitSha": "a68b05946f",
+          "sourceContentHash": "sha256:6e820d74f0971c6c",
+          "sourceBodyHash": "sha256:a28d05a823931c55",
+          "translatedAt": "2026-12-04T02:45:18.585952+00:00",
           "translationLastCommit": "1ad04ee2",
           "translationLastModified": "2026-08-02T22:13:44+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 27276,
+          "bytes": 27706,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/chien-ming-wang-mlb-sinker-ace.md",
