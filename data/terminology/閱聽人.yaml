@@ -11,11 +11,11 @@ etymology:
 usage:
   taiwan_formal: true
   taiwan_casual: true
-  note: 「受眾」不是台灣不說的詞：台灣講行銷對象常說「目標受眾」；「閱聽人」比較限定在媒體的讀者、聽眾、觀眾。
+  note: 「受眾」不是台灣不說的詞，例如行銷說的「目標受眾」；「閱聽人」比較限定在媒體的讀者、聽眾、觀眾。
 status: stable
 notes: |
   誠信標註（2026-12-04 更正）：本條 2026-03-30 從 ThunderKO C2T／《大陸用語檢索手冊》（1997）匯入，原本標成 1949 分流，台灣欄同時寫了「目標受眾」，頁面卻說「受眾」是中國大陸的常見說法，自相矛盾。
-  2026-12-04 一位讀者在 Threads 說，有人說「受眾」是支語，她查到這頁，發現本站把「閱聽人」當成台灣的同義詞，但她覺得兩個詞意思不一樣，也擔心大家拿這個網站判定支語。查證後改成「同詞不同語感」，拿掉 1949 的說法，台灣欄補上「受眾」，「目標受眾」移到用法說明。
+  2026-12-04 讀者指正：「受眾」與「閱聽人」意思不同，台灣本來就說「受眾」。查證後改成「同詞不同語感」，拿掉 1949 的說法，台灣欄補上「受眾」，「目標受眾」移到用法說明。
   兩岸傳播學界各自偏好哪個詞、台灣日常兩個詞的分工，還沒有系統查證，見下方欠條。
 pending_verification:
   question: 「受眾」與「閱聽人」在台灣的用法分工是什麼？中國傳播學界是不是以「受眾」為正式術語？
@@ -27,6 +27,5 @@ sources:
   - https://dict.revised.moe.edu.tw/search.jsp?md=1&word=受眾
   - https://dict.concised.moe.edu.tw/search.jsp?md=1&word=受眾
   - https://mcr.nccu.edu.tw/web/backissues/backissues_in.jsp?pp_no=1648
-  - https://www.threads.com/@miffy0124_/post/Dgg2jhvkRtt
 added: 2026-03-30
 updated: '2026-12-04'
