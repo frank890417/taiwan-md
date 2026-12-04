@@ -85,3 +85,55 @@ def test_conflict_touching_anything_else_is_left_for_a_human(tmp_path, monkeypat
     assert MODULE.resolve_derived_conflicts() is False
     assert (tmp_path / ".git/MERGE_HEAD").exists()          # 沒動它，交給呼叫端 abort
     assert "<<<<<<<" in (tmp_path / "essay.md").read_text()
+
+
+# ── 2026-12-05：投稿者與 dispatcher 各新增同一份譯文（35 篇卡本機 17 小時）──────
+TRANS = "knowledge/de/Lifestyle/formosa-fun-coast.md"
+
+
+def _repo_with_translation_conflict(tmp_path, monkeypatch, both_modify=False):
+    import subprocess
+
+    def g(*a):
+        subprocess.run(["git", *a], cwd=tmp_path, check=True, capture_output=True)
+
+    g("init", "-q", "-b", "main")
+    g("config", "user.email", "t@example.invalid")
+    g("config", "user.name", "t")
+    (tmp_path / "knowledge/de/Lifestyle").mkdir(parents=True)
+    (tmp_path / "base.md").write_text("base\n")
+    if both_modify:
+        (tmp_path / TRANS).write_text("base translation\n")
+    g("add", "-A"); g("commit", "-qm", "base")
+    g("checkout", "-qb", "theirs")
+    (tmp_path / TRANS).write_text("contributor translation\n")
+    g("add", "-A"); g("commit", "-qm", "contributor PR")
+    g("checkout", "-q", "main")
+    (tmp_path / TRANS).parent.mkdir(parents=True, exist_ok=True)   # 空目錄切分支時會消失
+    (tmp_path / TRANS).write_text("dispatcher translation\n")
+    g("add", "-A"); g("commit", "-qm", "dispatcher")
+    subprocess.run(["git", "merge", "--no-edit", "theirs"], cwd=tmp_path, capture_output=True)
+    monkeypatch.setattr(MODULE, "REPO", tmp_path)
+    monkeypatch.setattr(MODULE, "log", lambda m: None)
+
+
+def test_translation_add_add_keeps_the_origin_side(tmp_path, monkeypatch):
+    _repo_with_translation_conflict(tmp_path, monkeypatch)
+    assert (tmp_path / ".git/MERGE_HEAD").exists()          # 正控制：真的停在衝突
+    assert MODULE.is_translation_add_add(TRANS) is True
+    assert MODULE.resolve_derived_conflicts() is True
+    assert not (tmp_path / ".git/MERGE_HEAD").exists()
+    assert (tmp_path / TRANS).read_text() == "contributor translation\n"
+
+
+def test_translation_modify_modify_is_left_for_a_human(tmp_path, monkeypatch):
+    _repo_with_translation_conflict(tmp_path, monkeypatch, both_modify=True)
+    assert (tmp_path / ".git/MERGE_HEAD").exists()
+    assert MODULE.is_translation_add_add(TRANS) is False    # 有共同祖先，不是 add/add
+    assert MODULE.resolve_derived_conflicts() is False
+    assert "<<<<<<<" in (tmp_path / TRANS).read_text()
+
+
+def test_non_translation_paths_are_never_add_add_candidates():
+    assert MODULE.is_translation_add_add("knowledge/People/someone.md") is False
+    assert MODULE.is_translation_add_add("docs/semiont/MEMORY.md") is False
