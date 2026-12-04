@@ -782,7 +782,13 @@ const WALL_GROUNDS = [
 ]; // 綠和綠、紫和紫在序列上隔三格，對角鄰居（差 1、2）不會撞色
 const mod = (a, n) => ((a % n) + n) % n;
 const isLogo = (i, j) => mod(i, 4) === 2 && mod(j, 4) === 2;
-function wallTile(i, j) {
+// 密度三層，各自一個開關（12/04 他：「收一版比」）。預設值＝12/03 那面，所以第二節的牆不會變。
+//   edges：邊花（兩片磚邊的中點那朵小花）有／沒有
+//   junctions：交會點的花 'all' 每個交會點都有；'sparse' 只留 (i+j) 偶數的交會點（每片磚剩對角兩個角），
+//     標誌磚四角的玫瑰永遠留著。四片拼成一整朵這件事只變疏、不歸零
+//   creamBody：釉白磚的中心花 有／沒有（沒有＝留白的釉面）
+const LAYERS = { edges: true, junctions: 'all', creamBody: true };
+function wallTile(i, j, L = LAYERS) {
   if (isLogo(i, j)) {
     const k = (i - 2) / 4 + ((j - 2) / 4) * 5;
     const pal = WALL_GROUNDS[mod((i + 3 * j) / 2, 7)];
@@ -798,8 +804,40 @@ function wallTile(i, j) {
     };
   }
   const g = mod(i + j, 2) ? 'cream' : WALL_GROUNDS[mod((i + 3 * j) / 2, 7)];
+  if (g === 'cream' && !L.creamBody)
+    return {
+      key: 'cream|plain',
+      cell: { ground: WALLG.cream.ground, body: '' },
+    };
   const b = BODY_KEYS[mod(i + 2 * j, 8)]; // 第一版用 (3i+j)，跟釉底的規則綁在一起，160 片只有 35 種；換成 (i+2j) 有 69 種
   return { key: `${g}|${b}`, cell: bodyCell(g, b) };
+}
+// 交會點 (i,j) 與邊上的花：只看整面牆的座標
+function junctionAt(i, j, cols, rows, L = LAYERS) {
+  const logoAt = (a, b) =>
+    a >= 0 && b >= 0 && a < cols && b < rows && isLogo(a, b);
+  if (
+    logoAt(i - 1, j - 1) ||
+    logoAt(i, j - 1) ||
+    logoAt(i - 1, j) ||
+    logoAt(i, j)
+  )
+    return CORNERS.rose.draw(JC.rose);
+  if (L.junctions === 'sparse' && mod(i + j, 2)) return '';
+  const k = (i + j) % 2 ? 'fan' : 'daisy';
+  return CORNERS[k].draw(JC[k]);
+}
+function edgeAt(i, j, dir, cols, rows, L = LAYERS) {
+  if (!L.edges) return '';
+  const logoAt = (a, b) =>
+    a >= 0 && b >= 0 && a < cols && b < rows && isLogo(a, b);
+  if (dir === 'h')
+    return j > 0 && j < rows && !logoAt(i, j - 1) && !logoAt(i, j)
+      ? budEdge(edgeC)
+      : '';
+  return i > 0 && i < cols && !logoAt(i - 1, j) && !logoAt(i, j)
+    ? budEdge(edgeC)
+    : '';
 }
 function bigWall({
   cols = 20,
@@ -811,42 +849,18 @@ function bigWall({
   mode = 'page',
   ppt,
   attrs = '',
+  layers = {},
 } = {}) {
+  const L = { ...LAYERS, ...layers };
   const cells = Array.from({ length: h }, (_, j) =>
-    Array.from({ length: w }, (_, i) => wallTile(i + i0, j + j0).cell),
+    Array.from({ length: w }, (_, i) => wallTile(i + i0, j + j0, L).cell),
   );
-  const logoAt = (i, j) =>
-    i >= 0 && j >= 0 && i < cols && j < rows && isLogo(i, j);
-  const junction = (li, lj) => {
-    const i = li + i0,
-      j = lj + j0;
-    if (
-      logoAt(i - 1, j - 1) ||
-      logoAt(i, j - 1) ||
-      logoAt(i - 1, j) ||
-      logoAt(i, j)
-    )
-      return CORNERS.rose.draw(JC.rose);
-    const k = (i + j) % 2 ? 'fan' : 'daisy';
-    return CORNERS[k].draw(JC[k]);
-  };
-  const edge = (li, lj, dir) => {
-    const i = li + i0,
-      j = lj + j0;
-    if (dir === 'h')
-      return j > 0 && j < rows && !logoAt(i, j - 1) && !logoAt(i, j)
-        ? budEdge(edgeC)
-        : '';
-    return i > 0 && i < cols && !logoAt(i - 1, j) && !logoAt(i, j)
-      ? budEdge(edgeC)
-      : '';
-  };
   return wallSvg({
     cols: w,
     rows: h,
     cells,
-    junction,
-    edge,
+    junction: (li, lj) => junctionAt(li + i0, lj + j0, cols, rows, L),
+    edge: (li, lj, dir) => edgeAt(li + i0, lj + j0, dir, cols, rows, L),
     mode,
     ppt,
     attrs,
@@ -854,18 +868,39 @@ function bigWall({
     grout: mode === 'page' ? '#ebe4d3' : null,
   });
 }
-function wallStats(cols = 20, rows = 8) {
+// 幾種磚、幾朵花：照規則數，不靠量圖
+function wallStats(cols = 20, rows = 8, layers = {}) {
+  const L = { ...LAYERS, ...layers };
   const keys = [];
   for (let j = 0; j < rows; j++)
-    for (let i = 0; i < cols; i++) keys.push(wallTile(i, j).key);
+    for (let i = 0; i < cols; i++) keys.push(wallTile(i, j, L).key);
   const kinds = [...new Set(keys)];
   const n = (f) => kinds.filter(f).length;
+  let junctions = 0,
+    roses = 0,
+    edges = 0;
+  for (let j = 0; j <= rows; j++)
+    for (let i = 0; i <= cols; i++) {
+      const m = junctionAt(i, j, cols, rows, L);
+      if (m) junctions++;
+      if (m === CORNERS.rose.draw(JC.rose)) roses++;
+    }
+  for (let j = 0; j <= rows; j++)
+    for (let i = 0; i < cols; i++)
+      if (edgeAt(i, j, 'h', cols, rows, L)) edges++;
+  for (let j = 0; j < rows; j++)
+    for (let i = 0; i <= cols; i++)
+      if (edgeAt(i, j, 'v', cols, rows, L)) edges++;
   return {
     tiles: keys.length,
     kinds: kinds.length,
     logos: n((k) => k.startsWith('logo')),
     cream: n((k) => k.startsWith('cream|')),
     colored: n((k) => !k.startsWith('logo') && !k.startsWith('cream|')),
+    bodies: keys.filter((k) => k !== 'cream|plain').length,
+    junctions,
+    roses,
+    edges,
   };
 }
 

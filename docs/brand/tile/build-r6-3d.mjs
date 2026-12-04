@@ -124,12 +124,39 @@ const SCENES = [
     },
   },
 ];
+// 12/04 他：「收一版比」。只做減法：拿掉邊花、釉白磚的中心花留白；交會點的花、彩色磚、標誌磚、燈、鏡頭都不動。
+// 接在清單最後面：貼圖的 class 編號是流水號，加在後面前面四個場景的貼圖才一個字都不變
+const CALM = { edges: false, creamBody: false };
+const WALL_SC = SCENES.find((s) => s.key === 'wall'),
+  CLOSE_SC = SCENES.find((s) => s.key === 'close');
+SCENES.push(
+  {
+    ...WALL_SC,
+    key: 'wallCalm',
+    tex: {
+      color: bigWall({ mode: 'color', ppt: 320, layers: CALM }),
+      height: bigWall({ mode: 'height', ppt: 320, layers: CALM }),
+    },
+  },
+  {
+    ...CLOSE_SC,
+    key: 'closeCalm',
+    tex: {
+      color: bigWall({ ...CLOSE, mode: 'color', ppt: 640, layers: CALM }),
+      height: bigWall({ ...CLOSE, mode: 'height', ppt: 640, layers: CALM }),
+    },
+  },
+);
 fs.mkdirSync(path.join(HERE, 'r6/tex'), { recursive: true });
 for (const s of SCENES)
   for (const m of ['color', 'height'])
     fs.writeFileSync(path.join(HERE, `r6/tex/${s.key}-${m}.svg`), s.tex[m]);
 const SC = SCENES.map(({ tex, ...s }) => s);
 const ST = wallStats();
+const STC = wallStats(20, 8, CALM);
+// 上一版的對照：畫完之後直接從那張 canvas 複製過來，不重渲
+const copyFig = (src, id, caps) =>
+  `<figure><div class="stage"><canvas id="c-${id}" data-copy="c-${src}" width="${SC.find((s) => s.key === src).w}" height="${SC.find((s) => s.key === src).h}"></canvas></div><div class="caps">${caps.map((c) => `<figcaption>${c}</figcaption>`).join('')}</div></figure>`;
 
 const canvasFig = (key, caps, dark) =>
   `<figure><div class="stage${dark ? ' dark' : ''}"><canvas id="c-${key}" width="${SC.find((s) => s.key === key).w}" height="${SC.find((s) => s.key === key).h}"></canvas></div><div class="caps" style="grid-template-columns:repeat(${caps.length},1fr)">${caps.map((c) => `<figcaption>${c}</figcaption>`).join('')}</div></figure>`;
@@ -152,7 +179,7 @@ section{margin-top:64px}section>header{display:grid;grid-template-columns:auto 1
 figure{margin:0}figcaption{font:400 12px/1.5 "IBM Plex Mono",monospace;margin-top:8px;color:#435258}
 .stage{background:${STAGE.light};border-radius:4px;overflow:hidden}.stage.dark{background:${STAGE.dark}}.stage canvas{display:block;width:100%;height:auto}
 .caps{display:grid}
-.wallrow{margin-top:30px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px;align-items:start}
+.wallrow{margin-top:30px}.stack{display:grid;gap:18px;margin-top:30px}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px;align-items:start}
 .flatwall{background:#fff;border:1px solid #dce3e1;border-radius:4px;padding:16px}.flatwall svg{display:block;width:100%;height:auto}
 .rules{margin-top:28px;background:#f3f6f5;padding:16px 20px;border-radius:4px;max-width:60em}.rules ol{margin:6px 0 0;padding-left:1.4em}.rules p{margin:10px 0 0}
 footer{margin-top:56px;border-top:1px solid #dce3e1;padding-top:14px;color:#435258;font-size:13.5px;max-width:60em}footer li{margin:4px 0}
@@ -160,7 +187,7 @@ footer{margin-top:56px;border-top:1px solid #dce3e1;padding-top:14px;color:#4352
 </style></head><body>
 ${DEFS_PAGE}
 <main>
-<p class="meta">Taiwan.md 識別 · 花磚方向 · R6 three.js 渲染 · 2026-12-03</p>
+<p class="meta">Taiwan.md 識別 · 花磚方向 · R6 three.js 渲染 · 2026-12-03（第三段 12-04 加）</p>
 <h1>當成真的磁磚來渲染：兩套預設、20×8 花磚牆</h1>
 <p class="lede">你在 12/03 17:59 說的：</p>
 <blockquote>方向對，繼續渲深色跟花磚牆(20*8)</blockquote>
@@ -193,6 +220,25 @@ ${DEFS_PAGE}
   </ol>
   <p>規則只看磚在第幾欄、第幾列，所以牆可以一直往外加，從哪裡切一塊出來都跟整面對得上（左邊近看那張就是切出來重畫的）。</p>
   <p>「每片都不一樣」這一版還做不到：中心花 8 種、彩色釉底 7 種，160 片一定會重複。要每片都不同，文法得再加會連續變的東西（花色的排列、冰裂的種子之類），這一版沒有動文法。</p></div>
+</section>
+
+<section>
+  <header><span class="k">三</span><h2>收一版（12/04）</h2><p class="one">你在 12/04 說「收一版比」。這一版只做減法：拿掉兩層，其他都沒動，包括釉底和中心花的輪法、十片標誌磚、燈、鏡頭。上面是 12/03 那面，下面是這一版。</p></header>
+  <div class="stack" id="calm-full">
+    ${copyFig('wall', 'wall-prev', [`上一版（12/03）：中心花 ${ST.bodies}、邊花 ${ST.edges}、交會點的花 ${ST.junctions}`])}
+    ${canvasFig('wallCalm', [`這一版（12/04）：中心花 ${STC.bodies}、邊花 ${STC.edges}、交會點的花 ${STC.junctions}`])}
+  </div>
+  <div class="two" id="calm-close">
+    ${copyFig('close', 'close-prev', ['上一版，近看'])}
+    ${canvasFig('closeCalm', ['這一版，近看（同一塊、同一個鏡頭）'])}
+  </div>
+  <div class="rules"><b>拿掉的</b><ol>
+    <li>邊花：磚邊中點的小花 ${ST.edges} 朵，全部拿掉。</li>
+    <li>釉白磚的中心花：${ST.bodies - STC.bodies} 朵拿掉。釉白磚變成留白的釉面，只剩四個角拼出來的花。</li>
+  </ol>
+  <p><b>留著的</b>：交會點的花 ${STC.junctions} 朵（四片拼成一整朵，其中 ${STC.roses} 朵是標誌磚四角的玫瑰）、彩色磚的中心花、十片標誌磚。</p>
+  <p><b>代價</b>：${ST.bodies - STC.bodies} 片釉白磚現在都一樣，160 片從 ${ST.kinds} 種變成 ${STC.kinds} 種。牆越乾淨，離「每片都不一樣」越遠，這兩件事互相拉扯。</p>
+  <p>另外試了兩種沒選：只拿掉邊花，看起來跟上一版幾乎一樣；交會點的花再減半，每片磚只剩對角兩個角有花，不像實物花磚四個角對稱。三層各有開關，哪一層要回來可以單獨開。</p></div>
 </section>
 
 <footer><ul>
@@ -314,6 +360,7 @@ async function renderScene(sc) {
 }
 try {
   for (const sc of SCENES) { await renderScene(sc); await new Promise((r) => requestAnimationFrame(r)); }
+  for (const d of document.querySelectorAll('canvas[data-copy]')) d.getContext('2d').drawImage(document.getElementById(d.dataset.copy), 0, 0);
 } catch (e) { console.error(e); window.__err = String(e); }
 window.__ready = true;
 </script></body></html>`;

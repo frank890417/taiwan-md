@@ -138,6 +138,11 @@
       .wallrow {
         margin-top: 30px;
       }
+      .stack {
+        display: grid;
+        gap: 18px;
+        margin-top: 30px;
+      }
       .two {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -278,7 +283,8 @@
     </svg>
     <main>
       <p class="meta">
-        Taiwan.md 識別 · 花磚方向 · R6 three.js 渲染 · 2026-12-03
+        Taiwan.md 識別 · 花磚方向 · R6 three.js 渲染 · 2026-12-03（第三段 12-04
+        加）
       </p>
       <h1>當成真的磁磚來渲染：兩套預設、20×8 花磚牆</h1>
       <p class="lede">你在 12/03 17:59 說的：</p>
@@ -303,36 +309,36 @@
             <svg
               viewBox="0 0 100 100"
               xmlns="http://www.w3.org/2000/svg"
-              class="w18 tile"
+              class="w1c tile"
             >
               <style>
-                .w18 .f {
+                .w1c .f {
                   stroke: none;
                 }
-                .w18 .ln * {
+                .w1c .ln * {
                   fill: none !important;
                   stroke: #f7f1e3;
                   stroke-width: 1.5;
                   stroke-linejoin: round;
                   stroke-linecap: round;
                 }
-                .w18 .ln .vein {
+                .w1c .ln .vein {
                   stroke-width: 0.8;
                 }
-                .w18 .fl .vein,
-                .w18 .fl .arc {
+                .w1c .fl .vein,
+                .w1c .fl .arc {
                   display: none;
                 }
-                .w18 .ln .nl {
+                .w1c .ln .nl {
                   display: none;
                 }
               </style>
               <defs>
-                <clipPath id="w18c">
+                <clipPath id="w1cc">
                   <rect width="100" height="100" rx="3" />
                 </clipPath>
               </defs>
-              <g clip-path="url(#w18c)">
+              <g clip-path="url(#w1cc)">
                 <rect x="0" y="0" width="100" height="100" fill="#005a4b" />
                 <g class="fl" filter="url(#wob)">
                   <g transform="translate(0 0)">
@@ -1238,36 +1244,36 @@
             <svg
               viewBox="0 0 100 100"
               xmlns="http://www.w3.org/2000/svg"
-              class="w19 tile"
+              class="w1d tile"
             >
               <style>
-                .w19 .f {
+                .w1d .f {
                   stroke: none;
                 }
-                .w19 .ln * {
+                .w1d .ln * {
                   fill: none !important;
                   stroke: #004237;
                   stroke-width: 1.5;
                   stroke-linejoin: round;
                   stroke-linecap: round;
                 }
-                .w19 .ln .vein {
+                .w1d .ln .vein {
                   stroke-width: 0.8;
                 }
-                .w19 .fl .vein,
-                .w19 .fl .arc {
+                .w1d .fl .vein,
+                .w1d .fl .arc {
                   display: none;
                 }
-                .w19 .ln .nl {
+                .w1d .ln .nl {
                   display: none;
                 }
               </style>
               <defs>
-                <clipPath id="w19c">
+                <clipPath id="w1dc">
                   <rect width="100" height="100" rx="3" />
                 </clipPath>
               </defs>
-              <g clip-path="url(#w19c)">
+              <g clip-path="url(#w1dc)">
                 <rect x="0" y="0" width="100" height="100" fill="#f7f1e3" />
                 <g class="fl" filter="url(#wob)">
                   <g transform="translate(0 0)">
@@ -2208,36 +2214,36 @@
               <svg
                 viewBox="0 0 2000 800"
                 xmlns="http://www.w3.org/2000/svg"
-                class="w1a"
+                class="w1e"
               >
                 <style>
-                  .w1a .f {
+                  .w1e .f {
                     stroke: none;
                   }
-                  .w1a .ln * {
+                  .w1e .ln * {
                     fill: none !important;
                     stroke: #f7f1e3;
                     stroke-width: 1.5;
                     stroke-linejoin: round;
                     stroke-linecap: round;
                   }
-                  .w1a .ln .vein {
+                  .w1e .ln .vein {
                     stroke-width: 0.8;
                   }
-                  .w1a .fl .vein,
-                  .w1a .fl .arc {
+                  .w1e .fl .vein,
+                  .w1e .fl .arc {
                     display: none;
                   }
-                  .w1a .ln .nl {
+                  .w1e .ln .nl {
                     display: none;
                   }
                 </style>
                 <defs>
-                  <clipPath id="w1ac">
+                  <clipPath id="w1ec">
                     <rect width="2000" height="800" rx="4" />
                   </clipPath>
                 </defs>
-                <g clip-path="url(#w1ac)">
+                <g clip-path="url(#w1ec)">
                   <rect x="0" y="0" width="100" height="100" fill="#005a4b" />
                   <rect x="100" y="0" width="100" height="100" fill="#f7f1e3" />
                   <rect x="200" y="0" width="100" height="100" fill="#850045" />
@@ -65315,6 +65321,87 @@
         </div>
       </section>
 
+      <section>
+        <header>
+          <span class="k">三</span>
+          <h2>收一版（12/04）</h2>
+          <p class="one">
+            你在 12/04
+            說「收一版比」。這一版只做減法：拿掉兩層，其他都沒動，包括釉底和中心花的輪法、十片標誌磚、燈、鏡頭。上面是
+            12/03 那面，下面是這一版。
+          </p>
+        </header>
+        <div class="stack" id="calm-full">
+          <figure>
+            <div class="stage">
+              <canvas
+                id="c-wall-prev"
+                data-copy="c-wall"
+                width="3000"
+                height="1200"
+              ></canvas>
+            </div>
+            <div class="caps">
+              <figcaption>
+                上一版（12/03）：中心花 160、邊花 252、交會點的花 189
+              </figcaption>
+            </div>
+          </figure>
+          <figure>
+            <div class="stage">
+              <canvas id="c-wallCalm" width="3000" height="1200"></canvas>
+            </div>
+            <div class="caps" style="grid-template-columns: repeat(1, 1fr)">
+              <figcaption>
+                這一版（12/04）：中心花 80、邊花 0、交會點的花 189
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+        <div class="two" id="calm-close">
+          <figure>
+            <div class="stage">
+              <canvas
+                id="c-close-prev"
+                data-copy="c-close"
+                width="2000"
+                height="1000"
+              ></canvas>
+            </div>
+            <div class="caps"><figcaption>上一版，近看</figcaption></div>
+          </figure>
+          <figure>
+            <div class="stage">
+              <canvas id="c-closeCalm" width="2000" height="1000"></canvas>
+            </div>
+            <div class="caps" style="grid-template-columns: repeat(1, 1fr)">
+              <figcaption>這一版，近看（同一塊、同一個鏡頭）</figcaption>
+            </div>
+          </figure>
+        </div>
+        <div class="rules">
+          <b>拿掉的</b>
+          <ol>
+            <li>邊花：磚邊中點的小花 252 朵，全部拿掉。</li>
+            <li>
+              釉白磚的中心花：80
+              朵拿掉。釉白磚變成留白的釉面，只剩四個角拼出來的花。
+            </li>
+          </ol>
+          <p>
+            <b>留著的</b>：交會點的花 189 朵（四片拼成一整朵，其中 40
+            朵是標誌磚四角的玫瑰）、彩色磚的中心花、十片標誌磚。
+          </p>
+          <p>
+            <b>代價</b>：80 片釉白磚現在都一樣，160 片從 69 種變成 62
+            種。牆越乾淨，離「每片都不一樣」越遠，這兩件事互相拉扯。
+          </p>
+          <p>
+            另外試了兩種沒選：只拿掉邊花，看起來跟上一版幾乎一樣；交會點的花再減半，每片磚只剩對角兩個角有花，不像實物花磚四個角對稱。三層各有開關，哪一層要回來可以單獨開。
+          </p>
+        </div>
+      </section>
+
       <footer>
         <ul>
           <li>
@@ -65416,6 +65503,51 @@
         },
         {
           key: 'close',
+          cols: 9,
+          rows: 5,
+          ppt: 640,
+          seg: 256,
+          gap: 1.6,
+          grout: true,
+          shadow: 350,
+          map: 4096,
+          w: 2000,
+          h: 1000,
+          cams: [
+            {
+              fov: 30,
+              pos: [-105, 225, 320],
+              look: [50, -10, 45],
+              vp: [0, 0, 2000, 1000],
+            },
+          ],
+        },
+        {
+          key: 'wallCalm',
+          cols: 20,
+          rows: 8,
+          ppt: 320,
+          seg: 1,
+          gap: 1.6,
+          grout: true,
+          shadow: 1150,
+          map: 4096,
+          w: 3000,
+          h: 1200,
+          cams: [
+            {
+              fov: 10,
+              pos: [0, 4920, 0],
+              up: [0, 0, -1],
+              look: [0, 0, 0],
+              near: 4000,
+              far: 6000,
+              vp: [0, 0, 3000, 1200],
+            },
+          ],
+        },
+        {
+          key: 'closeCalm',
           cols: 9,
           rows: 5,
           ppt: 640,
@@ -65696,6 +65828,12 @@
           await renderScene(sc);
           await new Promise((r) => requestAnimationFrame(r));
         }
+        for (const d of document.querySelectorAll('canvas[data-copy]'))
+          d.getContext('2d').drawImage(
+            document.getElementById(d.dataset.copy),
+            0,
+            0,
+          );
       } catch (e) {
         console.error(e);
         window.__err = String(e);
