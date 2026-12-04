@@ -1,15 +1,15 @@
 ---
-title: "The Legend of Mazu and Da Dao Gong: Taiwan's Most Romantic Weather Forecast"
-description: '"Da Dao Gong''s wind, Mazu''s rain" is more than a weather proverb; it hides a tale of love and resentment between deities.'
+title: "The Love Legend of Mazu and Daodegong: Taiwan's Most Romantic Weather Forecast"
+description: 'Every year on the 15th day of the third lunar month, winds inevitably blow for Daodegong''s birthday; on the 23rd day, rain inevitably falls for Mazu''s birthday. Taiwanese people have used the saying "Daodegong''s wind, Mazu''s rain" to record these millennial meteorological patterns. Folk legends suggest this is a tale of love and resentment between two deities: Daodegong''s proposal was rejected, leading him to vent his frustration through torrential rain on Mazu''s birthday; not to be outdone, Mazu blows away his official hat the following year. Behind this thousand-year battle of wind and rain lies the scientific observation of the transition from the northeast monsoon to the southwest monsoon, representing the folk wisdom of ancestors integrating meteorological knowledge into spiritual beliefs.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'Taiwan Culture',
-    'Folk Religion',
+    'Taiwanese Culture',
+    'Folk Beliefs',
     'Mazu',
     'Baosheng Dadi',
-    'Weather Proverbs',
+    'Meteorological Proverbs',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-08-04T17:39:49+08:00'
+translatedAt: '2026-12-04T21:33:09.847588+00:00'
 ---
 
 > **30-Second Overview**: Every year on the 15th day of the third lunar month, the birthday of Baosheng Dadi (保生大帝), winds are certain to blow; on the 23rd day of the same month, Mazu's (媽祖) birthday, rain is certain to fall. Taiwanese people use the proverb "Da Dao Gong's wind, Mazu's rain" to record these meteorological patterns spanning millennia. However, folk legends say this is due to an unfinished love story between these two deities.
