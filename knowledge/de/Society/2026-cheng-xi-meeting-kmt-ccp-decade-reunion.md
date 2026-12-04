@@ -1,5 +1,5 @@
 ---
-title: 'Zheng-Xi Treffen 2026: Zehn Jahre seit dem Wiedersehen von Führungspersönlichkeiten der Volksrepublik und Taiwan in zehn Minuten'
+title: 'Zheng-Xi Treffen 2026: Zehn Minuten Wiedersehen der Spitzen von KMT und KPCh nach zehn Jahren'
 description: 'Am 10. April 2026 traf Zheng Liwen in Peking Xi Jinping; sie war die erste führende Politikerin einer Hauptpartei Taiwans, die den Generalsekretär der KPChF getroffen hatte. Das Treffen dauerte zehn Minuten, während im Taiwanstraßengebiet etwa 100 Marineschiffe der Volksbefreiungsarmee operierten. Was ist dieser „Friedensbesuch“?'
 date: 2026-04-11
 category: 'Society'
@@ -34,7 +34,7 @@ sourceBodyHash: 'sha256:3d0acbeaa8a56355'
 translatedAt: '2026-09-23T08:41:09+08:00'
 ---
 
-# Zheng-Xi Treffen 2026: Zehn Jahre seit dem Wiedersehen von Führungspersönlichkeiten der Volksrepublik und Taiwan in zehn Minuten
+# Zheng-Xi Treffen 2026: Zehn Minuten Wiedersehen der Spitzen von KMT und KPCh nach zehn Jahren
 
 ## Die zehn Minuten im福建廳 (Fujian Hall)
 

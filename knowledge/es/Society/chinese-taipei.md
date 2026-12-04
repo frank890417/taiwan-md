@@ -208,7 +208,7 @@ Y ese boleto de entrada sigue permitiendo solo que Taiwán suba a la pista, sin 
 ## Lecturas adicionales
 
 - [El problema de la denominación de Taiwán en los estándares internacionales](/es/society/taiwans-labeling-in-international-standards) — Desde ISO 3166 hasta el software de código abierto, cómo se escribe y disputa el nombre «Taiwán» en la infraestructura digital global, mismo origen que la nomenclatura olímpica pero diferente campo de batalla
-- [El espectro independentista-reunificacionista de Taiwán](/es/society/taiwan-unification-independence-spectrum) — Por qué los taiwaneses tienen sentimientos tan divergentes hacia los dos nombres «China» y «Taiwán», análisis completo del espectro de identidad detrás de esto
+- [El espectro independentista-unificacionista de Taiwán](/es/society/taiwan-unification-independence-spectrum) — Por qué los taiwaneses tienen sentimientos tan divergentes hacia los dos nombres «China» y «Taiwán», análisis completo del espectro de identidad detrás de esto
 - [Aliados diplomáticos de Taiwán y diplomacia internacional](/es/society/taiwan-diplomatic-allies-and-international-relations) — Más allá de la extensión del «modelo olímpico», el mismo dilema del nombre que enfrenta Taiwán en el ámbito diplomático formal
 - [Chi Cheng](/es/people/chi-cheng-flying-antelope) — La trayectoria completa de la «Gacela Voladora» desde la medalla de bronce en México 1968, arquitecta del sistema de 1981, hasta iniciadora de la rectificación de nombre de 2018
 - [Yang Chuan-kwang](/es/people/yang-chuan-kwang-asian-iron-man) — El hombre de hierro asiático que ganó la primera medalla olímpica de Taiwán bajo el nombre de «Formosa» en Roma 1960
