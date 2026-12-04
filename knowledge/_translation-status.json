@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T05:22:00+08:00",
-    "zhCommitHead": "37c92d9ac7",
+    "lastUpdated": "2026-12-05T05:22:07+08:00",
+    "zhCommitHead": "b0b85b97e7",
     "totalZh": 1201,
     "activeLanguages": [
       "en",
@@ -28,9 +28,9 @@
       },
       "ja": {
         "total_zh": 1201,
-        "fresh": 1141,
+        "fresh": 1142,
         "stale": 7,
-        "metadata_stale": 53,
+        "metadata_stale": 52,
         "missing": 0,
         "orphan": 0
       },
@@ -27238,20 +27238,18 @@
         "ja": {
           "path": "ja/Technology/artificial-intelligence-industry.md",
           "translatedFrom": "Technology/AI人工智慧產業.md",
-          "sourceCommitSha": "69b3afd91",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:bc36a1af91d28cb5",
           "sourceBodyHash": "sha256:9d1ac9fec38fa5d4",
-          "translatedAt": "2026-08-04T14:12:35+08:00",
+          "translatedAt": "2026-12-04T21:21:44.054030+00:00",
           "translationLastCommit": "004b98ac",
           "translationLastModified": "2026-10-10T23:46:16+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 12112,
+          "bytes": 12865,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-industry.md",

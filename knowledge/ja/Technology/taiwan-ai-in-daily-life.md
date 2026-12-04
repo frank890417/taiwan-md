@@ -1,23 +1,23 @@
 ---
-title: '台湾のAI日常――人工知能が街角に浸透するまで'
-description: '台湾人は毎日十数回AIとやり取りしているが、大半の人は自分がAIと話していることに気づいていない'
+title: '台湾のAIライフスタイル —— 人工知能が街の至る所に浸透する時'
+description: '地域のクリニックでは、医師がかつて20分かかっていた糖尿病のリスク評価をわずか25秒で完了させます。コンビニの店長は、以前は15分かかっていた惣菜の発注を3分で済ませています。LINEでカスタマーサポートに回答しているのは、多くの場合人間ではありません。台湾の人々は毎日十数回AIとやり取りしていますが、そのことに気づいている人はほとんどいません。約2万軒の一次診療クリニックに導入されたAI-on-DMや、月間アクティブユーザー数2,200万人を誇るLINE、ドローンによる農薬散布や因材網（Yincai Network）に至るまで、AIは既存の生活インフラに沿ってボトムアップで成長し、「AIの島」を形成しています。'
 date: 2026-03-29
+category: 'Technology'
 tags:
   ['AI', '人工知能', 'LINE', 'スマート医療', 'スマート農業', '日常テクノロジー']
 subcategory: '社群與數位文化'
 author: 'p3nchan'
-readingTime: 8
-category: 'Technology'
-lastVerified: 2026-03-29
 featured: false
+lastVerified: 2026-03-29
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-05-01T18:02:56+08:00'
+translatedAt: '2026-12-04T20:49:24.314419+00:00'
 ---
 
 > 家の近所の内科クリニックでは、医師がわずか25秒で、以前は20分かかっていた糖尿病リスク評価を完了します。ファミリーマートの店員は3分で、以前15分かかっていたチルド食品の発注を終えます。LINEで問い合わせたカスタマーサービスに返答するのは、もう人間ではありません。台湾人は毎日十数回AIとやり取りしていますが、そのことに気づいている人はほとんどいません。
