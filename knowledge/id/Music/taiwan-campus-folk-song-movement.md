@@ -1,17 +1,17 @@
 ---
 title: 'Gerakan Lagu Rakyat Taiwan'
-description: 'Dari "menyanyikan lagu sendiri" hingga mengubah seluruh lanskap musik Mandarin — revolusi budaya para pemuda pada era 1970-an'
+description: 'Pada 3 Desember 1976 di Konser Tamkang, Li Shuangze memecahkan botol Coca-Cola, bertanya "Mengapa kita harus menyanyikan lagu orang barat?", memulai gerakan musik sepuluh tahun. Dari "Empat Puisi Kerinduan" karya Yang Xian, lagu-lagu tradisional suku asli oleh Hu Defu, hingga Penghargaan Jin Yun dan kompetisi aliran lagu rakyat yang melahirkan generasi seperti Qi Yu, Cai Qin, Ye Jiuxiu, Li Jianfu, "Keturunan Naga" dan "Pohon Zaitun" menyebar ke seluruh dunia berbahasa Mandarin. Setelah gerakan berakhir, semangat "menyanyikan lagu kita sendiri" dilanjutkan oleh Luo Dayou, Chen Qizhen, Zhang Xuan.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
     'Gerakan Lagu Rakyat',
     'Lagu Rakyat Kampus',
-    'Hadiah Jin Yun',
-    'Lee Shuang-tze',
+    'Penghargaan Jin Yun',
+    'Li Shuangze',
     'Yang Xian',
-    'Hu De-fu',
-    'Menyanyikan Lagu Sendiri',
+    'Hu Defu',
+    'Menyanyikan Lagu Kita Sendiri',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:50:05.336372+00:00'
+translatedAt: '2026-12-04T20:50:29.748432+00:00'
 ---
 
 # Gerakan Lagu Rakyat Taiwan
