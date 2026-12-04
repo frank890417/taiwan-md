@@ -171,12 +171,14 @@ const tileLockupSvg = ({
   ink = 'var(--b-ink-1)',
   acc = 'var(--b-brand)',
   sub = 'var(--b-ink-2)',
-  px = 256,
+  // 磚在組合裡常顯示到 200 px 上下，Retina 要 400 px 以上才不糊（12/04 22:4x 哲宇「有一點糊」）。
+  // 預設用 1024 的透明 WebP（約 110 KB，比 256 的 PNG 還小），整頁共用一個檔；要小檔再傳 px（256／128…，用 PNG）。
+  px = 1024,
   guides = false,
 } = {}) => {
   const { X, m, c, top0, tx, top, bottom, width } = tileGeo(zh);
   const img = (k: string, cls = '') =>
-    `<image href="${rs(`mark-${k}-${px}`).src}" x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}"${cls ? ` class="${cls}"` : ''}/>`;
+    `<image href="${rs(px >= 1024 ? `mark-${k}` : `mark-${k}-${px}`).src}" x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}"${cls ? ` class="${cls}"` : ''}/>`;
   // 平塗版：整組小到磚不到 64 px 時（例如頁首）用向量，不用渲染圖
   const flat = (k: string) =>
     (T.vector[k] as string).replace(
@@ -205,9 +207,23 @@ const tileLockupSvg = ({
   return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${f(tx)} 0)">${words}${zhp}</g>${g}</svg>`;
 };
 // 渲染圖：<img> 一律帶寬高，避免載入時版面跳動
-const rimg = (k: string, alt = '', lazy = true, cls = '') => {
+// 有 @2x 的（build-brand-v3.mjs 的 HI 表）自動帶 srcset，Retina 螢幕拿兩倍像素；k2 可指定別張當 2x
+// 標誌的 PNG 沒有 @2x：小的拿兩倍尺寸那張，256 以上拿 1024 的透明 WebP（比 512 PNG 小四倍）
+const twoX = (k: string) => {
+  if (T.renders[`${k}@2x`]) return `${k}@2x`;
+  const m = k.match(/^(mark-(?:light|dark))-(\d+)$/);
+  if (!m) return undefined;
+  const n = +m[2] * 2;
+  return n <= 256 && T.renders[`${m[1]}-${n}`] ? `${m[1]}-${n}` : m[1];
+};
+const srcset2x = (k: string, k2 = twoX(k)) => {
+  const r2 = (k2 ? T.renders[k2] : undefined) as { src: string } | undefined;
+  return r2 ? `${rs(k).src} 1x, ${r2.src} 2x` : undefined;
+};
+const rimg = (k: string, alt = '', lazy = true, cls = '', k2?: string) => {
   const r = rs(k);
-  return `<img src="${r.src}" width="${r.w}" height="${r.h}" alt="${alt}"${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}/>`;
+  const ss = srcset2x(k, k2);
+  return `<img src="${r.src}"${ss ? ` srcset="${ss}"` : ''} width="${r.w}" height="${r.h}" alt="${alt}"${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}/>`;
 };
 // 〈花磚怎麼燒出來〉六個步驟：圖由 build-brand-v3.mjs 的 steps-* 場景燒出，圖說只寫產線真的做的事
 const FIRE_STEPS = [
@@ -455,7 +471,7 @@ const genes = [
 
 // ── 錯誤用法（花磚）────────────────────────────────────────────────
 const markImg = (k = 'mark-light-256', style = '') =>
-  `<img src="${rs(k).src}" width="256" height="256" alt=""${style ? ` style="${style}"` : ''}/>`;
+  `<img src="${rs(k).src}" srcset="${srcset2x(k)}" width="256" height="256" alt=""${style ? ` style="${style}"` : ''}/>`;
 const misuses = [
   {
     html: markImg('mark-light-256', 'filter:hue-rotate(150deg) saturate(1.8)'),
@@ -615,10 +631,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <span>v{T.version} · {T.date}</span>
       </div>
       <div class="b-cover-main">
-        <div
-          class="b-cover-lockup"
-          set:html={tileLockupSvg({ zh: true, px: 512 })}
-        />
+        <div class="b-cover-lockup" set:html={tileLockupSvg({ zh: true })} />
         <h1 class="b-cover-title">
           台灣本島嵌在一片花磚中央，四角各是四分之一朵花；磚一片片拼起來，花才開成整朵。
         </h1>
@@ -670,17 +683,26 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <figure class="b-blk b-panel">
           <div class="b-blk-label" aria-hidden="true"></div>
           <div class="b-blk-body">
-            <img
-              class="b-panel-img"
-              src={rs('panel-800').src}
-              srcset={`${rs('panel-800').src} 800w, ${rs('panel-1600').src} 1600w`}
-              sizes="(max-width: 760px) 100vw, 720px"
-              width="1600"
-              height="1600"
-              alt="《萬花磚》四乘四的十六片花磚，八種釉色，其中一片的磚心是台灣本島"
-              loading="lazy"
-              decoding="async"
-            />
+            {
+              /* 手機照寬度挑 800／1600；桌機 Retina 直接拿 3200 的 @2x（12/04 22:4x 哲宇「有一點糊」） */
+            }
+            <picture>
+              <source
+                media="(max-width: 760px)"
+                srcset={`${rs('panel-800').src} 800w, ${rs('panel-1600').src} 1600w`}
+                sizes="100vw"
+              />
+              <img
+                class="b-panel-img"
+                src={rs('panel-1600').src}
+                srcset={srcset2x('panel-1600')}
+                width="1600"
+                height="1600"
+                alt="《萬花磚》四乘四的十六片花磚，八種釉色，其中一片的磚心是台灣本島"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <figcaption>
               《萬花磚》4 × 4。從《島嶼釉記》{T.wall.cols} × {T.wall.rows}
               的牆上截出一塊，磚與磚交會處的角花拼成整朵。
@@ -757,6 +779,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <figure class="b-ofig">
               <img
                 src={rs('panel-oblique').src}
+                srcset={srcset2x('panel-oblique')}
                 width={rs('panel-oblique').w}
                 height={rs('panel-oblique').h}
                 alt="同一塊 4 × 4 花磚從斜前方看，凸線浮起，釉面反光"
@@ -794,6 +817,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <figure class="b-ofig">
               <img
                 src={rs('junction').src}
+                srcset={srcset2x('junction')}
                 width={rs('junction').w}
                 height={rs('junction').h}
                 alt="四片磚交會處，四個四分之一朵花拼成一朵粉紅色的花"
@@ -825,6 +849,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   <li class="b-step">
                     <img
                       src={rs(s.k).src}
+                      srcset={srcset2x(s.k)}
                       width={rs(s.k).w}
                       height={rs(s.k).h}
                       alt={s.alt}
@@ -857,6 +882,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <figure class="b-ofig">
               <img
                 src={rs('field').src}
+                srcset={srcset2x('field')}
                 width={rs('field').w}
                 height={rs('field').h}
                 alt="《島嶼釉記》牆上的四十八片花磚，八種釉色、各種花樣拼在一起，從斜前方看"
@@ -885,6 +911,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <figure class="b-ofig">
               <img
                 src={rs('flaw').src}
+                srcset={srcset2x('flaw')}
                 width={rs('flaw').w}
                 height={rs('flaw').h}
                 alt="釉面特寫：奶白釉上的開片細紋、一顆褐色鐵點，與沿凸線積深的藍釉"
@@ -1075,6 +1102,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               <span style="width:128px;height:128px">
                 <img
                   src={rs('mark-light-256').src}
+                  srcset={srcset2x('mark-light-256')}
                   width="128"
                   height="128"
                   alt=""
@@ -1195,7 +1223,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
           <div class="b-blk-body b-split">
             <figure
               class="b-fig b-fig-pad"
-              set:html={tileLockupSvg({ zh: true, guides: true, px: 512 })}
+              set:html={tileLockupSvg({ zh: true, guides: true })}
             />
             <dl class="b-spec">
               <dt>標誌高</dt>
@@ -2171,6 +2199,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   <span class="b-phone-app">
                     <img
                       src={rs('mark-light-256').src}
+                      srcset={srcset2x('mark-light-256')}
+                      srcset={srcset2x('mark-light-256')}
                       alt="App 圖示・淺"
                       width="128"
                       height="128"
@@ -2189,6 +2219,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   <span class="b-phone-app">
                     <img
                       src={rs('mark-dark-256').src}
+                      srcset={srcset2x('mark-dark-256')}
+                      srcset={srcset2x('mark-dark-256')}
                       alt="App 圖示・深"
                       width="128"
                       height="128"
@@ -2223,9 +2255,33 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                   <span class="b-tab"><i></i>新分頁</span>
                 </div>
                 <div class="b-icon-row">
-                  <span set:html={rimg('mark-light-192', '192')} />
-                  <span set:html={rimg('mark-light-128', '128')} />
-                  <span set:html={rimg('mark-light-64', '64')} />
+                  <span
+                    set:html={rimg(
+                      'mark-light-192',
+                      '192',
+                      true,
+                      '',
+                      'mark-light',
+                    )}
+                  />
+                  <span
+                    set:html={rimg(
+                      'mark-light-128',
+                      '128',
+                      true,
+                      '',
+                      'mark-light-256',
+                    )}
+                  />
+                  <span
+                    set:html={rimg(
+                      'mark-light-64',
+                      '64',
+                      true,
+                      '',
+                      'mark-light-128',
+                    )}
+                  />
                   <span set:html={T.vector.flat32} />
                   <span set:html={T.vector.flat16} />
                 </div>
@@ -2805,6 +2861,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   }
 
   /* 01 緣起與概念：開章的 4×4（桌機約 720 px、一片 180 px；手機滿版寬） */
+  .b-panel picture {
+    display: block;
+  }
   .b-panel .b-panel-img {
     display: block;
     width: min(100%, 720px);
@@ -2844,13 +2903,11 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     color: var(--b-ink-3, var(--b-ink-2));
     margin-right: 0.5em;
   }
+  /* 手機一欄（主線轉 21:4x 派工：「手機上一欄、桌機上一排或兩排」） */
   @media (max-width: 720px) {
     .b-steps {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.25rem 0.9rem;
-    }
-    .b-step-cap {
-      font-size: 0.8rem;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.75rem;
     }
   }
   .b-ofig {

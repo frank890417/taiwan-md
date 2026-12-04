@@ -631,6 +631,61 @@ CATEGORY_ORDER.forEach((s, k) =>
     ]),
   ),
 );
+// ── 手冊用圖出 2x（12/04 22:4x 哲宇：「識別手冊裡面的圖有沒有辦法再升級2x解析度啊....我螢幕上看有一點糊」）──
+// 量法：檔案像素 ÷ 手冊上的顯示寬（CSS px）要 ≥ 2，Retina 才不糊（docs/brand/tile/check-res.mjs）。
+// f：畫布放大幾倍（vp 跟著放大）。原本的檔名照舊、寬度不變，只是改從大畫布縮下來；另出一張 @2x，/brand 用 srcset 挑。
+// ppt：貼圖每片幾像素，要跟得上畫布上每片的像素，不然貼圖被拉大、凸線邊緣變糊。
+// 加大 ppt 時 lodP 釘住原本的 ppt：釉粒、開片、鐵點、氣孔的淡出照舊，外觀跟哲宇看過的一樣（r6/glaze.js lodOf）。
+// seg：網格每片幾格，近拍放大後一格超過約 4 px 就加。
+const HI = {
+  panel: { f: 2, ppt: 1024 },
+  'panel-oblique': { f: 1.5, ppt: 1024 },
+  junction: { f: 2, ppt: 2048, seg: 512 },
+  flaw: { f: 2, ppt: 6144, seg: 1536 },
+  macro: { f: 2, ppt: 6144, seg: 1536 },
+  'hero-light': { f: 2 },
+  'hero-dark': { f: 2 },
+  'wall-close': { f: 1.5, ppt: 960 },
+  field: { f: 1 },
+  'steps-line': { f: 4 / 3 },
+  'steps-color': { f: 4 / 3 },
+  'steps-dull': { f: 4 / 3 },
+  'steps-relief': { f: 4 / 3 },
+  'steps-glaze': { f: 4 / 3 },
+  'steps-fired': { f: 4 / 3 },
+};
+const at2x = (file) => file.replace(/(\.\w+)$/, '@2x$1');
+for (const [i, sc] of SCENES.entries()) {
+  const o = HI[sc.key];
+  if (!o) continue;
+  const { f, ppt = sc.ppt, seg = sc.seg } = o;
+  const w0 = sc.w;
+  const W = Math.round(sc.w * f),
+    H = Math.round(sc.h * f);
+  SCENES[i] = {
+    ...sc,
+    w: W,
+    h: H,
+    ...(sc.flat ? {} : { ppt, seg }),
+    ...(ppt !== sc.ppt ? { lodP: sc.ppt } : {}),
+    ...(sc.cams
+      ? {
+          cams: sc.cams.map((c) => ({
+            ...c,
+            vp: c.vp.map((v) => Math.round(v * f)),
+          })),
+        }
+      : {}),
+    // panel-800 之類本來就是給手機的小檔，不另出 @2x（大檔已經是它的 2x）
+    out: sc.out.flatMap((x) => {
+      const w1 = x.w || w0;
+      const one = { ...x, w: w1 };
+      return /-800\./.test(x.file)
+        ? [one]
+        : [one, { ...x, file: at2x(x.file), w: Math.min(w1 * 2, W) }];
+    }),
+  };
+}
 fs.writeFileSync(
   path.join(HERE, 'brand/scenes.json'),
   JSON.stringify(SCENES, null, 2),

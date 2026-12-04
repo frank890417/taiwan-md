@@ -8,10 +8,15 @@
 // 輸出：public/brand/tile/render/*（標誌母片 PNG 透明底，其他 WebP）。
 // 用法：node docs/brand/tile/bake.mjs [--force] [key,key]
 // 需要：主工作目錄的 node_modules 裡有 playwright（worktree 往上找得到）；three.js 從 jsDelivr 載入，要連網。
+// 拍攝紀錄（12/04 22:4x 哲宇：「每一張拍的圖記得都要記錄參數跟儀器哦」）：每個場景烘完，
+// 參數（畫布、相機、貼圖密度、釉、光）與儀器（瀏覽器、GPU、three.js、產線各檔的雜湊、commit）寫進
+// bake-manifest.json 的 shot，再整理成 brand/SHOTS.md，一張圖一行查得到。
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
 import crypto from 'node:crypto';
+import { execSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
@@ -95,6 +100,90 @@ const b = await chromium.launch({
 const logs = [];
 const t0 = Date.now();
 fs.mkdirSync(OUT, { recursive: true });
+
+// ── 儀器：這次烘圖用什麼拍的 ─────────────────────────────
+const sha = (f) =>
+  crypto
+    .createHash('sha1')
+    .update(fs.readFileSync(f))
+    .digest('hex')
+    .slice(0, 12);
+const INSTRUMENT = await (async () => {
+  const p = await b.newPage();
+  const gl = await p.evaluate(() => {
+    const g = document.createElement('canvas').getContext('webgl2');
+    if (!g) return null;
+    const e = g.getExtension('WEBGL_debug_renderer_info');
+    return {
+      vendor: g.getParameter(e ? e.UNMASKED_VENDOR_WEBGL : g.VENDOR),
+      renderer: g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER),
+      maxTexture: g.getParameter(g.MAX_TEXTURE_SIZE),
+    };
+  });
+  await p.close();
+  let commit = null;
+  try {
+    commit = execSync('git rev-parse --short HEAD', { cwd: HERE })
+      .toString()
+      .trim();
+  } catch {}
+  return {
+    browser: `Chromium ${b.version()}（Playwright headless，ANGLE Metal）`,
+    gl,
+    three:
+      (fs
+        .readFileSync(path.join(HERE, 'brand/bake.html'), 'utf8')
+        .match(/three@([\d.]+)/) || [])[1] || null,
+    // 產線三支檔案的內容雜湊（commit 是烘圖當下的 HEAD，還沒 commit 的改動靠這三個雜湊對得上）
+    glaze: sha(path.join(HERE, 'r6/glaze.js')),
+    build: sha(path.join(HERE, 'build-brand-v3.mjs')),
+    bake: sha(fileURLToPath(import.meta.url)),
+    commit,
+    host: `${os.platform()} ${os.release()} ${os.arch()} · ${os.cpus()[0]?.model || ''}`.trim(),
+  };
+})();
+console.log(
+  '儀器：' +
+    INSTRUMENT.browser +
+    ' · ' +
+    (INSTRUMENT.gl?.renderer || '沒有 WebGL2'),
+);
+const shotOf = (sc, outputs, ms) => ({
+  at: new Date().toISOString(),
+  canvas: [sc.w, sc.h],
+  ...(sc.flat
+    ? { flat: sc.flat }
+    : {
+        tiles: [sc.cols, sc.rows],
+        ppt: sc.ppt,
+        lodP: sc.lodP ?? null,
+        seg: sc.seg,
+        tex: sc.tex,
+        height: sc.height,
+        glaze: { gv: sc.gv ?? 0, flaws: !!sc.flaws, crawl: !!sc.crawl },
+        light: { shadow: sc.shadow, map: sc.map },
+        grout: !!sc.grout,
+        gap: sc.gap ?? 0,
+        seed: sc.seed ?? 0,
+        cams: sc.cams,
+      }),
+  ms: ms ?? null,
+  outputs,
+  instrument: INSTRUMENT,
+});
+const outRec = (o, w, h) => ({
+  file: o.file,
+  w,
+  h,
+  fmt: o.fmt,
+  q: o.q ?? null,
+  bytes: fs.statSync(path.join(OUT, o.file)).size,
+});
+// 輸出尺寸：寬照 o.w（沒給就是畫布寬），高照畫布比例，跟頁面裡縮圖的算法一樣
+const outDims = (sc, o) => {
+  const w = o.w || sc.w;
+  return [w, Math.round((sc.h * w) / sc.w)];
+};
 // 平面的場景（flat：手冊〈花磚怎麼燒出來〉前三步）：貼圖本身就是那一步的樣子，
 // 用瀏覽器把 SVG 畫到 canvas 再存檔，不進 three.js。three.js 讀貼圖也是同一個瀏覽器畫的。
 for (const sc of todo.filter((s) => s.flat)) {
@@ -130,7 +219,14 @@ for (const sc of todo.filter((s) => s.flat)) {
       Buffer.from(url.split(',')[1], 'base64'),
     );
   }
-  manifest[sc.key] = { hash: hashOf(sc), files: sc.out.map((o) => o.file) };
+  manifest[sc.key] = {
+    hash: hashOf(sc),
+    files: sc.out.map((o) => o.file),
+    shot: shotOf(
+      sc,
+      sc.out.map((o) => outRec(o, ...outDims(sc, o))),
+    ),
+  };
   console.log(`  ${sc.key}：平面 ${sc.out.length} 檔`);
   await page.close();
 }
@@ -210,6 +306,11 @@ for (let ci = 0; ci < gl.length; ci += CHUNK) {
       ms: res.ms?.[sc.key],
       stats: res.stats?.[sc.key] || null,
       files: sc.out.map((o) => o.file),
+      shot: shotOf(
+        sc,
+        sc.out.map((o) => outRec(o, ...outDims(sc, o))),
+        res.ms?.[sc.key],
+      ),
     };
     console.log(
       `  ${sc.key}：${sc.out.length} 檔，${((res.ms?.[sc.key] || 0) / 1000).toFixed(1)} 秒`,
@@ -218,7 +319,93 @@ for (let ci = 0; ci < gl.length; ci += CHUNK) {
   await page.close();
 }
 fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
+writeShots();
 console.log(`完成，共 ${((Date.now() - t0) / 1000).toFixed(1)} 秒`);
+
+// ── 拍攝紀錄：每張圖一行，參數與儀器都查得到 ─────────────
+function writeShots() {
+  // 拍攝時間用台北時間寫（manifest 裡存 ISO UTC）
+  const tpe = (iso) =>
+    new Date(Date.parse(iso) + 8 * 3600e3)
+      .toISOString()
+      .replace('T', ' ')
+      .slice(0, 19) + ' +0800';
+  const kb = (n) =>
+    n >= 1048576
+      ? (n / 1048576).toFixed(1) + ' MB'
+      : Math.round(n / 1024) + ' KB';
+  const cam = (c) =>
+    c.ortho
+      ? `正交 ${c.ortho[0] * 2}×${c.ortho[1] * 2} 單位，從 (${c.pos}) 看 (${c.look})`
+      : `透視 fov ${c.fov}°，從 (${c.pos}) 看 (${c.look})`;
+  const L = [
+    '# 花磚渲染圖拍攝紀錄',
+    '',
+    '> 由 `docs/brand/tile/bake.mjs` 每次烘圖後自動產生，不要手改。來源：`brand/scenes.json`（場景）＋`brand/bake-manifest.json`（每次實際烘出來的參數與儀器）。',
+    '> 起因：2026-12-04 22:4x 哲宇「每一張拍的圖記得都要記錄參數跟儀器哦」。',
+    '> 單位：磚寬 100 單位。ppt＝貼圖每片幾像素，lodP＝釉面細節淡出照哪個 ppt 算（出 2x 時釘住原本的，外觀不變），seg＝網格每片幾格。',
+    '',
+  ];
+  const runs = new Map();
+  for (const sc of scenes) {
+    const s = manifest[sc.key]?.shot;
+    L.push(`## ${sc.key}`, '');
+    if (!s) {
+      L.push(
+        '這個場景在拍攝紀錄開始之前烘的，還沒有紀錄，下次重烘會補上。',
+        '',
+      );
+      continue;
+    }
+    const i = s.instrument || {};
+    const id = [
+      i.browser,
+      i.gl?.renderer,
+      i.three,
+      i.glaze,
+      i.build,
+      i.bake,
+      i.commit,
+    ].join('|');
+    if (!runs.has(id)) runs.set(id, { n: runs.size + 1, i });
+    const r = runs.get(id).n;
+    const p = s.flat
+      ? `平面：貼圖 \`tex/${s.flat}.svg\` 直接畫成圖（不進 three.js）`
+      : [
+          `${s.tiles[0]}×${s.tiles[1]} 片`,
+          `ppt ${s.ppt}${s.lodP ? `（lodP ${s.lodP}）` : ''}`,
+          `seg ${s.seg}`,
+          `貼圖 \`${s.tex}\`／高度 \`${s.height}\``,
+          `釉 gv ${s.glaze.gv}${s.glaze.flaws ? '＋燒製瑕疵' : ''}${s.glaze.crawl ? '＋縮釉' : ''}`,
+          `陰影 ${s.light.shadow}／map ${s.light.map}`,
+          s.grout ? `磚縫 ${s.gap}` : '無磚縫',
+          s.seed ? `seed ${s.seed}` : '',
+        ]
+          .filter(Boolean)
+          .join('，');
+    L.push(`- 參數：${p}`);
+    for (const c of s.cams || [])
+      L.push(`- 相機：${cam(c)}，視窗 ${c.vp.slice(2).join('×')}`);
+    L.push(
+      `- 畫布 ${s.canvas.join('×')}${s.ms != null ? `，算圖 ${(s.ms / 1000).toFixed(1)} 秒` : ''}，拍攝 ${tpe(s.at)}，儀器第 ${r} 組`,
+      '',
+      '| 檔案 | 像素 | 格式 | 大小 |',
+      '| --- | --- | --- | --- |',
+      ...s.outputs.map(
+        (o) =>
+          `| \`${o.file}\` | ${o.w}×${o.h} | ${o.fmt}${o.q ? ' q' + o.q : ''} | ${kb(o.bytes)} |`,
+      ),
+      '',
+    );
+  }
+  L.push('## 儀器', '');
+  for (const { n, i } of runs.values())
+    L.push(
+      `${n}. ${i.browser}；GPU ${i.gl?.renderer || '?'}（${i.gl?.vendor || '?'}，最大貼圖 ${i.gl?.maxTexture || '?'}）；three.js ${i.three}；主機 ${i.host}；產線雜湊 glaze \`${i.glaze}\`、build \`${i.build}\`、bake \`${i.bake}\`；烘圖時 HEAD \`${i.commit}\``,
+    );
+  L.push('');
+  fs.writeFileSync(path.join(HERE, 'brand/SHOTS.md'), L.join('\n'));
+}
 const warn = logs.filter((l) => /error|warn/i.test(l));
 if (warn.length) console.log(warn.slice(0, 8).join('\n'));
 await b.close();

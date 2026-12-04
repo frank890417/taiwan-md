@@ -430,10 +430,13 @@ function lodOf(P) {
   };
 }
 let LOD = lodOf(2048);
+// 出 2x 圖時 ppt 加大、讓貼圖跟得上畫布，sc.lodP 釘住原本的 ppt，細節淡出照舊、外觀不變（12/04 22:4x）。
+// 沒給 lodP 的場景是 0，照 ppt 算，輸出跟之前一樣。
+let LODP = 0;
 function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
   const k = sc.ppt / 2048,
     P = sc.ppt;
-  LOD = lodOf(P);
+  LOD = lodOf(LODP || P);
   const flaws = !!sc.flaws;
   const hm = handmade(colorC0, fillC0, hRaw0, W, Ht, P, flaws);
   // 有瑕疵那一版線變粗變細，凸線的顏色改用固定的線色（貼圖上的線色只畫在原本的線寬裡）
@@ -589,7 +592,7 @@ function wave2(x, y, P) {
     const ox = cx + 0.5 + 0.3 * hash(cx, cy, s + 10),
       oy = cy + 0.5 + 0.3 * hash(cx, cy, s + 11);
     const d = Math.hypot(fu * g - ox, fv * g - oy) / 0.05;
-    if (d < 1) h -= lodOf(P).pore * 0.008 * (1 - d * d) * (1 - d * d);
+    if (d < 1) h -= lodOf(LODP || P).pore * 0.008 * (1 - d * d) * (1 - d * d);
   }
   return h;
 }
@@ -959,6 +962,7 @@ export async function renderScenes(scenes, texDir = 'tex/', after) {
   try {
     for (const sc of scenes) {
       T0 = sc.seed | 0;
+      LODP = sc.lodP | 0;
       const t0 = performance.now();
       const st = await renderScene(sc, texDir);
       if (st) window.__stats[sc.key] = st;

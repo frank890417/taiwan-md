@@ -445,15 +445,30 @@
       "w": 1600,
       "h": 1600
     },
+    "hero-light@2x": {
+      "src": "/brand/tile/render/hero-light@2x.webp",
+      "w": 3200,
+      "h": 3200
+    },
     "hero-dark": {
       "src": "/brand/tile/render/hero-dark.webp",
       "w": 1600,
       "h": 1600
     },
+    "hero-dark@2x": {
+      "src": "/brand/tile/render/hero-dark@2x.webp",
+      "w": 3200,
+      "h": 3200
+    },
     "macro": {
       "src": "/brand/tile/render/macro.webp",
       "w": 1600,
       "h": 1200
+    },
+    "macro@2x": {
+      "src": "/brand/tile/render/macro@2x.webp",
+      "w": 3200,
+      "h": 2400
     },
     "wall-4800": {
       "src": "/brand/tile/render/wall-4800.webp",
@@ -470,6 +485,11 @@
       "w": 2400,
       "h": 1200
     },
+    "wall-close@2x": {
+      "src": "/brand/tile/render/wall-close@2x.webp",
+      "w": 3600,
+      "h": 1800
+    },
     "mold": {
       "src": "/brand/tile/render/mold.webp",
       "w": 2400,
@@ -485,6 +505,11 @@
       "w": 1600,
       "h": 1600
     },
+    "panel-1600@2x": {
+      "src": "/brand/tile/render/panel-1600@2x.webp",
+      "w": 3200,
+      "h": 3200
+    },
     "panel-800": {
       "src": "/brand/tile/render/panel-800.webp",
       "w": 800,
@@ -495,50 +520,100 @@
       "w": 1600,
       "h": 1000
     },
+    "panel-oblique@2x": {
+      "src": "/brand/tile/render/panel-oblique@2x.webp",
+      "w": 3200,
+      "h": 2000
+    },
     "junction": {
       "src": "/brand/tile/render/junction.webp",
       "w": 1400,
       "h": 1400
+    },
+    "junction@2x": {
+      "src": "/brand/tile/render/junction@2x.webp",
+      "w": 2800,
+      "h": 2800
     },
     "flaw": {
       "src": "/brand/tile/render/flaw.webp",
       "w": 1600,
       "h": 1200
     },
+    "flaw@2x": {
+      "src": "/brand/tile/render/flaw@2x.webp",
+      "w": 3200,
+      "h": 2400
+    },
     "field": {
       "src": "/brand/tile/render/field.webp",
       "w": 1600,
       "h": 1000
+    },
+    "field@2x": {
+      "src": "/brand/tile/render/field@2x.webp",
+      "w": 3200,
+      "h": 2000
     },
     "steps-1-line": {
       "src": "/brand/tile/render/steps-1-line.webp",
       "w": 800,
       "h": 800
     },
+    "steps-1-line@2x": {
+      "src": "/brand/tile/render/steps-1-line@2x.webp",
+      "w": 1600,
+      "h": 1600
+    },
     "steps-2-color": {
       "src": "/brand/tile/render/steps-2-color.webp",
       "w": 800,
       "h": 800
+    },
+    "steps-2-color@2x": {
+      "src": "/brand/tile/render/steps-2-color@2x.webp",
+      "w": 1600,
+      "h": 1600
     },
     "steps-3-dull": {
       "src": "/brand/tile/render/steps-3-dull.webp",
       "w": 800,
       "h": 800
     },
+    "steps-3-dull@2x": {
+      "src": "/brand/tile/render/steps-3-dull@2x.webp",
+      "w": 1600,
+      "h": 1600
+    },
     "steps-4-relief": {
       "src": "/brand/tile/render/steps-4-relief.webp",
       "w": 800,
       "h": 800
+    },
+    "steps-4-relief@2x": {
+      "src": "/brand/tile/render/steps-4-relief@2x.webp",
+      "w": 1600,
+      "h": 1600
     },
     "steps-5-glaze": {
       "src": "/brand/tile/render/steps-5-glaze.webp",
       "w": 800,
       "h": 800
     },
+    "steps-5-glaze@2x": {
+      "src": "/brand/tile/render/steps-5-glaze@2x.webp",
+      "w": 1600,
+      "h": 1600
+    },
     "steps-6-fired": {
       "src": "/brand/tile/render/steps-6-fired.webp",
       "w": 800,
       "h": 800
+    },
+    "steps-6-fired@2x": {
+      "src": "/brand/tile/render/steps-6-fired@2x.webp",
+      "w": 1600,
+      "h": 1600
     },
     "cat-history": {
       "src": "/brand/tile/render/cat-history.webp",

@@ -150,21 +150,28 @@
     "height": "mark-height",
     "gv": 2,
     "flaws": true,
-    "w": 1600,
-    "h": 1600,
+    "w": 3200,
+    "h": 3200,
     "cams": [
       {
         "fov": 27,
         "pos": [42, 215, 202],
         "look": [-2, -6, 2],
-        "vp": [0, 0, 1600, 1600]
+        "vp": [0, 0, 3200, 3200]
       }
     ],
     "out": [
       {
         "file": "hero-light.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1600
+      },
+      {
+        "file": "hero-light@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 3200
       }
     ]
   },
@@ -183,21 +190,28 @@
     "height": "mark-height",
     "gv": 2,
     "flaws": true,
-    "w": 1600,
-    "h": 1600,
+    "w": 3200,
+    "h": 3200,
     "cams": [
       {
         "fov": 27,
         "pos": [42, 215, 202],
         "look": [-2, -6, 2],
-        "vp": [0, 0, 1600, 1600]
+        "vp": [0, 0, 3200, 3200]
       }
     ],
     "out": [
       {
         "file": "hero-dark.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1600
+      },
+      {
+        "file": "hero-dark@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 3200
       }
     ]
   },
@@ -207,8 +221,8 @@
     "line": "#f6edd4",
     "cols": 1,
     "rows": 1,
-    "ppt": 3072,
-    "seg": 768,
+    "ppt": 6144,
+    "seg": 1536,
     "gap": 0,
     "grout": false,
     "shadow": 110,
@@ -216,23 +230,31 @@
     "height": "mark-height",
     "gv": 2,
     "flaws": true,
-    "w": 1600,
-    "h": 1200,
+    "w": 3200,
+    "h": 2400,
     "cams": [
       {
         "fov": 26,
         "pos": [-4, 64, 84],
         "look": [-33, 0, 33],
-        "vp": [0, 0, 1600, 1200]
+        "vp": [0, 0, 3200, 2400]
       }
     ],
     "out": [
       {
         "file": "macro.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1600
+      },
+      {
+        "file": "macro@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 3200
       }
-    ]
+    ],
+    "lodP": 3072
   },
   {
     "key": "wall",
@@ -282,14 +304,14 @@
     "key": "wall-close",
     "cols": 9,
     "rows": 5,
-    "ppt": 640,
+    "ppt": 960,
     "seg": 256,
     "gap": 1.6,
     "grout": true,
     "shadow": 350,
     "map": 4096,
-    "w": 2400,
-    "h": 1200,
+    "w": 3600,
+    "h": 1800,
     "tex": "close",
     "whole": true,
     "height": "close-height",
@@ -301,16 +323,24 @@
         "fov": 30,
         "pos": [-105, 225, 320],
         "look": [50, -10, 45],
-        "vp": [0, 0, 2400, 1200]
+        "vp": [0, 0, 3600, 1800]
       }
     ],
     "out": [
       {
         "file": "wall-close.webp",
         "fmt": "webp",
-        "q": 0.88
+        "q": 0.88,
+        "w": 2400
+      },
+      {
+        "file": "wall-close@2x.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 3600
       }
-    ]
+    ],
+    "lodP": 640
   },
   {
     "key": "mold",
@@ -390,14 +420,14 @@
     "key": "panel",
     "cols": 4,
     "rows": 4,
-    "ppt": 640,
+    "ppt": 1024,
     "seg": 256,
     "gap": 1.6,
     "grout": true,
     "shadow": 300,
     "map": 4096,
-    "w": 1600,
-    "h": 1600,
+    "w": 3200,
+    "h": 3200,
     "tex": "panel",
     "whole": true,
     "height": "panel-height",
@@ -412,14 +442,21 @@
         "look": [0, 0, 0],
         "near": 100,
         "far": 1200,
-        "vp": [0, 0, 1600, 1600]
+        "vp": [0, 0, 3200, 3200]
       }
     ],
     "out": [
       {
         "file": "panel-1600.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1600
+      },
+      {
+        "file": "panel-1600@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 3200
       },
       {
         "file": "panel-800.webp",
@@ -427,20 +464,21 @@
         "q": 0.88,
         "w": 800
       }
-    ]
+    ],
+    "lodP": 640
   },
   {
     "key": "panel-oblique",
     "cols": 4,
     "rows": 4,
-    "ppt": 640,
+    "ppt": 1024,
     "seg": 256,
     "gap": 1.6,
     "grout": true,
     "shadow": 300,
     "map": 4096,
-    "w": 2400,
-    "h": 1500,
+    "w": 3600,
+    "h": 2250,
     "tex": "panel",
     "whole": true,
     "height": "panel-height",
@@ -452,7 +490,7 @@
         "fov": 24,
         "pos": [-150, 230, 330],
         "look": [20, -10, 20],
-        "vp": [0, 0, 2400, 1500]
+        "vp": [0, 0, 3600, 2250]
       }
     ],
     "out": [
@@ -461,21 +499,28 @@
         "fmt": "webp",
         "q": 0.88,
         "w": 1600
+      },
+      {
+        "file": "panel-oblique@2x.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 3200
       }
-    ]
+    ],
+    "lodP": 640
   },
   {
     "key": "junction",
     "cols": 2,
     "rows": 2,
-    "ppt": 1024,
-    "seg": 256,
+    "ppt": 2048,
+    "seg": 512,
     "gap": 1.6,
     "grout": true,
     "shadow": 200,
     "map": 4096,
-    "w": 1400,
-    "h": 1400,
+    "w": 2800,
+    "h": 2800,
     "tex": "junction",
     "whole": true,
     "height": "junction-height",
@@ -490,29 +535,37 @@
         "look": [0, 0, 0],
         "near": 100,
         "far": 1200,
-        "vp": [0, 0, 1400, 1400]
+        "vp": [0, 0, 2800, 2800]
       }
     ],
     "out": [
       {
         "file": "junction.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1400
+      },
+      {
+        "file": "junction@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 2800
       }
-    ]
+    ],
+    "lodP": 1024
   },
   {
     "key": "flaw",
     "cols": 1,
     "rows": 1,
-    "ppt": 3072,
-    "seg": 768,
+    "ppt": 6144,
+    "seg": 1536,
     "gap": 0,
     "grout": false,
     "shadow": 110,
     "map": 4096,
-    "w": 1600,
-    "h": 1200,
+    "w": 3200,
+    "h": 2400,
     "tex": "flaw",
     "whole": true,
     "height": "flaw-height",
@@ -524,16 +577,24 @@
         "fov": 15,
         "pos": [11, 40, 64],
         "look": [-19, 0, 15],
-        "vp": [0, 0, 1600, 1200]
+        "vp": [0, 0, 3200, 2400]
       }
     ],
     "out": [
       {
         "file": "flaw.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 1600
+      },
+      {
+        "file": "flaw@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 3200
       }
-    ]
+    ],
+    "lodP": 3072
   },
   {
     "key": "field",
@@ -569,48 +630,72 @@
         "fmt": "webp",
         "q": 0.88,
         "w": 1600
+      },
+      {
+        "file": "field@2x.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 3200
       }
     ]
   },
   {
     "key": "steps-line",
     "flat": "steps-height",
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "out": [
       {
         "file": "steps-1-line.webp",
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-1-line@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
   {
     "key": "steps-color",
     "flat": "steps-raw-color",
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "out": [
       {
         "file": "steps-2-color.webp",
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-2-color@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
   {
     "key": "steps-dull",
     "flat": "steps-color",
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "out": [
       {
         "file": "steps-3-dull.webp",
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-3-dull@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
@@ -624,8 +709,8 @@
     "grout": true,
     "shadow": 200,
     "map": 4096,
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "tex": "steps",
     "whole": true,
     "height": "steps-height",
@@ -638,7 +723,7 @@
         "look": [0, 0, 0],
         "near": 100,
         "far": 1200,
-        "vp": [0, 0, 1200, 1200]
+        "vp": [0, 0, 1600, 1600]
       }
     ],
     "out": [
@@ -647,6 +732,12 @@
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-4-relief@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
@@ -660,8 +751,8 @@
     "grout": true,
     "shadow": 200,
     "map": 4096,
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "tex": "steps",
     "whole": true,
     "height": "steps-height",
@@ -676,7 +767,7 @@
         "look": [0, 0, 0],
         "near": 100,
         "far": 1200,
-        "vp": [0, 0, 1200, 1200]
+        "vp": [0, 0, 1600, 1600]
       }
     ],
     "out": [
@@ -685,6 +776,12 @@
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-5-glaze@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
@@ -698,8 +795,8 @@
     "grout": true,
     "shadow": 200,
     "map": 4096,
-    "w": 1200,
-    "h": 1200,
+    "w": 1600,
+    "h": 1600,
     "tex": "steps",
     "whole": true,
     "height": "steps-height",
@@ -714,7 +811,7 @@
         "look": [0, 0, 0],
         "near": 100,
         "far": 1200,
-        "vp": [0, 0, 1200, 1200]
+        "vp": [0, 0, 1600, 1600]
       }
     ],
     "out": [
@@ -723,6 +820,12 @@
         "fmt": "webp",
         "q": 0.9,
         "w": 800
+      },
+      {
+        "file": "steps-6-fired@2x.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 1600
       }
     ]
   },
