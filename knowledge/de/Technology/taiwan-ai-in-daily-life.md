@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans KI-Alltag – wenn künstliche Intelligenz in die Gassen und Winkel vordringt'
-description: 'Taiwaner interagieren täglich ein Dutzend Mal mit KI, doch die meisten merken nicht, dass sie mit KI sprechen'
+title: 'Taiwans KI-Alltag – wenn künstliche Intelligenz in die Straßen und Gassen einzieht'
+description: 'In Gemeinschaftskliniken erledigen Ärzte eine Diabetes-Risikoeinschätzung, die früher 20 Minuten dauerte, in 25 Sekunden; Convenience-Store-Manager bewältigen die Frischwarenbestellung, die früher 15 Minuten dauerte, in 3 Minuten; auf LINE antworten auf Kundendienstanfragen oft keine Menschen. Taiwaner interagieren täglich ein Dutzend Mal mit KI, ohne es kaum zu bemerken. Von der Bereitstellung von AI-on-DM in rund 20.000 Basiskliniken, über LINE mit 22 Millionen monatlich aktiven Nutzern, bis hin zu Drohnen-Agrarsprühungen und der Plattform YinCai – KI wächst entlang der bestehenden Lebensinfrastruktur von unten nach oben zu einer KI-Insel heran.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
     'KI',
-    'künstliche Intelligenz',
+    'Künstliche Intelligenz',
     'LINE',
-    'intelligente Medizin',
-    'intelligente Landwirtschaft',
+    'Intelligente Gesundheitsversorgung',
+    'Intelligente Landwirtschaft',
     'Alltagstechnologie',
   ]
 subcategory: '社群與數位文化'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-11-19T01:12:22+08:00'
+translatedAt: '2026-12-04T21:09:53.243701+00:00'
 ---
 
 > In der Internistenpraxis an deiner Gassenecke braucht der Arzt 25 Sekunden für eine Diabetes-Risikoeinschätzung, die früher 20 Minuten dauerte. Ein FamilyMart-Mitarbeiter erledigt die Frischwarenbestellung in drei Minuten, wofür er früher 15 Minuten brauchte. Der Kundendienst, den du auf LINE fragst, antwortet dir nicht von einem Menschen. Taiwaner interagieren täglich ein Dutzend Mal mit KI, aber kaum jemand ist sich dessen bewusst.

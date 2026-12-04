@@ -1,9 +1,10 @@
 ---
 title: 'Nationalparks'
-description: '36.197 Quadratkilometer beherbergen 9 Nationalparks, eine Dichte, die weltweit zu den höchsten zählt – ein Erhaltungswunder'
+description: 'Von Kenting und Yushan bis zum Dongsha-Atoll hat Taiwan auf einer Fläche von 36.197 Quadratkilometern neun nationale Schutzgebiete sowie einen städtischen Naturpark ausgewiesen. Die geschützte Fläche umfasst 750.000 Hektar, was eine der weltweit höchsten Dichten darstellt. In den letzten 42 Jahren ist die weltweite Population der Spatelschnabelstörche von 288 auf 7.746 gestiegen, wobei etwa 60 % in Taiwan überwintern; die Bestände der Formosan-Forelle wurden von kritisch gefährdeten 200 Tieren auf 16.000 vermehrt, und die Population der Taiwanbären hat sich innerhalb von 20 Jahren verdoppelt. Dieses hochdichte Naturschutzexperiment beweist: Nicht die Fläche ist das Problem, sondern die Präzision.'
 date: 2026-03-17
 category: 'Nature'
-tags: ['Natur', 'Nationalparks', 'Artenschutz', 'Tourismus', 'Umweltschutz']
+tags:
+  ['Natur', 'Nationalparks', 'Ökologischer Schutz', 'Tourismus', 'Umweltschutz']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:12+08:00'
+translatedAt: '2026-12-04T21:02:21.593626+00:00'
 ---
 
 # Nationalparks
