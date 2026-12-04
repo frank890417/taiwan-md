@@ -1,16 +1,18 @@
 ---
-title: 'Ed Chi: o taiwanês que ensinou a IA a "pensar passo a passo" levou a psicologia cognitiva para dentro da máquina'
-description: 'Ed Chi é vice-presidente de pesquisa do Google DeepMind e coautor do artigo Chain of Thought, que fez a IA aprender a "raciocinar passo a passo". Este taiwanês nascido em Tamsui transformou o conceito de "como as pessoas aprendem" da psicologia cognitiva (a teoria dos esquemas de Piaget) num método para ensinar máquinas a raciocinar. E o avanço que mudou a IA custou apenas cerca de cinco mil dólares, porque nunca foi um problema resolvível com mais poder de computação.'
+title: 'Ed Chi: o taiwanês que ensinou a IA a "pensar passo a passo", levando a psicologia cognitiva para as máquinas'
+description: 'Coautor do artigo sobre cadeia de pensamento que ensinou a IA a "raciocínio passo a passo", vice-presidente de pesquisa do Google DeepMind. Este taiwanês que cresceu em Tamsui, por volta dos 15 anos imigrou com a família para os EUA acompanhando a mãe, que fazia doutorado. Ao ajudar a mãe a escrever artigos de psicologia educacional, aprendeu a teoria dos esquemas de Piaget; trinta anos depois, levou esse conceito de "como as pessoas aprendem" para as máquinas, ensinando a IA a raciocinar em etapas. E essa descoberta que transformou a IA custou apenas cerca de US$ 5.000 em poder computacional, porque nunca foi um problema que pudesse ser resolvido com mais computação.'
 date: 2026-06-27
 category: 'People'
 tags:
   [
-    'perfil',
+    'Pessoas',
     'Ed Chi',
-    'AI',
+    'Ed Chi',
+    'IA',
     'Google DeepMind',
-    'Chain of Thought',
-    'psicologia cognitiva',
+    'Cadeia de Pensamento',
+    'Cadeia de Pensamento',
+    'Psicologia Cognitiva',
     'Tamsui',
   ]
 subcategory: '科技與企業'
@@ -33,10 +35,10 @@ relatedDiary: ['2026-06-27-180207-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/紀懷新.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:11f4b1d06ffc2776'
 sourceBodyHash: 'sha256:a42a37a855f0ab8b'
-translatedAt: '2026-11-18T16:44:35.179743+00:00'
+translatedAt: '2026-12-03T19:09:08.622994+00:00'
 ---
 
 Quando o mundo inteiro persegue a IA com centenas de milhões de dólares em poder de computação, um artigo mudou a forma como as máquinas raciocinam gastando apenas cerca de cinco mil dólares.
