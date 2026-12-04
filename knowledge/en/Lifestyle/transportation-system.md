@@ -1,20 +1,20 @@
 ---
 title: "Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes"
-description: "In 1946, Taiwan switched overnight from left-hand to right-hand traffic. The Central Mountain Range runs 273 km north to south, splitting 36,000 sq km of island into two halves. Sixty years later the HSR compressed 394 km into 90 minutes, and the Snow Mountain Tunnel shrank the Yilan trip from 2 hours to 40 minutes. Then came 14 million scooters jamming every intersection. This island's transportation story is its identity story."
+description: "In 1946 Taiwan switched from left-hand to right-hand traffic overnight. The Central Mountain Range bisects the 36,000 km² island north–south for 273 km. Six decades later the HSR squeezed 394 km into 90 minutes, and the Hsuehshan Tunnel cut the Taipei–Yilan drive from two hours to 40. Another decade on, 14 million scooters clog every intersection. This island's transportation story is its identity story."
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
-    'Transportation',
-    'HSR',
-    'MRT',
-    'Scooter',
+    'transportation',
+    'high-speed rail',
+    'metro',
+    'scooters',
     'YouBike',
     'Gogoro',
     'EasyCard',
-    'Aviation',
-    'Shipping',
-    'Snow Mountain Tunnel',
+    'aviation',
+    'maritime',
+    'Hsuehshan Tunnel',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -22,6 +22,10 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
+image: '/article-images/lifestyle/thsr-700t-baguashan-2013.webp'
+imageCredit: 'Rsa / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg'
 datasets:
   - id: '14208'
     name: '機動車輛登記數統計'
@@ -38,207 +42,262 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '21cf7bc167'
-sourceContentHash: 'sha256:2c219e346ff9d935'
-sourceBodyHash: 'sha256:be88d712b2f83b31'
-translatedAt: '2026-12-02T11:53:01.550354+00:00'
+sourceCommitSha: '43e4f0bd21'
+sourceContentHash: 'sha256:4d9178ed213c2c69'
+sourceBodyHash: 'sha256:6af5218200c9be2b'
+translatedAt: '2026-12-03T20:05:09+08:00'
 ---
 
 # Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes
 
-> **30-Second Overview:** Taiwan's High Speed Rail carries 210,000 people a day at 300 km/h across 394 km of island. Taipei's MRT, with 117 stations, threads through 2 million daily routines. On the roads, 14 million scooters make every intersection look like a frozen riot. The Central Mountain Range cuts the island east-west down the middle — the western corridor holds 90% of the population, the east surviving on one railway and one highway. Contact with the outside world runs through two doors: Taoyuan airport and Kaohsiung port. But it all starts with a single morning in 1946 when every vehicle suddenly switched sides. This article is not just about vehicles — it is about how an island used speed to redefine its own size.
+> **30-second overview:** The Taiwan High Speed Rail carries 210,000 passengers daily at 300 km/h across 394 km of island; the Taipei Metro's 117 stations stitch together 2 million daily lives; 14 million scooters on the roads make every intersection look like a frozen riot. The Central Mountain Range splits the island into two utterly different halves; the western corridor holds 90 % of the population; the east clings to a single upgraded highway (the Suhua Improvement) and one railway line (the North-link); outward connections run through two gates—Taoyuan Airport and the Port of Kaohsiung. But the starting point of it all was a single day in 1946 when every vehicle suddenly switched sides. This article is not just about vehicles; it is about how an island used speed to redefine its own scale.
 
-On June 8, 1946, every vehicle in Taiwan moved from the left side of the road to the right.[^1]
+On 8 June 1946, every vehicle in Taiwan moved from the left side of the road to the right[^1].
 
-The day before, the island had still been driving on the left — fifty years of Japanese rule had set that rule. The morning after, the Nationalist government issued new law, and the entire island switched overnight. No transition period. No pilot zone. Drivers on the same roads, facing vehicles that had been on the other side just yesterday, relearning how to drive.
+The day before, the island still drove on the left: a rule left by fifty years of Japanese rule. The next morning, the Nationalist government promulgated a new law, and the entire island switched to right-hand traffic overnight. No transition period, no pilot zones. Drivers on the same roads, facing oncoming traffic that had been on the other side yesterday, relearned how to drive.
 
-That mirror-flip was the most brutal moment in Taiwan's transportation history. It was also a metaphor: this island's transportation system has never grown slowly and organically. It has been reshaped, again and again, by decision.
+This mirrored flip is the most violent moment in Taiwan's transportation history. But it is also a metaphor: this island's transportation system has never grown organically; it has been reshaped again and again by one decision after another.
 
-## The Central Mountain Range: The Wall That Splits the Island in Two
+## The Central Mountain Range: The Wall That Cleaves the Island in Two
 
-To understand Taiwan's transportation, you first have to understand the shape of the island.
+To understand Taiwan's transportation, you must first understand the island's shape.
 
-394 km long, 144 km wide, 36,193 sq km in area. The Central Mountain Range runs roughly 273 km north to south, averaging over 2,000 m in elevation, splitting the island into two entirely different halves.[^21] The west is a lowland corridor below 100 m elevation — flat from Keelung to Kaohsiung, packed with 90% of Taiwan's population, five of the six special municipalities, and all of TSMC's advanced process fabs. The east is Hualien and Taitung counties, combined population under 600,000, connected to the outside world by one railway (the North Link and South Link lines) and one highway (the Suhua and South Link).
+394 km long, 144 km wide, 36,193 km² in area. The Central Mountain Range runs north–south for roughly 273 km, with an average elevation above 2,000 m, slicing the island into two completely different halves[^21]. The west is a plain corridor below 100 m elevation, flat all the way from Keelung to Kaohsiung, cramming in 90 % of Taiwan's population, five of the six special municipalities, and all of TSMC's advanced-process fabs. The east comprises Hualien and Taitung counties, combined population under 600,000, tethered to the outside world by a single railway (the North-link / South-link) and a single highway (the Suhua / South-link).
 
-This geographic wall has determined the priority of every major transportation project. Before the Snow Mountain Tunnel opened in 2006, getting from Taipei to Yilan meant winding up the North-Yi highway or riding the North Link railway — nearly 2 hours. The Snow Mountain Tunnel, 12.9 km long and at the time the second-longest road tunnel in Asia, compressed that journey to 40 minutes.[^22] In 2020, the Suhua Improvement Project opened along the entire route, cutting and tunneling through the treacherous coastal section from Suao to Chongde, reducing travel from 2.5 hours to 1 hour — while simultaneously igniting environmental controversy over how much natural cost is worth paying for transportation convenience, a debate with no consensus.[^23]
+![Entrance to the Hsuehshan Tunnel on National Freeway 5, a vehicle entering the tunnel, red-and-white management buildings beside the portal on the hillside](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-> **Curator's Note**
-> The Central Mountain Range is transportation planning's "non-negotiable parameter." Every cross-mountain tunnel multiplies construction costs and extends timelines by more than a decade. That is why the HSR runs along the western plain (flat ground), why north-south speed so dramatically outpaces east-west speed, and why Hualien and Taitung still have no freeway. Geography determines path dependency.
+_The Hsuehshan Tunnel portal in 2008, two years after opening. 12.9 km through the mountain's belly, turning the Taipei–Yilan trip from going over the mountain to going through it. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-## The HSR: A Political Gamble on Japan
+This geographic wall dictated the priority of every major transportation project. Before the Hsuehshan Tunnel opened in 2006, Taipei to Yilan meant detouring via the Northern Cross-Island Highway or taking the North-link Railway—nearly two hours by car. The Hsuehshan Tunnel, 12.9 km long and then Asia's second-longest road tunnel, compressed that to 40 minutes[^22]. When the Suhua Improvement fully opened in 2020, the treacherous coastal stretch between Su'ao and Chongde was straightened and tunnelled, shrinking 2.5 hours to one—but simultaneously sparking environmental controversy: how much nature should be sacrificed for transport convenience remains unresolved[^23].
 
-Taiwan's High Speed Rail, which opened in 2007, is the island's most expensive act of self-compression — squeezing the 394 km between Taipei and Kaohsiung into 90 minutes.
+```tw-slope
+Hsuehshan Tunnel (2006) and Suhua Improvement (2020), each cutting travel time by over 60 % (minutes)
+Before opening | After opening
+Taipei → Yilan | 120 | 40
+Su'ao → Chongde | 150 | 60
+Source: National Freeway 5 Hsuehshan Tunnel, Provincial Highway 9 Suhua Improvement project data (compiled from Wikipedia entries)
+```
 
-But the HSR story does not begin with opening day. In 1997, the Taiwan High Speed Rail Corporation initially chose the European TGV system (French-core technology). In 2000, in a decision-making process that remains controversial, the system was switched to Japanese Shinkansen technology.[^2] The official rationale was "safety and earthquake resistance" — Taiwan sits on the Pacific Ring of Fire, and the Shinkansen's seismic track record was incomparable to European systems. Political observers noted, however, that the decision came during a period of warming Taiwan-Japan relations and tensioning cross-strait relations — technical choice overlaid with diplomatic calculation.
+> **📝 Curator's Note**
+> The Central Mountain Range is the "non-negotiable parameter" of Taiwan's transportation construction. Every cross-mountain tunnel multiplies cost and adds a decade-plus to the schedule. That is why the HSR runs the western corridor (flatlands), why north–south speed far exceeds east–west speed, and why Hualien–Taitung still has no freeway. Geography dictated path dependence.
 
-Whatever the reason, the result was this: Taiwan became the first place outside Japan to use Shinkansen technology.
+## High Speed Rail: A Political Gamble Choosing Japan
 
-The HSR runs 12 stations along Taiwan's western plain (including Miaoli, Changhua, and Yunlin stations added in 2025). In 2024 it carried approximately 78.25 million passengers — a daily average of 214,000 — both figures setting all-time records.[^3] Since opening, cumulative ridership approaches 1 billion.[^4]
+The Taiwan High Speed Rail (HSR), opened in 2007, is the island's most expensive act of self-compression: squeezing the 394 km from Taipei to Kaohsiung into 90 minutes.
 
-> **Curator's Note**
-> What the HSR truly changed was not travel time — it was people's imagination of where to live. "Live in Taichung, work in Taipei" went from impossible to everyday. Property prices in Taoyuan, Hsinchu, and Taichung along the HSR corridor were repriced accordingly. One railway changed an island's residential map.
+But the HSR story did not begin at opening. In 1997, the Taiwan High Speed Rail Corporation initially selected the European Union's TGV system (French technology at its core). In 2000, in a decision-making process still controversial today, the system was switched to the Japanese Shinkansen[^2]. The official rationale was "safety and seismic resilience"—Taiwan sits on the Pacific Ring of Fire, and the Shinkansen's earthquake record was unmatched by European systems. Political observers, however, note the decision came at a moment of warming Taiwan–Japan relations and tense cross-Strait relations; behind the technical choice lay diplomatic calculation.
 
-## Taipei MRT: Precision Ballet Underground
+Whatever the cause, the result: Taiwan became the first place outside Japan to adopt Shinkansen technology.
 
-In 1996, the Taipei MRT opened.[^5] For a city once notorious for traffic jams, this was a turning point.
+The HSR runs 12 stations along the western plain (including the Miaoli, Changhua, and Yunlin stations added in 2025). In 2024 it carried roughly 78.25 million passengers for the year, averaging 214,000 daily—both all-time records[^3]. Cumulative ridership since opening approaches 1 billion[^4].
 
-Today the Taipei MRT has 6 main lines, 117 stations, 131 km total length, and carries more than 2 million passengers daily.[^6] During rush hour at Taipei Main Station, you witness an almost unbelievable efficiency of human flow — tens of thousands of people transferring, exiting, and entering an underground space, barely brushing against each other.
+```tw-stat
+HSR 2024 ridership, rewriting records since opening
+78.25 million | 2024 annual passengers | all-time high
+214,000 | 2024 daily average passengers | all-time high
+nearly 1 billion | cumulative passengers since opening | as of early 2026
+Source: Economic Daily News 2024 HSR ridership report; Taiwan HSR official website
+```
 
-The Taipei MRT's cleanliness is legendary among Asian metro systems. Eating and drinking in carriages is prohibited (violators fined NT$1,500–7,500), a rule strictly enforced from day one and unrelaxed for thirty years.[^7] What surprises foreign visitors most is not the speed — it is the quiet. No one speaks loudly on the phone. No one eats. Platform floors are clean enough to sit on.
+> **📝 Curator's Note**
+> What the HSR truly changed was not travel time but people's imagination of "where to live." "Live in Taichung, work in Taipei" went from impossible to routine. Housing prices along the HSR corridor—Taoyuan, Hsinchu, Taichung—were repriced accordingly. One railway rewrote an island's residential map.
 
-Kaohsiung's MRT and light rail took a different path. The Kaohsiung circular light rail winds through the harbor city's streets, running mostly at grade — connecting the Love River, the Pier-2 Art District, and Dream Mall. It does not chase Taipei MRT's speed; it moves more like a city walking trail.[^8]
+## Taipei Metro: Precision Ballet Underground
 
-> **"The Taipei MRT taught Taiwanese people to queue. Before the MRT, Taiwanese people did not queue."**
+![Taipei Main Station Metro Red Line platform level, passengers moving toward escalators and exits, ceiling hung with transfer signs and station name signage](/article-images/lifestyle/taipei-main-station-mrt-2026.webp)
 
-## 14 Million Scooters: The Island's True Blood Vessels
+_February 2026, Taipei Main Station Metro Red Line platform level. This is the transfer hub of the Tamsui–Xinyi and Bannan lines; tens of thousands cross the same underground layer at peak. Photo: Bigmorr. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Platform%201%20%26%202,%20MRT%20Taipei%20Main%20Station%2020260207.jpg)._
 
-If the MRT is an artery and the HSR is the aorta, then scooters are the capillaries spread across the entire body — and there are enough of them to take your breath away.
+In 1996, the Taipei Metro opened[^5]. For a city once notorious for gridlock, it was a turning point.
 
-Taiwan has over 14 million registered scooters — roughly 678 per 1,000 people — making it one of the highest scooter-density places in the world.[^9]
+Today the Taipei Metro has 6 main lines, 117 stations, 131 km total length, and carries over 2 million passengers daily[^6]. At peak hour in Taipei Main Station you witness staggering human-flow efficiency—tens of thousands transferring, exiting, entering in the same subterranean space, almost never colliding.
 
-Every morning at major intersections across Taiwan's cities, the same scene plays out: when the light turns red, hundreds of scooters pack tightly in front of the stop line; when the light turns green, they all launch simultaneously, like a silent riot. Foreign visitors film this and put it on YouTube — they call it the "scooter waterfall."[^10]
+The Taipei Metro's cleanliness is legendary among Asian systems. Eating and drinking are banned in carriages (fines NT$1,500–7,500), a rule strictly enforced from day one and never relaxed in thirty years[^7]. What foreign visitors find most surprising is not speed but silence—no loud phone calls, no eating, platform floors clean enough to sit on.
 
-Scooters are not a transportation choice for Taiwanese people — they are the result of Taiwanese city design. Narrow alleys, sparse parking, bus networks that don't reach everywhere — where cars can't go and buses don't come, scooters are the only solution. Night market vendors use them to haul supplies, students use them to make 8 a.m. classes, delivery riders use them to weave across entire cities.
+The Kaohsiung Metro and Light Rail took a different path. The Kaohsiung Circular Light Rail weaves through the harbor city's streets, mostly at grade, linking the Love River, the Pier-2 Art Center, and Dream Mall. It does not chase speed like the Taipei Metro; it feels more like a city's promenade[^8].
 
-> **Contested Territory**
-> Scooter "road rights" are among the most sensitive topics in Taiwan's transportation policy. Scooter riders have long been required to use dedicated scooter lanes and to execute "two-stage left turns" (no direct left turn — go straight first, then turn). Critics call these restrictions "martial law for scooters."[^11] Supporters argue they are safety measures; opponents point out these rules came from 1960s regulatory thinking, long outdated. In 2023, traffic fatalities in Taiwan exceeded 3,000, with scooters accounting for the largest share — reformers and conservatives each cite this number to support their positions.[^12]
+> **✦** "The Taipei Metro taught Taiwanese to queue. Before the Metro, Taiwanese didn't queue."
 
-## Gogoro: An Electric Revolution Ignited in Taiwan by a Hong Konger
+## Fourteen Million Scooters: The Island's True Capillaries
 
-In 2015, a green electric scooter appeared on Taipei's streets. No fuel. No charging — you push your dead battery into a roadside swap station, pull out a full one six seconds later, and ride away.[^13]
+![Taipei Guanqian Road intersection, dozens of scooters lined up at the stop line waiting for red light, traffic police standing at intersection, National Taiwan Museum dome in distance](/article-images/lifestyle/scooters-guanqian-road-2007.webp)
 
-This was Gogoro, Taiwan's homegrown electric scooter brand. Its founder, Horace Luke, is a Hong Kong-born, American-raised designer who worked at Microsoft on the original Xbox and served as Chief Innovation Officer at HTC. In 2011 he came to Taiwan and decided to tackle a problem no one in the world had solved: how to make electric scooters as convenient as filling up with gas.[^14]
+_8:41 a.m. on a weekday in May 2007, the scooter horde at Taipei's Guanqian Road intersection waiting for the light. The dome in the distance is the National Taiwan Museum. Photo: Jim Epler. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg)._
 
-His answer was a battery-swap network — not selling you a battery, but selling you the right to swap. By 2025, Gogoro had built over 2,500 GoStation swap stations across Taiwan — denser than gas stations in many cities.[^15] In 2022, Gogoro listed on the Nasdaq, becoming Taiwan's first unicorn startup to go public in the US.[^16]
+If the Metro is arteries and the HSR the aorta, scooters are the capillaries reaching every corner—and there are so many they suffocate.
 
-But Gogoro's challenges are real: sustained losses, high battery costs, resistance from traditional scooter shops, consumer hesitation about subscription models. Electric scooters hold around 10% of Taiwan's market share — a long way from replacing combustion engines.[^17]
+Registered scooters in Taiwan exceed 14 million, roughly 678 per 1,000 people, one of the highest scooter densities on Earth[^9].
 
-> **Did You Know**
-> Gogoro deliberately designed its swap stations to look like vending machines rather than gas stations — because their target users were young riders and women, not the traditional scooter shop clientele. This design philosophy came from Horace Luke's consumer electronics experience at Microsoft and HTC.
+Every morning, the same scene plays out at major intersections across Taiwan's cities: at red lights, hundreds of scooters pack tight behind the stop line; the instant green flashes, they all surge forward together, a silent riot. Foreigners film this and post it on YouTube, calling it the "scooter waterfall"[^10].
+
+Scooters are not a Taiwanese transportation choice; they are the result of Taiwanese urban design. Narrow alleys, scarce parking, insufficient bus networks—where cars cannot go and buses do not reach, scooters are the only answer. Night-market vendors haul ingredients on them, students race to 8 a.m. classes, delivery riders thread the entire city.
+
+> **⚠️ Contested Viewpoint**
+> Scooter "right of way" is one of the most sensitive issues in Taiwan's transport policy. Riders have long been confined to "scooter lanes" and forced to execute "two-stage left turns" (cannot turn left directly; must go straight then turn), restrictions criticised as "scooter martial law"[^11]. Supporters cite safety; opponents argue the rules stem from 1960s control-minded thinking and are long obsolete. In 2023 Taiwan's traffic fatalities exceeded 3,000, with scooters accounting for the largest share; reformers and conservatives each wield the number to back their stance[^12].
+
+## Gogoro: A Hongkonger's Electric Revolution Launched in Taiwan
+
+In 2015, a green electric scooter appeared on Taipei streets. No petrol, no plug-in charging—you push the depleted battery into a roadside swap station, six seconds later pull out a full one, and ride off[^13].
+
+This is Gogoro, a home-grown Taiwanese electric scooter brand. Founder Horace Luke (陸學森) was born in Hong Kong, raised in the US, a designer who worked on the original Xbox at Microsoft and served as Chief Innovation Officer at HTC. In 2011 he came to Taiwan to tackle a problem no one worldwide had solved: how to make electric scooters as convenient as refuelling[^14].
+
+His answer: a battery-swapping network—don't sell the battery, sell the right to swap. As of 2025, Gogoro has deployed over 2,500 GoStation swap stations across Taiwan, denser than petrol stations in many cities[^15]. In 2022 Gogoro listed on the US Nasdaq, becoming Taiwan's first unicorn startup to IPO in America[^16].
+
+![Gogoro GoStation swap station in a parking lot, white cabinets filled with green battery slots, touchscreen in the middle](/article-images/lifestyle/gogoro-gostation-2020.webp)
+
+_April 2020, a GoStation at the Minsheng Booster Pump Station parking lot. Riders insert the dead battery into an empty slot, pull out a charged one. Photo: 玄史生. [CC0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg).\_
+
+But Gogoro's challenges are real: persistent losses, high battery costs, resistance from traditional scooter shops, consumer hesitation over subscription models. Electric scooters hold roughly 10 % market share in Taiwan; replacing petrol scooters remains a long road[^17].
+
+> **💡 Did You Know**
+> Gogoro deliberately designed swap stations to look like vending machines, not petrol stations—because their target users are young people and female riders, not traditional scooter-shop clientele. This design philosophy comes from Luke's consumer-electronics experience at Microsoft and HTC.
 
 ## YouBike: The Orange Answer to the Last Mile
 
-In 2012, a row of orange bicycles appeared on Taipei's streets. This was YouBike, Taiwan's public bike-share system.[^18]
+In 2012, rows of orange bicycles appeared on Taipei streets. This was YouBike, Taiwan's take on public bike-share[^18].
 
-By early 2026, Taipei City alone had 1,745 YouBike stations.[^19] You tap your EasyCard or phone to borrow a bike, ride to a station near your destination, and return it. The first 30 minutes cost NT$5 — essentially free.
+As of early 2026, Taipei City alone has 1,745 YouBike stations[^19]. Tap your EasyCard or phone to unlock, ride to a station near your destination, return it. First 30 minutes NT$5—effectively free.
 
-YouBike solved the "last mile" problem of public transit. The 800 meters from the MRT station to your home, the three alleys between the bus stop and the office — distances public transit cannot cover, too far to walk, too extravagant for a taxi. YouBike fits precisely into that gap.
+YouBike solved the "last mile" of mass transit. The 800 m from the Metro station to your home, the three alleys from the bus stop to the office—distances mass transit doesn't reach, too far to walk, too short for a taxi. YouBike slots perfectly into that gap.
 
-YouBike 2.0 eliminated the need for underground cable connections, allowing stations to be installed more flexibly anywhere. The result was an explosion of stations — almost every MRT exit now has a row of orange bikes waiting.
+The launch of YouBike 2.0 eliminated the need for stations to connect to underground cables, allowing flexible placement anywhere. Result: station counts exploded; nearly every Metro exit now has a row of orange bikes waiting.
 
-## EasyCard: One Card to Rule the Island
+## EasyCard: One Card Unifies the Whole Island
 
-The EasyCard (悠遊卡), launched in 2002, is arguably Taiwan's most successful transportation digitalization product.[^20]
+The EasyCard, launched in 2002, may be the most successful product of Taiwan's transport digitalisation[^20].
 
-One thin card: ride the MRT, bus, HSR, ferry; rent a YouBike; buy coffee at a convenience store; pay at a parking lot. More than 98% of Taiwanese people own at least one EasyCard. It is not merely a transit card — it is almost a second ID.
+One thin card rides the Metro, buses, HSR, ferries, rents YouBikes, buys coffee at convenience stores, pays for parking. Over 98 % of Taiwanese own at least one EasyCard. It is not just a transport card; it is practically a second ID.
 
-EasyCard's success rests on a simple logic: rather than requiring every system to build its own payment, use one card to link all systems. This sounds obvious, but before EasyCard, Taipei's MRT used tokens, buses used coins, the HSR used paper tickets — every vehicle change meant reaching for money again.
+The EasyCard's success rests on a simple logic: instead of making each system build its own payment, use one card to link them all. Sounds obvious now, but before the EasyCard the Metro used tokens, buses took coins, the HSR used paper tickets—every mode change meant fishing for money again.
 
-The south's iPASS plays a similar role, and the two systems now interoperate. Mobile payment (Apple Pay, Google Pay, LINE Pay) is gradually integrating, making "leave home without a wallet" a genuine possibility in Taiwan.
+The southern iPASS plays a similar role; the two are now interoperable. Mobile payments (Apple Pay, Google Pay, LINE Pay) are progressively integrated, making "leaving home without a wallet" a reality in Taiwan.
 
-## How Taiwanese People Move: A Jigsaw
+## How Taiwanese Move: A Mosaic
 
 A Taipei office worker's commute might look like this:
 
-Borrow a YouBike at the door → ride 5 minutes to the MRT station → ride 20 minutes on the MRT to downtown → walk 3 minutes to the office. One EasyCard for the entire journey.
+Grab a YouBike at the doorstep → 5-minute ride to the Metro station → 20 minutes on the Metro to downtown → 3-minute walk to the office. One EasyCard tap for the whole journey.
 
-A Taichung sales rep's business trip might look like this:
+A Taichung salesperson's business trip to Taipei might look like this:
 
-Ride a scooter to the HSR station → take a 47-minute HSR to Taipei → transfer to the MRT at the station → finish afternoon meetings and take the HSR back to Taichung → ride the scooter home. Same-day round trip.
+Scooter to the HSR station → 47 minutes on the HSR to Taipei → transfer to Metro → afternoon meetings done, HSR back to Taichung → scooter home. Round trip in a single day.
 
-This "jigsaw commuting" is the hallmark of Taiwan's transportation system — no single mode can complete all journeys independently, but all modes assembled together cover every corner of the island.
+This "mosaic commute" is the signature of Taiwan's transport system—no single tool completes every journey, but all tools pieced together cover every corner of the island.
 
-Imperfect, but functional. Sometimes crowded, sometimes slow, sometimes dangerous (Taiwan's traffic fatality rate is above average among developed countries). But this system allows 23 million people to reach each other every day across an island 394 km long.
+Imperfect, but it works. Sometimes crowded, sometimes slow, sometimes dangerous (Taiwan's traffic fatality rate is high among developed economies). Yet this system lets 23 million people on a 394 km-long island reach each other every day.
 
-The rough 1946 decision that switched every vehicle overnight — seventy years later it grew into HSR, MRT, YouBike, Gogoro, and EasyCard. The tools all changed. But that spirit of "never mind, let's get moving and figure it out" — that has never changed from day one.
+That brutal 1946 overnight decision to flip the traffic side—seventy years later it grew into the HSR, Metro, YouBike, Gogoro, EasyCard. The tools all changed, but the "damn it, just get on the road" spirit has not changed since day one.
 
-## Taoyuan Airport and Kaohsiung Port: The Island's Two Gates
+```tw-timeline
+Eighty years of Taiwan repeatedly deciding how it moves
+1946 | Overnight switch to right-hand traffic | 8 June, entire island flipped from left to right[^1]
+1996 | Taipei Metro opens | Muzha Line begins service 28 March[^5]
+2002 | EasyCard launches | One card links Metro, buses, later convenience stores[^20]
+2006 | Hsuehshan Tunnel opens | Taipei–Yilan from ~2 hours to 40 minutes[^22]
+2007 | HSR opens | Taipei–Kaohsiung compressed to ~90 minutes[^2]
+2012 | YouBike hits streets | Fills the last mile from Metro station to doorstep[^18]
+2015 | Gogoro swap stations | Six seconds for a fresh battery, replaces refuelling[^13]
+2020 | Suhua Improvement fully opens | Su'ao–Chongde from 2.5 hours to 1 hour[^23]
+Source: footnotes compiled from each section of this article
+```
 
-While land networks connect the interior of Taiwan, the island's connection to the world relies on two gates: Taoyuan International Airport and Kaohsiung Port.
+## Taoyuan Airport and the Port of Kaohsiung: The Island's Two Gates
 
-Taoyuan International Airport is Taiwan's largest international airport. In 2024, it handled approximately 44 million passengers, ranking 35th among airports globally[^24]. The main construction of Terminal 3, Phase 1, was completed by the end of 2025 and has entered the testing phase, with expected operation in the second half of 2026; once fully completed, airport capacity will increase from 45 million to 82 million passengers annually, placing Taiwan back into the competitive arena for Asian aviation hubs[^25]. Taipei City is also served by Songshan Airport, which handles domestic and cross-strait routes, while the south relies on Kaohsiung's Siaogang Airport—these three airports, along with several offshore island airports, cover all of Taiwan's external flight requirements.
+The land network stitches Taiwan together internally, but the island's connection to the world runs through two gates: Taoyuan International Airport and the Port of Kaohsiung.
 
-The maritime story is even more dramatic. From the 1980s to the 2000s, Kaohsiung Port was once the world's third-largest container port, trailing only Hong Kong and Singapore, serving as a pillar of Asian shipping[^26]. However, after 2000, Chinese ports rose rapidly, and Kaohsiung Port was overtaken one by one by Shanghai, Ningbo, Shenzhen, Guangzhou, and Qingdao. In 2024, Kaohsiung Port's global ranking fell to 18th, with a container throughput of approximately 9.43 million TEU[^27]. This shift in ranking reflects more than just the port itself—it is a side effect of Taiwan's economic structure shifting from being the "world's factory" toward becoming a "semiconductor supply chain hub." Meanwhile, Keelung Port has transformed into a cruise homeport, hosting over 100 international cruise ships in 2024, making it one of Asia's emerging cruise nodes[^28].
+Taoyuan Airport is Taiwan's largest international gateway. 2024 passenger throughput ~44 million, global airport rank 35[^24]. Terminal 3 Phase 1 main construction completed end of 2025, entering testing; scheduled to open second half of 2026. Upon full completion airport capacity will rise from 45 million to 82 million passengers annually, putting Taiwan back in the Asian hub competition[^25]. Taipei Songshan Airport handles domestic and cross-Strait flights; Kaohsiung International Airport serves the south—three main airports plus several outlying-island airports cover all of Taiwan's external aviation needs.
+
+The maritime story is more dramatic. From the 1980s to the 2000s, the Port of Kaohsiung was the world's third-largest container port, behind only Hong Kong and Singapore, a pillar of Asian shipping[^26]. But after 2000 Chinese ports surged; Kaohsiung was overtaken one by one by Shanghai, Ningbo–Zhoushan, Shenzhen, Guangzhou, Qingdao. In 2024 Kaohsiung fell to global rank 18, container throughput ~9.43 million TEU[^27]. This ranking shift reflects more than the port itself—it is a side-effect of Taiwan's economic structure pivoting from "world's factory" to "semiconductor supply-chain hub." The Port of Keelung reinvented itself as a cruise home port; 2024 saw over 100 international cruise calls, making it one of Asia's emerging cruise nodes[^28].
 
 > **⚠️ Structural Observation**
-> Taiwan's external transportation is imbalanced: a single airport in Taoyuan handles 80% of international air volume, while a single port in Kaohsiung handles 60% of container traffic. This "single gate" design means the fates of both the Taoyuan Aerotropolis and the Kaohsiung Port area are directly tied to changes in Taiwan's industries. When TSMC decided to build a factory in Arizona, business passenger flow at Taoyuan Airport decreased accordingly. Infrastructure has moved beyond a mere service economy role—it is being redefined alongside the economy.
+> Taiwan's external transport imbalance: aviation—Taoyuan alone handles 80 % of international passengers; maritime—Kaohsiung alone handles 60 % of containers. This "single big gate" design ties the fates of the Taoyuan Aerotropolis and the Kaohsiung port zone directly to Taiwan's industrial shifts. When TSMC decides to build fabs in Arizona, Taoyuan's business traffic drops too. Infrastructure exceeds its role as economic servant—it gets redefined along with the economy.
 
 ```tw-map
-Replay August 6, 2026: Flights and ships around Taiwan follow real tracks; trains across the island follow schedules
-Flights and Ships: Around Taiwan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
-Rail Across Taiwan: TRA, HSR, MRT | rail | 120.9,23.8,7 | 2026-08-06 8
-Source: Mini Taiwan Pulse (Migu); Ministry of Transportation TDX schedules, AIS ship signals, FlightRadar24 tracks
+Replay 6 August 2026: flights and ships around Taiwan from real tracks, all island trains from timetables
+Flights & ships: Taiwan periphery | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+All-island rail: TRA, HSR, Metro | rail | 120.9,23.8,7 | 2026-08-06 8
+Source: Mini Taiwan Pulse (Migu); MOTC TDX timetables, AIS vessel signals, FlightRadar24 tracks
 ```
 
 **Further Reading**:
 
-- [Taiwan's Bus System](/en/lifestyle/taiwan-bus-system) — How "people without steering wheels" move on a scooter island, and the story of how this system is collapsing in rural areas first.
-- [Taiwan's Convenience Store Culture](/en/lifestyle/convenience-store-culture) — Another piece of infrastructure that, like the transportation system, never stops for 24 hours.
-- [Taiwan's Scooter Culture](/en/lifestyle/taiwan-scooter-culture) — The urban design, class politics, and road rights wars behind 14 million scooters.
-- [Development of Taiwan's EV Industry Chain](/en/technology/taiwan-electric-vehicle-industry-chain) — Beyond Gogoro, Taiwan's role in the global electric vehicle supply chain.
-- [Geographical Features and Formation of Taiwan](/en/geography/geography-and-geology) — The Central Mountain Range and the tectonic origins of the east-west divide.
+- [Taiwan's Bus System](/en/lifestyle/taiwan-bus-system) — How people without handlebars move on the scooter island, and the story of a system collapsing first in the peripheries
+- [Taiwan Convenience Store Culture](/en/lifestyle/convenience-store-culture) — Another 24/7 infrastructure that never stops, just like the transport system
+- [Taiwan Scooter Culture](/en/lifestyle/taiwan-scooter-culture) — Urban design, class politics, and the road-rights war behind 14 million scooters
+- [Taiwan EV Supply Chain Development](/en/technology/taiwan-electric-vehicle-industry-chain) — Beyond Gogoro, Taiwan's role in the global EV supply chain
+- [Taiwan's Insular Geography: Features and Formation](/en/geography/geography-and-geology) — The Central Mountain Range, the east–west divide, and their plate-tectonic origins
 
 ## Open Data
 
-The government open data below lets you verify or rebut the claims in this article. Links point to persistent pages on [data.gov.tw](https://data.gov.tw/); readers working with AI can also query the same datasets through Taiwan's open data MCP gateway, [Twinkle Hub](https://hub.twinkleai.tw/).
+The government open datasets below let you verify—or overturn—the arguments in this article. Links point to persistent pages on [data.gov.tw](https://data.gov.tw/); readers working with AI can also query the same datasets via Taiwan's open-data MCP gateway [Twinkle Hub](https://hub.twinkleai.tw/).
 
-- [Motor Vehicle Registration Statistics](https://data.gov.tw/dataset/14208) (Highway Bureau, MOTC, updated monthly) — The 14 million scooters and 678-per-1,000-people density cited in this article come from these monthly registration counts; you can compute that still-climbing curve yourself
-- [Taoyuan City A1 and A2 Road Traffic Accidents — Annual Casualties](https://data.gov.tw/dataset/25932) (Taoyuan City Police Bureau, updated annually) — The article's "over 3,000 traffic deaths in 2023" is the national figure; this is the 24-year casualty series for a single special municipality, the local resolution of the same curve
+- [Motor Vehicle Registration Statistics](https://data.gov.tw/dataset/14208) (Directorate General of Highways, MOTC, monthly) — The 14 million scooters and 678 per 1,000 density cited in the text; monthly registration numbers here let you trace the still-climbing curve yourself
+- [Taoyuan City Class A1 & A2 Road Traffic Accident Annual Statistics—Casualties](https://data.gov.tw/dataset/25932) (Taoyuan City Police Department, annual) — The "2023 traffic deaths exceed 3,000" figure is national; this is a single special municipality's 24-year casualty series, local-resolution view of the same curve
+
+## Image Sources
+
+All 5 CC/public-domain images in this article are cached in `public/article-images/lifestyle/`, no hotlinking to source servers:
+
+- [Taiwan HSR 700T train, Baguashan section (lead image)](https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg) — Photo: Rsa, 2013-09-07, CC BY-SA 3.0, Wikimedia Commons
+- [Hsuehshan Tunnel portal](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg) — Photo: pacificmorningpost, 2008-06-25, CC BY 2.0, Wikimedia Commons (originally on Flickr)
+- [Taipei Main Station Metro Red Line platform level](https://commons.wikimedia.org/wiki/File:Platform_1_%26_2,_MRT_Taipei_Main_Station_20260207.jpg) — Photo: Bigmorr, 2026-02-07, CC BY-SA 4.0, Wikimedia Commons
+- [Scooter horde at Guanqian Road intersection waiting for red light](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg) — Photo: Jim Epler, 2007-05-15, CC BY 2.0, Wikimedia Commons (originally on Flickr)
+- [Gogoro GoStation swap station](<https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg>) — Photo: 玄史生, 2020-04-03, CC0, Wikimedia Commons (originally on Flickr)
 
 ## References
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Taiwan switched from left-hand to right-hand traffic on June 8, 1946, to conform with Nationalist government standardization
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — 8 June 1946 Taiwan switched from left-hand to right-hand traffic, aligning with Nationalist government unification decree
 
-[^2]: [Taiwan High Speed Rail — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — The 2000 decision switching from the European TGV to Japanese Shinkansen technology
+[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — 2000 decision process switching from European TGV system to Japanese Shinkansen
 
-[^3]: [Economic Daily News: HSR ridership breaks records](https://money.udn.com/money/story/8888/7723056) — 2024 full-year ridership 78.25 million, daily average 214,000
+[^3]: [Economic Daily News: HSR Ridership Explodes, Surpasses Pre-pandemic Peak](https://money.udn.com/money/story/8888/7723056) — 2024 full-year ridership 78.25 million, daily average 214,000
 
-[^4]: [Taiwan High Speed Rail official website: Corporate Information](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Cumulative ridership approaching 1 billion (as of early 2026)
+[^4]: [Taiwan HSR Official Website: Corporate Information](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Cumulative ridership approaching 1 billion (as of early 2026)
 
-[^5]: [Taipei MRT — Wikipedia (zh)](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Wenshan Line opened March 28, 1996
+[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — 28 March 1996 Muzha Line opens
 
-[^6]: [Taipei Rapid Transit Corporation official website](https://www.metro.taipei/) — 117 stations, 131.1 km, daily ridership over 2 million
+[^6]: [Taipei Rapid Transit Corporation Official Website](https://www.metro.taipei/) — 117 stations, 131.1 km, daily ridership over 2 million
 
-[^7]: Food and drink prohibition in Taipei MRT has been in effect since opening in 1996; violation incurs fines of NT$1,500–7,500. Long-standing social consensus in Taiwan.
+[^7]: Taipei Metro food/drink ban enforced since 1996 opening, fines NT$1,500–7,500. Long-standing social consensus in Taiwan
 
-[^8]: [Kaohsiung Light Rail — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Circular light rail route and operations overview
+[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Circular Light Rail route and operations overview
 
-[^9]: Taiwan has approximately 14 million registered scooters, roughly 678 per 1,000 people. Source: Directorate General of Highways, MOTC statistics
+[^9]: Taiwan scooter registrations ~14 million, ~678 per 1,000 people. Source: Directorate General of Highways statistics
 
-[^10]: "Scooter waterfall" is a common term used by foreign tourists and social media for Taiwan's intersection scooter swarms; related videos widely circulated on YouTube
+[^10]: "Scooter waterfall" is a common term by foreign tourists and social media for Taiwan intersection scooter hordes; related videos widely circulated on YouTube
 
-[^11]: [Plain Law Movement: Scooter Road Rights — Breaking Scooter Martial Law?](https://opinion.udn.com/opinion/story/10043/6442871) — Historical context and reform debate for Taiwan's scooter road-use restrictions
+[^11]: [Legal Plain Language: Scooter Rights Special—Breaking Scooter Martial Law?](https://opinion.udn.com/opinion/story/10043/6442871) — Analysis of historical context and reform debate on Taiwan scooter restrictions
 
-[^12]: Taiwan traffic fatalities in 2023 approximately 3,000, above average for developed countries. Scooter accidents account for the largest share. Exact figures should be verified via the MOTC Road Safety Information Platform.
+[^12]: 2023 Taiwan traffic fatalities ~3,000, high among developed economies. Scooter accidents account for the largest share. Exact figures per MOTC Road Safety Information Query System
 
-[^13]: [Gogoro official website](https://www.gogoro.com/) — Battery swap system description and GoStation deployment information
+[^13]: [Gogoro Official Website](https://www.gogoro.com/) — Battery swap system description and GoStation deployment info
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Horace Luke career: Nike → Microsoft Xbox → HTC Chief Innovation Officer → founded Gogoro in 2011
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Luke background: Nike → Microsoft Xbox → HTC CIO → 2011 founded Gogoro
 
-[^15]: Gogoro GoStation swap stations exceeded 2,500 as of 2025. Source: Gogoro official data
+[^15]: Gogoro GoStation count exceeds 2,500 as of 2025. Source: Gogoro official data
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Listed on Nasdaq in April 2022; first unicorn startup from Taiwan to go public in the US
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — April 2022 US Nasdaq listing, Taiwan's first unicorn startup to IPO in America
 
-[^17]: Taiwan electric scooter market share approximately 10% (2024 estimate); Gogoro's sustained losses are public financial reporting information
+[^17]: Taiwan electric scooter market share ~10 % (2024 estimate); Gogoro persistent losses per public financial reports
 
-[^18]: [YouBike official website](https://www.youbike.com.tw/) — System introduction and station information
+[^18]: [YouBike Official Website](https://www.youbike.com.tw/) — System introduction and station info: see original link content
 
-[^19]: [YouBike Operations](https://www.youbike.com.tw/region/taipei/operation/) — Taipei City station count approximately 1,745 as of March 2026
+[^19]: [YouBike Operational Results](https://www.youbike.com.tw/region/taipei/operation/) — Taipei City station count ~1,745 as of March 2026
 
-[^20]: [EasyCard — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Launched 2002, integrating MRT, buses, convenience stores, and diverse payment uses
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Launched 2002, integrates Metro, buses, convenience stores, diverse payments
 
-[^21]: [Taiwan — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Central Mountain Range approximately 273 km long, area 36,193 sq km, east-west width approximately 144 km, and other basic geographic data
+[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Central Mountain Range length ~273 km, area 36,193 km², east–west width ~144 km, basic geographic data
 
-[^22]: [Snow Mountain Tunnel — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12.9 km long, opened 2006, core infrastructure of National Highway No. 5 (Jiang Wei-shui Freeway); reduced Taipei-Yilan travel time from approximately 2 hours to 40 minutes
+[^22]: [Hsuehshan Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12.9 km, opened 2006, core project of National Freeway 5 Chiang Wei-shui Expressway, cut Taipei–Yilan from ~2 hours to 40 minutes
 
-[^23]: [Suhua Improvement Project — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Fully opened 2020; Suao-to-Chongde section travel time reduced from 2.5 hours to 1 hour; includes engineering and environmental controversy
+[^23]: [Suhua Improvement — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Fully opened 2020, Su'ao–Chongde from 2.5 hours to 1 hour, includes engineering and environmental controversy
 
-[^24]: [Taoyuan International Airport — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024 passenger throughput approximately 44 million; Taiwan's largest international airport
+[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024 passenger throughput ~44 million, Taiwan's largest international airport
 
-[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Including construction progress and plan to increase total airport capacity to 82 million upon full completion
+[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Includes construction progress and plan for full-completion capacity rise to 82 million
 
-[^26]: [Kaohsiung Port — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Including historical narrative of ranking as world's third-largest container port during 1980s–2000s
+[^26]: [Port of Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Includes 1980s–2000s history as world's third-largest container port
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Global container port rankings; Kaohsiung ranked 18th in 2024 with approximately 9.43 million TEU annual throughput (verify with official announcements for exact year)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Global container port ranking, 2024 Kaohsiung rank 18, annual throughput ~9.43 million TEU (specific annual ranking per official announcement)
 
-[^28]: [Keelung Port — Wikipedia (zh)](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Including cruise homeport transformation strategy and 2024 international cruise call records
+[^28]: [Port of Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Includes cruise home port transformation strategy and 2024 international cruise call record
