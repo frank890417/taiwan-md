@@ -3,9 +3,9 @@ title: 'TERMINOLOGY-TRENDS-PIPELINE'
 description: '用語保存計劃月度趨勢觀察 — SC 需求 → 多切面搜索 → 缺口對照 → 高信心入庫（≤20 條/輪）→ 月度趨勢報告。7 stage + 6 hard gate。'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.0'
-last_updated: 2026-08-04
-last_session: '2026-08-04-104614-支語研究（首輪 dogfood：30 agent 艦隊 559 搜索、49 詞條入庫）'
+current_version: 'v1.1'
+last_updated: 2026-12-04
+last_session: '2026-12-04 Threads 讀者貼文進化（Stage 2 開搜前先讀 §讀者現場，收成班轉來的讀者詞單）'
 sister_docs:
   - 'EVOLVE-PIPELINE.md'
   - 'DATA-REFRESH-PIPELINE.md'
@@ -74,7 +74,18 @@ routine」——而被指名的這條 routine 沒有任何步驟會讀到那句�
 同時釘一件事：`⚠️ 查證分歧誠信標註` 那串字在詞庫裡**多數代表查證已完成**（標註記錄結論），
 拿它當「還沒查」的記號會撈出 6/7 假陽性，所以欠條用自己的結構化欄位（REFLEXES #85）。
 
-**Stage 2 SWEEP**：6-8 個切面、每切面 10-15 次搜索。固定四切面：Threads「支語」搜尋現場
+**Stage 2 SWEEP**：開搜之前先讀**讀者現場**（v1.1，2026-12-04）：上一輪與本月的
+`reports/research/YYYY-MM/terminology-gap.md` §讀者現場。孢子收成班在動態頁看到讀者在自己
+帳號提到用語保存計畫時，會把貼文網址和讀者列的詞原樣轉到那裡（SPORE-HARVEST-PIPELINE v3.4
+§動態頁）。Threads 搜尋要登入、WebSearch 進不了 threads.com，這一節是 Threads 讀者現場進得來
+的唯一入口；單則 permalink 登出視角讀得到主文與頂層留言，拿到網址就回去讀原文，不只讀轉述。
+讀者列的詞照 Stage 3 雙防線查重、Stage 4 誤判四型同樣處理，查完在報告裡逐詞寫一句處置
+（入庫／已收／判不收的理由），讀者在場的那一輪要看得到結果。
+誕生：@66.koreantranslator 11-03 介紹用語保存計畫的貼文，作者留言列了十九個詞；收成班 11-04
+在動態頁看到、照「讀者自己帳號不回」沒打開，本 pipeline 11-05 那輪寫「Threads 切面零命中」。
+兩班各自照規則，詞沒有傳過來；12-04 主線轉來後才補查入庫。
+
+6-8 個切面、每切面 10-15 次搜索。固定四切面：Threads「支語」搜尋現場
 （瀏覽器或 site: 搜索）／PTT 近月新串／中國年度流行語榜單動態（咬文嚼字、百度沸點）／
 誤判鑑定案例（「X 是支語嗎」類討論）。機動切面依上輪報告的觀察挑（例：某類詞爆發、
 某傳播通道變化）。可用 sub-agent fan-out；工具額度是共享池，dispatch 前留預算
