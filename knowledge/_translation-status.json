@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T08:55:52+08:00",
-    "zhCommitHead": "dfa988cf3e",
+    "lastUpdated": "2026-12-04T09:30:35+08:00",
+    "zhCommitHead": "0e37f1deb6",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1200,
-        "fresh": 1136,
-        "stale": 26,
+        "fresh": 1137,
+        "stale": 25,
         "metadata_stale": 37,
         "missing": 1,
         "orphan": 0
@@ -6176,18 +6176,18 @@
         "de": {
           "path": "de/Music/taiwan-music-festival-culture.md",
           "translatedFrom": "Music/台灣音樂祭文化.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:05a94f16d833d02e",
-          "sourceBodyHash": "sha256:7c772c535d0e1d4c",
-          "translatedAt": "2026-09-16T11:57:45+08:00",
+          "sourceCommitSha": "a14b69e3c2",
+          "sourceContentHash": "sha256:fcba920b4b1dd60a",
+          "sourceBodyHash": "sha256:196678b77f10940a",
+          "translatedAt": "2026-12-03T20:05:24+08:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 20341,
+          "footnoteDefs": 10,
+          "bytes": 19720,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (10→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -41718,8 +41718,8 @@
           "sourceContentHash": "sha256:c319037b014f6d92",
           "sourceBodyHash": "sha256:e70331ca189709d8",
           "translatedAt": "2026-12-03T23:07:20.896444+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "0e37f1de",
+          "translationLastModified": "2026-12-04T08:55:52+08:00",
           "inferred": false,
           "footnoteDefs": 100,
           "bytes": 92398,
