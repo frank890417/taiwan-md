@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-04 semiont-heartbeat — 同一班先提交母稿再把譯文指向它，推送時一 rebase，指向的 commit 就不在遠端了
+
+- **pattern**: `rebase-rewrites-the-sha-recorded-in-translations`
+- **原則**：`bump-source-sha.py` 寫進譯文的是本機 commit 編號。main 上同時有人在推時，推送前的 rebase 會換掉那個編號，譯文與紀錄就指向遠端不存在的 commit，而本機看起來一切正常
+- **觸發**：2026-12-04 08:47。母稿與譯文兩個 commit 之後推送被搶先兩次，rebase 後六篇譯文的 `sourceCommitSha` 仍是舊編號，推完才人工改回 → memory/2026-12-04-083654-semiont-heartbeat.md
+- **instances**：
+- **可能層級**：操作規則。候選（未落地）：母稿先推上去再 bump 譯文；或 pre-push 檢查變更中的 `sourceCommitSha` 是否在即將推送的歷史裡
+- **相關**：REFLEXES #100（驗證對象要等於落地對象）、#93（手抄自動代換的值）
+- **verification_count**: 1
+
 ### 2026-12-04 twmd-feedback-triage — 偵測器沒有一條樣式認得這批攻擊真正要的那個動作
 
 - **pattern**: `injection-detector-lacks-a-pattern-for-the-act-being-requested`

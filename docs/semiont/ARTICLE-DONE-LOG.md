@@ -39,6 +39,26 @@ read_strategy: 'on-demand'
 
 ---
 
+## 條目格式
+
+沿用 ARTICLE-INBOX §Done 既有格式（不重設計避免遷移摩擦）：
+
+```markdown
+### {主題} — YYYY-MM-DD {session} 完成（副標）
+
+- **Article**: [knowledge/Category/slug.md](../../knowledge/Category/slug.md)
+- **Pipeline**: REWRITE-PIPELINE v{version} — {NEW | EVOLVE} 模式（...）
+- **核心矛盾**：...
+- **Hook**：...
+- **品質**：腳註數 / 字數 / 破折號 / ...
+- **Research**: [reports/research/YYYY-MM/slug.md](../../reports/research/YYYY-MM/slug.md)
+- (optional) 敏感素材處理 / 大事實修正 / Cross-link / 待觀察者驗證
+```
+
+---
+
+## 📜 Log（reverse chronological，最新在頂）
+
 ### 2026-12-04 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果
 
 - **Path**: knowledge/People/沈伯洋.md、蔣萬安.md
@@ -60,26 +80,6 @@ read_strategy: 'on-demand'
 - **Path**: knowledge/People/沈伯洋.md、蔣萬安.md、陳致中.md
 - **Session**: 2026-12-04-023554-semiont-heartbeat
 - **說明**: 條目寫明 11-28 16:00 投票截止後歸檔，本班照辦；本班沒有重驗三篇在窗內是否曾被改動。〈陳致中〉那份缺項民調維持拿掉
-
-## 條目格式
-
-沿用 ARTICLE-INBOX §Done 既有格式（不重設計避免遷移摩擦）：
-
-```markdown
-### {主題} — YYYY-MM-DD {session} 完成（副標）
-
-- **Article**: [knowledge/Category/slug.md](../../knowledge/Category/slug.md)
-- **Pipeline**: REWRITE-PIPELINE v{version} — {NEW | EVOLVE} 模式（...）
-- **核心矛盾**：...
-- **Hook**：...
-- **品質**：腳註數 / 字數 / 破折號 / ...
-- **Research**: [reports/research/YYYY-MM/slug.md](../../reports/research/YYYY-MM/slug.md)
-- (optional) 敏感素材處理 / 大事實修正 / Cross-link / 待觀察者驗證
-```
-
----
-
-## 📜 Log（reverse chronological，最新在頂）
 
 ### 楊維哲 — 2026-11-10 20261110-evolve-yang-weizhe 完成（EVOLVE，投稿初稿深化重寫）
 
