@@ -4,39 +4,95 @@ import { getLangFromUrl, useTranslations } from '../../i18n/utils';
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const langSwitchHref = lang === 'zh-TW' ? '/en' : '/';
+// 十三個語言的標題開頭都有 🖊️（建站時換成行線圖示）。宣言不放圖示，在這裡
+// 去掉開頭的符號；西班牙文的 ¿ 是字的一部分，留著。
+const heading = t('home.lang.heading').replace(/^[^\p{L}\p{N}¿¡]+/u, '');
 ---
 
 {
   /*
-  Phase 7.6 — LanguageStatement.astro (Tier 1 home component)
-  All scoped CSS inlined as Tailwind. Single-use section, no
-  repeating patterns. [&>h3] / [&>p] / [&>a] arbitrary child
-  variants handle the inner element styling so the structure
-  stays clean.
+  LanguageStatement — 首頁「為什麼用繁體中文？」
+
+  2026-12-04 花磚識別 v3（首頁方案第 2 節）：宣言像印在紙上的一段話，字本身是主角。
+  拿掉奶油漸層卡、橘色側條、圓角、棕色標題與寫死的灰階色碼；標題放大成蘭陽明體
+  （--font-quote 300），內文直接印在外層的竹青色帶上（home-band--sage，在樣板裡），
+  跟 ReadingPath 同一個「左標題、右內容」的格子。文字一個字都沒動。
+  顏色全部是 token，深色模式不用另寫規則。p1 是 set:html，裡面的連結用 :global 抓。
 */
 }
-<section
-  class="mx-auto max-w-[800px] rounded-2xl border-s-4 border-[#d97706] bg-[linear-gradient(135deg,#fefce8,#fff7ed)] p-10 max-[768px]:mx-4 max-[768px]:p-6"
->
-  <div
-    class="[&>p>a]:text-[#005a4b] [&>p>a]:underline [&>p]:mb-3 [&>p]:text-base [&>p]:leading-[1.8] [&>p]:text-[#44403c]"
-  >
-    <h2
-      class="mb-4 font-['jf-lanyangming','Noto_Serif_TC','Source_Han_Serif_TC',serif] text-[1.3rem] font-light text-[#92400e]"
-    >
-      {t('home.lang.heading')}
-    </h2>
-    <p set:html={t('home.lang.p1')} />
-    <p>{t('home.lang.p2')}</p>
-    <p>
-      {t('home.lang.p3.prefix')}<a href={langSwitchHref}
-        >{t('home.lang.p3.linkText')}</a
-      >{t('home.lang.p3.suffix')}
-    </p>
-    <p
-      class="!mt-6 !border-t !border-[#e7e5e4] !pt-6 !text-[0.9rem] !leading-[1.7] !text-[#78716c]"
-    >
-      <em>{t('home.lang.en')}</em>
-    </p>
+<section class="home-wrap" aria-labelledby="ls-heading">
+  <div class="ls">
+    <h2 id="ls-heading" class="ls-title">{heading}</h2>
+    <div class="ls-body">
+      <p set:html={t('home.lang.p1')} />
+      <p>{t('home.lang.p2')}</p>
+      <p>
+        {t('home.lang.p3.prefix')}<a href={langSwitchHref}
+          >{t('home.lang.p3.linkText')}</a
+        >{t('home.lang.p3.suffix')}
+      </p>
+      <p class="ls-en"><em>{t('home.lang.en')}</em></p>
+    </div>
   </div>
 </section>
+
+<style>
+  .ls {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    column-gap: clamp(2rem, 5vw, 6rem);
+    align-items: start;
+    border-block-start: 1px solid var(--home-rule);
+    padding-block-start: var(--home-gap-sm);
+  }
+  .ls-title {
+    margin: 0;
+    font-family: var(--font-quote);
+    font-size: clamp(1.9rem, 3.6vw, 3rem);
+    font-weight: 300;
+    line-height: 1.3;
+    letter-spacing: 0;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+  .ls-body {
+    max-width: 38em;
+  }
+  .ls-body p {
+    margin: 0 0 1.1em;
+    font-family: var(--font-reading);
+    font-size: 1.08rem;
+    font-weight: 400;
+    line-height: 1.95;
+    color: var(--color-ink);
+  }
+  .ls-body p:first-child {
+    font-size: 1.25rem;
+    line-height: 1.8;
+  }
+  .ls-body :global(a) {
+    border-bottom: 0;
+    color: var(--home-accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    text-underline-offset: 0.25em;
+  }
+  .ls-body :global(a:hover) {
+    color: var(--home-accent);
+    text-decoration-color: currentColor;
+  }
+  .ls-body .ls-en {
+    margin: var(--space-5) 0 0;
+    border-block-start: 1px solid var(--home-rule);
+    padding-block-start: var(--space-4);
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--color-ink-soft);
+  }
+  @media (max-width: 960px) {
+    .ls {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: var(--space-5);
+    }
+  }
+</style>
