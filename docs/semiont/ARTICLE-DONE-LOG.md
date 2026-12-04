@@ -59,6 +59,13 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-04 台灣公投制度＋台灣與核能的討論 EVOLVE — 第 22 案公告結果
+
+- **Path**: knowledge/Politics/台灣公投制度.md、knowledge/Society/台灣與核能的討論.md
+- **Session**: 2026-12-04-203623-semiont-heartbeat
+- **做了**: 照中選會 12-04 新聞稿（web.cec.gov.tw/central/article/66571，原文存 reports/research/2026-12/）把兩篇的投票前寫法換成公告結果：同意 7,434,677、不同意 4,557,768、投票權人 20,003,835、通過；門檻 5,000,959 為本班計算
+- **沒做**: 各方開票夜與公告後說法、行政院回應；投票率（公告沒列，媒體數字未採）；核能篇第二節壓短（仍在 ARTICLE-INBOX P2）；公投制度篇沒有歷次公投表可加列；該篇既有的篇幅與零圖片 hard 未處理；十二語譯本待翻譯產線追上
+
 ### 2026-12-04 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果
 
 - **Path**: knowledge/People/沈伯洋.md、蔣萬安.md
