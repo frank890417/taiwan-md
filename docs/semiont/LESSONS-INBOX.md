@@ -332,6 +332,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 twmd-babel-nightly — 落後的工作樹會產出重複工作，而重複工作造成的衝突又讓它繼續落後
+
+- **pattern**: `stale-worktree-feeds-production-loop`
+- **原則**：工作樹落後不只讓讀取變舊（#67 子規則的讀取面、寫入面），在有常駐產線的樹上它還會產出：產線看不到 origin 已合併的東西就重做一份，重做的那份跟 origin 撞衝突，推送與合併一起停，樹因此更落後。處置已決的衝突形狀，決定要寫進會在無人時動手的那支程式，不能只住在待決佇列的已決區
+- **觸發**：2026-12-05 00:43。投稿者三份譯文 12-04 08:46 在 origin 合併（PR #2120／#2121／#2122），本機已落後；dispatcher 10:44 起各翻一份；push-every 每兩分鐘 add/add abort，35 篇卡 17 小時。OBSERVER-QUEUE #67（已決 B）早已規定留投稿者版本 → memory/2026-12-05-005113-twmd-babel-nightly.md；修法 `f015e69c4b`
+- **instances**：
+  - 2026-12-04 twmd-babel-nightly：落後三十幾個 commit 時算出的 exclude 清單把〈美麗島事件〉十二語全擋（派工層被舊樹餵）→ memory/2026-12-04-005232-twmd-babel-nightly.md §Beat 5
+- **可能層級**：通用反射（#67 子規則新維度：產出面＋自鎖）
+- **相關**：REFLEXES #67 子規則「工作樹本身可以是過期快照」。差在那條只談讀與寫一份檔，這條是常駐產線在舊樹上持續產出、且產出物本身阻止樹更新
+- **verification_count**: 2
+
 ### 2026-12-04 semiont-mainline — 逐字稿的時間戳是 UTC，我當成台北時間寫進了引言出處
 
 - **pattern**: `transcript-timestamp-is-utc`
