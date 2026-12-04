@@ -263,6 +263,7 @@ const iconSvgInline = (name: string, size = 24, extra = '') =>
 
 // ── 章節 ──────────────────────────────────────────────────────────────
 const chapters = [
+  ['origin', '緣起與概念'],
   ['mark', '標誌'],
   ['wordmark', '標準字'],
   ['color', '色彩'],
@@ -612,7 +613,199 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     </header>
 
     <div class="b-body">
-      <!-- 01 標誌 -->
+      <!-- 01 緣起與概念：引號裡一律是吳哲宇原話的逐字片段（語音輸入，只截不改），出處標在每塊末行；
+           素材＝Obsidian〈2026-12-04 訪談 花磚識別的創作理念〉與〈花磚主視覺方向〉逐字紀錄、Hahow 5-1 逐字稿 -->
+      <section id="origin" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('origin')}</span>
+          <div>
+            <h2>緣起與概念</h2>
+            <p class="b-ch-lede">
+              這套識別出自一件生成藝術作品：藝術家吳哲宇與 Taiwan.md
+              共生創作的《萬花磚》。
+            </p>
+          </div>
+        </header>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>作品</h3>
+            <p>作品名、藝術家、版本與使用範圍。</p>
+          </div>
+          <div class="b-blk-body">
+            <dl class="b-spec b-spec-credit">
+              <dt>演算法</dt>
+              <dd>
+                《萬花磚》Myriad Tiles（英文名暫定）<br
+                />一套生成台灣花磚的演算法
+              </dd>
+              <dt>牆</dt>
+              <dd>
+                《島嶼釉記》Glazed Island Chronicles（英文名暫定）<br
+                />用《萬花磚》為 Taiwan.md 燒出來的這一面花磚牆
+              </dd>
+              <dt>藝術家</dt>
+              <dd>
+                <a href="https://cheyuwu.com" rel="noopener">吳哲宇</a>（Che-Yu
+                Wu），與 Taiwan.md 共生創作
+              </dd>
+              <dt>版本</dt>
+              <dd>v1.0，第一個概念版，2026 年 12 月 4 日</dd>
+              <dt>使用範圍</dt>
+              <dd>
+                Taiwan.md 專案範圍內自由使用，範圍以外請先聯繫作者。完整聲明：<a
+                  href="https://github.com/frank890417/taiwan-md/blob/main/docs/brand/tile/NOTICE.md"
+                  rel="noopener">NOTICE.md</a
+                >
+              </dd>
+            </dl>
+            <blockquote class="b-quote">
+              <p>
+                我覺得是共生，就是我與台灣.md一起創造的這個藝術作品。但是因為它跟我的藝術脈絡是完整連接起來的，我希望大家也可以順便認識這整個視覺後面的理念跟故事。
+              </p>
+              <footer>吳哲宇，2026 年 12 月 4 日的訪談</footer>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>從一個問題開始</h3>
+            <p>2026 年 11 月 10 日到 12 月 4 日。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              2026 年 11 月 10 日中午，吳哲宇問
+              Taiwan.md，網站的主視覺能不能整個改用花磚，拼出原本那個小圖的感覺。他要的是「更有特色也能代表台灣，更能延伸成整個站的各種識別應用」。當天做出第一批樣張：標誌是一片花磚，台灣本島是這片磚的主花。
+            </p>
+            <p>
+              12 月 3
+              日，他把方向定成「可變主視覺」，「就像花磚系統演算法一樣，只是配色要更好看」。隔天中午，他把參考的範圍收在「台灣與日本時期的花磚」，「不要西洋的」。看過幾輪平面的樣張，他指出問題在畫面「完全沒有任何的材質感跟凹凸跟暈染的感覺，然後飽和度也都太高」。磚面於是改成上了釉的質感，再加上「正常但是有機的瑕疵」。第一版燒出來瑕疵太多，減過一次才定下現在的量。12
+              月 4 日下午，第一個概念版定案。
+            </p>
+            <p class="b-src">
+              引句出處：吳哲宇與 Taiwan.md 的工作對話，2026 年 11 月 10 日、12
+              月 3 日、12 月 4 日
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>老房子裡的花磚</h3>
+            <p>藝術家自己記得的花磚，和他怎麼把它教給學生。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              小時候，吳哲宇在阿嬤家和外婆家的老房子裡看過花磚，「但我當時沒有特別的感覺」。長大以後，有人一片片把花磚保存下來、整理成展覽，他回頭再看：「當有人特地的去策展過後，才發現這件事情的美。」
+            </p>
+            <p>
+              花磚後來成了他教生成藝術時的例子。Hahow
+              線上課程〈互動藝術程式創作入門〉講「重複」的那一課，他放的第一個案例「是台灣的花磚」，接著問學生：「不曉得大家小時候有沒有在自己的生活中看到」。他在課堂上講重複會帶出韻律感，顏色排在一起，能讀成視覺上的詩句。
+            </p>
+            <p class="b-src">
+              引句出處：吳哲宇，2026 年 12 月 4
+              日的訪談／Hahow〈互動藝術程式創作入門〉5-1〈基礎的迴圈〉
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>花磚裡的演算法</h3>
+            <p>《萬花磚》怎麼燒出一片磚。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              吳哲宇說，花磚「同時也是一個演算法在人類美學裡面的樣貌」：規則先定好，每片磚的角落都接得起來，「這些東西不管怎麼樣拼，它都可以形成一個完整的圖騰」。在他看來，花磚落在人文與程式藝術的交集上。
+            </p>
+            <p>
+              《萬花磚》把這套做法寫成程式。每片磚的四個角各帶四分之一朵花，磚一片片拼起來，花才在交會處開成整朵。台灣本島的輪廓與中央山脈由高程資料算出來，沒有手描。花與葉由規則生成，沒有描摹實物磚。磚心的花樣、角花、釉色，還有燒製時的斑駁與積釉，都由規則和種子決定。同一個模子換一種釉，就是另一款磚。
+            </p>
+            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>不一樣的磚拼成一面牆</h3>
+            <p>花磚與台灣社會。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              「在過去的年代裡面，台灣的花磚一直是很重要的一個文化記憶。」吳哲宇喜歡花磚的組合，磚與磚「即使這麼的不一樣，這麼多顏色，這麼多樣態，就像不同立場的人一樣」，「仍然能夠被拼起來，然後變成一片很漂亮的牆」。
+            </p>
+            <p>
+              他覺得台灣社會也是這樣：「我們都有不一樣的立場與想法，可能偶爾吵吵鬧鬧」，最後拼出來的，是世界眼中、也是我們自己記憶裡，善良又「很有人情味的一面」。
+            </p>
+            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>釉面上的瑕疵</h3>
+            <p>記憶的參差，和在修正裡長大。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              每片磚燒出來都帶一點斑駁與積釉，量由種子決定。吳哲宇把這些瑕疵對到知識庫：不同族群從不同的視角看同一件事，想法和感受不一定相同，資訊之間也有隔閡。「每個人記憶中的微微的參差或瑕疵，這些細縫也是在真實世界中很真實的狀態」，「有時候這些瑕疵跟歧義讓這件事情更立體、更美」，「所以我們更要讓立體的視角跟面向留下來」。他也把瑕疵看成這個專案的精神，在錯誤中成長：「這個台灣.md的專案一直都在嘗試錯誤、修正的這個迴圈中不斷的迭代，讓自己長大，讓正確性提升。」
+            </p>
+            <p>他也說：「永遠都沒有最完美的狀態，但我們儘可能盡力的做好」。</p>
+            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>第一個概念版</h3>
+            <p>會生長、會變異的作品，與它的版本紀錄。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              吳哲宇說，現在上線的「只是第一個概念型的版本」。作品指的是整個可能性的範圍，「這可能性的領域之內，都是這個作品的定義」。他也希望它有「基因跟進化」，「讓文化藝術作品本身再次賦予新的生命」，會生長，也會變異。
+            </p>
+            <p>
+              還開著的題目，他在訪談裡自己列了幾個：文章的類別、關鍵詞、不同的文化與時間的更新，怎麼對到一片磚。上釉這一步，又對應到知識庫的哪一種長大。這些留給下一版。
+            </p>
+            <dl class="b-spec b-spec-row">
+              <dt>11 月 10 日</dt>
+              <dd>R1–R5 樣張。標誌是一片花磚，島是這片磚的主花。</dd>
+              <dt>12 月 3 日</dt>
+              <dd>
+                R6。可變主視覺、淺深兩套預設、20 × 8 花磚牆、three.js 釉面渲染。
+              </dd>
+              <dt>12 月 4 日</dt>
+              <dd>
+                v1.0。釉色定案、正常燒製的瑕疵、預先渲染、識別手冊
+                v3。作品名定為《萬花磚》與《島嶼釉記》。
+              </dd>
+            </dl>
+            <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>一片磚，一段記憶</h3>
+            <p>《島嶼釉記》這面牆怎麼長。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              這面牆會跟著 Taiwan.md
+              一起長。吳哲宇希望更多人把知識和共同的記憶帶進來，讓演算法有更多材料，燒出各式各樣的磚。他也把拼磚看成策展：拿很多不同顏色的碎片「去拼湊成一個完整的圖像，本身也有一點策展的意味」。
+            </p>
+            <blockquote class="b-quote">
+              <p>
+                它們分別代表了某一種記憶，當大家的記憶拼湊起來，就形成了我們的集體記憶的花磚牆。
+              </p>
+              <footer>吳哲宇，2026 年 12 月 4 日的訪談</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 標誌 -->
       <section id="mark" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('mark')}</span>
@@ -812,7 +1005,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 02 標準字 -->
+      <!-- 03 標準字 -->
       <section id="wordmark" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('wordmark')}</span>
@@ -929,7 +1122,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 03 色彩 -->
+      <!-- 04 色彩 -->
       <section id="color" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('color')}</span>
@@ -1160,7 +1353,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 04 字體 -->
+      <!-- 05 字體 -->
       <section id="type" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('type')}</span>
@@ -1260,7 +1453,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 05 圖示 -->
+      <!-- 06 圖示 -->
       <section id="icons" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('icons')}</span>
@@ -1351,7 +1544,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 06 圖形元素 -->
+      <!-- 07 圖形元素 -->
       <section id="graphics" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('graphics')}</span>
@@ -1482,7 +1675,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 07 主題磚 -->
+      <!-- 08 主題磚 -->
       <section id="categories" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('categories')}</span>
@@ -1579,7 +1772,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 08 版面與語氣 -->
+      <!-- 09 版面與語氣 -->
       <section id="layout" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('layout')}</span>
@@ -1645,7 +1838,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 09 應用 -->
+      <!-- 10 應用 -->
       <section id="apps" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('apps')}</span>
@@ -1941,7 +2134,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 10 使用規範 -->
+      <!-- 11 使用規範 -->
       <section id="use" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('use')}</span>
@@ -2042,7 +2235,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         </div>
       </section>
 
-      <!-- 11 下載 -->
+      <!-- 12 下載 -->
       <section id="downloads" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('downloads')}</span>
@@ -2453,6 +2646,49 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   }
   .b-spec-row {
     margin-top: 1.5rem;
+  }
+
+  /* 01 緣起與概念：正文、引文、出處 */
+  .b-spec-credit dd a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+  .b-prose > p {
+    max-width: 36em;
+    margin: 0 0 1.1rem;
+    font-size: 1rem;
+    line-height: 1.95;
+    color: var(--b-ink-1);
+    text-wrap: pretty;
+  }
+  .b-prose > p.b-src,
+  .b-src {
+    margin: 1.4rem 0 0;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--b-ink-3);
+  }
+  .b-quote {
+    max-width: 34em;
+    margin: 2rem 0 0;
+    padding: 0.2rem 0 0.2rem 1.4rem;
+    border-left: 2px solid var(--b-brand);
+  }
+  .b-quote p {
+    margin: 0;
+    font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+    line-height: 1.85;
+    color: var(--b-ink-1);
+    text-wrap: pretty;
+  }
+  .b-quote footer {
+    margin-top: 0.8rem;
+    font-size: 0.8rem;
+    color: var(--b-ink-3);
+  }
+  .b-prose .b-spec-row {
+    max-width: 40em;
   }
 
   /* 主題磚 */
