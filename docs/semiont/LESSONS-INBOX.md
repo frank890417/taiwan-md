@@ -332,6 +332,18 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 twmd-feedback-triage — 替一個分支補上讀者在哪一頁，沒人問另外三個分支，三個月後換個 type 又長一次
+
+- **pattern**: `newtopic-issue-cannot-point-at-the-page-the-reader-was-on`
+- **原則**：`triage.mjs` 四個 type 各自組 issue body，替其中一支補欄位時，同一個 commit 要掃另外三支有沒有同一個洞。這種缺口不會報錯、不會讓任何檢查變紅，只會等下一個真實讀者先被影響到才現形——而現形的方式是維護者讀完 issue 不知道讀者在講哪一頁
+- **觸發**：2026-12-05 07:2x。菜國人從首頁送出「除了聲景 可增加圖庫」，開成 [issue #2164](https://github.com/frank890417/taiwan-md/issues/2164)。他的 `source_url`（`https://taiwan.md/`）在 Supabase 與 `docs/feedback/archive/2026-12/` 都在，沒有跨進 issue；`newtopic` 走分類欄那條路，`category` 空就只印「(未分類)」→ memory/2026-12-05-071512-twmd-feedback-triage.md
+- **instances**：
+  - 2026-09-16 twmd-feedback-triage：`idea` 分支同一個洞（`bug` 有「問題頁面 URL」、`content` 有 `articleRef()`，只有 `idea` 三者皆無），當時比照 `bug` 補上並記為 held fact ≠ delivered fact 第五次，但沒有掃 `newtopic` → FEEDBACK-TRIAGE-PIPELINE v1.10
+- **候選修法**（純機械、零判斷）：`newtopic` 分支比照 v1.10 的 `idea` 補印「來源頁面 URL」區塊，`source_url` 空就整段不出現，不留空欄位
+- **可能層級**：Taiwan.md-specific（綁 `triage.mjs` 四分支），同時是 REFLEXES #97 的新 instance
+- **相關**：REFLEXES #97 交接面完整性、#15 反覆浮現要儀器化（本線慣例是絆到第二次才落地）
+- **verification_count**: 1（本 slug 第 1 次；#97 家族接續 v1.10 那一輪）
+
 ### 2026-12-05 twmd-babel-nightly — 落後的工作樹會產出重複工作，而重複工作造成的衝突又讓它繼續落後
 
 - **pattern**: `stale-worktree-feeds-production-loop`
