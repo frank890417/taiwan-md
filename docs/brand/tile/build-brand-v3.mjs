@@ -1,0 +1,512 @@
+// 識別 v3（花磚）→ /brand 識別手冊的資料與素材產線。
+// 2026-12-04 哲宇 14:38：「現在顏色可以，幫我把整個cid手冊做完」；14:4x：「完整更新 https://taiwan.md/brand/ 先做一版完整跟我對過我們快速迭代」；
+// 14:4x：「你可能需要有預先渲染＋存圖機制」→ three.js 只在 bake 時跑一次，/brand 讀存好的圖。
+//
+// 這支只產生「可重建的上游」，不跑瀏覽器：
+//   docs/brand/tile/brand/tex/*.svg     渲染用貼圖（顏色、只有色塊、高度）
+//   docs/brand/tile/brand/scenes.json   場景清單＋每個場景要存哪些檔（bake.mjs 讀）
+//   src/data/brand/tile.json            /brand 讀的資料（色票、向量標誌、文法數字、渲染檔尺寸）
+//   public/brand/tile/*.svg|json        向量下載檔
+// 渲染：node docs/brand/tile/bake.mjs（只重渲輸入有變的場景）→ public/brand/tile/render/*
+// 用法：node docs/brand/tile/build-brand-v3.mjs && node docs/brand/tile/bake.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import * as K from './lib/tile-core.mjs';
+import {
+  PAL,
+  PALS,
+  CORNERS,
+  tileTexture,
+  bigWall,
+  wallStats,
+} from './build-r6.mjs';
+import {
+  DULL,
+  glaze,
+  mapPal,
+  fillOnly,
+  recolor,
+  LIGHT,
+  DARK,
+  spec,
+} from './lib/v3-palette.mjs';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(HERE, '../../..');
+const TEX = path.join(HERE, 'brand/tex');
+const PUB = path.join(ROOT, 'public/brand/tile');
+const { toOklch, contrast, tokens, coast, CREAM } = K;
+const LT = tokens.modes.light.tokens;
+const DT = tokens.modes.dark.tokens;
+
+// ── 釉組 ───────────────────────────────────────
+const glazed = (k) => mapPal(PAL[k], glaze);
+// 同模換釉：同一個模子（玫瑰角花、冰裂島、有葉），八種釉
+const MOLD = [
+  ['標誌・淺', LIGHT],
+  ['標誌・深', DARK],
+  ...[
+    ['藍鵲', 'lanque'],
+    ['紅磚', 'zhuan'],
+    ['九重葛', 'jiu'],
+    ['相思', 'xiangsi'],
+    ['奶油黃', 'butter'],
+    ['苦楝', 'kulian'],
+  ].map(([n, k]) => [n, glazed(k)]),
+];
+// 可變主視覺：種子 → 一片（規則照 build-r6.mjs 的 variant，換成上過釉的顏色）
+const FILLS = ['兩色', '鱗', '脈', '裂'];
+function mulberry(a) {
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function variant(seed) {
+  const r = mulberry(seed * 7919);
+  const pal = PALS[Math.floor(r() * PALS.length)].key;
+  const corner = Object.keys(CORNERS)[Math.floor(r() * 4)];
+  const x = r(),
+    fill = x < 0.4 ? '兩色' : FILLS[1 + Math.floor((x - 0.4) / 0.2)];
+  const leaves = corner !== 'leafx' && r() < 0.6;
+  return { seed, pal, corner, fill, leaves };
+}
+const SEEDS = [3, 8, 11, 14, 19, 23, 27, 31, 36, 42, 47, 53];
+const GRAMMAR = SEEDS.map(variant);
+
+// ── 貼圖 ───────────────────────────────────────
+// 多片拼成一張貼圖：每片是獨立的一個模子（角花不跨片），磚縫由渲染時的 gap 切
+const comp = (tiles, cols) => {
+  const rows = Math.ceil(tiles.length / cols);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${cols * 1024}" height="${rows * 1024}" viewBox="0 0 ${cols * 100} ${rows * 100}">${tiles
+    .map((s, i) =>
+      s
+        .replace(/ width="\d+" height="\d+"/, ' width="100" height="100"')
+        .replace(
+          '<svg ',
+          `<svg x="${(i % cols) * 100}" y="${Math.floor(i / cols) * 100}" `,
+        ),
+    )
+    .join('')}</svg>`;
+};
+const CLOSE = { i0: 2, j0: 0, w: 9, h: 5 }; // 跟 r6/render.html 的近看同一塊
+const T = {};
+T['mark-light-color'] = tileTexture(spec(LIGHT), 'color');
+T['mark-dark-color'] = tileTexture(spec(DARK), 'color');
+T['mark-height'] = tileTexture(spec(LIGHT), 'height');
+T['wall-color'] = recolor(bigWall({ mode: 'color', ppt: 320 }), glaze);
+T['wall-height'] = bigWall({ mode: 'height', ppt: 320 });
+T['close-color'] = recolor(
+  bigWall({ ...CLOSE, mode: 'color', ppt: 640 }),
+  glaze,
+);
+T['close-height'] = bigWall({ ...CLOSE, mode: 'height', ppt: 640 });
+const moldTiles = MOLD.map(([, p]) => tileTexture(spec(p), 'color'));
+T['mold-color'] = comp(moldTiles, 4);
+T['mold-fill'] = comp(moldTiles.map(fillOnly), 4);
+T['mold-height'] = comp(
+  MOLD.map(([, p]) => tileTexture(spec(p), 'height')),
+  4,
+);
+const gramSpec = (v) => ({ ...v, pal: glazed(v.pal) });
+const gramTiles = GRAMMAR.map((v) => tileTexture(gramSpec(v), 'color'));
+T['grammar-color'] = comp(gramTiles, 6);
+T['grammar-fill'] = comp(gramTiles.map(fillOnly), 6);
+T['grammar-height'] = comp(
+  GRAMMAR.map((v) => tileTexture(gramSpec(v), 'height')),
+  6,
+);
+for (const k of ['mark-light', 'mark-dark', 'wall', 'close'])
+  T[k + '-fill'] = fillOnly(T[k + '-color']);
+fs.mkdirSync(TEX, { recursive: true });
+for (const [k, v] of Object.entries(T))
+  fs.writeFileSync(path.join(TEX, k + '.svg'), v);
+
+// ── 場景（r6/glaze.js 的格式）＋每個場景存哪些檔 ─────────
+const MAT = { gv: 2, flaws: true }; // 精緻版＋正常燒製的瑕疵（縮釉關著）
+const OBL = { fov: 27, pos: [42, 215, 202], look: [-2, -6, 2] }; // 接得到左上柔光箱倒影的斜看
+const ONE = {
+  cols: 1,
+  rows: 1,
+  ppt: 3072,
+  seg: 768,
+  gap: 0,
+  grout: false,
+  shadow: 110,
+  map: 4096,
+  height: 'mark-height',
+  ...MAT,
+};
+const sizes = (name) =>
+  [1024, 512, 256, 192, 180, 128, 64, 32].map((w) => ({
+    file: `${name}-${w}.png`,
+    fmt: 'png',
+    w,
+  }));
+const SCENES = [
+  // 標誌母片：正交、正上方、剛好框住磚面，透明底
+  {
+    key: 'mark-light',
+    tex: 'mark-light',
+    line: LIGHT.line,
+    ...ONE,
+    w: 2048,
+    h: 2048,
+    icon: true,
+    cams: [],
+    out: [
+      { file: 'mark-light.webp', fmt: 'webp', q: 0.92, w: 1024 },
+      ...sizes('mark-light'),
+    ],
+  },
+  {
+    key: 'mark-dark',
+    tex: 'mark-dark',
+    line: DARK.line,
+    ...ONE,
+    w: 2048,
+    h: 2048,
+    icon: true,
+    cams: [],
+    out: [
+      { file: 'mark-dark.webp', fmt: 'webp', q: 0.92, w: 1024 },
+      ...sizes('mark-dark'),
+    ],
+  },
+  // 斜看（看得到釉的反光與厚度）
+  {
+    key: 'hero-light',
+    tex: 'mark-light',
+    line: LIGHT.line,
+    ...ONE,
+    w: 1600,
+    h: 1600,
+    cams: [{ ...OBL, vp: [0, 0, 1600, 1600] }],
+    out: [{ file: 'hero-light.webp', fmt: 'webp', q: 0.9 }],
+  },
+  {
+    key: 'hero-dark',
+    tex: 'mark-dark',
+    line: DARK.line,
+    ...ONE,
+    w: 1600,
+    h: 1600,
+    cams: [{ ...OBL, vp: [0, 0, 1600, 1600] }],
+    out: [{ file: 'hero-dark.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 近拍：左下角的玫瑰和葉
+  {
+    key: 'macro',
+    tex: 'mark-light',
+    line: LIGHT.line,
+    ...ONE,
+    w: 1600,
+    h: 1200,
+    cams: [
+      {
+        fov: 26,
+        pos: [-4, 64, 84],
+        look: [-33, 0, 33],
+        vp: [0, 0, 1600, 1200],
+      },
+    ],
+    out: [{ file: 'macro.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 20×8 花磚牆：整面（正上方）
+  {
+    key: 'wall',
+    cols: 20,
+    rows: 8,
+    ppt: 320,
+    seg: 12,
+    disp: false,
+    gap: 1.6,
+    grout: true,
+    shadow: 1150,
+    map: 4096,
+    w: 4800,
+    h: 1920,
+    tex: 'wall',
+    whole: true,
+    height: 'wall-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 10,
+        pos: [0, 4920, 0],
+        up: [0, 0, -1],
+        look: [0, 0, 0],
+        near: 4000,
+        far: 6000,
+        vp: [0, 0, 4800, 1920],
+      },
+    ],
+    out: [
+      { file: 'wall-4800.webp', fmt: 'webp', q: 0.9 },
+      { file: 'wall-2400.webp', fmt: 'webp', q: 0.88, w: 2400 },
+    ],
+  },
+  // 牆的近看（斜）
+  {
+    key: 'wall-close',
+    cols: CLOSE.w,
+    rows: CLOSE.h,
+    ppt: 640,
+    seg: 256,
+    gap: 1.6,
+    grout: true,
+    shadow: 350,
+    map: 4096,
+    w: 2400,
+    h: 1200,
+    tex: 'close',
+    whole: true,
+    height: 'close-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 30,
+        pos: [-105, 225, 320],
+        look: [50, -10, 45],
+        vp: [0, 0, 2400, 1200],
+      },
+    ],
+    out: [{ file: 'wall-close.webp', fmt: 'webp', q: 0.88 }],
+  },
+  // 同模換釉：4×2
+  {
+    key: 'mold',
+    cols: 4,
+    rows: 2,
+    ppt: 1024,
+    seg: 256,
+    gap: 3,
+    grout: true,
+    shadow: 300,
+    map: 4096,
+    w: 2400,
+    h: 1200,
+    tex: 'mold',
+    whole: true,
+    height: 'mold-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 20,
+        pos: [0, 700, 0],
+        up: [0, 0, -1],
+        look: [0, 0, 0],
+        near: 450,
+        far: 950,
+        vp: [0, 0, 2400, 1200],
+      },
+    ],
+    out: [{ file: 'mold.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 可變主視覺：12 個種子，6×2
+  {
+    key: 'grammar',
+    cols: 6,
+    rows: 2,
+    ppt: 768,
+    seg: 192,
+    gap: 3,
+    grout: true,
+    shadow: 400,
+    map: 4096,
+    w: 2700,
+    h: 900,
+    tex: 'grammar',
+    whole: true,
+    height: 'grammar-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 18,
+        pos: [0, 740, 0],
+        up: [0, 0, -1],
+        look: [0, 0, 0],
+        near: 500,
+        far: 1000,
+        vp: [0, 0, 2700, 900],
+      },
+    ],
+    out: [{ file: 'grammar.webp', fmt: 'webp', q: 0.9 }],
+  },
+];
+fs.writeFileSync(
+  path.join(HERE, 'brand/scenes.json'),
+  JSON.stringify(SCENES, null, 2),
+);
+// bake 頁：只渲 ?only= 指定的場景
+fs.writeFileSync(
+  path.join(HERE, 'brand/bake.html'),
+  `<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Taiwan.md 識別 v3：預先渲染</title>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<style>body{margin:0;background:#888}canvas{display:block;max-width:100%;height:auto;margin:0 0 8px}</style></head><body>
+<script type="module">
+import { renderScenes } from '../r6/glaze.js';
+const all = await (await fetch('scenes.json')).json();
+const only = new URLSearchParams(location.search).get('only');
+const list = only ? all.filter((s) => only.split(',').includes(s.key)) : all;
+for (const s of list) { const c = document.createElement('canvas'); c.id = 'c-' + s.key; c.width = s.w; c.height = s.h; document.body.append(c); }
+renderScenes(list, 'tex/');
+</script></body></html>
+`,
+);
+
+// ── 向量標誌（平塗）與下載檔 ─────────────────────
+const sized = (svg, px) =>
+  svg.replace(/ width="\d+" height="\d+"/, ` width="${px}" height="${px}"`);
+const INK = LT['ink-1'],
+  PAPER = '#ffffff';
+const MONO = mapPal(LIGHT, (c) => (c === LIGHT.ground ? INK : PAPER));
+MONO.line = INK;
+// 小尺寸凍結版：只有底和島；32 有描邊，16 沒有
+const flatIcon = (p, px) => {
+  const k = px >= 28 ? 1.2 : 1.26,
+    sw = px >= 28 ? 3.6 : 0;
+  return `<svg viewBox="0 0 100 100" width="${px}" height="${px}" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="4" fill="${p.ground}"/><g transform="translate(50 50) scale(${k}) translate(-50 -50)"><path d="${coast}" fill="${p.island[0]}" ${sw ? `stroke="${p.line === p.island[0] ? p.petal : p.line}" stroke-width="${sw}"` : ''} stroke-linejoin="round"/></g></svg>`;
+};
+const VEC = {
+  'taiwanmd-tile-light.svg': sized(tileTexture(spec(LIGHT), 'color'), 512),
+  'taiwanmd-tile-dark.svg': sized(tileTexture(spec(DARK), 'color'), 512),
+  'taiwanmd-tile-mono.svg': sized(tileTexture(spec(MONO), 'color'), 512),
+  'taiwanmd-tile-32.svg': flatIcon(LIGHT, 32),
+  'taiwanmd-tile-32-dark.svg': flatIcon(DARK, 32),
+  'taiwanmd-tile-16.svg': flatIcon(LIGHT, 16),
+  'taiwanmd-tile-16-dark.svg': flatIcon(DARK, 16),
+};
+fs.mkdirSync(path.join(PUB, 'render'), { recursive: true });
+for (const [k, v] of Object.entries(VEC))
+  fs.writeFileSync(path.join(PUB, k), v);
+
+// ── 色票（兩個預設）＋對比 ───────────────────────
+const ROLES = [
+  ['ground', '釉底', '磚的底色，標誌最大的一塊'],
+  ['island', '島身', '島的冰裂格（兩格）', 0],
+  ['island2', '島的第二色', '島的冰裂格（一格）', 1],
+  ['petal', '花瓣', '四角的玫瑰、島的第三色'],
+  ['petal2', '花心外圈', '玫瑰的花心外圈'],
+  ['core', '花心', '玫瑰的花心'],
+  ['leaf', '葉', '角落的葉'],
+  ['line', '凸線', '所有凸起的線'],
+];
+const colorOf = (p, [k, , , ix]) =>
+  k === 'island' || k === 'island2' ? p.island[ix] : p[k];
+const okStr = (c) => {
+  const [L, C, h] = toOklch(c);
+  return `${L.toFixed(3)} ${C.toFixed(3)} ${(((h * 180) / Math.PI + 360) % 360).toFixed(0)}`;
+};
+const roleTable = (p) =>
+  ROLES.map((r) => ({
+    key: 'tile-' + r[0],
+    name: r[1],
+    use: r[2],
+    hex: colorOf(p, r),
+    oklch: okStr(colorOf(p, r)),
+  }));
+const SURF = {
+  light: tokens.modes.light.surface || '#ffffff',
+  dark: tokens.modes.dark.surface,
+};
+const TOK = {
+  name: 'Taiwan.md 識別 v3 花磚釉色',
+  version: '3.0',
+  dull: DULL,
+  modes: {
+    light: {
+      surface: SURF.light,
+      tokens: Object.fromEntries(roleTable(LIGHT).map((r) => [r.key, r.hex])),
+    },
+    dark: {
+      surface: SURF.dark,
+      tokens: Object.fromEntries(roleTable(DARK).map((r) => [r.key, r.hex])),
+    },
+  },
+  // 非文字圖形對底 3:1（WCAG 1.4.11）：標誌的底對頁面底
+  text_pairs: [['tile-ground', 'surface', 'large']],
+};
+fs.writeFileSync(
+  path.join(PUB, 'taiwanmd-tile-tokens.json'),
+  JSON.stringify(TOK, null, 2) + '\n',
+);
+
+// ── /brand 讀的資料 ─────────────────────────────
+const dims = (sc, o) => {
+  const w = o.w || sc.w;
+  return { w, h: Math.round((sc.h * w) / sc.w) };
+};
+const renders = {};
+for (const sc of SCENES)
+  for (const o of sc.out)
+    renders[o.file.replace(/\.\w+$/, '')] = {
+      src: `/brand/tile/render/${o.file}`,
+      ...dims(sc, o),
+    };
+const WS = wallStats();
+const data = {
+  version: '3.0',
+  date: '2026-12-04',
+  dull: DULL,
+  presets: {
+    light: {
+      name: '淺色預設',
+      bg: SURF.light,
+      roles: roleTable(LIGHT),
+      groundContrast: +contrast(LIGHT.ground, SURF.light).toFixed(2),
+    },
+    dark: {
+      name: '深色預設',
+      bg: SURF.dark,
+      roles: roleTable(DARK),
+      groundContrast: +contrast(DARK.ground, SURF.dark).toFixed(2),
+    },
+  },
+  vector: {
+    light: sized(tileTexture(spec(LIGHT), 'color'), 240),
+    dark: sized(tileTexture(spec(DARK), 'color'), 240),
+    mono: sized(tileTexture(spec(MONO), 'color'), 240),
+    flat32: flatIcon(LIGHT, 32),
+    flat32dark: flatIcon(DARK, 32),
+    flat16: flatIcon(LIGHT, 16),
+    flat16dark: flatIcon(DARK, 16),
+  },
+  grammar: {
+    glazes: PALS.length,
+    corners: Object.keys(CORNERS).length,
+    fills: FILLS.length,
+    leaves: 2,
+    combos: PALS.length * Object.keys(CORNERS).length * FILLS.length * 2,
+    cornerNames: Object.values(CORNERS).map((c) => c.name),
+    fillNames: FILLS,
+    seeds: GRAMMAR.map((v) => ({
+      seed: v.seed,
+      glaze: PAL[v.pal].name || v.pal,
+      corner: CORNERS[v.corner].name,
+      fill: v.fill,
+      leaves: v.leaves,
+    })),
+  },
+  mold: MOLD.map(([n]) => n),
+  wall: { cols: 20, rows: 8, tiles: WS.tiles ?? 160, kinds: WS.kinds ?? null },
+  renders,
+  downloads: Object.keys(VEC).concat(['taiwanmd-tile-tokens.json']),
+};
+fs.writeFileSync(
+  path.join(ROOT, 'src/data/brand/tile.json'),
+  JSON.stringify(data, null, 2) + '\n',
+);
+console.log(
+  `ok tex ${Object.keys(T).length} · scenes ${SCENES.length} · vec ${Object.keys(VEC).length} · DULL ${DULL}`,
+  'wall',
+  JSON.stringify(WS).slice(0, 160),
+);

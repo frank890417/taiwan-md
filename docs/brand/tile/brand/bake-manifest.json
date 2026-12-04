@@ -1,0 +1,86 @@
+{
+  "mark-light": {
+    "hash": "dc98c053f9b3f0c2",
+    "ms": 6723,
+    "stats": {
+      "cMed": 0.062355293143714886,
+      "c90": 0.12398526066307938,
+      "l10": 0.31828877251913373,
+      "l90": 0.8503841108630613
+    },
+    "files": [
+      "mark-light.webp",
+      "mark-light-1024.png",
+      "mark-light-512.png",
+      "mark-light-256.png",
+      "mark-light-192.png",
+      "mark-light-180.png",
+      "mark-light-128.png",
+      "mark-light-64.png",
+      "mark-light-32.png"
+    ]
+  },
+  "mark-dark": {
+    "hash": "d81645e2eee82dea",
+    "ms": 7609,
+    "stats": {
+      "cMed": 0.02109104805666138,
+      "c90": 0.12731084017484465,
+      "l10": 0.38050114958673237,
+      "l90": 0.9205684506562994
+    },
+    "files": [
+      "mark-dark.webp",
+      "mark-dark-1024.png",
+      "mark-dark-512.png",
+      "mark-dark-256.png",
+      "mark-dark-192.png",
+      "mark-dark-180.png",
+      "mark-dark-128.png",
+      "mark-dark-64.png",
+      "mark-dark-32.png"
+    ]
+  },
+  "hero-light": {
+    "hash": "8726cc743aa7de53",
+    "ms": 5987,
+    "stats": null,
+    "files": ["hero-light.webp"]
+  },
+  "hero-dark": {
+    "hash": "3618fef9c66527a4",
+    "ms": 6081,
+    "stats": null,
+    "files": ["hero-dark.webp"]
+  },
+  "macro": {
+    "hash": "0d32599c07b5462b",
+    "ms": 6536,
+    "stats": null,
+    "files": ["macro.webp"]
+  },
+  "wall": {
+    "hash": "b8e0fd9c2c126932",
+    "ms": 10221,
+    "stats": null,
+    "files": ["wall-4800.webp", "wall-2400.webp"]
+  },
+  "wall-close": {
+    "hash": "c213fffdc402d2de",
+    "ms": 13753,
+    "stats": null,
+    "files": ["wall-close.webp"]
+  },
+  "mold": {
+    "hash": "dfced9fbad59a522",
+    "ms": 5641,
+    "stats": null,
+    "files": ["mold.webp"]
+  },
+  "grammar": {
+    "hash": "3184957a901bb185",
+    "ms": 4552,
+    "stats": null,
+    "files": ["grammar.webp"]
+  }
+}

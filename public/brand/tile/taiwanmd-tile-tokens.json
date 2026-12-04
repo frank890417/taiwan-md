@@ -1,0 +1,34 @@
+{
+  "name": "Taiwan.md 識別 v3 花磚釉色",
+  "version": "3.0",
+  "dull": 0.5,
+  "modes": {
+    "light": {
+      "surface": "#ffffff",
+      "tokens": {
+        "tile-ground": "#134d41",
+        "tile-island": "#f6edd4",
+        "tile-island2": "#e8d38e",
+        "tile-petal": "#c86f8d",
+        "tile-petal2": "#8f2d54",
+        "tile-core": "#e8d38e",
+        "tile-leaf": "#589081",
+        "tile-line": "#f6edd4"
+      }
+    },
+    "dark": {
+      "surface": "#0f1b1f",
+      "tokens": {
+        "tile-ground": "#f7f1e3",
+        "tile-island": "#16594b",
+        "tile-island2": "#e8d38d",
+        "tile-petal": "#d47796",
+        "tile-petal2": "#96365c",
+        "tile-core": "#e8d38d",
+        "tile-leaf": "#4f9685",
+        "tile-line": "#084237"
+      }
+    }
+  },
+  "text_pairs": [["tile-ground", "surface", "large"]]
+}

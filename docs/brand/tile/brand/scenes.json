@@ -1,0 +1,389 @@
+[
+  {
+    "key": "mark-light",
+    "tex": "mark-light",
+    "line": "#f6edd4",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "mark-height",
+    "gv": 2,
+    "flaws": true,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "mark-light.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "mark-light-1024.png",
+        "fmt": "png",
+        "w": 1024
+      },
+      {
+        "file": "mark-light-512.png",
+        "fmt": "png",
+        "w": 512
+      },
+      {
+        "file": "mark-light-256.png",
+        "fmt": "png",
+        "w": 256
+      },
+      {
+        "file": "mark-light-192.png",
+        "fmt": "png",
+        "w": 192
+      },
+      {
+        "file": "mark-light-180.png",
+        "fmt": "png",
+        "w": 180
+      },
+      {
+        "file": "mark-light-128.png",
+        "fmt": "png",
+        "w": 128
+      },
+      {
+        "file": "mark-light-64.png",
+        "fmt": "png",
+        "w": 64
+      },
+      {
+        "file": "mark-light-32.png",
+        "fmt": "png",
+        "w": 32
+      }
+    ]
+  },
+  {
+    "key": "mark-dark",
+    "tex": "mark-dark",
+    "line": "#084237",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "mark-height",
+    "gv": 2,
+    "flaws": true,
+    "w": 2048,
+    "h": 2048,
+    "icon": true,
+    "cams": [],
+    "out": [
+      {
+        "file": "mark-dark.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
+      },
+      {
+        "file": "mark-dark-1024.png",
+        "fmt": "png",
+        "w": 1024
+      },
+      {
+        "file": "mark-dark-512.png",
+        "fmt": "png",
+        "w": 512
+      },
+      {
+        "file": "mark-dark-256.png",
+        "fmt": "png",
+        "w": 256
+      },
+      {
+        "file": "mark-dark-192.png",
+        "fmt": "png",
+        "w": 192
+      },
+      {
+        "file": "mark-dark-180.png",
+        "fmt": "png",
+        "w": 180
+      },
+      {
+        "file": "mark-dark-128.png",
+        "fmt": "png",
+        "w": 128
+      },
+      {
+        "file": "mark-dark-64.png",
+        "fmt": "png",
+        "w": 64
+      },
+      {
+        "file": "mark-dark-32.png",
+        "fmt": "png",
+        "w": 32
+      }
+    ]
+  },
+  {
+    "key": "hero-light",
+    "tex": "mark-light",
+    "line": "#f6edd4",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "mark-height",
+    "gv": 2,
+    "flaws": true,
+    "w": 1600,
+    "h": 1600,
+    "cams": [
+      {
+        "fov": 27,
+        "pos": [42, 215, 202],
+        "look": [-2, -6, 2],
+        "vp": [0, 0, 1600, 1600]
+      }
+    ],
+    "out": [
+      {
+        "file": "hero-light.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "hero-dark",
+    "tex": "mark-dark",
+    "line": "#084237",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "mark-height",
+    "gv": 2,
+    "flaws": true,
+    "w": 1600,
+    "h": 1600,
+    "cams": [
+      {
+        "fov": 27,
+        "pos": [42, 215, 202],
+        "look": [-2, -6, 2],
+        "vp": [0, 0, 1600, 1600]
+      }
+    ],
+    "out": [
+      {
+        "file": "hero-dark.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "macro",
+    "tex": "mark-light",
+    "line": "#f6edd4",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "height": "mark-height",
+    "gv": 2,
+    "flaws": true,
+    "w": 1600,
+    "h": 1200,
+    "cams": [
+      {
+        "fov": 26,
+        "pos": [-4, 64, 84],
+        "look": [-33, 0, 33],
+        "vp": [0, 0, 1600, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "macro.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "wall",
+    "cols": 20,
+    "rows": 8,
+    "ppt": 320,
+    "seg": 12,
+    "disp": false,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 1150,
+    "map": 4096,
+    "w": 4800,
+    "h": 1920,
+    "tex": "wall",
+    "whole": true,
+    "height": "wall-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 10,
+        "pos": [0, 4920, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 4000,
+        "far": 6000,
+        "vp": [0, 0, 4800, 1920]
+      }
+    ],
+    "out": [
+      {
+        "file": "wall-4800.webp",
+        "fmt": "webp",
+        "q": 0.9
+      },
+      {
+        "file": "wall-2400.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 2400
+      }
+    ]
+  },
+  {
+    "key": "wall-close",
+    "cols": 9,
+    "rows": 5,
+    "ppt": 640,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 350,
+    "map": 4096,
+    "w": 2400,
+    "h": 1200,
+    "tex": "close",
+    "whole": true,
+    "height": "close-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 30,
+        "pos": [-105, 225, 320],
+        "look": [50, -10, 45],
+        "vp": [0, 0, 2400, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "wall-close.webp",
+        "fmt": "webp",
+        "q": 0.88
+      }
+    ]
+  },
+  {
+    "key": "mold",
+    "cols": 4,
+    "rows": 2,
+    "ppt": 1024,
+    "seg": 256,
+    "gap": 3,
+    "grout": true,
+    "shadow": 300,
+    "map": 4096,
+    "w": 2400,
+    "h": 1200,
+    "tex": "mold",
+    "whole": true,
+    "height": "mold-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 20,
+        "pos": [0, 700, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 450,
+        "far": 950,
+        "vp": [0, 0, 2400, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "mold.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "grammar",
+    "cols": 6,
+    "rows": 2,
+    "ppt": 768,
+    "seg": 192,
+    "gap": 3,
+    "grout": true,
+    "shadow": 400,
+    "map": 4096,
+    "w": 2700,
+    "h": 900,
+    "tex": "grammar",
+    "whole": true,
+    "height": "grammar-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 18,
+        "pos": [0, 740, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 500,
+        "far": 1000,
+        "vp": [0, 0, 2700, 900]
+      }
+    ],
+    "out": [
+      {
+        "file": "grammar.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  }
+]
