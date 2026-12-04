@@ -414,9 +414,21 @@ function ironSpot(o, k) {
   o[1] += (0.03 - o[1]) * f;
   o[2] += (0.06 - o[2]) * f;
 }
+// 每片像素少的時候（牆），波長不到幾個像素的細節會變成雜點：依每片幾像素淡出。
+// 每片 1024 以上全部是 1，所以單片與 3×3 的樣張不受影響。
+function lodOf(P) {
+  return {
+    grain: smooth(2, 4.5, P / 110), // 110 週期／片的細釉粒
+    craze: smooth(400, 900, P), // 開片的細裂紋
+    spot: smooth(1.5, 3, (P / 40) * 0.28), // 鐵點的直徑
+    pore: smooth(1.2, 3, (P / 30) * 0.1), // 氣孔的直徑
+  };
+}
+let LOD = lodOf(2048);
 function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
   const k = sc.ppt / 2048,
     P = sc.ppt;
+  LOD = lodOf(P);
   const flaws = !!sc.flaws;
   const hm = handmade(colorC0, fillC0, hRaw0, W, Ht, P, flaws);
   // 有瑕疵那一版線變粗變細，凸線的顏色改用固定的線色（貼圖上的線色只畫在原本的線寬裡）
@@ -455,7 +467,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
       const n3 = noise(fu * 6 + 0.8 * q1, fv * 6 + 0.8 * q2, s + 5);
       const grain =
         0.6 * noise(fu * 48, fv * 48, s + 41) +
-        0.4 * noise(fu * 110, fv * 110, s + 42); // 細釉粒
+        0.4 * LOD.grain * noise(fu * 110, fv * 110, s + 42); // 細釉粒
       const along = noise(fu * 8, fv * 8, s + 43) * 0.5 + 0.5; // 積釉沿線有深有淺
       const tileDepth = hash(ti, tj, 11) * 0.18;
       const la = clamp01((H[i] - 58) / 197),
@@ -499,7 +511,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
             oy = cy + 0.5 + 0.2 * hash(cx, cy, s + 69),
             rad = 0.1 + 0.08 * (hash(cx, cy, s + 70) * 0.5 + 0.5);
           const d = Math.hypot(fu * g - ox, fv * g - oy) / rad;
-          if (d < 1) spot = (1 - d * d) * (1 - d * d);
+          if (d < 1) spot = LOD.spot * (1 - d * d) * (1 - d * d);
         }
       }
       const tt = t + 0.45 * ring;
@@ -511,7 +523,7 @@ function bake2(colorC0, fillC0, hRaw0, W, Ht, sc) {
         q,
       );
       glazeLab(tt, q, SHIFT);
-      const cz = craze(fu, fv, s);
+      const cz = LOD.craze ? LOD.craze * craze(fu, fv, s) : 0;
       q[0] -= cz * 0.07 * smooth(0.6, 0.9, q[0]);
       if (crawl) {
         const B = body(),
@@ -572,7 +584,7 @@ function wave2(x, y, P) {
     const ox = cx + 0.5 + 0.3 * hash(cx, cy, s + 10),
       oy = cy + 0.5 + 0.3 * hash(cx, cy, s + 11);
     const d = Math.hypot(fu * g - ox, fv * g - oy) / 0.05;
-    if (d < 1) h -= 0.008 * (1 - d * d) * (1 - d * d);
+    if (d < 1) h -= lodOf(P).pore * 0.008 * (1 - d * d) * (1 - d * d);
   }
   return h;
 }
@@ -704,7 +716,8 @@ async function renderScene(sc, texDir) {
   floor.receiveShadow = true;
   scene.add(floor);
 
-  const rep = [sc.cols, sc.rows];
+  // 單片的貼圖重複 cols×rows 次（同一個模子）；整面牆的貼圖本身就是整面（sc.whole），不重複
+  const rep = sc.whole ? [1, 1] : [sc.cols, sc.rows];
   const [colorRaw, hRaw0, fillRaw] = await Promise.all([
     loadCanvas(texDir + sc.tex + '-color.svg', W, Ht, rep),
     loadCanvas(texDir + sc.height + '.svg', W, Ht, rep),
@@ -784,7 +797,7 @@ async function renderScene(sc, texDir) {
   const dispTex = new THREE.CanvasTexture(hC);
   const roughTex = baked.rough ? new THREE.CanvasTexture(baked.rough) : null;
   const disp =
-    sc.seg > 1
+    sc.seg > 1 && sc.disp !== false
       ? {
           displacementMap: dispTex,
           displacementScale: 1.5,
@@ -903,6 +916,8 @@ async function renderScene(sc, texDir) {
       const d = document.getElementById('ic-' + sc.key + '-' + z);
       if (d) shrink(top, d);
     }
+    for (const d of document.querySelectorAll(`canvas[data-icon="${sc.key}"]`))
+      shrink(top, d);
   }
   for (const c of sc.cams) {
     const [vx, vy, vw, vh] = c.vp;
@@ -929,7 +944,7 @@ async function renderScene(sc, texDir) {
   return st;
 }
 
-export async function renderScenes(scenes, texDir = 'tex/') {
+export async function renderScenes(scenes, texDir = 'tex/', after) {
   window.__stats = {};
   try {
     for (const sc of scenes) {
@@ -943,5 +958,11 @@ export async function renderScenes(scenes, texDir = 'tex/') {
     console.error(e);
     window.__err = String(e && e.stack ? e.stack : e);
   }
+  if (after)
+    try {
+      await after();
+    } catch (e) {
+      window.__err = String(e && e.stack ? e.stack : e);
+    }
   window.__ready = true;
 }
