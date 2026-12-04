@@ -1,31 +1,31 @@
 ---
-title: 'Les paysages thermaux de Taïwan'
-description: "De la « soupe des sorcières » au top 15 mondial des destinations thermales : comment la collision de plaques tectoniques a forgé l'âme curative de cette île"
+title: 'Paysages thermaux de Taïwan'
+description: "En 1893, l'Allemand Oly, un marchand de camphre, a découvert à Beitou des eaux sulfureuses bouillonnantes que les Chinois appelaient « la soupe de la sorcière ». Trois ans plus tard, le Japonais Genji Hirata a ouvert le « Tenguan », devenant ainsi le premier hôtel thermal de Taïwan. La collision annuelle de 7 à 8 cm entre la plaque eurasiatique et la plaque de la mer des Philippines a créé plus de 150 sources thermales sur l'île, une densité parmi les 15 premières au monde : les sources volcaniques de Beitou, les eaux « Beiren » de plaines à Jiaoxi, les sources sauvages des canyons de Zhiben et les seules sources de boue noire de Taïwan à Guanziling, stimulant ensemble une industrie touristique dont la valeur annuelle se chiffre en dizaines de milliards de NT$."
 date: 2026-03-23
+category: 'Geography'
 tags:
   [
     'sources thermales',
     'géologie',
-    'volcanisme',
+    'volcan',
     'culture thermale',
     'tourisme',
     'tectonique des plaques',
   ]
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
-difficulty: 'beginner'
-readingTime: 12
-category: 'Geography'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
+difficulty: 'beginner'
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-04-15T17:33:45+08:00'
+translatedAt: '2026-12-04T20:36:12.419513+00:00'
 ---
 
 # Les paysages thermaux de Taïwan

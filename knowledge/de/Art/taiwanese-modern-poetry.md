@@ -1,9 +1,9 @@
 ---
-title: 'Taiwanische moderne Poesie: Die unbeabsichtigte Prophezeiung der Lokalisierung'
-description: 'Ein experimenteller Modernismus, geboren aus drei literarischen Zirkeln, führte unerwartet zur revolutionären Volksliteratur mit tiefen lokalen Wurzeln.'
+title: 'Taiwanesische Moderne Poesie'
+description: 'Am 15. Januar 1956 verkündete Ji Xian in Taipeh: „Neue Poesie ist eine horizontale Transplantation, keine vertikale Erbschaft“, woraufhin die drei großen Poesiegesellschaften – die Gesellschaft für Moderne Poesie, der Blaue Stern und Genesis – mit 102 Dichtern einen radikalen modernistischen Versuch starteten. Niemand ahnte, dass diese Westwärtsbewegung zwanzig Jahre später unerwartet die bodenständigste Poesierevolution hervorbringen würde: Im endgültigen Showdown der Heimatliteratur-Debatte 1977 kehrte Wu Sheng mit „Erde“ auf die Felder zurück, Xiang Yang konstruierte eine Theorie der taiwanesischen Poesie, und in der radikalsten Rebellion fanden die Dichter unerwartet ihre tiefste heimische Identität.'
 date: 2026-03-23
 category: 'Art'
-tags: ['Literatur', 'Poesie', 'Moderne Poesie', 'Volksliteratur']
+tags: ['Literatur', 'Poesie', 'Moderne Poesie', 'Heimatliteratur']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-09-12T16:22:12+08:00'
+translatedAt: '2026-12-04T21:27:52.756905+00:00'
 ---
 
 # Taiwanische moderne Poesie: Die unbeabsichtigte Prophezeiung

@@ -19,6 +19,8 @@
   2. git fetch。origin 領先 → 在共用鎖（/tmp/taiwan-md-git.lock，跟 dispatcher 的
      git_lock_commit 同一把）底下 git merge --no-edit origin/main。有衝突 →
      merge --abort、大聲記錄、本輪不推：衝突要人判斷，這支不自動解。
+     例外只有已有決定的兩格：衍生狀態檔（fail-memo 取大、status 重算），以及譯文
+     add/add（投稿者與 dispatcher 各新增一份，照 OBSERVER-QUEUE #67 B 留 origin）。
   3. git push origin HEAD:main，走 husky pre-push（全站 article-health 等閘門），
      **不加 --no-verify**（MANIFESTO §禁忌一）。被拒 → 記錄，下一輪重來。
   4. 每個動作寫一行進 .taiwanmd/babel-push.log（時間、篇數、結果）。
@@ -224,12 +226,34 @@ def max_merge_counts(*sides: dict) -> dict:
     return out
 
 
+def is_translation_add_add(path: str) -> bool:
+    """這個衝突是不是「兩邊各自新增同一份譯文」：knowledge/<lang>/…md、沒有共同祖先（無 stage 1）。
+
+    2026-12-05 babel-nightly：投稿者 aminzai 的 de／id／hi 三份譯文 12-04 08:46 在 origin
+    合併，本機工作樹那時落後、看不到它們，dispatcher 10:44 起又各翻了一份。add/add 衝突
+    讓 push-every 每兩分鐘 abort 一次，35 篇驗過的譯文在本機躺了 17 小時。這一格的處置
+    早有決定：OBSERVER-QUEUE #67 B（哲宇 2026-10-10）babel 不覆蓋投稿者譯文，所以取
+    origin 那份。只收 add/add；兩邊都改過同一份既有譯文（modify/modify）仍交給人。
+    """
+    parts = path.split("/")
+    if len(parts) < 3 or parts[0] != "knowledge" or parts[1] not in ALL_TRANSLATION_LANGS \
+            or not path.endswith(".md"):
+        return False
+    stages = {line.split()[2] for line in git("ls-files", "-u", "--", path).stdout.splitlines()
+              if len(line.split()) >= 3}
+    return stages == {"2", "3"}
+
+
 def resolve_derived_conflicts() -> bool:
-    """合併停在衝突時，衝突檔全是衍生狀態檔就自己解掉並收尾。回傳 True＝合併已完成。"""
+    """合併停在衝突時，衝突檔全是衍生狀態檔（或譯文 add/add）就自己解掉並收尾。回傳 True＝合併已完成。"""
     conflicted = [f for f in git("diff", "--name-only", "--diff-filter=U").stdout.splitlines() if f]
-    if not conflicted or not all(f in DERIVED_STATE for f in conflicted):
+    add_add = [f for f in conflicted if f not in DERIVED_STATE and is_translation_add_add(f)]
+    if not conflicted or not all(f in DERIVED_STATE or f in add_add for f in conflicted):
         return False
     try:
+        if add_add:
+            git("checkout", "--theirs", "--", *add_add)
+            log(f"🤝 譯文兩邊各新增一份（{', '.join(add_add)}），照 OBSERVER-QUEUE #67 B 留 origin 那份")
         if FAIL_MEMO_REL in conflicted:
             sides = [json.loads(git("show", f":{stage}:{FAIL_MEMO_REL}").stdout) for stage in ("2", "3")]
             (REPO / FAIL_MEMO_REL).write_text(
@@ -248,7 +272,7 @@ def resolve_derived_conflicts() -> bool:
     if c.returncode != 0:
         log("⚠️ 衝突解完但合併收不了尾：" + (c.stdout + c.stderr)[-400:])
         return False
-    log(f"🧩 合併只在衍生狀態檔上衝突（{', '.join(conflicted)}），已照規則解掉")
+    log(f"🧩 合併只在衍生狀態檔或譯文 add/add 上衝突（{', '.join(conflicted)}），已照規則解掉")
     return True
 
 

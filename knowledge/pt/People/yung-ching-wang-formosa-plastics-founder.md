@@ -1,6 +1,6 @@
 ---
-title: 'Wang Yung-ching: da mercearia de arroz ao Sexto Complexo Petroquímico, vinte anos de luta; a grande disputa pela herança após sua morte'
-description: 'Wang Yung-ching era natural de Xindian, Taipé. Nasceu em 1917 numa família camponesa pobre, abandonou a escola aos 15 anos, pediu dinheiro emprestado ao pai para abrir uma mercearia de arroz e registava, porta a porta, o ciclo de consumo de cada família. Em 1954, fundou a Formosa Plastics, vindo a ser conhecido como o «Deus da Gestão». Em 1973, propôs o Sexto Complexo Petroquímico, que foi repetidamente rejeitado pelo governo; só após quase vinte anos obteve aprovação, iniciando a produção em massa em 1998 em Mailiao, Yunlin. Faleceu em Nova Iorque em 2008, aos 92 anos, e a disputa familiar pela herança arrastou-se até por volta de 2022.'
+title: 'Wang Yung-ching: De uma loja de arroz à luta de vinte anos pelo Kaohsiung Sixth Naphtha Cracker e o drama da disputa de herança após sua morte'
+description: 'De aprendiz em uma loja de arroz ao "Deus da Gestão", ele percorreu a cadeia industrial mais longa da história industrial de Taiwan ao longo de seus 92 anos. Nascido em 1917 em uma família de agricultores pobres em Xindian, Taipei, abandonou os estudos aos 15 anos e pegou emprestados 200 ienes para abrir uma loja de arroz, registrando o ciclo de consumo de cada residência; fundou a Formosa Plastics em 1954; propôs o projeto do sexto craqueador de nafta em 1973, que foi repetidamente rejeitado pelo governo, lutando por quase vinte anos até ser aprovado e iniciar a produção em Mailiao, Yunlin, em 1998; também fundou o Hospital Chang Gung em nome de sua mãe. Faleceu em Nova York em 2008 aos 92 anos, deixando uma disputa de herança entre seus três núcleos familiares que se estendeu até por volta de 2022.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Tecnologia e Empresas',
     'Grupo Formosa Plastics',
     'Indústria Petroquímica',
-    'Sexto Complexo Petroquímico',
-    'Empresário',
+    'Kaohsiung Sixth Naphtha Cracker',
+    'Empreendedor',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ evolveHistory:
     action: 'seo'
     reason: 'SC 28 天 13,511 曝光 100 點擊（0.74%），查詢「王永慶哪裡人」56、「王永慶是誰」22 曝光；description 第一句先答台北新店人，從 181 字履歷串縮短。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/王永慶.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:09b83ca512f814fd'
 sourceBodyHash: 'sha256:2035945bf29ced7a'
-translatedAt: '2026-11-06T00:13:46.539930+00:00'
+translatedAt: '2026-12-04T20:58:51.951306+00:00'
 ---
 
 # Wang Yung-ching: da mercearia de arroz à luta de vinte anos pela Sexta Unidade de Craqueamento, o grande drama sucessório após a sua morte

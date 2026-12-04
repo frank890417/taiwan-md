@@ -1,9 +1,9 @@
 ---
 title: 'Poesia Moderna de Taiwan'
-description: 'Como a experiência modernista saída de três escritórios acabou por gerar, inesperadamente, a mais enraizada revolução poética local'
+description: 'Em 15 de janeiro de 1956, Ji Xian anunciou em Taipei que "a poesia moderna é um transplante horizontal, não uma sucessão vertical", dando início a experimentos modernistas radicais conduzidos por 102 poetas de três grandes grupos: Modern Poetry Society, Blue Star e Genesis. Ninguém previu que este movimento de ocidentalização daria origem, inesperadamente 20 anos depois, à mais profunda revolução poética nativista: o grande debate da literatura nativista de 1977. Wu Sheng retornou ao campo com "Terra", Xiang Yang construiu a teoria da poesia em língua taiwanesa e, em meio à rebeldia mais radical, os poetas encontraram, inesperadamente, a identidade local mais profunda.'
 date: 2026-03-23
 category: 'Art'
-tags: ['Literatura', 'Poesia', 'Poesia Moderna', 'Literatura Local']
+tags: ['Literatura', 'Poesia', 'Poesia Moderna', 'Literatura Nativista']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-08-04T14:12:36+08:00'
+translatedAt: '2026-12-04T21:22:59.557465+00:00'
 ---
 
 # Poesia Moderna de Taiwan: A Profecia Acidental da Localização

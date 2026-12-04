@@ -1,13 +1,13 @@
 ---
 title: 'Biodiversité'
-description: 'Taïwan ne représente que 0,025 % de la surface terrestre mondiale, mais abrite plus de 50 000 espèces animales et végétales, avec un taux de couvert forestier de 60,71 %, classant le pays au 33e rang mondial.'
+description: "Une île ne représentant que 0,025 % des terres émergées du globe, recensant plus de 50 000 espèces, avec un taux d'endémisme des mammifères atteignant 71 % et un taux de couverture forestière de 60,71 %, soit le double de la moyenne mondiale. Du niveau de la mer au sommet principal du mont Yu (3 952 m), un gradient écologique vertical complet condense les zones climatiques de la zone tropicale à la zone boréale. Mais ce point chaud cache aussi des crises : il ne reste qu'environ 500 chats léopards, le léopard nébuleux de Taïwan a été déclaré éteint, mais la spatule à face noire est passée de 288 à 6 162 individus grâce à la reproduction, écrivant une histoire de renversement de destin grâce à une conservation transnationale."
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
     'Biodiversité',
     'Espèces endémiques',
-    'Conservation de la faune et de la flore',
+    'Conservation biologique',
     'Écosystèmes',
     "Protection de l'environnement",
   ]
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T01:02:03.817771+00:00'
+translatedAt: '2026-12-04T21:16:24.504996+00:00'
 ---
 
 # Biodiversité

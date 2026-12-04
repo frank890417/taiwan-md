@@ -1,6 +1,6 @@
 ---
 title: 'Modern Taiwanese Poetry'
-description: 'How modernist experiments from three studies unexpectedly birthed a native poetic revolution'
+description: 'On January 15, 1956, Ji Xian announced in Taipei that "modern poetry is a horizontal transplantation, not a vertical inheritance," marking the beginning of radical modernist experiments by 102 poets from three major poetry societies: Modern Poetry, Blue Star, and Creation. No one expected that this Westernization movement would unexpectedly trigger the most localized poetic revolution 20 years later: the grand settlement of the Nativist Literature debate in 1977. Wu Sheng returned to the fields with "Soil," and Xiang Yang constructed theories for Taiwanese-language poetry; amidst this radical rebellion, poets unexpectedly discovered their deepest sense of local identity.'
 date: 2026-03-23
 category: 'Art'
 tags: ['Literature', 'Poetry', 'Modern Poetry', 'Nativist Literature']
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-08-04T12:03:20+08:00'
+translatedAt: '2026-12-04T21:21:31.995557+00:00'
 ---
 
 # Modern Taiwanese Poetry: An Unexpected Prophecy of Localization

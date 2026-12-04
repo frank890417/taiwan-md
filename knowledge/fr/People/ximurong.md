@@ -1,6 +1,6 @@
 ---
 title: 'Xi Mu Rong'
-description: "La poétesse la plus vendue de Taïwan dans les années 1980. Après la publication de « Jasmin » en 1981, l'ouvrage a été réédité sept fois en un an, établissant un record de ventes pour la poésie moderne taïwanaise. Avec son style simple et sincère poursuivi dans « Jeunesse sans regret », son poème « Un arbre en fleurs » est devenu un classique de la poésie sinophone. Originaire de la tribu de Chahar en Mongolie, elle est une peintre à l'huile de formation. Après avoir foulé les steppes pour la première fois en 1989, elle s'est tournée vers l'écriture de la culture ethnique. En 2019, « Je nomme mes souvenirs » revient sur sa vie d'errance. Ses recueils de poésie ont dépassé le million d'exemplaires vendus et elle a été récompensée par le Prix littéraire Zhongshan et le Prix national des arts."
+description: "La poétesse la plus populaire de Taïwan dans les années 1980, elle est également une peintre à l'huile de formation et descendante du clan Chakhar en Mongolie. Après la publication de « Jasmin » en 1981, l'ouvrage a été réédité sept fois en un an, établissant un record de ventes pour la poésie moderne taïwanaise, tandis que son poème « Un arbre en fleurs » est devenu un classique de la poésie sinophone. Après avoir foulé les steppes mongoles pour la première fois en 1989, sa perspective poétique est passée du lyrisme urbain à l'écriture culturelle ethnique. En 2019, avec « Nommer mes souvenirs », elle a contemplé sa vie d'errance. Ses recueils de poésie totalisent plus d'un million d'exemplaires vendus et ont été récompensés par le Prix littéraire Zhongshan et le Prix national des arts."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Personnalité',
     'Xi Mu Rong',
     'Jasmin',
-    'Jeunesse sans regret',
+    'Une jeunesse sans regrets',
     'Poétesse',
-    'Mongolie',
+    'Peuple mongol',
     'Essayiste',
   ]
 subcategory: '文學'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/席慕蓉.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:d991df46b210ff83'
 sourceBodyHash: 'sha256:1f26407bb0738827'
-translatedAt: '2026-11-24T04:43:45.426088+00:00'
+translatedAt: '2026-12-04T21:24:46.272599+00:00'
 ---
 
 # Xi Mu-rong : La symphonie poétique entre la prairie et la modernité

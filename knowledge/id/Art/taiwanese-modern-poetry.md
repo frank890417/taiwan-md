@@ -1,9 +1,9 @@
 ---
 title: 'Puisi Modern Taiwan'
-description: 'Dari eksperimen modernisme yang lahir dari tiga ruang belajar, bagaimana tak sengaja melahirkan revolusi puisi yang paling terlokal'
+description: 'Pada 15 Januari 1956, Ji Xian di Taipei mengumumkan "Puisi baru adalah penanaman horizontal, bukan pewarisan vertikal", 102 penyair dari tiga komunitas puisi besar—Modern Poetry Society, Blue Star, dan Genesis—memulai eksperimen modernisme yang radikal. Tidak ada yang menyangka, gerakan pembaratan ini 20 tahun kemudian justru melahirkan revolusi puisi paling lokal: pada total rekonsiliasi perdebatan sastra nativis 1977, Wu Sheng dengan "Tanah Liat" kembali ke ladang, Xiang Yang membangun teori puisi bahasa Taiwan, dan di tengah pemberontakan paling radikal, para penyair tidak sengaja menemukan identitas lokal yang paling mendalam.'
 date: 2026-03-23
 category: 'Art'
-tags: ['Sastra', 'Puisi', 'Puisi Modern', 'Sastra Lokal']
+tags: ['Sastra', 'Puisi', 'Puisi Modern', 'Sastra Nativis']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:6a464245ab24822a'
+sourceCommitSha: '86c13b3fa6'
+sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-08-04T08:45:37.840515+00:00'
+translatedAt: '2026-12-04T21:25:24.665298+00:00'
 ---
 
 # Puisi Modern Taiwan: Ramalan Tak Terduga tentang Pelokalan

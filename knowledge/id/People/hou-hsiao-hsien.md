@@ -1,12 +1,12 @@
 ---
 title: 'Hou Hsiao-hsien'
-description: 'Master film Taiwan New Cinema yang mengubah tata bahasa film dengan long take dan "pandangan objektif", menolak close-up dan membiarkan kamera mengikuti aktor, memenangkan Golden Lion Venesia pertama Taiwan pada 1989 dengan "A City of Sadness", memenangkan Penghargaan Juri Cannes pada 1993 dengan "The Puppetmaster", 1998 "Flowers of Shanghai" disutradarai sepenuhnya dalam dialek Shanghai, 2015 "The Assassin" kembali memenangkan Sutradara Terbaik Cannes, estetikanya memengaruhi sutradara ternama seperti Jia Zhangke dan Hirokazu Kore-eda, pensiun pada 2023 karena Alzheimer, meninggalkan bahasa sinematik unik bagi film berbahasa Cina.'
+description: 'Master film baru Taiwan yang merevolusi tata bahasa sinematik melalui teknik long take dan "tatapan objektif". Ia adalah seorang Hakka yang lahir di Meixian, Guangdong, dan pindah ke desa militer Fengshan, Kaohsiung pada usia satu tahun. Pada tahun 1989, ia memenangkan Golden Lion pertama bagi Taiwan di Festival Film Venesia melalui film A City of Sadness. Pada tahun 1993, ia meraih Jury Prize di Cannes melalui film The Puppetmaster. Pada tahun 1998, karyanya Hahse Hua seluruhnya disutradarai dalam dialek Shanghai. Pada tahun 2015, ia kembali memenangkan penghargaan Sutradara Terbaik di Cannes melalui film Assassin. Estetikanya telah memengaruhi sutradara ternama seperti Jia Zhangke dan Hirokazu Kore-eda. Ia pensiun pada tahun 2023 karena penyakit Alzheimer, meninggalkan bahasa visual yang unik bagi sinema berbahasa Mandarin.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Hou Hsiao-hsien',
-    'Sinema Baru Taiwan',
+    'New Wave Taiwan',
     'Golden Lion Venesia',
     'Festival Film Cannes',
     'Estetika Film',
@@ -177,10 +177,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/侯孝賢.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:16a0f8bff9cea010'
 sourceBodyHash: 'sha256:4bfda7146e522cab'
-translatedAt: '2026-11-24T03:41:42.063246+00:00'
+translatedAt: '2026-12-04T19:23:30.519285+00:00'
 ---
 
 # Hou Hsiao-hsien

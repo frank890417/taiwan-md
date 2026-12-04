@@ -1,15 +1,15 @@
 ---
-title: 'La leyenda de amor entre Mazu y Daodegong: el pronóstico meteorológico más romántico de Taiwán'
-description: '«Viento de Daodegong, lluvia de Mazu»: más que un proverbio meteorológico, es una historia de amor y rencor entre divinidades.'
+title: 'La leyenda de amor entre Mazu y Daodegong: El pronóstico meteorológico más romántico de Taiwán'
+description: 'Cada año, en el decimoquinto día del tercer mes lunar, siempre sopla el viento por el cumpleaños de Daodegong, y el día veintitrés de ese mismo mes, siempre llueve por el cumpleaños de Mazu; los taiwaneses han registrado este patrón meteorológico milenario con la frase "viento de Daodegong, lluvia de Mazu". La leyenda popular cuenta que esto es producto del amor y el odio entre estas dos deidades: Daodegong fue rechazado en su propuesta de matrimonio y, por despecho, provocó lluvias torrenciales en el cumpleaños de Mazu; ella, sin dejarse amedrentar, sopló para quitarle su sombrero oficial al año siguiente. Detrás de esta batalla milenaria de viento y lluvia se esconde, en realidad, la observación científica del cambio del monzón del noreste al suroeste, siendo una muestra de la sabiduría folclórica de los antepasados al integrar el conocimiento meteorológico en sus creencias.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'Cultura de Taiwán',
-    'creencias populares',
+    'Cultura taiwanesa',
+    'Creencias populares',
     'Mazu',
     'Baosheng Dadi',
-    'proverbios meteorológicos',
+    'Proverbios meteorológicos',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-08-04T17:39:49+08:00'
+translatedAt: '2026-12-04T21:33:50.978446+00:00'
 ---
 
 > **Resumen en 30 segundos**: Cada año, el 15 del tercer mes del calendario lunar, el cumpleaños de Baosheng Dadi siempre trae viento; el 23 de ese mismo mes, el cumpleaños de Mazu siempre trae lluvia. Los taiwaneses han registrado este patrón meteorológico milenario con el proverbio «viento de Daodégong, lluvia de Mazu». Sin embargo, las leyendas populares cuentan que esto se debe a una historia de amor inacabada entre estas dos deidades.

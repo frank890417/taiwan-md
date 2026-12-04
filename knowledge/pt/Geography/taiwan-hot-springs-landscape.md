@@ -1,14 +1,14 @@
 ---
-title: 'Paisagem Termal de Taiwan'
-description: 'Da "Água das Bruxas" ao top 15 mundial de termas, como a colisão de placas tectónicas cozinhou o código de cura desta ilha'
+title: 'Paisagens de Águas Termais em Taiwan'
+description: 'Em 1893, o comerciante alemão de cânfora, Georg Ohl, descobriu em Beitou águas sulfurosas ferventes que os habitantes locais chamavam de "Sopa da Bruxa"; três anos depois, o japonês Gengo Hirata abriu o "Tenguan", tornando-se a primeira estalagem de águas termais de Taiwan. A colisão anual de 7 a 8 centímetros entre a Placa Euroasiática e a Placa do Mar das Filipinas criou mais de 150 pontos de águas termais na ilha, uma das maiores densidades do mundo (entre as 15 primeiras): desde as águas termais vulcânicas de Beitou e as águas "Beauties'' Soup" de Jiaoxi, até os riachos naturais nos desfiladeiros de Zhiben e as únicas águas termais de lama negra de Taiwan em Guanziling, todos impulsionando uma indústria turística com um valor anual de dezenas de bilhões de NT$.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'termas',
+    'águas termais',
     'geologia',
-    'vulcões',
-    'cultura termal',
+    'vulcão',
+    'cultura de águas termais',
     'turismo',
     'movimento de placas',
   ]
@@ -17,15 +17,15 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
+difficulty: 'beginner'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-07-25T05:00:10+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-04T20:36:38.881534+00:00'
 ---
 
 # Paisagem Termal de Taiwan

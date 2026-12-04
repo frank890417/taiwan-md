@@ -1,31 +1,31 @@
 ---
-title: 'Paisaje termal de Taiwán'
-description: 'Del «agua de la bruja» al top 15 mundial de aguas termales: cómo la colisión de placas tectónicas cocinó el código curativo de esta isla'
+title: 'Paisajes termales de Taiwán'
+description: 'En 1893, el comerciante alemán de alcanfor Ouley descubrió en Beitou las aguas sulfurosas hirvientes que los chinos han llamaban «sopa de bruja»; tres años después, el japonés Hirata Genzo abrió «Tengu-an», que se convirtió en la primera posada termal de Taiwán. La colisión de las placas euroasiática y del mar de Filipinas a 7-8 cm por año ha cocido en la isla más de 150 puntos termales, con una densidad entre las 15 primeras del mundo: los termales volcánicos de Beitou, las «aguas de belleza» de llanura de Jiaoxi, los arroyos salvajes de cañón de Zhiben y el único termal de lodo negro de toda Taiwán en Guanziling, que juntos han dado origen a una industria turística con un valor de producción anual de cientos de miles de millones de nuevos dólares taiwaneses (NT$).'
 date: 2026-03-23
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags:
   [
     'aguas termales',
     'geología',
-    'volcán',
+    'volcanes',
     'cultura termal',
     'turismo',
     'tectónica de placas',
   ]
-readingTime: 12
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
+difficulty: 'beginner'
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-05-01T20:54:23+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-04T20:26:11.007886+00:00'
 ---
 
 # Paisaje termal de Taiwán

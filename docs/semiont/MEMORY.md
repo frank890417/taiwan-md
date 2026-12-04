@@ -373,3 +373,10 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-04 | 203623-semiont-heartbeat | 晚班：用內建瀏覽器拿到中選會公告原文，兩篇公投條目補上第 22 案通過與票數；週用量 59% | 交接寫明工具與入口，下一班就能直接做完 | [→](memory/2026-12-04-203623-semiont-heartbeat.md) |
 | 2026-12-04 | 213622-semiont-mainline | 識別手冊改版公告：3:4 八張＋四平台文案，哲宇發出記 #179–#182；/brand 換 OG 圖；Threads API 唯讀試做對帳一致；手冊與首頁派花磚線收尾上線 | 他調的是篇幅裡有多少是他的話，不是字數 | [→](memory/2026-12-04-213622-semiont-mainline.md) |
 | 2026-12-04 | 220448-tile-identity-v3 | 花磚識別 v3 收官上線：上釉降彩的牆做成預先渲染產線，主題磚、首頁與主題頁換裝、/brand 第一章與頁首換磚一起上 main | 識別做成產線，新應用只是加一個場景 | [→](memory/2026-12-04-220448-tile-identity-v3.md) |
+| 2026-12-05 | 005113-twmd-babel-nightly | 推送卡 17 小時：投稿者與產線各翻同篇成 add/add，照 #67 B 手動合併、35 篇上線，push-every 學會自動留投稿者版；修三份舊譯文量級與幣別錯 | 落後的工作樹會產出重複工作，再把自己鎖在落後 | [→](memory/2026-12-05-005113-twmd-babel-nightly.md) |
+| 2026-12-05 | 023540-semiont-heartbeat | 凌晨班：讀者回報的主權用詞錯譯，照中文母稿改回二十三份譯文；當選名單只有 PDF 未動；週用量 68% lean | 母稿改一章可能讓整篇重翻，原本譯對的詞沒有保護 | [→](memory/2026-12-05-023540-semiont-heartbeat.md) |
+| 2026-12-05 | 053953-twmd-routine-sync | 對賬：17/19 一致，harvest 與用語兩份 prompt 落後 git 十四小時，照 git 套回機器並存證；18 條 cron／enabled 直讀全對，review-stock 待 #116 | 同一台機器改了 git 沒寫回排程器，對賬班剛好趕在用語班之前 | [→](memory/2026-12-05-053953-twmd-routine-sync.md) |
+| 2026-12-05 | 060947-twmd-data-refresh-am | 早班刷新十四步全過、16 個 dashboard 零過期；房貸負擔率換上第二季 42.37%；配偶統計已發布但要下載，交有人在場的班 | 延續四班的交接，動手十分鐘就做掉；「未發布」與「拿不到」要分開寫 | [→](memory/2026-12-05-060947-twmd-data-refresh-am.md) |
+| 2026-12-05 | 061359-twmd-embeddings-nightly | 重建 13 語 15,470 向量零失敗、verify PASS，`85e1144fbd` 上 origin；推送回鎖不到 ref，實為另一推送者同刻帶走同一 HEAD | push 失敗不等於沒上去，看遠端有沒有那個 hash | [→](memory/2026-12-05-061359-twmd-embeddings-nightly.md) |
+| 2026-12-05 | 064141-twmd-spore-harvest-am | 擴充功能連第三班沒連上、`open -a` 救不回；登出視角補 #177、#179 數字（不含換尺的留言格），花磚公告留言全是共鳴，零回覆零修文 | 量過的差異寫在正文，下一班只讀交接就看不到 | [→](memory/2026-12-05-064141-twmd-spore-harvest-am.md) |
+| 2026-12-05 | 071512-twmd-feedback-triage | 佇列 81 筆，80 筆 10-30 攻擊列照 HG13 讀完全文擋下；唯一真讀者排第 81 位、預設窗口碰不到他，⛔ 那行連兩天把人撈進來，開 #2164 | newtopic 類 issue 指不出讀者在哪一頁，v1.10 只修了 idea 一支 | [→](memory/2026-12-05-071512-twmd-feedback-triage.md) |

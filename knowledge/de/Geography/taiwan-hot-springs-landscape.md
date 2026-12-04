@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan-Kaiserbadlandschaft'
-description: 'Von der „Hexe-Wanne" zum 15. weltweit führenden Thermalstaat: Wie Plattentektonik die heilende Geologie dieser Insel erzeugt'
+title: 'Taiwans Thermalquellen-Landschaft'
+description: '1893 entdeckte der deutsche Camphor-Händler Euli in Beitou das von den Han-Chinesen als „Hexensuppe“ bezeichnete kochend heiße Schwefelwasser; drei Jahre später eröffnete der Japaner Hirata Gen’go das „Tengu-an“, das erste Thermalhotel Taiwans. Die jährliche Kollision der eurasischen und der Philippinischen-Meeres-Platte um 7 bis 8 Zentimeter brachte auf der Insel mehr als 150 Thermalquellen hervor, deren Dichte zu den weltweit Top 15 gehört: die Vulkan-Thermalquellen von Beitou, die Ebenen-Schönheitsquellen von Jiaoxi, die wilden Schluchtbäche von Zhiben und die einzige schwarze Schlamm-Thermalquelle Taiwans in Guanziling schufen gemeinsam eine Tourismusbranche mit einem Jahresumsatz von mehreren hundert Milliarden New Taiwan Dollar.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
     'Thermalquellen',
     'Geologie',
-    'Vulkan',
-    'Thermalbadkultur',
+    'Vulkane',
+    'Thermalquellenkultur',
     'Tourismus',
-    'Plattentektonik',
+    'Plattenbewegungen',
   ]
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-09-10T18:19:25+08:00'
+translatedAt: '2026-12-04T21:00:20.917034+00:00'
 ---
 
 # Taiwan-Kaiserbadlandschaft

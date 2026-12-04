@@ -1,6 +1,6 @@
 ---
-title: 'Quốc gia động sinh học: Hệ thống công viên quốc gia Đài Loan'
-description: '36.197 km² chứa đựng 9 công viên quốc gia, mật độ bảo tồn hàng đầu thế giới'
+title: 'Công viên quốc gia'
+description: 'Từ Kenting, Ngọc Sơn đến rạn san hô Đông Xa, Đài Loan đã thiết lập 9 khu bảo tồn cấp quốc gia trên diện tích 36.197 km², cùng với 1 công viên tự nhiên kiểu đô thị, với tổng diện tích bảo tồn đạt 750.000 ha, mật độ cao thuộc hàng top đầu thế giới. Trong 42 năm qua, tổng số lượng cò thìa mặt đen trên toàn cầu đã tăng từ 288 con lên 7.746 con, với khoảng 60% lưu trú tại Đài Loan vào mùa đông; loài cá hồi Sakura (Taiwan Cherry Salmon) từ mức cận kề tuyệt chủng với 200 con đã được phục hồi lên 16.000 con; quần thể gấu đen Đài Loan cũng tăng gấp đôi trong vòng 20 năm. Thí nghiệm bảo tồn mật độ cao này đã chứng minh rằng: diện tích không phải là rào cản, chính độ chính xác mới là yếu tố then chốt.'
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:06+08:00'
+translatedAt: '2026-12-04T20:50:00.910646+00:00'
 ---
 
 # Công viên quốc gia

@@ -1,15 +1,15 @@
 ---
-title: 'Công bố bầu cử: tiêu chuẩn công bằng do nhà nước cấp phát, phân lưỡng của tờ rơi tranh cử do ứng cử viên tự trả'
-description: 'Cuốn tài liệu dày đó mà mỗi cử tri nhận được trước khi bỏ phiếu, là sản phẩm tiến hóa thiết kế từ năm 1980. Logic phân lưỡng giữa cấp phát nhà nước và tự trả của ứng cử viên — cắt đứt lập trường của ứng cử viên khỏi ảnh hưởng của người tài trợ quảng cáo, là mảnh ghép cơ sở hạ tầng dân chủ rẻ nhất cũng bị bỏ quên nhất của Đài Loan.'
+title: 'Cẩm nang bầu cử: Tiêu chuẩn công bằng do Nhà nước phân phối và sự phân tách với các ấn phẩm vận động tranh cử tự túc của ứng cử viên'
+description: 'Theo Điều 47 của Luật Bầu cử, Bãi miễn Công chức, cơ quan quản lý bầu cử có trách nhiệm tập hợp ảnh chân dung, tiểu sử học vấn, kinh nghiệm và cương lĩnh chính trị của các ứng cử viên để biên soạn cẩm nang bầu cử, gửi đến từng hộ gia đình trong khu vực bầu cử hai ngày trước ngày bỏ phiếu. Chế độ này có từ năm 1980, với số lượng ấn phẩm cho các cuộc bầu cử toàn quốc vượt quá 20 triệu bản. Cẩm nang do Nhà nước phân phối và ứng cử viên tự điền thông tin; cơ quan quản lý bầu cử chỉ thực hiện thẩm định về mặt hình thức chứ không phán xét nội dung cương lĩnh chính trị. Trong khi đó, các ấn phẩm vận động tranh cử do ứng cử viên tự chi trả và phải tuân thủ các quy định về hạn mức ngân sách cũng như đóng góp chính trị. Nhật Bản và Hàn Quốc cũng có thiết kế phân phối tương tự từ Nhà nước, còn Hoa Kỳ và Vương quốc Anh thì giao cho từng bang hoặc để ứng cử viên tự chi trả.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'công bố bầu cử',
-    'luật bầu cử công chức',
-    'trung ương bầu cử',
-    'tờ rơi tranh cử',
-    'bầu cử 2026',
+    'Cẩm nang bầu cử',
+    'Luật Bầu cử, Bãi miễn Công chức',
+    'Ủy ban Bầu cử Trung ương',
+    'Ấn phẩm vận động tranh cử',
+    'Bầu cử 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-04T19:23:07.766639+00:00'
 ---
 
 Đầu tháng 11 năm 2026, hộp thư các cử tri trên khắp Đài Loan sẽ nhận được một cuốn "công bố bầu cử" dày.

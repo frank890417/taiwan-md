@@ -1,15 +1,15 @@
 ---
-title: 'Sự kiện Đảo Đẹp (Tổng ngoại giao Đảo Đẹp / Sự kiện Cao Hùng 1979)'
-description: 'Một phiên tòa quân sự công khai, ban đầu có thể dập tắt hoàn toàn phong trào đối kháng, lại vô tình trở thành công cụ tuyên truyền lực mạnh nhất cho dân chủ hoá Đài Loan.'
+title: 'Sự kiện Kaohsiung'
+description: 'Một phiên tòa quân sự vốn được cho sẽ khiến phong trào đối lập sụp đổ hoàn toàn, nhưng nhờ xét xử công khai và báo chí đăng tải toàn văn mà bất ngờ trở thành bài tuyên truyền mạnh mẽ nhất cho dân chủ tại Taiwan.'
 date: 2026-03-31
 category: 'History'
 tags:
   [
-    'lịch sử',
-    'dân chủ hoá',
-    'nhân quyền',
-    'phong trào ngoài Đảng',
-    'thiết quân luật',
+    'Lịch sử',
+    'Dân chủ hóa',
+    'Nhân quyền',
+    'Phong trào Đảng Ngoài',
+    'Cấm nghiêm',
   ]
 subcategory: '現代歷史'
 author: 'Taiwan.md'
@@ -19,200 +19,174 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:b6388def07095d7a'
-sourceBodyHash: 'sha256:023966d5fd73721a'
-translatedAt: '2026-08-09T11:16:34+08:00'
+sourceCommitSha: '456d0c5d3b'
+sourceContentHash: 'sha256:26e63cb539ad7891'
+sourceBodyHash: 'sha256:d01a1ac916e2c03d'
+translatedAt: '2026-12-03T21:56:10.931934+00:00'
 ---
 
-1980 năm 2 tháng 2, Lâm Nghĩa Hùng đang chờ phiên xử tại trại giam quân pháp Cảnh Mỹ ở Đài Bắc. Chiều hôm đó, cảnh sát và nhân viên tình báo Đài Bắc canh gác suốt ngày ở cửa nhà của ông ở đường Tín Nghĩa, nhưng không ai vào được. Đến chiều tối, mới ai đó phát hiện: mẹ ông, bà Lâm Du A Muội, 60 tuổi, bị đâm 13 nhát, nằm bất tỉnh ở tầng hầm; hai con gái sinh đôi của ông, Lâm Lương Quân và Lâm Đình Quân, mỗi người 7 tuổi, trúng một nhát dao xuyên thủng ngực—chết tại chỗ. Con gái cả Lâm Hoàn Quân, 9 tuổi, bị đâm 6 nhát, nhưng tình cờ có cái ba lô bảo vệ lưng, may mắn sống sót. [^12]
+Ngày 28 tháng 2 năm 1980, vụ án Mỹ Lệ Đảo mở庭 điều tra tại trại giam quân pháp Cảnh Mỹ, gia đình các bị cáo từ sớm đã có mặt chờ nghe phiên. Trưa, vợ của Lâm Nghĩa Hùng là Phương Tố Min liên tục gọi ba lần về nhà ở đường Tín Nghĩa, không ai nghe, nhờ thư ký của Lâm Nghĩa Hùng là Điền Thu Cẩn quay lại xem. Khoảng 14 giờ, Điền Thu Cẩn phát hiện con gái cả 9 tuổi của nhà Lâm là Lâm Hoàn Quân bị sáu nhát dao, ngửa mặt trên giường. Mẹ của Lâm Nghĩa Hùng là Lâm Du A Mị bị mười bốn nhát dao, ngã ở bên cầu thang hầm. Hai con gái sinh đôi 7 tuổi là Lâm Lương Quân và Lâm Đình Quân mỗi người bị một nhát dao, tử vong tại chỗ. Lâm Hoàn Quân sau cấp cứu thoát hiểm.[^12]
 
-Hôm đó là kỷ niệm lần thứ 33 của sự kiện 228. Kẻ thủ ác cho đến nay vẫn chưa bao giờ bị tìm ra.
+Ngày đó là kỷ niệm 33 năm sự kiện 2-28. Kẻ giết người đến nay vẫn chưa biết.
 
-> **Tóm tắt 30 giây:** Ngày 10 tháng 12 năm 1979, tờ tạp chí Đảo Đẹp tổ chức đại hội kỷ niệm Ngày Nhân quyền Thế giới ở Cao Hùng, gây ra xung đột giữa dân và cảnh sát, sau đó hơn 150 người bị bắt giữ. [^1] Phiên xử quân pháp công khai năm 1980 lạc lối mục đích của chính phủ Quốc Dân Đảng—để sử dụng pháp luật dập tắt lực lượng đối kháng—nhưng vì các phương tiện truyền thông phát sóng trực tiếp mà các yêu sách dân chủ của những nhân vật ngoài Đảng lần đầu tiên được lan truyền khắp Đài Loan. Những vị luật sư trẻ bảo vệ các bị cáo—Trần Thủy Biển, Tạ Trường Đình, Tô Chân Xương, Trương Tuấn Hùng—sau này, một số đã làm tổng thống, một số đã làm viện trưởng Viện Hành pháp. Trong số tám bị cáo, bảy người sau này từng làm chủ tịch hoặc phó chủ tịch Đảng Dân chủ Tiến bộ.
+> **Tóm tắt 30 giây:** Ngày 10 tháng 12 năm 1979, tạp chí Mỹ Lệ Đảo tại Cao Hùng tổ chức hội nghị Ngày Nhân Quyền Thế Giới, dẫn đến xung đột giữa cảnh sát và dân chúng, sau đó hơn 150 người bị bắt.[^1] Năm 1980, phiên tòa quân pháp công khai, chính phủ Quốc Dân Đảng muốn dùng pháp luật đánh tan勢 lực phản đối, nhưng do báo chí đăng tải diện rộng khiến chủ trương dân chủ của phe ngoài đảng lần đầu tiên lan truyền khắp Đài Loan. Những luật sư trẻ tuổi bảo vệ cho các bị cáo — Trần Thủy Biên (Chen Shui-bian), Tạ Trường Thịnh (Hsieh Chang-ting), Tô Trinh Chương (Su Tseng-chang), Trương Tuấn Hùng (Chang Chun-hsiung) — sau này có người làm Tổng thống, có người làm Thủ tướng. Trong tám bị cáo, bảy người sau này từng làm Chủ tịch hoặc Chủ tịch đại hành Đảng Dân Chủ Tiến Bộ.[^13]
 
-## Một tạp chí, tiền thân của một đảng
+## Một tạp chí, tiền thân của một đảng chính trị
 
-Cuối năm 1978, cấu trúc quan hệ Đài–Mỹ sụp đổ một cách to tát: Hoa Kỳ cắt đứt ngoại giao với Trung Hoa Dân Quốc. Tưởng Kinh Quốc ngay lập tức phát hành lệnh xử phận khẩn cấp, cuộc bầu cử bổ sung đại biểu ban đầu bị hoãn vô thời hạn, những nhân vật ngoài Đảng mất đi kênh tham chính trị quan trọng nhất.
+Cuối năm 1978, cấu trúc quan hệ Mỹ–Đài Loan bị rạn nứt lớn: Hoa Kỳ đơn phương chấm dứt quan hệ ngoại giao với Trung Hoa Dân Quốc (Đài Loan). Tưởng Kinh Quốc (蔣經國) ngay lập tức ban hành lệnh khẩn cấp, cuộc bầu cử bổ sung đại biểu dân cử dự định bị hoãn vô thời hạn, các nhân sĩ "ngoài đảng" (黨外人士) mất đi kênh tham chính quan trọng nhất.
 
-Họ chuyển sang làm tạp chí.
+Họ quay sang xuất bản tạp chí.
 
-Tháng 6 năm 1979, tờ tạp chí _Đảo Đẹp_ với Hoàng Tín Giới là người phát hành, Hứa Tín Lương là tổng biên tập, Thi Minh Đức là tổng giám đốc, chính thức khai trương. Tên tạp chí lấy từ bài hát cùng tên của Lý Song Trạch. 61 thành viên ban quản trị của tạp chí là những nhân vật ngoài Đảng từ khắp Đài Loan[^1]—từ những nhân vật cấp tiến chủ trương độc lập như Thi Minh Đức, đến những người tương đối ôn hoà như Khang Ninh Tường, gần như tạo thành một đảng phái không có tên.
+Tháng 6 năm 1979, công ty tạp chí 《Mỹ Lệ Đảo》 (美麗島) do Hoàng Tín Giới (黃信介) làm người phát hành, Hứa Tín Lương (許信良) làm tổng giám đốc, Thi Minh Đức (施明德) làm tổng kinh lý chính thức treo biển, tên tạp chí lấy từ bài hát cùng tên của Lý Song Trạch (李雙澤).
 
-Sau khi phát hành lần đầu vào tháng 8, tạp chí bán chạy liên tục, tới tháng 10 đã lập phòng giao dịch ở 11 thành phố khắp Đài Loan.[^7] Các chính quyền bị cảnh báo. Từ tháng 9 trở đi, có người đột kích gây rối liên tiếp. Ngày 29 tháng 11, nhà riêng Hoàng Tín Giới ở Đài Bắc và phòng giao dịch ở Cao Hùng cùng bị người đó đập nát bằng rìu, phòng giao dịch ở Bình Đông bị người khác tấn công bằng súng, một nhân viên bị đâm.
+Tạp chí tập hợp các nhân sĩ "ngoài đảng" khắp Đài Loan[^11] — từ phe cực đoan chủ trương "Đài Loan độc lập" (台獨) của Thi Minh Đức, đến phe tương đối ôn hòa của Khang Ninh Tường (康寧祥), gần như hình thành một đảng chính trị không có tên gọi.
 
-Ban biên tập tạp chí ban đầu lên kế hoạch tổ chức đại hội kỷ niệm Ngày Nhân quyền Thế giới vào ngày 10 tháng 12 ở Cao Hùng, liên tục nhận được điện thoại đe dọa yêu cầu hủy bỏ, nhưng quyết định tiến hành theo kế hoạch.
+Sau khi ra mắt tháng 8, doanh số bán tăng không ngừng, đến tháng 11 lượng phát hành đã vượt quá 80.000 bản.[^11] Xung đột cũng theo đó mà đến: Buổi tiệc ra mắt ngày 8 tháng 9 tại Khách sạn Trung Thái (中泰賓館) ở Đài Bắc (台北) bị đám đông vây khốn. Ngày 29 tháng 11, nhà riêng và văn phòng phục vụ của Hoàng Tín Giới tại Đài Bắc bị phá hoại, cùng ngày văn phòng phục vụ tại Cao Hùng (高雄) cũng bị nhóm người mang dao kiếm phá hủy. Ngày 7 tháng 12, văn phòng phục vụ tại Bình Đông (屏東) bị tấn công bằng rìu, một người bị chém thương.[^11]
 
-## 10 tháng 12 năm 1979, vòng tròn lớn Đại Cảng Bộ ở Cao Hùng
+Công ty tạp chí 본래 dự định tổ chức 대회 kỷ niệm vào ngày 10 tháng 12 (Ngày Nhân quyền Thế giới) tại Cao Hùng, nhưng đơn xin phép chưa bao giờ được phê duyệt, các nhân sĩ "ngoài đảng" vẫn quyết định đi theo kế hoạch.[^1][^11]
 
-Khoảng 6 giờ tối, đoàn biểu tình khởi hành từ phòng giao dịch. Địa điểm dự định ở công viên Khuân thận đã bị phong tỏa, đoàn người chuyển hướng tới vòng tròn lớn giao nhau giữa đường Trung Sơn và đường Trung Chính. Hàng chục nghìn người tập hợp.
+## 10 tháng 12 năm 1979, Đại Cảng Bố Cao Hùng
 
-> **⚠️ Quan điểm tranh cãi**
-> Về việc ai là người động thủ trước trong xung đột tối hôm đó vẫn có những cách giải thích khác nhau cho đến nay. Chính phủ buộc tội những nhân vật ngoài Đảng có ý định gây rối; những nhân vật ngoài Đảng và nhiều nhân chứng mắt thấy lại mô tả: có những người mặc quần áo thường phục, đeo huy hiệu Đảng trộn lẫn giữa đám đông ném trứng, tạo hỗn loạn; các lực lượng chống bạo động từng bước thu hẹp vòng vây, phun hơi cay, xe chống bạo động tiến vào giữa đám đông rồi gây ra xung đột dữ dội giữa hai bên. Tờ báo _Câu Chuyện_ có bài báo ghi lại mô tả của nhiều nhân chứng mắt thấy lại về những người trộn lẫn và là những người động thủ trước.[^5] Cuối cùng, lực lượng tuần canh cộng khoảng 100 người bị thương, một số nhân vật ngoài Đảng cũng bị thương.[^1]
+Chiều muộn hơn 6 giờ, đoàn diễu hành xuất phát từ văn phòng dịch vụ. Sân công viên Phụ Luân ban đầu định dùng đã bị phong tỏa, đoàn phải đổi hướng về vòng xoay lớn tại ngã ba Trung Sơn Lộ và Trung Chính Lộ. Vài vạn người tụ tập.
 
-Xung đột tiếp diễn đến sâu trong đêm. Hôm sau, các phương tiện truyền thông một chiều gọi đó là "sự kiện bạo lực" và "phản loạn".
+> **⚠️ Góc nhìn tranh cãi**
+> Về ai là người động thủ trước dẫn phát cuộc xung đột đêm đó, đến nay vẫn còn nhiều thuyết pháp khác nhau. Chính quyền cáo buộc đảng ngoại cố tình gây rối. Một bên khác ghi lại: lực lượng trấn áp tiến gần, xe trấn áp phun khói gây ra đợt xung đột đầu tiên, sau đó phóng khí gây nước mắt, hàng loạt xe trấn áp lao vào đám đông, khiến xung đột gay gắt hơn[^1]; cũng có lời nói rằng đặc vụ áo thường ném trứng vào người diễn thuyết khiêu khích[^7]. Bài viết tư liệu hình ảnh trên trang web 《Câu Chuyện》 ghi nhận, tin đồn trong dân gian cho rằng có cơ quan liên quan lợi dụng xã hội đen chế tạo sự cố, thậm chí có người chứng kiến một nhóm tay sai cầm gậy roi lẫn vào đoàn diễu hành, trước tiên động thủ đối phó với cảnh sát Hiến chính.[^5] Về số liệu thương vong, ban đầu chính quyền tuyên bố quân cảnh khoảng 183 người bị thương, dân chúng không ai bị thương, sau bị chất vấn lại sửa thành hơn 50 người bị thương.[^11]
 
-## 26 ngày lẩn trốn
+Cuộc xung đột kéo dài đến nửa đêm. Ngày hôm sau, truyền thông một mặt gọi đó là «sự kiện bạo lực» và «nổi loạn».
 
-Sáng 13 tháng 12, trước khi mặt trời mọc. Một chiến dịch bắt giữ toàn đảo đồng loạt diễn ra, Trần Cúc, Lâm Nghĩa Hùng, Lữ Tú Liên, Trương Tuấn Hồng và những nhân vật tinh anh ngoài Đảng khác lần lượt bị bắt, Hoàng Tín Giới bị bắt vào sáng hôm 14 sau khi được Viện Lập pháp bí mật cho phép.
+## 26 ngày đào tẩu
 
-Chỉ có Thi Minh Đức trốn thoát.
+Sáng sớm ngày 13 tháng 12, trời còn chưa sáng. Cuộc bắt giữ đồng loạt trên toàn đảo triển khai, Trần Cúc, Lâm Nghĩa Hùng, Lữ Tú Liêm, Trương Tuấn Hồng và các tinh anh Đảng Ngoại lần lượt bị bắt, Hoàng Tín Giới vào sáng ngày 14 sau khi Viện Lập pháp bí mật đồng ý thì bị bắt giữ.
 
-Anh ta trở thành tiêu đề của tin tức tối hôm đó. Chính phủ phát hành tờ rơi truy nã, tiền thưởng từ 500.000 đồng tăng nhanh lên 1 triệu đồng,[^9] báo chí, truyền hình, cột điện khắp nơi toàn là hình ảnh của anh ta. Thi Minh Đức dựa vào mạng lưới bạn bè lẩn trốn từng nơi, và nhờ bác sĩ nha khoa Trương Ơn Ưng giúp phẫu thuật thẩm mỹ, cố gắng thay đổi ngoại hình. Những người giúp ẩn náu kể cả mục sư Cao Tuấn Minh của Giáo hội Trưởng lão, Lâm Văn Trân và những người khác sau này cũng bị tù.
+Chỉ có Thệ Minh Đức thoát được.
 
-26 ngày sau, ngày 8 tháng 1 năm 1980, Thi Minh Đức bị bắt ở Đài Bắc.
+Ông trở thành tiêu đề đầu trang của tin tức buổi tối hôm đó. Chính phủ ban bố lệnh truy nã, tiền thưởng từ NT$500.000 nâng lên NT$1.000.000[^11], báo chí, truyền hình, cột điện khắp nơi đều dán hình ảnh ông. Thệ Minh Đức nhờ mạng lưới bạn bè trốn trú khắp nơi, và nhờ nha sĩ Trương Ôn Anh phẫu thuật thẩm mỹ để thay đổi dung mạo. Mục sư Cao Tuấn Minh, trưởng lão Lâm Văn Trân của Hội Thánh Trưởng Lão và những người khác đã giúp giấu ông sau đó cũng bị bỏ tù.[^1]
 
-> **✦** "Ba ngày sau, mùng 13 tháng 12 rạng sáng trong tiết đông, Thi Minh Đức tình cờ vượt thoát thành công trong cuộc hành động bắt giữ do các nhân viên tình báo bao vây chặt chẽ tại nhà riêng, khiến kế hoạch 'An Hòa' do các nhân viên tình báo chuẩn bị sẵn bị thất bại."—Liên Hợp Tân Văn Mạng (2024)[^9]
+26 ngày sau, ngày 8 tháng 1 năm 1980, Thệ Minh Đức bị bắt tại thành phố Đài Bắc.
 
-Chiến dịch bắt giữ cuối cùng liên lụy tới 152 tới 156 người.[^5]
+> **✦** 「Tổng chỉ huy Thệ Minh Đức trong hành động bắt giữ mà cơ quan đặc vụ bao vây chặt chẽ tại nhà riêng đã kỳ diệu trốn thoát thành công, điều này khiến "Kế hoạch An Hòa" mà cơ quan đặc vụ đã lên kế hoạch từ trước bị bại vỡ」——United Daily News (2024)[^9]
 
-## Phiên tòa quân sự: những lời nói mà Quốc Dân Đảng nhất là không muốn nghe
+Số người liên quan đến vụ việc này, theo con số công bố bởi Tổng bộ Cảnh bị có hai bản ghi là 152 người[^11] và 156 người[^3].
 
-Tháng 2 năm 1980, các công tố viên quân sự đưa ra lệnh truy tố tám người: Thi Minh Đức, Hoàng Tín Giới, Lâm Nghĩa Hùng, Lữ Tú Liên, Trương Tuấn Hồng, Trần Cúc, Yao Giá Văn, Lâm Hoằng Tuyên với tội danh theo "Điều 2, Khoản 1 của Pháp lệnh Trừng phạt Phản loạn"—ý định dùng phương pháp bất hợp pháp lật đổ chính phủ và có hành động tiến hành, thông tục gọi là "hai điều một", là tội duy nhất có hình phạt tử hình.[^1]
+## Đại thẩm quân pháp: Bị cáo nói những lời Quốc Dân Đảng nhất không muốn người ta nghe
 
-Ban đầu, đây sẽ là một vụ án được xét xử nhanh chóng, đóng cửa phòng tòa. Tuy nhiên, những người Đài Loan ở nước ngoài đã tiến hành chiến dịch vận động quy mô lớn tại Quốc hội Hoa Kỳ, các phương tiện truyền thông như Trung ương Thông tấn xã, BBC tập trung chú ý, thậm chí cả đại sứ quán CHND Trung Hoa tại Mỹ cũng phát hành tuyên bố ủng hộ những nhân vật ngoài Đảng, áp lực quốc tế buộc chính phủ Tưởng Kinh Quốc phải đưa ra một quyết định bất ngờ: xét xử công khai.[^10]
+Tháng 2 năm 1980, Viện kiểm sát quân sự khởi tố tám người là Thi Minh Đức, Hoàng Tín Giới, Lâm Nghĩa Hùng, Lữ Tú Liêm, Trương Tuấn Hồng, Trần Cúc, Diêu Gia Văn, Lâm Hồng Tuyên, tội danh là "Điều 2 Khoản 1 Điều Luật Trừng Phạt Loạn Nghịch" — có ý định dùng phương pháp phi pháp lật đổ chính phủ và đã bắt tay vào thực hiện, gọi tắt là "Hai điều một", hình phạt duy nhất là tử hình.[^1]
 
-Ngày 18 tháng 3 năm 1980, phòng tòa đầu tiên tại trại giam Cảnh Mỹ khai tòa, xét liên tiếp 9 ngày.[^2]
+Ban đầu, đây vốn nên là một vụ án được xử lý bí mật, mau lẹ. Nhà văn Trần Uyển Trinh hồi tưởng viết rằng, nhiều người Đài Loan tại Mỹ triển khai vận động Quốc hội, ngay cả Đại sứ quán Trung Cộng tại Mỹ và 《Nhân Dân Nhật Báo》 lúc bấy giờ cũng đưa ra tuyên bố ủng hộ phe đối lập ngoài đảng, áp lực quốc tế khiến chính quyền Quốc Dân Đảng quyết định công khai xét xử.[^3]
 
-Trần Ngọc Chân, những năm qua có hoạt động trong phong trào dân chủ hoá Đài Loan, sau này đã viết: "Trong những trận 'Đại tòa Đảo Đẹp' pháp lý, nhiều người Đài Loan hơn nhận ra rằng những nhân vật ngoài Đảng hoàn toàn không phải những tên cướp đường, mục đích của họ chỉ là đấu tranh cho dân chủ mà thôi."[^6][^1]
+Ngày 18 tháng 3 năm 1980, Tòa án thứ nhất Trại giam Cảnh Mỹ mở phiên tòa, xét xử liên tục 9 ngày.[^2][^6]
 
-Thi Minh Đức tại tòa đưa ra quan điểm "Đài Loan nên độc lập, và thực tế là đã độc lập 30 năm rồi, bây giờ tên nước là Trung Hoa Dân Quốc", và liệt kê "Cấm đảng, cấm báo, thiết quân luật, Quốc hội vĩnh cửu là bốn nỗi ác gây cản trở dân chủ hoá Đài Loan".[^1] Những lời nói này được các phương tiện truyền thông phát sóng trực tiếp khắp Đài Loan, hiệu quả hoàn toàn vượt ngoài dự tính của chính phủ.
+Nhà văn Trần Uyển Trinh, người đã dành nhiều năm cho phong trào dân chủ Đài Loan, sau này viết bài nói: "Trong những vụ 'Đại thẩm Mỹ Lệ Đảo' ấy tại tòa án, đã khiến nhiều người Đài Loan hơn nhận ra phe đối lập ngoài đảng gốc không phải là gì tên cướp giang hồ, mục đích chỉ là phấn đấu cho dân chủ thôi."[^3]
 
-Ngày 5 tháng 4, phán quyết quân pháp ra đời: Thi Minh Đức tù chung thân, Hoàng Tín Giới 14 năm, sáu người còn lại mỗi người 12 năm. Dưới áp lực quốc tế, hình phạt tử hình của Thi Minh Đức bị giảm xuống.[^10][^2]
+Thi Minh Đức tại tòa tuyên bố Đài Loan nên độc lập, và thực tế đã độc lập hơn ba mươi năm nay, tên hiện tại gọi là Trung Hoa Dân Quốc. Ông cũng chỉ ra: «Cấm đảng, cấm báo, lệnh cấm nghiêm, vạn niên quốc hội là bốn đại họa của quá trình dân chủ hóa tại Đài Loan». [^3][^4] Những lời nói này lan truyền khắp Đài Loan qua báo chí, tạo ra hiệu ứng hoàn toàn ngoài dự đoán của chính phủ. [^6]
 
-| Bị cáo           | Phán quyết    |
-| ---------------- | ------------- |
-| Thi Minh Đức     | Tù chung thân |
-| Hoàng Tín Giới   | Tù 14 năm     |
-| Lâm Nghĩa Hùng   | Tù 12 năm     |
-| Lữ Tú Liên       | Tù 12 năm     |
-| Trương Tuấn Hồng | Tù 12 năm     |
-| Trần Cúc         | Tù 12 năm     |
-| Yao Giá Văn      | Tù 12 năm     |
-| Lâm Hoằng Tuyên  | Tù 12 năm     |
+Ngày 18 tháng 4, phán quyết quân pháp công bố: Thi Minh Đức tù chung thân, Hoàng Tín Giới 14 năm, sáu người còn lại mỗi người 12 năm. [^11][^15] Khi khởi tố trích dẫn «điều 2 khoản 1» là duy nhất quy định tử hình, nhưng trong kết quả phán quyết, hình phạt nặng nhất là tù chung thân. [^1] Kết quả của Thi Minh Đức, cũng có báo dẫn viết là ban đầu tuyên tử hình, sau dưới áp lực quốc tế mới giảm thành tù chung thân. [^3][^11]
 
-## Vụ máu ở nhà Lâm: 28 tháng 2 năm 1980
+| Bị cáo           | Phán quyết          |
+| ---------------- | ------------------- |
+| Thi Minh Đức     | Tù chung thân       |
+| Hoàng Tín Giới   | Tù có kỳ hạn 14 năm |
+| Lâm Nghĩa Hùng   | Tù có kỳ hạn 12 năm |
+| Lữ Tú Liêm       | Tù có kỳ hạn 12 năm |
+| Trương Tuấn Hồng | Tù có kỳ hạn 12 năm |
+| Trần Cúc         | Tù có kỳ hạn 12 năm |
+| Diêu Gia Văn     | Tù có kỳ hạn 12 năm |
+| Lâm Hồng Tuyên   | Tù có kỳ hạn 12 năm |
 
-Chín ngày trước khi phiên xử quân sự bắt đầu, gia đình Lâm Nghĩa Hùng xảy ra sự việc mô tả ở đầu bài viết này.
+## Vụ án máu nhà Lâm: 28 tháng 2 năm 1980
 
-Ngôi nhà nằm trên đường Tín Nghĩa ở Đài Bắc, ngay trước cả vào thời điểm trước và sau sự kiện được các nhân viên tình báo giám sát suốt ngày. Tại thời điểm sự kiện, không một ai có thể vào được.[^12]
+Mười chín ngày trước khi phiên tòa công khai bắt đầu, tại nhà của Lâm Nghĩa Hùng đã xảy ra sự việc được nhắc đến ở đầu bài viết này.
 
-Chi tiết này khiến cụm từ "cho đến nay vẫn chưa được giải quyết" mang trọng lượng khó nói được.
+Lúc bấy giờ, gia đình Lâm là đối tượng bị cơ quan tình báo giám sát, điện thoại bị nghe lén. Báo cáo của Viện Kiểm sát Cao cấp khởi động lại điều tra năm 2009 liệt kê bốn cuộc gọi điện thoại tại nhà Lâm vào ngày xảy ra vụ án, trong đó có một cuộc gọi nghi ngờ do kẻ gây án thực hiện. Báo cáo cũng ghi rõ rằng chưa có bằng chứng cho thấy trước khi vụ án xảy ra có nhân viên tình báo giám sát ở khu vực quanh nhà ở.[^12]
 
-Lâm Nghĩa Hùng khi đó ở trong tù không biết gia đình mình đã chết, cho đến hai ngày sau mới được thông báo. Khi đó ông không thể đi viếng thăm. Con gái cả Lâm Hoàn Quân về sau sống cùng mẹ Phương Tố Mạnh ở Hoa Kỳ, vụ máu ở nhà Lâm trở thành dấu ấn sâu sắc nhất trong toàn bộ hành động chính trị của [Lâm Nghĩa Hùng](/vi/people/), và cũng là một trong những trường hợp nặng nề nhất còn chưa được giải quyết trong quá trình [chuyển đổi công lý của Đài Loan](/vi/history/taiwan-transitional-justice/).[^12]
+Đêm ngày đó, Lâm Nghĩa Hùng được bảo lãnh.[^12] Con gái cả Lâm Hoàn Quân sau đó đi du học tại Mỹ. Vụ án máu nhà Lâm trở thành vết sẹo sâu sắc nhất trong cuộc đời hoạt động chính trị của [Lâm Nghĩa Hùng](/vi/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/), và cũng là một trong những vụ án nặng nề nhất vẫn còn treo đơ trong tiến trình [chuyển型 công lý](/vi/history/taiwan-transitional-justice/) của Đài Loan cho đến nay.[^12]
 
-> **📝 Ghi chú của nhà quan tài**
-> Tại sao vụ máu ở nhà Lâm lại xảy ra vào đúng ngày 228, từ lâu đã là một câu hỏi bí ẩn. Có người nghĩ đó là chủ ý lựa chọn ngày giỗ, có người nghĩ đó chỉ là trùng hợp. Trong thời kỳ [Khủng bố Trắng](/vi/history/taiwan-white-terror/) của Đài Loan, có bao nhiêu sự kiện "tình cờ" như vậy, câu trả lời từ lâu không phải từ phán quyết của tòa án.
+> **📝 Ghi chú của người biên soạn**
+> Vụ án máu nhà Lâm xảy ra vào ngày 28/2 ấy đến tận nay vẫn là một bí ẩn. Có người cho rằng là cố ý chọn ngày, có người cho rằng là trùng hợp. Trong thời kỳ [khủng bố trắng](/vi/history/taiwan-white-terror/) tại Đài Loan, có bao nhiêu sự việc 「đúng lúc」 như vậy, câu trả lời từ bao giờ cũng không phải là bản án của tòa án có thể cho.
 
-## Từ một ghế bào chữa, bước ra một tổng thống và ba viện trưởng Viện Hành pháp
+## Một ghế bành bảo vệ, đi ra được một Tổng thống và ba Thủ tướng
 
-15 vị luật sư bào chữa khi nhận vụ án Đại tòa Đảo Đẹp năm 1980, hầu như đã đặt cả cuộc đời chính trị của mình lên đó. Trong thời đại đó, bào chữa cho những người bị buộc tội "phản loạn" bản thân là một tuyên bố về lập trường chính trị.[^1]
+15 vị luật sư bảo vệ khi nhận vụ án Đại thẩm Mỹ Lệ Đảo năm 1980, gần như đã đặt cả sự nghiệp chính trị của mình lên bàn cân. Trong kỷ nguyên đó, bảo vệ cho những "kẻ phản loạn" chính là một tuyên bố lập trường chính trị.[^11]
 
-Họ là: Trần Thủy Biển, Tạ Trường Đình, Tô Chân Xương, Trương Tuấn Hùng, Giang Bằng Kiên, Dư Thanh, Trương Chính Hùng, Quách Cát Nhân, Trịnh Thắng Trợ, và một vài người khác.
+Họ là: Trần Thủy Biên, Tạ Trường Đình, Tô Trinh Chương, Trương Tuấn Hùng, Giang Bằng Kiên, Du Thanh, Trương Chính Hùng, Quách Cát Nhân, Trịnh Thắng Trợ, và một số vị khác.
 
-Những người này sau này:
+Những người này sau đó:
 
-1. **28/9/1986** — Đảng Dân chủ Tiến bộ thành lập, Giang Bằng Kiên được bầu làm chủ tịch đầu tiên
-2. **20/5/1990** — Lý Đăng Huy ân xá những tù nhân chính trị Đảo Đẹp
-3. **18/3/2000** — Trần Thủy Biển được bầu làm Tổng thống Trung Hoa Dân Quốc, tổng thống không phải Quốc Dân Đảng đầu tiên
-4. **2000–2008** — Trương Tuấn Hùng, Tạ Trường Đình, Tô Chân Xương lần lượt giữ chức viện trưởng Viện Hành pháp
-5. **2019–2023** — Tô Chân Xương một lần nữa giữ chức viện trưởng Viện Hành pháp dưới thời [tổng thống Thái Anh Văn](/vi/people/tsai-ing-wen/)
+1. **10/11/1986** — Đảng Dân Chủ Tiến Bộ thành lập ngày 28/9 năm đó, do Giang Bằng Kiên đảm nhiệm chủ tịch đầu tiên[^13]
+2. **20/5/1990** — Lý Đăng Huy đặc xá các tù nhân chính trị Mỹ Lệ Đảo
+3. **18/3/2000** — Trần Thủy Biên trúng cử Tổng thống Trung Hoa Dân Quốc (Đài Loan), vị Tổng thống đầu tiên không phải đảng viên Quốc Dân Đảng
+4. **2000–2008** — Trương Tuấn Hùng, Tạ Trường Đình, Tô Trinh Chương lần lượt đảm nhiệm Thủ tướng
+5. **2019–2023** — Tô Trinh Chương trong nhiệm kỳ Tổng thống [Thái Anh Văn](/vi/people/tsai-ing-wen/) lại một lần nữa đảm nhiệm Thủ tướng
 
-Trần Thủy Biển đảm nhận, là bào chữa cho Hoàng Tín Giới. Người bị anh ta bào chữa, sau này trở thành chủ tịch đảng lần thứ ba của Đảng Dân chủ Tiến bộ.
+Trần Thủy Biên nhận vụ án bảo vệ cho Hoàng Tín Giới. Người được ông bảo vệ sau này trở thành chủ tịch thứ ba của Đảng Dân Chủ Tiến Bộ.
 
-Đồng thời, trong số tám bị cáo, ngoài Lâm Hoằng Tuyên ra, bảy người còn lại sau khi ra tù đều từng làm chủ tịch hoặc phó chủ tịch Đảng Dân chủ Tiến bộ. Lữ Tú Liên về sau làm hai lần phó tổng thống, [Trần Cúc](/vi/people/chen-chu-democracy-activist/) giữ chức thị trưởng Cao Hùng 12 năm rồi làm viện trưởng Viện Giám sát, Yao Giá Văn làm viện trưởng Viện Thi cử.[^3]
+Đồng thời, trong tám bị cáo đó, trừ Lâm Hồng Tuyên ra, bảy người còn lại sau khi ra tù đều từng làm chủ tịch hoặc chủ tịch đại hành của Đảng Dân Chủ Tiến Bộ.[^13] Lữ Tú Liêm sau đó làm hai nhiệm kỳ Phó Tổng thống, [Trần Cúc](/vi/people/chen-chu-democracy-activist/) làm Thường trực Thị trưởng Cao Hùng 12 năm rồi chuyển làm Trưởng Giám sát viện, Diêu Gia Văn thì làm Trưởng Kao thí viện.[^3]
 
-Nhà nghiên cứu viện Hàn lâm Trung ương Đài Loan Ngô Nãi Đức phân tích: "Những năm sau 'Sự kiện Đảo Đẹp', cũng là thời kỳ chế độ độc tài của Quốc Dân Đảng yếu nhất. Rút khỏi Liên Hợp Quốc, Mỹ–Trung thiết lập quan hệ ngoại giao, khiến thể chế chuyên chế của Quốc Dân Đảng mất đi tính chính danh; vì việc thu phục lục địa không còn khả năng, theo Hiến pháp và lý thuyết ba dân của nó, Quốc hội phải bầu cử đầy đủ lại, thiết quân luật cũng phải bãi bỏ."（trích từ BBC Trung Văn, 2019）[^3]
+Nghiên cứu viên Viện Nghiên cứu Trung ương Đài Loan Ngô Nãi Đức phân tích: «Những năm sau «Sự kiện Mỹ Lệ Đảo», cũng là lúc chính quyền độc tài Quốc Dân Đảng yếu đuối nhất. Rút khỏi Liên Hợp Quốc, Mỹ–Trung thiết quan, khiến thể chế độc tài của Quốc Dân Đảng mất đi sự chính đáng; khi đã không thể thu hồi đại lục, theo Hiến pháp và Tam dân chủ nghĩa của nó, Quốc hội buộc phải cải tổ toàn diện, và pháp luật cấm nghiêm cũng buộc phải bãi bỏ.» (Nguồn: BBC Tiếng Trung, 2019)[^3]
 
-> **📝 Ghi chú của nhà quan tài**
-> Dân chủ hoá Đài Loan có một con đường rất kỳ lạ: người cuối cùng đẩy nước dỡ bỏ thiết quân luật là Tưởng Kinh Quốc bản thân, chứ không phải do áp lực đường phố trực tiếp buộc ông phải từ bỏ quyền lực. Sự kiện Đảo Đẹp khởi động một quá trình mâu thuẫn — nó khiến hầu như toàn bộ tinh anh ngoài Đảng vào tù, nhưng đồng thời đưa người dân Đài Loan lần đầu tiên tới thảo luận công khai "tôi muốn bầu cử, tôi muốn tự do lập báo, tôi muốn có cuộc bầu cử thực thụ" về mặt công cộng.
+> **📝 Ghi chú người bảo tàng**
+> Quá trình [chuyển型 dân chủ](/vi/history/taiwan-democratization/) của Đài Loan có một đường đi khá đặc biệt: người cuối cùng thúc đẩy giải nghiêm là chính Tưởng Kinh Quốc, chứ không phải áp lực đường phố trực tiếp buộc ông phải sụp đổ. Sự kiện Mỹ Lệ Đảo mở ra một quá trình đầy mâu thuẫn — nó khiến tinh hoa phe đối lập (ngoài đảng) gần như toàn bộ bị giam cầm, đồng thời lại đưa người Đài Loan lần đầu tiên vào cuộc thảo luận công khai về «Tôi muốn bỏ phiếu, tôi muốn tự do lập báo, tôi muốn có những cuộc bầu cử thật sự».
 
-## Gợn sóng dân chủ hoá: những tiếng vang của thập niên 1980
+## Vần vang dân chủ hóa: Hồi hưởng thập niên 1980
 
-Sau sự kiện Đảo Đẹp, những thành viên gia đình của người bị kỷ luật và các luật sư bào chữa bằng cách "ứng cử" để lấp đầy chỗ trống được tạo ra do những nhân vật chính trị bị tù. Trong cuộc bầu cử thị trưởng các địa phương năm 1981, Phương Tố Mạnh (vợ Lâm Nghĩa Hùng), Hứa Vinh Thuỷ (vợ Trương Tuấn Hồng), Trần Thủy Biển và những người khác đều tham gia cuộc tranh cử với tư cách là gia đình hoặc luật sư, cuốn vào năng lượng đối kháng lớn hơn.[^6]
+Sau sự kiện Mỹ Lệ Đảo, gia đình những người bị kết án và các luật sư bảo vệ đã dùng cách «ứng cử» để lấp đầy khoảng trống do các nhân vật chính trị bị giam cầm gây ra.[^1] Cuối năm 1980, bầu cử bổ sung đại biểu trung ương dân ý được tổ chức lại, vợ của Diêu Gia Văn là Châu Thanh Ngọc, vợ của Trương Tuấn Hồng là Hứa Vinh Thục, em trai ruột của Hoàng Tín Giới là Hoàng Thiên Phúc lần lượt đắc cử với số phiếu cao làm ủy viên lập pháp hoặc đại biểu quốc hội.[^6]
 
-Con đường này cuối cùng dẫn tới:
+Con đường này cuối cùng dẫn đến:
 
-- 28/9/1986, trước khi thiết quân luật được bãi bỏ, Đảng Dân chủ Tiến bộ công bố thành lập tại Khách sạn Viên Sơn Đài Bắc
-- Tháng 7 năm 1987, [Đài Loan bãi bỏ thiết quân luật kéo dài 38 năm](/vi/history/martial-law-era/)
-- 1988, báo chí được tự do, [Lý Đăng Huy](/vi/people/lee-teng-hui/) nhận chức tổng thống
-- 1990, những tù nhân chính trị Đảo Đẹp được ân xá
-- 1996, cuộc bầu cử tổng thống trực tiếp đầu tiên
+- 28 tháng 9 năm 1986, trong tình huống pháp lệnh quân sự chưa được bãi bỏ, Đảng Dân chủ Tiến bộ tại Khách sạn Viên Sơn, Đài Bắc tuyên bố thành lập
+- Tháng 7 năm 1987, [Đài Loan bãi bỏ pháp lệnh quân sự kéo dài 38 năm](/vi/history/martial-law-era/)
+- Năm 1988, lệnh cấm báo chí bị bãi bỏ, [Lý Đăng Huy](/vi/people/lee-teng-hui/) nhậm chức tổng thống
+- Năm 1990, khi nhậm chức, Lý Đăng Huy tuyên bố đặc xá các tù nhân chính trị Mỹ Lệ Đảo, Thi Minh Đức từ chối nhận, yêu cầu được thả tự do không điều kiện[^4]
+- Năm 1996, lần đầu tiên bầu cử trực tiếp tổng thống
 
-Ảnh hưởng của sự kiện cũng lan rộng tới giới văn hóa. _Tờ Báo Cáo_ chỉ ra rằng, nhiều tác giả trong giới văn hóa sau sự kiện Đảo Đẹp chuyển hướng sang quan tâm địa phương và văn học nhân quyền, trở thành động lực quan trọng của phong trào văn học bản địa trong những năm 1980.[^8]
+## Những năm cuối đời của Thư Minh Đức: Mặt khác của một anh hùng
 
-## Những năm cuối của Thi Minh Đức: mặt khác của một anh hùng
+Thư Minh Đức trong Sự kiện Mỹ Lệ Đảo bị tù 10 năm, dành những năm tháng quan trọng nhất của đời mình trong tù, sau khi ra tù trở thành Chủ tịch Đảng Dân Chủ Tiến Bộ, được nhiều người gọi là "Mandela của Đài Loan".[^4]
 
-Thi Minh Đức phục vụ tù 10 năm trong sự kiện Đảo Đẹp, trải qua những năm quan trọng nhất của cuộc đời trong tù, sau ra tù trở thành chủ tịch Đảng Dân chủ Tiến bộ, bởi nhiều người được xem là "Mandela của Đài Loan".[^4]
+Sau đó, năm 2006, ông làm một việc khiến hầu hết cựu chiến hữu ngày xưa đều phản mục.
 
-Rồi, năm 2006, anh ta làm một việc khiến gần như tất cả những đồng chí hồi xưa phản bội.
+Ông cho rằng Tổng thống đương nhiệm Trần Thủy Bian涉嫌 tham nhũng, kêu gọi triệu người quyên góp theo cách mỗi người NT$100, phát động "Vận động Phản Tham Đảo Trần của Triệu Người", dẫn dắt "Quân đoàn áo đỏ" ngồi tĩnh tại Đại lộ Khải Đạt Cát Lan (Ketagalan Boulevard) liên tục trong nhiều tháng. Ông quyết liệt với Trần Thủy Bian, cũng gần như vạch ranh giới với toàn bộ Đảng Dân Chủ Tiến Bộ.
 
-Anh ta cho rằng tổng thống khi đó Trần Thủy Biển liên quan tới tham nhũng, bằng cách kêu gọi hàng triệu người quyên góp 100 đồng mỗi người, khởi động "Cuộc vận động 1 triệu người dân chống tham nhũng và lật đổ Trần Thủy Biển", dẫn dắt Quân áo Đỏ tại Đại lộ Camellia-Edelweiss ngồi tĩnh nguyện suốt vài tháng. Anh ta quyết dứt với Trần Thủy Biển, và gần như với cả Đảng Dân chủ Tiến bộ để vạch ranh giới.
+> **⚠️ Gói nhìn tranh议**
+> Người ủng hộ Thư Minh Đức cho rằng quan điểm cả đời ông luôn nhất quán — chống lại kẻ độc tài, bất kể kẻ đó mặc áo màu gì. Người phê bình cho rằng hành động đảo Trần của ông khách quan đã hỗ trợ Quốc Dân Đảng quay lại nắm quyền, phản bội những lý tưởng năm xưa cùng ngồi tù. BBC Trung Văn ghi lại lời ông viết năm 2019: "Bốn mươi năm đã trôi qua. Người Quốc Dân Đảng hôm nay không còn là kẻ áp bức năm xưa, nhưng lòng căm thù vẫn còn. Người Dân Chủ Tiến Bộ hôm nay hầu như không còn là chiến sĩ năm xưa, mà hận thù vẫn đang cháy."[^3] Thư Minh Đức qua đời ngày 15 tháng 1 năm 2024, hưởng thọ 83 tuổi.[^3][^4]
 
-> **⚠️ Quan điểm tranh cãi**
-> Những người ủng hộ Thi Minh Đức cho rằng lập trường của anh ta suốt đời nhất quán—chống lại những kẻ độc tài, bất kể họ mặc áo màu gì. Những người chỉ trích lại cho rằng hành động lật đổ Trần Thủy Biển của anh ta trên thực tế giúp Quốc Dân Đảng trở lại cầm quyền, phản bội lý tưởng năm xưa đó khi cùng nhau chịu tù. BBC Trung Văn ghi lại những lời anh ta viết năm 2019: "40 năm qua rồi. Những người Quốc Dân Đảng ngày hôm nay đã không còn là những kẻ áp bức hồi xưa, thù hận vẫn còn. Những người Đảng Dân chủ Tiến bộ ngày hôm nay ít khi là những người chiến đấu hồi xưa, sự căm ghét vẫn còn cháy."[^3] Thi Minh Đức qua đời ngày 15 tháng 1 năm 2024, hưởng thọ 83 tuổi.[^3][^4]
+Trong nhiều câu chuyện chính trị Đài Loan, quỹ đạo cuộc đời Thư Minh Đức được coi là hiếm thấy — ông không phải là một biểu tượng, mà là một mâu thuẫn còn sống.
 
-Trong nhiều câu chuyện chính trị Đài Loan, con đường cuộc đời Thi Minh Đức có thể nói là hiếm—anh ta không phải một biểu tượng, anh ta là một mâu thuẫn sống động.
+## Ga Mỹ Lệ Đảo: Vòm ánh sáng dưới vòng xoay
 
-## Ga Đảo Đẹp, tên địa danh mà mỗi ngày 1,8 vạn người đi qua
+Ga chuyển tuyến Cam-Đỏ của Metro Cao Hùng, xây trên nguyên址 Vòng xoay Đại Cảng Bu, đặt tên là "Ga Mỹ Lệ Đảo". Tác phẩm nghệ thuật công cộng "Vòm ánh sáng" bằng kính màu bên trong ga có đường kính 30 mét, diện tích 660 mét vuông.[^14]
 
-Ga giao nhau của tuyến tàu điện ngầm cam-cam ở Cao Hùng, được xây dựng tại địa điểm vòng tròn lớn Đại Cảng Bộ cũ, được đặt tên là "Ga Đảo Đẹp". Bên trong ga, mái vòm được trang trí bằng kính đầy màu sắc mô tả "Mái vòm Ánh Sáng" đường kính khoảng 30 mét, diện tích khoảng 660 mét vuông, là một trong những tác phẩm nghệ thuật công cộng tiêu biểu nhất của tàu điện ngầm Cao Hùng.[^11]
+Kẻ giết người trong Vụ án máu nhà Lâm năm 1980, từ trước đến nay chưa bao giờ bị tìm thấy.
 
-Mỗi ngày khoảng 1,8 vạn hành khách từ dưới mái vòm đó đi qua, hầu hết chỉ là đổi tuyến.[^11]
+> **📝 Ghi chú của người biên soạn**
+> Nơi khó khăn nhất của công lý chuyển型 tại Đài Loan, không phải là truy cứu những người "đã làm gì", mà là khôi phục lại những hiện trường "tại sao không ai nói gì". Cuối cùng ai mới là người khơi dậy xung đột Sự kiện Mỹ Lệ Đảo? Kẻ giết người Vụ án máu nhà Lâm cuối cùng là ai? Câu trả lời cho những câu hỏi này có lẽ mãi không tìm thấy tại tòa án, nhưng chúng đối với việc một xã hội như thế nào đối mặt trung thực với quá khứ của mình, vẫn là bài học không thể tránh khỏi.
 
-Những học sinh của [Phong trào Hoa Hướng Dương](/vi/history/) khi chiếm giữ Viện Lập pháp năm 2014, đã trích dẫn "con người có quyền kháng cự trước điều bất công". Cây cọ này, nếu truy ngược, sẽ dẫn về tối hôm 10 tháng 12 năm 1979, khi một nhóm người ở vòng tròn lớn nói ra "bãi bỏ thiết quân luật, mở rộng quyền lập đảng", họ nhận lại những cơn hơi cay và mười năm trở lên ở trong tù.
-
-Kẻ thủ ác trong vụ máu ở nhà Lâm năm 1980, từ lâu đã không bao giờ được tìm ra.
-
-> **📝 Ghi chú của nhà quan tài**
-> Nơi khó khăn nhất của chuyển đổi công lý Đài Loan, không phải truy cứu những người "làm cái gì", mà là khôi phục lại những hiện trường "tại sao không ai nói gì". Xung đột trong sự kiện Đảo Đẹp cuối cùng là ai bắt lửa? Kẻ thủ ác trong vụ máu ở nhà Lâm cuối cùng là ai? Những câu trả lời cho những câu hỏi này có thể sẽ không bao giờ được tìm thấy ở tòa án, nhưng chúng vẫn là những vấn đề không thể tránh được đối với cách một xã hội đối mặt thành thật với quá khứ của mình.
+---
 
 ## Tài liệu tham khảo
 
-[^1]: [Kho lưu trữ Kỷ niệm Nhân quyền Quốc gia: Sự kiện Cao Hùng (Sự kiện Đảo Đẹp)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^1]: [Kho Lưu Trữ Ký Ức Nhân Quyền Quốc Gia: Sự Kiện Cao Hùng (Sự Kiện Mỹ Lệ Đảo)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Trần Nghi Thâm soạn thảo mục sự kiện: Quá trình tập hội và xung đột, bắt giữ hàng loạt, truy tố 8 người, phán quyết và phán quyết phúc thẩm, sau đó gia đình và luật sư ứng cử
 
-[^2]: [Bảo tàng Nhân quyền Quốc gia: Phòng tòa đầu tiên Cảnh Mỹ](https://www.nhrm.gov.tw/information_229_80685.html) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^2]: [Bảo Tàng Nhân Quyền Quốc Gia: Tòa Án Thứ Nhất Cảnh Mỹ (Phiên Bản Lưu Trữ Trang Web, Trang Gốc Đã Gỡ Bỏ)](http://web.archive.org/web/20210514203636/https://www.nhrm.gov.tw/information_229_80685.html) — Ghi nhận 9 ngày tòa án quân pháp lớn diễn ra tại Tòa án Thứ nhất kể từ ngày 18 tháng 3 năm 1980
 
-[^3]: [BBC Trung Văn: Sự kiện Đảo Đẹp lần thứ 40—Thống kê những nhân vật chính trị quan trọng (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — báo cáo của BBC News Trung Văn
+[^3]: [BBC Tiếng Trung: 40 Năm Sự Kiện Mỹ Lệ Đảo — Kiểm Điểm Các Nhân Vật Chính Trị Quan Trọng (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Báo cáo của BBC News Tiếng Trung
 
-[^4]: [Trung ương Thông tấn xã: Thi Minh Đức bị tù kéo dài 25 năm được tôn vinh là Mandela của Đài Loan (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — báo cáo của Trung ương Thông tấn xã
+[^4]: [Trung Ương Xã: Thư Minh Đức Ngồi Tù Chính Trị Hơn 25 Năm Được Mệnh Danh Là Mandela Của Đài Loan (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Báo cáo của Trung Ương Xã
 
-[^5]: [Câu Chuyện StoryStudio: Từ Cuộc bắt giữ lớn đến Phiên tòa quân sự (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^5]: [StoryStudio Câu Chuyện: Từ Vụ Bắt Giữ Hàng Loạt Đến Tòa Án Quân Pháp Lớn (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Chi tiết xem nội dung bổ sung tại liên kết gốc
 
-[^6]: [Hiệp hội Giáo sư Đài Loan: Nhìn lại và suy tư về sự kiện Đảo Đẹp (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^6]: [Hiệp Hội Giáo Sư Đài Loan: Sự Hồi顾 Và Suy Ngẫm Về Sự Kiện Mỹ Lệ Đảo (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Chi tiết xem nội dung bổ sung tại liên kết gốc
 
-[^7]: [Quả Châu Đài Loan: 10 tháng 12 năm 1979, sự kiện Đảo Đẹp (2020)](https://www.gjtaiwan.com/new/?p=79870) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^7]: [Tập Trân Đài Loan: Ngày 10 Tháng 12 Năm 1979, Sự Kiện Mỹ Lệ Đảo (2020)](https://www.gjtaiwan.com/new/?p=79870) — Chi tiết xem nội dung bổ sung tại liên kết gốc
 
-[^8]: [Tờ Báo Cáo Sách: Ký ức dân tộc Đảo Đẹp (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^9]: [Liên Hợp Báo Mạng: 45 Năm Hồi顾 Sự Kiện Mỹ Lệ Đảo Về Thư Minh Đức (Phiên Bản Lưu Trữ Trang Web, Trang Gốc Đã Gỡ Bỏ)](http://web.archive.org/web/20241216221403/https://udn.com/news/story/7339/8414750) — Thư Minh Đức trốn chạy và 'Kế Hoạch An Hòa'
 
-[^9]: [Liên Hợp Tân Văn Mạng: Nhìn lại 45 năm sự kiện Đảo Đẹp Thi Minh Đức (2024)](https://udn.com/news/story/7339/8414750) — báo cáo của Liên Hợp Tân Văn Mạng
+[^11]: [Wikipedia: Sự Kiện Mỹ Lệ Đảo (Dùng Tham Khảo, Truy Cứu Nguồn Gốc)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Mục Wikipedia
 
-[^10]: [Taipei Times: The Formosa Incident: a look back (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — xem chi tiết tài liệu bổ sung trong liên kết gốc
+[^12]: [Wikipedia: Vụ Án Máu Nhà Lâm (Dùng Tham Khảo)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Mục Wikipedia
 
-[^11]: [Wikipedia: Sự kiện Đảo Đẹp (dùng để tham khảo, truy ngược một tay nguồn)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — mục Wikipedia
+[^13]: [Wikipedia: Chủ Tịch Đảng Dân Chủ Tiến Bộ](https://zh.wikipedia.org/zh-tw/%E6%B0%91%E4%B8%BB%E9%80%B2%E6%AD%A5%E9%BB%A8%E4%B8%BB%E5%B8%AD) — Ngày nhậm chức của chủ tịch đầu tiên, và bảy trong tám người bị xử phạt trong sự kiện Mỹ Lệ Đảo từng làm chủ tịch hoặc chủ tịch đại diện
 
-[^12]: [Wikipedia: Vụ máu ở nhà Lâm (dùng để tham khảo)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — mục Wikipedia
+[^14]: [Wikipedia: Ga Mỹ Lệ Đảo](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99) — Vị trí ga và kích thước 'Mái Vòm Ánh Sáng'
 
-[^1]: [Kho lưu trữ Kỷ niệm Nhân quyền Quốc gia: Sự kiện Cao Hùng (Sự kiện Đảo Đẹp)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^2]: [Bảo tàng Nhân quyền Quốc gia: Phòng tòa đầu tiên Cảnh Mỹ](https://www.nhrm.gov.tw/information_229_80685.html) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^3]: [BBC Trung Văn: Sự kiện Đảo Đẹp lần thứ 40 (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — báo cáo của BBC News Trung Văn
-
-[^4]: [Trung ương Thông tấn xã: Thi Minh Đức bị tù kéo dài 25 năm (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — báo cáo của Trung ương Thông tấn xã
-
-[^5]: [Câu Chuyện StoryStudio: Từ Cuộc bắt giữ lớn đến Phiên tòa quân sự (2022)](https://storystudio.tw/article/gushi/) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^6]: [Hiệp hội Giáo sư Đài Loan: Nhìn lại và suy tư về sự kiện Đảo Đẹp (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^7]: [Quả Châu Đài Loan: 10 tháng 12 năm (2020)](https://www.gjtaiwan.com/new/?p=79870) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^8]: [Tờ Báo Cáo Sách: Ký ức dân tộc Đảo Đẹp (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^9]: [Liên Hợp Tân Văn Mạng: Sự kiện Đảo Đẹp 45 năm nhìn lại Thi Minh Đức (2024)](https://udn.com/news/story/7339/8414750) — báo cáo của Liên Hợp Tân Văn Mạng
-
-[^10]: [Taipei Times: The Formosa Incident (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — xem chi tiết tài liệu bổ sung trong liên kết gốc
-
-[^11]: [Wikipedia: Sự kiện Đảo Đẹp](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — mục Wikipedia
-
-[^12]: [Wikipedia: Vụ máu ở nhà Lâm](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — mục Wikipedia
+[^15]: [Newtalk: Hồi顾 Sự Kiện Mỹ Lệ Đảo (2024)](https://newtalk.tw/news/view/2024-12-10/948346) — Ghi nhận ngày 18 tháng 4 Tổng Cục Cảnh Binh công bố bản án. Mục Kho Lưu Trữ Ký Ức Nhân Quyền Quốc Gia viết ngày 5 tháng 4, bài này áp dụng ngày 18 tháng 4 theo đa số ghi chép

@@ -1,8 +1,8 @@
 {
-  "totalArticles": 15596,
+  "totalArticles": 15613,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9227,
+  "totalTags": 9228,
   "categories": [
     {
       "name": "people",
@@ -38,7 +38,7 @@
     },
     {
       "name": "lifestyle",
-      "count": 777
+      "count": 793
     },
     {
       "name": "art",
@@ -54,7 +54,7 @@
     },
     {
       "name": "politics",
-      "count": 285
+      "count": 286
     },
     {
       "name": "about",
@@ -67,16 +67,16 @@
   ],
   "topTags": [
     {
-      "name": "Economy",
+      "name": "人物",
       "count": 56
     },
     {
-      "name": "人物",
-      "count": 55
+      "name": "企業",
+      "count": 52
     },
     {
-      "name": "企業",
-      "count": 53
+      "name": "Economy",
+      "count": 51
     },
     {
       "name": "YouTuber",
@@ -131,56 +131,56 @@
       "count": 22
     },
     {
-      "name": "기업",
+      "name": "高雄",
       "count": 21
     },
     {
-      "name": "高雄",
-      "count": 20
+      "name": "기업",
+      "count": 21
     },
     {
       "name": "TSMC",
       "count": 20
     },
     {
-      "name": "인물",
+      "name": "経済",
       "count": 19
     }
   ],
   "languageDistribution": {
-    "es": 1200,
-    "hi": 1199,
-    "ko": 1199,
-    "en": 1200,
-    "ja": 1200,
-    "vi": 1200,
-    "de": 1199,
-    "fr": 1200,
-    "ru": 1200,
-    "zh-TW": 1200,
-    "id": 1199,
-    "ar": 1200,
-    "pt": 1200
+    "es": 1201,
+    "hi": 1201,
+    "ko": 1201,
+    "en": 1201,
+    "ja": 1201,
+    "vi": 1201,
+    "de": 1201,
+    "fr": 1201,
+    "ru": 1201,
+    "zh-TW": 1201,
+    "id": 1201,
+    "ar": 1201,
+    "pt": 1201
   },
-  "lastUpdated": "2026-12-03T22:05:50.674Z",
-  "stars": 1261,
+  "lastUpdated": "2026-12-04T22:06:30.959Z",
+  "stars": 1262,
   "forks": 193,
-  "zhPages": 1198,
+  "zhPages": 1199,
   "languagePages": {
-    "zh-TW": 1198,
-    "en": 1200,
-    "ja": 1200,
-    "ko": 1199,
-    "es": 1200,
-    "fr": 1200,
-    "vi": 1200,
-    "id": 1199,
-    "pt": 1200,
-    "hi": 1199,
-    "ar": 1200,
-    "ru": 1200,
-    "de": 1199
+    "zh-TW": 1199,
+    "en": 1201,
+    "ja": 1201,
+    "ko": 1201,
+    "es": 1201,
+    "fr": 1201,
+    "vi": 1201,
+    "id": 1201,
+    "pt": 1201,
+    "hi": 1201,
+    "ar": 1201,
+    "ru": 1201,
+    "de": 1201
   },
-  "enPages": 1200,
-  "totalPages": 1198
+  "enPages": 1201,
+  "totalPages": 1199
 }

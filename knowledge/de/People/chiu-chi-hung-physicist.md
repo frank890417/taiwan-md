@@ -1,15 +1,15 @@
 ---
-title: 'Chi Chia-hung: Aufgestiegen aus dem Web-2.0-Scheitern, mit Ingenieursdenken Taiwans digitale Werbeökologie neu gestaltet'
-description: 'Der Informatik-Doktor der Nationalen Chiao-Tung-Universität Chi Chia-hung zog Lehren aus dem Scheitern der Web-2.0-Website funP und gründete 2009 cacaFly; mit Ingenieursdenken führte er Daten und Technologie in die Werbebranche ein und wurde zum taiwanesischen Agentur-Riesen für Plattformen wie Facebook und Google; zugleich trieb er als Entscheidungsausschuss-Mitglied der New Power Party, als Berater der Stadtregierung Taipeh und als DMA-Vorsitzender die Innovation und Regulierung der taiwanesischen digitalen Werbebranche voran.'
+title: 'Chiu Chi-hung: Aufstieg aus dem Web-2.0-Scheitern, Neugestaltung von Taiwans digitalem Werbe-Ökosystem mit Ingenieursdenken'
+description: 'Nach der Wende aus einem Web-2.0-Scheitern, das knapp 20 Millionen NT$ verbrannte, gestaltete er Taiwans digitale Werbebranche mit Ingenieursdenken neu. Als Doktor der Informatik der Nationalen Chiao-Tung-Universität gründete er 2006 die Social-Networking-Seite funP; nach drei Jahren und knapp 20 Millionen NT$ Verlust pivotierte er 2009 zur Gründung von cacaFly. 2011 wurde er offizieller Werbepartner von Facebook in Taiwan, erwarb anschließend Agenturrechte für internationale Plattformen wie Google, LINE, Microsoft und Spotify und etablierte Sub-Marken wie adHub und TenMax. Er war zuvor städtischer Berater der Taipeier Stadtregierung, kandidierte für das Entscheidungsgremium der New Power Party und setzte sich als DMA-Vorsitzender für Cybersicherheit und Betrugsbekämpfung ein; in jüngster Zeit plant er KI-Marketing und Retail-Media-Netzwerke.'
 date: 2026-04-26
 category: 'People'
 tags:
   [
-    'Digitales Marketing',
-    'Tech-Startup',
+    'Digitalwerbung',
+    'Technologie-Unternehmertum',
     'MarTech',
     'New Power Party',
-    'Chi Chia-hung',
+    'Chiu Chi-hung',
     'cacaFly',
     'KI-Marketing',
     'RMN',
@@ -23,10 +23,10 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-09-11T07:09:36+08:00'
+translatedAt: '2026-12-04T20:49:27.011844+00:00'
 ---
 
 > **30-Sekunden-Überblick**: Der Informatik-Doktor der Nationalen Chiao-Tung-Universität Chi Chia-hung, Spitzname „Großes Flusspferd“. Schon als Kind zeigte er starkes Interesse an Softwareprogrammierung, erreichte in der Oberstufe den dritten Platz bei der nationalen Wissenschaftsausstellung und wurde über „besondere Begabung“ an die Informatik-Abteilung der Nationalen Chiao-Tung-Universität aufgenommen [^4]. 2006, beeinflusst von der Web-2.0-Welle, gründete er mit Partnern die Community-Website „funP.com“ (Tui-Tui-Wang), die zwar kurzzeitig glänzte, aber 2007 wegen unklarer Geschäftsmodelle scheiterte und in drei Jahren fast 20 Millionen NT$ verbrannte [^8] [^10]. 2009 vollzog er den Wandel aus den Trümmern, gründete cacaFly, startete als Facebook-Taiwan-Gesamtwerbeagentur, erwarb nacheinander Agenturrechte für Google, LINE, Microsoft, Spotify und errichtete Submarken wie adHub, TenMax, BeingDigital, wodurch er Taiwans vollständigstes einheimisches digitales Werbeökosystem schuf [^9] [^11]. Neben geschäftlichen Erfolgen betätigte er sich auch aktiv in der Politik, war Berater der Stadtregierung Taipeh und kandidierte 2019 für den Entscheidungsausschuss der New Power Party (Era der Kraft), um mit dem „linken Chef“-Technikdenken die Politik umzugestalten [^20] [^21]. In jüngerer Zeit legt er verstärkt den Fokus auf KI-Marketing und Retail Media Networks (RMN) und führt Taiwans MarTech-Branche weiter in die Transformation [^1] [^2] [^3].

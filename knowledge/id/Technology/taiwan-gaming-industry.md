@@ -1,15 +1,15 @@
 ---
-title: 'Industri Permainan dan Hiburan Digital Taiwan'
-description: 'Dari agen awal hingga pengembang asli, bagaimana Taiwan menemukan suaranya di pasar permainan global'
+title: 'Industri Game Taiwan dan Hiburan Digital'
+description: "Pada tahun 2024, nilai industri game video dan e-sport Taiwan diperkirakan sekitar NT$126 miliar, dengan populasi kurang dari 0,4% dunia namun menguasai sekitar 2% pasar global. Industri ini bermula dari perwakilan pada 1980-an: Softstar didirikan pada 1983, Softstar merilis 'Xuan-Yuan Sword' pada 1990, Game Orange menjadi agen 'Lineage' dan 'MapleStory'; pada 2010-an karya asli bangkit, Rayark dengan 'Cytus' dan 'Deemo' menaklukkan pemain global melalui gameplay ritme musik, Red Candle Games dengan 'Detention' dan 'Devotion' mengubah kenangan masa hukum darurat dan kepercayaan rakyat menjadi pengalaman game, dan 'Detention' juga diadaptasi menjadi film pada 2019."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'industri permainan',
-    'hiburan digital',
-    'kreatif budaya',
-    'industri teknologi',
-    'permainan independen',
+    'Industri Game',
+    'Hiburan Digital',
+    'Kreatif Budaya',
+    'Industri Teknologi',
+    'Game Indie',
   ]
 subcategory: '數位娛樂'
 readingTime: 11
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-10-03T02:34:19+08:00'
+translatedAt: '2026-12-04T21:17:35.564279+00:00'
 ---
 
 # Industri Permainan dan Hiburan Digital Taiwan

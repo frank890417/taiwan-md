@@ -1,10 +1,10 @@
 ---
 title: 'Arsitektur Taiwan'
-description: 'Dari rumah batu padas suku Paiwan, gedung bata merah warisan Moriyama Matsunosuke, garis-garis arsitektur modern yang ditegakkan Wang Dahong, hingga bangunan publik tanpa pagar yang dibangun Huang Sheng-yuan di tengah sawah Yilan. Selama empat ratus tahun, kebijaksanaan membangun penduduk asli, orang Belanda, orang Jepang, dan orang Han bertemu di pulau ini. Biennale Arsitektur Venesia pernah menggambarkan karakteristik campuran ini sebagai "mempertahankan keberadaan lokal di tengah globalisasi".'
+description: 'Rumah batu kering suku Paiwan dan Rukai dapat bergoyang saat gempa tanpa runtuh, orang Belanda membangun kembali Fort San Domingo dengan sistem bastion, Matsunosuke Moriyama meninggalkan lebih dari dua puluh gedung bata merah, Wang Da-hong meletakkan dasar arsitektur modern melalui pelatihan di Harvard, Taipei 101 berdiri kokoh di zona seismik dengan bola peredam seberat 660 ton, dan Huang Sheng-yuan membangun bangunan publik tanpa pagar di tengah sawah Yilan. Selama empat ratus tahun, kebijaksanaan konstruksi dari penduduk asli, Belanda, Jepang, dan etnis Han telah berbenturan di pulau ini; Venice Architecture Biennale pernah menggambarkan karakteristik hibrida ini sebagai "mempertahankan lokalitas di tengah globalisasi".'
 date: 2026-03-28
 category: 'Art'
 tags:
-  ['Arsitektur', 'Budaya', 'Sejarah', 'Penduduk Asli', 'Masa Pendudukan Jepang']
+  ['arsitektur', 'budaya', 'sejarah', 'penduduk asli', 'era penjajahan Jepang']
 subcategory: '建築'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '9be0c5314'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:af80f0616e9c061e'
 sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-10-15T16:15:44.430095+00:00'
+translatedAt: '2026-12-04T19:13:19.841711+00:00'
 ---
 
 # Arsitektur Taiwan: Puisi Tiga Dimensi Pertemuan Budaya

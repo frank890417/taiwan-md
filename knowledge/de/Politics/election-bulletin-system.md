@@ -1,15 +1,15 @@
 ---
-title: 'Wahllisten: Staatliche Grundausstattung versus selbstfinanzierte Wahlkampagnen'
-description: 'Jeder Wähler erhält vor seiner Stimme ein dickes Wahlpropagandabuch – eine Entwicklung, die seit 1980 stattfindet. Die Logik der staatlichen Verteilung im Vergleich zur Selbstfinanzierung durch Kandidaten trennt „was der Kandidat sagen will“ von der Einflussnahme durch Werbetreibende – eines der günstigsten und unterschätztesten Grundpfeiler Taiwans Demokratie.'
+title: 'Wahlbroschüren: Ein staatlicher Standard für Fairness und die Abgrenzung zu selbstfinanzierten Wahlkampfmaterialien'
+description: 'Gemäß Artikel 47 des Gesetzes über die Wahl und Absetzung von Amtsträgern sind die Wahlbehörden verpflichtet, Fotos, Lebensläufe und politische Programme der Kandidaten zusammenzustellen, um Wahlbroschüren zu drucken, die zwei Tage vor dem Wahltag an alle Haushalte im Wahlkreis zugestellt werden. Dieses System existiert seit 1980; bei landesweiten Wahlen werden über zwanzig Millionen Exemplare gedruckt. Die Broschüren werden vom Staat verteilt und von den Kandidaten ausgefüllt, wobei die Wahlbehörden lediglich eine formale Prüfung vornehmen, ohne den Inhalt der politischen Programme zu bewerten. Wahlkampfmaterialien hingegen werden von den Kandidaten selbst finanziert und unterliegen Obergrenzen für Ausgaben sowie den Vorschriften für politische Spenden. Ähnliche staatlich organisierte Modelle finden sich in Japan und Südkorea, während in den USA und Großbritannien die Zuständigkeit bei den einzelnen Bundesstaaten oder den Kandidaten selbst liegt.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Wahlpropagandabücher',
-    'Gesetz über Wahlen und Absetzungen von Beamten',
-    'Centraler Wahlausschuss',
-    'Wahlkampagnen',
-    '2026-Wahlen',
+    'Wahlbroschüre',
+    'Gesetz über die Wahl und Absetzung von Amtsträgern',
+    'Zentrale Wahlkommission',
+    'Wahlkampfmaterial',
+    'Wahlen 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-09-12T00:32:25+08:00'
+translatedAt: '2026-12-04T20:12:49.618696+00:00'
 ---
 
 Im November 2026 wird in den Briefkästen aller Wähler ein dickes „Wahlpropagandabuch“ erscheinen.

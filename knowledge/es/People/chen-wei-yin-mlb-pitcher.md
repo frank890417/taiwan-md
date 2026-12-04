@@ -1,18 +1,18 @@
 ---
 title: 'Chen Wei-yin'
-description: 'El primer lanzador zurdo taiwanés en pasar directamente de la liga japonesa a las Grandes Ligas. En 2009, ganó el título de efectividad de la Liga Central en Japón; con los Orioles, registró 46 victorias y 32 derrotas en cuatro años. En 2016, firmó un contrato histórico para un deportista taiwanés con los Marlins por 5 años y 80 millones de dólares (aproximadamente NT$2.5 mil millones), pero debido a lesiones, impuestos y comisiones de agentes, solo recibió el 47% del total. Con un récord combinado de 96 victorias en Japón y EE. UU., y 59 victorias en la MLB, es el segundo después de Chien-Ming Wang. Sus 219 partidos en la MLB y 846 ponches reflejan la lucha entre los sueños del deporte profesional y la realidad comercial.'
+description: 'El primer lanzador zurdo taiwanés en pasar directamente de la liga profesional japonesa (NPB) a las Grandes Ligas (MLB); en 2009 ganó el título de efectividad de la Liga Central de la NPB con una efectividad de 1.54. En cuatro años con los Orioles, en 117 aperturas acumuló 46 victorias y 32 derrotas. En 2016 firmó con los Marlins un contrato de 5 años y 80 millones de dólares estadounidenses (aproximadamente NT$2.500 millones), el mayor contrato para un deportista taiwanés en la historia, pero debido a impuestos y comisiones de su agente solo recibió el 47 %. Sumando 96 victorias entre Japón y EE. UU., con 59 en Grandes Ligas, solo superado por Chien-Ming Wang. Anunció su retiro en febrero de 2025; una carrera de 20 años que refleja el tira y afloja entre el sueño deportivo profesional y la realidad comercial.'
 date: 2026-03-22
 category: 'People'
 tags:
   [
-    'Personaje',
+    'Personajes',
     'Béisbol',
-    'Deporte',
-    'Atleta profesional',
+    'Deportes',
+    'Deportistas profesionales',
     'Grandes Ligas',
     'MLB',
     'NPB',
-    'Liga japonesa',
+    'Béisbol profesional japonés',
   ]
 subcategory: '體育'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'People/陳偉殷.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:ffd25b21bdd9c278'
 sourceBodyHash: 'sha256:7ce7a4f8a7dcd5c0'
-translatedAt: '2026-11-24T04:43:32.627160+00:00'
+translatedAt: '2026-12-04T21:26:44.953072+00:00'
 ---
 
 > **Resumen en 30 segundos:** Chen Wei-yin fue el primer lanzador taiwanés en saltar directamente de la NPB a las Grandes Ligas.

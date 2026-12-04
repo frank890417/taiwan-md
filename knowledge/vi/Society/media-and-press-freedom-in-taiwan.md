@@ -1,6 +1,6 @@
 ---
-title: 'Đài Loan và tự do báo chí'
-description: 'Từ kiểm soát của đảng nhà nước đến thời kỳ chiến tranh truyền thông: Hành trình dân chủ hóa tự do báo chí của Đài Loan và thách thức chuyển đổi số'
+title: 'Truyền thông Đài Loan và Tự do Báo chí'
+description: "Sự kiểm soát báo chí bằng cách ngừng cấp giấy phép mới từ năm 1951 cùng sự độc quyền truyền hình của 'Lão Tam Đài' là điểm khởi đầu của truyền thông Đài Loan thời kỳ thiết quân luật. Ngày 1 tháng 1 năm 1988, lệnh cấm báo chí được bãi bỏ; năm 1993, truyền hình cáp được mở cửa, các kênh như PTS và FTV lần lượt lên sóng, biến Đài Loan từ một 'sa mạc truyền thông' thành một 'rừng kênh truyền hình' chỉ trong vòng một thập kỷ. Những năm 2010 chứng kiến sự trỗi dậy của các phương tiện truyền thông thuần kỹ thuật số như Taiwan Reporter, và năm 2018, Trung tâm Kiểm chứng Sự thật Đài Loan được thành lập. Theo Chỉ số Tự do Báo chí Thế giới của Phóng viên Không biên giới, vào năm 2026, Đài Loan xếp thứ 28 trong số 180 quốc gia và vùng lãnh thổ."
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Tự do báo chí',
     'Dân chủ hóa',
     'Chuyển đổi số',
-    'Nhận thức truyền thông',
+    'Năng lực truyền thông',
   ]
 subcategory: '媒體與言論'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-04T21:01:18.285212+00:00'
 ---
 
 # Đài Loan và tự do báo chí

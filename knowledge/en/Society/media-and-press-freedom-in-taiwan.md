@@ -1,15 +1,15 @@
 ---
 title: 'Taiwanese Media and Press Freedom'
-description: 'From Party-State Control to the Media Wild West: The Democratization Process and Digital Transformation Challenges of Taiwanese Journalism'
+description: "The starting point of Taiwan's media during the martial law era was characterized by newspaper bans—where no new licenses were issued after 1951—and a television monopoly held by the 'Three Big Stations.' Following the lifting of the newspaper ban on January 1, 1988, and the opening of cable television in 1993, channels like PTS and FTV began broadcasting, transforming the landscape from a media desert into a jungle of channels within a decade. The 2010s saw the rise of digital-native media such as Taiwan Reporter, followed by the establishment of the Taiwan FactCheck Center in 2018. According to Reporters Without Borders' World Press Freedom Index, Taiwan ranked 28th out of 180 countries and territories in 2026."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'media',
-    'press freedom',
-    'democratization',
-    'digital transformation',
-    'media literacy',
+    'Media',
+    'Press Freedom',
+    'Democratization',
+    'Digital Transformation',
+    'Media Literacy',
   ]
 subcategory: '媒體與言論'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-04T20:51:01.061420+00:00'
 ---
 
 # Taiwanese Media and Press Freedom

@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Gaming Industry and Digital Entertainment"
-description: 'From early distributors to original developers, how Taiwan has found its voice in the global gaming market'
+title: "Taiwan's Game Industry and Digital Entertainment"
+description: "In 2024, the estimated output value of Taiwan's video game and esports industry is approximately NT$126 billion, accounting for about 2% of the global market despite having less than 0.4% of the world's population. The industry began in the 1980s as an agent: Softstar was founded in 1983, Softstar Entertainment released 'Xuan-Yuan Sword' in 1990, and Game Orange acted as agent for 'Lineage' and 'MapleStory'. In the 2010s, original creations rose: Rayark's 'Cytus' and 'Deemo' conquered global players with rhythm gameplay, while Red Candle Games' 'Detention' and 'Devotion' transformed memories of martial law and folk beliefs into game experiences; 'Detention' was also adapted into a film in 2019."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'Gaming Industry',
+    'Game Industry',
     'Digital Entertainment',
     'Cultural Creativity',
-    'Technology',
-    'Independent Games',
+    'Tech Industry',
+    'Indie Games',
   ]
 subcategory: '數位娛樂'
 readingTime: 11
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-11-17T23:13:24.239148+00:00'
+translatedAt: '2026-12-04T21:10:32.610412+00:00'
 ---
 
 # Taiwan's Gaming Industry and Digital Entertainment

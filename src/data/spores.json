@@ -1,10 +1,10 @@
 {
-  "_generated": "2026-12-03T20:42:04+08:00",
+  "_generated": "2026-12-05T06:43:52+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 168,
+    "spores": 172,
     "articles": 77,
-    "withMetrics": 156
+    "withMetrics": 158
   },
   "spores": [
     {
@@ -10354,14 +10354,30 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": null,
-        "likes": null,
-        "reposts": null,
+        "views": 1600,
+        "likes": 73,
+        "reposts": 16,
         "comments": null,
-        "shares": null
+        "shares": 9
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 3,
+        "harvestDate": "2026-12-05 06:43",
+        "batch": "batch-2026-12-05-2-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 3,
+          "harvestDate": "2026-12-05 06:43",
+          "batch": "batch-2026-12-05-2-spores",
+          "views": 1600,
+          "likes": 73,
+          "reposts": 16,
+          "comments": null,
+          "shares": 9
+        }
+      ]
     },
     {
       "id": 178,
@@ -10373,6 +10389,102 @@
       "date": "2026-12-02",
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
+    },
+    {
+      "id": 179,
+      "slug": "brand-識別手冊花磚改版",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-04",
+      "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
+      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
+      "metrics": {
+        "views": 2200,
+        "likes": 141,
+        "reposts": 24,
+        "comments": null,
+        "shares": 9
+      },
+      "metricsAsOf": {
+        "dPlus": 1,
+        "harvestDate": "2026-12-05 06:43",
+        "batch": "batch-2026-12-05-2-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 1,
+          "harvestDate": "2026-12-05 06:43",
+          "batch": "batch-2026-12-05-2-spores",
+          "views": 2200,
+          "likes": 141,
+          "reposts": 24,
+          "comments": null,
+          "shares": 9
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "slug": "brand-識別手冊花磚改版",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "x",
+      "date": "2026-12-04",
+      "url": "https://x.com/taiwandotmd/status/2128837766951878784",
+      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
+    },
+    {
+      "id": 181,
+      "slug": "brand-識別手冊花磚改版",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "facebook",
+      "date": "2026-12-04",
+      "url": "https://www.facebook.com/cheyuwu345/posts/pfbid02yTtcgy68VAsgJkn3NT3i4yRrketb9NtAA99wxh2T5QDuQP3CqqWy8r8N5fdAVZkgl",
+      "template": "D 語域第一人稱分享（吳哲宇個人 Facebook，以他 12-04 15:44–15:52 口述為主體，771 字）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
+    },
+    {
+      "id": 182,
+      "slug": "brand-識別手冊花磚改版",
+      "articlePath": null,
+      "articleUrl": null,
+      "lang": "zh",
+      "platform": "instagram",
+      "date": "2026-12-04",
+      "url": "https://www.instagram.com/p/DghxxHHI8M0/",
+      "template": "IG 輪播圖說（599 字，Threads 版加回冰裂紋、釉積厚、字體與延伸應用細節）",
       "metrics": {
         "views": null,
         "likes": null,

@@ -1,11 +1,11 @@
 ---
-title: 'Wang Yung-ching: Toko Beras, Dua Puluh Tahun Perjuangan Sixth Naphtha Cracker, Drama Sengketa Warisan Pasca Kematiannya'
-description: 'Wang Yung-ching adalah orang Xindian, Taipei, lahir pada 1917 dari keluarga miskin petani, putus sekolah di usia 15 tahun, meminjam uang dari ayahnya untuk membuka toko beras, mencatat siklus penggunaan beras setiap rumah tangga dari rumah ke rumah. Pada 1954 ia mendirikan Formosa Plastics, kemudian dikenal sebagai "Dewa Manajemen". Pada 1973 mengusulkan Sixth Naphtha Cracker, ditolak berulang kali oleh pemerintah, setelah hampir dua puluh tahun perjuangan baru disetujui, pada 1998 mulai produksi massal di Mailiao, Yunlin. Pada 2008 ia meninggal di New York, berusia 92 tahun, sengketa warisan keluarga mewabah hingga sekitar 2022.'
+title: 'Wang Yung-ching: Toko Beras, Perjuangan Dua Puluh Tahun Proyek Sixth Naphtha Cracker, Drama Sengketa Warisan Pasca Kematiannya'
+description: 'Dari anak magang toko beras menjadi "Dewa Manajemen", ia menghabiskan 92 tahun untuk menyelesaikan rantai industri terpanjang dalam sejarah industri Taiwan. Lahir pada 1917 di keluarga miskin petani di Xindian, Taipei, berusia 15 tahun ia putus sekolah dan meminjam 200 yen Jepang untuk membuka toko beras, mencatat siklus penggunaan beras setiap rumah tangga dari pintu ke pintu; pada 1954 mendirikan Formosa Plastics, pada 1973 mengusulkan Sixth Naphtha Cracker ditolak berulang kali oleh pemerintah, berperang hampir dua puluh tahun baru mendapat izin, pada 1998 mulai produksi massal di Mailiao, Yunlin; juga atas nama ibunya mendirikan Rumah Sakit Chang Gung. Pada 2008 meninggal dunia di New York berusia 92 tahun, di belakangnya sengketa warisan di antara tiga rumah tangga meletus hingga sekitar 2022.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Teknologi dan Perusahaan',
+    'Teknologi dan Bisnis',
     'Grup Formosa Plastics',
     'Industri Petrokimia',
     'Sixth Naphtha Cracker',
@@ -22,10 +22,10 @@ evolveHistory:
     action: 'seo'
     reason: 'SC 28 天 13,511 曝光 100 點擊（0.74%），查詢「王永慶哪裡人」56、「王永慶是誰」22 曝光；description 第一句先答台北新店人，從 181 字履歷串縮短。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/王永慶.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:09b83ca512f814fd'
 sourceBodyHash: 'sha256:2035945bf29ced7a'
-translatedAt: '2026-11-06T04:46:36.908545+00:00'
+translatedAt: '2026-12-04T20:59:31.859016+00:00'
 ---
 
 # Wang Yung-ching: Dari Toko Beras ke Naphtha Cracker Keenam, Pertempuran Dua Puluh Tahun dan Drama Warisan Keluarga

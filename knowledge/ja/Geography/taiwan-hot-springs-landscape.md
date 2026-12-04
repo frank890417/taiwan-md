@@ -1,23 +1,23 @@
 ---
-title: '台湾温泉の地景'
-description: '「魔女の湯」から世界トップ15の温泉王国へ——プレート衝突がこの島の癒しの密码をいかに煮出したか'
+title: '台湾の温泉地景'
+description: '1893年、ドイツの樟脳商人オウリーが北投で、漢人から「女巫湯」と呼ばれていた沸騰する硫黄泉を発見しました。3年後、日本人の平田源吾が「天狗庵」を開き、台湾初の温泉旅館となりました。ユーラシアプレートとフィリピン海プレートが年間7〜8センチメートルの速度で衝突し、島内に150カ所以上の温泉地を生み出し、その密度は世界トップ15に入ります。北投の火山温泉、礁渓の平地美人湯、知本の渓谷野湯、関子嶺の台湾唯一の黒色泥温泉が共に、年間数百億ニュー台湾ドルの観光産業を生み出しています。'
 date: 2026-03-23
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags: ['温泉', '地質', '火山', '温泉文化', '観光', 'プレート運動']
-readingTime: 12
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
+difficulty: 'beginner'
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-05-01T19:52:32+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-04T20:35:42.260664+00:00'
 ---
 
 # 台湾温泉の地景

@@ -1,6 +1,6 @@
 ---
 title: 'Li Mei-shu'
-description: "Né en 1902 à Sanxia, ce peintre taïwanais a obtenu en 1935 la première place du prix spécial de l'Exposition de Taïwan avec « Femme au repos », et est le seul artiste de Taïwan à avoir dirigé la reconstruction d'un temple traditionnel selon une esthétique académique ; à partir de 1947, il a consacré 36 ans à la reconstruction du temple Zushi de Sanxia, remplaçant la copie des méthodes anciennes par le dessin d'après nature, invitant des peintres à réaliser des esquisses et emmenant des étudiants de l'école d'arts pour créer sur place, faisant de ce temple rural un « Palais des arts de l'Orient », et transformant profondément les croyances populaires par son pinceau et son esthétique ; en fin de vie, il a enseigné à l'Académie nationale des arts et fondé le département de sculpture."
+description: "Peintre réaliste de l'école de plein air à Taïwan, il a remporté le premier prix spécial de l'Exposition de Taïwan en 1935 avec son œuvre « La Jeune Fille au Repos ». Il est également le seul artiste taïwanais à avoir dirigé la reconstruction de temples traditionnels selon une esthétique académique. À partir de 1947, il a consacré 36 ans à la direction de la reconstruction du temple ancestral de Sanxia, exigeant des artisans qu'ils s'affranchissent des modèles traditionnels et privilégient le dessin d'après nature plutôt que la simple copie de méthodes anciennes. Il a invité des peintres tels que Lin Yu-shan et Kuo Hsueh-hu pour réaliser les esquisses préparatoires et a emmené ses étudiants de l'école d'art pour créer directement dans le temple, faisant de cet édifice rural un « palais de l'art oriental ». À la fin de sa vie, il a enseigné à l'École nationale des arts et y a fondé le département de sculpture."
 date: 2026-03-23
 category: 'People'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Art',
     'Beaux-arts',
     'Sanxia',
-    'Temple Zushi',
+    'Temple ancestral',
     'Réalisme',
     'Exposition de Taïwan',
   ]
@@ -20,10 +20,10 @@ lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/李梅樹.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:7bf4114050e0bd18'
 sourceBodyHash: 'sha256:56cd3707ce723649'
-translatedAt: '2026-11-24T04:47:48.733642+00:00'
+translatedAt: '2026-12-04T21:28:37.445832+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Li Meishu n'était pas seulement un peintre distingué lors des Expositions d'art de Taïwan ; il fut le seul artiste à Taïwan à diriger la reconstruction d'un temple traditionnel en s'appuyer sur une esthétique académique. À partir de 1947, il a consacré 36 ans à superviser la reconstruction du temple Zushisiao (Temple de l'Ancêtre) de Sanxia, créant le spectacle sans précédent d'une « application de l'Occident à l'Orient », faisant de ce temple rural un véritable « palais de l'art oriental ».

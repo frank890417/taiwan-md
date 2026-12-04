@@ -1,15 +1,15 @@
 ---
 title: 'Media Taiwan dan Kebebasan Pers'
-description: 'Dari kontrol partai-negara ke era perang media: perjalanan demokrasi kebebasan pers Taiwan dan tantangan transformasi digital'
+description: "Larangan penerbitan surat kabar baru sejak tahun 1951 serta monopoli televisi oleh 'Tiga Stasiun Besar' merupakan titik awal media di Taiwan pada masa darurat militer. Pada 1 Januari 1988, larangan surat kabar dicabut, diikuti dengan pembukaan televisi kabel pada tahun 1993, serta peluncuran bertahap PTS dan Formosa TV, yang mengubah Taiwan dari gurun media menjadi hutan saluran dalam satu dekade. Pada era 2010-an, media asli digital seperti Taiwan Reporter mulai bangkit, dan Taiwan FactCheck Center didirikan pada tahun 2018. Dalam Indeks Kebebasan Pers Dunia oleh Reporters Without Borders, Taiwan menempati peringkat ke-28 dari 180 negara dan wilayah pada tahun 2026."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Media',
-    'Kebebasan Pers',
-    'Demokrasi',
-    'Transformasi Digital',
-    'Literasi Media',
+    'media',
+    'kebebasan pers',
+    'demokratisasi',
+    'transformasi digital',
+    'literasi media',
   ]
 subcategory: '媒體與言論'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-01T17:27:23.615861+00:00'
+translatedAt: '2026-12-04T20:51:46.548654+00:00'
 ---
 
 # Media dan Kebebasan Pers di Taiwan
