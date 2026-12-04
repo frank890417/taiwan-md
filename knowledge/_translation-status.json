@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T07:50:14+08:00",
-    "zhCommitHead": "34d1ed5295",
+    "lastUpdated": "2026-12-04T08:21:56+08:00",
+    "zhCommitHead": "a7466c1aa9",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1200,
-        "fresh": 1191,
-        "stale": 5,
+        "fresh": 1192,
+        "stale": 4,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -56324,20 +56324,18 @@
         "en": {
           "path": "en/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "21cf7bc167",
-          "sourceContentHash": "sha256:2c219e346ff9d935",
-          "sourceBodyHash": "sha256:be88d712b2f83b31",
-          "translatedAt": "2026-12-02T11:53:01.550354+00:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-03T20:05:09+08:00",
           "translationLastCommit": "21db82ec",
           "translationLastModified": "2026-12-02T21:03:18+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 25172,
+          "bytes": 28772,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+59 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Lifestyle/transportation-system.md",
@@ -193786,8 +193784,8 @@
           "sourceContentHash": "sha256:26e63cb539ad7891",
           "sourceBodyHash": "sha256:d01a1ac916e2c03d",
           "translatedAt": "2026-12-04T05:06:58+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "a7466c1a",
+          "translationLastModified": "2026-12-04T07:50:14+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 28559,
