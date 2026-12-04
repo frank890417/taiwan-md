@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T13:07:01+08:00",
-    "zhCommitHead": "1900afe90a",
+    "lastUpdated": "2026-12-04T13:26:49+08:00",
+    "zhCommitHead": "aa573fe8ef",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1200,
-        "fresh": 1193,
-        "stale": 6,
+        "fresh": 1194,
+        "stale": 5,
         "metadata_stale": 1,
         "missing": 0,
         "orphan": 0
@@ -26552,20 +26552,18 @@
         "ar": {
           "path": "ar/Technology/taiwan-drone-industry.md",
           "translatedFrom": "Technology/台灣無人機產業.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:4412f50a29e8bcfe",
-          "sourceBodyHash": "sha256:6b0ed5d3cd521366",
-          "translatedAt": "2026-08-01T23:08:40+08:00",
+          "sourceCommitSha": "ee3d32420c",
+          "sourceContentHash": "sha256:010590ee74615f9e",
+          "sourceBodyHash": "sha256:5305a5360e454941",
+          "translatedAt": "2026-12-04T11:02:15+08:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 52899,
+          "bytes": 52365,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+12 -12"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/taiwan-drone-industry.md",
@@ -36432,8 +36430,8 @@
           "sourceContentHash": "sha256:6b7167435cce6612",
           "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
           "translatedAt": "2026-12-04T03:19:43.077114+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "aa573fe8",
+          "translationLastModified": "2026-12-04T13:07:01+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 77737,
