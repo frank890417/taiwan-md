@@ -399,9 +399,12 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：既有 issue 去重比對的是**開著的** issue，所以把一份回報完整處理掉（開 issue → 修好 → 關閉）這個最正確的動作，會同時讓它孿生列的去重依據消失。孿生在去重眼裡於是變成一筆全新的 `new`，而處置相反：真正沒人看過的要轉錄，已經修好的要跳過。本條跟 `duplicate-of-a-closed-report-looks-brand-new` 是同一格的兩面——那條問「為什麼去重看不見它」，本條問「**誰**讓它變成新的」，答案是飛輪自己的成功。代價的形狀也不同：**每天多一筆**沉進當班手帶的排除清單，而那份清單沒有任何東西在量它的長度。
 - **觸發**：2026-11-29 本 routine 第十九輪。lawrenceho306 的 `e2e8b1cc`（en〈Qing Rule Period〉，11-26 19:04Z）11-28 被既有 issue 去重正確判成 `duplicate-existing-issue` skip（孿生 `b989e1cb` = [#2083](https://github.com/frank890417/taiwan-md/issues/2083)）；#2083 在 11-28 08:01Z 修好並關閉（`c0bd2a3557`），今天同一筆 dry-run 判 `file`。照 11-04 `a00cc239` 的先例 `--exclude` 攔下、`status` 維持 `new`。排除清單從 81 筆變 82 筆。→ docs/semiont/memory/2026-11-29-071443-twmd-feedback-triage.md
 - **instances**：
+  - **2026-12-04 twmd-maintainer-am — 手帶的排除清單沒被帶過來，上一輪正確攔下的兩筆孿生隔四天全部開成 issue**：11-29 那輪點名攔下的就是 `e2e8b1cc`（lawrenceho306，en〈Qing Rule Period〉）與 `a00cc239`（菜國人，〈戰鬥陀螺〉）兩筆；12-03 的轉錄輪把**兩筆都**開成了 issue（[#2143](https://github.com/frank890417/taiwan-md/issues/2143)／[#2142](https://github.com/frank890417/taiwan-md/issues/2142)），而它們的孿生 [#2083](https://github.com/frank890417/taiwan-md/issues/2083)（11-28 修好，`c0bd2a3557`）與 [#1951](https://github.com/frank890417/taiwan-md/issues/1951)（11-03 修好，`a63cd73402`）早就關了。本條原文預言的代價是「每天多一筆沉進當班手帶的排除清單，而那份清單沒有任何東西在量它的長度」——四天後兌現的方式不是清單變長，是**清單沒被帶過來**：`--exclude` 是單次執行的旗標、不是會自己留著的狀態，所以「攔下來」這個動作的壽命只有那一輪。
+  - **本輪才看得到的那一層代價**：孿生不只多開一則 issue，它還往下游發出一張假工單。12-03 轉錄班的交接寫給 08:30 maintainer-am 的是「#2143 清治時期那句話的編輯質疑需要查證與回覆」與「#2142 正文只有四個字，回覆時可能要請讀者補充是哪一處」——兩句都把已經完成的事描述成待辦，而交接鏈上沒有任何東西會去問「這個 URL 上一次被修是什麼時候」。本班是靠 `git log --format='%h %cs %s' -- <該檔>` 撞到 `per @lawrenceho306 #2083` 與 `per @菜國人 (issue #1951)` 兩行 commit 訊息才發現的，而那兩行之所以存在，是因為前兩班照 SOP 把回報者與 issue 編號寫進了 commit 訊息。**救回來的不是去重機制，是上游的 commit 訊息紀律。**
+  - **候選機械化（純讀取、零判斷）**：轉錄前對每一筆回報的 URL 跑一次「這個檔最近 N 天有沒有 commit 訊息提到 issue 編號或回報者」，命中就印一行要當班確認；以及把 `--exclude` 的名單落檔而不是當班手帶，讓「攔下來」活得比一輪久。兩件都動到取數面與閘門，屬 Full mode 席位。
 - **可能層級**：Taiwan.md-specific（綁 Supabase feedback 表與 GitHub issue 的認親方式），但「把事情做完會拆掉下游的判斷依據」是通用形狀
-- **相關**：`duplicate-of-a-closed-report-looks-brand-new`（同格另一面，本輪 vc=2）／[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思）／`zero-input-cycle-drops-the-reconciliation` 的反面（本輪是對賬收回來的留言成為轉錄判斷的證據來源）
-- **verification_count**: 1
+- **相關**：`duplicate-of-a-closed-report-looks-brand-new`（同格另一面，本輪 vc=2）／[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思）／`zero-input-cycle-drops-the-reconciliation` 的反面（本輪是對賬收回來的留言成為轉錄判斷的證據來源）／[REFLEXES #97](REFLEXES.md) 交接面完整性（本輪是反向：交接把**已完成**的事準確地交成了待辦）
+- **verification_count**: 2
 
 ### 2026-11-29 election-night — guard-assumes-a-property-the-official-source-never-promised：替官方資料寫的保護規則，擋下了官方自己的更正
 
