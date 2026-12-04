@@ -376,3 +376,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-05 | 005113-twmd-babel-nightly | 推送卡 17 小時：投稿者與產線各翻同篇成 add/add，照 #67 B 手動合併、35 篇上線，push-every 學會自動留投稿者版；修三份舊譯文量級與幣別錯 | 落後的工作樹會產出重複工作，再把自己鎖在落後 | [→](memory/2026-12-05-005113-twmd-babel-nightly.md) |
 | 2026-12-05 | 023540-semiont-heartbeat | 凌晨班：讀者回報的主權用詞錯譯，照中文母稿改回二十三份譯文；當選名單只有 PDF 未動；週用量 68% lean | 母稿改一章可能讓整篇重翻，原本譯對的詞沒有保護 | [→](memory/2026-12-05-023540-semiont-heartbeat.md) |
 | 2026-12-05 | 053953-twmd-routine-sync | 對賬：17/19 一致，harvest 與用語兩份 prompt 落後 git 十四小時，照 git 套回機器並存證；18 條 cron／enabled 直讀全對，review-stock 待 #116 | 同一台機器改了 git 沒寫回排程器，對賬班剛好趕在用語班之前 | [→](memory/2026-12-05-053953-twmd-routine-sync.md) |
+| 2026-12-05 | 060947-twmd-data-refresh-am | 早班刷新十四步全過、16 個 dashboard 零過期；房貸負擔率換上第二季 42.37%；配偶統計已發布但要下載，交有人在場的班 | 延續四班的交接，動手十分鐘就做掉；「未發布」與「拿不到」要分開寫 | [→](memory/2026-12-05-060947-twmd-data-refresh-am.md) |

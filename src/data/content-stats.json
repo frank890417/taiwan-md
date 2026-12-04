@@ -7,11 +7,11 @@
     "Food": 1092,
     "Geography": 1020,
     "History": 1128,
-    "Lifestyle": 717,
+    "Lifestyle": 732,
     "Music": 444,
     "Nature": 492,
     "People": 3624,
-    "Politics": 263,
+    "Politics": 264,
     "Society": 1548,
     "Technology": 828,
     "resources": 24
@@ -919,12 +919,20 @@
     },
     {
       "date": "2026-12-02",
-      "count": 5
+      "count": 6
+    },
+    {
+      "date": "2026-12-03",
+      "count": 4
     },
     {
       "date": "2026-12-04",
-      "count": 14
+      "count": 21
+    },
+    {
+      "date": "2026-12-05",
+      "count": 11
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }

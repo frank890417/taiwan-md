@@ -23,7 +23,7 @@ Taiwan.md is an open-source, curated, AI-friendly knowledge base that helps the 
 
 ## ✨ Features
 
-- 📖 **1198 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 15,574 article-versions
+- 📖 **1199 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 15,587 article-versions
 - 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch — 13 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
 - 📱 **[iOS App](https://apps.apple.com/us/app/taiwan-md/id6829697941)** — every article on your iPhone, readable and searchable offline in 13 languages; free, no account, no tracking (App Store, since 2026-11-07 · [台灣區](https://apps.apple.com/tw/app/taiwan-md/id6829697941))
 - 🤖 **AI-native** — [`llms.txt`](https://taiwan.md/llms.txt), [`robots.txt`](https://taiwan.md/robots.txt), structured Markdown SSOT
@@ -96,28 +96,28 @@ a human — that boundary is the design, not a limitation. The full contract is
 
 | Metric                         | Count |
 | ------------------------------ | ----- |
-| 📄 Total articles (zh-TW SSOT) | 1198  |
-| 🇹🇼 Chinese (zh-TW)             | 1198  |
-| 🇺🇸 English (en)                | 1200  |
-| 🇯🇵 日本語 (ja)                 | 1200  |
-| 🇰🇷 한국어 (ko)                 | 1199  |
-| 🇪🇸 Español (es)                | 1200  |
-| 🇫🇷 Français (fr)               | 1200  |
-| 🇻🇳 Tiếng Việt (vi)             | 1200  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1199  |
-| 🇵🇹 Português (pt)              | 1200  |
-| 🇮🇳 हिन्दी (hi)                 | 1199  |
-| 🇸🇦 العربية (ar)                | 1200  |
-| 🇷🇺 Русский (ru)                | 1200  |
-| 🌐 Deutsch (de)                | 1199  |
+| 📄 Total articles (zh-TW SSOT) | 1199  |
+| 🇹🇼 Chinese (zh-TW)             | 1199  |
+| 🇺🇸 English (en)                | 1201  |
+| 🇯🇵 日本語 (ja)                 | 1201  |
+| 🇰🇷 한국어 (ko)                 | 1201  |
+| 🇪🇸 Español (es)                | 1201  |
+| 🇫🇷 Français (fr)               | 1201  |
+| 🇻🇳 Tiếng Việt (vi)             | 1201  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1201  |
+| 🇵🇹 Português (pt)              | 1201  |
+| 🇮🇳 हिन्दी (hi)                 | 1201  |
+| 🇸🇦 العربية (ar)                | 1201  |
+| 🇷🇺 Русский (ru)                | 1201  |
+| 🌐 Deutsch (de)                | 1201  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 82    |
-| ⭐ GitHub Stars                | 1261  |
+| ⭐ GitHub Stars                | 1262  |
 | 🍴 Forks                       | 193   |
-| 📅 Articles last 7 days        | 92    |
-| 📅 Articles last 30 days       | 204   |
+| 📅 Articles last 7 days        | 138   |
+| 📅 Articles last 30 days       | 261   |
 
 <!-- STATS:END -->
 
@@ -605,13 +605,13 @@ Thanks to these wonderful people ([emoji key](https://allcontributors.org/docs/e
     <td align="center"><a href="https://github.com/weilinlai719"><img src="https://avatars.githubusercontent.com/u/173038591?v=4" width="100px;" alt=""/><br /><sub><b>weilin lai</b></sub></a><br />💻 🐛</td>
     <td align="center"><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?v=4" width="100px;" alt=""/><br /><sub><b>audreyt</b></sub></a><br />💻 🌍</td>
     <td align="center"><a href="https://github.com/CKS40660"><img src="https://avatars.githubusercontent.com/u/118961951?v=4" width="100px;" alt=""/><br /><sub><b>CKS40660</b></sub></a><br />🖋️</td>
+    <td align="center"><a href="https://github.com/trinity3c"><img src="https://avatars.githubusercontent.com/u/72737044?v=4" width="100px;" alt=""/><br /><sub><b>trinity3c</b></sub></a><br />🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/weiso"><img src="https://avatars.githubusercontent.com/u/19347412?v=4" width="100px;" alt=""/><br /><sub><b>weiso</b></sub></a><br />🖋️ 🌍</td>
-    <td align="center"><a href="https://github.com/ting-hong-shieh"><img src="https://avatars.githubusercontent.com/u/32212900?v=4" width="100px;" alt=""/><br /><sub><b>ting-hong-shieh</b></sub></a><br />💻</td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/ting-hong-shieh"><img src="https://avatars.githubusercontent.com/u/32212900?v=4" width="100px;" alt=""/><br /><sub><b>ting-hong-shieh</b></sub></a><br />💻</td>
     <td align="center"><a href="https://github.com/vaiskalivuan"><img src="https://avatars.githubusercontent.com/u/270533697?v=4" width="100px;" alt=""/><br /><sub><b>vaiskalivuan</b></sub></a><br />💻 🌍</td>
     <td align="center"><a href="https://github.com/ceruleanstring"><img src="https://avatars.githubusercontent.com/u/265435204?v=4" width="100px;" alt=""/><br /><sub><b>柒藍</b></sub></a><br />🌍</td>
-    <td align="center"><a href="https://github.com/trinity3c"><img src="https://avatars.githubusercontent.com/u/72737044?v=4" width="100px;" alt=""/><br /><sub><b>trinity3c</b></sub></a><br />🖋️ 🌍</td>
     <td align="center"><a href="https://github.com/Ray0907"><img src="https://avatars.githubusercontent.com/u/29456968?v=4" width="100px;" alt=""/><br /><sub><b>Ray Tien</b></sub></a><br />💻 🖋️</td>
     <td align="center"><a href="https://github.com/r000tmnt"><img src="https://avatars.githubusercontent.com/u/62630285?v=4" width="100px;" alt=""/><br /><sub><b>ParkCorner</b></sub></a><br />💻 🖋️</td>
     <td align="center"><a href="https://github.com/NeilLee93"><img src="https://avatars.githubusercontent.com/u/97795790?v=4" width="100px;" alt=""/><br /><sub><b>NeilLee93</b></sub></a><br />💻</td>
