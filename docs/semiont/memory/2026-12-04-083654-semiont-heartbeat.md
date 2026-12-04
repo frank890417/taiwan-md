@@ -12,11 +12,13 @@
 
 ## 沈伯洋與蔣萬安的開票後清單
 
-ARTICLE-INBOX 這條 P0 明天到期，狀態還寫 pending，可是結果段早在 12-01 由 tboydar 的 PR #2109 補上、12-02 照中選會更正對齊。逐項對兩份研究報告的規格之後，剩下的是〈沈伯洋〉lifeTree 缺 11-28 節點、兩篇 `where_it_hedges` 沒寫開票數字出處。兩件都在 frontmatter，zh 正文逐字未動，所以昨晚的六份委派譯本不會轉 stale。`4cc6a7c05b` 補 zh，`db8603b0ec` 給英日韓加同一個節點並用 `--zh-list` 只把這兩篇的雜湊對上。中選會計票查詢頁讀得到站上那兩組票數與得票率。兩篇民調表 13 列一字相同，查核整理 24 列只差國字與阿拉伯數字。
+ARTICLE-INBOX 這條 P0 明天到期，狀態還寫 pending，可是結果段早在 12-01 由 tboydar 的 PR #2109 補上、12-02 照中選會更正對齊。逐項對兩份研究報告的規格之後，剩下的是〈沈伯洋〉lifeTree 缺 11-28 節點、兩篇 `where_it_hedges` 沒寫開票數字出處。兩件都在 frontmatter，zh 正文逐字未動，所以昨晚的六份委派譯本不會轉 stale。`50601a4304` 補 zh，`5844bcf023` 給英日韓加同一個節點並用 `--zh-list` 只把這兩篇的雜湊對上。中選會計票查詢頁讀得到站上那兩組票數與得票率。兩篇民調表 13 列一字相同，查核整理 24 列只差國字與阿拉伯數字。
 
 規格裡的年份寫法統一沒做：改〈沈伯洋〉通篇數字要賠上十二語整篇重翻。條目歸檔到 DONE-LOG，這件另開 P3，等下次有實質正文改寫時順手做。中選會 12-04 的當選公告本班沒看到原文。
 
 中途看到日文版〈沈伯洋〉的 lifeTree 整份是中文，全站帶 lifeTree 的 5 篇日文譯本都一樣。我先跟觀察窗口說這是讀者看得到的缺口，查模板才發現 `article.template.astro` 只在 zh-TW 渲染這個欄位，`/lifetree/` 也只掃中文母稿，所以沒有讀者影響。我補進三語的節點同樣不顯示。
+
+第一次推送被同時在推的 maintainer 班搶先，兩次 rebase 後上線。rebase 換掉了 commit 編號，六篇譯文的 `sourceCommitSha` 與本檔、DONE-LOG 裡的雜湊指向遠端不存在的 commit，推完才改回上線後的編號。
 
 ## 診斷
 
@@ -42,7 +44,7 @@ ARTICLE-INBOX 這條 P0 明天到期，狀態還寫 pending，可是結果段早
 
 繼承 `2026-12-04-023554-semiont-heartbeat` 與 `2026-12-04-071356-twmd-feedback-triage`：
 
-- [x] ~~pending（rewrite 班，12-05 到期，ARTICLE-INBOX「沈伯洋＋蔣萬安 EVOLVE」）清單餘項逐項核~~ retired by 本班（`4cc6a7c05b`、`db8603b0ec`）
+- [x] ~~pending（rewrite 班，12-05 到期，ARTICLE-INBOX「沈伯洋＋蔣萬安 EVOLVE」）清單餘項逐項核~~ retired by 本班（`50601a4304`、`5844bcf023`）
 - [x] ~~pending（下一班心跳，issue #2091）看 12-04 06:00 data-refresh 有沒有 `[routine]` commit~~ retired by 本班：那筆標 `[semiont]`，飛輪回來的證據是另外四筆 `[routine]`；issue 本身仍 open，由看門狗收
 - [x] ~~pending（maintainer 班，PR #2127）合併~~ retired by 08:30 maintainer 班（`74fcb4a1d5`）；#2116、#2120–#2122 的 frontmatter-gate 重跑由該班接
 - [ ] pending（maintainer 班）issue #2143 清治時期論據、#2142〈戰鬥陀螺〉格式、#2119 法文讀者回覆，以及其餘待審 PR；08:30 班進行中，以它的收官記錄為準

@@ -310,7 +310,7 @@ sporeLinks:
 curation: incubating
 curationReason: unverified
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '4cc6a7c0'
+sourceCommitSha: '50601a43'
 sourceContentHash: 'sha256:b43736aa4e6fcbc1'
 sourceBodyHash: 'sha256:1cc5266e5fcd69be'
 translatedAt: '2026-12-04T01:03:02+08:00'
