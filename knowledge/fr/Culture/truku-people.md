@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-12T04:16:56+08:00'
+translatedAt: '2026-11-28T23:05:33.613400+00:00'
 ---
 
-> **En 30 secondes :** En 2004, le peuple Truku est devenu le douzième peuple autochtone reconnu officiellement à Taïwan. Mais ce nom n'est pas né cette année-là. Après la bataille de Taroko de 1914, les villages de haute montagne furent contraints de descendre au pied des montagnes, et la mémoire ethnique fut progressivement reconnectée grâce aux récits oraux des aînés, aux expéditions des membres du groupe et au mouvement de reconnaissance ethnique. De 65 à 75 ans, Huang Chang-hsing a accompagné les membres du groupe pour identifier plus de 300 sites d'anciens villages : la reconnaissance du nom ethnique permet de récupérer l'appellation, mais c'est le retour aux montagnes qui transforme cette appellation en mode de vie.
+> **Résumé en 30 secondes :** En 2004, les Truku sont devenus le 12e groupe autochtone officiellement reconnu par Taïwan. Cependant, ce nom n'est pas apparu cette année-là. Après la bataille de Taroko en 1914, les tribus des hautes montagnes ont été contraintes de migrer vers le pied des montagnes ; la mémoire du groupe a dû être patiemment reconstruite grâce aux récits des anciens, aux explorations des membres du clan et au mouvement de reconnaissance ethnique. Entre l'âge de 65 et 75 ans, Huang Chang-hsing et les membres de son peuple ont localisé plus de 300 anciens sites tribaux : si la reconnaissance a permis de récupérer une appellation, le retour dans les montagnes est ce qui permet de transformer ce nom en un véritable mode de vie.
 
-![Rencontre en 1910 entre les représentants des différents clans Truku et les représentants du gouvernement japonais](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_Rencontre en 1910 entre les représentants des différents clans Truku et les représentants du gouvernement japonais. Auteur inconnu. Wikimedia Commons, domaine public._
+![Les représentants des différentes communautés Truku rencontrant les représentants du gouvernement japonais en 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Les représentants des différentes communautés Truku rencontrant les représentants du gouvernement japonais en 1910. Auteur inconnu. Wikimedia Commons, domaine public._
 
 ## Huang Chang-hsing déploie la carte sur les chemins de montagne
 
@@ -169,20 +173,20 @@ L'approbation administrative de 2004 est une date claire, mais ce n'est pas la f
 
 ## Références
 
-[^1]: [Central News Agency : L'aîné Truku Huang Chang-hsing traverse les montagnes et les forêts pendant des décennies, enregistrant les vestiges de migration du groupe](https://www.cna.com.tw/news/acul/202408310089.aspx) — Article culturel de la Central News Agency (2024), interviewant l'aîné Truku Huang Chang-hsing, enregistrant son exploration des territoires traditionnels, ses recherches sur la migration, la formation des jeunes et plus de 300 sites d'anciens villages.
+[^1]: [CNA : L'aîné Truku Huang Chang-hsing parcourt les montagnes depuis des décennies pour documenter les vestiges de la migration de son peuple](https://www.cna.com.tw/news/acul/202408310089.aspx) — Reportage culturel de la CNA en 2024, interviewant l'aîné du peuple Truku, Huang Chang-hsing, documentant ses explorations de territoires traditionnels, ses recherches sur les migrations, la formation des jeunes et plus de 300 anciens sites tribaux.
 
-[^2]: [Portail des connaissances culturelles des peuples autochtones de Taïwan : Histoire de la migration — Peuple Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Article historique ethnique maintenu par la Commission des affaires des peuples autochtones du gouvernement municipal de Taipei,整理ant Deluowan, la migration vers l'est à Hualien, la distribution des villages et les migrations après l'événement de 1914.
+[^2]: [Réseau de connaissances culturelles des peuples autochtones de Taïwan : Migrations historiques — Le peuple Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Article sur l'histoire ethnique maintenu par la Commission des affaires autochtones du gouvernement de la ville de Taipei, synthétisant Deluban, la migration vers l'est de Hualien, la répartition des tribus et les déplacements après les événements de 1914.
 
-[^3]: [Council of Indigenous Peoples : Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Page de présentation ethnique en anglais de la Commission des peuples autochtones, indiquant la reconnaissance officielle de 2004, les statistiques démographiques de 2020, ainsi que les informations culturelles sur le tissage, le tatouage facial, les ancêtres et le _gaya_.
+[^3]: [Council of Indigenous Peoples : Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Page de présentation ethnique en anglais du Conseil des peuples autochtones, indiquant la reconnaissance officielle en 2004, les statistiques démographiques de 2020, ainsi que des informations culturelles sur le tissage, les tatouages faciaux, les ancêtres et le gaya.
 
-[^4]: [Bibliothèque nationale de la mémoire culturelle : Mouvement de reconnaissance ethnique Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Données audiovisuelles d'entretiens archivées par le projet _Île de l'histoire de Taïwan_ du Ministère de la Culture,收录ant les explications de Teyra Yudaw sur le mouvement de reconnaissance ethnique, la conscience interne des douze années précédentes et le travail d'histoire orale.
+[^4]: [Banque nationale de la mémoire culturelle : Le mouvement pour la reconnaissance du nom Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Données d'interviews audio et vidéo archivées sur Taiwan Story Island par le Ministère de la Culture, incluant les explications de Teyra Yudaw sur le mouvement pour la reconnaissance du nom, l'éveil de la conscience tribale au cours des 12 premières années et les travaux d'histoire orale.
 
-[^5]: [Library of Chinese Academic Periodicals Online : Imagination ethnique et/ou revitalisation ethnique — Signification et dilemmes du mouvement de séparation/reconnaissance du peuple Taïku (Truku)](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Résumé d'article académique de Zhao Zhongqi (2004), discutant de l'histoire de classification du peuple Truku sous les Atayal, du mouvement de reconnaissance ethnique et des controverses sur les noms après la reconnaissance.
+[^5]: [Airiti Library : Imagination ethnique et/ou renaissance ethnique — Signification et dilemmes du mouvement de séparation/reconnaissance du nom Truku](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Résumé de l'article académique de Chao Chung-chi (2004), discutant de l'histoire de la classification des Truku au sein des Atayal, du mouvement pour la reconnaissance du nom et des controverses liées à l'appellation après sa reconnaissance.
 
-[^6]: [Documents des peuples autochtones : Regarder les valeurs traditionnelles face à la domination coloniale à travers la bataille anti-japonaise du peuple Truku](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Article de la revue électronique des documents de la Commission des peuples autochtones, analysant le temps de la bataille de 1914, l'ampleur militaire et le conflit entre la valeur de vie du peuple Truku et l'autorité de统治 japonaise.
+[^6]: [Documents sur les peuples autochtones : Les valeurs traditionnelles face à la domination coloniale à travers les batailles Truku contre le Japon](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Article de revue électronique du Conseil des peuples autochtones, analysant la chronologie, l'ampleur militaire et le conflit entre les valeurs de vie des Truku et le droit de gouvernance japonais lors des batailles de 1914.
 
-[^7]: [Encyclopédie des peuples autochtones de Taïwan : Bataille de Taroko](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entrée de base de données de l'histoire et de la culture des peuples autochtones,整理ant les armées des routes est et ouest de 1914, les lignes de gardes-frontières, le nombre de villages et les confiscations d'armes après la guerre.
+[^7]: [Encyclopédie des peuples autochtones de Taïwan : La bataille de Truku](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entrée de la base de données de recherche historique et culturelle des peuples autochtones, synthétisant les sources historiques telles que les deux routes militaires (est et ouest) de 1914, la ligne de défense (Aiyong Line), le nombre de tribus et la confiscation des armes après la guerre.
 
-[^8]: [Portail thématique des parcs nationaux de Taïwan : Culture de la chasse et art du coutellerie du peuple Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Article thématique sur les parcs nationaux, présentant les saisons de chasse, les normes des zones de chasse, la coopération collective, les utilisations des couteaux et les propos du maître coutelier Xu Youxiang.
+[^8]: [Portail thématique des parcs nationaux de Taïwan : Culture de la chasse et art de la forge chez les Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Article thématique sur les parcs nationaux, présentant les saisons de chasse, les réglementations des zones de chasse, la coopération communautaire, l'utilisation des outils et les propos directs du forgeron Hsu Yu-hsiang.
 
-[^9]: [Commission des peuples autochtones : Peuple Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Article de présentation ethnique en chinois,整理ant les zones d'habitation principales, le _gaya_, le tissage _tminun_, le tatouage facial, l'agriculture, l'habitation, le xylophone et la harpe buccale.
+[^9]: [Conseil des peuples autochtones : Le peuple Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Article de présentation ethnique en chinois, synthétisant les données culturelles sur les principaux lieux de résidence, le gaya, le tminun (tissage), les tatouages faciaux, l'agriculture, l'architecture domestique, le xylophone et l'harmonica buccal.

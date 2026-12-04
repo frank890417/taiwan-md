@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-11T05:22:32+08:00'
+translatedAt: '2026-11-28T21:12:37.455315+00:00'
 ---
 
 > **Resumen en 30 segundos:** Al hablar de piña hoy, a mucha gente se le ocurre primero el pastel de piña o la variedad Golden Diamond. Sin embargo, durante gran parte del período de posguerra, lo que realmente generó divisas para Taiwán fueron las latas de piña en almíbar. En 1902, en Fengshan, Kaohsiung, surgió la primera fábrica de conservas de piña; en 1969, las exportaciones totales del país alcanzaron 4,43 millones de cajas. Posteriormente, esta industria cedió el paso a las bajas salarios del sudeste asiático y al propio mercado de fruta fresca de Taiwán. Lo que queda no es simplemente nostalgia, sino una ruta que va desde los campos agrícolas, las trabajadoras y las líneas de producción hasta el mercado mundial. [^1] [^2] [^6]

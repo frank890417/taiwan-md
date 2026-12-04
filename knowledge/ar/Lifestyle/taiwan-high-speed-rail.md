@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
@@ -28,10 +32,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-23T04:15:46+08:00'
+translatedAt: '2026-11-28T20:54:24.500940+00:00'
 ---
 
 > **ملخص في 30 ثانية:** في يناير 2007، بدأ قطار تايوان عالي السرعة بخدمة تجارية بين بانتشين وتشاو-تشين؛ وفي مارس من العام نفسه، بدأت الخطوط الكاملة بين تايبيه وتايتشونغ رسميًا، محوّلاً ممر الغرب البالغ طوله 345 كيلومترًا إلى مسار يمكنك الذهاب والعودة فيه خلال اليوم الواحد. من الجانب الآخر، هناك BOT وتوقعات النقل الخاطئة وضغوط مالية: قصر القطار بين المدن، لكنه لم يزل يترك مسافة بين المحطات والمدن، والتي لا تزال تعتمد على الربط والأراضي والاتصالات بالوسط الحضري.[^1] [^2] [^3]

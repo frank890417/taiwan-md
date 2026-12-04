@@ -1,8 +1,8 @@
 ---
 title: 'Éolien offshore taïwanais : De l’épreuve des tempêtes dans le détroit de Taïwan à la bataille pour la survie de la chaîne d’approvisionnement verte mondiale'
 description: 'À la fin de l’année 2025, la puissance installée cumulée de l’éolien offshore taïwanais a franchi le seuil des 4,4 GW. Face aux défis géologiques, aux ajustements de la politique de contenu local, aux controverses sur la sélection des développeurs par blocs et à la soif d’électricité verte des géants technologiques mondiaux, comment cette expérience d’énergie verte en mer redessine-t-elle les artères énergétiques de l’île ?'
+date: 2026-08-12
 category: 'Economy'
-subcategory: '能源與永續'
 tags:
   [
     'Éolien offshore',
@@ -12,18 +12,18 @@ tags:
     'Développement durable',
     'Sécurité énergétique',
   ]
-date: 2026-08-12
+subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-08-12
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/台灣離岸風電.md'
-sourceCommitSha: '566429f3b'
-sourceContentHash: 'sha256:b1ed4dc9af013a20'
-sourceBodyHash: 'sha256:6479c4ef0aacb1a4'
-translatedAt: '2026-09-12T05:49:31+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:d13b77f8abb90785'
+sourceBodyHash: 'sha256:3a28520e9ce68d26'
+translatedAt: '2026-12-02T12:14:21.581715+00:00'
 ---
 
 En octobre 1999, lorsque la première éolienne terrestre a commencé à tourner dans le canton de Huxi, à Penghu, l’imaginaire de l’énergie verte à Taïwan se limitait à de petits essais épars. Plus de vingt ans plus tard, les vents de mousson du nord-est hivernaux dans le détroit de Taïwan ne sont plus seulement une source de crainte pour les pêcheurs, mais sont devenus le terrain d’essai naturel le plus dense au monde pour le développement de l’éolien offshore et le plus exigeant sur le plan technique. À la fin de l’année 2025, la puissance installée cumulée de l’éolien offshore à Taïwan a officiellement franchi le seuil des 4,4 GW, avec des investissements verts dépassant les 3 milliards de dollars américains [^2]. Cette île a planté à une vitesse fulgurante plus de cinq cents éoliennes géantes en mer [^8], tout en faisant face simultanément à des vagues multiples : limites géologiques, restructuration de la chaîne d’approvisionnement locale, conflits de droits de pêche et géopolitique.
@@ -31,23 +31,30 @@ En octobre 1999, lorsque la première éolienne terrestre a commencé à tourner
 > 📝 **Note du curateur :**
 > Beaucoup pensent que l’éolien offshore consiste simplement à déplacer les éoliennes terrestres sous l’eau. Mais dans le détroit de Taïwan, il s’agit d’une performance d’équilibriste sur le plan de l’ingénierie — ici, la menace des typhons est la plus sévère au monde, la géologie des fonds marins est complexe, et la demande massive d’électricité verte des géants de la technologie mondiale est presque insatiable.
 
-## L’épreuve des vents violents et des eaux profondes : L’ingénierie maritime la plus ardue au monde
+## L'épreuve des vents violents et des eaux profondes : l'ingénierie offshore la plus périlleuse au monde
 
-Pour implanter une éolienne offshore de plus de cent mètres de hauteur dans le détroit de Taïwan, les ingénieurs font face aux exigences les plus sévères de la nature. Bien que la profondeur moyenne de l’eau dans le détroit de Taïwan ne soit pas extrême, les fonds marins sableux et meubles, les zones sismiques fréquentes et les typhons puissants qui arrivent chaque été et automne rendent impossible la copie directe de l’expérience éprouvée des parcs éoliens en Europe et aux États-Unis.
+Pour ériger dans le détroit de Taïwan des éoliennes offshore pouvant atteindre des centaines de mètres de haut, les ingénieurs doivent faire face aux caprices les plus sévères de la nature. Bien que la profondeur moyenne du détroit de Taïwan ne soit pas extrême, son lit marin sablonneux et meuble, sa proximité avec des zones sismiques fréquentes et les puissants typhons qui frappent chaque année lors de la transition entre l'été et l'automne font qu'il est impossible de reproduire directement l'expérience acquise par l'Europe et les États-Unis dans leurs parcs éoliens matures.
 
-« Les défis techniques auxquels nous sommes confrontés dans les zones profondes et sur des géologies complexes dépassent de loin l’expérience des premières phases en mer du Nord en Europe », se souvient un chef de projet senior impliqué dans l’ingénierie de l’éolien offshore. « Chaque battage de fondations sous-marines doit être calculé avec précision pendant les fenêtres de mer clémentes ; la moindre erreur peut plonger tout le navire de construction et ses équipements dans une situation d’immobilité totale. »
+« Les défis techniques auxquels nous sommes confrontés en eaux profondes et face à une géologie complexe dépassent largement l'expérience des premières années dans la mer du Nord en Europe », se souvient un chef de projet chevronné ayant participé à des travaux d'éolien offshore. « Chaque battage de pieu pour les fondations sous-marines doit être calculé avec précision durant les courtes fenêtres de conditions météorologiques favorables ; le moindre faux pas et l'ensemble du navire de construction et de ses équipements se retrouve dans une situation d'immobilisation totale. »
 
-Pour surmonter ces défis, les projets d’éolien offshore à Taïwan avancent progressivement vers des eaux plus profondes, ce qui nécessite non seulement un soutien politique national plus massif, mais redéfinit également les limites technologiques de l’ingénierie maritime taïwanaise [^6]. Des premiers parcs éoliens de démonstration aux déploiements à grande échelle de la phase de développement par blocs, le détroit de Taïwan est devenu, en quelques années seulement, le terrain de test de pression pour les technologies de l’ingénierie maritime mondiale.
+Pour surmonter ces défis, les projets d'éolien offshore à Taïwan progressent progressivement vers des eaux plus profondes. Cela nécessite non seulement un soutien politique national accru, mais modifie également radicalement les frontières technologiques de l'ingénierie maritime taïwanaise [^6]. De la phase d'exploration avec les premiers parcs pilotes au déploiement à grande échelle lors de la phase de développement par blocs, le détroit de Taïwan est devenu, en seulement quelques années, un véritable banc d'essai mondial pour les technologies d'ingénierie marine.
 
-### Vers le prochain champ de bataille des eaux profondes : La frontière technologique des éoliennes flottantes
+```tw-map
+36 sites potentiels d'éolien offshore s'étendant des eaux au large de New Taipei jusqu'à Pingtung, dont 21 au large de Changhua.
+Eaux de l'ouest : zones potentielles d'éolien offshore et éoliennes terrestres | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Zoom sur les eaux au large de Changhua | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Source : Couche des sites potentiels d'éolien offshore de Mini Taiwan Pulse (Migu) (consultée le 02-12-2026, 36 sites au total) ; emplacements des éoliennes terrestres © contributeurs OpenStreetMap
+```
 
-Lorsque le développement des fondations sous-marines fixes approche progressivement des limites physiques de la profondeur et de la géologie, l’éolien offshore taïwanais est contraint d’entrer dans un nouveau domaine inconnu : l’éolien offshore flottant (Floating Offshore Wind). Contrairement aux éoliennes traditionnelles fixées au fond marin, les éoliennes flottantes sont ancrées à la surface de la mer grâce à de gigantesques plateformes flottantes et à des câbles d’ancrage en eaux profondes, permettant de capter un vent plus puissant et plus stable au large, par des profondeurs supérieures à 50 mètres. Cependant, cela pose de nouveaux défis à l’ingénierie maritime taïwanaise, à la conception des systèmes d’ancrage et aux infrastructures portuaires futures, mettant à l’épreuve la capacité du gouvernement et des développeurs à trouver un équilibre entre les coûts et les technologies avancées [^6].
+### Le prochain champ de bataille en haute mer : la frontière technologique de l'éolien flottant
 
-### Éolien offshore et sécurité énergétique de Taïwan
+Alors que le développement des fondations sous-marines fixes approche des limites physiques imposées par la profondeur et la géologie, l'éolien offshore à Taïwan est contraint d'entrer dans un nouveau territoire inconnu : l'éolien offshore flottant (_Floating Offshore Wind_). Contrairement aux éoliennes traditionnelles fixées au fond marin, les éoliennes flottantes sont maintenues à la surface par d'immenses plateformes flottantes et des câbles d'ancrage profonds, ce qui permet de capter l'énergie éolienne plus puissante et plus stable des hautes mers là où la profondeur dépasse 50 mètres. Cependant, cela pose de nouveaux défis pour l'ingénierie maritime taïwanaise, la conception des systèmes d'amarrage et les futures infrastructures portuaires, mettant à l'épreuve la capacité du gouvernement et des développeurs à trouver un équilibre entre coût et technologies d'avant-garde [^6].
 
-Dans une ère de tensions géopolitiques élevées, l’éolien offshore n’est pas seulement un outil de réduction des émissions de carbone, mais aussi un élément de la sécurité nationale. Taïwan dépend à plus de 97 % des importations pour son énergie ; la ligne de vie des combustibles fossiles est极易ment susceptible d’être bloquée ou perturbée dans des situations extrêmes. Les centaines de gigantesques éoliennes dispersées au large de la côte ouest sont moins des installations de production d’électricité que des réseaux de production d’électricité en mer distribués.
+### L'éolien offshore et la sécurité énergétique de Taïwan
 
-Cependant, cette structure distribuée pose de nouveaux problèmes de sécurité et de défense. Comment protéger ces infrastructures clés situées en mer en temps de guerre et assurer la résilience du réseau de transmission sont devenus des réflexions stratégiques incontournables pour les unités de sécurité nationale et l’Administration de l’énergie lors de la promotion de l’objectif de 13 GW pour 2030 [^7].
+À une époque de fortes tensions géopolitiques mondiales, l'éolien offshore n'est pas seulement un outil de décarbonation, c'est aussi un élément de la sécurité nationale. Taïwan dépend des importations pour plus de 97 % de son énergie, et les lignes de vie des combustibles fossiles sont extrêmement vulnérables aux blocus ou aux perturbations en cas de situation extrême. Les centaines d'éoliennes géantes dispersées au large de la côte ouest sont moins des installations de production électrique que constituent un réseau de production électrique maritime décentralisé.
+
+Toutefois, cette structure décentralisée soulève également de nouvelles questions de sécurité et de défense. La manière de protéger ces infrastructures critiques situées en mer en temps de guerre, tout en garantissant la résilience du réseau de transport d'électricité, est devenue une réflexion stratégique incontournable pour les unités de sécurité nationale et l'Administration de l'Énergie dans le cadre de la poursuite de l'objectif de 13 GW à l'horizon 2030 [^7].
 
 ## Le tournant de la politique de contenu local : De la protection du local à l’entrée sur la scène internationale
 

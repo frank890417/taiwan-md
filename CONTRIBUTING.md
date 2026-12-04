@@ -350,7 +350,7 @@ bun dev  # 或 npm run dev → http://localhost:4321
 >
 > - **`npm install`** 完成後由 `postinstall` hook 跑 sync
 > - **`npm run dev`** 啟動前跑一次 sync
-> - **`npm run build`** 在 prebuild 階段跑 sync，CF Pages CI 也會執行
+> - **`npm run build`** 在 prebuild 階段跑 sync，部署用的 GitHub Actions 也會執行
 >
 > **開發伺服器不會持續同步 `knowledge/`。** 修改文章後，請在另一個終端機的專案根目錄執行 `npm run sync`，把變更複製到 `src/content/{lang}/`；也可以停止後重新執行 `npm run dev`。切換分支或 `git pull` 後同樣需要同步。不要直接修改產生出的文章檔案，下次同步會覆蓋它們。
 

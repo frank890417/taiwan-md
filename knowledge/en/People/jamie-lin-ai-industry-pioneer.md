@@ -29,8 +29,10 @@ rationale:
   whats_excluded: '未展開完整論文清單、Google 台灣歷年產品線細節、以及每一場演講的逐一時間線，保留給後續研究。'
   where_it_hedges: '退休時年齡、Google 台灣員工從「逾兩千」到「約三千」的成長口徑、「全國博碩士論文檢索系統」的先驅定位，皆採軟化語氣或標明來源。'
   whos_pushing_back: '認為 AI 時代人才焦慮被過度渲染、或不認同「新出海」論述的讀者，可能覺得他的警告太滿。'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/簡立峰.md'
-sourceCommitSha: '717a640b3'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:8fe13ae8a4b4ef0b'
 sourceBodyHash: 'sha256:ea3e7d04bd378c51'
 translatedAt: '2026-07-29T02:35:11+08:00'
@@ -86,7 +88,7 @@ He did more than just manage. He brought Google's culture—"speak with data, an
 
 Many assume that Lee-Feng Chien's retirement meant an exit from the stage. Instead, he became busier.
 
-Only days after leaving Google, in February 2020, he joined the boards of two Taiwanese AI startups: Appier and iKala.[^appier] Both companies are highly representative. Appier operates a marketing AI platform and later listed on the Tokyo Stock Exchange; iKala provides marketing technology and cloud AI solutions. Later, he also served as a director for the Junyi Learning Foundation and was appointed by the Ministry of Transportation as a corporate director for Chunghwa Telecom[^cht], while serving long-term as a mentor for the AAMA Taipei Cradle program, guiding wave after wave of Taiwanese startup teams.[^retint][^appier] At the time of his retirement, he mentioned wanting to spend more time with his elderly parents living in Yilan.[^retire]
+Only days after leaving Google, in February 2020, he joined the boards of two Taiwanese AI startups: Appier and iKala.[^appier] Both companies are highly representative. Appier operates a marketing AI platform and later listed on the Tokyo Stock Exchange; iKala provides marketing technology and cloud AI solutions. Later, he also served as a director for the Junyi Learning Foundation and was appointed by the Ministry of Transportation as a corporate director for Chunghwa Telecom[^cht], while serving long-term as a mentor for the AAMA Taipei Cradle program, guiding wave after wave of Taiwanese startup teams.[^retire][^appier] At the time of his retirement, he mentioned wanting to spend more time with his elderly parents living in Yilan.[^retire]
 
 Among these roles, being a director for the Junyi Learning Foundation might seem the least "tech-oriented," yet it most clearly reveals where his concerns lie. Junyi is a free online learning platform serving primary and secondary students in Taiwan, especially those in remote areas. For someone who spent fourteen years in a global tech company, dedicating retirement time to K-12 education stems from the same judgment: Taiwan's future competitiveness ultimately depends on how well we educate the next generation. He has mentioned in various venues that education and talent are essentially the same problem viewed at different points in time—the primary and secondary students sitting in remote classrooms today, who may or may not have fair access to good materials, are exactly the talent pool Taiwan will "find or fail to find" ten years from now. Investing resources early at the very front is the most practical long-term investment he can conceive. This thread is essentially two sides of the same coin as his later anxiety regarding talent.
 

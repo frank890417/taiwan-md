@@ -16,3 +16,8 @@ reports/evaluation/grader-pilot-2026-10/
 # 全站普查快照（2026-11-04 article-census.py）：articles 刻意一篇一行，週跑 diff 只動
 # 有變的那幾篇；prettier 會把它展開成八萬多行、2.4 MB，等於每週整檔重寫。
 reports/article-census/
+
+# Taiwan.md 介紹簡報（deck/，open-slide）：public/deck/ 是 `cd deck && npm run build` 的建置產物（壓縮過的 JS），
+# 格式化會把它展開；deck/slides/ 的 index.tsx 是從 Design 原稿轉出來的單檔（一萬多行），保持原樣方便比對。
+public/deck/
+deck/slides/

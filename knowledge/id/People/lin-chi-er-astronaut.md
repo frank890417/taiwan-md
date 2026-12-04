@@ -1,15 +1,15 @@
 ---
-title: 'Kjell N. Lindgren: Dari Kelahiran di Taipei ke Orbit Rendah Bumi, Dokter Keturunan Taiwan yang Bermain Bagpipe di Luar Angkasa'
-description: 'Kjell N. Lindgren, yang lahir di Taipei pada 1973, adalah astronot NASA pertama yang lahir di Taiwan. Setelah lulus dari Akademi Angkatan Udara dan memasuki pelatihan penerbangan, diagnosis salah asma membuatnya harus meninggalkan jalur menjadi pilot. Sebelas tahun kemudian, pemeriksaan ulang membantah diagnosis tersebut, dan ia terpilih dari 3.565 orang sebagai salah satu dari 9 astronot angkatan ke-20 NASA, dengan total 312 hari di orbit. Pada April 2026, ia kembali ke Taiwan dalam misi "Freedom 250", dan di Istana Presiden ia berkata: "Karier saya sebagai astronot NASA bermula di Taiwan."'
+title: 'Lin Chien-er: Dari Lahir di Taipei hingga Orbit Rendah Bumi, Dokter Keturunan Taiwan yang Meniup Seruling di Luar Angkasa'
+description: 'Astronot NASA pertama yang lahir di Taiwan, Lin Chien-er, lahir di Taipei pada tahun 1973; ayahnya adalah perwira Angkatan Udara AS yang bertugas di Pangkalan Udara Qingquan, Taichung. Setelah lulus dari akademi angkatan udara dan menjalani pelatihan penerbangan, kesalahan diagnosis asma memaksanya mengakhiri karier sebagai pilot. Sebelas tahun kemudian, tes ulang membatalkan diagnosis tersebut, dan pada tahun 2009, ia terpilih sebagai salah satu dari 9 astronot angkatan ke-20 dari 3.565 kandidat. Ia telah menghabiskan total 312 hari di orbit dan bahkan meniup seruling di dalam kapsul untuk mengenang pelatihnya. Saat kembali ke Taiwan pada April 2026, ia berkata di Istana Kepresidenan: "Karier astronot NASA saya dimulai dari Taiwan."'
 date: 2026-04-24
 category: 'People'
 tags:
   [
-    'Eksplorasi Luar Angkasa',
+    'Penjelajahan Luar Angkasa',
     'NASA',
     'Tokoh Keturunan Taiwan',
-    'Kedokteran',
-    'Sejarah Migrasi',
+    'Medis',
+    'Sejarah Imigrasi',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
@@ -23,15 +23,21 @@ imageLicense: 'Public domain (NASA)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
 readingTime: 14
 sporeLinks:
-  [
-    "{'id': 49, 'platform': 'threads', 'date': '2026-04-28', 'url': 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'}",
-    "{'id': 50, 'platform': 'x', 'date': '2026-04-28', 'url': 'https://x.com/taiwandotmd/status/2049079839244828881'}",
-  ]
+  - id: 49
+    platform: 'threads'
+    date: '2026-04-28'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXrDdODk37l'
+  - id: 50
+    platform: 'x'
+    date: '2026-04-28'
+    url: 'https://x.com/taiwandotmd/status/2049079839244828881'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: '21298a7ae'
-sourceContentHash: 'sha256:a30f0de5d79e98de'
+sourceCommitSha: '19ed30a279'
+sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-08-02T16:10:57.472075+00:00'
+translatedAt: '2026-12-02T20:35:21.974388+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Kjell N. Lindgren lahir 1973 di Taipei, ayahnya perwira Angkatan Udara AS yang ditugaskan di Ching Chuan Kang Taichung, ibunya Zhang Chu-yun berasal dari Wuhan dan ikut pemerintah pindah ke Taiwan saat kecil. Ia meninggalkan Taiwan berusia 2,5 tahun, masa kanak-kanaknya dihabiskan di Inggris dan Virginia. Setelah lulus Akademi Angkatan Udara AS dan memasuki pelatihan penerbangan, diagnosis asma yang keliru memaksa ia menyerah jadi pilot, lalu beralih ke kedokteran. 11 tahun kemudian ia lolos pemeriksaan medis NASA, dan 2009 terpilih jadi astronot Kelas ke-20 dari 3.565 pelamar. Di stasiun luar angkasa ia menanam selada merah Romaine, memainkan suling plastik di dalam kabin mengenang teman, menjabat komandan SpaceX Crew-4 "Freedom", total menginap 312 hari 5 jam 11 menit. April 2026, ia berkunjung ke Taiwan dengan misi "Freedom 250", di Istana Presiden berkata: "Karier astronot NASA-ku, bermula di Taiwan."

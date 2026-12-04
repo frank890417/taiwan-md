@@ -2,25 +2,29 @@
 title: 'Termas e Energia Geotérmica de Taiwan'
 description: 'Da usina geotérmica que falhou há 30 anos à única hokutolita do mundo: como uma ilha transformou o fogo subterrâneo em cura e energia verde'
 date: 2026-03-23
-author: 'Taiwan.md'
 category: 'Nature'
-subcategory: '地質與地熱'
 tags:
-  - 'Termas'
-  - 'Geração de energia geotérmica'
-  - 'Hokutolita'
-  - 'Termas Asahi de Green Island'
-  - 'Usina Geotérmica de Chingshui'
-  - 'Ciências geológicas'
-  - 'Cultura de termas'
+  [
+    'Termas',
+    'Geração de energia geotérmica',
+    'Hokutolita',
+    'Termas Asahi de Green Island',
+    'Usina Geotérmica de Chingshui',
+    'Ciências geológicas',
+    'Cultura de termas',
+  ]
+subcategory: '地質與地熱'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:c950b0e6980af7aa'
-sourceBodyHash: 'sha256:76aaf6bdf8e233fe'
-translatedAt: '2026-07-25T09:23:09+08:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:5616eb944eda27e1'
+sourceBodyHash: 'sha256:9f12a58ad47b2325'
+translatedAt: '2026-12-02T12:59:31.900491+00:00'
 ---
 
 # Termas e Energia Geotérmica de Taiwan
@@ -119,28 +123,34 @@ Após a decolagem econômica de Taiwan nos anos 1990, a indústria termal entrou
 
 Esse modelo permite que a indústria termal de Taiwan opere o ano todo, sem ser afetada pelo clima subtropical.
 
-## Presente e Futuro da Energia Geotérmica
+## O Presente e o Futuro da Energia Geotérmica
 
 **O potencial geotérmico de Taiwan equivale a 30 usinas nucleares.**
 
-Segundo levantamento do Ministério da Economia, o reservatório geotérmico de Taiwan é de cerca de 30 GW, mas atualmente menos de 1% está desenvolvido. Além da Usina Geotérmica de Chingshui, várias regiões estão em avaliação:
+De acordo com pesquisas do Ministério da Economia, as reservas geotérmicas de Taiwan são de aproximadamente 30 GW, mas atualmente menos de 1% foi desenvolvido. Além da Usina Geotérmica de Qingshui, várias outras regiões estão avaliando o desenvolvimento:
 
-### Projetos em Desenvolvimento
+### Projetos Geotérmicos em Desenvolvimento
 
-- **Jentse, Ilan**: CPC Corporation concluiu exploração dos poços 3 e 4, avaliando potencial de geração
-- **Juishui, Hualien**: levantamento de recursos geotérmicos na área de Fuyuan
-- **Chinlun, Taitung**: desenvolvimento composto combinando turismo termal
+- **Renze, Yilan**: A CPC Corporation já concluiu a exploração dos poços nº 3 e nº 4, avaliando o potencial de geração de eletricidade.
+- **Ruisui, Hualien**: Pesquisas de recursos geotérmicos estão sendo realizadas na região de Fuyuan.
+- **Jinlun, Taitung**: Desenvolvimento híbrido que combina turismo de águas termais.
 
-### Desafios Tecnológicos e Avanços
+```tw-map
+Dos 36 poços de exploração geotérmica, 20 estão em Yilan; os demais distribuem-se por Taitung, Datunshan, Lushan (Nantou) e Ruisui (Hualien).
+Poços de exploração geotérmica em Taiwan | geothermalWells | 121.3,23.85,6.8
+Fonte: Camada de poços geotérmicos do Mini Taiwan Pulse (Migu), organizada a partir de relatórios geológicos de exploração de anos anteriores (acessado em 02-12-2026; total de 36 poços).
+```
 
-**O maior obstáculo continua sendo o custo de perfuração.** Cada poço geotérmico tem 1.500–3.000 metros de profundidade, custo de cerca de 60 milhões de NTD, e existe risco de "poço seco" — perfura-se mas não se encontra água quente suficiente.
+### Desafios Técnicos e Avanços
 
-**O apoio político está se fortalecendo:** Ministério da Economia oferece tarifa escalonada (primeiros 10 anos a 6,17 NTD/kWh), subsídios de perfuração, simplificação do processo de avaliação de impacto ambiental para usinas abaixo de 10 MW. Em 2026 será concluída a compilação de normas de desenvolvimento geotérmico, tornando a regulamentação mais clara.
+**O maior obstáculo ainda é o custo da perfuração.** Cada poço geotérmico tem uma profundidade de 1.500 a 3.000 metros, com um custo de aproximadamente NT$ 6 milhões, além do risco de "poços secos" — onde a perfuração pode não encontrar água quente suficiente.
 
-**A tecnologia de Sistemas Geotérmicos Melhorados (EGS)** é a chave para o avanço futuro: injeção artificial de água em rochas quentes secas, criando sistemas geotérmicos artificiais. Essa tecnologia pode expandir drasticamente o alcance aplicável da geração geotérmica.
+**O apoio governamental está sendo reforçado:** O Ministério da Economia oferece tarifas de eletricidade escalonadas (NT$ 6,17 por kWh nos primeiros 10 anos), subsídios para perfuração e a simplificação dos processos de avaliação de impacto ambiental para usinas geotérmicas com menos de 10 MW. Em 2026, será concluída a organização das normas de desenvolvimento geotérmico para tornar as regulamentações mais claras.
+
+A tecnologia de **Sistemas Geotérmicos Estimulados (EGS)** é a chave para o avanço futuro: consiste na injeção artificial de água em camadas de rocha seca e quente para criar um sistema geotérmico artificial. Essa tecnologia pode expandir significativamente a aplicabilidade da geração de energia geotérmica.
 
 > **💡 Você sabia?**
-> A geotérmica é a única energia renovável que pode gerar eletricidade 24 horas de forma estável, sem ser afetada pelo clima. A vida útil de uma usina geotérmica chega a 30–50 anos, muito superior aos 20–25 anos de painéis solares.
+> A energia geotérmica é a única fonte de energia renovável que pode gerar eletricidade de forma estável 24 horas por dia, sem ser afetada pelo clima. A vida útil de uma usina geotérmica pode chegar a 30-50 anos, superando em muito os 20-25 anos dos painéis solares.
 
 ## Gestão Sustentável das Termas
 

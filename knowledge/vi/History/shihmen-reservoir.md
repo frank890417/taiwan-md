@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-18T00:53:05+08:00'
+translatedAt: '2026-11-28T23:55:25.604206+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Tháng 4 năm 1954, Ủy ban Thiết kế Hồ Thạch Môn được thành lập; tình trạng thiếu nước của vùng đồng bằng Đài Loan, khó khăn tài chính của chính phủ hậu chiến và kỹ thuật viện trợ Mỹ cùng nhau đi vào bản thiết kế công trình. Ngày 14 tháng 6 năm 1964, hồ chứa hoàn thành, trở thành hồ đa chức năng đầu tiên của Đài Loan. Nó cung cấp nước tưới tiêu và sinh hoạt công cộng, đồng thời gánh vác những tranh cãi của các kỹ sư, hợp đồng của cố vấn nước ngoài, việc di dời cư dân vùng ngập lụt, và sự lựa chọn quốc gia về việc phân bổ nước cho ai. Bài viết này xem hồ chứa như một hiện trường lịch sử nơi công trình, hành chính và đời sống địa phương giao thoa.[^1] [^2] [^3]

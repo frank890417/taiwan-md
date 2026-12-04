@@ -1,6 +1,6 @@
 ---
-title: 'Wang Kuan-hung: Pelatihnya adalah Perenang Taiwan Terakhir yang Berdiri di Podium Pemenang Asiad'
-description: 'Pada Kejuaraan Asiad Nagoya 2026, Wang Kuan-hung memenangkan medali emas pertama Taiwan dalam renang putra dengan waktu 1 menit 55 detik 05 di final 200 meter gaya kupu-kupu, juga medali emas renang Asiad kedua Taiwan dalam 28 tahun terakhir. Pelatihnya di tepi kolam, Huang Chih-yung (黃智勇), adalah perenang putra Taiwan terakhir yang meraih medali perunggu Asiad Bangkok 1998, menghubungkan kembali garis keturunan yang terputus.'
+title: 'Wang Kuan-hung: Pelatihnya adalah perenang Taiwan terakhir yang berdiri di podium Asian Games'
+description: 'Dalam final gaya kupu-kupu 200 meter putra pada Asian Games Nagoya 2026, Wang Kuan-hung menyentuh dinding dengan waktu 1 menit 55,05 detik, meraih medali emas renang putra pertama dalam sejarah Taiwan di Asian Games, sekaligus medali emas renang kedua di Asian Games setelah jeda 28 tahun. Sebelum pertandingan, ia mengalami peradangan tendon akut pada pinggangnya sehingga hampir tidak bisa mengerahkan tenaga. Pelatih di tepi kolam, Huang Chih-yung, adalah perenang putra Taiwan peraih medali perunggu Asian Games Bangkok 1998, perenang pria terakhir yang berdiri di podium Asian Games. Ia mempersembahkan medali emas ini kepada pelatihnya, menyambungkan kembali garis sejarah antara guru dan murid tersebut.'
 date: 2026-10-12
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Tokoh',
     'Wang Kuan-hung',
     'Renang',
-    'Asiad',
-    'Asiad Nagoya',
+    'Asian Games',
+    'Asian Games Nagoya',
     'Huang Chih-yung',
     'Olahraga Taiwan',
   ]
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:42+08:00'
+translatedAt: '2026-12-02T12:58:59.023287+00:00'
 ---
 
 # Wang Kuan-hung: Pelatihnya adalah Perenang Taiwan Terakhir yang Berdiri di Podium Pemenang Asiad

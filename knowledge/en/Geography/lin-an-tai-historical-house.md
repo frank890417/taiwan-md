@@ -16,18 +16,22 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
   whats_excluded: '刪除完整家族世系、園區設施清單與無二源支撐的法律史因果。'
   where_it_hedges: '對文化資產保存法的制度影響採保守表述，區分官方資料、報導與學術研究的證據層級。'
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-26T10:24:59+08:00'
+translatedAt: '2026-11-28T23:13:04.520125+00:00'
 ---
 
 > **30-Second Overview:** The Lin An-Tai Old House originally stood on Siwei Road in Da’an District. It was dismantled in 1977 when Dunhua South Road was widened, passed through way stations including a warehouse on Anhe Road and the space under the Heping West Road viaduct, and was finally reassembled in Binjiang Park. It preserves partial material evidence of a Qing-dynasty Anxi immigrant residence and a Minnan courtyard house, but it also leaves behind the problem that relocated preservation can never fully carry away a site’s original landscape and way of life.

@@ -3,7 +3,6 @@ title: 'Cơm hộp Đường sắt Đài Loan: Một miếng sườn, làm nên 
 description: 'Từ việc bán hàng tại sân ga năm 1914, các chuyến tàu tốc hành không có toa ăn vào năm 1956, món sườn chiên rồi hầm năm 1961, cho đến hộp cơm tròn được xếp hàng lại vào năm 2000: một bữa ăn sinh ra để di chuyển, đã trở thành hương vị mà người dân Đài Loan nhận diện hành trình và quê nhà qua tốc độ, khả năng bảo quản, khẩu vị địa phương và bàn tay của người thợ.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags:
   [
     'Cơm hộp Đường sắt Đài Loan',
@@ -12,17 +11,22 @@ tags:
     'Văn hóa đường sắt',
     'Đời sống thường nhật',
   ]
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-14T14:50:01+08:00'
+translatedAt: '2026-11-28T20:59:29.086750+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Cơm hộp Đường sắt Đài Loan không phải là món ăn được làm ra theo phong cách "cổ điển" rồi mới đưa lên tàu; nó ban đầu là giải pháp cho những chuyến đi dài, sau đó mới trở thành một hương vị mang tính Đài Loan qua việc bán hàng tại sân ga, bày bán trên toa xe, kỹ thuật bảo quản và ký ức của nhiều thế hệ hành khách. Năm 1914 đã có thương nhân bán cơm hộp đường sắt tại sân ga; năm 1956, do tàu tốc hành không có toa ăn, nguyên mẫu món cơm sườn đã ra đời; và việc xử lý "chiên trước rồi hầm" vào năm 1961 cũng cố định hóa hương vị mà nhiều người nhận ra.[^1]
@@ -161,30 +165,30 @@ Cơm hộp Đường sắt Đài Loan còn sót lại không phải vì nó mãi
 
 ## Tài liệu tham khảo
 
-[^1]: [Từ "Cơm hộp đường sắt" đến Cơm hộp Đường sắt Đài Loan: Nghiên cứu văn hóa lịch sử cơm hộp đường sắt Đài Loan (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Tổng quan bài giảng của Bảo tàng Văn kiện Quốc gia Đài Loan năm 2026, tổng hợp việc bán đồ ăn trên tàu năm 1906, cơm hộp tại sân ga năm 1914, Dịch vụ Ăn uống vào năm 1951 và những chuyển biến nhân vật sau đó.
+[^1]: [Từ 「Đồ ăn hộp tàu hỏa」 đến Đồ ăn hộp Đài Loan: Khảo sát lịch sử văn hóa đồ ăn hộp tàu hỏa Đài Loan (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Hội nghị năm 2026 của Viện Sử học Quốc gia - Quản lý Văn kiện Đài Loan, tổng hợp năm 1906 bán đồ ăn trên tàu, năm 1914 đồ ăn hộp trên sân ga, năm 1951 Văn phòng dịch vụ ăn uống và lưu trú và các bước ngoặt nhân vật tiếp theo.
 
-[^2]: [Nghiên cứu văn hóa lịch sử cơm hộp đường sắt Đài Loan (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Trang mục lục sách học thuật của Thư viện Quốc gia, cung cấp tiêu đề nghiên cứu, tác giả và thông tin tạp chí, làm nguồn tài liệu học thuật.
+[^2]: [Khảo sát lịch sử văn hóa đồ ăn hộp tàu hỏa Đài Loan (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Trang thư mục học thuật của Hệ thống truy vấn thư mục tích hợp Đài Loan của Thư viện Quốc gia, cung cấp tên đề tài, tác giả và thông tin tạp chí, đóng vai trò chỉ mục nguồn học thuật.
 
-[^3]: [Triển lãm hợp tác giữa Bảo tàng Đường sắt Đài Loan và Nhật Bản: "Văn hóa ẩm thực đường sắt Đài Loan Phong cách Nhật Bản × Hương vị Đài Loan"](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Bài viết triển lãm chính thức của Ban Tổ chức Bảo tàng Đường sắt Quốc gia năm 2025, ghi lại bối cảnh trưng bày với 188 bộ vật phẩm bao gồm toa xe, bán hàng, trà nước và nhà nghỉ đường sắt.
+[^3]: [Triển lãm hợp tác giữa Bảo tàng Đường sắt Đài - Nhật: Kế hoạch hợp tác trao đổi 「Phong cách Nhật × Hương vị Đài Loan Văn hóa ẩm thực đường sắt Đài Loan」](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Bài viết triển lãm chính thức năm 2025 của Phòng Chuẩn bị Bảo tàng Đường sắt Quốc gia, ghi chép 188 bộ triển lãm và bối cảnh trưng bày về toa ăn, bán hàng rong, trà nước và khách sạn đường sắt.
 
-[^4]: [Cơm hộp Đường sắt Đài Loan bắt đầu được bán từ khi nào?](https://storystudio.tw/article/gushi/railway-bento) — Bài viết của StoryStudio năm 2018, tổng hợp về _Eki-ben_ Nhật Bản, việc bán cơm hộp Đường sắt Đài Loan sau năm 1949, Bộ phận Tiểu Doanh năm 1960, cơm hộp ga địa phương và bối cảnh tiêu thụ năm 2016.
+[^4]: [Đồ ăn hộp tàu hỏa Đài Loan bắt đầu bán từ khi nào?](https://storystudio.tw/article/gushi/railway-bento) — Bài viết năm 2018 của StoryStudio, tổng hợp ekiben Nhật Bản, bán đồ ăn hộp Đài Loan sau năm 1949, bộ phận nhỏ năm 1960, đồ ăn hộp các ga địa phương và bối cảnh bán hàng năm 2016.
 
-[^5]: [Hộp cơm tròn bằng nhôm của Đường sắt Đài Loan](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Trang vật phẩm của Bảo tàng Lịch sử Quốc gia Đài Loan, ghi lại kích thước hộp, logo cơ quan, ký hiệu "Cấm sử dụng cá nhân", và sự thay đổi vật liệu như gỗ, nhôm, Polystyrene, giấy.
+[^5]: [Hộp đồ ăn hộp Đài Loan hình tròn làm bằng nhôm](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Trang藏品 của Bảo tàng Lịch sử Quốc gia Đài Loan, ghi chép kích thước hộp cơm, huy hiệu cục, nhãn 「Cấm sử dụng tư nhân」, và sự thay đổi vật liệu như mảnh gỗ, nhôm, xốp, hộp giấy.
 
-[^6]: [Khởi hành! Bắt đầu một hành trình văn hóa ẩm thực đường sắt Đài Loan từ một chiếc cơm hộp](https://www.tdri.org.tw/zh-TW/news/727) — Bài viết kế hoạch sơ bộ của Viện Thiết kế Quốc gia Đài Loan năm 2026, giải thích ý tưởng cửa hàng trải nghiệm Phượng Sơn, bảo tàng dự kiến vào năm 2030 và sự phân chia nhiệm vụ nguyên liệu, quy trình chế biến.
+[^6]: [Xuất phát! Từ một hộp đồ ăn, khai mở hành trình mới của văn hóa ẩm thực đường sắt Đài Loan](https://www.tdri.org.tw/zh-TW/news/727) — Bài viết quy hoạch giai đoạn đầu năm 2026 của Viện Nghiên cứu Thiết kế Đài Loan, giải thích cửa hàng trải nghiệm Phụng Sơn, ý tưởng trung tâm trải nghiệm năm 2030 và phân công nhiệm vụ về nguyên liệu, quy trình, công tác ăn uống.
 
-[^7]: [〔Kế hoạch chụp ảnh cơm hộp đường sắt Đường sắt Đài Loan năm thứ 109〕](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Trang kế hoạch của Ban Tổ chức Bảo tàng Đường sắt Quốc gia năm 2020, giải thích việc sử dụng hình ảnh và mô hình để bảo tồn các món cơm hộp từ nhà hàng và bộ phận dịch vụ toa xe khác nhau.
+[^7]: [[Năm 109] Kế hoạch quay phim đồ ăn hộp tàu hỏa Đài Loan](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Trang kế hoạch năm 2020 của Phòng Chuẩn bị Bảo tàng Đường sắt Quốc gia, giải thích việc bảo lưu món ăn hộp cơm của các nhà hàng và đơn vị dịch vụ xe khác nhau bằng hình ảnh và mô hình.
 
-[^8]: [Một bước tiến ngoại giao văn hóa đường sắt Đài Nhật: Bảo tàng Đường sắt Nhật Bản tổ chức triển lãm văn hóa đường sắt Đài Loan đầu tiên](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Bài viết triển lãm tiên phong của Ban Tổ chức Bảo tàng Đường sắt Quốc gia năm 2024, ghi lại việc Lý Ngọc Hà và Hoàng Minh Châu chia sẻ kinh nghiệm chế biến và cách trưng bày cơm hộp như một ký ức vị giác.
+[^8]: [Tiến triển mới trong ngoại giao văn hóa đường sắt Đài - Nhật: Bảo tàng Đường sắt Nhật Bản lần đầu tổ chức triển lãm văn hóa đường sắt Đài Loan](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Bài viết triển lãm tiền phong năm 2024 của Phòng Chuẩn bị Bảo tàng Đường sắt Quốc gia, ghi chép Lý Ngọc Hạ, Hoàng Minh Châu chia sẻ kinh nghiệm làm và cách trình bày hộp cơm như ký ức vị giác.
 
-[^9]: [Đặt trước cơm hộp trực tuyến](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Trang thông tin nghiệp vụ của Công ty Đường sắt Đài Loan Quốc doanh, giải thích quy tắc đặt hàng, thanh toán, khu vực giao hàng và kết thúc trước 17 giờ ngày trước chuyến đi.
+[^9]: [Đặt hộp cơm trước khi mua vé trực tuyến](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Trang thông tin nghiệp vụ của Công ty Cổ phần Đường sắt Quốc gia Đài Loan, giải thích đặt trước hộp cơm, thanh toán, khu vực giao hàng, vé hộp cơm và quy tắc chót 17:00 ngày trước ngày lên tàu.
 
-[^10]: [Bộ phận Dịch vụ Ăn uống Đường sắt Đài Loan Quốc doanh](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Trang dịch vụ ăn uống của Công ty Đường sắt Đài Loan Quốc doanh, liệt kê các cổng thông tin chính thức về bộ phận và dịch vụ bán cơm hộp hiện tại.
+[^10]: [Phân xử Dịch vụ ăn uống của Công ty Cổ phần Đường sắt Quốc gia Đài Loan](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Trang dịch vụ ăn uống của Công ty Cổ phần Đường sắt Quốc gia Đài Loan, liệt kê các phân xử dịch vụ ăn uống hiện hành và cổng chính thức bán hộp cơm.
 
-[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Báo cáo thực địa tiếng Anh của Eater năm 2019, ghi lại nơi sản xuất chính thức, giá cả, số lượng tiêu thụ hàng năm, sự khác biệt theo ga, các món cơm địa phương và cách làm sườn Đường sắt Đài Loan.
+[^11]: [Hộp cơm Bento là truyền thống tàu hỏa của Đài Loan](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Báo cáo thực địa tiếng Anh năm 2019 của Eater, ghi chép địa điểm sản xuất chính thức, giá cả, doanh số hàng năm, sự khác biệt theo ga, hộp cơm địa phương và cách làm sườn heo Đài Loan.
 
-[^12]: [Từ "Cơm hộp đường sắt" đến Cơm hộp Đường sắt Đài Loan: Nghiên cứu văn hóa lịch sử cơm hộp đường sắt Đài Loan (1906-2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Tóm tắt bài báo học thuật của Từ Lệnh Nghị đăng trên _Văn hóa Ẩm thực Trung Quốc_ tập 19, số 2, giải thích rõ các bước ngoặt quan trọng vào năm 1914, 1956, 1961, 2000, 2005 và Lý Ngọc Hà.
+[^12]: [Từ 「Đồ ăn hộp tàu hỏa」 đến Đồ ăn hộp Đài Loan: Khảo sát lịch sử văn hóa đồ ăn hộp tàu hỏa Đài Loan (1906－2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Tóm tắt bài học thuật của Tăng Lệnh Nghị đăng trên 《Văn hóa Ẩm thực Trung Quốc》 quyển 19 kỳ 2, nêu rõ các bước ngoặt then chốt năm 1914, 1956, 1961, 2000, 2005 và Lý Ngọc Hạ.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Trang hình ảnh Wikimedia Commons, ghi lại 12 thùng cơm hộp Đường sắt Đài Loan chất trong toa tàu điện liên kết EMU600 năm 2010, tác giả Solomon203, cấp phép CC BY-SA 3.0.
+[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Trang hình ảnh Wikimedia Commons, ghi chép năm 2010 bên trong toa EMU600 chồng 12 thùng đồ ăn hộp Đài Loan, tác giả Solomon203, cấp phép CC BY-SA 3.0.
 
-[^14]: [Hương vị hoài niệm—văn hóa cơm hộp tái thịnh hành](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Trương Mộng Thụy, _Taiwan Guanghua_, 2003, ghi lại việc giới hạn cung cấp một nghìn suất cơm hộp đường sắt Đài Loan năm 2000, bán hết trong hai mươi phút và tổng cộng khoảng 90.000 suất.
+[^14]: [Hương vị hoài niệm──Văn hóa hộp cơm trending trở lại](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Trương Mộng Ruỵ, 《Quang Hoa Đài Loan》, 2003, ghi chép năm 2000 hộp cơm hoài niệm đường sắt Đài Loan cung cấp giới hạn một nghìn hộp, bán hết trong hai mươi phút, hoạt động tổng cộng bán ra khoảng chín mươi nghìn hộp.

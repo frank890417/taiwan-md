@@ -93,6 +93,12 @@ def zh_figures(zh_text: str) -> list[tuple[str, float, str]]:
 # 與疫苗〉的「五億元」譯成 500 million 是對的，但只認阿拉伯數字的版本看不到它，於是另一處
 # 「500萬劑」被報成換算錯，en、fr 兩隻 agent 都得手動查證一次。
 ZH_CN_NUM = re.compile(r"([零一二兩三四五六七八九十百千]+)[多餘]?([萬万億亿兆])")
+# 不帶數字的量級慣用語（「破億」「上萬」「逾億」）也是一個量，底數當 1 算（2026-11-28
+# babel-nightly）：〈木曜4超玩〉一條腳註的新聞標題寫「百天破億」，譯文正確寫成
+# `100 million in 100 days`，但孿生數字表裡沒有這個 1 億，於是內文另一處「100 萬觀看」
+# 被報成沒換算。en／de／fr／id 四語、兩種模型當天敗了十次，每次都是同一句。照舊用次數
+# 對帳：中文有幾處這種慣用語，譯文就最多有幾處能被它解釋。
+ZH_BARE_MAG = re.compile(r"[破上過逾近]([萬万億亿兆])")
 _CN_DIGIT = {"零": 0, "一": 1, "二": 2, "兩": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
 _CN_UNIT = {"十": 10, "百": 100, "千": 1000}
 
@@ -118,6 +124,8 @@ def zh_values(zh_text: str) -> list[float]:
             continue
     for m in ZH_CN_NUM.finditer(zh_text):
         vals.append(float(_cn_int(m.group(1))) * (10 ** ZH_MAG[m.group(2)]))
+    for m in ZH_BARE_MAG.finditer(zh_text):
+        vals.append(float(10 ** ZH_MAG[m.group(1)]))
     return vals
 
 
@@ -212,6 +220,9 @@ def _group_sep(out_text: str, lang: str) -> str:
     return FALLBACK_SEP.get(lang, ",")
 
 
+_CHAIN_HEAD = re.compile(r"(?<![0-9.,])(\d{1,4})[ \u00a0]?("
+                         + "|".join(sorted(map(re.escape, SPLIT_SCALE), key=len, reverse=True))
+                         + r")[ \u00a0]+$")
 CHAIN_LEFT = re.compile(r"\d[\d.,]*\s?(?:" + "|".join(sorted(map(re.escape, SPLIT_SCALE), key=len, reverse=True))
                         + r"|अरब|करोड़|लाख|tỷ|miliar|milliard|миллиард|bilhão|bilhões|mil millones)\s*$", re.I)
 
@@ -229,6 +240,32 @@ def split_scan(zh_text: str, out_text: str, lang: str):
         # 10億6198萬1295）。只改右半段會變成 `1 बिलियन 61,981,295`，看起來修好了其實
         # 仍錯——上線第一版就這樣改壞一處。鏈一律交給人。
         if CHAIN_LEFT.search(out_text[max(0, m.start() - 40):m.start()]):
+            # 三段鏈裡最單純的一種算得出來：左邊恰好是「整數＋更大的量級詞」
+            # （`4 tỷ 708 triệu 24.465` = 4,708,024,465）。算出來在中文裡就整條改寫成
+            # 一個數；不在就把算出的值印出來。2026-11-29 之前鏈一律報「交給人」，
+            # 寫對的鏈也過不了閘，vi〈台灣新冠疫情與疫苗〉因此同一處連敗八次、每次
+            # 25 分鐘，而訊息看不出那次其實是 802 萬被寫成 780 triệu。
+            # 其餘形狀（左邊帶小數、印度數詞、四段以上）照舊交給人。
+            win_start = max(0, m.start() - 40)
+            lm = _CHAIN_HEAD.search(out_text[win_start:m.start()])
+            a = _num(head, lang)
+            rem_digits = re.sub(r"[^\d]", "", rem)
+            if lm and a is not None and a == int(a):
+                gap = SPLIT_SCALE[lm.group(2)] - SPLIT_SCALE[word]
+                if (gap > 0 and int(a) < 10 ** gap
+                        and len(rem_digits) <= SPLIT_SCALE[word] and int(rem_digits) > 0):
+                    v = (int(lm.group(1)) * 10 ** SPLIT_SCALE[lm.group(2)]
+                         + int(a) * 10 ** SPLIT_SCALE[word] + int(rem_digits))
+                    chain_start = win_start + lm.start()
+                    whole = out_text[chain_start:m.end()]
+                    if v in zh_ints and chain_start >= last:
+                        pieces.append(out_text[last:chain_start])
+                        pieces.append(f"{v:,}".replace(",", sep))
+                        last = m.end()
+                        fixed.append(f"「{whole}」→「{v:,}」")
+                    else:
+                        unresolved.append(f"「{whole}」= {v:,}，中文原文找不到這個數")
+                    continue
             unresolved.append(f"「{m.group(0)}」左邊還接著量級詞，是更長的鏈")
             continue
         a = _num(head, lang)

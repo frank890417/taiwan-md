@@ -18,8 +18,10 @@ featured: true
 lastVerified: 2026-09-20
 lastHumanReview: false
 readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Geography/台灣五大地形與地理結構.md'
-sourceCommitSha: '14fb95e71'
+sourceCommitSha: 'b1a5fea0'
 sourceContentHash: 'sha256:51364b574313e11f'
 sourceBodyHash: 'sha256:aa95a7b2cb0e4dcb'
 translatedAt: '2026-09-21T00:58:33+08:00'
@@ -125,7 +127,7 @@ Formada pelos sedimentos trazidos pelos rios Zhuoshui, Beigang, Bajhang, Jishui,
 
 **Valor agrícola:**
 
-- Principal região agrícola e produtora de arroz de Taiwan, daí o apelido de "celeiro"[^\n3]
+- Principal região agrícola e produtora de arroz de Taiwan, daí o apelido de "celeiro"[^3]
 - Açúcar, amendoim e mandioca são culturas econômicas principais
 - Na década de 1920, a construção do grande dique de Jiānán transformou esta terra no "celeiro de Taiwan"
 

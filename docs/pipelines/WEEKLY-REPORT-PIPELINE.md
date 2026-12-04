@@ -323,7 +323,7 @@ python3 scripts/tools/routine-live-normalize.py <raw.json> --session <session-id
 bash scripts/tools/weekly-checkup.sh
 ```
 
-輸出各節對應（節數以 `weekly-checkup.sh` 實際輸出為準，本檔不寫死）：**a-e** = 下方診斷五面（逐面判準見各小節）；**f** = 外部感測數據摘要（GA / SC 含非品牌 CTR 與機會缺口 / CF 404 與 AI crawler 成功率 / fork / vitals / supporters——這節是 Stage 3 第 5 章的數據層素材）；**g** = 運作紀錄週成績單（per-routine fire 數＋最後一跑＋manual session 場數＋commit 分類——這節是體檢章「運作紀錄」列的素材）；**h** = 甦醒取數健康；**i** = 受眾名單與活躍度（v4.2——90 天共生圈 BCC 名單同步，活躍度表是第 5 章「讀者與貢獻者」素材，名單 JSON 是 Stage 5b 的輸入）。**agent 的工作從「記得跑哪五個工具」降為「跑一個指令，逐節解讀」**；儀器壞掉時 fallback 用下方逐面指令手跑。
+輸出各節對應（節數以 `weekly-checkup.sh` 實際輸出為準，本檔不寫死）：**a-e** = 下方診斷五面（逐面判準見各小節）；**f** = 外部感測數據摘要（GA / SC 含非品牌 CTR 與機會缺口 / CF 404 與 AI crawler 成功率 / fork / vitals / supporters——這節是 Stage 3 第 5 章的數據層素材）；**g** = 運作紀錄週成績單（per-routine fire 數＋最後一跑＋manual session 場數＋commit 分類——這節是體檢章「運作紀錄」列的素材）；**h** = 甦醒取數健康；**i** = 受眾名單與活躍度（v4.2——90 天共生圈 BCC 名單同步，活躍度表是第 5 章「讀者與貢獻者」素材，名單 JSON 是 Stage 5b 的輸入）。**j** = 對外通道預檢（`outbound-channel-check.py`，不寄信不計費——❌ 代表 Stage 5 一定寄不出去，先寫進報告與給哲宇的交接，不必等寄信那一步再撞一次；同一個讀數每天由 `dashboard-alerts` 的 `outbound-*-dead` 轉發，2026-11-29 加）。**agent 的工作從「記得跑哪五個工具」降為「跑一個指令，逐節解讀」**；儀器壞掉時 fallback 用下方逐面指令手跑。
 
 五個檢查面，每面一行結論（結論進 Stage 3 的體檢章節）：
 
@@ -584,7 +584,7 @@ python3 scripts/tools/send-email-resend.py \
 
 #### 失敗處置
 
-- 401 → API key 失效，LESSONS entry，等觀察者
+- 401／403 → API key 失效或被停用（`suspended_api_key` 是 403），等觀察者；這件事現在由體檢 j 節與 `dashboard-alerts` 提前講，走到這裡才第一次看到 = 預檢沒跑
 - 403 + Cloudflare 1010 → User-Agent 被擋（已修），不該再發生；若再發生表示 Cloudflare 政策更新
 - 403 domain not verified → From 網域設定壞了：**降級**改用預設 From + 單寄哲宇（拿掉 `--bcc-from-json`），週報必須先送達觀察者，廣播層下週修
 - 429 → rate limit，30 min 後 retry 一次

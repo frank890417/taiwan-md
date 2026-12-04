@@ -186,7 +186,8 @@ gh pr view N --json maintainerCanModify -q .maintainerCanModify   # true = 可�
 
 merge-first-then-heal 的 heal 步驟**必含** frontmatter 查證狀態設定（設計 canonical：[reports/design-curation-tier-2026-08-04.md](../../reports/design-curation-tier-2026-08-04.md)）：
 
-- **新 merged 貢獻文章 → `curation: incubating`**（文章頁顯示 🌱 進化中說明條＋讀者參與入口；不進 featured 與首頁精選——`curation-tag.py` 會同時把 `featured: true` 改 false，互斥由 `article-health --check=curation-consistency` 看守）
+- **新 merged 貢獻文章 → `curation: incubating`**（文章頁顯示 🌱 進化中說明條＋讀者參與入口；新進站預設不進 featured 與首頁精選——`curation-tag.py` 預設會同時把 `featured: true` 改 false）
+- **精選文章也可以是「進化中」（2026-11-17 哲宇拍板，issue #1995）**：進化中與 featured 不再互斥，curation-consistency 已拿掉那條 HARD。新進站投稿仍照上一條預設 featured: false；既有精選補標時用 `curation-tag.py --keep-featured`，首頁與分類頁的精選不受影響。
 - **轉正**：文章走完 REWRITE Evolution 深度 / FACTCHECK Full mode 後 → `curation: verified` **同時** `lastHumanReview: true`（兩欄一起動，lint 有 warn 看守）
 - 🔎 徽章只認 `curation: verified` 顯式值，**不從 lastHumanReview 推導**（早期低標準的 true 會變假保證）
 - 工具：`python3 scripts/tools/curation-tag.py --set incubating knowledge/... --apply`
@@ -377,6 +378,8 @@ auditRef: 'reports/research/YYYY-MM/{slug}.md'
 
 **分層判準一句話**：留言內容若只是「已發生之事實＋感謝」→ 自主；若替 Taiwan.md **許諾未來或代表立場** → reserve。拿不準 → reserve 進 handoff。
 
+**公開留言不准把決定或規則歸給哲宇（2026-11-17 哲宇 callout）**：reserve 是維護流程對內的處置，對外只能寫成「維護流程把這件事保留下來／還沒處理」。「這要由哲宇本人決定」「哲宇規定 X」這類句子，只有在能附上一筆既有紀錄時才准寫：OBSERVER-QUEUE §已決的 #N、或本檔與 EDITORIAL 裡標明「哲宇 YYYY-MM-DD 拍板」的判例，並附連結。保留之前先查判例：同一類稿件常常已經有拍板過的收法（例：選舉年候選人頁 → §人物文章知名度門檻的 #104 判例，照收、守五條）。誕生案例：11-16 維護班在 PR #1982／#1983／#1995 公開寫「選前要不要新增候選人頁由哲宇本人決定」，哲宇沒說過，而且跟他 10-20 拍板的 #104 相反；11-06／11-07 兩班對 #1963 也寫過「要等哲宇判斷」「超出維護者權限」。為候選人寫人物頁本身不等於政治立場判斷，照 #104 審即可。
+
 **判例：投稿者以 Taiwan.md 第一人稱寫的自述文（哲宇 2026-09-05 拍板）**：`knowledge/About/` 只收 Taiwan.md 自己（或哲宇）第一人稱講「我是什麼」的自述，這個位置本身就是對外語氣定調，屬上面 reserve 清單。投稿者對 Taiwan.md 的觀察、期許、未來想像即使內容正確、即使跟 MANIFESTO 信念方向一致，執筆的仍是投稿者本人，這類稿件不進 About/，close 並說明這條界線；材料本身值得保留時，建議投稿者改用具名身分發表成貢獻者觀點。誕生案例：〈Taiwan.md 不是什麼〉（PR #1407，2026-08-18）、〈Taiwan-md 的未來〉（PR #1411，2026-08-18）。
 
 ---
@@ -543,7 +546,7 @@ bash scripts/tools/ci-main-health.sh --strict # 有 RED 就 exit 1
 
 #### Step 1.5c: 紅在 `npm audit` 時，一次看完四道而不是一個個撞（v2.16，2026-10-08）
 
-`ci-main-health.sh` 會告訴你 **Engineering contracts 紅了**，不會告訴你紅在哪一道 audit、後面還有幾道同型的在排隊。那條 job 有**四道** `npm audit --audit-level=high`（repo 根＋`harvest/ui`＋`harvest/backend`＋`workers/mcp`），用 `&&` 串著：**第一道紅了後面三道根本沒跑**，所以修好第一個看到的那個，紅燈只是移到下一格，讀起來像沒修好。10-02 那班踩過一次（修了 root，紅燈移到 `harvest/ui`）。
+`ci-main-health.sh` 會告訴你 **Engineering contracts 紅了**，2026-11-22 起也會印「紅在第幾步、後面幾步被跳過（⏭）」；它看得到 step 層，看不進同一步裡的 `&&` 鏈，所以不會告訴你紅在哪一道 audit、後面還有幾道同型的在排隊。那條 job 有**四道** `npm audit --audit-level=high`（repo 根＋`harvest/ui`＋`harvest/backend`＋`workers/mcp`），用 `&&` 串著：**第一道紅了後面三道根本沒跑**，所以修好第一個看到的那個，紅燈只是移到下一格，讀起來像沒修好。10-02 那班踩過一次（修了 root，紅燈移到 `harvest/ui`）。
 
 ```bash
 bash scripts/tools/npm-audit-sweep.sh            # 四道一次報完，永遠 exit 0
@@ -676,6 +679,8 @@ git checkout pr/N && python3 scripts/tools/....
 5. 脊椎是公共角色與施政，爭議是其中一面（[MANIFESTO §13 立體地愛](../semiont/MANIFESTO.md)、EDITORIAL「政治人物要多面觀點」）。失言、迷因、網路梗不當主軸，也不湊成清單。
 
 誕生案例：〈蔣萬安〉（PR #1829，2026-10-14，投稿者 idlccp1984 自述草稿、請維護者照站上格式改）。草稿骨架是一份爭議清單，含一節選戰攻防與政黨粉專來源，照本判準走 REWRITE 重寫後才合併。
+
+**判例：候選人把對另一名具名候選人的指控寫進法定姓名（哲宇 2026-11-28 拍板，[OBSERVER-QUEUE](../semiont/OBSERVER-QUEUE.md) #133 選 A）**：照上面五條收，不因脊椎牽涉對手就改題或拒收。條件是文章把當事人自述、檢方指控、法院判決分層寫，姓名裡的指控明寫「不等於司法認定」。另一方當事人有司法案件還在進行時，照同樣的分層寫法收，不另等結案；上面「司法進行中的人物 → 暫緩」那條管的是以該人為主角的獨立人物頁。誕生案例：〈王妃天崩開局穿越整頓霸凌者佀廣洋〉（PR #2088，2026-11-28）。
 
 ### Step 2.1.1: [Content] issue digest sub-flow（v2.3 新增 canonical）
 
@@ -1124,6 +1129,8 @@ gh pr merge N --squash --delete-branch
 #### 3. URL 內容支持 claim（claim-citation 對應）
 
 WebFetch URL → 驗證該 URL 是否真的提到 footnote 旁邊的 claim。若 URL 是書籍/podcast/影片無法 WebFetch → contributor 需附 timestamp / 章節 / 段落引文證明。
+
+**清單連結升成腳註要優先抽**（2026-11-29 distill，[REFLEXES #102](../semiont/REFLEXES.md)）：PR 若把延伸閱讀／參考清單裡的 `- [title](url)` 改寫成 `[^N]:` 並掛到正文句尾，那幾條的舉證責任剛從「推薦讀物」升成「撐住這一句」。抽樣時先抽這幾條，逐條確認來源撐得起它被掛上的句子；撐不起就換來源，或把句子收斂到來源實際寫的範圍（PR #2059 兩例）。
 
 #### 4. 直接引語 source 含逐字原文
 
@@ -1649,7 +1656,7 @@ Branch protection：需 1 approval，`enforce_admins: false`。目前策略：�
 
 ### CI/CD silent gap（2026-05-11 PM cycle 教訓）
 
-- **PR-side CI ≠ main deploy CI**：PR Content Review workflow 跑的 check 跟 main branch Deploy to GitHub Pages 跑的不一樣。footnote-format / image-health hard plugin 只在後者跑。Maintainer B 路徑 hard gate 必跑 `article-health.py` 全 plugin 對 changed files，不能只靠 PR-side CI
+- **PR-side CI ≠ main deploy CI**：PR Content Review workflow 跑的 check 跟 main branch 的部署 workflow（`deploy.yml`，2026-12-02 起名為 Deploy to Cloudflare）跑的不一樣。footnote-format / image-health hard plugin 只在後者跑。Maintainer B 路徑 hard gate 必跑 `article-health.py` 全 plugin 對 changed files，不能只靠 PR-side CI
 
 ---
 

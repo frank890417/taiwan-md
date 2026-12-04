@@ -1,6 +1,6 @@
 ---
 title: 'Hello Nico：八年沉默後，「想念舞台了」'
-description: '2014 年以〈花〉奪下 StreetVoice 全年冠軍、2016 年金曲新人入圍的台灣獨立樂團，此後沉默了八年。詹宇庭說：「做音樂最大的困難，是跟自己過不去。」2024 年，他們帶著《Plan B》回來了。'
+description: '2013年成立於台北的四人獨立樂團，2014年以〈花〉奪下StreetVoice全年冠軍、累計逾12萬次點播，2015年首張專輯《熟悉的荒涼》入圍第27屆金曲獎最佳新人，2017年登上SXSW舞台；以「壓抑自溺」的Dream Pop聲線著稱，2016年後沉默約八年，主唱詹宇庭坦言對創作疲倦、對自身聲音懷疑，透過自我鼓勵重建與唱歌的健康關係，2024年9月帶著EP《Plan B：如果回來，我們一起看海》重新出發。'
 date: 2026-04-20
 category: 'People'
 tags:
@@ -22,6 +22,8 @@ lastVerified: 2026-04-20
 lastHumanReview: false
 researchReport: reports/research/2026-04/Hello-Nico.md
 readingTime: 8
+curation: incubating
+curationReason: unverified
 ---
 
 > **30 秒概覽：** Hello Nico 是台灣獨立樂團，2013 年成立於台北，成員為主唱詹宇庭、吉他手李詠恩、貝斯手陳信伯、鼓手關惠中。2014 年以〈花〉奪下 StreetVoice 全年冠軍，2015 年首張正規專輯《熟悉的荒涼》入圍第 27 屆金曲獎最佳新人。以「壓抑自溺」的 Dream Pop / Indie Rock 聲線著稱，詹宇庭的嗓音是辨識核心。2016 年後沉默約八年，2024 年 9 月以 EP《Plan B：如果回來，我們一起看海》重新出發。

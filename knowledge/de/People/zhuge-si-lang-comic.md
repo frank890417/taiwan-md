@@ -1,14 +1,14 @@
 ---
-title: 'Zhuge Sìráng: Wie der rote Junge die Zensur durchschlug und zurückkehrte in die Kindheit der Taiwaner'
-description: '1958 zeichnete Yè Hóngjiǎ in „Manhua Dàwáng“ den Zhuge Sìráng. Der in roten Gewändern mit Schatzklinge gekleidete Junge wurde zunächst zum Helden der Kinder im Verlagsmarkt nach der Blutigen Ära, später jedoch zum Schweigen durch das Comic-Zensursystem gezwungen. Von Handschriften über Plastikfiguren bis zum 2022 erschienenen Animationsfilm bleibt der Zhuge Sìráng kein bloßes Nostalgieobjekt, sondern ein Kapitel darüber, wie taiwanesische Originalkreation unterdrückt, bewahrt und neu entdeckt wurde.'
+title: 'Zhuge Silang: Wie der Junge in Rot die Zensur überwand und in die Kindheit der Taiwaner zurückkehrte'
+description: 'Im Jahr 1958 zeichnete Yeh Hung-chia in der Zeitschrift „Manhua Dawang“ den jungen Helden Zhuge Silang, der ein rotes Gewand trägt und ein magisches Schwert führt; die Leser schickten über zehntausend Rätselbriefe. Das Werk eroberte zunächst den gesamten taiwanesischen Publikationsmarkt nach der Ära des Weißen Terrors und umfasste neun Serien mit insgesamt 55 Bänden, bevor es durch das Manga-Zensursystem von 1967 zum Schweigen gebracht wurde, wobei der Protagonist gezwungen war, seine übernatürlichen Fähigkeiten zu verlieren. Von den Originalmanuskripten über die „Wanzai“-Sticker bis hin zur 3D-Animation im Jahr 2022 – dieser Junge in Rot hinterließ nicht nur Nostalgie, sondern eine Geschichte über taiwanisches Originalwerk, das unterdrückt, bewahrt und schließlich wiederentdeckt wurde.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'Zhuge Sìráng',
-    'Ye Hongjiǎ',
-    'taiwanesischer Comic',
-    'Nationales Museum für Comics',
+    'Zhuge Silang',
+    'Yeh Hung-chia',
+    'Taiwanese Manga',
+    'Nationales Comic-Museum',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-04T15:34:49.123734+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T12:07:35.576751+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Ye Hongjiǎ verschmolz die Angst nach der Weißen Terror-Ära, die Loyalität klassischer Episodenromane, die Mechanismen japanischer Krimis und das taiwanesische Verlagswesen zu einem Jungen namens Zhuge Sìráng. Seine Werke waren einst in ganz Taiwan populär, verschwanden jedoch aufgrund von Zensur und Marktveränderungen. Ihn heute neu zu betrachten bedeutet nicht nur, einen Charakter zurückzufinden, sondern zu sehen, wie die taiwanesischen Comics einst ihre eigene Sprache entwickelten.
@@ -86,15 +86,15 @@ Ye Jiǎolóng sagte: „Ein gewöhnlicher Mensch kann außergewöhnliche Dinge t
 
 ## Von der Erinnerung zurück zur öffentlichen Kultur
 
-Zhuge Sìráng wurde in den 1970er-Jahren als Film und in den 1980er-Jahren als Fernsehserie adaptiert; zudem erschien 2022 der 3D-Animationsfilm 《Zhuge Sìráng: Held der Helden》. [^1] Im Jahr 2024 präsentierte das National Comic Museum mit drei Ausstellungsreihen – „Zhuge Sìráng 100“, „Werde zu Zhuge Sìráng“ und „Heldenseele“ – Originalmanuskripte, Animationen, Erinnerungen der Leser und die Geschichte des Comics am selben Standort. [^1] [^7]
+Zhuge Sìráng wurde bereits in den 1970er-Jahren als Film und in den 1980er-Jahren als Fernsehserie adaptiert; zudem erschien 2022 der 3D-Animationsfilm 《Zhuge Sìráng: Held der Helden》. [^1] Im Jahr 2024 präsentierte das National Museum of Comics mit drei Ausstellungsreihen – „Zhuge Sìráng 100“, „Werde zu Zhuge Sìráng“ und „Heldenseele“ – Originalmanuskripte, Animationen, Erinnerungen der Leser und die Comic-Geschichte gemeinsam in einem Park. [^1] [^7]
 
-Diese Adaptionen bedeuten nicht, dass das Originalwerk vollständig bewahrt wurde. Jedes Mal, wenn neu koloriert, adaptiert, ausgestellt oder kommerzialisiert wird, findet eine erneute Auswahl darüber statt, welche Charaktere, Tonalitäten und Werte erhalten bleiben sollen. Die in der Forschung genannten Werte wie „Kindliche Pietät (Xiao), Loyalität, Rechtschaffenheit, Klugheit und Mut“ bilden zwar das wichtige ethische Gerüst des Werks, stellen aber nicht alles dar. Zhuge Sìráng umfasst zugleich Masken, Verwechslungen, interkulturelle Aneignung, den Arbeitsaufwand der Veröffentlichung sowie die Lücken, die durch Zensur entstanden sind. [^5]
+Diese Adaptionen bedeuten nicht, dass das Originalwerk vollständig bewahrt wurde. Jede Neufärbung, jede Adaption, jede Ausstellung oder Kommerzialisierung führt zu einer erneuten Auswahl dessen, welche Charaktere, Tonalitäten und Werte erhalten bleiben sollen. Die in der Forschung oft genannten Tugenden wie „Kindliche Pietät, Loyalität, Rechtschaffenheit, Klugheit und Mut“ bilden zwar das wichtige ethische Gerüst des Werks, stellen aber nicht alles dar. Zhuge Sìráng umfasst zugleich Masken, Verwechslungen, interkulturelle Aneignung, die Arbeit der Verlage sowie die Lücken, die durch Zensur entstanden sind. [^5]
 
-Die Fotos des National Comic Museum auf Wikimedia Commons zeigen ein erhaltenes Gebäude aus der japanischen Kolonialzeit. Es handelt sich dabei nicht um das Originalmanuskript von Zhuge Sìráng und es kann auch nicht als historischer Beweis für das Werk dienen. Im Kontext dieses Artikels dient es lediglich dazu, auf eines hinzuweisen: Die Bewahrung von Comics benötigt Raum, und dieser Raum arrangiert die Art und Weise des Betrachtens der Werke neu. [^8]
+Die Fotos des National Museum of Comics auf Wikimedia Commons zeigen ein erhaltenes Gebäude aus der japanischen Kolonialzeit. Es handelt sich dabei nicht um das Originalmanuskript von Zhuge Sìráng und es kann auch nicht als historischer Beweis für das Werk missverstanden werden. Im Kontext dieses Artikels dient es lediglich dazu, eines zu verdeutlichen: Die Bewahrung von Comics benötigt Raum, und dieser Raum arrangiert die Art und Weise des Betrachtens neu. [^8]
 
-![Das Gelände des National Comic Museum als moderner Ort für die Archivierung und Neudarbietung von Zhuge Sìráng.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
+![Das Gelände des National Museum of Comics als moderner Ort für die Archivierung und Neudarbietung von Zhuge Sìráng.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Bildnachweis: Foto von Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Das Bild dient lediglich als Illustration des Schauplatzes des National Comic Museum; das Gebäude wird nicht fälschlicherweise als Originalwerk von Zhuge Sìráng dargestellt. Quelle: [Wikimedia Commons Bildseite](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
+_Bildunterschrift: Foto von Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. Das Bild dient lediglich zur Illustration des Schauplatzes des National Museum of Comics; das Gebäude wird nicht fälschlicherweise als Originalwerk von Zhuge Sìráng dargestellt. Quelle: [Wikimedia Commons Bildseite](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Nicht die Kindheit einfrieren
 

@@ -5,28 +5,14 @@
  * so readers on poor networks, old devices, screen readers, lynx, or anything
  * future-proof can read articles with zero JS, zero CSS, no images, no fonts.
  *
- * Mirrors the category mapping used in src/pages/[category]/[slug].astro.
+ * 分類 slug ↔ 資料夾 用 src/config/categories.mjs（跟文章頁同一張）。
  */
 
 import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 
-export const CATEGORY_TO_FOLDER: Record<string, string> = {
-  about: 'About',
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  politics: 'Politics',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-};
+export const CATEGORY_TO_FOLDER: Record<string, string> = CATEGORY_FOLDERS;
 
 /** Root-relative dir for a given language: '' = zh-TW, 'en' / 'ja' / etc. */
 function langDir(lang: string): string {

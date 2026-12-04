@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T19:54:32.673623+00:00'
+translatedAt: '2026-11-28T23:00:01.910841+00:00'
 ---
 
-On January 30, 1921, Lin Hsien-tang, Yeh Rung-chung, and 178 Taiwanese students in Tokyo submitted the first petition for the establishment of a Taiwan Parliament to the Imperial Diet of Japan. [^1] This document was subsequently submitted fifteen times, and the movement continued until a decision was made to cease operations on September 2, 1934. [^2] It did not secure a Taiwan Parliament, but it brought the question of "who can represent the Taiwanese" from study rooms and student dormitories directly into the institutional center of the Empire.
+On January 30, 1921, Lin Hsien-tang, Yeh Jung-chung, and a total of 178 Taiwanese students in Tokyo submitted the first petition for the establishment of a Taiwanese parliament to the Imperial Diet of Japan. [^1] This document was subsequently submitted fifteen times, and the movement continued until it was resolved to cease on September 2, 1934. [^2] While it did not result in a Taiwanese parliament, it forced the question of "who can represent the Taiwanese people" from study rooms and student dormitories directly into the institutional center of the Empire.
 
-> **30-Second Overview:** On January 30, 1921, 178 individuals submitted the first petition to the Imperial Diet of Japan. Over fourteen years, the petitioners submitted fifteen petitions, navigating the establishment of the Taiwan Cultural Association, the 1923 Political Crimes Incident, the 1927 split along political lines, and the censorship and relocation of the _Taiwan Minpao_. [^1] [^2] In 1934, although the petition movement failed to secure a Taiwan Parliament, it left behind a political technology that framed the contradictions of colonial rule into legal arguments, which were then repeatedly processed by organizations, periodicals, and public discourse.
+> **30-Second Overview:** On January 30, 1921, 178 people submitted the first petition to the Imperial Diet of Japan. Over fourteen years, the petition delegations made fifteen submissions, navigating through the establishment of the Taiwan Cultural Association, the 1923 Political Police Incident, the political split of 1927, and the censorship and relocation of _Taiwan Minpao_. [^1] [^2] By 1934, although the petition movement failed to secure a Taiwanese parliament, it left behind a set of political techniques that translated the contradictions of colonial rule into legal arguments, which were then repeatedly processed through organizations, newspapers, and public discourse.
 
-![1924 Taiwan Parliament Petition Delegation Arrives in Tokyo](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![The 1924 Taiwanese Parliament Petition Delegation arrives in Tokyo](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Image: The 1924 Taiwan Parliament Petition Delegation arriving in Tokyo, posing for a photo with welcoming Taiwanese students. Wikimedia Commons, Public domain._ [^10]
+_Image: The 1924 Taiwanese Parliament Petition Delegation arrives in Tokyo, posing for a photo with Taiwanese students who came to welcome them. Wikimedia Commons, Public domain._ [^10]
 
 ## Do Not Withdraw the Sixty-Three Law: Lin Cheng-lu Reframes the Issue as a Parliament
 

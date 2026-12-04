@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-13T17:51:58+08:00'
+translatedAt: '2026-11-29T00:19:09.801047+00:00'
 ---
 
 > **30 detik ringkasan:** Jalan Trans Kalangan hari ini sudah dikenal warga Taipei sebagai garis berwarna coklat, namun predesesornya, Jalan Kaybosan, pernah melalui kecelakaan api, meletus ban, retak balok atas, dan krisis kepercayaan sebelum mulai beroperasi. Artikel ini dilatar belakangi dengan berdirinya jaringan MRT pertama pada 1996, mengikuti bagaimana sebuah sistem asing bisa dipahami ulang, diperbaiki, dan akhirnya menjadi infrastruktur yang mengangkut penumpang melewati kota setiap hari. Fokusnya bukan pada label "MRT pertama", tetapi pada bagaimana sebuah sistem publik meneruskan pengetahuan dari kegagalan kepada perjalanan berikutnya.

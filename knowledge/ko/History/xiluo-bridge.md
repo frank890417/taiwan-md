@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f86'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-21T21:38:54+08:00'
+translatedAt: '2026-11-28T23:10:05.657772+00:00'
 ---
 
 > **30초 요약:** 시루오 대교는 한 번에 완성된 다리가 아니다. 1937년 착공하여 1941년에 32개 교각을 먼저 완성했으나, 본체 공사는 전쟁으로 중단되었다. 1952년 미군 원조 강재가 타이완에 도착했고, 대만 엔지니어와 외국 기술자들은 7개월 만에 다리를 완성했으며, 다음 해 1월에 개통했다. 이 다리는 장화(彰化)의 시주(溪州)와 운림(雲林)의 시루오를 연결했을 뿐 아니라, 일제강점기에 남겨진 교각, 전후의 철골 구조물, 타이더 기차, 그리고 지역 주민들의 청원을 하나의 걸을 수 있는 역사로 겹쳐 놓았다. [^1] [^2] [^3]

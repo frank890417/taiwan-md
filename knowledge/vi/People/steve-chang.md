@@ -1,6 +1,6 @@
 ---
-title: 'Trương Minh Chính: Xuất thân Khoa Toán Đại học Phụ Trân, bán phần mềm diệt virus ra toàn cầu'
-description: 'Sinh năm 1954, Trương Minh Chính tốt nghiệp Khoa Toán Đại học Phụ Trân, sau du học Mỹ tại Đại học Lehigh lấy thạc sĩ Máy tính. Năm 1988, 34 tuổi, cùng Trần Nhi Hoa thành lập Trend Micro tại Los Angeles, Mỹ. Ngày 18/8/1998 niêm yết tại Sở Chứng khoán Tokyo (mã 4704) và cùng năm trên Nasdaq, trở thành công ty phần mềm Đài Loan đầu tiên niêm yết tại Nhật Bản. Năm 2007 thành lập Ru Thủy Quốc tế, 2019 thành lập Minh Nhi Quỹ, từ an ninh mạng chuyển hướng doanh nghiệp xã hội.'
+title: 'Trương Minh Chính: Tốt nghiệp khoa Toán Đại học Phụ Nhân, đưa phần mềm diệt virus ra toàn thế giới'
+description: 'Là doanh nhân Đài Loan tốt nghiệp khoa Toán Đại học Phụ Nhân và nhận bằng Thạc sĩ Khoa học Máy tính tại Đại học Lehigh (Hoa Kỳ), năm 1988 ở tuổi 34, ông cùng Trần Di Hoa đã thành lập Trend Micro tại Los Angeles, Mỹ. Năm 1991, việc ra mắt phần mềm diệt virus PC-cillin đã mở ra thị trường tiêu dùng. Ngày 18 tháng 8 năm 1998, công ty niêm yết trên Sở Giao dịch Chứng khoán Tokyo và cùng năm lên sàn Nasdaq, trở thành công ty phần mềm Đài Loan đầu tiên niêm yết tại Nhật Bản. Năm 2008, công ty ra mắt Smart Protection Network, hoàn tất quá trình chuyển đổi từ quét virus cục bộ sang bảo vệ đám mây. Sau khi sáng lập Ruoshui International vào năm 2007 và thành lập Quỹ Minh Di vào năm 2019, sau khi đã đưa phần mềm diệt virus ra toàn thế giới, ông chuyển hướng sang sử dụng các phương thức thương mại để giải quyết các vấn đề xã hội.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-09-10T03:36:16+08:00'
+translatedAt: '2026-12-02T15:10:39.271523+00:00'
 ---
 
 # Trương Minh Chính: Xuất thân Khoa Toán Đại học Phụ Trân, bán phần mềm diệt virus ra toàn cầu

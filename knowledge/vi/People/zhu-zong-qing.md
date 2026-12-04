@@ -1,14 +1,14 @@
 ---
-title: 'Chu Tôn Khánh'
-description: 'Nghệ sĩ nhạc đánh tốt nghiệp Viện Âm nhạc Vienna, đã dành bốn mươi năm đưa một nghệ thuật ít được biết đến vào làng nhạc chính thống tại Taiwan; ông thành lập đoàn nhạc đánh chuyên nghiệp đầu tiên của Taiwan và xây dựng một hệ thống giáo dục hoàn chỉnh, từ các buổi biểu diễn chuyên nghiệp đến khơi dậy âm nhạc cho trẻ em, từ hội trường âm nhạc đến khắp các trường học, khiến nhịp điệu và sự sống động thâm nhập sâu vào xã hội, được Giải thưởng Văn học Nghệ thuật Quốc gia ghi nhận, và được mệnh danh là cha đẻ của nhạc đánh Taiwan.'
+title: 'Chu Tông Khánh'
+description: 'Nhà bộ gõ trở về từ Học viện Âm nhạc Vienna, người đã thành lập dàn nhạc bộ gõ chuyên nghiệp đầu tiên của Đài Loan vào năm 1986. Năm 1991, ông xây dựng hệ thống giảng dạy hoàn chỉnh với hơn 60 trung tâm đào tạo trên toàn Đài Loan, bồi dưỡng cho hơn 200.000 học viên; các buổi biểu diễn của dàn nhạc đã vươn tới 35 quốc gia trên thế giới với tổng cộng hơn 3.000 đêm diễn. Trong suốt bốn thập kỷ qua, ông đã đưa bộ gõ từ một loại hình âm nhạc ít người biết đến trở thành dòng chảy chính trong các phòng hòa nhạc. Ông từng đảm nhiệm các chức vụ Giám đốc Nghệ thuật của Nhà hát Quốc gia Đài Bắc và Giám đốc Đại học Nghệ thuật Đài Bắc, nhận Giải thưởng Văn nghệ Quốc gia vào năm 2000 và được tôn vinh là "Cha đẻ của bộ gõ Đài Loan".'
 date: 2026-03-21
 category: 'People'
 tags:
   [
     'Nhân vật',
-    'Chu Tôn Khánh',
-    'Nhà âm nhạc',
-    'Nhạc đánh',
+    'Chu Tông Khánh',
+    'Nhạc sĩ',
+    'Bộ gõ',
     'Giáo dục',
     'Nghệ thuật biểu diễn',
   ]
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T06:36:06.115221+00:00'
+translatedAt: '2026-12-02T12:58:47.337654+00:00'
 ---
 
 # Chu Tông Khánh

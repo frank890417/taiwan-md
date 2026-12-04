@@ -1,36 +1,39 @@
 ---
-title: 'Huang Shao-yong: Meninggalkan Program Dokter Biokimia, Menggunakan Elektronik untuk Membawa Bahasa Ibu ke Album Tahunan Anugerah Golden Melody'
-description: 'Di backstage Anugerah Golden Melody ke-33 tahun 2022, Huang Shao-yong menerima Penghargaan Penata Terbaik, mengeluarkan sebuah recorder dari sakunya dan memainkannya. Putra Kepala Badan Pemeriksaan Huang Rong-cun ini, seorang produser yang meninggalkan program dokter biokimia Universitas Taiwan di awal usia 30-an, mendirikan Dark Paradise Records sepuluh tahun lalu, dan memproduksi album "kinakaian Lidah Ibu" milik A-mei yang memenangkan Album Tahunan Anugerah Golden Melody 2020. Karyanya selalu berfokus pada satu hal: menata jalan menuju arus utama untuk suara-suara paling minoritas.'
+title: 'Huang Shao-yong: Meninggalkan Program Doktor Biokimia, Menggunakan Musik Elektronik untuk Membawa Bahasa Ibu ke Album Terbaik Tahun Ini di Golden Melody Awards'
+description: "Pada Golden Melody Awards ke-33 tahun 2022, ia memenangkan penghargaan Pengatur Musik Terbaik melalui lagu elektronik bahasa Amis berjudul fu'is Lagu Bintang. Setelah menerima penghargaan, ia mengeluarkan sebuah seruling dari balik pakaiannya dan berduet dengan Lu Guang-zhong yang juga mengeluarkan seruling dari bawah kursi penonton. Sebagai putra dari Huang Rong-cun, mantan ketua Yuan Legislatif, dan seorang lulusan magister biokimia dari Universitas Nasional Taiwan, ia memutuskan untuk berhenti dari program doktoral di usia sekitar tiga puluh tahun untuk beralih menjadi musisi profesional. Selama sepuluh tahun mendirikan label rekaman Parade, ia membantu album kinakaian Lidah Ibu milik A Bao meraih penghargaan Album Terbaik Tahun Ini pada Golden Melody Awards 2020. Pekerjaannya selalu berfokus pada satu hal: menggunakan musik elektronik untuk membuka jalan arus utama bagi suara-suara yang paling minoritas."
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    Tokoh,
-    Huang Shao-yong,
-    Produser Musik,
-    Musik Elektronik,
-    Anugerah Golden Melody,
-    Anugerah Golden Indie Music,
-    Dark Paradise Records,
-    Matelin,
-    Oberka,
-    A-mei,
-    Waa Wei,
-    Hsia Tzu,
-    Musik Bahasa Suku Asli,
-    Musik Independen,
+    'Tokoh',
+    'Huang Shao-yong',
+    'Produser Musik',
+    'Musik Elektronik',
+    'Golden Melody Awards',
+    'Golden Indie Music Awards',
+    'Parade Records',
+    'Lin Ma-dai',
+    'Oberka',
+    'A Bao',
+    'Wu Su-xuan',
+    'Xia Zi',
+    'Musik Bahasa Pribumi',
+    'Musik Independen',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-20
 lastHumanReview: false
+researchReport: 'reports/research/2026-04/黃少雍.md'
 readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/黃少雍.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:1eec88247d62dc4f'
+sourceCommitSha: '6e8928c624'
+sourceContentHash: 'sha256:f8714fa7aaa92375'
 sourceBodyHash: 'sha256:a256bcff3da876ac'
-translatedAt: '2026-07-25T15:46:02+08:00'
+translatedAt: '2026-12-02T11:50:00.849474+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Huang Shao-yong adalah pendiri label musik elektronik independen Taiwan Dark Paradise Records, pemenang Penghargaan Penata Terbaik Anugerah Golden Melody ke-33 (2022), dan koproduser album _kinakaian Lidah Ibu_ milik A-mei yang memenangkan Album Tahunan Anugerah Golden Melody 2020. Putra Kepala Badan Pemeriksaan Huang Rong-cun, magister biokimia Universitas Taiwan, meninggalkan program dokter di awal usia 30-an untuk menjadi musisi profesional. Filsafat penataannya adalah sebuah proposisi anti-intuitif: musik elektronik bukan alat untuk memasarkan ke pasar massa, melainkan bahasa yang membuka pintu arus utama bagi suara-suara paling minoritas. Dari bahasa Amis, Paiwan, hingga Jepang dan Hokkien, ia menggunakan pengaturan musik elektronik untuk menerjemahkan bahasa-bahasa yang dianggap "tidak komersial" oleh industri musik pop Mandarin menjadi suara yang mampu memenangkan penghargaan Album Tahunan.

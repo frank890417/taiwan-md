@@ -1,18 +1,18 @@
 ---
-title: 'Shen Baozhen: uma fortaleza, uma estrada de montanha, e o Taiwan que a corte Qing foi forçada a ver'
-description: 'Após o Incidente de Mudan de 1874, Shen Baozhen chegou a Anping trazendo os navios de guerra, escolas e tecnologia de levantamento do estaleiro naval de Fuzhou; ele construiu a Fortaleza Yizai Jincheng, estabeleceu o condado de Hengchun, defendeu o relaxamento das proibições de travessia para Taiwan, e inseriu Taiwan na imaginação da corte Qing sobre defesa costeira e sistema provincial. No entanto, quando estradas, fortalezas e templos se materializaram, as terras e a autonomia dos povos indígenas também foram rearranjadas.'
+title: 'Shen Baozhen: Uma bateria, uma estrada de montanha e a Taiwan que a dinastia Qing foi forçada a enxergar'
+description: 'O Comissário Imperial de Defesa Marítima enviado para Taiwan após o Incidente de Mudan, que outrora presidiu o Arsenal Naval de Fuzhou. Após chegar a Anping em junho de 1874, ele transformou uma crise diplomática em medições, construção de cidades, criação de condados e estradas militares: construiu a Fortaleza Yizai, estabeleceu o condado de Hengchun, promoveu a abertura de três rotas de montanha no interior e solicitou a construção de um santuário para Zheng Chenggong. Este conjunto de obras de governança integrou Taiwan de forma mais sólida ao mapa nacional da dinastia Qing, mas também comprimiu a autonomia dos povos indígenas. Ele não chegou a ver a criação da província de Taiwan, mas escreveu as razões para o sistema provincial em seus relatórios imperiais — uma bateria que conecta a história de Taiwan sendo re-medida pelo Estado no final da dinastia Qing.'
 date: 2026-08-16
 category: 'People'
-subcategory: '歷史人物'
 tags:
   [
     'Shen Baozhen',
-    'Estaleiro Naval de Fujian',
+    'Arsenal Naval de Fujian',
     'Incidente de Mudan',
-    'Abrir as Montanhas e Pacificar os Aborígenes',
-    'Fortaleza Yizai Jincheng',
-    'Taiwan da Era Qing',
+    'Abertura de Montanhas e Pacificação de Povos Indígenas',
+    'Fortaleza Yizai',
+    'Taiwan da Dinastia Qing',
   ]
+subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
@@ -20,30 +20,30 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'People/沈葆楨.md'
-sourceCommitSha: 'c715b43d5'
-sourceContentHash: 'sha256:0db6c2a854c9d1f9'
-sourceBodyHash: 'sha256:619269e5a282feaa'
-translatedAt: '2026-09-12T11:18:08+08:00'
+sourceCommitSha: 'e84540fcbc'
+sourceContentHash: 'sha256:44021d61f9820efb'
+sourceBodyHash: 'sha256:139bdaad2a6961fb'
+translatedAt: '2026-11-29T04:27:27.965327+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Em 17 de junho de 1874, Shen Baozhen chegou a Anping, assumindo a missão da corte Qing de defesa costeira e diplomacia em Taiwan após o Incidente de Mudan.[^4] Nos anos seguintes, surgiram em Tainan a Fortaleza Yizai Jincheng, a cidade do condado de Hengchun, estradas para o interior montanhoso e novos mapas de levantamento.[^1] [^2] [^4] Essas instalações fixaram Taiwan mais firmemente no mapa nacional da corte Qing, e também nos confrontam com uma questão incômoda: para quem, afinal, as estradas modernas foram abertas?
+> **Resumo em 30 segundos:** Em 17 de junho de 1874, Shen Baozhen chegou a Anping para assumir as tarefas de defesa costeira e diplomacia em Taiwan após o Incidente de Mudan. [^4] Nos anos seguintes, surgiram sucessivamente a Fortaleza Yizai Jincheng em Tainan, a cidade do condado de Hengchun, as estradas que levavam ao interior da ilha (o "lado traseiro") e novos mapas cartográficos. [^1] [^2] [^4] Essas instalações integraram Taiwan de forma mais sólida ao mapa nacional da dinastia Qing, mas também nos fazem confrontar uma questão desconfortável: para quem, afinal, as estradas da modernização estão sendo abertas?
 
-| Tempo     | Momentos-chave de Shen Baozhen com Taiwan e a Administração Naval                                                                                                                                                               |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1847      | Aprovado no exame _jinshi_, ingressa no sistema burocrático Qing.[^1]                                                                                                                                                           |
-| 1865      | Após falecimento da mãe, retorna a Fuzhou para luto; Zuo Zongtang o convida para dirigir o Estaleiro Naval de Fuzhou.[^9]                                                                                                       |
-| 1874      | Após o Incidente de Mudan, é enviado a Taiwan para tratar de defesa costeira, assuntos militares e negociações com o Japão.[^3] [^4]                                                                                            |
-| 1875      | Planejamento do estabelecimento do condado de Hengchun, avanço das três estradas para o interior, propostas de abertura de proibições e construção de templo a Zheng Chenggong apresentadas em sequência.[^1] [^11] [^12] [^13] |
-| 1876      | Conclusão da fortaleza de Erkunshen em Anping, posteriormente chamada Yizai Jincheng.[^2]                                                                                                                                       |
-| 1879/1885 | Falecimento de Shen Baozhen; seis anos depois Taiwan torna-se província, dando continuidade a parte dos debates sobre sistema provincial e governança de fronteira.[^1] [^11] [^15] [^16]                                       |
+| Ano       | Momentos cruciais de Shen Baozhen com Taiwan e a política naval                                                                                                                                                                      |
+| :-------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1847      | Aprova no exame _jinshi_, ingressando na burocracia da dinastia Qing. [^1]                                                                                                                                                           |
+| 1865      | Após o falecimento de sua mãe, retorna a Fuzhou para o período de luto; Zuo Zongtang o recruta para dirigir o Bureau de Construção Naval de Fuzhou. [^9]                                                                             |
+| 1874      | Após o Incidente de Mudan, recebe ordens para ir a Taiwan tratar da defesa costeira, assuntos militares e negociações com o Japão. [^3] [^4]                                                                                         |
+| 1875      | Propõe sucessivamente o planejamento do condado de Hengchun, o avanço das três estradas para o interior, o fim das proibições de exploração de terras e a construção de um templo em honra a Zheng Chenggong. [^1] [^11] [^12] [^13] |
+| 1876      | Conclusão da Fortaleza Erkun, posteriormente chamada de Yizai Jincheng. [^2]                                                                                                                                                         |
+| 1879/1885 | Morte de Shen Baozhen; seis anos depois, Taiwan é elevada à categoria de província, dando continuidade a debates sobre o sistema provincial e a governança de fronteiras. [^1] [^11] [^15] [^16]                                     |
 
-Em 17 de junho de 1874, Shen Baozhen chegou a Anping. Três meses depois, iniciou-se a construção da fortaleza de Erkunshen em Tainan-Anping. Em 1876, os quatro caracteres "Yizai Jincheng" foram gravados no portão da cidade.[^1] [^2] Uma mesma pessoa, uma fortaleza e uma estrada para o interior montanhoso conectam um segmento da história de Taiwan no final da dinastia Qing que raramente aparece no mesmo mapa.
+Em 17 de junho de 1874, Shen Baozhen chegou a Anping. Três meses depois, a construção da Fortaleza Erkun começou em Anping, Tainan. Em 1876, as quatro palavras "Yizai Jincheng" (Fortaleza de Ouro por Cem Anos) foram gravadas no portão da cidade. [^1] [^2] Uma única pessoa, uma fortaleza e uma estrada montanhosa para o interior conectaram um período da história de Taiwan no final da dinastia Qing que raramente é colocado em um mesmo mapa.
 
-![Retrato de Shen Baozhen, c. 1870](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
+![Retrato de Shen Baozhen, por volta de 1870](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
 
-_Imagem: Retrato de Shen Baozhen, c. 1870. Fonte: [página do arquivo Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); página indica domínio público[^6]._
+_Foto: Retrato de Shen Baozhen, por volta de 1870. Fonte: [Página do arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); indicado como domínio público[^6]._
 
-📝 **Nota do curador:** O mais importante para recordar sobre Shen Baozhen não são os poucos sítios históricos que deixou em Taiwan, mas o fato de ter traduzido uma crise diplomática em levantamento topográfico, construção de fortalezas, estabelecimento de condados e estradas militares. E cada uma dessas traduções alterou as pessoas que viviam nessa terra.
+📝 **Nota do curador:** O que mais vale a pena lembrar sobre Shen Baozhen não é o fato de ele ter deixado alguns monumentos históricos em Taiwan, mas sim o modo como ele traduziu uma crise diplomática em medições, construção de cidades, criação de condados e estradas militares. E cada uma dessas "traduções" altera as pessoas que vivem na terra.
 
 ## Como um _jinshi_ entrou no estaleiro naval
 
@@ -67,17 +67,17 @@ A dificuldade do Incidente de Mudan não residia apenas no desembarque das tropa
 
 Por isso, Shen Baozhen atuou simultaneamente como comandante militar e negociador diplomático. Precisava fazer as tropas japonesas retirarem-se, mas também permitir que a corte Qing explicasse depois como governava Taiwan. O posterior estabelecimento de condados, construção de fortalezas, levantamentos e estradas foram respostas administrativas a essa questão. Elas puxaram gradualmente os lugares antes chamados de "fora da civilização" para o âmbito que a corte Qing podia descrever e reivindicar.[^4] [^14]
 
-## Primeiro, uma fortaleza na beira-mar
+## Uma bateria posicionada à beira-mar
 
-O primeiro problema concreto que Shen Baozhen enfrentou em Anping foi a falta de defesa moderna na foz do porto da capital de Taiwan. Segundo资料 da prefeitura de Tainan, a fortaleza de Erkunshen aproveitou tijolos do Forte Zeelandia, foi construída em tijolo vermelho de estilo ocidental, com fosso ao redor, concluída em 1876, armada com cinco canhões Armstrong britânicos de 18 toneladas, carregamento pela culatra.[^2]
+O primeiro problema concreto que Shen Baozhen enfrentou em Anping foi a falta de defesas modernas adequadas na entrada do porto da cidade de Taiwan (Taiwan Fu). De acordo com registros do Bureau Cultural da Prefeitura de Tainan, a Bateria de Erkunzhen foi construída com tijolos vermelhos de estilo ocidental utilizando materiais de tijolos da Fortaleza Zeelandia e cercada por um fosso protetor. Concluída em 1876, ela foi equipada com cinco canhões de carregamento frontal de 18 toneladas de fabricação britânica, modelo Armstrong. [^2]
 
 ![Entrada do portão da Fortaleza Yizai Jincheng](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg/1280px-20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg)
 
-_Imagem: Entrada do portão da Fortaleza Yizai Jincheng. Fotografia: Feng Daoming, 2018; fonte: [página do arquivo Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)[^7].\_
+_Figura: Entrada do portão da Fortaleza Yizai Jincheng. Fotografia: Feng Dao-ming, 2018; Fonte: [página de arquivo do Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)[^7].\_
 
-O significado da fortaleza não está apenas no peso dos canhões. Ela elevou a "necessidade de defender a capital de Taiwan" de uma guarnição local a um projeto de defesa costeira no qual a corte Qing precisava investir. Ao mesmo tempo, condensou em uma única construção visível em Anping o conhecimento de engenharia francês, a artilharia britânica e os talentos da Administração Naval de Fuzhou.[^4]
+O significado da bateria não residia apenas no peso dos canhões. Ela elevou a questão de "defender a cidade de Taiwan" de uma simples defesa local para um projeto de defesa costeira que a corte Qing era obrigada a investir. Ao mesmo tempo, ela concentrou o conhecimento de engenharia francês, a artilharia britânica e os talentos da Administração Naval de Fuzhou em uma única estrutura visível em Anping. [^4]
 
-📝 **Nota do curador:** A Yizai Jincheng parece um recibo do final da dinastia Qing: a corte enfim reconheceu que Taiwan não podia ser protegida apenas com as antigas guarnições, mas esse recibo também nos lembra que o Estado costuma só começar a pagar o custo por um pedaço de terra quando a crise se aproxima.
+📝 **Nota do Curador:** A Fortaleza Yizai Jincheng funciona como um recibo do final da dinastia Qing: a corte Qing finalmente reconheceu que Taiwan não poderia ser protegida apenas por antigos postos militares, mas este recibo também nos lembra que o Estado costuma começar a arcar com os custos de uma terra apenas quando a crise se aproxima.
 
 ## A corte Qing não contou apenas com armas locais
 
@@ -168,34 +168,34 @@ A crise de 1874 já terminou há muito[^4], a Yizai Jincheng permanece sob as so
 
 ## Referências
 
-[^1]: [Acervo do Museu Nacional de Belas Artes de Taiwan: Shen Baozhen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — Dados biográficos do acervo do Museu Nacional de Belas Artes de Taiwan, compilando nascimento e morte, origem _jinshi_, cargos na Administração Naval, vinda a Taiwan após o Incidente de Mudan e contexto da construção da cidade de Hengchun.
+[^1]: [Acervo do Museu Nacional de Belas Artes de Taiwan: Shen Baozhen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — Dados biográficos do acervo do Museu Nacional de Belas Artes de Taiwan, organizando o nascimento e morte de Shen Baozhen, sua origem como Jinshi (doutor acadêmico), funções na política naval, sua chegada a Taiwan após o Incidente de Mudan e o contexto da construção da cidade de Hengchun.
 
-[^2]: [Bureau Cultural da Prefeitura de Tainan: Fortaleza Yizai Jincheng](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Dados de sítio histórico da prefeitura de Tainan, explicando o contexto de construção da fortaleza de Erkunshen, conclusão em 1876, tijolo vermelho de estilo ocidental, fosso e canhões Armstrong britânicos.
+[^2]: [Departamento de Cultura do Governo Municipal de Tainan: Yizai Jincheng](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Dados históricos do Governo Municipal de Tainan, explicando o contexto da construção da Fortaleza de Erkun, sua conclusão em 1876, o uso de tijolos vermelhos de estilo ocidental, a proteção de rios e os canhões Armstrong de fabricação britânica.
 
-[^3]: [Administração do Parque Nacional de Kenting: Ventos e Nuvens do Incidente de Mudan](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Guia histórico oficial do parque nacional, compilando o incidente do navio Yamahara, 54 ryukyuanos mortos, chegada de Shen Baozhen, estabelecimento do condado de Hengchun e a Convenção de Pequim.
+[^3]: [Administração do Parque Nacional Kenting: As Nuances de Mudan](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Guia histórico oficial do parque nacional, organizando materiais históricos públicos sobre o Incidente do navio Samyuan, a morte de 54 pessoas de Ryukyu, a chegada de Shen Baozhen a Taiwan, a criação do condado de Hengchun e o Protocolo de Pequim.
 
-[^4]: [Literatura Indígena: Fontes cartográficas e exploração espacial do Incidente de Mudan (parte 2)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — Artigo da revista eletrônica do Conselho dos Povos Indígenas, analisando a vinda de Shen Baozhen, levantamentos, abertura das montanhas e pacificação, e as consequências históricas da compressão da autonomia indígena a partir de mapas, direito internacional e instalações administrativas.
+[^4]: [Documentos dos Povos Indígenas: Materiais Cartográficos e Exploração Espacial do Incidente de Mudan (Parte II)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — Artigo de periódico eletrônico do Conselho das Nações Indígenas, analisando a chegada de Shen Baozhen a Taiwan, o mapeamento, a abertura de montanhas para colonização e as consequências históricas da compressão da autonomia dos povos indígenas sob a perspectiva de mapas, direito internacional e divisões administrativas.
 
-[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — Entrada acadêmica em inglês de Emma J. Teng, fornecendo contexto de história internacional sobre a posição marítima estratégica de Taiwan, governança Qing e relações com a China moderna; este artigo usa seu resumo público e informações bibliográficas.
+[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — Verbete acadêmico em inglês de Emma J. Teng, que fornece o contexto histórico internacional sobre a posição estratégica marítima de Taiwan, a governança durante a Dinastia Qing e as relações com a China moderna; este texto utiliza seu resumo público e informações bibliográficas.
 
-[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — Página do arquivo do retrato de Shen Baozhen c. 1870, indica domínio público; ao embutir, mantém-se o link da página do arquivo e o status de licença, sem baixar ou re-hospedar a imagem.
+[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — Página de arquivo do retrato de Shen Baozhen de aproximadamente 1870, marcada como domínio público; o link para a página do arquivo e o status da licença foram mantidos ao incorporar a imagem, sem download ou salvamento separado.
 
-[^7]: [Wikimedia Commons: 20180922 億載金城.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — Imagem da fortaleza Yizai Jincheng fotografada por Feng Daoming em 2018, sob Creative Commons Attribution 4.0 International; uso requer atribuição do autor e link da licença.
+[^7]: [Wikimedia Commons: 20180922 Yizai Jincheng.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — Imagem do portão da Fortaleza Yizai Jincheng fotografada por Feng Daoming em 2018, sob licença Creative Commons Attribution 4.0 International; ao utilizar, deve-se atribuir o crédito ao autor e incluir o link da licença.
 
-[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — Mapa administrativo de Taiwan em 1875 pelo autor Liaon98, sob Creative Commons Attribution-ShareAlike 3.0 Taiwan; uso requer atribuição do autor, fonte e licença mesma ou compatível.
+[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — Mapa das divisões administrativas de Taiwan sob o governo Qing em 1875, criado pelo autor Liaon98, sob licença Creative Commons Attribution-ShareAlike 3.0 Taiwan; ao utilizar, deve-se atribuir o crédito ao autor, a fonte e compartilhar sob a mesma licença ou compatível.
 
-[^9]: [Governo Municipal de Fuzhou: Shen Baozhen: Pioneiro da Modernização de Taiwan](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Dados culturais do governo de Fuzhou, complementando a relação familiar com Lin Zexu, luto em 1865, recrutamento por Zuo Zongtang, Escola da Administração Naval de Fuzhou e sistema de estudos no exterior.
+[^9]: [Governo Municipal de Fuzhou: Shen Baozhen: Pioneiro da Modernização de Taiwan](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Dados culturais do Governo Municipal de Fuzhou, complementando as relações familiares de Shen Baozhen com Lin Zexu, seu período de luto em 1865, o recrutamento por Zuo Zongtang, a Escola de Política Naval de Fuzhou e o sistema de estudos no exterior.
 
-[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — Página do monógrafo de pesquisa de David Pong, situando Shen Baozhen no contexto de longo prazo da modernização tardia Qing, construção de estaleiros e escolas.
+[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — Página do livro de pesquisa de David Pong, que situa Shen Baozhen no contexto de longo prazo da modernização da Dinastia Qing tardia e da construção de estaleiros e escolas.
 
-[^11]: [Wikisource: Memorial sobre o Planejamento Geral de Taiwan](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Texto original do memorial oficial de 1875, explicando que a abertura de estradas no interior visava prevenir perigos, o progresso das três rotas e a relação de Taiwan com Fujian em financiamento e Administração Naval.
+[^11]: [Wikisource: Memorial sobre a Estratégia Geral de Taiwan](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Texto original do memorial oficial de 1875, explicando a prioridade de abrir estradas nas montanhas para prevenção, o progresso das três rotas e a relação entre as fontes de financiamento militar de Taiwan e Fujian e a política naval.
 
-[^12]: [Wikisource: Memorial do Comissário Imperial Shen Baozhen sobre a urgente necessidade de colonização das terras traseiras de Taiwan e pedido de abertura das velhas proibições](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Texto original do memorial de 1875, listando proibições de travessia e território aborígene, e propondo atração de colonos, abertura de proibições e relaxamento das restrições de ferro e bambu.
+[^12]: [Wikisource: Memorial do Comissário Imperial da Defesa Marítima de Taiwan Shen Baozhen sobre a Necessidade Urgente de Cultivo nas Montanhas Posteriores e Pedido para Revogar Proibições Antigas](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Texto original do memorial de 1875, listando as antigas proibições na travessia de Taiwan e nas fronteiras indígenas, propondo o recrutamento para cultivo, a revogação de proibições e o relaxamento da proibição de bambu ferro.
 
-[^13]: [Wikisource: Memorial do Comissário Imperial Shen Baozhen pedindo construção de templo ao Príncipe de Yanping da dinastia Ming, Zheng Chenggong](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Texto original do memorial de 1875, apresentando o contexto político-cultural de título póstumo a Zheng Chenggong, construção de templo e ensino de lealdade.
+[^13]: [Wikisource: Memorial do Comissário Imperial da Defesa Marítima de Taiwan Shen Baozhen Solicitando a Construção de um Templo em Honra ao Príncipe de Yanping da Dinastia Ming, Zheng Chenggong](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Texto original do memorial de 1875, apresentando o contexto político-cultural da concessão de título póstumo a Zheng Chenggong, a construção do templo e a educação baseada na lealdade e justiça.
 
-[^14]: [Cambridge University Press: Recursos Globais e Preparativos de Guerra do Império Qing no Incidente de Taiwan de 1874](https://doi.org/10.1017/S1479591425100478) — Pesquisa de 2026 no _International Journal of Asian Studies_, analisando como 6.500 soldados de Huai, 15.000 fuzis Remington, empréstimos estrangeiros e aquisição global de armas compuseram conjuntamente os preparativos de guerra na crise de Taiwan.
+[^14]: [Cambridge University Press: Global Resources and the Qing Empire's War Preparations in the 1874 Taiwan Incident](https://doi.org/10.1017/S1479591425100478) — Pesquisa de 2026 publicada no 'International Journal of Asian Studies', analisando como os 6.500 soldados do Exército Huai, 15.000 rifles Remington, empréstimos estrangeiros e a aquisição global de armamentos constituíram conjuntamente os preparativos de guerra para a crise em Taiwan.
 
-[^15]: [Cambridge University Press: Desenvolvimentismo na China do Final da Dinastia Qing, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — Pesquisa de acesso aberto de 2021 no _The Historical Journal_, situando a política de Taiwan de Shen Baozhen no contexto de economia política tardia Qing de abertura de terras, estabelecimento de condados, impostos e governança de fronteira.
+[^15]: [Cambridge University Press: Developmentalism in Late Qing China, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — Pesquisa de acesso aberto de 2021 publicada no 'The Historical Journal', que insere as políticas de Shen Baozhen para Taiwan no contexto político-econômico da Dinastia Qing tardia, incluindo cultivo, divisões administrativas, impostos e governança de fronteiras.
 
-[^16]: [Banco Nacional de Memória Cultural: Prefeitura de Taiwan](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Dados do Banco Nacional de Memória Cultural do Ministério da Cultura, explicando que a Prefeitura de Taiwan existiu de 1684 a 1885 na região de Tainan, tornando-se Prefeitura de Tainan após a provincialização.
+[^16]: [National Digital Memory Bank: Prefeitura de Taiwan](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Dados do National Digital Memory Bank do Ministério da Cultura, explicando que a Prefeitura de Taiwan esteve situada na região de Tainan de 1684 a 1885, tornando-se a Prefeitura de Tainan após a criação da província de Taiwan.

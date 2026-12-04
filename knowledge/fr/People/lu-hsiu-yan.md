@@ -18,8 +18,10 @@ readingTime: 14
 lastVerified: 2026-05-03
 lastHumanReview: false
 featured: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/盧秀燕.md'
-sourceCommitSha: '4b6d28c5'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:d371b7109756e14d'
 sourceBodyHash: 'sha256:8d9608a92d5a6a0c'
 translatedAt: '2026-05-03T23:14:07+08:00'
@@ -156,7 +158,7 @@ La position politique de cette phrase était habile.
 
 À cette époque, le Yuan exécutif promouvait un budget spécial de 1 250 milliards de NT$ pour l'achat d'armes, mais le comité de procédure du Yuan législatif avait bloqué le projet pour la quatrième fois le 23 décembre 2025.[^25] Au sein du Kuomintang, il existait une version « 380 milliards + N » (axe Fu Kun-chi et Hsiu Hsiu-chu), tandis que Cheng Li-wen évoquait un « cadre de paix entre les deux rives » et des « arrangements institutionnels de prévention de la guerre » (interprétés comme un ralentissement de l'achat d'armes). Lu Hsiu-yan a proposé une fourchette intermédiaire de **800 milliards à 1 000 milliards de NT$**[^26] : supérieure à la version bleue, inférieure à la version verte, utilisant la métaphore de l'« assurance » pour cadrer la nécessité d'achat d'armes comme une gestion financière pragmatique, et non comme un combat idéologique.
 
-Son autre proposition spécifique était plus technique : « **Les sous-marins un peu plus petits, les drones devraient être agrandis.** »[^^27] L'accent mis sur les drones plutôt que sur les sous-marins dans le cadre de la puissance asymétrique était proche de la structure du « Bouclier de Taïwan » proposée par Lai Ching-te en avril 2025, mais elle ne parlait pas du côté de Lai ; elle parlait depuis la position d'une « gestionnaire pragmatique ».
+Son autre proposition spécifique était plus technique : « **Les sous-marins un peu plus petits, les drones devraient être agrandis.** »[^27] L'accent mis sur les drones plutôt que sur les sous-marins dans le cadre de la puissance asymétrique était proche de la structure du « Bouclier de Taïwan » proposée par Lai Ching-te en avril 2025, mais elle ne parlait pas du côté de Lai ; elle parlait depuis la position d'une « gestionnaire pragmatique ».
 
 Le _Liberty Times_ a qualifié cette fourchette de « sans ligne, elle joue sur tous les tableaux », « changeant plusieurs fois par jour ».[^26] Courtney Donovan Smith a observé le 25 avril dans le _Taipei Times_ qu'elle « **prépare tranquillement l'élection présidentielle** », délibérément sur une ligne modérée, contrairement aux autres politiciens qui utilisaient un langage de colère durant la grande révocation.[^28]
 

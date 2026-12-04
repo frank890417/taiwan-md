@@ -28,15 +28,19 @@ imageCredit: '4300streetcar'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Silicon_vs_GaN_30W_USB-C_chargers.jpg'
 sporeLinks:
-  [
-    "{'id': 87, 'platform': 'threads', 'date': '2026-05-25', 'url': 'https://www.threads.com/@taiwandotmd/post/DYvqEURgXm-'}",
-    "{'id': 88, 'platform': 'x', 'date': '2026-05-25', 'url': 'https://x.com/taiwandotmd/status/2058735515021783190'}",
-  ]
+  - id: 87
+    platform: 'threads'
+    date: '2026-05-25'
+    url: 'https://www.threads.com/@taiwandotmd/post/DYvqEURgXm-'
+  - id: 88
+    platform: 'x'
+    date: '2026-05-25'
+    url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '1ec0df23'
-sourceContentHash: 'sha256:8647f4437b5dfe36'
-sourceBodyHash: 'sha256:d7402441fbb7f358'
-translatedAt: '2026-08-03T15:34:38.519247+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:53204fc8cdcc05a0'
+sourceBodyHash: 'sha256:308aaeecf6d9f871'
+translatedAt: '2026-12-02T16:09:59.507812+00:00'
 ---
 
 # 반도체 산업: RCA 기술 이전에서 질화 갈륨과 양자 패키징까지, 50년 재료 혁명
@@ -246,34 +250,36 @@ TSMC의 세계화는 2020년대부터 가속되기 시작했다.
 
 경쟁자는 어떤가. 한국의 삼성은 2022-2026년 수직통합 전략에 2300억 달러를 투입하지만, 첨단 공정 수율은 여전히 TSMC에 뒤처진다[^4]. 인텔은 10나노미터에서 여러 해 막혔고, 2021년 IDM 2.0을 내세워 설계와 파운드리를 겸하려 했지만, 2025년까지 파운드리 사업은 아직 주요 고객을 확보하지 못했다. 가장 아이러니한 것은 인텔의 일부 자체 고급 칩이 오히려 TSMC에 맡겨지고 있다는 점이다.
 
-## 양자 분야의 입지는 여전히 비어 있다
+## 양자 시대의 자리는 여전히 비어 있다
 
-Nokia 3310의 충전기 출력은 4.56W였으나, 2025년의 급속 충전기는 240W에 달한다. 무려 52배 차이다. 실리콘이 이 길을 30년 동안 걸어왔다면, 질화갈륨(GaN)은 5년 만에 그 간극을 메웠다.
+Nokia 3310 충전기의 출력은 4.56W였으나, 2025년의 고속 충전기는 240W에 달한다. 무려 52배 차이다. 실리콘이 이 길을 걷는 데 30년이 걸렸다면, 질화갈륨(GaN)은 5년 만에 그 간극을 메웠다.
 
-중앙연구원(Academia Sinica) 양자 실험실의 초전도 양자 칩은 15밀리켈빈(약 -273°C) 환경에서 작동해야 한다. ITRI(공업기술연구원)가 TSMC의 28나노 공정을 이용해 제작한 제어 칩은, 이 극저온에 필요한 '제어 장비의 부피'를 건물 한 채 규모에서 작은 상자 하나 크기로 압축했다. 타이완의 반도체 역량은 양자 컴퓨터의 경계를 조금씩 넓혀가고 있다.
+중앙연구원(Academia Sinica) 양자 실험실의 초전도 양자 칩은 15밀리켈빈(약 -273°C) 환경에서 작동해야 한다. ITRI(공업기술연구원)가 TSMC의 28나노 공정을 활용해 제작한 제어 칩은, 이 극저온에 필요한 '제어 장비의 부피'를 건물 한 채 규모에서 작은 상자 하나 크기로 압축했다. 타이완의 반도체 역량은 양자 컴퓨터의 경계를 조금씩 넓혀가고 있다.
 
-하지만 이 경계가 정확히 어디인지는 아무도 명확히 말하지 못한다. 양자 비트(qubit)의 결맞음 시간(coherence time)이 15마이크로초에서 530마이크로초에 이르렀으나, 이는 시작에 불과하다. 50년 전 RCA가 파견했던 19명의 엔지니어들도 자신들의 1973년이 2025년의 2나노 공정으로 결정될 줄은 몰랐을 것이다.
+하지만 그 경계가 정확히 어디인지는 아무도 명확히 말하지 못한다. 양자 비트(qubit)의 결맞음 시간(coherence time)은 15마이크로초에서 530마이크로초 사이를 오가며, 이는 이제 시작일 뿐이다. 50년 전 RCA가 파견했던 19명의 엔지니어들도 자신들의 1973년이 2025년의 2나노 공정으로 결정될 줄은 몰랐을 것이다.
 
-'국보급 반도체(護國神山)'는 지난 50년간의 파운드리 경험을 바탕으로 현재를 지배했다. 하지만 다음 50년, 양자 시대의 파운드리 입지는 아직 타이완이 차지하지 못했다.
+'국보급 반도체 기업(護國神山)'은 지난 50년간의 파운드리 경험을 바탕으로 현재를 제패했다. 하지만 다음 50년, 양자 시대의 파운드리 자리는 타이완이 아직 차지하지 못했다.
 
-> ✦ 황런쉰의 Blackwell이 당신 머리 위의 클라우드 추론을 담당하고, 웨이퍼 제조사 GlobalWafers의 SiC 웨이퍼가 집 앞 전기차 충전기에서 열을 내며, 1974년 핀란드에서 만들어진 Sumitomo의 첫 ALD 박막이 스마트폰 칩의 게이트 절연층을 형성한다—반도체는 언제나 재료 계보 전체가 에너지 밴드갭 물리를 따라 한 단계씩 올라가는 과정이며, 이 5내은 단지 TSMC만의 것이 아니다. 다음 단계가 어디인지는 물리학이 알려주겠지만, 그 길을 오를지 말지는 타이완의 선택이다.
+> ✦ 젠슨 황의 Blackwell이 당신 머리 위의 클라우드 추론을 담당하고, GlobalWafers의 SiC 웨이퍼가 집 앞 전기차 충전기에서 열을 내며, Suntora가 1974년 핀란드에서 만든 첫 번째 ALD 박막이 당신 스마트폰 칩의 게이트 절연층을 봉인한다—반도체는 재료 계보 전체가 에너지 밴드갭 물리를 따라 한 단계씩 올라온 50년의 역사이며, 이는 결코 TSMC만의 것이 아니다. 다음 단계가 어디인지는 물리학이 알려주겠지만, 그 단계를 밟아 올라갈지 여부는 타이완의 선택이다.
 
 ---
 
 **연관 읽기**:
 
-- [타이완 기업: TSMC](/ko/economy/tsmc) — 국보급 반도체 기업의 지배구조, 재무 구조, 자본 지출 규모
-- [타이완 기업: 미디어텍](/ko/economy/mediatek) — IC 설계 선두주자가 스마트폰 칩과 AI 에지 컴퓨팅에서 입지를 확보하는 방법
-- [타이완 기업: ASE 반도체](/ko/economy/taiwan-enterprise-ase-semiconductor) — 글로벌 1위 OSAT 산업, CoWoS 외의 후공정 생태계
-- [창조자: 세기의 도박](/ko/art/mountain-makers-tsmc-documentary) — 샤오쥐전(蕭菊貞) 2025 다큐멘터리, 5년간 80명 이상의 반도체 선배들을 인터뷰하여 2026년 Purdue/Wisconsin/Michigan 등 CHIPS Act 투자 요충지를 방문하다
-- [우다유(吳大猷)](/ko/people/tai-yu-wu) — 1980년대 타이완이 반도체에 매진하던 시기, 중앙연구원 원장으로서 기초 과학의 중요성을 역설하며 타이완 과학 기술 체계의 기틀을 마련하다
-- [황충런(黃崇仁)](/ko/people/frank-huang-psmc) — PSMC/VIS의 창립자, 타사의 공정 라이선스에 의존해 자사 <0xED><0x8C><0xB9>을 세우려 했던 타이완 DRAM의 고군분투기: 시장 점유율이 23.2%에서 6.3%로 하락한, 업계에서 가장 덜 회자되는 이야기
-- [타이완 로봇 산업](/ko/technology/taiwan-robotics-industry) — 반도체 세계 1위의 섬, 왜 로봇 시대에는 뒤처진 학생인가? NCAIR 출범을 통해 본 산업 단절 현상
-- [타이완 주식 및 자본 시장](/ko/economy/taiwan-stock-market) — 타이완 증시를 202ck년 세계 6위 규모로 떠받치는 공급망 생태계가 자본 시장에 나타나는 방식
-- [타이완 텅스텐 공급망](/ko/technology/taiwan-tungsten-supply-chain) — 육불화텅스텐(WF6)이 컨택 홀과 3D NAND의 선폭을 채우는 과정, 텅스텐 광산은 없지만 재활용 정련을 통해 이 소재 공급망의 중류를 점유한 타이완
-- [타이완 AI 아카데미](/ko/technology/taiwan-ai-academy) — AIA가 8년간 양성한 만 명의 AI 엔지니어들이 어떻게 기존 반도체 ICT 체계로 돌아와 타이완의 소프트웨어 역량을 보강할 것인가
-- [Computex: 세계 3대 IT 전시회 중 두 곳을 확보하고, 남은 하나는 타이베이에서 열린다](/ko/technology/computex) — TSMC의 CoWoS와 첨단 공정 기술이 매년 5월 말, 45년 역사의 타이베이 컴퓨텍스에서 글로벌 AI 거물들과 만나는 현장
-- [타이완 과학단지](/ko/technology/science-park-development) — 신주, 타이난, 타이중의 세 과학단지, 반도체 클러스터의 물리적 기반이자 '실드(Silicon Shield)'의 지리적 중심지
+- [타이완 산업 특집](/industry/) — 공식 통계로 그려낸 산업 구조: 수출과 GDP 70년사, 과학단지, 각 현·시별 공장, 역대 시가총액 상위 10개 기업, 그리고 6가지 공공 논쟁에 대한 각계의 입장
+- [공급망 지도](/industry/supply-chain-map/) — 반도체, AI 서버, 텅스텐 세 가지 체인: 어떤 기업이 타이완에 있고, 어느 단계가 해외에 의존하는지 단계별로 살펴보기
+- [타이완 기업: TSMC](/ko/economy/tsmc) — 국보급 반도체 기업의 기업 지배구조, 재무 구조, 자본 지출 규모
+- [타이완 기업: MediaTek](/ko/economy/mediatek) — IC 설계 선두주자가 스마트폰 칩과 AI 에지 컴퓨팅 분야에서 어떻게 입지를 다지는가
+- [타이완 기업: ASE Group](/ko/economy/taiwan-enterprise-ase-semiconductor) — 반도체 패키징 및 테스트(OSAT) 분야 세계 1위, CoWoS 이외의 후공정 생태계
+- [造山者：世紀的賭注 (조산자: 세기의 도박)](/ko/art/mountain-makers-tsmc-documentary) — 샤오쥐전(蕭菊貞)의 2025년 다큐멘터리, 5년간 80명 이상의 반도체 선배들을 인터뷰하고 2026년 Purdue, Wisconsin, Michigan 등 CHIPS Act 투자 거점 세 곳을 방문하다
+- [우다여우(吳大猷)](/ko/people/tai-yu-wu) — 1980년대 타이완이 반도체에 매진하던 시기, 중앙연구원 원장으로서 기초 과학의 중요성을 역설하며 타이완 연구 체계의 기틀을 마련하다
+- [황충런(黃崇仁)](/ko/people/frank-huang-psmc) — Powerchip/PSMC 창립자, 타사의 공정 라이선스를 활용해 자체 팹을 세우며 DRAM 시장을 개척한 길: 시장 점유율이 23.2%에서 6.3%로 떨어진 과정은 이 산업에서 가장 적게 회자되는 대목이다
+- [타이완 로봇 산업](/ko/technology/taiwan-robotics-industry) — 반도체 세계 1위의 섬인 타이완은 왜 로봇 시대에는 뒤처진 학생인가? NCAIR 출범을 통해 본 산업 단절 문제
+- [타이완 주식 시장과 자본 시장](/ko/economy/taiwan-stock-market) — 타이완 증시가 2026년 세계 6위 규모로 성장할 수 있게 뒷받침하는 공급망 생태계가 자본 시장에 어떻게 나타나는가
+- [타이완 텅스텐 공급망](/ko/technology/taiwan-tungsten-supply-chain) — 육불화텅스텐(WF6)으로 컨택 홀과 3D NAND 패턴을 채우다, 타이완은 텅스텐 광산이 없지만 재활용 기술로 이 소재 공급망의 중류를 점유하다
+- [타이완 인공지능 학교](/ko/technology/taiwan-ai-academy) — AIA에서 8년간 훈련받은 만 명의 AI 엔지니어들이 어떻게 기존 반도체 ICT 체인으로 돌아와 타이완의 소프트웨어 역량을 보강하는가
+- [Computex: 세계 3대 IT 전시회 중 두 곳을 확보하고, 남은 하나는 타이베이에서 열린다](/ko/technology/computex) — TSMC가 만든 첨단 칩들이 결국 이 타이베이 컴퓨터 전시회의 파운드리 부스에서 AI 서버 한 카트 분량으로 변모하는 모습
+- [타이완 과학단지](/ko/technology/science-park-development) — 신주, 타이난, 중부의 세 과학단지, 반도체 클러스터의 물리적 거점이자 '실리콘 실드(Silicon Shield)'의 지리적 중심지
 
 ## 이미지 출처
 

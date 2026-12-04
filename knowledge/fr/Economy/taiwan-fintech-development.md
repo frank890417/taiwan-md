@@ -18,8 +18,10 @@ featured: false
 lastVerified: 2026-04-06
 lastHumanReview: false
 readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Economy/台灣金融科技發展.md'
-sourceCommitSha: '4dd14cf66'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:4a1f10aaddce056e'
 sourceBodyHash: 'sha256:7f55fdd7f7687d07'
 translatedAt: '2026-09-17T22:53:23.092353+00:00'
@@ -66,7 +68,7 @@ Sur le papier, c'est séduisant, mais en pratique, l'exécution est plus conserv
 
 Joinvest est l'un des rares cas de réussite ayant « gradué » du bac à sable — cette entreprise propose une plateforme d'achat groupé d'obligations, permettant aux particuliers d'investir conjointement dans des obligations normalement réservées aux professionnels. Entrée en expérimentation en 2021, elle a obtenu l'approbation de la FSC, qui a jugé le projet « innovant et favorisant l'inclusion financière », entraînant une modification des _Normes d'établissement des courtiers en valeurs mobilières_. [^8]
 
-Mais les chiffres de l'autre côté sont moins reluisants. Sept ans après le lancement du bac à sable, le nombre d'expérimentations approuvées reste faible, et celles ayant réellement abouti à une modification réglementaire sont encore plus rares. Les critiques affirment que le seuil d'entrée est trop élevé, l'examen trop lent et la période d'essai trop courte, transformant ce système en un dispositif « qui semble ouvert, mais qui est en réalité conservateur ». [^］
+Mais les chiffres de l'autre côté sont moins reluisants. Sept ans après le lancement du bac à sable, le nombre d'expérimentations approuvées reste faible, et celles ayant réellement abouti à une modification réglementaire sont encore plus rares. Les critiques affirment que le seuil d'entrée est trop élevé, l'examen trop lent et la période d'essai trop courte, transformant ce système en un dispositif « qui semble ouvert, mais qui est en réalité conservateur ». [^9]
 
 > « Le bac à sable réglementaire de Taïwan est l'un des cadres juridiques les plus complets au monde, mais le problème ne réside pas dans le cadre, mais dans la vitesse d'exécution. »
 > — Chambers and Partners, _Fintech 2025: Taiwan_ [^9]

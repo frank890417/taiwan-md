@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T23:26:32+08:00'
+translatedAt: '2026-11-28T22:16:07.421173+00:00'
 ---
 
-Am 23. März 1996 wählten die Bürger Taiwans zum ersten Mal direkt den Präsidenten und den Vizepräsidenten. An diesem Tag gaben 10,88 Millionen Menschen ihre Stimme ab, was einer Wahlbeteiligung von 76,04 % entsprach. Lee Teng-hui (李登輝) und Lien Chan (連戰) erhielten 54 % der Stimmen. [^1][^13] Am selben Tag erhöhten die Truppen auf Kinmen unter dem militärischen Druck Chinas ihre Alarmbereitschaft; Wahlurnen und militärische Krise traten an demselben Morgen gleichzeitig in der Realität Taiwans auf. [^2]
+Am 23. März 1996 wählten die Bürger Taiwans erstmals direkt ihren Präsidenten und Vizepräsidenten. An diesem Tag gaben 10,88 Millionen Menschen ihre Stimme ab, die Wahlbeteiligung betrug 76,04 %. Lee Teng-hui und Lien Chan erhielten 54 % der Stimmen.[^1][^13] Am selben Tag befand sich die Garnison von Kinmen unter chinesischem militärischem Druck weiterhin in erhöhter Alarmbereitschaft – Wahlurnen und Militärkrise erschienen gleichzeitig in der taiwanesischen Realität an einem einzigen Morgen.[^2]
 
-Bei dieser Wahl gab es vier Paare von Präsident- und Vizepräsidentenkandidaten: Lee Teng-hui und Lien Chan von der Kuomintang (KMT), Peng Ming-min (彭明敏) und Hsieh Chang-ting (謝長廷 von der DPP), sowie die parteilosen Kandidaten Lin Yang-gang (林洋港) mit Hao Pei-tsun (郝柏村) und Chen Li-an (陳履安) mit Wang Ching-feng (王清峰). [^1] Oberflächlich betrachtet war dies eine Präsidentschaftswahl; tiefergehend betrachtet war es ein institutioneller Umzug, der die Frage „Wer hat das Recht, über die Staatsführung zu entscheiden“ vom Sitzungssaal der Nationalversammlung in die Hände des Volkes verlagerte.
+Bei dieser Wahl traten vier Präsidentschafts-Vizepräsidentschafts-Tickets an: Lee Teng-hui und Lien Chan für die Kuomintang (KMT), Peng Ming-min und Frank Hsieh für die Demokratische Fortschrittspartei (DPP), sowie die beiden parteilosen Tickets Lin Yang-kang und Hau Pei-tsun sowie Chen Li-an und Wang Ching-feng.[^1] Oberflächlich betrachtet war es eine Präsidentschaftswahl; tiefer blickt man, war es ein systemischer Umzug, der die Frage „Wer hat das Recht, den Staatsführer zu bestimmen?“ aus dem Saal der Nationalversammlung in die Hände des Volkes verlegte.
 
-![Porträt von Präsident Lee Teng-hui als visuelle Orientierung für die politische Figur der ersten Direktwahl 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Porträt von Präsident Lee Teng-hui. Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png, Urheber/Quelle: Büro des Präsidenten der Republik China (Taiwan); Nutzung gemäß den öffentlichen Informationen der Regierungswebsite gestattet; der Artikel enthält lediglich Zuschnitte und Größenanpassungen.\_
+![Porträt von Präsident Lee Teng-hui als visuelle Wegmarke für die erste direkte Präsidentschaftswahl 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_Porträt von Präsident Lee Teng-hui. Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), Autor/Quelle: Präsidialamt der Republik China (Taiwan); gemäß Regierungswebsite-Offenlegungsankündigung zur Nutzung erlaubt, Artikel nur beschnitten und größenangepasst.\_
 
-> **📝 Anmerkung des Kurators:** Das gewichtigste Bild der taiwanischen Demokratie ist nicht unbedingt eine Rede auf einer Bühne; manchmal ist es ein gefaltetes, abgegebenes Stimmzettel-Papier, das endlich beweist, dass „das Volk“ kein bloßer Begriff mehr ist, der nur repräsentiert wird.
+> **📝 Kuratorennotiz:** Das gewichtigste Bild der taiwanesischen Demokratie ist nicht unbedingt die Rede auf der Bühne; manchmal ist es ein gefaltetes, mit einem Stempel versehenes Stück Papier, das endlich beweist, dass das „Volk“ nicht mehr nur ein Substantiv für die Vertretenen ist.
 
 ## Vor einer Stimmzettel: Wie der Präsident früher zustande kam
 

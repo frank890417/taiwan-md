@@ -1,6 +1,6 @@
 ---
-title: 'Kuo Hong-chih: Taiwans erster MLB-Heimtritt und Allstar, der Ellbogen sagt nicht, aber er wirft weiter'
-description: 'Geboren am 23. Juli 1981, ist Kuo Hong-chih der vierte taiwanesische Spieler, der die MLB erreichte, und der erste, der einen Home Run schlug und zum MLB Allstar gewählte wurde. In den Los Angeles Dodgers war er ein wichtiger Linkshänder im Bullpen, 2010 mit einer ERA von 1.20, aber die Ellbogenverletzungen zwangen ihn immer wieder zum Stopp, doch jedes Mal kehrte er zurück.'
+title: 'Chien-Ming Kuo: Taiwans erster MLB-Home-Run-Schläger und Allstar, der trotz Ellbogenproblemen weitermachte'
+description: 'Der aus Tainan stammende Linkshänder debütierte 2005 für die Los Angeles Dodgers in der MLB und war damit der vierte taiwanesische Spieler in der Major League. In einer herausragenden Saison im Jahr 2010 erzielte er einen ERA von 1,20, stellte einen MLB-Rekord auf, indem er 36 linkshändige Schlagmänner in Folge ohne Hit neutralisierte, und wurde als erster Taiwaner in das MLB All-Star Game gewählt sowie als erster taiwanesischer Spieler in der MLB einen Home Run schlug. Trotz fünf Ellbogenoperationen während seiner Karriere kehrte er nach jeder Operation zurück. Nach seinem Rücktritt widmete er sich der Baseball-Ausbildung und nutzt seine Erfahrungen mit Verletzungen als Warnung und Leitfaden für junge Pitcher.'
 date: 2026-03-19
 category: 'People'
 tags: ['Sport', 'Baseball', 'MLB', 'Dodgers', 'Linkshänder']
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-11-29T04:41:33.416101+00:00'
 ---
 
 # Kuo Hong-chih: Taiwans erster MLB-Heimtritt und Allstar, der Ellbogen sagt nicht, aber er wirft weiter

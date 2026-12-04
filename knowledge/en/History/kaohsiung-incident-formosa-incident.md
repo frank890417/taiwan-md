@@ -1,225 +1,190 @@
 ---
-title: 'The Kaohsiung Incident (Formosa Incident), 1979: The Military Trial That Backfired'
-description: "On December 10, 1979, a Human Rights Day rally in Kaohsiung organized by Formosa Magazine ended in clashes and more than 150 arrests. The 1980 military trial was meant to crush the opposition, but press coverage carried the defendants' words across Taiwan. Seven of the eight defendants later led the DPP, and their lawyers went on to become a president and premiers."
+title: 'The Kaohsiung Incident'
+description: "A military trial meant to crush the opposition movement instead became Taiwan's most powerful propaganda for democracy, thanks to its open proceedings and full newspaper coverage."
 date: 2026-03-31
+category: 'History'
 tags:
   [
     'History',
     'Democratization',
     'Human Rights',
-    'Non-KMT Movement',
+    'Tangwai Movement',
     'Martial Law',
   ]
 subcategory: '現代歷史'
 author: 'Taiwan.md'
-category: 'History'
-readingTime: 12
+featured: false
 lastVerified: 2026-03-31
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:b6388def07095d7a'
-sourceBodyHash: 'sha256:023966d5fd73721a'
-translatedAt: '2026-06-12T16:39:07Z'
-featured: false
-evolveHistory:
-  - date: 2026-11-04
-    action: seo
-    reason: 'SC 28 天 8,270 曝光 1 點擊；查詢「kaohsiung incident」8,113 曝光排 4.5、0 點擊，title 只寫 The Formosa Incident，沒有英文世界最常用的 Kaohsiung Incident。title 改成兩個名字並列加 1979，description 首句給日期、地點與逮捕人數。另：正文 9 個 wikilink 指向不存在的英文名（wikilink-target hard），改指 zh slug、顯示文字不變'
+sourceCommitSha: '456d0c5d3b'
+sourceContentHash: 'sha256:26e63cb539ad7891'
+sourceBodyHash: 'sha256:d01a1ac916e2c03d'
+translatedAt: '2026-12-04T05:06:43+08:00'
 ---
 
-On February 28, 1980, Lin Yi-hsiung waited for his trial at the Taipei Chingmei Military Detention Center. That day, Taipei police and intelligence personnel guarded the front door of his home on Xinyi Road all day, but no one entered. It was not until dusk that someone discovered: his 60-year-old mother, Lin You-a-mei, had been stabbed 13 times and lay dead in the basement. His 7-year-old twin daughters, Lin Liang-chun and Lin Ting-chun, each suffered a gunshot wound through the chest and back, dying on the spot. His 9-year-old eldest daughter, Lin Huan-chun, was shot six times; she miraculously survived with a backpack on her back. [^12]
+On 28 February 1980, the Kaohsiung Incident investigation hearing opened at the Jingmei Military Detention Center. Defendants' families had arrived early to observe. At noon, Lin Yi-hsiung's wife, Fang Su-min, called their home on Xinyi Road three times with no answer, so she asked Lin's secretary, Tien Chiu-chin, to check. Around 2 p.m., Tien discovered Lin's 9-year-old eldest daughter, Lin Huan-chun, lying on a bed with six stab wounds. Lin's mother, Lin You A-mei, had been stabbed 14 times and lay by the basement stairs. The 7-year-old twin daughters, Lin Liang-chun and Lin Ting-chun, had each been stabbed once and were dead at the scene. Lin Huan-chun survived after emergency treatment.[^12]
 
-That day marked the 33rd anniversary of the February 28 Incident. The killer remains unknown to this day.
+That day marked the 33rd anniversary of the 228 Incident. The killer remains unknown to this day.
 
-> **30-Second Overview:** On December 10, 1979, the Formosa Magazine Society held a World Human Rights Day rally in Kaohsiung, sparking a police-civilian conflict and leading to the arrest of over 150 people. [^1] The 1980 public military trial was an attempt by the KMT government to crush the opposition through legal means, but the media broadcast made the democratic demands of the non-KMT figures heard across Taiwan for the first time. The young lawyers who defended the defendants—Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, and Chang Chun-hsiung—later became President or Premier. Of the eight defendants, seven later served as Chairman or Acting Chairman of the Democratic Progressive Party (DPP).
+> **30-Second Overview:** On 10 December 1979, _Formosa Magazine_ held a Human Rights Day rally in Kaohsiung, triggering clashes between police and civilians. Over 150 people were subsequently arrested.[^1] The 1980 open military trial was intended by the KMT government to destroy the opposition through legal means, but extensive newspaper coverage instead broadcast the tangwai figures' democratic demands across Taiwan for the first time. The young defense lawyers — Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung — would later include a president and three premiers. Seven of the eight defendants would go on to serve as DPP chair or acting chair.[^13]
 
-## A Magazine, the Precursor to a Political Party
+## One Magazine, a Political Party's Predecessor
 
-In late 1978, a major structural hole appeared in US-Taiwan relations: the United States severed diplomatic ties with the Republic of China. Chiang Ching-kuo immediately issued an emergency decree, indefinitely postponing the scheduled supplementary election for legislative members, depriving non-KMT figures of their most important channel for political participation.
+At the end of 1978, a structural hole opened in U.S.–Taiwan relations: the United States severed diplomatic ties with the Republic of China. Chiang Ching-kuo immediately issued an emergency decree, indefinitely postponing the scheduled supplementary elections for legislative representatives, depriving tangwai figures of their most important channel for political participation.
 
-They turned to publishing magazines.
+They turned to publishing a magazine.
 
-In June 1979, the _Formosa_ Magazine Society officially launched, with Huang Hsin-chieh as publisher, Hsiao Hsin-liang as president, and Shi Ming-te as general manager. The magazine's name was taken from Li Shuang-ze's song of the same name. The 61 editorial board members gathered non-KMT figures from all over Taiwan [^1]—from the radical Shi Ming-te advocating for Taiwanese independence to the relatively moderate Kang Ning-hsiang, effectively forming a party without a name.
+In June 1979, _Formosa Magazine_ was formally established with Huang Hsin-chieh as publisher, Hsu Hsin-liang as president, and Shih Ming-teh as general manager. The name came from Lee Shuang-tze's song of the same title. The magazine rallied tangwai figures from across Taiwan[^11] — from the pro-independence radical Shih Ming-teh to the relatively moderate Kang Ning-hsiang — effectively forming a party without a name.
 
-After the magazine's launch in August, sales climbed steadily, and by October, service centers had been established in 11 cities across Taiwan. [^7] The authorities' nerves were stretched tight. Starting in September, people began smashing venues and causing trouble. On November 29, Huang Hsin-chieh's Taipei residence and the Kaohsiung service center were simultaneously smashed with axes, while the Pingtung service center was attacked with firearms, injuring one staff member.
+After its August launch, circulation climbed steadily, exceeding 80,000 copies by November.[^11] Conflict followed: on 8 September, the launch reception at the China Trust Hotel in Taipei was besieged by a mob. On 29 November, Huang Hsin-chieh's Taipei residence and district office were vandalized; the same day, the Kaohsiung office was attacked by knife-wielding assailants. On 7 December, the Pingtung office was attacked with axes, leaving one person injured.[^11]
 
-The magazine society had originally planned to hold a commemorative assembly on World Human Rights Day, December 10, in Kaohsiung. Despite receiving repeated threatening phone calls demanding cancellation, they decided to proceed with the plan.
+The magazine had planned a commemorative rally for Human Rights Day on 10 December in Kaohsiung, but its permit application was never approved. Tangwai figures decided to proceed as planned.[^1][^11]
 
-## December 10, 1979: The Da Gang Pu Roundabout in Kaohsiung
+## 10 December 1979, Kaohsiung's Dagangpu Roundabout
 
-Around 6 PM, the parade队伍 set off from the service center. The originally planned venue, Rotary Park, had been blocked, so the crowd moved to the large roundabout at the intersection of Zhongshan Road and Zhongzheng Road. Tens of thousands gathered.
+Shortly after 6 p.m., the procession departed from the district office. The original venue, Rotary Park, had been sealed off, so the crowd redirected to the large roundabout at the intersection of Zhongshan Road and Zhongzheng Road. Tens of thousands gathered.
 
-> **⚠️ Controversial Viewpoint**
-> There are different accounts of who threw the first punch that night. Official charges claimed non-KMT figures intentionally caused trouble; the non-KMT side and several eyewitnesses described that unidentified individuals wearing plain clothes and party badges infiltrated the crowd, threw eggs, and created chaos. Riot control troops gradually tightened the encirclement and deployed tear gas; after riot control vehicles entered the crowd, intense conflict between the two sides erupted. _Story_ magazine's report recorded descriptions from multiple eyewitnesses stating that someone infiltrated and struck first. [^5] Ultimately, about 100 police and military personnel were injured, and some non-KMT figures were also injured. [^1]
+> **⚠️ Contested Perspectives**
+> Who struck first that night remains disputed. The official account accused tangwai figures of deliberately instigating trouble. Another version holds: riot police advanced, riot vehicles emitted smoke triggering the first clash, followed by tear gas and scores of riot vehicles driving into the crowd, sparking more violent confrontation[^1]; there are also claims that plainclothes agents provoked speakers by throwing eggs[^7]. _The Reporter_'s video documentary notes rumors that authorities used gangsters to manufacture incidents, and that witnesses saw a group of club-wielding thugs infiltrate the procession and attack police first.[^5] Regarding casualties, officials initially claimed about 183 police and soldiers injured, no civilians injured; after skepticism, they revised the figure to over 50 injured.[^11]
 
-The conflict lasted until late at night. The next day, media coverage was overwhelmingly one-sided, labeling it a "violent incident" and "rebellion."
+The clash continued past midnight. The next day, media unanimously labeled it a "violent incident" and "rebellion."
 
 ## 26 Days on the Run
 
-Early on the morning of December 13, before dawn. A synchronized mass arrest across the island began. Non-KMT elites such as Chen Chu, Lin Yi-hsiung, Lu Hsiu-lien, and Chang Chun-hsiung were arrested in succession. Huang Hsin-chieh was arrested on the morning of the 14th after secret approval by the Legislative Yuan.
+Before dawn on 13 December, a synchronized island-wide arrest operation began. Chen Chu, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung, and other tangwai elites were detained in succession; Huang Hsin-chieh was arrested on the morning of the 14th after the Legislative Yuan secretly consented.
 
-Only Shi Ming-te escaped.
+Only Shih Ming-teh escaped.
 
-He became the headline of the evening news. The government issued a warrant, and the bounty quickly increased from 500,000 to 1 million NT dollars. [^9] His face appeared on newspapers, television, and telephone poles everywhere. Shi Ming-te relied on a network of friends to hide in various places and asked dentist Chang Wen-ying to perform plastic surgery to alter his appearance. Pastor Gao Jun-ming and Elder Lin Wen-chen of the Presbyterian Church, who assisted in hiding him, were later imprisoned for this as well.
+He became the lead story on the evening news. The government issued a wanted notice, raising the reward from NT$500,000 to NT$1 million,[^11] and his face appeared everywhere — newspapers, television, telephone poles. Shih hid through a network of friends and asked dentist Chang Wen-ying to perform plastic surgery to alter his appearance. Presbyterian Church Rev. Kao Chun-ming and Elder Lin Wen-chen, who assisted his hiding, were later imprisoned for it.[^1]
 
-26 days later, on January 8, 1980, Shi Ming-te was arrested in Taipei.
+Twenty-six days later, on 8 January 1980, Shih Ming-teh was captured in Taipei.
 
-> **✦** "Three days later, on the cold winter morning of December 13, before dawn, Shi Ming-te surprisingly escaped successfully during a detention operation where special agents had tightly surrounded his home, causing the 'An Ho Plan' previously planned by the special agent agencies to come to naught." — United Daily News (2024) [^9]
+> **✦** "Chief commander Shih Ming-teh miraculously escaped despite the intelligence agencies' tight encirclement of his home, foiling the 'Anhe Plan' the agencies had prepared in advance." — United Daily News (2024)[^9]
 
-The arrest operation ultimately implicated 152 to 156 people. [^5]
+The number of people involved in the case has two official figures from the Garrison Command: 152[^11] and 156[^3].
 
-## The Military Trial: The Defendants Said What the KMT Most Didn't Want People to Hear
+## The Military Trial: Defendants Spoke the Words the KMT Least Wanted Heard
 
-In February 1980, military prosecutors indicted Shi Ming-te, Huang Hsin-chieh, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hsiung, Chen Chu, Yao Chia-wen, and Lin Hung-hsuan on charges under "Article 2, Paragraph 1 of the Regulations for Punishing Rebellion"—intending to subvert the government by illegal means and putting it into practice, commonly known as "Article 2 Paragraph 1," carrying the death penalty. [^1]
+In February 1980, military prosecutors indicted eight people — Shih Ming-teh, Huang Hsin-chieh, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung, Chen Chu, Yao Chia-wen, and Lin Hung-hsuan — under Article 2, Paragraph 1 of the Statute for the Punishment of Rebellion: "attempting to overthrow the government by illegal means and taking action to that end," commonly called "Article 2-1," carrying a mandatory death sentence.[^1]
 
-Originally, this was supposed to be a closed-door case resolved quickly. However, overseas Taiwanese launched large-scale congressional lobbying in the US, and media outlets like CNA and BBC focused on it. Even the Chinese Communist Party's US Embassy issued a statement supporting the non-KMT figures. International pressure forced the Chiang Ching-kuo government to make an unexpected decision: a public trial. [^10]
+Originally, this should have been a swift, closed-door case. Writer Chen Wan-chen later recalled that many Taiwanese in the U.S. launched congressional lobbying; even the PRC's embassy in Washington and _People's Daily_ issued statements supporting the tangwai figures, and international pressure compelled the KMT regime to hold a public trial.[^3]
 
-On March 18, 1980, the first courtroom of the Chingmei Detention Center held sessions for nine consecutive days. [^2]
+On 18 March 1980, Courtroom One of the Jingmei Detention Center convened for nine consecutive days.[^2][^6]
 
-Chen Wan-chen, who had been involved in Taiwan's democratic movement for many years, later wrote: "In those 'Formosa Great Trial' courtroom showdowns, more Taiwanese realized that the non-KMT figures were not some kind of notorious bandits, but were only striving for democracy." [^6][^1]
+Chen Wan-chen, who spent years in Taiwan's democracy movement, later wrote: "In those courtroom confrontations of the 'Kaohsiung Grand Trial,' more Taiwanese came to see that tangwai figures were not bandits at all — their only aim was to fight for democracy."[^3]
 
-Shi Ming-te stated in court: "Taiwan should be independent, and in fact, has been independent for over thirty years; its current name is the Republic of China." He listed "party ban, press ban, martial law, and the perennial parliament" as the four major evils of Taiwan's democratization. [^1] These words spread across Taiwan through the media, achieving an effect the government had completely not anticipated.
+In court, Shih Ming-teh argued that Taiwan should be independent and had in fact been independent for over thirty years, now under the name Republic of China. He also identified "party ban, press ban, martial law, and the ten-thousand-year legislature" as the "four great harms to Taiwan's democratization."[^3][^4] These words spread across Taiwan via newspapers, with an effect the government never anticipated.[^6]
 
-On April 5, 1980, the military judgment was issued: Shi Ming-te received life imprisonment, Huang Hsin-chieh 14 years, and the other six received 12 years each. Under international pressure, Shi Ming-te's death sentence was commuted. [^10][^2]
+On 18 April, the military verdict was announced: Shih Ming-teh received life imprisonment; Huang Hsin-chieh, 14 years; the other six, 12 years each.[^11][^15] The indictment's "Article 2-1" carried only the death penalty; the harshest sentence handed down was life imprisonment.[^1] Some reports state Shih was originally sentenced to death and commuted to life under international pressure.[^3][^11]
 
-| Defendant         | Sentence              |
-| ----------------- | --------------------- |
-| Shi Ming-te       | Life Imprisonment     |
-| Huang Hsin-chieh  | 14 Years Imprisonment |
-| Lin Yi-hsiung     | 12 Years Imprisonment |
-| Lu Hsiu-lien      | 12 Years Imprisonment |
-| Chang Chun-hsiung | 12 Years Imprisonment |
-| Chen Chu          | 12 Years Imprisonment |
-| Yao Chia-wen      | 12 Years Imprisonment |
-| Lin Hung-hsuan    | 12 Years Imprisonment |
+| Defendant        | Sentence          |
+| ---------------- | ----------------- |
+| Shih Ming-teh    | Life imprisonment |
+| Huang Hsin-chieh | 14 years          |
+| Lin Yi-hsiung    | 12 years          |
+| Lu Hsiu-lien     | 12 years          |
+| Chang Chun-hung  | 12 years          |
+| Chen Chu         | 12 years          |
+| Yao Chia-wen     | 12 years          |
+| Lin Hung-hsuan   | 12 years          |
 
-## The Lin Family Mansion Massacre: February 28, 1980
+## The Lin Family Massacre: 28 February 1980
 
-Nine days before the start of the military trial, the incident mentioned at the beginning of this article occurred in Lin Yi-hsiung's home.
+Nineteen days before the public trial opened, the incident described at the beginning of this article occurred at the Lin family home.
 
-The house located on Xinyi Road in Taipei was under surveillance by intelligence personnel all day before and after the incident. At the time of the incident, no one entered. [^12]
+The Lin household was under surveillance by intelligence agencies, with phones tapped. A 2009 reinvestigation report by the Taiwan High Prosecutors Office listed four call records from the Lin residence on the day of the crime, one suspected to have been placed by the perpetrator. The report also stated there was no evidence of intelligence personnel monitoring the residence perimeter before the incident.[^12]
 
-This detail gives the words "unsolved to this day" an unspeakable weight.
-
-Lin Yi-hsiung did not know his family was dead while in prison; he was only informed two days later. He could not go back to mourn at that time. His eldest daughter, Lin Huan-chun, later lived with her mother, Fang Su-min, in the US. The Lin Family Mansion Massacre became the deepest imprint on [[林義雄|Lin Yi-hsiung]]'s political life and remains one of the heaviest unresolved cases in Taiwan's [[台灣轉型正義|Transitional Justice]] process. [^12]
+That night, Lin Yi-hsiung was released on bail.[^12] His eldest daughter, Lin Huan-chun, later went to the U.S. for studies. The Lin family massacre became the deepest scar on [Lin Yi-hsiung](/en/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/)'s lifelong political journey, and remains one of the heaviest unresolved cases in Taiwan's [transitional justice](/en/history/taiwan-transitional-justice/) process.[^12]
 
 > **📝 Curator's Note**
-> Why the Lin Family Mansion Massacre occurred on February 28 remains a mystery. Some believe it was a deliberate choice of date, others think it was a coincidence. During Taiwan's [[台灣白色恐怖|White Terror]] period, how many things happened "coincidentally"? The answer has never been found in court verdicts.
+> Why the Lin family massacre happened on 228 remains a mystery. Some believe the date was chosen deliberately; others call it coincidence. During Taiwan's [White Terror](/en/history/taiwan-white-terror/) era, how many things "just happened" to coincide so perfectly — the answers have never been found in court verdicts.
 
-## A Defense Bench That Produced a President and Three Premiers
+## One Defense Bench, Producing a President and Three Premiers
 
-When 15 defense lawyers took on the Formosa Great Trial case in 1980, they were essentially betting their political lives. In that era, defending a "rebel" was itself a declaration of political stance. [^1]
+The 15 defense lawyers who took on the Kaohsiung Grand Trial in 1980 were practically staking their political lives on it. In that era, defending "rebels" was itself a political declaration.[^11]
 
-They were: Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Ching, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu, and others.
+They were: Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Ching, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu, and several others.
 
-These people later:
+These individuals later:
 
-1. **1986/9/28** — The Democratic Progressive Party (DPP) was founded; Chiang Peng-chien was elected as the first party chairman.
-2. **1990/5/20** — Lee Teng-hui granted amnesty to Formosa political prisoners.
-3. **2000/3/18** — Chen Shui-bian was elected President of the Republic of China, the first non-KMT president.
-4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting, and Su Tseng-chang served as Premier in succession.
-5. **2019–2023** — Su Tseng-chang served as Premier again during President [[蔡英文|Tsai Ing-wen]]'s term.
+1. **10 Nov 1986** — The DPP, founded on 28 September that year, elected Chiang Peng-chien as its first chair[^13]
+2. **20 May 1990** — Lee Teng-hui pardoned the Kaohsiung political prisoners
+3. **18 Mar 2000** — Chen Shui-bian elected President of the Republic of China, the first non-KMT president
+4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting, and Su Tseng-chang successively served as premier
+5. **2019–2023** — Su Tseng-chang served as premier again under President [Tsai Ing-wen](/en/people/tsai-ing-wen/)
 
-Chen Shui-bian took on the defense of Huang Hsin-chieh. The person he defended later became the third chairman of the DPP.
+Chen Shui-bian defended Huang Hsin-chieh, who later became the DPP's third chair.
 
-At the same time, of the eight defendants, all seven except Lin Hung-hsuan served as Chairman or Acting Chairman of the DPP after their release. Lu Hsiu-lien later served two terms as Vice President, [[陳菊|Chen Chu]] served as Mayor of Kaohsiung for 12 years before becoming President of the Control Yuan, and Yao Chia-wen served as President of the Examination Yuan. [^3]
+Meanwhile, of the eight defendants, all except Lin Hung-hsuan went on to serve as DPP chair or acting chair after their release.[^13] Lu Hsiu-lien became vice president for two terms; [Chen Chu](/en/people/chen-chu-democracy-activist/) served 12 years as Kaohsiung mayor before becoming Control Yuan president; Yao Chia-wen became Examination Yuan president.[^3]
 
-Academician Wu Nai-te of the Academia Sinica analyzed: "In the years following the 'Formosa Incident,' the KMT's authoritarian regime was at its most fragile. Leaving the UN and establishing diplomatic relations with the US deprived the KMT's authoritarian system of legitimacy; since recovering the mainland was impossible, according to the Constitution and its Three Principles of the People, the parliament must be fully re-elected, and martial law must be lifted." (Quote from BBC Chinese, 2019) [^3]
-
-> **📝 Curator's Note**
-> Taiwan's [[台灣民主轉型|Democratic Transition]] has a peculiar path: the one who finally pushed for the lifting of martial law was Chiang Ching-kuo himself, rather than street pressure forcing him to fall. The Formosa Incident initiated a contradictory process—it imprisoned almost all non-KMT elites, yet simultaneously brought Taiwanese people into public discussion for the first time about "I want to vote, I want to publish newspapers freely, I want real elections."
-
-## Ripples of Democratization: Echoes of the 1980s
-
-After the Formosa Incident, the families of the convicts and defense lawyers filled the political vacuum left by the imprisonment of political figures by "running for office." In the 1981 county and city mayor elections, Fang Su-min (Lin Yi-hsiung's wife), Hsu Jung-shu (Chang Chun-hsiung's wife), Chen Shui-bian, and others ran for office as family members or lawyers, stirring up even greater opposition energy. [^6]
-
-This path ultimately led to:
-
-- September 28, 1986: The Democratic Progressive Party announced its establishment at the Taipei Grand Hotel in Taipei while martial law was still in effect.
-- July 1987: [[戒嚴時期|Taiwan lifted martial law]] that had lasted for 38 years.
-- 1988: The press ban was lifted; [[李登輝|Lee Teng-hui]] succeeded as President.
-- 1990: Formosa political prisoners were granted amnesty.
-- 1996: The first direct presidential election.
-
-The incident's influence also extended to the cultural sphere. An excerpt from _The Reporter_ points out that many writers in the cultural circle turned to local concerns and human rights literature after the Formosa Incident, becoming an important driving force for the local literature movement in the 1980s. [^8]
-
-## Shi Ming-te's Later Years: The Other Side of a Hero
-
-Shi Ming-te served 10 years in prison for the Formosa Incident, spending the most important years of his life in jail. After his release, he became the DPP chairman and was called "Taiwan's Mandela" by many. [^4]
-
-Then, in 2006, he did something that caused almost all his former comrades to turn against him.
-
-Believing that then-President Chen Shui-bian was involved in corruption, he mobilized one million people to donate 100 NT dollars each, launching the "Million People Anti-Corruption Anti-Chen Movement," bringing the Red Shirts to sit in silence on Ketagalan Boulevard for several consecutive months. He broke with Chen Shui-bian and almost drew a clear line with the entire DPP.
-
-> **⚠️ Controversial Viewpoint**
-> Shi Ming-te's supporters believe his stance throughout his life was consistent—fighting dictators, regardless of the color of clothes they wear. Critics argue that his anti-Chen actions objectively assisted the KMT's return to power, betraying the ideals they shared in prison. BBC Chinese recorded words he wrote in 2019: "Forty years have passed. Today's KMT members are not the oppressors of the past; hostility remains. Today's DPP members are rarely the fighters of the past; hatred still burns." [^3] Shi Ming-te passed away on January 15, 2024, at the age of 83. [^3][^4]
-
-In the many stories of Taiwan politics, Shi Ming-te's life trajectory is somewhat rare—he is not a symbol; he is a living contradiction.
-
-## Formosa Station: A Place Name Walked Through by 18,000 People Daily
-
-The Kaohsiung MRT Orange Line intersection station, built on the site of the former Da Gang Pu Roundabout, is named "Formosa Station." The station's dome features a "Dome of Light" depicted in stained glass, with a diameter of about 30 meters and an area of about 660 square meters, making it one of the most representative public artworks of the Kaohsiung MRT. [^11]
-
-About 18,000 passengers walk under that dome every day, most just transferring lines. [^11]
-
-Students in the [[太陽花學運|Sunflower Student Movement]] who occupied the Legislative Yuan in 2014 cited "the right of the people to resist injustice." That lineage traces back to the night of December 10, 1979, when a group of people at the large roundabout said "lift martial law, lift the party ban," only to receive tear gas and over ten years of imprisonment.
-
-The killer in the 1980 Lin Family Mansion Massacre was never found.
+Academia Sinica researcher Wu Nai-teh analyzed: "The years following the 'Kaohsiung Incident' were also the KMT authoritarian regime's most vulnerable. Withdrawal from the UN and the establishment of U.S.–PRC diplomatic relations stripped the KMT's authoritarian system of legitimacy; since retaking the mainland was impossible, under the Constitution and its Three Principles of the People, the legislature had to be fully re-elected and martial law had to be lifted." (BBC Chinese, 2019)[^3]
 
 > **📝 Curator's Note**
-> The most difficult part of Taiwan's transitional justice is not pursuing those who "did what," but reconstructing the scene of "why no one said anything." Who ignited the conflict in the Formosa Incident? Who is the killer in the Lin Family Mansion Massacre? The answers to these questions may never be found in court, but they remain inescapable topics for how a society honestly faces its past.
+> Taiwan's [democratization](/en/history/taiwan-democratization/) followed a peculiar path: the person who ultimately lifted martial law was Chiang Ching-kuo himself, not direct pressure from the streets forcing his downfall. The Kaohsiung Incident opened a contradictory process — it imprisoned nearly the entire tangwai elite, yet simultaneously brought Taiwanese people into a public discussion for the first time: "I want to vote, I want a free press, I want real elections."
+
+## Ripples of Democratization: Echoes in the 1980s
+
+After the Kaohsiung Incident, families of the imprisoned and defense lawyers filled the political vacuum left by jailed leaders by running for office.[^1] In the late 1980 supplementary elections for central representatives, Yao Chia-wen's wife Chou Ching-yu, Chang Chun-hung's wife Hsu Jung-shu, and Huang Hsin-chieh's younger brother Huang Tien-fu all won seats as legislators or National Assembly delegates with high votes.[^6]
+
+This trajectory ultimately led to:
+
+- 28 September 1986 — The Democratic Progressive Party was founded at the Taipei Grand Hotel while martial law was still in effect
+- July 1987 — [Taiwan lifted 38 years of martial law](/en/history/martial-law-era/)
+- 1988 — Press ban lifted; [Lee Teng-hui](/en/people/lee-teng-hui/) assumed the presidency
+- 1990 — At his inauguration, Lee Teng-hui announced amnesty for Kaohsiung political prisoners; Shih Ming-teh refused, demanding unconditional release[^4]
+- 1996 — First direct presidential election
+
+## Shih Ming-teh's Later Years: The Other Side of a Hero
+
+Shih Ming-teh served 10 years for the Kaohsiung Incident, spending the prime of his life in prison. After release, he became DPP chair and was hailed by many as "Taiwan's Mandela."[^4]
+
+Then, in 2006, he did something that alienated nearly all his former comrades.
+
+Believing then-President Chen Shui-bian was corrupt, he launched the "Million Voices Against Corruption, President Chen Must Go" campaign, soliciting NT$100 donations per person, and led the "Red Shirt Army" in a months-long sit-in on Ketagalan Boulevard. He broke with Chen Shui-bian and drew a line between himself and almost the entire DPP.
+
+> **⚠️ Contested Perspectives**
+> Shih's supporters argue his lifelong stance was consistent — opposing dictators regardless of what color they wore. Critics contend his anti-Chen campaign objectively helped the KMT return to power, betraying the ideals of those who went to prison with him. BBC Chinese recorded his 2019 words: "Forty years have passed. Today's KMT are not yesterday's oppressors, yet hostility remains. Today's DPP are few who were yesterday's fighters, yet hatred still burns."[^3] Shih Ming-teh passed away on 15 January 2024, aged 83.[^3][^4]
+
+In Taiwan's many political stories, Shih Ming-teh's life trajectory is rare — he was not a symbol, but a living contradiction.
+
+## Formosa Boulevard Station: A Dome of Light Beneath the Roundabout
+
+The Kaohsiung Metro Orange-Red Line interchange station, built on the original site of the Dagangpu Roundabout, is named "Formosa Boulevard Station." Its colored-glass public artwork, the "Dome of Light," spans 30 meters in diameter and covers 660 square meters.[^14]
+
+The killer in the 1980 Lin family massacre has never been found.
+
+> **📝 Curator's Note**
+> The hardest part of Taiwan's transitional justice is not prosecuting those who "did something," but reconstructing the scenes where "no one said anything." Who ignited the Kaohsiung Incident clash? Who killed the Lin family? The answers may never be found in court, but these questions remain unavoidable homework for a society seeking to honestly face its past.
 
 ---
 
 ## References
 
-[^1]: [National Human Rights Memorial Database: Kaohsiung Incident (Formosa Incident)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — See original link for supplementary content
+[^1]: [National Human Rights Memory Bank: The Kaohsiung Incident (Formosa Incident)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Entry by Chen Yi-shen: rally and clash sequence, mass arrests, indictment of eight, verdict and appeal, subsequent candidacies by families and lawyers
 
-[^2]: [National Human Rights Museum: Chingmei First Courtroom](https://www.nhrm.gov.tw/information_229_80685.html) — See original link for supplementary content
+[^2]: [National Human Rights Museum: Jingmei Courtroom One (web archive, original page removed)](http://web.archive.org/web/20210514203636/https://www.nhrm.gov.tw/information_229_80685.html) — Records the 9-day military grand trial beginning 18 March 1980 in Courtroom One
 
-[^3]: [BBC Chinese: 40th Anniversary of the Formosa Incident — Reviewing Important Political Figures (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — BBC News Chinese Report
+[^3]: [BBC Chinese: 40th Anniversary of the Kaohsiung Incident — Key Political Figures (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — BBC News Chinese report
 
-[^4]: [CNA: Shi Ming-te Imprisoned for Over 25 Years in Political Black Prison, Hailed as Taiwan's Mandela (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — CNA Report
+[^4]: [Central News Agency: Shih Ming-teh, Imprisoned Over 25 Years, Hailed as Taiwan's Mandela (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — CNA report
 
-[^5]: [Story Studio: From Mass Arrest to Military Great Trial (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — See original link for supplementary content
+[^5]: [StoryStudio: From Mass Arrest to Military Grand Trial (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — See original link for supplementary details
 
-[^6]: [Taiwan Professors Association: Reflections on the Formosa Incident (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — See original link for supplementary content
+[^6]: [Taiwan Professors Association: Retrospective and Reflection on the Kaohsiung Incident (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — See original link for supplementary details
 
-[^7]: [Ju Zhen Taiwan: December 10, 1979, Formosa Incident (2020)](https://www.gjtaiwan.com/new/?p=79870) — See original link for supplementary content
+[^7]: [Chu-Chin Taiwan: 10 December 1979, The Kaohsiung Incident (2020)](https://www.gjtaiwan.com/new/?p=79870) — See original link for supplementary details
 
-[^8]: [The Reporter Excerpt: National Memory Formosa (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — See original link for supplementary content
+[^9]: [United Daily News: 45-Year Retrospective on Shih Ming-teh and the Kaohsiung Incident (web archive, original page removed)](http://web.archive.org/web/20241216221403/https://udn.com/news/story/7339/8414750) — Shih Ming-teh's escape and the "Anhe Plan"
 
-[^9]: [United Daily News: 45th Anniversary Review of the Formosa Incident Shi Ming-te (2024)](https://udn.com/news/story/7339/8414750) — United Daily News Report
+[^11]: [Wikipedia: Kaohsiung Incident (reference, tracing primary sources)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia entry
 
-[^10]: [Taipei Times: The Formosa Incident: a look back (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — See original link for supplementary content
+[^12]: [Wikipedia: Lin Family Massacre (reference)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia entry
 
-[^11]: [Wikipedia: Formosa Incident (For Reference, Tracing Primary Sources)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia Entry
+[^13]: [Wikipedia: DPP Chairpersons](https://zh.wikipedia.org/zh-tw/%E6%B0%91%E4%B8%BB%E9%80%B2%E6%AD%A5%E9%BB%A8%E4%B8%BB%E5%B8%AD) — First chair inauguration date; seven of the eight Kaohsiung defendants later served as chair or acting chair
 
-[^12]: [Wikipedia: Lin Family Mansion Massacre (For Reference)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia Entry
+[^14]: [Wikipedia: Formosa Boulevard Station](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99) — Station location and "Dome of Light" dimensions
 
----
-
-[^1]: [National Human Rights Memorial Database: Kaohsiung Incident (Formosa Incident)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — See original link for supplementary content
-
-[^2]: [National Human Rights Museum: Chingmei First Courtroom](https://www.nhrm.gov.tw/information_229_80685.html) — See original link for supplementary content
-
-[^3]: [BBC Chinese: 40th Anniversary of the Formosa Incident (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — BBC News Chinese Report
-
-[^4]: [CNA: Shi Ming-te Imprisoned for Over 25 Years in Political Black Prison (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — CNA Report
-
-[^5]: [Story Studio: From Mass Arrest to Military Great Trial (2022)](https://storystudio.tw/article/gushi/) — See original link for supplementary content
-
-[^6]: [Taiwan Professors Association: Reflections on the Formosa Incident (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — See original link for supplementary content
-
-[^7]: [Ju Zhen Taiwan: December 10, 1979 (2020)](https://www.gjtaiwan.com/new/?p=79870) — See original link for supplementary content
-
-[^8]: [The Reporter Excerpt: National Memory Formosa (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — See original link for supplementary content
-
-[^9]: [United Daily News: 45th Anniversary Review of the Formosa Incident Shi Ming-te (2024)](https://udn.com/news/story/7339/8414750) — United Daily News Report
-
-[^10]: [Taipei Times: The Formosa Incident (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — See original link for supplementary content
-
-[^11]: [Wikipedia: Formosa Incident](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia Entry
-
-[^12]: [Wikipedia: Lin Family Mansion Massacre](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia Entry
+[^15]: [Newtalk: Kaohsiung Incident Retrospective (2024)](https://newtalk.tw/news/view/2024-12-10/948346) — Records 18 April announcement of verdict by Garrison Command. National Human Rights Memory Bank entry writes 5 April; this article adopts the majority date of 18 April

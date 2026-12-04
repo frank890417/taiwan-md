@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f86'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-21T21:38:55+08:00'
+translatedAt: '2026-11-28T22:14:48.485824+00:00'
 ---
 
 > **30 秒概覽：** Le pont de Xiluo n’a pas été construit en une seule fois. Construit en 1937, les trente-deux pylônes furent achevés en 1941, mais les travaux de la structure furent interrompus par la guerre. En 1952, les aciers américains arrivèrent à Taïwan, et les ingénieurs taïwanais ainsi que les techniciens étrangers achevèrent le pont en sept mois. L’ouverture eut lieu en janvier 1953. Il relia Chiayi (Xiluo) et Changhua (Xizhou), superposant les pylônes de l’époque coloniale japonaise, les traverses métalliques de l’après-guerre, le train de la Taiwan Sugar Corporation et les pétitions locales en une histoire franchissable. [^1] [^2] [^3]

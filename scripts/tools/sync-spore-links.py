@@ -69,19 +69,13 @@ SRC_CONTENT_ROOT = REPO / "src/content/zh-TW"  # mirror target
 # 的 PLATFORM_NAMES 有沒有對應顯示名。
 SYNCED_PLATFORMS = ("threads", "x", "facebook", "instagram")
 
-# Map knowledge/ category dir → src/content/zh-TW/ slug dir
-# (knowledge uses Capitalized names; src/content uses lowercased)
-_CAT_MAP = {
-    "Art": "art",
-    "Culture": "culture",
-    "Economics": "economics",
-    "History": "history",
-    "Music": "music",
-    "Nature": "nature",
-    "People": "people",
-    "Society": "society",
-    "Technology": "technology",
-}
+# knowledge/ 分類資料夾 → src/content/zh-TW/ 小寫資料夾：src/config/categories.json。
+# 2026-12-02 前這裡是手抄表，寫成 "Economics" 且少 Economy／Food／Geography／Lifestyle／
+# Politics／About；靠下面 .lower() 的退路才沒出錯。
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
+_CAT_MAP = FOLDER_TO_CATEGORY
 
 
 # ────────────────── parsers ──────────────────

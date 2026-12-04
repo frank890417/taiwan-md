@@ -1,25 +1,33 @@
 ---
-title: "Bobby Chen : parti de Changhua, premier album en 1988, trente ans de concerts du Nouvel An comme carte de visite"
-description: "Né le 29 octobre 1958 dans le canton de Xizhou, comté de Changhua, Bobby Chen est l'auteur-compositeur-interprète le plus singulier de la musique indépendante taïwanaise. Il sort son premier album solo *Le Paradis encombré* en 1988, puis lance en 1994 une série de concerts du Nouvel An qui deviennent, chaque dernière nuit de l'année, un rituel annuel de la scène musicale taïwanaise. En 2020, après une opération pour un cancer de la bouche, il remonte sur scène ; en 2025, sa 31ᵉ édition, « Grandes Vagues », a lieu comme prévu."
+title: 'Chen Sheng : Parti de Changhua, premier album en 1988, ses concerts du Nouvel An depuis trente ans sont sa signature musicale'
+description: "Cantauteur originaire de Xizhou, Changhua, il s'est imposé sur la scène musicale taïwanaise avec son premier album « Paradise of Crowds » en 1988, grâce à son folk-rock et ses paroles poétiques. Depuis 1994, il organise des concerts du Nouvel An pendant trente années consécutives, privilégiant l'émotion de la chanson plutôt que le simple compte à rebours de minuit. Après avoir repris la scène suite à une opération d'un cancer buccal en 2020, son 31e concert du Nouvel An « Big Wave » en 2025 marquera son retour au chant et à la guitare en solo après 22 ans, faisant de cette dernière nuit de l'année un rituel annuel irremplaçable de la scène musicale taïwanaise."
 date: 2026-03-19
-author: "Taiwan.md"
-category: "People"
-subcategory: "音樂"
-tags: ["musique", "musique indépendante", "auteur-compositeur-interprète", "concert du Nouvel An", "folk", "rock"]
-readingTime: 7
+category: 'People'
+tags:
+  [
+    'Musique',
+    'Musique indépendante',
+    'Cantautor',
+    'Concert du Nouvel An',
+    'Folk',
+    'Rock',
+  ]
+subcategory: '音樂'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
-translatedFrom: "People/陳昇.md"
-sourceCommitSha: "0f8fae0ae"
-sourceContentHash: "sha256:62dd044f9d1285a1"
-sourceBodyHash: "sha256:b39a89251e94292a"
-translatedAt: "2026-05-20T05:08:34+08:00"
+readingTime: 7
+translatedFrom: 'People/陳昇.md'
+sourceCommitSha: '963668c44b'
+sourceContentHash: 'sha256:62dd044f9d1285a1'
+sourceBodyHash: 'sha256:b39a89251e94292a'
+translatedAt: '2026-11-29T04:45:09.821139+00:00'
 ---
 
 # Bobby Chen : parti de Changhua, premier album en 1988, trente ans de concerts du Nouvel An comme carte de visite
 
-> **En 30 secondes :** Bobby Chen, de son vrai nom Chen Zhi-sheng, est né le 29 octobre 1958 dans le canton de Xizhou, comté de Changhua. En 1988, il sort son premier album solo *Le Paradis encombré*, s'imposant sur la scène musicale taïwanaise par un mélange singulier de folk-rock et des paroles poétiques. À partir de 1994, il donne chaque année un concert du Nouvel An, une série ininterrompue depuis trente ans, devenant le rituel annuel le plus ancien de l'histoire musicale taïwanaise. En 2020, il est opéré d'un cancer de la bouche, puis revient sur scène après sa convalescence ; en 2025, il donne sa 31ᵉ édition du Nouvel An, « Grandes Vagues ».
+> **En 30 secondes :** Bobby Chen, de son vrai nom Chen Zhi-sheng, est né le 29 octobre 1958 dans le canton de Xizhou, comté de Changhua. En 1988, il sort son premier album solo _Le Paradis encombré_, s'imposant sur la scène musicale taïwanaise par un mélange singulier de folk-rock et des paroles poétiques. À partir de 1994, il donne chaque année un concert du Nouvel An, une série ininterrompue depuis trente ans, devenant le rituel annuel le plus ancien de l'histoire musicale taïwanaise. En 2020, il est opéré d'un cancer de la bouche, puis revient sur scène après sa convalescence ; en 2025, il donne sa 31ᵉ édition du Nouvel An, « Grandes Vagues ».
 
 ## Le départ des campagnes de Xizhou, Changhua
 
@@ -27,19 +35,19 @@ Le 29 octobre 1958, Bobby Chen naît dans le canton de Xizhou, comté de Changhu
 
 Ce milieu rural du centre de Taïwan a laissé une empreinte indélébile dans la musique de Bobby Chen : ce regard créatif qui mêle la sensibilité locale et l'emballage du contexte urbain revient sans cesse dans ses paroles. Parti de Changhua pour s'installer à Taipei, ce déplacement a forgé en lui un regard d'éternel étranger : capable de percevoir la solitude urbaine, de la ressentir, sans jamais lui appartenir totalement.
 
-Au début de sa carrière musicale, il rejoint le « Nouveau Chœur » (*Xin Geju Hechangtuan*). En 1987, le groupe se dissout et Bobby Chen s'engage dans une voie de création solo. Ce tournant a défini l'une des voix de la musique indépendante taïwanaise.
+Au début de sa carrière musicale, il rejoint le « Nouveau Chœur » (_Xin Geju Hechangtuan_). En 1987, le groupe se dissout et Bobby Chen s'engage dans une voie de création solo. Ce tournant a défini l'une des voix de la musique indépendante taïwanaise.
 
 Dans les interviews ultérieures, Bobby Chen ne s'est jamais longuement étendu sur le moment de la dissolution du chœur. Mais la signification de ce tournant est claire : une forme collective s'achève, et il choisit de continuer, mais avec une voix seule. Cette décision de « continuer » est le réglage initial de toute la carrière de Bobby Chen : son propre temps, sa propre direction, son propre rythme.
 
-## *Le Paradis encombré* : un premier album en 1988, loin des sentiers du mainstream
+## _Le Paradis encombré_ : un premier album en 1988, loin des sentiers du mainstream
 
-En 1988, Bobby Chen sort son premier album solo, *Le Paradis encombré* (*Yongji de Leyuan*).[^1] Cet album, mêlant folk, rock, blues et autres influences, avec des paroles au caractère profondément personnel, tranche nettement avec la musique populaire dominante de l'époque.
+En 1988, Bobby Chen sort son premier album solo, _Le Paradis encombré_ (_Yongji de Leyuan_).[^1] Cet album, mêlant folk, rock, blues et autres influences, avec des paroles au caractère profondément personnel, tranche nettement avec la musique populaire dominante de l'époque.
 
-À la fin des années 1980, le courant dominant de la musique pop taïwanaise est celui des ballades douces et des émissions de variétés télévisées. *Le Paradis encombré* de Bobby Chen n'est absolument pas sur cette ligne : sa voix est rauque, ses paroles poétiques mais sans ostentation, ce n'est pas conçu pour les grandes radios commerciales. Ce choix est commercialement risqué, mais historiquement musical, c'est une prise de position claire.
+À la fin des années 1980, le courant dominant de la musique pop taïwanaise est celui des ballades douces et des émissions de variétés télévisées. _Le Paradis encombré_ de Bobby Chen n'est absolument pas sur cette ligne : sa voix est rauque, ses paroles poétiques mais sans ostentation, ce n'est pas conçu pour les grandes radios commerciales. Ce choix est commercialement risqué, mais historiquement musical, c'est une prise de position claire.
 
-Il n'a pas couru après la télévision grand public ; il a suivi sa propre route. Des titres comme *Laisse la tristesse pour moi*, *Cependant* ou *Le Cerf-volant* révèlent sa perception de la solitude des gens de la ville et des détails du quotidien, à la fois mélancolique et teintée d'humour, à la fois poétique et ancrée dans le réel.
+Il n'a pas couru après la télévision grand public ; il a suivi sa propre route. Des titres comme _Laisse la tristesse pour moi_, _Cependant_ ou _Le Cerf-volant_ révèlent sa perception de la solitude des gens de la ville et des détails du quotidien, à la fois mélancolique et teintée d'humour, à la fois poétique et ancrée dans le réel.
 
-La trajectoire musicale ultérieure de Bobby Chen traverse le folk, le rock, le blues, la musique de marionnettes de bambou (*budaixi*), la musique hakka, sans jamais se cantonner à un seul cadre stylistique. Cette transdisciplinarité est parfois qualifiée de « style éclectique », mais une lecture plus précise est la suivante : sa musique a toujours été le reflet direct de ses ressentis de vie, et la vie elle-même ne se réduit pas à un seul son. La forme suit le ressenti, pas le marché.
+La trajectoire musicale ultérieure de Bobby Chen traverse le folk, le rock, le blues, la musique de marionnettes de bambou (_budaixi_), la musique hakka, sans jamais se cantonner à un seul cadre stylistique. Cette transdisciplinarité est parfois qualifiée de « style éclectique », mais une lecture plus précise est la suivante : sa musique a toujours été le reflet direct de ses ressentis de vie, et la vie elle-même ne se réduit pas à un seul son. La forme suit le ressenti, pas le marché.
 
 ## Le premier concert du Nouvel An : un rassemblement entre amis dans les rues de Taipei, en 1994
 
@@ -75,7 +83,7 @@ L'impact d'une opération pour cancer de la bouche sur un auteur-compositeur-int
 
 ## La 31ᵉ édition, « Grandes Vagues », et le premier solo guitare en 22 ans
 
-En 2025, Bobby Chen donne sa 31ᵉ édition du concert du Nouvel An, sur le thème « Grandes Vagues » (*Da Bolang*).[^4] Ce chiffre en soi est une affirmation : de 1994 à 2024, trente ans sans interruption.
+En 2025, Bobby Chen donne sa 31ᵉ édition du concert du Nouvel An, sur le thème « Grandes Vagues » (_Da Bolang_).[^4] Ce chiffre en soi est une affirmation : de 1994 à 2024, trente ans sans interruption.
 
 Avant le concert, il décrit l'axe de cette édition : « La vie, c'est comme les vagues de la mer, tantôt flottant, tantôt coulant, il faut savoir retenir sa respiration. »[^4] Ces mots, venant de quelqu'un de son âge, ont un poids plus profond. C'est à la fois une image lyrique et l'interprétation personnelle du rythme de la vie par quelqu'un qui a été opéré d'un cancer de la bouche et qui fait le Nouvel An depuis trente ans.
 
@@ -103,7 +111,7 @@ Ce compte à rebours décalé est la version minimale de toute la carte de visit
 
 ## Références
 
-[^1]: [Wikipédia : Bobby Chen](https://zh.wikipedia.org/zh-tw/陳昇) — Article biographique complet confirmant la date de naissance du 29 octobre 1958, l'origine du canton de Xizhou, comté de Changhua, et le premier album *Le Paradis encombré* en 1988 (la source originale indiquait par erreur 1989 ; cette référence corrige l'information).
+[^1]: [Wikipédia : Bobby Chen](https://zh.wikipedia.org/zh-tw/陳昇) — Article biographique complet confirmant la date de naissance du 29 octobre 1958, l'origine du canton de Xizhou, comté de Changhua, et le premier album _Le Paradis encombré_ en 1988 (la source originale indiquait par erreur 1989 ; cette référence corrige l'information).
 
 [^2]: [CNA : Retour sur l'historique des concerts du Nouvel An de Bobby Chen](https://www.cna.com.tw/project/2019newyear/bobby.html) — Historique complet des concerts du Nouvel An de Bobby Chen, confirmant l'année de départ à 1994 (la source originale indiquait par erreur 1989 ; cette référence corrige l'information).
 

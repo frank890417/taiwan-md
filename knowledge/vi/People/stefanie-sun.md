@@ -1,16 +1,16 @@
 ---
-title: 'Sun Yanzi: một phiếu bầu đánh bại Zhao Jie Lun, AI sao chép 1.000 bài hát bằng giọng cô, cô nói: "Làm chính mình đã đủ"'
-description: 'Vào ngày 9 tháng 6 năm 2000, một cô gái Singapore ra thế giới âm nhạc Đài Loan với ca khúc "Đêm tối", đĩa đĩa đầu tiên bán được 330.000 bản, chiếm danh hiệu doanh số hàng năm. Năm sau, tại Golden Melody Awards, cô đánh bại Zhao Jie Lun với chênh lệch một phiếu để giành giải Nhạc sĩ mới nhất; bốn năm sau, cô trở thành người đầu tiên đạt cùng lúc hai danh hiệu "Nhạc sĩ mới nhất" và "Ca sĩ nữ nhất" trong lịch sử Golden Melody Awards. Vào năm 2023, AI đã sử dụng giọng của cô để ca hát hơn 1.000 bài hát, phản ứng của cô chỉ là một câu: "Làm chính mình đã đủ."'
+title: 'Stefanie Sun: Thắng Jay Chou chỉ với 1 phiếu bầu, AI sao chép 1000 bài hát bằng giọng hát của cô, cô chia sẻ "Chỉ cần là chính mình đã là đủ"'
+description: 'Nữ ca sĩ người Singapore ra mắt tại Đài Loan với ca khúc "Thiên Hắc Hắc" được cải biên từ đồng dao Mân Nam. Năm 2000, album đầu tay của cô đạt doanh số 330.000 bản, giành ngôi quán quân doanh số năm; năm tiếp theo, cô vượt qua Jay Chou chỉ với cách biệt 1 phiếu bầu để giành giải Nghệ sĩ mới xuất sắc nhất tại Giải thưởng Âm nhạc Golden Melody. Năm 2002, Weekly Asia đã dành 15 trang viết về "hiện tượng Stefanie Sun". Năm 2005, với album "Stefanie", cô trở thành nghệ sĩ đầu tiên trong lịch sử giành cú đúp giải Nghệ sĩ mới xuất sắc nhất và Nữ ca sĩ xuất sắc nhất. Năm 2014, cô tái xuất với "Kepler" và bắt đầu chuyến lưu diễn thế giới. Năm 2023, AI đã dùng giọng hát của cô để thể hiện hơn 1000 bài hát, và câu trả lời của cô là: Chỉ cần là chính mình đã là đủ.'
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Nhạc họa',
-    'Nhạc pop',
+    'Âm nhạc',
+    'Nhạc Pop',
     'Ca sĩ',
-    'Golden Melody Awards',
+    'Giải thưởng Golden Melody',
     'Singapore',
-    'Nhạc họa Hoa',
+    'Nhạc Hoa ngữ',
     'Trí tuệ nhân tạo',
   ]
 subcategory: '音樂與表演'
@@ -18,11 +18,13 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-19
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/孫燕姿.md'
-sourceCommitSha: 'ac1d187af'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:5d0b586f39d87683'
 sourceBodyHash: 'sha256:22d5eb111a89acdd'
-translatedAt: '2026-07-28T08:51:46+08:00'
+translatedAt: '2026-12-02T12:39:12.038409+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Sun Yanzi sinh năm 1978 tại Singapore, ra đời tại Đài Loan với ca khúc "Đêm tối" vào năm 2000, đĩa đĩa đầu tiên bán được 330.000 bản chiếm danh hiệu doanh số hàng năm. Vào năm 2001, cô giành giải Nhạc sĩ mới nhất Golden Melody Awards bằng chênh lệch một phiếu so với Zhao Jie Lun; năm 2005, cô trở thành người đầu tiên đạt cùng lúc hai danh hiệu trong lịch sử Golden Melody Awards. Giọng của cô là kỷ niệm thị giác của một thế hệ tại Đài Loan, nhưng cô vẫn là người Singapore. Vào năm 2023, AI sử dụng giọng của cô để ca hát hơn 1.000 bài hát, và cô chọn phản hồi bằng triết lý thay vì kiện tụng: "Làm chính mình đã đủ."

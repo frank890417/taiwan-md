@@ -1,32 +1,36 @@
 ---
-title: 'Robert Swinhoe: When a Diplomat Became a Naturalist'
-description: "In 1856, a 19-year-old British interpreter recorded the first bird he spotted on the western coast of Formosa. Four years later, 52 academic papers introduced the world to what lived on this island for the first time. He died in London at 41, but the species he named live on today in Taiwan's mountains and forests."
+title: 'Robert Swinhoe: From Diplomat to Naturalist'
+description: 'British diplomat and naturalist, he first set foot on Formosa at age 19 as a translator. In 1860 he became the first British Vice-Consul in Formosa, promoted to Consul in 1865. During his approximately four years in Taiwan he published 52 academic papers, recording 227 bird species, nearly 40 mammal species, and 246 plant species, introducing the world to the island''s biology for the first time. Contemporary ornithologists praised him as "one of the most successful natural history explorers in history." Four mammal species and fifteen bird species are named after him, including Swinhoe''s Pheasant and Swinhoe''s Turtle; he died of illness in London in 1877 at the young age of 41.'
 date: 2026-04-12
 category: 'People'
-subcategory: '歷史人物'
 tags:
-  - 'natural history'
-  - 'British consul'
-  - 'natural history'
-  - 'birds'
-  - 'Taiwan endemic species'
-  - 'treaty ports'
-  - '19th century'
-image: ''
-featured: true
+  [
+    'Natural History',
+    'British Consul',
+    'Natural History',
+    'Birds',
+    'Taiwan Endemic Species',
+    'Opening of Ports',
+    '19th Century',
+  ]
+subcategory: '歷史人物'
 author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
+image: ''
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/史溫侯.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:50b13c3a31e0a1c0'
-sourceBodyHash: 'sha256:e6b263814c7b1995'
-translatedAt: '2026-05-01T12:21:52+08:00'
+sourceCommitSha: 'fce3f18534'
+sourceContentHash: 'sha256:38dbb4ed46592a20'
+sourceBodyHash: 'sha256:6175f72a885c5908'
+translatedAt: '2026-11-28T01:24:12.679097+00:00'
 ---
 
 # Robert Swinhoe: When a Diplomat Became a Naturalist
 
-> **30-second overview:** Robert Swinhoe (1836–1877) was Britain's first consul at Formosa. In roughly four years spent on the island, he published 52 academic papers documenting 227 bird species, 40 mammal species, and 246 plant species. The ornithologist P. L. Sclater of his era called him "one of the most successful natural history explorers of all time." He died of illness at 41, but the species he named — from the Swinhoe's Pheasant on the back of the NT$1,000 banknote to the world's most critically endangered softshell turtle — live on today, both on this island and within their scientific names.
+> **30-Second Overview:** Robert Swinhoe (1836–1877) was the first British consul to Formosa. During his approximately four years spent in and around Taiwan, he published 52 academic papers regarding the island, documenting 227 bird species, 40 mammal species, and 246 plant species. His contemporary, ornithologist P. L. Sclater, called him "one of the most successful naturalist explorers in history." Though he died of illness at the age of 41, the species he named—ranging from Taiwan's iconic endemic _blue-bellied kingfisher_ to the world's most endangered _spotted turtle_—live on today on this island (and within their scientific names).
 
 ---
 

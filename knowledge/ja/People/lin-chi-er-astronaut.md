@@ -1,19 +1,20 @@
 ---
-title: '林琪兒（リン・チーアル）：台北生まれ、近地軌道へ——宇宙でバグパイプを演奏した台湾系医師'
-description: '1973年に台北で生まれた林琪兒（チェル・N・リングレン、Kjell N. Lindgren）は、台湾出身初のNASA宇宙飛行士です。空軍士官学校卒業後に飛行訓練を受けたものの誤診された喘息により飛行士の道を断たれ、11年後の再検査で診断が覆り、3,565人の中からNASA第20期宇宙飛行士9人のひとりに選ばれました。軌道上の滞在日数は通算312日。2026年4月に「フリーダム250」で訪台し、総統府で「私のNASA宇宙飛行士としてのキャリアは台湾から始まった」と語りました。'
-category: People
-subcategory: '科學與學術'
-tags: ['宇宙探査', 'NASA', '台湾系人物', '医学', '移民史']
-author: 'Taiwan.md Contributors'
+title: 'リン・チーエール：台北での誕生から低軌道へ、宇宙で笛を吹いた台湾系医師'
+description: '台湾生まれの初のNASA宇宙飛行士であるリン・チーエール（林琪兒）は、1973年に台北で生まれました。父親は台中清泉崗に駐留していたアメリカ空軍の将校でした。空軍士官学校を卒業後、飛行訓練に入りましたが、喘息の誤診によりパイロットへの道を断念することになります。しかし11年後の再検査で診断が覆り、2009年には3,565人の中から第20期宇宙飛行士の9人の一人に選出されました。軌道上での滞在期間は累計312日におよび、船内では訓練士を悼んで笛を吹いたこともあります。2026年4月に台湾へ帰国した際、彼は総統府で「私のNASA宇宙飛行士としてのキャリアは、台湾から始まりました」と語りました。'
 date: 2026-04-24
-readingTime: 14
+category: 'People'
+tags: ['宇宙探索', 'NASA', '台湾系人物', '医学', '移民史']
+subcategory: '科學與學術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-researchReport: reports/research/2026-04/lin-qi-er.md
+researchReport: 'reports/research/2026-04/lin-qi-er.md'
 image: '/article-images/people/lindgren-emu-2014.webp'
 imageCredit: 'NASA/Bill Stafford'
 imageLicense: 'Public domain (NASA)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
+readingTime: 14
 sporeLinks:
   - id: 49
     platform: 'threads'
@@ -23,12 +24,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2049079839244828881'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: '21298a7a'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-06-16T17:15:00Z'
-featured: false
+translatedAt: '2026-12-02T12:21:23.522516+00:00'
 ---
 
 > **30秒でわかる概要：** 林琪兒（チェル・N・リングレン、Kjell N. Lindgren）は1973年に台北で生まれました。父は台中清泉崗（チンチュアンガン）に駐留していた米空軍将校、母・張楚筠（ジャン・チュユン）は武漢にルーツを持ち幼少期に政府と共に台湾に渡りました。2歳半で台湾を離れ、少年時代をイングランドとバージニアで過ごしました。空軍士官学校を卒業後に飛行訓練に入ったものの、喘息の誤診によって飛行士の夢が断たれ、医学の道へ転向。約11年後にNASAの健診で再検査を受け、診断が覆り、2009年に3,565人の中からNASA第20期宇宙飛行士に選ばれました。国際宇宙ステーション（ISS）でレッド・ロメインレタスを栽培し、船内でプラスチック製バグパイプを演奏して友人を悼み、SpaceX クルー4「フリーダム号」の船長を務め、通算312日5時間11分宇宙に滞在しました。2026年4月、「フリーダム250」として訪台し、総統府で「私のNASA宇宙飛行士としてのキャリアは台湾から始まった」と述べました。

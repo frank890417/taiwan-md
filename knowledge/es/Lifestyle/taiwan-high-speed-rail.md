@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-17T06:43:38+08:00'
+translatedAt: '2026-11-28T20:54:03.091553+00:00'
 ---
 
 > **Resumen de 30 segundos:** En enero de 2007, el tren de alta velocidad de Taiwán comenzó su servicio comercial entre Banqiao y Zuoying; en marzo del mismo año, se inauguró la línea completa de Taipéi a Kaohsiung, convirtiendo el corredor occidental de 345 kilómetros en un trayecto diario factible. Su otra cara es la del BOT, las predicciones de demanda inexactas y la presión financiera: aunque el tren redujo el tiempo entre ciudades, no eliminó automáticamente la distancia entre estaciones y urbe; si los distritos de estación pueden generar nuevas vidas depende de la conexión, el suelo y la vinculación con el centro urbano. [^1] [^2] [^3]

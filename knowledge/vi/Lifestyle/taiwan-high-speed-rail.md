@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
-sourceContentHash: 'sha256:4e009bcfd22dbae0'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-18T12:41:15.070699+00:00'
+translatedAt: '2026-11-28T20:54:10.254910+00:00'
 ---
 
 **Tóm tắt 30 giây:** Tháng 1 năm 2007, đường sắt cao tốc Đài Loan đầu tiên triển khai dịch vụ thương mại từ Bàn Kiều đến Tả Doanh; tháng 3 cùng năm, toàn tuyến từ Đài Bắc đến Cao Hùng chính thức vận hành, biến hành lang phía Tây dài 345 km thành quãng đường có thể khứ hồi trong ngày. Mặt khác của nó là mô hình BOT, dự báo lưu lượng sai lệch và áp lực tài chính: cao tốc rút ngắn thời gian giữa các thành phố, nhưng không tự động xóa bỏ khoảng cách giữa ga và thành phố; khu vực ga có thể mọc lên cuộc sống mới hay không, vẫn phụ thuộc vào việc liên kết chuyển tiếp, đất đai và trung tâm thành phố.[^1] [^2] [^3]

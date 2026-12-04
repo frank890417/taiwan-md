@@ -1,13 +1,13 @@
 ---
 title: 'Jay Chou'
-description: 'Un joven tímido que tocaba el piano en un programa de talentos, cuyo primer álbum reescribió la historia del pop en chino; con su estilo original, demostró a la industria musical que la composición propia podía ser rentable, y a través de múltiples álbumes probó que la música china puede mantener su esencia oriental y al mismo tiempo conquistar los escenarios mundiales. De ser un joven compositor cuyos manuscritos eran rechazados constantemente, se ha convertido en un verdadero revolucionario musical que ha transformado la industria.'
+description: 'Un tímido pianista que en 1997 acompañaba musicalmente a sus compañeros de secundaria en un programa de talentos televisivo. Sus canciones fueron rechazadas repetidamente por artistas como Andy Lau y A-Mei, hasta que el lanzamiento de su primer álbum «Jay» en el año 2000 cambió la historia del pop en lengua china. Pionero del estilo pop chino (Zhongguofeng), ha acumulado 15 premios Golden Melody, pasando de ser un artista a dueño de una discográfica y expandiéndose hacia la dirección cinematográfica. En 2022, su álbum «Greatest Works of Art» se convirtió en el álbum con mayores ventas mundiales certificado por la IFPI, siendo el primer álbum en chino en alcanzar la cima de esta lista, demostrando que la música original puede ser un éxito comercial.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
-    'Personaje',
+    'Personajes',
     'Jay Chou',
-    'Pop en chino',
+    'Pop en lengua china',
     'Cantante',
     'Composición',
     'R&B',
@@ -191,11 +191,13 @@ lifeTree:
         - label: '只在華語區巡演'
           plausibility: 'structural'
           note: '常規華語天王路徑。如果走，能省成本但失去「亞洲流行天王」的國際品牌定位。'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: '266b6b9f1'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:45:10.684484+00:00'
+translatedAt: '2026-12-02T13:48:28.839130+00:00'
 ---
 
 # Jay Chou

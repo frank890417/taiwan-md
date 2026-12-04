@@ -1,14 +1,14 @@
 ---
-title: "Ricky Hsiao: Twice Blind, Yet with His 'Eyes for No One' Humor He Fell His Way to a Golden Melody Award"
-description: "Born in 1976, Taiwanese singer-songwriter Ricky Hsiao lost his sight twice due to congenital cataracts. He is not only a four-time Golden Melody Award winner for Best Taiwanese Male Singer, but was also a national judo bronze medalist at the Asian Para Games. He pioneered a professional path for visually impaired musicians by founding the Life Line Band, and in recent years has used self-deprecating 'dark humor' to flip the stereotyped images people project onto those with disabilities — becoming a legendary figure in the Mandopop world."
+title: "Hsiao Huang-chi: Twice Blind, Yet Used 'Arrogant' Humor to Forge an Adversity Arc into a Golden Melody Award King"
+description: 'A Taiwanese singer-songwriter who lost his sight twice due to congenital cataracts, he has won the Golden Melody Award for Best Male Mandarin/Hokkien Singer four times and three Best Hokkien Album awards. He also won a bronze medal in judo at the 1994 Beijing Asian Para Games and competed in the 1996 Atlanta Paralympics. In 1995, he founded Taiwan''s first pop band for the visually impaired, "All-Around Band," paving a professional path for visually impaired musicians. In recent years, he has used dark humor to subvert society''s tragic perceptions of people with disabilities; his works include "Grandma''s Words" and the song "Not That Simple," which he wrote for Huang Hsiao-hu.'
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Ricky Hsiao',
-    'Life Line Band',
+    'Hsiao Huang-chi',
+    'All-Around Band',
     'Golden Melody Awards',
-    'Para Games Judo',
+    'National Judo Athlete',
     'Dark Humor',
   ]
 subcategory: '音樂與表演'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T22:13:41.417782+00:00'
+translatedAt: '2026-11-29T05:03:33.943694+00:00'
 ---
 
 > Born in Banciao in 1976, Ricky Hsiao's life trajectory is one of two encounters with darkness. Congenital cataracts meant he was born completely blind; surgery at age 4 restored limited vision, but a complication of glaucoma at 15 took away the light again[^1]. Yet that "inability to see" did not lead him toward tragedy — instead it made him the most life-resilient figure in Taiwan's music world. He is not only the first person to win the Golden Melody Award for Best Taiwanese Male Singer four times, but was also a judo national athlete representing Taiwan at the Para Games.

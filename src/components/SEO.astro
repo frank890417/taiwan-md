@@ -12,6 +12,8 @@ import { getLiveArticleCount } from '../utils/liveStats';
 import { getLangSwitchPath } from '../utils/getLangSwitchPath';
 import { useTranslations } from '../i18n/utils';
 import { withBrand } from '../utils/pageTitle';
+import { buildBreadcrumbLd } from '../utils/tools/jsonld';
+import { categoryList } from '../utils/categoryConfig';
 
 // Live article count from prebuilt vitals so SEO meta tracks reality.
 // 2026-06-10 audit #5: hoisted to module-level cache (was a per-render
@@ -41,14 +43,28 @@ interface Props {
    * collectionItems is truncated (e.g. a category with 300 articles only
    * lists the first 100). */
   collectionTotal?: number;
+  /**
+   * 覆寫 BreadcrumbList（2026-11-10 專題整合）。不傳＝照下面的預設規則自動產生
+   * （既有頁面行為不變）；傳陣列＝只輸出這一份（工具單獨頁傳「首頁 → 專題 → 工具」
+   * 三層，url 可以是站內路徑或絕對網址）；傳 false＝這頁不輸出麵包屑。
+   */
+  breadcrumb?: false | { name: string; url: string }[];
 }
+
+// 主題分類：從分類設定算（about 是站務分類，不算主題），跟首頁樣板算頁面描述、
+// 分類格標題用的是同一份清單。原本下面的預設描述與首頁的結構化資料各自手寫
+// 「12 大主題」，政治分類上線後頁面上是 13 個，數字對不起來。
+const HOMEPAGE_CATEGORY_HUBS = categoryList.filter(
+  (category) => category !== 'about',
+);
+const HOMEPAGE_CATEGORY_COUNT = HOMEPAGE_CATEGORY_HUBS.length;
 
 const { lang = 'zh-TW' } = Astro.props;
 const t = useTranslations(lang);
 const {
   title,
   description = lang === 'zh-TW'
-    ? `開源、AI-friendly 的台灣完整知識庫。${_liveArticleCount}+ 頁深度內容涵蓋歷史、文化、美食、音樂、科技等 12 大主題，由社群共同編撰，讓全世界認識真正的台灣。`
+    ? `開源、AI-friendly 的台灣完整知識庫。${_liveArticleCount}+ 頁深度內容涵蓋歷史、文化、美食、音樂、科技等 ${HOMEPAGE_CATEGORY_COUNT} 大主題，由社群共同編撰，讓全世界認識真正的台灣。`
     : `The open-source, AI-friendly knowledge base about Taiwan. ${_liveArticleCount}+ pages covering history, culture, food, music, technology and more — written by the community, for the world.`,
   image = '/images/taiwan-social.jpg',
   url = Astro.url.href,
@@ -62,6 +78,7 @@ const {
   categorySlug,
   collectionItems,
   collectionTotal,
+  breadcrumb,
 } = Astro.props;
 
 const fullTitle = withBrand(title);
@@ -375,21 +392,6 @@ const isHomepage = (() => {
   }
 })();
 
-const HOMEPAGE_CATEGORY_HUBS = [
-  'history',
-  'geography',
-  'culture',
-  'food',
-  'art',
-  'music',
-  'technology',
-  'nature',
-  'people',
-  'society',
-  'economy',
-  'lifestyle',
-];
-
 const homepageCollectionLD = isHomepage
   ? {
       '@context': 'https://schema.org',
@@ -408,9 +410,9 @@ const homepageCollectionLD = isHomepage
         '@type': 'ItemList',
         name:
           lang === 'zh-TW'
-            ? 'Taiwan.md 知識策展 12 大主題'
-            : 'Taiwan.md 12 curated knowledge domains',
-        numberOfItems: HOMEPAGE_CATEGORY_HUBS.length,
+            ? `Taiwan.md 知識策展 ${HOMEPAGE_CATEGORY_COUNT} 大主題`
+            : `Taiwan.md ${HOMEPAGE_CATEGORY_COUNT} curated knowledge domains`,
+        numberOfItems: HOMEPAGE_CATEGORY_COUNT,
         itemListElement: HOMEPAGE_CATEGORY_HUBS.map((slug, i) => {
           // For non-default langs, hub URL has lang prefix
           const langPrefix = lang === DEFAULT_LANGUAGE.code ? '' : `/${lang}`;
@@ -420,7 +422,8 @@ const homepageCollectionLD = isHomepage
             item: {
               '@type': 'CollectionPage',
               // trailing slash = the hub's canonical; without it every
-              // structured-data URL here is a 301 on GitHub Pages.
+              // structured-data URL here is a redirect (301 on GitHub Pages,
+              // 307 on Cloudflare since 2026-11-29).
               '@id': `${siteUrl}${langPrefix}/${slug}/`,
               url: `${siteUrl}${langPrefix}/${slug}/`,
               name: slug,
@@ -488,6 +491,8 @@ const dynamicKeywords = [
 
 // BreadcrumbList JSON-LD for content pages
 const generateBreadcrumbLD = () => {
+  if (breadcrumb === false) return null;
+  if (Array.isArray(breadcrumb)) return buildBreadcrumbLd(breadcrumb);
   const currentPath = new URL(url).pathname;
   // Non-default locales from the registry
   const nonDefaultLocales = ENABLED_LANGUAGE_CODES.filter(
@@ -598,7 +603,7 @@ const generateBreadcrumbLD = () => {
 const breadcrumbLD = generateBreadcrumbLD();
 ---
 
-<!-- Basic Meta Tags -->
+{/* Basic Meta Tags */}
 <meta name="description" content={description} />
 <meta name="keywords" content={dynamicKeywords} />
 <meta name="author" content="Taiwan.md" />
@@ -606,18 +611,18 @@ const breadcrumbLD = generateBreadcrumbLD();
 <meta name="theme-color" content="#004d40" />
 <meta name="format-detection" content="telephone=no" />
 
-<!-- Additional SEO Meta Tags -->
+{/* Additional SEO Meta Tags */}
 <meta name="revisit-after" content="7 days" />
 <meta name="distribution" content="global" />
 <meta name="rating" content="general" />
 
-<!-- AI-friendly summary meta tag -->
+{/* AI-friendly summary meta tag */}
 <meta name="ai-summary" content={aiSummary} />
 
-<!-- Canonical URL -->
+{/* Canonical URL */}
 <link rel="canonical" href={url} />
 
-<!-- RSS Feed -->
+{/* RSS Feed */}
 <link
   rel="alternate"
   type="application/rss+xml"
@@ -625,15 +630,17 @@ const breadcrumbLD = generateBreadcrumbLD();
   href={`${siteUrl}/feed.xml`}
 />
 
-<!-- Preconnect to external resources -->
+{/* Preconnect to external resources */}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-<!-- DNS prefetch -->
+{/* DNS prefetch */}
 <link rel="dns-prefetch" href="//github.com" />
 <link rel="dns-prefetch" href="//x.com" />
 
-<!-- Dynamic Language Tags — resolved through the LangMap registry (frontmatter) -->
+{
+  /* Dynamic Language Tags — resolved through the LangMap registry (frontmatter) */
+}
 {
   emitHreflang &&
     hreflangTags.map((t) => (
@@ -646,7 +653,7 @@ const breadcrumbLD = generateBreadcrumbLD();
   )
 }
 
-<!-- Open Graph / Facebook -->
+{/* Open Graph / Facebook */}
 <meta property="og:type" content={type} />
 <meta property="og:url" content={url} />
 <meta property="og:title" content={fullTitle} />
@@ -706,7 +713,7 @@ const breadcrumbLD = generateBreadcrumbLD();
     tags.map((tag: string) => <meta property="article:tag" content={tag} />)
 }
 
-<!-- Twitter Card -->
+{/* Twitter Card */}
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@cheyuwu345" />
 <meta name="twitter:creator" content="@cheyuwu345" />
@@ -719,14 +726,16 @@ const breadcrumbLD = generateBreadcrumbLD();
   content={`${title} - ${lang === 'zh-TW' ? 'Taiwan.md 台灣知識庫' : 'Taiwan.md — Knowledge Base'}`}
 />
 
-<!-- Additional SEO
+{
+  /* Additional SEO
      2026-11-04 site-health: the hardcoded `robots`/`googlebot` "index, follow"
      tags were removed. index,follow is the crawler default, so they added
      nothing on normal pages — but on pages that opt out (Layout `noindex`,
      /search, /assets, [slug] noindex branch) they sat next to the real
-     "noindex" tag and the page told crawlers two opposite things. -->
+     "noindex" tag and the page told crawlers two opposite things. */
+}
 
-<!-- JSON-LD Structured Data -->
+{/* JSON-LD Structured Data */}
 <script type="application/ld+json" set:html={JSON.stringify(jsonLD, null, 2)} />
 <script
   type="application/ld+json"

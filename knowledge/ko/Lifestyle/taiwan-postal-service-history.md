@@ -9,18 +9,22 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-13T08:08:48+08:00'
+translatedAt: '2026-11-29T00:17:58.773747+00:00'
 ---
 
-> **30초 요약:** 1888년, 류명전(劉銘傳)이 타이베이부성(臺北府城)에 타이완 우정 총국을 설치했다. 1895년 이후 우정은 일본 식민 통치의 교통 및 전기 통신 네트워크에 편입되었다. 오늘날 중화우정은 우편 배달, 저축 관리, 보험 판매, 물류 사업을 동시에 수행하며, 24시간 가동 i우박(아이박스)과 이동 우국(移動 우체국)을 통해 자아를 재발명하고 있다. 이 글이 말하고자 하는 바는 우국(우체국)의 가장 중요한 기능이 편지를送达(도달)하는 것뿐만 아니라, 먼 곳에 있는 사람, 소액 예금, 또는 공공 서비스가 주소지에 있는 구체적인 사람에게 도달할 기회를 제공하는 데 있다는 점이다.
+> **30초 요약:** 1888년, 류밍촨(劉銘傳)이 타이베이 부성(臺北府城)에 타이완 우정총국을 설립했다. 1895년 이후 우정 사업은 일본 식민 통치의 교통 및 통신 네트워크 체계로 편입되었다. 오늘날의 중화우정은 편지 배달뿐만 아니라 예금 관리, 보험 판매, 물류 업무를 수행하며, 24시간 i우체통(i郵箱)과 이동 우체국을 통해 끊임없이 스스로를 혁신하고 있다. 이 글이 전하고자 하는 핵심은 다음과 같다. 우체국의 가장 중요한 기능은 단순히 편지를 전달하는 것에 그치지 않고, 멀리 떨어진 사람이나 소액 예금, 혹은 공공 서비스가 주소지에 있는 구체적인 개인에게 닿을 수 있도록 기회를 제공하는 것이다.
 
-![타이베이 우체국 외관, 2019년.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
+![2019년 타이베이 우체국 외관.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
 _사진: Solomon203／[Wikimedia Commons 파일 페이지](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 

@@ -1,21 +1,29 @@
 ---
-title: 'Zhuang Zhiyuan: Enam Olimpiade, Juara Dunia 2013, Medali Olimpiade yang Hampir Teraih'
-description: 'Lahir 2 April 1981, Zhuang Zhiyuan adalah atlet pingpong dengan karier terlama di Taiwan. Dari Olimpiade Sydney 2000 hingga Paris 2024, ia mewakili Taiwan dalam enam Olimpiade berturut-turut; pada Kejuaraan Dunia 2013 ia meraih gelar juara dunia ganda putra bersama Chen Chien-an. Medali Olimpiade adalah satu-satunya penyesalan dalam kariernya, dengan kesempatan terakhir terhenti pada perebutan medali perunggu Olimpiade London 2012. Setelah pensiun, ia menjadi dosen asisten olahraga di Universitas Sun Yat-sen.'
+title: 'Chuang Chih-yuan: Enam Olimpiade, Juara Dunia 2013, dan Medali Olimpiade yang Nyaris Diraih'
+description: 'Pemain dengan masa karier terlama dalam sejarah tenis meja Taiwan. Berasal dari sekolah umum dan berlatih keras di waktu luang, ia pergi ke liga profesional Jerman sendirian pada usia 18 tahun dan bermain selama belasan tahun, membentuk sistem teknik yang memadukan gaya Eropa dengan serangan cepat Asia. Dari Olimpiade Sydney 2000 hingga Paris 2024, ia telah berpartisipasi dalam enam Olimpiade berturut-turut. Pada tahun 2013, ia menjadi juara dunia ganda putra bersama Chen Chien-an, namun selalu gagal meraih medali Olimpiade—kegagalan di perebutan medali perunggu London 2012 adalah penyesalan terbesar yang sering ia sebutkan. Setelah pensiun, ia menggunakan seluruh tabungannya untuk melatih generasi berikutnya dan menjabat sebagai profesor madya olahraga di Universitas Sun Yat-sen, sehingga dijuluki sebagai "Godfather Tenis Meja".'
 date: 2026-03-19
 category: 'People'
 tags:
-  ['Olahraga', 'Pingpong', 'Olimpiade', 'Juara Dunia', 'Pingpong Profesional']
+  [
+    'Olahraga',
+    'Tenis Meja',
+    'Olimpiade',
+    'Juara Dunia',
+    'Tenis Meja Profesional',
+  ]
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-07
 lastHumanReview: false
 readingTime: 7
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: '0ea5d5d42'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-07-26T23:43:18+08:00'
+translatedAt: '2026-11-29T04:55:22.217107+00:00'
 ---
 
 # Zhuang Zhiyuan: Enam Olimpiade, Juara Dunia 2013, Medali Olimpiade yang Hampir Teraih

@@ -473,10 +473,16 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
 # ────────────────────────── verify trio + HEAD-restore (ported + amended) ──────────────────────────
 
 def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Optional[str]]:
-    """The hard gate: target-language-check.py + verify-translation.py +
-    cjk-leak-check.py + article-health.py --profile=pre-commit. Ported from
-    dispatch-node-v3.sh verify_group() (per-article body), minus the unlink
-    side effect — the caller decides disposition via restore_head_or_quarantine().
+    """The hard gate, in execution order: target-language-check.py →
+    verify-translation.py → cjk-leak-check.py → article-health.py
+    --profile=pre-commit → currency-identity-check.py → numeral-magnitude-check.py
+    → degenerate-repetition-check.py. Ported from dispatch-node-v3.sh
+    verify_group() (per-article body), minus the unlink side effect — the caller
+    decides disposition via restore_head_or_quarantine().
+
+    這份清單 2026-11-22 補齊：此前它停在前四道，而 currency（2026-09-26）與
+    magnitude（2026-10-08）早就接上來了，讀 docstring 的人會少看到兩道正在守的閘門
+    （宣告與實作漂移，REFLEXES #56）。加新閘門時這一行跟 `ok = (...)` 一起改。
 
     Why target-language-check runs first (2026-09-09): a delegated agent wrote an
     English translation into knowledge/de/ and every gate here passed it —
@@ -550,8 +556,23 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
         cwd=REPO, capture_output=True, text=True,
     )
     magnitude_fail = r5.returncode == 1 and "處量級可疑" in r5.stdout
+    # 退化重複閘門（2026-11-22 維護班，issue #2055）：讀者 Jasi Duy Nguyễn 回報
+    # 〈國家太空中心〉越南文版開頭摘要「重複 tên 約 60 次」（實測 49 次）。那一行是
+    # description，原樣印在搜尋結果裡。退化迴圈穿過上面每一道閘門：verify 19/19 全過
+    # （腳註數、章節數、網址 multiset、passthrough 欄位都對），health 只有 seo-meta
+    # 的「太長」warn（不是 hard），ratio 還因為變長而更「健康」。而它同時吃掉內容——
+    # 中文寫「沒有名字、沒有火箭、沒有自己的地」三件事，譯文只剩第一件。
+    # 上面的閘門量結構與長度，沒有一支在問「這串字還是人話嗎」。
+    # 本篇是 7a750b2eb7（越南語首批）留下的，所以病在產線不在投稿端。
+    # exit 1 = 有退化；其他非零是尺自己壞了（掃 0 檔回 2），不擋。
+    r6 = subprocess.run(
+        ["python3", "scripts/tools/lang-sync/degenerate-repetition-check.py",
+         "--files", trans_path, "--quiet"],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    degenerate_fail = r6.returncode == 1
     ok = (out1.get("fails", 1) == 0 and not leak_fail and not health_fail
-          and not currency_fail and not magnitude_fail)
+          and not currency_fail and not magnitude_fail and not degenerate_fail)
     if ok:
         return True, None
     # 失敗原因要帶「是哪幾項」不只「有幾項」——2026-07-27 診斷 verify 類失敗時
@@ -578,14 +599,63 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
     elif magnitude_fail and out1.get("fails", 1) == 0:
         n = re.search(r"(\d+) 處量級可疑", r5.stdout)
         reason = f"magnitude[{n.group(1) if n else '?'}]"
+    elif degenerate_fail and out1.get("fails", 1) == 0:
+        n = re.search(r"(\d+) 處退化重複", r6.stdout)
+        reason = f"degenerate[{n.group(1) if n else '?'}]"
     else:
         failed_names = [c.get("name", "?") for c in (out1.get("checks") or [])
                         if c.get("level") == "FAIL"]
         reason = f"verify={out1.get('fails')}"
         if failed_names:
             reason += f" [{', '.join(failed_names[:4])}]"
+        # 理由欄維持原樣（下游按字串分族），細節另印一行。2026-11-23：〈水道頭〉九語
+        # 兩種模型全敗在 URL count，log 只有檢查名，是少一條、多一條還是改了一個字元
+        # 都看不出來，而被拒的譯文當下就還原掉了。
+        for c in (out1.get("checks") or []):
+            if c.get("level") == "FAIL":
+                log(f"   ↳ {c.get('name', '?')}: {str(c.get('detail', ''))[:300]}")
     log(f"❌ GATE FAIL {trans_path} ({reason})")
     return False, reason
+
+
+REJECTED_SAMPLES_KEPT = 3  # 每個路徑留最近幾份被拒的產出
+
+
+def keep_rejected_sample(path_str: str, head_bytes: bytes, log) -> Optional[Path]:
+    """還原成 HEAD 之前，把這次被閘門拒收的產出留一份在 `.babel-quarantine/rejected/`。
+
+    2026-11-23：〈水道頭〉重翻在九個語言、兩種模型上全敗在 `URL count`，report 只有
+    檢查名。同一篇跨模型敗在同一個理由時要先查閘門與母稿（REFLEXES #38 (d)），但
+    有 HEAD 版本的路徑一失敗就被還原，被拒的那份不留底，閘門誤判與模型真錯分不開。
+    HEAD 沒有的路徑本來就會搬進隔離區，缺的只有這一格。
+
+    只在工作樹內容真的跟 HEAD 不同時才留（沒產出的失敗不會留下一份 HEAD 的複本），
+    每個路徑只留最近 REJECTED_SAMPLES_KEPT 份。留底失敗不擋還原。
+    """
+    p = REPO / path_str
+    try:
+        cur = p.read_bytes()
+    except OSError:
+        return None
+    if cur == head_bytes:
+        return None
+    qdir = REPO / ".babel-quarantine" / "rejected" / Path(path_str).parent
+    name = Path(path_str).name
+    try:
+        qdir.mkdir(parents=True, exist_ok=True)
+        dest = qdir / f"{name}.{int(time.time())}"
+        dest.write_bytes(cur)
+        old = sorted(
+            (f for f in qdir.glob(name + ".*") if f.suffix[1:].isdigit()),
+            key=lambda f: int(f.suffix[1:]),
+        )
+        for f in old[:-REJECTED_SAMPLES_KEPT]:
+            f.unlink(missing_ok=True)
+    except OSError as e:
+        log(f"⚠️  {path_str}: 被拒產出留底失敗（{e}），照常還原")
+        return None
+    log(f"🧾 被拒產出留底 → {dest.relative_to(REPO)}")
+    return dest
 
 
 def restore_head_or_quarantine(path_str: str, log: Logger) -> str:
@@ -629,6 +699,7 @@ def restore_head_or_quarantine(path_str: str, log: Logger) -> str:
         )
         if show.returncode == 0:
             p.parent.mkdir(parents=True, exist_ok=True)
+            keep_rejected_sample(path_str, show.stdout, log)
             p.write_bytes(show.stdout)
             log(f"♻️  restored {path_str} to HEAD version (寧可 stale 也不要 missing)")
             return "restored"
@@ -1480,6 +1551,15 @@ def inherited_gate_defects(zh_path: str, trans_path: str) -> list[str]:
                        cwd=REPO, capture_output=True, text=True)
     if "passed=False" in r.stdout:
         found.append("health")
+    # OBSERVER-QUEUE #114 A（2026-11-28 semiont-heartbeat 照到期預設代執行）：
+    # footnote-reference 在 pre-commit profile 是 warn 級，上面那條 health 不會因它擋；
+    # 但補丁會把舊譯文裡斷掉的腳註原樣繼承，然後被標成 fresh。exit 1 才算缺陷，
+    # 其他非 0（工具自己壞）照本函式慣例不擋 patch。
+    r = subprocess.run(["python3", "scripts/tools/article-health.py", trans_path,
+                        "--check=footnote-reference", "--quiet"],
+                       cwd=REPO, capture_output=True, text=True)
+    if r.returncode == 1:
+        found.append("footnote")
     m = re.search(r"^sourceCommitSha:\s*['\"]?([0-9a-f]{6,40})",
                   target.read_text(encoding="utf-8"), re.M)
     if m:

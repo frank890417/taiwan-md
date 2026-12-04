@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-04T15:13:26.590788+00:00'
+translatedAt: '2026-11-28T21:12:33.973737+00:00'
 ---
 
 > **30초 요약:** 1997년, 타이완 화분란의 해외 수출 실적이 처음으로 기록되었다. 2011년에 이르러 공식 통계상의 수출액은 353만 3천 달러에서 9,847만 4천 달러로 증가했으나, 이 과정은 단순히 꽃을 꺾어 보내는 것처럼 간단한 일이 아니었다. 타이완은 육종, 조직 배양, 온실 관리, 검역, 해상 운송, 해외 개화 촉진 및 품종권을 하나의 공급망으로 연결하여, 세심한 관리가 필요한 식물을 국가 간 거래가 가능한 농산물로 탈바꿈시켰다.

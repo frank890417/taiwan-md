@@ -19,8 +19,10 @@ featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
 researchReport: 'reports/research/2026-05/鄭文琦.md'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/鄭文琦.md'
-sourceCommitSha: '64d9ae569'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:c3100aba8df85cb7'
 sourceBodyHash: 'sha256:fa74581434f67fac'
 translatedAt: '2026-07-27T09:40:31+08:00'
@@ -91,7 +93,7 @@ The _No Man's Land_ ABOUT page lists a seven-person editorial advisory committee
 
 This list is essentially a directory of a transnational curatorial network. Four from Taiwan (Huang Wen-hao / Takamori Nobuo / Lo Shih-tung / Huang Tsung-ying + Wu Ting-kuan) + two from Malaysia (Chiu Hsiu-chi / YAP Sau Bin) + one practitioner-editor. It is not an "art world celebrity list"—it is a list of people who have truly co-curated, published, and held residencies together.
 
-The concrete instantiation of this network is scattered beyond NML: When Takamori Nobuo curated the [Asian Art Biennial](https://www.heath.tw/nml-issue/twinning-the-wastelands/) in 2021, he engaged in a dialogue with Chun Wen-chi's archipelago framework; Chiu Hsiu-chi's personal work, the _Melbourne Film Festival_ series, has been discussed and interviewed multiple times on NML[^1le]; In 2018, the "Border Travel PETAMU Project" was initiated by the Open-Contemporary Art Workshop, co-curated by Chun Wen-chi and Lo Shih-tung.
+The concrete instantiation of this network is scattered beyond NML: When Takamori Nobuo curated the [Asian Art Biennial](https://www.heath.tw/nml-issue/twinning-the-wastelands/) in 2021, he engaged in a dialogue with Chun Wen-chi's archipelago framework; Chiu Hsiu-chi's personal work, the _Melbourne Film Festival_ series, has been discussed and interviewed multiple times on NML[^16]; In 2018, the "Border Travel PETAMU Project" was initiated by the Open-Contemporary Art Workshop, co-curated by Chun Wen-chi and Lo Shih-tung.
 
 In other words, the relationship between these seven people exceeds the formal definition of an NML advisory committee. **They are a small ecosystem that has been inviting, curating, and reviewing one another between Taiwan and Malaysia/Indonesia for 12 years.** NML is the writing platform for this ecosystem, but the ecosystem itself is something much larger.
 

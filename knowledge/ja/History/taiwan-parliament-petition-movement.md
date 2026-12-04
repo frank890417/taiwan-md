@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-06T02:40:11+08:00'
+translatedAt: '2026-11-28T21:03:44.071781+00:00'
 ---
 
-1921 年 1 月 30 日、林獻堂（りん・けんどう／リン・シェンタン）、葉榮鐘（よう・えいしょう／イエ・ロンジョン）および東京の台湾留学生計 178 名が、日本帝国議会に第一回台湾議会設置請願を提出しました。[^1] この文書はその後十五回にわたり提出され、運動は 1934 年 9 月 2 日の停止決議まで続きました。[^2] 台湾議会は実現しませんでしたが、「誰が台湾人を代表できるのか」という問題を、書斎と留学生寮から帝国の制度の中枢へと押し上げました。
+1921年1月30日、林獻堂（りん・けんどう／リン・シエンタン）、葉榮鐘（よう・えいしょう／イエ・ロンジョン）および東京の台湾留学生ら計178人は、日本帝国議会に対し第1回台湾議会設置請願を提出した。[^1] この文書はその後15回にわたって送付され、運動は1934年9月2日に中止が決定されるまで継続された。[^2] 台湾議会の設立こそ実現しなかったものの、「誰が台湾人を代表できるのか」という問いを、書斎や留学生寮から帝国の制度の中心へと押し進めることとなった。
 
-> **30 秒概観：** 1921 年 1 月 30 日、178 名が第一回請願を日本帝国議会へ提出。十四年間で請願団は計十五回の請願を行い、台湾文化協会の設立、1923 年の治警事件、1927 年の政治路線分裂、『台湾民報』の検閲と台湾移転発行を経験しました。[^1] [^2] 1934 年、請願運動は台湾議会を獲得できなかったものの、植民地統治の矛盾を法理として記述し、組織・報刊・公共討論に委ねて繰り返し処理するという政治技術を残しました。
+> **30秒概覽：** 1921年1月30日、178人が第1回請願を日本帝国議会へ提出した。14年間のうちに、請願団は計15回の請願を行い、台湾文化協会の設立、1923年の治警事件、1927年の政治路線の分裂、そして《台湾民報》への検閲や台湾への移転発行などを経験した。[^1] [^2] 1934年、請願運動は台湾議会の獲得には至らなかったが、植民地統治の矛盾を法理として書き出し、それを組織や新聞、公共の議論へと委ねて繰り返し処理していくという政治技術を残した。
 
-![1924 年台湾議会請願団が東京に到着](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![1924 年臺灣議會請願團抵達東京](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_画像：1924 年台湾議会請願団が東京に到着し、出迎えの台湾留学生と記念撮影。Wikimedia Commons、パブリックドメイン。_ [^10]
+_写真：1924年、東京に到着した台湾議会請願団が、迎えに来た台湾留学生らと記念撮影したもの。Wikimedia Commons, Public domain。_ [^10]
 
 ## まず六三法撤廃ではない：林呈祿が問題を議会へ書き換えた
 

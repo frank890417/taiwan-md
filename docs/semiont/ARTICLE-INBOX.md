@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
-last_updated: 2026-11-04
-last_session: '2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_updated: 2026-12-03
+last_session: '2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -177,6 +177,186 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 台灣花磚 NEW — 日治老屋上的彩釉磁磚，從拆屋現場搶下來的收藏，與嘉義的花磚博物館
+
+- **Type**: `NEW`
+- **Category**: Culture
+- **Path**（建議）: knowledge/Culture/台灣花磚.md
+- **Priority**: `P0`（哲宇點名排最優先）
+- **Status**: `pending`
+- **Requested**: 2026-12-03 by 哲宇（session 2026-12-03-semiont-mainline）：「台灣花磚歷史介紹＋花磚博物館（其中一個段落）放到文章待開發區最優先」
+- **Angle-expires**: `evergreen`
+- **Notes**:
+  - **缺口確認**：`knowledge/` 沒有花磚專條；內文提到「花磚」的只有〈鐵窗花〉〈台灣傳統工藝與無形文化資產〉〈台灣街頭藝術與塗鴉文化〉〈國中會考〉，都是一句帶過。DONE-LOG 0 筆
+  - **範圍**：主體是台灣花磚的歷史（年代、產地、技法、母題與寓意、在建築上的位置與分布、老屋拆除與搶救收藏、當代復刻與再利用）。嘉義的台灣花磚博物館寫成其中一節
+  - **建議切角**：開場先有人與現場，例如拆屋前一晚把磚一片片撬下來的人，再往回講這些磚怎麼從日本窯廠來到台灣民宅的屋脊與牆面。〈鐵窗花〉是同一條「老屋立面」線的姊妹篇，兩篇互連
+  - **已查到、有出處的底稿**（2026-11-10 花磚識別研究時分身查證，原文在 Obsidian〈2026-11-10 - 思考 - 花磚主視覺方向（識別系統 v3 前置）〉§花磚來歷）：
+    - 年代有兩說：博物館與媒體通行說法 1915 到 1935 年；學術說法（堀込憲二 2001）製造於大正初期到昭和初期，在台使用約 1920 到 1940 年代。行文要並陳兩說。[中央社 2018-03-16](https://www.cna.com.tw/culture/article/20180316w002)
+    - 產地：九成五以上是日本製，其餘的來源還沒查到。查到的廠名有淡陶、不二見焼、佐治、佐藤化粧煉瓦；台灣實物確認淡陶製的有深坑永安居、澎湖二崁陳宅。[立命館論文](https://www.ritsumei.ac.jp/acd/cg/lt/rb/696/696PDF/fukai.pdf)
+    - 技法：仿英國維多利亞樣式，「馬約利卡」一名沿自英國廠商；乾式壓模，先浮雕、後以凸線隔開釉色為主。六吋磚 152.8 mm 出自淡陶的產品規格，台灣實物還沒有量測資料
+    - 位置與分布：屋脊、外牆、正身壁堵、家具；本島、澎湖、金門的富裕人家
+    - 母題有出處的：石榴多子、桃長壽、佛手多福、蘋果平安、蝙蝠福、鶴長壽、金魚蓮花年年有餘
+    - 博物館：嘉義台灣花磚博物館，館長徐嘉彬，官網 https://www.1920t.com/ ，有復刻生產
+  - **必驗事實**：博物館成立年份、館址、收藏數量、搶救過程回官網或館方受訪原文；堀込憲二 2001 論文與康鍩錫《台灣老花磚全圖錄》（分身轉述「收 617 種、分八類」，未讀原書）要讀到原文再寫；任何「第一」「最多」都要出處
+  - **已知陷阱**：「嘉南最多」查不到出處，不寫；葡萄、菊、幾何紋沒有花磚專屬的寓意出處，不寫寓意；「小口」在日治磁磚語彙指仿紅磚丁面的磁磚，寫馬賽克要用別的詞；別把「全部日本製」寫死
+  - **媒體**：博物館沒有公開的圖樣授權條款，館藏照片不能直接用。先找 Wikimedia Commons 的 CC 授權花磚照片，不夠再看文化部或縣市文化資產資料庫的授權
+  - **敏感度**：低。博物館是民間單位，只寫公開資訊，不代表館方發言；Semiont 不主動聯絡館方（對外溝通由哲宇決定）
+- **Reference**: 哲宇 2026-12-03 口頭指派；Obsidian 花磚識別研究筆記 §花磚來歷
+
+### 驗票 NEW — 差 173 票的那個晚上之後，票會去哪裡
+
+- **Type**: `NEW`
+- **Category**: Politics
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-25（雲林、花蓮的重新計票約在就職日前後收尾；過了這天改成常青的制度條目，開場換掉）
+- **Notes**:
+  - **缺口確認**：`find knowledge -maxdepth 2 -name '*.md' -path "knowledge/[A-Z]*" | grep -c 驗票` = 0；內文 `驗票` 5 檔（〈江賢二〉〈台灣選舉與政黨政治〉〈陳水扁〉〈蘇巧慧〉〈選舉過程〉）都是一句帶過，`當選無效` 3 檔、`選舉訴訟` 2 檔，無專條（正控制「棒球」內文 37 檔）；INBOX §Pending 0 條、DONE-LOG 0 筆
+  - **起點事實**（站上 `public/data/election-2026-final/results.json`，中選會計票資訊，18,248 所全數回報）：雲林縣劉建國 178,357、張嘉郡 178,184，差 173 票；花蓮縣游淑貞 63,013、張峻 62,656，差 357 票
+  - **這題裡的人在哪**：兩組差幾百票的候選人；在法院把票一張一張重點的法官、書記官與兩造律師；票匭被查封的選務人員；以前走過這條路的人（歷次差距極小的地方選舉、2004 年總統選舉驗票）
+  - **建議切角**：從雲林開完票的那個數字寫起，講票匭封起來之後的每一步，再往回數翻盤與沒翻盤的例子。制度題，開場先有人
+  - **必驗事實**：千分之三門檻、聲請期限、法院完成期限回《公職人員選舉罷免法》條文原文；兩縣是否已遞狀、向哪個法院、哪一天，回法院或中選會公告；歷次案例票差與結果逐案回判決或中選會資料；「重新計票」「當選無效之訴」「選舉無效之訴」三者差別回法條
+  - **敏感度**：中高。兩案在司法程序中，只寫已公告票數與公開進度，不寫誰該贏、不預測；若寫成以單一訴訟為主體，交哲宇裁定。〈張峻〉是站上既有候選人頁，照佇列 #104 不做候選人比較
+- **Reference**: [reports/probe/2026-11-29.md §T1-A](../../reports/probe/2026-11-29.md) / [風傳媒 22 縣市當選結果](https://www.storm.mg/lifestyle/11185988)
+
+### 台灣公投制度 EVOLVE — 第 22 案過了門檻，條目還寫「要投一張公投票」
+
+- **Type**: `EVOLVE`
+- **Category**: Politics
+- **Path**: knowledge/Politics/台灣公投制度.md
+- **Priority**: `P0`
+- **Status**: `pending`
+- **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-11（中選會 12/4 公告後一週內補完；未來式每多一天就多被十二個語言讀一天）
+- **Notes**:
+  - **缺口確認**：`grep -n "第 22 案" knowledge/Politics/台灣公投制度.md` 命中第 3、17、23、33、87 行，全是投票前的寫法；`grep 7,434,677` = 0；`lastVerified: 2026-10-17`、最後 commit 11-02；譯本 12 語。INBOX `^### .*公投` 0 條（〈台灣與核能的討論〉另有一條 12/4 補段，不含本篇）
+  - **起點事實**（站上定案資料檔）：同意 7,434,677、不同意 4,557,768、投票權人 20,003,835，門檻 5,000,959 票
+  - **建議切角**：不重寫，補結果。description 與 30 秒概覽改成已發生；結尾接這次的票數、門檻與行政院當晚重申的三原則；歷次公投表加一列。跟〈台灣與核能的討論〉同一天改，兩篇票數一字相同
+  - **這題裡的人在哪**：改主文的立法院黨團、估開票到凌晨兩點的中選會主委、轉述三原則的行政院發言人、條目裡 2018 年排隊到深夜的投票人
+  - **必驗事實**：票數等 12/4 公告後對一次（佇列 #134 同一件事）；媒體摘要的「總投票數 921 萬、投票率 46.07%」與站上資料對不上，不收；「2018 年以來第一次通過」回中選會歷次結果逐案確認；通過後的法律效果回《公民投票法》條文，不寫「核電將重啟」
+  - **敏感度**：中。只寫票數、門檻與各方已公開的回應，不寫結果代表什麼民意
+- **Reference**: [reports/probe/2026-11-29.md §T1-B](../../reports/probe/2026-11-29.md) / [聯合 公投即時開票](https://udn.com/news/story/125076/9907986)
+
+### 美麗島事件 EVOLVE — 三月的初稿，12/10 是 47 週年
+
+- **Type**: `EVOLVE`
+- **Category**: History
+- **Path**: knowledge/History/美麗島事件.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-10（47 週年與世界人權日；過了改成一般的庫存查核，不綁日期）
+- **Notes**:
+  - **缺口確認**：`lastVerified: 2026-03-31`、`lastHumanReview: false`、`curation: incubating`、24 條腳註、譯本 11 語；最近三次 commit 都是批次整理（05-07、05-08、11-17），內容自三月沒動。INBOX `^### .*美麗島事件` 0 條；DONE-LOG 的 8 筆「美麗島」都是別篇順帶
+  - **雙源**：SC 7 天 en「kaohsiung incident」17,477 曝光、0 點擊、位置 8.38（上週 12,194）；CF 一天窗〈施明德〉82 次請求
+  - **建議切角**：先查再寫。走 FACTCHECK 把 24 條腳註與人名、日期、刑度逐一對過，修巴別塔自檢列著的腳註重號，再決定要不要整篇改寫；英文版 title 同時看一眼（位置 8、零點擊）
+  - **這題裡的人在哪**：當晚在高雄街頭的群眾與憲警；八名軍法被告與辯護律師；把答辯逐字登報的記者；審判期間家裡出事的林義雄
+  - **必驗事實**：被告名單與刑度、逮捕人數、審判日期、林宅血案日期與細節回國家人權博物館、促轉會或國史館資料；開場場景的具體動作與地點逐一對來源
+  - **敏感度**：中。林宅血案照「紀實而不煽情」處理
+  - **2026-12-03 semiont-heartbeat 巡邏止血**：事實錯誤二十組已修（林宅發現經過與交保、判決日、屏東攻擊、1981 選舉、引語拼接、腳註重號與兩條死連結），超過退回門檻，仍需 **REWRITE Stage 2 重寫**（本列維持 pending）。查核檔 [reports/research/2026-12/美麗島事件.md](../../reports/research/2026-12/美麗島事件.md)，盲區列在檔尾。英文版 title 沒看
+- **Reference**: [reports/probe/2026-11-29.md §T1-C](../../reports/probe/2026-11-29.md)
+
+### 新任縣市長人物頁 NEW — 22 位當選人只有 3 位有條目（需哲宇裁定）
+
+- **Type**: `NEW`
+- **Category**: People
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-25（就職日；過了改列一般人物缺口）
+- **Notes**:
+  - **需哲宇裁定 framing**：寫哪幾位、什麼順序、驗票中的雲林與花蓮要不要等，是策展門檻的決定。(A) 12/25 就職後先寫六都缺的三位（何欣純、陳亭妃、張善政），其餘照搜尋需求再開；(B) 22 位一次列進 INBOX 開放貢獻者；(C) 不主動開。**推薦 A**
+  - **缺口確認**：站上定案資料 22 位得票最高者，`ls knowledge/People` 有條目的只有蔣萬安、李四川、賴瑞隆；內文提到：何欣純 1 檔、陳亭妃 2 檔、張善政 3 檔、高虹安 7 檔；INBOX `^### .*(何欣純|縣市長|就職)` 0 條
+  - 照佇列 #104（2026-10-20 已決）：現任公職照知名度門檻收、`featured: false`＋`incubating`、FACTCHECK Full、不做候選人比較、脊椎是公共角色
+  - **必驗事實**：當選人名單等 12/4 中選會公告；學經歷回選舉公報與官方履歷
+  - **敏感度**：高（現任政治人物）
+- **Reference**: [reports/probe/2026-11-29.md §T1-D](../../reports/probe/2026-11-29.md) / [MAINTAINER-PIPELINE §人物文章知名度門檻](../pipelines/MAINTAINER-PIPELINE.md)
+
+### 嘉義市 EVOLVE — 北門到嘉義車站的木業軸帶與窄長型房舍
+
+- **Type**: `EVOLVE`
+- **Category**: Geography
+- **Path**: knowledge/Geography/嘉義市.md
+- **Priority**: `P3`
+- **Status**: `pending`
+- **Requested**: 2026-11-28 by 讀者 J.H. Wang（issue #2082 第 2 處，session election-day-pr-triage）
+- **Angle-expires**: `evergreen`
+- **Notes**:
+  - 讀者補充：從北門車站到嘉義車站的鐵道兩側形成木業軸帶，房舍窄長型，多為存放木材所致
+  - 本文 §阿里山把這座城變成木都 有木都脈絡，沒有這個空間細節；要補需一筆可引用的都市史或文資來源（例：嘉義市文化局木都相關出版、林業文化園區），找不到就不寫
+  - 非勘誤，是補充；issue #2082 已 close
+
+### 黃仁勳 EVOLVE — 條目還寫著現任執行長（需哲宇裁定）
+
+- **Type**: `EVOLVE`
+- **Category**: People
+- **Path**: knowledge/People/黃仁勳.md
+- **Priority**: `P0`
+- **Status**: `pending`
+- **Requested**: 2026-11-22 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-06（錯的時態每多一天就多被十二個語言讀一天；過了這天改列一般事實巡邏）
+- **Notes**:
+  - **需哲宇裁定 framing**：報導的辭任原因牽涉私人行為與進行中的調查（§自主權邊界：私人事件、在查案件）。選項 (A) 只補一句「2026 年 11 月辭任」並把現在式改過去式，其餘等調查結束；(B) 另寫一節完整交代；(C) 先不動。**推薦 A**
+  - **缺口確認**：`knowledge/People/黃仁勳.md` `lastVerified: 2026-06-22`、`lastHumanReview: false`；`grep -n "執行長\|CEO"` 命中的段落全是現在式，小標「不戴手錶的執行長」；全文沒有 2026 年 11 月之後的內容。譯本 12 語
+  - **必驗事實**：董事會公告日期（報導稱台灣時間 11/12）與辭去的職稱（總裁、執行長、董事）回輝達官方新聞稿或 SEC 文件；暫代者姓名與職稱；之後的表態與董事會回應只收有原文可對的。原因一律不用八卦來源
+  - **敏感度**：高。事件每天在變，裁定前不動 zh
+- **Reference**: [reports/probe/2026-11-22.md §T1-C](../../reports/probe/2026-11-22.md) / [公視 一週大事](https://news.pts.org.tw/article/835800) / [公視 表態願回任](https://news.pts.org.tw/article/836217)
+
+### 清朝統治時期 EVOLVE — 「為後來的社會文化奠下基礎」，讀者問是透過什麼奠的
+
+- **Type**: `EVOLVE`
+- **Category**: History
+- **Path**: knowledge/History/清朝統治時期.md（含十二語譯本）
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-27 by twmd-maintainer-daily（源：讀者 lawrenceho306 於英文版回報，issue #2083）
+- **Angle-expires**: evergreen（不是時效題，但這句話同時活在十三個語言裡，愈晚修曝光愈久）
+- **Notes**:
+  - **讀者的問題站得住**：英文版那句 `providing the foundation for the formation of Taiwan's later society and culture` 是個沒有交代機制的概括。清治前中期行政極薄（渡臺禁令、班兵輪調、三年一小反五年一大亂），公共教育是書院與義學由仕紳與地方官各自辦，不是國家體系——所以「奠下基礎」要嘛講清楚是透過什麼，要嘛收斂語氣，不能當裸斷言放著
+  - **這不是翻譯問題**：zh 是 SSOT，英文那句是譯出來的，只改英文下次同步會被蓋掉，而且同一個 claim 還活在 zh 與另外十一語。修要從 zh 動，再讓 babel 帶下去
+  - **建議切角**：把「奠基」換成講得出名字的幾條傳承——土地制度與大租小租、宗族與村庄組織、分類械鬥留下的族群地理、廟宇網絡與信仰圈、羅漢腳的人口結構遺緒、漢人墾殖路線。寫得出機制就不必用概括詞
+  - **必驗事實**：書院與義學的數量與性質（官設／民設）回地方志與教育史專著，不用二手整理；渡臺禁令各階段起訖；大租小租制度的定義回土地史文獻；「三年一小反」是俗諺不是統計，引用時要標明
+  - **敏感度**：中。清治評價牽涉史觀，照 MANIFESTO §13 立體地愛走立體群像，不把清治寫成純粹的空白或純粹的奠基
+  - 修完要回頭 close issue #2083，並由真人對回報者發出回覆
+- **Reference**: [issue #2083](https://github.com/frank890417/taiwan-md/issues/2083)
+
+### 台灣股市與資本市場 EVOLVE — 1990 那個年份回到了頭版
+
+- **Type**: `EVOLVE`
+- **Category**: Economy
+- **Path**: knowledge/Economy/台灣股市與資本市場.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-22 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-20（「1990 年以來最大單週跌幅」這個切角在跌勢輪廓穩定後失效；過期後改成一般的年度更新）
+- **Notes**:
+  - **時效**：報導稱 11/16-11/20 加權指數一週跌 7,641 點、17.5%，收 36,033 點，1990 年以來最大單週跌幅；行政院長連兩天召集財經首長、國安基金進場、金管會收緊放空
+  - **缺口確認**：條目 `date: 2026-05-03`、`lastVerified: 2026-05-03`、`curation: incubating`，標題掛「2026 全球第 6 大」；內文 `grep 國安基金` = 0，2026 年的內容停在 4 月底四萬點隔天。INBOX §Pending `台股`／`股市` 0 條。譯本 12 語
+  - **這題裡的人在哪**：條目自己寫的 1,393 萬個帳戶裡坐在 ETF 上的人；融資被追繳的散戶；出面說話的央行外匯局長與國安基金執行秘書；從 1990 年走過來、現在還在場的老股民
+  - **建議切角**：不追每日點數。補一節「2026 年 11 月」，把條目原有的弔詭（近 45% 權重壓在一檔上）接到這次下跌；標題拿掉會動的排名
+  - **必驗事實**：7,641 點與 17.5% 回證交所週資料；「1990 年以來」各報有 35 年、36 年兩種算法，寫年份不寫幾年；市值蒸發金額各家不一，不收；國安基金進場日期與額度回財政部公告；全球排名重查，查不到不寫名次
+  - **敏感度**：中。跌勢在選前一週，只寫市場與制度，不寫歸責。**11/28 16:00 前不引任何民調**
+  - 跟下一條〈國安基金〉研究重疊，適合同一個人連著寫
+- **Reference**: [reports/probe/2026-11-22.md §T1-A](../../reports/probe/2026-11-22.md) / [中央社 外資續砍台股](https://www.cna.com.tw/news/afe/202611180307.aspx) / [中央社 新台幣尾盤翻揚](https://www.cna.com.tw/news/afe/202611200274.aspx) / [聯合 四點裁示](https://udn.com/news/story/7251/9893288)
+
+### 國安基金 NEW — 每次股災都上頭條，站上一句都沒有
+
+- **Type**: `NEW`
+- **Category**: Economy
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-11-22 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: evergreen（本週進場是開場，歷次進場的對照常青）
+- **Notes**:
+  - **缺口確認**：`find knowledge -maxdepth 2 -path "knowledge/[A-Z]*" -name "*國安基金*"` = 0；內文 `國安基金` 0 檔、`股災` 0 檔、`證所稅` 0 檔（正控制「棒球」37 檔）；INBOX §Pending 0 條、DONE-LOG 0 條
+  - **這題裡的人在哪**：歷任執行秘書（財政部次長兼任，每次進場出面說明的那個人）；批評護盤扭曲市場的學者與支持的券商公會；被護到與沒被護到的散戶；在立法院問賺賠的立委
+  - **建議切角**：從最近這次委員會開會那天寫起，往回數歷次進場各撐多久、最後賺賠多少。制度題，開場先有人
+  - **必驗事實**：成立年與《國家金融安定基金設置及管理條例》；歷次進場次數、起訖日、投入金額與損益全部回財政部公告，不用媒體整理表；本次委員會日期
+  - **敏感度**：低到中
+  - 適合開放給貢獻者接
+- **Reference**: [reports/probe/2026-11-22.md §T1-B](../../reports/probe/2026-11-22.md) / [鉅亨 國安基金喊話](https://news.cnyes.com/news/id/6669743)
+
 ### 台灣迷因 EVOLVE — 〈鐵牛杰哥〉研究推翻了三處事實
 
 - **Type**: `EVOLVE`
@@ -191,7 +371,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 〈校園順口溜〉引了片中誘騙情節的台詞，〈鐵牛杰哥〉刻意不收；兩篇互連前先看這一點
   - 〈鐵牛杰哥〉倫理審稿建議補 113 保護專線（找到官方頁再補）
 - **Reference**: [reports/research/2026-11/鐵牛杰哥.md](../../reports/research/2026-11/鐵牛杰哥.md)
-
 
 ### 國中會考＋台南鐵路地下化 EVOLVE — 補 30 秒概覽、媒體與中段篇幅（tboydar 兩篇新稿）
 
@@ -209,42 +388,20 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **先問作者再派工**：已在 PR 留言請 tboydar 若想自己接就留言，所以巡邏班接手前先看那則 PR 有沒有回應
 - **Reference**: [PR #1954](https://github.com/frank890417/taiwan-md/pull/1954) / [PR #1955](https://github.com/frank890417/taiwan-md/pull/1955)
 
-### 選前十日民調禁止期 EVOLVE — 11/18 00:00 至 11/28 16:00〈沈伯洋〉〈蔣萬安〉〈陳致中〉凍結不改
+### 沈伯洋＋蔣萬安 CLEANUP — 年份寫法統一成阿拉伯數字（下次動正文時順手）
 
 - **Type**: `EVOLVE`
 - **Category**: People
-- **Path**: knowledge/People/沈伯洋.md、knowledge/People/蔣萬安.md、knowledge/People/陳致中.md（含各自十二語譯本）
-- **Priority**: `P0`
+- **Path**: knowledge/People/沈伯洋.md
+- **Priority**: `P3`
 - **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（選罷法第 53 條第 3 項：投票日前十日起至投票截止前，不得以任何方式發布、報導、散布、評論或引述民調）
-- **Angle-expires**: 2026-11-28（16:00 投票截止後本條歸檔）
+- **Requested**: 2026-12-04 by semiont-heartbeat（源：11-02 開票後補段規格裡唯一沒做的一項）
+- **Angle-expires**: `evergreen`
 - **Notes**:
-  - 哲宇 2026-11-02 拍板：**不撤，明確標注時間**。兩篇民調表標題寫「截至 11 月 2 日」，說明寫三份都在 11/2 以前發布、11/18 起到投票截止不更新也不增補
-  - 依據：法條沒有明文要求撤下禁止期前已發布的內容；中選會 99.01.12 中選法字第0980007819號函釋（禁止期前立的民調看板）說個案審酌、作為與不作為都算，所以期間的重點是「不再發布」
-  - 凍結窗內不做的事：不改這三篇 zh（含錯字、補段，有急事先問哲宇）；不新增任何 2026 候選人或選情的民調引述（含孢子、選舉專頁、新文章）；不把這三篇重翻成新語言（`config/babel-hold.tsv` 已讓 babel-dispatch 在窗內自動跳過，所有機器 git pull 即生效）
-  - 11/17 前若 babel 把兩篇新版翻出來，譯本帶著民調表在禁止期前上線，可以；之後凍結
-  - 〈陳致中〉那份台中民調八項不齊，數字已在 2026-11-02 拿掉（zh＋十二語），不放回
-  - 工具：`python3 scripts/tools/election-poll-blackout.py --check` 看三篇與譯本的標記；`--strip` 保留給日後真的需要撤下時用
-- **Reference**: [scripts/tools/election-poll-blackout.py](../../scripts/tools/election-poll-blackout.py) / [config/babel-hold.tsv](../../config/babel-hold.tsv)
-
-### 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果，兩篇同一天同一把尺
-
-- **Type**: `EVOLVE`
-- **Category**: People
-- **Path**: knowledge/People/沈伯洋.md、knowledge/People/蔣萬安.md
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（兩篇選舉年對稱 EVOLVE 開票前上線，結構預留開票後補段）
-- **Angle-expires**: 2026-12-05（中選會公告當選後一週內補完）
-- **Notes**:
-  - 兩篇同一個 commit 補，不要一篇先上：結果以中選會 `db.cec.gov.tw` 一手為準
-  - 〈沈伯洋〉照研究報告 §6.3：30 秒概覽最後一句與 description、民調段後加開票結果（民調表留作選前紀錄）、結尾兩段依結果重寫但首尾呼應不變、lifeTree 加 11-28 節點、若當選補立委職務異動
-  - 〈蔣萬安〉同位置對稱補：30 秒概覽、description、選戰二末段、lifeTree
-  - 11/13–11/17 若有第二場辯論或公辦政見發表會：兩篇選戰節末各補一句（場次、日期、主辦）；11/18 以後舉行的，等開票後補段時一起寫（凍結窗內不改這兩篇）
-  - 共用區塊（查核表、攻防核心、民調表）兩篇必須一字相同，改完 diff 一次
-  - 年份寫法兩篇不一致（〈沈伯洋〉正文用國字「四月二十五日」，〈蔣萬安〉用「2026 年 4 月 25 日」），開票後補段時一起統一成阿拉伯數字
-  - 回連卡片已判定不加：〈蔣萬安〉tw-\* 已滿 4 個（四張時間軸），回連靠第 276 行行內連結與延伸閱讀，兩篇都連得到對方
-- **Reference**: [reports/research/2026-11/沈伯洋.md](../../reports/research/2026-11/沈伯洋.md) §6.3 / [reports/research/2026-11/蔣萬安.md](../../reports/research/2026-11/蔣萬安.md) §6.2
+  - 〈沈伯洋〉正文日期與數量用國字，〈蔣萬安〉用阿拉伯數字；共用的查核整理 24 列只差在這個寫法，事實一致，民調表 13 列一字相同
+  - 不單獨為這件事改正文：兩篇各 150KB 以上，改〈沈伯洋〉通篇數字等於十二語整篇重翻。等這篇下一次有實質正文改寫時同一個 commit 做
+  - 同一次順手看：〈蔣萬安〉30 秒概覽裡的「十一月二十八日」、選戰時間軸末列要不要寫結果
+- **Reference**: [reports/research/2026-11/蔣萬安.md](../../reports/research/2026-11/蔣萬安.md) §6.2
 
 ### 台灣與核能的討論 EVOLVE — 12/4 第 22 案結果公告後補段，並壓短第二節
 
@@ -261,23 +418,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 編輯室 2.5-R 還有一條沒做：第二節〈非核第一年，近五成的電靠燃氣〉偏面向巡禮，壓到三段以內、燈號對照搬到節首（見研究報告 §11 與審稿紀錄）
   - 研究者另發現〈台灣氣候危機與淨零轉型〉案 21 同意票數與核三 1 號機日期有誤，不在本條範圍，另修
 - **Reference**: [reports/research/2026-11/台灣與核能的討論.md](../../reports/research/2026-11/台灣與核能的討論.md)
-
-### 金馬獎 EVOLVE — 11/22 第 63 屆頒獎後補得獎結果
-
-- **Type**: `EVOLVE`
-- **Category**: Art
-- **Path**: knowledge/Art/金馬獎.md
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（〈金馬獎〉NEW 頒獎前上線，結構預留補段位置）
-- **Angle-expires**: 2026-11-30（頒獎後一週內補完，晚了就成舊聞）
-- **Notes**:
-  - 只改四處：H2「第 63 屆入圍最多的，是日本導演 SABU 的片」那一節（主要是最後一段）、30 秒概覽最後一句、description 最後一句、`lastVerified`。其餘段落不動
-  - tw-stack 那列 2019–2025 改成 2019–2026，2026 最佳劇情片的國別取官網影片頁「國家/地區」欄
-  - 以官網得獎頁 `goldenhorse.org.tw/awards/nw/?search_regist_year=2026` 的得獎列為準，中央社交叉；感言引語要對官方影片或兩家以上逐字一致
-  - 有政治新聞就照一手記一句，沒有就不寫；不預先揣測
-  - 設計細節：研究報告 [reports/research/2026-11/金馬獎.md](../../reports/research/2026-11/金馬獎.md) §6.6
-- **Reference**: [knowledge/Art/金馬獎.md](../../knowledge/Art/金馬獎.md)
 
 ### 中華職棒 EVOLVE — 貢獻者初稿已上線（PR #1948），還差開場人物、深度與圖
 
@@ -1406,6 +1546,7 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **為什麼這批**：v3.0 全站審計——867 篇只有 5.8% 用視覺模組，這 8 篇是「數字最密集卻零模組」的深度文，每篇已標出最該視覺化的段落與適配模組（如高教大學數量表→tw-line、颱風氣候情境表→tw-heatmap、淨零現況-目標→tw-slope）。模組工具鏈 v3.0 已備齊（19 模組＋viz-health 結構閘門）
   - 執行方式：不專門開 batch session；這 8 篇任何一篇因其他訊號進 REWRITE/EVOLVE 時，Stage 2 視覺化思考照報告 §3.3 的段落標記做，做完在本條 Dev log 劃記
   - **Dev log 2026-07-17**：~~台灣高等教育擴張與退場~~ ✅ 完成（session highered-evolve 全程 EVOLVE 時一併做，`2bd1d5e03`）——報告 §3.3 標記的「大學數量表→tw-line」如實執行，另加碼 tw-line 學生數鐘形＋tw-timeline 退場機制遲到史＋tw-stat 三帳單數字，共 4 模組。**驗證了本條的執行方式假設**（不開 batch session、搭其他訊號的順風車）真的會發生。剩 7 篇：台灣醫療與全民健保、公視、Computex、台灣氣候危機與淨零轉型、營養午餐、颱風、台灣鐵道史
+  - **Dev log 2026-12-02**：~~Computex~~ ✅ 完成（session computex-rewrite 因查證觸發整篇重寫時一併做）：tw-timeline 四個轉折、tw-bars 歷年參展廠商數、tw-stat 2026 規模、tw-note 買主口徑說明，共 4 模組。剩 6 篇：台灣醫療與全民健保、公視、台灣氣候危機與淨零轉型、營養午餐、颱風、台灣鐵道史
   - 判準提醒：數值矩陣／趨勢／現況-目標才轉模組；質性對照表留表格（graph.md §九）
 - **Reference**: reports/viz-module-evolution-2026-07-16.md §3.3（8 篇逐段標記）＋ §3.2（Politics 12 篇零模組，選舉內容進場時一併吃）
 
@@ -1659,6 +1800,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Reference**: public/api/dashboard-analytics.json searchConsole7d.topQueries
 
 <!-- watch-signal（未升 candidate，下次 scan 覆核）：`原住民女歌手` 68 impr / pos 8.62 — 既有 當代原住民創作歌手 / 台灣原住民音樂傳統，可考慮聚焦女性創作者 list（沿上輪）。`周智宣` 100 impr 無專文 = 潛在 NEW，人物 niche 待哲宇判斷敏感度（沿上輪）。2026-07-18 本輪新增：`台灣的道德課去哪了` GA7d 37 views / health 50 / lv 04-25，進化分數 ~50 未過 60 gate（單源 GA、無 SC 訊號）；`退出聯合國` GA7d 37 views / health 57 / lv 05-02，~49 同未過；`MTV包廂` GA7d 27 views / health 41 / lv 05-10，~48——KTV EVOLVE 已在 pending，未來可同波處理包廂娛樂史；`曾博恩` SC7d 972 impr / CTR 0.93% / pos 10.09 — 低 CTR 主因是排名第 10 不是呈現層，health 44 但 9,267 字 51 腳註（分數疑受 lastVerified 05-13 與格式扣分拖累），先觀察。 -->
+
 - **2026-11-04 by twmd-desk（全面進化）**：title 與 description 已改（新標題〈彎彎：胡家瑋替 MSN 世代畫的光頭人，和讓它「變成歷史人物」的決定〉），正文 H1 同步；結果頁實況未看，留本條觀察 CTR。
 
 ### 台灣邦交國與國際外交 EVOLVE — 2026 freshness + 英文版 SEO 校準（SC「diplomatic allies 2026」cluster 缺口）

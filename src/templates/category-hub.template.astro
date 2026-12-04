@@ -16,6 +16,7 @@
  *
  * 2026-05-03 sleepy-colden P1 follow-up unification（在 article.template.astro 之後）。
  */
+import { recordPropDeps } from '../utils/build-deps';
 import { marked } from '../utils/marked-cjk.mjs';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
@@ -29,8 +30,9 @@ import {
 } from '../utils/categoryConfig';
 import type { Lang } from '../config/languages';
 import type { SubcategoryGroup } from '../utils/category-static-paths';
-import subcatJson from '../data/subcategory-i18n.json';
+import { subcategoryLabel } from '../utils/subcategory-label';
 import { getArticlesIndex } from '../utils/articles-index';
+import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 interface ArticleSummary {
   slug: string;
@@ -73,6 +75,7 @@ const {
   essayMinutes,
   lang,
 } = Astro.props;
+recordPropDeps(Astro.props); // 頁面輸入帳（沒設 TWMD_DEPS_OUT 時是空操作）
 
 // ── Lang-derived URL prefix (for cross-page links) ────────────────────────────
 // zh-TW: '' (root URL convention)
@@ -164,21 +167,8 @@ const articleUrlSet = new Set(
   articles.map((a: any) => `/${category}/${a.slug}`),
 );
 // Also add cross-category hub URLs
-const categoryKeys = Object.keys({
-  history: 1,
-  geography: 1,
-  culture: 1,
-  food: 1,
-  art: 1,
-  music: 1,
-  technology: 1,
-  nature: 1,
-  people: 1,
-  society: 1,
-  economy: 1,
-  lifestyle: 1,
-  politics: 1,
-});
+// 內容分類 slug（不含 about）：src/config/categories.mjs
+const categoryKeys = Object.keys(CONTENT_CATEGORY_FOLDERS);
 
 // Broken image fallback + topic-pill link for hub pages
 const hubRenderer = new marked.Renderer();
@@ -338,11 +328,9 @@ const t = useTranslations(lang);
 // frontmatter 值（groups 來自 category-static-paths.ts，跨語言共用同一組
 // key）。'__others__' 用固定 i18n 詞；zh-TW 頁直接顯示原始 key；其他語言查
 // subcategory-i18n.json 顯示層對照表，查無對照則 fallback 回原始 key。
-const subcatI18n = (subcatJson as any).map ?? {};
 function groupLabel(key: string): string {
   if (key === '__others__') return t('category.others');
-  if (lang !== 'zh-TW') return subcatI18n[key]?.[lang] ?? key;
-  return key;
+  return subcategoryLabel(key, lang) ?? key;
 }
 
 const categoryConfigs = getCategoryConfigs(t);
@@ -1200,10 +1188,10 @@ const otherCategories = categories
 
   /* Callout blockquotes */
   .hub-prose :global(blockquote.callout-note) {
-    border-inline-start-color: #3b82f6;
+    border-inline-start-color: var(--color-accent);
     background: linear-gradient(
       to var(--hub-fade-to),
-      rgba(59, 130, 246, 0.06),
+      color-mix(in srgb, var(--color-accent) 6%, transparent),
       transparent
     );
     font-style: normal;

@@ -1,34 +1,36 @@
 ---
-title: 'Robert Swinhoe: Sang Diplomat yang Menjadi Ahli Biologi'
-description: 'Pada tahun 1856, seorang pejabat penerjemah Inggris berusia 19 tahun mencatat burung pertama yang dilihatnya di pantai barat Formosa. Empat tahun kemudian, ia melalui 52 makalah ilmiah memperkenalkan kepada dunia makhluk-makhluk yang mendiami pulau ini. Ia meninggal di London pada usia 41 tahun, namun spesies-spesies yang ia namakan hingga kini masih hidup di hutan-hutan Taiwan.'
+title: 'Swinhoe: Ketika Diplomat Menjadi Naturalis'
+description: 'Diplomat dan naturalis Inggris yang pertama kali menginjakkan kaki di Formosa pada usia 19 tahun sebagai penerjemah. Ia menjabat sebagai wakil konsul Inggris pertama di Formosa pada tahun 1860, dan naik jabatan menjadi konsul pada tahun 1865. Selama sekitar empat tahun di Taiwan, ia menerbitkan 52 makalah akademis, mencatat 227 spesies burung, hampir 40 spesies mamalia, dan 246 spesies tumbuhan, yang memperkenalkan keanekaragaman hayati pulau ini kepada dunia untuk pertama kalinya. Ia dijuluki oleh para ahli ornitologi sezamannya sebagai "salah satu penjelajah alam paling sukses dalam sejarah". Empat spesies mamalia dan lima belas spesies burung dinamai menurut namanya, termasuk Kingfisher Perut Biru dan kura-kura bercak; ia meninggal dunia di London pada tahun 1877 dalam usia 41 tahun.'
 date: 2026-04-12
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '歷史人物'
 tags:
-  - 'biologi alam'
-  - 'konsul Inggris'
-  - 'sejarah alam'
-  - 'burung'
-  - 'spesies endemik Taiwan'
-  - 'pembukaan pelabuhan perdagangan'
-  - 'abad ke-19'
+  [
+    'Naturalisme',
+    'Konsul Inggris',
+    'Sejarah Alam',
+    'Burung',
+    'Spesies Endemik Taiwan',
+    'Pembukaan Pelabuhan dan Perdagangan',
+    'Abad ke-19',
+  ]
+subcategory: '歷史人物'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
-featured: true
-translatedFrom: 'People/史溫侯.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:50b13c3a31e0a1c0'
-sourceBodyHash: 'sha256:e6b263814c7b1995'
-translatedAt: '2026-07-25T15:46:02+08:00'
 image: ''
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/史溫侯.md'
+sourceCommitSha: 'fce3f18534'
+sourceContentHash: 'sha256:38dbb4ed46592a20'
+sourceBodyHash: 'sha256:6175f72a885c5908'
+translatedAt: '2026-11-28T01:10:58.535404+00:00'
 ---
 
-# Robert Swinhoe: Sang Diplomat yang Menjadi Ahli Biologi
+# Swinhoe: Ketika Diplomat Menjadi Ahli Sejarah Alam
 
-> **Ringkasan 30 Detik:** Robert Swinhoe (1836-1877), konsul Inggris pertama di Formosa. Selama sekitar empat tahun di Taiwan, ia menerbitkan 52 makalah akademis tentang pulau ini, mencatat 227 spesies burung, 40 spesies mamalia, 246 spesies tumbuhan. Ahli ornitologi kontemporernya P. L. Sclater menyebutnya "salah satu penjelajah biologi paling sukses dalam sejarah". Ia meninggal pada usia 41 tahun karena penyakit, namun spesies-spesies yang ia namakan — dari Elang Biru Taiwan yang menghiasi uang seribu yuan hingga kura-kura lunak paling terancam punah di dunia — hingga kini masih hidup di pulau ini (dan dalam nama ilmiahnya).
-
----
+> **Ringkasan 30 Detik:** Robert Swinhoe (1836-1877), konsul pertama Inggris di Formosa. Ia tinggal di Taiwan sekitar empat tahun, menerbitkan 52 makalah akademis tentang pulau ini, mencatat 227 spesies burung, 40 spesies mamalia, dan 246 spesies tumbuhan. Ornitolog kontemporer P. L. Sclater menyebutnya "salah satu penjelajah sejarah alam paling sukses dalam sejarah." Ia meninggal dunia pada usia 41 tahun karena sakit, namun spesies yang ia namai — dari spesies endemik paling representatif Taiwan, Ayam Hutan Swinhoe, hingga kura-kura paling terancam punah di dunia, Kura-kura Lunak Raksasa Yangtze — tetap hidup di pulau ini (dan dalam nama ilmiah) hingga hari ini.
 
 ## Sembilan Belas Tahun, Pantai Xiangshan
 

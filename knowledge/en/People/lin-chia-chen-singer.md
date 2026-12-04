@@ -1,16 +1,10 @@
 ---
-title: "Lin Jia-chen: From Writing Songs for Earth Group to Meme Dances at Breakfast Shops, Turning Idols' Perfection into Personal Ease"
-description: 'In 2022, Lin Jia-chen gained public attention as a member of the "Earth" group in *Atom Youth* and contributed lyrics to the finale song. In 2026, he released the 〈Love Me Again〉 Demo from his room, transitioning from rock shouts to breakfast shop dances in Taipei''s back alleys. The most interesting part of this journey is that he did not leave the idol framework but wrote a sense of life back onto the stage within it, making group experience the foundation for personal creation.'
+title: 'Lin Jia-chen: From Writing Lyrics for Earth Group to Breakfast Shop Meme Dances, Turning Idol Precision into Personal Relaxation'
+description: "Lin Jia-chen, a member of the Taiwanese boy band Ozone and an individual creator, first entered the public eye in 2022 as part of Atom Boyz's 'Earth' group, contributing lyrics to the final competition song before officially debuting as a member of Ozone. In 2026, he completed the demo for 〈Love Me Again〉 in his room, transitioning from rock shouts to the night alleys and breakfast shop dance steps of Taipei; that same August, he held two inaugural solo Fan Concerts in a single day, with tickets selling out immediately upon release. Rather than abandoning the precision required of an idol, he has integrated his group experience and sense of daily life back into his performances, singing with a newfound sense of ease."
 date: 2026-08-21
 category: 'People'
 tags:
-  [
-    'Lin Jia-chen',
-    'Ozone',
-    'Atom Youth',
-    'Taiwanese Pop Music',
-    'Idol Creation',
-  ]
+  ['Lin Jia-chen', 'Ozone', 'Atom Boyz', 'Taiwanese Pop Music', 'Idol Creation']
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -28,10 +22,10 @@ rationale:
   whos_pushing_back: '偶像轉型不等於離開團體，文章保留 Ozone 成員關係與團體創作脈絡。'
 curation: 'incubating'
 translatedFrom: 'People/林佳辰.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:11fc2d2ddbeac051'
 sourceBodyHash: 'sha256:ecc6d9a502536bda'
-translatedAt: '2026-09-13T00:43:58+08:00'
+translatedAt: '2026-12-02T17:05:20.054400+00:00'
 ---
 
 > **30 Second Overview:** Lin Jia-chen first participated in lyric writing as part of the Earth group in _Atom Youth_, and then debuted as a member of Ozone. In 2026, he placed his personal creation into room Demos, Taipei back alleys, and his first Fan Concert: from rock works, soundtrack pieces, to 〈Love Me Again〉, he did not discard idol perfection but wrote the ease of life back onto the stage.

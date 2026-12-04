@@ -1,16 +1,16 @@
 ---
-title: 'Tsai A-ga: Từ khởi đầu là KOL đến sứ mệnh công tác xã hội, người đàn ông dùng 18 năm lưu lượng để xoay chuyển vận mệnh'
-description: 'Năm 2022, YouTuber triệu sub đầu tiên của Đài Loan là Tsai A-ga (Thái A-ga) đã bán nhà để thành lập "Hiệp hội Phúc lợi Xã hội Hảo Lý Gia", biến tầm ảnh hưởng tích lũy suốt 18 năm thành tâm huyết vì cộng đồng.'
+title: 'Thái A Ca: Từ tổ sư YouTuber đến sứ mệnh công tác xã hội, người đàn ông dùng 18 năm lưu lượng để xoay chuyển vận mệnh'
+description: 'Nhà sáng tạo nội dung đầu tiên tại Đài Loan vượt mốc một triệu lượt đăng ký, xuất thân là Thạc sĩ Phúc lợi Xã hội. Năm 2008, ông bất ngờ nổi tiếng nhờ một video đốt quốc kỳ, sau đó trải qua 18 năm đầy thăng trầm với những tranh cãi, các vụ tấn công trên đường phố và sự phản bội của nhân viên lâu năm. Năm 2022, ông đã cùng con trai trưởng 4 tuổi là Thái Đào Quý lập kỷ lục YouTuber triệu sub trẻ nhất; cũng trong năm đó, ông bán đi ngôi nhà đã ở suốt 6 năm để thành lập "Hiệp hội Phúc lợi Xã hội Hảo Lý Gia", mỗi năm dành hàng triệu Đài tệ làm học bổng giúp đỡ những đứa trẻ có tài năng nhưng xuất thân bình thường giống như mình — giữa đỉnh cao lưu lượng, ông trở lại với thiên chức của một nhân viên công tác xã hội.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-gui',
+    'Thái A Ca',
+    'Thái Đào Quý',
     'YouTuber',
-    'nhân viên công tác xã hội',
-    'phúc lợi xã hội',
-    'văn hóa Đài Loan',
+    'Nhân viên công tác xã hội',
+    'Phúc lợi xã hội',
+    'Văn hóa Đài Loan',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-05T05:17:17+08:00'
+translatedAt: '2026-11-29T05:02:00.147517+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**

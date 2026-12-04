@@ -12,6 +12,7 @@ import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import ArticleTemplate from '../../../templates/article.template.astro';
+import { CATEGORY_FOLDERS } from '../../../config/categories.mjs';
 import {
   buildGitInfoCache,
   emptyGitInfo,
@@ -25,22 +26,8 @@ function getGitInfo(filePath: string) {
 }
 
 export async function getStaticPaths() {
-  const CATEGORY_MAPPING: Record<string, string> = {
-    about: 'About',
-    history: 'History',
-    geography: 'Geography',
-    culture: 'Culture',
-    food: 'Food',
-    art: 'Art',
-    music: 'Music',
-    technology: 'Technology',
-    nature: 'Nature',
-    people: 'People',
-    society: 'Society',
-    economy: 'Economy',
-    lifestyle: 'Lifestyle',
-    politics: 'Politics',
-  };
+  // 分類 slug ↔ knowledge/ 資料夾：唯一真相在 src/config/categories.mjs（14 類含 about）
+  const CATEGORY_MAPPING: Record<string, string> = CATEGORY_FOLDERS;
 
   const safeMatter = (fileContent: string) => {
     try {

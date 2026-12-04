@@ -1,145 +1,159 @@
 ---
-title: "Le riz au dinde de Chiayi : une carte d'identité urbaine à trente yuans"
-description: "Après la Seconde Guerre mondiale, les troupes américaines ont introduit la dinde à Chiayi. Un cuisinier du nom de Lin Tianshou a effiloché la viande de dinde, l'a nappée de sauce braisée et l'a servie sur du riz blanc. Soixante-dix ans plus tard, ce bol de riz à trente yuans est devenu le premier du classement des dix plats emblématiques de Taïwan, élu par l'Agence de l'agriculture et de l'alimentation. Les habitants de Chiayi peuvent se disputer pendant tout le Nouvel An pour savoir « lequel est le meilleur », mais il y a une chose sur laquelle ils ne débattent pas : le riz au dinde, c'est Chiayi."
+title: "Le riz au poulet d'Inde de Chiayi : une carte d'identité urbaine à 30 NT$"
+description: "Après la Seconde Guerre mondiale, l'armée américaine a introduit le dindon à Chiayi ; un chef nommé Lin Tiānshòu a commencé à servir du poulet effiloché nappé de sauce sur du riz blanc, avant que les restaurateurs n'utilisent le dindon. Soixante-dix ans plus tard, ce bol à 30 NT$ est devenu le numéro un des dix plats emblématiques de Taïwan élus par l'Agence de l'agriculture. Les habitants de Chiayi peuvent se disputer tout le Nouvel An pour savoir « quelle enseigne est la meilleure », mais ils ne contestent pas une chose : le riz au poulet d'Inde appartient à Chiayi."
 date: 2026-04-24
-author: 'zaious'
 category: 'Food'
-subcategory: '地方美食'
 tags:
   [
     'Chiayi',
-    'riz au dinde',
-    'street food taïwanaise',
+    "riz au poulet d'Inde",
+    'snacks taïwanais',
     'aide américaine',
-    'riz au dinde de Pénshui',
+    'Pēnshuǐ Jīròu Fàn',
     'gastronomie de Chiayi',
   ]
-readingTime: 8
+subcategory: '地方美食'
+author: 'zaious'
+featured: false
 lastVerified: 2026-04-24
 lastHumanReview: false
-featured: false
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Food/嘉義火雞肉飯.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:961c8a81a8f8c3f1'
-sourceBodyHash: 'sha256:2b1f54ba6f041643'
-translatedAt: '2026-06-11T16:39:06Z'
+sourceCommitSha: '504ca79ad3'
+sourceContentHash: 'sha256:b4a75ac70f58469c'
+sourceBodyHash: 'sha256:585533d05d06c77d'
+translatedAt: '2026-11-29T13:35:59+08:00'
 ---
 
-> L'histoire du riz au dinde de Chiayi est un héritage de la Guerre froide. Après la Seconde Guerre mondiale, les troupes américaines stationnées à Chiayi ont amené avec elles de grandes quantités de dindes. En une époque de pénurie, la dinde était plus grosse et moins chère que le poulet fermier. Un cuisinier nommé Lin Tianshou, dans le premier marché de la ville, a effiloché la viande de dinde, l'a nappée de sauce braisée et l'a servie sur du riz blanc, avec une poignée de croustillons d'oignon frit. Soixante-dix ans plus tard, ce plat a été élu premier du classement des dix plats emblématiques de Taïwan par l'Agence de l'agriculture et de l'alimentation, il a été servi lors de banquets d'État, mais dans les rues de Chiayi, il se vend toujours à trente yuans. Nulle autre ville à Taïwan n'est aussi indissociable d'un seul plat.
-
----
-
-## La dinde laissée par les Américains
-
-L'histoire de la dinde à Taïwan est plus ancienne que la plupart ne le pensent. Des archives d'élevage existent déjà sous la période coloniale japonaise, mais à l'époque, la dinde était un animal d'ornement, et personne n'imaginait la manger.[^1]
-
-Ce qui a tout changé, ce sont les troupes américaines après la fin de la Seconde Guerre mondiale.
-
-L'aéroport de Shuishang à Chiayi est devenu après-guerre l'une des bases des forces américaines stationnées à Taïwan (principalement des unités aériennes). Les Américains ont introduit la dinde, et les éleveurs des environs de Chiayi ont commencé à la reproduire massivement. Entre 1951 et 1965, durant la période de l'aide américaine, Taïwan a importé des dindes à plumes blanches des États-Unis, remplaçant les variétés à plumes noires de plus petite taille, ce qui a encore accru l'élevage.[^2]
-
-Dans l'inflation de l'après-guerre, le prix du poulet ordinaire était élevé et l'approvisionnement instable. La dinde, plus charnue et beaucoup moins chère, s'est imposée. Aux alentours de l'année 38 de la République de Chine (environ 1949), Lin Tiasnhou, un cuisinier pionnier du premier marché de Chiayi, a posé de la dinde effilochée sur du riz blanc, arrosé le tout de sauce issue de la cuisson du poulet entier, et ajouté une poignée de croustillons d'oignon frit.[^3]
-
-Un bol de riz, et voilà comment un plat de la table de Thanksgiving des Américains s'est retrouvé dans les échoppes de rue de Chiayi.
-
-> **📝 Note du conservateur**
-> La logique de naissance du riz au dinde est très taïwanaise : un ingrédient étranger (la dinde des troupes américaines), une technique locale (effilocher et napper de sauce, le même principe que le _lu rou fan_), et un moteur économique (la dinde coûtait moins cher que le poulet). C'est un plat métis, et le métissage est précisément ce que la culture culinaire taïwanaise sait faire de mieux.
+> L'origine du riz au poulet d'Inde (_hǔjī ròufàn_) de Chiayi est un héritage de la guerre froide. Après la Seconde Guerre mondiale, l'armée américaine stationnée à Chiayi a apporté une grande quantité de dindons. Un chef nommé Lin Tiānshòu (林添壽), dans le premier centre commercial, a commencé à effilocher du poulet, à le napper de sauce et à le servir sur du riz blanc. À une époque de pénurie de ressources, le dindon était plus gros et moins cher que le poulet ordinaire ; ce plat de poulet a donc évolué pour utiliser le dindon. Soixante-dix ans plus tard, ce plat a été élu numéro un des dix plats emblématiques de Taïwan par l'Agence de l'agriculture et a même été servi lors de banquets d'État, tout en continuant à se vendre 30 NT$ dans les rues de Chiayi. Il n'existe pas une autre ville à Taïwan où un plat est aussi indissociable de son identité urbaine.
 
 ---
 
-## Une carte d'identité urbaine à trente yuans
+## Le dindon laissé par l'armée américaine
 
-Taïwan compte de nombreuses villes associées à un plat. Tainan a sa soupe de bœuf, Changhua ses _rou yuan_ (boulettes de viande), Keelung son temple-night-market. Mais aucune autre ville n'est liée à un seul plat aussi indissociablement que Chiayi et son riz au dinde.
+L'histoire du dindon à Taïwan est plus ancienne qu'on ne le pense généralement. Des registres d'élevage existent déjà depuis l'époque coloniale japonaise, mais à l'époque, le dindon était considéré comme un animal de compagnie ornemental, et personne n'envisageait de le consommer. [^1]
 
-Si vous ouvrez un « Tainan Beef Soup » à Taipei, les habitants de Tainan contesteront peut-être l'authenticité, mais ne seront pas trop fâchés. Si vous ouvrez un « Chiayi Turkey Rice » à Taipei, les habitants de Chiayi viendront en personne goûter, puis rédigeront une dissertation de trois cents mots dans les avis Google pour vous expliquer ce qui ne va pas.
+Tout a changé avec l'arrivée de l'armée américaine après la Seconde Guerre mondiale.
 
-Un bol de riz coûte trente à quarante yuans, accompagné d'une soupe miso ou d'une soup d'abats, le tout ne dépassant pas cent yuans. Les prix ont été révisés plusieurs fois, mais le riz au dinde reste dans les rues de Chiayi le repas le moins cher qui soit.
+L'aéroport de Shuǐshàng à Chiayi est devenu l'un des bases de l'armée américaine (principalement l'armée de l'air) stationnée à Taïwan après la guerre. Les militaires ont apporté des dindons, et les éleveurs des environs de Chiayi ont commencé une production massive. Durant la période de l'aide américaine entre 1951 et 1965, Taïwan a importé des dindons à plumes blanches des États-Unis pour remplacer les races locales à plumes noires, plus petites, ce qui a permis d'étendre davantage l'échelle de l'élevage. [^2]
 
-Premier du classement des « dix plats emblématiques de Taïwan » de l'Agence de l'agriculture et de l'alimentation.[^4] De la roulotte de rue au banquet d'État, le riz au dinde a accompli l'ascension sociale la plus spectaculaire de la street food taïwanaise. Mais pour les habitants de Chiayi, ces classements importent bien moins que l'échoppe du coin de la rue.
+Vers l'an 38 de la République de Chine (environ 1949), Lin Tiānshòu, un restaurateur vétéran du premier centre commercial de Chiayi, a commencé à vendre du riz au poulet sur la rue Zhōngshān en disposant des morceaux de poulet (achetés pour les rituels religieux) effilochés sur du riz blanc et nappés de sauce ; à l'époque, il utilisait encore du poulet de chair. [^3]
+
+En raison de l'inflation d'après-guerre, le prix du poulet ordinaire était élevé et l'approvisionnement instable, tandis que le dindon offrait une taille imposante et une quantité de viande abondante. [^1][^3] Le prix du dindon étant très bas, les restaurateurs de snacks de Chiayi ont appliqué leurs techniques de préparation du poulet au dindon, remplaçant ainsi le poulet par le dindon. C'est ainsi que le riz au poulet est devenu le riz au poulet d'Inde (_hǔjī ròufàn_). [^9][^10]
+
+Un simple bol de riz est ainsi passé des tables de Thanksgiving de l'armée américaine aux étals de rue de Chiayi.
+
+> **📝 Note du commissaire d'exposition**
+> La logique de naissance du riz au poulet d'Inde est très taïwanaise : un ingrédient étranger (le dindon des Américains), une technique locale (effilocher et napper de sauce, selon la même logique que le _lùròu fàn_), et une motivation économique (le dindon est moins cher que le poulet). C'est un plat métissé, et le métissage est précisément ce que la culture culinaire taïwanaise maîtrise le mieux.
 
 ---
 
-## La guerre de Pénshui
+## Une carte d'identité urbaine à 30 NT$
 
-Si vous demandez à un habitant de Chiayi « quel est le meilleur riz au dinde ? », vous déclencherez un débat.
+De nombreuses villes de Taïwan sont liées à une nourriture spécifique. Tainan a sa soupe au bœuf, Changhua ses _ròuyuán_ (boulettes de viande), Keelung son marché de temple (_miàokǒu_). Mais aucune ville n'est aussi étroitement liée à un plat que Chiayi et son riz au poulet d'Inde.
 
-Si vous demandez « est-ce que le riz au dinde de Pénshui est bon ? », vous déclencherez une guerie.
+Si vous ouvrez un restaurant de « soupe au bœuf de Tainan » à Taipei, les habitants de Tainan diront peut-être si c'est authentique ou non, mais ils ne seront pas très en colère. Si vous ouvrez un « riz au poulet d'Inde de Chiayi » à Taipei, les gens de Chiayi viendront personnellement goûter, puis écriront une thèse de trois cents mots dans les commentaires Google pour vous expliquer ce qui ne va pas.
 
-Le riz au dinde de Pénshui est la marque la plus connue de Chiayi, son établissement original se trouvant à côté du rond-point et de la fontaine, avec plusieurs décennies d'histoire. C'est aussi la plus controversée. Une idée a circulé sur Internet : « Les vrais habitants de Chiayi ne mangent pas chez Pénshui, donc Pénshui n'est pas si bon. »[^5]
+Un bol de riz coûte entre trente et quarante NT$, accompagné d'une soupe miso ou d'une soupe d'abats, pour un repas complet ne dépassant pas cent NT$. Malgré plusieurs vagues d'inflation, le prix du riz au poulet d'Inde a suivi, mais dans les rues de Chiayi, il reste l'option la plus abordable.
+
+Élu numéro un des « dix plats emblématiques de Taïwan » par l'Agence de l'agriculture. [^4] Des stands de rue aux banquets d'État, le riz au poulet d'Inde a accompli l'ascension sociale la plus spectaculaire de la gastronomie taïwanaise. Mais pour les habitants de Chiayi, ces classements sont bien moins importants que celui du restaurant au coin de leur rue.
+
+---
+
+## La guerre des eaux
+
+Si vous demandez à un habitant de Chiayi « quel riz au poulet d'Inde est le meilleur », vous obtiendrez un débat.
+
+Si vous demandez « si le Pēnshuǐ Jīròu Fàn est bon », vous obtiendrez une guerre.
+
+Pēnshuǐ Jīròu Fàn est la marque de riz au poulet d'Inde la plus célèbre de Chiayi ; son établissement principal se situe près de la fontaine du rond-point et possède plusieurs décennies d'histoire. C'est aussi l'établissement le plus controversé. Une rumeur a circulé sur Internet : « Les vrais habitants de Chiayi ne mangent pas au Pēnshuǐ, donc ce n'est pas si bon. » [^5]
 
 Mais la plupart des habitants de Chiayi lèveraient les yeux au ciel en entendant cela.
 
-La réalité est plus complexe : le Pénshui original, situé près du rond-point, a une profondeur historique et un goût accessible au plus grand nombre. Les succursales disposent de salles spacieuses, de la climatisation, de tables propres et de parkings pouvant accueillir des autocars de touristes, ce qui en fait naturellement le premier choix des visiteurs de l'extérieur. Quand les habitants de Chiayi recommandent un endroit à des amis de passage, Pénshui est le choix sûr. Le seul inconvénient : c'est plus cher que les autres.
+La réalité est plus complexe : le restaurant principal du Pēnshuǐ bénéficie d'un contexte historique grâce à sa proximité avec le rond-point et propose un goût qui plaît au plus grand nombre. Ses succursales offrent des espaces spacieux, la climatisation, des tables propres et des parkings pour les bus de tourisme, ce qui en fait naturellement le premier choix des visiteurs étrangers. Recommander le Pēnshuǐ à des amis est une option sûre pour un habitant de Chiayi. Son seul défaut : il est plus cher que les autres.
 
-Les habitants de Chiayi ont chacun leur riz au dinde préféré, mais cela n'a rien à voir avec la question de savoir si Pénshui est bon ou non. Certains préfèrent la sauce de Liu Lizhang, d'autres les croustillons d'oignon d'A Lou Shi, d'autres encore le goût traditionnel du Minzhu Turkey Rice. Il y a même une réponse plus inattendue : Lin Congming, célèbre pour sa soupe de poisson en marmite. Ce restaurant ne vendait à l'origine que du _lu rou fan_ (riz au porc braisé). Il y a environ vingt ans, lors de l'épidémie de fièvre aphteuse à Taïwan, la vente de porc a été interdite. Le patron a décidé de remplacer le porc par de la dinde pour continuer à servir du riz, « sans s'attendre à ce que ce soit aussi apprécié par les jeunes et les vieux, et c'est toujours vendu aujourd'hui ».[^8] La dinde est abattue à chaud et cuite pendant au moins douze heures, la sauce est mijotée séparément pendant huit heures. Le patron appelle cette sauce « l'agent de séduction entre le riz et la dinde ». Lin Congming a même collaboré avec 7-Eleven pour lancer un bento de riz au dinde, faisant entrer ce plat des rues de Chiayi dans les supérettes de tout Taïwan. Chaque habitant de Chiayi a dans la tête un classement personnel, et aucun ne ressemble à un autre.
+Les habitants de Chiayi ont certes leurs propres adresses secrètes, mais cela n'a rien à voir avec la qualité du Pēnshuǐ. Certains préfèrent la sauce de Liú Lǐzhǎng, d'autres aiment l'oignon frit d'_Ā-lóu_, et d'autres insistent sur le goût traditionnel de _Mínmzhǔ Hǔjī Ròufàn_. Il y a aussi une réponse plus inattendue : Lin Cōngmíng, célèbre pour sa soupe de tête de poisson en pot de sable. À l'origine, ce restaurant ne vendait que du _lùròu fàn_, mais il y a environ vingt ans, lors de l'épidémie de fièvre aphteuse à Taïwan qui a entraîné la suspension de la vente de porc, le propriétaire a commencé à utiliser du dindon pour continuer à servir ses clients. « Contre toute attente, cela a été très apprécié des jeunes et des vieux, et se vend jusqu'à aujourd'hui. » [^8] La viande de dindon est abattue fraîche, cuite pendant au moins 12 heures, et la sauce est mijotée pendant 8 heures. Le propriétaire décrit cette sauce comme « l'agent de séduction entre le riz et le dindon ». Lin Cōngmíng a même collaboré avec 7-Eleven pour lancer des bento de riz au poulet, faisant passer ce plat des rues de Chiayi aux supérettes de toute l'île. Chaque habitant de Chiayi possède son propre classement, et chaque classement est unique.
 
-Après l'interdiction du tourisme individuel en provenance de Chine continentale, la plupart des succursales de Pénshui ont fermé. Les touristes ont diminué, mais l'établissement original du rond-point est toujours là.
+Après l'interdiction des voyages individuels pour les touristes de Chine continentale, la plupart des succursales du Pēnshuǐ ont fermé. Les touristes ont diminué, mais le restaurant principal du rond-point est toujours là.
 
 > **💡 Le saviez-vous ?**
-> La densité de restaurants de riz au dinde à Chiayi est extrêmement élevée : la seule ville-centre compte plus de quarante établissements. Chaque quartier en possède au moins un, et dans certaines ruelles, deux restaurants se font face, chacun avec sa clientèle fidèle.
+> La densité des restaurants de riz au poulet d'Inde à Chiayi est extrêmement élevée, avec plus de quarante établissements rien que dans le centre-ville. On en trouve presque dans chaque quartier ; dans certaines ruelles, deux établissements se font face, chacun ayant ses clients fidèles.
 
 ---
 
 ## Ce bol de riz à deux heures et demie du matin
 
-La page la plus singulière du riz au dinde de Chiayi s'écrit autour d'un restaurant appelé « Wei Xiao Turkey Rice » (le riz au dinde du sourire).
+Le chapitre le plus singulier de l'histoire du riz au poulet d'Inde de Chiayi s'écrit dans un restaurant nommé « Wēixiào Hǔjī Ròufàn » (Riz au poulet d'Inde Souriant).
 
-Wei Xiao ouvre ses portes à 2 h 30 du matin et est vendu avant 7 h.[^6]
+Les horaires d'ouverture du Wēixiào sont de 2h30 du matin, et il vend tout jusqu'à 7h00. [^6]
 
-Pourquoi vendre du riz au dinde à deux heures et demie du matin ? Parce que cette zone comptait autrefois un grand nombre de travailleurs de la voirie, dont les horaires se concentraient en pleine nuit et aux premières heures du matin. Wei Xiao a choisi d'ouvrir à l'aube pour que ces travailleurs puissent manger un bol chaud après leur journée de travail.
+Pourquoi vendre du riz au poulet d'Inde à deux heures et demie du matin ? Parce que ce quartier abritait autrefois de nombreux ouvriers du bâtiment dont les horaires de travail se concentraient tard dans la nuit et au petit matin. Pour permettre à ces travailleurs de manger un repas chaud après leur service, le Wēixiào a choisi d'ouvrir en pleine nuit.
 
-Plus tard, les travailleurs de la voirie ont diminué, mais la clientèle nocturne ne s'est pas tarie. Ce sont les figures du milieu qui ont pris le relais — après leur vie nocturne, ils avaient besoin d'un endroit où se poser et manger. Puis sont arrivés les étudiants universitaires, qui ont fait de Wei Xiao l'étape finale de leurs virées nocturnes. Deux pâtés de maisons avant le restaurant, la file d'attente était déjà longue : figures du milieu et étudiants universitaires mêlés dans la même queue. Certains rapportaient leur bol chez eux pour l'accompagner d'une diffusion en direct de la MLB de Chien-Ming Wang.
+Plus tard, bien que les ouvriers du bâtiment se soient fait plus rares, la clientèle nocturne n'a pas disparu. Elle a été remplacée par les « frères des rues » — ceux qui ont besoin d'un endroit où s'arrêter pour manger après leur vie nocturne. Puis vinrent les étudiants universitaires, faisant du Wēixiào leur destination finale de sortie nocturne. Avant l'ouverture, des files d'attente se formaient déjà deux rues plus loin, mêlant les travailleurs et les étudiants dans la même file. Certains achetaient pour emporter et manger devant une retransmission de la MLB de Wang Jian-min en pleine nuit.
 
-Plus tard, la santé du patron s'est dégradée et le restaurant a été relocalisé à Minxiong, avec des horaires modifiés de 6 h du matin à 14 h. La légende de l'aube s'est achevée. Mais avant cela, Chiayi s'est un temps vantée de pouvoir « manger du riz au dinde 24 heures sur 24 » — le jour avait ses restaurants, la nuit avait Wei Xiao.
+Plus tard, en raison de la santé déclinante du propriétaire, le restaurant a déménagé à Mínxióng, avec des horaires allant de 6h00 à 14h00. La légende de l'aube s'est achevée. Mais avant cela, Chiayi a connu une période où l'on pouvait affirmer qu'on pouvait « manger du riz au poulet d'Inde 24 heures sur 24 » — avec des restaurants classiques le jour et le Wēixiào la nuit.
 
-> **✦** Travailleurs de la voirie, figures du milieu, étudiants universitaires, amateurs de baseball nocturne. Un bol de riz au dinde à deux heures et demie du matin a nourri tous les insomniaques de Chiayi.
-
----
-
-## Pourquoi la dinde
-
-Ceux qui ont goûté le riz au dinde de Chiayi se posent souvent une question : la viande de dinde est pourtant plus fibreuse et plus sèche que le poulet fermier, alors pourquoi les habitants de Chiayi insistent-ils pour utiliser de la dinde ?
-
-La réponse se trouve dans la sauce et les croustillons d'oignon.
-
-Les fibres de la dinde sont effectivement plus grossières, et consommée seule, elle est moins tendre que le poulet fermier. Mais une fois effilochée et nappée de sauce issue de la cuisson du poulet entier, cette fibre grossière devient un atout : elle absorbe la sauce, chaque filament s'imprègne de la saveur salée de la sauce et de la douceur caramélisée de l'oignon frit. Le poulet fermier est trop tendu et ne retient pas la sauce. Associée à la texture collante du riz taïwanais, chaque bouchée réunit viande effilochée, sauce et riz en bouche, les trois textures explosant simultanément.[^7]
-
-C'est pourquoi les succursales de « Chiayi Chicken Rice » ouvertes à Taipei, qui utilisent du poulet fermier, sont toujours un peu en deçà. L'ingrédient change, et toute la structure s'effondre.
+> **✦** Ouvriers, travailleurs de nuit, étudiants, amateurs de baseball. Ce bol de riz à deux heures et demie du matin a nourri toutes les formes de personnes insomniaques de Chiayi.
 
 ---
 
-## Chiayi dans un bol de riz
+## Pourquoi le dindon ?
 
-L'histoire du riz au dinde de Chiayi condense soixante-dix ans d'histoire populaire de cette ville.
+Si le remplacement du poulet par le dindon repose sur l'abondance de viande et un coût réduit, [^9] la chair de dindon présente un inconvénient : sa période d'élevage est plus longue que celle du poulet ordinaire, ce qui rend la texture plus sèche et fibreuse. [^14] Qūu Hónglín, le propriétaire de _Xīng'ān Hǔjī Ròufàn_, explique : « Si on laisse la viande devenir trop sèche, le dindon sera encore plus ferme et dur que du blanc de poulet ordinaire. » [^12]
 
-Les Américains sont arrivés, les dindes sont arrivées. En des années de pénurie, le cuisinier Lin Tianshou a créé avec un ingrédient bon marché un plat capable de nourrir les ouvriers. Les travailleurs de la voirie faisaient la queue à deux heures et demie du matin. Les étudiants universitaires en virée nocturne faisaient la queue. Les touristes faisaient la queue chez Pénshui. Les habitants de Chiayi faisaient la queue chez leur restaurant du coin.
+Les restaurateurs de Chiayi résolvent ce problème par une technique de mijotage : le dindon entier est placé dans une grande marmite, l'eau doit recouvrir l'oiseau, et dès que l'eau bout, on éteint le feu pour laisser la viande cuire doucement dans le bouillon avant de la laisser refroidir puis de la découper. [^10][^11] La durée du mijotage varie selon les établissements : certains mijotent pendant plus de dix heures, [^10][^11] tandis que chez _Xīng'ān_, on fait bouillir environ trente minutes avant d'éteindre le feu et de laisser infuser deux ou trois heures. [^12] Le manuel du Bureau de la santé de la municipalité de Chiayi précise : « La méthode de cuisson par ébullition suivie d'un mijotage permet de conserver une texture tendre, juteuse, non sèche et non astringente. » [^7] Certains utilisent également une cuisson à la vapeur prolongée, mais cela reste rare. [^13]
 
-Le plat a été servi lors de banquets d'État, il a remporté la première place du classement des dix plats emblématiques, mais ce qui importe toujours aux habitants de Chiayi est la même chose : la sauce du jour est-elle à la hauteur, les croustillons d'oignon sont-ils bien frits, le riz est-il bien séparé grain par grain ?
-
-Trente yuans. Soixante-dix ans. Une ville.
+Le bouillon restant du mijotage est également utilisé : la sauce est généralement préparée avec le bouillon de cuisson du dindon, mélangé à de la sauce soja noire, de l'huile de poulet ou de l'huile de porc, [^7] et le gras flottant ainsi que l'eau de cuisson sont réutilisés pour créer la sauce ou servir de base au bouillon des soupes. [^10] La sauce est versée sur le dindon découpé, et la plupart du temps, on saupoudre un peu d'oignons frits dans l'huile de porc pour exalter les arômes. [^7]
 
 ---
 
-## Pour aller plus loin
+## Un morceau de Chiayi dans un bol de riz
 
-- [Taiwan Shoulucai](/fr/food/taiwan-specialty-home-cooking) — Les racines culturelles de la cuisine familiale taïwanaise
-- [La culture du _bantanzi_ à Taïwan](/fr/food/taiwan-banquet-culture) — Une autre tradition culinaire née du peuple
+L'histoire du riz au poulet d'Inde de Chiayi condense soixante-dix ans d'histoire populaire de cette ville.
+
+L'armée américaine est arrivée, le dindon est arrivé. En période de pénurie, le chef Lin Tiānshòu a commencé à servir du poulet effiloché nappé de sauce, et les restaurateurs suivants ont adopté le dindon bon marché pour créer un plat capable de nourrir les travailleurs. Les ouvriers font la queue à deux heures et demie du matin. Les étudiants font la queue lors de leurs sorties nocturnes. Les touristes font la queue au Pēnshuǐ. Les habitants de Chiayi font la queue devant le restaurant de leur propre rue.
+
+Le plat a passé les banquets d'État et a décroché la première place des dix plats emblématiques, mais ce qui importe aux habitants de Chiayi reste toujours la même chose : la sauce est-elle assez savoureuse aujourd'hui, l'oignon frit est-il bien croustillant, et le riz est-il bien grain par grain ?
+
+30 NT$. Soixante-dix ans. Une ville.
+
+---
+
+## Lectures complémentaires
+
+- [Cuisine artisanale de Taïwan](/fr/food/taiwan-specialty-home-cooking) — Le contexte culturel des plats faits maison à Taïwan
+- [Culture du banquet taïwanais (_bànzhuō_)](/fr/food/taiwan-banquet-culture) — Une autre tradition culinaire issue du peuple
 
 ---
 
 ## Références
 
-[^1]: [故事 StoryStudio : L'histoire du riz au dinde de Chiayi](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — La dinde comme animal d'ornement sous la période japonaise, l'évolution de l'élevage d'après-guerre
+[^1]: [StoryStudio : Pourquoi Chiayi a-t-elle du riz au poulet d'Inde ? L'évolution de la cuisine populaire vers les banquets d'État, à partir de l'histoire de l'élevage de dindons à Taïwan](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Le dindon comme animal de compagnie à l'époque coloniale japonaise, l'évolution de l'élevage après-guerre et le contexte de l'inflation initiale.
 
-[^2]: [The News Lens : Le délicieux riz au dinde de Chiayi est-il lié à la coutume américaine de manger de la dinde ?](https://www.thenewslens.com/article/125649) — Troupes américaines stationnées à Chiayi, expansion de l'élevage de dindes, les plumes blanches remplaçant les plumes noires
+[^2]: [Komap : Le délicieux riz au poulet d'Inde de Chiayi est-il lié à la tradition américaine de manger de la dinde ?](https://www.thenewslens.com/article/125649) — Stationnement de l'armée américaine à Chiayi, expansion de l'élevage de dindons et remplacement des races noires par les blanches.
 
-[^3]: [Site touristique de la ville de Chiayi : Origines du riz au dinde](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Le cuisinier Lin Tiasnhou, pionnier en l'année 38 de la République de Chine, premier marché
+[^3]: [Site touristique de la ville de Chiayi : Origine du riz au poulet d'Inde](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Création par le chef Lin Tiānshòu vers l'an 38 de la RDC au premier centre commercial ; utilisation initiale de poulet de chair avant l'évolution vers le dindon.
 
-[^4]: [Site touristique de la ville de Chiayi : Origines du riz au dinde](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Premier du classement des dix plats emblématiques de Taïwan par l'Agence de l'agriculture et de l'alimentation
+[^4]: [Site touristique de la ville de Chiayi : Origine du riz au poulet d'Inde](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Élu numéro un des dix plats emblématiques de Taïwan par l'Agence de l'agriculture.
 
-[^5]: [Wikipedia : Riz au dinde de Chiayi](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Culture et établissements du riz au dinde de Chiayi
+[^5]: [Wikipédia : Riz au poulet d'Inde de Chiayi](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Culture et aperçu des établissements de riz au poulet d'Inde à Chiayi.
 
-[^6]: [blog.pepe.tw : Wei Xiao Turkey Rice](https://blog.pepe.tw/6952) — Ouverture à 2 h 30, origine liée aux travailleurs de la voirie, prix
+[^6]: [blog.pepe.tw : Wēixiào Hǔjī Ròufàn](https://blog.pepe.tw/6952) — Ouverture à 2h30 du matin, origine liée aux ouvriers du bâtiment et prix.
 
-[^7]: [Kirin Beverage Magazine : Un plat métis né de l'après-guerre](https://www.kirin.com.tw/blog/article/1601) — Caractéristiques culinaires et analyse de la texture du riz au dinde
+[^7]: [Site touristique de la ville de Chiayi : Encyclopédie du riz au poulet d'Inde](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature) — Extrait du livre du Bureau de la santé de Chiayi détaillant la technique de mijotage pour la tendreté, l'utilisation du bouillon pour la sauce et la préparation des oignons frits.
 
-[^8]: [Lin Congming : Présentation du riz au dinde](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Passage à la dinde lors de la fièvre aphteuse, cuisson de douze heures avec abattage à chaud, sauce mijotée huit heures, citation de l'« agent de séduction »
+[^8]: [Lin Cōngmíng Shāguō Yútóu : Présentation du riz au poulet d'Inde](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Passage à la vente de dindon suite à la fièvre aphteuse, cuisson de 12h, sauce mijotée 8h et citation sur l'« agent de séduction ».
+
+[^9]: [foodNEXT : La naissance du goût de Chiayi : de la trajectoire culturelle du riz au poulet d'Inde aux nouilles froides au vinaigre blanc](https://www.foodnext.net/life/education/paper/6851124748) — Rappelle l'origine du plat selon le livre officiel et explique pourquoi les restaurateurs sont passés au dindon (taille, quantité de viande, coût).
+
+[^10]: [Nóngchuánméi : Le repère du goût de Chiayi, l'irrésistible riz au poulet d'Inde](https://www.agriharvest.tw/archives/86284/) — Reportage de Li Jiāfāng dans le numéro d'août 2022 de _Xiāngjiān Xiǎolù_, documentant la technique de mijotage de 12 à 15 heures et la réutilisation des graisses et bouillons.
+
+[^11]: [Youth Daily : Un bol de riz au poulet d'Inde](https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=623041) — Essai culinaire sur Chiayi publié en décembre 2025, décrivant le mijotage prolongé et l'utilisation du bouillon d'os pour la sauce.
+
+[^12]: [E-News : La nouvelle étoile du riz au poulet d'Inde, viande tendre et parfum d'oignon](https://news.ustv.com.tw/newsdetail/20230602A001025) — Reportage sur _Xīng'ān Hǔjī Ròufàn_, expliquant la méthode de cuisson et l'aspect de la viande si elle est trop sèche.
+
+[^13]: [微笑台灣 (Smiling Taiwan) : Sélection de 10 restaurants de riz au poulet d'Inde à Chiayi !](https://smiletaiwan.cw.com.tw/article/7887) — Colonne de _天下雜誌 (CommonWealth Magazine)_, mentionnant que la cuisson à la vapeur prolongée de l'_Ā-róng Hǔjī Ròufàn_ est une méthode rare.
+
+[^14]: [Health Magazine : La viande de dindon, dite « la meilleure viande blanche », comment la manger après rôtissage ?](https://www.commonhealth.com.tw/article/83274) — Présentation nutritionnelle et modes de consommation, mentionnant la période d'élevage plus longue qui rend la texture plus sèche.

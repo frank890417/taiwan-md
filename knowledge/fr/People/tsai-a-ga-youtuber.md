@@ -1,16 +1,16 @@
 ---
-title: "Tsai A-ga : du pionnier des créateurs web à l'engagement social, l'homme qui a transformé 18 ans de popularité en destin"
-description: "En 2022, Tsai A-ga, le premier créateur web taïwanais à atteindre le million d'abonnés, a vendu son appartement pour fonder l'association « Hao Li Jia » de protection sociale, transformant 18 ans d'influence accumulée en vocation sociétale. Du film de 2008 brûlant le drapeau olympique de Pékin au record de 2022 où son fils Tsai Tao-kuei est devenu le « plus jeune créateur à un million d'abonnés », Tsai A-ga a, au milieu de la célébrité, des controverses et des trahisons, toujours préservé cette âme de travailleur social désireux d'apporter de l'espoir aux enfants défavorisés."
+title: "Aga Tsai : de pionnier des influenceurs à l'engagement social, l'homme qui a transformé son destin grâce à 18 ans de visibilité"
+description: "Premier créateur taïwanais à dépasser le million d'abonnés, titulaire d'un master en travail social, il est devenu célèbre par accident en 2008 avec une vidéo sur le drapeau national. Il a traversé 18 années marquées par des controverses, des agressions de rue et la trahison d'employés de longue date. En 2022, il a accompagné son fils aîné de 4 ans, Tsai Tao-gui, pour établir un record de plus jeune influenceur millionnaire. La même année, il a vendu sa maison où il vivait depuis 6 ans pour fonder l'association de bienfaisance « Hao Li Jia », investissant chaque année des millions en bourses d'études pour aider les enfants talentueux issus de milieux modestes comme lui — passant du sommet de la notoriété numérique à sa vocation de travailleur social."
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-kuei',
+    'Aga Tsai',
+    'Tsai Tao-gui',
     'YouTuber',
-    'travailleur social',
-    'protection sociale',
-    'culture taïwanaise',
+    'Travailleur social',
+    'Bien-être social',
+    'Culture taïwanaise',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-04T22:01:05.003612+00:00'
+translatedAt: '2026-11-29T05:04:22.876115+00:00'
 ---
 
 > **En bref (30 secondes) :**

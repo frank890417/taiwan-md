@@ -14,7 +14,7 @@
 
 ## 當前狀態：
 - 域名：taiwan.md
-- 部署：GitHub Pages
+- 部署：Cloudflare Workers 靜態資產（2026-11-29 起）
 - Sitemap：將自動生成於 https://taiwan.md/sitemap.xml
 
 ## 需要做的事：

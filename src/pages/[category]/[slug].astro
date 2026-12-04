@@ -29,6 +29,8 @@ import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import ArticleTemplate from '../../templates/article.template.astro';
+import { CATEGORY_FOLDERS } from '../../config/categories.mjs';
+import { recordDep, recordJsonKey } from '../../utils/build-deps';
 import {
   buildGitInfoCache,
   emptyGitInfo,
@@ -43,25 +45,11 @@ function getGitInfo(filePath: string) {
 }
 
 // ── getStaticPaths ───────────────────────────────────────────────────────────
-// Astro 限制：getStaticPaths 在獨立 context 跑，不能 access module-level consts。
-// 所以 CATEGORY_MAPPING 必須 inline 進 getStaticPaths body。
+// Astro 限制：getStaticPaths 在獨立 context 跑，拿不到本檔 frontmatter 宣告的變數，
+// 但拿得到 import 進來的東西，所以分類表從 src/config/categories.mjs import。
 export async function getStaticPaths() {
-  const CATEGORY_MAPPING: Record<string, string> = {
-    about: 'About',
-    history: 'History',
-    geography: 'Geography',
-    culture: 'Culture',
-    food: 'Food',
-    art: 'Art',
-    music: 'Music',
-    technology: 'Technology',
-    nature: 'Nature',
-    people: 'People',
-    society: 'Society',
-    economy: 'Economy',
-    lifestyle: 'Lifestyle',
-    politics: 'Politics',
-  };
+  // 分類 slug ↔ knowledge/ 資料夾：唯一真相在 src/config/categories.mjs（14 類含 about）
+  const CATEGORY_MAPPING: Record<string, string> = CATEGORY_FOLDERS;
 
   const safeMatter = (fileContent: string) => {
     try {
@@ -189,6 +177,14 @@ const aliasTo: string | undefined = props.aliasTo;
 // SEO.astro 的 canonical 對 CJK slug 也是 encodeURI + trailing slash，這裡跟它
 // 對齊；兩邊算出不同形式的話，Google 眼中就是兩個 URL。
 const aliasTarget = aliasTo ? encodeURI(aliasTo) : '';
+// 頁面輸入帳：別名頁只依賴別名登記檔裡自己那一筆，以及它指向的中文文章檔還在不在。
+if (aliasTo) {
+  recordJsonKey('config/article-aliases.json', `${category}/${slug}`);
+  const [, tCat, tSlug] = decodeURIComponent(aliasTo).split('/');
+  recordDep(
+    `knowledge/${tCat.charAt(0).toUpperCase()}${tCat.slice(1)}/${tSlug}.md`,
+  );
+}
 ---
 
 {

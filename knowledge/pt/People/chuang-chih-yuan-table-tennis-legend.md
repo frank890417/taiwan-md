@@ -1,13 +1,13 @@
 ---
-title: 'Chuang Chih-yuan: seis Jogos Olímpicos, campeão mundial de 2013, a medalha olímpica que escapou por um passo'
-description: 'Nascido em 2 de abril de 1981, Chuang Chih-yuan é o atleta com a carreira mais longa na história do tênis de mesa de Taiwan. De Sydney 2000 a Paris 2024, ele representou Taiwan em seis Jogos Olímpicos consecutivos; em 2013, conquistou o título mundial de duplas masculinas no Campeonato Mundial de Tênis de Mesa ao lado de Chen Chien-an. A medalha olímpica é o único arrependimento de sua carreira, tendo ficado mais perto na disputa do bronze em Londres 2012. Após se aposentar, tornou-se professor adjunto de Educação Física na Universidade Nacional Sun Yat-sen.'
+title: 'Chuang Chih-yuan: Seis Olimpíadas, Campeão Mundial em 2013 e a medalha olímpica que ficou por um detalhe'
+description: 'O atleta com a carreira mais longa na história do tênis de mesa de Taiwan. Vindo de uma escola comum e treinando arduamente após as aulas, aos 18 anos partiu sozinho para a liga profissional alemã, onde jogou por mais de uma década, desenvolvendo um sistema técnico que funde o estilo europeu com o ataque rápido asiático. Competindo em seis Olimpíadas consecutivas, de Sydney 2000 a Paris 2024, ele conquistou o título mundial de duplas masculinas em 2013 ao lado de Chen Chien-an, mas nunca conseguiu uma medalha olímpica — sua maior frustração, que ele menciona repetidamente, foi ter parado na disputa pelo bronze em Londres 2012. Após a aposentadoria, ele investiu todas as suas economias no treinamento da próxima geração e tornou-se professor adjunto de educação física na Universidade de Sun Yat-sen, sendo chamado de "Padrinho do Tênis de Mesa".'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Esportes',
     'Tênis de mesa',
-    'Jogos Olímpicos',
+    'Olimpíadas',
     'Campeão mundial',
     'Tênis de mesa profissional',
   ]
@@ -17,11 +17,13 @@ featured: false
 lastVerified: 2026-05-07
 lastHumanReview: false
 readingTime: 7
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: '0ea5d5d42'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-07-25T17:25:36+08:00'
+translatedAt: '2026-11-29T04:55:34.569529+00:00'
 ---
 
 # Chuang Chih-yuan: seis Jogos Olímpicos, campeão mundial de 2013, a medalha olímpica que escapou por um passo

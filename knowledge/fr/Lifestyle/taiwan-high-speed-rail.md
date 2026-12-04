@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-18T00:53:04+08:00'
+translatedAt: '2026-11-28T20:54:06.655239+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En janvier 2007, le TGV de Taïwan débute son service commercial entre Banqiao et Zuoying ; en mars de la même année, la ligne complète Taipei-Kaohsiung entre en exploitation, transformant les 345 km du corridor occidental en un aller-retour quotidien. Son autre visage est celui du BOT, des prévisions de trafic erronées et de la pression financière : le TGV a raccourci le temps entre les villes, mais n'a pas automatiquement effacé la distance entre les gares et les centres-villes ; la capacité des quartiers-gares à faire naître une nouvelle vie urbaine dépend encore des correspondances, du foncier et de la liaison avec les centres-villes.[^1] [^2] [^3]

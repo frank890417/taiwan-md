@@ -18,11 +18,13 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:c950b0e6980af7aa'
-sourceBodyHash: 'sha256:76aaf6bdf8e233fe'
-translatedAt: '2026-09-11T12:47:23+08:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:5616eb944eda27e1'
+sourceBodyHash: 'sha256:9f12a58ad47b2325'
+translatedAt: '2026-12-02T11:52:01.506731+00:00'
 ---
 
 # Taiwans Thermalquellen und Geothermie
@@ -121,28 +123,34 @@ Ab den 1990er Jahren, mit Taiwans wirtschaftlichem Aufschwung, trat die Thermalq
 
 Dieses Modell ermöglicht ganzjährigen Betrieb, unbeeinflusst vom subtropischen Klima.
 
-## Geothermie heute und morgen
+## Gegenwart und Zukunft der Geothermie
 
-**Taiwans geothermisches Potenzial entspricht 30 Atomkraftwerken.**
+**Taiwans geothermisches Potenzial entspricht der Kapazität von 30 Kernkraftwerken.**
 
-Laut Wirtschaftsministerium beträgt Taiwans geothermisches Reservoir ca. 30 GW, doch derzeit wird weniger als 1 % erschlossen. Neben Qingshui evaluieren mehrere Regionen die Erschließung:
+Laut Untersuchungen des Wirtschaftsministeriums beträgt das geothermische Reservoir Taiwans etwa 30 GW, doch bisher wurden weniger als 1 % davon erschlossen. Neben dem Thermalwerk Qingshui werden derzeit in mehreren Regionen Entwicklungsmöglichkeiten geprüft:
 
-### Laufende Geothermieprojekte
+### In Entwicklung befindliche Geothermieprojekte
 
-- **Renze, Yilan**: CPC hat Bohrungen 3 und 4 abgeschlossen, bewertet Erzeugungspotenzial
-- **Ruisui, Hualien**: Geothermische Ressourcenuntersuchung im Fuyuan-Gebiet
-- **Jinlun, Taitung**: Kombinierte Erschließung mit Thermalquellentourismus
+- **Yilan Rize**: CPC Corporation hat die Bohrungen der Brunnen Nr. 3 und 4 abgeschlossen und prüft das Potenzial zur Stromerzeugung.
+- **Hualien Ruisui**: Untersuchungen der geothermischen Ressourcen im Gebiet Fuyuan.
+- **Taitung Jinlun**: Kombinierte Entwicklung mit Thermaltourismus.
+
+```tw-map
+Von den 36 geothermischen Explorationsbohrungen befinden sich 20 in Yilan, die restlichen sind in Taitung, Datunshan, Lushan (Nantou) und Ruisui (Hualien) verteilt.
+Geothermische Bohrungen in ganz Taiwan | geothermalWells | 121.3,23.85,6.8
+Quelle: Geothermie-Bohrschicht von Mini Taiwan Pulse (Migu), zusammengestellt aus geologischen Berichten der vergangenen Jahre (abgerufen am 02.12.2026, insgesamt 36 Bohrungen)
+```
 
 ### Technische Herausforderungen und Durchbrüche
 
-**Größtes Hindernis bleiben die Bohrkosten.** Jede Geothermiebohrung (1.500–3.000 m Tiefe) kostet ca. 60 Mio. TWD und birgt das Risiko „trockener Bohrungen“ – unzureichendes Heißwasser.
+**Das größte Hindernis sind weiterhin die Bohrkosten.** Jeder geothermische Brunnen hat eine Tiefe von 1.500 bis 3.000 Metern und kostet etwa NT$6 Millionen. Zudem besteht das Risiko eines „trockenen Brunnens“ – es ist möglich, dass nach der Bohrung nicht genügend heißes Wasser vorhanden ist.
 
-**Politische Unterstützung wird verstärkt:** Das Wirtschaftsministerium bietet gestaffelte Einspeisetarife (erste 10 Jahre 6,17 TWD/kWh), Bohrsubventionen, vereinfachte Umweltverträglichkeitsprüfungen für Kraftwerke unter 10 MW. 2026 soll die Geothermie-Entwicklungsregelung finalisiert werden, für mehr Rechtssicherheit.
+**Die politische Unterstützung wird verstärkt:** Das Wirtschaftsministerium bietet gestaffelte Stromtarife (in den ersten 10 Jahren 6,17 NT$ pro kWh), Bohrförderungen und vereinfachte Umweltverträglichkeitsprüfungsverfahren für Geothermiekraftwerke unter 10 MW an. Im Jahr 2026 soll die Zusammenstellung der geothermischen Entwicklungsrichtlinien abgeschlossen sein, um die rechtlichen Rahmenbedingungen klarer zu gestalten.
 
-**Enhanced Geothermal Systems (EGS)** sind der künftige Durchbruch: Künstliche Wassereinbringung in trockene Heißgesteinsschichten schafft künstliche Geothermiesysteme. Diese Technologie könnte den Anwendungsbereich der Geothermie massiv erweitern.
+Die **Enhanced Geothermal Systems (EGS)-Technologie** ist der entscheidende Schlüssel für zukünftige Durchbrüche: Dabei wird Wasser künstlich in heißes, trockenes Gestein injiziert, um ein künstliches geothermisches System zu schaffen. Diese Technologie kann den Anwendungsbereich der geothermischen Stromerzeugung erheblich erweitern.
 
 > **💡 Wussten Sie schon?**
-> Geothermie ist die einzige erneuerbare Energie, die 24 Stunden stabil Strom liefert – wetterunabhängig. Ein Geothermiekraftwerk läuft 30–50 Jahre, weit länger als Solarmodule (20–25 Jahre).
+> Geothermie ist die einzige erneuerbare Energiequelle, die 24 Stunden am Tag stabil Strom liefern kann, ohne von Wetterbedingungen abhängig zu sein. Die Lebensdauer eines Geothermiekraftwerks kann 30 bis 50 Jahre betragen und liegt damit weit über den 20 bis 25 Jahren von Solarmodulen.
 
 ## Nachhaltiges Thermalquellenmanagement
 

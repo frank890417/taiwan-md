@@ -1,6 +1,6 @@
 ---
-title: 'Rainie Yang: del grupo virtual del clima Rainie a la casilla de productora de su "Ambiguo 2025" autoproducido'
-description: 'El 9 de septiembre de 2025, Rainie Yang lanzó su "Ambiguo 2025" autoproducido en el vigésimo aniversario del original. La cantante que debutó en 2000 con el grupo virtual 4 in Love de BMG, saltó a la fama en el mundo sinófono con "Ambiguo" en 2005 y en 2012 cantó "Llévame" colgada boca abajo a tres metros en el Hong Kong Coliseum reventándose los capilares faciales, pasó veinticinco años negociando en cada escenario "quién la define" —hasta que su nombre apareció en la casilla de productora.'
+title: 'Rainie Yang: De la integrante del grupo de pop Rainie a productora de su propio «Ambiguity 2025»'
+description: 'Desde su etapa como «Rainie» en el grupo virtual BMG 4 in Love hasta convertirse en la productora de su propio álbum, esta cantante nacida en Taipéi en 1984 debutó a los 16 años. En 2005, alcanzó la fama en el mundo de habla china con la serie «The Devil Beside You» y la canción «Ambiguity», logrando ventas de álbumes superiores al millón en Asia. En 2010, ganó el premio a Mejor Actriz en la 45.ª edición de los Golden Bell Awards por «Hi Sweetheart». En 2012, realizó una icónica presentación colgando a tres metros de altura en el Coliseo de Hung Hom cantando «Take Me Away». En 2019, con su álbum «Delete·Pick Up», participó plenamente como productora por primera vez. El 9 de septiembre de 2025, coincidiendo con el 20.º aniversario de «Ambiguity», lanzó su propia versión «Ambiguity 2025 Version», utilizando veinticinco años para recuperar su identidad paso a paso de las manos de quienes intentaron definirla.'
 date: 2026-04-18
 category: 'People'
 tags:
@@ -9,18 +9,17 @@ tags:
     'Rainie Yang',
     'Rainie Yang',
     '4 in Love',
-    'Ambiguo',
-    'El diablo a mi lado',
-    'Dulce corazón estilo Shanghai',
-    'La flor del té',
-    'Premios Golden Bell',
-    'Ronghao Li',
-    'Pop mandarín',
-    'Drama idol',
-    'Cantante femenina',
+    'Ambiguity',
+    'The Devil Beside You',
+    'Hi Sweetheart',
+    'Tu Mi',
+    'Golden Bell Awards',
+    'Li Ronghao',
+    'Música pop en chino',
+    'Dramas de ídolos',
+    'Cantante',
     'Sisters Who Make Waves',
-    'Por amor',
-    'Rainie',
+    'Wei Ai Qi Cheng',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -30,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/楊丞琳.md'
 readingTime: 22
 translatedFrom: 'People/楊丞琳.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
 sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: '2026-10-11T05:16:35+08:00'
+translatedAt: '2026-12-02T13:25:06.961141+00:00'
 ---
 
 > **Resumen en 30 segundos:** Rainie Yang nació en 1984 en Taipéi; el fracaso comercial de su padre dejó una deuda de 9 millones. Su madre trabajó en tres empleos. A los 16 años, en 2000, entró en el grupo virtual 4 in Love de BMG, que se disolvió dos años después. En 2005, _El diablo a mi lado_ + [〈Ambiguo〉](https://www.youtube.com/watch?v=mebzXfWi87E) la catapultaron a la fama en el mundo sinófono; el álbum _Ambiguo_ vendió más de un millón de copias en Asia y obtuvo disco de platino IFPI. En 2010, _Dulce corazón estilo Shanghai_ le valió el premio a Mejor Actriz Principal en los 45.os Premios Golden Bell (su único Golden Bell principal hasta hoy). En 2010, el CD2 de la edición especial de _Rainie & Love…? Lluvia de amor_ era un single japonés limitado: fue la primera vez que llevó una canción taiwanesa al contexto japonés. En 2012, la primera parada de su gira mundial _Por amor, Rainie_ fue el Hong Kong Coliseum, tres noches seguidas; se atrevió a cantar [〈Llévame〉](https://www.youtube.com/watch?v=KOLDiXnQC7Q) colgada boca abajo a 3 metros, y las secuelas de capilares faciales reventados la persiguieron nueve años antes de contarlo. En 2016, interpretó a Zheng Ruwei en la serie innovadora de PTS _La flor del té_ con doble línea A/B, nominada a los 52.os Golden Bell como Mejor Actriz Principal (se quedó sin premio). En 2019, propuesta en Okinawa, registro matrimonial en Hefei; ese mismo noviembre, _Eliminar·Recoger Después_ fue la primera vez que participó íntegramente como productora en su propio álbum. En 2021, fue a Changsha a grabar la segunda temporada de _Sisters Who Make Waves_, quedó tercera en la formación final X-SISTER con 1,9 millones de votos. El 9 de septiembre de 2025, vigésimo aniversario exacto del _Ambiguo_ original, lanzó autoproducido _Ambiguo 2025 Version_. Esta es una historia de 25 años, cuyo núcleo es que **cada escenario, cada álbum, cada actuación transfronteriza, son el lugar donde ella negocia con "quién la define"**.

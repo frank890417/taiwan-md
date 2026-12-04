@@ -1,28 +1,28 @@
 ---
-title: 'Steve Chang: egresado de la Facultad de Matemáticas de la Universidad Fu Jen, quien vendió software antivirus al mundo entero'
-description: 'Nacido en 1954, Steve Chang se graduó en la Facultad de Matemáticas de la Universidad Fu Jen y posteriormente obtuvo una maestría en informática en la Universidad Lehigh de Estados Unidos. En 1988, a los 34 años, fundó Trend Micro junto con Eva Chen en Los Ángeles, Estados Unidos. El 18 de agosto de 1998, Trend Micro cotizó en la Bolsa de Valores de Tokio (4704) y ese mismo año en la Bolsa de Nasdaq, convirtiéndose en la primera empresa de software taiwanesa en cotizar en Japón. En 2007 fundó Flow International y en 2019 estableció la Fundación Ming-Yi, transitando de la ciberseguridad al emprendimiento social.'
+title: 'Steve Chang: graduado del Departamento de Matemáticas de la Universidad Fu Jen, vendió software antivirus a todo el mundo'
+description: 'Empresario taiwanés graduado del Departamento de Matemáticas de la Universidad Fu Jen, que obtuvo una maestría en Ciencias de la Computación en la Universidad de Lehigh en EE. UU.; en 1988, a los 34 años, fundó Trend Micro en Los Ángeles junto con Eva Chen; en 1991 lanzó el software antivirus PC-cillin, abriendo el mercado de consumo; el 18 de agosto de 1998 cotizó en la Bolsa de Tokio y ese mismo año en Nasdaq, convirtiéndose en la primera empresa de software taiwanesa en cotizar en Japón; en 2008 lanzó Smart Protection Network, completando la transformación del escaneo local a la protección en la nube; en 2007 fundó Ruoshui International y en 2019 estableció la Fundación Ming Yi; después de vender software antivirus a todo el mundo, se orientó a resolver problemas sociales mediante enfoques empresariales.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '科技與企業'
 tags:
   [
-    '科技與企業',
+    'Tecnología y empresa',
     'Trend Micro',
-    'Ciberseguridad',
+    'Industria de ciberseguridad',
     'Industria del software',
     'Internacionalización',
-    'Emprendimiento social',
+    'Empresa social',
   ]
-readingTime: 7
+subcategory: '科技與企業'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-05-26T21:07:27Z'
+translatedAt: '2026-12-02T14:46:32.718050+00:00'
 ---
 
 # Steve Chang: egresado de la Facultad de Matemáticas de la Universidad Fu Jen, quien vendió software antivirus al mundo entero

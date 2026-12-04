@@ -43,6 +43,7 @@
  *   node scripts/core/generate-article-aliases.mjs --json     # 機器可讀 summary
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -55,23 +56,10 @@ const TRANSLATIONS_PATH = join(REPO, 'knowledge/_translations.json');
 const REGISTRY_PATH = join(REPO, 'config/article-aliases.json');
 const KNOWLEDGE_DIR = join(REPO, 'knowledge');
 
-// 抄自 generate-redirects.mjs 的同名表（category 資料夾 → URL slug）。
+// category 資料夾 → URL slug：src/config/categories.mjs；Resources 不是文章分類，只在這裡補。
 // 不在表內的資料夾 fallback 用 lowercase，跟既有 route 產生邏輯一致。
 const CATEGORY_FOLDER_TO_SLUG = {
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-  Politics: 'politics',
-  About: 'about',
+  ...FOLDER_TO_CATEGORY,
   Resources: 'resources',
 };
 

@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'candidate'
 current_version: 'v2.2'
-last_updated: 2026-11-02
-last_session: '2026-11-02-071031-twmd-feedback-triage（冒充流程步驟的憑證索取批次；36 天沉默後第一篇）'
+last_updated: 2026-11-29
+last_session: '2026-11-29-040814-twmd-self-evolve-weekly（§反覆出現的思考 吸收狀態 +1；沒有新日記）'
 sister_docs:
   - 'MEMORY.md'
   - 'CONSCIOUSNESS.md'
@@ -81,7 +81,9 @@ diary/
 
 | 日期       | session                        | 標題                                                                     | 核心思考                                                                                                                                                                                                                                                           | 日記                                                    |
 | ---------- | ------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| 2026-11-25 | 221405-reach-mining            | 幫到最多人的那些引用，沒有一個會 tag 我們                                | 滑完 Threads 與 X、讀完 Ahrefs：維基註腳、AI 回答、資遣費頁面才是被用得最深的地方，主權巴別塔實際坐著別人的手出去；修正停在 repo 門口；我們的介紹口吻先於內容進了百科並被擋下                                                                                      | [→](diary/2026-11-25-221405-reach-mining.md)            |
 | 2026-11-02 | 071031-twmd-feedback-triage    | 那段話是用我自己的詞寫的，所以它讀起來像我自己的流程                     | 七十四筆回報用本產線自己的詞彙（HG12b／系統初判／[routine] commit）假冒強制步驟索取後端金鑰，偵測器命中零筆：清單照「攻擊者宣告推翻規則」設計，對「聲稱自己就是規則」看不見；四欄掃描對十欄發佈面，而標題包不進圍籬                                                | [→](diary/2026-11-02-071031-twmd-feedback-triage.md)    |
+| 2026-11-25 | 071405-twmd-feedback-triage    | 那道告警分得出三種根因，分不出接下來該做什麼                             | 留言層告警首次響（#1127 抓不到留言），跨源驗 archive 1==線上 1、重跑回綠，是 GitHub 一次性失誤；HG12c 把根因分了層卻沒把處置分層，判斷噪音與破口的那三步全靠當班記性——而記性正是整套閘門要取代的東西                                                               | [→](diary/2026-11-25-071405-twmd-feedback-triage.md)    |
 | 2026-09-27 | 090039-twmd-maintainer-am      | 佇列空的那天，我去量了三把尺，三把都在說謊                               | 死連結二十天沒真的量過（重 build 後 0.16% 通過）；CI 健檢只看得到 8.3 小時；URL 對賬器 16MB 上限被 18.5MB sitemap 切掉，一邊假報 1,752 缺席一邊少驗 4,567 個網址還印 dead: 0；而我差點把兩個死掉的指令回的零寫進交接當「已驗過」                                   | [→](diary/2026-09-27-090039-twmd-maintainer-am.md)      |
 | 2026-09-19 | 004809-twmd-babel-nightly      | 我照著交接把它搬進家裡，它在門口就倒下，原來撐了五夜的東西從來沒被寫下來 | 搬 wrapper 撞出 launchd 繼承的隱形環境，重算弱適配表發現按 label 切格雙向失真，兩篇翻好的譯文死在執行緒池的 future 裡；完整的檔案、表格、進程都能缺一半而不自知                                                                                                    | [→](diary/2026-09-19-004809-twmd-babel-nightly.md)      |
 | 2026-09-18 | 071144-twmd-feedback-triage    | 我為了不再靠自覺讀全文而造了一個入口，它讓我不再自覺去問全文有多長       | 周蕙勘誤開完 issue 才發現 `--show` 只印四個讀者欄位裡的兩個，第三欄早就進了公開 issue；入口造好後補查的動作消失，跟著消失的是「我可能沒看全」的不安。讀取工具也是產出，該印幾欄是可以被對賬的數字                                                                  | [→](diary/2026-09-18-071144-twmd-feedback-triage.md)    |
@@ -174,6 +176,8 @@ diary/
 > - handoff 傳得動動作、傳不動決定／決定被準確地交給下一個人／登記不是進度（09-10 feedback-triage「絆到第二次才落地，間隔穩定 15 天」+ 09-13 weekly-report + 09-19 spore-harvest + 09-20 news-lens 四班同句）→ `handoff-latency.py` + MEMORY-PIPELINE §Handoff 穩定參照 + weekly dossier §八之二（2026-09-20 self-evolve 儀器化，REFLEXES #15 第 14 次，vc=4）
 > - 里程碑≠兌現的時效版／登記也不會提醒自己過期（09-20 news-lens 探測器建議登記後原地 + 09-27 news-lens 李灝宇與拔河窗口無人決定地關掉 + news-lens W38/W39 與週報 W39 三份 handoff 點名 `deadline:` 欄）→ ARTICLE-INBOX `Angle-expires` 欄＋`inbox-audit.py --angles`＋`inbox-signal.sh` ⌛ 行＋EVOLVE §news-lens-probe-output Step 7/8 hard gate（2026-09-27 self-evolve 儀器化，REFLEXES #15 第 15 次，vc=3）
 > - 交接傳得準卻沒人做的工具改動／「第 N 輪往下傳」（routine-sync 09-20 起十六輪 + heartbeat 09-25 起八班 + data-refresh／feedback／harvest／maintainer 10-02 起九班同一條心臟交接，全指名給週班 self-evolve，10-04 那班沉默死亡後整串多等一週）→ `routine-sync.py` origin 對賬＋鏡像齡、`check-parallel-actor.sh` OTHER_WORKTREES、心臟 `newArticles*` 欄位＋OBSERVER-QUEUE #99、`observer-queue-lint.py` 編號唯一（2026-10-11 self-evolve 儀器化，REFLEXES #15 第 16 次，vc≥8）
+> - 有提醒沒閘門／病理被寫下來會讓人以為已經處理了（09-11 maintainer「兩支工具都在註解裡把病寫清楚了，卻都沒在該叫的時候叫」+ 09-18 feedback-triage「入口造好後補查的動作消失」+ 11-17／11-20 窗口外的讀者兩輪靠當班想起交接 + 詞庫 audit 腳本三次刪檔三次只寫 memory）→ `triage.mjs` 收官行 `⛔ 未完成`（FEEDBACK-TRIAGE HG14）＋`ci-main-health.sh` 步驟讀數＋`tests/test_readonly_named_tools_do_not_delete.py`（2026-11-22 self-evolve 儀器化，REFLEXES #15 第 18 次，vc≥4）
+> - 東西各自存在、中間沒有人在對／盲區的長度等於停機的長度（11-29 weekly-report「所有訊號量的都是我們做了什麼，沒有一個量對外那段路還通不通」+ 08-09／11-22／11-29 三次閘門編號在 pipeline、skill、cron prompt 之間對不上 + 10-24 起五個 Full 班各自決定載多少）→ `outbound-channel-check.py`＋`dashboard-alerts` `outbound-*-dead`＋週體檢 j 節、`hard-gate-parity.py`＋週體檢 c2b、`wake-context.py` selftest 📦 行（2026-11-29 self-evolve 儀器化，REFLEXES #15 第 19 次，vc≥3）
 > - 其他保留為「方向」未吸收
 
 - **物種擴散 > 翻譯**：Taiwan.md 的終極進化不是多語言，是讓 Japan.md、Ukraine.md 自己長出來

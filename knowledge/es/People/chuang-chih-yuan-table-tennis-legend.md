@@ -1,6 +1,6 @@
 ---
-title: 'Chuang Chih-yuan: seis Juegos Olímpicos, campeón mundial en 2013, y la medalla olímpica que estuvo a punto de alcanzar'
-description: 'Nacido el 2 de abril de 1981, Chuang Chih-yuan es el jugador con la trayectoria más larga en la historia del tenis de mesa taiwanés. Desde Sídney 2000 hasta París 2024, representó a Taiwán en seis ediciones consecutivas de los Juegos Olímpicos; en el Campeonato Mundial de 2013, él y Chen Chien-an se alzaron con el título mundial en dobles masculinos. La medalla olímpica fue la única asignatura pendiente de su carrera, y la ocasión más cercana fue en Londres 2012, donde cayó en el combate por el bronce. Tras su retiro, se incorporó como profesor asociado de educación física en la Universidad Nacional Sun Yat-sen.'
+title: 'Chuang Chih-yuan: Seis Juegos Olímpicos, campeón mundial en 2013 y esa medalla olímpica que se le escapó por poco'
+description: 'El jugador con la trayectoria más larga en la historia del tenis de mesa de Taiwán. Proveniente de una escuela ordinaria y tras entrenar arduamente fuera del horario escolar, se trasladó solo a Alemania a los 18 años para competir en la liga profesional durante más de una década, desarrollando un sistema técnico que fusiona el estilo europeo con el ataque rápido asiático. Participó en seis Juegos Olímpicos consecutivos, desde Sídney 2000 hasta París 2024, y en 2013 se coronó campeón mundial de dobles masculinos junto a Chen Chien-an; sin embargo, nunca logró obtener una medalla olímpica, siendo su mayor pesar, que menciona con frecuencia, haber quedado fuera en la lucha por el bronce en Londres 2012. Tras su retiro, utilizó todos sus ahorros para formar a la siguiente generación y se convirtió en profesor adjunto de deportes en la Universidad de Sun Yat-sen, siendo apodado el "padrino del tenis de mesa".'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -17,15 +17,13 @@ featured: false
 lastVerified: 2026-05-07
 lastHumanReview: false
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "Desde el combate por el bronce en Londres 2012: ganó un campeonato mundial, recorrió seis Juegos Olímpicos, pero siempre se cruzó con la medalla olímpica sin alcanzarla. Esta tensión define mejor a Chuang Chih-yuan que cualquier cifra."
-#   whats_excluded: "Resultados detallados de cada edición olímpica; registro completo de enfrentamientos contra jugadores chinos; detalles anuales de transferencias entre clubes en la liga alemana"
-#   where_it_hedges: "Si Sídney 2000 fue efectivamente su primera participación (P0 confirma seis ediciones 2000-2024, algunos datos son disputados); oponente y marcador del combate por el bronce en Londres 2012 pendientes de confirmación"
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/莊智淵.md'
-sourceCommitSha: '0ea5d5d42'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:8f24d65425473ad4'
 sourceBodyHash: 'sha256:1216e697fc7e6c44'
-translatedAt: '2026-05-09T14:29:10+08:00'
+translatedAt: '2026-11-29T04:52:35.122897+00:00'
 ---
 
 # Chuang Chih-yuan: seis Juegos Olímpicos, campeón mundial en 2013, y la medalla olímpica que estuvo a punto de alcanzar

@@ -1,213 +1,190 @@
 ---
-title: "L'incident de Formose"
-description: "Un procès militaire qui aurait dû anéantir le mouvement d'opposition est devenu, par la grâce d'une retransmission publique, le film de propagande le plus puissant de la démocratie taïwanaise."
+title: "L'incident de Kaohsiung (Meilidao)"
+description: "Un procès militaire censé anéantir le mouvement d'opposition s'est retourné contre le pouvoir grâce à son caractère public et à sa publication intégrale dans la presse, devenant le plus puissant vecteur de propagande pour la démocratie à Taïwan."
 date: 2026-03-31
-author: 'Taiwan.md'
 category: 'History'
+tags:
+  [
+    'Histoire',
+    'Démocratisation',
+    'Droits humains',
+    'Mouvement dangwai',
+    'Loi martiale',
+  ]
 subcategory: '現代歷史'
-tags: ['歷史', '民主化', '人權', '黨外運動', '戒嚴']
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-31
 lastHumanReview: false
-featured: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:b6388def07095d7a'
-sourceBodyHash: 'sha256:023966d5fd73721a'
-translatedAt: '2026-06-13T00:00:00Z'
+sourceCommitSha: '456d0c5d3b'
+sourceContentHash: 'sha256:26e63cb539ad7891'
+sourceBodyHash: 'sha256:d01a1ac916e2c03d'
+translatedAt: '2026-12-04T05:06:49+08:00'
 ---
 
-Le 28 février 1980, [Lin Yi-hsiung](fr/People/lin-yi-hsiung-democracy-advocate-tragedy-survivor/) attendait son procès au centre de détention militaire de Jingmei, à Taipei. Ce jour-là, la police et les agents des services de renseignement ont monté la garde devant son domicile de la route Xinyi à Taipei du matin au soir, sans que quiconque n'entre dans la maison. Ce n'est qu'au crépuscule que l'on a découvert sa mère, Lin Yu-mei, 60 ans, poignardée treize fois, gisant dans le sous-sol. Ses jumelles de sept ans, Lin Liang-jun et Lin Ting-jun, chacune transpercée d'un coup de couteau au thorax, étaient mortes sur le coup. L'aînée, Lin Huan-jun, neuf ans, portait six blessures ; le cartable dans son dos l'avait protégée, et elle survécut par miracle.[^12]
+Le 28 février 1980, l'affaire Meilidao s'ouvre en séance d'instruction à la maison d'arrêt militaire de Jingmei. Les familles des accusés sont présentes dès le matin pour assister à l'audience. À midi, l'épouse de Lin Yi-hsiung, Fang Su-min, passe trois appels téléphoniques à leur domicile de la route Xinyi ; personne ne répond. Elle demande alors à la secrétaire de Lin, Tian Qiujin, d'aller vérifier. Vers 14 heures, Tian découvre l'aînée des filles, Lin Huan-jun, 9 ans, poignardée six fois, étendue sur le lit. La mère de Lin, Lin You A-mei, gît au pied de l'escalier du sous-sol, le corps transpercé de quatorze coups de couteau. Les jumelles de 7 ans, Lin Liang-jun et Lin Ting-jun, ont chacune reçu un coup de couteau et sont mortes sur le coup. Lin Huan-jun survit après des soins d'urgence.[^12]
 
-Ce jour-là était le 33ᵉ anniversaire de l'incident du 28 février. Le ou les meurtriers n'ont jamais été identifiés.
+Ce jour marque le 33e anniversaire de l'incident du 228. L'auteur du crime n'a jamais été identifié.
 
-> **En 30 secondes :** Le 10 décembre 1979, la revue _Formose_ (_Meili Dao_) organisait un rassemblement à Kaohsiung à l'occasion de la Journée mondiale des droits de l'homme, qui dégénéra en affrontements avec la police. Plus de 150 personnes furent par la suite arrêtées.[^1] Lors du procès militaire public de 1980, le gouvernement du Kuomintang cherchait à abattre l'opposition par la loi, mais la retransmission médiatique permit pour la première fois aux revendications démocrates du mouvement _dangwai_ (« hors parti ») de se diffuser dans tout Taïwan. Les jeunes avocats qui assurèrent la défense des accusés — Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung — devinrent pour certains président de la République, pour d'autres premier ministre. Parmi les huit accusés, sept devinrent par la suite président ou président par intérim du Parti démocrate progressiste (DPP).
+> **Aperçu en 30 secondes :** Le 10 décembre 1979, le magazine _Meilidao_ organise un rassemblement pour la Journée mondiale des droits humains à Kaohsiung, déclenchant des affrontements entre police et manifestants ; plus de 150 personnes sont arrêtées dans la foulée.[^1] Le grand procès militaire public de 1980 visait à briser l'opposition par la loi, mais la couverture extensive dans les journaux propagea pour la première fois les revendications démocratiques du _dangwai_ à travers toute l'île. Les jeunes avocats de la défense — Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung — deviendront par la suite président ou premiers ministres. Parmi les huit accusés, sept occuperont plus tard la présidence ou la présidence par intérim du Parti démocrate progressiste (PDP).[^13]
 
-## Une revue, l'embryon d'un parti
+## Un magazine, l'embryon d'un parti
 
-Fin 1978, la structure des relations américano-taïwanaise se fissura : les États-Unis rompirent leurs relations diplomatiques avec la République de Chine. Chiang Ching-kuo promulgua immédiatement un décret d'urgence, reportant sine die les élections supplémentaires de représentants du peuple, privant les figures de l'opposition de leur principal canal d'accès à la politique.
+À la fin de 1978, un trou béant s'ouvre dans la structure des relations sino-américaines : les États-Unis rompent leurs relations diplomatiques avec la République de Chine. Chiang Ching-kuo promulgue immédiatement un décret d'urgence, reportant sine die l'élection supplémentaire des représentants du peuple, privant le _dangwai_ de son principal canal de participation politique.
 
-Ils se tournèrent alors vers la presse.
+Ils se tournent vers la presse magazine.
 
-En juin 1979, la revue _Formose_ (_Meili Dao_) fut officiellement enregistrée, avec Hsin Hsin-liang comme éditeur, Hsu Hsin-liang comme directeur de la publication et Shih Ming-teh comme directeur général. Le titre empruntait son nom à l'homonyme chanson de Shuang Tse Li. Soixante et un membres du comité de rédaction rassemblaient des figures de l'opposition de tout Taïwan[^1] — des radicaux indépendantistes comme Shih Ming-teh aux modérés comme Kang Ning-xiang — formant presque un parti sans nom.
+En juin 1979, la société d'édition du magazine _Meilidao_ est officiellement lancée, avec Huang Hsin-chieh comme éditeur, Hsu Hsin-liang comme président et Shih Ming-teh comme directeur général. Le titre reprend le nom de la chanson éponyme de Lee Shuang-tze. Le magazine rassemble l'ensemble du spectre _dangwai_[^11] — du militant radical pour l'indépendance Shih Ming-teh au modéré Kang Ning-hsiang —, formant presque un parti sans nom.
 
-Après le numéro d'août, les ventes grimpèrent et, dès octobre, onze bureaux régionaux avaient été ouverts dans tout le pays.[^7] Les nerfs des autorités se tendirent. À partir de septembre, des provocations se multiplièrent. Le 29 novembre, la résidence de Hsin Hsin-liang à Taipei et le bureau de Kaohsiung furent simultanément saccagés à la hache, tandis qu'un homme armé attaquait le bureau de Pingtung, blessant un employé au couteau.
+Après son lancement en août, les ventes grimpent en flèche ; en novembre, le tirage dépasse déjà 80 000 exemplaires.[^11] Les heurts suivent : le 8 septembre, la fête de lancement à l'hôtel China Tai à Taipei est encerclée par une foule hostile. Le 29 novembre, le domicile et le bureau de service de Huang Hsin-chieh à Taipei sont saccagés ; le même jour, le bureau de Kaohsiung est vandalisé par des individus armés de couteaux. Le 7 décembre, le bureau de Pingtung est attaqué à la hache, faisant un blessé.[^11]
 
-La revue avait prévu d'organiser un meeting commémoratif le 10 décembre, Journée mondiale des droits de l'homme, à Kaohsiung. Malgré les appels menaçant d'annuler l'événement, la décision fut maintenue.
+Le magazine prévoyait initialement de tenir une commémoration le 10 décembre, Journée mondiale des droits humains, à Kaohsiung, mais la demande d'autorisation n'obtint jamais de réponse ; les militants _dangwai_ décidèrent néanmoins de maintenir l'événement.[^1][^11]
 
-## 10 décembre 1979, le rond-point de Takang, Kaohsiung
+## 10 décembre 1979, le grand rond-point de Dagangpu à Kaohsiung
 
-Vers 18 heures, le cortège quitta le bureau régional. Le parc prévu, le Rotary Park, ayant été bouclé, le cortège se dirigea vers le grand rond-point à l'intersection des routes Zhongshan et Zhongzheng. Plusieurs dizaines de milliers de personnes s'y rassemblèrent.
+Vers 18 h 30, le cortège quitte le bureau de service. Le parc Rotary, lieu prévu, étant bloqué, la foule se rabat sur le grand rond-point à l'intersection des routes Zhongshan et Zhongzheng. Des dizaines de milliers de personnes s'y rassemblent.
 
-> **⚠️ Point de vue controversé**
-> La question de qui a déclenché les violences cette nuit-là reste débattue. Les autorités accusèrent les figures de l'opposition d'avoir délibérément provoqué des troubles ; les témoignages du camp _dangwai_ et de nombreux observateurs décrivent en revanche des individus en civil, portant des insignes du Kuomintang, infiltrant la foule pour jeter des œufs et semer le chaos, tandis que les forces anti-émeutes resserraient progressivement l'encerclement, lançaient des gaz lacrymogènes et que les véhicules blindés fonçaient dans la foule, provoquant de violents affrontements. Le magazine _Story_ a recueilli les récits de plusieurs témoins décrivant des infiltrés ayant ouvert les hostilités.[^5] Au total, une centaine de militaires et de policiers furent blessés, ainsi que des membres du camp de l'opposition.[^1]
+> **⚠️ Points de vue controversés**
+> L'initiative des violences cette nuit-là fait encore l'objet de versions divergentes. La version officielle accuse les militants _dangwai_ d'avoir prémédité les troubles. Une autre narration décrit l'approche des troupes anti-émeute, les chars projetant de la fumée et déclenchant la première vague d'affrontements, suivie de tirs de gaz lacrymogènes et de l'entrée massive de véhicules blindés dans la foule, enflammant davantage la confrontation[^1] ; une autre version encore évoque des agents en civil provoquant les orateurs en leur lançant des œufs[^7]. Selon l'article vidéo du site _Gushi_, la rumeur veut que les services concernés aient utilisé des gangs pour créer l'incident, certains témoins affirmant avoir vu un groupe d'hommes armés de gourdins s'infiltrer dans le cortège et frapper les premiers les policiers constitutionnels.[^5] Côté bilan, les autorités ont d'abord annoncé environ 183 blessés chez les forces de l'ordre et aucun du côté civil, avant de rectifier à une cinquantaine de blessés civils sous la pression des critiques.[^11]
 
-Les affrontements se poursuivirent jusqu'au petit matin. Le lendemain, les médias qualifièrent unanimement l'événement d'« émeute violente » et de « sédition ».
+Les affrontements se prolongent jusqu'au cœur de la nuit. Le lendemain, les médias présentent l'événement d'une seule voix comme un « incident violent » et une « rébellion ».
 
-## 26 jours de fuite
+## 26 jours de cavale
 
-Le 13 décembre, à l'aube, avant le lever du jour. Des arrestations simultanées furent menées dans tout le pays. Chen Chu, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung et d'autres figures du mouvement _dangwai_ furent successivement interpellés. Hsin Hsin-liang fut arrêté le 14 au matin, après l'accord secret du Yuan législatif.
+Le 13 décembre à l'aube, une vaste opération d'arrestation synchronisée se déploie sur toute l'île. Chen Chu, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung et d'autres figures du _dangwai_ sont interpellés les uns après les autres ; Huang Hsin-chieh est arrêté le 14 au matin après l'accord secret du Yuan législatif.
 
-Seul Shih Ming-teh parvint à s'échapper.
+Seul Shih Ming-teh échappe à la rafle.
 
-Il devint le sujet principal des informations du soir. Le gouvernement émit un mandat d'arrêt, la prime passant rapidement de 500 000 à un million de dollars taïwanais.[^9] Son visage fut affiché dans les journaux, à la télévision, sur les poteaux électriques. Shih Ming-teh se cacha grâce à un réseau d'amis et demanda au dentiste Wen-ying Chang de modifier son visage par chirurgie esthétique. Le révérend Kao Chun-ming de l'Église presbytérienne et l'ancien Lin Wen-chen, qui l'avaient aidé à se cacher, furent par la suite emprisonnés à leur tour.
+Il devient la une du journal télévisé du soir. Le gouvernement émet un mandat d'arrêt et porte la prime de 500 000 à 1 000 000 d'éléments[^11] ; son visage est placardé dans les journaux, à la télévision, sur les poteaux électriques. Shih Ming-teh se cache grâce à son réseau d'amis et fait appel au dentiste Chang Wen-ying pour subir une chirurgie esthétique afin de modifier son apparence. Le pasteur Kao Chun-ming et l'ancien Lin Wen-chen de l'Église presbytérienne, qui l'ont aidé à se cacher, seront eux aussi incarcérés.[^1]
 
-Vingt-six jours plus tard, le 8 janvier 1980, Shih Ming-teh fut arrêté à Taipei.
+Vingt-six jours plus tard, le 8 janvier 1980, Shih Ming-teh est capturé à Taipei.
 
-> **✦** « Trois jours plus tard, le 13 décembre, par un matin d'hiver glacial, Shih Ming-teh réussit une fuite stupéfiante lors d'une opération d'arrestation menée par les services spéciaux qui encerclaient son domicile, réduisant à néant le plan _Anhe_ soigneusement préparé par les services de renseignement. » — United Daily News (2024)[^9]
+> **✦** « Le commandant en chef Shih Ming-teh parvint miraculeusement à s'échapper sous le siège étroit des agents autour de son domicile, faisant échouer le "plan Anhe" que les services secrets avaient préparé à l'avance. » — United Daily News (2024)[^9]
 
-L'opération d'arrestation finit par toucher entre 152 et 156 personnes.[^5]
+Le nombre de personnes impliquées dans cette affaire fait l'objet de deux chiffres officiels du Commandement de la garnison : 152[^11] et 156[^3].
 
-## Le procès militaire : les accusés dirent ce que le Kuomintang voulait le moins entendre
+## Le grand procès militaire : les accusés disent ce que le KMT redoute le plus d'entendre
 
-En février 1980, le procureur militaire inculpa huit personnes — Shih Ming-teh, Hsin Hsin-liang, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung, Chen Chu, Yao Chia-wen et Lin Hung-hsuan — pour « tentative de renversement du gouvernement par des moyens illégaux » au titre de l'article 2-1 du _Règlement de répression de la rébellion_, communément appelé « _er tiao yi_ », passible de la peine de mort.[^1]
+En février 1980, le procureur militaire engage des poursuites contre huit personnes — Shih Ming-teh, Huang Hsin-chieh, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hung, Chen Chu, Yao Chia-wen, Lin Hung-hsuan — sous l'inculpation de l'article 2, paragraphe 1 de la « Loi de répression de la rébellion » — intention de renverser le gouvernement par des moyens illégaux et passage à l'acte —, communément appelé « article 2-1 », seule peine capitale.[^1]
 
-À l'origine, cette affaire aurait dû être réglée rapidement, à huis clos. Mais les Taïwanais de la diaspora menèrent un important lobbying auprès du Congrès américain, les médias — dont l'agence centrale de presse taïwanaise et la BBC — couvrirent largement l'événement, et même l'ambassade de la République populaire de Chine aux États-Unis publia une déclaration de soutien aux figures de l'opposition. La pression internationale contraignit le gouvernement de Chiang Ching-kuo à prendre une décision inattendue : rendre le procès public.[^10]
+À l'origine, l'affaire devait être expédiée à huis clos. L'écrivaine Chen Wan-chen relate dans ses mémoires que de nombreux Taïwanais aux États-Unis menèrent un lobbying au Congrès, que l'ambassade de la RPC à Washington et le _Quotidien du peuple_ publièrent même des déclarations de soutien aux militants _dangwai_, et que la pression internationale contraignit le régime du KMT à accepter un procès public.[^3]
 
-Le 18 mars 1980, la première salle d'audience du centre de détention de Jingmei ouvrit ses portes. Le procès dura neuf jours.[^2]
+Le 18 mars 1980, la première cour de la maison d'arrêt de Jingmei ouvre ses portes pour neuf jours d'audiences consécutives.[^2][^6]
 
-Chen Wan-zen, figure de longue date du mouvement démocratique taïwanais, écrivit par la suite : « Lors de ces confrontations judiciaires que furent les grands procès de Formose, un nombre croissant de Taïwanais comprirent que les figures de l'opposition n'étaient pas des bandits de grand chemin, mais qu'elles ne faisaient que revendiquer la démocratie. »[^6][^1]
+Chen Wan-chen, engagée de longue date dans le mouvement démocratique taïwanais, écrira plus tard : « Au cours de ces grands débats du "procès Meilidao", de plus en plus de Taïwanais comprirent que les gens du _dangwai_ n'étaient nullement des bandits de grand chemin, mais ne cherchaient qu'à obtenir la démocratie. »[^3]
 
-Shih Ming-teh déclara à la barre : « Taïwan devrait être indépendant, et de fait l'est depuis plus de trente ans ; son nom actuel est République de Chine. » Il énuméra les « quatre fléaux de la démocratisation taïwanaise » : l'interdiction des partis, le monopole de la presse, la loi martiale et le « Parlement éternel » (_wannian guohui_).[^1] Ces propos, diffusés par les médias dans tout le pays, eurent un effet que le gouvernement n'avait absolument pas anticipé.
+Devant le tribunal, Shih Ming-teh affirme que Taïwan devrait être indépendant et qu'il l'est de fait depuis plus de trente ans, sous le nom de République de Chine. Il désigne « l'interdiction des partis, l'interdiction des journaux, la loi martiale et le Parlement à vie » comme les « quatre fléaux de la démocratisation de Taïwan ».[^3][^4] Ces propos, diffusés par la presse à travers toute l'île, produisent un effet que le gouvernement n'avait pas anticipé.[^6]
 
-Le 5 avril, le verdict militaire tomba : Shih Ming-teh fut condamné à la prison à perpétuité, Hsin Hsin-liang à quatorze ans de prison, et les six autres accusés à douze ans chacun. Sous la pression internationale, la peine de mort initialement prévue pour Shih Ming-teh avait été commuée.[^10][^2]
+Le 18 avril, le verdict militaire tombe : Shih Ming-teh écope de la réclusion à perpétuité, Huang Hsin-chieh de 14 ans de prison, les six autres de 12 ans chacun.[^11][^15] L'inculpation initiale sous l'« article 2-1 » prévoyait la peine de mort ; la peine la plus lourde prononcée est la réclusion à perpétuité.[^1] Certains rapports indiquent que Shih Ming-teh avait été condamné à mort en première instance, la peine étant commuée en réclusion à perpétuité sous la pression internationale.[^3][^11]
 
-| Accusé          | Verdict             |
-| --------------- | ------------------- |
-| Shih Ming-teh   | Prison à perpétuité |
-| Hsin Hsin-liang | 14 ans de prison    |
-| Lin Yi-hsiung   | 12 ans de prison    |
-| Lu Hsiu-lien    | 12 ans de prison    |
-| Chang Chun-hung | 12 ans de prison    |
-| Chen Chu        | 12 ans de prison    |
-| Yao Chia-wen    | 12 ans de prison    |
-| Lin Hung-hsuan  | 12 ans de prison    |
+| Accusé           | Peine                  |
+| ---------------- | ---------------------- |
+| Shih Ming-teh    | Réclusion à perpétuité |
+| Huang Hsin-chieh | 14 ans de prison       |
+| Lin Yi-hsiung    | 12 ans de prison       |
+| Lu Hsiu-lien     | 12 ans de prison       |
+| Chang Chun-hung  | 12 ans de prison       |
+| Chen Chu         | 12 ans de prison       |
+| Yao Chia-wen     | 12 ans de prison       |
+| Lin Hung-hsuan   | 12 ans de prison       |
 
-## Le massacre de la maison Lin : 28 février 1980
+## Le massacre de la famille Lin : 28 février 1980
 
-Neuf jours avant l'ouverture du procès militaire, les faits décrits en tête de cet article se produisirent au domicile de Lin Yi-hsiung.
+Dix-neuf jours avant l'ouverture du procès public, le domicile des Lin est le théâtre du drame décrit en ouverture.
 
-Cette maison de la route Xinyi à Taipei était sous surveillance permanente des services de renseignement, avant et après le drame. Au moment des faits, personne n'y entra.[^12]
+La famille Lin était surveillée par les services de renseignement, ses communications téléphoniques écoutées. Le rapport de réouverture de l'enquête par le Parquet supérieur en 2009 recense quatre appels passés depuis le domicile ce jour-là, dont un suspecté d'avoir été émis par l'auteur du crime. Le rapport précise également qu'aucune preuve ne montre la présence d'agents de renseignement aux abords du domicile avant les faits.[^12]
 
-Ce détail donne au fait que l'affaire « n'a jamais été élucidée » un poids indicible.
-
-Lin Yi-hsiung, en prison, ignorait que sa famille avait été assassinée ; il ne l'apprit que deux jours plus tard. Il ne put se rendre à l'enterrement. L'aînée, Lin Huan-jun, vécut par la suite aux États-Unis avec sa mère Fang Su-min. Le massacre de la maison Lin devint la marque la plus profonde de l'engagement politique de toute la vie de [Lin Yi-hsiung](fr/People/lin-yi-hsiung-democracy-advocate-tragedy-survivor/), et l'un des cas les plus lourds encore non résolus du processus de [justice transitionnelle](fr/History/taiwan-transitional-justice/) à Taïwan.[^12]
+Cette même nuit, Lin Yi-hsiung est libéré sous caution.[^12] L'aînée, Lin Huan-jun, partira plus tard étudier aux États-Unis. Le massacre de la famille Lin reste la cicatrice la plus profonde de la vie politique de [Lin Yi-hsiung](/fr/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/) et l'une des affaires les plus lourdes encore en suspens dans le processus de [justice transitionnelle](/fr/history/taiwan-transitional-justice/) à Taïwan.[^12]
 
 > **📝 Note du commissaire**
-> La raison pour laquelle le massacre de la maison Lin survint le jour anniversaire du 28 février demeure un mystère. Certains y voient un choix délibéré, d'autres une coïncidence. Durant la période de [terreur blanche](fr/History/taiwan-white-terror/) à Taïwan, combien d'événements se sont produits « par hasard » de la sorte ? La réponse ne se trouve jamais dans les verdicts des tribunaux.
+> Pourquoi le massacre a-t-il eu lieu le jour du 228 ? C'est une énigme qui persiste. Certains y voient un choix délibéré de date, d'autres une coïncidence. À l'époque de la [Terreur blanche](/fr/history/taiwan-white-terror/) à Taïwan, combien de choses sont « tombées » ainsi « par hasard » ? Les réponses ne se trouvent jamais dans les jugements des tribunaux.
 
-## Un banc de la défense, d'où sortirent un président et trois premiers ministres
+## Un banc de la défense qui a vu sortir un président et trois premiers ministres
 
-Les quinze avocats qui acceptèrent en 1980 de défendre les accusés du procès de Formose y risquaient leur carrière politique. À cette époque, défendre des « criminels de rébellion » constituait en soi une prise de position politique.[^1]
+Les 15 avocats de la défense qui acceptèrent l'affaire Meilidao en 1980 risquaient peu ou prou leur carrière politique. À cette époque, défendre des « rebelles » était en soi une prise de position politique.[^11]
 
-C'étaient : Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Chin, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu, et quelques autres.
+Ils étaient : Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Ching, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu, et quelques autres.
 
-Ce que devinrent ces hommes par la suite :
+Leur parcours ultérieur :
 
-1. **28 septembre 1986** — Fondation du Parti démocrate progressiste (DPP) ; Chiang Peng-chien élu premier président du parti
-2. **20 mai 1990** — [Lee Teng-hui](fr/People/lee-teng-hui/) gracie les prisonniers politiques de l'incident de Formose
-3. **18 mars 2000** — Chen Shui-bian élu président de la République de Chine, premier président non issu du Kuomintang
-4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting et Su Tseng-chang occupent successivement le poste de premier ministre
-5. **2019–2023** — Su Tseng-chang exerce à nouveau la fonction de premier ministre sous la présidence de [Tsai Ing-wen](fr/People/tsai-ing-wen/)
+1. **10/11/1986** — Le PDP, fondé le 28 septembre de la même année, élit Chiang Peng-chien comme premier président du parti[^13]
+2. **20/05/1990** — Lee Teng-hui gracie les prisonniers politiques de l'affaire Meilidao
+3. **18/03/2000** — Chen Shui-bian élu président de la République de Chine, premier président non issu du KMT
+4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting, Su Tseng-chang se succèdent à la présidence de l'Exécutif
+5. **2019–2023** — Su Tseng-chang retrouve la présidence de l'Exécutif sous la présidence de [Tsai Ing-wen](/fr/people/tsai-ing-wen/)
 
-Chen Shui-bian avait accepté de défendre Hsin Hsin-liang. L'homme qu'il défendit devint par la suite le troisième président du DPP.
+Chen Shui-bian assurait la défense de Huang Hsin-chieh. Celui qu'il défendait deviendra le troisième président du PDP.
 
-Par ailleurs, parmi les huit accusés, sept — à l'exception de Lin Hung-hsuan — devinrent président ou président par intérim du DPP après leur libération. Lu Hsiu-lien exerça deux mandats de vice-présidente, [Chen Chu](fr/People/chen-chu-democracy-activist/) fut maire de Kaohsiung pendant douze ans avant de devenir présidente du Yuan de contrôle, et Yao Chia-wen devint président du Yuan des examens.[^3]
+Parallèlement, parmi les huit accusés, hormis Lin Hung-hsuan, les sept autres ont tous occupé la présidence ou la présidence par intérim du PDP après leur libération.[^13] Lu Hsiu-lien deviendra vice-présidente pour deux mandats, [Chen Chu](/fr/people/chen-chu-democracy-activist/) maire de Kaohsiung pendant 12 ans avant de présider le Yuan de contrôle, Yao Chia-wen président du Yuan d'examen.[^3]
 
-Le chercheur Wu Nai-de de l'Academia Sinica analyse : « Dans les années qui suivirent l'incident de Formose, le régime autoritaire du Kuomintang traversa sa période la plus fragile. La sortie de Taïwan des Nations unies et l'établissement des relations sino-américaines avaient privé le régime autoritaire de sa légitimité. Puisque la reconquête du continent était devenue impossible, la Constitution et les Trois Principes du Peuple imposaient l'élection au suffrage universel de l'ensemble du Parlement et la levée de la loi martiale. » (Cité par BBC Chinese, 2019)[^3]
-
-> **📝 Note du commissaire**
-> La [transition démocratique](fr/History/taiwan-democratization/) taïwanaise a suivi un chemin singulier : celui qui finit par décréter la levée de la loi martiale fut Chiang Ching-kuo lui-même, et non la pression de la rue qui l'aurait renversé de force. L'incident de Formose engendra un processus contradictoire : il envoya la quasi-totalité des élites de l'opposition derrière les barreaux, tout en amenant pour la première fois les Taïwanais à un débat public autour de « Je veux voter, je veux une presse libre, je veux de vraies élections ».
-
-## Les ondulations de la démocratisation : l'écho des années 1980
-
-Après l'incident de Formose, les familles des condamnés et les avocats de la défense comblèrent le vide laissé par l'emprisonnement des figures politiques en se présentant aux élections. Lors des élections locales de 1981, Fang Su-min (épouse de Lin Yi-hsiung), Hsu Jung-shu (épouse de Chang Chun-hung), Chen Shui-bian et d'autres se présentèrent en tant que proches ou avocats, attirant une énergie d'opposition encore plus grande.[^6]
-
-Cette trajectoire mena finalement à :
-
-- **28 septembre 1986** — La fondation du Parti démocrate progressiste (DPP), annoncée à l'hôtel Grand Hotel de Taipei, alors que la loi martiale n'avait pas encore été levée
-- **Juillet 1987** — La [levée de la loi martiale](fr/History/martial-law-era/) à Taïwan, après 38 ans
-- **1988** — La levée du monopole de la presse ; [Lee Teng-hui](fr/People/lee-teng-hui/) accède à la présidence
-- **1990** — La grâce des prisonniers politiques de l'incident de Formose
-- **1996** — La première élection présidentielle au suffrage universel direct
-
-L'impact de l'événement s'étendit aussi au monde culturel. Selon un extrait du livre publié par _The Reporter_, plusieurs écrivains du milieu littéraire se tournèrent après l'incident de Formose vers les préoccupations locales et la littérature des droits humains, devenant un moteur important du mouvement littéraire nativiste des années 1980.[^8]
-
-## Les dernières années de Shih Ming-teh : l'autre visage d'un héros
-
-Shih Ming-teh purgea dix ans de sa peine dans le cadre de l'incident de Formose, passant en prison les années les plus importantes de sa vie. Après sa libération, il devint président du DPP et fut surnommé par beaucoup « le Mandela taïwanais ».[^4]
-
-Puis, en 2006, il fit quelque chose qui retourna contre lui la quasi-totalité de ses anciens camarades de lutte.
-
-Estimant que le président en exercice Chen Shui-bian était impliqué dans des affaires de corruption, il lança le « Mouvement des millions de citoyens contre la corruption et pour la démission » (_Fan Tan Dao Bian_), appelant chaque citoyen à faire un don de 100 dollars taïwanais, et mena les T-shirts rouges dans des sit-in de plusieurs mois sur l'avenue Ketagalan. Il rompit avec Chen Shui-bian et se démarqua de l'ensemble du DPP.
-
-> **⚠️ Point de vue controversé**
-> Les partisans de Shih Ming-teh estiment que sa position fut cohérente tout au long de sa vie : lutter contre les dictateurs, quelle que soit la couleur de leur veste. Ses critiques considèrent que son mouvement anti-corruption a objectivement facilité le retour au pouvoir du Kuomintang et trahi les idéaux pour lesquels il avait été emprisonné. BBC Chinese rapporta les mots qu'il écrivit en 2019 : « Quarante ans ont passé. Les membres du Kuomintang d'aujourd'hui ne sont plus les oppresseurs d'antan, mais l'hostilité demeure. Les membres du DPP d'aujourd'hui sont rarement ceux qui se sont battus autrefois, mais la rage brûle encore. »[^3] Shih Ming-teh s'est éteint le 15 janvier 2024, à l'âge de 83 ans.[^3][^4]
-
-Dans les nombreuses histoires de la politique taïwanaise, le parcours de Shih Ming-teh est l'un des plus singuliers : il ne fut pas un symbole, mais une contradiction vivante.
-
-## La station Formose, un nom traversé par 18 000 personnes chaque jour
-
-La station de croisement des lignes orange et rouge du métro de Kaohsiung, construite à l'emplacement de l'ancien rond-point de Takang, porte le nom de « Formose » (_Meili Dao_). Son dôme, orné de verres peints, représente la « Voûte de lumière » (_Guang Zhi Qiong Ding_), d'un diamètre d'environ 30 mètres et d'une surface d'environ 660 mètres carrés, l'une des œuvres d'art public les plus emblématiques du métro de Kaohsiung.[^11]
-
-Environ 18 000 passagers traversent chaque jour ce dôme, la plupart en correspondance.[^11]
-
-Les étudiants du [Mouvement des Tournesols](fr/Society/sunflower-movement/) qui occupèrent le Yuan législatif en 2014 invoquaient « le droit du peuple à résister à l'injustice ». Ce fil remonte directement à la soirée du 10 décembre 1979, lorsque des hommes et des femmes rassemblés autour d'un grand rond-point dirent « Levée de la loi martiale, ouverture du pluralisme politique », et reçurent pour réponse des gaz lacrymogènes et plus de dix ans de prison.
-
-Le ou les meurtriers du massacre de la maison Lin n'ont jamais été retrouvés.
+Le chercheur Wu Nai-teh de l'Academia Sinica analyse : « Les années qui suivirent l'"incident Meilidao" furent aussi le moment où le régime autoritaire du KMT était le plus fragile. Le retrait de l'ONU et l'établissement des relations sino-américaines firent perdre sa légitimité au système autoritaire du KMT ; puisque la reconquête du continent devenait impossible, selon la Constitution et ses Trois Principes du Peuple, le Parlement devait être intégralement réélu et la loi martiale levée. » (Propos recueillis par BBC Chinese, 2019)[^3]
 
 > **📝 Note du commissaire**
-> La difficulté la plus grande de la justice transitionnelle taïwanaise ne réside pas dans la poursuite de ceux qui « ont fait quelque chose », mais dans la reconstitution des circonstances de ceux qui « n'ont rien dit ». Qui a réellement déclenché les violences de l'incident de Formose ? Qui a tué la famille Lin ? Ces questions n'obtiendront peut-être jamais de réponse devant un tribunal, mais elles demeurent un défi incontournable pour une société qui cherche à regarder honnêtement son passé.
+> La [démocratisation](/fr/history/taiwan-democratization/) de Taïwan a suivi un chemin singulier : c'est Chiang Ching-kuo lui-même qui a levé la loi martiale, non la pression de la rue qui l'aurait renversé directement. L'incident Meilidao a ouvert un processus contradictoire — il a envoyé presque toute l'élite _dangwai_ en prison, tout en introduisant pour la première fois les Taïwanais dans le débat public : « Je veux voter, je veux une presse libre, je veux de vraies élections. »
+
+## Les vagues de la démocratisation : l'écho des années 1980
+
+Après l'incident Meilidao, les familles des détenus et les avocats de la défense comblent le vide laissé par l'incarcération des leaders politiques en se présentant aux élections.[^1] Fin 1980, les élections supplémentaires pour les représentants du peuple reprennent ; l'épouse de Yao Chia-wen, Chou Ching-yu, l'épouse de Chang Chun-hung, Hsu Jung-shu, et le frère cadet de Huang Hsin-chieh, Huang Tien-fu, sont élus à de larges majorités comme législateurs ou délégués à l'Assemblée nationale.[^6]
+
+Cette voie mènera finalement à :
+
+- Le 28 septembre 1986, alors que la loi martiale n'est pas encore levée, le Parti démocrate progressiste proclame sa fondation au Grand Hôtel Yuanshan à Taipei
+- Juillet 1987, [Taïwan met fin à 38 ans de loi martiale](/fr/history/martial-law-era/)
+- 1988, levée de l'interdiction des journaux, [Lee Teng-hui](/fr/people/lee-teng-hui/) accède à la présidence
+- 1990, lors de son investiture, Lee Teng-hui annonce la grâce des prisonniers politiques de l'affaire Meilidao ; Shih Ming-teh la refuse, exigeant une libération sans condition[^4]
+- 1996, première élection présidentielle au suffrage universel direct
+
+## Les dernières années de Shih Ming-teh : l'envers du héros
+
+Shih Ming-teh purge 10 ans de prison pour l'incident Meilidao, passant derrière les barreaux les années les plus cruciales de sa vie. À sa libération, il devient président du PDP, surnommé par beaucoup le « Mandela de Taïwan ».[^4]
+
+Puis, en 2006, il commet un acte qui brouille presque tous ses anciens camarades de lutte.
+
+Estimant que le président Chen Shui-bian est impliqué dans des affaires de corruption, il lance le « Mouvement du million de gens contre la corruption pour renverser Chen » en appelant au don de 100 éléments par personne, et mène un sit-in de plusieurs mois sur le boulevard Ketagalan à la tête des « chemises rouges ». Il rompt avec Chen Shui-bian et prend ses distances avec presque tout le PDP.
+
+> **⚠️ Points de vue controversés**
+> Les partisans de Shih Ming-teh estiment que sa position a toujours été cohérente — s'opposer aux dictateurs, quelle que soit la couleur de leur veste. Ses critiques considèrent que son mouvement anti-Chen a objectivement facilité le retour au pouvoir du KMT, trahissant les idéaux de ceux qui avaient partagé sa geôle. BBC Chinese rapporte ses mots de 2019 : « Quarante ans ont passé. Les gens du KMT d'aujourd'hui ne sont plus les oppresseurs d'hier, pourtant l'hostilité persiste. Les gens du PDP d'aujourd'hui sont à peine les combattants d'autrefois, pourtant la haine brûle encore. »[^3] Shih Ming-teh s'éteint le 15 janvier 2024, à l'âge de 83 ans.[^3][^4]
+
+Dans les nombreux récits de la politique taïwanaise, la trajectoire de Shih Ming-teh est rare — il n'est pas un symbole, il est une contradiction vivante.
+
+## La station Meilidao : la coupole de lumière sous le rond-point
+
+La station de correspondance des lignes Orange et Rouge du métro de Kaohsiung, construite sur l'emplacement originel du grand rond-point de Dagangpu, porte le nom de « station Meilidao ». La coupole de verre coloré « Coupole de lumière », œuvre d'art public de la station, mesure 30 mètres de diamètre pour une surface de 660 mètres carrés.[^14]
+
+L'auteur du massacre de la famille Lin en 1980 n'a jamais été retrouvé.
+
+> **📝 Note du commissaire**
+> La plus grande difficulté de la [justice transitionnelle](/fr/history/taiwan-transitional-justice/) à Taïwan n'est pas de poursuivre ceux qui « ont fait quelque chose », mais de restituer les scènes où « personne n'a rien dit ». Qui a déclenché les affrontements de l'incident Meilidao ? Qui est l'auteur du massacre de la famille Lin ? Ces réponses ne se trouveront peut-être jamais dans un tribunal, mais elles restent un devoir incontournable pour une société qui veut affronter honnêtement son passé.
 
 ---
 
 ## Références
 
-[^1]: [Base de données de la mémoire des droits humains nationaux : Incident de Kaohsiung (incident de Formose)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Voir le lien original pour les détails complémentaires
+[^1]: [Banque nationale de la mémoire des droits humains : Incident de Kaohsiung (incident Meilidao)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Notice d'événement par Chen Yi-shen : déroulement du rassemblement et des affrontements, grande arrestation, inculpation de huit personnes, jugement et révision, candidatures ultérieures des familles et avocats
 
-[^2]: [Musée national des droits humains : Première salle d'audience de Jingmei](https://www.nhrm.gov.tw/information_229_80685.html) — Voir le lien original pour les détails complémentaires
+[^2]: [Musée national des droits humains : Première cour de Jingmei (version archivée, page originale retirée)](http://web.archive.org/web/20210514203636/https://www.nhrm.gov.tw/information_229_80685.html) — Relate le grand procès militaire de 9 jours à partir du 18 mars 1980 en première cour
 
-[^3]: [BBC Chinese : 40ᵉ anniversaire de l'incident de Formose — tour d'horizon des figures politiques (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Reportage de BBC News Chinese
+[^3]: [BBC Chinese : 40 ans de l'incident Meilidao — bilan des figures politiques majeures (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Reportage de BBC News Chinese
 
-[^4]: [Agence centrale de presse : Shih Ming-teh, plus de 25 ans de prison politique, surnommé le Mandela taïwanais (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Reportage de l'Agence centrale de presse
+[^4]: [Agence centrale de presse : Shih Ming-teh, plus de 25 ans de prison politique, salué comme le Mandela de Taïwan (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Reportage de l'Agence centrale de presse
 
-[^5]: [Story StoryStudio : Des arrestations massives au procès militaire (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Voir le lien original pour les détails complémentaires
+[^5]: [StoryStudio : De la grande arrestation au grand procès militaire (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Voir le contenu du lien original pour les compléments de sources
 
-[^6]: [Association des professeurs de Taïwan : Retour et réflexions sur l'incident de Formose (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Voir le lien original pour les détails complémentaires
+[^6]: [Association des professeurs de Taïwan : Rétrospective et réflexion sur l'incident Meilidao (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Voir le contenu du lien original pour les compléments de sources
 
-[^7]: [Guei-Jen Taiwan : 10 décembre 1979, l'incident de Formose (2020)](https://www.gjtaiwan.com/new/?p=79870) — Voir le lien original pour les détails complémentaires
+[^7]: [Trésors de Taïwan : 10 décembre 1979, l'incident Meilidao (2020)](https://www.gjtaiwan.com/new/?p=79870) — Voir le contenu du lien original pour les compléments de sources
 
-[^8]: [Extrait de livre de The Reporter : La mémoire nationale de Formose (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Voir le lien original pour les détails complémentaires
+[^9]: [United Daily News : Rétrospective 45 ans de l'incident Meilidao sur Shih Ming-teh (version archivée, page originale retirée)](http://web.archive.org/web/20241216221403/https://udn.com/news/story/7339/8414750) — L'évasion de Shih Ming-teh et le « plan Anhe »
 
-[^9]: [United Daily News : 45 ans après l'incident de Formose, retour sur Shih Ming-teh (2024)](https://udn.com/news/story/7339/8414750) — Reportage de United Daily News
+[^11]: [Wikipédia : Incident Meilidao (référence, pour remonter aux sources primaires)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Article Wikipédia
 
-[^10]: [Taipei Times: The Formosa Incident: a look back (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Voir le lien original pour les détails complémentaires
+[^12]: [Wikipédia : Massacre de la famille Lin (référence)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Article Wikipédia
 
-[^11]: [Wikipédia : Incident de Formose (référence, remonter aux sources primaires)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Article Wikipédia
+[^13]: [Wikipédia : Président du Parti démocrate progressiste](https://zh.wikipedia.org/zh-tw/%E6%B0%91%E4%B8%BB%E9%80%B2%E6%AD%A5%E9%BB%A8%E4%B8%BB%E5%B8%AD) — Date d'investiture du premier président, et sept des huit condamnés de l'affaire Meilidao ont occupé la présidence ou la présidence par intérim
 
-[^12]: [Wikipédia : Massacre de la maison Lin (référence)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Article Wikipédia
+[^14]: [Wikipédia : Station Meilidao](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99) — Emplacement de la station et dimensions de la « Coupole de lumière »
 
----
-
-[^1]: [Base de données de la mémoire des droits humains nationaux : Incident de Kaohsiung (incident de Formose)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Voir le lien original pour les détails complémentaires
-
-[^2]: [Musée national des droits humains : Première salle d'audience de Jingmei](https://www.nhrm.gov.tw/information_229_80685.html) — Voir le lien original pour les détails complémentaires
-
-[^3]: [BBC Chinese : 40ᵉ anniversaire de l'incident de Formose (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Reportage de BBC News Chinese
-
-[^4]: [Agence centrale de presse : Shih Ming-teh, plus de 25 ans de prison politique (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Reportage de l'Agence centrale de presse
-
-[^5]: [Story StoryStudio : Des arrestations massives au procès militaire (2022)](https://storystudio.tw/article/gushi/) — Voir le lien original pour les détails complémentaires
-
-[^6]: [Association des professeurs de Taïwan : Retour et réflexions sur l'incident de Formose (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Voir le lien original pour les détails complémentaires
-
-[^7]: [Guei-Jen Taiwan : 10 décembre 1979 (2020)](https://www.gjtaiwan.com/new/?p=79870) — Voir le lien original pour les détails complémentaires
-
-[^8]: [Extrait de livre de The Reporter : La mémoire nationale de Formose (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Voir le lien original pour les détails complémentaires
-
-[^9]: [United Daily News : 45 ans après l'incident de Formose, retour sur Shih Ming-teh (2024)](https://udn.com/news/story/7339/8414750) — Reportage de United Daily News
-
-[^10]: [Taipei Times: The Formosa Incident (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Voir le lien original pour les détails complémentaires
-
-[^11]: [Wikipédia : Incident de Formose](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Article Wikipédia
-
-[^12]: [Wikipédia : Massacre de la maison Lin](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Article Wikipédia
+[^15]: [Newtalk : Rétrospective de l'incident Meilidao (2024)](https://newtalk.tw/news/view/2024-12-10/948346) — Relate la publication du jugement par le Commandement de la garnison le 18 avril. La notice de la Banque nationale de la mémoire des droits humains indique le 5 avril ; le présent texte retient le 18 avril, date la plus citée

@@ -24,6 +24,8 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-06/NVIDIA在台灣.md'
 relatedDiary: ['2026-06-22-143854-nvidia-taiwan']
 image: '/article-images/technology/computex-jensen-huang-2016.webp'
+curation: incubating
+curationReason: unverified
 ---
 
 # NVIDIA 在台灣：全世界最貴的公司，沒有一顆晶片是自己做的
@@ -273,7 +275,7 @@ _台北南港展覽館的 Computex 展場。每年六月，全世界的買家湧
 - [半導體產業](/technology/半導體產業) — 台灣為什麼能成為全球晶片製造的中心，本篇談的供應鏈在這裡有更完整的脈絡
 - [台灣企業：台積電](/economy/台灣企業：台積電) — 那座替 NVIDIA 製造每一顆晶片的「護國神山」，與它被抽乾的另一面
 - [張忠謀：那封信的收件人，和他打造的晶圓代工帝國](/people/張忠謀) — 1996 年收到黃仁勳那封信的人，台積電的創辦人
-- [Computex：台北的電腦展，怎麼變成全球 AI 的開幕儀式](/technology/Computex) — 那面 logo 牆亮起的舞台，台灣科技業的年度主場
+- [Computex：三大國際電腦展收了兩個，剩下的那個長在台北](/technology/Computex) — 輝達從前只在合作廠商的攤位裡占一個小角落，那些攤位後面的台灣廠，才是執行長們每年來台北要見的人
 - [AI 人工智慧產業](/technology/AI人工智慧產業) — 從製造 NVIDIA 晶片到打造 AI 生態系，台灣在 AI 浪潮中的位置
 - [台灣人工智慧發展與未來策略](/technology/台灣人工智慧發展與未來策略) — 主權 AI、TAIDE 與台灣從代工往上爬的國家企圖
 - [台灣科技說故事：100 分的晶片，60 分的麥克風](/technology/台灣科技說故事) — 同一顆晶片兩種講法：NVIDIA 賺走的故事溢價，台灣科技要怎麼學

@@ -1,6 +1,6 @@
 ---
 title: 'Lin Hwai-min'
-description: 'A novelist with no professional dance background who entered a dance studio while studying creative writing in the US, went on to found Cloud Gate Dance Theatre—the first professional modern dance company in the Chinese-speaking world—and has been active on the international stage for over half a century.'
+description: 'Born in 1947 into a literary family in Xingang, Chiayi, Lin was a novelist who published "Cicada" at age 22, becoming a prominent young writer in Taiwan''s literary scene. Yet while studying creative writing at the Iowa Writers'' Workshop, he walked into a dance studio. In 1973 he returned to Taiwan and founded Cloud Gate Dance Theatre, the first contemporary dance company in the Chinese-speaking world. With "Legacy," he used the body to tell the story of this land, building modern dance from nothing and taking it from local roots to the international stage. He became the first Asian choreographer to receive the American Dance Festival''s Lifetime Achievement Award, and after 46 years creating 90 works, he passed the baton and retired.'
 date: 2026-03-23
 category: 'People'
 tags: ['People', 'Dance', 'Art', 'Performing Arts', 'Cloud Gate Dance Theatre']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:34+08:00'
+translatedAt: '2026-12-02T14:53:21.202062+00:00'
 ---
 
 > **30-Second Overview:** In 1973, Lin Hwai-min, a 26-year-old novelist with no professional dance background, founded "Cloud Gate Dance Theatre," Taiwan's first professional modern dance company. Not only did this troupe become the first contemporary dance company in the Chinese-speaking world, but it has also been active on the international stage for over 50 years, described by _The New York Times_ as "Asia's most important contemporary dance company."

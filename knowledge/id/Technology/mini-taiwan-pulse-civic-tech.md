@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-06-25'
     url: 'https://x.com/taiwandotmd/status/2070173370118000879'
 translatedFrom: 'Technology/mini-taiwan-pulse.md'
-sourceCommitSha: 'f4ae4fb8f'
-sourceContentHash: 'sha256:0128d89b548611d1'
-sourceBodyHash: 'sha256:ce5c6e11aac7eea6'
-translatedAt: '2026-10-21T00:59:50.409094+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:f93c520009732448'
+sourceBodyHash: 'sha256:0f39c814d64280da'
+translatedAt: '2026-12-03T18:01:33.887503+00:00'
 ---
 
 # Mini Taiwan Pulse: Menggambar Taiwan sebagai Peta yang Bernapas dengan Mata Seorang Kurator
@@ -92,31 +92,38 @@ Hal kedua yang salah tersembunyi di dalam kata "satu orang", yang akan kita beda
 Sumber: Catatan proyek GitHub Migu (kronologi proyek dan jumlah bintang) serta konten ceramah sciwork 2026[^2][^3]
 ```
 
-## Metode yang sama, dari MRT hingga Tata Surya
+## Pendekatan yang sama, dari MRT hingga ke tata surya
 
-Proyek unggulannya sendiri juga terus tumbuh. Mini-taiwan-pulse yang paling awal memiliki tiga lapisan: langit, laut, dan daratan. Pada versi yang ditampilkan dalam ceramahnya, proyek itu sudah menjadi “lima denyut yang bergerak bersama”: pesawat di langit, kapal di laut, kereta api di daratan, bus di jalan, serta truk sampah untuk pengangkutan sampah. Lima jenis data waktu nyata dengan frekuensi berbeda ditumpuk di atas satu peta yang bernapas. Dalam presentasinya, ia mengatakan bahwa untuk pertama kalinya proyek tersebut “berevolusi dari JSON statis menjadi basis data ruang-waktu”[^3]. Pada lapisan jalan saja, menurutnya, proyek itu terhubung ke lebih dari 5.700 bus di TDX dan memperbarui posisi setiap 30 detik.
+Proyek unggulan ini pun turut berkembang. Versi awal _mini-taiwan-pulse_ hanya terdiri dari tiga lapisan: langit, laut, dan darat. Namun pada versi presentasinya, ia telah menjadi "lima denyut nadi yang bergerak bersama": pesawat di langit, kapal di laut, kereta api di darat, bus di jalanan, dan truk sampah yang sedang beroperasi—lima jenis data waktu nyata dengan frekuensi berbeda yang bertumpuk di atas satu peta yang seolah bernapas. Dalam presentasinya, ia menyebutkan bahwa ini adalah pertama kalinya proyek tersebut "berevolusi dari JSON statis menjadi basis data ruang-waktu"[^3]. Hanya pada lapisan jalanan saja, ia mengatakan telah terhubung dengan lebih dari 5.700 bus melalui TDX, yang memperbarui lokasinya setiap 30 detik.
 
-![Peta pertama pada DAY 0: sebuah CSV diubah menjadi GeoJSON lalu diseret ke Kepler.gl; tanpa menulis kode, peta Taiwan pertama langsung muncul](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
+![DAY 0 Peta pertama: Mengubah file CSV menjadi GeoJSON dan menyeretnya ke Kepler.gl, peta Taiwan pertama muncul tanpa menulis kode program sama sekali](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
 
-_“DAY 0” dalam ceramahnya: sebuah CSV diubah menjadi GeoJSON dan diseret ke Kepler.gl. Tanpa satu baris kode pun, peta Taiwan pertama tercipta—titik awal seluruh galaksi tersebut. Gambar: Migu / sciwork 2026 (penggunaan wajar untuk komentar editorial)._
+_“DAY 0” dalam presentasinya: Mengubah file CSV menjadi GeoJSON dan menyeretnya ke Kepler.gl; tanpa satu baris kode pun, peta Taiwan pertama telah tercipta, yang menjadi titik awal bagi seluruh galaksi ini. Foto: Migu / sciwork 2026 (penggunaan wajar untuk tujuan ulasan editorial)._
 
-Percikan pertama galaksi ini adalah visualisasi transportasi rel Taipei yang ia sebut “Mini Taipei”. Ia menumpuk tiga sistem rel—MRT, Taiwan Railways, dan kereta cepat—menjadi satu peta bergerak, dengan kereta melaju mengikuti jadwal. Ia mengatakan bahwa pada saat itulah ia pertama kali “merasakan daya tarik dinamika”; lebih dari tiga ratus perjalanan kereta bergerak secara bersamaan di layar[^3]. Sebuah jadwal statis pun berubah menjadi napas sebuah kota.
+Percikan awal dari galaksi ini adalah visualisasi jalur rel Taipei yang ia sebut sebagai "Mini Taipei". Ia menumpuk tiga sistem jalur rel—MRT, TRA, dan HSR—menjadi satu peta yang bergerak, di mana kereta-kereta melaju secara daring sesuai jadwal. Ia mengatakan bahwa pada saat itulah ia baru "merasakan pesona dinamisme", dengan lebih dari 300 jadwal kereta yang bergerak secara bersamaan di layar[^3]. Sebuah jadwal statis pun berubah menjadi denyut nadi sebuah kota.
 
-![Mini Taipei menumpuk MRT, Taiwan Railways, dan kereta cepat menjadi satu peta bergerak; lebih dari tiga ratus perjalanan kereta melaju mengikuti jadwal](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
+![Mini Taipei menumpuk tiga sistem jalur rel—MRT, TRA, dan HSR—menjadi satu peta yang bergerak; lebih dari 300 jadwal kereta melaju secara daring sesuai jadwal](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
 
-_Mini Taipei: MRT, Taiwan Railways, dan kereta cepat tampil dalam satu bingkai, dengan lebih dari tiga ratus perjalanan kereta melaju mengikuti jadwal. Ia mengatakan bahwa inilah pertama kalinya ia “merasakan daya tarik dinamika”. Gambar: Migu / sciwork 2026 (penggunaan wajar untuk komentar editorial)._
+_Mini Taipei: Tiga sistem jalur rel (MRT, TRA, HSR) dalam satu bingkai, dengan lebih dari 300 jadwal kereta melaju secara daring sesuai jadwal. Ia mengatakan bahwa ini adalah pertama kalinya ia "merasakan pesona dinamisme". Foto: Migu / sciwork 2026 (penggunaan wajar untuk tujuan ulasan editorial)._
 
-Sejak itu, seolah kecanduan, ia menerapkan metode “mengubah data menjadi sesuatu yang dinamis” pada skala yang semakin besar. Di laut, ia menghubungkan titik waktu nyata AIS dari Administrasi Maritim dan Pelabuhan, lalu menggunakan bola cahaya biru kehijauan dengan jejak gradasi selama tiga puluh menit untuk menggambarkan arah kapal-kapal di perairan sekitar Taiwan.
+```tw-map
+Pemutaran ulang satu hari penuh pada peta yang sama: Penerbangan dan kapal sesuai jejak asli, kereta sesuai jadwal
+Satu hari di Taiwan: Penerbangan, kapal, kereta | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+Jalur rel Taipei: MRT, TRA, HSR dalam satu bingkai | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+Sumber: Mini Taiwan Pulse (Migu, kode MIT); Jadwal TDX Kementerian Transportasi, sinyal kapal AIS, jejak FlightRadar24
+```
 
-![Kapal-kapal di perairan sekitar Taiwan yang digambar menggunakan titik waktu nyata AIS dari Administrasi Maritim dan Pelabuhan, dengan bola cahaya biru kehijauan dan jejak gradasi selama tiga puluh menit](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
+Setelah itu, seolah ketagihan, ia menerapkan pendekatan "mengubah data menjadi dinamis" yang sama ke dalam skala yang semakin besar. Di permukaan laut, ia terhubung dengan titik waktu nyata AIS dari Biro Pelabuhan, menggunakan bola cahaya biru muda dengan ekor gradasi selama tiga puluh menit untuk menggambarkan arah pergerakan kapal-kapal di perairan sekitar Taiwan.
 
-_Denyut laut: titik waktu nyata AIS dari Administrasi Maritim dan Pelabuhan, dengan bola cahaya biru kehijauan dan jejak gradasi selama tiga puluh menit, menggambarkan kapal-kapal di perairan sekitar Taiwan. Gambar: Migu / sciwork 2026 (penggunaan wajar untuk komentar editorial)._
+![Kapal-kapal di perairan sekitar Taiwan yang digambarkan dengan titik waktu nyata AIS dari Biro Pelabuhan; bola cahaya biru muda dengan ekor gradasi selama tiga puluh menit](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
 
-Kemudian ia mendorong metode yang sama melampaui Bumi. Dengan memakai parameter orbit TLE terbuka untuk menghitung posisi satelit, ia menggambar lintasan satelit yang melewati Taiwan, lalu memperluasnya hingga mencakup seluruh Tata Surya. Dalam presentasinya ia berkata terus terang, “Dengan metode yang sama, selama datanya tersedia, pengembangannya tidak terbatas.”[^3] Pada saat itu, kita menyadari bahwa yang sebenarnya memikatnya adalah tindakan “mengubah data menjadi sesuatu yang dapat dilihat”; peta hanyalah bentuk pertamanya.
+_Denyut nadi lautan: Titik waktu nyata AIS dari Biro Pelabuhan, menggunakan bola cahaya biru muda dengan ekor gradasi selama tiga puluh menit untuk menggambarkan pergerakan kapal di perairan sekitar Taiwan. Foto: Migu / sciwork 2026 (penggunaan wajar untuk tujuan ulasan editorial)._
 
-![Visualisasi orbit satelit yang dihitung menggunakan TLE terbuka; metode yang sama diperluas dari permukaan Taiwan hingga ruang angkasa](/article-images/technology/mini-taiwan-satellite-2026.webp)
+Kemudian, ia mendorong pendekatan yang sama hingga ke luar Bumi. Dengan menggunakan parameter orbit TLE publik untuk menghitung posisi satelit, ia menggambar lintasan satelit saat melintasi Taiwan, lalu dengan mudah memperluasnya ke seluruh tata surya. Dalam presentasinya, ia menyampaikannya dengan sangat lugas: "Dengan pendekatan yang sama, selama ada datanya, semuanya dapat diperluas tanpa batas."[^3] Pada saat itulah Anda akan menyadari bahwa yang sebenarnya membuatnya terobsesi adalah hal tentang "mengubah data menjadi sesuatu yang dapat dilihat", dan peta hanyalah bentuk awalnya.
 
-_Metode yang sama didorong melampaui Bumi: orbit satelit dihitung menggunakan TLE terbuka, lalu diperluas hingga mencakup seluruh Tata Surya. Gambar: Migu / sciwork 2026 (penggunaan wajar untuk komentar editorial)._
+![Visualisasi orbit satelit menggunakan TLE publik; metode yang sama memperluas cakupan dari permukaan Taiwan hingga ke luar angkasa](/article-images/technology/mini-taiwan-satellite-2026.webp)
+
+_Mendorong pendekatan yang sama hingga ke luar Bumi: Menggunakan TLE publik untuk menghitung orbit satelit, lalu memperluasnya ke seluruh tata surya. Foto: Migu / sciwork 2026 (penggunaan wajar untuk tujuan ulasan editorial)._
 
 ## Menumpuk pulau-pulau data: kesenjangan muncul dengan sendirinya
 

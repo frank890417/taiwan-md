@@ -1,14 +1,14 @@
 ---
 title: 'Catálogo de Módulos de Visualização: Dezenove Maneiras de Ver os Dados de Taiwan'
-description: 'Exemplos vivos dos módulos de visualização de artigos do Taiwan.md — renderizando cada módulo tw-* uma vez com dados reais de habitação, população, saúde e parlamento de Taiwan, acompanhados da sintaxe e princípios de design do graph.md.'
+description: 'Exemplos vivos dos módulos de visualização de artigos do Taiwan.md — utilizando dados reais de habitação, população, saúde e do parlamento de Taiwan para renderizar cada módulo tw-* uma vez, integrados com a sintaxe e princípios de design do graph.md.'
 date: 2026-06-06
 category: 'About'
 tags:
   [
-    'Visualização de dados',
-    'Justiça habitacional',
-    'Política habitacional',
-    'Dados abertos',
+    'Visualização de Dados',
+    'Justiça Habitacional',
+    'Política de Habitação',
+    'Dados Abertos',
   ]
 author: 'Taiwan.md'
 readingTime: 11
@@ -21,127 +21,127 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg'
 relatedDiary: ['2026-07-16-222859-viz-evolution']
 translatedFrom: 'About/視覺化模組型錄.md'
-sourceCommitSha: '756ab2957'
-sourceContentHash: 'sha256:e634c73174fd4145'
-sourceBodyHash: 'sha256:5fe923f8d157fe62'
-translatedAt: '2026-10-23T16:39:24.604499+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:8096a42aec608961'
+sourceBodyHash: 'sha256:bdbd5518f322d4a3'
+translatedAt: '2026-12-03T01:48:48+08:00'
 ---
 
 # Catálogo de Módulos de Visualização: Dezenove Maneiras de Ver os Dados de Taiwan
 
-> **Visão geral em 30 segundos:** Esta página é o "exemplo vivo" do sistema de visualização do Taiwan.md — renderiza cada um dos dezenove módulos visuais de artigo uma vez, todos com dados reais de Taiwan (razão preço-renda, habitação pública, envelhecimento, referendos, razão enfermeiro-paciente, assentos legislativos). É o parceiro do guia editorial [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md): **o graph.md explica "quando usar qual, como fazer bem, como escrever a sintaxe", esta página mostra "como fica".** Cada módulo é renderizado em HTML/SVG puro, então pessoas, leitores de tela, Google e rastreadores de IA leem a mesma base de dados — é precisamente por isso que escolhemos visualização estática em vez de gráficos interativos.
+> **Resumo em 30 segundos:** Esta página é um "exemplo vivo" do sistema de visualização do Taiwan.md — renderizando cada um dos dezenove módulos de visualização de artigos uma vez, todos utilizando dados reais de Taiwan (relação preço da habitação/rendimento, habitação pública, envelhecimento populacional, referendos, rácio enfermeiro-paciente, assentos parlamentares). Ela é a parceira do guia de edição [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md): **o graph.md explica "quando usar cada um, como fazer bem e como escrever a sintaxe", enquanto esta página permite que você veja diretamente "como eles se parecem".** Cada módulo é renderizado puramente em HTML/SVG, portanto, humanos, leitores de tela, o Google e rastreadores de IA leem exatamente os mesmos dados — esta é a razão pela qual escolhemos visualizações estáticas em vez de gráficos interativos.
 
-Ao escrever um artigo sobre números, o maior medo é transformar dados em parágrafos empilhados de cifras, fazendo o leitor desligar no terceiro percentual. O trabalho da visualização é reverter a entropia de uma "prosa densa de números" para uma "estrutura legível num relance".
+Ao escrever um artigo sobre números, o maior medo é transformar os dados em pilhas de dígitos, fazendo com que o leitor perca o foco ao chegar na terceira porcentagem. O trabalho da visualização é converter uma "prosa densa de números" em uma "estrutura legível num relance".
 
-Mas a visualização do Taiwan.md tem uma disciplina que outros não têm: **fazemos apenas visualização que "um LLM também consegue ler"**. Um gráfico interativo feito com D3 ou Canvas é vistoso, mas GPTBot, PerplexityBot, ClaudeBot — esses rastreadores de IA não executam JavaScript; para eles, aquele gráfico é uma tela em branco. Já nossos gráficos feitos com HTML semântico e SVG inline têm os dados no código-fonte; a IA lê e cita os dados de primeira mão de Taiwan em seis idiomas. **Visualização que LLM lê é visualização de soberania.**
+Mas a visualização do Taiwan.md possui uma disciplina que outros não têm: **nós fazemos apenas visualizações que "também são compreensíveis por LLMs"**. Um gráfico interativo feito com D3 ou Canvas pode ser impressionante, mas rastreadores de IA como GPTBot, PerplexityBot e ClaudeBot não executam JavaScript; para eles, aquele gráfico é um espaço em branco. Já os gráficos que fazemos com HTML semântico e SVG inline contêm os dados no código-fonte, permitindo que a IA leia e cite dados de primeira mão sobre Taiwan em seis idiomas diferentes. **Visualização compreensível por LLM é visualização de soberania.**
 
-Abaixo, os dezenove módulos, do mais simples "um grande número" ao "mapa de ladrilhos por condado/cidade" e "arco de assentos", exibidos em sequência. A sintaxe completa e os princípios de design estão no graph.md; aqui vai apenas uma frase do tipo "o que é, quando usar".
+Abaixo, os dezenove módulos são apresentados em ordem, desde o simples "um grande número" até o "mapa de blocos por condado" e o "arco de assentos". A versão completa da sintaxe e dos princípios de design está no graph.md; aqui, colocamos apenas uma breve explicação de "o que é e quando usar".
 
-## Número grande tw-figure
+## Grande Número tw-figure
 
-O mais simples e mais potente: colocar um número dramático no tamanho máximo, com contraponto anterior/posterior contando uma virada. Ideal para abrir o artigo com um "sledgehammer stat" (número-martelo).
+A forma mais simples e poderosa: colocar um número dramático em destaque para mostrar uma transformação por contraste. Ideal para ser o "dado de impacto" (sledgehammer stat) de abertura.
 
 ```tw-figure
-67 mil → 870 mil / ping
-Preço de venda estocado da Chenggong Habitação Nacional de Taipé em 1985, ao preço médio de corretoras em 2026 — o mesmo endereço, cerca de 13 vezes mais
-Plataforma de corretoras de Registro de Preços Reais (Chenggong Habitação Nacional)
+67 mil → 870 mil / pyeong
+Preço de venda de liquidação do Conjunto Habitacional de Chenggong (Cheng Kung) em 1985 vs. preço médio de imobiliárias em 2026 — o mesmo endereço, cerca de 13 vezes mais caro.
+Plataforma de registro de preços reais (Conjunto Habitacional de Chenggong)
 ```
 
-## Grupo de dados tw-stat
+## Grupo de Dados tw-stat
 
-Quando um parágrafo enfia três ou quatro números-chave lado a lado, em vez de uma frase comprida, melhor alinhar como uma fileira de cartões para o leitor varrer num golpe de olho.
+Quando um parágrafo contém três ou quatro números-chave paralelos, em vez de escrever uma frase longa, é melhor organizá-los em uma linha de cartões para que o leitor possa escanear tudo rapidamente.
 
 ```tw-stat
 174.891 unidades | Habitação pública construída diretamente pelo governo | 1976–1999
-390 mil+ unidades | Total de habitação pública em sentido amplo | Até a revogação em 2015
-84,4% | Taxa de propriedade de moradia própria em Taiwan | 2024
-Fonte: Comunicado do Yuan Executivo sobre revogação da Lei de Habitação Nacional, Plataforma de Informação Imobiliária do Ministério do Interior
+Mais de 390 mil unidades | Total de habitação pública em sentido amplo | Até a abolição em 2015
+84,4% | Taxa de propriedade de residência própria em Taiwan | 2024
+Fonte: Comunicado de imprensa do Gabinete da Administração sobre a abolição da Lei de Habitação Nacional, Plataforma de Informações Imobiliárias do Ministério do Interior
 ```
 
-Módulos editoriais com dados (grupo de dados, cartão de comparação, eixo de política) devem exibir `Fonte:` igual aos módulos de gráfico. A auditoria de todo o site em 2026-07 descobriu que os módulos vigiados pelo portão automático tinham taxa de citação de fonte de 100%; justamente os três módulos de alta frequência não vigiados é que "corriam nus" em 40% dos exemplos. Agora eles também entraram no portão viz-health.
+Módulos de edição que contêm dados (grupos de dados, cartões de comparação, eixos de política) devem incluir `Fonte:` assim como os módulos de gráficos. Uma auditoria em todo o site em julho de 2026 descobriu que a taxa de indicação de fonte nos módulos monitorados automaticamente era de 100%, enquanto nos três módulos de alta frequência não monitorados, 40% dos exemplos estavam sem fonte. Agora, eles também entraram no gatilho viz-health.
 
-## Cartão de comparação tw-versus
+## Cartão de Comparação tw-versus
 
-Dois regimes, duas posições, ou dois estados anterior/posterior comparados ponto a ponto. Esquerda cor quente, direita cor fria, um "vs" no meio, para a diferença ser lida linha a linha.
+Comparação ponto a ponto entre dois sistemas, duas posições ou dois estados temporais. Cores quentes à esquerda, cores frias à direita, com um "vs" no meio, permitindo ler as diferenças linha por linha.
 
 ```tw-versus
-Guózhái de Taiwan | Juūk de Hong Kong
-Governo subsidia, vende barato ao morador | Governo subsidia, vende barato ao morador
-Após morar 1 ano, pode revender a preço de mercado | Revenda no mercado aberto exige primeiro "pagar o valor do terreno"
-Valorização fica quase toda com o indivíduo | Valorização devolvida ao erário na proporção do desconto original
-Estoque público perdido de uma vez | Vantagem pública recuperável
-Fonte: Gazeta do Yuan Legislativo, Comitê de Habitação de Hong Kong
+Habitação Pública de Taiwan | Habitação de Subsídio de Hong Kong (HOS)
+Subsídio governamental, venda barata aos moradores | Subsídio governamental, venda barata aos moradores
+Pode ser revendida pelo preço de mercado após um ano | Revenda no mercado aberto exige "compensação do valor da terra"
+A quase totalidade da valorização pertence ao indivíduo | A valorização é recuperada pelo tesouro público proporcionalmente ao desconto original
+Perda única do estoque público | O governo recupera o benefício concedido
+Fonte: Boletim do Legislativo, Comissão de Habitação de Hong Kong
 ```
 
-## Barras de proporção tw-bars
+## Barra de Proporção tw-bars
 
-Comparação ou ranking de poucas categorias; o comprimento da barra horizontal escala automaticamente pelo valor, o máximo preenche a largura. Módulos de dados lembram de adicionar uma linha final `Fonte:`, que vira automaticamente a nota de rodapé.
+Comparação de valores ou rankings para poucas categorias. O comprimento das barras horizontais escala automaticamente conforme o valor, com o valor máximo preenchendo a largura. Lembre-se de adicionar uma linha de `Fonte:` ao final do módulo de dados; ela se tornará automaticamente a nota de fonte abaixo.
 
 ```tw-bars
 Nacional 2014 | 8,41 vezes
 Nacional 2024 | 10,76 vezes
 Taipé 2024 | 16,60 vezes | Pico histórico
-Fonte: Plataforma de Informação Imobiliária do Ministério do Interior, Centro de Pesquisa Imobiliária da Universidade Nacional Chengchi
+Fonte: Plataforma de Informações Imobiliárias do Ministério do Interior, Centro de Pesquisa Imobiliária da Universidade de Política Nacional (NCCU)
 ```
 
-## Gráfico de grade (waffle) tw-waffle
+## Gráfico de Waffle tw-waffle
 
-Composição parte-versus-todo em proporção; cem quadradinhos representam cem por cento, mais intuitivo que pizza — você pode literalmente contar os quadradinhos. Adequado para dados "quanto cada categoria representa" somando aproximadamente 100.
+Composição de uma parte em relação ao todo. Cem quadrados representam 100%, sendo mais intuitivo que um gráfico de pizza — você pode realmente contar os quadrados. Ideal para dados onde a soma das categorias é aproximadamente 100.
 
 ```tw-waffle
-Composição da habitação de Viena (2023)
-Habitação social municipal | 21,9
-Habitação social com lucro limitado | 21,4
-Moradia própria | 20,4
-Aluguel privado | 36,3
-Fonte: Estatísticas de habitação do Governo de Viena (Stadt Wien)
+Composição Habitacional de Viena (2023)
+Habitação Social Municipal | 21,9
+Habitação Social com Lucro Limitado | 21,4
+Residência Própria | 20,4
+Aluguel Privado | 36,3
+Fonte: Estatísticas de Habitação da Prefeitura de Viena (Stadt Wien)
 ```
 
-## Eixo de política tw-timeline
+## Eixo de Política tw-timeline
 
-Encadeamento dos marcos institucionais ou de política, ligados por uma linha do tempo com nós. Atenção: isto é "auxílio visual", não substitui o fato de que o texto corrido não deve usar estilo annalístico ("1975..." como subtítulo).
+Contexto de marcos cruciais de um sistema ou política, conectados por uma linha do tempo de nós. Note que isto é um "auxílio visual"; não deve ser confundido com subtítulos cronológicos no corpo do texto (como usar "1975..." como título).
 
 ```tw-timeline
-1975 | Lei de Habitação Nacional entra em vigor | Governo constrói e vende, define "qualificação de comprador" em circuito fechado, subsídio não vaza
-2002 | Aquela parede é derrubada | Emenda revoga restrição de qualificação de comprador, Guózhái morado 1 ano pode ser vendido a qualquer um
-2015 | Lei de Habitação Nacional revogada | Razão oficial: taxa de propriedade já 85%, muda para só alugar, não vender, habitação social
-2026 | Taoyuan recoloca o portão | Habitação acessível: revenda não pode exceder preço original de aquisição
-Fonte: Gazeta do Yuan Legislativo, Comunicado do Yuan Executivo sobre revogação da Lei de Habitação Nacional
+1975 | Implementação da Lei de Habitação Nacional | O governo construía para vender, criando um ciclo fechado de "qualificação de comprador" para evitar vazamentos de subsídios.
+2002 | A barreira é derrubada | Reforma da lei remove restrições de qualificação; habitações públicas podem ser vendidas a qualquer pessoa após um ano.
+2015 | Abolição da Lei de Habitação Nacional | Razão oficial: taxa de residência própria atingiu 85%; transição para habitação social apenas para aluguel, não venda.
+2026 | Taoyuan reinstala o controle | Habitação acessível: a revenda não pode exceder o preço original de compra.
+Fonte: Boletim do Legislativo, Comunicado de imprensa do Gabinete da Administração sobre a abolição da Lei de Habitação Nacional
 ```
 
-## Cartão de citação tw-quote
+## Cartão de Citação tw-quote
 
-Quando uma frase sozinha carrega a tensão central do artigo, amplie-a num cartão de citação. Não coloque aspas você mesmo, o módulo coloca. A citação deve ser textual e verificável.
+Quando uma frase representa a tensão central de todo o artigo, amplie-a em um cartão de citação. Não é necessário adicionar aspas manualmente; o módulo as adicionará. A citação deve ser literal e verificável.
 
 ```tw-quote
-Uma casa de 30 milhões no preço de mercado vira casa de 60 a 70 milhões... roubar dos pobres para dar aos ricos, o Estado gasta dinheiro ajudando gente rica a reconstruir casa
-Lin Chih-chun | Advogado, 2025, criticando proposta "Estado financia renovação urbana da Chenggong Habitação Nacional"
+"Uma casa com valor de mercado de 30 milhões torna-se uma casa de 60 a 70 milhões... roubando dos pobres para ajudar os ricos, o Estado usa dinheiro público para ajudar os ricos a reformarem suas casas."
+Lin Chih-chun (林智群) | Advogado, crítica à proposta de "Estado financiando renovação urbana no Conjunto Habitacional de Chenggong" em 2025.
 ```
 
-## Chip de fonte tw-source
+## Barra de Fonte tw-source
 
-Concentrar as fontes de uma análise num chip discreto, ao lado do parágrafo. Credibilidade faz parte da curadoria — mídia digital de Taiwan frequentemente esquece de citar fonte, é onde podemos ser diferentes.
+Concentra as fontes de uma análise em um "chip" discreto ao lado do parágrafo. A credibilidade faz parte da curadoria — a mídia digital em Taiwan frequentemente esquece de citar fontes; este é um lugar onde podemos fazer diferente.
 
 ```tw-source
-Plataforma de Informação Imobiliária do Ministério do Interior, Registro de Preços Reais, Centro de Pesquisa Imobiliária da Universidade Nacional Chengchi, Gazeta do Yuan Legislativo, Comitê de Habitação de Hong Kong
+Plataforma de Informações Imobiliárias do Ministério do Interior, Registro de Preços Reais, Centro de Pesquisa Imobiliária da NCCU, Boletim do Legislativo, Comissão de Habitação de Hong Kong
 ```
 
-## Caixa de explicação tw-note
+## Caixa de Notas tw-note
 
-Metade da credibilidade do jornalismo de dados está em "como você calculou". Repórteres em data journalism usam blocos 【Explicação】 para detalhar método de cálculo e (nota) para marcar correções; transformamos essa convenção em módulo. Primeira linha escreve `Explicação`/`Método`/`Nota`/`Correção`/`Atualização` um deles; cada linha seguinte forma seu próprio parágrafo.
+Metade da credibilidade de um artigo de dados reside em "como você calculou". Repórteres usam blocos de [Explicação] para detalhar cálculos ou (Notas) para correções; nós transformamos essa convenção em um módulo. A primeira linha deve ser uma de: `Explicação`／`Método`／`Nota`／`Correção`／`Atualização`. Cada linha subsequente é um parágrafo independente.
 
 ```tw-note
 Explicação
-O "índice de envelhecimento" desta página = população ≥ 65 anos ÷ população 0–14 anos × 100. Igual a 100 significa idosos e crianças em número igual; quanto maior o número, mais "cabeça pesada, pés leves" o lugar.
-Taxa de envelhecimento e índice de envelhecimento vêm das estatísticas de final de 2025 do Departamento de Administração Doméstica do Ministério do Interior; análise completa dos 22 condados/cidades ver 〈Veja os 22 condados/cidades de Taiwan com dados〉.
+Nesta página, o "Índice de Envelhecimento" = (População com 65 anos ou mais ÷ População de 0–14 anos) × 100. Um valor de 100 significa que há tantos idosos quanto crianças; números mais altos indicam uma região com estrutura populacional "pesada no topo".
+As taxas de envelhecimento e o índice de envelhecimento foram extraídos das estatísticas do Departamento de Registro Civil do Ministério do Interior no final de 2025; a análise completa dos 22 condados/cidades pode ser vista em 〈Ver Taiwan através de Dados: Os 22 Condados e Cidades〉.
 ```
 
-## Gráfico de linhas tw-line
+## Gráfico de Linha tw-line
 
-Quatro ou mais pontos no tempo para tendência, desenhado em SVG inline; os limites superior/inferior do eixo y aparecem para o leitor ver o intervalo. O mais crucial: **gera automaticamente uma tabela de dados oculta**, para leitores de tela e rastreadores de IA lerem os valores brutos. O gráfico é para pessoas, a tabela é para máquinas, ambas da mesma fonte.
+Tendências com quatro ou mais pontos temporais, desenhados como uma linha usando SVG inline. Os limites do eixo Y são indicados para mostrar a amplitude. O ponto crucial é que ele **gera automaticamente uma tabela oculta**, permitindo que leitores de tela e rastreadores de IA leiam os dados brutos. O gráfico é para humanos; a tabela é para máquinas. Ambos têm a mesma origem.
 
 ```tw-line
-Subida de dez anos da razão preço-renda nacional (vezes)
+Aumento de dez anos na relação preço da habitação/rendimento (vezes)
 Ano | Nacional
 2014 | 8,41
 2016 | 9,32
@@ -149,89 +149,89 @@ Ano | Nacional
 2020 | 9,20
 2022 | 9,61
 2024 | 10,76
-Base: ponto de partida 2014 | 8,41
-Fonte: Centro de Pesquisa Imobiliária da Universidade Nacional Chengchi, Plataforma de Informação Imobiliária do Ministério do Interior
+Referência: Ponto de partida em 2014 | 8,41
+Fonte: Centro de Pesquisa Imobiliária da NCCU, Plataforma de Informações Imobiliárias do Ministério do Interior
 ```
 
-O gráfico de linhas também suporta **linha de base**: adicione uma linha `Base: rótulo | valor`, vira tracejada, sem extremidades, só um rótulo, visualmente separada da série medida. O leitor não confunde um limiar fixo com um dado medido.
+O gráfico de linha também suporta uma **linha de referência**: adicione uma linha `Referência: Rótulo | Valor`, que será desenhada como uma linha tracejada sem terminais, apenas com um rótulo, distinguindo-se visualmente da série medida. Isso evita que o leitor confunda um limite fixo com um dado medido.
 
-## Gráfico de inclinação (slope) tw-slope
+## Gráfico de Inclinação tw-slope
 
-Quando só há "dois pontos no tempo", o gráfico de linhas desperdiça o meio em branco. O slope liga as duas pontas direto; quem subiu mais forte, quem ultrapassou quem, se vê num golpe. Adicionar `*` no começo do rótulo destaca aquela linha; as demais viram cinza de contexto.
+Quando você tem apenas "dois pontos temporais", um gráfico de linha desperdiçaria o espaço vazio central. O gráfico de inclinação permite que a inclinação da conexão entre os dois pontos fale por si: quem subiu drasticamente, quem ultrapassou quem, tudo num relance. Adicionar `*` ao início de um rótulo destaca essa linha; as demais tornam-se cinzas para servir de contexto.
 
 ```tw-slope
-Razão preço-renda: quem subiu mais forte em dez anos (vezes)
+Relação preço da habitação/rendimento: Quem subiu mais em dez anos (vezes)
 2014 | 2024
 Nacional | 8,41 | 10,76
 *Taipé | 12,0 | 16,60
-Fonte: Plataforma de Informação Imobiliária do Ministério do Interior, Centro de Pesquisa Imobiliária da Universidade Nacional Chengchi
+Fonte: Plataforma de Informações Imobiliárias do Ministério do Interior, Centro de Pesquisa Imobiliária da NCCU
 ```
 
-## Mapa de calor tw-heatmap
+## Mapa de Calor tw-heatmap
 
-Região×indicador, ou ano×categoria, matriz de comparação. Cada coluna normalizada independentemente em intensidade de cor; valor maior = mais quente. Ele próprio já é uma tabela HTML, logo nativamente legível por IA — por isso o heatmap no nosso sistema ganha de "uma imagem colorida".
+Comparação matricial de Região × Indicador ou Ano × Categoria. Cada coluna é normalizada individualmente em intensidade de cor; quanto maior o número, mais quente a cor. É essencialmente uma tabela HTML, sendo nativamente legível por IA — esta é a razão pela qual o mapa de calor é superior a "uma imagem colorida" em nosso sistema.
 
 ```tw-heatmap
-Condado/Cidade | Razão preço-renda (vezes) | Taxa de esforço hipotecário (%)
+Condado/Cidade | Relação preço/rendimento (vezes) | Taxa de esforço hipotecário (%)
 Taipé | 16,60 | 63,9
 Novo Taipé | 13,03 | 56,9
 Taichung | 11,11 | 48,0
 Taoyuan | 9,0 | 40,0
-Fonte: Plataforma de Informação Imobiliária do Ministério do Interior
+Fonte: Plataforma de Informações Imobiliárias do Ministério do Interior
 ```
 
-## Gráfico de pontos tw-dot
+## Gráfico de Pontos tw-dot
 
-Gráficos de barras comparam "quantidade", gráficos de pontos mostram "distribuição": todos os pontos caem na mesma escala, você vê quem está agrupado, quem são os valores atípicos. Uma coluna com um valor é um dot strip; com dois valores desenha-se um intervalo "daqui até ali"; com três valores (`estimativa pontual | limite inferior | limite superior`) desenha-se ao estilo de pesquisas de opinião "estimativa pontual + faixa de incerteza". A margem de erro de ±3% não deve ser ignorada — esta é a honestidade que mais falha em anos eleitorais. `*` também pode ser usado para enfatizar.
+Enquanto o gráfico de barras foca na "quantidade", o gráfico de pontos foca na "distribuição": todos os pontos caem na mesma régua, permitindo ver quem está agrupado e quem é um valor atípico (_outlier_). Uma linha com um valor é um _dot strip_; dois valores criam um intervalo "de aqui até ali"; três valores (`Estimativa | Limite Inferior | Limite Superior`) criam uma estimativa de pesquisa com margem de erro. Um erro amostral de ±3% não deve ser ignorado; esta é a honestidade que mais falha em anos eleitorais. O `*` também pode ser usado para destaque.
 
 ```tw-dot
-Os dois extremos da taxa de envelhecimento: dos condados/cidades mais jovens aos mais velhos (proporção de 65 anos ou mais, %)
-Hsinchu County | 15.08 | O mais jovem de Taiwan
-Taoyuan | 16.72
-Taichung | 17.40
-New Taipei | 19.95
-Tainan | 20.48
-Kaohsiung | 20.79
-*Chiayi County | 24.11 | Índice de envelhecimento mais alto de Taiwan
-*Taipei | 24.18 | O mais alto de Taiwan
-Fonte: Departamento de Administração Doméstica do Ministério do Interior, final de 2025
+Os extremos do envelhecimento: Condados/cidades do mais jovem ao mais velho (% de população com 65 anos ou mais)
+Hsinchu | 15,08 | Mais jovem de Taiwan
+Taoyuan | 16,72
+Taichung | 17,40
+Novo Taipé | 19,95
+Tainan | 20,48
+Kaohsiung | 20,79
+*Chiayi | 24,11 | Maior índice de envelhecimento de Taiwan
+*Taipé | 24,18 | Mais velho de Taiwan
+Fonte: Departamento de Registro Civil do Ministério do Interior, final de 2025
 ```
 
-## Barras empilhadas tw-stack
+## Barras Empilhadas tw-stack
 
-Waffle serve para "composição de um todo"; barras empilhadas servem para **comparar composição entre várias linhas** — cada linha normalizada a 100%, segmentos largos recebem o valor escrito dentro da faixa de cor.
+O gráfico de waffle é bom para a composição de "um todo"; as barras empilhadas são ideais para **comparar composições entre várias linhas** — cada linha é normalizada automaticamente para 100%, e se o parágrafo for largo o suficiente, os valores aparecerão dentro dos blocos de cor.
 
 ```tw-stack
-Três referendos nucleares: Sim vs Não (% votos válidos)
+Três referendos sobre energia nuclear: Sim vs. Não (% de votos válidos)
 Referendo | Sim | Não
-2018 Nuclear para energia verde | 59 | 41
-2021 Reiniciar Quarta Usina | 47 | 53
-2025 Extensão da Terceira Usina | 74 | 26
-Fonte: Resultados oficiais dos três referendos da Comissão Eleitoral Central
+2018 Manter Nuclear para Verde | 59 | 41
+2021 Reiniciar Nucler IV | 47 | 53
+2025 Prorrogar Nuclear III | 74 | 26
+Fonte: Resultados oficiais da Comissão Eleitoral Central para os três referendos
 ```
 
 ## Pirâmide tw-pyramid
 
-Barras costas com costas, dois campos à esquerda e à direita, rótulo compartilhado no meio; clássico da demografia. Aqui olhamos o "cabeça pesada, pés leves" de seis condados/cidades: esquerda crianças, direita idosos; comparando os dois lados, o envelhecimento deixa de ser percentual abstrato.
+Barras espelhadas, com um grupo de cada lado e rótulos compartilhados no centro; é o gráfico clássico da demografia. Aqui, usamos para ver o "desequilíbrio" em seis cidades/condados: à esquerda estão as crianças, à direita os idosos; ao comparar os dois lados, o envelhecimento deixa de ser uma porcentagem abstrata.
 
 ```tw-pyramid
-Cabeça pesada, pés leves: proporção população jovem vs idosa em seis condados/cidades (%)
-Condado/Cidade | 0–14 anos | ≥ 65 anos
-Condado de Hsinchu | 14,80 | 15,08
+Desequilíbrio: Proporção de população infantil vs. idosa em seis regiões (%)
+Região | 0–14 anos | 65 anos ou mais
+Hsinchu | 14,80 | 15,08
 Taoyuan | 13,13 | 16,72
 Taichung | 12,75 | 17,40
 Taipé | 11,97 | 24,18
 Keelung | 9,28 | 22,28
-Condado de Chiayi | 8,27 | 24,11
-Fonte: Departamento de Administração Doméstica do Ministério do Interior, final de 2025; proporção jovem estimada por taxa de envelhecimento ÷ índice de envelhecimento × 100
+Chiayi | 8,27 | 24,11
+Fonte: Departamento de Registro Civil do Ministério do Interior, final de 2025; proporção infantil calculada via (Taxa de envelhecimento ÷ Índice de envelhecimento) × 100
 ```
 
-## Mapa de ladrilhos tw-tiles
+## Mapa de Blocos tw-tiles
 
-O mapa coroplético de Taiwan tem dois vícios velhos: Hualien e Taitung grandes demais roubam peso visual; Taiwan desenhado à mão por IA vive virando "entre azeitona e batata". O mapa de ladrilhos arranja os 22 condados/cidades em tijolos de mesmo tamanho (layout fixo no sistema, respeitando posições relativas reais); cada ladrilho pesa igual, o número escrito em cima. A forma está sempre certa, porque simplesmente não desenha forma.
+Os mapas coropléticos de Taiwan têm dois problemas antigos: a área de Hualien e Taitung é tão grande que rouba o peso visual, e as formas de Taiwan desenhadas por IA muitas vezes parecem "algo entre uma oliva e uma batata". O mapa de blocos organiza os 22 condados/cidades em blocos de tamanhos iguais (o layout é fixo no sistema, seguindo a posição relativa real), cada bloco tem o mesmo peso e os números são escritos diretamente neles. A forma está sempre correta porque não desenhamos formas geográficas.
 
 ```tw-tiles
-Taxa de envelhecimento dos 22 condados/cidades de Taiwan (população ≥ 65 anos, %)
+Taxa de envelhecimento nos 22 condados/cidades de Taiwan (% de população com 65 anos ou mais)
 Taipé | 24,18
 Novo Taipé | 19,95
 Taoyuan | 16,72
@@ -241,120 +241,133 @@ Kaohsiung | 20,79
 Keelung | 22,28
 Hsinchu | 16,16
 Chiayi | 19,90
-Condado de Hsinchu | 15,08
-Condado de Miaoli | 20,23
-Condado de Changhua | 20,37
-Condado de Nantou | 22,66
-Condado de Yunlin | 21,76
-Condado de Chiayi | 24,11
-Condado de Pingtung | 21,84
-Condado de Yilan | 20,77
-Condado de Hualien | 21,52
-Condado de Taitung | 20,93
-Condado de Penghu | 21,03
-Condado de Kinmen | 19,69
-Condado de Lienchiang | 17,14
-Fonte: Departamento de Administração Doméstica do Ministério do Interior, final de 2025
+Hsinchu | 15,08
+Miaoli | 20,23
+Changhua | 20,37
+Nantou | 22,66
+Yunlin | 21,76
+Chiayi | 24,11
+Pingtung | 21,84
+Yilan | 20,77
+Hualien | 21,52
+Taitung | 20,93
+Penghu | 21,03
+Kinmen | 19,69
+Lienchiang | 17,14
+Fonte: Departamento de Registro Civil do Ministério do Interior, final de 2025
 ```
 
-## Gráfico de unidades (isotype) tw-iso
+## Gráfico de Unidades tw-iso
 
-"174.891 unidades" é número que se lê e esquece; nove bolinhas que se contam nos dedos não são. O isotype troca o número grande por "um símbolo = quantos" em unidades contáveis; é a lição dos repórteres que fazem reportagem sobre pesca de alto mar: transformar o número vasto sem sensação em unidade que o público sente. Símbolo só usa inteiros (não corta meio), valor exato escrito ao lado.
+"174.891 unidades" é um número que se esquece após a leitura; nove pontos que podem ser contados nos dedos não são. O gráfico de unidades substitui grandes números por unidades contáveis ("um símbolo = X"), uma técnica usada por repórteres em reportagens sobre pesca de alto mar: transformar números imensos e impessoais em unidades que o público consiga sentir. Usamos apenas números inteiros para os símbolos (sem meios símbolos) e o valor exato é escrito ao lado.
 
 ```tw-iso
-Quantas habitações públicas o governo construiu nestes 24 anos
-單位：● = 20.000 unidades
-Construção direta do governo | 174.891 unidades | 1976–1999
-Total habitação pública amplo | 390.000+ unidades | Até revogação em 2015
-Fonte: Comunicado do Yuan Executivo sobre revogação da Lei de Habitação Nacional
+Quantas habitações públicas foram construídas nestes 24 anos
+Unidade: ● = 20.000 unidades
+Construção direta pelo governo | 174.891 unidades | 1976–1999
+Total de habitação pública (amplo) | Mais de 390.000 unidades | Até a abolição em 2015
+Fonte: Comunicado de imprensa do Gabinete da Administração sobre a abolição da Lei de Habitação Nacional
 ```
 
-## Arco de assentos tw-arc
+## Arco de Assentos tw-arc
 
-A composição de assentos do parlamento tem seu gráfico próprio: meia-circunferência de pontos, um assento = um ponto, partidos na ordem listada formando setores contíguos. Pizza compara ângulo (olho humano é ruim nisso); arco de assentos deixa você contar pontos, a linha da maioria desenhada exatamente onde deve. Aqui usamos o resultado da eleição legislativa de 2024: 113 assentos, três partidos sem maioria, aquela linha tracejada é o ponto de partida de todo o cabo de guerra do grande recall posterior. Atenção: é gráfico de parlamento; eleição de 22 prefeitos de condado/cidade tipo "um distrito um vencedor" usa o mapa de ladrilhos abaixo.
+A composição parlamentar tem seu próprio gráfico dedicado: uma matriz de semicírculo, onde cada assento é um ponto e os partidos são organizados em setores contínuos conforme sua ordem. Enquanto o gráfico de pizza compara ângulos (algo que o olho humano não faz bem), o arco de assentos permite contar pontos diretamente, com a linha da maioria absoluta desenhada exatamente onde deve estar. Aqui usamos o resultado das eleições legislativas de 2024: 113 assentos, sem maioria para nenhum dos três partidos; aquela linha tracejada é o ponto de partida para toda a tensão política subsequente. Note que este é um gráfico parlamentar: para eleições de prefeitos/magistrados de 22 condados (onde há "um vencedor por distrito"), deve-se usar o mapa de blocos abaixo.
 
 ```tw-arc
-Assentos do Yuan Legislativo 2024: três partidos sem maioria (113 assentos)
-過半：57
+Assentos do Legislativo em 2024: Sem maioria para nenhum partido (113 assentos)
+Maioria absoluta: 57
 KMT | 52
 DPP | 51
 TPP | 8
-Independentes | 2 | Tendência pan-azul
+Independentes | 2 | Tendência Pan-Azul
 Fonte: Comissão Eleitoral Central
 ```
 
-## Grade de pequenos múltiplos tw-multiples
+## Grade de Múltiplos Pequenos tw-multiples
 
-Uma figura espremendo cinco linhas vira macarronada; pequenos múltiplos dão a cada linha sua própria celula, **todas as células compartilham a mesma régua**, para as formas serem comparáveis. Aqui usamos as três razões enfermeiro-paciente por turno: o heatmap (acima) dá a matriz exata; pequenos múltiplos dão a forma "todo nível sobe madrugada adentro, o nível de base sobe mais íngreme". Mesmos dados, perguntas diferentes, gráfico diferente.
+Colocar cinco linhas em um único gráfico faz com que elas se embaralhem como espaguete; o módulo de múltiplos pequenos separa cada linha em sua própria pequena grade, onde **todas as grades compartilham a mesma régua**, permitindo a comparação direta das formas. Aqui usamos o rácio enfermeiro-paciente em três turnos: o mapa de calor (acima) fornece uma matriz precisa, enquanto os múltiplos pequenos mostram a "forma" — como cada nível sobe em direção à madrugada, com a base subindo mais abruptamente. Com os mesmos dados, faça perguntas diferentes e escolha gráficos diferentes.
 
 ```tw-multiples
-Quanto mais funda a noite, quanto mais base o hospital, mais camas um enfermeiro cuida (pessoas)
-Coluna: Turno | Razão enfermeiro-paciente
---- Centro médico
-Turno diurno | 6
-Turno vespertino | 9
-Turno noturno | 11
---- Hospital regional
-Turno diurno | 7
-Turno vespertino | 11
-Turno noturno | 13
---- *Hospital distrital
-Turno diurno | 10
-Turno vespertino | 13
-Turno noturno | 15
-Fonte: Anúncio do padrão de razão enfermeiro-paciente nos três turnos do Ministério da Saúde e Bem-Estar, 2024
+Quanto mais profunda a noite e mais básica a unidade hospitalar, mais pacientes um enfermeiro cuida (pessoas)
+Coluna: Turno | Rácio Enfermeiro-Paciente
+--- Centro Médico
+Manhã | 6
+Tarde | 9
+Noite | 11
+--- Hospital Regional
+Manhã | 7
+Tarde | 11
+Noite | 13
+--- *Hospital Distrital
+Manhã | 10
+Tarde | 13
+Noite | 15
+Fonte: Anúncio padrão do Ministério da Saúde e Bem-Estar sobre o rácio enfermeiro-paciente em três turnos, 2024
+```
+
+## Mapa Interativo Externo tw-map
+
+Os dezenove módulos acima são gráficos estáticos renderizados na construção; este é deliberadamente diferente: ele integra mapas interativos de código aberto projetados para serem "incorporados", como o [Mini Taiwan Pulse](/pt/technology/mini-taiwan-pulse-civic-tech), diretamente no artigo. Como isso coexiste com nosso princípio de "rastreadores de IA podem ler"? Através de duas camadas. A camada de texto está sempre na página: título, nome e link de cada perspectiva, fonte dos dados — humanos, leitores de tela e rastreadores de IA podem ler tudo. A camada do mapa não é carregada por padrão; o leitor só se conecta ao site externo ao clicar em "Carregar Mapa Interativo", portanto, antes do clique, esta página não faz nenhuma requisição a terceiros em seu nome.
+
+Quando usar: quando um texto fala sobre "onde as coisas estão distribuídas ou como elas se movem" e alguém já criou um mapa navegável com esses dados. Quando NÃO usar: para comparar taxas entre condados/cidades, use o mapa de blocos acima; os números precisam estar na página.
+
+```tw-map
+36 locais potenciais para energia eólica offshore, do mar de Novo Taipé ao mar de Pingtung, sendo 21 em frente à costa de Changhua
+Mar Ocidental: Zonas de potencial eólico offshore e turbinas terrestres | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Vista detalhada da costa de Changhua | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Fonte: Camada de locais potenciais para energia eólica offshore do Mini Taiwan Pulse (Migu) (acessado em 02-12-2026, total de 36 locais); Localização das turbinas terrestres © Contribuidores OpenStreetMap
 ```
 
 ## Como usar estes módulos
 
-Cada módulo se escreve no Markdown do artigo como um bloco ` ```tw-* `, colunas separadas por `|`; na build vira automaticamente o que você vê acima — o autor não escreve nenhum HTML ou JavaScript. Sintaxe completa, quando usar qual, como fazer cores e eixos sem induzir a erro, e checklist de visualização antes de publicar, tudo no [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md).
+Cada módulo é escrito como um bloco ` ```tw-* ` dentro do Markdown do artigo, usando `|` para separar colunas. Durante a construção, eles são automaticamente convertidos no que você vê acima — o autor não precisa escrever nenhum HTML ou JavaScript. A sintaxe completa, quando usar cada tipo, como configurar cores e eixos para não induzir ao erro, e a lista de verificação visual antes da publicação, estão todos no [graph.md](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/graph.md).
 
-Este sistema bebeu da filosofia editorial do veículo de narrativa visual [The Pudding](https://pudding.cool/) — pergunta antes dos dados, conclusão clara, anotação é protagonista — mas cresceu órgãos próprios do Taiwan.md: estático, multilíngue, legível por IA. O fio condutor do design está no [Relatório de Design do Sistema de Visualização](https://github.com/frank890417/taiwan-md/blob/main/reports/article-visualization-design-2026-06-06.md).
+Este sistema baseia-se na filosofia editorial do meio de narrativa visual [The Pudding](https://pudding.cool/) — a pergunta precede os dados, a conclusão deve ser clara, a atribuição é a protagonista — mas cresceu para se tornar um órgão próprio do Taiwan.md: estático, multilíngue e legível por IA. O contexto completo do design está no [Relatório de Design do Sistema de Visualização](https://github.com/frank890417/taiwan-md/blob/main/reports/article-visualization-design-2026-06-06.md).
 
-Para ver estes módulos entrelaçados na narrativa de um artigo profundo real, leia [Habitação Pública e Justiça Habitacional](/pt/society/public-housing-justice) — a maioria dos dados desta página vem da pesquisa daquele artigo.
+Para ver como estes módulos são intercalados na narrativa de um artigo real e profundo, leia [Habitação e Justiça Habitacional](/pt/society/public-housing-justice) — a maioria dos dados desta página provém daquela pesquisa.
 
-## Este sistema também está em evolução
+## Este sistema também está evoluindo
 
-A página que você lê agora é fruto de três rodadas de evolução. Já que é página que fala de linha do tempo, use o próprio módulo de eixo de política para contar a própria história:
+Esta página que você está vendo é o resultado de três ciclos de evolução. Como esta é uma página sobre linhas do tempo, usaremos o módulo de eixo de política para contar sua própria história:
 
 ```tw-timeline
-2026-06-06 | Nasce dez módulos | Após pesquisar classificação de gráficos do The Pudding e FT, nasce primeiro lote: número grande, cartão de comparação, barras de proporção, linhas
-2026-06-12 | Uma semana depois chega a dezessete | Acrescenta inclinação, pontos, empilhadas, pirâmide, mapa de ladrilhos, isotype; validador de pixels viz-shot nasce no mesmo dia, porque "markup existe" e "renderizou certo" são duas coisas
-2026-07-16 | Dezenove, e aprendeu a falar seis idiomas | Arco de assentos e pequenos múltiplos entram; "fonte de dados" e outras strings do sistema passam a ser renderizadas nas seis línguas, versão inglês/japonês do mapa de ladrilhos não vira mais barras compridas
-Fonte: Relatório de Design e Evolução do Sistema de Visualização do Taiwan.md (2026-06 a 2026-07, público no GitHub)
+2026-06-06 | Nascimento de dez módulos | Após estudar a taxonomia de gráficos do The Pudding e da FT, surgiram os primeiros: Grande Número, Cartão de Comparação, Barra de Proporção e Linha.
+2026-06-12 | Crescimento para dezessete em uma semana | Adição de Inclinação, Pontos, Empilhamento, Pirâmide, Mapa de Blocos e Unidades; o verificador de pixels viz-shot nasceu no mesmo dia, pois "a existência do markup" e "parecer correto" são coisas diferentes.
+2026-07-16 | Dezenove módulos, e agora fala seis idiomas | Adição do Arco de Assentos e Grade de Múltiplos Pequenos; strings de sistema como "Fonte" passaram a ser renderizadas em seis línguas; o mapa de blocos nas versões inglês e japonês não degrada mais para barras.
+Fonte: Relatório de Design e Evolução do Sistema de Visualização Taiwan.md (Junho 2026 a Julho 2026, público no GitHub)
 ```
 
-O foco da terceira rodada na verdade não foram novos tipos de gráfico, foi um check-up honesto. Auditoria de todo o site achou: módulos vigiados pelo portão automático, taxa de citação de fonte 100%; três módulos de alta frequência não vigiados, 40% "correndo nus". Regra escrita no guia editorial há dois meses, comportamento porém seguia totalmente o formato do instrumento; por isso desta vez alargamos o instrumento para ficar tão largo quanto a regra. Na mesma rodada também pegamos strings do sistema nas páginas inglês, japonês, coreano renderizando todas em chinês, até um caractere simplificado misturado em tag de acessibilidade sem ninguém notar. Para um sistema que afirma "fazer LLM ler dados de Taiwan em seis idiomas", esses cantos importam mais que feature nova.
+O foco do terceiro ciclo não foi novos tipos de gráficos, mas um honesto autoexame. Uma auditoria em todo o site descobriu: módulos monitorados automaticamente tinham 100% de indicação de fonte; os três módulos de alta frequência não monitorados estavam com 40% sem fonte. As normas estavam no guia de edição há dois meses, mas o comportamento seguia estritamente a forma dos instrumentos; por isso, desta vez, expandimos os instrumentos para serem tão amplos quanto as normas. No mesmo ciclo, detectamos que strings de sistema em páginas de inglês, japonês e coreano eram todas renderizadas em chinês — nem um único caractere simplificado misturado em etiquetas de acessibilidade foi notado. Para um sistema que afirma "permitir que LLMs leiam dados de Taiwan em seis idiomas", esses detalhes são mais importantes do que novas funcionalidades.
 
-Pesquisas recentes também deram lastro a esta rota: precisão de IA multimodal reconstruindo valores de gráfico a partir de imagem não é confiável; nós de texto é o que máquina lê de forma estável. É exatamente por isso que o mapa de ladrilhos escreve o número no ladrilho, cada gráfico traz uma tabela oculta. Processo completo de pesquisa e decisões de design no [Relatório Profundo de Pesquisa e Implementação do Sistema de Visualização v3.0](https://github.com/frank890417/taiwan-md/blob/main/reports/viz-module-evolution-2026-07-16.md).
+Pesquisas recentes também validam este caminho: a precisão de IAs multimodais ao reconstruir valores de gráficos a partir de imagens não é confiável; nós de texto são o que as máquinas realmente conseguem ler com estabilidade. Esta é a razão pela qual o mapa de blocos escreve os números diretamente nos blocos e cada gráfico inclui uma tabela oculta. O processo de pesquisa completo e as decisões de design estão no [Relatório de Pesquisa Profunda e Implementação do Sistema de Visualização v3.0](https://github.com/frank890417/taiwan-md/blob/main/reports/viz-module-evolution-2026-07-16.md).
 
-**Leitura complementar**:
+**Leituras recomendadas**:
 
-- [Habitação Pública e Justiça Habitacional](/pt/society/public-housing-justice) — A história completa por trás destes dados de habitação: como a habitação pública virou escada de ativos, fonte da maioria dos módulos desta página
-- [Veja os 22 condados/cidades de Taiwan com dados](/pt/geography/data-taiwan-22-cities) — Dados de envelhecimento do gráfico de pontos, pirâmide, mapa de ladrilhos e caixa de explicação vêm da análise completa dos 22 condados/cidades deste artigo
-- [Taiwan e o Debate Nuclear](/pt/society/taiwan-nuclear-debate) — A história completa daqueles três referendos das barras empilhadas: ganhou o debate, perdeu o sistema
-- [Lei de Saúde](/pt/society/medical-care-act) — A história completa daqueles números de razão enfermeiro-paciente dos três turnos dos pequenos múltiplos: a lei escreve quantas camas cuidar, não escreve se existem aquelas mãos
-- [Grande Recall](/pt/history/great-recall-movement-2024) — O depois daquela linha tracejada da maioria do arco de assentos: como o Yuan Legislativo de três partidos sem maioria chegou a 31 casos de recall
-- [Crise de Natalidade em Taiwan](/pt/society/taiwan-low-birth-rate-crisis) — Não conseguir comprar casa e não conseguir ter filhos, o outro lado da justiça intergeracional
+- [Habitação e Justiça Habitacional](/pt/society/public-housing-justice) — A história completa por trás destes dados habitacionais: como a habitação pública passou de moradia barata a uma escada de ativos; fonte da maioria dos módulos desta página.
+- [Ver Taiwan através de Dados: Os 22 Condados e Cidades](/pt/geography/data-taiwan-22-cities) — Todos os dados de envelhecimento usados nos gráficos de pontos, pirâmide e blocos desta página vêm da análise completa destes 22 condados/cidades.
+- [Discussões sobre Taiwan e Energia Nuclear](/pt/society/taiwan-nuclear-debate) — A história completa por trás dos três referendos nas barras empilhadas: vencer o debate, perder o sistema.
+- [Lei Médica](/pt/society/medical-care-act) — A história completa por trás dos números de rácio enfermeiro-paciente na grade de múltiplos pequenos: a lei pode dizer quantos pacientes um profissional cuida, mas não se há mãos para fazê-lo.
+- [Grande Revogação](/pt/history/great-recall-movement-2024) — O desdobramento da linha de maioria absoluta no arco de assentos: como o Legislativo sem maioria de nenhum dos três partidos chegou aos 31 casos de revogação.
+- [Crise de Baixa Natalidade em Taiwan](/pt/society/taiwan-low-birth-rate-crisis) — A incapacidade de comprar casas e de ter filhos, o outro lado da justiça geracional.
 
-## Créditos de imagem
+## Fontes das Imagens
 
-Este artigo usa 1 imagem licenciada CC, em cache em `public/article-images/society/`:
+Este artigo utiliza 1 imagem com licença Creative Commons, armazenada em `public/article-images/society/`:
 
-- [Horizonte residencial de Taipé (vista do Monte Elefante)](https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg) — Foto: Heeheemalu, 2026, CC BY-SA 4.0 (hero)
+- [Skyline Residencial de Taipé (Perspectiva de Xiangshan)](https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg) — Foto: Heeheemalu, 2026, CC BY-SA 4.0 (hero)
 
 ## Referências
 
-[^1]: [Plataforma de Informação Imobiliária do Ministério do Interior](https://pip.moi.gov.tw/Publicize/Info/E1050) — Razão preço-renda, taxa de esforço hipotecário, taxa de propriedade e outras estatísticas oficiais de habitação.
+[^1]: [Plataforma de Informações Imobiliárias do Ministério do Interior](https://pip.moi.gov.tw/Publicize/Info/E1050) — Estatísticas oficiais de habitação, como relação preço/rendimento, taxa de esforço hipotecário e taxa de propriedade.
 
-[^2]: [Centro de Pesquisa Imobiliária da Universidade Nacional Chengchi](https://rer.nccu.edu.tw/article/detail/2210058908437) — Indicadores anuais de acessibilidade habitacional, fonte da série nacional de razão preço-renda do gráfico de linhas e barras de proporção desta página.
+[^2]: [Centro de Pesquisa Imobiliária da NCCU](https://rer.nccu.edu.tw/article/detail/2210058908437) — Indicadores históricos de acessibilidade habitacional; fonte da série de relação preço/rendimento nacional nos gráficos de linha e barras desta página.
 
-[^3]: [Comunicado do Yuan Executivo sobre revogação da Lei de Habitação Nacional](https://www.ey.gov.tw/Page/9277F759E41CCD91/d4afaf10-ece5-4b4f-9482-35ce16bdc657) — Total acumulado de unidades de habitação pública (aprox. 390 mil+ unidades) e outros dados oficiais.
+[^3]: [Comunicado de imprensa do Gabinete da Administração sobre a abolição da Lei de Habitação Nacional](https://www.ey.gov.tw/Page/9277F759E41CCD91/d4afaf10-ece5-4b4f-9482-35ce16bdc657) — Dados oficiais como o número acumulado de unidades de habitação pública (aprox. 390 mil).
 
-[^4]: [Dados estatísticos populacionais do Departamento de Administração Doméstica do Ministério do Interior](https://www.ris.gov.tw/app/portal/346) — Taxa de população ≥ 65 anos e índice de envelhecimento por condado/cidade no final de 2025, fonte do gráfico de pontos, pirâmide, mapa de ladrilhos e caixa de explicação desta página; cadeia completa de verificação ver 〈[Veja os 22 condados/cidades de Taiwan com dados](/pt/geography/data-taiwan-22-cities)〉.
+[^4]: [Dados Estatísticos Populacionais do Departamento de Registro Civil do Ministério do Interior](https://www.ris.gov.tw/app/portal/346) — Proporção da população com 65 anos ou mais e índice de envelhecimento por condado/cidade no final de 2025; fonte dos dados para os gráficos de pontos, pirâmide, blocos e notas desta página; veja a cadeia completa de verificação em 〈[Ver Taiwan através de Dados: Os 22 Condados e Cidades](/pt/geography/data-taiwan-22-cities)〉.
 
-[^5]: [Comissão Eleitoral Central - Resultado do Caso 16 do Referendo de 2018 (PDF)](https://web.cec.gov.tw/api/file/0132581c-18b5-4951-bc24-3cc083924666.pdf) — Percentuais de Sim nos três referendos nucleares (59%/47%/74%) são resultados oficiais da Comissão Eleitoral; cadeia de verificação caso a caso ver 〈[Taiwan e o Debate Nuclear](/pt/society/taiwan-nuclear-debate)〉.
+[^5]: [Resultado do Referendo nº 16 de 2018 da Comissão Eleitoral Central (PDF)](https://web.cec.gov.tw/api/file/0132581c-18b5-4951-bc24-3cc083924666.pdf) — As porcentagens de aprovação nos três referendos nucleares (59%/47%/74%) são resultados oficiais da CEC; veja a cadeia de verificação por caso em 〈[Discussões sobre Taiwan e Energia Nuclear](/pt/society/taiwan-nuclear-debate)〉.
 
-[^6]: [CNA: Eleição legislativa de 2024 - três partidos sem maioria](https://www.cna.com.tw/news/aipl/202401130361.aspx) — Distribuição dos 113 assentos do arco de assentos (KMT 52, DPP 51, TPP 8, Independentes 2) é resultado oficial da Comissão Eleitoral; cadeia de verificação ver 〈[Grande Recall](/pt/history/great-recall-movement-2024)〉.
+[^6]: [CNA: Sem maioria para nenhum dos três partidos nas eleições legislativas de 2024](https://www.cna.com.tw/news/aipl/202401130361.aspx) — A distribuição de 113 assentos no arco de assentos (KMT 52, DPP 51, TPP 8, Independentes 2) é o resultado oficial da CEC; veja a cadeia de verificação em 〈[Grande Revogação](/pt/history/great-recall-movement-2024)〉.
 
-[^7]: [Anúncio do padrão de razão enfermeiro-paciente nos três turnos do Ministério da Saúde e Bem-Estar (2024)](https://www.mohw.gov.tw/) — Valores padrão dos três níveis × três turnos dos pequenos múltiplos; cadeia de verificação ver 〈[Lei de Saúde](/pt/society/medical-care-act)〉.
+[^7]: [Anúncio Padrão do Ministério da Saúde e Bem-Estar sobre o rácio enfermeiro-paciente (2024)](https://www.mohw.gov.tw/) — Valores padrão para os três níveis de turnos na grade de múltiplos pequenos; veja a cadeia de verificação em 〈[Lei Médica](/pt/society/medical-care-act)〉.

@@ -1,15 +1,15 @@
 ---
-title: 'Wang Kuan-hung: O treinador é o último nadador taiwanês a subir ao pódio de uma Asiada'
-description: 'Na final dos 200 m borboleta masculino da Asiada de Nagoia 2026, Wang Kuan-hung tocou a parede em 1 min 55 seg 05, conquistando a primeira medalha de ouro em natação masculina da história de Taiwan em Asiadas, e a segunda medalha de ouro em natação de Taiwan em 28 anos. Seu treinador à beira da piscina, Huang Chih-yung, foi medalhista de bronze em 1998 em Bangkok — o último nadador taiwanês a subir ao pódio de uma Asiada — e os dois conectaram a mesma linha.'
+title: 'Wang Kuan-hung: O treinador foi o último nadador taiwanês a subir ao pódio dos Jogos Asiáticos'
+description: 'Na final dos 200 metros borboleta masculino nos Jogos Asiáticos de Nagoya 2026, Wang Kuan-hung tocou a parede em 1:55.05, conquistando a primeira medalha de ouro masculina da natação de Taiwan na história dos Jogos Asiáticos, e a segunda medalha de ouro na natação asiática após um intervalo de 28 anos. Antes da prova, ele sofria de uma inflamação aguda nos tendões da cintura que quase o impedia de fazer esforço; à beira da piscina, seu treinador Huang Chih-yung era o medalhista de bronze dos Jogos Asiáticos de Bangkok em 1998, o último nadador masculino taiwanês a subir ao pódio asiático. Ele dedicou esta medalha de ouro ao seu treinador, conectando as trajetórias de mestre e aprendiz.'
 date: 2026-10-12
 category: 'People'
 tags:
   [
-    'Pessoas',
+    'Personalidades',
     'Wang Kuan-hung',
     'Natação',
-    'Asiada',
-    'Asiada de Nagoia',
+    'Jogos Asiáticos',
+    'Jogos Asiáticos de Nagoya',
     'Huang Chih-yung',
     'Esportes de Taiwan',
   ]
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:43+08:00'
+translatedAt: '2026-12-02T15:13:17.954496+00:00'
 ---
 
 # Wang Kuan-hung: O treinador é o último nadador taiwanês a subir ao pódio de uma Asiada

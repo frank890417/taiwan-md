@@ -1,15 +1,15 @@
 ---
-title: 'Robert Swinhoe: Wenn ein Diplomat zum Naturforscher wird'
-description: '1856 landete ein 19-jähriger britischer Übersetzer an der Westküste Taiwans und notierte dort den ersten Vogel, den er sah. Vier Jahre später veröffentlichte er 52 wissenschaftliche Aufsätze und brachte die Welt erstmals darauf auf, welche Lebewesen auf dieser Insel lebten. Mit 41 Jahren starb er in London – doch die Arten, die er benannte, leben bis heute in den taiwanesischen Wäldern.'
+title: 'Robert Swinhoe: Vom Diplomaten zum Naturforscher'
+description: 'Britischer Diplomat und Naturforscher, betrat Formosa erstmals im Alter von 19 Jahren als Dolmetscher, wurde 1860 erster britischer Vizekonsul in Formosa, 1865 zum Konsul befördert. In seinen rund vier Jahren auf der Insel veröffentlichte er 52 wissenschaftliche Arbeiten, dokumentierte 227 Vogelarten, fast 40 Säugetierarten und 246 Pflanzenarten und machte der Welt erstmals die Tier- und Pflanzenwelt der Insel bekannt. Zeitgenössische Ornithologen priesen ihn als „einen der erfolgreichsten naturkundlichen Entdecker der Geschichte“. Vier Säugetierarten und fünfzehn Vogelarten wurden nach ihm benannt, darunter der Blaubauchfasan und die Chinesische Weichschildkröte; 1877 starb er in London im Alter von nur 41 Jahren.'
 date: 2026-04-12
 category: 'People'
 tags:
   [
     'Naturkunde',
-    'britischer Konsul',
+    'Britischer Konsul',
     'Naturgeschichte',
     'Vögel',
-    'endemische Arten',
+    'Taiwan-Endemiten',
     'Hafenöffnung und Handel',
     '19. Jahrhundert',
   ]
@@ -19,16 +19,18 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: ''
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/史溫侯.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:50b13c3a31e0a1c0'
-sourceBodyHash: 'sha256:e6b263814c7b1995'
-translatedAt: '2026-09-16T11:57:45+08:00'
+sourceCommitSha: 'fce3f18534'
+sourceContentHash: 'sha256:38dbb4ed46592a20'
+sourceBodyHash: 'sha256:6175f72a885c5908'
+translatedAt: '2026-11-28T01:13:00.532032+00:00'
 ---
 
-# Robert Swinhoe: Wenn ein Diplomat zum Naturforscher wird
+# Robert Swinhoe: Vom Diplomaten zum Naturforscher
 
-> **30-Sekunden-Überblick:** Robert Swinhoe (1836–1877), britischer Konsul in Fujing. Während seiner etwa vierjährigen Zeit in Taiwan veröffentlichte er 52 wissenschaftliche Aufsätze über die Insel, dokumentierte 227 Vogelarten, 40 Säugetiere und 246 Pflanzen. Der zeitgenössische Ornithologe P. L. Sclater bezeichnete ihn als „einen der erfolgreichsten natürlichen Forschungsreisenden aller Zeiten“. Er starb mit 41 Jahren, doch die Arten, die er benannte – von der Blausteißtukanen- bis zur seltensten Schildkröte der Welt – leben bis heute auf dieser Insel (und in ihren wissenschaftlichen Namen).
+> **30-Sekunden-Überblick:** Robert Swinhoe (1836–1877), erster britischer Konsul in Formosa. Er hielt sich insgesamt etwa vier Jahre auf Taiwan auf, veröffentlichte 52 wissenschaftliche Arbeiten über die Insel und dokumentierte 227 Vogelarten, 40 Säugetierarten und 246 Pflanzenarten. Der zeitgenössische Ornithologe P. L. Sclater bezeichnete ihn als „einen der erfolgreichsten naturkundlichen Entdecker der Geschichte“. Er starb mit 41 Jahren an einer Krankheit, doch die von ihm benannten Arten – vom taiwanischen Endemiten Blaubauchfasan bis zur weltweit am stärksten gefährdeten Chinesischen Weichschildkröte – leben bis heute auf dieser Insel (und in ihren wissenschaftlichen Namen) weiter.
 
 ---
 

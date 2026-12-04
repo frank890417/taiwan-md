@@ -27,12 +27,14 @@
  * Usage: node scripts/core/generate-redirects.mjs
  */
 
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync, readFileSync } from 'node:fs';
 import { readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGUAGES } from '../../src/config/languages.mjs';
+import { dupLangSplatRules } from './lib/dup-lang-redirects.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -85,25 +87,10 @@ const isAliasOwned = (source) =>
   ALIAS_OWNED.has(source.replace(/\/$/, '')) ||
   ALIAS_OWNED.has(decodeURIComponent(source).replace(/\/$/, ''));
 
-// 抄自 scripts/core/generate-lang-switch-map.mjs 的 CATEGORY_FOLDER_TO_SLUG
-// （category 資料夾 → URL slug 對照表）。folder 不在表內時 fallback 用
-// folder.toLowerCase()，跟 generate-lang-switch-map.mjs / generate-api.js
-// 既有 route 產生邏輯一致（例如 Politics folder 不在表內，但 lowercase 剛好
-// 就是正確 slug）。
+// category 資料夾 → URL slug：src/config/categories.mjs；Resources 不是文章分類，只在這裡補。
+// folder 不在表內時 fallback 用 folder.toLowerCase()，跟 generate-api.js 一致。
 const CATEGORY_FOLDER_TO_SLUG = {
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-  About: 'about',
+  ...FOLDER_TO_CATEGORY,
   Resources: 'resources',
 };
 
@@ -397,12 +384,17 @@ async function main() {
       ? `\n# ═══ 資料驅動條目（由 reports/404-monitor/latest.json 產生，見 scripts/core/generate-redirects.mjs）═══\n${dataDrivenLines.join('\n')}\n`
       : '';
 
-  const output = `${manualBlock}${dataDrivenBlock}`;
+  // 萬用字元規則放最後，前面的逐條規則先比對。只進 public/_redirects。
+  const splatLines = dupLangSplatRules(NON_DEFAULT_ENABLED_LANGS);
+  const splatBlock = `\n# ═══ 語言碼貼兩次整族（scripts/core/lib/dup-lang-redirects.mjs）═══\n${splatLines.join('\n')}\n`;
+
+  const output = `${manualBlock}${dataDrivenBlock}${splatBlock}`;
   await writeFile(OUT_PATH, output);
 
-  // 4b. Astro config 版本（部署平台真相：GitHub Pages，_redirects 不被支援。
-  // astro.config.mjs 讀這份 JSON 生成 meta-refresh + canonical stub 頁——
-  // GH Pages 上唯一的原生 redirect 路徑。只收 HTML 導覽路徑：帶副檔名的
+  // 4b. Astro config 版本（寫的時候部署在 GitHub Pages，不讀 _redirects，
+  // astro.config.mjs 讀這份 JSON 生成 meta-refresh + canonical stub 頁是唯一的
+  // 原生 redirect 路徑。2026-11-29 起正式站在 Cloudflare，上面寫出的
+  // public/_redirects 也會被讀，兩層並存。只收 HTML 導覽路徑：帶副檔名的
   // 資產請求不會跟 meta-refresh，交給真檔案處理）
   const astroRedirects = {};
   const parseRuleLine = (line) => {
@@ -423,7 +415,7 @@ async function main() {
   for (const line of manualBlock.split('\n')) {
     if (line.startsWith('#') || !line.trim()) continue;
     const rule = parseRuleLine(line);
-    if (rule && !/\.[a-z0-9]{2,5}$/i.test(rule[0])) {
+    if (rule && !rule[0].includes('*') && !/\.[a-z0-9]{2,5}$/i.test(rule[0])) {
       astroRedirects[dec(rule[0])] = dec(rule[1]);
     }
   }
@@ -441,6 +433,7 @@ async function main() {
   const totalRuleCount = manualCount + kept.length;
 
   console.log(`   manual 條目：${manualCount} 條`);
+  console.log(`   萬用字元規則（語言碼貼兩次）：${splatLines.length} 條`);
   console.log(
     `   資料驅動候選（latest.json top_paths）：${topPaths.length} 條`,
   );

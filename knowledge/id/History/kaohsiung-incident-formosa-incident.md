@@ -1,6 +1,6 @@
 ---
-title: 'Insiden Belle Island'
-description: 'Sidang militer yang seharusnya menyebabkan gerakan oposisi runtuh, secara tak terduga menjadi film propaganda paling kuat dalam demokratisasi Taiwan melalui siaran publik.'
+title: 'Peristiwa Formosa (Kaohsiung Incident)'
+description: 'Sebuah pengadilan militer yang seharusnya menghancurkan gerakan oposisi, justru menjadi propaganda terkuat bagi demokrasi Taiwan karena persidangan terbuka dan publikasi lengkap di surat kabar.'
 date: 2026-03-31
 category: 'History'
 tags:
@@ -8,213 +8,183 @@ tags:
     'Sejarah',
     'Demokratisasi',
     'Hak Asasi Manusia',
-    'Gerakan Oposisi',
-    'Masa Darurat Militer',
+    'Gerakan Dangwai',
+    'Darurat Militer',
   ]
 subcategory: '現代歷史'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-31
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:b6388def07095d7a'
-sourceBodyHash: 'sha256:023966d5fd73721a'
-translatedAt: '2026-09-22T02:06:15+08:00'
+sourceCommitSha: '456d0c5d3b'
+sourceContentHash: 'sha256:26e63cb539ad7891'
+sourceBodyHash: 'sha256:d01a1ac916e2c03d'
+translatedAt: '2026-12-04T05:06:52+08:00'
 ---
 
-Pada tanggal 28 Februari 1980, Lin Yi-hsiung (林義雄) menunggu persidangan di Penjara Militer Jingmei, Taipei. Pada hari itu, polisi dan aparat intelijen di Taipei berjaga di depan rumahnya di Jalan Xinyi sepanjang hari, namun tidak ada yang masuk. Baru saat senja, seseorang menyadari: ibunya, Lin You-amei (林游阿妹), yang berusia 60 tahun, ditikam 13 kali dan tergeletak di ruang bawah tanah; kedua putri kembarnya yang berusia 7 tahun, Lin Liangjun (林亮均) dan Lin Tingjun (林亭均), masing-masing tertusuk satu kali menembus dada dan punggung, meninggal di tempat. Putri sulung mereka yang berusia 9 tahun, Lin Huanjun (林奐均), ditikam enam kali, dan secara ajaib selamat meskipun ransel masih tersampir di punggungnya.[^12]
+Pada 28 Februari 1980, sidang investigasi Kasus Formosa dibuka di Penjara Militer Jingmei, dengan keluarga terdakwa telah menunggu di lokasi sejak pagi untuk menghadiri persidangan. Pada siang hari, istri Lin Yi-hsiung (林義雄), Fang Su-min, menelepon rumah mereka di Xinyi Road sebanyak tiga kali namun tidak ada jawaban, sehingga ia meminta sekretaris Lin, Tian Chiu-chin, untuk pulang dan memeriksa. Sekitar pukul dua siang, Tian Chiu-chin menemukan putri sulung keluarga Lin yang berusia 9 tahun, Lin Huan-chun, tergeletak di tempat tidur dengan enam luka tusukan. Ibu Lin, Lin You-a-mei, ditemukan tergeletak di samping tangga ruang bawah tanah dengan empat belas luka tusukan. Dua putri kembar mereka yang berusia 7 tahun, Lin Liang-chun dan Lin Ting-chun, masing-masing terkena satu tusukan dan tewas di tempat. Lin Huan-chun berhasil selamat setelah mendapatkan pertolongan darurat. [^12]
 
-Hari itu adalah peringatan ke-33 Insiden 228. Pelaku hingga kini belum diketahui.
+Hari itu bertepatan dengan peringatan ke-33 Peristiwa 228. Pelaku pembunuhan hingga kini belum diketahui.
 
-> **Ringkasan 30 Detik:** Pada tanggal 10 Desember 1979, majalah Belle Island mengadakan pertemuan Hari Hak Asasi Manusia Dunia di Kaohsiung, yang memicu bentrokan antara polisi dan warga; lebih dari 150 orang ditangkap.[^1] Sidang militer terbuka pada tahun 1980 dimaksudkan oleh pemerintah Partai Kuomintang untuk menghancurkan kekuatan oposisi melalui hukum, tetapi siaran media membuat tuntutan demokratis para kaum independen menyebar ke seluruh Taiwan untuk pertama kalinya. Para pengacara muda yang membela terdakwa—Chen Shui-bian (陳水扁), Hsieh Chang-ting (謝長廷), Su Chung-chang (蘇貞昌), dan Chang Chun-hsiung (張俊雄)—beberapa di antaranya kemudian menjabat sebagai presiden atau kepala eksekutif. Dari delapan terdakwa, tujuh orang pernah menjadi ketua atau wakil ketua Partai Progresif Demokratik setelah meninggal.
+> **Ringkasan 30 Detik:** Pada 10 Desember 1979, majalah _Formosa_ mengadakan pertemuan Hari Hak Asasi Manusia Sedunia di Kaohsiung, yang memicu bentrokan antara polisi dan warga, diikuti dengan penangkapan lebih dari 150 orang. [^1] Pengadilan militer terbuka pada tahun 1980 dimaksudkan oleh pemerintah Kuomintang (KMT) untuk menghancurkan kekuatan oposisi melalui jalur hukum, namun publikasi luas di surat kabar justru membuat tuntutan demokrasi tokoh-tokoh Dangwai tersebar ke seluruh Taiwan untuk pertama kalinya. Para pengacara muda yang membela terdakwa—Chen Shui-bian, 谢长廷 (Hsieh Chang-ting), Su Tseng-chang, dan Chang Chun-hsiung—kemudian ada yang menjabat sebagai presiden dan ada pula yang menjadi Presiden Eksekutif (Premier). Dari delapan terdakwa, tujuh di antaranya kemudian pernah menjabat sebagai Ketua Partai Progresif Demokratik (DPP) atau ketua pelaksana. [^13]
 
 ## Sebuah Majalah, Cikal Bakal Sebuah Partai Politik
 
-Pada akhir tahun 1978, struktur hubungan Taiwan-Amerika mengalami lubang besar: Amerika Serikat memutuskan hubungan diplomatik dengan Republik Tiongkok (Taiwan). Chiang Ching-kuo (蔣經國) segera mengeluarkan dekret darurat, menunda tanpa batas pemilihan anggota legislatif yang direncanakan, membuat kaum independen kehilangan saluran partisipasi politik terpenting.
+Pada akhir 1978, struktur hubungan Amerika Serikat dan Taiwan mengalami guncangan besar: AS memutus hubungan diplomatik dengan Republik Tiongkok (Taiwan). Chiang Ching-kuo segera mengeluarkan perintah darurat, yang menyebabkan penundaan tanpa batas waktu terhadap pemilihan tambahan anggota legislatif, sehingga tokoh-tokoh Dangwai kehilangan saluran partisipasi politik terpenting mereka.
 
-Mereka beralih ke penerbitan majalah.
+Mereka kemudian beralih mengelola majalah.
 
-Pada Juni 1979, majalah Belle Island secara resmi diluncurkan dengan Huang Hsin-chieh (黃信介) sebagai penerbit, Hsu Hsin-liang (許信良) sebagai presiden direktur, dan Shi Ming-te (施明德) sebagai manajer umum; nama majalah diambil dari lagu berjudul sama oleh Li Shuang-ze. Enam puluh satu komite staf mencakup kaum independen dari berbagai kalangan di seluruh Taiwan[^1]—mulai dari Shi Ming-te yang radikal dengan klaim kemerdekaan Taiwan, hingga Kang Ning-xiang (康寧祥) yang relatif stabil, hampir membentuk sebuah partai tanpa nama.
+Pada Juni 1979, majalah _Formosa_ resmi didirikan dengan Huang Hsin-chie sebagai penerbit, Hsu Hsin-liang sebagai pemimpin redaksi, dan Shih Ming-te sebagai manajer umum; nama majalah tersebut diambil dari lagu dengan judul yang sama karya Li Shuang-ze. Majalah ini merangkul berbagai tokoh Dangwai[^11] di seluruh Taiwan—mulai dari faksi radikal pendukung kemerdekaan Taiwan seperti Shih Ming-te, hingga faksi yang lebih moderat seperti Kang Ning-hsiang, hampir membentuk sebuah partai politik tanpa nama resmi.
 
-Setelah majalah tersebut terbit pada bulan Agustus, penjualannya terus meningkat, dan pada Oktober sudah memiliki kantor cabang di 11 kota di seluruh Taiwan.[^7] Aparat pemerintah menjadi tegang. Mulai September, terjadi gangguan secara bertahap. Pada tanggal 29 November, rumah Huang Hsin-chieh di Taipei dan kantor cabang Kaohsiung dihancurkan dengan kapak secara bersamaan, sementara kantor cabang Pingtung diserang dengan senjata api, melukai seorang staf.
+Setelah peluncuran majalah pada bulan Agustus, angka penjualannya melonjak tajam, dengan jumlah edaran melebihi 80.000 eksemplar pada bulan November. [^11] Konflik pun menyusul: resepsi peluncuran pada 8 September di luar Hotel Zhongtai Taipei dihadang oleh massa. Pada 29 November, kediaman dan kantor layanan Huang Hsin-chie di Taipei dirusak, dan pada hari yang sama, kantor layanannya di Kaohsiung juga dirusak dengan senjata tajam. Pada 7 Desember, kantor layanan di Pingtung diserang dengan kapak, menyebabkan satu orang terluka. [^11]
 
-Majalah tersebut awalnya berencana mengadakan pertemuan peringatan pada Hari Hak Asasi Manusia Dunia tanggal 10 Desember di Kaohsiung, tetapi terus menerima telepon ancaman untuk menghentikannya, namun mereka memutuskan untuk melanjutkan sesuai rencana.
+Majalah tersebut awalnya berencana mengadakan pertemuan peringatan pada Hari Hak Asasi Manusia Sedunia tanggal 10 Desember di Kaohsiung, namun karena permohonan izin terus ditolak, tokoh-tokoh Dangwai tetap memutuskan untuk melanjutkan rencana tersebut. [^1][^11]
 
-## 10 Desember 1979, Lingkaran Daigangpu, Kaohsiung
+## 10 Desember 1979, Bundaran Dagangpu, Kaohsiung
 
-Sekitar pukul 6 sore, rombongan pawai berangkat dari kantor cabang. Lokasi yang direncanakan, Taman Roda, telah ditutup, dan rombongan dialihkan ke lingkaran besar di persimpangan Jalan Zhongshan dan Jalan Zhongzheng. Puluhan ribu orang berkumpul.
+Sekitar pukul 6 sore, iring-iringan demonstran berangkat dari kantor layanan. Karena taman Fu-lun yang direncanakan sebelumnya telah diblokade, rombongan beralih ke bundaran besar di persimpangan Jalan Zhongshan dan Jalan Chung-cheng. Puluhan ribu orang berkumpul.
 
 > **⚠️ Sudut Pandang Kontroversial**
-> Hingga kini masih ada berbagai versi mengenai siapa yang memulai konflik malam itu. Pihak resmi menuduh kaum independen membuat keributan dengan sengaja; sementara pihak independen dan banyak saksi menggambarkan: beberapa individu tak dikenal yang mengenakan pakaian sipil dan lencana partai menyusup ke kerumunan, melemparkan telur dan menciptakan kekacauan, pasukan penekan telah secara bertahap mempersempit lingkaran pengepungan dan melepaskan gas air mata, dan barikade penekan memasuki kerumunan sebelum memicu bentrokan sengit antara kedua belah pihak. Laporan majalah _Story_ mencatat kesaksian banyak saksi yang mengatakan bahwa beberapa orang menyusup dan memulai terlebih dahulu.[^5] Akhirnya, sekitar seratus polisi dan tentara terluka, dan ada juga pihak independen yang terluka.[^1]
+> Mengenai siapa yang memulai bentrokan malam itu, terdapat berbagai versi hingga kini. Pihak resmi menuduh tokoh Dangwai sengaja membuat kerusuhan. Narasi dari pihak lain menyatakan: pasukan penertib mendekat, kendaraan penertib menyemprotkan asap yang memicu gelombang konflik pertama, diikuti dengan penggunaan gas air mata dan masuknya sejumlah besar kendaraan penertib ke tengah kerumunan, yang memicu bentrokan lebih hebat [^1]; ada juga versi yang menyebut agen berpakaian sipil melemparkan telur ke arah pembicara sebagai provokasi [^7]. Artikel sejarah visual di situs _Story_ mencatat rumor bahwa pihak berwenang menggunakan kelompok mafia untuk menciptakan kekacauan, bahkan ada yang menyaksikan sekelompok preman pembawa tongkat menyusup ke dalam barisan demonstran dan menyerang polisi terlebih dahulu. [^5] Terkait angka korban, pihak resmi awalnya mengklaim sekitar 183 personel militer/polisi terluka dan tidak ada warga sipil yang terluka, namun setelah mendapat kritik, mereka mengubah pernyataan menjadi lebih dari 50 orang terluka. [^11]
 
 Konflik berlanjut hingga larut malam. Keesokan harinya, media secara sepihak menyebutnya sebagai "insiden kekerasan" dan "pemberontakan".
 
-## Pelarian Selama 26 Hari
+## 26 Hari Pelarian
 
-Pada pagi hari tanggal 13 Desember, sebelum fajar menyingsing. Penangkapan besar-besaran terjadi di seluruh pulau; kaum independen elit seperti Chen Chu (陳菊), Lin Yi-hsiung (林義雄), Lu Hsiu-lien (呂秀蓮), dan Chang Chun-hung (張俊宏) ditangkap secara berurutan, sementara Huang Hsin-chieh tertangkap pada pagi hari tanggal 14 setelah persetujuan rahasia dari Dewan Legislatif.
+Pada dini hari tanggal 13 Desember, sebelum fajar menyingsing, penangkapan massal serentak di seluruh pulau dimulai. Tokoh-tokoh elit Dangwai seperti Chen Chu, Lin Yi-hsiung, Lu Hsiu-lien, dan Chang Chun-hsiung ditangkap secara berurutan. Huang Hsin-chie ditangkap pada pagi hari tanggal 14 setelah mendapatkan persetujuan rahasia dari Legislatif.
 
-Hanya Shi Ming-te yang berhasil melarikan diri.
+Hanya Shih Ming-te yang berhasil melarikan diri.
 
-Dia menjadi berita utama malam itu. Pemerintah mengeluarkan surat perintah penangkapan, dan hadiahnya dengan cepat dinaikkan dari 500.000 Dolar Taiwan menjadi 1 juta Dolar Taiwan,[^9] wajahnya ada di mana-mana pada koran, televisi, dan tiang telegraf. Shi Ming-te bersembunyi di jaringan teman-temannya dan meminta dokter gigi Chang Wen-ying (張溫鷹) untuk melakukan operasi plastik padanya, mencoba mengubah penampilannya. Pendeta Ko Junming (高俊明) dari Gereja Elder yang membantu menyembunyikannya, bersama dengan Elder Lin Wenzhen (林文珍), juga kemudian dipenjara karena hal tersebut.
+Ia menjadi berita utama di malam itu. Pemerintah mengeluarkan perintah buron, dengan nilai hadiah meningkat dari NT$500.000 menjadi NT$1 juta, [^11] wajahnya ada di mana-mana: surat kabar, televisi, hingga tiang listrik. Shih Ming-te bersembunyi di berbagai tempat melalui jaringan teman-temannya, dan meminta dokter gigi Chang Wen-ying untuk melakukan operasi plastik guna mengubah penampilannya. Pendeta Kao Chun-ming dari Gereja Presbiterian serta penatua Lin Wen-chen yang membantu persembunyiannya juga akhirnya dipenjara karena hal ini. [^1]
 
-26 hari kemudian, pada tanggal 8 Januari 1980, Shi Ming-te tertangkap di Taipei.
+26 hari kemudian, pada 8 Januari 1980, Shih Ming-te ditangkap di Taipei.
 
-> **✦** "Tiga hari kemudian, pada pagi musim dingin yang dingin tanggal tiga belas Desember, Shi Ming-te berhasil melarikan diri dari operasi penangkapan rumahnya yang dikelilingi secara ketat oleh badan intelijen, yang membuat 'Rencana Anhe' yang direncanakan sebelumnya oleh lembaga intelijen gagal." — United News Agency (2024)[^9]
+> **✦** "Komandan Shih Ming-te berhasil melarikan diri secara mengejutkan dalam operasi penangkapan di kediamannya yang dikepung ketat oleh agen rahasia, hal ini membuat 'Rencana Anhe' yang telah direncanakan sebelumnya oleh lembaga intelijen gagal total" — UDN (2024) [^9]
 
-Operasi penangkapan akhirnya melibatkan 152 hingga 156 orang.[^5]
+Mengenai jumlah orang yang terlibat dalam insiden ini, Markas Besar Keamanan mengeluarkan dua catatan berbeda: 152 orang [^11] dan 156 orang [^3].
 
-## Sidang Militer: Apa yang Dikatakan Terdakwa yang Tidak Ingin Didengar Partai Kuomintang
+## Pengadilan Militer: Terdakwa Mengatakan Hal yang Paling Tidak Ingin Didengar KMT
 
-Pada Februari 1980, jaksa militer menuntut delapan orang—Shi Ming-te, Huang Hsin-chieh, Lin Yi-hsiung (林義雄), Lu Hsiu-lien (呂秀蓮), Chang Chun-hung (張俊宏), Chen Chu (陳菊), Yao Chia-wen (姚嘉文), dan Lin Hongxuan (林弘宣)—dengan tuduhan "melaksanakan Pasal 1 Ayat 2 Peraturan Penindasan Pemberontakan"—yaitu, berupaya menggulingkan pemerintah dengan cara ilegal, yang biasa disebut sebagai "Pasal Dua Satu," satu-satunya hukuman mati.[^1]
+Pada Februari 1980, jaksa militer mengajukan tuntutan terhadap delapan orang: Shih Ming-te, Huang Hsin-chie, Lin Yi-hsiung, Lu Hsiu-lien, Chang Chun-hsiung, Chen Chu, Yao Chia-wen, dan Lin Hung-hsien. Dakwaannya adalah "Pasal 2 Ayat 1 dari Peraturan Penindasan Pemberontakan"—yaitu upaya menggulingkan pemerintah dengan cara ilegal, yang secara umum dikenal sebagai "Er Tiao Yi", dengan satu-satunya hukuman mati. [^1]
 
-Awalnya, ini seharusnya menjadi kasus yang ditutup dengan cepat. Namun, lobi skala besar oleh orang Taiwan di luar negeri di Amerika Serikat, fokus dari media seperti Central News Agency dan BBC, bahkan Kedutaan Besar RRT di AS mengeluarkan pernyataan mendukung kaum independen, sehingga tekanan internasional memaksa pemerintah Chiang Ching-kuo untuk membuat keputusan tak terduga: persidangan terbuka.[^10]
+Awalnya, ini seharusnya menjadi kasus yang diselesaikan dengan cepat di balik pintu tertutup. Penulis Chen Wan-zhen mengenang bahwa banyak orang Taiwan di Amerika Serikat melakukan lobi ke Kongres; bahkan kedutaan besar RRT di AS dan surat kabar _People's Daily_ saat itu mengeluarkan pernyataan yang mendukung tokoh Dangwai. Tekanan internasional inilah yang memaksa rezim KMT memutuskan untuk mengadakan persidangan terbuka. [^3]
 
-Pada tanggal 18 Maret 1980, pengadilan pertama di Penjara Jingmei dibuka dan berlangsung selama sembilan hari.[^2]
+Pada 18 Maret 1980, Pengadilan Pertama Penjara Jingmei dibuka dan berlangsung selama 9 hari. [^2][^6]
 
-Chen Wan-zhen (陳婉真), yang telah lama terlibat dalam gerakan demokrasi Taiwan, kemudian menulis: "Dalam setiap konfrontasi persidangan 'Belle Island' tersebut, lebih banyak orang Taiwan menyadari bahwa kaum independen sama sekali bukan penjahat internasional, tetapi hanya berjuang untuk demokrasi."[^6][^1]
+Chen Wan-zhen, yang telah berkecimpung bertahun-tahun dalam gerakan demokrasi Taiwan, kemudian menulis: "Dalam konfrontasi hukum di 'Pengadilan Besar Formosa' tersebut, lebih banyak orang Taiwan menyadari bahwa tokoh-tokoh Dangwai bukanlah penjahat besar, tujuan mereka hanyalah memperjuangkan demokrasi." [^3]
 
-Shi Ming-te mengajukan di pengadilan bahwa "Taiwan harus merdeka, dan pada kenyataannya sudah merdeka selama lebih dari tiga puluh tahun, nama saat ini adalah Republik Tiongkok (Taiwan)," dan mencantumkan "larangan partai, larangan pers, masa darurat militer, dan parlemen abadi sebagai empat keburukan demokratisasi Taiwan."[^1] Kata-kata ini menyebar ke seluruh Taiwan melalui media dengan efek yang sama sekali tidak terduga oleh pemerintah.
+Di persidangan, Shih Ming-te menyatakan bahwa Taiwan seharusnya merdeka, dan pada kenyataannya sudah merdeka selama lebih puluh tahun dengan nama Republik Tiongkok (Taiwan). Ia juga menunjuk "larangan partai, larangan media, perintah darurat militer, dan parlemen abadi sebagai empat perusak utama demokrasi Taiwan". [^3][^4] Kata-kata ini tersebar ke seluruh Taiwan melalui surat kabar, menghasilkan efek yang sama sekali tidak terduga oleh pemerintah. [^6]
 
-Pada tanggal 5 April, hukuman militer dijatuhkan: Shi Ming-te dihukum penjara seumur hidup, Huang Hsin-chieh 14 tahun, dan enam orang lainnya masing-masing 12 tahun. Di bawah tekanan internasional, hukuman mati bagi Shi Ming-te diubah.[^10][^2]
+Pada 18 April, putusan pengadilan militer keluar: Shih Ming-te dijatuhi hukuman penjara seumur hidup, Huang Hsin-chie 14 tahun, dan enam orang lainnya masing-masing 12 tahun. [^11][^15] Meskipun "Er Tiao Yi" yang digunakan dalam tuntutan memiliki hukuman mati sebagai satu-satunya opsi, hukuman terberat dalam putusan ini adalah penjara seumur hidup. [^1] Mengenai hasil Shih Ming-te, terdapat laporan yang menyebutkan bahwa ia awalnya dijatuhi hukuman mati namun diubah menjadi seumur hidup karena tekanan internasional. [^3][^11]
 
-| Terdakwa         | Hukuman              |
-| :--------------- | :------------------- |
-| Shi Ming-te      | Penjara Seumur Hidup |
-| Huang Hsin-chieh | 14 Tahun Penjara     |
-| Lin Yi-hsiung    | 12 Tahun Penjara     |
-| Lu Hsiu-lien     | 12 Tahun Penjara     |
-| Chang Chun-hung  | 12 Tahun Penjara     |
-| Chen Chu         | 12 Tahun Penjara     |
-| Yao Chia-wen     | 12 Tahun Penjara     |
-| Lin Hongxuan     | 12 Tahun Penjara     |
+| Terdakwa          | Putusan              |
+| :---------------- | :------------------- |
+| Shih Ming-te      | Penjara Seumur Hidup |
+| Huang Hsin-chie   | 14 Tahun Penjara     |
+| Lin Yi-hsiung     | 12 Tahun Penjara     |
+| Lu Hsiu-lien      | 12 Tahun Penjara     |
+| Chang Chun-hsiung | 12 Tahun Penjara     |
+| Chen Chu          | 12 Tahun Penjara     |
+| Yao Chia-wen      | 12 Tahun Penjara     |
+| Lin Hung-hsien    | 12 Tahun Penjara     |
 
-## Kasus Pembunuhan Rumah Lin: 28 Februari 1980
+## Pembunuhan di Kediaman Lin: 28 Februari 1980
 
-Sembilan hari sebelum persidangan militer dimulai, insiden yang disebutkan di awal artikel terjadi di rumah Lin Yi-hsiung.
+Sembilan belas hari sebelum persidangan terbuka dimulai, peristiwa yang disebutkan di awal artikel ini terjadi di rumah Lin Yi-hsiung.
 
-Rumah di Jalan Xinyi, Taipei itu diawasi sepanjang waktu oleh aparat intelijen sebelum dan sesudah kasus tersebut. Pada saat kejadian, tidak ada seorang pun yang masuk.[^12]
+Keluarga Lin saat itu merupakan target pengawasan unit intelijen, dan telepon mereka disadap. Laporan dari Kejaksaan Tinggi yang membuka kembali penyelidikan pada tahun 2009 mencantumkan empat catatan panggilan telepon di rumah Lin pada hari kejadian, di mana salah satunya diduga dilakukan oleh pelaku pembunuhan. Laporan tersebut juga menyatakan bahwa belum ada bukti yang menunjukkan adanya personel intelijen yang melakukan pengawasan di sekitar kediaman sebelum kejadian. [^12]
 
-Detail ini memberikan bobot yang sulit diucapkan pada empat kata "kasus belum terpecahkan".
-
-Lin Yi-hsiung tidak tahu bahwa keluarganya telah meninggal sampai dia diberitahu dua hari kemudian. Dia tidak bisa pergi untuk mengurus pemakaman. Putri sulungnya, Lin Huanjun (林奐均), kemudian tinggal bersama ibunya Fang Su-min (方素敏) di Amerika Serikat, dan Kasus Pembunuhan Rumah Lin menjadi bekas luka terdalam dari seluruh aktivitas politik Lin Yi-hsiung, dan salah satu kasus paling berat yang belum terselesaikan dalam proses [Taiwan Transitional Justice](/id/history/taiwan-transitional-justice/).[^12]
+Larut malam itu, Lin Yi-hsiung diizinkan untuk mendapatkan jaminan. [^12] Putri sulungnya, Lin Huan-chun, kemudian pergi ke Amerika Serikat untuk menempuh pendidikan. Pembunuhan di kediaman Lin menjadi jejak politik terdalam dalam hidup [Lin Yi-hsiung](/id/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/), sekaligus salah satu kasus paling berat yang hingga kini belum terselesaikan dalam proses [keadilan transisional](/id/history/taiwan-transitional-justice/) Taiwan. [^12]
 
 > **📝 Catatan Kurator**
-> Mengapa Kasus Pembunuhan Rumah Lin terjadi pada hari 28 Februari, selalu menjadi misteri. Beberapa orang berpendapat bahwa itu dipilih secara sengaja, sementara yang lain menganggapnya kebetulan. Dalam periode [Taiwan White Terror](/id/history/taiwan-white-terror/), berapa banyak hal yang "kebetulan" seperti itu? Jawabannya tidak pernah bisa diberikan oleh dokumen pengadilan.
+> Mengapa pembunuhan di kediaman Lin terjadi tepat pada hari Peristiwa 228 tetap menjadi misteri. Ada yang berpendapat bahwa tanggal tersebut dipilih dengan sengaja, ada pula yang menganggapnya sebagai kebetulan. Dalam masa [Teror Putih](/id/history/taiwan-white-terror/) Taiwan, berapa banyak hal yang terjadi "secara kebetulan", jawabannya tidak akan pernah bisa diberikan oleh dokumen putusan pengadilan.
 
-## Satu Kursi Pembelaan, Menghasilkan Seorang Presiden dan Tiga Kepala Eksekutif
+## Dari Kursi Pembelaan, Lahirlah Presiden dan Tiga Premier
 
-Ketika 15 pengacara menerima kasus Belle Island pada tahun 1980, mereka hampir mempertaruhkan kehidupan politik mereka sendiri. Pada masa itu, membela "narapidana pemberontak" adalah sebuah pernyataan posisi politik.[^1]
+Ketika 15 pengacara pembela menerima kasus Pengadilan Besar Formosa pada tahun 1980, mereka hampir mempertaruhkan seluruh nyawa politik mereka. Pada era itu, membela "pemberontak" adalah sebuah pernyataan posisi politik. [^11]
 
-Mereka adalah: Chen Shui-bian (陳水扁), Hsieh Chang-ting (謝長廷), Su Chung-chang (蘇貞昌), Chang Chun-hung (張俊宏), Jiang Pengjian (江鵬堅), Yu Qing (尤清), Chang Zhengxiong (張政雄), Kuo Chi-ren (郭吉仁), Cheng Shengzhu (鄭勝助), dan beberapa lainnya.
+Mereka adalah: Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Ching, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu, dan beberapa lainnya.
 
 Orang-orang ini kemudian:
 
-1. **28 September 1986** — Partai Progresif Demokratik didirikan, Jiang Pengjian terpilih sebagai ketua partai pertama
-2. **20 Mei 1990** — Lee Teng-hui (李登輝) mengampuni narapidana politik Belle Island
-3. **18 Maret 2000** — Chen Shui-bian terpilih sebagai Presiden Republik Tiongkok (Taiwan), presiden non-Partai Kuomintang pertama
-4. **2000–2008** — Chang Chun-hung, Hsieh Chang-ting, dan Su Chung-chang secara berurutan menjabat sebagai kepala eksekutif
-5. **2019–2023** — Su Chung-chang kembali menjabat sebagai kepala eksekutif di bawah kepresidenan Tsai Ing-wen (蔡英文)
+1. **10/11/1986** — DPP didirikan pada 28 September tahun yang sama, dengan Chiang Peng-chien menjabat sebagai ketua pertama [^13]
+2. **20/5/1990** — Lee Teng-hui memberikan amnesti kepada tahanan politik Formosa
+3. **18/3/2000** — Chen Shui-bian terpilih sebagai Presiden Republik Tiongkok (Taiwan), presiden pertama dari non-KMT
+4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting, dan Su Tseng-chang secara berurutan menjabat sebagai Premier
+5. **2019–2023** — Su Tseng-chang kembali menjabat sebagai Premier selama masa jabatan Presiden [Tsai Ing-wen](/id/people/tsai-ing-wen/)
 
-Chen Shui-bian mengambil kasus untuk membela Huang Hsin-chieh. Orang yang ia bela kemudian menjadi ketua ketiga Partai Progresif Demokratik.
+Chen Shui-bian mengambil peran membela Huang Hsin-chie. Orang yang ia bela tersebut kemudian menjadi ketua ketiga DPP.
 
-Pada saat yang sama, dari delapan terdakwa tersebut, selain Lin Hongxuan, tujuh orang lainnya pernah menjabat sebagai ketua atau wakil ketua Partai Progresif Demokratik setelah dibebaskan. Lu Hsiu-lien kemudian menjabat dua kali sebagai wakil presiden, Chen Chu (陳菊) menjabat sebagai walikota Kaohsiung selama 12 tahun sebelum menjadi kepala komisi audit, dan Yao Chia-wen menjabat sebagai kepala dewan ujian.[^3]
+Pada saat yang sama, dari delapan terdakwa tersebut, selain Lin Hung-hsien, tujuh lainnya setelah keluar penjara pernah menjabat sebagai Ketua DPP atau ketua pelaksana. [^13] Lu Hsiu-lien kemudian menjabat sebagai Wakil Presiden selama dua periode, [Chen Chu](/id/people/chen-chu-democracy-activist/) menjabat sebagai Walikota Kaohsiung selama 12 tahun sebelum menjadi Presiden Yuan, dan Yao Chia-wen menjabat sebagai Ketua Examination Yuan. [^3]
 
-Wu Nai-te (吳乃德), seorang peneliti di Academia Sinica Taiwan, menganalisis: "Beberapa tahun setelah 'Insiden Belle Island', adalah masa paling rapuh bagi rezim otoriter Partai Kuomintang. Pengunduran diri dari PBB dan hubungan diplomatik Tiongkok daratan membuat sistem otoritas Partai Kuomintang kehilangan legitimasi; karena reunifikasi daratan tidak mungkin, berdasarkan konstitusi dan tiga prinsipnya, parlemen harus mengadakan pemilihan umum secara menyeluruh, dan masa darurat militer juga harus dicabut." (Dikutip dari BBC Mandarin, 2019)[^3]
+Peneliti Academia Sinica Taiwan, Wu Nai-te, menganalisis: "'Setelah Peristiwa Formosa', beberapa tahun berikutnya adalah masa paling rapuh bagi rezim diktator KMT. Keluar dari PBB dan pembentukan hubungan diplomatik Tiongkok-AS membuat sistem otoriter KMT kehilangan legitimasi; karena pemulihan daratan sudah tidak mungkin lagi, berdasarkan Konstitusi dan prinsip Tiga Prinsip Rakyatnya, parlemen harus dipilih kembali secara menyeluruh, dan darurat militer juga harus dicabut." (Dikutip dari BBC Chinese, 2019) [^3]
 
 > **📝 Catatan Kurator**
-> [Taiwan Democratization](/id/history/taiwan-democratization/) memiliki jalur yang sangat unik: orang Chiang Ching-kuo sendiri, bukan tekanan jalanan secara langsung, yang mendorong pencabutan masa darurat militer. Insiden Belle Island membuka proses yang kontradiktif—itu membuat hampir semua kaum independen dipenjara, namun pada saat yang sama membawa orang Taiwan untuk pertama kalinya ke dalam diskusi publik tentang "saya ingin memilih, saya ingin pers bebas, dan saya ingin pemilu yang sesungguhnya."
+> [Transformasi demokrasi](/id/history/taiwan-democratization/) Taiwan memiliki jalur yang sangat unik: pihak yang akhirnya mendorong pencabutan darurat militer adalah Chiang Ching-kuo sendiri, bukan tekanan jalanan yang langsung menjatuhkannya. Peristiwa Formosa membuka proses yang kontradiktif—ia membuat hampir seluruh elit Dangwai masuk penjara, namun di saat yang sama membawa orang Taiwan untuk pertama kalinya ke dalam diskusi publik tentang "Saya ingin memilih, saya ingin kebebasan pers, saya ingin pemilihan umum yang nyata".
 
 ## Riak Demokratisasi: Gema Tahun 1980-an
 
-Setelah Insiden Belle Island, keluarga narapidana dan pengacara mengisi kekosongan yang diciptakan oleh penahanan tokoh politik melalui "pencalonan". Pada pemilihan walikota dan bupati tahun 1981, Fang Su-min (istri Lin Yi-hsiung), Hsu Rongshu (許榮淑) (istri Chang Chun-hung), Chen Shui-bian, dan lainnya terlibat dalam kampanye sebagai keluarga atau pengacara, menciptakan energi oposisi yang lebih besar.[^6]
+Setelah Peristiwa Formosa, keluarga narapidana dan pengacara pembela mengisi kekosongan politik yang ditinggalkan oleh para tokoh yang dipenjara dengan cara "mencalonkan diri". [^1] Pada akhir 1980, pemilihan tambahan anggota legislatif pusat kembali diadakan; istri Yao Chia-wen, Chou Ching-yu, istri Chang Chun-hsiung, Hsu Jung-shu, dan adik laki-laki Huang Hsin-chie, Huang Tien-fu, masing-masing terpilih dengan suara besar sebagai anggota Legislatif atau anggota National Assembly. [^6]
 
-Jalur ini pada akhirnya mengarah pada:
+Jalur ini akhirnya mengarah pada:
 
-- **28 September 1986** — Partai Progresif Demokratik didirikan di Hotel Yuan Shan tanpa mencabut masa darurat militer
-- **Juli 1987** — [Masa Darurat Militer Taiwan](/id/history/martial-law-era/) yang berlangsung selama 38 tahun dicabut
-- **1988** — Larangan pers dicabut, Lee Teng-hui (李登輝) menjabat sebagai presiden
-- **1990** — Narapidana politik Belle Island diampuni
-- **Pemilihan Presiden Langsung Pertama pada tahun 1996**
+- 28 September 1986, sebelum pencabutan darurat militer, Partai Progresif Demokratik (DPP) diumumkan berdiri di Hotel Grand Formosa, Taipei
+- Juli 1987, [Taiwan mencabut darurat militer yang telah berlangsung selama 38 tahun](/id/history/martial-law-era/)
+- 1988, larangan media dicabut, [Lee Teng-hui](/id/people/lee-teng-hui/) menjabat sebagai presiden
+- 1990, saat pelantikan, Lee Teng-hui mengumumkan amnesti bagi tahanan politik Formosa; Shih Ming-te menolak dan menuntut pembebasan tanpa syarat [^4]
+- 1996, pemilihan presiden langsung pertama kali
 
-Dampak peristiwa ini juga meluas ke dunia budaya. Kutipan dari majalah _Reporter_ menunjukkan bahwa banyak penulis di kalangan budaya beralih ke literatur yang berfokus pada isu lokal dan hak asasi manusia setelah Insiden Belle Island, menjadi kekuatan pendorong penting dalam gerakan sastra lokal tahun 1980-an.[^8]
+## Masa Tua Shih Ming-te: Sisi Lain Sang Pahlawan
 
-## Masa Tua Shi Ming-te: Sisi Lain Sang Pahlawan
+Shih Ming-te menjalani hukuman 10 tahun dalam Peristiwa Formosa, menghabiskan tahun-tahun terpenting dalam hidupnya di penjara, dan setelah bebas menjadi Ketua DPP, sehingga banyak orang menjulukinya sebagai "Mandela dari Taiwan". [^4]
 
-Shi Ming-te menjalani hukuman selama 10 tahun dalam Insiden Belle Island dan menghabiskan tahun-tahun terpenting dalam hidupnya di penjara. Setelah dibebaskan, ia menjadi ketua Partai Progresif Demokratik dan dijuluki "Mandela Taiwan" oleh banyak orang.[^4]
+Kemudian, pada tahun 2006, ia melakukan sesuatu yang membuat hampir semua mantan rekan seperjuangannya berbalik melawannya.
 
-Kemudian, pada tahun 2006, dia melakukan sesuatu yang membuat hampir semua rekan seperjuangannya berbalik melawannya.
-
-Dia menganggap presiden saat itu, Chen Shui-bian (陳水扁), terlibat dalam korupsi, dan dengan cara mengumpulkan jutaan donatur dengan sumbangan 100 Dolar Taiwan per orang, ia memulai "Gerakan Rakyat Sejuta Orang Melawan Korupsi dan Menjatuhkan Bian," memimpin pasukan merah untuk duduk berhari-hari di Jalan Kaidagalan. Dia memutuskan hubungan dengan Chen Shui-bian, dan hampir memutuskan hubungan dengan seluruh Partai Progresif Demokratik.
+Ia menganggap presiden saat itu, Chen Shui-bian, terlibat dalam korupsi, dan mengajak jutaan orang untuk menyumbang sebesar NT$100 per orang, memulai "Gerakan Jutaan Rakyat Melawan Korupsi dan Chen". Ia memimpin "Pasukan Baju Merah" dalam aksi duduk diam selama berbulan-bulan di Ketagalan Boulevard. Ia pecah kongsi dengan Chen Shui-bian, dan hampir memutuskan hubungan dengan seluruh DPP.
 
 > **⚠️ Sudut Pandang Kontroversial**
-> Pendukung Shi Ming-te berpendapat bahwa posisi hidupnya selalu konsisten—melawan tiran, terlepas dari warna pakaian tiran tersebut. Para kritikus berpendapat bahwa tindakan menjatuhkan Bian secara objektif membantu Partai Kuomintang kembali berkuasa, mengkhianati cita-cita yang mereka bagi di penjara pada masa itu. BBC Mandarin mencatat apa yang ia tulis pada tahun 2019: "Empat puluh tahun telah berlalu. Orang Partai Kuomintang hari ini bukanlah penindas seperti dulu, tetapi kebencian masih ada. Sedikit orang Partai Progresif Demokratik hari ini adalah pejuang dari masa lalu, dan kebencian itu tetap menyala."[^3] Shi Ming-te meninggal pada 15 Januari 2024, pada usia 83 tahun.[^3][^4]
+> Pendukung Shih Ming-te berpendapat bahwa pendirian hidupnya selalu konsisten—melawan diktator, tidak peduli apa warna pakaian yang dikenakan diktator tersebut. Kritikus berpendapat bahwa aksi anti-Chen miliknya secara objektif membantu KMT kembali berkuasa, dan mengkhianati idealisme saat mereka dipenjara bersama dulu. BBC Chinese mencatat kata-katanya pada tahun 2019: "Empat puluh tahun telah berlalu. Orang-orang KMT hari ini bukanlah penindas masa lalu, namun permusuhan masih ada. Orang-orang DPP hari ini sangat sedikit yang merupakan pejuang masa lalu, dan kebencian masih membara." [^3] Shih Ming-te wafat pada 15 Januari 2024 di usia 83 tahun. [^3][^4]
 
-Dalam banyak kisah politik Taiwan, lintasan hidup Shi Ming-te adalah yang jarang terjadi—dia bukan sekadar simbol; dia adalah kontradiksi yang hidup.
+Dalam berbagai kisah politik Taiwan, lintasan hidup Shih Ming-te tergolong langka—ia bukanlah sebuah simbol, ia adalah sebuah kontradiksi yang hidup.
 
-## Stasiun Belle Island: Nama Tempat yang Dilalui 18 Ribu Orang Setiap Hari
+## Stasiun Formosa: Kubah Cahaya di Bawah Bundaran
 
-Stasiun persimpangan Jalur Oranye MRT Kaohsiung dibangun di lokasi Lingkaran Daigangpu, dan dinamai "Stasiun Belle Island". Kubah di dalam stasiun menggambarkan "Kubah Cahaya" dengan diameter sekitar 30 meter dan luas sekitar 660 meter persegi, menjadikannya salah satu karya seni publik paling representatif dari MRT Kaohsiung.[^11]
+Stasiun persimpangan jalur Oranye dan Merah MRT Kaohsiung, dibangun di lokasi asli Bundaran Dagangpu, dinamai "Stasiun Formosa". Karya seni publik kaca patri di dalam stasiun, "Dome of Light", memiliki diameter 30 meter dan luas 660 meter persegi. [^14]
 
-Sekitar 18.000 penumpang melewati kubah itu setiap hari, dan sebagian besar hanya berpindah jalur.[^11]
-
-Mahasiswa [Sunflower Movement](/id/society/sunflower-movement/) yang menduduki Dewan Legislatif pada tahun 2014 mengutip "hak rakyat untuk melawan ketidakadilan." Rantai narasi tersebut berakar kembali ke malam tanggal 10 Desember 1979, ketika sekelompok orang di lingkaran besar mengucapkan "cabut masa darurat militer dan buka larangan partai," yang dibalas dengan gas air mata dan hukuman penjara selama lebih dari sepuluh tahun.
-
-Pelaku Kasus Pembunuhan Rumah Lin pada tahun 1980 tidak pernah ditemukan.
+Pembunuh dalam kasus pembunuhan kediaman Lin tahun 1980 tidak pernah ditemukan.
 
 > **📝 Catatan Kurator**
-> Bagian tersulit dari [Taiwan Transitional Justice](/id/history/taiwan-transitional-justice/) bukanlah mencari tahu siapa yang "melakukan apa," tetapi merekonstruksi tempat di mana "mengapa tidak ada yang berbicara." Siapa yang memicu konflik Insiden Belle Island? Siapa pelaku Kasus Pembunuhan Rumah Lin? Jawaban untuk pertanyaan-pertanyaan ini mungkin selamanya tidak akan ditemukan di pengadilan, tetapi mereka tetap menjadi masalah yang tak terhindarkan bagi bagaimana sebuah masyarakat menghadapi masa lalunya dengan jujur.
+> Bagian tersulit dari keadilan transisional di Taiwan bukanlah menuntut mereka yang "telah melakukan sesuatu", melainkan memulihkan fakta tentang mengapa "tidak ada orang yang mengatakan apa-apa" di tempat kejadian. Siapa sebenarnya yang memicu bentrokan Peristiwa Formosa? Siapa pembunuh di kediaman Lin? Jawaban atas pertanyaan-pertanyaan ini mungkin tidak akan pernah ditemukan di pengadilan, namun hal tersebut tetap menjadi tantangan yang tak terelakkan bagi sebuah masyarakat dalam menghadapi masa lalunya secara jujur.
 
 ---
 
 ## Referensi
 
-[^1]: [Arsip Memori Hak Asasi Manusia Nasional: Insiden Kaohsiung (Insiden Belle Island)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Lihat materi tambahan dalam tautan asli
+[^1]: [National Human Rights Archives: Kaohsiung Incident (Formosa Incident)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Entri peristiwa oleh Chen Yi-shen: proses pertemuan dan bentrokan, penangkapan massal, tuntutan terhadap delapan orang, putusan dan banding, serta keterlibatan keluarga dan pengacara setelahnya.
 
-[^2]: [Museum Hak Asasi Manusia Nasional: Pengadilan Pertama Jingmei](https://www.nhrm.gov.tw/information_229_80685.html) — Lihat materi tambahan dalam tautan asli
+[^2]: [National Human Rights Museum: Pengadilan Pertama Jingmei (Versi arsip web, halaman asli sudah diturunkan)](http://web.archive.org/web/20210514203636/https://www.nhrm.gov.tw/information_229_80685.html) — Mencatat pengadilan militer selama 9 hari yang dimulai pada 18 Maret 1980 di Pengadilan Pertama.
 
-[^3]: [BBC Mandarin: 40 Tahun Insiden Belle Island—Meninjau Tokoh Politik Penting (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Laporan BBC News Mandarin
+[^3]: [BBC Chinese: Peringatan 40 Tahun Peristiwa Formosa—Meninjau Tokoh Politik Penting (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Laporan BBC News Chinese.
 
-[^4]: [Central News Agency: Shi Ming-te Dipenjara di Penjara Hitam Selama Lebih dari 25 Tahun, Dikenal Sebagai Mandela Taiwan (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Laporan Central News Agency
+[^4]: [CNA: Shih Ming-te, yang dipenjara lebih dari 25 tahun dalam penjara politik, dijuluki Mandela Taiwan (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Laporan Central News Agency.
 
-[^5]: [Story Studio: Dari Penangkapan Besar hingga Sidang Militer (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Lihat materi tambahan dalam tautan asli
+[^5]: [StoryStudio: Dari Penangkapan Massal hingga Pengadilan Militer (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Lihat detail tambahan dalam tautan asli.
 
-[^6]: [Asosiasi Profesor Taiwan: Tinjauan dan Refleksi Insiden Belle Island (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Lihat materi tambahan dalam tautan asli
+[^6]: [Taiwan Professors Association: Tinjauan dan Refleksi Peristiwa Formosa (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Lihat detail tambahan dalam tautan asli.
 
-[^7]: [GJ Taiwan: 10 Desember 1979, Insiden Belle Island (2020)](https://www.gjtaiwan.com/new/?p=79870) — Lihat materi tambahan dalam tautan asli
+[^7]: [Ju Zhen Taiwan: 10 Desember 1979, Peristiwa Formosa (2020)](https://www.gjtaiwan.com/new/?p=79870) — Lihat detail tambahan dalam tautan asli.
 
-[^8]: [Ulasan Buku Reporter: Memori Etnis Belle Island (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Lihat materi tambahan dalam tautan asli
+[^9]: [UDN: Tinjauan 45 Tahun Peristiwa Formosa mengenai Shih Ming-te (Versi arsip web, halaman asli sudah diturunkan)](http://web.archive.org/web/20241216221403/https://udn.com/news/story/7339/8414750) — Pelarian Shih Ming-te dan "Rencana Anhe".
 
-[^9]: [United News Agency: Tinjauan 45 Tahun Insiden Belle Island, Shi Ming-te (2024)](https://udn.com/news/story/7339/8414750) — Laporan United News Agency
+[^11]: [Wikipedia: Peristiwa Formosa (Untuk referensi, menelusuri sumber primer)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Entri Wikipedia.
 
-[^10]: [Taipei Times: Insiden Formosa: Sebuah Tinjauan (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Lihat materi tambahan dalam tautan asli
+[^12]: [Wikipedia: Pembunuhan Kediaman Lin (Untuk referensi)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Entri Wikipedia.
 
-[^11]: [Wikipedia: Insiden Belle Island](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Entri Wikipedia
+[^13]: [Wikipedia: Ketua Partai Progresif Demokratik](https://zh.wikipedia.org/zh-tw/%E6%B0%91%E4%B8%BB%E9%80%B2%E6%AD%A5%E9%BB%A8%E4%B8%BB%E5%B8%AD) — Tanggal pelantikan ketua pertama, dan fakta bahwa tujuh dari delapan narapidana Formosa pernah menjabat sebagai ketua atau ketua pelaksana.
 
-[^12]: [Wikipedia: Kasus Pembunuhan Rumah Lin](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Entri Wikipedia
+[^14]: [Wikipedia: Stasiun Formosa](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99) — Lokasi stasiun dan dimensi "Dome of Light".
 
----
-
-[^1]: [Arsip Memori Hak Asasi Manusia Nasional: Insiden Kaohsiung (Insiden Belle Island)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Lihat materi tambahan dalam tautan asli
-
-[^2]: [Museum Hak Asasi Manusia Nasional: Pengadilan Pertama Jingmei](https://www.nhrm.gov.tw/information_229_80685.html) — Lihat materi tambahan dalam tautan asli
-
-[^3]: [BBC Mandarin: 40 Tahun Insiden Belle Island (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Laporan BBC News Mandarin
-
-[^4]: [Central News Agency: Shi Ming-te Dipenjara di Penjara Hitam Selama Lebih dari 25 Tahun (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Laporan Central News Agency
-
-[^5]: [Story Studio: Dari Penangkapan Besar hingga Sidang Militer (2022)](https://storystudio.tw/article/gushi/) — Lihat materi tambahan dalam tautan asli
-
-[^6]: [Asosiasi Profesor Taiwan: Tinjauan dan Refleksi Insiden Belle Island (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Lihat materi tambahan dalam tautan asli
-
-[^7]: [GJ Taiwan: 10 Desember 1979 (2020)](https://www.gjtaiwan.com/new/?p=79870) — Lihat materi tambahan dalam tautan asli
-
-[^8]: [Ulasan Buku Reporter: Memori Etnis Belle Island (2020)](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Lihat materi tambahan dalam tautan asli
-
-[^9]: [United News Agency: Tinjauan 45 Tahun Insiden Belle Island, Shi Ming-te (2024)](https://udn.com/news/story/7339/8414750) — Laporan United News Agency
-
-[^10]: [Taipei Times: Insiden Formosa (2019)](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Lihat materi tambahan dalam tautan asli
-
-[^11]: [Wikipedia: Insiden Belle Island](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Entri Wikipedia
-
-[^12]: [Wikipedia: Kasus Pembunuhan Rumah Lin](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Entri Wikipedia
+[^15]: [Newtalk: Tinjauan Peristiwa Formosa (2024)](https://newtalk.tw/news/view/2024-12-10/948346) — Mencatat pengumuman putusan oleh Markas Besar Keamanan pada 18 April. Entri National Human Rights Archives ditulis pada 5 April, artikel ini menggunakan tanggal 18 April yang merupakan catatan mayoritas.

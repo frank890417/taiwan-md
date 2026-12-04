@@ -1,20 +1,28 @@
 ---
-title: "Bobby Chen: From Changhua, Debut Album in 1988, and Thirty Years of New Year's Eve as His Calling Card"
-description: "Born on October 29, 1958, in Xizhou Township, Changhua County, Bobby Chen is one of Taiwan's most distinctive singer-songwriters in independent music. He released his debut solo album Crowded Paradise in 1988, began holding annual New Year's Eve concerts in 1994, and turned the final night of each year in Taiwan's music scene into an annual ritual. After oral cancer surgery in 2020, he returned to the stage; in 2025, his 31st New Year's Eve concert, Big Wave, still went on."
+title: "Bobby Chen: Starting from Changhua, First Album in 1988, Thirty Years of New Year's Eve Concerts as His Musical Calling Card"
+description: "A singer-songwriter hailing from Xizhou, Changhua, who established himself in the Taiwanese music scene with his 1988 debut album 'Crowded Paradise,' characterized by folk rock and poetic lyrics. Since 1994, he has held consecutive New Year's Eve concerts for thirty years, insisting on performing when the musical emotion is right rather than just counting down at midnight. After returning to the stage following oral cancer surgery in 2020, his 31st New Year's Eve concert 'The Big Wave' in 2025 features a return to self-accompanied singing for the first time in 22 years, turning the final night of every year into an irreplaceable annual ritual in Taiwan's music industry."
 date: 2026-03-19
-author: "Taiwan.md"
-category: "People"
-subcategory: "音樂"
-tags: ["Music", "Independent Music", "Singer-Songwriter", "New Year's Eve Concert", "Folk", "Rock"]
-readingTime: 7
+category: 'People'
+tags:
+  [
+    'Music',
+    'Independent Music',
+    'Singer-songwriter',
+    "New Year's Eve Concert",
+    'Folk',
+    'Rock',
+  ]
+subcategory: '音樂'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
-translatedFrom: "People/陳昇.md"
-sourceCommitSha: "0f8fae0ae"
-sourceContentHash: "sha256:62dd044f9d1285a1"
-sourceBodyHash: "sha256:b39a89251e94292a"
-translatedAt: "2026-05-20T05:08:27+08:00"
+readingTime: 7
+translatedFrom: 'People/陳昇.md'
+sourceCommitSha: '963668c44b'
+sourceContentHash: 'sha256:62dd044f9d1285a1'
+sourceBodyHash: 'sha256:b39a89251e94292a'
+translatedAt: '2026-11-29T04:41:43.523475+00:00'
 ---
 
 # Bobby Chen: From Changhua, Debut Album in 1988, and Thirty Years of New Year's Eve as His Calling Card

@@ -1,20 +1,20 @@
 ---
-title: 'Mark Liu: El doctor de Berkeley que sucedió a Morris Chang, seis años de decisiones en la grieta del semiconductor entre Taiwán y EE.UU.'
-description: 'En junio de 2018, Morris Chang se retiró y Mark Liu junto con C.C. Wei asumieron conjuntamente el liderazgo de TSMC. Este doctor en ingeniería eléctrica de Berkeley dirigió con precisión de ingeniero la fábrica de chips más importante del mundo, anunciando durante seis años de competencia tecnológica entre EE.UU. y China la construcción de una planta en Arizona y negociando repetidamente en el terreno geopolítico. En junio de 2024 dejó el cargo y cedió el mando a C.C. Wei, dejando como última frase «por favor, compren acciones de TSMC».'
+title: 'C.C. Wei: El doctorado de Berkeley que sucedió a Morris Chang, seis años de decisiones en la brecha entre Taiwán y EE. UU. en el sector de los chips'
+description: 'Doctor en Ingeniería Eléctrica por la Universidad de California, Berkeley. Se unió a TSMC en 1991, comenzando como subgerente de I+D y participando profundamente en el desarrollo de múltiples generaciones de procesos, desde 0.35 micrómetros hasta 7 nanómetros. En 2018, sucedió a Morris Chang como presidente; durante sus seis años al mando, anunció la construcción de una planta en Arizona y expandió la inversión de US$12 billion a más de US$165 billion, utilizando el lenguaje preciso de un ingeniero para establecer los límites de TSMC en medio de la geopolítica entre Taiwán, EE. UU. y China. En junio de 2024, dejó el cargo para ceder el relevo a C.C. Wei, dejando como único mensaje de jubilación: "Por favor, compren TSMC".'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '科技與企業'
 tags: ['TSMC', 'semiconductores', 'geopolítica', 'liderazgo empresarial']
-readingTime: 7
+subcategory: '科技與企業'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/劉德音.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-05-26T21:07:27Z'
+translatedAt: '2026-11-29T04:44:58.116067+00:00'
 ---
 
 # Mark Liu: El doctor de Berkeley que sucedió a Morris Chang, seis años de decisiones en la grieta del semiconductor entre Taiwán y EE.UU.

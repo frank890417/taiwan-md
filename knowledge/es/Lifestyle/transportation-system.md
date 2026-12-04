@@ -2,6 +2,7 @@
 title: 'El sistema de transporte de Taiwán: cómo una isla se comprimió a 90 minutos'
 description: 'En 1946, Taiwán pasó de conducir por la izquierda a la derecha de la noche a la mañana. La Cordillera Central recorre 273 km de norte a sur y divide la isla de 36.000 km² en dos mitades. Sesenta años después, el tren de alta velocidad comprimió 394 km en 90 minutos, y el Túnel de Xueshan redujo el trayecto a Yilan de 2 horas a 40 minutos. Diez años más tarde, catorce millones de motocicletas saturaron cada intersección. La historia del transporte de esta isla es la historia de su identidad.'
 date: 2026-04-26
+category: 'Lifestyle'
 tags:
   [
     'transporte',
@@ -21,12 +22,26 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
-translatedFrom: Lifestyle/台灣交通系統.md
-sourceCommitSha: '8790dbf1'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-06-25T16:41:05+00:00'
-category: Lifestyle
+datasets:
+  - id: '14208'
+    name: '機動車輛登記數統計'
+    url: 'https://data.gov.tw/dataset/14208'
+    agency: '交通部公路局'
+    update_freq: '每1月'
+    why: '文中 1,400 萬輛機車、每千人 678 輛，逐月登記數可自己算成長曲線'
+    verified: 2026-06-10
+  - id: '25932'
+    name: '桃園市A1及A2類道路交通事故每年統計-傷亡人數統計(91至114年)'
+    url: 'https://data.gov.tw/dataset/25932'
+    agency: '桃園市政府警察局'
+    update_freq: '每1年'
+    why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
+    verified: 2026-06-10
+translatedFrom: 'Lifestyle/台灣交通系統.md'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:2c219e346ff9d935'
+sourceBodyHash: 'sha256:be88d712b2f83b31'
+translatedAt: '2026-12-02T11:41:09.208281+00:00'
 ---
 
 # El sistema de transporte de Taiwán: cómo una isla se comprimió a 90 minutos
@@ -137,24 +152,31 @@ No es perfecto, pero funciona. A veces está abarrotado, a veces es lento, a vec
 
 Aquella decisión abrupta de 1946 de cambiar los coches de lado de la noche a la mañana, setenta años después, dio lugar al tren de alta velocidad, el metro, YouBike, Gogoro y la EasyCard. Las herramientas cambiaron por completo, pero ese espíritu de «da igual, primero arranquemos» no ha cambiado desde el primer día.
 
-## El aeropuerto de Taoyuan y el puerto de Kaohsiung: las dos puertas de la isla
+## El Aeropuerto de Taoyuan y el Puerto de Kaohsiung: las dos puertas de la isla
 
-La red terrestre conecta el interior de Taiwán, pero la relación de la isla con el mundo se articula a través de dos puertas: el Aeropuerto Internacional de Taoyuan y el puerto de Kaohsiung.
+La red terrestre conecta el interior de Taiwán, pero la relación de esta isla con el mundo se realiza a través de dos puertas: el Aeropuerto Internacional de Taoyuan y el Puerto de Kaohsiung.
 
-El aeropuerto de Taoyuan es el mayor aeropuerto internacional de Taiwán. En 2024, su volumen de pasajeros fue de aproximadamente 44 millones, ocupando el puesto 35 entre los aeropuertos mundiales[^24]. La fase principal de la Terminal 3 se completó a finales de 2025 y entró en fase de pruebas, con inauguración prevista para la segunda mitad de 2026; una vez terminada en su totalidad, la capacidad del aeropuerto aumentará de 45 millones a 82 millones de pasajeros anuales, devolviendo a Taiwán a la competición por ser un hub asiático[^25]. En el área metropolitana de Taipéi, el aeropuerto de Songshan se encarga de las rutas domésticas y las del estrecho de Taiwán; en el sur, el aeropuerto internacional de Kaohsiung —tres aeropuertos más los de las islas periféricas cubren todas las necesidades de vuelos exteriores.
+El Aeropuerto de Taoyuan es el mayor aeropuerto internacional de Taiwán. En 2024, su volumen de pasajeros fue de aproximadamente 44 millones, ocupando el puesto 35 en el ranking mundial de aeropuertos[^24]. La fase principal de la primera etapa de la Terminal 3 se completó a finales de 2025 y ha entrado en fase de pruebas, con una puesta en marcha prevista para la segunda mitad de 2026; una vez finalizada por completo, la capacidad del aeropuerto aumentará de 45 millones a 82 millones de pasajeros anuales, devolviendo a Taiwán al escenario competitivo como centro logístico de Asia[^25]. En la ciudad de Taipéi, el Aeropuerto de Songshan se encarga de las rutas nacionales y las conexiones con China continental, mientras que en el sur se encuentra el Aeropuerto de Kaohsiung (Xiaogang); estos tres aeropuertos, junto con varios aeropuertos en islas periféricas, cubren todas las necesidades de vuelos internacionales de Taiwán.
 
-La historia del transporte marítimo es más dramática. Entre las décadas de 1980 y 2000, el puerto de Kaohsiung fue el tercer mayor puerto de contenedores del mundo, solo por detrás de Hong Kong y Singapur, y un pilar del transporte marítimo asiático[^26]. Pero a partir de 2000, los puertos chinos crecieron rápidamente y uno tras otro superaron a Kaohsiung: Shanghái, Ningbo, Shenzhen, Guangzhou, Qingdao. En 2024, el puerto de Kaohsiung cayó al puesto 18 mundial, con un volumen de aproximadamente 9,43 millones de TEU[^27]. Este cambio en el ranking refleja algo que va más allá del puerto en sí: es un efecto secundario de la transición de la estructura económica taiwanesa de «fábrica del mundo» a «centro de la cadena de suministro de semiconductores». El puerto de Keelung, por su parte, se ha reconvertido hacia el modelo de puerto base de cruceros, recibiendo más de 100 escalas de cruceros internacionales en 2024, consolidándose como un nodo emergente de cruceros en Asia[^28].
+La historia del transporte marítimo es aún más dramática. Entre la década de 1980 y los años 2000, el Puerto de Kaohsiung fue el tercer puerto de contenedores más grande del mundo, solo superado por Hong Kong y Singapur, siendo un pilar del transporte marítimo en Asia[^26]. Sin embargo, tras el año 2000, la rápida ascensión de los puertos de China continental hizo que el Puerto de Kaohsiung fuera superado sucesivamente por Shanghái, Ningbo, Shenzhen, Guangzhou y Qingdao. En 2024, el ranking mundial del Puerto de Kaohsiung cayó al puesto 18, con un volumen de movimiento de contenedores de aproximadamente 9,43 millones de TEU[^27]. Este cambio en la clasificación refleja algo más que el propio puerto: es un efecto secundario de la transición de la estructura económica de Taiwán de ser la «fábrica del mundo» a convertirse en un «centro de la cadena de suministro de semiconductores». Por su parte, el Puerto de Keelung se ha transformado siguiendo la ruta de puerto base para cruceros, recibiendo más de 100 cruceros internacionales en 2024, consolidándose como uno de los nuevos nodos de cruceros en Asia[^28].
 
 > **⚠️ Observación estructural**
-> El transporte exterior de Taiwán presenta un desequilibrio: un solo aeropuerto (Taoyuan) absorbe el 80 % del tráfico internacional, y un solo puerto (Kaohsiung) concentra el 60 % de los contenedores. Este diseño de «puerta única» vincula el destino de la ciudad aeroportuaria de Taoyuan y la zona portuaria de Kaohsiung directamente a los cambios industriales de Taiwán. Cuando TSMC decidió construir una planta en Arizona, el tráfico de pasajeros de negocios del aeropuerto de Taoyuan también se redujo. La infraestructura deja de ser un servicio a la economía y pasa a ser redefinida junto con ella.
+> Existe un desequilibrio en el transporte exterior de Taiwán: en el transporte aéreo, un solo aeropuerto (Taoyuan) absorbe el 80% del volumen internacional; en el marítimo, un solo puerto (Kaohsiung) absorbe el 60% de los contenedores. Este diseño de «puerta única» hace que el destino de la Ciudad Aeroportuaria de Taoyuan y de la zona portuaria de Kaohsiung esté directamente ligado a los cambios industriales de Taiwán. Cuando TSMC decidió establecer una fábrica en Arizona, el flujo de pasajeros de negocios en el Aeropuerto de Taoyuan también disminuyó. La infraestructura ha superado su papel de servicio económico: se está redefiniendo junto con la propia economía.
 
-**Lecturas complementarias**:
+```tw-map
+Replay 2026-08-06: Los vuelos y barcos alrededor de Taiwán siguen sus rutas reales, los trenes de toda la isla siguen sus horarios
+Vuelos y barcos: alrededor de Taiwán | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Red ferroviaria de Taiwán: TRA, HSR, Metro | rail | 120.9,23.8,7 | 2026-08-06 8
+Fuente: Mini Taiwan Pulse (Migu); Horarios TDX del Ministerio de Transporte, señales AIS de barcos, FlightRadar24
+```
 
-- [El sistema de autobuses de Taiwán](/es/lifestyle/taiwan-bus-system) — Cómo se mueven las «personas sin volante» en una isla de motocicletas, y por qué este sistema se está colapsando primero en las zonas rurales
-- [La cultura de las tiendas de conveniencia en Taiwán](/es/lifestyle/convenience-store-culture) — Otra infraestructura que no deja de funcionar las 24 horas, igual que el sistema de transporte
-- [La cultura de la motocicleta en Taiwán](/es/lifestyle/taiwan-scooter-culture) — Detrás de los 14 millones de motocicletas: diseño urbano, política de clases y guerra por el derecho de vía
-- [El desarrollo de la cadena de suministro de vehículos eléctricos en Taiwán](/es/technology/taiwan-electric-vehicle-industry-chain) — Más allá de Gogoro: el papel de Taiwán en la cadena global de suministro de vehículos eléctricos
-- [Características geográficas y formación de la isla de Taiwán](/es/geography/geography-and-geology) — El origen geológico de placas de la Cordillera Central y la división este-oeste
+**Lecturas adicionales**:
+
+- [El sistema de autobuses de Taiwán](/es/lifestyle/taiwan-bus-system) — Cómo se mueven las «personas sin volante» en la isla de las motocicletas, y la historia de cómo este sistema está colapsando primero en las zonas rurales.
+- [La cultura de las tiendas de conveniencia en Taiwán](/es/lifestyle/convenience-store-culture) — Otra infraestructura que, al igual que el sistema de transporte, no deja de funcionar las 24 horas.
+- [La cultura de las motocicletas en Taiwán](/es/lifestyle/taiwan-scooter-culture) — El diseño urbano, la política de clases y la guerra por el derecho de paso detrás de los 14 millones de motocicletas.
+- [Desarrollo de la cadena de suministro de vehículos eléctricos en Taiwán](/es/technology/taiwan-electric-vehicle-industry-chain) — Más allá de Gogoro, el papel de Taiwán en la cadena de suministro global de vehículos eléctricos.
+- [Características geográficas y formación de la isla de Taiwán](/es/geography/geography-and-geology) — La Cordillera Central y las raíces geológicas de la división entre el este y el oeste.
 
 ## Datos abiertos
 

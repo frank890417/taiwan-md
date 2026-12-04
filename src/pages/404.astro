@@ -474,9 +474,11 @@ const categories = [
     // 爬蟲，所以落在死路上的是真的讀者。站上任何一層都沒有吐出這種連結
     // （src / public / config 全庫零命中），壞的不是我們的連結。
     //
-    // 為什麼不是用 301 名單解：這個 host 是 GitHub Pages（deploy-pages@v5，
-    // 回應帶 x-github-request-id），_redirects 在那裡不會被讀，meta-refresh
-    // stub 是唯一的原生導向路徑——而 stub 必須逐條預先產生。這一族的形狀是
+    // 為什麼不是用 301 名單解（2026-10-13 當時）：這個 host 是 GitHub Pages
+    // （deploy-pages@v5，回應帶 x-github-request-id），_redirects 在那裡不會被讀，
+    // meta-refresh stub 是唯一的原生導向路徑——而 stub 必須逐條預先產生。
+    // （2026-12-02 補記：2026-11-29 起正式站在 Cloudflare，_redirects 會被讀，
+    // 這一族理論上可以改用帶萬用字元的 301 規則接；本支照舊，沒有改。）這一族的形狀是
     // /{lang}{lang}/{任何文章路徑}，1,124 篇 × 12 語約 1.3 萬個可能網址，
     // 逐條列舉等於每個新網址都要先讓一位讀者吃一次 404、再等監測器兩天後
     // 看到它。同一支規則放在這裡，整族一次蓋完，包含還沒有人踩過的。

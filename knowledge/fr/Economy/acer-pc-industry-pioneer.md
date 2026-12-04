@@ -28,8 +28,10 @@ rationale:
   whats_excluded: '明基西門子虧損細節（歸屬鐵律：屬李焜耀的明基電通、非宏碁本體，僅作 ABW 兄弟命運一筆帶過）；中國市場掉隊（無獨立硬數據，移除）；ConceptD/Predator 工業設計評比、ESG/RE100（次要 facet，不進主線）；蘭奇個人晚年（僅作 2013 對照一句）。'
   where_it_hedges: '市值/排名全部標日期（華碩約 4.4 倍寫 2026/06，不用 2015 的 3.8x）；「宏碁 DNA 在緯創最深厚」加「據報導」；42.8% 標明是營運利益非營收；2011 庫存 US$1.5 億非 15 億；小教授一號釘 1981；1988 上市 2306 與 1996 宏科 2353 分開；小金雞翻身寫「進行式非完成式」。'
 relatedDiary: ['2026-07-06-115400-acer-evolve']
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：宏碁.md'
-sourceCommitSha: 'a94bbcf6b'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:f4628301afebb26c'
 sourceBodyHash: 'sha256:51e7134a2abf4bcf'
 translatedAt: '2026-07-29T01:32:44+08:00'
@@ -70,7 +72,7 @@ Au début des années 1990, Acer a rencontré son premier tournant critique.
 
 C'était sa « première reconstruction ». À partir de 1989, Shih Chih-jung a d'abord restructuré l'organisation en centres de profit indépendants, proclamant des visions telles que « île technologique » et « citoyen du monde ». La véritable transformation structurelle a eu lieu en 1992, avec la présentation simultanée de deux concepts : le premier était le « modèle fast-food » — Taïwan agissait comme une cuisine centrale produisant en masse des composants standard à longue durée de vie (cartes mères, moniteurs), qui étaient ensuite envoyés vers des unités commerciales à travers le monde pour être assemblés localement. Les ordinateurs étaient vendus comme des hamburgers, utilisant les composants les plus récents localement pour économiser sur les frais de transport et les droits de douane ; le second était l'« architecture maître-esclave », permettant aux groupes commerciaux locaux d'être en première ligne comme « maîtres » pour conquérir les marchés locaux, tandis que le siège se retirait au second plan comme « esclave » pour assurer le support[^9].
 
-La courbe du sourire a été dessinée précisément pour convaincre ses collaborateurs d'accepter ce changement. C'était un graphique de communication interne qui ressemblait davantage à un ordre opérationnel qu'à une théorie académique : il fallait convaincre les employés d'Acer de renoncer à l'assemblage à faible valeur ajoutée à Taïwan et de concentrer leurs efforts sur les deux extrémités, la R&D et la marque. Shih Chih-jung était très clair : « La recherche et développement sur le côté gauche de la courbe est une compétition mondiale, tandis que le marketing sur le côté droit est une compétition régionale. »[^100] La R&D doit rivaliser avec le monde entier, alors que la marque peut être approfondie localement : c'était le second niveau de sens caché dans la courbe du sourire.
+La courbe du sourire a été dessinée précisément pour convaincre ses collaborateurs d'accepter ce changement. C'était un graphique de communication interne qui ressemblait davantage à un ordre opérationnel qu'à une théorie académique : il fallait convaincre les employés d'Acer de renoncer à l'assemblage à faible valeur ajoutée à Taïwan et de concentrer leurs efforts sur les deux extrémités, la R&D et la marque. Shih Chih-jung était très clair : « La recherche et développement sur le côté gauche de la courbe est une compétition mondiale, tandis que le marketing sur le côté droit est une compétition régionale. »[^10] La R&D doit rivaliser avec le monde entier, alors que la marque peut être approfondie localement : c'était le second niveau de sens caché dans la courbe du sourire.
 
 ```tw-versus
 Extrémités de la courbe du sourire | Milieu de la courbe du sourire

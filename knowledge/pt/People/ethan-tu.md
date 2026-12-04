@@ -1,15 +1,15 @@
 ---
-title: 'Ethan Tu (杜奕瑾)'
-description: 'Com um computador 486, ergueu o maior fórum de Taiwan, liderou o lançamento da Cortana na Microsoft e depois abriu mão de um alto salário para voltar a Taiwan e fazer IA sem fins lucrativos — a história digital de trinta anos do criador do PTT'
+title: 'Du Yi-chin'
+description: 'O engenheiro que utilizou um computador 486 num dormitório da Universidade Nacional de Taiwan para implementar o PTT, permitindo que este fórum de texto puro sobrevivesse à bolha das internet e à concorrência das redes sociais, permanecendo trinta anos depois como um núcleo central do discurso público em Taiwan. Após mudar-se para os EUA para realizar investigação genética no Instituto Nacional de Saúde, liderou o lançamento da assistente de voz multiplataforma Cortana na Microsoft. Em 2017, renunciou a um salário elevado em Seattle para regressar a Taiwan e fundar o Taiwan AI Labs, a primeira instituição de investigação de IA aberta e sem fins lucrativos da Ásia, dedicando-se a imagens médicas, reconhecimento de voz e defesa contra guerra cognitiva, além de promover modelos de linguagem de código aberto em chinês tradicional.'
 date: 2026-03-30
 category: 'People'
 tags:
   [
-    'Ethan Tu',
+    'Du Yi-chin',
     'PTT',
     'Taiwan AI Labs',
-    'democracia digital',
-    'inteligência artificial',
+    'Democracia Digital',
+    'Inteligência Artificial',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md'
@@ -17,11 +17,13 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 readingTime: 9
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/杜奕瑾.md'
-sourceCommitSha: 'ab47ff39c'
+sourceCommitSha: '20dcddf339'
 sourceContentHash: 'sha256:61081ca7c646947e'
 sourceBodyHash: 'sha256:f186e67ce03f9679'
-translatedAt: '2026-07-29T02:35:13+08:00'
+translatedAt: '2026-11-25T03:22:25.917379+00:00'
 ---
 
 # Ethan Tu (杜奕瑾)

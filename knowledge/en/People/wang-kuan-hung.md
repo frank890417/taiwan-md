@@ -1,6 +1,6 @@
 ---
-title: 'Wang Kuan-hung: The Coach Was the Last Taiwanese Swimmer to Stand on an Asian Games Podium'
-description: "In the 2026 Nagoya Asian Games men's 200m butterfly final, Wang Kuan-hung touched the wall in 1:55.05, winning Taiwan's first-ever men's swimming gold at the Asian Games and the nation's second swimming gold in 28 years. His coach by the poolside, Huang Chih-yung, was the last Taiwanese male swimmer to stand on an Asian Games podium back in 1998, connecting their legacies through a single thread."
+title: 'Wang Kuan-hung: The Coach Was the Last Taiwanese Swimmer to Stand on the Asian Games Podium'
+description: "In the men's 200m butterfly final at the 2026 Nagoya Asian Games, Wang Kuan-hung touched the wall in 1:55.05, winning Taiwan's first-ever men's swimming gold medal in Asian Games history and the second swimming gold for Taiwan in 28 years. Before the race, he suffered from acute tendon inflammation in his waist that made it almost impossible to exert force. His coach by the poolside, Huang Chih-yung, was a bronze medalist at the 1998 Bangkok Asian Games and the last Taiwanese male swimmer to stand on the Asian Games podium. Wang dedicated this gold medal to his coach, as the mentor and student connected the same legacy."
 date: 2026-10-12
 category: 'People'
 tags:
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:36+08:00'
+translatedAt: '2026-12-02T13:07:08.267866+00:00'
 ---
 
 # Wang Kuan-hung: The Coach Was the Last Taiwanese Swimmer to Stand on an Asian Games Podium

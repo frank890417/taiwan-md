@@ -1,27 +1,30 @@
 ---
-title: "Stefanie Sun : 1 voix d'avance sur Jay Chou, 1 000 chansons recréées par IA, elle répond « Être moi-même suffit »"
-description: "Le 9 juin 2000, une jeune Singapourienne fait ses débuts à Taïwan avec « Tian Hei Hei » (天黑了), son premier album vendu à 330 000 exemplaires, remportant la première place des ventes annuelles. L'année suivante, aux Golden Melody Awards, elle bat Jay Chou d'une seule voix pour le prix de meilleure nouvelle artiste ; quatre ans plus tard, avec l'album « Stefanie », elle devient la première artiste de l'histoire des Golden Melody à remporter à la fois le prix de meilleure nouvelle artiste et celui de meilleure chanteuse. En 2023, une IA reproduit sa voix pour interpréter plus de 1 000 chansons. Sa réponse tient en une phrase : « Être moi-même, c'est déjà suffisant. »"
+title: "Stefanie Sun : une voix qui a devancé Jay Chou d'une seule voix, l'IA reproduit 1000 de ses chansons, elle répond « être soi-même suffit »"
+description: "Chanteuse singapourienne ayant débuté à Taïwan avec la reprise du chant enfantin Hokkien « Tian Hei Hei ». Son premier album en 2000 s'est vendu à 330 000 exemplaires, lui valant le titre de meilleur vendeur de l'année. L'année suivante, elle remporte le prix du Meilleur Nouvel Artiste aux Golden Melody Awards, devançant Jay Chou d'une seule voix. En 2002, Asian Week consacre le « phénomène Stefanie Sun » dans un reportage de 15 pages. En 2005, avec l'album « Stefanie », elle devient la première artiste de l'histoire à remporter simultanément les prix de Meilleur Nouvel Artiste et de Meilleure Chanteuse. Elle revient sur le devant de la scène en 2014 avec « Kepler » et lance sa tournée mondiale. En 2023, l'IA utilise sa voix pour interpréter plus de 1000 chansons ; sa réponse est simple : être soi-même suffit."
 date: 2026-04-19
+category: 'People'
 tags:
   [
-    'Musique',
-    'Musique pop',
-    'Chanteuse',
+    'musique',
+    'musique pop',
+    'chanteuse',
     'Golden Melody Awards',
     'Singapour',
-    'Musique sinophone',
-    'Intelligence artificielle',
+    'musique mandarine',
+    'intelligence artificielle',
   ]
-category: 'People'
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-19
 lastHumanReview: false
-translatedFrom: People/孫燕姿.md
-sourceCommitSha: 'ac1d187a'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/孫燕姿.md'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:5d0b586f39d87683'
 sourceBodyHash: 'sha256:22d5eb111a89acdd'
-translatedAt: 2026-05-01T20:54:17+08:00
+translatedAt: '2026-12-02T14:31:56.596130+00:00'
 ---
 
 > **En 30 secondes :** Stefanie Sun (孫燕姿) naît à Singapour en 1978. Elle fait ses débuts à Taïwan en 2000 avec « Tian Hei Hei » (天黑黑), premier album vendu à 330 000 exemplaires, en tête des ventes annuelles. En 2001, aux Golden Melody Awards, elle bat [Jay Chou](/fr/people/jay-chou/) d'une seule voix pour le prix de meilleure nouvelle artiste ; en 2005, elle devient la première artiste à remporter à la fois le prix de meilleure nouvelle artiste et celui de meilleure chanteuse. Sa voix est la mémoire sonore d'une génération à Taïwan, mais elle est restée Singapourienne. En 2023, une IA utilise sa voix pour interpréter plus de 1 000 chansons. Elle choisit la philosophie plutôt que le procès : « Être moi-même, c'est déjà suffisant. »

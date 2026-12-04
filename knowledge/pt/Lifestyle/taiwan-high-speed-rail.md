@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-11-28T20:54:17.470735+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em janeiro de 2007, o Trem de Alta Velocidade (HSR) começou com serviço comercial entre Banqiao e Zuoying; em março do mesmo ano, a linha completa Taipé-Kaohsiung entrou em operação, transformando o corredor oeste de 345 km em uma viagem diária viável. O outro lado da moeda é o BOT, a imprecisão na previsão de demanda e a pressão financeira: embora o HSR tenha encurtado o tempo entre cidades, ele não eliminou automaticamente as distâncias entre estações e centros urbanos; se os arredores das estações podem gerar nova vida depende das conexões, do uso da terra e da ligação com o centro da cidade. [^1] [^2] [^3]

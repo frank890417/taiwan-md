@@ -1,12 +1,12 @@
 ---
-title: 'Tsai A-ga: do pioneiro dos influenciadores à vocação de assistente social, o homem que usou 18 anos de tráfego para virar o destino'
-description: 'Em 2022, o primeiro influenciador de Taiwan a atingir um milhão de inscritos, Tsai A-ga, vendeu a casa e fundou a "Associação de Assistência Social Haolijia", transformando 18 anos de influência acumulada em vocação social. Do vídeo queimando a bandeira em 2008 ao recorde de "influenciador mais jovem a atingir um milhão" estabelecido por Tsai Tao-kuei em 2022, Tsai A-ga, em meio a tráfego, controvérsias e traições, sempre protegeu aquela alma de assistente social que quer acender a esperança para crianças vulneráveis.'
+title: 'Cai A-ga: do pioneiro dos influenciadores à vocação de assistente social, o homem que usou 18 anos de tráfego para transformar seu destino'
+description: 'Primeiro criador de Taiwan a ultrapassar um milhão de inscritos, formado em mestrado em assistência social, tornou-se viral acidentalmente em 2008 devido a um vídeo queimando a bandeira nacional, e desde então percorreu 18 anos entre controvérsias, agressões nas ruas e traição de funcionários veteranos. Em 2022, liderou seu filho mais velho de 4 anos, Cai Tao-gui, a estabelecer o recorde de influenciador mais jovem a atingir um milhão de seguidores; no mesmo ano, vendeu a casa onde morava há 6 anos para fundar a "Associação de Assistência Social Haoli Jia", investindo anualmente NT$1 milhão em bolsas de estudo para ajudar crianças que, como ele outrora, vieram de origens humildes mas possuem talento — no auge do tráfego, retornando da condição de influenciador à vocação de assistente social.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-kuei',
+    'Cai A-ga',
+    'Cai Tao-gui',
     'YouTuber',
     'assistente social',
     'assistência social',
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-04T21:39:26.532768+00:00'
+translatedAt: '2026-11-29T19:26:58.248771+00:00'
 ---
 
 > **Resumo em 30 segundos:**

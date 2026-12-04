@@ -48,6 +48,7 @@ git checkout main && git pull origin main
 - Chrome MCP technical pattern (Threads execCommand insertText, X 不支援 reply via MCP)
 - 6 critical pitfalls (含 5/28 新增 Pitfall 6)
 - D+0/D+2/D+5/D+7/D+30 cadence
+- 動態頁「提及了你」（讀者在自己帳號提到我們）：不回，但要打開讀。提到用語保存計畫、列了詞 → 貼文網址＋詞原樣寫進當月 `reports/research/YYYY-MM/terminology-gap.md` §讀者現場；指出文章錯誤 → A／C 桶；補充文章 → B 桶。memory 寫「讀了、轉去哪裡」（pipeline v3.4 §動態頁）
 
 ## Stage 3: 邊界
 

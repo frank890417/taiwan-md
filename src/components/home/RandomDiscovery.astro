@@ -29,52 +29,167 @@ const langPrefixes = [
 const routedCats = categoryList;
 ---
 
-<!--
-  Phase 7.6 — RandomDiscovery.astro (Tier 1 home component)
-  Scoped <style> removed. `@keyframes dice-roll` moved to
-  global.css (alongside marquee-* and float*). The button's
-  shimmer ::before pseudo is expressed via `[&::before]:` and
-  `hover:[&::before]:left-full` arbitrary variants. The
-  `.random-text` / `.random-subtitle` classes kept as JS hooks
-  (the script uses `querySelector('.random-text')` to swap text).
-  Background noise pattern stays as inline style="" because
-  data URLs with commas/apostrophes don't round-trip cleanly
-  through Tailwind arbitrary values.
--->
-<section
-  class="relative mx-auto my-16 max-w-[600px] overflow-hidden rounded-3xl border border-[rgba(245,158,11,0.2)] bg-[linear-gradient(135deg,#fffbeb_0%,#fef3c7_50%,#fed7aa_100%)] px-8 py-12 text-center max-[480px]:mx-4 max-[480px]:my-12 max-[480px]:px-4 max-[480px]:py-8"
->
-  <div
-    class="pointer-events-none absolute inset-0 opacity-60"
-    style="background-image: url(&quot;data:image/svg+xml,%3Csvg width='30' height='30' viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23f59e0b' fill-opacity='0.03' fill-rule='evenodd'%3E%3Cpath d='M15 0L20 10L30 15L20 20L15 30L10 20L0 15L10 10Z'/%3E%3C/g%3E%3C/svg%3E&quot;);"
-    aria-hidden="true"
-  >
-  </div>
-  <div class="relative z-[2]">
+{
+  /*
+  RandomDiscovery — 骰子：隨機發現一篇（2026-03-18 就有的原味）。
+
+  2026-11-19 首頁第一期：從獨立的琥珀色大方塊，改成一列（說明在前、按鈕在後），
+  放進「不知道從哪開始？」那一區的底部，跟閱讀路徑併成一區。文字與行為都沒變。
+  骰子圖示原本無限晃動，現在只在滑過按鈕時轉一次（規格 1.4：不放循環動畫）。
+
+  2026-11-19 哲宇回饋「這兩個按鈕排版壞掉、還是沒有排好」：底部原本有三種按鈕
+  （細框膠囊、綠色漸層大按鈕、橘色漸層骰子卡），置中與靠左混在一起。現在整區置中，
+  說明一行、底下一排兩個同尺寸的行動：骰子是主要行動（實心，用 --color-ink），
+  「繼續探索更多主題」是次要行動（細框），由首頁樣板從 `secondary` slot 傳進來，
+  兩顆同寬同高同圓角，手機上下排列、等寬。不再用 --cta-amber 漸層與光澤偽元素。
+
+  `#random-discovery-btn`、`.random-text`、`.random-subtitle` 是腳本的掛鉤（腳本用
+  querySelector 換字），`data-component="RandomDiscovery"` 是冒煙測試 B3 的掛鉤，
+  都不要改名。`@keyframes dice-roll` 在 global.css。擲骰時按鈕上的字會換成文章標題；
+  按鈕寬度固定，長標題用刪節號收掉。
+*/
+}
+<div data-component="RandomDiscovery" class="rd">
+  <p class="rd-lead">{t('home.random.description')}</p>
+  <div class="rd-actions">
     <button
       id="random-discovery-btn"
+      type="button"
       data-ga-section="random_dice"
       data-ga-label="roll"
-      class="relative mb-6 min-w-[280px] cursor-pointer overflow-hidden rounded-[20px] border-none bg-[image:var(--cta-amber)] px-12 py-6 font-['jf-jinxuanlatte','Noto_Sans_TC','Source_Han_Sans_TC',sans-serif] text-[1.3rem] font-bold text-white shadow-[0_8px_25px_rgba(245,158,11,0.3)] transition-all duration-300 hover:-translate-y-1 hover:bg-[linear-gradient(135deg,#d97706,#b45309)] hover:shadow-[0_12px_30px_rgba(245,158,11,0.4)] active:scale-95 [&::before]:content-[''] [&::before]:absolute [&::before]:left-[-100%] [&::before]:top-0 [&::before]:h-full [&::before]:w-full [&::before]:bg-[linear-gradient(90deg,transparent,rgba(255,255,255,0.2),transparent)] [&::before]:transition-[left] [&::before]:duration-500 hover:[&::before]:left-full max-[480px]:min-w-[250px] max-[480px]:px-8 max-[480px]:py-[1.2rem] max-[480px]:text-[1.1rem]"
+      class="rd-btn rd-btn--primary"
     >
-      <span
-        class="mr-2 inline-block text-[1.8rem] [animation:dice-roll_2s_ease-in-out_infinite]"
-        >🎲</span
-      >
-      <span
-        class="random-text mb-[0.3rem] block text-[1.3rem] leading-tight max-[480px]:text-[1.1rem]"
-        >{t('home.random.button')}</span
-      >
-      <span
-        class="random-subtitle block text-[0.9rem] font-medium leading-none opacity-90 max-[480px]:text-[0.85rem]"
-        >{t('home.random.subtitle')}</span
-      >
+      <span class="rd-dice" aria-hidden="true">🎲</span>
+      <span class="rd-text">
+        <span class="random-text">{t('home.random.button')}</span>
+        <span class="random-subtitle">{t('home.random.subtitle')}</span>
+      </span>
     </button>
-    <p class="m-0 text-base font-semibold leading-[1.6] text-[#92400e]">
-      {t('home.random.description')}
-    </p>
+    <slot name="secondary" />
   </div>
-</section>
+</div>
+
+<style>
+  .rd {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+    text-align: center;
+  }
+  .rd-lead {
+    margin: 0;
+    max-width: 32em;
+    font-family: var(--font-reading);
+    font-size: 1.02rem;
+    font-weight: 500;
+    line-height: 1.75;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+  .rd-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  /* 兩顆行動同一套盒子：同寬、同高、同圓角。次要那顆是首頁樣板傳進來的 <a>，
+     所以選擇器用 :global 抓 slot 進來的元素。 */
+  .rd-btn,
+  .rd-actions > :global(a) {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 19rem;
+    max-width: 100%;
+    min-height: 64px;
+    border: 1px solid var(--color-ink);
+    border-radius: var(--radius-chip);
+    padding: 0.7rem 1.4rem;
+    font-family: var(--font-interface);
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      border-color 0.2s ease,
+      background-color 0.2s ease;
+  }
+  .rd-btn--primary {
+    background: var(--color-ink);
+    color: var(--color-bg);
+  }
+  .rd-btn--primary:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-soft);
+  }
+  .rd-btn--primary:active {
+    transform: scale(0.98);
+  }
+  .rd-actions > :global(a),
+  .rd-actions > :global(a:visited) {
+    border-color: var(--home-rule-strong);
+    background: transparent;
+    color: var(--color-ink);
+  }
+  .rd-actions > :global(a:hover) {
+    border-color: var(--color-ink);
+    color: var(--color-ink);
+    transform: translateY(-1px);
+  }
+
+  .rd-dice {
+    display: inline-flex;
+    flex: 0 0 auto;
+    font-size: 1.45rem;
+    line-height: 1;
+  }
+  .rd-btn:hover .rd-dice {
+    animation: dice-roll 0.8s ease-in-out;
+  }
+  .rd-text {
+    display: block;
+    min-width: 0;
+    max-width: calc(100% - 2.2rem);
+    text-align: start;
+  }
+  .random-text,
+  .random-subtitle {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .random-text {
+    font-size: 1.05rem;
+    line-height: 1.25;
+  }
+  .random-subtitle {
+    margin-block-start: 0.15rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.25;
+    opacity: 0.78;
+  }
+
+  @media (max-width: 640px) {
+    .rd-actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .rd-btn,
+    .rd-actions > :global(a) {
+      width: 100%;
+    }
+  }
+</style>
 
 <script
   is:inline

@@ -1,14 +1,14 @@
 ---
-title: 'Chen Sheng: de Changhua, primeiro álbum em 1988, trinta anos de réveillon são seu cartão de visita'
-description: 'Nascido em 29 de outubro de 1958 no distrito de Xizhou, condado de Changhua, Chen Sheng é o cantor-compositor mais distintivo da música independente de Taiwan. Lançou seu primeiro álbum solo "O Paraíso Lotado" em 1988 e, a partir de 1994, realizou concertos de réveillon consecutivos, tornando-se o ritual anual da última noite do ano na cena musical de Taiwan. Após cirurgia de câncer bucal em 2020, retornou aos palcos; em 2025, a 31ª edição "Grande Onda" ainda aconteceu.'
+title: 'Chen Sheng: Partindo de Changhua, primeiro álbum em 1988, trinta anos de shows de Ano Novo são seu cartão de visitas no mundo da música'
+description: "Cantor e compositor vindo de Xizhou, Changhua, lançou seu primeiro álbum, 'Crowded Paradise', em 1988, estabelecendo-se na cena musical de Taiwan com folk rock e letras poéticas. Desde 1994, realiza shows de Ano Novo consecutivamente por trinta anos, insistindo em cantar no momento emocional certo da música em vez de apenas seguir a contagem regressiva da meia-noite. Após retornar aos palcos após uma cirurgia de câncer bucal em 2020, sua 31ª celebração de Ano Novo em 2025, 'Grande Onda', marcou seu retorno ao canto e dedilhado de instrumentos em público após 22 anos, transformando a última noite de cada ano em um ritual anual insubstituível na indústria musical de Taiwan."
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Música',
     'Música Independente',
-    'Cantor-Compositor',
-    'Concerto de Réveillon',
+    'Cantor e Compositor',
+    'Show de Ano Novo',
     'Folk',
     'Rock',
   ]
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/陳昇.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:62dd044f9d1285a1'
 sourceBodyHash: 'sha256:b39a89251e94292a'
-translatedAt: '2026-07-26T15:32:46+08:00'
+translatedAt: '2026-11-29T04:43:22.827860+00:00'
 ---
 
 # Chen Sheng: de Changhua, primeiro álbum em 1988, trinta anos de réveillon são seu cartão de visita

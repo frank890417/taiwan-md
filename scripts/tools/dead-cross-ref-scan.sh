@@ -33,23 +33,21 @@ total_files=0
 total_refs=0
 dead_refs=0
 
-# Category mapping (lowercase URL → first-letter-uppercase folder)
+# 網址 slug → knowledge 資料夾：讀 src/config/categories.json 的內容分類（不含 about）。
+# 2026-12-02 前這裡是手寫 case，少了 politics，政治類的 cross-ref 一直沒被掃。
+_REPO_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+CATEGORY_PAIRS=$(python3 -c '
+import json, sys
+d = json.load(open(sys.argv[1], encoding="utf-8"))
+print(" ".join(f"{s}={f}" for s, f in d["contentCategoryFolders"].items()))
+' "$_REPO_ROOT/src/config/categories.json") || { echo "❌ 讀不到 src/config/categories.json" >&2; exit 2; }
+
 to_category() {
-    case "$1" in
-        people) echo "People" ;;
-        society) echo "Society" ;;
-        history) echo "History" ;;
-        culture) echo "Culture" ;;
-        music) echo "Music" ;;
-        nature) echo "Nature" ;;
-        technology) echo "Technology" ;;
-        food) echo "Food" ;;
-        art) echo "Art" ;;
-        lifestyle) echo "Lifestyle" ;;
-        geography) echo "Geography" ;;
-        economy) echo "Economy" ;;
-        *) echo "" ;;  # Skip non-knowledge categories
-    esac
+    local pair
+    for pair in $CATEGORY_PAIRS; do
+        if [ "${pair%%=*}" = "$1" ]; then echo "${pair#*=}"; return; fi
+    done
+    echo ""  # Skip non-knowledge categories
 }
 
 # URL decode (%XX → byte) using printf

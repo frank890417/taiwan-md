@@ -52,6 +52,7 @@ pre-push 的全站 article-health 掃的是磁碟上的工作樹，會掃到 dis
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import subprocess
 import sys
@@ -162,6 +163,95 @@ def blocking_orphans(output: str) -> list[str]:
     return files
 
 
+# 各機器各自往後加一行的帳本。當班在最後一個 commit 之後才寫收班那一行，就會留下
+# 一行沒 commit 的改動；origin 只要也動過同一個檔，之後每一輪合併都被它擋下。
+# 11-27 卡五個半小時、11-28 卡十四小時（12 個譯文 commit 推不出去）都是這一行。
+# .gitattributes 的 merge=union 只管兩邊都 commit 了的情形，管不到工作樹髒。
+APPEND_ONLY_LEDGERS = {"data/compute/claude-usage-ledger.jsonl"}
+
+
+def blocking_files(output: str) -> list[str]:
+    """合併訊息「would be overwritten by merge」列出的全部檔案，不分種類。"""
+    files, inside = [], False
+    for line in output.splitlines():
+        if "would be overwritten by merge" in line:
+            inside = True
+            continue
+        if inside:
+            if not line.startswith("\t"):
+                inside = False
+                continue
+            files.append(line.strip())
+    return files
+
+
+def ledger_only_blockers(output: str) -> list[str]:
+    """擋路的檔全部是只增帳本時回傳它們；混了別的檔就回空（那要人看）。"""
+    files = blocking_files(output)
+    if files and all(f in APPEND_ONLY_LEDGERS for f in files):
+        return files
+    return []
+
+
+# 衍生狀態檔：dispatcher 每次失敗就寫難篇記憶，status.py 任何人一跑就重寫狀態快取。
+# 兩個檔都不是誰的作品，內容可以從別處重算，所以擋路或衝突時這支自己收：
+#   · 工作樹髒、擋住合併 → 跟帳本一樣先補 commit
+#   · 兩邊都改過而衝突 → 難篇記憶逐鍵取大（跟 dispatcher 落盤同一條規則），
+#     狀態快取留本機版再用 status.py 重算
+# 11-29 那次：一個 worktree 收工時把本機還沒推的譯文 commit rebase 上 origin，同一個
+# commit 在兩邊變成兩個 hash，之後每個譯文 commit 都跟它在這兩個檔上相撞，七篇卡 3.7 小時。
+FAIL_MEMO_REL = "reports/babel/fail-memo.json"
+STATUS_REL = "knowledge/_translation-status.json"
+DERIVED_STATE = {FAIL_MEMO_REL, STATUS_REL}
+COMMITTABLE_BLOCKERS = APPEND_ONLY_LEDGERS | DERIVED_STATE
+
+
+def committable_blockers(output: str) -> list[str]:
+    """擋路的檔全部是帳本或衍生狀態檔時回傳它們；混了別的檔就回空（那要人看）。"""
+    files = blocking_files(output)
+    if files and all(f in COMMITTABLE_BLOCKERS for f in files):
+        return files
+    return []
+
+
+def max_merge_counts(*sides: dict) -> dict:
+    """難篇記憶的合併規則：每個鍵取各邊最大的次數。"""
+    out: dict = {}
+    for side in sides:
+        for k, v in side.items():
+            if isinstance(v, (int, float)) and v > out.get(k, 0):
+                out[k] = v
+    return out
+
+
+def resolve_derived_conflicts() -> bool:
+    """合併停在衝突時，衝突檔全是衍生狀態檔就自己解掉並收尾。回傳 True＝合併已完成。"""
+    conflicted = [f for f in git("diff", "--name-only", "--diff-filter=U").stdout.splitlines() if f]
+    if not conflicted or not all(f in DERIVED_STATE for f in conflicted):
+        return False
+    try:
+        if FAIL_MEMO_REL in conflicted:
+            sides = [json.loads(git("show", f":{stage}:{FAIL_MEMO_REL}").stdout) for stage in ("2", "3")]
+            (REPO / FAIL_MEMO_REL).write_text(
+                json.dumps(max_merge_counts(*sides), ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8")
+        if STATUS_REL in conflicted:
+            git("checkout", "--ours", "--", STATUS_REL)
+            subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "status.py")],
+                           cwd=REPO, capture_output=True, timeout=600)
+            json.loads((REPO / STATUS_REL).read_text(encoding="utf-8"))
+    except (OSError, ValueError, subprocess.SubprocessError) as e:
+        log(f"⚠️ 衍生狀態檔的衝突解不掉：{e}")
+        return False
+    git("add", "--", *conflicted)
+    c = git("commit", "--no-edit", timeout=600)
+    if c.returncode != 0:
+        log("⚠️ 衝突解完但合併收不了尾：" + (c.stdout + c.stderr)[-400:])
+        return False
+    log(f"🧩 合併只在衍生狀態檔上衝突（{', '.join(conflicted)}），已照規則解掉")
+    return True
+
+
 def dispatcher_alive() -> bool:
     return subprocess.run(["pgrep", "-f", "babel-dispatch.py"], capture_output=True).returncode == 0
 
@@ -179,6 +269,19 @@ def merge_origin() -> bool:
         return False
     try:
         r = git("merge", "--no-edit", "origin/main", timeout=300)
+        if r.returncode != 0 and not (REPO / ".git" / "MERGE_HEAD").exists():
+            ledgers = committable_blockers(r.stdout + r.stderr)
+            if ledgers:
+                c = git("commit", "--only", *ledgers, "-m",
+                        "🧬 [semiont] babel: 補 commit 還沒收的帳本與衍生狀態檔，讓合併 origin 不被它擋住")
+                if c.returncode == 0:
+                    log(f"🧾 擋住合併的只有帳本或衍生狀態檔（{', '.join(ledgers)}），已補 commit，重試合併")
+                    r = git("merge", "--no-edit", "origin/main", timeout=300)
+                else:
+                    log("⚠️ 帳本補 commit 失敗：" + (c.stdout + c.stderr)[-400:])
+        if r.returncode != 0 and (REPO / ".git" / "MERGE_HEAD").exists() and resolve_derived_conflicts():
+            log(f"🔀 合併 origin/main（落後 {behind} 個 commit）完成")
+            return True
         if r.returncode != 0:
             if (REPO / ".git" / "MERGE_HEAD").exists():
                 git("merge", "--abort")

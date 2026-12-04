@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-11-28T22:53:31.931738+00:00'
 ---
 
-> **Visão geral em 30 segundos:** Em 2004, o povo Truku tornou-se o 12.º povo indígena oficialmente reconhecido em Taiwan. Mas este nome não nasceu naquele ano. Após a batalha de Truku de 1914, os aldeamentos de montanha foram forçados a deslocar-se para os sopés, e a memória étnica foi sendo reconectada lentamente através da oralidade dos anciãos, do trabalho de campo dos membros do povo e do movimento de retificação do nome. Huang Chang-hsing caminhou dos 65 aos 75 anos, e junto com seu povo encontrou mais de 300 antigos pontos de aldeamento: a retificação recuperou a denominação, percorrer as montanhas é que transforma a denominação em vida.
+> **Resumo de 30 segundos:** Em 2004, o povo Truku tornou-se o 12.º povo indígena oficialmente reconhecido por Taiwan. No entanto, esse nome não surgiu naquele ano. Após a Batalha de Truku em 1914, as tribos das montanhas profundas foram forçadas a migrar para o sopé das montanhas, e a memória do grupo foi lentamente recuperada através de relatos orais de anciãos, explorações dos membros da tribo e movimentos de retificação de nome. Huang Chang-hsing percorreu o caminho dos 65 aos 75 anos, ajudando o seu povo a encontrar mais de 300 antigos locais de assentamento tribal: a retificação do nome recuperou a designação, mas retornar às montanhas é o que transforma essa designação em vida.
 
-![Representantes das diversas comunidades Truku em encontro com representantes do governo japonês em 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_Representantes das diversas comunidades Truku em encontro com representantes do governo japonês em 1910. Autor desconhecido. Wikimedia Commons, domínio público._
+![Representantes das diversas comunidades Truku reunindo-se com representantes do governo japonês em 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Representantes das diversas comunidades Truku reunindo-se com representantes do governo japonês em 1910. Autor desconhecido. Wikimedia Commons, domínio público._
 
 ## Huang Chang-hsing estende o mapa na trilha da montanha
 
@@ -169,20 +173,20 @@ O reconhecimento administrativo de 2004 é uma data clara, mas não é o ponto f
 
 ## Referências
 
-[^1]: [Agência Central de Notícias: Ancião Truku Huang Chang-hsing percorre montanhas há décadas, registando vestígios migratórios do seu povo](https://www.cna.com.tw/news/acul/202408310089.aspx) — Reportagem cultural da Agência Central de Notícias de 2024, entrevista com o ancião Truku Huang Chang-hsing, registando seu levantamento de território tradicional, investigação migratória, treino de jovens e mais de 300 antigos pontos de aldeamento.
+[^1]: [CNA: O ancião Taroko Huang Chang-hsing percorreu florestas por décadas, registrando os vestígios da migração de seu povo](https://www.cna.com.tw/news/acul/202408310089.aspx) — Reportagem cultural da CNA de 2024, entrevistando o ancião do povo Taroko, Huang Chang-hsing, registrando sua exploração de territórios tradicionais, pesquisas sobre migração, treinamento de jovens e mais de 300 antigos assentamentos tribais.
 
-[^2]: [Rede de Conhecimento Cultural dos Povos Indígenas de Taiwan: Migração Histórica — Povo Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Artigo histórico étnico mantido pelo Conselho de Assuntos dos Povos Indígenas do Governo Municipal de Taipé, compilando Truku Truwan, migração para leste a Hualien, distribuição de aldeamentos e migração pós-evento de 1914.
+[^2]: [Rede de Conhecimento Cultural dos Povos Indígenas de Taiwan: Migrações Históricas — Povo Taroko](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Artigo sobre história étnica mantido pelo Comitê de Assuntos Indígenas do Governo da Cidade de Taipei, organizando informações sobre Deluban, a migração para o leste de Hualien, a distribuição tribal e as migrações após os eventos de 1914.
 
-[^3]: [Conselho dos Povos Indígenas: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Página de introdução étnica em inglês do Conselho dos Povos Indígenas, com reconhecimento oficial de 2004, estatística populacional de 2020, e informações culturais sobre tecelagem, tatuagem facial, crença ancestral e gaya.
+[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — Página de introdução étnica em inglês do Conselho de Povos Indígenas, contendo o reconhecimento oficial de 2004, estatísticas populacionais de 2020, além de informações culturais sobre tecelagem, tatuagens faciais, ancestrais e gaya.
 
-[^4]: [Repositório Nacional de Memória Cultural: Movimento de Retificação do Nome do Povo Truku](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Recursos audiovisuais de entrevista arquivados pela ilha das histórias de Taiwan do Ministério da Cultura, contendo explicação de Teyra Yudaw sobre movimento de retificação, consciência étnica nos 12 anos anteriores e trabalho de história oral.
+[^4]: [Arquivo de Memória Cultural Nacional: O Movimento de Autodenominação do Povo Taroko](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Dados de entrevistas em vídeo arquivados na plataforma Taiwan Story Island do Ministério da Cultura, incluindo explicações de Teyra Yudaw sobre o movimento de autodenominação, a consciência tribal nos primeiros 12 anos e o trabalho de história oral.
 
-[^5]: [Biblioteca Online Huayi: Imaginação Étnica e/ou Revitalização Étnica — Significado e Dificuldades do Movimento de Separação/Retificação do Povo Truku](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Resumo de artigo académico de Zhao Zhong-qi (趙中麒) de 2004, discutindo história de classificação do povo Truku dentro do povo Atayal, movimento de retificação e controvérsias de nome pós-retificação.
+[^5]: [Airiti Library: Imaginação Étnica e/ou Revitalização Étnica — O significado e os dilemas do movimento de separação/autodenominação do povo Taroko](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Resumo de artigo acadêmico de Chiao Chung-chi (2004), discutindo a história da classificação do povo Taroko como parte do povo Atayal, o movimento de autodenominação e as controvérsias sobre o nome após o reconhecimento.
 
-[^6]: [Documentos dos Povos Indígenas: A Batalha de Truku contra o Japão vista dos Valores Tradicionais face ao Domínio Colonial](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Artigo da revista electrónica de documentos do Conselho dos Povos Indígenas, analisando tempo, escala militar da batalha de 1914 e conflito entre valores de vida Truku e direito de governação japonês.
+[^6]: [Documentação dos Povos Indígenas: Analisando os valores tradicionais diante do domínio colonial através das batalhas Taroko contra o Japão](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Artigo de periódico eletrônico do Conselho de Povos Indígenas, analisando o período, a escala militar e o conflito entre os valores de vida do povo Taroko e o direito de governança japonês durante as batalhas de 1914.
 
-[^7]: [Dicionário dos Povos Indígenas de Taiwan: Batalha de Truku](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entrada da base de dados de investigação histórica e cultural dos povos indígenas, compilando exércitos das rotas leste e oeste de 1914, linhas de postos avançados, número de aldeamentos e recolha de armas pós-batalha.
+[^7]: [Enciclopédia dos Povos Indígenas de Taiwan: Batalha de Taroko](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Verbete do banco de dados de pesquisa histórica e cultural indígena, organizando materiais históricos como as rotas militares leste e oeste de 1914, a Linha de Defesa (Aiyong Line), o número de tribos e o confisco de armas após a guerra.
 
-[^8]: [Site Temático dos Parques Nacionais de Taiwan: Cultura de Caça e Arte Cuteleira do Povo Truku](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Artigo temático do parque nacional, introduzindo estações de caça, normas de territórios de caça, cooperação colectiva, usos de facas e palavras do cuteleiro Xu You-xiang.
+[^8]: [Portal Temático dos Parques Nacionais de Taiwan: Cultura de Caça e Arte da Forja de Facas do Povo Taroko](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — Artigo temático de parques nacionais, apresentando as estações de caça, regulamentações de zonas de caça, cooperação comunitária, usos de ferramentas de corte e citações diretas do ferreiro Hsu Yu-hsiang.
 
-[^9]: [Conselho dos Povos Indígenas: Povo Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Artigo de introdução étnica em chinês, compilando principais áreas de residência, gaya, tecelagem tminun, tatuagem facial, agricultura, moradia, xilofone e harpa de boca, entre outros dados culturais.
+[^9]: [Conselho de Povos Indígenas: Povo Taroko](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Artigo de introdução étnica em chinês, organizando dados culturais sobre os principais locais de residência, gaya, tminun (tecelagem), tatuagens faciais, agricultura, habitação, xilofones e harmônicas de boca.

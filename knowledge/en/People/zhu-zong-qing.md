@@ -1,12 +1,12 @@
 ---
-title: 'Zhu Zong-qing'
-description: 'A percussionist who returned from the Vienna Conservatory and spent four decades bringing a niche art into Taiwan''s musical mainstream; he founded Taiwan''s first professional percussion ensemble, built a complete pedagogical system, and rooted rhythm and vitality across society from concert halls to campuses, earning the National Award for Arts and the title "Father of Taiwanese Percussion."'
+title: 'Chou Chun-Ching'
+description: 'A percussionist who returned from the Vienna Conservatory, he founded Taiwan''s first professional percussion ensemble in 1986 and established a comprehensive teaching system in 1991. With over 60 teaching centers across Taiwan, he has trained more than 200,000 students. His ensemble has performed in over 35 countries with a cumulative total of more than 3,000 performances. Over the past forty years, he has brought percussion from the fringes of the concert hall into the mainstream. Having served as the Artistic Director of the National Theater & Concert Hall and President of Taipei Arts University, he received the National Cultural Award in 2000 and is hailed as the "Father of Percussion in Taiwan."'
 date: 2026-03-21
 category: 'People'
 tags:
   [
-    'Figures',
-    'Zhu Zong-qing',
+    'People',
+    'Chou Chun-Ching',
     'Musician',
     'Percussion',
     'Education',
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:34+08:00'
+translatedAt: '2026-12-02T13:06:58.239082+00:00'
 ---
 
 # Zhu Zong-qing

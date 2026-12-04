@@ -1,22 +1,22 @@
 ---
-title: 'Wu Ming-yi: Taiwan mit dem Doppelblick wiederherstellen'
-description: 'Von der Schmetterlingszeitschrift zu Geschichten über gestohlene Fahrräder, von den verschwundenen Chuang-Hwa Malls bis zur Buchliste – wie der Professor für chinesische Literatur an der Dong Hwa University nutzt Naturkunde und Romane, damit die Welt gleichzeitig Insekten, Fahrräder und Kriegserinnerungen dieser Insel sehen kann. Internationale Übersetzungen und Medienpräsenz sind das Ergebnis eines Doppelblicks, nicht erst nach dem Finden von Auszeichnungen; die Staatsbürgerschaft ist nur eine Dicke.'
+title: 'Wu Ming-yi: Das verschwundene Taiwan mit Facettenaugen zurückschreiben'
+description: 'Der Sohn eines Schuhladens, der zwischen den Arkaden und Fußgängerbrücken des Zhonghua-Einkaufszentrums aufwuchs, begann mit 29 Jahren mit „Aufzeichnungen über verlorene Schmetterlinge“ das Nature Writing und ist heute Professor für chinesische Literatur an der Nationalen Dong-Hwa-Universität. Er vereint Insekten, Fahrräder, verschwundene Einkaufszentren und die Pazifik-Müllinsel in einem einzigen Facettenauge: Der 2011 erschienene „Magier auf der Fußgängerbrücke“ ließ das bereits abgerissene Zhonghua-Einkaufszentrum auf dem Papier wiederauferstehen, die 2015 veröffentlichte „Geschichte des gestohlenen Fahrrads“ schaffte es mit ihrer englischen Übersetzung 2018 auf die Longlist des International Booker Prize – als erstes Werk eines taiwanischen Autors.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'Taiwanische Literatur',
-    'Naturgeschreibung',
-    'Doppelblicker',
-    'Geschichten über gestohlene Fahrräder',
-    'Der Zauberer auf der Brücke',
-    'Chuang-Hwa Mall',
-    'Internationaler Buecherpreis',
-    'Shi Dai Lun',
+    'Taiwan-Literatur',
+    'Nature Writing',
+    'Facettenaugen-Mensch',
+    'Die Geschichte des gestohlenen Fahrrads',
+    'Der Magier auf der Fußgängerbrücke',
+    'Zhonghua-Einkaufszentrum',
+    'International Booker Prize',
+    'Shidailun',
     'Hualien',
-    'Dong Hwa University',
-    'Ökologische Literatur',
+    'Nationale Dong-Hwa-Universität',
+    'Ökoliteratur',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -35,11 +35,13 @@ rationale:
   whats_excluded: '獎項流水帳、國籍事件當主脊、劇情百科式複述、對楊双子的對立消費'
   where_it_hedges: '「首次外售」分層表述；公視預算分層；海風「刻板」爭議不升級成社群定罪'
   whos_pushing_back: '自然書寫深度批評、跨族裔再現政治、布克 shortlist 未進的國際書評場'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: '36aaa72e1'
-sourceContentHash: 'sha256:55029350d5152d22'
+sourceCommitSha: 'd0a3d68bdb'
+sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-09-25T15:03:22.085785+00:00'
+translatedAt: '2026-12-02T16:34:25.081132+00:00'
 ---
 
 # Wu Mingyi: Taiwan mit den „doppelten Augen“ zurückschreiben

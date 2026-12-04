@@ -1,16 +1,16 @@
 ---
-title: 'Jiayi Hühnchenreis: Ein 30-Tauch-Biss in die Stadtidentität'
-description: 'Nach dem Zweiten Weltkrieg brachten US-Truppen Hähne in Jiayi. Ein Meister namens Lin Tianshou schnitt das Hühnchen in Streifen, überzog es mit Soße und servierte es auf Reis. Siebenßig Jahre später wurde dieses 30-Tauch-Gericht von der Landwirtschaftsbehörde als das wichtigste Wahrzeichenreisgericht Taiwans gewählt. Für Jiayi ist das unbestritten: Hühnchenreis gehört zu Jiayi.'
+title: 'Chiayi Truthahnreis: Eine Schüssel für 30 NT$ als städtischer Identitätsausweis'
+description: 'Nach dem Zweiten Weltkrieg brachten US-Soldaten Truthähne nach Chiayi. Ein Meister namens Lin Tian-shou schnitt Hühnerfleisch in Streifen, goss Bratensauce darüber und legte es auf weißen Reis; später stellten die Läden auf Truthahn um. Siebzig Jahre später wurde diese 30-NT$-Schüssel vom Landwirtschaftsministerium zum besten der zehn taiwanesischen Signature-Reisgerichte gewählt. Chiayi-Bewohner können sich ein ganzes Neujahrsfest lang darüber streiten, „wer am besten schmeckt“, aber in einer Sache sind sie sich einig: Truthahnreis ist Chiayi.'
 date: 2026-04-24
 category: 'Food'
 tags:
   [
-    'Jiayi',
-    'Hühnchenreis',
+    'Chiayi',
+    'Truthahnreis',
     'taiwanesische Snacks',
     'US-Hilfe',
-    'Sprinkler-Hähnchenreis',
-    'Jiayi-Küche',
+    'Penshui-Hühnerreis',
+    'Chiayi-Küche',
   ]
 subcategory: '地方美食'
 author: 'zaious'
@@ -18,128 +18,140 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: false
 readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Food/嘉義火雞肉飯.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:961c8a81a8f8c3f1'
-sourceBodyHash: 'sha256:2b1f54ba6f041643'
-translatedAt: '2026-09-11T07:09:36+08:00'
+sourceCommitSha: '504ca79ad3'
+sourceContentHash: 'sha256:b4a75ac70f58469c'
+sourceBodyHash: 'sha256:585533d05d06c77d'
+translatedAt: '2026-11-29T13:36:13+08:00'
 ---
 
-> Die Herkunft des Jiayi Hähnchenreises ist ein Erbe des Kalten Krieges. Nach dem Zweiten Weltkrieg stationierte die US-Armee in Jiayi und brachte Massen an Hähne mit. In Zeiten knapper Ressourcen waren Hähne größer und günstiger als Haushähne. Ein Meister namens Lin Tianshou schnitt in der Ersten Einkaufsgasse das Hühnchen in Streifen, überzog es mit Soße und servierte es auf Reis. Siebenßig Jahre später wurde dieses Gericht von der Landwirtschaftsbehörde als das wichtigste Wahrzeichenreisgericht Taiwans ausgewählt und sogar zu Staatsbankett gereicht – doch auf den Straßen von Jiayi kostet es immer noch 30 Yuan. Keine andere Stadt in Taiwan ist so eng mit einem Gericht verbunden.
-
----
-
-## Die Hähne, die die US-Armee ließ
-
-Die Geschichte der Hähne in Taiwan ist länger als die meisten denken. Während der japanischen Kolonialzeit gab es bereits Zuchtaufzeichnungen, doch damals wurden Hähne als Zierhaustiere gehalten – niemand dachte daran, sie zu essen. [^1]
-
-Alles änderte sich nach dem Ende des Zweiten Weltkriegs durch die US-Armee.
-
-Der Flughafen Jiayi wurde nach dem Krieg zu einer der Stützpunkte der US-Armee in Taiwan (hauptsächlich der Luftwaffe). Die US-Truppen brachten Hähne mit, und die Züchter in der Umgebung von Jiayi begannen massiv zu züchten. Während der US-Hilfezeit von 1951 bis 1965 wurden in Taiwan weiße Hähne aus den USA importiert und ersetzten die ursprünglich kleineren schwarzen Rassen. Die Zucht wurde weiter ausgeweitet. [^2]
-
-Nach dem Krieg gab es starke Inflation, und Hühnerfleisch war teuer und knapp. Hähne waren größer, hatten mehr Fleisch und waren günstiger. Um etwa 1949 (Republik China Jahr 38) öffnete der erfahrene Händler Lin Tianshou im Ersten Einkaufszentrum das Hühnchen in Streifen auf Reis, überzog es mit der Soße aus dem ganzen Huhn, und streute ein wenig Frühlingszwiebelöl darüber. [^3]
-
-Ein Bissen Reis – und so wanderte dieser Bissen von dem Danksgefühl-Tisch der US-Armee in die Straßencafés von Jiayi.
-
-> **📝 Anmerkungen des Kurators**
-> Die Logik der Geburt des Hähnchenreises ist typisch taiwanisch: importierte Zutaten (die Hähne der US-Armee), lokale Techniken (Streifen mit Soße, ähnlich wie bei Braised Reisericht), und wirtschaftliche Notwendigkeit (Hähne waren billiger als Hühner). Es ist eine Mischkultur-Speise – und Mischkultur ist, wovon taiwanesische Küche am besten versteht.
+> Die Herkunft des Chiayi-Truthahnreises ist ein Erbe des Kalten Krieges. Nach dem Zweiten Weltkrieg waren US-Soldaten in Chiayi stationiert und brachten große Mengen Truthähne mit. Ein Meister namens Lin Tian-shou schnitt im Ersten Markt Hühnerfleisch in Streifen, goss Bratensauce darüber und legte es auf weißen Reis. In Zeiten knapper Ressourcen war Truthahn größer und billiger als normales Huhn, und so wurde dieses Hühnerfleischreis später zu Truthahnreis. Siebzig Jahre später wurde diese Schüssel Reis vom Landwirtschaftsministerium zum besten der zehn taiwanesischen Signature-Reisgerichte gewählt, kam sogar auf Staatsbankette, kostet aber auf Chiayis Straßen immer noch 30 NT$. In ganz Taiwan gibt es keine zweite Stadt, die so untrennbar mit einem Gericht verbunden ist.
 
 ---
 
-## Dreißig Yuan – Das Dokument der Stadt
+## Der Truthahn, den die US-Armee zurückließ
 
-Es gibt viele Städte in Taiwan, die mit bestimmten Speisen verbunden sind. Tainan hat Brühe, Changhua hat Glutini, Keelung hat Tempelmarkt. Aber keine andere Stadt ist mit einem Gericht so eng verbunden wie Jiayi mit dem Hähnchenreis.
+Die Geschichte des Truthahns in Taiwan reicht weiter zurück, als die meisten annehmen. Schon in der japanischen Kolonialzeit gab es Zuchtaufzeichnungen, doch damals waren Truthähne Ziervögel und Haustiere – niemand dachte daran, sie zu essen. [^1]
 
-Wenn du in Taipeh eine "Tainan Brühe" eröffnest, sagen die Leute aus Tainan: "Nicht authentisch", aber sie werden nicht wütend. Wenn du in Taipeh eine "Jiayi Hähnchenreis" eröffnest, kommen die Leute aus Jiayi selbst, essen es und schreiben dann einen 300-Wort-Bericht auf Google Reviews, um dir zu erklären, wo es falsch ist.
+Alles änderte sich mit den US-Soldaten nach dem Ende des Zweiten Weltkriegs.
 
-Ein Bissen Reis kostet drei bis vier Yuan, dazu eine Soße-Brühe oder eine Suppe, das ganze Mahl nicht mehr als 100 Yuan. Obwohl die Preise mehrere Male angepasst wurden, bleibt der Hähnchenreis weiterhin das günstigste Essen auf den Straßen von Jiayi.
+Der Luftwaffenstützpunkt Shueishang in Chiayi wurde nach dem Krieg zu einer der Basen der in Taiwan stationierten US-Streitkräfte (hauptsächlich Luftwaffe). Die US-Soldaten brachten Truthähne mit, und Züchter in der Umgebung von Chiayi begannen mit der Massenaufzucht. Während der US-Hilfeperiode von 1951 bis 1965 führte Taiwan weiße Truthähne aus den USA ein, die die ursprünglich kleineren schwarzen Rassen verdrängten, und die Zucht nahm weiter zu. [^2]
 
-Die Landwirtschaftsbehörde wählte den "Jiayi Hähnchenreis" als das wichtigste Wahrzeichenreisgericht Taiwans aus. [^4] Vom Straßencafé bis zum Staatsbankett – der Hähnchenreis vollzog den dramatischsten sozialen Aufstieg unter den taiwanesischen Straßenessen. Doch für die Leute in Jiayi sind diese Rankings weit weniger wichtig als das Lokal um die Ecke.
+Um das 38. Jahr der Republik (ca. 1949) begann Meister Lin Tian-shou, ein Urgestein des Ersten Markts in Chiayi, Opferhühnerfleisch in Streifen zu schneiden, auf weißen Reis zu legen, mit Bratensauce zu übergießen und als Hühnerfleischreis auf der Zhongshan-Straße zu verkaufen – damals noch mit Broilerhuhn. [^3]
+
+Nach dem Krieg trieb die Inflation die Preise für normales Hühnerfleisch in die Höhe, die Versorgung war unbeständig. Truthähne waren größer, fleischreicher und dazu billiger. [^1][^3] Chiayis Imbissbetreiber übertrugen ihre Zubereitungsart für Huhn auf den Truthahn, ersetzten Broilerhuhn durch Truthahn – und so wurde aus dem Hühnerfleischreis der Truthahnreis. [^9][^10]
+
+So wanderte eine Schüssel Reis vom Thanksgiving-Tisch der US-Soldaten direkt an Chiayis Imbissstände.
+
+> **📝 Kuratorennotiz**
+> Die Entstehungslogik des Truthahnreises ist sehr taiwanesisch: fremde Zutat (US-Truthahn), lokale Technik (in Streifen schneiden und mit Bratensauce übergießen, dieselbe Logik wie beim Luroufan), ökonomischer Anreiz (Truthahn billiger als Huhn). Es ist ein Mischlings-Snack, und genau diese Mischung beherrscht Taiwans Esskultur am besten.
 
 ---
 
-## Der Krieg der Sprinkler
+## 30 NT$: Ein städtischer Identitätsausweis
 
-Wenn du einen Jiayi-Einwohner fragst: "Welches Hähnchenreis ist das beste?", wirst du eine Debatte bekommen.
+Viele taiwanesische Städte sind mit Gerichten verbunden: Tainan mit Rindfleischsuppe, Changhua mit Fleischbällchen (Bah-wan), Keelung mit dem Tempelmarkt. Aber keine zweite Stadt ist so untrennbar mit einem Gericht verwoben wie Chiayi mit dem Truthahnreis.
 
-Wenn du fragst: "Ist das Sprinkler-Hähnchenreis gut?", wirst du einen Krieg bekommen.
+Eröffnest du in Taipeh ein „Tainan-Rindfleischsuppen“-Laden, sagen Tainaner vielleicht, es sei nicht authentisch, aber richtig wütend werden sie nicht. Eröffnest du ein „Chiayi-Truthahnreis“-Laden, kommen Chiayi-Leute persönlich zum Essen und schreiben dann eine 300-Wort-Abhandlung in den Google-Rezensionen, um dir zu erklären, was alles falsch läuft.
 
-Das Sprinkler-Hähnchenreis ist die bekannteste Marke des Jiayi Hähnchenreises, mit einem Standort am Springbrunnen, und hat jahrzehntelange Geschichte. Es ist auch die umstrittenste Marke. Im Internet verbreitetete ein Mythos: "Echte Jiayi-Einwohner essen nie Sprinkler, also ist Sprinkler nicht gut." [^5]
+Eine Schüssel für 30 bis 40 NT$, dazu eine Miso-Suppe oder Innereien-Suppe – das ganze Essen kostet nicht über 100 NT$. Die Preise sind schon ein paar Mal gestiegen, der Truthahnreis hat mitgezogen, aber auf Chiayis Straßen bleibt er die günstigste Mahlzeit.
 
-Aber die meisten Jiayi-Einwohner rollen den Augen, wenn sie das hören.
+Das Landwirtschaftsministerium wählte ihn zum ersten Platz der „Top Ten Signature-Reisgerichte Taiwans“. [^4] Vom Straßenstand bis zum Staatsbankett – der Truthahnreis vollzog den dramatischsten Klassenaufstieg unter Taiwans Snacks. Doch für Chiayi-Bewohner sind diese Ranglisten weit weniger wichtig als der Laden um die Ecke.
 
-Die Realität ist komplexer: Das Original-Sprinkler hat historische Bedeutung am Springbrunnen, und der Geschmack ist für die Masse. Die Filialen bieten geräumige Räume, Klimaanlage, saubere Tische und Parkplätze für Busse – natürlich die erste Wahl für Besucher. Jiayi-Einwohner empfehlen Freunden, zu Sprinkler zu kommen – das ist die sichere Option. Der einzige Nachteil: Es ist teurer als andere.
+---
 
-Jiayi-Einwohner haben alle ihre Lieblingsorte für Hähnchenreis, aber das hat nichts mit dem Geschmack von Sprinkler zu tun. Manche mögen die Soße von Liu Lichang, andere lieben das Frühlingszwiebelöl von Master A Lóu, wieder andere schwören auf das traditionelle Geschmack von "Demokratischen Hähnchenreis". Noch eine überraschende Antwort: Lin Tsung-ming, bekannt für seine Fischköpfe im Topf. Dieses Lokal verkaufte ursprünglich nur Braised Reisericht, vor etwa 20 Jahren, als die Schweinepest ausbrach und Schweinefleisch verboten war, wechselte der Chef auf Hähnchen – "Wir dachten nicht, dass es so beliebt wäre, und haben es bis heute weitergeführt". [^8] Das Hähnchen wird frisch geschlachtet und gekocht für mindestens 12 Stunden, die Soße separat für 8 Stunden. Der Chef nennt die Soße "die Romantik zwischen Reis und Hähnchen". Lin Tsung-ming arbeitete später mit 7-Eleven zusammen und brachte das Hähnchenreis in Convenience Stores in ganz Taiwan – von der Straße von Jiayi in die Supermärkte. Jeder Jiayi-Einwohner hat seine eigene Rangliste – und jede ist anders.
+## Der Penshui-Krieg
 
-Nachdem die Freizeitreisen für chinesische Besucher verboten wurden, mussten die Filialen von Sprinkler schließen. Weniger Touristen – aber das Original am Springbrunnen bleibt geöffnet.
+Fragt man einen Chiayi-Bewohner: „Wo gibt es den besten Truthahnreis?“, bekommt man eine Debatte. Fragt man: „Schmeckt der Penshui-Hühnerreis?“, bekommt man einen Krieg.
+
+Penshui-Hühnerreis (wörtlich: Sprudelwasser-Hühnerreis) ist Chiayis bekannteste Truthahnreis-Marke. Der Hauptladen liegt beim Springbrunnen am Kreisverkehr und hat Jahrzehnte Geschichte. Er ist auch der umstrittenste. Im Netz kursierte zeitweise die Behauptung: „Echte Chiayi-Leute essen nicht bei Penshui, also taugt Penshui nichts.“ [^5]
+
+Die meisten Chiayi-Leute verdrehen bei diesem Satz nur die Augen.
+
+Die Realität ist komplexer: Der Penshui-Hauptladen am Kreisverkehr hat historischen Kontext, der Geschmack ist mainstream-tauglich. Die Filialen bieten geräumige Lokale, Klimaanlage, saubere Tische und Parkplätze für Reisebusse – natürlich werden sie zur ersten Wahl auswärtiger Touristen. Chiayi-Leute, die Freunden einen Besuch empfehlen, setzen auf Penshui als sichere Bank. Der einzige Nachteil: Er ist teurer als die Konkurrenz.
+
+Chiayi-Leute haben tatsächlich jeweils ihre heimlichen Favoriten beim Truthahnreis, aber das ist etwas anderes als die Frage, ob Penshui gut schmeckt. Die einen schwören auf die Sauce von Dorfchef Liu, die anderen auf Meister A-Lous Zwiebelöl, wieder andere bestehen auf dem altmodischen Geschmack vom „Demokratie-Truthahnreis“. Eine überraschende Antwort: Lin Tsung-ming, berühmt für Sandtopf-Fischkopf. Der Laden verkaufte ursprünglich nur Luroufan; vor etwa zwanzig Jahren brach in Taiwan die Maul- und Klauenseuche aus, Schweinefleisch war nicht mehr lieferbar, und der Inhaber stieg auf Truthahnfleisch um, „um weiter Reis anbieten zu können – unerwartet mochten es Jung und Alt, und er verkauft es bis heute“. [^8] Das Truthahnfleisch wird warm geschlachtet, mindestens 12 Stunden gekocht, die Sauce separat 8 Stunden eingekocht. Der Inhaber nennt die Sauce „das Flirtmittel zwischen Reis und Truthahnfleisch“. Lin Tsung-ming brachte später sogar ein gemeinsames Hühnerreis-Bento mit 7-Eleven heraus und brachte diese Schüssel von Chiayis Straßen in alle Supermärkte der Insel. Jeder Chiayi-Bewohner hat seine persönliche Rangliste im Kopf – und keine zwei sind gleich.
+
+Nach dem Verbot der Individualreisen für Festlandchinesen schloss Penshui den Großteil seiner Filialen. Die Touristen wurden weniger, aber der Hauptladen am Kreisverkehr besteht weiter.
 
 > **💡 Wussten Sie schon?**
-> Die Dichte der Hähnchenreis-Läden in Jiayi ist extrem hoch – allein im Stadtzentrum gibt es mehr als 40 Läden. Fast jeder Straßenzug hat mindestens einen, manche Gassen haben zwei gegenüberstehend – jede mit ihren treuen Kunden.
+> Die Dichte an Truthahnreis-Läden in Chiayi ist extrem hoch: Allein im Stadtgebiet gibt es über vierzig. Fast jeder Block hat mindestens einen, in manchen Gassen liegen sich zwei gegenüber – jeder mit seinen eigenen Stammkunden.
 
 ---
 
-## Die Nacht, um 2:30 Uhr
+## Die Schüssel um 2:30 Uhr morgens
 
-Die besondere Seite des Jiayi Hähnchenreises ist in einem Lokal namens "Lächeln Hähnchenreis" geschrieben.
+Das speziellste Kapitel des Chiayi-Truthahnreises schreibt ein Laden namens „Lächeln-Truthahnreis“.
 
-"Lächeln" öffnet um 2:30 Uhr nachts und schließt um 7 Uhr morgens, wenn alles verkauft ist. [^6]
+Lächeln öffnet um 2:30 Uhr morgens und ist vor 7 Uhr morgens ausverkauft. [^6]
 
-Warum bietet man Hähnchenreis um 2:30 Uhr nachts an? Weil dieses Viertel früher viele Straßenarbeiter hatte, deren Arbeitszeiten auf Mitternacht und später konzentriert waren. "Lächeln Hähnchenreis" eröffnete nachts, damit diese Arbeiter nach der Arbeit noch eine heiße Mahlzeit bekommen.
+Warum um 2:30 Uhr morgens Truthahnreis verkaufen? Weil es in dieser Gegend früher viele Straßenbauarbeiter gab, deren Schichten sich auf späte Nacht und frühe Morgen konzentrierten. Der Lächeln-Truthahnreis öffnete nachts, damit diese Arbeiter nach Schichtende eine heiße Schüssel Reis bekommen konnten.
 
-Später wurden die Straßenarbeiter weniger – aber die Kundschaft in der Nacht verschwand nicht. Übernommen wurde das Lokal von Nachtleuten – Menschen, die nach der Nachtszene noch einen Platz zum Essen brauchten. Dann kamen Studenten, die "Lächeln" als Ziel ihrer nächtlichen Ausflüge nutzten. Vor dem Laden standen zwei Straßenzüge voller Menschen – die Nachtleute und die Studenten standen zusammen in derselben Schlange. Manche kauften es mit nach Hause, während sie im Halbschlaf den Baseball-Spielen von Wang Chien-min lauschten.
+Später wurden die Straßenbauarbeiter weniger, aber die Nachtschicht-Kundschaft riss nicht ab. Übernahmen taten die „Brüder von der Straße“ – nach dem Nachtleben brauchten sie einen Ort zum Essen. Dann kamen Studenten, die Lächeln als Endstation ihrer Nachttouren nutzten. Vor dem Öffnen standen schon zwei Kreuzungen lang Menschen Schlange, „Brüder“ und Studenten gemischt in derselben Warteschlange. Manche kauften mit nach Hause, um dazu Wang Chien-mings MLB-Übertragung mitten in der Nacht zu schauen.
 
-Später wurde der Chef krank und zog das Lokal nach Minxiong – die Öffnungszeiten änderten sich auf 6 Uhr morgens bis 2 Uhr nachmittags. Die Nachtlegende endete. Aber bevor das geschah, gab es in Jiayi eine Zeit, in der man behaupten konnte: "24 Stunden lang kann man Hähnchenreis essen" – tagsüber in den regulären Läden, nachts in "Lächeln".
+Später zwang die Gesundheit des Inhabers zur Verlegung nach Minxiong, Öffnungszeiten wurden auf 6 Uhr morgens bis 14 Uhr nachmittags geändert. Die Nachtschwärmer-Legende endete. Doch davor gab es eine Zeit, in der Chiayi als „24 Stunden Truthahnreis verfügbar“ galt – tagsüber die Tagläden, nachts das Lächeln.
 
-> **✦** Straßenarbeiter, Nachtleute, Studenten, Baseball-Fans. Eine Schüssel Reis um 2:30 Uhr nachts hat die ganze Nacht über Jiayi versorgt.
-
----
-
-## Warum Hähne?
-
-Diejenigen, die Jiayi Hähnchenreis gegessen haben, fragen sich oft: "Warum essen die Jiayi-Menschen Hähne, obwohl Hähnchenfleisch grob und trocken ist?"
-
-Die Antwort liegt in der Soße und dem Frühlingszwiebelöl.
-
-Hähnchenfleisch hat grobe Fasern, und alleine gegessen ist es nicht so zart wie Hühnerfleisch. Aber geschnitten in Streifen und überzogen mit der Soße aus dem gedampften ganzen Huhn, wird die grobe Faser zum Vorteil – sie saugt die Soße auf, und jedes Streifen ist von der salzigen Soße und dem süßen Frühlingszwiebelöl umhüllt. Hühnerfleisch ist zu zart, um die Soße zu halten. Mit der klebenden Konsistenz des taiwanesischen Reises, ein Bissen führt zu einem Geschmackserlebnis, in dem das Fleisch, die Soße und der Reis gleichzeitig aufplatzen. [^7]
-
-Das ist auch der Grund, warum die "Jiayi Hühnerreis"-Filialen in Taipeh, die mit Hühnerfleisch gemacht sind, immer etwas anders schmecken. Wenn sich die Zutaten ändern, ändert sich die ganze Mechanik.
+> **✦** Straßenbauarbeiter, Straßenbrüder, Studenten, Baseballzuschauer bei nächtlichen Übertragungen. Die eine Schüssel Truthahnreis um 2:30 Uhr morgens hat jede Art schlafloser Menschen in Chiayi genährt.
 
 ---
 
-## Ein Bissen Reis – Die Geschichte von Jiayi
+## Warum Truthahn
 
-Die Geschichte des Jiayi Hähnchenreises verdichtet die 70-jährige Geschichte dieser Stadt.
+Truthahn verdrängte Huhn durch mehr Fleisch und niedrigere Kosten, [^9] aber Truthahnfleisch hat einen Nachteil: Die Mastdauer ist länger als bei normalen Hühnern, daher ist die Textur trockener und faseriger. [^14] Chiu Hung-lin, Inhaber von Hsing-an Truthahnreis, sagt: „Wenn man es trocken werden lässt, schmeckt Truthahn noch trockener und härter als normales Hühnerbrustfleisch.“ [^12]
 
-Die US-Armee kam, die Hähne kamen. In Zeiten knapper Ressourcen machte der Meister Lin Tianshou aus günstigen Zutaten ein Gericht, das die Arbeiter sich leisten konnten. Straßenarbeiter stürmten um 2:30 Uhr nachts. Studenten stürmten in der Nacht. Touristen stürmten bei Sprinkler. Die Einwohner stürmten in ihrem Viertel.
+Chiayis Läden lösen das mit Schmoren und Ziehen: Den ganzen Truthahn in einen großen Topf, Wasser muss das Tier vollständig bedecken, zum Kochen bringen, dann Herd aus, das Huhn in der Brühe langsam gar ziehen lassen, herausnehmen, abkühlen lassen, erst dann schneiden. [^10][^11] Die Ziehzeit variiert: Manche ziehen zehn, fünfzehn Stunden, [^10][^11] Hsing-an kocht etwa eine halbe Stunde, stellt den Herd ab und lässt zwei bis drei Stunden ziehen. [^12] Das Fachbuch der Chiayi-Stadtregierung zum Truthahnreis schreibt: „Durch die Methode des Kochens, Schmoren und Ziehens behält das Truthahnfleisch eine zarte, saftige, weder trockene noch zähe Textur.“ [^7] Einige Läden nutzen langes Dämpfen, aber das ist die Minderheit. [^13]
 
-Es wurde zu Staatsbankett, es wurde als das wichtigste Wahrzeichenreisgericht gewählt – aber die Jiayi-Menschen interessiert nur eine Sache: Hat die Soße dieses Mal gut geschmeckt? Ist das Frühlingszwiebelöl richtig gebraten? Ist der Reis gut getrennt?
-
-30 Yuan. 70 Jahre. Eine Stadt.
+Auch die Brühe vom Schmoren wird verwertet: Die Sauce basiert meist auf der Truthahn-Kraftbrühe, verfeinert mit schwarzer Bohnensojasauce, Hühner- oder Schweineschmalz, [^7] das abgeschöpfte Fett und das Blanchierwasser werden wieder zu Sauce eingekocht oder mit Karkassen zu Kraftbrühe für Suppen ausgekocht. [^10] Die Sauce wird über das geschnittene Truthahnfleisch gegossen, zum Schluss meist noch eine Handvoll in Schweineschmalz frittierter Zwiebelkrümel zum Aroma gestreut. [^7]
 
 ---
 
-## Weiterführende Literatur
+## Chiayi in einer Schüssel Reis
 
-- [Taiwan Straßenessen](/de/food/taiwan-specialty-home-cooking) — Kulturelle Kontexte der taiwanesischen Hausmannskost
-- [Taiwan Bankette](/de/food/taiwan-banquet-culture) — Eine weitere Tradition, die von der Masse stammt
+Die Geschichte des Chiayi-Truthahnreises komprimiert siebzig Jahre Plebejergeschichte dieser Stadt.
+
+Die US-Armee kam, die Truthähne kamen. In Zeiten knapper Ressourcen schnitt Meister Lin Tian-shou Hühnerfleisch in Streifen, goss Bratensauce darüber; spätere Läden stiegen auf billigen Truthahn um und schufen eine Schüssel, die sich Arbeiter leisten konnten. Straßenbauarbeiter standen um 2:30 Uhr morgens an. Studenten standen nach Nachttouren an. Touristen standen bei Penshui an. Chiayi-Leute standen bei ihrem Laden um die Ecke an.
+
+Auf Staatsbanketten serviert, Platz eins der Top Ten geholt – aber worauf Chiayi-Leute achten, war immer dasselbe: Hat die Sauce heute gepasst? Sind die Zwiebelkrümel durchgebraten? Sind die Reiskörner schön getrennt?
+
+30 NT$. Siebzig Jahre. Eine Stadt.
+
+---
+
+## Weiterführende Lektüre
+
+- [Taiwanesische Hausmannskost](/de/food/taiwan-specialty-home-cooking) — Der kulturelle Kontext taiwanesischer Hausmannskost
+- [Taiwanesische Bankettkultur](/de/food/taiwan-banquet-culture) — Eine weitere aus dem Volk gewachsene Esskultur
 
 ---
 
 ## Quellen
 
-[^1]: [StoryStudio: Die Geschichte des Jiayi Hähnchenreises](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Die Hähne als Zierhaustiere während der japanischen Kolonialzeit, die Entwicklung der Zucht nach dem Krieg
+[^1]: [StoryStudio: Warum gibt es in Chiayi Truthahnreis? Vom Volksgericht zum Staatsbankett – die Geschichte der taiwanesischen Truthahnzucht](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Truthähne als Ziervögel in der Kolonialzeit, Entwicklung der Zucht nach dem Krieg, sowie Hintergrund der Inflation und Preisexplosion in der frühen Nachkriegszeit
 
-[^2]: [Kritische Kommentare: Hat die Jiayi Hähnchenreis mit dem Essen der US-Amerikaner zusammen? ](https://www.thenewslens.com/article/125649) — US-Truppen in Jiayi, die Ausweitung der Hähnezucht, die Einführung weißer Hähne
+[^2]: [The News Lens: Hat der köstliche Chiayi-Truthahnreis etwas mit der amerikanischen Truthahn-Tradition zu tun?](https://www.thenewslens.com/article/125649) — Stationierung der US-Armee in Chiayi, Ausweitung der Truthahnzucht, weiße Rassen verdrängen schwarze
 
-[^3]: [Jiayi Stadttourismus: Die Herkunft des Hähnchenreises](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Der Meister Lin Tianshou erfand es, Jahr 38 der Republik China, Erster Einkaufszentrum
+[^3]: [Chiayi Tourismusnetz: Ursprung des Truthahnreises](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Erstmals von Meister Lin Tian-shou, 38. Jahr der Republik, Erster Markt, damals noch Broilerhuhn, später Entwicklung zum Truthahnreis
 
-[^4]: [Jiayi Stadttourismus: Die Herkunft des Hähnchenreises](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Die Landwirtschaftsbehörde wählte den Jiayi Hähnchenreis als das wichtigste Wahrzeichenreisgericht Taiwans
+[^4]: [Chiayi Tourismusnetz: Ursprung des Truthahnreises](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Vom Landwirtschaftsministerium zum ersten Platz der zehn taiwanesischen Signature-Reisgerichte gewählt
 
-[^5]: [Wikipedia: Jiayi Hähnchenreis](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Kultur und Überblick der Läden
+[^5]: [Wikipedia: Chiayi Truthahnreis](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Kultur und Ladenübersicht des Chiayi-Truthahnreises
 
-[^6]: [blog.pepe.tw: Lächeln Hähnchenreis](https://blog.pepe.tw/6952) — Öffnungszeiten ab 2:30 Uhr nachts, die Herkunft der Straßenarbeiter, Preise
+[^6]: [blog.pepe.tw: Lächeln-Truthahnreis](https://blog.pepe.tw/6952) — Öffnung um 2:30 Uhr, Herkunft der Straßenbauarbeiter, Preise
 
-[^7]: [Taiwan Qilin Trinken: Eine Mischkultur-Speise, die nach dem Feuer geboren wurde](https://www.kirin.com.tw/blog/article/1601) — Die Besonderheiten der Zubereitung und Geschmack des Hähnchenreises
+[^7]: [Chiayi Tourismusnetz: Truthahnreis-Kleinenzyklopädie](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature) — Auszug aus dem Fachbuch des Chiayi-Gesundheitsamts „Chiayi Truthahnreis genießen, Lebensmittelsicherheit in Chiayi loben“, dokumentiert: Truthahnfleisch durch Kochen-Schmoren-Ziehen zart und saftig halten, Sauce aus Truthahn-Kraftbrühe mit Sojasauce, in Schweineschmalz frittierte Zwiebelkrümel
 
-[^8]: [Lin Tsung-ming Fischkopf im Topf: Hähnchenreis](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Der Wechsel zu Hähnchen während der Schweinepest, frische geschlachtete Hähne 12 Stunden gekocht, die Soße 8 Stunden, das Zitat "Romantik"
+[^8]: [Lin Tsung-ming Sandtopf-Fischkopf: Truthahnreis-Vorstellung](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Umstellung auf Truthahnfleisch wegen Maul- und Klauenseuche, Warm-Schlachtung, 12 Stunden Kochen, 8 Stunden Sauce einkochen, „Flirtmittel“-Zitat
+
+[^9]: [foodNEXT: Die Geburt des Chiayi-Geschmacks: Vom Truthahnreis zum Weißessig-Kaltnudeln – Spur der Ess- und Agrarkultur](https://www.foodnext.net/life/education/paper/6851124748) — Zitiert das Chiayi-Fachbuch zum Ursprung von Lin Tian-shous Hühnerreis, erklärt: Früher meist Broilerhuhn, später Umstieg auf Truthahn wegen Größe, Fleischmenge, Kosteneffizienz
+
+[^10]: [Agri-Media: Chiayi-Geschmacks-Wahrzeichen, sehnsuchtsvoller Truthahnreis](https://www.agriharvest.tw/archives/86284/) — Bericht von Chia-fang Li in „Ländliche Pfade“ (Fengnian-Verlag, Aug. 2022): Betreiber übertragen Hühnerzubereitung auf Truthahn, ganzes Tier kaltwassergekocht, nach Aufkochen Herd aus, 12–15 Stunden ziehen lassen, abkühlen, schneiden; abgeschöpftes Fett und Blanchierwasser wieder zu Sauce und Suppenbasis verwertet
+
+[^11]: [Youth Daily: Kommt eine Schüssel Truthahnreis](https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=623041) — Chiayi-Essay aus Dez. 2025: Ganzes Truthuhn bis zum Sieden kochen, Herd aus, zehn-plus Stunden ziehen, Truthahnkarkassen zu Sauce auskochen
+
+[^12]: [USTV News: Truthahnreis-Nachzügler – zartes Fleisch, Zwiebelaroma, extrem hoher CP-Wert](https://news.ustv.com.tw/newsdetail/20230602A001025) — Bericht über Hsing-an Truthahnreis in Chiayi: Inhaber Chiu Hung-lin erklärt: Truthahn ca. halbe Stunde kochen, Herd aus, 2–3 Stunden ziehen, dann eiskühlen und schneiden; trockengekochter Truthahn wird trockener und härter als Hühnerbrust
+
+[^13]: [Smile Taiwan: 10 ausgewählte lokale Chiayi-Truthahnreis-Läden! „Lokaler Imbiss“ muss man die frisch-süßen Fleischscheiben probieren, lokale Legende „A-Rong Truthahnreis“ erobert Gaumen](https://smiletaiwan.cw.com.tw/article/7887) — CommonWealth Magazine Smile Taiwan „Chiayi-Ausländer“-Kolumne: Die meisten Läden kochen Truthahn mit Wasser-Schmoren-Ziehen, A-Rongs langes Dämpfen ist seltene Methode
+
+[^14]: [CommonHealth Magazine: Truthahnfleisch als „stärkstes weißes Fleisch“ – wie noch essen nach dem Braten?](https://www.commonhealth.com.tw/article/83274) — Einführung in Nährwerte und Zubereitung von Truthahnfleisch, erwähnt: Mastdauer länger als bei normalen Hühnern, 5–6 Monate, daher trockenere Textur

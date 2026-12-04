@@ -2,6 +2,7 @@
 title: 'Taiwan Hot Springs and Geothermal Energy'
 description: "From a failed geothermal plant to the world's only Hokutolite mineral: How one island turned underground fire into healing and green electricity"
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
     'hot springs',
@@ -12,16 +13,18 @@ tags:
     'geology',
     'spa culture',
   ]
-category: Nature
-lastVerified: 2026-03-23
-lastHumanReview: false
-translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:c950b0e6980af7aa'
-sourceBodyHash: 'sha256:76aaf6bdf8e233fe'
-translatedAt: '2026-04-14T12:25:09+08:00'
+subcategory: '地質與地熱'
 author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Nature/台灣溫泉與地熱.md'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:5616eb944eda27e1'
+sourceBodyHash: 'sha256:9f12a58ad47b2325'
+translatedAt: '2026-12-02T12:19:32.517653+00:00'
 ---
 
 # Taiwan Hot Springs and Geothermal Energy
@@ -120,28 +123,34 @@ After Taiwan's economic takeoff in the 1990s, the hot spring industry entered a 
 
 This model enables Taiwan's hot spring industry to operate year-round, unaffected by subtropical climate.
 
-## Present and Future of Geothermal Energy
+## The Present and Future of Geothermal Energy
 
-**Taiwan's geothermal potential equals 30 nuclear power plants.**
+**Taiwan's geothermal potential is equivalent to 30 nuclear power plants.**
 
-According to Ministry of Economic Affairs surveys, Taiwan's geothermal reserves total approximately 30GW, but less than 1% is currently developed. Besides Qingshui Geothermal Power Plant, multiple areas are under development assessment:
+According to surveys by the Ministry of Economic Affairs, Taiwan's geothermal reserves are approximately 30GW, but currently less than 1% has been developed. In addition to the Qingshui Geothermal Power Plant, several other regions are evaluating development:
 
-### Geothermal Projects in Development
+### Geothermal Projects Under Development
 
-- **Yilan Renze**: CPC Corporation completed exploratory wells 3 and 4, evaluating power generation potential
-- **Hualien Ruisui**: Geothermal resource surveys underway in Fuyuan area
-- **Taitung Jinlun**: Composite development combining hot spring tourism
+- **Yilan Renzé**: CPC Corporation has completed exploration of wells No. 3 and No. 4 to evaluate power generation potential.
+- **Hualien Ruisui**: Geothermal resource surveys are being conducted in the Fuyuan area.
+- **Taitung Jinlun**: A multi-purpose development combining hot spring tourism.
+
+```tw-map
+Of the 36 geothermal exploration wells, 20 are in Yilan, with the rest distributed across Taitung, Datun Mountain, Lushan in Nantou, and Ruisui in Hualien.
+Geothermal exploration wells in Taiwan | geothermalWells | 121.3,23.85,6.8
+Source: Mini Taiwan Pulse (Migu) geothermal well layer, compiled from geological reports of exploration wells over the years (Accessed 2026-12-02, total 36 wells)
+```
 
 ### Technical Challenges and Breakthroughs
 
-**Drilling costs remain the biggest obstacle.** Each geothermal well requires depths of 1,500-3,000 meters, costing approximately NT$60 million, with "dry hole" risks—drilling may yield insufficient hot water.
+**The biggest obstacle remains drilling costs.** Each geothermal well reaches a depth of 1,500–3,000 meters at a cost of approximately NT$60 million, and carries the risk of "dry wells"—where drilling may not yield sufficient hot water.
 
-**Policy support is strengthening:** The Ministry of Economic Affairs provides tiered electricity pricing (NT$6.17 per kWh for first 10 years), drilling subsidies, and simplified environmental assessment procedures for geothermal plants under 10MW. 2026 will see completion of geothermal development regulation organization for clearer legal frameworks.
+**Policy support is strengthening:** The Ministry of Economic Affairs provides tiered electricity pricing (NT$6.17 per kWh for the first 10 years), drilling subsidies, and simplified Environmental Impact Assessment (EIA) procedures for geothermal power plants under 10MW. By 2026, the consolidation of geothermal development regulations will be completed to provide clearer legal frameworks.
 
-**Enhanced Geothermal Systems (EGS) technology** represents the key future breakthrough: artificially injecting water into dry hot rock layers to create artificial geothermal systems. This technology could dramatically expand geothermal power's applicable scope.
+**Enhanced Geothermal Systems (EGS)** technology is the key to future breakthroughs: injecting water into hot dry rock layers to create an artificial geothermal system. This technology can significantly expand the applicable scope of geothermal power generation.
 
-> **💡 Did You Know**
-> Geothermal is the only renewable energy source capable of 24-hour stable power generation, unaffected by weather. A geothermal plant's lifespan can reach 30-50 years, far exceeding solar panels' 20-25 years.
+> **💡 Did you know?**
+> Geothermal is the only renewable energy source that can provide stable power 24 hours a day, unaffected by weather. The lifespan of a geothermal power plant can reach 30–50 years, far exceeding the 20–25 years of solar panels.
 
 ## Sustainable Hot Spring Management
 

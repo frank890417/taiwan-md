@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-11T05:40:17+08:00'
+translatedAt: '2026-11-28T22:00:41.023706+00:00'
 ---
 
 > **30 सेकंड अवलोकन:** वेनहू लाइन आज ताइपे के लोगों के लिए परिचित भूरी लाइन है, लेकिन इसकी पूर्ववर्ती मुज़ा लाइन ने उद्घाटन से पहले आग, टायर फटने, कैप बीम में दरारों और विश्वास के संकट का सामना किया था। यह लेख 1996 की पहली मेट्रो से शुरू होता है, यह पता लगाता है कि एक विदेशी प्रणाली को मूल निर्माता के हटने के बाद ताइवानी टीम द्वारा कैसे पुनः समझा, मरम्मत किया गया, और अंततः हर दिन लोगों को शहर पार कराने वाला बुनियादी ढांचा बन गया। फोकस "पहली मेट्रो" के गौरवशाली लेबल पर नहीं, बल्कि इस पर है कि एक सार्वजनिक प्रणाली विफलता से प्राप्त ज्ञान को अगली ट्रेन को कैसे सौंपती है।

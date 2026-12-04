@@ -1,22 +1,20 @@
 ---
-title: 'Mark Liu: The Berkeley PhD Who Succeeded Morris Chang — Six Years of Decision-Making in the US-China Chip Crossfire'
-description: "In June 2018, Morris Chang retired, and Mark Liu and C.C. Wei jointly took the helm of TSMC. This UC Berkeley electrical engineering doctorate steered the world's most important chipmaker with an engineer's precision, announcing the Arizona fab, navigating geopolitical crosscurrents amid six years of US-China tech competition, and handing the reins to C.C. Wei upon his retirement in June 2024 — leaving behind a final line: 'Buy TSMC.'"
+title: "Morris Chang's Successor, Liu De-yin: Six Years of Decision-Making in the Taiwan-US Chip Gap"
+description: 'Holding a PhD in Electrical Engineering from UC Berkeley, he joined TSMC in 1991 and rose from R&D Assistant Manager to deeply participate in the development of multiple process generations from 0.35 microns to 7 nanometers. In 2018, he succeeded Morris Chang as Chairman. During his six-year tenure, he announced the establishment of the Arizona plant and expanded investments from US$12 billion to over US$165 billion, using an engineer''s precise language to define TSMC''s bottom line amidst the geopolitical tensions between Taiwan, the US, and China. In June 2024, he stepped down and handed over leadership to C.C. Wei, leaving only one sentence as his retirement message: "Please buy TSMC."'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags: ['TSMC', 'Semiconductor', 'Geopolitics', 'Corporate Leadership']
 subcategory: '科技與企業'
-tags: ['台積電', '半導體', '地緣政治', '企業領導']
-readingTime: 7
-#   whats_excluded: "台積電內部的接班競爭細節（劉德音 vs. 魏哲家路線差異）；亞利桑那工廠工會衝突與延誤細節；張忠謀對劉德音領導的公開評價"
-#   where_it_hedges: "亞利桑那最終投資總額（2025年3月的1,650億美元為最新公布數字，後續仍可能調整）"'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
-translatedFrom: People/劉德音.md
-sourceCommitSha: '0f8fae0a'
+readingTime: 7
+translatedFrom: 'People/劉德音.md'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-05-25T21:06:51Z'
+translatedAt: '2026-11-29T04:44:21.825811+00:00'
 ---
 
 # Mark Liu: The Berkeley PhD Who Succeeded Morris Chang — Six Years of Decision-Making in the US-China Chip Crossfire

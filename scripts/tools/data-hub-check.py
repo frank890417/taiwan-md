@@ -19,8 +19,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'src/data/data-hub'
-CATEGORIES = {'about', 'history', 'geography', 'culture', 'food', 'art', 'music', 'technology',
-              'nature', 'people', 'society', 'economy', 'lifestyle', 'politics'}
+# 指標的分類必須是 14 個分類 slug 之一：src/config/categories.json
+sys.path.insert(0, str(ROOT / 'scripts' / 'tools' / 'lib'))
+from categories import CATEGORY_SLUGS  # noqa: E402
+
+CATEGORIES = set(CATEGORY_SLUGS)
 FORMATS = {'count', 'number', 'percent', 'money', 'rank'}
 BASIS = {'official', 'estimate', 'projection', 'ranking'}
 # cadence 描述「這個值本身」多久換一次（2025 全年出生數是 annual，即使戶政司每月也發月報；

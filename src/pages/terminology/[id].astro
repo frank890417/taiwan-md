@@ -16,6 +16,8 @@
  * INCLUSION RULE (mirrors converter ~1,800-pair ruleset):
  *   needs display.taiwan + a display.china that, after cleanChinaSource(),
  *   is non-empty, differs from taiwan, and isn't N/A / （無…）.
+ *   The rule itself lives in src/utils/terminology-load.mjs, shared with
+ *   scripts/core/build-embed-data.mjs (the /embed/term/ card shards).
  *
  * BUILD PERF (this template generates ~2,300 static pages):
  *   - all YAML is read ONCE in getStaticPaths; nothing is re-read in the body.
@@ -23,8 +25,11 @@
  *   - the body does only cheap string work on a single already-parsed entry.
  *   Keep it that way — do not add per-page fs reads or O(N) scans here.
  */
+import { defineGroup, depsProp, recordPropDeps } from '../../utils/build-deps';
 import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
+import EmbedPopover from '../../components/embed/EmbedPopover.astro';
+import { termEmbedTrigger } from '../../utils/embed/triggers';
 // 「算不算中國用語」四層說法 + 佐證判定住在 src/utils/terminology-wording.ts，
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
@@ -72,34 +77,6 @@ const forkTypeBlurbs: Record<string, string> = {
 //  where the build-time parse needs them; the body receives already-normalized
 //  props so it doesn't re-declare them.)
 
-interface RawEntry {
-  id?: string;
-  category?: string;
-  subcategory?: string;
-  fork_type?: string;
-  type?: string;
-  display?: { taiwan?: string; china?: string; hongkong?: string };
-  taiwan?: string;
-  china?: string;
-  english?: string;
-  etymology?: {
-    origin?: string;
-    taiwan_path?: string;
-    china_path?: string;
-    fork_point?: string;
-    fork_cause?: string;
-  };
-  usage?: {
-    example?: string; // a natural Taiwan-context example sentence
-    note?: string; // register / exception note
-    exceptions?: string; // legacy field name → folded into note
-  };
-  notes?: string;
-  sources?: string[];
-  added?: string;
-  updated?: string;
-}
-
 // Props shape passed from getStaticPaths → body. Pre-flattened so the body does
 // no digging into nested/legacy shapes.
 interface TermProps {
@@ -127,108 +104,16 @@ interface TermProps {
 
 export async function getStaticPaths() {
   // NOTE: Astro runs getStaticPaths in an isolated module context, so the
-  // helpers above are NOT visible here — everything getStaticPaths needs is
-  // (re)declared inline below. This is the same constraint [category]/[slug]
-  // documents. Keep the two cleanChinaSource / normalizeForkType copies in sync.
-  const { readdir, readFile } = await import('fs/promises');
-  const { resolve, join } = await import('path');
-  const { parse: parseYaml } = await import('yaml');
-
-  function cleanChina(raw: string): string {
-    if (!raw || raw.startsWith('N/A') || raw.startsWith('（無')) return raw;
-    let s = raw;
-    s = s.replace(/（[^）]*）/g, '');
-    s = s.replace(/\([^)]*\)/g, '');
-    if (s.includes('/')) s = s.split('/')[0];
-    return s.trim();
-  }
-  function normForkKey(raw: string): string {
-    const v = (raw || '').trim();
-    if (['A', 'B', 'C', 'D', 'E', 'F'].includes(v)) return v;
-    if (v === 'semantic') return 'C';
-    if (v === 'orthographic') return 'D';
-    return '';
-  }
-  const flat = (s: unknown) =>
-    String(s ?? '')
-      .split('\n')
-      .join(' ')
-      .trim();
-
-  const RESERVED = new Set(['converter', 'index']);
-  const termDir = resolve(process.cwd(), 'data/terminology');
-  const files = await readdir(termDir);
-
-  // First pass: parse every YAML, keep only valid CN≠TW pairs, dedup by id.
-  interface Parsed {
-    id: string;
-    taiwan: string;
-    chinaClean: string;
-    chinaRaw: string;
-    hongkong: string;
-    english: string;
-    category: string;
-    subcategory: string;
-    forkKey: string;
-    origin: string;
-    taiwanPath: string;
-    chinaPath: string;
-    forkPoint: string;
-    forkCause: string;
-    usageExample: string;
-    usageNote: string;
-    notes: string;
-    sources: string[];
-    updated: string;
-  }
-  const entries: Parsed[] = [];
-  const seenId = new Set<string>();
-
-  for (const file of files.sort()) {
-    if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
-    let d: RawEntry | null = null;
-    try {
-      d = parseYaml(await readFile(join(termDir, file), 'utf-8')) as RawEntry;
-    } catch {
-      continue; // malformed → skip
-    }
-    if (!d) continue;
-
-    const taiwan = (d.display?.taiwan ?? d.taiwan ?? '').toString().trim();
-    const chinaRaw = (d.display?.china ?? d.china ?? '').toString().trim();
-    if (!taiwan || !chinaRaw || chinaRaw === taiwan) continue;
-
-    const chinaClean = cleanChina(chinaRaw);
-    if (!chinaClean || chinaClean === taiwan) continue;
-    if (chinaClean.startsWith('N/A') || chinaClean.startsWith('（無')) continue;
-
-    const id = (d.id || file.replace(/\.yaml$/, '')).toString();
-    if (RESERVED.has(id)) continue; // never shadow /terminology/{converter,index}
-    if (seenId.has(id)) continue; // first-wins dedup (matches converter rule order)
-    seenId.add(id);
-
-    entries.push({
-      id,
-      taiwan,
-      chinaClean,
-      chinaRaw,
-      hongkong: (d.display?.hongkong ?? '').toString().trim(),
-      english: (d.english ?? '').toString().trim(),
-      category: (d.category ?? '').toString().trim(),
-      subcategory: (d.subcategory ?? '').toString().trim(),
-      forkKey: normForkKey(d.fork_type || d.type || ''),
-      origin: flat(d.etymology?.origin),
-      taiwanPath: flat(d.etymology?.taiwan_path),
-      chinaPath: flat(d.etymology?.china_path),
-      forkPoint: flat(d.etymology?.fork_point),
-      forkCause: flat(d.etymology?.fork_cause),
-      usageExample: flat(d.usage?.example),
-      usageNote: flat(d.usage?.note || d.usage?.exceptions),
-      notes: flat(d.notes),
-      sources: (d.sources ?? []).filter(Boolean).map((s) => String(s)),
-      updated: (d.updated ?? d.added ?? '').toString().trim(),
-    });
-  }
+  // helpers above are NOT visible here; anything it needs is imported inside.
+  // 讀檔與收錄規則住 src/utils/terminology-load.mjs（/embed/term/ 用語小卡的分片也用它），
+  // 這裡只拿結果。fileOfId 是頁面輸入帳（詞條 id → 來源 yaml 檔名）。
+  const { resolve } = await import('path');
+  const { loadTerminology } = await import('../../utils/terminology-load.mjs');
+  const entries = await loadTerminology(
+    resolve(process.cwd(), 'data/terminology'),
+  );
+  type Parsed = (typeof entries)[number];
+  const fileOfId = new Map<string, string>(entries.map((e) => [e.id, e.file]));
 
   // Build a category → sorted-member index ONCE for deterministic related-term
   // picking (no Math.random; nearest neighbours by zh-TW collation of taiwan).
@@ -282,12 +167,32 @@ export async function getStaticPaths() {
       updated: e.updated,
       related,
     };
-    return { params: { id: e.id }, props };
+    // 頁面輸入帳：自己的 yaml；同分類全部詞條是一個群組（相關詞條的挑法取決於同分類
+    // 每一筆的 taiwan 與排序）；詞條清單（新增／刪除）看目錄清單。
+    const catKey = e.category || '_uncategorized';
+    defineGroup(
+      `terminology-category:${catKey}`,
+      (byCategory.get(catKey) || []).map(
+        (s) => `data/terminology/${fileOfId.get(s.id)}`,
+      ),
+    );
+    return {
+      params: { id: e.id },
+      props: {
+        ...props,
+        ...depsProp(
+          `data/terminology/${fileOfId.get(e.id)}`,
+          `@group:terminology-category:${catKey}`,
+          '@dir:data/terminology',
+        ),
+      },
+    };
   });
 }
 
 // ── Body: single entry, cheap string work only ───────────────────────────────
 const p = Astro.props as TermProps;
+recordPropDeps(Astro.props);
 
 // taiwan may carry " / " alternatives (e.g. "影片 / 影音"); primary = first.
 const taiwanPrimary = p.taiwan.split(/\s*\/\s*/)[0];
@@ -405,6 +310,7 @@ const isUrl = (s: string) => /^https?:\/\//i.test(s.trim());
 // intent in plain, non-judgmental language. Which sentence it is depends on the
 // bucket (E / F / evidenced / unverified), see terminology-wording.ts.
 const leadAnswer = wording.lead;
+const termTrigger = termEmbedTrigger(p.id);
 const leadExtra = showFork && forkBlurb ? forkBlurb : '';
 
 // ── FAQ (2026-06-22) ────────────────────────────────────────────────────────
@@ -553,6 +459,23 @@ const faqLD = {
         <span class="font-semibold text-[#1a1a2e]">{leadAnswer}</span>
         {leadExtra && <span class="text-[#555]">{leadExtra}</span>}
       </p>
+
+      <!-- 分享與嵌入：複製連結、在原地開嵌入面板（reports/design-embed-modules-2026-12-02.md §十一） -->
+      <div class="-mt-4 mb-8 flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          class="term-copy-link inline-flex items-center gap-1.5 rounded-full border border-[#d4d4d8] bg-white px-3.5 py-1.5 text-[0.82rem] font-medium text-[#1a1a2e] hover:bg-[#f4f4f5]"
+          data-copied="已複製連結"
+        >
+          🔗 <span>複製連結</span>
+        </button>
+        <a
+          {...termTrigger}
+          class="inline-flex items-center gap-1.5 rounded-full border border-[#1a1a2e] bg-[#1a1a2e] px-3.5 py-1.5 text-[0.82rem] font-medium text-white no-underline hover:bg-[#2d2d50] hover:no-underline"
+        >
+          ⧉ <span>把這張台灣說法小卡放進你的網站</span>
+        </a>
+      </div>
 
       <!-- Scope / exception callout (issue #1286) — rendered high and loud so a
            reader never walks away thinking the WHOLE word is a China-usage when
@@ -704,6 +627,14 @@ const faqLD = {
         <span class="whitespace-nowrap text-[1.4rem]">🔄</span>
       </a>
 
+      <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
+      <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
+        想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
+        <a {...termTrigger} class="font-bold text-[#1a1a2e] underline"
+          >嵌入這個詞條 →</a
+        >
+      </p>
+
       <!-- related terms (internal linking) -->
       {
         p.related.length > 0 && (
@@ -791,4 +722,18 @@ const faqLD = {
     type="application/ld+json"
     set:html={JSON.stringify(faqLD, null, 2)}
   />
+  <EmbedPopover lang="zh-TW" />
 </Layout>
+
+<script>
+  import { copyText } from '../../utils/clipboard';
+  document
+    .querySelectorAll<HTMLButtonElement>('.term-copy-link')
+    .forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const label = btn.querySelector('span');
+        const ok = await copyText(location.origin + location.pathname);
+        if (ok && label) label.textContent = btn.dataset.copied || '';
+      });
+    });
+</script>

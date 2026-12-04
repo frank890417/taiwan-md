@@ -1,17 +1,17 @@
 ---
-title: "Wang Kuan-hung : l'entraîneur est le dernier nageur taïwanais à avoir monté sur le podium des Jeux asiatiques"
-description: "Aux Jeux asiatiques de Nagoya 2026, Wang Kuan-hung remporte la première médaille d'or masculine en natation pour Taïwan en 1 min 55 sec 05 au 200 m papillon. Son entraîneur, Huang Chih-yung (黃智勇), est le dernier nageur taïwanais à avoir remporté une médaille aux Jeux asiatiques (bronze en 1998 à Bangkok). C'est la deuxième médaille d'or en natation pour Taïwan aux Jeux asiatiques en 28 ans."
+title: "Wang Kuan-hung : l'entraîneur est le dernier nageur taïwanais à être monté sur le podium des Jeux asiatiques"
+description: "Lors de la finale du 200 mètres papillon masculin aux Jeux asiatiques de Nagoya 2026, Wang Kuan-hung a touché le mur en 1 minute 55 secondes 05, remportant ainsi la première médaille d'or taïwanaise dans cette discipline masculine de l'histoire des Jeux asiatiques, et la deuxième médaille d'or en natation depuis 28 ans. Avant la course, il souffrait d'une inflammation aiguë des tendons à la taille qui l'empêchait presque de fournir un effort. Au bord du bassin, son entraîneur Huang Chih-yung était le dernier nageur masculin taïwanais à avoir accédé au podium des Jeux asiatiques, avec une médaille de bronze aux Jeux de Bangkok en 1998. Il a dédié cette médaille d'or à son entraîneur, reliant ainsi la lignée de maître et d'élève."
 date: 2026-10-12
 category: 'People'
 tags:
   [
     'Personnalité',
     'Wang Kuan-hung',
-    'natation',
+    'Natation',
     'Jeux asiatiques',
     'Jeux asiatiques de Nagoya',
     'Huang Chih-yung',
-    'sport taïwanais',
+    'Sport taïwanais',
   ]
 subcategory: '體育'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:40+08:00'
+translatedAt: '2026-12-02T15:10:25.347022+00:00'
 ---
 
 # Wang Kuan-hung : l'entraîneur est le dernier nageur taïwanais à avoir monté sur le podium des Jeux asiatiques

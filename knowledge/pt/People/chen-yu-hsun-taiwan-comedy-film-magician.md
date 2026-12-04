@@ -1,16 +1,16 @@
 ---
 title: 'Chen Yu-hsun'
-description: 'Diretor de comédia taiwanês nascido em uma vila de dependentes militares, que estabeleceu uma gramática criativa para a comédia local com cinco longas-metragens, destacando-se por explorar questões profundas da vida com humor taiwanês e calor humano em situações absurdas; profundamente inspirado por mestres da comédia de Hollywood, ele conquistou o prêmio de Melhor Filme no Golden Horse Awards com "Meu Amor Desaparecido", obtendo o reconhecimento externo mais significativo para essa gramática.'
+description: 'Filme de um filho de militar criado em vilas militares, transicionou da publicidade para o cinema e provou o potencial do humor local com "Tropical Fish" (1995). Com cinco longas-metragens, estabeleceu uma gramática de humor taiwanês que une o absurdo à observação cultural detalhada, atingindo o auge em 2020 com "The Vanished Valentine".'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Chen Yu-hsun',
-    'diretor',
-    'filme de comédia',
-    'Peixes Tropicais',
-    'O Mestre do Banquete',
-    'Meu Amor Desaparecido',
+    'Diretor',
+    'Comédia',
+    'Tropical Fish',
+    'Master Chef',
+    'The Vanished Valentine',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -18,128 +18,128 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'afc244ca1'
-sourceContentHash: 'sha256:bc132f506d9946e5'
+sourceCommitSha: 'd0a3d68bdb'
+sourceContentHash: 'sha256:1991c8045c2f2c40'
 sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-10-15T12:42:59+08:00'
+translatedAt: '2026-12-02T23:21:48+08:00'
 ---
 
-# Chen Yu-hsun: o mágico caloroso do cinema de comédia de Taiwan
+# Chen Yu-hsun: O Mágico Caloroso do Cinema de Comédia de Taiwan
 
-De 1995, com "Peixes Tropicais", a 2020, com "Meu Amor Desaparecido", Chen Yu-hsun usou cinco longas-metragens para estabelecer uma gramática criativa para o cinema de comédia local de Taiwan. Seus filmes estão repletos de humor taiwanês e calor humano, destacando-se por explorar questões profundas da vida em situações absurdas. "Meu Amor Desaparecido" conquistou o prêmio de Melhor Filme na 57.ª edição dos Golden Horse Awards, o reconhecimento externo mais contundente para essa gramática.
+De _Tropical Fish_ (1995) a _The Vanished Valentine_ (2020), Chen Yu-hsun estabeleceu uma gramática criativa para o cinema de comédia local em Taiwan através de cinco longas-metragens. Seus filmes são repletos de humor taiwanês e calor humano, sendo mestre em explorar questões profundas da vida dentro de situações absurdas. O fato de _The Vanished Valentine_ ter vencido o prêmio de Melhor Filme no 57º Golden Horse Awards é o reconhecimento externo mais poderoso dessa gramática cinematográfica.
 
-## O sonho cinematográfico de um jovem de vila militar
+## O sonho cinematográfico de um jovem das vilas militares
 
-Chen Yu-hsun (nascido em 28 de maio de 1960) nasceu em Taipé; o pai era militar e ele cresceu em um ambiente de vila de dependentes militares. A mistura de origens culturais de imigrantes de várias províncias da China continental e o forte sentimento de comunidade das vilas militares forneceram material concreto para sua criação posterior.
+Chen Yu-hsun (nascido em 28 de maio de 1960) nasceu em Taipé. Seu pai era militar, e ele cresceu no ambiente das vilas militares (_juancun_). O contexto cultural dessas vilas, compostas por imigrantes de várias províncias, e o forte senso de comunidade forneceram a matéria-prima concreta para suas futuras criações.
 
-No ensino médio, começou a entrar em contato com o cinema, profundamente influenciado por mestres da comédia de Hollywood como Billy Wilder e Frank Capra. Descobriu que o cinema podia transmitir emoções profundas através do riso e decidiu fazer disso seu objetivo de vida.
+Ele começou a ter contato com o cinema durante o ensino médio, profundamente influenciado por mestres da comédia de Hollywood, como Billy Wilder e Frank Capra. Ao descobrir que o cinema poderia transmitir emoções profundas através do riso, decidiu fazer disso sua vocação.
 
-Formou-se na Universidade Nacional de Artes de Taiwan (antiga Escola Nacional Superior de Artes) [^1], recebendo educação cinematográfica completa. Durante a universidade, dirigiu vários curtas-metragens, demonstrando talento e paixão pelo gênero de comédia.
+Formou-se na Universidade Nacional de Artes de Taiwan (antiga Escola Nacional de Artes) [^1], recebendo uma formação cinematográfica completa. Durante a universidade, filmou vários curtas-metragens, demonstrando seu talento e paixão pelo gênero da comédia.
 
-## Treinamento criativo no mundo da publicidade
+## O treinamento criativo no mundo publicitário
 
-Após formar-se, Chen Yu-hsun entrou para a indústria publicitária. O ritmo acelerado e as exigências criativas da publicidade treinaram concretamente sua capacidade de controlar com precisão o ritmo e os efeitos visuais, habilidade que deixou marcas claras em sua posterior criação cinematográfica.
+Após a graduação, Chen Yu-hsun ingressou na indústria publicitária. O ritmo acelerado e as exigências criativas do setor treinaram sua capacidade de controlar com precisão o ritmo e os efeitos visuais, deixando marcas claras em suas obras cinematográficas posteriores.
 
-Durante o período na publicidade, Chen Yu-hsun dirigiu inúmeros anúncios criativos, conquistando diversos prêmios do setor. Aprendeu a prender a atenção do público no menor tempo possível, habilidade extremamente útil na criação cinematográfica.
+Durante seu período na publicidade, dirigiu inúmeros comerciais criativos e recebeu diversos prêmios do setor. Ele aprendeu a capturar a atenção do público no menor tempo possível, uma habilidade extremamente útil na criação de filmes.
 
-No início dos anos 1990, a indústria publicitária de Taiwan estava em plena expansão. Chen Yu-hsun e muitos criadores da mesma geração, como Tsai Ming-liang e Yee Chih-yen, migraram da publicidade para o cinema, formando a nova geração do cinema taiwanês.
+No início da década de 1990, enquanto a indústria publicitária de Taiwan passava por um período de expansão, Chen Yu-hsun e muitos outros criadores da mesma época, como Tsai Ming-liang e Yi Chih-yen, migraram da publicidade para o cinema, formando uma nova geração do cinema taiwanês.
 
-## Estreia no cinema: "Peixes Tropicais"
+## Estreia no cinema: _Tropical Fish_
 
-Em 1995, Chen Yu-hsun lançou sua estreia no cinema, "Peixes Tropicais". Essa produção de baixo orçamento criou um milagre na história do cinema taiwanês. O filme narra, com humor absurdo, a história de um homem frustrado que se vê involuntariamente envolvido em um caso de sequestro.
+Em 1995, Chen Yu-hsun lançou sua estreia cinematográfica, _Tropical Fish_ (_Re Tai Yu_), uma produção de baixo custo que criou um milagre na história do cinema de Taiwan. O filme descreve, de forma humorística e absurda, a história de um homem frustrado que se vê acidentalmente envolvido em um caso de sequestro.
 
-O sucesso de "Peixes Tropicais" reside em seu estilo único de humor taiwanês. Chen Yu-hsun utiliza com engenhosidade elementos culturais da sociedade taiwanesa, criando um gênero de comédia com características locais. Embora os personagens enfrentem dificuldades, mantêm sempre uma atitude otimista.
+O sucesso de _Tropical Fish_ residiu em seu estilo único de humor taiwanês. Chen Yu-hsun utilizou habilmente elementos culturais da sociedade de Taiwan para criar um gênero de comédia com características locais marcantes. Embora os personagens enfrentem dificuldades, eles mantêm uma atitude otimista.
 
-O filme conquistou o prêmio de Melhor Roteiro Original na 32.ª edição dos Golden Horse Awards e obteve sucesso de bilheteria [^4]. "Peixes Tropicais" provou o potencial de mercado do cinema de comédia local taiwanês, abrindo caminho para criadores posteriores.
+O filme recebeu o prêmio de Melhor Roteiro Original no 32º Golden Horse Awards e obteve sucesso de bilheteria [^4]. _Tropical Fish_ provou o potencial de mercado da comédia local em Taiwan, abrindo caminho para os criadores que viriam depois.
 
-## Exploração da comédia romântica
+## A exploração da comédia romântica
 
-Após "Peixes Tropicais", Chen Yu-hsun continuou explorando diferentes tipos de comédia. Em 1997, "O Amor Chegou" tentou o formato de comédia romântica; embora o desempenho de bilheteria tenha sido mediano, demonstrou sua compreensão profunda de personagens femininas.
+Após _Tropical Fish_, Chen Yu-hsun continuou a explorar diferentes tipos de comédia. Em 1997, _Love Comes_ tentou o formato de comédia romântica; embora o desempenho de bilheteria tenha sido mediano, demonstrou sua compreensão profunda dos personagens femininos.
 
-Em 2000, "Amor e Eu" adotou técnicas narrativas mais maduras, explorando os dilemas amorosos dos urbanitas modernos. Chen Yu-hsun começou a infundir mais reflexões sobre a vida na comédia, mostrando a evolução de seu ofício de diretor.
+Em 2000, _Love You, Love Me_ adotou uma técnica narrativa mais madura para explorar os dilemas amorosos dos habitantes das metrópoles modernas. Chen Yu-hsun começou a integrar mais reflexões existenciais em suas comédias, demonstrando o progresso de sua maestria como diretor.
 
-Embora as obras desse período não tenham causado o mesmo impacto sensacional de "Peixes Tropicais", acumularam experiência criativa suficiente para Chen Yu-hsun e permitiram-lhe uma compreensão mais profunda da essência do cinema de comédia.
+Embora as obras desse período não tenham causado o mesmo impacto estrondoso que _Tropical Fish_, elas acumularam experiência criativa suficiente para Chen Yu-hsun e permitiram uma compreensão mais profunda da essência do gênero de comédia.
 
-## Retorno à glória: "O Mestre do Banquete"
+## O retorno à glória: _Master Chef_
 
-Após anos de maturação, Chen Yu-hsun lançou em 2013 "O Mestre do Banquete", provando mais uma vez sua força criativa. Ambientado na cultura de banquetes de Tainan, o filme narra a história de três chefs competindo pelo título de "mestre do banquete".
+Após anos de amadurecimento, Chen Yu-hsun lançou _Master Chef_ (_Zong Pu Shi_) em 2013, provando novamente sua força criativa. O filme utiliza a cultura dos banquetes tradicionais (_banzhuo_) de Tainan como pano de fundo, descrevendo a história de três chefs competindo pelo título de "Mestre Chef".
 
-O sucesso de "O Mestre do Banquete" reside na profunda exploração da cultura tradicional taiwanesa. Chen Yu-hsun apresenta a essência da cultura de banquetes através da forma cômica, permitindo que o público jovem conheça o valor das artes tradicionais.
+O sucesso de _Master Chef_ deveu-se à sua exploração profunda da cultura tradicional de Taiwan. Chen Yu-hsun apresentou a essência da cultura dos banquetes através da comédia, fazendo com que o público jovem reconhecesse o valor das técnicas tradicionais.
 
-O filme reúne um elenco estelar com Yang Yu-ning, [Brigitte Lin](/pt/people/brigitte-lin-legendary-actress/) e outros, alcançando bom equilíbrio entre comercialidade e artisticidade. "O Mestre do Banquete" não apenas obteve sucesso de bilheteria, como também recebeu o reconhecimento da crítica.
+O filme reuniu um elenco de estrelas como Yang Yo-ning e [Brigitte Lin](/pt/people/brigitte-lin-legendary-actress/), alcançando um bom equilíbrio entre apelo comercial e valor artístico. _Master Chef_ não foi apenas um sucesso de bilheteria, mas também recebeu aclamação da crítica.
 
-## Realismo mágico: "Meu Amor Desaparecido"
+## Realismo mágico: _The Vanished Valentine_
 
-"Meu Amor Desaparecido", de 2020, é a obra mais ambiciosa de Chen Yu-hsun, fundindo romance, comédia, realismo mágico e outros elementos. O filme narra a história fantástica do protagonista em busca do verdadeiro amor em meio a uma confusão espaço-temporal.
+Lançado em 2020, _The Vanished Valentine_ é a obra mais ambiciosa de Chen Yu-hsun, fundindo elementos de romance, comédia e realismo mágico. O filme narra a história fantástica de um protagonista que busca o amor verdadeiro em meio a uma confusão espaço-temporal.
 
-Lançado durante a pandemia de COVID-19, o filme ganhou um significado especial de época graças ao seu conceito de entrelaçamento espaço-temporal. Chen Yu-hsun combina com engenhosidade elementos de ficção científica com a comédia taiwanesa, criando uma experiência única de fruição cinematográfica.
+O filme foi lançado durante a pandemia de COVID-19, mas acabou ganhando um significado temporal especial devido ao seu conceito de entrelaçamento de tempos e espaços. Chen Yu-hsun combinou habilmente elementos de ficção científica com a comédia taiwanesa, criando uma experiência cinematográfica única.
 
-"Meu Amor Desaparecido" conquistou cinco prêmios importantes, incluindo Melhor Filme na 57.ª edição dos Golden Horse Awards, marcando o auge da carreira de Chen Yu-hsun [^3]. Esta obra provou a competitividade do cinema local taiwanês no mercado internacional.
+_The Vanished Valentine_ conquistou cinco grandes prêmios no 57º Golden Horse Awards, incluindo Melhor Filme, marcando o auge da carreira de Chen Yu-hsun [^3]. Esta obra comprovou a competitividade do cinema local de Taiwan no mercado internacional.
 
 ## A construção do humor taiwanês
 
-A contribuição mais identificável de Chen Yu-hsun é a construção de uma linguagem cinematográfica de "humor taiwanês". Sua comédia tem o sentimento humano como textura; a situação absurda é apenas a casca, enquanto o interior é uma observação minuciosa da cultura social taiwanesa.
+A contribuição mais identificável de Chen Yu-hsun é a construção de uma linguagem cinematográfica para o "humor taiwanês". Suas comédias têm como textura o calor humano; as situações absurdas são apenas a casca, enquanto o interior contém uma observação detalhada da cultura e sociedade de Taiwan.
 
-Ele é hábil em descobrir elementos absurdos no cotidiano e apresentar fenômenos sociais através da exageração. Esse modo de humor tanto diverte o público quanto provoca reflexão sobre a realidade.
+Ele é habilidoso em descobrir elementos absurdos no cotidiano, apresentando fenômenos sociais através de técnicas exageradas. Esse estilo de humor consegue tanto entreter o público quanto provocar reflexões sobre a realidade.
 
-A caracterização de Chen Yu-hsun dá atenção especial à bondade essencial das personagens. Mesmo personagens antagonistas mostram a complexidade da natureza humana, evitando tratamentos estereotipados.
+Na construção de personagens, Chen Yu-hsun foca especialmente na essência bondosa das pessoas. Mesmo os antagonistas exibem faces complexas da humanidade, evitando representações caricaturais.
 
-## Atenção à cultura taiwanesa
+## O foco na cultura de Taiwan
 
-O cinema de Chen Yu-hsun sempre se volta para a preservação e transmissão da cultura local taiwanesa. Dos marginalizados urbanos de "Peixes Tropicais" às artes tradicionais de "O Mestre do Banquete", ele usa o cinema para registrar as múltiplas facetas da sociedade taiwanesa.
+Os filmes de Chen Yu-hsun sempre se preocuparam com a preservação e a transmissão da cultura local de Taiwan. Dos marginalizados urbanos em _Tropical Fish_ às técnicas tradicionais em _Master Chef_, ele usa o cinema para registrar a diversidade da sociedade taiwanesa.
 
-Dá importância especial ao uso de dialetos, considerando a linguagem um veículo importante da cultura. Em seus filmes, o taiwanês (hokkien), o hakka e outros dialetos recebem o devido respeito e visibilidade.
+Ele dá especial importância ao uso de dialetos, acreditando que a língua é um importante veículo cultural. Em seus filmes, dialetos como o taiwanês (Hokkien) e o Hakka recebem o respeito e a visibilidade devidos.
 
-Chen Yu-hsun também se preocupa com grupos socialmente vulneráveis; seus filmes frequentemente têm "pequenas pessoas" como protagonistas, mostrando sua resiliência e bondade. Essa preocupação humanista é uma característica importante de sua obra.
+Chen Yu-hsun também se preocupa com grupos socialmente vulneráveis; seus filmes frequentemente têm pessoas comuns como protagonistas, mostrando sua resiliência e bondade. Esse cuidado humanitário é uma característica essencial de seu trabalho.
 
 ## Colaboração com atores
 
-Chen Yu-hsun é hábil em descobrir e cultivar atores; muitos atores não profissionais, sob sua direção, entregam atuações notáveis. Ele acredita que a emoção verdadeira é mais importante que a técnica refinada.
+Chen Yu-hsun tem talento para descobrir e cultivar atores, e muitos não profissionais exibiram atuações excelentes sob sua direção. Ele acredita que a emoção real é mais importante do que a técnica refinada.
 
-Estabeleceu relações de colaboração de longo prazo com atores de comédia como Kuo Tzu-chien e Peng Chia-chia, formando um estilo de atuação único. Esses atores brilham em seus filmes.
+Ele estabeleceu parcerias de longa data com atores de comédia como Guo Zi-qian e Peng Chia-chia, formando um estilo de atuação único. Esses atores tiveram desempenhos brilhantes em seus filmes.
 
-Chen Yu-hsun também valoriza a formação de novos talentos, dando oportunidades a jovens atores. Não poucos atores despontaram precisamente em suas obras, obtendo subsequentemente oportunidades de desenvolvimento.
+O diretor também valoriza o cultivo de novos talentos, dando oportunidades para jovens atores se expressarem. Muitos atores começaram a ganhar destaque justamente em suas obras, o que abriu portas para seus desenvolvimentos futuros.
 
-## Filosofia de produção e reflexão sobre a indústria
+## Filosofia de produção e pensamento industrial
 
-Como diretor, Chen Yu-hsun também se preocupa com o desenvolvimento da indústria cinematográfica de Taiwan. Insiste na via localizada, considerando que o cinema taiwanês deve aproveitar suas próprias vantagens culturais.
+Como diretor, Chen Yu-hsun também se interessa pelo desenvolvimento da indústria cinematográfica de Taiwan. Ele defende uma linha de localização, acreditando que o cinema de Taiwan deve explorar suas próprias vantagens culturais.
 
-Defende o refinamento da produção de baixo orçamento, provando que boas ideias e capacidade de execução são mais importantes que investimentos vultosos. Essa filosofia oferece uma direção viável para o cinema independente taiwanês.
+Ele defende o refinamento de produções de baixo custo, provando que boa criatividade e capacidade de execução são mais importantes do que investimentos massivos. Essa filosofia oferece um caminho viável para o desenvolvimento do cinema independente em Taiwan.
 
-Chen Yu-hsun também participa ativamente de discussões sobre a indústria cinematográfica, oferecendo opiniões profissionais para a formulação de políticas de cinema em Taiwan. Espera criar um ambiente melhor para que jovens criadores possam exibir seus talentos.
+Chen Yu-hsun também participa ativamente das discussões sobre a indústria cinematográfica, oferecendo opiniões profissionais para a formulação de políticas de cinema em Taiwan. Ele deseja criar um ambiente melhor para que jovens criadores possam demonstrar seu talento.
 
 ## Visão internacional e raízes locais
 
-Embora se dedique profundamente a temas locais, Chen Yu-hsun sempre manteve uma visão internacional. Suas obras receberam atenção em festivais internacionais, provando o apelo internacional da cultura taiwanesa.
+Embora mergulhado em temas locais, Chen Yu-hsun mantém sempre uma visão internacional. Suas obras ganharam atenção em festivais estrangeiros, provando o charme internacional da cultura de Taiwan.
 
-Ele acredita que quanto mais local, mais internacional; o cinema taiwanês não precisa se esforçar para agradar o mercado internacional, mas deve exibir suas próprias características culturais únicas.
+Ele acredita que quanto mais local algo é, mais internacional ele se torna; o cinema de Taiwan não precisa tentar deliberadamente agradar ao mercado internacional, mas sim exibir suas características culturais únicas.
 
-O sucesso de "Meu Amor Desaparecido" no mercado internacional validou sua filosofia criativa. O cinema taiwanês pode manter suas características locais e, ao mesmo tempo, obter reconhecimento internacional.
+O sucesso de _The Vanished Valentine_ no mercado internacional validou sua filosofia criativa. O cinema de Taiwan pode obter reconhecimento internacional enquanto mantém suas características locais.
 
 ## Influência sobre jovens diretores
 
-O sucesso de Chen Yu-hsun encorajou muitos jovens diretores a se dedicarem à criação de cinema de comédia. Ele provou a demanda e o apoio do público taiwanês por comédias locais de qualidade.
+O sucesso de Chen Yu-hsun inspirou muitos jovens diretores a se dedicarem à criação de filmes de comédia. Ele provou que o público taiwanês tem demanda e apoio para comédias locais de qualidade.
 
-Também gosta de compartilhar experiência criativa, participando frequentemente de atividades de educação cinematográfica. Muitos jovens diretores obtiveram inspiração de suas obras e ideias.
+Ele também gosta de compartilhar sua experiência criativa, participando frequentemente de atividades de educação cinematográfica. Muitos jovens diretores foram inspirados por suas obras e conceitos.
 
-A tradição do cinema de comédia taiwanês estabelecida por Chen Yu-hsun oferece ao cinema de Taiwan um caminho de desenvolvimento verificável — sem depender de grandes orçamentos, vencendo com raízes culturais e autenticidade emocional.
+A tradição da comédia taiwanesa estabelecida por Chen Yu-hsun forneceu ao cinema de Taiwan um caminho de desenvolvimento comprovado — não dependendo de grandes orçamentos, mas vencendo através das raízes culturais e da verdade emocional.
 
-## Situação criativa atual
+## Estado atual da criação
 
-Nos últimos anos, Chen Yu-hsun mantém a linha de comédia, persistindo em temas localizados. Ele acredita que quanto mais concretos os detalhes de Taiwan, maior a chance de gerar ressonância no público internacional. Essa tese foi verificada pelas reações às exibições internacionais de "Meu Amor Desaparecido".
+Nos últimos anos, Chen Yu-hsun tem mantido seu foco na comédia, aderindo a temas de localização. Ele acredita que quanto mais específicos forem os detalhes de Taiwan, maior será a chance de gerar ressonância no público internacional. Esta premissa foi validada pela recepção de _The Vanished Valentine_ em exibições no exterior.
 
-Ao mesmo tempo, preocupa-se com a formação de talentos na indústria cinematográfica de Taiwan, considerando que dar a jovens diretores a oportunidade de praticar é mais direto que qualquer subsídio político. Sua linguagem cinematográfica destaca-se pela concretude, permitindo que o público sinta Taiwan por si mesmo em uma mesa de banquete, em um beco, sem depender de slogans para transmitir.
+Ele também acompanha o treinamento de talentos na indústria cinematográfica de Taiwan, acreditando que dar oportunidades para jovens diretores praticarem é mais direto do que qualquer subsídio governamental. Sua linguagem cinematográfica destaca-se pela concretude, permitindo que o público sinta Taiwan através de um banquete tradicional ou de um beco estreito, sem depender de slogans.
 
-Após trinta anos de criação, o cinema de Chen Yu-hsun mantém sua identidade, porque ele sempre coloca a vida concreta de Taiwan no centro da narrativa.
+Após trinta anos de criação, os filmes de Chen Yu-hsun ainda são facilmente identificáveis porque ele sempre coloca a vida concreta de Taiwan no centro de suas histórias.
 
 ## Referências
 
-[^1]: Wikipédia, verbete "Chen Yu-hsun", escola de formatura: Universidade Nacional de Artes de Taiwan (antiga Escola Nacional Superior de Artes), https://zh.wikipedia.org/zh-tw/%E9%99%B3%E7%8E%89%E5%8B%B3
+[^1]: Entrada da Wikipédia "Chen Yu-hsun", universidade de graduação: Universidade Nacional de Artes de Taiwan (antiga Escola Nacional de Artes), https://zh.wikipedia.org/zh-tw/%E9%99%B3%E7%8E%89%E5%8B%B3
 
-[^2]: Taiwan Cinema, lista de obras do diretor Chen Yu-hsun, https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12518
+[^2]: Taiwan Cinema Network, lista de obras do diretor Chen Yu-hsun, https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12518
 
-[^3]: Festival de Cinema Golden Horse de Taipé, registro de premiações da 57.ª edição "Meu Amor Desaparecido", https://www.goldenhorse.org.tw/
+[^3]: Taipei Golden Horse Film Festival, registro de premiação de _The Vanished Valentine_ no 57º Golden Horse Awards, https://www.goldenhorse.org.tw/
 
-[^4]: Festival de Cinema Golden Horse de Taipé, 32.ª edição "Peixes Tropicais" Melhor Roteiro Original, https://www.goldenhorse.org.tw/
+[^4]: Taipei Golden Horse Film Festival, Melhor Roteiro Original para _Tropical Fish_ no 32º Golden Horse Awards, https://www.goldenhorse.org.tw/
 
-[^5]: Centro Nacional de Cinema e Cultura Audiovisual, contexto do desenvolvimento do cinema de comédia taiwanês, https://www.tfai.org.tw/
+[^5]: Centro Nacional de Cinema e Cultura Audiovisual, o contexto do desenvolvimento da comédia em Taiwan, https://www.tfai.org.tw/

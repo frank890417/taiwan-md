@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T16:01:28.758287+00:00'
+translatedAt: '2026-11-28T22:08:46.573646+00:00'
 ---
 
-Le 30 janvier 1921, Lin Hsien-tang, Ye Rongzhong et 178 étudiants taïwanais résidant à Tokyo ont soumis la première pétition pour l'établissement d'une assemblée taïwanaise à la Diète impériale du Japon. [^1] Ce document fut par la suite soumis à quinze reprises ; le mouvement ne cessa qu'après la décision d'arrêt prise le 2 septembre 1934. [^2] S'il n'a pas permis l'instauration d'une assemblée taïwanaise, il a fait entrer la question de « qui peut représenter les Taïwanais » du salon des études et des dortoirs d'étudiants jusqu'au cœur institutionnel de l'Empire.
+Le 30 janvier 1921, Lin Hsien-tang, Yeh Jung-chung et 178 étudiants taïwanais à Tokyo ont présenté la première pétition pour l'établissement d'un parlement taïwanais à la Diète impériale du Japon.[^1] Ce document a ensuite été soumis à quinze reprises, et le mouvement s'est poursuivi jusqu'au 2 septembre 1934, date à laquelle il a été décidé de l'arrêter.[^2] Il n'a pas abouti à la création d'un parlement taïwanais, mais il a fait en sorte que la question « qui peut représenter les Taïwanais » sorte des bureaux et des dortoirs d'étudiants pour entrer au cœur même du système impérial.
 
-> **En 30 secondes :** Le 30 janvier 1921, 178 personnes ont soumis la première pétition à la Diète impériale du Japon. Au cours de quatorze ans, le groupe de pétitionnaires a déposé quinze pétitions, traversant la création de l'Association culturelle de Taïwan, l'« Incident de la police sur les affaires politiques » de 1923, la scission de la ligne politique en 1927, ainsi que la censure et le transfert de l'impression du _Taïwan Minbao_ à Taïwan. [^1] [^2] En 1934, si le mouvement de pétition n'a pas obtenu l'assemblée taïwanaise, il a laissé derrière lui une technique politique capable de transformer les contradictions de la domination coloniale en arguments juridiques, puis de les soumettre à un traitement répétitif par les organisations, la presse et le débat public.
+> **Aperçu en 30 secondes :** Le 30 janvier 1921, 178 personnes ont déposé la première pétition à la Diète impériale du Japon. Pendant quatorze ans, la délégation de pétition a soumis au total quinze pétitions, traversant la fondation de l'Association culturelle taïwanaise, l'incident de la police de sécurité de 1923, la scission de la ligne politique de 1927, ainsi que la censure et le transfert de publication du « Taiwan Minpao » à Taïwan.[^1] [^2] En 1934, le mouvement de pétition n'a pas obtenu de parlement taïwanais, mais il a laissé un ensemble de techniques politiques qui consignaient les contradictions de la domination coloniale en termes juridiques, pour les confier ensuite aux organisations, aux journaux et aux débats publics pour un traitement répété.
 
-![Le groupe de pétitionnaires pour l'établissement d'une assemblée taïwanaise arrive à Tokyo en 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![Arrivée de la délégation de pétition pour le parlement taïwanais à Tokyo en 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Légende : Le groupe de pétitionnaires pour l'établissement d'une assemblée taïwanaise arrive à Tokyo en 1924, photographié avec les étudiants taïwanais venus les accueillir. Wikimedia Commons, Domaine public._ [^10]
+_Image : La délégation de pétition pour le parlement taïwanais arrive à Tokyo en 1924, photo de groupe avec les étudiants taïwanais venus les accueillir. Wikimedia Commons, domaine public._ [^10]
 
 ## Ne pas retirer la loi de six articles : Lin Xianlu reformule la question en termes d'assemblée
 

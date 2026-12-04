@@ -1,15 +1,15 @@
 ---
-title: 'Chang Chung-jen e Chang Chung-yi: A Vida Começou Depois que os Corpos Foram Separados'
-description: 'Nascidos em Kaohsiung em 1976, Chang Chung-jen e Chang Chung-yi cresceram juntos no Hospital Nacional de Taiwan. Em 1979, uma equipe da Universidade Nacional de Taipé realizou uma cirurgia de separação de 12 horas. A verdadeira jornada começou após a mesa de operação: dor, próteses, trabalho, família e o olhar da mídia fizeram desses dois nomes vidas distintas por 40 anos, forçando Taiwan a repensar a distância entre avanços médicos e autonomia individual.'
+title: 'Chang Chung-jen e Chang Chung-yi: A vida só começou após a separação física'
+description: 'Em 1979, uma equipe multidisciplinar de 36 profissionais do Hospital Universitário Nacional de Taiwan realizou uma cirurgia de 12 horas para separar os irmãos Chang Chung-jen e Chang Chung-yi, nascidos em Kaohsiung em 1976, que compartilhavam a pelve e possuíam uma terceira perna. Este procedimento estabeleceu o recorde da primeira separação bem-sucedida de gêmeos siamesos isquiopélvicos na Ásia. No entanto, a cirurgia não foi o fim da história: as doenças subsequentes, próteses, reabilitação, trabalho, família e a atenção da mídia permitiram que ambos construíssem suas próprias vidas ao longo de 40 anos, levando Taiwan a refletir sobre a distância entre os avanços médicos e a autonomia individual.'
 date: 2026-08-20
 category: 'People'
 tags:
   [
     'Chang Chung-jen',
     'Chang Chung-yi',
-    'gêmeos unidos',
+    'gêmeos siamesos',
     'cirurgia de separação',
-    'Hospital Nacional de Taiwan',
+    'Hospital Universitário Nacional de Taiwan',
   ]
 subcategory: '社會與公益'
 rationale:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-11-05T08:56:24.484362+00:00'
+translatedAt: '2026-12-02T14:24:13.292412+00:00'
 ---
 
 > **Resumo em 30 segundos**: Em 1979, o Hospital Nacional de Taiwan realizou a cirurgia de separação de 12 horas de Chang Chung-jen e Chang Chung-yi com uma equipe multidisciplinar de 36 pessoas. Este foi um marco importante na história médica de Taiwan, mas não foi o fim da história dos dois irmãos. A dor pós-operatória, a reabilitação, o trabalho, a família e o escrutínio da mídia formaram a vida longa que eles tiveram como "duas pessoas".

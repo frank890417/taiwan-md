@@ -1,6 +1,6 @@
 ---
-title: 'Wu Ming-yi: Menggunakan Mata Komposit untuk Menulis Kembali Taiwan yang Hilang'
-description: 'Dari "Catatan Kupu-kupu Buntu" ke "Catatan Sepeda Hilang", dari Pusat Perbelanjaan Chunghua yang Hilang ke Daftar Panjang Booker—Bagaimana Profesor Sastra Tionghoa Universitas Dong Hwa, Wu Ming-yi, Menggunakan Pengetahuan Alam dan Novel, Membiarkan Dunia Melihat Serentak Serangga, Sepeda, dan Kenangan Perang Sebuah Pulau. Penerjemahan Internasional dan Lintas Media Adalah Hasil dari Mata Komposit, Bukan Mencari Piala Dulu Lalu Mengisi Pulau; Baris Kewarganegaraan Hanyalah Ketebalan.'
+title: 'Wu Ming-yi: Menulis Kembali Taiwan yang Hilang Melalui Mata Majemuk'
+description: 'Tumbuh besar di antara serambi dan jembatan penyeberangan Zhonghua Shopping Mall, putra bungsu toko sepatu ini memulai penulisan alam melalui "The Butterfly Chronicles" pada usia 29 tahun, dan kini menjabat sebagai profesor di Departemen Bahasa Mandarin Universitas Dong Hwa. Ia memasukkan serangga, sepeda, pusat perbelanjaan yang telah hilang, dan pulau sampah Pasifik ke dalam satu mata majemuk yang sama: karya tahun 2011 "The Magician on the Overpass" menghidupkan kembali Zhonghua Shopping Mall yang telah dibongkar ke atas kertas, sementara terjemahan bahasa Inggris dari "The Theft of Cycles" yang diterbitkan pada tahun 2015 masuk dalam daftar panjang International Booker Prize pada tahun 2018, menjadikannya penulis Taiwan pertama yang masuk dalam daftar panjang penghargaan tersebut.'
 date: 2026-07-28
 category: 'People'
 tags:
@@ -8,12 +8,12 @@ tags:
     'Wu Ming-yi',
     'Sastra Taiwan',
     'Penulisan Alam',
-    'Man with Compound Eyes',
-    'Catatan Sepeda Hilang',
-    'Penyihir di Atas Jembatan',
-    'Pusat Perbelanjaan Chunghua',
-    'Hadiah Booker Internasional',
-    'Darryl Sterk',
+    'Manusia Mata Majemuk',
+    'The Theft of Cycles',
+    'The Magician on the Overpass',
+    'Zhonghua Shopping Mall',
+    'International Booker Prize',
+    'Shidailun',
     'Hualien',
     'Universitas Dong Hwa',
     'Sastra Ekologi',
@@ -35,11 +35,13 @@ rationale:
   whats_excluded: '獎項流水帳、國籍事件當主脊、劇情百科式複述、對楊双子的對立消費'
   where_it_hedges: '「首次外售」分層表述；公視預算分層；海風「刻板」爭議不升級成社群定罪'
   whos_pushing_back: '自然書寫深度批評、跨族裔再現政治、布克 shortlist 未進的國際書評場'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: '36aaa72e1'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-09-23T04:03:12.206929+00:00'
+translatedAt: '2026-12-02T16:24:05.842246+00:00'
 ---
 
 # Wu Ming-yi: Menggunakan Mata Komposit untuk Menulis Kembali Taiwan yang Hilang

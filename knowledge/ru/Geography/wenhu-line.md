@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-12T19:57:24+08:00'
+translatedAt: '2026-11-29T00:16:21.553322+00:00'
 ---
 
 > **Обзор за 30 секунд:** Линия Вэньху сегодня — знакомая тайбэйцам бурая линия, но её предшественница, линия Мужа, перед вводом в эксплуатацию пережила пожары, разрывы шин, трещины в перекрытиях и кризис доверия. Эта статья начинается с 1996 года — первой линии метро — и прослеживает, как чужая система после ухода производителя была заново осмыслена, отремонтирована и в итоге стала инфраструктурой, ежедневно перевозящей людей сквозь город. Суть не в почетном ярлыке «первая линия метро», а в том, как публичная система передала знания, оставленные неудачами, следующему поезду.

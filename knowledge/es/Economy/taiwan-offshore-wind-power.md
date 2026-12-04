@@ -1,8 +1,8 @@
 ---
 title: 'Taiwán eólica offshore: De la prueba de tormentas del estrecho de Taiwán a la batalla por la supervivencia en la cadena de suministro global de energía verde'
 description: 'A finales de 2025, la capacidad instalada de eólica offshore en Taiwán superó los 4,4 GW. Ante los desafíos geológicos, los ajustes en la política de contenido local, las controversias en la selección de socios para el desarrollo por bloques y la sed de energía verde de las grandes tecnológicas globales, ¿cómo está reconfigurando este experimento de energía marina el pulso energético de la isla?'
+date: 2026-08-12
 category: 'Economy'
-subcategory: '能源與永續'
 tags:
   [
     'eólica offshore',
@@ -12,18 +12,18 @@ tags:
     'desarrollo sostenible',
     'seguridad energética',
   ]
-date: 2026-08-12
+subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
-readingTime: 12
 featured: false
 lastVerified: 2026-08-12
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/台灣離岸風電.md'
-sourceCommitSha: '566429f3b'
-sourceContentHash: 'sha256:b1ed4dc9af013a20'
-sourceBodyHash: 'sha256:6479c4ef0aacb1a4'
-translatedAt: '2026-09-11T18:15:11+08:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:d13b77f8abb90785'
+sourceBodyHash: 'sha256:3a28520e9ce68d26'
+translatedAt: '2026-12-02T17:31:17.487488+00:00'
 ---
 
 En octubre de 1999, cuando la primera turbina eólica terrestre comenzó a girar en el municipio de Huxi, en Penghu, la imaginación de Taiwán sobre la energía verde se limitaba a experimentos pequeños y dispersos. Más de dos décadas después, los vientos monzónicos del noreste del invierno en el estrecho de Taiwán ya no son solo una fuente de temor para los pescadores, sino que se han convertido en el campo de prueba natural más denso para el desarrollo de eólica offshore a nivel mundial y el más exigente tecnológicamente. A finales de 2025, la capacidad instalada acumulada de eólica offshore en Taiwán había cruzado oficialmente la barrera de los 4,4 GW, con inversiones en energía verde que superaron los 3.000 millones de dólares estadounidenses [^2]. Esta isla ha plantado más de quinientos aerogeneradores gigantes en la superficie marina a una velocidad asombrosa [^8], pero también ha chocado con las olas múltiples de los límites geológicos, la transformación de la cadena de suministro local, los conflictos sobre los derechos de pesca y la geopolítica.
@@ -31,23 +31,30 @@ En octubre de 1999, cuando la primera turbina eólica terrestre comenzó a girar
 > 📝 **Nota del curador:**
 > Muchos creen que la eólica offshore no es más que trasladar los molinos de viento terrestres al mar. Pero en el estrecho de Taiwán, esto es una actuación de funambulismo en ingeniería: aquí existen las amenazas de tifones más severas del mundo, una geología marina del fondo marino compleja y una demanda masiva de energía verde casi hambrienta por parte de los gigantes tecnológicos globales.
 
-## La prueba del viento furioso y las aguas profundas: La ingeniería offshore más peligrosa del mundo
+## El desafío de los vientos huracanados y las aguas profundas: la ingeniería marina más exigente del mundo
 
-Erigir un aerogenerador offshore de cientos de metros de altura en el estrecho de Taiwán enfrenta a los ingenieros con las exigencias más severas de la naturaleza. Aunque la profundidad media del estrecho de Taiwán no es extrema, su fondo marino arenoso y blando, las frecuentes zonas sísmicas y los tifones intensos que llegan cada verano y otoño hacen que la experiencia madura de construcción de parques eólicos en Europa y Estados Unidos no pueda copiarse directamente.
+Para erigir en el estrecho de Taiwán aerogeneradores marinos que alcanzan cientos de metros de altura, los ingenieros deben enfrentarse a las dificultades más severas de la naturaleza. Aunque la profundidad media del estrecho de Taiwán no es extrema, su lecho marino de arena blanda, la frecuencia de la actividad sísmica y los intensos tifones que azotan la zona durante el cambio de verano a otoño impiden que la experiencia madura de construcción de parques eólicos en Europa y Estados Unidos pueda replicarse directamente.
 
-«Los desafíos técnicos que enfrentamos en aguas profundas y geología compleja superan con creces la experiencia temprana del Mar del Norte en Europa», recuerda un gerente de proyecto senior involucrado en la ingeniería de eólica offshore, «cada hincado de pilotes de la base submarina debe calcularse con precisión en las ventanas de mar favorable; un pequeño error puede hacer que todo el barco de construcción y el equipo queden atrapados en una situación de inmovilidad total».
+«Los desafíos técnicos que enfrentamos en aguas profundas y con geologías complejas superan con creces la experiencia temprana del Mar del Norte en Europa», recordó un veterano gerente de proyectos que participó en obras de energía eólica marina, «cada vez que se hincan los pilotes de las cimentaciones submarinas, hay que realizar cálculos precisos aprovechando las breves ventanas de condiciones marítimas favorables; cualquier descuido puede dejar al buque de construcción y a todo el equipo completamente inmovilizados».
 
-Para superar estos desafíos, los proyectos de eólica offshore de Taiwán han avanzado gradualmente hacia aguas más profundas, lo que no solo requiere un apoyo de políticas nacionales más masivo, sino que también ha cambiado radicalmente los límites tecnológicos de la ingeniería marina de Taiwán [^6]. Desde la exploración de los primeros parques eólicos demostrativos hasta el despliegue a gran escala en la etapa de desarrollo por bloques, el estrecho de Taiwán se ha convertido, en pocos años, en un campo de prueba de presión para la tecnología de ingeniería marina mundial.
+Para superar estos retos, los proyectos de energía eólica marina en Taiwán están avanzando gradualmente hacia aguas más profundas. Esto no solo requiere un mayor apoyo de las políticas estatales, sino que también está transformando radicalmente los límites tecnológicos de la ingeniería marina taiwanesa [^6]. Desde el tanteo inicial con parques eólicos de demostración hasta el despliegue a gran escala en la fase de desarrollo por bloques, el estrecho de Taiwán se ha convertido, en apenas unos pocos años, en un campo de pruebas de presión para la tecnología de ingeniería marina a nivel mundial.
 
-### Enfrentando el siguiente campo de batalla en aguas profundas: La vanguardia tecnológica de los aerogeneradores flotantes
+```tw-map
+36 emplazamientos potenciales de energía eólica marina desde las costas de Nueva Taipei hasta las aguas exteriores de Pingtung; 21 de ellos se encuentran frente a las costas de Changhua.
+Aguas occidentales: Emplazamientos potenciales de energía eólica marina y aerogeneradores terrestres | offshoreWindZones,osmWindTurbines | 120.55,23.85,6.8
+Vista detallada de las aguas exteriores de Changhua | offshoreWindZones,osmWindTurbines | 120.22,24.08,9
+Fuente: Capa de emplazamientos potenciales de energía eólica marina de Mini Taiwan Pulse (Migu) (consultado el 2026-12-02, 36 ubicaciones en total); ubicación de aerogeneradores terrestres © contribuyentes de OpenStreetMap.
+```
 
-A medida que el desarrollo de las bases submarinas fijas se acerca a los límites físicos de la profundidad y la geología, la eólica offshore de Taiwán se ve obligada a entrar en el siguiente territorio desconocido: la eólica offshore flotante (Floating Offshore Wind). A diferencia de los aerogeneradores tradicionales fijados al fondo marino, los aerogeneradores flotantes se fijan a la superficie del mar mediante enormes plataformas flotantes y anclas de aguas profundas, lo que les permite captar un viento más fuerte y estable en el mar profundo a profundidades superiores a los 50 metros. Sin embargo, esto también plantea nuevos desafíos a la ingeniería marina de Taiwán, el diseño de los sistemas de amarre y la infraestructura portuaria futura, poniendo a prueba si el gobierno y los desarrolladores pueden lograr un equilibrio entre costos y tecnología avanzada [^6].
+### El próximo campo de batalla en el mar profundo: la vanguardia tecnológica de la eólica flotante
 
-### Eólica offshore y la seguridad energética de Taiwán
+A medida que el desarrollo de cimentaciones fijas se acerca a los límites físicos de la profundidad y la geología, la energía eólica marina en Taiwán se ve obligada a entrar en un nuevo territorio desconocido: la energía eólica marina flotante (_Floating Offshore Wind_). A diferencia de los aerogeneradores tradicionales anclados al lecho marino, los modelos flotantes utilizan enormes plataformas y cables de anclaje para fijar la turbina a la superficie, lo que permite capturar la energía eólica marina, más fuerte y estable, en aguas con profundidades superiores a los 50 metros. Sin embargo, esto también plantea nuevos desafíos para la ingeniería marina de Taiwán, el diseño de sistemas de amarre y las futuras infraestructuras portuarias, poniendo a prueba la capacidad del gobierno y de los desarrolladores para encontrar un equilibrio entre el coste y la tecnología de vanguardia [^6].
 
-En una era de alta tensión geopolítica global, la eólica offshore no es solo una herramienta para la reducción de carbono, sino también un componente de la seguridad nacional. Más del 97% de la energía de Taiwán depende de las importaciones; la línea de vida de los combustibles fósiles es extremadamente vulnerable a bloqueos o interferencias en situaciones extremas. Los cientos de aerogeneradores gigantes dispersos en las aguas exteriores de la costa oeste, más que instalaciones de generación eléctrica, son una red de generación eléctrica marina distribuida.
+### La energía eólica marina y la seguridad energética de Taiwán
 
-Sin embargo, esta estructura distribuida también trae nuevos temas de seguridad y defensa. Cómo proteger estas infraestructuras clave situadas en la superficie del mar durante tiempos de guerra y asegurar la resiliencia de la red de transmisión eléctrica se ha convertido en un pensamiento estratégico inevitable para las unidades de seguridad nacional y la Administración de Energía al impulsar el objetivo de 13 GW para 2030 [^7].
+En una era de alta tensión geopolítica global, la energía eólica marina no es solo una herramienta para reducir las emisiones de carbono, sino también un componente esencial de la seguridad nacional. Más del 97 % de la energía en Taiwán depende de las importaciones, lo que significa que las líneas de suministro de combustibles fósiles son extremadamente vulnerables a bloqueos o interrupciones en situaciones extremas. Los cientos de aerogeneradores gigantes distribuidos frente a la costa occidental son, más que simples instalaciones de generación eléctrica, una red de generación marina descentralizada.
+
+No obstante, esta estructura descentralizada también trae consigo nuevos retos de seguridad y defensa. Cómo proteger estas infraestructuras críticas situadas en la superficie del mar durante un conflicto y cómo garantizar la resiliencia de la red de transporte eléctrico se han convertido en reflexiones estratégicas inevitables para las unidades de seguridad nacional y la Administración de Energía al impulsar el objetivo de 13 GW para el año 2030 [^7].
 
 ## El giro de la política de contenido local: De proteger lo local a entrar en la pista internacional
 

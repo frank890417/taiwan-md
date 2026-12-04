@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f86'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-21T21:38:57+08:00'
+translatedAt: '2026-11-28T23:11:27.049586+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die Xiluo-Brücke ist keine Brücke, die in einem Rutsch gebaut wurde. Nachdem der Bau 1937 begann und 1941 32 Pfeiler fertiggestellt waren, stockte der Baukörper aufgrund des Krieges. Im Jahr 1952 gelangten US-Hilfsmaterialien nach Taiwan, und taiwanische sowie ausländische Techniker vervollständigten die Brücke in sieben Monaten, die im Januar des Folgejahres eröffnet wurde. Sie verband das Bezirksgebiet Changhua mit Xiluo in Yunlin und stapelte somit Pfeiler der japanischen Kolonialzeit, Stahlträger der Nachkriegszeit, die Taiwan Sugar Railway und lokale Appelle zu einer begehbaren Geschichte.[^1] [^2] [^3]

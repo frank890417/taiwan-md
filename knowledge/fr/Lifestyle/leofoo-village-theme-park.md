@@ -21,13 +21,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-11T06:15:03+08:00'
+translatedAt: '2026-11-28T21:03:54.934417+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 1979, Six Flags (Leofoo Village) a ouvert ses portes à Guanxi (Hsinchu) en tant que parc de faune sauvage en semi-liberté de 73 hectares. Dans les années 1990, quatre villages thématiques exotiques, des montagnes russes et un parc aquatique ont été ajoutés successivement, permettant aux visites d'animaux, à la recherche d'apesanteur et aux vacances en famille de partager le même calendrier. Ce qui est le plus contre-intuitif, c'est que plus un parc réussit à transformer la vie en un voyage, plus il lui est impossible de se gérer uniquement selon les standards des installations de loisir.

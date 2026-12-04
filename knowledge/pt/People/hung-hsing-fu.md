@@ -1,21 +1,21 @@
 ---
-title: 'Hong Hsin-fu: o astro do folclore rural que caiu cedo'
-description: 'Nascido em uma família camponosa pobre em Erin, Changhua, Hong Hsin-fu (1949–1982) ensinava nos colégios primários de Dajia e Shekou, em Taichung, durante o dia, e, à noite, escrevia com dedicação para registrar a desintegração das tradições rurais taiwanesas em meio à transformação urbana e industrial, e a dignidade dos pequenos personagens. Com "Hong Hsin-fu" e "Sanxi", suas obras sacudiram a cena literária pós-guerra, sendo incluídas nos livros didáticos de ensino fundamental e médio, mas ele faleceu tragicamente em um acidente de carro durante uma noite de tempestade, aos 32 anos, deixando para a ilha uma das visões mais sinceras e profundas da vida rural.'
+title: 'Hung Hsing-fu: A Estrela da Literatura Regionalista que Partiu Precocemente'
+description: 'Um dos novelistas mais importantes da literatura regionalista de Taiwan no pós-guerra. Nascido em uma família de agricultores pobres em Erlin, Changhua, ensinava em uma escola primária básica em Taichung durante o dia e escrevia à noite para registrar a rápida desintegração das zonas rurais de Taiwan. Com obras como "Heimian Qingzai", "Sanxi" e "Wutu", conquistou sucessivos prêmios literários; "Sanxi" e o ensaio "Impressão do Barco de Papel" foram selecionados por muitos anos para os livros didáticos do ensino fundamental e médio. Sem apelos políticos, ele deu voz aos agricultores e às pessoas comuns das camadas mais baixas apenas através de detalhes vívidos da vida cotidiana. Em 1982, durante a noite do tufão Andy, faleceu subitamente em um acidente de carro enquanto voltava para casa, aos trinta e dois anos.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hong Hsin-fu',
-    'literatura rural',
-    'literatura taiwanesa',
+    'Hung Hsing-fu',
+    'Literatura Regionalista',
+    'Literatura de Taiwan',
     'Sanxi',
-    'Hong Hsin-fu',
-    'histórias de vida urbana',
-    'camponês',
-    'embarcação de papel',
-    'literatura de Changhua',
-    'Erin',
-    'escola primária de Shekou',
+    'Heimian Qingzai',
+    'Lendas Urbanas',
+    'Pessoas do Campo',
+    'Impressão do Barco de Papel',
+    'Literatura de Changhua',
+    'Erlin',
+    'Escola Primária Shekou',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: 'e413aa732'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-09-21T00:58:33+08:00'
+translatedAt: '2026-12-02T12:39:39.344361+00:00'
 ---
 
 # Hong Hsin-fu: o astro do folclore rural que caiu cedo
@@ -140,7 +140,7 @@ Na trajetória de desenvolvimento da literatura taiuanesa ao longo de um século
 
 A posição na história literária é clara: junto com Song Ze-lai, ele é considerado o representante da terceira onda do movimento de literatura rural da década de 1970, após Huang Chun-ming, Wang Zhenhe, Yang Qingchu e Wang Tuo. Sua escrita não exibiu retórica vã ou técnicas literárias ostensivas, nem lições políticas arrogantes; em vez disso, com uma profunda preocupação humanitária, ele retratou a força de vontre dos pequenos personagens diante das dificuldades históricas. [^2]
 
-Colocando Hong Hsin-fu no grupo de autores rurais contemporâneos, sua estética torna-se ainda mais clara. Diferentemente dos pequenos personagens em Huang Chun-ming, que carregam autoironia e cores cômicas trágicas, [^H] e diferentemente da análise perspicaz de Wang Zhenhe sobre superstição local e astúcia social, Hong Hsin-fu manteve uma postura de "compaixão sem julgamento". No mundo de "Hong Hsin-fu" e "Camponeses", mesmo quando os personagens possuem deficiências como ignorância tradicional, natalidade excessiva ou conservadorismo fraco, ele nunca impõe julgamentos morais rígidos. Ele entende que as cegueiras desses camponeses vêm da longa privação causada pela pobreza e pelo ambiente.
+Colocando Hong Hsin-fu no grupo de autores rurais contemporâneos, sua estética torna-se ainda mais clara. Diferentemente dos pequenos personagens em Huang Chun-ming, que carregam autoironia e cores cômicas trágicas, e diferentemente da análise perspicaz de Wang Zhenhe sobre superstição local e astúcia social, Hong Hsin-fu manteve uma postura de "compaixão sem julgamento". No mundo de "Hong Hsin-fu" e "Camponeses", mesmo quando os personagens possuem deficiências como ignorância tradicional, natalidade excessiva ou conservadorismo fraco, ele nunca impõe julgamentos morais rígidos. Ele entende que as cegueiras desses camponeses vêm da longa privação causada pela pobreza e pelo ambiente.
 
 Hong Hsin-fu escreveu um realismo rural sem gritos. Ele não idealizou a fazenda como um paraíso rústico, nem reduziu os camponeses a símbolos políticos simples. Ele registrou honestamente a decadência, a doença e a decadência da fazenda, mas sempre conseguia encontrar, nas mais profundas lama de base, a dignidade que se recusa a se curvar ao destino e a ternura humilde.
 

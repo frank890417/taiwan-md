@@ -2,9 +2,7 @@
 title: 'Período Qing'
 description: '1683-1895: o domínio Qing sobre Taiwan durou cerca de 212 anos, passando de uma governação passiva para uma construção ativa, lançando as bases da divisão administrativa moderna de Taiwan e da sociedade han'
 date: 2026-03-17
-author: 'Taiwan.md Contributors'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     'História',
@@ -12,21 +10,25 @@ tags:
     'Abertura de Portos ao Comércio',
     'Incidente de Mudan',
   ]
+subcategory: '殖民與帝國'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-featured: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dca863d69b937e0a'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-07-26T00:16:55+08:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T19:33:30.566973+00:00'
 ---
 
-# Período Qing
+# Período de domínio Qing
 
-> **Visão geral em 30 segundos:** Após anexar o reino Ming Cheng Chenggong em 1683, a dinastia Qing governou Taiwan durante 212 anos, atravessando uma transição da política passiva de proibição marítima para uma governação ativa com a abertura de portos. Estabeleceu o sistema de prefeituras e condados, promoveu a imigração han em larga escala, desenvolveu a economia agrícola e, sob pressão externa, empreendeu reformas de modernização, lançando as bases para a formação da sociedade e cultura taiwanesas posteriores.[^1]
+> **Resumo em 30 segundos:** Após a anexação do regime de Zheng Chenggong pela Dinastia Qing em 1683, o governo Qing governou Taiwan por 212 anos, passando de uma política passiva de proibição marítima para uma gestão ativa de abertura de portos e comércio. O sistema de prefeituras e condados estabelecido nesse período, juntamente com a imigração em massa de Han, moldou as divisões administrativas e a estrutura da sociedade Han que Taiwan mantém até hoje; no entanto, durante o início e o meio desse período, o investimento oficial foi limitado, e a ordem local formou-se majoritariamente através da colonização e da competição entre grupos étnicos, com reformas de modernização sendo impulsionadas apenas no final, sob pressão externa.
 
-O domínio Qing sobre Taiwan (1683-1895) divide-se grosso modo em três fases: controlo passivo no período inicial, maturação da sociedade de imigrantes no período médio, e modernização forçada sob pressão externa no período final. Esta história consolidou o padrão de uma sociedade de imigrantes de maioria han e deixou divisões administrativas e cultura popular ainda visíveis em Taiwan hoje.[^1]
+Os 212 anos de domínio Qing em Taiwan (1683–1895) podem ser divididos aproximadamente em três fases: o período inicial de controle passivo, o período intermediário de amadurecimento da sociedade imigrante e o período tardio, marcado pela modernização forçada devido a pressões externas. Esta história estabeleceu a estrutura de uma sociedade imigrante com os Han como sujeito principal, além de deixar as divisões administrativas e a cultura popular que ainda são visíveis em Taiwan hoje. [^1]
 
 ## Shi Lang pacifica Taiwan e a governação inicial
 
@@ -74,15 +76,15 @@ Esta resistência é interpretada na historiografia taiwanesa posterior como a p
 
 ## Referências
 
-[^1]: [Período Qing em Taiwan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F) — Visão geral do período Qing em Taiwan, incluindo sistema de governação, cronologia dos principais eventos e políticas de cada fase.
+[^1]: [Período de Taiwan sob o domínio da Dinastia Qing — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F) — Visão geral do período de Taiwan sob a Dinastia Qing, incluindo o sistema de governança, cronologia dos principais eventos e políticas de cada fase.
 
-[^2]: [Liu Ming-chuan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3) — Biografia e registo da construção modernizadora da fundação provincial pelo primeiro governador de Taiwan, Liu Ming-chuan.
+[^2]: [Liu Mingchuan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3) — Biografia de Liu Mingchuan, o primeiro governador de Taiwan, e registros de suas construções para a modernização da província.
 
-[^3]: [Guerra de Yiwei — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD) — Processo completo da resistência da República Democrática de Taiwan à tomada japonesa em 1895, incluindo a fuga de Tang Ching-sung.
+[^3]: [Guerra de Yiwu — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD) — O processo completo da resistência da República Democrática de Taiwan contra a anexação japonesa em 1895, incluindo os detalhes da fuga de Tang Jingsong.
 
-[^4]: [Incidente do Rover — Wikipédia](https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A6%B9%E8%99%9F%E4%BA%8B%E4%BB%B6) — Incidente do Rover em 1867, Aliança de Nanji e negociações de Le Gendre.
+[^4]: [Incidente do Rover — Wikipédia](https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A6%B9%E8%99%9F%E4%BA%8B%E4%BB%B6) — O incidente do navio Rover em 1867, o Tratado de Cape Emosa e as negociações com Charles Le Gendre.
 
-[^5]: [Incidente Shi Chiu-tun — Wikipédia](https://zh.wikipedia.org/wiki/%E6%96%BD%E4%B9%9D%E7%B7%9E%E4%BA%8B%E4%BB%B6) — Motim popular em Changhua provocado pela reforma fiscal em 1888, o maior evento de resistência fiscal do final do Qing em Taiwan.
+[^5]: [Incidente de Shi Jiudan — Wikipédia](https://zh.wikipedia.org/wiki/%E6%96%BD%E4%B9%9D%E7%B7%9E%E4%BA%8B%E4%BB%B6) — A revolta civil em Changhua desencadeada pelos impostos da Dinastia Qing em 1888, o maior incidente de resistência fiscal em Taiwan no final da era Qing.
 
 ## Nota terminológica: Qing-zhi vs. Qing-ling
 

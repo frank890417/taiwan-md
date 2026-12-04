@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f86'
-sourceContentHash: 'sha256:b4ceb4e882b4ea63'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-21T15:15:46.830676+00:00'
+translatedAt: '2026-11-28T22:14:51.988100+00:00'
 ---
 
 **Tóm tắt 30 giây:** Cầu Xiluo không phải là một cây cầu được xây dựng hoàn chỉnh trong một lần. Sau khi khai công năm 1937 và hoàn thành 32 trụ cầu vào năm 1941, công trình thân cầu bị đình trệ do chiến tranh. Năm 1952, thép viện trợ từ Mỹ đến Đài Loan, kỹ sư Đài Loan và chuyên gia kỹ thuật nước ngoài hoàn thành cây cầu trong bảy tháng, và tháng 1 năm sau舉行 lễ khánh thành. Nó nối liền Khê Châu (Tràng Hoa) với Tây La (Vân Lâm), và chồng chất lên nhau những trụ cầu để lại từ thời kỳ Nhật trị, khung thép sau chiến tranh, tàu hỏa Đài Đường và sự kêu gọi của người địa phương thành một đoạn lịch sử có thể bước chân qua lại.[^1] [^2] [^3]

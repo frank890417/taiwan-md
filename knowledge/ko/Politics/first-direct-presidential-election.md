@@ -9,23 +9,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:29:43.022513+00:00'
+translatedAt: '2026-11-28T22:15:04.721688+00:00'
 ---
 
-1996년 3월 23일, 타이완은 시민들이 총통과 부총통을 직접 선출하는 첫 직선제를 실시했다. 당일 총 1,088만 명이 투표에 참여했으며, 투표율은 76.04%를 기록했다. 리덩후이(李登輝)와 롄잔(連戰) 후보가 54%의 득표율을 얻었다.[^1][^13] 같은 날, 금문도 주둔군은 중국의 군사적 압박 속에 경계 태세를 높이고 있었으며, 투표함과 군사 위기가 같은 아침 타이완의 현실 속에 동시에 존재했다.[^2]
+1996년 3월 23일, 타이완은 시민이 총통과 부총통을 직접 선출하는 첫 번째 직선제를 실시했다. 당일 총 1,088만 명이 투표에 참여했으며, 투표율은 76.04%였다. 리덩후이(李登輝)와 롄잔(連戰) 후보가 54%의 득표율을 기록했다.[^1][^13] 같은 날, 진먼섬(金門) 주둔군은 중국의 군사적 압박 속에 경계 태세를 높이고 있었으며, 투표함과 군사 위기가 같은 아침 타이완의 현실 속에 동시에 존재했다.[^2]
 
-이번 선거에는 네 쌍의 총통 및 부총통 후보가 출마했다. 국민당의 리덩후이·롄잔, 민진당의 펑밍민(彭明敏)·셰창팅(謝長廷), 그리고 무소속인 린양강(林洋港)·하오바이춘(郝柏村)과 천뤼안(陳履安)·왕칭펑(王清峰) 두 팀이다.[^1] 표면적으로는 총통 선거였으나, 그 이면을 들여다보면 '누가 국가 지도자를 결정할 권한을 갖는가'라는 문제를 국민대회 회의장에서 시민의 손으로 옮겨온 제도적 전환이었다.
+이번 선거에는 네 팀의 총통·부총통 후보가 출마했다. 국민당의 리덩후이와 롄잔, 민진당의 펑밍민(彭明敏)과 시에창팅(謝長廷), 그리고 무소속 후보인 린양강(林洋港)·하오바이춘(郝柏村) 팀과 천뤼안(陳履安)·왕칭펑(王清峰) 팀이다.[^1] 표면적으로는 총통 선거였으나, 그 이면을 들여다보면 '누가 국가 지도자를 결정할 권한을 갖는가'라는 문제를 국민대회 회의장에서 시민의 손으로 옮겨온 제도적 전환이었다.
 
-![1996년 첫 총통 직선제의 정치적 상징으로서의 리덩후이 총통 초상화](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_리덩후이 총통 초상화. 사진 출처: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), 저자/출처: 중화민국 총통부; 정부 웹사이트의 공개 정보 공고에 따라 사용을 허가받았으며, 본문에서는 크기 조정 및 자르기 작업만 수행함.\_
+![1996년 첫 대통령 직선제의 정치적 인물로서 리덩후이 총통의 초상](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_리덩후이 총통의 초상. 사진 출처: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), 저자/출처: 중화민국 총통부; 정부 웹사이트의 공개 정보 공고에 따라 사용을 허가하며, 본문에서는 크롭 및 크기 조정만 수행함.\_
 
-> **📝 큐레이터 노트:** 타이완 민주주의에서 가장 무게감 있는 장면은 반드시 무대 위의 연설일 필요는 없다. 때로는 접혔던 종이 위에 투표 용지가 놓이는 순간이야말로, '국민'이 더 이상 대리될 뿐인 명사가 아님을 마침내 증명하는 장면이 된다.
+> **📝 큐레이터 노트:** 타이완 민주주의에서 가장 무게감 있는 장면은 반드시 무대 위의 연설일 필요는 없다. 때로는 접혔던 종이에 투표용지를 넣는 행위 그 자체가 '국민'이 더 이상 대리될 대상으로서의 명사가 아님을 증명하기도 한다.
 
 ## 투표 이전, 총통은 어떻게 선출되었는가
 

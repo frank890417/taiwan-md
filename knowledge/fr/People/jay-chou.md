@@ -1,17 +1,17 @@
 ---
 title: 'Jay Chou'
-description: "Ce jeune homme timide jouait du piano lors d'un concours de talents, et son premier album a réécrit l'histoire de la musique pop mandarine. Grâce à son style original, il a prouvé à l'industrie musicale que la création peut être rentable, et avec ses nombreux albums, il a démontré que la musique chinoise peut conserver ses caractéristiques orientales tout en conquérant la scène mondiale. De jeune créateur dont les manuscrits étaient souvent rejetés, il est devenu un véritable révolutionnaire de la musique qui bouleverse l'industrie."
+description: "En 1997, le timide pianiste qui accompagnait son camarade de lycée lors d'une émission de télé-crochet a vu ses compositions rejetées à plusieurs reprises par Andy Lau et A-Mei, jusqu'à ce que son premier album « Jay » sorte en 2000 et réécrive l'histoire de la pop mandopop. Il a créé le style « China Wind », accumulant 15 Golden Melody Awards, passant d'artiste à patron de maison de disques, puis se lançant dans la réalisation de films ; en 2022, « The Greatest Works » est devenu l'album n°1 des ventes mondiales certifié par l'IFPI, une première pour un album mandopop, prouvant que l'originalité peut vendre."
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'Personnalité',
     'Jay Chou',
-    'Musique pop mandarine',
+    'Mandopop',
     'Chanteur',
     'Création',
     'R&B',
-    'Style chinois',
+    'China Wind',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -191,11 +191,13 @@ lifeTree:
         - label: '只在華語區巡演'
           plausibility: 'structural'
           note: '常規華語天王路徑。如果走，能省成本但失去「亞洲流行天王」的國際品牌定位。'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/周杰倫.md'
-sourceCommitSha: '266b6b9f1'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:86256c6f2ae0a88a'
 sourceBodyHash: 'sha256:67921cd65544f76e'
-translatedAt: '2026-10-23T06:46:30.842840+00:00'
+translatedAt: '2026-12-02T16:38:30.258392+00:00'
 ---
 
 # Jay Chou

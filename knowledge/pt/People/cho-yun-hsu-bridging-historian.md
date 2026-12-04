@@ -1,19 +1,19 @@
 ---
-title: 'Xu Zhuoyun: Com dois dedos escreveu um longo rio da história da China, os 95 anos do tio-avô materno de Wang Leehom'
-description: 'Nascido em 1930 em Xiamen, mudou-se para Taiwan com o governo nacionalista em 1949, historiador que foi para Pittsburgh em 1970. Com deficiência congênita nos membros, passou a vida em cadeira de rodas, mas usou dois dedos funcionais para digitar no teclado e completar quase quarenta obras. Vencedor do 6º Prêmio Tang de Sinologia em 2024, doou todo o prêmio de 50 milhões para criar a "Bolsa Xu-Sun"; ele era o sétimo tio-avô materno de Wang Leehom e tio de Li Jianfu. Antes de falecer em agosto de 2025, deixou a frase: "No momento do meu último suspiro, ainda estou aprendendo".'
+title: 'Xu Zhuoyun: Escrevendo o longo rio da história da China com apenas dois dedos, os 95 anos do tio-avô de Wang Leehom'
+description: 'O historiador que escreveu o longo fluxo da história da China usando apenas dois dedos. Nascido em Xiamen em 1930, mudou-se para Taiwan com o governo nacionalista em 1949 e chegou a Pittsburgh em 1970. Apesar de ter uma deficiência física congênita que o manteve em uma cadeira de rodas por toda a vida, ele utilizou seus dois dedos funcionais para digitar e concluir quase 40 obras. Ele introduziu métodos das ciências sociais nas aulas de história de Taiwan e rejeitou o "Sinocentrismo", escrevendo a história da China sob a perspectiva das eras populares em sua obra "O Longo Rio". Vencedor do 6º Prêmio Tang de Sinologia em 2024, ele doou todo o prêmio de NT$ 50 milhões para estabelecer a "Bolsa Xu-Sun". Antes de falecer em 2025, deixou a frase: "No momento em que eu der meu último suspiro, ainda estarei aprendendo".'
 date: 2026-05-22
 category: 'People'
 tags:
   [
-    'historiador',
-    'historiografia',
-    'história da China',
-    'história cultural',
-    'acadêmico',
-    'rios eternos',
+    'Historiador',
+    'Historiografia',
+    'História da China',
+    'História Cultural',
+    'Acadêmico',
+    'O Longo Rio',
     'Prêmio Tang',
     'Universidade de Pittsburgh',
-    'membro da Academia Sinica',
+    'Acadêmico da Academia Sinica',
     'Wang Leehom',
     'Li Jianfu',
   ]
@@ -35,11 +35,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-05-23'
     url: 'https://x.com/taiwandotmd/status/2058183941593719181'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'ecb3f6520'
-sourceContentHash: 'sha256:61f95f19d1a8b628'
+sourceCommitSha: 'a68b05946f'
+sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-09-26T03:01:09.590359+00:00'
+translatedAt: '2026-12-02T18:29:06.585853+00:00'
 ---
 
 # Hsu Cho-yun: Dois dedos escrevem um longo rio da história chinesa, os noventa e cinco anos do tio-avô de Wang Lee-hom

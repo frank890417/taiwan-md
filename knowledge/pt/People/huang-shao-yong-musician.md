@@ -1,36 +1,39 @@
 ---
-title: 'Huang Shao-yong: Abandonando o Programa de Doutorado em Bioquímica, Usando Música Eletrônica para Levar a Língua Materna ao Prêmio de Melhor Álbum do Ano dos Prêmios Golden Melody'
-description: "Em 2022, no pós-temporada 33 dos Prêmios Golden Melody, Huang Shao-yong ganhou o prêmio de Melhor Produtor Musical, tirando de dentro de si um dizi e tocando-o. Filho do ex-ministro da Educação e atual presidente do Banco Nacional, Huang, com cerca de 30 anos, interrompeu seus estudos de doutorado em bioquímica na Universidade Nacional de Taiwan. Criou a gravadora independente Dark Paradise Records há dez anos e, como produtor, contribuiu para o álbum 'kinakaian Mãe da Língua' de A-Blade, vencedor do Prêmio de Melhor Álbum do Ano dos Golden Melody de 2020. Seu trabalho sempre se baseia em uma ideia: transformar as vozes das minorias em uma via para a música mainstream."
+title: 'Huang Shao-yong: Abandonou o doutorado em bioquímica para levar sua língua materna ao álbum do ano no Golden Melody Awards através da música eletrônica'
+description: "Na 33ª edição do Golden Melody Awards em 2022, ele venceu o prêmio de Melhor Arranjador com a faixa de música eletrônica em língua Amis, 〈fu'is Canção das Estrelas〉. Após receber o prêmio, ele tirou uma flauta doce do peito e improvisou um dueto com Lu Guang-zhong, que também sacou sua flauta da plateia. Filho de Huang Rong-cun, ex-presidente do Yuan de Exames, e mestre em bioquímica pela Universidade Nacional de Taiwan, ele decidiu interromper o doutorado por volta dos trinta anos para se tornar músico profissional. Em dez anos fundando a Play Music, ajudou a produzir o álbum de A Bao, 《kinakaian A Língua da Mãe》, que foi o Álbum do Ano no Golden Melody Awards 2020. Seu trabalho sempre foi o mesmo: usar a música eletrônica para pavimentar um caminho mainstream para as vozes mais minoritárias."
 date: 2026-04-20
 category: 'People'
-subcategory: '音樂與表演'
 tags:
   [
-    'Pessoas',
+    'Personalidade',
     'Huang Shao-yong',
-    'Produtor Musical',
-    'Música Eletrônica',
-    'Prêmios Golden Melody',
-    'Prêmios Golden Music',
-    'Dark Paradise Records',
-    'Lin Ma-Dai',
+    'Produtor musical',
+    'Música eletrônica',
+    'Golden Melody Awards',
+    'Golden Indie Music Awards',
+    'Play Music',
+    'Lin Ma-dai',
     'Oberka',
-    'A-Blade',
-    'Wei Ru-Huan',
+    'A Bao',
+    'Waa Wei',
     'Xia Zi',
-    'Música em Línguas Indígenas',
-    'Música Independente',
+    'Música indígena',
+    'Música independente',
   ]
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-20
 lastHumanReview: false
+researchReport: 'reports/research/2026-04/黃少雍.md'
 readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/黃少雍.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:1eec88247d62dc4f'
+sourceCommitSha: '6e8928c624'
+sourceContentHash: 'sha256:f8714fa7aaa92375'
 sourceBodyHash: 'sha256:a256bcff3da876ac'
-translatedAt: '2026-07-25T07:55:57+08:00'
+translatedAt: '2026-12-02T12:55:26.645132+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Huang Shao-yong é o fundador da gravadora independente de música eletrônica Dark Paradise Records (Taiwan), vencedor do Prêmio de Melhor Produtor Musical dos Golden Melody 33 (2022), e produtor conjunto do álbum 'kinakaian Mãe da Língua' de A-Blade, vencedor do Prêmio de Melhor Álbum do Ano dos Golden Melody de 2020. Filho do presidente do Banco Nacional, Huang, com cerca de 30 anos, interrompeu seus estudos de doutorado em bioquímica na Universidade Nacional de Taiwan para se tornar músico. Sua filosofia de produção é uma hipótese contraintuitiva: a música eletrônica não é uma ferramenta para popularizar, mas uma linguagem para abrir as portas da música mainstream para as vozes das minorias. Ao combinar línguas indígenas (Atayal, Paiwan), japonês e taiwanês, ele transforma essas línguas consideradas "não comerciais" pela indústria de música popular chinesa em sons que podem ganhar prêmios de álbum do ano.

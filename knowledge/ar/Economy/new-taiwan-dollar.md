@@ -16,17 +16,21 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
 readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:62c8b035ec5c889f'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
 sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-05T08:23:40.290768+00:00'
+translatedAt: '2026-11-28T21:14:51.509881+00:00'
 ---
 
-> **نظرة عامة في 30 ثانية:** في 15 يونيو 1949، استخدمت تايوان أربعين ألف وحدة من الدولار التايواني القديم لاستبدالها بواحدة من الدولار التايواني الجديد، في محاولة لضغط زر الإيقاف على تضخم كان قد خرج عن السيطرة بالفعل. الغريب أن هذه العملة التي تُستخدم فعلياً كل يوم، لم تصبح رسمياً في اللوائح عملة لجمهورية الصين (تايوان) إلا في عام 2000. قصة الدولار التايواني الجديد إذاً ليست مجرد استبدال أوراق نقدية، بل هي تاريخ عن كيفية مطارد ثقة، واسم قانوني، وحياة يومية لبعضها البعض.
+**ملخص في 30 ثانية:** في 15 يونيو 1949، استخدمت تايوان 40,000 دولار تايواني قديم لاستبدال دولار تايواني جديد واحد، في محاولة لضغط زر الإيقاف على تضخم كان قد خرج بالفعل عن السيطرة. الغريب أن هذه العملة التي تُستخدم فعليًا كل يوم، لم تصبح رسميًا عملة جمهورية الصين (تايوان) في اللوائح إلا في عام 2000. لذا فقصة الدولار التايواني الجديد ليست مجرد قصة استبدال أوراق نقدية، بل هي أيضًا تاريخ عن كيفية ملاحقة الثقة، والاسم القانوني، والحياة اليومية لبعضها البعض.
 
 ## أربعون ألف ورقة نقدية، لا تستعيد الحياة الأصلية
 

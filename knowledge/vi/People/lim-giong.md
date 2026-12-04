@@ -1,26 +1,22 @@
 ---
-title: 'Lim Giong: Từ ga Đài Bắc 〈Hướng phía trước〉 đến Cannes với 〈Nữ sát thủ Nhiếp Ẩn Nương〉, kẻ nổi loạn của âm nhạc Đài Loan ba mươi năm'
-description: 'Ngày 7 tháng 12 năm 1990, người Chương Hóa 26 tuổi Lâm Chí Phong dùng 〈Hướng phía trước〉 biến bài hát Đài Loan từ điệu buồn thành rock, ba năm sau ông gần như không còn hát. Từ 〈Nước Nam, tạm biệt〉 đến 〈Nữ sát thủ Nhiếp Ẩn Nương〉, bốn Giải Kim Mã, một Giải Âm nhạc Phim Cannes, Giải Quốc gia Nghệ thuật năm 2018, ông dùng ba mươi năm gấp lại danh tính của một ngôi sao lớn để trở thành người bấm synthesizer sau lưng của Hầu Hiếu Hiền và Jia Zhangke.'
+title: 'Lâm Cường: Từ sân ga của bài hát 〈Tiến về phía trước〉 đến Cannes trong 《Thích khách Nết Ẩn Nương》, ba mươi năm của kẻ đào tẩu nhạc Rock tiếng Đài'
+description: 'Người đại diện cho dòng nhạc Rock tiếng Đài bắt đầu từ hình ảnh thiếu niên nơi sân ga trong ca khúc 《Tiến về phía trước》 năm 1990, đến năm 1994 đã thiêu rụi hình tượng thần tượng bằng album nhạc điện tử nhiễu loạn 《Thế giới giải trí》. Sau đó, ông bước vào phòng dựng phim của Hầu Hiếu Hiền, từ 《Tạm biệt phương Nam, phương Nam》 đến 《Millennium Mambo》, rồi vươn tới các tác phẩm của Giả Chương Kha như 《Người tình Tam Hiệp》 và 《Thiên định》. Với sáu giải Kim Mã, giải Nhạc phim tại Cannes cùng Giải thưởng Văn hóa Quốc gia lần đầu tiên trao cho nhà sáng tạo âm nhạc điện ảnh vào năm 2018, ông đã hoàn thành một cuộc "đào tẩu" danh tính hiếm hoi nhất trong lịch sử âm nhạc đại chúng Đài Loan.'
 date: 2026-03-31
 category: 'People'
 tags:
-  [
-    'Âm nhạc',
-    'Âm nhạc điện tử',
-    'Âm nhạc phim',
-    'Nghệ thuật âm thanh',
-    'Tiếng Đài Loan',
-  ]
+  ['Âm nhạc', 'Nhạc điện tử', 'Nhạc phim', 'Nghệ thuật âm thanh', 'Tiếng Đài']
 subcategory: '音樂'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林強.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:a8fc4383d9d485f8'
 sourceBodyHash: 'sha256:d49e5d04c317a204'
-translatedAt: '2026-09-28T08:43:09+08:00'
+translatedAt: '2026-12-02T14:49:01.529088+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ngày 7 tháng 12 năm 1990, Lâm Chí Phong 26 tuổi, người Chương Hóa, dùng 〈Hướng phía trước〉 biến bài hát Đài Loan từ điệu buồn thành rock, lượng bán hàng của album đó khiến kho của Rock Records không kịp bổ sung. Bốn năm sau, ông dùng một album âm thanh điện tử để tự đốt đi hình ảnh ngôi sao, rồi gần như biến mất khỏi tầm nhìn của công chúng. Ông không biến mất, chỉ vào phòng chỉnh sửa của Hầu Hiếu Hiền. Sau ba mươi năm, ông từ người đại diện phong trào bài hát Đài Loan mới chuyển sang tiên phong âm nhạc điện tử, được bốn Giải Kim Mã Âm nhạc Phim gốc tốt nhất, một Giải Âm nhạc Phim Cannes, một Giải Quốc gia Nghệ thuật, hoạt động trên lĩnh vực phim Đài Loan và Trung Quốc, hoàn thành một khoảnh khắc nổi loạn danh tính hiếm có nhất trong lịch sử âm nhạc phổ biến Đài Loan.

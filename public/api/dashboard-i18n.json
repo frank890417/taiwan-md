@@ -1,41 +1,41 @@
 {
-  "generated": "2026-11-06T22:29:03Z",
-  "max_total": 2316,
+  "generated": "2026-12-03T22:05:45Z",
+  "max_total": 2523,
   "modules": [
     {
       "name": "home",
       "langs": {
-        "zh-TW": 108,
-        "en": 108,
-        "ja": 108,
-        "ko": 108,
-        "es": 108,
-        "fr": 108,
-        "vi": 108,
-        "id": 108,
-        "pt": 108,
-        "hi": 108,
-        "ar": 108,
-        "ru": 108,
-        "de": 108
+        "zh-TW": 228,
+        "en": 228,
+        "ja": 228,
+        "ko": 228,
+        "es": 228,
+        "fr": 228,
+        "vi": 228,
+        "id": 228,
+        "pt": 228,
+        "hi": 228,
+        "ar": 228,
+        "ru": 228,
+        "de": 228
       }
     },
     {
       "name": "about",
       "langs": {
-        "zh-TW": 276,
-        "en": 276,
-        "ja": 276,
-        "ko": 276,
-        "es": 270,
-        "fr": 270,
-        "vi": 270,
-        "id": 270,
-        "pt": 270,
-        "hi": 270,
-        "ar": 270,
-        "ru": 270,
-        "de": 276
+        "zh-TW": 345,
+        "en": 345,
+        "ja": 286,
+        "ko": 286,
+        "es": 280,
+        "fr": 280,
+        "vi": 280,
+        "id": 280,
+        "pt": 280,
+        "hi": 280,
+        "ar": 280,
+        "ru": 280,
+        "de": 286
       }
     },
     {
@@ -77,19 +77,19 @@
     {
       "name": "dashboard",
       "langs": {
-        "zh-TW": 150,
-        "en": 150,
-        "ja": 150,
-        "ko": 150,
-        "es": 150,
-        "fr": 150,
-        "vi": 150,
-        "id": 150,
-        "pt": 150,
-        "hi": 150,
-        "ar": 150,
-        "ru": 150,
-        "de": 150
+        "zh-TW": 168,
+        "en": 168,
+        "ja": 168,
+        "ko": 168,
+        "es": 168,
+        "fr": 168,
+        "vi": 168,
+        "id": 168,
+        "pt": 168,
+        "hi": 168,
+        "ar": 168,
+        "ru": 168,
+        "de": 168
       }
     },
     {
@@ -220,18 +220,18 @@
     }
   ],
   "lang_totals": {
-    "zh-TW": { "keys": 2316, "coverage_pct": 100.0 },
-    "en": { "keys": 2316, "coverage_pct": 100.0 },
-    "ja": { "keys": 2307, "coverage_pct": 99.61 },
-    "ko": { "keys": 2307, "coverage_pct": 99.61 },
-    "es": { "keys": 2301, "coverage_pct": 99.35 },
-    "fr": { "keys": 2300, "coverage_pct": 99.31 },
-    "vi": { "keys": 2300, "coverage_pct": 99.31 },
-    "id": { "keys": 2300, "coverage_pct": 99.31 },
-    "pt": { "keys": 2300, "coverage_pct": 99.31 },
-    "hi": { "keys": 2300, "coverage_pct": 99.31 },
-    "ar": { "keys": 2300, "coverage_pct": 99.31 },
-    "ru": { "keys": 2300, "coverage_pct": 99.31 },
-    "de": { "keys": 2316, "coverage_pct": 100.0 }
+    "zh-TW": { "keys": 2523, "coverage_pct": 100.0 },
+    "en": { "keys": 2523, "coverage_pct": 100.0 },
+    "ja": { "keys": 2455, "coverage_pct": 97.3 },
+    "ko": { "keys": 2455, "coverage_pct": 97.3 },
+    "es": { "keys": 2449, "coverage_pct": 97.07 },
+    "fr": { "keys": 2448, "coverage_pct": 97.03 },
+    "vi": { "keys": 2448, "coverage_pct": 97.03 },
+    "id": { "keys": 2448, "coverage_pct": 97.03 },
+    "pt": { "keys": 2448, "coverage_pct": 97.03 },
+    "hi": { "keys": 2448, "coverage_pct": 97.03 },
+    "ar": { "keys": 2448, "coverage_pct": 97.03 },
+    "ru": { "keys": 2448, "coverage_pct": 97.03 },
+    "de": { "keys": 2464, "coverage_pct": 97.66 }
   }
 }

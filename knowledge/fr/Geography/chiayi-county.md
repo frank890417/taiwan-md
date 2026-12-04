@@ -24,13 +24,18 @@ lastVerified: 2026-05-18
 lastHumanReview: false
 readingTime: 18
 researchReport: 'reports/research/2026-05/嘉義縣.md'
+image: '/article-images/geography/alishan-shay-steam-train.webp'
+imageCredit: 'Nils Öberg / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Alishan_station_with_Steam_train.JPG'
 series: '22 縣市系列（batch 2）'
-imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡片圖暫缺，待補圖'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Geography/嘉義縣.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:8a5f68953035c21c'
 sourceBodyHash: 'sha256:a01c05f219edf7a3'
-translatedAt: '2026-09-08T21:17:12.736030+00:00'
+translatedAt: '2026-11-28T22:20:08.121487+00:00'
 ---
 
 # Comté de Chiayi : 490 000 habitants prêtent leur visage à Alishan, la préfecture à Taibao est oubliée

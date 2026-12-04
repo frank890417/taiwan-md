@@ -23,11 +23,13 @@ featured: true
 lastVerified: 2026-10-08
 lastHumanReview: false
 readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '6fed62193'
-sourceContentHash: 'sha256:fa054e970fa0164b'
-sourceBodyHash: 'sha256:8a8a123d1183a1a8'
-translatedAt: '2026-10-08T04:43:41+08:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T16:11:00.848830+00:00'
 ---
 
 # L'histoire du métro de Taïwan : une théorie de l'évolution urbaine écrite avec le sang et l'argent
@@ -55,20 +57,20 @@ En dehors du procès, la ligne Xindian elle-même a connu des hauts et des bas. 
 
 Cette leçon de 1,64 milliard de NT$ en valait-elle la peine ? En regardant en arrière aujourd'hui, la ligne Xindian (maintenant la ligne Wenhu) a prouvé une chose essentielle : **les Taïwanais savent construire des métros.** Bien que le processus ait été mouvementé, elle fonctionne et cela fait 30 ans.
 
-## Le miracle de Tamsui : le véritable point de départ de la culture du métro
+## Le miracle de la ligne Tamsui : le véritable point de départ de la culture du métro
 
-En 1997, la ligne Tamsui a été inaugurée, marquant le véritable décollage des métros de Taipei.
+En 1997, l'ouverture de la ligne Tamsui a marqué le véritable essor du métro de Taipei (Taipei MRT).
 
-Contrairement à la technologie française de la ligne Xindian, la ligne Tamsui a réutilisé et rénové la branche de Taïwan Railways à Tamsui. La voie existante, combinée aux acquis des ingénieurs taïwanais, a finalement permis aux Taïwanais de goûter au « métro de classe mondiale » — cabines climatisées, panneaux électroniques, ponctualité, conception accessible.
+Contrairement à la technologie française utilisée pour la ligne Wuzhi, la ligne Tamsui a été aménagée en utilisant l'emprise existante de l'ancienne ligne de branchement de Tamsui de la Taiwan Railways Administration. La combinaison de cette emprise déjà disponible et des acquis techniques des ingénieurs taïwanais a enfin permis aux Taïwanais de goûter à un « métro de classe mondiale » : voitures climatisées, panneaux d'affichage électroniques, ponctualité exemplaire et conception accessible aux personnes à mobilité réduite.
 
-Plus important encore, la ligne Tamsui a établi une « civilisation du métro » propre à Taïwan. Il est interdit de manger dans toutes les cabines (amende maximale de 7 500 NT$ pour infraction) ; on doit toujours se tenir à droite sur les escalators ; le silence en cabine est comparable à celui d'une bibliothèque. Ces règles, considérées comme naturelles aujourd'hui, étaient des expériences sociales révolutionnaires dans les années 1990.
+Plus important encore, la ligne Tamsui a instauré une « civilisation du métro » propre à Taïwan. Il est interdit de manger ou de boire dans l'ensemble des rames, sous peine d'une amende pouvant atteindre NT$7 500 ; on se tient systématiquement à droite sur les escalators ; et l'intérieur des voitures est aussi silencieux qu'une bibliothèque. Ces règles, qui semblent aujourd'hui être des évidences, constituaient une expérience sociale révolutionnaire dans les années 1990.
 
-> **💡 Saviez-vous que**
-> L'interdiction de manger dans le métro de Taipei est l'une des réglementations de métro les plus strictes au monde. Selon l'article 50 du _Loi sur le métro public_, une amende allant de 1 500 NT$ à 7 500 NT$ est appliquée pour manger dans une zone interdite, la ligne étant tracée devant le portique d'entrée. C'est cette persévérance qui fait de la propreté des cabines du métro de Taipei l'impression la plus marquante pour les voyageurs internationaux.
+> **💡 Le saviez-vous ?**
+> L'interdiction de manger et de boire dans le métro de Taipei est l'une des réglementations les plus strictes au monde pour un réseau de transport souterrain. Conformément à l'article 50 de la _Loi sur le transport de masse par métro_ (大眾捷運法), toute personne consommant de la nourriture ou des boissons dans une zone interdite s'expose à une amende comprise entre NT$1 500 et NT$7 500 ; la limite est marquée par la ligne jaune située juste avant les portillons d'accès. C'est précisément cette rigueur qui fait de la propreté des rames du métro de Taipei l'une des impressions les plus marquantes pour les voyageurs internationaux.
 
-Le succès de la ligne Tamsui repose sur un élément clé : elle connecte les zones résidentielles les plus denses de Taipei (Beitou, Shilin, Datong) au centre-ville, créant une demande de transport énorme. Avec seulement la ligne Xindian, le métro de Taipei ne transportait que 40 000 personnes par jour ; après l'arrivée de Tamsui, ce chiffre est passé à 85 000, et lorsque les réseaux ont été connectés un par un, le volume a réellement commencé à augmenter.
+Le succès de la ligne Tamsui repose sur une donnée clé : elle relie les zones résidentielles les plus denses de Taipei (Beitou, Shilin, Datong) au centre-ville, générant ainsi une demande de transport pendulaire massive. À l'époque où seule la ligne Wuzhi était en service, le métro de Taipei ne transportait que 40 000 personnes par jour ; après l'ajout de la ligne Tamsui, ce chiffre est passé à 85 000, avant que la capacité de transport ne croisse réellement avec l'extension successive du réseau.
 
-**Avantage géographique + apprentissage technologique + construction culturelle = Miracle de la ligne Tamsui.** Cette formule a été imitée par d'innombrables villes, mais peu ont réussi à la reproduire.
+**Avantage géographique + apprentissage technique + construction culturelle = le miracle de la ligne Tamsui.** Cette formule a été imitée par d'innombrables villes par la suite, mais peu ont réussi à la reproduire avec autant de succès.
 
 ## Le réseau en croix de Bannan : un tournant stratégique pour le métro de Taipei
 
@@ -233,26 +235,34 @@ D'un autre point de vue, le métro à Taïwan est aussi un cas réussi d'« exp�
 > **💡 Perspective internationale**
 > Lorsque le métro de Singapour a traversé des difficultés, il a sollicité l'aide du MRT de Taipei. Le MRT de Taipei a envoyé un haut dirigeant en mission à Singapour pour partager son expérience de maintenance. Le métro de Taipei est passé d'« étudiant » dans les années 1990 à « professeur » pour d'autres villes dans les années 2010. Ce changement de rôle marque la maturité de Taïwan dans le domaine des infrastructures publiques.
 
-## Perspectives : réseau en expansion et défis futurs
+## Perspectives : un réseau en expansion et les défis futurs
 
-Jusqu'en 2026, le système du métro de Taïwan continue de s'étendre :
+À l'horizon 2026, le système de métro de Taïwan continue de s'étendre :
 
-1. **Inauguration prévue en 2026** : Ligne San-Ying à New Taipei (essais opérationnels à partir du 30 juin).
-2. **En construction** : Ligne verte de Taoyuan (première phase prévue pour la fin en 2026), segments nord et sud de la ligne circulaire de Taipei, ligne Wanda à New Taipei, ligne jaune de Kaohsiung, ligne bleue de Taichung (démarrage de l'usine en juin 2025).
-3. **En planification** : Métro de Keelung, léger de Hsinchu, métro de Tainan.
+1. **Mise en service en 2026** : Ligne Sanying de New Taipei (exploitation d'essai à partir du 30 juin).
+2. **En construction** : Ligne verte de Taoyuan (phase 1 prévue pour 2026), segments nord et sud de la ligne circulaire de Taipei, ligne Wandai de New Taipei, ligne jaune de Kaohsiung, ligne bleue de Taichung (début des travaux du dépôt en juin 2025).
+3. **En planification** : Métro de Keelung, tramway de Hsinchu, métro de Tainan.
 
-Une tendance intéressante est que les nouvelles lignes utilisent de plus en plus des systèmes sans conducteur. Du système VAL de la ligne Xindian à l'opération entièrement automatique de la ligne circulaire, Taïwan passe de « l'importation de technologie étrangère » à une « capacité d'intégration autonome ».
+```tw-map
+Les métros des trois grandes zones métropolitaines (Nord, Centre, Sud) fonctionnent selon les horaires du 6 août 2026
+Zone métropolitaine de Taipei : TRTC, Airport MRT, New Taipei Metro | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Kaohsiung : Métro et tramway | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Taichung : Ligne verte du métro | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Source : Mini Taiwan Pulse (Migu) ; Horaires TDX du Ministère des Transports
+```
 
-Mais le vrai défi réside dans : comment le système du métro s'adaptera-t-il lorsque Taïwan entrera dans une société ultra-vieillissante ? Les installations accessibles pourront-elles suivre les besoins ? Le mécanisme d'ajustement des tarifs est-il raisonnable ? Et la question la plus fondamentale — combien de temps ces lignes pourront-elles maintenir leur volume face à la tendance au déclin démographique ?
+Une tendance intéressante émerge : les nouvelles lignes adoptent de plus en plus de systèmes de conduite autonome. Du système VAL de la ligne Wuzhou à l'exploitation entièrement automatisée de la ligne circulaire, Taïwan passe de « l'importation de technologies étrangères » à une capacité d'« intégration autonome ».
 
-> **📝 Note du curateur**
-> Il y a 30 ans, Taïwan n'avait pas un seul kilomètre de métro. Aujourd'hui, le métro est la carte de visite la plus convaincante de la civilisation urbaine taïwanaise. Chaque cabine calme et ordonnée, chaque quai propre et lumineux, raconte comment cette île a appris à gérer la « vie publique ».
+Cependant, le véritable défi réside dans la réponse du système de métro face au passage de Taïwan vers une société super-âgée. Les installations d'accessibilité pourront-elles répondre à la demande ? Le mécanisme d'ajustement des tarifs est-il raisonnable ? Et enfin, la question fondamentale : dans un contexte de déclin démographique, combien de temps le volume de passagers sur ces lignes pourra-t-il se maintenir ?
+
+> **📝 Note du conservateur**
+> Il y a 30 ans, Taïwan n'avait pas même un kilomètre de métro. Aujourd'hui, le métro est la carte de visite la plus convaincante de la civilisation urbaine taïwanaise. Chaque wagon calme et ordonné, chaque quai propre et lumineux, raconte comment cette île a appris la « vie publique ».
 >
-> Le prix est de plus de 2 billions de NT$ et plusieurs vies humaines. Ce prix en vaut-il la peine ? Il n'y a pas de réponse standard. Mais au moins, nous faisons face honnêtement au coût.
+> Le prix à payer s'élève à plus de NT$2 billions et à plusieurs vies humaines. Ce prix en valait-il la peine ? Il n'y a pas de réponse standard à cette question. Mais au moins, nous avons affronté ce coût avec honnêteté.
 
-De les frais de scolarité de Matra (1,64 milliard de NT$), à la chute des poutres de Taichung (les 4 vies perdues), jusqu'au système de métro réputé pour sa ponctualité aujourd'hui — l'histoire du développement du métro de Taïwan est une théorie de l'évolution urbaine écrite avec le sang et l'argent.
+Des 1,64 milliard de dollars de frais d'études auprès de Matra en France, aux quatre vies perdues lors de la chute d'une poutre d'acier à Taichung, jusqu'au système de métro réputé pour sa ponctualité aujourd'hui — l'histoire du développement du métro à Taïwan est une théorie de l'évolution urbaine écrite avec du sang et de l'argent.
 
-Elle prouve une chose : une société peut apprendre de ses erreurs, elle peut construire un meilleur système à partir d'un prix douloureux. Mais la condition est que nous fassions face honnêtement à ces coûts, au lieu de les oublier.
+Elle prouve une chose : une société peut apprendre de ses erreurs et bâtir de meilleurs systèmes à partir de coûts douloureux. Mais à la condition que nous affrontions ces coûts avec honnêteté, au lieu de les oublier.
 
 ## Lectures complémentaires
 

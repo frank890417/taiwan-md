@@ -1,31 +1,69 @@
 ---
-title: 'No Party for Cao Dong : douze ans, de la rue Caodong à Yangmingshan à deux prix Golden Melody du meilleur groupe'
-description: "Aux 28e Golden Melody Awards en 2017, un quatuor qui avait pressé à ses frais 2 000 CD a écrasé Mayday et remporté trois prix. Ils ont disparu pendant sept ans, traversant la mort de la batteuse Fan-Fan en 2021 dans un hôtel de quarantaine et deux années de silence. En 2023, ils sont revenus avec *Wahe* 《瓦合》 ; aux 35e Golden Melody Awards en 2024, ils ont remporté le triplé album de l'année + meilleur album en mandarin + meilleur groupe, leur manager recevant les prix à leur place : « Cao Dong n’a jamais été seulement les quatre personnes sur scène. »"
+title: "No Party for Cao Dong : Douze ans, de la rue Caodong à Yangmingshan jusqu'à deux trophées du meilleur groupe aux Golden Melody Awards"
+description: "Ce groupe indépendant de quatre membres formé en 2012 dans la rue Caodong, à Yangmingshan (Taipei), a vendu ses 2 000 CD artisanaux de l'album « Ugly Slave » en seulement trois jours après un pressage sur fonds propres en 2016. En 2017, avec le titre « Big Wind Blows », ils ont remporté trois Golden Melody Awards, surpassant largement Mayday dès le premier tour. Après le décès de la batteuse Fanfan dans un hôtel de quarantaine en 2021 et près de deux ans de silence, le groupe est revenu en 2023 avec « Wa He », une œuvre dédiée à Fanfan. En 2024, ils ont remporté trois nouveaux prix aux Golden Melody Awards — personne ne montant sur scène le soir de la remise des prix, l'agent a réceptionné les trophées en déclarant : « No Party for Cao Dong n'a jamais été composé uniquement des quatre personnes sur scène. »"
 date: 2026-04-18
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '音樂與表演'
 tags:
   [
     'Personnalités',
     'No Party for Cao Dong',
     'Wu Du',
-    'Fan-Fan',
+    'Fanfan',
     'Tsai Yi-fan',
     'Yang Shih-hsuan',
-    'Groupe',
+    'Groupe de musique',
     'Golden Melody Awards',
     'Meilleur groupe',
-    'The Servile',
-    'The Clod',
+    'Ugly Slave',
+    'Wa He',
     'Musique indépendante',
     'Post-rock',
-    'Génération des perdants',
+    'Génération Loser',
   ]
-readingTime: 18
+subcategory: '音樂與表演'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-22
 lastHumanReview: true
-featured: false
+researchReport: 'reports/research/2026-04/草東沒有派對.md'
+readingTime: 18
+image: '/article-images/people/caodong-the-servile-2016.webp'
+imageCredit: '© 石皮有限公司／草東沒有派對'
+imageLicense: 'Fair use editorial commentary'
+imageSource: 'https://music.apple.com/tw/album/1676735354'
+perspectives:
+  - author: 'songstoryworks（采郁）'
+    text: '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。'
+    dimension: '典故考證（專業樂評人）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'
+  - author: 'ste_ven_1487'
+    text: '貝斯黃世暄是誰 不是楊世暄嗎'
+    dimension: '事實修正（讀者抓錯）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'
+  - author: 'r3dlin'
+    text: '破瓦相合，雖聚而不齊'
+    dimension: '典故擴寫（讀者補充）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'
+  - author: 'tiongkhola'
+    text: '看 AI 寫自己的故事 🤔'
+    dimension: 'AI 書寫質疑 × Tag 當事人'
+    source: 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'
+  - author: 'guangze_zunwang_'
+    text: '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂'
+    dimension: '詩意共鳴（讀者自述情境）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'
+  - author: 'qzop78335'
+    text: '又想聽草東了'
+    dimension: '擴散回饋（聽音意願觸發）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00'
+  - author: 'yang__1211'
+    text: '看不懂最後一段要表達什麼'
+    dimension: '讀者困惑（結尾理解障礙）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'
+  - author: 'ceider_01101'
+    text: '留友聽好音樂😌'
+    dimension: '擴散推薦'
+    source: 'Threads 孢子 #33 留言 2026-04-18 16:39'
 sporeLinks:
   - id: 33
     platform: 'threads'
@@ -36,14 +74,10 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187a'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:62a474db99f7907b'
 sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-06-23T00:40:06+08:00'
-image: '/article-images/people/caodong-the-servile-2016.webp'
-imageCredit: '© 石皮有限公司／草東沒有派對'
-imageLicense: 'Fair use editorial commentary'
-imageSource: 'https://music.apple.com/tw/album/1676735354'
+translatedAt: '2026-11-29T03:26:01.264744+00:00'
 ---
 
 > **Vue d’ensemble en 30 secondes :** No Party for Cao Dong est un groupe indépendant formé en 2012 à Taipei, à Yangmingshan, « au croisement de la rue Jianxian et de la rue Caodong ». En 2016, il fait presser à ses frais 2 000 CD artisanaux, écoulés en trois jours ; en 2017, à la 28e édition des Golden Melody Awards, il remporte de manière écrasante, dès le premier tour, le prix du meilleur groupe avec 19 voix, celui du meilleur nouvel artiste avec 19 voix, et celui de la chanson de l’année avec 18 voix pour [〈大風吹〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA), battant Mayday. Le 30 octobre 2021, la batteuse Fan-Fan (Tsai Yi-fan, 26 ans) meurt dans un hôtel de quarantaine à Taipei, et le groupe entre dans près de deux ans de silence. Le 20 mai 2023, il sort son deuxième album, 《瓦合》 : le terme « 瓦合 » apparaît dans les _Mémoires historiques_ (_Shiji_), « Biographies des lettrés confucéens », tandis que le sens élargi de « tessons brisés réunis, assemblés sans être uniformes » vient d’un commentaire de Yan Shigu, sous les Tang, sur le _Livre des Han_, « Biographies de Li, Lu, Zhu, Liu et Shusun ». [^19] En 2024, avec 《瓦合》, le groupe remporte trois prix à la 35e édition des Golden Melody Awards : album de l’année, meilleur album en mandarin et meilleur groupe. Le soir de la remise des prix, le groupe est absent ; son manager reçoit les prix et déclare : « 草東沒有派對從來都不是只有站在舞台上的 4 個人。 » C’est une histoire de douze ans dont le noyau est **perdre, se taire, revenir ; puis perdre encore, se taire encore, revenir encore**.

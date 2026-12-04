@@ -100,6 +100,19 @@ https://taiwan.md/api/random.json      # 隨機文章
 
 **格式與 `/api/articles.json` 相同，但只包含 20 筆資料。**
 
+### 4. 流量歷史 `/api/dashboard-analytics-history.json`
+
+過去 365 天（至昨天）的 GA4 與 Search Console **逐日**序列，供簡報／圖表畫一年趨勢。由 `scripts/tools/fetch-analytics-history.py` 在每日 sense 刷新（`fetch-sense-data.sh`）時更新。
+
+**欄位說明：**
+
+- `generatedAt`: 產生時間（UTC ISO-8601）
+- `ga`: `startDate` / `endDate`、`totals`（`activeUsers` 為區間去重人數，不是逐日加總；`screenPageViews`）、`daily[]`（`date`、`activeUsers`、`screenPageViews`，由舊到新）
+- `searchConsole`: `startDate` / `endDate`、`totals`（`clicks`、`impressions`）、`daily[]`（`date`、`clicks`、`impressions`、`ctr` 為百分比、`position`）
+- `sourceFreshness`: 兩個來源各自的 `fetchedAt`、`dataThrough`、`status`（`fresh` / `error`）、`error`。單一來源抓取失敗時保留舊資料並標 `error`
+
+資料只從網站有流量那天起算，早於此的日期不會出現（沒有補零）。
+
 ## 🔧 使用範例
 
 ### JavaScript 客戶端

@@ -8,6 +8,11 @@ import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
 import Layout from '../../layouts/Layout.astro';
 import LifeTree from '../../components/LifeTree.astro';
+import { depsProp, recordPropDeps } from '../../utils/build-deps';
+import {
+  CATEGORY_FOLDERS,
+  FOLDER_TO_CATEGORY,
+} from '../../config/categories.mjs';
 
 const safeMatter = (fileContent: string) => {
   try {
@@ -17,69 +22,11 @@ const safeMatter = (fileContent: string) => {
   }
 };
 
-const KNOWLEDGE_FOLDERS = [
-  'About',
-  'History',
-  'Geography',
-  'Culture',
-  'Food',
-  'Art',
-  'Music',
-  'Technology',
-  'Nature',
-  'People',
-  'Society',
-  'Economy',
-  'Lifestyle',
-];
-
-const FOLDER_TO_CATEGORY: Record<string, string> = {
-  About: 'about',
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-};
-
 export async function getStaticPaths() {
-  const _KNOWLEDGE_FOLDERS = [
-    'About',
-    'History',
-    'Geography',
-    'Culture',
-    'Food',
-    'Art',
-    'Music',
-    'Technology',
-    'Nature',
-    'People',
-    'Society',
-    'Economy',
-    'Lifestyle',
-  ];
-  const _FOLDER_TO_CATEGORY: Record<string, string> = {
-    About: 'about',
-    History: 'history',
-    Geography: 'geography',
-    Culture: 'culture',
-    Food: 'food',
-    Art: 'art',
-    Music: 'music',
-    Technology: 'technology',
-    Nature: 'nature',
-    People: 'people',
-    Society: 'society',
-    Economy: 'economy',
-    Lifestyle: 'lifestyle',
-  };
+  // 分類資料夾與反查表：src/config/categories.mjs。舊表少了 Politics（2026-05-27 才新增），
+  // 現在一起掃；目前沒有政治類生命樹，輸出不變。
+  const _KNOWLEDGE_FOLDERS = Object.values(CATEGORY_FOLDERS);
+  const _FOLDER_TO_CATEGORY: Record<string, string> = FOLDER_TO_CATEGORY;
   const _safeMatter = (fileContent: string) => {
     try {
       return matter(fileContent);
@@ -103,6 +50,7 @@ export async function getStaticPaths() {
         paths.push({
           params: { slug },
           props: {
+            ...depsProp(filePath), // 頁面輸入帳：自己的來源 .md（getStaticPaths 讀的）
             frontmatter,
             articleCategory:
               _FOLDER_TO_CATEGORY[folder] || folder.toLowerCase(),
@@ -119,6 +67,7 @@ export async function getStaticPaths() {
 }
 
 const { frontmatter, articleCategory, articleTitle, articleSlug } = Astro.props;
+recordPropDeps(Astro.props);
 const tree = frontmatter.lifeTree;
 
 const pageTitle = `${tree.protagonist} 的人生分支樹 | Taiwan.md`;

@@ -1,15 +1,15 @@
 ---
-title: 'Ricky Hsiao: Duas vezes cego, mas com o humor "de quem não vê ninguém", trilhou a curva de superação de um rei do Golden Melody'
-description: 'Nascido em 1976, o cantor e compositor taiwanês Ricky Hsiao perdeu a visão duas vezes devido a catarata congênita. Ele não é apenas vencedor por quatro vezes do prêmio de Melhor Cantor Masculino em Taiwanês no Golden Melody, mas também foi medalhista de bronze em judô nos Jogos Para-Asiáticos. Com a "Banda Vida Plena", abriu caminho para a profissionalização de músicos com deficiência visual, e com seu "humor negro autodepreciativo" virou de cabeça para baixo os estereótipos da sociedade sobre pessoas com deficiência, tornando-se uma figura lendária no cenário musical sinófono.'
+title: "Hsiao Huang-chi: Duas vezes cego, mas usou o humor de 'olhar por cima do nariz' para traçar uma trajetória de superação rumo ao título de Rei do Golden Melody Awards"
+description: "Cantor e compositor taiwanês que ficou cego duas vezes devido a cataratas congênitas. Vencedor de quatro prêmios de Melhor Cantor Masculino de Hokkien no Golden Melody Awards e de três prêmios de Melhor Álbum de Hokkien, ele também conquistou a medalha de bronze no judô nos Jogos Parapan-Americanos de Pequim em 1994 e competiu nos Jogos Paralímpicos de Atlanta em 1996. Em 1995, fundou a primeira banda de pop composta inteiramente por deficientes visuais de Taiwan, a 'All-Around Band', abrindo caminho para a profissionalização de músicos com deficiência visual. Recentemente, utiliza o humor ácido (dark humor) para subverter a imagem de vitimismo que a sociedade projeta sobre pessoas com deficiência. Entre suas obras estão 'As Palavras da Vovó' e a canção 'Não é tão simples', escrita para Huang Hsiao-hu."
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Ricky Hsiao',
-    'Banda Vida Plena',
-    'Prémios Golden Melody',
-    'Judoca da Seleção Nacional',
-    'Humor Negro Autodepreciativo',
+    'Hsiao Huang-chi',
+    'All-Around Band',
+    'Golden Melody Awards',
+    'Atleta de Judô',
+    'Humor Ácido',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T21:23:56.757061+00:00'
+translatedAt: '2026-11-29T05:05:11.492057+00:00'
 ---
 
 > Em 1976, Ricky Hsiao nasceu em Banqiao; a catarata congênita fez com que perdesse a visão duas vezes. No entanto, essa experiência de "não ver" tornou-se o adubo de sua música e de sua vida. Ele não é apenas o primeiro artista de Taiwan a conquistar quatro vezes o prêmio de Melhor Cantor Masculino em Taiwanês no Golden Melody, como também representou Taiwan nos Jogos Paralímpicos, conquistando uma medalha de bronze no judô. Em 1995, fundou a "Banda Vida Plena", abrindo caminho para a profissionalização de músicos com deficiência visual. Nos últimos anos, com seu singular "humor negro autodepreciativo", virou de cabeça para baixo a imaginação pietista da sociedade sobre pessoas com deficiência, provando com sua voz e sua atitude desprendida perante a vida que, mesmo na escuridão, é possível viver a existência mais plena.

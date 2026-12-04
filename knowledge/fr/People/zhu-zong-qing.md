@@ -1,16 +1,16 @@
 ---
-title: 'Chu Tsung-ching'
-description: "Percussionniste revenu de l'Académie de musique de Vienne, il a mis quarante ans à faire entrer cet art de niche dans le paysage musical dominant de Taïwan ; fondateur du premier ensemble de percussion professionnel et d'un système éducatif complet, il a enraciné le rythme dans la société, de l'éveil musical des enfants aux grandes salles de concert."
+title: 'Chu Sheng-ching'
+description: "Percussionniste revenu de l'Académie de musique de Vienne, il a fondé en 1986 le premier ensemble de percussion professionnel de Taïwan. En 1991, il a mis en place un système d'enseignement complet, établissant plus de 60 centres de formation à travers l'île et formé plus de 200 000 élèves. Son ensemble s'est produit dans 35 pays à travers le monde avec plus de 3 000 concerts. Durant quarante ans, il a fait passer la percussion, autrefois marginale, du bord des salles de concert au courant principal. Ancien directeur artistique du National Theater & Concert Hall et ancien président de l'Université des Arts de Taipei, il a reçu le Prix national des arts en 2000 et est considéré comme le « père de la percussion à Taïwan »."
 date: 2026-03-21
 category: 'People'
 tags:
   [
     'Personnalité',
-    'Chu Tsung-ching',
+    'Chu Sheng-ching',
     'Musicien',
     'Percussion',
     'Éducation',
-    'Arts de la scène',
+    'Arts du spectacle',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/朱宗慶.md'
-sourceCommitSha: 'afc244ca1'
+sourceCommitSha: '3a631dabd5'
 sourceContentHash: 'sha256:0eba5bba0f89e085'
 sourceBodyHash: 'sha256:7f55711687ee2aed'
-translatedAt: '2026-10-15T12:42:49+08:00'
+translatedAt: '2026-12-02T15:00:32.911893+00:00'
 ---
 
 # Chu Tsung-ching

@@ -1,22 +1,27 @@
 ---
-title: 'Lin Qier: de Taipéi a la órbita terrestre baja, el médico taiwanés que tocó la gaita en el espacio'
-description: 'Kjell N. Lindgren, nacido en Taipéi en 1973, es el primer astronauta de la NASA nacido en Taiwán. Tras graduarse en la Academia de la Fuerza Aérea y entrar en entrenamiento de pilotaje, un diagnóstico erróneo de asma le apartó de su carrera como piloto; once años después, una nueva prueba revocó el diagnóstico y fue seleccionado entre 3.565 candidatos como uno de los nueve astronautas de la vigésima promoción de la NASA, acumulando 312 días en órbita. En abril de 2026 regresó a Taiwán con la misión «Freedom 250» y dijo en el Palacio Presidencial: «Mi carrera como astronauta de la NASA comenzó en Taiwán.»'
+title: 'Lillian Lin: De nacer en Taipéi a la órbita terrestre baja, la médica de ascendencia taiwanesa que tocó la flauta en el espacio'
+description: 'La primera astronauta de la NASA nacida en Taiwán, Lillian Lin, nació en Taipéi en 1973; su padre era un oficial de la Fuerza Aérea estadounidense destinado en la Base Aérea de Chung Chuan en Taichung. Tras graduarse en la academia de la Fuerza Aérea e iniciar su entrenamiento de vuelo, un diagnóstico erróneo de asma le obligó a abandonar su carrera como piloto. Once años después, una nueva evaluación desmintió el diagnóstico y, en 2009, fue seleccionada entre 3,565 aspirantes como una de las 9 integrantes de la 20.ª promoción de astronautas. Con un total de 312 días en órbita, incluso tocó la flauta dentro de la cabina para conmemorar a un instructor. Al regresar a Taiwán en abril de 2026, declaró en la Casa Presidencial: "Mi carrera como astronauta de la NASA comenzó en Taiwán".'
 date: 2026-04-24
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '科學與學術'
 tags:
   [
     'exploración espacial',
     'NASA',
-    'personajes taiwaneses',
+    'personal de ascendencia taiwanesa',
     'medicina',
-    'historia migratoria',
+    'historia de la inmigración',
   ]
-readingTime: 14
+subcategory: '科學與學術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-04/lin-qi-er.md'
+image: '/article-images/people/lindgren-emu-2014.webp'
+imageCredit: 'NASA/Bill Stafford'
+imageLicense: 'Public domain (NASA)'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
+readingTime: 14
 sporeLinks:
   - id: 49
     platform: 'threads'
@@ -26,15 +31,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2049079839244828881'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: '21298a7a'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-06-16T17:14:33Z'
-image: '/article-images/people/lindgren-emu-2014.webp'
-imageCredit: 'NASA/Bill Stafford'
-imageLicense: 'Public domain (NASA)'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
+translatedAt: '2026-12-02T12:21:48.654187+00:00'
 ---
 
 > **Panorama en 30 segundos:** Kjell N. Lindgren nació en Taipéi en 1973. Su padre era un oficial de la Fuerza Aérea estadounidense estacionado en Ching Chuan Kang, Taichung, y su madre, Zhang Chuyun, de origen en Wuhan, llegó a Taiwán de niña con el gobierno. Partió de Taiwán a los dos años y medio y pasó su infancia en Inglaterra y Virginia. Tras graduarse en la Academia de la Fuerza Aérea, un diagnóstico erróneo de asma durante el entrenamiento de pilotaje le obligó a abandonar la carrera de piloto. Se reorientó hacia la medicina y, once años después, aprobó el examen médico de la NASA. En 2009 fue seleccionado entre 3.565 candidatos para la vigésima promoción de astronautas. En la estación espacial cultivó lechuga romana roja, tocó una gaita de plástico en el interior del módulo para honrar a un amigo, y fue comandante de la misión SpaceX Crew-4 «Freedom», acumulando un total de 312 días 5 horas y 11 minutos en órbita. En abril de 2026 regresó a Taiwán con la misión «Freedom 250» y dijo en el Palacio Presidencial: «Mi carrera como astronauta de la NASA comenzó en Taiwán.»

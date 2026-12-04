@@ -1,32 +1,36 @@
 ---
-title: 'Robert Swinhoe: Quando o Diplomata Tornou-se Naturalista'
-description: 'Em 1856, um jovem tradutor britânico de 19 anos registrou o primeiro pássaro que viu na costa sudoeste de Formosa. Quatro anos depois, ele publicou 52 artigos que fizeram o mundo conhecer a vida na ilha. Morreu em Londres aos 41 anos, mas as espécies que nomeou — desde a águia-bicicleta na capa do dinheiro até a tartaruga mais ameaçada do planeta — ainda sobrevivem nas florestas de Taiwan.'
+title: 'Swinhoe: Quando o diplomata se tornou naturalista'
+description: 'Diplomata e naturalista britânico, chegou a Formosa pela primeira vez aos 19 anos como intérprete. Em 1860, assumiu o cargo de primeiro vice-consul britânico em Formosa e, em 1865, foi promovido a cônsul. Durante seus quatro anos em Taiwan, publicou 52 artigos acadêmicos, registrando 227 espécies de aves, quase 40 espécies de mamíferos e 246 espécies de plantas, apresentando a biodiversidade da ilha ao mundo pela primeira vez. Foi aclamado por ornitólogos de sua época como "um dos exploradores naturalistas mais bem-sucedidos da história". Quatro mamíferos e quinze aves foram nomeados em sua homenagem, incluindo o cincla-de-ventre-azul e o tartaruga-de-casco-manchado; faleceu em Londres em 1877, aos apenas 41 anos.'
 date: 2026-04-12
 category: 'People'
 tags:
-  - 'História Natural'
-  - 'Diplomata Britânico'
-  - 'Naturalista'
-  - 'Aves'
-  - 'Espécies Endêmicas de Taiwan'
-  - 'Abertura das Portas e Comércio'
-  - 'Século XIX'
+  [
+    'Naturalismo',
+    'Cônsul britânico',
+    'História natural',
+    'Aves',
+    'Espécies endêmicas de Taiwan',
+    'Abertura de portos para o comércio',
+    'Século XIX',
+  ]
 subcategory: '歷史人物'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
-translatedFrom: 'People/史溫侯.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:50b13c3a31e0a1c0'
-sourceBodyHash: 'sha256:e6b263814c7b1995'
-translatedAt: '2026-07-25T09:23:09+08:00'
 image: ''
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/史溫侯.md'
+sourceCommitSha: 'fce3f18534'
+sourceContentHash: 'sha256:38dbb4ed46592a20'
+sourceBodyHash: 'sha256:6175f72a885c5908'
+translatedAt: '2026-11-28T01:11:18.154792+00:00'
 ---
 
-# Robert Swinhoe: Quando o Diplomata Tornou-se Naturalista
+# Robert Swinhoe: Quando um diplomata se torna naturalista
 
-> **30 segundos de visão geral:** Robert Swinhoe (Robert Swinhoe, 1836-1877), primeiro embaixador britânico em Formosa. Em Taiwan, ele passou cerca de quatro anos, publicou 52 artigos acadêmicos sobre a ilha, registrou 227 espécies de aves, 40 de mamíferos e 246 de plantas. Enquanto o ornitólogo P. L. Sclater o chamou de "um dos maiores exploradores científicos da história", Swinhoe faleceu em Londres aos 41 anos. Mas as espécies que ele descreveu — desde a águia-bicicleta na capa do dinheiro de Taiwan até a tartaruga mais ameaçada do planeta — ainda sobrevivem nas montanhas da ilha (e seus nomes científicos permanecem registrados).
+> **Resumo em 30 segundos:** Robert Swinhoe (1836-1877), primeiro cônsul britânico em Formosa. Esteve em Taiwan por cerca de quatro anos no total, publicou 52 artigos académicos sobre esta ilha, registrou 227 espécies de aves, 40 de mamíferos e 246 de plantas. O ornitólogo contemporâneo P. L. Sclater chamou-o de «um dos mais bem-sucedidos exploradores naturalistas da história». Faleceu aos 41 anos vítima de doença, mas as espécies que nomeou — desde a mais representativa endêmica de Taiwan, o faisão-de-swinhoe, até a tartaruga mais ameaçada do planeta, a tartaruga-gigante-de-casca-mole-de-swinhoe — continuam vivas nesta ilha (e nos nomes científicos) até hoje.
 
 ---
 

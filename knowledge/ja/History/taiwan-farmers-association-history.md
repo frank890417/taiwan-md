@@ -1,14 +1,18 @@
 ---
-title: '農会は肥料を売るだけの存在ではない：台湾の農村公共組織がいかに植民地制度から信用部の改革へと歩んだか'
-description: '1900年の三角湧（サンジャオヨン）農会から1943年の農業会、戦後の農会と協同組合の分離・統合、そして農会信用部と2003年の農業金融法に至るまで、農会がいかにして農業技術、地方金融、農村権力の公共窓口となったかを辿ります。また、農会のアーカイブ、会員資格、地方エリート、信用部改革が、いかに台湾農村の制度的記憶を形作ってきたかを解説します。'
+title: '農協は肥料を売るだけではない：台湾の農村公共組織はいかにして植民地制度から信用部改革へと歩んだのか'
+description: '1900年の三角湧農協、1943年の農業会、戦後の農協と協同組合の統合・分離、そして農協信用部と2003年の農業金融法に至るまで、農協がいかにして農業技術、地方金融、そして農村権力の公共的な窓口としての役割を同時に担うようになったのかを追跡します。また、農協のアーカイブ、会員資格、地方エリート、そして信用部の改革が、どのように台湾の農村における制度的記憶を形作ってきたかについても解説します。'
 date: 2026-08-19
 category: 'History'
-tags: ['農会', '農村史', '農業金融', '土地改革', '地方ガバナンス']
+tags: ['農協', '農村史', '農業金融', '土地改革', '地方ガバナンス']
 subcategory: '農村與制度'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-19
 lastHumanReview: false
+image: '/article-images/history/tianzhong-farmers-association-building-2012.webp'
+imageCredit: 'Shxpeng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TienchungFarmersAssociation.JPG'
 readingTime: 10
 rationale:
   why_this_hook: '從農會不只是賣肥料或辦活動的反直覺入口，說明它如何把農業推廣、農產品運銷、信用部與地方政治放在同一個制度裡。'
@@ -17,10 +21,10 @@ rationale:
   whos_pushing_back: '同時保留農會協助農民取得技術與金融服務的實際功能，以及農會受上級政策、法律、補助與地方權力影響的制度限制。'
 curation: 'incubating'
 translatedFrom: 'History/台灣農會史.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:96c0f852ba085365'
 sourceBodyHash: 'sha256:889401675c45d56b'
-translatedAt: '2026-11-02T05:44:54+08:00'
+translatedAt: '2026-11-29T00:05:29.806279+00:00'
 ---
 
 # 農会は肥料を売るだけの存在ではない：台湾の農村公共組織がいかに植民地制度から信用部の改革へと歩んだか

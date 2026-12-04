@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T15:20:25.743607+00:00'
+translatedAt: '2026-11-28T22:47:23.407906+00:00'
 ---
 
-1921년 1월 30일, 린셴탕(林獻堂), 예융종(葉榮鐘)과 도쿄에 있는 타이완 유학생 178명은 일본 제국 의회에 제1회 타이완 의회 설치 청원을 제출했다. [^1] 이 문서는 이후 15회에 걸쳐 제출되었으며, 운동은 1934년 9월 2일 결의가 내려질 때까지 중단되었다. [^2] 이 운동은 타이완 의회를 얻어내지는 못했지만, '누가 타이완인을 대표할 수 있는가'라는 문제를 서재와 유학생 기숙사에서 제국의 제도 중심부까지 이르게 했다.
+1921년 1월 30일, 린셴탕(林獻堂), 예룽중(葉榮鐘)과 도쿄의 타이완 유학생 178명이 일본 제국 의회에 제1회 타이완 의회 설치 청원을 제출했다.[^1] 이 문서는 이후 열다섯 차례 제출되었으며, 운동은 1934년 9월 2일에 이르러서야 중단 결의가 내려졌다.[^2] 그것은 타이완 의회 하나를 얻어내지 못했으나, '누가 타이완인을 대표할 수 있는가'라는 문제를 서재와 유학생 기숙사에서 제국의 제도 중심부로 끌어들였다.
 
-> **30초 개요:** 1921년 1월 30일, 178명이 제1회 청원을 일본 제국 의회에 제출했다. 14년 동안 청원단은 15회를 제출했으며, 타이완 문화 협회 설립, 1923년 치경 사건(治警事件), 1927년 정치 노선 분열, 그리고 《타이완 민보》의 검열과 대만 이전을 겪었다. [^1] [^2] 1934년, 청원 운동은 타이완 의회를 얻지 못했으나, 식민 통치의 모순을 법리로 기록하고 이를 조직, 신문, 공적 논의에 반복적으로 처리하는 정치 기술을 남겼다.
+> **30초 개요:** 1921년 1월 30일, 178명이 제1회 청원을 일본 제국 의회에 제출했다. 14년간 청원단은 총 열다섯 차례 청원을 제출했으며, 타이완 문화협회 설립, 1923년 치경 사건, 1927년 정치 노선 분열, 그리고 《타이완 민보》의 심사와 타이완 이전 발간을 거쳤다.[^1] [^2] 1934년, 청원 운동은 타이완 의회를 얻지 못했으나, 식민 통치의 모순을 법리로 써서 조직, 신문, 공공 토론에 반복적으로 맡겨 처리하는 정치 기술을 남겼다.
 
-![1924년 타이완 의회 청원단이 도쿄에 도착하다](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![1924년 타이완 의회 청원단 도쿄 도착](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_사진: 1924년 타이완 의회 청원단이 도쿄에 도착하여 환영하러 나온 타이완 유학생들과 기념 촬영을 하고 있다. 위키미디어 코먼즈, 퍼블릭 도메인. [^10]_
+_사진: 1924년 타이완 의회 청원단이 도쿄에 도착해 마중 나온 타이완 유학생들과 기념촬영을 하고 있다. 위키미디어 공용, 퍼블릭 도메인._ [^10]
 
 ## 육삼법 철폐를 보류하지 말라: 린셴루가 문제를 의회로 재구성하다
 

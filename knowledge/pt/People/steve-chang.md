@@ -1,6 +1,6 @@
 ---
-title: 'Steve Chang: formado em Matemática pela Universidade Fu Jen, vendeu software antivírus para o mundo todo'
-description: 'Nascido em 1954, Steve Chang formou-se em Matemática pela Universidade Fu Jen e obteve mestrado em Computação na Universidade Lehigh, nos EUA. Aos 34 anos, em 1988, fundou a Trend Micro com Jenny Chang em Los Angeles. Em 18 de agosto de 1998, a empresa listou-se na Bolsa de Valores de Tóquio (código 4704) e, no mesmo ano, na NASDAQ, tornando-se a primeira empresa de software de Taiwan a listar no Japão. Em 2007 fundou a Ruoshui International e, em 2019, a Fundação Mingyi, migrando da cibersegurança para o empreendedorismo social.'
+title: 'Chang Ming-cheng: Formado em Matemática pela Universidade Fu Jen, vendeu software antivírus para o mundo todo'
+description: 'Empreendedor taiwanês graduado em Matemática pela Universidade Fu Jen e mestre em Computação pela Lehigh University nos EUA. Em 1988, aos 34 anos, fundou a Trend Micro com Chen Yi-hua em Los Angeles. Em 1991, lançou o software antivírus PC-cillin, abrindo o mercado de consumo. Em 18 de agosto de 1998, a empresa estreou na Bolsa de Valores de Tóquio e no mesmo ano foi listada na Nasdaq, tornando-se a primeira empresa de software de Taiwan a ser listada no Japão. Em 2008, lançou o Smart Protection Network, completando a transição da detecção local para a proteção em nuvem. Fundou a Ruoshui International em 2007 e a Fundação Ming-Yi em 2019; após vender software antivírus para o mundo inteiro, passou a utilizar métodos comerciais para resolver problemas sociais.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-07-26T10:36:36+08:00'
+translatedAt: '2026-12-02T17:28:54.136399+00:00'
 ---
 
 # Steve Chang: formado em Matemática pela Universidade Fu Jen, vendeu software antivírus para o mundo todo

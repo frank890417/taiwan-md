@@ -13,16 +13,38 @@
  *
  * 語言清單從 src/config/languages.mjs SSOT 讀（REFLEXES #20 architecture-as-data，
  * 新語言出生時本檔零改動）。
+ *
+ * 快取（2026-12-03，哲宇：「如果文章完全沒變，那就不用重算？」）：兩層，都用內容當鍵
+ * （scripts/core/lib/content-manifest.mjs），CI 用 actions/cache 存 .cache/build-content。
+ *   1. 每篇文章：路徑＋內容的指紋 → 解析好的欄位（標題、描述、標籤與切詞結果）。
+ *      沒變的文章跳過 gray-matter 與切詞；檔案仍要讀，才算得出指紋。
+ *   2. 每個輸出檔：送進索引的整份文件陣列（含編號、網址、c／m 日期）的指紋 →
+ *      上次產出的檔案。輸入一樣就直接沿用，跳過建索引與序列化。
+ * 命中與完全重算逐位元組相同（TWMD_CONTENT_CACHE=0 可強制重算，用來比對）。
+ *
+ * 文件編號 `id`：每個語言的 shard 各自從 0 編（2026-12-03 起；之前跨語言連號，
+ * 前面的語言多一篇，後面每個語言的編號都位移，快取全失效）。client 端
+ * （Layout.astro、/search、cli）都不讀這個編號，只拿它當 MiniSearch 的必要欄位。
+ * 舊版 zh+en 合併檔維持原本的編號（en 接在 zh 後面），跟改之前逐位元組相同。
  */
 
+import { categoryFoldersInOrder } from '../../src/config/categories.mjs';
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import MiniSearch from 'minisearch';
 import {
   ENABLED_LANGUAGE_CODES,
   DEFAULT_LANGUAGE,
 } from '../../src/config/languages.mjs';
+import {
+  ContentStore,
+  OutputStore,
+  readWithFingerprints,
+  saltFrom,
+  sha256,
+} from './lib/content-manifest.mjs';
 
 // ── Publish/update date lookup (src/data/content-dates.json, built by
 // build-content-dates.mjs in the SAME prebuild sequence just before this
@@ -56,26 +78,26 @@ function dateKeyForUrl(u) {
   return `${u.normalize('NFC')}/`;
 }
 
-const CATEGORY_MAP = {
-  history: 'History',
-  geography: 'Geography',
-  culture: 'Culture',
-  food: 'Food',
-  art: 'Art',
-  music: 'Music',
-  technology: 'Technology',
-  nature: 'Nature',
-  people: 'People',
-  politics: 'Politics',
-  society: 'Society',
-  economy: 'Economy',
-  lifestyle: 'Lifestyle',
-  // 2026-08-18 哲宇 directive「搜尋索引納入 about」：About 類（緣起故事／
-  // Taiwan.md 寫 Taiwan.md／文章如何誕生／創作者長文…）之前整個資料夾不進
-  // 索引，站內搜「珊瑚礁」「晶種」找不到自己是怎麼來的。URL 走 /about/<slug>，
-  // client 只拿 u 當 href，不依 category 分流，加這一列零副作用。
-  about: 'About',
-};
+// 資料夾名從 src/config/categories.mjs 來。順序維持舊表：走訪順序決定搜尋索引的文件編號，
+// 換順序等於全部重編；少列或多列一類會直接丟錯。
+// 2026-08-18 哲宇 directive「搜尋索引納入 about」：About 類（緣起故事／Taiwan.md 寫
+// Taiwan.md／文章如何誕生…）排在最後，URL 走 /about/<slug>，client 只拿 u 當 href。
+const CATEGORY_MAP = categoryFoldersInOrder([
+  'history',
+  'geography',
+  'culture',
+  'food',
+  'art',
+  'music',
+  'technology',
+  'nature',
+  'people',
+  'politics',
+  'society',
+  'economy',
+  'lifestyle',
+  'about',
+]);
 
 // ── CJK bigram tokenizer ──
 
@@ -127,12 +149,43 @@ function bigramTokenize(text) {
   return tokens.join(' ');
 }
 
-// ── Scan one language's articles ──
+// ── Parse one article's frontmatter into the fields the index needs ──
+// 命中快取與重算要給出同一個形狀：算完先過一次 JSON 來回（YAML 的日期、數字在
+// 快取裡也只能是 JSON），切詞在來回之前做，用的是原始值，跟改之前一樣。
+// 解析失敗回 { skip: true }，同樣存進快取，命中時照樣印出原本那行警告。
 
-async function scanLang(lang, startId) {
-  const docs = [];
-  let id = startId;
+function parseArticle(content, name) {
+  try {
+    const { data } = matter(content);
+    const title = data.title || name;
+    const description = data.description || '';
+    const tags = Array.isArray(data.tags)
+      ? data.tags
+      : data.tags
+        ? [data.tags]
+        : [];
+    return JSON.parse(
+      JSON.stringify({
+        t: title,
+        d: description,
+        tags,
+        tb: bigramTokenize(title),
+        db: bigramTokenize(description),
+        gb: bigramTokenize(tags.join(' ')),
+      }),
+    );
+  } catch {
+    return { skip: true };
+  }
+}
+
+// ── Scan one language's articles ──
+// 走訪順序（分類表順序 × readdir 順序）決定文件編號，維持原樣、不排序：
+// 順序也算在輸出檔的快取鍵裡（編號在文件陣列裡），順序變了就重算。
+
+async function scanLang(lang, articleCache) {
   const isDefault = lang === DEFAULT_LANGUAGE.code;
+  const entries = [];
 
   for (const [slug, folder] of Object.entries(CATEGORY_MAP)) {
     const dirPath = isDefault
@@ -143,35 +196,45 @@ async function scanLang(lang, startId) {
         (f) => f.endsWith('.md') && !f.startsWith('_'),
       );
       for (const file of files) {
-        try {
-          const { data } = matter(await readFile(join(dirPath, file), 'utf-8'));
-          const name = basename(file, '.md');
-          const title = data.title || name;
-          const description = data.description || '';
-          const tags = Array.isArray(data.tags)
-            ? data.tags
-            : data.tags
-              ? [data.tags]
-              : [];
-          docs.push({
-            id: id++,
-            t: title,
-            d: description,
-            u: isDefault ? `/${slug}/${name}` : `/${lang}/${slug}/${name}`,
-            tags,
-            lang,
-            title_bigram: bigramTokenize(title),
-            desc_bigram: bigramTokenize(description),
-            tags_bigram: bigramTokenize(tags.join(' ')),
-          });
-        } catch {
-          console.warn(`[search] skipped ${lang}/${file}: YAML parse error`);
-        }
+        entries.push({ abs: join(dirPath, file), file, slug });
       }
     } catch (err) {
       if (err.code !== 'ENOENT')
         console.warn(`[search] error reading ${dirPath}:`, err.message);
     }
+  }
+
+  const read = await readWithFingerprints(entries.map((e) => e.abs));
+  const docs = [];
+  let id = 0;
+  for (let i = 0; i < entries.length; i++) {
+    const { file, slug } = entries[i];
+    const r = read[i];
+    const name = basename(file, '.md');
+    let v;
+    if (!r.error) {
+      v = articleCache.get(r.key);
+      if (v === undefined) {
+        v = parseArticle(r.content, name);
+        articleCache.set(r.key, v);
+        changedArticles.push(r.rel);
+      }
+    }
+    if (r.error || v.skip) {
+      console.warn(`[search] skipped ${lang}/${file}: YAML parse error`);
+      continue;
+    }
+    docs.push({
+      id: id++,
+      t: v.t,
+      d: v.d,
+      u: isDefault ? `/${slug}/${name}` : `/${lang}/${slug}/${name}`,
+      tags: v.tags,
+      lang,
+      title_bigram: v.tb,
+      desc_bigram: v.db,
+      tags_bigram: v.gb,
+    });
   }
 
   return docs;
@@ -199,12 +262,20 @@ function buildIndex(docs) {
 const apiDir = resolve(process.cwd(), 'public', 'api');
 await mkdir(apiDir, { recursive: true });
 
+// 快取的「版本」：本檔、共用模組、package-lock.json（gray-matter／minisearch 版本）、
+// node 版本。任何一個變了，兩層快取整份作廢、完整重算。
+const SALT = await saltFrom([
+  fileURLToPath(import.meta.url),
+  fileURLToPath(new URL('./lib/content-manifest.mjs', import.meta.url)),
+  resolve(process.cwd(), 'package-lock.json'),
+]);
+const articleCache = await new ContentStore('search-articles', SALT).load();
+const outputCache = await new OutputStore('search-index', SALT).load();
+const changedArticles = [];
+
 const docsByLang = new Map();
-let nextId = 0;
 for (const lang of ENABLED_LANGUAGE_CODES) {
-  const docs = await scanLang(lang, nextId);
-  nextId += docs.length;
-  docsByLang.set(lang, docs);
+  docsByLang.set(lang, await scanLang(lang, articleCache));
 }
 
 // Attach `c` (created/published) and `m` (modified) YYYY-MM-DD date fields
@@ -252,30 +323,50 @@ if (zhPct < 95) {
   process.exit(1);
 }
 
-// Per-lang shards ×6
+// ── Write one index file, reusing last run's output when its input is unchanged ──
+// 輸入＝送進 MiniSearch 的整份文件陣列（JSON），加上 SALT（buildIndex 的設定在本檔裡，
+// minisearch 版本在 package-lock.json 裡）。
+const outputMisses = [];
+let outputHits = 0;
+async function emitIndex(fileName, docs) {
+  const inputHash = sha256(JSON.stringify(docs));
+  const cached = await outputCache.get(fileName, inputHash);
+  let serialized;
+  if (cached.data) {
+    serialized = cached.data.toString('utf-8');
+    outputHits++;
+  } else {
+    serialized = buildIndex(docs);
+    await outputCache.set(
+      fileName,
+      inputHash,
+      Buffer.from(serialized, 'utf-8'),
+    );
+    outputMisses.push(`${fileName}（${cached.reason}）`);
+  }
+  await writeFile(join(apiDir, fileName), serialized, 'utf-8');
+  return serialized;
+}
+
+// Per-lang shards（每語言一份，編號各自從 0 起）
 for (const [lang, docs] of docsByLang) {
-  const serialized = buildIndex(docs);
-  await writeFile(
-    join(apiDir, `search-minisearch-${lang}.json`),
-    serialized,
-    'utf-8',
-  );
+  const serialized = await emitIndex(`search-minisearch-${lang}.json`, docs);
   console.log(
     `[search] shard ${lang}: ${docs.length} docs, ${(serialized.length / 1024).toFixed(0)} KB → search-minisearch-${lang}.json`,
   );
 }
 
 // Legacy combined zh+en（back-compat：舊 client / 快取 HTML 仍 fetch 這個 URL）
+// 編號維持改之前的樣子：zh 從 0 起，en 接在 zh 後面（兩份合在一起，編號不能重複）。
+const zhLegacy = docsByLang.get(DEFAULT_LANGUAGE.code) || [];
 const legacyDocs = [
-  ...(docsByLang.get(DEFAULT_LANGUAGE.code) || []),
-  ...(docsByLang.get('en') || []),
+  ...zhLegacy,
+  ...(docsByLang.get('en') || []).map((d) => ({
+    ...d,
+    id: d.id + zhLegacy.length,
+  })),
 ];
-const legacySerialized = buildIndex(legacyDocs);
-await writeFile(
-  join(apiDir, 'search-minisearch.json'),
-  legacySerialized,
-  'utf-8',
-);
+const legacySerialized = await emitIndex('search-minisearch.json', legacyDocs);
 console.log(
   `[search] legacy combined zh+en: ${legacyDocs.length} docs, ${(legacySerialized.length / 1024).toFixed(0)} KB → search-minisearch.json`,
 );
@@ -302,3 +393,22 @@ await writeFile(
 console.log(
   `[search] fallback plain index: ${fallbackDocs.length} docs (zh+en) → search-index.json`,
 );
+
+// ── 快取摘要與存檔 ──
+const savedArticles = await articleCache.save();
+const savedOutputs = await outputCache.save();
+const outputTotal = outputHits + outputMisses.length;
+console.log(
+  `[search] 快取：文章 ${articleCache.hits}/${articleCache.hits + articleCache.misses} 篇沿用（${articleCache.loadNote}）；` +
+    `索引檔 ${outputHits}/${outputTotal} 個沿用（${outputCache.loadNote}）` +
+    (savedArticles || savedOutputs ? '；已更新快取' : '；快取不用更新'),
+);
+if (changedArticles.length) {
+  const shown = changedArticles.slice(0, 10).join('、');
+  console.log(
+    `[search] 重新解析 ${changedArticles.length} 篇：${shown}${changedArticles.length > 10 ? '…' : ''}`,
+  );
+}
+if (outputMisses.length) {
+  console.log(`[search] 重建索引檔：${outputMisses.join('、')}`);
+}

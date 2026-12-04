@@ -1,22 +1,22 @@
 ---
-title: 'Grass Dong Has No Party: Zwölf Jahre von der Cao Dong Street am Yangming-Gebirge zu zwei Golden Melody Awards als beste Band'
-description: 'Bei der 28. Golden Melody Awards 2017 besiegte eine vier köpfige Band, die 2.000 CDs in Eigenregie gepresst hatte, überwältigend Mayday und gewann drei Preise. Sie verschwanden sieben Jahre lang, überlagert von der Todesfällen des Schlagzeugers Fan Fan 2021 in einem Quarantänehotel und zwei Jahren Stille. 2023 kehrten sie mit »Wa He« zurück, 2024 gewannen sie bei der 35. Golden Melody Awards drei Preise: Album des Jahres + beste chinesischsprachige Platte + beste Band, wobei der Manager die Auszeichnung entgegennahm: »Grass Dong Has No Party war nie nur die vier Menschen auf der Bühne.«'
+title: 'No Party for Cao Dong: Zwölf Jahre von der Caodong-Straße am Yangmingshan bis zu zwei Goldenen Qin-Awards für die beste Band'
+description: 'Die 2012 in der Caodong-Straße am Yangmingshan in Taipeh gegründete vierköpfige Indie-Band finanzierte 2016 selbst die Pressung von 2.000 handgemachten CDs ihres Albums „Chounuer“, die innerhalb von drei Tagen ausverkauft waren. 2017 besiegte sie mit dem Song „Da Feng Chui“ in der ersten Runde überwältigend Mayday und gewann drei Goldenen Qin-Awards. Nach dem Tod der Schlagzeugerin Fanfan in einem Quarantänehotel im Jahr 2021 schwieg die Band fast zwei Jahre lang, bevor sie 2023 mit „Wahe“, einem Tribut an Fanfan, zurückkehrte. Im Jahr 2024 gewann sie erneut drei Goldene Qin-Awards – am Abend der Preisverleihung betrat niemand die Bühne, und der Manager nahm den Preis stellvertretend entgegen mit der Erklärung: „No Party for Cao Dong bestand nie nur aus den vier Personen auf der Bühne.“'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'Person',
-    'Grass Dong Has No Party',
+    'Personen',
+    'No Party for Cao Dong',
     'Wu Du',
-    'Fan Fan',
-    'Cai Yi-fan',
-    'Yang Shi-xuan',
+    'Fanfan',
+    'Tsai Yi-fan',
+    'Yang Shih-hsuan',
     'Band',
-    'Golden Melody Awards',
-    'beste Band',
-    'Chou Nu Er',
-    'Wa He',
-    'unabhängige Musik',
+    'Golden Qin Awards',
+    'Beste Band',
+    'Chounuer',
+    'Wahe',
+    'Indie-Musik',
     'Post-Rock',
     'Loser-Generation',
   ]
@@ -74,10 +74,10 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187af'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:62a474db99f7907b'
 sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-09-26T10:22:57+08:00'
+translatedAt: '2026-11-29T05:32:04.368885+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Grass Dong Has No Party ist eine vierköpfige Independent-Band, gegründet 2012 an der Ecke Jianxian Street und Cao Dong Street am Yangming-Gebirge in Taipeh. 2016 pressten sie 2.000 handgefertigte CDs in Eigenregie, die in drei Tagen ausverkauft waren; 2017 gewannen sie bei der 28. Golden Melody Awards mit überwältigenden Stimmen in der ersten Runde (19, 19, 18 Stimmen) drei Preise: beste Band (besiegten Mayday), beste Newcomer und Song des Jahres ([»Big Wind Blows«](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). Am 30. Oktober 2021 starb Schlagzeuger Fan Fan (Cai Yi-fan, 26 Jahre alt) in einem Quarantänehotel in Taipeh; die Band verfiel in fast zwei Jahre Stille. Am 20. Mai 2023 veröffentlichten sie ihr zweites Album »Wa He« — »Wa He« stammt aus »Records of the Grand Historian, Biographies of Confucian Scholars«, die erweiterte Bedeutung »zerbrochene Fliesen, die zusammenpassen, obwohl sie zusammengefügt sind, aber nicht einheitlich« stammt aus der Anmerkung des Tang-Gelehrten Yan Shigu zu »Book of Han, Biography of Li, Lu, Zhu, Liu, Shu und Sun«. [^19] 2024 gewannen sie mit »Wa He« bei der 35. Golden Melody Awards drei Preise: Album des Jahres + beste chinesischsprachige Platte + beste Band; am Abend der Preisverleihung war die Band abwesend, der Manager nahm die Auszeichnung entgegen und verkündete: »Grass Dong Has No Party war nie nur die vier Menschen auf der Bühne.« Dies ist eine zwölfjährige Geschichte, deren Kern ist: **Verlust, Stille, Rückkehr, dann erneuter Verlust, erneute Stille, erneute Rückkehr**.

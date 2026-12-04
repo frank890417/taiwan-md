@@ -14,13 +14,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-12T19:49:07+08:00'
+translatedAt: '2026-11-28T21:01:12.864485+00:00'
 ---
 
 > **30초 요약:** 1979년, 리우푸촌은 신주 현 관시에 73헥타르 규모의 방목형 야생동물공원으로 시작했다. 1990년대, 네 개의 이국적 테마 마을, 롤러코스터 및 워터파크가 차례로 추가되며, 동물 관람, 중력 이탈 추구 및 가족 휴가가 동일한 일정표에 공유되었다. 그 가장 직관에 반하는 점은 다음과 같다: 생명을 여정으로 만드는 데 성공할수록, 그 공원은 놀이 시설의 기준만으로 자신을 관리할 수 없다.

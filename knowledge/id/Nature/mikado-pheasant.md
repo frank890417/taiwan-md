@@ -1,29 +1,33 @@
 ---
-title: 'Empurau Mikado (帝雉): Raja di Belakang Uang Seribu Yuan, Semakin Mudah Ditemui Semakin Harus Mundur Sejauh'
-description: 'Pada 1906, Goodfellow mengenali Empurau Mikado (帝雉) dari dua bulu ekor hitam-putih pada hiasan kepala suku Tsou. Burung ini kemudian tercetak di uang 1000 yuan, menjadi burung endemik gunung tinggi Taiwan yang paling mudah diingat. Namun status "Tidak Terancam Saat Ini" di Buku Merah Burung 2024 tidak bertentangan dengan status hukumnya sebagai satwa dilindungi langka dan berharga. Di Gunung Besar (大雪山) dan Tataka (塔塔加), yang sebenarnya perlu dilatih adalah mundur selangkah saat bertemu dengannya.'
+title: 'Microrhodtes fuliginosus: Raja di Balik Uang Kertas NT$1.000, Semakin Mudah Ditemui Semakin Harus Menjauh'
+description: 'Pada tahun 1906, Gu Feiluo mengenali Microrhodtes fuliginosus dari dua helai bulu ekor hitam-putih pada hiasan kepala suku Tsou. Burung ini kemudian muncul di uang kertas pecahan NT$1.000, menjadi spesies burung endemik pegunungan Taiwan yang paling mudah diingat. Namun, status "Belum Terancam" dalam Buku Merah Burung tahun 2024 tidak bertentangan dengan status hukumnya sebagai spesies dilindungi yang berharga dan langka. Hal yang sebenarnya perlu dipraktikkan di Pegunungan Daxueshan dan Tataka adalah melangkah mundur saat bertemu dengannya.'
 date: 2026-08-14
 category: 'Nature'
 tags:
   [
-    'Spesies endemik Taiwan',
-    'burung gunung tinggi',
-    'Empurau Mikado',
-    'Empurau ekor panjang hitam',
-    'konservasi satwa liar',
-    'etika pengamatan burung',
+    'Spesies Endemik Taiwan',
+    'Burung Pegunungan',
+    'Microrhodtes fuliginosus',
+    'Black-tailed Pheasant',
+    'Konservasi Satwa Liar',
+    'Etika Pengamatan Burung',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
 lastHumanReview: false
+image: '/article-images/nature/mikado-pheasant-male-taiwan.webp'
+imageCredit: 'pondhawk / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Syrmaticus_mikado_male_Taiwan.jpg'
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'Nature/帝雉.md'
-sourceCommitSha: '0b38889d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:585807acc89b5597'
 sourceBodyHash: 'sha256:f114fc7180bbb45a'
-translatedAt: '2026-09-12T19:57:13+08:00'
+translatedAt: '2026-11-28T21:16:22.843874+00:00'
 ---
 
 # Empurau Mikado (帝雉): Raja di Belakang Uang Seribu Yuan, Semakin Mudah Ditemui Semakin Harus Mundur Sejauh

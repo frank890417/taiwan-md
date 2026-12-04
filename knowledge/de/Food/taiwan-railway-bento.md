@@ -3,7 +3,6 @@ title: 'Taiwan Railways Bento: Ein Rippchen, das die lange Reise zum gemeinsamen
 description: 'Die Verkaufsstellen von 1914, die Schnellzüge ohne Speisewagen ab 1956, die geräucherten Rippchen ab 1961 und die wiederbelegten Bento-Boxen von 2000: Ein Gericht, das für die Bewegung geschaffen wurde, wurde durch Geschwindigkeit, Haltbarkeit, lokale Geschmäcker und die Hände der Handwerker zum Geschmack der Reise und Heimat für die Taiwanesen.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags:
   [
     'Taiwan Railways Bento',
@@ -12,17 +11,22 @@ tags:
     'Eisenbahnkultur',
     'Alltag',
   ]
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-14T14:50:08+08:00'
+translatedAt: '2026-11-28T22:03:54.726813+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Das Taiwan Railways Bento wurde nicht erst als „traditionelles Gericht“ in den Zug gelegt; es war zuerst eine Lösung für Langstreckenreisen und entwickelte sich dann durch Verkaufsstellen am Bahnsteig, im Waggon, durch Haltbarkeitstechniken und die Erinnerungen der Generationen zu einem taiwanesischen Geschmack. Bereits 1914 verkauften Händler Bento an den Bahnhöfen; 1956 führte der Schnellzug ohne Speisewagen das Prototypgericht mit Rippchen ein; 1961 stabilisierte die Behandlung „zuerst frittiert, dann geschmort“ viele vertraute Geschmäcker. [^1]
@@ -159,32 +163,32 @@ Daher kann das Bento gleichzeitig ein staatlicher Dienst, ein lokales Geschäft,
 
 Das Taiwan Railways Bento bleibt nicht, weil es immer gleich war, sondern weil jede Generation es während der Reise wieder zu ihrer eigenen Box essen konnte. Der Zug schwankt, der Reis ist noch warm, die Soße klebt an den Essstäbchen, die Stadt draußen hat eine Station gewechselt; ein Gericht, das für das Transportsystem geschaffen wurde, bewahrte für viele das Signal „Ich komme nach Hause“ auf.
 
-## Literaturverzeichnis
+## Referenzen
 
-[^1]: [Von „Eisenbahn-Bento“ zu Taiwan Railways Bento: Eine historische und kulturelle Untersuchung des taiwanesischen Eisenbahn-Bentos (1906–2006)](https://www.th.gov.tw/News_Content/35/10062/) — Rückblick auf eine Vorlesung des Nationalen Geschichtsmuseums Taiwans im Jahr 2026, die den Essensverkauf ab 1906, das Bento am Bahnsteig 1914, die Gastronomieabteilung 1951 und nachfolgende Wendepunkte zusammenfasst.
+[^1]: [Vom „Eisenbahn-Bento“ zum Taiwan Railway Bento: Eine historisch-kulturelle Untersuchung der taiwanischen Eisenbahn-Bento (1906–2006)](https://www.th.gov.tw/News_Content/35/10062/) — Rückblick auf einen Vortrag des Taiwan Archives, National History Center im Jahr 2026; dokumentiert den Speisenverkauf im Zug ab 1906, die Bahnsteig-Bento ab 1914, die Gastronomie-Serviceeinrichtungen ab 1951 sowie nachfolgende personelle Veränderungen.
 
-[^2]: [Historische und kulturelle Untersuchung des taiwanesischen Eisenbahn-Bentos (1906–2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Seite der akademischen Bibliographie in der nationalen Bibliothek Taiwans, die den Titel, Autor und Journalinformation liefert und als wissenschaftliche Quelle dient.
+[^2]: [Eine historisch-kulturelle Untersuchung der taiwanischen Eisenbahn-Bento (1906–2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Akademische Bibliografieseite der Nationalbibliothek (Taiwan Bibliography Integration Query), die Forschungstitel, Autoren und Zeitschrifteninformationen als akademischen Quellenindex bereitstellt.
 
-[^3]: [Kooperatives Projekt „Wafu × Taiwan-Geschmack: Die Esskultur der taiwanesischen Eisenbahn“ des Nationalen Eisenbahnmuseums](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Offizieller Ausstellungstext des Nationalen Eisenbahnmuseums im Jahr 2025, der die Präsentation von 188 Objekten und die Darstellung von Speisewagen, Verkäufen, Teeservice und Eisenbahnhotels dokumentiert.
+[^3]: [Kooperationsprojekt zwischen dem Japan Railway Museum und Taiwan: Austausch-Sonderausstellung „Wafū × Taiwei – Die Esskultur der taiwanischen Eisenbahn“](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Offizieller Ausstellungsartikel des Vorbereitungsbüros des National Railway Museum aus dem Jahr 2025; dokumentiert den Kontext von 188 Exponaten sowie die Präsentation von Speisewagen, Straßenverkäufern, Tee-Service und Eisenbahnherbergen.
 
-[^4]: [Wann wurde das Taiwan Railways Bento zum ersten Mal verkauft?](https://storystudio.tw/article/gushi/railway-bento) — Artikel von StoryStudio aus dem Jahr 2018, der den Kontext des japanischen Ekiben, des Bento-Verkaufs nach 1949, der Kleinen Betriebsabteilung von 1960, lokaler Bahnhofsessen und des Verkaufs im Jahr 2016 zusammenfasst.
+[^4]: [Wann begann der Verkauf von Taiwan Railway Bento?](https://storystudio.tw/article/gushi/railway-bento) — Artikel von StoryStudio aus dem Jahr 2018; fasst die Entwicklung vom japanischen Ekiben über den Verkauf von Taiwan Railway Bento nach 1949, die kleinen Betriebsabteilungen in den 1960er Jahren bis hin zu lokalen Bahnhof-Bento und dem Absatzkontext im Jahr 2016 zusammen.
 
-[^5]: [Aluminium-Bento-Box der Taiwan Railways](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Sammlungsseite des Nationalen Museums für Geschichte Taiwans, die die Maße der Bento-Box, das Firmenemblem, die Kennzeichnung „Nicht privat verwenden“ und den Wechsel zwischen Holz-, Aluminium-, Styropor- und Papierboxen dokumentiert.
+[^5]: [Runde Aluminium-Bento-Box der Taiwan Railway](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Sammlungsseite des National Taiwan Museum of History; dokumentiert Boxgrößen, das Behördenemblem, die Markierung „Nicht für den Privatgebrauch bestimmt“ sowie Materialänderungen von Holzspänen über Aluminium und Styropor bis hin zu Pappschachteln.
 
-[^6]: [Aufbruch! Eine neue Reise der taiwanesischen Esskultur mit einem Bento](https://www.tdri.org.tw/zh-TW/news/727) — Vorplanung des Taiwan Design Institute aus dem Jahr 2026, die das Konzept des Fengshan Erlebnisgeschäfts und des Erlebnismuseums von 2030 sowie Zutaten, Prozesse und Dienstleistungsteilung beschreibt.
+[^6]: [Aufbruch! Mit einem Bento eine neue Reise durch die Esskultur der taiwanischen Eisenbahn beginnen](https://www.tdri.org.tw/zh-TW/news/727) — Frühplanungsartikel des Taiwan Design Research Institute aus dem Jahr 2026; erläutert das Erlebnisgeschäft in Fengshan, Konzepte für ein Erlebniszentrum im Jahr 2030 sowie die Aufteilung von Zutaten, Herstellungsprozessen und gastronomischem Personal.
 
-[^7]: [Projekt „Taiwan Railways Bento“ (Jahrgang 109)](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Projektseite der Abteilung des Nationalen Eisenbahnmuseums aus dem Jahr 2020, die die Entwicklung von Bento-Gerichten durch Bildmaterial und Modelle zur Erhaltung der Gastronomie verschiedener Restaurants und Zugbetriebsabteilungen dokumentiert.
+[^7]: [[Jahr 109] Fotoprojekt für Taiwan Railway Bento](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Projektseite des Vorbereitungsbüros des National Railway Museum aus dem Jahr 2020; beschreibt die Erhaltung verschiedener Restaurantgerichte und Serviceabteilungen mittels Bildmaterial und Modellen.
 
-[^8]: [Ein weiterer Fortschritt in der taiwanesisch-japanischen Eisenbahnkultur: Das erste Taiwan Railways Kulturmuseum](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Vorstellungsartikel des Nationalen Eisenbahnmuseums aus dem Jahr 2024, der die Präsentation von Li Yuxia und Huang Mingzhu sowie das Bento als Geschmackserinnerung dokumentiert.
+[^8]: [Ein weiterer Fortschritt in der deutsch-japanischen Eisenbahnkultur-Diplomatie: Japanisches Eisenbahnmuseum veranstaltet erste Taiwan Railway Kultur-Ausstellung](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Vorlaufender Ausstellungsartikel des Vorbereitungsbüros des National Railway Museum aus dem Jahr 2024; dokumentiert die Erfahrungsaustausch von Li Yuxia und Huang Mingzhu sowie die Präsentation von Bento als Teil der geschmacklichen Erinnerung.
 
-[^9]: [Online-Bento-Reservierung](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Geschäftsseite der Taiwan Railways Corporation, die die Regeln für die Bento-Reservierung, Zahlung, Lieferbereiche und Frist bis 17:00 Uhr am Tag vor der Reise beschreibt.
+[^9]: [Online-Ticketbuchung für Bento-Vorbestellungen](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Geschäftsinformationsseite der Taiwan Railway Corporation; erläutert die Vorbestellung, Zahlung, Lieferbereiche, Bento-Gutscheine und die Regelung, dass Bestellungen bis 17:00 Uhr am Tag vor der Fahrt abgeschlossen sein müssen.
 
-[^10]: [Gastronomieabteilung der Taiwan Railways Corporation](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Gastronomiedienstleistungsseite der Taiwan Railways Corporation, die den offiziellen Zugang zu den aktuellen Dienstleistungen und dem Bento-Verkauf auflistet.
+[^10]: [Gastronomieabteilung der Taiwan Railway Corporation](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Gastronomieseite der Taiwan Railway Corporation; listet die offiziellen Portale für die aktuellen Gastronomie-Abteilungen und den Bento-Verkaufsservice auf.
 
-[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Feldbericht von Eater aus dem Jahr 2019, der die Orte der Herstellung, Preise, Jahresverkäufe, Unterschiede zwischen den Stationen, lokale Bento und die Zubereitungsweise des Taiwan Railways Rippchen dokumentiert.
+[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Englischsprachiger Feldforschungsbericht von Eater aus dem Jahr 2019; dokumentiert offizielle Produktionsstätten, Preise, Jahresabsatz, Unterschiede zwischen den Bahnhöfen, lokale Bento-Varianten und die Zubereitung des Taiwan Railway Schweinefleisch-Bento.
 
-[^12]: [Von „Eisenbahn-Bento“ zu Taiwan Railways Bento: Eine historische und kulturelle Untersuchung des taiwanesischen Eisenbahn-Bentos (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Zusammenfassung eines wissenschaftlichen Artikels von Tseng Lingyi, veröffentlicht in _Chinese Food Culture_, Band 19, Ausgabe 2, der die Schlüsselwenden von 1914, 1956, 1961, 2000, 2005 und Li Yuxia klar darlegt.
+[^12]: [Vom „Eisenbahn-Bento“ zum Taiwan Railway Bento: Eine historisch-kulturelle Untersuchung der taiwanischen Eisenbahn-Bento (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Zusammenfassung eines akademischen Artikels von Tseng Ling-yi, veröffentlicht in „Chinese Food Culture“, Band 19, Ausgabe 2; nennt explizit die entscheidenden Wendepunkte in den Jahren 1914, 1956, 1961, 2000, 2005 sowie Personen wie Li Yuxia.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons Bildseite, die zwölf Kisten Taiwan Railways Bento im Waggon eines EMU600 zeigt, aufgenommen von Solomon203 unter CC BY-SA 3.0 Lizenz.
+[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons Bildseite; zeigt 12 gestapelte Taiwan Railway Bento-Kartons im Inneren eines EMU600-Wagens im Jahr 2010, Autor Solomon203, lizenziert unter CC BY-SA 3.0.
 
-[^14]: [Der Geschmack der Nostalgie – Die Wiederbelebung der Bento-Kultur](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Zhang Mengrui, _Taiwan Guanghua_, 2003, dokumentiert den Verkauf von tausend limitierten Taiwan Railways Bento im Jahr 2000, deren Ausverkauf innerhalb von zwanzig Minuten und der Gesamtumsatz von etwa neunzigtausend.
+[^14]: [Ein nostalgischer Geschmack – Die Renaissance der Bento-Kultur](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, „Taiwan Guanghua“, 2003; dokumentiert die limitierte Ausgabe von 1.000 nostalgischen Eisenbahn-Bentos im Jahr 2000, die innerhalb von 20 Minuten ausverkauft waren, sowie einen Gesamtabsatz von etwa 90.000 Stück während der Aktion.

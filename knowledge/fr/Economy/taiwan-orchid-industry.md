@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-04T15:29:39.766103+00:00'
+translatedAt: '2026-11-28T21:12:40.792472+00:00'
 ---
 
 > **Résumé en 30 secondes :** En 1997, les phalaenopsis de Taïwan ont commencé à enregistrer des résultats d'exportation ; en 2011, la valeur des exportations selon les statistiques officielles était passée de 3,533 millions de dollars US à 98,474 millions de dollars US. Cependant, ce processus est bien plus complexe que le simple fait de cueillir une fleur pour l'expédier. Taïwan a réussi à relier la sélection variétale, la culture _in vitro_, la gestion des serres, la quarantaine, le transport maritime, l'induction florale à l'étranger et les droits de variété végétale pour former une chaîne d'approvisionnement complète, transformant ainsi une plante nécessitant des soins constants en un produit agricole capable d'être échangé à l'échelle internationale.

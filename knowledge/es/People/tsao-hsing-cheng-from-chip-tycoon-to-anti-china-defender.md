@@ -20,8 +20,10 @@ featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
 readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/曹興誠.md'
-sourceCommitSha: '6ffd92f94'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:c4ee8c6545170422'
 sourceBodyHash: 'sha256:9a80a8cbdaaaf3e7'
 translatedAt: '2026-08-04T02:21:13+08:00'
@@ -57,7 +59,7 @@ Sin embargo, tras el movimiento de resistencia en Hong Kong en 2019, todo cambi�
 
 > «He visto cómo el Partido Comunista trata a Hong Kong; sé que Taiwán no puede seguir ese camino».[^18]
 
-En agosto de 2022, durante la visita a Taiwán de Nancy Pelosi, la presidenta de la Cámara de Representantes de EE. UU., el PCCh lanzó ejercicios militares alrededor de la isla. Inmediatamente, Tsao Hsing-cheng anunció la donación de 3.000 millones de TWD (aproximadamente 100 millones de USD) para ayudar a la defensa de Taiwán y solicitó nuevamente su nacionalidad de la República de China (Taiwán)[^19]. Apareció ante las cámaras con un chaleco antibalas, declarando su intención de entrenar a 3 millones de «Guerreros Black Bear» y 300.000 «Tiradores de Defensa Local»[^20]. Su donación se destinó principalmente a combatir la «guerra cognitiva», la guerra psicológica y la guerra de opinión del PCCh, así como a financiar organizaciones de defensa civil como la Academia Black Bear, con el fin de despertar el espíritu de lucha del pueblo taiwanés[^2$\\text{1}$]. El expresidente Chen Shui-bian incluso elogió a Tsao Hsing-cheng como el «nuevo padre de la independencia»[^22].
+En agosto de 2022, durante la visita a Taiwán de Nancy Pelosi, la presidenta de la Cámara de Representantes de EE. UU., el PCCh lanzó ejercicios militares alrededor de la isla. Inmediatamente, Tsao Hsing-cheng anunció la donación de 3.000 millones de TWD (aproximadamente 100 millones de USD) para ayudar a la defensa de Taiwán y solicitó nuevamente su nacionalidad de la República de China (Taiwán)[^19]. Apareció ante las cámaras con un chaleco antibalas, declarando su intención de entrenar a 3 millones de «Guerreros Black Bear» y 300.000 «Tiradores de Defensa Local»[^20]. Su donación se destinó principalmente a combatir la «guerra cognitiva», la guerra psicológica y la guerra de opinión del PCCh, así como a financiar organizaciones de defensa civil como la Academia Black Bear, con el fin de despertar el espíritu de lucha del pueblo taiwanés[^21]. El expresidente Chen Shui-bian incluso elogió a Tsao Hsing-cheng como el «nuevo padre de la independencia»[^22].
 
 ### Controversias y secuelas: la verdadera cara del «erudito de los ocho nos»
 

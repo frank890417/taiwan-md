@@ -1,6 +1,6 @@
 ---
 title: 'HUR+：DD52 亞軍到 Zepp New Taipei，五年不停的九人女團'
-description: '2020 年偶像選秀冠軍賽，她們輸了 2.5 分。六年後，冠軍團消失了，亞軍還在。製作人砸了五千萬、說「越不像韓團越好」——這是一個台灣女團活下來的故事。'
+description: '選秀節目亞軍出道的台灣女團，2020 年以風暴黑桃之姿在 DD52 冠軍賽輸了 2.5 分，製作人砸五千萬成立經紀公司，走「越不一樣越好」、刻意不像韓團的路線。擴編為九人後成員來自台灣、英國、蒙古、印尼與越南，粉絲十分鐘集資 150 萬送團赴韓打歌。六年後三張專輯在手，是同期出道團體中唯一還在發片的，並登上曼谷舞台。'
 date: 2026-04-23
 category: 'People'
 tags:
@@ -22,6 +22,8 @@ featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
 readingTime: 14
+curation: incubating
+curationReason: unverified
 ---
 
 > **30 秒概覽：** HUR+（原 HUR），2020 年《菱格世代 DD52》亞軍「風暴黑桃」六人出道，製作人斐立普（Felipe.Z）成立 AOA Entertainment Lab 星鏈艾歐亞。冠軍賽輸了 2.5 分，但冠軍團 G.O.F 聲量在一年內斷崖式下滑，同期出道的 PINK FUN 遭遇退團風波。六年後，HUR+ 是三個出道團體中唯一還在發專輯的。三張專輯（《REVELATION》《Crimzon》《9OF9 ARCANA》）、集資十分鐘衝破 150 萬赴韓打歌、成員國籍橫跨蒙古英國印尼越南。斐立普說：「假如跟韓國用同樣的配方招數，台灣怎麼可能打得贏？」

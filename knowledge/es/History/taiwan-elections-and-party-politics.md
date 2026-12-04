@@ -23,8 +23,10 @@ updateLog:
     changes: '全文重寫（Pipeline v2.12），18 腳註，中壢事件開場，補 2020/2024 選舉數據'
   - date: '2026-05-27'
     changes: 'EVOLVE Round 2：append §2024 後的政治版圖（朝小野大 / 2025 大罷免 / 藍白合 2026/03/18 協議 / 民進黨派系演化 / 國民黨派系演化）+ 20 新腳註'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/台灣選舉與政黨政治.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:22c130b523d2e4bf'
 sourceBodyHash: 'sha256:2b1b811b734b6f00'
 translatedAt: '2026-11-02T12:20:25.017849+00:00'
@@ -98,7 +100,7 @@ La historia partidista de Taiwán no se reduce a un "sistema bipartidista". Es u
 
 Los conflictos internos de línea dentro del Kuomintang estallaron en la década de 1990. En 1993, la "Nueva Conexión del Kuomintang", descontenta con la dirección de "localización" de Lee Teng-hui, abandonó el partido y fundó el **Nuevo Partido**. En 2000, tras su derrota electoral, Song Chuyu estableció el **Partido Primero el Pueblo**. En 2001, Lee Teng-hui, expulsado del Kuomintang, apoyó la fundación de la **Unión por la Solidaridad de Taiwán**.[^12]
 
-El DPP tampoco estuvo exento de fisuras. En 2015, la energía del Movimiento del Girasol se canalizó en el **Nuevo Poder**, que abogaba por una línea de identidad taiwanesa más radical que la del DPP. En 2019, el alcalde de Taipéi Ko Wen-je fundó por su cuenta el **Partido del Pueblo de Taiwán**, intentando una tercera vía "más allá del azul y el verde".[^^13]
+El DPP tampoco estuvo exento de fisuras. En 2015, la energía del Movimiento del Girasol se canalizó en el **Nuevo Poder**, que abogaba por una línea de identidad taiwanesa más radical que la del DPP. En 2019, el alcalde de Taipéi Ko Wen-je fundó por su cuenta el **Partido del Pueblo de Taiwán**, intentando una tercera vía "más allá del azul y el verde".[^13]
 
 Para 2024, el mapa partidista de Taiwán se había configurado en tres grandes fuerzas: DPP (verde), Kuomintang (azul) y Partido del Pueblo de Taiwán (blanco). Pero la historia nos enseña que este mapa puede volver a fragmentarse en cualquier momento.
 

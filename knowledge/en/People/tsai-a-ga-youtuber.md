@@ -1,16 +1,16 @@
 ---
-title: 'Tsai A-Ga: From Pioneering Influencer to Social Work Mission — The Man Who Used 18 Years of Traffic to Transform Lives'
-description: "In 2022, Taiwan's first million-subscriber influencer Tsai A-Ga sold his house to establish the 'Home Sweet Home Social Welfare Association,' converting 18 years of accumulated influence into social mission. From a 2008 flag-burning video to his son Tsai Tao-gui setting a 'youngest million-subscriber' record in 2022, Tsai A-Ga has navigated traffic, controversy, and betrayal — while always holding onto the social worker soul that wants to light hope for disadvantaged children."
+title: 'A가 (A-Ga): From Influencer Pioneer to Social Work Vocation, the Man Who Used 18 Years of Traffic to Transform His Destiny'
+description: 'Taiwan''s first creator to break one million subscribers, holding a Master''s in Social Welfare. He rose to unexpected fame in 2008 due to a video involving burning a national flag, and has since navigated 18 years through controversy, street attacks, and betrayal by long-term employees. In 2022, he led his 4-year-old eldest son, Cai Tao-gui, to set the record for the youngest million-subscriber influencer. That same year, he sold the house he had lived in for six years to establish the "Hao Li Jia Social Welfare Association," investing millions of NT$ in scholarships annually to help talented children from humble backgrounds—just like himself—returning from the peak of internet fame to his true vocation as a social worker.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-Ga',
-    'Tsai Tao-gui',
+    'A-Ga',
+    'Cai Tao-gui',
     'YouTuber',
-    'social worker',
-    'social welfare',
-    'Taiwanese culture',
+    'Social Worker',
+    'Social Welfare',
+    'Taiwanese Culture',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-04T22:12:02.753098+00:00'
+translatedAt: '2026-11-29T05:00:51.062432+00:00'
 ---
 
 > **30-second overview:**

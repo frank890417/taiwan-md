@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:31:24.627596+00:00'
+translatedAt: '2026-11-29T00:07:02.641363+00:00'
 ---
 
 Le 23 mars 1996, les citoyens de Taïwan ont élu pour la première fois leur président et leur vice-président au suffrage universel direct. Ce jour-là, 10,88 millions de personnes ont voté, soit un taux de participation de 76,04 %. Lee Teng-hui et Lien Chan ont remporté 54 % des voix. [^1][^13] Le même jour, sous la pression militaire de la Chine, les troupes stationnées à Kinmen augmentaient leur niveau d'alerte ; les urnes électorales et la crise militaire coexistaient ainsi dans la réalité taïwanaise au cours d'une même matinée. [^2]
 
-Cette élection présentait quatre duos de candidats à la présidence et à la vice-présidence : Lee Teng-hui et Lien Chan pour le Kuomintang (KMT), Peng Ming-min et 谢长廷 (_Hsieh Chang-ting_) pour le Parti démocratique progressiste (DPP), ainsi que deux duos indépendants formés par Lin Yang-gang et Hao Bo-cun, et Chen Lü-an et Wang Ching-feng. [^1] En apparence, il s'agissait d'une élection présidentielle ; en profondeur, c'était un transfert institutionnel du pouvoir de « décider qui est le dirigeant du pays », déplaçant ce droit des enceintes de l'Assemblée nationale vers les mains du peuple.
+Quatre duos de candidats à la présidence se sont présentés à cette élection : Lee Teng-hui et Lien Chan pour le Kuomintang (KMT), Peng Ming-min et Hsieh Chang-ting pour le Parti démocratique progressiste (DPP), ainsi que les deux listes de candidats indépendants formées par Lin Yang-gang et Hao Bo-cun, et Chen Lü-an et Wang Ching-feng. [^1] En apparence, il s'agissait d'une élection présidentielle ; en profondeur, c'était un transfert institutionnel du pouvoir de « décider qui est le dirigeant du pays », déplaçant ce droit de l'hémicycle de l'Assemblée nationale vers les mains du peuple.
 
-![Portrait du président Lee Teng-hui, servant de guide visuel politique pour la première élection présidentielle directe de 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Portrait du président Lee Teng-hui. Source de l'image : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), auteur/source : Bureau du Président de la République de Chine ; utilisation autorisée conformément aux informations publiques des sites gouvernementaux, l'article n'effectue que des recadrages et des ajustements de taille.\_
+![Portrait du président Lee Teng-hui, servant de repère visuel politique pour la première élection présidentielle directe de 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_Portrait du président Lee Teng-hui. Source : [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), auteur/source : Présidence de la République de Chine ; utilisation autorisée conformément aux informations publiques des sites gouvernementaux, l'article n'effectue que des recadrages et des ajustements de taille.\_
 
-> **📝 Note du conservateur :** L'image la plus marquante de la démocratie taïwanaise n'est pas forcément un discours sur une scène ; c'est parfois un morceau de papier plié, marqué d'un bulletin de vote, prouvant enfin que le « peuple » n'est plus seulement un nom utilisé pour être représenté.
+> **📝 Note du conservateur :** L'image la plus marquante de la démocratie taïwanaise n'est pas forcément un discours sur une scène ; c'est parfois un morceau de papier plié, sur lequel un bulletin a été déposé, prouvant enfin que le « peuple » n'est plus seulement un concept représenté par d'autres.
 
 ## Avant un bulletin de vote, comment le président était-il élu ?
 

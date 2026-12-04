@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T13:25:11.291115+00:00'
+translatedAt: '2026-11-28T22:13:04.075443+00:00'
 ---
 
-Em 30 de janeiro de 1921, Lin Hsien-tang, Ye Rongzhong e 178 estudantes taiwaneses em Tóquio apresentaram a primeira petição para a instalação do Parlamento de Taiwan no Parlamento Imperial do Japão.[^1] Este documento foi posteriormente submetido quinze vezes, e o movimento continuou até 2 de setembro de 1934, quando foi decidida a sua interrupção.[^2] Ele não trouxe um Parlamento de Taiwan, mas fez com que a questão de "quem pode representar os taiwaneses" saísse dos gabinetes e dos dormitórios de estudantes para entrar no centro institucional do império.
+Em 30 de janeiro de 1921, Lin Hsien-tang, Yeh Jung-chung e 178 estudantes taiwaneses em Tóquio apresentaram a primeira petição para a instalação do Parlamento de Taiwan na Dieta Imperial do Japão.[^1] Este documento foi submetido quinze vezes a partir de então, e o movimento continuou até 2 de setembro de 1934, quando foi decidida a sua interrupção.[^2] Não resultou num Parlamento de Taiwan, mas fez com que a questão de «quem pode representar o povo de Taiwan» saísse dos escritórios e dormitórios de estudantes e entrasse no centro institucional do império.
 
-> **Visão geral em 30 segundos:** Em 30 de janeiro de 1921, 178 pessoas entregaram a primeira petição no Parlamento Imperial do Japão. Ao longo de catorze anos, o grupo de petição apresentou um total de quinze petições, passando pela fundação da Associação Cultural de Taiwan, o Incidente de Supressão Policial de 1923, a cisão de linha política de 1927, e a censura e transferência de publicação para Taiwan do _Taiwan Minpao_.[^1] [^2] Em 1934, o movimento de petição não obteve o Parlamento de Taiwan, mas deixou um conjunto de técnicas políticas que transformaram as contradições do domínio colonial em argumentação jurídica, para depois as confiar a organizações, jornais e debates públicos para processamento repetido.
+> **Resumo em 30 segundos:** Em 30 de janeiro de 1921, 178 pessoas entregaram a primeira petição na Dieta Imperial do Japão. Ao longo de catorze anos, o grupo de petição apresentou um total de quinze petições, passando pela fundação da Associação Cultural de Taiwan, o incidente de repressão policial de 1923, a divisão de rumos políticos de 1927, e a censura e transferência para Taiwan do _Taiwan Minpao_.[^1] [^2] Em 1934, o movimento de petição não obteve o Parlamento de Taiwan, mas deixou um conjunto de técnicas políticas que transformaram as contradições do domínio colonial em argumentos jurídicos, para serem repetidamente tratados por organizações, jornais e discussões públicas.
 
-![Grupo de petição pelo Parlamento de Taiwan de 1924 chega a Tóquio](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![Delegação de petição pelo Parlamento de Taiwan chega a Tóquio em 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Imagem: Grupo de petição pelo Parlamento de Taiwan de 1924 chega a Tóquio, posando para foto com estudantes taiwaneses que vieram recebê-los. Wikimedia Commons, Domínio público._ [^10]
+_Imagem: Delegação de petição pelo Parlamento de Taiwan chega a Tóquio em 1924, posando para foto com estudantes taiwaneses que vieram recebê-los. Wikimedia Commons, domínio público._ [^10]
 
 ## Primeiro, Não Revoguem a Lei 63: Lin Cheng-lu Reescreve o Problema como Parlamento
 

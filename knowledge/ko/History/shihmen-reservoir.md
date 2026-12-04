@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-12T20:07:12+08:00'
+translatedAt: '2026-11-28T22:11:00.084176+00:00'
 ---
 
 > **30초 요약:** 1954년 4월, 석문수쿠 설계위원회가 설립되었다. 타오위안 대지의 물 부족, 전후 정부의 재정 어려움, 미국 원조 기술이 하나의 공학 설계도 위에 동시에 들어갔다. 1964년 6월 14일, 수쿠가 준공되어 대만 최초의 다기능 수쿠가 되었다. 관개와 공공 용수를 공급하는 동시에, 엔지니어들의 논쟁, 외국인 자문단의 계약, 침수 지역 주민들의 이주, 그리고 국가가 물을 누구에게 배분할 것인지의 선택을 짊어졌다. 본 글은 수쿠를 공학, 행정, 지역 생활이 교차하는 역사적 현장으로 다룬다. [^1] [^2] [^3]

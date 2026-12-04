@@ -1,6 +1,6 @@
 ---
-title: '台湾の漁業近代化：一枚の漁網がいかにして前鎮、三大洋、そして島の食卓を繋いできたか'
-description: '日本統治時代の漁政、戦後の前鎮漁港と冷凍設備から、1979年の遠洋漁業発展方案、1982年の排他的経済水域制度、そして2005年の国際制裁に至るまで、台湾の漁業がいかにして沿岸漁業から海洋を越える産業へと変貌を遂げたかを辿ります。また、漁業学校、水産試験、養殖輸出、漁村の家庭、港湾の多様化、旗国責任についても整理し、生産量の成長の背後にある資源、労働、地方自治、そして国際的なルールについて解説します。'
+title: '台湾漁業の近代化：一枚の漁網がいかにして前鎮、三大洋、そして島の食卓を繋いできたか'
+description: '日本統治時代の漁政、戦後の前鎮漁港と冷凍設備から、1979年の遠洋漁業発展計画、1982年の排他的経済水域制度、そして2005年の国際制裁に至るまで、台湾の漁業がいかにして沿岸漁業から海洋を越える産業へと変貌を遂げたのかを辿ります。また、漁業学校、水産試験、養殖輸出、漁村の家庭、港湾の多様化、そして旗国責任についても整理し、生産量の成長の背後にある資源、労働、地方自治、および国際的なルールについて解説します。'
 date: 2026-08-21
 category: 'History'
 tags: ['漁業', '遠洋漁業', '漁港', '戦後経済', '海洋文化']
@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/cijin-fishing-port-kaohsiung.webp'
+imageCredit: 'SSR2000 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Cijin_Fishing_Port_in_Kaohsiung,_Taiwan.JPG'
 readingTime: 13
 rationale:
   why_this_hook: '以一張漁網和前鎮漁港為入口，說明台灣漁業現代化不是單純的產量上升，而是船、港、冰廠、人才、國際制度與家庭飯桌同時被改造的過程。'
@@ -17,10 +21,10 @@ rationale:
   whos_pushing_back: '沿近海小船漁民、受僱船員、漁村家庭與海洋保育倡議者，提醒產量導向政策的成本沒有平均分配。'
 curation: 'incubating'
 translatedFrom: 'History/台灣漁業現代化.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:1e5370e62033b4b2'
 sourceBodyHash: 'sha256:68c0d956335b9413'
-translatedAt: '2026-11-02T15:36:27.978646+00:00'
+translatedAt: '2026-11-28T23:54:27.565839+00:00'
 ---
 
 # 台湾漁業の現代化：一張の漁網がいかに前鎮、三大洋と一つの島の食卓をつなぐか

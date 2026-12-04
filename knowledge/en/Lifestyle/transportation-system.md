@@ -2,21 +2,7 @@
 title: "Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes"
 description: "In 1946, Taiwan switched overnight from left-hand to right-hand traffic. The Central Mountain Range runs 273 km north to south, splitting 36,000 sq km of island into two halves. Sixty years later the HSR compressed 394 km into 90 minutes, and the Snow Mountain Tunnel shrank the Yilan trip from 2 hours to 40 minutes. Then came 14 million scooters jamming every intersection. This island's transportation story is its identity story."
 date: 2026-04-26
-datasets:
-  - id: '14208'
-    name: 'Motor Vehicle Registration Statistics'
-    url: 'https://data.gov.tw/dataset/14208'
-    agency: 'Highway Bureau, MOTC'
-    update_freq: 'Monthly'
-    why: 'Monthly registration data lets you compute the growth curve behind the 14 million scooters and 678-per-1,000-people density cited in this article'
-    verified: 2026-06-10
-  - id: '25932'
-    name: 'Taoyuan City A1 and A2 Road Traffic Accidents — Annual Casualties (2002-2025)'
-    url: 'https://data.gov.tw/dataset/25932'
-    agency: 'Taoyuan City Police Bureau'
-    update_freq: 'Annually'
-    why: 'The article cites "over 3,000 deaths in 2023" as a national figure; this is the 24-year casualty series for a single special municipality on the same curve'
-    verified: 2026-06-10
+category: 'Lifestyle'
 tags:
   [
     'Transportation',
@@ -36,12 +22,26 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
+datasets:
+  - id: '14208'
+    name: '機動車輛登記數統計'
+    url: 'https://data.gov.tw/dataset/14208'
+    agency: '交通部公路局'
+    update_freq: '每1月'
+    why: '文中 1,400 萬輛機車、每千人 678 輛，逐月登記數可自己算成長曲線'
+    verified: 2026-06-10
+  - id: '25932'
+    name: '桃園市A1及A2類道路交通事故每年統計-傷亡人數統計(91至114年)'
+    url: 'https://data.gov.tw/dataset/25932'
+    agency: '桃園市政府警察局'
+    update_freq: '每1年'
+    why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
+    verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '8790dbf1'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-06-26T00:40:00+08:00'
-category: Lifestyle
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:2c219e346ff9d935'
+sourceBodyHash: 'sha256:be88d712b2f83b31'
+translatedAt: '2026-12-02T11:53:01.550354+00:00'
 ---
 
 # Taiwan's Transportation System: How an Island Compressed Itself into 90 Minutes
@@ -152,24 +152,31 @@ Imperfect, but functional. Sometimes crowded, sometimes slow, sometimes dangerou
 
 The rough 1946 decision that switched every vehicle overnight — seventy years later it grew into HSR, MRT, YouBike, Gogoro, and EasyCard. The tools all changed. But that spirit of "never mind, let's get moving and figure it out" — that has never changed from day one.
 
-## Taoyuan Airport and Kaohsiung Port: The Island's Two Doors
+## Taoyuan Airport and Kaohsiung Port: The Island's Two Gates
 
-The road network connects Taiwan internally, but the island's relationship with the world runs through two doors: Taoyuan International Airport and Kaohsiung Port.
+While land networks connect the interior of Taiwan, the island's connection to the world relies on two gates: Taoyuan International Airport and Kaohsiung Port.
 
-Taoyuan Airport is Taiwan's largest international gateway. It handled approximately 44 million passengers in 2024, ranking 35th globally.[^24] Terminal 3's Phase 1 main structure was completed in late 2025 and entered testing; the terminal is expected to open in the second half of 2026. When fully complete, airport capacity will rise from 45 million to 82 million annual passengers, returning Taiwan to the competition for Asian hub status.[^25] Songshan Airport in central Taipei handles domestic and cross-strait routes; Kaohsiung's Siaogang Airport serves the south — three airports plus several outlying island airports cover all of Taiwan's outbound flight needs.
+Taoyuan International Airport is Taiwan's largest international airport. In 2024, it handled approximately 44 million passengers, ranking 35th among airports globally[^24]. The main construction of Terminal 3, Phase 1, was completed by the end of 2025 and has entered the testing phase, with expected operation in the second half of 2026; once fully completed, airport capacity will increase from 45 million to 82 million passengers annually, placing Taiwan back into the competitive arena for Asian aviation hubs[^25]. Taipei City is also served by Songshan Airport, which handles domestic and cross-strait routes, while the south relies on Kaohsiung's Siaogang Airport—these three airports, along with several offshore island airports, cover all of Taiwan's external flight requirements.
 
-The maritime story is more dramatic. From the 1980s through the 2000s, Kaohsiung Port was once the world's third-largest container port, behind only Hong Kong and Singapore — a pillar of Asian shipping.[^26] After 2000, Chinese ports rose rapidly, and Kaohsiung was overtaken one by one by Shanghai, Ningbo, Shenzhen, Guangzhou, and Qingdao. In 2024, Kaohsiung ranked 18th globally, handling approximately 9.43 million TEU.[^27] This ranking shift reflects something beyond the port itself — it is the side effect of Taiwan's economy transforming from "factory of the world" to "semiconductor supply chain center." Keelung Port, meanwhile, pivoted to become a cruise homeport, accommodating over 100 international cruise calls in 2024, emerging as one of Asia's new cruise nodes.[^28]
+The maritime story is even more dramatic. From the 1980s to the 2000s, Kaohsiung Port was once the world's third-largest container port, trailing only Hong Kong and Singapore, serving as a pillar of Asian shipping[^26]. However, after 2000, Chinese ports rose rapidly, and Kaohsiung Port was overtaken one by one by Shanghai, Ningbo, Shenzhen, Guangzhou, and Qingdao. In 2024, Kaohsiung Port's global ranking fell to 18th, with a container throughput of approximately 9.43 million TEU[^27]. This shift in ranking reflects more than just the port itself—it is a side effect of Taiwan's economic structure shifting from being the "world's factory" toward becoming a "semiconductor supply chain hub." Meanwhile, Keelung Port has transformed into a cruise homeport, hosting over 100 international cruise ships in 2024, making it one of Asia's emerging cruise nodes[^28].
 
-> **Structural Observation**
-> Taiwan's external transportation is imbalanced: by air, Taoyuan absorbs 80% of international traffic; by sea, Kaohsiung handles 60% of containers. This "single gateway" design means the fortunes of Taoyuan Aerotropolis and Kaohsiung Port are directly tied to Taiwan's industrial shifts. When TSMC decides to build in Arizona, business-class traffic through Taoyuan also thins. Infrastructure transcends service to the economy — it is redefined alongside the economy.
+> **⚠️ Structural Observation**
+> Taiwan's external transportation is imbalanced: a single airport in Taoyuan handles 80% of international air volume, while a single port in Kaohsiung handles 60% of container traffic. This "single gate" design means the fates of both the Taoyuan Aerotropolis and the Kaohsiung Port area are directly tied to changes in Taiwan's industries. When TSMC decided to build a factory in Arizona, business passenger flow at Taoyuan Airport decreased accordingly. Infrastructure has moved beyond a mere service economy role—it is being redefined alongside the economy.
 
-**Further Reading:**
+```tw-map
+Replay August 6, 2026: Flights and ships around Taiwan follow real tracks; trains across the island follow schedules
+Flights and Ships: Around Taiwan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Rail Across Taiwan: TRA, HSR, MRT | rail | 120.9,23.8,7 | 2026-08-06 8
+Source: Mini Taiwan Pulse (Migu); Ministry of Transportation TDX schedules, AIS ship signals, FlightRadar24 tracks
+```
 
-- [Taiwan's Bus System](/en/lifestyle/taiwan-bus-system) — How "people without steering wheels" move on a motorcycle island, and the story of how this system is collapsing in rural areas first
-- [Taiwan's Convenience Store Culture](/en/lifestyle/convenience-store-culture) — Another round-the-clock infrastructure, like the transportation system
-- [Taiwan's Scooter Culture](/en/lifestyle/taiwan-scooter-culture) — The urban design, class politics, and road rights battles behind 14 million scooters
-- [Taiwan's Electric Vehicle Industry Chain](/en/technology/taiwan-electric-vehicle-industry-chain) — Beyond Gogoro: Taiwan's role in the global EV supply chain
-- [Taiwan's Island Geography and Formation](/en/geography/geography-and-geology) — The tectonic geology behind the Central Mountain Range and the east-west divide
+**Further Reading**:
+
+- [Taiwan's Bus System](/en/lifestyle/taiwan-bus-system) — How "people without steering wheels" move on a scooter island, and the story of how this system is collapsing in rural areas first.
+- [Taiwan's Convenience Store Culture](/en/lifestyle/convenience-store-culture) — Another piece of infrastructure that, like the transportation system, never stops for 24 hours.
+- [Taiwan's Scooter Culture](/en/lifestyle/taiwan-scooter-culture) — The urban design, class politics, and road rights wars behind 14 million scooters.
+- [Development of Taiwan's EV Industry Chain](/en/technology/taiwan-electric-vehicle-industry-chain) — Beyond Gogoro, Taiwan's role in the global electric vehicle supply chain.
+- [Geographical Features and Formation of Taiwan](/en/geography/geography-and-geology) — The Central Mountain Range and the tectonic origins of the east-west divide.
 
 ## Open Data
 

@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-06-25'
     url: 'https://x.com/taiwandotmd/status/2070173370118000879'
 translatedFrom: 'Technology/mini-taiwan-pulse.md'
-sourceCommitSha: 'f4ae4fb8f'
-sourceContentHash: 'sha256:0128d89b548611d1'
-sourceBodyHash: 'sha256:ce5c6e11aac7eea6'
-translatedAt: '2026-10-21T00:59:37.462650+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:f93c520009732448'
+sourceBodyHash: 'sha256:0f39c814d64280da'
+translatedAt: '2026-12-02T11:11:55.960695+00:00'
 ---
 
 # Mini Taiwan Pulse: Dùng con mắt giám tuyển để vẽ Đài Loan thành một tấm bản đồ biết thở
@@ -92,31 +92,38 @@ Nguồn: GitHub API, 2026-06-25
 Nguồn: Nhật ký dự án GitHub của Migu (trình tự dự án và số sao) và nội dung bài diễn thuyết tại sciwork 2026[^2][^3]
 ```
 
-## Cùng một phương pháp, từ tàu điện ngầm đến Hệ Mặt Trời
+## Cùng một phương pháp, từ tàu điện ngầm mở rộng ra cả hệ mặt trời
 
-Bản thân dự án chủ lực cũng không ngừng phát triển. Phiên bản mini-taiwan-pulse đầu tiên gồm ba lớp: bầu trời, biển cả và mặt đất. Đến phiên bản được giới thiệu trong bài diễn thuyết, nó đã trở thành “năm mạch cùng chuyển động”: máy bay trên trời, tàu thủy trên biển, tàu hỏa trên mặt đất, xe buýt ngoài đường và xe thu gom rác, với năm loại dữ liệu thời gian thực có tần suất khác nhau được chồng lên cùng một tấm bản đồ biết thở. Migu cho biết đây là lần đầu dự án “tiến hóa từ JSON tĩnh thành cơ sở dữ liệu không-thời gian”[^3]. Chỉ riêng lớp đường phố đã kết nối hơn 5.700 xe buýt trên TDX, cập nhật vị trí mỗi 30 giây.
+Bản thân dự án cờ đầu này cũng đang lớn dần lên. Phiên bản `mini-taiwan-pulse` sơ khai nhất chỉ gồm ba lớp: bầu trời, đại dương và đất liền. Đến phiên bản mà anh trình bày, nó đã trở thành "ngũ mạch cộng động" (năm luồng dữ liệu cùng chuyển động): máy bay trên bầu trời, tàu thuyền trên đại dương, tàu hỏa trên đất liền, xe buýt trên đường phố và cả xe rác đang thu gom; năm loại dữ liệu thời gian thực với tần suất khác nhau được chồng lên cùng một bản đồ "biết thở". Trong bài thuyết trình, anh nói rằng đây là lần đầu tiên dự án này "tiến hóa từ JSON tĩnh thành cơ sở dữ liệu không-thời gian"[^3]. Chỉ riêng lớp đường phố, anh cho biết đã kết nối với hơn 5.700 xe buýt trên nền tảng TDX, cập nhật vị trí mỗi 30 giây một lần.
 
-![DAY 0, tấm bản đồ đầu tiên: chuyển một tệp CSV thành GeoJSON rồi kéo vào Kepler.gl; không cần viết mã, tấm bản đồ Đài Loan đầu tiên đã xuất hiện](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
+![DAY 0 - Bản đồ đầu tiên: Chuyển đổi một tệp CSV thành GeoJSON rồi kéo vào Kepler.gl, không cần viết code đã hiện ra bản đồ Đài Loan đầu tiên](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
 
-_“DAY 0” trong bài diễn thuyết: chuyển một tệp CSV thành GeoJSON rồi kéo vào Kepler.gl, không cần một dòng mã vẫn có được tấm bản đồ Đài Loan đầu tiên—điểm khởi đầu của cả thiên hà. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
+_“DAY 0” trong bài thuyết trình của anh: Chuyển đổi một tệp CSV thành GeoJSON rồi kéo vào Kepler.gl, không cần dòng code nào cũng có được bản đồ Đài Loan đầu tiên, chính là điểm khởi đầu của cả một hệ tinh tú. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
 
-Tia lửa đầu tiên của thiên hà là bản trực quan hóa đường sắt Đài Bắc mang tên “Mini Taipei”. Migu chồng ba hệ thống—tàu điện ngầm, đường sắt Đài Loan và đường sắt cao tốc—lên một tấm bản đồ chuyển động; các đoàn tàu chạy theo thời gian biểu. Anh nói chính khoảnh khắc ấy mình mới “cảm nhận được sức hấp dẫn của chuyển động”, khi hơn 300 chuyến tàu đồng thời di chuyển trên màn hình[^3]. Một thời gian biểu tĩnh như vậy đã biến thành nhịp thở của cả thành phố.
+Tia lửa đầu tiên của hệ tinh tú này chính là dự án trực quan hóa đường sắt tại Đài Bắc mà anh gọi là “Mini Taipei”. Anh đã chồng ba hệ thống đường sắt gồm MRT, đường sắt truyền thống (TRA) và tàu cao tốc (THSR) lên một bản đồ động; các phương tiện chạy trên tuyến theo đúng lịch trình. Anh chia sẻ rằng khoảnh khắc đó anh mới thực sự “trải nghiệm được sức hấp dẫn của tính động”, khi trên màn hình có hơn 300 chuyến tàu đang chuyển động cùng lúc[^3]. Một bảng giờ tàu tĩnh lặng đã trở thành nhịp thở của cả một thành phố như thế.
 
-![Mini Taipei chồng ba hệ thống tàu điện ngầm, đường sắt Đài Loan và đường sắt cao tốc thành một tấm bản đồ chuyển động, với hơn 300 chuyến tàu chạy theo thời gian biểu](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
+![Mini Taipei chồng ba hệ thống đường sắt MRT, TRA và THSR lên một bản đồ động, hơn 300 chuyến tàu chạy trên tuyến theo đúng lịch trình](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
 
-_Mini Taipei: tàu điện ngầm, đường sắt Đài Loan và đường sắt cao tốc xuất hiện trong cùng một khung hình; hơn 300 chuyến tàu chạy theo thời gian biểu. Migu nói đây là lần đầu anh “cảm nhận được sức hấp dẫn của chuyển động”. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
+_Mini Taipei: Ba hệ thống đường sắt MRT, TRA và THSR cùng xuất hiện, hơn 300 chuyến tàu chạy trên tuyến theo đúng lịch trình. Anh nói đây là lần đầu tiên anh “trải nghiệm được sức hấp dẫn của tính động”. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
 
-Từ đó, như bị cuốn vào niềm say mê, anh áp dụng cùng một phương pháp “biến dữ liệu thành chuyển động” ở những quy mô ngày càng lớn. Trên biển, anh kết nối dữ liệu vị trí AIS thời gian thực của Cục Hàng hải và Cảng vụ, dùng các quả cầu ánh sáng xanh lam-lục cùng vệt chuyển sắc kéo dài 30 phút để thể hiện hướng đi của tàu thuyền quanh vùng biển Đài Loan.
+```tw-map
+Phát lại toàn bộ một ngày trên cùng một bản đồ: Chuyến bay và tàu thuyền theo quỹ đạo thực, tàu hỏa theo lịch trình
+Một ngày tại Đài Loan: Chuyến bay, tàu thuyền, tàu hỏa | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+Đường sắt Đài Bắc: MRT, TRA, THSR cùng xuất hiện | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+Nguồn: Mini Taiwan Pulse (Migu, mã nguồn MIT); Lịch trình TDX của Bộ Giao thông, tín hiệu tàu thuyền AIS, quỹ đạo FlightRadar24
+```
 
-![Tàu thuyền quanh vùng biển Đài Loan được vẽ từ dữ liệu vị trí AIS thời gian thực của Cục Hàng hải và Cảng vụ, với các quả cầu sáng xanh lam-lục cùng vệt chuyển sắc kéo dài 30 phút](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
+Kể từ đó, như thể đã tìm thấy niềm đam mê, anh áp dụng cùng một phương pháp "biến dữ liệu thành chuyển động" này vào những quy mô ngày càng lớn hơn. Trên mặt biển, anh kết nối với các điểm dữ liệu thời gian thực AIS từ Cục Hàng hải, sử dụng các quả cầu ánh sáng màu xanh lam kết hợp với hiệu ứng đuôi mờ dần trong 30 phút để vẽ ra lộ trình của các con tàu tại vùng biển quanh Đài Loan.
 
-_Mạch đại dương: dữ liệu vị trí AIS thời gian thực của Cục Hàng hải và Cảng vụ, các quả cầu sáng xanh lam-lục cùng vệt chuyển sắc kéo dài 30 phút, thể hiện tàu thuyền quanh vùng biển Đài Loan. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
+![Các tàu thuyền tại vùng biển quanh Đài Loan được vẽ bằng điểm dữ liệu AIS thời gian thực từ Cục Hàng hải, quả cầu ánh sáng xanh lam kèm hiệu ứng đuôi mờ dần trong 30 phút](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
 
-Sau đó, anh đưa cùng một phương pháp ra ngoài Trái Đất. Từ các tham số quỹ đạo TLE công khai, Migu tính vị trí vệ tinh, vẽ quỹ đạo vệ tinh bay qua Đài Loan rồi mở rộng tới toàn bộ Hệ Mặt Trời. Trong bài thuyết trình, anh nói thẳng: “Cùng một phương pháp, miễn có dữ liệu là có thể mở rộng vô hạn.”[^3] Chính lúc ấy, người ta nhận ra điều thực sự mê hoặc anh là việc “biến dữ liệu thành thứ có thể nhìn thấy”; bản đồ chỉ là hình hài đầu tiên của nó.
+_Luồng dữ liệu đại dương: Điểm dữ liệu AIS thời gian thực từ Cục Hàng hải, quả cầu ánh sáng xanh lam kèm hiệu ứng đuôi mờ dần trong 30 phút, vẽ ra các con tàu tại vùng biển quanh Đài Loan. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
 
-![Trực quan hóa quỹ đạo vệ tinh được tính từ dữ liệu TLE công khai, với cùng một phương pháp mở rộng từ bề mặt Đài Loan đến không gian](/article-images/technology/mini-taiwan-satellite-2026.webp)
+Sau đó, anh đẩy phương pháp này ra ngoài phạm vi Trái Đất. Bằng cách sử dụng các tham số quỹ đạo TLE công khai để tính toán vị trí vệ tinh, anh đã vẽ ra quỹ đạo của vệ tinh khi bay qua Đài Loan, rồi tiện tay mở rộng ra toàn bộ hệ mặt trời. Trong bài thuyết trình, anh nói rất thẳng thắn: “Cùng một phương pháp, chỉ cần có dữ liệu, đều có thể mở rộng vô hạn.”[^3] Khoảnh khắc đó, bạn sẽ nhận ra rằng thứ mà anh ấy say mê thực chất là chính việc "biến dữ liệu thành thứ có thể nhìn thấy được", còn bản đồ chỉ là hình thái sơ khai nhất của nó.
 
-_Cùng một phương pháp được đưa ra ngoài Trái Đất: dùng TLE công khai để tính quỹ đạo vệ tinh, rồi mở rộng đến toàn bộ Hệ Mặt Trời. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
+![Trực quan hóa quỹ đạo vệ tinh tính toán bằng TLE công khai, cùng một phương pháp mở rộng từ bề mặt Đài Loan lên tận không gian](/article-images/technology/mini-taiwan-satellite-2026.webp)
+
+_Đẩy cùng một phương pháp ra ngoài Trái Đất: Sử dụng TLE công khai để tính toán quỹ đạo vệ tinh, rồi mở rộng ra toàn bộ hệ mặt trời. Ảnh: Migu / sciwork 2026 (sử dụng hợp lý cho mục đích bình luận biên tập)._
 
 ## Chồng các ốc đảo dữ liệu lên nhau: khoảng trống tự hiện ra
 

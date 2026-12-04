@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/history/xiluo-bridge-red-truss.webp'
+imageCredit: 'Shangkuanlc / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B-1.jpg'
 rationale:
   why_this_hook: '用十五年停擺與七個月完工的時間差，呈現西螺大橋如何被戰爭、地方請願、美援與工程協作共同塑造。'
   whats_excluded: '不把西螺大橋寫成單純的遠東第一長橋，也不把文資爭議簡化成地方觀光與專家意見的對立。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/西螺大橋.md'
-sourceCommitSha: '4f3974f86'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:902179e6f5db87f0'
 sourceBodyHash: 'sha256:0367fe0da1bfd005'
-translatedAt: '2026-09-21T21:38:56+08:00'
+translatedAt: '2026-11-28T22:13:07.783195+00:00'
 ---
 
 > **30 सेकंड अवलोकन:** सीलूओ ब्रिज एक बार में बना पुल नहीं है। 1937 में शुरू हुआ और 1941 में 32 खंभे बनने के बाद, युद्ध के कारण पुल का निर्माण रुक गया था। 1952 में अमेरिकी सहायता सामग्री ताइवान पहुंची, और ताइवानी इंजीनियरों तथा विदेशी तकनीशियनों ने सात महीनों में पुल पूरा कर दिया, जो अगले साल जनवरी में चालू हुआ। इसने चांग्खा शीझो को युनलिन सीलूओ से जोड़ा, और जापानी शासन के दौरान बने खंभों, युद्धोत्तर स्टील ट्रस, ताइवान शुगर ट्रेन और स्थानीय याचिकाओं को एक ऐसी यात्रा योग्य कहानी में पिरोया।[^1] [^2] [^3]

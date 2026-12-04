@@ -24,11 +24,13 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-06/NVIDIA在台灣.md'
 relatedDiary: ['2026-06-22-143854-nvidia-taiwan']
 image: '/article-images/technology/computex-jensen-huang-2016.webp'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Technology/NVIDIA在台灣.md'
-sourceCommitSha: '1ec0df23'
-sourceContentHash: 'sha256:533b8db87f48f6de'
-sourceBodyHash: 'sha256:8a6bcaa4a83cff70'
-translatedAt: '2026-09-17T06:54:11.129244+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:6b7167435cce6612'
+sourceBodyHash: 'sha256:fbb78c00e4d22a5b'
+translatedAt: '2026-12-02T10:41:53.164380+00:00'
 ---
 
 # NVIDIA à Taïwan : l'entreprise la plus chère du monde ne fabrique elle-même aucune puce
@@ -254,35 +256,35 @@ Mais un autre élément est plus révélateur. La Central News Agency observe al
 
 > 📝 **Note du curateur** : Ce silence révèle où se situe réellement le pouvoir. La Chine a besoin des puces de NVIDIA ; ainsi, même lorsque Jensen Huang prononce la phrase la plus inacceptable pour Pékin, les médias continentaux choisissent de ne pas la rapporter ni l’amplifier, de peur de nuire à la relation avec ce « gourou de l’IA ». Une formule a beaucoup circulé : la Chine a besoin de NVIDIA, mais NVIDIA n’a pas besoin de la Chine[^65]. Dans cette relation, même le gigantesque marché de l’autre rive du détroit se trouve, dans une certaine mesure, saisi à la gorge par la chaîne d’approvisionnement d’une entreprise américaine. C’est là la position étrange de Taïwan : le monde entier, y compris l’acteur qui souhaite le plus modifier son statut, dépend des puces fabriquées ici. Mais « le monde entier dépend de vous » et « vous êtes donc en sécurité et décidez » restent deux choses différentes. L’auteur ne tire pas de conclusion politique pour Taïwan, mais cette tension mérite que chaque lecteur la pèse lui-même.
 
-## Indispensable, ce n'est pas synonyme de contrôle
+## Indispensable ne signifie pas maître du jeu
 
-Revenons à cette muraille des logos comportant les 55 entreprises.
+Revenons à ce mur de logos représentant 55 entreprises.
 
-Chaque nom sur cette muraille est réel. Elles sont la chair de la révolution de l'IA terrestre ; sans elles, NVIDIA, avec ses cinq billions de dollars, ne pourrait livrer même une seule puce. Cette irremplaçabilité est un fait d'ingénierie, pas une rhétorique. Taïwan devrait en être fier.
+Chaque nom sur ce mur est bien réel : ils sont la chair et l'os de la révolution de l'IA mondiale ; sans eux, NVIDIA, avec sa capitalisation de 5 billions de dollars, ne pourrait livrer pas même une seule puce. Cette irremplaçabilité est un fait technique, pas une figure de style. Taïwan a toutes les raisons d'en être fier.
 
-Mais au cours de ce parcours, les halos, la valorisation et le pouvoir de décision reposent sur ceux qui ont construit cette muraille ; tandis que les marges de 5 %, l'énergie puisée, les prix immobiliers gonflés à des niveaux inabordables, et le risque de guerre pesant sur l'île, sont supportés par les noms inscrits dessus. Taïwan détient un interrupteur dont le monde ne peut pas se passer, mais cela ne lui confère pas la maîtrise absolue. Et cette pièce, elle a une date de péremption fixée autour de 2028.
+Pourtant, tout au long de ce parcours, l'aura, la valorisation et le pouvoir décisionnel sont entre les mains de ceux qui ont érigé ce mur ; tandis que la marge de 5 %, l'épuisement des ressources en eau et en électricité, l'explosion du prix de l'immobilier et le risque de guerre pesant sur l'île retombent sur les noms inscrits sur ce mur. Taïwan détient l'interrupteur mondial que personne ne peut éteindre, mais cela ne lui donne pas pour autant le dernier mot. Et cette position stratégique possède une date de péremption située aux alentours de 2028.
 
-Taïwan n'est pas inactif. Lai Ching-te a proposé en 2025 que Taïwan devienne un « centre de calcul mondial parmi les cinq premiers » et développe l'« IA souveraine »[^66] ; Foxconn construit actuellement dans le comté de Kaohsiung un supercalculateur national utilisant dix mille puces Blackwell[^67] ; le « Dixième Grand Projet en IA » du gouvernement est censé investir plus de 100 milliards, avec pour objectif une valeur de marché de 15 billions[^68]. C'est l'ambition de passer de la « sous-traitance pour autrui » à la « computation pour soi » : grimper d'un cran depuis le bas de la courbe du sourire.
+Taïwan n'est pas resté immobile : en 2025, Lai Ching-te a proposé de faire de Taïwan l'un des « cinq plus grands centres de calcul mondiaux » et de développer une « IA souveraine »[^66] ; Hon Hai construit à Kaohsiung un supercalculateur national utilisant 10 000 puces Blackwell[^67] ; le programme des « Dix nouvelles grandes constructions de l'IA » du Conseil exécutif prévoit d'investir plus de 100 milliards de NT$, avec un objectif de valeur ajoutée de 15 billions de NT$[^68]. Il s'agit d'une tentative de passer de la simple « sous-traitance pour autrui » au « calcul pour soi » : gravir d'un cran la courbe en sourire.
 
-Cependant, il y a encore un long chemin à parcourir. Le modèle linguistique propre à Taïwan, TAIDE, est décrit comme étant au niveau d'un « lycéen », alors que les grandes entreprises internationales sont déjà au niveau de « l'étudiant diplômé »[^69]. Le gouvernement sud-coréen a acheté en une seule fois 260 000 GPU, tandis qu'ici, Taïwan est encore engagé dans des marchandages concernant un terrain et une indemnité de résiliation[^70]. De la réception d'un appel de Morris Chang à la gestion de la puissance de calcul du monde entier, Taïwan a mis près de trente ans pour arriver sur cette muraille. Mais se tenir devant la muraille n'est pas la même chose que reprendre le stylo.
+Mais le chemin est encore long : le modèle linguistique propre à Taïwan, TAIDE, est décrit comme ayant un niveau de « lycéen », alors que les géants internationaux atteignent déjà celui de « doctorant »[^69]. Tandis que le gouvernement sud-coréen achète d'un coup 260 000 GPU, Taïwan se débat encore pour des terrains ou des indemnités de résiliation de contrat[^70]. Entre le moment où elle a décroché l'appel de Morris Chang et celui où elle capte la puissance de calcul du monde entier, Taïwan a mis près de trente ans pour arriver à ce mur. Mais figurer sur le mur et tenir la plume sont deux choses bien distinctes.
 
-Cette muraille continuera de briller. Lors de la prochaine Computex, il y aura plus de logos sur l'arrière-plan de Jensen Huang. En 2026, il a révélé que NVIDIA dépensait environ 150 milliards de dollars par an à Taïwan, contre seulement 10 à 15 milliards il y a cinq ans[^71]. La question « Taïwan est-il important ? » a déjà une réponse. Ce qu'a à répondre Taïwan est plus difficile : lorsque le monde entier ne peut pas se passer de ce que vous faites, comment faire en sorte que l'« indispensable » devienne le « maître du jeu » ?
+Ce mur continuera de briller : lors du prochain Computex, le panneau de présentation de Jensen Huang comptera encore plus de logos. En 2026, il révélera que les dépenses annuelles de NVIDIA à Taïwan atteignent environ 150 milliards de dollars US, contre seulement 10 à 15 milliards il y a cinq ans[^71]. La question « Taïwan est-il important ? » a déjà trouvé sa réponse. Celle que Taïwan doit résoudre est bien plus difficile : quand le monde entier ne peut plus se passer de ce que vous fabriquez, comment transformer l'« indispensable » en un véritable « pouvoir de décision » ?
 
-Les noms sur la muraille ne cessent de s'accumuler. Ceux qui tiennent le stylo réussiront-ils à devenir eux-mêmes — cette plume, Taïwan vient juste d'y toucher.
+Les noms sur le mur se multiplient. Est-ce que ceux qui tiennent la plume deviendront les siens ? Pour l'instant, Taïwan commence à peine à tendre la main vers ce stylo.
 
 ---
 
 **Lectures complémentaires** :
 
-- [Jensen Huang : de l'adolescent qui nettoyait les toilettes au gourou en cuir du milliardaire](/fr/people/jensen-huang) — Biographie personnelle du fondateur de NVIDIA ; cet article ne fait qu'effleurer, son histoire familiale à Tainan et sa croissance sont ici
-- [L'industrie des semi-conducteurs](/fr/technology/taiwan-semiconductor-industry) — Pourquoi Taïwan est devenu le centre mondial de la fabrication de puces ; l'écosystème de la chaîne d'approvisionnement abordé dans cet article offre un contexte plus complet
-- [Entreprise taïwanaise : TSMC](/fr/economy/tsmc) — La « montagne protectrice » qui fabrique chaque puce pour NVIDIA, et le revers de cette médaille
-- [Morris Chang : la destinataire de cette lettre, et l'empire de la fabrication de wafers qu'il a bâti](/fr/people/tsmc-morris-chang) — Le fondateur de TSMC, celui qui a reçu la lettre de Jensen Huang en 1996
-- [Computex : le salon informatique de Taipei, comment il est devenu l'ouverture mondiale de l'IA](/fr/technology/computex) — La scène où brille cette muraille des logos, le terrain annuel de la haute technologie taïwanaise
-- [L'industrie de l'intelligence artificielle](/fr/technology/artificial-intelligence-industry) — De la fabrication des puces NVIDIA à la création de l'écosystème de l'IA, la place de Taïwan dans la vague de l'IA
-- [Développement et stratégie de l'IA taïwanaise](/fr/technology/artificial-intelligence-development-strategy) — L'IA souveraine, TAIDE et l'ambition nationale de Taïwan pour passer de la sous-traitance à l'autonomie
-- [Histoires de la technologie taïwanaise : 100 points pour la puce, 60 pour le micro](/fr/technology/taiwan-tech-storytelling) — Deux façons de raconter la même puce : la prime au récit de NVIDIA et ce que la technologie taïwanaise doit apprendre
-- [Entreprise taïwanaise : Foxconn Precision Industry](/fr/economy/foxconn-precision-industry) — Le géant sous-traitant qui assemble 40 % des systèmes d'IA mondiaux, les plus grandes mains au bas de la courbe du sourire
+- [Jensen Huang : du jeune garçon qui nettoyait les toilettes au leader en blouson de cuir d'un empire de 5 billions](/fr/people/jensen-huang) — L'histoire personnelle du fondateur de NVIDIA ; cet article n'en survole que quelques aspects, découvrez son enfance à Tainan et son parcours ici.
+- [Industrie des semi-conducteurs](/fr/technology/taiwan-semiconductor-industry) — Pourquoi Taïwan est devenu le centre mondial de la fabrication de puces ; ce dossier offre un contexte plus complet sur la chaîne d'approvisionnement.
+- [Entreprise taïwanaise : TSMC](/fr/economy/tsmc) — La « montagne protectrice de la nation » qui fabrique chaque puce pour NVIDIA, et l'envers du décor de son épuisement des ressources.
+- [Morris Chang : le destinataire de cette lettre et l'empire de la fonderie qu'il a bâti](/fr/people/tsmc-morris-chang) — L'homme qui a reçu la lettre de Jensen Huang en 1996, fondateur de TSMC.
+- [Computex : sur les trois grandes foires internationales de l'informatique, deux sont ailleurs et la dernière se tient à Taipei](/fr/technology/computex) — Autrefois, NVIDIA n'occupait qu'un petit coin sur le stand d'un partenaire ; ce sont les usines taïwanaises derrière ces stands qui sont les véritables interlocuteurs que les PDG viennent voir chaque année à Taipei.
+- [Industrie de l'intelligence artificielle](/fr/technology/artificial-intelligence-industry) — De la fabrication des puces NVIDIA à la création d'un écosystème d'IA, la place de Taïwan dans la vague technologique.
+- [Développement de l'IA à Taïwan et stratégies futures](/fr/technology/artificial-intelligence-development-strategy) — IA souveraine, TAIDE et l'ambition nationale de Taïwan pour gravir les échelons de la sous-traitance.
+- [Taiwan Tech Storytelling : une puce à 100 points, un micro à 60 points](/fr/technology/taiwan-tech-storytelling) — Deux manières de voir une même puce : comment l'industrie technologique taïwanaise peut apprendre à capter la plus-value narrative générée par NVIDIA.
+- [Entreprise taïwanaise : Hon Hai Precision](/fr/economy/foxconn-precision-industry) — Le géant de la sous-traitance qui assemble 40 % des racks d'IA mondiaux, la main la plus imposante au bas de la courbe en sourire.
 
 ## Sources des images
 

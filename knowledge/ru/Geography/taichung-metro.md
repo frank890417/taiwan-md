@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T17:47:57.960998+00:00'
+translatedAt: '2026-11-28T23:54:06.709213+00:00'
 ---
 
 > **30 секунд обзора:** В 2020 году первая в Тайчжуне линия метро — зелёная — остановилась из-за поломки соединителя на шестой день испытательной эксплуатации и только на следующий год официально открылась. Эта 16,7-километровая эстакадная линия соединяет Нэйтун, улицу Вэньсинь и железнодорожный вокзал Тайчжуня высокого скоростного движения, и тем самым вводит в жизнь город, который долгое время опирался на автобусы, мотоциклы и частные автомобили, в эпоху, где необходимо обсуждать пересадки, безопасность и пешеходные маршруты. Она действительно меняет не только то, где люди садятся в поезд, но и то, как город Тайчжуня начинает понимать собственные расстояния через «следующую остановку».

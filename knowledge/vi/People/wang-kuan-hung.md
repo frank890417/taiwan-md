@@ -1,16 +1,16 @@
 ---
-title: 'Vương Quán Hàng: Huấn luyện viên là vận động viên bơi Đài Loan trước đó cuối cùng lên bục trao giải Á vận'
-description: 'Tại chung kết bơi bướm 200 mét nam Á vận Nagoya 2026, Vương Quán Hàng chạm tường với thời gian 1 phút 55 giây 05, giành huy chương vàng bơi nam đầu tiên trong lịch sử Á vận của Đài Loan, cũng là huy chương vàng bơi Á vận thứ hai của vận động viên bơi Đài Loan sau 28 năm. Huấn luyện viên bên bể là Hoàng Trí Dũng, vận động viên bơi nam Đài Loan cuối cùng lên bục trao giải Á vận năm 1998.'
+title: 'Vương Quán Hoằng: Huấn luyện viên là kình ngư Đài Loan gần nhất đứng trên bục nhận huy chương Á vận hội'
+description: 'Tại nội dung 200m bơi butterfly nam chung kết tại Đại hội Thể thao châu Á Nagoya 2026, Vương Quán Hoằng đã chạm thành với thời gian 1 phút 55 giây 05, giành được tấm huy chương vàng bơi lội nam đầu tiên trong lịch sử Á vận hội của Đài Loan, đồng thời cũng là tấm huy chương vàng bơi lội thứ hai sau 28 năm. Trước trận đấu, anh bị viêm gân cấp tính ở thắt lưng và gần như không thể dùng lực, người huấn luyện viên bên thành hồ Hoàng Chí Dũng chính là kình ngư nam Đài Loan giành huy chương đồng tại Á vận hội Bangkok 1998, người gần nhất đứng trên bục nhận huy chương Á vận hội. Anh đã dành tặng tấm huy chương vàng này cho huấn luyện viên, hai thầy trò đã nối liền một sợi dây truyền thống.'
 date: 2026-10-12
 category: 'People'
 tags:
   [
     'Nhân vật',
-    'Vương Quán Hàng',
+    'Vương Quán Hoằng',
     'Bơi lội',
-    'Á vận',
-    'Á vận Nagoya',
-    'Hoàng Trí Dũng',
+    'Á vận hội',
+    'Á vận hội Nagoya',
+    'Hoàng Chí Dũng',
     'Thể thao Đài Loan',
   ]
 subcategory: '體育'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:41+08:00'
+translatedAt: '2026-12-02T13:05:10.648657+00:00'
 ---
 
 # Vương Quán Hàng: Huấn luyện viên là vận động viên bơi Đài Loan trước đó cuối cùng lên bục trao giải Á vận

@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-11-28T21:13:07.125964+00:00'
 ---
 
 > **Ringkasan 30 detik:** Hari ini bicara nanas, banyak orang teringat kue nanas atau nanas Golden Diamond (Jinzhuan). Tapi dalam waktu lama pasca perang, yang benar-benar mendatangkan devisa untuk Taiwan adalah kaleng-kaleng nanas berair gula. Tahun 1902 muncul pabrik kalengan nanas pertama di Fengshan, Kaohsiung; 1969 ekspor seluruh Taiwan mencapai 4,43 juta kotak. Kemudian industri ini kalah saing dengan Asia Tenggara berupah rendah dan pasar buah segar Taiwan sendiri, meninggalkan bukan sekadar nostalgia, melainkan jejak dari lahan pertanian, pekerja wanita, jalur produksi, hingga pasar dunia.[^1] [^2] [^6]

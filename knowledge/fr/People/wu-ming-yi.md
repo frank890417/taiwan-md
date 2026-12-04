@@ -1,22 +1,22 @@
 ---
-title: "Wu Ming-yi : Réécrire Taïwan en disparition à travers l'œil composé"
-description: "De _Le Journal des papillons migrateurs_ à _Le Vélo volé_, du centre commercial Huazhong disparu à la liste longue du Booker International : comment le professeur Wu Ming-yi, de l'Université nationale Donghua, permet au monde de voir simultanément les insectes, les bicyclettes et la mémoire de guerre d'une île grâce à la naturalisme et au roman. La traduction internationale et le transmédia sont les fruits d'un œil composé, non une quête de trophées suivie d'un remplissage de l'île ; la nationalité n'est qu'une épaisseur."
+title: 'Wu Ming-yi : Réécrire le Taïwan disparu à travers des yeux composés'
+description: "Fils cadet d'un magasin de chaussures ayant grandi entre les arcades et la passerelle du marché Zhonghua, il s'est lancé dans l'écriture naturaliste à 29 ans avec « Le Journal des papillons égarés ». Il est aujourd'hui professeur au département de chinois de l'Université Dong Hwa. Il intègre les insectes, les vélos, les centres commerciaux disparus et l'île de plastique du Pacifique dans un même regard composé : en 2011, « Le Magicien de la passerelle » a fait renaître sur papier le marché Zhonghua aujourd'hui démoli, et en 2018, la traduction anglaise de son ouvrage « L'Affaire du vélo volé », publié en 2015, a été présélectionnée pour l'International Booker Prize, faisant de lui le premier auteur taïwanais à figurer sur cette liste."
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'Littérature taïwanaise',
-    'Écriture de la nature',
-    "L'Homme aux yeux composés",
-    'Le Vélo volé',
-    'Le Magicien sur le pont',
-    'Centre commercial Huazhong',
-    'Prix Booker International',
-    'Darryl Sterk',
+    'littérature taïwanaise',
+    'écriture naturaliste',
+    'regard composé',
+    "L'Affaire du vélo volé",
+    'Le Magicien de la passerelle',
+    'marché Zhonghua',
+    'International Booker Prize',
+    'Shidailun',
     'Hualien',
-    'Université nationale Donghua',
-    'Littérature écologique',
+    'Université Dong Hwa',
+    'littérature écologique',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -35,11 +35,13 @@ rationale:
   whats_excluded: '獎項流水帳、國籍事件當主脊、劇情百科式複述、對楊双子的對立消費'
   where_it_hedges: '「首次外售」分層表述；公視預算分層；海風「刻板」爭議不升級成社群定罪'
   whos_pushing_back: '自然書寫深度批評、跨族裔再現政治、布克 shortlist 未進的國際書評場'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: '36aaa72e1'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-09-18T10:03:15.006598+00:00'
+translatedAt: '2026-12-02T19:50:51.266387+00:00'
 ---
 
 # Wu Ming-yi : Réécrire Taïwan en disparition à travers l'œil composé

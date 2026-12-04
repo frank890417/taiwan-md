@@ -1,22 +1,22 @@
 ---
-title: 'Wu Ming-yi: Writing a Vanishing Taiwan Back into Existence Through Compound Eyes'
-description: 'From _Notes from the Annihilation of Butterflies_ to _The Stolen Bicycle_, from the vanished Zhonghua Commercial Building to the Booker Prize longlist—Professor Wu Ming-yi of National Dong Hwa University uses natural history and fiction to let the world simultaneously see an island’s insects, bicycles, and war memories. International translation and cross-media are the consequences of compound eyes growing; one does not find the trophy first and then fill in the island. The nationality line is only for thickness.'
+title: 'Wu Ming-yi: Using Compound Eyes to Rewrite a Vanished Taiwan'
+description: "The youngest son of a leather shoe shop who grew up between the arcades and pedestrian bridges of the Zhonghua Shopping Mall, Wu Ming-yi began his journey into nature writing at age 29 with 'The Butterfly Chronicles' and is now a professor in the Department of Chinese Literature at Dong Hwa University. He weaves insects, bicycles, vanished shopping malls, and Pacific garbage patches into a single pair of compound eyes: his 2011 work 'The Magician on the Overpass' brought the demolished Zhonghua Shopping Mall back to life on paper, and the English translation of his 2015 book 'The Man with the Compound Eyes' was longlisted for the International Booker Prize in 2018, making him the first Taiwanese author to reach the prize's longlist."
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'Taiwan Literature',
+    'Taiwanese Literature',
     'Nature Writing',
+    'Compound Eyes',
     'The Man with the Compound Eyes',
-    'The Stolen Bicycle',
-    'The Magician on the Bridge',
-    'Zhonghua Commercial Building',
+    'The Magician on the Overpass',
+    'Zhonghua Shopping Mall',
     'International Booker Prize',
-    'Darryl Sterk',
+    'Shidailun',
     'Hualien',
-    'National Dong Hwa University',
-    'Ecocriticism',
+    'Dong Hwa University',
+    'Ecological Literature',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -35,11 +35,13 @@ rationale:
   whats_excluded: '獎項流水帳、國籍事件當主脊、劇情百科式複述、對楊双子的對立消費'
   where_it_hedges: '「首次外售」分層表述；公視預算分層；海風「刻板」爭議不升級成社群定罪'
   whos_pushing_back: '自然書寫深度批評、跨族裔再現政治、布克 shortlist 未進的國際書評場'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: '36aaa72e1'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-09-18T12:02:41.901655+00:00'
+translatedAt: '2026-12-02T16:08:31.396991+00:00'
 ---
 
 # Wu Ming-yi: Writing a Vanishing Taiwan Back into Existence Through Compound Eyes

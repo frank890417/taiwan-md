@@ -1,6 +1,6 @@
 ---
-title: 'Chia Yung-chieh: The Taiwan Experiment of Converting Celebrity Social Capital into Public Mobilization Power, Again and Again'
-description: "From her 2000 debut in a CTV prime-time drama, to raising NT$68.04 million in two days in 2021 to secure 252 HFNC units for frontline hospitals, to becoming the sixth chairperson of Taipei 101 in 2024, to the January 25, 2026 live global broadcast of Alex Honnold free-soloing the 508-meter Taipei 101—Chia Yung-chieh has walked a path with no precedent in Taiwan: a celebrity's social capital repeatedly converted across boundaries into public mobilization power, each step met with an equal measure of scrutiny, answered each time with an even larger mobilization."
+title: 'Chia Yung-chieh: A Taiwanese Experiment in Converting Celebrity Social Capital into Public Mobilization Power'
+description: "From a variety show host debuting on CTS primetime in 2000, she has carved out an unprecedented path in Taiwan: repeatedly exchanging celebrity social capital for public mobilization power. In 2021, she raised NT$68.04 million in two days to secure 252 HFNC machines for frontline hospitals; in 2024, she assumed the role of the sixth chairperson of Taipei 101; and on January 25, 2026, she will host a global livestream of Alex Honnold's free solo climb of the 508-meter Taipei 101. Every step forward is met with equal amounts of skepticism, yet her response is always an even larger mobilization—a cycle that has been running for twenty-six years."
 date: 2026-05-02
 category: 'People'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Chia Yung-chieh',
     'Taipei 101',
     'HFNC',
-    'public-share governance',
-    'Taiwanese women',
-    'cross-sector',
-    'public mobilization',
+    'Public Governance',
+    'Taiwanese Women',
+    'Cross-disciplinary',
+    'Public Mobilization',
     'Alex Honnold',
   ]
 subcategory: '藝術、娛樂與媒體'
@@ -19,6 +19,7 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/賈永婕-deep-evolve.md'
 sporeLinks:
   - id: 57
     platform: 'threads'
@@ -28,11 +29,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-05-02'
     url: 'https://x.com/taiwandotmd/status/2050601653792047479'
-translatedFrom: People/賈永婕.md
-sourceCommitSha: 'dd39065b2'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/賈永婕.md'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:a92f6a6b22257ffa'
 sourceBodyHash: 'sha256:3a5ef98d636f1bfa'
-translatedAt: '2026-05-16T22:19:17Z'
+translatedAt: '2026-12-02T11:05:28.814915+00:00'
 ---
 
 > **30-second overview:** Most people only know one version of her: the variety show host of the 2000s, the civic mobilizer who raised NT$68.04 million in two days in 2021 to secure HFNC units for frontline hospitals, or the sixth chairperson of Taipei 101 appointed in 2024. Only when you connect these episodes does a path with no precedent in Taiwan come into view: using "celebrity social capital" to exchange, again and again, for "public mobilization power," then converting that mobilization power into a "public-share governance seat." Each step has been accompanied by an equal measure of scrutiny (the "Mother of Cadaver Skin," misuse of public resources, improper employee dismissal, shallow vanity, funeral-parlor-style exhibition layouts), and her response has always been the next, larger mobilization. From a 2000 CTV prime-time drama to the January 25, 2026 global live broadcast of Alex Honnold free-soloing the 508-meter Taipei 101, this cycle has been running for twenty-six years.
@@ -189,7 +192,7 @@ What may be most worth remembering is that hour in the early morning when she ha
 
 [^15b]: [Chia Yung-chieh's Amazing Scheme Revealed! All 5 Taipei 101 Flagpoles "Replaced with National Flags," Framed with Honnold — Liberty Times Entertainment](https://ent.ltn.com.tw/news/breakingnews/5321564) — 2026-01-25, verbatim Chia Yung-chieh Instagram story: "I replaced all of them with national flags. No matter how the cameras angle, they'll be visible. No matter what, the whole world will see them!" and curatorial details of replacing all five flagpoles.
 
-[^15c]: "I want to thank Taipei 101 and Janet (Chia Yung-chieh)" — Alex Honnold climbing press conference, [Facebook](https://www.facebook.com/scottpai87/posts/908731501533797/) — On-site record of Honnold personally thanking Chia Yung-chieh and Taipei 101 at the post-summit press conference.
+[^15c]: [Facebook](https://www.facebook.com/scottpai87/posts/908731501533797/) — "I want to thank Taipei 101 and Janet (Chia Yung-chieh)" — Alex Honnold climbing press conference
 
 [^15d]: [How Many People Worldwide Watched Alex Honnold Climb Taipei 101? — Global Views Monthly](https://www.gvm.com.tw/article/127368) — 2026-01-26, Netflix reported 6.2 million global views, 12 million viewing hours, ranking third on Netflix's global English-language program weekly chart and first on the Taiwan chart.
 

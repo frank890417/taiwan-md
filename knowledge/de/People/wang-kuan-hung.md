@@ -1,17 +1,17 @@
 ---
-title: 'Wang Kuan-hung: Der Trainer ist der letzte taiwanesische Schwimmer, der auf dem Asienspiele-Podest stand'
-description: 'Bei den Asienspiele 2026 in Nagoya gewann Wang Kuan-hung das Finale über 200 m Schmetterling mit 1:55,05 und sicherte sich damit Taiwans erste Goldmedaille im Männerschwimmen bei Asienspielen – die zweite Goldmedaille im Schwimmen für Taiwan seit 28 Jahren. Sein Trainer am Beckenrand, Huang Chih-yung, war 1998 bei den Asienspielen in Bangkok Bronzemedaillengewinner und der letzte taiwanesische männliche Schwimmer auf dem Podest; Meister und Schüler verbinden damit eine unterbrochene Linie.'
+title: 'Wang Kuan-hung: Der Trainer war der letzte taiwanische Schwimmer auf dem Siegerpodest der Asienspiele'
+description: 'Beim 200-Meter-Schmetterlingsfinale der Männer bei den Asienspiele 2026 in Nagoya gewann Wang Kuan-hung mit einer Zeit von 1:55,05 die erste Goldmedaille für Taiwan in der Männer-Schwimmdisziplin bei den Asienspielen und die zweite Schwimm-Goldmedaille der Geschichte nach 28 Jahren. Vor dem Rennen litt er unter einer akuten Sehnenentzündung im Lendenbereich, die ihn fast jede Kraftanstrengung unmöglich machte. Sein Trainer am Beckenrand, Huang Chih-yung, war der letzte taiwanische männliche Schwimmer, der vor ihm auf einem Siegerpodest der Asienspiele stand, nachdem er 1998 bei den Asienspielen in Bangkok Bronze gewonnen hatte. Er widmete diese Goldmedaille seinem Trainer; so schlossen Meister und Schüler den Kreis.'
 date: 2026-10-12
 category: 'People'
 tags:
   [
-    'Porträt',
+    'Personen',
     'Wang Kuan-hung',
     'Schwimmen',
     'Asienspiele',
-    'Nagoya-Asienspiele',
+    'Asienspiele Nagoya',
     'Huang Chih-yung',
-    'taiwanesischer Sport',
+    'Taiwanischer Sport',
   ]
 subcategory: '體育'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   whos_pushing_back: '認為單項金牌不能代表台灣游泳整體環境改善的讀者；在意亞運層級低於奧運、世錦賽的讀者；以及質疑台灣媒體在賽後過度集中於個別選手的人。'
 curation: 'incubating'
 translatedFrom: 'People/王冠閎.md'
-sourceCommitSha: '6f925b92c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:cb82e7bd7932045a'
 sourceBodyHash: 'sha256:4135aa79157a28a5'
-translatedAt: '2026-10-14T04:51:50+08:00'
+translatedAt: '2026-12-02T13:02:10.105335+00:00'
 ---
 
 # Wang Kuan-hung: Der Trainer ist der letzte taiwanesische Schwimmer, der auf dem Asienspiele-Podest stand

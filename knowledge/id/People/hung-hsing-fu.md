@@ -1,19 +1,19 @@
 ---
-title: 'Hong Xingfu: Bintang Agung Sastra Pedesaan yang Gugur Terlalu Dini'
-description: 'Lahir dari keluarga petani miskin di Erlin, Changhua, Hong Xingfu (1949–1982) mengajar di SD Da''nan dan Shekou di Taichung siang hari, dan malam hari menuliskan kehancuran pedesaan Taiwan dalam transformasi industri serta integritas orang kecil di meja tulisnya yang sederhana; karyanya "Heimian Qingzi" dan "Sanxi" mengguncang dunia sastra pasca-perang, masuk buku pelajaran SMA/SMP, namun ia meninggal dunia usia 32 tahun dalam kecelakaan malam tifon Andy, meninggalkan wajah pedesaan pulau ini yang paling tulus dan mendalam.'
+title: 'Hung Hsing-fu: Bintang Sastra Lokal yang Gugur Terlalu Dini'
+description: 'Salah satu novelis perwakilan terpenting dalam sastra lokal Taiwan pasca-perang. Lahir dari keluarga petani miskin di Erlin, Changhua, ia mengajar di sekolah dasar tingkat bawah di Taichung pada siang hari, dan menulis di malam hari untuk mengabadikan kehidupan pedesaan Taiwan yang sedang mengalami disintegrasi cepat. Melalui karya seperti "Heimian Qingzai", "Sanxi", dan "Wutu", ia berturut-turut memenangkan berbagai penghargaan sastra; "Sanxi" serta esai "Kesan Kapal Kertas" telah lama dimasukkan ke dalam buku teks sekolah menengah pertama dan atas. Tanpa meneriakkan slogan politik, ia hanya mengandalkan detail kehidupan yang mendalam untuk menyuarakan kaum petani dan rakyat kecil di lapisan bawah. Pada malam badai Andy tahun 1982, ia meninggal dunia secara mendadak akibat kecelakaan mobil dalam perjalanan pulang ke rumah pada usia tiga puluh dua tahun.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hong Xingfu',
-    'sastra pedesaan',
-    'sastra Taiwan',
+    'Hung Hsing-fu',
+    'Sastra Lokal',
+    'Sastra Taiwan',
     'Sanxi',
-    'Heimian Qingzi',
-    'legenda pasar',
-    'orang pedesaan',
-    'kesan perahu kertas',
-    'sastra Changhua',
+    'Heimian Qingzai',
+    'Legenda Rakyat',
+    'Orang Desa',
+    'Kesan Kapal Kertas',
+    'Sastra Changhua',
     'Erlin',
     'SD Shekou',
   ]
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: 'e413aa732'
+sourceCommitSha: '6e8928c624'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-09-23T02:56:16+08:00'
+translatedAt: '2026-12-02T11:12:18.500450+00:00'
 ---
 
 # Hong Xingfu: Bintang Agung Sastra Pedesaan yang Gugur Terlalu Dini

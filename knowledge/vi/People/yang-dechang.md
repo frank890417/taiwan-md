@@ -1,6 +1,6 @@
 ---
-title: 'Dương Đức Xương: Dùng logic lạnh lùng của kỹ sư để khắc họa nỗi cô đơn nóng bỏng nhất của con người'
-description: 'Đầu những năm 1980, Dương Đức Xương, khi mới vào Trung Ảnh, mặc một chiếc áo phông in dòng chữ “Herzog, Bresson, Yang”, tự đặt mình sau hai bậc thầy. Người đã từ bỏ công việc kỹ sư tàu ngầm tại Mỹ để trở về Đài Loan làm phim ở tuổi ngoài ba mươi này, sau đó đã trở thành người Đài Loan đầu tiên đoạt giải Đạo diễn xuất sắc nhất tại Cannes – nhưng lại khiến tác phẩm Một-một không được chiếu tại rạp ở Đài Loan suốt mười bảy năm. Ông dùng phương pháp lạnh lùng nhất để quay những cái gáy mà chúng ta không dám nhìn.'
+title: 'Dương Đức Xương: Dùng logic lạnh lùng nhất của một kỹ sư để quay lại nỗi cô độc nóng bỏng nhất của lòng người'
+description: 'Từng là kỹ sư phần mềm tàu ngầm tại Mỹ trong bảy năm, rồi từ bỏ tất cả ở tuổi ngoài ba mươi để trở về Đài Loan học làm phim, vị đạo diễn này đã dùng các tác phẩm như "Câu chuyện sát nhân phố Cổ Lĩnh", "Yiyi" để giải phẫu sự lạc lõng của tầng lớp trung lưu tại Đài Bắc. Năm 2000, ông giành giải Đạo diễn xuất sắc nhất tại Liên hoan phim Cannes với tác phẩm "Yiyi", trở thành đạo diễn Đài Loan đầu tiên nhận được giải thưởng này. Thế nhưng, bộ phim được cả thế giới tôn vinh là kiệt tác ấy lại chưa từng được trình chiếu tại các rạp chiếu phim ở Đài Loan trong suốt 17 năm trước khi ông qua đời — ông đã dùng phương thức lạnh lùng nhất để ghi lại những góc khuất phía sau lưng mà chúng ta không nhìn thấy.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Nhân vật',
     'Dương Đức Xương',
     'Đạo diễn',
-    'Điện ảnh mới Đài Loan',
+    'Làn sóng mới điện ảnh Đài Loan',
     'Liên hoan phim Cannes',
     'Điện ảnh',
     'Đài Bắc',
@@ -23,11 +23,13 @@ image: '/article-images/people/edward-yang-beach-set-1983.webp'
 imageCredit: '中央電影公司、新藝城影業（香港）／彭鎧立提供，寄存於國家電影及視聽文化中心'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.tfam.museum/yiyiey'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/楊德昌.md'
-sourceCommitSha: '21298a7ae'
-sourceContentHash: 'sha256:d43bbd945067b97d'
+sourceCommitSha: '3a631dabd5'
+sourceContentHash: 'sha256:c2aa8f15ab2b1700'
 sourceBodyHash: 'sha256:7119ad62eb825546'
-translatedAt: '2026-09-23T23:39:31.336696+00:00'
+translatedAt: '2026-12-02T18:17:59.429916+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Dương Đức Xương (1947-2007) đã làm kỹ sư phần mềm tàu ngầm tại Mỹ suốt bảy năm, rồi bỏ lại tất cả khi còn ngoài ba mươi để trở về Đài Loan học làm phim. Bằng cách sử dụng những bản phân cảnh được vẽ tỉ mỉ như một kỹ sư và ống kính lạnh lùng nhất, ông đã mổ xẻ sự băn khoăn của tầng lớp trung lưu tại Đài Bắc, tạo ra những tác phẩm kinh điển như 《Vụ án giết người thiếu niên phố Cổ Lĩnh》 và 《Một Ngày Trên Bãi Biển》, trở thành người Đài Loan đầu tiên đoạt giải Đạo diễn xuất sắc nhất tại Cannes. Nhưng sự "lạnh lùng" này phải trả giá—ông đã mắng các diễn viên đến mức họ tựa tường, xa cách với Hầu Hiếu Hiền từ Mã Kê đến Sơ Dụ, và khiến 《Một Ngày Trên Bãi Biển》 không được chiếu tại rạp Đài Loan trong suốt 17 năm khi ông còn sống. Những gì ông quay chưa bao giờ là câu chuyện của người khác, mà là mặt mà chính chúng ta không thể nhìn thấy.

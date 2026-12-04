@@ -30,11 +30,13 @@ image: '/article-images/society/taiwan-paraguay-embassy-inauguration-2016.webp'
 imageCredit: '中華民國總統府'
 imageLicense: '政府公開資訊（OGDL — Open Government Data License）'
 imageSource: 'https://www.president.gov.tw/NEWS/20543'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Society/巴拉圭與台灣.md'
-sourceCommitSha: '72a8b4432'
+sourceCommitSha: 'b1a5fea00'
 sourceContentHash: 'sha256:01affe2533530c02'
 sourceBodyHash: 'sha256:21c703a5d9235d48'
-translatedAt: '2026-07-27T03:39:56+08:00'
+translatedAt: '2026-11-18T13:17:00.875773+00:00'
 ---
 
 > **Resumen en 30 segundos:** La República de China (Taiwán) y Paraguay establecieron relaciones diplomáticas en 1957, alcanzando en 2026 su 69.º aniversario. Es el único aliado de Taiwán en Sudamérica y el de mayor superficie entre sus aliados actuales; sin embargo, su población es inferior a la de algunos aliados centroamericanos. Del 7 al 10 de mayo de 2026, el presidente paraguayo Santiago Peña liderará una delegación a Taiwán para su primera visita de Estado; el Ministerio de Relaciones Exteriores anunció que el presidente Lai Ching-te lo recibirá el 8 de mayo con honores militares, un banquete de Estado y la Orden de la Gran Brillante Estrella de la República de China. Esta relación diplomática resiste las presiones de China gracias al reconocimiento diplomático, los mercados de productos agropecuarios, la Universidad Politécnica Taiwán-Paraguay, el parque tecnológico inteligente y la cooperación técnica a largo plazo. [^1][^2]
@@ -53,7 +55,7 @@ El 12 de julio de 1957 es el aniversario del establecimiento de relaciones entre
 
 Tras el establecimiento de vínculos, ambos países firmaron progresivamente acuerdos en cultura, tecnología, inversión y turismo. En julio de䣵 2017, la presidenta Tsai Ing-wen y el entonces presidente de Paraguay, Horacio Cartes, presenciaron la firma del Acuerdo de Cooperación Económica (ECA) entre Taiwán y Paraguay; el acuerdo entró en vigor el 28 de febrero de 2018, convirtiéndose en la base institucional fundamental para que productos agropecuarios como la carne de cerdo y de vacuno accedieran al mercado taiwanés. [^5]
 
-Hay un detalle que suele escribirse erróneamente: Paraguay tiene una superficie de aproximadamente 407,000 km², siendo el aliado con mayor extensión territorial de Taiwán; su población ronda los 7 millones, menos que algunos aliados centroamericanos. Confundir «el más extenso» con «el más grande en superficie y población» convierte un hecho sólido en un error factual. [^
+Hay un detalle que suele escribirse erróneamente: Paraguay tiene una superficie de aproximadamente 407,000 km², siendo el aliado con mayor extensión territorial de Taiwán; su población ronda los 7 millones, menos que algunos aliados centroamericanos. Confundir «el más extenso» con «el más grande en superficie y población» convierte un hecho sólido en un error factual. [^6]
 
 ## Carne de cerdo, carne de vacuno y tecnología agrícola
 

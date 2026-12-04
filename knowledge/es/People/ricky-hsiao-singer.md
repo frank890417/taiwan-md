@@ -1,15 +1,15 @@
 ---
-title: 'Xiao Huangqi: dos veces ciego, pero con su humor «sin nadie en los ojos», trazó la curva de adversidad del rey de los Premios Golden Melody'
-description: 'Nacido en 1976, el cantautor taiwanés Xiao Huangqi perdió la vista en dos ocasiones debido a una catarata congénita. No solo es ganador en cuatro ocasiones del premio Golden Melody al mejor cantante en taiwanés, sino que también fue medallista de bronce en judo en los Juegos Paraasiáticos. Con su «banda integral» abrió el camino a la profesionalización de los músicos con discapacidad visual, y con sus «chistes infernales» revirtió los estereotipos sociales sobre las personas con discapacidad, convirtiéndose en una figura legendaria de la escena musical en lengua china.'
+title: 'Hsiao Huang-chi: Dos veces ciego, pero con un humor irreverente que forjó su arco de superación hacia el éxito en los Golden Melody Awards'
+description: "Cantautor taiwanés que perdió la vista en dos ocasiones debido a cataratas congénitas. Ha ganado cuatro veces el premio al Mejor Artista Masculino de Lengua Taiwanesa en los Golden Melody Awards y tres premios al Mejor Álbum de Lengua Taiwanesa. Además, ganó una medalla de bronce en judo en los Juegos de la Asia-Pacífico para personas con discapacidad en Beijing 1994 y compitió en los Juegos Paralímpicos de Atlanta 1996. En 1995 fundó 'All-Around Band', la primera banda de pop totalmente integrada por personas con discapacidad visual en Taiwán, abriendo un camino profesional para músicos con discapacidad visual. En años recientes, utiliza el humor negro para subvertir la imagen de victimismo que la sociedad tiene hacia las personas con discapacidad; temas como 〈Las palabras de la abuela〉 y 〈No es tan sencillo〉 (escrita para Huang Hsiao-hu) son obra suya."
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Xiao Huangqi',
-    'banda integral',
-    'Premios Golden Melody',
-    'judoka de élite',
-    'chistes infernales',
+    'Hsiao Huang-chi',
+    'All-Around Band',
+    'Golden Melody Awards',
+    'Judoka nacional',
+    'Humor negro',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T21:42:02.625576+00:00'
+translatedAt: '2026-11-29T05:04:10.456709+00:00'
 ---
 
 > En 1976, Ricky Hsiao nació en Banqiao. Las cataratas congénitas provocaron que perdiera la vista en dos ocasiones. Sin embargo, esa experiencia de "no ver" se convirtió en nutriente para su música y su vida. No solo es el primer artista taiwanés en ganar cuatro veces el premio al Mejor Cantante Masculino en Hokkien de los Golden Melody Awards, sino que también representó a Taiwán en los Juegos Paralímpicos, donde obtuvo la medalla de bronce en judo. En 1995 fundó la "Life Line Band", abriendo una vía profesional para los músicos con discapacidad visual. En los últimos años, con su singular sentido del humor basado en "bromas del infierno", ha desmontado la imagen lastimera que la sociedad proyecta sobre las personas con discapacidad, demostrando con su voz y su actitud vital despreocupada que, incluso en la oscuridad, se puede vivir la vida más extraordinaria.

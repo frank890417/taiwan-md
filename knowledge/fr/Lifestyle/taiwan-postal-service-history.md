@@ -9,20 +9,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-11T09:34:30+08:00'
+translatedAt: '2026-11-28T23:12:13.485336+00:00'
 ---
 
-> **En 30 secondes :** En 1888, Liu Ming-chuan établit le Bureau général des postes de Taïwan à Taipei. Après 1895, les postes sont intégrés au réseau de transport et de télécommunications de la domination coloniale japonaise. Aujourd'hui, Chunghwa Post distribue le courrier, gère les dépôts, vend des assurances et fait de la logistique, tout en se réinventant à travers les iBox 24h/24 et les bureaux de poste mobiles. Cet article soutient que la fonction la plus importante des postes n'a jamais été seulement de livrer une lettre, mais de permettre à une personne lointaine, à un petit dépôt ou à un service public d'avoir la possibilité d'atteindre la personne concrète à l'adresse indiquée.
+> **Résumé en 30 secondes :** En 1888, Liu Mingchuan a établi le bureau général des postes de Taïwan dans la préfecture de Taipei. Après 1895, les services postaux ont été intégrés au réseau de transport et de télécommunications de l'administration coloniale japonaise. Aujourd'hui, Chunghwa Post assure simultanément la distribution du courrier, la gestion de l'épargne, la vente d'assurances et la logistique, tout en se réinventant grâce aux casiers connectés iPost disponibles 24h/24 et aux bureaux de poste mobiles. L'idée centrale de cet article est la suivante : la fonction la plus importante d'un bureau de poste n'a jamais été simplement de livrer une lettre, mais de permettre à une personne lointaine, à un petit dépôt ou à un service public d'avoir la possibilité d'atteindre concrètement l'individu situé à l'adresse indiquée.
 
-![Façade du bureau de poste de Taipei, 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
+![Extérieur du bureau de poste de Taipei, en 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_Image : Solomon203／[Page de fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
+_Image : Solomon203／[page de fichier Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 
 ## Une lettre sans numéro de porte
 

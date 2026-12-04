@@ -17,12 +17,16 @@ featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
 researchReport: 'reports/research/2026-08/台灣手語.md'
+image: '/article-images/culture/sign-language-teaching-taipei-2007.webp'
+imageCredit: 'Rico Shen / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007TaipeiOlympicDayRun_Deaflympics2009_SignLanguage.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/台灣手語.md'
-sourceCommitSha: '88c8f03b3'
-sourceContentHash: 'sha256:01678a90a6beb87a'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b51109d5c425b6fe'
 sourceBodyHash: 'sha256:4eaa3ae985aa0bf5'
-translatedAt: '2026-09-11T12:05:20+08:00'
+translatedAt: '2026-11-28T23:50:39.761413+00:00'
 ---
 
 # Taiwan Sign Language: From a Community Language in Schools for the Deaf to a Legally Recognized National Language
@@ -113,38 +117,38 @@ Institutional attempts are already appearing in educational settings. The Minist
 
 The tools listed in the National Language Policy also illustrate that language revitalization is not just about increasing class hours. It simultaneously requires surveys and databases so researchers and communities know where the language is being used; it requires protection for pre-school exposure to avoid children spending their early growth without complete language stimulation; it requires teaching materials, teachers, and curricula so the language is not locked in the single field of special education; and it requires writing references, digital input methods, online learning, and interpreter training so TSL can enter modern administrative and information environments[^7]. These works are interconnected: without corpora, teaching materials are hard to update; without teachers, curricula are hard to implement; without digital tools, the language is hard to see in daily messages.
 
-## Who Will Use TSL Next?
+## Who Will Use Taiwan Sign Language Next?
 
-![Sign language performance during the warm-up activities of the 2007 Taipei 101 Run-Up, showing that TSL can also become part of performance, sports, and group culture.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
+![A sign language performance during the 2007 Taipei 101 RunUp warm-up activity, showing that Taiwan Sign Language can also be part of performance, sports, and community culture.](https://commons.wikimedia.org/wiki/Special:FilePath/2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg?width=1280)
 
-_Figure: Rico Shen / Wikimedia Commons, CC BY-SA 4.0, 3.0, 2.5 Generic, 2.0 Generic, or 1.0 Generic; [Image Page](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [License Info](https://creativecommons.org/licenses/by-sa/4.0/). Unmodified image._
+_Photo: Rico Shen／Wikimedia Commons, CC BY-SA 4.0, 3.0, 2.5 Generic, 2.0 Generic or 1.0 Generic; [Image page](https://commons.wikimedia.org/wiki/File:2007Taipei101RunUp_WarmingUp_SignLanguagePerformance.jpg) · [Licensing information](https://creativecommons.org/licenses/by-sa/4.0/). Unmodified image._
 
-The significance of this photo lies not in decorating TSL as an event program, but in reminding us: Deaf culture is not only about the side that "needs assistance." Sign language can be a language class, public interpretation, but also performance, sports events, community gatherings, and creation. When cultural activities only place Deaf people in the position of being served, TSL is still narrowed. When Deaf people can become performers, organizers, and knowledge producers in their own language, the public space truly gains an expression method other than sound.
+The significance of this photo is not to decorate Taiwan Sign Language as an event program, but to remind us: Deaf culture does not only have a side that "needs assistance." Sign language can be a language class or public interpretation, but it can also be performance, sporting events, community gatherings, and creative works. When cultural activities only place Deaf people in the position of being served, Taiwan Sign Language is still diminished. Only when Deaf people can become performers, organizers, and knowledge producers using their own language does public space truly gain an expression beyond sound.
 
-If TSL is used only by Deaf people, and converted by a few interpreters at critical moments, its legal status will remain on paper. This is not because every hearing person must learn to fluency, but because language rights require multi-layered entry points: Deaf children must be able to access complete language early, parents must have affordable learning support, teachers must be able to teach in TSL, healthcare and public services must provide direct or reliable communication, and the general public must know they are not facing "people who cannot speak," but "people who use a different language."
+If Taiwan Sign Language is used only by Deaf people and then translated by a few interpreters at critical moments, its legal status will remain stuck on paper. This is not because every hearing person must learn to be fluent, but because language rights require multi-layered entry points: Deaf children must have early access to a complete language; parents must have affordable learning support; teachers must be able to teach using Taiwan Sign Language; medical and public services must provide direct or reliable communication; and the general public must know they are not facing "people who cannot speak," but people using a different language.
 
-The most powerful aspect of TSL’s story is precisely not that it was finally named a national language by the government, but that it had been alive for a long time before that naming. Two early schools gathered scattered children into a community; northern and southern dialects preserved the differences of educational networks; post-war language contact left new vocabulary; researchers, teachers, and the Deaf community then organized it into a language that can be learned, recorded, and inherited.
+The most powerful part of the story of Taiwan Sign Language is precisely not that it was finally named a national language by the government, but that it had already been living for a long time before being named. Two early schools gathered scattered children into communities; northern and southern dialects preserved differences in educational networks; post-war language contact left new vocabulary; and researchers, teachers, and the Deaf community organized it into a language that can be learned, recorded, and passed down.
 
-Thus, 2019 is not the starting point of TSL, but a belated public acknowledgment. The true endpoint will not be just one more interpreter beside a press conference. When TSL can appear in a Deaf child’s home and school before they are forced to wait until "adulthood" to learn language. When public agencies do not have to wait for major events to think of information equity. When research and teaching materials no longer treat Deaf people only as objects to be served, but acknowledge them as language users, teachers, and knowledge producers—only then will the "equality for all" in the law transform from text into life.
+Therefore, 2019 is not the starting point of Taiwan Sign Language, but a belated public recognition. The true endpoint will not be an extra interpreter standing next to a press conference. It will be when Taiwan Sign Language appears in a Deaf child's home and school before they are forced to wait until "growing up to learn a language." It will be when public agencies do not have to wait for major events to remember information equity. When research and teaching materials no longer treat Deaf people merely as objects of service, but recognize them as language users, teachers, and knowledge producers—only then will the "equality" in the law transform from legal text into lived reality.
 
-TSL is not a silent Taiwan. It simply reaches us through the eyes. Whether a society truly hears depends on whether it is willing to turn its own systems in that direction.
+Taiwan Sign Language is not a silent Taiwan. It simply reaches us through the eyes. Whether a society truly hears depends on whether it is willing to turn its own systems in that direction.
 
-[^1]: [Introduction to Taiwan Sign Language](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — National Chung Cheng University website related to TSL research, explaining the visual-gestural channel of sign language, its nature as a natural language, the Deaf community, and a brief history of TSL.
+[^1]: [Introduction to Taiwan Sign Language](https://taiwansign.ccu.edu.tw/p/404-1055-483.php?Lang=zh-tw) — Related websites for Taiwan Sign Language research at National Chung Cheng University, explaining the visual-gestural channel of sign language, its natural language characteristics, the Deaf community, and a brief history of Taiwan Sign Language.
 
-[^2]: [The Status of Taiwan Sign Language in Current Taiwanese Language Policies](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — A language policy article by Jane Tsay, explaining TSL grammar, Deaf children's language exposure, the 2020 questionnaire, and educational policies after the 2019 law.
+[^2]: [The Status of Taiwan Sign Language in Current Taiwanese Language Policies](https://taiwaninsight.org/2021/03/08/the-status-of-taiwan-sign-language-in-current-taiwanese-language-policies/) — A language policy article written by Jane Tsay, explaining the grammar of Taiwan Sign Language, language contact for Deaf children, 2020 surveys, and educational policies following the 2019 law.
 
-[^3]: [Taiwan Sign Language Research: An Historical Overview](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — A historical overview by Wayne H. Smith of the Institute of Linguistics, Academia Sinica, organizing the school origins of TSL, northern and southern dialects, post-war language contact, and research history.
+[^3]: [Taiwan Sign Language Research: An Historical Overview](https://www.ling.sinica.edu.tw/item/en?act=journal&code=download&article_id=155) — A historical overview from the Academia Sinica Institute of Linguistics by Wayne H. Smith, organizing the school origins, northern and southern dialects, post-war language contact, and research history of Taiwan Sign Language.
 
-[^4]: [In Silence, There Is Still a Way to Express Meaning: Hao-Yi Dyen's Pioneering Path in Sign Language Linguistics at Chung Cheng](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — A special article from _Humanities Island_ (Zhengwen Renwen Dao), introducing the research context of the Center for Sign Language Linguistics at National Chung Cheng University and the TSL Online Dictionary.
+[^4]: [Ways to Express Meaning Amidst Silence: Dai-Hao Yi Chung Cheng's Pioneering Path in Sign Language Linguistics](https://humanityisland.nccu.edu.tw/haoyi_tai_/) — A feature article from Politics University Island (政大人文島), introducing the research context of the Sign Language Linguistics Research Center at National Chung Cheng University and the online dictionary of Taiwan Sign Language.
 
-[^5]: [Promoting Taiwan Sign Language Workshops to Create a Friendly Learning Environment](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — A report from the Ministry of Education's Department of Elementary and Secondary Education on the sign language training, grammar, and Deaf culture workshops for teachers and staff of the National Tainan University Affiliated School for the Deaf.
+[^5]: [Promoting Taiwan Sign Language Workshops to Create a Friendly Learning Environment](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&sms=169B8E91BB75571F&s=427CD4A11DDA05C4) — A report from the K-12 Education Administration, Ministry of Education, regarding sign language training, grammar, and Deaf culture workshops for teachers and staff at the National Tainan University Affiliated School for the Deaf.
 
-[^6]: [Progress in Promoting National Language Development](https://www.ey.gov.tw/File/3793C13722880806) — Executive Yuan policy data, explaining the cross-ministerial division of labor in promoting national languages and directions for education, corpora, and revitalization.
+[^6]: [Status of National Language Development](https://www.ey.gov.tw/File/3793C13722880806) — Executive Yuan policy data explaining the division of labor among ministries for national language promotion, as well as directions for education, corpora, and revitalization.
 
-[^7]: [National Language Development Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — Full text from the Law Database of the Republic of China, including definitions of national languages, principles of equality, educational curricula, interpretation, teaching materials, and competency certification regulations.
+[^7]: [National Languages Development Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170143) — Full text from the National Law Database, including definitions of national languages, principles of equality, educational curricula, interpretation, teaching materials, and certification regulations.
 
-[^8]: [National languages development plan](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — Executive Yuan English policy page, explaining the policy directions of the 2022–2026 National Language Overall Development Plan and the cross-ministerial promotion framework.
+[^8]: [National languages development plan](https://english.ey.gov.tw/News3/9E5540D592A5FECD/0ce73bb5-0330-4491-9fdb-9eb06f7114d3) — The Executive Yuan English policy page, explaining the policy direction and inter-ministerial implementation framework for the 2022–2026 National Language Overall Development Plan.
 
-[^9]: [Taiwan Sign Language](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — A linguistic chapter by James Tai and Jane Tsay, organizing the northern and southern dialects of TSL, Signed Chinese, educational language contact, standardization, and Deaf community participation.
+[^9]: [Taiwan Sign Language](https://taiwansign.ccu.edu.tw/var/file/55/1055/img/2015_Tai_Tsay_Taiwan_Sign_Language.pdf) — A linguistics chapter by James Tai and Jane Tsay, organizing the northern and southern dialects of Taiwan Sign Language, Signed Chinese, educational language contact, standardization, and Deaf community participation.
 
-[^10]: [Deaf Education in Taiwan: History, Policies, Practices, and Outcomes](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — A book chapter page by Chun-Jung Liu, Hsiu Tan Liu, and Jean F. Andrews, organizing the historical stages, policies, classroom methods, and home/school language environments of Taiwan's Deaf education.
+[^10]: [Deaf Education in Taiwan: History, Policies, Practices, and Outcomes](https://books.google.com/books?id=6x2DDwAAQBAJ&pg=PA239) — A book chapter page by Chun-Jung Liu, Hsiu Tan Liu, and Jean F. Andrews, organizing the historical stages, policies, classroom methods, and home/school language environments of Deaf education in Taiwan.

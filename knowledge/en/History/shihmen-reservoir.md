@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/shimen-dam-overlook.webp'
+imageCredit: 'Ken Marshall / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg'
 rationale:
   why_this_hook: '用水壩、檔案與移民安置把戰後現代化從宏大工程拉回土地與日常生活。'
   whats_excluded: '不重寫臺灣水利史、桃園所有埤塘或石門水庫今日營運，只聚焦 1902 至 1964 年的構想、建設與移民代價。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'History/石門水庫.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:d8b88408a353bacc'
 sourceBodyHash: 'sha256:6772a9de43938945'
-translatedAt: '2026-09-11T04:08:55+08:00'
+translatedAt: '2026-11-28T22:04:24.932626+00:00'
 ---
 
 > **30-Second Overview:** In April 1954, the Shimen Reservoir Design Committee was established, bringing Taoyuan Plateau’s water scarcity, the post-war government’s fiscal difficulties, and US aid technology into a single engineering blueprint. On June 14, 1964, the reservoir was completed, becoming Taiwan’s first multi-purpose reservoir. It supplied irrigation and public water, but also bore the engineers’ debates, foreign consultants’ contracts, the relocation of residents in the submerged zone, and the state’s choices on water allocation. This article treats the reservoir as a historical site where engineering, administration, and local life intersect. [^1] [^2] [^3]

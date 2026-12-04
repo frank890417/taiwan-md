@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taipei-railway-workshop-front.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Railway_Workshop_front_view_20100618.jpg'
 readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家鐵道博物館.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:1c8f6297e9dffc4e'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:b5d3f9d97da3ea9e'
 sourceBodyHash: 'sha256:4502c5630968c2b9'
-translatedAt: '2026-11-05T05:49:59+08:00'
+translatedAt: '2026-11-28T22:18:04.508394+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Das 1930 gegründete und 1935 in Betrieb genommene Taipeh-Werkstatt war einst für Wartung, Montage und Instandhaltung taiwanischer Schienenfahrzeuge zuständig. Nach 2012 zogen die Züge ab, doch dieses rund 17 Hektar große Industriegelände verschwand nicht mit ihnen. 2015 wurde das gesamte Areal als nationales Denkmal ausgewiesen, 2025 eröffnete das Nationale Eisenbahnmuseum seine erste Phase. Hier geht es nicht nur um alte Lokomotiven, sondern darum, wie Werkhallen, Werkzeuge, Waschräume und Arbeitsfertigkeiten gemeinsam die Bewegungsgeschichte einer Insel bewahren.
+> **30-Sekunden-Überblick:** Die 1930 gegründete und 1935 in Betrieb genommene Taipeh-Eisenbahnwerkstatt war einst für die Wartung, Montage und Instandhaltung der Schienenfahrzeuge in Taiwan zuständig. Nach 2012 wurden die Züge abgezogen, doch dieses fast 17 Hektar große Industriegelände verschwand nicht einfach. Im Jahr 2015 wurde das gesamte Areal zum nationalen Denkmal erklärt, und 2025 eröffnete es in der ersten Phase als Nationales Eisenbahnmuseum. Hier geht es nicht nur darum, alte Züge zu sehen, sondern auch darum, wie Werkshallen, Werkzeuge, Badehäuser und handwerkliche Techniken gemeinsam die Mobilitätsgeschichte einer Insel bewahren.
 
-1930 begann der Bau der Taipeh-Eisenbahnwerkstatt im Gebiet von Songshan. 1935 wurde sie offiziell in Betrieb genommen. Es war kein für Besucher konzipiertes Gebäude, sondern eine Fabrik, die existierte, damit Züge pünktlich wieder auf die Schienen kamen. Damals lag der Schwerpunkt des Werksgeländes auf Wartung, Montage, Instandhaltung und Reparatur; später wurde es zu einer der größten und ältesten noch erhaltenen Schienenfahrzeug-Reparaturwerkstätten Taiwans.[^1]
+Im Jahr 1930 begannen die Bauarbeiten der Taipeh-Eisenbahnwerkstatt im Gebiet von Songshan. Die offizielle Inbetriebnahme erfolgte 1935. Es war kein Gebäude, das für Besucher entworfen wurde, sondern eine Fabrik, deren Existenzberechtigung darin bestand, dafür zu sorgen, dass Züge pünktlich wieder auf die Gleise zurückkehrten. Damals lag der Schwerpunkt des Geländes auf Wartung, Montage, Instandhaltung und Reparatur; später wurde es zu einer der größten und geschichtlich bedeutendsten Werkstätten für Schienenfahrzeuge, die in Taiwan existieren. [^1]
 
-Nach 2012 zog sich die Taipeh-Werkstatt schrittweise aus ihrer ursprünglichen Aufgabe zurück; die offizielle englischsprachige Geschichtsseite verzeichnet die Verlegung als Ende 2013 abgeschlossen. Forschende ordnen diese Verlegung in den Kontext der Modernisierung der Taiwanischen Eisenbahnverwaltung (TRA) und der Inbetriebnahme des Fahrzeugdepots Fugang ein.[^2] Die Züge fuhren weg, zurück blieb ein rund 17 Hektar großes Industriegelände sowie die über Jahrzehnte der Arbeit hinterlassenen Abnutzungsspuren, Ölflecken, Gleise, Maschinen und Lebenseinrichtungen.[^3]
+Nach 2012 zog sich die Taipeh-Eisenbahnwerkstatt schrittweise aus ihren ursprünglichen Aufgaben zurück; laut der offiziellen englischsprachigen Geschichtsseite wurde der Umzug Ende 2013 abgeschlossen. Forscher ordnen diesen Umzug im Kontext der Modernisierung der Taiwan Railways und der Inbetriebnahme des Fu-Kuan-Fahrzeugdepots ein. [^2] Die Züge sind weg, zurück bleibt ein fast 17 Hektar großes Industriegelände sowie die Spuren jahrzehntelanger Arbeit in Form von Abnutzungen, Ölflecken, Gleisen, Maschinen und sanitären Einrichtungen. [^3]
 
-> 📝 **Kuratorische Notiz:** Was man in einem Eisenbahnmuseum am leichtesten sieht, ist die Lokomotive; was man am leichtesten vergisst, sind die Menschen, die sie am Laufen hielten. Die Taipeh-Werkstatt kehrt die Betrachtungsreihenfolge um: erst die Werkstatt anschauen, dann den Zug verstehen.
+> 📝 **Notiz der Kuratoren:** In einem Eisenbahnmuseum sind die Lokomotiven am leichtesten zu sehen, während die Menschen, die diese Lokomotiven erst fahrbereit machten, am leichtesten vergessen werden. Die Taipeh-Eisenbahnwerkstatt kehrt die Reihenfolge des Betrachtens um: Zuerst betrachtet man die Werkstatt, um dann den Zug zu verstehen.
 
 ## Nicht nur Züge in Vitrinen stellen
 

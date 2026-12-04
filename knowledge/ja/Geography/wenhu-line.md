@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-18T00:52:59+08:00'
+translatedAt: '2026-11-28T22:47:03.380793+00:00'
 ---
 
 > **30秒の概観：** 文湖線は今日、台北市民に馴染みのある茶色い路線ですが、その前身である木柵線は開通前に火災警報、タイヤの破裂、帽梁の亀裂、そして信頼の危機を経験しました。本稿は1996年の最初の地下鉄から始まり、外国製システムがメーカーからの撤退後、台湾のチームによって再解釈され、保守され、最終的に毎日の都市を通過するインフラストラクチャへと変わっていった過程を追跡します。焦点は「最初の地下鉄」という栄光のレッテルにあるのではなく、一つの公共システムがいかにして失敗から得た知識を次の列車に引き継いだかという点にあります。

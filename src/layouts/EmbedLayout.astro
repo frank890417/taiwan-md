@@ -1,0 +1,187 @@
+---
+/**
+ * EmbedLayout — 內嵌板外殼（/embed/<topic>/<tool-slug>/，專題共用契約 v1 第 4 節 (c)）。
+ *
+ * 給別人用 iframe 嵌進自己網站的極簡頁：只有工具本體、一行資料來源、
+ * 一行連回單獨頁的 Taiwan.md。沒有站頭站尾、沒有追蹤碼、不載 justfont。
+ *
+ *   - noindex，canonical 指向單獨頁。
+ *   - ?theme=light|dark 固定主題；沒帶就跟系統（prefers-color-scheme）。
+ *   - 高度變化時 parent.postMessage({ type: 'twmd-embed-height', height }, '*')。
+ *
+ * 用法（src/pages/embed/<topic>/<tool-slug>.astro）：
+ *   <EmbedLayout title="房貸試算" lang={lang}
+ *     canonical="https://taiwan.md/housing/mortgage-calculator/"
+ *     sourceNote="資料：中央銀行，截至 2026-09">
+ *     <MortgageCalculator lang={lang} variant="embed" />
+ *   </EmbedLayout>
+ *
+ * 注意：內容不要包 <main>。global.css 給 main 設了 min-height: calc(100vh - 60px)，
+ * 在 iframe 裡會讓回報的高度跟著外框一路長高。
+ */
+import '../styles/global.css';
+import '../styles/embed-layout.css';
+import type { Lang } from '../config/languages';
+import { getLanguage } from '../config/languages';
+import { useTopicsT } from '../i18n/topics';
+import { uiDir } from '../utils/topics/ui-dir';
+import { withBrand } from '../utils/pageTitle';
+import { absoluteUrl } from '../utils/tools/jsonld';
+import { EMBED_MESSAGE_TYPE } from '../utils/tools/embed';
+import { useEmbedT } from '../i18n/embed';
+import identity from '../data/brand/identity.json';
+
+export interface Props {
+  /** 工具名稱，寫進 <title>。 */
+  title: string;
+  lang: Lang;
+  /** 單獨頁完整網址（也接受 / 開頭的站內路徑，會補成 https://taiwan.md/...）。 */
+  canonical: string;
+  /** 底部一行「資料來源與截止日期」。 */
+  sourceNote?: string;
+  /**
+   * 內容由瀏覽器端依網址參數決定的殼頁（/embed/card/、/embed/term/、/embed/stat/）。
+   * 開了之後出處列一定會輸出（沒內容時 hidden），殼頁用 data-embed-source／
+   * data-embed-open 改出處文字與「連回原頁」網址。既有工具內嵌板不傳，外觀不變（出處文字多包一層 span）。
+   */
+  dynamic?: boolean;
+}
+
+const { title, lang, canonical, sourceNote, dynamic = false } = Astro.props;
+const t = useTopicsT(lang);
+const ui = uiDir(lang);
+const dir = getLanguage(lang)?.dir ?? 'ltr';
+const canonicalUrl = absoluteUrl(canonical);
+// 「嵌入到你的網站」：在別人網站上看到這張卡／這個工具的人，也能一路嵌下去。
+// 工具內嵌板：/embed/?tool=<中文版內嵌板路徑>；內容小卡（dynamic）由殼頁在 client 端改成
+// ?p= / ?term= / ?stat=（runtime.ts finishCard）。
+const toolPath = Astro.url.pathname.replace(
+  /^\/[a-z]{2}(?:-[A-Z]{2})?\/(?=embed\/)/,
+  '/',
+);
+const selfEmbedHref = absoluteUrl(
+  dynamic ? '/embed/' : `/embed/?tool=${encodeURIComponent(toolPath)}`,
+);
+const selfEmbedLabel = useEmbedT(lang)('self.embed');
+// 底部的島形標誌：直接用識別系統 SSOT（identity.json 的 px32 小尺寸版本）畫，
+// 橫條用文字色、t=1 那條用臺灣青；深淺色跟著 --id-* 自動換，不必兩張圖。
+// 16px 以下時大標誌的細條會糊成一條斜線，所以用專為小尺寸設計的 32 格版本。
+const markRects = (
+  identity as {
+    px32: { x: number; y: number; w: number; h: number; t: number }[];
+  }
+).px32;
+---
+
+<!doctype html>
+<html lang={lang} dir={dir} data-embed-sheet={dynamic ? '' : undefined}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>{withBrand(title)}</title>
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script is:inline>
+      (function () {
+        try {
+          var html = document.documentElement;
+          var theme = new URLSearchParams(location.search).get('theme');
+          var mq = window.matchMedia
+            ? window.matchMedia('(prefers-color-scheme: dark)')
+            : null;
+          var apply = function (dark) {
+            if (dark) html.setAttribute('data-theme', 'dark');
+            else html.removeAttribute('data-theme');
+          };
+          if (theme === 'dark' || theme === 'light') {
+            apply(theme === 'dark');
+          } else {
+            apply(!!(mq && mq.matches));
+            if (mq && mq.addEventListener) {
+              mq.addEventListener('change', function (e) {
+                apply(e.matches);
+              });
+            }
+          }
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class:list={['tf-embed', dynamic && 'tf-embed--sheet']}>
+    <div class="tf-embed-frame">
+      <div class="tf-embed-body">
+        <slot />
+      </div>
+      <footer class="tf-embed-foot">
+        <a
+          class="tf-embed-brand"
+          data-embed-open
+          href={canonicalUrl}
+          target="_blank"
+          rel="noopener"
+          aria-label={t('embed.footer.open')}
+          title={t('embed.footer.open')}
+        >
+          <svg
+            class="tf-mark"
+            viewBox="8 4 15 25"
+            width="12"
+            height="20"
+            aria-hidden="true"
+            shape-rendering="crispEdges"
+          >
+            {
+              markRects.map((r) => (
+                <rect
+                  x={r.x}
+                  y={r.y}
+                  width={r.w}
+                  height={r.h}
+                  class={r.t ? 'tf-mark-tropic' : undefined}
+                />
+              ))
+            }
+          </svg>
+          <span>Taiwan.md</span>
+        </a>
+        {
+          (sourceNote || dynamic) && (
+            <p class="tf-embed-source" hidden={!sourceNote}>
+              <span class="tf-embed-source-label" dir={ui.dir} lang={ui.lang}>
+                {t('embed.footer.source')}
+              </span>
+              <span data-embed-source>{sourceNote}</span>
+            </p>
+          )
+        }
+        <a
+          class="tf-embed-self"
+          data-embed-self
+          href={selfEmbedHref}
+          target="_blank"
+          rel="noopener">⧉ {selfEmbedLabel}</a
+        >
+      </footer>
+    </div>
+    <script is:inline define:vars={{ messageType: EMBED_MESSAGE_TYPE }}>
+      (function () {
+        if (window.parent === window) return;
+        var last = 0;
+        var send = function () {
+          var h = Math.ceil(document.body.getBoundingClientRect().height);
+          if (!h || h === last) return;
+          last = h;
+          window.parent.postMessage({ type: messageType, height: h }, '*');
+        };
+        if (typeof ResizeObserver === 'function') {
+          new ResizeObserver(send).observe(document.body);
+        } else {
+          window.addEventListener('resize', send);
+        }
+        window.addEventListener('load', send);
+        send();
+      })();
+    </script>
+  </body>
+</html>

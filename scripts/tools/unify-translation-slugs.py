@@ -24,13 +24,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LANGS = ["en", "ja", "ko", "es", "fr"]
-CAT_SLUG = {
-    "History": "history", "Geography": "geography", "Culture": "culture",
-    "Food": "food", "Art": "art", "Music": "music", "Technology": "technology",
-    "Nature": "nature", "People": "people", "Society": "society",
-    "Economy": "economy", "Lifestyle": "lifestyle", "About": "about",
-    "Resources": "resources",
-}
+# 分類資料夾 → 網址 slug：src/config/categories.json；Resources 不是文章分類，只在這裡補
+sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
+CAT_SLUG = {**FOLDER_TO_CATEGORY, "Resources": "resources"}
 
 
 def tokens(slug):

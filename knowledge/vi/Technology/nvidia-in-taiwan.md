@@ -24,11 +24,13 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-06/NVIDIA在台灣.md'
 relatedDiary: ['2026-06-22-143854-nvidia-taiwan']
 image: '/article-images/technology/computex-jensen-huang-2016.webp'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Technology/NVIDIA在台灣.md'
-sourceCommitSha: '1ec0df23b'
-sourceContentHash: 'sha256:533b8db87f48f6de'
-sourceBodyHash: 'sha256:8a6bcaa4a83cff70'
-translatedAt: '2026-11-02T04:12:48.672585+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:6b7167435cce6612'
+sourceBodyHash: 'sha256:fbb78c00e4d22a5b'
+translatedAt: '2026-12-02T10:42:48.018855+00:00'
 ---
 
 # NVIDIA tại Đài Loan: Công ty đắt giá nhất thế giới, nhưng không tự sản xuất một con chip nào
@@ -254,35 +256,35 @@ Nhưng có một điều đáng suy ngẫm khác: Thông tấn xã Trung ương 
 
 > 📝 **Ghi chú của biên tập viên**: Sự im lặng này đã tiết lộ vị thế thực sự của quyền lực. Trung Quốc cần chip của NVIDIA, vì vậy ngay cả khi Jensen Huang nói những lời mà Bắc Kinh không thể chấp nhận nhất, truyền thông đại lục vẫn chọn cách không đưa tin, không phóng đại, vì sợ làm tổn hại đến mối quan hệ với "giáo chủ AI" này. Có một câu nói lưu truyền rất rộng rãi — Trung Quốc cần NVIDIA, nhưng NVIDIA không cần Trung Quốc[^65]. Trong mối quan hệ này, ngay cả thị trường khổng lồ bên kia eo biển cũng đang bị kẹt cổ bởi chuỗi cung ứng của một công ty Hoa Kỳ ở một mức độ nào đó. Đây chính là vị thế kỳ lạ của hòn đảo Đài Loan: toàn thế giới, bao gồm cả bên muốn thay đổi vị thế của nó nhất, đều không thể tách rời những con chip được làm ra tại đây. Chỉ có điều, "thế giới không thể thiếu bạn" và "vì thế mà bạn an toàn, bạn có quyền quyết định" vẫn là hai chuyện hoàn toàn khác nhau. Tác giả không đưa ra kết luận chính trị thay cho Đài Loan, nhưng bản thân sự giằng co này xứng đáng để mỗi độc giả tự mình cân nhắc.
 
-## Không thể tách rời, không đồng nghĩa với việc có quyền quyết định
+## Không thể thiếu, không đồng nghĩa với việc có quyền quyết định
 
-Quay trở lại với bức tường logo của 55 công ty đó.
+Quay trở lại bức tường logo của 55 công ty đó.
 
-Mỗi cái tên trên bức tường đều là thật: họ chính là thực thể vật chất của cuộc cách mạng AI toàn cầu; nếu không có họ, một NVIDIA trị giá 5 nghìn tỷ USD cũng không thể giao ra nổi dù chỉ một con chip. Sự không thể thay thế này là một sự thật kỹ thuật, không phải là phép tu từ. Đài Loan hoàn toàn có lý do để tự hào về điều đó.
+Mỗi cái tên trên tường đều là thật: chúng chính là thực thể vật chất của cuộc cách mạng AI toàn cầu; nếu không có chúng, một NVIDIA trị giá 5 nghìn tỷ USD cũng không thể giao nổi dù chỉ một con chip. Sự không thể thay thế này là một sự thật kỹ thuật, không phải là phép tu từ. Đài Loan hoàn toàn có quyền tự hào về điều đó.
 
-Tuy nhiên, nhìn lại cả hành trình này, hào quang, định giá và quyền quyết định lại nằm trong tay những người tạo ra bức tường đó; còn biên lợi nhuận gộp 5%, nguồn điện nước bị vắt kiệt, giá nhà bị đẩy lên cao đến mức không thể mua nổi, và rủi ro chiến tranh đang đè nặng lên hòn đảo này, lại thuộc về những cái tên trên bức tường. Đài Loan đang nắm giữ chiếc công tắc mà cả thế giới không thể tắt đi, nhưng điều đó không đồng nghĩa với việc có quyền quyết định. Hơn nữa, quân bài này còn có một "hạn sử dụng" được ghi vào khoảng năm 2028.
+Nhưng nhìn lại cả chặng đường này, hào quang, định giá và quyền quyết định đều nằm trong tay những người tạo ra bức tường đó; còn biên lợi nhuận gộp 5%, nguồn điện nước bị rút cạn, giá nhà bị đẩy lên cao đến mức không thể mua nổi, và rủi ro chiến tranh treo lơ lửng trên đảo, lại đè nặng lên những cái tên trên bức tường. Đài Loan đang nắm giữ chiếc công tắc mà cả thế giới không thể tắt đi, nhưng điều đó không đồng nghĩa với việc có quyền quyết định. Và quân bài này còn có một "hạn sử dụng" được ghi vào khoảng năm 2028.
 
-Không phải Đài Loan không hành động: Lại Thanh Đức (Lai Ching-te) đã đề xuất vào năm 2025 về việc đưa Đài Loan trở thành "trung tâm tính toán top 5 toàn cầu" và phát triển "AI chủ quyền" [^66]; Foxconn đang xây dựng một siêu máy tính quốc gia tại Cao Hùng sử dụng 10.000 chip Blackwell [^67]; "Mười đại công trình mới về AI" của Hành chính viện dự kiến đầu tư hơn 100 tỷ NT$, với mục tiêu đạt giá trị sản lượng 15 nghìn tỷ NT$ [^68]. Đây là tham vọng chuyển mình từ việc "gia công cho người khác" sang "tính toán cho chính mình": leo lên một bậc từ đáy của đường cong nụ cười.
+Đài Loan không phải là không hành động: Lại Thanh Đức (Lai Ching-te) đã đề xuất vào năm 2025 về việc đưa Đài Loan trở thành "một trong năm trung tâm tính toán lớn nhất toàn cầu" và phát triển "AI chủ quyền"[^66]; Foxconn đang xây dựng một siêu máy tính quốc gia tại Cao Hùng sử dụng 10.000 chip Blackwell[^67]; "Mười đại công trình mới về AI" của Hành chính viện dự kiến đầu tư hơn 100 tỷ NT$, với mục tiêu đạt giá trị sản lượng 15 nghìn tỷ NT$[^68]. Đây là tham vọng chuyển mình từ việc "gia công cho người khác" sang "tự tính toán cho chính mình": leo lên một nấc trên từ đáy của đường cong cười (smile curve).
 
-Chỉ có điều con đường này còn rất xa: mô hình ngôn ngữ riêng của Đài Loan là TAIDE mới chỉ được ví như "học sinh trung học", trong khi các ông lớn quốc tế đã đạt trình độ "nghiên cứu sinh" [^69]. Chính phủ Hàn Quốc mua đứt một lúc 260.000 GPU, trong khi phía Đài Loan vẫn còn đang giằng co về một mảnh đất hay một khoản tiền bồi thường chấm dứt hợp đồng [^70]. Từ việc nhận được một cuộc điện thoại của Trương Trung Mưu (Morris Chang) cho đến việc tiếp nhận năng lực tính toán của cả thế giới, Đài Loan đã mất gần 30 năm để đứng được lên bức tường đó. Nhưng đứng trên bức tường và cầm lấy cây bút viết lên đó lại là hai chuyện hoàn toàn khác nhau.
+Chỉ là con đường này còn rất xa: mô hình ngôn ngữ riêng của Đài Loan là TAIDE mới chỉ được ví như "học sinh trung học", trong khi các ông lớn quốc tế đã đạt đến trình độ "nghiên cứu sinh"[^69]. Chính phủ Hàn Quốc mua một lúc 260.000 GPU, trong khi phía Đài Loan vẫn đang giằng co về một mảnh đất hay một khoản tiền bồi thường chấm dứt hợp đồng[^70]. Từ việc nhận được một cuộc điện thoại của Trương Trung Mưu (Morris Chang) cho đến việc tiếp nhận năng lực tính toán của cả thế giới, Đài Loan đã mất gần ba mươi năm để đứng được lên bức tường đó. Nhưng đứng trên tường và cầm lấy cây bút viết lại là hai việc hoàn toàn khác nhau.
 
-Bức tường đó sẽ còn tiếp tục tỏa sáng: tại kỳ Computex tới, phía sau lưng Jensen Huang sẽ xuất hiện thêm nhiều logo hơn nữa. Năm 2026, ông tiết lộ rằng chi tiêu hàng năm của NVIDIA tại Đài Loan đã đạt khoảng 150 tỷ USD, trong khi 5 năm trước chỉ từ 10 đến 15 tỷ USD [^71]. Câu hỏi "Đài Loan có quan trọng không" vốn đã có câu trả lời từ lâu. Điều Đài Loan cần trả lời là một câu hỏi khó hơn: Khi cả thế giới không thể tách rời những gì bạn làm, làm thế nào để sự "không thể tách rời" đó dần trở thành quyền "quyết định".
+Bức tường đó sẽ còn tiếp tục tỏa sáng: tại kỳ Computex tới, phía sau lưng Jensen Huang sẽ xuất hiện thêm nhiều logo hơn nữa. Năm 2026, ông tiết lộ rằng chi tiêu hàng năm của NVIDIA tại Đài Loan đã đạt khoảng 150 tỷ USD, trong khi năm năm trước chỉ từ 10 đến 15 tỷ USD[^71]. Câu hỏi "Đài Loan có quan trọng không" vốn đã có câu trả lời từ lâu. Điều Đài Loan cần trả lời là một câu hỏi khó hơn: Khi cả thế giới không thể thiếu những gì bạn làm, làm thế nào để sự "không thể thiếu" đó dần trở thành quyền "quyết định".
 
-Những cái tên trên tường ngày càng nhiều lên. Liệu người cầm bút có đổi thành chính mình hay không — cây bút này, Đài Loan mới chỉ vừa bắt đầu chạm tới.
+Những cái tên trên tường ngày càng nhiều. Liệu người cầm bút có đổi thành chính mình hay không — cây bút này, Đài Loan mới chỉ vừa bắt đầu chạm tới.
 
 ---
 
 **Đọc thêm**:
 
-- [Jensen Huang: Từ cậu thiếu niên quét dọn đến "giáo chủ áo da" của đế chế 5 nghìn tỷ USD](/vi/people/jensen-huang) — Tiểu sử cá nhân của nhà sáng lập NVIDIA, bài viết này chỉ điểm qua, câu chuyện về quê hương Đài Nam và quá trình trưởng thành của ông nằm ở đây.
-- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Tại sao Đài Loan có thể trở thành trung tâm sản xuất chip toàn cầu, bối cảnh đầy đủ hơn về chuỗi cung ứng được thảo luận trong bài này.
-- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — "Ngọn núi bảo vệ quốc gia" chuyên sản xuất mọi con chip cho NVIDIA, và mặt trái khi nó bị vắt kiệt nguồn lực.
-- [Trương Trung Mưu: Người nhận bức thư đó, và đế chế đúc chip mà ông đã tạo dựng](/vi/people/tsmc-morris-chang) — Người nhận được bức thư của Jensen Huang vào năm 1996, nhà sáng lập TSMC.
-- [Computex: Triển lãm máy tính tại Đài Bắc, làm thế nào trở thành lễ khai mạc của AI toàn cầu](/vi/technology/computex) — Sân khấu nơi bức tường logo tỏa sáng, sân nhà thường niên của ngành công nghệ Đài Loan.
-- [Ngành công nghiệp trí tuệ nhân tạo AI](/vi/technology/artificial-intelligence-industry) — Từ sản xuất chip NVIDIA đến xây dựng hệ sinh thái AI, vị thế của Đài Loan trong làn sóng AI.
-- [Phát triển AI tại Đài Loan và chiến lược tương lai](/vi/technology/artificial-intelligence-development-strategy) — AI chủ quyền, TAIDE và tham vọng quốc gia của Đài Loan trong việc leo lên từ gia công.
-- [Kể chuyện công nghệ Đài Loan: Chip 100 điểm, micro 60 điểm](/vi/technology/taiwan-tech-storytelling) — Hai cách nói về cùng một con chip: Giá trị thặng dư từ câu chuyện mà NVIDIA kiếm được, ngành công nghệ Đài Loan phải học hỏi như thế nào.
-- [Doanh nghiệp Đài Loan: Foxconn](/vi/economy/foxconn-precision-industry) — Gã khổng lồ gia công lắp ráp 40% tủ rack AI toàn cầu, bàn tay lớn nhất nằm ở đáy đường cong nụ cười.
+- [Jensen Huang: Từ cậu thiếu niên quét dọn đến giáo chủ áo da của đế chế 5 nghìn tỷ USD](/vi/people/jensen-huang) — Tiểu sử cá nhân của nhà sáng lập NVIDIA, bài viết này chỉ điểm qua, câu chuyện về quê hương Đài Nam và quá trình trưởng thành của ông nằm ở đây
+- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Tại sao Đài Loan có thể trở thành trung tâm sản xuất chip toàn cầu, bối cảnh đầy đủ hơn về chuỗi cung ứng được thảo luận trong bài này
+- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — "Ngọn núi bảo vệ quốc gia" chuyên sản xuất mọi con chip cho NVIDIA, và mặt trái khi nó bị rút cạn nguồn lực
+- [Trương Trung Mưu: Người nhận lá thư đó, và đế chế đúc wafer mà ông đã xây dựng](/vi/people/tsmc-morris-chang) — Người nhận được lá thư của Jensen Huang vào năm 1996, nhà sáng lập TSMC
+- [Computex: Ba triển lãm máy tính quốc tế lớn thì thu về hai, cái còn lại nằm ở Đài Bắc](/vi/technology/computex) — Trước đây NVIDIA chỉ chiếm một góc nhỏ tại gian hàng của các đối tác, nhưng chính những nhà máy Đài Loan đứng sau các gian hàng đó mới là những người mà các CEO phải đến gặp hàng năm tại Đài Bắc
+- [Ngành công nghiệp trí tuệ nhân tạo AI](/vi/technology/artificial-intelligence-industry) — Từ sản xuất chip NVIDIA đến xây dựng hệ sinh thái AI, vị thế của Đài Loan trong làn sóng AI
+- [Phát triển trí tuệ nhân tạo và chiến lược tương lai của Đài Loan](/vi/technology/artificial-intelligence-development-strategy) — AI chủ quyền, TAIDE và tham vọng quốc gia của Đài Loan trong việc leo lên từ gia công
+- [Kể chuyện công nghệ Đài Loan: Chip 100 điểm, micro 60 điểm](/vi/technology/taiwan-tech-storytelling) — Hai cách nói về cùng một con chip: Làm thế nào để ngành công nghệ Đài Loan học được phần giá trị thặng dư từ câu chuyện mà NVIDIA kiếm được
+- [Doanh nghiệp Đài Loan: Foxconn](/vi/economy/foxconn-precision-industry) — Gã khổng lồ gia công lắp ráp 40% tủ rack AI toàn cầu, bàn tay lớn nhất nằm ở đáy đường cong cười
 
 ## Nguồn ảnh
 

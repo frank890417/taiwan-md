@@ -75,13 +75,12 @@ from lib.sense_client import load_env, ga_run, SERVICE_ACCOUNT_FILE, ENV_FILE  #
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 TRANSACTIONS_PATH = REPO_ROOT / "data" / "supporters" / "transactions.json"
 
-# 階段 1：文章路徑分類，跟 fetch-ga4.py 的 ARTICLE_CATEGORIES 同一套 SSOT
-# （沒有共用 import 是因為 fetch-ga4.py 沒把它拆成 importable 常數；
-# 兩邊要改記得一起改）。
-ARTICLE_CATEGORIES = (
-    "food|culture|history|society|nature|technology|"
-    "economy|lifestyle|people|geography|art|music"
-)
+# 階段 1：文章路徑分類，跟 fetch-ga4.py 一樣讀 src/config/categories.json 的內容分類
+# （不含 about）。2026-12-02 前兩邊各寫一份且都漏了 politics。
+sys.path.insert(0, str(REPO_ROOT / "scripts" / "tools" / "lib"))
+from categories import CONTENT_CATEGORY_SLUGS  # noqa: E402
+
+ARTICLE_CATEGORIES = "|".join(CONTENT_CATEGORY_SLUGS)
 ARTICLE_PATH_REGEX = rf"^/(en/|ja/|ko/|es/|fr/)?({ARTICLE_CATEGORIES})/[^/]+/?$"
 
 # 階段 2：簽名檔區塊的 section dimension 值

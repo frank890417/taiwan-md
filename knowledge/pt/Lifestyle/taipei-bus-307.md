@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/capital-bus-route-307.webp'
+imageCredit: '捷利 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8BEAA-150_307.jpg'
 rationale:
   why_this_hook: '用不用上高速公路的反差，寫一條留在地面卻跨越雙北生活圈的公車。'
   whats_excluded: '不把 307 寫成單純路線百科，也不把所有乘客都概括成同一種童年。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-11-28T23:06:04.441649+00:00'
 ---
 
 ![2013 年行駛 307 路線的首都客運 027-U5](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

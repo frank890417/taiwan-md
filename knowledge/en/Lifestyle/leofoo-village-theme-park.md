@@ -21,13 +21,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-11T03:33:23+08:00'
+translatedAt: '2026-11-28T21:03:12.385713+00:00'
 ---
 
 > **30-Second Overview:** In 1979, Leofoo Village began as a 73-hectare free-range wildlife park in Guansi, Hsinchu. In the 1990s, four exotic-themed villages, roller coasters, and a water park were added, placing animal viewing, the pursuit of weightlessness, and family vacations on the same itinerary. Its most counterintuitive feature is this: the more successfully a park turns life into a journey, the less it can manage itself solely by the standards of amusement facilities.

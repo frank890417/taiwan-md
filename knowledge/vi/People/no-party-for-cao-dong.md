@@ -1,74 +1,69 @@
 ---
-title: 'Cao Đông Không Có Tiệc: Từ con phố Cao Đông trên Dương Minh Sơn đến hai lần Giải Âm Nhạc Kim Khúc Đội Nhạc xuất sắc nhất trong mười hai năm'
-description: 'Năm 2017, tại Giải Âm Nhạc Kim Khúc lần thứ 28, một ban nhạc bốn người tự chi phí sản xuất 2.000 đĩa CD áp đảo đánh bại ban Five May để giành ba giải. Họ biến mất trong bảy năm, vượt qua sự ra đi của trống thủ Phàm Phàm năm 2021 tại khách sạn cách ly và hai năm im lặng. Năm 2023, họ trở lại với album Phá Ngói Hợp, năm 2024 tại Giải Âm Nhạc Kim Khúc lần thứ 35 giành ba giải, người quản lý đảm nhận lời: \"Cao Đông Không Có Tiệc không bao giờ chỉ là bốn người đứng trên sân khấu.\"'
+title: 'No Party for Cao Dong: Hành trình 12 năm từ phố Cao Đông ở Dương Minh Sơn đến hai giải Nhóm nhạc xuất sắc nhất tại Golden Melody Awards'
+description: 'Ban nhạc indie bốn thành viên được thành lập vào năm 2012 tại phố Cao Đông, núi Dương Minh, Đài Bắc. Năm 2016, họ tự bỏ kinh phí sản xuất 2.000 bản CD thủ công mang tên "Sửu Nô Nhi" và bán hết sạch chỉ trong ba ngày. Năm 2017, với ca khúc "Đại Phong Xuy", nhóm đã đánh bại áp đảo nhóm Mayday ngay từ vòng đầu tiên để giành được ba giải Golden Melody. Năm 2021, tay trống Phàm Phàm qua đời tại khách sạn cách ly phòng dịch, khiến ban nhạc im hơi lặng tiếng gần hai năm. Đến năm 2023, họ trở lại với ca khúc "Ngõa Hợp" dành tặng Phàm Phàm, và tiếp tục giành thêm ba giải Golden Melody vào năm 2024. Đêm nhận giải không có ai lên sân khấu, người quản lý đã thay mặt nhận giải và tuyên bố: "No Party for Cao Dong chưa bao giờ chỉ là 4 người đứng trên sân khấu."'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'nhân vật',
-    'Cao Đông Không Có Tiệc',
-    'Võ Đổ',
+    'Nhân vật',
+    'No Party for Cao Dong',
+    'Wu Du',
     'Phàm Phàm',
     'Thái Ức Phàm',
-    'Dương Thế Hiên',
-    'ban nhạc',
-    'Giải Âm Nhạc Kim Khúc',
-    'ban nhạc xuất sắc',
-    'Cẩu Nô Nhân',
-    'Phá Ngói Hợp',
-    'nhạc độc lập',
-    'post-rock',
-    'thế hệ kẻ thất bại',
+    'Dương Thế Huyên',
+    'Ban nhạc',
+    'Giải Kim Khúc',
+    'Nhóm nhạc xuất sắc nhất',
+    'Sửu Nô Nhi',
+    'Ngõa Hợp',
+    'Âm nhạc độc lập',
+    'Post-rock',
+    'Thế hệ Loser',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-06-22
 lastHumanReview: true
-translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: 'ac1d187af'
-sourceContentHash: 'sha256:62a474db99f7907b'
-sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-08-09T10:41:15+08:00'
-researchReport: reports/research/2026-04/Cao Đông Không Có Tiệc.md
+researchReport: 'reports/research/2026-04/草東沒有派對.md'
 readingTime: 18
 image: '/article-images/people/caodong-the-servile-2016.webp'
 imageCredit: '© 石皮有限公司／草東沒有派對'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://music.apple.com/tw/album/1676735354'
 perspectives:
-  - author: 'songstoryworks (Thái Nhan)'
-    text: '\"Phá Ngói Hợp\" được tìm thấy trong tác phẩm Sử Ký của Sơ Mã Thiên, định nghĩa \"như những mảnh ngói vỡ ghép lại với nhau, mặc dù nói là gộp lại nhưng không đồng nhất\" thì được ghi lại trong Hàn Thư do Yến Sư Cổ chú giải trong thời đại Đường.'
-    dimension: 'Xác minh Điển cố (Nhà phê bình âm nhạc chuyên nghiệp)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 23:09 (kèm theo liên kết bình luận âm nhạc gốc của songstoryworks.com; phiên bản v2 bài viết 2026-04-19 đã sửa đổi toàn bộ dựa trên xác minh này)'
+  - author: 'songstoryworks（采郁）'
+    text: '「瓦合」見於《史記．儒林列傳》，釋義「謂如破瓦之相合，雖曰聚合而不齊同」則在《漢書．酈陸朱劉叔孫傳》中由唐朝顏師古註釋寫到。延伸義從《漢書》而來，甚至到唐朝才有註釋。'
+    dimension: '典故考證（專業樂評人）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 23:09（附 songstoryworks.com 原文樂評連結；文章 v2 2026-04-19 依此考證全面修正）'
   - author: 'ste_ven_1487'
-    text: 'Ai là người chơi bass Hoàng Thế Hiên này không phải là Dương Thế Hiên sao'
-    dimension: 'Sửa chữa sự thật (Độc giả phát hiện)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 ~19:00 (bên trong 3 giờ kích hoạt commit sửa chữa bài viết Taiwan.md \"Hoàng Thế Hiên\" → \"Dương Thế Hiên\", lần đầu tiên xác minh sự thật được độc giả điều khiển cơ chế hoạt động)'
+    text: '貝斯黃世暄是誰 不是楊世暄嗎'
+    dimension: '事實修正（讀者抓錯）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~19:00（3 小時內觸發 Taiwan.md 文章 commit 修正「黃世暄」→「楊世暄」，讀者驅動事實修正機制首次活體驗證）'
   - author: 'r3dlin'
-    text: 'Phá ngói ghép lại, mặc dù gộp nhưng không đồng nhất'
-    dimension: 'Mở rộng điển cố (Độc giả bổ sung)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 18:32 (kèm theo chú thích hình \"để cảnh báo bản thân\")'
+    text: '破瓦相合，雖聚而不齊'
+    dimension: '典故擴寫（讀者補充）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 18:32（附圖說「以此警惕自己」）'
   - author: 'tiongkhola'
-    text: 'Xem AI viết câu chuyện của chính nó 🤔'
-    dimension: 'Nghi vấn viết bằng AI × Tag người liên quan'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 17:28 (tag @leo666789 — trống thủ ban đầu Lưu Lập; MANIFESTO §5 v2 phương pháp xác thực được người thật xác minh lần đầu tiên)'
+    text: '看 AI 寫自己的故事 🤔'
+    dimension: 'AI 書寫質疑 × Tag 當事人'
+    source: 'Threads 孢子 #33 留言 2026-04-18 17:28（tag @leo666789 — 初代鼓手劉立；MANIFESTO §5 v2 紀實筆法首次被真人 tag 驗證）'
   - author: 'guangze_zunwang_'
-    text: 'Tai nghe là Cao Đông Không Có Tiệc / Trước mắt là con đường không hồi kết / Có những câu trả lời / Đi xa mới hiểu được'
-    dimension: 'Cộng hưởng thơ ca (Cảnh ngộ tự thuật của độc giả)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-19 ~23:00 (trích dẫn bài thơ của chính tác giả từ 2026-03-26 + tag #Cao Đông Không Có Tiệc)'
+    text: '耳機裡是草東沒有派對／眼前是沒有盡頭的公路／有些答案／要騎很遠才會懂'
+    dimension: '詩意共鳴（讀者自述情境）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00（引用自己 2026-03-26 的詩 + #草東沒有派對 tag）'
   - author: 'qzop78335'
-    text: 'Lại muốn nghe Cao Đông rồi'
-    dimension: 'Phản hồi lan truyền (Kích hoạt ý muốn nghe nhạc)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-19 ~23:00'
+    text: '又想聽草東了'
+    dimension: '擴散回饋（聽音意願觸發）'
+    source: 'Threads 孢子 #33 留言 2026-04-19 ~23:00'
   - author: 'yang__1211'
-    text: 'Không hiểu đoạn cuối cùng muốn diễn đạt cái gì'
-    dimension: 'Những khúc mắc của độc giả (Trở ngại hiểu biết về kết thúc)'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 ~22:00 (có thể là đoạn kết của bài viết \"Người quản lý đảm nhận lời đó\")'
+    text: '看不懂最後一段要表達什麼'
+    dimension: '讀者困惑（結尾理解障礙）'
+    source: 'Threads 孢子 #33 留言 2026-04-18 ~22:00（可能指「經紀人代領那一刻」的文章結尾）'
   - author: 'ceider_01101'
-    text: 'Bạn bè hãy nghe nhạc hay 😌'
-    dimension: 'Lan truyền đề xuất'
-    source: 'Threads 孢子 #33 bình luận 2026-04-18 16:39'
+    text: '留友聽好音樂😌'
+    dimension: '擴散推薦'
+    source: 'Threads 孢子 #33 留言 2026-04-18 16:39'
 sporeLinks:
   - id: 33
     platform: 'threads'
@@ -78,6 +73,11 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
+translatedFrom: 'People/草東沒有派對.md'
+sourceCommitSha: '5af60752ce'
+sourceContentHash: 'sha256:62a474db99f7907b'
+sourceBodyHash: 'sha256:df0b89348caf6487'
+translatedAt: '2026-11-29T03:26:16.759759+00:00'
 ---
 
 > **Tổng quan 30 giây:** Cao Đông Không Có Tiệc là ban nhạc độc lập bốn người được thành lập năm 2012 tại \"ngã tư đường Kiến Hiền và con phố Cao Đông\" trên Dương Minh Sơn, Đài Bắc. Năm 2016 họ tự chi phí sản xuất 2.000 đĩa CD thủ công bán hết trong ba ngày; năm 2017 tại Giải Âm Nhạc Kim Khúclần thứ 28 với phiếu bầu vòng một áp đảo 19, 19, 18 để giành ba giải Đội Nhạc xuất sắc (đánh bại Five May), Nghệ sĩ mới xuất sắc, Bài hát năm ([〈Đại Phong Xuy〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). Ngày 30 tháng 10 năm 2021, trống thủ Phàm Phàm (Thái Ức Phàm, 26 tuổi) qua đời tại khách sạn cách ly Đài Bắc, ban nhạc rơi vào im lặng gần hai năm. Ngày 20 tháng 5 năm 2023 họ phát hành album thứ hai Phá Ngói Hợp — \"Phá Ngói Hợp\" được tìm thấy trong Sử Ký, Danh nhân Liệt Truyện, ý nghĩa mở rộng \"Những mảnh ngói vỡ ghép lại, mặc dù gộp lại nhưng không đồng nhất\" có nguồn gốc từ chú giải của Yến Sư Cổ thời đại Đường đối với Hàn Thư, Danh sách Bốn gia đình. [^19] Năm 2024 với Phá Ngói Hợp họ giành ba giải tại Giải Âm Nhạc Kim Khúclần thứ 35 Album năm + Album Tiếng Hoa xuất sắc + Đội Nhạc xuất sắc; tối nhận giải ban nhạc vắng mặt, người quản lý đảm nhận lời: \"Cao Đông Không Có Tiệc không bao giờ chỉ là bốn người đứng trên sân khấu.\" Đây là câu chuyện mười hai năm, inti cốt lõi là **mất mát, im lặng, quay lại, rồi lại mất mát, lại im lặng, rồi lại quay lại**.

@@ -43,6 +43,9 @@ MAG = (r"(?:ribu|juta|miliar|triliun|mil|millones|millón|milliards?|millions?|"
        r"ألف|آلاف|مليون|مليار|हज़ार|लाख|करोड़|अरब|nghìn|triệu|tỷ|"
        r"Tausend|Millionen|Milliarden)")
 
+# 金額數字：千分位／小數點可以在中間，但要收在數字上（尾巴的逗號句號是標點不是金額）
+NUM = r"[0-9](?:[0-9.,]*[0-9])?"
+
 CURRENCY = {
     "id": r"yuan", "es": r"yuan(?:es)?", "fr": r"yuans?", "pt": r"yuan(?:es)?",
     "en": r"yuan", "de": r"Yuan", "ru": r"юан\w*", "ar": r"يوان",
@@ -63,7 +66,11 @@ LOCAL_CURRENCY = {
     "id": r"rupiah", "hi": r"रुपये|रुपए|रुपया", "ru": r"рубл\w*",
     # 越南文 đồng 也是一串常用複合詞的首字（đồng thời 同時、đồng ý 同意、đồng bộ 同步…），
     # 2026-09-27 vi〈台灣在國際標準中的標示問題〉的「ISO 3166-1 đồng thời」被當成 1 越南盾。
-    "vi": r"đồng(?!\s+(?:thời|ý|bộ|nghĩa|loạt|đều|hành|bằng|minh|tâm|chí|nhất|hương|nghiệp|thuận|dạng|đẳng|cảm|lòng|hồ)\b)",
+    # 「đồng bạc」是銀元／銀圓的通稱，講的是歷史上的銀幣不是今天的錢：2026-11-21 投稿者
+    # aminzai 的 vi〈道明會在台灣〉把母稿「以龍銀六十二圓購置土地」譯成「62 đồng bạc rồng」
+    # （龍銀＝silver dragon dollar），被判成裸幣別。他翻對了，是尺讀錯了——同族還有
+    # 「đồng bạc hoa xòe」（花邊銀元）。1859 年的銀元不可能寫成 NT$，排除不會漏掉真錯。
+    "vi": r"đồng(?!\s+(?:thời|ý|bộ|nghĩa|loạt|đều|hành|bằng|minh|tâm|chí|nhất|hương|nghiệp|thuận|dạng|đẳng|cảm|lòng|hồ|bạc)\b)",
     "ar": r"ريال|درهم|دينار",
 }
 # 越南文的 đồng 是「貨幣單位」的通稱不是專有名詞，`đồng Đài Loan` 正是台幣的標準
@@ -118,7 +125,11 @@ def scan(path: Path) -> list[str]:
     # 文章本身就在講人民幣（中國公司、中國市場）→ 那裡的 yuan 是對的
     if "人民幣" in zh.read_text(encoding="utf-8"):
         return []
-    pat = re.compile(rf"[0-9][0-9.,]*[0-9]?\s?(?:{MAG}\s)?{CURRENCY[lang]}\b", re.I)
+    # 數字必須收在數字上：「2010, Yuan began…」的逗號是子句邊界，不是金額的一部分。
+    # 2026-11-21 babel-nightly：〈黑冠麻鷺〉en/es/pt 每次重譯都被「Starting in 2010, Yuan
+    # （袁孝維）began systematic banding」擋成 currency[1]，跨兩種模型同一理由直到被判
+    # cascade exhausted；同族還有「2016, Yuan de Controle」（監察院）、「n.º 1, Yuan-shan」（圓山）。
+    pat = re.compile(rf"{NUM}\s?(?:{MAG}\s)?{CURRENCY[lang]}\b", re.I)
     hits = []
     for m in pat.finditer(text):
         if PROPER_NOUN.match(text[m.end():m.end() + 12]):
@@ -132,7 +143,7 @@ def scan(path: Path) -> list[str]:
     loc = LOCAL_CURRENCY.get(lang)
     if loc:
         # 數字前面緊貼字母或連字號是代碼的一部分（ISO 3166-1），不是金額
-        lpat = re.compile(rf"(?<![\w\-])[0-9][0-9.,]*[0-9]?\s?(?:{MAG}\s)?(?:{loc})\b", re.I)
+        lpat = re.compile(rf"(?<![\w\-]){NUM}\s?(?:{MAG}\s)?(?:{loc})\b", re.I)
         ok = re.compile(LOCAL_OK[lang], re.I)
         gen = GENERIC_UNIT.get(lang)
         for m in lpat.finditer(text):

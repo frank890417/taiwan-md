@@ -1,6 +1,6 @@
 ---
 title: 'Lin Yu-ting: From Yingge Junior High School Boxing Team to Paris Olympic Gold Medalist'
-description: "In August 2024, Lin Yu-ting defeated a Polish athlete with a 5-0 score in the women's 57kg gold medal match at the Paris Olympics, winning Taiwan's first Olympic boxing gold. This article summarizes her journey starting from the Yingge Junior High School boxing team, her defeat at the Tokyo Olympics, the disqualification of her 2023 World Championships bronze medal, and the gender controversy during the Paris Olympics, as well as her teaching career, awards after winning gold, and recent competition status for 2026. Every claim includes a source."
+description: "A boxer who started with the Yingge Junior High School boxing team and was coached by Tseng Tzu-chiang for approximately 15 years, Lin Yu-ting defeated a Polish athlete 5-0 in the women's 57kg gold medal match at the 2024 Paris Olympics, winning Taiwan's first Olympic boxing gold. Following tradition, she carried her coach on her back for a distance after the match. Her journey includes losing in the first round of the Tokyo Olympics and having her 2023 World Championship bronze medal revoked, yet she remained composed to win gold despite gender controversies during the Paris Olympics. After winning, she began teaching in the Department of Physical Education at Chinese Culture University and was appointed as a National Anti-Bullying Public Interest Ambassador."
 date: 2026-08-12
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Paris Olympics',
     'Boxing',
     'Tseng Tzu-chiang',
-    'Lee Chia-ling',
-    'Gender Controversy',
+    'Lee Cheng-wei',
+    'Gender controversy',
     'Pride of Taiwan',
     'World Boxing',
   ]
@@ -19,13 +19,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
+image: '/article-images/people/lin-yu-ting-portrait.webp'
+imageCredit: '宋育廷 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: 'df33f3cbd'
-sourceContentHash: 'sha256:9e1b5b650e967399'
+sourceCommitSha: '3a631dabd5'
+sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-10-24T00:46:40.381611+00:00'
+translatedAt: '2026-12-02T12:47:31.479931+00:00'
 ---
 
 On August 11, 2024 (Taiwan time), Lin Yu-ting defeated Poland's Julia Szeremeta with a 5-0 score in the women's 57kg boxing gold medal match at the Paris Olympics, winning Taiwan's first Olympic boxing gold medal[^1][^2]. Following her tradition of "carrying the coach once the gold is won," she carried her coach, Tseng Tzu-chiang, for a distance after the match[^3]. During these Olympics, she and Algeria's Imane Khelif were both embroiled in gender controversies; IOC President Thomas Bach reaffirmed that both women were born female and had the right to compete[^4].
@@ -131,74 +135,74 @@ At the 2026 Aichi-Nagoya Asian Games, she moved up to the women's 60kg weight cl
 
 ## The Four Golden Girls of Boxing
 
-TVBS reported that the Chinese Taipei boxing team secured six spots (4 women, 2 men) at the Paris Olympics. The female athletes were Lin Yu-ting, Chen Nien-chin, Huang Hsiao-wen, and Wu Shih-yi, whom the media dubbed the "Four Golden Girls of Boxing"[^33]. After her defeat at the Tokyo Olympics, Lin Yu-ting stayed behind to support Huang Hsiao-wen's training; Huang later won Taiwan's first Olympic boxing medal[^12]. In a video message, Lai Ching-te noted that although Huang Hsiao-wen lost an opportunity during the Paris Olympics due to a refereeing error, she remained in Paris to assist as a sparring partner, while Chen Nien-chin secured a bronze medal[^7].
+TVBS reported that Taiwan's boxing team secured six spots (4 women, 2 men) at the Paris Olympics. The female athletes were Lin Yu-ting, Chen Nien-chin, Huang Hsiao-wen, and Wu Shih-yi, whom the media dubbed the "Four Golden Girls of Boxing"[^33]. After her defeat at the Tokyo Olympics, Lin Yu-ting stayed behind to support Huang Hsiao-wen's training; Huang later won Taiwan's first Olympic boxing medal[^12]. In a video message, Lai Ching-te noted that although Huang Hsiao-wen lost an opportunity during the Paris Olympics due to a refereeing error, she remained in Paris to assist as a sparring partner, while Chen Nien-chin secured a bronze medal[^7].
 
 ---
 
 ## References
 
-[^1]: [Corner International — Olympic Boxing / Lin Yu-ting wins gold! A deep dive analysis of the 'gender controversy'](https://global.udn.com/global_vision/story/8662/8151597) — Lin Yu-ting defeated Polish athlete Seweryna Smerek in the gold medal match to win the gold.
+[^1]: [Corner International — Olympic Boxing / Lin Yu-ting Wins Gold! A Deep Dive Analysis of the "Gender Controversy"](https://global.udn.com/global_vision/story/8662/8151597) — Lin Yu-ting defeated Polish athlete Suleimanova in the gold medal match to win the gold.
 
-[^2]: [Associated Press (AP) — Boxer Lin Yu-ting wins gold, following Imane Khelif to conclude an Olympics filled with scrutiny](https://apnews.com/article/olympics-2024-boxing-lin-khelif-28d3e1a46ed8fe5c1aa6cd612e2561ca) — Standing 175 cm tall, Lin is typically taller and leaner than her opponents, winning through technique and angles; the description notes how she used long left jabs to control distance in the gold medal match and describes her efforts to remain calm and composed during the Olympics.
+[^2]: [AP — Boxer Lin Yu-ting wins gold, following Imane Khelif to conclude an Olympics filled with scrutiny](https://apnews.com/article/olympics-2024-boxing-lin-khelif-28d3e1a46ed8fe5c1aa6cd612e2561ca) — Lin Yu-ting is 175 cm tall and is typically taller and leaner than her opponents, winning through skill and angles; the gold medal match was described by her use of a long left jab to control distance, and noted how she worked hard to remain calm and composed during the Olympics.
 
-[^3]: [CommonWealth Culture — The real life behind Lin Yu-ting's Olympic gold medal](https://bookzone.cwgv.com.tw/article/34168) — Describes Lin Yu-ting's customary actions after the gold medal match, such as carrying Tseng Tzu-chiang on her back and kneeling to kiss the ring, as well as her competition record since joining the boxing team.
+[^3]: [天下文化 (Skybooks) — The Real Life Behind Lin Yu-ting's Olympic Gold Medal](https://bookzone.cwgv.com.tw/article/34168) — Describes how, following the gold medal match, Lin Yu-ting followed tradition by carrying Tseng Tzu-chiang on her back and kneeling to kiss the ring, as well as her competition results after joining the boxing team.
 
-[^4]: [BBC News Chinese — Who is Lin Yu-ting: From learning martial arts to protect her mother from domestic violence to fighting in the Olympic boxing finals](https://www.bbc.com/zhongwen/trad/chinese-news-69254423) — Lin Yu-ting's life story, her original motivation for boxing to 'protect Mom,' Tseng Tzu-chiang's advice to 'train as if you are a girl,' her competition records over the years, and the details regarding her 2023 bronze medal disqualification.
+[^4]: [BBC News Chinese — Who is Lin Yu-ting: From learning martial arts to protect her mother from domestic violence to fighting in the Olympic boxing finals](https://www.bbc.com/zhongwen/trad/chinese-news-69254423) — Lin Yu-ting's life story, her original motivation for boxing ("protecting Mom"), Tseng Tzu-chiang's instruction to "train as if you are a girl," her competition results over the years, and the circumstances surrounding her 2023 bronze medal disqualification.
 
-[^5]: [Sports Note — (Profile) The man Lin Yu-ting carries on her back: 'We must also become our own magicians, doing only what we want to do and listening only to what we want to hear.'](https://running.biji.co/index.php?q=news&act=info&id=110827) — Tseng Tzu-chiang's experience as a coach, the mentor-student dialogue after the Rio Olympics qualifiers, and his response of 'becoming one's own magician' after the gold medal match.
+[^5]: [Sports Note — [Profile] The man Lin Yu-ting carries on her back: "We must also become our own magicians, doing only what we want to do and listening only to what we want to hear."](https://running.biji.co/index.php?q=news&act=info&id=110827) — Coach Tseng Tzu-chiang's coaching experience, the mentor-student dialogue after the Rio Olympics qualifiers, and his response of "becoming one's own magician" after the gold medal match.
 
-[^6]: [BBC News Chinese — Lin Yu-ting fulfills her promise to her mother amidst Paris Olympic gold medal gender controversy](https://www.bbc.com/zhongwen/trad/chinese-news-69261265) — Lin Yu-ting's 5-0 victory in the gold medal match, statements from her mother and cousin Hsu Hao-chang, the aftermath involving the IBA and the IOC, and Tseng Tzu-chiang's pre-match interview.
+[^6]: [BBC News Chinese — Lin Yu-ting fulfills promise to mother amidst gender controversy at Paris Olympics](https://www.bbc.com/zhongwen/trad/chinese-news-69261265) — Lin Yu-ting's 5-0 victory in the gold medal match, statements from her mother and cousin Hsu Hao-chang, follow-ups from the IBA and IOC, and a pre-match interview with Tseng Tzu-chiang.
 
-[^7]: [CNA — President Lai congratulates Lin Yu-ting and Chen Nien-chin via video call, praising Huang Hsiao-wen's spirit as a sparring partner](https://www.cna.com.tw/news/aspt/202408110200.aspx) — Lai Ching-te held a video call with Lin Yu-ting and Chen Nien-chin, discussing the 5-0 victories in every match, the coach's companionship of approximately 15 years, and Huang Hsiao-wen staying in Paris to serve as a sparring partner.
+[^7]: [CNA — President Lai congratulates Lin Yu-ting and Chen Nien-chin via video call, praises Huang Hsiao-wen's spirit as sparring partner](https://www.cna.com.tw/news/aspt/202408110200.aspx) — Lai Ching-te held a video call with Lin Yu-ting and Chen Nien-chin, discussing the 5-0 victories in every match, the coach's accompaniment for about 15 years, and Huang Hsiao-wen staying in Paris to assist with training.
 
-[^8]: [CommonWealth Magazine — The driving force behind the Olympic gold: An interview with Lin Yu-ting's coach Tseng Tzu-chiang: 'Athletes sacrifice too much, and so do coaches...'](https://www.cw.com.tw/article/5132247) — Tseng Tzu-chiang discusses athletes' daily diet and weight management: if they eat too much at lunch or drink pearl milk tea, they must be disciplined at dinner.
+[^8]: [天下雜誌 (CommonWealth Magazine) — The driving force behind the Olympic gold: An interview with Lin Yu-ting's coach Tseng Tzu-chiang: "Athletes sacrifice too much, and coaches do as well..."](https://www.cw.com.tw/article/5132247) — Tseng Tzu-chiang discusses athletes' daily diet and weight management: if they eat too much at lunch or drink pearl milk tea, they must be restrained at dinner.
 
-[^9]: [Yahoo News — Exclusive / The 'sparring partner' who helped Lin Yu-ting win gold appears! Lee Cheng-wei is a 'junior from Culture University'](https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E6%9E%97%E9%83%81%E5%A9%B7%E5%A5%AA%E9%87%91%E5%B9%AB%E6%89%8B-%E9%99%AA%E7%B7%B4%E5%93%A1-%E7%8F%BE%E8%BA%AB-%E6%9D%8E%E6%89%BF%E5%A8%81%E6%98%AF-124700912.html) — Lee Cheng-wei is Lin Yu-ting's junior from Culture University and her sparring partner.
+[^9]: [Yahoo News — Exclusive / The "sparring partner" who helped Lin Yu-ting win gold appears! Li Cheng-wei is a "junior from Wenza University"](https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E6%9E%97%E9%83%81%E5%A9%B7%E5%A5%AA%E9%87%91%E5%B9%AB%E6%89%8B-%E9%99%AA%E7%B7%B4%E5%93%A1-%E7%8F%BE%E8%BA%AB-%E6%9D%8E%E6%89%BF%E5%A8%81%E6%98%AF-124700912.html) — Li Cheng-wei is Lin Yu-ting's junior from Chinese Culture University and her sparring partner.
 
-[^10]: [TSNA Sports News Team — Lin Yu-ting's Olympic setback turns into spiritual nourishment, helping sparring partner Lee Cheng-wei become a national athlete](https://tsna.com/article/68148) — Lee Cheng-wei was brought in by Tseng Tzu-chiang to spar with Lin Yu-ting while studying at Yingge Commercial & Industrial Vocational High School, and he has been the longest-serving member of the sparring team.
+[^10]: [TSNA — Lin Yu-ting's Olympic setback turns into spiritual nourishment, helping sparring partner Li Cheng-wei become a national athlete](https://tsna.com/article/68148) — While studying at Yingge Commercial & Industrial High School, Li Cheng-wei was recruited by Tseng Tzu-chiang to spar with Lin Yu-ting; he has been the longest-serving sparring partner in the team.
 
-[^11]: [Business Weekly — More like an opponent than an opponent! Lin Yu-ting's gold medal sparring partner Lee Cheng-wei](https://www.businessweekly.com.tw/careers/blog/3016578) — Tseng Tzu-chiang scouted Lee Cheng-wei to be a sparring partner in 2015; 'whatever Lin practices, Lee practices,' and he has been sparring for 9 years.
+[^11]: [Business Weekly — More like an opponent than an opponent! Lin Yu-ting's gold medal sparring partner, Li Cheng-wei](https://www.businessweekly.com.tw/careers/blog/3016578) — Tseng Tzu-chiang scouted Li Cheng-wei as a sparring partner in 2015; "Whatever Lin trains, Li trains," and he has been sparring for 9 years.
 
-[^12]: [The Reporter — (Confessions of an Olympian) Lin Yu-ting: Being treated as a role model for juniors is also a form of pressure](https://www.twreporter.org/a/athlete-mental-health-lin-yu-ting) — Lin Yu-ting discusses her 2021 defeat at the Tokyo Olympics, her transition to training with Huang Hsiao-wen, and the pressure of being a role model; the report also mentions that Tseng Tzu-chiang hired a sports psychologist.
+[^12]: [The Reporter — [Confessions of an Olympian] Lin Yu-ting: Being treated as a role model for juniors is also a form of pressure](https://www.twreporter.org/a/athlete-mental-health-lin-yu-ting) — Lin Yu-ting discusses her 2021 defeat at the Tokyo Olympics, her transition to training with Huang Hsiao-wen, and the pressure of being a role model; the report also mentions Tseng Tzu-chiang hiring a sports psychologist.
 
-[^13]: [Liberty Sports — Olympic Boxing: Unfazed by pre-match gender controversy! Lin Yu-ting wins 5-0 to secure first Olympic victory and advance to top 8](https://www.ltsports.com.tw/article/171986) — Lin Yu-ting lost 2-3 to Filipino athlete Nesthy Petecio in the round of 16 at the Tokyo Olympics.
+[^13]: [Liberty Times Sports — Olympic Boxing: Unfazed by pre-match gender controversy! Lin Yu-ting wins by 5-0 to secure first Olympic victory and advance to top 8](https://www.ltsports.com.tw/article/171986) — Lin Yu-ting lost 2-3 to Philippine athlete Paeteceo in the Round of 16 at the Tokyo Olympics.
 
-[^14]: [TVBS News — Lin Yu-ting wins bronze at Boxing Championships! Fierce battle against North Korea; slipped and received a count, 'regrettably losing to a strong opponent'](https://news.tvbs.com.tw/sports/3170909) — On March 19, 2026, Lin Yu-ting's appeal was passed, confirming her eligibility for the Championships; she lost to North Korean athlete Won Eun-gyeong in the semifinals of the Championships, earning a bronze medal.
+[^14]: [TVBS News — Lin Yu-ting wins bronze at Boxing Championships! Fierce battle against North Korea; slip leads to count, "regrettable loss to a strong opponent"](https://news.tvbs.com.tw/sports/3170909) — On March 19, 2026, Lin Yu-ting's appeal was passed, confirming her eligibility for the Championships; she lost to North Korean athlete Won Eun-gyeong in the semifinals and won bronze.
 
-[^15]: [CNA News Platform — Associate Professor Lin Yu-ting achieves second consecutive Asian Games boxing title; Culture University leads delegation to welcome gold medalist](https://www.cna.com.tw/postwrite/chi/446002) — Chinese Culture University press release: Associate Professor Lin Yu-ting won the women's 60kg gold at the 2026 Aichi-Nagoya Asian Games by defeating Yang Chengyu 5-0, defending her title.
+[^15]: [CNA News Platform — Associate Professor Lin Yu-ting wins two consecutive Asian Games boxing titles; Chinese Culture University leads delegation to welcome gold medalist](https://www.cna.com.tw/postwrite/chi/446002) — Chinese Culture University press release: Associate Professor Lin Yu-ting won the women's 60kg category at the 2026 Aichi-Nagoya Asian Games by defeating Yang Chengyu 5-0, defending her gold medal.
 
-[^16]: [AP — IOC banishes boxing governing body from Olympics, but the sport will still be at the Paris Games](https://apnews.com/article/boxing-olympics-ioc-iba-paris-1338983c3c1d0ccef6936f8a3fe34154) — The IOC terminated IBA's Olympic status due to governance issues; IBA faces nearly US$20 million in debt and financial dependence on Russia's Gazprom.
+[^16]: [AP — IOC banishes boxing governing body from Olympics, but the sport will still be at the Paris Games](https://apnews.com/article/boxing-olympics-ioc-iba-paris-1338983c3c1d0ccef6936f8a3fe34154) — The IOC terminated the IBA's Olympic status due to governance issues; the IBA faces nearly US$20 million in debt and financial reliance on Russia's Gazprom.
 
-[^17]: [PTS News — J.K. Rowling questions gender of Taiwan's boxing queen Lin Yu-ting; IOC and Sports Administration: Complies with competition regulations](https://news.pts.org.tw/article/707611) — J.K. Rowling and McGran shared reports on social media questioning Lin Yu-ting's eligibility; the IOC and the Sports Administration responded that she meets all requirements.
+[^17]: [PTS News — J.K. Rowling questions gender of Taiwan's Boxing Queen Lin Yu-ting; IOC and Sports Administration: Complies with competition regulations](https://news.pts.org.tw/article/707611) — J.K. Rowling and McGran shared reports on social media questioning Lin Yu-ting's eligibility; the IOC and the Sports Administration responded that she meets all regulations.
 
-[^18]: [PTS News — Lin Yu-ting's gender issue exploited again; IOC emphasizes eligibility is secure](https://news.pts.org.tw/article/708105) — The Paris Olympics boxing working group and the IOC issued statements responding to questions regarding Lin Yu-ting's gender.
+[^18]: [PTS News — Lin Yu-ting's gender issue stirred up again; IOC emphasizes eligibility is secure](https://news.pts.org.tw/article/708105) — The Paris Olympics Organizing Committee's boxing working group and the IOC issued a statement responding to doubts regarding Lin Yu-ting's gender.
 
-[^19]: [TVBS News — Supporting the 'Taiwan Boxing Queen'! Blue and Green camps urge government to sue J.K. Rowling overseas](https://news.tvbs.com.tw/politics/2572757) — Taiwanese politicians from both the Pan-Blue and Pan-Green camps responded to the questioning of Lin Yu-ting by Rowling and McGran.
+[^19]: [TVBS News — Supporting the "Taiwan Boxing Queen"! Blue and Green camps call on government to take legal action against J.K. Rowling across the sea](https://news.tvbs.com.tw/politics/2572757) — Taiwanese politicians from both the Blue and Green camps responded to the questioning of Lin Yu-ting by Rowling and McGran.
 
-[^20]: [UDN — Writing the best chapter in Taiwan boxing history! Lin Yu-ting advances to Olympic gold medal match; 11 small stories](https://udn.com/news/story/121721/8148581) — Lin Yu-ting discusses opponents using gender controversy to 'make a scene' and her response that she will 'only perform better on the field.'
+[^20]: [United Daily News — Writing the best chapter in Taiwan boxing history! Lin Yu-ting reaches Olympic gold medal match, 11 small stories](https://udn.com/news/story/121721/8148581) — Lin Yu-ting discusses opponents "making a scene" out of gender controversy and her response that she "will only perform better on the field."
 
-[^21]: [PTS News — Lin Yu-ting advances to gold medal match with 5-0 victory, rewriting Taiwan's best Olympic boxing record](https://news.pts.org.tw/article/708890/amp) — Defeated the Turkish athlete 5-0 in the semifinals; despite the opponent making an 'X' gesture on stage after the match, Lin Yu-ting remained calm.
+[^21]: [PTS News — Lin Yu-ting advances to gold medal match with 5-0 win, rewriting Taiwan's best Olympic boxing record](https://news.pts.org.tw/article/708890/amp) — She defeated a Turkish athlete 5-0 in the semifinals; after the match, the opponent made an 'X' gesture on stage, which Lin Yu-ting handled calmly.
 
-[^22]: [CNA — Lin Yu-ting honored to be called 'Taiwan's Daughter' upon return; hopes to be a better role model to light up others](https://www.cna.com.tw/news/aspt/202408130041.aspx) — Lin Yu-ting discussed the title of 'Taiwan's Daughter' and her responsibility as a role model, and was appointed by the Sports Administration as a national public welfare ambassador against bullying.
+[^22]: [CNA — Returning to Taiwan, Lin Yu-ting honored as "Taiwan's Daughter"; hopes to become a better role model to light the way for others](https://www.cna.com.tw/news/aspt/202408130041.aspx) — Lin Yu-ting discussed the title of "Taiwan's Daughter" and her responsibility as a role model, and was appointed by the Sports Administration as a National Public Interest Ambassador against bullying.
 
-[^23]: [UDN — Lin Yu-ting reveals she was once verbally bullied for gender-neutral dressing; calls on bystanders to stand up and show support](https://udn.com/news/story/6885/8557753) — Acting as an anti-bullying ambassador, Lin Yu-ting appeared in a promotional video for the Ministry of Education and revealed she had previously faced verbal bullying due to her gender-neutral style.
+[^23]: [United Daily News — Lin Yu-ting reveals she was once verbally bullied for her gender-neutral appearance; calls on bystanders to stand up and show support](https://udn.com/news/story/6885/8557753) — Acting as an anti-bullying public interest ambassador, Lin Yu-ting appeared in a promotional video for the Ministry of Education and revealed she had been verbally bullied due to her gender-neutral style.
 
-[^24]: [PTS News — Image video encourages women; Lin Yu-ting endorses menstrual products](https://news.pts.org.tw/article/711250) — Lin Yu-ting became a spokesperson for a sanitary pad brand that has supported the Yingge Boxing Team for 10 years; the promotional video opens with 'If I am not a girl, what is a girl?'
+[^24]: [PTS News — Image video encourages women; Lin Yu-ting endorses menstrual products](https://news.pts.org.tw/article/711250) — Lin Yu-ting became a spokesperson for a sanitary pad brand that has supported the Yingge Boxing Team for 10 years; the image video opens with "If I am not a girl, what is a girl?"
 
-[^25]: [Marie Claire — What should a girl look like? Lin Yu-ting's gender controversy and the Chen Shih-yuan airport incident: Online misogyny has always existed](https://www.marieclaire.com.tw/community/opinion/80924) — Lin Yu-ting became a brand ambassador for Taiwan's Kang Chiang 'Tian Tian Sanitary Napkin' brand.
+[^25]: [Marie Claire — What should a woman look like? Lin Yu-ting's gender controversy and the Chen Shih-yuan airport incident: Online misogyny has always existed](https://www.marieclaire.com.tw/community/opinion/80924) — Lin Yu-ting became a brand ambassador for Taiwan's Kang Chiang "Tian Tian Sanitary Napkins."
 
-[^26]: [Economic Daily — President of Culture University leads team to welcome Olympic gold medalist Lin Yu-ting home](https://www.1111.com.tw/news/jobns/157257) — The President of Culture University met her at the airport, stating that Lin Yu-ting will teach in the Department of Physical Education and begin doctoral studies in August.
+[^26]: [Economic Daily — President of Chinese Culture University leads delegation to welcome Olympic gold medalist Lin Yu-ting home](https://www.1111.com.tw/news/jobns/157257) — The President of Chinese Culture University met her at the airport, stating that Lin Yu-ting will teach in the Department of Physical Education and begin doctoral studies in August.
 
-[^27]: [Economic Daily — Lin Yu-ting appears at Culture University new faculty workshop](https://www.1111.com.tw/news/jobns/157508) — Lin Yu-ting attended the 2024 Culture University new faculty workshop and will serve as a full-time teacher in the Department of Physical Education.
+[^27]: [Economic Daily — Lin Yu-ting appears at Chinese Culture University's orientation for new faculty](https://www.1111.com.tw/news/jobns/157508) — Lin Yu-ting attended the 2024 orientation for new faculty at Chinese Culture University, where she will serve as a full-time instructor in the Department of Physical Education.
 
-[^28]: [Yahoo Sports — Elite Awards: Mentor Tseng Tzu-chiang and student Lin Yu-ting both win awards; boxing accounts for 3 out of 8 awards](https://tw.sports.yahoo.com/news/%E7%B2%BE%E8%8B%B1%E7%8D%8E-%E6%9B%BE%E8%87%AA%E5%BC%B7-%E6%9E%97%E9%83%81%E5%A9%B7%E5%B8%AB%E5%BE%92%E9%9B%99%E7%8D%B2%E7%8D%8E-8%E7%8D%8E%E9%A0%85%E6%8B%B3%E6%93%8A%E5%B0%B1%E4%BD%94-%E5%8D%8A-113521495.html) — Elite Awards: Lin Yu-ting won Best Female Athlete, and Tseng Tzu-chiang won Best Coach.
+[^28]: [Yahoo Sports — Elite Awards: Mentor and student Tseng Tzu-chiang and Lin Yu-ting both win awards; 3 out of 8 awards are for boxing](https://tw.sports.yahoo.com/news/%E7%B2%BE%E8%8B%B1%E7%8D%8E-%E6%9B%BE%E8%87%AA%E5%BC%B7-%E6%9E%97%E9%83%81%E5%A9%B7%E5%B8%AB%E5%BE%92%E9%9B%99%E7%8D%B2%E7%8D%8E-8%E7%8D%8E%E9%A0%85%E6%8B%B3%E6%93%8A%E5%B0%B1%E4%BD%94-%E5%8D%8A-113521495.html) — Elite Awards: Lin Yu-ting won Best Female Athlete; Tseng Tzu-chiang won Best Coach.
 
-[^29]: [ETtoday Sports — Breaking: Elite Awards annual best male and female athletes announced; Tang Chia-hung and Lin Yu-ting win awards](https://sports.ettoday.net/news/2877588) — In her acceptance speech, Lin Yu-ting quoted Socrates: 'Only through experiencing wind and rain can one achieve life.'
+[^29]: [ETtoday Sports — Breaking News / Elite Awards' annual best male and female athletes announced: Tang Chia-hung and Lin Yu-ting win awards](https://sports.ettoday.net/news/2877588) — In her acceptance speech, Lin Yu-ting quoted Socrates: "Only through experiencing storms can one achieve life."
 
-[^30]: [PTS News — Record-breaking NT$460 million in national glory bonuses distributed; Lin Yu-ting awarded NT$20.9 million for Olympic gold](https://news.pts.org.tw/article/727734) — Lin Yu-ting's total national glory bonuses amount to NT$20.9 million (NT$20 million for the Olympic gold medal plus a supplemental NT$900,000 for her World Championship bronze medal).
+[^30]: [PTS News — Record-breaking NT$460 million in National Glory Awards; Lin Yu-ting receives NT$20.9 million for Olympic gold](https://news.pts.org.tw/article/727734) — Lin Yu-ting's total National Glory Award money amounted to NT$20.9 million (NT$20 million for the Olympic gold plus a NT$900,000 reissue for her World Championship bronze).
 
-[^31]: [Liberty Times — Boxing: World Boxing Officially Recognizes Lin Yu-ting's Participation, Thanks National Association for Full Cooperation](https://sports.ltn.com.tw/news/breakingnews/5378222) — The World Boxing Medical Committee sent a letter to the Chinese Taipei Boxing Association, confirming Lin Yu-ting's eligibility to compete in the women's division.
+[^31]: [Liberty Times — Boxing: World Boxing officially recognizes Lin Yu-ting's eligibility; thanks Taiwan's association for full cooperation](https://sports.ltn.com.tw/news/breakingnews/5378222) — The World Boxing Medical Committee sent a letter to the Chinese Taipei Boxing Association, recognizing Lin Yu-ting's eligibility to compete in the women's category.
 
-[^32]: [UDN — Boxing / After Failing to Match North Korea's Asian Games Silver, Lin Yu-ting Wins Bronze at Asian Championships in First Post-Olympic Bout](https://udn.com/news/story/7001/9424587) — In her first match after the Olympics, Lin Yu-ting won a bronze medal at the 2026 Asian Boxing Championships.
+[^32]: [United Daily News — Boxing / After losing to North Korea and winning Asian Games silver, Lin Yu-ting wins bronze at Championships in her first match after Olympics](https://udn.com/news/story/7001/9424587) — In her first competition after the Olympics, Lin Yu-ting won bronze at the 2026 Asian Boxing Championships.
 
-[^33]: [TVBS News — Paris Olympics / The 'Four Golden Girls' of Boxing Aim for a Medal Grand Slam; Lin Yu-ting Seeks to Erase the Resentment from the Tokyo Olympics](https://news.tvbs.com.tw/sports/2558979) — Lin Yu-ting, Chen Nien-chin, Huang Hsiao-wen, and Wu Shih-yi are collectively known as the 'Four Golden Girls' of boxing; the Chinese Taipei boxing team has secured 6 Olympic spots.
+[^33]: [TVBS News — Paris Olympics / The "Four Golden Girls" of boxing aim for a medal grand slam; Lin Yu-ting wants to erase the regrets of the Tokyo Olympics](https://news.tvbs.com.tw/sports/2558979) — Lin Yu-ting, Chen Nien-chin, Huang Hsiao-wen, and Wu Shih-yi are collectively known as the "Boxing Four Golden Girls"; the Chinese Taipei boxing team secured 6 Olympic spots.

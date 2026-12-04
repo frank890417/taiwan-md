@@ -2,25 +2,27 @@
 title: 'Période de domination Qing'
 description: "De 1683 à 1895, la dynastie Qing a gouverné Taïwan pendant environ 212 ans, passant d'une administration passive à une construction active, posant les bases de la division administrative moderne de Taïwan et de la société han."
 date: 2026-03-17
-author: 'Taiwan.md Contributors'
 category: 'History'
-subcategory: '殖民與帝國'
 tags: ['History', 'Dynastie Qing', 'Ouverture commerciale', 'Incident de Mudan']
+subcategory: '殖民與帝國'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-featured: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dca863d69b937e0a'
-sourceBodyHash: 'sha256:74eb6966230843b2'
-translatedAt: '2026-05-17T05:34:56+08:00'
+sourceCommitSha: 'c0bd2a3557'
+sourceContentHash: 'sha256:69c6b6d1e07b3c07'
+sourceBodyHash: 'sha256:77effd51e1ab1dde'
+translatedAt: '2026-11-29T18:55:59.225190+00:00'
 ---
 
-# Période de domination Qing
+# L'époque de la domination Qing
 
-> **Aperçu en 30 secondes :** En 1683, après l'annexion du régime des Zheng par la dynastie Qing, celle-ci a gouverné Taïwan pendant 212 ans, passant d'une politique restrictive d'interdiction maritime à une gouvernance active d'ouverture commerciale. Le système des préfectures et districts a été établi, la migration massive de populations han a été encouragée, l'économie agricole s'est développée, et des réformes de modernisation ont été entreprises sous la pression extérieure, posant les bases de la formation de la société et de la culture taïwanaises ultérieures.
+> **Aperçu en 30 secondes :** Après l'annexion du régime de Zheng Jing par la dynastie Qing en 1683, celle-ci a régné sur Taïwan pendant 212 ans, passant d'une politique passive d'interdiction maritime à une gouvernance active caractérisée par l'ouverture des ports au commerce. Le système de préfectures et de comtés établi durant cette période, ainsi que les migrations massives de Han, ont façonné les futures divisions administratives et la structure de la société han de Taïwan ; toutefois, l'implication officielle fut limitée durant la première moitié de cette période, l'ordre local s'étant largement auto-organisé à travers la colonisation des terres et les rivalités ethniques. Ce n'est qu'à la fin de cette ère que des réformes de modernisation furent impulsées sous la pression extérieure.
 
-Les 212 ans de domination Qing sur Taïwan (1683-1895) peuvent être grossièrement divisés en trois phases : une période initiale de contrôle passif, une période intermédiaire marquée par la maturation de la société d'immigration, et une période tardive de modernisation forcée sous la pression des menaces extérieures. Cette histoire a établi le modèle d'une société d'immigration à prédominance han et a laissé des traces encore visibles aujourd'hui dans la division administrative et la culture populaire de Taïwan.[^1]
+Les 212 ans de domination Qing sur Taïwan (1683-1895) peuvent être approximativement divisés en trois phases : une phase initiale de contrôle passif, une phase intermédiaire marquée par la maturité de la société d'immigrants, et une phase tardive où la modernisation fut imposée par les pressions des menaces extérieures. Cette période historique a établi la structure d'une société d'immigrants dont le pivot est la population han, et a laissé un héritage de divisions administratives et de culture populaire encore visibles à Taïwan aujourd'hui. [^1]
 
 ## Conquête par Shi Lang et gouvernance initiale
 
@@ -68,15 +70,15 @@ Cette résistance est interprétée dans l'histoire taïwanaise ultérieure comm
 
 ## Références
 
-[^1]: [Période de domination Qing à Taïwan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F) — Vue d'ensemble de la période de domination Qing à Taïwan, incluant le système de gouvernement, une chronologie des événements majeurs et les politiques de chaque phase.
+[^1]: [Taïwan sous la dynastie Qing — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F) — Aperçu de la période Qing de Taïwan, incluant le système de gouvernance, la chronologie des événements majeurs et les politiques des différentes phases.
 
-[^2]: [Liu Mingchuan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3) — Biographie de Liu Mingchuan, premier gouverneur général de la province de Taïwan, et compte rendu de ses réalisations de modernisation lors de la création de la province.
+[^2]: [Liu Mingchuan — Wikipédia](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3) — Biographie du premier gouverneur de Taïwan, Liu Mingchuan, et compte rendu de ses efforts de modernisation lors de la création de la province.
 
-[^3]: [Guerre de Yiwei — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD) — Chronologie complète de la résistance de la République démocratique de Taïwan contre la prise de contrôle japonaise en 1895, incluant la fuite de Tang Jing-song.
+[^3]: [Guerre de Yiwei — Wikipédia](https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD) — Histoire complète de la résistance de la République de Formose face à la prise de possession japonaise en 1895, y compris la fuite de Tang Jingsong.
 
-[^4]: [Incident du Rover — Wikipédia](https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A6%B9%E8%99%9F%E4%BA%8B%E4%BB%B6) — L'incident du Rover en 1867, le Traité du Cap Sud et le déroulement des négociations de Charles Le Gendre.
+[^4]: [Incident du Rover — Wikipédia](https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A6%B9%E8%99%9F%E4%BA%8B%E4%BB%B6) — L'incident du Rover en 1867, le pacte de Nanji et les négociations menées par Charles Le Gendre.
 
-[^5]: [Incident de Shi Jiuduan — Wikipédia](https://zh.wikipedia.org/wiki/%E6%96%BD%E4%B9%9D%E7%B7%9E%E4%BA%8B%E4%BB%B6) — Révolte populaire de Changhua provoquée par la réforme fiscale foncière en 1888, l'un des plus grands événements de résistance fiscale de la fin de la dynastie Qing à Taïwan.
+[^5]: [Incident de Shi Jiuduan — Wikipédia](https://zh.wikipedia.org/wiki/%E6%96%BD%E4%B9%9D%E7%B7%9E%E4%BA%8B%E4%BB%B6) — La révolte populaire de Changhua en 1888 déclenchée par l'impôt Qing, le plus grand événement de résistance fiscale à Taïwan à la fin de la dynastie Qing.
 
 ## Note terminologique : 清治 (_Qing Zhi_) vs. 清領 (_Qing Ling_)
 

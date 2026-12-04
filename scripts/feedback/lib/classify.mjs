@@ -340,6 +340,31 @@ export function buildIssue(row) {
   });
 }
 
+// ── 指不指得到站上的一頁（OBSERVER-QUEUE #120 選項 B）────────────────────────
+// 勘誤回報的 source_url 不是站上網址、article_slug 也對不到任何一篇時,issue 照開
+//（不讓任何回報在公開面消失）,只把 needs-verification 換成 invalid,不佔待查核清單。
+// 兩個欄位都指不到才算:slug 空但 source_url 有效的是真讀者(#1936)。
+const SITE_URL_RE = /^https:\/\/(www\.)?taiwan\.md(\/|$)/i;
+
+export function pointsNowhere(row, knownSlugs) {
+  // 沒有索引（讀不到 knowledge/）就不判,維持原標籤。
+  if (!knownSlugs || knownSlugs.size === 0) return false;
+  if (SITE_URL_RE.test((row.source_url || '').trim())) return false;
+  const slug = (row.article_slug || '').trim().normalize('NFC').toLowerCase();
+  return !slug || !knownSlugs.has(slug);
+}
+
+export function routeIssueLabels(issue, row, knownSlugs) {
+  if (!issue.labels.includes('needs-verification')) return issue;
+  if (!pointsNowhere(row, knownSlugs)) return issue;
+  return {
+    ...issue,
+    labels: issue.labels.map((l) =>
+      l === 'needs-verification' ? 'invalid' : l,
+    ),
+  };
+}
+
 // ── dedupe ────────────────────────────────────────────────────────────────────
 export function dedupeKey(row) {
   const type = resolveType(row);
@@ -400,7 +425,7 @@ function clusterKey(row) {
   return (row.article_slug || '').toLowerCase().trim();
 }
 
-export function triageBatch(rows, existingIssues = []) {
+export function triageBatch(rows, existingIssues = [], opts = {}) {
   // Pass 1: 找出超量 cluster（只算非 spam 且有 slug 的回報）。
   const slugCount = new Map();
   for (const row of rows) {
@@ -444,7 +469,7 @@ export function triageBatch(rows, existingIssues = []) {
       return { row, decision: 'skip', reason: 'duplicate-existing-issue' };
     }
     seen.add(key);
-    const issue = buildIssue(row);
+    const issue = routeIssueLabels(buildIssue(row), row, opts.knownSlugs);
     const note =
       triageNoteFor(row) +
       (issue.injection?.suspected

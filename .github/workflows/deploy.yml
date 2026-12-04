@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy to Cloudflare
 
 on:
   push:
@@ -6,14 +6,20 @@ on:
     # iOS App 原始碼不影響網站，只改 App 時不重建（同一個 push 碰到網站檔就照常建）
     paths-ignore:
       - 'apps/**'
+  # 2026-11-29 起正式站在 Cloudflare Workers 靜態資產。GitHub Pages 曾經留著當
+  # 每天一次的冷備份，2026-12-02 哲宇決定拿掉，整個流程只部署到 Cloudflare。
+  # 要退回 GitHub Pages 的話，冷備份那一版的 job 在 commit 191a7d73bc 的
+  # deploy.yml 裡（見 reports/cloudflare-migration-plan-2026-11-28.md §九 結案）。
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  # Cloudflare 部署前要讀同一次 run 裡 validate job 的結果
+  actions: read
 
 concurrency:
+  # 群組名沿用 GitHub Pages 時代的 "pages"：改名的那一次，舊群組裡還在跑的部署
+  # 不會被取消，較舊的 commit 可能比較晚部署完、蓋掉新的。名字只是標籤，不必改。
   group: "pages"
   cancel-in-progress: true
 
@@ -97,20 +103,8 @@ jobs:
       - name: Install dependencies
         if: steps.node-modules-cache.outputs.cache-hit != 'true'
         run: npm ci --prefer-offline --no-audit
-      - name: Verify CJK Markdown parser contract
-        run: npm run test:markdown
-      - name: Validate frontmatter (changed files)
-        run: node scripts/core/test-frontmatter.mjs --ci
-
-      # SSOT article-health validation — full sweep on CI.
-      # Phase 10 promoted from shadow → hard gate. 2026-05-04 cleanup-1-4 promoted
-      # CI to hard fail (no observation period needed; pre-commit gate already
-      # caught drift, full sweep on main is the final safety net).
-      - name: Validate article health (SSOT, full sweep)
-        # ci-deploy profile: full sweep, blocks on HARD only. WARN is advisory
-        # surface (dashboard + human review). release-pr profile is the strict
-        # one for explicit release review (fails on WARN too).
-        run: python3 scripts/tools/article-health.py --all --profile=ci-deploy --quiet
+      # Markdown 契約、frontmatter、文章健康全掃三道驗證，2026-11-17 搬到下方
+      # 同時跑的 validate job（deploy 要等 build 與 validate 都綠才會走）。
 
       # （2026-06-10 audit 熱點 #7：原 Tier 1-3 .astro content-collection cache
       # 已移除 — repo 零 getCollection 呼叫（文章走 fs 直讀），cache 實測僅
@@ -230,6 +224,21 @@ jobs:
           path: public/og-images
           key: og-images-${{ hashFiles('scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
 
+      # ── 前置腳本的內容快取（2026-12-03，哲宇：「如果文章完全沒變，那就不用重算？」）──
+      # 搜尋索引：每篇文章用路徑＋內容的指紋存解析結果，每個輸出檔用輸入的指紋存上次產物
+      # （scripts/core/lib/content-manifest.mjs）。用內容當鍵，還原到哪一代都不會錯，
+      # 只差命中多少；快取壞掉或版本不符就完整重算。跟 OG 圖同樣 restore／save 拆開，
+      # 只在這次真的重算過時才存（下方 Save content cache）。
+      # 量測與產物比對：reports/cicd-speed-evaluation-2026-11-28.md 第十二節。
+      # 還原：刪掉這一步與 Save content cache（腳本沒有快取時就是完整重算）。
+      - name: Restore content cache
+        uses: actions/cache/restore@v5
+        with:
+          path: .cache/build-content
+          key: build-content-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            build-content-v1-
+
       - name: Build
         # Feedback widget config (2026-06-01). Unset → empty → resolveBackendKind()
         # falls back to 'github-only' (static GitHub-issue button), so the build is
@@ -243,29 +252,107 @@ jobs:
           PUBLIC_SUPABASE_URL: ${{ vars.PUBLIC_SUPABASE_URL }}
           PUBLIC_SUPABASE_ANON_KEY: ${{ vars.PUBLIC_SUPABASE_ANON_KEY }}
           PUBLIC_FEEDBACK_PROVIDERS: ${{ vars.PUBLIC_FEEDBACK_PROVIDERS }}
+          # Cloudflare 訪客分析的信標 token（見 Layout.astro）。沒設就不輸出信標。
+          PUBLIC_CF_BEACON_TOKEN: ${{ vars.PUBLIC_CF_BEACON_TOKEN }}
           # Lets prebuild generators (contributors + dashboard stars/forks) call the
           # GitHub API authenticated (5000 req/hr) instead of the 60/hr anonymous cap.
           # Without it, the stats fetch was rate-limited and stars went None → about
           # hero showed "0+" (2026-06-13 regression root-cause fix).
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run build
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        # 2026-11-28 分片建置：astro 產頁幾乎只用一顆核心（同款 runner 實測 CPU 143%），
+        # 把 13 個語言切成 4 份同時跑，241 秒 → 116 秒（run 46142747996）。
+        # `npm run build` 會自動帶 prebuild 與 postbuild；這裡拆開寫，中間換成
+        # build:sharded（scripts/core/build-sharded.mjs），前後兩步照舊。
+        # 產物跟單次建置比對過：頁面內容相同、sitemap 逐位元組相同、
+        # 瀏覽器算出來的樣式相同（scripts/tools/compare-build-styles.mjs）。
+        # 還原：把下面三行換回一行 `npm run build`。
+        run: |
+          npm run prebuild
+          npm run build:sharded
+          npm run postbuild
+      # 2026-11-29 正式站在 Cloudflare Workers 靜態資產（搬遷規劃：
+      # reports/cloudflare-migration-plan-2026-11-28.md）。建置一完成就在背景開始部署，
+      # Cloudflare 只收內容有變的檔。
+      # 先等同一次 run 的 validate job 過了才真的部署（scripts/ci/deploy-cloudflare-gated.sh）。
+      # secrets 沒設時腳本自己跳過、結束碼 0：沒設 secrets 的 fork 這次 run 會是綠的，
+      # 但沒有部署到任何地方（2026-12-02 拿掉 GitHub Pages 之後）。
+      - name: Deploy to Cloudflare (background)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TWMD_CF_WORKER_NAME: ${{ secrets.TWMD_CF_WORKER_NAME }}
+          TWMD_CF_CUSTOM_DOMAIN: ${{ secrets.TWMD_CF_CUSTOM_DOMAIN }}
+          TWMD_CF_NOINDEX: ${{ secrets.TWMD_CF_NOINDEX }}
+        run: |
+          nohup bash scripts/ci/deploy-cloudflare-gated.sh dist > "$RUNNER_TEMP/cloudflare-deploy.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/cloudflare-deploy.pid"
+      # 內容快取只在這次有重算時才存（腳本有更新快取就會寫 .cache/build-content.updated；
+      # 那個檔在快取資料夾外面，不會被存進去）。排在背景部署啟動之後，存檔的幾秒
+      # 藏在等部署的時間裡。Build 失敗時這一步不會跑，壞的產物不會進快取。
+      - name: Save content cache
+        if: hashFiles('.cache/build-content.updated') != ''
+        uses: actions/cache/save@v5
         with:
-          path: ./dist
-          # 放行 public/.well-known/（iOS Universal Links 的 apple-app-site-association）
-          include-hidden-files: true
+          path: .cache/build-content
+          key: build-content-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      # 等背景的 Cloudflare 部署跑完並印出結果。正式站在 Cloudflare，所以這一步失敗
+      # 就是這次部署失敗。
+      - name: Deploy to Cloudflare (result)
+        if: always()
+        run: |
+          pid_file="$RUNNER_TEMP/cloudflare-deploy.pid"
+          [ -f "$pid_file" ] || { echo "Cloudflare 部署沒有啟動"; exit 1; }
+          pid=$(cat "$pid_file")
+          # 背景行程不是這一步的子行程，不能用 wait，只能等它消失
+          for _ in $(seq 1 450); do kill -0 "$pid" 2>/dev/null || break; sleep 2; done
+          cat "$RUNNER_TEMP/cloudflare-deploy.log"
+          grep -q "\[deploy-cloudflare\] 完成\|跳過 Cloudflare 部署" "$RUNNER_TEMP/cloudflare-deploy.log"
 
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
+  # 2026-11-17 CI 加速：這三道驗證原本排在 build job 的最前面、依序跑（約 33 秒），
+  # 它們不讀 build 的任何產物，build 也不讀它們的。搬成同時跑的 job，
+  # 步驟、指令、環境（完整歷史 blobless clone＋mtime 還原＋同一份 node_modules
+  # 快取）照舊；Cloudflare 部署會先等 validate 的結果（deploy-cloudflare-gated.sh），
+  # validate 紅就不部署。
+  validate:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - name: Restore file mtimes from git history
+        run: python3 scripts/ci/restore-mtime.py --verify-min-ratio 0.9
+      - name: Setup Node (with npm cache)
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: 'npm'
+      - name: Restore node_modules cache
+        id: node-modules-cache
+        uses: actions/cache@v5
+        with:
+          path: node_modules
+          key: node-modules-${{ runner.os }}-${{ runner.arch }}-node22-${{ hashFiles('package-lock.json') }}
+      - name: Install dependencies
+        if: steps.node-modules-cache.outputs.cache-hit != 'true'
+        run: npm ci --prefer-offline --no-audit
+      - name: Verify CJK Markdown parser contract
+        run: npm run test:markdown
+      - name: Validate frontmatter (changed files)
+        run: node scripts/core/test-frontmatter.mjs --ci
+
+      # SSOT article-health validation — full sweep on CI.
+      # Phase 10 promoted from shadow → hard gate. 2026-05-04 cleanup-1-4 promoted
+      # CI to hard fail (no observation period needed; pre-commit gate already
+      # caught drift, full sweep on main is the final safety net).
+      - name: Validate article health (SSOT, full sweep)
+        # ci-deploy profile: full sweep, blocks on HARD only. WARN is advisory
+        # surface (dashboard + human review). release-pr profile is the strict
+        # one for explicit release review (fails on WARN too).
+        run: python3 scripts/tools/article-health.py --all --profile=ci-deploy --quiet
 
   # 2026-09-04 (#1666)：站上是不是空白頁，只有站上答得出來。
   # Layout.astro 把整頁的 visibility 綁在字型事件上；那道閘門曾經一個逾時
@@ -280,16 +367,25 @@ jobs:
     # 閘門在 install 階段就死、正式站的字型檢查等於沒跑。build job 用
     # ubuntu-24.04-arm + 同版本 playwright 是綠的（run 41281536831），這裡跟著釘。
     runs-on: ubuntu-24.04
-    needs: deploy
+    # 2026-11-29：正式站是在 build job 裡部署到 Cloudflare 的，所以掛在 build 後面
+    # （原本掛在 GitHub Pages 的 deploy job 後面，那個 job 2026-12-02 已拿掉）。
+    needs: build
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          # 閘門只跑 scripts/tools/check-font-gate.mjs（只 import playwright），
+          # 打的是正式站，不需要 1.16GB 的工作樹。根目錄的 .nvmrc 與
+          # package.json cone 模式會一起抓。
+          sparse-checkout: scripts/tools
       - uses: actions/setup-node@v6
         with:
           # 寫死 '22' 會拿 runner 快取裡的最新 22.x；2026-10-24 快取停在 22.23.3
           # 而 astro 7.4.2 要 >=22.23.4，deploy build 當場死。改讀單一來源。
           node-version-file: .nvmrc
-      - run: npm i -D playwright@1.59.1 --no-save
+      # --ignore-scripts：postinstall 的 sync.sh 要讀 knowledge/，sparse 下沒有；
+      # 這道閘門打的是正式站，用不到 sync 產的 src/content，也用不到 husky。
+      - run: npm i -D playwright@1.59.1 --no-save --ignore-scripts
       - run: npx playwright install chromium
       - name: 字型拿不到時，讀者還看得到內容嗎
         run: node scripts/tools/check-font-gate.mjs --url=https://taiwan.md --paths=/,/about/,/en/

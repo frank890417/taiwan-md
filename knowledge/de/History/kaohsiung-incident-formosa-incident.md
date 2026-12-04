@@ -1,6 +1,6 @@
 ---
-title: 'Der Kaohsiung-Zwischenfall (Formosa-Zwischenfall)'
-description: 'Ein Militärprozess, der die Oppositionsbewegung endgültig zerschlagen sollte, wurde durch die öffentliche Übertragung unversehens zum wirkungsvollsten Werbefilm für die taiwanische Demokratie.'
+title: 'Kaohsiung-Zwischenfall'
+description: 'Ein Militärprozess, der die Oppositionsbewegung eigentlich hätte zerschlagen sollen, wurde durch die öffentliche Verhandlung und die vollständige Abdruck in Zeitungen ungewollt zum wirkungsvollsten Propagandastück für Taiwans Demokratie.'
 date: 2026-03-31
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Geschichte',
     'Demokratisierung',
     'Menschenrechte',
-    'Dangwai-Bewegung',
+    'Tangwai-Bewegung',
     'Kriegsrecht',
   ]
 subcategory: '現代歷史'
@@ -16,205 +16,175 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-31
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/美麗島事件.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:b6388def07095d7a'
-sourceBodyHash: 'sha256:023966d5fd73721a'
-translatedAt: '2026-09-26T23:27:07+08:00'
+sourceCommitSha: '456d0c5d3b'
+sourceContentHash: 'sha256:26e63cb539ad7891'
+sourceBodyHash: 'sha256:d01a1ac916e2c03d'
+translatedAt: '2026-12-04T05:07:01+08:00'
 ---
 
-Am 28. Februar 1980 wartete Lin Yi-hsiung im Militärgefängnis Chingmei in Taipeh auf seinen Prozess. An diesem Tag standen Polizisten und Geheimdienstpersonal den ganzen Tag vor der Tür seines Hauses in der Xinyi-Straße Wache, doch niemand betrat es. Erst in der Abenddämmerung entdeckte man: Seine 60-jährige Mutter, Lin You A-mei（林游阿妹）, war mit 13 Messerstichen im Keller tot aufgefunden worden. Seine siebenjährigen Zwillingstöchter Lin Liang-chun und Lin Ting-chun waren je von einem Stich durchbohrt worden, der Brust und Rücken durchdrang, und starben auf der Stelle. Die neunjährige älteste Tochter Lin Huan-chun erlitt sechs Stichwunden; sie trug zufällig ihren Schulranzen auf dem Rücken und überlebte wie durch ein Wunder. [^12]
+Am 28. Februar 1980 wurde der Kaohsiung-Fall im Militärgefängnis Jingmei verhandelt, die Angehörigen der Angeklagten waren bereits früh morgens erschienen, um der Verhandlung beizuwohnen. Gegen Mittag rief Lin Yi-hsiungs Ehefrau Fang Su-min dreimal zu Hause in der Xinyi Road an, doch niemand nahm ab. Sie bat daraufhin Lin Yi-hsiungs Sekretärin Tien Chiu-chin, nachzusehen. Gegen 14 Uhr entdeckte Tien Chiu-chin Lin Yi-hsiungs 9-jährige älteste Tochter Lin Huan-chun mit sechs Messerstichen auf dem Bett liegend. Lin Yi-hsiungs Mutter Lin Yu A-mei lag mit vierzehn Messerstichen am Fuße der Kellertreppe. Die 7-jährigen Zwillingstöchter Lin Liang-chun und Lin Ting-chun hatten jeweils einen Stich erlitten und waren sofort tot. Lin Huan-chun überlebte nach notärztlicher Versorgung.[^12]
 
-Jener Tag war der 33. Jahrestag des 228-Vorfalls. Der Täter ist bis heute unbekannt.
+Dieser Tag war der 33. Jahrestag des 228-Zwischenfalls. Der Täter ist bis heute unbekannt.
 
-> **30-Sekunden-Überblick:** Am 10. Dezember 1979 veranstaltete die Zeitschrift _Formosa_ (chinesisch 美麗島, „Schöne Insel") in Kaohsiung eine Kundgebung zum Internationalen Tag der Menschenrechte, die in Zusammenstößen zwischen Polizei und Demonstranten eskalierte; anschließend wurden über 150 Menschen verhaftet. [^1] Mit dem öffentlichen Militärprozess von 1980 wollte die Kuomintang-Regierung die Opposition auf dem Rechtsweg zerschlagen – doch die Fernsehübertragung verbreitete die demokratischen Forderungen der außerparlamentarischen Bewegung (Dangwai) zum ersten Mal im ganzen Land. Von den jungen Anwälten, die die Angeklagten verteidigten – Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang und Chang Chun-hsiung – wurde später der eine Präsident, andere Premierminister. Von den acht Angeklagten waren später sieben Vorsitzender oder amtierender Vorsitzender der Demokratischen Fortschrittspartei (DPP).
+> **30-Sekunden-Überblick:** Am 10. Dezember 1979 veranstaltete das Magazin _Formosa_ (Meilidao) in Kaohsiung eine Kundgebung zum Internationalen Tag der Menschenrechte, die zu Zusammenstößen zwischen Polizei und Zivilisten führte. Anschließend wurden über 150 Personen festgenommen.[^1] Der öffentliche Militärprozess 1980 sollte die Oppositionsbewegung per Gesetz zerschlagen, doch durch die großflächige Berichterstattung in Zeitungen gelangten die demokratischen Forderungen der Tangwai-Bewegung erstmals in die ganze Insel. Jene jungen Anwälte, die für die Angeklagten verteidigten – Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung – wurden später Präsident bzw. Premierminister. Unter den acht Angeklagten waren sieben später Vorsitzender oder amtierender Vorsitzender der DPP.[^13]
 
-## Eine Zeitschrift, der Vorläufer einer Partei
+## Ein Magazin, der Vorläufer einer Partei
 
-Ende 1978 riss ein strukturelles Loch in die amerikanisch-taiwanische Beziehung: Die USA brachen die diplomatischen Beziehungen zur Republik China (Taiwan) ab. Chiang Ching-kuo erließ daraufhin sofort eine Notverordnung, die geplanten Nachwahlen zur Ergänzung der Volksvertretung wurden auf unbestimmte Zeit verschoben, und die außerparlamentarische Bewegung (Dangwai) verlor damit ihren wichtigsten Kanal zur politischen Teilhabe.
+Ende 1978 riss in den taiwanisch-amerikanischen Beziehungen ein großes Loch: Die USA brachen die diplomatischen Beziehungen zur Republik China ab. Chiang Ching-kuo erließ daraufhin ein Notstandsdekret, die geplante Ergänzungswahl für Parlamentssitze wurde auf unbestimmte Zeit verschoben, und die Tangwai-Politiker verloren ihren wichtigsten Partizipationskanal.
 
-Sie wichen auf das Zeitschriftenwesen aus.
+Sie wandten sich dem Magazinmachen zu.
 
-Im Juni 1979 wurde die Zeitschrift _Formosa_ offiziell gegründet, mit Huang Hsin-chieh als Herausgeber, Hsu Hsin-liang (許信良) als Präsident und Shih Ming-teh als Geschäftsführer. Der Name der Zeitschrift stammt von einem gleichnamigen Lied von Li Shuang-tse (李雙澤). Die 61 Vorstandsmitglieder versammelten außerparlamentarische Kräfte aus ganz Taiwan[^1] – von dem radikalen, für die taiwanische Unabhängigkeit eintretenden Shih Ming-teh bis zum vergleichsweise gemäßigten Kang Ning-hsiang (康寧祥) – und bildeten damit fast schon eine Partei ohne Parteinamen.
+Im Juni 1979 wurde die _Formosa_-Magazingesellschaft offiziell gegründet, mit Huang Hsin-chieh als Herausgeber, Hsu Hsin-liang als Präsident und Shih Ming-teh als Generaldirektor. Der Name stammte aus dem gleichnamigen Lied von Lee Shuang-tze. Das Magazin versammelte praktisch alle Strömungen der Tangwai-Bewegung[^11] – vom radikal für Unabhängigkeit eintretenden Shih Ming-teh bis zum relativ moderaten Kang Ning-hsiang – und bildete beinahe eine Partei ohne Parteinamen.
 
-Nach dem Erscheinen der ersten Ausgabe im August stiegen die Verkaufszahlen stetig, und im Oktober unterhielt die Zeitschrift bereits Geschäftsstellen in elf Städten im ganzen Land. [^7] Die Behörden wurden nervös. Ab September kam es wiederholt zu Überfällen auf die Büros. Am 29. November wurden Huang Hsin-chiehs Wohnhaus in Taipeh und die Geschäftsstelle in Kaohsiung gleichzeitig mit Äxten verwüstet, während die Geschäftsstelle in Pingtung von einer Person mit einer Schusswaffe angegriffen wurde und dabei ein Mitarbeiter durch Hiebe verletzt wurde.
+Nach der Erstausgabe im August stiegen die Verkaufszahlen stetig, im November lag die Auflage bereits über 80.000 Exemplaren.[^11] Die Repressionen ließen nicht lange auf sich warten: Am 8. September wurde die Gründungsfeier vor dem Zhongtai Hotel in Taipeh von einer Menschenmenge umzingelt. Am 29. November wurden Huang Hsin-chiehs Wohnhaus und Büro in Taipeh verwüstet, am selben Tag auch das Büro in Kaohsiung mit Messern zerstört. Am 7. Dezember wurde das Büro in Pingtung mit Äxten angegriffen, eine Person verletzt.[^11]
 
-Die Zeitschrift hatte ursprünglich geplant, am 10. Dezember, dem Internationalen Tag der Menschenrechte, eine Gedenkveranstaltung in Kaohsiung abzuhalten. Trotz wiederholter Drohanrufe, die eine Absage forderten, entschied man sich, wie geplant fortzufahren.
+Das Magazin hatte ursprünglich geplant, am 10. Dezember, dem Internationalen Tag der Menschenrechte, in Kaohsiung eine Gedenkveranstaltung abzuhalten. Der Antrag wurde nie bewilligt, doch die Tangwai-Politiker beschlossen, trotzdem hinzufahren.[^1][^11]
 
-## Der 10. Dezember 1979: Der Kreisverkehr am Dagangpu in Kaohsiung
+## 10. Dezember 1979, Dagangpu-Rondell in Kaohsiung
 
-Kurz nach 18 Uhr setzte sich der Demonstrationszug von der Geschäftsstelle aus in Bewegung. Der ursprünglich vorgesehene Versammlungsort, der Rotary-Park, war bereits abgeriegelt worden, sodass der Zug zum großen Kreisverkehr an der Kreuzung von Zhongshan-Straße und Zhongzheng-Straße auswich. Mehrere Zehntausend Menschen versammelten sich dort.
+Gegen 18 Uhr setzte sich der Demonstrationszug vom Büro in Bewegung. Der ursprüngliche Veranstaltungsort, der Rotary-Park, war abgeriegelt, woraufhin die Menge zum großen Rondell an der Kreuzung Zhongshan Road / Zhongzheng Road auswich. Zehntausende versammelten sich.
 
-> **⚠️ Kontroverse Ansicht**
-> Wer in jener Nacht zuerst Gewalt anwendete, wird bis heute unterschiedlich dargestellt. Die Behörden warfen den außerparlamentarischen Kräften vor, absichtlich Unruhe gestiftet zu haben; die Dangwai-Seite und zahlreiche Augenzeugen schilderten dagegen, dass sich unbekannte Personen in Zivilkleidung mit Parteiabzeichen unter die Menge gemischt, Eier geworfen und Chaos gestiftet hätten, woraufhin die Bereitschaftspolizei den Kreis schrittweise verengte, Tränengas einsetzte und erst nach dem Vorrücken der Räumfahrzeuge in die Menge der heftige Zusammenstoß zwischen beiden Seiten ausbrach. Ein Bericht der Zeitschrift _Story_ (StoryStudio) hielt fest, dass mehrere Augenzeugen aussagten, es seien Personen eingedrungen, die zuerst zugeschlagen hätten. [^5] Am Ende wurden insgesamt etwa hundert Angehörige von Militärpolizei und Polizei verletzt, auch auf Seiten der außerparlamentarischen Kräfte gab es Verletzte. [^1]
+> **⚠️ Streitige Perspektiven**
+> Wer an jenem Abend den ersten Schlag ausführte, ist bis heute umstritten. Die offizielle Darstellung beschuldigt die Tangwai-Seite der vorsätzlichen Provokation. Eine andere Schilderung lautet: Anti-Aufruhr-Einheiten rückten vor, ein Wasserwerfer stieß Rauch aus, was die erste Welle von Zusammenstößen auslöste, danach wurden Tränengasgranaten abgefeuert, zahlreiche Wasserwerfer fuhren in die Menge und entfachten heftigere Auseinandersetzungen[^1]; es heißt auch, Zivilagenten hätten Eier auf Redner geworfen, um zu provozieren[^7]. Ein Artikel der Website _StoryStudio_ mit Bildmaterial berichtet, es habe Gerüchte gegeben, wonach zuständige Stellen Unterweltbanden genutzt hätten, um Unruhe zu stiften, und Zeugen hätten gesehen, wie eine Gruppe Knüppel tragender Schläger sich in den Zug mischte und als Erste auf die Verfassungswache losging.[^5] Bei den Opferzahlen behauptete die Behörde zunächst, etwa 183 Polizisten und Soldaten seien verletzt, unter Zivilisten gebe es keine Verletzten; nach Kritik korrigierte sie die Zahl auf über 50 Verletzte.[^11]
 
-Der Konflikt dauerte bis tief in die Nacht. Am nächsten Tag bezeichneten die Medien ihn unisono als „Gewaltvorfall" und „Rebellion".
+Die Auseinandersetzungen dauerten bis tief in die Nacht. Am nächsten Tag berichteten die Medien einhellig von einem „Gewaltvorfall“ und „Aufruhr“.
 
 ## 26 Tage auf der Flucht
 
-Am frühen Morgen des 13. Dezember, noch vor Tagesanbruch, begann eine landesweit zeitgleiche Verhaftungswelle. Dangwai-Persönlichkeiten wie Chen Chu, Lin Yi-hsiung, Annette Lu und Chang Chun-hung (張俊宏) wurden nacheinander festgenommen; Huang Hsin-chieh wurde am Morgen des 14. verhaftet, nachdem der Legislativ-Yuan im Geheimen zugestimmt hatte.
+Am 13. Dezember, noch vor Tagesanbruch, begann die landesweite Großfestnahme. Chen Chu, Lin Yi-hsiung, Annette Lu, Chang Chun-hung und andere Tangwai-Führer wurden nacheinander verhaftet, Huang Hsin-chieh am 14. Dezember nach geheimer Zustimmung des Legislativ-Yuans festgenommen.
 
 Nur Shih Ming-teh entkam.
 
-Er wurde zur Schlagzeile der Abendnachrichten jenes Tages. Die Regierung erließ einen Fahndungsaufruf, das Kopfgeld wurde rasch von NT$500.000 auf NT$1.000.000 erhöht, [^9] sein Gesicht war überall auf Zeitungen, im Fernsehen und an Strommasten zu sehen. Shih Ming-teh versteckte sich mithilfe eines Netzwerks von Freunden an wechselnden Orten und bat die Zahnärztin Chang Wen-ying, sein Aussehen durch eine Schönheitsoperation zu verändern. Pfarrer Kao Chun-ming und die Kirchenälteste Lin Wen-chen von der Presbyterianischen Kirche, die ihm beim Verstecken halfen, wurden später ebenfalls dafür inhaftiert.
+Er wurde zum Hauptthema der Abendnachrichten. Die Regierung erließ einen Steckbrief, das Kopfgeld wurde von 500.000 auf 1 Million New Taiwan Dollar erhöht,[^11] sein Gesicht war in Zeitungen, im Fernsehen, an Telegraphenmasten allgegenwärtig. Shih Ming-teh versteckte sich mithilfe von Freundesnetzwerken und ließ sich von Zahnarzt Chang Wen-ying das Gesicht operativ verändern. Der Presbyterianer-Pfarrer Kao Chun-ming und Presbyter Lin Wen-chen, die ihn versteckt hatten, wurden später deswegen inhaftiert.[^1]
 
 26 Tage später, am 8. Januar 1980, wurde Shih Ming-teh in Taipeh gefasst.
 
-> **✦** „Drei Tage später, am frühen Morgen des 13. Dezember im tiefsten Winter, noch vor Tagesanbruch, gelang Shih Ming-teh überraschend die Flucht aus einer Verhaftungsaktion, bei der Geheimagenten sein Haus dicht umstellt hatten – wodurch der von den Geheimdienstbehörden zuvor ausgearbeitete „Plan An-Ho" scheiterte." — United Daily News (2024) [^9]
+> **✦** „Oberbefehlshaber Shih Ming-teh entkam auf wundersame Weise der Festnahme, obwohl sein Haus von Agenten dicht umstellt war – damit scheiterte der zuvor geplante ‚Anhe-Plan‘ der Geheimdienste.“ – United Daily News (2024)[^9]
 
-Die Verhaftungsaktion zog letztlich 152 bis 156 Personen in Mitleidenschaft. [^5]
+Zur Zahl der Beteiligten gibt das Garrison Command zwei Angaben: 152 Personen[^11] und 156 Personen[^3].
 
-## Der große Militärprozess: Was die Angeklagten sagten, das die Kuomintang am wenigsten hören wollte
+## Der große Militärprozess: Die Angeklagten sagten das, was die KMT am wenigsten hören wollte
 
-Im Februar 1980 erhoben Militärstaatsanwälte Anklage gegen acht Personen – Shih Ming-teh, Huang Hsin-chieh, Lin Yi-hsiung, Annette Lu, Chang Chun-hung, Chen Chu, Yao Chia-wen und Lin Hung-hsuan – wegen Verstoßes gegen „Artikel 2 Absatz 1 des Gesetzes zur Ahndung von Rebellion": der Absicht, die Regierung mit rechtswidrigen Mitteln zu stürzen, und deren Umsetzung ins Werk gesetzt zu haben – im Volksmund kurz „Artikel 2-1" genannt, der einzige Straftatbestand, der zwingend die Todesstrafe vorsah. [^1]
+Im Februar 1980 erhoben Militärstaatsanwälte gegen Shih Ming-teh, Huang Hsin-chieh, Lin Yi-hsiung, Annette Lu, Chang Chun-hung, Chen Chu, Yao Chia-wen und Lin Hung-hsuan Anklage nach Artikel 2 Absatz 1 des „Gesetzes zur Bestrafung von Aufruhr“ – Vorsatz, die Regierung mit illegalen Mitteln zu stürzen und Handlungen dazu gesetzt zu haben,通称 „Artikel 2-1“, die einzige Bestimmung mit Todesstrafe.[^1]
 
-Ursprünglich hätte dies ein hinter verschlossenen Türen rasch entschiedener Fall werden sollen. Doch Auslandstaiwaner betrieben in den USA groß angelegtes Lobbying beim Kongress, Medien wie CNA und BBC richteten ihre Aufmerksamkeit darauf, und selbst die Botschaft der Volksrepublik China in den USA gab eine Erklärung zur Unterstützung der außerparlamentarischen Kräfte ab. Der internationale Druck zwang die Regierung Chiang Ching-kuos zu einer unerwarteten Entscheidung: einem öffentlichen Prozess. [^10]
+Eigentlich sollte es ein schneller, hinter verschlossenen Türen abgewickelter Prozess werden. Die Autorin Chen Wan-chen blickte später zurück: Viele Taiwaner in den USA betrieben Lobbyarbeit im Kongress, sogar die damalige chinesische Botschaft in den USA und die _Renmin Ribao_ veröffentlichten Erklärungen zur Unterstützung der Tangwai-Seite. Der internationale Druck veranlasste das KMT-Regime zu einem öffentlichen Prozess.[^3]
 
-Am 18. März 1980 wurde im ersten Gerichtssaal des Untersuchungsgefängnisses Chingmei die Verhandlung eröffnet; sie zog sich über neun aufeinanderfolgende Tage hin. [^2]
+Am 18. März 1980 eröffnete der Erste Gerichtssaal des Jingmei-Gefängnisses die Verhandlung, die neun Tage lang dauerte.[^2][^6]
 
-Chen Wan-chen (陳婉真), die seit Jahren in der taiwanischen Demokratiebewegung aktiv war, schrieb später: „In diesen Gerichtsschlachten des großen „Formosa-Prozesses" erkannten immer mehr Taiwaner, dass die außerparlamentarischen Kräfte keineswegs gewöhnliche Verbrecher waren, sondern einzig für die Demokratie kämpften." [^6][^1]
+Chen Wan-chen, die sich jahrelang für Taiwans Demokratiebewegung engagiert hatte, schrieb später: „In jenen Gerichtsschlachten des ‚Formosa-Großprozesses‘ erkannten immer mehr Taiwaner, dass die Tangwai-Leute keineswegs Banditen waren, sondern lediglich für Demokratie kämpften.“[^3]
 
-Vor Gericht erklärte Shih Ming-teh, „Taiwan sollte unabhängig sein, und sei es de facto bereits seit über dreißig Jahren – nur trage es gegenwärtig den Namen Republik China", und zählte „das Parteienverbot, das Presseverbot, das Kriegsrecht und das „ewige Parlament"" als die vier großen Übel auf dem Weg zu Taiwans Demokratisierung auf. [^1] Diese Worte verbreiteten sich über die Medien im ganzen Land – eine Wirkung, mit der die Regierung überhaupt nicht gerechnet hatte.
+Shih Ming-teh erklärte vor Gericht, Taiwan solle unabhängig sein und sei de facto seit über dreißig Jahren unabhängig, der heutige Name laute Republik China. Er bezeichnete „Parteiverbot, Presseverbot, Kriegsrecht und das ewige Parlament“ als die vier großen Übel der Demokratisierung Taiwans.[^3][^4] Diese Worte verbreiteten sich über Zeitungen über die ganze Insel – ein Effekt, den die Regierung völlig unerwartet traf.[^6]
 
-Am 5. April erging das militärgerichtliche Urteil: lebenslange Haft für Shih Ming-teh, 14 Jahre für Huang Hsin-chieh, jeweils 12 Jahre für die übrigen sechs. Unter internationalem Druck wurde Shih Ming-tehs Todesstrafe umgewandelt. [^10][^2]
+Am 18. April wurde das Urteil verkündet: Shih Ming-teh lebenslange Haft, Huang Hsin-chieh 14 Jahre, die anderen sechs jeweils 12 Jahre.[^11][^15] Die Anklage hatte den „Artikel 2-1“ mit einziger Todesstrafe herangezogen, das härteste Urteil war jedoch lebenslange Haft.[^1] Es gibt auch Berichte, wonach Shih Ming-teh zunächst zum Tode verurteilt und unter internationalem Druck zu lebenslanger Haft begnadigt wurde.[^3][^11]
 
-| Angeklagte(r)    | Urteil           |
-| ---------------- | ---------------- |
-| Shih Ming-teh    | Lebenslange Haft |
-| Huang Hsin-chieh | 14 Jahre Haft    |
-| Lin Yi-hsiung    | 12 Jahre Haft    |
-| Annette Lu       | 12 Jahre Haft    |
-| Chang Chun-hung  | 12 Jahre Haft    |
-| Chen Chu         | 12 Jahre Haft    |
-| Yao Chia-wen     | 12 Jahre Haft    |
-| Lin Hung-hsuan   | 12 Jahre Haft    |
+| Angeklagter      | Urteil                   |
+| ---------------- | ------------------------ |
+| Shih Ming-teh    | Lebenslange Haft         |
+| Huang Hsin-chieh | 14 Jahre Freiheitsstrafe |
+| Lin Yi-hsiung    | 12 Jahre Freiheitsstrafe |
+| Annette Lu       | 12 Jahre Freiheitsstrafe |
+| Chang Chun-hung  | 12 Jahre Freiheitsstrafe |
+| Chen Chu         | 12 Jahre Freiheitsstrafe |
+| Yao Chia-wen     | 12 Jahre Freiheitsstrafe |
+| Lin Hung-hsuan   | 12 Jahre Freiheitsstrafe |
 
-## Das Blutbad im Haus der Familie Lin: der 28. Februar 1980
+## Der Blutfall im Haus Lin: 28. Februar 1980
 
-Neun Tage vor Beginn des Militärprozesses ereignete sich in Lin Yi-hsiungs Haus das, womit dieser Artikel begann.
+Neunzehn Tage vor Eröffnung der öffentlichen Verhandlung ereignete sich im Haus der Familie Lin der zu Beginn beschriebene Vorfall.
 
-Das Haus in der Xinyi-Straße in Taipeh stand vor und nach der Tat den ganzen Tag unter der Überwachung von Geheimdienstpersonal. Zum Tatzeitpunkt betrat niemand das Haus. [^12]
+Das Haus stand damals unter Überwachung der Geheimdienste, das Telefon war abgehört. Der Bericht der Obersten Staatsanwaltschaft von 2009, der die Ermittlungen wieder aufnahm, listet vier Anrufe am Tatort auf, einer davon vermutlich vom Täter. Der Bericht stellt auch fest, dass es keine Beweise für die Anwesenheit von Geheimdienstmitarbeitern in der Umgebung vor dem Tatzeitpunkt gibt.[^12]
 
-Dieses Detail verleiht den Worten „bis heute unaufgeklärt" ein kaum in Worte zu fassendes Gewicht.
-
-Lin Yi-hsiung wusste im Gefängnis nicht, dass seine Familie tot war; er wurde erst zwei Tage später informiert. Er konnte damals nicht zur Trauerfeier gehen. Die älteste Tochter, Lin Huan-chun, lebte später zusammen mit ihrer Mutter Fang Su-min (方素敏) in den USA. Das Blutbad im Haus der Familie Lin wurde zum tiefsten Einschnitt im politischen Wirken [Lin Yi-hsiungs](/de/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/) und ist zugleich einer der schwersten bis heute ungelösten Fälle im Prozess der [Übergangsgerechtigkeit](/de/history/taiwan-transitional-justice/) in Taiwan. [^12]
+In der Nacht desselben Tages wurde Lin Yi-hsiung gegen Kaution freigelassen.[^12] Die älteste Tochter Lin Huan-chun ging später in die USA zum Studium. Der Blutfall im Haus Lin wurde zum tiefsten politischen Mal in [Lin Yi-hsiungs](/de/people/lin-yi-hsiung-democracy-advocate-tragedy-survivor/) Leben und bleibt einer der schwersten ungelösten Fälle im Prozess der [Transitional Justice Taiwans](/de/history/taiwan-transitional-justice/).[^12]
 
 > **📝 Kuratorennotiz**
-> Warum sich das Blutbad im Haus der Familie Lin ausgerechnet am Jahrestag des 228-Vorfalls ereignete, bleibt bis heute ein Rätsel. Manche halten es für eine bewusst gewählte Terminierung, andere für einen Zufall. Wie viele Dinge sich während der Zeit des [weißen Terrors](/de/history/taiwan-white-terror/) in Taiwan „zufällig" so fügten – die Antwort darauf haben Gerichtsurteile noch nie geben können.
+> Warum der Blutfall im Haus Lin just am 228-Tag geschah, bleibt ein Rätsel. Manche halten es für eine bewusste Datumswahl, andere für Zufall. In der Ära des [Weißen Terrors in Taiwan](/de/history/taiwan-white-terror/) passierten zu viele Dinge „zufällig“ – die Antworten findet man nie in Gerichtsurteilen.
 
-## Eine Verteidigerbank, aus der ein Präsident und drei Premierminister hervorgingen
+## Ein Verteidigungstisch, aus dem ein Präsident und drei Premierminister hervorgingen
 
-Als die 15 Verteidiger 1980 den Fall des großen Formosa-Prozesses übernahmen, setzten sie damit beinahe ihre gesamte politische Zukunft aufs Spiel. In jener Zeit war die Verteidigung von „Rebellen" an sich schon ein politisches Bekenntnis. [^1]
+Die 15 Verteidigungsanwälte, die 1980 den Formosa-Großprozess übernahmen, setzten praktisch ihre politische Existenz aufs Spiel. In jener Zeit war die Verteidigung von „Aufrührern“ an sich schon ein politisches Bekenntnis.[^11]
 
-Es waren: Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien (江鵬堅), Yu Ching (尤清), Chang Cheng-hsiung (張政雄), Kuo Chi-jen (郭吉仁), Cheng Sheng-chu (鄭勝助) und mehrere weitere.
+Es waren: Chen Shui-bian, Hsieh Chang-ting, Su Tseng-chang, Chang Chun-hsiung, Chiang Peng-chien, Yu Ching, Chang Cheng-hsiung, Kuo Chi-jen, Cheng Sheng-chu und weitere.
 
-Aus diesem Kreis wurde später:
+Ihr späterer Werdegang:
 
-1. **28.09.1986** — Die Demokratische Fortschrittspartei (DPP) wurde gegründet; Chiang Peng-chien zum ersten Parteivorsitzenden gewählt
-2. **20.05.1990** — Lee Teng-hui begnadigte die politischen Gefangenen des Formosa-Zwischenfalls
-3. **18.03.2000** — Chen Shui-bian wurde zum Präsidenten der Republik China gewählt, als erster Präsident, der nicht der Kuomintang angehörte
-4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting und Su Tseng-chang bekleideten nacheinander das Amt des Premierministers
-5. **2019–2023** — Su Tseng-chang war während der Amtszeit von Präsidentin [Tsai Ing-wen](/de/people/tsai-ing-wen/) erneut Premierminister
+1. **10.11.1986** — Die am 28. September desselben Jahres gegründete DPP wurde von Chiang Peng-chien als erstem Vorsitzenden geleitet[^13]
+2. **20.05.1990** — Lee Teng-hui begnadigte die politischen Gefangenen des Formosa-Falls
+3. **18.03.2000** — Chen Shui-bian wurde zum Präsidenten der Republik China gewählt, erster nicht-KMT-Präsident
+4. **2000–2008** — Chang Chun-hsiung, Hsieh Chang-ting, Su Tseng-chang amtierten nacheinander als Premierminister
+5. **2019–2023** — Su Tseng-chang wurde unter Präsidentin [Tsai Ing-wen](/de/people/tsai-ing-wen/) erneut Premierminister
 
-Chen Shui-bian übernahm damals die Verteidigung von Huang Hsin-chieh. Der Mann, den er verteidigte, wurde später der dritte Parteivorsitzende der DPP.
+Chen Shui-bian verteidigte Huang Hsin-chieh. Jener, den er verteidigte, wurde später dritter Vorsitzender der DPP.
 
-Von den acht Angeklagten wiederum waren, mit Ausnahme von Lin Hung-hsuan, alle sieben übrigen nach ihrer Haftentlassung Vorsitzende oder amtierende Vorsitzende der DPP. Annette Lu diente später zwei Amtszeiten als Vizepräsidentin, [Chen Chu](/de/people/chen-chu-democracy-activist/) war zwölf Jahre lang Bürgermeisterin von Kaohsiung, bevor sie Präsidentin des Kontroll-Yuan wurde, und Yao Chia-wen wurde Präsident des Prüfungs-Yuan. [^3]
+Gleichzeitig waren unter den acht Angeklagten, abgesehen von Lin Hung-hsuan, alle sieben nach ihrer Entlassung Vorsitzender oder amtierender Vorsitzender der DPP.[^13] Annette Lu wurde zweimal Vizepräsidentin, [Chen Chu](/de/people/chen-chu-democracy-activist/) war 12 Jahre Bürgermeisterin von Kaohsiung und wurde anschließend Präsidentin des Kontroll-Yuans, Yao Chia-wen wurde Präsident des Prüfungs-Yuans.[^3]
 
-Wu Nai-te (吳乃德), Forscher an der Academia Sinica, analysierte: „In den Jahren nach dem „Formosa-Zwischenfall" war das diktatorische Regime der Kuomintang zugleich am verwundbarsten. Der Austritt aus den Vereinten Nationen und die Aufnahme diplomatischer Beziehungen zwischen den USA und der Volksrepublik China entzogen dem autoritären System der Kuomintang seine Legitimität; da eine Rückeroberung des Festlands nicht mehr möglich war, musste gemäß der Verfassung und ihren Drei Volksprinzipien das Parlament vollständig neu gewählt und das Kriegsrecht aufgehoben werden." (Zitiert nach BBC Chinesisch, 2019) [^3]
-
-> **📝 Kuratorennotiz**
-> Taiwans [demokratische Transformation](/de/history/taiwan-democratization/) nahm einen eigentümlichen Verlauf: Es war letztlich Chiang Ching-kuo selbst, der die Aufhebung des Kriegsrechts vorantrieb – nicht der Straßendruck, der ihn direkt zu Fall brachte. Der Formosa-Zwischenfall setzte einen widersprüchlichen Prozess in Gang: Er brachte fast die gesamte außerparlamentarische Elite ins Gefängnis, zugleich aber führte er die Taiwaner zum ersten Mal in die öffentliche Debatte darüber, „ich will wählen, ich will frei Zeitungen herausgeben dürfen, ich will echte Wahlen haben".
-
-## Wellen der Demokratisierung: Das Echo der 1980er Jahre
-
-Nach dem Formosa-Zwischenfall füllten die Familienangehörigen der Häftlinge und die Verteidiger die durch die Inhaftierung der Politiker entstandene Lücke, indem sie selbst kandidierten. Bei den Kommunalwahlen 1981 traten Fang Su-min (Ehefrau von Lin Yi-hsiung), Hsu Jung-shu (許榮淑, Ehefrau von Chang Chun-hung), Chen Shui-bian und andere als Angehörige oder Anwälte in den Wahlkampf ein und entfachten eine noch größere oppositionelle Dynamik. [^6]
-
-Dieser Weg führte schließlich zu:
-
-- 28. September 1986: Die Demokratische Fortschrittspartei wurde – während das Kriegsrecht noch in Kraft war – im Grand Hotel Taipeh gegründet
-- Juli 1987: [Taiwan hob das 38 Jahre währende Kriegsrecht auf](/de/history/martial-law-era/)
-- 1988: Das Presseverbot wurde aufgehoben, [Lee Teng-hui](/de/people/lee-teng-hui/) übernahm die Präsidentschaft
-- 1990: Die politischen Gefangenen des Formosa-Zwischenfalls wurden begnadigt
-- 1996: Die erste direkte Präsidentschaftswahl fand statt
-
-Die Auswirkungen des Zwischenfalls reichten auch in die Kulturszene hinein. Ein Buchauszug von _The Reporter_ (報導者) weist darauf hin, dass sich mehrere Autoren der Kulturszene nach dem Formosa-Zwischenfall lokalen Anliegen und der Menschenrechtsliteratur zuwandten und damit zu einer wichtigen Triebkraft der einheimischen Literaturbewegung der 1980er Jahre wurden. [^8]
-
-## Shih Ming-tehs späte Jahre: Die andere Seite eines Helden
-
-Shih Ming-teh verbüßte wegen des Formosa-Zwischenfalls zehn Jahre Haft und verbrachte damit die wichtigsten Jahre seines Lebens im Gefängnis. Nach seiner Entlassung wurde er Vorsitzender der DPP und von vielen „Taiwans Mandela" genannt. [^4]
-
-Dann tat er 2006 etwas, das nahezu alle früheren Weggefährten gegen ihn aufbrachte.
-
-Er hielt den damaligen Präsidenten Chen Shui-bian der Korruption für verdächtig, rief mit einem Spendenaufruf von jeweils NT$100 pro Kopf eine Million Menschen zur „Millionen-Menschen-Bewegung gegen Korruption und für den Rücktritt von Chen" auf und hielt mit den Rothemden monatelang eine Dauermahnwache auf dem Ketagalan Boulevard ab. Er brach mit Chen Shui-bian und zog auch zur gesamten DPP fast eine klare Trennlinie.
-
-> **⚠️ Kontroverse Ansicht**
-> Shih Ming-tehs Anhänger sind der Ansicht, seine Haltung sei sein Leben lang konsequent gewesen – der Widerstand gegen Diktatoren, gleich welche Farbe deren Kleidung trägt. Kritiker meinen dagegen, seine Anti-Chen-Bewegung habe der Kuomintang objektiv zur Rückkehr an die Macht verholfen und die einst gemeinsam im Gefängnis geteilten Ideale verraten. BBC Chinesisch hielt fest, was er 2019 schrieb: „Vierzig Jahre sind vergangen. Die heutigen Mitglieder der Kuomintang sind nicht mehr die Unterdrücker von damals, doch die Feindschaft besteht fort. Die heutigen Mitglieder der DPP sind nur noch selten die Kämpfer von damals, doch der Hass brennt weiter." [^3] Shih Ming-teh starb am 15. Januar 2024 im Alter von 83 Jahren. [^3][^4]
-
-Unter den vielen Geschichten der taiwanischen Politik ist Shih Ming-tehs Lebensweg eher selten – er ist kein Symbol, er ist ein lebender Widerspruch.
-
-## Formosa-Boulevard-Station: Ein Ortsname, den täglich 18.000 Menschen durchqueren
-
-Die Kreuzungsstation der Orangen- und der Roten Linie der Kaohsiung MRT wurde auf dem ursprünglichen Standort des Kreisverkehrs am Dagangpu errichtet und erhielt den Namen „Formosa-Boulevard-Station". Die Kuppel im Inneren der Station zeigt in Buntglas die „Kuppel des Lichts" mit einem Durchmesser von etwa 30 Metern und einer Fläche von rund 660 Quadratmetern – eines der repräsentativsten Werke öffentlicher Kunst der Kaohsiung MRT. [^11]
-
-Täglich gehen etwa 18.000 Fahrgäste unter dieser Kuppel hindurch, die meisten steigen dort lediglich um. [^11]
-
-Als Studierende der [Sonnenblumenbewegung](/de/society/sunflower-movement/) 2014 den Legislativ-Yuan besetzten, beriefen sie sich auf „das Recht des Volkes, sich Unrecht zu widersetzen". Dieser Handlungsstrang reicht zurück bis in jene Nacht des 10. Dezember 1979, als eine Gruppe von Menschen am großen Kreisverkehr „Aufhebung des Kriegsrechts, Freigabe des Parteienverbots" forderte und dafür mit Tränengas und mehr als zehn Jahren Gefängnis bezahlte.
-
-Der Täter des Blutbads im Haus der Familie Lin von 1980 wurde nie gefunden.
+Der Forscher Wu Nai-teh von der Academia Sinica analysierte: „Die Jahre nach dem ‚Formosa-Zwischenfall‘ waren auch die verletzlichste Phase der KMT-Diktatur. Der Austritt aus der UN, die Aufnahme diplomatischer Beziehungen zwischen den USA und China ließen das autoritäre System der KMT an Legitimität verlieren; da die Rückeroberung des Festlands unmöglich wurde, musste laut Verfassung und den Drei Prinzipien des Volkes das Parlament vollständig neu gewählt und das Kriegsrecht aufgehoben werden.“ (zitiert nach BBC Chinese, 2019)[^3]
 
 > **📝 Kuratorennotiz**
-> Das Schwierigste an Taiwans Übergangsgerechtigkeit ist nicht, diejenigen zur Verantwortung zu ziehen, die „etwas getan haben", sondern den Tatort dessen zu rekonstruieren, „warum niemand etwas gesagt hat". Wer genau entfachte den Konflikt beim Formosa-Zwischenfall? Wer genau ist der Täter des Blutbads im Haus der Familie Lin? Die Antworten auf diese Fragen werden sich vielleicht nie vor Gericht finden lassen – doch für eine Gesellschaft bleibt die Frage, wie sie ihrer eigenen Vergangenheit ehrlich begegnet, eine unumgängliche Aufgabe.
+> Taiwans [Demokratisierung](/de/history/taiwan-democratization/) ging einen eigentümlichen Weg: Derjenige, der schließlich die Aufhebung des Kriegsrechts vorantrieb, war Chiang Ching-kuo selbst, nicht der direkte Druck der Straße. Der Formosa-Zwischenfall eröffnete einen widersprüchlichen Prozess – er ließ die Tangwai-Elite fast vollständig ins Gefängnis wandern, brachte die Taiwaner aber erstmals in die öffentliche Diskussion: „Ich will wählen, ich will freie Presse, ich will echte Wahlen.“
+
+## Die Wellen der Demokratisierung: Das Echo der 1980er Jahre
+
+Nach dem Formosa-Zwischenfall füllten Angehörige der politischen Gefangenen und Verteidigungsanwälte durch Kandidaturen die Lücke, die die Inhaftierung der Politiker hinterlassen hatte.[^1] Ende 1980 wurden die Ergänzungswahlen für Zentralparlamentssitze wieder aufgenommen. Yao Chia-wens Ehefrau Chou Ching-yu, Chang Chun-hungs Ehefrau Hsu Jung-shu und Huang Hsin-chiehs jüngerer Bruder Huang Tien-fu wurden jeweils mit hohen Stimmenzahlen als Legislativ-Yuan-Abgeordnete bzw. Nationalversammlungsdelegierte gewählt.[^6]
+
+Dieser Pfad führte schließlich zu:
+
+- 28. September 1986: Gründung der Demokratischen Fortschrittspartei im Grand Hotel (Yuanshan) in Taipeh, obwohl das Kriegsrecht noch galt
+- Juli 1987: [Taiwan hebt das 38 Jahre währende Kriegsrecht auf](/de/history/martial-law-era/)
+- 1988: Aufhebung des Presseverbots, [Lee Teng-hui](/de/people/lee-teng-hui/) übernimmt das Präsidentenamt
+- 1990: Lee Teng-hui verkündet bei seiner Amtseinführung die Amnestie für die Formosa-Politischen Gefangenen; Shih Ming-teh lehnt ab und fordert bedingungslose Freilassung[^4]
+- 1996: Erste Direktwahl des Präsidenten
+
+## Shih Ming-tehs Spätjahre: Die andere Seite des Helden
+
+Shih Ming-teh verbüßte 10 Jahre Haft im Zusammenhang mit dem Formosa-Zwischenfall, verbrachte die wichtigsten Jahre seines Lebens im Gefängnis. Nach seiner Entlassung wurde er DPP-Vorsitzender und von vielen als „Taiwans Mandela“ bezeichnet.[^4]
+
+Dann, 2006, tat er etwas, das fast alle seine damaligen Weggefährten entzweite.
+
+Er warf dem damaligen Präsidenten Chen Shui-bian Korruption vor, rief mit einer Spende von 100 New Taiwan Dollar pro Person zu einer Millionenspende auf, startete die „Millionen-Volks-Bewegung gegen Korruption und für den Sturz von Chen“, und ließ sich mit den „Rothemden“ monatelang auf dem Ketagalan-Boulevard nieder. Er brach mit Chen Shui-bian und zog eine scharfe Trennlinie zu fast der gesamten DPP.
+
+> **⚠️ Streitige Perspektiven**
+> Shih Ming-tehs Anhänger sehen in seinem lebenslangen Standpunkt Konsistenz – Widerstand gegen Diktatoren, egal welche Farbe deren Kleidung trägt. Kritiker werfen ihm vor, seine Anti-Chen-Aktion habe objektiv der KMT zur Rückkehr an die Macht verholfen und die Ideale verraten, für die man gemeinsam im Gefängnis saß. BBC Chinese dokumentierte seine 2019 niedergeschriebenen Worte: „Vierzig Jahre sind vergangen. Die heutigen KMT-Leute sind nicht mehr die Unterdrücker von damals, doch die Feindseligkeit bleibt. Die heutigen DPP-Leute sind kaum noch die Kämpfer von damals, doch der Hass brennt weiter.“[^3] Shih Ming-teh verstarb am 15. Januar 2024 im Alter von 83 Jahren.[^3][^4]
+
+In den vielen Geschichten der taiwanischen Politik ist Shih Ming-tehs Lebensbahn eine seltene – er ist kein Symbol, er ist ein lebendiger Widerspruch.
+
+## Station Formosa Boulevard: Das Lichtgewölbe unter dem Rondell
+
+Die Umsteigestation der Orange-Red-Linie der Kaohsiung Metro, erbaut am ursprünglichen Ort des Dagangpu-Rondells, trägt den Namen „Station Formosa Boulevard“. Die farbige Glas-Kunstinstallation „Lichtgewölbe“ im Inneren hat einen Durchmesser von 30 Metern und eine Fläche von 660 Quadratmetern.[^14]
+
+Der Täter des Blutfalls im Haus Lin 1980 wurde nie gefasst.
+
+> **📝 Kuratorennotiz**
+> Das Schwierigste an Taiwans Transitional Justice ist nicht die Verfolgung derer, die „etwas getan haben“, sondern die Rekonstruktion der Schauplätze, an denen „niemand etwas sagte“. Wer hat den Konflikt beim Formosa-Zwischenfall wirklich gezündet? Wer war der Täter im Haus Lin? Die Antworten auf diese Fragen werden vielleicht nie vor Gericht gefunden, doch sie bleiben eine unvermeidliche Aufgabe für eine Gesellschaft, die sich ehrlich ihrer Vergangenheit stellen will.
 
 ---
 
 ## Quellen
 
-[^1]: [國家人權記憶庫：高雄事件（美麗島事件）](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Siehe Originallink für weitere Informationen
+[^1]: [Nationales Menschenrechtsgedächtnis: Kaohsiung-Vorfall (Formosa-Zwischenfall)](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Eintrag von Chen Yi-shen: Ablauf von Kundgebung und Zusammenstößen, Großfestnahme, Anklage gegen acht Personen, Urteil und Revisionsverfahren, anschließende Kandidaturen von Angehörigen und Anwälten
 
-[^2]: [國家人權博物館：景美第一法庭](https://www.nhrm.gov.tw/information_229_80685.html) — Siehe Originallink für weitere Informationen
+[^2]: [Nationales Menschenrechtsmuseum: Erster Gerichtssaal Jingmei (Webarchiv, Originalseite offline)](http://web.archive.org/web/20210514203636/https://www.nhrm.gov.tw/information_229_80685.html) — Dokumentation des 9-tägigen Militärgroßprozesses ab 18. März 1980 im Ersten Gerichtssaal
 
-[^3]: [BBC 中文：美麗島事件 40 週年——盤點重要政治人物（2019）](https://www.bbc.com/zhongwen/trad/world-50726110) — BBC-News-Bericht auf Chinesisch
+[^3]: [BBC Chinese: 40 Jahre Formosa-Zwischenfall — Rückblick auf wichtige politische Figuren (2019)](https://www.bbc.com/zhongwen/trad/world-50726110) — Bericht von BBC News Chinese
 
-[^4]: [中央社：施明德坐政治黑牢逾 25 年獲譽台灣曼德拉（2024）](https://www.cna.com.tw/news/aipl/202401150025.aspx) — CNA-Bericht
+[^4]: [Central News Agency: Shih Ming-teh saß über 25 Jahre in politischem Schwarzem Gefängnis, geehrt als Taiwans Mandela (2024)](https://www.cna.com.tw/news/aipl/202401150025.aspx) — Bericht der Central News Agency
 
-[^5]: [故事 StoryStudio：從大逮捕到軍法大審（2022）](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Siehe Originallink für weitere Informationen
+[^5]: [StoryStudio: Von der Großfestnahme zum Militärgroßprozess (2022)](https://storystudio.tw/article/gushi/%E5%BE%9E%E5%A4%A7%E9%80%AE%E6%8D%95%E5%88%B0%E8%BB%8D%E6%B3%95%E5%A4%A7%E5%AF%A9%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E6%B0%91%E4%B8%BB%E9%81%8B%E5%8B%95%E5%BD%B1%E5%83%8F%E5%8F%B2%EF%BC%88%E4%BA%8C) — Detaillierte Ergänzungen im Originalartikel
 
-[^6]: [台灣教授協會：美麗島事件的回顧與省思（1999）](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Siehe Originallink für weitere Informationen
+[^6]: [Taiwanische Professorenvereinigung: Rückblick und Reflexion zum Formosa-Zwischenfall (1999)](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Detaillierte Ergänzungen im Originalartikel
 
-[^7]: [聚珍台灣：1979 年 12 月 10 日，美麗島事件（2020）](https://www.gjtaiwan.com/new/?p=79870) — Siehe Originallink für weitere Informationen
+[^7]: [Juzhen Taiwan: 10. Dezember 1979, Formosa-Zwischenfall (2020)](https://www.gjtaiwan.com/new/?p=79870) — Detaillierte Ergänzungen im Originalartikel
 
-[^8]: [報導者書摘：民族記憶美麗島（2020）](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Siehe Originallink für weitere Informationen
+[^9]: [United Daily News: 45 Jahre Formosa-Zwischenfall — Rückblick auf Shih Ming-teh (Webarchiv, Originalseite offline)](http://web.archive.org/web/20241216221403/https://udn.com/news/story/7339/8414750) — Shih Ming-tehs Flucht und der „Anhe-Plan“
 
-[^9]: [聯合新聞網：美麗島事件 45 年回顧施明德（2024）](https://udn.com/news/story/7339/8414750) — Bericht von United Daily News
+[^11]: [Wikipedia: Formosa-Zwischenfall (Referenz, Rückverfolgung auf Primärquellen)](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia-Eintrag
 
-[^10]: [Taipei Times: The Formosa Incident: a look back（2019）](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Siehe Originallink für weitere Informationen
+[^12]: [Wikipedia: Blutfall im Haus Lin (Referenz)](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia-Eintrag
 
-[^11]: [維基百科：美麗島事件（參考用，追溯一手來源）](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia-Eintrag
+[^13]: [Wikipedia: Vorsitzender der Demokratischen Fortschrittspartei](https://zh.wikipedia.org/zh-tw/%E6%B0%91%E4%B8%BB%E9%80%B2%E6%AD%A5%E9%BB%A8%E4%B8%BB%E5%B8%AD) — Amtsantritt des ersten Vorsitzenden, und dass sieben der acht Formosa-Häftlinge später Vorsitzender oder amtierender Vorsitzender waren
 
-[^12]: [維基百科：林宅血案（參考用）](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia-Eintrag
+[^14]: [Wikipedia: Station Formosa Boulevard](https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E9%BA%97%E5%B3%B6%E7%AB%99) — Standort der Station und Maße des „Lichtgewölbes“
 
----
-
-[^1]: [國家人權記憶庫：高雄事件（美麗島事件）](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/5) — Siehe Originallink für weitere Informationen
-
-[^2]: [國家人權博物館：景美第一法庭](https://www.nhrm.gov.tw/information_229_80685.html) — Siehe Originallink für weitere Informationen
-
-[^3]: [BBC 中文：美麗島事件 40 週年（2019）](https://www.bbc.com/zhongwen/trad/world-50726110) — BBC-News-Bericht auf Chinesisch
-
-[^4]: [中央社：施明德坐政治黑牢逾 25 年（2024）](https://www.cna.com.tw/news/aipl/202401150025.aspx) — CNA-Bericht
-
-[^5]: [故事 StoryStudio：從大逮捕到軍法大審（2022）](https://storystudio.tw/article/gushi/) — Siehe Originallink für weitere Informationen
-
-[^6]: [台灣教授協會：美麗島事件的回顧與省思（1999）](https://taup.yam.org.tw/announce/9912/991208-d.htm) — Siehe Originallink für weitere Informationen
-
-[^7]: [聚珍台灣：1979 年 12 月 10 日（2020）](https://www.gjtaiwan.com/new/?p=79870) — Siehe Originallink für weitere Informationen
-
-[^8]: [報導者書摘：民族記憶美麗島（2020）](https://www.twreporter.org/a/bookreview-taiwan-finest-hour-kaohsiung-formosa-incident) — Siehe Originallink für weitere Informationen
-
-[^9]: [聯合新聞網：美麗島事件 45 年回顧施明德（2024）](https://udn.com/news/story/7339/8414750) — Bericht von United Daily News
-
-[^10]: [Taipei Times: The Formosa Incident（2019）](https://www.taipeitimes.com/News/editorials/archives/2019/12/10/2003727276) — Siehe Originallink für weitere Informationen
-
-[^11]: [維基百科：美麗島事件](https://zh.wikipedia.org/zh-hant/%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6) — Wikipedia-Eintrag
-
-[^12]: [維基百科：林宅血案](https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%85%E8%A1%80%E6%A1%88) — Wikipedia-Eintrag
+[^15]: [Newtalk: Rückblick auf den Formosa-Zwischenfall (2024)](https://newtalk.tw/news/view/2024-12-10/948346) — Verkündung des Urteils durch das Garrison Command am 18. April. Das Nationale Menschenrechtsgedächtnis nennt den 5. April; dieser Text folgt der mehrheitlichen Angabe des 18. April

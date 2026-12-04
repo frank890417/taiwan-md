@@ -16,13 +16,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-11T05:16:13+08:00'
+translatedAt: '2026-11-28T22:16:10.965435+00:00'
 ---
 
 > **30-Second Overview:** Today, when people think of pineapple, they often first think of pineapple cakes or the Golden Diamond (Jin Zuan) variety. But for a long time after the war, what truly earned Taiwan foreign exchange was can after can of pineapple preserved in syrup. In 1902, the first pineapple canning factory appeared in Fengshan, Kaohsiung; by 1969, Taiwan's total export volume reached 4.43 million boxes. Later, this industry lost out to low-wage Southeast Asia and Taiwan's own fresh fruit market. What remains is not simply nostalgia, but a path from farmland and female workers on production lines all the way to the global market. [^1] [^2] [^6]

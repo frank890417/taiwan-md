@@ -24,11 +24,13 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-06/NVIDIA在台灣.md'
 relatedDiary: ['2026-06-22-143854-nvidia-taiwan']
 image: '/article-images/technology/computex-jensen-huang-2016.webp'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Technology/NVIDIA在台灣.md'
-sourceCommitSha: '1ec0df23b'
-sourceContentHash: 'sha256:533b8db87f48f6de'
-sourceBodyHash: 'sha256:8a6bcaa4a83cff70'
-translatedAt: '2026-11-02T02:12:40.468018+00:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:6b7167435cce6612'
+sourceBodyHash: 'sha256:fbb78c00e4d22a5b'
+translatedAt: '2026-12-02T13:46:55.945334+00:00'
 ---
 
 # NVIDIA in Taiwan: Das wertvollste Unternehmen der Welt, ohne einen einzigen selbst hergestellten Chip
@@ -256,33 +258,33 @@ Interessant ist jedoch eine andere Beobachtung: Die Nachrichtenagentur Central N
 
 ## Unverzichtbar bedeutet nicht, das Sagen zu haben
 
-Zurück zu jener Logo-Wand mit 55 Unternehmen.
+Zurück zu jener Logo-Wand mit den 55 Unternehmen.
 
-Jeder Name an dieser Wand ist echt: Sie sind das Fleisch und Blut der globalen KI-Revolution; ohne sie könnte selbst das 5-Billionen-Dollar-Unternehmen NVIDIA keinen einzigen Chip ausliefern. Diese Unverzichtbarkeit ist eine ingenieurtechnische Tatsache, keine rhetorische Figur. Taiwan sollte darauf stolz sein.
+Jeder Name auf dieser Wand ist real: Sie sind das Fleisch und Blut der globalen KI-Revolution; ohne sie könnte selbst das 5-Billionen-Dollar-Unternehmen NVIDIA keinen einzigen Chip ausliefern. Diese Unverzichtbarkeit ist eine ingenieurtechnische Tatsache, keine rhetorische Figur. Taiwan sollte darauf stolz sein.
 
-Doch wenn man den bisherigen Weg betrachtet, fallen der Glanz, die Bewertung und die Entscheidungsgewalt auf die Personen, die diese Wand errichtet haben; während die 5 % Bruttomarge, der erschöpfte Strom- und Wasserverbrauch, die in unerschwingliche Höhe getriebenen Immobilienpreise und das auf der Insel lastende Kriegsrisiko auf die Namen an der Wand fallen. Taiwan hält den Schalter in der Hand, den die ganze Welt nicht ausschalten kann, doch das bedeutet noch lange nicht, dass es auch das Sagen hat. Zudem hat dieser Trumpf ein Verfallsdatum nahe dem Jahr 2028.
+Doch bei genauerer Betrachtung fallen der Glanz, die Bewertung und die Entscheidungsgewalt auf die Personen, die diese Wand errichtet haben; während die 5 % Bruttomarge, der erschöpfte Wasser- und Stromverbrauch, die unbezahlbaren Immobilienpreise und das auf der Insel lastende Kriegsrisiko auf die Namen an der Wand fallen. Taiwan hält den Schalter in der Hand, den die ganze Welt nicht ausschalten kann, hat aber deshalb noch lange nicht das Sagen. Zudem hat dieser Trumpf ein Verfallsdatum, das in der Nähe des Jahres 2028 liegt.
 
-Taiwan ist nicht untätig: Lai Ching-te schlug 2025 vor, Taiwan zu einem der „fünf weltweit führenden Rechenzentren“ zu machen und eine „souveräne KI“ zu entwickeln [^66]; Hon Hai baut in Kaohsiung einen nationalen Supercomputer, der mit 10.000 Blackwell-Chips betrieben wird [^67]; die „neuen zehn großen KI-Infrastrukturprojekte“ des Exekutiviums sehen Investitionen von über 100 Milliarden NT$ vor, mit dem Ziel eines Produktionswertes von 15 Billionen NT$ [^68]. Dies ist der Versuch, innerhalb der Rolle des „Lohnfertigers für andere“ eine eigene „Rechenkapazität für sich selbst“ aufzubauen: ein Schritt nach oben vom Boden der Smile-Kurve.
+Taiwan ist nicht untätig: Lai Ching-te schlug 2025 vor, Taiwan zu einem der „fünf weltweit führenden Rechenzentren“ zu machen und eine „souveräne KI“[^66] zu entwickeln; Hon Hai baut in Kaohsiung einen nationalen Supercomputer, der mit 10.000 Blackwell-Chips betrieben wird[^67]; die „zehn neuen großen KI-Infrastrukturprojekte“ des Exekutiviums sehen Investitionen von über 100 Milliarden NT$ vor, mit dem Ziel eines Produktionswertes von 15 Billionen NT$[^68]. Dies ist der Versuch, innerhalb der Rolle des „Lohnfertigers für andere“ eine eigene „Rechenkapazität für sich selbst“ zu entwickeln: ein Schritt nach oben vom Boden der Smile-Kurve.
 
-Doch dieser Weg ist noch weit: Taiwans eigenes Sprachmodell TAIDE wird mit dem Niveau eines „Oberstufenschülers“ verglichen, während internationale Branchenriesen bereits das Niveau von „Postgraduierten“ erreicht haben [^69]. Während die südkoreanische Regierung auf einen Schlag 260.000 GPUs beschafft, ringt man in Taiwan noch um Grundstücksfragen und Vertragsstrafen [^70]. Vom Entgegennehmen eines Telefonats von Morris Chang bis zum Auffangen der Rechenleistung der ganzen Welt hat Taiwan fast dreißig Jahre gebraucht, um an dieser Wand zu stehen. Aber an der Wand zu stehen und den Stift selbst in der Hand zu halten, sind zwei verschiedene Dinge.
+Doch der Weg ist noch weit: Taiwans eigenes Sprachmodell TAIDE wird mit dem Niveau eines „Oberstufenschülers“ verglichen, während internationale Branchenriesen bereits das Niveau von „Postgraduierten“ erreicht haben[^69]. Während die südkoreanische Regierung auf einen Schlag 260.000 GPUs beschafft, ringt man in Taiwan noch immer um Grundstücksfragen und Vertragsauflösungsgebühren[^70]. Vom Entgegennehmen eines Telefonats von Morris Chang bis zum Halten der Rechenleistung der gesamten Welt hat Taiwan fast dreißig Jahre gebraucht, um an dieser Wand zu stehen. Doch an der Wand zu stehen und den Stift selbst in der Hand zu halten, sind zwei verschiedene Dinge.
 
-Diese Wand wird weiterhin leuchten: Bei der nächsten Computex werden auf Jensen Huangs Hintergrund noch mehr Logos zu sehen sein. Im Jahr 2026 enthüllte er, dass NVIDIAs jährliche Ausgaben in Taiwan bereits etwa 150 Milliarden US-Dollar betragen, verglichen mit nur 10 bis 15 Milliarden US-Dollar vor fünf Jahren [^71]. Die Frage „Wie wichtig ist Taiwan?“ wurde längst beantwortet. Taiwan muss die schwierigere Frage beantworten: Wenn die ganze Welt nicht ohne das, was du herstellst, auskommen kann – wie schaffst du es, dass aus „unverzichtbar“ allmählich „das Sagen haben“ wird?
+Diese Wand wird weiter leuchten: Bei der nächsten Computex werden auf Jensen Huangs Rückwand noch mehr Logos zu sehen sein. Im Jahr 2026 enthüllte er, dass NVIDIAs jährliche Ausgaben in Taiwan bereits etwa 150 Milliarden US-Dollar betragen, während es vor fünf Jahren nur 10 bis 15 Milliarden US-Dollar waren[^71]. Die Frage „Wie wichtig ist Taiwan?“ wurde längst beantwortet. Taiwan muss die schwierigere Frage beantworten: Wenn die ganze Welt nicht ohne das, was du herstellst, auskommen kann – wie schaffst du es, dass aus dem „Unverzichtbarsein“ allmählich ein „das Sagen haben“ wird?
 
-Die Namen an der Wand werden immer mehr. Ob die Person, die den Stift hält, bald selbst sein wird – danach greift Taiwan gerade erst.
+Die Namen an der Wand werden immer mehr. Ob die Person, die den Stift führt, bald man selbst ist – an diesen Stift versucht Taiwan gerade erst heranzukommen.
 
 ---
 
 **Weiterführende Literatur**:
 
-- [Jensen Huang: Vom Schülern, der Toiletten fegte, zum Lederjacken-Guru eines 5-Billionen-Imperiums](/de/people/jensen-huang) — Die Lebensgeschichte des NVIDIA-Gründers; dieser Artikel streift sie nur kurz, seine Heimat Tainan und seine Wachstumsgeschichte finden Sie hier.
+- [Jensen Huang: Vom Jungen, der Toiletten putzte, zum Lederjacken-Guru eines 5-Billionen-Imperiums](/de/people/jensen-huang) — Die Lebensgeschichte des NVIDIA-Gründers; dieser Artikel streift sie nur kurz, seine Heimat Tainan und seine Wachstumsgeschichte finden Sie hier.
 - [Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Warum Taiwan zum globalen Zentrum der Chipproduktion werden konnte; dieser Artikel bietet den vollständigen Kontext zur Lieferkette.
-- [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Jener „Schutzberg der Nation“, der jeden Chip für NVIDIA fertigt, und die Kehrseite seiner Ressourcenerschöpfung.
-- [Morris Chang: Der Empfänger jenes Briefes und das von ihm geschaffene Foundry-Imperium](/de/people/tsmc-morris-chang) — Die Person, die 1996 jenen Brief von Jensen Huang erhielt: der Gründer von TSMC.
-- [Computex: Wie die Computermesse in Taipeh zur Eröffnungszeremonie der weltweiten KI wurde](/de/technology/computex) — Die Bühne, auf der diese Logo-Wand leuchtet; das jährliche Heimspiel der taiwanischen Tech-Industrie.
+- [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Der „Schutzberg der Nation“, der jeden Chip für NVIDIA fertigt, und die Kehrseite seiner Ressourcenerschöpfung.
+- [Morris Chang: Der Empfänger jenes Briefes und das von ihm geschaffene Foundry-Imperium](/de/people/tsmc-morris-chang) — Die Person, die 1996 den Brief von Jensen Huang erhielt: der Gründer von TSMC.
+- [Computex: Von den drei großen internationalen Computermessen hat eine zwei erwischt, die andere wächst in Taipeh](/de/technology/computex) — Früher besetzte NVIDIA nur eine kleine Ecke an den Ständen seiner Partner; die taiwanesischen Fabriken hinter diesen Ständen sind es, die die CEOs jedes Jahr in Taipeh besuchen wollen.
 - [KI-Industrie (Künstliche Intelligenz)](/de/technology/artificial-intelligence-industry) — Von der Fertigung von NVIDIA-Chips bis zum Aufbau eines KI-Ökosystems: Taiwans Position in der KI-Welle.
-- [Taiwans KI-Entwicklung und zukünftige Strategien](/de/technology/artificial-intelligence-development-strategy) — Souveräne KI, TAIDE und das nationale Bestreben Taiwans, sich von der Lohnfertigung nach oben zu arbeiten.
-- [Taiwan Tech Storytelling: Ein 100-Punkte-Chip, ein 60-Punkte-Mikrofon](/de/technology/taiwan-tech-storytelling) — Zwei Erzählungen über denselben Chip: Wie Taiwan lernen kann, die Wertschöpfung der Geschichten (Story Premium) zu nutzen, die NVIDIA abschöpft.
-- [Taiwanische Unternehmen: Hon Hai Precision](/de/economy/foxconn-precision-industry) — Der Lohnfertigungsriese, der 40 % der weltweiten KI-Racks montiert; die größte Hand am Boden der Smile-Kurve.
+- [Taiwanische KI-Entwicklung und zukünftige Strategien](/de/technology/artificial-intelligence-development-strategy) — Souveräne KI, TAIDE und das nationale Bestreben Taiwans, die Wertschöpfungskette nach oben zu verschieben.
+- [Taiwans Technologiegeschichten: Ein 100-Punkte-Chip, ein 60-Punkte-Mikrofon](/de/technology/taiwan-tech-storytelling) — Zwei Sichtweisen auf denselben Chip: Wie Taiwans Tech-Sektor die Wertschöpfung lernen kann, die NVIDIA durch ihre Markengeschichte erzielt.
+- [Taiwanische Unternehmen: Hon Hai Precision](/de/economy/foxconn-precision-industry) — Der Auftragsfertiger-Gigant, der 40 % der weltweiten KI-Racks montiert – die größte Hand am Boden der Smile-Kurve.
 
 ## Bildquellen
 

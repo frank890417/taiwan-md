@@ -36,12 +36,12 @@ rationale:
   where_it_hedges: '張忠謀「護國神山」2021 原始報導與張忠謀自傳銷量標「待補來源」；蘋果手機利潤占比以「高峰估計」軟化；示意歸納的引語在文內明示非逐字。'
   whos_pushing_back: '認為低調是代工生意命脈、吹牛會傷信任的供應鏈從業者；認為台灣工程師文化不需要向矽谷敘事投降的人；被拿來當負面教材的公司員工。'
 sporeLinks: []
-curation: incubating
-translatedFrom: Technology/台灣科技說故事.md
-sourceCommitSha: 18585807b
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: 2026-10-03T01:02:12+08:00
+curation: 'incubating'
+translatedFrom: 'Technology/台灣科技說故事.md'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T11:19:23.514573+00:00'
 ---
 
 # Đài Loan công nghệ kể chuyện: Con chip 100 điểm, microphone 60 điểm
@@ -192,27 +192,27 @@ Sau khi dịch bạn sẽ thấy rõ, sự khác biệt giữa kể chuyện gi�
 
 Bảng này không phải để chế nhạo ai. Sự khiêm tốn trong kỹ thuật rất hữu ích: nó để hợp tác đi đúng đắn, để kiểm soát chất lượng không dám nới lỏng. Nhưng khiêm tốn một khi bước ra khỏi phòng họp, lại trở thành phiếu chiết khấu. Đài Loan cần học, là giữ khiêm tốn trong phòng thí nghiệm, đưa tự tin lên sân khấu.
 
-## Quay lại nhà vận động Đại học Đài Bắc
+## Trở lại Nhà thi đấu Đại học Quốc gia Đài Loan
 
-Mỗi slide Jensen Huang nói tối hôm đó, hiện trường vật lý đều ở Tân Trúc, Đài Trung, Đài Nam trong những phòng sạch. Câu chuyện kể xong, toàn thế giới mua. Người trong phòng sạch tiếp tục ca trực, hội thảo tài chính tiếp tục bảo thủ.
+Mỗi trang slide mà Jensen Huang (Hoàng Nhân Huân) trình bày tối hôm đó, thực tế vật lý đang hiện hữu tại các phòng sạch ở Tân Trúc, Đài Trung và Đài Nam. Câu chuyện kể xong, cả thế giới chấp nhận chi trả. Những người trong phòng sạch vẫn tiếp tục làm việc theo ca, còn các buổi công bố kết quả kinh doanh (earnings call) vẫn sẽ tiếp tục duy trì sự thận trọng.
 
-Công nghệ 100 điểm không tự động trở thành kể chuyện 100 điểm. Những điểm 40 kia cần có ai đó lên sân khấu, mặc áo da thành chiếc áo giáp, kể chip thành kỷ nguyên.
+Công nghệ đạt 100 điểm không tự động trở thành một câu chuyện thương hiệu 100 điểm. 40 điểm còn lại cần có người bước lên sân khấu, khoác lên mình chiếc áo da như một chiến bào, và biến những con chip thành biểu tượng của một thời đại.
 
-Núi thần hộ nước tiếp theo của Đài Loan, có thể không phải con chip mới nào, là câu chuyện mới nào.
+"Ngọn núi hộ quốc" tiếp theo của Đài Loan có lẽ không phải là một loại chip mới nào đó, mà là một câu chuyện mới nào đó.
 
-> ✦ Qualcomm nuôi dưỡng một con SoC thành một thương hiệu đi trên tấm thảm đỏ, Jensen Huang kể con chip do TSMC sản xuất thành kỷ nguyên, Morris Chang dùng bốn chữ để cho toàn bộ Đài Loan nhường đất cho bán dẫn. Đài Loan công nghệ có 100 điểm, thiếu người sẵn sàng lên sân khấu, kể nó thành 100 điểm.
+> ✦ Qualcomm đã nuôi dưỡng một SoC trở thành một thương hiệu biết đi thảm đỏ; Jensen Huang biến những con chip do TSMC sản xuất thành biểu tượng thời đại; và Morris Chang (Trương Trung Mưu) dùng bốn chữ để khiến cả Đài Loan phải nhường đường cho ngành bán dẫn. Công nghệ Đài Loan có những thứ đạt 100 điểm, nhưng cái thiếu là những người sẵn sàng bước lên sân khấu để kể về chúng một cách trọn vẹn 100 điểm.
 
 ---
 
 **Đọc thêm**:
 
-- [Ngành công nghiệp bán dẫn: Từ chuyển giao công nghệ RCA đến GaN và đóng gói lượng tử - cách mạng vật liệu 50 năm](/vi/technology/taiwan-semiconductor-industry/) — Lời kể chuyện công nghệ hoàn chỉnh của Núi thần hộ nước, cũng như chiếc dây buộc "NVIDIA độc quyền hóa công suất CoWoS"
-- [Đài Loan Doanh nghiệp: TSMC](/vi/economy/tsmc/) — Công ty này đã viết sự kín đáo vào mô hình kinh doanh, cơ cấu quản trị và tài chính
-- [Đài Loan Doanh nghiệp: MediaTek](/vi/economy/mediatek/) — Nhà cung cấp chip điện thoại di động lớn nhất toàn cầu, tại sao lời kể chuyện vẫn đang theo đuổi
-- [Đài Loan Doanh nghiệp: HTC](/vi/economy/htc-android-pioneer-vr-transformation/) — Lịch sử doanh nghiệp hoàn chỉnh của cái chết "Quietly Brilliant"
-- [Jensen Huang](/vi/people/jensen-huang/) — Sinh ra tại Đài Nam, lớn lên tại Mỹ, người kể chuyện chip tốt nhất trên thế giới
-- [NVIDIA tại Đài Loan](/vi/technology/nvidia-in-taiwan/) — Mối quan hệ giữa cái áo da đó và chuỗi cung ứng Đài Loan
-- [Computex: Ba triển lãm máy tính quốc tế lớn, còn lại cái duy nhất lớn trên Đài Bắc](/vi/technology/computex/) — Mỗi tháng 5, những tập đoàn AI toàn cầu luân phiên lên sân khấu Đài Bắc dùng cùng một bộ kịch bản kể chuyện
+- [Ngành công nghiệp bán dẫn: Cuộc cách mạng vật liệu 50 năm từ chuyển giao công nghệ RCA đến GaN và đóng gói lượng tử](/vi/technology/taiwan-semiconductor-industry) — Toàn cảnh câu chuyện kỹ thuật của "ngọn núi hộ quốc", cùng với mối liên kết mang tên "NVIDIA bao trọn năng lực sản xuất CoWoS"
+- [Doanh nghiệp Đài Loan: TSMC](/vi/economy/tsmc) — Quản trị và cấu trúc tài chính của công ty đã đưa sự khiêm tốn vào mô hình kinh doanh
+- [Doanh nghiệp Đài Loan: MediaTek](/vi/economy/mediatek) — Nhà sản xuất chipset di động có sản lượng xuất xưởng lớn nhất thế giới, tại sao câu chuyện thương hiệu vẫn đang phải đuổi theo?
+- [Doanh nghiệp Đài Loan: HTC](/vi/economy/htc-android-pioneer-vr-transformation) — Lịch sử doanh nghiệp trọn vẹn về cái chết của "Quietly Brilliant"
+- [Jensen Huang](/vi/people/jensen-huang) — Sinh ra tại Đài Nam, lớn lên tại Mỹ, người kể chuyện chip giỏi nhất thế giới
+- [NVIDIA tại Đài Loan](/vi/technology/nvidia-in-taiwan) — Mối quan hệ giữa chiếc áo da đó và chuỗi cung ứng Đài Loan
+- [Computex: Thu về hai trong ba triển lãm máy tính quốc tế lớn nhất, cái còn lại nằm ở Đài Bắc](/vi/technology/computex) — Vào khoảng tháng 6 hàng năm, các CEO công nghệ toàn cầu bay đến Đài Bắc để gặp gỡ những nhà máy Đài Loan — những người đứng sau gian hàng để tạo ra sản phẩm thực tế
 
 ## Nguồn hình ảnh
 
@@ -248,7 +248,7 @@ Bài viết này sử dụng 5 hình ảnh có giấy phép CC, được lưu tr
 
 [^10]: [Wikipedia — Qualcomm Snapdragon](https://en.wikipedia.org/wiki/Qualcomm_Snapdragon) — Snapdragon Summit 2024 được tổ chức tại đảo Maui, Hawaii, công bố Snapdragon 8 Elite (URL bản tin chính thức đã hết hạn, lấy nguồn thứ cấp từ Wikipedia)
 
-[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) ／ [Wikipedia — Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Doanh thu năm tài chính 2025 của Foxconn 8.103 triệu tỷ NT$, lợi nhuận ròng 189,35 tỷ NT$ (tỷ suất lợi nhuận khoảng 2,3%); Doanh thu FY2025 của Apple 416,2 tỷ đô la, lợi nhuận ròng 112 tỷ đô la (tỷ suất lợi nhuận khoảng 26,9%). Tỷ lệ lợi nhuận iPhone của Apple giai đoạn cao điểm vượt quá 80%: ước tính hàng năm của Counterpoint (chờ bổ sung liên kết nguồn)
+[^11]: [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn) — ／ [Wikipedia — Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Doanh thu năm tài chính 2025 của Foxconn 8.103 triệu tỷ NT$, lợi nhuận ròng 189,35 tỷ NT$ (tỷ suất lợi nhuận khoảng 2,3%); Doanh thu FY2025 của Apple 416,2 tỷ đô la, lợi nhuận ròng 112 tỷ đô la (tỷ suất lợi nhuận khoảng 26,9%). Tỷ lệ lợi nhuận iPhone của Apple giai đoạn cao điểm vượt quá 80%: ước tính hàng năm của Counterpoint (chờ bổ sung liên kết nguồn)
 
 [^12]: [Wikipedia — Núi thần hộ nước](https://zh.wikipedia.org/wiki/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1) — Biệt danh của TSMC (Silicon Shield); "Bán dẫn là Núi thần hộ nước của Đài Loan" là phát biểu công khai của Morris Chang năm 2021 (chờ bổ sung liên kết nguồn báo chí)
 

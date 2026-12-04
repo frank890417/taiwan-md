@@ -1,26 +1,15 @@
 import { readdir, readFile } from 'fs/promises';
 import { resolve, join, basename } from 'path';
 import matter from 'gray-matter';
+import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 // RSS Feed generation for Taiwan.md
 export async function GET() {
   const siteUrl = 'https://taiwan.md';
 
-  // Category mapping to folder names
-  const categoryMapping: Record<string, string> = {
-    history: 'History',
-    geography: 'Geography',
-    culture: 'Culture',
-    food: 'Food',
-    art: 'Art',
-    music: 'Music',
-    technology: 'Technology',
-    nature: 'Nature',
-    people: 'People',
-    society: 'Society',
-    economy: 'Economy',
-    lifestyle: 'Lifestyle',
-  };
+  // 分類 slug ↔ 資料夾：src/config/categories.mjs。about 不是內容分類，不進 RSS。
+  // 2026-12-02 前的手抄表漏了 politics，政治類文章一直不在 RSS 裡。
+  const categoryMapping: Record<string, string> = CONTENT_CATEGORY_FOLDERS;
 
   const allArticles: any[] = [];
 

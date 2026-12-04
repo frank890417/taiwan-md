@@ -60,6 +60,9 @@ REPO = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(REPO / "scripts/tools/lang-sync"))
 from langs import ENABLED_TRANSLATION_LANGS  # noqa: E402
 
+sys.path.insert(0, str(REPO / "scripts" / "tools" / "lib"))
+from categories import FOLDER_TO_CATEGORY  # noqa: E402
+
 KNOWLEDGE_DIR = REPO / "knowledge"
 LANG_SWITCH_MAP_PATH = REPO / "public/api/lang-switch-map.json"
 STATE_DIR = REPO / "reports/404-monitor"
@@ -81,25 +84,9 @@ CF_ROW_LIMIT = 10000
 
 LANGS = list(ENABLED_TRANSLATION_LANGS)
 
-# 抄自 scripts/core/generate-lang-switch-map.mjs 的 CATEGORY_FOLDER_TO_SLUG
-# （同一份對照表，不可跟原檔 drift）。
-CATEGORY_FOLDER_TO_SLUG = {
-    "History": "history",
-    "Geography": "geography",
-    "Culture": "culture",
-    "Food": "food",
-    "Art": "art",
-    "Music": "music",
-    "Technology": "technology",
-    "Nature": "nature",
-    "People": "people",
-    "Politics": "politics",
-    "Society": "society",
-    "Economy": "economy",
-    "Lifestyle": "lifestyle",
-    "About": "about",
-    "Resources": "resources",
-}
+# 分類資料夾 → 網址 slug：src/config/categories.json（經 scripts/tools/lib/categories.py）；
+# Resources 不是文章分類，只在這裡補
+CATEGORY_FOLDER_TO_SLUG = {**FOLDER_TO_CATEGORY, "Resources": "resources"}
 
 RESOLVABLE_FAMILIES = {
     "slug-variant",

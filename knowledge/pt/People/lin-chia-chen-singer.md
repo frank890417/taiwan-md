@@ -1,15 +1,15 @@
 ---
-title: 'Lin Chia-chen: da escrita de letras no grupo Terra do "Atom Boyz" à dança meme da loja de café da manhã, transformando a precisão de ídolo no seu próprio descontração'
-description: 'Em 2022, Lin Chia-chen entrou no radar do público como membro do grupo Terra do "Atom Boyz", participando da escrita da letra da música final. Em 2026, ele concluiu o demo de "Love Me Again" no seu quarto, indo do grito do rock para os passos de dança numa loja de café da manhã nas vielas noturnas de Taipé. O mais interessante deste percurso é que ele não saiu da estrutura de ídolo, mas escreveu a sensação de vida de volta ao palco dentro dessa estrutura, tornando a experiência de grupo o pano de fundo da sua criação pessoal.'
+title: 'Lin Jiachen: da escrita para o Time Terra à dança meme da loja de café da manhã, transformando a precisão de idol em sua própria descontração'
+description: "Membro do grupo masculino taiwanês Ozone e criador solo Lin Jiachen entrou no radar do público em 2022 vindo do Time Terra do programa 'Atom Boy', participou da composição da letra da música da final e estreou oficialmente como membro do Ozone. Em 2026, ele concluiu o demo de 'Love Me Again' em seu quarto, indo do grito do rock para as vielas noturnas de Taipei e os passos de dança na loja de café da manhã. No mesmo mês de agosto, realizou dois primeiros Fan Concerts pessoais em um único dia, com ingressos esgotados assim que as vendas abriram. Ele não abandonou a precisão de idol, mas trouxe a experiência de grupo e o sentimento da vida de volta ao palco, cantando em sua própria descontração."
 date: 2026-08-21
 category: 'People'
 tags:
   [
-    'Lin Chia-chen',
+    'Lin Jiachen',
     'Ozone',
-    'Atom Boyz',
-    'música pop de Taiwan',
-    'criação de ídolo',
+    'Atom Boy',
+    'Música pop taiwanesa',
+    'Criação de idol',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ rationale:
   whos_pushing_back: '偶像轉型不等於離開團體，文章保留 Ozone 成員關係與團體創作脈絡。'
 curation: 'incubating'
 translatedFrom: 'People/林佳辰.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:11fc2d2ddbeac051'
 sourceBodyHash: 'sha256:ecc6d9a502536bda'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-02T20:43:02.070458+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Lin Chia-chen primeiro participou da escrita de letras no grupo Terra do "Atom Boyz", depois estreou como membro do Ozone. Em 2026, colocou a sua criação pessoal no demo do quarto, nas vielas noturnas de Taipé e no primeiro Fan Concert: de obras de rock, temas de série a "Love Me Again", ele não abandonou a precisão de ídolo, mas escreveu o descontração da vida de volta ao palco.

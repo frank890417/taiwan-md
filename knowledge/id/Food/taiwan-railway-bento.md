@@ -3,7 +3,6 @@ title: 'Bento KA Taiwan: Sepotong Iga Sapi, Bagaimana Perjalanan Panjang Dijadik
 description: 'Penjualan di peron tahun 1914, kereta ekspres tanpa gerbong makan tahun 1956, iga sapi digoreng lalu dibumbui tahun 1961, serta antrean kembali untuk bento kotak bulat tahun 2000: sebuah hidangan yang lahir untuk perjalanan, bagaimana ia berubah menjadi rasa yang dikenali orang Taiwan sebagai kenangan perjalanan dan kampung halaman, di antara kecepatan, pengawetan, selera lokal, dan tangan para ahli.'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags:
   [
     'Bento KA Taiwan',
@@ -12,17 +11,22 @@ tags:
     'Budaya Kereta Api',
     'Kehidupan Sehari-hari',
   ]
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:bbbd9e32710c1317'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-12T11:18:05+08:00'
+translatedAt: '2026-11-28T21:02:17.970875+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Bento KA Taiwan tidak dibuat jadi "rasa kuno" dulu baru dimasukkan ke kereta api; ia dulu adalah solusi perjalanan jauh, baru kemudian di penjualan peron, penjualan gerbong, teknologi pengawetan, dan kenangan generasi penumpang, menjadi sebuah rasa Taiwan. Tahun 1914 sudah ada pedagang menjual bento kereta di peron; 1956 kereta ekspres tanpa gerbong makan melahirkan prototipe nasi iga sayur; 1961 teknik "goreng dulu bumbui lalu" memecahkan masalah pengawetan, sekaligus menegaskan rasa yang dikenali banyak orang.[^1]
@@ -161,30 +165,30 @@ Bento KA Taiwan tersisa, bukan karena ia selalu sama, tapi karena tiap generasi 
 
 ## Referensi
 
-[^1]: [Dari "Bento Kereta Api" ke Bento KA Taiwan: Kajian Sejarah Budaya Bento Kereta Api Taiwan (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Tinjauan Kuliah Museum Sejarah Nasional Taiwan 2026, merangkum penjualan di kereta 1906, bento peron 1914, Kantor Layanan Kuliner 1951, dan belok tokoh lanjutan.
+[^1]: [Dari "Bento Kereta Api" hingga Bento TRA: Kajian Sejarah dan Budaya Bento Kereta Api Taiwan (1906-2006)](https://www.th.gov.tw/News_Content/35/10062/) — Tinjauan kuliah Arsip Nasional Taiwan tahun 2026, merangkum penjualan makanan di dalam kereta pada tahun 1906, bento peron pada tahun 1914, layanan katering pada tahun 1951, serta transisi tokoh-tokoh selanjutnya.
 
-[^2]: [Kajian Sejarah Budaya Bento Kereta Api Taiwan (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Halaman Bibliografi Terpadu Taiwan Perpustakaan Nasional, menyediakan judul penelitian, penulis, dan info jurnal, sebagai indeks sumber akademis.
+[^2]: [Kajian Sejarah dan Budaya Bento Kereta Api Taiwan (1906~2006)](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — Halaman bibliografi akademik dari integrasi katalog perpustakaan Nasional Taiwan, menyediakan judul penelitian, penulis, dan informasi jurnal sebagai indeks sumber akademik.
 
-[^3]: [Perencanaan Kerja Sama Museum Kereta Api Taiwan-Jepang "Gaya Jepang × Rasa Taiwan Budaya Kuliner Kereta Api Taiwan" Pameran Pertukaran Kerja Sama](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artikel Resmi Pameran 2025 Persiapan Museum Kereta Api Nasional, mencatat 188 set pameran dan alur pameran gerbong makan, seru peron, teh, dan penginapan kereta api.
+[^3]: [Proyek Kolaborasi Pameran Pertukaran Budaya "Wafuku × Taiwei: Budaya Kuliner Kereta Api Taiwan" antara Museum Kereta Api Jepang dan Taiwan](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — Artikel pameran resmi Kantor Persiapan Museum Kereta Api Nasional tahun 2025, mencatat konteks pajangan dari 188 set artefak serta kereta makan, pedagang asongan, layanan teh, dan penginapan kereta api.
 
-[^4]: [Bento Kereta Api Taiwan Mulai Dijual Kapan?](https://storystudio.tw/article/gushi/railway-bento) — Artikel StoryStudio 2018, merangkum _ekiben_ Jepang, penjualan bento KA Taiwan pasca-1949, Bagian Xiao Ying 1960, bento stasiun lokal, dan alur penjualan 2016.
+[^4]: [Kapan Bento Kereta Api Taiwan Mulai Dijual?](https://storystudio.tw/article/gushi/railway-bento) — Artikel StoryStudio tahun 2018, merangkum Ekiben Jepang, penjualan bento TRA setelah tahun 1949, unit operasional kecil pada tahun 1960, bento stasiun lokal, dan konteks penjualan hingga tahun 2016.
 
-[^5]: [Kotak Bento KA Taiwan Bulat Aluminium](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Halaman Koleksi Museum Sejarah Nasional Taiwan, mencatat ukuran kotak, lambang, tanda "Dilarang Gunakan Pribadi", serta perubahan bahan kayu tipis, aluminium, styrofoam, kotak kertas.
+[^5]: [Kotak Bento TRA Bulat Berbahan Aluminium](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — Halaman koleksi Museum Sejarah Nasional Taiwan, mencatat dimensi kotak makan, lambang otoritas, tanda "Dilarang untuk Penggunaan Pribadi", serta perubahan material dari kayu, aluminium, styrofoam, hingga kotak kertas.
 
-[^6]: [Berangkat! Dari Satu Bento, Buka Perjalanan Baru Budaya Kuliner Kereta Api Taiwan](https://www.tdri.org.tw/zh-TW/news/727) — Artikel Perencanaan Awal Institut Desain Taiwan 2026, menjelaskan toko pengalaman Fengshan, konsep museum 2030, dan bahan, proses, pembagian tugas kuliner, jabatan ahli.
+[^6]: [Berangkat! Memulai Perjalanan Baru Budaya Kuliner Kereta Api Taiwan melalui Satu Kotak Bento](https://www.tdri.org.tw/zh-TW/news/727) — Artikel perencanaan awal Taiwan Design Research Institute tahun 2026, menjelaskan konsep toko pengalaman Fengshan, rencana museum pengalaman tahun 2030, serta bahan makanan, proses produksi, dan pembagian tugas layanan katering.
 
-[^7]: [〔Tahun 109〕Proyek Pengambilan Gambar Bento Kereta Api KA Taiwan](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Halaman Proyek 2020 Persiapan Museum Kereta Api Nasional, menjelaskan simpan video dan model menu bento berbagai restoran serta bagian layanan kereta.
+[^7]: [[Tahun 109] Proyek Pengambilan Gambar Bento Kereta Api TRA](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — Halaman proyek Kantor Persiapan Museum Kereta Api Nasional tahun 2020, menjelaskan pelestarian menu bento dari berbagai restoran dan unit layanan kereta api melalui gambar dan model.
 
-[^8]: [Diplomasi Budaya Kereta Api Taiwan-Jepang Lagi Maju Museum Kereta Api Jepang Pertama Kali Gelar Pameran Budaya Kereta Api Taiwan](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Artikel Pameran Perdana 2024 Persiapan Museum Kereta Api Nasional, mencatat Li Yu-hsia, Huang Ming-chu berbagi pengalaman bikin dan bento sebagai cara pamer kenangan rasa.
+[^8]: [Kemajuan Baru Diplomasi Budaya Kereta Api Taiwan-Jepang: Museum Kereta Api Jepang Menyelenggarakan Pameran Budaya Kereta Api Taiwan untuk Pertama Kalinya](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — Artikel pameran pengantar Kantor Persiapan Museum Kereta Api Nasional tahun 2024, mencatat pengalaman pembuatan yang dibagikan oleh Li Yu-hsia dan Huang Ming-chu, serta cara menampilkan bento sebagai memori rasa.
 
-[^9]: [Pesan Bento Ikut Pesan Tiket Online](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Halaman Info Bisnis PT Kereta Api Taiwan (BUMN), menjelaskan pesan bento, bayar, zona kirim, kupon bento, dan batas H-1 keberangkatan jam 17.00.
+[^9]: [Pemesanan Bento melalui Pemesanan Tiket Online](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — Halaman informasi layanan Taiwan Railway Corporation, menjelaskan pemesanan bento, pembayaran, rentang pengiriman, kupon bento, dan aturan batas waktu pukul 17:00 satu hari sebelum keberangkatan.
 
-[^10]: [Divisi Kuliner PT Kereta Api Taiwan (BUMN)](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Halaman Layanan Kuliner PT Kereta Api Taiwan (BUMN), daftar masuk resmi Divisi Kuliner dan layanan jual bento saat ini.
+[^10]: [Divisi Layanan Katering Taiwan Railway Corporation](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — Halaman layanan katering Taiwan Railway Corporation, mencantumkan portal resmi untuk divisi katering saat ini dan layanan penjualan bento.
 
-[^11]: [Kotak Bento Adalah Tradisi Kereta Api Taiwan](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Laporan Lapangan Eater 2019 Berbahasa Inggris, mencatat lokasi produksi resmi, harga, volume tahunan, perbedaan stasiun, bento lokal, dan cara bikin iga KA Taiwan.
+[^11]: [Bento Boxes Are a Taiwanese Train Tradition](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Laporan lapangan bahasa Inggris dari Eater tahun 2019, mencatat lokasi produksi resmi, harga, volume penjualan tahunan, perbedaan antar stasiun, bento lokal, dan metode pembuatan bento tulang babi TRA.
 
-[^12]: [Dari "Bento Kereta Api" ke Bento KA Taiwan: Kajian Sejarah Budaya Bento Kereta Api Taiwan (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Abstrak Artikel Tseng Ling-yi di _Budaya Kuliner Tiongkok_ Jilid 19 Nomor 2, jelas menyebut belok kunci 1914, 1956, 1961, 2000, 2005, dan Li Yu-hsia.
+[^12]: [Dari "Bento Kereta Api" hingga Bento TRA: Kajian Sejarah dan Budaya Bento Kereta Api Taiwan (1906–2006)](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — Abstrak artikel akademik karya Tseng Ling-yi yang diterbitkan dalam "Chinese Food Culture" Vol. 19 No. 2, menjelaskan secara jelas titik balik penting pada tahun 1914, 1956, 1961, 2000, 2005, serta keterlibatan tokoh seperti Li Yu-hsia.
 
-[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Halaman Gambar Wikimedia Commons, mencatat 2010 Dalam Gerbong EMU600 KA Taiwan Tumpuk 12 Kotak Bento KA Taiwan, Pengambil Solomon203, Lisensi CC BY-SA 3.0.
+[^13]: [TRA Rice Box corrugated boxes in TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Halaman gambar Wikimedia Commons, mencatat tumpukan 12 kotak bento TRA di dalam gerbong EMU600 pada tahun 2010, penulis Solomon203, menggunakan lisensi CC BY-SA 3.0.
 
-[^14]: [Rasa Nostalgia — Budaya Bento Lagi Naik Daun](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-jui, _Cahaya Taiwan_, 2003, mencatat 2000 Bento Nostalgia Kereta Api Taiwan terbatas seribu kotak, buka jual dua puluh menit habis, total aktivitas sekitar 90 ribu kotak.
+[^14]: [Rasa Nostalgia──Popularitas Kembali Budaya Bento](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — Chang Meng-rui, "Taiwan Guanghua", 2003, mencatat rekor pada tahun 2000 ketika bento nostalgia kereta api Taiwan dipasarkan secara terbatas sebanyak seribu kotak, terjual habis dalam dua puluh menit, dengan total penjualan kegiatan sekitar sembilan puluh ribu kotak.

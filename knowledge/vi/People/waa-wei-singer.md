@@ -1,26 +1,26 @@
 ---
-title: 'Ưu Như Hoa: Từ người hát "bà bé" của Natural Curl đến hai lần giành giải Nữ ca sĩ ngôn ngữ truyền thống tốt nhất Golden Melody, 20 năm chỉ muốn được nghe thấy'
-description: 'Năm 2003, Ưu Như Hoa hát "bà bé" của Natural Curl; sau khi bị thiên tai họa tổn thương giọng vào năm 2006, cô tự động dùng tên đăng như Waa Wei; vào năm 2020 và 2025, cô hai lần giành giải Nữ ca sĩ ngôn ngữ truyền thống tốt nhất Golden Melody. Từ ca khúc "Người ở đâu" bằng bốn ngôn ngữ hiếm có để nhớ người bạn cùng học sinh Lu Kai-tong, phiên bản trẻ em của "Ophelia" nhấn mạnh phản kháng nữ giới, đến "Pearl Punishment" biến nỗi đau thành sức mạnh — cô đi theo con đường hầu như không ai dám thử trong lịch sử nhạc pop Hoa ngữ: để tiếng vọng nổi tiếng hơn gương mặt, để tác phẩm sống lâu hơn cá nhân. Câu nói "Có một số dũng cảm và một số sự nhẹ nhàng, chúng xuất phát từ nỗi đau" của cô trên trận đại giải Golden Melody năm 2025 chính là phần tóm tắt 20 năm cống hiến.'
+title: 'Ngụy Như Huyên: Từ giọng ca chính của nhóm Natural Curl "Wawa" đến hai lần giành danh hiệu Kim Khúc Ca hậu, hành trình 20 năm chỉ mong được lắng nghe'
+description: 'Từ Wawa, giọng ca chính của nhóm Natural Curl đến người hai lần đoạt giải Nữ ca sĩ nhạc Quốc ngữ xuất sắc nhất tại Giải thưởng Âm nhạc Bỉ vàng (Golden Melody Awards), nữ ca sĩ sinh ra tại Đài Đông và lớn lên dưới sự nuôi dưỡng của bà ngoại người khách gia tại Hoa Liên này đã có một hành trình đầy cảm xúc. Sau chấn thương dây thanh quản vào năm 2006, cô bắt đầu hoạt động solo với nghệ danh Waa Wei. Năm 2019, qua ca khúc 〈Nơi ấy〉, cô đã dùng bốn ngôn ngữ gồm tiếng Đài Loan, tiếng Phổ thông, tiếng Anh và tiếng Quảng Đông để tưởng nhớ người bạn quá cố Lư Khải Đồng. Năm 2020, cô lần đầu giành danh hiệu Kim Khúc Ca hậu với album 《Ẩn giấu không đồng nghĩa với lãng quên》. Cuối năm 2024, cô phát hành album 《Hình phạt của ngọc trai》 với ẩn dụ cốt lõi về sự hình thành của ngọc trai từ trong đau đớn. Năm 2025, cô tiếp tục giành giải Nữ ca sĩ nhạc Quốc ngữ xuất sắc nhất tại Giải thưởng Kim Khúc lần thứ 36, khép lại hành trình 20 năm để tạo nên một con đường nơi âm thanh còn nổi tiếng hơn diện mạo và tác phẩm sống lâu hơn cả nhân cách.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'người',
-    'Ưu Như Hoa',
+    'Nhân vật',
+    'Ngụy Như Huyên',
     'Waa Wei',
     'Natural Curl',
-    'ca sĩ',
-    'Golden Melody',
-    'Nữ ca sĩ ngôn ngữ truyền thống tốt nhất',
-    'nhạc độc lập',
-    'Hakka',
-    'Tây Đông',
-    'Hualien',
-    'Trần Thiên Tín',
-    'Trần Qí Bí',
-    'Lư Khiêm Tông',
+    'Ca sĩ',
+    'Giải thưởng Kim Khúc',
+    'Nữ ca sĩ nhạc Quốc ngữ xuất sắc nhất',
+    'Âm nhạc độc lập',
+    'Khách gia',
+    'Đài Đông',
+    'Hoa Liên',
+    'Trần Kiến Kỳ',
+    'Trần Khởi Trinh',
+    'Lư Khải Đồng',
     'Lễ hội Simple Life',
-    'Pearl Punishment',
+    'Hình phạt của ngọc trai',
     'Ophelia',
   ]
 subcategory: '音樂與表演'
@@ -31,10 +31,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/魏如萱.md'
 readingTime: 22
 translatedFrom: 'People/魏如萱.md'
-sourceCommitSha: '4a7c2bfc8'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: '2026-07-28T05:45:51+08:00'
+translatedAt: '2026-12-02T13:25:54.151280+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ưu Như Hoa là ca sĩ Đài Loan giành hai lần giải Nữ ca sĩ ngôn ngữ truyền thống tốt nhất Golden Melody vào năm 2020 và 2025. Từ năm 2003, cô hát phần dẫn của Natural Curl "C'est La Vie" với tiếng "bà bé", đến năm 2007 tự dùng Waa Wei, năm 2019 hát "Người ở đâu" bằng bốn ngôn ngữ nhớ người bạn cùng học sinh Lu Kai-tong, đến năm 2024 "Pearl Punishment" biến ngọn lụa bị xé thành nhạc cụ trung tâm — cô đi một con đường hầu như không ai dám thử trong lịch sử nhạc pop Hoa ngữ: để tiếng vọng nổi tiếng hơn gương mặt, để tác phẩm sống lâu hơn cá nhân. Câu nói cuối cùng của cô trên trận đại giải Golden Melody năm 2025: "Có một số dũng cảm và một số sự nhẹ nhàng, chúng xuất phát từ nỗi đau" chính là phần tóm tắt 20 năm cống hiến.

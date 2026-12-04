@@ -30,7 +30,8 @@ echo "③ 對賬：每語篇數 vs knowledge/ 檔數（差超過 1% 就失敗）
 python3 - "$OUT/packs/index.json" <<'PY'
 import json, os, sys
 idx = json.load(open(sys.argv[1]))
-cats = ['About','History','Geography','Culture','Food','Art','Music','Technology','Nature','People','Politics','Society','Economy','Lifestyle']
+# 分類資料夾讀 src/config/categories.json（分類的唯一真相是 categories.mjs）
+cats = list(json.load(open('src/config/categories.json', encoding='utf-8'))['categoryFolders'].values())
 bad = 0
 for lang, p in sorted(idx['packs'].items()):
     base = 'knowledge' if lang == 'zh-TW' else f'knowledge/{lang}'

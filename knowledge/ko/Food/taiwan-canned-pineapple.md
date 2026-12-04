@@ -9,13 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/food/jiuqutang-pineapple-cannery.webp'
+imageCredit: 'Pbdragonwang / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%9B%B2%E5%A0%82%E6%B3%B0%E8%8A%B3%E5%95%86%E6%9C%83%E9%B3%B3%E6%A2%A8%E7%BD%90%E8%A9%B0%E5%B7%A5%E5%A0%B4.JPG'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/鳳梨罐頭.md'
-sourceCommitSha: '6886602d6'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:2db6d7675892d196'
 sourceBodyHash: 'sha256:e6375c12b05a0b30'
-translatedAt: '2026-09-12T20:40:24+08:00'
+translatedAt: '2026-11-28T22:18:09.294182+00:00'
 ---
 
 > **30초 요약:** 파인애플을 말할 때 많은 사람이 먼저 파인애플酥(소)나 진진(금鑽) 파인애플을 떠올린다. 그러나 전후 긴 기간 동안 대만의 외화를 실제로 번 것은 설탕 시럽이 든 파인애플 통조림이었다. 1902년 가오슝 펑산에 첫 파인애플 통조림 공장이 설립되었고, 1969년 대만 전체 수출량은 443만 캔에 달했다. 이후 이 산업은 저임금의 동남아시아와 대만 자체의 신선과일 시장에게 밀려났다. 여기서 남는 것은 단순한 향수가 아니라, 농지에서 여성 노동자, 생산라인을 거쳐 세계 시장으로 이어지는 한 줄기 길이다. [^1] [^2] [^6]

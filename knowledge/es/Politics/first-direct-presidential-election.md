@@ -16,23 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T15:34:25.891948+00:00'
+translatedAt: '2026-11-28T21:01:49.672462+00:00'
 ---
 
-El 23 de marzo de 1996, Taiwán eligió por primera vez a su presidente y vicepresidente mediante votación directa de la ciudadanía. Ese día votaron 10,88 millones de personas, con una participación del 76,04 %. Lee Teng-hui y Lien Chan obtuvieron el 54 % de los votos.[^1][^13] Ese mismo día, la guarnición de Kinmen permanecía en alerta máxima bajo la presión militar de China; las urnas y la crisis militar coincidieron en una misma mañana en la realidad taiwanesa.[^2]
+El 23 de marzo de 1996, Taiwán eligió por primera vez a su presidente y vicepresidente mediante votación directa de los ciudadanos. Ese día votaron 10,88 millones de personas, con una participación del 76,04 %. Lee Teng-hui y Lien Chan obtuvieron el 54 % de los votos.[^1][^13] Ese mismo día, la guarnición de Kinmen permanecía en alerta bajo presión militar de China; las urnas y la crisis militar coexistieron en la misma mañana en la realidad taiwanesa.[^2]
 
-En esta elección compitieron cuatro fórmulas presidenciales: la del Kuomintang con Lee Teng-hui y Lien Chan, la del Partido Progresista Democrático con Peng Ming-min y Hsieh Chang-ting, y dos fórmulas independientes: Lin Yang-kang y Hau Pei-tsun, y Chen Li-an y Wang Ching-feng.[^1] En la superficie, era una elección presidencial; en el fondo, fue el traslado de la decisión sobre «quién tiene el derecho de decidir al líder del país» desde el hemiciclo de la Asamblea Nacional a las manos del pueblo.
+En esta elección hubo cuatro fórmulas presidenciales: la del Kuomintang con Lee Teng-hui y Lien Chan, la del Partido Progresista Democrático con Peng Ming-min y Hsieh Chang-ting, y dos fórmulas independientes: Lin Yang-kang y Hau Pei-tsun, y Chen Li-an y Wang Ching-feng.[^1]
 
-![Retrato del presidente Lee Teng-hui, como guía visual de la figura política de la primera elección presidencial directa de Taiwán en 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Retrato del presidente Lee Teng-hui. Fuente de la imagen: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), autor/fuente: Oficina del Presidente de la República de China (Taiwán); permitido según anuncio de información pública de sitios web gubernamentales, el artículo solo recorta y ajusta dimensiones.\_
+En apariencia, fue una elección presidencial; en el fondo, fue el traslado de la pregunta «¿quién tiene el derecho de decidir al líder del país?» desde el hemiciclo de la Asamblea Nacional a las manos del pueblo.
 
-> **📝 Nota del curador:** La imagen con más peso de la democracia taiwanesa no necesariamente es un discurso en el escenario; a veces es una hoja de papel doblada, marcada con el voto, que finalmente demuestra que el «pueblo» ya no es solo un sustantivo al que se representa.
+![Retrato del presidente Lee Teng-hui, como guía visual de la figura política de la primera elección presidencial directa de 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_Retrato del presidente Lee Teng-hui. Fuente de la imagen: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), autor/fuente: Oficina del Presidente de la República de China; permitido según anuncio de información pública de sitios web gubernamentales, el artículo solo recorta y ajusta dimensiones.\_
+
+> **📝 Nota del curador:** La imagen con más peso de la democracia taiwanesa no necesariamente es un discurso en el escenario; a veces es un papel doblado, con una papeleta sellada, que finalmente demuestra que el «pueblo» ya no es solo un sustantivo al que se representa.
 
 ## Antes de una papeleta: ¿cómo se elegía al presidente?
 

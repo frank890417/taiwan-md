@@ -16,23 +16,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T23:26:25+08:00'
+translatedAt: '2026-11-28T21:04:28.186234+00:00'
 ---
 
-Vào ngày 23 tháng 3 năm 1996, Đài Loan lần đầu tiên để công dân trực tiếp bầu ra Tổng thống và Phó Tổng thống. Ngày hôm đó có tổng cộng 10,88 triệu người đi bỏ phiếu, với tỷ lệ cử tri đi bầu là 76,04%. Lý Đăng Huy (Lee Teng-hui) và Liên Chiến (Lien Chan) đã giành được 54% số phiếu bầu. [^1][^13] Cùng ngày hôm đó, quân đội đóng tại Kim Môn vẫn đang nâng cao cảnh giác dưới áp lực quân sự từ Trung Quốc; hòm phiếu và khủng hoảng quân sự đã cùng xuất hiện trong thực tế của Đài Loan vào cùng một buổi sáng. [^2]
+Vào ngày 23 tháng 3 năm 1996, Đài Loan lần đầu tiên tổ chức bầu cử trực tiếp Tổng thống và Phó Tổng thống bởi công dân. Trong ngày hôm đó, có tổng cộng 10,88 triệu người đã đi bỏ phiếu, đạt tỷ lệ cử tri đi bầu là 76,04%. Lý Đăng Huy (Lee Teng-hui) và Liên Chiến (Lien Chan) đã giành được 54% số phiếu bầu. [^1][^13] Cùng ngày hôm đó, lực lượng đồn trú tại Kim Môn vẫn phải nâng cao cảnh giác trước áp lực quân sự từ Trung Quốc; các hòm phiếu và cuộc khủng hoảng quân sự đã cùng xuất hiện trong thực tế của Đài Loan vào cùng một buổi sáng. [^2]
 
-Cuộc bầu cử này có bốn nhóm ứng cử viên Tổng thống và Phó Tổng thống: Lý Đăng Huy và Liên Chiến thuộc Quốc dân đảng; Bành Minh Mẫn (Peng Ming-min) và Tạ Trường Đình (Hsieh Chang-ting) thuộc Dân tiến đảng; cùng hai nhóm ứng cử viên không đảng phái là Lâm Dương Cảng (Lin Yang-kang), Hác Bách Thôn (Hau Pei-tsun) và Trần Lý An (Chen Li-an), Vương Thanh Phong (Wang Ching-feng). [^1] Về mặt bề nổi, đây là một cuộc bầu cử Tổng thống; nhưng nhìn sâu hơn, đó là một cuộc "di cư thể chế", chuyển quyền "ai có quyền quyết định người lãnh đạo quốc gia" từ nghị trường của Quốc dân đại hội về lại tay nhân dân.
+Cuộc bầu cử này có bốn nhóm ứng cử viên Tổng thống và Phó Tổng thống: cặp Lý Đăng Huy - Liên Chiến của Quốc dân Đảng, cặp Bành Minh Mẫn (Peng Ming-min) - Tạ Trường Đình (Frank Hsieh) của Dân tiến Đảng, cùng hai nhóm ứng cử viên không đảng phái là Lâm Dương Cảng (Lin Yang-gang) - Hác Bách Thôn (Hau Pei-tsun) và Trần Lý An (Chen Li-an) - Vương Thanh Phong (Wang Ching-feng). [^1] Về bề mặt, đây là một cuộc bầu cử Tổng thống; nhưng nhìn sâu hơn, đó là một cuộc "di cư về thể chế", chuyển quyền "ai có quyền quyết định người lãnh đạo quốc gia" từ nghị trường của Quốc dân Đại hội vào tay nhân dân.
 
-![Chân dung Tổng thống Lý Đăng Huy, đóng vai trò dẫn dắt hình ảnh nhân vật chính trị trong cuộc bầu cử trực tiếp Tổng thống đầu tiên năm 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_Chân dung Tổng thống Lý Đăng Huy. Nguồn ảnh: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png, Tác giả/Nguồn: Phủ Tổng thống Trung Hoa Dân Quốc (Đài Loan); được phép sử dụng dựa trên thông tin công khai từ trang web chính phủ, bài viết chỉ thực hiện cắt và điều chỉnh kích thước.\_
+![Chân dung Tổng thống Lý Đăng Huy, đóng vai trò là hình ảnh dẫn dắt chính trị cho cuộc bầu cử trực tiếp Tổng thống lần đầu tiên năm 1996](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_Chân dung Tổng thống Lý Đăng Huy. Nguồn ảnh: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png), Tác giả/Nguồn: Phủ Tổng thống Trung Hoa Dân Quốc (Đài Loan); được phép sử dụng theo thông báo công khai thông tin trên trang web chính phủ, bài viết chỉ thực hiện cắt và điều chỉnh kích thước.\_
 
-> **📝 Ghi chú của người biên soạn:** Hình ảnh có sức nặng nhất của nền dân chủ Đài Loan không nhất thiết phải là một bài diễn văn trên sân khấu; đôi khi đó chỉ là một tờ giấy đã được gấp lại và đóng dấu, cuối cùng chứng minh rằng "nhân dân" không còn chỉ là một danh từ mang tính đại diện.
+> **📝 Ghi chú của người biên soạn:** Hình ảnh có sức nặng nhất của nền dân chủ Đài Loan không nhất thiết phải là một bài diễn văn trên sân khấu; đôi khi đó chỉ là một tờ giấy đã được gấp lại sau khi bỏ phiếu, cuối cùng đã chứng minh rằng "nhân dân" không còn chỉ là một danh từ để người khác đại diện.
 
 ## Trước khi có lá phiếu bầu trực tiếp, Tổng thống được tạo ra như thế nào
 

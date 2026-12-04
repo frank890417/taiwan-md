@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-11T04:29:33+08:00'
+translatedAt: '2026-11-28T23:03:24.184106+00:00'
 ---
 
 > **30-Second Overview:** The Wenhu Line is today a familiar brown line for Taipei residents, but its predecessor, the Muoshan Line, faced fire alarms, blowouts, beam cracks, and a crisis of trust before its opening. This article begins with the first metro line in 1996, tracing how a foreign system was re-understood and maintained by a Taiwanese team after the original manufacturer withdrew, eventually becoming the infrastructure that carries people through the city every day. The focus is not on the glorious label of “the first metro,” but on how a public system passed on the knowledge left by failures to the next train.

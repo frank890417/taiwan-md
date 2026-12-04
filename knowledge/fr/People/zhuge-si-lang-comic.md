@@ -1,13 +1,13 @@
 ---
-title: "Zhuge Siliang : Comment le jeune garçon en rouge a traversé la censure pour revenir dans l'enfance taïwanaise"
-description: "En 1958, Ye Hongjia dessine Zhuge Siliang dans *Manga Da Wang*. Ce jeune garçon en rouge, armé d'un épée, devient d'abord le héros des enfants sur le marché de l'édition d'après la Terreur Blanche, avant d'être réduit au silence par le système de censure des bandes dessinées. Des manuscrits aux étiquettes pour poupées (wangzibiao) jusqu'à l'animation de 2022, Zhuge Siliang ne laisse pas seulement de la nostalgie, mais une histoire de la manière dont la création taïwanaise a été étouffée, préservée, puis redécouverte."
+title: "Zhuge Silang : Comment le jeune héros en rouge a traversé la censure pour retrouver l'enfance des Taïwanais"
+description: "En 1958, Ye Hongjia publie dans la revue « Manhua Da Wang » les aventures de Zhuge Silang, un jeune héros vêtu de rouge et armé d'une épée magique, suscitant plus de dix mille lettres de lecteurs. L'œuvre a d'abord connu un immense succès sur le marché de l'édition après la Terreur Blanche, avec une série de neuf volumes totalisant 55 fascicules. Cependant, en 1967, le système de censure des bandes dessinées a contraint l'œuvre au silence, forçant le protagoniste à perdre ses pouvoirs surnaturels. Des manuscrits originaux aux jouets « kang-zai-piao », jusqu'à l'animation 3D de 2022, ce jeune héros en rouge laisse derrière lui bien plus que de la nostalgie : il incarne l'histoire d'une création taïwanaise autrefois réprimée, préservée, puis redécouverte."
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'Zhuge Siliang',
+    'Zhuge Silang',
     'Ye Hongjia',
-    'Bande dessinée taïwanaise',
+    'bande dessinée taïwanaise',
     'Musée national de la bande dessinée',
   ]
 subcategory: '藝術與設計'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/諸葛四郎.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:b2501899e99db9e7'
-sourceBodyHash: 'sha256:1b666fa0ae47a4ce'
-translatedAt: '2026-11-06T08:53:46.149378+00:00'
+sourceCommitSha: 'e582c201f0'
+sourceContentHash: 'sha256:a809dd8f915cb127'
+sourceBodyHash: 'sha256:60ed544cd359bcc3'
+translatedAt: '2026-12-02T21:05:24.323687+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Ye Hongjia a pétri la peur d'après la Terreur blanche, la loyauté des romans en chapitres, les mécanismes du polar japonais et la scène éditoriale taïwanaise pour en faire un adolescent nommé Zhuge Siliang. L'œuvre a autrefois fait fureur sur toute l'île, avant de disparaître sous l'effet de la censure et des mutations du marché. Le relire aujourd'hui, ce n'est pas seulement retrouver un personnage, c'est voir comment la bande dessinée taïwanaise a jadis fait naître sa propre grammaire.
@@ -86,15 +86,15 @@ Ye Jialong déclare : « Les personnes ordinaires peuvent aussi accomplir des ch
 
 ## De la mémoire à la culture publique
 
-Zhuge Siliang a été adapté en films dans les années 1970, en séries télévisées dans les années 1980, et un film d'animation 3D intitulé 《Zhuge Siliang : le héros des héros》 est sorti en 2022.[^1] En 2024, le Musée national de la bande dessinée a présenté trois expositions — 《Zhuge Siliang 100》, 《Devenir Zhuge Siliang》 et 《L'âme du héros》 — réunissant manuscrits originaux, animations, souvenirs de lecteurs et histoire de la bande dessinée dans un même parc.[^1] [^7]
+Zhuge Siliang a fait l'objet d'adaptations en films dans les années 1970 et en séries télévisées dans les années 1980, et un film d'animation en 3D intitulé 《Zhuge Siliang : Le héros des héros》 est également sorti en 2022. [^1] En 2024, le Musée national de la bande dessinée a réuni les manuscrits originaux, l'animation, la mémoire des lecteurs et l'histoire de la bande dessinée au sein d'un même parc à travers trois séries d'expositions : « Centenaire de Ye Hongjia », « Devenir Zhuge Siliang » et « L'âme du héros ». [^1] [^7]
 
-Ces adaptations ne signifient pas que l'œuvre originale a été préservée dans son intégralité. Chaque recolorisation, adaptation, exposition ou commercialisation implique de nouveaux choix quant aux personnages, aux tons et aux valeurs à conserver. Les « loyauté filiale, sens de la justice, ingéniosité et courage » identifiés par la recherche académique constituent l'ossature éthique importante de l'œuvre, mais pas sa totalité. Zhuge Siliang englobe aussi les masques, les méprises, les emprunts interculturels, le travail d'édition et les lacunes laissées par la censure.[^5]
+Ces adaptations ne signifient pas que l'œuvre originale a été intégralement préservée. Chaque nouvelle mise en couleur, adaptation, exposition ou marchandisation implique un nouveau choix sur les personnages, le ton et les valeurs à conserver. Les concepts de « loyauté, piété filiale, sens du devoir, ingéniosité et courage » évoqués par les chercheurs constituent l'armature éthique essentielle de l'œuvre, mais ils ne représentent pas sa totalité. Zhuge Siliang englobe également les masques, les quiproquos, les emprunts interculturels, le travail éditorial et les lacunes laissées par la censure. [^5]
 
-La photo du Musée national de la bande dessinée sur Wikimedia Commons montre un bâtiment de l'époque coloniale japonaise qui a été préservé. Ce n'est pas un manuscrit original de Zhuge Siliang, et elle ne saurait passer pour une preuve historique de l'œuvre. Dans cet article, elle ne sert qu'à indiquer une chose : la préservation de la bande dessinée nécessite un espace, et cet espace réorganise à son tour la manière dont l'œuvre est regardée.[^8]
+La photographie du Musée national de la bande dessinée sur Wikimedia Commons montre un bâtiment préservé de l'époque coloniale japonaise. Il ne s'agit pas d'un manuscrit original de Zhuge Siliang, et il ne saurait se substituer à une preuve historique de l'œuvre. Dans cet article, sa présence sert uniquement à souligner un point : la préservation de la bande dessinée nécessite des espaces, et ces espaces réorganisent également la manière dont l'œuvre est perçue. [^8]
 
-![Bâtiment du parc du Musée national de la bande dessinée, servant de scène moderne pour la conservation et la re-présentation de Zhuge Siliang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
+![Le bâtiment du parc du Musée national de la bande dessinée, servant de cadre moderne pour la conservation et la réexposition de Zhuge Siliang.](/article-images/people/national-taiwan-museum-of-comics-taichung-4.webp)
 
-_Légende : Photo de Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. L'image ne sert qu'à illustrer le cadre du Musée national de la bande dessinée, sans présenter le bâtiment comme l'œuvre originale de Zhuge Siliang. Source : [page de l'image Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
+_Légende : Photo par Ralff Nestor Nacor, Wikimedia Commons, CC BY-SA 4.0. L'image est utilisée uniquement pour illustrer le cadre du Musée national de la bande dessinée et ne prétend pas être une œuvre originale de Zhuge Siliang. Source : [page de l'image sur Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National_Taiwan_Museum_of_Comics,_Taichung_(4).jpg>).\_
 
 ## Il ne s'agit pas de sceller l'enfance dans le temps
 

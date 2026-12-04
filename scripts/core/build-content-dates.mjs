@@ -30,6 +30,7 @@
  *   touched by babel) is omitted → consumers fall back to frontmatter.date,
  *   which is conservative (a stale-but-true date, never a fake-fresh one).
  */
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import { execSync } from 'node:child_process';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
@@ -41,23 +42,8 @@ import {
 const ROOT = process.cwd();
 const OUT = resolve(ROOT, 'src/data/content-dates.json');
 
-// knowledge/ category folder (capitalised) → URL slug (lowercase)
-const CAT_TO_SLUG = {
-  About: 'about',
-  History: 'history',
-  Geography: 'geography',
-  Culture: 'culture',
-  Food: 'food',
-  Art: 'art',
-  Music: 'music',
-  Technology: 'technology',
-  Nature: 'nature',
-  People: 'people',
-  Society: 'society',
-  Economy: 'economy',
-  Lifestyle: 'lifestyle',
-  Politics: 'politics',
-};
+// knowledge/ 分類資料夾 → 網址 slug：src/config/categories.mjs
+const CAT_TO_SLUG = FOLDER_TO_CATEGORY;
 // Derive from the language registry (SSOT) — no hardcoded array (REFLEXES #20).
 const NON_DEFAULT_LANGS = new Set(
   ENABLED_LANGUAGE_CODES.filter((c) => c !== DEFAULT_LANGUAGE.code),

@@ -1,12 +1,12 @@
 ---
-title: 'Tsai A-ga: del pionero de los influencers al trabajo social, el hombre que usó 18 años de alcance digital para transformar su destino'
-description: 'En 2022, Tsai A-ga, el primer influencer taiwanés en alcanzar el millón de suscriptores, vendió su casa para fundar la "Asociación de Bienestar Social Hao Li Jia", convirtiendo 18 años de influencia acumulada en una vocación de servicio social. Desde el video de 2008 en el que quemó una bandera olímpica de Pekín hasta el récord de 2022 en el que Tsai Tao-kuei se convirtió en el "influencer más joven en alcanzar el millón de suscriptores", Tsai A-ga, entre tráfico digital, controversias y traiciones, siempre ha protegido ese alma de trabajador social que busca encender la esperanza de los niños en situación de vulnerabilidad.'
+title: 'A-Ga Tsai: De pionero de los influencers al compromiso social, el hombre que cambió su destino con 18 años de tráfico digital'
+description: 'El primer creador taiwanés en superar el millón de suscriptores. Con una maestría en bienestar social, saltó a la fama accidentalmente en 2008 tras un video sobre la bandera nacional, y desde entonces ha navegado 18 años entre controversias, ataques callejeros y traiciones de empleados veteranos. En 2022, lideró a su hijo mayor de 4 años, Tsai Tao-gui, para establecer el récord del influencer más joven con un millón de seguidores; ese mismo año vendió la casa donde vivió durante 6 años para fundar la Asociación de Bienestar Social Hali, invirtiendo millones de NT$ cada año en becas para ayudar a niños talentosos de orígenes humildes, tal como él lo fue. En la cima de su popularidad, regresó de ser un influencer a su vocación como trabajador social.'
 date: 2026-04-23
 category: 'People'
 tags:
   [
-    'Tsai A-ga',
-    'Tsai Tao-kuei',
+    'A-Ga Tsai',
+    'Tsai Tao-gui',
     'YouTuber',
     'Trabajador social',
     'Bienestar social',
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '5af60752ce'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-04T22:00:28.104498+00:00'
+translatedAt: '2026-11-29T19:25:29.086262+00:00'
 ---
 
 > **Resumen en 30 segundos:**

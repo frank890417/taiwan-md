@@ -1,37 +1,38 @@
 ---
-title: 'Rainie Yang : de la girl group virtuelle 4 in Love au crédit de productrice sur « Ambiguous 2025 »'
-description: "Le 9 septembre 2025, Rainie Yang publie « Ambiguous 2025 », une version qu'elle a elle-même produite, exactement vingt ans jour pour jour après la sortie du titre original. Cette chanteuse, qui a débuté en 2000 au sein de la girl group virtuelle 4 in Love sous BMG, a conquis le monde sinophone en 2005 avec « Ambiguous », et s'est fait hisser en 2012 à trois mètres au-dessus de la scène du Hong Kong Coliseum pour interpréter « Take Me Away » — au prix d'une rupture de micro-vaisseaux sur tout le visage —, a passé vingt-cinq ans à négocier, sur chaque scène, la question « par qui suis-je définie ? », jusqu'à ce que la colonne « productrice » porte enfin son propre nom."
+title: "Rainie Yang : de l'idole météo du groupe Rainie au rôle de productrice pour « Ambiguity 2025 »"
+description: "De son personnage « Rainie » au sein du groupe virtuel BMG 4 in Love à son rôle de productrice pour ses propres albums, cette chanteuse née à Taipei en 1984 a débuté à l'âge de 16 ans. Elle s'est fait connaître dans le monde sinophone en 2005 grâce à la série « The Devil Beside You » et au titre « Ambiguity », avec des albums dépassant le million d'exemplaires vendus en Asie. En 2010, elle a remporté le 45e Golden Bell Award pour la meilleure actrice de programme dramatique avec « Hi My Sweetheart ». En 2012, elle s'est produite suspendue à trois mètres de hauteur au Coliseum de Hong Kong pour interpréter « Take Me Away ». En 2019, avec l'album « Delete • Pick Up », elle a participé pleinement pour la première fois en tant que productrice. Le 9 septembre 2025, pour le 20e anniversaire de « Ambiguity », elle sort sa propre version « Ambiguity 2025 Version », illustrant un parcours de vingt-cinq ans pour se réapproprier son identité face aux définitions imposées par les autres."
 date: 2026-04-18
+category: 'People'
 tags:
   [
-    'personnalité',
+    'Personnalité',
     'Rainie Yang',
     'Rainie Yang',
     '4 in Love',
-    'Ambiguous',
-    'Devil Beside You',
+    'Ambiguity',
+    'The Devil Beside You',
     'Hi My Sweetheart',
-    'Qiyuan',
+    'Tu Mi',
     'Golden Bell Awards',
     'Li Ronghao',
-    'pop mandarine',
-    "drama d'idols",
-    'chanteuse',
+    'Pop chinoise',
+    "Drama d'idole",
+    'Chanteuse',
     'Sisters Who Make Waves',
-    'Rainie & Love…?',
+    'Wei Ai Qi Cheng',
   ]
-category: People
-subcategory: 音樂與表演
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
-readingTime: 22
 lastVerified: 2026-04-18
 lastHumanReview: true
-translatedFrom: People/楊丞琳.md
-sourceCommitSha: '4b6d28c5'
+researchReport: 'reports/research/2026-04/楊丞琳.md'
+readingTime: 22
+translatedFrom: 'People/楊丞琳.md'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:3b0bbef1a2a8fb6f'
 sourceBodyHash: 'sha256:89629de55a5721c1'
-translatedAt: 2026-05-01T20:54:17+08:00
+translatedAt: '2026-12-02T13:48:44.864148+00:00'
 ---
 
 > **En 30 secondes :** Rainie Yang naît à Taipei en 1984. Son père laisse derrière lui une dette de 9 millions de dollars taïwanais après un échec commercial ; sa mère cumploie trois emplois. À 16 ans, en 2000, elle intègre la girl group virtuelle 4 in Love sous BMG, qui se dissout deux ans plus tard. En 2005, le drama _Devil Beside You_ et le titre [« Ambiguous »](https://www.youtube.com/watch?v=mebzXfWi87E) la propulsent au sommet du monde sinophone ; l'album _Ambiguous_ dépasse le million d'exemplaires en Asie et obtient la certification IFPI Platine. En 2010, _Hi My Sweetheart_ lui vaut le prix de la meilleure actrice aux 45e Golden Bell Awards (son seul prix principal à ce jour). En 2010, l'édition célébrative _Rainie & Love…?_ inclut un CD2 en single japonais limité : c'est la première fois qu'elle fait entrer la chanson taïwanaise dans un contexte linguistique japonais. En 2012, sa tournée mondiale _For Love, For Rainie_ s'ouvre au Hong Kong Coliseum pour trois concerts consécutifs ; elle se fait hisser à trois mètres la tête en bas pour interpréter [« Take Me Away »](https://www.youtube.com/watch?v=KOLDiXnQC7Q), ce qui provoque une rupture de micro-vaisseaux sur tout le visage — un séquelle qu'elle ne révélera que neuf ans plus tard. En 2016, elle incarne Cheng Ru-wei dans la série _Qiyuan_ (A/B), produite par la chaîne publique PTS, et est nommée aux 52e Golden Bell Awards sans remporter le prix. En 2019, demande en mariage à Okinawa, enregistrement du mariage à Hefei ; en novembre de la même année, l'album _Delete Reset_ marque sa première participation complète en tant que productrice. En 2021, elle participe à la saison 2 de _Sisters Who Make Waves_ à Changsha, termine troisième avec 1,9 million de votes et intègre le groupe X-SISTER. Le 9 septembre 2025, vingt ans jour pour jour après la sortie originale d'« Ambiguous », elle publie sa propre version : _Ambiguous 2025 Version_. C'est une histoire de vingt-cinq ans, dont le cœur est ceci : **chaque scène, chaque album, chaque performance transfrontalière a été un espace de négociation avec la question « par qui suis-je définie ? ».**

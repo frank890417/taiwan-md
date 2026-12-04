@@ -38,10 +38,10 @@ rationale:
 sporeLinks: []
 curation: 'incubating'
 translatedFrom: 'Technology/台灣科技說故事.md'
-sourceCommitSha: '18585807'
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: '2026-09-12T19:57:16+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T08:07:21.882076+00:00'
 ---
 
 # Tecnologia de Taiwan conta histórias: chips de 100 pontos, microfones de 60 pontos
@@ -192,27 +192,27 @@ Traduzido até aqui você descobre: a diferença entre saber contar história e 
 
 Esta tabela não é para ridicularizar ninguém. Humildade na engenharia é muito útil: faz a colaboração andar, faz o controlo de qualidade não ousar facilitar. Mas humildade uma vez fora da sala de reuniões, vira cupão de desconto. O que Taiwan tem de aprender é deixar a humildade no laboratório, levar a confiança ao palco.
 
-## De volta ao Ginásio da Universidade Nacional de Taiwan
+## De volta ao Ginásio da NTU
 
-Cada slide que Jensen Huang mostrou aquela noite, o local físico está nos _cleanrooms_ de Hsinchu, Taichung, Tainan. História contada, mundo inteiro paga. Gente do _cleanroom_ continua turnos, conferência de resultados continua conservadora.
+Cada slide que Jensen Huang apresentou naquela noite estava fisicamente presente nas salas limpas de Hsinchu, Taichung e Tainan. Quando a história terminou, o mundo inteiro comprou a ideia. O pessoal das salas limpas continua em turnos; as conferências de resultados continuam conservadoras.
 
-Tecnologia de 100 pontos não vira automaticamente narrativa de 100 pontos. Esses 40 pontos precisam de alguém que suba ao palco, vista a jaqueta de couro como farda de guerra, conte o chip como era.
+Tecnologia nota 100 não se transforma automaticamente em uma narrativa nota 100. Esses 40 pontos restantes exigem alguém que suba ao palco, vista a jaqueta de couro como uma armadura de combate e transforme um chip na história de uma era.
 
-A próxima Montanha Sagrada da Pátria de Taiwan, talvez não seja um novo chip, seja uma nova história.
+A próxima "Montanha Sagrada da Pátria" de Taiwan pode não ser um novo chip, mas sim uma nova narrativa.
 
-> ✦ A Qualcomm transformou um SoC numa marca que desfila na _red carpet_, Jensen Huang transformou o chip feito pela TSMC em era, Morris Chang com quatro caracteres fez Taiwan inteira ceder pela indústria de semicondutores. A tecnologia de Taiwan tem coisas de 100 pontos, falta quem esteja disposto a subir ao palco e contá-las como 100 pontos.
+> ✦ A Qualcomm transformou um SoC em uma marca que desfila no tapete vermelho; Jensen Huang transformou os chips fabricados pela TSMC na história de uma era; Morris Chang usou apenas quatro palavras para fazer com que toda Taiwan abrisse caminho para os semicondutores. A tecnologia de Taiwan tem elementos nota 100, o que falta são pessoas dispostas a subir ao palco e contá-la como algo nota 100.
 
 ---
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Indústria de semicondutores: 50 anos de revolução de materiais da transferência tecnológica da RCA ao nitreto de gálio e encapsulamento quântico](/pt/technology/taiwan-semiconductor-industry) — Narrativa técnica completa da Montanha Sagrada, e aquela ligação "NVIDIA reserva capacidade CoWoS"
-- [Empresa de Taiwan: TSMC](/pt/economy/tsmc) — Governança e estrutura financeira da empresa que pôs a discrição no modelo de negócio
-- [Empresa de Taiwan: MediaTek](/pt/economy/mediatek) — Maior fabricante mundial de chips para telemóvel por volume, por que a narrativa ainda está a recuperar
-- [Empresa de Taiwan: HTC](/pt/economy/htc-android-pioneer-vr-transformation) — História empresarial completa da morte do Quietly Brilliant
-- [Jensen Huang](/pt/people/jensen-huang) — Nascido em Tainan, crescido na América, a pessoa que melhor sabe contar histórias de chips no mundo
-- [NVIDIA em Taiwan](/pt/technology/nvidia-in-taiwan) — Aquela jaqueta de couro e a relação com a cadeia de abastecimento de Taiwan
-- [Computex: três grandes feiras internacionais de computadores, duas acabaram, a que sobrou cresceu em Taipé](/pt/technology/computex) — Todos os anos em maio, gigantes globais de IA rodam por Taipé a usar a mesma retórica para contar histórias
+- [Indústria de Semicondutores: Uma revolução de materiais de 50 anos, da transferência de tecnologia da RCA ao GaN e empacotamento quântico](/pt/technology/taiwan-semiconductor-industry) — A narrativa técnica completa da "Montanha Sagrada da Pátria" e a notícia sobre a "NVIDIA reservando toda a capacidade de CoWoS".
+- [Empresas de Taiwan: TSMC](/pt/economy/tsmc) — A governança e a estrutura financeira desta empresa que transformou a discrição em seu modelo de negócios.
+- [Empresas de Taiwan: MediaTek](/pt/economy/mediatek) — A maior fabricante mundial de chipsets para smartphones; por que sua narrativa ainda está tentando alcançar os líderes?
+- [Empresas de Taiwan: HTC](/pt/economy/htc-android-pioneer-vr-transformation) — A história corporativa completa do fim da era "Quietly Brilliant".
+- [Jensen Huang](/pt/people/jensen-huang) — Nascido em Tainan e criado nos EUA, a pessoa que melhor sabe contar histórias sobre chips no mundo.
+- [NVIDIA em Taiwan](/pt/technology/nvidia-in-taiwan) — A relação entre aquela jaqueta de couro e a cadeia de suprimentos de Taiwan.
+- [Computex: Das três grandes feiras internacionais de computação, duas já foram conquistadas; a que resta cresce em Taipé](/pt/technology/computex) — Por volta de junho de cada ano, CEOs de tecnologia do mundo todo voam para Taipé para encontrar as fábricas taiwanesas que produzem o que está por trás dos estandes.
 
 ## Fontes das imagens
 

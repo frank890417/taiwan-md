@@ -25,7 +25,7 @@
 
 ### 在範圍內
 
-- taiwan.md 網站（GitHub Pages）
+- taiwan.md 網站（Cloudflare Workers 靜態資產，2026-11-29 起）
 - GitHub repository 設定與權限
 - CI/CD pipeline（GitHub Actions）
 - 第三方依賴的已知漏洞
@@ -41,7 +41,7 @@
 
 ### 靜態網站架構
 
-Taiwan.md 是純靜態網站（Astro SSG + GitHub Pages），沒有：
+Taiwan.md 是純靜態網站（Astro SSG + Cloudflare Workers 靜態資產），沒有：
 
 - 後端伺服器或資料庫
 - 使用者帳號系統
@@ -63,7 +63,15 @@ Taiwan.md 是純靜態網站（Astro SSG + GitHub Pages），沒有：
 
 `moderate` 以下不擋合併，逐案判斷並記錄：沒有上游修補、或只有 breaking change 修得掉的，帶選項與代價進 [OBSERVER-QUEUE](docs/semiont/OBSERVER-QUEUE.md) 等拍板，不靜默放過也不急著降版。
 
+**目前接受的已知風險（2026-11-17 記錄，待決佇列 #105 選項 C）**：`npm audit --omit=dev` 回報 4 個 moderate，全部在同一條鏈 `gray-matter@4.0.3 → js-yaml@3 → argparse@1 → sprintf-js`（[GHSA-hp3w-g68c-fv3c](https://github.com/advisories/GHSA-hp3w-g68c-fv3c)，格式字串精度造成的阻斷服務）。不處理的理由是三個條件同時成立：嚴重度只到 moderate；`gray-matter` 最新版仍是 4.0.3、上游沒有修法，唯一的「修法」是降到 2.0.1 或強制 js-yaml 4，都是會改變 15 個以上檔案 frontmatter 解析行為的破壞性變更；它只在建置時解析本倉庫自己的 Markdown，不進瀏覽器，也不在任何接收請求的伺服器上執行。三個條件任一改變（gray-matter 進了執行期、嚴重度升到 high、或上游發布修法）就重新決定。由投稿者 tboydar 在 [issue #1832](https://github.com/frank890417/taiwan-md/issues/1832) 複驗時提出。
+
 ### HTTP 回應標頭（有意識的取捨）
+
+**2026-12-02 更新**：2026-11-04 哲宇已經重新決定過一次（待決佇列 #122）：在 Cloudflare 加四個零風險的安全標頭（HSTS、`nosniff`、Referrer-Policy、Permissions-Policy），`X-Frame-Options` 與 CSP 刻意不加。2026-11-29 起正式站從 GitHub Pages 搬到 Cloudflare Workers 靜態資產，12-02 GitHub Pages 冷備份也拿掉了，下面「什麼情況下要重新檢視」的第 4 條（部署層換成可以自訂標頭的平台）也成立了；現在要加標頭只要改 `public/_headers`，要不要補 `X-Frame-Options`／CSP 仍是哲宇的決定。
+
+2026-12-02 實測（唯讀，`curl -I https://taiwan.md/`）：`HTTP/2 200`、`server: cloudflare`，已經有 `strict-transport-security: max-age=31536000`、`x-content-type-options: nosniff`、`referrer-policy: strict-origin-when-cross-origin`、`permissions-policy: camera=(), microphone=(), geolocation=()`；仍然**沒有** `Content-Security-Policy` 與 `X-Frame-Options`；全站帶 `access-control-allow-origin: *`（`public/_headers` 的 `/*` 規則，延續 GitHub Pages 時的行為）。
+
+以下是搬遷前的記錄，保留原文：
 
 Taiwan.md 由 Cloudflare 前置、GitHub Pages 作為 origin 提供靜態檔案。GitHub Pages 不接受自訂回應標頭，所以站上**沒有** `Content-Security-Policy`、`X-Frame-Options`、`X-Content-Type-Options`、HSTS，而 `Access-Control-Allow-Origin` 是 `*`。
 
@@ -89,4 +97,4 @@ Taiwan.md 由 Cloudflare 前置、GitHub Pages 作為 origin 提供靜態檔案�
 
 ---
 
-_最後更新：2026-10-16_
+_最後更新：2026-12-02_

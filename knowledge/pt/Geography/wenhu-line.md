@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-11-28T23:02:34.750624+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A Linha Wenhu de hoje é a conhecida linha marrom dos moradores de Taipé, mas sua antecessora, a Linha Muzha, passou por incêndios, estouros de pneus, fissuras nas vigas de coroamento e uma crise de confiança antes de entrar em operação. Este artigo parte de 1996, ano da primeira linha de metrô, e acompanha como um sistema estrangeiro, após a retirada do fabricante original, foi reaprendido, mantido e acabou se tornando a infraestrutura que transporta pessoas pela cidade todos os dias. O foco não está no rótulo de glória da "primeira linha de metrô", mas em como um sistema público transformou o conhecimento deixado pelas falhas no legado para o próximo trem.

@@ -38,10 +38,10 @@ rationale:
 sporeLinks: []
 curation: 'incubating'
 translatedFrom: 'Technology/台灣科技說故事.md'
-sourceCommitSha: '18585807'
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: '2026-09-14T22:35:21+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T20:48:53.218979+00:00'
 ---
 
 # Taiwán cuenta historias: un chip de 100 puntos, un micrófono de 60
@@ -192,27 +192,27 @@ Al terminar la traducción, te darás cuenta de que la diferencia entre contar h
 
 Esta tabla no es para burlarse de nadie. La modestia es muy útil en ingeniería: permite que la cooperación avance, que el control de calidad no baje la guardia. Pero cuando la modestia cruza la sala de reuniones, se convierte en un cupón de descuento. Lo que Taiwán debe aprender es dejar la modestia en el laboratorio y llevar la confianza al escenario.
 
-## De vuelta al Gimnasio de la NTU
+## De vuelta al pabellón de Taiwán
 
-Cada diapositiva que Huang Ren-xun contó esa noche tenía su lugar físico en las salas blancas de Hsinchu, Taichung y Tainan. Cuando la historia termina, el mundo paga. Las personas de la sala blanca siguen turnándose, las conferencias de resultados siguen siendo conservadoras.
+Cada diapositiva que Jensen Huang presentó esa noche estaba físicamente presente en las salas blancas de Hsinchu, Taichung y Tainan. Una vez terminada la historia, el mundo entero pagó el precio. Mientras tanto, la gente en las salas blancas continúa con sus turnos y las conferencias de resultados siguen siendo conservadoras.
 
-La tecnología de 100 puntos no se convierte automáticamente en una narrativa de 100 puntos. Esos 40 puntos necesitan que alguien suba al escenario, que vista la chaqueta de cuero como una armadura de batalla, que convierta los chips en una era.
+Una tecnología de 100 puntos no se convierte automáticamente en una narrativa de 100 puntos. Esos 40 puntos restantes requieren que alguien suba al escenario, convierta su chaqueta de cuero en una armadura de combate y presente un chip como el motor de una era.
 
-La próxima Montaña Sagrada Protectora de la Nación de Taiwán puede no ser un nuevo chip, sino una nueva historia.
+La próxima «montaña sagrada protectora de la nación» de Taiwán podría no ser un nuevo chip, sino una nueva historia.
 
-> ✦ Qualcomm convirtió un SoC en una marca que recorre la alfombra roja; Huang Ren-xun convirtió los chips fabricados por TSMC en una era; Morris Chang usó cuatro palabras para hacer que todo Taiwán cediera el paso para los semiconductores. Taiwán tiene cosas de 100 puntos, le falta la gente dispuesta a subir al escenario y contarlas como de 100 puntos.
+> ✦ Qualcomm convirtió un SoC en una marca capaz de caminar por la alfombra roja; Jensen Huang presentó los chips fabricados por TSMC como el definidor de una era; y Morris Chang utilizó cuatro palabras para que todo Taiwán cediera el paso a los semiconductores. La tecnología de Taiwán tiene elementos de 100 puntos, lo que le falta son personas dispuestas a subir al escenario para contarlos como tales.
 
 ---
 
-**Lectura adicional**:
+**Lecturas adicionales**:
 
-- [Industria de semiconductores: 50 años de revolución de materiales desde la transferencia de tecnología de RCA hasta el nitruro de galio y el empaquetado cuántico](/es/technology/taiwan-semiconductor-industry) — La narrativa técnica completa de la Montaña Sagrada Protectora de la Nación, y el vínculo de «NVIDIA reserva la capacidad de CoWoS»
-- [Empresa de Taiwán: TSMC](/es/economy/tsmc) — La estructura de gobernanza y financiera de esta empresa que escribió la modestia en su modelo de negocio
-- [Empresa de Taiwán: MediaTek](/es/economy/mediatek) — El mayor fabricante de chips para teléfonos móviles del mundo por volumen de ventas, por qué su narrativa aún va detrás
-- [Empresa de Taiwán: HTC](/es/economy/htc-android-pioneer-vr-transformation) — La historia empresarial completa de la muerte de «Quietly Brilliant»
-- [Huang Ren-xun](/es/people/jensen-huang) — Nacido en Tainan, criado en EE. UU., la persona que mejor cuenta historias de chips en el mundo
-- [NVIDIA en Taiwán](/es/technology/nvidia-in-taiwan) — La relación entre esa chaqueta de cuero y la cadena de suministro de Taiwán
-- [Computex: tres grandes ferias internacionales de computadoras cerraron dos, la que queda crece en Taipéi](/es/technology/computex) — Cada mayo, los gigantes globales de la IA cuentan historias en Taipéi usando el mismo guion
+- [La industria de los semiconductores: una revolución de materiales de 50 años, desde la transferencia tecnológica de RCA hasta el nitruro de galio y el encapsulado cuántico](/es/technology/taiwan-semiconductor-industry) — La narrativa técnica completa de la «montaña sagrada protectora de la nación» y el vínculo con la noticia de que «NVIDIA acapara la capacidad de CoWoS».
+- [Empresas de Taiwán: TSMC](/es/economy/tsmc) — El gobierno y la estructura financiera de esta empresa que ha integrado la discreción en su modelo de negocio.
+- [Empresas de Taiwán: MediaTek](/es/economy/mediatek) — El fabricante de chips para móviles con mayor volumen de envíos a nivel mundial; por qué su narrativa aún está intentando alcanzar a los líderes.
+- [Empresas de Taiwán: HTC](/es/economy/htc-android-pioneer-vr-transformation) — La historia corporativa completa de la muerte de _Quietly Brilliant_.
+- [Jensen Huang](/es/people/jensen-huang) — Nacido en Tainan y criado en Estados Unidos, la persona que mejor sabe contar historias sobre chips en todo el mundo.
+- [NVIDIA en Taiwán](/es/technology/nvidia-in-taiwan) — La relación entre esa chaqueta de cuero y la cadena de suministro de Taiwán.
+- [Computex: de las tres grandes ferias internacionales de informática, dos ya han pasado y la restante crece en Taipéi](/es/technology/computex) — Alrededor de junio cada año, los CEOs tecnológicos del mundo vuelan a Taipéi para reunirse con las fábricas taiwanesas que producen el hardware detrás de cada stand.
 
 ## Fuentes de imágenes
 

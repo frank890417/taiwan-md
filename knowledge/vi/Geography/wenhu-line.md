@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-13T17:51:57+08:00'
+translatedAt: '2026-11-28T23:05:37.703178+00:00'
 ---
 
 > **30 giây tóm tắt:** Hôm nay, dòng màu nâu của Tuyến Wenhú đã quen thuộc với người dân Đài Bắc, nhưng tiền thân là tuyến Mộc Tằng từng trải qua hỏa hoạn, lốp bùng, vết nứt cột giữ và khủng hoảng niềm tin trước khi khánh thành. Bài viết bắt đầu từ năm 1996 với tuyến metro đầu tiên, theo dõi cách một hệ thống nước ngoài đã bị nhà sản xuất rời khỏi nhưng được đội ngũ Đài Loan tái hiểu, sửa chữa và cuối cùng trở thành hạ tầng vận chuyển hàng ngày xuyên qua đô thị. Trọng tâm không phải là danh hiệu "tuyến metro đầu tiên" mà là cách một hệ thống công cộng truyền lại kiến thức từ thất bại cho chuyến xe kế tiếp.

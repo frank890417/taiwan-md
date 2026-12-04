@@ -9,20 +9,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-11T05:08:02+08:00'
+translatedAt: '2026-11-28T21:09:43.977250+00:00'
 ---
 
-> **Resumen en 30 segundos:** En 1888, Liu Ming-chuan estableció la Oficina General de Correos de Taiwán en la ciudad de Taipei. Después de 1895, el correo se integró en la red de transporte y telecomunicaciones del dominio colonial japonés. Chunghwa Post, en la actualidad, no solo entrega cartas, sino que también gestiona ahorros, vende seguros y realiza logística, reinventándose a sí misma a través de los buzones i de 24 horas y las oficinas de correos móviles. Este artículo sostiene que la función más importante del correo nunca ha sido solo entregar la carta, sino permitir que una persona lejana, un pequeño depósito o un servicio público tengan la oportunidad de llegar a la persona concreta en la dirección indicada.
+> **Resumen en 30 segundos:** En 1888, Liu Ming-chuan estableció la Dirección General de Correos de Taiwán en la ciudad prefectural de Taipéi. Tras 1895, el servicio postal se integró en la red de transportes y telecomunicaciones del dominio colonial japonés. Hoy, Chunghwa Post entrega correspondencia, gestiona ahorros, vende seguros, opera logística y se reinventa en los buzones inteligentes 24 horas (i郵箱) y en las oficinas móviles. Lo que este artículo quiere decir es: la función más importante de la oficina de correos nunca ha sido solo entregar cartas, sino dar la oportunidad a una persona lejana, a un pequeño depósito o a un servicio público de llegar a esa persona concreta que figura en la dirección.
 
-![Exterior de la Oficina de Correos de Taipei, 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
+![Fachada de la oficina de correos de Taipéi, 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_Imagen: Solomon203／[Página de archivo de Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
+_Imagen: Solomon203／[página del archivo de Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 
 ## Una carta sin número de puerta
 

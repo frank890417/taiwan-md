@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-05T14:20:14.952398+00:00'
+translatedAt: '2026-11-28T22:15:35.375647+00:00'
 ---
 
-**Visão geral em 30 segundos:** Na tarde de 23 de agosto de 1958, centenas de peças de artilharia abriram fogo simultaneamente contra Kinmen; só na primeira onda, de 85 minutos, caíram mais de trinta mil projéteis. Após quarenta e quatro dias de combate de artilharia de alta intensidade, Kinmen não voltou à rotina de paz, mas entrou num regime de bombardeio intermitente de «um dia sim, outro não», que só cessou em 1979. Compreender o 23 de Agosto não se resume a ver qual lado segurou a ilha; é preciso ver como uma ilha de menos de 150 km² fez convergir no mesmo espaço vital a estratégia militar, o deslocamento de moradores e, depois, a preservação da memória de guerra.
+> **Resumo de 30 segundos:** Na tarde de 23 de agosto de 1958, centenas de canhões dispararam simultaneamente contra Kinmen; apenas a primeira onda, de 85 minutos, lançou mais de 30.000 projéteis. Após 44 dias de combate de alta intensidade, Kinmen não retornou à rotina de paz, mas entrou em um período de bombardeios intermitentes sob a tática de "atirar em um, mas não nos outros dois", que só cessou em 1979. Para compreender o conflito de 823, não basta observar qual lado defendeu a ilha; é preciso entender como uma ilha com menos de 150 km² fez com que estratégia militar, migração de residentes e a posterior preservação de campos de batalha coexistissem no mesmo espaço vital.
 
-Às 17h30 de 23 de agosto de 1958, as ilhas de Kinmen Maior, Kinmen Menor, Tateng e Erteng foram atingidas simultaneamente por intenso bombardeio. A primeira onda durou 85 minutos, com mais de trinta mil projéteis. O vice-comandante da Área de Defesa de Kinmen, tenente-general Chi Hsing-wen, entre outros, tombou naquele dia. Não foi uma «crise» que só existia no mapa, mas uma tarde em que postos de comando, vilarejos, hospitais e portos foram interrompidos ao mesmo tempo.[^1]
+Às 17h30 de 23 de agosto de 1958, Kinmen, as ilhas menores de Kinmen e ilhas como Da-dan e Er-dan sofreram bombardeios intensos simultâneos. A primeira onda durou 85 minutos, com mais de 30.000 projéteis disparados. Entre os mortos no dia estavam o vicecomandante do Comando de Defesa de Kinmen, o Tenente-General Ji Xing-wen, e outros oficiais. Não foi apenas uma "crise" que ocorreu em um mapa, mas uma tarde em que centros de comando, aldeias, hospitais e portos foram simultaneamente interrompidos. [^1]
 
-![Museu da Guerra de 23 de Agosto, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
+![Museu da História da Batalha de 823, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Imagem: Seasurfer, CC BY-SA 3.0. Imagem da [página do arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Foto: Seasurfer, CC BY-SA 3.0. Imagem proveniente da [página de arquivo do Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-Este conflito ficou conhecido como «Batalha de Artilharia de 23 de Agosto»; na literatura americana e internacional também é frequente a designação «Segunda Crise do Estreito de Taiwan». A diferença de nomes lembra-nos que o mesmo bombardeio foi, ao mesmo tempo, uma catástrofe local em Kinmen e um nó da ordem da Guerra Fria capaz de arrastar os Estados Unidos, a China e os aliados americanos para o mesmo redemoinho.[^2]
+Este conflito foi posteriormente chamado de "Batalha de Artilharia de 823" e, em estudos internacionais e nos Estados Unidos, é frequentemente referido como a "Segunda Crise do Estreito de Taiwan". A diferença de nomenclatura serve como um lembrete: o mesmo bombardeio foi tanto um desastre local para Kinmen quanto um ponto de inflexão na ordem da Guerra Fria que poderia arrastar os Estados Unidos, a China e seus aliados para o conflito. [^2]
 
 ## Não foi um dia de batalha
 

@@ -254,7 +254,7 @@ const searchPlaceholder =
       >
         <p
           slot="meta"
-          class="[&>a:hover]:underline [&>a]:text-[#3b82f6] [&>a]:no-underline"
+          class="[&>a:hover]:underline [&>a]:text-[var(--color-accent)] [&>a]:no-underline"
         >
           {lang === 'zh-TW' ? '共 ' : ''}{commits.length}{' '}
           {t('changelog.header.meta.updates')} · {sourceLabel} ·
@@ -279,7 +279,7 @@ const searchPlaceholder =
           type="text"
           id="changelog-search"
           placeholder={searchPlaceholder}
-          class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#1f2937] outline-none transition-colors placeholder:text-[#9ca3af] focus:border-[#3b82f6] focus:ring-2 focus:ring-[#3b82f6]/20"
+          class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#1f2937] outline-none transition-colors placeholder:text-[#9ca3af] focus:border-[var(--color-accent)] focus:ring-2 focus:ring-[var(--color-accent)]/20"
         />
       </div>
       <div
@@ -298,7 +298,7 @@ const searchPlaceholder =
                 class:list={[
                   'filter-pill whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-semibold transition-all',
                   f.key === 'articles'
-                    ? 'border-[#3b82f6] bg-[#3b82f6] text-white'
+                    ? 'border-[var(--color-accent)] bg-[var(--color-accent)] text-[var(--id-on-brand)]'
                     : 'border-[#e2e8f0] bg-white text-[#64748b] hover:border-[#94a3b8] hover:bg-[#f8fafc]',
                 ]}
                 data-type={f.key}
@@ -459,9 +459,9 @@ const searchPlaceholder =
 
       pills.forEach((p) => {
         const isActive = p.getAttribute('data-type') === type;
-        p.classList.toggle('border-[#3b82f6]', isActive);
-        p.classList.toggle('bg-[#3b82f6]', isActive);
-        p.classList.toggle('text-white', isActive);
+        p.classList.toggle('border-[var(--color-accent)]', isActive);
+        p.classList.toggle('bg-[var(--color-accent)]', isActive);
+        p.classList.toggle('text-[var(--id-on-brand)]', isActive);
         p.classList.toggle('border-[#e2e8f0]', !isActive);
         p.classList.toggle('bg-white', !isActive);
         p.classList.toggle('text-[#64748b]', !isActive);
@@ -488,8 +488,8 @@ const searchPlaceholder =
             const day = entry.target.id.replace('day-', '');
             dateNavLinks.forEach((link) => {
               const isActive = link.getAttribute('data-day') === day;
-              link.classList.toggle('bg-[#eff6ff]', isActive);
-              link.classList.toggle('text-[#1e40af]', isActive);
+              link.classList.toggle('bg-[var(--id-brand-soft)]', isActive);
+              link.classList.toggle('text-[var(--id-brand-strong)]', isActive);
               link.classList.toggle('font-bold', isActive);
             });
             break;

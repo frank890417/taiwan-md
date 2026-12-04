@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
-sourceContentHash: 'sha256:0810c10b58402414'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T01:40:19.833555+00:00'
+translatedAt: '2026-11-28T21:42:46.254469+00:00'
 ---
 
 **Tóm tắt 30 giây:** Nhà cổ Lâm An Thái ban đầu nằm ở đường Tứ Vĩ, quận Đại An, do công trình mở rộng đường Đôn Hoá Nam bị tháo dỡ năm 1977, sau khi trải qua các vị trí trung chuyển tại kho đường An Hòa và dưới cầu cao tốc đường Hòa Bình Tây, cuối cùng được lắp ráp lại tại công viên Tân Giang. Nó giữ lại một phần bằng chứng vật chất của nhà trọ người di dân An Khê thời Thanh và hợp viện Mân Nam, đồng thời để lại vấn đề: việc bảo tồn di dời không thể mang trọn vẹn bối cảnh địa lý và cuộc sống tại nguyên址.

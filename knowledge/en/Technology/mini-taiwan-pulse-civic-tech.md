@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-06-25'
     url: 'https://x.com/taiwandotmd/status/2070173370118000879'
 translatedFrom: 'Technology/mini-taiwan-pulse.md'
-sourceCommitSha: 'f4ae4fb8f'
-sourceContentHash: 'sha256:0128d89b548611d1'
-sourceBodyHash: 'sha256:ce5c6e11aac7eea6'
-translatedAt: '2026-10-21T00:58:41.106460+00:00'
+sourceCommitSha: '21cf7bc167'
+sourceContentHash: 'sha256:f93c520009732448'
+sourceBodyHash: 'sha256:0f39c814d64280da'
+translatedAt: '2026-12-02T10:57:52.246120+00:00'
 ---
 
 # Mini Taiwan Pulse: Drawing Taiwan as a Breathing Map Through a Curator's Eye
@@ -92,31 +92,38 @@ The second inaccuracy lies hidden within the phrase "one person," which we will 
 Source: Migu's GitHub project records (project timeline and stars) and sciwork 2026 talk content[^2][^3]
 ```
 
-## The Same Method, from Metro Lines to the Solar System
+## The Same Approach, From MRT to the Solar System
 
-The flagship itself has also been growing. The earliest mini-taiwan-pulse had three layers: sky, sea, and land. By the version shown in his talk, it had become "five pulses moving together": aircraft in the sky, ships at sea, trains on land, buses on streets, and garbage trucks for waste collection, five kinds of real-time data at different frequencies layered onto the same breathing map. In his slides, he said this was the project's first evolution "from static JSON into a spatiotemporal database"[^3]. The street layer alone, he said, connected to more than 5,700 buses on TDX, updating positions every 30 seconds.
+The flagship itself has also been growing. The earliest version of _mini-taiwan-pulse_ consisted of three layers: sky, ocean, and land. By the time of his presentation, it had evolved into "Five Pulses in Motion": planes in the sky, ships on the ocean, trains on the land, buses on the streets, and garbage trucks performing sanitation—five different frequencies of real-time data layered onto a single breathing map. In his presentation, he noted that this was the first time the project had "evolved from static JSON into a spatio-temporal database" [^3]. For the street layer alone, he said he connected over 5,700 buses via TDX, with locations updating every 30 seconds.
 
-![DAY 0 first map: converting a CSV into GeoJSON and dragging it into Kepler.gl, producing the first Taiwan map without writing code](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
+![DAY 0 First Map: Converting a CSV to GeoJSON and dragging it into Kepler.gl produces the first map of Taiwan without writing any code](/article-images/technology/mini-taiwan-kepler-day0-2026.webp)
 
-_His "DAY 0" in the talk: converting a CSV into GeoJSON and dragging it into Kepler.gl, producing the first Taiwan map with zero lines of code, the starting point of the entire galaxy. Image: Migu / sciwork 2026 (fair use editorial commentary)._
+_His "DAY 0" in the presentation: converting a CSV to GeoJSON and dragging it into Kepler.gl produced the first map of Taiwan with zero lines of code; it was the starting point for the entire galaxy. Image: Migu / sciwork 2026 (fair use for editorial commentary)._
 
-The earliest spark in this galaxy was a Taipei rail visualization he called "Mini Taipei." He layered the Taipei Metro, Taiwan Railways, and high-speed rail systems into one moving map, with trains running along the lines according to the timetable. He said it was at that moment that he first "experienced the charm of motion"; more than 300 trains were moving on screen at the same time[^3]. A static timetable thus became the breathing of a city.
+The earliest spark of this galaxy was his Taipei transit visualization called "Mini Taipei." He layered three rail systems—the MRT, TRA, and THSR—into a single moving map where vehicles ran along their schedules. He said that in that moment, he truly "experienced the charm of dynamics," with over 300 trains moving on the screen simultaneously [^3]. A static timetable had thus been transformed into the breathing rhythm of a city.
 
-![Mini Taipei layers Taipei Metro, Taiwan Railways, and high-speed rail into one moving map, with more than 300 trains running along the lines according to the timetable](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
+![Mini Taipei layers MRT, TRA, and THSR rail systems into a single moving map, with over 300 trains running online according to their schedules](/article-images/technology/mini-taiwan-taipei-rail-2026.webp)
 
-_Mini Taipei: Taipei Metro, Taiwan Railways, and high-speed rail in one frame, with more than 300 trains running along the lines according to the timetable. He said this was the first time he "experienced the charm of motion." Image: Migu / sciwork 2026 (fair use editorial commentary)._
+_Mini Taipei: MRT, TRA, and THSR rail systems in one frame, with over 300 trains running online according to their schedules. He said this was the first time he "experienced the charm of dynamics." Image: Migu / sciwork 2026 (fair use for editorial commentary)._
 
-After that, almost as if addicted, he applied the same "turning data into motion" method at increasingly large scales. At sea, he connected to real-time AIS positions from the Maritime and Port Bureau, using cyan-blue light spheres and 30-minute gradient trails to draw the direction of ships around Taiwan's surrounding waters.
+```tw-map
+Replaying an entire day on a single map: flights and ships follow real tracks, trains follow schedules
+Taiwan in a Day: Flights, Ships, Trains | flights,ships,rail | 120.9,23.7,6.6 | 2026-08-06 8
+Taipei Rail: MRT, TRA, and THSR in one frame | rail | 121.52,25.05,11,45 | 2026-08-06 8 | rsys=trtc,tymc,ntm,tra,thsr
+Source: Mini Taiwan Pulse (Migu, MIT License); MOTC TDX schedules, AIS ship signals, FlightRadar24 tracks
+```
 
-![Ships in waters around Taiwan drawn from Maritime and Port Bureau AIS real-time positions, with cyan-blue light spheres and 30-minute gradient trails](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
+After that, as if possessed, he applied the same "making data dynamic" approach to increasingly larger scales. On the ocean, he connected to real-time AIS points from the Maritime and Port Bureau, using cyan light spheres with thirty-minute gradient trails to trace the movements of ships in the waters surrounding Taiwan.
 
-_The ocean pulse: AIS real-time positions from the Maritime and Port Bureau, with cyan-blue light spheres and 30-minute gradient trails, drawing the ships in waters around Taiwan. Image: Migu / sciwork 2026 (fair use editorial commentary)._
+![Vessels in the waters around Taiwan drawn using real-time AIS points from the Maritime and Port Bureau, featuring cyan light spheres and thirty-minute gradient trails](/article-images/technology/mini-taiwan-ships-ais-2026.webp)
 
-Then he pushed the same method beyond Earth. Using public TLE orbital parameters to calculate satellite positions, he drew satellite passes over Taiwan, then extended the work to the entire solar system. He said it plainly in his slides: "The same method can extend infinitely, as long as there is data."[^3] At that moment, you realize that what fascinates him is really "making data visible" itself; maps were only its earliest form.
+_The ocean pulse: real-time AIS points from the Maritime and Port Bureau, with cyan light spheres and thirty-minute gradient trails tracing ships in the waters around Taiwan. Image: Migu / sciwork 2026 (fair use for editorial commentary)._
 
-![Satellite orbit visualization calculated from public TLE data, extending the same method from Taiwan's surface all the way into space](/article-images/technology/mini-taiwan-satellite-2026.webp)
+Then, he pushed this same approach beyond Earth. Using public TLE orbital parameters to calculate satellite positions, he mapped the trajectories of satellites passing over Taiwan, and then naturally extended it to the entire solar system. He put it very simply in his presentation: "The same approach can be extended infinitely, as long as there is data." [^3] In that moment, you realize that what he is actually obsessed with is the act of "turning data into something visible"—the map was just its earliest form.
 
-_The same method pushed beyond Earth: using public TLE data to calculate satellite orbits, then extending it to the whole solar system. Image: Migu / sciwork 2026 (fair use editorial commentary)._
+![Visualization of satellite orbits calculated using public TLE, extending the same method from Taiwan's surface all the way into space](/article-images/technology/mini-taiwan-satellite-2026.webp)
+
+_Pushing the same approach beyond Earth: using public TLE to calculate satellite orbits and extending it to the entire solar system. Image: Migu / sciwork 2026 (fair use for editorial commentary)._
 
 ## Stacking Islands Until the Gaps Surface
 

@@ -1,14 +1,14 @@
 ---
-title: 'Chang Ming-cheng: Vom Mathematikstudium der Fu Jen Catholic University zur weltweiten Veräußerung von Antivirensoftware'
-description: 'Geboren 1954, absolvierte Chang Ming-cheng das Mathematikstudium an der Fu Jen Catholic University und erwarb einen Master in Informatik an der Lehigh University in den USA. Er gründete im Jahr 1988 mit Chen Yi-hua in Los Angeles die Trend Micro und führte 1998 ein Börsengang in Tokio (4704) und gleichzeitig am Nasdaq durch, wodurch sie zum ersten taiwanesischen Softwareunternehmen wurde, das in Japan gelistet war. Im Jahr 2007 gründete er Ruoshui International und im Jahr 2019 die Mingyi Foundation und wechselte von der Cybersicherheit zu einem sozialen Unternehmen.'
+title: 'Chang Ming-cheng: Absolvent des Mathematikstudiums der Fu Jen Catholic University, der Antivirensoftware in die ganze Welt verkaufte'
+description: 'Ein taiwanischer Unternehmer, der das Mathematikstudium an der Fu Jen Catholic University abschloss und einen Master in Informatik an der Lehigh University in den USA erwarb. Im Jahr 1988 gründete er im Alter von 34 Jahren gemeinsam mit Chen Yi-hua Trend Micro in Los Angeles. Mit der Einführung der Antivirensoftware PC-cillin im Jahr 1991 erschloss er den Massenmarkt. Am 18. August 1998 ging das Unternehmen an der Tokioter Börse und noch im selben Jahr an der Nasdaq, womit es das erste taiwanische Softwareunternehmen wurde, das in Japan notiert war. Im Jahr 2008 vollzog das Unternehmen mit der Einführung des Smart Protection Network den Wandel von lokaler Virensuche hin zum Cloud-basierten Schutz. Nach der Gründung von Ruoshui International im Jahr 2007 und der Stiftung der Ming-Yi Foundation im Jahr 2019 widmete er sich nach dem weltweiten Erfolg seiner Antivirensoftware der Lösung gesellschaftlicher Probleme durch unternehmerische Ansätze.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Technologie und Wirtschaft',
+    'Technologie und Unternehmen',
     'Trend Micro',
-    'Cybersicherheitsindustrie',
-    'Softwarebranche',
+    'Cybersicherheitsbranche',
+    'Softwareindustrie',
     'Internationalisierung',
     'Sozialunternehmen',
   ]
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-12-02T13:06:48.947558+00:00'
 ---
 
 # Chang Ming-cheng: Vom Mathematikstudium der Fu Jen Catholic University zur weltweiten Veräußerung von Antivirensoftware

@@ -38,10 +38,10 @@ rationale:
 sporeLinks: []
 curation: 'incubating'
 translatedFrom: 'Technology/台灣科技說故事.md'
-sourceCommitSha: '18585807b'
-sourceContentHash: 'sha256:056a94a81916a22b'
-sourceBodyHash: 'sha256:805b10284be61867'
-translatedAt: '2026-10-03T01:02:12+08:00'
+sourceCommitSha: '8b1c9d0b01'
+sourceContentHash: 'sha256:e9392e4cc5595fb2'
+sourceBodyHash: 'sha256:a1b5cb8f0824e11b'
+translatedAt: '2026-12-02T16:35:26.929936+00:00'
 ---
 
 # Taiwan's Tech Storytelling: 100-Point Chips, 60-Point Microphones
@@ -194,25 +194,25 @@ This table is not meant to mock anyone. Modesty is very useful in engineering: i
 
 ## Back to the NTU Sports Center
 
-Every slide Jensen Huang presented that night had its physical site in the cleanrooms of Hsinchu, Taichung and Tainan. After the story was told, the whole world paid the bill. The people in the cleanrooms kept working their shifts, and the investor conferences stayed cautious.
+Every slide Jensen Huang showed that night — the physical reality behind them was in the cleanrooms of Hsinchu, Taichung, and Tainan. The story told, the world bought in. The cleanroom workers kept rotating shifts; the earnings calls stayed conservative.
 
-100-point technology does not automatically become a 100-point narrative. Those 40 points need someone to step onto the stage, wear the leather jacket as battle armor, and tell the chip as an era.
+100-point technology doesn't automatically become a 100-point narrative. Those missing 40 points need someone to take the stage, wear the leather jacket like a battle robe, and narrate the chip into an era.
 
-Taiwan's next sacred mountain may not be some new chip but some new story.
+Taiwan's next sacred mountain protecting the nation may not be a new chip — it may be a new story.
 
-> ✦ Qualcomm cultivated a single SoC into a brand that walks red carpets, Jensen Huang told the chips TSMC makes as an era, and Morris Chang used four characters to make all of Taiwan give way for semiconductors. Taiwan's technology has 100-point things; what it lacks are people willing to step onto the stage and tell it as a 100-point story.
+> ✦ Qualcomm raised a SoC into a brand that walks red carpets; Jensen Huang narrated TSMC's chips into an era; Morris Chang used four characters to make all of Taiwan yield the way for semiconductors. Taiwan tech has 100-point substance — what it lacks are people willing to take the stage and tell it as 100 points.
 
 ---
 
-**Further reading**:
+**Further Reading**:
 
-- [半導體產業：從 RCA 技轉到氮化鎵與量子封裝的 50 年材料革命](/en/technology/taiwan-semiconductor-industry) — The full technology narrative of the sacred mountain, and the tie of "NVIDIA booking CoWoS capacity"
-- [台灣企業：台積電](/en/economy/tsmc) — The governance and financial structure of the company that wrote a low profile into its business model
-- [台灣企業：聯發科技](/en/economy/mediatek) — The world's largest mobile chipmaker by shipments, and why its narrative is still catching up
-- [台灣企業：宏達電](/en/economy/htc-android-pioneer-vr-transformation) — The full corporate history behind the death of Quietly Brilliant
-- [黃仁勳](/en/people/jensen-huang) — Born in Tainan, raised in the United States, the world's best teller of chip stories
-- [NVIDIA在台灣](/en/technology/nvidia-in-taiwan) — How that leather jacket relates to Taiwan's supply chain
-- [Computex：三大國際電腦展收了兩個，剩下的那個長在台北](/en/technology/computex) — Every May, the world's AI giants take turns telling stories in Taipei with the same script
+- [Semiconductor Industry: 50 Years of Materials Revolution from RCA Technology Transfer to GaN and Quantum Packaging](/en/technology/taiwan-semiconductor-industry) — The complete technical narrative of the sacred mountain protecting the nation, and the binding of "NVIDIA booking all CoWoS capacity"
+- [Taiwan Enterprises: TSMC](/en/economy/tsmc) — The governance and financial structure of the company that wrote modesty into its business model
+- [Taiwan Enterprises: MediaTek](/en/economy/mediatek) — The world's largest smartphone chip vendor by shipment volume, why its narrative is still playing catch-up
+- [Taiwan Enterprises: HTC](/en/economy/htc-android-pioneer-vr-transformation) — The complete corporate history of the death of Quietly Brilliant
+- [Jensen Huang](/en/people/jensen-huang) — Born in Tainan, raised in the US, the world's best chip storyteller
+- [NVIDIA in Taiwan](/en/technology/nvidia-in-taiwan) — That leather jacket and its relationship with Taiwan's supply chain
+- [COMPUTEX: Three Major International Computer Shows, Two Folded, The Remaining One Grew in Taipei](/en/technology/computex) — Every May-June, global tech CEOs fly to Taipei to see not the booths but the Taiwan makers behind them who actually build the product
 
 ## Image Sources
 
@@ -248,7 +248,7 @@ This article uses 5 CC-licensed images, cached in `public/article-images/technol
 
 [^10]: [維基百科 — Qualcomm Snapdragon](https://en.wikipedia.org/wiki/Qualcomm_Snapdragon) — Snapdragon Summit 2024 was held in Maui, Hawaii, announcing the Snapdragon 8 Elite (the official press-release URL is dead; the secondhand Wikipedia entry is used instead)
 
-[^11]: [維基百科 — Foxconn](https://en.wikipedia.org/wiki/Foxconn) ／ [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Foxconn fiscal 2025 revenue NT$8.103 trillion, net income NT$189.35 billion (net margin about 2.3%); Apple FY2025 revenue US$416.2 billion, net income US$112.0 billion (net margin about 26.9%). Apple phones' share of industry profit exceeded eighty percent at its peak: Counterpoint's estimates over the years (source link to be added)
+[^11]: [維基百科 — Foxconn](https://en.wikipedia.org/wiki/Foxconn) — ／ [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) — Foxconn fiscal 2025 revenue NT$8.103 trillion, net income NT$189.35 billion (net margin about 2.3%); Apple FY2025 revenue US$416.2 billion, net income US$112.0 billion (net margin about 26.9%). Apple phones' share of industry profit exceeded eighty percent at its peak: Counterpoint's estimates over the years (source link to be added)
 
 [^12]: [維基百科 — 護國神山](https://zh.wikipedia.org/wiki/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1) — Another name for TSMC (the "silicon shield"); "Semiconductors are Taiwan's sacred mountain protecting the nation" is a public statement by Morris Chang in 2021 (news source link to be added)
 

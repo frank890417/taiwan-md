@@ -14,13 +14,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/lifestyle/leofoo-village-little-rattler.webp'
+imageCredit: 'Roller Coaster Philosophy / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Little_Rattler_Leofoo_Village_Theme_Park.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/六福村.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:e4d0887ad2be656b'
 sourceBodyHash: 'sha256:185b659b9a1b47ea'
-translatedAt: '2026-09-10T20:25:00+08:00'
+translatedAt: '2026-11-28T23:02:38.520362+00:00'
 ---
 
 > **30 सेकंड अवलोकन:** 1979 में, छह फू गांव ने शिंचू गुआनशी में 73 हेक्टेयर खुले प्रकार के वन्यजीव पार्क के साथ शुरुआत की। 1990 के दशक में, चार विदेशी थीम गांव, रोलर कोस्टर और वाटर पार्क क्रमिक रूप से जुड़े, जिससे जानवरों को देखना, भारहीनता की तलाश और पारिवारिक अवकाश एक ही यात्रा कार्यक्रम साझा करने लगे। इसका सबसे प्रति-सहज स्थान है: एक पार्क जो जीवन को यात्रा बनाने में जितना अधिक सफल होता है, उतना ही वह केवल मनोरंजन सुविधाओं के मानकों से खुद को प्रबंधित नहीं कर सकता।

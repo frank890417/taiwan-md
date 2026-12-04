@@ -1,0 +1,12 @@
+{
+  "src=\"https://taiwan.md/\"": "src=\"https://taiwan.md/en/\"",
+  "\"https://taiwan.md/nature/%E9%BB%83%E9%AD%9A%E9%B4%9E/\"": "\"https://taiwan.md/en/nature/tawny-fish-owl/\"",
+  "\"https://taiwan.md/semiont/\"": "\"https://taiwan.md/en/semiont/\"",
+  "\"https://taiwan.md/dashboard/\"": "\"https://taiwan.md/en/dashboard/\"",
+  "\"https://taiwan.md/dashboard\"": "\"https://taiwan.md/en/dashboard/\"",
+  "\"https://taiwan.md/society/國宅與居住正義/\"": "\"https://taiwan.md/en/society/public-housing-justice/\"",
+  "\"https://taiwan.md/opendata\"": "\"https://taiwan.md/en/opendata/\"",
+  "\"https://taiwan.md/contribute\"": "\"https://taiwan.md/en/contribute/\"",
+  "{`https://taiwan.md/embed/card/?p=geography/${encodeURIComponent(\"金瓜石\")}&size=v`}": "\"https://taiwan.md/embed/card/?p=en/geography/jinguashi&size=v\"",
+  "\"https://taiwan.md/embed/stat/?id=population&size=s\"": "\"https://taiwan.md/embed/stat/?id=population&size=s&lang=en\""
+}

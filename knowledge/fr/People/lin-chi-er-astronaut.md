@@ -1,25 +1,27 @@
 ---
-title: "Kjell Lindgren : de la naissance à Taipei à l'orbite basse, le médecin taïwanais d'origine qui jouait de la cornemuse dans l'espace"
-description: "Né à Taipei en 1973, Kjell N. Lindgren est le premier astronaute de la NASA né à Taïwan. Après son diplôme de l'Académie de l'US Air Force, un diagnostic erroné d'asthme lors de l'entraînement en vol mit fin à sa carrière de pilote. Onze ans plus tard, un nouveau test invalida ce diagnostic. Sélectionné parmi 3 565 candidats comme l'un des neuf membres de la 20e promotion d'astronautes de la NASA, il a cumulé 312 jours en orbite. En avril 2026, il est revenu à Taïwan dans le cadre de « Freedom 250 » et a déclaré au Bureau présidentiel : « Ma carrière d'astronaute à la NASA a commencé à Taïwan. »"
+title: "Chihaya Lim : de sa naissance à Taipei à l'orbite terrestre basse, la médecin d'origine taïwanaise qui joue de la flûte dans l'espace"
+description: "Première astronaute de la NASA née à Taïwan, Chihaya Lim est née à Taipei en 1973 ; son père était un officier de l'US Air Force stationné à la base de Qingquan à Taichung. Après avoir intégré l'académie de l'armée de l'air et entamé une formation de pilote, un diagnostic erroné d'asthme l'a contrainte à abandonner sa carrière de pilote. Onze ans plus tard, un nouveau test a infirmé ce diagnostic. En 2009, elle fut sélectionnée parmi 3 565 candidats pour faire partie des 9 astronautes de la 20e promotion. Elle a cumulé 312 jours en orbite et a même joué de la flûte dans la cabine en hommage à son instructeur. De retour à Taïwan en avril 2026, elle a déclaré au Palais présidentiel : « Ma carrière d'astronaute à la NASA a commencé à Taïwan. »"
 date: 2026-04-24
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '科學與學術'
 tags:
   [
-    'Exploration spatiale',
+    'exploration spatiale',
     'NASA',
-    "Personnalités taïwanaises d'origine",
-    'Médecine',
-    'Histoire migratoire',
+    "personnalités d'origine taïwanaise",
+    'médecine',
+    "histoire de l'immigration",
   ]
-readingTime: 14
+subcategory: '科學與學術'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
+researchReport: 'reports/research/2026-04/lin-qi-er.md'
 image: '/article-images/people/lindgren-emu-2014.webp'
 imageCredit: 'NASA/Bill Stafford'
 imageLicense: 'Public domain (NASA)'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Kjell_Lindgren_in_EMU_(cropped).jpg'
+readingTime: 14
 sporeLinks:
   - id: 49
     platform: 'threads'
@@ -29,12 +31,13 @@ sporeLinks:
     platform: 'x'
     date: '2026-04-28'
     url: 'https://x.com/taiwandotmd/status/2049079839244828881'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林琪兒.md'
-sourceCommitSha: '21298a7a'
+sourceCommitSha: '19ed30a279'
 sourceContentHash: 'sha256:01f29f97ef180820'
 sourceBodyHash: 'sha256:85e505009fb05c24'
-translatedAt: '2026-06-16T17:13:36Z'
-featured: false
+translatedAt: '2026-12-02T13:25:20.887083+00:00'
 ---
 
 > **En 30 secondes :** Kjell N. Lindgren est né à Taipei en 1973. Son père était un officier de l'US Air Force stationné à Ching Chuan Kang (Taichung), et sa mère, Zhang Chuyun, d'origine Wuhan, avait déménagé à Taïwan avec le gouvernement dans son enfance. Il a quitté Taïwan à deux ans et demi, passant son enfance en Angleterre et en Virginie. Après son diplôme de l'Air Force Academy, un diagnostic erroné d'asthme lors de l'entraînement en vol a brisé son rêve de pilote. Il s'est alors tourné vers la médecine. Onze ans plus tard, un examen médical à la NASA a invalidé le diagnostic, et en 2009, il a été sélectionné parmi 3 565 candidats pour la 20e promotion d'astronautes. Il a fait pousser de la laitue romaine rouge dans la Station spatiale internationale (ISS), joué de la cornemuse en plastique en hommage à un ami, et commandé la mission SpaceX Crew-4 « Freedom », cumulant 312 jours 5 heures et 11 minutes en orbite. En avril 2026, il est revenu à Taïwan dans le cadre de « Freedom 250 » et a déclaré au Bureau présidentiel : « Ma carrière d'astronaute à la NASA a commencé à Taïwan. »

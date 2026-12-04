@@ -41,6 +41,14 @@ interface VizStrings {
   fnBackAria: string; // 腳註返回連結 aria-label 字首（後接編號）
   fnSection: string; // 腳註區塊 <section> aria-label
   majority: string; // tw-arc 過半線標籤字首（後接席次數）
+  // tw-map（2026-12-02）：外部互動地圖的 UI 字串
+  mapKicker: string; // 地圖區上方小標
+  mapLoad: string; // 載入按鈕
+  mapNote: string; // 載入前的外部網站提醒
+  mapOpen: string; // 在 Pulse 開啟連結
+  mapCam: string; // 相機回報字首
+  mapViews: string; // 視角清單 aria-label
+  mapLayers: string; // 「N 個圖層」的單位
 }
 // 2026-07-26: 原本型別寫死 `'zh-TW' | 'en' | 'ja' | 'ko' | 'es' | 'fr'`，而查找是
 // `VIZ_STRINGS[lang] ?? VIZ_STRINGS['zh-TW']`，於是 2026-07 出生的 vi / id / pt /
@@ -67,6 +75,13 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: '返回引用',
     fnSection: '腳註',
     majority: '過半',
+    mapKicker: '互動地圖',
+    mapLoad: '載入互動地圖',
+    mapNote: '載入後會從外部網站 mini-taiwan-pulse.itsmigu.com 讀取地圖',
+    mapOpen: '在 Mini Taiwan Pulse 開啟',
+    mapCam: '目前視角',
+    mapViews: '地圖視角',
+    mapLayers: '個圖層',
   },
   en: {
     srcPrefix: 'Source: ',
@@ -80,6 +95,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Back to reference',
     fnSection: 'Footnotes',
     majority: 'Majority',
+    mapKicker: 'Interactive map',
+    mapLoad: 'Load interactive map',
+    mapNote:
+      'Loading fetches the map from an external site, mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Open in Mini Taiwan Pulse',
+    mapCam: 'Current view',
+    mapViews: 'Map views',
+    mapLayers: 'layers',
   },
   ja: {
     srcPrefix: '出典：',
@@ -93,6 +116,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: '本文に戻る',
     fnSection: '脚注',
     majority: '過半数',
+    mapKicker: 'インタラクティブ地図',
+    mapLoad: 'インタラクティブ地図を読み込む',
+    mapNote:
+      '読み込むと外部サイト mini-taiwan-pulse.itsmigu.com から地図を取得します',
+    mapOpen: 'Mini Taiwan Pulse で開く',
+    mapCam: '現在の表示',
+    mapViews: '地図の視点',
+    mapLayers: 'レイヤー',
   },
   ko: {
     srcPrefix: '출처: ',
@@ -106,6 +137,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: '본문으로 돌아가기',
     fnSection: '각주',
     majority: '과반',
+    mapKicker: '인터랙티브 지도',
+    mapLoad: '인터랙티브 지도 불러오기',
+    mapNote:
+      '불러오면 외부 사이트 mini-taiwan-pulse.itsmigu.com에서 지도를 가져옵니다',
+    mapOpen: 'Mini Taiwan Pulse에서 열기',
+    mapCam: '현재 시점',
+    mapViews: '지도 시점',
+    mapLayers: '개 레이어',
   },
   es: {
     srcPrefix: 'Fuente: ',
@@ -119,6 +158,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Volver a la referencia',
     fnSection: 'Notas',
     majority: 'Mayoría',
+    mapKicker: 'Mapa interactivo',
+    mapLoad: 'Cargar mapa interactivo',
+    mapNote:
+      'Al cargarlo, el mapa se obtiene del sitio externo mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Abrir en Mini Taiwan Pulse',
+    mapCam: 'Vista actual',
+    mapViews: 'Vistas del mapa',
+    mapLayers: 'capas',
   },
   fr: {
     // 法文標點慣例：冒號前有空格（« Source : »）
@@ -133,6 +180,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Retour à la référence',
     fnSection: 'Notes',
     majority: 'Majorité',
+    mapKicker: 'Carte interactive',
+    mapLoad: 'Charger la carte interactive',
+    mapNote:
+      'Le chargement récupère la carte depuis le site externe mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Ouvrir dans Mini Taiwan Pulse',
+    mapCam: 'Vue actuelle',
+    mapViews: 'Vues de la carte',
+    mapLayers: 'couches',
   },
   // ── 以下六語 2026-07-26 補上（出生時漏補，一路退回中文）───────────────────
   // `county` 一律沿用站上既有 bundle 已審過的行政區用詞，不自己另創譯名：
@@ -151,6 +206,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Quay lại phần tham chiếu',
     fnSection: 'Chú thích',
     majority: 'Quá bán',
+    mapKicker: 'Bản đồ tương tác',
+    mapLoad: 'Tải bản đồ tương tác',
+    mapNote:
+      'Khi tải, bản đồ được lấy từ trang bên ngoài mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Mở trong Mini Taiwan Pulse',
+    mapCam: 'Góc nhìn hiện tại',
+    mapViews: 'Các góc nhìn bản đồ',
+    mapLayers: 'lớp',
   },
   id: {
     srcPrefix: 'Sumber: ',
@@ -164,6 +227,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Kembali ke rujukan',
     fnSection: 'Catatan kaki',
     majority: 'Mayoritas',
+    mapKicker: 'Peta interaktif',
+    mapLoad: 'Muat peta interaktif',
+    mapNote:
+      'Saat dimuat, peta diambil dari situs eksternal mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Buka di Mini Taiwan Pulse',
+    mapCam: 'Tampilan saat ini',
+    mapViews: 'Tampilan peta',
+    mapLayers: 'lapisan',
   },
   pt: {
     srcPrefix: 'Fonte: ',
@@ -177,6 +248,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Voltar à referência',
     fnSection: 'Notas',
     majority: 'Maioria',
+    mapKicker: 'Mapa interativo',
+    mapLoad: 'Carregar mapa interativo',
+    mapNote:
+      'Ao carregar, o mapa é obtido do site externo mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Abrir no Mini Taiwan Pulse',
+    mapCam: 'Vista atual',
+    mapViews: 'Vistas do mapa',
+    mapLayers: 'camadas',
   },
   hi: {
     srcPrefix: 'स्रोत: ',
@@ -190,6 +269,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'संदर्भ पर वापस जाएँ',
     fnSection: 'पाद-टिप्पणियाँ',
     majority: 'बहुमत',
+    mapKicker: 'इंटरैक्टिव मानचित्र',
+    mapLoad: 'इंटरैक्टिव मानचित्र लोड करें',
+    mapNote:
+      'लोड करने पर मानचित्र बाहरी साइट mini-taiwan-pulse.itsmigu.com से आता है',
+    mapOpen: 'Mini Taiwan Pulse में खोलें',
+    mapCam: 'वर्तमान दृश्य',
+    mapViews: 'मानचित्र दृश्य',
+    mapLayers: 'परतें',
   },
   ar: {
     srcPrefix: 'المصدر: ',
@@ -203,6 +290,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'العودة إلى المرجع',
     fnSection: 'الحواشي',
     majority: 'الأغلبية',
+    mapKicker: 'خريطة تفاعلية',
+    mapLoad: 'تحميل الخريطة التفاعلية',
+    mapNote:
+      'عند التحميل تُجلب الخريطة من الموقع الخارجي mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'فتح في Mini Taiwan Pulse',
+    mapCam: 'العرض الحالي',
+    mapViews: 'عروض الخريطة',
+    mapLayers: 'طبقات',
   },
   ru: {
     // 俄文，不是烏克蘭文。ui.ts 的 ru bundle 有 55 / 193 個 key 混進烏克蘭文
@@ -219,6 +314,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Вернуться к ссылке',
     fnSection: 'Сноски',
     majority: 'Большинство',
+    mapKicker: 'Интерактивная карта',
+    mapLoad: 'Загрузить интерактивную карту',
+    mapNote:
+      'При загрузке карта запрашивается с внешнего сайта mini-taiwan-pulse.itsmigu.com',
+    mapOpen: 'Открыть в Mini Taiwan Pulse',
+    mapCam: 'Текущий вид',
+    mapViews: 'Виды карты',
+    mapLayers: 'слоёв',
   },
   de: {
     // de scaffold (2026-08-19, de-translations-batch2). Record<Lang, VizStrings>
@@ -235,6 +338,14 @@ const VIZ_STRINGS: Record<Lang, VizStrings> = {
     fnBackAria: 'Zurück zur Referenz',
     fnSection: 'Fußnoten',
     majority: 'Mehrheit',
+    mapKicker: 'Interaktive Karte',
+    mapLoad: 'Interaktive Karte laden',
+    mapNote:
+      'Beim Laden wird die Karte von der externen Website mini-taiwan-pulse.itsmigu.com abgerufen',
+    mapOpen: 'In Mini Taiwan Pulse öffnen',
+    mapCam: 'Aktuelle Ansicht',
+    mapViews: 'Kartenansichten',
+    mapLayers: 'Ebenen',
   },
 };
 
@@ -403,6 +514,127 @@ const _escText = (s: string) =>
       `<sup id="${supId}"><a href="#${fnId}" class="footnote-ref" aria-label="${aria}">${num}</a></sup>`,
   );
 
+// ── tw-map：外部互動地圖的白名單與視角列解析（2026-12-02）──────────────────────
+// host 寫死在這裡，作者只能寫參數。Pulse /embed 的網址契約見其 repo
+// docs/features/embeddable-map/README.md（`v=1` 缺了整組不解析，所以固定帶）。
+// 擴第二個 host 前先確認對方 `frame-ancestors` 開放、且有版本化的網址契約。
+export const TW_MAP_HOST = 'https://mini-taiwan-pulse.itsmigu.com';
+// 共機活動（plaActivity）涉兩岸軍事，放進哪篇、怎麼框由哲宇決定，renderer 先擋
+// （設計報告 §4.2）。要解禁就從這裡移除，並在 graph.md §四 tw-map 補用法。
+const TW_MAP_BLOCKED_LAYERS = new Set(['plaActivity']);
+
+export interface TwMapView {
+  name: string;
+  layers: string[];
+  lng: number;
+  lat: number;
+  zoom: number;
+  pitch: number;
+  bearing: number;
+  date: string;
+  hour: number | null;
+  rsys: string;
+  theme: string;
+  embedUrl: string;
+  openUrl: string;
+}
+
+const _mapNum = (s: string, lo: number, hi: number): number | null => {
+  if (!/^-?\d+(\.\d+)?$/.test(s.trim())) return null;
+  const v = parseFloat(s);
+  return v >= lo && v <= hi ? v : null;
+};
+
+/** 一列 `名稱 | 圖層 | 經度,緯度,縮放[,傾角[,方位]] | (日期 [小時]) | (選項)` → 視角；不合格回 null。 */
+export function parseMapView(line: string): TwMapView | null {
+  const cols = line.split('|').map((c) => c.trim());
+  if (cols.length < 3 || cols.length > 5) return null;
+  const [name, rawLayers, rawCam, rawWhen = '', rawOpts = ''] = cols;
+  if (!name) return null;
+
+  const layers = rawLayers
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (
+    layers.length === 0 ||
+    layers.length > 6 ||
+    layers.some(
+      (k) =>
+        !/^[A-Za-z][A-Za-z0-9]{1,40}$/.test(k) || TW_MAP_BLOCKED_LAYERS.has(k),
+    )
+  )
+    return null;
+
+  const cam = rawCam.split(',').map((s) => s.trim());
+  if (cam.length < 3 || cam.length > 5) return null;
+  const lng = _mapNum(cam[0], -180, 180);
+  const lat = _mapNum(cam[1], -85, 85);
+  const zoom = _mapNum(cam[2], 0, 20);
+  const pitch = cam[3] !== undefined ? _mapNum(cam[3], 0, 85) : 0;
+  const bearing = cam[4] !== undefined ? _mapNum(cam[4], -180, 180) : 0;
+  if ([lng, lat, zoom, pitch, bearing].some((v) => v === null)) return null;
+
+  let date = '';
+  let hour: number | null = null;
+  if (rawWhen) {
+    const m = rawWhen.match(/^(\d{4}-\d{2}-\d{2})(?:\s+(\d{1,2}))?$/);
+    if (!m) return null;
+    date = m[1];
+    if (m[2] !== undefined) {
+      hour = parseInt(m[2], 10);
+      if (hour > 23) return null;
+    }
+  }
+
+  let rsys = '';
+  let theme = '';
+  for (const opt of rawOpts.split(/\s+/).filter(Boolean)) {
+    const m = opt.match(/^(rsys|theme)=(.+)$/);
+    if (!m) return null;
+    if (m[1] === 'rsys') {
+      if (!/^[a-z0-9-]+(,[a-z0-9-]+)*$/.test(m[2])) return null;
+      rsys = m[2];
+    } else {
+      if (m[2] !== 'dark' && m[2] !== 'light') return null;
+      theme = m[2];
+    }
+  }
+
+  const q = new URLSearchParams();
+  q.set('v', '1');
+  q.set('lng', String(lng));
+  q.set('lat', String(lat));
+  q.set('z', String(zoom));
+  if (pitch) q.set('pitch', String(pitch));
+  if (bearing) q.set('bearing', String(bearing));
+  q.set('layers', layers.join(','));
+  if (date) q.set('date', date);
+  if (hour !== null) q.set('h', String(hour));
+  // 主站深連結跟 /embed 共用參數；rsys / theme 只有 embed 認得
+  const openUrl = `${TW_MAP_HOST}/?${q.toString().replace(/%2C/g, ',')}`;
+  if (rsys) q.set('rsys', rsys);
+  if (theme) q.set('theme', theme);
+  const embedUrl = `${TW_MAP_HOST}/embed?${q.toString().replace(/%2C/g, ',')}`;
+
+  return {
+    name,
+    layers,
+    lng: lng as number,
+    lat: lat as number,
+    zoom: zoom as number,
+    pitch: pitch as number,
+    bearing: bearing as number,
+    date,
+    hour,
+    rsys,
+    theme,
+    embedUrl,
+    openUrl,
+  };
+}
+const _parseMapView = parseMapView;
+
 function renderTwModule(lang: string, raw: string): string {
   let lines = raw
     .split('\n')
@@ -452,6 +684,7 @@ function renderTwModule(lang: string, raw: string): string {
     'tw-iso',
     'tw-arc',
     'tw-multiples',
+    'tw-map',
   ]);
   let modTitle = '';
   if (
@@ -1573,6 +1806,56 @@ function renderTwModule(lang: string, raw: string): string {
     return `<div class="tw-multiples${anyHi ? ' tw-multiples--focus' : ''}">${_title}<div class="tw-mult-grid">${cells}</div>${table}</div>${_src}`;
   }
 
+  if (lang === 'tw-map') {
+    // 外部互動地圖（2026-12-02，reports/design-mini-taiwan-pulse-modules-2026-12-02.md）。
+    // 每列一個視角：`名稱 | 圖層 | 經度,緯度,縮放[,傾角[,方位]] | (日期 [小時]) | (選項)`。
+    //
+    // 安全邊界：網址由這裡依 TW_MAP_HOST 自己組，作者寫不進任意 iframe src；每個欄位
+    // 走嚴格格式驗證，不合格整列丟棄（viz-health 會在發布前叫出來）。
+    //
+    // AI 可讀邊界（graph.md §六）：WebGL 地圖對爬蟲是黑洞，所以標題、視角名稱、
+    // 圖層數、日期、來源都在 DOM 裡，每個視角是一條連到 Pulse 主站同視角的真連結；
+    // RSS／llms.txt／沒有 JS 的讀者看到的是這份清單。地圖本身預設不載入，
+    // 由 ArticleProse.astro 的小 script 在讀者按下後才放進 iframe（零外部請求直到同意）。
+    const views = lines.map(_parseMapView).filter((v): v is TwMapView => !!v);
+    if (views.length === 0) return '';
+    const shown = views.slice(0, 4);
+    const first = shown[0];
+    const items = shown
+      .map((v, i) => {
+        const meta = [
+          `${v.layers.length} ${_locale.mapLayers}`,
+          v.date ? `${v.date}${v.hour !== null ? ` ${v.hour}:00` : ''}` : '',
+        ]
+          .filter(Boolean)
+          .join(' · ');
+        return (
+          `<li class="tw-map-view${i === 0 ? ' is-active' : ''}">` +
+          `<a href="${_esc(v.openUrl)}" data-tw-map-src="${_esc(v.embedUrl)}" target="_blank" rel="noopener"` +
+          (i === 0 ? ' aria-current="true"' : '') +
+          `>${_escText(v.name)}</a>` +
+          `<span class="tw-map-meta">${_esc(meta)}</span></li>`
+        );
+      })
+      .join('');
+    const ttl = modTitle || first.name;
+    return (
+      `<figure class="tw-map" data-tw-map data-tw-map-cam="${_esc(_locale.mapCam).replace(/"/g, '&quot;')}">` +
+      _title +
+      `<div class="tw-map-stage">` +
+      `<div class="tw-map-poster">` +
+      `<span class="tw-map-kicker">${_esc(_locale.mapKicker)} · Mini Taiwan Pulse</span>` +
+      `<span class="tw-map-current">${_escText(first.name)}</span>` +
+      `<button type="button" class="tw-map-load" data-tw-map-title="${_esc(ttl).replace(/"/g, '&quot;')}" hidden>${_esc(_locale.mapLoad)}</button>` +
+      `<span class="tw-map-note">${_esc(_locale.mapNote)}</span>` +
+      `</div></div>` +
+      `<ol class="tw-map-views" aria-label="${_esc(_locale.mapViews)}">${items}</ol>` +
+      `<p class="tw-map-cam" aria-live="polite" hidden><span class="tw-map-cam-txt"></span> ` +
+      `<a class="tw-map-open" href="${_esc(first.openUrl)}" target="_blank" rel="noopener">${_esc(_locale.mapOpen)}</a></p>` +
+      `</figure>${_src}`
+    );
+  }
+
   if (lang === 'tw-note') {
     // 方法論盒／更正註記（報導者【說明】/(註) 公約；error boundary = traceability）。
     // line1 可為 `說明` / `方法` / `註` / `更正` / `更新` 之一；其餘列各自成段。
@@ -1732,6 +2015,11 @@ export interface HeroImageInfo {
   src?: string;
   /** 樣板組好的來源字串（已 i18n、已 escape），只在正文那張沒圖說時掛上 */
   creditHtml?: string;
+  /**
+   * frontmatter.imageSource。封面是收進庫的本地檔、正文卻還是同一張圖的 Wikimedia
+   * 熱連結時，兩邊路徑對不起來，要靠「是不是同一個 Commons 檔案」來認（見 commonsFileKey）。
+   */
+  sourceUrl?: string;
 }
 
 const _HERO_IMG_TAG = /<img\b[^>]*\bsrc\s*=\s*["']([^"']+)["'][^>]*>/gi;
@@ -1781,14 +2069,50 @@ function bodyImageHasOwnCaption(
   return /^\s*<p>\s*<em[\s>]/i.test(html.slice(close + 4, close + 48));
 }
 
+/**
+ * Wikimedia Commons 檔案的身分：檔案頁（File:）、Special:FilePath、upload.wikimedia.org
+ * 的原檔與各種寬度縮圖，指的都是同一個檔案，收成同一個 key（解碼、底線當空白、小寫）。
+ * 不是 Commons 網址回空字串。
+ *
+ * 2026-11-19 封面健檢：133 篇正文裡的圖是 Commons 熱連結，把其中一張收進庫當封面之後，
+ * 封面是 /article-images/…、正文是 upload.wikimedia.org/…，路徑比對認不出是同一張，
+ * 文章開頭會連出兩次。只改 frontmatter（不動正文，譯本才不必重翻），所以在這裡認。
+ */
+export function commonsFileKey(url?: string): string {
+  let s = String(url || '')
+    .trim()
+    .split(/[?#]/)[0];
+  if (!s) return '';
+  let name = '';
+  const page = s.match(
+    /commons\.wikimedia\.org\/wiki\/(?:File:|Image:|Special:FilePath\/|Special:Redirect\/file\/)(.+)$/i,
+  );
+  const upload = s.match(
+    /upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/i,
+  );
+  if (page) name = page[1];
+  else if (upload) name = upload[1];
+  if (!name) return '';
+  try {
+    name = decodeURIComponent(name);
+  } catch {
+    /* 壞掉的 escape sequence：維持原字 */
+  }
+  return name.replace(/_/g, ' ').normalize('NFC').toLowerCase();
+}
+
 function dedupeHeroImage(html: string, hero?: HeroImageInfo) {
   const target = normalizeImageSrc(hero?.src);
   if (!target) return { html, heroImageInBody: false };
+  const targetCommons = commonsFileKey(hero?.sourceUrl);
 
   _HERO_IMG_TAG.lastIndex = 0;
   let m: RegExpExecArray | null;
   while ((m = _HERO_IMG_TAG.exec(html)) !== null) {
-    if (normalizeImageSrc(m[1]) !== target) continue;
+    const samePath = normalizeImageSrc(m[1]) === target;
+    const sameCommonsFile =
+      !!targetCommons && commonsFileKey(m[1]) === targetCommons;
+    if (!samePath && !sameCommonsFile) continue;
 
     // 太深就不讓位：這張已經是文章中段的插圖，不是開頭那張的重複
     const blocksAbove = (html.slice(0, m.index).match(_BLOCK_TAG) || []).length;

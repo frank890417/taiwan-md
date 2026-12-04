@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/lin-an-tai-historical-house-pond.webp'
+imageCredit: 'Bernard Gagnon / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Lin_An_Tai_Historical_House_02.jpg'
 readingTime: 8
 rationale:
   why_this_hook: '以十公里搬十年的反差切入，讓移地保存的代價先於建築名詞進入讀者視野。'
@@ -24,10 +28,10 @@ rationale:
   whos_pushing_back: '把政府、林家、專家與都市工程放在同一張衝突地圖，不把任何一方寫成單一反派。'
 curation: 'incubating'
 translatedFrom: 'Geography/林安泰古厝.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:bf88a96f60bbcd8e'
 sourceBodyHash: 'sha256:f8662882b41f1947'
-translatedAt: '2026-09-23T22:11:56+08:00'
+translatedAt: '2026-11-28T23:53:41.052560+00:00'
 ---
 
 > **Ringkasan 30 detik:** Lin An Tai Rumah Kuno semula berada di Jalan Siwei, Distrik Da’an, Taipei. Karena perluasan Jalan Dunhua, rumah ini dibongkar pada 1977. Melalui beberapa lokasi sementara seperti gudang di Jalan Anhe dan di bawah jalan bergelanggang di Jalan Xintian, akhirnya rumah ini direkonstruksi di Taman Binjiang. Rumah ini melestarikan sebagian bukti fisik rumah pribadi migran Anxi dari Dinasti Qing dan bentuk courtyard Minnan, namun juga meninggalkan masalah yang tidak dapat dipindahkan: lanskap dan kehidupan di lokasi asal.

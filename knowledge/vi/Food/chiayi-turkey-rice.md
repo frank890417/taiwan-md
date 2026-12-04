@@ -1,15 +1,15 @@
 ---
-title: 'Cơm gà Gia Nghĩa: Bằng chứng thực sự của thành phố với một góc cơm 30 đồng'
-description: 'Sau chiến tranh thế giới II, quân đội Mỹ đưa gà vào Gia Nghĩa. Một ông lão tên Thái Anh Văn (Lin Tian Shou, 林添壽) đã cắt thịt gà thành sợi, rót sốt ướp lên cơm trắng. Mười năm sau, tấm cơm 30 đồng trở thành món đầu tiên trong danh sách 10 món ăn đặc sản của Nhà nước. Người Gia Nghĩa có thể tranh luận về việc này suốt cả năm, nhưng không ai thắng cùng nhau về một việc: cơm gà chính là của Gia Nghĩa.'
+title: 'Cơm gà tây Gia Nghĩa: Tấm căn cước đô thị trị giá 30 Đài tệ'
+description: 'Sau Thế chiến II, quân đội Mỹ mang gà tây đến Gia Nghĩa; một nghệ nhân tên Lâm Thiêm Thọ đã xé nhỏ thịt gà, rưới nước sốt lên cơm trắng, và sau đó các cửa hàng đã chuyển sang dùng gà tây. Bảy mươi năm sau, bát cơm 30 Đài tệ này đã giành vị trí quán quân trong danh sách "Mười món cơm thương hiệu nhất Đài Loan" do Cục Nông nghiệp bình chọn. Người dân Gia Nghĩa có thể tranh cãi suốt cả kỳ nghỉ Tết về việc "tiệm nào ngon nhất", nhưng có một điều họ không bao giờ tranh cãi: cơm gà tây chính là linh hồn của Gia Nghĩa.'
 date: 2026-04-24
 category: 'Food'
 tags:
   [
     'Gia Nghĩa',
-    'Cơm gà',
-    'Đồ ăn nhỏ Đài Loan',
-    'Hỗn hợp tác với Mỹ',
-    'Cơm gà phun nước',
+    'Cơm gà tây',
+    'Món ăn nhẹ Đài Loan',
+    'Viện Viện Hỗ trợ Mỹ',
+    'Phun Thủy Kê Nhục Phạn',
     'Ẩm thực Gia Nghĩa',
   ]
 subcategory: '地方美食'
@@ -18,128 +18,142 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: false
 readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Food/嘉義火雞肉飯.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:961c8a81a8f8c3f1'
-sourceBodyHash: 'sha256:2b1f54ba6f041643'
-translatedAt: '2026-07-26T15:32:43+08:00'
+sourceCommitSha: '504ca79ad3'
+sourceContentHash: 'sha256:b4a75ac70f58469c'
+sourceBodyHash: 'sha256:585533d05d06c77d'
+translatedAt: '2026-11-29T13:36:00+08:00'
 ---
 
-> Câu chuyện về Cơm gà Gia Nghĩa là di sản của Chiến tranh lạnh. Sau chiến tranh thế giới II, quân đội Mỹ chiếm Gia Nghĩa, mang theo nhiều con gà. Vì thiếu thốn nguyên liệu, gà tây lớn hơn gà nông, rẻ hơn gà nông. Vào khoảng năm 1949 (năm 38 của Dân Quốc), ông lão Thái Anh Văn (Lin Tian Shou) trong chợ thương mại đầu tiên của Gia Nghĩa đã cắt thịt gà thành sợi, rót sốt ướp từ gà luộc, rắc lên cơm trắng. Mười năm sau, tấm cơm này được Nhà nước chọn làm món đầu tiên trong danh sách 10 món ăn đặc sản của Đài Loan. Được đưa lên bữa tiệc quốc hội, nhưng vẫn bán với mức giá 30 đồng trên đường phố Gia Nghĩa. Toàn bộ Đài Loan không có thành phố nào khác gắn bó với một món ăn như vậy.
-
----
-
-## Chiếc gà mà quân đội Mỹ để lại
-
-Gà trong Đài Loan có lịch sử kéo dài hơn phần lớn người ta nghĩ. Hồi thời thực dân, có hồ sơ nuôi trồng, nhưng gà chỉ là vật nuôi để quan sát, không ai nghĩ đến chỗ ăn.[^1]
-
-Việc thay đổi mọi thứ bắt đầu sau khi chiến tranh thế giới II kết thúc.
-
-Sân bay thủy sản Gia Nghĩa sau chiến tranh trở thành một trong các cơ sở của quân đội Mỹ tại Đài Loan (chủ yếu là quân đội không quân). Quân đội Mỹ mang theo gà, các nông dân trong khu vực Gia Nghĩa bắt đầu nuôi trồng nhiều hơn. Trong giai đoạn hỗn hợp tác với Mỹ từ năm 1951 đến 1965, Đài Loan nhập khẩu gà trống trắng từ Mỹ, thay thế các giống gà mái đen có kích thước nhỏ hơn, quy mô nuôi trồng cũng phát triển thêm.[^2]
-
-Sau chiến tranh, lạm phát tiền tệ khiến giá cả tăng. Gà nông thịt giá cao, cung cấp không ổn định. Gà tây có kích thước lớn, thịt nhiều, giá rẻ hơn. Vào khoảng năm 1949 (năm 38 của Dân Quốc), ông lão Thái Anh Văn trong chợ thương mại đầu tiên của Gia Nghĩa đã cắt thịt gà thành sợi, rót sốt ướp từ gà luộc, rắc lên cơm trắng, rồi rắc một ít hành phi xù.
-
-Một tô cơm như vậy từ bàn tiệc lễ của quân đội Mỹ đã bước vào đời sống tiêu dùng Gia Nghĩa.
-
-> **📝 Ghi chú của người dẫn xuất**
-> Sự ra đời của Cơm gà là logic "của Đài Loan": Nguyên liệu ngoại lai (gà của quân đội Mỹ), kỹ thuật địa phương (cắt sợi, rót sốt ướp, tương tự như cơm sườn), động lực kinh tế (gà rẻ hơn gà nông). Đây là một món ăn hỗn hợp, và việc hỗn hợp chính là nét mạnh mẽ của văn hóa ẩm thực Đài Loan.
+> Nguồn gốc của cơm gà tây Gia Nghĩa là một di sản từ thời Chiến tranh Lạnh. Sau Thế chiến II, quân đội Mỹ đóng quân tại Gia Nghĩa đã mang theo một lượng lớn gà tây. Một nghệ nhân tên Lâm Thiêm Thọ (Lin Tian-shou) tại khu thương mại đầu tiên đã xé nhỏ thịt gà, rưới nước sốt lên cơm trắng. Trong thời kỳ vật tư khan hiếm, gà tây có kích thước lớn hơn và rẻ hơn so với gà thông thường, nên bát cơm gà này sau đó đã được chuyển sang dùng gà tây. Bảy mươi năm sau, món ăn này được Cục Nông nghiệp bình chọn là vị trí số một trong "Mười món cơm thương hiệu nhất Đài Loan", từng xuất hiện trong các quốc yến, nhưng trên đường phố Gia Nghĩa, nó vẫn được bán với giá 30 Đài tệ. Trên khắp Đài Loan, không có thành phố thứ hai nào gắn kết chặt chẽ với một món ăn như vậy.
 
 ---
 
-## Bằng chứng thực sự của thành phố với một góc cơm 30 đồng
+## Chú gà tây để lại bởi quân đội Mỹ
 
-Đài Loan có nhiều thành phố gắn với thực phẩm. Thành phố Tây Ninh có bún thịt nướng, Thành phố Chang Hua có bánh cuốn, Thành phố Ki Lan có khu chùa. Nhưng không có thành phố nào khác gắn bó với một món ăn như Gia Nghĩa và Cơm gà.
+Lịch sử của gà tây tại Đài Loan lâu hơn nhiều so với suy nghĩ của hầu hết mọi người. Đã có hồ sơ chăn nuôi từ thời Nhật thuộc, nhưng khi đó gà tây chỉ là thú cưng để ngắm, không ai nghĩ đến việc dùng làm thực phẩm. [^1]
 
-Nếu bạn mở một cửa hàng "bún thịt nướng Thành phố Tây Ninh" ở Thành phố Hà Nội, người Thành phố Tây Ninh sẽ nói món ăn không hoàn toàn truyền thống nhưng không quá thực sự. Nhưng nếu bạn mở một cửa hàng "Cơm gà Gia Nghĩa" ở Thành phố Hà Nội, người Gia Nghĩa sẽ tới riêng để ăn, sau đó viết một bài báo dài 300 từ trong bình luận Google để cho bạn biết những điều sai lầm.
+Mọi thứ đã thay đổi sau khi Thế chiến II kết thúc với sự xuất hiện của quân đội Mỹ.
 
-Một tô cơm với giá 30-40 đồng, kèm một tô nước mắm hoặc nước lọc, toàn bữa ăn không vượt quá 100 đồng. Dù giá cả tăng nhiều lần, Cơm gà vẫn đi kèm với sửa đổi, nhưng trên đường phố Gia Nghĩa vẫn là lựa chọn bữa ăn giá rẻ nhất.
+Sân bay Thủy Thượng tại Gia Nghĩa sau chiến tranh đã trở thành một trong những căn cứ của quân đội Mỹ (chủ yếu là Không quân) đóng tại Đài Loan. Quân đội Mỹ mang gà tây đến, và các hộ chăn nuôi gần Gia Nghĩa bắt đầu nhân giống với số lượng lớn. Trong giai đoạn viện trợ của Mỹ từ năm 1951 đến 1965, Đài Loan đã nhập khẩu giống gà tây lông trắng từ Hoa Kỳ để thay thế cho giống lông đen có kích thước nhỏ hơn, giúp quy mô chăn nuôi tiếp tục mở rộng. [^2]
 
-Được Nhà nước chọn làm món đầu tiên trong danh sách 10 món ăn đặc sản của Đài Loan.[^4] Từ góc đường phố đến bữa ăn quốc hội, Cơm gà đã hoàn thành quá trình lên xuống cấp bậc của đồ ăn nhỏ Đài Loan. Nhưng đối với người Gia Nghĩa, những xếp hạng này ít quan trọng hơn cả việc người dân hàng xóm đứng hàng trong chợ.
+Khoảng năm Dân Quốc thứ 38 (tương đương năm 1949), nghệ nhân lão làng Lâm Thiêm Thọ tại khu thương mại đầu tiên của Gia Nghĩa đã xé nhỏ thịt gà mua khi cúng bái đặt lên cơm trắng, rưới nước sốt và bán cơm gà trên đường Trung Sơn; lúc đó ông vẫn sử dụng gà thịt thông thường. [^3]
 
----
+Sau chiến tranh, do lạm phát, giá thịt gà thông thường cao và nguồn cung không ổn định, trong khi gà tây có kích thước lớn và lượng thịt dồi dào. [^1][^3] Vì giá gà tây cũng rẻ hơn, các hộ kinh doanh ẩm thực tại Gia Nghĩa đã áp dụng kỹ thuật chế biến thịt gà lên gà tây, dùng gà tây thay thế gà thịt, và từ đó cơm gà thịt đã trở thành cơm gà tây. [^9][^10]
 
-## Cuộc chiến của phun nước
+Một bát cơm cứ thế đi từ bàn ăn Lễ Tạ ơn của quân đội Mỹ vào các sạp hàng ăn nhẹ tại Gia Nghĩa.
 
-Nếu bạn hỏi một người Gia Nghĩa "đâu có gà nướng ngon nhất", bạn sẽ nhận được một cuộc tranh luận.
-
-Nếu bạn hỏi "Cơm gà phun nước có ngon không", bạn sẽ nhận được một cuộc chiến.
-
-Cơm gà phun nước là thương hiệu có độ nổi tiếng cao nhất tại Gia Nghĩa. Cửa hàng này nằm bên bờ hồ nước, có lịch sử hàng thập kỷ. Đây cũng là thương hiệu gây tranh cãi nhất. Trên mạng xã hội một thời lan truyền một quan niệm: "Người Gia Nghĩa thật sự không ăn gà phun nước, nên không có gì đặc sắc."[^5]
-
-Nhưng phần lớn người Gia Nghĩa nghe những lời này sẽ gật đầu ngượng ngùng.
-
-Thực tế là phức tạp hơn: Cửa hàng phun nước nằm bên bờ hồ, có lịch sử lâu đời, hương vị phổ biến. Các chi nhánh có không gian rộng rãi, điều hòa, bàn sạch, có chỗ để xe du lịch, tự nhiên trở thành lựa chọn hàng đầu của du khách từ nơi khác. Người Gia Nghĩa giới thiệu bạn bè đến tham quan, Cơm gà phun nước là lựa chọn an toàn. Nhược điểm duy nhất là giá cao hơn một chút.
-
-Người Gia Nghĩa thực sự có nhiều quán ăn được yêu thích riêng, nhưng việc họ thích hay không thích Cơm gà phun nước là một chuyện riêng. Có người thích sốt của phường Lương, người thích hành phi của ông Lâu, người vẫn kiên trì với Cơm gà cổ điển. Có một câu trả lời bất ngờ khác: ông Lâm Thông, nổi tiếng với cá kho tô, đã thay đổi sang Cơm gà khi dịch bệnh hột rùa làm gián đoạn niêm mạnh, "không ngờ ngày nay cũng được nhiều khách hàng trẻ và lớn tuổi yêu thích."[^8] Thịt gà được dùng gà trẻ, nướng ít nhất 12 giờ, sốt được đun riêng 8 giờ. Ông kể rằng sốt đó là "chất kích thích hòa quyện giữa cơm và gà." Lâm Thông sau này thậm chí hợp tác với 7-Eleven ra sản phẩm Cơm gà cân túi, khiến tấm cơm này từ đường phố Gia Nghĩa bước vào các cửa hàng tiện lợi khắp Đài Loan. Mỗi người Gia Nghĩa trong tim đều có một bảng xếp hạng, và mỗi bảng đều khác nhau.
-
-Sau khi cấm du khách Trung Quốc tự do đi du lịch, các chi nhánh của Cơm gà phun nước đã bán hết một nửa. Du khách giảm đi, nhưng cửa hàng chính tại hồ vẫn còn đóng cửa.
-
-> **💡 Bạn biết không**
-> Mật độ quán Cơm gà tại Gia Nghĩa rất cao, chỉ trong khu vực trung tâm thành phố đã có hơn bốn mươi quán. Gần như mỗi khu phố đều có ít nhất một quán, một số khu phố có hai quán đối diện nhau, mỗi quán đều có loyal khách hàng riêng.
+> **📝 Ghi chú của người biên soạn**
+> Logic ra đời của cơm gà tây rất đặc trưng cho Đài Loan: nguyên liệu ngoại nhập (gà tây của quân đội Mỹ), phương pháp địa phương (xé nhỏ rưới nước sốt, tương tự logic của cơm thịt kho), và động lực kinh tế (gà tây rẻ hơn gà). Đây là một món ăn "lai", mà sự giao thoa chính là thế mạnh lớn nhất trong văn hóa ẩm thực Đài Loan.
 
 ---
 
-## Tách cơm lúc 2 giờ sáng
+## Tấm căn cước đô thị trị giá 30 Đài tệ
 
-Trang bìa đặc biệt nhất của Cơm gà Gia Nghĩa được viết trên một quán có tên "Cơm gà Cười".
+Đài Loan có rất nhiều thành phố gắn liền với các món ăn. Đài Nam có canh thịt bò, Chương Hóa có bánh bao thịt (rou yuan), Cơ Long có khu ẩm thực miếu cửa. Nhưng không có thành phố thứ hai nào gắn kết với một món ăn chặt chẽ như Gia Nghĩa và cơm gà tây.
 
-Giờ mở cửa của Cơm gà Cười là lúc 2 giờ 30 phút sáng, bán hết trước 7 giờ sáng.[^6]
+Nếu bạn mở một tiệm "Canh thịt bò Đài Nam" tại Đài Bắc, người Đài Nam sẽ nói xem nó có đúng vị không chứ không quá tức giận. Nhưng nếu bạn mở một tiệm "Cơm gà tây Gia Nghĩa" tại Đài Bắc, người Gia Nghĩa sẽ đích thân đến ăn, rồi viết một bài luận dài 300 chữ trên Google Review để chỉ cho bạn biết chỗ đó sai ở đâu.
 
-Tại sao bán Cơm gà lúc 2 giờ sáng? Vì khu vực này từng có nhiều công nhân thi công đường, công việc của họ tập trung vào ban đêm và sớm chiều. Cơm gà Cười được thành lập để cung cấp bữa ăn nhanh chóng cho công nhân khi về làm việc.
+Một bát cơm giá ba, bốn mươi Đài tệ, kèm thêm một bát canh miso hoặc canh nội tạng, cả bữa ăn không quá 100 Đài tệ. Dù vật giá đã tăng qua nhiều đợt và cơm gà tây cũng phải điều chỉnh theo, nhưng trên đường phố Gia Nghĩa, nó vẫn là lựa chọn bình dân nhất.
 
-Sau này, số lượng công nhân giảm, nhưng khách hàng lúc sáng sớm không giảm. Người bảo vệ đường phố – những người cần một điểm dừng chân để ăn uống sau giờ làm việc – đã thay thế. Sau đó là sinh viên đại học, làm "Cơm gà Cười" thành điểm dừng chân cuối cùng của chuyến đi nocturnal. Hai đoạn đường đầu tiên đầy người, các bạn và người bảo vệ đường phố xếp hàng chung. Một số người mua về ăn kèm với việc xem trận đấu bóng đá của người lớn tuổi vào giữa đêm.
-
-Sau này, chủ quán không khỏe mạnh, đã di chuyển đến thị xã Mường Hòa, giờ mở cửa từ sáng sáu giờ đến chiều hai giờ. Truyền kỷ lục kết thúc. Nhưng trước đó, Gia Nghĩa từng có giai đoạn nói rằng "24 giờ trong ngày đều có thể ăn được Cơm gà" – ngày thì có quán ngày, đêm thì có Cơm gà Cười.
-
-> **✦** Công nhân thi công, người bảo vệ đường phố, sinh viên đại học, người xem bóng đá vào giờ đêm. Một tô Cơm gà lúc 2 giờ sáng, nuôi dưỡng mọi người trong Gia Nghĩa không ngủ.
+Món ăn này đã giành vị trí số một trong cuộc bình chọn "Mười món cơm thương hiệu nhất Đài Loan" của Cục Nông nghiệp. [^4] Từ những xe đẩy ven đường đến các món ăn trong quốc yến, cơm gà tây đã hoàn thành một bước nhảy vọt về giai cấp ngoạn mục nhất trong giới ẩm thực nhẹ Đài Loan. Nhưng đối với người dân Gia Nghĩa, những bảng xếp hạng này chẳng quan trọng bằng tiệm ngay đầu ngõ nhà họ.
 
 ---
 
-## Tại sao lại là gà?
+## Cuộc chiến "Phun Thủy"
 
-Người đã thử Cơm gà Gia Nghĩa thường có một câu hỏi: Hương vị gà tây rõ ràng hơn gà nông, dù gà nông tươi ngon hơn, tại sao người Gia Nghĩa lại kiên trì dùng gà tây?
+Nếu bạn hỏi một người Gia Nghĩa "Tiệm cơm gà tây nào ngon nhất", bạn sẽ nhận được một cuộc tranh luận.
 
-Câu trả lời nằm trong sốt và hành phi.
+Nhưng nếu bạn hỏi "Cơm gà Phun Thủy (噴水雞肉飯) có ngon không", bạn sẽ nhận được một cuộc chiến.
 
-Thịt gà tây có sợi thô, ăn nguyên thô thực sự không ngon bằng gà nông. Nhưng khi cắt thành sợi, rót lên sốt ướp từ cả con gà luộc, sợi thô lại trở thành lợi thế – nó hấp thụ nước, mỗi sợi thịt đều bọc trùm vị mặn của sốt và vị ngọt của hành phi. Gà nông tươi ngon không giữ được sốt tốt. Kết hợp với độ dẻo của cơm Đài Loan, một miếng cơm mang vị thịt sợi và sốt ướp đồng thời vang lên ba trải nghiệm vị giác khác nhau.
+Phun Thủy là thương hiệu cơm gà tây nổi tiếng nhất Gia Nghĩa, cửa hàng chính nằm cạnh đài phun nước vòng xoay, với lịch sử hàng chục năm. Đây cũng là tiệm gây tranh cãi nhất. Trên mạng từng lưu truyền một quan điểm: "Người Gia Nghĩa thực thụ không ăn Phun Thủy, nên Phun Thủy chẳng ra gì." [^5]
 
-Đó là lý do tại sao các quán Cơm gà Gia Nghĩa ở Thành phố Hà Nội dùng gà nông thì luôn thiếu hụt hương vị. Khi nguyên liệu thay đổi, toàn bộ cấu trúc vững chắc của món ăn cũng sụp đổ.
+Nhưng hầu hết người dân Gia Nghĩa khi nghe câu này sẽ chỉ biết đảo mắt ngao ngán.
+
+Thực tế phức tạp hơn nhiều: Tiệm chính của Phun Thủy nằm cạnh vòng xoay, có bề dày lịch sử và hương vị phù hợp với đại đa số. Các chi nhánh khác có mặt bằng rộng rãi, máy lạnh, bàn ghế sạch sẽ và bãi đậu xe cho xe du lịch, nên tự nhiên trở thành lựa chọn hàng đầu của khách du lịch từ nơi khác đến. Khi người Gia Nghĩa giới thiệu bạn bè đến chơi, đề xuất Phun Thủy là một "lựa chọn an toàn". Nhược điểm duy nhất: đắt hơn các tiệm khác.
+
+Người dân Gia Nghĩa thực sự đều có những tiệm cơm gà tây "ruột" của riêng mình, nhưng điều đó không liên quan đến việc Phun Thủy có ngon hay không. Có người thích nước sốt của tiệm Lưu Lý Trưởng (Liu Li-zhang), có người yêu hành phi của tiệm A Lâu (A Lou), có người kiên trì với hương vị cổ truyền của cơm gà Dân Chủ (Min Zhu). Còn có một câu trả lời bất ngờ khác: tiệm cá đầu cá trong nồi đất nổi tiếng của Lâm Thông Minh (Lin Cong-ming). Tiệm này vốn chỉ bán cơm thịt kho, nhưng khoảng 20 năm trước khi Đài Loan bùng phát dịch lở mồm long móng và thịt lợn bị ngừng bán, chủ tiệm đã chuyển sang dùng thịt gà tây để tiếp tục phục vụ khách, "không ngờ lại được thực khách già trẻ đều yêu thích và bán cho đến tận nay". [^8] Thịt gà tây được giết mổ tươi, nấu trong ít nhất 12 giờ, nước sốt được ninh riêng trong 8 giờ. Chủ tiệm gọi nước sốt đó là "chất xúc tác tình tứ giữa cơm trắng và thịt gà tây". Sau này, Lâm Thông Minh thậm chí còn hợp tác với 7-Eleven ra mắt cơm hộp cơm gà tây, đưa món ăn này từ đường phố Gia Nghĩa vào các cửa hàng tiện lợi trên toàn Đài Loan. Mỗi người dân Gia Nghĩa đều có một bảng xếp hạng riêng trong lòng, và mỗi bảng lại khác nhau.
+
+Sau khi lệnh cấm khách du lịch đại lục tự túc du lịch được thực thi, phần lớn các chi nhánh của Phun Thủy đã đóng cửa. Khách du lịch ít đi, nhưng tiệm chính tại vòng xoay vẫn còn đó.
+
+> **💡 Bạn có biết?**
+> Mật độ các cửa hàng cơm gà tây ở Gia Nghĩa cực kỳ cao, chỉ riêng khu vực thành phố Gia Nghĩa đã có hơn 40 tiệm. Gần như mỗi khu phố đều có ít nhất một tiệm, thậm chí có những con hẻm hai tiệm mở đối diện nhau, mỗi bên đều có lượng khách trung thành riêng.
 
 ---
 
-## Trong một tô cơm là Gia Nghĩa
+## Bát cơm lúc hai giờ rưỡi sáng
 
-Câu chuyện về Cơm gà Gia Nghĩa gấp lại bản đồ lịch sử phổ thông của thành phố trong bảy thập kỷ.
+Trang đặc biệt nhất trong lịch sử cơm gà tây Gia Nghĩa được viết bởi một cửa hàng tên là "Cơm gà tây Mỉm Cười" (Wei Xiao Ji Rou Fan).
 
-Quân đội Mỹ đến, gà đến. Ông lão Thái Anh Văn dùng nguyên liệu giá rẻ để làm một bữa ăn cho công nhân. Công nhân thi công xếp hàng lúc 2 giờ sáng. Sinh viên đại học xếp hàng vào ban đêm. Du khách xếp hàng tại Cơm gà phun nước. Người Gia Nghĩa xếp hàng ở quán gần nhà.
+Thời gian hoạt động của tiệm Mỉm Cười là mở cửa lúc 2 giờ 30 phút sáng và bán hết trước 7 giờ sáng. [^6]
 
-Được đưa lên bữa tiệc quốc hội, xếp hạng số một trong 10 món ăn đặc sản của Đài Loan, nhưng người Gia Nghĩa quan tâm nhất vẫn là một việc: Hôm nay sốt có đủ vị, hành phi có chín không, cơm có tròn trịa không.
+Tại sao lại bán cơm gà tây vào lúc hai giờ rưỡi sáng? Bởi vì khu vực này trước đây có rất nhiều công nhân sửa đường, thời gian làm việc tập trung vào đêm muộn và rạng sáng. Để những công nhân này có thể ăn một bát cơm nóng sau khi tan ca, tiệm Mỉm Cười đã chọn mở cửa vào lúc rạng sáng.
 
-30 đồng. Bảy năm mươi. Một thành phố.
+Sau này, công nhân sửa đường ít đi, nhưng lượng khách đêm không hề mất hẳn. Những người tiếp quản là các anh em "giang hồ" — những người cần một nơi dừng chân ăn uống sau khi kết thúc cuộc sống về đêm. Tiếp sau đó là sinh viên đại học, coi Mỉm Cười là điểm đến cuối cùng của những chuyến đi chơi đêm. Trước giờ mở cửa, hai dãy phố đã xếp hàng dài, các anh em và sinh viên đứng chung trong một hàng đợi. Có người mua về nhà để ăn kèm với các trận đấu bóng chày Major League của Vương Kiến Dân (Wang Chien-ming) phát sóng nửa đêm.
+
+Sau này do sức khỏe chủ tiệm không tốt, tiệm đã chuyển đến Minh Hùng (Minxiong), thời gian hoạt động đổi thành từ 6 giờ sáng đến 2 giờ chiều. Huyền thoại rạng sáng đã kết thúc. Nhưng trước đó, Gia Nghĩa đã có một thời gian tự hào với danh hiệu "có thể ăn cơm gà tây suốt 24 giờ" — ban ngày có các tiệm ban ngày, đêm muộn có Mỉm Cười.
+
+> **✦** Công nhân sửa đường, anh em giang hồ, sinh viên đại học, và những người xem bóng chày. Bát cơm gà tây lúc hai giờ rưỡi sáng đã nuôi dưỡng mọi kiểu người không ngủ được tại Gia Nghĩa.
+
+---
+
+## Tại sao lại là gà tây?
+
+Việc thay thế gà thịt bằng gà tây dựa vào lượng thịt nhiều và chi phí thấp, [^9] nhưng thịt gà tây có một nhược điểm: thời gian nuôi gà tây dài hơn gà thông thường, nên kết cấu thịt sẽ khô và dai hơn. [^14] Chủ tiệm cơm gà tây Hưng An (Xing-an), Khâu Hoành Lâm (Qiu Hong-lin), cho biết: "Nếu để nó bị khô, thịt gà tây ăn sẽ còn khô và cứng hơn cả ức gà thông thường." [^12]
+
+Các cửa hàng ở Gia Nghĩa giải quyết vấn đề này bằng phương pháp om (mèn): Cho cả con gà tây vào nồi lớn, nước phải ngập mặt gà, đun sôi rồi tắt bếp ngay, để gà nằm trong nước nóng từ từ chín bằng hơi (om), sau đó mới vớt ra để nguội rồi mới chặt miếng. [^10][^11] Thời gian om mỗi nhà mỗi khác, có nơi om mười mấy tiếng đồng hồ, [^10][^11] còn Hưng An thì đun sôi khoảng nửa giờ, tắt bếp rồi ngâm thêm hai đến ba tiếng nữa. [^12] Sách chuyên khảo về cơm gà tây của Cục Y tế thành phố Gia Nghĩa viết: "Bằng phương pháp luộc và om, thịt gà tây giữ được độ mềm mọng, không bị khô hay chát." [^7] Cũng có một số ít cửa hàng dùng phương pháp hấp lâu, nhưng đó là số ít. [^13]
+
+Phần nước dùng còn lại sau khi om gà cũng được tận dụng: Nước sốt thường được pha từ nước dùng nấu gà, kết hợp với nước tương đậu đen, mỡ gà hoặc mỡ lợn, [^7] lớp mỡ nổi lên sau khi om và nước luộc gà cũng được dùng để nấu nước sốt, hoặc ninh cùng khung xương gà thành nước dùng cho các món canh. [^10] Nước sốt rưới lên thịt gà đã chặt, cuối cùng đa phần sẽ rắc thêm một nắm hành phi chiên bằng mỡ lợn để tăng hương vị. [^7]
+
+---
+
+## Một bát cơm chứa đựng cả Gia Nghĩa
+
+Câu chuyện về cơm gà tây Gia Nghĩa đã nén lại lịch sử bình dân suốt bảy mươi năm của thành phố này.
+
+Quân đội Mỹ đến, gà tây đến. Trong thời kỳ vật tư khan hiếm, nghệ nhân Lâm Thiêm Thọ xé nhỏ thịt gà rưới nước sốt, các cửa hàng sau đó thay bằng gà tây giá rẻ, tạo ra một bát cơm nuôi sống được tầng lớp lao động. Công nhân sửa đường xếp hàng lúc hai giờ rưỡi sáng. Sinh viên xếp hàng đi chơi đêm. Khách du lịch xếp hàng tại Phun Thủy. Người dân Gia Nghĩa xếp hàng tại tiệm ngay đầu ngõ nhà mình.
+
+Đã từng xuất hiện trong quốc yến, đã giành vị trí số một trong mười món cơm thương hiệu, nhưng điều người dân Gia Nghĩa quan tâm luôn chỉ là một: hôm nay nước sốt của tiệm đó có chuẩn không, hành phi có được chiên kỹ không, và hạt cơm có tơi xốp không.
+
+30 Đài tệ. 70 năm. Một thành phố.
 
 ---
 
 ## Đọc thêm
 
-- [Văn hóa ẩm thực gia đình Đài Loan](/vi/food/taiwan-specialty-home-cooking) — Bối cảnh lịch sử văn hóa của các món ăn gia đình
-- [Văn hóa ẩm thực Đài Loan](/vi/food/taiwan-banquet-culture) — Một truyền thống ẩm thực khác từ lớp lới phổ thông
+- [Món ăn truyền thống Đài Loan (Shou Lu Cai)](/vi/food/taiwan-specialty-home-cooking) — Bối cảnh văn hóa của các món ăn gia đình Đài Loan
+- [Văn hóa bàn tiệc Đài Loan (Ban Zhuo)](/vi/food/taiwan-banquet-culture) — Một truyền thống ẩm thực khác nảy sinh từ tầng lớp bình dân
 
 ---
 
 ## Tài liệu tham khảo
 
-[^1]: [StoryStudio: Câu chuyện về Cơm gà Gia Nghĩa](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Gà trong thời kỳ thực dân là vật nuôi để quan sát, sau chiến tranh mới chuyển sang nuôi để ăn
+[^1]: [StoryStudio: Tại sao Gia Nghĩa có cơm gà tây? Từ câu chuyện chăn nuôi gà tây Đài Loan đến sự tiến hóa của món ăn bình dân thành món quốc yến](https://storystudio.tw/article/gushi/the-moment-41-chiayi-turkey-rice) — Gà tây là thú cưng để ngắm thời Nhật thuộc, sự thay đổi chăn nuôi sau chiến tranh, và bối cảnh lạm phát, giá cả leo thang đầu thời kỳ hậu chiến.
 
-[^2]: [Báo Kinh Tế: Quan hệ giữa Cơm gà Gia Nghĩa và thói quen ăn uống của người Mỹ](https://www.thenewslens.com/article/125649) — Quân đội Mỹ chiếm Gia Nghĩa, mở rộng nuôi trồng gà, gà trống trắng thay thế gà mái
+[^2]: [Komap: Cơm gà tây Gia Nghĩa thơm ngon có liên quan đến tập tục ăn gà tây của người Mỹ không?](https://www.thenewslens.com/article/125649) — Quân đội Mỹ đóng tại Gia Nghĩa, quy mô chăn nuôi gà tây mở rộng, giống lông trắng thay thế giống lông đen.
 
-[^3]: [Trang du lịch và du lịch Gia Nghĩa: Nguồn gốc của Cơm gà](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Thái Anh Văn đầu tiên khai sinh, năm 38 của Dân Quốc, chợ thương mại đầu tiên
+[^3]: [Mạng Du lịch Gia Nghĩa: Nguồn gốc cơm gà tây](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Sự khởi đầu của nghệ nhân Lâm Thiêm Thọ, năm Dân Quốc thứ 38, khu thương mại đầu tiên; lúc đó dùng gà thịt, sau này mới tiến hóa thành cơm gà tây.
 
-[^4]: [Trang du lịch và du lịch Gia Nghĩa: Nguồn gốc của Cơm gà](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Được chọn làm món đầu tiên trong danh sách 10 món ăn đặc sản của Nhà nước
+[^4]: [Mạng Du lịch Gia Nghĩa: Nguồn gốc cơm gà tây](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceOrigin) — Vị trí số một trong mười món cơm thương hiệu nhất Đài Loan do Cục Nông nghiệp bình chọn.
 
-[^5]: [Wikipedia: Cơm gà Gia Nghĩa](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Văn hóa và tổng quan các quán ăn Cơm gà Gia Nghĩa
+[^5]: [Wikipedia: Cơm gà tây Gia Nghĩa](https://zh.wikipedia.org/zh-tw/%E5%98%89%E7%BE%A9%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF) — Văn hóa và tình hình các cửa hàng cơm gà tây Gia Nghĩa.
 
-[^6]: [blog.pepe.tw: Cơm gà Cười](https://blog.pepe.tw/6952) — Mở cửa lúc 2 giờ 30 phút sáng, nguồn gốc công nhân thi công, giá cả
+[^6]: [blog.pepe.tw: Cơm gà tây Mỉm Cười](https://blog.pepe.tw/6952) — Mở cửa lúc 2:30 sáng, nguồn gốc từ công nhân sửa đường, giá cả.
 
-[^7]: [Báo ẩm thực Kiếm Lân: Từ năm 1949, món ăn hỗn hợp của Chiến tranh lạnh](https://www.kirin.com.tw/blog/article/1601) — Đặc điểm nấu ăn và trải nghiệm vị giác của Cơm gà
+[^7]: [Mạng Du lịch Gia Nghĩa: Bách khoa toàn thư về cơm gà tây](https://travel.chiayi.gov.tw/StaticPage/TurkeyRiceFeature) — Trích dẫn từ sách "Du ngoạn Gia Nghĩa thưởng thức cơm gà tây, an toàn thực phẩm là trên hết" của Cục Y tế thành phố Gia Nghĩa; ghi chép về việc dùng phương pháp luộc om để giữ thịt mềm mọng, nước sốt pha từ nước dùng nấu gà với nước tương, và cách làm hành phi chiên bằng mỡ lợn.
 
-[^8]: [Cơm gà của Lâm Thông: Hướng dẫn ăn Cơm gà](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Thay đổi sang Cơm gà khi dịch hột rùa, gà trẻ nướng 12 giờ, sốt 8 giờ đun, "chất kích thích hòa quyện giữa cơm và gà"
+[^8]: [Lâm Thông Minh Sa Qua Ngư Đầu: Giới thiệu cơm gà tây](https://www.smartfish.com.tw/web_edit/edit_show.asp?ClassID=310) — Chuyển sang bán gà tây do dịch lở mồm long móng, nấu trong 12 giờ, nước sốt ninh 8 giờ, trích dẫn về "chất xúc tác tình tứ".
+
+[^9]: [foodNEXT: Sự ra đời của hương vị Gia Nghĩa: Từ cơm gà tây đến mì lạnh giấm trắng - quỹ đạo văn hóa thực phẩm và nông nghiệp](https://www.foodnext.net/life/education/paper/6851124748) — Dẫn nguồn từ sách chuyên khảo của chính quyền thành phố Gia Nghĩa về nguồn gốc cơm gà thịt của Lâm Thiêm Thọ, giải thích việc chuyển sang gà tây do kích thước lớn, nhiều thịt và chi phí hợp lý.
+
+[^10]: [Nông Truyền Mai: Địa danh hương vị Gia Nghĩa, cơm gà tây làm say lòng người](https://www.agriharvest.tw/archives/86284/) — Phóng sự của Lý Giai Phương trên tạp chí "Con đường làng" số tháng 8/2022, ghi lại việc áp dụng kỹ thuật chế biến thịt gà lên gà tây, phương pháp luộc nước lạnh rồi tắt bếp om từ 12 đến 15 tiếng trước khi để nguội và chặt, cũng như tận dụng mỡ nổi và nước luộc làm nước sốt và nước dùng.
+
+[^11]: [Thanh Niên Nhật Báo: Thưởng thức một bát cơm gà tây](https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=623041) — Tản văn ẩm thực Gia Nghĩa xuất bản tháng 12/2025, viết về việc đun sôi cả con gà rồi tắt bếp om mười mấy tiếng, và dùng xương gà ninh nước dùng làm nước sốt.
+
+[^12]: [Tin tức Phi Phàm: Ngôi sao mới nổi của cơm gà tây, thịt mềm hành thơm với giá trị cực cao](https://news.ustv.com.tw/newsdetail/20230602A001025) — Phóng sự về cơm gà tây Hưng An, chủ tiệm Khâu Hoành Lâm giải thích việc nấu gà khoảng nửa giờ, tắt bếp ngâm hai ba tiếng rồi làm lạnh trước khi chặt, và thịt gà bị khô sẽ cứng hơn cả ức gà.
+
+[^13]: [Wei Xiao Taiwan: Tuyển chọn 10 tiệm cơm gà tây tại địa phương Gia Nghĩa! "Tiệm ăn địa phương" nhất định phải thử miếng thịt gà tươi ngọt, huyền thoại địa phương "Cơm gà tây A Vinh" chinh phục vị giác](https://smiletaiwan.cw.com.tw/article/7887) — Chuyên mục "Người lạ ở Gia Nghĩa" của tạp chí天下 (天下雜誌) Smile Taiwan; viết về việc đa số các tiệm dùng phương pháp luộc om, còn cách hấp lâu của cơm gà tây A Vinh là kỹ thuật hiếm thấy.
+
+[^14]: [Tạp chí Health (Kang Jian): Thịt gà tây được mệnh danh là "thịt trắng mạnh nhất", sau khi nướng có thể ăn thế nào?](https://www.commonhealth.com.tw/article/83274) — Giới thiệu dinh dưỡng và cách ăn thịt gà tây, đề cập thời gian nuôi gà tây dài hơn gà thường (đạt 5 đến 6 tháng) nên kết cấu thịt khô và dai hơn.

@@ -37,6 +37,7 @@ const OWNERS = {
   'organism-missing': 'twmd-data-refresh',
   'probe-': 'twmd-news-lens-weekly',
   'data-hub-': 'twmd-data-refresh',
+  'outbound-': 'twmd-weekly-report-sun',
 };
 function ownerFor(id) {
   for (const [prefix, owner] of Object.entries(OWNERS)) {
@@ -431,6 +432,31 @@ try {
   }
 } catch {
   // python 不可用或 JSON 壞掉不擋 prebuild；data-hub-check.py 直接跑會印出原因
+}
+
+// ── 13. 對外通道的憑證（週頻才用到的 key 需要日頻心跳，2026-11-29 self-evolve）。
+// Resend 那把 key 只有週報會用；週班停四週，它壞了多久沒人知道，直到寄信那一步
+// 才撞到。這裡每次 prebuild 轉發 outbound-channel-check.py 的讀數：服務明確拒絕
+// 才亮燈。沒有 key 的機器（CI、貢獻者）與連不上都不亮，「量不到」不等於「壞了」。
+// 修 key 是哲宇的事（身份授權），這盞燈的用途是讓每天醒來的班先講，不是等週日。
+try {
+  const out = JSON.parse(
+    execSync('python3 scripts/tools/outbound-channel-check.py --json', {
+      encoding: 'utf8',
+      timeout: 20_000,
+    }),
+  );
+  for (const ch of out.channels || []) {
+    if (ch.status !== 'dead') continue;
+    addAlert(
+      `outbound-${ch.channel}-dead`,
+      'red',
+      `對外通道 ${ch.channel} 的憑證不能用（${ch.detail}）— 週報廣播會寄不出去；要哲宇到服務後台處理，在那之前別等寄信那一步才發現`,
+      'outbound-channel-check.py',
+    );
+  }
+} catch {
+  // python 不可用或逾時不擋 prebuild；outbound-channel-check.py 直接跑會印出原因
 }
 
 // ── output ───────────────────────────────────────────────────────────────

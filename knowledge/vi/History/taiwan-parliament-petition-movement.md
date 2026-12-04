@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T13:46:44.892639+00:00'
+translatedAt: '2026-11-28T22:11:59.823137+00:00'
 ---
 
-Năm 1921, ngày 30 tháng 1, Lín Hiên Đường, Yếp Vĩnh Chung và 178 sinh viên Đài Loan du học tại Tokyo đã nộp tờ cầu nguyện lần thứ nhất tới Nhật Bản Quốc hội đề nghị lập Hội đồng lập pháp Đài Loan.[^1] Tài liệu này sau đó được gửi đi mười lăm lần, và phong trào kéo dài cho đến ngày 2 tháng 9 năm 1934 mới quyết định dừng lại.[^2] Dù không đạt được một Hội đồng lập pháp Đài Loan, nhưng câu hỏi "Ai có thể đại diện cho người Đài Loan" đã đi từ phòng nghiên cứu đến ký túc xá sinh viên, rồi vào trung tâm các cơ quan của Đế quốc.
+Ngày 30 tháng 1 năm 1921, Lâm Hiến Đường, Diệp Vinh Chung cùng 178 du học sinh Đài Loan tại Đông Kinh đã trình đơn khiếu nại yêu cầu thành lập Nghị viện Đài Loan lần đầu tiên tại Nghị viện Đế quốc Nhật Bản.[^1] Văn kiện này sau đó được trình lên mười lăm lần, phong trào kéo dài đến ngày 2 tháng 9 năm 1934 mới quyết định dừng lại.[^2] Nó không mang lại một Nghị viện Đài Loan, nhưng đã đưa vấn đề "ai có thể đại diện cho người Đài Loan" từ bàn thư và ký túc xá du học sinh thẳng vào trung tâm thể chế của Đế quốc.
 
-> **Tóm tắt 30 giây:** Ngày 30 tháng 1 năm 1921, 178 người gửi tờ cầu nguyện lần thứ nhất tới Nhật Bản Quốc hội. Trong mười bốn năm, nhóm cầu nguyện nộp mười lăm lần, trải qua việc thành lập Hội Văn hóa Đài Loan, sự kiện trấn trở năm 1923, sự chia rẽ đường lâm thực năm 1927, cùng với sự kiểm duyệt và chuyển hành của Báo Đài Loan.[^1] [^2] Năm 1934, phong trào cầu nguyện không đạt được Hội đồng lập pháp Đài Loan, nhưng lại để lại một bộ công cụ chính trị để viết lại những mâu thuẫn của sự thuộc địa, rồi giao cho các tổ chức, báo chí và tranh luận công cộng xử lý lại.
+> **Tóm tắt 30 giây:** Ngày 30 tháng 1 năm 1921, 178 người trình đơn khiếu nại lần đầu vào Nghị viện Đế quốc Nhật Bản. Trong mười bốn năm, đoàn khiếu nại đã trình đơn mười lăm lần, trải qua việc Hội Văn hóa Đài Loan thành lập, Sự kiện Trị cảnh năm 1923, chia rẽ đường lối chính trị năm 1927, cũng như việc 《Báo Dân Đài Loan》 bị kiểm duyệt và chuyển về phát hành tại Đài Loan.[^1] [^2] Năm 1934, phong trào khiếu nại không giành được Nghị viện Đài Loan, nhưng để lại một bộ kỹ thuật chính trị biến những mâu thuẫn của thống trị thực dân thành pháp lý, sau đó giao cho các tổ chức, báo chí và công luận xử lý lặp lại.
 
-![1924 năm đoàn kết trào cầu nguyện Đài Loan tới Tokyo](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![Đoàn khiếu nại Nghị viện Đài Loan năm 1924 đến Tokyo](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Ảnh: Năm 1924, đoàn kết trào cầu nguyện Đài Loan tới Tokyo chụp ảnh cùng sinh viên Đài Loan đang đón chờ. Wikimedia Commons, Public domain._ [^10]
+_Hình ảnh: Đoàn khiếu nại Nghị viện Đài Loan năm 1924 đến Tokyo, chụp ảnh lưu niệm cùng du học sinh Đài Loan đến đón. Wikimedia Commons, Public domain._ [^10]
 
 ## Đừng ngay lập tức tránh khỏi Luật 63: Lín Thành Lợi đưa vấn đề về Hội đồng lập pháp
 

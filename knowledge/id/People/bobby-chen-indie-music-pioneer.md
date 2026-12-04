@@ -1,14 +1,14 @@
 ---
-title: 'Chen Sheng: Dari Changhua, Album Perdana 1988, Tiga Puluh Tahun Konser Malam Tahun Baru Adalah Kartu Nama Jangannya'
-description: 'Lahir 29 Oktober 1958 di Hsi-chou, Kabupaten Changhua, Chen Sheng adalah penyanyi kreator paling berkarakter dalam musik independen Taiwan. Tahun 1988 merilis album perdana 《Surga yang Penuh Sesak》, sejak 1994 menggelar konser malam tahun baru berturut-turut, menjadi ritual tahunan malam terakhir industri musik Taiwan. Tahun 2020 pasca operasi kanker mulut kembali ke panggung, 2025 ke-31 "Gelombang Besar" tetap hadir.'
+title: 'Chen Sheng: Berawal dari Changhua, Album Pertama 1988, Konser Tahun Baru Selama Tiga Dekade Adalah Kartu Nama Dunia Musiknya'
+description: 'Penyanyi penulis lagu yang berasal dari Xizhou, Changhua, merilis album pertamanya "Crowded Paradise" pada tahun 1988 dan membangun posisinya di industri musik Taiwan melalui folk rock serta lirik yang puitis. Sejak tahun 1994, ia telah menyelenggarakan konser tahun baru selama tiga puluh tahun berturut-turut, dengan prinsip tetap bernyanyi pada saat emosi lagu tepat, bukan sekadar menghitung mundur tepat tengah malam. Setelah kembali ke panggung pasca operasi kanker mulut pada tahun 2020, konser tahun baru ke-31 bertajuk "Big Wave" pada tahun 2025 menampilkan aksi bermain musik sambil bernyanyi secara solo untuk pertama kalinya dalam 22 tahun, menjadikan malam terakhir setiap tahun sebagai ritual tahunan yang tak tergantikan di industri musik Taiwan.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Musik',
     'Musik Independen',
-    'Penyanyi Kreator',
-    'Konser Malam Tahun Baru',
+    'Penyanyi Penulis Lagu',
+    'Konser Tahun Baru',
     'Folk',
     'Rock',
   ]
@@ -19,10 +19,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/陳昇.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:62dd044f9d1285a1'
 sourceBodyHash: 'sha256:b39a89251e94292a'
-translatedAt: '2026-08-03T21:46:29+08:00'
+translatedAt: '2026-11-29T04:43:11.096779+00:00'
 ---
 
 # Chen Sheng: Dari Changhua, Album Perdana 1988, Tiga Puluh Tahun Konser Malam Tahun Baru Adalah Kartu Nama Jangannya

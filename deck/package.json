@@ -1,0 +1,20 @@
+{
+  "name": "taiwan-md-deck",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Taiwan.md 介紹簡報（open-slide）。建置結果放在 ../public/deck/，網址 https://taiwan.md/deck/",
+  "scripts": {
+    "dev": "open-slide dev",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@open-slide/core": "^2.6.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5"
+  }
+}

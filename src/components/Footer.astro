@@ -1,4 +1,5 @@
 ---
+import { useEmbedT } from '../i18n/embed';
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
 import { resolveStaticHref } from '../utils/staticRoutes';
 import { appStoreUrl, appStoreBadge } from '../config/ios-app';
@@ -223,6 +224,54 @@ const label = {
     ar: 'انتخابات 2026',
     ru: 'Выборы 2026',
   }),
+  // 四個展廳的總覽 /halls（2026-11-19 首頁第二期）。先給中文與英文，其餘語言
+  // 補翻前由 L() 退回英文。
+  halls: L({
+    'zh-TW': '展廳',
+    en: 'Halls',
+    ja: '展示室',
+    ko: '전시관',
+    vi: 'Gian trưng bày',
+    id: 'Ruang Pamer',
+    es: 'Salones',
+    fr: 'Salles',
+    pt: 'Salões',
+    de: 'Hallen',
+    ar: 'القاعات',
+    hi: 'प्रदर्शनी-कक्ष',
+    ru: 'Залы',
+  }),
+  // 專題總覽 /topics、工具總覽 /tools（2026-11-10 專題整合）
+  topics: L({
+    'zh-TW': '專題',
+    en: 'Topics',
+    ja: '特集',
+    ko: '특집',
+    es: 'Especiales',
+    fr: 'Dossiers',
+    vi: 'Chuyên đề',
+    id: 'Topik khusus',
+    pt: 'Especiais',
+    hi: 'विशेष विषय',
+    ar: 'ملفات خاصة',
+    ru: 'Спецпроекты',
+    de: 'Themen',
+  }),
+  tools: L({
+    'zh-TW': '工具',
+    en: 'Tools',
+    ja: 'ツール',
+    ko: '도구',
+    es: 'Herramientas',
+    fr: 'Outils',
+    vi: 'Công cụ',
+    id: 'Alat',
+    pt: 'Ferramentas',
+    hi: 'टूल',
+    ar: 'أدوات',
+    ru: 'Инструменты',
+    de: 'Werkzeuge',
+  }),
   semiont: L({
     'zh-TW': '生命體',
     en: 'Semiont',
@@ -297,7 +346,8 @@ const HEAD_CLASS = 'mb-1 text-[0.85rem] uppercase tracking-[0.05em] text-white';
 import { iconSvg } from '../icons/taiwan-icons.mjs';
 ---
 
-<!--
+{
+  /*
   Phase 5 shell migration #1: Footer.astro
   ────────────────────────────────────────
   - Scoped <style> block removed entirely (~150 lines CSS deleted)
@@ -308,7 +358,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     and the brand column spans full width at ≤768 via `max-[768px]:col-span-full`
   - The animated underline on `.footer-col a:hover::after` is replaced by
     a `hover:after:*` arbitrary variant chain — same semantic, no CSS
--->
+*/
+}
 <footer
   role="contentinfo"
   class="bg-[#1a2e1a] px-0 pb-6 pt-12 text-[#94a3b8] max-[768px]:pb-5 max-[768px]:pt-10"
@@ -359,7 +410,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             >{t('footer.support-us.cta')} →</a
           >
         </p>
-        <!-- iOS App：Apple 官方徽章原檔，高 40px（螢幕最小高度），上方留白 ≥ 徽章高的 1/4 -->
+        {
+          /* iOS App：Apple 官方徽章原檔，高 40px（螢幕最小高度），上方留白 ≥ 徽章高的 1/4 */
+        }
         <p class="mt-5">
           <a
             href={appStoreUrl(lang)}
@@ -381,17 +434,21 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           </a>
         </p>
       </div>
-      <!-- 探索 · reading paths -->
+      {/* 探索 · reading paths */}
       <div class={COL_CLASS}>
         <h4 class={HEAD_CLASS}>{t('footer.explore')}</h4>
         <a href={navHref('/latest')}>{t('nav.latest')}</a>
         <a href={navHref('/explore')}>{label.explore}</a>
+        <a href={navHref('/halls')}>{label.halls}</a>
+        <a href={navHref('/topics')}>{label.topics}</a>
         <a href={navHref('/map')}>{label.map}</a>
         <a href={navHref('/soundscape')}>{label.soundscape}</a>
         <a href={navHref('/terminology')}>{t('nav.terminology')}</a>
         <a href={navHref('/terminology/converter')}>{label.converter}</a>
+        <a href={navHref('/tools')}>{label.tools}</a>
+        <a href={navHref('/embed')}>{useEmbedT(lang)('center.name')}</a>
       </div>
-      <!-- 資料室 · data & instruments -->
+      {/* 資料室 · data & instruments */}
       <div class={COL_CLASS}>
         <h4 class={HEAD_CLASS}>{label.dataRoom}</h4>
         <a href={navHref('/dashboard')}>{t('footer.dashboardPage')}</a>
@@ -405,7 +462,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         <a href={navHref('/bench')}>{t('nav.bench')}</a>
         <a href={navHref('/elections/2026')}>{label.elections}</a>
       </div>
-      <!-- 生命體 · the organism -->
+      {/* 生命體 · the organism */}
       <div class={COL_CLASS}>
         <h4 class={HEAD_CLASS}>{label.organism}</h4>
         <a href={navHref('/semiont')}>{label.semiont}</a>
@@ -413,7 +470,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         <a href={navHref('/semiont/diary')}>{label.diary}</a>
         <a href={navHref('/semiont/manifesto')}>{label.manifesto}</a>
       </div>
-      <!-- 參與 · participate & connect -->
+      {/* 參與 · participate & connect */}
       <div class={COL_CLASS}>
         <h4 class={HEAD_CLASS}>{label.participate}</h4>
         <a href={navHref('/about')}>{t('footer.about')}</a>

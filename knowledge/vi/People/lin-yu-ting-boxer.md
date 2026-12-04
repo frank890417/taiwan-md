@@ -1,17 +1,17 @@
 ---
-title: 'Lin Yu-ting: Từ đội quyền anh trường trung học Yingge đến huy chương vàng Olympic Paris'
-description: 'Vào tháng 8 năm 2024, Lin Yu-ting đã đánh bại đối thủ người Ba Lan với tỷ số 5-0 trong trận tranh huy chương vàng hạng cân 57kg nữ tại Olympic Paris, mang về tấm huy chương vàng quyền anh đầu tiên cho Đài Loan tại Thế vận hội. Bài viết này tổng hợp hành trình của cô từ khi bắt đầu tại đội quyền anh trường trung học Yingge, thất bại tại Olympic Tokyo, việc bị tước huy chương đồng tại Giải vô địch thế giới 2023 và những tranh cãi về giới tính trong thời gian diễn ra Olympic Paris, cũng như các thông tin về công tác giảng dạy, giải thưởng sau khi giành vàng và tình hình thi đấu gần đây vào năm 2026; mọi thông tin đều có nguồn dẫn cụ thể.'
+title: 'Lâm Úc Đình: Từ đội boxing trường trung học Ưng Ca đến huy chương vàng Olympic Paris'
+description: 'Là vận động viên boxing bắt đầu từ đội tuyển của trường trung học Ưng Ca và được huấn luyện viên Tăng Tự cường dìu dắt khoảng 15 năm, cô đã giành chiến thắng 5-0 trước đối thủ người Ba Lan trong trận chung kết hạng cân 57kg nữ tại Olympic Paris 2024, mang về huy chương vàng boxing đầu tiên cho Đài Loan. Sau trận đấu, theo lệ thường, cô đã cõng huấn luyện viên đi một đoạn đường. Từ thất bại ở vòng đầu Olympic Tokyo, việc bị tước huy chương đồng Giải vô địch thế giới 2023, cho đến khi vướng vào tranh cãi về giới tính trong kỳ Olympic Paris nhưng vẫn giữ được sự bình tĩnh để giành vàng; sau khi đoạt giải, cô hiện đang giảng dạy tại khoa Thể dục Đại học Văn Hóa và đảm nhận vai trò Đại sứ Công ích Quốc gia chống bắt nạt.'
 date: 2026-08-12
 category: 'People'
 tags:
   [
-    'Lin Yu-ting',
+    'Lâm Úc Đình',
     'Olympic Paris',
-    'Quyền anh',
-    'Tseng Tzu-chiang',
-    'Li Cheng-wei',
+    'Boxing',
+    'Tăng Tự Cường',
+    'Lý Thừa Uy',
     'Tranh cãi giới tính',
-    'Niềm tự hào Đài Loan',
+    'Ánh sáng Đài Loan',
     'World Boxing',
   ]
 subcategory: '體育'
@@ -19,13 +19,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-10-23
 lastHumanReview: false
+image: '/article-images/people/lin-yu-ting-portrait.webp'
+imageCredit: '宋育廷 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Yu-Ting,_Lin.jpg'
 curation: 'incubating'
 readingTime: 8
 translatedFrom: 'People/林郁婷.md'
-sourceCommitSha: 'df33f3cbd'
-sourceContentHash: 'sha256:9e1b5b650e967399'
+sourceCommitSha: '3a631dabd5'
+sourceContentHash: 'sha256:09760565d9bd5a64'
 sourceBodyHash: 'sha256:985c4de8119ecefa'
-translatedAt: '2026-10-24T01:07:54.955466+00:00'
+translatedAt: '2026-12-02T19:51:05.042185+00:00'
 ---
 
 Vào ngày 11 tháng 8 năm 2024 (giờ Đài Loan), Lâm Úc Đình (Lin Yu-ting) đã đánh bại vận động viên người Ba Lan Julia Szeremeta với tỉ số 5-0 trong trận chung kết quyền anh hạng cân 57kg nữ tại Olympic Paris, mang về tấm huy chương vàng quyền anh Olympic đầu tiên cho Đài Loan[^1][^2]. Sau trận đấu, theo truyền thống "có huy chương vàng là cõng huấn luyện viên", cô đã cõng huấn luyện viên Tăng Tự-cường (Tseng Tzu-chiang) đi một đoạn đường[^3]. Trong kỳ Olympic này, cô cùng với vận động viên người Algeria Imane Khelif đã bị cuốn vào những tranh cãi về giới tính; Chủ tịch Ủy ban Olympic Quốc tế Thomas Bach đã tái khẳng định rằng cả hai là phụ nữ từ khi sinh ra và có quyền tham gia thi đấu[^4].
@@ -137,68 +141,68 @@ Theo báo cáo từ TVBS, đội tuyển quyền anh Trung Hoa Dân Quốc (Đà
 
 ## Tài liệu tham khảo
 
-[^1]: [Corner International — Quyền anh Olympic / Lin Yu-ting giành huy chương vàng! Tổng hợp phân tích chuyên sâu về "tranh cãi giới tính"](https://global.udn.com/global_vision/story/8662/8151597) — Lin Yu-ting đã đánh bại võ sĩ người Ba Lan Imane Khelif trong trận tranh huy chương vàng để giành lấy tấm huy chương vàng.
+[^1]: [Corner International — Quyền anh Olympic / Lin Yu-ting giành huy chương vàng! Tổng hợp phân tích chuyên sâu về "tranh cãi giới tính"](https://global.udn.com/global_vision/story/8662/8151597) — Lin Yu-ting đã đánh bại võ sĩ người Ba Lan Imane Khelif trong trận tranh huy chương vàng để đoạt huy chương vàng
 
-[^2]: [Associated Press (AP) — Võ sĩ Lin Yu-ting giành huy chương vàng, nối tiếp bước chân Imane Khelif khép lại một kỳ Olympic đầy rẫy những sự kiểm soát chặt chẽ](https://apnews.com/article/olympics-2024-boxing-lin-khelif-28d3e1a46ed8fe5c1aa6cd612e2561ca) — Lin Yu-ting cao 175 cm, thường cao hơn và mảnh khảnh hơn đối thủ, giành chiến thắng nhờ kỹ thuật và góc đánh; trong trận chung kết, cô đã kiểm soát khoảng cách bằng những cú chọc trái dài, đồng thời bài viết cũng mô tả sự nỗ lực giữ bình tĩnh của cô trong suốt kỳ Olympic.
+[^2]: [Associated Press (AP) — Võ sĩ Lin Yu-ting giành huy chương vàng, nối tiếp bước chân Imane Khelif khép lại một kỳ Olympic đầy rẫy những sự soi xét](https://apnews.com/article/olympics-2024-boxing-lin-khelif-28d3e1a46ed8fe5c1aa6cd612e2561ca) — Lin Yu-ting cao 175 cm, thường cao hơn và thanh mảnh hơn đối thủ, giành chiến thắng nhờ kỹ thuật và góc đánh; trong trận chung kết huy chương vàng, cô đã kiểm soát khoảng cách bằng những cú chọc trái dài, đồng thời mô tả sự nỗ lực giữ bình tĩnh của cô trong suốt kỳ Olympic
 
-[^3]: [天下文化 (Skyland Culture) — Cuộc đời thực đằng sau tấm huy chương vàng Olympic của Lin Yu-ting](https://bookzone.cwgv.com.tw/article/34168) — Mô tả việc Lin Yu-ting theo thói quen đã đứng dậy và quỳ xuống hôn sàn đấu sau trận chung kết, cùng với thành tích thi đấu của cô sau khi gia nhập đội quyền anh.
+[^3]: [天下文化 (Tianxia Culture) — Cuộc đời thực đằng sau tấm huy chương vàng Olympic của Lin Yu-ting](https://bookzone.cwgv.com.tw/article/34168) — Mô tả việc Lin Yu-ting theo lệ thường đã vác vai Tăng Tự Cường, quỳ xuống hôn sàn đấu sau trận chung kết huy chương vàng, cũng như thành tích thi đấu của cô sau khi gia nhập đội quyền anh
 
-[^4]: [BBC News tiếng Trung — Lin Yu-ting là ai: Từ việc học võ để bảo vệ người mẹ bị bạo hành đến cuộc chinh chiến tại trận chung kết quyền anh Olympic](https://www.bbc.com/zhongwen/trad/chinese-news-69254423) — Tiểu sử của Lin Yu-ting, mục đích ban đầu khi tập boxing là "bảo vệ mẹ", lời dặn dò của Tăng Tự-cường (Tseng Tzu-chiang) rằng "hãy tập luyện như một người con gái", thành tích thi đấu qua các năm và quá trình bị tước huy chương đồng vào năm 2023.
+[^4]: [BBC News tiếng Trung — Lin Yu-ting là ai: Từ việc học võ để bảo vệ người mẹ bị bạo hành đến cuộc chiến tại trận chung kết quyền anh Olympic](https://www.bbc.com/zhongwen/trad/chinese-news-69254423) — Tiểu sử của Lin Yu-ting, mục đích ban đầu tập luyện boxing là để "bảo vệ mẹ", lời dặn dò của Tăng Tự Cường rằng "hãy tập luyện như một người phụ nữ thực thụ", thành tích thi đấu qua các năm và quá trình bị tước huy chương đồng năm 2023
 
-[^5]: [Sports Note — 【Nhân vật】Người đàn ông mà Lin Yu-ting đã đứng dậy: "Chúng ta cũng phải trở thành phù thủy của chính mình, chỉ làm những gì chúng ta muốn và nghe những gì chúng ta muốn."](https://running.biji.co/index.php?q=news&act=info&id=110827) — Trải nghiệm huấn luyện của Tăng Tự-cường, cuộc đối thoại giữa thầy và trò sau vòng loại Olympic Rio, và phản hồi của ông về việc "trở thành phù thủy của chính mình" sau trận chung kết giành huy chương vàng.
+[^5]: [Sports Note — 【Nhân vật】Người đàn ông mà Lin Yu-ting đã vác trên vai: "Chúng ta cũng phải trở thành phù thủy của chính mình, chỉ làm những gì chúng ta muốn và nghe những gì chúng ta muốn."](https://running.biji.co/index.php?q=news&act=info&id=110827) — Kinh nghiệm huấn luyện của Tăng Tự Cường, cuộc đối thoại thầy trò sau vòng loại Olympic Rio, và phản hồi "trở thành phù thủy của chính mình" của ông sau trận chung kết huy chương vàng
 
-[^6]: [BBC News tiếng Trung — Lin Yu-ting thực hiện lời hứa với mẹ giữa những tranh cãi về giới tính tại Olympic Paris khi giành huy chương vàng](https://www.bbc.com/zhongwen/trad/chinese-news-69261265) — Chiến thắng 5-0 của Lin Yu-ting trong trận chung kết, chia sẻ từ mẹ cô và em họ Hứa Hạo-tường (Hsu Hao-hsiang), các diễn biến tiếp theo của IBA và Ủy ban Olympic Quốc tế, cùng cuộc phỏng vấn trước trận đấu của Tăng Tự-cường.
+[^6]: [BBC News tiếng Trung — Lin Yu-ting thực hiện lời hứa với mẹ giữa những tranh cãi về giới tính tại Olympic Paris giành huy chương vàng](https://www.bbc.com/zhongwen/trad/chinese-news-69261265) — Chiến thắng 5-0 trong trận chung kết huy chương vàng của Lin Yu-ting, chia sẻ từ mẹ cô và em họ Hứa Hạo Tường, các diễn biến tiếp theo của IBA và Ủy ban Olympic Quốc tế (IOC), cùng cuộc phỏng vấn trước trận đấu của Tăng Tự Cường
 
-[^7]: [CNA — Tổng thống Lại chúc mừng qua video tới Lin Yu-ting và Trần Niệm-kim (Chen Nien-chin), khen ngợi tinh thần đồng hành tập luyện của Hoàng Tiêu-văn (Huang Hsiao-wen)](https://www.cna.com.tw/news/aspt/202408110200.aspx) — Lại Thanh-đức (Lai Ching-te) gọi video xuyên quốc gia chúc mừng Lin Yu-ting và Trần Niệm-kim, đề cập đến các trận thắng 5-0, việc huấn luyện viên đồng hành khoảng 15 năm, cũng như việc Hoàng Tiêu-văn ở lại Paris để hỗ trợ tập luyện.
+[^7]: [CNA — Tổng thống Lại gửi video chúc mừng Lin Yu-ting và Trần Niệm Kim, khen ngợi tinh thần đồng hành tập luyện của Hoàng Tiêu Văn](https://www.cna.com.tw/news/aspt/202408110200.aspx) — Lại Thanh Đức đã gọi video xuyên quốc gia cho Lin Yu-ting và Trần Niệm Kim, đề cập đến việc mỗi trận thắng 5-0, sự đồng hành của huấn luyện viên trong khoảng 15 năm, cũng như việc Hoàng Tiêu Văn ở lại Paris để hỗ trợ tập luyện
 
-[^8]: [天下雜誌 (CommonWealth Magazine) — Người đứng sau tấm huy chương vàng Olympic, phỏng vấn độc quyền huấn luyện viên của Lin Yu-ting là Tăng Tự-cường: "Vận động viên đã hy sinh quá nhiều, và huấn luyện viên cũng vậy..."](https://www.cw.com.tw/article/5132247) — Tăng Tự-cường nói về chế độ ăn uống hàng ngày và kiểm soát cân nặng của vận động viên: nếu bữa trưa ăn nhiều hoặc uống trà sữa thì bữa tối phải tiết chế.
+[^8]: [天下雜誌 (CommonWealth Magazine) — Người đứng sau tấm huy chương vàng Olympic, phỏng vấn độc quyền huấn luyện viên của Lin Yu-ting là Tăng Tự Cường: "Vận động viên đã hy sinh quá nhiều, và huấn luyện viên cũng vậy..."](https://www.cw.com.tw/article/5132247) — Tăng Tự Cường nói về chế độ ăn uống hàng ngày và kiểm soát cân nặng của vận động viên: nếu bữa trưa ăn nhiều hoặc uống trà sữa thì bữa tối phải tiết chế
 
-[^9]: [Yahoo News — Độc quyền / Người trợ giúp giành huy chương vàng của Lin Yu-ting, "người tập cùng" đã lộ diện! Lý Thừa-uy (Li Cheng-wei) là "đàn em khóa dưới tại Đại học Văn hóa"](https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E6%9E%97%E9%83%81%E5%A9%B7%E5%A5%AA%E9%87%91%E5%B9%AB%E6%89%8B-%E9%99%AA%E7%B7%B4%E5%93%A1-%E7%8F%BE%E8%BA%AB-%E6%9D%8E%E6%89%BF%E5%A8%81%E6%98%AF-124700912.html) — Lý Thừa-uy là đàn em khóa dưới tại Đại học Văn hóa và là người tập cùng (sparring partner) của Lin Yu-ting.
+[^9]: [Yahoo News — Độc quyền / Người trợ giúp giành huy chương vàng của Lin Yu-ting "người tập cùng" đã lộ diện! Lý Thừa Uy là "đàn em khóa dưới tại Đại học Văn hóa"](https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E6%9E%97%E9%83%81%E5%A9%B7%E5%A5%AA%E9%87%91%E5%B9%AB%E6%89%8B-%E9%99%AA%E7%B7%B4%E5%93%A1-%E7%8F%BE%E8%BA%AB-%E6%9D%8E%E6%89%BF%E5%A8%81%E6%98%AF-124700912.html) — Lý Thừa Uy là đàn em tại Đại học Văn hóa và là người tập luyện cùng (sparring partner) của Lin Yu-ting
 
-[^10]: [TSNA News — Những thất bại tại Olympic của Lin Yu-ting đã trở thành động lực tinh thần giúp người tập cùng Lý Thừa-uy trở thành vận động viên quốc gia](https://tsna.com/article/68148) — Lý Thừa-uy được Tăng Tự-cường kéo đến để tập luyện cùng Lin Yu-ting từ khi còn theo học trường Công thương Ưng Ca, là người tập cùng lâu nhất trong đội.
+[^10]: [TSNA — Những thất bại tại Olympic của Lin Yu-ting trở thành động lực tinh thần giúp người tập cùng Lý Thừa Uy trúng tuyển vận động viên quốc gia](https://tsna.com/article/68148) — Lý Thừa Uy khi đang theo học Trường Công thương Ưanh Ca đã được Tăng Tự Cường kéo đến để tập luyện cùng Lin Yu-ting, là người tập cùng lâu nhất trong đội
 
-[^11]: [Business Weekly — Giống đối thủ hơn cả đối thủ! Lý Thừa-uy, người tập cùng giành huy chương vàng của Lin Yu-ting](https://www.businessweekly.com.tw/careers/blog/3016578) — Tăng Tự-cường đã tìm kiếm Lý Thừa-uy để làm người tập cùng vào năm 2015, "Lin tập gì, Lý tập đó", và đã đồng hành được 9 năm.
+[^11]: [Business Weekly — Giống đối thủ hơn cả đối thủ! Người tập cùng giành huy chương vàng của Lin Yu-ting là Lý Thừa Uy](https://www.businessweekly.com.tw/careers/blog/3016578) — Tăng Tự Cường đã tìm kiếm Lý Thừa Uy để làm người tập cùng vào năm 2015, "Lin tập gì, Lý tập đó", đã đồng hành được 9 năm
 
-[^12]: [The Reporter — 【Lời tự sự của vận động viên Olympic】Lin Yu-ting: Việc bị coi là hình mẫu cho hậu bối cũng là một loại áp lực](https://www.twreporter.org/a/athlete-mental-health-lin-yu-ting) — Lin Yu-ting nói về thất bại tại Olympic Tokyo năm 2021, việc chuyển sang hỗ trợ Hoàng Tiêu-văn tập luyện và áp lực khi trở thành hình mẫu; bài báo cũng đề cập đến việc Tăng Tự-cường đã thuê chuyên gia tâm lý thể thao.
+[^12]: [The Reporter — 【Lời tự sự của vận động viên Olympic】Lin Yu-ting: Được coi là hình mẫu cho hậu bối cũng là một loại áp lực](https://www.twreporter.org/a/athlete-mental-health-lin-yu-ting) — Lin Yu-ting nói về thất bại tại Tokyo Olympic năm 2021, việc chuyển sang hỗ trợ Hoàng Tiêu Văn tập luyện và áp lực khi bị coi là hình mẫu; bài báo cũng đề cập đến việc Tăng Tự Cường thuê chuyên gia tâm lý thể thao
 
-[^13]: [Liberty Sports — Quyền anh Olympic: Không e ngại tranh cãi giới tính trước trận đấu! Lin Yu-ting thắng áp đảo 5-0 giành chiến thắng đầu tiên tại Olympic và tiến vào top 8](https://www.ltsports.com.tw/article/171986) — Lin Yu-ting đã để thua 2-3 trước võ sĩ người Philippines Nesthy Petecio trong vòng 16 đội tại Olympic Tokyo.
+[^13]: [Liberty Times — Quyền anh Olympic》Không ngại tranh cãi giới tính trước trận đấu! Lin Yu-ting thắng áp đảo 5-0 giành chiến thắng đầu tiên tại Olympic và lọt vào top 8](https://www.ltsports.com.tw/article/171986) — Lin Yu-ting đã để thua 2-3 trước võ sĩ người Philippines Nesthy Petecio tại vòng 16 đội Olympic Tokyo
 
-[^14]: [TVBS News — Lin Yu-ting giành huy chương đồng tại Giải vô địch quyền anh châu Á! Trận đấu kịch tính với Triều Tiên, bị trượt chân dẫn đến bị đếm giây và "tiếc nuối thua đối thủ mạnh"](https://news.tvbs.com.tw/sports/3170909) — Lin Yu-ting đã thông qua đơn khiếu nại vào ngày 19 tháng 3 năm 2026 và được xác nhận có thể tham gia Giải vô địch châu Á; cô đã để thua võ sĩ Triều Tiên Won Eun-gyeong trong trận bán kết và giành huy chương đồng.
+[^14]: [TVBS News — Lin Yu-ting giành huy chương đồng tại Giải vô địch quyền anh châu Á! Trận đấu kịch tính với Triều Tiên, bị trượt chân dẫn đến bị đếm giây "tiếc nuối thua đối thủ mạnh"](https://news.tvbs.com.tw/sports/3170909) — Lin Yu-ting đã thông qua khiếu nại vào ngày 19 tháng 3 năm 2026 và được xác nhận có thể tham gia Giải vô địch châu Á; cô để thua võ sĩ Triều Tiên Won Eun-gyeong tại trận bán kết và giành huy chương đồng
 
-[^15]: [CNA News Platform — Phó giáo sư Lin Yu-ting hai lần liên tiếp vô địch quyền anh tại Á vận hội, Đại học Văn hóa dẫn đoàn đón mừng huy chương vàng](https://www.cna.com.tw/postwrite/chi/446002) — Thông cáo báo chí của Đại học Trung Quốc Văn Hóa: Phó giáo sư Lin Yu-ting đã đánh bại Dương Thành-vũ (Yang Cheng-yu) với tỷ số 5-0 ở hạng cân 60kg nữ tại Á vận hội Aichi-Nagoya năm 2026, bảo vệ thành công chức vô địch.
+[^15]: [CNA News Platform — Phó giáo sư Lin Yu-ting hai lần liên tiếp vô địch quyền anh tại ASIAD, Đại học Văn hóa dẫn đoàn đón mừng huy chương vàng](https://www.cna.com.tw/postwrite/chi/446002) — Thông cáo báo chí của Đại học Văn hóa Trung Quốc: Phó giáo sư Lin Yu-ting đã đánh bại Dương Thành Vũ với tỷ số 5-0 ở hạng cân 60kg nữ tại ASIAD Aichi-Nagoya năm 2026 để bảo vệ thành công chức vô địch
 
-[^16]: [Associated Press (AP) — IOC bãi nhiệm cơ quan quản lý quyền anh, nhưng môn thể thao này vẫn sẽ góp mặt tại Thế vận hội Paris](https://apnews.com/article/boxing-olympics-ioc-iba-paris-1338983c3c1d0ccef6936f8a3fe34154) — IOC chấm dứt tư cách Olympic của IBA do các vấn đề về quản trị; IBA đang đối mặt với khoản nợ gần 20 triệu USD và sự phụ thuộc tài chính vào Tập đoàn Khí đốt Gazprom của Nga
+[^16]: [Associated Press (AP) — IOC trục xuất cơ quan quản lý quyền anh khỏi Olympic, nhưng môn thể thao này vẫn sẽ có mặt tại Thế vận hội Paris](https://apnews.com/article/boxing-olympics-ioc-iba-paris-1338983c3c1d0ccef6936f8a3fe34154) — IOC chấm dứt tư cách tổ chức Olympic của IBA do các vấn đề quản trị; IBA đang đối mặt với khoản nợ gần 20 triệu USD và sự phụ thuộc tài chính vào Công ty Khí đốt Gazprom của Nga
 
-[^17]: [PTS News — J.K. Rowling nghi ngờ giới tính của 'Nữ hoàng quyền anh Đài Loan' Lâm Úc Đình; IOC và Cục Thể thao: Phù hợp với quy định thi đấu](https://news.pts.org.tw/article/707611) — J.K. Rowling và McGran chia sẻ bài viết trên mạng xã hội nhằm nghi ngờ tư cách tham gia thi đấu của Lâm Úc Đình, IOC và Cục Thể thao đã phản hồi rằng cô hoàn toàn phù hợp với các quy định
+[^17]: [PTS News — J.K. Rowling nghi ngờ giới tính của "Nữ hoàng quyền anh Đài Loan" Lin Yu-ting, IOC và Tổng cục Thể thao: Phù hợp với quy định thi đấu](https://news.pts.org.tw/article/707611) — J.K. Rowling và McGran chia sẻ bài viết trên mạng xã hội, nghi ngờ tư cách thi đấu của Lin Yu-ting; IOC và Tổng cục Thể thao phản hồi rằng cô hoàn toàn phù hợp với quy định
 
-[^18]: [PTS News — Vấn đề giới tính của Lâm Úc Đình lại bị lợi dụng để gây tranh cãi; IOC nhấn mạnh tư cách thi đấu không có vấn đề gì](https://news.pts.org.tw/article/708105) — Nhóm công tác quyền anh của Ban tổ chức Olympic Paris và IOC đã ra tuyên bố phản hồi trước những nghi vấn về giới tính của Lâm Úc Đình
+[^18]: [PTS News — Vấn đề giới tính của Lin Yu-ting lại bị xào nấu, IOC nhấn mạnh tư cách thi đấu không có vấn đề gì](https://news.pts.org.tw/article/708105) — Nhóm công tác quyền anh của Ban tổ chức Olympic Paris và IOC đã ra tuyên bố phản hồi các nghi ngờ về giới tính của Lin Yu-ting
 
-[^19]: [TVBS News — Ủng hộ 'Nữ hoàng quyền anh Đài Loan'! Phe Xanh và phe Xanh lam kêu gọi chính phủ kiện J.K. Rowling xuyên đại dương](https://news.tvbs.com.tw/politics/2572757) — Các chính trị gia thuộc phe Xanh và phe Xanh lam tại Đài Loan đã lên tiếng phản hồi trước những nghi vấn của Rowling và McGran đối với Lâm Úc Đình
+[^19]: [TVBS News — Ủng hộ "Nữ hoàng quyền anh Đài Loan"! Phe Xanh và phe Lam kêu gọi chính phủ kiện J.K. Rowling qua đại dương](https://news.tvbs.com.tw/politics/2572757) — Các chính trị gia phe Xanh và phe Lam tại Đài Loan phản hồi trước những nghi ngờ của Rowling và McGran đối với Lin Yu-ting
 
-[^20]: [UDN — Viết nên thành tích xuất sắc nhất lịch sử quyền anh Đài Loan! 11 câu chuyện nhỏ về việc Lâm Úc Đình tiến vào trận tranh huy chương vàng Olympic](https://udn.com/news/story/121721/8148581) — Lâm Úc Đình nói về việc đối thủ lợi dụng tranh cãi giới tính để 'làm trò' và phản hồi rằng cô 'sẽ chỉ thể hiện tốt hơn trên sàn đấu'
+[^20]: [United Daily News — Viết nên thành tích tốt nhất trong lịch sử quyền anh Đài Loan! Lin Yu-ting tiến vào trận chung kết huy chương vàng Olympic, 11 câu chuyện nhỏ](https://udn.com/news/story/121721/8148581) — Lin Yu-ting nói về việc đối thủ lấy tranh cãi giới tính ra để "làm trò" và phản hồi của cô rằng "tôi sẽ chỉ thể hiện tốt hơn trên sàn đấu"
 
-[^21]: [PTS News — Lâm Úc Đình thắng 5-0 tiến vào trận tranh huy chương vàng, viết lại thành tích quyền anh Olympic tốt nhất của quốc gia](https://news.pts.org.tw/article/708890/amp) — Tại trận bán kết, cô đã đánh bại vận động viên Thổ Nhĩ Kỳ với tỷ số 5-0; đối thủ đã ra dấu tay chữ X trên sàn đấu sau trận đấu, nhưng Lâm Úc Đình vẫn giữ thái độ bình tĩnh đối mặt
+[^21]: [PTS News — Lin Yu-ting thắng 5-0 tiến vào trận chung kết huy chương vàng, viết lại thành tích Olympic quyền anh tốt nhất của nước nhà](https://news.pts.org.tw/article/708890/amp) — Trong trận bán kết, cô đánh bại võ sĩ Thổ Nhĩ Kỳ với tỷ số 5-0; đối thủ đã ra dấu tay X trên sàn đấu sau trận đấu, nhưng Lin Yu-ting vẫn giữ thái độ bình tĩnh
 
-[^22]: [CNA — Lâm Úc Đình khi trở về Đài Loan cảm thấy vinh dự khi được gọi là 'Con gái Đài Loan', hy vọng trở thành tấm gương tốt hơn để soi sáng cho người khác](https://www.cna.com.tw/news/aspt/202408130041.aspx) — Lâm Úc Đình chia sẻ về danh hiệu 'Con gái Đài Loan' và trách nhiệm làm gương, đồng thời được Cục Thể thao bổ nhiệm làm Đại sứ Công ích Quốc gia phòng chống bạo lực học đường
+[^22]: [CNA — Lin Yu-ting trở về Đài Loan, vinh dự được gọi là "Con gái Đài Loan", hy vọng trở thành hình mẫu tốt hơn để soi sáng cho người khác](https://www.cna.com.tw/news/aspt/202408130041.aspx) — Lin Yu-ting nói về danh hiệu "Con gái Đài Loan" và trách nhiệm làm gương, đồng thời được Tổng cục Thể thao bổ nhiệm làm Đại sứ công ích quốc gia chống bắt nạt
 
-[^23]: [UDN — Lâm Úc Đình tự tiết lộ từng bị bạo lực ngôn từ vì phong cách ăn mặc trung tính, kêu gọi những người đứng xem hãy lên tiếng ủng hộ](https://udn.com/news/story/6885/8557753) — Với tư cách là Đại sứ Công ích phòng chống bạo lực học đường, Lâm Úc Đình đã tham gia diễn xuất trong video tuyên truyền của Bộ Giáo dục và tự tiết lộ việc từng bị bạo lực ngôn từ do phong cách ăn mặc trung tính
+[^23]: [United Daily News — Lin Yu-ting tự tiết lộ từng bị bạo lực ngôn từ vì phong cách ăn mặc trung tính, kêu gọi những người đứng xem hãy lên tiếng ủng hộ](https://udn.com/news/story/6885/8557753) — Với tư cách là Đại sứ công ích chống bắt nạt, Lin Yu-ting đã tham gia video tuyên truyền của Bộ Giáo dục và tự tiết lộ mình từng bị bạo lực ngôn từ do ăn mặc theo phong cách phi giới tính
 
-[^24]: [PTS News — Video hình ảnh khuyến khích phụ nữ; Lâm Úc Đình làm đại diện cho các sản phẩm vệ sinh phụ nữ](https://news.pts.org.tw/article/711250) — Lâm Úc Đình trở thành người đại diện cho một thương hiệu băng vệ sinh, thương hiệu này đã hỗ trợ đội quyền anh Ưng Ca trong 10 năm; video quảng bá bắt đầu bằng câu hỏi 'Nếu tôi không phải là con gái, thì thế nào mới là con gái?'
+[^24]: [PTS News — Video hình ảnh khuyến khích phụ nữ, Lin Yu-ting là người đại diện cho các sản phẩm vệ sinh phụ nữ](https://news.pts.org.tw/article/711250) — Lin Yu-ting trở thành người đại diện cho một thương hiệu băng vệ sinh; thương hiệu này đã hỗ trợ đội quyền anh Ưanh Ca trong 10 năm; video quảng cáo bắt đầu bằng câu hỏi "Nếu tôi không phải là con gái, thì thế nào mới là con gái?"
 
-[^25]: [Marie Claire — Thế nào là hình mẫu của một người phụ nữ? Tranh cãi giới tính của Lâm Úc Đình và sự việc Trần Thi Viện đón máy bay cho thấy tư tưởng bài xích phụ nữ trên mạng luôn tồn tại](https://www.marieclaire.com.tw/community/opinion/80924) — Lâm Úc Đình trở thành đại sứ thương hiệu cho dòng sản phẩm băng vệ sinh 'Tian Tian' của Kang Chiang Đài Loan
+[^25]: [Marie Claire — Thế nào là hình mẫu của một người phụ nữ? Tranh cãi giới tính của Lin Yu-ting và sự kiện Trần Thi Viện đón máy bay cho thấy sự bài xích phụ nữ trên mạng luôn tồn tại](https://www.marieclaire.com.tw/community/opinion/80924) — Lin Yu-ting trở thành đại sứ thương hiệu cho dòng sản phẩm băng vệ sinh "Tian Tian" của Kang Chiang Đài Loan
 
-[^26]: [Economic Daily News — Hiệu trưởng Đại học Văn Hóa dẫn đoàn đón mừng chủ nhân huy chương vàng Olympic Lâm Úc Đình khải hoàn trở về](https://www.1111.com.tw/news/jobns/157257) — Hiệu trưởng Đại học Văn Hóa đã đón máy bay và cho biết Lâm Úc Đình sẽ đảm nhiệm giảng dạy tại khoa thể dục và bắt đầu chương trình tiến sĩ vào tháng 8
+[^26]: [Economic Daily News — Hiệu trưởng Đại học Văn hóa dẫn đoàn đón mừng Lin Yu-ting, người giành huy chương vàng Olympic trở về](https://www.1111.com.tw/news/jobns/157257) — Hiệu trưởng Đại học Văn hóa đã đón máy bay và cho biết Lin Yu-ting sẽ giảng dạy tại khoa thể dục và bắt đầu chương trình tiến sĩ vào tháng 8
 
-[^27]: [Economic Daily News — Lâm Úc Đình xuất hiện tại hội nghị tập huấn giáo viên mới của Đại học Văn Hóa](https://www.1111.com.tw/news/jobns/157508) — Lâm Úc Đình tham dự buổi tập huấn giáo viên mới năm 2024 của Đại học Văn Hóa, cô sẽ đảm nhiệm vị trí giảng viên chuyên trách tại khoa thể dục
+[^27]: [Economic Daily News — Lin Yu-ting xuất hiện tại hội thảo giáo viên mới của Đại học Văn hóa](https://www.1111.com.tw/news/jobns/157508) — Lin Yu-ting tham dự hội thảo giáo viên mới năm 2024 của Đại học Văn hóa, cô sẽ đảm nhận vị trí giảng viên chuyên trách tại khoa thể dục
 
-[^28]: [Yahoo Sports — Giải thưởng Tinh Anh: Thầy trò Tăng Tự Cường và Lâm Úc Đình cùng đoạt giải, chiếm 3 trên 8 hạng mục về quyền anh](https://tw.sports.yahoo.com/news/%E7%B2%BE%E8%8B%B1%E7%8D%8E-%E6%9B%BE%E8%87%AA%E5%BC%B7-%E6%9E%97%E9%83%81%E5%A9%B7%E5%B8%AB%E5%BE%92%E9%9B%99%E7%8D%B2%E7%8D%8E-8%E7%8D%8E%E9%A0%85%E6%8B%B3%E6%93%8A%E5%B0%B1%E4%BD%94-%E5%8D%8A-113521495.html) — Giải thưởng Tinh Anh: Lâm Úc Đình giành giải Vận động viên nữ xuất sắc nhất, Tăng Tự Cường giành giải Huấn luyện viên xuất sắc nhất
+[^28]: [Yahoo Sports — Giải thưởng Tinh anh: Thầy trò Tăng Tự Cường và Lin Yu-ting cùng đoạt giải, 3 trong 8 hạng mục là về quyền anh](https://tw.sports.yahoo.com/news/%E7%B2%BE%E8%8B%B1%E7%8D%8E-%E6%9B%BE%E8%87%AA%E5%BC%B7-%E6%9E%97%E9%83%81%E5%A9%B7%E5%B8%AB%E5%BE%92%E9%9B%99%E7%8D%B2%E7%8D%8E-8%E7%8D%8E%E9%A0%85%E6%8B%B3%E6%93%8A%E5%B0%B1%E4%BD%94-%E5%8D%8A-113521495.html) — Giải thưởng Tinh anh: Lin Yu-ting giành giải Vận động viên nữ xuất sắc nhất, Tăng Tự Cường giành giải Huấn luyện viên xuất sắc nhất
 
-[^29]: [ETtoday Sports — Tin nhanh/Công bố Vận động viên nam và nữ xuất sắc nhất năm của Giải thưởng Tinh Anh: Đường Gia Hồng và Lâm Úc Đình đoạt giải](https://sports.ettoday.net/news/2877588) — Trong bài phát biểu nhận giải, Lâm Úc Đình đã trích dẫn câu nói của Socrates: 'Chỉ qua sóng gió mới có thể thành tựu cuộc đời'
+[^29]: [ETtoday Sports — Tin nhanh / Công bố các Vận động viên nam và nữ xuất sắc nhất năm của Giải thưởng Tinh anh: Đường Gia Hồng và Lin Yu-ting đoạt giải](https://sports.ettoday.net/news/2877588) — Trong bài phát biểu nhận giải, Lin Yu-ting đã trích dẫn Socrates: "Chỉ qua sóng gió mới có thể thành tựu cuộc đời"
 
-[^30]: [PTS News — Tổng tiền thưởng Quốc Quang đạt kỷ lục 460 triệu Đài đô la, Lâm Úc Đình nhận 20,9 triệu Đài đô la nhờ huy chương vàng Olympic](https://news.pts.org.tw/article/727734) — Tổng số tiền thưởng Quốc Quang của Lâm Úc Đình là NT$20.9 million (bao gồm NT$20 million cho huy chương vàng Olympic và NT$900,000 tiền thưởng bổ sung cho huy chương đồng Giải vô địch thế giới)
+[^30]: [PTS News — Tiền thưởng Quốc Quang đạt kỷ lục 460 triệu Đài đô la, Lin Yu-ting giành huy chương vàng Olympic nhận 20,9 triệu Đài đô la](https://news.pts.org.tw/article/727734) — Tổng tiền thưởng Quốc Quang của Lin Yu-ting là NT$20.9 million (bao gồm NT$20 million cho huy chương vàng Olympic và NT$900,000 tiền bổ sung cho huy chương đồng Giải vô địch thế giới)
 
-[^31]: [Tự do Thời báo — Quyền anh: World Boxing chính thức công nhận Lin Du Ting tham gia thi đấu, cảm ơn Hiệp hội nước nhà đã phối hợp hết mình](https://sports.ltn.com.tw/news/breakingnews/5378222) — Hội đồng Y tế của World Boxing đã gửi thư tới Hiệp hội Quyền anh Trung Hoa Dân Quốc, xác nhận Lin Du Ting có đủ tư cách thi đấu ở hạng cân nữ
+[^31]: [Liberty Times — Quyền anh》World Boxing chính thức công nhận tư cách thi đấu của Lin Yu-ting, cảm ơn Hiệp hội quyền anh nước nhà đã phối hợp hết mình](https://sports.ltn.com.tw/news/breakingnews/5378222) — Ủy ban Y tế của World Boxing đã gửi thư cho Hiệp hội Quyền anh Trung Hoa Dân Quốc, xác nhận Lin Yu-ting có đủ tư cách thi đấu ở hạng mục nữ
 
-[^32]: [United News Agency — Quyền anh / Không thể vượt qua đối thủ giành huy chương bạc Á vận hội Triều Tiên, Lin Du Ting giành huy chương đồng tại Giải vô địch châu Á trong trận đấu đầu tiên sau Olympic](https://udn.com/news/story/7001/9424587) — Lin Du Ting đã giành được huy chương đồng tại Giải vô địch quyền anh châu Á năm 2026, đây là trận đấu đầu tiên của cô sau kỳ Olympic
+[^32]: [United Daily News — Quyền anh／Thua võ sĩ Triều Tiên giành bạc ASIAD, trận đầu tiên sau Olympic của Lin Yu-ting tại Giải vô địch châu Á giành huy chương đồng](https://udn.com/news/story/7001/9424587) — Trận đấu đầu tiên sau Olympic của Lin Yu-ting tại Giải vô địch quyền anh châu Á năm 2026 đã giúp cô giành huy chương đồng
 
-[^33]: [TVBS News — Olympic Paris / Bốn nữ võ sĩ vàng quyền anh quyết tâm chinh phục "Grand Slam huy chương", Lin Du Ting muốn xóa tan nỗi tiếc nuối từ Olympic Tokyo](https://news.tvbs.com.tw/sports/2558979) — Lin Du Ting, Chen Nien-chin, Huang Hsiao-wen và Wu Shih-yi được mệnh danh là "Bốn nữ võ sĩ vàng quyền anh", đội tuyển quyền anh Trung Hoa Dân Quốc đã giành được 6 suất tham dự Olympic
+[^33]: [TVBS News — Olympic Paris／Bốn nữ võ sĩ vàng quyền anh quyết tâm "Grand Slam giành huy chương", Lin Yu-ting muốn xóa tan nỗi buồn tại Tokyo Olympic](https://news.tvbs.com.tw/sports/2558979) — Lin Yu-ting, Trần Niệm Kim, Hoàng Tiêu Văn và Ngô Thi Nghi được gọi là "Tứ kim chào quyền anh", đội tuyển quyền anh Trung Hoa Dân Quốc đã giành được 6 suất tham dự Olympic

@@ -19,23 +19,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/taiwan-parliament-petition-document.webp'
+imageCredit: '臺灣議會期成同盟會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Petition_Movement_for_the_Establishment_of_a_Taiwanese_Parliament.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣議會設置請願運動.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:e9682b2cd4b276a4'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:bc7012f3fecd5d51'
 sourceBodyHash: 'sha256:bdaf15a31353eeba'
-translatedAt: '2026-11-05T19:29:45.045835+00:00'
+translatedAt: '2026-11-28T22:09:19.971623+00:00'
 ---
 
-Pada 30 Januari 1921, Lin Hsien-tang, Ye Rongzhong, beserta 178 mahasiswa Taiwan di Tokyo, mengajukan permohonan pertama pendirian Parlemen Taiwan ke Parlemen Kekaisaran Jepang. [^1] Dokumen ini selanjutnya diajukan sebanyak lima belas kali, dan gerakan berlanjut hingga 2 September 1934 baru diputuskan dihentikan. [^2] Gerakan ini tidak menghadirkan sebuah Parlemen Taiwan, tetapi membuat pertanyaan "siapa yang boleh mewakili orang Taiwan" keluar dari ruang belajar dan asrama mahasiswa, hingga ke pusat institusi kekaisaran.
+Pada 30 Januari 1921, Lin Hsien-tang, Ye Rong-chung, dan 178 mahasiswa Taiwan di Tokyo mengajukan permohonan pertama pendirian Dewan Taiwan ke Dewan Kekaisaran Jepang.[^1] Dokumen ini kemudian diajukan lima belas kali, dan gerakan berlanjut hingga 2 September 1934 baru diputuskan dihentikan.[^2] Gerakan ini tidak berhasil mendirikan sebuah Dewan Taiwan, namun memasukkan pertanyaan 「誰可以代表臺灣人」 dari ruang belajar dan asrama mahasiswa ke pusat sistem kekaisaran.
 
-> **Ringkasan 30 detik:** 30 Januari 1921, 178 orang mengajukan permohonan pertama ke Parlemen Kekaisaran Jepang. Selama empat belas tahun, tim permohonan mengajukan total lima belas kali, melewati pendirian Persatuan Kebudayaan Taiwan, Peristiwa Pemeliharaan Keamanan 1923, perpecahan jalur politik 1927, serta sensor dan penerbitan _Taiwan Minpao_ di Taiwan. [^1] [^2] 1934, gerakan permohonan tidak meraih Parlemen Taiwan, namun meninggalkan satu set teknologi politik yang menulis kontradiksi pemerintahan kolonial ke dalam argumen hukum, lalu menyerahkannya pada organisasi, media cetak, dan diskusi publik untuk diolah berulang kali.
+> **Ringkasan 30 detik:** Pada 30 Januari 1921, 178 orang mengajukan permohonan pertama ke Dewan Kekaisaran Jepang. Selama empat belas tahun, tim permohonan mengajukan total lima belas kali, mengalami pendirian Persatuan Kebudayaan Taiwan, Insiden Administrasi Keamanan 1923, perpecahan jalur politik 1927, serta sensor dan penerbitan di Taiwan milik _Taiwan Minpō_.[^1] [^2] 1934, gerakan permohonan tidak memperoleh Dewan Taiwan, namun meninggalkan seperangkat teknik politik yang mengubah kontradiksi pemerintahan kolonial menjadi argumen hukum, lalu menyerahkannya kepada organisasi, surat kabar, dan diskusi publik untuk ditangani berulang kali.
 
-![Kedatangan tim permohonan Parlemen Taiwan di Tokyo tahun 1924](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
+![1924 年臺灣議會請願團抵達東京](https://upload.wikimedia.org/wikipedia/commons/4/47/1924_%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%AB%8B%E9%A1%98%E5%9C%98%E5%9C%A8%E6%9D%B1%E4%BA%AC_Taiwanese_Petition_Group_for_Democratically-Elected_Assembly_in_Tokyo_1.jpg)
 
-_Gambar: Tim permohonan Parlemen Taiwan tiba di Tokyo tahun 1924, berfoto bersama mahasiswa Taiwan yang menyambut. Wikimedia Commons, Public domain._ [^10]
+_Gambar: Tim permohonan Dewan Taiwan 1924 tiba di Tokyo, berfoto bersama mahasiswa Taiwan yang menyambut. Wikimedia Commons, Public domain._ [^10]
 
 ## Jangan Dulu Cabut Hukum Enam-Tiga: Lin Cheng-lu Mengubah Masalah Menjadi Parlemen
 

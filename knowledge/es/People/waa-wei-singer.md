@@ -1,39 +1,40 @@
 ---
-title: 'Waa Wei: de "Wa Wa", vocalista de Natural Q, a dos veces ganadora del Golden Melody a Mejor Vocalista Femenina en Mandarín — veinte años de querer solo ser escuchada'
-description: 'En 2003 fue "Wa Wa", la vocalista de Natural Q. En 2006, tras una lesión en las cuerdas vocales, reinició en solitario como "Waa Wei". En 2020 y 2025 ganó dos veces el Golden Melody a Mejor Vocalista Femenina en Mandarín. Desde "Bi Ge Suo Zai", su homenaje en cuatro idiomas a Lu Kaitong, hasta la resistencia femenina de la versión infantil de "Ophelia", pasando por "Zhen Zhu Xing", donde el álbum nace del dolor convertido en valentía: durante veinte años recorrió el camino más contra intuitivo de la música popular en mandarín: hacer que su voz fuera más famosa que su rostro, que sus obras vivieran más que su persona.'
+title: 'Waa Wei: De la vocalista de Sodagreen «Wa Wa» a dos premios Golden Melody de Mejor Artista Femenina, veinte años con el único deseo de ser escuchada'
+description: 'Desde su etapa como «Wa Wa», vocalista de Sodagreen, hasta ganar dos veces el premio a la Mejor Artista Femenmina de Mandarín en los Golden Melody Awards; esta cantante nacida en Taitung y criada por una abuela Hakka en Hualien, inició su carrera en solitario bajo el nombre de Waa Wei tras sufrir una lesión en las cuerdas vocales en 2006. En 2019, con «That Place», rindió homenaje a su difunta amiga Lulu Lu Ka Tung utilizando cuatro idiomas: taiwanés, mandarín, inglés y cantonés; en 2020 ganó su primer Golden Melody de Mejor Artista Femenina con el álbum «Hiding Does Not Mean Forgetting»; a finales de 2024 lanzó «Pearl Punishment», cuyo núcleo metafórico es la formación de una perla a través del dolor; y en 2025 obtuvo nuevamente el premio a la Mejor Artista Femenina de Mandarín en la 36.ª edición de los Golden Melody Awards, recorriendo un camino de veinte años donde su voz es más reconocida que su rostro y sus obras perduran más que su propia personalidad.'
 date: 2026-04-18
+category: 'People'
 tags:
   [
-    Personaje,
-    Waa Wei,
-    Waa Wei,
-    Natural Q,
-    Cantante,
-    Premios Golden Melody,
-    Mejor Vocalista Femenina en Mandarín,
-    Música independiente,
-    Hakka,
-    Taitung,
-    Hualien,
-    Chen Jian-qi,
-    Chen Qi-zhen,
-    Lu Kaitong,
-    Simple Life Festival,
-    Zhen Zhu Xing,
-    Ophelia,
+    'Personajes',
+    'Waa Wei',
+    'Waa Wei',
+    'Sodagreen',
+    'Cantante',
+    'Golden Melody Awards',
+    'Mejor Artista Femenina de Mandarín',
+    'Música independiente',
+    'Hakka',
+    'Taitung',
+    'Hualien',
+    'Chen Chien-chi',
+    'Cheer Chen',
+    'Lu Ka Tung',
+    'Simply Life Festival',
+    'Pearl Punishment',
+    'Ophelia',
   ]
-category: People
-subcategory: 音樂與表演
+subcategory: '音樂與表演'
 author: 'Taiwan.md'
 featured: false
-readingTime: 22
 lastVerified: 2026-04-18
 lastHumanReview: true
-translatedFrom: People/魏如萱.md
-sourceCommitSha: '4a7c2bfc'
+researchReport: 'reports/research/2026-04/魏如萱.md'
+readingTime: 22
+translatedFrom: 'People/魏如萱.md'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:f58a33f97c50539d'
 sourceBodyHash: 'sha256:21b9be483a88d65c'
-translatedAt: 2026-05-01T20:54:23+08:00
+translatedAt: '2026-12-02T12:35:04.698264+00:00'
 ---
 
 > **Resumen en 30 segundos:** Waa Wei es la cantante taiwanesa que ganó el Golden Melody a Mejor Vocalista Femenina en Mandarín en 2020 y 2025. Desde "C'est La Vie" (2003) como vocalista de Natural Q bajo el nombre "Wa Wa", hasta su regreso en solitario como "Waa Wei" en 2007, el homenaje en cuatro idiomas a Lu Kaitong en "Bi Ge Suo Zai" (2019), y "Zhen Zhu Xing" (2024), donde la perla que se forma en la adversidad es el eje del álbum: durante veinte años transitó un camino poco común en la música popular en mandarín: hacer que su voz fuera más famosa que su rostro, que sus obras vivieran más que su persona. La frase que pronunció en el escenario del 36.° Golden Melody —"Hay cierta valentía y cierta ternura que nacen del dolor"— condensa dos décadas de trabajo en una sola línea.

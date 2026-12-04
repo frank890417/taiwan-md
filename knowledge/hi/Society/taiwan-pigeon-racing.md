@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/society/homing-pigeon-portrait.webp'
+imageCredit: 'Andreas Trepte / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.5'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg'
 rationale:
   why_this_hook: '用公平由機運完成作為核心觀點，解釋台灣賽鴿為何同時吸引普通鴿友、形成龐大產業，又把動物福利風險推向海上與賽後。'
   whats_excluded: '不把所有鴿友概括成賭徒，不把倡議團體的估計寫成官方統計，也不把單一救援案例擴大成全台死亡總數。'
@@ -17,10 +21,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Society/賽鴿.md'
-sourceCommitSha: 'a7bf511aa'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:f56149ea65f8ae88'
 sourceBodyHash: 'sha256:03d653f96edfb95d'
-translatedAt: '2026-09-10T07:58:51+08:00'
+translatedAt: '2026-11-28T22:53:58.329154+00:00'
 ---
 
 # ताइवान की कबूतर दौड़: सबको मौका देने के लिए, नौजवान कबूतरों को बिना रेफरी की हवा में उड़ने देना

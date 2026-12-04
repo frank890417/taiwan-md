@@ -1,20 +1,20 @@
 ---
-title: 'Hệ thống giao thông Đài Loan: Làm thế nào một hòn đảo nén chính mình trong 90 phút'
-description: 'Năm 1946 Đài Loan chuyển từ lái trái sang lái phải trong một đêm. Dãy núi Trung ương dài 273 km nằm dọc nam bắc, cắt hòn đảo 36.000 km² thành hai phần đông tây. Sáu mươi năm sau, tàu cao tốc nén 394 km thành 90 phút; hầm Tuyết Sơn nén chặng Đài Bắc-Nghi Lan từ 2 giờ xuống 40 phút. Mười năm sau nữa, 14 triệu chiếc xe máy tấn át mọi ngã tư. Câu chuyện giao thông của hòn đảo này, chính là câu chuyện định vị của nó.'
+title: 'Hệ thống giao thông Đài Loan: Cách một hòn đảo tự nén mình trong 90 phút'
+description: 'Năm 1946, Đài Loan thay đổi từ tay lái trái sang tay lái phải chỉ sau một đêm. Dãy núi Trung ương chạy dọc 273 km chia cắt hòn đảo 36.000 km² thành hai nửa Đông - Tây. Sáu mươi năm sau, tàu cao tốc đã nén quãng đường 394 km xuống còn 90 phút, hầm Tuyết Sơn rút ngắn thời gian từ Đài Bắc đến Nghi Lan từ 2 giờ xuống 40 phút. Mười năm sau đó, 14 triệu xe máy lấp đầy mọi ngã tư. Câu chuyện giao thông của hòn đảo này chính là câu chuyện về bản sắc của nó.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
-    'giao thông',
-    'tàu cao tốc',
-    'tàu điện ngầm',
-    'xe máy',
+    'Giao thông',
+    'Tàu cao tốc',
+    'MRT',
+    'Xe máy',
     'YouBike',
     'Gogoro',
-    'Easycard',
-    'hàng không',
-    'vận tải biển',
-    'hầm Tuyết Sơn',
+    'EasyCard',
+    'Hàng không',
+    'Vận tải biển',
+    'Hầm Tuyết Sơn',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -22,6 +22,10 @@ readingTime: 16
 featured: true
 lastVerified: 2026-04-26
 lastHumanReview: true
+image: '/article-images/lifestyle/thsr-700t-baguashan-2013.webp'
+imageCredit: 'Rsa / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg'
 datasets:
   - id: '14208'
     name: '機動車輛登記數統計'
@@ -38,200 +42,262 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '8790dbf1a'
-sourceContentHash: 'sha256:241f6e09e82258d9'
-sourceBodyHash: 'sha256:8b4f70704fe27d7e'
-translatedAt: '2026-08-09T09:26:48+08:00'
+sourceCommitSha: '43e4f0bd21'
+sourceContentHash: 'sha256:4d9178ed213c2c69'
+sourceBodyHash: 'sha256:6af5218200c9be2b'
+translatedAt: '2026-12-02T23:21:45+08:00'
 ---
 
-# Hệ thống giao thông Đài Loan: Làm thế nào một hòn đảo nén chính mình trong 90 phút
+# Hệ thống giao thông Đài Loan: Cách một hòn đảo tự nén mình trong 90 phút
 
-> **Tóm tắt 30 giây:** Tàu cao tốc Đài Loan hằng ngày vận chuyển 2,14 triệu khách với tốc độ 300 km/h xuyên qua 394 km của hòn đảo; tàu điện ngầm Đài Bắc với 117 ga phục vụ 2 triệu lượt khách hàng ngày; trên mặt đường, 14 triệu xe máy khiến mỗi ngã tư trông như một cuộc nổi dậy yên tĩnh. Dãy núi Trung ương nằm dọc từ nam chí bắc, cắt ngang từ đông sang tây, tập trung 90% dân số vào hành lang phía tây, miền đông phụ thuộc vào một tuyến đường Tư Hoa Cải và một tuyến đường sắt Bắc Huí để duy trì liên lạc với bên ngoài. Mối quan hệ với thế giới ngoài dựa trên hai cánh cửa là sân bay Đào Viên và cảng Cao Hùng. Nhưng mọi thứ bắt đầu từ ngày nào đó năm 1946 khi tất cả xe cộ thay đổi sang bên kia. Bài viết này không chỉ nói về những công cụ giao thông, mà còn nói về cách một hòn đảo dùng tốc độ để định nghĩa lại kích thước của chính mình.
+> **Tổng quan trong 30 giây:** Tàu cao tốc Đài Loan vận chuyển 210.000 hành khách mỗi ngày với tốc độ 300 km/h xuyên qua quãng đường 394 km của hòn đảo; hệ thống MRT Đài Bắc với 117 ga kết nối đời sống thường nhật của 2 triệu người; và 14 triệu xe máy trên đường khiến mỗi ngã tư trông như một cuộc bạo động tĩnh lặng. Dãy núi Trung ương chạy dọc từ Bắc xuống Nam chia cắt hòn đảo thành hai nửa, trong đó hành lang phía Tây chứa đựng 90% dân số cùng 5 trong số 6 đô thị lớn và tất cả các nhà máy quy trình tiên tiến của TSMC; trong khi phía Đông dựa vào tuyến đường sắt vòng (Bắc hồi/Nam hồi) và quốc lộ (Tô Hoa/Nam Hồi) để duy trì liên lạc. Về đối ngoại, hòn đảo dựa vào hai cửa ngõ là sân bay Đào Viên và cảng Cao Hùng. Nhưng điểm khởi đầu của tất cả là một ngày năm 1946, khi mọi phương tiện đột ngột đổi bên lái. Bài viết này không chỉ nói về phương tiện giao thông, mà còn về cách một hòn đảo dùng tốc độ để định nghĩa lại quy mô của chính mình.
 
-Vào ngày 8 tháng 6 năm 1946, tất cả phương tiện giao thông ở Đài Loan chuyển từ bên trái sang bên phải[^1].
+Ngày 8 tháng 6 năm 1946, tất cả các phương tiện tại Đài Loan đã chuyển từ tay lái bên trái sang tay lái bên phải[^1].
 
-Hôm trước, hòn đảo này vẫn đang lái xe về bên trái: một quy tắc còn lại từ năm mươi năm thống trị của Nhật Bản. Hôm sau sáng sớm, chính phủ Quốc Dân Đảng công bố luật mới, toàn bộ hòn đảo chuyển sang lái xe bên phải một đêm. Không có giai đoạn chuyển tiếp, không có khu vực thử nghiệm. Những người lái xe trên cùng một con đường, đối diện với xe của hôm qua vẫn ở phía bên kia, học lại cách lái xe.
+Ngày hôm trước, hòn đảo này vẫn chạy bên trái theo quy tắc để lại từ 50 năm cai trị của Nhật Bản. Sáng hôm sau, Chính phủ Quốc dân ban bố luật mới, toàn đảo chuyển sang tay lái phải chỉ sau một đêm. Không có giai đoạn chuyển tiếp, không có khu vực thí điểm. Các tài xế trên cùng một con đường phải học lại cách lái xe trước những dòng xe vốn dĩ vẫn ở phía bên kia vào ngày hôm qua.
 
-Lần lật ngược này là thời điểm tàn bạo nhất trong lịch sử giao thông Đài Loan. Nhưng nó cũng là một ẩn dụ: hệ thống giao thông của hòn đảo này không bao giờ phát triển từ từ, nó được tái định hình lại và lại bởi những quyết định liên tiếp.
+Sự đảo ngược hình ảnh này là khoảnh khắc thô bạo nhất trong lịch sử giao thông Đài Loan. Nhưng nó cũng là một ẩn dụ: Hệ thống giao thông của hòn đảo này chưa bao giờ lớn lên một cách chậm rãi, mà được tái định hình qua hết quyết định này đến quyết định khác.
 
-## Dãy núi Trung ương: Bức tường cắt hòn đảo làm hai
+## Dãy núi Trung ương: Bức tường chia cắt hòn đảo làm hai
 
-Để hiểu hệ thống giao thông Đài Loan, trước hết phải hiểu hình dạng của hòn đảo.
+Để hiểu về giao thông Đài Loan, trước tiên phải hiểu hình dáng của hòn đảo này.
 
-Dài 394 km, rộng 144 km, diện tích 36.193 km². Dãy núi Trung ương dài khoảng 273 km nằm dọc từ nam chí bắc, độ cao trung bình vượt quá 2.000 mét, cắt hòn đảo thành hai phần hoàn toàn khác biệt[^21]. Phía tây là hành lang bằng phẳng dưới 100 mét, từ Cơ Long tới Cao Hùng trải dài trơn tru, tập trung 90% dân số Đài Loan, năm trong sáu thành phố trực thuộc, và tất cả các nhà máy quy trình tiên tiến của TSMC. Phía đông là hai tỉnh Hoa Liên và Đài Đông, dân số cộng lại chưa tới 600.000 người, phụ thuộc vào một tuyến đường sắt (Bắc Huí / Nam Huí) và một tuyến đường xe (Tư Hoa Cải / Nam Huí) để duy trì liên lạc với bên ngoài.
+Dài 394 km, rộng 144 km, diện tích 36.193 km². Dãy núi Trung ương (中央山脈) chạy dọc từ Bắc xuống Nam khoảng 273 km với độ cao trung bình trên 2.000 mét, chia hòn đảo thành hai nửa hoàn toàn khác biệt[^21]. Phía Tây là hành lang đồng bằng dưới 100 mét so với mực nước biển, trải dài bằng phẳng từ Cơ Long đến Cao Hùng, nơi tập trung 90% dân số Đài Loan, 5 trên 6 đô thị lớn và tất cả các nhà máy quy trình tiên tiến của TSMC. Phía Đông là hai huyện Hoa Liên và Đài Đông, với tổng dân số chưa tới 600.000 người, duy trì liên lạc đối ngoại dựa vào một tuyến đường sắt (vòng Bắc/vòng Nam) và một tuyến quốc lộ (Tô Hoa/Nam Hồi).
 
-Bức tường địa lý này định hình ưu tiên của mọi công trình giao thông lớn. Trước khi hầm Tuyết Sơn thông xe năm 2006, từ Đài Bắc tới Nghi Lan phải đi vòng qua đường Bắc Nghi hoặc chạy tàu đường sắt Bắc Huí, thời gian di chuyển gần 2 giờ. Hầm Tuyết Sơn dài 12,9 km, là hầm đường bộ thứ hai dài nhất ở châu Á lúc bấy giờ, nén quãng này xuống 40 phút[^22]. Năm 2020, tuyến Tư Hoa Cải toàn tuyến thông xe, đoạn đường ven biển nguy hiểm từ Tư Áo tới Sùng Đức bị cắt ngắn, thêm đường hầm, rút từ 2,5 giờ xuống còn 1 giờ, nhưng đồng thời gây ra tranh cãi về môi trường: phải trả giá tự nhiên bao nhiêu để đổi lấy sự thuận tiện giao thông, chưa có sự đồng thuận[^23].
+![Cửa hầm Tuyết Sơn trên Quốc lộ số 5, một chiếc xe đang tiến vào hầm, bên cạnh cửa hầm là các tòa nhà quản lý màu trắng đỏ và sườn núi](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-> **📝 Ghi chú từ người sắp xếp**
-> Dãy núi Trung ương là một "tham số không thể thỏa hiệp" của công trình giao thông Đài Loan. Độ khó kỹ thuật của mỗi đường hầm xuyên núi khiến chi phí xây dựng tăng gấp đôi, thời gian thi công kéo dài hơn mười năm. Vì vậy tàu cao tốc chạy trên hành lang phía tây (bằng phẳng), vì vậy tốc độ nam bắc nhanh hơn tốc độ đông tây rất nhiều, vì vậy tới nay Hoa Liên-Đài Đông vẫn không có đường cao tốc. Địa lý quyết định đường phụ thuộc.
+_Cửa hầm Tuyết Sơn năm 2008, hai năm sau khi thông xe. Đoạn xuyên lòng núi dài 12,9 km đã biến quãng đường từ Đài Bắc đến Nghi Lan từ việc phải vượt núi thành xuyên núi. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-## Tàu cao tốc: Một cuộc cờ bạc chính trị chọn Nhật Bản
+Bức tường địa lý này đã định hình thứ tự ưu tiên cho mọi công trình giao thông trọng điểm. Trước khi hầm Tuyết Sơn thông xe vào năm 2006, việc đi từ Đài Bắc đến Nghi Lan phải vòng qua đường cao tốc Bắc Nghi hoặc đi đường sắt vòng Bắc, mất gần 2 giờ lái xe. Hầm Tuyết Sơn dài 12,9 km, là hầm đường bộ dài thứ hai châu Á vào thời điểm đó, đã nén quãng đường này xuống còn 40 phút[^22]. Năm 2020, toàn tuyến Tô Hoa Cải (Suhua Highway cải tiến) thông xe, đoạn đường ven biển hiểm trở từ Tô Áo đến Sùng Đức được cắt ngắn và xây thêm hầm, rút ngắn thời gian từ 2,5 giờ xuống còn 1 giờ, nhưng đồng thời cũng gây ra tranh cãi về môi trường: không có sự đồng thuận về việc phải trả giá bao nhiêu cho thiên nhiên để đổi lấy sự tiện lợi giao thông[^23].
 
-Tàu cao tốc Đài Loan thông xe năm 2007 là lần tự nén chính mình đắt nhất của hòn đảo này: nén khoảng cách từ Đài Bắc tới Cao Hùng 394 km thành 90 phút.
+```tw-slope
+Hầm Tuyết Sơn (2006) và Tô Hoa Cải (2020), mỗi công trình đều rút ngắn hơn 60% thời gian di chuyển (phút)
+Trước khi thông xe | Sau khi thông xe
+Đài Bắc → Nghi Lan | 120 | 40
+Tô Áo → Sùng Đức | 150 | 60
+Nguồn: Dữ liệu công trình hầm Tuyết Sơn Quốc lộ số 5, Tô Hoa Cải Quốc lộ số 9 (Tổng hợp từ Wikipedia)
+```
 
-Nhưng câu chuyện tàu cao tốc không bắt đầu từ lúc thông xe. Năm 1997, Công ty Tàu cao tốc Đài Loan ban đầu lựa chọn hệ thống TGV của Liên minh Châu Âu (công nghệ Pháp làm nền tảng). Năm 2000, trong một quá trình quyết định cho đến nay vẫn có tranh cãi, hệ thống được thay đổi thành tàu cao tốc Shinkansen Nhật Bản[^2]. Lý do chính thức là "tính an toàn và khả năng chống rung chấn" — Đài Loan nằm trên vành đai động đất Thái Bình Dương, kỷ lục chống rung chấn của tàu cao tốc Shinkansen là những gì hệ thống châu Âu không thể sánh kịp. Nhưng các nhà quan sát chính trị chỉ ra rằng, quyết định này xảy ra ở thời điểm quan hệ Đài-Nhật nóng lên, quan hệ hai bờ eo biển căng thẳng, quyết định về công nghệ phía sau có sự xem xét ngoại giao.
+> **📝 Ghi chú của biên tập viên**
+> Dãy núi Trung ương là "tham số không thể thỏa hiệp" trong xây dựng giao thông Đài Loan. Độ khó của mỗi công trình hầm xuyên núi đều khiến chi phí xây dựng tăng gấp bội và thời gian thi công kéo dài hơn mười năm. Đó là lý do tàu cao tốc đi theo hành lang phía Tây (vùng đồng bằng), tốc độ Bắc-Nam nhanh hơn nhiều so với Đông-Tây, và đó cũng là lý do vì sao vùng Hoa Đông đến nay vẫn chưa có đường cao tốc. Địa lý quyết định sự phụ thuộc vào lộ trình.
 
-Dù lý do thế nào, kết quả là: Đài Loan trở thành nơi đầu tiên ngoài Nhật Bản sử dụng công nghệ Shinkansen.
+## Tàu cao tốc: Một canh bạc chính trị chọn lựa Nhật Bản
 
-Tàu cao tốc Đài Loan dọc hành lang phía tây Đài Loan có 12 ga (gồm các ga Miêu Lật, Chương Hóa, Vân Lâm mới bổ sung năm 2025), năm 2024 vận chuyển toàn năm khoảng 78,25 triệu lượt khách, trung bình hằng ngày 2,14 triệu lượt, cả hai chỉ số đều phá vỡ kỷ lục[^3]. Từ khi thông xe đến nay, tàu cao tốc đã vận chuyển gần tới 1 tỷ lượt khách[^4].
+Tàu cao tốc Đài Loan thông xe năm 2007 là lần "tự nén mình" đắt đỏ nhất của hòn đảo này: nén khoảng cách 394 km từ Đài Bắc đến Cao Hùng xuống còn 90 phút.
 
-> **📝 Ghi chú từ người sắp xếp**
-> Tàu cao tốc thực sự thay đổi không phải là thời gian du lịch, mà là những ảo tưởng của con người về "ở đâu". "Ở Đài Trung, đi làm ở Đài Bắc" từ điều bất khả thi trở thành thường ngày. Giá bất động sản dọc theo tuyến tàu cao tốc của Đào Viên, Tân Trúc, Đài Trung vì thế bị định giá lại. Một tuyến đường sắt thay đổi bản đồ cư dân của hòn đảo.
+Nhưng câu chuyện tàu cao tốc không bắt đầu từ khi thông xe. Năm 1997, Công ty Tàu cao tốc Đài Loan ban đầu chọn hệ thống TGV của Liên minh Châu Âu (lấy công nghệ Pháp làm cốt lõi). Năm 2000, trong một quá trình ra quyết định vẫn còn gây tranh cãi đến nay, hệ thống đã được đổi sang Shinkansen của Nhật Bản[^2]. Lý do chính thức là "tính an toàn và khả năng kháng chấn" — Đài Loan nằm trong vành đai động đất Thái Bình Dương, và hồ sơ chịu chấn của Shinkansen Nhật Bản là điều mà các hệ thống Châu Âu không thể sánh kịp. Tuy nhiên, các nhà quan sát chính trị chỉ ra rằng quyết định này diễn ra vào thời điểm quan hệ Đài-Nhật đang ấm lên và quan hệ hai bờ eo biển đang căng thẳng, cho thấy đằng sau lựa chọn kỹ thuật còn có những cân nhắc ngoại giao.
 
-## Tàu điện ngầm Đài Bắc: Điệu ba lê tinh tế dưới lòng đất
+Dù lý do là gì, kết quả là: Đài Loan trở thành nơi đầu tiên ngoài Nhật Bản sử dụng công nghệ Shinkansen.
 
-Năm 1996, tàu điện ngầm Đài Bắc thông xe[^5]. Với một thành phố từng nổi tiếng vì tắc đường, đây là một bước ngoặt.
+Tàu cao tốc thiết lập 12 ga dọc theo đồng bằng phía Tây (bao gồm các ga mới thêm vào năm 2025 như Miêu Lịch, Chương Hóa, Vân Lâm...), năm 2024 tổng lượng hành khách đạt khoảng 78,25 triệu lượt, trung bình 214.000 lượt mỗi ngày, cả hai con số đều phá kỷ lục lịch sử[^3]. Tính đến nay, tổng lượng hành khách lũy kế đã gần chạm mốc 1 tỷ lượt[^4].
 
-Ngày nay tàu điện ngầm Đài Bắc có 6 tuyến chính, 117 ga, tổng chiều dài 131 km, mỗi ngày vận chuyển hơn 2 triệu lượt khách[^6]. Vào giờ cao điểm ở ga Đài Bắc, bạn sẽ thấy độ hiệu suất luồng khách đáng kinh ngạc — hàng vạn người chuyển tuyến, ra ga, vào ga ở không gian dưới lòng đất, hầu như không bao giờ va chạm nhau.
+```tw-stat
+Lượng vận tải của tàu cao tốc năm 2024 phá vỡ các kỷ lục kể từ khi thông xe
+78,25 triệu | Tổng lượt khách năm 2024 | Mức cao kỷ lục
+214.000 | Lượt khách trung bình ngày 2024 | Mức cao kỷ lục
+Gần 1 tỷ | Tổng lượt khách lũy kế | Tính đến đầu năm 2026
+Nguồn: Báo Kinh tế Nhật báo đưa tin về lượng vận tải tàu cao tốc năm 2024; Trang web chính thức của Tàu cao tốc Đài Loan
+```
 
-Tàu điện ngầm Đài Bắc nổi tiếng về mức độ sạch sẽ trong các hệ thống tàu điện ngầm châu Á. Trong toa xe cấm ăn uống (người vi phạm bị phạt 1.500-7.500 Đài tệ), quy định này được thực thi chặt chẽ từ ngày đầu tiên, ba mươi năm không nới lỏng[^7]. Khách nước ngoài thường kinh ngạc không phải vì tốc độ, mà là sự yên tĩnh — không ai nói điện thoại to, không ai ăn uống gì, sàn nền tàu sạch sẽ đến mức bạn có thể ngồi xuống.
+> **📝 Ghi chú của biên tập viên**
+> Điều mà tàu cao tốc thực sự thay đổi không phải là thời gian di chuyển, mà là trí tưởng tượng của con người về việc "sống ở đâu". Việc "sống ở Đài Trung nhưng làm việc tại Đài Bắc" từ điều không thể đã trở thành chuyện thường nhật. Giá nhà dọc tuyến tàu cao tốc tại Đào Viên, Tân Trúc, Đài Trung nhờ đó cũng được định giá lại. Một tuyến đường sắt đã thay đổi bản đồ cư trú của cả một hòn đảo.
 
-Tàu điện ngầm Cao Hùng và tuyến xe lửa nhẹ đi một con đường khác. Tuyến xe lửa nhẹ vòng lặp Cao Hùng chạy xuyên khắp những con phố cảng, hầu hết quãng đường chạy trên mặt phẳng, nối liền sông Tình Yêu, Bùi Nhị Nghệ thuật, Mộng Thời Đại. Nó không giống tàu điện ngầm Đài Bắc vì theo đuổi tốc độ, mà giống như một tuyến dạo chơi của thành phố[^8].
+## MRT Đài Bắc: Điệu ballet tinh vi dưới lòng đất
 
-> **✦** "Tàu điện ngầm Đài Bắc dạy người Đài Loan cách xếp hàng. Trước tàu điện ngầm, người Đài Loan không xếp hàng."
+![Tầng sân ga tuyến màu đỏ của ga Đài Bắc, hành khách di chuyển về phía thang cuốn và lối ra, trần nhà treo biển chỉ dẫn chuyển tuyến và bảng tên ga Đài Bắc](/article-images/lifestyle/taipei-main-station-mrt-2026.webp)
 
-## 14 triệu xe máy: Mạch máu thực sự của hòn đảo
+_Tầng sân ga tuyến màu đỏ của ga Đài Bắc vào tháng 2 năm 2026. Đây là điểm trung chuyển nơi giao nhau giữa tuyến Đạm Thủy - Tín Nghĩa và tuyến Bản Nam, vào giờ cao điểm có hàng vạn người đan xen trong cùng một không gian ngầm. Photo: Bigmorr. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Platform%201%20%26%202,%20MRT%20Taipei%20Main%20Station%2020260207.jpg)._
 
-Nếu tàu điện ngầm là động mạch, tàu cao tốc là động mạch chính, thì xe máy chính là mao mạch lan khắp cơ thể — và số lượng nhiều đến mức nghiến.
+Năm 1996, MRT Đài Bắc chính thức thông xe[^5]. Đối với một thành phố từng nổi tiếng với tình trạng tắc nghẽn, đây là một bước ngoặt.
 
-Đài Loan đăng ký hơn 14 triệu xe máy, mỗi nghìn người sở hữu khoảng 678 chiếc, là một trong những nơi có mật độ xe máy cao nhất trên thế giới[^9].
+Ngày nay, MRT Đài Bắc có 6 tuyến chính, 117 nhà ga, tổng chiều dài 131 km, phục vụ hơn 2 triệu lượt khách mỗi ngày[^6]. Tại ga Đài Bắc vào giờ cao điểm, bạn sẽ thấy hiệu suất dòng người đáng kinh ngạc — hàng vạn người chuyển tuyến, ra ga, vào ga trong không gian ngầm mà gần như không va chạm vào nhau.
 
-Mỗi buổi sáng, ở những ngã tư chính của các thành phố Đài Loan, cùng một cảnh tượng diễn ra: khi đèn đỏ, hàng trăm xe máy xếp hàng dày đặc trước vạch dừng; giây phút đèn xanh sáng, tất cả đồng loạt phóng ra, giống như một cuộc nổi dậy im lặng. Những người nước ngoài quay cảnh tượng này đăng lên YouTube, gọi nó là "thác nước xe máy" (scooter waterfall)[^10].
+Độ sạch sẽ của MRT Đài Bắc nổi tiếng trong các hệ thống tàu điện ngầm tại Châu Á. Việc cấm ăn uống trong toa tàu (vi phạm bị phạt từ NT$1.500 đến NT$7.500) là quy định được thực thi nghiêm ngặt ngay từ ngày đầu tiên và không hề lỏng lẻo trong suốt 30 năm qua[^7]. Điều khiến du khách nước ngoài kinh ngạc nhất không phải là tốc độ, mà là sự yên tĩnh — không ai nói điện thoại lớn tiếng, không ai ăn uống, sàn sân ga sạch đến mức có thể ngồi xuống được.
 
-Xe máy không phải là lựa chọn giao thông của người Đài Loan, mà là kết quả của thiết kế thành phố. Những con phố hẹp, chỗ đỗ xe thưa thớt, mạng lưới xe buýt không đủ dày đặc — ở những nơi ô tô không vào được, xe buýt không tới được, xe máy là giải pháp duy nhất. Các chủ hàng chợ đêm dùng nó chở nguyên liệu, học sinh dùng nó để kịp lên lớp 8 giờ sáng, nhân viên giao hàng dùng nó lách qua khắp thành phố.
+Trong khi đó, MRT Cao Hùng và đường sắt nhẹ lại đi theo một hướng khác. Tuyến đường sắt nhẹ vòng quanh Cao Hùng len lỏi giữa các con phố cảng, phần lớn chạy trên mặt đất, kết nối sông Ái Hà, khu nghệ thuật Bạc Nhị và Dream Mall. Nó không theo đuổi tốc độ như MRT Đài Bắc mà giống như một lộ trình đi dạo của thành phố hơn[^8].
 
-> **⚠️ Quan điểm gây tranh cãi**
-> "Quyền lộ" của xe máy là một trong những vấn đề nhạy cảm nhất của chính sách giao thông Đài Loan. Những người đi xe máy từ lâu bị yêu cầu đi "làn đường dành riêng cho xe máy" và thực hiện "rẽ trái hai giai đoạn" (không thể rẽ trái trực tiếp, phải đi thẳng trước rồi mới rẽ), những hạn chế này bị chỉ trích là "thiết quân luật xe máy"[^11]. Những người ủng hộ cho rằng đây là cân nhắc an toàn, những người phản đối chỉ ra rằng các quy định này xuất phát từ tư duy quản lý những năm 1960, đã lỗi thời. Năm 2023, số người chết vì tai nạn giao thông ở Đài Loan vượt quá 3.000 người, trong đó xe máy chiếm phần lớn, cả phái cải cách lẫn bảo thủ đều dùng con số này để ủng hộ lập trường riêng của mình[^12].
+> **✦** "MRT Đài Bắc đã dạy người Đài Loan cách xếp hàng. Trước khi có MRT, người Đài Loan vốn không có thói quen xếp hàng."
 
-## Gogoro: Một cuộc cách mạng điện động do một người Hong Kong bắt đầu ở Đài Loan
+## 14 triệu xe máy: Những mạch máu thực sự của hòn đảo
 
-Năm 2015, một chiếc xe máy điện xanh xuất hiện trên phố Đài Bắc. Nó không cần xăng, không cần sạc — bạn đẩy pin hết điện vào trạm đổi pin bên đường, sau sáu giây lấy ra pin đầy điện, đi[^13].
+![Ngã tư đường Quảng Tiền tại Đài Bắc, hàng chục chiếc xe máy xếp thành hàng trước vạch dừng đèn đỏ, cảnh sát giao thông đứng tại ngã tư, phía xa là mái vòm của Bảo tàng Quốc gia Đài Loan](/article-images/lifestyle/scooters-guanqian-road-2007.webp)
 
-Đó là Gogoro, thương hiệu xe máy điện bản địa Đài Loan. Nhà sáng lập Lục Học Tâm (Horace Luke) là nhà thiết kế sinh ở Hong Kong, lớn lên ở Mỹ, từng tham gia phát triển Xbox thế hệ đầu ở Microsoft, làm giám đốc đổi mới ở HTC. Năm 2011 anh ta đến Đài Loan, quyết định giải quyết một vấn đề mà toàn thế giới chưa giải quyết được: làm thế nào để xe máy điện thuận tiện bằng cách đổ xăng[^14].
+_8 giờ 41 phút một buổi sáng ngày thường vào tháng 5 năm 2007, dòng xe máy tại ngã tư đường Quảng Tiền, Đài Bắc đang chờ đèn đỏ. Mái vòm phía xa là Bảo tàng Quốc gia Đài Loan. Photo: Jim Epler. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg)._
 
-Câu trả lời của anh ta là mạng lưới đổi pin — không bán pin cho bạn, bán quyền đổi pin. Cho đến năm 2025, Gogoro đã xây dựng hơn 2.500 trạm GoStation ở Đài Loan, mật độ vượt quá nhiều cây xăng ở các thành phố[^15]. Năm 2022, Gogoro niêm yết trên Nasdaq ở Mỹ, trở thành công ty khởi nghiệp độc quyền Đài Loan đầu tiên niêm yết ở Mỹ[^16].
+Nếu MRT là động mạch, tàu cao tốc là đại động mạch, thì xe máy chính là những mao mạch phủ khắp cơ thể — và số lượng của chúng nhiều đến mức gây ngạt thở.
 
-Nhưng thách thức của Gogoro cũng rất thực tế: tổn thất liên tục, chi phí pin cao, sự kháng cự của các cửa hàng xe máy truyền thống, do dự của người tiêu dùng đối với mô hình hàng tháng. Tỷ lệ thị phần của xe máy điện ở Đài Loan khoảng 10%, còn lâu mới thay thế xe máy chạy xăng[^17].
+Số lượng xe máy đăng ký tại Đài Loan vượt quá 14 triệu chiếc, tương đương khoảng 678 xe trên mỗi 1.000 dân, là một trong những nơi có mật độ xe máy cao nhất thế giới[^9].
 
-> **💡 Bạn có biết không**
-> Thiết kế trạm đổi pin Gogoro cố tình được thiết kế giống máy bán tự động chứ không giống trạm xăng — bởi vì người sử dụng mục tiêu của họ là những người trẻ tuổi và những người lái xe nữ, chứ không phải khách hàng truyền thống của cửa hàng xe máy. Triết lý thiết kế này xuất phát từ kinh nghiệm điện tử tiêu dùng của Lục Học Tâm ở Microsoft và HTC.
+Mỗi sáng sớm, tại các ngã tư chính của các thành phố ở Đài Loan đều diễn ra cùng một cảnh tượng: khi đèn đỏ, hàng trăm chiếc xe máy xếp san sát trước vạch dừng; khoảnh khắc đèn xanh bật lên, tất cả đồng loạt lao đi như một cuộc bạo động không tiếng động. Người nước ngoài đã quay lại cảnh này và đăng lên YouTube với tên gọi "thác nước xe máy" (scooter waterfall)[^10].
 
-## YouBike: Giải pháp màu cam cho chiếc đường cuối cùng
+Xe máy không chỉ là lựa chọn giao thông của người Đài Loan, mà là kết quả của thiết kế đô thị. Những con hẻm chật hẹp, bãi đậu xe thưa thớt, mạng lưới xe buýt chưa đủ dày đặc — ở những nơi ô tô không vào được và xe buýt không tới được, xe máy là giải pháp duy nhất. Người bán hàng chợ đêm dùng nó chở thực phẩm, học sinh dùng nó để kịp giờ lên lớp, nhân viên giao hàng dùng nó len lỏi khắp thành phố.
 
-Năm 2012, những chiếc xe đạp màu cam xuất hiện trên đường phố Đài Bắc. Đó là YouBike Nụ Cười Xe Đạp, phiên bản Đài Loan của xe đạp công cộng[^18].
+> **⚠️ Quan điểm tranh cãi**
+> "Quyền ưu tiên đường bộ" của xe máy là một trong những vấn đề nhạy cảm nhất trong chính sách giao thông Đài Loan. Người lái xe máy từ lâu đã bị yêu cầu đi vào "làn dành riêng cho xe máy" và thực hiện "rẽ trái hai bước" (không được rẽ trái trực tiếp mà phải đi thẳng trước rồi mới rẽ), những hạn chế này bị chỉ trích là "thiết quân luật đối với xe máy"[^11]. Những người ủng hộ cho rằng đây là vì lý do an toàn, trong khi phe phản đối chỉ ra rằng các quy định này xuất phát từ tư duy quản lý của thập niên 1960 và đã lỗi thời. Năm 2023, số người tử vong do tai nạn giao thông tại Đài Loan vượt quá 3.000 người, trong đó xe máy chiếm tỷ trọng lớn; cả phe cải cách và phe bảo thủ đều dùng con số này để củng cố lập trường của mình[^12].
 
-Cho đến đầu năm 2026, chỉ riêng thành phố Đài Bắc đã có 1.745 trạm YouBike[^19]. Bạn dùng thẻ Easycard hoặc điện thoại quét mã mượn xe, đạp tới trạm gần đích và trả xe. Ba mươi phút đầu tiên 5 Đài tệ, gần như miễn phí.
+## Gogoro: Cuộc cách mạng điện năng khởi xướng bởi một người Hồng Kông tại Đài Loan
 
-YouBike giải quyết vấn đề "chiếc đường cuối cùng" của vận tải công cộng. Từ ga tàu điện ngầm tới nhà bạn cái 800 mét, từ bến xe buýt tới văn phòng cái ba con hẻm — những khoảng cách này vận tải công cộng không bao phủ, đi bộ lại xa, lấy xe tắc xì quá sang trọng. YouBike chính xác lấp đầu khe hở này.
+Năm 2015, một chiếc xe máy điện màu xanh xuất hiện trên đường phố Đài Bắc. Nó không cần đổ xăng, cũng không cần sạc pin — bạn chỉ cần đẩy viên pin hết điện vào trạm đổi pin bên đường, sáu giây sau lấy ra một viên pin đầy và tiếp tục hành trình[^13].
 
-Phiên bản YouBike 2.0 giúp các trạm không cần nối dây điện ngầm nữa, có thể thiết lập linh hoạt ở bất kỳ nơi nào. Kết quả là số trạm bùng nổ, gần như mỗi lối ra ga tàu điện ngầm đều có một hàng xe đạp màu cam đang chờ bạn.
+Đó là Gogoro, một thương hiệu xe máy điện nội địa của Đài Loan. Nhà sáng lập Lục Học Sâm (Horace Luke) là một nhà thiết kế sinh ra tại Hồng Kông và lớn lên tại Mỹ, từng tham gia phát triển thế hệ Xbox đầu tiên tại Microsoft và giữ chức Giám đốc đổi mới tại HTC. Năm 2011, ông đến Đài Loan và quyết định thách thức một vấn đề mà cả thế giới chưa giải quyết được: làm sao để xe máy điện tiện lợi như đổ xăng[^14].
 
-## Easycard: Một tấm thẻ thống nhất toàn bộ hòn đảo
+Câu trả lời của ông là mạng lưới đổi pin — không bán pin cho bạn, mà bán quyền được đổi pin. Tính đến năm 2025, Gogoro đã triển khai hơn 2.500 trạm đổi pin GoStation tại Đài Loan, mật độ vượt xa nhiều trạm xăng ở các thành phố[^15]. Năm 2022, Gogoro niêm yết trên sàn Nasdaq của Mỹ, trở thành startup kỳ lân đầu tiên của Đài Loan tiến ra thị trường Mỹ[^16].
 
-Thẻ Easycard (EasyCard) được phát hành năm 2002, có lẽ là sản phẩm số hoá giao thông thành công nhất của Đài Loan[^20].
+![Trạm đổi pin Gogoro GoStation trong bãi đậu xe, các ngăn chứa pin màu xanh lá xếp đầy trên tủ trắng, ở giữa là màn hình cảm ứng](/article-images/lifestyle/gogoro-gostation-2020.webp)
 
-Một tấm thẻ mỏng manh, có thể đi tàu điện ngầm, đi xe buýt, đi tàu cao tốc, đi phà, thuê YouBike, mua cà phê tại cửa hàng tiện lợi, trả phí tại bãi đỗ xe. Hơn 98% người dân Đài Loan sở hữu ít nhất một tấm Easycard. Nó không chỉ là thẻ giao thông, gần như là giấy tờ tuỳ thân thứ hai.
+_Tháng 4 năm 2020, một trạm GoStation tại bãi đậu xe của trạm tăng áp nước dân sinh. Người lái xe đặt viên pin hết điện vào ngăn trống và đổi lấy một viên đầy. Photo: Huyền Sử Sinh. [CC0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg).\_
 
-Thành công của Easycard được xây dựng trên một logic đơn giản: thay vì yêu cầu mỗi hệ thống tự làm cách thanh toán, còn tốt hơn là dùng một tấm thẻ liên kết tất cả các hệ thống. Điều này nghe có vẻ đương nhiên, nhưng trước Easycard, tàu điện ngầm Đài Bắc dùng tiền thay, xe buýt dùng tiền lẻ, tàu cao tốc dùng vé giấy — mỗi lần chuyển công cụ giao thông thì phải lôi tiền ra lại.
+Nhưng thách thức của Gogoro cũng rất thực tế: thua lỗ liên tục, chi phí pin cao, sự phản đối từ các cửa hàng xe máy truyền thống và sự do dự của người tiêu dùng đối với mô hình thuê bao tháng. Thị phần xe máy điện tại Đài Loan hiện khoảng 10%, vẫn còn một chặng đường dài để thay thế hoàn toàn xe chạy xăng[^17].
 
-Một thẻ thông ở miền nam (iPASS) đóng vai trò tương tự, hai thẻ đã thông dùng được cho nhau. Thanh toán di động bằng điện thoại (Apple Pay, Google Pay, LINE Pay) cũng từng bước tích hợp, giúp "đi ra ngoài không mang ví tiền" trở thành điều thực sự khả thi ở Đài Loan.
+> **💡 Bạn có biết?**
+> Thiết kế trạm đổi pin của Gogoro cố tình làm giống như máy bán hàng tự động hơn là trạm xăng — bởi vì đối tượng mục tiêu của họ là giới trẻ và phụ nữ, chứ không phải khách hàng truyền thống của các cửa hàng xe máy. Triết lý thiết kế này đến từ kinh nghiệm trong lĩnh vực điện tử tiêu dùng của Lục Học Sâm tại Microsoft và HTC.
 
-## Người Đài Loan di chuyển như thế nào: Một mảnh ghép
+## YouBike: Giải pháp màu cam cho "dặm cuối cùng"
 
-Một nhân viên bán hàng ở Đài Bắc có thể di chuyển tới công ty như thế này:
+Năm 2012, những dãy xe đạp màu cam xuất hiện trên đường phố Đài Bắc. Đó là YouBike, hệ thống xe đạp công cộng của Đài Loan[^18].
 
-Mượn YouBike ở cửa nhà → Đạp 5 phút tới ga tàu điện ngầm → Đi tàu điện ngầm 20 phút tới trung tâm thành phố → Bộ 3 phút tới văn phòng. Toàn bộ quãng đường quét cùng một tấm Easycard.
+Tính đến đầu năm 2026, chỉ riêng thành phố Đài Bắc đã có 1.745 điểm YouBike[^19]. Bạn dùng thẻ EasyCard hoặc điện thoại để quét mã mượn xe, rồi trả xe tại trạm gần điểm đến. 30 phút đầu tiên chỉ mất 5 Đài tệ, gần như là miễn phí.
 
-Một nhân viên kinh doanh ở Đài Trung có thể di chuyển công vụ như thế này:
+YouBike giải quyết vấn đề "dặm cuối cùng" của giao thông công cộng. Khoảng cách 800 mét từ ga MRT về nhà, hay ba con hẻm từ trạm xe buýt đến văn phòng — đó là những khoảng cách mà giao thông công cộng không phủ tới được, đi bộ thì xa, đi taxi thì quá xa xỉ. YouBike vừa vặn lấp đầy khoảng trống này.
 
-Đi xe máy tới ga tàu cao tốc → Đi tàu cao tốc 47 phút tới Đài Bắc → Ra ga chuyển sang tàu điện ngầm → Chiều chạy họp xong đi tàu cao tốc về Đài Trung → Đi xe máy về nhà. Cùng một ngày đi về.
+Việc ra mắt YouBike 2.0 giúp các điểm thuê xe không còn cần kết nối với cáp ngầm dưới đất, cho phép lắp đặt linh hoạt ở bất cứ đâu. Kết quả là số lượng trạm bùng nổ, gần như mọi lối ra MRT đều có một dãy xe đạp màu cam đang chờ bạn.
 
-Loại hình "di chuyển mảnh ghép" này là đặc điểm của hệ thống giao thông Đài Loan — không có loại công cụ nào có thể tự hoàn thành toàn bộ di chuyển, nhưng tất cả các công cụ ghép lại với nhau, lại bao phủ được mọi góc của hòn đảo.
+## EasyCard: Một chiếc thẻ thống nhất cả hòn đảo
 
-Không hoàn hảo, nhưng có tác dụng. Thỉnh thoảng rất chật chội, thỉnh thoảng rất chậm, thỉnh thoảng rất nguy hiểm (tỷ lệ tử vong vì tai nạn giao thông ở Đài Loan cao hơn ở các quốc gia phát triển). Nhưng hệ thống này giúp 23 triệu người trên hòn đảo 394 km, mỗi ngày đều tới được người kia.
+Thẻ EasyCard (悠遊卡) ra mắt năm 2002 có lẽ là sản phẩm thành công nhất trong quá trình số hóa giao thông tại Đài Loan[^20].
 
-Quyết định tàn bạo đó vào năm 1946, một đêm chuyển xe sang bên kia, bảy mươi năm sau dài thành tàu cao tốc, tàu điện ngầm, YouBike, Gogoro, Easycard. Công cụ hoàn toàn đổi, nhưng tinh thần "kệ nó, lên đường đã rồi nói sau" từ ngày đầu tiên không bao giờ đổi.
+Chỉ với một chiếc thẻ mỏng, bạn có thể đi MRT, xe buýt, tàu cao tốc, phà, thuê YouBike, mua cà phê tại cửa hàng tiện lợi và thanh toán tại bãi đậu xe. Hơn 98% người dân Đài Loan sở hữu ít nhất một chiếc EasyCard. Nó không chỉ là thẻ giao thông, mà gần như là "chứng minh thư thứ hai".
 
-## Sân bay Đào Viên và Cảng Cao Hùng: Hai cánh cửa của hòn đảo
+Sự thành công của EasyCard dựa trên một logic đơn giản: thay vì yêu cầu mỗi hệ thống tự thực hiện thanh toán riêng lẻ, hãy dùng một chiếc thẻ để kết nối tất cả các hệ thống lại với nhau. Nghe có vẻ hiển nhiên, nhưng trước khi có EasyCard, MRT Đài Bắc dùng thẻ chip, xe buýt dùng tiền xu, tàu cao tốc dùng vé giấy — mỗi khi đổi phương tiện là một lần phải móc ví ra trả tiền.
 
-Mạng lưới mặt đất liên kết phần trong của Đài Loan, nhưng mối quan hệ của hòn đảo này với thế giới ngoài dựa trên hai cánh cửa: Sân bay Quốc tế Đào Viên và Cảng Cao Hùng.
+Tại miền Nam, thẻ iPASS (一卡通) đóng vai trò tương tự và cả hai đã có thể dùng chung cho nhau. Thanh toán di động qua điện thoại (Apple Pay, Google Pay, LINE Pay) cũng đang dần được tích hợp, giúp việc "ra ngoài không cần mang ví" thực sự trở thành hiện thực tại Đài Loan.
 
-Sân bay Đào Viên là sân bay quốc tế lớn nhất Đài Loan. Năm 2024 sức chứa khách khoảng 44 triệu lượt, xếp hạng 35 trên thế giới[^24]. Giai đoạn 1 của nhà ga thứ 3 đã hoàn thành xong công trình cơ sở chính vào cuối năm 2025 và bước vào giai đoạn kiểm tra, dự kiến kích hoạt vào giữa năm 2026; khi hoàn thành toàn bộ công suất sân bay sẽ tăng từ 45 triệu hàng năm lên 82 triệu lượt, đặt Đài Loan trở lại cuộc cạnh tranh trung tâm châu Á[^25]. Thành phố Đài Bắc còn có Sân bay Tùng Sơn phục vụ các chuyến bay nội địa và liên thành phố, miền nam có Sân bay Tiểu Cảng Cao Hùng — ba sân bay cộng với vài sân bay ngoài khơi, phủ lấy mọi nhu cầu bay quốc tế của Đài Loan.
+## Cách người Đài Loan di chuyển: Một bức tranh ghép hình
 
-Câu chuyện vận tải biển quay ngoằn ngoèo hơn. Từ những năm 1980 tới những năm 2000, Cảng Cao Hùng từng là cảng container lớn thứ 3 trên thế giới, chỉ đứng sau Hong Kong và Singapore, là trụ cột vận tải biển châu Á[^26]. Nhưng sau năm 2000 các cảng Trung Quốc nhanh chóng nổi lên, Cảng Cao Hùng bị Thượng Hải, Ninh Ba, Thâm Quyến, Quảng Châu, Thanh Đảo vượt qua lần lượt. Năm 2024, Cảng Cao Hùng xếp hạng toàn cầu xuống còn vị trí 18, sức chứa container khoảng 9,43 triệu TEU[^27]. Thay đổi xếp hạng này phản ánh vượt ra ngoài bản thân cảng — đó là tác dụng phụ của sự chuyển đổi cấu trúc kinh tế Đài Loan từ "nhà máy thế giới" sang "trung tâm chuỗi cung ứng bán dẫn". Cảng Cơ Long chuyển hướng theo con đường cảng mẹ tàu du lịch, năm 2024 tiếp nhận hơn 100 tàu du lịch quốc tế cập cảng, là một trong những trung tâm tàu du lịch mới nổi của châu Á[^28].
+Lộ trình đi làm của một nhân viên văn phòng sống tại Đài Bắc có thể như sau:
 
-> **⚠️ Quan sát cấu trúc**
-> Sự mất cân bằng giao thông đối ngoại của Đài Loan: vận tải hàng không sân bay Đào Viên một mình "ăn" 80% lượng khách quốc tế, vận tải biển Cảng Cao Hùng một mình "ăn" 60% container. Thiết kế "một cánh cửa chính" này giúp số phận Thành phố Hàng không Đào Viên và Khu cảng Cao Hùng đều bị ràng buộc trực tiếp với sự thay đổi ngành công nghiệp Đài Loan. Khi TSMC quyết định xây nhà máy ở Tiểu Thakson thì dòng khách kinh doanh ở sân bay Đào Viên cũng giảm theo. Cơ sở hạ tầng vượt ra ngoài vai trò phục vụ kinh tế — nó bị định nghĩa lại cùng với kinh tế.
+Mượn YouBike trước cửa nhà → Đạp 5 phút đến ga MRT → Đi MRT 20 phút đến trung tâm thành phố → Đi bộ 3 phút đến văn phòng. Toàn bộ quá trình chỉ dùng duy nhất một chiếc thẻ EasyCard.
+
+Lộ trình công tác của một nhân viên kinh doanh sống tại Đài Trung có thể như sau:
+
+Đi xe máy đến ga tàu cao tốc → Đi tàu cao tốc 47 phút đến Đài Bắc → Ra ga chuyển sang MRT → Sau khi họp xong buổi chiều thì đi tàu cao tốc về Đài Trung → Đi xe máy về nhà. Đi và về ngay trong cùng một ngày.
+
+Kiểu "đi làm ghép hình" này là đặc trưng của hệ thống giao thông Đài Loan — không có một phương tiện nào có thể độc lập hoàn thành mọi hành trình, nhưng khi tất cả được ghép lại, chúng bao phủ mọi ngóc ngách của hòn đảo.
+
+Không hoàn hảo, nhưng hiệu quả. Đôi khi rất đông đúc, đôi khi rất chậm, đôi khi rất nguy hiểm (tỷ lệ tử vong do tai nạn giao thông tại Đài Loan thuộc hàng cao trong các quốc gia phát triển). Nhưng hệ thống này cho phép 23 triệu người trên một hòn đảo dài 394 km có thể tìm thấy nhau mỗi ngày.
+
+Quyết định thô bạo thay đổi bên lái chỉ sau một đêm năm 1946, bảy mươi năm sau đã nuôi dưỡng nên tàu cao tốc, MRT, YouBike, Gogoro và EasyCard. Công cụ đã thay đổi hoàn toàn, nhưng tinh thần "kệ nó, cứ lên đường đã" thì chưa bao giờ thay đổi kể từ ngày đầu tiên.
+
+```tw-timeline
+Trong 80 năm qua, Đài Loan đã hết lần này đến lần khác định nghĩa lại cách mình di chuyển
+1946 | Chuyển sang tay lái phải | Ngày 8 tháng 6, toàn đảo chuyển từ chạy bên trái sang chạy bên phải[^1]
+1996 | MRT Đài Bắc thông xe | Tuyến Mộc Trạch bắt đầu vận hành vào ngày 28 tháng 3[^5]
+2002 | EasyCard ra đời | Một chiếc thẻ kết nối MRT, xe buýt và các cửa hàng tiện lợi sau này[^20]
+2006 | Hầm Tuyết Sơn thông xe | Thời gian từ Đài Bắc đến Nghi Lan rút ngắn từ ~2 giờ xuống 40 phút[^22]
+2007 | Tàu cao tốc thông xe | Khoảng cách Đài Bắc - Cao Hùng được nén xuống còn ~90 phút[^2]
+2012 | YouBike phủ khắp phố phường | Bù đắp "dặm cuối cùng" từ ga MRT về đến nhà[^18]
+2015 | Trạm đổi pin Gogoro | Đổi pin trong 6 giây, thay thế việc đổ xăng[^13]
+2020 | Toàn tuyến Tô Hoa Cải thông xe | Đoạn Tô Áo - Sùng Đức rút ngắn từ 2,5 giờ xuống 1 giờ[^23]
+Nguồn: Tổng hợp từ các chú thích trong bài viết
+```
+
+## Sân bay Đào Viên và cảng Cao Hùng: Hai cửa ngõ của hòn đảo
+
+Mạng lưới đường bộ kết nối nội bộ Đài Loan, nhưng mối quan hệ giữa hòn đảo này với thế giới lại dựa vào hai cửa ngõ: sân bay quốc tế Đào Viên và cảng Cao Hùng.
+
+Sân bay Đào Viên là cảng hàng không quốc tế lớn nhất Đài Loan. Năm 2024, lượng hành khách đạt khoảng 44 triệu lượt, xếp thứ 35 trên thế giới[^24]. Công trình chính của Nhà ga số 3 giai đoạn một đã hoàn thành vào cuối năm 2025 và đang trong giai đoạn thử nghiệm, dự kiến đưa vào hoạt động vào nửa cuối năm 2026; sau khi hoàn tất toàn bộ, công suất sân bay sẽ tăng từ 45 triệu lên 82 triệu lượt mỗi năm, đưa Đài Loan trở lại cuộc cạnh tranh tại các trung tâm trung chuyển của Châu Á[^25]. Tại khu vực Đài Bắc còn có sân bay Tùng Sơn phụ trách các tuyến nội địa và các tuyến bay hai bờ; phía Nam là sân bay Tiểu Cảng Cao Hùng — ba sân bay cộng với một vài sân bay đảo xa đã bao phủ mọi nhu cầu bay ra nước ngoài của Đài Loan.
+
+Câu chuyện vận tải biển còn kịch tính hơn. Từ thập niên 1980 đến những năm 2000, cảng Cao Hùng từng là cảng container lớn thứ ba thế giới, chỉ sau Hồng Kông và Singapore, là trụ cột của ngành hàng hải Châu Á[^26]. Tuy nhiên, sau năm 2000, các cảng của Trung Quốc trỗi dậy nhanh chóng, khiến cảng Cao Hùng lần lượt bị Thượng Hải, Ninh Ba, Thâm Quyến, Quảng Châu, Thanh Đảo vượt mặt. Năm 2024, thứ hạng toàn cầu của cảng Cao Hùng rơi xuống vị trí thứ 18, sản lượng container đạt khoảng 9,43 triệu TEU[^27]. Sự thay đổi thứ hạng này phản ánh nhiều hơn là chỉ về bản thân cảng — đó là tác dụng phụ từ sự chuyển dịch cấu trúc kinh tế Đài Loan từ "công xưởng thế giới" sang "trung tâm chuỗi cung ứng bán dẫn". Cảng Cơ Long thì chuyển hướng theo mô hình cảng tàu du lịch, năm 2024 đón hơn 100 tàu du lịch quốc tế cập bến, trở thành một điểm nút du lịch biển mới nổi tại Châu Á[^28].
+
+> **⚠️ Quan sát về cấu trúc**
+> Sự mất cân bằng trong giao thông đối ngoại của Đài Loan: vận tải hàng không tập trung vào một sân bay Đào Viên chiếm 80% lượng vận tải quốc tế, vận tải biển tập trung vào một cảng Cao Hùng chiếm 60% lượng container. Thiết kế "cửa ngõ đơn lẻ" này khiến số phận của Thành phố Hàng không Đào Viên và khu vực cảng Cao Hùng gắn liền trực tiếp với sự thay đổi công nghiệp của Đài Loan. Khi TSMC quyết định xây nhà máy tại Arizona, lưu lượng khách thương mại tại sân bay Đào Viên cũng giảm theo. Cơ sở hạ tầng đã vượt ra khỏi vai trò phục vụ kinh tế — nó đang được tái định nghĩa cùng với nền kinh tế.
+
+```tw-map
+Tái hiện ngày 6 tháng 8 năm 2026: Các chuyến bay và tàu thuyền quanh Đài Loan theo lộ trình thực tế, tàu hỏa toàn đảo theo lịch trình
+Chuyến bay và tàu thuyền: Quanh Đài Loan | flights,ships | 120.6,23.6,6.3 | 2026-08-06 9
+Đường sắt toàn Đài Loan: Đường sắt truyền thống, Tàu cao tốc, MRT | rail | 120.9,23.8,7 | 2026-08-06 8
+Nguồn: Mini Taiwan Pulse (Migu); Lịch trình TDX của Bộ Giao thông, tín hiệu tàu AIS, FlightRadar24
+```
 
 **Đọc thêm**:
 
-- [Hệ thống xe buýt Đài Loan](/vi/lifestyle/taiwan-bus-system) — "Người không có tay lái" trên hòn đảo xe máy di chuyển như thế nào, và câu chuyện hệ thống này sắp sụp đổ trước tiên ở các vùng nông thôn
-- [Văn hóa cửa hàng tiện lợi Đài Loan](/vi/lifestyle/convenience-store-culture) — Giống như hệ thống giao thông 24 giờ không ngừng quay, một loại cơ sở hạ tầng khác
-- [Văn hóa xe máy Đài Loan](/vi/lifestyle/taiwan-scooter-culture) — Phía sau 14 triệu chiếc xe máy, thiết kế thành phố, chính trị giai cấp và cuộc chiến quyền lộ
-- [Phát triển chuỗi sản xuất xe điện Đài Loan](/vi/technology/taiwan-electric-vehicle-industry-chain) — Ngoài Gogoro, vai trò của Đài Loan trong chuỗi cung ứng xe điện toàn cầu
-- [Đặc điểm địa lý và hình thành hòn đảo Đài Loan](/vi/geography/geography-and-geology) — Nguồn gốc địa chất tấm trong dãy núi Trung ương, sự phân hoá đông tây
+- [Hệ thống xe buýt tại Đài Loan](/vi/lifestyle/taiwan-bus-system) — "Những người không có vô lăng" trên đảo xe máy di chuyển như thế nào, và câu chuyện về việc hệ thống này đang dần sụp đổ ở các vùng nông thôn.
+- [Văn hóa cửa hàng tiện lợi Đài Loan](/vi/lifestyle/convenience-store-culture) — Một loại cơ sở hạ tầng khác hoạt động 24/7 giống như hệ thống giao thông.
+- [Văn hóa xe máy Đài Loan](/vi/lifestyle/taiwan-scooter-culture) — Thiết kế đô thị, chính trị giai cấp và cuộc chiến quyền ưu tiên đường bộ đằng sau 14 triệu chiếc xe máy.
+- [Sự phát triển chuỗi cung ứng xe điện Đài Loan](/vi/technology/taiwan-electric-vehicle-industry-chain) — Ngoài Gogoro, vai trò của Đài Loan trong chuỗi cung ứng xe điện toàn cầu.
+- [Đặc điểm địa lý và sự hình thành đảo Đài Loan](/vi/geography/geography-and-geology) — Nguồn gốc địa chất mảng kiến tạo gây ra sự phân hóa Đông - Tây và dãy núi Trung ương.
 
 ## Dữ liệu công khai
 
-Những bộ dữ liệu chính phủ mở công khai dưới đây cho phép bạn tự kiểm chứng hoặc bác bỏ những quan điểm trong bài viết này. Các liên kết chỉ tới các trang lâu dài của [data.gov.tw](https://data.gov.tw/); với những độc giả làm việc với AI, bạn cũng có thể truy vấn cùng một bộ dữ liệu thông qua cổng MCP dữ liệu mở Đài Loan [Twinkle Hub](https://hub.twinkleai.tw/).
+Những dữ liệu mở từ chính phủ dưới đây có thể giúp bạn tự kiểm chứng hoặc bác bỏ các luận điểm trong bài viết này. Các liên kết dẫn đến trang lưu trữ của [data.gov.tw](https://data.gov.tw/); độc giả sử dụng AI cũng có thể truy vấn cùng bộ dữ liệu thông qua cổng MCP dữ liệu mở của Đài Loan là [Twinkle Hub](https://hub.twinkleai.tw/).
 
-- [Thống kê đăng ký phương tiện cơ giới](https://data.gov.tw/dataset/14208)(Cục Đường Bộ Bộ Giao thông, cập nhật hàng tháng) — 14 triệu xe máy và mật độ 678 chiếc trên mỗi nghìn người ở bài viết, dữ liệu đăng ký hàng tháng ở đây, bạn có thể tự tính toán đường cong vẫn còn leo lên
-- [Thống kê hàng năm tai nạn giao thông loại A1 và A2 thành phố Đào Viên - Thống kê số người bị thương](https://data.gov.tw/dataset/25932)(Cục Cảnh sát Công an thành phố Đào Viên, cập nhật hàng năm) — "Năm 2023 tử vong vì tai nạn giao thông vượt quá 3.000 người" ở bài viết là con số cả nước; đây là chuỗi 24 năm của một thành phố trực thuộc duy nhất, độ phân giải địa phương của cùng một đường cong
+- [Thống kê số lượng xe cơ giới đăng ký](https://data.gov.tw/dataset/14208) (Cục Đường bộ, Bộ Giao thông, cập nhật hàng tháng) — Về mật độ 14 triệu xe máy và 678 xe trên mỗi 1.000 dân được đề cập trong bài, bạn có thể tự tính toán đường cong đang tăng dần này qua số liệu đăng ký hàng tháng tại đây.
+- [Thống kê tai nạn giao thông đường bộ loại A và B tại thành phố Đào Viên theo năm - Thống kê thương vong](https://data.gov.tw/dataset/25932) (Cục Cảnh sát thành phố Đào Viên, cập nhật hàng năm) — Con số "hơn 3.000 người tử vong do tai nạn giao thông năm 2023" trong bài là con số toàn quốc; đây là chuỗi dữ liệu thương vong trong 24 năm của một thành phố trực thuộc trung ương, cho thấy độ phân giải chi tiết trên cùng một biểu đồ.
+
+## Nguồn ảnh
+
+5 hình ảnh CC/thuộc phạm vi công cộng trong bài viết này đều được lưu tại `public/article-images/lifestyle/`, không liên kết trực tiếp đến máy chủ nguồn:
+
+- [Tàu cao tốc Đài Loan 700T, đoạn Bát Quái Sơn (Ảnh bìa)](https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg) — Photo: Rsa, 2013-09-07, CC BY-SA 3.0, Wikimedia Commons
+- [Cửa hầm Tuyết Sơn](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg) — Photo: pacificmorningpost, 2008-06-25, CC BY 2.0, Wikimedia Commons (nguồn gốc từ Flickr)
+- [Tầng sân ga tuyến màu đỏ của ga Đài Bắc](https://commons.wikimedia.org/wiki/File:Platform_1_%26_2,_MRT_Taipei_Main_Station_20260207.jpg) — Photo: Bigmorr, 2026-02-07, CC BY-SA 4.0, Wikimedia Commons
+- [Dòng xe máy chờ đèn đỏ tại ngã tư đường Quảng Tiền](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg) — Photo: Jim Epler, 2007-05-15, CC BY 2.0, Wikimedia Commons (nguồn gốc từ Flickr)
+- [Trạm đổi pin Gogoro GoStation](<https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg>) — Photo: Huyền Sử Sinh, 2020-04-03, CC0, Wikimedia Commons (nguồn gốc từ Flickr)
 
 ## Tài liệu tham khảo
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Ngày 8 tháng 6 năm 1946 Đài Loan chuyển từ lái trái sang lái phải, phối hợp với quy định thống nhất của chính phủ Quốc Dân Đảng
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Ngày 8 tháng 6 năm 1946, Đài Loan chuyển từ tay lái trái sang tay lái phải để phù hợp với quy định thống nhất của Chính phủ Quốc dân.
 
-[^2]: [台灣高鐵 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Quá trình quyết định năm 2000 thay đổi từ hệ thống TGV châu Âu sang Shinkansen Nhật Bản
+[^2]: [Tàu cao tốc Đài Loan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Quá trình ra quyết định đổi từ hệ thống TGV Châu Âu sang Shinkansen Nhật Bản vào năm 2000.
 
-[^3]: [經濟日報：高鐵運量爆表 超越疫前高峰](https://money.udn.com/money/story/8888/7723056) — Năm 2024 toàn năm vận chuyển 78,25 triệu lượt, trung bình hằng ngày 2,14 triệu lượt
+[^3]: [Kinh tế Nhật báo: Lượng vận tải tàu cao tốc bùng nổ, vượt mức đỉnh trước đại dịch](https://money.udn.com/money/story/8888/7723056) — Tổng lượt khách năm 2024 đạt 78,25 triệu lượt, trung bình 214.000 lượt/ngày.
 
-[^4]: [台灣高鐵官方網站：企業資訊](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Tổng cộng vận chuyển gần 1 tỷ lượt khách (cho đến đầu năm 2026)
+[^4]: [Trang web chính thức của Tàu cao tốc Đài Loan: Thông tin doanh nghiệp](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Lũy kế hành khách gần 1 tỷ lượt (tính đến đầu năm 2026).
 
-[^5]: [臺北捷運 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Ngày 28 tháng 3 năm 1996 tuyến Tủa Ba thông xe
+[^5]: [MRT Đài Bắc — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Tuyến Mộc Trạch bắt đầu vận hành vào ngày 28 tháng 3 năm 1996.
 
-[^6]: [臺北大眾捷運公司官方網站](https://www.metro.taipei/) — 117 ga, 131,1 km, vận chuyển hơn 2 triệu lượt khách hàng ngày
+[^6]: [Trang web chính thức của Công ty MRT Đài Bắc](https://www.metro.taipei/) — 117 ga, 131,1 km, trung bình hơn 2 triệu lượt khách mỗi ngày.
 
-[^7]: Quy định cấm ăn uống trên tàu điện ngầm Đài Bắc được thực hiện từ năm thông xe 1996, người vi phạm bị xử phạt Đài tệ mới 1.500-7.500 đồng. Là sự đồng thuận lâu dài của xã hội Đài Loan
+[^7]: Quy định cấm ăn uống trên MRT Đài Bắc được thực hiện kể từ khi thông xe năm 1996, vi phạm sẽ bị phạt từ NT$1.500 đến NT$7.500. Đây là sự đồng thuận lâu dài trong xã hội Đài Loan.
 
-[^8]: [高雄輕軌 — 維基百科](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Tuyến tàu nhẹ vòng lặp Cao Hùng và tình hình vận hành
+[^8]: [Đường sắt nhẹ Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Tuyến đường sắt nhẹ vòng quanh và tình hình vận hành.
 
-[^9]: Đài Loan đăng ký khoảng 14 triệu xe máy, khoảng 678 chiếc trên mỗi nghìn người. Nguồn dữ liệu: Cục Đường Bộ Bộ Giao thông
+[^9]: Số lượng xe máy đăng ký tại Đài Loan khoảng 14 triệu chiếc, tương đương khoảng 678 xe trên mỗi 1.000 dân. Nguồn: Thống kê của Cục Đường bộ, Bộ Giao thông.
 
-[^10]: "Thác nước xe máy" (scooter waterfall) là cách gọi phổ biến của du khách nước ngoài và truyền thông mạng xã hội đối với tình cảnh xe máy tập trung ở các ngã tư Đài Loan, có nhiều video liên quan lan truyền trên YouTube
+[^10]: "Thác nước xe máy" (scooter waterfall) là cách gọi phổ biến của du khách nước ngoài và mạng xã hội đối với dòng xe máy tại các ngã tư Đài Loan; các video liên quan được lan truyền rộng rãi trên YouTube.
 
-[^11]: [法律白話文：機車路權專題——打破機車戒嚴？](https://opinion.udn.com/opinion/story/10043/6442871) — Phân tích bối cảnh lịch sử các hạn chế quyền lộ xe máy Đài Loan và cuộc tranh luận cải cách
+[^11]: [Luật pháp bình dân: Chuyên đề quyền ưu tiên đường bộ của xe máy — Phá bỏ thiết quân luật xe máy?](https://opinion.udn.com/opinion/story/10043/6442871) — Phân tích bối cảnh lịch sử và tranh luận cải cách về các hạn chế quyền ưu tiên đường bộ của xe máy tại Đài Loan.
 
-[^12]: Năm 2023 số người chết vì tai nạn giao thông ở Đài Loan khoảng 3.000 người, là mức cao hơn ở các quốc gia phát triển. Số liệu cụ thể phải theo Trang web truy vấn thông tin an toàn đường bộ của Bộ Giao thông
+[^12]: Năm 2023, số người tử vong do tai nạn giao thông tại Đài Loan khoảng 3.000 người, mức tương đối cao so với các quốc gia phát triển. Tai nạn xe máy chiếm tỷ trọng lớn. Con số cụ thể nên căn cứ theo trang tra cứu thông tin an toàn giao thông của Bộ Giao thông.
 
-[^13]: [Gogoro 官方網站](https://www.gogoro.com/) — Giải thích hệ thống đổi pin và thông tin bố trí GoStation
+[^13]: [Trang web chính thức của Gogoro](https://www.gogoro.com/) — Giải thích về hệ thống đổi pin và thông tin triển khai GoStation.
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Quá trình công việc của Lục Học Tâm: Nike → Microsoft Xbox → Giám đốc Đổi mới HTC → Thành lập Gogoro 2011
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Tiểu sử Lục Học Sâm: Nike → Microsoft Xbox → Giám đốc đổi mới HTC → Thành lập Gogoro năm 2011.
 
-[^15]: Số trạm GoStation đổi pin Gogoro cho đến năm 2025 vượt quá 2.500. Nguồn dữ liệu: Dữ liệu chính thức Gogoro
+[^15]: Số lượng trạm đổi pin Gogoro GoStation tính đến năm 2025 đã vượt quá 2.500 trạm. Nguồn: Dữ liệu chính thức của Gogoro.
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Tháng 4 năm 2022 niêm yết trên Nasdaq ở Mỹ, là công ty khởi nghiệp độc quyền Đài Loan đầu tiên niêm yết ở Mỹ
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Niêm yết trên Nasdaq (Mỹ) vào tháng 4 năm 2022, là startup kỳ lân đầu tiên của Đài Loan niêm yết tại Mỹ.
 
-[^17]: Tỷ lệ thị phần xe máy điện ở Đài Loan khoảng 10% (ước tính năm 2024), Gogoro tổn thất liên tục là thông tin báo cáo tài chính công khai
+[^17]: Thị phần xe máy điện tại Đài Loan khoảng 10% (ước tính năm 2024), Gogoro vẫn đang trong tình trạng thua lỗ theo báo cáo tài chính công khai.
 
-[^18]: [YouBike 微笑單車官方網站](https://www.youbike.com.tw/) — Giới thiệu hệ thống và thông tin trạm: xem tài liệu gốc bên trong
+[^18]: [Trang web chính thức của YouBike](https://www.youbike.com.tw/) — Giới thiệu hệ thống và thông tin các trạm: Xem chi tiết trong liên kết gốc.
 
-[^19]: [YouBike 營運成果](https://www.youbike.com.tw/region/taipei/operation/) — Số trạm thành phố Đài Bắc cho đến tháng 3 năm 2026 khoảng 1.745 trạm
+[^19]: [Kết quả vận hành YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Số lượng trạm tại thành phố Đài Bắc tính đến tháng 3 năm 2026 là khoảng 1.745 trạm.
 
-[^20]: [悠遊卡 — 維基百科](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Năm 2002 phát hành, tích hợp thanh toán đa dạng của tàu điện ngầm, xe buýt, cửa hàng tiện lợi
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Ra mắt năm 2002, tích hợp thanh toán đa dạng cho MRT, xe buýt, cửa hàng tiện lợi, v.v.
 
-[^21]: [台灣 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Dãy núi Trung ương dài khoảng 273 km, diện tích 36.193 km², rộng đông tây khoảng 144 km và dữ liệu địa lý cơ bản khác
+[^21]: [Đài Loan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Các dữ liệu địa lý cơ bản như chiều dài dãy núi Trung ương khoảng 273 km, diện tích 36.193 km², chiều rộng Đông-Tây khoảng 144 km.
 
-[^22]: [雪山隧道 — 維基百科](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Dài 12,9 km, thông xe 2006, là công trình trọng yếu của đường cao tốc quốc lộ 5 Tưởng Vị Thủy, nén chặng Đài Bắc-Nghi Lan từ khoảng 2 giờ xuống 40 phút
+[^22]: [Hầm Tuyết Sơn — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Dài 12,9 km, thông xe năm 2006, là công trình cốt lõi của Quốc lộ số 5 (Cao tốc Tưởng Vị Thủy), rút ngắn thời gian từ Đài Bắc đến Nghi Lan từ khoảng 2 giờ xuống còn 40 phút.
 
-[^23]: [蘇花改 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Toàn tuyến thông xe 2020, đoạn Tư Áo tới Sùng Đức thời gian đi từ 2,5 giờ rút xuống 1 giờ, gồm tranh cãi bảo vệ môi trường
+[^23]: [Tô Hoa Cải — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Thông xe toàn tuyến năm 2020, rút ngắn thời gian đoạn Tô Áo - Sùng Đức từ 2,5 giờ xuống 1 giờ, bao gồm cả các tranh cãi về môi trường trong quá trình thi công.
 
-[^24]: [桃園國際機場 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Năm 2024 sức chứa khách khoảng 44 triệu lượt, là sân bay quốc tế lớn nhất Đài Loan
+[^24]: [Sân bay quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Năm 2024 lượng hành khách đạt khoảng 44 triệu lượt, là sân bay quốc tế lớn nhất Đài Loan.
 
-[^25]: [桃園國際機場第三航廈 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Gồm tiến độ thi công và kế hoạch nâng công suất sân bay lên 82 triệu lượt hàng năm khi hoàn thành toàn bộ
+[^25]: [Nhà ga số 3 Sân bay quốc tế Đào Viên — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Bao gồm tiến độ công trình và quy hoạch nâng công suất sân bay lên 82 triệu lượt sau khi hoàn tất.
 
-[^26]: [高雄港 — 維基百科](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Gồm lịch sử từng xếp hạng cảng container lớn thứ 3 thế giới từ những năm 1980 đến 2000
+[^26]: [Cảng Cao Hùng — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Bao gồm lịch sử từng là cảng container lớn thứ ba thế giới trong giai đoạn 1980-2000.
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Xếp hạng cảng container toàn cầu, Cảng Cao Hùng xếp 18 năm 2024, sức chứa container khoảng 9,43 triệu TEU (xếp hạng năm cụ thể theo công bố chính thức)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Xếp hạng các cảng container toàn cầu, năm 2024 cảng Cao Hùng xếp thứ 18, sản lượng hàng hóa khoảng 9,43 triệu TEU (thứ hạng cụ thể căn cứ theo công bố chính thức).
 
-[^28]: [基隆港 — 維基百科](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Gồm chiến lược chuyển hướng thành cảng mẹ tàu du lịch và kỷ lục tiếp tàu du lịch quốc tế 2024
+[^28]: [Cảng Cơ Long — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Bao gồm chiến lược chuyển đổi thành cảng tàu du lịch và kỷ lục đón tàu du lịch quốc tế năm 2024.

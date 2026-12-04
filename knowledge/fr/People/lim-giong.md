@@ -1,153 +1,155 @@
 ---
-title: "Lim Giong : du quai de « Marche en avant » au Cannes de The Assassin, trente ans d'un déserteur du rock taïwanais"
-description: "Le 7 décembre 1990, à 26 ans, le natif de Changhua Lin Chih-feng a transformé la chanson taïwanaise du registre tragique en rock avec « Marche en avant » ; trois ans plus tard, il ne chantait presque plus. De Goodbye South, Goodbye à The Assassin, quatre prix du Cheval d'or, le prix de la bande originale au Festival de Cannes, le Prix national des arts et de la culture en 2018 : il a passé trente ans à plier son statut de superstar pour devenir, derrière Hou Hsiao-hsien et Jia Zhangke, l'homme qui appuie sur le synthétiseur."
+title: "Lim Giong : du quai de « Vers l'avant » à Cannes avec The Assassin, trente ans de fugue du rebelle du rock taïwanais"
+description: "Le porte-parole du rock taïwanais, parti du jeune homme du quai de « Vers l'avant » en 1990, a brûlé son image d'idole en 1994 avec l'album de bruit électronique Monde du divertissement, avant d'entrer dans la salle de montage de Hou Hsiao-hsien, de Goodbye South, Goodbye à Millennium Mambo, puis de collaborer avec Jia Zhangke sur Still Life et A Touch of Sin, remportant six Golden Horse Awards, le prix de la bande originale à Cannes et le premier Prix national des arts décerné à un compositeur de musique de film en 2018, accomplissant la plus rare des fugues d'identité dans l'histoire de la musique populaire taïwanaise."
 date: 2026-03-31
+category: 'People'
 tags:
   [
-    'Musique',
-    'Musique électronique',
-    'Musique de film',
-    'Art sonore',
-    'Taïwanais',
+    'musique',
+    'musique électronique',
+    'musique de film',
+    'art sonore',
+    'taïwanais',
   ]
-category: 'People'
 subcategory: '音樂'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/林強.md'
-sourceCommitSha: '4b6d28c5'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:a8fc4383d9d485f8'
 sourceBodyHash: 'sha256:d49e5d04c317a204'
-translatedAt: '2026-05-02T11:00:00+08:00'
+translatedAt: '2026-12-02T21:07:27+08:00'
 ---
 
-> **Aperçu en 30 secondes :** Le 7 décembre 1990, à 26 ans, Lin Chih-feng, natif de Changhua, a fait passer la chanson taïwanaise du registre tragique au rock avec « Marche en avant » ; les ventes de ce disque dépassaient le rythme de réapprovisionnement des entrepôts de Rock Records. Quatre ans plus tard, il a brûlé de ses propres mains son personnage d'idole avec un album de bruit électronique, puis a presque disparu de la scène publique. Il n'a pas disparu : il était entré dans la salle de montage de Hou Hsiao-hsien. Pendant les trente années qui ont suivi, il s'est transformé de porte-parole du mouvement de la nouvelle chanson taïwanaise en pionnier de la musique électronique, remportant quatre prix du Cheval d'or de la meilleure musique de film originale, un prix de la bande originale au Festival de Cannes et un Prix national des arts et de la culture, traversant les scènes cinématographiques taïwanaise et chinoise — accomplissant une des désertions identitaires les plus rares de l'histoire de la musique populaire taïwanaise.
+> **Aperçu en 30 secondes :** Le 7 décembre 1990, le Changhuaois Lin Chih-feng, 26 ans, transforme la chanson taïwanaise du registre tragique au rock avec « Vers l'avant » ; les ventes de l'album forcent le dépôt de Rock Records à réapprovisionner en urgence. Quatre ans plus tard, il incinère lui-même son persona d'idole avec un album de bruit électronique, puis disparaît presque du regard public. Il n'a pas disparu, il a rejoint la salle de montage de Hou Hsiao-hsien. Pendant les trente années suivantes, il passe de porte-parole du mouvement de la nouvelle chanson taïwanaise à pionnier de la musique électronique, récolte quatre Golden Horse de la meilleure musique originale de film, un prix de la bande originale à Cannes, un Prix national des arts, traverse les deux scènes cinématographiques de Taïwan et de Chine, et accomplit la plus rare des fugues d'identité de l'histoire de la musique populaire taïwanaise.
 
 ---
 
-## L'adolescent à la coupe pastèque sur le quai
+## Le jeune homme à la coupe « peau de pastèque » sur le quai
 
-Le 7 décembre 1990, Rock Records a sorti un album étrange.[^2]
+Le 7 décembre 1990, Rock Records sort un album étrange.[^2]
 
-La pochette montrait un jeune homme aux cheveux frisés en coupe pastèque, en chemise blanche, devant la gare de Taipei. L'album s'appelait « Marche en avant », et sous le titre était imprimée la transcription minnan « hiàng-tsîng-kiânn » — c'était à l'époque une posture quelque peu provocante. En 1990, le marché de la chanson taïwanaise était dominé par la voie du registre triste : Jody Chiang, Hung Jung-hung, Yeh Ch'i-t'ien, tons douloureux, arrangements proches de l'enka, comme si la langue minnan ne pouvait par nature chanter que la déconvenue.
+La couverture montre un jeune homme aux cheveux naturellement bouclés en « peau de pastèque », chemise blanche, le quai de la gare de Taipei en arrière-plan. L'album s'intitule _Vers l'avant_ (向前走), le titre porte en dessous la transcription phonétique taïwanaise « 向前行 » — une posture quelque peu provocatrice à l'époque. En 1990, le marché de la chanson taïwanaise est dominé par la voie du « chant pleuré » : Chiang Hui, Hung Jung-hung, Yeh Chi-tien, tonalité douloureuse, arrangements style _enka_, comme si la langue taïwanaise ne pouvait intrinsèquement servir qu'à chanter le désarroi.
 
-Les producteurs Bobby Chen, Jonathan Lee et Chou Shih-hui ont décidé de faire l'inverse. Ils ont introduit le rock dans le minnan, laissant le chanteur principal user d'un ton adolescent du genre « je vais tenter ma chance à Taipei », chantant l'excitation d'un train entrant en gare : « On disait avant que Taipei n'est pas chez moi, mais je n'en ressens absolument rien. »[^3]
+Les producteurs Chen Sheng, Li Tsung-sheng et Chou Shih-hui décident de faire l'inverse. Ils injectent du rock dans le taïwanais, font chanter le chanteur avec une voix de « je vais percer à Taipei », cette excitation du train qui arrive en gare : « On m'a dit que Taipei n'était pas mon foyer, mais je n'en ai cure. »[^3]
 
-Le chanteur s'appelle Lim Giong, de son vrai nom Lin Chih-feng, né le 7 juin 1964 à Changhua.[^4] Pendant son service militaire à Matsu, l'armée a projeté Les Garçons de Fengkuei (1983) de Hou Hsiao-hsien. Après l'avoir vu, il s'est dit : voilà ce que peut être le cinéma taïwanais ; voilà combien de sentiments il peut porter envers cette terre. Il s'est juré qu'à la fin de son service, s'il ne pouvait pas faire de musique, il étudierait le cinéma, quitte à commencer comme assistant de Hou Hsiao-hsien.[^5] Il ne s'attendait pas à ce que la voie de la musique s'ouvre la première — et qu'elle s'ouvre en grand.
+Le chanteur s'appelle Lim Giong, de son vrai nom Lin Chih-feng, né le 7 juin 1964 à Changhua.[^4] Pendant son service militaire à Matsu, l'armée projette le film de Hou Hsiao-hsien de 1983, _The Boys from Fengkuei_. À la sortie, il pense : « Alors le cinéma taïwanais peut être fait ainsi, peut porter tant d'émotion pour cette terre. » Il décide que, s'il ne peut travailler dans la musique après sa démobilisation, il apprendra le cinéma, fût-ce comme assistant de Hou Hsiao-hsien.[^5] Il ne s'attendait pas à ce que la voie de la musique s'ouvre la première — et en fanfare.
 
-> **📝 Note du curateur**
-> L'année où « Marche en avant » a explosé, le classement minnan des KTV en a été occupé pendant plusieurs mois. Trois ans après la levée de la loi martiale, toute l'île apprenait à « ne plus se sentir gêné ». Lim Giong, avec une voix d'adolescent qui n'avait pas reçu l'apprentissage du tragique, a chanté le ton collectif de cette époque. Le registre triste de la chanson taïwanaise est façonné par l'environnement temporel ; « Marche en avant » a montré une autre possibilité.
+> **📝 Note du commissaire**
+> L'année où « Vers l'avant » cartonne, le classement KTV des chansons taïwanaises est trusté par ce titre pendant des mois. À peine trois ans après la levée de la loi martiale, toute l'île apprend à « ne pas se soucier du regard moqueur ». Lim Giong, avec une voix de jeune homme jamais formée à la tragédie, chante le ton collectif de cette époque. Le registre tragique de la chanson taïwanaise est façonné par l'environnement de l'époque ; Lim Giong démontre avec « Vers l'avant » qu'une autre possibilité existe.
 
-## Le train le plus rapide, qui freine le plus vite
+## Le train va le plus vite, freine aussi le plus vite
 
-Après « Marche en avant », « Le jeune homme du vent printanier » de 1992 a continué à se vendre. Lim Giong est devenu en une nuit une idole ; Rock Records l'a packagé en artiste-image : Armani, plateaux de variétés, rôle de porte-parole du rock taïwanais.
+Après « Vers l'avant », _Frère cadet du vent printanier_ (1992) continue de se vendre. Lim Giong devient idole du jour au lendemain, Rock Records le package en artiste d'image : costumes Armani, émissions de variétés, incarnation du porte-parole du rock taïwanais.
 
-Il n'aimait pas cela.
+Il n'aime pas ça.
 
-Lim Giong a déclaré dans un entretien : « Parfois, je fuis assez délibérément la personne que j'étais autrefois. »[^6] Plus de cinquante ans, il pointait du doigt en riant ses anciens clips MV en disant cette phrase ; mais à l'époque, la contradiction était réelle.
+Lim Giong a confié en entretien : « Je fais parfois exprès de fuir ce type d'autrefois. »[^6] Il le dit en riant en montrant ses anciens clips, la cinquantaine passée, mais sur le moment la contradiction était bien réelle.
 
-L'album « Entertainment World » de 1994 fut sa déclaration de désertion. Tout l'arrangement fut confié au pionnier de l'électronique Lo Pai-chi ; Lim Giong se rendit en Angleterre pour l'enregistrer, collaborant avec le producteur John Fryer. Dance électronique, bruit industriel, échos de guitares électriques se mêlent ; la pochette est une peinture abstraite, à l'opposé des photos de salon habituelles. Le marché n'a pas suivi.[^7]
+_Monde du divertissement_ (1994) est sa déclaration de fugue. L'album entier est arrangé par le pionnier électronique Lo Pei-chi, Lim Giong part l'enregistrer au Royaume-Uni, collabore avec le producteur John Fryer. Danse électronique, bruit industriel, réverbérations de guitare électrique s'entremêlent, la couverture est une peinture abstraite, en totale rupture avec les codes des pochettes photos de salon de l'époque. Le marché ne suit pas.[^7]
 
-Mais quelqu'un a remarqué.
+Mais une personne a remarqué.
 
-## « Tu ferais mieux de ne pas chanter »
+## « Arrête de chanter, viens créer »
 
-En 1995, Lim Giong fait la connaissance de Hou Hsiao-hsien par l'intermédiaire de Rock Records. Le réalisateur lui dit cette phrase : « Tu ferais mieux de ne pas chanter ; viens donc faire des créations, c'est plus simple. »[^8]
+1995, Lim Giong rencontre Hou Hsiao-hsien par l'entremise de Rock Records. Le réalisateur lui lance : « Arrête de chanter, tu seras plus pur comme créateur. »[^8]
 
-C'est le début du tournant. En 1996, Hou Hsiao-hsien prépare Goodbye South, Goodbye et demande à Lim Giong d'en composer la musique et le thème principal. Lim Giong est si nerveux qu'il dit « ne pas savoir faire de musique de film ». La réponse de Hou Hsiao-hsien : « Si tu ne sais pas, tu n'as qu'à demander aux autres ! » Il l'a emmené étudier auprès de professeurs de conservatoire.[^8]
+C'est le début du basculement. 1996, Hou Hsiao-hsien prépare _Goodbye South, Goodbye_, engage Lim Giong pour la musique et le thème. Lim Giong est terrorisé, avoue « ne pas savoir faire de musique de film ». Hou Hsiao-hsien répond : « Tu ne sais pas, tu n'as qu'à demander ! » et l'emmène voir des professeurs du conservatoire.[^8]
 
-Lim Giong a apporté la langue du synthétiseur électronique au cinéma, collaborant avec des créateurs de la scène underground taïwanaise (Loh Tsui Kweh Commune, Summer Lei) ; il a fait une musique que Hou Hsiao-hsien décrivait comme « collant à chaque plan de manière incroyable ». Le morceau « Auto-destruction » lui a valu le 33ᵉ prix du Cheval d'or de la meilleure chanson originale de film,[^9] et il était à peine entré dans le travail de musique de film qu'il était déjà sur le podium.
+Lim Giong apporte le langage du synthétiseur dans le cinéma, collabore avec des créateurs de la scène underground taïwanaise (Trouble Creek Commune, Lei Guang-xia), produit une bande originale que Hou Hsiao-hsien qualifie de « chaque note tombe juste ». _Auto-destruction_ lui vaut le Golden Horse de la meilleure chanson originale de film à la 33e cérémonie,[^9] alors qu'il vient à peine de débuter la musique de film et se retrouve déjà sur le podium.
 
-La Fondation nationale pour la culture et les arts écrira plus tard : ce que Lim Giong recherche, c'est « une atmosphère et une odeur abstraites », et non une mélodie qui assiste la narration et amplifie les émotions.[^18] Il n'a jamais « fait de la musique pour le cinéma » : il « tournait un autre film avec la musique ».
+La Fondation nationale pour la culture et les arts écrira plus tard de lui : Lim Giong poursuit « l'atmosphère et l'odeur abstraites », non la mélodie qui assiste le récit et rend l'émotion.[^18] Il n'a jamais été « faire de la musique pour le film », il « fait un autre film avec la musique ».
 
-## Entré dans une salle de montage obscure
+## Entrer dans une salle de montage obscure
 
-En 2001, Hou Hsiao-hsien sollicite Lim Giong pour Millennium Mambo.
+2001, Hou Hsiao-hsien appelle Lim Giong pour _Millennium Mambo_.
 
-Ce film sur la génération du tournant du millénaire, les boîtes de nuit et les nuits brumeuses de Taipei a une musique cosignée par Lim Giong (Huang Kai-yu) et le compositeur japonais Yoshihiro Hanno.[^10] Les rythmes électroniques s'infiltrent dans la lumière de la pellicule. Le ralenti d'ouverture où Shu Qi traverse la passerelle de la rue Zhongxiao Est sera plus tard repris en hommage par d'innombrables réalisateurs sinophones. Lim Giong et Huang Kai-yu remportent avec ce film le 38ᵉ prix du Cheval d'or de la meilleure musique de film originale.[^11]
+Ce film sur la génération charnière du millénaire, les boîtes de nuit et les nuits brumeuses de Taipei, porte au générique la musique de Lim Giong (Huang Kai-yu) et du compositeur japonais Han'ya Yoshihiro.[^10] Les battements électroniques s'infiltrent dans la lumière du film. Le ralenti de Shu Qi traversant la passerelle de Zhongxiao East Road sera maintes fois cité par les réalisateurs sinophones. Lim Giong et Huang Kai-yu remportent le Golden Horse de la meilleure musique originale de film à la 38e cérémonie.[^11]
 
-Ensuite, presque tous les films de [[Hou Hsiao-hsien]] portent le nom de Lim Giong. En 2015, The Assassin remporte le prix de la mise en scène à Cannes, et la musique de Lim Giong reçoit également une reconnaissance hors compétition principale, au « Cannes Soundtrack Award » — une reconnaissance internationale du Festival de Cannes pour la musique électronique taïwanaise.[^12]
+Dès lors, presque tous les films de [Hou Hsiao-hsien](/fr/people/hou-hsiao-hsien/) portent le nom de Lim Giong. 2015, _The Assassin_ remporte la mise en scène à Cannes, la musique de Lim Giong est distinguée par le « Prix de la bande originale » hors compétition officielle — une reconnaissance internationale pour la musique de film électronique taïwanaise.[^12]
 
 > **💡 Le saviez-vous**
-> Le premier rôle d'acteur de Lim Giong fut aussi avec Hou Hsiao-hsien. Dans Dust of Angels (1993), il joue un marginal de la pègre taïwanaise. Cette interprétation a permis à Hou Hsiao-hsien de se souvenir de lui ; lui-même y a confirmé qu'il préférait le derrière de la caméra.
+> La première apparition à l'écran de Lim Giong est aussi chez Hou Hsiao-hsien. 1993, _Ah Fei_, il incarne un marginal des triades taïwanaises. Cette prestation marque Hou Hsiao-hsien ; Lim Giong y confirme qu'il préfère l'arrière-caméra.
 
-## De Taipei au Shanxi : quinze années chinoises avec Jia Zhangke
+## De Taipei au Shanxi : les quinze ans chinois de Jia Zhangke
 
-Jia Zhangke est présenté par Hou Hsiao-hsien.
+C'est Hou Hsiao-hsien qui présente Jia Zhangke.
 
-À partir de The World (2004), Lim Giong assure presque toute la musique des films les plus importants de Jia Zhangke pour les quinze années suivantes : Dong (2006), Still Life (2006), 24 City (2008), A Touch of Sin (2013), Ash Is Purest White (2018).[^13] La méthode de collaboration avec Jia Zhangke est très différente de celle avec Hou Hsiao-hsien — avant le tournage, il emmène toujours Lim Giong sur place. Pour 24 City, ils sont allés se promener dans une usine à Chengdu, dans le Sichuan ; pour Still Life, Lim Giong a pris le bateau jusqu'à Fengjie pour y vivre quelques jours, afin de vraiment entrer dans l'état du film.[^13]
+À partir de _The World_ (2004), Lim Giong signe presque toute la musique des films majeurs de Jia Zhangke sur quinze ans : _Dong_ (2006), _Still Life_ (2006), _24 City_ (2008), _A Touch of Sin_ (2013), _Ash Is Purest White_ (2018).[^13] Leur méthode diffère radicalement de celle de Hou Hsiao-hsien — Jia Zhangke emmène systématiquement Lim Giong sur les lieux avant le tournage. Pour _24 City_, ils arpentent ensemble les usines de Chengdu ; pour _Still Life_, Lim Giong prend le bateau jusqu'à Fengjie, y vit plusieurs jours, pour s'imprégner véritablement de l'état d'esprit.[^13]
 
-Jia Zhangke a déjà dit : « La musique est comme l'oxygène ; elle peut nous fournir l'aide émotionnelle la plus simple et la plus indispensable. »[^14]
+Jia Zhangke a dit : « La musique, c'est comme l'oxygène, elle nous apporte l'aide émotionnelle la plus simple et la plus indispensable. »[^14]
 
-La méthode de Lim Giong est exactement cela. Il utilise la musique électronique pour traiter le décalage absurde de la Chine moderne, intégrant la sérénité zen des chants populaires orientaux dans les rythmes électroniques occidentaux. Still Life remporte en 2006 le Lion d'or à Venise ; Lim Giong remporte également avec Do Over de Niu Cheng-tse le 43ᵉ prix du Cheval d'or de la meilleure musique de film originale.[^15] En 2013, pour A Touch of Sin, il utilise comme musique d'ouverture le concept de la « sortie de scène du général » de l'opéra traditionnel et remporte à nouveau le prix du Cheval d'or de la meilleure musique de film originale.[^15] En 2016, il remporte une quatrième fois le même prix pour le documentaire City of Jade de Midi Z.[^16]
+La pratique de Lim Giong est exactement cela. Il traite par la musique électronique l'absurde décalage de la Chine moderne, fond le zen de la ballade orientale dans le battement électronique occidental. _Still Life_ remporte le Lion d'or à Venise en 2006, Lim Giong décroche le Golden Horse de la meilleure musique originale de film à la 43e cérémonie avec _Le Commencement de l'année_ de Nicky Niu.[^15] 2013, _A Touch of Sin_, il conçoit l'ouverture sur le concept de l'opéra traditionnel « Sortie du général », et rafle à nouveau le Golden Horse de la meilleure musique originale de film.[^15] 2016, il obtient pour la quatrième fois ce même Golden Horse pour le documentaire _The City of Jade_ de Chao Te-yin.[^16]
 
-> **📝 Note du curateur**
-> La même décennie, derrière les deux auteurs sinophones les plus importants, Hou Hsiao-hsien et Jia Zhangke, c'est la même personne qui appuie sur le synthétiseur. Il a trouvé un langage sonore qui appartient à la fois aux nuits de Taipei et aux usines du Shanxi : ces notes électroniques solitaires qui poussent toutes seules dans les ruines urbaines.
+> **📝 Note du commissaire**
+> Pendant la même décennie, les deux plus grands auteurs du cinéma sinophone, Hou Hsiao-hsien et Jia Zhangke, ont derrière leur synthétiseur le même homme. Il a trouvé un langage sonore qui appartient autant aux nuits de Taipei qu'aux usines du Shanxi : des notes électroniques solitaires, qui poussent toutes seules dans les friches urbaines.
 
-## Tout est dit, il ne reste que la musique
+## Paroles closes, ne reste que la musique
 
-En août 2017, The Reporter publie un entretien approfondi, sous la plume de Wang Yi-chun, avec un titre lourd : « Tout est dit, il ne reste que la musique — la voie de retrait de Lim Giong ».[^6]
+Août 2017, _The Reporter_ publie un long entretien, texte de Wang Yi-chun, titre lourd : « Paroles closes, ne reste que la musique — la voie de retraite de Lim Giong ».[^6]
 
-Il dit qu'il ne reviendra plus sur scène en tant que chanteur, parce qu'« il n'y a plus rien à dire ».[^6] Il s'est converti au bouddhisme, suit un régime végétarien depuis longtemps ; son studio n'est pas compliqué : surtout une station audio numérique Ableton Live et un vieux synthétiseur MicroKORG. Avec ces deux choses, chez lui à Sansia, il continue à faire des sons que personne ne lui a commandés.
+Il dit ne plus remonter sur scène comme chanteur, car « il n'y a plus rien à dire ».[^6] Il s'est converti au bouddhisme, mange végétarien depuis longtemps, son studio n'a rien de complexe : principalement la station de travail audio numérique Ableton Live et un vieux synthétiseur MicroKORG. Avec ces deux outils, chez lui à Sanxia, il continue de faire des sons que personne ne lui a commandés.
 
-Il refuse la plupart des musiques de films commerciaux, « parce que les réalisateurs demandent une émotion claire, et que je ne sais pas feindre une émotion que je ne ressens pas ».[^17]
+Les musiques de films commerciaux, il les refuse presque toutes, « parce que le réalisateur exige une émotion précise, et je ne sais pas feindre une émotion que je ne ressens pas ».[^17]
 
-En 2018, Lim Giong a remporté le 20ᵉ Prix national des arts et de la culture, première fois que ce prix est attribué à un compositeur de musique de film.[^18] Lors de la cérémonie, il n'a presque pas parlé.
+2018, Lim Giong reçoit le 20e Prix national des arts, première fois que cette récompense va à un créateur de musique de film.[^18] À la cérémonie, il parle à peine.
 
-## Coordonnées d'un déserteur
+## Les coordonnées du fugueur
 
-En étalant la trajectoire de Lim Giong, le plus contre-intuitif n'est pas le « passage de superstar à coulisses » — c'est un mouvement courant de l'histoire de la musique populaire. Le contre-intuitif, c'est le moment : il a quitté le marché grand public en 1996, l'année où il aurait le plus dû capitaliser sur sa victoire ; il avait 32 ans.
+Étaler le parcours de Lim Giong, le plus contre-intuitif n'est pas « la star passe derrière la caméra » — c'est un classique de l'histoire de la musique populaire. Ce qui l'est, c'est le moment : en 1996, l'année où il devrait capitaliser sur son élan, il quitte le marché grand public, à 32 ans.
 
-> Six prix du Cheval d'or, un prix de la bande originale à Cannes, un Prix national des arts et de la culture — venant de cet adolescent qui avait fini de regarder Les Garçons de Fengkuei dans une caserne de Matsu.
+> Six Golden Horse, un prix de la bande originale à Cannes, un Prix national des arts — pour ce garçon qui, dans sa caserne de Matsu, avait vu _The Boys from Fengkuei_.
 
-Le mouvement de la nouvelle chanson taïwanaise marque son point de départ ; le Cheval d'or, Venise et Cannes marquent le lieu où il est arrivé. Et entre ces deux coordonnées, il y a une histoire de fuite de trente ans.
+Le mouvement de la nouvelle chanson taïwanaise marque son point de départ ; les Golden Horse, Venise, Cannes marquent où il est allé. Entre ces deux coordonnées, il y a une histoire de fuite de trente ans.
 
 ---
 
-Ce train a quitté le quai de la gare de Taipei depuis longtemps. Le jeune homme à la coupe pastèque n'est jamais remonté à bord pour chanter. Dans un endroit plus silencieux, il ouvre son ordinateur portable et fabrique un son que personne ne lui a commandé.
+Ce train a quitté le quai de la gare de Taipei depuis bien longtemps. Le garçon à la coupe « peau de pastèque » n'est pas remonté dans le wagon pour chanter. Dans un lieu plus calme, il ouvre son portable, fait un son que personne ne lui a commandé.
 
-**Pour aller plus loin** :
+**Lectures complémentaires** :
 
-- [Hou Hsiao-hsien](/fr/people/hou-hsiao-hsien) — Premier maître de cinéma de Lim Giong, figure centrale du Nouveau cinéma taïwanais
-- [Évolution de la chanson en taïwanais](/fr/music/taiwanese-hokkien-song-evolution) — Vague culturelle à laquelle appartient « Marche en avant » de Lim Giong, contexte de l'évolution du registre triste vers le rock en taïwanais
-- [Chia Yung-chieh](/fr/people/chia-yung-chieh) — Personnalité publique taïwanaise ayant elle aussi accompli une transformation identitaire, du statut d'artiste à celui de force de mobilisation pour la gouvernance publique
+- [Hou Hsiao-hsien](/fr/people/hou-hsiao-hsien) — premier maître cinématographique de Lim Giong, figure centrale du Nouveau Cinéma taïwanais
+- [Évolution de la chanson taïwanaise](/fr/music/taiwanese-hokkien-song-evolution) — la vague culturelle à laquelle appartient « Vers l'avant » de Lim Giong, de la complainte au rock taïwanais
+- [Jia Yong-jie](/fr/people/chia-yung-chieh) — autre figure publique taïwanaise ayant opéré une conversion d'identité, de l'artiste à la mobilisation pour la gouvernance publique
 
 ## Références
 
-[^1]: [Festival du Cheval d'or de Taipei — Lim Giong](https://www.goldenhorse.org.tw/academy/filmacademyplus/class/history/1407) — La page officielle indique « quatorze nominations au Cheval d'or, six prix de la meilleure musique et chanson originales de film remportés ».
+[^1]: [Festival Golden Horse de Taipei — Lim Giong](https://www.goldenhorse.org.tw/academy/filmacademyplus/class/history/1407) — Page officielle indiquant « quatorze nominations aux Golden Horse, six prix de la meilleure musique originale de film et de la meilleure chanson originale ».
 
-[^2]: [Wiki de la musique populaire taïwanaise — Marche en avant](http://www.tpmw.org.tw/index.php/%E5%90%91%E5%89%8D%E8%B5%B0) — Sortie chez Rock Records le 7 décembre 1990, producteurs Bobby Chen, Jonathan Lee et Chou Shih-hui ; données complètes sur ce chef-d'œuvre du rock minnan nouveau.
+[^2]: [Wiki de la musique populaire taïwanaise — Vers l'avant](http://www.tpmw.org.tw/index.php/%E5%90%91%E5%89%8D%E8%B5%B0) — Sortie Rock Records le 7 décembre 1990, producteurs Chen Sheng, Li Tsung-sheng, Chou Shih-hui, données complètes sur l'œuvre représentative du nouveau rock taïwanais.
 
-[^3]: [Wikipédia — Marche en avant (album)](https://zh.wikipedia.org/wiki/%E5%90%91%E5%89%8D%E8%B5%B0) — Informations de production, liste des morceaux, contexte historique et historique des rééditions.
+[^3]: [Wikipédia — Vers l'avant (album)](https://zh.wikipedia.org/wiki/%E5%90%91%E5%89%8D%E8%B5%B0) — Informations de production, liste des pistes, contexte historique et rééditions.
 
 [^4]: [Lim Giong (1964) — Wikipédia](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%BC%B7_%281964%E5%B9%B4%29) — Vrai nom Lin Chih-feng, né le 7 juin 1964 à Changhua, biographie complète et chronologie des œuvres.
 
-[^5]: [Pour Hou Hsiao-hsien, faire chanter une feuille morte — Écouter Lim Giong filmer avec la musique](https://flipermag.com/2015/06/08/525/) — FLiPER, juin 2015. Récit complet de Lim Giong inspiré par Les Garçons de Fengkuei pendant son service militaire à Matsu, et de sa décision d'étudier le cinéma après son service.
+[^5]: [Composer une feuille morte pour Hou Hsiao-hsien — écouter Lim Giong faire du cinéma avec la musique](https://flipermag.com/2015/06/08/525/) — FLiPER, juin 2015. Récit complet de l'inspiration de Lim Giong devant _The Boys from Fengkuei_ pendant son service à Matsu, et sa décision d'apprendre le cinéma après la démobilisation.
 
-[^6]: [The Reporter — Tout est dit, il ne reste que la musique : la voie de retrait de Lim Giong](https://www.twreporter.org/a/interview-lim-giong) — Août 2017, par Wang Yi-chun. Entretien approfondi avec la phrase originale « Parfois, je fuis assez délibérément la personne que j'étais autrefois », descriptions de la vie à Sansia, de l'équipement Ableton Live et MicroKORG.
+[^6]: [The Reporter — Paroles closes, ne reste que la musique : la voie de retraite de Lim Giong](https://www.twreporter.org/a/interview-lim-giong) — Août 2017, texte de Wang Yi-chun. Contient la citation originale « Je fais parfois exprès de fuir ce type d'autrefois », la vie à Sanxia, la description de l'équipement Ableton Live et MicroKORG.
 
-[^7]: [Business Next — Sans devenir le jeune homme du vent printanier, marcher en avant : retrouver soi-même dans le monde de l'électronique](https://www.bnext.com.tw/article/8993/BN-ARTICLE-8993) — Réception de marché de « Entertainment World » et contexte du virage de Lim Giong vers la musique électronique.
+[^7]: [Business Today — Ne plus être le frère cadet du vent printanier, continuer d'avancer dans le monde de l'électro : retrouver son vrai moi après avoir quitté l'auréole de star](https://www.bnext.com.tw/article/8993/BN-ARTICLE-8993) — Réaction du marché à _Monde du divertissement_ et contexte du virage électronique de Lim Giong.
 
-[^8]: [Souvenir d'un bienfaiteur Hou Hsiao-hsien : « Tu ferais mieux de ne pas chanter », Lim Giong introduit aux musiques de film](https://www.thenewslens.com/article/30994) — The News Lens, dialogue clé original et genèse complète du passage de Lim Giong dans les coulisses.
+[^8]: [Se souvenir du bienfaiteur Hou Hsiao-hsien : « Arrête de chanter » ouvre la porte de la musique de film à Lim Giong](https://www.thenewslens.com/article/30994) — The Critical Review Network, dialogue clé et genèse complète du passage derrière la caméra.
 
-[^9]: [Prix du Cheval d'or de la meilleure chanson originale de film — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%89%B5%E9%9B%BB%E5%BD%B1%E6%AD%8C%E6%9B%B2) — Lauréat de la 33ᵉ édition (1996) : Lim Giong, « Auto-destruction » (Goodbye South, Goodbye).
+[^9]: [Golden Horse de la meilleure chanson originale de film — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%89%B5%E9%9B%BB%E5%BD%B1%E6%AD%8C%E6%9B%B2) — 33e cérémonie (1996) : Lim Giong, _Auto-destruction_ (_Goodbye South, Goodbye_).
 
-[^10]: [Wikipédia — Millennium Mambo](https://zh.wikipedia.org/zh-tw/%E5%8D%83%E7%A6%A7%E6%9B%BC%E6%B3%A2) — Musique cosignée par Lim Giong (Huang Kai-yu) et Yoshihiro Hanno ; prix technique du Festival de Cannes (design sonore Tu Duu-chih) et plusieurs prix Cheval d'or dont le meilleur son.
+[^10]: [Wikipédia — Millennium Mambo](https://zh.wikipedia.org/zh-tw/%E5%8D%83%E7%A6%A7%E6%9B%BC%E6%B3%A2) — Musique signée Lim Giong (Huang Kai-yu) et Han'ya Yoshihiro, prix technique de Cannes (sound design Du Du-chih), Golden Horse du meilleur son, etc.
 
-[^11]: [Lim Giong remporte le 43ᵉ prix du Cheval d'or de la meilleure musique de film originale — Banque nationale de mémoire culturelle](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=621829) — Document officiel : Lim Giong remporte avec Do Over le 43ᵉ prix du Cheval d'or de la meilleure musique de film originale.
+[^11]: [Lim Giong remporte le Golden Horse de la meilleure musique originale de film à la 43e cérémonie — Banque nationale de la mémoire culturelle](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=621829) — Enregistrement officiel, Lim Giong primé pour _Le Commencement de l'année_ à la 43e cérémonie.
 
-[^12]: [Lim Giong, génie musical en avance : de la musique avant-gardiste au prix de la meilleure bande originale de Cannes](https://today.line.me/tw/v2/article/oqzvLaj) — VERSE, prix de la bande originale au Festival de Cannes 2015 (hors compétition) pour The Assassin et nominations à la 52ᵉ édition du Cheval d'or.
+[^12]: [Le génie musical trop en avance Lim Giong — de l'avant-garde au prix de la meilleure bande originale à Cannes](https://today.line.me/tw/v2/article/oqzvLaj) — VERSE, _The Assassin_ prix de la bande originale à Cannes 2015 (hors compétition) et nominations à la 52e cérémonie des Golden Horse.
 
-[^13]: [Jia Zhangke × Lim Giong : la musique est comme l'oxygène, elle nous donne l'aide émotionnelle la plus simple](https://simplelife.streetvoice.com/post/music_is_oxygen/) — Simple Life, octobre 2016. Liste complète des collaborations et méthode de travail décrite par Lim Giong : « aller vivre quelques jours sur le lieu de tournage ».
+[^13]: [Jia Zhangke × Lim Giong : la musique comme l'oxygène, l'aide émotionnelle la plus simple](https://simplelife.streetvoice.com/post/music_is_oxygen/) — Simple Life, octobre 2016. Liste complète des collaborations et méthode de travail de Lim Giong « vivre quelques jours sur le lieu de tournage ».
 
-[^14]: [Jia Zhangke × Lim Giong : la musique est comme l'oxygène](https://simplelife.streetvoice.com/post/music_is_oxygen/) — Phrase originale de Jia Zhangke : « La musique est comme l'oxygène ; elle peut nous fournir l'aide émotionnelle la plus simple et la plus indispensable. » (Simple Life 2016)
+[^14]: [Jia Zhangke × Lim Giong : la musique comme l'oxygène, l'aide émotionnelle la plus simple](https://simplelife.streetvoice.com/post/music_is_oxygen/) — Citation originale de Jia Zhangke : « La musique, c'est comme l'oxygène, elle nous apporte l'aide émotionnelle la plus simple et la plus indispensable. » (Simple Life 2016)
 
-[^15]: [Lim Giong (1964) — Chronologie des prix sur Wikipédia](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%BC%B7_%281964%E5%B9%B4%29) — Cheval d'or de la meilleure chanson originale de film 1996, Cheval d'or de la meilleure musique de film originale 2001 (Millennium Mambo), 2006 (Do Over), 2013 (A Touch of Sin) — chronologie complète.
+[^15]: [Lim Giong (1964) — Wikipédia palmarès](https://zh.wikipedia.org/zh-hant/%E6%9E%97%E5%BC%B7_%281964%E5%B9%B4%29) — Golden Horse meilleure chanson originale 1996, Golden Horse meilleure musique originale 2001 (_Millennium Mambo_), 2006 (_Le Commencement de l'année_), 2013 (_A Touch of Sin_), enregistrement complet.
 
-[^16]: [Festival du Cheval d'or de Taipei — City of Jade](https://www.goldenhorse.org.tw/film/about/archive/detail/1521) — 53ᵉ édition (2016) : prix du Cheval d'or de la meilleure musique de film originale pour Lim Giong, City of Jade (documentaire de Midi Z).
+[^16]: [Festival Golden Horse de Taipei — The City of Jade](https://www.goldenhorse.org.tw/film/about/archive/detail/1521) — 53e cérémonie (2016) Golden Horse meilleure musique originale : Lim Giong _The City of Jade_ (documentaire de Chao Te-yin).
 
-[^17]: [Storm Media — Dans les coulisses depuis plus de 10 ans, Lim Giong : « Je ne reviendrai plus chanter »](https://www.storm.mg/lifestyle/325203) — Entretien de 2017. Lim Giong déclare clairement qu'il ne reviendra plus chanter, avec sa position sur les musiques de films commerciaux et sa vision du travail.
+[^17]: [Storm Media — Dix ans derrière la caméra, Lim Giong : je ne referai plus de scène](https://www.storm.mg/lifestyle/325203) — Entretien 2017. Lim Giong explicite les raisons de ne plus chanter, son rapport à la musique de commande et sa vision du travail.
 
-[^18]: [Compositeur de musique de film Lim Giong — Page de la 20ᵉ édition du Prix national de la culture et des arts](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Lauréat de la 20ᵉ édition du Prix national de la culture et des arts en 2018, citation officielle : « Une musique de film d'un style singulier dans le cinéma asiatique contemporain, avec une participation active aux créations artistiques transversales. »
+[^18]: [Créateur de musique de film Lim Giong — Page lauréat du 20e Prix national des arts de la Fondation nationale pour la culture et les arts](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Lauréat 2018 du 20e Prix national des arts, commentaire officiel : « Style distinctif dans la musique de film asiatique contemporaine, participation active à la création artistique transdisciplinaire. »

@@ -17,19 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-11T14:15:48+08:00'
+translatedAt: '2026-11-29T15:51:33.006899+00:00'
 ---
 
-> **30-Second Overview:** In 2004, the Truku became the 12th officially recognized Indigenous group in Taiwan. But this name did not emerge in that year alone. After the 1914 Truku War, mountain villages were forced to relocate to the foothills, and ethnic memory was slowly pieced back together through elders’ oral histories, community fieldwork, and the name-recognition movement. From age 65 to 75, Huang Chang-hsing walked alongside community members to identify over 300 old village sites. Regaining the name restores the label; walking back into the mountains is what turns that label into a way of life.
+> **30-Second Overview:** In 2004, the Truku were officially recognized as Taiwan's 12th indigenous group. However, this name did not originate that year. Following the Truku War in 1914, mountain tribes were forced to relocate to the foothills; their collective memory was slowly reclaimed through oral histories from elders, field surveys by tribal members, and the name recognition movement. From age 65 to 75, Huang Chang-hsing worked with his people to locate over 300 former village sites: while the name recognition movement reclaimed their title, returning to the mountains is what turns that title into a way of life.
 
-![1910 Meeting of Truku Representatives from Various Villages with Japanese Government Officials](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_Meeting of Truku representatives from various villages with Japanese government officials in 1910. Author unknown. Wikimedia Commons, Public Domain._
+![Representatives of various Truku communities meeting with Japanese government officials in 1910](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_Representatives of various Truku communities meeting with Japanese government officials in 1910. Author unknown. Wikimedia Commons, public domain._
 
 ## Huang Chang-hsing Spreads the Map on the Mountain Path
 
@@ -169,20 +173,20 @@ The administrative approval in 2004 is a clear date, but not the period at the e
 
 ## References
 
-[^1]: [Central News Agency: Truku Elder Huang Chang-hsing Shuttles Through Mountains for Decades, Recording Community Migration Ruins](https://www.cna.com.tw/news/acul/202408310089.aspx) — 2024 Central News Agency cultural report, interviewing Truku elder Huang Chang-hsing, recording his traditional territory surveys, migration research, youth training, and over 300 old village sites.
+[^1]: [CNA: Taroko Elder Huang Chang-hsing has traversed the mountains for decades, recording the migration traces of his people](https://www.cna.com.tw/news/acul/202408310089.aspx) — A 2024 CNA cultural report interviewing Taroko elder Huang Chang-hsing, documenting his field surveys of traditional territories, migration research, youth training, and over 300 former tribal sites.
 
-[^2]: [Taiwan Indigenous Cultural Knowledge Network: Historical Migration — Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — Ethnic history article maintained by the Taipei City Government’s Department of Indigenous Affairs, organizing Deluowan, eastward migration to Hualien, village distribution, and post-1914 migration.
+[^2]: [Taiwan Indigenous Culture Knowledge Network: Historical Migration—Truku](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — An ethnic history article maintained by the Taipei City Government Indigenous Peoples Affairs Committee, summarizing Deluban, eastward migration to Hualien, tribal distribution, and migrations following the 1914 events.
 
-[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — English ethnic introduction page of the Council of Indigenous Peoples, noting 2004 official recognition, 2020 population statistics, and cultural information on weaving, facial tattoos, ancestor spirits, and _gaya_.
+[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — The English ethnic introduction page of the Council of Indigenous Peoples, stating the official recognition in 2004, 2020 population statistics, and cultural information regarding weaving, facial tattoos, ancestral spirits, and gaya.
 
-[^4]: [National Cultural Memory Library: Truku Name Recognition Movement](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Interview audio/video data archived by the Ministry of Culture’s Taiwan Story Island project, recording Teyra Yudaw’s explanation of the name recognition movement, the previous 12 years of internal consciousness, and oral history work.
+[^4]: [National Cultural Memory Bank: The Truku Name Rectification Movement](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — Interview video data archived by the Ministry of Culture's Taiwan Story Island, featuring Teyra Yudaw's explanations regarding the name rectification movement, tribal consciousness during the preceding 12 years, and oral history work.
 
-[^5]: [Academia Sinica Academia Electronica: Ethnic Imagination and/or Ethnic Revitalization — The Meaning and Dilemmas of the Truku (People) Separation/Name Recognition Movement](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — Zhao Zhongqi’s 2004 academic article abstract, discussing the classification history of the Truku being grouped under the Atayal, the name recognition movement, and post-recognition name controversies.
+[^5]: [Airiti Library: National Imagination and/or National Revitalization—The Significance and Dilemmas of the Truku (People) Separation/Name Rectification Movement](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — An abstract of a 2004 academic article by Chao Chung-chi, discussing the history of the Truku being classified under the Atayal people, the name rectification movement, and naming controversies following rectification.
 
-[^6]: [Indigenous Literature: Viewing Traditional Values Facing Colonial Rule Through the Truku War Against Japan](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — Electronic journal article from the Council of Indigenous Peoples’ literature, analyzing the time, military scale of the 1914 war, and the conflict between Truku life values and Japanese sovereignty.
+[^6]: [Indigenous Peoples Literature: Traditional Values Facing Colonial Rule through the Lens of the Truku Battles against Japan](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — An electronic journal article from the Council of Indigenous Peoples, analyzing the timing and military scale of the 1914 battles, as well as the conflict between Truku life values and Japanese sovereignty.
 
-[^7]: [Encyclopedia of Taiwan Indigenous Peoples: Truku War](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — Entry in the Taiwan Indigenous History and Culture Research Database, organizing historical materials on the 1914 eastern and western armies,隘勇 lines, village numbers, and post-war confiscation of firearms.
+[^7]: [Encyclopedia of Taiwan's Indigenous Peoples: The Truku Battles](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — An entry from the Indigenous History and Culture Research Database, summarizing historical materials such as the 1914 eastern and western routes of the military, the Guardline, tribal numbers, and the post-war confiscation of firearms.
 
-[^8]: [Taiwan National Parks Theme Network: Truku Hunting Culture and Knife-Making Art](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — National Parks theme article introducing hunting seasons, hunting area norms, group cooperation, knife uses, and quotes from knife maker Xu Youxiang.
+[^8]: [Taiwan National Parks Thematic Website: Truku Hunting Culture and Blade Forging Art](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — A thematic article from the National Park Service, introducing hunting seasons, hunting area regulations, group cooperation, tool uses, and direct quotes from blade maker Hsu Yu-hsiang.
 
-[^9]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — Chinese ethnic introduction article organizing main residences, _gaya_, _tminun_ weaving, facial tattoos, agriculture, dwellings, xylophones, and jaw harps.
+[^9]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — A Chinese ethnic introduction article, summarizing cultural data including primary residences, gaya, tminun weaving, facial tattoos, farming, traditional houses, xylophones, and jaw harps.

@@ -9,20 +9,24 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-17
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-red-green-post-boxes.webp'
+imageCredit: 'CEphoto, Uwe Aranas / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Post-boxes-01.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣郵政.md'
-sourceCommitSha: 'f64069ec0'
-sourceContentHash: 'sha256:8099a54c43948775'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:5f00da1138d0a958'
 sourceBodyHash: 'sha256:3422a46a0cbc8816'
-translatedAt: '2026-09-11T05:08:02+08:00'
+translatedAt: '2026-11-29T18:26:10.196846+00:00'
 ---
 
-> **30-Second Overview:** In 1888, Liu Ming-chuan established the Taiwan Postal Bureau in Taipei Prefecture. After 1895, postal services were integrated into the transportation and telecommunications network of Japanese colonial rule. Today, Chunghwa Post simultaneously delivers mail, manages savings, sells insurance, and handles logistics, reinventing itself through 24-hour i-Postboxes and mobile post offices. This article argues that the most important function of the post office has never been merely delivering letters, but ensuring that a person from afar, a small deposit, or a public service has the opportunity to reach the specific individual at that address.
+> **30-Second Overview:** In 1888, Liu Ming-chuan established the Taiwan Postal Administration in Taipei. After 1895, postal services were integrated into the transportation and telecommunications networks of Japanese colonial rule. Today's Chunghwa Post delivers mail, manages savings, sells insurance, and handles logistics, while reinventing itself through 24-hour iPost lockers and mobile post offices. This article argues that the most important function of a post office has never been merely delivering letters, but rather ensuring that a person far away, a small deposit, or a public service has the opportunity to reach the specific individual at a given address.
 
 ![Exterior of Taipei Post Office, 2019.](https://upload.wikimedia.org/wikipedia/commons/4/43/Taipei_Post_Office%2C_Chunghwa_Post_20190406.jpg)
 
-_Image: Solomon203 / [Wikimedia Commons Archive Page](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
+_Image: Solomon203 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_Post_Office,_Chunghwa_Post_20190406.jpg), CC BY-SA 4.0._
 
 ## A Letter Without a House Number
 

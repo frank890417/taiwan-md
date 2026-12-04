@@ -1,9 +1,9 @@
 ---
-title: 'Kuo Hong-chih: Cầu thủ đầu tiên của Đài Loan trong MLB với Home Run và All-Star, Khuỷu tay nói "không" nhưng anh ấy vẫn tiếp tục ném'
-description: 'Sinh ngày 23 tháng 7 năm 1981, Kuo Hong-chih là cầu thủ thứ tư của Đài Loan lên sân chơi MLB, đồng thời cũng là cầu thủ Đài Loan đầu tiên trong lịch sử đánh được home run ở Đại liên đấu và vào được All-Star Game của MLB. Suốt sự nghiệp anh lao động tại Los Angeles Dodgers với vai trò left-handed reliever quan trọng, năm 2010 đạt được ERA 1.20 – con số đỉnh cao, nhưng chấn thương bao lần buộc khuỷu tay phải dừng lại, và mỗi lần anh đều trở lại.'
+title: 'Quách Hoằng Chí: Người Đài Loan đầu tiên đánh home run và tham dự All-Star tại MLB, khẳng định khuỷu tay không ngăn được bước tiến'
+description: 'Tay ném trái có xuất thân từ Đài Nam này đã gia nhập MLB dưới màu áo Los Angeles Dodgers vào năm 2005, trở thành cầu thủ thứ tư của Đài Loan thi đấu tại giải đấu lớn nhất hành tinh. Năm 2010, anh đã có một mùa giải đỉnh cao với chỉ số ERA là 1.20, lập kỷ lục MLB khi liên tiếp đối đầu với 36 tay đập trái mà không để họ đánh trúng bóng, đồng thời trở thành cầu thủ Đài Loan đầu tiên được chọn vào đội hình All-Star và là người đầu tiên đánh được home run tại MLB. Dù phải trải qua năm lần phẫu thuật khuỷu tay trong suốt sự nghiệp, anh đều đã quay trở lại thi đấu sau mỗi ca mổ. Sau khi giải nghệ, anh đã dấn thân vào giáo dục bóng chày, biến những kinh nghiệm về chấn thương thành bản đồ cảnh báo cho các thế hệ pitcher hậu bối.'
 date: 2026-03-19
 category: 'People'
-tags: ['Thể thao', 'Bóng chày', 'MLB', 'Đội Dodgers', 'Left-handed pitcher']
+tags: ['Thể thao', 'Bóng chày', 'MLB', 'Dodgers', 'Tay ném trái']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-11-29T04:42:40.988174+00:00'
 ---
 
 # Kuo Hong-chih: Cầu thủ đầu tiên của Đài Loan trong MLB với Home Run và All-Star, Khuỷu tay nói "không" nhưng anh ấy vẫn tiếp tục ném

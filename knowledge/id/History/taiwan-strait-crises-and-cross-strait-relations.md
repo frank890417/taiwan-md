@@ -23,8 +23,10 @@ sporeLinks:
     platform: 'threads'
     date: '2026-04-08'
     url: 'https://www.threads.com/@taiwandotmd/post/DW2rgufk40S'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/台海危機與兩岸關係發展.md'
-sourceCommitSha: '5aa11ee92'
+sourceCommitSha: 'be13f045'
 sourceContentHash: 'sha256:292f82300f3a8a11'
 sourceBodyHash: 'sha256:dbb56e0c9c904d7c'
 translatedAt: '2026-09-23T22:11:56+08:00'
@@ -82,7 +84,7 @@ Penghinaan ini memicu reaksin rantai di Washington. Para legislator pro-Taiwan m
 
 Pada 9 Juni 1995, Lee Teng-hui kembali ke almamakternya, Universitas Cornell, dan memberikan kuliar luar biasa dengan tema "Keinginan Rakyat, Hati Kami"[^11]。 Ia tidak pernah mengucapkan kata "independensi Taiwan", namun seluruh pidatnya berulang kali menggunakan klaim "Republik Tiongkok (Taiwan) ada di Taiwan" dan membahas "kedaulatan ada di tangan rakyat", yang secara tidak langsung menegaskan identitas negara Taiwan di atas panggung AS. Reaksi Beijing adalah "Bisa ditoleransi, tidak bisa ditoleransi lagi"[^1]。
 
-Pada Juli, _Xinhua News Agency_ mengumumkan bahwa PLA akan melakukan uji coba rudal. Namun melalui saluran rahasia, Beijing memberi tahu penasehat kebijakan nasional Lee, Tseng Yong-xian, bahwa "beberapa minggu lagh akan ada rudal yang diluncurkan ke arah Taiwan, jangan khawatir"[^\5][^\10]。 Tseng Yong-xian pernah menjadi duta khusus Lee pada 1992 dan diterima oleh Yang Shangkun[^10]。 Garis komunikasi rahasia ini memungkinkan kedua belah pihak untuk mengetahui batasannya.
+Pada Juli, _Xinhua News Agency_ mengumumkan bahwa PLA akan melakukan uji coba rudal. Namun melalui saluran rahasia, Beijing memberi tahu penasehat kebijakan nasional Lee, Tseng Yong-xian, bahwa "beberapa minggu lagh akan ada rudal yang diluncurkan ke arah Taiwan, jangan khawatir"[^5][^10]。 Tseng Yong-xian pernah menjadi duta khusus Lee pada 1992 dan diterima oleh Yang Shangkun[^10]。 Garis komunikasi rahasia ini memungkinkan kedua belah pihak untuk mengetahui batasannya.
 
 Mulai 21 Juli 1995, _Divisi Kedua Artileri_ meluncurkan enam rudal DF-15 secara berturut-turut di perairan 36 mil laut utara Taiwan[^5][^10]。 Pada Agustus, armada laut _South China Sea Fleet_ mengirim 59 kapal perang untuk latihan, dan udara PLA melakukan 192 penerbangan[^5]。
 

@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-13T17:52:07+08:00'
+translatedAt: '2026-11-28T23:03:03.695254+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Die Wenhu-Linie ist heute die bekannte braune Linie in Taipei, doch ihre Vorgängerin, die Muzha-Linie, erlebte vor der Eröffnung Brände, Reifenplatzer, Dachrisse und Vertrauenskrise. Dieser Artikel beginnt mit der ersten U-Bahn im Jahr 1996 und verfolgt, wie ein ausländisches System nach dem Rückzug des Herstellers von einem Team in Taiwan neu verstanden, gewartet und schließlich zu einer Infrastruktur wurde, die täglich Menschen durch die Stadt transportiert. Der Fokus liegt nicht auf dem Ruhm des „ersten U-Bahn“, sondern darauf, welches Wissen ein öffentliches System aus seinen Fehlern an die nächste Fahrt weitergibt.

@@ -16,6 +16,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/taichung-mrt-train-near-hsr-station-2020.webp'
+imageCredit: 'Cheng-en Cheng / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2020-11-20_MRT_train_near_HSR_Taichung_Station_(Taichung_Metro).jpg'
 rationale:
   why_this_hook: '以綠線兩次安全挫折對照通車與運量，說明捷運如何成為城市信任的日常工程。'
   whats_excluded: '不重述全台捷運史，也不把未核定的遠期路網當成既成事實。'
@@ -24,10 +28,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/台中捷運.md'
-sourceCommitSha: 'd9ef16d5e'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:9851afbe3b082508'
 sourceBodyHash: 'sha256:9e4ce2561244c6a9'
-translatedAt: '2026-09-23T02:16:35.627596+00:00'
+translatedAt: '2026-11-28T22:40:19.314526+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 2020, la première ligne de métro verte de Taïchung a été arrêtée pour défaillance de l'accouplement au cours de la 6ᵉ journée d'exploitation d'essai, et n'a été mise en service officielle qu'un an plus tard. Cette ligne surélevée de 16,7 km relie Beitun, la rue Wénchén et la gare de l'étau de Taïchung, amenant une ville longtemps dépendante des autobus, des motos et des automobiles dans l'ère du rail où il faut discuter des correspondances, de la sécurité et de la marche à pied. Ce qui a véritablement changé, ce n'est pas seulement d'où viennent les passagers, c'est que Taïchung commence à réinventer ses distances à partir de « la prochaine station ».

@@ -3,19 +3,23 @@ title: '台湾鉄路弁当：一切れの排骨が、長い旅路を台湾人の
 description: '1914年のホームでの呼び売り、1956年食堂車のない特急列車、1961年先に揚げてから煮込んだ排骨、そして2000年再び行列を作った丸型弁当箱。移動のために生まれた一食が、スピード、保存性、地方の味、職人の手の中で、いかにして台湾人が旅路と故郷を認識する味へと変わったのか。'
 date: 2026-08-15
 category: 'Food'
-subcategory: '飲食場景'
 tags: ['台湾鉄路弁当', '鉄道グルメ', '食文化', '鉄道文化', '日常生活']
+subcategory: '飲食場景'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/food/tra-pork-chop-bento-2014.webp'
+imageCredit: 'hirotomo t / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:60%E5%85%83%E8%87%BA%E9%90%B5%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6_(13344634153).jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/台灣鐵路便當.md'
-sourceCommitSha: 'ed9e8cc78'
-sourceContentHash: 'sha256:9ecc268d4747db23'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:49502c21eef4977a'
 sourceBodyHash: 'sha256:99086673f8517f78'
-translatedAt: '2026-09-12T17:36:28.546602+00:00'
+translatedAt: '2026-11-28T21:01:09.121778+00:00'
 ---
 
 **30秒概要：** 台鉄弁当は最初から「古早味（ノスタルジックな味）」として作られて鉄道に載せられたわけではなく、まず長距離旅行の解決策として生まれ、その後ホームでの呼び売りや車内販売、保存技術、そして世代を超えた旅客の記憶の中で、一つの「台湾の味」へと変わっていきました。1914年にはすでに商人がホームで鉄道弁当を売っていました。1956年には飛快車（特急に相当）に食堂車がなかったことがきっかけで、排骨飯（パイグーファン）の原型が生まれました。1961年には「先に揚げてから煮込む」製法で保存の問題を解決し、多くの人が知るあの味が確立されました。[^1]
@@ -154,30 +158,30 @@ _図：2010年、台鉄EMU600型電車EMC610の車内に積まれた12箱の台�
 
 ## 参考資料
 
-[^1]: [「鉄道弁当」から「台鉄弁当」へ：台湾鉄道弁当の歴史文化考察（1906-2006）](https://www.th.gov.tw/News_Content/35/10062/) — 国史館台湾文献館 2026 年の講座回顧、1906 年の車内販売、1914 年のホーム弁当、1951 年の餐旅サービス所およびその後の人物の転機を整理。
+[^1]: [「鉄道弁当」から「台鉄弁当」へ：台湾鉄道弁当の歴史文化考察（1906-2006）](https://www.th.gov.tw/News_Content/35/10062/) — 国史館台湾文献館 2026 年講座回顧、1906 年の車内販売、1914 年のホーム弁当、1951 年の餐旅サービス所およびその後の人物の転換を整理。
 
-[^2]: [台湾鉄道弁当の歴史文化考察（1906〜2006）](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — 国立図書館台湾書目統合検索の学術書目ページで、研究題名・著者・雑誌情報を提供し、学術情報源の索引として機能する。
+[^2]: [台湾鉄道弁当の歴史文化考察（1906~2006）](https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id=%22A2023036084%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search) — 国立図書館台湾書目統合検索の学術書目ページ、研究題名・著者・雑誌情報を提供し、学術情報源の索引として機能。
 
-[^3]: [台日鉄道博物館共同企画「和風×台味 台湾鉄道の食文化」交流協力企画展](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — 国立鉄道博物館準備室 2025 年公式展示記事、188 点の展示品と食堂車・車内販売・茶水・鉄道旅館の展示構成を記録。
+[^3]: [台日鉄道博物館共同企画「和風×台味 台湾鉄道の食文化」交流協力企画展](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=232598) — 国家鉄道博物館準備室 2025 年公式展示記事、188 点の展示品と食堂車・車内販売・茶水・鉄道ホテルの展示文脈を記録。
 
-[^4]: [台湾鉄道弁当はいつから販売されているのか？](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio 2018 年記事、日本の駅弁・1949 年以降の台鉄弁当販売・1960 年の小営業所・地方駅弁当・2016 年の販売経緯を整理。
+[^4]: [台湾鉄道弁当はいつから販売され始めたのか？](https://storystudio.tw/article/gushi/railway-bento) — StoryStudio 2018 年記事、日本の駅弁・1949 年以降の台鉄弁当販売・1960 年の小営業部・地方駅弁当・2016 年の販売文脈を整理。
 
-[^5]: [アルミ製円形台鉄弁当箱](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — 国立台湾歴史博物館蔵品ページ、弁当箱の寸法・局章・「私用禁止」表示、および木片・アルミ・発泡スチロール・紙箱などの素材変遷を記録。
+[^5]: [アルミ製円形台鉄弁当箱](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.1782) — 国立台湾歴史博物館蔵品ページ、弁当箱の寸法・局章・「私用禁止」表示、および木片・アルミ・発泡スチロール・紙箱などの材質変化を記録。
 
-[^6]: [出発！一個の弁当から始まる台湾鉄道食文化の新たな旅](https://www.tdri.org.tw/zh-TW/news/727) — 台湾デザイン研究院 2026 年上期計画記事、鳳山体験店・2030 年体験館構想および食材・製造工程・餐務業務分担を説明。
+[^6]: [出発！一個の弁当から、台湾鉄道食文化の新たな旅路を開く](https://www.tdri.org.tw/zh-TW/news/727) — 台湾デザイン研究院 2026 年前期計画記事、鳳山体験店・2030 年体験館構想および食材・製造工程・餐務業務分担を説明。
 
-[^7]: [〔109年度〕台鉄鉄道弁当撮影計画](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — 国立鉄道博物館準備室 2020 年計画ページ、映像と模型で各レストランおよび車内サービス部所の弁当献立を保存することを説明。
+[^7]: [〔109年度〕台鉄鉄道弁当撮影計画](https://www.nrm.gov.tw/News_Content.aspx?n=8608&s=135604) — 国家鉄道博物館準備室 2020 年計画ページ、映像と模型により異なる食堂および車勤サービス部所の弁当献立を保存することを説明。
 
-[^8]: [台日鉄道文化外交のさらなる進展 日本鉄道博物館が初の台湾鉄道文化展を開催](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — 国立鉄道博物館準備室 2024 年プレイベント記事、李玉霞・黄明珠が制作経験を共有し、弁当を味覚の記憶として展示する手法を記録。
+[^8]: [台日鉄道文化外交のさらなる進展 日本鉄道博物館が初の台湾鉄道文化展を開催](https://www.nrm.gov.tw/News_Content.aspx?n=3307&s=224006) — 国家鉄道博物館準備室 2024 年プレイベント記事、李玉霞・黄明珠が製作経験を共有し、弁当を味覚の記憶として展示する方式を記録。
 
 [^9]: [ネット予約で弁当を予約](https://www.railway.gov.tw/tra-tip-web/tip/tip00C/tipC21/view?proCode=8ae4cac3756b7b41017572e7c4fc178f&subCode=8ae4cac3756b7b41017573e22d9418eb) — 国営台湾鉄路股份有限公司業務情報ページ、弁当予約・支払い・配送区間・弁当券および乗車日前日 17 時締切ルールを説明。
 
 [^10]: [国営台湾鉄路股份有限公司餐旅分処](https://www.railway.gov.tw/tra-tip-web/tip/tip004/tip421/entry) — 国営台湾鉄路股份有限公司餐旅サービスページ、現行の餐旅分処と弁当販売サービスの公式入り口を掲載。
 
-[^11]: [弁当箱は台湾の列車の伝統です](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Eater 2019 年英文田野報導、公式製造場所・価格・年間販売数・駅別差異・地方弁当および台鉄排骨の製法を記録。
+[^11]: [弁当箱は台湾列車の伝統](https://www.eater.com/2019/3/6/18241749/bento-box-best-food-train-stations-taiwan) — Eater 2019 年英語現地報道、公式製造場所・価格・年間販売量・駅別差異・地方弁当および台鉄排骨の製法を記録。
 
-[^12]: [「鉄道弁当」から「台鉄弁当」へ：台湾鉄道弁当の歴史文化考察（1906－2006）](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — 曾令毅が『中国飲食文化』第19巻第2号に掲載した学術論文の要旨、1914・1956・1961・2000・2005年および李玉霞などの重要な転機を明記。
+[^12]: [「鉄道弁当」から「台鉄弁当」へ：台湾鉄道弁当の歴史文化考察（1906－2006）](https://www.airitilibrary.com/Article/Detail/18119301-N202311210007-00004) — 曾令毅が『中国飲食文化』第 19 巻第 2 号に掲載した学術論文の要旨、1914・1956・1961・2000・2005 年および李玉霞などの重要な転換点を明確に説明。
 
-[^13]: [TRAライスボックスの段ボール箱、TRA EMC610 20101203.jpg](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons 画像ページ、2010 年 EMU600 車内に積まれた 12 箱の台鉄弁当、撮影者 Solomon203、CC BY-SA 3.0 ライセンス。
+[^13]: [TRAライスボックスの段ボール箱（TRA EMC610 20101203.jpg）](https://commons.wikimedia.org/wiki/File:TRA_Rice_Box_corrugated_boxes_in_TRA_EMC610_20101203.jpg) — Wikimedia Commons 画像ページ、2010 年 EMU600 車両内側に積まれた 12 箱の台鉄弁当を記録、撮影者 Solomon203、CC BY-SA 3.0 ライセンス。
 
-[^14]: [懐かしい味──弁当文化が再び流行](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — 張夢瑞、『台湾光華』2003 年、2000 年台湾鉄道懐古弁当が限定千個で販売開始20分で完売、イベント総計約9万個販売の記録。
+[^14]: [懐かしい味──弁当文化が再流行](https://www.taiwan-panorama.com/Articles/Details?Guid=3cd2ae7a-f0e1-4aa2-8696-9af844ba112c&CatId=10&postname=%E6%87%B7%E8%88%8A%E7%9A%84%E6%BB%8B%E5%91%B3%E2%94%80%E2%80%94%E4%BE%BF%E7%95%B6%E6%96%87%E5%8C%96%E5%86%8D%E6%B5%81%E8%A1%8C) — 張夢瑞、『台湾光華』、2003 年、2000 年台湾鉄道懐かし弁当が限定千個販売、発売 20 分で完売、イベント総計約 9 万個販売の記録を記録。

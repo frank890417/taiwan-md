@@ -1,9 +1,9 @@
 ---
-title: 'Kuo Hung-chih: Home Run MLB Pertama Taiwan & All-Star, Siku Berkata Tidak Tapi Dia Tetap Melempar'
-description: 'Lahir 23 Juli 1981, Kuo Hung-chih adalah pemain bisbol Taiwan keempat yang naik ke MLB, dan juga pemain pertama dalam sejarah Taiwan yang memukul home run di Liga Mayor serta pertama yang terpilih ke MLB All-Star Game. Karirnya di Los Angeles Dodgers sebagai pitcher kiri kunci bullpen, pada 2010 mencatat ERA 1.20 yang luar biasa, namun cedera berulang memakahkan siku berhenti, dan dia selalu kembali.'
+title: 'Kuo Hong-chih: Pemain Taiwan Pertama yang Mencetak Home Run dan Masuk All-Star MLB, Siku Mengatakan Bahwa Ia Tidak Hanya Terus Melempar'
+description: 'Pitcher kidal asal Tainan ini mewakili Los Angeles Dodgers di MLB pada tahun 2005, menjadikannya pemain keempat dari Taiwan di Liga Utama Amerika. Pada tahun 2010, ia mencatatkan musim puncak dengan ERA 1,20, memecahkan rekor MLB dengan tidak memberikan hit kepada 36 pemukul kidal berturut-turut, serta menjadi pemain pertama dalam sejarah Taiwan yang terpilih masuk All-Star MLB dan pemain pertama yang mencetak home run di MLB. Meskipun menjalani lima kali operasi siku sepanjang karier profesionalnya, ia selalu berhasil kembali setelah setiap operasi. Setelah pensiun, ia mendedikasikan diri pada pendidikan bisbol, mengubah pengalaman cedera menjadi peta peringatan bagi para pitcher generasi penerus.'
 date: 2026-03-19
 category: 'People'
-tags: ['Olahraga', 'Bisbol', 'MLB', 'Dodgers', 'Pitcher Kiri']
+tags: ['Olahraga', 'Bisbol', 'MLB', 'Dodgers', 'Pitcher Kidal']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/郭泓志.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:e02695ed5dc8f6ea'
 sourceBodyHash: 'sha256:adcefdbac44146e6'
-translatedAt: '2026-08-03T21:46:29+08:00'
+translatedAt: '2026-11-29T04:40:28.698682+00:00'
 ---
 
 # Kuo Hung-chih: Home Run MLB Pertama Taiwan & All-Star, Siku Berkata Tidak Tapi Dia Tetap Melempar

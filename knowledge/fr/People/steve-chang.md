@@ -1,20 +1,28 @@
 ---
-title: "Steve Chang : diplômé en mathématiques de l'université Fu Jen, il a vendu des logiciels antivirus au monde entier"
-description: "Né en 1954, Steve Chang est diplômé en mathématiques de l'université Fu Jen Catholique, puis a obtenu un master en informatique à l'université Lehigh aux États-Unis. En 1988, à 34 ans, il cofonde Trend Micro avec Eva Chen à Los Angeles. Le 18 août 1998, Trend Micro est cotée à la Bourse de Tokyo (4704) et la même année au Nasdaq, devenant la première entreprise de logiciels taïwanaise cotée au Japon. En 2007, il crée Flow Social Enterprise, puis fonde la Ming Yi Foundation en 2019, orientant son parcours de la cybersécurité vers l'entreprise sociale."
+title: "Chang Ming-jen : Diplômé en mathématiques de l'Université Fu Jen, il a vendu des logiciels antivirus au monde entier"
+description: "Entrepreneur taïwanais diplômé en mathématiques de l'Université Fu Jen et titulaire d'un master en informatique de l'Université Lehigh aux États-Unis. À l'âge de 34 ans en 1988, il a cofondé Trend Micro avec Chen Yi-hua à Los Angeles. En 1991, le lancement du logiciel antivirus PC-cillin a ouvert le marché grand public. Le 18 août 1998, l'entreprise a été cotée à la Bourse de Tokyo avant d'entrer au Nasdaq la même année, devenant la première société de logiciels taïwanaise cotée au Japon. En 2008, le lancement du Smart Protection Network a achevé sa transition de l'antivirus local vers la protection dans le cloud. Après avoir fondé Ruoshui International en 2007 et la Fondation Ming-Yi en 2019, il s'est tourné vers l'utilisation de méthodes commerciales pour résoudre des problèmes sociétaux après avoir vendu ses logiciels antivirus au monde entier."
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
+tags:
+  [
+    'Technologie et entreprise',
+    'Trend Micro',
+    'Industrie de la cybersécurité',
+    'Secteur du logiciel',
+    'Internationalisation',
+    'Entreprise sociale',
+  ]
 subcategory: '科技與企業'
-tags: ['科技與企業', '趨勢科技', '資安產業', '軟體業', '國際化', '社會企業']
-readingTime: 7
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 7
 translatedFrom: 'People/張明正.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '0511ada513'
 sourceContentHash: 'sha256:932e4c30cdddd3e0'
 sourceBodyHash: 'sha256:21c31465830632be'
-translatedAt: '2026-05-25T21:07:36Z'
+translatedAt: '2026-12-02T17:26:38.407535+00:00'
 ---
 
 # Steve Chang : diplômé en mathématiques de l'université Fu Jen, il a vendu des logiciels antivirus au monde entier

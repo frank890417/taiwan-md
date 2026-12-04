@@ -9,19 +9,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
 lastHumanReview: false
+image: '/article-images/culture/truku-people-mori-ushinosuke.webp'
+imageCredit: '森丑之助 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Truku_people.jpg'
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/太魯閣族.md'
-sourceCommitSha: 'dac70d5dd'
-sourceContentHash: 'sha256:1130fbcabd739dd6'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:601fbc1440f3599a'
 sourceBodyHash: 'sha256:48f17c615e02c664'
-translatedAt: '2026-09-13T02:14:51+08:00'
+translatedAt: '2026-11-29T00:06:27.078693+00:00'
 ---
 
-> **30초 요약:** 2004년, 타이완족은 타이완의 공식 인정을 받은 12번째 원주민이 되었다. 그러나 이 이름이 그해에 처음 탄생한 것은 아니다. 1914년 타이완 전투 이후, 깊은 산의 마을들은 산기슭으로 이주할 수밖에 없었고, 집단의 기억은 노인의 구술, 부족 구성원의 답사, 그리고 정명 운동을 통해 천천히 다시 연결되었다. 황창흥(黃長興)은 65세에서 75세까지 부족 구성원들과 함께 300개가 넘는 구 전통마을 지점을 찾아냈다. 정명으로 되찾은 것은 호칭일 뿐, 산과 숲을 다시 찾아가야 그 호칭을 삶으로 바꿀 수 있다.
+> **30초 요약:** 2004년, 타루코족은 타이완 정부가 인정한 12번째 원주민족이 되었다. 하지만 이 이름이 그해에 처음 탄생한 것은 아니다. 1914년 타루코 전투 이후, 깊은 산속의 부족들은 산기슭으로 이주할 수밖에 없었고, 민족의 기억은 원로들의 구술과 부족원들의 답사, 그리고 정명 운동을 통해 서서히 되찾아왔다. 황창흥은 65세부터 75세까지 걸으며 부족원들과 함께 300곳 이상의 옛 부족 거점을 찾아냈다. 정명 운동으로 되찾은 것이 이름이라면, 산림으로 다시 돌아가는 것은 그 이름을 삶으로 만드는 과정이다.
 
-![1910년 타이완 각 사(社) 대표 인물과 일본 정부 대표의 회견](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
-_1910년 타이완 각 사(社) 대표 인물과 일본 정부 대표의 회견. 작가 미상. 위키미디어 코먼즈, 퍼블릭 도메인._
+![1910년 타루코 각 사(社) 대표 인물과 일본 정부 대표의 만남](https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_of_the_Truku_tribal_figures_and_the_Japanese_authorities.jpg?width=1200)
+_1910년 타루코 각 사(社) 대표 인물과 일본 정부 대표의 만남. 저자 미상. Wikimedia Commons, 퍼블릭 도메인._
 
 ## 황창흥이 지도를 산길에 펴다
 
@@ -161,20 +165,20 @@ _타이완 협곡과 리위시(立霧溪). 촬영: 양루이안(RUI AN YANG). �
 
 ## 참고 자료
 
-[^1]: [중사통신: 타이완 노인 황창흥 수십 년간 산림을 오가며 부족의 이주 유적 기록](https://www.cna.com.tw/news/acul/202408310089.aspx) — 2024년 중사통신 문화 보도, 타이완족 노인 황창흥 인터뷰, 전통 영역 답사, 이주 연구, 청년 훈련, 그리고 300개가 넘는 구 전통마을 지점 기록.
+[^1]: [중앙사: 타루코족 원로 황창흥(黃長興), 수십 년간 산림을 누비며 부족민의 이주 유적을 기록하다](https://www.cna.com.tw/news/acul/202408310089.aspx) — 2024년 중앙사 문화 보도, 타루코족 원로 황창흥을 인터뷰하여 그의 전통 영역 답사, 이주 연구, 청년 교육 및 300개 이상의 옛 부족 거점을 기록함.
 
-[^2]: [타이완 원주민 문화 지식망: 역사 이주——타이완족](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — 타이베이시 정부 원주민 사무 위원회 유지하는 집단의 역사 글, 데루완, 화롄 동진, 마을 분포, 그리고 1914년 사건 이후의 이주 정리.
+[^2]: [대만 원주민 문화 지식망: 역사적 이동——타루코족](https://knowlegde.gov.taipei/News_Content.aspx?n=55BE1C83A051D6B4&sms=9424A464D3C37244&s=F7108731A09221D6) — 타이베이시 정부 원주민 사무위원회에서 관리하는 종족 역사 기사로, 더루완(德鹿灣), 화롄 동쪽 이주, 부족 분포 및 1914년 사건 이후의 이주 과정을 정리함.
 
-[^3]: [Council of Indigenous Peoples: Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — 원주민위원회 영문 집단 소개 페이지, 2004년 공식 인정, 2020년 인구 통계, 그리고 직조, 문신, 조령, 그리고 gaya 등 문화 정보 명시.
+[^3]: [Council of Indigenous Peoples：Truku](https://www.cip.gov.tw/en/tribe/grid-list/018C6D2BF369BDFDD0636733C6861689/info.html?cumid=B54B5C7E1E0F994092EDA9D0B7048931) — 원주민위원회 영문 종족 소개 페이지로, 2004년 공식 인정 및 2020년 인구 통계와 더불어 직조, 안면 문신, 조상신 및 gaya 등의 문화 정보를 수록함.
 
-[^4]: [국가 문화 기억고: 타이완족 정명 운동](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — 문화부 타이완 스토리 아일랜드가 기록한 인터뷰 영상 자료, Teyra Yudaw의 정명 운동, 전 12년 집단 내 의식, 그리고 구술사 작업 설명 수록.
+[^4]: [국가 문화 기억 저장소: 타루코족 정명 운동](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Media&id=747848) — 문화부 대만 스토리 아일랜드(Taiwan Story Island)에 등록된 인터뷰 영상 자료로, Teyra Yudaw가 정명 운동, 지난 12년간의 부족 내 의식 및 구술 역사 작업에 대해 설명한 내용을 담고 있음.
 
-[^5]: [화이 온라인 도서관: 민족 상상과/또는 민족 부흥——타이완(족) 분리/정명 운동의 의미와 난관](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — 자오중치(趙中麒) 2004년 학술 논문 초록, 타이완족이 타이아족으로 분류된 분류 역사, 정명 운동, 그리고 정명 후의 명칭 논쟁 논의.
+[^5]: [Airiti Library: 민족적 상상과/또는 민족 부흥——타루코(족) 분리/정명 운동의 의미와 곤경](https://www.airitilibrary.com/Article/Detail/02588412-200412-42-4-161-200-a) — 자오중치(趙中麒)의 2004년 학술 논문 초록으로, 타루코족이 태야족으로 분류되었던 역사, 정명 운동 및 정명 이후의 명칭 논쟁을 다룸.
 
-[^6]: [원주민 문헌: 타이완족의 일본에 대한 전투에서 전통 가치의 식민 지배에 대한 대응 보기](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — 원주민위원회 문헌 전자 저널 글, 1914년 전투의 시간, 군사 규모, 그리고 타이완족 생명 가치와 일본 지배권 간의 충돌 분석.
+[^6]: [원주민 문헌: 타루코족의 대일 전투를 통해 본 전통 가치와 식민 통치의 대립](https://ihc.cip.gov.tw/EJournal/EJournalCat/249) — 원주민위원회 문헌 전자 저널 기사로, 1914년 전투의 시기, 군사 규모 및 타루코족의 생명 가치와 일본의 통치권 사이의 충돌을 분석함.
 
-[^7]: [타이완 원주민 사전: 타이완 전투](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — 원주민 역사와 문화 연구 데이터베이스의 항목, 1914년 동서 양로군, 애용선, 마을 수, 그리고 전후 총기 수거 등 사료 정리.
+[^7]: [대만 원주민 사전: 타루코 전투](https://aborgpedia.alcd.center/detail?id=10141&search=&cat=0&race=0&writer=) — 원주민 역사 및 문화 연구 데이터베이스의 항목으로, 1914년 동서 양방향 군대, 아용선(隘勇線), 부족 수 및 전후 총기 압수 등의 사료를 정리함.
 
-[^8]: [타이완 국립공원 주제망: 타이완족 사냥 문화와 주조 예술](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — 국립공원 주제 글, 사냥 계절, 사냥터 규범, 집단 협력, 칼 용도, 그리고 장인 쉬유샹의 원어 인용 소개.
+[^8]: [대만 국립공원 주제 웹사이트: 타루코족의 사냥 문화와 칼 제작 예술](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18626.html) — 국립공원 주제 기사로, 사냥 계절, 사냥 구역 규정, 집단 협력, 도구 용도 및 칼 제작자 쉬유샹(許有祥)의 증언을 소개함.
 
-[^9]: [원주민위원회: 타이완족](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — 중문 집단 소개 글, 주요 거주지, gaya, tminun 직조, 문신, 농경, 가호, 목금, 그리고 구황금 등 문화 자료 정리.
+[^9]: [원주민위원회: 타루코족](https://www.cip.gov.tw/zh-tw/tribe/grid-list/F0736660B8023670D0636733C6861689/info.html?cumid=8F19BF08AE220D65) — 중문 종족 소개 기사로, 주요 거주지, gaya, tminun 직조, 안면 문신, 농경, 가옥, 목금 및 구금(mouth harp) 등의 문화 자료를 정리함.

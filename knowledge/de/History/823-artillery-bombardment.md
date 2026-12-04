@@ -16,25 +16,29 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/history/august-23-artillery-battle-museum-2016.webp'
+imageCredit: '翁維德 (Wei-Te Wong) / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/823砲戰.md'
-sourceCommitSha: 'ef8369eef'
-sourceContentHash: 'sha256:ce4c525b32d53370'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:9d19f83707f318f6'
 sourceBodyHash: 'sha256:d4d1f058fca35e5e'
-translatedAt: '2026-11-05T05:49:59+08:00'
+translatedAt: '2026-11-28T22:14:08.651605+00:00'
 ---
 
-> **30-Sekunden-Überblick:** Am Nachmittag des 23. August 1958 eröffneten hunderte Geschütze gleichzeitig das Feuer auf Kinmen; die erste Welle dauerte 85 Minuten und brachte über 30.000 Granaten nieder. Nach 44 Tagen hochintensiver Artillerieschlacht kehrte Kinmen nicht in den Friedensalltag zurück, sondern trat in den intermittierenden Beschuss des „ein Tag feuern, zwei Tage pausieren“ ein, der bis 1979 andauerte. Um die 823-Schlacht zu verstehen, darf man nicht nur fragen, welche Seite die Insel hielt. Man muss auch fragen, wie eine Insel von weniger als 150 Quadratkilometern Militärstrategie, Zivilbevölkerungsumsiedlung und spätere Kriegsbewahrung im selben Lebensraum übereinanderlegte.
+**30-Sekunden-Überblick:** Am Nachmittag des 23. August 1958 eröffneten hunderte Geschütze gleichzeitig das Feuer auf Kinmen; in der ersten Welle fielen innerhalb von 85 Minuten über 30.000 Granaten. Nach 44 Tagen hochintensiven Artillerieduels kehrte Kinmen nicht in den friedlichen Alltag zurück, sondern ging in ein intermittierendes Bombardement über – „einseitig schiessen, doppelt nicht schiessen“ –, das erst 1979 endete. Um die 823-Schlacht zu verstehen, darf man nicht nur darauf schauen, welche Seite die Insel hielt. Man muss auch betrachten, wie eine Insel von kaum 150 Quadratkilometern Militärstrategie, Bewohnerumzüge und spätere Schlachtfeldbewahrung im selben Lebensraum übereinanderlegte.
 
-Am 23. August 1958 um 17:30 Uhr wurden die Kinmen-Inseln – Groß-Kinmen, Klein-Kinmen, Ta-tan und Erh-tan – gleichzeitig von dichtem Artilleriefeuer getroffen. Die erste Welle dauerte 85 Minuten, mehr als 30.000 Granaten fielen. Der stellvertretende Kommandeur des Kinmen-Verteidigungskommandos, Generalleutnant Chi Hsing-wen (吉星文), und andere kamen an diesem Tag ums Leben. Das war keine „Krise“, die nur auf der Landkarte stattfand, sondern ein Nachmittag, an dem Kommandozentralen, Dörfer, Krankenhäuser und Häfen gleichzeitig lahmgelegt wurden.[^1]
+Am 23. August 1958 um 17:30 Uhr wurden Kinmen, Lieyu (Kleinkinmen) sowie die Inseln Dadan und Erdan gleichzeitig mit dichtem Artilleriefeuer belegt. Die erste Welle dauerte 85 Minuten, dabei fielen mehr als 30.000 Granaten. Der stellvertretende Kommandeur des Kinmen-Verteidigungskommandos, Generalleutnant Chi Hsing-wen, und andere kamen an diesem Tag ums Leben. Das war keine Krise, die nur auf der Landkarte stattfand, sondern ein Nachmittag, an dem Kommandozentralen, Dörfer, Krankenhäuser und Häfen gleichzeitig lahmgelegt wurden.[^1]
 
-![Kinmen-Kriegsgeschichtsmuseum, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
+![823-Kriegsgeschichtsmuseum, 2005.](https://upload.wikimedia.org/wikipedia/commons/5/5b/Aug.23_Artillery_Battle_Museum_20050707.jpg)
 
-_Bild: Aufnahme von Seasurfer, CC BY-SA 3.0. Bildquelle: [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
+_Bild: Seasurfer, CC BY-SA 3.0. Bild von der [Wikimedia Commons Dateiseite](https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20050707.jpg)._
 
-Dieser Konflikt wurde später als „Artillerieschlacht von Kinmen (823)“ bezeichnet, in US-amerikanischer und internationaler Forschung oft als „Zweite Taiwanstraßen-Krise“. Der Namensunterschied mahnt: Derselbe Artilleriebeschuss war sowohl Katastrophe für die lokale Bevölkerung Kinmens als auch ein Knotenpunkt der Kalten-Kriegs-Ordnung, der die USA, China und US-Verbündete hätte hineinzuziehen können.[^2]
+Diese Schlacht wurde später als „823-Artillerieschlacht“ bezeichnet, in US-amerikanischen und internationalen Studien auch häufig als „Zweite Taiwanstraßen-Krise“. Der Unterschied in der Benennung mahnt uns: Derselbe Artilleriekampf war sowohl eine lokale Katastrophe für Kinmen als auch ein Knotenpunkt in der Kalten-Kriegs-Ordnung, der die USA, China und die US-Verbündeten alle hätte hineinschlittern lassen können.[^2]
 
 ## Nicht nur ein Tag Artilleriebeschuss
 

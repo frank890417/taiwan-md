@@ -9,23 +9,27 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
+image: '/article-images/politics/presidential-office-building-taipei.webp'
+imageCredit: 'Peellden / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOfficeBuilding.jpg'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '0939ae849'
-sourceContentHash: 'sha256:3c956f717d68030c'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-10-23T23:26:20+08:00'
+translatedAt: '2026-11-28T21:13:03.587271+00:00'
 ---
 
-1996年3月23日、台湾で初めて公民が直接大統領と副大統領を選出しました。当日は1,088万人が投票し、投票率は76.04%でした。李登輝（りとうき）と連戦（れんせん）が54%の得票を獲得しました。[^1][^13] 同一天、金門（キンメン）の駐留軍は依然として中国の軍事的圧力下で警戒を強めており、投票箱と軍事危機が同じ朝、台湾の現実の中に同時に現れました。[^2]
+1996年3月23日、台湾で初めて公民による直接選挙で総統と副総統が選出された。[^1][^13] 当日は1,088万人が投票し、投票率は76.04%であった。李登輝（り・とうき／リー・トンフイ）と連戦（れん・せん／リエン・ジャン）が54%の得票を獲得した。[^1][^13] 同日、金門（きんもん／ジンメン）駐屯軍はなお中国の軍事的圧力の下で警戒を強めており、投票箱と軍事危機が同じ朝、台湾の現実の中に同時に存在していた。[^2]
 
-この選挙には4組の正副大統領候補が立候補しました。中国国民党（以下、国民党）の李登輝・連戦、民主進歩党（以下、民進党）の彭明敏（ほうめいびん／ポン・ミンミン）・謝長廷（しゃちょうてい／シェ・チャンティン）、そして林洋港（りんようこう／リン・ヤンガン）・郝柏村（かくはくそん／ハオ・ボーツン）および陳履安（ちんりあん／チェン・リウアン）・王清峰（おうせいほう／ワン・チンフォン）の2組の無所属候補です。[^1] 表面上は大統領選挙でしたが、深く見れば、「誰が国家指導者を決める権利を持つか」を国民大会の議場から人民の手へと移す、制度の引っ越しでした。
+この選挙には4組の正副総統候補が立候補した。国民党の李登輝・連戦、民進党の彭明敏（ほう・めいびん／ポン・ミンミン）・謝長廷（しゃ・ちょうてい／シェ・チャンティン）、そして無所属の林洋港（りん・ようこう／リン・ヤンガン）・郝柏村（かく・はくそん／ハオ・ボーツン）と陳履安（ちん・りあん／チェン・リュアン）・王清峰（おう・せいほう／ワン・チンフォン）の2組である。[^1] 表向きは総統選挙であったが、その実質は「誰が国家の指導者を決める権利を持つのか」を国民大会の議場から国民の手に移す、制度の引っ越しであった。
 
-![李登輝大統領の肖像写真、1996年最初の大統領直接選挙の政治人物としてのビジュアルガイド](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
-_李登輝大統領の肖像。画像出典：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png)、著作者／出典：中華民国総統府；政府ウェブサイト公開情報公告により使用許可、本記事ではトリミングとサイズ調整のみ実施。\_
+![李登輝総統肖像、1996年首の総統直接選挙の政治人物ビジュアルガイドとして](https://upload.wikimedia.org/wikipedia/commons/e/ef/President_Lee_teng_hui_%28cropped%29.png)
+_李登輝総統肖像。画像出典：[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Lee_teng_hui_(cropped).png)、著作者／出典：中華民国総統府；政府ウェブサイト公開情報公告により使用許可、本記事ではトリミングとサイズ調整のみ実施。\_
 
-> **📝 キュレーターメモ：** 台湾民主主義で最も重みのある光景は、必ずしも舞台上の演説ではありません。時には折り目がつき、投票印が押された一枚の紙が、ついに「人民」が単なる「被代表者」という名詞でなくなったことを証明するのです。
+> **📝 キュレーターノート：** 台湾民主において最も重みのある光景は、必ずしも舞台上の演説ではない。時には一枚の折られた、投票印が押された紙が、ついに「人民」が単なる「代表される名詞」ではなくなったことを証明する。
 
 ## 一枚の投票用紙の前、大統領はどう選ばれていたか
 

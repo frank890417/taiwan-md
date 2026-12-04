@@ -1,4 +1,5 @@
 ---
+import { useEmbedT } from '../i18n/embed';
 import Banner from './Banner.astro';
 import BrandMark from './BrandMark.astro';
 import {
@@ -14,6 +15,7 @@ import {
   getLanguage,
   type Lang,
 } from '../config/languages';
+import { getTopics } from '../utils/topics/registry';
 
 const currentPath = Astro.url.pathname;
 
@@ -24,6 +26,8 @@ const translatePath = useTranslatedPath(lang);
 // translatePath 盲目加語言前綴，對該語言不存在的靜態頁（/semiont ja/ko/es/fr、
 // /bench es/fr…）每頁生死鏈；navHref 查 src/pages 樹，不存在就退回 zh 路徑。
 const navHref = (p: string) => resolveStaticHref(lang, p);
+// 介紹簡報有繁中、英文兩份（public/deck/、public/deck/en/，原始碼 deck/）：中文介面給繁中版，其他語言給英文版
+const deckHref = lang === DEFAULT_LANGUAGE.code ? '/deck/' : '/deck/en/';
 
 const { langs } = await getLangSwitchPath(currentPath);
 
@@ -71,6 +75,23 @@ const homePaths = new Set(
 );
 const isHome = homePaths.has(normalizedPath);
 
+// 2026-11-10 專題整合：/topics（專題總覽）掛在探索 subnav、/tools（工具總覽）掛在
+// 資源 subnav。專題主頁各有自己的頂層路徑（/health/、/industry/…），清單從登記檔
+// 讀（getTopics），新專題登記後自動亮起，不寫死。比對前先拿掉語言前綴。
+const barePath = (() => {
+  const seg = currentPath.split('/')[1];
+  return nonDefaultCodes.includes(seg as Lang)
+    ? currentPath.slice(seg.length + 1) || '/'
+    : currentPath;
+})();
+const underPath = (base: string) => {
+  const b = base.replace(/\/$/, '');
+  return barePath === b || barePath.startsWith(`${b}/`);
+};
+const isTopicsArea =
+  underPath('/topics') || getTopics().some((topic) => underPath(topic.path));
+const isToolsArea = underPath('/tools');
+
 const navConfig = [
   { path: '/about', label: t('nav.about') },
   { path: '/explore', label: t('nav.explore') },
@@ -104,14 +125,17 @@ const navConfig = [
     active =
       active ||
       currentPath.startsWith('/elections') ||
-      currentPath.startsWith('/exams');
+      currentPath.startsWith('/exams') ||
+      isTopicsArea;
   }
   if (item.path === '/resources') {
     const mcpPath = navHref('/mcp');
     active =
       active ||
       currentPath.startsWith('/mcp') ||
-      currentPath.startsWith(mcpPath);
+      currentPath.startsWith(mcpPath) ||
+      currentPath.startsWith('/embed') ||
+      isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
   // 2026-06-23: /companies（企業地圖完整版）also lives under 數據 subnav.
@@ -139,10 +163,14 @@ const navConfig = [
 // Mobile drawer sub-links per group（2026-07-24 mobile-nav redesign）：
 // data-driven，讓 drawer markup 收成單一 loop；emoji 統一放字首當視覺錨點。
 // 對應 desktop dropdown 的同一組目的地 — 兩邊改連結時要一起改。
-const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
+const mobileSubLinks: Record<
+  string,
+  { href: string; label: string; external?: boolean }[]
+> = {
   '/explore': [
     { href: navHref('/latest'), label: `🆕 ${t('nav.latest')}` },
     { href: navHref('/timeline'), label: `⏳ ${t('nav.timeline')}` },
+    { href: navHref('/topics'), label: `📰 ${t('nav.topics')}` },
     { href: navHref('/graph'), label: `🕸️ ${t('nav.graph-view')}` },
     { href: navHref('/terminology'), label: `📖 ${t('nav.terminology')}` },
     // nav.elections 的 i18n 字串已內含字首 🗳️，不重複加
@@ -158,12 +186,57 @@ const mobileSubLinks: Record<string, { href: string; label: string }[]> = {
     { href: navHref('/companies'), label: `🏢 ${t('nav.data.enterprise')}` },
     { href: navHref('/budget'), label: `🧾 ${t('nav.data.budget')}` },
   ],
-  '/resources': [{ href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` }],
+  '/resources': [
+    { href: navHref('/tools'), label: t('nav.tools') },
+    { href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` },
+    // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name
+    { href: navHref('/embed'), label: `⧉ ${useEmbedT(lang)('center.name')}` },
+  ],
+  // 手機版「關於」第二層（2026-12-03 哲宇：手機版也要有），目的地跟桌機版關於下拉選單相同
+  '/about': [
+    {
+      href: `${navHref('/about')}#story`,
+      label: `📖 ${t('nav.about.story')}`,
+    },
+    {
+      href: `${navHref('/about')}#organism`,
+      label: `🧬 ${t('nav.about.organism')}`,
+    },
+    { href: `${navHref('/about')}#team`, label: `👥 ${t('nav.about.team')}` },
+    { href: `${navHref('/about')}#faq`, label: `❓ ${t('nav.about.faq')}` },
+    { href: navHref('/changelog'), label: `📝 ${t('nav.about.changelog')}` },
+    { href: deckHref, label: `🎞️ ${t('nav.about.deck')}` },
+  ],
   '/semiont': [
     // cognitive / newsroom 的 i18n 字串已內含字尾 emoji，不重複加
     { href: navHref('/semiont'), label: t('nav.semiont.cognitive') },
     { href: navHref('/semiont/newsroom'), label: t('nav.semiont.newsroom') },
     { href: navHref('/dashboard'), label: `🔬 ${t('nav.dashboard')}` },
+  ],
+  // 手機版「參與」第二層（2026-12-03 哲宇：一起補），目的地跟桌機版參與下拉選單相同；
+  // GitHub 不重複放，手機選單最底下已經有一列
+  '/contribute': [
+    {
+      href: `${navHref('/contribute')}#form`,
+      label: `📝 ${t('nav.contribute.submit')}`,
+    },
+    {
+      href: `${navHref('/contribute')}#token-donation`,
+      label: `🪙 ${t('nav.contribute.tokens')}`,
+    },
+    {
+      href: 'https://portaly.cc/taiwanmd/support?utm_source=taiwan.md&utm_medium=contribute_page&utm_campaign=support',
+      label: `💖 ${t('nav.contribute.support')}`,
+      external: true,
+    },
+    {
+      href: `${navHref('/contribute')}#organism`,
+      label: `🧬 ${t('nav.contribute.why')}`,
+    },
+    {
+      href: `${navHref('/contribute')}#cli`,
+      label: `🖥️ ${t('nav.contribute.cli')}`,
+    },
   ],
 };
 
@@ -304,6 +377,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         <a href={navHref('/changelog')} class="dropdown-item">
                           📝 {t('nav.about.changelog')}
                         </a>
+                        <a href={deckHref} class="dropdown-item">
+                          🎞️ {t('nav.about.deck')}
+                        </a>
                       </div>
                     </div>
                   </Fragment>
@@ -338,6 +414,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           class="dropdown-item dropdown-section-header"
                         >
                           ⏳ {t('nav.timeline')}
+                        </a>
+                        <a
+                          href={navHref('/topics')}
+                          class="dropdown-item dropdown-section-header"
+                        >
+                          📰 {t('nav.topics')}
                         </a>
                         <div class="dropdown-divider" />
                         <a
@@ -492,9 +574,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           {t('nav.resources')}
                         </a>
                         <div class="dropdown-divider" />
-                        <a href={navHref('/mcp')} class="dropdown-item">
-                          🔌 {t('nav.mcp')}
-                        </a>
+                        {/* 子項目跟手機選單讀同一張 mobileSubLinks['/resources']，加項目只改一處
+                            （2026-12-02：嵌入中心加進清單後，桌面版因為這裡手寫而漏掉） */}
+                        {mobileSubLinks['/resources'].map((sub) => (
+                          <a href={sub.href} class="dropdown-item">
+                            {sub.label}
+                          </a>
+                        ))}
                       </div>
                     </div>
                   </Fragment>
@@ -612,7 +698,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           }
         </nav>
 
-        <!-- Search -->
+        {/* Search */}
         <button
           class="search-toggle"
           aria-label={t('nav.aria-search')}
@@ -622,7 +708,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           <kbd>/</kbd>
         </button>
 
-        <!-- GitHub -->
+        {/* GitHub */}
         <a
           href="https://github.com/frank890417/taiwan-md"
           target="_blank"
@@ -636,8 +722,10 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           >
         </a>
 
-        <!-- Mobile hamburger — ☰↔✕ swap + aria-expanded inline so the close
-             affordance works even if the module script fails to load (#1142) -->
+        {
+          /* Mobile hamburger — ☰↔✕ swap + aria-expanded inline so the close
+             affordance works even if the module script fails to load (#1142) */
+        }
         <button
           class="menu-toggle"
           aria-label={t('nav.aria-toggle-menu')}
@@ -650,8 +738,10 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           /></button
         >
 
-        <!-- Lang dropdown (2026-04-24 β3: replaces 4-button row to scale to 5+ langs)
-             native names + globe icon let any reader recognize their language. -->
+        {
+          /* Lang dropdown (2026-04-24 β3: replaces 4-button row to scale to 5+ langs)
+             native names + globe icon let any reader recognize their language. */
+        }
         <div
           class="lang-dropdown"
           role="group"
@@ -692,11 +782,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         </div>
       </div>
 
-      <!-- Mobile Nav — 2026-07-24 redesign：
+      {
+        /* Mobile Nav — 2026-07-24 redesign：
            收合式 accordion（預設全收、一次只開一組、當前頁所屬組 server-render 先開）。
            群組列 = label 連結（navigates）＋獨立 48×48 chevron 鍵（expands），
            所有列 ≥48px 觸控目標；子選單用 grid-rows 0fr→1fr 動畫展開。
-           資料來源：frontmatter mobileSubLinks（跟 desktop dropdown 同一組目的地）。 -->
+           資料來源：frontmatter mobileSubLinks（跟 desktop dropdown 同一組目的地）。 */
+      }
       <nav
         id="primary-mobile-nav"
         class="nav-mobile"
@@ -738,6 +830,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                       {sub.map((s) => (
                         <a
                           href={s.href}
+                          target={s.external ? '_blank' : undefined}
+                          rel={s.external ? 'noopener' : undefined}
                           class="nav-link nav-sub-link"
                           onclick="document.querySelector('.nav-mobile').classList.remove('open')"
                         >
@@ -763,7 +857,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   </div>
 </div>
 
-<!--
+{
+  /*
   Search Modal
   ────────────
   Hidden by default via `hidden`; JS toggles `.open` → adds `flex` via
@@ -772,7 +867,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   because the search results (.search-item, .search-hint, etc.) are
   rendered via innerHTML from the Layout.astro search script and rely on
   :global() selectors still living in this component's <style> block.
--->
+*/
+}
 <div
   id="search-modal"
   class="search-modal fixed inset-0 z-[200] hidden items-start justify-center pt-[12vh] [&.open]:flex max-[768px]:pt-[8vh]"
@@ -888,7 +984,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   }
 </script>
 
-<!--
+{
+  /*
   Phase 5 shell migration #2: Header.astro (partial)
   ──────────────────────────────────────────────────
   Migrated to Tailwind (removed from <style>):
@@ -912,7 +1009,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   right abstraction for this component. See ADR-001 for the
   broader refactor philosophy (scoped <style> is allowed when it
   pays its way).
--->
+*/
+}
 <style>
   /* =============================================
      JADE PALETTE + GLASS TOKEN SYSTEM
@@ -1550,7 +1648,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   :global(a.search-view-all) {
     display: block;
     padding: 0.9rem 1rem;
-    color: #2563eb;
+    color: var(--color-accent);
     font-weight: 600;
     text-decoration: none;
     border-top: 1px solid #e2e8f0;

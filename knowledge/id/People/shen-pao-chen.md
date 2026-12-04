@@ -1,18 +1,18 @@
 ---
-title: 'Shen Pao-chen: Sebuah Benteng, Sebuah Jalan Gunung, dan Taiwan yang Terpaksa Dilihat Kerajaan Qing'
-description: 'Setelah Peristiwa Mudan 1874, Shen Pao-chen tiba di Anping membawa kapal perang, sekolah, dan teknologi pemetaan dari Fuzhou Shipyard; ia membangun Benteng Yizai Jincheng, mendirikan Kabupaten Hengchun, mengusulkan pelonggaran larangan menyeberang ke Taiwan, dan memasukkan Taiwan ke dalam imajinasi pertahanan laut dan sistem provinsi Kerajaan Qing. Namun ketika jalan, benteng, dan kuil berdiri, tanah dan otonomi masyarakat asli Taiwan pun disusun ulang.'
+title: 'Shen Baozhen: Sebuah Benteng, Sebuah Jalan Pegunungan, dan Taiwan yang Terpaksa Dilihat oleh Dinasti Qing'
+description: 'Menteri Komisioner Pertahanan Laut yang diperintahkan ke Taiwan setelah Insiden Mudan She, ia pernah memimpin Biro Perkapalan Fuzhou. Setelah tiba di Anping pada Juni 1874, ia mengubah krisis diplomatik menjadi serangkaian kegiatan survei, pembangunan kota, pendirian kabupaten, dan pembangunan jalan militer: membangun Benteng Yizai, mendirikan Kabupaten Hengchun, mendorong pembukaan tiga jalur pegunungan di wilayah pedalaman, serta mengajukan permohonan pembangunan kuil untuk Zheng Chenggong. Serangkaian proyek tata kelola ini membuat Taiwan masuk lebih kuat ke dalam peta nasional Dinasti Qing, namun juga mempersempit otonomi masyarakat adat. Meskipun ia tidak sempat menunggu pembentukan provinsi di Taiwan, ia telah menuliskan alasan sistem provinsi dalam laporan resminya—sebuah benteng yang menghubungkan sejarah Taiwan di akhir masa Dinasti Qing yang diukur ulang oleh negara.'
 date: 2026-08-16
 category: 'People'
-subcategory: '歷史人物'
 tags:
   [
-    'Shen Pao-chen',
-    'Fuzhou Shipyard',
-    'Peristiwa Mudan',
-    'Kai-shan Fu-fan',
-    'Yizai Jincheng',
-    'Taiwan Zaman Qing',
+    'Shen Baozhen',
+    'Perkapalan Fujian',
+    'Insiden Mudan She',
+    'Pembukaan Gunung dan Penjinakan Suku',
+    'Benteng Yizai',
+    'Taiwan Dinasti Qing',
   ]
+subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
@@ -20,30 +20,30 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'People/沈葆楨.md'
-sourceCommitSha: 'c715b43d5'
-sourceContentHash: 'sha256:0db6c2a854c9d1f9'
-sourceBodyHash: 'sha256:619269e5a282feaa'
-translatedAt: '2026-09-12T11:18:05+08:00'
+sourceCommitSha: 'e84540fcbc'
+sourceContentHash: 'sha256:44021d61f9820efb'
+sourceBodyHash: 'sha256:139bdaad2a6961fb'
+translatedAt: '2026-11-29T04:25:16.041497+00:00'
 ---
 
-> **30 detik ringkasan:** Pada 17 Juni 1874, Shen Pao-chen tiba di Anping, menerima tugas pertahanan laut dan diplomasi Taiwan pasca Peristiwa Mudan. [^4] Beberapa tahun berikutnya, Benteng Yizai Jincheng di Tainan, Kota Hengchun, jalan menuju pedalaman, dan peta survei baru muncul berturut-turut. [^1] [^2] [^4] Fasilitas-fasilitas itu menempatkan Taiwan lebih kokoh dalam peta negara Kerajaan Qing, dan juga mengungkapkan pertanyaan yang tidak nyaman: jalan modern itu dibuka untuk siapa?
+> **Ringkasan 30 Detik:** Pada 17 Juni 1874, Shen Pao-chen tiba di Anping untuk menerima tugas pertahanan laut dan diplomasi Taiwan dari pemerintahan Qing setelah Peristiwa Mudan. [^4] Selama beberapa tahun berikutnya, Benteng Yizai Jincheng di Tainan, kota Hengchun, jalan menuju wilayah pedalaman (Houshan), serta peta pemetaan baru mulai bermunculan. [^1] [^2] [^4] Fasilitas-fasilitas ini membuat Taiwan ditempatkan lebih kuat ke dalam peta nasional pemerintahan Qing, sekaligus memperlihatkan sebuah pertanyaan yang tidak nyaman: untuk siapa sebenarnya jalan modernisasi ini dibuka?
 
-| Waktu      | Titik Balik Kunci Shen Pao-chen dengan Taiwan dan Shipyard                                                                                                                                             |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1847       | Lulus ujian jinshi, memasuki birokrasi Kerajaan Qing. [^1]                                                                                                                                             |
-| 1865       | Setelah ibu meninggal kembali ke Fuzhou berduka, Tso Tsung-t'ang (左宗棠) mengundangnya memimpin Fuzhou Shipyard (福州船政局). [^9]                                                                    |
-| 1874       | Setelah Peristiwa Mudan diperintah ke Taiwan, menangani pertahanan laut, urusan militer, dan negosiasi dengan Jepang. [^3] [^4]                                                                        |
-| 1875       | Perencanaan pembentukan Kabupaten Hengchun, kemajuan tiga jalan pedalaman, pembukaan larangan, dan pengajuan pembangunan kuil Zheng Chenggung (鄭成功) diajukan berturut-turut. [^1] [^11] [^12] [^13] |
-| 1876       | Benteng Erkunshen (二鯤鯓) di Anping selesai, kemudian disebut I-tsai Chin-ch'eng (億載金城). [^2]                                                                                                     |
-| 1879／1885 | Shen Pao-chen meninggal; enam tahun kemudian Taiwan dijadikan provinsi, melanjutkan perdebatan sebagian tentang sistem provinsi dan pengelolaan perbatasan. [^1] [^11] [^15] [^16]                     |
+| Waktu      | Titik Balik Penting Shen Pao-chen dengan Taiwan dan Kebijakan Perkapalan                                                                                                                                                           |
+| :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1847       | Lulus ujian Jinshi dan masuk ke dalam sistem birokrasi pemerintahan Qing. [^1]                                                                                                                                                     |
+| 1865       | Kembali ke Fuzhou untuk masa berkabung setelah ibunya wafat; Zuo Zongtang merekrutnya untuk memimpin Biro Perkapalan Fuzhou. [^9]                                                                                                  |
+| 1874       | Diutus ke Taiwan setelah Peristiwa Mudan untuk menangani pertahanan laut, urusan militer, dan negosiasi dengan Jepang. [^3] [^4]                                                                                                   |
+| 1875       | Rencana pembentukan kabupaten Hengchun, kemajuan tiga jalur menuju wilayah pedalaman, serta pengajuan pencabutan larangan wilayah dan pembangunan kuil bagi Zheng Chenggung diajukan secara berturut-turut. [^1] [^11] [^12] [^13] |
+| 1876       | Pembangunan Benteng Erkunshian di Anping selesai, yang kemudian dikenal sebagai Yizai Jincheng. [^2]                                                                                                                               |
+| 1879／1885 | Shen Pao-chen wafat; enam tahun kemudian Taiwan ditingkatkan statusnya menjadi provinsi, melanjutkan sebagian debat mengenai sistem provinsi dan tata kelola perbatasan. [^1] [^11] [^15] [^16]                                    |
 
-Pada 17 Juni 1874, Shen Pao-chen tiba di Anping. Tiga bulan kemudian, Anping Tainan mulai membangun Benteng Erkunshen. Pada 1876, empat karakter "I-tsai Chin-ch'eng" diukir di gerbang kota. [^1] [^2] Seorang pria, sebuah benteng, dan sebuah jalan menuju pedalaman, menghubungkan segmen sejarah Taiwan akhir Dinasti Qing yang jarang diletakkan di satu peta yang sama.
+Pada 17 Juni 1874, Shen Pao-chen tiba di Anping. Tiga bulan kemudian, pembangunan Benteng Erkunshian dimulai di Anping, Tainan. Pada tahun 1876, empat karakter "Yizai Jincheng" (Benteng Emas untuk Seratus Juta Kali) dipahat pada gerbang kota. [^1] [^2] Sosok yang sama, sebuah benteng, dan sebuah jalan pegunungan menuju wilayah pedalaman, menghubungkan fragmen sejarah Taiwan di akhir Dinasti Qing yang jarang diletakkan dalam satu peta yang sama.
 
-![Potret Shen Pao-chen, sekitar 1870 tahun](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
+![Potret Shen Pao-chen, sekitar tahun 1870](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
 
-_Gambar: Potret Shen Pao-chen, sekitar 1870 tahun. Sumber: [Halaman Berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); halaman menandakan Public domain[^6]._
+_Gambar: Potret Shen Pao-chen, sekitar tahun 1870. Sumber: [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); halaman menandakan Public domain[^6]._
 
-📝 **Catatan Kurator:** Hal paling berarti dari Shen Pao-chen bukan cagar budaya yang ia tinggalkan di Taiwan, melainkan ia menerjemahkan sebuah krisis diplomatik menjadi pengukuran, pembangunan benteng, pembentukan kabupaten, dan jalan militer. Dan setiap terjemahan itu mengubah orang-orang di atas tanah itu.
+📝 **Catatan Kurator:** Hal yang paling layak diingat dari Shen Pao-chen bukanlah beberapa situs bersejarah yang ia tinggalkan untuk Taiwan, melainkan bagaimana ia menerjemahkan sebuah krisis diplomatik menjadi pengukuran tanah, pembangunan kota, pembentukan kabupaten, dan jalan militer. Dan setiap jenis "terjemahan" tersebut akan mengubah orang-orang yang hidup di atas tanah tersebut.
 
 ## Seorang Jinshi, Bagaimana Ia Masuk ke Shipyard
 
@@ -67,15 +67,17 @@ Masalah Peristiwa Mudan tidak hanya soal pasukan Jepang sudah mendarat. Jepang m
 
 Oleh karena itu, Shen Pao-chen memainkan peran ganda sebagai komandan militer dan negosiator diplomatik. Ia harus membuat pasukan Jepang mundur, dan juga membuat Kerajaan Qing nanti bisa menjelaskan bagaimana ia mengelola Taiwan. Pembentukan kabupaten, pembangunan benteng, survey, dan jalan yang datang kemudian semuanya adalah jawaban administrasi atas pertanyaan itu. Mereka secara bertahap menarik tempat-tempat yang dulunya disebut 'di luar peradaban' ke dalam ruang yang bisa digambarkan dan diklaim Kerajaan Qing. [^4] [^14]
 
-## Sebuah Benteng Berdiri di Pinggir Laut
+## Sebuah Benteng Berdiri di Tepi Laut
 
-Masalah konkret pertama yang dihadapi Shen Pao-chen di Anping adalah muara Kota Tainan tidak memiliki pertahanan baru yang memadai. Data Dinas Kebudayaan Pemerintah Kota Tainan mencatat Benteng Erkunshen dibangun dengan bata merah bergaya Barat menggunakan material bata dari Benteng Zeelandia (熱蘭遮城), dikelilingi parit pertahanan, selesai 1876, dilengkapi lima buah meriam muatan depan 18 ton buatan Inggris Armstrong. [^2]
+Masalah konkret pertama yang dihadapi Shen Pao-chen di Anping adalah kurangnya pertahanan modern di muara kota Taiwan-fu. Data dari Dinas Kebudayaan Pemerintah Kota Tainan mencatat bahwa Benteng Erkunzhen dibangun menggunakan batu bata merah bergaya Barat dengan material bata dari Fort Zeelandia, dilengkapi parit pelindung di sekelilingnya, dan selesai pada tahun 1876 dengan persenjataan lima meriam _Armstrong_ buatan Inggris berukuran 18 ton tipe _muzzle-loading_. [^2]
 
-![Pintu Gerbang Benteng I-tsai Chin-ch'eng](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg/1280px-20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg)
+![Pintu masuk Benteng Yizai Jincheng](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg/1280px-20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg)
 
-_Gambar: Pintu Gerbang Benteng I-tsai Chin-ch'eng. Fotografi: Feng Daoming (馮道明), 2018; Sumber: [Halaman Berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)[^7].\_
+_Foto: Pintu masuk Benteng Yizai Jincheng. Fotografer: Feng Tao-ming, 2018; Sumber: [Halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), di bawah lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)[^7].\_
 
-📝 **Catatan Kurator:** Benteng I-tsai Chin-ch'eng seperti kwitansi akhir Dinasti Qing: Kerajaan Qing akhirnya mengakui Taiwan tidak bisa hanya diandalkan pada sistem pertahanan lama (yingshun/營汛), tapi kwitansi itu juga mengingatkan kita, negara sering kali baru mengeluarkan biaya untuk sebidang tanah ketika krisis mendekat.
+Signifikansi benteng ini bukan sekadar pada berat meriamnya. Benteng ini mengangkat isu "pertahanan kota Taiwan-fu" dari sekadar pertahanan lokal menjadi proyek pertahanan laut yang wajib didanai oleh pemerintah Qing. Pada saat yang sama, ia juga memadatkan pengetahuan teknik Prancis, persenjataan Inggris, dan talenta dari Fuzhou Shipyard ke dalam satu bangunan nyata di Anping. [^4]
+
+📝 **Catatan Kurator:** Benteng Yizai Jincheng ibarat sebuah kuitansi dari akhir masa Qing: pemerintah Qing akhirnya mengakui bahwa Taiwan tidak bisa hanya mengandalkan pos-pos militer lama untuk perlindungan, namun kuitansi ini juga mengingatkan kita bahwa negara sering kali baru mulai mengeluarkan biaya untuk suatu wilayah saat krisis sudah di ambang pintu.
 
 ## Kerajaan Qing Tidak Hanya Mengandalkan Senjata Lokal
 
@@ -166,34 +168,34 @@ Krisis 1874 sudah lama berakhir[^4], Benteng I-tsai Chin-ch'eng tetap di bawah b
 
 ## Referensi
 
-[^1]: [Museum Seni Nasional Taiwan Koleksi: Shen Pao-chen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — Data tokoh Koleksi Museum Seni Nasional Taiwan, merangkum kelahiran-wafat Shen Pao-chen, asal jinshi, jabatan shipyard, kedatangan ke Taiwan pasca Peristiwa Mudan, dan alur pembangunan Kota Hengchun.
+[^1]: [Koleksi Museum Nasional Seni Rupa Taiwan: Shen Baozhen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — Data tokoh koleksi Museum Nasional Seni Rupa Taiwan, menyusun informasi kelahiran dan kematian Shen Baozhen, latar belakang lulus ujian Jinshi, tugas dalam administrasi perkapalan (Shipyard), kedatangan di Taiwan setelah Insiden Mudan, serta konteks pembangunan Kota Hengchun.
 
-[^2]: [Dinas Kebudayaan Pemerintah Kota Tainan: Benteng Yizai Jincheng](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Data cagar budaya Pemerintah Kota Tainan, menjelaskan latar belakang pembangunan Benteng Erkunshen, selesai 1876, bata merah bergaya Barat, parit, dan meriam besar Armstrong buatan Inggris.
+[^2]: [Biro Kebudayaan Pemerintah Kota Tainan: Yizai Jincheng](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Data situs bersejarah Pemerintah Kota Tainan, menjelaskan latar belakang pembangunan Benteng Erkunshien, penyelesaian pada tahun 1876, penggunaan batu bata merah gaya Barat, perlindungan sungai, dan meriam Armstrong buatan Inggris.
 
-[^3]: [Pengelola Taman Nasional Kenting: Angin Badai Peristiwa Mudan](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Panduan sejarah resmi taman nasional, merangkum peristiwa San-yuan, 54 orang Ryukyu tewas, kedatangan Shen Pao-chen, pembentukan Kabupaten Hengchun, dan bahan sejarah publik Konvensi Beijing.
+[^3]: [Kantor Pengelola Taman Nasional Kenting: Badai di Mudan](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Panduan sejarah resmi taman nasional, menyusun materi sejarah publik mengenai Insiden Kapal Shanyuan, kematian 54 orang Ryukyu, kedatangan Shen Baozhen di Taiwan, pendirian Kabupaten Hengchun, dan Perjanjian Beijing.
 
-[^4]: [Sastra Masyarakat Asli Taiwan: Eksplorasi Ruang dan Arsip Peta Peristiwa Mudan (Bagian Bawah)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — Artikel majalah elektronik Komite Masyarakat Asli Taiwan, menganalisis kedatangan Shen Pao-chen, survei, Kai-shan Fu-fan, dan konsekuensi historis tertekan otonomi masyarakat asli Taiwan dari sudut peta, hukum internasional, dan pengaturan administrasi.
+[^4]: [Dokumen Masyarakat Adat: Materi Sejarah Peta dan Eksplorasi Spasial Insiden Mudan (Bagian 2)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — Artikel jurnal elektronik Dewan Masyarakat Adat, menganalisis konsekuensi sejarah dari kedatangan Shen Baozhen di Taiwan, pemetaan, kebijakan pembukaan lahan dan penundukan suku asli (kaishan fufan), serta penyempitan otonomi masyarakat adat melalui perspektif peta, hukum internasional, dan pengaturan administratif.
 
-[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — Entri akademis bahasa Inggris oleh Emma J. Teng, menyediakan konteks sejarah internasional posisi laut strategis Taiwan, pengelolaan zaman Qing, dan hubungan dengan Tiongkok modern; artikel ini menggunakan abstrak publik dan info bibliografinya.
+[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — Entri akademik berbahasa Inggris oleh Emma J. Teng, menyediakan konteks sejarah internasional mengenai posisi strategis maritim Taiwan, tata kelola Dinasti Qing, dan hubungannya dengan Tiongkok modern; artikel ini menggunakan abstrak publik dan informasi bibliografi darinya.
 
-[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — Halaman berkas potret Shen Pao-chen sekitar 1870, halaman menandakan Public domain; saat disematkan mempertahankan tautan halaman berkas dan status lisensi, tidak mengunduh atau menyimpan gambar secara terpisah.
+[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — Halaman arsip potret Shen Baozhen sekitar tahun 1870, halaman ditandai sebagai Public Domain; tautan halaman file dan status lisensi dipertahankan saat disematkan, gambar tidak diunduh atau disimpan secara terpisah.
 
-[^7]: [Wikimedia Commons: 20180922 Yizai Jincheng.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — Gambar gerbang Benteng Yizai Jincheng difoto Feng Daoming 2018, lisensi Creative Commons Attribution 4.0 International, penggunaan wajib cantumkan penulis dan tautan lisensi.
+[^7]: [Wikimedia Commons: 20180922 Yizai Jincheng.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — Citra gerbang kota Yizai Jincheng yang diambil oleh fotografer Feng Daoming pada tahun 2018, menggunakan lisensi Creative Commons Attribution 4.0 International; atribusi penulis dan tautan lisensi wajib dicantumkan saat penggunaan.
 
-[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — Peta pembagian administrasi Taiwan zaman Qing 1875 karya Liaon98, lisensi Creative Commons Attribution-ShareAlike 3.0 Taiwan, penggunaan wajib cantumkan penulis, sumber, dan lisensi sama atau kompatibel.
+[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — Peta pembagian administratif Taiwan masa pemerintahan Qing tahun 1875 yang dibuat oleh Liaon98, menggunakan lisensi Creative Commons Attribution-ShareAlike 3.0 Taiwan; atribusi penulis, sumber, dan lisensi yang sama atau kompatibel wajib dicantumkan saat penggunaan.
 
-[^9]: [Pemerintah Kota Fuzhou: Shen Pao-chen: Pelopor Modernisasi Taiwan](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Bahan budaya Pemerintah Kota Fuzhou, melengkapi hubungan keluarga Shen Pao-chen dengan Lin Tse-hsü, berduka 1865, diundang Tso Tsung-t'ang, Sekolah Shipyard Fuzhou dan sistem studi ke luar negeri.
+[^9]: [Pemerintah Kota Fuzhou: Shen Baozhen: Pionir Modernisasi Taiwan](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Data budaya Pemerintah Kota Fuzhou, melengkapi informasi mengenai hubungan keluarga Lin Zexu dari Shen Baozhen, masa berkabung tahun 1865, perekrutan oleh Zuo Zongtang, Sekolah Perkapalan Fuzhou, dan sistem studi ke luar negeri.
 
-[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — Halaman monograf penelitian David Pong, menempatkan Shen Pao-chen dalam konteks jangka panjang modernisasi akhir Dinasti Qing, pembangunan shipyard dan sekolah.
+[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — Halaman buku penelitian David Pong, menempatkan Shen Baozhen dalam konteks jangka panjang modernisasi akhir Dinasti Qing, pembangunan galangan kapal, dan pendirian sekolah.
 
-[^11]: [Wikisource: Memorial Rencana Keseluruhan Taiwan](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Teks asli memorial pemerintah 1875, menjelaskan pembukaan jalan pedalaman mengutamakan pencegahan, kemajuan tiga jalur, dan hubungan dana gaji serta shipyard Taiwan dengan Fujian.
+[^11]: [Wikisource: Laporan Mengenai Rencana Menyeluruh untuk Taiwan](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Teks asli laporan resmi tahun 1875, menjelaskan prioritas pembukaan jalan di wilayah pegunungan (Houshan) untuk pencegahan bahaya, kemajuan tiga jalur, sumber dana militer Taiwan dan Fujian, serta hubungan dengan administrasi perkapalan.
 
-[^12]: [Wikisource: Memorial Duta Khusus Pertahanan Laut Taiwan Shen Pao-chen Mengenai Darurat Pembukaan Lahan Pedalaman Taiwan dan Permintaan Pembukaan Larangan Lama](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Teks asli memorial 1875, mencantumkan larangan menyeberang ke Taiwan dan wilayah suku asli lama, serta mengusulkan penarikan petani, pembukaan larangan, dan pelonggaran larangan besi bambu.
+[^12]: [Wikisource: Laporan Shen Baozhen, Komisaris Urusan Pertahanan Laut Taiwan, Mengenai Kebutuhan Mendesak untuk Pembukaan Lahan Pertanian di Wilayah Pegunungan Belakang dan Pencabutan Larangan Lama](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Teks asli laporan tahun 1875, mencantumkan larangan lama terkait penyeberangan ke Taiwan dan perbatasan suku asli, serta mengusulkan perekrutan petani, pencabutan larangan, dan pelonggaran larangan besi bambu.
 
-[^13]: [Wikisource: Memorial Duta Khusus Pertahanan Laut Taiwan Shen Pao-chen Mengajukan Pembangunan Kuil Bagi Zheng Chenggung Penerima Nama Raja Yanping Akhir Dinasti Ming](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Teks asli memorial 1875, mempresentasikan konteks politik budaya pemberian gelar posum Zheng Chenggung, pembangunan kuil, dan pendidikan setia-berbakti.
+[^13]: [Wikisource: Laporan Shen Baozhen, Komisaris Urusan Pertahanan Laut Taiwan, Memohon Pembangunan Kuil untuk Mengenang Keturunan Raja Yanping dari Akhir Dinasti Ming yang Diberi Nama Marga Zheng oleh Koxinga](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Teks asli laporan tahun 1875, menyajikan konteks politik budaya mengenai pemujaan anumerta Koxinga, pembangunan kuil, dan pengajaran nilai kesetiaan serta keadilan.
 
-[^14]: [Cambridge University Press: Global Resources and the Qing Empire's War Preparations in the 1874 Taiwan Incident](https://doi.org/10.1017/S1479591425100478) — Penelitian 'International Journal of Asian Studies' 2026, menganalisis bagaimana 6.500 pasukan Huai Army, 15.000 senapan Remington, pinjaman asing, dan pengadaan senjata global bersama-sama membentuk persiapan perang krisis Taiwan.
+[^14]: [Cambridge University Press: Global Resources and the Qing Empire's War Preparations in the 1874 Taiwan Incident](https://doi.org/10.1017/S1479591425100478) — Penelitian dalam 《International Journal of Asian Studies》 tahun 2026, menganalisis bagaimana 6.500 tentara Huai, 15.000 senapan Remington, pinjaman luar negeri, dan pengadaan senjata global secara bersama-sama membentuk persiapan perang dalam krisis Taiwan.
 
-[^15]: [Cambridge University Press: Developmentalism in Late Qing China, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — Penelitian akses terbuka 'The Historical Journal' 2021, menempatkan kebijakan Taiwan Shen Pao-chen ke dalam konteks ekonomi politik akhir Dinasti Qing: pembukaan lahan, prefecture/kabupaten, pajak, dan pengelolaan perbatasan.
+[^15]: [Cambridge University Press: Developmentalism in Late Qing China, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — Penelitian akses terbuka dalam 《The Historical Journal》 tahun 2021, menempatkan kebijakan Taiwan Shen Baozhen ke dalam konteks ekonomi politik akhir Dinasti Qing yang mencakup pembukaan lahan, sistem kabupaten/prefektur, perpajakan, dan tata kelola perbatasan.
 
-[^16]: [Arsip Memori Nasional: Prefektur Taiwan](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Data Arsip Memori Nasional Kementerian Budaya, menjelaskan Prefektur Taiwan sejak 1684 hingga 1885 berlokasi di sekitar Tainan, setelah Taiwan jadi provinsi berubah jadi Prefektur Tainan.
+[^16]: [National Digital Memory Bank: Prefektur Taiwan](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Data dari National Digital Memory Bank Kementerian Kebudayaan, menjelaskan bahwa Prefektur Taiwan berlokasi di sekitar Tainan dari tahun 1684 hingga 1885, dan berubah menjadi Prefektur Tainan setelah pembentukan provinsi Taiwan.

@@ -1,15 +1,15 @@
 ---
-title: "Ricky Hsiao : Deux fois aveugle, mais avec l'humour de « l'aveugle qui ne voit personne », il s'est hissé au rang de roi du Golden Melody Award"
-description: "Né en 1976, Ricky Hsiao est un auteur-compositeur-interprète taïwanais rendu aveugle à deux reprises par une cataracte congénitale. Quadruple lauréat du Golden Melody Award du meilleur chanteur en langue taïwanaise, il a également été médaillé de bronze en judo aux Jeux paralympiques asiatiques. Avec le « Life Line Band », il a ouvert la voie à la professionnalisation des musiciens malvoyants, et grâce à son humour d'autodérision — ses « blagues de l'enfer » —, il a renversé les stéréotypes sociaux sur les personnes en situation de handicap, devenant une légende de la scène musicale sinophone."
+title: "Hsiao Huang-chi : deux fois aveugle, il utilise l'humour pour transformer l'adversité en un parcours de roi du Golden Melody Awards"
+description: "Chanteur et auteur-compositeur taïwanais ayant perdu la vue à deux reprises en raison d'une cataracte congénitale, il a remporté quatre fois le prix du meilleur chanteur de Hokkien aux Golden Melody Awards, ainsi que trois prix de l'album de Hokkien de l'année. Ancien athlète de haut niveau, il a remporté une médaille de bronze en judo aux Jeux de l'APCA à Pékin en 1994 et a participé aux Jeux paralympiques d'Atlanta en 1996. En 1995, il a fondé le premier groupe de pop entièrement composé de personnes malvoyantes à Taïwan, « All-Around Band », ouvrant ainsi la voie à la professionnalisation des musiciens handicapés visuels. Ces dernières années, il utilise l'humour noir pour renverser les clichés de pitié de la société envers les personnes handicapées. Il est l'auteur de « Les paroles de grand-mère » et de « Pas si simple », écrite pour Huang Hsiao-hu."
 date: 2026-04-19
 category: 'People'
 tags:
   [
-    'Ricky Hsiao',
-    'Life Line Band',
-    'Golden Melody Award',
-    'judoka',
-    "humour d'autodérision",
+    'Hsiao Huang-chi',
+    'All-Around Band',
+    'Golden Melody Awards',
+    'Judoka de haut niveau',
+    'Humour noir',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/蕭煌奇.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:566f9f83e753fc69'
 sourceBodyHash: 'sha256:2a6df4f467257ee5'
-translatedAt: '2026-11-04T21:40:35.869027+00:00'
+translatedAt: '2026-11-29T05:06:35.730899+00:00'
 ---
 
 > En 1976, Ricky Hsiao naît à Banqiao. Une cataracte congénitale le rend aveugle à deux reprises. Pourtant, cette expérience de « ne pas voir » devient le terreau fertile de sa musique et de sa vie. Il est non seulement le premier artiste à avoir remporté quatre fois le Golden Melody Award du meilleur chanteur en langue taïwanaise, mais il a également représenté Taïwan aux Jeux paralympiques, décrochant une médaille de bronze en judo. En 1995, il fonde le « Life Line Band », ouvrant la voie à la professionnalisation des musiciens malvoyants. Ces dernières années, avec son humour singulier de « blagues de l'enfer », il a renversé l'image de victimisation associée aux personnes en situation de handicap, prouvant par sa voix et sa philosophie de vie sereine que même dans les ténèbres, on peut vivre la vie la plus éclatante.

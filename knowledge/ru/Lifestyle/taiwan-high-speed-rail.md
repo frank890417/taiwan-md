@@ -16,18 +16,26 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
-  [
-    "{'id': 35, 'platform': 'threads', 'date': '2026-04-19', 'url': 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'}",
-    "{'id': 36, 'platform': 'x', 'date': '2026-04-19', 'url': 'https://x.com/taiwandotmd/status/2045793882970227009'}",
-  ]
+  - id: 35
+    platform: 'threads'
+    date: '2026-04-19'
+    url: 'https://www.threads.com/@taiwandotmd/post/DXTr5QLkfgp'
+  - id: 36
+    platform: 'x'
+    date: '2026-04-19'
+    url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-15T02:46:32+08:00'
+translatedAt: '2026-11-28T20:54:27.996016+00:00'
 ---
 
 > **Обзор за 30 секунд:** В январе 2007 года тайваньская высокоскоростная железная дорога (ВСЖД) начала коммерческое обслуживание на участке Баньцяо — Цзоин; в марте того же года была открыта полная линия Тайбэй — Каосюн, превратив 345 километров западного коридора в зону, доступную для суточных поездок. Её обратная сторона — модель BOT, несоответствие прогнозов пассажиропотока и финансовое давление: ВСЖД сократила время между городами, но не устранила автоматически расстояние между станциями и городами; сможет ли вокруг станций вырасти новая жизнь, по-прежнему зависит от пересадочного сообщения, земли и связи с центрами городов.[^1] [^2] [^3]

@@ -23,11 +23,13 @@ featured: true
 lastVerified: 2026-10-08
 lastHumanReview: false
 readingTime: 15
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: '6fed62193'
-sourceContentHash: 'sha256:fa054e970fa0164b'
-sourceBodyHash: 'sha256:8a8a123d1183a1a8'
-translatedAt: '2026-10-08T04:43:41+08:00'
+sourceCommitSha: 'a4f368cf73'
+sourceContentHash: 'sha256:d899977bf03dba22'
+sourceBodyHash: 'sha256:f811f7974ab8aa39'
+translatedAt: '2026-12-02T20:35:00.042029+00:00'
 ---
 
 # Lịch sử phát triển hệ thống tàu điện ngầm Đài Loan: Một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc
@@ -55,20 +57,20 @@ Ngoài vụ kiện, bản thân tuyến Mộc Sách cũng trải qua nhiều l�
 
 Liệu bài học 1.64 tỷ NTD này có đáng giá? Nhìn lại ngày hôm nay, tuyến Mộc Sách (nay là tuyến Văn Hồ) đã chứng minh một điều quan trọng: **người Đài Loan có thể xây dựng tàu điện ngầm.** Mặc dù quá trình đầy trắc trở, nhưng nó đã vận hành được và đã hoạt động trong 30 năm.
 
-## Phép màu Tuyến Tam Thủy: Điểm khởi đầu thực sự của văn hóa tàu điện ngầm
+## Kỳ tích Tuyến Đạm Thủy: Điểm khởi đầu thực sự của văn hóa MRT
 
-Vào năm 1997, tuyến Tam Thủy đi vào hoạt động, và Tàu điện ngầm Đài Bắc thực sự cất cánh.
+Năm 1997, tuyến Đạm Thủy thông xe, đánh dấu bước cất cánh thực sự của hệ thống Tàu điện ngầm Đài Bắc (Taipei Metro).
 
-Khác với công nghệ Pháp ở tuyến Mộc Sách, tuyến Tam Thủy được cải tạo từ tuyến nhánh Tam Thủy cũ của Đường sắt Đài Loan; việc tận dụng quyền sử dụng đường ray sẵn có cùng thành quả học tập của các kỹ sư Đài Loan cuối cùng đã mang lại cho người dân trải nghiệm về "tàu điện ngầm đẳng cấp thế giới"—toa xe máy lạnh, bảng điện tử, đúng giờ và thiết kế không rào cản.
+Khác với công nghệ Pháp được sử dụng ở tuyến Mộc Trạch, tuyến Đạm Thủy được cải tạo dựa trên nền tảng của nhánh phụ đường sắt Đài Loan (TRA) đi Đạm Thủy cũ. Việc tận dụng quyền sử dụng đất sẵn có kết hợp với thành quả học hỏi của các kỹ sư Đài Loan cuối cùng đã giúp người dân trải nghiệm hương vị của một "hệ thống MRT đẳng cấp thế giới" — toa tàu máy lạnh, bảng điện tử, dừng đỗ đúng giờ và thiết kế không rào cản.
 
-Quan trọng hơn, tuyến Tam Thủy đã xây dựng nên một "văn minh tàu điện ngầm" độc đáo của Đài Loan. Cấm ăn uống trong toàn bộ toa xe, vi phạm phạt tối đa 7.500 NTD; thang cuốn luôn đứng bên phải; bên trong toa xe yên tĩnh như thư viện. Những quy tắc này, thoạt nhìn có vẻ hiển nhiên ngày nay, lại là một thí nghiệm xã hội mang tính cách mạng vào những năm 1990.
+Quan trọng hơn, tuyến Đạm Thủy đã thiết lập nên một "văn minh MRT" đặc trưng của Đài Loan. Cấm ăn uống trong toàn bộ toa tàu, vi phạm sẽ bị phạt tối đa NT$7,500; đứng bên phải khi đi thang cuốn; không gian trong toa tàu yên tĩnh như một thư viện. Những quy tắc mà ngày nay chúng ta coi là hiển nhiên này, thực chất đã là một cuộc thử nghiệm xã hội mang tính cách mạng vào những năm 1990.
 
-> **💡 Bạn có biết không**
-> Lệnh cấm ăn uống của Tàu điện ngầm Đài Bắc là một trong những quy định nghiêm ngặt nhất trên thế giới. Theo Điều 50 của Luật Tàu điện ngầm Đại chúng, hành vi ăn uống tại khu vực cấm sẽ bị phạt từ 1.500 NTD đến 7.500 NTD, ranh giới được đánh dấu bằng vạch vàng trước cổng soát vé. Nhưng chính sự kiên trì này đã khiến độ sạch sẽ của toa xe Tàu điện ngầm Đài Bắc trở thành ấn tượng sâu sắc nhất đối với du khách quốc tế.
+> **💡 Bạn có biết?**
+> Lệnh cấm ăn uống của Tàu điện ngầm Đài Bắc là một trong những quy định tàu điện nghiêm ngặt nhất thế giới. Theo Điều 50 của 《Luật MRT Công cộng》, hành vi ăn uống tại khu vực cấm sẽ bị phạt từ NT$1,500 đến NT$7,500; ranh giới chính là vạch vàng trước cổng soát vé vào ga. Nhưng cũng chính nhờ sự kiên trì này mà độ sạch sẽ của các toa tàu Đài Bắc đã trở thành ấn tượng sâu sắc nhất đối với du khách quốc tế.
 
-Thành công của tuyến Tam Thủy có một dữ liệu then chốt: nó kết nối các khu dân cư đông đúc nhất của Đài Bắc (Bắc Đầu, Sĩ Lâm, Đại Đồng) với trung tâm thành phố, nhu cầu đi lại rất lớn. Nếu chỉ có tuyến Mộc Sách, Tàu điện ngầm Đài Bắc mỗi ngày chỉ chở được 40.000 người; sau khi tuyến Tam Thủy tham gia, con số này tăng lên 85.000, và sau đó mạng lưới dần mở rộng, lượng hành khách mới thực sự tăng trưởng.
+Thành công của tuyến Đạm Thủy có một dữ liệu then chốt: nó kết nối các khu dân cư đông đúc nhất Đài Bắc (Bắc Đầu, Sĩ Lâm, Đại Đồng) với trung tâm thành phố, tạo ra nhu cầu đi lại cực lớn. Vào thời điểm chỉ mới có tuyến Mộc Trạch, Tàu điện ngầm Đài Bắc mỗi ngày chỉ chở được 40.000 lượt người, nhưng sau khi tuyến Đạm Thủy gia nhập, con số này đã tăng lên 85.000 lượt; và chỉ khi các tuyến trong mạng lưới đường sắt dần được kết nối nối tiếp nhau, năng lực vận tải mới thực sự bùng nổ.
 
-**Lợi thế địa lý + Học tập công nghệ + Xây dựng văn hóa = Phép màu Tuyến Tam Thủy.** Công thức này đã được vô số thành phố mô phỏng sau này, nhưng rất ít nơi tái tạo thành công.
+**Lợi thế địa lý + Học hỏi công nghệ + Xây dựng văn hóa = Kỳ tích Tuyến Đạm Thủy.** Công thức này sau đó đã được vô số thành phố khác mô phỏng theo, nhưng rất ít nơi có thể sao chép thành công.
 
 ## Mạng lưới giao cắt Tuyến Bản Nam: Bước ngoặt chiến lược của Tàu điện ngầm Đài Bắc
 
@@ -233,26 +235,34 @@ Nhìn từ một góc độ khác, tàu điện ngầm Đài Loan cũng là mộ
 > **💡 Quan điểm quốc tế**
 > Khi tàu điện ngầm Singapore gặp khó khăn, họ đã tìm kiếm sự giúp đỡ từ Tàu điện ngầm Đài Bắc; Tàu điện ngầm Đài Bắc đã cử các nhân viên cấp phó dẫn đoàn đến Singapore để cung cấp kinh nghiệm bảo trì. Tàu điện ngầm Đài Bắc đã chuyển mình từ "sinh viên" trong những năm 1990 thành "giáo viên" của các thành phố khác trong những năm 2010. Sự thay đổi vai trò này đánh dấu sự trưởng thành của Đài Loan trong lĩnh vực xây dựng công cộng.
 
-## Triển vọng: Mạng lưới mở rộng và thách thức tương lai
+## Triển vọng: Mạng lưới đang mở rộng và những thách thức tương lai
 
-Tính đến năm 2026, hệ thống tàu điện ngầm Đài Loan vẫn đang tiếp tục mở rộng:
+Tính đến năm 2026, hệ thống đường sắt đô thị (MRT) của Đài Loan vẫn đang tiếp tục mở rộng:
 
-1. **Khai trương mới vào năm 2026**: Tuyến Tam Anh (Xinbei Sanying) của Tân Bắc (thử nghiệm từ ngày 30 tháng 6).
-2. **Đang thi công**: Tuyến Xanh Đào Viên (giai đoạn đầu dự kiến hoàn thành vào năm 2026), tuyến vòng quanh Nam-Bắc của Đài Bắc, tuyến Vạn Đại (Wan Da) của Tân Bắc, tuyến Vàng Cao Hùng, tuyến Lam Đài Trung (bắt đầu lắp ráp tại nhà máy vào tháng 6 năm 2025).
-3. **Đang quy hoạch**: Tàu điện ngầm Keelung, đường sắt nhẹ Tân Trúc, tàu điện ngầm Đài Nam.
+1. **Khánh thành mới vào năm 2026**: Tuyến Sanyin (New Taipei) (vận hành thử nghiệm từ ngày 30 tháng 6).
+2. **Đang thi công**: Tuyến Xanh (Green Line) tại Đào Viên (giai đoạn 1 dự kiến hoàn thành vào năm 2026), các đoạn vòng cung Bắc-Nam của Tuyến Vòng quanh (Circular Line) tại Đài Bắc, tuyến Wandai (New Taipei), tuyến Vàng (Yellow Line) tại Cao Hùng, và tuyến Xanh dương (Blue Line) tại Đài Trung (khởi công xưởng bảo dưỡng vào tháng 6 năm 2025).
+3. **Đang quy hoạch**: MRT Cơ Long, đường sắt nhẹ Tân Trúc, MRT Đài Nam.
 
-Một xu hướng thú vị là: các tuyến mới ngày càng áp dụng hệ thống không người lái. Từ hệ thống VAL của tuyến Mộc Sách đến hoạt động tự động hoàn toàn của tuyến vòng quanh, Đài Loan đang chuyển từ "nhập khẩu công nghệ nước ngoài" sang "năng lực tích hợp độc lập".
+```tw-map
+Hệ thống MRT của ba vùng đô thị Bắc, Trung, Nam hoạt động theo lịch trình ngày 6 tháng 8 năm 2026
+Vùng đô thị Đài Bắc: MRT Đài Bắc, MRT Sân bay Đào Viên, MRT Tân Bắc | rail | 121.5,25.05,10.6 | 2026-08-06 8 | rsys=trtc,tymc,ntm
+Cao Hùng: MRT và đường sắt nhẹ | rail | 120.3,22.64,11.2 | 2026-08-06 8 | rsys=krtc,klrt
+Đài Trung: Tuyến Xanh (Green Line) | rail | 120.65,24.16,11.4 | 2026-08-06 8 | rsys=tmrt
+Nguồn: Mini Taiwan Pulse (Migu); Lịch trình TDX của Bộ Giao thông
+```
 
-Nhưng thách thức thực sự là: khi Đài Loan bước vào xã hội siêu lão hóa, hệ thống tàu điện ngầm sẽ ứng phó như thế nào? Cơ sở vật chất không rào cản có theo kịp nhu cầu không? Cơ chế điều chỉnh giá vé có hợp lý không? Và vấn đề cơ bản nhất—trong xu hướng dân số giảm, các tuyến này có thể duy trì lượng hành khách được bao lâu?
+Một xu hướng thú vị là: ngày càng có nhiều tuyến đường mới áp dụng hệ thống lái tự động không người lái. Từ hệ thống VAL của tuyến Wuzhou đến vận hành hoàn toàn tự động của Tuyến Vòng quanh, Đài Loan đang chuyển mình từ việc "nhập khẩu công nghệ nước ngoài" sang "năng lực tích hợp tự chủ".
 
-> **📝 Ghi chú của người biên tập**
-> 30 năm trước, Đài Loan thậm chí còn chưa có một km tàu điện ngầm nào. Ngày nay, tàu điện ngầm là danh thiếp thuyết phục nhất về văn minh đô thị của Đài Loan. Mỗi toa xe yên tĩnh và trật tự, mỗi sân ga sạch sẽ và sáng sủa đều đang kể câu chuyện hòn đảo này đã học cách "sống công cộng".
+Tuy nhiên, thách thức thực sự nằm ở chỗ: khi Đài Loan bước vào xã hội siêu già, hệ thống MRT sẽ phải ứng phó như thế nào? Liệu các cơ sở hạ tầng không rào cản có kịp đáp ứng nhu cầu? Cơ chế điều chỉnh giá vé có hợp lý hay không? Và vấn đề cốt lõi nhất — trong xu hướng giảm dân số, lưu lượng hành khách của các tuyến này có thể duy trì được bao lâu?
+
+> **📝 Ghi chú của người biên soạn**
+> 30 năm trước, Đài Loan thậm chí còn chưa có nổi một km đường sắt đô thị. Ngày nay, MRT đã trở thành tấm danh thiếp thuyết phục nhất cho nền văn minh đô thị của Đài Loan. Mỗi toa tàu yên tĩnh, trật tự, mỗi sân ga sạch sẽ và sáng sủa đều đang kể câu chuyện về cách hòn đảo này học được khái niệm "đời sống công cộng".
 >
-> Cái giá phải trả là hơn 2 nghìn tỷ NTD và nhiều sinh mạng. Liệu cái giá đó có xứng đáng không? Câu hỏi này không có câu trả lời tiêu chuẩn. Nhưng ít nhất, chúng ta đã đối mặt một cách trung thực với cái giá đó.
+> Cái giá phải trả là hơn NT$2 nghìn tỷ và sinh mạng của nhiều người. Liệu cái giá đó có xứng đáng? Câu hỏi này không có đáp án tiêu chuẩn. Nhưng ít nhất, chúng ta đã đối mặt với những mất mát đó một cách trung thực.
 
-Từ học phí 1.64 tỷ NTD của công ty Matra người Pháp, đến 4 sinh mạng thiệt mạng trong vụ dầm thép Đài Trung, và cho đến hệ thống tàu điện ngầm nổi tiếng về sự đúng giờ ngày nay—lịch sử phát triển tàu điện ngầm Đài Loan là một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc.
+Từ khoản học phí 1,64 tỷ franc Pháp cho công nghệ Matra, đến 4 sinh mạng mất đi do sự cố rơi dầm thép tại Đài Trung, và giờ đây là hệ thống MRT nổi tiếng với sự đúng giờ — lịch sử phát triển MRT của Đài Loan là một cuốn biên niên sử về sự tiến hóa đô thị được viết bằng máu và tiền bạc.
 
-Nó đã chứng minh một điều: một xã hội có thể học hỏi từ sai lầm, có thể xây dựng nên một hệ thống tốt hơn từ cái giá phải trả đau đớn. Nhưng điều kiện tiên quyết là chúng ta phải đối mặt trung thực với những cái giá đó, chứ không được quên chúng.
+Nó chứng minh một điều: một xã hội có thể học hỏi từ những sai lầm, có thể xây dựng những chế độ tốt hơn từ những cái giá đắt đỏ. Nhưng với điều kiện tiên quyết là chúng ta phải trung thực đối mặt với những cái giá đó, thay vì lãng quên chúng.
 
 ## Đọc thêm
 

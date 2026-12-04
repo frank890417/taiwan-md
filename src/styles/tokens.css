@@ -68,13 +68,49 @@
    * body ink, soft ink, surface card, accent link). global.css @layer
    * base reads them; the dark override below flips them in one place.
    */
-  --color-bg: #ffffff;
-  --color-bg-soft: #f8fafc;
-  --color-ink: #1a1a2e;
-  --color-ink-soft: #475569;
-  --color-surface: #ffffff;
-  --color-border: rgba(15, 23, 42, 0.08);
-  --color-accent: #3b82f6;
+  /* 2026-12-02 起這組語意 token 的值都由識別系統 v2 提供（下方 --id-*），
+   * 名字留著當語意層；對照表見 reports/design-identity-colors-sitewide-2026-12-02.md §四。 */
+  --color-bg: var(--id-paper);
+  --color-bg-soft: var(--id-paper-2);
+  --color-ink: var(--id-ink-1);
+  --color-ink-soft: var(--id-ink-2);
+  --color-surface: var(--id-paper);
+  --color-border: var(--id-line);
+  /* 2026-12-02 起 accent 讀識別系統的臺灣青（原本是 Tailwind 藍 #3b82f6）。
+   * 設計報告：reports/design-identity-colors-sitewide-2026-12-02.md */
+  --color-accent: var(--id-brand);
+  /* 放在 --color-ink 底上的強調色（右下角 .md／Aa／回到頂端三顆浮動鈕）。
+   * 臺灣青比舊藍暗，ink 底配 accent 會掉到 3.0，所以取相反模式那組 brand。 */
+  --color-accent-on-ink: #45c2ab;
+
+  /* === 識別系統 v2 色彩（2026-12-02 起收進這裡）===
+   * SSOT：src/data/brand/identity.json tokens.modes（/brand 頁展示同一組）。這裡是 CSS 版，
+   * 名稱照 identity.json 加 --id- 前綴；深色在下方 [data-theme='dark'] 覆寫。
+   * 2026-12-02 晚起整站跟上：上面的 --color-* 改指向這裡（哲宇決定「要」），
+   * 對照表在 reports/design-identity-colors-sitewide-2026-12-02.md §四。
+   * 類別色（--cat-*）與資料視覺化配色不讀這組，維持原樣。 */
+  --id-paper: #ffffff;
+  --id-paper-2: #f3f6f5;
+  --id-paper-3: #e8eeec;
+  --id-line: #dce3e1;
+  --id-line-strong: #7f8d8c;
+  --id-ink-1: #13222a;
+  --id-ink-2: #435258;
+  --id-ink-3: #5d6c71;
+  --id-brand: #007864;
+  --id-brand-strong: #005a4b;
+  --id-brand-soft: #e0f0eb;
+  --id-on-brand: #ffffff;
+  --id-signal: #b0125f;
+  --id-signal-soft: #fbe7f0;
+  --id-ok: #2f7a3e;
+  --id-warn: #9a5b00;
+  --id-bad: #b3261e;
+  /* 不論淺深模式底都是深色的面（產業頁深色面板、首頁夜色帶）用這組：
+   * 值取 identity.json 深色那組的 brand，淺深模式同值，所以 dark 區塊不覆寫。 */
+  --id-night-brand: #45c2ab;
+  --id-night-brand-strong: #7dd8c6;
+  --id-night-on-brand: #0b1517;
 
   /* === Reader font-size scale (2026-05-01 γ-late) ===
    * data-text-size on <html>: '' (default) | 'large' | 'xlarge'.
@@ -176,6 +212,16 @@
    * was just edited; this only adds the token — no consumer change required
    * this wave. */
   --surface-footer: #1a2e1a;
+  /* 首頁的底色節奏（2026-11-19 首頁第三期，home-bands.css）。哲宇：「首頁現在從頭
+   * 滑到尾，幾乎都是白白的 section」。白底之間穿插幾條淡色帶，四展廳那一段是紙，
+   * 生命體那一段是夜色。全部是平塗，不用漸層。深色模式的對應在下面的 dark 區塊。 */
+  --surface-band-sage: #f1f5f0; /* 淡竹青：分類、繁中宣言 */
+  --surface-band-mist: #eef2f6; /* 淡霧藍：人與留言 */
+  --surface-paper: #f8f3e8; /* 紙：四展廳那本書 */
+  --surface-band-night: #102119; /* 夜色：生命體 */
+  /* 夜色帶上的字（亮、暗模式同一組：底本來就是深的） */
+  --surface-band-night-ink: #f4f0ea;
+  --surface-band-night-ink-soft: #c9d4cd;
   /* ReadingPath scene (src/components/ReadingPath.astro). */
   --scene-nature-bg: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
   --scene-nature-step-line: linear-gradient(
@@ -197,9 +243,31 @@
   --cta-indigo: linear-gradient(135deg, #6366f1, #8b5cf6);
 
   /* --- Layout token --- */
-  --floating-cluster-reserve: 210px; /* keep in sync with the fixed bottom-right floating cluster in ReaderSettings.astro (back-to-top + Aa + .md chips); consumed by ArticleSidebar.astro max-h */
+  --floating-cluster-reserve: 210px; /* keep in sync with the fixed bottom-right floating cluster in ReaderSettings.astro (back-to-top + Aa + .md chips); consumed by ArticleSidebar.astro max-h. 2026-11-19 起浮動鈕排成一列（約 80px 高），210px 仍夠用，留著不縮 */
+
+  /* --- 右下角浮動鈕（2026-11-19）---
+   * 回到頂端、閱讀設定 Aa、.md 三顆排成一列貼在右下角，由右往左依序是
+   * .md → Aa → 回到頂端。尺寸、間距、離邊距離全站只在這裡定一次：
+   *   global.css（.floating-md）、ReaderSettings.astro（Aa／回頂端／面板）、
+   *   home-sections.css（首頁收起 .md）、ProticoScript.astro（第三方聊天泡泡
+   *   讓位：坐在這一列的正上方）都讀這組 token。 */
+  --fab-size: 48px;
+  --fab-gap: 12px;
+  --fab-edge: 2rem;
+  --fab-step: calc(var(--fab-size) + var(--fab-gap));
+  /* 這一列上緣再加一個間距：第三方浮動元件（Protico）的 bottom 從這裡起算 */
+  --fab-clear: calc(var(--fab-edge) + var(--fab-size) + var(--fab-gap));
 
   color-scheme: light;
+}
+
+/* 手機：觸控區維持 44×44 以上，離邊與間距收小 */
+@media (max-width: 640px) {
+  :root {
+    --fab-size: 44px;
+    --fab-gap: 10px;
+    --fab-edge: 1rem;
+  }
 }
 
 /* === Per-language CJK glyph correctness (#1306) ===
@@ -241,17 +309,36 @@
 }
 
 :root[data-theme='dark'] {
-  --color-bg: #050505;
-  --color-bg-soft: #0d0d0f;
-  --color-ink: #f1f5f9;
-  /* slate-300 not slate-400 — at 4-5% body bg the slate-400 (#94a3b8)
-   * read as too dim for sidebar metadata / TOC chrome / "share" labels
-   * etc. slate-300 stays clearly secondary against --color-ink while
-   * remaining legible on near-black. */
-  --color-ink-soft: #cbd5e1;
-  --color-surface: #141418;
-  --color-border: rgba(241, 245, 249, 0.16);
-  --color-accent: #60a5fa;
+  /* 2026-12-02 起深色底改成識別系統的 #0f1b1f（原本近黑 #050505）。
+   * surface 刻意指 paper-2：深色卡片要比頁面亮一階，跟舊值的關係一致。
+   * ink-soft 用 ink-2（#b9c6c5，對 paper 9.98:1），比舊的 slate-300 略暗但仍清楚。 */
+  --color-bg: var(--id-paper);
+  --color-bg-soft: var(--id-paper-2);
+  --color-ink: var(--id-ink-1);
+  --color-ink-soft: var(--id-ink-2);
+  --color-surface: var(--id-paper-2);
+  --color-border: var(--id-line);
+  --color-accent: var(--id-brand);
+  --color-accent-on-ink: #007864;
+
+  /* 識別系統 v2 深色（identity.json tokens.modes.dark） */
+  --id-paper: #0f1b1f;
+  --id-paper-2: #152429;
+  --id-paper-3: #1c2e34;
+  --id-line: #26383e;
+  --id-line-strong: #5f7479;
+  --id-ink-1: #e9f0ee;
+  --id-ink-2: #b9c6c5;
+  --id-ink-3: #8d9d9e;
+  --id-brand: #45c2ab;
+  --id-brand-strong: #7dd8c6;
+  --id-brand-soft: #173a36;
+  --id-on-brand: #0b1517;
+  --id-signal: #f27cb4;
+  --id-signal-soft: #3a1a2a;
+  --id-ok: #7cc68a;
+  --id-warn: #e2a64b;
+  --id-bad: #f08a82;
 
   /* Phase 2 token dark overrides (2026-07-06 dark rollout).
    * Only the tokens whose LIGHT value breaks on a near-black bg get an
@@ -270,9 +357,16 @@
   --surface-glass-backdrop: rgba(255, 255, 255, 0.04);
   --scene-nature-bg: linear-gradient(
     135deg,
-    #0d1f16 0%,
-    #0a1912 100%
-  ); /* light-mint section → dark forest green */
+    #12291e 0%,
+    #0f2219 100%
+  ); /* light-mint section → dark forest green（2026-12-02 隨深色底 #0f1b1f 抬一階） */
+  /* 首頁底色節奏的深色對應：在深色底 #0f1b1f 上各自抬一點、帶一點色相。
+   * 2026-12-02 深色底從近黑 #050505 換成識別系統的 #0f1b1f，舊值（#0f1913 等）
+   * 跟新底幾乎同亮度，色帶節奏會消失，所以整組往上抬；夜色帶反過來壓得比底更深。 */
+  --surface-band-sage: #15291f;
+  --surface-band-mist: #15202c;
+  --surface-paper: #231e14;
+  --surface-band-night: #08130f;
   color-scheme: dark;
 }
 

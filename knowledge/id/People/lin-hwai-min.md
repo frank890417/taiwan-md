@@ -1,9 +1,9 @@
 ---
 title: 'Lin Hwai-min'
-description: 'Seorang novelis tanpa latar belakang tari profesional yang belajar kreatif di AS masuk ke kelas tari, kembali ke Taiwan mendirikan kumpulan tari modern profesional pertama di dunia berbahasa Tionghoa, Yunmen Dance Collection (雲門舞集), aktif di panggung internasional selama lebih dari setengah abad, dan dipuji New York Times sebagai kumpulan tari kontemporer paling penting di Asia, menyelesaikan perjalanan petualangan seni pertunjukan dari sastra ke tubuh.'
+description: 'Seorang novelis yang lahir pada tahun 1947 dari keluarga terpelajar di Xingang, Chiayi. Pada usia 22 tahun, ia telah menjadi penulis muda yang diperhatikan oleh dunia sastra Taiwan setelah menerbitkan buku berjudul "Cicada". Namun, saat menempuh studi penulisan kreatif di Iowa, ia justru melangkah ke ruang kelas tari, dan sekembalinya ke Taiwan pada tahun 1973, ia mendirikan Cloud Gate Dance Theatre, kelompok tari kontemporer pertama di dunia berbahasa Mandarin. Melalui karya "Legacy", ia menceritakan kisah tanah ini melalui tubuhnya, membawa tari modern dari ketiadaan menuju panggung internasional. Ia menjadi koreografer Asia pertama yang menerima Penghargaan Pencapaian Seumur Hidup dari Festival Tari Amerika, sebelum akhirnya pensiun setelah menciptakan 90 karya tari selama 46 tahun.'
 date: 2026-03-23
 category: 'People'
-tags: ['Tokoh', 'Tari', 'Seni', 'Seni Pertunjukan', 'Yunmen Dance Collection']
+tags: ['Tokoh', 'Tari', 'Seni', 'Seni Pertunjukan', 'Cloud Gate Dance Theatre']
 subcategory: '藝術與創作'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:56+08:00'
+translatedAt: '2026-12-02T14:49:13.725602+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Tahun 1973, seorang novelis berusia 26 tahun tanpa latar belakang tari profesional bernama Lin Hwai-min,

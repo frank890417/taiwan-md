@@ -10,13 +10,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/economy/phalaenopsis-tainan-orchid-show.webp'
+imageCredit: '阿橋 HQ / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%9D%B4%E8%9D%B6%E8%98%AD_Phalaenopsis_Taisuco_Kobold_-%E5%8F%B0%E5%8D%97%E5%9C%8B%E9%9A%9B%E8%98%AD%E5%B1%95_Taiwan_International_Orchid_Show-_(39129452540).jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Economy/台灣蘭花.md'
-sourceCommitSha: 'ff8ab4d4d'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:38a4067994051318'
 sourceBodyHash: 'sha256:14e97ff0df91ded4'
-translatedAt: '2026-11-05T15:06:36.988572+00:00'
+translatedAt: '2026-11-28T22:16:54.975072+00:00'
 ---
 
 > **30 सेकंड अवलोकन:** 1997 में, ताइवान के फेलेनोप्सिस ऑर्किड ने पहली बार निर्यात रिकॉर्ड दर्ज किए; 2011 तक, आधिकारिक आंकड़ों के अनुसार निर्यात मूल्य 35.33 लाख अमेरिकी डॉलर से बढ़कर 9.8474 करोड़ अमेरिकी डॉलर हो चुका था, लेकिन यह रास्ता फूल तोड़कर भेज देने जितना सरल नहीं था। ताइवान ने प्रजनन, ऊतक संवर्धन, ग्रीनहाउस प्रबंधन, संगरोध, समुद्री परिवहन, विदेश में फूल खिलाने और किस्म अधिकारों को एक आपूर्ति शृंखला में जोड़ दिया, जिससे एक देखभाल-आवश्यक पौधा सीमा-पार हस्तांतरण योग्य कृषि उत्पाद बन गया।

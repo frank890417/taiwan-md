@@ -9,6 +9,10 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
+image: '/article-images/lifestyle/thsr-700t-tainan-station-2012.webp'
+imageCredit: 'mershells / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:THSR_700T_train_at_THSR_Tainan_Station_20120726.jpg'
 readingTime: 18
 curation: 'incubating'
 sporeLinks:
@@ -21,10 +25,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '7f94f3308'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-09-23T04:15:44+08:00'
+translatedAt: '2026-11-28T20:53:56.032782+00:00'
 ---
 
 > **30 秒概覽：** 2007 年 1 月、台湾高速鉄道は板橋から左營の商業サービスを先行開始した。同年 3 月、全線の台北から高雄の正式運転が始まり、345 キロメートルの西部走廊を当日往復できる日常に変えた。その裏には BOT、輸送予測の見誤り、そして財務の圧力がある：高速鉄道は都市間の時間を縮めたが、駅と都市の距を自動的になくすわけではない。駅地域に新しい生活が生まれるかどうかは、連携、土地、そして市中心部との接続にかかっている。[^1] [^2] [^3]

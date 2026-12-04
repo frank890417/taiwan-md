@@ -1,9 +1,9 @@
 ---
-title: 'Mark Liu: Doktor Berkeley yang Menggantikan Morris Chang, Keputusan Enam Tahun di Antara Taiwan dan AS dalam Industri Chip'
-description: 'Juni 2018, Morris Chang pensiun, Mark Liu dan C.C. Wei bersama-sama mengambil alih TSMC. Dokter Elektro Berkeley ini, dengan presisi seorang insinyur memimpin pabrik chip terpenting di dunia, dalam enam tahun persaingan teknologi AS-Tiongkok mengumumkan pembangunan pabrik di Arizona, berkali-kali bernegosiasi geopolitik, Juni 2024 mundur menyerahkan tongkat estafet ke C.C. Wei, meninggalkan satu kalimat terakhir "Tolong beli saham TSMC".'
+title: 'Paul K. Liu: Doktor Berkeley yang Menggantikan Morris Chang, Enam Tahun Pengambilan Keputusan di Tengah Celah Geopolitik Taiwan-AS Chip'
+description: 'Doktor Teknik Elektro dari University of California, Berkeley, bergabung dengan TSMC pada tahun 1991 dan memulai karier sebagai asisten manajer R&D, terlibat secara mendalam dalam pengembangan berbagai generasi proses dari 0,35 mikron hingga 7 nanometer. Pada tahun 2018, ia menggantikan Morris Chang sebagai Ketua Dewan Komisaris. Selama enam tahun masa kepemimpinannya, ia mengumumkan pembangunan pabrik di Arizona dan memperluas investasi dari US$12 miliar menjadi lebih dari US$165 miliar, menggunakan bahasa presisi seorang insinyur untuk menetapkan batasan bagi TSMC di tengah celah geopolitik Taiwan, AS, dan Tiongkok. Pada Juni 2024, ia mengundurkan diri dan menyerahkan tongkat estafet kepada C.C. Wei, dengan pesan pensiun singkat: "Silakan beli saham TSMC".'
 date: 2026-03-19
 category: 'People'
-tags: ['TSMC', 'semi konduktor', 'geopolitik', 'kepemimpinan korporat']
+tags: ['TSMC', 'Semikonduktor', 'Geopolitik', 'Kepemimpinan Perusahaan']
 subcategory: '科技與企業'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/劉德音.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '963668c44b'
 sourceContentHash: 'sha256:5e90feeafc19360c'
 sourceBodyHash: 'sha256:81e4bcfc4e50e127'
-translatedAt: '2026-08-03T21:46:29+08:00'
+translatedAt: '2026-11-29T04:45:34.170095+00:00'
 ---
 
 # Mark Liu: Doktor Berkeley yang Menggantikan Morris Chang, Keputusan Enam Tahun di Antara Taiwan dan AS dalam Industri Chip

@@ -1,145 +1,151 @@
 ---
-title: 'Neuanländische Währung: Von 40.000 auf 1 Yuan bis zur Anerkennung als Nationalwährung im Jahr 2000'
-description: 'Am 15. Juni 1949 wurden 40.000 alte Taischin-Dollar gegen einen neuen Neuanländischen Dollar getauscht. Dieser täglich genutzte Schein wurde erst 2000 rechtlich zur Währung der Republik China. Seine Geschichte umfasst Hyperinflation, die Ausgabe von limitierten Scheinen für Kinmen und die Übernahme durch die Zentralbank.'
+title: 'Neuer Taiwan-Dollar: Von der 40.000-zu-1-Umstellung bis zur offiziellen Währung im Jahr 2000'
+description: 'Am 15. Juni 1949 wurden 40.000 alte Taiwan-Dollar gegen einen neuen Taiwan-Dollar getauscht. Doch erst im Jahr 2000 wurde diese alltägliche Währung rechtlich zur offiziellen Währung der Republik China (Taiwan).'
+date: 2026-08-17
 category: 'Economy'
-subcategory: '經濟發展'
 tags:
   [
-    'Neuanländischer Dollar',
+    'Neuer Taiwan-Dollar',
     'Währungsgeschichte',
-    'Nachkriegs-Taiwan',
+    'Nachkriegszeit Taiwan',
     'Banknoten',
     'Zentralbank',
   ]
+subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
-date: 2026-08-17
-readingTime: 8
+featured: false
 lastVerified: 2026-08-20
 lastHumanReview: false
-featured: false
+image: '/article-images/economy/central-bank-roc-main-building-2023.webp'
+imageCredit: 'Yu tptw / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: 'a8354bde0'
-sourceContentHash: 'sha256:4d797183a6dc8cc5'
-sourceBodyHash: 'sha256:8d5699b86714ee17'
-translatedAt: '2026-09-15T06:51:35+08:00'
+sourceCommitSha: '28abca0209'
+sourceContentHash: 'sha256:82ff83a5974bef45'
+sourceBodyHash: 'sha256:f0e09241a66b11bc'
+translatedAt: '2026-11-30T06:58:09+08:00'
 ---
 
-> **30-Sekunden-Überblick:** Am 15. Juni 1949 tauschte Taiwan 40.000 alte Taischin-Dollar gegen einen neuen Neuanländischen Dollar, um eine außer Kontrolle geratene Inflation zu stoppen. Seltsamerweise wurde diese Währung, die täglich verwendet wurde, erst 2000 rechtlich zur Währung der Republik China. Die Geschichte des Neuanländischen Dollars ist daher nicht nur ein Tausch von Banknoten, sondern auch eine Geschichte darüber, wie Vertrauen, gesetzliche Bezeichnungen und das tägliche Leben aufeinander eingepasst haben.
+> **30-Sekunden-Überblick:** Am 15. Juni 1949 tauschte Taiwan 40.000 alte Taiwan-Dollar gegen einen neuen Taiwan-Dollar (NT$), um den Versuch zu unternehmen, die außer Kontrolle geratene Inflation zu stoppen. Kurioserweise wurde diese Währung, die tatsächlich täglich im Gebrauch war, erst im Jahr 2000 rechtlich offiziell zur Währung der Republik China (Taiwan). Die Geschichte des NT$ ist daher nicht nur eine Erzählung über den Wechsel von Banknoten, sondern auch über das Zusammenspiel von Vertrauen, rechtlicher Bezeichnung und dem Alltag.
 
-## Vierzigtausend Scheine – die alte Lebensweise war nicht mehr wiederherstellbar
+## Vierzigtausend Scheine konnten das alte Leben nicht zurückbringen
 
-Am 15. Juni 1949 kündigte die Provinzregierung Taiwan die Emissionsvorschriften für den Neuanländischen Dollar an. Die Umtauschregel war direkt: 40.000 alte Taischin-Dollar wurden gegen einen neuen Neuanländischen Dollar getauscht. Dies geschah nicht, um die Buchhaltung zu vereinfachen, sondern weil die alten Taischin-Dollar nicht mehr handhabbar waren.[^1]
+Am 15. Juni 1949 verkündete die Provinzregierung von Taiwan die Maßnahmen zur Ausgabe des neuen Taiwan-Dollars. Die Umstellungsregel war simpel: 40.000 alte Taiwan-Dollar gegen einen neuen Taiwan-Dollar. Dies geschah nicht, um das Rechnen zu erleichtern, sondern weil der alte Taiwan-Dollar schlichtweg unhandlich geworden war. [^1]
 
-Zu Beginn der Nachkriegsphase gab die Bank of Taiwan bereits 1946 den Taischin-Dollar aus, der die zuvor im Umlauf befindlichen Banknoten ersetzte. Die ursprünglichen Nennwerte waren 1, 5 und 10 Yuan; später explodierte die Zahl auf dem Markt, bis hin zu Festgeldscheinen im Wert von zehntausend Yuan.[^3]
+In der frühen Phase nach dem Krieg gab die Bank of Taiwan im Jahr 1946 den Taiwan-Dollar (TWD) heraus, um die noch im Umlauf befindlichen Banknoten der Bank of Taiwan zu ersetzen. Die ursprünglichen Nennwerte lagen bei 1, 5 und 10 Dollar; später explodierten die Zahlen auf dem Markt so sehr, dass sogar Inhaberbriefe über 100.000 Dollar erschienen. [^3]
 
-Ende Mai 1949 entsprachen die Preise in den staatlichen Archiven nicht mehr dem Alltag: Einhundert Pfund Reis kosteten zwischen 1,6 und 1,7 Millionen Yuan, und ein Entenei kostete 5.000 Yuan. Die Menschen kämpften nicht gegen „etwas teurere Waren“, sondern gegen eine Währung, die täglich an Wert verlor.[^1]
+Bis Ende Mai 1949 entsprachen die im Nationalarchiv dokumentierten Preise nicht mehr dem alltäglichen Handel: Für hundert Pfund Reis waren 1,6 bis 1,7 Millionen Dollar nötig, ein Enteneier kostete 5.000 Dollar. Die Menschen sahen sich nicht nur mit „etwas teureren Waren“ konfrontiert, sondern mit einer Währung, die jeden Tag an Wert verlor. [^1]
 
-Der Zusammenbruch der alten Taischin-Dollar war kein isoliertes Ereignis in Taiwan. Die finanzielle Belastung durch den Konflikt zwischen Nationalisten und Kommunisten, der grenzüberschreitende Devisenhandel und Warenflüsse brachten die Finanzchaos des chinesischen Festlandes nach Taiwan. Wissenschaftliche Studien betrachten den Zeitraum von 1945 bis 1952 als einen wichtigen Untersuchungsbereich für Inflation und Stabilisierung in Taiwan.[^6] [^9]
+Der Zusammenbruch des alten Taiwan-Dollars war kein isoliertes Ereignis Taiwans. Der fiskalische Druck des chinesischen Bürgerkriegs sowie der grenzüberschreitende Austausch von Devisen und Gütern übertrug das finanzielle Chaos vom chinesischen Festland nach Taiwan. Die akademische Forschung betrachtet den Zeitraum von 1945 bis 1952 als eine entscheidende Phase der Inflation und Stabilisierung in Taiwan. [^6] [^9]
 
-📝 Kuratorentipp: Das Geburtszertifikat des Neuanländischen Dollars ist kein schönes Stück Papier, sondern ein Blutstillungsdokument „vierzig zu eins“.
+📝 _Anmerkung des Kurators:_ Die Geburtsurkunde des NT$ ist keine schöne Banknote, sondern ein „40.000-zu-1“-Notfallinstrument zur Blutstillung.
 
-Doch „Blut stillen“ bedeutet nicht geheilt zu sein. Zwischen 1948 und 1949 gelangte die Währungskrise des chinesischen Festlandes durch Devisenhandel, Kapitalflüsse und Preiskopplung nach Taiwan. Diese Periode wurde später von Wirtschaftswissenschaftlern als Untersuchungsgegenstand für Inflation und Stabilisierung in Taiwan zwischen 1945 und 1952 genutzt.[^1] [^6]
+Doch „Blutstillung“ bedeutete noch lange keine Heilung. Zwischen 1948 und 1949 gelangte die Währungskrise auf dem chinesischen Festland durch Devisentransfers, Kapitalflüsse und Preisentwicklungen nach Taiwan. Diese Geschichte wurde später zum Gegenstand wirtschaftswissenschaftlicher Studien über die Inflation und Stabilisierung in Taiwan zwischen 1945 und 1952. [^1] [^6]
 
-Dieser Blickwinkel ist wichtig, weil er die Währungsreform nicht als einen Knopf darstellt, den eine Regierung einseitig gedrückt hat. Taiwan stand damals sowohl unter dem finanziellen Druck des Wiederaufbaus nach dem Krieg als auch unter den Folgen des Devisenhandels mit dem chinesischen Festland. Der Neuanländische Dollar war der Weg, der zwischen diesen beiden Kräften gefunden wurde, um zu atmen.
+Diese Perspektive ist wichtig, da sie die Währungsreform nicht als einen einseitigen Knopfdruck einer Regierung darstellt. Taiwan stand damals unter dem fiskalischen Druck des Wiederaufbaus nach dem Krieg und gleichzeitig unter den Folgen der Devisenverbindungen mit dem chinesischen Festland. Der neue Taiwan-Dollar schuf einen Pfad zum Atmen zwischen diesen beiden Kräften.
 
-## Der Neuanländische Dollar begann nicht bei Null
+## Der NT$ begann nicht bei Null
 
-Vor dem Neuanländischen Dollar hatte Taiwan bereits verschiedene Währungen durchlaufen. Während der japanischen Kolonialzeit zirkulierten Banknoten der Bank of Taiwan; nach dem Krieg wurden diese zuerst in Taischin-Dollar umgetauscht, und erst 1949 in den Neuanländischen Dollar.[^1] [^3] Jeder Namenswechsel war verbunden mit der Frage, wer ausgeben durfte, wer die Garantie übernahm und ob Taiwan von einem anderen außer Kontrolle geratenen Finanzsystem gezogen werden sollte.
+Vor dem NT$ hatte Taiwan bereits verschiedene Währungen erlebt. Während der japanischen Kolonialzeit waren Banknoten der Bank of Taiwan im Umlauf, nach dem Krieg folgte der Taiwan-Dollar, bevor 1949 der neue Taiwan-Dollar eingeführt wurde. Jeder Namenswechsel war mit der Frage verbunden, wer das Recht zur Emission hatte, wer dafür bürgte und ob Taiwan von einer anderen, außer Kontrolle geratenen Finanzordnung mitgerissen werden sollte. [^1] [^3]
 
-Der Neuanländische Dollar wurde 1949 mit dem US-Dollar als Berechnungsgrundlage eingeführt: Ein Neuanländischer Dollar entsprach zwei Cent eines US-Dollars, also fünf Neuanländische Dollar pro US-Dollar. Die alten Taischin-Dollar wurden zu einem Yuan in der Quote von vierzigtausend umgerechnet. Die Regierung beschränkte zudem die anfängliche Gesamtmenge auf 200 Millionen und versuchte durch Gold, Silber und Devisenreserven zu vermitteln, dass die Bürger dem neuen Schein nicht erneut unendlich vertrauen müssten.[^1]
+Der NT$ von 1949 orientierte sich am US-Dollar als Rechenmaß: Ein neuer Taiwan-Dollar entsprach 0,20 US-Dollar, was einem Wechselkurs von einem US-Dollar zu fünf NT$ gleichkam. Die alten Taiwan-Dollar wurden im Verhältnis 40.000 zu 1 umgerechnet. Gleichzeitig begrenzte die Regierung die anfängliche Gesamtemission auf 200 Millionen Dollar und sicherte diese durch Gold, Silber und Devisen ab, um das Vertrauen der Bevölkerung zu gewinnen, dass die neuen Scheine nicht wieder unendlich zunehmen würden. [^1]
 
-Dieses Design enthüllte eine sehr praktische Angst: Die Währungsreform konnte nicht allein durch eine Proklamation erreicht werden. Die Menschen, die gestern noch mit einer Million Yuan eingekauft hatten, würden heute nicht sofort dem Staat glauben, nur weil sich das Papierfarbe geändert hatte. Um Vertrauen wiederherzustellen, mussten Obergrenzen der Ausgabe, Reserven und Tauschfristen in das System eingeschrieben werden.[^1] [^3]
+Dieses Design offenbarte eine sehr reale Angst: Eine Währungsreform kann nicht allein durch Proklamation gelingen. Jemand, der gestern noch Millionen für Waren ausgeben musste, würde der Regierung nicht sofort vertrauen, nur weil die Scheine nun eine andere Farbe haben. Um Vertrauen wiederherzustellen, mussten Emissionsgrenzen, Reservevermögen und Umtauschfristen institutionell verankert werden. [^1] [^3]
 
-Am Tag nach der Einführung des Neuanländischen Dollars stoppte die Provinzregierung Taiwan den Devisenhandel zwischen dem Neuanländischen Dollar und den Gold-Yuan-Scheinen sowie den Währungen verschiedener Gebiete des chinesischen Festlandes. Diese Entscheidung kappte einen Kanal für kontinuierliche Krisenzufuhr und zog eine eigene finanzielle Grenze für Taiwan.[^1] Die staatlichen Archive sehen diesen Schritt als zentralen Teil der Währungsumstellung, nicht nur als administrative Mitteilung.
+Am Tag nach der Einführung des NT$ stoppte die Provinzregierung von Taiwan den Umtausch zwischen dem NT$ und den „Gold- und Silber-Scheinen“ (Jinyuanquan) sowie anderen Währungen des chinesischen Festlands. Diese Entscheidung schnitt den Kanal für den stetigen Import der Krise ab und zog die finanziellen Grenzen Taiwans neu. Das Nationalarchiv ordnet diesen Schritt als Kernstück der Währungsreform ein und nicht bloß als eine administrative Mitteilung. [^1]
 
-## Ein Schein mit zwei Namen
+## Eine Banknote, zwei Namen
 
-![Gebäude der Bank of Taiwan; diese Bank führte die Ausgabe des Neuanländischen Dollars durch](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bank_of_Taiwan_Head_Office_Building_20070727.jpg/1280px-Bank_of_Taiwan_Head_Office_Building_20070727.jpg)
+![Hauptgebäude der Bank of Taiwan, diese Bank war für die Emission des NT$ zuständig](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bank_of_Taiwan_Head_Office_Building_20070727.jpg/1280px-Bank_of_Taiwan_Head_Office_Building_20070727.jpg)
 
-_Bild: Carpkazu, CC BY-SA 2.5. Siehe [Wikimedia Commons Bilddetailseite](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office_Building_20070727.jpg) und [Lizenzbedingungen](https://creativecommons.org/licenses/by-sa/2.5/deed.en)._
+_Bild: Carpkazu, CC BY-SA 2.5. Siehe [Wikimedia Commons Bilddetails](https://commons.wikimedia.org/wiki/File:Bank_of_Taiwan_Head_Office_Building_20070727.jpg) und [Lizenzbedingungen](https://creativecommons.org/licenses/by-sa/2.5/deed.en)._
 
-Dieses Gebäude war nicht die Maschine der Neuanländischen Dollar-Ausgabe, aber es ist ein guter Eingangspunkt in die institutionelle Geschichte. Ab 1946 führte die Bank of Taiwan die Ausgabe des Taischin-Dollars und später des Neuanländischen Dollars durch. Der Name der Institution auf dem Schein trat früher in den Alltag der Menschen ein als der gesetzliche Währungsstatus.[^3]
+Dieses Gebäude war zwar keine „Emissionsmaschine“ für den NT$, aber ein hervorragender Einstieg in die institutionelle Geschichte. Ab 1946 übernahm die Bank of Taiwan die Emission des nachkriegszeitlichen Taiwan-Dollars und später des NT$. Der Name der Institution auf den Scheinen trat im Alltag der Menschen oft früher auf als der rechtliche Status der Währung selbst. [^3]
 
-Der Neuanländische Dollar wurde früh im Umlauf gebracht, aber sein rechtlicher Status blieb lange vage. Nach der Umsiedlung der Regierung nach Taiwan Ende 1949 straffte die Zentralbank ihre Organisation und beauftragte die Bank of Taiwan mit vielen Aufgaben, einschließlich der Scheinemission.[^2] Die Währungsverantwortung verlagerte sich allmählich zurück zur Zentralbank.
+Der NT$ war zwar schon früh im praktischen Umlauf, doch sein rechtlicher Status blieb lange Zeit ambivalent. Nachdem die Regierung Ende 1949 nach Taiwan umgezogen war, verkleinerte die Zentralbank ihre Organisation, und viele Aufgaben wurden an die Bank of Taiwan delegiert, einschließlich der Emission von Banknoten. Auf den Scheinen stand „Bank of Taiwan“, doch die hinterlegte Währungsautorität kehrte schrittweise zur Zentralbank zurück. [^2]
 
-Die Zentralbank nahm am 1. Juli 1961 wieder ihre Tätigkeit auf und beauftragte weiterhin die Bank of Taiwan mit der Scheinemission. Diese Anordnung ließ denselben Schein zwei Identitäten tragen: Er war das Geld, das die Menschen in Taiwan täglich nutzten, aber auch ein institutionelles Relikt, dessen rechtlicher Name und zentrale Zuständigkeit noch nicht vollständig geklärt waren.[^2] [^3]
+Die Zentralbank nahm ihren Betrieb am 1. Juli 1961 wieder auf, beauftragte jedoch weiterhin die Bank of Taiwan mit der stellvertretenden Emission von Banknoten. Diese Anordnung verlieh derselben Banknote zwei Identitäten: Sie war das Geld, das die Taiwaner täglich verwendeten, und zugleich ein institutionelles Überbleibsel, bei dem die rechtliche Bezeichnung und die zentrale Autorität noch nicht vollständig geklärt waren. [^2] [^3]
 
-![Hauptgebäude und Zweitgebäude der Zentralbank; die Zentralbank nahm 1961 in Taiwan wieder ihre Tätigkeit auf](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Central_Bank_of_ROC_Main_Building_20230510.jpg/1280px-Central_Bank_of_ROC_Main_Building_20230510.jpg)
+![Erstes und zweites Gebäude der Zentralbank; die Zentralbank nahm ihren Betrieb in Taiwan 1961 wieder auf](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Central_Bank_of_ROC_Main_Building_20230510.jpg/1280px-Central_Bank_of_ROC_Main_Building_20230510.jpg)
 
-_Bild: Yu tptw, CC BY-SA 4.0. Siehe [Wikimedia Commons Bilddetailseite](https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg) und [Lizenzbedingungen](https://creativecommons.org/licenses/by-sa/4.0/deed.en)._
+_Bild: Yu tptw, CC BY-SA 4.0. Siehe [Wikimedia Commons Bilddetails](https://commons.wikimedia.org/wiki/File:Central_Bank_of_ROC_Main_Building_20230510.jpg) und [Lizenzbedingungen](https://creativecommons.org/licenses/by-sa/4.0/deed.en)._
 
-Diese Ungereimtheit war nicht nur in Amtsdokumenten spürbar. Berichte des englischsprachigen _Taipei Times_ merkten an, dass der Neuanländische Dollar lange als „lokale Währung“ galt, obwohl er längst das faktische gesetzliche Zahlungsmittel in Taiwan war. Selbst nach Wiederaufnahme der Tätigkeit durch die Zentralbank im Jahr 1961 beseitigte die Anordnung der Emissionsrechte diesen Namenskonflikt nicht sofort.[^5]
+Diese Unbeholfenheit war nicht nur in bürokratischen Dokumenten spürbar. Historische Berichte der englischsprachigen _Taipei Times_ wiesen darauf hin, dass der NT$ über einen langen Zeitraum als „lokale Währung“ betrachtet wurde, obwohl er längst das faktische gesetzliche Zahlungsmittel in Taiwan war. Selbst nach der Wiederaufnahme des Betriebs der Zentralbank im Jahr 1961 beseitigte die Regelung der Emissionsrechte diesen Namenskonflikt nicht sofort. [^5]
 
-Im Jahr 1991 wurde der Silber-Yuan, der ursprünglich als gesetzliches Zahlungsmittel diente, abgeschafft. Taiwan erlebte eine Phase, in der es „den Neuanländischen Dollar faktisch verwendete, aber die Gesetzestexte noch nicht vollständig angepasst hatten“. Erst im Januar 2000 kündigte das Executive Yuan die entsprechenden Emissionsvorschriften an und legte fest, dass der Neuanländische Dollar die Währung der Republik China sei. Im Juli desselben Jahres begann die Zentralbank mit der direkten Ausgabe des Neuanländischen Dollars.[^3] [^5]
+Im Jahr 1991 wurden die ursprünglich als gesetzliches Zahlungsmittel fungierenden Silbermünzen abgeschafft, was dazu führte, dass in Taiwan zeitweise ein Zustand herrschte, in dem „der NT$ faktisch genutzt wurde, der Gesetzestext aber noch nicht ganz hinterherkam“. Erst im Januar 2000 gab das Exekutiv-Yuan die entsprechenden Emissionsvorschriften bekannt, die festlegten, dass die Währung der Republik China (Taiwan) der neue Taiwan-Dollar ist. Im Juli desselben Jahres begann die Zentralbank mit der direkten Emission des NT$. [^3] [^5]
 
-📝 Kuratorentipp: Eine Gesellschaft kann eine bestimmte Währung als nationales Geld nutzen, bevor das Gesetz jahrelang anerkennt, was die Menschen längst wussten.
+📝 _Anmerkung des Kurators:_ Eine Gesellschaft kann eine bestimmte Währung erst zu einer nationalen Währung machen, bevor das Gesetz das, was alle bereits wissen, Jahre später offiziell anerkennt.
 
-## Die Banknoten von Kinmen erinnern daran, dass auch Währungen Geographie haben
+## Die Scheine von Kinmen erinnern daran, dass Währungen auch Geografie haben
 
-In den 1950er Jahren befanden sich Kinmen und Mazu noch in einem Kriegsgebiet. Daher druckte die Bank of Taiwan auf den Neuanländischen Dollar Begriffe wie „Kinmen“ oder „Mazu“, um den Verbreitungsbereich der Scheine zu beschränken. Diese Banknoten schienen eine einheitliche Währung zu sein, aber auf der Rückseite stand, wo sie verwendet werden durften.[^1]
+In den 1950er Jahren befanden sich Kinmen und Matsu noch in einem Kriegsgebiet. Daher druckte die Bank of Taiwan Aufschriften wie „Kinmen“ oder „Matsu“ auf den NT$, um den Umlaufbereich der Banknoten einzuschränken. Diese Scheine sahen zwar aus wie Teil desselben Währungssystems, aber auf der Rückseite stand, wo sie verwendet werden durften. [^1]
 
-Sie sind keine seltsamen Kuriositäten für Sammler, sondern Reaktionen des Finanzsystems auf die geografische Realität. Die vereinheitlichte Ausgabe und regionale Zirkulation boten den Frontgebieten eigene Zahlungsmittel und erlaubten der Regierung, eine Grenze zwischen Militärkontrolle und Devisenkontrolle zu ziehen. Erst 1979 wurde diese Vorschrift zur Namensangabe aufgehoben, und die Gebiete Kinmen und Mazu wurden mit dem Festland Taiwan vereinigt.[^1] [^2]
+Dies war keine bloße Kuriosität für Sammler, sondern eine Reaktion des Finanzsystems auf die geografische Realität. Eine einheitliche Emission bei gleichzeitig regionaler Zirkulation ermöglichte es den Frontgebieten, eigene Zahlungsmittel zu haben, und erlaubte der Regierung, eine Grenze zwischen militärischer Kontrolle und Devisenregulierung zu ziehen. Erst 1979 wurde diese Regelung mit Ortsnamen aufgehoben, sodass die Regionen Kinmen und Matsu fortan dieselben Scheine wie das taiwanesische Festland verwenden konnten. [^1] [^2]
 
-Währungen werden normalerweise als ein nationales Gut konzipiert, aber die limitierten Scheine von Kinmen druckten etwas anderes auf das Papier: Der Verwendungsbereich war nicht natürlich entstanden, sondern wurde durch Institutionen, Krieg und Markt bestimmt. Die Ortsnamen auf den Banknoten wurden so zu geografischen Fußnoten der Kalten Kriegszeit.
+Währungen werden oft als etwas Nationales vorgestellt, aber die eingeschränkten Banknoten von Kinmen druckten eine andere Wahrheit auf das Papier: Der Anwendungsbereich ist nicht natürlich gewachsen, sondern wird durch Institutionen, Krieg und Märkte bestimmt. Die Ortsnamen auf den Scheinen wurden so zu geografischen Fußnoten der Ära des Kalten Krieges.
 
-## Die Banknoten beginnen, eine Insel darzustellen
+## Banknoten beginnen, eine Insel abzubilden
 
-Die Bilder früher Neuanländischer Dollar-Banknoten waren oft mit politischen Persönlichkeiten und staatlichen Institutionen verbunden. In den 1960er Jahren tauchten Querformatbanknoten auf; Sehenswürdigkeiten wie die Xilu Bridge, die Sufa Highway und der Galanis Lighthouse wurden in Umlauf gebracht.[^2] Damals repräsentierte ein Zehn-Yuan-Schein nicht nur Kaufkraft, sondern brachte auch öffentliche Bauprojekte und Verkehrsinfrastruktur in jedes Portemonnaie.
+Die frühen Motive der NT$-Banknoten waren stark mit politischen Persönlichkeiten und Regierungsbehörden verknüpft. In den 1960er Jahren kamen zunehmend Querformate auf, und Landschaften wie die Xiluo-Brücke, die Suhua-Highway oder der Eluanbi-Leuchtturm fanden Einzug in die Umlaufbanknoten. Damals repräsentierte ein Zehn-Dollar-Schein nicht nur Kaufkraft, sondern brachte auch öffentliche Bauwerke und Infrastruktur in die Geldbörsen der Menschen. [^2]
 
-Im Jahr 1980 gab die Zentralbank zum ersten Mal Scheine im Wert von fünfhundert und tausend Yuan aus. Im Jahr 1988 wurde der hundert Yuan Schein rot gedruckt und erhielt Braille, um Sehbehinderten die Nennwerte zu erleichtern. Die rote Farbe wurde später mit dem Volksbrauch in Verbindung gebracht, bei dem Hundert-Yuan-Scheine für Hochzeiten zum „囍“ (Glück) angeordnet wurden.[^2]
+Im Jahr 1980 gab die Zentralbank erstmals 500- und 1.000-Dollar-Scheine heraus. 1988 wurden die 100-Dollar-Scheine rot eingefärbt und mit Blindenschrift versehen, um Menschen mit Sehbehinderungen die Identifizierung des Nennwerts zu erleichtern. Das Rot wurde später auch mit der Volksbräuchen verknüpft, bei denen 100-Dollar-Scheine in Hochzeitsdekorationen als „Doppelt Glück“-Zeichen angeordnet werden. [^2]
 
-Die neue Serie von 2000 änderte jedoch die Bildrichtung. Daten der Zentralbank zeigen, dass die aktuellen Nennwerte hundert, zweihundert, fünfhundert, tausend und zweitausend Yuan umfassen und neue Sicherheitsmerkmale verwenden. Der Jade Mountain auf dem Tausend-Yuan-Schein, der Nanhu Great Mountain auf dem Zweitausend-Yuan-Schein sowie der Da Ba Jian und der Emperor Pheasant auf dem Fünfhundert-Yuan-Schein machten aus natürlicher Landschaft und Arten einen Teil des nationalen Alltags.[^4] [^7]
+Die neue Serie von 2000 änderte die bildliche Ausrichtung. Daten der Zentralbank zeigen, dass die aktuellen Nennwerte 100, 200, 500, 1.000 und 2.000 Dollar umfassen und neue Sicherheitsmerkmale nutzen. Der Yushan auf dem 1.000-Dollar-Schein, der Nanhu-Dachberg auf dem 2.000-Dollar-Schein sowie der Dapajianshan und der Formosa-Sika-Hirsch (Dizhi) auf dem 500-Dollar-Schein machten Naturlandschaften und Arten zu einem Teil des nationalen Alltags. [^4] [^7]
 
-Die Erklärung der Zentralbank Currency Museum zu den Banknotendrucken verdeutlicht diese Veränderung: Die Banknote kann wie ein Miniaturstaat Natur, Bauwerke und Berge darstellen, die man sich merken möchte.[^7]
+Die Erläuterungen des Währungs-Museums der Zentralbank verdeutlichen diesen Wandel: Banknoten können wie ein Miniaturmodell eines Staates fungieren, das durch historische Gebäude, einheimische Flora und Fauna sowie Gebirge zeigt, wie ein Ort in Erinnerung bleiben möchte. [^7]
 
-Das bedeutet nicht, dass die Banknoten politisch entkoppelt waren. Das Präsidentenpalast auf dem Zweihundert-Yuan-Schein ist immer noch ein politisches Gebäude, und der Jade Mountain auf dem Tausend-Yuan-Schein ist kein einfacher Schnappschuss. Die Wahl dessen, was in das Portemonnaie gehört und was nicht, war eine kulturelle Entscheidung. Was sich nach 2000 wandelte, war jedoch nicht mehr nur um politische Persönlichkeiten, sondern begann auch, Ökologie, Land und lokale Landschaften auf einem Schein zu vereinen.[^2] [^7]
+Das bedeutet nicht, dass die Scheine die Politik verlassen haben. Das Präsidialgebäude auf dem 200-Dollar-Schein bleibt ein politisches Bauwerk, und der Yushan auf dem 1.000-Dollar-Schein ist kein reines Landschaftsfoto. Die Entscheidung, was in die Geldbörse kommt und was nicht, ist immer eine kulturelle Wahl. Nach dem Jahr 2000 drehte sich diese Auswahl jedoch nicht mehr nur um politische Akteure, sondern begann auch, Ökologie, Land und lokale Landschaften auf denselben Schein zu bringen. [^2] [^7]
 
-📝 Kuratorentipp: Die Rückseite einer Banknote ist kein Raum. Sie verrät heimlich, welche Berge, welche Bauwerke und welche Menschen eine Ära in die Hände der Menschen legen wollte.
+📝 _Anmerkung des Kurators:_ Die Rückseite einer Banknote ist kein leerer Raum. Sie verrät Ihnen heimlich, welche Berge, Gebäude und Menschen eine Ära in die Hände jedes Einzelnen legen möchte.
 
-## Vertrauen ist nicht nur ein Nennwert
+## Vertrauen ist kein fester Nennwert
 
-Der Neuanländische Dollar begann mit den Nennwerten 1, 5 und 10 Yuan und stieg später auf 2.000 Yuan an, was die Veränderung des Handelsumfangs und des Wirtschaftslebens widerspiegelt. Die Währungsgeschichte des Finanzministeriums weist darauf hin, dass der Höchstwert in verschiedenen Perioden schrittweise von den anfänglichen 5 Yuan auf 2.000 Yuan stieg.[^3]
+Dass der NT$ bei 1, 5 und 10 Dollar begann und später auf 2.000 Dollar anstieg, spiegelt den Wandel des Transaktionsvolumens und des Wirtschaftslebens wider. Historische Unterlagen des Finanzministeriums weisen darauf hin, dass die höchsten Nennwerte in verschiedenen Perioden schrittweise erhöht wurden – von anfänglich 5 Dollar bis hin zu 2.000 Dollar. [^3]
 
-Ein größerer Nennwert bedeutet nicht zwangsläufig eine außer Kontrolle geratene Währung. Daten der Zentralbank zeigen, dass am Ende des Jahres 2014 der Tausend-Yuan-Schein 80,22 % des gesamten Umlaufwerts ausmachte, während die Fünfhundert- und Hundert-Yuan-Scheine jeweils 3,99 % und 5,30 % ausmachten. Diese Zahlen spiegeln eher das Konsumverhalten der Menschen wider, größere Nennwerte zu führen, als einen alleinigen Beweis für Preisstabilität.[^4]
+Ein größerer Nennwert bedeutet nicht zwangsläufig eine außer Kontrolle geratene Währung. Daten der Zentralbank zeigen, dass Ende 2014 der 1.000-Dollar-Schein 80,22 % des Gesamtwerts des im Umlauf befindlichen Geldes ausmachte, während der 500- und der 100-Dollar-Schein jeweils 3,99 % bzw. 5,30 % ausmachten. Diese Zahlen spiegeln die Vorliebe der Bevölkerung wider, größere Barbeträge für Transaktionen mitzuführen, und sind kein alleiniges Indiz für Preisstabilität. [^4]
 
-Dies erklärt auch, warum jede Banknotenreform immer zwei Dinge behandelt: die Gebrauchsfähigkeit und die Vertrauenswürdigkeit. Der Nennwert muss dem Handel entsprechen, das Papier muss erkennbar sein, und Wasserzeichen und Sicherheitslinien müssen Fälschungen erschweren. Die Banknotendaten der Zentralbank listen Techniken wie Hochdruck, Farbwechseltinte, Metallsicherheitsdraht und Hologramme als Teil des Schutzdesigns auf.[^3] [^7]
+Dies erklärt auch, warum bei jeder Neugestaltung von Banknoten zwei Dinge gleichzeitig besprochen werden: Benutzerfreundlichkeit und Vertrauenswürdigkeit. Der Nennwert muss mit dem Handelsvolumen Schritt halten, das Papier muss erkennbar sein, und Wasserzeichen sowie Sicherheitsstreifen müssen Fälschungen erschweren. Die Daten der Zentralbank führen Techniken wie Tiefdruck, Farbwechsel-Tinte, Metall-Sicherheitsfäden und Hologramme als Teil des Fälschungsschutzes auf. [^3] [^7]
 
-Die Kreditwürdigkeit einer Währung hat daher eine sehr materielle Seite. Sie ist nicht abstrakt in Gesetzen geschrieben, sondern das Papier, das man anfassen kann, das Wasserzeichen, das man sehen kann, die Braille, die man fühlen kann, und die Sekunden, in denen man an der Kasse den Nennwert erkennt. Erst wenn diese Details stabil funktionieren, wird ein System von einem Dokument zu einer Gewohnheit.
+Die Glaubwürdigkeit einer Währung hat daher eine sehr materielle Seite. Sie steht nicht nur abstrakt in den Gesetzen geschrieben, sondern besteht aus haptischem Papier, sichtbaren Wasserzeichen, fühlbarer Blindenschrift und den wenigen Sekunden am Kassenhäuschen, in denen man den Wert sofort erkennt. Wenn diese Details stabil funktionieren, wird aus einem Dokument eine Gewohnheit.
 
-Die Stabilität des Neuanländischen Dollars ist daher nicht nur auf einen Währungstausch zurückzuführen. Die Nachkriegsreform behandelte zuerst die Obergrenze der Ausgabe und die Devisenreserven; die US-Hilfe und die Wiederaufnahme der Produktion in den 1950er Jahren änderten die finanziellen Bedingungen; die Wiederaufnahme der Tätigkeit durch die Zentralbank im Jahr 1961 ordnete das System neu; die Emissionsvorschriften von 2000 vervollständigten den rechtlichen Status. Diese Maßnahmen zu unterschiedlichen Zeiten machten aus einem Stück Papier schließlich ein Geld, dem man täglich vertrauen konnte.[^1] [^3] [^5]
+Die Stabilität des NT$ kann daher nicht allein einer einzigen Währungsreform zugeschrieben werden. Die Reformen der Nachkriegszeit behandelten zuerst die Emissionsgrenzen und Devisenreserven; die US-Hilfe und die Wiederaufnahme der Produktion in den 1950er Jahren verbesserten die fiskalischen Bedingungen; die Wiederaufnahme des Betriebs der Zentralbank 1961 ordnete das System neu, und die Regelungen von 2000 schlossen die rechtliche Lücke. Erst diese Maßnahmen zu verschiedenen Zeiten ließen aus einem Stück Papier allmählich Geld werden, dem man im Alltag vertraut. [^1] [^3] [^5]
 
-## Als das Gesetz den Alltag erreichte
+## Nachdem das Recht den Alltag eingeholt hatte
 
-Die Gesetzesänderung von 2000 zwang die Menschen nicht plötzlich dazu, eine neue Währung zu verwenden. Sie änderte lediglich, wer auf der Banknote als Emittent vermerkt war und wie das System ein bereits existierendes Alltagsphänomen beschrieb. Wenn das Gesetz den Alltag erreicht, gibt es normalerweise keine Straßenfeste. Der Wechselgeld-Tausch im Frühstücksladen geschieht wie gewohnt, und die Zahlen in den Bankkonten bewegen sich normal.[^3] [^5]
+Die regulatorischen Änderungen von 2000 führten nicht dazu, dass die Menschen plötzlich eine neue Währung verwendeten. Sie änderten lediglich, wer auf den Scheinen als Emittent aufgeführt wurde und wie das System einen bereits existierenden Alltag beschrieb. Wenn das Recht das Leben einholt, gibt es meist keine Straßenfeste. Das Wechselgeld im Frühstücksladen wird wie gewohnt ausgegeben, und die Zahlen auf den Bankkonten bewegen sich wie gewohnt. [^3] [^5]
 
-Diese „späte offizielle Bezeichnung“ erklärt auch, warum der Neuanländische Dollar außerhalb der Wirtschaftsgeschichte betrachtet werden muss. Er umfasst nicht nur Preise und Wechselkurse, sondern auch Verwaltungsgrenzen, Kriegsverwaltung, das Zentralbanksystem, die Banknotenbilder und das Gefühl der Menschen für Echtheit. Jede Ebene beantwortet dieselbe Frage: Was ist ein gemeinsamer Maßstab, den man akzeptiert?
+Diese „verspätete offizielle Bezeichnung“ erklärt auch, warum der NT$ jenseits der Wirtschaftshistorie betrachtet werden sollte. Er umfasst nicht nur Preise und Wechselkurse, sondern auch Verwaltungsregionen, Kriegsverwaltung, das System der Zentralbank, die Gestaltung der Banknoten und das Gefühl der Menschen für die Echtheit des Papiers. Jede Ebene beantwortet dieselbe Frage: Was ist es wert, von allen als gemeinsames Maß für den Austausch akzeptiert zu werden?
 
-📝 Kuratorentipp: Die Nationalität einer Währung wird nicht unbedingt an dem Tag bestimmt, an dem sie geboren wurde. Manchmal formt eine ganze Generation durch wiederholte Nutzung diese Nation.
+📝 _Anmerkung des Kurators:_ Die Nationalität einer Währung wird nicht unbedingt an ihrem Geburtstag festgelegt. Manchmal wird sie erst durch den wiederholten Gebrauch einer ganzen Generation zur nationalen Währung.
 
-## Eine Geschichte, die täglich gefaltet wird
+## Eine Geschichte, die jeden Tag gefaltet wird
 
-Heute denken die Menschen beim Wechselgeld im Frühstücksladen oder beim Einkaufen auf dem Markt normalerweise nicht daran, dass der Neuanländische Dollar einst auf Goldreserven vertrauen musste, noch an dass der Hundert-Yuan-Schein lange auf eine offizielle Ausgabe warten musste. Der erfolgreichste Moment einer Währung ist dann, wenn sie keinen Grund mehr hat, sich selbst zu erinnern.
+Heute denken die Menschen beim Wechselgeld im Frühstücksladen oder beim Einkaufen auf dem Markt meist nicht daran, dass der NT$ einst Goldreserven brauchte, um Vertrauen zu gewinnen, oder dass der 100-Dollar-Schein lange Zeit auf seine offizielle Emission warten musste. Die erfolgreichsten Momente einer Währung sind jene, in denen sie einen nicht mehr an ihre eigene Existenz erinnern muss.
 
-Doch die Geschichte, die der Neuanländische Dollar hinterließ, befindet sich immer noch im Portemonnaie. Die Umtausch von vierzig zu eins erinnert an die durch Inflation verursachte Lebensunterbrechung. Die limitierten Scheine von Kinmen erinnern an die Grenzen des Kriegsgebietes. Die Xilu Bridge und der Galanis Lighthouse erinnern an die Infrastruktur. Der Jade Mountain, der Emperor Pheasant und das Präsidentenpalast integrierten Natur, Politik und Erinnerung in dieselbe Nennwertgruppe.
+Doch die Geschichte des NT$ bleibt in den Geldbörsen präsent. Die „40.000 zu 1“-Umstellung erinnert an den durch Inflation verursachten Bruch im Leben. Die eingeschränkten Scheine von Kinmen erinnern an die Grenzen des Kriegsgebiets. Die Xiluo-Brücke und der Eluanbi-Leuchtturm erinnern an die Infrastruktur. Der Yushan, der Formosa-Sika-Hirsch und das Präsidialgebäude bringen Natur, Politik und Erinnerung in dieselbe Nennwertgruppe.
 
-Der Neuanländische Dollar erhielt erst 2000 seinen gesetzlichen Namen, trug aber bereits 1949 das Leben einer Insel. Er war zuerst eine institutionelle Reparatur inmitten einer Krise und wurde erst später zu etwas, das man ohne nachzudenken benutzt. Das ist vielleicht die schwierigste Aufgabe einer Währung: Eine kontroverse Geschichte am Ende friedlich auf den Frühstückstisch zu legen.
+Obwohl der NT$ erst im Jahr 2000 seinen gesetzlichen Namen erhielt, musste er bereits 1949 das Leben einer Insel tragen. Er begann als institutionelle Reparatur inmitten einer Krise und wurde erst später zu etwas, das die Menschen benutzen, ohne groß darüber nachzudenken. Vielleicht ist dies die schwierigste Aufgabe einer Währung: eine kontroverse Geschichte so zu bewahren, dass sie am Ende ruhig auf dem Frühstückstisch liegt.
 
 ## Referenzen
 
-[^1]: [National Development Council Archives: Vierzig zu eins – Die Ausgabe und Zirkulation des Neuanländischen Dollars](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Erläuterung der Währungsreform von 1949, dem Tausch von vierzig zu eins, den Emissionsobergrenzen, der Hyperinflation und den limitierten Scheinen für Kinmen und Mazu durch das Executive Yuan, die Bank of Taiwan und die Zentralbank.
+[^1]: [National Development Council, Archivverwaltung: 40.000 zu 1: Emission und Umlauf des NT$](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Erläuterungen zur Währungsreform 1949, der 40.000-zu-1-Umstellung, Emissionsgrenzen, Hyperinflation und den eingeschränkten Banknoten für Kinmen und Matsu basierend auf Archiven des Exekutiv-Yuans, der Bank of Taiwan und der Zentralbank.
 
-[^2]: [National Development Council Archives: Von direkt zu quer – Die Ausgabe und Entwicklung der Neuanländischen Dollar-Banknoten](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Verfolgung von Querformatbanknoten, der Wiederaufnahme der Tätigkeit der Zentralbank, der regionalen Ausgabe auf den Inseln, dem Design des Hundert-Yuan-Scheins und der direkten Emission im Jahr 2000 durch die staatlichen Archive.
+[^2]: [National Development Council, Archivverwaltung: Von der Quer- zur Längsformat-Emission: Die Entwicklung der NT$-Banknoten](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Verfolgung der Einführung von Querformat-Scheinen, der Wiederaufnahme des Betriebs der Zentralbank, regionaler Emissionen auf Außeninseln, des Designs der 100-Dollar-Scheine und institutioneller Änderungen durch die direkte Emission im Jahr 2000 mittels Staatsarchiven.
 
-[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Englische historische Quellen des Finanzministeriums ordnen die Entwicklung von Taischin-Dollar und Neuanländischem Dollar, das Reservesystem, die Nennwertänderungen, die Übernahme durch die Zentralbank und die Schutzdrucktechniken.
+[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Englische historische Zusammenfassung des Finanzministeriums zur Entwicklung der Emission von TWD und NT$, zum Reservensystem, zu Nennwertänderungen, zur Übernahme durch die Zentralbank und zu Fälschungsschutztechniken.
 
-[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Die Zentralbank erklärt die neue Serie von 2000, die Zusammensetzung der Nennwerte, die Münzarten und den Anteil der verschiedenen Nennwertscheine am gesamten Umlaufwert im Jahr 2014.
+[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Erläuterungen der Zentralbank zur neuen Serie von 2000, zur Zusammensetzung der Nennwerte, zu Münzarten und zum Anteil der verschiedenen Banknoten am Gesamtwert des Umlaufgeldes im Jahr 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Englische historische Berichterstattung ordnet den Namensstreit des Neuanländischen Dollars von einer lokalen Währung zur gesetzlichen Währung, die Wiederaufnahme der Tätigkeit der Zentralbank und die gesetzliche Grundlage von 2000.
+[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Englischer historischer Bericht über die Namensstreitigkeiten des NT$ von einer lokalen zu einer gesetzlichen Währung, die Wiederaufnahme des Betriebs der Zentralbank und die rechtliche Festlegung im Jahr 2000.
 
-[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Detailseite des ökonomischen Fachjournals, das in RePEc archiviert ist und die Bibliografie und den akademischen Kontext der Studien zur Inflation und Stabilisierung in Taiwan von 1945 bis 1952 erfasst.
+[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Detailseite eines in RePEc gelisteten wirtschaftswissenschaftlichen Journalartikels über die Forschung zur Inflation und Stabilisierung in Taiwan zwischen 1945 und 1952.
 
-[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Das Zentralbank-Währungsmuseum erklärt die Berge, Bauwerke, einheimischen Arten und Schutzbilder auf den aktuellen Banknoten und gibt den spezifischen Hintergrund der jeweiligen Nennwerte.
+[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Das Währungs-Museum der Zentralbank erläutert Berge, Gebäude, einheimische Arten und Sicherheitsmerkmale auf den aktuellen Banknoten sowie die Hintergründe der Motive.
 
-[^8]: [Academia Sinica Institute of Taiwan History: The Hyperinflation in Postwar Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Die akademische Bibliografie des Instituts für Geschichte Taiwans der Academia Sinica, die den offiziellen Titel, die Zeitschrift und den Zeitraum von Wu Congmin bei der Erforschung der Nachkriegshyperinflation bereitstellt.
+[^8]: [Academia Sinica Institute of Taiwan History: Hyperinflation in Postwar Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Akademische Bibliographieseite des Instituts für Taiwan-Geschichte der Academia Sinica über die Forschung von Wu Tsung-min zur Hyperinflation nach dem Krieg.
 
-[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Die englische historische Seite der Bank of Taiwan erklärt den institutionellen Hintergrund in Bezug auf das Finanzsystem während der japanischen Kolonialzeit und nach dem Krieg, sowie die Staatskasse und die Währungsausgabe.
+[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Englische Seite zur Geschichte der Bank of Taiwan über ihren institutionellen Hintergrund im Finanzsystem der japanischen Kolonialzeit und der Nachkriegszeit sowie in den Bereichen Staatskasse und Währungsemission.

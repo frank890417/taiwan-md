@@ -1,18 +1,18 @@
 ---
-title: 'Shen Baozhen: A Fort, a Mountain Road, and the Qing Court’s Forced Gaze upon Taiwan'
-description: 'Following the 1874 Mudan Incident, Shen Baozhen arrived in Anping with warships, academies, and surveying technologies from the Fuzhou Ship Administration; he built the Everlasting Gold City, established Hengchun County, advocated lifting the Taiwan migration ban, and pushed Taiwan into the Qing Court’s maritime defense and provincial governance imagination. Yet as roads, forts, and shrines were established, the land and autonomy of Indigenous peoples were also rearranged.'
+title: 'Shen Baozhen: A Battery, a Mountain Road, and the Taiwan the Qing Court Was Forced to See'
+description: "As the Imperial Commissioner for Sea Defense dispatched to Taiwan following the Mudan Incident, he had previously presided over the Foochow Arsenal. After arriving in Anping in June 1874, he transformed a diplomatic crisis into a series of surveying, fortification, county establishment, and military road projects: constructing the Yizai Golden Fort, establishing Hengchun County, promoting the opening of three mountain roads in the hinterland, and petitioning for the construction of a shrine for Zheng Chenggong. This suite of governance projects firmly integrated Taiwan into the Qing state's national map, while simultaneously compressing the autonomy of indigenous peoples. Though he did not live to see Taiwan elevated to a province, he had already laid out the rationale for provincial status in his memorials—a history of late Qing Taiwan being re-measured by the state, connected by a single battery."
 date: 2026-08-16
 category: 'People'
-subcategory: '歷史人物'
 tags:
   [
     'Shen Baozhen',
-    'Fuzhou Ship Administration',
+    'Fujian Shipyard',
     'Mudan Incident',
-    'Opening the Mountains and Pacifying the Indigenous',
-    'Everlasting Gold City',
-    'Qing-era Taiwan',
+    'Opening Mountains and Pacifying Aborigines',
+    'Yizai Golden Fort',
+    'Qing Dynasty Taiwan',
   ]
+subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-16
@@ -20,30 +20,30 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'People/沈葆楨.md'
-sourceCommitSha: 'c715b43d5'
-sourceContentHash: 'sha256:0db6c2a854c9d1f9'
-sourceBodyHash: 'sha256:619269e5a282feaa'
-translatedAt: '2026-09-11T11:32:09+08:00'
+sourceCommitSha: 'e84540fcbc'
+sourceContentHash: 'sha256:44021d61f9820efb'
+sourceBodyHash: 'sha256:139bdaad2a6961fb'
+translatedAt: '2026-11-29T05:08:47.080805+00:00'
 ---
 
-> **30-Second Overview:** On June 17, 1874, Shen Baozhen arrived in Anping, taking on the Qing Court’s Taiwan maritime defense and diplomatic tasks following the Mudan Incident. [^4] In the following years, the Everlasting Gold City in Tainan, the Hengchun County seat, roads leading to the "Back Mountain" (Hou Shan), and new survey maps appeared in succession. [^1] [^2] [^4] These facilities firmly placed Taiwan within the Qing Court’s national map, while also revealing an uncomfortable question: who exactly did modern roads open up for?
+> **30-Second Overview:** On June 17, 1874, Shen Baozhen arrived in Anping to take up the Qing government's tasks regarding Taiwan's maritime defense and diplomacy following the Mudan Incident. [^4] In the years that followed, Tainan's Everlasting Gold City, the Hengchun County seat, roads leading to the "Back Mountain" (the eastern part of Taiwan), and new survey maps gradually emerged. [^1] [^2] [^4] These facilities integrated Taiwan more firmly into the Qing empire's national map, but they also reveal an uncomfortable question: for whom exactly do the roads of modernization open?
 
-| Time        | Key Turning Points in Shen Baozhen’s Taiwan and Ship Administration                                                                                                                                                       |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1847        | Passed the imperial examination as a _jinshi_, entering the Qing bureaucratic system. [^1]                                                                                                                                |
-| 1865        | Returned to Fuzhou to observe mourning for his mother; Zuo Zongtang recruited him to head the Fuzhou Ship Administration. [^9]                                                                                            |
-| 1874        | Ordered to Taiwan after the Mudan Incident to handle maritime defense, military affairs, and negotiations with Japan. [^3] [^4]                                                                                           |
-| 1875        | Proposed the planning of Hengchun County, advanced the three routes to the Back Mountain, advocated lifting the migration ban, and petitioned for the construction of a shrine to Zheng Chenggong. [^1] [^11] [^12] [^13] |
-| 1876        | The Erkunshen Fort in Anping was completed, later named the Everlasting Gold City. [^2]                                                                                                                                   |
-| 1879 / 1885 | Shen Baozhen passed away; six years later, Taiwan was established as a province, continuing debates on provincial systems and frontier governance. [^1] [^11] [^15] [^16]                                                 |
+| Time      | Key Turning Points for Shen Baozhen, Taiwan, and Shipyards                                                                                                                                                                                 |
+| :-------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1847      | Passed the _jinshi_ imperial examination and entered the Qing bureaucracy. [^1]                                                                                                                                                            |
+| 1865      | Returned to Fuzhou to observe mourning after his mother's death; Zuo Zongtang recruited him to preside over the Foochow Arsenal. [^9]                                                                                                      |
+| 1874      | Ordered to Taiwan following the Mudan Incident to handle maritime defense, military affairs, and negotiations with Japan. [^3] [^4]                                                                                                        |
+| 1875      | Proposals for the establishment of Hengchun County, the advancement of three roads to the Back Mountain, the lifting of old bans, and the construction of a shrine for Zheng Chenggong were successively submitted. [^1] [^11] [^12] [^13] |
+| 1876      | Completion of the Erkunshih Fort in Anping, later known as Everlasting Gold City. [^2]                                                                                                                                                     |
+| 1879/1885 | Shen Baozhen passed away; six years later, Taiwan was elevated to a province, continuing debates regarding provincial administration and frontier governance. [^1] [^11] [^15] [^16]                                                       |
 
-On June 17, 1874, Shen Baozhen arrived in Anping. Three months later, the Erkunshen Fort began construction in Anping, Tainan. In 1876, the characters "Everlasting Gold City" (Yizai Jin Cheng) were carved above the city gate. [^1] [^2] The same person, one fort, and a mountain road to the Back Mountain connect a rarely juxtaposed chapter in late Qing Taiwan history.
+On June 17, 1874, Shen Baozhen arrived in Anping. Three months later, construction began on the Erkunshih Fort in Anping, Tainan. In 1876, the four characters "Everlasting Gold City" were carved onto the city gate. [^1] [^2] One man, one fort, and a mountain road leading to the Back Mountain connect a period of late Qing Taiwan history that is rarely placed on a single map.
 
-![Portrait of Shen Baozhen, c. 1870](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
+![Portrait of Shen Baozhen, circa 1870](https://commons.wikimedia.org/wiki/Special:FilePath/Sing%20Bo-ting2.jpg)
 
-_Figure: Portrait of Shen Baozhen, c. 1870. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); page marked Public domain [^6]._
+_Image: Portrait of Shen Baozhen, circa 1870. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg); page indicates Public domain[^6]._
 
-📝 **Curator’s Note:** What makes Shen Baozhen most memorable is not the number of historical sites he left for Taiwan, but how he translated a diplomatic crisis into surveying, fortification, county establishment, and military roads. And every translation changes the people on the land.
+📝 **Curator's Note:** The most important thing to remember about Shen Baozhen is not that he left behind several historical sites in Taiwan, but that he translated a diplomatic crisis into surveying, city building, county establishment, and military roads. And every kind of translation changes the people living on the land.
 
 ## How a _Jinshi_ Entered the Shipyard
 
@@ -67,17 +67,17 @@ The difficulty of the Mudan Incident lay not only in the Japanese landing. Japan
 
 Thus, Shen Baozhen played the roles of military commander and diplomatic negotiator simultaneously. He needed to withdraw the Japanese troops while enabling the Qing Court to explain how it governed Taiwan in the future. The subsequent establishment of counties, fortification, surveying, and roads were administrative answers to this question. They gradually pulled areas previously called "outside civilization" into the scope the Qing Court could describe and claim. [^4] [^14]
 
-## A Fort Standing First by the Sea
+## A Fortification Standing by the Sea
 
-The first concrete problem Shen Baozhen faced in Anping was that the mouth of Taiwan Prefecture City lacked sufficient modern defenses. Data from the Tainan Municipal Government Cultural Bureau records that the Erkunshen Fort utilized bricks from Fort Zeelandia, was built with Western-style red bricks, had a moat around it, was completed in 1876, and was equipped with five British-made Armstrong 18-ton muzzle-loading cannons. [^2]
+The first concrete problem Shen Baozhen faced in Anping was that the estuary of Taiwan'ei Prefecture (Tainan) lacked sufficient modern defenses. According to records from the Tainan Municipal Government Cultural Bureau, the Erkunzhen Fort was constructed using Western-style red bricks—utilizing materials from Fort Zeelandia—and surrounded by a protective moat. Completed in 1876, it was equipped with five British-made Armstrong 18-ton muzzle-loading cannons. [^2]
 
 ![Entrance to the Everlasting Gold City gate](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg/1280px-20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg)
 
-_Figure: Entrance to the Everlasting Gold City gate. Photograph by Feng Daoming, 2018; Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [^7].\_
+_Photo: Entrance to the Everlasting Gold City gate. Photo by Feng Dao-ming, 2018; Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg), via [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)[^7].\_
 
-The significance of the fort lies not just in the weight of its cannons. It elevated the matter of "defending Taiwan Prefecture City" from local guard duties to a maritime defense project the Qing Court must invest in. Simultaneously, it compressed French engineering knowledge, British cannons, and Fuzhou Ship Administration talent into a visible building in Anping. [^4]
+The significance of the fort lay in more than just the weight of its artillery. It elevated the task of "defending Taiwan'ei Prefecture" from a matter of local defense to a maritime defense project that the Qing Court was compelled to invest in. At the same time, it compressed French engineering knowledge, British artillery, and talent from the Fuzhou Navy Yard into a single, visible structure in Anping. [^4]
 
-📝 **Curator’s Note:** The Everlasting Gold City is like a late Qing receipt: the Qing Court finally admitted that Taiwan could not be guarded solely by old-style garrisons. But this receipt also reminds us that states often only begin to pay the cost for a piece of land when a crisis approaches.
+📝 **Curator's Note:** The Everlasting Gold City is like a late Qing receipt: the Qing Court finally acknowledged that Taiwan could not be protected by old-style military outposts alone, but this receipt also reminds us that states often only begin to pay the cost for a piece of land when crisis approaches.
 
 ## The Qing Court Did Not Rely Solely on Local Armaments
 
@@ -168,34 +168,34 @@ The 1874 crisis has long ended [^4]; the Everlasting Gold City remains in Anping
 
 ## References
 
-[^1]: [National Taiwan Museum of Fine Arts Collection: Shen Baozhen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — National Taiwan Museum of Fine Arts collection character data, organizing Shen Baozhen’s birth and death, _jinshi_ origin, Ship Administration positions, arrival in Taiwan after the Mudan Incident, and the context of Hengchun City construction.
+[^1]: [National Taiwan Museum of Fine Arts Collection: Shen Baozhen](https://ntmofa-collections.ntmofa.gov.tw/AuthorData.aspx?AID=M4MZMHM2) — Biographical data from the National Taiwan Museum of Fine Arts collection, detailing Shen Baozhen's birth and death, his Jinshi degree, roles in the Shipyard Administration, his arrival in Taiwan following the Mudan Incident, and the context of Hengchun City construction.
 
-[^2]: [Tainan Municipal Government Cultural Bureau: Everlasting Gold City](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Tainan Municipal Government heritage data, explaining the background of Erkunshen Fort construction, 1876 completion, Western-style red bricks, moat, and British-made Armstrong cannons.
+[^2]: [Tainan City Government Bureau of Cultural Affairs: Yizaicincheng](https://historic.tainan.gov.tw/index.php?option=module&lang=cht&task=pageinfo&id=59&index=5) — Historical data from the Tainan City Government explaining the construction background of the Erkunshih Battery, its completion in 1876, its Western-style red brick architecture, river protection functions, and British-made Armstrong guns.
 
-[^3]: [Kenting National Park Headquarters: The Mudan Incident Storm](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Official national park historical guide, organizing the _Shan Yuan_ incident, 54 Ryukyuans killed, Shen Baozhen’s arrival in Taiwan, Hengchun county establishment, and public historical materials of the Beijing Convention.
+[^3]: [Kenting National Park Administration: The Mudan Incident](https://www.taiwan.nps.gov.tw/home/zh-tw/topic/18409.html) — Official historical guide from the National Park, summarizing public historical records regarding the _Shanyuan_ incident, the killing of 54 Ryukyuan people, Shen Baozhen's arrival in Taiwan, the establishment of Hengchun County, and the Beijing Convention.
 
-[^4]: [Indigenous Literature: Map Historical Materials and Spatial Exploration of the Mudan Incident (Part 2)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — Article from the Indigenous Peoples’ Commission electronic journal, analyzing Shen Baozhen’s arrival in Taiwan, surveying, opening mountains and pacifying Indigenous, and the historical consequences of compressed Indigenous autonomy from the perspectives of maps, international law, and administrative setups.
+[^4]: [Indigenous Peoples Literature: Cartographic Historical Materials and Spatial Exploration of the Mudan Incident (Part II)](https://ihc.cip.gov.tw/EJournal/EJournalCat/104) — An article from the Council of Indigenous Peoples' electronic journal, analyzing Shen Baozhen's arrival in Taiwan, surveying, mountain opening/pacification policies, and the historical consequences regarding the compression of indigenous autonomy through maps, international law, and administrative setups.
 
-[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — English academic entry by Emma J. Teng, providing the international historical context of Taiwan’s strategic maritime position, Qing governance, and relations with modern China; this article uses its public abstract and bibliography information.
+[^5]: [Oxford Research Encyclopedia of Asian History: Taiwan and Modern China](https://doi.org/10.1093/acrefore/9780190277727.013.155) — An English academic entry by Emma J. Teng, providing international historical context on Taiwan's strategic maritime position, Qing Dynasty governance, and its relationship with modern China; this article uses its public abstract and bibliographic information.
 
-[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — c. 1870 Shen Baozhen portrait file page, page marked Public domain; file page link and authorization status retained when embedded, image not downloaded or saved separately.
+[^6]: [Wikimedia Commons: Sing Bo-ting2.jpg](https://commons.wikimedia.org/wiki/File:Sing_Bo-ting2.jpg) — A portrait archive page of Shen Baozhen from circa 1870, marked as Public Domain; the file page link and licensing status are retained when embedded, without downloading or saving the image separately.
 
-[^7]: [Wikimedia Commons: 20180922 Everlasting Gold City.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — Image of the Everlasting Gold City gate photographed by Feng Daoming in 2018, under Creative Commons Attribution 4.0 International, requiring author and authorization link attribution when used.
+[^7]: [Wikimedia Commons: 20180922 Yizaicincheng.jpg](https://commons.wikimedia.org/wiki/File:20180922_%E5%84%84%E8%BC%89%E9%87%91%E5%9F%8E.jpg) — An image of the Yizaicincheng city gate photographed by Feng Dao-ming in 2018, under Creative Commons Attribution 4.0 International; attribution to the author and a link to the license are required when used.
 
-[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — 1875 Qing-administered Taiwan Administrative Division Map created by Liaon98, under Creative Commons Attribution-ShareAlike 3.0 Taiwan, requiring author, source, and same or compatible license attribution when used.
+[^8]: [Wikimedia Commons: 1875 Taiwan.svg](https://commons.wikimedia.org/wiki/File:1875_Taiwan.svg) — An administrative map of Qing-ruled Taiwan from 1875 created by Liaon98, under Creative Commons Attribution-ShareAlike 3.0 Taiwan; attribution to the author, source, and same or compatible license is required when used.
 
-[^9]: [Fuzhou Municipal Government: Shen Baozhen: Pioneer of Taiwan’s Modernization](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Fuzhou Municipal Government cultural data, supplementing Shen Baozhen’s Lin Zexu family relationship, 1865 mourning observation, Zuo Zongtang’s recruitment, Fuzhou Ship Administration academies, and the study abroad system.
+[^9]: [Fuzhou Municipal Government: Shen Baozhen: A Pioneer of Taiwan's Modernization](https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/202205/t20220526_4369195.htm) — Cultural data from the Fuzhou Municipal Government, supplementing information on Shen Baozhen's familial connection to Lin Zexu, his period of mourning in 1865, recruitment by Zuo Zongtang, the Fuzhou Shipyard, and the study abroad system.
 
-[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — David Pong’s research monograph page, placing Shen Baozhen in the long-term context of late Qing modernization, shipyard, and academy construction.
+[^10]: [Cambridge University Press: Shen Pao-chen and China's Modernization in the Nineteenth Century](https://www.cambridge.org/core/books/shen-paochen-and-chinas-modernization-in-the-nineteenth-century/E0848889D514ACCECE511B605183BB66) — A research monograph page by David Pong, placing Shen Baozhen within the long-term context of late Qing modernization, shipyard construction, and school establishment.
 
-[^11]: [Wikisource: Jointly Planning the Overall Situation of Taiwan Memorial](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Original 1875 government memorial, explaining Back Mountain road opening with prevention first, three-route progress, and the relationship between Taiwan and Fujian’s funding and Ship Administration.
+[^11]: [Wikisource: Memorial on Coordinating the Grand Strategy for All of Taiwan](https://zh.wikisource.org/zh-hant/%E6%9C%83%E7%B1%8C%E5%85%A8%E8%87%BA%E5%A4%A7%E5%B1%80%E7%96%8F) — Original text of an official memorial from 1875, explaining the priority of opening roads in the hinterland for prevention, the progress of three routes, and the relationship between Taiwan's and Fujian's military funding and the Shipyard Administration.
 
-[^12]: [Wikisource: Memorial by Imperial Commissioner for Taiwan Maritime Defense Shen Baozhen on the Urgent Need to Cultivate the Back Mountain of Taiwan and Request to Lift Old Bans](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Original 1875 memorial, listing old bans on crossing to Taiwan and entering Indigenous zones, and proposing recruiting settlers, lifting bans, and lifting iron and bamboo bans.
+[^12]: [Wikisource: Memorial by Shen Baozhen, Imperial Commissioner for Taiwan Maritime Defense, Requesting to Open Old Prohibitions for Urgent Cultivation in the Hinterland](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏臺地後山急須耕墾請開舊禁摺) — Original text of a memorial from 1875, listing old prohibitions regarding arrivals in Taiwan and indigenous boundaries, while proposing land reclamation, lifting prohibitions, and relaxing restrictions on iron bamboo.
 
-[^13]: [Wikisource: Memorial by Imperial Commissioner for Taiwan Maritime Defense Shen Baozhen Requesting to Build a Shrine for the Late Ming Prince of Yanping, Surname Zheng, Chenggong](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Original 1875 memorial, presenting the cultural political context of posthumously honoring Zheng Chenggong, building shrines, and loyalty education.
+[^13]: [Wikisource: Memorial by Shen Baozhen, Imperial Commissioner for Taiwan Maritime Defense, Requesting the Construction of a Temple for Koxinga, the Prince of Yanping, Who Was Granted His Surname in the Late Ming](https://zh.wikisource.org/zh-hant/臺灣海防欽差大臣沈葆楨奏請建明末延平郡王賜姓鄭成功者祠摺) — Original text of a memorial from 1875, presenting the cultural and political context of posthumously honoring Koxinga, building temples, and promoting loyalty and righteousness.
 
-[^14]: [Cambridge University Press: Global Resources and the Qing Empire's War Preparations in the 1874 Taiwan Incident](https://doi.org/10.1017/S1479591425100478) — 2026 _International Journal of Asian Studies_ research, analyzing how 6,500 Huai Army troops, 15,000 Remington rifles, foreign loans, and global arms procurement jointly constituted war preparations for the Taiwan crisis.
+[^14]: [Cambridge University Press: Global Resources and the Qing Empire's War Preparations in the 1874 Taiwan Incident](https://doi.org/10.1017/S1479591425100478) — A 2026 study from the _International Journal of Asian Studies_, analyzing how 6,500 Huai Army soldiers, 15,000 Remington rifles, foreign loans, and global arms procurement collectively constituted the war preparations for the Taiwan crisis.
 
-[^15]: [Cambridge University Press: Developmentalism in Late Qing China, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — 2021 _The Historical Journal_ open-access research, placing Shen Baozhen’s Taiwan policies within the late Qing political economy context of reclamation, counties, taxation, and frontier governance.
+[^15]: [Cambridge University Press: Developmentalism in Late Qing China, 1874–1911](https://doi.org/10.1017/S0018246X19000669) — A 2021 open-access study from _The Historical Journal_, placing Shen Baozhen's Taiwan policies within the late Qing political and economic context of land reclamation, prefectures/counties, taxation, and frontier governance.
 
-[^16]: [National Cultural Memory Bank: Taiwan Prefecture](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Ministry of Culture National Cultural Memory Bank data, explaining that Taiwan Prefecture was located in the Tainan area from 1684 to 1885, and after Taiwan’s provincial establishment, it became Tainan Prefecture.
+[^16]: [National Culture Memory Core: Taiwan Prefecture](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=161885) — Data from the Ministry of Culture's National Culture Memory Core, explaining that the Taiwan Prefecture was located in the Tainan area from 1684 to 1885, and was renamed Tainan Prefecture after the establishment of Taiwan Province.

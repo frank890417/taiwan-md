@@ -1,6 +1,6 @@
 ---
-title: 'Lin Hwai-min (林懷民)'
-description: 'Un novelista sin formación profesional en danza entró en una academia de baile mientras estudiaba en EE. UU., regresó a Taiwán para fundar Cloud Gate Dance Theatre, la primera compañía de danza moderna profesional del mundo de habla china, y tras más de medio siglo en los escenarios internacionales, ha sido aclamada por el New York Times como la compañía de danza contemporánea más importante de Asia.'
+title: 'Lin Hwai-min'
+description: 'Novelista nacido en 1947 en una familia de intelectuales en Xingang, Chiayi. A los 22 años ya era un joven escritor destacado en el mundo literario taiwanés tras publicar "La cigarra". Sin embargo, mientras estudiaba escritura creativa en Iowa, entró en una clase de danza y, al regresar a Taiwán en 1973, fundó Cloud Gate Dance Theatre, la primera compañía de danza contemporánea del mundo de habla china. A través de "Legacy", narró las historias de esta tierra con su cuerpo, permitiendo que la danza moderna pasara de la nada a la existencia y de lo local a lo internacional. Se convirtió en el primer coreógrafo asiático en recibir el premio a la trayectoria de los Festival de la Danza de EE. UU., tras haber creado 90 obras durante 46 años antes de retirarse.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -12,10 +12,10 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'People/林懷民.md'
-sourceCommitSha: '2ad8c8cc2'
+sourceCommitSha: 'd0a3d68bdb'
 sourceContentHash: 'sha256:42fcc41544e48198'
 sourceBodyHash: 'sha256:13ac312ffbbbdc9b'
-translatedAt: '2026-10-15T12:42:46+08:00'
+translatedAt: '2026-12-02T14:31:41.484779+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1973, Lin Hwai-min (林懷民), un novelista de 26 años sin formación profesional en danza, fundó "Cloud Gate Dance Theatre" (雲門舞集), la primera compañía de danza moderna profesional de Taiwán. Esta agrupación no solo se convirtió en la primera compañía de danza contemporánea del mundo de habla china, sino que ha mantenido una presencia activa en los escenarios internacionales durante más de 50 años, siendo calificada por el _New York Times_ como «la compañía de danza contemporánea más importante de Asia».

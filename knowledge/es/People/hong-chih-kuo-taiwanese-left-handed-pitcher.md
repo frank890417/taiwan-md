@@ -1,6 +1,6 @@
 ---
-title: 'Hong-Chih Kuo: el primer jonrón y la primera selección al Juego de Estrellas de MLB por Taiwán, su codo dijo que no pero él siguió lanzando'
-description: 'Nacido el 23 de julio de 1981, Hong-Chih Kuo fue el cuarto jugador de béisbol taiwanés en llegar a las Grandes Ligas y el primero en la historia de Taiwán en conectar un jonrón y en ser seleccionado para el Juego de Estrellas de MLB. Tuvo un rol clave como relevista zurdo de los Dodgers de Los Ángeles, y en 2010 registró una ERA de 1.20, una marca de élite, pero las lesiones obligaron repetidamente a su codo a detenerse, y él siempre regresó.'
+title: 'Chih-Shiung Kuo: El primer taiwanés en conectar un jonrón y participar en el All-Star de la MLB, su codo le dijo que no solo él podía seguir lanzando'
+description: 'Este lanzador zurdo originario de Tainan llegó a la MLB con los Dodgers de Los Ángeles en 2005, convirtiéndose en el cuarto jugador taiwanés en la Gran Ligas. En 2010, tuvo una temporada excepcional con una efectividad (ERA) de 1.20, estableciendo un récord de la MLB al enfrentar consecutivamente a 36 bateadores zurdos sin permitir hits; además, fue el primer taiwanés en ser seleccionado para el Juego de Estrellas de la MLB y el primero en conectar un jonrón en las Grandes Ligas. A lo largo de su carrera profesional, se sometió a cinco cirugías de codo, pero siempre logró regresar tras cada operación. Tras su retiro, se ha dedicado a la educación en el béisbol, transformando su experiencia con las lesiones en una guía de advertencia para los lanzadores más jóvenes.'
 date: 2026-03-19
 category: 'People'
 tags: ['Deportes', 'Béisbol', 'MLB', 'Dodgers', 'Lanzador zurdo']
@@ -10,15 +10,11 @@ featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
-# design_rationale:
-#   why_this_hook: "從傷病和里程碑的對立切入——他不是一帆風順的英雄，他是一個手肘一再說不、卻還是投出台灣第一的選手。"
-#   whats_excluded: "各次手術的醫療細節；回台後各球隊生涯的逐年記錄；個人資產與薪資"
-#   where_it_hedges: "道奇簽約確切年份（部分資料說2001，另有說法不同）；中華職棒選秀年份細節"
-translatedFrom: People/郭泓志.md
-sourceCommitSha: 0f8fae0a
-sourceContentHash: sha256:e02695ed5dc8f6ea
-sourceBodyHash: sha256:adcefdbac44146e6
-translatedAt: 2026-05-26T21:07:27Z
+translatedFrom: 'People/郭泓志.md'
+sourceCommitSha: '963668c44b'
+sourceContentHash: 'sha256:e02695ed5dc8f6ea'
+sourceBodyHash: 'sha256:adcefdbac44146e6'
+translatedAt: '2026-11-29T04:36:46.212835+00:00'
 ---
 
 # Hong-Chih Kuo: el primer jonrón y la primera selección al Juego de Estrellas de MLB por Taiwán, su codo dijo que no pero él siguió lanzando

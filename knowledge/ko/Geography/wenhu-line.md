@@ -17,13 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-21
 lastHumanReview: false
+image: '/article-images/geography/wenhu-line-val256-zhongxiao-fuxing.webp'
+imageCredit: 'Lokseng01 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_train_on_Wenhu_Line_at_Zhongxiao_Fuxing_Station.jpg'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: '28abca0209'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-09-13T05:38:34+08:00'
+translatedAt: '2026-11-29T00:12:08.701425+00:00'
 ---
 
 > **30초 요약:** 문후선은 현재 타이베이 사람들에게 익숙한 갈색 라인이지만, 그 전신인 무차선은 개통 전 화재, 타이어 폭발, 빔梁 균열 및 신뢰성 위기 등을 겪었다. 이 글은 1996년 첫 지하철에서 시작해, 원본 제조사가 철수한 후 대만 팀이 시스템을 재해석하고 유지보수하여 매일 도시를 관통하는 인프라로 만든 과정을 추적한다. 핵심은 '첫 번째 지하철'이라는 영광스러운 라벨이 아니라, 공공 시스템이 실패가 남긴 지식을 다음 열차에 어떻게 전달하는지이다.
