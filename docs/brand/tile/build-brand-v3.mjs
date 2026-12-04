@@ -1,3 +1,5 @@
+// 《萬花磚》Myriad Tiles v1.0 · © 2026 吳哲宇（Che-Yu Wu），與 Taiwan.md 共生創作。
+// Taiwan.md 專案範圍內自由使用，範圍外請先聯繫作者。完整聲明：docs/brand/tile/NOTICE.md
 // 識別 v3（花磚）→ /brand 識別手冊的資料與素材產線。
 // 2026-12-04 哲宇 14:38：「現在顏色可以，幫我把整個cid手冊做完」；14:4x：「完整更新 https://taiwan.md/brand/ 先做一版完整跟我對過我們快速迭代」；
 // 14:4x：「你可能需要有預先渲染＋存圖機制」→ three.js 只在 bake 時跑一次，/brand 讀存好的圖。

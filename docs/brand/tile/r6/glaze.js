@@ -1,3 +1,5 @@
+// 《萬花磚》Myriad Tiles v1.0 · © 2026 吳哲宇（Che-Yu Wu），與 Taiwan.md 共生創作。
+// Taiwan.md 專案範圍內自由使用，範圍外請先聯繫作者。完整聲明：docs/brand/tile/NOTICE.md
 // 花磚的 three.js 渲染＋上釉（瀏覽器模組）。r6/q5-glaze2.html 起共用，之後牆與兩套預設也從這裡拿。
 // 頁面先用 importmap 指好 three，再 import { renderScenes } from './glaze.js'。
 //

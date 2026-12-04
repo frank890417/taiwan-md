@@ -1,3 +1,5 @@
+// 《萬花磚》Myriad Tiles v1.0 · © 2026 吳哲宇（Che-Yu Wu），與 Taiwan.md 共生創作。
+// Taiwan.md 專案範圍內自由使用，範圍外請先聯繫作者。完整聲明：docs/brand/tile/NOTICE.md
 // 識別 v3 預先渲染：three.js 只在這裡跑，/brand 讀存好的圖。
 // 2026-12-04 哲宇：「你可能需要有預先渲染＋存圖機制」（工作頁每次開都要等 50 秒）。
 //
@@ -27,7 +29,10 @@ const ONLY = args.find((a) => !a.startsWith('--'))?.split(',');
 const scenes = JSON.parse(
   fs.readFileSync(path.join(HERE, 'brand/scenes.json'), 'utf8'),
 );
-const glazeSrc = fs.readFileSync(path.join(HERE, 'r6/glaze.js'));
+// 檔頭的版權聲明兩行不算進雜湊（12/04 加聲明時，渲染器本身沒變，不該整批重燒）
+const glazeSrc = fs
+  .readFileSync(path.join(HERE, 'r6/glaze.js'), 'utf8')
+  .replace(/^\/\/ 《萬花磚》.*\n\/\/ Taiwan\.md 專案範圍內.*\n/, '');
 const texOf = (n) => {
   const f = path.join(HERE, 'brand/tex', n + '.svg');
   return fs.existsSync(f) ? fs.readFileSync(f) : Buffer.alloc(0);

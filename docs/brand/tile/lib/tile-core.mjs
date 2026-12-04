@@ -1,3 +1,5 @@
+// 《萬花磚》Myriad Tiles v1.0 · © 2026 吳哲宇（Che-Yu Wu），與 Taiwan.md 共生創作。
+// Taiwan.md 專案範圍內自由使用，範圍外請先聯繫作者。完整聲明：docs/brand/tile/NOTICE.md
 // 花磚識別的共用核心（2026-12-03 從 build-r5.mjs 抽出，R6 起用）。
 // R1–R5 的產生器保持原樣（各自一份），這裡之後是唯一的來源。
 // 內容：token 色與調色、島的輪廓（高程 → marching squares）、島的三種切法、花葉文法、單片磚、頁面共用 defs。
