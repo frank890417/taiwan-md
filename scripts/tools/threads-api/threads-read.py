@@ -10,7 +10,7 @@
   python3 scripts/tools/threads-api/threads-read.py setup           # 隱藏輸入短期權杖＋App 密鑰 → 換長期 → 存鑰匙圈
   python3 scripts/tools/threads-api/threads-read.py setup --long-lived   # 已經有長期權杖，直接存
   python3 scripts/tools/threads-api/threads-read.py whoami          # 確認權杖是誰、還剩幾天
-  python3 scripts/tools/threads-api/threads-read.py refresh         # 長期權杖換新（權杖要滿 24 小時）
+  python3 scripts/tools/threads-api/threads-read.py refresh         # 長期權杖換新（60 天內要換一次）
   python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
   python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
   python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json --out /tmp/x.json
@@ -245,7 +245,7 @@ def cmd_refresh(args):
     except ApiError as e:
         msg = _scrub(str(e), tok)
         print(f"❌ 換新失敗：{msg}", file=sys.stderr)
-        print("   長期權杖要存在滿 24 小時、而且還沒過期才能換新；過期了就重跑 setup。", file=sys.stderr)
+        print("   權杖過期了就重跑 setup。（Meta 文件寫要存在滿 24 小時才能換，2026-12-04 實測未滿也成功）", file=sys.stderr)
         return 1
     new_tok = resp.get("access_token")
     if not new_tok:
@@ -357,7 +357,23 @@ def read_conversation(media_id, token):
 
     for r in rows:
         r["_depth"] = depth(r["id"])
-    return rows
+    # 排成樹狀：每則回覆接在它回的那則底下，同層照時間；上層不明的放最後
+    kids = {}
+    for r in rows:
+        kids.setdefault(parent.get(r["id"]), []).append(r)
+    for v in kids.values():
+        v.sort(key=lambda r: r.get("timestamp") or "")
+    ordered, seen = [], set()
+
+    def walk(pid):
+        for r in kids.get(pid, []):
+            if r["id"] not in seen:
+                seen.add(r["id"])
+                ordered.append(r)
+                walk(r["id"])
+    walk(media_id)
+    ordered.extend(r for r in rows if r["id"] not in seen)
+    return ordered
 
 
 def summarize_conversation(rows):
@@ -419,8 +435,13 @@ def cmd_harvest(args):
         if ins_errs:
             rec["insight_errors"] = ins_errs
         rec["conversation"] = summarize_conversation(rows)
+        # 對帳（2026-12-04，6 則）：Threads 畫面上的「轉發」＝API 的 reposts＋quotes，
+        # 畫面的「回覆」＝insights replies（含巢狀），觀看與分享一致。讚 API 會多 0–5%。
+        reposts = ins.get("reposts")
+        if reposts is not None and ins.get("quotes") is not None:
+            reposts += ins["quotes"]
         rec["metrics"] = {"views": ins.get("views"), "likes": ins.get("likes"),
-                          "reposts": ins.get("reposts"), "comments": ins.get("replies"),
+                          "reposts": reposts, "comments": ins.get("replies"),
                           "shares": ins.get("shares")}
         rec["add_metrics"] = add_metrics_cmd(s["id"], rec["d_plus"], batch, at, rec["metrics"])
         if args.show_replies or args.json:
@@ -467,7 +488,7 @@ def main():
     s = sub.add_parser("setup", help="隱藏輸入權杖，換長期後存進鑰匙圈")
     s.add_argument("--long-lived", action="store_true", help="手上已經是長期權杖，直接存")
     sub.add_parser("whoami", help="確認權杖帳號與剩餘天數")
-    sub.add_parser("refresh", help="長期權杖換新（權杖要存在滿 24 小時）")
+    sub.add_parser("refresh", help="長期權杖換新（60 天內要換一次）")
     h = sub.add_parser("harvest", help="抓孢子的成效與回覆串，印出 add-metrics 指令")
     h.add_argument("--spore", type=int, action="append", help="spore id，可重複")
     h.add_argument("--recent", type=int, default=0, help="最近 K 則 Threads 孢子")

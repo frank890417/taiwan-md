@@ -42,13 +42,13 @@
 ### 4. 在 Threads 接受邀請
 
 1. 用 @taiwandotmd 登入 Threads 網頁版（[threads.com](https://www.threads.com/)）或 App。
-2. 設定 →「帳號」→「網站權限」（Website permissions）→「邀請」（Invites），找到剛剛的 App，按接受。
+2. 設定 →「帳號」→「網站權限」（Website permissions）→「邀請」（Invites），找到剛剛的 App，按接受。網頁版可以直接開 [threads.com/settings/account](https://www.threads.com/settings/account)。邀請列右邊如果只看到「移除」，不要按，點 App 名稱或改用手機 App 找接受。
 
 ### 5. 產生權杖並存進鑰匙圈
 
 1. 打開 [Graph API Explorer](https://developers.facebook.com/tools/explorer/)。
-2. 右上角選剛建的 App，把平台從 facebook.com 切到 **threads.net**（或 Threads）。
-3. 權限勾 `threads_basic`、`threads_read_replies`、`threads_manage_insights` 三個，按「產生 Threads 存取權杖」（Generate Threads Access Token）。
+2. 右邊「Meta 應用程式」選剛建的 App。上方請求列的網域下拉選單選 **threads.net**（請求列會變成 `graph.threads.net/ v1.0 / me?fields=id,name`）。
+3. 按 **Generate Threads Access Token**。這個按鈕沒有權限勾選清單，會直接要第 2 步開過的那三個權限。可以順手按「提交」，看回應是不是 @taiwandotmd。
 4. 跳出授權視窗時，確認登入的是 @taiwandotmd，按允許。這時拿到的是**短期權杖**（一小時內有效）。
 5. 開你自己的終端機（不要貼在 Claude 的對話裡），在 taiwan-md 資料夾跑：
 
@@ -89,28 +89,40 @@ python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-repl
 # 整包 JSON（另存檔請放 repo 外面）
 python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json
 
-# 長期權杖換新（權杖要存在滿 24 小時、還沒過期。60 天內要換一次）
+# 長期權杖換新（60 天內要換一次，過期就得重跑 setup）
 python3 scripts/tools/threads-api/threads-read.py refresh
 ```
 
-`harvest` 的欄位對應：
+`harvest` 的欄位對應（依 2026-12-04 對帳結果）：
 
-| spore-db 欄位 | API 來源                 | 備註                                                     |
-| ------------- | ------------------------ | -------------------------------------------------------- |
-| views         | insights `views`         | 精確數字，瀏覽器看到的是四捨五入的「2.5 萬」             |
-| likes         | insights `likes`         |                                                          |
-| reposts       | insights `reposts`       | 引用轉發另外記在 `quotes`，spore-db 目前沒有這欄         |
-| comments      | insights `replies`       | 是否只算第一層回覆，對帳時跟回覆串的第一層／全部數字比對 |
-| shares        | insights `shares`        | Meta 文件標「開發中」，可能讀不到                        |
-| （只印出）    | `/conversation` 全部回覆 | 第一層、巢狀、最深幾層、我方、被隱藏各幾則               |
+| spore-db 欄位 | API 來源                       | 跟 Threads 畫面比                                                   |
+| ------------- | ------------------------------ | ------------------------------------------------------------------- |
+| views         | insights `views`               | 一致。畫面滿一萬會四捨五入成「2.6 萬」，API 給精確數字              |
+| likes         | insights `likes`               | API 比畫面多 0–5%，舊貼文差比較多，原因未查證                       |
+| reposts       | insights `reposts` ＋ `quotes` | 畫面的「轉發」是兩者相加，六則有四則完全一致、兩則差 1              |
+| comments      | insights `replies`             | 一致。包含巢狀回覆，不是只算第一層                                  |
+| shares        | insights `shares`              | 一致（Meta 文件標「開發中」，實測讀得到）                           |
+| （只印出）    | `/conversation` 全部回覆       | 第一層、巢狀、最深幾層、我方、被隱藏各幾則，可能比 `replies` 少幾則 |
 
 `--source` 一律是 `threads_api`，跟瀏覽器收成的 `harvest`／`threads` 分得開。
 
-## 對帳清單（試做的驗收）
+## 對帳紀錄
 
-1. 同一時間：瀏覽器打開 #177 和近期幾則，抄下觀看、讚、回覆、轉發、分享。跑 `harvest --spore 177 --recent 5 --show-replies`。逐欄比對，差異寫進回報。
-2. 巢狀回覆：回覆串裡有第二層以上的回覆（例如我方回讀者、讀者再回），`--show-replies` 要看得到縮排。
-3. 權杖換新：權杖存滿 24 小時後跑一次 `refresh`，再跑 `whoami` 確認天數重置。
+**2026-12-04 21:24–21:25**：API 與登入狀態的 Threads 網頁同時讀 6 則（#165、#167、#170、#172、#175、#177）。
+
+| #   | 觀看（畫面／API） | 讚           | 回覆   | 轉發（畫面／reposts＋quotes） | 分享     |
+| --- | ----------------- | ------------ | ------ | ----------------------------- | -------- |
+| 165 | 3.8 萬／38,664    | 789／800     | 37／37 | 25／26                        | 57／57   |
+| 167 | 1,976／1,976      | 57／60       | 2／2   | 2／3                          | 沒抄到   |
+| 170 | 2,854／2,854      | 100／100     | 1／1   | 10／10                        | 2／2     |
+| 172 | 5,330／5,330      | 309／308     | 15／15 | 67／67                        | 53／53   |
+| 175 | 2.6 萬／26,140    | 1,833／1,854 | 79／79 | 241／241                      | 177／177 |
+| 177 | 1,627／1,624      | 72／71       | 3／3   | 16／16                        | 9／9     |
+
+- #177 的觀看與讚 API 少一點點，可能是 insights 比畫面晚幾分鐘更新（未查證）。
+- 巢狀回覆讀得到：#175 回覆串最深 6 層、#165 最深 5 層，`--show-replies` 照母子關係排。
+- #175 insights 說 79 則回覆，`/conversation` 只回 75 則，少的幾則可能是私人帳號或已刪除的回覆。
+- 權杖換新：12/4 21:25 跑 `refresh` 成功，`whoami` 確認新權杖可用。Meta 文件寫權杖要存在滿 24 小時才能換，實測未滿也成功。
 
 ## 離線測試
 
