@@ -149,15 +149,16 @@ def corner_flowers(tile_light):
     hole = (L[..., 0] == 0) & (L[..., 1] == 0) & (L[..., 2] == 0)
     core_rgb = np.array(hex_rgb(tokens['modes']['light']['tokens']['tile-core']), float)
     core = (np.sqrt(((a - core_rgb) ** 2).sum(-1)) < 45) & red
+    yy, xx = np.mgrid[0:SIZE, 0:SIZE]
     h = SIZE // 2
-    quads = {'左上': (slice(0, h), slice(0, h)), '右上': (slice(0, h), slice(h, SIZE)),
-             '左下': (slice(h, SIZE), slice(0, h)), '右下': (slice(h, SIZE), slice(h, SIZE))}
+    quads = {'左上': (slice(0, h), slice(0, h), (0, 0)), '右上': (slice(0, h), slice(h, SIZE), (0, SIZE - 1)),
+             '左下': (slice(h, SIZE), slice(0, h), (SIZE - 1, 0)), '右下': (slice(h, SIZE), slice(h, SIZE), (SIZE - 1, SIZE - 1))}
     out = {}
-    for k, (ys, xs) in quads.items():
+    for k, (ys, xs, (cy, cx)) in quads.items():
         f = np.zeros((SIZE, SIZE), bool)
         f[ys, xs] = red[ys, xs] | hole[ys, xs]
-        c = np.zeros((SIZE, SIZE), bool)
-        c[ys, xs] = core[ys, xs]
+        # 花心只算角落 100 px 內的奶油黃（更遠的是凸線陰影被誤認成同色）
+        c = core & (np.hypot(yy - cy, xx - cx) < 100)
         out[k] = (f, c)
     return out
 
