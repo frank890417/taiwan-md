@@ -1,7 +1,7 @@
 {
   "mark-light": {
-    "hash": "0781d55b00eddda1",
-    "ms": 6487,
+    "hash": "ed47d9a20e717b42",
+    "ms": 6432,
     "stats": {
       "cMed": 0.062355293143714886,
       "c90": 0.12398526066307938,
@@ -18,11 +18,123 @@
       "mark-light-128.png",
       "mark-light-64.png",
       "mark-light-32.png"
-    ]
+    ],
+    "shot": {
+      "at": "2026-12-04T15:02:46.940Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "mark-light",
+      "height": "mark-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [],
+      "ms": 6432,
+      "outputs": [
+        {
+          "file": "mark-light.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 110602
+        },
+        {
+          "file": "mark-light-1024.png",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "png",
+          "q": null,
+          "bytes": 1540719
+        },
+        {
+          "file": "mark-light-512.png",
+          "w": 512,
+          "h": 512,
+          "fmt": "png",
+          "q": null,
+          "bytes": 463501
+        },
+        {
+          "file": "mark-light-256.png",
+          "w": 256,
+          "h": 256,
+          "fmt": "png",
+          "q": null,
+          "bytes": 136964
+        },
+        {
+          "file": "mark-light-192.png",
+          "w": 192,
+          "h": 192,
+          "fmt": "png",
+          "q": null,
+          "bytes": 82000
+        },
+        {
+          "file": "mark-light-180.png",
+          "w": 180,
+          "h": 180,
+          "fmt": "png",
+          "q": null,
+          "bytes": 73226
+        },
+        {
+          "file": "mark-light-128.png",
+          "w": 128,
+          "h": 128,
+          "fmt": "png",
+          "q": null,
+          "bytes": 39547
+        },
+        {
+          "file": "mark-light-64.png",
+          "w": 64,
+          "h": 64,
+          "fmt": "png",
+          "q": null,
+          "bytes": 10907
+        },
+        {
+          "file": "mark-light-32.png",
+          "w": 32,
+          "h": 32,
+          "fmt": "png",
+          "q": null,
+          "bytes": 3042
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "mark-dark": {
-    "hash": "f3df329fc8748cfd",
-    "ms": 6447,
+    "hash": "00b74d5bb17f70ef",
+    "ms": 6467,
     "stats": {
       "cMed": 0.02109104805666138,
       "c90": 0.12731084017484465,
@@ -39,270 +151,2298 @@
       "mark-dark-128.png",
       "mark-dark-64.png",
       "mark-dark-32.png"
-    ]
+    ],
+    "shot": {
+      "at": "2026-12-04T15:02:47.051Z",
+      "canvas": [2048, 2048],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "mark-dark",
+      "height": "mark-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [],
+      "ms": 6467,
+      "outputs": [
+        {
+          "file": "mark-dark.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 106620
+        },
+        {
+          "file": "mark-dark-1024.png",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "png",
+          "q": null,
+          "bytes": 1510755
+        },
+        {
+          "file": "mark-dark-512.png",
+          "w": 512,
+          "h": 512,
+          "fmt": "png",
+          "q": null,
+          "bytes": 435093
+        },
+        {
+          "file": "mark-dark-256.png",
+          "w": 256,
+          "h": 256,
+          "fmt": "png",
+          "q": null,
+          "bytes": 125752
+        },
+        {
+          "file": "mark-dark-192.png",
+          "w": 192,
+          "h": 192,
+          "fmt": "png",
+          "q": null,
+          "bytes": 74632
+        },
+        {
+          "file": "mark-dark-180.png",
+          "w": 180,
+          "h": 180,
+          "fmt": "png",
+          "q": null,
+          "bytes": 66926
+        },
+        {
+          "file": "mark-dark-128.png",
+          "w": 128,
+          "h": 128,
+          "fmt": "png",
+          "q": null,
+          "bytes": 36258
+        },
+        {
+          "file": "mark-dark-64.png",
+          "w": 64,
+          "h": 64,
+          "fmt": "png",
+          "q": null,
+          "bytes": 10277
+        },
+        {
+          "file": "mark-dark-32.png",
+          "w": 32,
+          "h": 32,
+          "fmt": "png",
+          "q": null,
+          "bytes": 2910
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hero-light": {
-    "hash": "4f2777e0ea0c494c",
-    "ms": 5903,
+    "hash": "d6595a3fcdfd88f6",
+    "ms": 5894,
     "stats": null,
-    "files": ["hero-light.webp"]
+    "files": ["hero-light.webp", "hero-light@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:02:47.558Z",
+      "canvas": [3200, 3200],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "mark-light",
+      "height": "mark-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 27,
+          "pos": [42, 215, 202],
+          "look": [-2, -6, 2],
+          "vp": [0, 0, 3200, 3200]
+        }
+      ],
+      "ms": 5894,
+      "outputs": [
+        {
+          "file": "hero-light.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 122830
+        },
+        {
+          "file": "hero-light@2x.webp",
+          "w": 3200,
+          "h": 3200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 348958
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hero-dark": {
-    "hash": "7af58f6ce7a74667",
-    "ms": 6154,
+    "hash": "5c659dd6a51b670e",
+    "ms": 6094,
     "stats": null,
-    "files": ["hero-dark.webp"]
+    "files": ["hero-dark.webp", "hero-dark@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:02:48.049Z",
+      "canvas": [3200, 3200],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "mark-dark",
+      "height": "mark-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 27,
+          "pos": [42, 215, 202],
+          "look": [-2, -6, 2],
+          "vp": [0, 0, 3200, 3200]
+        }
+      ],
+      "ms": 6094,
+      "outputs": [
+        {
+          "file": "hero-dark.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 106224
+        },
+        {
+          "file": "hero-dark@2x.webp",
+          "w": 3200,
+          "h": 3200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 261872
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "macro": {
-    "hash": "ea64bed96f53f770",
-    "ms": 6017,
+    "hash": "af647a72b74fdad0",
+    "ms": 27753,
     "stats": null,
-    "files": ["macro.webp"]
+    "files": ["macro.webp", "macro@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:02:48.504Z",
+      "canvas": [3200, 2400],
+      "tiles": [1, 1],
+      "ppt": 6144,
+      "lodP": 3072,
+      "seg": 1536,
+      "tex": "mark-light",
+      "height": "mark-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 26,
+          "pos": [-4, 64, 84],
+          "look": [-33, 0, 33],
+          "vp": [0, 0, 3200, 2400]
+        }
+      ],
+      "ms": 27753,
+      "outputs": [
+        {
+          "file": "macro.webp",
+          "w": 1600,
+          "h": 1200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 82634
+        },
+        {
+          "file": "macro@2x.webp",
+          "w": 3200,
+          "h": 2400,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 278566
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "wall": {
-    "hash": "16555757c7d6c2fc",
-    "ms": 10025,
+    "hash": "7f5a877690952f81",
+    "ms": 10000,
     "stats": null,
-    "files": ["wall-4800.webp", "wall-2400.webp"]
+    "files": ["wall-4800.webp", "wall-2400.webp"],
+    "shot": {
+      "at": "2026-12-04T15:02:49.269Z",
+      "canvas": [4800, 1920],
+      "tiles": [20, 8],
+      "ppt": 320,
+      "lodP": null,
+      "seg": 12,
+      "tex": "wall",
+      "height": "wall-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 1150,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 10,
+          "pos": [0, 4920, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 4000,
+          "far": 6000,
+          "vp": [0, 0, 4800, 1920]
+        }
+      ],
+      "ms": 10000,
+      "outputs": [
+        {
+          "file": "wall-4800.webp",
+          "w": 4800,
+          "h": 1920,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 1630220
+        },
+        {
+          "file": "wall-2400.webp",
+          "w": 2400,
+          "h": 960,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 616186
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "wall-close": {
-    "hash": "5cbeb14c59fa869d",
-    "ms": 12551,
+    "hash": "0700104e1b345aee",
+    "ms": 26370,
     "stats": null,
-    "files": ["wall-close.webp"]
+    "files": ["wall-close.webp", "wall-close@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:03:59.231Z",
+      "canvas": [3600, 1800],
+      "tiles": [9, 5],
+      "ppt": 960,
+      "lodP": 640,
+      "seg": 256,
+      "tex": "close",
+      "height": "close-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 350,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 30,
+          "pos": [-105, 225, 320],
+          "look": [50, -10, 45],
+          "vp": [0, 0, 3600, 1800]
+        }
+      ],
+      "ms": 26370,
+      "outputs": [
+        {
+          "file": "wall-close.webp",
+          "w": 2400,
+          "h": 1200,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 391214
+        },
+        {
+          "file": "wall-close@2x.webp",
+          "w": 3600,
+          "h": 1800,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 695184
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "mold": {
-    "hash": "6f14087809e36e55",
-    "ms": 5655,
+    "hash": "efd7905cf1ff0a70",
+    "ms": 5526,
     "stats": null,
-    "files": ["mold.webp"]
+    "files": ["mold.webp"],
+    "shot": {
+      "at": "2026-12-04T15:03:59.465Z",
+      "canvas": [2400, 1200],
+      "tiles": [4, 2],
+      "ppt": 1024,
+      "lodP": null,
+      "seg": 256,
+      "tex": "mold",
+      "height": "mold-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 300,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 3,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 20,
+          "pos": [0, 700, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 450,
+          "far": 950,
+          "vp": [0, 0, 2400, 1200]
+        }
+      ],
+      "ms": 5526,
+      "outputs": [
+        {
+          "file": "mold.webp",
+          "w": 2400,
+          "h": 1200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 264296
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "grammar": {
-    "hash": "45731c6022f9e572",
-    "ms": 4533,
+    "hash": "9cb7b40427135e26",
+    "ms": 4450,
     "stats": null,
-    "files": ["grammar.webp"]
+    "files": ["grammar.webp"],
+    "shot": {
+      "at": "2026-12-04T15:03:59.599Z",
+      "canvas": [2700, 900],
+      "tiles": [6, 2],
+      "ppt": 768,
+      "lodP": null,
+      "seg": 192,
+      "tex": "grammar",
+      "height": "grammar-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 400,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 3,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 18,
+          "pos": [0, 740, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 500,
+          "far": 1000,
+          "vp": [0, 0, 2700, 900]
+        }
+      ],
+      "ms": 4450,
+      "outputs": [
+        {
+          "file": "grammar.webp",
+          "w": 2700,
+          "h": 900,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 248944
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-history": {
-    "hash": "06bf0dd776ef4d0d",
-    "ms": 6336,
+    "hash": "f61783815dde9a2c",
+    "ms": 6156,
     "stats": {
       "cMed": 0.11039806833320116,
       "c90": 0.11365246844462418,
       "l10": 0.41693731180617083,
       "l90": 0.8167005197637648
     },
-    "files": ["cat-history.webp", "cat-history-256.webp"]
+    "files": ["cat-history.webp", "cat-history-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:55.616Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-history",
+      "height": "cat-history-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 101,
+      "cams": [],
+      "ms": 6156,
+      "outputs": [
+        {
+          "file": "cat-history.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 53126
+        },
+        {
+          "file": "cat-history-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 20666
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-geography": {
-    "hash": "27c679227221e909",
-    "ms": 6029,
+    "hash": "bd3cb69830b3cb7d",
+    "ms": 6104,
     "stats": {
       "cMed": 0.08867740949992756,
       "c90": 0.09569090652795491,
       "l10": 0.2886070529031066,
       "l90": 0.8001606146700077
     },
-    "files": ["cat-geography.webp", "cat-geography-256.webp"]
+    "files": ["cat-geography.webp", "cat-geography-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.784Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-geography",
+      "height": "cat-geography-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 108,
+      "cams": [],
+      "ms": 6104,
+      "outputs": [
+        {
+          "file": "cat-geography.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 50392
+        },
+        {
+          "file": "cat-geography-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 20394
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-culture": {
-    "hash": "43fe6f8bde1bb585",
-    "ms": 6335,
+    "hash": "056c4d8bf9e0308f",
+    "ms": 6141,
     "stats": {
       "cMed": 0.09484213483502632,
       "c90": 0.1290994548278931,
       "l10": 0.23124367222783063,
       "l90": 0.7757539484574832
     },
-    "files": ["cat-culture.webp", "cat-culture-256.webp"]
+    "files": ["cat-culture.webp", "cat-culture-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.809Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-culture",
+      "height": "cat-culture-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 115,
+      "cams": [],
+      "ms": 6141,
+      "outputs": [
+        {
+          "file": "cat-culture.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 50794
+        },
+        {
+          "file": "cat-culture-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 20140
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-food": {
-    "hash": "06c3d1879651516d",
-    "ms": 6421,
+    "hash": "595832608c0fc16b",
+    "ms": 5974,
     "stats": {
       "cMed": 0.09322885578224333,
       "c90": 0.11554884239758034,
       "l10": 0.48875745021656225,
       "l90": 0.8498554384260257
     },
-    "files": ["cat-food.webp", "cat-food-256.webp"]
+    "files": ["cat-food.webp", "cat-food-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.835Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-food",
+      "height": "cat-food-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 122,
+      "cams": [],
+      "ms": 5974,
+      "outputs": [
+        {
+          "file": "cat-food.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 53326
+        },
+        {
+          "file": "cat-food-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 20596
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-art": {
-    "hash": "aab58ad7bca4f3f9",
-    "ms": 6228,
+    "hash": "ae9c1a41b5af1c5a",
+    "ms": 6409,
     "stats": {
       "cMed": 0.11130389806582254,
       "c90": 0.13465031969556537,
       "l10": 0.27599394095495394,
       "l90": 0.7606335305975376
     },
-    "files": ["cat-art.webp", "cat-art-256.webp"]
+    "files": ["cat-art.webp", "cat-art-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.862Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-art",
+      "height": "cat-art-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 129,
+      "cams": [],
+      "ms": 6409,
+      "outputs": [
+        {
+          "file": "cat-art.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 52942
+        },
+        {
+          "file": "cat-art-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 21108
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-music": {
-    "hash": "af4018ddec7dc3da",
-    "ms": 6055,
+    "hash": "1a40768174ddbe22",
+    "ms": 6045,
     "stats": {
       "cMed": 0.12144302655145817,
       "c90": 0.13569780436971574,
       "l10": 0.3103804318261342,
       "l90": 0.7999874087018998
     },
-    "files": ["cat-music.webp", "cat-music-256.webp"]
+    "files": ["cat-music.webp", "cat-music-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.890Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-music",
+      "height": "cat-music-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 136,
+      "cams": [],
+      "ms": 6045,
+      "outputs": [
+        {
+          "file": "cat-music.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 58378
+        },
+        {
+          "file": "cat-music-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 22572
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-technology": {
-    "hash": "ab802398029c9880",
-    "ms": 6138,
+    "hash": "69abe6977161c414",
+    "ms": 6097,
     "stats": {
       "cMed": 0.1078866558997407,
       "c90": 0.12205812252590843,
       "l10": 0.2345936795826569,
       "l90": 0.8234812185696474
     },
-    "files": ["cat-technology.webp", "cat-technology-256.webp"]
+    "files": ["cat-technology.webp", "cat-technology-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:05:32.920Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-technology",
+      "height": "cat-technology-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 143,
+      "cams": [],
+      "ms": 6097,
+      "outputs": [
+        {
+          "file": "cat-technology.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 57230
+        },
+        {
+          "file": "cat-technology-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 22198
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-nature": {
-    "hash": "e21cc43e616150ed",
-    "ms": 6495,
+    "hash": "05b3f4188fb772ca",
+    "ms": 6019,
     "stats": {
       "cMed": 0.08849317982231604,
       "c90": 0.09600639219669573,
       "l10": 0.31726006519204314,
       "l90": 0.8712881430645056
     },
-    "files": ["cat-nature.webp", "cat-nature-256.webp"]
+    "files": ["cat-nature.webp", "cat-nature-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.444Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-nature",
+      "height": "cat-nature-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 150,
+      "cams": [],
+      "ms": 6019,
+      "outputs": [
+        {
+          "file": "cat-nature.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 56226
+        },
+        {
+          "file": "cat-nature-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 21884
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-people": {
-    "hash": "df2e0e2fdcdbb6f3",
-    "ms": 6287,
+    "hash": "12a05ac391602d9f",
+    "ms": 6146,
     "stats": {
       "cMed": 0.11211531562385713,
       "c90": 0.12312669428350188,
       "l10": 0.3084720467157722,
       "l90": 0.8407603315034693
     },
-    "files": ["cat-people.webp", "cat-people-256.webp"]
+    "files": ["cat-people.webp", "cat-people-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.471Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-people",
+      "height": "cat-people-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 157,
+      "cams": [],
+      "ms": 6146,
+      "outputs": [
+        {
+          "file": "cat-people.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 56914
+        },
+        {
+          "file": "cat-people-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 22190
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-society": {
-    "hash": "955b80747247e07b",
-    "ms": 6402,
+    "hash": "2141450220daabfb",
+    "ms": 6036,
     "stats": {
       "cMed": 0.11621086282109182,
       "c90": 0.12381916087199737,
       "l10": 0.28553317180104554,
       "l90": 0.8236028195108267
     },
-    "files": ["cat-society.webp", "cat-society-256.webp"]
+    "files": ["cat-society.webp", "cat-society-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.497Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-society",
+      "height": "cat-society-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 164,
+      "cams": [],
+      "ms": 6036,
+      "outputs": [
+        {
+          "file": "cat-society.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 60232
+        },
+        {
+          "file": "cat-society-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 22930
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-economy": {
-    "hash": "ef0145320e4e8d1c",
-    "ms": 6248,
+    "hash": "154fad8afc4765d4",
+    "ms": 6382,
     "stats": {
       "cMed": 0.09857851020802183,
       "c90": 0.12191804660916898,
       "l10": 0.22954043786968428,
       "l90": 0.7441524960841907
     },
-    "files": ["cat-economy.webp", "cat-economy-256.webp"]
+    "files": ["cat-economy.webp", "cat-economy-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.523Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-economy",
+      "height": "cat-economy-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 171,
+      "cams": [],
+      "ms": 6382,
+      "outputs": [
+        {
+          "file": "cat-economy.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 57926
+        },
+        {
+          "file": "cat-economy-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 22336
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-lifestyle": {
-    "hash": "8d222be02aae3c5f",
-    "ms": 6039,
+    "hash": "7447e97b8747cd6d",
+    "ms": 6318,
     "stats": {
       "cMed": 0.09356159134822309,
       "c90": 0.10163169806466434,
       "l10": 0.44554746995285754,
       "l90": 0.8440386491556036
     },
-    "files": ["cat-lifestyle.webp", "cat-lifestyle-256.webp"]
+    "files": ["cat-lifestyle.webp", "cat-lifestyle-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.549Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-lifestyle",
+      "height": "cat-lifestyle-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 178,
+      "cams": [],
+      "ms": 6318,
+      "outputs": [
+        {
+          "file": "cat-lifestyle.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 46310
+        },
+        {
+          "file": "cat-lifestyle-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 18332
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "cat-politics": {
-    "hash": "0c9877f9afda2ca9",
-    "ms": 6289,
+    "hash": "ebca53273ab6b118",
+    "ms": 6162,
     "stats": {
       "cMed": 0.10444114374427972,
       "c90": 0.11335394812606041,
       "l10": 0.34618688698883776,
       "l90": 0.799038110509794
     },
-    "files": ["cat-politics.webp", "cat-politics-256.webp"]
+    "files": ["cat-politics.webp", "cat-politics-256.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:10.576Z",
+      "canvas": [1024, 1024],
+      "tiles": [1, 1],
+      "ppt": 3072,
+      "lodP": null,
+      "seg": 768,
+      "tex": "cat-politics",
+      "height": "cat-politics-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 185,
+      "cams": [],
+      "ms": 6162,
+      "outputs": [
+        {
+          "file": "cat-politics.webp",
+          "w": 512,
+          "h": 512,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 54410
+        },
+        {
+          "file": "cat-politics-256.webp",
+          "w": 256,
+          "h": 256,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 21308
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-history": {
-    "hash": "03a37e1dda43b606",
-    "ms": 6295,
+    "hash": "2e1db533932b1354",
+    "ms": 6119,
     "stats": null,
-    "files": ["hub-history.webp"]
+    "files": ["hub-history.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.153Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-history",
+      "height": "hub-history-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 301,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6119,
+      "outputs": [
+        {
+          "file": "hub-history.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 290362
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-geography": {
-    "hash": "bcf22aa917ddd31c",
-    "ms": 6249,
+    "hash": "df82dcad9f810b49",
+    "ms": 6024,
     "stats": null,
-    "files": ["hub-geography.webp"]
+    "files": ["hub-geography.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.245Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-geography",
+      "height": "hub-geography-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 308,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6024,
+      "outputs": [
+        {
+          "file": "hub-geography.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 272380
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-culture": {
-    "hash": "7d9d094f23161b54",
-    "ms": 6181,
+    "hash": "ca2021a81bc5c825",
+    "ms": 6129,
     "stats": null,
-    "files": ["hub-culture.webp"]
+    "files": ["hub-culture.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.342Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-culture",
+      "height": "hub-culture-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 315,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6129,
+      "outputs": [
+        {
+          "file": "hub-culture.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 295864
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-food": {
-    "hash": "cbba31106893ab47",
-    "ms": 6444,
+    "hash": "db12054704ed8994",
+    "ms": 6434,
     "stats": null,
-    "files": ["hub-food.webp"]
+    "files": ["hub-food.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.437Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-food",
+      "height": "hub-food-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 322,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6434,
+      "outputs": [
+        {
+          "file": "hub-food.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 280356
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-art": {
-    "hash": "c418aef43da61056",
-    "ms": 6268,
+    "hash": "60ecbf5a4bfd422f",
+    "ms": 6195,
     "stats": null,
-    "files": ["hub-art.webp"]
+    "files": ["hub-art.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.532Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-art",
+      "height": "hub-art-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 329,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6195,
+      "outputs": [
+        {
+          "file": "hub-art.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 290514
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-music": {
-    "hash": "ced874d2f9389be7",
-    "ms": 6259,
+    "hash": "6ad7b3e95f61a295",
+    "ms": 6096,
     "stats": null,
-    "files": ["hub-music.webp"]
+    "files": ["hub-music.webp"],
+    "shot": {
+      "at": "2026-12-04T15:06:48.627Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-music",
+      "height": "hub-music-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 336,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6096,
+      "outputs": [
+        {
+          "file": "hub-music.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 312986
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-technology": {
-    "hash": "7f535d8613290a29",
-    "ms": 6189,
+    "hash": "d9023db88f47f8fc",
+    "ms": 6119,
     "stats": null,
-    "files": ["hub-technology.webp"]
+    "files": ["hub-technology.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.316Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-technology",
+      "height": "hub-technology-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 343,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6119,
+      "outputs": [
+        {
+          "file": "hub-technology.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 319796
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-nature": {
-    "hash": "9efdeb99657ac446",
-    "ms": 6248,
+    "hash": "51dd8c092c6e6ed5",
+    "ms": 6066,
     "stats": null,
-    "files": ["hub-nature.webp"]
+    "files": ["hub-nature.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.417Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-nature",
+      "height": "hub-nature-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 350,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6066,
+      "outputs": [
+        {
+          "file": "hub-nature.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 295858
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-people": {
-    "hash": "dc0e34e6b7b69302",
-    "ms": 6419,
+    "hash": "cca7e1be66bf2f4d",
+    "ms": 6269,
     "stats": null,
-    "files": ["hub-people.webp"]
+    "files": ["hub-people.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.526Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-people",
+      "height": "hub-people-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 357,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6269,
+      "outputs": [
+        {
+          "file": "hub-people.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 307710
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-society": {
-    "hash": "f9f1bf42c9381adc",
-    "ms": 7066,
+    "hash": "4ba7f81b0486bb98",
+    "ms": 6606,
     "stats": null,
-    "files": ["hub-society.webp"]
+    "files": ["hub-society.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.632Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-society",
+      "height": "hub-society-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 364,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6606,
+      "outputs": [
+        {
+          "file": "hub-society.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 326242
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-economy": {
-    "hash": "60be56030f8a3d0b",
-    "ms": 6291,
-    "stats": null,
-    "files": ["hub-economy.webp"]
-  },
-  "hub-lifestyle": {
-    "hash": "88a706dad4b66622",
+    "hash": "f631b1ce822a20f3",
     "ms": 6236,
     "stats": null,
-    "files": ["hub-lifestyle.webp"]
+    "files": ["hub-economy.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.729Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-economy",
+      "height": "hub-economy-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 371,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6236,
+      "outputs": [
+        {
+          "file": "hub-economy.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 310820
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "hub-lifestyle": {
+    "hash": "9bc6594abba97951",
+    "ms": 6169,
+    "stats": null,
+    "files": ["hub-lifestyle.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:26.817Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-lifestyle",
+      "height": "hub-lifestyle-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 378,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6169,
+      "outputs": [
+        {
+          "file": "hub-lifestyle.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 247692
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "hub-politics": {
-    "hash": "2d857a74d7480584",
-    "ms": 6201,
+    "hash": "8689f89dca2d340b",
+    "ms": 6109,
     "stats": null,
-    "files": ["hub-politics.webp"]
+    "files": ["hub-politics.webp"],
+    "shot": {
+      "at": "2026-12-04T15:07:33.155Z",
+      "canvas": [1600, 800],
+      "tiles": [10, 6],
+      "ppt": 400,
+      "lodP": null,
+      "seg": 12,
+      "tex": "hub-politics",
+      "height": "hub-politics-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 600,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 385,
+      "cams": [
+        {
+          "ortho": [400, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 800]
+        }
+      ],
+      "ms": 6109,
+      "outputs": [
+        {
+          "file": "hub-politics.webp",
+          "w": 1600,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.84,
+          "bytes": 301322
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "home-green": {
     "hash": "c5388afa2912f38d",
@@ -311,63 +2451,706 @@
     "files": ["home-green.webp"]
   },
   "panel": {
-    "hash": "1047fb34599df248",
-    "ms": 4530,
+    "hash": "7fe86d5ed670cf0e",
+    "ms": 10962,
     "stats": null,
-    "files": ["panel-1600.webp", "panel-800.webp"]
+    "files": ["panel-1600.webp", "panel-1600@2x.webp", "panel-800.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:00.296Z",
+      "canvas": [3200, 3200],
+      "tiles": [4, 4],
+      "ppt": 1024,
+      "lodP": 640,
+      "seg": 256,
+      "tex": "panel",
+      "height": "panel-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 300,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "ortho": [200, 200],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 3200, 3200]
+        }
+      ],
+      "ms": 10962,
+      "outputs": [
+        {
+          "file": "panel-1600.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 393910
+        },
+        {
+          "file": "panel-1600@2x.webp",
+          "w": 3200,
+          "h": 3200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 982016
+        },
+        {
+          "file": "panel-800.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 147646
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "panel-oblique": {
-    "hash": "b573878f98b5f727",
-    "ms": 4507,
+    "hash": "63377dee3344fd52",
+    "ms": 10894,
     "stats": null,
-    "files": ["panel-oblique.webp"]
+    "files": ["panel-oblique.webp", "panel-oblique@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:00.788Z",
+      "canvas": [3600, 2250],
+      "tiles": [4, 4],
+      "ppt": 1024,
+      "lodP": 640,
+      "seg": 256,
+      "tex": "panel",
+      "height": "panel-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 300,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 24,
+          "pos": [-150, 230, 330],
+          "look": [20, -10, 20],
+          "vp": [0, 0, 3600, 2250]
+        }
+      ],
+      "ms": 10894,
+      "outputs": [
+        {
+          "file": "panel-oblique.webp",
+          "w": 1600,
+          "h": 1000,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 201386
+        },
+        {
+          "file": "panel-oblique@2x.webp",
+          "w": 3200,
+          "h": 2000,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 497562
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "junction": {
-    "hash": "e6be6713cd0e3912",
-    "ms": 2731,
+    "hash": "9fbda0b7ec64efcf",
+    "ms": 10771,
     "stats": null,
-    "files": ["junction.webp"]
+    "files": ["junction.webp", "junction@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:01.249Z",
+      "canvas": [2800, 2800],
+      "tiles": [2, 2],
+      "ppt": 2048,
+      "lodP": 1024,
+      "seg": 512,
+      "tex": "junction",
+      "height": "junction-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 200,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "ortho": [68, 68],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 2800, 2800]
+        }
+      ],
+      "ms": 10771,
+      "outputs": [
+        {
+          "file": "junction.webp",
+          "w": 1400,
+          "h": 1400,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 165910
+        },
+        {
+          "file": "junction@2x.webp",
+          "w": 2800,
+          "h": 2800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 394262
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "flaw": {
-    "hash": "3ad7cc4bbcf89ac2",
-    "ms": 5903,
+    "hash": "f201284aebbcdc0d",
+    "ms": 28019,
     "stats": null,
-    "files": ["flaw.webp"]
+    "files": ["flaw.webp", "flaw@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:54.286Z",
+      "canvas": [3200, 2400],
+      "tiles": [1, 1],
+      "ppt": 6144,
+      "lodP": 3072,
+      "seg": 1536,
+      "tex": "flaw",
+      "height": "flaw-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 110,
+        "map": 4096
+      },
+      "grout": false,
+      "gap": 0,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 15,
+          "pos": [11, 40, 64],
+          "look": [-19, 0, 15],
+          "vp": [0, 0, 3200, 2400]
+        }
+      ],
+      "ms": 28019,
+      "outputs": [
+        {
+          "file": "flaw.webp",
+          "w": 1600,
+          "h": 1200,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 63062
+        },
+        {
+          "file": "flaw@2x.webp",
+          "w": 3200,
+          "h": 2400,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 215136
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "field": {
-    "hash": "df36566f63f792d8",
-    "ms": 13510,
+    "hash": "d6747ce2b8f0bfba",
+    "ms": 12561,
     "stats": null,
-    "files": ["field.webp"]
+    "files": ["field.webp", "field@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:55.103Z",
+      "canvas": [3600, 2250],
+      "tiles": [8, 6],
+      "ppt": 640,
+      "lodP": null,
+      "seg": 128,
+      "tex": "field",
+      "height": "field-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 500,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 24,
+          "pos": [-300, 470, 660],
+          "look": [40, -10, 40],
+          "near": 300,
+          "far": 2000,
+          "vp": [0, 0, 3600, 2250]
+        }
+      ],
+      "ms": 12561,
+      "outputs": [
+        {
+          "file": "field.webp",
+          "w": 1600,
+          "h": 1000,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 304624
+        },
+        {
+          "file": "field@2x.webp",
+          "w": 3200,
+          "h": 2000,
+          "fmt": "webp",
+          "q": 0.88,
+          "bytes": 801772
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-line": {
-    "hash": "3cf6331c43689ff5",
-    "files": ["steps-1-line.webp"]
+    "hash": "8ac7df30afa77779",
+    "files": ["steps-1-line.webp", "steps-1-line@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:01:42.817Z",
+      "canvas": [1600, 1600],
+      "flat": "steps-height",
+      "ms": null,
+      "outputs": [
+        {
+          "file": "steps-1-line.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 74806
+        },
+        {
+          "file": "steps-1-line@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 148824
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-color": {
-    "hash": "8989fd939401cda4",
-    "files": ["steps-2-color.webp"]
+    "hash": "5f265733dc470e9d",
+    "files": ["steps-2-color.webp", "steps-2-color@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:01:43.291Z",
+      "canvas": [1600, 1600],
+      "flat": "steps-raw-color",
+      "ms": null,
+      "outputs": [
+        {
+          "file": "steps-2-color.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 70138
+        },
+        {
+          "file": "steps-2-color@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 152038
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-dull": {
-    "hash": "733c670fcc3d3809",
-    "files": ["steps-3-dull.webp"]
+    "hash": "82f0d96b5b443c6d",
+    "files": ["steps-3-dull.webp", "steps-3-dull@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:01:43.748Z",
+      "canvas": [1600, 1600],
+      "flat": "steps-color",
+      "ms": null,
+      "outputs": [
+        {
+          "file": "steps-3-dull.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 65722
+        },
+        {
+          "file": "steps-3-dull@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 141424
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-relief": {
-    "hash": "c8418e8b94601db4",
-    "ms": 340,
+    "hash": "bcea0b3af9ce6be1",
+    "ms": 302,
     "stats": null,
-    "files": ["steps-4-relief.webp"]
+    "files": ["steps-4-relief.webp", "steps-4-relief@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:55.245Z",
+      "canvas": [1600, 1600],
+      "tiles": [2, 2],
+      "ppt": 1024,
+      "lodP": null,
+      "seg": 256,
+      "tex": "steps",
+      "height": "steps-height",
+      "glaze": {
+        "gv": 0,
+        "flaws": false,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 200,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "ortho": [100, 100],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 1600]
+        }
+      ],
+      "ms": 302,
+      "outputs": [
+        {
+          "file": "steps-4-relief.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 86858
+        },
+        {
+          "file": "steps-4-relief@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 188568
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-glaze": {
-    "hash": "f8ae54643e67030b",
-    "ms": 2380,
+    "hash": "3881fc299386bd7e",
+    "ms": 2419,
     "stats": null,
-    "files": ["steps-5-glaze.webp"]
+    "files": ["steps-5-glaze.webp", "steps-5-glaze@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:55.415Z",
+      "canvas": [1600, 1600],
+      "tiles": [2, 2],
+      "ppt": 1024,
+      "lodP": null,
+      "seg": 256,
+      "tex": "steps",
+      "height": "steps-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": false,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 200,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "ortho": [100, 100],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 1600]
+        }
+      ],
+      "ms": 2419,
+      "outputs": [
+        {
+          "file": "steps-5-glaze.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 104178
+        },
+        {
+          "file": "steps-5-glaze@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 255968
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   },
   "steps-fired": {
-    "hash": "72efcadb6ea36b97",
-    "ms": 2787,
+    "hash": "30a921b7c925a622",
+    "ms": 2807,
     "stats": null,
-    "files": ["steps-6-fired.webp"]
+    "files": ["steps-6-fired.webp", "steps-6-fired@2x.webp"],
+    "shot": {
+      "at": "2026-12-04T15:04:55.590Z",
+      "canvas": [1600, 1600],
+      "tiles": [2, 2],
+      "ppt": 1024,
+      "lodP": null,
+      "seg": 256,
+      "tex": "steps",
+      "height": "steps-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 200,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "ortho": [100, 100],
+          "pos": [0, 600, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 100,
+          "far": 1200,
+          "vp": [0, 0, 1600, 1600]
+        }
+      ],
+      "ms": 2807,
+      "outputs": [
+        {
+          "file": "steps-6-fired.webp",
+          "w": 800,
+          "h": 800,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 103484
+        },
+        {
+          "file": "steps-6-fired@2x.webp",
+          "w": 1600,
+          "h": 1600,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 263428
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "6ddf14dbcb68",
+        "build": "0aeddace03de",
+        "bake": "b42c0693b07a",
+        "commit": "bf2d159fdf",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
   }
 }
