@@ -358,7 +358,8 @@ body.page-home {
  * 備援字型（Layout.astro 的 _setFont 註冊）：
  *   .jf-active h2,…,h6,nav,button { font-family: jf-lanyanghei; font-weight: 800 }      (0,1,1)
  *   .jf-active main p, main li, main td { font-family: jf-jinxuanlatte; font-weight: 400 } (0,1,2)
- *   .jf-active main blockquote { font-family: jf-lanyangming; font-weight: 300 }          (0,1,2)
+ *   .jf-active main blockquote:not(.cw-bubble), .home-title, …, .rp-num
+ *     { font-family: jf-lanyangming; font-weight: 300 }   （收字範圍與原因見 Layout.astro 該行註解）
  * 正式站上首頁的區塊標題因此是蘭陽黑體 800，CSS 寫的是蘭陽明體 300；localhost 上 SDK
  * 不啟用，開發時看到的是另一套。下面把首頁每個角色的字型與字重釘回 token，讓 dev 與
  * 正式站一致；日文、韓文版的 --font-* 也因此不會被 SDK 換成繁中字型。
@@ -435,7 +436,11 @@ html.jf-active
   :is(.home-eyebrow, .rp-meta, .book-note-label, .cw-name, .callout-source) {
   font-weight: 600;
 }
-html.jf-active .home-page :is(.topic-sum-total, .book-chapter-num) {
+/* .book-toc-title 與 .rp-num 也在 Layout.astro 蘭陽明體的收字選擇器裡，SDK 會對它們
+   注入沒有備援的 jf-lanyangming；釘回 var(--font-quote)，日文、韓文版才會是 JP／KR 襯線 */
+html.jf-active
+  .home-page
+  :is(.topic-sum-total, .book-chapter-num, .book-toc-title, .rp-num) {
   font-family: var(--font-quote);
   font-weight: 300;
 }
