@@ -1,6 +1,6 @@
 ---
-title: 'Văn hóa cấm kỵ đồng âm ở Đài Loan: Tại sao con số "Tứ" khiến cả xã hội bỏ qua một tầng?'
-description: 'Từ việc bệnh viện không có lầu bốn cho đến việc đấu giá biển số 8888 với giá trên trời, mức độ nhạy cảm của người dân Đài Loan đối với các từ đồng âm được coi là hàng đầu thế giới.'
+title: 'Văn hóa kiêng kỵ đồng âm tại Đài Loan: Tại sao số "4" khiến cả xã hội phải bỏ qua các tầng lầu?'
+description: 'Nút bấm thang máy nhảy trực tiếp từ tầng 3 lên tầng 5, nhân viên phục vụ gọi nhóm bốn khách là "3+1 vị", bởi vì số "tứ" phát âm gần giống với "tử" (chết), khiến toàn xã hội cùng nhau né tránh. Bệnh viện Linkou Chang Gung tại Quy Sơn, Đào Viên đã mượn tên địa danh để đặt tên; biển số xe "AMG-8888" được đấu giá với mức NT$889,000 vào năm 2017; phong bao lì xì đám cưới chú trọng số chẵn và tránh số "4" cũng như số "8". Người miền Bắc không nhạy cảm với số "4" mạnh mẽ như người miền Nam, trong khi các địa điểm kinh doanh thường áp dụng quy tắc chung để thống nhất né tránh; từ tầng lầu, thực đơn cho đến số tiền lì xì, những con số không chỉ là những con số, mà còn là vật mang tải của hy vọng và nỗi sợ hãi.'
 date: 2026-03-21
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Văn hóa Đài Loan',
     'Tín ngưỡng dân gian',
     'Văn hóa đồng âm',
-    'Cấm kỵ số học',
+    'Kiêng kỵ con số',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d88f480a1e1f7ae0'
 sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-09-22T08:09:29+08:00'
+translatedAt: '2026-12-04T21:34:29.488518+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Ở Đài Loan, sự đồng âm giữa "Tứ" và "Tử" khiến toàn xã hội né tránh con số này. Thang máy nhảy thẳng từ tầng 3 lên tầng 5; khi nhân viên nhà hàng hỏi khách "mấy người", họ sẽ trả lời là "3+1". Đồng thời, các từ đồng âm mang ý nghĩa tốt lành lại tạo ra một hệ thống toán học phức tạp cho phong bì mừng cưới.
