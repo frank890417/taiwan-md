@@ -388,24 +388,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **先問作者再派工**：已在 PR 留言請 tboydar 若想自己接就留言，所以巡邏班接手前先看那則 PR 有沒有回應
 - **Reference**: [PR #1954](https://github.com/frank890417/taiwan-md/pull/1954) / [PR #1955](https://github.com/frank890417/taiwan-md/pull/1955)
 
-### 選前十日民調禁止期 EVOLVE — 11/18 00:00 至 11/28 16:00〈沈伯洋〉〈蔣萬安〉〈陳致中〉凍結不改
-
-- **Type**: `EVOLVE`
-- **Category**: People
-- **Path**: knowledge/People/沈伯洋.md、knowledge/People/蔣萬安.md、knowledge/People/陳致中.md（含各自十二語譯本）
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（選罷法第 53 條第 3 項：投票日前十日起至投票截止前，不得以任何方式發布、報導、散布、評論或引述民調）
-- **Angle-expires**: 2026-11-28（16:00 投票截止後本條歸檔）
-- **Notes**:
-  - 哲宇 2026-11-02 拍板：**不撤，明確標注時間**。兩篇民調表標題寫「截至 11 月 2 日」，說明寫三份都在 11/2 以前發布、11/18 起到投票截止不更新也不增補
-  - 依據：法條沒有明文要求撤下禁止期前已發布的內容；中選會 99.01.12 中選法字第0980007819號函釋（禁止期前立的民調看板）說個案審酌、作為與不作為都算，所以期間的重點是「不再發布」
-  - 凍結窗內不做的事：不改這三篇 zh（含錯字、補段，有急事先問哲宇）；不新增任何 2026 候選人或選情的民調引述（含孢子、選舉專頁、新文章）；不把這三篇重翻成新語言（`config/babel-hold.tsv` 已讓 babel-dispatch 在窗內自動跳過，所有機器 git pull 即生效）
-  - 11/17 前若 babel 把兩篇新版翻出來，譯本帶著民調表在禁止期前上線，可以；之後凍結
-  - 〈陳致中〉那份台中民調八項不齊，數字已在 2026-11-02 拿掉（zh＋十二語），不放回
-  - 工具：`python3 scripts/tools/election-poll-blackout.py --check` 看三篇與譯本的標記；`--strip` 保留給日後真的需要撤下時用
-- **Reference**: [scripts/tools/election-poll-blackout.py](../../scripts/tools/election-poll-blackout.py) / [config/babel-hold.tsv](../../config/babel-hold.tsv)
-
 ### 沈伯洋＋蔣萬安 EVOLVE — 11/28 開票後補結果，兩篇同一天同一把尺
 
 - **Type**: `EVOLVE`
@@ -440,23 +422,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 編輯室 2.5-R 還有一條沒做：第二節〈非核第一年，近五成的電靠燃氣〉偏面向巡禮，壓到三段以內、燈號對照搬到節首（見研究報告 §11 與審稿紀錄）
   - 研究者另發現〈台灣氣候危機與淨零轉型〉案 21 同意票數與核三 1 號機日期有誤，不在本條範圍，另修
 - **Reference**: [reports/research/2026-11/台灣與核能的討論.md](../../reports/research/2026-11/台灣與核能的討論.md)
-
-### 金馬獎 EVOLVE — 11/22 第 63 屆頒獎後補得獎結果
-
-- **Type**: `EVOLVE`
-- **Category**: Art
-- **Path**: knowledge/Art/金馬獎.md
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-11-02 by twmd-desk（〈金馬獎〉NEW 頒獎前上線，結構預留補段位置）
-- **Angle-expires**: 2026-11-30（頒獎後一週內補完，晚了就成舊聞）
-- **Notes**:
-  - 只改四處：H2「第 63 屆入圍最多的，是日本導演 SABU 的片」那一節（主要是最後一段）、30 秒概覽最後一句、description 最後一句、`lastVerified`。其餘段落不動
-  - tw-stack 那列 2019–2025 改成 2019–2026，2026 最佳劇情片的國別取官網影片頁「國家/地區」欄
-  - 以官網得獎頁 `goldenhorse.org.tw/awards/nw/?search_regist_year=2026` 的得獎列為準，中央社交叉；感言引語要對官方影片或兩家以上逐字一致
-  - 有政治新聞就照一手記一句，沒有就不寫；不預先揣測
-  - 設計細節：研究報告 [reports/research/2026-11/金馬獎.md](../../reports/research/2026-11/金馬獎.md) §6.6
-- **Reference**: [knowledge/Art/金馬獎.md](../../knowledge/Art/金馬獎.md)
 
 ### 中華職棒 EVOLVE — 貢獻者初稿已上線（PR #1948），還差開場人物、深度與圖
 
