@@ -1,15 +1,15 @@
 ---
 title: 'Biodiversidad'
-description: 'Taiwán, con solo el 0.025% de la superficie global, alberga más de 50,000 especies y tiene una cobertura forestal del 60.71%, clasificada en el puesto 33 mundial.'
+description: 'Una isla que ocupa apenas el 0.025 % de la superficie terrestre mundial, registra más de 50 000 especies, con una proporción de mamíferos endémicos del 71 % y una cobertura forestal del 60.71 %, el doble del promedio global. Desde el nivel del mar hasta la cima principal del Yushan a 3952 metros, un gradiente ecológico vertical completo condensa zonas climáticas que van de lo tropical a lo subártico. Pero este punto caliente también esconde crisis: el gato leopardo queda solo unos 500 ejemplares, el leopardo nebuloso de Formosa ha sido declarado extinto, mientras que la espátula de cara negra pasó de 288 a 6162 individuos, escribiendo una historia de reversión del destino gracias a la conservación transfronteriza.'
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
     'Biodiversidad',
-    'especies endémicas',
-    'conservación biológica',
-    'ecosistemas',
-    'protección ambiental',
+    'Especies endémicas',
+    'Conservación biológica',
+    'Ecosistemas',
+    'Protección ambiental',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T03:36:43.746685+00:00'
+translatedAt: '2026-12-04T21:15:51.933750+00:00'
 ---
 
 # Biodiversidad
