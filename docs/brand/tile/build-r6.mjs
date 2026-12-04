@@ -1034,6 +1034,7 @@ export {
   bigWall,
   wallStats,
   DEFS_PAGE,
+  CUTS, // 12/04：讓 build-r6-q2.mjs 掛上第二輪的切法（不進 FILLS，可變主視覺與牆不受影響）
 };
 const DEFS_PAGE = K.DEFS;
 if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
