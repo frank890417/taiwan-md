@@ -1,18 +1,18 @@
 ---
-title: 'Taiwans Kuchen- und Gebäckkultur'
-description: 'Von der Fengyan-Gao des Lukang Yu Zhen Zhai aus dem Jahr 1877 bis zu Chen Yaoxuns Rot-Erde-Eigelbkruste, die in unter 30 Sekunden ausverkauft war – 150 Jahre geschichteter Geschichte taiwanischer Kuchen und Gebäcke.'
+title: 'Die taiwanische Gebäckkultur'
+description: 'Im Jahr 1877 eröffnete Yuzhenzhai in Lukang während der Guangxu-Ära der Qing-Dynastie; das Rezept für den Fengyan-Kuchen wurde über fünf Generationen hinweg in 148 Jahren weitergegeben. Von Shengang A-Ming, der Malzgebäck zu Taiyangbing (Sonnenkuchen) verbesserte, über die Verkleinerung und Würfelform des Ananas-Gebäcks von Ichifukudo während der japanischen Kolonialzeit bis hin zur Erfindung des Eigelb-Gebäcks durch Baoquen in Fengyuan. Wei Re Shan Qiu trieb mit heimischen Ananas eine 270 Hektar große Kontraktlandwirtschaft voran. Die Schichtkunst aus Ölteig und Mürbeteig ermöglichte den Verkauf von 400.000 Stück flüssigem Kern Gebäck pro Tag, sowie Han-Gebäck Gelato. Hinzu kommt das rote Erde Eigelb-Gebäck des Weltbrotmeisters, das innerhalb von weniger als dreißig Sekunden nach Verkaufsstart ausverkauft war. In 150 Jahren haben sich unzählige Gesichter gewandelt, doch die Schichten der Füllungen sind weitgehend gleich geblieben.'
 date: 2026-05-03
 category: 'Food'
 tags:
   [
     'Gebäck',
     'Han-Gebäck',
-    'Ananaskuchen',
-    'Eigelbkruste',
-    'Sonnenkuchen',
-    'Mittsommerfest',
-    'Mitbringsel',
-    'Blätterteig',
+    'Ananas-Kuchen',
+    'Eigelb-Gebäck',
+    'Taiyangbing',
+    'Mittherbstfest',
+    'Souvenirs',
+    'Mürbeteig',
     'Esskultur',
   ]
 subcategory: '烘焙與甜點'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-10T23:27:02+08:00'
+translatedAt: '2026-12-04T19:24:40.991402+00:00'
 ---
 
 # Taiwans Kuchen- und Gebäckkultur
