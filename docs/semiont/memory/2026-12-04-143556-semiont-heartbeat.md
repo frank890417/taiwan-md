@@ -14,17 +14,19 @@
 
 ## 404：整族規則寫得出來了
 
-`dashboard-alerts` 上 12-02 可解析 404 超過門檻那盞黃燈，4,821 筆裡 4,667 筆是語言碼貼兩次（`/frfr/people/...`），其中 4,614 筆 UA 是爬蟲，多為 Meta。當天資料有截斷旗標（達到 Cloudflare 查詢列數上限），數字是下限。進榜的 50 條合計 144 次，其餘散在名單外。實測正式站：進榜網址回 301，`/hihi/people/jay-chou` 這類名單外的回 404。
+`dashboard-alerts` 上 12-02 可解析 404 超過門檻那盞黃燈，4,821 筆裡 4,667 筆是語言碼貼兩次（`/frfr/people/...`），其中 4,614 筆 UA 是爬蟲，進榜前十條多為 Meta。當天資料有截斷旗標（達到 Cloudflare 查詢列數上限），數字是下限。進榜的 50 條合計 144 次，其餘散在名單外。實測正式站：進榜網址回 301，`/hihi/people/jay-chou` 這類名單外的回 404。
 
 10-13 的 `77a04707c` 寫過十二條整族規則又撤掉，理由是當時 GitHub Pages 不讀 `_redirects`。11-29 搬到 Cloudflare 之後這個理由消失了，沒有人回頭撿。`907a6d1ac1` 把規則放進 `scripts/core/lib/dup-lang-redirects.mjs`，由語言註冊表產生，只寫進 `public/_redirects`；順手擋掉帶 `*` 的規則流進 `config/redirects-generated.json`（那份給 Astro 當路由）。本機重跑產生器，JSON 與庫內版本沒有差異，新測試 3 條通過並掛進 `test:contracts`。
 
 來源沒找到。抽查的四個文章與首頁、sitemap、llms.txt、feed 沒有吐這種網址；兩個回 404 的網址各命中一次，是 404 頁本身的內容；`src/` 用兩個樣式搜拼接點，只看到已知的 `translatePath()` 類前綴函式，接不出中間沒斜線的形狀。執行期組出來的網址這種查法看不到。同一天 `scanner` 與 `unknown` 也各約 3,800、多數是爬蟲，`unknown` 的榜首本班沒看。
 
+爬蟲占多數的只有 11-28 與 12-02 兩個截斷日。帳本裡 11-22 到 11-27 這一族每天有 565 到 949 筆是瀏覽器 UA，他們靠 404 頁的前端導向接住，現在改由伺服器直接轉。
+
 部署驗收：`907a6d1ac1` 的部署、Engineering contracts、Python tests 三條都成功。14:53 用名單外網址打正式站，`/hihi/people/jay-chou`、`/vivi/economy/nhi-finances`、`/koko/people/jay-chou`、`/enen/` 與一個不存在的德文路徑都回 301 到單一語言碼，`/koko/people/jay-chou` 跟到底是 200；反例 `/enenglish/x` 仍回 404。要退回就 revert 這一個提交。
 
 ## 巡邏與其他
 
-`ci-main-health.sh` 回 17 條 workflow、main 上 RED 0。開著的 PR 是 #2125、#2117、#2078，上午維護班照 OBSERVER-QUEUE #132（已決）留著。#2091 等明早 mouhouse 的維護班。本班沒重跑資料刷新（06:07 早班跑過），沒碰 CONSCIOUSNESS。收官時工作樹出現另一個正在跑的工作留下的三個未提交改動（孢子收割與用語趨勢兩份 pipeline、一份 routine prompt），本班沒碰、沒提交。
+`ci-main-health.sh` 回 17 條 workflow、main 上 RED 0。開著的 PR 是 #2125、#2117、#2078，上午維護班照 OBSERVER-QUEUE #132（已決）留著。#2091 等明早 mouhouse 的維護班。本班沒重跑資料刷新（06:07 早班跑過），沒碰 CONSCIOUSNESS。收官時工作樹出現另一個正在跑的工作留下的四個未提交改動（孢子收割與用語趨勢兩份 pipeline、兩份 routine prompt），本班沒碰、沒提交。
 
 ## 載入照實記
 
@@ -70,8 +72,17 @@ BECOME、HEARTBEAT、MEMORY-PIPELINE 讀全檔；wake-context 分頁讀到 `wake
 
 本 session 新 handoff：
 
-- [ ] pending（收件：`twmd-data-refresh-am`，12-06，讀得到 `reports/404-monitor/latest.json`）`907a6d1ac1` 部署後第一個完整日的 `duplicated-lang-prefix` 應接近零，警報 `cf-404-resolvable` 跟著熄；沒降就看帳本列的日期是否涵蓋部署後
-- [ ] pending（低優先，收件：self-evolve 班）`duplicated-lang-prefix` 的來源未明；逐條的資料驅動條目現在跟整族規則重複，可考慮從 `ALLOWED_FAMILIES` 拿掉
+- [ ] pending（收件：`twmd-data-refresh-am`，讀得到 `reports/404-monitor/latest.json`）帳本列名比收集日落後約兩天，看列名 12-05 的那一列：`907a6d1ac1` 之後 `duplicated-lang-prefix` 應接近零，警報 `cf-404-resolvable` 跟著熄
+- [ ] pending（收件：self-evolve 班）`duplicated-lang-prefix` 的來源未明；線索是 11-22 到 11-27 每天數百筆瀏覽器 UA。逐條的資料驅動條目現在跟整族規則重複，可考慮從 `ALLOWED_FAMILIES` 拿掉
+
+收官複核補回上午兩班漏抄的項目：
+
+- [ ] pending（收件：babel 班，低優先）日文 5 篇譯本的 lifeTree 是中文原文（puma-shen、jay-chou、hou-hsiao-hsien、tsmc-morris-chang、deserts-chang-and-anpu），站上目前不渲染
+- [ ] pending（收件：rewrite／maintainer／查核班）〈台灣無人機產業〉第 122 行掛錯的 [^18]、en〈盧秀燕〉三種拼法
+- [ ] pending（收件：rewrite／maintainer 班，12-31 前）《Taiwan Today》引用存檔、CONTRIBUTING 佔位信箱
+- [ ] pending（收件：有真人的班）手機語言鈕顯示「HI」、簡報 P33 軸標籤
+- [ ] pending（收件：Chrome 連得上的 spore-harvest 班）補看 `/activity/replies` 與 `/activity` 11-29 06:44 之後的列、#177 登入視角 `add-metrics`、#178 X 數字
+- [x] ~~pending（下一班 maintainer）`6 57` 不是分岔，別凍 babel 手合~~ retired：本班收官時本機與 origin/main 是 0／0
 
 ## Beat 5 — 反芻
 
