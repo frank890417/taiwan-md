@@ -761,6 +761,46 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   .article-card.is-row .article-card-rowmeta .article-card-stat svg {
     opacity: 0.8;
   }
+  /* row 版的手機排版（2026-12-04）：原本一列擠在同一行，390 寬時左邊的標籤（查證狀態約 116px）
+   * 跟右邊的引用、時間、日期（約 84px）都不縮，標題被擠到 21px、只剩一個字（正式站十三個主題頁都中，
+   * 主題頁顧問抓到、在 taiwan.md/people/ 重量確認）。手機改兩行：標題獨佔第一行（最多兩行字），
+   * 第二行左標籤、右數字。有縮圖的列（首頁延伸閱讀）由 HallBook.astro 自己排，這裡權重比它低、不影響。 */
+  @media (max-width: 768px) {
+    .article-card.is-row {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: 0.6rem;
+      row-gap: 0.3rem;
+    }
+    .article-card.is-row .article-card-body {
+      grid-column: 1 / -1;
+      grid-row: 1;
+      min-width: 0;
+    }
+    .article-card.is-row .article-card-title {
+      -webkit-line-clamp: 2;
+    }
+    .article-card.is-row .article-card-pillgroup {
+      grid-column: 1;
+      grid-row: 2;
+      margin-top: 0;
+    }
+    .article-card.is-row .article-card-rowmeta {
+      grid-column: 2;
+      grid-row: 2;
+      justify-self: start;
+    }
+    .article-card.is-row .article-card-rowmeta > * {
+      margin-top: 0;
+    }
+    /* 沒有標籤也沒有縮圖的列：數字從最左邊開始，不留空欄的間距 */
+    .article-card.is-row:not(
+        :has(.article-card-pillgroup, .article-card-rowthumb)
+      )
+      .article-card-rowmeta {
+      grid-column: 1 / -1;
+    }
+  }
 
   /* === Detailed variant — 時序列 (/latest) 卡片：框 + pill + serif 標題 + 完整描述 + tags + 引用/閱讀 footer + 右側 16:10 縮圖 ===
    * 縮圖固定比例（200×125 / 手機 96×96）貼齊頂部，不隨卡片高度直伸 —
