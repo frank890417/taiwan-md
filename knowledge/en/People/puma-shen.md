@@ -288,6 +288,16 @@ lifeTree:
       label: 'A two-hour televised debate with Chiang Wan-an'
       scene: "Co-hosted by TVBS and SET, with each candidate asking the other four cross-examination questions. Afterward the Taiwan FactCheck Center published eleven fact-check reports on the two men's statements."
       sources: ['^16', '^181']
+    - id: election-2026
+      year: 2026
+      month: 11
+      day: 28
+      age: 44
+      type: event
+      theme: scholar-public
+      label: 'Defeat in the Taipei mayoral election'
+      scene: 'Puma Shen received 664,586 votes, 45.69%, and lost to Chiang Wan-an. At about 7:50 that evening he spoke at his campaign headquarters, conceded, and said he had called to congratulate his opponent.'
+      sources: ['^186', '^188']
 sporeLinks:
   - id: 47
     platform: 'threads'
@@ -300,7 +310,7 @@ sporeLinks:
 curation: incubating
 curationReason: unverified
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: '4cc6a7c0'
 sourceContentHash: 'sha256:b43736aa4e6fcbc1'
 sourceBodyHash: 'sha256:1cc5266e5fcd69be'
 translatedAt: '2026-12-04T00:51:13+08:00'
