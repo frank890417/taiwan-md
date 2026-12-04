@@ -6,7 +6,12 @@ display:
   china: 底層邏輯
 etymology:
   origin: 指事物運作的基礎原理，有時會被誤用為形容詞來描述「社會底層者的思考方式」。
-notes: 來源：caris-events/invade (CC0)
+notes: |
+  被讀成「底層的人怎麼想」不是個案：2026-11-03 Threads 一則介紹用語保存計畫的貼文底下，就有讀者以為它在講「底層的人」，另一位讀者回說是書名，原本的提問者也說自己是看別人這樣用才這樣理解。
+  中國商業媒體 2019 年已在用，例：投資界 2019-10-28 轉載微信公眾號「深幾度」的文章寫「其底層邏輯也完全相反」。「書名」那條線索（常被提到的是一本以此為名的商業書）本輪沒有對到出版資料，不寫書名與年份。
 sources:
   - https://github.com/caris-events/invade
+  - https://news.pedaily.cn/201910/447806.shtml
+  - https://www.threads.com/@66.koreantranslator/post/DfRovfhnzD_
 added: 2026-03-30
+updated: '2026-12-04'

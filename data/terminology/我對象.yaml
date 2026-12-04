@@ -1,0 +1,34 @@
+id: 我對象
+category: daily
+subcategory: 人際
+fork_type: E
+auto_convert: false # 「對象」台灣也用（找對象、交往對象），不能做找字取代
+display:
+  taiwan: 男朋友 / 女朋友 / 另一半
+  china: 我對象
+etymology:
+  origin: 用「對象」直接稱呼自己正在交往的伴侶，例如「我對象」；「處對象」則是談戀愛。維基詞典把「處對象」標為主要用於中國大陸的口語。「對象」這個義項教育部辭典也有收（戀愛的另一半），台灣也說「找對象」「有對象了嗎」，差在台灣講自己的伴，日常多半直接說男朋友、女朋友、另一半。
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  example: 中國口語：「我對象下班來接我。」台灣多半說：「我男朋友下班來接我。」
+  note: 「對象」本身不是中國用語：台灣也說找對象、交往對象、結婚對象，差在拿它當稱呼。
+status: stable
+notes: |
+  誠信標註（台灣本有型部分命中）：教育部《重編國語辭典修訂本》「對象」有「戀愛的另一半」義項，台灣媒體也寫「尋找對象」（TVBS 2026）。
+  本庫「脫單」條的台灣說法也列了「交到對象」。所以這一條只收「拿對象當稱呼」這個用法，不收整個詞。
+  台灣日常直稱自己的伴多說男朋友、女朋友，是哲宇 2026-12-04 的觀察；目前還沒有語料或台灣網友討論的原文佐證，見下方欠條。
+  「主要用於中國大陸」的地區標註來自維基詞典的「處對象」條；北方、東北口語的說法本輪沒有一手原文，不寫。粵語也有「你有對象未啊？」的說法，不是中國獨有。
+pending_verification:
+  question: 台灣日常用「對象」直接稱呼自己的伴，比例跟「男朋友、女朋友」差多少？
+  needs: 找語料庫頻率，或 PTT、Dcard 上台灣網友討論「我對象」「處對象」的原文。
+  opened: '2026-12-04'
+sources:
+  - https://dict.revised.moe.edu.tw/dictView.jsp?ID=48186
+  - https://www.moedict.tw/對象
+  - https://jyutdictionary.com/dictionary/entry/對象
+  - https://zh.wiktionary.org/wiki/處對象
+  - https://news.tvbs.com.tw/life/3156194
+  - https://www.threads.com/@66.koreantranslator/post/DfRovfhnzD_
+added: '2026-12-04'
+updated: '2026-12-04'
