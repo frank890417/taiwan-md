@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-04T15:03:31+08:00",
-    "zhCommitHead": "c43b7982fc",
+    "lastUpdated": "2026-12-04T16:07:59+08:00",
+    "zhCommitHead": "3970d495e4",
     "totalZh": 1200,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1200,
-        "fresh": 1191,
-        "stale": 5,
+        "fresh": 1192,
+        "stale": 4,
         "metadata_stale": 4,
         "missing": 0,
         "orphan": 0
@@ -26556,8 +26556,8 @@
           "sourceContentHash": "sha256:010590ee74615f9e",
           "sourceBodyHash": "sha256:5305a5360e454941",
           "translatedAt": "2026-12-04T11:02:15+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "3970d495",
+          "translationLastModified": "2026-12-04T15:03:31+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 52365,
@@ -56436,20 +56436,18 @@
         "id": {
           "path": "id/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "21cf7bc167",
-          "sourceContentHash": "sha256:2c219e346ff9d935",
-          "sourceBodyHash": "sha256:be88d712b2f83b31",
-          "translatedAt": "2026-12-02T11:20:10.241698+00:00",
+          "sourceCommitSha": "43e4f0bd21",
+          "sourceContentHash": "sha256:4d9178ed213c2c69",
+          "sourceBodyHash": "sha256:6af5218200c9be2b",
+          "translatedAt": "2026-12-04T07:12:54.867301+00:00",
           "translationLastCommit": "f887f081",
           "translationLastModified": "2026-12-02T20:53:36+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 27994,
+          "bytes": 32043,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+59 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/transportation-system.md",
