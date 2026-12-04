@@ -209,6 +209,45 @@ const rimg = (k: string, alt = '', lazy = true, cls = '') => {
   const r = rs(k);
   return `<img src="${r.src}" width="${r.w}" height="${r.h}" alt="${alt}"${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}/>`;
 };
+// 〈花磚怎麼燒出來〉六個步驟：圖由 build-brand-v3.mjs 的 steps-* 場景燒出，圖說只寫產線真的做的事
+const FIRE_STEPS = [
+  {
+    k: 'steps-1-line',
+    t: '線稿',
+    c: '程式照每片磚在牆上的座標挑出花樣，四片交會處補上角花。白線之後會凸起成凸線。',
+    alt: '深灰底上的白色線稿，四片磚的花樣與台灣島輪廓',
+  },
+  {
+    k: 'steps-2-color',
+    t: '原色',
+    c: '每塊色面填進釉組的原色，凸線一律是奶白。',
+    alt: '四片磚填上飽和的原色：酒紅、奶白、草綠',
+  },
+  {
+    k: 'steps-3-dull',
+    t: '降彩',
+    c: '每個顏色在 OKLab 色彩空間裡往調暗後的色票移一半（DULL＝0.5），明度、彩度、色相一起內插。',
+    alt: '同樣四片磚，顏色調暗了一半',
+  },
+  {
+    k: 'steps-4-relief',
+    t: '凸線',
+    c: 'three.js 依線稿把凸線抬高、算出法線，磚與磚之間留出磚縫。這時每塊顏色仍是均勻的一片。',
+    alt: '四片立體的磁磚，凸線隆起，色面平整均勻',
+  },
+  {
+    k: 'steps-5-glaze',
+    t: '上釉',
+    c: '釉在凸線邊上變薄、在低處積厚，帶著流向、細釉粒、淡淡的開片與橘皮般的起伏。',
+    alt: '上了釉的四片磚，色面有深淺與光澤',
+  },
+  {
+    k: 'steps-6-fired',
+    t: '燒成',
+    c: '最後加上正常燒製的瑕疵：凸線粗細不一、色釉稍微偏出線外、零星鐵點，磚面也燒得微微翹曲。',
+    alt: '燒成的四片磚，凸線略有歪斜，釉面帶細小瑕疵',
+  },
+];
 // 花磚牆滿版：渲染圖四周有一圈留白，CSS 放大 8% 裁掉；寬螢幕給 4800 寬的版本
 const wallImg = (alt: string, eager = false) =>
   `<img class="b-wall-img" src="${rs('wall-2400').src}" srcset="${rs('wall-2400').src} 2400w, ${rs('wall-4800').src} 4800w" sizes="100vw" width="2400" height="960" alt="${alt}"${eager ? '' : ' loading="lazy" decoding="async"'}/>`;
@@ -766,6 +805,43 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               </figcaption>
             </figure>
             <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>花磚怎麼燒出來</h3>
+            <p>同一塊 2 × 2，從線稿到燒成的六個步驟。</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              《萬花磚》的每一片磚都從同一條產線燒出來。下面六張拍的是牆上同一塊
+              2 × 2：前三步是平面的貼圖，後三步在 three.js
+              裡算出凸線、釉面與燒製的痕跡。
+            </p>
+            <ol class="b-steps">
+              {
+                FIRE_STEPS.map((s, i) => (
+                  <li class="b-step">
+                    <img
+                      src={rs(s.k).src}
+                      width={rs(s.k).w}
+                      height={rs(s.k).h}
+                      alt={s.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <p class="b-step-cap">
+                      <span class="b-step-no">
+                        {String(i + 1).padStart(2, '0')}
+                      </span>
+                      <strong>{s.t}</strong>
+                      {s.c}
+                    </p>
+                  </li>
+                ))
+              }
+            </ol>
           </div>
         </div>
 
@@ -2173,7 +2249,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <figure class="b-mock">
               <div class="b-slide">
                 <div class="b-wall b-slide-wall" set:html={wallImg('')} />
-                <div class="b-slide-card">
+                <div class="b-slide-sheet">
                   <span
                     class="b-slide-lk"
                     set:html={tileLockupSvg({
@@ -2240,7 +2316,6 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               </p>
               <ul>
                 <li>Fork 的站沿用版型、圖示、地形行的產生方式</li>
-                <li>用 docs/brand/tile/ 替自己的土地生一片花磚</li>
                 <li>頁尾或 README 寫「Built on Taiwan.md」並連回來</li>
               </ul>
             </div>
@@ -2252,8 +2327,18 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
                 <li>暗示官方、背書或合作</li>
                 <li>商品、募款、選舉或政治宣傳</li>
                 <li>修改後仍叫 Taiwan.md</li>
+                <li>
+                  在 Taiwan.md 以外使用花磚產生器或花磚圖，包括 fork
+                  出去的站與商業產品
+                </li>
               </ul>
               <p class="b-small">
+                花磚產生器與花磚圖：先到
+                <a href="https://cheyuwu.com" rel="noopener">cheyuwu.com</a>
+                聯繫作者吳哲宇（授權見 docs/brand/tile/NOTICE.md）。
+              </p>
+              <p class="b-small">
+                Taiwan.md 名稱與其他品牌使用：
                 <a href="mailto:taiwanmd@monoame.com">taiwanmd@monoame.com</a>
               </p>
             </div>
@@ -2265,7 +2350,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <h3>分支品牌列</h3>
             <p>
               給 fork
-              的站放在最上方或頁尾。用自己的花磚時，島換成那塊土地的輪廓。
+              的站放在最上方或頁尾。想用花磚產生器做自己的標誌，先徵得作者吳哲宇同意（cheyuwu.com）。
             </p>
           </div>
           <div class="b-blk-body">
@@ -2730,6 +2815,44 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     max-width: 720px;
   }
   /* 01 緣起與概念：段落間的配圖（12/04 21:37 哲宇：「這裡都沒有圖，幫我穿插適合可以用的」；21:43「裡面要放好看的，不要放以前的醜的階段進度」→ 只放 v1.0 新燒的渲染） */
+  .b-steps {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 2.25rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+    max-width: 960px;
+  }
+  .b-step img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-step-cap {
+    margin: 0.65rem 0 0;
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: var(--b-ink-2);
+  }
+  .b-step-cap strong {
+    color: var(--b-ink);
+    margin-right: 0.4em;
+  }
+  .b-step-no {
+    font-variant-numeric: tabular-nums;
+    color: var(--b-ink-3, var(--b-ink-2));
+    margin-right: 0.5em;
+  }
+  @media (max-width: 720px) {
+    .b-steps {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem 0.9rem;
+    }
+    .b-step-cap {
+      font-size: 0.8rem;
+    }
+  }
   .b-ofig {
     max-width: 720px;
     margin: 2rem 0 2.25rem;
@@ -2899,6 +3022,8 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   }
   .b-render {
     overflow: hidden;
+    flex-direction: column;
+    align-items: stretch;
   }
   .b-render :global(img) {
     display: block;
@@ -3742,7 +3867,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   .b-slide-wall :global(.b-wall-img) {
     transform: scale(1.3);
   }
-  .b-slide-card {
+  .b-slide-sheet {
     position: absolute;
     left: 6%;
     top: 11%;

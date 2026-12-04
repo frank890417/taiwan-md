@@ -573,6 +573,160 @@
     ]
   },
   {
+    "key": "steps-line",
+    "flat": "steps-height",
+    "w": 1200,
+    "h": 1200,
+    "out": [
+      {
+        "file": "steps-1-line.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "steps-color",
+    "flat": "steps-raw-color",
+    "w": 1200,
+    "h": 1200,
+    "out": [
+      {
+        "file": "steps-2-color.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "steps-dull",
+    "flat": "steps-color",
+    "w": 1200,
+    "h": 1200,
+    "out": [
+      {
+        "file": "steps-3-dull.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "steps-relief",
+    "cols": 2,
+    "rows": 2,
+    "ppt": 1024,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 200,
+    "map": 4096,
+    "w": 1200,
+    "h": 1200,
+    "tex": "steps",
+    "whole": true,
+    "height": "steps-height",
+    "line": "#f7f1e3",
+    "cams": [
+      {
+        "ortho": [100, 100],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1200, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "steps-4-relief.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "steps-glaze",
+    "cols": 2,
+    "rows": 2,
+    "ppt": 1024,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 200,
+    "map": 4096,
+    "w": 1200,
+    "h": 1200,
+    "tex": "steps",
+    "whole": true,
+    "height": "steps-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": false,
+    "cams": [
+      {
+        "ortho": [100, 100],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1200, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "steps-5-glaze.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "steps-fired",
+    "cols": 2,
+    "rows": 2,
+    "ppt": 1024,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 200,
+    "map": 4096,
+    "w": 1200,
+    "h": 1200,
+    "tex": "steps",
+    "whole": true,
+    "height": "steps-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "ortho": [100, 100],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1200, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "steps-6-fired.webp",
+        "fmt": "webp",
+        "q": 0.9,
+        "w": 800
+      }
+    ]
+  },
+  {
     "key": "cat-history",
     "tex": "cat-history",
     "line": "#f7f1e3",

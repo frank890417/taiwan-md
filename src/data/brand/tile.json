@@ -510,6 +510,36 @@
       "w": 1600,
       "h": 1000
     },
+    "steps-1-line": {
+      "src": "/brand/tile/render/steps-1-line.webp",
+      "w": 800,
+      "h": 800
+    },
+    "steps-2-color": {
+      "src": "/brand/tile/render/steps-2-color.webp",
+      "w": 800,
+      "h": 800
+    },
+    "steps-3-dull": {
+      "src": "/brand/tile/render/steps-3-dull.webp",
+      "w": 800,
+      "h": 800
+    },
+    "steps-4-relief": {
+      "src": "/brand/tile/render/steps-4-relief.webp",
+      "w": 800,
+      "h": 800
+    },
+    "steps-5-glaze": {
+      "src": "/brand/tile/render/steps-5-glaze.webp",
+      "w": 800,
+      "h": 800
+    },
+    "steps-6-fired": {
+      "src": "/brand/tile/render/steps-6-fired.webp",
+      "w": 800,
+      "h": 800
+    },
     "cat-history": {
       "src": "/brand/tile/render/cat-history.webp",
       "w": 512,

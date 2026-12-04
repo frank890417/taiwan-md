@@ -108,9 +108,14 @@ const comp = (tiles, cols) => {
 const CLOSE = { i0: 2, j0: 0, w: 9, h: 5 }; // 跟 r6/render.html 的近看同一塊
 // 手冊第一章的 4×4（12/04 21:3x 哲宇：「這邊可以先放一片漂亮的4x4萬花磚」）：從同一面 20×8 牆截一塊，八種釉色都在、含一片島磚
 const PANEL = { i0: 13, j0: 1, w: 4, h: 4 };
+// PANEL 正中那一朵角花（牆上第 15 欄、第 3 列的交會）
 const JUNCTION = { i0: 14, j0: 2, w: 2, h: 2 };
+// JUNCTION 右上那片奶白磚（藍色四瓣花）
 const FLAW = { i0: 15, j0: 2, w: 1, h: 1 };
-const FIELD = { i0: 1, j0: 2, w: 8, h: 6 }; // 牆的左半，跟 PANEL 不重疊 // JUNCTION 右上那片奶白磚（藍色四瓣花） // PANEL 正中那一朵角花（牆上第 15 欄、第 3 列的交會）
+// 牆的左半，跟 PANEL 不重疊
+const FIELD = { i0: 1, j0: 2, w: 8, h: 6 };
+// 手冊〈花磚怎麼燒出來〉：PANEL 左上的 2×2（酒紅磚、兩片奶白磚、島），六個步驟都拍這一塊
+const STEPS = { i0: 13, j0: 1, w: 2, h: 2 };
 const T = {};
 T['mark-light-color'] = tileTexture(spec(LIGHT), 'color');
 T['mark-dark-color'] = tileTexture(spec(DARK), 'color');
@@ -512,6 +517,55 @@ const SCENES = [
     out: [{ file: 'field.webp', fmt: 'webp', q: 0.88, w: 1600 }],
   },
 ];
+// 手冊第一章〈花磚怎麼燒出來〉（12/04 21:4x 哲宇：「花磚手冊裡面提到演算法的時候可以加一個section說明花磚怎麼燒出來跟拆分階段的圖說明～」）
+// 同一塊 2×2 的六個步驟，每一步都是產線上真的有的中間產物：
+//   1 線稿＝高度圖貼圖、2 原色＝上釉前的顏色貼圖、3 降彩＝DULL 之後的顏色貼圖（前三步是平面，flat：瀏覽器直接把貼圖畫成圖）
+//   4 凸線＝three.js 只吃顏色與高度（不開 gv）、5 上釉＝gv 2 不加瑕疵、6 燒成＝gv 2＋瑕疵（跟其他渲染同一套 MAT）
+const STEP_FLAT = (key, flat, file) => ({
+  key,
+  flat,
+  w: 1200,
+  h: 1200,
+  out: [{ file, fmt: 'webp', q: 0.9, w: 800 }],
+});
+const STEP_3D = (key, file, mat) => ({
+  key,
+  cols: STEPS.w,
+  rows: STEPS.h,
+  ppt: 1024,
+  seg: 256,
+  gap: 1.6,
+  grout: true,
+  shadow: 200,
+  map: 4096,
+  w: 1200,
+  h: 1200,
+  tex: 'steps',
+  whole: true,
+  height: 'steps-height',
+  line: glaze(CREAM),
+  ...mat,
+  cams: [
+    {
+      ortho: [100, 100],
+      pos: [0, 600, 0],
+      up: [0, 0, -1],
+      look: [0, 0, 0],
+      near: 100,
+      far: 1200,
+      vp: [0, 0, 1200, 1200],
+    },
+  ],
+  out: [{ file, fmt: 'webp', q: 0.9, w: 800 }],
+});
+SCENES.push(
+  STEP_FLAT('steps-line', 'steps-height', 'steps-1-line.webp'),
+  STEP_FLAT('steps-color', 'steps-raw-color', 'steps-2-color.webp'),
+  STEP_FLAT('steps-dull', 'steps-color', 'steps-3-dull.webp'),
+  STEP_3D('steps-relief', 'steps-4-relief.webp', {}),
+  STEP_3D('steps-glaze', 'steps-5-glaze.webp', { gv: 2, flaws: false }),
+  STEP_3D('steps-fired', 'steps-6-fired.webp', MAT),
+);
 // 主題磚（12/04 15:57 哲宇：「先把首頁的十三大主題，每個主題各燒一塊方形的花磚給他們」）
 // 一片一個場景，正上方正交、透明底，跟標誌母片同一套設定；seed 讓每片的斑駁落在不同位置（r6/glaze.js 的 T0）。
 // 首頁卡片顯示約 96 px，只存 256 與 512 兩個尺寸。
@@ -784,3 +838,10 @@ console.log('手冊第一章 4×4 貼圖 3 張');
 blockTex('junction', (mode) => bigWall({ ...JUNCTION, mode, ppt: 1024 }));
 blockTex('flaw', (mode) => bigWall({ ...FLAW, mode, ppt: 2048 }));
 blockTex('field', (mode) => bigWall({ ...FIELD, mode, ppt: 640 }));
+// 〈花磚怎麼燒出來〉的貼圖：一樣放最後。另存一張上釉前的顏色（第 2 步），其餘跟其他場景同一套
+blockTex('steps', (mode) => bigWall({ ...STEPS, mode, ppt: 1024 }));
+fs.writeFileSync(
+  path.join(TEX, 'steps-raw-color.svg'),
+  bigWall({ ...STEPS, mode: 'color', ppt: 1024 }),
+);
+console.log('手冊〈花磚怎麼燒出來〉貼圖 4 張');

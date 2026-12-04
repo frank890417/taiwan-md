@@ -339,5 +339,35 @@
     "ms": 13510,
     "stats": null,
     "files": ["field.webp"]
+  },
+  "steps-line": {
+    "hash": "3cf6331c43689ff5",
+    "files": ["steps-1-line.webp"]
+  },
+  "steps-color": {
+    "hash": "8989fd939401cda4",
+    "files": ["steps-2-color.webp"]
+  },
+  "steps-dull": {
+    "hash": "733c670fcc3d3809",
+    "files": ["steps-3-dull.webp"]
+  },
+  "steps-relief": {
+    "hash": "c8418e8b94601db4",
+    "ms": 340,
+    "stats": null,
+    "files": ["steps-4-relief.webp"]
+  },
+  "steps-glaze": {
+    "hash": "f8ae54643e67030b",
+    "ms": 2380,
+    "stats": null,
+    "files": ["steps-5-glaze.webp"]
+  },
+  "steps-fired": {
+    "hash": "72efcadb6ea36b97",
+    "ms": 2787,
+    "stats": null,
+    "files": ["steps-6-fired.webp"]
   }
 }

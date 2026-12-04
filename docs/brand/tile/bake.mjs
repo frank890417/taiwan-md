@@ -41,7 +41,9 @@ const hashOf = (sc) => {
   const h = crypto.createHash('sha1');
   h.update(JSON.stringify(sc));
   h.update(glazeSrc);
-  for (const n of [sc.tex + '-color', sc.tex + '-fill', sc.height])
+  for (const n of sc.flat
+    ? [sc.flat]
+    : [sc.tex + '-color', sc.tex + '-fill', sc.height])
     h.update(texOf(n));
   return h.digest('hex').slice(0, 16);
 };
@@ -93,11 +95,51 @@ const b = await chromium.launch({
 const logs = [];
 const t0 = Date.now();
 fs.mkdirSync(OUT, { recursive: true });
+// 平面的場景（flat：手冊〈花磚怎麼燒出來〉前三步）：貼圖本身就是那一步的樣子，
+// 用瀏覽器把 SVG 畫到 canvas 再存檔，不進 three.js。three.js 讀貼圖也是同一個瀏覽器畫的。
+for (const sc of todo.filter((s) => s.flat)) {
+  const page = await b.newPage();
+  await page.goto(`http://127.0.0.1:${port}/brand/bake.html?only=__none__`);
+  for (const o of sc.out) {
+    const url = await page.evaluate(
+      async ({ src, W, H, o }) => {
+        const img = new Image();
+        img.src = src;
+        await img.decode();
+        const c = document.createElement('canvas');
+        c.width = W;
+        c.height = H;
+        c.getContext('2d').drawImage(img, 0, 0, W, H);
+        const w = o.w || W,
+          h = Math.round((H * w) / W);
+        const d = document.createElement('canvas');
+        d.width = w;
+        d.height = h;
+        const x = d.getContext('2d');
+        x.imageSmoothingQuality = 'high';
+        x.drawImage(c, 0, 0, w, h);
+        return d.toDataURL(
+          o.fmt === 'png' ? 'image/png' : 'image/webp',
+          o.q || 0.9,
+        );
+      },
+      { src: `tex/${sc.flat}.svg`, W: sc.w, H: sc.h, o },
+    );
+    fs.writeFileSync(
+      path.join(OUT, o.file),
+      Buffer.from(url.split(',')[1], 'base64'),
+    );
+  }
+  manifest[sc.key] = { hash: hashOf(sc), files: sc.out.map((o) => o.file) };
+  console.log(`  ${sc.key}：平面 ${sc.out.length} 檔`);
+  await page.close();
+}
+const gl = todo.filter((s) => !s.flat);
 // 一頁最多 6 個場景：每個場景開一個 WebGL，瀏覽器同時只留約 16 個，
 // 超過時最早的會被丟掉、截出來是一片白（12/04 一次烘 22 個時實際發生過）。
 const CHUNK = 6;
-for (let ci = 0; ci < todo.length; ci += CHUNK) {
-  const chunk = todo.slice(ci, ci + CHUNK);
+for (let ci = 0; ci < gl.length; ci += CHUNK) {
+  const chunk = gl.slice(ci, ci + CHUNK);
   logs.length = 0;
   // 每批開新頁、截完關掉，上一批的 WebGL 不會留到下一批
   const page = await b.newPage({ viewport: { width: 1400, height: 900 } });
