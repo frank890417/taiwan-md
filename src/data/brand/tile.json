@@ -674,11 +674,6 @@
       "src": "/brand/tile/render/hub-politics.webp",
       "w": 1600,
       "h": 800
-    },
-    "home-green": {
-      "src": "/brand/tile/render/home-green.webp",
-      "w": 1600,
-      "h": 1600
     }
   },
   "downloads": [

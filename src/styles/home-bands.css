@@ -36,44 +36,6 @@
   --band-bg: var(--surface-band-sage);
 }
 
-/* 十三主題的色帶鋪花磚牆（2026-12-04 識別 v3）。18:5x 哲宇：「首頁的綠色背景我也想要做一塊
- * 整個幾乎都是綠色的花磚牆變體」。牆是大牆的文法換成臺灣青的深淺，只有標誌磚的島留著釉白與奶油黃
- * （docs/brand/tile/lib/family-wall.mjs 的 greenBlock）。燒的是可以一直往外接的一塊（8×8 片、
- * 1600 px 見方），重複鋪滿；標題和十三片磚放在白紙卡上，跟主題頁 header 同一套做法。 */
-.home-band--tile {
-  --band-bg: #2d6a5a;
-  background-image: url('/brand/tile/render/home-green.webp');
-  background-repeat: repeat;
-  background-position: center top;
-  background-size: 800px auto;
-}
-
-/* 白卡四周都要露出牆：上下留一排磚以上、左右至少一片磚寬（第一版卡片撐滿全寬，牆只剩上下兩條） */
-.home-band--tile .home-section {
-  margin-block: clamp(2.5rem, 8vw, 7rem);
-}
-
-/* 首頁樣板把 .home-wrap 撐到 --container-wide（.home-page--wide .home-wrap，寫在樣板裡、排在這支後面），
- * 選擇器要多一級才蓋得過 */
-.home-band.home-band--tile .home-wrap {
-  max-width: min(
-    var(--container-wide),
-    calc(100% - 2 * clamp(1rem, 7vw, 7rem))
-  );
-  padding: clamp(1.1rem, 3vw, 2.5rem) clamp(1rem, 3vw, 2.5rem);
-  border-radius: 2px;
-  background: var(--color-surface);
-  box-shadow:
-    0 1px 2px rgb(0 0 0 / 0.12),
-    0 28px 56px -28px rgb(0 0 0 / 0.5);
-}
-
-@media (max-width: 600px) {
-  .home-band--tile {
-    background-size: 560px auto;
-  }
-}
-
 .home-band--mist {
   --band-bg: var(--surface-band-mist);
 }

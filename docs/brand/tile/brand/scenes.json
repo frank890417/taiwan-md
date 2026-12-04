@@ -1347,44 +1347,5 @@
         "q": 0.84
       }
     ]
-  },
-  {
-    "key": "home-green",
-    "tex": "home-green",
-    "height": "home-green-height",
-    "cols": 10,
-    "rows": 10,
-    "ppt": 400,
-    "seg": 12,
-    "disp": false,
-    "gap": 1.6,
-    "grout": true,
-    "shadow": 600,
-    "map": 4096,
-    "w": 1600,
-    "h": 1600,
-    "whole": true,
-    "seed": 401,
-    "line": "#bde1d6",
-    "gv": 2,
-    "flaws": true,
-    "cams": [
-      {
-        "ortho": [400, 400],
-        "pos": [0, 600, 0],
-        "up": [0, 0, -1],
-        "look": [0, 0, 0],
-        "near": 100,
-        "far": 1200,
-        "vp": [0, 0, 1600, 1600]
-      }
-    ],
-    "out": [
-      {
-        "file": "home-green.webp",
-        "fmt": "webp",
-        "q": 0.84
-      }
-    ]
   }
 ]

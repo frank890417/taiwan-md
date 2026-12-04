@@ -41,7 +41,7 @@ import {
   categoryTile,
 } from './lib/category-tiles.mjs';
 import { MOTIFS } from './lib/motifs.mjs';
-import { categoryBlock, greenBlock, familyLine } from './lib/family-wall.mjs';
+import { categoryBlock, familyLine } from './lib/family-wall.mjs';
 import { CRAFT } from './lib/motifs-craft.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -378,7 +378,7 @@ CATEGORY_ORDER.forEach((s, k) =>
 // 同色系的變體牆（12/04 18:44 哲宇：「我是說用類別的做變體，整片都是那個類別的顏色～」；
 // 18:5x：「首頁的綠色背景我也想要做一塊整個幾乎都是綠色的花磚牆變體」）。lib/family-wall.mjs。
 // 燒的是「可以一直往外接」的一塊：外圈多燒一片，正交相機只取中間，網頁上用 background-repeat 鋪。
-// 主題頁 header 用 hub-<slug>（8×4，每片 200 px）；首頁十三主題的色帶用 home-green（8×8）。
+// 主題頁 header 用 hub-<slug>（8×4，每片 200 px）。首頁的綠牆（home-green）20:03 他說「首頁不要綠色牆」，不燒。
 const BLOCK_PX = 200;
 const block = (key, cols, rows, lineKey, seed, out) => ({
   key,
@@ -418,11 +418,6 @@ CATEGORY_ORDER.forEach((s, k) =>
       { file: `hub-${s}.webp`, fmt: 'webp', q: 0.84 },
     ]),
   ),
-);
-SCENES.push(
-  block('home-green', 8, 8, 'qing', 401, [
-    { file: 'home-green.webp', fmt: 'webp', q: 0.84 },
-  ]),
 );
 fs.writeFileSync(
   path.join(HERE, 'brand/scenes.json'),
@@ -624,7 +619,4 @@ for (const s of CATEGORY_ORDER)
   blockTex(`hub-${s}`, (mode) =>
     categoryBlock(s, { cols: 8, rows: 4, margin: 1, mode, ppt: 400 }),
   );
-blockTex('home-green', (mode) =>
-  greenBlock({ cols: 8, rows: 8, margin: 1, mode, ppt: 400 }),
-);
-console.log(`同色系的牆貼圖 ${(CATEGORY_ORDER.length + 1) * 3} 張`);
+console.log(`同色系的牆貼圖 ${CATEGORY_ORDER.length * 3} 張`);

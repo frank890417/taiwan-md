@@ -4,10 +4,11 @@
 // 同色系的變體牆（2026-12-04）
 //   18:44 哲宇看主題頁 header 的第二版（共用的彩色大牆當底）：「我是說用類別的做變體，整片都是那個類別的顏色～」
 //   18:5x：「首頁的綠色背景我也想要做一塊整個幾乎都是綠色的花磚牆變體」
+//   20:03：「首頁不要綠色牆」「然後文章主題頁都用同深色底色試試」
 //
 // 一個釉族一組深淺（五階＋釉白），兩種牆：
-//   categoryBlock(slug)：主題頁 header 的底。每一片都是那個主題的磚，換深淺當變體，2×2 一循環。
-//   greenBlock()：首頁淡竹青色帶的底。大牆的規則照舊（標誌磚每隔四片、中心花八種輪），
+//   categoryBlock(slug)：主題頁 header 的底。每一片都是那個主題的磚，底一律最深那一階，花分兩種明暗棋盤輪。
+//   greenBlock()：（首頁沒用上，留著當紀錄、不燒）首頁淡竹青色帶的底。大牆的規則照舊（標誌磚每隔四片、中心花八種輪），
 //     釉底全換成臺灣青的深淺；只有標誌磚的島留著釉白與奶油黃，所以是「幾乎」都是綠色。
 // 兩種都是「可以一直往外接」的一塊：規則只看格子座標，每條規則的周期都整除塊的大小，
 // 網頁上用 background-repeat 鋪滿，色帶多高多寬都接得上。
@@ -108,7 +109,8 @@ const grid = (cols, rows, margin, cellAt) =>
     ),
   );
 
-// 主題頁：(偶,偶) 深底、(奇,奇) 中底、(奇,偶) 粉底、(偶,奇) 淺底。2×2 一循環，塊的寬高要是偶數。
+// 主題頁：底一律最深那一階，花亮、柔兩種棋盤輪（2×2 一循環，塊的寬高要是偶數）。
+// 前一版（c776ffee98）底分四種深淺輪：(偶,偶) 深、(奇,奇) 中、(奇,偶) 粉、(偶,奇) 淺，花在淺底上壓暗。
 export function categoryBlock(
   slug,
   { cols = 8, rows = 4, margin = 0, mode = 'page', ppt } = {},
@@ -118,14 +120,11 @@ export function categoryBlock(
   const s = ladder(key),
     F = flowers(s);
   const base = categoryCell(slug);
-  // 四種上法：深底亮花、中底亮花、中淺底暗花、淺底暗花
   const order = [
-    monoCell(base, s[0], monoOf(token, 0.56, 0.9)),
-    monoCell(base, s[1], monoOf(token, 0.62, 0.92)),
-    monoCell(base, s[2], monoOf(token, 0.3, 0.54)),
-    monoCell(base, s[3], monoOf(token, 0.34, 0.64)),
+    monoCell(base, s[0], monoOf(token, 0.58, 0.92)),
+    monoCell(base, s[0], monoOf(token, 0.48, 0.8)),
   ];
-  const at = (i, j) => order[mod(i + j, 2) === 0 ? mod(i, 2) : 2 + mod(j, 2)];
+  const at = (i, j) => order[mod(i + j, 2)];
   return wallSvg({
     cols: cols + 2 * margin,
     rows: rows + 2 * margin,
