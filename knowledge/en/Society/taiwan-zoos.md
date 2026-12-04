@@ -124,7 +124,7 @@ The importance of Xpark is not its beauty, but rather that it brings the questio
 
 This is also the biggest difference between X_park and the Aquarium. The Aquarium is located by the sea, like a destination that requires a dedicated trip; Xpark is located next to HSR, shopping malls, hotels, and cinemas, acting as one stop in an urban consumption route. Both can provide marine education, but their conceptions of "time" are completely different: one asks you to dedicate a whole day to the sea, while the other fits the sea into a half-day itinerary.
 
-> **📍 Extended Guide**: If you want to use Xpark as a "penguin itinerary" to learn about species like Magellanic, African, and Little Blue penguins in the馆, please refer to [Penguin Encyclopedia: Xpark Penguin Deep Dive](https://penguin.penchan.co/guides/xpark/). This article does not repeat that guide but places Xpark within the map of Taiwan's zoos.
+> **📍 Extended Guide**: If you want to use Xpark as a "penguin itinerary" to learn about the Magellanic and king penguins it keeps, please refer to [Penguin Encyclopedia: Xpark Penguin Deep Dive](https://penguin.penchan.co/guides/xpark/). This article does not repeat that guide but places Xpark within the map of Taiwan's zoos.
 
 Hualien's Far Eastern Ocean Park and New Taipei's Yehliu Ocean World are the older lines of Taiwan's marine exhibitions. Far Eastern opened in 2002, with its 51-hectare mountain-and-sea park combining dolphins, sea lions, amusement facilities, and hotels; Yehliu opened in 1981 and is an established marine world on the North Coast, still remembered by many for its marine theater and aquarium displays.
 
