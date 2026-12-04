@@ -124,16 +124,16 @@ const flowTargets = [
   >
     <div class="mb-6 text-center">
       <h2
-        class="mb-3 text-[1.5rem] font-light leading-tight text-[#f4f0ea] max-[480px]:text-[1.2rem]"
-        style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+        class="organism-title mb-3 text-[1.5rem] font-light leading-tight text-[#f4f0ea] max-[480px]:text-[1.2rem]"
+        style="font-family: var(--font-quote);"
       >
         {t('home.organism.heading')}
       </h2>
       {
         body && (
           <p
-            class="mx-auto max-w-[640px] text-[0.95rem] leading-[1.7] text-[#f4f0ea]/65 max-[480px]:text-[0.88rem]"
-            style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+            class="organism-lead mx-auto max-w-[640px] text-[0.95rem] font-normal leading-[1.7] text-[#f4f0ea]/65 max-[480px]:text-[0.88rem]"
+            style="font-family: var(--font-reading);"
           >
             {body}
           </p>
@@ -316,8 +316,8 @@ const flowTargets = [
     {/* CTA */}
     <p class="text-center">
       <span
-        class="inline-flex items-center gap-1 text-[0.95rem] font-medium text-[#4fd1b0] transition-all duration-300 group-hover:gap-2"
-        style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+        class="inline-flex items-center gap-1 text-[0.95rem] font-semibold text-[#4fd1b0] transition-all duration-300 group-hover:gap-2"
+        style="font-family: var(--font-interface);"
       >
         {t('home.organism.cta')}
       </span>
