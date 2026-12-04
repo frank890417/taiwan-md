@@ -1,32 +1,28 @@
 ---
-title: 'Chien-Ming Wang : parti du collège Jianxing, son sinker a fait gagner les Yankees pendant deux saisons'
-description: "Né en 1980 à Tainan, Chien-Ming Wang est le lanceur le plus emblématique de l'histoire du baseball taïwanais aux États-Unis. Élève du collège Jianxing de Tainan, il fait ses débuts en Major League en 2005. En 2006, avec 19 victoires et 6 défaites, il termine à égalité avec Santana comme meilleur lanceur de la Ligue américaine au nombre de victoires, une première pour un Asiatique ; en 2007, il signe encore 19 victoires et 7 défaites. Après une blessure en course sur base en juin 2008, sa carrière bascule. En 2018 sort le documentaire Late Life: The Chien-Ming Wang Story ; en 2023 au WBC et en 2024 au WBSC Premier12, il devient entraîneur de l'enclos des releveurs de l'équipe de Chinese Taipei."
+title: 'Wang Chien-ming : du collège Jianxing, son sinker a mené les Yankees à deux saisons victorieuses'
+description: "Le lanceur droitier parti pour les États-Unis depuis le collège Jianxing de Tainan a fait ses débuts en Ligue majeure avec les Yankees de New York en 2005. En 2006, avec un bilan de 19 victoires pour 6 défaites, il a partagé le titre de leader des victoires de la Ligue américaine avec Santana, devenant le premier lanceur asiatique à remporter ce titre dans l'histoire de la MLB. Il a également décroché la première victoire d'un lanceur asiatique en séries éliminatoires de la MLB lors de la série de division. En 2007, il a de nouveau affiché 19 victoires pour 7 défaites et a été sélectionné parmi les 100 personnalités les plus influentes par le magazine Time. Après une entorse à la cheville droite en courant les bases en juin 2008, sa carrière a basculé. En 2016, à 36 ans, il est revenu en Ligue majeure. En 2024, en tant que coach des lanceurs de l'équipe de Chinese Taipei, il a participé au titre au tournoi Premier 12, parcourant ainsi un parcours en quatre actes : sommet, blessure, retour, transmission."
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '體育'
 tags:
   [
-    'sport',
-    'baseball',
-    'MLB',
+    'Sport',
+    'Baseball',
+    'Ligue majeure de baseball',
     'Yankees',
-    'lanceur taïwanais aux États-Unis',
-    'équipe de Chinese Taipei',
+    'Lanceur parti aux États-Unis',
+    'Chinese Taipei',
   ]
-readingTime: 9
-# design_rationale:
-#   why_this_hook: "從『並列勝投王』而非『亞軍』切入，這個細節的精確度代表了王建民整個職業生涯的質感：他不是第二，他是並列第一，只是台灣媒體報錯了。"
-#   whats_excluded: "各球隊小聯盟細節；薪資合約數字；商業代言完整列表"
-#   where_it_hedges: "麥當勞球員卡套卡張數細節以「成套發行」表述，非具體數字"
+subcategory: '體育'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-07
 lastHumanReview: true
-featured: false
+readingTime: 9
 translatedFrom: 'People/王建民.md'
-sourceCommitSha: '0f8fae0ae'
-sourceContentHash: 'sha256:88ba1e028cceec90'
-sourceBodyHash: 'sha256:d72e85599f59782f'
-translatedAt: '2026-05-20T05:08:34+08:00'
+sourceCommitSha: 'a68b05946f'
+sourceContentHash: 'sha256:6e820d74f0971c6c'
+sourceBodyHash: 'sha256:a28d05a823931c55'
+translatedAt: '2026-12-04T00:25:47.597053+00:00'
 ---
 
 # Chien-Ming Wang : parti du collège Jianxing, son sinker a fait gagner les Yankees pendant deux saisons
@@ -97,27 +93,27 @@ Le 14 décembre 2018, le documentaire _Late Life: The Chien-Ming Wang Story_, r�
 
 Le cœur du documentaire n’est pas un cadre narratif héroïque conventionnel, mais cet « après » englouti par l’aura du sommet. Le fait même qu’un lanceur ayant approché les plus hauts niveaux choisisse de continuer à lancer après les blessures constitue la réponse.
 
-## 2023-2024 : entraîneur de l’enclos des releveurs de Chinese Taipei
+## 2023-2024 : Entraîneur des lanceurs de l'équipe de Taïwan
 
-Lors de la Classique mondiale de baseball 2023 (WBC), Chien-Ming Wang devient entraîneur de l’enclos des releveurs de l’équipe de Chinese Taipei.[^5] Pendant le camp d’entraînement, il monte lui-même au monticule pour alimenter les frappeurs à l’entraînement, plaisant après coup sur le fait qu’il avait « mal partout ».
+Lors de la Classique mondiale de baseball 2023 (WBC), Wang Chien-ming a occupé le poste d'entraîneur des lanceurs de l'équipe de Taïwan.[^5] Pendant le stage de préparation, il est personnellement monté sur le monticule pour lancer aux frappeurs afin de les aider à s'entraîner, et a plaisanté après coup en disant avoir « mal partout ».
 
-En 2024, lors du WBSC Premier12, Chien-Ming Wang reprend ce rôle d’entraîneur de l’enclos des releveurs de Chinese Taipei. Aux côtés du manager Tseng Hao-chu, de l’entraîneur principal et des receveurs Kao Chih-kang, des entraîneurs des frappeurs Peng Cheng-min et Lin Yueh-ping, il fait partie d’un encadrement que les médias qualifient de « staff d’entraîneurs héroïque ».[^5] Cette édition du Premier12 voit Chinese Taipei remporter le titre, premier championnat mondial senior de l’histoire du baseball taïwanais. La fonction de Wang comme entraîneur de l’enclos des releveurs est l’un des éléments en coulisses de ce résultat historique.
+Lors du Premier12 2024 de la WBSC, Wang Chien-ming a de nouveau officié comme entraîneur des lanceurs de l'équipe de Taïwan, aux côtés du manager Tseng Hao-chu, du coach principal et entraîneur des receveurs Kao Chih-kang, et des entraîneurs des frappeurs Peng Cheng-min et Lin Yueh-ping, formant ce que les médias ont surnommé le « staff d'entraîneurs héros ».[^5] Lors de cette édition, l'équipe de Taïwan a remporté le titre de champion, une première dans l'histoire du baseball taïwanais pour une compétition mondiale senior ; le rôle d'entraîneur des lanceurs de Wang Chien-ming a été l'un des éléments clés en coulisses de ce résultat historique.
 
-Du lanceur partant à 19 victoires aperçu sur les télévisions des breakfast shops jusqu’à la silhouette de l’entraîneur de l’enclos des releveurs de Chinese Taipei près du monticule, le rôle de Chien-Ming Wang a changé, mais la distance entre lui et le baseball taïwanais n’a jamais changé.
+Du lanceur partant aux 19 victoires que l'on suivait sur les téléviseurs des breakfast shops, à la silhouette de l'entraîneur des lanceurs de l'équipe de Taïwan se tenant aux côtés du monticule, le rôle de Wang Chien-ming a changé, mais sa distance avec le baseball taïwanais, elle, est restée inchangée.
 
-**Formule courante → lecture plus précise** : Chien-Ming Wang est souvent présenté comme un « lanceur tragique dont la carrière s’est terminée après une blessure en course sur base en 2008 ». Une lecture plus précise serait toutefois la suivante : il est **l’un des rares joueurs taïwanais passés par les États-Unis à être revenu deux fois en Major League après une blessure, puis à s’être reconverti comme entraîneur de Chinese Taipei et à avoir participé à une équipe championne**. Sa carrière n’est pas une courbe de « chute linéaire après l’apogée », mais une trajectoire complète en quatre temps : sommet, blessure, retour, transmission. Dans l’histoire des joueurs taïwanais partis aux États-Unis, l’intégrité de cette trajectoire est rare.
+**Lecture commune → Lecture plus précise** : Wang Chien-ming est souvent présenté comme « le lanceur tragique dont la carrière s'est terminée après une blessure sur les bases en 2008 ». Une lecture plus précise serait : il fait partie des **rares joueurs taïwanais aux États-Unis à être revenus deux fois dans les Ligues majeures après leur blessure, avant de se reconvertir en entraîneur de l'équipe de Taïwan et de participer à une équipe championne**. Sa carrière n'est pas une courbe « sommet puis chute vertigineuse », mais une trajectoire complète en quatre actes : « sommet, blessure, retour, transmission » ; une telle plénitude de parcours est rare dans l'histoire du baseball taïwanais aux États-Unis.
 
-> 🎙️ **Note du curateur** : L’expression « breakfast-shop lineup » n’était à l’origine qu’un surnom de supporteurs, mais elle saisissait avec exactitude la relation entre Chien-Ming Wang et Taïwan en 2006-2007 : non pas une admiration unilatérale des supporteurs pour une vedette, mais un rituel réciproque. La structure temporelle des matins taïwanais a brièvement été réorganisée par le cycle de titularisation d’un lanceur de l’autre côté du Pacifique.
+> 🎙️ **Note du curateur** : L'expression « breakfast shop lineup » (打線 des breakfast shops) n'était au départ qu'un surnom de fans, mais elle saisit avec justesse la relation entre Wang Chien-ming et Taïwan en 2006-2007 : non pas une admiration unilatérale des fans pour une star, mais un rituel bilatéral. La structure temporelle des matins taïwanais a été brièvement réorganisée autour du cycle de départ d'un lanceur de l'autre côté du Pacifique.
 >
-> L’histoire des cartes McDonald’s dit encore mieux que les 19 victoires elles-mêmes la singularité de cette époque. Le menu petit-déjeuner d’une marque étrangère devient dans les rues de Taïwan un vecteur de culture baseball grâce à un lanceur gaucher de Tainan. Cette superposition entre commerce, affect et nation a ensuite été difficile à reproduire avec d’autres athlètes.
+> L'histoire des cartes de joueurs McDonald's en dit plus sur la singularité de cette époque que les 19 victoires elles-mêmes. Un menu petit-déjeuner d'une marque étrangère est devenu, grâce à un lanceur droitier de Tainan, un vecteur de transmission de la culture baseball dans les rues de Taïwan. Cette superposition « commerce × émotion × nation » est difficile à reproduire chez d'autres athlètes par la suite.
 >
-> La course sur base du 15 juin 2008 est l’un des « petits événements aux grandes conséquences » les plus discutés de l’histoire du baseball. Un geste normal de course sur base a changé tout le reste de la carrière d’un lanceur. Mais Chien-Ming Wang n’a pas laissé cette journée le définir : son retour de 2016, le documentaire de 2018 et sa place dans le staff champion du Premier12 2024 sont les réponses qu’il a continué d’écrire.
+> Le passage sur les bases du 15 juin 2008 compte parmi les « petits événements aux grandes conséquences » les plus discutés de l'histoire du baseball. Un geste de course sur les bases des plus ordinaires a changé le reste de la carrière d'un lanceur. Mais Wang Chien-ming n'a pas laissé ce jour le définir : son retour en 2016, le documentaire de 2018, son rôle au sein du staff champion du Premier12 2024 sont les réponses qu'il continue d'écrire.
 
-Après Chen Wei-yin, la présence en Major League des lanceurs taïwanais passés par les États-Unis a hérité de la possibilité ouverte par Chien-Ming Wang : celle qu’un lanceur asiatique puisse survivre dans l’AL East. Mais dans le récit du baseball taïwanais, la place de Wang dépasse celle d’un prédécesseur technique. Il est le point de détonation qui a porté l’engouement national pour le baseball taïwanais à son plus haut niveau historique. Cette chaleur s’est ensuite transformée en attention durable pour des lanceurs partis aux États-Unis comme [Chen Wei-yin](/fr/people/chen-wei-yin-mlb-pitcher/) et [Hong-Chih Kuo](/fr/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), puis en résonance nationale lors de la nuit du titre au Premier12.
+La présence de lanceurs taïwanais aux États-Unis après Chen Wei-yin a hérité de la possibilité qu'a ouverte Wang Chien-ming : « un lanceur asiatique peut survivre dans la AL East ». Mais la place de Wang Chien-ming dans le récit du baseball taïwanais dépasse celle de simple précurseur technique : il est le point de bascule qui a propulsé l'engouement national pour le baseball à un sommet historique ; cet engouement s'est ensuite mué en un suivi soutenu des lanceurs taïwanais aux États-Unis comme [Chen Wei-yin](/fr/people/chen-wei-yin-mlb-pitcher/) et [Kuo Hong-chih](/fr/people/hong-chih-kuo-taiwanese-left-handed-pitcher/), et en une résonance nationale lors de la nuit du titre au Premier12.
 
-Du collège Jianxing de Tainan au Yankee Stadium, de la seconde de l’entorse en course sur base aux Royals de Kansas City, du documentaire _Late Life_ au rôle d’entraîneur de l’enclos des releveurs de Chinese Taipei, la carrière de Chien-Ming Wang est une ligne qui se prolonge malgré plusieurs oscillations, et non l’histoire d’un seul pic. La série de noms de l’alignement que les grands-mères des breakfast shops connaissaient par cœur est désormais une empreinte fixe de la mémoire du baseball taïwanais ; et devant cette série de noms se tient un lanceur gaucher de Tainan, parti du collège Jianxing, dont le sinker a fait gagner les Yankees pendant deux saisons, et qui a ensuite continué à rester au bord du terrain.
+Du collège Jianxing de Tainan au Yankee Stadium, en passant par la seconde de la blessure sur les bases, les Royals de Kansas City, le documentaire _Late Life_, jusqu'au poste d'entraîneur des lanceurs de l'équipe de Taïwan, la carrière de Wang Chien-ming est une ligne qui se prolonge malgré de multiples hauts et bas, non pas une histoire à sommet unique. La liste des noms de la lineup que les grand-mères des breakfast shops récitaient est désormais une marque fixe de la mémoire du baseball taïwanais ; et celui qui se tient au premier rang de cette liste, c'est un lanceur droitier parti du collège Jianxing, dont la sinker a fait gagner deux saisons aux Yankees, et qui continue de rester au bord du terrain.
 
-**Lectures complémentaires** : [Chien-Ming Wang — Wikipédia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Bande-annonce du documentaire _Late Life: The Chien-Ming Wang Story_](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision : ces années où nous étions tous fous de Chien-Ming Wang](https://www.sportsv.net/articles/72833)
+**Lectures complémentaires** : [Wang Chien-ming — Wikipédia](<https://zh.wikipedia.org/zh-tw/王建民_(棒球運動員)>) ｜ [Bande-annonce du documentaire _Late Life : Wang Chien-ming_](https://www.youtube.com/watch?v=ko-AxGU_D5s) ｜ [Sports Vision : ces années où nous étions tous fous de Wang Chien-ming](https://www.sportsv.net/articles/72833)
 
 ## Références
 
