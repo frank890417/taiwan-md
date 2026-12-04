@@ -15,6 +15,17 @@
  *   - 分類色只上圖示與比例條，字一律用 --color-ink／--color-ink-soft（分類色在白底
  *     有幾個對比不到 4.5:1）。不用漸層底。
  *
+ * 2026-12-04 識別 v3：小圖示換成主題磚（《萬花磚》為十三大主題各燒的一片，
+ * 產生器在 docs/brand/tile，/brand 第 07 節有全套）。哲宇 16:26 說這一區的 UI/UX 要
+ * 跟著更新、不要把磚塞進原本的格子裡；18:3x 並排兩版（A 磚放大、字在磚下；B 磚嵌在
+ * 格子左邊），他選 A：「這張比較好看」。所以格子拿掉框，磚就是格子的主體：
+ *
+ *   - 磚佔滿欄寬、正方形、四角小圓、底下一點陰影，像一片貼在牆上的磚；滑過時磚浮起一點。
+ *   - 磚下是主題名、說明、篇數與比例條，跟原本一樣。磚是裝飾（alt 空白），連結的
+ *     無障礙標籤照舊。
+ *   - 圖用預先燒好的 256 與 512 兩種尺寸（public/brand/tile/render/cat-*），延遲載入。
+ *   - 欄數與總覽格佔幾格照舊（5／4／3／2 欄，每個寬度都沒有殘列）。
+ *
  * 13 個主題的連結、順序、追蹤標記（data-ga-section="category_grid"、
  * data-ga-label={分類代碼}）與無障礙標籤都跟原本的 CategoryGrid 一樣，前後數據接得上。
  * 篇數的算法也是同一個（數 knowledge/ 底下的檔）。CategoryGrid 本身沒有動，
@@ -22,13 +33,12 @@
  *
  * 注意：class 名字不要帶 card（dark-polish.css 的全站規則會在深色下鋪底）。
  */
-import Icon from '../Icon.astro';
 import {
   useTranslations,
   getLangFromUrl,
   useTranslatedPath,
 } from '../../i18n/utils';
-import { categoryIcons, icons, iconSvg } from '../../icons/taiwan-icons.mjs';
+import { categoryIcons, iconSvg } from '../../icons/taiwan-icons.mjs';
 import { getCategoryConfigs } from '../../utils/categoryConfig';
 import { countCategoryArticles, countRecentByCategory } from './home-data';
 import { formatCount, useHomeT } from './home-i18n';
@@ -44,9 +54,8 @@ const configs = getCategoryConfigs(t) as Record<
 
 const categories = Object.entries(categoryIcons)
   .filter(([slug]) => slug !== 'about')
-  .map(([slug, icon]) => ({
+  .map(([slug]) => ({
     slug,
-    icon: icon as keyof typeof icons,
     name: configs[slug]?.name,
     description: configs[slug]?.description,
     count: countCategoryArticles(lang, slug),
@@ -59,6 +68,8 @@ const recentTotal = recent
   ? categories.reduce((sum, c) => sum + (recent[c.slug] || 0), 0)
   : 0;
 const arrow = iconSvg('arrow');
+// 主題磚：識別 v3《萬花磚》為十三大主題各燒的一片（docs/brand/tile，/brand 第 07 節）
+const TILE = '/brand/tile/render/cat-';
 ---
 
 <ul class="topic-index" aria-label={t('CategoryGrid.aria-section')}>
@@ -92,24 +103,34 @@ const arrow = iconSvg('arrow');
           data-ga-label={c.slug}
           aria-label={`${t('CategoryGrid.aria-explore')} ${c.name}${t('CategoryGrid.aria-explore-suffix')}`}
         >
-          <span class="topic-head">
-            <span class="topic-icon" aria-hidden="true">
-              <Icon name={c.icon} />
+          <img
+            class="topic-glaze"
+            src={`${TILE}${c.slug}-256.webp`}
+            srcset={`${TILE}${c.slug}-256.webp 256w, ${TILE}${c.slug}.webp 512w`}
+            sizes="(max-width: 600px) 45vw, (max-width: 900px) 30vw, 240px"
+            width="256"
+            height="256"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="topic-body">
+            <span class="topic-head">
+              <span class="topic-name">{c.name}</span>
             </span>
-            <span class="topic-name">{c.name}</span>
-          </span>
-          {c.description && <span class="topic-desc">{c.description}</span>}
-          <span class="topic-foot">
-            <span class="topic-count" dir="auto">
-              <span class="topic-num">{formatCount(c.count, lang)}</span>
-              <span class="topic-unit">
-                {c.count === 1
-                  ? t('CategoryGrid.article')
-                  : t('CategoryGrid.articles')}
+            {c.description && <span class="topic-desc">{c.description}</span>}
+            <span class="topic-foot">
+              <span class="topic-count" dir="auto">
+                <span class="topic-num">{formatCount(c.count, lang)}</span>
+                <span class="topic-unit">
+                  {c.count === 1
+                    ? t('CategoryGrid.article')
+                    : t('CategoryGrid.articles')}
+                </span>
               </span>
-            </span>
-            <span class="topic-bar" aria-hidden="true">
-              <i />
+              <span class="topic-bar" aria-hidden="true">
+                <i />
+              </span>
             </span>
           </span>
         </a>
@@ -121,10 +142,6 @@ const arrow = iconSvg('arrow');
 <style>
   .topic-index {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    /* 每格同樣大小：所有列等高（手機兩欄時改回各列自己的高度，見檔尾） */
-    grid-auto-rows: 1fr;
-    gap: 0.75rem;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -136,7 +153,6 @@ const arrow = iconSvg('arrow');
 
   /* ── 總覽格：不加框，像一段放在格子裡的引言 ── */
   .topic-index > .topic-sum {
-    grid-column: span 2;
     flex-direction: column;
     justify-content: flex-start;
     padding-block-start: 0.35rem;
@@ -171,42 +187,43 @@ const arrow = iconSvg('arrow');
     transform: scaleX(-1);
   }
 
-  /* ── 主題格：圖示、名稱、篇數一行，說明，底下一條比例條 ── */
+  /* ── 主題格：一片主題磚、主題名、說明、篇數與比例條 ── */
   .topic-tile {
     position: relative;
     display: flex;
     flex: 1;
-    flex-direction: column;
-    gap: 0.55rem;
     min-width: 0;
-    border: 1px solid var(--home-rule);
-    border-radius: var(--radius-chip);
-    background: var(--color-surface);
-    padding: 0.9rem 1.05rem 1rem;
     font-family: var(--font-interface);
     color: var(--color-ink);
     text-decoration: none;
+  }
+  /* 磚：方形、四角小圓、底下一點陰影，像一片真的貼在牆上的磚 */
+  .topic-glaze {
+    display: block;
+    flex: 0 0 auto;
+    height: auto;
+    aspect-ratio: 1;
+    border-radius: 3px;
+    background: var(--home-rule);
+    box-shadow:
+      0 1px 1px rgb(0 0 0 / 0.08),
+      0 8px 18px -10px rgb(0 0 0 / 0.35);
     transition:
-      border-color 0.2s ease,
-      background-color 0.2s ease,
-      box-shadow 0.2s ease;
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+  .topic-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.45rem;
+    min-width: 0;
   }
   .topic-head {
     display: flex;
     align-items: center;
     gap: 0.6rem;
     min-width: 0;
-  }
-  .topic-icon {
-    display: inline-grid;
-    place-items: center;
-    flex: 0 0 auto;
-    width: 1.9rem;
-    height: 1.9rem;
-    border-radius: 9px;
-    background: color-mix(in srgb, var(--topic) 10%, transparent);
-    font-size: 1rem;
-    color: var(--topic);
   }
   .topic-name {
     flex: 1;
@@ -266,30 +283,47 @@ const arrow = iconSvg('arrow');
     min-width: 4px;
     border-radius: inherit;
     background: var(--topic);
-    transition: filter 0.2s ease;
+  }
+  .topic-tile:hover .topic-glaze {
+    transform: translateY(-3px);
+    box-shadow:
+      0 2px 2px rgb(0 0 0 / 0.08),
+      0 16px 26px -12px rgb(0 0 0 / 0.45);
   }
 
-  .topic-tile:hover {
-    border-color: color-mix(in srgb, var(--topic) 45%, var(--home-rule));
-    background: color-mix(in srgb, var(--topic) 4%, var(--color-surface));
-    box-shadow: var(--shadow-soft);
-    color: var(--color-ink);
+  /* ── 磚放大在上，字在磚下，不加框（全站連結的底線也拿掉） ── */
+  .topic-index {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+  }
+  .topic-index > .topic-sum {
+    grid-column: span 2;
+  }
+  .topic-index .topic-tile {
+    flex-direction: column;
+    gap: 0.8rem;
+    border: 0;
+  }
+  .topic-index .topic-glaze {
+    width: 100%;
+  }
+  .topic-index .topic-tile:hover .topic-name {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
   }
 
   /* 分類色是為亮底調的深色；深色模式往字色靠，才看得清楚 */
   :global(:root[data-theme='dark']) .topic-tile {
     --topic-dark: color-mix(in srgb, var(--topic) 45%, var(--color-ink));
   }
-  :global(:root[data-theme='dark']) .topic-icon {
-    background: color-mix(in srgb, var(--topic-dark) 16%, transparent);
-    color: var(--topic-dark);
-  }
   :global(:root[data-theme='dark']) .topic-bar i {
     background: var(--topic-dark);
   }
-  :global(:root[data-theme='dark']) .topic-tile:hover {
-    border-color: color-mix(in srgb, var(--topic-dark) 45%, var(--home-rule));
-    background: color-mix(in srgb, var(--topic-dark) 6%, var(--color-surface));
+  :global(:root[data-theme='dark']) .topic-glaze {
+    box-shadow:
+      0 1px 1px rgb(0 0 0 / 0.3),
+      0 10px 22px -10px rgb(0 0 0 / 0.7);
   }
 
   @media (max-width: 1180px) {
@@ -311,8 +345,7 @@ const arrow = iconSvg('arrow');
   @media (max-width: 600px) {
     .topic-index {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-auto-rows: auto;
-      gap: 0.5rem;
+      gap: 1.25rem 0.75rem;
     }
     .topic-index > .topic-sum {
       grid-column: span 1;
@@ -321,21 +354,6 @@ const arrow = iconSvg('arrow');
     }
     .topic-sum-unit {
       font-size: 0.84rem;
-    }
-    .topic-tile {
-      gap: 0.45rem;
-      padding: 0.8rem 0.85rem 0.85rem;
-    }
-    .topic-head {
-      gap: 0.5rem;
-    }
-    .topic-icon {
-      width: 1.6rem;
-      height: 1.6rem;
-      font-size: 0.9rem;
-    }
-    .topic-foot {
-      gap: 0.55rem;
     }
     .topic-name {
       font-size: 0.95rem;
