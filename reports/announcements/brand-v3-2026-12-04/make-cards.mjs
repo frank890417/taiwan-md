@@ -214,7 +214,7 @@ async function buildCards(grab) {
          .work h2 span{font-family:'Newsreader',serif;font-weight:400;font-style:italic;font-size:32px;
            letter-spacing:0;color:#007864}
          .work p{margin-top:12px;font-size:32px;font-weight:400;line-height:1.5;color:#3a4a50}
-         .work b{font-weight:700;color:#13222a;margin:0 -.5em}
+         .work b{font-weight:700;color:#13222a}
          .wall{position:absolute;left:0;bottom:0;width:${W}px;height:${wallH}px;object-fit:cover;display:block}`,
       ),
     });
