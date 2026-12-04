@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Taiwan.md 識別 v3：預先渲染</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        background: #888;
+      }
+      canvas {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 0 0 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import { renderScenes } from '../r6/glaze.js';
+      const all = await (await fetch('scenes.json')).json();
+      const only = new URLSearchParams(location.search).get('only');
+      const list = only
+        ? all.filter((s) => only.split(',').includes(s.key))
+        : all;
+      for (const s of list) {
+        const c = document.createElement('canvas');
+        c.id = 'c-' + s.key;
+        c.width = s.w;
+        c.height = s.h;
+        document.body.append(c);
+      }
+      renderScenes(list, 'tex/');
+    </script>
+  </body>
+</html>

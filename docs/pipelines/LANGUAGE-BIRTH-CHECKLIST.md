@@ -3,9 +3,9 @@ title: 'LANGUAGE-BIRTH-CHECKLIST'
 description: '新語言誕生 pipeline — 選址→scaffold→模型校準→P0 內容批→介面與路由→啟用 flip→出生後驗證 7 stage + 四層完整度 hard gate（v2.2）'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.3'
-last_updated: 2026-09-18
-last_session: '2026-09-18-083954-semiont-heartbeat（Stage 0 選址：CF 邊緣請求升正式第三源、CTR 預測算分母膨脹——EXP-pt／vi 判定後的方法論回寫）'
+current_version: 'v2.4'
+last_updated: 2026-12-04
+last_session: '2026-12-03-104101-deck-open-slide（Stage 4 補子分類對照表這一步：ar／ru／de 出生時漏掉，外語麵包屑與分類首頁標題露中文）'
 sister_docs:
   - 'TRANSLATION-PIPELINE.md'
   - 'SQUEEZE-MODELS-MAX-PIPELINE.md'
@@ -162,6 +162,7 @@ upstream_canonical:
 - [ ] Key 數對齊驗證（防 ko 1,743 keys 空洞重演）——見下方 §驗證指令
 - [ ] `src/pages/{lang}/` 路由目錄：現狀為複製既有語言目錄（以 `src/pages/en/` 實際內容為準）。**已知結構債**：每語一份實體目錄在 10 語時代不可維護，去複製化（動態 `[lang]` 路由或腳本化產生）是巴別塔結構進化項，評估紀錄在 2026-07-18 報告 §三個結構性進化項
 - [ ] Header 語言切換、nav、`getLangSwitchPath`（LangMapRegistry uniform 2-step，加語言 = registry 一行）確認自動 derive
+- [ ] **子分類對照表 [`src/data/subcategory-i18n.json`](../../src/data/subcategory-i18n.json) 加 `{lang}` 欄**（v2.4）：每個中文子分類鍵都要有新語言的名稱。它不在 `src/i18n/` 裡，上面的 bundle 對賬抓不到；缺欄時文章麵包屑少子分類那一格，分類首頁的分組標題直接露中文。ar／ru（2026-07-25）與 de（2026-09-05）出生時都漏了這一步，三欄一直空到 2026-12-04 才補上。翻譯先讀該語言的 `docs/editorial/per-language/TRANSLATION-{lang}.md`，兩岸、原住民族、殖民、威權這類鍵要反譯回中文核對。對賬指令見 §驗證指令
 
 ## Stage 5 — 啟用 flip
 
@@ -176,7 +177,7 @@ upstream_canonical:
 
 - [ ] **第一層 骨架**：註冊表 entry + 路由存在 + dashboard 認識新語言
 - [ ] **第二層 頁面**：全部 i18n bundle 的 `{lang}` block key 數對齊 zh，抽 3 頁人眼看非英文殘留
-- [ ] **第三層 Hub**：分類 Hub 頁存在且有策展內容
+- [ ] **第三層 Hub**：分類 Hub 頁存在且有策展內容，分組標題是新語言（不是中文子分類名）
 - [ ] **第四層 文章**：P0 批上線 + 過 ratio gate + 進 TRANSLATION-PIPELINE 日常流程
 
 ### 出生 EXP 與對外
@@ -201,6 +202,9 @@ for f in src/i18n/*.ts; do
   [ "$zh" != "$new" ] && echo "⚠️ $f zh=$zh {lang}=$new"
 done
 
+# 子分類對照表：列出還沒有 {lang} 名稱的中文子分類（應該是空的）
+python3 -c "import json,re,glob; m=json.load(open('src/data/subcategory-i18n.json'))['map']; keys={re.search(r'^subcategory:\s*[\"\x27]?([^\"\x27\n]+?)[\"\x27]?\s*$',open(f).read(3000),re.M).group(1) for f in glob.glob('knowledge/[A-Z]*/*.md') if re.search(r'^subcategory:',open(f).read(3000),re.M)}; print([k for k in sorted(keys) if re.search('[㐀-鿿]',k) and not m.get(k,{}).get('{lang}')])"
+
 # 內容層
 python3 scripts/tools/lang-sync/status.py --json | jq '._meta.summary'
 bash scripts/tools/translation-ratio-check.sh --all-{lang}
@@ -220,7 +224,8 @@ npm run check:url-contract
 
 ---
 
-_v2.1 | 2026-07-18 出生戰役 — vi/id/pt/hi 首次全程 dogfood 回寫：Stage 3 收算力雙軌定型＋Hub 直通 runner（`_` 前綴不在 status 索引的結構洞）＋CJK 殘留 QA gate（codex 融合殘字與 qwen 簡體滲出兩型）；Stage 4 UI 產線儀器化（ui-bundle-translate.py）。完整實錄：[reports/language-birth-2026-07-18.md](../../reports/language-birth-2026-07-18.md)\_
+_v2.1 | 2026-07-18 出生戰役 — vi/id/pt/hi 首次全程 dogfood 回寫：Stage 3 收算力雙軌定型＋Hub 直通 runner（`_`前綴不在 status 索引的結構洞）＋CJK 殘留 QA gate（codex 融合殘字與 qwen 簡體滲出兩型）；Stage 4 UI 產線儀器化（ui-bundle-translate.py）。完整實錄：[reports/language-birth-2026-07-18.md](../../reports/language-birth-2026-07-18.md)\_
 _v2.0 | 2026-07-18 115441-manual — 全檔重寫對齊註冊表時代：7 stage（選址→scaffold→校準→P0 批→介面路由→flip→出生後驗證）+ Hard Gate Inventory + 主權前測紀律 + 殭屍步驟清除。觸發：哲宇「紀錄經驗＋進化整個新語言誕生＋支援的過程跟完整需要執行的 pipeline 跟 dna」_
 _v1.0 | 2026-04-08 γ — ko 誕生教訓：語言器官四層結構，只量文章數 = 只量一維_
+_v2.4 | 2026-12-04 deck-open-slide — Stage 4 加「子分類對照表加 {lang} 欄」＋§驗證指令對賬一行＋Stage 6 第三層 Hub 看分組標題語言。觸發：英文版簡報內嵌黃魚鴞，麵包屑露「野生動物」；追下去 ar／ru／de 三欄整欄空白、33 個新子分類沒有任何語言的名稱。對照表`_comment` 早就寫「LANGUAGE-BIRTH-CHECKLIST 管同步」，本檔卻從沒有這一步：自我描述跑在身體前面，Top 5 第 5 條的反方向。_
 _v2.3 | 2026-09-18 semiont-heartbeat — Stage 0 選址補兩條：CF 邊緣請求排名升正式第三源（EXP-2026-07-18-pt 命中 2.5 倍）、出生後 EXP 的 CTR 門檻要算曝光分母膨脹（EXP-2026-07-18-vi 部分命中）。兌現 2026-09-17 heartbeat handoff。_

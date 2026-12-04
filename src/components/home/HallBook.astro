@@ -29,6 +29,7 @@
  * class 名不帶 card（dark-polish.css 的全站規則會在深色下替它鋪底）。
  */
 import HallThumb from './HallThumb.astro';
+import ArticleCard from '../ArticleCard.astro';
 import { getLangFromUrl, type TranslationKey } from '../../i18n/utils';
 import { useTranslations } from '../../i18n/utils';
 import { getLanguage } from '../../config/languages';
@@ -66,8 +67,10 @@ const foreign = !hasOwnHallProse(lang);
 const proseDir = getLanguage(proseLang)?.dir === 'rtl' ? 'rtl' : 'ltr';
 const textLang = foreign ? proseLang : undefined;
 const textDir = foreign ? proseDir : undefined;
-const picks = getHallPicks(lang);
-// 頁邊註記上標出是哪個分類的延伸閱讀，跟段落裡的藥丸對得起來
+// 延伸閱讀每段五篇（20:21「每個有三篇」→ 20:2x「五篇好了」）；展廳頁與入口卡照舊兩篇
+const picks = getHallPicks(lang, 5);
+// 頁邊註記上標出是哪個分類的延伸閱讀，跟段落裡的藥丸對得起來（五篇同一類，
+// 分類只寫在註記那一行，不在每篇 ArticleCard 上重複）
 const cats = getCategoryConfigs(t) as Record<string, { name: string }>;
 
 const esc = (s: string) =>
@@ -106,13 +109,26 @@ const chapters = HALL_IDS.map((id: HallId) => {
 
 <div class="home-book exhibition-halls">
   <header class="book-front">
-    <p class="book-front-eyebrow">{th('home.halls.eyebrow')}</p>
-    <h2 id="halls-heading" class="book-front-title">
-      {t('home.categories.heading')}
-    </h2>
-    <p class="book-front-lead">
-      {th('home.book.lead', { count: formatCount(articleTotal, lang) })}
-    </p>
+    <div class="book-cover">
+      <img
+        class="book-cover-wall"
+        src="/brand/tile/render/wall-cover.webp"
+        width="2216"
+        height="878"
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+      <div class="book-cover-sheet">
+        <p class="book-front-eyebrow">{th('home.halls.eyebrow')}</p>
+        <h2 id="halls-heading" class="book-front-title">
+          {t('home.categories.heading')}
+        </h2>
+        <p class="book-front-lead">
+          {th('home.book.lead', { count: formatCount(articleTotal, lang) })}
+        </p>
+      </div>
+    </div>
     <nav class="book-toc" aria-labelledby="book-toc-label">
       <p id="book-toc-label" class="book-toc-label">
         {th('home.book.contents')}
@@ -183,23 +199,25 @@ const chapters = HALL_IDS.map((id: HallId) => {
                       <span class="book-note-cat">{p.categoryName}</span>
                     )}
                   </p>
-                  <ul class="book-note-list">
-                    {p.picks.map((a) => (
-                      <li>
-                        <a
-                          href={a.href}
-                          class="book-note-link"
-                          data-ga-section="hall_pick"
-                          data-ga-label={a.category}
-                        >
-                          <span class="book-note-title">{a.title}</span>
-                          <span class="book-note-meta">
-                            {th('home.hall.pick.sources', { n: a.footnotes })}
-                          </span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
+                  {/* 2026-12-04 20:2x 哲宇：「這邊要用文章元件的row版，不要單獨這樣寫」。
+                      跟展廳入口（HallEntries）同一個 ArticleCard row：分類小標、標題、引用數 */}
+                  {p.picks.map((a) => (
+                    <ArticleCard
+                      density="row"
+                      href={a.href}
+                      title={a.title}
+                      footnotes={a.footnotes}
+                      rowThumb={a.thumb}
+                      rowThumbIsTile={a.thumbIsTile}
+                      openIn="same-tab"
+                      stageBadge={false}
+                      extraClass="book-note-pick"
+                      dataAttrs={{
+                        'data-ga-section': 'hall_pick',
+                        'data-ga-label': a.category,
+                      }}
+                    />
+                  ))}
                 </aside>
               )}
             </div>
@@ -254,13 +272,11 @@ const chapters = HALL_IDS.map((id: HallId) => {
 <style>
   /* ── 書的版心 ──────────────────────────────────────────────────────
      一欄正文置中，行長用 rem 定（根字級 118%，再乘閱讀設定的倍率，em／rem 都
-     跟著縮放）：正文字級 1.12rem 時 37rem 約是中文 33 個字。寬螢幕上精選文章
-     坐在右側頁邊（RTL 自動鏡像到左側），窄螢幕接在段落底下。 */
+     跟著縮放）：正文字級 1.12rem 時 37rem 約是中文 33 個字。延伸閱讀
+     接在每一段底下。 */
   .home-book {
     container: book / inline-size;
     --book-col: 37rem;
-    --book-side: minmax(0, 1fr);
-    --book-gap: clamp(2rem, 4vw, 3.5rem);
     --book-ink: var(--color-ink);
     --book-soft: var(--color-ink-soft);
     --book-rule: var(--home-rule);
@@ -280,8 +296,48 @@ const chapters = HALL_IDS.map((id: HallId) => {
   .book-front {
     margin-inline: auto;
     max-inline-size: var(--book-col);
-    padding-block: clamp(1rem, 3vw, 2.5rem) clamp(3rem, 7vw, 5.5rem);
+    padding-block: 0 clamp(3rem, 7vw, 5.5rem);
     text-align: center;
+  }
+
+  /* 封面（2026-12-04 識別 v3）。20:0x 哲宇指著扉頁說「這個標題可以用這張當背景」，附的是
+     /brand 的 20×8 花磚牆（裁掉四周透明邊的 wall-cover.webp，docs/brand/tile/cover-crop.mjs）。牆滿版鋪在書名後面，小標、書名、開場放在一張紙上，紙跟整段
+     同一種紙紋（home-bands.css 的 .home-band--paper）。目次留在牆下的紙面上。 */
+  .book-cover {
+    position: relative;
+    /* 版心置中，往兩邊各推到視窗邊；捲軸寬的誤差由色帶的 overflow-x: clip 收掉 */
+    margin-inline: calc(50% - 50vw);
+    /* 20:14「區域可以高一點點」：上下各多露一排半的磚 */
+    padding: clamp(3.75rem, 9vw, 7.5rem) clamp(1rem, 4vw, 2rem);
+    overflow: hidden;
+  }
+
+  /* 全站的 img 規則會給最高 400px 與 12px 圓角，這張要蓋掉 */
+  .book-cover-wall {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+  }
+
+  .book-cover-sheet {
+    position: relative;
+    margin-inline: auto;
+    max-inline-size: calc(var(--book-col) + 6rem);
+    padding: clamp(2rem, 5vw, 3.25rem) clamp(1.25rem, 5vw, 3rem);
+    border-radius: 2px;
+    background-color: var(--band-bg, var(--surface-paper));
+    background-image: url('/brand/paper/paper-grain.webp');
+    background-size: 640px auto;
+    background-blend-mode: multiply;
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.14),
+      0 26px 50px -24px rgb(0 0 0 / 0.55);
   }
 
   .book-front-eyebrow {
@@ -422,13 +478,15 @@ const chapters = HALL_IDS.map((id: HallId) => {
     margin: 0;
   }
 
-  /* 正文與頁邊註記：每一段一列，三欄（頁邊、正文、頁邊），註記坐在後面那一側 */
+  /* 正文與延伸閱讀：每一段一欄，延伸閱讀接在段落底下。
+     原本延伸閱讀坐在正文置中後的右側頁邊（三欄），頁邊只剩約 15rem，標題被截。
+     2026-12-04 改成每段五篇、一列一篇、標題不截斷（哲宇 20:35：「標題盡量不要縮寫，
+     我覺得還是可以試試一個row一個文章不用這麼貪心」），一律收到段落底下。
+     20:39 試過大螢幕段落在左、延伸閱讀在右，20:41 哲宇：「不要左右排」，收回 */
   .book-passage {
     display: grid;
-    grid-template-columns: var(--book-side) minmax(0, var(--book-col)) var(
-        --book-side
-      );
-    column-gap: var(--book-gap);
+    grid-template-columns: minmax(0, var(--book-col));
+    justify-content: center;
     align-items: start;
   }
 
@@ -437,7 +495,7 @@ const chapters = HALL_IDS.map((id: HallId) => {
   }
 
   :global(.home-page) .book-text {
-    grid-column: 2;
+    grid-column: 1;
     margin: 0;
     font-family: var(--font-reading);
     font-size: 1.12rem;
@@ -465,7 +523,10 @@ const chapters = HALL_IDS.map((id: HallId) => {
     border-radius: 6px;
     background: color-mix(in srgb, var(--home-accent) 8%, transparent);
     padding: 0.08rem 0.55rem;
-    font-weight: 700;
+    /* 20:2x 哲宇：「這個字不知道為什麼特別大」。原本 700：justfont 只載了 400／600 兩個字重，
+       700 這幾個字退回備用黑體，字面比金萱大一圈，再加上外框就更顯大。改成跟段落同字重、小一級 */
+    font-size: 0.9em;
+    font-weight: inherit;
     line-height: 1.6;
     color: var(--home-accent);
     text-decoration: none;
@@ -492,19 +553,19 @@ const chapters = HALL_IDS.map((id: HallId) => {
     vertical-align: -0.12em;
   }
 
-  /* 頁邊註記：小字、細線，安靜地站在正文旁邊 */
+  /* 延伸閱讀：段落底下，左邊一條細線，安靜地接在正文後面 */
   .book-note {
-    grid-column: 3;
-    max-inline-size: 16rem;
-    margin-block-start: 0.55rem;
-    border-block-start: 1px solid var(--home-rule-strong);
-    padding-block-start: 0.7rem;
+    grid-column: 1;
+    margin-block-start: 1.1rem;
+    border-inline-start: 1px solid var(--home-rule-strong);
+    padding-inline-start: 1rem;
   }
 
   .book-note-label {
     margin: 0 0 0.35rem;
     font-family: var(--font-interface);
-    font-size: 0.7rem;
+    /* 小標角色統一 0.78rem（12-04 字體統整）；字距照舊跟語言走 */
+    font-size: 0.78rem;
     font-weight: 600;
     letter-spacing: var(--book-track-mid);
     color: var(--book-soft);
@@ -515,46 +576,45 @@ const chapters = HALL_IDS.map((id: HallId) => {
     margin-inline: 0.5em;
   }
 
-  .book-note-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
+  /* 文章列（ArticleCard row＋小縮圖）：一列一篇，縮圖、完整標題、引用數 */
+  .book-note :global(.article-card.is-row.book-note-pick) {
+    display: grid;
+    grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+    grid-template-areas: 'thumb title stat';
+    align-items: center;
+    gap: 0 0.75rem;
+    margin-inline: -0.45rem;
+    padding: 0.3rem 0.45rem;
+    border-radius: 4px;
   }
 
-  :global(.home-page) a.book-note-link {
+  .book-note :global(.book-note-pick .article-card-rowthumb) {
+    grid-area: thumb;
+    inline-size: 2.2rem;
+    block-size: 2.2rem;
+  }
+
+  .book-note :global(.book-note-pick .article-card-body) {
+    grid-area: title;
+    min-inline-size: 0;
+  }
+
+  .book-note :global(.book-note-pick .article-card-rowmeta) {
+    grid-area: stat;
+  }
+
+  .book-note :global(.book-note-pick .article-card-rowmeta .article-card-stat) {
+    margin-top: 0;
+  }
+
+  /* 標題不截斷：蓋掉 row 預設的一行刪節號。
+     字比正文小兩級（20:39 哲宇：「這個module模式字體可以小點」），原本 0.95rem */
+  .book-note :global(.book-note-pick .article-card-title) {
     display: block;
-    min-block-size: 44px;
-    border-bottom: 0;
-    padding-block: 0.45rem;
-    color: var(--book-ink);
-    text-decoration: none;
-  }
-
-  .book-note-title {
-    display: block;
-    font-family: var(--font-interface);
-    font-size: 0.88rem;
-    font-weight: 600;
-    line-height: 1.55;
-    text-decoration: underline;
-    text-decoration-color: transparent;
-    text-underline-offset: 0.28em;
-    transition: text-decoration-color 0.2s ease;
-  }
-
-  :global(.home-page) a.book-note-link:hover .book-note-title {
-    color: var(--home-accent);
-    text-decoration-color: currentColor;
-  }
-
-  .book-note-meta {
-    display: block;
-    margin-block-start: 0.15rem;
-    font-family: var(--font-interface);
-    font-size: 0.72rem;
-    font-weight: 400;
-    letter-spacing: 0.04em;
-    color: var(--book-soft);
+    overflow: visible;
+    -webkit-line-clamp: unset;
+    font-size: 0.84rem;
+    line-height: 1.5;
   }
 
   /* ── 章尾 ─────────────────────────────────────────────────────── */
@@ -705,45 +765,6 @@ const chapters = HALL_IDS.map((id: HallId) => {
     margin: 1.25rem 0 0;
   }
 
-  /* ── 版心不夠寬：頁邊註記收到段落底下 ─────────────────────────────
-     看的是書本身的寬度（容器查詢），單位用 rem：正文欄 37rem＋兩側各一個至少
-     12rem 的頁邊與欄距，約 67rem。閱讀設定把字放大時 rem 跟著變大，頁邊註記
-     會提早收到段落底下，不會被擠成一欄六七個字。 */
-  @container book (max-width: 67rem) {
-    .book-passage {
-      grid-template-columns: minmax(0, var(--book-col));
-      justify-content: center;
-    }
-
-    :global(.home-page) .book-text {
-      grid-column: 1;
-    }
-
-    .book-note {
-      grid-column: 1;
-      max-inline-size: none;
-      margin-block-start: 1.1rem;
-      border-block-start: 0;
-      border-inline-start: 1px solid var(--home-rule-strong);
-      padding-block-start: 0;
-      padding-inline-start: 1rem;
-    }
-
-    :global(.home-page) a.book-note-link {
-      min-block-size: 0;
-      padding-block: 0.35rem;
-    }
-
-    .book-note-title,
-    .book-note-meta {
-      display: inline;
-    }
-
-    .book-note-meta {
-      margin-inline-start: 0.6rem;
-    }
-  }
-
   @media (max-width: 640px) {
     :global(.home-page) .book-text {
       font-size: 1.04rem;
@@ -759,8 +780,13 @@ const chapters = HALL_IDS.map((id: HallId) => {
       letter-spacing: var(--book-track-mid);
     }
 
-    :global(.home-page) a.book-note-link {
-      padding-block: 0.5rem;
+    /* 手機：標題可能折兩行，引用數放到標題底下 */
+    .book-note :global(.article-card.is-row.book-note-pick) {
+      grid-template-columns: 2.2rem minmax(0, 1fr);
+      grid-template-areas:
+        'thumb title'
+        'thumb stat';
+      align-items: start;
     }
 
     .book-chapter-foot {
@@ -772,5 +798,75 @@ const chapters = HALL_IDS.map((id: HallId) => {
     .book-residents {
       flex: none;
     }
+  }
+  /* ── 深色模式：頁邊的文章列 ──
+     ArticleCard 的顏色寫死亮色，dark-polish.css 又會替 class 名帶 card 的元素鋪半透明底。
+     照 HallEntries 兩篇精選的寫法補齊；選擇器寫長是為了贏過 dark-polish 的權重。 */
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+  ),
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+      :is(
+        .article-card-body,
+        .article-card-pillgroup,
+        .article-card-title,
+        .article-card-rowmeta,
+        .article-card-stat
+      )
+  ) {
+    background-color: transparent;
+    border-color: transparent;
+  }
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+      .article-card-rowthumb
+  ) {
+    background-color: var(--home-faint);
+  }
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick:hover
+  ) {
+    background-color: var(--home-faint);
+  }
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+      .article-card-title
+  ) {
+    color: var(--color-ink);
+  }
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+      .article-card-stat
+  ) {
+    color: var(--color-ink-soft);
+  }
+  :global(
+    :root[data-theme='dark']
+      .home-book
+      .book-note
+      .article-card.is-row.book-note-pick
+      .article-card-pill
+  ) {
+    background-color: color-mix(in srgb, currentColor 18%, transparent);
+    filter: brightness(1.6) saturate(0.85);
   }
 </style>

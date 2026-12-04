@@ -358,12 +358,19 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     and the brand column spans full width at ≤768 via `max-[768px]:col-span-full`
   - The animated underline on `.footer-col a:hover::after` is replaced by
     a `hover:after:*` arbitrary variant chain — same semantic, no CSS
+
+  2026-12-04 花磚識別 v3（首頁方案第 5 節；哲宇 20:29「footer 頁底有一條花磚蠻美的」）：
+  頁尾上緣貼一排花磚（.footer-tiles），像牆腳的收邊，全站每一頁、十三個語言都有。
+  圖是展廳封面那面牆的第 4 排（scripts/tools/footer-tiles.mjs 裁成 3546×176、93 KB），
+  上緣留白改由花磚下面的 margin 給（原本的 pt-12／pt-10 拿掉）。檔尾因此多一個
+  <style>，只放這一條。
 */
 }
 <footer
   role="contentinfo"
-  class="bg-[#1a2e1a] px-0 pb-6 pt-12 text-[#94a3b8] max-[768px]:pb-5 max-[768px]:pt-10"
+  class="bg-[#1a2e1a] px-0 pb-6 text-[#94a3b8] max-[768px]:pb-5"
 >
+  <div class="footer-tiles" aria-hidden="true"></div>
   <div
     class="mx-auto max-w-[var(--container-wide)] px-[var(--space-page-x)] max-[768px]:px-5"
   >
@@ -525,3 +532,34 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     </div>
   </div>
 </footer>
+
+<style>
+  /* 磚邊長 max(64px, 5.2vw)，也是這條的高。手冊規定渲染版的磚不小於 64px。
+     二十片的總寬是 104vw，永遠比視窗寬，所以實際上不會重複；不讓它重複是因為
+     圖的右端與左端角花對不起來，repeat-x 只是保險。 */
+  .footer-tiles {
+    --ft-size: max(64px, 5.2vw);
+    block-size: var(--ft-size);
+    margin-block-end: 3rem;
+    background-image: url('/images/footer-tiles.webp');
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: auto 100%;
+    /* 磚與頁尾深底之間的一條陰影縫（主題磚的陰影也是這個寫法） */
+    box-shadow: 0 1px 0 rgb(0 0 0 / 0.25);
+  }
+  @media (max-width: 768px) {
+    .footer-tiles {
+      margin-block-end: 2.5rem;
+    }
+  }
+  /* 暗色頁面底變深之後整條偏亮，壓一點亮度與彩度 */
+  :global(:root[data-theme='dark']) .footer-tiles {
+    filter: brightness(0.82) saturate(0.92);
+  }
+  @media print {
+    .footer-tiles {
+      display: none;
+    }
+  }
+</style>

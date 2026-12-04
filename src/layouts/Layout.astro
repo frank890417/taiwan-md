@@ -223,8 +223,8 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     {
       /* Apple touch icons: 2026-04-11 fix. Cloudflare logs showed 130 req/day
          404 on /apple-touch-icon.png + /apple-touch-icon-precomposed.png.
@@ -415,7 +415,20 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
         'jf-lanyanghei',
       ]);
       _jf.push(['_setFont', 'jf-lanyanghei-extraheavy', 'weight', 920]);
-      _jf.push(['_setFont', 'jf-lanyangming-book', 'css', 'main blockquote']);
+      // 蘭陽明體收字範圍（2026-12-04 首頁字體統整，首頁方案第 6 節第 3 步）。
+      // justfont API 對每一套字送去的字串有長度上限：實測 UTF-8 約 4,096 位元組
+      // （SDK 每個字送兩次，中文約 680 字），超過就回 {"err":1309}，整套字不發、
+      // 也不注入規則。原本只收 main blockquote，首頁 208 個留言泡泡（.cw-bubble，
+      // 守門規則給它金萱）把字集撐到 4,180 位元組，蘭陽明體在首頁從來沒載入過。
+      // 改成：不收泡泡，加收寫蘭陽明體的區塊標題、章名、大數字（它們不是
+      // blockquote，以前字不在子集裡）。正式站首頁實測 1,847 位元組、有發字。
+      // 這些 class 的日文、韓文字型由 home-sections.css 的守門規則釘回 --font-quote。
+      _jf.push([
+        '_setFont',
+        'jf-lanyangming-book',
+        'css',
+        'main blockquote:not(.cw-bubble), .home-title, .book-front-title, .book-chapter-title, .book-chapter-num, .book-toc-title, .book-bridge-text, .ls-title, .hero-tagline, .organism-title, .topic-sum-total, .rp-num',
+      ]);
       _jf.push(['_setFont', 'jf-lanyangming-book', 'alias', 'jf-lanyangming']);
       _jf.push(['_setFont', 'jf-lanyangming-book', 'weight', 300]);
       _jf.push(['_setFont', 'jf-kamabit', 'css', '.jf-food h1']);

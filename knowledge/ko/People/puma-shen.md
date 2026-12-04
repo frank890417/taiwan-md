@@ -288,6 +288,16 @@ lifeTree:
       label: '장완안과 두 시간 동안 TV 토론을 하다'
       scene: 'TVBS와 싼리가 공동 주최했으며, 교차 질문으로 두 사람이 각각 네 문제를 물었다. 타이완 팩트체크센터는 토론 뒤 두 사람의 발언에 대해 11건의 검증 보고서를 발표했다.'
       sources: ['^16', '^181']
+    - id: election-2026
+      year: 2026
+      month: 11
+      day: 28
+      age: 44
+      type: event
+      theme: scholar-public
+      label: '타이베이 시장 선거에서 낙선하다'
+      scene: '개표 결과 선보양은 664,586표(45.69%)를 얻어 장완안에게 패했다. 그날 저녁 7시 50분쯤 선거대책본부에서 담화를 발표해 패배를 인정하고, 전화로 축하 인사를 전했다고 밝혔다.'
+      sources: ['^186', '^188']
 sporeLinks:
   - id: 47
     platform: 'threads'
@@ -300,7 +310,7 @@ sporeLinks:
 curation: incubating
 curationReason: unverified
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: '50601a43'
 sourceContentHash: 'sha256:b43736aa4e6fcbc1'
 sourceBodyHash: 'sha256:1cc5266e5fcd69be'
 translatedAt: '2026-12-04T01:03:02+08:00'

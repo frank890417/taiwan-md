@@ -1879,6 +1879,50 @@
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "url": "https://x.com/taiwandotmd/status/2128011875770343745",
       "highlight": "同 Threads 版：嵌入式小卡上線公告，連 /embed/"
+    },
+    {
+      "id": 179,
+      "date": "2026-12-04",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "brand-識別手冊花磚改版",
+      "category": "meta",
+      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
+      "highlight": "識別手冊整本改版公告：新標誌是一片花磚，演算法《萬花磚》「燒」出第一面牆《島嶼釉記》160 片；引吳哲宇 12-04 口述（阿嬤家的花磚、不同立場拼成牆、第一個概念型的版本）；配圖八張 2160×2880，最後一行 /brand UTM s179。草稿與圖在 reports/announcements/brand-v3-2026-12-04/"
+    },
+    {
+      "id": 180,
+      "date": "2026-12-04",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "brand-識別手冊花磚改版",
+      "category": "meta",
+      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
+      "url": "https://x.com/taiwandotmd/status/2128837766951878784",
+      "highlight": "同 #179 Threads 版內文，X 四張圖（1、2、3、5，JPEG），/brand UTM s180"
+    },
+    {
+      "id": 181,
+      "date": "2026-12-04",
+      "lang": "zh",
+      "platform": "facebook",
+      "slug": "brand-識別手冊花磚改版",
+      "category": "meta",
+      "template": "D 語域第一人稱分享（吳哲宇個人 Facebook，以他 12-04 15:44–15:52 口述為主體，771 字）",
+      "url": "https://www.facebook.com/cheyuwu345/posts/pfbid02yTtcgy68VAsgJkn3NT3i4yRrketb9NtAA99wxh2T5QDuQP3CqqWy8r8N5fdAVZkgl",
+      "highlight": "發在吳哲宇個人帳號（不是粉專）：共生、外阿嬤家與嘉義花磚博物館、不同立場拼成牆、瑕疵與參差、基因與變異；/brand UTM s181＋作品頁連結"
+    },
+    {
+      "id": 182,
+      "date": "2026-12-04",
+      "lang": "zh",
+      "platform": "instagram",
+      "slug": "brand-識別手冊花磚改版",
+      "category": "meta",
+      "template": "IG 輪播圖說（599 字，Threads 版加回冰裂紋、釉積厚、字體與延伸應用細節）",
+      "url": "https://www.instagram.com/p/DghxxHHI8M0/",
+      "highlight": "@taiwandotmd IG 八張 3:4 輪播，圖說收在「完整的識別手冊在 taiwan.md/brand」＋五個主題標籤，IG 連結不可點所以不放 UTM"
     }
   ]
 }

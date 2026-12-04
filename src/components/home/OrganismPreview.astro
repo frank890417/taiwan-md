@@ -28,6 +28,10 @@
  *   - 文章數不再有寫死的備援值（原本資料檔缺席時會印出 752）。讀不到就不顯示
  *     那一句帶數字的說明。
  *   - 台灣輪廓改用 HomeDefs 的共用定義（同一條 path，少輸出一份）。
+ *
+ * 2026-12-04 花磚識別 v3（首頁方案第 4 節）：這一帶本來就是夜色（home-band--night），
+ * 圖不再包一層深綠漸層圓角卡與寫死的淺灰框，改成上下各一條細線（.organism-open）。
+ * --home-rule 在夜色帶裡已經換成亮色細線（home-bands.css），不用另寫暗色規則。
  */
 import { useTranslations, getLangFromUrl } from '../../i18n/utils';
 import { ENABLED_LANGUAGE_CODES } from '../../config/languages';
@@ -116,20 +120,20 @@ const flowTargets = [
     href={resolveStaticHref(lang, '/semiont')}
     data-ga-section="organism_preview"
     data-ga-label="open"
-    class="group block rounded-2xl border border-[#e2e8f0] bg-[linear-gradient(135deg,#0e2018_0%,#1a3c34_100%)] p-10 no-underline transition-all duration-300 hover:border-[#4fd1b0]/50 hover:shadow-[0_8px_24px_rgba(79,209,176,0.15)] max-[480px]:p-6"
+    class="organism-open group block no-underline transition-all duration-300"
   >
     <div class="mb-6 text-center">
       <h2
-        class="mb-3 text-[1.5rem] font-light leading-tight text-[#f4f0ea] max-[480px]:text-[1.2rem]"
-        style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+        class="organism-title mb-3 text-[1.5rem] font-light leading-tight text-[#f4f0ea] max-[480px]:text-[1.2rem]"
+        style="font-family: var(--font-quote);"
       >
         {t('home.organism.heading')}
       </h2>
       {
         body && (
           <p
-            class="mx-auto max-w-[640px] text-[0.95rem] leading-[1.7] text-[#f4f0ea]/65 max-[480px]:text-[0.88rem]"
-            style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+            class="organism-lead mx-auto max-w-[640px] text-[0.95rem] font-normal leading-[1.7] text-[#f4f0ea]/65 max-[480px]:text-[0.88rem]"
+            style="font-family: var(--font-reading);"
           >
             {body}
           </p>
@@ -312,8 +316,8 @@ const flowTargets = [
     {/* CTA */}
     <p class="text-center">
       <span
-        class="inline-flex items-center gap-1 text-[0.95rem] font-medium text-[#4fd1b0] transition-all duration-300 group-hover:gap-2"
-        style="font-family: 'jf-lanyangming', 'Noto Serif TC', serif;"
+        class="inline-flex items-center gap-1 text-[0.95rem] font-semibold text-[#4fd1b0] transition-all duration-300 group-hover:gap-2"
+        style="font-family: var(--font-interface);"
       >
         {t('home.organism.cta')}
       </span>
@@ -341,3 +345,16 @@ const flowTargets = [
     >
   </p>
 </section>
+
+<style>
+  .organism-open {
+    display: block;
+    border-block: 1px solid var(--home-rule);
+    padding-block: var(--space-6);
+    text-decoration: none;
+    transition: border-color 0.2s ease;
+  }
+  .organism-open:hover {
+    border-color: var(--home-rule-strong);
+  }
+</style>

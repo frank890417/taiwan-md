@@ -108,7 +108,7 @@
 .home-subtitle {
   margin: 0 0 var(--home-gap-sm);
   font-family: var(--font-interface);
-  font-size: 0.95rem;
+  font-size: 1.02rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--color-ink);
@@ -311,7 +311,7 @@
   background: var(--color-ink);
   padding: 0.7rem 1.5rem;
   font-family: var(--font-interface);
-  font-size: 0.98rem;
+  font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.2;
   color: var(--color-bg);
@@ -349,4 +349,123 @@
  * 要一起鏡像才不會在阿拉伯文版疊在一起（check-rtl-safe-css.sh 的已知債第 2 項）。 */
 body.page-home {
   --fab-md-slot: 0;
+}
+
+/* ── 字體守門（2026-12-04 花磚識別 v3，首頁方案第 6 節）──────────────────
+ * 哲宇 20:3x：「首頁的字體用 justfont 整個順過一次，現在改版太多次很多地方都很亂」。
+ *
+ * justfont SDK 啟用後（<html class="jf-active">）會照「標籤」注入規則，而且都沒有
+ * 備援字型（Layout.astro 的 _setFont 註冊）：
+ *   .jf-active h2,…,h6,nav,button { font-family: jf-lanyanghei; font-weight: 800 }      (0,1,1)
+ *   .jf-active main p, main li, main td { font-family: jf-jinxuanlatte; font-weight: 400 } (0,1,2)
+ *   .jf-active main blockquote:not(.cw-bubble), .home-title, …, .rp-num
+ *     { font-family: jf-lanyangming; font-weight: 300 }   （收字範圍與原因見 Layout.astro 該行註解）
+ * 正式站上首頁的區塊標題因此是蘭陽黑體 800，CSS 寫的是蘭陽明體 300；localhost 上 SDK
+ * 不啟用，開發時看到的是另一套。下面把首頁每個角色的字型與字重釘回 token，讓 dev 與
+ * 正式站一致；日文、韓文版的 --font-* 也因此不會被 SDK 換成繁中字型。
+ *
+ * 首頁字體系統（八個角色）：區塊標題＝--font-quote 300；文章標題＝--font-title 700
+ * （延伸閱讀的列 600）；項目名與小節標＝--font-interface 700；導語與內文＝
+ * --font-reading 400（展廳散文 600）；說明＝--font-interface 400；小標與標籤＝
+ * --font-interface 600；按鈕＝--font-interface 600；引句與大數字＝--font-quote 300。
+ *
+ * 前兩條照標籤抓，只限首頁（body.page-home），用 :where() 壓低權重，讓後面照 class
+ * 抓的規則贏。照 class 抓的那幾條在展廳頁、/voices/ 也會生效，做的事是把字釘回它們
+ * 各自 CSS 本來寫的字型。元件裡的字重改了，這裡同一個數字要一起改。
+ *
+ * ⚠️ 小標字型（決定點）：第一條的 var(--font-interface) 700 是思源黑體 700。
+ *    要改成手冊第 04 節寫的蘭陽黑體，只改第一條：
+ *    font-family: 'jf-lanyanghei', var(--font-interface); font-weight: 800;
+ */
+html.jf-active body.page-home :where(.home-page) :is(h2, h3, h4, h5, h6) {
+  font-family: var(--font-interface);
+  font-weight: 700;
+}
+html.jf-active
+  body.page-home
+  :where(.home-page)
+  :is(button, .home-btn, .rd-btn) {
+  font-family: var(--font-interface);
+  font-weight: 600;
+}
+html.jf-active
+  :is(.home-page, .voices-page)
+  :is(
+    .home-title,
+    .hero-tagline,
+    .book-front-title,
+    .book-chapter-title,
+    .ls-title,
+    .organism-title
+  ) {
+  font-family: var(--font-quote);
+  font-weight: 300;
+}
+html.jf-active body.page-home .home-page .rp-title {
+  font-family: var(--font-title);
+  font-weight: 700;
+}
+html.jf-active body.page-home .home-page .article-card-title {
+  font-family: var(--font-title);
+}
+html.jf-active body.page-home .home-page h3.article-card-title {
+  font-weight: 700;
+}
+html.jf-active body.page-home .home-page h4.article-card-title {
+  font-weight: 600;
+}
+html.jf-active
+  .home-page
+  :is(
+    .home-eyebrow,
+    .rp-meta,
+    .cs-scale,
+    .cw-name,
+    .callout-source,
+    .callout-intro,
+    .callout-fix,
+    .callout-foot,
+    .topic-sum-unit,
+    .join-news-note,
+    .book-note-label
+  ) {
+  font-family: var(--font-interface);
+}
+html.jf-active
+  .home-page
+  :is(.home-eyebrow, .rp-meta, .book-note-label, .cw-name, .callout-source) {
+  font-weight: 600;
+}
+/* .book-toc-title 與 .rp-num 也在 Layout.astro 蘭陽明體的收字選擇器裡，SDK 會對它們
+   注入沒有備援的 jf-lanyangming；釘回 var(--font-quote)，日文、韓文版才會是 JP／KR 襯線 */
+html.jf-active
+  .home-page
+  :is(.topic-sum-total, .book-chapter-num, .book-toc-title, .rp-num) {
+  font-family: var(--font-quote);
+  font-weight: 300;
+}
+html.jf-active
+  .home-page
+  :is(
+    .home-lead,
+    .rp-desc,
+    .ls-body p,
+    .join-news-desc,
+    .article-card-desc,
+    .cs-lead,
+    .cs-closing p,
+    .rd-lead,
+    .cw-bubble,
+    .organism-lead
+  ) {
+  font-family: var(--font-reading);
+  font-weight: 400;
+}
+html.jf-active .home-page .book-text {
+  font-family: var(--font-reading);
+  font-weight: 600;
+}
+html.jf-active .home-page :is(.cs-quote, .book-bridge-text, .callout-catch) {
+  font-family: var(--font-quote);
+  font-weight: 300;
 }

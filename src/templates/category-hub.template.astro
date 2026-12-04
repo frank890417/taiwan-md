@@ -30,7 +30,7 @@ import {
 } from '../utils/categoryConfig';
 import type { Lang } from '../config/languages';
 import type { SubcategoryGroup } from '../utils/category-static-paths';
-import subcatJson from '../data/subcategory-i18n.json';
+import { subcategoryLabel } from '../utils/subcategory-label';
 import { getArticlesIndex } from '../utils/articles-index';
 import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
@@ -328,15 +328,37 @@ const t = useTranslations(lang);
 // frontmatter 值（groups 來自 category-static-paths.ts，跨語言共用同一組
 // key）。'__others__' 用固定 i18n 詞；zh-TW 頁直接顯示原始 key；其他語言查
 // subcategory-i18n.json 顯示層對照表，查無對照則 fallback 回原始 key。
-const subcatI18n = (subcatJson as any).map ?? {};
 function groupLabel(key: string): string {
   if (key === '__others__') return t('category.others');
-  if (lang !== 'zh-TW') return subcatI18n[key]?.[lang] ?? key;
-  return key;
+  return subcategoryLabel(key, lang) ?? key;
 }
 
 const categoryConfigs = getCategoryConfigs(t);
 const categoryInfo = categoryConfigs[category];
+// 主題磚：識別 v3《萬花磚》為十三大主題各燒的一片（docs/brand/tile，/brand 第 07 節），
+// 首頁十三大主題用同一片。2026-12-04 哲宇：「文章主頁的header也改版」。
+const TILE_SLUGS = [
+  'history',
+  'geography',
+  'culture',
+  'food',
+  'art',
+  'music',
+  'technology',
+  'nature',
+  'people',
+  'society',
+  'economy',
+  'lifestyle',
+  'politics',
+];
+const catTile = TILE_SLUGS.includes(category)
+  ? `/brand/tile/render/cat-${category}`
+  : null;
+// header 的底：這個主題自己的磚拼成的牆，整片只有這一類的顏色（換深淺當變體）。
+// 18:44 哲宇：「我是說用類別的做變體，整片都是那個類別的顏色～」。
+// 燒的是可以一直往外接的一塊（8×4 片），用 background-repeat 鋪滿（docs/brand/tile/lib/family-wall.mjs）
+const hubWall = catTile ? `/brand/tile/render/hub-${category}.webp` : null;
 
 // ── meta description（2026-11-04 evolve）────────────────────────────────────
 // 原本只有 categoryConfig 的一句通用語（「影響台灣發展的重要人物與故事」）。
@@ -425,81 +447,104 @@ const otherCategories = categories
   <main class="category-page">
     <!-- Category Header (compact bar + curatorial hook fused) -->
     <div
-      class="bg-[var(--categoryColorLight)] pb-5 pt-3"
-      style={`border-bottom: 2px solid ${categoryInfo.color};`}
+      class={catTile ? 'hub-band' : 'bg-[var(--categoryColorLight)] pb-5 pt-3'}
+      style={`border-bottom: 2px solid ${categoryInfo.color};${hubWall ? ` background-image: url('${hubWall}');` : ''}`}
     >
-      <div class="mx-auto max-w-[var(--container-wide)] px-8 max-[768px]:px-4">
-        <nav
-          aria-label="breadcrumb"
-          class="mb-1 flex items-center gap-2 text-[0.9rem] [&_a:hover]:underline [&_a]:font-medium [&_a]:no-underline"
-        >
-          <ol class="crumb-list m-0 flex list-none items-center gap-2 p-0">
-            <li>
-              <a
-                href={langUrlPrefix === '' ? '/' : langUrlPrefix}
-                style={`color: ${categoryInfo.color};`}>{t('article.home')}</a
+      <div
+        class:list={[
+          'mx-auto max-w-[var(--container-wide)] px-8 max-[768px]:px-4',
+          'hub-head',
+          catTile && 'has-tile',
+        ]}
+      >
+        <div class="hub-card">
+          <nav
+            aria-label="breadcrumb"
+            class="hub-crumb mb-1 flex items-center gap-2 text-[0.9rem] [&_a:hover]:underline [&_a]:font-medium [&_a]:no-underline"
+          >
+            <ol class="crumb-list m-0 flex list-none items-center gap-2 p-0">
+              <li>
+                <a
+                  href={langUrlPrefix === '' ? '/' : langUrlPrefix}
+                  style={`color: ${categoryInfo.color};`}>{t('article.home')}</a
+                >
+              </li>
+              <li
+                aria-current="page"
+                class="font-semibold text-[var(--color-ink-soft)]"
               >
-            </li>
-            <li
-              aria-current="page"
-              class="font-semibold text-[var(--color-ink-soft)]"
+                {categoryInfo.name}
+              </li>
+            </ol>
+          </nav>
+          <div class="hub-title flex flex-wrap items-baseline gap-2">
+            {!catTile && <span class="text-[1.5rem]">{categoryInfo.icon}</span>}
+            <h1
+              class="m-0 text-[1.5rem] font-extrabold"
+              style={`color: ${categoryInfo.color}`}
             >
               {categoryInfo.name}
-            </li>
-          </ol>
-        </nav>
-        <div class="flex flex-wrap items-baseline gap-2">
-          <span class="text-[1.5rem]">{categoryInfo.icon}</span>
-          <h1
-            class="m-0 text-[1.5rem] font-extrabold"
-            style={`color: ${categoryInfo.color}`}
-          >
-            {categoryInfo.name}
-          </h1>
-          <span
-            class="font-light text-[var(--color-ink-soft)] max-[768px]:hidden"
-            >·</span
-          >
-          <span
-            class="max-w-[50%] truncate text-[0.88rem] text-[var(--color-ink-soft)] max-[768px]:max-w-full max-[768px]:basis-full max-[768px]:text-[0.78rem]"
-            >{categoryInfo.description}</span
-          >
-          <span
-            class="ms-auto rounded-[12px] bg-[var(--color-bg-soft)] px-2 py-[0.15rem] text-[0.78rem] text-[var(--color-ink-soft)]"
-            >{
-              t('category.articleCount').replace('{n}', String(articles.length))
-            }</span
-          >
+            </h1>
+            <span
+              class="font-light text-[var(--color-ink-soft)] max-[768px]:hidden"
+              >·</span
+            >
+            <span
+              class="max-w-[50%] truncate text-[0.88rem] text-[var(--color-ink-soft)] max-[768px]:max-w-full max-[768px]:basis-full max-[768px]:text-[0.78rem]"
+              >{categoryInfo.description}</span
+            >
+            <span
+              class="hub-count ms-auto rounded-[12px] bg-[var(--color-bg-soft)] px-2 py-[0.15rem] text-[0.78rem] text-[var(--color-ink-soft)]"
+              >{
+                t('category.articleCount').replace(
+                  '{n}',
+                  String(articles.length),
+                )
+              }</span
+            >
+            {
+              categoryUpdated && (
+                <span class="header-updated max-[768px]:hidden">
+                  {t('category.updatedLabel')} {categoryUpdated.slice(0, 10)}
+                </span>
+              )
+            }
+          </div>
           {
-            categoryUpdated && (
-              <span class="header-updated max-[768px]:hidden">
-                {t('category.updatedLabel')} {categoryUpdated.slice(0, 10)}
-              </span>
+            hubHook && (
+              <div class="hub-hook mt-3 max-w-[800px] text-[0.92rem] leading-[1.75] text-[var(--color-ink-soft)] max-[768px]:text-[0.85rem]">
+                <div class="header-hook-prose" set:html={hubHook} />
+                <a
+                  href="#hub-essay"
+                  class="mt-2 inline-block text-[0.82rem] font-semibold text-[var(--categoryColor)] no-underline transition-all duration-150 hover:underline"
+                >
+                  {t('category.readGuide')}
+                </a>
+                {essayMinutes && (
+                  <span class="hook-minutes">
+                    📖{' '}
+                    {t('category.essayMinutes').replace(
+                      '{n}',
+                      String(essayMinutes),
+                    )}
+                  </span>
+                )}
+              </div>
+            )
+          }
+          {
+            catTile && (
+              <img
+                class="hub-tile"
+                src={`${catTile}-256.webp`}
+                width="256"
+                height="256"
+                alt=""
+                decoding="async"
+              />
             )
           }
         </div>
-        {
-          hubHook && (
-            <div class="mt-3 max-w-[800px] text-[0.92rem] leading-[1.75] text-[var(--color-ink-soft)] max-[768px]:text-[0.85rem]">
-              <div class="header-hook-prose" set:html={hubHook} />
-              <a
-                href="#hub-essay"
-                class="mt-2 inline-block text-[0.82rem] font-semibold text-[var(--categoryColor)] no-underline transition-all duration-150 hover:underline"
-              >
-                {t('category.readGuide')}
-              </a>
-              {essayMinutes && (
-                <span class="hook-minutes">
-                  📖{' '}
-                  {t('category.essayMinutes').replace(
-                    '{n}',
-                    String(essayMinutes),
-                  )}
-                </span>
-              )}
-            </div>
-          )
-        }
       </div>
     </div>
 
@@ -1123,6 +1168,83 @@ const otherCategories = categories
     margin-inline-start: 0.6rem;
     font-size: 0.78rem;
     color: var(--color-ink-soft);
+  }
+
+  /* 主題磚與花磚牆（2026-12-04 識別 v3）。第一版把磚放在 header 右邊（ee998689ad）；
+     哲宇看了說「header拼滿變體當背景，然後用白色區塊放字看看」，照 /brand 簡報封面的
+     做法：整條 header 鋪花磚牆，字放在白色紙卡上，紙卡左上放這個主題的磚。
+     第二版鋪的是全站共用的彩色大牆；18:44 他說「我是說用類別的做變體，整片都是那個類別的顏色～」，
+     改成這個主題自己的磚拼成的牆（hub-<slug>.webp，可以一直往外接的一塊，重複鋪）。
+     有磚時標題前的小圖示不顯示（磚已經是這個主題的圖）。 */
+  .hub-band {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(1.75rem, 4vw, 3.25rem);
+    background-color: var(--categoryColor, #e9e2cf);
+    background-repeat: repeat;
+    background-position: center top;
+    /* 一塊 8×4 片、燒成 1600×800：鋪成 800 寬，一片磚 100 px（高解析螢幕剛好一比一） */
+    background-size: 800px auto;
+  }
+  /* 全站的 img 規則會給最高 400px 與 12px 圓角，紙卡上那片磚要蓋掉 */
+  .hub-head.has-tile {
+    position: relative;
+  }
+  .has-tile .hub-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      'tile crumb'
+      'tile title'
+      'hook hook';
+    column-gap: 1.25rem;
+    max-width: 54rem;
+    padding: 1.6rem 2rem 1.5rem;
+    border-radius: 2px;
+    background: var(--color-surface);
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.12),
+      0 22px 44px -22px rgb(0 0 0 / 0.5);
+  }
+  .has-tile .hub-crumb {
+    grid-area: crumb;
+    align-self: end;
+  }
+  .has-tile .hub-title {
+    grid-area: title;
+    align-self: start;
+  }
+  .has-tile .hub-hook {
+    grid-area: hook;
+  }
+  .hub-tile {
+    grid-area: tile;
+    width: 4.75rem;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    aspect-ratio: 1;
+    border-radius: 3px;
+    box-shadow:
+      0 1px 1px rgb(0 0 0 / 0.08),
+      0 8px 16px -8px rgb(0 0 0 / 0.4);
+  }
+  @media (max-width: 768px) {
+    .hub-band {
+      padding-block: 1rem;
+      background-size: 560px auto;
+    }
+    .has-tile .hub-card {
+      column-gap: 0.9rem;
+      padding: 1.1rem 1.1rem 1rem;
+    }
+    .hub-tile {
+      width: 4rem;
+    }
+    /* 標題欄變窄了，篇數靠左接在說明下面，不被推到畫面中間 */
+    .has-tile .hub-count {
+      margin-inline-start: 0;
+    }
   }
 
   /* "Updated {date}" badge next to the article-count pill (2026-07-10). */

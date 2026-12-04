@@ -34,6 +34,7 @@ import { readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGUAGES } from '../../src/config/languages.mjs';
+import { dupLangSplatRules } from './lib/dup-lang-redirects.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -383,7 +384,11 @@ async function main() {
       ? `\n# ═══ 資料驅動條目（由 reports/404-monitor/latest.json 產生，見 scripts/core/generate-redirects.mjs）═══\n${dataDrivenLines.join('\n')}\n`
       : '';
 
-  const output = `${manualBlock}${dataDrivenBlock}`;
+  // 萬用字元規則放最後，前面的逐條規則先比對。只進 public/_redirects。
+  const splatLines = dupLangSplatRules(NON_DEFAULT_ENABLED_LANGS);
+  const splatBlock = `\n# ═══ 語言碼貼兩次整族（scripts/core/lib/dup-lang-redirects.mjs）═══\n${splatLines.join('\n')}\n`;
+
+  const output = `${manualBlock}${dataDrivenBlock}${splatBlock}`;
   await writeFile(OUT_PATH, output);
 
   // 4b. Astro config 版本（寫的時候部署在 GitHub Pages，不讀 _redirects，
@@ -410,7 +415,7 @@ async function main() {
   for (const line of manualBlock.split('\n')) {
     if (line.startsWith('#') || !line.trim()) continue;
     const rule = parseRuleLine(line);
-    if (rule && !/\.[a-z0-9]{2,5}$/i.test(rule[0])) {
+    if (rule && !rule[0].includes('*') && !/\.[a-z0-9]{2,5}$/i.test(rule[0])) {
       astroRedirects[dec(rule[0])] = dec(rule[1]);
     }
   }
@@ -428,6 +433,7 @@ async function main() {
   const totalRuleCount = manualCount + kept.length;
 
   console.log(`   manual 條目：${manualCount} 條`);
+  console.log(`   萬用字元規則（語言碼貼兩次）：${splatLines.length} 條`);
   console.log(
     `   資料驅動候選（latest.json top_paths）：${topPaths.length} 條`,
   );

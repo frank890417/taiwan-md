@@ -3,9 +3,9 @@ title: 'SPORE-HARVEST-PIPELINE'
 description: '孢子回聲收割產線 v3.0 audience flywheel — metrics + reply content + 5-bucket factual challenge classifier + reader-driven EVOLVE trigger + reply draft + observer-gate ship + Chrome MCP execCommand pattern。核心哲學：人本 + 正確性 + 正直 + 透明度 + 誠懇'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v3.3'
-last_updated: 2026-11-18
-last_session: '2026-11-18-twmd-spore-harvest-am（直接 navigate 到 permalink 連兩班沒被轉址，放回第一順位，動態頁點進去留作備援）'
+current_version: 'v3.4'
+last_updated: 2026-12-04
+last_session: '2026-12-04 Threads 讀者貼文進化（讀者在自己帳號提到我們：不回但要讀，用語線索轉進用語班的 §讀者現場）'
 sister_docs:
   - 'SPORE-PIPELINE.md'
   - 'SPORE-WRITING.md'
@@ -1095,6 +1095,14 @@ https://www.threads.com/activity           ← 再看這個：按讚聚合 / 從
 
 - **回覆分頁看得到 permalink 掃不到的那一層**：permalink 的 `[data-pressable-container]` 只渲染頂層留言（見 MEMORY §神經迴路 2026-08-10「巢狀回覆不留缺口記號」）；`/activity/replies` 會把「讀者回覆我們的回覆」逐則列出來（09-19 實證：@yvelisse 對我們的邪修回覆再回一句，只在這裡出現）。分桶（A-G）直接對這份清單跑，處置照 §5-Bucket 表。
 - **全部分頁只拿來決定要打開誰**：聚合通知（「darhon30 和另外 1.2 萬人」）看不出單筆時間，但能告訴你哪支舊孢子還在被推（09-18 靠它撈到 #29 李洋 D+157 按讚翻倍）；有動靜才進 permalink 重抓數字寫 `add-metrics`，沒動靜不寫。
+- **「提及了你」那一列要打開讀一次，再決定轉去哪裡**（v3.4，2026-12-04）：讀者在自己帳號提到我們，那是別人家的貼文，照舊不回；但貼文本身常帶現成的內容線索，「不回」不等於「不讀」。打開 permalink 讀主文與作者自己的留言（登出視角也讀得到，2026-12-04 用內建瀏覽器實測：主文、作者留言、頂層留言都在），照內容轉：
+  - 提到**用語保存計畫**、列了詞 → 貼文網址＋讀者列的詞原樣寫進當月 `reports/research/YYYY-MM/terminology-gap.md` 的 §讀者現場（不判斷是不是支語，判斷留給 `twmd-terminology-trends-monthly`，它每月 5 日開搜前先讀這一節）
+  - 指出文章的事實錯誤 → 照 §5-Bucket 的 A／C 桶處理
+  - 替文章補人物、事件、作品 → 照 B 桶寫進 `HARVEST-EVOLVES-PENDING/`
+  - 純分享、純感謝 → 只記一行
+
+  memory 寫「讀了、轉去哪裡」，不只寫「不回」。誕生：@66.koreantranslator 11-03 的貼文（12-04 讀到時 1.6 萬次瀏覽）介紹用語保存計畫，作者留言列了十九個「網友常用」的詞。11-04 收成班在動態頁看到這則提及，照「讀者自己帳號不回」處理，沒有打開；11-05 用語班的月報寫「Threads 要登入，切面 A 9 到 11 月零命中」。兩班隔一天、各自都照規則做，十九個詞沒有傳過去。WebSearch 進不了 threads.com、Threads 搜尋要登入，收成班手上那個登入的動態頁，是目前 Threads 讀者現場進得了用語班的唯一入口。
+
 - **限制**：動態頁只回溯最近幾週，且 Threads 不保證每則回覆都進通知；它取代的是「逐篇打開找新留言」這個入口，不取代 D+0〜D+7 窗口內的 permalink 完整掃描。
 - **兩個分頁都掃完、沒有 A-D 桶、現役批次無新數字 → 本輪是合法的 no-op harvest**（commit 只含 memory + 索引，不寫空 batch log；把「掃了哪兩頁、看到什麼、為什麼不用回」寫進 memory，讓「看到才判斷不用回」跟「沒看到所以沒回」在紀錄上分得開）。
 
@@ -1653,6 +1661,8 @@ _執行責任：AI 主責 Step 1-5 + 7-8；人類主責 Step 6（回覆留言）
 _每次執行留 log 到 `docs/factory/SPORE-HARVESTS/{N}-{slug}-{date}.md`_
 
 _v2.0 | 2026-05-11 cranky-newton — Spine restoration 對齊 REWRITE v5.0 + MAINTAINER v2.0：頂部加 ASCII spine（D+1 → D+7 cadence + 6h decision gate + Reach×Accuracy trigger + atomic batch log SSOT 顯化）+ Hard Gate Inventory 集中 table（9 gates）+ Top 5 最常忘 step + 跨檔案職責分工 standalone table（明確跟 SPORE-PIPELINE / VERIFY / FACTCHECK / DATA-REFRESH 分工 + atomic batch log 寫入路徑強化）。觸發：[reports/pipelines-audit-2026-05-11.md](../../reports/pipelines-audit-2026-05-11.md) Tier A.2 SPORE family audit。D+1-D+7 prose body 不動（已健康，5/8 Phase 6 SSOT cleanup 保留）。_
+
+_v3.4 | 2026-12-04 Threads 讀者貼文進化 — §動態頁加「提及了你」那一列的處置：不回，但要打開讀，照內容轉給用語班（`terminology-gap.md` §讀者現場）、A／C 桶或 B 桶。觸發是 @66.koreantranslator 11-03 介紹用語保存計畫的貼文：收成班 11-04 看到、用語班 11-05 回報 Threads 看不到，十九個詞在兩班之間掉了一個月。_
 
 _v3.3 | 2026-11-18 twmd-spore-harvest-am — §Chrome MCP harvest pattern 進場順序改回：直接 `navigate` 到 /post/ URL 在 11-17、11-18 兩班都落在 canonical permalink（#29 李洋），照 11-17 交接寫好的零判斷條件把它放回 Step A0，動態頁座標點進去降為被轉址時的備援 Step A。_
 

@@ -1,16 +1,60 @@
 ---
 /**
- * /brand — Taiwan.md 識別手冊 v2.2（2026-10-23 改版：單一家族標準字、手冊重寫成規格先行）。
+ * /brand — Taiwan.md 識別手冊 v3.0（2026-12-04：標誌換成花磚）。
  *
- * 這一頁不手寫任何幾何與色值：標誌、地形行、標準字外框、色彩 tokens 全部來自
- * src/data/brand/identity.json（由 docs/brand/source/build-identity.mjs 產生），
- * 圖示來自 src/icons/taiwan-icons.mjs。規範改了，改上游再重建，這頁跟著變。
- * 設計報告：reports/design-identity-system-2026-10-22.md（§十四是 v2.2 的審視與改版）
+ * 這一頁不手寫任何幾何與色值：
+ * - 花磚（標誌、釉色兩套預設、文法數字、渲染圖的路徑與尺寸）來自 src/data/brand/tile.json，
+ *   由 docs/brand/tile/build-brand-v3.mjs 產生；渲染圖由 docs/brand/tile/bake.mjs 預先燒好，
+ *   存在 public/brand/tile/render/，這頁只讀圖，不在瀏覽器裡跑 three.js。
+ * - 標準字外框、介面色彩 tokens、行島與地形行來自 src/data/brand/identity.json
+ *   （docs/brand/source/build-identity.mjs）。
+ * - 圖示來自 src/icons/taiwan-icons.mjs。
+ * 規範改了，改上游再重建，這頁跟著變。
+ *
+ * 多語：讀者看得到的字全部從 src/i18n/brand-<lang>.ts 取（loader 是 src/i18n/brand.ts），
+ * 這個模板不寫死任何一國語言的介面文字。刻意留中文、不進字串表的只有三種：
+ * 花磚組合裡的中文標準字外框、字體樣張（展示中文字體本身）、應用示意裡的範例畫面。
  */
 import Layout from '../layouts/Layout.astro';
 import identity from '../data/brand/identity.json';
+import tile from '../data/brand/tile.json';
 import { emojiIcons, icons, iconGroups } from '../icons/taiwan-icons.mjs';
+import type { Lang } from '../types';
+import { brandT } from '../i18n/brand';
+import { useTranslations } from '../i18n/utils';
+
+export interface Props {
+  lang?: Lang;
+}
+const { lang = 'zh-TW' } = Astro.props;
+const t = brandT(lang);
+// 十三大主題的名字沿用全站 ui.ts 的 categoryConfig.<slug>（每個語言都有）
+const ui = useTranslations(lang);
+const sep = t('brand.list.sep');
 const emojiCount = Object.keys(emojiIcons).length;
+const T = tile as any;
+const rs = (k: string) => T.renders[k] as { src: string; w: number; h: number };
+// 主題磚：十三大主題各一片（docs/brand/tile/lib/category-tiles.mjs、DRAWING.md）
+type Cat = {
+  slug: string;
+  name: string;
+  motif: string;
+  glaze: string;
+  round: number;
+};
+const CATS = (T.categories ?? []) as Cat[];
+const catName = (c: Cat) => {
+  const k = `categoryConfig.${c.slug}` as Parameters<typeof ui>[0];
+  const v = ui(k);
+  return v && v !== k ? v : c.name;
+};
+const catMotif = (c: Cat) => t.data(`brand.data.motif.${c.slug}`, c.motif);
+const glazeName = (g: string) => t.term('brand.data.glaze.', g);
+const catImg = (c: Cat) => {
+  const a = rs(`cat-${c.slug}-256`);
+  const b = rs(`cat-${c.slug}`);
+  return `<img src="${a.src}" srcset="${a.src} 1x, ${b.src} 2x" width="${a.w}" height="${a.h}" alt="${t('brand.categories.tile.alt', { name: catName(c), motif: catMotif(c), glaze: glazeName(c.glaze) })}" loading="lazy" decoding="async"/>`;
+};
 
 type Rect = { x: number; y: number; w: number; h: number; t: number };
 const I = identity as any;
@@ -61,7 +105,7 @@ const markSvg = (
     ink = 'var(--b-ink-1)',
     acc = 'var(--b-brand)',
     pad = 0.12,
-    title = 'Taiwan.md 標誌：行島',
+    title = t('brand.graphics.ridge.flat.aria'),
   } = {},
 ) => {
   const p = islandW * pad;
@@ -123,8 +167,150 @@ const lockupSvg = ({
         <line x1="${LK.textX}" x2="${LK.textX}" y1="${f(top)}" y2="${f(bottom)}"/>
       </g>`
     : '';
-  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${LK.textX} 0)">${words}${zhp}</g>${g}</svg>`;
+  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="${t('brand.lockup.aria')}">${mark}<g transform="translate(${LK.textX} 0)">${words}${zhp}</g>${g}</svg>`;
 };
+// v3 組合：正方形的花磚（預先渲染的 PNG）＋同一份標準字外框。
+// mode 'auto' 會放淺深兩張磚，由頁面主題決定顯示哪一張；放在固定底色上時指定 light／dark。
+const TL = T.lockup as {
+  markToCap: number;
+  gapToCap: number;
+  clearToCap: number;
+  minCapPx: number;
+};
+const tileGeo = (zh: boolean) => {
+  const X = LK.capHeight;
+  const m = TL.markToCap * X;
+  const c = TL.clearToCap * X;
+  const top0 = -X / 2 - m / 2;
+  const tx = m + TL.gapToCap * X;
+  const top = top0 - c;
+  const bottom = Math.max(top0 + m, zh ? LK.zhBaseline + X * 0.12 : 0) + c;
+  const width = tx + Math.max(LK.wordWidth, zh ? LK.zhWidth : 0) + c * 2;
+  return { X, m, c, top0, tx, top, bottom, width };
+};
+const tileLockupSvg = ({
+  zh = false,
+  mode = 'auto' as 'auto' | 'light' | 'dark' | 'flat-light' | 'flat-dark',
+  ink = 'var(--b-ink-1)',
+  acc = 'var(--b-brand)',
+  sub = 'var(--b-ink-2)',
+  // 磚在組合裡常顯示到 200 px 上下，Retina 要 400 px 以上才不糊（12/04 22:4x 哲宇「有一點糊」）。
+  // 預設用 1024 的透明 WebP（約 110 KB，比 256 的 PNG 還小），整頁共用一個檔；要小檔再傳 px（256／128…，用 PNG）。
+  px = 1024,
+  guides = false,
+} = {}) => {
+  const { X, m, c, top0, tx, top, bottom, width } = tileGeo(zh);
+  const img = (k: string, cls = '') =>
+    `<image href="${rs(px >= 1024 ? `mark-${k}` : `mark-${k}-${px}`).src}" x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}"${cls ? ` class="${cls}"` : ''}/>`;
+  // 平塗版：整組小到磚不到 64 px 時（例如頁首）用向量，不用渲染圖
+  const flat = (k: string) =>
+    (T.vector[k] as string).replace(
+      /^<svg[^>]*>/,
+      `<svg x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}" viewBox="0 0 100 100">`,
+    );
+  const mark =
+    mode === 'auto'
+      ? img('light', 'b-tl-l') + img('dark', 'b-tl-d')
+      : mode === 'flat-light'
+        ? flat('flat32')
+        : mode === 'flat-dark'
+          ? flat('flat32dark')
+          : img(mode);
+  const words = `<use href="#b-word" style="--wi:${ink};--wa:${acc}"/>`;
+  const zhp = zh ? `<use href="#b-zh" style="--ws:${sub}"/>` : '';
+  const g = guides
+    ? `<g fill="none" stroke="var(--b-signal)" stroke-width="12" opacity=".85">
+        <rect x="${f(-c)}" y="${f(top)}" width="${f(width)}" height="${f(bottom - top)}" stroke-dasharray="36 24"/>
+        <line x1="${f(-c)}" x2="${f(width - c)}" y1="0" y2="0"/>
+        <line x1="${f(-c)}" x2="${f(width - c)}" y1="${f(-X)}" y2="${f(-X)}"/>
+        <line x1="${f(m)}" x2="${f(m)}" y1="${f(top)}" y2="${f(bottom)}"/>
+        <line x1="${f(tx)}" x2="${f(tx)}" y1="${f(top)}" y2="${f(bottom)}"/>
+      </g>`
+    : '';
+  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="${t('brand.lockup.aria')}">${mark}<g transform="translate(${f(tx)} 0)">${words}${zhp}</g>${g}</svg>`;
+};
+// 渲染圖：<img> 一律帶寬高，避免載入時版面跳動
+// 有 @2x 的（build-brand-v3.mjs 的 HI 表）自動帶 srcset，Retina 螢幕拿兩倍像素；k2 可指定別張當 2x
+// 標誌的 PNG 沒有 @2x：小的拿兩倍尺寸那張，256 以上拿 1024 的透明 WebP（比 512 PNG 小四倍）
+const twoX = (k: string) => {
+  if (T.renders[`${k}@2x`]) return `${k}@2x`;
+  const m = k.match(/^(mark-(?:light|dark))-(\d+)$/);
+  if (!m) return undefined;
+  const n = +m[2] * 2;
+  return n <= 256 && T.renders[`${m[1]}-${n}`] ? `${m[1]}-${n}` : m[1];
+};
+const srcset2x = (k: string, k2 = twoX(k)) => {
+  const r2 = (k2 ? T.renders[k2] : undefined) as { src: string } | undefined;
+  return r2 ? `${rs(k).src} 1x, ${r2.src} 2x` : undefined;
+};
+const rimg = (k: string, alt = '', lazy = true, cls = '', k2?: string) => {
+  const r = rs(k);
+  const ss = srcset2x(k, k2);
+  return `<img src="${r.src}"${ss ? ` srcset="${ss}"` : ''} width="${r.w}" height="${r.h}" alt="${alt}"${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}/>`;
+};
+// 〈花磚怎麼燒出來〉六個步驟：圖由 build-brand-v3.mjs 的 steps-* 場景燒出，圖說只寫產線真的做的事
+const FIRE_STEPS = [
+  'steps-1-line',
+  'steps-2-color',
+  'steps-3-dull',
+  'steps-4-relief',
+  'steps-5-glaze',
+  'steps-6-fired',
+].map((k, i) => ({
+  k,
+  t: t(`brand.origin.steps.${i + 1}.title` as Parameters<typeof t>[0]),
+  c: t(`brand.origin.steps.${i + 1}.text` as Parameters<typeof t>[0]),
+  alt: t(`brand.origin.steps.${i + 1}.alt` as Parameters<typeof t>[0]),
+}));
+// 花磚牆滿版：渲染圖四周有一圈留白，CSS 放大 8% 裁掉；寬螢幕給 4800 寬的版本
+const wallImg = (alt: string, eager = false) =>
+  `<img class="b-wall-img" src="${rs('wall-2400').src}" srcset="${rs('wall-2400').src} 2400w, ${rs('wall-4800').src} 4800w" sizes="100vw" width="2400" height="960" alt="${alt}"${eager ? '' : ' loading="lazy" decoding="async"'}/>`;
+const PL = T.presets.light;
+const PD = T.presets.dark;
+const presetName = (p: { name: string }, dark: number | boolean) =>
+  t.data(dark ? 'brand.preset.dark' : 'brand.preset.light', p.name);
+// 行內元素裡的字先算好，模板寫成一行：Prettier 把長運算式拆行時，
+// 行內元素頭尾會多出看得見的空白（span、code 內尤其明顯）
+const roleName = (r: { key: string; name: string }) =>
+  t.data(`brand.data.role.${r.key}`, r.name);
+const groundContrast = (n: number | string) =>
+  t('brand.color.glaze.contrast', { n });
+const markHeightDesc = t('brand.wordmark.ratio.markHeight.desc', {
+  n: TL.markToCap,
+});
+const clearDesc = t('brand.wordmark.ratio.clear.desc', { n: TL.clearToCap });
+const renderCap = {
+  b: t('brand.mark.sizes.render.label'),
+  t: t('brand.mark.sizes.render.text'),
+};
+// 圖說「<b>標籤</b>說明」同理，先算好才放得進一行
+const caps = {
+  flat: {
+    b: t('brand.graphics.ridge.flat.label'),
+    t: t('brand.graphics.ridge.flat.text', { n: I.spec.lines }),
+  },
+  og: { b: t('brand.apps.share.og.label'), t: t('brand.apps.share.og.text') },
+  home: t('brand.apps.devices.homeLight'),
+  slide: t('brand.apps.print.slide.label'),
+  sticker: {
+    b: t('brand.apps.print.sticker.label'),
+    t: t('brand.apps.print.sticker.text'),
+  },
+};
+const measure = {
+  a: t('brand.layout.measure.desc'),
+  z: t('brand.layout.measure.descEnd'),
+};
+const groupCount = (set: object) =>
+  t('brand.icons.group.count', { n: Object.keys(set).length });
+const iconLabel = (name: string, label: string) =>
+  t.data(`brand.icons.label.${name}`, label);
+const moldCap = (T.mold as string[]).map(glazeName).join(sep);
+const lockupMinPx = Math.round(
+  ((tileGeo(false).bottom - tileGeo(false).top - 2 * tileGeo(false).c) /
+    LK.capHeight) *
+    TL.minCapPx,
+);
 // 標準字單獨展示：基線、x 字高、大寫高三條線
 const wordGuideSvg = (() => {
   const cap = WM.capHeight;
@@ -134,7 +320,7 @@ const wordGuideSvg = (() => {
     `<text x="${w + 110}" y="${f(y + 38)}" font-size="112" fill="var(--b-ink-3)" font-family="IBM Plex Mono, monospace">${t}</text>`;
   const line = (y: number) =>
     `<line x1="-120" x2="${w + 60}" y1="${y}" y2="${y}" stroke="var(--b-line-strong)" stroke-width="3"/>`;
-  return `<svg viewBox="-120 -900 ${w + 1240} 1060" role="img" aria-label="標準字的基線、x 字高與大寫高">${line(0)}${line(-xh)}${line(-cap)}<use href="#b-word" style="--wi:var(--b-ink-1);--wa:var(--b-brand)"/>${lab(-cap, `大寫高 ${cap}`)}${lab(-xh, `x 字高 ${xh}`)}${lab(0, '基線 0')}</svg>`;
+  return `<svg viewBox="-120 -900 ${w + 1240} 1060" role="img" aria-label="${t('brand.wordmark.guide.aria')}">${line(0)}${line(-xh)}${line(-cap)}<use href="#b-word" style="--wi:var(--b-ink-1);--wa:var(--b-brand)"/>${lab(-cap, t('brand.wordmark.guide.cap', { n: cap }))}${lab(-xh, t('brand.wordmark.guide.xh', { n: xh }))}${lab(0, t('brand.wordmark.guide.base'))}</svg>`;
 })();
 const ridgeSvg = ({
   stroke = 'var(--b-ink-1)',
@@ -143,7 +329,7 @@ const ridgeSvg = ({
 } = {}) => {
   const pad = islandW * 0.08;
   const lift = islandH * 0.1;
-  return `<svg viewBox="${-pad} ${f(-pad - lift)} ${f(islandW + 2 * pad)} ${f(islandH + 2 * pad + lift)}" role="img" aria-label="地形行：台灣本島 ${I.ridge.length} 行依真實高程抬升"><use href="#b-ridge" style="--rs:${stroke};--rb:${bg};--rw:${sw}"/></svg>`;
+  return `<svg viewBox="${-pad} ${f(-pad - lift)} ${f(islandW + 2 * pad)} ${f(islandH + 2 * pad + lift)}" role="img" aria-label="${t('brand.graphics.ridge.raised.aria', { n: I.ridge.length })}"><use href="#b-ridge" style="--rs:${stroke};--rb:${bg};--rw:${sw}"/></svg>`;
 };
 // 地形行與標準字外框各寫一次，頁面其他地方用 <use> 引用（同一份路徑出現十幾次，省下約 400 KB）
 const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -168,18 +354,22 @@ const iconSvgInline = (name: string, size = 24, extra = '') =>
   `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true" ${extra}><path d="${(icons as Record<string, string>)[name]}"/></svg>`;
 
 // ── 章節 ──────────────────────────────────────────────────────────────
-const chapters = [
-  ['mark', '標誌'],
-  ['wordmark', '標準字'],
-  ['color', '色彩'],
-  ['type', '字體'],
-  ['icons', '圖示'],
-  ['graphics', '圖形元素'],
-  ['layout', '版面與語氣'],
-  ['apps', '應用'],
-  ['use', '使用規範'],
-  ['downloads', '下載'],
-];
+const chapters = (
+  [
+    'origin',
+    'mark',
+    'wordmark',
+    'color',
+    'type',
+    'icons',
+    'graphics',
+    'categories',
+    'layout',
+    'apps',
+    'use',
+    'downloads',
+  ] as const
+).map((id) => [id, t(`brand.ch.${id}`)] as const);
 const no = (id: string) =>
   String(chapters.findIndex(([k]) => k === id) + 1).padStart(2, '0');
 
@@ -217,35 +407,42 @@ const geoSvg = (() => {
 })();
 
 // ── 色彩 ──────────────────────────────────────────────────────────────
-const primaries = [
-  { key: 'paper', name: '紙', use: '版面底色' },
-  { key: 'ink-1', name: '黑潮墨', use: '標題、內文、標誌的行' },
-  {
-    key: 'brand',
-    name: '臺灣青',
-    use: '北迴歸線那一行、.md、連結、焦點框',
-    pms: 'Pantone 3295 C',
-  },
-  { key: 'signal', name: '九重葛', use: '一頁一處：勘誤、最重要的數字' },
+const tokenMeta = (key: string) => ({
+  key,
+  name: t(`brand.color.token.${key}.name` as Parameters<typeof t>[0]),
+  use: t(`brand.color.token.${key}.use` as Parameters<typeof t>[0]),
+});
+const primaries: { key: string; name: string; use: string; pms?: string }[] = [
+  tokenMeta('paper'),
+  tokenMeta('ink-1'),
+  { ...tokenMeta('brand'), pms: 'Pantone 3295 C' },
+  tokenMeta('signal'),
 ];
 const secondaries = [
-  { key: 'paper-2', name: '紙・次', use: '卡片、區塊交替' },
-  { key: 'ink-2', name: '墨・次', use: '次要文字、說明' },
-  { key: 'ink-3', name: '墨・提示', use: '圖說、時間戳' },
-  { key: 'line', name: '線', use: '框線、分隔' },
-  { key: 'ok', name: '好', use: '通過、已驗證' },
-  { key: 'warn', name: '注意', use: '待確認、過期' },
-  { key: 'bad', name: '嚴重', use: '失敗、斷鏈' },
-];
+  'paper-2',
+  'ink-2',
+  'ink-3',
+  'line',
+  'ok',
+  'warn',
+  'bad',
+].map(tokenMeta);
 const area = (
   [
-    ['paper', 70, '紙 70%'],
-    ['paper-2', 12, '紙・次 12%'],
-    ['ink-1', 12, '墨 12%'],
-    ['brand', 5, '青 5%'],
-    ['signal', 1, ''],
-  ] as [string, number, string][]
-).map(([k, w, n]) => ({ bg: LT[k], fg: onColor(LT[k]), w, n }));
+    ['paper', 70, true],
+    ['paper-2', 12, true],
+    ['ink-1', 12, true],
+    ['brand', 5, true],
+    ['signal', 1, false],
+  ] as [string, number, boolean][]
+).map(([k, w, label]) => ({
+  bg: LT[k],
+  fg: onColor(LT[k]),
+  w,
+  n: label
+    ? t(`brand.color.area.${k}` as Parameters<typeof t>[0], { n: w })
+    : '',
+}));
 const pairs = [
   ['ink-1', 'paper'],
   ['ink-2', 'paper'],
@@ -259,7 +456,9 @@ const pairs = [
   light: contrast(LT[fg], LT[bg]),
   dark: contrast(DT[fg], DT[bg]),
 }));
-const catNames: string[] = I.tokens.categorical_names;
+const catNames: string[] = (I.tokens.categorical_names as string[]).map((n) =>
+  t.term('brand.data.datacolor.', n),
+);
 const catLight: string[] = I.tokens.categorical.light;
 const catDark: string[] = I.tokens.categorical.dark;
 const seqLight: string[] = I.tokens.sequential.light;
@@ -267,192 +466,214 @@ const seqDark: string[] = I.tokens.sequential.dark;
 
 // ── 圖示 ──────────────────────────────────────────────────────────────
 const groupMeta: Record<string, string> = {
-  category: '分類',
-  interface: '介面',
-  content: '內容',
+  category: t('brand.icons.group.category'),
+  interface: t('brand.icons.group.interface'),
+  content: t('brand.icons.group.content'),
 };
 const groups = Object.entries(
   iconGroups as Record<string, Record<string, string>>,
 );
 const iconCount = Object.keys(icons).length;
-const gridDemoSvg = `<svg viewBox="0 0 24 24" role="img" aria-label="圖示格線示意"><defs><pattern id="b-g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="var(--b-line)" stroke-width=".04"/></pattern></defs><rect width="24" height="24" fill="url(#b-g1)"/><rect x="2" y="2" width="20" height="20" fill="none" stroke="var(--b-signal)" stroke-width=".06" stroke-dasharray=".4 .3"/><path d="${(icons as Record<string, string>).archive}" fill="none" stroke="var(--b-ink-1)" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M8.5 12h7 M8.5 16h5" fill="none" stroke="var(--b-brand)" stroke-width="1.75"/></svg>`;
+const gridDemoSvg = `<svg viewBox="0 0 24 24" role="img" aria-label="${t('brand.icons.grammar.aria')}"><defs><pattern id="b-g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="var(--b-line)" stroke-width=".04"/></pattern></defs><rect width="24" height="24" fill="url(#b-g1)"/><rect x="2" y="2" width="20" height="20" fill="none" stroke="var(--b-signal)" stroke-width=".06" stroke-dasharray=".4 .3"/><path d="${(icons as Record<string, string>).archive}" fill="none" stroke="var(--b-ink-1)" stroke-width="1.75" stroke-linecap="butt" stroke-linejoin="miter"/><path d="M8.5 12h7 M8.5 16h5" fill="none" stroke="var(--b-brand)" stroke-width="1.75"/></svg>`;
 const sizeUse: Record<number, string> = {
-  16: '導覽列、表格、標籤',
-  20: '內文行內、按鈕',
-  24: '卡片、步驟',
-  32: '分類格、標題旁',
-  48: '大標、空狀態',
+  16: t('brand.icons.size.16'),
+  20: t('brand.icons.size.20'),
+  24: t('brand.icons.size.24'),
+  32: t('brand.icons.size.32'),
+  48: t('brand.icons.size.48'),
 };
 
 // ── 基因條：真實文章的封面圖 ─────────────────────────────────────────
 const genes = [
   {
-    title: '黃魚鴞',
+    title: t('brand.graphics.genes.owl'),
     href: '/nature/黃魚鴞',
     img: '/article-images/nature/tawny-fish-owl-gailhampshire-2009.webp',
   },
   {
-    title: '大安溪倚天劍',
+    title: t('brand.graphics.genes.taiwania'),
     href: '/nature/大安溪倚天劍',
     img: '/article-images/nature/taiwania-nantou-shihchuan.webp',
   },
   {
-    title: '颱風',
+    title: t('brand.graphics.genes.typhoon'),
     href: '/nature/颱風',
     img: '/article-images/nature/morakot-modis-satellite-2009.webp',
   },
   {
-    title: '夜市文化',
+    title: t('brand.graphics.genes.nightMarket'),
     href: '/food/夜市文化',
     img: '/article-images/food/shilin-night-market-crowd-2015.webp',
   },
   {
-    title: '台灣醬油',
+    title: t('brand.graphics.genes.soySauce'),
     href: '/food/醬油',
     img: '/article-images/food/wanjashan-soy-sauce-2006.webp',
   },
   {
-    title: '台灣早餐文化',
+    title: t('brand.graphics.genes.breakfast'),
     href: '/food/台灣早餐文化',
     img: '/article-images/food/taiwan-breakfast-hero-set.webp',
   },
 ];
 
-// ── 錯誤用法 ──────────────────────────────────────────────────────────
-const recolored = markSvg(I.master)
-  .replace(
-    /<rect([^>]*)fill="var\(--b-ink-1\)"/,
-    '<rect$1fill="var(--b-signal)"',
-  )
-  .replace(/<rect([^>]*)fill="var\(--b-ink-1\)"/, '<rect$1fill="#c98a1b"');
-const centered = markSvg(
-  (I.master as Rect[]).map((r) => ({ ...r, x: islandW / 2 - r.w / 2 })),
-);
-const gradient = markSvg(I.master, {
-  ink: 'url(#b-grad)',
-  acc: 'url(#b-grad)',
-}).replace(
-  '<rect',
-  '<defs><linearGradient id="b-grad" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><rect',
-);
+// ── 錯誤用法（花磚）────────────────────────────────────────────────
+const markImg = (k = 'mark-light-256', style = '') =>
+  `<img src="${rs(k).src}" srcset="${srcset2x(k)}" width="256" height="256" alt=""${style ? ` style="${style}"` : ''}/>`;
 const misuses = [
   {
-    html: recolored,
-    t: '多畫一行顏色',
-    d: '只有北迴歸線是真實的緯線，多一行就成了裝飾。',
+    html: markImg('mark-light-256', 'filter:hue-rotate(150deg) saturate(1.8)'),
+    t: t('brand.use.misuse.glaze.title'),
+    d: t('brand.use.misuse.glaze.desc'),
   },
   {
-    html: markSvg(I.master),
+    html: markImg(),
     cls: 'is-stretch',
-    t: '拉寬或壓扁',
-    d: `高寬比 ${I.island.aspect} 是本島的真實比例。`,
+    t: t('brand.use.misuse.stretch.title'),
+    d: t('brand.use.misuse.stretch.desc'),
   },
   {
-    html: markSvg(I.master),
-    cls: 'is-round',
-    t: '改成圓頭',
-    d: '圓頭吃掉富貴角與鵝鑾鼻，看起來也像載入中的骨架。',
-  },
-  {
-    html: centered,
-    t: '置中排齊',
-    d: '每一行的位置來自海岸線，排齊就不是台灣。',
-  },
-  {
-    html: markSvg(I.master),
+    html: markImg(),
     cls: 'is-rot',
-    t: '旋轉',
-    d: '行是緯線，永遠水平。',
+    t: t('brand.use.misuse.rotate.title'),
+    d: t('brand.use.misuse.rotate.desc'),
+  },
+  {
+    html: markImg(),
+    cls: 'is-dark',
+    t: t('brand.use.misuse.dark.title'),
+    d: t('brand.use.misuse.dark.desc'),
+  },
+  {
+    html: T.vector.flat32.replace('width="32" height="32"', ''),
+    t: t('brand.use.misuse.flat.title'),
+    d: t('brand.use.misuse.flat.desc'),
+  },
+  {
+    html: markImg(),
+    cls: 'is-crop',
+    t: t('brand.use.misuse.crop.title'),
+    d: t('brand.use.misuse.crop.desc'),
   },
   {
     html: '<span data-preserve-emoji>🇹🇼</span><span class="b-mis-word">Taiwan.md</span>',
     cls: 'is-flag',
-    t: '用國旗代替標誌',
-    d: 'Taiwan.md 不是政府也不是政黨。',
+    t: t('brand.use.misuse.flag.title'),
+    d: t('brand.use.misuse.flag.desc'),
   },
   {
-    html: markSvg(I.master, { ink: '#ffffff', acc: '#ffffff' }),
+    html: markImg(),
     cls: 'is-busy',
-    t: '直接壓在照片上',
-    d: '先加墨色遮罩到對比 4.5:1 以上。',
-  },
-  {
-    html: gradient,
-    t: '漸層或綠藍配色',
-    d: '大面積的綠或藍在台灣會被讀成政黨色。',
+    t: t('brand.use.misuse.photo.title'),
+    d: t('brand.use.misuse.photo.desc'),
   },
 ];
 
 // ── 下載 ──────────────────────────────────────────────────────────────
+// v3 花磚：渲染版 PNG 在 /brand/tile/render/，向量與 tokens 在 /brand/tile/。
+// v2 的地形行與標準字檔案留在 /brand/。行島標誌 12/04 起下架（哲宇 15:36 定：留作圖形元素），不再給下載。
 const downloads: string[] = I.downloads;
-const dlNote: Record<string, string> = {
-  'taiwanmd-lockup.svg': '組合・淺底',
-  'taiwanmd-lockup-dark.svg': '組合・深底',
-  'taiwanmd-lockup-zh.svg': '組合＋中文・淺底',
-  'taiwanmd-lockup-zh-dark.svg': '組合＋中文・深底',
-  'taiwanmd-mark.svg': '標誌・淺底',
-  'taiwanmd-mark-dark.svg': '標誌・深底',
-  'taiwanmd-mark-mono.svg': '標誌・單色',
-  'taiwanmd-wordmark.svg': '標準字',
-  'taiwanmd-favicon-16.svg': '16 px 逐像素',
-  'taiwanmd-favicon-32.svg': '32 px 逐像素',
-  'taiwanmd-app-icon.svg': 'App 圖示',
-  'taiwanmd-app-icon-180.png': 'App 圖示 180',
-  'taiwanmd-app-icon-192.png': 'App 圖示 192',
-  'taiwanmd-app-icon-512.png': 'App 圖示 512',
-  'taiwanmd-lockup-256.png': '組合・淺底 PNG',
-  'taiwanmd-lockup-dark-256.png': '組合・深底 PNG',
-  'taiwanmd-ridge.svg': '地形行・淺底',
-  'taiwanmd-ridge-dark.svg': '地形行・深底',
-  'taiwanmd-tokens.json': '色彩 tokens',
+type Dl = {
+  href: string;
+  name: string;
+  file: string;
+  dark?: boolean;
+  json?: boolean;
 };
-const dlGroups = [
+const tdl = (file: string, name: string, dark = false): Dl => ({
+  href: `/brand/tile/${file}`,
+  name,
+  file,
+  dark,
+  json: file.endsWith('.json'),
+});
+const rdl = (k: string, name: string, dark = false): Dl => ({
+  href: rs(k).src,
+  name,
+  file: rs(k).src.split('/').pop()!,
+  dark,
+});
+const v2dl = (file: string, name: string, dark = false): Dl => ({
+  href: `/brand/${file}`,
+  name,
+  file,
+  dark,
+  json: file.endsWith('.json'),
+});
+const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   {
-    title: '組合',
+    title: t('brand.downloads.render.title'),
+    note: t('brand.downloads.render.note'),
     files: [
-      'taiwanmd-lockup.svg',
-      'taiwanmd-lockup-dark.svg',
-      'taiwanmd-lockup-zh.svg',
-      'taiwanmd-lockup-zh-dark.svg',
-      'taiwanmd-lockup-256.png',
-      'taiwanmd-lockup-dark-256.png',
+      rdl('mark-light-1024', t('brand.downloads.render.light', { n: 1024 })),
+      rdl('mark-light-512', t('brand.downloads.render.light', { n: 512 })),
+      rdl('mark-light-256', t('brand.downloads.render.light', { n: 256 })),
+      rdl(
+        'mark-dark-1024',
+        t('brand.downloads.render.dark', { n: 1024 }),
+        true,
+      ),
+      rdl('mark-dark-512', t('brand.downloads.render.dark', { n: 512 }), true),
+      rdl('mark-dark-256', t('brand.downloads.render.dark', { n: 256 }), true),
     ],
   },
   {
-    title: '標誌與標準字',
+    title: t('brand.downloads.vector.title'),
+    note: t('brand.downloads.vector.note'),
     files: [
-      'taiwanmd-mark.svg',
-      'taiwanmd-mark-dark.svg',
-      'taiwanmd-mark-mono.svg',
-      'taiwanmd-wordmark.svg',
+      tdl('taiwanmd-tile-light.svg', t('brand.downloads.vector.light')),
+      tdl('taiwanmd-tile-dark.svg', t('brand.downloads.vector.dark'), true),
+      tdl('taiwanmd-tile-mono.svg', t('brand.downloads.vector.mono')),
+      v2dl('taiwanmd-wordmark.svg', t('brand.downloads.vector.wordmark')),
     ],
   },
   {
-    title: '小尺寸與 App',
+    title: t('brand.downloads.small.title'),
+    note: t('brand.downloads.small.note'),
     files: [
-      'taiwanmd-favicon-16.svg',
-      'taiwanmd-favicon-32.svg',
-      'taiwanmd-app-icon.svg',
-      'taiwanmd-app-icon-512.png',
-      'taiwanmd-app-icon-192.png',
-      'taiwanmd-app-icon-180.png',
+      tdl('taiwanmd-tile-32.svg', t('brand.downloads.small.light', { n: 32 })),
+      tdl(
+        'taiwanmd-tile-32-dark.svg',
+        t('brand.downloads.small.dark', { n: 32 }),
+        true,
+      ),
+      tdl('taiwanmd-tile-16.svg', t('brand.downloads.small.light', { n: 16 })),
+      tdl(
+        'taiwanmd-tile-16-dark.svg',
+        t('brand.downloads.small.dark', { n: 16 }),
+        true,
+      ),
     ],
   },
   {
-    title: '地形行與色彩',
+    title: t('brand.downloads.wall.title'),
     files: [
-      'taiwanmd-ridge.svg',
-      'taiwanmd-ridge-dark.svg',
-      'taiwanmd-tokens.json',
+      rdl('wall-4800', t('brand.downloads.wall.wall')),
+      tdl('taiwanmd-tile-tokens.json', t('brand.downloads.wall.glazeTokens')),
+      v2dl('taiwanmd-tokens.json', t('brand.downloads.wall.uiTokens')),
     ],
   },
-].map((g) => ({ ...g, files: g.files.filter((d) => downloads.includes(d)) }));
+  {
+    title: t('brand.downloads.ridge.title'),
+    note: t('brand.downloads.ridge.note'),
+    files: [
+      v2dl('taiwanmd-ridge.svg', t('brand.downloads.ridge.light')),
+      v2dl('taiwanmd-ridge-dark.svg', t('brand.downloads.ridge.dark'), true),
+    ],
+  },
+].map((g) => ({
+  ...g,
+  files: g.files.filter(
+    (d) => !d.href.startsWith('/brand/taiwanmd-') || downloads.includes(d.file),
+  ),
+}));
 ---
 
 <Layout
-  lang="zh-TW"
-  title="識別手冊"
-  description="Taiwan.md 識別手冊：台灣本島依真實高程掃描成十行，北迴歸線那一行用文化部臺灣青。標誌、標準字、色彩、字體、圖示、圖形元素的規格與下載。"
+  lang={lang}
+  title={t('brand.meta.title')}
+  image="/brand/og.jpg"
+  description={t('brand.meta.description')}
   readerSettings={true}
   pageType="brand"
 >
@@ -466,19 +687,42 @@ const dlGroups = [
     <!-- ═══ 封面 ═══ -->
     <header class="b-cover">
       <div class="b-cover-bar">
-        <span>Taiwan.md 識別手冊</span>
-        <span>v{I.version} · {I.date}</span>
+        <span>{t('brand.manualName')}</span>
+        <span>v{T.version} · {T.date}</span>
       </div>
       <div class="b-cover-main">
-        <div class="b-cover-text">
-          <div class="b-cover-lockup" set:html={lockupSvg({ zh: true })} />
-          <h1 class="b-cover-title">
-            台灣本島依真實高程掃描成 {I.spec.lines} 行，北迴歸線那一行用臺灣青。
-          </h1>
-        </div>
-        <div class="b-cover-ridge" set:html={ridgeSvg({ sw: 3.2 })} />
+        <div class="b-cover-lockup" set:html={tileLockupSvg({ zh: true })} />
+        <h1 class="b-cover-title">
+          {t('brand.cover.title')}
+        </h1>
       </div>
-      <nav class="b-index" aria-label="手冊章節">
+      <figure class="b-plate b-cover-plate">
+        <div
+          class="b-wall"
+          set:html={wallImg(
+            t('brand.cover.wall.alt', {
+              cols: T.wall.cols,
+              rows: T.wall.rows,
+              tiles: T.wall.tiles,
+            }),
+            true,
+          )}
+        />
+        <figcaption class="b-plate-cap">
+          <span class="b-plate-no">{t('brand.plate', { n: 1 })}</span>
+          <span
+            >{
+              t('brand.cover.plate.caption', {
+                cols: T.wall.cols,
+                rows: T.wall.rows,
+                tiles: T.wall.tiles,
+                kinds: T.wall.kinds,
+              })
+            }</span
+          >
+        </figcaption>
+      </figure>
+      <nav class="b-index" aria-label={t('brand.cover.nav.aria')}>
         {
           chapters.map(([id, name], i) => (
             <a href={`#${id}`}>
@@ -491,53 +735,389 @@ const dlGroups = [
     </header>
 
     <div class="b-body">
-      <!-- 01 標誌 -->
-      <section id="mark" class="b-ch">
+      <!-- 01 緣起與概念：引號裡一律是吳哲宇原話的逐字片段（語音輸入，只截不改），出處標在每塊末行；
+           素材＝Obsidian〈2026-12-04 訪談 花磚識別的創作理念〉與〈花磚主視覺方向〉逐字紀錄、Hahow 5-1 逐字稿 -->
+      <section id="origin" class="b-ch">
         <header class="b-ch-head">
-          <span class="b-ch-no">{no('mark')}</span>
+          <span class="b-ch-no">{no('origin')}</span>
           <div>
-            <h2>標誌</h2>
+            <h2>{t('brand.ch.origin')}</h2>
             <p class="b-ch-lede">
-              行島：台灣本島切成 {I.spec.lines} 條緯線，每一條的兩端是真實的海岸線。
+              <Fragment set:html={t('brand.origin.lede.html')} />
             </p>
           </div>
         </header>
 
+        <figure class="b-blk b-panel">
+          <div class="b-blk-label" aria-hidden="true"></div>
+          <div class="b-blk-body">
+            {
+              /* 手機照寬度挑 800／1600；桌機 Retina 直接拿 3200 的 @2x（12/04 22:4x 哲宇「有一點糊」） */
+            }
+            <picture>
+              <source
+                media="(max-width: 760px)"
+                srcset={`${rs('panel-800').src} 800w, ${rs('panel-1600').src} 1600w`}
+                sizes="100vw"
+              />
+              <img
+                class="b-panel-img"
+                src={rs('panel-1600').src}
+                srcset={srcset2x('panel-1600')}
+                width="1600"
+                height="1600"
+                alt={t('brand.origin.panel.alt')}
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <figcaption>
+              <Fragment
+                set:html={t('brand.origin.panel.caption.html', {
+                  cols: T.wall.cols,
+                  rows: T.wall.rows,
+                })}
+              />
+            </figcaption>
+          </div>
+        </figure>
+
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>構造</h3>
+            <h3>{t('brand.origin.work.title')}</h3>
+            <p>{t('brand.origin.work.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <dl class="b-spec b-spec-credit">
+              <dt>{t('brand.origin.work.algorithm.term')}</dt>
+              <dd>
+                <Fragment
+                  set:html={t('brand.origin.work.algorithm.name.html')}
+                /><br />{t('brand.origin.work.algorithm.desc')}
+              </dd>
+              <dt>{t('brand.origin.work.wall.term')}</dt>
+              <dd>
+                <Fragment set:html={t('brand.origin.work.wall.name.html')} /><br
+                /><Fragment set:html={t('brand.origin.work.wall.desc.html')} />
+              </dd>
+              <dt>{t('brand.origin.work.artist.term')}</dt>
+              <dd>
+                <a href="https://cheyuwu.com" rel="noopener"
+                  >{t('brand.origin.work.artist.name')}</a
+                >{t('brand.origin.work.artist.rest')}
+              </dd>
+              <dt>{t('brand.origin.work.version.term')}</dt>
+              <dd>{t('brand.origin.work.version.desc')}</dd>
+              <dt>{t('brand.origin.work.scope.term')}</dt>
+              <dd>
+                {t('brand.origin.work.scope.desc')}<a
+                  href="https://github.com/frank890417/taiwan-md/blob/main/docs/brand/tile/NOTICE.md"
+                  rel="noopener">NOTICE.md</a
+                >
+              </dd>
+            </dl>
+            <blockquote class="b-quote">
+              <p>
+                {t('brand.origin.work.quote')}
+              </p>
+              <footer>{t('brand.origin.quote.source')}</footer>
+            </blockquote>
+            {
+              t('brand.origin.quote.note') && (
+                <p class="b-src">{t('brand.origin.quote.note')}</p>
+              )
+            }
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.question.title')}</h3>
+            <p>{t('brand.origin.question.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              <Fragment set:html={t('brand.origin.question.p1.html')} />
+            </p>
+            <p>
+              {t('brand.origin.question.p2')}
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.home.title')}</h3>
+            <p>{t('brand.origin.home.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              {t('brand.origin.home.p1')}
+            </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('panel-oblique').src}
+                srcset={srcset2x('panel-oblique')}
+                width={rs('panel-oblique').w}
+                height={rs('panel-oblique').h}
+                alt={t('brand.origin.home.oblique.alt')}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {t('brand.origin.home.oblique.caption')}
+              </figcaption>
+            </figure>
+            <p>
+              {t('brand.origin.home.p2')}
+            </p>
+            <p class="b-src">
+              {t('brand.origin.home.source')}
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.algorithm.title')}</h3>
+            <p><Fragment set:html={t('brand.origin.algorithm.desc.html')} /></p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              {t('brand.origin.algorithm.p1')}
+            </p>
+            <p>
+              <Fragment set:html={t('brand.origin.algorithm.p2.html')} />
+            </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('junction').src}
+                srcset={srcset2x('junction')}
+                width={rs('junction').w}
+                height={rs('junction').h}
+                alt={t('brand.origin.algorithm.junction.alt')}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {t('brand.origin.algorithm.junction.caption')}
+              </figcaption>
+            </figure>
+            <p class="b-src">{t('brand.origin.source')}</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.steps.title')}</h3>
+            <p>{t('brand.origin.steps.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              <Fragment set:html={t('brand.origin.steps.intro.html')} />
+            </p>
+            <ol class="b-steps">
+              {
+                FIRE_STEPS.map((s, i) => (
+                  <li class="b-step">
+                    <img
+                      src={rs(s.k).src}
+                      srcset={srcset2x(s.k)}
+                      width={rs(s.k).w}
+                      height={rs(s.k).h}
+                      alt={s.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <p class="b-step-cap">
+                      <span class="b-step-no">
+                        {String(i + 1).padStart(2, '0')}
+                      </span>
+                      <strong>{s.t}</strong>
+                      {s.c}
+                    </p>
+                  </li>
+                ))
+              }
+            </ol>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.society.title')}</h3>
+            <p>{t('brand.origin.society.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              {t('brand.origin.society.p1')}
+            </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('field').src}
+                srcset={srcset2x('field')}
+                width={rs('field').w}
+                height={rs('field').h}
+                alt={t('brand.origin.society.field.alt')}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <Fragment
+                  set:html={t('brand.origin.society.field.caption.html')}
+                />
+              </figcaption>
+            </figure>
+            <p>
+              {t('brand.origin.society.p2')}
+            </p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.flaws.title')}</h3>
+            <p>{t('brand.origin.flaws.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              {t('brand.origin.flaws.p1')}
+            </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('flaw').src}
+                srcset={srcset2x('flaw')}
+                width={rs('flaw').w}
+                height={rs('flaw').h}
+                alt={t('brand.origin.flaws.closeup.alt')}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                {t('brand.origin.flaws.closeup.caption')}
+              </figcaption>
+            </figure>
+            <p>
+              {t('brand.origin.flaws.p2')}
+            </p>
+            <p class="b-src">{t('brand.origin.source')}</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.concept.title')}</h3>
+            <p>{t('brand.origin.concept.desc')}</p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              <Fragment set:html={t('brand.origin.concept.p1.html')} />
+            </p>
+            <p>
+              {t('brand.origin.concept.p2')}
+            </p>
+            <dl class="b-spec b-spec-row">
+              <dt>{t('brand.origin.concept.log.1.date')}</dt>
+              <dd>{t('brand.origin.concept.log.1.text')}</dd>
+              <dt>{t('brand.origin.concept.log.2.date')}</dt>
+              <dd>
+                {t('brand.origin.concept.log.2.text')}
+              </dd>
+              <dt>{t('brand.origin.concept.log.3.date')}</dt>
+              <dd>
+                <Fragment
+                  set:html={t('brand.origin.concept.log.3.text.html')}
+                />
+              </dd>
+            </dl>
+            <p class="b-src">{t('brand.origin.source')}</p>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.origin.memory.title')}</h3>
+            <p><Fragment set:html={t('brand.origin.memory.desc.html')} /></p>
+          </div>
+          <div class="b-blk-body b-prose">
+            <p>
+              <Fragment set:html={t('brand.origin.memory.p1.html')} />
+            </p>
+            <blockquote class="b-quote">
+              <p>
+                {t('brand.origin.memory.quote')}
+              </p>
+              <footer>{t('brand.origin.quote.source')}</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 標誌 -->
+      <section id="mark" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('mark')}</span>
+          <div>
+            <h2>{t('brand.ch.mark')}</h2>
+            <p class="b-ch-lede">
+              {t('brand.mark.lede')}
+            </p>
+          </div>
+        </header>
+
+        <figure class="b-plate b-band">
+          <div class="b-band-art">
+            <span
+              class="b-tl-l"
+              set:html={rimg('hero-light', t('brand.mark.hero.light.alt'))}
+            />
+            <span
+              class="b-tl-d"
+              set:html={rimg('hero-dark', t('brand.mark.hero.dark.alt'))}
+            />
+          </div>
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">{t('brand.plate', { n: 2 })}</span>
+            <span>{t('brand.mark.hero.caption')}</span>
+          </figcaption>
+        </figure>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.mark.structure.title')}</h3>
+            <p>{t('brand.mark.structure.desc')}</p>
           </div>
           <div class="b-blk-body b-split">
-            <figure class="b-fig b-fig-pad" set:html={geoSvg} />
+            <figure class="b-fig b-fig-tile">
+              <span
+                class="b-tl-l"
+                set:html={rimg('mark-light', t('brand.mark.light.alt'))}
+              />
+              <span
+                class="b-tl-d"
+                set:html={rimg('mark-dark', t('brand.mark.dark.alt'))}
+              />
+            </figure>
             <dl class="b-spec">
-              <dt>資料</dt>
+              <dt>{t('brand.mark.structure.shape.term')}</dt>
               <dd>
-                Tilezen Terrain Tiles z9（約每像素 280
-                公尺）。取最大的連通陸地：{islandH} 列 × {islandW} 欄，高寬比 {
-                  I.island.aspect
-                }。
+                {t('brand.mark.structure.shape.desc')}
               </dd>
-              <dt>掃描</dt>
+              <dt>{t('brand.mark.structure.island.term')}</dt>
               <dd>
-                本島高度均分 {I.spec.lines} 行，第 {tropicRow.master} 行的中心釘在北緯
-                23.4365°。兩端取該段海岸的中位數，小凹凸不會讓行抖動。
+                {t('brand.mark.structure.island.desc')}
               </dd>
-              <dt>北迴歸線</dt>
+              <dt>{t('brand.mark.structure.corners.term')}</dt>
+              <dd>{t('brand.mark.structure.corners.desc')}</dd>
+              <dt>{t('brand.mark.structure.lines.term')}</dt>
+              <dd>{t('brand.mark.structure.lines.desc')}</dd>
+              <dt>{t('brand.mark.structure.glaze.term')}</dt>
               <dd>
-                經過嘉義與花蓮瑞穗，玉山主峰在北緯約 {
-                  peakLat
-                }°。整個標誌只有這一行用臺灣青。
+                {t('brand.mark.structure.glaze.desc')}
               </dd>
-              <dt>行</dt>
-              <dd>行粗為行距的 {I.spec.weight} 倍，兩端平切。</dd>
-              <dt>範圍</dt>
+              <dt>{t('brand.mark.structure.source.term')}</dt>
               <dd>
-                只畫本島。完整的領土資料在 <a href="/taiwan-shape">台灣形狀</a
-                >。
-              </dd>
-              <dt>原始碼</dt>
-              <dd>
-                <code>docs/brand/source/</code>
+                <code>docs/brand/tile/</code>
               </dd>
             </dl>
           </div>
@@ -545,177 +1125,218 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>三種尺寸</h3>
-            <p>行數隨尺寸減少，北迴歸線永遠在。</p>
+            <h3>{t('brand.mark.sizes.title')}</h3>
+            <p>{t('brand.mark.sizes.desc')}</p>
           </div>
           <div class="b-blk-body">
-            <div class="b-sizes">
+            <div class="b-sizes b-sizes-tile">
               <figure>
-                <div class="b-fig b-size" set:html={markSvg(I.master)} />
-                <figcaption>
-                  <b>{I.spec.lines} 行</b>48 px 以上
-                </figcaption>
+                <div
+                  class="b-fig b-size"
+                  set:html={rimg(
+                    'mark-light-256',
+                    t('brand.mark.sizes.render.label'),
+                  )}
+                />
+                <figcaption><b>{renderCap.b}</b>{renderCap.t}</figcaption>
               </figure>
               <figure>
-                <div class="b-fig b-size" set:html={markSvg(I.small)} />
+                <div
+                  class="b-fig b-size"
+                  set:html={T.vector.flat32.replace(
+                    'width="32" height="32"',
+                    '',
+                  )}
+                />
                 <figcaption>
-                  <b>{I.spec.smallLines} 行</b>20–47 px，也是 island 圖示
+                  <b>{t('brand.mark.sizes.flat.label')}</b>{
+                    t('brand.mark.sizes.flat.text')
+                  }
                 </figcaption>
               </figure>
               <figure>
                 <div
                   class="b-fig b-size b-size-px"
-                  set:html={pixelSvg(I.px16, 16, true)}
+                  set:html={T.vector.flat16.replace(
+                    'width="16" height="16"',
+                    '',
+                  )}
                 />
                 <figcaption>
-                  <b>16 px</b>逐像素手排，第 {tropicRow.px16} 行是北迴歸線
+                  <b>16 px</b>{t('brand.mark.sizes.px16.text')}
                 </figcaption>
               </figure>
             </div>
             <div class="b-actual">
-              <span
-                set:html={pixelSvg(I.px16, 16)}
-                style="width:16px;height:16px"
-              />
-              <span
-                set:html={markSvg(I.small)}
-                style="width:24px;height:38px"
-              />
-              <span
-                set:html={markSvg(I.master)}
-                style="width:32px;height:54px"
-              />
-              <span
-                set:html={markSvg(I.master)}
-                style="width:48px;height:80px"
-              />
-              <span class="b-actual-note">實際大小 16 · 24 · 32 · 48</span>
+              <span set:html={T.vector.flat16} style="width:16px;height:16px" />
+              <span set:html={T.vector.flat32} style="width:32px;height:32px" />
+              <span style="width:64px;height:64px">
+                <img
+                  src={rs('mark-light-128').src}
+                  width="64"
+                  height="64"
+                  alt=""
+                />
+              </span>
+              <span style="width:128px;height:128px">
+                <img
+                  src={rs('mark-light-256').src}
+                  srcset={srcset2x('mark-light-256')}
+                  width="128"
+                  height="128"
+                  alt=""
+                />
+              </span>
+              <span class="b-actual-note">{t('brand.mark.sizes.actual')}</span>
             </div>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>色彩版本</h3>
-            <p>單色時北迴歸線跟著同色，不挖空、不加框。</p>
+            <h3>{t('brand.mark.versions.title')}</h3>
+            <p>{t('brand.mark.versions.desc')}</p>
           </div>
           <div class="b-blk-body">
-            <div class="b-monos">
+            <div class="b-monos b-monos-tile">
               <figure>
                 <div
                   style={`background:${LT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: LT['ink-1'],
-                    acc: LT.brand,
-                  })}
+                  set:html={rimg('mark-light-256', t('brand.preset.light'))}
                 />
-                <figcaption>標準</figcaption>
+                <figcaption>{t('brand.mark.versions.light')}</figcaption>
               </figure>
               <figure>
                 <div
                   style={`background:${DT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: DT['ink-1'],
-                    acc: DT.brand,
-                  })}
+                  set:html={rimg('mark-dark-256', t('brand.preset.dark'))}
                 />
-                <figcaption>深底</figcaption>
+                <figcaption>{t('brand.mark.versions.dark')}</figcaption>
               </figure>
               <figure>
                 <div
                   style={`background:${LT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: LT['ink-1'],
-                    acc: LT['ink-1'],
-                  })}
+                  set:html={T.vector.mono.replace(
+                    'width="240" height="240"',
+                    '',
+                  )}
                 />
-                <figcaption>單色</figcaption>
-              </figure>
-              <figure>
-                <div
-                  style={`background:${LT['ink-1']}`}
-                  set:html={markSvg(I.master, {
-                    ink: '#ffffff',
-                    acc: '#ffffff',
-                  })}
-                />
-                <figcaption>反白</figcaption>
-              </figure>
-              <figure>
-                <div
-                  style={`background:${LT.brand}`}
-                  set:html={markSvg(I.master, {
-                    ink: '#ffffff',
-                    acc: '#ffffff',
-                  })}
-                />
-                <figcaption>臺灣青底（只用於貼紙、旗幟）</figcaption>
+                <figcaption>{t('brand.mark.versions.mono')}</figcaption>
               </figure>
             </div>
           </div>
         </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.mark.variable.title')}</h3>
+            <p>
+              {t('brand.mark.variable.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment
+                set:html={rimg('grammar', t('brand.mark.variable.alt'))}
+              />
+            </figure>
+            <dl class="b-spec b-spec-row">
+              <dt>{t('brand.mark.variable.fixed.term')}</dt>
+              <dd>{t('brand.mark.variable.fixed.desc')}</dd>
+              <dt>{t('brand.mark.variable.vary.term')}</dt>
+              <dd>
+                {
+                  t('brand.mark.variable.vary.desc', {
+                    glazes: T.grammar.glazes,
+                    corners: T.grammar.corners,
+                    cornerNames: (T.grammar.cornerNames as string[])
+                      .map((n) => t.term('brand.data.corner.', n))
+                      .join(sep),
+                    fills: T.grammar.fills,
+                    fillNames: (T.grammar.fillNames as string[])
+                      .map((n) => t.term('brand.data.fill.', n))
+                      .join(sep),
+                    combos: T.grammar.combos,
+                  })
+                }
+              </dd>
+              <dt>{t('brand.mark.variable.mark.term')}</dt>
+              <dd>{t('brand.mark.variable.mark.desc')}</dd>
+            </dl>
+          </div>
+        </div>
       </section>
 
-      <!-- 02 標準字 -->
+      <!-- 03 標準字 -->
       <section id="wordmark" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('wordmark')}</span>
           <div>
-            <h2>標準字</h2>
-            <p class="b-ch-lede">九個字母用同一套字，.md 只換顏色。</p>
+            <h2>{t('brand.ch.wordmark')}</h2>
+            <p class="b-ch-lede">{t('brand.wordmark.lede')}</p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>字形</h3>
+            <h3>{t('brand.wordmark.glyphs.title')}</h3>
           </div>
           <div class="b-blk-body">
             <figure class="b-fig b-fig-pad b-word" set:html={wordGuideSvg} />
             <dl class="b-spec b-spec-row">
-              <dt>字體</dt>
-              <dd>Newsreader，光學尺寸 72，字重 500（OFL）</dd>
-              <dt>字距</dt>
+              <dt>{t('brand.wordmark.glyphs.font.term')}</dt>
+              <dd>{t('brand.wordmark.glyphs.font.desc')}</dd>
+              <dt>{t('brand.wordmark.glyphs.spacing.term')}</dt>
               <dd>
-                整字收 {Math.abs(WM.kern.track)}／1000 em，字偶照字體內建
+                {
+                  t('brand.wordmark.glyphs.spacing.desc', {
+                    n: Math.abs(WM.kern.track),
+                  })
+                }
               </dd>
-              <dt>交付</dt>
-              <dd>全部轉成向量外框，不需要對方裝字</dd>
+              <dt>{t('brand.wordmark.glyphs.delivery.term')}</dt>
+              <dd>{t('brand.wordmark.glyphs.delivery.desc')}</dd>
             </dl>
             <p class="b-p">
-              Newsreader 是 Production Type 為 Google Fonts
-              做的新聞閱讀襯線字，帶光學尺寸軸；標準字取最大的
-              72，筆畫對比比內文版本鮮明。用開源字，fork
-              的站才能合法重製自己的標準字。
+              {t('brand.wordmark.glyphs.note')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>組合比例</h3>
-            <p>以大寫高 X（T 的高度）為單位，放大縮小都不走樣。</p>
+            <h3>{t('brand.wordmark.ratio.title')}</h3>
+            <p>{t('brand.wordmark.ratio.desc')}</p>
           </div>
           <div class="b-blk-body b-split">
             <figure
               class="b-fig b-fig-pad"
-              set:html={lockupSvg({ zh: true, guides: true })}
+              set:html={tileLockupSvg({ zh: true, guides: true })}
             />
             <dl class="b-spec">
-              <dt>標誌高</dt>
-              <dd>{I.spec.markToCap} X，垂直置中於大寫高</dd>
-              <dt>標誌到字</dt>
-              <dd>{I.spec.gapToCap} X</dd>
-              <dt>淨空</dt>
-              <dd>四周 {I.spec.clearToCap} X，裡面不放任何東西</dd>
-              <dt>中文副標</dt>
+              <dt>{t('brand.wordmark.ratio.markHeight.term')}</dt>
+              <dd>{markHeightDesc}</dd>
+              <dt>{t('brand.wordmark.ratio.gap.term')}</dt>
+              <dd>{TL.gapToCap} X</dd>
+              <dt>{t('brand.wordmark.ratio.clear.term')}</dt>
+              <dd>{clearDesc}</dd>
+              <dt>{t('brand.wordmark.ratio.zh.term')}</dt>
               <dd>
-                思源黑體 TC 500，字級 {zhSizeX} X，字距 0.14 em，基線在 Taiwan 基線下
-                {zhBaseX} X，左緣對齊 T 的墨邊
+                {
+                  t('brand.wordmark.ratio.zh.desc', {
+                    size: zhSizeX,
+                    base: zhBaseX,
+                  })
+                }
               </dd>
-              <dt>最小</dt>
+              <dt>{t('brand.wordmark.ratio.min.term')}</dt>
               <dd>
-                組合大寫高 10 px（整組約 {I.spec.minLockupPx} px 高）；更小只用標誌
+                {
+                  t('brand.wordmark.ratio.min.desc', {
+                    cap: TL.minCapPx,
+                    px: lockupMinPx,
+                  })
+                }
               </dd>
             </dl>
           </div>
@@ -723,26 +1344,35 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>組合</h3>
-            <p>中文副標用在讀者可能不認識 Taiwan.md 的場合。</p>
+            <h3>{t('brand.wordmark.lockups.title')}</h3>
+            <p>{t('brand.wordmark.lockups.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-lockups">
               <div
                 class="b-lk"
                 style={`background:${LT.paper}`}
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
+                set:html={tileLockupSvg({
+                  mode: 'light',
+                  ink: LT['ink-1'],
+                  acc: LT.brand,
+                })}
               />
               <div
                 class="b-lk"
                 style={`background:${DT.paper}`}
-                set:html={lockupSvg({ ink: DT['ink-1'], acc: DT.brand })}
+                set:html={tileLockupSvg({
+                  mode: 'dark',
+                  ink: DT['ink-1'],
+                  acc: DT.brand,
+                })}
               />
               <div
                 class="b-lk"
                 style={`background:${LT.paper}`}
-                set:html={lockupSvg({
+                set:html={tileLockupSvg({
                   zh: true,
+                  mode: 'light',
                   ink: LT['ink-1'],
                   acc: LT.brand,
                   sub: LT['ink-2'],
@@ -751,8 +1381,9 @@ const dlGroups = [
               <div
                 class="b-lk"
                 style={`background:${DT.paper}`}
-                set:html={lockupSvg({
+                set:html={tileLockupSvg({
                   zh: true,
+                  mode: 'dark',
                   ink: DT['ink-1'],
                   acc: DT.brand,
                   sub: DT['ink-2'],
@@ -763,19 +1394,21 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 03 色彩 -->
+      <!-- 04 色彩 -->
       <section id="color" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('color')}</span>
           <div>
-            <h2>色彩</h2>
-            <p class="b-ch-lede">墨與紙佔版面九成，臺灣青只畫一行。</p>
+            <h2>{t('brand.ch.color')}</h2>
+            <p class="b-ch-lede">
+              {t('brand.color.lede')}
+            </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>主色</h3>
+            <h3>{t('brand.color.primary.title')}</h3>
           </div>
           <div class="b-blk-body">
             <div class="b-primaries">
@@ -799,7 +1432,7 @@ const dlGroups = [
                       <dd>{hexRgb(LT[c.key]).join(' ')}</dd>
                       <dt>OKLCH</dt>
                       <dd>{oklch(LT[c.key])}</dd>
-                      <dt>深色</dt>
+                      <dt>{t('brand.color.darkValue')}</dt>
                       <dd>{DT[c.key]}</dd>
                       {c.pms && (
                         <>
@@ -818,8 +1451,65 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>面積</h3>
-            <p>綠會被讀成政黨色，原因在面積。臺灣青不超過版面的 10%。</p>
+            <h3>{t('brand.color.glaze.title')}</h3>
+            <p>
+              {t('brand.color.glaze.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <p class="b-p">
+              {t('brand.color.glaze.note')}
+              <code>taiwanmd-tile-tokens.json</code>{
+                t('brand.color.glaze.noteEnd')
+              }
+            </p>
+          </div>
+        </div>
+
+        <div class="b-plate b-glazes">
+          {
+            [PL, PD].map((p: any, pi: number) => (
+              <div
+                class="b-glaze"
+                style={`background:${p.bg};--g1:${pi ? DT['ink-1'] : LT['ink-1']};--g2:${pi ? DT['ink-2'] : LT['ink-2']};--g3:${pi ? DT['line'] : LT['line']}`}
+              >
+                <div
+                  class="b-glaze-art"
+                  set:html={rimg(
+                    pi ? 'mark-dark-512' : 'mark-light-512',
+                    presetName(p, pi),
+                  )}
+                />
+                <div class="b-glaze-info">
+                  <p class="b-glaze-title">
+                    <b>{presetName(p, pi)}</b>
+                    <code>{groundContrast(p.groundContrast)}</code>
+                  </p>
+                  <div class="b-glaze-roles">
+                    {p.roles.map((r: any) => (
+                      <div class="b-glaze-role">
+                        <span
+                          class="b-glaze-chip"
+                          style={`background:${r.hex}`}
+                        />
+                        <span class="b-glaze-name">{roleName(r)}</span>
+                        <code>{r.hex}</code>
+                        <code class="b-glaze-ok">{r.oklch}</code>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.color.area.title')}</h3>
+            <p>
+              {t('brand.color.area.desc')}
+            </p>
           </div>
           <div class="b-blk-body">
             <div class="b-area">
@@ -832,17 +1522,15 @@ const dlGroups = [
               }
             </div>
             <p class="b-p">
-              臺灣青是文化部「臺灣三顏色」裡的 Formosan Green（Pantone 3295
-              C），2007 年由國家文化總會發表，也是 Taiwan.md 一直在用的 .md
-              顏色。九重葛取同一組三色裡臺灣紅那一系的洋紅，是常見政黨用色裡沒有人用的色相。
+              {t('brand.color.area.note')}
             </p>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>輔助色</h3>
-            <p>狀態色一定配圖示與文字，不單靠顏色。</p>
+            <h3>{t('brand.color.secondary.title')}</h3>
+            <p>{t('brand.color.secondary.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-secondaries">
@@ -865,10 +1553,10 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>對比</h3>
+            <h3>{t('brand.color.contrast.title')}</h3>
             <p>
-              門檻是 WCAG 正文 4.5:1。完整驗證跑
-              <code>tokens-audit.mjs</code>，兩個模式全部通過。
+              {t('brand.color.contrast.desc')}
+              <code>tokens-audit.mjs</code>{t('brand.color.contrast.descEnd')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -903,9 +1591,9 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>資料用色</h3>
+            <h3>{t('brand.color.data.title')}</h3>
             <p>
-              類別色固定順序、不循環。散佈圖與地圖一律加直接標籤，藍鵲藍與苦楝紫在紅綠色盲下分不清。
+              {t('brand.color.data.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -924,7 +1612,7 @@ const dlGroups = [
               }
             </div>
             <div class="b-seq-wrap">
-              <span class="b-label">序列 5 階</span>
+              <span class="b-label">{t('brand.color.data.sequential')}</span>
               <div class="b-seq">
                 {seqLight.map((c) => <span style={`background:${c}`} />)}
               </div>
@@ -936,27 +1624,27 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 04 字體 -->
+      <!-- 05 字體 -->
       <section id="type" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('type')}</span>
           <div>
-            <h2>字體</h2>
+            <h2>{t('brand.ch.type')}</h2>
             <p class="b-ch-lede">
-              基本字體全部開源；taiwan.md 網站上另用 justfont 贊助的字。
+              {t('brand.type.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>基本字體</h3>
-            <p>SIL 開源授權，fork 的站零設定就有。中文依教育部標準字形。</p>
+            <h3>{t('brand.type.base.title')}</h3>
+            <p>{t('brand.type.base.desc')}</p>
           </div>
           <div class="b-blk-body">
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>拉丁標題、標準字</span>
+                <span>{t('brand.type.base.latin')}</span>
                 <span>Newsreader · 400–600</span>
               </p>
               <p class="b-specimen-sample b-serif-lat">
@@ -965,15 +1653,15 @@ const dlGroups = [
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>中文標題</span>
-                <span>Noto Serif TC／思源宋體 · 600–900</span>
+                <span>{t('brand.type.base.zhTitle')}</span>
+                <span>{t('brand.type.base.zhTitle.font')}</span>
               </p>
               <p class="b-specimen-sample b-serif-zh">策展島嶼的深度敘事</p>
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>介面、內文、中文副標</span>
-                <span>Noto Sans TC／思源黑體 · 400–700</span>
+                <span>{t('brand.type.base.sans')}</span>
+                <span>{t('brand.type.base.sans.font')}</span>
               </p>
               <p class="b-specimen-sample b-sans">
                 一九八八年，攝影師扛著機器走進雲林的鹽田。
@@ -981,7 +1669,7 @@ const dlGroups = [
             </div>
             <div class="b-specimen">
               <p class="b-specimen-meta">
-                <span>數字、腳註、程式碼</span>
+                <span>{t('brand.type.base.mono')}</span>
                 <span>IBM Plex Mono · 400–500</span>
               </p>
               <p class="b-specimen-sample b-mono-sample">
@@ -993,15 +1681,14 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>網站用字</h3>
+            <h3>{t('brand.type.web.title')}</h3>
             <p>
-              justfont 是 Taiwan.md 的字體贊助商，網頁授權只在 taiwan.md
-              網域。每一支都有基本字體備援。
+              {t('brand.type.web.desc')}
             </p>
           </div>
           <div class="b-blk-body b-jf">
             <div>
-              <p class="b-label">內文 · 金萱那提</p>
+              <p class="b-label">{t('brand.type.web.body')}</p>
               <p
                 style="font-family:'jf-jinxuanlatte','Noto Sans TC';font-size:1.35rem"
               >
@@ -1009,7 +1696,7 @@ const dlGroups = [
               </p>
             </div>
             <div>
-              <p class="b-label">小標 · 蘭陽黑體</p>
+              <p class="b-label">{t('brand.type.web.subhead')}</p>
               <p
                 style="font-family:'jf-lanyanghei','Noto Sans TC';font-size:1.6rem"
               >
@@ -1017,7 +1704,7 @@ const dlGroups = [
               </p>
             </div>
             <div>
-              <p class="b-label">引言 · 蘭陽明體</p>
+              <p class="b-label">{t('brand.type.web.quote')}</p>
               <p
                 style="font-family:'jf-lanyangming','Noto Serif TC';font-size:1.6rem"
               >
@@ -1025,7 +1712,7 @@ const dlGroups = [
               </p>
             </div>
             <div>
-              <p class="b-label">文章大標 · 日星宋體貳號</p>
+              <p class="b-label">{t('brand.type.web.headline')}</p>
               <p
                 style="font-family:'rixingsong-semibold','Noto Serif TC';font-size:1.6rem"
               >
@@ -1036,37 +1723,37 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 05 圖示 -->
+      <!-- 06 圖示 -->
       <section id="icons" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('icons')}</span>
           <div>
-            <h2>圖示</h2>
+            <h2>{t('brand.ch.icons')}</h2>
             <p class="b-ch-lede">
-              {iconCount} 支行線圖示：線寬 1.75、平頭、尖角，有面積的地方畫行線不填滿。
+              {t('brand.icons.lede', { n: iconCount })}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>文法</h3>
+            <h3>{t('brand.icons.grammar.title')}</h3>
           </div>
           <div class="b-blk-body b-split">
             <figure class="b-fig b-fig-pad b-gridfig" set:html={gridDemoSvg} />
             <dl class="b-spec">
-              <dt>格線</dt>
-              <dd>24 格，圖形留在中間 20 格；座標用整數與 .5。</dd>
-              <dt>行線</dt>
-              <dd>最多兩條，行距至少 4 格；平行筆畫至少隔 3 格。</dd>
-              <dt>台灣</dt>
-              <dd>island 由海岸線算出，跟標誌同一套程式。</dd>
-              <dt>顏色</dt>
-              <dd>一律 currentColor，跟著文字走。</dd>
-              <dt>無障礙</dt>
-              <dd>裝飾用加 aria-hidden；只有圖示的按鈕才加 aria-label。</dd>
-              <dt>名字</dt>
-              <dd>英文小寫一個字，上線後不改名。</dd>
+              <dt>{t('brand.icons.grammar.grid.term')}</dt>
+              <dd>{t('brand.icons.grammar.grid.desc')}</dd>
+              <dt>{t('brand.icons.grammar.rows.term')}</dt>
+              <dd>{t('brand.icons.grammar.rows.desc')}</dd>
+              <dt>{t('brand.icons.grammar.taiwan.term')}</dt>
+              <dd>{t('brand.icons.grammar.taiwan.desc')}</dd>
+              <dt>{t('brand.icons.grammar.color.term')}</dt>
+              <dd>{t('brand.icons.grammar.color.desc')}</dd>
+              <dt>{t('brand.icons.grammar.a11y.term')}</dt>
+              <dd>{t('brand.icons.grammar.a11y.desc')}</dd>
+              <dt>{t('brand.icons.grammar.names.term')}</dt>
+              <dd>{t('brand.icons.grammar.names.desc')}</dd>
             </dl>
           </div>
         </div>
@@ -1076,14 +1763,14 @@ const dlGroups = [
             <div class="b-blk">
               <div class="b-blk-label">
                 <h3>{groupMeta[key]}</h3>
-                <p>{Object.keys(set).length} 支</p>
+                <p>{groupCount(set)}</p>
               </div>
               <div class="b-blk-body">
                 <div class="b-icons">
                   {Object.entries(set).map(([name, label]) => (
                     <div class="b-icon" title={name}>
                       <span set:html={iconSvgInline(name, 28)} />
-                      <span class="b-icon-zh">{label}</span>
+                      <span class="b-icon-zh">{iconLabel(name, label)}</span>
                       <code>{name}</code>
                     </div>
                   ))}
@@ -1095,9 +1782,9 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>尺寸</h3>
+            <h3>{t('brand.icons.sizes.title')}</h3>
             <p>
-              站上的 emoji 在建站時換成圖示，共 {emojiCount} 個對照；讀者留言與國旗保留原樣。
+              {t('brand.icons.sizes.desc', { n: emojiCount })}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1127,58 +1814,129 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 06 圖形元素 -->
+      <!-- 07 圖形元素 -->
       <section id="graphics" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('graphics')}</span>
           <div>
-            <h2>圖形元素</h2>
-            <p class="b-ch-lede">同一組行平放是標誌，依高程抬起就是地形行。</p>
+            <h2>{t('brand.ch.graphics')}</h2>
+            <p class="b-ch-lede">
+              {t('brand.graphics.lede')}
+            </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>兩種狀態</h3>
+            <h3>{t('brand.graphics.wall.title')}</h3>
+            <p>
+              {t('brand.graphics.wall.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment
+                set:html={rimg(
+                  'wall-2400',
+                  t('brand.graphics.wall.alt', {
+                    cols: T.wall.cols,
+                    rows: T.wall.rows,
+                  }),
+                )}
+              />
+            </figure>
+            <dl class="b-spec b-spec-row">
+              <dt>{t('brand.graphics.wall.spec.term')}</dt>
+              <dd>
+                {
+                  t('brand.graphics.wall.spec.desc', {
+                    cols: T.wall.cols,
+                    rows: T.wall.rows,
+                    tiles: T.wall.tiles,
+                    kinds: T.wall.kinds,
+                  })
+                }
+              </dd>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.graphics.wall.useIn')}</dd>
+              <dt>{t('brand.spec.notIn')}</dt>
+              <dd>{t('brand.graphics.wall.notIn')}</dd>
+            </dl>
+          </div>
+        </div>
+
+        <figure class="b-plate b-plate-crop is-close">
+          <div set:html={rimg('wall-close', t('brand.graphics.close.alt'))} />
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">{t('brand.plate', { n: 3 })}</span>
+            <span>{t('brand.graphics.close.caption')}</span>
+          </figcaption>
+        </figure>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.graphics.mold.title')}</h3>
+            <p>{t('brand.graphics.mold.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment set:html={rimg('mold', t('brand.graphics.mold.alt'))} />
+              <figcaption>{moldCap}</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <figure class="b-plate b-plate-crop is-macro">
+          <div set:html={rimg('macro', t('brand.graphics.macro.alt'))} />
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">{t('brand.plate', { n: 4 })}</span>
+            <span>{t('brand.graphics.macro.caption')}</span>
+          </figcaption>
+        </figure>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.graphics.ridge.title')}</h3>
+            <p>
+              {t('brand.graphics.ridge.desc', { n: I.spec.lines })}
+            </p>
+            <p>
+              {t('brand.graphics.ridge.history')}
+            </p>
           </div>
           <div class="b-blk-body">
             <div class="b-states">
               <figure>
                 <div class="b-fig b-state" set:html={markSvg(I.master)} />
-                <figcaption><b>平放</b>標誌，{I.spec.lines} 行</figcaption>
+                <figcaption><b>{caps.flat.b}</b>{caps.flat.t}</figcaption>
               </figure>
               <figure>
                 <div class="b-fig b-state" set:html={ridgeSvg({ sw: 6 })} />
                 <figcaption>
-                  <b>抬起</b>地形行，{I.ridge.length} 行，每一點的高度取自真實高程
+                  <b>{t('brand.graphics.ridge.raised.label')}</b>{
+                    t('brand.graphics.ridge.raised.text', {
+                      n: I.ridge.length,
+                    })
+                  }
                 </figcaption>
               </figure>
             </div>
-          </div>
-        </div>
-
-        <div class="b-blk">
-          <div class="b-blk-label">
-            <h3>地形行</h3>
-          </div>
-          <div class="b-blk-body">
             <dl class="b-spec b-spec-row">
-              <dt>用在</dt>
-              <dd>首頁與分類的大面、OG 分享圖、孢子方圖、簡報封面</dd>
-              <dt>不用在</dt>
-              <dd>文章內文；也不當底紋鋪滿整面</dd>
-              <dt>抬升</dt>
-              <dd>最高點不超過版面高度的 15%</dd>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.graphics.ridge.useIn')}</dd>
+              <dt>{t('brand.spec.notIn')}</dt>
+              <dd>{t('brand.graphics.ridge.notIn')}</dd>
+              <dt>{t('brand.graphics.ridge.lift.term')}</dt>
+              <dd>{t('brand.graphics.ridge.lift.desc')}</dd>
             </dl>
           </div>
         </div>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>基因條</h3>
+            <h3>{t('brand.graphics.genes.title')}</h3>
             <p>
-              文章卡的封面圖取一列像素拉成色帶，顏色全部來自文章自己。概念來自
-              CHEYUWU 2023 規範手冊的基因條。
+              {t('brand.graphics.genes.desc')}
             </p>
           </div>
           <div class="b-blk-body">
@@ -1198,226 +1956,577 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 07 版面與語氣 -->
-      <section id="layout" class="b-ch">
+      <!-- 08 主題磚 -->
+      <section id="categories" class="b-ch">
         <header class="b-ch-head">
-          <span class="b-ch-no">{no('layout')}</span>
+          <span class="b-ch-no">{no('categories')}</span>
           <div>
-            <h2>版面與語氣</h2>
-            <p class="b-ch-lede">直角、細線、留白；說話像在跟朋友介紹台灣。</p>
-          </div>
-        </header>
-
-        <div class="b-blk">
-          <div class="b-blk-label">
-            <h3>版心</h3>
-            <p>數值在 <code>src/styles/tokens.css</code>。</p>
-          </div>
-          <div class="b-blk-body">
-            <div class="b-widths">
-              <div style="width:57.7%">
-                <code>prose 900</code><span>首頁、關於、日記</span>
-              </div>
-              <div style="width:92.3%">
-                <code>article 1440</code><span>文章雙欄</span>
-              </div>
-              <div style="width:100%">
-                <code>wide 1560</code><span>列表、資料、時間軸</span>
-              </div>
-            </div>
-            <dl class="b-spec b-spec-row">
-              <dt>間距</dt>
-              <dd>1.5 / 2 / 2.5 / 3 / 4 rem 五階</dd>
-              <dt>圓角</dt>
-              <dd>標誌與行直角；卡片 8 px；標籤 16 px；照片不加</dd>
-              <dt>陰影</dt>
-              <dd>只給浮在內容上的選單與彈出；卡片用 1 px 線</dd>
-            </dl>
-          </div>
-        </div>
-
-        <div class="b-blk">
-          <div class="b-blk-label">
-            <h3>語氣</h3>
-            <p>可以有立場，但要有證據。書寫節制寫在 MANIFESTO §11。</p>
-          </div>
-          <div class="b-blk-body">
-            <div class="b-voice">
-              <div>
-                <span class="b-label is-yes">這樣說</span>
-                <p>一九八八年，攝影師扛著機器走進雲林的鹽田。</p>
-              </div>
-              <div>
-                <span class="b-label is-no">不這樣說</span>
-                <p>歡迎來到美麗的寶島台灣，讓我們一起探索⋯⋯</p>
-              </div>
-              <div>
-                <span class="b-label is-yes">這樣說</span>
-                <p>黃魚鴞一對要六公里的溪流才養得活。</p>
-              </div>
-              <div>
-                <span class="b-label is-no">不這樣說</span>
-                <p>為打造更美好的知識生態，持續精進中。</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 08 應用 -->
-      <section id="apps" class="b-ch">
-        <header class="b-ch-head">
-          <span class="b-ch-no">{no('apps')}</span>
-          <div>
-            <h2>應用</h2>
-            <p class="b-ch-lede">頁首、分享圖、文章卡、孢子方圖、App 圖示。</p>
-          </div>
-        </header>
-        <div class="b-apps">
-          <figure class="b-app-wide">
-            <div class="b-app-header">
-              <span
-                class="b-app-lk"
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
-              />
-              <span class="b-app-nav">
-                <span>探索</span><span>地圖</span><span>資料室</span><span
-                  >生命體</span
-                ><span
-                  class="b-app-search"
-                  set:html={iconSvgInline('search', 18)}
-                />
-              </span>
-            </div>
-            <figcaption>網站頁首 · 組合大寫高 13 px</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-og">
-              <div class="b-app-og-text">
-                <span class="b-app-og-cat">
-                  <span set:html={iconSvgInline('leaf', 16)} /> 自然
-                </span>
-                <span class="b-app-og-title">黃魚鴞：六公里溪流養一對</span>
-                <span
-                  class="b-app-og-lk"
-                  set:html={lockupSvg({ ink: DT['ink-1'], acc: DT.brand })}
-                />
-              </div>
-              <div
-                class="b-app-og-ridge"
-                set:html={ridgeSvg({
-                  stroke: DT['ink-2'],
-                  bg: DT.paper,
-                  sw: 5,
-                })}
-              />
-            </div>
-            <figcaption>OG 分享圖 1200 × 630</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-card">
-              <img src={genes[0].img} alt="" loading="lazy" />
-              <span class="b-gene">
-                <img src={genes[0].img} alt="" loading="lazy" />
-              </span>
-              <span class="b-app-card-cat">
-                <span set:html={iconSvgInline('leaf', 14)} /> 自然
-              </span>
-              <span class="b-app-card-title">
-                黃魚鴞：六公里溪流養一對，1,800 公尺烏心石上的夜行猛禽
-              </span>
-              <span class="b-app-card-meta">[^24] · 13 語</span>
-            </div>
-            <figcaption>文章卡 · 基因條</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-square">
-              <div
-                class="b-app-square-ridge"
-                set:html={ridgeSvg({
-                  stroke: LT['ink-1'],
-                  bg: LT.paper,
-                  sw: 5,
-                })}
-              />
-              <span class="b-app-square-title">兩萬家店賣著同一份早餐</span>
-              <span
-                class="b-app-square-lk"
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
-              />
-            </div>
-            <figcaption>孢子方圖 1080 × 1080</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-icons">
-              <img
-                src="/brand/taiwanmd-app-icon-192.png"
-                alt="App 圖示"
-                width="96"
-                height="96"
-              />
-              <span class="b-app-tab">
-                <span
-                  set:html={pixelSvg(I.px16, 16)}
-                  style="width:16px;height:16px;display:inline-block"
-                />
-                識別手冊｜Taiwan.md
-              </span>
-            </div>
-            <figcaption>App 圖示與瀏覽器分頁</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- 09 使用規範 -->
-      <section id="use" class="b-ch">
-        <header class="b-ch-head">
-          <span class="b-ch-no">{no('use')}</span>
-          <div>
-            <h2>使用規範</h2>
+            <h2>{t('brand.ch.categories')}</h2>
             <p class="b-ch-lede">
-              內容 CC BY-SA 4.0、程式碼 MIT，識別素材一樣開放；Taiwan.md
-              這個名字要先問。
+              {t('brand.categories.lede')}
             </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>誰可以怎麼用</h3>
+            <h3>{t('brand.categories.set.title')}</h3>
+            <p>
+              {
+                CATS.some((c) => c.round < 2)
+                  ? t('brand.categories.set.redrawn', {
+                      names: CATS.filter((c) => c.round > 1)
+                        .map(catName)
+                        .join(sep),
+                      n: CATS.filter((c) => c.round < 2).length,
+                    })
+                  : t('brand.categories.set.all')
+              }
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <ul class="b-cattiles">
+              {
+                CATS.map((c, i) => (
+                  <li>
+                    <figure>
+                      <Fragment set:html={catImg(c)} />
+                      <figcaption>
+                        <span class="b-cat-no">
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        <span class="b-cat-name">{catName(c)}</span>
+                        <span class="b-cat-meta">
+                          {t('brand.categories.tile.meta', {
+                            motif: catMotif(c),
+                            glaze: glazeName(c.glaze),
+                          })}
+                        </span>
+                        {c.round < 2 && (
+                          <span class="b-cat-tag">
+                            {t('brand.categories.firstRound')}
+                          </span>
+                        )}
+                      </figcaption>
+                    </figure>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.categories.method.title')}</h3>
+            <p>{t('brand.categories.method.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <ol class="b-rules">
+              <li>
+                {t('brand.categories.method.rule.1')}
+              </li>
+              <li>{t('brand.categories.method.rule.2')}</li>
+              <li>
+                {t('brand.categories.method.rule.3')}
+              </li>
+              <li>{t('brand.categories.method.rule.4')}</li>
+              <li>
+                {t('brand.categories.method.rule.5')}
+              </li>
+              <li>
+                {t('brand.categories.method.rule.6')}
+              </li>
+            </ol>
+            <dl class="b-spec b-spec-row">
+              <dt>{t('brand.categories.method.center.term')}</dt>
+              <dd>
+                {t('brand.categories.method.center.desc')}
+              </dd>
+              <dt>{t('brand.categories.method.glaze.term')}</dt>
+              <dd>
+                {t('brand.categories.method.glaze.desc')}
+              </dd>
+              <dt>{t('brand.spec.useIn')}</dt>
+              <dd>{t('brand.categories.method.useIn')}</dd>
+              <dt>{t('brand.categories.method.details.term')}</dt>
+              <dd>
+                <a href={`${REPO}/blob/main/docs/brand/tile/DRAWING.md`}
+                  >DRAWING.md</a
+                >{t('brand.categories.method.details.desc')}
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 版面與語氣 -->
+      <section id="layout" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('layout')}</span>
+          <div>
+            <h2>{t('brand.ch.layout')}</h2>
+            <p class="b-ch-lede">{t('brand.layout.lede')}</p>
+          </div>
+        </header>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.layout.measure.title')}</h3>
+            <p>{measure.a} <code>src/styles/tokens.css</code>{measure.z}</p>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-widths">
+              <div style="width:57.7%">
+                <code>prose 900</code><span
+                  >{t('brand.layout.measure.prose')}</span
+                >
+              </div>
+              <div style="width:92.3%">
+                <code>article 1440</code><span
+                  >{t('brand.layout.measure.article')}</span
+                >
+              </div>
+              <div style="width:100%">
+                <code>wide 1560</code><span
+                  >{t('brand.layout.measure.wide')}</span
+                >
+              </div>
+            </div>
+            <dl class="b-spec b-spec-row">
+              <dt>{t('brand.layout.spacing.term')}</dt>
+              <dd>{t('brand.layout.spacing.desc')}</dd>
+              <dt>{t('brand.layout.radius.term')}</dt>
+              <dd>{t('brand.layout.radius.desc')}</dd>
+              <dt>{t('brand.layout.shadow.term')}</dt>
+              <dd>{t('brand.layout.shadow.desc')}</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.layout.voice.title')}</h3>
+            <p>{t('brand.layout.voice.desc')}</p>
+          </div>
+          <div class="b-blk-body">
+            <div class="b-voice">
+              <div>
+                <span class="b-label is-yes">{t('brand.layout.voice.yes')}</span
+                >
+                <p>{t('brand.layout.voice.yes.1')}</p>
+              </div>
+              <div>
+                <span class="b-label is-no">{t('brand.layout.voice.no')}</span>
+                <p>{t('brand.layout.voice.no.1')}</p>
+              </div>
+              <div>
+                <span class="b-label is-yes">{t('brand.layout.voice.yes')}</span
+                >
+                <p>{t('brand.layout.voice.yes.2')}</p>
+              </div>
+              <div>
+                <span class="b-label is-no">{t('brand.layout.voice.no')}</span>
+                <p>{t('brand.layout.voice.no.2')}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 應用 -->
+      <section id="apps" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('apps')}</span>
+          <div>
+            <h2>{t('brand.ch.apps')}</h2>
+            <p class="b-ch-lede">
+              {t('brand.apps.lede')}
+            </p>
+          </div>
+        </header>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>{t('brand.apps.web.title')}</h3>
+            <p>
+              {t('brand.apps.web.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-mock">
+              <div class="b-browser">
+                <div class="b-browser-bar">
+                  <i></i><i></i><i></i>
+                  <span class="b-browser-url">taiwan.md</span>
+                </div>
+                <div class="b-site">
+                  <div class="b-site-head">
+                    <span
+                      class="b-site-lk"
+                      set:html={tileLockupSvg({
+                        mode: 'flat-light',
+                        ink: LT['ink-1'],
+                        acc: LT.brand,
+                      })}
+                    />
+                    <span class="b-site-nav">
+                      <span>探索</span><span>地圖</span><span>資料室</span><span
+                        >生命體</span
+                      ><span set:html={iconSvgInline('search', 16)} />
+                    </span>
+                  </div>
+                  <div class="b-wall b-site-wall" set:html={wallImg('')} />
+                  <div class="b-site-hero">
+                    <p class="b-site-sub">策展島嶼的深度敘事</p>
+                    <p class="b-site-desc">
+                      開源、AI-friendly 的台灣完整知識庫
+                    </p>
+                    <span class="b-site-cta">開始探索</span>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <b>{t('brand.apps.web.home.label')}</b>{
+                  t('brand.apps.web.home.text')
+                }
+              </figcaption>
+            </figure>
+
+            <figure class="b-mock">
+              <div class="b-hdrs">
+                <div
+                  class="b-hdr"
+                  style={`background:${LT.paper};color:${LT['ink-1']}`}
+                >
+                  <span
+                    class="b-hdr-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'flat-light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                  <span class="b-hdr-nav"
+                    ><span>探索</span><span>地圖</span><span>資料室</span></span
+                  >
+                </div>
+                <div
+                  class="b-hdr"
+                  style={`background:${DT.paper};color:${DT['ink-1']}`}
+                >
+                  <span
+                    class="b-hdr-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'flat-dark',
+                      ink: DT['ink-1'],
+                      acc: DT.brand,
+                    })}
+                  />
+                  <span class="b-hdr-nav"
+                    ><span>探索</span><span>地圖</span><span>資料室</span></span
+                  >
+                </div>
+              </div>
+              <figcaption>
+                <b>{t('brand.apps.web.header.label')}</b>{
+                  t('brand.apps.web.header.text')
+                }
+              </figcaption>
+            </figure>
+
+            <figure class="b-mock b-mock-card">
+              <div class="b-app-card">
+                <img src={genes[0].img} alt="" loading="lazy" />
+                <span class="b-gene">
+                  <img src={genes[0].img} alt="" loading="lazy" />
+                </span>
+                <span class="b-app-card-cat">
+                  <span set:html={iconSvgInline('leaf', 14)} /> 自然
+                </span>
+                <span class="b-app-card-title">
+                  黃魚鴞：六公里溪流養一對，1,800 公尺烏心石上的夜行猛禽
+                </span>
+                <span class="b-app-card-meta">[^24] · 13 語</span>
+              </div>
+              <figcaption>
+                <b>{t('brand.apps.web.card.label')}</b>{
+                  t('brand.apps.web.card.text')
+                }
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>{t('brand.apps.share.title')}</h3>
+            <p>
+              {t('brand.apps.share.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body b-share">
+            <figure class="b-mock">
+              <div class="b-og">
+                <div class="b-og-text">
+                  <span class="b-og-cat">
+                    <span set:html={iconSvgInline('leaf', 16)} /> 自然
+                  </span>
+                  <span class="b-og-title">黃魚鴞：六公里溪流養一對</span>
+                  <span
+                    class="b-og-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                </div>
+                <div class="b-wall b-og-wall" set:html={wallImg('')} />
+              </div>
+              <figcaption><b>{caps.og.b}</b>{caps.og.t}</figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-spore">
+                <div class="b-wall b-spore-wall" set:html={wallImg('')} />
+                <div class="b-spore-text">
+                  <span class="b-spore-title">兩萬家店賣著同一份早餐</span>
+                  <span
+                    class="b-spore-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                </div>
+              </div>
+              <figcaption>
+                <b>{t('brand.apps.share.spore.label')}</b>{
+                  t('brand.apps.share.spore.text')
+                }
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>{t('brand.apps.devices.title')}</h3>
+            <p>{t('brand.apps.devices.desc')}</p>
+          </div>
+          <div class="b-blk-body b-devices">
+            <figure class="b-mock">
+              <div class="b-phone">
+                <div class="b-phone-grid">
+                  {Array.from({ length: 7 }, () => <i />)}
+                  <span class="b-phone-app">
+                    <img
+                      src={rs('mark-light-256').src}
+                      srcset={srcset2x('mark-light-256')}
+                      srcset={srcset2x('mark-light-256')}
+                      alt={t('brand.apps.devices.appLight.alt')}
+                      width="128"
+                      height="128"
+                    />
+                    <small>Taiwan.md</small>
+                  </span>
+                  {Array.from({ length: 8 }, () => <i />)}
+                </div>
+              </div>
+              <figcaption><b>{caps.home}</b></figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-phone is-dark">
+                <div class="b-phone-grid">
+                  {Array.from({ length: 7 }, () => <i />)}
+                  <span class="b-phone-app">
+                    <img
+                      src={rs('mark-dark-256').src}
+                      srcset={srcset2x('mark-dark-256')}
+                      srcset={srcset2x('mark-dark-256')}
+                      alt={t('brand.apps.devices.appDark.alt')}
+                      width="128"
+                      height="128"
+                    />
+                    <small>Taiwan.md</small>
+                  </span>
+                  {Array.from({ length: 8 }, () => <i />)}
+                </div>
+              </div>
+              <figcaption><b>{t('brand.apps.devices.homeDark')}</b></figcaption>
+            </figure>
+            <figure class="b-mock b-tabs-fig">
+              <div class="b-tabs">
+                <div
+                  class="b-tabstrip"
+                  style={`background:#e3e8e7;color:${LT['ink-1']}`}
+                >
+                  <span class="b-tab is-on" style={`background:${LT.paper}`}>
+                    <span set:html={T.vector.flat16} />
+                    識別手冊｜Taiwan.md
+                  </span>
+                  <span class="b-tab"><i></i>新分頁</span>
+                </div>
+                <div
+                  class="b-tabstrip"
+                  style={`background:#1c2a2f;color:${DT['ink-1']}`}
+                >
+                  <span class="b-tab is-on" style={`background:${DT.paper}`}>
+                    <span set:html={T.vector.flat16dark} />
+                    識別手冊｜Taiwan.md
+                  </span>
+                  <span class="b-tab"><i></i>新分頁</span>
+                </div>
+                <div class="b-icon-row">
+                  <span
+                    set:html={rimg(
+                      'mark-light-192',
+                      '192',
+                      true,
+                      '',
+                      'mark-light',
+                    )}
+                  />
+                  <span
+                    set:html={rimg(
+                      'mark-light-128',
+                      '128',
+                      true,
+                      '',
+                      'mark-light-256',
+                    )}
+                  />
+                  <span
+                    set:html={rimg(
+                      'mark-light-64',
+                      '64',
+                      true,
+                      '',
+                      'mark-light-128',
+                    )}
+                  />
+                  <span set:html={T.vector.flat32} />
+                  <span set:html={T.vector.flat16} />
+                </div>
+              </div>
+              <figcaption>
+                <b>{t('brand.apps.devices.tabs.label')}</b>{
+                  t('brand.apps.devices.tabs.text')
+                }
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>{t('brand.apps.print.title')}</h3>
+            <p>
+              {t('brand.apps.print.desc')}
+            </p>
+          </div>
+          <div class="b-blk-body b-print">
+            <figure class="b-mock">
+              <div class="b-slide">
+                <div class="b-wall b-slide-wall" set:html={wallImg('')} />
+                <div class="b-slide-sheet">
+                  <span
+                    class="b-slide-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                  <span class="b-slide-title">從一片花磚開始</span>
+                  <span class="b-slide-sub">Taiwan.md 識別 v3</span>
+                </div>
+              </div>
+              <figcaption><b>{caps.slide}</b>16:9</figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-sticker-desk">
+                <span
+                  class="b-sticker"
+                  set:html={rimg(
+                    'mark-light-512',
+                    t('brand.apps.print.stickerLight.alt'),
+                  )}
+                />
+                <span
+                  class="b-sticker is-b"
+                  set:html={rimg(
+                    'mark-dark-512',
+                    t('brand.apps.print.stickerDark.alt'),
+                  )}
+                />
+              </div>
+              <figcaption><b>{caps.sticker.b}</b>{caps.sticker.t}</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 使用規範 -->
+      <section id="use" class="b-ch">
+        <header class="b-ch-head">
+          <span class="b-ch-no">{no('use')}</span>
+          <div>
+            <h2>{t('brand.ch.use')}</h2>
+            <p class="b-ch-lede">
+              {t('brand.use.lede')}
+            </p>
+          </div>
+        </header>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>{t('brand.use.rights.title')}</h3>
           </div>
           <div class="b-blk-body b-rights">
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('check', 18)} /> 不用問
+                <span set:html={iconSvgInline('check', 18)} />
+                {t('brand.use.free.title')}
               </p>
               <ul>
-                <li>報導、評論、教學、研究裡提到 Taiwan.md</li>
-                <li>連到 taiwan.md 的按鈕、徽章、簡報頁</li>
-                <li>原樣使用下載區的檔案</li>
-                <li>行線圖示（MIT）</li>
+                <li>{t('brand.use.free.1')}</li>
+                <li>{t('brand.use.free.2')}</li>
+                <li>{t('brand.use.free.3')}</li>
+                <li>{t('brand.use.free.4')}</li>
               </ul>
             </div>
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('pen', 18)} /> 註明出處
+                <span set:html={iconSvgInline('pen', 18)} />
+                {t('brand.use.credit.title')}
               </p>
               <ul>
-                <li>Fork 的站沿用版型、圖示、地形行的產生方式</li>
-                <li>用 docs/brand/source/ 替自己的土地生一個行島</li>
-                <li>頁尾或 README 寫「Built on Taiwan.md」並連回來</li>
+                <li>{t('brand.use.credit.1')}</li>
+                <li>{t('brand.use.credit.2')}</li>
               </ul>
             </div>
             <div>
               <p class="b-rights-h">
-                <span set:html={iconSvgInline('ban', 18)} /> 要先問
+                <span set:html={iconSvgInline('ban', 18)} />
+                {t('brand.use.ask.title')}
               </p>
               <ul>
-                <li>暗示官方、背書或合作</li>
-                <li>商品、募款、選舉或政治宣傳</li>
-                <li>修改後仍叫 Taiwan.md</li>
+                <li>{t('brand.use.ask.1')}</li>
+                <li>{t('brand.use.ask.2')}</li>
+                <li>{t('brand.use.ask.3')}</li>
+                <li>
+                  {t('brand.use.ask.4')}
+                </li>
               </ul>
               <p class="b-small">
+                {t('brand.use.ask.tile.before')}
+                <a href="https://cheyuwu.com" rel="noopener">cheyuwu.com</a>
+                {t('brand.use.ask.tile.after')}
+              </p>
+              <p class="b-small">
+                {t('brand.use.ask.name')}
                 <a href="mailto:taiwanmd@monoame.com">taiwanmd@monoame.com</a>
               </p>
             </div>
@@ -1426,20 +2535,18 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>分支品牌列</h3>
+            <h3>{t('brand.use.forkbar.title')}</h3>
             <p>
-              給 fork
-              的站放在最上方或頁尾。用自己的行島時，換成那塊土地自己的緯線。
+              {t('brand.use.forkbar.desc')}
             </p>
           </div>
           <div class="b-blk-body">
             <div class="b-forkbar">
-              <span
-                class="b-forkbar-mark"
-                set:html={markSvg(I.small, { pad: 0.02 })}
-              />
+              <span class="b-forkbar-mark" set:html={T.vector.flat32} />
               <span>
-                Japan.md 是基於 <a href="https://taiwan.md">Taiwan.md</a> 的開源知識庫架構
+                {t('brand.use.forkbar.before')}
+                <a href="https://taiwan.md">Taiwan.md</a>
+                {t('brand.use.forkbar.after')}
               </span>
             </div>
           </div>
@@ -1447,7 +2554,7 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>錯誤用法</h3>
+            <h3>{t('brand.use.misuse.title')}</h3>
           </div>
           <div class="b-blk-body">
             <div class="b-misuse">
@@ -1473,14 +2580,14 @@ const dlGroups = [
         </div>
       </section>
 
-      <!-- 10 下載 -->
+      <!-- 12 下載 -->
       <section id="downloads" class="b-ch">
         <header class="b-ch-head">
           <span class="b-ch-no">{no('downloads')}</span>
           <div>
-            <h2>下載</h2>
+            <h2>{t('brand.ch.downloads')}</h2>
             <p class="b-ch-lede">
-              對外預設給「組合・淺底」與「組合・深底」兩張。SVG 的字都已轉外框。
+              {t('brand.downloads.lede')}
             </p>
           </div>
         </header>
@@ -1489,22 +2596,21 @@ const dlGroups = [
             <div class="b-blk">
               <div class="b-blk-label">
                 <h3>{g.title}</h3>
+                {g.note && <p>{g.note}</p>}
               </div>
               <div class="b-blk-body">
                 <div class="b-dl-grid">
                   {g.files.map((d) => (
-                    <a class="b-dl" href={`/brand/${d}`} download>
-                      <span
-                        class={`b-dl-thumb ${/dark|app-icon/.test(d) ? 'is-dark' : ''}`}
-                      >
-                        {d.endsWith('.json') ? (
+                    <a class="b-dl" href={d.href} download>
+                      <span class={`b-dl-thumb ${d.dark ? 'is-dark' : ''}`}>
+                        {d.json ? (
                           <code>{'{ }'}</code>
                         ) : (
-                          <img src={`/brand/${d}`} alt="" loading="lazy" />
+                          <img src={d.href} alt="" loading="lazy" />
                         )}
                       </span>
-                      <span class="b-dl-name">{dlNote[d] ?? d}</span>
-                      <code>{d.replace('taiwanmd-', '')}</code>
+                      <span class="b-dl-name">{d.name}</span>
+                      <code>{d.file.replace('taiwanmd-', '')}</code>
                     </a>
                   ))}
                 </div>
@@ -1515,29 +2621,31 @@ const dlGroups = [
       </section>
 
       <footer class="b-colophon">
-        <p class="b-colophon-h">Taiwan.md 識別手冊</p>
+        <p class="b-colophon-h">{t('brand.manualName')}</p>
         <dl>
+          <dt>v3.0 · {T.date}</dt>
+          <dd>
+            {t('brand.colophon.v3')}
+          </dd>
           <dt>v2.2 · 2026-10-23</dt>
           <dd>
-            標準字改 Newsreader 單一家族、中文副標改思源黑體、標誌改 {
-              I.spec.lines
-            } 行。
+            {t('brand.colophon.v2_2', { n: I.spec.lines })}
           </dd>
           <dt>v2.0 · 2026-10-22</dt>
-          <dd>行島標誌、色彩 tokens 兩模式、行線圖示、本手冊。</dd>
+          <dd>{t('brand.colophon.v2_0')}</dd>
           <dt>v1.0 · 2026-08-25</dt>
-          <dd>頁首 logo 第一次抽成可交付資產。</dd>
+          <dd>{t('brand.colophon.v1_0')}</dd>
         </dl>
         <p>
-          方法參考成大 ICID 知識庫的識別系統與 CHEYUWU 2023 規範手冊。設計研究：<a
+          {t('brand.colophon.credits.before')}<a
             href={REPORT}
             target="_blank"
             rel="noopener">design-identity-system-2026-10-22</a
-          >；原始碼與字體授權：<a
+          >{t('brand.colophon.credits.mid')}<a
             href={`${REPO}/tree/main/docs/brand`}
             target="_blank"
             rel="noopener">docs/brand/</a
-          >。
+          >{t('brand.colophon.credits.end')}
         </p>
       </footer>
     </div>
@@ -1561,6 +2669,7 @@ const dlGroups = [
     background: var(--b-paper);
     color: var(--b-ink-1);
     font-family: 'Noto Sans TC', 'Source Han Sans TC', sans-serif;
+    overflow-x: clip;
   }
   :global(html[data-theme='dark']) .brand-page {
     --b-paper: #0f1b1f;
@@ -1636,7 +2745,7 @@ const dlGroups = [
     min-width: 0;
   }
   .b-cover-lockup :global(svg) {
-    width: min(100%, 820px);
+    width: min(100%, 940px);
     height: auto;
   }
   .b-cover-title {
@@ -1647,10 +2756,87 @@ const dlGroups = [
     max-width: 32em;
     margin: 0;
   }
-  .b-cover-ridge :global(svg) {
+  .brand-page .b-cover-plate {
+    margin-top: clamp(2.5rem, 6vh, 4.5rem);
+  }
+  /* 滿版圖版：跳出版心，左右貼齊視窗 */
+  .brand-page .b-plate {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-top: clamp(2.5rem, 5vw, 4.5rem);
+    margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  }
+  /* 站上 global.css 對 main img 有 max-height 400px、圓角 12px：手冊裡的圖全部解除，磚的直角要看得到 */
+  .brand-page :global(img) {
+    max-height: none;
+    border-radius: 0;
+  }
+  .b-plate-cap,
+  .brand-page figcaption.b-plate-cap {
+    max-width: var(--container-wide);
+    margin: 0.9rem auto 0;
+    padding: 0 var(--space-page-x);
+    display: flex;
+    gap: 1.25rem;
+    align-items: baseline;
+    font-size: 0.8rem;
+    color: var(--b-ink-3);
+  }
+  .b-plate-no {
+    flex: none;
+    font-family: var(--b-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    color: var(--b-ink-2);
+  }
+  .b-wall {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2240 / 899;
+  }
+  .b-wall :global(.b-wall-img) {
+    position: absolute;
+    inset: 0;
+    display: block;
     width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    transform: scale(1.08);
+  }
+  .b-band-art {
+    display: flex;
+    justify-content: center;
+    background: var(--b-paper-2);
+    padding: clamp(2rem, 6vw, 5.5rem) var(--space-page-x);
+  }
+  .b-band-art :global(img) {
+    display: block;
+    width: min(72vw, 760px);
     height: auto;
-    max-height: 68vh;
+  }
+  .b-plate-crop > div {
+    aspect-ratio: 21 / 8;
+    overflow: hidden;
+  }
+  .b-plate-crop > div :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .is-macro > div :global(img) {
+    object-position: 50% 42%;
+  }
+  /* 淺深兩張磚：跟著頁面主題換 */
+  .brand-page :global(.b-tl-d) {
+    display: none;
+  }
+  :global(html[data-theme='dark']) .brand-page :global(.b-tl-l) {
+    display: none;
+  }
+  :global(html[data-theme='dark']) .brand-page :global(.b-tl-d) {
+    display: block;
   }
   .b-index {
     display: grid;
@@ -1689,7 +2875,7 @@ const dlGroups = [
     padding: 0 var(--space-page-x) 5rem;
   }
   .b-ch {
-    padding-top: clamp(5rem, 10vw, 8rem);
+    padding-top: clamp(6rem, 12vw, 11rem);
     scroll-margin-top: 3rem;
   }
   .b-ch-head {
@@ -1703,14 +2889,14 @@ const dlGroups = [
   .b-ch-no {
     font-family: var(--b-lat);
     font-weight: 400;
-    font-size: clamp(3.5rem, 7vw, 6.5rem);
+    font-size: clamp(4rem, 9vw, 9.5rem);
     line-height: 0.78;
     letter-spacing: -0.02em;
     font-variant-numeric: lining-nums;
     color: var(--b-ink-1);
   }
   .b-ch-head h2 {
-    font-size: clamp(1.75rem, 3vw, 2.6rem);
+    font-size: clamp(2rem, 4.2vw, 3.6rem);
     font-weight: 600;
     letter-spacing: 0.02em;
     line-height: 1.2;
@@ -1804,6 +2990,176 @@ const dlGroups = [
     margin-top: 1.5rem;
   }
 
+  /* 01 緣起與概念：開章的 4×4（桌機約 720 px、一片 180 px；手機滿版寬） */
+  .b-panel picture {
+    display: block;
+  }
+  .b-panel .b-panel-img {
+    display: block;
+    width: min(100%, 720px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .b-panel figcaption {
+    max-width: 720px;
+  }
+  /* 01 緣起與概念：段落間的配圖（12/04 21:37 哲宇：「這裡都沒有圖，幫我穿插適合可以用的」；21:43「裡面要放好看的，不要放以前的醜的階段進度」→ 只放 v1.0 新燒的渲染） */
+  .b-steps {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 2.25rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem 1.25rem;
+    max-width: 960px;
+  }
+  .b-step img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-step-cap {
+    margin: 0.65rem 0 0;
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: var(--b-ink-2);
+  }
+  .b-step-cap strong {
+    color: var(--b-ink);
+    margin-right: 0.4em;
+  }
+  .b-step-no {
+    font-variant-numeric: tabular-nums;
+    color: var(--b-ink-3, var(--b-ink-2));
+    margin-right: 0.5em;
+  }
+  /* 手機一欄（主線轉 21:4x 派工：「手機上一欄、桌機上一排或兩排」） */
+  @media (max-width: 720px) {
+    .b-steps {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.75rem;
+    }
+  }
+  .b-ofig {
+    max-width: 720px;
+    margin: 2rem 0 2.25rem;
+  }
+  .b-ofig img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-ofig figcaption {
+    margin-top: 0.7rem;
+  }
+  /* 01 緣起與概念：正文、引文、出處 */
+  .b-spec-credit dd a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+  .b-prose > p {
+    max-width: 36em;
+    margin: 0 0 1.1rem;
+    font-size: 1rem;
+    line-height: 1.95;
+    color: var(--b-ink-1);
+    text-wrap: pretty;
+  }
+  .b-prose > p.b-src,
+  .b-src {
+    margin: 1.4rem 0 0;
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: var(--b-ink-3);
+  }
+  .b-quote {
+    max-width: 34em;
+    margin: 2rem 0 0;
+    padding: 0.2rem 0 0.2rem 1.4rem;
+    border-left: 2px solid var(--b-brand);
+  }
+  .b-quote p {
+    margin: 0;
+    font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+    line-height: 1.85;
+    color: var(--b-ink-1);
+    text-wrap: pretty;
+  }
+  .b-quote footer {
+    margin-top: 0.8rem;
+    font-size: 0.8rem;
+    color: var(--b-ink-3);
+  }
+  .b-prose .b-spec-row {
+    max-width: 40em;
+  }
+
+  /* 主題磚 */
+  .b-cattiles {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .b-cattiles figure {
+    margin: 0;
+  }
+  .b-cattiles :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .b-cattiles figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.45rem;
+    margin-top: 0.55rem;
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+  .b-cat-no {
+    font-family: var(--b-mono);
+    font-size: 0.72rem;
+    color: var(--b-ink-3);
+  }
+  .b-cat-name {
+    font-weight: 700;
+    color: var(--b-ink-1);
+  }
+  .b-cat-meta {
+    color: var(--b-ink-3);
+  }
+  .b-cat-tag {
+    font-family: var(--b-mono);
+    font-size: 0.68rem;
+    color: var(--b-ink-3);
+    border: 1px solid var(--b-line);
+    border-radius: 2px;
+    padding: 0 0.3rem;
+  }
+  .b-rules {
+    margin: 0;
+    padding-inline-start: 1.25rem;
+    font-size: 0.92rem;
+    line-height: 1.85;
+    color: var(--b-ink-2);
+  }
+  @media (max-width: 900px) {
+    .b-cattiles {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 520px) {
+    .b-cattiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
   /* 01 */
   .b-sizes {
     display: grid;
@@ -1820,6 +3176,56 @@ const dlGroups = [
   }
   .b-size-px :global(svg) {
     height: 80%;
+  }
+  .b-sizes-tile .b-size {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .b-sizes-tile .b-size :global(img),
+  .b-sizes-tile .b-size :global(svg) {
+    display: block;
+    width: 78%;
+    height: auto;
+  }
+  .b-sizes-tile .b-size-px :global(svg) {
+    width: 62%;
+  }
+  .b-actual :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .b-fig-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+  }
+  .b-fig-tile :global(img) {
+    display: block;
+    width: min(100%, 440px);
+    height: auto;
+  }
+  .b-render {
+    overflow: hidden;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .b-render :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-render + .b-render {
+    margin-top: 0.75rem;
+  }
+  .b-render figcaption {
+    padding: 0.6rem 0.9rem;
+    border-top: 1px solid var(--b-line);
+  }
+  .b-render + .b-spec {
+    margin-top: 1.25rem;
   }
   .b-actual {
     display: flex;
@@ -1858,6 +3264,76 @@ const dlGroups = [
   .b-monos :global(svg) {
     height: 78%;
     width: auto;
+  }
+  .b-monos-tile {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .b-monos-tile figure > div {
+    aspect-ratio: 1;
+  }
+  .b-monos-tile :global(img),
+  .b-monos-tile :global(svg) {
+    display: block;
+    width: 62%;
+    height: auto;
+  }
+  /* 釉色兩套預設 */
+  .b-glazes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .b-glaze {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(1.5rem, 3vw, 3rem);
+    align-items: center;
+    padding: clamp(2.5rem, 5vw, 5rem) clamp(1.5rem, 4vw, 4.5rem);
+    color: var(--g2);
+  }
+  .b-glaze-art :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-glaze-title {
+    margin: 0 0 1.1rem;
+  }
+  .b-glaze-title b {
+    display: block;
+    font-size: 1.3rem;
+    color: var(--g1);
+    margin-bottom: 0.2rem;
+  }
+  .b-glaze-title code {
+    font-size: 0.72rem;
+  }
+  .b-glaze-name {
+    color: var(--g1);
+  }
+  .b-glaze-roles {
+    display: grid;
+    gap: 0.4rem;
+  }
+  .b-glaze-role {
+    display: grid;
+    grid-template-columns: 1.6rem minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+  }
+  .b-glaze-chip {
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px var(--g3);
+  }
+  .b-glaze-role code {
+    font-family: var(--b-mono);
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+  .b-glaze-ok {
+    opacity: 0.75;
   }
 
   /* 02 */
@@ -2250,79 +3726,390 @@ const dlGroups = [
     color: var(--b-signal);
   }
 
-  /* 08 */
-  .b-apps {
+  /* 08 應用 */
+  .b-blk.is-wide {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .b-blk.is-wide .b-blk-label {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2.5rem 1.5rem;
-    padding-top: 2.5rem;
+    grid-template-columns: var(--b-label-w) minmax(0, 9fr);
+    gap: clamp(1.5rem, 3vw, 3rem);
   }
-  .b-app-wide {
-    grid-column: 1 / -1;
+  .b-blk.is-wide .b-blk-label p {
+    margin: 0;
+    max-width: 40em;
+    font-size: 0.95rem;
+    color: var(--b-ink-2);
   }
-  .b-app-header {
+  .b-mock + .b-mock {
+    margin-top: 2.75rem;
+  }
+  .b-mock-card {
+    max-width: 420px;
+  }
+  .b-browser {
+    border: 1px solid var(--b-line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    color: #13222a;
+    box-shadow: 0 40px 80px -40px rgba(19, 34, 42, 0.35);
+  }
+  .b-browser-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.7rem 1rem;
+    background: #eef2f1;
+    border-bottom: 1px solid #dce3e1;
+  }
+  .b-browser-bar i {
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: #c9d2d0;
+  }
+  .b-browser-url {
+    margin-left: 1rem;
+    flex: 1;
+    max-width: 26rem;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 0.3rem 0.8rem;
+    font-family: var(--b-mono);
+    font-size: 0.75rem;
+    color: #5d6c71;
+  }
+  .b-site-head,
+  .b-hdr {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #ffffff;
-    border: 1px solid var(--b-line);
-    padding: 0.9rem 1.4rem;
-    color: #13222a;
+    gap: 1rem;
   }
-  .b-app-lk :global(svg) {
-    height: 30px;
+  .b-site-head {
+    padding: 0.9rem 2rem;
+  }
+  .b-site-lk :global(svg),
+  .b-hdr-lk :global(svg) {
+    height: 35px;
     width: auto;
   }
-  .b-app-nav {
+  .b-site-nav,
+  .b-hdr-nav {
     display: flex;
-    gap: 1.4rem;
-    font-size: 0.9rem;
     align-items: center;
+    gap: 1.6rem;
+    font-size: 0.9rem;
   }
-  .b-app-og {
-    aspect-ratio: 1200 / 630;
-    background: #0f1b1f;
+  .b-site-wall {
+    aspect-ratio: 1380 / 320;
+  }
+  .b-site-hero {
+    padding: clamp(2rem, 4vw, 3.25rem) 2rem clamp(2.5rem, 5vw, 4rem);
+    text-align: center;
+  }
+  .b-site-sub {
+    font-family: 'jf-lanyangming', 'Noto Serif TC', serif;
+    font-weight: 300;
+    font-size: clamp(1.6rem, 3.2vw, 2.8rem);
+    line-height: 1.25;
+    margin: 0;
+  }
+  .b-site-desc {
+    color: #435258;
+    margin: 0.8rem 0 1.6rem;
+  }
+  .b-site-cta {
+    display: inline-block;
+    background: #13222a;
+    color: #ffffff;
+    padding: 0.7rem 1.6rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+  }
+  .b-hdrs {
+    border: 1px solid var(--b-line);
+  }
+  .b-hdr {
+    height: 64px;
+    padding: 0 1.5rem;
+  }
+  .b-share,
+  .b-print {
     display: grid;
-    grid-template-columns: 1.25fr 1fr;
-    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .b-share .b-mock + .b-mock,
+  .b-print .b-mock + .b-mock,
+  .b-devices .b-mock + .b-mock {
+    margin-top: 0;
+  }
+  .b-og {
+    aspect-ratio: 1200 / 630;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    background: #ffffff;
+    color: #13222a;
+    border: 1px solid var(--b-line);
     overflow: hidden;
   }
-  .b-app-og > * {
-    min-height: 0;
-  }
-  .b-app-og-text {
-    padding: 8% 6%;
+  .b-og-text {
+    padding: 7% 7%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    color: #e9f0ee;
+    min-width: 0;
   }
-  .b-app-og-cat {
-    font-size: 0.75rem;
-    color: #45c2ab;
+  .b-og-cat {
     display: flex;
     gap: 0.4rem;
     align-items: center;
+    font-size: 0.8rem;
+    color: #007864;
   }
-  .b-app-og-title {
+  .b-og-title {
     font-family: 'Noto Serif TC', serif;
     font-weight: 700;
-    font-size: clamp(1.1rem, 2.2vw, 1.7rem);
+    font-size: clamp(1.3rem, 2.5vw, 2.3rem);
     line-height: 1.3;
   }
-  .b-app-og-lk :global(svg) {
-    height: 24px;
-    width: auto;
+  .b-og-lk :global(svg) {
+    width: 61%;
+    height: auto;
   }
-  .b-app-og-ridge {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 6% 6% 0 0;
-  }
-  .b-app-og-ridge :global(svg) {
+  .b-og-wall,
+  .b-spore-wall,
+  .b-slide-wall {
+    aspect-ratio: auto;
     height: 100%;
-    width: auto;
+  }
+  .b-og-wall :global(.b-wall-img) {
+    transform: scale(1.5);
+    transform-origin: 35% 50%;
+  }
+  .b-spore {
+    aspect-ratio: 1;
+    display: grid;
+    grid-template-rows: 54% 46%;
+    background: #ffffff;
+    color: #13222a;
+    border: 1px solid var(--b-line);
+    overflow: hidden;
+  }
+  .b-spore-wall :global(.b-wall-img) {
+    transform: scale(1.3);
+  }
+  .b-spore-text {
+    padding: 7% 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .b-spore-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: clamp(1.1rem, 2vw, 1.75rem);
+    line-height: 1.35;
+  }
+  .b-spore-lk :global(svg) {
+    width: 45%;
+    height: auto;
+  }
+  .b-devices {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2.2fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .b-phone {
+    aspect-ratio: 9 / 11;
+    border: 8px solid #13222a;
+    border-bottom: 0;
+    border-radius: 2.2rem 2.2rem 0 0;
+    background: #e9eeec;
+    padding: 16% 9% 0;
+    overflow: hidden;
+  }
+  .b-phone.is-dark {
+    background: #0b1417;
+    border-color: #2a3a40;
+  }
+  .b-phone-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.35rem 0.7rem;
+  }
+  .b-phone-grid i {
+    aspect-ratio: 1;
+    border-radius: 23%;
+    background: rgba(19, 34, 42, 0.1);
+  }
+  .b-phone.is-dark .b-phone-grid i {
+    background: rgba(233, 240, 238, 0.09);
+  }
+  .b-phone-app {
+    position: relative;
+  }
+  .b-phone-app img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 23%;
+  }
+  .b-phone-app small {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 0.25rem;
+    white-space: nowrap;
+    font-size: 0.55rem;
+    color: #13222a;
+  }
+  .b-phone.is-dark .b-phone-app small {
+    color: #e9f0ee;
+  }
+  .b-tabs {
+    border: 1px solid var(--b-line);
+    padding: 1.5rem;
+    display: grid;
+    gap: 1rem;
+  }
+  .b-tabstrip {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.25rem;
+    padding: 0.5rem 0.6rem 0;
+    border-radius: 8px 8px 0 0;
+  }
+  .b-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .b-tab:not(.is-on) {
+    opacity: 0.6;
+  }
+  .b-tab :global(svg) {
+    width: 16px;
+    height: 16px;
+  }
+  .b-tab i {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    background: currentColor;
+    opacity: 0.2;
+  }
+  .b-icon-row {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--b-line);
+  }
+  .b-icon-row :global(img),
+  .b-icon-row :global(svg) {
+    display: block;
+  }
+  .b-icon-row > span:nth-child(1) :global(img) {
+    width: 192px;
+    height: 192px;
+  }
+  .b-icon-row > span:nth-child(2) :global(img) {
+    width: 128px;
+    height: 128px;
+  }
+  .b-icon-row > span:nth-child(3) :global(img) {
+    width: 64px;
+    height: 64px;
+  }
+  .b-icon-row > span:nth-child(4) :global(svg) {
+    width: 32px;
+    height: 32px;
+  }
+  .b-icon-row > span:nth-child(5) :global(svg) {
+    width: 16px;
+    height: 16px;
+  }
+  .b-slide {
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--b-line);
+  }
+  .b-slide-wall {
+    position: absolute;
+    inset: 0;
+  }
+  .b-slide-wall :global(.b-wall-img) {
+    transform: scale(1.3);
+  }
+  .b-slide-sheet {
+    position: absolute;
+    left: 6%;
+    top: 11%;
+    bottom: 11%;
+    width: 40%;
+    background: #ffffff;
+    color: #13222a;
+    padding: 5% 4.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .b-slide-lk :global(svg) {
+    width: 92%;
+    height: auto;
+  }
+  .b-slide-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2.4vw, 2.1rem);
+    line-height: 1.3;
+  }
+  .b-slide-sub {
+    font-size: 0.8rem;
+    color: #435258;
+  }
+  .b-sticker-desk {
+    aspect-ratio: 1;
+    position: relative;
+    background: var(--b-paper-2);
+    border: 1px solid var(--b-line);
+    overflow: hidden;
+  }
+  .b-sticker {
+    position: absolute;
+    left: 10%;
+    top: 12%;
+    width: 48%;
+    background: #ffffff;
+    padding: 2.6%;
+    border-radius: 7%;
+    transform: rotate(-8deg);
+    box-shadow:
+      0 12px 26px -10px rgba(19, 34, 42, 0.4),
+      0 1px 2px rgba(19, 34, 42, 0.2);
+  }
+  .b-sticker.is-b {
+    left: 42%;
+    top: 42%;
+    transform: rotate(7deg);
+  }
+  .b-sticker :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   .b-app-card {
     border: 1px solid var(--b-line);
@@ -2363,65 +4150,6 @@ const dlGroups = [
     font-family: var(--b-mono);
     color: var(--b-ink-3);
     font-size: 0.75rem;
-  }
-  .b-app-square {
-    aspect-ratio: 1;
-    background: #ffffff;
-    border: 1px solid var(--b-line);
-    position: relative;
-    overflow: hidden;
-    color: #13222a;
-  }
-  .b-app-square-ridge {
-    position: absolute;
-    right: -4%;
-    top: 4%;
-    height: 92%;
-  }
-  .b-app-square-ridge :global(svg) {
-    height: 100%;
-    width: auto;
-  }
-  .b-app-square-title {
-    position: absolute;
-    left: 7%;
-    top: 8%;
-    width: 48%;
-    font-family: 'Noto Serif TC', serif;
-    font-weight: 900;
-    font-size: clamp(1.2rem, 2.4vw, 2rem);
-    line-height: 1.3;
-  }
-  .b-app-square-lk {
-    position: absolute;
-    left: 7%;
-    bottom: 7%;
-  }
-  .b-app-square-lk :global(svg) {
-    height: 22px;
-    width: auto;
-  }
-  .b-app-icons {
-    border: 1px solid var(--b-line);
-    aspect-ratio: 16 / 10;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1.6rem;
-  }
-  .b-app-icons img {
-    border-radius: 22px;
-  }
-  .b-app-tab {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    background: var(--b-paper);
-    border: 1px solid var(--b-line);
-    border-radius: 8px 8px 0 0;
-    padding: 0.5rem 1rem;
-    font-size: 0.85rem;
   }
 
   /* 09 */
@@ -2495,11 +4223,35 @@ const dlGroups = [
     height: 100%;
     width: auto;
   }
+  .b-mis-art :global(img) {
+    display: block;
+    height: 100%;
+    width: auto;
+  }
   .is-stretch .b-mis-art :global(svg) {
     transform: scaleX(1.7);
   }
-  .is-rot .b-mis-art :global(svg) {
+  .is-stretch .b-mis-art :global(img) {
+    transform: scaleX(1.4);
+  }
+  .is-rot .b-mis-art :global(svg),
+  .is-rot .b-mis-art :global(img) {
     transform: rotate(-24deg);
+  }
+  .b-mis.is-dark {
+    background: #0f1b1f;
+  }
+  .is-crop .b-mis-art :global(img) {
+    clip-path: polygon(
+      24% 0,
+      76% 0,
+      100% 24%,
+      100% 76%,
+      76% 100%,
+      24% 100%,
+      0 76%,
+      0 24%
+    );
   }
   .is-round :global(rect) {
     rx: 999px;
@@ -2621,9 +4373,12 @@ const dlGroups = [
     .b-cover-main {
       grid-template-columns: 1fr;
     }
-    .b-cover-ridge {
-      width: min(52%, 260px);
+    .b-cover-hero {
+      width: min(64%, 340px);
       justify-self: end;
+    }
+    .b-glazes {
+      grid-template-columns: 1fr;
     }
     .b-index {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2636,6 +4391,9 @@ const dlGroups = [
     .b-blk {
       gap: 1rem;
     }
+    .b-panel > .b-blk-label {
+      display: none;
+    }
     .b-colophon dl,
     .b-colophon p {
       grid-column: 1;
@@ -2645,7 +4403,6 @@ const dlGroups = [
     }
     .b-split,
     .b-lockups,
-    .b-apps,
     .b-rights,
     .b-jf,
     .b-voice {
@@ -2657,8 +4414,26 @@ const dlGroups = [
     .b-misuse {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .b-app-nav span:not(.b-app-search) {
+    .b-site-nav > span:not(:last-child),
+    .b-hdr-nav {
       display: none;
+    }
+    .b-blk.is-wide .b-blk-label,
+    .b-share,
+    .b-print {
+      grid-template-columns: 1fr;
+    }
+    .b-devices {
+      grid-template-columns: 1fr 1fr;
+    }
+    .b-tabs-fig {
+      grid-column: 1 / -1;
+    }
+    .b-glaze {
+      grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+    }
+    .b-site-head {
+      padding: 0.8rem 1rem;
     }
     .b-gene-item {
       grid-template-columns: 1fr;
@@ -2675,6 +4450,12 @@ const dlGroups = [
     .b-cover-bar {
       padding-top: 4.5rem;
     }
+    .b-cover-plate .b-wall {
+      aspect-ratio: 1 / 1.05;
+    }
+    .b-cover-plate .b-wall :global(.b-wall-img) {
+      transform: scale(1.15);
+    }
     .b-sizes,
     .b-states {
       grid-template-columns: 1fr 1fr;
@@ -2684,6 +4465,12 @@ const dlGroups = [
     }
     .b-cats {
       grid-template-columns: 1fr;
+    }
+    .b-glaze-role {
+      grid-template-columns: 1.6rem 5.6rem minmax(0, 1fr);
+    }
+    .b-glaze-ok {
+      display: none;
     }
     .b-spec {
       grid-template-columns: 5rem minmax(0, 1fr);

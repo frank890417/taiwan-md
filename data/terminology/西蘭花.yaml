@@ -1,0 +1,27 @@
+id: 西蘭花
+category: daily
+subcategory: 食物
+fork_type: F
+auto_convert: false # 台灣媒體也把「西蘭花」當別名用，不做找字取代
+display:
+  taiwan: 青花菜 / 綠花椰菜
+  china: 西蘭花
+english: broccoli
+etymology:
+  origin: 英文 broccoli 的中文名。教育部《兩岸常用詞語對照》台灣這欄寫「青花菜」，大陸那欄並列「青花菜／綠菜花／西蘭花」三個名字。「西蘭花」是廣東料理的慣稱，台灣的健康與食譜媒體多半把它當別名，正文用「青花菜」或「綠花椰菜」。
+usage:
+  taiwan_formal: false
+  taiwan_casual: true
+  note: 台灣也認得「西蘭花」，媒體常寫「青花菜又稱西蘭花」；差在台灣日常與菜市場多說青花菜、綠花椰菜。
+status: stable
+notes: |
+  誠信標註（港澳源型命中）：「西蘭花」是廣東料理的慣稱，大陸三名並用，不是單向的中國用語。
+  台灣媒體多年來都把它當別名寫進正文（自由時報 2018、TVBS），讀者認得。
+  2026-11-03 有讀者在 Threads 介紹用語保存計畫時，把它列為「大部分人知道」的例子（讀者提供，2026-12-04 查證入庫）。
+sources:
+  - https://dict.concised.moe.edu.tw/appendix.jsp?ID=54&SN=%E3%84%91&word=%E9%9D%92%E8%8A%B1%E8%8F%9C&AID=92278
+  - https://food.ltn.com.tw/article/8365
+  - https://health.tvbs.com.tw/nutrition/353591
+  - https://health.tvbs.com.tw/recipe/364466
+added: '2026-12-04'
+updated: '2026-12-04'

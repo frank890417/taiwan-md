@@ -12,14 +12,17 @@
  * keywords, twelve category cards with article counts, top picks
  * cross-category, plus pointers to the graph + map + glossary.
  *
- * Reuses CategoryGrid (12 cards) + search-modal (Header.astro's
+ * Reuses home TopicIndex (13 topic tiles) + search-modal (Header.astro's
  * global instance — we trigger it via inline JS on the prominent
  * search box and the hot-keyword chips). No duplicated search
  * infrastructure — single source of truth stays in Layout.astro.
  */
 import Layout from '../layouts/Layout.astro';
-import PageHero from '../components/PageHero.astro';
-import CategoryGrid from '../components/CategoryGrid.astro';
+import '../styles/home-sections.css';
+import '../styles/home-bands.css';
+import '../styles/explore-page.css';
+import TopicIndex from '../components/home/TopicIndex.astro';
+import { useHomeT } from '../components/home/home-i18n';
 import ArticleCard from '../components/ArticleCard.astro';
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
 import { getLatestArticles } from '../utils/articles-index';
@@ -32,13 +35,11 @@ import {
 import matter from 'gray-matter';
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, join, basename } from 'node:path';
-import {
-  CATEGORY_FOLDERS,
-  CONTENT_CATEGORY_FOLDERS,
-} from '../config/categories.mjs';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+const th = useHomeT(lang);
 const isZh = lang === 'zh-TW';
 const langUrlPrefix = isZh ? '' : `/${lang}`;
 
@@ -56,30 +57,13 @@ const exploreLatestDay = (d: string) => {
       });
 };
 
-// ── Stats ribbon: read fresh vitals from prebuilt JSON if available,
-// fall back to live count of knowledge/{Cat}/ ──
-let totalArticles = 0;
+// ── 貢獻者數：從 vitals 讀（文章數與近 30 天更新數已移到主題索引的總覽格，頁首不再重複） ──
 let contributors = 61;
-let articlesLast30Days = 0;
 try {
   const vitalsPath = resolve(process.cwd(), 'public/api/dashboard-vitals.json');
   const v = JSON.parse(readFileSync(vitalsPath, 'utf-8'));
-  totalArticles = Number(v.totalArticles) || 0;
   contributors = Number(v.contributors) || 61;
-  articlesLast30Days = Number(v.articlesLast30Days) || 0;
-} catch {
-  // Fallback — count zh-TW articles directly
-  // vitals 讀不到時的退路：數全部內容分類（src/config/categories.mjs；舊表漏 politics）
-  const folders = Object.values(CONTENT_CATEGORY_FOLDERS);
-  for (const f of folders) {
-    try {
-      const dir = resolve(process.cwd(), 'knowledge', f);
-      totalArticles += readdirSync(dir).filter(
-        (x) => x.endsWith('.md') && !x.startsWith('_'),
-      ).length;
-    } catch {}
-  }
-}
+} catch {}
 
 const enabledLanguages = ENABLED_LANGUAGE_CODES.length;
 
@@ -321,183 +305,161 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
   description={t('explore.meta.description')}
   readerSettings
 >
-  <div class="explore-page">
-    <!-- ====== HERO ====== -->
-    <PageHero
-      bgVariant="solid"
-      bgColor="#1a3c34"
-      bgTone="dark"
-      titleVariant="inherit"
-      containerWidth="wide"
-      eyebrow={t('explore.hero.eyebrow')}
-      title={t('explore.hero.title')}
-      subtitle={t('explore.hero.subtitle')}
-      accentColor="rgba(255,255,255,0.7)"
-    >
-      <div
-        slot="meta"
-        class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[0.95rem] tracking-[0.05em] opacity-85"
-      >
-        <span
-          ><strong class="font-bold">{totalArticles}</strong>
-          {t('explore.stats.articles')}</span
-        >
-        <span class="opacity-50">·</span>
-        <span
-          ><strong class="font-bold">{contributors}</strong>
-          {t('explore.stats.contributors')}</span
-        >
-        <span class="opacity-50">·</span>
-        <span
-          ><strong class="font-bold">{enabledLanguages}</strong>
-          {t('explore.stats.languages')}</span
-        >
-        <span class="opacity-50">·</span>
-        <span
-          ><strong class="font-bold">{articlesLast30Days}</strong>
-          {t('explore.stats.last30d')}</span
-        >
+  <div class="home-page explore-page">
+    <!-- ====== HERO：花磚牆 + 紙（搜尋在紙上） ====== -->
+    <header class="xp-front">
+      <div class="xp-wall" aria-hidden="true">
+        <img
+          src="/brand/tile/render/wall-cover.webp"
+          width="2216"
+          height="878"
+          alt=""
+          loading="eager"
+          decoding="async"
+        />
       </div>
-    </PageHero>
-
-    <!-- ====== SEARCH SECTION (the heart of /explore) ====== -->
-    <section
-      class="relative -mt-12 mb-10 px-4 max-[768px]:-mt-8 max-[768px]:mb-8"
-    >
-      <div
-        class="mx-auto max-w-[820px] rounded-[18px] border border-[#e2e8f0] bg-white p-6 shadow-[0_18px_50px_rgba(15,23,42,0.12),0_4px_12px_rgba(15,23,42,0.06)] max-[768px]:p-4"
-      >
-        <div class="flex gap-3 max-[600px]:flex-col">
-          <!-- Fake search input — clicking opens the global modal -->
+      <div class="xp-sheet">
+        <p class="xp-eyebrow">{t('explore.hero.eyebrow')}</p>
+        <h1 class="xp-title">{t('explore.hero.title')}</h1>
+        <p class="xp-lead">{t('explore.hero.subtitle')}</p>
+        <div class="xp-find">
           <button
             type="button"
             id="explore-search-trigger"
-            class="group flex flex-1 items-center gap-3 rounded-xl border-2 border-[#cbd5e1] bg-[#f8fafc] px-5 py-[0.95rem] text-left transition-all hover:border-[#10b981] hover:bg-white hover:shadow-[0_2px_8px_rgba(16,185,129,0.12)] focus:border-[#10b981] focus:bg-white focus:shadow-[0_2px_12px_rgba(16,185,129,0.18)] focus:outline-none"
+            class="xp-search"
             aria-label={t('explore.search.heading')}
           >
-            <Fragment
-              set:html={iconSvg(
-                'search',
-                '',
-                'flex-shrink-0 transition-colors group-hover:stroke-[#10b981]',
-              )}
-            />
-            <span
-              class="flex-1 text-[1rem] font-medium text-[#94a3b8] max-[480px]:text-[0.9rem]"
-            >
-              {t('explore.search.placeholder')}
-            </span>
-            <kbd
-              class="hidden flex-shrink-0 rounded border border-[#e2e8f0] bg-white px-2 py-[0.15rem] font-mono text-[0.75rem] font-semibold text-[#64748b] sm:inline-block"
-              >/</kbd
-            >
+            <Fragment set:html={iconSvg('search')} />
+            <span>{t('explore.search.placeholder')}</span>
+            <kbd>/</kbd>
           </button>
-
-          <!-- Random discovery button -->
           <button
             type="button"
             id="explore-random-btn"
-            class="group flex items-center justify-center gap-2 rounded-xl border-2 border-[#f59e0b] bg-[linear-gradient(135deg,#f59e0b,#d97706)] px-5 py-[0.95rem] font-bold text-white transition-all hover:-translate-y-px hover:shadow-[0_6px_18px_rgba(245,158,11,0.35)] active:translate-y-0 max-[600px]:py-3"
+            class="xp-random"
             aria-label={t('explore.search.random')}
           >
-            <span
-              class="text-[1.4rem] leading-none transition-transform group-hover:rotate-[20deg]"
-              >🎲</span
-            >
-            <span class="text-[0.95rem]">{t('explore.search.random')}</span>
+            <Fragment set:html={iconSvg('dice')} />
+            <span>{t('explore.search.random')}</span>
           </button>
         </div>
-
-        <!-- Hot search chips -->
-        <div class="mt-4 flex flex-wrap items-center gap-2 max-[600px]:gap-1.5">
-          <span
-            class="mr-1 flex items-center gap-1 text-[0.85rem] font-semibold text-[#475569] max-[480px]:text-[0.8rem]"
-          >
-            <span class="text-[1rem]">🔥</span>
-            <span>{t('explore.hotSearches.label')}</span>
-          </span>
+        <div class="xp-terms">
+          <span>{t('explore.hotSearches.label')}</span>
           {
             hotSearchTerms.map((term) => (
-              <button
-                type="button"
-                class="hot-chip rounded-full border border-[#e2e8f0] bg-[#f1f5f9] px-3 py-[0.3rem] text-[0.85rem] font-medium text-[#475569] transition-all hover:-translate-y-px hover:border-[#10b981] hover:bg-[#ecfdf5] hover:text-[#065f46] max-[480px]:px-2.5 max-[480px]:py-1 max-[480px]:text-[0.78rem]"
-                data-term={term}
-              >
+              <button type="button" class="hot-chip" data-term={term}>
                 {term}
               </button>
             ))
           }
         </div>
-      </div>
-    </section>
-
-    <!-- ====== CATEGORIES ====== -->
-    <section class="my-16 max-[768px]:my-10">
-      <div class="mb-6 px-4 text-center">
-        <h2
-          class="hero-title mb-2 text-[2rem] font-black -tracking-[0.02em] text-[#1a1a2e] max-[768px]:text-[1.6rem]"
-        >
-          {t('explore.categories.heading')}
-        </h2>
-        <p
-          class="mx-auto max-w-[600px] text-[1.05rem] leading-[1.6] text-[#64748b] max-[480px]:text-[0.95rem]"
-        >
-          {t('explore.categories.subtitle')}
+        <p class="xp-facts">
+          <b>{contributors}</b>
+          {t('explore.stats.contributors')}<i>·</i>
+          <b>{enabledLanguages}</b>
+          {t('explore.stats.languages')}
         </p>
       </div>
-      <CategoryGrid />
+    </header>
+
+    <!-- ====== TOPICS：首頁同一個主題索引 ====== -->
+    <section class="home-section" aria-labelledby="xp-topics-heading">
+      <div class="home-wrap">
+        <header class="home-head">
+          <p class="home-eyebrow">{th('home.categories.eyebrow')}</p>
+          <h2 id="xp-topics-heading" class="home-title">
+            {
+              t('home.categories.divider').replace(
+                '{count}',
+                String(categoryList.filter((c) => c !== 'about').length),
+              )
+            }
+          </h2>
+        </header>
+        <TopicIndex />
+      </div>
     </section>
 
-    <!-- ====== 最新文章 (時序主軸 — WS6) ====== -->
-    {
-      latestForExplore.length > 0 && (
-        <section class="mx-auto my-16 max-w-[860px] px-8 max-[768px]:my-10 max-[768px]:px-4">
-          <div class="mb-6 flex items-end justify-between gap-4">
-            <div>
-              <h2 class="hero-title text-[2rem] font-black -tracking-[0.02em] text-[#1a1a2e] max-[768px]:text-[1.6rem]">
-                {t('latest.title')}
-              </h2>
-              <p class="mt-1 text-[0.95rem] text-[#64748b]">
-                {t('latest.exploreSub')}
-              </p>
-            </div>
-            <a
-              href={`${langUrlPrefix}/latest`}
-              class="flex-shrink-0 whitespace-nowrap text-[0.88rem] font-semibold text-[#10b981] no-underline hover:underline"
-              data-ga-section="explore_latest"
-              data-ga-label="view_all"
-            >
-              {t('latest.exploreSeeAll')}
-            </a>
+    <!-- ====== 最新 + 熱門：紙帶兩欄細線清單 ====== -->
+    <div class="home-band home-band--paper">
+      <section class="home-section">
+        <div class="home-wrap">
+          <div class="xp-cols">
+            {
+              latestForExplore.length > 0 && (
+                <div>
+                  <div class="xp-colhead">
+                    <div>
+                      <h2 class="home-title">{t('latest.title')}</h2>
+                      <p class="xp-colsub">{t('latest.exploreSub')}</p>
+                    </div>
+                    <a
+                      href={`${langUrlPrefix}/latest`}
+                      class="home-link"
+                      data-ga-section="explore_latest"
+                      data-ga-label="view_all"
+                    >
+                      {t('latest.exploreSeeAll')}
+                    </a>
+                  </div>
+                  <ol class="xp-list">
+                    {latestForExplore.map((a) => (
+                      <li>
+                        <a
+                          class="xp-row"
+                          data-ga-section="explore_latest"
+                          href={`${langUrlPrefix}/${a.category}/${encodeURIComponent(a.slug)}`}
+                        >
+                          <span class="xp-key xp-key--date">
+                            {exploreLatestDay(a.date)}
+                          </span>
+                          <span class="xp-name">{a.title}</span>
+                          <span class="xp-tag">
+                            {exploreCats[a.category]?.name}
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )
+            }
+            {
+              popularArticles.length > 0 && (
+                <div>
+                  <div class="xp-colhead">
+                    <div>
+                      <h2 class="home-title">{t('explore.popular.heading')}</h2>
+                      <p class="xp-colsub">{t('explore.popular.subtitle')}</p>
+                    </div>
+                  </div>
+                  <ol class="xp-list">
+                    {popularArticles.map((p, i) => (
+                      <li>
+                        <a
+                          class="xp-row"
+                          href={p.href}
+                          data-ga-section="explore_popular"
+                        >
+                          <span class="xp-key">
+                            {String(i + 1).padStart(2, '0')}
+                          </span>
+                          <span class="xp-name">{p.title}</span>
+                          <span class="xp-tag">
+                            {p.categoryLabel}　{p.views.toLocaleString()}{' '}
+                            {popularViewsLabel}
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )
+            }
           </div>
-          <div class="flex flex-col gap-1">
-            {latestForExplore.map((a) => {
-              const cfg = exploreCats[a.category] || {};
-              return (
-                <a
-                  href={`${langUrlPrefix}/${a.category}/${encodeURIComponent(a.slug)}`}
-                  class="group flex items-center gap-3 rounded-lg border border-transparent px-3 py-2.5 no-underline transition-all hover:border-[#e2e8f0] hover:bg-[#f8fafc]"
-                  data-ga-section="explore_latest"
-                >
-                  <span
-                    class="flex-shrink-0 rounded-full px-[0.5rem] py-[0.15rem] text-[0.68rem] font-semibold"
-                    style={`color:${cfg.color || '#64748b'}; background:${cfg.colorLight || '#f1f5f9'};`}
-                  >
-                    {cfg.icon} {cfg.name}
-                  </span>
-                  <span class="min-w-0 flex-1 truncate font-['Noto_Serif_TC',serif] text-[0.98rem] font-semibold text-[#1a1a2e] group-hover:text-[#065f46]">
-                    {a.title}
-                  </span>
-                  <span class="flex-shrink-0 font-mono text-[0.76rem] tabular-nums text-[#94a3b8]">
-                    {exploreLatestDay(a.date)}
-                  </span>
-                </a>
-              );
-            })}
-          </div>
-        </section>
-      )
-    }
+        </div>
+      </section>
+    </div>
 
     <!-- ====== FEATURED DEEP-DIVES ====== -->
     {
@@ -531,46 +493,6 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 curationReason={p.curationReason}
                 openIn="same-tab"
                 dataAttrs={{ 'data-ga-section': 'explore_featured' }}
-              />
-            ))}
-          </div>
-        </section>
-      )
-    }
-
-    <!-- ====== POPULAR (GA 7d) ====== -->
-    {
-      popularArticles.length > 0 && (
-        <section class="mx-auto my-16 max-w-[var(--container-wide)] px-8 max-[768px]:my-10 max-[768px]:px-4">
-          <div class="mb-8 text-center">
-            <h2 class="hero-title mb-2 text-[2rem] font-black -tracking-[0.02em] text-[#1a1a2e] max-[768px]:text-[1.6rem]">
-              🔥 {t('explore.popular.heading')}
-            </h2>
-            <p class="mx-auto max-w-[640px] text-[1.05rem] leading-[1.6] text-[#64748b] max-[480px]:text-[0.95rem]">
-              {t('explore.popular.subtitle')}
-            </p>
-          </div>
-
-          <div class="mx-auto flex max-w-[860px] flex-col gap-4">
-            {popularArticles.map((p, i) => (
-              <ArticleCard
-                density="detailed"
-                imageSide="left"
-                href={p.href}
-                title={p.title}
-                description={p.description}
-                categoryLabel={p.categoryLabel}
-                categoryColor={p.categoryColor}
-                categoryIcon={p.categoryEmoji}
-                date={`${p.views.toLocaleString()} ${popularViewsLabel}`}
-                readingTime={`${p.readingTime} ${minReadLabel}`}
-                footnotes={p.footnotes}
-                coverImage={p.coverImage}
-                imageLoading={i < 2 ? 'eager' : 'lazy'}
-                curation={p.curation}
-                curationReason={p.curationReason}
-                openIn="same-tab"
-                dataAttrs={{ 'data-ga-section': 'explore_popular' }}
               />
             ))}
           </div>

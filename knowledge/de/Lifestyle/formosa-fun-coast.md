@@ -1,17 +1,17 @@
 ---
-title: 'Baxian-Küste: Vom Wasserpark in Nordtaiwan zu einem Sommer, der langsam verschwindet'
-description: 'Im Sommer 1989 eröffnete der Baxian-Park am Strand von Bali; Rutschen, ein Lazy River und ein Meerwasserbecken machten den ersten Wasserpark Nordtaiwans. Später kamen die Datang-Thermalquellen und Hotels hinzu, wodurch aus dem Badevergnügen eine ganzjährige Ferienstadt wurde. Nach einem tragischen Party-Unglück im Jahr 2015 blieb der Park geschlossen; die Rutschen wurden abgebaut, das Geschäft verschwand – zurück bleibt ein schwindender Sommer.'
+title: 'Formosa Fun Coast: Vom Wasserpark Nordtaiwans zu einem Sommer, der verschwindet'
+description: 'Formosa Fun Coast eröffnete im Sommer 1989 an der Küste von Bali, Neu-Taipeh, und gab Nordtaiwan seinen ersten großen Wasserpark, mit fünf Wasserrutschen, einem 730 Meter langen Lazy River und einem Meerwasserbecken für 5.000 Menschen. Später kamen ein Abenteuerpark, ein Ökologiepark und ein Volkskulturmuseum hinzu, dann wuchsen heiße Quellen und ein Hotel heran, und der Park wurde zu einem Resort, in dem man im Sommer schwimmen, im Winter baden und über Nacht bleiben konnte. Nachdem eine gemietete Farbparty 2015 in einer Katastrophe endete, schloss der Park auf unbestimmte Zeit. Ein Jahrzehnt später sind die meisten Rutschen abgebaut, die Geschäfte haben geschlossen, und was bleibt, ist ein Sommer, der an dieser Küste, die einst eine ganze Generation von Taipeher Familien prägte, immer weiter verschwindet.'
 date: 2026-12-02
 category: 'Lifestyle'
 tags:
   [
+    'Formosa Fun Coast',
     'Baxian-Küste',
-    'Baxian-Park',
-    'Vergnügungspark',
+    'Themenpark',
     'Wasserpark',
-    'Datang-Thermalquellen',
+    'Datang-Therme',
     'Bali',
-    'Thermalquellen',
+    'Therme',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
@@ -20,109 +20,108 @@ featured: false
 lastVerified: 2026-12-02
 lastHumanReview: false
 readingTime: 9
-curation: 'incubating'
-curationReason: 'unverified'
+curation: incubating
+curationReason: unverified
 translatedFrom: 'Lifestyle/八仙海岸.md'
 sourceCommitSha: '2f70fdfc99'
 sourceContentHash: 'sha256:cfb51b6fe4e19819'
-sourceBodyHash: 'sha256:2b13237e3bf933e6'
-translatedAt: '2026-12-04T09:42:15+08:00'
+translatedAt: '2026-12-03T00:00:00Z'
 ---
 
-> **30-Sekunden-Überblick:** Am 8. Juli 1989 eröffnete der Baxian-Park in Bali, New Taipei City, als erster großer Wasserpark in Nordtaiwan. [^9] Zur Eröffnung bot er fünf Rutschen, einen 730 Meter langen Lazy River und ein Meerwasserbecken für bis zu 5.000 Personen. Im Jahr 2001 wurde der Park in Baxian-Küste umbenannt, und um 2007 herum wurden die Datang-Thermalquellen sowie das Shibo-Resort hinzugefügt, mit dem Ziel, den reinen Sommerpark in eine ganzjährige Ferienstadt zu verwandeln. Nach einem Unfall während einer Color-Party am 27. Juni 2015 wurde der Park geschlossen. Rückblickend im Jahr 2025 sind der Unfall-Pool verschwunden und die meisten Rutschen bereits abgebaut.
+> **30-Sekunden-Überblick:** Am 8. Juli 1989 eröffnete Formosa Fun Coast (Baxian-Küste, 八仙海岸) in Bali, Neu-Taipeh, als Nordtaiwans erster großer Wasserpark. [^9] Zur Eröffnung gab es fünf Wasserrutschen, einen 730 Meter langen Lazy River und ein Meerwasserbecken für 5.000 Menschen. 2001 wurde er in Formosa Fun Coast umbenannt, und um 2007 kamen die Datang-Therme und das Shibo-Thermenhotel hinzu, in der Hoffnung, aus einem sommerlichen Wasserpark ein Resort für alle vier Jahreszeiten zu machen. Am 27. Juni 2015 führte ein Unfall bei einer Farbparty, die in einem gemieteten Teil des Parks stattfand, zur Schließung. Blickt man von 2025 zurück, ist das Becken, in dem der Unfall geschah, verschwunden, und die meisten Rutschen sind abgebaut.
 
-# Baxian-Küste: Vom Wasserpark in Nordtaiwan zu einem Sommer, der langsam verschwindet
+# Formosa Fun Coast: Vom Wasserpark Nordtaiwans zu einem Sommer, der verschwindet
 
-Am 8. Juli 1989 eröffnete der Baxian-Park (八仙樂園) in Bali, New Taipei City. Chen Chao-chuan, der Leiter von Wan Hai Lines, und Yang Xiu-xiong, der ehemalige Vorsitzende des Bezirksrates von Bali, planten diesen Park gemeinsam; allein für den Grundstückskauf und die Erstausstattung wurden über NT$2,6 Milliarden investiert. Damals lag der Eintrittspreis bei über NT$300, was ihn zum teuersten Vergnügungspark Taiwans machte. Dennoch wurde er schnell zur bevorzugten Sommerattraktion in der Nähe von Taipeh, da er durch die Lage zwischen Bergen und Meer leicht erreichbar war. [^1][^2]
+Am 8. Juli 1989 eröffnete Formosa Fun Coast in Bali, Neu-Taipeh. Chen Chao-chuan, Chef der Reederei Wan Hai Lines, plante den Park gemeinsam mit Yang Hsiu-hsiung, dem Vorsitzenden des Gemeindevertretungsrats von Bali, und allein für den Grunderwerb und die Erstausstattung flossen mehr als 2,6 Milliarden NT-Dollar (damals umgerechnet rund 100 Millionen US-Dollar). Der Eintritt kostete über 300 NT-Dollar (umgerechnet rund 12 US-Dollar) – zu jener Zeit der teuerste Vergnügungspark-Eintritt Taiwans –, dennoch wurde der Park rasch zur ersten Wahl für die Sommerflucht aus Taipeh, weil er nah an der Stadt lag und zwischen Bergen und Meer eingebettet war. [^1] [^2]
 
-Wer den Park betrat, sah zuerst keine Wasserflächen, sondern eine Stadtmauer. Berichte zur Eröffnung beschrieben den Eingang als typisch chinesische Festungsarchitektur mit Doppeltürmen und zwei „Neun-Drachen-Wänden“, während das Innere ein hochmodernes Wasserparadies bot. Der Longpan-Platz nahm etwa drei Hektar ein, woran sich der rund zwölf Hektar große Wasserpark anschloss. Dieser Kontrast war charakteristisch für das ursprüngliche Konzept von Baxian: Eine äußere Hülle im chinesischen Baustil, die im Inneren das erste großflächige Wassererlebnis für die taiwanesische Bevölkerung bot. [^1]
+Wer den Park betrat, sah zunächst kein Wasser, sondern eine Mauer. Berichte von der Eröffnung beschreiben den Eingang als eine klassische chinesische Festungsanlage mit zwei Turmtoren und zwei Neun-Drachen-Wänden, hinter der sich ein vollkommen moderner Wasserpark verbarg. Der Longpan-Platz bedeckte etwa drei Hektar, dahinter erstreckte sich ein rund zwölf Hektar großer Wasserpark. Dieser Kontrast fasst zusammen, was Formosa Fun Coast am Anfang war: eine Fassade im chinesischen Stil nach außen, und im Inneren Taiwans erste große Wasserpark-Erfahrung. [^1]
 
-![Die „UFO-Mission“-Rutsche des Baxian-Wasserparks. Foto: ECTaiwan2010, via Wikimedia Commons, gemeinfrei.](https://upload.wikimedia.org/wikipedia/commons/e/e5/%E5%85%AB%E4%BB%99%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%921.JPG)
+![Die UFO-Floßrutsche in Formosa Fun Coast. Foto von ECTaiwan2010, von Wikimedia Commons, vom Urheber in die gemeinfreie Nutzung entlassen.](https://upload.wikimedia.org/wikipedia/commons/e/e5/%E5%85%AB%E4%BB%99%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%921.JPG)
 
-> Bildquelle: [Wikimedia Commons Originaldatei](https://commons.wikimedia.org/wiki/File:%E5%85%AB%E4%BB%99%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%921.JPG), Autor ECTaiwan2010, aufgenommen am 24. August 2009, lizenziert als Public Domain. Das Bild wurde nicht heruntergeladen; der Artikel verwendet direkt die Hotlink-URL der Wikimedia Commons Originaldatei.
+> Bildquelle: [Originaldatei-Seite auf Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%85%AB%E4%BB%99%E6%B0%B4%E4%B8%8A%E6%A8%82%E5%9C%921.JPG), von ECTaiwan2010, aufgenommen am 24. August 2009, als gemeinfrei freigegeben. Das Bild wurde nicht heruntergeladen; der Artikel verlinkt direkt auf die Originaldatei bei Wikimedia Commons.
 
-📝 **Anmerkung der Kuratoren**
+📝 **Kuratorische Anmerkung**
 
-Was an Baxian am ehesten in Erinnerung bleibt, ist nicht eine bestimmte Rutsche, sondern der Zeitpunkt seiner Entstehung. 1989 war das Kriegsrecht in Taiwan erst seit zwei Jahren aufgehoben; Freizeitaktivitäten waren noch keine selbstverständliche Industrie. Dass ein privates Unternehmen bereit war, NT$2,6 Milliarden am Strand von Bali zu investieren, war eine Wette darauf, dass die Taiwanesen beginnen würden, ihre Sommer mit Wassersport zu verbringen. Diese Wette wirkte damals kühn, erwies sich jedoch später als sehr treffsicher.
+Was an Formosa Fun Coast am meisten in Erinnerung bleibt, ist nicht eine einzelne Rutsche, sondern der Zeitpunkt seines Erscheinens. 1989 lag das Ende des Kriegsrechts in Taiwan erst zwei Jahre zurück, und Freizeit galt noch nicht selbstverständlich als eigene Branche. Ein privates Unternehmen war bereit, 2,6 Milliarden NT-Dollar an der Küste von Bali zu investieren, in der Wette, dass die Taiwanerinnen und Taiwaner beginnen würden, ihre Sommer im Wasser zu verbringen. Die Wette wirkte damals gewagt; im Rückblick erwies sie sich als bemerkenswert treffsicher.
 
-## 5-Minuten-Vertiefung
+## 5-Minuten-Tiefergehendes Verständnis
 
-### Ein Park, der erst Wasser und dann Thermalquellen bot
+### Ein Park, der erst Wasser hatte, dann Thermen
 
-Die erste Phase konzentrierte sich rein auf das Wasser. Von den fünf Rutschen war die längste die „Reise zwischen Himmel und Erde“ (天地之旅) mit 185 Metern Länge. Der Lazy River, der die Rutschen und Pools umspannte, war 730 Meter lang und erlaubte es den Besuchern, auf Reifen durch den gesamten Park zu treiben. Das Meerwasserbecken bot Platz für 5.000 Menschen – für Nordtaiwan, das damals noch keine großen Wasserparks besaß, war diese Dimension eine Sensation. [^1] Ein Bericht der _Taipei Times_ aus dem Jahr 2004 bezeichnete Baxian als den ersten Wasserpark Taiwans; auch fünfzehn Jahre nach der Eröffnung besuchten ihn jährlich etwa 500.000 Menschen. [^9]
+Die erste Bauphase war ganz dem Wasser gewidmet. Von den fünf Rutschen war die längste die „Reise durch Himmel und Erde“, die sich über 185 Meter schlängelte; der Lazy River, der sich um Rutschen und Becken schlängelte, maß 730 Meter, und Besucher konnten auf Schwimmreifen treibend den ganzen Park umrunden. Das Meerwasserbecken fasste 5.000 Menschen. Für ein Nordtaiwan, das noch nie einen großen Wasserpark gehabt hatte, war allein diese Größenordnung eine Nachricht. [^1] Ein Bericht der _Taipei Times_ aus dem Jahr 2004 bezeichnete Formosa Fun Coast ebenfalls als Taiwans ersten Wasserpark und hielt fest, dass er fünfzehn Jahre nach der Eröffnung noch immer rund 500.000 Besucher im Jahr anzog. [^9]
 
-Der Park beschränkte sich jedoch nicht nur auf Wasser. Am 7. Juli 1991 wurde der Adventure-Park eröffnet; am 31. März 2001 wurde der Baxian-Park offiziell in Baxian-Küste umbenannt, wobei der Adventure-Bereich in den „Four Seasons Park“ umgewandelt wurde. Im selben Oktober eröffnete das Taiwan Folk Culture Museum. In dieser Phase war Baxian mehr als nur ein Wasserpark: Er beherbergte gleichzeitig einen Wasserpark, eine ökologische Welt und ein Volkskundemuseum. Die ökologische Welt umfasste Bereiche für giftige Pflanzen, Küstenflora, niedliche Tiere, Heilpflanzen sowie einen Vogelpark. [^3]
+Der Park blieb nicht beim Wasser stehen. Am 7. Juli 1991 eröffnete der Abenteuerpark; am 31. März 2001 änderte Formosa Fun Coast offiziell seinen Namen von Baxian-Vergnügungspark (八仙樂園) zu Formosa Fun Coast (八仙海岸), der Abenteuerpark wurde in Vier-Jahreszeiten-Park umbenannt, und im Oktober desselben Jahres eröffnete das Taiwanesische Volkskulturmuseum. Zu diesem Zeitpunkt war Formosa Fun Coast längst kein reiner Wasserpark mehr: Auf dem Gelände gab es gleichzeitig einen Wasserpark, einen Ökologiepark und ein Volkskulturmuseum, und der Ökologiepark umfasste Zonen für Giftpflanzen, Küstenpflanzen, niedliche Tiere, Heilpflanzen und einen Vogelgarten. [^3]
 
-Um das Jahr 2007 herum expandierte der Park in eine neue Richtung. Laut Berichten der _Commercial Times_ nach dem Unfall wurde die Geschäftstätigkeit im Jahr 2007 auf das Shibo-Resort und die Datang-Thermalquellen ausgeweitet, um ein vollständiges Erholungszentrum zu schaffen. Dieser Zeitpunkt war entscheidend, da er die Strategie der Betreiber verdeutlichte: Nur das Sommergeschäft reichte nicht aus; man brauchte auch Gäste im Winter. [^4]
+Um 2007 wuchs der Park in eine weitere Richtung. Laut einem Bericht der _Commercial Times_, der nach dem Unglück veröffentlicht wurde, erweiterte sich das Geschäft 2007 um das Shibo-Thermenhotel (詩泊溫旅) und die Datang-Therme (大唐溫泉) und entwickelte sich schrittweise zu einem vollständigen Freizeit- und Erholungszentrum. Der Zeitpunkt ist bedeutsam, denn er zeigt, zu welcher Einschätzung die Betreiber gekommen waren: Der Sommer allein reichte nicht aus; auch im Winter mussten Besucher kommen. [^4]
 
-### Warum es in Bali Thermalquellen gibt
+### Warum gibt es in Bali heiße Quellen?
 
-Dies ist der kontraintuitivste Aspekt von Baxian. Wenn man an Thermalquellen denkt, fallen einem meist Beitou, Wulai oder Yangmingshan ein, aber selten Bali. Doch die Thermalader der Datang-Quellen gehört zum selben geothermischen System wie der Datunshan-Massiv unterhalb des Guanyin-Gebirges. Die Parkleitung beauftragte das japanische Unternehmen Koken mit Bohrungen in über tausend Metern Tiefe, wobei eine Natriumbikarbonat-Quelle (bekannt als „Schönheitsquelle“) gefunden wurde. [^5][^6]
+Das ist der widersprüchlichste Teil von Formosa Fun Coast. Wer in Taiwan an Baden in heißen Quellen denkt, denkt gewöhnlich zuerst an Beitou, Wulai oder Yangmingshan, nur selten an Bali. Doch die Datang-Therme liegt auf derselben geothermischen Ader wie der Datun-Berg, unterhalb des Guanyin-Gebirgszugs. Der Park beauftragte die japanische Firma Japan Mining Research (日本鑛研公司), mehr als tausend Meter in die Tiefe zu bohren, und zutage kam eine Natriumbikarbonat-Quelle – jene Art, die gemeinhin als „Schönheitsquelle“ (美人湯) bezeichnet wird. [^5] [^6]
 
-Die von der Parkleitung angeführten Testdaten besagen, dass der Gehalt an Bikarbonat-Ionen bis zu 767 mg pro kg beträgt – mehr als das Doppelte des japanischen Durchschnitts für Schönheitsquellen (340 mg/kg). Daher bezeichnete die Leitung die Quelle als die bicarbonatreichste Taiwans. Der pH-Wert liegt bei 7,8 (leicht alkalisch), das Wasser riecht kaum nach Schwefel und hinterlässt ein glattes Gefühl auf der Haut. Die Datang-Thermalquellen waren zudem die erste Thermalanlage in New Taipei City, die ein offizielles Thermal-Siegel erhielt. Diese Zahlen stammen aus den Angaben des Betreibers – dies sollte beim Lesen berücksichtigt werden –, aber sie erklären auch, warum man sich traute, den Ort als „Thermal-Themenpark“ zu bezeichnen, statt nur ein einfaches Badehaus neben dem Wasserpark zu bauen. [^5][^6]
+Nach Testdaten, die der Park anführt, enthielt das Quellwasser bis zu 767 mg/kg Bikarbonat-Ionen – mehr als das Doppelte des japanischen Durchschnitts für Schönheitsquellen von 340 mg/kg –, weshalb der Park sie als die Natriumbikarbonat-Quelle mit dem höchsten Bikarbonatgehalt in ganz Taiwan bezeichnete. Das Wasser ist mit einem pH-Wert von 7,8 schwach alkalisch, nahezu geruchlos nach Schwefel, und hinterlässt ein glattes Hautgefühl. Die Datang-Therme war zudem die erste Thermenanlage in Neu-Taipeh, die ein Thermengütesiegel erhielt. Diese Angaben stammen vom Park selbst, und Leserinnen und Leser sollten das im Hinterkopf behalten – sie erklären aber auch, warum sich die Datang-Therme als Thermen-Themenpark bezeichnen durfte und nicht nur als Badehaus neben einem Wasserpark. [^5] [^6]
 
-Auch die Gestaltung der Datang-Thermalquellen war sehr aufwendig. Am Eingang finden sich Bronzelöwen und Mauern im Stil antiker Paläste. Im Inneren gibt es die „Zhuque-Allee“, eine Straße, die das Goldene Zeitalter der Tang-Dynastie nachahmt, sowie den öffentlichen Pool „Furong-Garten“, das Nacktbad „Pfirsichblüten-Bach“ und private Badezimmer wie „Fenyue-Nachtrast“. Das Personal trägt traditionelle Tang-Gewänder oder Yukatas, die Besucher können ebenfalls Yukatas anziehen. Ein Ort am Meer, der eine Welt der Tang-Dynastie verbirgt – diese Mischung war im damaligen Taiwan selten. [^6]
+Auch die Gestaltung der Datang-Therme wurde mit großem Aufwand betrieben. Am Eingang stehen bronzene Löwen und eine Mauer wie bei einem alten Kaiserpalast; im Inneren liegt eine Straße im Stil der Blütezeit der Tang-Dynastie, der Zhuque-Weg (朱雀道), mit dem öffentlichen Becken Furong-Garten (芙蓉園), den Nacktbädern Taohua-Bach (桃花谿), den Privatbädern Fengqiao-Nachtanlegestelle (楓橋夜泊) und einem Ruhebereich namens Xiaoyao-Lesestube (逍遙書坊). Das Personal trug Tang-Gewänder oder Yukata, und auch Besucher konnten sich in Yukata umziehen und so über das Gelände spazieren. Ein Ort zum Plantschen am Meer, in dem eine Tang-Dynastie versteckt lag – diese Mischung war in Taiwan damals selten. [^6]
 
-📝 **Anmerkung der Kuratoren**
+📝 **Kuratorische Anmerkung**
 
-Betrachtet man nur die Rutschen, ist Baxian ein Sommerparadies; bezieht man die Datang-Thermalquellen mit ein, beantwortet er eine pragmatischere Frage: Wie überlebt ein Park den Winter? Der Konkurrent eines Wasserparks ist nicht ein anderer Park, sondern die Jahreszeit. Die Antwort von Baxian war das Graben in die Tiefe – eine Thermalquelle zu finden und darauf eine Welt der Tang-Dynastie zu errichten.
+Betrachtet man nur die Rutschen, war Formosa Fun Coast ein Sommerpark. Bezieht man die Datang-Therme mit ein, beantwortete er in Wahrheit eine praktischere Frage: Wie übersteht ein Park den Winter? Der Rivale eines Wasserparks ist nicht ein anderer Park, sondern die Jahreszeit. Formosa Fun Coasts Antwort war, in die Tiefe zu graben, eine heiße Quelle zu finden und darüber eine Tang-Dynastie zu errichten.
 
-## Tiefgehende Informationen
+## Vollständige Detailinformationen
 
 ### Vom Wasserpark zur Ferienstadt
 
-Die Expansion von Baxian geschah schrittweise. Bei der Eröffnung 1989 bestand der Park aus dem Wasserpark und dem Longpan-Platz. In den 1990er Jahren kam der Adventure-Park hinzu, was zu Auszeichnungen als erstklassiges Vergnügungsgelände führte; im Mai 1997 war er der erste Park in Taiwan mit einer ISO-9002-Zertifizierung. Nach der Umbenennung 2001 kamen das Kulturmuseum und die ökologische Welt hinzu, wodurch sich das Angebot von reinem Wasserspaß zu Ausstellungen über Pflanzen und Tiere weitete. Um 2007 herum vervollständigten Thermalquellen und Hotels das Konzept: Übernachtungsgäste konnten im Sommer den Wasserpark und im Winter die Datang-Thermalquellen kostenlos nutzen – eine Strategie, um die saisonalen Schwankungen auszugleichen. [^3][^4]
+Formosa Fun Coast wuchs nicht auf einen Schlag, sondern Schicht für Schicht. Bei der Eröffnung 1989 war es ein Wasserpark mit dem Longpan-Platz. In den 1990er-Jahren kam der Abenteuerpark hinzu, der Park wurde wiederholt als ausgezeichneter Vergnügungspark bewertet, und im Mai 1997 erhielt er als erster Vergnügungspark Taiwans die ISO-9002-Qualitätszertifizierung. Nach der Umbenennung 2001 kamen das Kulturmuseum und der Ökologiepark hinzu, und das Angebot des Parks erweiterte sich vom Plantschen im Wasser auf Ausstellungen, Pflanzen und Tiere. Um 2007 kamen Therme und Hotel hinzu, und Übernachtungsgäste konnten den Wasserpark im Sommer und die Datang-Therme im Winter kostenlos nutzen – ein einziger Aufenthalt überbrückte so die Haupt- und Nebensaison. [^3] [^4]
 
-Dieser Pfad ist bei taiwanesischen Themenparks eher ungewöhnlich. Leofoo Village begann mit einem Zoo und entwickelte sich zum Park; Formosan Aboriginal Culture Village kombinierte indigene Kultur mit Fahrgeschäften. Baxian hingegen begann mit dem Wasser und nutzte Thermalquellen und Hotels, um die Besucher ganzjährig zu binden. Die Logik war nicht, ein Thema extrem zu vertiefen, sondern die Nutzung eines Standorts stetig zu erweitern, damit die Adresse das ganze Jahr über einen Grund für einen Besuch bietet.
+Dieser Weg ist unter Taiwans Themenparks ungewöhnlich. Der Leofoo Village Themenpark begann mit einem Zoo, um den herum erst später ein Themenpark wuchs; das Formosan Aboriginal Culture Village begann mit indigener Kultur, der Fahrgeschäfte hinzugefügt wurden. Formosa Fun Coast begann mit Wasser und nutzte dann Therme und Hotel, um das Wasser zu halten. Seine Logik bestand nicht darin, ein einzelnes Thema so tief wie möglich auszubauen, sondern immer neue Nutzungen an denselben Ort zu häufen, sodass dieselbe Adresse zu jeder Jahreszeit einen Grund bot, hinzukommen.
 
-### Was vom Park nach der Schließung blieb
+### Nach der Schließung: Was wurde aus dem Park?
 
-Am 27. Juni 2015 vermietete der Baxian-Park einen Teil des Geländes an eine Eventfirma für eine Color-Party. Während der Veranstaltung kam es zu einer Staubexplosion, die 15 Todesopfer und hunderte Verletzte forderte. [^11] Der Park wurde umgehend zur Schließung verpflichtet; die darauffolgenden Rechtsstreitigkeiten zogen bis vor das höchste Verwaltungsgericht. Am 30. November 2020 wies das höchste Verwaltungsgericht die Berufung von Baxian zurück und entschied, dass die Anordnung der Tourismusbehörde, den gesamten Bereich bis zur Klärung der Untersuchung und Behebung der Mängel geschlossen zu halten, notwendig und angemessen war. [^7]
+Am 27. Juni 2015 vermietete Formosa Fun Coast einen Teil seines Geländes an das Unternehmen Color Play Asia (玩色創意) für eine Farbparty, bei der aufgewirbeltes Farbpulver aufflammte und Feuer fing; fünfzehn Menschen starben, mehrere Hundert wurden verletzt. [^11] Der Park wurde umgehend auf unbestimmte Zeit geschlossen, und die folgenden Klagen zogen sich bis vor das Oberste Verwaltungsgericht. Am 30. November 2020 wies das Oberste Verwaltungsgericht die Berufung von Formosa Fun Coast zurück und urteilte, die Anordnung der Tourismusbehörde, den gesamten Park bis zum Abschluss der Untersuchung und der Behebung der Mängel zu schließen, sei notwendig und angemessen gewesen; der Fall war damit entschieden. [^7]
 
-Dieser Teil wird hier nur kurz behandelt, da es bereits einen ausführlichen Artikel über den Unfall selbst, die medizinische Rettung und die rechtliche Aufarbeitung gibt. [^10] Dieser Text konzentriert sich auf den Park an sich; die Bedeutung des Unfalls für diesen Ort liegt darin, dass er eine expandierende Entwicklung abrupt abschnitt. Am 23. Juni 2019 begann der Abbau von Gebäuden, die auf staatlichem Grund errichtet worden waren. Nach der Schließung wurde das Gelände mehrfach durch Vandalismus beschädigt; die meisten Mitarbeiter wurden entlassen, nur ein kleiner Trupp blieb für die Instandhaltung zurück. [^2][^8]
+Dieser Abschnitt endet hier, denn der Unfall selbst, die medizinische Rettung und die rechtliche Aufarbeitung haben bereits einen eigenen, vollständigen Artikel auf dieser Website. [^10] Dieser Artikel handelt vom Park selbst, und der Unfall ist hier insofern bedeutsam, als er einen Park abrupt stoppte, der noch immer wuchs. Am 23. Juni 2019 begann der Park, Bauten abzureißen, die auf Staatsland errichtet worden waren. Nach der Schließung wurde das Gelände wiederholt aufgebrochen und vandalisiert, die meisten Angestellten wurden entlassen, und nur eine kleine Mannschaft blieb für die Instandhaltung übrig. [^2] [^8]
 
-Im Juli 2025 kehrte die Sendung _Hotline Tracking_ von TTV zehn Jahre nach der Schließung zum Ort zurück. Die staatliche Liegenschaftsverwaltung gab an, dass etwa 13 Hektar Staatsland bereits zurückgegeben wurden. Vor-Ort-Untersuchungen zeigten, dass der Unfall-Pool verschwunden und die meisten Rutschen abgebaut sind; das Gelände ist verwildert und die einstige Gestalt kaum noch erkennbar. Mit der Schließung des Parks verfiel auch das umliegende Geschäftsviertel; alle Badebekleidungsgeschäfte mussten aufgeben, in den Lagern stapeln sich unverkaufte Schwimmreifen. [^8]
+Im Juli 2025 kehrte die Sendung _Hotline Tracking_ (熱線追蹤) des taiwanischen Fernsehsenders TTV zehn Jahre nach der Schließung an den Ort zurück. Die Nationale Liegenschaftsverwaltung erklärte, dass rund dreizehn Hektar Staatsland zurückgegeben worden seien, und eine Besichtigung vor Ort ergab, dass das Becken, in dem sich der Unfall ereignet hatte, verschwunden war, die meisten Rutschen abgebaut waren und das Gelände von Unkraut überwuchert und kaum wiederzuerkennen war. Nach der Schließung verfiel auch das umliegende Geschäftsviertel: Jedes Badebekleidungsgeschäft hatte geschlossen, und in den Lagerhäusern lagen noch immer unverkaufte Schwimmringe. [^8]
 
-### Die Fragen, die ein Park hinterlässt
+### Die Frage, die der Park hinterlässt
 
-Nach der Schließung von Baxian fehlt Nordtaiwan ein großer Wasserpark. Diese Lücke ist bis heute nicht geschlossen. Das Land ist zurückgegeben, die Anlagen abgebaut, das Geschäft verschwunden. Die Erinnerung bleibt, aber ob und was neu gebaut werden soll, ist eine Frage ohne Antwort.
+Nach der Schließung von Formosa Fun Coast verlor Nordtaiwan einen großen Wasserpark. Diese Lücke ist bis heute nicht geschlossen. Das Land wurde zurückgegeben, die Anlagen wurden abgebaut, das Geschäftsviertel ist zerfallen, und die Erinnerungen bleiben – doch ob und wozu wiederaufgebaut werden soll, ist eine Frage, auf die es noch keine Antwort gibt.
 
-## Weiterführende Gedanken
+## Weiterführende Überlegungen
 
 ### Diskussionsfragen
 
-1. Wenn der Unfall in Baxian nicht passiert wäre: Wäre der Weg „Wasser im Sommer, Thermalbad im Winter, Übernachtung am Abend“ in Taiwan erfolgreich gewesen?
-2. Was bleibt nach zehn Jahren Schließung eines Parks übrig: Die Gebäude, das Land oder die sommerlichen Erinnerungen der Menschen? Was davon lässt sich schwerer wiederaufbauen?
-3. Warum wirkt die Idee von Thermalquellen in Bali so überraschend? Welche anderen Thermalquellen in Taiwan befinden sich an Orten, mit denen man nicht rechnet?
+1. Wäre der Plan von Formosa Fun Coast – im Sommer baden, im Winter in die Therme, über Nacht bleiben – in Taiwan aufgegangen, wenn der Unfall nie passiert wäre?
+2. Zehn Jahre nach der Schließung eines Parks: Was bleibt – die Gebäude, das Land oder die Sommererinnerungen der Menschen? Was davon, meinen Sie, lässt sich am schwersten wiederaufbauen?
+3. Warum wirkt es überraschend, in Bali in heißen Quellen zu baden? Welche anderen heißen Quellen in Taiwan verstecken sich an Orten, die man nie erwarten würde?
 
-### Verwandte Themen
+### Relevante Themen
 
-- [Baxian-Staubexplosion](/de/history/eight-immortals-dust-explosion): Ein ausführlicher Artikel über die Nacht des 27. Juni 2015, die medizinische Rettung und die rechtliche Aufarbeitung ist bereits verfügbar.
-- **→ Leofoo Village**: Ein anderes Entwicklungsmodell – erst ein Wildtierpark, dann ein Themenpark.
-- **→ Zoos in Taiwan**: Eine Klassifizierung der Freizeitparks in Taiwan aus der Perspektive von Zoos.
+- [Die Achtzehn-Unsterblichen-Staubexplosion](/de/history/eight-immortals-dust-explosion): Diese Website hat bereits einen vollständigen Artikel über die Nacht des 27. Juni 2015, die medizinische Rettung und die rechtliche Aufarbeitung.
+- **→ Leofoo Village**: Ein anderer Wachstumsweg – zuerst ein Wildtierpark, dann ein Themenpark.
+- **→ Welche Zoos gibt es in Taiwan?**: Taiwans Freizeitparks, betrachtet aus der Perspektive der Zoos.
 
 ---
 
-## Quellen
+## Referenzen
 
-[^1]: [Rückblick auf die Blütezeit und den Fall des Baxian-Parks – Eine Tragödie durch eine Color-Party — News Time (United Daily News Gruppe), unter Berufung auf einen Bericht zur Eröffnung von Min Sheng 1989](https://time.udn.com/udntime/story/122835/5859114?from=udn-next-newnews_ch8009) — Investition über NT$2,6 Milliarden, Eintrittspreis über NT$300, fünf Rutschen, „Reise zwischen Himmel und Erde“ mit 185 m, Lazy River mit 730 m, Meerwasserbecken für 5.000 Personen, Longpan-Platz und chinesische Festungsarchitektur.
+[^1]: [回顧八仙樂園的巔峰與挫折 ─ 一場彩色派對引發的悲劇 — 報時光（聯合報系），引述 1989 年民生報開園報導](https://time.udn.com/udntime/story/122835/5859114?from=udn-next-newnews_ch8009) — Mehr als 2,6 Milliarden NT-Dollar Investition bei der Eröffnung, Eintrittspreise über 300 NT-Dollar, fünf Wasserrutschen, die 185 Meter lange Rutsche „Reise durch Himmel und Erde“, der 730 Meter lange Lazy River, ein Meerwasserbecken für 5.000 Menschen, der Longpan-Platz und die Architektur im chinesischen Festungsstil.
 
-[^2]: [Baxian-Küste — Wikipedia](https://zh.wikipedia.org/wiki/%E5%85%AB%E4%BB%99%E6%B5%B7%E5%B2%B8) — Mitbegründet 1986 von Chen Chao-chuan und Yang Xiu-xiong, Eröffnung am 8. Juli 1989, Umbenennung in Baxian-Küste am 31. März 2001, Adresse: No. 112, Sec. 3, Zhongshan Rd., Bali Dist., New Taipei City, Schließung am 27. Juni 2015, Abbau von Gebäuden auf Staatsland im Jahr 2019. Wikipedia ist eine Sekundärquelle; wichtige Daten wurden mit News Time, Commercial Times und CNA abgeglichen.
+[^2]: [八仙海岸 — 維基百科](https://zh.wikipedia.org/wiki/%E5%85%AB%E4%BB%99%E6%B5%B7%E5%B2%B8) — Gegründet 1986 von Chen Chao-chuan und Yang Hsiu-hsiung, eröffnet am 8. Juli 1989, am 31. März 2001 in Formosa Fun Coast umbenannt, Adresse Nr. 112, Abschnitt 3, Zhongshan Road, Bali District, Neu-Taipeh, Schließung am 27. Juni 2015, Abriss der Bauten auf Staatsland 2019. Wikipedia ist eine Sekundärquelle; die wichtigsten Daten wurden mit 報時光, der _Commercial Times_ und der Central News Agency abgeglichen.
 
-[^3]: [Studie zum Vergleich des Experience-Marketings von Baxian-Küste und Blue Valley — Mingdao Academic Forum, Huang Chang-fa & Chien Tsai-wan, 2006](https://teric.naer.edu.tw/wSite/DoDownload?xmlId=1984842&fileName=1502265623603&format=pdf) — Eröffnung des Adventure-Parks am 7. Juli 1991, erster Park Taiwans mit ISO-9002-Zertifizierung 1997, Umbenennung und Eröffnung des Folk Culture Museums 2001, Aufteilung der ökologischen Welt.
+[^3]: [八仙海岸與布魯樂谷體驗行銷比較之研究 — 明道學術論壇，黃長發、簡彩完，2006 年](https://teric.naer.edu.tw/wSite/DoDownload?xmlId=1984842&fileName=1502265623603&format=pdf) — Eröffnung des Abenteuerparks am 7. Juli 1991, 1997 erster Vergnügungspark Taiwans mit ISO-9002-Qualitätszertifizierung, Umbenennung 2001 mit Eröffnung des Taiwanesischen Volkskulturmuseums, Zonen des Ökologieparks.
 
-[^4]: [Die Familie von Chen Chao-chuan: Baxian, Wan Hai, Shih Paper — Commercial Times, 29. Juni 2015](https://www.ctee.com.tw/news/20150629700005-439901) — Baxian wurde durch private Investitionen des Wan Hai Lines-Gründers Chen Chao-chuan finanziert und von seiner ältesten Tochter Chen Hui-ying geleitet; Erweiterung auf Shibo-Resort und Datang-Thermalquellen im Jahr 2007 zur Schaffung eines Erholungszentrums.
+[^4]: [陳朝傳家族 擁八仙、萬海、士紙 — 工商時報，2015 年 6 月 29 日](https://www.ctee.com.tw/news/20150629700005-439901) — Formosa Fun Coast war eine Privatinvestition des Wan-Hai-Lines-Gründers Chen Chao-chuan, geführt von seiner ältesten Tochter Chen Hui-ying; 2007 erweiterte sich das Geschäft um das Shibo-Thermenhotel und die Datang-Therme zu einem vollständigen Freizeit- und Erholungszentrum.
 
-[^5]: [Datang-Thermalquellen — Offizielle Website der Baxian Datang Thermalquellen](http://www.fww.com.tw/m/tangspa/html/attention/index.asp) — Unter dem Guanyin-Gebirge, Teil desselben geothermischen Systems wie das Datunshan-Massiv, Bikarbonat-Gehalt 767 mg/kg, pH 7,8 (leicht alkalisch), erste Thermalanlage in New Taipei City mit offizieller Kennzeichnung. Angaben des Betreibers; im Text als solche gekennzeichnet.
+[^5]: [大唐溫泉物語 — 八仙大唐溫泉官網](http://www.fww.com.tw/m/tangspa/html/attention/index.asp) — Unterhalb des Guanyin-Gebirgszugs, auf derselben geothermischen Ader wie der Datun-Berg; Bikarbonat-Ionen 767 mg/kg, pH 7,8, schwach alkalisch, erste Thermenanlage in Neu-Taipeh mit Thermengütesiegel. Dies ist die eigene Angabe des Betreibers, und der Artikel kennzeichnet sie als vom Park zitierte Testdaten.
 
-[^6]: [Thermal-Themenpark — Baxian Datang Thermalquellen — Dannis & Amy, 26. Oktober 2013, aktualisiert am 13. Dezember 2019 (geschlossen)](https://amy77.com/blog/post/31497662) — Gestaltung im Tang-Stil mit Bronzelöwen und Mauern, Furong-Garten, Pfirsichblüten-Bach, Fenyue-Nachtrast, Zhuque-Allee und Xiaoyao-Buchhandlung sowie Aufzeichnungen zu Bikarbonat-Gehalt und pH 7,8; zur Überprüfung mit der offiziellen Website.
+[^6]: [溫泉主題樂園—八仙大唐溫泉 — Dannis & Amy，2013 年 10 月 26 日，2019 年 12 月 13 日更新已停業](https://amy77.com/blog/post/31497662) — Kulisse im Stil der Tang-Blütezeit, bronzene Löwen und Palastmauern, Furong-Garten, Taohua-Bach, Fengqiao-Nachtanlegestelle, Zhuque-Weg und Xiaoyao-Lesestube, sowie Vor-Ort-Notizen zur Natriumbikarbonat-Quelle und zum pH-Wert 7,8, die mit den Angaben des Betreibers verglichen werden können.
 
-[^7]: [Baxian-Park verliert Berufung gegen Schließungsanordnung — CNA, 30. November 2020](https://www.cna.com.tw/news/firstnews/202011300277.aspx) — Das höchste Verwaltungsgericht wies die Berufung zurück, die Schließung wurde bestätigt; Bußgeld von NT$50.000 und Feststellung der unbefugten Vermietung von Flächen.
+[^7]: [八仙樂園遭勒令停業不服上訴 30 日敗訴確定 — 中央社，2020 年 11 月 30 日](https://www.cna.com.tw/news/firstnews/202011300277.aspx) — Das Oberste Verwaltungsgericht wies die Berufung zurück, und die Schließungsanordnung wurde rechtskräftig; zu den Tatsachen zählen eine Geldstrafe von 50.000 NT-Dollar und die unerlaubte Unterteilung und Vermietung von Anlagen.
 
-[^8]: [Zehn Jahre nach der Staubexplosion – Rückkehr zum Baxian-Park — TTV News, 6. Juli 2025](https://www.youtube.com/watch?v=1Dxt6Ir4QAQ) — Status zehn Jahre nach Schließung: ca. 13 Hektar Staatsland zurückgegeben, Unfall-Pool verschwunden, Rutschen abgebaut, verwildertes Gelände, umliegende Geschäfte geschlossen.
+[^8]: [塵燃十年之後 重回八仙樂園 — 台視新聞，2025 年 7 月 6 日](https://www.youtube.com/watch?v=1Dxt6Ir4QAQ) — Zehn Jahre nach der Schließung: etwa dreizehn Hektar Staatsland zurückgegeben, das Unfallbecken verschwunden, die meisten Rutschen abgebaut, das Gelände von Unkraut überwuchert, und jedes Badebekleidungsgeschäft im umliegenden Viertel geschlossen.
 
-[^9]: [Time for Speedos and bikinis — Taipei Times, 21. August 2004](https://www.taipeitimes.com/News/feat/archives/2004/08/21/2003199669) — Erster Wasserpark Taiwans, gebaut 1989, damalige Aufzeichnungen über ca. 500.000 jährliche Besucher als Vergleich zur Größe des Parks 15 Jahre nach Eröffnung.
+[^9]: [Time for Speedos and bikinis — Taipei Times，2004 年 8 月 21 日](https://www.taipeitimes.com/News/feat/archives/2004/08/21/2003199669) — Taiwans erster Wasserpark, errichtet 1989, mit damals rund 500.000 Besuchern im Jahr, als Beleg für die Größe des Parks fünfzehn Jahre nach der Eröffnung.
 
-[^10]: [Baxian-Staubexplosion: Die Nacht, die Taiwan eine Narbe hinterließ — Taiwan.md, knowledge/History/八仙塵爆.md](https://github.com/frank890417/taiwan-md/blob/main/knowledge/History/八仙塵爆.md) — Bestehender Artikel auf der Website; Details zum Unfall, zur Rettung und zur rechtlichen Aufarbeitung sind dort zu finden.
+[^10]: [八仙塵爆：那一夜，彩色派對燒出的台灣傷痕 — Taiwan.md，knowledge/History/八仙塵爆.md](https://github.com/frank890417/taiwan-md/blob/main/knowledge/History/八仙塵爆.md) — Der bestehende Artikel dieser Website über den Unfall, die medizinische Rettung und die rechtliche Aufarbeitung; die vollständige Geschichte findet sich dort, dieser Artikel schreibt sie nicht neu.
 
-[^11]: [Brand bei der Color-Party im Baxian-Park — Wikipedia](https://zh.wikipedia.org/zh-hant/%E5%85%AB%E4%BB%99%E6%A8%82%E5%9C%92%E5%BD%A9%E8%89%B2%E6%B4%BE%E5%B0%8D%E7%81%AB%E7%81%BD) — Hergang des Unfalls und Opferzahlen: 15 Tote, fast 500 Verletzte durch Verbrennungen.
+[^11]: [八仙樂園彩色派對火災 — Wikipedia (Chinese)](https://zh.wikipedia.org/zh-hant/%E5%85%AB%E4%BB%99%E6%A8%82%E5%9C%92%E5%BD%A9%E8%89%B2%E6%B4%BE%E5%B0%8D%E7%81%AB%E7%81%BD) — Darstellung des Unfalls und der Opferzahlen: 15 Tote und fast 500 Verbrannte.

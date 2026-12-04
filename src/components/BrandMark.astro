@@ -46,10 +46,21 @@ const iconSize = `${size * 1.08}rem`; // icon roughly matches x-height
   class:list={['brand-mark', `brand-mark--${variant}`, extraClass]}
   style={`--brand-size: ${fontSize}; --brand-icon-size: ${iconSize};`}
 >
+  {
+    /* 花磚平塗版（識別手冊：磚小於 64 px 用平塗）。淺底用淺色預設、深底用深色預設 */
+  }
   <img
-    src="/favicon.png"
+    src="/brand/tile/taiwanmd-tile-32.svg"
     alt=""
-    class="brand-icon"
+    class="brand-icon brand-icon--l"
+    width="24"
+    height="24"
+    aria-hidden="true"
+  />
+  <img
+    src="/brand/tile/taiwanmd-tile-32-dark.svg"
+    alt=""
+    class="brand-icon brand-icon--d"
     width="24"
     height="24"
     aria-hidden="true"
@@ -73,6 +84,24 @@ const iconSize = `${size * 1.08}rem`; // icon roughly matches x-height
     width: var(--brand-icon-size, 1.4rem);
     height: var(--brand-icon-size, 1.4rem);
     vertical-align: middle;
+  }
+  /* 12/04 換成花磚標誌：auto 跟著站上主題切換；light（深底白字）固定深色預設；dark（淺底深字）固定淺色預設 */
+  .brand-icon--d {
+    display: none;
+  }
+  :global([data-theme='dark']) .brand-mark--auto .brand-icon--l,
+  .brand-mark--light .brand-icon--l {
+    display: none;
+  }
+  :global([data-theme='dark']) .brand-mark--auto .brand-icon--d,
+  .brand-mark--light .brand-icon--d {
+    display: inline-block;
+  }
+  :global([data-theme='dark']) .brand-mark--dark .brand-icon--l {
+    display: inline-block;
+  }
+  :global([data-theme='dark']) .brand-mark--dark .brand-icon--d {
+    display: none;
   }
   .brand-dot {
     font-family: 'Noto Sans TC', sans-serif;

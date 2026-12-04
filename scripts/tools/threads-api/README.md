@@ -1,0 +1,162 @@
+# threads-api：Threads 官方 API 唯讀試做
+
+孢子收成班現在用瀏覽器點進每則貼文抄數字。這個資料夾試另一條路：用 Threads 官方 API 讀 @taiwandotmd 自己貼文的成效和回覆串。
+
+- **只讀**：`threads-read.py` 只發 GET，沒有發文、回覆、隱藏、刪除。App 也只申請讀取權限。
+- **不寫 spore-db**：`harvest` 只把 `spore-db.py add-metrics` 指令印出來，要不要寫入由人決定。
+- **權杖只住 macOS 鑰匙圈**：不進 git、不貼進對話、不放在指令參數裡。
+
+背景與路線比較：[reports/spore-distribution-research-2026-12-04.md](../../../reports/spore-distribution-research-2026-12-04.md) §七 步驟 1。
+
+---
+
+## 給哲宇：建 App 到存好權杖（約 20 分鐘）
+
+下面每一步都是你自己點。Meta 後台常改版，按鈕名稱可能跟這裡寫的不完全一樣，卡住就截圖或描述給我，我在對話裡陪你找。
+
+### 1. 建一個 Meta 開發者 App
+
+1. 用你的 Facebook 帳號登入 [developers.facebook.com](https://developers.facebook.com/)，右上角「我的應用程式」（My Apps）。第一次用會要求註冊開發者、驗證手機。
+2. 按「建立應用程式」（Create App）。
+3. 名稱填 `Taiwan.md Spore Reader` 之類一看就懂的名字，聯絡信箱用你平常收信的那個。
+4. 選使用情境時選 **「存取 Threads API」**（Access the Threads API）。其他使用情境都不要勾。
+5. 問要不要連結商家資產組合（Business portfolio）時，可以先跳過。
+6. 建好後 App 會停在「開發模式」。不要切成上線模式、也不要送審，測試者用開發模式就夠了。
+
+### 2. 只開讀取權限
+
+1. 左邊「使用案例」（Use cases）→ Threads API 那張卡片的「自訂」（Customize）。
+2. 權限清單裡：
+   - `threads_basic`：預設就有，留著（讀自己的貼文清單要用）。
+   - `threads_read_replies`：**加**（讀回覆串）。
+   - `threads_manage_insights`：**加**（讀觀看、讚、轉發這些成效數字）。
+   - 其他全部**不要加**，特別是 `threads_content_publish`（發文）、`threads_manage_replies`（管理回覆）、`threads_delete`（刪文）、`threads_manage_mentions`、`threads_keyword_search`。這一步不需要發文權限。
+3. 找到 **Threads 應用程式密鑰**（Threads app secret）在哪：通常在左邊「應用程式設定」→「基本資料」（App settings → Basic），或 Threads 使用案例的「設定」頁，跟 Threads 應用程式編號放在一起。注意不是一般的「應用程式密鑰」（App secret），要 Threads 那一組。第 5 步才會用到，先不要複製到任何地方。
+4. 如果設定頁要求填「回呼網址」（Redirect callback URL）才能存，填 `https://taiwan.md/` 即可。我們走 Graph API Explorer，不會真的用到這個網址。
+
+### 3. 把 @taiwandotmd 加成 Threads 測試者
+
+1. 左邊「應用程式角色」（App roles）→「角色」（Roles）→「新增人員」（Add People）。
+2. 角色選 **Threads 測試者**（Threads Tester），輸入 `taiwandotmd`，送出邀請。
+
+### 4. 在 Threads 接受邀請
+
+1. 用 @taiwandotmd 登入 Threads 網頁版（[threads.com](https://www.threads.com/)）或 App。
+2. 設定 →「帳號」→「網站權限」（Website permissions）→「邀請」（Invites），找到剛剛的 App，按接受。網頁版可以直接開 [threads.com/settings/account](https://www.threads.com/settings/account)。邀請列右邊如果只看到「移除」，不要按，點 App 名稱或改用手機 App 找接受。
+
+### 5. 產生權杖並存進鑰匙圈
+
+1. 打開 [Graph API Explorer](https://developers.facebook.com/tools/explorer/)。
+2. 右邊「Meta 應用程式」選剛建的 App。上方請求列的網域下拉選單選 **threads.net**（請求列會變成 `graph.threads.net/ v1.0 / me?fields=id,name`）。
+3. 按 **Generate Threads Access Token**。這個按鈕沒有權限勾選清單，會直接要第 2 步開過的那三個權限。可以順手按「提交」，看回應是不是 @taiwandotmd。
+4. 跳出授權視窗時，確認登入的是 @taiwandotmd，按允許。這時拿到的是**短期權杖**（一小時內有效）。
+5. 開你自己的終端機（不要貼在 Claude 的對話裡），在 taiwan-md 資料夾跑：
+
+   ```bash
+   python3 scripts/tools/threads-api/threads-read.py setup
+   ```
+
+   它會依序問你短期權杖和 Threads 應用程式密鑰，輸入時畫面不會顯示字元。貼完它會自己換成 60 天的長期權杖、確認帳號是 @taiwandotmd、存進鑰匙圈。看到 `✓ 已存進鑰匙圈：@taiwandotmd` 就完成了。
+
+**備用做法**：如果 App 設定頁有「產生權杖」（User Token Generator）之類的按鈕，直接給了長期權杖，就跑 `setup --long-lived`，或用這一行自己存（`-w` 放最後，它會跳提示讓你貼、不會留在指令紀錄裡）：
+
+```bash
+security add-generic-password -U -s taiwanmd-threads-readonly -a taiwandotmd -w
+```
+
+### 6. 確認
+
+```bash
+python3 scripts/tools/threads-api/threads-read.py whoami
+```
+
+應該印出 `@taiwandotmd`，以及權杖大約還剩幾天。到這裡你那邊就做完了，對帳交給我。
+
+---
+
+## 指令
+
+```bash
+# 確認權杖帳號與剩餘天數
+python3 scripts/tools/threads-api/threads-read.py whoami
+
+# 抓 #177 的成效與回覆串，印出 add-metrics 指令（不寫入）
+python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
+
+# 最近 6 則 Threads 孢子，連回覆內容一起列（巢狀回覆會縮排）
+python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
+
+# 整包 JSON（另存檔請放 repo 外面）
+python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json
+
+# 長期權杖換新（60 天內要換一次，過期就得重跑 setup）
+python3 scripts/tools/threads-api/threads-read.py refresh
+```
+
+`harvest` 的欄位對應（依 2026-12-04 對帳結果）：
+
+| spore-db 欄位 | API 來源                       | 跟 Threads 畫面比                                                    |
+| ------------- | ------------------------------ | -------------------------------------------------------------------- |
+| views         | insights `views`               | 一致。畫面滿一萬會四捨五入成「2.6 萬」，API 給精確數字               |
+| likes         | insights `likes`               | 差 −1 到 +21 則（API 減畫面），最多約 5%，舊貼文差比較多，原因未查證 |
+| reposts       | insights `reposts` ＋ `quotes` | 畫面的「轉發」是兩者相加，六則有四則完全一致、兩則差 1               |
+| comments      | insights `replies`             | 一致。包含巢狀回覆，不是只算第一層                                   |
+| shares        | insights `shares`              | 一致（Meta 文件標「開發中」，實測讀得到）                            |
+| （只印出）    | `/conversation` 全部回覆       | 第一層、巢狀、最深幾層、我方、被隱藏各幾則，可能比 `replies` 少幾則  |
+
+`--source` 一律是 `threads_api`，跟瀏覽器收成的 `harvest`／`threads` 分得開。
+
+## 對帳紀錄
+
+**2026-12-04 21:24–21:25**：API 與登入狀態的 Threads 網頁同時讀 6 則（#165、#167、#170、#172、#175、#177）。
+
+| #   | 觀看（畫面／API） | 讚           | 回覆   | 轉發（畫面／reposts＋quotes） | 分享     |
+| --- | ----------------- | ------------ | ------ | ----------------------------- | -------- |
+| 165 | 3.8 萬／38,664    | 789／800     | 37／37 | 25／26                        | 57／57   |
+| 167 | 1,976／1,976      | 57／60       | 2／2   | 2／3                          | 沒抄到   |
+| 170 | 2,854／2,854      | 100／100     | 1／1   | 10／10                        | 2／2     |
+| 172 | 5,330／5,330      | 309／308     | 15／15 | 67／67                        | 53／53   |
+| 175 | 2.6 萬／26,140    | 1,833／1,854 | 79／79 | 241／241                      | 177／177 |
+| 177 | 1,627／1,624      | 72／71       | 3／3   | 16／16                        | 9／9     |
+
+- #177 的觀看與讚 API 少一點點，可能是 insights 比畫面晚幾分鐘更新（未查證）。
+- 巢狀回覆讀得到：#175 回覆串最深 6 層、#165 最深 5 層，`--show-replies` 照母子關係排。
+- #175 insights 說 79 則回覆，`/conversation` 只回 75 則。翻頁沒漏（25 則一頁翻三頁、或一次要 100 則，都是 75），少的幾則可能是私人帳號或已刪除的回覆（未查證）。
+- 權杖換新：12/4 21:25 `refresh` 呼叫成功，換回的權杖 `whoami` 可用。Meta 文件寫權杖要存在滿 24 小時才能換，實測未滿也呼叫成功；到期日本來就在 60 天後，看不出有沒有真的延長。
+
+## 離線測試
+
+不碰網路、不碰鑰匙圈：
+
+```bash
+THREADS_READ_FIXTURE=/path/to/fixture.json python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --show-replies
+```
+
+fixture 是 `{"/me/threads": {...}, "/<media_id>/insights": {...}, "/<media_id>/conversation": {...}}`，翻頁用 `"<path>?after=<cursor>"` 當 key，值是 API 原樣回應。
+
+## 發文試做：`threads-post.py`（暫停中，還沒對 Threads 發過任何東西）
+
+三段，越往後越公開：
+
+- `plan`：只在本機檢查。字數照 Meta 算法（表情符號按 UTF-8 位元組計，上限 500），連結最多 5 個，圖片網址抓得到、PNG／JPEG、8 MB 以內，最後印出內容雜湊。
+- `containers`：建媒體容器並等處理完，不發佈，外人看不到。可加 `--reply-to <媒體 id>` 測自回覆權限。
+- `publish`：真的發。必須帶 `plan` 印出的 `--confirm <雜湊>`，內容改一個字雜湊就會變。發之前會查本機紀錄 `~/.taiwanmd/threads-published.jsonl` 和帳號最近 25 則，同內容就拒發。主貼發出去之後，自回覆如果失敗，不會重發主貼。
+
+發文權杖另外存在 service `taiwanmd-threads-publish`，唯讀權杖不動，收成班只拿得到唯讀那支。主題預設「台灣」（`topic_tag`），AI 標示預設關（`--ai-label` 開）。
+
+### 發文試做進度
+
+| 時間（12/4） | 做了什麼                                                                                                               | 結果                                                                                  |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 21:2x        | 哲宇：「開始發文試做」。讀 Meta 發文文件                                                                               | 要加 `threads_content_publish`。自回覆是否另需 `threads_manage_replies`，文件沒寫清楚 |
+| 21:30        | 寫 `threads-post.py`，用花磚公告草稿跑 `plan`                                                                          | 輪播 8 張、主貼 495／500 字、7 段、1 個連結，8 張 GitHub raw 圖都抓得到               |
+| 21:3x        | 哲宇加了發文權限、重產權杖、跑 `threads-post.py setup`                                                                 | 發文權杖 21:36 存進鑰匙圈                                                             |
+| 21:34        | 主線轉哲宇：「先不要發布測試貼文，但要完整記錄測試進度」                                                               | 暫停：不建容器、不發佈                                                                |
+| 21:37        | 用發文權杖唯讀查 `GET /me/threads_publishing_limit`                                                                    | 讀得到，今天已用 0／250 則、回覆 0／1000 則，確認發文權限有拿到                       |
+| 21:41        | 主線補充：容器（POST /threads）也不建，`threads-post.py` 留著不跑；第一則要不要用 API 發、頁首與分頁圖示落差記成待決定 | 照辦。待決定清單在報告 §十                                                            |
+| 下一步       | 哲宇決定可以測時：`containers`（不公開）驗圖片網址與自回覆權限 → 哲宇點頭內容 → `publish` → 登出狀態確認外人看得到     | 等哲宇                                                                                |
+
+## 之後（不在這次範圍）
+
+- 收成班改讀 API 前，權杖要搬到跑 routine 的那台機器（登入狀態下鑰匙圈才解鎖）。
+- 發文權限、App 審查、別人提到 @taiwandotmd 的貼文，都是報告 §七 後面的步驟，要哲宇另外決定。

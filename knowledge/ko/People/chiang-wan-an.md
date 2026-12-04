@@ -38,7 +38,7 @@ rationale:
 curation: incubating
 curationReason: unverified
 translatedFrom: 'People/蔣萬安.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: '50601a43'
 sourceContentHash: 'sha256:0febee70bf014a8a'
 sourceBodyHash: 'sha256:b82b3f6f28a00750'
 translatedAt: '2026-12-04T01:03:02+08:00'

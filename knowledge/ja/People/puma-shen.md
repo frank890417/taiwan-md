@@ -288,6 +288,16 @@ lifeTree:
       label: '與蔣萬安電視辯論兩小時'
       scene: 'TVBS 與三立合辦，交叉詰問兩人各問四題。台灣事實查核中心事後就兩人的發言發布十一份查核報告。'
       sources: ['^16', '^181']
+    - id: election-2026
+      year: 2026
+      month: 11
+      day: 28
+      age: 44
+      type: event
+      theme: scholar-public
+      label: '台北市長選挙で敗れる'
+      scene: '開票の結果、沈伯洋は66万4,586票、得票率45.69%で蔣萬安に敗れた。当夜7時50分ごろ、選挙対策本部で敗北を認める談話を発表し、相手に祝意の電話をかけたと述べた。'
+      sources: ['^186', '^188']
 sporeLinks:
   - id: 47
     platform: 'threads'
@@ -300,7 +310,7 @@ sporeLinks:
 curation: incubating
 curationReason: unverified
 translatedFrom: 'People/沈伯洋.md'
-sourceCommitSha: '2f70fdfc99'
+sourceCommitSha: '50601a43'
 sourceContentHash: 'sha256:b43736aa4e6fcbc1'
 sourceBodyHash: 'sha256:1cc5266e5fcd69be'
 translatedAt: '2026-12-04T01:03:01+08:00'
