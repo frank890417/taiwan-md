@@ -1,15 +1,15 @@
 ---
 title: 'Biodiversidade'
-description: 'Embora Taiwan represente apenas 0,025% da superfície terrestre global, abriga mais de 50.000 espécies de biologia, com taxa de cobertura florestal de 60,71%, ocupando a 33ª posição no ranking global'
+description: 'Uma ilha que ocupa apenas 0,025% da terra firme global, registra mais de 50.000 espécies, com uma proporção de 71% de mamíferos endêmicos, e uma cobertura florestal de 60,71%, o dobro da média mundial. Do nível do mar ao pico principal de Yushan a 3.952 metros, um gradiente ecológico vertical completo condensa zonas climáticas do tropical ao subártico. Mas este hotspot também esconde crises: o gato-leopardo (leopardo-de-pedra) resta apenas cerca de 500 indivíduos, o leopardo-nebuloso-de-Taiwan foi declarado extinto, mas o colhereiro-de-face-preta recuperou de 288 para 6.162 indivíduos, escrevendo uma história de reversão de destino através da conservação transfronteiriça.'
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
-    'biodiversidade',
-    'espécies endêmicas',
-    'conservação da vida selvagem',
-    'ecossistemas',
-    'proteção ambiental',
+    'Biodiversidade',
+    'Espécies endêmicas',
+    'Conservação da biodiversidade',
+    'Ecossistemas',
+    'Proteção ambiental',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T02:28:54.597781+00:00'
+translatedAt: '2026-12-04T21:17:57.003934+00:00'
 ---
 
 # Biodiversidade
