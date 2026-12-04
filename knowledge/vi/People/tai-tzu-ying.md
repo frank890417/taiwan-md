@@ -1,6 +1,6 @@
 ---
 title: 'Tai Tzu-ying'
-description: 'Nữ hoàng cầu lông Đài Loan sinh năm 1994 tại quận Tiền Trấn, Cao Hùng. Cô bắt đầu cầm vợt từ năm 7 tuổi và trở thành vận động viên cầu lông hạng A trẻ nhất Đài Loan vào năm 12 tuổi. Năm 2016, cô lần đầu tiên vươn lên vị trí số một thế giới, trở thành nữ hoàng cầu lông thế giới đầu tiên của Đài Loan. Với 214 tuần giữ vững ngôi vị số một, cô đã thiết lập kỷ lục kéo dài nhất trong lịch sử đơn nữ. Cô cũng tạo nên những cột mốc ấn tượng với 32 chức vô địch giải World Tour, ba lần vô địch All England Open và giành huy chương bạc tại Olympic Tokyo 2021. Bằng lối đánh biến hóa đa dạng cùng tỷ lệ thắng sự nghiệp vượt quá 73%, cô đã định nghĩa lại vị thế của Đài Loan trên đấu trường cầu lông quốc tế.'
+description: 'Tay vợt cầu lông nữ số một thế giới đầu tiên của Đài Loan, sinh năm 1994 tại quận Tiền Trấn, Cao Hùng. Cô bắt đầu cầm vợt từ năm 7 tuổi và trở thành vận động viên cầu lông hạng A trẻ nhất Đài Loan vào năm 12 tuổi. Năm 2016, cô lần đầu tiên vươn lên vị trí số một thế giới. Tính đến năm 2022, số tuần giữ vững ngôi vị số một của cô đã tích lũy lên tới 214 tuần, xác lập kỷ lục dài nhất trong lịch sử đơn nữ. Trong sự nghiệp, cô đã giành được 32 chức vô địch giải World Tour và ba lần vô địch giải All England. Tại Thế vận hội Tokyo 2021, cô đã xuất sắc giành huy chương bạc. Với lối đánh biến hóa đa dạng cùng tỷ lệ thắng sự nghiệp trên 73%, cô đã tái định nghĩa vị thế của Đài Loan trên đấu trường cầu lông quốc tế.'
 date: 2026-03-21
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Nhân vật',
     'Tai Tzu-ying',
     'Cầu lông',
-    'Nữ hoàng cầu lông thế giới',
+    'Tay vợt số một thế giới',
     'Olympic',
     'Vận động viên',
     'Đài Loan',
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:1a1c26aae26ed9f8'
 sourceBodyHash: 'sha256:72bb27cc8697bfee'
-translatedAt: '2026-11-24T04:17:48.845519+00:00'
+translatedAt: '2026-12-04T21:11:04.009671+00:00'
 ---
 
 # Đới Tư Dĩnh
