@@ -1,15 +1,15 @@
 ---
-title: 'Parques nacionales'
-description: '36.197 km² albergan 9 parques nacionales, una densidad de las más altas del mundo, un milagro de conservación'
+title: 'Parques Nacionales'
+description: 'Desde Kenting y Yushan hasta el atolón de Dongsha, Taiwán ha establecido 9 áreas protegidas de nivel nacional en sus 36,197 km² de territorio, además de un parque natural urbano. Con un área de conservación de 750,000 hectáreas, su densidad se sitúa entre las más altas del mundo. En los últimos 42 años, la población mundial de espátula asiática ha aumentado de 288 a 7,746 ejemplares, con aproximadamente el 60% invernando en Taiwán; la población de salmón de ojos rojos de Taiwán se ha recuperado de 200 ejemplares en peligro a 16,000; y la población del oso negro taiwanés se ha duplicado en 20 años. Este experimento de conservación de alta densidad demuestra que el tamaño no es el enemigo, sino la precisión.'
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
-    'Naturaleza',
-    'Parques nacionales',
-    'Conservación ecológica',
-    'Turismo',
-    'Protección ambiental',
+    'naturaleza',
+    'parques nacionales',
+    'conservación ecológica',
+    'turismo',
+    'protección del medio ambiente',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-04T20:35:59.858290+00:00'
 ---
 
 # Parques nacionales

@@ -1,17 +1,17 @@
 ---
-title: 'El movimiento de canción popular taiwanés'
-description: 'Del "cantar nuestras propias canciones" al cambio de toda la escena musical en lengua china — la revolución cultural de los años 70'
+title: 'Movimiento de la canción popular taiwanesa'
+description: 'El 3 de diciembre de 1976, en el concierto de la Universidad Tamkang, Lee Shuang-tze rompió una botella de Coca-Cola y preguntó: «¿Por qué tenemos que cantar canciones de extranjeros?», iniciando un movimiento musical de diez años. Desde «Cuatro rimas de nostalgia» de Yang Xian y las antiguas melodías aborígenes de Hu Defu, hasta el Premio Jin Yun y los concursos de folk que dieron origen a una generación que incluye a Chyi Yu, Tzai Chin, Ye Chia-hsiu, Lee Chien-fu, canciones como «Descendientes del Dragón» y «El olivo» se extendieron por el mundo sinófono. Tras el fin del movimiento, el espíritu de «cantar nuestras propias canciones» fue continuado por Lo Ta-yu, Cheer Chen y Tanya Chua.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'movimiento de canción popular',
-    'canción popular universitaria',
-    'Premio Jin Yin',
-    'Li Shuangze',
+    'Movimiento de la canción popular',
+    'Canción popular universitaria',
+    'Premio Jin Yun',
+    'Lee Shuang-tze',
     'Yang Xian',
     'Hu Defu',
-    'cantar nuestras propias canciones',
+    'Cantar nuestras propias canciones',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:34:52.829501+00:00'
+translatedAt: '2026-12-04T20:49:49.059737+00:00'
 ---
 
 # El movimiento de canción popular taiwanés
