@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T03:38:41+08:00",
-    "zhCommitHead": "803b81e748",
+    "lastUpdated": "2026-12-05T03:56:33+08:00",
+    "zhCommitHead": "fa2e462eb8",
     "totalZh": 1201,
     "activeLanguages": [
       "en",
@@ -20,97 +20,97 @@
     "summary": {
       "en": {
         "total_zh": 1201,
+        "fresh": 1129,
+        "stale": 8,
+        "metadata_stale": 64,
+        "missing": 0,
+        "orphan": 0
+      },
+      "ja": {
+        "total_zh": 1201,
         "fresh": 1128,
         "stale": 8,
         "metadata_stale": 65,
         "missing": 0,
         "orphan": 0
       },
-      "ja": {
-        "total_zh": 1201,
-        "fresh": 1127,
-        "stale": 8,
-        "metadata_stale": 65,
-        "missing": 1,
-        "orphan": 0
-      },
       "ko": {
         "total_zh": 1201,
-        "fresh": 1126,
+        "fresh": 1127,
         "stale": 11,
-        "metadata_stale": 64,
+        "metadata_stale": 63,
         "missing": 0,
         "orphan": 0
       },
       "es": {
         "total_zh": 1201,
-        "fresh": 1125,
+        "fresh": 1126,
         "stale": 13,
-        "metadata_stale": 63,
+        "metadata_stale": 62,
         "missing": 0,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1201,
-        "fresh": 1127,
+        "fresh": 1128,
         "stale": 9,
         "metadata_stale": 64,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1201,
-        "fresh": 1125,
+        "fresh": 1126,
         "stale": 16,
-        "metadata_stale": 59,
+        "metadata_stale": 58,
         "missing": 1,
         "orphan": 0
       },
       "id": {
         "total_zh": 1201,
-        "fresh": 1126,
+        "fresh": 1127,
         "stale": 9,
-        "metadata_stale": 66,
+        "metadata_stale": 65,
         "missing": 0,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1201,
-        "fresh": 1131,
+        "fresh": 1132,
         "stale": 7,
         "metadata_stale": 62,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1201,
-        "fresh": 1118,
+        "fresh": 1119,
         "stale": 21,
-        "metadata_stale": 61,
+        "metadata_stale": 60,
         "missing": 1,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1201,
-        "fresh": 1126,
+        "fresh": 1127,
         "stale": 11,
-        "metadata_stale": 63,
+        "metadata_stale": 62,
         "missing": 1,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1201,
-        "fresh": 1130,
+        "fresh": 1131,
         "stale": 8,
         "metadata_stale": 62,
-        "missing": 1,
+        "missing": 0,
         "orphan": 0
       },
       "de": {
         "total_zh": 1201,
-        "fresh": 1079,
+        "fresh": 1080,
         "stale": 31,
-        "metadata_stale": 90,
+        "metadata_stale": 89,
         "missing": 1,
         "orphan": 0
       }
@@ -48318,8 +48318,8 @@
           "sourceContentHash": "sha256:af80f0616e9c061e",
           "sourceBodyHash": "sha256:a2382584d5d27df7",
           "translatedAt": "2026-12-04T19:33:05.360317+00:00",
-          "translationLastCommit": "50af5a6c",
-          "translationLastModified": "2026-10-16T05:47:30+08:00",
+          "translationLastCommit": "fa2e462e",
+          "translationLastModified": "2026-12-05T03:38:41+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 36263,
@@ -52516,7 +52516,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Lifestyle/e-da-world.md",
+          "translatedFrom": "Lifestyle/義大世界.md",
+          "sourceCommitSha": "3986697bd5",
+          "sourceContentHash": "sha256:2be1985ae9241e38",
+          "sourceBodyHash": "sha256:d1d339ea3695393f",
+          "translatedAt": "2026-12-05T01:50:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 29109,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ko": {
           "path": "ko/Lifestyle/e-da-world.md",
@@ -52551,7 +52564,20 @@
           "reason": "hash-match-sha-lost"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Lifestyle/e-da-world.md",
+          "translatedFrom": "Lifestyle/義大世界.md",
+          "sourceCommitSha": "3986697bd5",
+          "sourceContentHash": "sha256:2be1985ae9241e38",
+          "sourceBodyHash": "sha256:d1d339ea3695393f",
+          "translatedAt": "2026-12-05T01:50:25+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 27601,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "vi": {
           "status": "missing"
@@ -52573,7 +52599,20 @@
           "reason": "hash-match-sha-lost"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Lifestyle/e-da-world.md",
+          "translatedFrom": "Lifestyle/義大世界.md",
+          "sourceCommitSha": "3986697bd5",
+          "sourceContentHash": "sha256:2be1985ae9241e38",
+          "sourceBodyHash": "sha256:d1d339ea3695393f",
+          "translatedAt": "2026-12-05T01:50:46+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 25931,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "hi": {
           "status": "missing"
@@ -52582,7 +52621,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Lifestyle/e-da-world.md",
+          "translatedFrom": "Lifestyle/義大世界.md",
+          "sourceCommitSha": "3986697bd5",
+          "sourceContentHash": "sha256:2be1985ae9241e38",
+          "sourceBodyHash": "sha256:d1d339ea3695393f",
+          "translatedAt": "2026-12-05T01:51:07+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 37080,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "de": {
           "status": "missing"
@@ -58174,8 +58226,8 @@
           "sourceContentHash": "sha256:7bab938a85015557",
           "sourceBodyHash": "sha256:800ceb548d451acd",
           "translatedAt": "2026-12-04T18:07:23.628888+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "fa2e462e",
+          "translationLastModified": "2026-12-05T03:38:41+08:00",
           "inferred": false,
           "footnoteDefs": 72,
           "bytes": 107723,
@@ -102662,8 +102714,8 @@
           "sourceContentHash": "sha256:dbb211cf0ddd5fb6",
           "sourceBodyHash": "sha256:2cdc1f033ad2b6b9",
           "translatedAt": "2026-12-04T19:23:07.766639+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "fa2e462e",
+          "translationLastModified": "2026-12-05T03:38:41+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 37196,
@@ -115648,38 +115700,34 @@
         "ko": {
           "path": "ko/People/chiu-chi-hung-physicist.md",
           "translatedFrom": "People/邱繼弘.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "2bed706fb1",
           "sourceContentHash": "sha256:1260b9482a373397",
           "sourceBodyHash": "sha256:60f774f7923d2a36",
-          "translatedAt": "2026-05-01T20:54:10+08:00",
+          "translatedAt": "2026-12-04T19:47:41.868643+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 24978,
+          "bytes": 25488,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/chiu-chi-hung-physicist.md",
           "translatedFrom": "People/邱繼弘.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "2bed706fb1",
           "sourceContentHash": "sha256:1260b9482a373397",
           "sourceBodyHash": "sha256:60f774f7923d2a36",
-          "translatedAt": "2026-05-01T20:54:23+08:00",
+          "translatedAt": "2026-12-04T19:47:56.929573+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 27614,
+          "bytes": 27946,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/chiu-chi-hung-physicist.md",
@@ -115720,20 +115768,18 @@
         "id": {
           "path": "id/People/chiu-chi-hung-physicist.md",
           "translatedFrom": "People/邱繼弘.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "2bed706fb1",
           "sourceContentHash": "sha256:1260b9482a373397",
           "sourceBodyHash": "sha256:60f774f7923d2a36",
-          "translatedAt": "2026-07-26T07:02:05+08:00",
+          "translatedAt": "2026-12-04T19:52:21.657491+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 21760,
+          "bytes": 22257,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/chiu-chi-hung-physicist.md",
@@ -130306,20 +130352,18 @@
         "en": {
           "path": "en/People/hou-hsiao-hsien.md",
           "translatedFrom": "People/侯孝賢.md",
-          "sourceCommitSha": "f75a0392a4",
+          "sourceCommitSha": "4cc4218b72",
           "sourceContentHash": "sha256:16a0f8bff9cea010",
           "sourceBodyHash": "sha256:4bfda7146e522cab",
-          "translatedAt": "2026-11-24T03:39:43.370493+00:00",
+          "translatedAt": "2026-12-04T19:43:29.710877+00:00",
           "translationLastCommit": "b47830ca",
           "translationLastModified": "2026-11-24T12:30:23+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 24546,
+          "bytes": 24659,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/hou-hsiao-hsien.md",
@@ -130388,20 +130432,18 @@
         "vi": {
           "path": "vi/People/hou-hsiao-hsien.md",
           "translatedFrom": "People/侯孝賢.md",
-          "sourceCommitSha": "f75a0392a4",
+          "sourceCommitSha": "4cc4218b72",
           "sourceContentHash": "sha256:16a0f8bff9cea010",
           "sourceBodyHash": "sha256:4bfda7146e522cab",
-          "translatedAt": "2026-11-24T03:59:30.058774+00:00",
+          "translatedAt": "2026-12-04T19:52:05.742820+00:00",
           "translationLastCommit": "2a415637",
           "translationLastModified": "2026-11-24T12:42:10+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 27418,
+          "bytes": 27682,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/hou-hsiao-hsien.md",
@@ -130438,38 +130480,34 @@
         "hi": {
           "path": "hi/People/hou-hsiao-hsien.md",
           "translatedFrom": "People/侯孝賢.md",
-          "sourceCommitSha": "f75a0392a4",
+          "sourceCommitSha": "4cc4218b72",
           "sourceContentHash": "sha256:16a0f8bff9cea010",
           "sourceBodyHash": "sha256:4bfda7146e522cab",
-          "translatedAt": "2026-11-24T05:16:51.932136+00:00",
+          "translatedAt": "2026-12-04T19:38:59.133378+00:00",
           "translationLastCommit": "8b1a0ef7",
           "translationLastModified": "2026-11-24T14:56:14+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 44925,
+          "bytes": 45031,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/hou-hsiao-hsien.md",
           "translatedFrom": "People/侯孝賢.md",
-          "sourceCommitSha": "f75a0392a4",
+          "sourceCommitSha": "4cc4218b72",
           "sourceContentHash": "sha256:16a0f8bff9cea010",
           "sourceBodyHash": "sha256:4bfda7146e522cab",
-          "translatedAt": "2026-11-24T03:42:27.424763+00:00",
+          "translatedAt": "2026-12-04T19:39:14.310520+00:00",
           "translationLastCommit": "d5aaa8a3",
           "translationLastModified": "2026-11-24T12:38:46+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 29882,
+          "bytes": 29939,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/hou-hsiao-hsien.md",
@@ -223662,11 +223700,11 @@
           "sourceContentHash": "sha256:ca0e8449c59c7f3c",
           "sourceBodyHash": "sha256:a33d52837bb11fe8",
           "translatedAt": "2026-12-04T18:59:43.916994+00:00",
-          "translationLastCommit": "cd645079",
-          "translationLastModified": "2026-11-29T07:01:02+08:00",
+          "translationLastCommit": "fa2e462e",
+          "translationLastModified": "2026-12-05T03:38:41+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 37679,
+          "bytes": 37681,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -223764,20 +223802,18 @@
         "de": {
           "path": "de/Culture/taiwan-independent-bookstores.md",
           "translatedFrom": "Culture/台灣獨立書店.md",
-          "sourceCommitSha": "28abca0209",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:ca0e8449c59c7f3c",
           "sourceBodyHash": "sha256:a33d52837bb11fe8",
-          "translatedAt": "2026-11-29T05:19:50+08:00",
+          "translatedAt": "2026-12-04T19:43:10.013968+00:00",
           "translationLastCommit": "ca03f83b",
           "translationLastModified": "2026-11-29T07:03:18+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 31469,
+          "bytes": 32031,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
