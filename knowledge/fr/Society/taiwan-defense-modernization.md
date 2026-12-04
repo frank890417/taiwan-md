@@ -164,7 +164,7 @@ Les F-16V Block 70, initialement prévus pour 2024, ont été retardés à parti
 - [Lu Shiow-yen](/fr/people/lu-hsiu-yan) — Vice-présidente du Kuomintang / maire de Taichung, adoptant une position intermédiaire de « 800 milliards à 1 000 milliards » dans le débat sur les achats militaires de 2026
 - [Hsu Chiao-hsin](/fr/people/hsu-chiao-hsin) — Députée du Kuomintang / principale promotrice de la version 800 milliards pour les achats militaires, archétype politique des confrontations répétées avec Lai Ching-te à la tribune des questions
 - [Chi Lin-lian](/fr/people/ji-lin-lian) — Vice-présidente du Kuomintang / général à la retraite, ayant provoqué une scission au sein du Kuomintang sur la ligne d'achat militaire lors de la réunion du comité central du 29 avril
-- [Samuel Yin](/fr/people/samuel-yin-yan-liang) — La méthode de préfabrication a permis d'achever en 100 jours la construction d'usines de TSMC, Google et Microsoft à Taïwan, constituant une infrastructure invisible de la compétitivité des semi-conducteurs taïwanais ; il est également un exemple typique d'homme d'affaires taïwanais ayant fait un double pari sur les deux rives après sa déclaration de 2013 selon laquelle « la réunification est inévitable »
+- [Samuel Yin](/fr/people/samuel-yin-yan-liang) — La méthode de préfabrication a permis d'achever en 100 jours la construction d'usines de TSMC, Google et Microsoft à Taïwan, constituant une infrastructure invisible de la compétitivité des semi-conducteurs taïwanais ; il est également un exemple typique d'homme d'affaires taïwanais ayant fait un double pari sur les deux rives après sa déclaration de 2013 selon laquelle « l'unification est inévitable »
 
 ## Références
 

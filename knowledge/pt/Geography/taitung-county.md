@@ -262,7 +262,7 @@ O condado de menor densidade abrigou os primeiros humanos. Os _jade jue_ deixado
 
 Este artigo utiliza 5 imagens licenciadas sob CC do Wikimedia Commons, com a imagem principal (hero) cacheada em `public/article-images/geography/` para evitar links diretos aos servidores de origem; as outras 4 são links diretos:
 
-- **Hero (frontmatter)**: [Montagem do Condado de Taitung](https://commons.wikimedia.org/wiki/File:Taitung_County_Montage.png) — Sleepingstar, 2012-07-06, CC BY-SA 3.0. Montagem da paisagem do condado de Taitung, incluindo Taipé Chinesa, Baishawan, Banqiao (Termas), Green Island e Lanyu.
+- **Hero (frontmatter)**: [Montagem do Condado de Taitung](https://commons.wikimedia.org/wiki/File:Taitung_County_Montage.png) — Sleepingstar, 2012-07-06, CC BY-SA 3.0. Montagem da paisagem do condado de Taitung, incluindo a cidade de Taitung, Baishawan, Banqiao (Termas), Green Island e Lanyu.
 - **Cena §Sítio Peinan**: [Escavação do Sítio Peinan](https://commons.wikimedia.org/wiki/File:Excavation_of_the_Peinan_Site.JPG) — Benson KC Fang, 2012-02-28, CC BY-SA 3.0. Local de escavação do caixão de lajes do sítio Peinan.
 - **Cena §Green Island**: [Monumento aos Direitos Humanos de Green Island em Taiwan](https://commons.wikimedia.org/wiki/File:Taiwan_GreenIsland_Human_Rights_Memorial_Monument_2022.jpg) — S8321414, 2022-08-28, CC BY-SA 4.0. Monumento aos direitos humanos de Green Island.
 - **Cena §Paisagem Lanyu**: [Paisagem de Lanyu - Taiwan](https://commons.wikimedia.org/wiki/File:Lanyu_landscape_-_Taiwan.jpg) — Pai-Shih Lee (白士 李), 2017-07-21, CC BY 2.0. Vista panorâmica de Lanyu.

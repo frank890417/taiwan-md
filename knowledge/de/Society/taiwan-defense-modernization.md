@@ -164,7 +164,7 @@ Die F-16V Block 70, ursprünglich für 2024 geplant, verschiebt sich wegen US-Li
 - [Lu Hsiu-yen](/de/people/lu-hsiu-yan) — KMT-Vizevorsitzende / Taichung-Bürgermeisterin, nimmt in der Rüstungskontroverse 2026 eine „800 Mrd.–1 Bill.“-Mittelposition ein
 - [Hsu Chiao-hsin](/de/people/hsu-chiao-hsin) — KMT-Abgeordnete / Hauptverfechterin der 800-Mrd.-Rüstungsversion, politisches Gegenüber im wiederholten Schlagabtausch mit Lai Ching-te im Plenum
 - [Chi Lin-lien](/de/people/ji-lin-lian) — KMT-Vizevorsitzender / pensionierter Generalleutnant, löste auf dem Zentralkomitee am 29. April die Spaltung der Blauen Lager in der Rüstungsfrage aus
-- [Yin Yen-liang](/de/people/samuel-yin-yan-liang) — Fertigteilbauweise verkürzte Bauzeiten von TSMC / Google / Microsoft in Taiwan auf 100 Tage, unsichtbare Infrastruktur der Halbleiterwettbewerbsfähigkeit; zugleich typischer taiwanesischer Geschäftsmann mit Doppelwette auf Cross-Strait-Beziehungen nach „Wiedervereinigung ist unvermeidlich“-Äußerung 2013
+- [Yin Yen-liang](/de/people/samuel-yin-yan-liang) — Fertigteilbauweise verkürzte Bauzeiten von TSMC / Google / Microsoft in Taiwan auf 100 Tage, unsichtbare Infrastruktur der Halbleiterwettbewerbsfähigkeit; zugleich typischer taiwanesischer Geschäftsmann mit Doppelwette auf Cross-Strait-Beziehungen nach „Vereinigung ist unvermeidlich“-Äußerung 2013
 
 ## Quellen
 

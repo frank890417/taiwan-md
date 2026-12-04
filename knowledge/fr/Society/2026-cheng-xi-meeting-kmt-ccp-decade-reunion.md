@@ -46,7 +46,7 @@ Au moment même où ces dix minutes s'achevaient, quelque cent navires de la mar
 
 Les dix minutes du salon du Fujian et la centaine de navires de guerre dessinent deux actes d'une même pièce de théâtre.
 
-> **En trente secondes** : Le 10 avril 2026, la présidente du KMT Cheng Li-wên rencontre Xi Jinping à Pékin — première dirigeante d'un grand parti de la République de Chine à s'entretenir avec le secrétaire général du PCC depuis la rencontre Ma-Xi de 2015. Cheng soumet cinq propositions, dont un « cadre de paix entre les deux rives » et le retour de Taïwan à l'AMS et à l'OACI. Xi répond avec la formule habituelle de la réunification : « les compatriotes des deux rives sont tous des Chinois ». Le Conseil des affaires continentales reproche à Cheng de n'avoir présenté aucune des trois revendications taïwanaises. L'AIT rappelle qu'un dialogue significatif exige la participation du gouvernement élu. Pendant ce temps, environ cent navires de l'APL encerclent Taïwan.
+> **En trente secondes** : Le 10 avril 2026, la présidente du KMT Cheng Li-wên rencontre Xi Jinping à Pékin — première dirigeante d'un grand parti de la République de Chine à s'entretenir avec le secrétaire général du PCC depuis la rencontre Ma-Xi de 2015. Cheng soumet cinq propositions, dont un « cadre de paix entre les deux rives » et le retour de Taïwan à l'AMS et à l'OACI. Xi répond avec la formule habituelle de l'unification : « les compatriotes des deux rives sont tous des Chinois ». Le Conseil des affaires continentales reproche à Cheng de n'avoir présenté aucune des trois revendications taïwanaises. L'AIT rappelle qu'un dialogue significatif exige la participation du gouvernement élu. Pendant ce temps, environ cent navires de l'APL encerclent Taïwan.
 
 ## D'une rive à l'autre, puis à Pékin
 
@@ -91,7 +91,7 @@ Dans l'espace médiatique taïwanais, ces cinq propositions ont immédiatement p
 
 Les partisans ont dit : Cheng a enfin mis la question de l'espace international de Taïwan sur la table du dialogue au plus haut niveau entre les deux rives — ce qu'un gouvernement PDP n'a jamais réussi à faire. Lai Ching-te ne pouvait pas s'asseoir à cette table.
 
-Les opposants ont dit : en employant l'expression « cadre de paix », Cheng Li-wên fait subtilement glisser l'avenir des relations entre les deux rives du « maintien du statu quo » vers une « résolution politique finale » — formulation officielle du PCC qui correspond à une feuille de route vers la réunification. Le Conseil des affaires continentales a été le plus direct dans sa déclaration officielle en six points : « Le "cadre de paix" proposé par Cheng Li-wên n'est autre qu'un "cadre de réunification". »[^11]
+Les opposants ont dit : en employant l'expression « cadre de paix », Cheng Li-wên fait subtilement glisser l'avenir des relations entre les deux rives du « maintien du statu quo » vers une « résolution politique finale » — formulation officielle du PCC qui correspond à une feuille de route vers l'unification. Le Conseil des affaires continentales a été le plus direct dans sa déclaration officielle en six points : « Le "cadre de paix" proposé par Cheng Li-wên n'est autre qu'un "cadre d'unification". »[^11]
 
 Les deux lectures ont leur logique — mais une seule des deux parties peut représenter la position de la République de Chine en droit.
 
@@ -104,7 +104,7 @@ D'après le texte intégral de l'allocution rendu public après la rencontre[^12
 - Les compatriotes des deux rives sont tous des Chinois, appartenant tous à la nation chinoise.
 - Le monde traverse une période troublée ; la paix est un bien précieux.
 - Sur la base politique commune du « maintien du consensus de 1992 et de l'opposition à l'indépendance de Taïwan », Pékin est disposé à renforcer les échanges avec tous les partis taïwanais.
-- La réunification nationale est le sens de l'histoire ; les deux rives forment « une seule famille » et doivent partager la responsabilité du renouveau national.
+- L'unification nationale est le sens de l'histoire ; les deux rives forment « une seule famille » et doivent partager la responsabilité du renouveau national.
 
 En comparant les deux allocutions, on observe un phénomène saisissant : **Cheng Li-wên a présenté cinq propositions concrètes ; Xi Jinping n'a réaffirmé qu'un seul principe.**
 
@@ -116,7 +116,7 @@ Le vice-président du Conseil des affaires continentales Liang Wen-jie a formul�
 
 Dans les quatre heures suivant la fin de la rencontre, trois messages ont été émis depuis des directions différentes.
 
-**L'Exécutif Yuan** : les signaux envoyés par le sommet Zheng-Xi traduisent la tentative de la Chine de placer Taïwan dans le « cadre d'une seule Chine » par le biais d'interactions interpartis, afin de poser les fondements politiques d'une prétendue « réunification pacifique ». Les 23 millions de Taïwanais ne l'accepteront pas.[^15]
+**L'Exécutif Yuan** : les signaux envoyés par le sommet Zheng-Xi traduisent la tentative de la Chine de placer Taïwan dans le « cadre d'une seule Chine » par le biais d'interactions interpartis, afin de poser les fondements politiques d'une prétendue « unification pacifique ». Les 23 millions de Taïwanais ne l'accepteront pas.[^15]
 
 **Lai Ching-te (Facebook)** : « L'histoire nous enseigne que capituler devant un régime autoritaire ne sacrifie que la souveraineté et la démocratie — cela n'apporte ni liberté ni paix. »[^16] Il en a profité pour appeler le KMT à soutenir son budget spécial de défense.
 
@@ -152,7 +152,7 @@ Ces dix minutes ont été jouées pour un spectateur tiers.
 
 Dix ans se sont écoulés. Entre-temps : un autre président américain, une guerre des semi-conducteurs, trois crises dans le détroit.
 
-La rencontre Ma-Xi de 2015 était symétrique — deux dirigeants en exercice des deux entités les plus hautes, quatre-vingts secondes de poignée de main, réciproque « Monsieur ». C'était l'époque où les deux rives acceptaient encore de prétendre à une égalité de façade. Le sommet Zheng-Xi de 2026 est asymétrique — le gouvernement de la République de Chine est absent ; c'est la présidente du principal parti d'opposition qui est là ; l'une soumet cinq propositions concrètes, l'autre réaffirme un préalable à la réunification.
+La rencontre Ma-Xi de 2015 était symétrique — deux dirigeants en exercice des deux entités les plus hautes, quatre-vingts secondes de poignée de main, réciproque « Monsieur ». C'était l'époque où les deux rives acceptaient encore de prétendre à une égalité de façade. Le sommet Zheng-Xi de 2026 est asymétrique — le gouvernement de la République de Chine est absent ; c'est la présidente du principal parti d'opposition qui est là ; l'une soumet cinq propositions concrètes, l'autre réaffirme un préalable à l'unification.
 
 > **Cheng Li-wên est allée à Pékin avec cinq propositions, mais l'entretien n'a duré que dix minutes. Au moment où elle prononçait l'expression « cadre de paix », cent navires chinois encerclaient Taïwan. La paix est le script ; la force militaire est la didascalie.**
 

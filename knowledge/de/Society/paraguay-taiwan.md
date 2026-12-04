@@ -108,7 +108,7 @@ Neunundsechzig Jahre diplomatische Beziehungen stehen nicht in Floskeln: Sie ste
 - [Taiwans diplomatische Partner und internationale Diplomatie](/de/society/taiwan-diplomatic-allies-and-international-relations) — Panorama der 12 diplomatischen Partner, Auslandsvertretungen und visafreien Netze
 - [Taiwan und Eswatini](/de/society/taiwan-eswatini-relations) — Afrikas einziger diplomatischer Partner, ein weiterer Fall von „langfristiger Zusammenarbeit und fragiler Politik“
 - [Kognitive Kriegsführung](/de/society/cognitive-warfare-against-taiwan) — Chinas Informations-, Sprach- und Druckoperationsrahmen gegen Taiwans Diplomatie
-- [Zheng-Xi-Treffen 2026 und zehn Jahre KMT-KPCh-Wiedervereinigung](/de/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Zeitgleiche politische Dynamik beider Seiten der Taiwanstraße, Verständnis des größeren Kontexts von Chinas Druck auf Taiwan
+- [Zheng-Xi-Treffen 2026 und zehn Jahre KMT-KPCh-Wiedersehen](/de/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion) — Zeitgleiche politische Dynamik beider Seiten der Taiwanstraße, Verständnis des größeren Kontexts von Chinas Druck auf Taiwan
 
 ## Bildquellen
 
