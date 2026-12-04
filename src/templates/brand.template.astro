@@ -627,6 +627,27 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
           </div>
         </header>
 
+        <figure class="b-blk b-panel">
+          <div class="b-blk-label" aria-hidden="true"></div>
+          <div class="b-blk-body">
+            <img
+              class="b-panel-img"
+              src={rs('panel-800').src}
+              srcset={`${rs('panel-800').src} 800w, ${rs('panel-1600').src} 1600w`}
+              sizes="(max-width: 760px) 100vw, 720px"
+              width="1600"
+              height="1600"
+              alt="《萬花磚》四乘四的十六片花磚，八種釉色，其中一片的磚心是台灣本島"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              《萬花磚》4 × 4。從《島嶼釉記》{T.wall.cols} × {T.wall.rows}
+              的牆上截出一塊，磚與磚交會處的角花拼成整朵。
+            </figcaption>
+          </div>
+        </figure>
+
         <div class="b-blk">
           <div class="b-blk-label">
             <h3>作品</h3>
@@ -693,6 +714,19 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <p>
               吳哲宇童年時在阿嬤家與外婆家的老房子裡見過花磚，當時並未特別留意。多年後，花磚經過有心人一片片保存、整理與展出，他才重新看見其中的美：「當有人特地的去策展過後，才發現這件事情的美。」
             </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('panel-oblique').src}
+                width={rs('panel-oblique').w}
+                height={rs('panel-oblique').h}
+                alt="同一塊 4 × 4 花磚從斜前方看，凸線浮起，釉面反光"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                同一塊 4 × 4 從斜前方看，凸線的厚度與釉面的反光。
+              </figcaption>
+            </figure>
             <p>
               花磚也一直出現在他的教學裡。教 p5.js
               時，他談重複帶來的韻律，談色彩在畫面上排成視覺的詩句。在 Hahow
@@ -717,6 +751,19 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <p>
               《萬花磚》把這套工藝寫成程式。每片磚的四角各帶四分之一朵花，磚與磚拼合，花才在交會處開成整朵。台灣本島的輪廓與中央山脈由高程資料計算而成，花葉由規則生成，都沒有手描或描摹實物磚。磚心花樣、角花、釉色，以及燒製時的斑駁與積釉，由規則與種子決定。同一個模子換一種釉，就是另一款磚。
             </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('junction').src}
+                width={rs('junction').w}
+                height={rs('junction').h}
+                alt="四片磚交會處，四個四分之一朵花拼成一朵粉紅色的花"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                四片磚交會的那一角。每片磚角上各帶四分之一朵花，拼合後開成整朵。
+              </figcaption>
+            </figure>
             <p class="b-src">引句出處：吳哲宇，2026 年 12 月 4 日的訪談</p>
           </div>
         </div>
@@ -730,6 +777,19 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <p>
               花磚是台灣重要的文化記憶。吳哲宇喜歡花磚的組合方式：每片磚的顏色與樣態各不相同，仍能拼成一面完整而好看的牆。
             </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('field').src}
+                width={rs('field').w}
+                height={rs('field').h}
+                alt="《島嶼釉記》牆上的四十八片花磚，八種釉色、各種花樣拼在一起，從斜前方看"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                《島嶼釉記》牆上的 8 × 6 片，從斜前方看過去。
+              </figcaption>
+            </figure>
             <p>
               他從中看見台灣社會的樣子。人們立場與想法各異，偶爾爭吵，最後拼出來的，仍是世界眼中、也是台灣人自己記憶裡，善良而有人情味的一面。
             </p>
@@ -745,6 +805,19 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <p>
               每片磚都帶著燒製留下的斑駁與積釉，分量由種子決定。這些瑕疵對應知識庫的處境：不同族群從各自的視角看同一件事，想法與感受未必相同，資訊之間也有隔閡。吳哲宇認為，記憶裡細微的參差本來就是真實世界的狀態，瑕疵與歧義讓事情更立體，「所以我們更要讓立體的視角跟面向留下來」。
             </p>
+            <figure class="b-ofig">
+              <img
+                src={rs('flaw').src}
+                width={rs('flaw').w}
+                height={rs('flaw').h}
+                alt="釉面特寫：奶白釉上的開片細紋、一顆褐色鐵點，與沿凸線積深的藍釉"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                釉面特寫。奶白釉上的開片細紋、一顆褐色鐵點，以及沿著凸線積深的藍釉。
+              </figcaption>
+            </figure>
             <p>
               瑕疵也記錄著 Taiwan.md
               的工作方式。這個專案在嘗試、出錯與修正的迴圈裡反覆迭代，正確性逐步提升。完美的狀態永遠到不了，這個專案仍盡力把機制設計完整，讓更多人參與進來。
@@ -2645,6 +2718,29 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     margin-top: 1.5rem;
   }
 
+  /* 01 緣起與概念：開章的 4×4（桌機約 720 px、一片 180 px；手機滿版寬） */
+  .b-panel .b-panel-img {
+    display: block;
+    width: min(100%, 720px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .b-panel figcaption {
+    max-width: 720px;
+  }
+  /* 01 緣起與概念：段落間的配圖（12/04 21:37 哲宇：「這裡都沒有圖，幫我穿插適合可以用的」；21:43「裡面要放好看的，不要放以前的醜的階段進度」→ 只放 v1.0 新燒的渲染） */
+  .b-ofig {
+    max-width: 720px;
+    margin: 2rem 0 2.25rem;
+  }
+  .b-ofig img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-ofig figcaption {
+    margin-top: 0.7rem;
+  }
   /* 01 緣起與概念：正文、引文、出處 */
   .b-spec-credit dd a {
     text-decoration: underline;
@@ -3981,6 +4077,9 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     }
     .b-blk {
       gap: 1rem;
+    }
+    .b-panel > .b-blk-label {
+      display: none;
     }
     .b-colophon dl,
     .b-colophon p {

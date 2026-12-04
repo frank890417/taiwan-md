@@ -387,6 +387,192 @@
     ]
   },
   {
+    "key": "panel",
+    "cols": 4,
+    "rows": 4,
+    "ppt": 640,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 300,
+    "map": 4096,
+    "w": 1600,
+    "h": 1600,
+    "tex": "panel",
+    "whole": true,
+    "height": "panel-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "ortho": [200, 200],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1600, 1600]
+      }
+    ],
+    "out": [
+      {
+        "file": "panel-1600.webp",
+        "fmt": "webp",
+        "q": 0.9
+      },
+      {
+        "file": "panel-800.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 800
+      }
+    ]
+  },
+  {
+    "key": "panel-oblique",
+    "cols": 4,
+    "rows": 4,
+    "ppt": 640,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 300,
+    "map": 4096,
+    "w": 2400,
+    "h": 1500,
+    "tex": "panel",
+    "whole": true,
+    "height": "panel-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 24,
+        "pos": [-150, 230, 330],
+        "look": [20, -10, 20],
+        "vp": [0, 0, 2400, 1500]
+      }
+    ],
+    "out": [
+      {
+        "file": "panel-oblique.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 1600
+      }
+    ]
+  },
+  {
+    "key": "junction",
+    "cols": 2,
+    "rows": 2,
+    "ppt": 1024,
+    "seg": 256,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 200,
+    "map": 4096,
+    "w": 1400,
+    "h": 1400,
+    "tex": "junction",
+    "whole": true,
+    "height": "junction-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "ortho": [68, 68],
+        "pos": [0, 600, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 100,
+        "far": 1200,
+        "vp": [0, 0, 1400, 1400]
+      }
+    ],
+    "out": [
+      {
+        "file": "junction.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "flaw",
+    "cols": 1,
+    "rows": 1,
+    "ppt": 3072,
+    "seg": 768,
+    "gap": 0,
+    "grout": false,
+    "shadow": 110,
+    "map": 4096,
+    "w": 1600,
+    "h": 1200,
+    "tex": "flaw",
+    "whole": true,
+    "height": "flaw-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 15,
+        "pos": [11, 40, 64],
+        "look": [-19, 0, 15],
+        "vp": [0, 0, 1600, 1200]
+      }
+    ],
+    "out": [
+      {
+        "file": "flaw.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
+  },
+  {
+    "key": "field",
+    "cols": 8,
+    "rows": 6,
+    "ppt": 640,
+    "seg": 128,
+    "gap": 1.6,
+    "grout": true,
+    "shadow": 500,
+    "map": 4096,
+    "w": 3600,
+    "h": 2250,
+    "tex": "field",
+    "whole": true,
+    "height": "field-height",
+    "line": "#f7f1e3",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 24,
+        "pos": [-300, 470, 660],
+        "look": [40, -10, 40],
+        "near": 300,
+        "far": 2000,
+        "vp": [0, 0, 3600, 2250]
+      }
+    ],
+    "out": [
+      {
+        "file": "field.webp",
+        "fmt": "webp",
+        "q": 0.88,
+        "w": 1600
+      }
+    ]
+  },
+  {
     "key": "cat-history",
     "tex": "cat-history",
     "line": "#f7f1e3",

@@ -106,6 +106,11 @@ const comp = (tiles, cols) => {
     .join('')}</svg>`;
 };
 const CLOSE = { i0: 2, j0: 0, w: 9, h: 5 }; // 跟 r6/render.html 的近看同一塊
+// 手冊第一章的 4×4（12/04 21:3x 哲宇：「這邊可以先放一片漂亮的4x4萬花磚」）：從同一面 20×8 牆截一塊，八種釉色都在、含一片島磚
+const PANEL = { i0: 13, j0: 1, w: 4, h: 4 };
+const JUNCTION = { i0: 14, j0: 2, w: 2, h: 2 };
+const FLAW = { i0: 15, j0: 2, w: 1, h: 1 };
+const FIELD = { i0: 1, j0: 2, w: 8, h: 6 }; // 牆的左半，跟 PANEL 不重疊 // JUNCTION 右上那片奶白磚（藍色四瓣花） // PANEL 正中那一朵角花（牆上第 15 欄、第 3 列的交會）
 const T = {};
 T['mark-light-color'] = tileTexture(spec(LIGHT), 'color');
 T['mark-dark-color'] = tileTexture(spec(DARK), 'color');
@@ -352,6 +357,159 @@ const SCENES = [
       },
     ],
     out: [{ file: 'grammar.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 手冊第一章：4×4，正上方正交，剛好框住十六片
+  {
+    key: 'panel',
+    cols: PANEL.w,
+    rows: PANEL.h,
+    ppt: 640,
+    seg: 256,
+    gap: 1.6,
+    grout: true,
+    shadow: 300,
+    map: 4096,
+    w: 1600,
+    h: 1600,
+    tex: 'panel',
+    whole: true,
+    height: 'panel-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        ortho: [PANEL.w * 50, PANEL.h * 50],
+        pos: [0, 600, 0],
+        up: [0, 0, -1],
+        look: [0, 0, 0],
+        near: 100,
+        far: 1200,
+        vp: [0, 0, 1600, 1600],
+      },
+    ],
+    out: [
+      { file: 'panel-1600.webp', fmt: 'webp', q: 0.9 },
+      { file: 'panel-800.webp', fmt: 'webp', q: 0.88, w: 800 },
+    ],
+  },
+  // 手冊第一章的配圖（12/04 21:37 哲宇：「這裡都沒有圖，幫我穿插適合可以用的」）
+  // 同一塊 4×4 斜看：釉的反光、凸線的厚度
+  {
+    key: 'panel-oblique',
+    cols: PANEL.w,
+    rows: PANEL.h,
+    ppt: 640,
+    seg: 256,
+    gap: 1.6,
+    grout: true,
+    shadow: 300,
+    map: 4096,
+    w: 2400,
+    h: 1500,
+    tex: 'panel',
+    whole: true,
+    height: 'panel-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 24,
+        pos: [-150, 230, 330],
+        look: [20, -10, 20],
+        vp: [0, 0, 2400, 1500],
+      },
+    ],
+    out: [{ file: 'panel-oblique.webp', fmt: 'webp', q: 0.88, w: 1600 }],
+  },
+  // 四片磚交會的那一朵：從牆上截 2×2，正交只取交會處
+  {
+    key: 'junction',
+    cols: JUNCTION.w,
+    rows: JUNCTION.h,
+    ppt: 1024,
+    seg: 256,
+    gap: 1.6,
+    grout: true,
+    shadow: 200,
+    map: 4096,
+    w: 1400,
+    h: 1400,
+    tex: 'junction',
+    whole: true,
+    height: 'junction-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        ortho: [68, 68],
+        pos: [0, 600, 0],
+        up: [0, 0, -1],
+        look: [0, 0, 0],
+        near: 100,
+        far: 1200,
+        vp: [0, 0, 1400, 1400],
+      },
+    ],
+    out: [{ file: 'junction.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 釉面的瑕疵特寫（12/04 21:4x 哲宇：「釉面上的瑕疵 -> 這個可以有特寫」）：交會處右上那片奶白磚，開片、鐵點、積釉
+  {
+    key: 'flaw',
+    cols: 1,
+    rows: 1,
+    ppt: 3072,
+    seg: 768,
+    gap: 0,
+    grout: false,
+    shadow: 110,
+    map: 4096,
+    w: 1600,
+    h: 1200,
+    tex: 'flaw',
+    whole: true,
+    height: 'flaw-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 15,
+        pos: [11, 40, 64],
+        look: [-19, 0, 15],
+        vp: [0, 0, 1600, 1200],
+      },
+    ],
+    out: [{ file: 'flaw.webp', fmt: 'webp', q: 0.9 }],
+  },
+  // 《島嶼釉記》牆上的 8 × 6，跟 panel-oblique 同方向、拉遠一倍
+  // （12/04 21:49 哲宇看整面牆低角度那張：「顏色怪怪的」→ 整面牆的貼圖每片只有 320 px、低角度又把柔光箱整片反白；改截一塊、每片 640 px，跟 panel 一樣；512 時深色釉上會冒白色細點）
+  {
+    key: 'field',
+    cols: FIELD.w,
+    rows: FIELD.h,
+    ppt: 640,
+    seg: 128,
+    gap: 1.6,
+    grout: true,
+    shadow: 500,
+    map: 4096,
+    w: 3600,
+    h: 2250,
+    tex: 'field',
+    whole: true,
+    height: 'field-height',
+    line: glaze(CREAM),
+    ...MAT,
+    cams: [
+      {
+        fov: 24,
+        pos: [-300, 470, 660],
+        look: [40, -10, 40],
+        near: 300, // 預設 near 1 在距離上千時深度精度不夠，釉層與坯體打架成白點
+        far: 2000,
+        vp: [0, 0, 3600, 2250],
+      },
+    ],
+    out: [{ file: 'field.webp', fmt: 'webp', q: 0.88, w: 1600 }],
   },
 ];
 // 主題磚（12/04 15:57 哲宇：「先把首頁的十三大主題，每個主題各燒一塊方形的花磚給他們」）
@@ -620,3 +778,9 @@ for (const s of CATEGORY_ORDER)
     categoryBlock(s, { cols: 8, rows: 4, margin: 1, mode, ppt: 400 }),
   );
 console.log(`同色系的牆貼圖 ${CATEGORY_ORDER.length * 3} 張`);
+// 手冊第一章的 4×4：一樣放最後（理由同上），從同一面牆截 PANEL 那一塊
+blockTex('panel', (mode) => bigWall({ ...PANEL, mode, ppt: 640 }));
+console.log('手冊第一章 4×4 貼圖 3 張');
+blockTex('junction', (mode) => bigWall({ ...JUNCTION, mode, ppt: 1024 }));
+blockTex('flaw', (mode) => bigWall({ ...FLAW, mode, ppt: 2048 }));
+blockTex('field', (mode) => bigWall({ ...FIELD, mode, ppt: 640 }));

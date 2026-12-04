@@ -309,5 +309,35 @@
     "ms": 10087,
     "stats": null,
     "files": ["home-green.webp"]
+  },
+  "panel": {
+    "hash": "1047fb34599df248",
+    "ms": 4530,
+    "stats": null,
+    "files": ["panel-1600.webp", "panel-800.webp"]
+  },
+  "panel-oblique": {
+    "hash": "b573878f98b5f727",
+    "ms": 4507,
+    "stats": null,
+    "files": ["panel-oblique.webp"]
+  },
+  "junction": {
+    "hash": "e6be6713cd0e3912",
+    "ms": 2731,
+    "stats": null,
+    "files": ["junction.webp"]
+  },
+  "flaw": {
+    "hash": "3ad7cc4bbcf89ac2",
+    "ms": 5903,
+    "stats": null,
+    "files": ["flaw.webp"]
+  },
+  "field": {
+    "hash": "df36566f63f792d8",
+    "ms": 13510,
+    "stats": null,
+    "files": ["field.webp"]
   }
 }

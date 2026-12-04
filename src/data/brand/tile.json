@@ -480,6 +480,36 @@
       "w": 2700,
       "h": 900
     },
+    "panel-1600": {
+      "src": "/brand/tile/render/panel-1600.webp",
+      "w": 1600,
+      "h": 1600
+    },
+    "panel-800": {
+      "src": "/brand/tile/render/panel-800.webp",
+      "w": 800,
+      "h": 800
+    },
+    "panel-oblique": {
+      "src": "/brand/tile/render/panel-oblique.webp",
+      "w": 1600,
+      "h": 1000
+    },
+    "junction": {
+      "src": "/brand/tile/render/junction.webp",
+      "w": 1400,
+      "h": 1400
+    },
+    "flaw": {
+      "src": "/brand/tile/render/flaw.webp",
+      "w": 1600,
+      "h": 1200
+    },
+    "field": {
+      "src": "/brand/tile/render/field.webp",
+      "w": 1600,
+      "h": 1000
+    },
     "cat-history": {
       "src": "/brand/tile/render/cat-history.webp",
       "w": 512,
