@@ -49,55 +49,32 @@ function coin(id, r, o = {}) {
     mid = tone(ZHUAN, 0.48, 1.8),
     lite = tone(BUTTER, 0.76, 2.2);
   const ringR = r * 0.84, // 外環內緣
-    coreR = r * 0.5; // 方孔外的小圓
-  // 雲紋：三瓣如意頭，指向外
-  const s = r * 0.066;
-  const cloud =
-    `M${f1(-3 * s)} ${f1(1.2 * s)}C${f1(-5.4 * s)} ${f1(1.2 * s)} ${f1(-5.4 * s)} ${f1(-2.6 * s)} ${f1(-2.6 * s)} ${f1(-2.6 * s)}` +
-    `C${f1(-2.2 * s)} ${f1(-5.4 * s)} ${f1(2.2 * s)} ${f1(-5.4 * s)} ${f1(2.6 * s)} ${f1(-2.6 * s)}` +
-    `C${f1(5.4 * s)} ${f1(-2.6 * s)} ${f1(5.4 * s)} ${f1(1.2 * s)} ${f1(3 * s)} ${f1(1.2 * s)}Z`;
-  const clouds = [45, 135, 225, 315]
-    .map((a) =>
-      G(
-        `rotate(${a}) translate(0 ${f1(-r * 0.655)})`,
-        fill(cloud, mid, { w: W_FINE }) +
-          fill(circle(s * 1.1, 0, -s * 0.9), lite, { nl: true }),
-      ),
-    )
-    .join('');
-  // 對角四顆珠（有凸線）
-  const gems = [0, 90, 180, 270]
-    .map((a) => {
-      const x = Math.cos((a * Math.PI) / 180) * r * 0.65,
-        y = Math.sin((a * Math.PI) / 180) * r * 0.65;
-      return fill(circle(r * 0.075, x, y), lite, { w: W_FINE });
-    })
-    .join('');
-  // 外緣珠圈
-  let beads = '';
-  if (o.beads) {
-    const n = 18;
-    for (let i = 0; i < n; i++) {
-      const a = (i / n) * Math.PI * 2;
-      beads += fill(
-        circle(r * 0.038, Math.cos(a) * r * 0.9, Math.sin(a) * r * 0.9),
-        lite,
-        { nl: true },
-      );
-    }
-  }
+    coreR = r * 0.46; // 方孔外的小圓
   const hi = `M${f1(-r * 0.62)} ${f1(-r * 0.35)}A${f1(r * 0.7)} ${f1(r * 0.7)} 0 0 1 ${f1(-r * 0.2)} ${f1(-r * 0.68)}L${f1(-r * 0.12)} ${f1(-r * 0.6)}A${f1(r * 0.6)} ${f1(r * 0.6)} 0 0 0 ${f1(-r * 0.54)} ${f1(-r * 0.3)}Z`;
+  const bosses = o.bosses
+    ? [45, 135, 225, 315]
+        .map((a) => {
+          const x = Math.cos((a * Math.PI) / 180) * r * 0.68,
+            y = Math.sin((a * Math.PI) / 180) * r * 0.68;
+          return (
+            fill(circle(r * 0.085, x, y), tone(BUTTER, 0.5, 2.2), {
+              w: W_FINE,
+            }) +
+            fill(circle(r * 0.03, x - r * 0.02, y - r * 0.025), lite, {
+              nl: true,
+            })
+          );
+        })
+        .join('')
+    : '';
   return (
     defs(rimG, faceG) +
     fill(circle(r), url(id + 'r')) +
     fill(circle(ringR), url(id + 'f'), { w: W_FINE }) +
-    beads +
-    clouds +
-    gems +
-    fill(circle(coreR), dark, { w: W_FINE }) +
-    fill(sq(r * 0.36), tone(BUTTER, 0.6, 1.8), { w: W_FINE }) +
-    fill(sq(r * 0.25), tone(KULIAN, 0.2, 0.9), { w: W_FINE }) +
-    fill(hi, lite, { nl: true })
+    fill(circle(coreR), tone(BUTTER, 0.7, 2.2), { w: W_FINE }) +
+    fill(hi, lite, { nl: true }) +
+    bosses +
+    fill(sq(r * 0.25), tone(KULIAN, 0.2, 0.9), { w: W_FINE })
   );
 }
 
@@ -141,13 +118,13 @@ function draw() {
       pow: 0.7,
     });
   const left = G('translate(-18 10) rotate(-16)', coin('eco-a', 14.5));
-  const right = G(
-    'translate(19 9) rotate(14)',
-    coin('eco-b', 14, { beads: true }),
+  const right = G('translate(19 9) rotate(14)', coin('eco-b', 14));
+  const front = G(
+    'translate(0 -3) rotate(3)',
+    coin('eco-c', 17.5, { bosses: true }),
   );
-  const front = G('translate(0 -3) rotate(3)', coin('eco-c', 17.5));
   // 繩：從結往下，兩股進錢孔上緣；孔下緣兩股出來，收到蝴蝶結
-  const top = along([0, -25], [0, -14], [0, -3.2], () => 1.0);
+  const top = along([0, -27], [0, -2], [0, 21], () => 1.0);
 
   const knot =
     loop(-6.5, -33, 4.6, 2.8, -28, red, redD) +
@@ -181,10 +158,10 @@ function draw() {
     fill(ellipseD(2.2, 1.7, 0, 24.2), red, { w: W_FINE });
   return (
     leaves +
+    fill(ring2(top), red, { w: W_FINE }) +
     left +
     right +
     front +
-    fill(ring2(top), red, { w: W_FINE }) +
     knot +
     tassel +
     G('translate(0 20.5)', bow(0.62, red, redD, { tailL: 3, tailR: 3 }))

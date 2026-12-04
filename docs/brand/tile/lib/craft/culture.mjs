@@ -143,73 +143,115 @@ function draw() {
 
   // ── 屋簷下紅色橫枋 ──
   const eave =
-    fill(rect(-26, -1.6, 26, 1.8), redD, { w: W_FINE }) +
+    fill(rect(-26, -0.4, 26, 3), redD, { w: W_FINE }) +
     [-20, -10, 0, 10, 20]
-      .map((x) => fill(circle(0.9, x, 0.1), gold, { nl: true }))
+      .map((x) => fill(circle(0.9, x, 1.3), gold, { nl: true }))
       .join('');
 
-  // ── 主屋頂：一面寬大的屋面，簷口先垂再往上一翹 ──
+  // ── 屋頂：一整面深而微凹的屋面，屋脊就是屋面的上緣，兩端分岔上翹成燕尾 ──
+  const yTop = (x) => -13.2 - 0.0077 * x * x;
+  const yEave = (x) => 1.8 - 0.0037 * x * x;
   const roofD =
-    'M-14 -9.6L14 -9.6C21 -8.4 27 -5.8 33 -2.4C31.6 -1 30 0.4 26.4 0C24 -0.6 22 -1.5 19 -1.6L-19 -1.6C-22 -1.5 -24 -0.6 -26.4 0C-30 0.4 -31.6 -1 -33 -2.4C-27 -5.8 -21 -8.4 -14 -9.6Z';
-  const ribs = [-11.4, -7.6, -3.8, 0, 3.8, 7.6, 11.4]
-    .map((t, i) => {
-      const b = t * 2.3;
-      const wt = 1.9;
-      const wb = 4.2;
-      const c = i % 2 ? teal(0.46, 1.8) : teal(0.62, 1.8);
+    'M26.5 -18.6C28.5 -13 31 -7 33.4 -3.4C32 -1.4 30 0 26 0.2C20 0.2 14 1.8 0 1.8C-14 1.8 -20 0.2 -26 0.2C-30 0 -32 -1.4 -33.4 -3.4C-31 -7 -28.5 -13 -26.5 -18.6C-20 -14.8 -10 -13.2 0 -13.2C10 -13.2 20 -14.8 26.5 -18.6Z';
+  const bands = [-13.5, -9, -4.5, 0, 4.5, 9]
+    .map((a, i) => {
+      const b = a + 4.5;
+      const a2 = a * 2.1;
+      const b2 = b * 2.1;
+      const c = i % 2 ? teal(0.46, 1.8) : teal(0.64, 1.8);
       return fill(
-        `M${f1(t - wt)} -9.6C${f1((t + b) / 2 - 2.6)} -7 ${f1(b - wb)} -4.4 ${f1(b - wb)} -1.6L${f1(b + wb)} -1.6C${f1(b + wb)} -4.4 ${f1((t + b) / 2 + 2.6)} -7 ${f1(t + wt)} -9.6Z`,
+        `M${f1(a)} ${f1(yTop(a) + 1)}L${f1(b)} ${f1(yTop(b) + 1)}Q${f1((b + b2) / 2 - 0.8)} -6 ${f1(b2)} ${f1(yEave(b2))}L${f1(a2)} ${f1(yEave(a2))}Q${f1((a + a2) / 2 + 0.8)} -6 ${f1(a)} ${f1(yTop(a) + 1)}Z`,
         c,
         { w: W_FINE },
       );
     })
     .join('');
   const roof =
-    fill(roofD, url('cul-roof'), { w: 0 }) + ribs + line(roofD, W_EDGE);
+    fill(roofD, url('cul-roof'), { w: 0 }) + bands + line(roofD, W_EDGE);
 
-  // ── 屋脊：長長一條，兩端一路上揚捲成燕尾，翹到屋脊之上 ──
-  const ridgeD =
-    'M-35.5 -25C-36.5 -17 -30 -10.5 -15 -9.8L15 -9.8C30 -10.5 36.5 -17 35.5 -25C33 -22 30.4 -19 22 -16.4C14 -14.8 -14 -14.8 -22 -16.4C-30.4 -19 -33 -22 -35.5 -25Z';
-  const ridge = fill(ridgeD, url('cul-ridge'), { w: W_EDGE });
-  const tails = [-1, 1]
+  // 屋脊帶（貼在屋面上緣）＋燕尾：每端分成兩叉
+  const segs = [
+    [
+      [10, -17.2],
+      [19, -18.2],
+      [25, -20.5],
+    ],
+    [
+      [28.5, -22],
+      [31.5, -23],
+      [33.8, -25.4],
+    ],
+    [
+      [33, -24.2],
+      [32.2, -23.4],
+      [32.4, -22.4],
+    ],
+    [
+      [31, -23.2],
+      [29.8, -23.8],
+      [28.6, -23.6],
+    ],
+    [
+      [29.4, -21.4],
+      [28, -19],
+      [25, -17.4],
+    ],
+    [
+      [19, -14.6],
+      [10, -13.2],
+      [0, -13.2],
+    ],
+  ];
+  const starts = [[0, -17.2]];
+  segs.forEach((sg) => starts.push(sg[2]));
+  const P = (p) => `${f1(p[0])} ${f1(p[1])}`;
+  let rd =
+    `M0 -17.2` +
+    segs.map(([c1, c2, e]) => `C${P(c1)} ${P(c2)} ${P(e)}`).join('');
+  for (let i = segs.length - 1; i >= 0; i--) {
+    const [c1, c2] = segs[i];
+    const m = (p) => [-p[0], p[1]];
+    rd += `C${P(m(c2))} ${P(m(c1))} ${P(m(starts[i]))}`;
+  }
+  rd += 'Z';
+  const ridge = fill(rd, url('cul-ridge'), { w: W_EDGE });
+  const curls = [-1, 1]
     .map((k) =>
       G(
         `scale(${k} 1)`,
-        fill(circle(1.7, 34.2, -23.4), gold, { w: W_FINE }) +
-          fill(
-            'M30.6 -19.6C32.4 -21.8 31.6 -24 29.6 -25C29.6 -23 29.2 -21.4 27.6 -19Z',
-            gold,
-            { w: W_FINE },
-          ),
+        fill(circle(1.4, 33.6, -25.2), gold, { w: W_FINE }) +
+          fill(circle(1.0, 28.6, -23.4), gold, { w: W_FINE }),
       ),
     )
     .join('');
   const ridgeTop =
     fill(
-      'M-4.4 -14.6C-4.4 -17.4 -1.6 -17.6 0 -19.2C1.6 -17.6 4.4 -17.4 4.4 -14.6Z',
+      'M-3.4 -16.6C-3.4 -19 -1.4 -19 0 -20.4C1.4 -19 3.4 -19 3.4 -16.6Z',
       tone(JIUCHONG, 0.6, 1.5),
       { w: W_FINE },
-    ) + fill(circle(2.1, 0, -20.4), gold, { w: W_FINE });
+    ) + fill(circle(2.0, 0, -21.4), gold, { w: W_FINE });
 
   const body =
-    base +
-    wall +
-    sidePanel(-13) +
-    sidePanel(13) +
-    door +
-    [-17.5, -8.5, 8.5, 17.5].map(pillar).join('') +
-    lantern(-13) +
-    lantern(13) +
+    G(
+      'translate(0 1.5) scale(1 0.8) translate(0 -1.5)',
+      base +
+        wall +
+        sidePanel(-13) +
+        sidePanel(13) +
+        door +
+        [-17.5, -8.5, 8.5, 17.5].map(pillar).join(''),
+    ) +
+    G('translate(0 -1.3)', lantern(-13) + lantern(13)) +
     eave +
     roof +
     ridge +
-    tails +
+    curls +
     ridgeTop;
   return (
     g +
-    G('translate(2.5 -4)', sprig(1)) +
-    G('translate(-2.5 -4)', sprig(-1)) +
-    G('translate(0 -5)', body)
+    G('translate(2.5 -5)', sprig(1)) +
+    G('translate(-2.5 -5)', sprig(-1)) +
+    G('translate(0 -1.5)', body)
   );
 }
 
