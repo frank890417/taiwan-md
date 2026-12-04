@@ -250,21 +250,21 @@
       "name": "歷史",
       "motif": "卷軸",
       "glaze": "紅磚",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "geography",
       "name": "地理",
-      "motif": "等高線",
+      "motif": "等高線（山）",
       "glaze": "相思",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "culture",
       "name": "文化",
       "motif": "廟",
       "glaze": "九重葛",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "food",
@@ -278,7 +278,7 @@
       "name": "藝術",
       "motif": "調色盤",
       "glaze": "九重葛",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "music",
@@ -290,9 +290,9 @@
     {
       "slug": "technology",
       "name": "科技",
-      "motif": "晶片",
+      "motif": "晶片、蝴蝶蘭",
       "glaze": "苦楝",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "nature",
@@ -306,35 +306,35 @@
       "name": "人物",
       "motif": "側臉浮雕",
       "glaze": "藍鵲",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "society",
       "name": "社會",
       "motif": "圍成一圈",
       "glaze": "藍鵲",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "economy",
       "name": "經濟",
       "motif": "古錢",
       "glaze": "苦楝",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "lifestyle",
       "name": "生活",
       "motif": "機車",
       "glaze": "奶油黃",
-      "round": 1
+      "round": 2
     },
     {
       "slug": "politics",
       "name": "政治",
       "motif": "票匭",
       "glaze": "紅磚",
-      "round": 1
+      "round": 2
     }
   ],
   "wall": {

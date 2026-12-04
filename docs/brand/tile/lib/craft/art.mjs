@@ -1,4 +1,6 @@
-// 主題磚第二輪：藝術＝調色盤，後面交叉兩枝筆（竹桿、銅箍、筆鋒蘸色），上方一枝梅。
+// 《萬花磚》Myriad Tiles v1.0 · © 2026 吳哲宇（Che-Yu Wu），與 Taiwan.md 共生創作。
+// Taiwan.md 專案範圍內自由使用，範圍外請先聯繫作者。完整聲明：docs/brand/tile/NOTICE.md
+// 藝術：調色盤（金黃木板、拇指孔、八塊凸起的亮釉顏料），後面三枝竹桿筆，左側一枝梅。照 Gemini 參考圖的畫法。
 import {
   K,
   G,
@@ -12,16 +14,19 @@ import {
   ellipseD,
   leafAt,
   plum,
+  bow,
   along,
   ring2,
+  half,
   f1,
+  W_EDGE,
   W_FINE,
 } from '../ornament.mjs';
 const { tone, QING, LANQUE, JIUCHONG, XIANGSI, KULIAN, ZHUAN, BUTTER, CREAM } =
   K;
 
-// 不規則顏料塊：極座標加起伏，Catmull-Rom 轉貝茲
-function blob(cx, cy, r, seed = 0, n = 7, wob = 0.18) {
+// 不規則顏料塊
+function blob(cx, cy, r, seed = 0, n = 7, wob = 0.2) {
   const P = [];
   for (let i = 0; i < n; i++) {
     const a = (i / n) * Math.PI * 2;
@@ -44,233 +49,206 @@ function blob(cx, cy, r, seed = 0, n = 7, wob = 0.18) {
 
 function draw() {
   const dabs = [
-    ['xs', ZHUAN, 0.6, 1.5],
-    ['bt', BUTTER, 0.88, 1.3],
-    ['lq', LANQUE, 0.52, 1.5],
-    ['qg', XIANGSI, 0.62, 1.6],
-    ['jc', KULIAN, 0.5, 1.4],
-    ['cr', JIUCHONG, 0.62, 1.5],
+    ['a', QING, 0.56, 2],
+    ['b', LANQUE, 0.46, 2],
+    ['c', JIUCHONG, 0.54, 2],
+    ['d', BUTTER, 0.9, 2],
+    ['e', XIANGSI, 0.54, 2],
+    ['f', KULIAN, 0.46, 2],
   ];
   const g = defs(
     lgrad(
       'art-wood',
       [-26, -20, 26, 22],
       [
-        [0, tone(ZHUAN, 0.72, 1.1)],
-        [0.45, tone(ZHUAN, 0.82, 0.8)],
-        [1, tone(ZHUAN, 0.58, 1.3)],
+        [0, tone(ZHUAN, 0.68, 2)],
+        [0.45, tone(ZHUAN, 0.58, 2)],
+        [1, tone(ZHUAN, 0.4, 2)],
       ],
     ),
     lgrad(
       'art-bam',
-      [0, -2.6, 0, 2.6],
+      [0, -2.2, 0, 2.2],
       [
-        [0, tone(XIANGSI, 0.66, 1.1)],
-        [0.35, tone(XIANGSI, 0.84, 0.7)],
-        [1, tone(XIANGSI, 0.44, 1.1)],
+        [0, tone(BUTTER, 0.78, 1.4)],
+        [0.35, tone(BUTTER, 0.9, 0.9)],
+        [1, tone(ZHUAN, 0.52, 1.4)],
+      ],
+    ),
+    lgrad(
+      'art-node',
+      [0, -2.2, 0, 2.2],
+      [
+        [0, tone(ZHUAN, 0.58, 1.5)],
+        [1, tone(ZHUAN, 0.4, 1.3)],
       ],
     ),
     lgrad(
       'art-fer',
-      [0, -2.4, 0, 2.4],
+      [0, -2.2, 0, 2.2],
       [
-        [0, tone(BUTTER, 0.9, 1.1)],
-        [0.4, tone(BUTTER, 0.78, 1.3)],
-        [1, tone(ZHUAN, 0.5, 1)],
+        [0, CREAM],
+        [0.5, tone(BUTTER, 0.9, 0.6)],
+        [1, tone(ZHUAN, 0.6, 1)],
       ],
     ),
     lgrad(
       'art-bri',
-      [0, -3, 0, 3],
+      [0, -2.6, 0, 2.6],
       [
-        [0, CREAM],
-        [0.55, tone(BUTTER, 0.9, 0.5)],
-        [1, tone(ZHUAN, 0.58, 0.8)],
+        [0, tone(ZHUAN, 0.34, 1)],
+        [0.4, tone(ZHUAN, 0.22, 0.7)],
+        [1, tone(ZHUAN, 0.14, 0.5)],
       ],
     ),
     rgrad(
       'art-pl',
       [0, 0, 6],
       [
-        [0, tone(JIUCHONG, 0.74, 0.7)],
-        [0.55, tone(JIUCHONG, 0.88, 0.4)],
+        [0, tone(JIUCHONG, 0.74, 1.2)],
+        [0.55, tone(JIUCHONG, 0.88, 0.7)],
         [1, CREAM],
+      ],
+    ),
+    rgrad(
+      'art-hole',
+      [0, 0, 4],
+      [
+        [0, tone(JIUCHONG, 0.3, 1.6)],
+        [1, tone(JIUCHONG, 0.42, 1.8)],
       ],
     ),
     ...dabs.map(([id, fam, L, cm]) =>
       rgrad(
         'art-d' + id,
-        [-0.8, -1, 4.6, -1.4, -1.6],
+        [-0.8, -1, 5, -1.4, -1.6],
         [
           [0, tone(fam, Math.min(0.92, L + 0.2), cm * 0.6)],
-          [0.6, tone(fam, L, cm)],
+          [0.55, tone(fam, L, cm)],
           [1, tone(fam, L - 0.14, cm)],
         ],
       ),
     ),
   );
-  const woodDark = tone(ZHUAN, 0.34, 0.9),
-    woodMid = tone(ZHUAN, 0.5, 0.9);
 
-  // 筆：局部座標沿 +x，從筆尾（0）到筆尖（L）
-  const brush = (x, y, ang, L, tipFam, tipL, o = {}) => {
-    const hEnd = L * 0.64,
-      fEnd = hEnd + 6,
-      tip = L;
-    const nodes = [hEnd * 0.28, hEnd * 0.56, hEnd * 0.84]
+  // 筆：局部座標沿 +x，筆尾 0，筆尖 L
+  const brush = (x, y, ang, L, o = {}) => {
+    const hEnd = L * 0.7,
+      fEnd = hEnd + 6;
+    const tipless = o.tipless;
+    const nodes = [0.22, 0.5, 0.78]
       .map((p) =>
         fill(
-          `M${f1(p - 0.7)} -2.45H${f1(p + 0.7)}V2.45H${f1(p - 0.7)}Z`,
-          tone(XIANGSI, 0.36, 1),
+          `M${f1(hEnd * p - 1.3)} -2.3H${f1(hEnd * p + 1.3)}V2.3H${f1(hEnd * p - 1.3)}Z`,
+          url('art-node'),
           { w: W_FINE },
         ),
       )
       .join('');
     const handle =
       fill(
-        `M2 -1.9C0.2 -1.9 -0.6 1.9 2 1.9L${f1(hEnd)} 2.5V-2.5Z`,
+        `M1.5 -2C-0.2 -2 -0.8 2 1.5 2L${f1(hEnd)} 2.4V-2.4Z`,
         url('art-bam'),
-        { w: 0.8 },
+        { w: W_EDGE },
       ) + nodes;
-    const ferrule =
-      fill(`M${f1(hEnd)} -2.5H${f1(fEnd)}V2.5H${f1(hEnd)}Z`, url('art-fer'), {
-        w: W_FINE,
-      }) +
-      fill(
-        `M${f1(hEnd + 1.5)} -2.5H${f1(hEnd + 2.2)}V2.5H${f1(hEnd + 1.5)}Z`,
-        tone(ZHUAN, 0.5, 0.5),
-        { nl: true },
-      ) +
-      fill(
-        `M${f1(hEnd + 4)} -2.5H${f1(hEnd + 4.6)}V2.5H${f1(hEnd + 4)}Z`,
-        tone(ZHUAN, 0.5, 0.5),
-        { nl: true },
-      );
-    const bw = fEnd;
-    const bristle = fill(
-      `M${f1(bw)} -2.5C${f1(bw + 7)} -4.4 ${f1(tip - 5)} -3 ${f1(tip)} 0C${f1(tip - 5)} 3 ${f1(bw + 7)} 4.4 ${f1(bw)} 2.5Z`,
-      url('art-bri'),
-      { w: 0.8 },
+    if (tipless) return G(`translate(${x} ${y}) rotate(${ang})`, handle);
+    const ferrule = fill(
+      `M${f1(hEnd)} -2.4H${f1(fEnd)}V2.4H${f1(hEnd)}Z`,
+      url('art-fer'),
+      { w: W_FINE },
     );
-    const loaded =
-      fill(
-        `M${f1(tip - 9)} -3.6C${f1(tip - 7)} -3.4 ${f1(tip - 5)} -3 ${f1(tip)} 0C${f1(tip - 5)} 3 ${f1(tip - 7)} 3.4 ${f1(tip - 9)} 3.7C${f1(tip - 7.4)} 1 ${f1(tip - 7.6)} -1.4 ${f1(tip - 9)} -3.6Z`,
-        tone(tipFam, tipL, 1.5),
-        { nl: true },
-      ) +
-      fill(
-        `M${f1(tip - 8)} -2.2C${f1(tip - 6.6)} -2.4 ${f1(tip - 5.6)} -1.8 ${f1(tip - 5)} -1.2C${f1(tip - 6.4)} -1.5 ${f1(tip - 7.2)} -1.4 ${f1(tip - 8)} -2.2Z`,
-        tone(tipFam, Math.min(0.9, tipL + 0.2), 0.7),
-        { nl: true },
-      );
+    const tip = L;
+    const bristle = fill(
+      `M${f1(fEnd)} -2.4C${f1(fEnd + 5)} -4.2 ${f1(tip - 4)} -3 ${f1(tip)} 0C${f1(tip - 4)} 3 ${f1(fEnd + 5)} 4.2 ${f1(fEnd)} 2.4Z`,
+      url('art-bri'),
+      { w: W_EDGE },
+    );
+    const sheen = fill(
+      `M${f1(fEnd + 3)} -2.4C${f1(fEnd + 7)} -3.2 ${f1(tip - 8)} -2.4 ${f1(tip - 5)} -1.4C${f1(tip - 9)} -1.6 ${f1(fEnd + 7)} -1.6 ${f1(fEnd + 3)} -1.5Z`,
+      tone(ZHUAN, 0.6, 0.8),
+      { nl: true },
+    );
     return G(
-      `translate(${x} ${y}) rotate(${ang}) scale(1 1.38)`,
-      handle + ferrule + bristle + loaded,
+      `translate(${x} ${y}) rotate(${ang})`,
+      handle + ferrule + bristle + sheen,
     );
   };
 
-  // 調色盤本體
+  // 調色盤本體：外輪廓一圈，木色靠釉色漸層
   const pd =
-    'M-27 -3C-29 -16 -16 -23 -1 -22C14 -21 28 -18 30 -5C32 7 22 9 15 6C9 4 5 8 8 14C11 22 -3 26 -14 21C-25 16 -25 6 -27 -3Z';
-  const hole = ellipseD(3.4, 2.5, -14, 8.5);
+    'M-30 -4C-32 -18 -18 -25 -1 -24C16 -23 31 -19 33 -5C35 8 24 11 16 7C10 4 5 9 8 16C11 24 -4 29 -16 23C-28 18 -28 7 -30 -4Z';
+  const hole = ellipseD(4.6, 3.4, -15, 9.5);
   const board =
-    fill(pd, woodDark, { w: 0 }) +
-    G('translate(0.9 1.7)', fill(pd, woodDark, { w: 0 })) +
-    fill(pd, url('art-wood'), { w: 0.9 }) +
-    // 木紋
-    [
-      'M-21 -8C-12 -15 4 -14 14 -12C22 -11 25 -9 27 -6',
-      'M-22 2C-18 -3 -10 -5 -4 -4',
-      'M20 -1C22 2 20 4 16 3',
-      'M-6 17C0 19 6 15 8 10',
-    ]
-      .map((d, i) => line(d, 0.35))
-      .join('') +
+    fill(pd, url('art-wood'), { w: W_EDGE }) +
     fill(
-      'M-25 8C-23 17 -12 23 -3 23C4 23 9 20 8 14C7 19 0 20 -8 18C-18 15 -23 12 -25 8Z',
-      tone(ZHUAN, 0.46, 1.2),
+      'M-27 9C-25 19 -13 26 -3 25.6C5 25 11 21 9 15C8 21 0 22.4 -8 20.6C-18 18 -25 14 -27 9Z',
+      tone(ZHUAN, 0.4, 1.8),
       { nl: true },
     ) +
-    // 受光的邊
     fill(
-      'M-24 -6C-22 -16 -12 -20 -2 -19.4C-12 -18.6 -20 -13 -24 -6Z',
-      tone(BUTTER, 0.92, 0.8),
+      'M-27 -6C-25 -17 -14 -22 -3 -21.4C-14 -20.4 -22 -14 -27 -6Z',
+      tone(BUTTER, 0.92, 1),
       { nl: true },
     ) +
-    // 拇指孔
-    fill(hole, tone(ZHUAN, 0.28, 0.8), { w: 0.7 }) +
-    fill(ellipseD(2.2, 1.4, -14.4, 8.9), tone(ZHUAN, 0.18, 0.6), { nl: true });
+    fill(hole, tone(ZHUAN, 0.2, 1), { w: W_EDGE }) +
+    fill(ellipseD(1.8, 1, -16.6, 7.8), tone(ZHUAN, 0.4, 1.2), {
+      nl: true,
+    });
 
-  // 顏料塊
   const dab = (id, x, y, r, seed) =>
-    fill(blob(x + 0.5, y + 0.9, r, seed), tone(ZHUAN, 0.34, 0.9), {
-      nl: true,
-    }) +
     fill(blob(x, y, r, seed), url('art-d' + id), { w: W_FINE }) +
-    fill(ellipseD(r * 0.32, r * 0.2, x - r * 0.3, y - r * 0.42), CREAM, {
+    fill(ellipseD(r * 0.34, r * 0.2, x - r * 0.28, y - r * 0.42), CREAM, {
       nl: true,
     }) +
-    fill(circle(r * 0.1, x + r * 0.2, y - r * 0.55), CREAM, { nl: true });
-  const smear = (d, c) => fill(d, c, { nl: true });
+    fill(circle(r * 0.11, x + r * 0.28, y - r * 0.5), CREAM, { nl: true });
   const paints =
-    smear(
-      'M-18 -2C-13 -5 -8 -3 -4 0C-9 1 -14 1 -18 -2Z',
-      tone(ZHUAN, 0.6, 1.4),
-    ) +
-    smear('M-8 2C-3 0 2 3 4 6C0 6 -5 5 -8 2Z', tone(BUTTER, 0.88, 1.2)) +
-    smear('M3 -2C8 -4 14 -2 17 1C13 2 8 2 3 -2Z', tone(LANQUE, 0.6, 0.9)) +
-    smear('M9 0C13 -1 18 2 20 4C16 4 12 3 9 0Z', tone(QING, 0.7, 0.9)) +
-    dab('xs', -19, -12, 4.3, 1) +
-    dab('bt', -9, -15, 4.1, 2) +
-    dab('lq', 1.5, -15.5, 4.2, 3) +
-    dab('qg', 12, -14, 4.2, 4) +
-    dab('jc', 22, -9.5, 4, 5) +
-    dab('cr', 24, 0.5, 3.4, 6);
+    dab('a', -23, -12.5, 5.2, 1) +
+    dab('b', -11, -17, 4.8, 2) +
+    dab('c', 2, -17.5, 4.6, 3) +
+    dab('d', 14, -15.5, 5, 4) +
+    dab('e', 25, -9, 4.8, 5) +
+    dab('f', 27, 1, 3.8, 6) +
+    dab('a', 4, 9.5, 4, 7) +
+    dab('c', -3.5, 17, 4.6, 8);
 
-  const palette = G('translate(0 3) rotate(-14) scale(0.96)', board + paints);
+  const palette = G('translate(1 4) rotate(-16) scale(0.93)', board + paints);
 
-  // 一枝梅（palette 上緣後面）
+  // 梅枝：深褐實心枝（有輪廓），小五瓣梅
   const twig = (p0, c, p1, w0, w1) =>
     fill(
       ring2(along(p0, c, p1, (t) => w0 + (w1 - w0) * t)),
-      tone(ZHUAN, 0.32, 0.7),
+      tone(ZHUAN, 0.3, 0.9),
       { w: W_FINE },
     );
-  const sprig =
-    twig([-4, -14], [-9, -24], [-12, -31], 0.9, 0.4) +
-    leafAt(
-      -6,
-      -18,
-      -125,
-      10,
-      2.6,
-      tone(QING, 0.66, 0.7),
-      tone(QING, 0.44, 0.9),
-      { bend: 1, w: 0.4 },
-    ) +
-    leafAt(
-      -6,
-      -18,
-      -40,
-      10,
-      2.6,
-      tone(QING, 0.66, 0.7),
-      tone(QING, 0.44, 0.9),
-      { bend: -1, w: 0.4 },
-    ) +
+  const bloom = (x, y, r, rot) =>
     G(
-      'translate(-12 -31) scale(1.1)',
-      plum(
-        6,
-        url('art-pl'),
-        tone(JIUCHONG, 0.55, 0.8),
-        tone(BUTTER, 0.9, 0.8),
-        10,
-      ),
+      `translate(${x} ${y})`,
+      plum(r, url('art-pl'), tone(BUTTER, 0.86, 1.2), tone(ZHUAN, 0.4, 1), rot),
     );
+  const lf = (x, y, a, L) =>
+    leafAt(x, y, a, L, 2.8, tone(QING, 0.68, 1.4), tone(QING, 0.42, 1.5), {
+      bend: 1,
+    });
+  const sprig =
+    twig([-17, 2], [-30, -3], [-43, -12], 1.2, 0.5) +
+    twig([-30, -3], [-34, -8], [-35, -17], 0.9, 0.4) +
+    lf(-27, -2, -150, 9) +
+    lf(-24, 0, 35, 8) +
+    bloom(-36, -19, 6.4, 0) +
+    bloom(-45, -11, 5.2, 20) +
+    bloom(-26, -10, 4.4, 40);
 
-  const b1 = brush(37, -20, 137, 84, ZHUAN, 0.58);
-  const b2 = brush(-36, -23, 41, 78, LANQUE, 0.52);
-  return g + b2 + b1 + sprig + palette;
+  // 下方一小枝葉（調色盤下面伸出來）
+  const lowerSprig =
+    twig([-4, 20], [-8, 30], [-12, 35], 0.8, 0.4) +
+    lf(-8, 28, 150, 8) +
+    lf(-7, 27, 40, 8);
+
+  const bA = brush(22, 34, -119.6, 85);
+  const bB = brush(12, 37, -104.6, 80);
+  const bC = brush(24, -37, 118.2, 80);
+  return (
+    g + G('translate(2.6 0.8)', bC + bA + bB + lowerSprig + palette + sprig)
+  );
 }
 export default { name: '調色盤', draw };

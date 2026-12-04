@@ -1499,11 +1499,13 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <h3>十三片</h3>
             <p>
               {
-                `${CATS.filter((c) => c.round > 1)
-                  .map((c) => c.name)
-                  .join(
-                    '、',
-                  )}已經照實物花磚的畫法重畫；標「第一輪」的 ${CATS.filter((c) => c.round < 2).length} 片會照同一套畫法重畫。`
+                CATS.some((c) => c.round < 2)
+                  ? `${CATS.filter((c) => c.round > 1)
+                      .map((c) => c.name)
+                      .join(
+                        '、',
+                      )}已經照實物花磚的畫法重畫；標「第一輪」的 ${CATS.filter((c) => c.round < 2).length} 片會照同一套畫法重畫。`
+                  : '十三片都照實物花磚的畫法畫：主體畫大、彼此疊在一起，每一塊顏色都被凸線圍起來。'
               }
             </p>
           </div>
@@ -1546,9 +1548,12 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
               <li>
                 形體裡有漸層與紋理：桃子從胭脂暈到淡綠，鳳梨每一格一筆亮釉。
               </li>
-              <li>葉子一半深一半淺，邊緣有鋸齒。</li>
+              <li>葉子一半深一半淺，中間一道葉脈分開。</li>
               <li>
-                凸線只描大形體的外輪廓，細節用色塊；前面的東西蓋住後面的凸線。
+                每一塊顏色都被凸線圍起來。凸線只有兩種粗細：外輪廓跟角花一樣粗，裡面的分界細一階；前面的東西蓋住後面的凸線。
+              </li>
+              <li>
+                細節用色塊，不用細線：花瓣上的紋、顏料、珠子、繩結都是一塊一塊的釉。
               </li>
             </ol>
             <dl class="b-spec b-spec-row">
