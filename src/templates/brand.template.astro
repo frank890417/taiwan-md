@@ -452,7 +452,7 @@ const misuses = [
 
 // ── 下載 ──────────────────────────────────────────────────────────────
 // v3 花磚：渲染版 PNG 在 /brand/tile/render/，向量與 tokens 在 /brand/tile/。
-// v2 的行島與地形行檔案留在 /brand/，圖形元素章還在用。
+// v2 的地形行與標準字檔案留在 /brand/。行島標誌 12/04 起下架（哲宇 15:36 定：留作圖形元素），不再給下載。
 const downloads: string[] = I.downloads;
 type Dl = {
   href: string;
@@ -501,6 +501,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
       tdl('taiwanmd-tile-light.svg', '向量・淺'),
       tdl('taiwanmd-tile-dark.svg', '向量・深', true),
       tdl('taiwanmd-tile-mono.svg', '向量・單色'),
+      v2dl('taiwanmd-wordmark.svg', '標準字'),
     ],
   },
   {
@@ -522,14 +523,11 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
     ],
   },
   {
-    title: '行島與地形行',
-    note: '圖形元素章的地形行，與舊版行島標誌。',
+    title: '地形行',
+    note: '圖形元素，資料頁與地圖頁用。v2 的行島標誌已下架。',
     files: [
       v2dl('taiwanmd-ridge.svg', '地形行・淺底'),
       v2dl('taiwanmd-ridge-dark.svg', '地形行・深底', true),
-      v2dl('taiwanmd-mark.svg', '行島・淺底'),
-      v2dl('taiwanmd-mark-dark.svg', '行島・深底', true),
-      v2dl('taiwanmd-wordmark.svg', '標準字'),
     ],
   },
 ].map((g) => ({
@@ -1415,6 +1413,10 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
             <p>
               台灣本島切成 {I.spec.lines} 行，依真實高程抬起；北迴歸線那一行用臺灣青。
             </p>
+            <p>
+              v2 的標誌「行島」就是平放的這一張。v3
+              起標誌一律用花磚，行島只當圖形用。
+            </p>
           </div>
           <div class="b-blk-body">
             <div class="b-states">
@@ -1974,7 +1976,7 @@ const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
         <dl>
           <dt>v3.0 · {T.date}</dt>
           <dd>
-            標誌換成花磚：台灣本島嵌在中央、冰裂紋三色、四角四分之一朵玫瑰。加入釉色兩套預設、可變主視覺、花磚牆；渲染圖預先燒好再上頁面。
+            標誌換成花磚：台灣本島嵌在中央、冰裂紋三色、四角四分之一朵玫瑰。加入釉色兩套預設、可變主視覺、花磚牆；渲染圖預先燒好再上頁面。行島標誌下架，留作圖形元素（地形行）。
           </dd>
           <dt>v2.2 · 2026-10-23</dt>
           <dd>
