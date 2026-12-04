@@ -45,11 +45,16 @@ const categoryFolders: Record<string, string> = Object.fromEntries(
 const picksMemo = new Map<string, Record<string, PickArticle[]>>();
 
 /**
- * 每個分類最多兩篇精選：腳註 15 則以上（標成 featured 的 8 則以上），
+ * 每個分類最多 max 篇精選（預設兩篇；首頁書頁的延伸閱讀取三篇，2026-12-04 哲宇
+ * 「延伸閱讀可以每個有三篇」）：腳註 15 則以上（標成 featured 的 8 則以上），
  * featured 優先、再依腳註數；同一廳裡標題前四個字相同的只留一篇。
  */
-export function getHallPicks(lang: string): Record<string, PickArticle[]> {
-  const cached = picksMemo.get(lang);
+export function getHallPicks(
+  lang: string,
+  max = 2,
+): Record<string, PickArticle[]> {
+  const memoKey = `${lang}:${max}`;
+  const cached = picksMemo.get(memoKey);
   if (cached) return cached;
 
   const isZh = lang === 'zh-TW';
@@ -92,7 +97,8 @@ export function getHallPicks(lang: string): Record<string, PickArticle[]> {
         if (a.featured !== b.featured) return a.featured ? -1 : 1;
         return b.footnotes - a.footnotes;
       })
-      .slice(0, 3);
+      // 多留一篇候補，同廳去重刪掉的位置才補得回來（max=2 時跟原本的 3 一樣，其他頁不變）
+      .slice(0, max + 1);
   }
 
   // Hall-level dedup: remove near-duplicate titles across categories in same hall
@@ -106,11 +112,11 @@ export function getHallPicks(lang: string): Record<string, PickArticle[]> {
           seen.add(prefix);
           return true;
         })
-        .slice(0, 2); // max 2 per category within a hall
+        .slice(0, max); // max per category within a hall
     }
   }
 
-  picksMemo.set(lang, topPicks);
+  picksMemo.set(memoKey, topPicks);
   return topPicks;
 }
 

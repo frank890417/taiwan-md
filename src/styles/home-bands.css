@@ -41,9 +41,27 @@
 }
 
 .home-band--paper {
-  --band-bg: var(--surface-paper);
+  /* 2026-12-04 20:0x 哲宇：「這整個section 淡黃色我覺得沒有很好看 可以試試紙的材質」。
+   * 淺色的底從淡黃（--surface-paper #f8f3e8）換成偏中性的紙白，上面疊一層紙紋（multiply）；
+   * 深色沿用原本的深底，紋理照疊。紙紋：ambientCG Paper001（CC0），算法與來源見
+   * docs/brand/paper/README.md。 */
+  --band-bg: #f7f5f0;
+  background-image: url('/brand/paper/paper-grain.webp');
+  background-size: 640px auto;
+  background-blend-mode: multiply;
+  /* 扉頁的封面牆滿版（100vw）：收掉捲軸寬造成的橫向溢出 */
+  overflow-x: clip;
   /* 紙的上下緣：一條很淡的線，像書頁的邊 */
   border-block: 1px solid var(--home-rule);
+}
+
+:root[data-theme='dark'] .home-band--paper {
+  --band-bg: var(--surface-paper);
+}
+
+/* 封面牆貼齊色帶的上緣（原本上面有一段區塊間距的紙面） */
+.home-band--paper > .home-lobby {
+  margin-block-start: 0;
 }
 
 /* 夜色帶：裡面用到 token 的字（卡片外的兩顆連結）跟著換成亮色。生命體的卡片
