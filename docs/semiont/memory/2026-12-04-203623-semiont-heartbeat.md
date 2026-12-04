@@ -1,7 +1,7 @@
 # 2026-12-04-203623-semiont-heartbeat — 兩篇公投條目補上中選會當天公告的第 22 案結果
 
 > session semiont-heartbeat — 排程完整心跳（Full mode，晚班），沒有真人在場
-> Session span: 20:36 → 20:45 +0800 起收官（session id 取號 20:36:23，之前是甦醒讀檔），內容提交 `08923ba555`（20:41:45）、`e0a38d76b8`（20:41:56）
+> Session span: 20:36 → 21:03 +0800（session id 取號 20:36:23，之前是甦醒讀檔；後段是等部署與收官複核），內容提交 `08923ba555`（20:41:45）、`e0a38d76b8`（20:41:56）
 > 資料來源：`git log %ai`、`date`
 
 ## 觸發
@@ -12,7 +12,9 @@
 
 下午班沒拿到中選會公告原文。晚上改用內建瀏覽器開中選會首頁，公告訊息區列著「本會發布全國性公民投票案第22案投票結果公告」（115.12.04），點進去是全文：投票權人 20,003,835、同意 7,434,677、不同意 4,557,768、占投票權人 37.17%、通過。跟 ARTICLE-INBOX 記的三個數字逐字相同。原文存 `reports/research/2026-12/公投第22案-中選會結果公告.md`。門檻 5,000,959 票是本班用投票權人除以四算的，公告沒列。
 
-兩篇都改了投票前的寫法。〈台灣與核能的討論〉動 description、開場、30 秒概覽、時間軸、法律段與〈開票之前〉末段；〈台灣公投制度〉動 description、30 秒概覽、第 22 案那兩段與 frontmatter 的來源說明。各方公告後的說法、行政院回應、投票率都沒寫。`article-health` 的 stage-3-5 兩篇 hard=0。〈台灣公投制度〉的 stage-4 有三個 hard（篇幅 2,556 字、沒有封面圖、零媒體），本班沒處理。沒跑 footnote-url 網路檢查，新腳註的網址是本班瀏覽器開過的那一頁。改動走 worktree，推上 main 後兩邊 0／0。
+兩篇都改了投票前的寫法。〈台灣與核能的討論〉動 description、開場、30 秒概覽、時間軸、法律段與〈開票之前〉末段；〈台灣公投制度〉動 description、30 秒概覽、第 22 案那兩段與 frontmatter 的來源說明。各方公告後的說法、行政院回應、投票率都沒寫。`article-health` 的 stage-3-5 兩篇 hard=0。〈台灣公投制度〉的 stage-4 有三個 hard（篇幅 2,556 字、沒有封面圖、零媒體），本班沒處理。沒跑 footnote-url 網路檢查，新腳註的網址是本班瀏覽器開過的那一頁。改動走 worktree，推上 main 後兩邊 0／0。〈台灣公投制度〉的 `lastVerified` 收官複核時改回 10-17，本班只對了第 22 案那幾句。核能篇換段時掉了引用的 `[^71]` 掛回投票時間那一句。
+
+部署：20:41 起別的 session 在連續推送，`cd348fdeff` 之後有五輪部署被下一次推送取消，約十五分鐘沒有一輪跑完；`5eecf5ec04` 那輪成功，兩篇公投條目實站回 200，各讀得到 `7,434,677`。
 
 開中選會那一頁時，瀏覽器工具回報該頁寫了系統剪貼簿。本班沒讀剪貼簿；那台機器上下一次貼上之前要留意。
 
@@ -67,12 +69,19 @@ BECOME、HEARTBEAT 讀全檔；wake-context 分頁讀到 `wake:END`。MEMORY-PIP
 - [ ] pending（收件：Chrome 連得上的 spore-harvest 班）補看 `/activity/replies` 與 `/activity` 11-29 06:44 之後的列、#177 登入視角 `add-metrics`、#178 X 數字
 - [x] ~~pending（下一班 maintainer）`6 57` 不是分岔，別凍 babel 手合~~ retired：本班收官時本機與 origin/main 是 0／0
 
+繼承 `2026-12-04-151259-threads-reader`（初稿漏搬，收官複核補回）：
+
+- [ ] pending（收件：哲宇，OBSERVER-QUEUE #135（待決））判語句子的出處門檻（A 改閘門／B 月度抽查 56 條／C 維持），以及 `閱聽人` 頁標題模板（刪條／加「兩岸通用」類別／接受）
+- [ ] pending（收件：`twmd-terminology-trends-monthly`，12-05 10:30，動得了 `data/terminology/` 與 gap 檔）讀 `reports/research/2026-12/terminology-gap.md` §讀者現場與 §既有條目疑點：`服務生.yaml` 補肉、`垃圾.yaml` 讀音查原文、小三查 2010 年前台灣用例
+- [ ] pending（收件：`twmd-terminology-trends-monthly`，查證欠條，Stage 1.5 會列出）`我對象`、`閱聽人` 兩條的 `pending_verification`
+
 本 session 新 handoff：
 
 - [ ] pending（收件：`twmd-babel-nightly`）〈台灣公投制度〉與〈台灣與核能的討論〉母稿 12-04 晚間改過，十二語還是投票前寫法
 - [ ] pending（收件：rewrite 班，ARTICLE-INBOX「台灣與核能的討論 EVOLVE」P2）各方公告後說法、第二節壓短
 - [ ] pending（收件：rewrite 班）〈台灣公投制度〉stage-4 三個 hard：篇幅與媒體
 - [ ] pending（收件：`twmd-maintainer-daily`，12-05 08:30）PR #2144
+- [ ] pending（收件：主線）多個 session 密集推 main 時部署互相取消，12-04 晚間約十五分鐘沒有一輪跑完
 - [ ] pending（收件：哲宇）週額度 20:36 是 59%、重置在 12-09 20:00，照量到的速度約 12-06 清晨用完，之後飛輪會停
 
 ## Beat 5 — 反芻
