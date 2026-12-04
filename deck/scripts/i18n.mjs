@@ -446,9 +446,23 @@ export const generate = ({ deckDir, slideId, lang, cssExtra = '' }) => {
   const missing = new Set();
   // 頁名 data-label 會翻成英文，但原稿 CSS 有用中文頁名選頁（section[data-label*="化身"]）。
   // 每頁另存一份中文頁名 data-zh，CSS 的 [data-label…] 選擇器改指 data-zh，翻譯後照樣選得到
-  const src = fs
+  let src = fs
     .readFileSync(srcFile, 'utf8')
     .replace(/ data-label="([^"]*)"/g, (m, v) => `${m} data-zh="${v}"`);
+  // 站內連結換成該語言的頁面（i18n/<lang>.links.json：原稿片段 → 替換片段）。
+  // 在翻譯前換，網址裡的中文才不會被當成畫面文字翻掉；原稿找不到某一條就停，提醒對照表要跟著改
+  const linksFile = path.join(deckDir, 'i18n', `${lang}.links.json`);
+  if (fs.existsSync(linksFile)) {
+    for (const [from, to] of Object.entries(
+      JSON.parse(fs.readFileSync(linksFile, 'utf8')),
+    )) {
+      if (!src.includes(from))
+        throw new Error(
+          `原稿找不到連結「${from}」，i18n/${lang}.links.json 需要更新`,
+        );
+      src = src.replaceAll(from, to);
+    }
+  }
   let { output, problems } = transform(src, (key) => {
     const t = dict[key];
     if (typeof t !== 'string' || !t.trim()) {
