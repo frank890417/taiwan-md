@@ -1,37 +1,167 @@
 ---
 interface Props {
-  step: { href: string; title: string; description: string; time: string };
+  step: { href: string; title: string; description: string; image?: string };
   index: number;
+  /** 分類名與時間，例如「人物 · 10 分鐘」 */
+  meta: string;
 }
-const { step, index } = Astro.props;
+const { step, index, meta } = Astro.props;
 ---
 
+{
+  /*
+  ReadingPathStep — 書單的一列（2026-12-04 花磚識別 v3，見 ReadingPath.astro）。
+  GA 的 data-ga-section／data-ga-label 跟改版前一樣。照片直角、不設高度上限：
+  全站 img 有 max-height 400px 與 12px 圓角，這裡要明寫蓋掉。
+*/
+}
 <a
   href={step.href}
   data-ga-section="reading_path"
   data-ga-label={`step_${index + 1}`}
-  class="group relative z-[2] mb-4 grid items-center justify-center rounded-2xl border-2 border-[rgba(34,197,94,0.1)] bg-white p-6 text-inherit no-underline shadow-[0_2px_8px_rgba(22,163,74,0.08)] transition-all duration-300 [grid-template-columns:var(--step-marker-column)_var(--step-content-column)_var(--step-time-column)] [gap:var(--step-column-gap)] hover:-translate-y-1 hover:border-[rgba(34,197,94,0.25)] hover:bg-[rgba(240,253,244,0.6)] hover:shadow-[0_8px_25px_rgba(22,163,74,0.15)] max-[768px]:flex max-[768px]:flex-col max-[768px]:gap-4 max-[768px]:text-center"
+  class:list={['rp-step', { 'rp-step--plain': !step.image }]}
 >
-  <span
-    class="flex h-12 w-12 flex-shrink-0 items-center justify-center justify-self-center rounded-full bg-[image:var(--cta-nature)] text-[1.3rem] font-extrabold text-white shadow-[0_4px_12px_rgba(34,197,94,0.3)]"
-  >
-    {index + 1}
-  </span>
-  <div class="grid w-full content-center items-center gap-1 text-center">
-    <h3
-      class="m-0 font-['jf-jinxuanlatte','Noto_Sans_TC','Source_Han_Sans_TC',sans-serif] text-[1.3rem] font-bold leading-tight text-[#166534] max-[768px]:text-[1.1rem]"
-    >
-      {step.title}
-    </h3>
-    <p
-      class="m-0 text-base font-medium leading-[1.35] text-[#16a34a] max-[768px]:text-[0.9rem]"
-    >
-      {step.description}
-    </p>
+  <span class="rp-num" aria-hidden="true">{index + 1}</span>
+  <div class="rp-body">
+    <p class="rp-meta">{meta}</p>
+    <h3 class="rp-title">{step.title}</h3>
+    <p class="rp-desc">{step.description}</p>
   </div>
-  <span
-    class="min-w-[4.5rem] flex-shrink-0 whitespace-nowrap justify-self-center rounded-[20px] border border-[rgba(34,197,94,0.2)] bg-[rgba(22,163,74,0.1)] px-4 py-2 text-center text-[0.9rem] font-semibold text-[#166534]"
-  >
-    {step.time}
-  </span>
+  {
+    step.image && (
+      <span class="rp-figure">
+        <img src={step.image} alt="" loading="lazy" decoding="async" />
+      </span>
+    )
+  }
 </a>
+
+<style>
+  .rp-step {
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr) clamp(9rem, 17vw, 15rem);
+    column-gap: clamp(1rem, 2vw, 2rem);
+    align-items: start;
+    padding-block: var(--space-4);
+    border-bottom: 0;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .rp-step--plain {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+  .rp-num {
+    font-family: var(--font-quote);
+    font-size: 2.6rem;
+    font-weight: 300;
+    line-height: 1;
+    font-variant-numeric: lining-nums tabular-nums;
+    color: var(--color-ink-soft);
+    transition: color 0.2s ease;
+  }
+  .rp-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    min-width: 0;
+  }
+  .rp-meta {
+    margin: 0;
+    font-family: var(--font-interface);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.6;
+    color: var(--color-ink-soft);
+  }
+  .rp-title {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: clamp(1.15rem, 1.6vw, 1.45rem);
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--color-ink);
+    text-wrap: pretty;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color 0.2s ease;
+  }
+  .rp-desc {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    margin: 0;
+    max-width: 34em;
+    font-family: var(--font-reading);
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.75;
+    color: var(--color-ink-soft);
+  }
+  .rp-figure {
+    display: block;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--color-bg-soft);
+    /* 白底的圖（衛星那張）才看得出邊 */
+    outline: 1px solid var(--home-rule);
+    outline-offset: -1px;
+  }
+  .rp-figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+  .rp-step:hover .rp-title {
+    text-decoration-color: currentColor;
+  }
+  .rp-step:hover .rp-num {
+    color: var(--home-accent);
+  }
+  .rp-step:hover .rp-figure img {
+    transform: scale(1.03);
+  }
+  .rp-step:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 640px) {
+    .rp-step {
+      grid-template-columns: 2.25rem minmax(0, 1fr) 5.5rem;
+      column-gap: 0.9rem;
+      padding-block: 1.25rem;
+    }
+    .rp-step--plain {
+      grid-template-columns: 2.25rem minmax(0, 1fr);
+    }
+    .rp-num {
+      font-size: 1.9rem;
+    }
+    .rp-figure {
+      aspect-ratio: 1;
+    }
+    .rp-desc {
+      -webkit-line-clamp: 2;
+      font-size: 0.88rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rp-figure img,
+    .rp-title,
+    .rp-num {
+      transition: none;
+    }
+    .rp-step:hover .rp-figure img {
+      transform: none;
+    }
+  }
+</style>
