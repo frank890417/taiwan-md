@@ -250,6 +250,12 @@
     "tiles": 160,
     "kinds": 69
   },
+  "lockup": {
+    "markToCap": 1.7,
+    "gapToCap": 0.45,
+    "clearToCap": 0.5,
+    "minCapPx": 10
+  },
   "renders": {
     "mark-light": {
       "src": "/brand/tile/render/mark-light.webp",

@@ -498,6 +498,8 @@ const data = {
   },
   mold: MOLD.map(([n]) => n),
   wall: { cols: 20, rows: 8, tiles: WS.tiles ?? 160, kinds: WS.kinds ?? null },
+  // 組合比例（以標準字大寫高 X 為單位）：磚是正方形，比 v2 細長的行島矮，所以標誌高從 1.9 X 收到 1.7 X
+  lockup: { markToCap: 1.7, gapToCap: 0.45, clearToCap: 0.5, minCapPx: 10 },
   renders,
   downloads: Object.keys(VEC).concat(['taiwanmd-tile-tokens.json']),
 };

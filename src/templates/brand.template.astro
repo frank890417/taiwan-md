@@ -1,16 +1,23 @@
 ---
 /**
- * /brand — Taiwan.md 識別手冊 v2.2（2026-10-23 改版：單一家族標準字、手冊重寫成規格先行）。
+ * /brand — Taiwan.md 識別手冊 v3.0（2026-12-04：標誌換成花磚）。
  *
- * 這一頁不手寫任何幾何與色值：標誌、地形行、標準字外框、色彩 tokens 全部來自
- * src/data/brand/identity.json（由 docs/brand/source/build-identity.mjs 產生），
- * 圖示來自 src/icons/taiwan-icons.mjs。規範改了，改上游再重建，這頁跟著變。
- * 設計報告：reports/design-identity-system-2026-10-22.md（§十四是 v2.2 的審視與改版）
+ * 這一頁不手寫任何幾何與色值：
+ * - 花磚（標誌、釉色兩套預設、文法數字、渲染圖的路徑與尺寸）來自 src/data/brand/tile.json，
+ *   由 docs/brand/tile/build-brand-v3.mjs 產生；渲染圖由 docs/brand/tile/bake.mjs 預先燒好，
+ *   存在 public/brand/tile/render/，這頁只讀圖，不在瀏覽器裡跑 three.js。
+ * - 標準字外框、介面色彩 tokens、行島與地形行來自 src/data/brand/identity.json
+ *   （docs/brand/source/build-identity.mjs）。
+ * - 圖示來自 src/icons/taiwan-icons.mjs。
+ * 規範改了，改上游再重建，這頁跟著變。
  */
 import Layout from '../layouts/Layout.astro';
 import identity from '../data/brand/identity.json';
+import tile from '../data/brand/tile.json';
 import { emojiIcons, icons, iconGroups } from '../icons/taiwan-icons.mjs';
 const emojiCount = Object.keys(emojiIcons).length;
+const T = tile as any;
+const rs = (k: string) => T.renders[k] as { src: string; w: number; h: number };
 
 type Rect = { x: number; y: number; w: number; h: number; t: number };
 const I = identity as any;
@@ -125,6 +132,79 @@ const lockupSvg = ({
     : '';
   return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${LK.textX} 0)">${words}${zhp}</g>${g}</svg>`;
 };
+// v3 組合：正方形的花磚（預先渲染的 PNG）＋同一份標準字外框。
+// mode 'auto' 會放淺深兩張磚，由頁面主題決定顯示哪一張；放在固定底色上時指定 light／dark。
+const TL = T.lockup as {
+  markToCap: number;
+  gapToCap: number;
+  clearToCap: number;
+  minCapPx: number;
+};
+const tileGeo = (zh: boolean) => {
+  const X = LK.capHeight;
+  const m = TL.markToCap * X;
+  const c = TL.clearToCap * X;
+  const top0 = -X / 2 - m / 2;
+  const tx = m + TL.gapToCap * X;
+  const top = top0 - c;
+  const bottom = Math.max(top0 + m, zh ? LK.zhBaseline + X * 0.12 : 0) + c;
+  const width = tx + Math.max(LK.wordWidth, zh ? LK.zhWidth : 0) + c * 2;
+  return { X, m, c, top0, tx, top, bottom, width };
+};
+const tileLockupSvg = ({
+  zh = false,
+  mode = 'auto' as 'auto' | 'light' | 'dark' | 'flat-light' | 'flat-dark',
+  ink = 'var(--b-ink-1)',
+  acc = 'var(--b-brand)',
+  sub = 'var(--b-ink-2)',
+  px = 256,
+  guides = false,
+} = {}) => {
+  const { X, m, c, top0, tx, top, bottom, width } = tileGeo(zh);
+  const img = (k: string, cls = '') =>
+    `<image href="${rs(`mark-${k}-${px}`).src}" x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}"${cls ? ` class="${cls}"` : ''}/>`;
+  // 平塗版：整組小到磚不到 64 px 時（例如頁首）用向量，不用渲染圖
+  const flat = (k: string) =>
+    (T.vector[k] as string).replace(
+      /^<svg[^>]*>/,
+      `<svg x="0" y="${f(top0)}" width="${f(m)}" height="${f(m)}" viewBox="0 0 100 100">`,
+    );
+  const mark =
+    mode === 'auto'
+      ? img('light', 'b-tl-l') + img('dark', 'b-tl-d')
+      : mode === 'flat-light'
+        ? flat('flat32')
+        : mode === 'flat-dark'
+          ? flat('flat32dark')
+          : img(mode);
+  const words = `<use href="#b-word" style="--wi:${ink};--wa:${acc}"/>`;
+  const zhp = zh ? `<use href="#b-zh" style="--ws:${sub}"/>` : '';
+  const g = guides
+    ? `<g fill="none" stroke="var(--b-signal)" stroke-width="12" opacity=".85">
+        <rect x="${f(-c)}" y="${f(top)}" width="${f(width)}" height="${f(bottom - top)}" stroke-dasharray="36 24"/>
+        <line x1="${f(-c)}" x2="${f(width - c)}" y1="0" y2="0"/>
+        <line x1="${f(-c)}" x2="${f(width - c)}" y1="${f(-X)}" y2="${f(-X)}"/>
+        <line x1="${f(m)}" x2="${f(m)}" y1="${f(top)}" y2="${f(bottom)}"/>
+        <line x1="${f(tx)}" x2="${f(tx)}" y1="${f(top)}" y2="${f(bottom)}"/>
+      </g>`
+    : '';
+  return `<svg viewBox="${f(-c)} ${f(top)} ${f(width)} ${f(bottom - top)}" width="${f(width / 10)}" height="${f((bottom - top) / 10)}" role="img" aria-label="Taiwan.md 標誌與標準字組合">${mark}<g transform="translate(${f(tx)} 0)">${words}${zhp}</g>${g}</svg>`;
+};
+// 渲染圖：<img> 一律帶寬高，避免載入時版面跳動
+const rimg = (k: string, alt = '', lazy = true, cls = '') => {
+  const r = rs(k);
+  return `<img src="${r.src}" width="${r.w}" height="${r.h}" alt="${alt}"${lazy ? ' loading="lazy" decoding="async"' : ''}${cls ? ` class="${cls}"` : ''}/>`;
+};
+// 花磚牆滿版：渲染圖四周有一圈留白，CSS 放大 8% 裁掉；寬螢幕給 4800 寬的版本
+const wallImg = (alt: string, eager = false) =>
+  `<img class="b-wall-img" src="${rs('wall-2400').src}" srcset="${rs('wall-2400').src} 2400w, ${rs('wall-4800').src} 4800w" sizes="100vw" width="2400" height="960" alt="${alt}"${eager ? '' : ' loading="lazy" decoding="async"'}/>`;
+const PL = T.presets.light;
+const PD = T.presets.dark;
+const lockupMinPx = Math.round(
+  ((tileGeo(false).bottom - tileGeo(false).top - 2 * tileGeo(false).c) /
+    LK.capHeight) *
+    TL.minCapPx,
+);
 // 標準字單獨展示：基線、x 字高、大寫高三條線
 const wordGuideSvg = (() => {
   const cap = WM.capHeight;
@@ -219,11 +299,11 @@ const geoSvg = (() => {
 // ── 色彩 ──────────────────────────────────────────────────────────────
 const primaries = [
   { key: 'paper', name: '紙', use: '版面底色' },
-  { key: 'ink-1', name: '黑潮墨', use: '標題、內文、標誌的行' },
+  { key: 'ink-1', name: '黑潮墨', use: '標題、內文、標準字' },
   {
     key: 'brand',
     name: '臺灣青',
-    use: '北迴歸線那一行、.md、連結、焦點框',
+    use: '.md、連結、焦點框、地形行的北迴歸線',
     pms: 'Pantone 3295 C',
   },
   { key: 'signal', name: '九重葛', use: '一頁一處：勘誤、最重要的數字' },
@@ -318,51 +398,43 @@ const genes = [
   },
 ];
 
-// ── 錯誤用法 ──────────────────────────────────────────────────────────
-const recolored = markSvg(I.master)
-  .replace(
-    /<rect([^>]*)fill="var\(--b-ink-1\)"/,
-    '<rect$1fill="var(--b-signal)"',
-  )
-  .replace(/<rect([^>]*)fill="var\(--b-ink-1\)"/, '<rect$1fill="#c98a1b"');
-const centered = markSvg(
-  (I.master as Rect[]).map((r) => ({ ...r, x: islandW / 2 - r.w / 2 })),
-);
-const gradient = markSvg(I.master, {
-  ink: 'url(#b-grad)',
-  acc: 'url(#b-grad)',
-}).replace(
-  '<rect',
-  '<defs><linearGradient id="b-grad" x1="0" x2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><rect',
-);
+// ── 錯誤用法（花磚）────────────────────────────────────────────────
+const markImg = (k = 'mark-light-256', style = '') =>
+  `<img src="${rs(k).src}" width="256" height="256" alt=""${style ? ` style="${style}"` : ''}/>`;
 const misuses = [
   {
-    html: recolored,
-    t: '多畫一行顏色',
-    d: '只有北迴歸線是真實的緯線，多一行就成了裝飾。',
+    html: markImg('mark-light-256', 'filter:hue-rotate(150deg) saturate(1.8)'),
+    t: '換成表外的釉色',
+    d: '釉色只從兩套預設與文法的八種釉裡選。',
   },
   {
-    html: markSvg(I.master),
+    html: markImg(),
     cls: 'is-stretch',
     t: '拉寬或壓扁',
-    d: `高寬比 ${I.island.aspect} 是本島的真實比例。`,
+    d: '花磚是正方形。',
   },
   {
-    html: markSvg(I.master),
-    cls: 'is-round',
-    t: '改成圓頭',
-    d: '圓頭吃掉富貴角與鵝鑾鼻，看起來也像載入中的骨架。',
-  },
-  {
-    html: centered,
-    t: '置中排齊',
-    d: '每一行的位置來自海岸線，排齊就不是台灣。',
-  },
-  {
-    html: markSvg(I.master),
+    html: markImg(),
     cls: 'is-rot',
     t: '旋轉',
-    d: '行是緯線，永遠水平。',
+    d: '島永遠北方朝上。',
+  },
+  {
+    html: markImg(),
+    cls: 'is-dark',
+    t: '淺色預設放在深底',
+    d: '瓶綠的磚底在深底上看不出邊，深底改用深色預設。',
+  },
+  {
+    html: T.vector.flat32.replace('width="32" height="32"', ''),
+    t: '大尺寸用平塗版',
+    d: '平塗版只給 32 px 以下；64 px 以上用渲染版。',
+  },
+  {
+    html: markImg(),
+    cls: 'is-crop',
+    t: '裁掉四角的花',
+    d: '四角各是四分之一朵花，裁掉就拼不成牆。',
   },
   {
     html: '<span data-preserve-emoji>🇹🇼</span><span class="b-mis-word">Taiwan.md</span>',
@@ -371,88 +443,107 @@ const misuses = [
     d: 'Taiwan.md 不是政府也不是政黨。',
   },
   {
-    html: markSvg(I.master, { ink: '#ffffff', acc: '#ffffff' }),
+    html: markImg(),
     cls: 'is-busy',
     t: '直接壓在照片上',
-    d: '先加墨色遮罩到對比 4.5:1 以上。',
-  },
-  {
-    html: gradient,
-    t: '漸層或綠藍配色',
-    d: '大面積的綠或藍在台灣會被讀成政黨色。',
+    d: '花磚放在素色底上，四周留淨空。',
   },
 ];
 
 // ── 下載 ──────────────────────────────────────────────────────────────
+// v3 花磚：渲染版 PNG 在 /brand/tile/render/，向量與 tokens 在 /brand/tile/。
+// v2 的行島與地形行檔案留在 /brand/，圖形元素章還在用。
 const downloads: string[] = I.downloads;
-const dlNote: Record<string, string> = {
-  'taiwanmd-lockup.svg': '組合・淺底',
-  'taiwanmd-lockup-dark.svg': '組合・深底',
-  'taiwanmd-lockup-zh.svg': '組合＋中文・淺底',
-  'taiwanmd-lockup-zh-dark.svg': '組合＋中文・深底',
-  'taiwanmd-mark.svg': '標誌・淺底',
-  'taiwanmd-mark-dark.svg': '標誌・深底',
-  'taiwanmd-mark-mono.svg': '標誌・單色',
-  'taiwanmd-wordmark.svg': '標準字',
-  'taiwanmd-favicon-16.svg': '16 px 逐像素',
-  'taiwanmd-favicon-32.svg': '32 px 逐像素',
-  'taiwanmd-app-icon.svg': 'App 圖示',
-  'taiwanmd-app-icon-180.png': 'App 圖示 180',
-  'taiwanmd-app-icon-192.png': 'App 圖示 192',
-  'taiwanmd-app-icon-512.png': 'App 圖示 512',
-  'taiwanmd-lockup-256.png': '組合・淺底 PNG',
-  'taiwanmd-lockup-dark-256.png': '組合・深底 PNG',
-  'taiwanmd-ridge.svg': '地形行・淺底',
-  'taiwanmd-ridge-dark.svg': '地形行・深底',
-  'taiwanmd-tokens.json': '色彩 tokens',
+type Dl = {
+  href: string;
+  name: string;
+  file: string;
+  dark?: boolean;
+  json?: boolean;
 };
-const dlGroups = [
+const tdl = (file: string, name: string, dark = false): Dl => ({
+  href: `/brand/tile/${file}`,
+  name,
+  file,
+  dark,
+  json: file.endsWith('.json'),
+});
+const rdl = (k: string, name: string, dark = false): Dl => ({
+  href: rs(k).src,
+  name,
+  file: rs(k).src.split('/').pop()!,
+  dark,
+});
+const v2dl = (file: string, name: string, dark = false): Dl => ({
+  href: `/brand/${file}`,
+  name,
+  file,
+  dark,
+  json: file.endsWith('.json'),
+});
+const dlGroups: { title: string; note?: string; files: Dl[] }[] = [
   {
-    title: '組合',
+    title: '標誌・渲染版',
+    note: '64 px 以上用這一組，透明底 PNG。',
     files: [
-      'taiwanmd-lockup.svg',
-      'taiwanmd-lockup-dark.svg',
-      'taiwanmd-lockup-zh.svg',
-      'taiwanmd-lockup-zh-dark.svg',
-      'taiwanmd-lockup-256.png',
-      'taiwanmd-lockup-dark-256.png',
+      rdl('mark-light-1024', '標誌・淺 1024'),
+      rdl('mark-light-512', '標誌・淺 512'),
+      rdl('mark-light-256', '標誌・淺 256'),
+      rdl('mark-dark-1024', '標誌・深 1024', true),
+      rdl('mark-dark-512', '標誌・深 512', true),
+      rdl('mark-dark-256', '標誌・深 256', true),
     ],
   },
   {
-    title: '標誌與標準字',
+    title: '標誌・向量',
+    note: '印刷與雷射切割用；沒有釉面質感。',
     files: [
-      'taiwanmd-mark.svg',
-      'taiwanmd-mark-dark.svg',
-      'taiwanmd-mark-mono.svg',
-      'taiwanmd-wordmark.svg',
+      tdl('taiwanmd-tile-light.svg', '向量・淺'),
+      tdl('taiwanmd-tile-dark.svg', '向量・深', true),
+      tdl('taiwanmd-tile-mono.svg', '向量・單色'),
     ],
   },
   {
-    title: '小尺寸與 App',
+    title: '小尺寸',
+    note: '32 px 平塗、16 px 凍結版。',
     files: [
-      'taiwanmd-favicon-16.svg',
-      'taiwanmd-favicon-32.svg',
-      'taiwanmd-app-icon.svg',
-      'taiwanmd-app-icon-512.png',
-      'taiwanmd-app-icon-192.png',
-      'taiwanmd-app-icon-180.png',
+      tdl('taiwanmd-tile-32.svg', '32 px・淺'),
+      tdl('taiwanmd-tile-32-dark.svg', '32 px・深', true),
+      tdl('taiwanmd-tile-16.svg', '16 px・淺'),
+      tdl('taiwanmd-tile-16-dark.svg', '16 px・深', true),
     ],
   },
   {
-    title: '地形行與色彩',
+    title: '花磚牆與色彩',
     files: [
-      'taiwanmd-ridge.svg',
-      'taiwanmd-ridge-dark.svg',
-      'taiwanmd-tokens.json',
+      rdl('wall-4800', '花磚牆 4800 × 1920'),
+      tdl('taiwanmd-tile-tokens.json', '釉色 tokens'),
+      v2dl('taiwanmd-tokens.json', '介面色彩 tokens'),
     ],
   },
-].map((g) => ({ ...g, files: g.files.filter((d) => downloads.includes(d)) }));
+  {
+    title: '行島與地形行',
+    note: '圖形元素章的地形行，與舊版行島標誌。',
+    files: [
+      v2dl('taiwanmd-ridge.svg', '地形行・淺底'),
+      v2dl('taiwanmd-ridge-dark.svg', '地形行・深底', true),
+      v2dl('taiwanmd-mark.svg', '行島・淺底'),
+      v2dl('taiwanmd-mark-dark.svg', '行島・深底', true),
+      v2dl('taiwanmd-wordmark.svg', '標準字'),
+    ],
+  },
+].map((g) => ({
+  ...g,
+  files: g.files.filter(
+    (d) => !d.href.startsWith('/brand/taiwanmd-') || downloads.includes(d.file),
+  ),
+}));
 ---
 
 <Layout
   lang="zh-TW"
   title="識別手冊"
-  description="Taiwan.md 識別手冊：台灣本島依真實高程掃描成十行，北迴歸線那一行用文化部臺灣青。標誌、標準字、色彩、字體、圖示、圖形元素的規格與下載。"
+  description="Taiwan.md 識別手冊：台灣本島嵌在一片花磚中央，四角各是四分之一朵花，拼成牆才開成整朵。標誌、標準字、色彩、字體、圖示、圖形元素的規格與下載。"
   readerSettings={true}
   pageType="brand"
 >
@@ -467,17 +558,34 @@ const dlGroups = [
     <header class="b-cover">
       <div class="b-cover-bar">
         <span>Taiwan.md 識別手冊</span>
-        <span>v{I.version} · {I.date}</span>
+        <span>v{T.version} · {T.date}</span>
       </div>
       <div class="b-cover-main">
-        <div class="b-cover-text">
-          <div class="b-cover-lockup" set:html={lockupSvg({ zh: true })} />
-          <h1 class="b-cover-title">
-            台灣本島依真實高程掃描成 {I.spec.lines} 行，北迴歸線那一行用臺灣青。
-          </h1>
-        </div>
-        <div class="b-cover-ridge" set:html={ridgeSvg({ sw: 3.2 })} />
+        <div
+          class="b-cover-lockup"
+          set:html={tileLockupSvg({ zh: true, px: 512 })}
+        />
+        <h1 class="b-cover-title">
+          台灣本島嵌在一片花磚中央，四角各是四分之一朵花；磚一片片拼起來，花才開成整朵。
+        </h1>
       </div>
+      <figure class="b-plate b-cover-plate">
+        <div
+          class="b-wall"
+          set:html={wallImg(
+            `花磚牆：${T.wall.cols} × ${T.wall.rows} 共 ${T.wall.tiles} 片`,
+            true,
+          )}
+        />
+        <figcaption class="b-plate-cap">
+          <span class="b-plate-no">圖版 1</span>
+          <span
+            >花磚牆 {T.wall.cols} × {T.wall.rows}，{T.wall.tiles} 片，{
+              T.wall.kinds
+            } 種花樣</span
+          >
+        </figcaption>
+      </figure>
       <nav class="b-index" aria-label="手冊章節">
         {
           chapters.map(([id, name], i) => (
@@ -498,46 +606,64 @@ const dlGroups = [
           <div>
             <h2>標誌</h2>
             <p class="b-ch-lede">
-              行島：台灣本島切成 {I.spec.lines} 條緯線，每一條的兩端是真實的海岸線。
+              一片花磚：台灣本島在中央，四角各四分之一朵花。
             </p>
           </div>
         </header>
 
+        <figure class="b-plate b-band">
+          <div class="b-band-art">
+            <span
+              class="b-tl-l"
+              set:html={rimg('hero-light', 'Taiwan.md 花磚標誌，斜看')}
+            />
+            <span
+              class="b-tl-d"
+              set:html={rimg('hero-dark', 'Taiwan.md 花磚標誌，深色預設，斜看')}
+            />
+          </div>
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">圖版 2</span>
+            <span>標誌・淺色預設（深色模式下換深色預設）</span>
+          </figcaption>
+        </figure>
+
         <div class="b-blk">
           <div class="b-blk-label">
             <h3>構造</h3>
+            <p>形式取自日治時期台灣民宅牆面上的彩色花磚。</p>
           </div>
           <div class="b-blk-body b-split">
-            <figure class="b-fig b-fig-pad" set:html={geoSvg} />
+            <figure class="b-fig b-fig-tile">
+              <span
+                class="b-tl-l"
+                set:html={rimg('mark-light', 'Taiwan.md 花磚標誌，淺色預設')}
+              />
+              <span
+                class="b-tl-d"
+                set:html={rimg('mark-dark', 'Taiwan.md 花磚標誌，深色預設')}
+              />
+            </figure>
             <dl class="b-spec">
-              <dt>資料</dt>
+              <dt>形</dt>
               <dd>
-                Tilezen Terrain Tiles z9（約每像素 280
-                公尺）。取最大的連通陸地：{islandH} 列 × {islandW} 欄，高寬比 {
-                  I.island.aspect
-                }。
+                正方形。四角對稱，凸線圍出色塊；四片拼在一起，角上的花連成一朵。
               </dd>
-              <dt>掃描</dt>
+              <dt>島</dt>
               <dd>
-                本島高度均分 {I.spec.lines} 行，第 {tropicRow.master} 行的中心釘在北緯
-                23.4365°。兩端取該段海岸的中位數，小凹凸不會讓行抖動。
+                台灣本島的輪廓，用冰裂紋切成小格，米白、奶油黃、玫瑰三色交錯。
               </dd>
-              <dt>北迴歸線</dt>
+              <dt>四角</dt>
+              <dd>每角四分之一朵玫瑰：兩階花瓣、花心、兩片葉。</dd>
+              <dt>凸線</dt>
+              <dd>每塊色面之間都是凸起的線，釉填在線圍起來的格子裡。</dd>
+              <dt>釉面</dt>
               <dd>
-                經過嘉義與花蓮瑞穗，玉山主峰在北緯約 {
-                  peakLat
-                }°。整個標誌只有這一行用臺灣青。
-              </dd>
-              <dt>行</dt>
-              <dd>行粗為行距的 {I.spec.weight} 倍，兩端平切。</dd>
-              <dt>範圍</dt>
-              <dd>
-                只畫本島。完整的領土資料在 <a href="/taiwan-shape">台灣形狀</a
-                >。
+                釉在凸線邊緣積厚，平面有輕微起伏，帶少量正常燒製的瑕疵。起伏與瑕疵由座標決定，同一片每次渲染都一樣。
               </dd>
               <dt>原始碼</dt>
               <dd>
-                <code>docs/brand/source/</code>
+                <code>docs/brand/tile/</code>
               </dd>
             </dl>
           </div>
@@ -546,50 +672,62 @@ const dlGroups = [
         <div class="b-blk">
           <div class="b-blk-label">
             <h3>三種尺寸</h3>
-            <p>行數隨尺寸減少，北迴歸線永遠在。</p>
+            <p>小到看不出釉面與四角的花，就換平塗版；16 px 另外凍結一版。</p>
           </div>
           <div class="b-blk-body">
-            <div class="b-sizes">
+            <div class="b-sizes b-sizes-tile">
               <figure>
-                <div class="b-fig b-size" set:html={markSvg(I.master)} />
-                <figcaption>
-                  <b>{I.spec.lines} 行</b>48 px 以上
-                </figcaption>
+                <div
+                  class="b-fig b-size"
+                  set:html={rimg('mark-light-256', '渲染版')}
+                />
+                <figcaption><b>渲染版</b>64 px 以上，透明底 PNG</figcaption>
               </figure>
               <figure>
-                <div class="b-fig b-size" set:html={markSvg(I.small)} />
+                <div
+                  class="b-fig b-size"
+                  set:html={T.vector.flat32.replace(
+                    'width="32" height="32"',
+                    '',
+                  )}
+                />
                 <figcaption>
-                  <b>{I.spec.smallLines} 行</b>20–47 px，也是 island 圖示
+                  <b>平塗</b>20–63 px：只留磚底與島，島放大、描一圈玫瑰色邊
                 </figcaption>
               </figure>
               <figure>
                 <div
                   class="b-fig b-size b-size-px"
-                  set:html={pixelSvg(I.px16, 16, true)}
+                  set:html={T.vector.flat16.replace(
+                    'width="16" height="16"',
+                    '',
+                  )}
                 />
                 <figcaption>
-                  <b>16 px</b>逐像素手排，第 {tropicRow.px16} 行是北迴歸線
+                  <b>16 px</b>19 px 以下：磚底與島，不描邊
                 </figcaption>
               </figure>
             </div>
             <div class="b-actual">
-              <span
-                set:html={pixelSvg(I.px16, 16)}
-                style="width:16px;height:16px"
-              />
-              <span
-                set:html={markSvg(I.small)}
-                style="width:24px;height:38px"
-              />
-              <span
-                set:html={markSvg(I.master)}
-                style="width:32px;height:54px"
-              />
-              <span
-                set:html={markSvg(I.master)}
-                style="width:48px;height:80px"
-              />
-              <span class="b-actual-note">實際大小 16 · 24 · 32 · 48</span>
+              <span set:html={T.vector.flat16} style="width:16px;height:16px" />
+              <span set:html={T.vector.flat32} style="width:32px;height:32px" />
+              <span style="width:64px;height:64px">
+                <img
+                  src={rs('mark-light-128').src}
+                  width="64"
+                  height="64"
+                  alt=""
+                />
+              </span>
+              <span style="width:128px;height:128px">
+                <img
+                  src={rs('mark-light-256').src}
+                  width="128"
+                  height="128"
+                  alt=""
+                />
+              </span>
+              <span class="b-actual-note">實際大小 16 · 32 · 64 · 128</span>
             </div>
           </div>
         </div>
@@ -597,61 +735,66 @@ const dlGroups = [
         <div class="b-blk">
           <div class="b-blk-label">
             <h3>色彩版本</h3>
-            <p>單色時北迴歸線跟著同色，不挖空、不加框。</p>
+            <p>淺底用瓶綠的磚，深底把底和島對調。</p>
           </div>
           <div class="b-blk-body">
-            <div class="b-monos">
+            <div class="b-monos b-monos-tile">
               <figure>
                 <div
                   style={`background:${LT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: LT['ink-1'],
-                    acc: LT.brand,
-                  })}
+                  set:html={rimg('mark-light-256', '淺色預設')}
                 />
-                <figcaption>標準</figcaption>
+                <figcaption>淺色預設・淺底</figcaption>
               </figure>
               <figure>
                 <div
                   style={`background:${DT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: DT['ink-1'],
-                    acc: DT.brand,
-                  })}
+                  set:html={rimg('mark-dark-256', '深色預設')}
                 />
-                <figcaption>深底</figcaption>
+                <figcaption>深色預設・深底</figcaption>
               </figure>
               <figure>
                 <div
                   style={`background:${LT.paper}`}
-                  set:html={markSvg(I.master, {
-                    ink: LT['ink-1'],
-                    acc: LT['ink-1'],
-                  })}
+                  set:html={T.vector.mono.replace(
+                    'width="240" height="240"',
+                    '',
+                  )}
                 />
-                <figcaption>單色</figcaption>
-              </figure>
-              <figure>
-                <div
-                  style={`background:${LT['ink-1']}`}
-                  set:html={markSvg(I.master, {
-                    ink: '#ffffff',
-                    acc: '#ffffff',
-                  })}
-                />
-                <figcaption>反白</figcaption>
-              </figure>
-              <figure>
-                <div
-                  style={`background:${LT.brand}`}
-                  set:html={markSvg(I.master, {
-                    ink: '#ffffff',
-                    acc: '#ffffff',
-                  })}
-                />
-                <figcaption>臺灣青底（只用於貼紙、旗幟）</figcaption>
+                <figcaption>單色（向量，印刷與單色場合）</figcaption>
               </figure>
             </div>
+          </div>
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>可變主視覺</h3>
+            <p>
+              標誌是一套規則。網站與 App
+              固定用兩套預設；活動與簡報可以從同一套規則生出自己的磚。
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment
+                set:html={rimg('grammar', '同一套規則生出的十二片花磚')}
+              />
+            </figure>
+            <dl class="b-spec b-spec-row">
+              <dt>固定</dt>
+              <dd>正方形、島在中央、四角各四分之一朵花、凸線</dd>
+              <dt>可換</dt>
+              <dd>
+                釉 {T.grammar.glazes} 種 × 角花 {T.grammar.corners} 種（{
+                  T.grammar.cornerNames.join('、')
+                }）× 島的切法 {T.grammar.fills} 種（{
+                  T.grammar.fillNames.join('、')
+                }）× 有無葉，共 {T.grammar.combos} 種
+              </dd>
+              <dt>標誌</dt>
+              <dd>玫瑰角花、冰裂紋的島、有葉；釉用兩套預設</dd>
+            </dl>
           </div>
         </div>
       </section>
@@ -699,15 +842,15 @@ const dlGroups = [
           <div class="b-blk-body b-split">
             <figure
               class="b-fig b-fig-pad"
-              set:html={lockupSvg({ zh: true, guides: true })}
+              set:html={tileLockupSvg({ zh: true, guides: true, px: 512 })}
             />
             <dl class="b-spec">
               <dt>標誌高</dt>
-              <dd>{I.spec.markToCap} X，垂直置中於大寫高</dd>
+              <dd>{TL.markToCap} X，垂直置中於大寫高</dd>
               <dt>標誌到字</dt>
-              <dd>{I.spec.gapToCap} X</dd>
+              <dd>{TL.gapToCap} X</dd>
               <dt>淨空</dt>
-              <dd>四周 {I.spec.clearToCap} X，裡面不放任何東西</dd>
+              <dd>四周 {TL.clearToCap} X，裡面不放任何東西</dd>
               <dt>中文副標</dt>
               <dd>
                 思源黑體 TC 500，字級 {zhSizeX} X，字距 0.14 em，基線在 Taiwan 基線下
@@ -715,7 +858,7 @@ const dlGroups = [
               </dd>
               <dt>最小</dt>
               <dd>
-                組合大寫高 10 px（整組約 {I.spec.minLockupPx} px 高）；更小只用標誌
+                組合大寫高 {TL.minCapPx} px（整組約 {lockupMinPx} px 高）；更小只用標誌
               </dd>
             </dl>
           </div>
@@ -731,18 +874,27 @@ const dlGroups = [
               <div
                 class="b-lk"
                 style={`background:${LT.paper}`}
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
+                set:html={tileLockupSvg({
+                  mode: 'light',
+                  ink: LT['ink-1'],
+                  acc: LT.brand,
+                })}
               />
               <div
                 class="b-lk"
                 style={`background:${DT.paper}`}
-                set:html={lockupSvg({ ink: DT['ink-1'], acc: DT.brand })}
+                set:html={tileLockupSvg({
+                  mode: 'dark',
+                  ink: DT['ink-1'],
+                  acc: DT.brand,
+                })}
               />
               <div
                 class="b-lk"
                 style={`background:${LT.paper}`}
-                set:html={lockupSvg({
+                set:html={tileLockupSvg({
                   zh: true,
+                  mode: 'light',
                   ink: LT['ink-1'],
                   acc: LT.brand,
                   sub: LT['ink-2'],
@@ -751,8 +903,9 @@ const dlGroups = [
               <div
                 class="b-lk"
                 style={`background:${DT.paper}`}
-                set:html={lockupSvg({
+                set:html={tileLockupSvg({
                   zh: true,
+                  mode: 'dark',
                   ink: DT['ink-1'],
                   acc: DT.brand,
                   sub: DT['ink-2'],
@@ -769,7 +922,9 @@ const dlGroups = [
           <span class="b-ch-no">{no('color')}</span>
           <div>
             <h2>色彩</h2>
-            <p class="b-ch-lede">墨與紙佔版面九成，臺灣青只畫一行。</p>
+            <p class="b-ch-lede">
+              介面用墨與紙，臺灣青只當重點；花磚另有一組釉色。
+            </p>
           </div>
         </header>
 
@@ -818,8 +973,64 @@ const dlGroups = [
 
         <div class="b-blk">
           <div class="b-blk-label">
+            <h3>釉色</h3>
+            <p>
+              只用在花磚上。淺底用淺色預設，深底用深色預設；介面的文字、按鈕、連結不用釉色。
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <p class="b-p">
+              釉色取自臺灣青與九重葛的深淺，加上米白與奶油黃；彩度比介面色票低，讓它像燒過的釉。每個顏色的用途寫在
+              <code>taiwanmd-tile-tokens.json</code>。
+            </p>
+          </div>
+        </div>
+
+        <div class="b-plate b-glazes">
+          {
+            [PL, PD].map((p: any, pi: number) => (
+              <div
+                class="b-glaze"
+                style={`background:${p.bg};--g1:${pi ? DT['ink-1'] : LT['ink-1']};--g2:${pi ? DT['ink-2'] : LT['ink-2']};--g3:${pi ? DT['line'] : LT['line']}`}
+              >
+                <div
+                  class="b-glaze-art"
+                  set:html={rimg(
+                    pi ? 'mark-dark-512' : 'mark-light-512',
+                    p.name,
+                  )}
+                />
+                <div class="b-glaze-info">
+                  <p class="b-glaze-title">
+                    <b>{p.name}</b>
+                    <code>磚底對頁面底 {p.groundContrast}:1</code>
+                  </p>
+                  <div class="b-glaze-roles">
+                    {p.roles.map((r: any) => (
+                      <div class="b-glaze-role">
+                        <span
+                          class="b-glaze-chip"
+                          style={`background:${r.hex}`}
+                        />
+                        <span class="b-glaze-name">{r.name}</span>
+                        <code>{r.hex}</code>
+                        <code class="b-glaze-ok">{r.oklch}</code>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
             <h3>面積</h3>
-            <p>綠會被讀成政黨色，原因在面積。臺灣青不超過版面的 10%。</p>
+            <p>
+              綠會被讀成政黨色，原因在面積。介面上臺灣青不超過版面的
+              10%；花磚當一張圖用，釉色不拿來鋪介面的底。
+            </p>
           </div>
           <div class="b-blk-body">
             <div class="b-area">
@@ -1133,19 +1344,83 @@ const dlGroups = [
           <span class="b-ch-no">{no('graphics')}</span>
           <div>
             <h2>圖形元素</h2>
-            <p class="b-ch-lede">同一組行平放是標誌，依高程抬起就是地形行。</p>
+            <p class="b-ch-lede">
+              花磚一片片拼成牆；本島的地形行與文章的基因條是另外兩種圖形。
+            </p>
           </div>
         </header>
 
         <div class="b-blk">
           <div class="b-blk-label">
-            <h3>兩種狀態</h3>
+            <h3>花磚牆</h3>
+            <p>
+              四片磚的角在交會處合成一朵花。標誌磚混在牆裡，跟其他磚用同一套規則。
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment
+                set:html={rimg(
+                  'wall-2400',
+                  `花磚牆 ${T.wall.cols} × ${T.wall.rows}`,
+                )}
+              />
+            </figure>
+            <dl class="b-spec b-spec-row">
+              <dt>規格</dt>
+              <dd>
+                {T.wall.cols} × {T.wall.rows}，{T.wall.tiles} 片，{T.wall.kinds} 種花樣
+              </dd>
+              <dt>用在</dt>
+              <dd>首頁與分類的大面、簡報封面、活動背板</dd>
+              <dt>不用在</dt>
+              <dd>文章內文；也不縮到看不出一片一片的磚</dd>
+            </dl>
+          </div>
+        </div>
+
+        <figure class="b-plate b-plate-crop is-close">
+          <div set:html={rimg('wall-close', '花磚牆近看')} />
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">圖版 3</span>
+            <span>花磚牆近看：四片磚的角在交會處合成一朵花</span>
+          </figcaption>
+        </figure>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>同模換釉</h3>
+            <p>同一個模子換釉，就是另一片磚。</p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-fig b-render">
+              <Fragment set:html={rimg('mold', '同一個模子換八種釉')} />
+              <figcaption>{T.mold.join('、')}</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <figure class="b-plate b-plate-crop is-macro">
+          <div set:html={rimg('macro', '花磚近看的釉面')} />
+          <figcaption class="b-plate-cap">
+            <span class="b-plate-no">圖版 4</span>
+            <span>燒成：釉在凸線邊緣積厚，平面有起伏，帶少量正常燒製的瑕疵</span
+            >
+          </figcaption>
+        </figure>
+
+        <div class="b-blk">
+          <div class="b-blk-label">
+            <h3>地形行</h3>
+            <p>
+              台灣本島切成 {I.spec.lines} 行，依真實高程抬起；北迴歸線那一行用臺灣青。
+            </p>
           </div>
           <div class="b-blk-body">
             <div class="b-states">
               <figure>
                 <div class="b-fig b-state" set:html={markSvg(I.master)} />
-                <figcaption><b>平放</b>標誌，{I.spec.lines} 行</figcaption>
+                <figcaption><b>平放</b>行島，{I.spec.lines} 行</figcaption>
               </figure>
               <figure>
                 <div class="b-fig b-state" set:html={ridgeSvg({ sw: 6 })} />
@@ -1154,17 +1429,9 @@ const dlGroups = [
                 </figcaption>
               </figure>
             </div>
-          </div>
-        </div>
-
-        <div class="b-blk">
-          <div class="b-blk-label">
-            <h3>地形行</h3>
-          </div>
-          <div class="b-blk-body">
             <dl class="b-spec b-spec-row">
               <dt>用在</dt>
-              <dd>首頁與分類的大面、OG 分享圖、孢子方圖、簡報封面</dd>
+              <dd>資料頁、地圖頁、需要講台灣地形的地方</dd>
               <dt>不用在</dt>
               <dd>文章內文；也不當底紋鋪滿整面</dd>
               <dt>抬升</dt>
@@ -1270,102 +1537,293 @@ const dlGroups = [
           <span class="b-ch-no">{no('apps')}</span>
           <div>
             <h2>應用</h2>
-            <p class="b-ch-lede">頁首、分享圖、文章卡、孢子方圖、App 圖示。</p>
+            <p class="b-ch-lede">
+              磚小於 64 px
+              用平塗版；大面交給花磚牆；標誌與文字一律放在素色底上。
+            </p>
           </div>
         </header>
-        <div class="b-apps">
-          <figure class="b-app-wide">
-            <div class="b-app-header">
-              <span
-                class="b-app-lk"
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
-              />
-              <span class="b-app-nav">
-                <span>探索</span><span>地圖</span><span>資料室</span><span
-                  >生命體</span
-                ><span
-                  class="b-app-search"
-                  set:html={iconSvgInline('search', 18)}
-                />
-              </span>
-            </div>
-            <figcaption>網站頁首 · 組合大寫高 13 px</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-og">
-              <div class="b-app-og-text">
-                <span class="b-app-og-cat">
-                  <span set:html={iconSvgInline('leaf', 16)} /> 自然
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>網站</h3>
+            <p>
+              頁首的磚只有 22
+              px，用平塗版。首頁的大面交給花磚牆，標題放在牆下的紙上，不壓在牆上。
+            </p>
+          </div>
+          <div class="b-blk-body">
+            <figure class="b-mock">
+              <div class="b-browser">
+                <div class="b-browser-bar">
+                  <i></i><i></i><i></i>
+                  <span class="b-browser-url">taiwan.md</span>
+                </div>
+                <div class="b-site">
+                  <div class="b-site-head">
+                    <span
+                      class="b-site-lk"
+                      set:html={tileLockupSvg({
+                        mode: 'flat-light',
+                        ink: LT['ink-1'],
+                        acc: LT.brand,
+                      })}
+                    />
+                    <span class="b-site-nav">
+                      <span>探索</span><span>地圖</span><span>資料室</span><span
+                        >生命體</span
+                      ><span set:html={iconSvgInline('search', 16)} />
+                    </span>
+                  </div>
+                  <div class="b-wall b-site-wall" set:html={wallImg('')} />
+                  <div class="b-site-hero">
+                    <p class="b-site-sub">策展島嶼的深度敘事</p>
+                    <p class="b-site-desc">
+                      開源、AI-friendly 的台灣完整知識庫
+                    </p>
+                    <span class="b-site-cta">開始探索</span>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <b>首頁</b
+                >花磚牆滿版，高度約首屏的三分之一；標題與按鈕在牆下的紙上
+              </figcaption>
+            </figure>
+
+            <figure class="b-mock">
+              <div class="b-hdrs">
+                <div
+                  class="b-hdr"
+                  style={`background:${LT.paper};color:${LT['ink-1']}`}
+                >
+                  <span
+                    class="b-hdr-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'flat-light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                  <span class="b-hdr-nav"
+                    ><span>探索</span><span>地圖</span><span>資料室</span></span
+                  >
+                </div>
+                <div
+                  class="b-hdr"
+                  style={`background:${DT.paper};color:${DT['ink-1']}`}
+                >
+                  <span
+                    class="b-hdr-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'flat-dark',
+                      ink: DT['ink-1'],
+                      acc: DT.brand,
+                    })}
+                  />
+                  <span class="b-hdr-nav"
+                    ><span>探索</span><span>地圖</span><span>資料室</span></span
+                  >
+                </div>
+              </div>
+              <figcaption>
+                <b>頁首・實際大小</b>組合大寫高 13 px，磚 22 px
+                用平塗版；深色模式換深色平塗
+              </figcaption>
+            </figure>
+
+            <figure class="b-mock b-mock-card">
+              <div class="b-app-card">
+                <img src={genes[0].img} alt="" loading="lazy" />
+                <span class="b-gene">
+                  <img src={genes[0].img} alt="" loading="lazy" />
                 </span>
-                <span class="b-app-og-title">黃魚鴞：六公里溪流養一對</span>
+                <span class="b-app-card-cat">
+                  <span set:html={iconSvgInline('leaf', 14)} /> 自然
+                </span>
+                <span class="b-app-card-title">
+                  黃魚鴞：六公里溪流養一對，1,800 公尺烏心石上的夜行猛禽
+                </span>
+                <span class="b-app-card-meta">[^24] · 13 語</span>
+              </div>
+              <figcaption>
+                <b>文章卡</b>封面圖與基因條，不放花磚：文章自己的顏色優先
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>分享</h3>
+            <p>
+              分享圖要讓磚大到看得出花：組合大寫高至少 38 px，磚 64 px
+              以上，用渲染版。
+            </p>
+          </div>
+          <div class="b-blk-body b-share">
+            <figure class="b-mock">
+              <div class="b-og">
+                <div class="b-og-text">
+                  <span class="b-og-cat">
+                    <span set:html={iconSvgInline('leaf', 16)} /> 自然
+                  </span>
+                  <span class="b-og-title">黃魚鴞：六公里溪流養一對</span>
+                  <span
+                    class="b-og-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                </div>
+                <div class="b-wall b-og-wall" set:html={wallImg('')} />
+              </div>
+              <figcaption><b>OG 分享圖</b>1200 × 630，牆從右側出血</figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-spore">
+                <div class="b-wall b-spore-wall" set:html={wallImg('')} />
+                <div class="b-spore-text">
+                  <span class="b-spore-title">兩萬家店賣著同一份早餐</span>
+                  <span
+                    class="b-spore-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                </div>
+              </div>
+              <figcaption>
+                <b>孢子方圖</b>1080 × 1080，牆在上、字在下
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>App 與分頁</h3>
+            <p>App 圖示整片就是磚，不另加底色；瀏覽器分頁用 16 px 凍結版。</p>
+          </div>
+          <div class="b-blk-body b-devices">
+            <figure class="b-mock">
+              <div class="b-phone">
+                <div class="b-phone-grid">
+                  {Array.from({ length: 7 }, () => <i />)}
+                  <span class="b-phone-app">
+                    <img
+                      src={rs('mark-light-256').src}
+                      alt="App 圖示・淺"
+                      width="128"
+                      height="128"
+                    />
+                    <small>Taiwan.md</small>
+                  </span>
+                  {Array.from({ length: 8 }, () => <i />)}
+                </div>
+              </div>
+              <figcaption><b>主畫面・淺</b></figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-phone is-dark">
+                <div class="b-phone-grid">
+                  {Array.from({ length: 7 }, () => <i />)}
+                  <span class="b-phone-app">
+                    <img
+                      src={rs('mark-dark-256').src}
+                      alt="App 圖示・深"
+                      width="128"
+                      height="128"
+                    />
+                    <small>Taiwan.md</small>
+                  </span>
+                  {Array.from({ length: 8 }, () => <i />)}
+                </div>
+              </div>
+              <figcaption><b>主畫面・深</b></figcaption>
+            </figure>
+            <figure class="b-mock b-tabs-fig">
+              <div class="b-tabs">
+                <div
+                  class="b-tabstrip"
+                  style={`background:#e3e8e7;color:${LT['ink-1']}`}
+                >
+                  <span class="b-tab is-on" style={`background:${LT.paper}`}>
+                    <span set:html={T.vector.flat16} />
+                    識別手冊｜Taiwan.md
+                  </span>
+                  <span class="b-tab"><i></i>新分頁</span>
+                </div>
+                <div
+                  class="b-tabstrip"
+                  style={`background:#1c2a2f;color:${DT['ink-1']}`}
+                >
+                  <span class="b-tab is-on" style={`background:${DT.paper}`}>
+                    <span set:html={T.vector.flat16dark} />
+                    識別手冊｜Taiwan.md
+                  </span>
+                  <span class="b-tab"><i></i>新分頁</span>
+                </div>
+                <div class="b-icon-row">
+                  <span set:html={rimg('mark-light-192', '192')} />
+                  <span set:html={rimg('mark-light-128', '128')} />
+                  <span set:html={rimg('mark-light-64', '64')} />
+                  <span set:html={T.vector.flat32} />
+                  <span set:html={T.vector.flat16} />
+                </div>
+              </div>
+              <figcaption>
+                <b>分頁與圖示階梯・實際大小</b>192 · 128 · 64 渲染版，32
+                平塗，16 凍結
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="b-blk is-wide">
+          <div class="b-blk-label">
+            <h3>簡報與印刷</h3>
+            <p>
+              簡報封面用牆當底，內容放在紙卡上；貼紙沿磚的外緣切，留一圈白邊。
+            </p>
+          </div>
+          <div class="b-blk-body b-print">
+            <figure class="b-mock">
+              <div class="b-slide">
+                <div class="b-wall b-slide-wall" set:html={wallImg('')} />
+                <div class="b-slide-card">
+                  <span
+                    class="b-slide-lk"
+                    set:html={tileLockupSvg({
+                      mode: 'light',
+                      ink: LT['ink-1'],
+                      acc: LT.brand,
+                    })}
+                  />
+                  <span class="b-slide-title">從一片花磚開始</span>
+                  <span class="b-slide-sub">Taiwan.md 識別 v3</span>
+                </div>
+              </div>
+              <figcaption><b>簡報封面</b>16:9</figcaption>
+            </figure>
+            <figure class="b-mock">
+              <div class="b-sticker-desk">
                 <span
-                  class="b-app-og-lk"
-                  set:html={lockupSvg({ ink: DT['ink-1'], acc: DT.brand })}
+                  class="b-sticker"
+                  set:html={rimg('mark-light-512', '貼紙・淺')}
+                />
+                <span
+                  class="b-sticker is-b"
+                  set:html={rimg('mark-dark-512', '貼紙・深')}
                 />
               </div>
-              <div
-                class="b-app-og-ridge"
-                set:html={ridgeSvg({
-                  stroke: DT['ink-2'],
-                  bg: DT.paper,
-                  sw: 5,
-                })}
-              />
-            </div>
-            <figcaption>OG 分享圖 1200 × 630</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-card">
-              <img src={genes[0].img} alt="" loading="lazy" />
-              <span class="b-gene">
-                <img src={genes[0].img} alt="" loading="lazy" />
-              </span>
-              <span class="b-app-card-cat">
-                <span set:html={iconSvgInline('leaf', 14)} /> 自然
-              </span>
-              <span class="b-app-card-title">
-                黃魚鴞：六公里溪流養一對，1,800 公尺烏心石上的夜行猛禽
-              </span>
-              <span class="b-app-card-meta">[^24] · 13 語</span>
-            </div>
-            <figcaption>文章卡 · 基因條</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-square">
-              <div
-                class="b-app-square-ridge"
-                set:html={ridgeSvg({
-                  stroke: LT['ink-1'],
-                  bg: LT.paper,
-                  sw: 5,
-                })}
-              />
-              <span class="b-app-square-title">兩萬家店賣著同一份早餐</span>
-              <span
-                class="b-app-square-lk"
-                set:html={lockupSvg({ ink: LT['ink-1'], acc: LT.brand })}
-              />
-            </div>
-            <figcaption>孢子方圖 1080 × 1080</figcaption>
-          </figure>
-          <figure>
-            <div class="b-app-icons">
-              <img
-                src="/brand/taiwanmd-app-icon-192.png"
-                alt="App 圖示"
-                width="96"
-                height="96"
-              />
-              <span class="b-app-tab">
-                <span
-                  set:html={pixelSvg(I.px16, 16)}
-                  style="width:16px;height:16px;display:inline-block"
-                />
-                識別手冊｜Taiwan.md
-              </span>
-            </div>
-            <figcaption>App 圖示與瀏覽器分頁</figcaption>
-          </figure>
+              <figcaption><b>貼紙</b>沿磚外緣模切，白邊 3 mm</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -1404,7 +1862,7 @@ const dlGroups = [
               </p>
               <ul>
                 <li>Fork 的站沿用版型、圖示、地形行的產生方式</li>
-                <li>用 docs/brand/source/ 替自己的土地生一個行島</li>
+                <li>用 docs/brand/tile/ 替自己的土地生一片花磚</li>
                 <li>頁尾或 README 寫「Built on Taiwan.md」並連回來</li>
               </ul>
             </div>
@@ -1429,15 +1887,12 @@ const dlGroups = [
             <h3>分支品牌列</h3>
             <p>
               給 fork
-              的站放在最上方或頁尾。用自己的行島時，換成那塊土地自己的緯線。
+              的站放在最上方或頁尾。用自己的花磚時，島換成那塊土地的輪廓。
             </p>
           </div>
           <div class="b-blk-body">
             <div class="b-forkbar">
-              <span
-                class="b-forkbar-mark"
-                set:html={markSvg(I.small, { pad: 0.02 })}
-              />
+              <span class="b-forkbar-mark" set:html={T.vector.flat32} />
               <span>
                 Japan.md 是基於 <a href="https://taiwan.md">Taiwan.md</a> 的開源知識庫架構
               </span>
@@ -1480,7 +1935,8 @@ const dlGroups = [
           <div>
             <h2>下載</h2>
             <p class="b-ch-lede">
-              對外預設給「組合・淺底」與「組合・深底」兩張。SVG 的字都已轉外框。
+              對外預設給「標誌・淺」與「標誌・深」兩張
+              PNG。向量檔沒有釉面質感，給印刷與切割用。
             </p>
           </div>
         </header>
@@ -1489,22 +1945,21 @@ const dlGroups = [
             <div class="b-blk">
               <div class="b-blk-label">
                 <h3>{g.title}</h3>
+                {g.note && <p>{g.note}</p>}
               </div>
               <div class="b-blk-body">
                 <div class="b-dl-grid">
                   {g.files.map((d) => (
-                    <a class="b-dl" href={`/brand/${d}`} download>
-                      <span
-                        class={`b-dl-thumb ${/dark|app-icon/.test(d) ? 'is-dark' : ''}`}
-                      >
-                        {d.endsWith('.json') ? (
+                    <a class="b-dl" href={d.href} download>
+                      <span class={`b-dl-thumb ${d.dark ? 'is-dark' : ''}`}>
+                        {d.json ? (
                           <code>{'{ }'}</code>
                         ) : (
-                          <img src={`/brand/${d}`} alt="" loading="lazy" />
+                          <img src={d.href} alt="" loading="lazy" />
                         )}
                       </span>
-                      <span class="b-dl-name">{dlNote[d] ?? d}</span>
-                      <code>{d.replace('taiwanmd-', '')}</code>
+                      <span class="b-dl-name">{d.name}</span>
+                      <code>{d.file.replace('taiwanmd-', '')}</code>
                     </a>
                   ))}
                 </div>
@@ -1517,6 +1972,10 @@ const dlGroups = [
       <footer class="b-colophon">
         <p class="b-colophon-h">Taiwan.md 識別手冊</p>
         <dl>
+          <dt>v3.0 · {T.date}</dt>
+          <dd>
+            標誌換成花磚：台灣本島嵌在中央、冰裂紋三色、四角四分之一朵玫瑰。加入釉色兩套預設、可變主視覺、花磚牆；渲染圖預先燒好再上頁面。
+          </dd>
           <dt>v2.2 · 2026-10-23</dt>
           <dd>
             標準字改 Newsreader 單一家族、中文副標改思源黑體、標誌改 {
@@ -1561,6 +2020,7 @@ const dlGroups = [
     background: var(--b-paper);
     color: var(--b-ink-1);
     font-family: 'Noto Sans TC', 'Source Han Sans TC', sans-serif;
+    overflow-x: clip;
   }
   :global(html[data-theme='dark']) .brand-page {
     --b-paper: #0f1b1f;
@@ -1636,7 +2096,7 @@ const dlGroups = [
     min-width: 0;
   }
   .b-cover-lockup :global(svg) {
-    width: min(100%, 820px);
+    width: min(100%, 940px);
     height: auto;
   }
   .b-cover-title {
@@ -1647,10 +2107,87 @@ const dlGroups = [
     max-width: 32em;
     margin: 0;
   }
-  .b-cover-ridge :global(svg) {
+  .brand-page .b-cover-plate {
+    margin-top: clamp(2.5rem, 6vh, 4.5rem);
+  }
+  /* 滿版圖版：跳出版心，左右貼齊視窗 */
+  .brand-page .b-plate {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-top: clamp(2.5rem, 5vw, 4.5rem);
+    margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  }
+  /* 站上 global.css 對 main img 有 max-height 400px、圓角 12px：手冊裡的圖全部解除，磚的直角要看得到 */
+  .brand-page :global(img) {
+    max-height: none;
+    border-radius: 0;
+  }
+  .b-plate-cap,
+  .brand-page figcaption.b-plate-cap {
+    max-width: var(--container-wide);
+    margin: 0.9rem auto 0;
+    padding: 0 var(--space-page-x);
+    display: flex;
+    gap: 1.25rem;
+    align-items: baseline;
+    font-size: 0.8rem;
+    color: var(--b-ink-3);
+  }
+  .b-plate-no {
+    flex: none;
+    font-family: var(--b-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    color: var(--b-ink-2);
+  }
+  .b-wall {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2240 / 899;
+  }
+  .b-wall :global(.b-wall-img) {
+    position: absolute;
+    inset: 0;
+    display: block;
     width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    transform: scale(1.08);
+  }
+  .b-band-art {
+    display: flex;
+    justify-content: center;
+    background: var(--b-paper-2);
+    padding: clamp(2rem, 6vw, 5.5rem) var(--space-page-x);
+  }
+  .b-band-art :global(img) {
+    display: block;
+    width: min(72vw, 760px);
     height: auto;
-    max-height: 68vh;
+  }
+  .b-plate-crop > div {
+    aspect-ratio: 21 / 8;
+    overflow: hidden;
+  }
+  .b-plate-crop > div :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .is-macro > div :global(img) {
+    object-position: 50% 42%;
+  }
+  /* 淺深兩張磚：跟著頁面主題換 */
+  .brand-page :global(.b-tl-d) {
+    display: none;
+  }
+  :global(html[data-theme='dark']) .brand-page :global(.b-tl-l) {
+    display: none;
+  }
+  :global(html[data-theme='dark']) .brand-page :global(.b-tl-d) {
+    display: block;
   }
   .b-index {
     display: grid;
@@ -1689,7 +2226,7 @@ const dlGroups = [
     padding: 0 var(--space-page-x) 5rem;
   }
   .b-ch {
-    padding-top: clamp(5rem, 10vw, 8rem);
+    padding-top: clamp(6rem, 12vw, 11rem);
     scroll-margin-top: 3rem;
   }
   .b-ch-head {
@@ -1703,14 +2240,14 @@ const dlGroups = [
   .b-ch-no {
     font-family: var(--b-lat);
     font-weight: 400;
-    font-size: clamp(3.5rem, 7vw, 6.5rem);
+    font-size: clamp(4rem, 9vw, 9.5rem);
     line-height: 0.78;
     letter-spacing: -0.02em;
     font-variant-numeric: lining-nums;
     color: var(--b-ink-1);
   }
   .b-ch-head h2 {
-    font-size: clamp(1.75rem, 3vw, 2.6rem);
+    font-size: clamp(2rem, 4.2vw, 3.6rem);
     font-weight: 600;
     letter-spacing: 0.02em;
     line-height: 1.2;
@@ -1821,6 +2358,54 @@ const dlGroups = [
   .b-size-px :global(svg) {
     height: 80%;
   }
+  .b-sizes-tile .b-size {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .b-sizes-tile .b-size :global(img),
+  .b-sizes-tile .b-size :global(svg) {
+    display: block;
+    width: 78%;
+    height: auto;
+  }
+  .b-sizes-tile .b-size-px :global(svg) {
+    width: 62%;
+  }
+  .b-actual :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .b-fig-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(1.5rem, 4vw, 3rem);
+  }
+  .b-fig-tile :global(img) {
+    display: block;
+    width: min(100%, 440px);
+    height: auto;
+  }
+  .b-render {
+    overflow: hidden;
+  }
+  .b-render :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-render + .b-render {
+    margin-top: 0.75rem;
+  }
+  .b-render figcaption {
+    padding: 0.6rem 0.9rem;
+    border-top: 1px solid var(--b-line);
+  }
+  .b-render + .b-spec {
+    margin-top: 1.25rem;
+  }
   .b-actual {
     display: flex;
     align-items: flex-end;
@@ -1858,6 +2443,76 @@ const dlGroups = [
   .b-monos :global(svg) {
     height: 78%;
     width: auto;
+  }
+  .b-monos-tile {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .b-monos-tile figure > div {
+    aspect-ratio: 1;
+  }
+  .b-monos-tile :global(img),
+  .b-monos-tile :global(svg) {
+    display: block;
+    width: 62%;
+    height: auto;
+  }
+  /* 釉色兩套預設 */
+  .b-glazes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .b-glaze {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(1.5rem, 3vw, 3rem);
+    align-items: center;
+    padding: clamp(2.5rem, 5vw, 5rem) clamp(1.5rem, 4vw, 4.5rem);
+    color: var(--g2);
+  }
+  .b-glaze-art :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .b-glaze-title {
+    margin: 0 0 1.1rem;
+  }
+  .b-glaze-title b {
+    display: block;
+    font-size: 1.3rem;
+    color: var(--g1);
+    margin-bottom: 0.2rem;
+  }
+  .b-glaze-title code {
+    font-size: 0.72rem;
+  }
+  .b-glaze-name {
+    color: var(--g1);
+  }
+  .b-glaze-roles {
+    display: grid;
+    gap: 0.4rem;
+  }
+  .b-glaze-role {
+    display: grid;
+    grid-template-columns: 1.6rem minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+  }
+  .b-glaze-chip {
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px var(--g3);
+  }
+  .b-glaze-role code {
+    font-family: var(--b-mono);
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+  .b-glaze-ok {
+    opacity: 0.75;
   }
 
   /* 02 */
@@ -2250,79 +2905,390 @@ const dlGroups = [
     color: var(--b-signal);
   }
 
-  /* 08 */
-  .b-apps {
+  /* 08 應用 */
+  .b-blk.is-wide {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .b-blk.is-wide .b-blk-label {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2.5rem 1.5rem;
-    padding-top: 2.5rem;
+    grid-template-columns: var(--b-label-w) minmax(0, 9fr);
+    gap: clamp(1.5rem, 3vw, 3rem);
   }
-  .b-app-wide {
-    grid-column: 1 / -1;
+  .b-blk.is-wide .b-blk-label p {
+    margin: 0;
+    max-width: 40em;
+    font-size: 0.95rem;
+    color: var(--b-ink-2);
   }
-  .b-app-header {
+  .b-mock + .b-mock {
+    margin-top: 2.75rem;
+  }
+  .b-mock-card {
+    max-width: 420px;
+  }
+  .b-browser {
+    border: 1px solid var(--b-line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    color: #13222a;
+    box-shadow: 0 40px 80px -40px rgba(19, 34, 42, 0.35);
+  }
+  .b-browser-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.7rem 1rem;
+    background: #eef2f1;
+    border-bottom: 1px solid #dce3e1;
+  }
+  .b-browser-bar i {
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: #c9d2d0;
+  }
+  .b-browser-url {
+    margin-left: 1rem;
+    flex: 1;
+    max-width: 26rem;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 0.3rem 0.8rem;
+    font-family: var(--b-mono);
+    font-size: 0.75rem;
+    color: #5d6c71;
+  }
+  .b-site-head,
+  .b-hdr {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #ffffff;
-    border: 1px solid var(--b-line);
-    padding: 0.9rem 1.4rem;
-    color: #13222a;
+    gap: 1rem;
   }
-  .b-app-lk :global(svg) {
-    height: 30px;
+  .b-site-head {
+    padding: 0.9rem 2rem;
+  }
+  .b-site-lk :global(svg),
+  .b-hdr-lk :global(svg) {
+    height: 35px;
     width: auto;
   }
-  .b-app-nav {
+  .b-site-nav,
+  .b-hdr-nav {
     display: flex;
-    gap: 1.4rem;
-    font-size: 0.9rem;
     align-items: center;
+    gap: 1.6rem;
+    font-size: 0.9rem;
   }
-  .b-app-og {
-    aspect-ratio: 1200 / 630;
-    background: #0f1b1f;
+  .b-site-wall {
+    aspect-ratio: 1380 / 320;
+  }
+  .b-site-hero {
+    padding: clamp(2rem, 4vw, 3.25rem) 2rem clamp(2.5rem, 5vw, 4rem);
+    text-align: center;
+  }
+  .b-site-sub {
+    font-family: 'jf-lanyangming', 'Noto Serif TC', serif;
+    font-weight: 300;
+    font-size: clamp(1.6rem, 3.2vw, 2.8rem);
+    line-height: 1.25;
+    margin: 0;
+  }
+  .b-site-desc {
+    color: #435258;
+    margin: 0.8rem 0 1.6rem;
+  }
+  .b-site-cta {
+    display: inline-block;
+    background: #13222a;
+    color: #ffffff;
+    padding: 0.7rem 1.6rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+  }
+  .b-hdrs {
+    border: 1px solid var(--b-line);
+  }
+  .b-hdr {
+    height: 64px;
+    padding: 0 1.5rem;
+  }
+  .b-share,
+  .b-print {
     display: grid;
-    grid-template-columns: 1.25fr 1fr;
-    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .b-share .b-mock + .b-mock,
+  .b-print .b-mock + .b-mock,
+  .b-devices .b-mock + .b-mock {
+    margin-top: 0;
+  }
+  .b-og {
+    aspect-ratio: 1200 / 630;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    background: #ffffff;
+    color: #13222a;
+    border: 1px solid var(--b-line);
     overflow: hidden;
   }
-  .b-app-og > * {
-    min-height: 0;
-  }
-  .b-app-og-text {
-    padding: 8% 6%;
+  .b-og-text {
+    padding: 7% 7%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    color: #e9f0ee;
+    min-width: 0;
   }
-  .b-app-og-cat {
-    font-size: 0.75rem;
-    color: #45c2ab;
+  .b-og-cat {
     display: flex;
     gap: 0.4rem;
     align-items: center;
+    font-size: 0.8rem;
+    color: #007864;
   }
-  .b-app-og-title {
+  .b-og-title {
     font-family: 'Noto Serif TC', serif;
     font-weight: 700;
-    font-size: clamp(1.1rem, 2.2vw, 1.7rem);
+    font-size: clamp(1.3rem, 2.5vw, 2.3rem);
     line-height: 1.3;
   }
-  .b-app-og-lk :global(svg) {
-    height: 24px;
-    width: auto;
+  .b-og-lk :global(svg) {
+    width: 61%;
+    height: auto;
   }
-  .b-app-og-ridge {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 6% 6% 0 0;
-  }
-  .b-app-og-ridge :global(svg) {
+  .b-og-wall,
+  .b-spore-wall,
+  .b-slide-wall {
+    aspect-ratio: auto;
     height: 100%;
-    width: auto;
+  }
+  .b-og-wall :global(.b-wall-img) {
+    transform: scale(1.5);
+    transform-origin: 35% 50%;
+  }
+  .b-spore {
+    aspect-ratio: 1;
+    display: grid;
+    grid-template-rows: 54% 46%;
+    background: #ffffff;
+    color: #13222a;
+    border: 1px solid var(--b-line);
+    overflow: hidden;
+  }
+  .b-spore-wall :global(.b-wall-img) {
+    transform: scale(1.3);
+  }
+  .b-spore-text {
+    padding: 7% 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .b-spore-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 900;
+    font-size: clamp(1.1rem, 2vw, 1.75rem);
+    line-height: 1.35;
+  }
+  .b-spore-lk :global(svg) {
+    width: 45%;
+    height: auto;
+  }
+  .b-devices {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2.2fr);
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .b-phone {
+    aspect-ratio: 9 / 11;
+    border: 8px solid #13222a;
+    border-bottom: 0;
+    border-radius: 2.2rem 2.2rem 0 0;
+    background: #e9eeec;
+    padding: 16% 9% 0;
+    overflow: hidden;
+  }
+  .b-phone.is-dark {
+    background: #0b1417;
+    border-color: #2a3a40;
+  }
+  .b-phone-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.35rem 0.7rem;
+  }
+  .b-phone-grid i {
+    aspect-ratio: 1;
+    border-radius: 23%;
+    background: rgba(19, 34, 42, 0.1);
+  }
+  .b-phone.is-dark .b-phone-grid i {
+    background: rgba(233, 240, 238, 0.09);
+  }
+  .b-phone-app {
+    position: relative;
+  }
+  .b-phone-app img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 23%;
+  }
+  .b-phone-app small {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 0.25rem;
+    white-space: nowrap;
+    font-size: 0.55rem;
+    color: #13222a;
+  }
+  .b-phone.is-dark .b-phone-app small {
+    color: #e9f0ee;
+  }
+  .b-tabs {
+    border: 1px solid var(--b-line);
+    padding: 1.5rem;
+    display: grid;
+    gap: 1rem;
+  }
+  .b-tabstrip {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.25rem;
+    padding: 0.5rem 0.6rem 0;
+    border-radius: 8px 8px 0 0;
+  }
+  .b-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .b-tab:not(.is-on) {
+    opacity: 0.6;
+  }
+  .b-tab :global(svg) {
+    width: 16px;
+    height: 16px;
+  }
+  .b-tab i {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    background: currentColor;
+    opacity: 0.2;
+  }
+  .b-icon-row {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--b-line);
+  }
+  .b-icon-row :global(img),
+  .b-icon-row :global(svg) {
+    display: block;
+  }
+  .b-icon-row > span:nth-child(1) :global(img) {
+    width: 192px;
+    height: 192px;
+  }
+  .b-icon-row > span:nth-child(2) :global(img) {
+    width: 128px;
+    height: 128px;
+  }
+  .b-icon-row > span:nth-child(3) :global(img) {
+    width: 64px;
+    height: 64px;
+  }
+  .b-icon-row > span:nth-child(4) :global(svg) {
+    width: 32px;
+    height: 32px;
+  }
+  .b-icon-row > span:nth-child(5) :global(svg) {
+    width: 16px;
+    height: 16px;
+  }
+  .b-slide {
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--b-line);
+  }
+  .b-slide-wall {
+    position: absolute;
+    inset: 0;
+  }
+  .b-slide-wall :global(.b-wall-img) {
+    transform: scale(1.3);
+  }
+  .b-slide-card {
+    position: absolute;
+    left: 6%;
+    top: 11%;
+    bottom: 11%;
+    width: 40%;
+    background: #ffffff;
+    color: #13222a;
+    padding: 5% 4.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .b-slide-lk :global(svg) {
+    width: 92%;
+    height: auto;
+  }
+  .b-slide-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2.4vw, 2.1rem);
+    line-height: 1.3;
+  }
+  .b-slide-sub {
+    font-size: 0.8rem;
+    color: #435258;
+  }
+  .b-sticker-desk {
+    aspect-ratio: 1;
+    position: relative;
+    background: var(--b-paper-2);
+    border: 1px solid var(--b-line);
+    overflow: hidden;
+  }
+  .b-sticker {
+    position: absolute;
+    left: 10%;
+    top: 12%;
+    width: 48%;
+    background: #ffffff;
+    padding: 2.6%;
+    border-radius: 7%;
+    transform: rotate(-8deg);
+    box-shadow:
+      0 12px 26px -10px rgba(19, 34, 42, 0.4),
+      0 1px 2px rgba(19, 34, 42, 0.2);
+  }
+  .b-sticker.is-b {
+    left: 42%;
+    top: 42%;
+    transform: rotate(7deg);
+  }
+  .b-sticker :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   .b-app-card {
     border: 1px solid var(--b-line);
@@ -2363,65 +3329,6 @@ const dlGroups = [
     font-family: var(--b-mono);
     color: var(--b-ink-3);
     font-size: 0.75rem;
-  }
-  .b-app-square {
-    aspect-ratio: 1;
-    background: #ffffff;
-    border: 1px solid var(--b-line);
-    position: relative;
-    overflow: hidden;
-    color: #13222a;
-  }
-  .b-app-square-ridge {
-    position: absolute;
-    right: -4%;
-    top: 4%;
-    height: 92%;
-  }
-  .b-app-square-ridge :global(svg) {
-    height: 100%;
-    width: auto;
-  }
-  .b-app-square-title {
-    position: absolute;
-    left: 7%;
-    top: 8%;
-    width: 48%;
-    font-family: 'Noto Serif TC', serif;
-    font-weight: 900;
-    font-size: clamp(1.2rem, 2.4vw, 2rem);
-    line-height: 1.3;
-  }
-  .b-app-square-lk {
-    position: absolute;
-    left: 7%;
-    bottom: 7%;
-  }
-  .b-app-square-lk :global(svg) {
-    height: 22px;
-    width: auto;
-  }
-  .b-app-icons {
-    border: 1px solid var(--b-line);
-    aspect-ratio: 16 / 10;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1.6rem;
-  }
-  .b-app-icons img {
-    border-radius: 22px;
-  }
-  .b-app-tab {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    background: var(--b-paper);
-    border: 1px solid var(--b-line);
-    border-radius: 8px 8px 0 0;
-    padding: 0.5rem 1rem;
-    font-size: 0.85rem;
   }
 
   /* 09 */
@@ -2495,11 +3402,35 @@ const dlGroups = [
     height: 100%;
     width: auto;
   }
+  .b-mis-art :global(img) {
+    display: block;
+    height: 100%;
+    width: auto;
+  }
   .is-stretch .b-mis-art :global(svg) {
     transform: scaleX(1.7);
   }
-  .is-rot .b-mis-art :global(svg) {
+  .is-stretch .b-mis-art :global(img) {
+    transform: scaleX(1.4);
+  }
+  .is-rot .b-mis-art :global(svg),
+  .is-rot .b-mis-art :global(img) {
     transform: rotate(-24deg);
+  }
+  .b-mis.is-dark {
+    background: #0f1b1f;
+  }
+  .is-crop .b-mis-art :global(img) {
+    clip-path: polygon(
+      24% 0,
+      76% 0,
+      100% 24%,
+      100% 76%,
+      76% 100%,
+      24% 100%,
+      0 76%,
+      0 24%
+    );
   }
   .is-round :global(rect) {
     rx: 999px;
@@ -2621,9 +3552,12 @@ const dlGroups = [
     .b-cover-main {
       grid-template-columns: 1fr;
     }
-    .b-cover-ridge {
-      width: min(52%, 260px);
+    .b-cover-hero {
+      width: min(64%, 340px);
       justify-self: end;
+    }
+    .b-glazes {
+      grid-template-columns: 1fr;
     }
     .b-index {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2645,7 +3579,6 @@ const dlGroups = [
     }
     .b-split,
     .b-lockups,
-    .b-apps,
     .b-rights,
     .b-jf,
     .b-voice {
@@ -2657,8 +3590,26 @@ const dlGroups = [
     .b-misuse {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    .b-app-nav span:not(.b-app-search) {
+    .b-site-nav > span:not(:last-child),
+    .b-hdr-nav {
       display: none;
+    }
+    .b-blk.is-wide .b-blk-label,
+    .b-share,
+    .b-print {
+      grid-template-columns: 1fr;
+    }
+    .b-devices {
+      grid-template-columns: 1fr 1fr;
+    }
+    .b-tabs-fig {
+      grid-column: 1 / -1;
+    }
+    .b-glaze {
+      grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+    }
+    .b-site-head {
+      padding: 0.8rem 1rem;
     }
     .b-gene-item {
       grid-template-columns: 1fr;
@@ -2675,6 +3626,12 @@ const dlGroups = [
     .b-cover-bar {
       padding-top: 4.5rem;
     }
+    .b-cover-plate .b-wall {
+      aspect-ratio: 1 / 1.05;
+    }
+    .b-cover-plate .b-wall :global(.b-wall-img) {
+      transform: scale(1.15);
+    }
     .b-sizes,
     .b-states {
       grid-template-columns: 1fr 1fr;
@@ -2684,6 +3641,12 @@ const dlGroups = [
     }
     .b-cats {
       grid-template-columns: 1fr;
+    }
+    .b-glaze-role {
+      grid-template-columns: 1.6rem 5.6rem minmax(0, 1fr);
+    }
+    .b-glaze-ok {
+      display: none;
     }
     .b-spec {
       grid-template-columns: 5rem minmax(0, 1fr);
