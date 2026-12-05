@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T04:31:51+08:00",
-    "zhCommitHead": "aafbb0f66f",
+    "lastUpdated": "2026-12-06T04:41:06+08:00",
+    "zhCommitHead": "0f27ee7fc5",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1210,
-        "fresh": 1125,
+        "fresh": 1126,
         "stale": 29,
         "metadata_stale": 48,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       }
     },
@@ -64560,8 +64560,8 @@
           "sourceContentHash": "sha256:6ceb4537a3a1b038",
           "sourceBodyHash": "sha256:1552e5d243b14d6d",
           "translatedAt": "2026-12-05T18:39:27.631097+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0f27ee7f",
+          "translationLastModified": "2026-12-06T04:31:52+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 81170,
@@ -86523,8 +86523,8 @@
           "sourceContentHash": "sha256:185ab3b992900167",
           "sourceBodyHash": "sha256:aed9c312bdc8464d",
           "translatedAt": "2026-12-05T20:06:42.439635+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0f27ee7f",
+          "translationLastModified": "2026-12-06T04:31:52+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 83935,
@@ -86549,7 +86549,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/penguins-in-taiwan.md",
+          "translatedFrom": "Society/台灣的企鵝.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:185ab3b992900167",
+          "sourceBodyHash": "sha256:aed9c312bdc8464d",
+          "translatedAt": "2026-12-05T20:28:49.068905+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 71,
+          "bytes": 64901,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
