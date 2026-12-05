@@ -1,16 +1,24 @@
 ---
-title: '国家宇宙センター：32年をかけて、まだ名前が揃っていない国のために宇宙局を揃える'
-description: '1991年、それは「籌備処」と呼ばれ、名前もロケットも自分の土地もなかった。32年後、それは名前にTaiwanを取り戻し、今や新竹の管制センターが24時間体制で9基の衛星の鼓動を追っている。4月3日の花蓮地震の日、それは地震後6分で任務を再設定し、3時間で撮像した。それは最後のピースである自前の打ち上げロケットを補うとともに、すでに承認され、最速で2028年に始動する月探査ミッションを控えている。'
+title: '国家宇宙センター：32年をかけて、まだ正式名称を持たない国のために宇宙庁を整えた'
+description: '1991年に設立された際、それは「国家太空計画室準備処」に過ぎず、正式名称さえなかった。32年後、行政法人へ改組され、英語名がNSPOからTASAへ変更され、初めて名称にTaiwanが含まれた。現在、新竹操作センターが24時間体制で9機の軌道上衛星を追跡し、2024年4月3日花蓮地震の発生から6分後にフォルモサット5号の任務を再設定、3時間後に撮像を行った。30年間、対外的には天気観測を行っているとしてきたが、フォルモサット8号で初めて軍事動向の監視であることを認めた。最後のピースは2030年代の自前の打ち上げロケット、そして最速で2028年の月探査ミッションである。'
 date: 2026-06-04
 category: 'Technology'
-tags: ['国家宇宙センター', 'TASA', '宇宙技術', '吳宗信', '福衛', '宇宙主権']
+tags:
+  [
+    '国家宇宙センター',
+    'TASA',
+    '宇宙技術',
+    '呉宗信',
+    'フォルモサット',
+    '宇宙主権',
+  ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: '国家宇宙センターの福衛8号光学リモートセンシング衛星の銀河公式ビジュアル'
+imageAlt: '国家宇宙センターのフォルモサット8号光学リモートセンシング衛星「銀河」の公式ビジュアル'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -27,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T04:05:48.395897+00:00'
+translatedAt: '2026-12-05T11:00:06.415048+00:00'
 ---
 
 2016年、メイデイ（五月天）「頑固」のMVには、荒れ地でロケットを造る中年男性が登場します。彼は白昼夢を見る変人のように扱われ、最後には自作ロケットを背負って空へ飛び立ちます。多くの台湾人が初めて呉宗信（ご・そうしん／ウー・ゾンシン）を知ったのは、どの国家機関を通じてもなく、このMVを通じてでした。つまり、あの「ロケットおじさん」です[^1]。
