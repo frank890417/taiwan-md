@@ -1,31 +1,34 @@
 ---
-title: 'Sodagreen: It Took Them Twenty Years to Realize They Had to Litigate for Their Own Name'
-description: "Formed by four students on the stage of the 2001 National Chengchi University Golden Melody Awards; discovered by Lin Weizhe at the 2003 Keelung Sea Music Festival; after completing the Vivaldi Project's fourth installment and touring Beijing and Berlin, they were sued in 2019 and only reclaimed their name at the Taipei Arena in 2023—Sodagreen spent twenty years learning that the first step for a Taiwanese indie band to debut is to register their band name."
+title: 'Sodagreen: It Took Them Twenty Years to Realize Their Own Name Would Be Subject to a Lawsuit'
+description: 'In 2001, on the stage of NCCU''s Golden Spin Awards, four students won the Best Popularity Award for Band with their song ''Peeping.'' In 2003, at the Gongliao International Rock Festival, producer Lin We-che listened to them perform on the Heatwave Rock Small Stage and simply said, "It''s this group." Since then, the Weiwad Project has traveled through Taitung, London, Beijing, and Berlin, with the album ''Winter Undone'' sweeping five Golden Melody Awards. However, starting in 2019, they entered a legal battle over their band name trademark, leading the six members to split their name into the new identity "Oaeen" to continue making music. It wasn''t until 2022 when Lin We-che announced it was "time to let go," that Wu Qing-feng finally shouted "We are Sodagreen" once again in front of 20,000 spectators at the Taipei Arena in 2023.'
 date: 2026-06-09
-author: 'Taiwan.md Contributors'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
-  - 'Sodagreen'
-  - 'Fish Ding Si'
-  - 'Wu Qing-feng'
-  - 'Taiwanese Music'
-  - 'Copyright'
-  - 'The Vivaldi Project'
-  - 'Lin Weizhe'
-readingTime: 28
+  [
+    'Sodagreen',
+    'Oaeen',
+    'Wu Qing-feng',
+    'Taiwanese Music',
+    'Copyright',
+    'Weiwad Project',
+    'Lin We-che',
+  ]
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-06-09
 lastHumanReview: true
-featured: false
-imageLicense: 'CC BY-SA 4.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
-translatedFrom: 'Music/蘇打綠.md'
-sourceCommitSha: 'ac048ecf8'
-sourceContentHash: 'sha256:0b7436a5f5ecebd9'
-sourceBodyHash: 'sha256:343b0b4aed90195f'
-translatedAt: '2026-07-24T10:40:41+08:00'
+readingTime: 28
 image: '/article-images/music/sodagreen-six-members-2014.webp'
 imageCredit: 'Solomon203'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
+viewpointFormed: true
+translatedFrom: 'Music/蘇打綠.md'
+sourceCommitSha: '14d15e8c3d'
+sourceContentHash: 'sha256:0b7436a5f5ecebd9'
+sourceBodyHash: 'sha256:343b0b4aed90195f'
+translatedAt: '2026-12-05T00:05:49.865026+00:00'
 ---
 
 # Sodagreen: It Took Them Twenty Years to Realize They Had to Litigate for Their Own Name
