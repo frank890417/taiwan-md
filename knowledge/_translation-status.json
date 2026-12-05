@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T12:58:37+08:00",
-    "zhCommitHead": "48ae431193",
+    "lastUpdated": "2026-12-05T12:58:54+08:00",
+    "zhCommitHead": "01e2a3c454",
     "totalZh": 1206,
     "activeLanguages": [
       "en",
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1206,
-        "fresh": 1139,
+        "fresh": 1140,
         "stale": 16,
-        "metadata_stale": 46,
+        "metadata_stale": 45,
         "missing": 5,
         "orphan": 0
       },
@@ -225084,20 +225084,18 @@
         "ar": {
           "path": "ar/Culture/indigenous-weaving-taiwan.md",
           "translatedFrom": "Culture/原住民織布.md",
-          "sourceCommitSha": "650297302f",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:e56ce4cd86cc45fe",
           "sourceBodyHash": "sha256:0221e0902ecca787",
-          "translatedAt": "2026-11-20T08:11:51.309080+00:00",
+          "translatedAt": "2026-12-05T04:58:33.735574+00:00",
           "translationLastCommit": "4f2fd4b5",
           "translationLastModified": "2026-11-20T17:39:02+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 41108,
+          "bytes": 41603,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/indigenous-weaving-taiwan.md",
@@ -238820,7 +238818,7 @@
           "translationLastModified": "2026-11-19T03:33:33+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 44549,
+          "bytes": 44551,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
