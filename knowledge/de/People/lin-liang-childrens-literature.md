@@ -1,13 +1,13 @@
 ---
-title: 'Lin Liang: Einfachheit ist gut, aber sie muss Tiefe besitzen'
-description: 'Ein taiwanesischer Kinderbuchautor, der 1946 mit einer Kiste voller Bücher von Xiamen in Keelung ankam. 1948 begann er als Redakteur der Kinderseite der frisch gegründeten „Guoyu Daily“ und schrieb fortan über dreiundsiebzig Jahre lang. Er entwickelte die Kunst der „einfachen Sprache“ und vertrat die Ansicht, dass Kinder als vollwertige Leser ernst genommen werden sollten. Seine Kolumne „Bilder beschreiben“ schrieb er von 1951 bis eine Woche vor seinem Tod im Alter von 95 Jahren und produzierte dabei fast sechstausend Beiträge; seine Essaysammlung „Kleine Sonne“ wurde über 130 Mal neu aufgelegt. Im Jahr 2012 erhielt er den Nationalen Kulturpreis und wurde 2018 zum ältesten Preisträger in der Geschichte der taiwanesischen Kinderliteratur.'
+title: 'Lin Liang: Einfach ist einfach, aber es muss eine Tiefe besitzen'
+description: 'Ein junger Mann, der 1946 mit einer Kiste voller Bücher in Keelung von einem Schiff aus Xiamen anlandete, trat 1948 als Redakteur der Kinderseite bei der frisch gegründeten „Guoyu Ribao“ in den Dienst des Blattes und schrieb fortan über dreiundsiebzig Jahre lang. Er entwickelte die „Kunst der einfachen Sprache“ und vertrat die Ansicht, dass Kinder als vollwertige Leser ernst genommen werden sollten. Seine Kolumne „Bilder beschreiben“ schrieb er von 1951 bis eine Woche vor seinem Tod im Alter von 95 Jahren; in dieser Zeit entstanden fast sechstausend Beiträge. Seine Essaysammlung „Kleine Sonne“ wurde über 130 Mal neu aufgelegt. Im Jahr 2012 erhielt er den Nationalen Kulturpreis und wurde 2018 zum ältesten Preisträger in der Geschichte der taiwanesischen Kinderliteratur.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
     'Kinderliteratur',
-    'Autor',
-    'Guoyu Daily',
+    'Schriftsteller',
+    'Guoyu Ribao',
     'Kunst der einfachen Sprache',
     'Kleine Sonne',
     'Kulturpionier',
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林良.md'
-sourceCommitSha: '20dcddf339'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:ff949a14cc54475a'
 sourceBodyHash: 'sha256:99fcaed64626278d'
-translatedAt: '2026-11-25T05:21:04.924822+00:00'
+translatedAt: '2026-12-05T17:04:33.913688+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

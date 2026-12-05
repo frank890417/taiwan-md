@@ -1,17 +1,17 @@
 ---
-title: 'Die taiwanische Folk-Bewegung'
-description: 'Vom „Singen der eigenen Lieder“ zur Transformation der chinesischsprachigen Musikwelt – die kulturelle Revolution der Jugend in den 1970er Jahren.'
+title: 'Die taiwanische Volksliedbewegung'
+description: 'Am 3. Dezember 1976 warf Li Shuang-ze während eines Konzerts am Tamkang-College eine Coca-Cola-Flasche zu Boden und fragte: „Warum singen wir die Lieder der Ausländer?“. Dies löste eine zehnjährige Musikbewegung aus. Von Yang Hsien mit „Vier Klänge der Nostalgie“ und Hu De-fu mit indigenen Melodien bis hin zur Generation von Qi Yu, Tsai Chin, Yeh Chia-hsiu und Li Chien-fu, die durch den Golden Voice Award und Folk-Wettbewerbe hervorgebracht wurde – Lieder wie „Nachfahre des Drachen“ und „Olivenbaum“ verbreiteten sich in der gesamten chinesischsprachigen Welt. Nach dem Ende der Bewegung wurde der Geist des „Eigene Lieder singen“ von Künstlern wie Lo Ta-yu, Cheer Chen und Zhang Xuan fortgeführt.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Folk-Bewegung',
-    'Campus-Folk',
-    'Golden Voice Awards',
+    'Volksliedbewegung',
+    'Campus-Volkslieder',
+    'Golden Voice Award',
     'Li Shuang-ze',
     'Yang Hsien',
     'Hu De-fu',
-    'Singt eure eigenen Lieder',
+    'Eigene Lieder singen',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T16:05:59.771121+00:00'
+translatedAt: '2026-12-05T17:27:56.282919+00:00'
 ---
 
 # Die taiwanische Folk-Bewegung
