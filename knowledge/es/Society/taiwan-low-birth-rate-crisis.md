@@ -1,14 +1,14 @@
 ---
-title: 'El último canto de la isla: el 0.695 que ni el Año del Dragón pudo rescatar'
-description: '2024 fue Año del Dragón, y se suponía que en Taiwán la gente se apresuraría a tener hijos por buen augurio; sin embargo, ese año nacieron 715 bebés menos que el año anterior, y por primera vez en 48 años falló la magia del Dragón. Al año siguiente, la tasa de fecundidad se desplomó a 0.695. Pero la clave real nunca fue que la población taiwanesa no quisiera tener hijos (más de siete de cada diez matrimonios tienen dos o más), sino que no se casa; aun así, el gobierno lleva diez años repartiendo dinero ante el problema equivocado, el de «no atreverse a tener hijos», y en ningún país del mundo se ha logrado comprar de vuelta la tasa de fecundidad.'
+title: 'El último canto de la isla: el 0.695 que ni el año del dragón pudo salvar'
+description: '2024 es el año del dragón, un momento en el que los taiwaneses deberían buscar la suerte mediante el nacimiento, pero este año hubo 715 bebés menos que el anterior; por primera vez en 48 años, la magia del año del dragón ha fallado. Al año siguiente, la tasa de fertilidad total colapsó hasta 0.695. El gobierno ha invertido casi NT$500,000 millones en diez años para incentivar la natalidad, pero el problema nunca ha sido que los taiwaneses no quieran tener hijos: más del 70% de las parejas casadas tienen dos o más hijos. Lo que realmente se ha derrumbado es el matrimonio; el dinero se entrega a las familias casadas, pero el déficit reside en quienes no se casan, y ningún país en el mundo ha logrado recuperar su tasa de fertilidad mediante incentivos económicos.'
 date: 2026-03-24
 category: 'Society'
 tags:
   [
     'baja natalidad',
     'población',
-    'tasa de fecundidad',
-    'no matrimonio',
+    'tasa de fertilidad',
+    'falta de matrimonio',
     'envejecimiento',
     'política demográfica',
     'generaciones',
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-18T21:03:35.130179+00:00'
+translatedAt: '2026-12-05T08:20:27.295499+00:00'
 ---
 
 # El último canto de la isla: el 0.695 que ni el Año del Dragón pudo rescatar

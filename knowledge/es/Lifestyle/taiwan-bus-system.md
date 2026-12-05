@@ -1,17 +1,17 @@
 ---
-title: 'El sistema de autobuses de Taiwán: cuando Hsinchu Bus se marcha, quién recoge a quienes no tienen volante'
-description: 'La mañana del 15 de septiembre de 2024, frente a la estación ferroviaria de Tongluo, más de 30 personas, desde niños de jardín de infancia hasta mayores de 90 años, tomaron el último servicio 5658 de Hsinchu Bus. Desde la primera ruta conjunta de Taipéi en 1977 hasta zonas rurales que quedaron con solo dos servicios al día, conductores con edad promedio de 51 años y el pase mensual TPASS que disparó en casi 70% los viajes en Hualien, el autobús siempre ha transportado a quienes no tienen opción: adolescentes que van a la escuela, mayores que no conducen, hogares sin vehículo. Y ahora se lo están retirando, ruta por ruta, bajo sus propios pies.'
+title: 'El sistema de autobuses de Taiwán: cuando Hsinchu Bus se va, ¿quién recoge a quienes no tienen volante?'
+description: 'En la mañana del 15 de septiembre de 2024, frente a la estación de tren de Tongluo en Miaoli, más de 30 personas, desde niños de guardería hasta ancianos de 90 años, aplaudieron para despedir el último viaje del autobús 5658 de Hsinchu Bus. El autobús transporta a personas sin volante: el 53,3 % de los hogares sin coche dependen del transporte público para salir, mientras que solo el 13,7 % de los hogares con coche lo hacen. Pero este sistema está dejando de operar primero en los lugares que más lo necesitan: los conductores de autobuses interurbanos han disminuido un tercio en seis años, con una edad media de 51 años; tras la retirada de los autobuses grandes, "Xingfu Xiao Huang" asumió 12 rutas en Miaoli, y la cobertura del transporte público en zonas rurales volvió a subir al 94 %.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
     'autobús',
-    'autobuses interurbanos',
+    'transporte de pasajeros',
     'transporte público',
     'TPASS',
     'zonas rurales',
     'equidad en el transporte',
-    'autobuses eléctricos',
+    'autobús eléctrico',
     'datos abiertos',
     'escasez de conductores',
   ]
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T05:51:42.180594+00:00'
+translatedAt: '2026-12-05T09:15:54.104437+00:00'
 ---
 
 La mañana del 15 de septiembre de 2024, frente a la estación ferroviaria de Tongluo, en Miaoli. Más de 30 personas estaban de pie bajo la señal de parada: la más pequeña aún iba al jardín de infancia; la mayor tenía 90 años. No esperaban un autobús para ir al trabajo ni uno para ir a la escuela. Esperaban el último servicio 5658 de Hsinchu Bus.

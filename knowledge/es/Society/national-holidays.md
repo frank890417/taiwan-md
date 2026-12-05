@@ -1,35 +1,37 @@
 ---
-title: 'Feriados nacionales: la historia de Taiwán escrita con “no ir a trabajar”'
-description: 'El primer feriado nacional legal de la República de China (Taiwán) no fue el Doble Diez ni el Año Nuevo: fue el 228, en 1997. Desde el “Día de la Vergüenza Política” del 17 de junio durante el dominio japonés hasta el choque de 2025 en el Yuan Legislativo sobre “Retrocesión vs. fin de la guerra”, cada fecha en rojo del calendario responde, desde algún régimen, qué debe conmemorar Taiwán y a quién pertenece. Pero descansar nunca ha sido sólo una cuestión nacional: también pregunta si las personas trabajadoras deben poder descansar.'
+title: 'Días festivos nacionales: Una historia de Taiwán escrita con el concepto de «no trabajar»'
+description: 'El primer día festivo legal de la República de China no fue el Día Nacional ni el Año Nuevo, sino el 28 de febrero, que no se convirtió en festivo hasta 1997. Desde el aniversario del inicio del gobierno el 17 de junio durante la ocupación japonesa (rebautizado por el Partido Popular de Taiwán como «aniversario de la vergüenza del gobierno»), hasta el debate historiográfico sobre la Restauración y el fin de la guerra provocado por la tercera lectura de la «Ley de Implementación de Aniversarios y Festivos» en el Legislativo en 2025, cada fecha marcada en rojo en el calendario es la respuesta de un régimen sobre qué debe conmemorar Taiwán y a quién pertenece; además, los días festivos son también una cuestión de derechos laborales, ya que unos 220,000 trabajadores domésticos migrantes ni siquiera están sujetos a la Ley de Estándares Laborales.'
 date: 2026-06-19
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '制度與政策'
 tags:
   [
-    'feriados nacionales',
-    'Ley de Implementación de Días Conmemorativos y Festividades',
-    '228',
-    'Día de la Retrocesión',
-    'derechos laborales',
-    'justicia transicional',
-    'identidad nacional',
-    'un día fijo de descanso y un día flexible',
+    'Días festivos nacionales',
+    'Ley de Implementación de Aniversarios y Festivos',
+    'Incidente del 28 de febrero',
+    'Día de la Restauración',
+    'Derechos laborales',
+    'Justicia transicional',
+    'Identidad nacional',
+    'Un día de descanso por cada siete días trabajados',
   ]
+subcategory: '制度與政策'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 18
+featured: false
 lastVerified: 2026-06-19
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/國定假日.md'
+image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
+imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
+relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-06-20T00:37:14+08:00'
-image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
-imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
-difficulty: 'intermediate'
+translatedAt: '2026-12-05T09:33:25.976406+00:00'
 ---
 
 # Feriados nacionales: la historia de Taiwán escrita con “no ir a trabajar”

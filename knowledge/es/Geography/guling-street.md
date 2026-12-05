@@ -1,24 +1,24 @@
 ---
-title: 'Calle Guling: la calle de libros que dejaron los japoneses, el joven de Yang Dechang, el palacio del Gobierno Nacional'
-description: 'La calle Guling es una calle de 1,2 km en Taipéi; en 1922 se llamaba Sakuma-cho y en 1947 fue renombrada en honor a Guling del monte Lu en Jiangxi. Tras la guerra, los libros dejados por los japoneses se colocaron al borde de la calle, convirtiéndose en la primera calle de libros usados de Taiwán, con más de doscientos puestos en su apogeo. En 1961, Mao Wu, de 16 años, apuñaló a muerte a Liu Min, de 15 años, en esta calle, y Yang Dechang la llevó al cine. Los puestos de libros se trasladaron, pero el museo histórico de estilo palaciego y el estanque de lotos de 1921 siguen allí.'
+title: 'Guli Lane: La calle de libros dejada por los japoneses, la juventud de Edward Yang y el palacio del Gobierno Nacionalista'
+description: 'Una calle de 1.2 km en Taipéi que se llamaba Sakuma-cho durante la reforma de los nombres de los barrios en 1922, y recibió el nombre de Guli tras la montaña Lushan en Jiangxi en 1947. Tras la repatriación de los japoneses en 1945, los libros que no pudieron llevarse se vendieron a bajo precio en las aceras; la librería Songlin abrió ese mismo año, convirtiendo este lugar en la primera calle de libros usados de Taiwán, llegando a tener más de 200 tiendas en su apogeo. En 1961, Mao Wu, de 16 años, apuñaló hasta la muerte a Liu Min, de 15, un evento que Edward Yang filmaría 30 años después en una película de 237 minutos. Los puestos de libros se trasladaron al Guanghua Digital Plaza a partir de 1974, pero el complejo de museos de estilo palaciego y el estanque de lotos de 1921 aún permanecen en su lugar original.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Calle Guling',
+    'Guli Lane',
     'Academia Nanhai',
-    'Taipéi',
+    'Ciudad de Taipéi',
     'Distrito Zhongzheng',
     'Barrio histórico',
     'Calle de libros usados',
-    'Yang Dechang',
-    'Caso de asesinato juvenil de la calle Guling',
+    'Edward Yang',
+    'El incidente del asesinato en Guli Lane',
     'Museo Nacional de Historia',
     'Jardín Botánico de Taipéi',
-    'Pequeño Teatro de la Calle Guling',
+    'Teatro pequeño de Guli Lane',
     'Sakuma-cho',
     'Kodama-cho',
-    'Centro Comercial Guanghua',
+    'Guanghua Digital Plaza',
     'Librería Songlin',
     'Serie de barrios históricos',
   ]
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-06T00:25:01.751986+00:00'
+translatedAt: '2026-12-05T08:35:40.409457+00:00'
 ---
 
 # Calle Guling: la calle de libros que dejaron los japoneses, el adolescente de Edward Yang y los palacios del Gobierno nacionalista
