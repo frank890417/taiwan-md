@@ -1,15 +1,15 @@
 ---
-title: '葉廷皓：テクノロジーの「正しくない」使い方から予期せぬ音像を引き出したアーティスト、43歳でひとつの生態系を遺しました'
-description: '1981年に桃園で生まれ、輔仁大学応用美術学科でコンピューター・アニメーションを学び、台北芸術大学科技芸術研究所に進みました。友人たちは彼をPUTAと呼びました。2007年の失声祭創設への参加、2013年の姚仲涵との音像デュオHH結成、2017年のTouchDesignerTW共同運営、2018年の噪流の継承まで、彼は一貫してひとつのことを続けました。道具を解体し、より多くの人が使えるようにすることです。2024年11月12日に43歳で早逝した彼が遺したのは、個人作品のリストではなく、台湾の音像芸術というひとつの生態系でした。'
+title: 'イェ・ティンハオ：テクノロジーを「不正確」に使い、予期せぬ音響映像芸術を生み出すアーティスト。43歳で残した生態系'
+description: '1981年桃園生まれ。輔仁大学応用美術学科でコンピュータアニメーションを専攻し、北華芸術大学の科学技術芸術研究所で修士号を取得。友人からは「PUTA」と呼ばれている。2007年に「失声祭（Lost Voice Festival）」の共同設立に参加し、翌年にはディレクターに就任。2013年に姚仲涵と音響映像ユニット「HH」を結成。2017年には蛍光灯を用いたテクノ・アルバム『remotion』をリリースし、同年、陳品辰と共にTouchDesignerの中国語コミュニティを立ち上げた。2018年には「噪流（Fluid Noise）」を引き継ぎ、次世代のクリエイターを育成するプラットフォームへと転換させた。2024年11月12日、43歳の若さで逝去。彼が遺したのは個人の作品リストではなく、台湾における音響映像芸術の基盤そのものである。'
 date: 2026-05-22
 category: 'Art'
 tags:
   [
     'サウンドアート',
-    '音像芸術',
-    'ニューメディアアート',
+    '音響映像芸術',
+    'ニューメディア・アート',
     '現代アート',
-    '葉廷皓',
+    'イェ・ティンハオ',
     'PUTA',
     'Yeh Ting-Hao',
     '失声祭',
@@ -26,19 +26,19 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-22
 lastHumanReview: false
-researchReport: reports/research/2026-05/yeh-ting-hao.md
+researchReport: 'reports/research/2026-05/yeh-ting-hao.md'
 readingTime: 22
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Art/葉廷皓.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a5453a6f1dbec222'
-sourceBodyHash: 'sha256:8bfc60cfb32ca5a1'
-translatedAt: '2026-09-26T11:10:11+08:00'
 image: '/article-images/art/yeh-ting-hao-reverberation-hero-2024.webp'
 imageCredit: '臺中國家歌劇院 NTT'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.youtube.com/watch?v=_-L_wAYDmBs'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Art/葉廷皓.md'
+sourceCommitSha: 'f968b88fb5'
+sourceContentHash: 'sha256:a5453a6f1dbec222'
+sourceBodyHash: 'sha256:8bfc60cfb32ca5a1'
+translatedAt: '2026-12-05T02:48:04.404494+00:00'
 ---
 
 ## 葉廷皓：テクノロジーの「正しくない」使い方から予期せぬ音像を引き出したアーティスト、43歳でひとつの生態系を遺しました
