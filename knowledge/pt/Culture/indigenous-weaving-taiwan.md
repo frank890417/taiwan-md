@@ -1,15 +1,15 @@
 ---
-title: 'Cultura de tecelagem dos povos indígenas de Taiwan: tecendo a memória familiar de volta ao corpo'
-description: 'Do linho do povo Atayal, aos trajes centenários do povo Saisiyat, até a técnica de tecelagem suplementar do povo Puyuma, compreenda como a tecelagem indígena de Taiwan conecta a vida das mulheres, os padrões familiares, a identidade étnica, a ordem ritual e o renascimento cultural contemporâneo, examinando também as responsabilidades e limites das coleções de museus, da transmissão nas aldeias e do sistema de bens culturais na preservação das técnicas tradicionais.'
+title: 'Cultura de Tecelagem dos Povos Indígenas de Taiwan: Tecendo a Memória Familiar no Corpo'
+description: 'Para o povo Atayal, desde o cultivo e descascamento do cânhamo até a torção do fio e o tingimento, cada etapa exige tempo e memória. Para o Grande Festival de Basda ao longo de dez anos, as tecelãs Saisiyat de Miaoli passaram três anos reaprendendo técnicas interrompidas para recriar dez peças de vestuário, baseando-se em trajes centenários preservados em museus. O povo Puyuma utiliza a técnica de tecelagem intercalada e padrões de losangos para expressar a ordem de identidade, sendo registrada como artesanato tradicional do condado de Taitung em 2024. Da vida das mulheres às normas gaga, passando pelas coleções de museus e pela transmissão tribal, como esses tecidos são preservados e quem decide como serão transmitidos são questões continuamente debatidas.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Povos indígenas',
-    'tecelagem',
-    'artesanato tradicional',
-    'vestuário',
-    'renascimento cultural',
+    'Povos Indígenas',
+    'Tecelagem',
+    'Artesanato Tradicional',
+    'Vestuário',
+    'Revitalização Cultural',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:10:43.920508+00:00'
+translatedAt: '2026-12-05T04:56:01.630764+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A tecelagem dos povos indígenas de Taiwan não consiste em adicionar um belo padrão ao tecido, mas em tecer juntos na vida materiais, corpos, famílias e ordens locais. O povo Atayal usa o rami como material principal; do plantio, descascamento, raspagem, fiação, tingimento ao urdume, cada etapa requer tempo e memória. As tecelãs do povo Saisiyat, para que suas famílias pudessem vestir os trajes do festival Pas-ta'ai, reanalisaram roupas colecionadas pelo museu há quase cem anos, gastando três anos reaprendendo técnicas já interrompidas. A tecelagem do povo Puyuma, por sua vez, exibe a estética e as relações sociais do grupo étnico através da tecelagem suplementar, padrões losangulares e da ordem de identidade do vestuário. Juntas, estas histórias apontam que a tecelagem é tanto ofício quanto linguagem, parentesco, gênero, ritual e conhecimento da terra. O renascimento de hoje não se limita a fazer roupas antigas parecerem autênticas, mas faz com que as aldeias voltem a decidir quais conhecimentos podem ser transmitidos, como transmiti-los e a quem transmiti-los.

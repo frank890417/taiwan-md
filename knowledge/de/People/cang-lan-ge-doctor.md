@@ -1,15 +1,15 @@
 ---
-title: 'Canglan Ge: Den weißen Kittel vor die Kamera bringen'
-description: 'Kinderarzt und Absolvent der Medizinischen Fakultät der NTU, derzeit Oberarzt in der Dr. Appletree Klinik (Zweigstelle Beita. Er wechselte von reinem Fachwissen zu Analysen medizinischer Serien und Kommentaren zu aktuellen Themen und prägte die öffentliche Debatte über Impfstoffe während der Pandemie. Er verfolgt das Ziel, Medizin so zu erklären, dass sie jeder versteht, und wahrt dabei stets die Grenze zwischen Professionalität, Unterhaltung und kommerziellen Kooperationen.'
+title: 'Canglan Ge: Die Distanz der weißen Kittel vor die Kamera bringen'
+description: 'Ein Kinderarzt mit Abschluss an der Medizinischen Fakultät der National Taiwan University, derzeit Oberarzt am Apple Tree Nord-Zweig. Seit 2017 betreibt er „Canglan Ges medizinische Welt“. Er wandelte sich von rein fachwissenschaftlichen Videos hin zur Analyse von Krankenhausserien und aktuellen Kommentaren. Während der Pandemie trat er durch Impferklärungen in die öffentliche Debatte ein und verfolgt das Prinzip: „Medizin auf eine Weise erklären, die das Publikum versteht“. Auf YouTube analysiert er Filme und Serien, im Podcast spricht er über medizinische Nachrichten, während Fangizi für ausführliche Artikel reserviert bleibt. Zudem veröffentlicht er Bücher und leitet Vorträge, wobei er stets die Grenze zwischen Professionalität, Performance und kommerzieller Zusammenarbeit wahrt.'
 date: 2026-08-16
 category: 'People'
 tags:
   [
     'Canglan Ge',
     'Wu Qiying',
-    'medizinische Aufklärung',
+    'Medizinische Aufklärung',
     'YouTube',
-    'öffentliche Gesundheit',
+    'Öffentliche Gesundheit',
   ]
 subcategory: '醫療與公共溝通'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T11:37:03+08:00'
+translatedAt: '2026-12-05T04:59:09.496258+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

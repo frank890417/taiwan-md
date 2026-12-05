@@ -1,17 +1,17 @@
 ---
-title: 'A Cultura dos Doces e Bolos de Taiwan'
-description: 'Dos bolos Fengyan da Yu Zhen Zhai (Lukang, 1877) aos ovos salgados de Chen Yao-xun, esgotados em 30 segundos: 150 anos de história da confeitaria de Taiwan.'
+title: 'Cultura de Confeitaria de Taiwan'
+description: 'A confeitaria Yuzhenzhai, em Lukang, abriu as suas portas em 1877 durante o reinado do Imperador Guangxu da Dinastia Qing, e a sua receita de bolo Fengyan foi transmitida por cinco gerações ao longo de 148 anos. Desde o mestre Ah-Ming, de Shengang, que aperfeiçoou os biscoitos de malte para criar o bolo Taiyang, até à redução e quadratura do bolo de abacaxi Ichifukudo durante o período de ocupação japonesa; desde a invenção do pastry de gema de ovo pela Baoquan, em Fengyuan, até ao uso de abacaxis locais pela Micro Heat Hill para impulsionar 270 hectares de cultivo por contrato. A técnica de mil camadas de massa folhada sustenta a venda diária de 400.000 unidades de pastries de fluxo de creme e Hanbing Gelato, além do pastry de gema de terra vermelha, que esgota em menos de trinta segundos após o lançamento pelo campeão mundial de panificação. Em 150 anos, as aparências mudaram inúmeras vezes, mas a complexidade das camadas dos recheios permanece essencialmente a mesma.'
 date: 2026-05-03
 category: 'Food'
 tags:
   [
     'confeitaria',
-    'bolo tradicional',
-    'pineapple cake',
-    'bolo de gema de ovo salgada',
-    'sun cake',
+    'Hanbing',
+    'bolo de abacaxi',
+    'pastry de gema de ovo',
+    'bolo Taiyang',
     'Festival do Meio Outono',
-    'lembrança',
+    'presente de viagem',
     'massa folhada',
     'cultura gastronômica',
   ]
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-11T01:05:48+08:00'
+translatedAt: '2026-12-05T04:58:07.395687+00:00'
 ---
 
 # A Cultura dos Doces e Bolos de Taiwan

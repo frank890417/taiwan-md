@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan-Chatoyancy: Wie ein Lichtstrahl aus den Erzadern von Hualien in das kollektive Gedächtnis gelangt'
-description: 'Taiwan-Chatoyancy bezieht sich auf Material, das Chatoyancy (Katzenauge) bei Taiwanit im Bereich Fengtien, Hualien, zeigt. Der Glanz entsteht durch die Kombination paralleler Fasern und facettierter Bearbeitung und wirft Licht auf die Geschichte des Asbestabbaus, der Bergbauarbeit, der häuslichen Verarbeitung, der Jade-Kunst und der musealen Bewahrung.'
+title: 'Taiwan-Chatoyance: Wie ein Lichtstrahl aus den Erzen von Hualien in das lokale Gedächtnis eindringt'
+description: 'Taiwan-Chatoyance ist nicht der Beiname für Chatoyance-Edelsteine in Taiwan, sondern eine visuelle Varietät des Taiwan-Glitzerspregels (Taiwan Sphene), die im Gebiet Fengtian in Hualien das Chatoyance-Phänomen zeigt: Parallel angeordnete Fasern im Stein erzeugen erst durch einen präzisen Schliff der Facetten einen Lichtstreifen, der sich mit dem Lichteinfall bewegt. Von Begleitgestein, das in den 1930er Jahren neben Asbestminen als Abfall galt, über die Wiederentdeckung 1956 und den Bergbau-Höhepunkt 1975 bis hin zum Bild der Bergleute, die Steine den Berg hinabtragen, und dem Geräusch des Jade-Schleifens in Heimwerkstätten – hinter diesem Lichtstrahl steht die Arbeit und das kollektive Gedächtnis eines ganzen Bergwerks.'
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'Taiwan-Chatoyancy',
-    'Taiwanit',
-    'Chatoyancy-Jade',
-    'Fengtien-Jade',
+    'Taiwan-Chatoyance',
+    'Taiwan-Jade',
+    'Chatoyance-Glitzerspregel',
+    'Fengtian-Jade',
     'Hualien',
-    'Mineralogie',
+    'Mineralien',
     'Jade-Schnitzerei',
   ]
 subcategory: '工藝與美學'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Landschaftsbild des Berggebiets von Hualien, wo die Erzadern von Taiwanit liegen'
+imageAlt: 'Gebirgslandschaft im Landkreis Hualien, das Gebiet, in dem sich die Erzgänge des Taiwan-Glitzerspregels befinden'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-23T11:48:02+08:00'
+translatedAt: '2026-12-05T04:52:21.939184+00:00'
 ---
 
 # Taiwan-Chatoyancy: Wie ein Lichtstrahl aus den Erzadern von Hualien in das kollektive Gedächtnis gelangt

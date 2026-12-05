@@ -1,15 +1,15 @@
 ---
-title: 'Little Tigers: Gekaufte Melodien, gefüllt mit eigenem Jugendtraum'
-description: 'Ein 1988 auf dem taiwanesischen Fernsehen entstandenes Casting-Format suchte drei junge Männer, die der Mädchengruppe „Little Cats“ Gesellschaft leisteten – und fand stattdessen eine Band, die japanische Songs coverte und sich an japanische Jugendstars orientierte. Von 200.000 verkauften Songs in fünf Tagen über die Fans, die die Band von Taipeh nach Kaohsiung verfolgten, bis hin zum ersten Konzert 1991 über die Taiwanstraße. Die meisten Teile waren importiert, doch Taiwan feierte sie als das robusteste Jugendgefühl – und die drei Sänger verließen später alle die Straße.'
+title: 'Little Tigers: Gekaufte Melodien, gefüllt mit eigener Jugend'
+description: 'Im Juli 1988 wählte die CTS-Castingshow „Jugend-Duell“ für die Mädchengruppe Little Cats drei Jungen als Begleitsänger und -tänzer aus und formte so eine konstruierte Idol-Gruppe: Das Modell orientierte sich an der japanischen Gruppe Shonentai, ihr größter Hit „Green Apple Paradise“ kaufte die Rechte an der Originalmelodie von Shonentai und versah sie mit einem chinesischen Text. Ihr Debütalbum 1989 verkaufte sich in fünf Tagen fast 200.000 Mal, Fans verfolgten sie von Taipeh bis nach Kaohsiung, 1991 sangen sie ihre Jugend sogar über die Taiwanstraße hinweg. Fast alle Bestandteile waren importiert, doch Taiwan verwandelte sie in die festeste Jugenderinnerung einer ganzen Generation.'
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
 tags:
   [
     'Taiwanesische Popmusik',
-    'Idolgruppe',
+    'Idol-Gruppe',
     'Little Tigers',
-    '80er-Musik',
+    '80er-Jahre-Musik',
     'Jugendkultur',
   ]
 subcategory: '流行文化'
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-11-18T14:35:48.693682+00:00'
+translatedAt: '2026-12-05T04:47:57.487782+00:00'
 ---
 
 # Little Tigers: Gekaufte Melodien, gefüllt mit eigenem Jugendtraum

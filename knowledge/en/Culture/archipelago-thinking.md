@@ -1,16 +1,16 @@
 ---
-title: 'Archipelago Thinking: Placing Taiwan Back on the Map of the Malay World'
-description: 'Taiwan is not only an isolated island on the margins of China; it is also the northeastern edge of the Malay world, the homeland of Austronesian languages, and the starting point of Pacific dispersal. Rotate the map 30 degrees southward, and you will see another coordinate system that is entirely valid yet long overlooked.'
+title: 'Archipelagic Thinking: Placing Taiwan Back onto the Map of the Malay World'
+description: 'Rotate the map of Taiwan 30 degrees south, and you see a different map: Taiwan is the northeastern edge of the Nusantara (Malay World), the linguistic homeland of 400 million Austronesian speakers, and the starting point of Pacific expansion. Jade rings from Fengtian, Hualien dating back 3,500 years have appeared in archaeological sites across the Philippines, Vietnam, and Thailand; linguist Blust estimated that nine of the ten major Austronesian branches are located in Taiwan; and the Tao language of Lanyu shares a 60% similarity with the Ivatan language of Batanes. This article restores this missing map.'
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
-    'Archipelago',
-    'Austronesian Languages',
+    'archipelago',
+    'Austronesian',
     'Nusantara',
-    'Taiwan Island History',
-    'Indigenous Peoples',
-    'Cultural Geography',
+    'Taiwan island history',
+    'Indigenous peoples',
+    'cultural geography',
   ]
 subcategory: '文化地理'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-18T19:25:39.620890+00:00'
+translatedAt: '2026-12-05T03:55:42.903723+00:00'
 ---
 
 > **30-Second Overview:** Spread out a map of Taiwan, and most people see a small island on the edge of mainland China. But if you rotate the map 30 degrees clockwise and extend it southward, you will see another equally valid map: Taiwan is simultaneously the northeastern tip of the _Nusantara_ (Malay world), the linguistic homeland of 400 million Austronesian speakers, and the starting point of Pacific expansion history. A jade ring collected from Fengtian, Hualien, appeared in archaeological sites in Batan, Luzon, Vietnam, and Thailand 3,500 years ago. Linguist Robert Blust deduced from lexical diversity that nine of the ten major Austronesian branches are located in Taiwan. The language spoken by the Tao people of Orchid Island shares a 60% similarity with the _Ivatan_ of Batan. This article aims to restore the missing map, allowing both maps to reveal the true Taiwan together.

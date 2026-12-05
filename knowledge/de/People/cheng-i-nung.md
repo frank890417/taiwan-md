@@ -1,25 +1,25 @@
 ---
-title: 'Enno Cheng: Die ehrlichsten Lieder in der fremdesten Sprache schreiben – sieben Jahre vom Coming-out 2016 bis zu den doppelten Golden Melody Awards für taiwanesische Musik 2023'
-description: 'Die 1987 in Yilan geborene interdisziplinäre Künstlerin ist die Tochter des Regisseurs Cheng Wen-tang und einer ehemaligen Residenz-Sängerin und erfahrenen Musikerin. 2007 debütierte sie als Hauptdarstellerin, Drehbuchautorin und Komponistin von „Summer’s Tail“ und wurde für den Golden Horse Award als beste Nachwuchsdarstellerin nominiert. 2011 erschien ihr erstes Album „Neptune“, das ausschließlich Mandarin-Kompositionen enthielt. 2016 outete sie sich auf Facebook und ließ sich im selben Monat von Yang Cheng-tse scheiden. 2022 veröffentlichte sie ihr erstes rein taiwanesischsprachiges Album „Mercury Retrograde“ und gewann 2023 die Golden Melody Awards für die beste taiwanesische Sängerin und das beste taiwanesische Album – eine doppelte Auszeichnung –, wobei sie in ihrer Dankesrede sagte: „Taiwanesisch hat mich gelehrt, den Kopf zu senken.“'
+title: 'Enno Cheng: Mit der fremdesten Sprache die ehrlichsten Lieder schreiben – Sieben Jahre vom Coming-out 2016 bis zu den doppelten Goldenen Qin-Awards für Taiwanesisch 2023'
+description: 'Geboren 1987 in Yilan, ist sie die Tochter des Regisseurs Cheng Wen-tang und einer erfahrenen Musikerin. Ihr Debüt gelang 2007 als Hauptdarstellerin, Drehbuchautorin und Komponistin des von ihrem Vater inszenierten Films „Der Sommer hinter uns“, für den sie für den Goldenen Falke als beste Newcomerin nominiert wurde; ihr Debütalbum „Neptun“ aus dem Jahr 2011 bestand vollständig aus Mandarin-Kompositionen; 2016 machte sie ihre Homosexualität auf Facebook öffentlich und ließ im selben Monat die Scheidung von ihrem Ex-Mann Yang Da-zheng unterzeichnen; 2022 veröffentlichte sie ihr erstes rein taiwanesischsprachiges Album „Mercury Retrograde“, mit dem sie 2023 die Goldenen Qin-Awards als beste taiwanesische Sängerin und für das beste taiwanesische Album gewann und dabei die Worte „Das Taiwanesische lehrte mich Demut“ in ihre Dankesrede einbrachte.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
-    'Person',
+    'Personen',
     'Enno Cheng',
     'Enno Cheng',
     'Taiwanesische Musik',
-    'Golden Melody Awards',
+    'Golden Qin Awards',
     'Mercury Retrograde',
     'Mercury Retrograde',
     'Cheng Wen-tang',
-    'Mighty Tiger Chocolate',
+    'Tiger Chocolate',
     'To Uranus',
-    'Neptune',
-    'Yang Cheng-tse',
+    'Neptun',
+    'Yang Da-zheng',
     'Fire EX.',
-    'Identitätsnarrativ',
-    'Indie-Musik',
+    'Identitätsnarrative',
+    'Independent Music',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/鄭宜農.md'
 readingTime: 18
 translatedFrom: 'People/鄭宜農.md'
-sourceCommitSha: 'fc0798f30d'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:9978590a40b2bfce'
 sourceBodyHash: 'sha256:2eaa36629936ca3c'
-translatedAt: '2026-11-27T04:38:48.779124+00:00'
+translatedAt: '2026-12-05T05:00:29.708134+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Enno Cheng wurde am 19. März 1987 in Ilan geboren. Ihr Vater ist der taiwanesische Neofilm-Regisseur James Cheng. 2007 debütierte sie als Schauspielerin, Drehbuchautorin und Komponistin im Film „Ende des Sommers“ des Vaters, wurde für den 44. Goldenen Lorbeer nominiert; 2011 veröffentlichte sie ihr erstes Solo-Album „Neptun“ (Neptune); am 3. Januar 2016 kam sie auf Facebook mit ihrer sexuellen Orientierung heraus, im selben Monat schrieb sie sich mit dem Sänger des Feuerlöscher-Bands Yang Da-Zhong scheiden lassen; 2022 veröffentlichte sie ihr erstes völlig taiwanesisches Album „Wassertropfen“ (Mercury Retrograde); am 1. Juli 2023 gewann sie beim 34. Goldton-Preis in zwei Kategorien: Beste taiwanesische Sängerin und Bestes taiwanesisches Album. In einem Album-Interview sagte sie: „Also habe ich direkt mit einer Sprache, die ich nicht so gut kann, angefangen, mir selbst schwieriger zu machen.“ — Die Kreativschwierigkeit als Methode der Ehrlichkeit.

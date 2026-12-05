@@ -1,17 +1,17 @@
 ---
-title: 'The Sanying Line: A 14.29-Kilometer Commuter Shortcut and the Unfinished Urban Negotiation Beneath the Viaduct'
-description: 'On the early morning of December 24, 2023, the final U-shaped beam was lifted into place on Jieshou Road in Sanxia; on June 30, 2026, the Sanying Line finally carried its first passengers. This 14.29-kilometer elevated shortcut shortens the distance between the Sanying area and the core of the Taipei-New Taipei metropolitan region, yet it also brings the promises of safety testing, noise control, transfer connectivity, and urban regeneration into daily life.'
+title: 'Sanyin Line: A 14.29 km Commuter Shortcut and the Ongoing Urban Negotiations Beneath the Viaducts'
+description: "Scheduled to officially open on June 30, 2026, the Sanyin Line spans 14.29 km with 12 stations, connecting Sanxia to Yingge from Dingpu in Tucheng, providing transfers to the Bannan Line and Taiwan Railways. With a passenger capacity of 330 per two-car train set, bus connections and existing routes will continue to fill gaps during early morning and late evening hours. Issues such as noise along the route, land acquisition in Maizaiyuan, and residents' housing rights have become part of daily life as the trains arrive. This article documents how a metro line is truly integrated into a city through the lenses of transfers, capacity, and land governance."
 date: 2026-08-16
 category: 'Geography'
 tags:
   [
-    'Sanying Line',
+    'Sanyin Line',
     'New Taipei Metro',
     'Sanxia',
     'Yingge',
     'Maizaiyuan',
     'Public Transportation',
-    'Bus Feeder Services',
+    'Bus Connection',
     'Urban Development',
   ]
 subcategory: '城市與人文地理'
@@ -22,49 +22,49 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/三鶯線.md'
-sourceCommitSha: 'c91ee5dca'
-sourceContentHash: 'sha256:d1828d3d37dfb27c'
-sourceBodyHash: 'sha256:cfda5c461d2cd71a'
-translatedAt: '2026-09-11T12:42:07+08:00'
+sourceCommitSha: '4412b8d6bf'
+sourceContentHash: 'sha256:5faf80cdc2b8a27e'
+sourceBodyHash: 'sha256:9fcb7bf07ccdb803'
+translatedAt: '2026-12-05T04:11:10.184809+00:00'
 ---
 
-![The Sanying Line EMU captured in 2023, parked at the testing ground with hills and night sky in the background.](https://upload.wikimedia.org/wikipedia/commons/c/c3/New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)
+![An EMU of the Sanying Line photographed in 2023, with the train parked at a testing site against a backdrop of hills and night.](https://upload.wikimedia.org/wikipedia/commons/c/c3/New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)
 
-_Image: New Taipei Metro Sanying Line EMU 20230830.jpg / Yu tptw / Wikimedia Commons / Used under Attribution only license per file page; image not cropped. [File page](https://commons.wikimedia.org/wiki/File:New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)_
+_Image: New Taipei Metro Sanying Line EMU 20230830.jpg／Yu tptw／Wikimedia Commons／Used under Attribution only license; image uncropped. [File page](https://commons.wikimedia.org/wiki/File:New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)_
 
-> **30-Second Overview:** The Sanying Line, which opened on June 30, 2026, spans 14.29 kilometers with 12 stations, running from Dingpu in Tucheng through Sanxia to Yingge, allowing passengers to transfer to the Taipei Metro Bannan Line and the Taiwan Railways Administration (TRA) more directly. Each train consists of only two cars with a capacity of 330 passengers. After opening, buses will still be responsible for station-area feeder services, early morning and late evening hours, and destinations such as old streets and campuses. This line shortens travel distance but also brings capacity constraints, noise issues, and the problems of land acquisition and residents' rights in Maizaiyuan into the same transportation network. [^2] [^5] [^8] [^11] [^12] [^14] [^15] [^16] [^17]
+> **30-Second Overview:** Scheduled to open on June 30, 2026, the Sanying Line spans 14.29 kilometers with 12 stations, running from Dingpu in Tucheng through Sanxia to Yingge, providing passengers with more direct transfers to the Bannan Line and the Taiwan Railways Administration (TRA). Each train consists of only two cars with a capacity of 330 passengers; even after the line opens, buses will still be responsible for feeder services outside stations and serving destinations such as old streets and school zones during early morning and late evening hours. While this line shortens travel distances, it also brings issues regarding transport capacity, noise, and the land acquisition and residential rights of residents in Maizaiyuan into the same transportation network. [^2] [^5] [^8] [^11] [^12] [^14] [^15] [^16] [^17]
 
 ## Quick Facts
 
-| What You Want to Know First | Verified Data                                                                                                                                                                                                                                                                          |
-| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Route**                   | From Dingpu to Yingtao Fude, with 12 stations connecting Tucheng, Sanxia, and Yingge. [^2]                                                                                                                                                                                             |
-| **Transfers**               | Dingpu connects to the Taipei Metro Bannan Line; Yingge Station is planned to connect with the TRA Yingge Station. [^2] [^5]                                                                                                                                                           |
-| **Trains**                  | Two-car trains per set; official data lists a capacity of 330 passengers; peak-hour headways during trial operations are as frequent as 2.2 to 3 minutes. [^8] [^12]                                                                                                                   |
-| **Buses**                   | The New Taipei City Bureau of Transportation has planned feeder services for all 12 stations, newly established the Sanying Line 1 and Yingtao Fude Station to Ming Chuan University (Taoyuan Campus) shuttle buses, and adjusted routes Sanying Line 2, 706, 707, 731, and 889. [^11] |
-| **Main Controversy**        | Maizaiyuan (Maizi Yuan) involves station placement, depot location, land acquisition, urban planning, and residents' rights; this article presents both resident claims and government responses. [^14] [^15] [^16] [^17]                                                              |
+| What you might want to know | Verified Information                                                                                                                                                                                                         |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Route**                   | From Dingpu to Yingtao Fude, with a total of 12 stations, connecting Tucheng, Sanxia, and Yingge. [^2]                                                                                                                       |
+| **Transfers**               | Dingpu connects to the Taipei Metro Bannan Line; Yingge Station is planned to connect with the TRA Yingge Station. [^2] [^5]                                                                                                 |
+| **Trains**                  | Each train consists of two cars, with an official passenger capacity of 330 people; during trial operations, peak headway is approximately 2.2 to 3 minutes. [^8] [^12]                                                      |
+| **Buses**                   | The New Taipei City Bureau of Transportation has planned shuttle services for 12 stations and established or adjusted routes such as Sanying 1, Sanying 2, 706, 707, 731, and 889. [^11]                                     |
+| **Main Controversies**      | Maizaiyuan (Maiziyuan) involves station locations, the depot, land acquisition, urban planning, and residents' residential rights; this article lists both resident claims and government responses. [^14] [^15] [^16] [^17] |
 
-**Reading Highlights:** This is not merely a simplified guide to the stations on a route, but an observation of how transfers, capacity, and land governance occur simultaneously, starting from "how a line enters daily life."
+**Reading Focus:** This is not just a summary introducing the stations; it starts from "how a line enters daily life" to observe how transfers, transport capacity, and land governance occur simultaneously.
 
-In the early morning of December 24, 2023, on Jieshou Road in Sanxia, a crane placed the final section of the Sanying Line's upper and lower U-shaped beams into position. The New Taipei City Bureau of Rapid Transit Engineering referred to this moment as "closing the gap" (he long): the 14.29-kilometer elevated route finally connected into a complete line between Tucheng, Sanxia, and Yingge. [^1]
+In the early hours of December 24, 2023, on Jieshou Road in Sanxia, a crane placed the final U-shaped girders for the northbound and southbound sections of the Sanying Line into position. The New Taipei City Bureau of Rapid Transit Engineering called this moment "closure": the 14.29-kilometer elevated route was finally connected into a complete line between Tucheng, Sanxia, and Yingge. [^1]
 
-Two and a half years later, at 2:00 PM on June 30, 2026, the train departed from Dingpu Station, and the Sanying Line officially opened for service. It is not a sudden tourist shortcut, but a public engineering project that began construction on July 21, 2016, underwent testing and inspection, and only then received operating permits. [^2] [^3]
+Two and a half years later, at 2:00 PM on June 30, 2026, a train departs from Dingpu Station, marking the official commencement of service for the Sanying Line. It is not a tourist shortcut that appeared out of nowhere, but a public works project that began construction on July 21, 2016, and underwent testing and inspections before finally obtaining an operating permit. [^2] [^3]
 
-The most noteworthy aspect of this line is not just that "Sanxia and Yingge finally have a metro." It is more like an urban negotiation suspended in mid-air: the government promises to shorten commute times and connect to the TRA and Bannan Line, while the local community must answer questions about safety, noise, pedestrian space, and what the areas around the stations will become before the trains even pass through.
+The most noteworthy aspect of this line is not just that "Sanxia and Yingge finally have an MRT." It is more like a city-wide negotiation suspended mid-air: while the government promises shorter commutes and connections to the TRA and the Bannan Line, local communities must first answer questions regarding safety, noise, pedestrian space, and what the areas surrounding the stations will become before the trains arrive.
 
-## A Line That First Connects Two Transfer Systems
+## One Line, Connecting Two Transfer Systems
 
-The Sanying Line begins at Dingpu Station in Tucheng, connecting with the Taipei Metro Bannan Line. The terminus is at Yingtao Fude Station in Yingge. The line includes 12 stations with a total length of 14.29 kilometers and a planned budget of NT$50.2 billion. The route passes through Tucheng, Sanxia, and Yingge, retaining a tail track to allow for future extension toward Bade in Taoyuan, connecting to the Taoyuan Green Line. [^2]
+The Sanying Line begins at Dingpu Station in Tucheng, connecting with the Taipei Metro Bannan Line. Its terminus is Yingtao-Fude Station in Yingge, with a total of 12 stations along a length of 14.29 km and a planned budget of NT$50.2 billion. The route passes through Tucheng, Sanxia, and Yingge, while retaining stub tracks for a future extension to Bade, Taoyuan, to connect with the Taoyuan Green Line. [^2]
 
-Its geographical significance cannot be summarized merely as "connecting Sanxia and Yingge to Taipei." The Sanying Line orders previously scattered transfer actions into a sequence: transferring to the Bannan Line at Dingpu, transferring to the TRA at Yingge, and in the future, connecting the Taipei-Taoyuan living circle into a single rail network. The New Taipei City Bureau of Rapid Transit Engineering estimates that commute times between the Sanying area and central Taipei can be reduced by approximately 20 minutes. [^2] [^4]
+Its geographical significance cannot be summarized simply as "connecting Sanxia and Yingge to Taipei." The Sanying Line organizes previously scattered transfer actions into a sequence: transferring to the Bannan Line at Dingpu, transferring to the TRA in Yingge, and eventually connecting the northern Taoyuan living circle to the same rail network. The New Taipei City Bureau of Rapid Transit Engineering estimates that commuting time between the Sanxia area and central Taipei can be reduced by approximately 20 minutes. [^2] [^4]
 
-Yingge Station particularly reveals the ambition of this design. LB08 Yingge Station is located south of the TRA Yingge Station, with a walking distance of approximately 130 meters between them. The plan connects Yingge Agricultural Association via an overhead bridge, allowing transfers to the TRA through the association's corridors. This is not simply adding another platform; it transforms movement that previously relied on cars, shuttle buses, or walking into a node where transfers happen within the city. [^5]
+The design ambition is particularly visible at Yingge Station. LB08 Yingge Station is located south of the TRA Yingge Station, with a walking distance of about 130 meters between them; the plan is to connect the Yingge Farmers' Association via an aerial bridge, allowing passengers to transfer to the TRA through the association's passage. This is not merely adding another platform, but transforming a journey that previously required cars, motorcycles, shuttle buses, or a period of walking into a seamless urban transfer node. [^5]
 
-![The front of the TRA Yingge Station; this photo shows the TRA station, not the new Sanying Line LB08 station.](https://upload.wikimedia.org/wikipedia/commons/f/f4/YinggeStation_Frontal.jpg)
+![Front view of TRA Yingge Station; this photo shows the TRA station, not the new Sanying Line LB08 station.](https://upload.wikimedia.org/wikipedia/commons/f/f4/YinggeStation_Frontal.jpg)
 
-_Image: YinggeStation Frontal.jpg / SElefant / CC BY-SA 3.0 / Wikimedia Commons; image not cropped. [File page](https://commons.wikimedia.org/wiki/File:YinggeStation_Frontal.jpg)_
+_Image: YinggeStation Frontal.jpg／SElefant／CC BY-SA 3.0／Wikimedia Commons／Uncropped. [File page](https://commons.wikimedia.org/wiki/File:YinggeStation_Frontal.jpg)_
 
-> **Curator's Note:** The "speed" of the Sanying Line is not just about train velocity, but also about transforming transfers from a temporary detour into a daily route officially recognized by the city.
+> **Curator's Note:** The "speed" of the Sanying Line lies not just in the velocity of the trains, but in how it transforms transferring from a temporary detour into an officially recognized daily movement within the city.
 
 ## Why Does an Elevated Line Take So Long?
 
@@ -102,34 +102,34 @@ That some people still choose buses after opening does not necessarily mean the 
 
 > **Curator's Note:** The metro straightens the city; the buses remember that the city is actually not that straight.
 
-## Two Cars: Small and Frequent, or Too Small a Capacity?
+## Two-Car Trains: Small and Dense or Insufficient Capacity?
 
-Each Sanying Line train consists of only two cars. Official basic data lists a length of approximately 36 meters and a capacity of 330 passengers, adopting bidirectional driverless operation. Central News Agency also recorded that during trial operations, peak-hour headways were as frequent as 2.2 to 3 minutes. Putting these two pieces of data together, the design trade-offs of the Sanying Line are clear: it does not carry everyone in very long single-car trains, but operates with shorter sets combined with frequent headways. [^8] [^12]
+The Sanying Line trains consist of only two cars per set. Official basic data lists a total length of approximately 36 meters, a passenger capacity of 330 people, and bidirectional driverless operation. Central News Agency also recorded that during trial operations, the peak headway was as frequent as approximately 2.2 to 3 minutes. Looking at these two pieces of information together, the design trade-offs for the Sanying Line are clear: rather than using very long single trainsets to carry everyone, it operates with shorter formations paired with high-frequency headways. [^8] [^12]
 
-| Observation Item      | Known Data                                                  | Conclusion That Cannot Be Directly Derived                                                                    |
-| --------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| Set Composition       | Two cars                                                    | Cannot directly indicate that peak hours will definitely be insufficient                                      |
-| Single Train Capacity | 330 passengers                                              | Cannot be directly equated to hourly capacity                                                                 |
-| Headway               | Trial operations peak headways as frequent as 2.2–3 minutes | Cannot treat trial operation headways as fixed headways for all time periods                                  |
-| Capacity Adjustment   | Can increase frequency by加密 headways                      | Whether it is sufficient to cope with long-term growth still depends on actual ridership and operational data |
+| Observation Item      | Known Data                                           | Conclusion That Cannot Be Directly Inferred                                                             |
+| :-------------------- | :--------------------------------------------------- | :------------------------------------------------------------------------------------------------------ |
+| Formation             | Two cars                                             | Does not directly mean capacity will definitely be insufficient during peak hours                       |
+| Capacity per Trainset | 330 people                                           | Is not directly equivalent to hourly transport capacity                                                 |
+| Headway               | Trial operation peak frequency approx. 2.2–3 minutes | Trial headways cannot be treated as fixed headways for all time periods                                 |
+| Capacity Adjustment   | Frequency can be increased by tightening headways    | Whether this is sufficient for long-term growth depends on actual passenger volume and operational data |
 
-The two-car sets have caused质疑 (questioning), not because "two cars" itself equals error, but because the population of the Sanying area, transfer demands, and free trial crowds have led people to worry about potential capacity bottlenecks in the future. Reports organized positive and negative sides on social media: one side worried about repeating the early congestion experience of the Wenhu Line, while the other believed that short sets could be supplemented by headways, and that the Sanying Line's mission is closer to connecting Sanxia to Dingpu and Yingge transfer nodes. These are public discussions, not completed capacity assessments. [^13]
+The skepticism regarding the two-car formation does not stem from "two cars" being inherently wrong, but rather because the population of the Sanxia area, transfer demands, and the crowds during free trial rides raise concerns about whether capacity bottlenecks will emerge during future peak hours. Reports have summarized the opposing views on social media: one side fears a repeat of the early congestion experienced on the Wenhu Line, while the other believes that short formations can be compensated for by frequency, noting that the Sanying Line's mission is closer to connecting Sanxia to the transfer nodes in Dingpu and Yingge. These are matters of public discussion, not completed capacity assessments. [^13]
 
-Therefore, the question worth observing is not "whether two cars are good or bad," but whether operators will publicly release ridership, load factors, waiting times, and bus transfer data for different time periods. If trains can stably transport passengers through dense headways, two cars may be a reasonable configuration for a medium-capacity system. If peak-hour queues and waiting times continue to expand, the problem will shift from train appearance to headways, platform capacity, and subsequent public decision-making on expansion. These require post-operation data, not conclusions based on photos from the first day of opening.
+Therefore, the question worth observing is not "whether two cars are good or bad," but whether operators will publicly release data on passenger volume, load factors, waiting times, and bus transfer statistics for different time periods. If the trains can provide stable transport through high-frequency headways, a two-car formation may be a reasonable configuration for a medium-capacity system. However, if peak-hour queuing and waiting times continue to expand, the issue will shift from the train's physical form to public policy decisions regarding headways, platform capacity, and future expansions. All of this requires operational data after service begins, rather than drawing conclusions based on photos from the first day of operation.
 
-## Stations Are Not Just for Waiting: Putting Local Stories Into Trains
+## More Than Just Waiting: Bringing Local Stories into the Trains
 
-The public art on the Sanying Line is not decoration added to stations; it was arranged into the narrative from the beginning of the engineering project. Data from the Bureau of Rapid Transit Engineering, reposted by the Ministry of Culture, indicated that the line invited 360 residents to serve as the first batch of "art experience officers," walking into stations and works through guided tours. All 12 stations were also incorporated into the overall design of green buildings and local culture. [^20]
+The public art of the Sanying Line is not merely decoration added to the stations; it is a narrative integrated from the very beginning of the engineering process. According to data from the New Taipei City Bureau of Rapid Transit Engineering, reposted by the Ministry of Culture, 360 local residents were invited to serve as the first batch of "Art Experience Officers," using guided tours to explore the stations and the artworks. The twelve stations have also been incorporated into an integrated design that combines green building standards with local culture. [^20]
 
-The painted trains allowed "stories at every station" to begin moving. The New Taipei City Bureau of Rapid Transit Engineering unveiled two major themed trains in June 2026, using random departure schedules so passengers would not necessarily encounter the same car every time: the Hakka Culture theme used geometric indigo dyeing, May snow (cotton tree flowers), and Dahan River hydrology as visual clues. The New Taipei Fine Arts Museum theme used silver-white colors, light/shadow refraction, and virtual/real lines, extending architectural imagery to the train body. [^21]
+The themed painted trains allow the concept of "a story at every station" to begin moving. In June 2026, the New Taipei City Bureau of Rapid Transit Engineering unveiled two major themed trains. These are dispatched randomly, meaning passengers may not encounter the same carriage every time: the Hakka culture theme uses geometric indigo dye patterns, _wuyueshe_ (May Snow) tung flowers, and the hydrology of the Dahan River as visual cues. The New Taipei Fine Arts Museum theme utilizes silver-white tones, light refraction, and abstract lines to extend architectural imagery onto the train bodies. [^21]
 
-The interesting part is inside the cars. The subsequently launched Indigenous-themed trains incorporated river imagery, Amis weaving, and Paiwan "Kamlan" figures into the journey. The Taipei University Station platform even played Amis-style music. These painted trains used random departures, meaning you might not encounter them every time you ride, adding a sense of "finding easter eggs" to the commute. [^22] [^23]
+The interest lies within the carriages themselves. Later released Indigenous-themed trains incorporate river imagery, Amis weaving patterns, and figurines such as the Atayal "Little Mischief" and the Paiwan "Kamala" into the journey. The platform at Taida University Station even plays music in the Amis style. Because these painted trains are dispatched randomly, they cannot be encountered on every trip; instead, this adds a sense of searching for "Easter eggs" to the daily commute. [^22] [^23]
 
-![Minquan Old Street in Sanxia, a existing living scene along the Sanying Line; the photo does not represent that the metro has improved old street preservation or tourism pressure.](https://upload.wikimedia.org/wikipedia/commons/b/bd/Minquan_Old_Street%2C_Sanxia%2C_Taiwan.jpg)
+![Minquan Old Street in Sanxia, an existing living scene along the Sanying Line; the photo does not imply that the MRT has improved old street preservation or tourism pressure.](https://upload.wikimedia.org/wikipedia/commons/b/bd/Minquan_Old_Street%2C_Sanxia%2C_Taiwan.jpg)
 
-_Image: Minquan Old Street, Sanxia, Taiwan.jpg / Ken Marshall / CC BY 2.0 / Wikimedia Commons; image not cropped. [File page](https://commons.wikimedia.org/wiki/File:Minquan_Old_Street,_Sanxia,_Taiwan.jpg)_
+_Image: Minquan Old Street, Sanxia, Taiwan.jpg／Ken Marshall／CC BY 2.0／Wikimedia Commons／Uncropped. [File page](https://commons.wikimedia.org/wiki/File:Minquan_Old_Street,_Sanxia,_Taiwan.jpg)_
 
-> **Curator's Note:** When trains become moving exhibition halls, public art does not just ask "is it good-looking," but also asks who selected local culture to represent, and who can see it in daily life.
+> **Curator's Note:** When a train becomes a mobile exhibition space, public art is no longer just about asking "is it beautiful?" but also asking "who was chosen to represent local culture, and who gets to see it in their daily lives?"
 
 ## Convenient Access Does Not Mean the Local Area Is Ready
 
@@ -157,23 +157,23 @@ This controversy cannot be simplified into "residents oppose the metro." From re
 
 For the Sanying Line, the question left by Maizaiyuan is: who does a line serve, and who pays the price first for this line? If you only look at the shortcut after opening, you see saved time. If you look at the depot and land together, you also see farmland, homes, property rights, joint development, and information disclosure. The public nature of the metro must be proven simultaneously on the platform and at the land negotiation table.
 
-## Don't Treat the Opening Day as the End of the Story
+## Don't Mistake the Opening Day for the End of the Story
 
-The timeline of the Sanying Line has a rhythm easily ignored: feasibility studies were approved in 2012, main engineering construction began in 2016, the full line completed "closing the gap" in 2023, and it only entered formal operation in 2026. These nodes are not simply engineering progress, but a process of local expectations being gradually institutionalized. [^2]
+The timeline of the Sanying Line has a rhythm that is easily overlooked: the feasibility study was approved in 2012, main construction began in 2016, track connection (closure) was completed in 2023, and formal operations will not commence until 2026. These milestones are not merely engineering progress; they represent the process by which local expectations are gradually institutionalized. [^2]
 
-| Node              | What Happened                                | What This Node Represents                                                            |
-| ----------------- | -------------------------------------------- | ------------------------------------------------------------------------------------ |
-| September 3, 2012 | Executive Yuan approved feasibility study    | Sanying Line moved from local demand to formal planning                              |
-| July 21, 2016     | Main engineering construction began          | Route moved from paper plans to road, bridge, and station construction               |
-| December 24, 2023 | Full line completed "closing the gap"        | Elevated structure connected, but track and electromechanical testing still required |
-| June 7, 2026      | Completed MOTC inspection                    | Pre-opening safety and operational conditions accepted external inspection           |
-| June 30, 2026     | Officially opened and trial operations began | Construction results began to accept true passengers and city usage                  |
+| Milestone         | Event                                     | What this milestone represents                                                       |
+| ----------------- | ----------------------------------------- | ------------------------------------------------------------------------------------ |
+| September 3, 2012 | Executive Yuan approves feasibility study | The Sanying Line moves from a local demand into formal planning                      |
+| July 21, 2016     | Main construction begins                  | The route moves from paper plans to the construction of roads, bridges, and stations |
+| December 24, 2023 | Full line track connection completed      | Elevated structures are connected, but track and electromechanical testing remain    |
+| June 7, 2026      | Completion of MOT inspection              | Safety and operational conditions undergo external inspection before opening         |
+| June 30, 2026     | Official opening and trial operations     | Construction results begin to face real passengers and urban usage                   |
 
-The most interesting thing in this table is not "how long we waited," but that every completion cannot replace the next completion. Feasibility studies cannot replace construction; "closing the gap" cannot replace testing; inspections cannot replace actual passenger usage. The time of public engineering is often not a straight line, but layers upon layers turning promises into verifiable conditions. [^1] [^2] [^7]
+The most interesting part of this table is not "how long the wait was," but rather that one completion cannot substitute for the next. A feasibility study cannot replace construction; track connection cannot replace testing; and an inspection cannot replace actual passenger use. The timeline of public works is often not a straight line, but rather a layer-by-layer process of turning promises into verifiable conditions. [^1] [^2] [^7]
 
-Therefore, the story of the Sanying Line should not be condensed into "built for ten years, finally opened." This phrase has a sense of time, but does not explain why engineering needed to cross different systems: the Executive Yuan's plan approval, the Metro Bureau's construction, the New Taipei Metro Company's operation, and the MOTC's gatekeeping on inspections and operating permits. These institutions jointly completed the line, but every link also left its own boundary of responsibility.
+Therefore, the story of the Sanying Line should not be condensed into "it took ten years to finally open." While that phrase conveys a sense of time, it fails to explain why the project must navigate different institutional frameworks: the Executive Yuan's plan approval, the Metro Engineering Bureau's construction, the New Taipei Rapid Transit Corporation's operations, and the Ministry of Transportation and Communications' (MOTC) oversight regarding inspections and operational permits. These agencies collectively complete the line, but each link also leaves behind its own boundary of responsibility.
 
-> **Curator's Note:** The opening day is very suitable for photos; what is truly worth remembering are the "needs to be verified again" that cannot be captured in a single photo.
+> **Curator's Note:** Opening day is perfect for photos, but what is truly worth remembering are those moments that cannot be captured in a single shot: the "one more inspection required."
 
 ## From a Shortcut, Seeing How the Taipei-Taoyuan Living Circle Grows
 

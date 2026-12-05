@@ -1,14 +1,14 @@
 ---
-title: 'National Museum of Taiwan History: The Eighth Gallery Is Called "You, Too, Are Someone Who Writes History"'
-description: 'The National Museum of Taiwan History, which opened in 2011, calls the eighth gallery of its permanent exhibition "You, Too, Are Someone Who Writes History." This national third-level agency has released 140,000 collection items under the Open Government Data License, version 1.0, while Director Chang Lung-chih has publicly positioned the museum as a project of "co-writing and co-creation by all." When this national museum meets a community-driven open-source knowledge base in the age of AI, collective memory gains a second curatorial form.'
+title: 'National Museum of Taiwan History: The Eighth Gallery Is Called "You Are Also a Writer of History"'
+description: 'Instructed for planning by Lee Teng-hui and Lien Chan in 1992 but not opening until October 29, 2011, the National Museum of Taiwan History is located in Tainan''s Annan District, embodying the "Taiwan Island History Perspective" proposed by Cao Yong-he in 1990 as a physical exhibition space. Its eight permanent galleries trace history from the Austronesian landing all the way to the eighth gallery, "You Are Also a Writer of History." Its 140,000 collection items are released under the Government Open Data License Version 1.0, permitting commercial use and derivative works. Director Chang Lung-chih has further positioned the museum as "a collaborative action platform for all citizens to co-write and co-create."'
 date: 2026-05-11
 category: 'Society'
 tags:
   [
-    'Museums',
-    'Taiwan island historical perspective',
-    'Open data',
-    'Collective memory',
+    'Museum',
+    'Taiwan Island History Perspective',
+    'Open Data',
+    'Collective Memory',
     'Chang Lung-chih',
   ]
 subcategory: '文化機構'
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-18T13:15:35.547706+00:00'
+translatedAt: '2026-12-05T03:51:24.528196+00:00'
 ---
 
 > **30-second overview:** On October 29, 2011, after 13 years of preparation, the National Museum of Taiwan History opened in Annan District, Tainan. It turned Ts'ao Yung-ho's 1990 "Taiwan island historical perspective" into a physical exhibition space: the permanent exhibition "Our Land, Our People: The Story of Taiwan" has eight major galleries, from the arrival of Austronesian peoples to the contemporary "You, Too, Are Someone Who Writes History." The museum has released 140,000 collection items under the Open Government Data License, version 1.0 (equivalent to CC BY 4.0). After being elevated to a third-level agency in 2021, Director Chang Lung-chih positioned the museum as "an action platform for co-writing and co-creation by all"[^13]. When this national museum meets a community-driven open-source knowledge base in the age of AI, collective memory gains a second curatorial form.

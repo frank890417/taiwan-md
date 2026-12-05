@@ -12,6 +12,14 @@
  *   2. 「開始探索」從跳到分類格改成滑到下一區。原本那一跳略過了中間所有區塊，
  *      也讓各區的曝光數據失真。
  *
+ * 2026-12-05 底部加了一面花磚牆（.hero-wall）：
+ *   哲宇 12/05 13:08 問「有可能渲染漸層深色的花磚嗎～（每塊越來越深(? 但都是以現在那個漸層色去做規劃」，
+ *   13:38 看完三個方向選了這個：「漸層的那個我覺得可以！」
+ *   牆的每一排釉色對準這一區漸層在那個高度的顏色，最下面一排完整，往上一排比一排淡，
+ *   沉進漸層裡。圖由 docs/brand/tile/hero-wall.mjs 產生，分四個寬度，照螢幕寬度只載一張。
+ *   --hero-row 是一排磚在畫面上的高度；圖是 5.94 排高。下緣留白多加一排，
+ *   讓數字列落在淡的那幾排上，不壓在最下面那排完整的磚上。
+ *
  * 樣式沿用 Phase 4 的寫法：全部是 Tailwind atomic class，沒有 scoped style；
  * 山形漸層是原樣保留的 arbitrary [background:...]。
  */
@@ -35,8 +43,13 @@ const liveItems = [
 ---
 
 <section
-  class="relative -mt-8 flex w-full max-w-[100vw] items-center overflow-hidden bg-[linear-gradient(to_bottom,#0e2018_0%,#1a3c34_100%)] px-0 pb-20 pt-[calc(8rem+56px)] text-center text-white max-[768px]:min-h-0 max-[768px]:px-4 max-[768px]:pb-16 max-[768px]:pt-[calc(7rem+56px)] max-[480px]:px-2 max-[480px]:pb-12 max-[480px]:pt-[calc(6rem+56px)]"
+  class="relative -mt-8 flex w-full max-w-[100vw] items-center overflow-hidden bg-[linear-gradient(to_bottom,#0e2018_0%,#1a3c34_100%)] px-0 pb-[calc(5rem+var(--hero-row))] pt-[calc(8rem+56px)] text-center text-white [--hero-row:152px] max-[768px]:min-h-0 max-[768px]:px-4 max-[768px]:pb-[calc(4rem+var(--hero-row))] max-[768px]:pt-[calc(7rem+56px)] max-[768px]:[--hero-row:124px] max-[480px]:px-2 max-[480px]:pb-[calc(3rem+var(--hero-row))] max-[480px]:pt-[calc(6rem+56px)]"
 >
+  <div
+    class="hero-wall pointer-events-none absolute inset-x-0 bottom-0 z-0 h-[calc(var(--hero-row)*5.94)] bg-[url('/brand/tile/render/hero-wall.webp')] bg-cover bg-bottom bg-no-repeat max-[768px]:bg-[url('/brand/tile/render/hero-wall-m.webp')] max-[480px]:bg-[url('/brand/tile/render/hero-wall-s.webp')] min-[1921px]:bg-[url('/brand/tile/render/hero-wall-xl.webp')]"
+    aria-hidden="true"
+  >
+  </div>
   <div class="absolute inset-0 z-[1]">
     <div
       class="absolute bottom-0 left-0 right-0 h-2/5 [background:radial-gradient(ellipse_1000px_100px_at_5%_100%,rgba(0,77,64,0.15)_0%,transparent_80%),radial-gradient(ellipse_800px_120px_at_15%_100%,rgba(0,77,64,0.2)_0%,transparent_75%),radial-gradient(ellipse_700px_160px_at_35%_100%,rgba(0,99,82,0.25)_0%,transparent_70%),radial-gradient(ellipse_600px_180px_at_55%_100%,rgba(0,99,82,0.3)_0%,transparent_65%),radial-gradient(ellipse_500px_200px_at_70%_100%,rgba(79,209,176,0.2)_0%,transparent_60%),radial-gradient(ellipse_400px_220px_at_85%_100%,rgba(79,209,176,0.25)_0%,transparent_55%)] max-[768px]:h-[35%]"

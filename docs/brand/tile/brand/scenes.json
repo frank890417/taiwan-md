@@ -1870,5 +1870,45 @@
         "q": 0.84
       }
     ]
+  },
+  {
+    "key": "hero-deep",
+    "cols": 20,
+    "rows": 8,
+    "ppt": 480,
+    "lodP": 320,
+    "seg": 12,
+    "disp": false,
+    "gap": 1.6,
+    "grout": true,
+    "groutColor": "#0a1511",
+    "bodyColor": "#13251f",
+    "shadow": 1150,
+    "map": 4096,
+    "w": 7200,
+    "h": 2880,
+    "tex": "hero-deep",
+    "whole": true,
+    "height": "hero-deep-height",
+    "gv": 2,
+    "flaws": true,
+    "cams": [
+      {
+        "fov": 10,
+        "pos": [0, 4920, 0],
+        "up": [0, 0, -1],
+        "look": [0, 0, 0],
+        "near": 4000,
+        "far": 6000,
+        "vp": [0, 0, 7200, 2880]
+      }
+    ],
+    "out": [
+      {
+        "file": "hero-deep.webp",
+        "fmt": "webp",
+        "q": 0.9
+      }
+    ]
   }
 ]

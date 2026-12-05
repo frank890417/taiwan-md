@@ -55,6 +55,12 @@ const hashOf = (sc) => {
 const manifest = fs.existsSync(MANIFEST)
   ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8'))
   : {};
+// 場景表裡已經沒有的場景（試作完收掉的），紀錄也一起拿掉，SHOTS.md 才不會留著沒有檔案的條目
+const gone = Object.keys(manifest).filter(
+  (k) => !scenes.some((sc) => sc.key === k),
+);
+for (const k of gone) delete manifest[k];
+if (gone.length) console.log('移除已不在場景表的紀錄：' + gone.join(', '));
 const todo = scenes.filter((sc) => {
   if (ONLY && !ONLY.includes(sc.key)) return false;
   if (FORCE) return true;
@@ -66,6 +72,10 @@ const todo = scenes.filter((sc) => {
   );
 });
 if (!todo.length) {
+  if (gone.length) {
+    fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n');
+    writeShots();
+  }
   console.log('沒有要重渲的場景（輸入都沒變）。加 --force 可全部重渲。');
   process.exit(0);
 }
@@ -163,6 +173,8 @@ const shotOf = (sc, outputs, ms) => ({
         glaze: { gv: sc.gv ?? 0, flaws: !!sc.flaws, crawl: !!sc.crawl },
         light: { shadow: sc.shadow, map: sc.map },
         grout: !!sc.grout,
+        ...(sc.groutColor ? { groutColor: sc.groutColor } : {}),
+        ...(sc.bodyColor ? { bodyColor: sc.bodyColor } : {}),
         gap: sc.gap ?? 0,
         seed: sc.seed ?? 0,
         cams: sc.cams,
@@ -378,7 +390,9 @@ function writeShots() {
           `貼圖 \`${s.tex}\`／高度 \`${s.height}\``,
           `釉 gv ${s.glaze.gv}${s.glaze.flaws ? '＋燒製瑕疵' : ''}${s.glaze.crawl ? '＋縮釉' : ''}`,
           `陰影 ${s.light.shadow}／map ${s.light.map}`,
-          s.grout ? `磚縫 ${s.gap}` : '無磚縫',
+          s.grout
+            ? `磚縫 ${s.gap}${s.groutColor ? `（磚縫 ${s.groutColor}、素坯 ${s.bodyColor || '預設'}）` : ''}`
+            : '無磚縫',
           s.seed ? `seed ${s.seed}` : '',
         ]
           .filter(Boolean)

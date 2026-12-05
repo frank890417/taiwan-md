@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan Michelin: Der Preis unter den Sternen und die Neudefinition'
-description: 'Als der Michelin 2018 in Taiwan landete, war es offiziell ein internationaler Ruhm, doch er verschrieb neue Überlebensregeln für die Gastronomie – dabei wurden die „fast guten“ Restaurants zu den größten Verlierern.'
+title: 'Taiwans Michelin-Guide: Der Preis im Sternenlicht und die Neudefinition'
+description: '2018 erschien der erste ›Guide Michelin Taipei‹ mit 110 Restaurants, 20 davon erhielten Sterne. 2021 kam der Grüne Stern nach Taiwan, um nachhaltig wirtschaftende Restaurants auszuzeichnen. Bis 2025, zur achten Ausgabe, hatte sich der Guide von der einzelnen Stadt Taipeh auf sieben Landkreise und Städte ausgeweitet und listete 419 Betriebe. Was sich wirklich veränderte, war nicht das Geschäft der prämierten Restaurants, sondern jene Betriebe, die ›fast gut genug‹ waren: Sie mussten die Kosten für die Sternenjagd tragen, ohne den entsprechenden Gästestrom zu erhalten, und schnitten schlechter ab als Restaurants, die nicht an diesem Spiel teilnahmen. Es ist eine Geschichte über die Neuklassifizierung der taiwanesischen Gastronomiebranche.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Michelin',
-    'Fine Dining',
-    'Sterne-Restaurants',
-    'Taiwan Kulinarik',
-    'Gastronomiewirtschaft',
+    'Gourmet-Gastronomie',
+    'Sternerestaurants',
+    'Taiwanesische Küche',
+    'Gastronomiebranche',
   ]
 subcategory: '精緻餐飲'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-11-18T12:21:55.215861+00:00'
+translatedAt: '2026-12-05T06:04:50.594855+00:00'
 ---
 
 # Taiwan Michelin: Der Preis unter den Sternen und die Neudefinition

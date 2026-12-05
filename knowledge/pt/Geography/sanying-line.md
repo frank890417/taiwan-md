@@ -1,18 +1,18 @@
 ---
-title: 'Linha Sanying: 14,29 km de atalho para deslocamentos, e a negociação urbana inacabada sob o viaduto'
-description: 'Na madrugada de 24 de dezembro de 2023, a Jieshou Road em Sanxia concluiu a instalação da última viga em U; em 30 de junho de 2026, a Linha Sanying finalmente partiu transportando passageiros. Este atalho elevado de 14,29 km encurtou a distância entre Sanying e o núcleo da região das duas cidades do norte, mas também trouxe para o cotidiano as promessas de testes de segurança, ruído, integração e regeneração urbana.'
+title: 'Linha San Ying: 14,29 km de atalho para deslocamentos, e a negociação urbana inacabada sob o viaduto'
+description: 'A Linha San Ying, inaugurada oficialmente em 30 de junho de 2026, tem 14,29 km de extensão e 12 estações, ligando Dingpu em Tucheng a Sanxia até Yingge, com conexão para a Linha Bannan e a TRA. Os trens de dois vagões têm capacidade para 330 passageiros; a integração com ônibus e os horários da madrugada e noite ainda são cobertos pelas linhas existentes. Os problemas de ruído ao longo da linha, a aquisição de terras em Maiziyuan e os direitos de moradia dos residentes também entram no cotidiano com a chegada dos trens. Este artigo, a partir da integração, capacidade e governança fundiária, registra como uma linha de metrô é verdadeiramente utilizada pela cidade.'
 date: 2026-08-16
 category: 'Geography'
 tags:
   [
-    'Linha Sanying',
+    'Linha San Ying',
     'Metrô de Nova Taipé',
     'Sanxia',
     'Yingge',
     'Maiziyuan',
-    'transporte público',
-    'integração de ônibus',
-    'desenvolvimento urbano',
+    'Transporte público',
+    'Integração com ônibus',
+    'Desenvolvimento urbano',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -22,49 +22,49 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/三鶯線.md'
-sourceCommitSha: 'c91ee5dca'
-sourceContentHash: 'sha256:d1828d3d37dfb27c'
-sourceBodyHash: 'sha256:cfda5c461d2cd71a'
-translatedAt: '2026-09-12T11:18:08+08:00'
+sourceCommitSha: '4412b8d6bf'
+sourceContentHash: 'sha256:5faf80cdc2b8a27e'
+sourceBodyHash: 'sha256:9fcb7bf07ccdb803'
+translatedAt: '2026-12-05T04:16:54.059703+00:00'
 ---
 
-![2023 年拍攝的三鶯線電聯車，列車停放於測試場，背景可見山坡與夜色。](https://upload.wikimedia.org/wikipedia/commons/c/c3/New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)
+![Trem da Linha Sanying fotografado em 2023, estacionado no campo de testes, com colinas e céu noturno ao fundo.](https://upload.wikimedia.org/wikipedia/commons/c/c3/New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)
 
-_Imagem: New Taipei Metro Sanying Line EMU 20230830.jpg／Yu tptw／Wikimedia Commons／usada sob licença Attribution only da página do arquivo; imagem não recortada. [Página do arquivo](https://commons.wikimedia.org/wiki/File:New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)_
+_Imagem: New Taipei Metro Sanying Line EMU 20230830.jpg／Yu tptw／Wikimedia Commons／sob licença Attribution only da página do arquivo; imagem não recortada. [Página do arquivo](https://commons.wikimedia.org/wiki/File:New_Taipei_Metro_Sanying_Line_EMU_20230830.jpg)_
 
-> **Visão geral de 30 segundos:** A Linha Sanying, inaugurada em 30 de junho de 2026, tem 14,29 km de extensão e 12 estações, ligando Dingpu em Tucheng a Yingtaofude passando por Sanxia e Yingge, permitindo que passageiros façam integração com a Linha Bannan e a TRA de forma mais direta. Cada trem tem apenas dois carros, com capacidade oficial de 330 pessoas; após a inauguração, os ônibus continuam responsáveis pela integração nas estações, nos horários da madrugada e noite, e em destinos como a rua antiga e campi. Esta linha encurtou distâncias, mas também trouxe para a mesma rede de transporte os problemas de capacidade, ruído, e a questão da aquisição de terras em Maiziyuan e dos direitos de moradia dos residentes. [^2] [^5] [^8] [^11] [^12] [^14] [^15] [^16] [^17]
+> **Visão geral em 30 segundos:** A Linha Sanying, que entra em operação em 30 de junho de 2026, tem 14,29 km de extensão e 12 estações, ligando Dingpu em Tucheng a Yingge passando por Sanxia, permitindo que passageiros façam baldeação para a Linha Bannan e a TRA de forma mais direta. Cada trem tem apenas dois carros, com capacidade para 330 pessoas; após a inauguração, os ônibus ainda serão responsáveis pela integração fora das estações, nos horários da madrugada e da noite, e para destinos como a Rua Velha e campi universitários. Esta linha encurta o percurso, mas também traz para a mesma rede de transporte questões de capacidade, ruído, aquisição de terras em Maiziyuan e direitos de moradia dos residentes.[^2] [^5] [^8] [^11] [^12] [^14] [^15] [^16] [^17]
 
 ## Dados rápidos
 
-| O que você quer saber primeiro | Dados verificados                                                                                                                                                                                                                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Linha**                      | De Dingpu a Yingtaofude, total de 12 estações, ligando Tucheng, Sanxia e Yingge. [^2]                                                                                                                                                                                                 |
-| **Integração**                 | Dingpu conecta com a Linha Bannan do Metrô de Taipé; a estação Yingge planeja conexão com a estação Yingge da TRA. [^2] [^5]                                                                                                                                                          |
-| **Trens**                      | Cada composição tem dois carros, capacidade oficial de 330 pessoas; intervalo mínimo em horário de pico na operação de teste de aproximadamente 2,2 a 3 minutos. [^8] [^12]                                                                                                           |
-| **Ônibus**                     | O Departamento de Transportes de Nova Taipé planejou integração para 12 estações, e abriu ou ajustou as linhas Sanying 1, Sanying 2, 706, 707, 731, 889, entre outras. [^11]                                                                                                          |
-| **Principais controvérsias**   | Maiziyuan (também escrito Maiziyuan) envolve localização da estação, depósito, aquisição de terras, planejamento urbano e direitos de moradia dos residentes; este artigo apresenta lado a lado as reivindicações dos moradores e as respostas da prefeitura. [^14] [^15] [^16] [^17] |
+| O que você quer saber primeiro | Dados verificados                                                                                                                                                                                                                                                |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Linha**                      | De Dingpu a Yingtaofude, total de 12 estações, ligando Tucheng, Sanxia e Yingge. [^2]                                                                                                                                                                            |
+| **Integração**                 | Dingpu conecta com a Linha Bannan do Metrô de Taipé; a estação Yingge planeja integração com a estação Yingge da TRA. [^2] [^5]                                                                                                                                  |
+| **Trens**                      | Cada composição tem dois vagões, capacidade oficial de 330 passageiros; na operação de teste, intervalo mínimo de pico de 2,2 a 3 minutos. [^8] [^12]                                                                                                            |
+| **Ônibus**                     | O Departamento de Transportes de Nova Taipé planejou 12 linhas de conexão, além de novas rotas ou ajustes nas linhas Sanying 1, Sanying 2, 706, 707, 731, 889. [^11]                                                                                             |
+| **Principais controvérsias**   | Maiziyuan (Maiziyuan) envolve localização da estação, depósito, aquisição de terras, plano urbanístico e direito à moradia dos residentes; este artigo apresenta lado a lado as reivindicações dos moradores e a resposta da prefeitura. [^14] [^15] [^16] [^17] |
 
-**Pontos de leitura:** Isto não é apenas um guia rápido de estações, mas uma observação, a partir de "como uma linha entra no cotidiano", de como integração, capacidade e governança fundiária ocorrem simultaneamente.
+**Ponto de leitura:** Não é apenas um guia rápido de estações, mas parte da pergunta "como uma linha entra no cotidiano" para observar como integração, capacidade e governança fundiária ocorrem ao mesmo tempo.
 
-Na madrugada de 24 de dezembro de 2023, na Jieshou Road em Sanxia, guindastes colocaram a última viga em U da Linha Sanying em posição. O Departamento de Engenharia do Metrô de Nova Taipé chamou este momento de "fechamento" (合龍): 14,29 km de linha elevada, finalmente conectados entre Tucheng, Sanxia e Yingge em uma linha completa. [^1]
+Na madrugada de 24 de dezembro de 2023, na estrada Jieshou em Sanxia, guindastes posicionaram a última viga em U de subida e descida da Linha Sanying. O Departamento de Engenharia do Metrô de Nova Taipé chamou este momento de "fechamento": 14,29 km de linha elevada finalmente conectaram Tucheng, Sanxia e Yingge em uma linha completa. [^1]
 
-Dois anos e meio depois, às 14h de 30 de junho de 2026, o trem partiu da estação Dingpu, e a Linha Sanying entrou oficialmente em operação. Não é um atalho turístico que apareceu de repente, mas uma obra pública que começou em 21 de julho de 2016, passou por testes e vistorias, e só então obteve licença de operação. [^2] [^3]
+Dois anos e meio depois, em 30 de junho de 2026, às 14h, o trem partiu da estação Dingpu e a Linha Sanying entrou em operação oficialmente. Não é um atalho turístico que apareceu do nada, mas uma obra pública que começou em 21 de julho de 2016, passou por testes e vistoria, e só então obteve licença de operação. [^2] [^3]
 
-O mais digno de nota nesta linha não é apenas "Sanxia e Yingge finalmente têm metrô". Ela se assemelha mais a uma negociação urbana suspensa no ar: o governo promete encurtar deslocamentos, conectar com a TRA e a Linha Bannan, enquanto a localidade deve responder, antes dos trens passarem, às questões de segurança, ruído, espaço para pedestres e o que os arredores das estações se tornarão.
+O que mais vale a pena escrever sobre esta linha não é apenas "Sanxia e Yingge finalmente têm metrô". Ela se parece mais com uma negociação urbana suspensa no ar: o poder público promete encurtar deslocamentos, conectar com a TRA e a Linha Bannan, enquanto o local precisa responder, antes que os trens passem, sobre segurança, ruído, espaço para pedestres e o que o entorno das estações vai se tornar.
 
-## Uma linha, primeiro conectando dois sistemas de integração
+## Uma linha, primeiro conecta dois sistemas de transferência
 
-A Linha Sanying começa na estação Dingpu em Tucheng, conectando com a Linha Bannan do Metrô de Taipé. Termina na estação Yingtaofude em Yingge, com 12 estações ao longo de 14,29 km, orçamento planejado de 50,2 bilhões de novos dólares taiwaneses. A linha atravessa Tucheng, Sanxia e Yingge, preservando trilhos terminais para futura extensão a Bade em Taoyuan, conectando com a Linha Verde de Taoyuan. [^2]
+A Linha Sanying começa na estação Dingpu em Tucheng, conectando-se com a Linha Bannan do Metrô de Taipé. O terminal fica na estação Yingtao Fude em Yingge, com 12 estações ao longo de 14,29 km no total, e orçamento planejado de NT$50,2 bilhões. A rota atravessa Tucheng, Sanxia e Yingge, reservando trilhos terminais para extensão futura a Bade em Taoyuan, conectando-se à Linha Verde de Taoyuan.[^2]
 
-Seu significado geográfico não se resume a "ligar Sanxia e Yingge a Taipé". A Linha Sanying organiza em uma sequência as ações de integração antes dispersas: em Dingpu integra com a Linha Bannan, em Yingge integra com a TRA, e no futuro conectará o círculo de vida Taipé-Taoyuan à mesma rede metroviária. O Departamento de Engenharia do Metrô de Nova Taipé estima que o tempo de deslocamento entre a região Sanying e o centro de Taipé possa ser reduzido em cerca de 20 minutos. [^2] [^4]
+Seu significado geográfico não se resume a "conectar Sanxia e Yingge a Taipé". A Linha Sanying organiza em uma sequência o que antes eram ações de transferência dispersas: em Dingpu faz-se a baldeação para a Linha Bannan, em Yingge para a TRA, e no futuro conectará a área de vida do norte de Taoyuan à mesma rede metroviária. O Departamento de Engenharia do Metrô de Nova Taipé estima que o tempo de deslocamento entre a região da Linha Sanying e o centro de Taipé possa ser reduzido em cerca de 20 minutos.[^2] [^4]
 
-A estação Yingge revela especialmente esta ambição. A estação LB08 Yingge fica no lado sul da estação Yingge da TRA, com distância a pé de cerca de 130 metros, planejada para ser conectada por passarela à Associação de Agricultores de Yingge, e desta por corredor à TRA. Não é apenas adicionar uma plataforma, mas transformar um deslocamento que antes dependia de carro, moto, ônibus de integração ou caminhada, em um nó de troca reconhecido formalmente pela cidade. [^5]
+A estação Yingge revela especialmente a ambição desse projeto. A estação LB08 Yingge fica no lado sul da estação Yingge da TRA, com distância a pé de cerca de 130 metros entre ambas; planeja-se conectá-las por uma passarela elevada até a Associação de Agricultores de Yingge, e daí por um corredor da associação até a TRA. Não se trata apenas de adicionar uma plataforma, mas de transformar um deslocamento que antes dependia de carro, moto, ônibus alimentador ou uma caminhada, em um nó de transferência integrado à malha urbana.[^5]
 
-![Fachada da estação Yingge da TRA; esta foto mostra a estação da TRA, não a nova estação LB08 da Linha Sanying.](https://upload.wikimedia.org/wikipedia/commons/f/f4/YinggeStation_Frontal.jpg)
+![Fachada da estação Yingge da TRA; esta foto é da estação da TRA, não da nova estação LB08 da Linha Sanying.](https://upload.wikimedia.org/wikipedia/commons/f/f4/YinggeStation_Frontal.jpg)
 
-_Imagem: YinggeStation Frontal.jpg／SElefant／CC BY-SA 3.0／Wikimedia Commons／imagem não recortada. [Página do arquivo](https://commons.wikimedia.org/wiki/File:YinggeStation_Frontal.jpg)_
+_Imagem: YinggeStation Frontal.jpg／SElefant／CC BY-SA 3.0／Wikimedia Commons／Imagem não recortada. [Página do arquivo](https://commons.wikimedia.org/wiki/File:YinggeStation_Frontal.jpg)_
 
-> **Nota do curador:** A "velocidade" da Linha Sanying não está apenas na velocidade dos trens, mas em ter transformado a integração de um desvio temporário em uma linha de fluxo diário formalmente reconhecida pela cidade.
+> **Nota do curador:** A "velocidade" da Linha Sanying não está só na velocidade dos trens, mas em transformar a baldeação de um desvio temporário em uma linha de fluxo diária oficialmente reconhecida pela cidade.
 
 ## Por que uma linha elevada leva tanto tempo
 
@@ -102,34 +102,34 @@ Que após a inauguração ainda haja quem escolha ônibus, não significa necess
 
 > **Nota do curador:** O metrô puxa a cidade para uma linha reta, o ônibus lembra que a cidade na verdade não é tão reta assim.
 
-## Dois carros: pequeno e adensado ou capacidade insuficiente
+## Dois vagões: compactos e frequentes ou capacidade insuficiente
 
-Os trens da Linha Sanying têm apenas dois carros, dados oficiais: comprimento total ~36 m, capacidade 330 pessoas, operação bidirecional sem condutor. A _Central News Agency_ registra intervalo mínimo em pico na fase de teste de ~2,2 a 3 minutos. Juntas, as duas informações revelam claramente a escolha de projeto: não usa composição longa para carregar todos, mas composição curta com intervalos adensados. [^8] [^12]
+Os trens da Linha Sanying têm apenas dois vagões por composição; as especificações oficiais listam comprimento total de cerca de 36 metros, capacidade de 330 passageiros e operação sem condutor em ambas as direções. A Agência Central de Notícias registrou ainda que, durante a operação de teste, o intervalo mínimo no horário de pico era de aproximadamente 2,2 a 3 minutos. Juntando esses dois dados, a opção de projeto da Linha Sanying fica clara: ela não usa uma composição única muito longa para transportar todos, mas sim uma composição mais curta combinada com intervalos frequentes. [^8] [^12]
 
-| Item observado            | Dados conhecidos                           | Conclusão que NÃO se pode tirar diretamente                                           |
-| ------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------- |
-| Composição                | Dois carros                                | Não prova que no pico certamente faltará                                              |
-| Capacidade por composição | 330 pessoas                                | Não equivale diretamente à capacidade horária                                         |
-| Intervalo                 | Teste de pico ~2,2–3 min                   | Não se pode tomar intervalo de teste como fixo em todos os horários                   |
-| Ajuste de capacidade      | Pode adensar intervalos e aumentar viagens | Se basta para crescimento de longo prazo, depende de volume real e dados operacionais |
+| Item observado            | Dados conhecidos                               | Conclusões que não se pode tirar diretamente                                           |
+| ------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Composição                | Dois vagões                                    | Não se pode afirmar diretamente que a capacidade de pico será insuficiente             |
+| Capacidade por composição | 330 pessoas                                    | Não equivale diretamente à capacidade horária                                          |
+| Intervalo                 | Teste de operação: pico mais denso ~ 2,2–3 min | Não se pode tratar o intervalo do teste como fixo para todos os períodos               |
+| Ajuste de capacidade      | Pode aumentar frequência reduzindo intervalo   | Se basta para crescimento de longo prazo, depende da demanda real e dados operacionais |
 
-A dúvida sobre dois carros não vem de "dois carros" ser erro em si, mas da população da região Sanying, demanda de integração e multidão da gratuidade gerarem preocupação com gargalo futuro. Reportagens compilaram opiniões nas redes: um lado teme repetir o aperto inicial da Linha Wenhu, outro acha que composição curta pode ser compensada por intervalos, e que a missão da Linha Sanying é mais ligar Sanxia a Dingpu e ao nó de integração de Yingge. São discussões públicas, não avaliação de capacidade concluída. [^13]
+A dúvida sobre os dois vagões não surge porque "dois vagões" seja intrinsecamente errado, mas porque a população da região de Sanying, a demanda de transferência e as multidões da viagem gratuita de teste geram preocupação sobre um possível gargalo de capacidade no horário de pico futuro. A reportagem compilou os dois lados do debate nas redes sociais: um lado teme repetir a experiência de superlotação inicial da Linha Wenhu; o outro argumenta que a composição curta pode ser compensada com intervalos menores, e que a missão da Linha Sanying é mais a de conectar Sanxia aos nós de transferência de Dingpu e Yingge. Trata-se de discussão pública, não de uma avaliação de capacidade concluída. [^13]
 
-Portanto, a questão a observar não é "dois carros afinal bom ou ruim", mas se o operador divulga volumes, taxas de lotação, tempos de espera e números de integração de ônibus por horário. Se trens com intervalos adensados conseguem transportar de forma estável, dois carros podem ser configuração razoável de sistema de média capacidade. Se filas no pico e esperas persistirem e crescerem, o problema migra da forma do trem para decisões públicas sobre intervalos, capacidade de plataforma e expansão futura. Tudo isso precisa de dados pós-operação, não de conclusões a partir de fotos do primeiro dia.
+Portanto, a questão a observar não é "dois vagões: bom ou ruim?", mas se o operador divulgará dados de volume de passageiros, taxa de lotação, tempo de espera e transferências de ônibus por período. Se os trens conseguirem transportar de forma estável graças a intervalos frequentes, dois vagões podem ser uma configuração razoável para um sistema de média capacidade. Se filas e tempos de espera no pico continuarem a aumentar, o problema deixará de ser a aparência do trem e passará a ser intervalo, capacidade de plataforma e decisões públicas sobre expansão futura. Tudo isso requer dados de operação real, não conclusões baseadas nas fotos do primeiro dia de operação.
 
-## Estação não é só espera: colocar histórias locais no trem
+## A estação não é só para esperar: colocar histórias locais nos trens
 
-A arte pública da Linha Sanying não é decoração colada depois, mas narrativa prevista desde o início da obra. O Ministério da Cultura republicou material do Departamento de Metrô de Nova Taipé: ao longo da linha, 360 moradores de bairros (里) foram convidados como primeiros "oficiais de experiência artística", visitando estações e obras em visitas guiadas. As 12 estações foram integradas ao projeto global de edifícios verdes e cultura local. [^20]
+A arte pública da Linha Sanying não é uma decoração adicionada às estações, mas uma narrativa planejada desde o início do projeto. Segundo资料 do Departamento de Engenharia do Metrô de Nova Taipé republicados pelo Ministério da Cultura, 360 moradores locais foram convidados a servir como os primeiros "oficiais de experiência artística", conhecendo estações e obras por meio de visitas guiadas. Todas as 12 estações também foram integradas ao projeto geral de arquitetura verde e cultura local.[^20]
 
-Os trens pintados fazem "estação por estação tem história" começar a se mover. O Departamento de Engenharia do Metrô de Nova Taipé apresentou em junho de 2026 dois trens temáticos principais, com partida aleatória, para que passageiros não encontrem sempre o mesmo vagão: tema cultura Hakka usa índigo geométrico, flores de tungue em maio e hidrografia do Rio Dahan como pistas visuais. Tema Museu de Arte de Nova Taipé usa prata, reflexos de luz e sombra e linhas virtual-reais, estendendo a imagem arquitetônica à carroceria. [^21]
+Os trens pintados fazem a "história em cada estação" começar a se mover. Em junho de 2026, o Departamento de Engenharia do Metrô de Nova Taipé revelou dois trens temáticos principais, operando em partidas aleatórias, para que os passageiros não encontrem necessariamente o mesmo tipo de vagão a cada viagem: o tema da cultura Hakka usa tingimento azul geométrico, flores de tungueira "neve de maio" e a hidrologia do Rio Dahan como pistas visuais. O tema do Museu de Arte de Nova Taipé usa prata, refração de luz e sombra e linhas entre o real e o virtual, estendendo a imagem arquitetônica para a carroceria.[^21]
 
-O interessante está dentro do vagão. O subsequente trem temático indígena colocou no percurso imagem de rio, tecelagem Amis, bonecos "Pequeno Travesso" Atayal e "Camela" Paiwan. A plataforma da estação Universidade de Taipé ainda toca música estilo Amis. Estes trens pintados partem aleatoriamente, não se pega toda vez, o que dá ao deslocamento um toque de caça ao tesouro. [^22] [^23]
+A parte interessante está dentro dos vagões. O subsequente trem temático indígena trouxe imagens de rios, tecelagem Amis e bonecos "Pequeno Travesso" dos Tayal e "Kamela" dos Paiwan para a viagem. A plataforma da Estação Universidade de Taipé ainda toca música no estilo Amis. Esses trens pintados operam em partidas aleatórias, não se encontra um a cada viagem, o que acaba dando ao deslocamento diário um pouco do clima de caça a ovos de Páscoa.[^22] [^23]
 
-![Rua Antiga Minquan em Sanxia, como cena de vida existente ao longo da Linha Sanying; a foto não representa que o metrô já melhorou preservação da rua antiga ou pressão turística.](https://upload.wikimedia.org/wikipedia/commons/b/bd/Minquan_Old_Street%2C_Sanxia%2C_Taiwan.jpg)
+![Rua Antiga Minquan de Sanxia, como cenário de vida existente ao longo da Linha Sanying; a foto não representa que o metrô já melhorou a preservação da rua antiga ou a pressão turística.](https://upload.wikimedia.org/wikipedia/commons/b/bd/Minquan_Old_Street%2C_Sanxia%2C_Taiwan.jpg)
 
 _Imagem: Minquan Old Street, Sanxia, Taiwan.jpg／Ken Marshall／CC BY 2.0／Wikimedia Commons／imagem não recortada. [Página do arquivo](https://commons.wikimedia.org/wiki/File:Minquan_Old_Street,_Sanxia,_Taiwan.jpg)_
 
-> **Nota do curador:** Quando o trem vira galeria móvel, a arte pública não pergunta só "bonito ou feio", mas também quem escolhe a cultura local para representar, e quem consegue vê-la no cotidiano.
+> **Nota do curador:** Quando o trem vira uma galeria móvel, a arte pública não só pergunta "é bonito?", mas também quem escolhe a cultura local para representar e quem consegue vê-la no dia a dia.
 
 ## Chegar fácil não significa que o lugar está pronto
 
@@ -157,23 +157,23 @@ Esta controvérsia não pode ser simplificada como "moradores contra metrô". Pe
 
 Para a Linha Sanying, Maiziyuan deixa a pergunta: uma linha serve a quem, e quem paga o preço primeiro por esta linha? Se só olha o atalho pós-inauguração, vê tempo economizado. Se olha depósito e terras junto, vê terras agrícolas, casas, propriedade, desenvolvimento conjunto e transparência de informação. A publicidade do metrô deve ser provada tanto na plataforma quanto na mesa de negociação fundiária.
 
-## Não trate o dia da inauguração como fim da história
+## Não trate o dia da inauguração como o fim da história
 
-A linha do tempo da Linha Sanying tem um ritmo fácil de ignorar: estudo de viabilidade aprovado em 2012, obra principal iniciada em 2016, fechamento concluído em 2023, entrada em operação formal só em 2026. Estes marcos não são simples progresso de engenharia, mas processo de expectativas locais sendo gradualmente institucionalizadas. [^2]
+A linha do tempo da Linha Sanying tem um ritmo fácil de ignorar: o estudo de viabilidade foi aprovado em 2012, a obra principal começou em 2016, a junção estrutural (合龍) foi concluída em 2023, e só em 2026 entrou em operação formal. Esses marcos não são meros progressos de engenharia, mas o processo gradual de institucionalização das expectativas locais.[^2]
 
-| Marco       | O que aconteceu                                | O que este marco representa                                                           |
-| ----------- | ---------------------------------------------- | ------------------------------------------------------------------------------------- |
-| 3 set 2012  | Yuan (Executivo) aprova estudo de viabilidade  | Linha Sanying entra no planejamento formal a partir de demanda local                  |
-| 21 jul 2016 | Início da obra principal                       | Traçado sai do papel para ruas, pontes e obra de estações                             |
-| 24 dez 2023 | Fechamento de toda a linha                     | Estrutura elevada conectada, mas ainda faltam trilhos e testes eletromecânicos        |
-| 7 jun 2026  | Conclui vistoria do Ministério dos Transportes | Condições de segurança e operação antes da inauguração passam por verificação externa |
-| 30 jun 2026 | Inauguração formal e operação de teste         | Resultado da obra começa a ser testado por verdadeiros passageiros e pela cidade      |
+| Marco                  | O que aconteceu                                       | O que este marco representa                                                            |
+| ---------------------- | ----------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 3 de setembro de 2012  | Conselho Executivo aprova estudo de viabilidade       | A Linha Sanying passa da demanda local ao planejamento formal                          |
+| 21 de julho de 2016    | Início da obra principal                              | A linha sai do papel para a construção de vias, pontes e estações                      |
+| 24 de dezembro de 2023 | Conclusão da junção estrutural (合龍) em toda a linha | Estrutura elevada conectada, mas ainda requer testes de via e sistemas eletromecânicos |
+| 7 de junho de 2026     | Conclusão da vistoria do Ministério dos Transportes   | Condições de segurança e operação pré-inauguração submetidas a inspeção externa        |
+| 30 de junho de 2026    | Inauguração formal e início da operação de teste      | Resultados da construção começam a ser testados por passageiros reais e pela cidade    |
 
-O mais interessante nesta tabela não é "esperou quanto tempo", mas que cada conclusão não substitui a próxima. Estudo de viabilidade não substitui obra, fechamento não substitui testes, vistoria não substitui uso real por passageiros. O tempo de obra pública costuma não ser linha reta, mas camadas transformando promessas em condições verificáveis. [^1] [^2] [^7]
+O mais interessante nesta tabela não é «quanto tempo se esperou», mas o fato de que cada conclusão não substitui a próxima. O estudo de viabilidade não substitui a construção, a junção estrutural não substitui os testes, a vistoria não substitui o uso real pelos passageiros. O tempo das obras públicas raramente é uma linha reta; é, antes, uma sucessão de camadas que transformam promessas em condições verificáveis.[^1] [^2] [^7]
 
-Por isso, a história da Linha Sanying não deve ser condensada em "construíram dez anos e finalmente inaugurou". Esta frase tem senso de tempo, mas não explica por que a engenharia precisa cruzar diferentes instituições: aprovação de plano pelo Yuan, obra pelo Departamento de Engenharia do Metrô, operação pela Empresa de Metrô de Nova Taipé, e vistoria e licença pelo Ministério dos Transportes. Estas instituições completaram a linha juntas, mas cada elo deixou sua fronteira de responsabilidade.
+Por isso, a história da Linha Sanying não deve ser resumida a «construíram por dez anos e finalmente inaugurou». A frase transmite a sensação de tempo, mas não explica por que a obra precisou atravessar diferentes instâncias institucionais: a aprovação do plano pelo Conselho Executivo, a construção pelo Departamento de Engenharia do Metrô, a operação pela Empresa de Metrô de Nova Taipé, e a fiscalização da vistoria e da licença de operação pelo Ministério dos Transportes. Essas instituições completaram a linha juntas, mas cada elo deixou suas próprias fronteiras de responsabilidade.
 
-> **Nota do curador:** Dia de inauguração rende foto, o que realmente vale guardar são aqueles "precisa verificar de novo" que não viram uma foto só.
+> **Nota do curador:** O dia da inauguração rende boas fotos, mas o que realmente vale a pena lembrar são aqueles momentos que não cabem em uma única imagem: o «precisa verificar mais uma vez».
 
 ## De um atalho, ver como o círculo de vida Taipé-Taoyuan nasce
 

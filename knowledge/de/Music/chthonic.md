@@ -1,16 +1,17 @@
 ---
-title: 'CHTHONIC: Die Band, die taiwanesische Geschichte in den Black Metal trägt'
-description: 'CHTHONIC ist eine 1995 in Taipeh gegründete taiwanesische Metal-Band, die Black Metal, Todesmetall und symphonisches Metall mit Zweihuang, taiwanesischer Sprache, taiwanesischen Mythen, Seelenerzählungen und historischen Schmerzen verbindet und Themen wie Lin Tzu-chieh, das Massaker von Wushe, [[二二八事件]], die Takasago-Helden, das Weiße Terror und die taiwanesische Souveränität auf die internationale Metal-Bühne bringt. Es ist nicht nur ein Hintergrund für Lin Shao-tsung, der später in die Politik eintrat, sondern ein kreatives Werk, das von Freddy, Doris, Jesse, Dani, CJ und anderen Mitgliedern gemeinsam getragen wird.'
+title: 'Chthonic: Die Band, die Taiwans Geschichte in den Black Metal singt'
+description: '1995 in Taipeh gegründet, von der ‚Taipei Times‘ als Taiwans erste Black-Metal-Band beschrieben. Mit Black Metal, Erhu, Taiwanesisch, taiwanesischer Mythologie und Geisternarrativen als Kern brachte sie Themen wie Lin Tou Chie, den Wushe-Zwischenfall, den 228-Zwischenfall, die Takasago-Freiwilligen, den Weißen Terror und die Taiwan-Souveränitätsfrage auf die internationale Metal-Bühne. 2003 gewann sie mit ‚Yong Jie Lun Hui‘ (Relentless Recurrence) den Golden Melody Award für die beste Band der 14. Verleihung. Sie ist nicht bloß das Hintergrundbild von Sänger Freddy Lim vor dessen Politkarriere, sondern ein vollständiges kreatives Kollektiv, das von den Mitgliedern Freddy, Doris, Jesse, Dani, CJ und anderen getragen wird.'
 date: 2026-07-10
 category: 'Music'
 tags:
   [
+    'Chthonic',
     'CHTHONIC',
-    'Metall',
+    'Heavy Metal',
     'Black Metal',
-    'taiwanesische Sprache',
-    'taiwanesische Geschichte',
-    'Lin Shao-tsung',
+    'Taiwanesisch',
+    'Taiwan-Geschichte',
+    'Freddy Lim',
   ]
 subcategory: '重金屬 / 台灣史'
 author: 'Taiwan.md Contributors'
@@ -31,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-08T15:54:57+08:00'
+translatedAt: '2026-12-05T04:57:14.186066+00:00'
 ---
 
 # CHTHONIC: Die Band, die taiwanesische Geschichte in den Black Metal trägt
