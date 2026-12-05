@@ -1,6 +1,6 @@
 ---
-title: 'Dương Đức Xương: Dùng logic lạnh lùng nhất của một kỹ sư để quay lại nỗi cô độc nóng bỏng nhất của lòng người'
-description: 'Từng là kỹ sư phần mềm tàu ngầm tại Mỹ trong bảy năm, rồi từ bỏ tất cả ở tuổi ngoài ba mươi để trở về Đài Loan học làm phim, vị đạo diễn này đã dùng các tác phẩm như "Câu chuyện sát nhân phố Cổ Lĩnh", "Yiyi" để giải phẫu sự lạc lõng của tầng lớp trung lưu tại Đài Bắc. Năm 2000, ông giành giải Đạo diễn xuất sắc nhất tại Liên hoan phim Cannes với tác phẩm "Yiyi", trở thành đạo diễn Đài Loan đầu tiên nhận được giải thưởng này. Thế nhưng, bộ phim được cả thế giới tôn vinh là kiệt tác ấy lại chưa từng được trình chiếu tại các rạp chiếu phim ở Đài Loan trong suốt 17 năm trước khi ông qua đời — ông đã dùng phương thức lạnh lùng nhất để ghi lại những góc khuất phía sau lưng mà chúng ta không nhìn thấy.'
+title: 'Dương Đức Xương: Dùng logic lạnh lùng nhất của kỹ sư, quay nên sự cô đơn nóng hổi nhất của lòng người'
+description: 'Từ bỏ công việc lập trình điều khiển tàu ngầm bảy năm tại Seattle, về Taiwan học làm phim của Dương Đức Xương chỉ hoàn thành bảy bộ phim truyện dài rưỡi: "Án mạng thiếu niên tại đường Cổ Lĩnh" chuẩn bị quay trong năm năm, "Yi Yi" khiến ông trở thành đạo diễn Taiwan đầu tiên giành giải Đạo diễn xuất sắc nhất tại Cannes, nhưng trong mười bảy năm trước khi ông qua đời, phim không được công chiếu tại các rạp hát Taiwan. Ông nhốt Trương Chấn 13-14 tuổi trong phòng tối để ép lấy biểu cảm hoảng sợ, cũng nhờ sự tương xử mật độ cao mà đưa ra Trần Hương Kỳ, Trần Dĩ Văn và cả một thế hệ người điện ảnh. Trước khi qua đời năm 2007, ông cầm bút vẽ những phác thảo hoạt hình chưa hoàn thành, sau khi trao cho người bạn cũ thì mới rơi vào hôn mê.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Nhân vật',
     'Dương Đức Xương',
     'Đạo diễn',
-    'Làn sóng mới điện ảnh Đài Loan',
+    'Điện ảnh mới Taiwan',
     'Liên hoan phim Cannes',
     'Điện ảnh',
     'Đài Bắc',
@@ -26,10 +26,10 @@ imageSource: 'https://www.tfam.museum/yiyiey'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/楊德昌.md'
-sourceCommitSha: '3a631dabd5'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:c2aa8f15ab2b1700'
 sourceBodyHash: 'sha256:7119ad62eb825546'
-translatedAt: '2026-12-02T18:17:59.429916+00:00'
+translatedAt: '2026-12-05T11:53:59.613275+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Dương Đức Xương (1947-2007) đã làm kỹ sư phần mềm tàu ngầm tại Mỹ suốt bảy năm, rồi bỏ lại tất cả khi còn ngoài ba mươi để trở về Đài Loan học làm phim. Bằng cách sử dụng những bản phân cảnh được vẽ tỉ mỉ như một kỹ sư và ống kính lạnh lùng nhất, ông đã mổ xẻ sự băn khoăn của tầng lớp trung lưu tại Đài Bắc, tạo ra những tác phẩm kinh điển như 《Vụ án giết người thiếu niên phố Cổ Lĩnh》 và 《Một Ngày Trên Bãi Biển》, trở thành người Đài Loan đầu tiên đoạt giải Đạo diễn xuất sắc nhất tại Cannes. Nhưng sự "lạnh lùng" này phải trả giá—ông đã mắng các diễn viên đến mức họ tựa tường, xa cách với Hầu Hiếu Hiền từ Mã Kê đến Sơ Dụ, và khiến 《Một Ngày Trên Bãi Biển》 không được chiếu tại rạp Đài Loan trong suốt 17 năm khi ông còn sống. Những gì ông quay chưa bao giờ là câu chuyện của người khác, mà là mặt mà chính chúng ta không thể nhìn thấy.
