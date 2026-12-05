@@ -1,17 +1,17 @@
 ---
-title: 'O sistema de autocarros de Taiwan: quando a Hsinchu Bus partiu, quem vai buscar aqueles que não têm volante'
-description: 'Na manhã de 15 de setembro de 2024, na estação ferroviária de Tunglo, mais de 30 pessoas — de crianças de jardim de infância a um idoso de 90 anos — apanharam o último autocarro da Hsinchu Bus, a linha 5658. Desde a primeira linha de operação conjunta de Taipé em 1977, até às zonas rurais com apenas dois autocarros por dia, motoristas com idade média de 51 anos, e o passe mensal TPASS que fez a procura em Hualien disparar quase 70%, os autocarros sempre transportaram aqueles que não têm escolha: estudantes a caminho da escola, idosos que não conduzem, famílias sem carro — e esse serviço está a ser-lhes retirado, linha a linha, de debaixo dos pés.'
+title: 'O sistema de ônibus de Taiwan: quando a Hsinchu Bus se retira, quem cuidará daqueles que não têm o volante em mãos?'
+description: 'Na manhã de 15 de setembro de 2024, em frente à estação de trem de Tongluo, Miaoli, mais de 30 pessoas — desde crianças de jardim de infância até idosos de 90 anos — aplaudiram a despedida da última viagem da linha 5658 da Hsinchu Bus. Os passageiros do ônibus são aqueles que não têm o volante em mãos: famílias sem carro dependem 53,3% do transporte público para sair, enquanto famílias com carro dependem de apenas 13,7%. No entanto, este sistema está deixando de operar justamente onde é mais necessário — o número de motoristas de ônibus intermunicipais caiu um terço em seis anos, com uma idade média de 51 anos; após a saída dos grandes ônibus, os táxis amarelos (Happiness Taxis) assumiram 12 rotas em Miaoli, elevando a cobertura do transporte público em áreas remotas para 94%.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
-    'autocarro',
-    'transporte rodoviário',
+    'ônibus',
+    'transporte intermunicipal',
     'transporte público',
     'TPASS',
-    'zonas rurais',
+    'áreas remotas',
     'equidade no transporte',
-    'autocarro elétrico',
+    'ônibus elétrico',
     'dados abertos',
     'escassez de motoristas',
   ]
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T05:59:13.200296+00:00'
+translatedAt: '2026-12-05T10:30:07.688091+00:00'
 ---
 
 Na manhã de 15 de setembro de 2024, em frente à estação ferroviária de Tunglo, em Miaoli. Mais de 30 pessoas estavam debaixo do sinal de paragem, a mais nova ainda no jardim de infância, a mais velha com 90 anos. Não esperavam o autocarro para ir trabalhar, nem para ir à escola. Esperavam o último autocarro da linha 5658 da Hsinchu Bus.

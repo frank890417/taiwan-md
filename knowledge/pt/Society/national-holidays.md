@@ -1,18 +1,18 @@
 ---
-title: 'Feriados nacionais: a história de Taiwan escrita em "dias sem trabalho"'
-description: 'O primeiro feriado nacional legal da República da China não foi o 10 de Outubro nem o Ano Novo, mas o 228 em 1997. Do "Dia da Vergonha Política" de 17 de Junho na era japonesa à batalha legislativa de 2025 entre "Retrocesso vs Fim da Guerra", cada data a vermelho no calendário é a resposta de um regime sobre o que Taiwan deve comemorar e a quem pertence — mas o descanso nunca é apenas uma questão nacional, é também sobre se os trabalhadores devem ou não descansar.'
+title: 'Feriados nacionais: a história de Taiwan escrita com "não precisa trabalhar"'
+description: 'O primeiro feriado nacional legal da República da China não foi o Dia Duplo Dez, nem o Ano Novo, mas o 28 de Fevereiro, que só se tornou feriado em 1997. Desde o Dia Comemorativo do Início da Administração de 17 de junho durante o período colonial japonês, renomeado como Dia Comemorativo da Vergonhosa Administração pelo Partido Popular de Taiwan, até a terceira leitura na Legislatura em 2025 da "Lei de Implementação de Dias Comemorativos e Feriados" ter desencadeado a disputa historiográfica sobre a Retrocesso e o Fim da Guerra, cada data em vermelho no calendário é a resposta de algum regime sobre o que Taiwan deve comemorar e a quem pertence; o dia de folga também é uma questão de direitos trabalhistas, cerca de 220 mil trabalhadores migrantes domésticos nem sequer são cobertos pela "Lei de Normas do Trabalho".'
 date: 2026-06-19
 category: 'Society'
 tags:
   [
-    'feriados nacionais',
-    'Lei de Implementação de Dias Comemorativos e Festivais',
-    '228',
-    'Dia do Retrocesso',
-    'direitos laborais',
-    'justiça transicional',
-    'identidade nacional',
-    'um dia de folga por semana',
+    'Feriados nacionais',
+    'Lei de Implementação de Dias Comemorativos e Feriados',
+    '28 de Fevereiro',
+    'Dia da Retrocesso',
+    'Direitos trabalhistas',
+    'Justiça de transição',
+    'Identidade nacional',
+    'Um dia de folga por semana',
   ]
 subcategory: '制度與政策'
 author: 'Taiwan.md'
@@ -28,10 +28,10 @@ relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-07-29T07:32:34+08:00'
+translatedAt: '2026-12-05T09:44:57.362666+00:00'
 ---
 
 # Feriados nacionais: a história de Taiwan escrita em "dias sem trabalho"

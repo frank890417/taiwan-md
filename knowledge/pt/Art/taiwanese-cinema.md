@@ -1,20 +1,20 @@
 ---
-title: 'Cinema taiwanês: a pessoa que fala ao lado da tela e uma história de cinema que morre e ressurgi'
-description: 'Nos anos 1930, num cinema, um intérprete improvisava legendas em taiwanês para mudo diante da tela; noventa anos depois, "Às Margens da Vida" trouxe cinco idiomas de volta à tela. O cinema taiwanês em taiwanês foi uma das maiores indústrias de filmes de drama do mundo, mas foi extinta. Nos anos em que o cinema taiwanês venceu a Leão de Ouro em Veneza, a bilheteria de filmes nacionais em taiwanês caiu a apenas 0,36%. O cinema nacional não é uma linha reta de pior para melhor — é uma história que foi declarada morta várias vezes e continua viva.'
+title: 'Cinema Taiwan: A pessoa que falava ao lado da tela e uma história cinematográfica de mortes e renascimentos'
+description: 'Nos cinemas de 1930, as pessoas na tela não falavam; em vez disso, os narradores ao lado da tela improvisavam diálogos em taiwanês para os filmes mudos. Ao longo de noventa anos, o cinema taiwanês foi declarado morto pelo menos três vezes: o cinema em taiwanês já foi o terceiro maior produtor mundial de filmes de ficção, mas hoje resta menos de um quinto de suas mais de mil obras; no mesmo período em que o Novo Cinema Taiwan conquistou o Leão de Ouro em Veneza, sua participação no mercado local caiu para 0,36% em 2003; até que, em 2008, "Cape No. 7" trouxe o mandarim, o taiwanês, o japonês, o inglês e a língua Paiwan de volta às telas, alcançando uma bilheteria de NT$ 530 milhões. O cinema nacional não é uma linha reta que vai do ruim ao bom, mas sim uma história de ser repetidamente sufocado e depois ganhar vida novamente.'
 date: 2026-03-23
 category: 'Art'
 tags:
   [
-    'Cinema',
-    'Cinema em taiwanês',
-    'Novo cinema taiwanês',
+    'cinema',
+    'filmes em taiwanês',
+    'Novo Cinema Taiwan',
     'Hou Hsiao-hsien',
-    'Yang De-chang',
+    'Edward Yang',
     'Tsai Ming-liang',
-    'Lee Ang',
-    'Wei Ting-chao',
-    'Às Margens da Vida',
-    'Prêmio Golden Horse',
+    'Ang Lee',
+    'Wei Te-sheng',
+    'Cape No. 7',
+    'Golden Horse Awards',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-03T20:22:08.686350+00:00'
+translatedAt: '2026-12-05T09:52:50.167151+00:00'
 ---
 
 # Taiwan: quem fala ao lado da tela e uma história de cinema que morre e ressurgi

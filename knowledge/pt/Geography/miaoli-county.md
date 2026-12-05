@@ -1,6 +1,6 @@
 ---
-title: 'Miaoli: O condado de pescoço forte Hakka, que elegeu um prefeito em oito anos para dobrar a dívida do tesouro'
-description: 'O cedro de Miaoli durante o domínio japonês representava 95% de Taiwan. Sanmi começou com a escultura em madeira usando os tocos das árvores de cedro. O primeiro Festival da Flor de Tung (Tung Hua) foi realizado na vila de Beihe, Gongguan, em 2002. Em 2008, Liu Chenghong assumiu o condado com uma dívida de 22 bilhões de NTD, e quando deixou o cargo em 2014, a conta estava em 67.6 bilhões. Houve incidentes como Chu Fengmin bebendo pesticida, Zhang Yaofang demolindo à força e o Castelo Hakka construído por 120 milhões para ser um museu de mosquitos. Hoje, 530 mil pessoas moram neste condado com 62,5% da população Hakka, o segundo maior em Taiwan.'
+title: 'Condado de Miaoli: o condado hakka de cabeça dura que em oito anos elegeu um magistrado que dobrou a dívida do condado'
+description: 'Durante o período de domínio japonês, a produção de cânfora de Miaoli chegou a representar 95% de Taiwan. Sanyi começou a fazer esculturas em madeira usando os tocos deixados da destilação de cânfora. Em 1958, três moradores de Dahu trouxeram mudas de morango de Luzhou. Em 2002, a vila de Beihe, em Gongguan, realizou o primeiro Festival das Flores de Tung. Em 2008, Liu Cheng-hung assumiu um condado com uma dívida de aproximadamente NT$20,2 bilhões. Quando deixou o cargo em 2014, a dívida registrada já atingia NT$67,6 bilhões. No meio disso, Zhu Feng-min, de 73 anos, bebeu pesticida; a farmácia Zhang foi demolida por uma escavadeira; o tulou hakka de NT$120 milhões virou um criadouro de mosquitos. Hoje, 530 mil pessoas vivem neste condado, que tem a segunda maior proporção de hakka em Taiwan, 62,5%. Dois "eus" vivem simultaneamente.'
 date: 2026-05-18
 category: 'Geography'
 tags:
@@ -9,13 +9,13 @@ tags:
     'Condado de Miaoli',
     'Hakka',
     'Cultura Hakka',
-    'Incidente de Dapou',
-    'Escultura de madeira de Sanmi',
-    'Flor de Tung',
-    'Sase Tak',
-    'Festival Ai Ling',
-    'Liu Chenghong',
-    'Série dos 22 municípios',
+    'Incidente de Dapu',
+    'Esculturas em madeira de Sanyi',
+    'Flor de tungue',
+    'Saisiyat',
+    'Festival dos Espíritos Anões',
+    'Liu Cheng-hung',
+    'Série dos 22 condados e cidades',
   ]
 subcategory: '縣市'
 author: 'Taiwan.md Contributors'
@@ -26,17 +26,17 @@ readingTime: 16
 researchReport: 'reports/research/2026-05/苗栗縣.md'
 series: '22 縣市系列（batch 1）'
 image: '/article-images/geography/miaoli-tung-blossom-festival-2023.webp'
-imageAlt: 'O Festival da Flor de Tung Hakka em Miaoli, realizado em 2023, ao lado do centenário Stone Bo Gong'
+imageAlt: 'A abertura do Festival das Flores de Tung Hakka de 2023 ocorreu ao lado do centenário Senhor da Pedra de Sanyi, em Miaoli, com orações de bênção.'
 imageCredit: '中華民國客家委員會'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2023_Tung_Blossom_Festival.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/苗栗縣.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:d42a13d401176a58'
 sourceBodyHash: 'sha256:240cad04d9fcb9fe'
-translatedAt: '2026-09-21T09:12:40.964534+00:00'
+translatedAt: '2026-12-05T10:11:09.928727+00:00'
 ---
 
 # Condado de Miaoli: o condado hakka teimoso que em oito anos elegeu um prefeito que triplicou a dívida pública

@@ -1,18 +1,18 @@
 ---
-title: 'Taipei: as cabines de fumadores de pressão negativa — numa cidade livre de fumo, as caixas de vidro que respiram'
-description: 'A 7 de maio de 2026, uma caixa transparente surgiu junto à saída 6 do metro de Ximending: a primeira cabine de fumadores de pressão negativa ao ar livre de Taiwan, onde o ar entra mas não sai. Taipei quer ser uma cidade livre de fumo, mas começa por construir casas de vidro nas ruas para as pessoas fumarem. Da remoção de um lobo pulmonar de Yen Tao em 1984, até à exposição ao fumo passivo em ambientes fechados cair para 3,2% enquanto lá fora permanece perto de 50%, esta caixa contém um cigarro legal e um contrato de espaço público que a cidade ainda não terminou de negociar.'
+title: 'Salas de Fumo em Taipei: Aquela caixa de vidro que respira em uma cidade livre de fumo'
+description: 'Em 7 de maio de 2026, ao lado da saída 6 do Metro Ximen, foi erguida a primeira sala de fumo externa com pressão negativa de Taiwan: ao abrir a porta, o vento sopra para dentro e não para fora, mantendo o cheiro do cigarro confinado na caixa de vidro transparente. Este é o capítulo mais recente de uma jornada de quarenta anos contra os danos do tabaco: após Yan Dao ter parte de um pulmão removido em 1984, a Fundação Dong foi criada; desde 2009, o fumo tornou-se totalmente proibido em ambientes fechados, reduzindo a taxa de exposição ao fumo passivo em interiores de 27,8% para 3,2%, mas fora dos estabelecimentos a taxa ainda permanece em 48,9%. Até grupos antitabagistas se opõem à construção de salas de fumo, argumentando que quanto mais confortáveis elas forem, mais se distanciarão do objetivo original de incentivar as pessoas a parar de fumar.'
 date: 2026-07-13
 category: 'Society'
 tags:
   [
-    'cabine de fumadores',
+    'sala de fumo',
     'cidade livre de fumo',
-    'controle do tabagismo',
+    'prevenção de danos do tabaco',
     'fumo passivo',
-    'cabine de fumadores de pressão negativa',
+    'sala de fumo com pressão negativa',
     'saúde pública',
     'Ximending',
-    'cigarro eletrônico',
+    'vape',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
@@ -35,11 +35,13 @@ sporeLinks:
     date: '2026-07-14'
     url: 'https://x.com/taiwandotmd/status/2076992601543327976'
 relatedDiary: ['2026-07-14-193334-manual']
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Society/台北吸菸室.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:8fda552b52db75a7'
 sourceBodyHash: 'sha256:670589f45a540af9'
-translatedAt: '2026-11-17T02:09:57.143327+00:00'
+translatedAt: '2026-12-05T10:20:45.281719+00:00'
 ---
 
 _Fora da saída 6 do metro de Ximending, a primeira cabine de fumadores de pressão negativa ao ar livre de Taiwan: uma caixa de vidro transparente com moldura preta, plantada no passeio. Foto: Huahua Daily / Repórter Chang Hsiang-ying (fair use editorial commentary)._

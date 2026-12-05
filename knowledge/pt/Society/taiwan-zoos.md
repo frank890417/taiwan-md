@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:39eab6090a3c571e'
-sourceBodyHash: 'sha256:831b02af043591c7'
-translatedAt: '2026-11-06T20:55:07.283425+00:00'
+sourceCommitSha: '497d584ab6'
+sourceContentHash: 'sha256:71551db4749c3273'
+sourceBodyHash: 'sha256:bdae8f77b941b865'
+translatedAt: '2026-12-05T10:55:19.528559+00:00'
 ---
 
 # Quais são os zoológicos de Taiwan: o mais antigo não está em Muzha, o maior também não é apenas um zoológico
@@ -110,29 +110,29 @@ O afeto de leitores do sul por Janfusun também costuma vir de "Tainan também t
 
 Parques privados têm ainda um problema que zoológicos públicos enfrentam menos: precisam responder mais diretamente ao mercado. Capivara virou moda, a interação vira destaque de marketing; família precisa de tempo de permanência, brinquedos, alimentação, pontos de foto se amarram à exibição animal. Esses desenhos não são necessariamente ruins, mas mudam o papel do animal no parque. O animal não é só para ser conhecido, é escalado como parte do fluxo de consumo.
 
-## Aquários são outra linha mestra
+## Os aquários são outra linha principal
 
-Se zoológicos terrestres falam de como a cidade acomoda animais, os aquários de Taiwan falam de como uma ilha imagina o mar. O Museu Nacional de Biologia Marinha em Checheng, Pingtung, abriu em 2000, área total 96,81 hectares, três exposições permanentes: águas de Taiwan, reino dos corais, águas do mundo. Para muita gente, a memória do museu não é um animal-estrela, mas a primeira vez no túnel submarino olhando para cima e vendo cardumes passarem sobre a cabeça.
+Se os zoológicos terrestres tratam de como as cidades acomodam os animais, os aquários de Taiwan contam a história de como uma ilha imagina o mar. O National Museum of Marine Biology and Aquarium (NMMBA), localizado em Checheng, Pingtung, abriu em 2000 e cobre uma área total de 96,81 hectares; suas três grandes exposições permanentes são Águas de Taiwan, Reino dos Corais e Águas do Mundo. Para muitos, a memória do aquário não é um animal estrela específico, mas sim o momento de levantar a cabeça pela primeira vez em um túnel subaquático e ver cardumes de peixes nadando sobre suas cabeças.
 
-A maior diferença do museu para aquários comuns é ser ao mesmo tempo museu, instituição de pesquisa, espaço educativo e ponto turístico. A pernoite no museu virou clássico do turismo familiar em Taiwan não só porque "dormir ao lado dos peixes" rende conversa, mas porque traz o mar do livro didático para ao lado do corpo. Essa linha pode ser lida junto com [conservação marinha e desafios de Taiwan](/pt/nature/taiwan-marine-conservation-challenges/).
+A maior diferença entre o NMMBA e um aquário comum é que ele funciona simultaneamente como museu, instituição de pesquisa, espaço educativo e ponto turístico. O motivo pelo qual passar a noite no NMMBA se tornou um clássico do turismo familiar em Taiwan não é apenas porque "dormir ao lado dos peixes" é um tema atraente, mas porque ele traz o oceano dos livros didáticos para o lado do seu corpo. Esta linha pode ser lida em conjunto com [Conservação e Desafios Marinhos de Taiwan](/pt/nature/taiwan-marine-conservation-challenges/).
 
-Os três pavilhões também têm muita cara de Taiwan. Águas de Taiwan vai do rio, à zona entremarés, até o mar costeiro; reino dos corais transforma o mar tropical de Kenting em túnel caminhável; águas do mundo empurra o olhar para polos, mar profundo, florestas de kelp. Não é só "peixes bonitos", é desdobrar a relação de uma ilha com o mar em várias escalas para mostrar.
+As três galerias do NMMBA também possuem uma forte identidade taiwanesa. "Águas de Taiwan" percorre desde rios e zonas entre-marés até o mar costeiro; "Reino dos Corais" transforma o mar tropical de Kenting em um túnel caminhável; e "Águas do Mundo" expande a perspectiva para os polos, o mar profundo e florestas de algas. Ele não apenas exibe "peixes bonitos", mas decompõe a relação entre uma ilha e o mar em diferentes escalas para o público.
 
-Xpark representa outra época. Inaugurou em 2020 ao lado da estação de alta velocidade de Taoyuan, pelo grupo japonês Yokohama Hakkeijima, chamado oficialmente de primeiro "parque aquático urbano" de Taiwan, com cerca de 300 espécies e mais de 30.000 indivíduos aquáticos e terrestres. Sua assinatura são exposições imersivas, grande tanque Formosa, parede de pinguins e águas-vivas, e também foi alvo de escrutínio de grupos de proteção animal e mídia desde a abertura sobre condições de cuidado.
+O Xpark representa outra era. Inaugurado em 2020 ao lado da estação de Trem de Alta Velocidade (HSR) de Taoyuan, foi estabelecido pelo complexo japonês Hakkeijima Sea Paradise e é oficialmente chamado de o primeiro "parque aquático urbano" de Taiwan, abrigando mais de 30.000 animais marinhos e terrestres de cerca de 300 espécies. Sua marca registrada são as exibições imersivas, o grande tanque Formosa, a parede de pinguins e águas-vivas; é também um aquário que, desde a inauguração, foi alvo de escrutínio de grupos de proteção animal e da mídia quanto às condições de cuidado dos animais.
 
-A importância do Xpark não é se é bonito, mas por ter posto na mesa de Taiwan a pergunta: "um aquário pode funcionar como shopping no centro urbano?". Fez jovens quererem comprar ingresso para aquário, e fez o debate público começar a cobrar: luz, som, espaço, fotos para redes — o que isso significa para os animais expostos?
+A importância do Xpark não reside na sua beleza, mas no fato de ter colocado diante de Taiwan a questão: "um aquário pode funcionar como uma loja de departamentos no coração de uma metrópole?". Ele faz com que os jovens queiram comprar ingressos para o aquário e também faz com que o debate público comece a questionar: o que a iluminação, o som, o espaço e as fotos para redes sociais significam para os animais que estão sendo exibidos.
 
-Essa é a maior diferença entre Xpark e o Museu de Biologia Marinha. O museu fica na beira-mar, parece destino que exige viagem dedicada; Xpark fica ao lado de alta velocidade, shopping, hotel, cinema, parece uma parada no fluxo de consumo urbano. Os dois podem fazer educação marinha, mas imaginam o "tempo" de jeitos opostos: um pede que você deixe um dia para o mar, o outro encaixa o mar num roteiro de meio dia.
+Esta é também a maior diferença entre o Xpark e o NMMBA. O NMMBA fica à beira-mar, como um destino que exige uma viagem dedicada; o Xpark está ao lado do trem de alta velocidade, shoppings, hotéis e cinemas, funcionando como uma parada no fluxo de consumo urbano. Ambos podem fazer educação marinha, mas suas concepções de "tempo" são completamente diferentes: um pede que você dedique um dia inteiro ao mar, enquanto o outro encaixa o mar em um roteiro de meio período.
 
-> **📍 Roteiro estendido**: quer usar o Xpark como "roteiro dos pinguins" para conhecer uma a uma as espécies no local — pinguim-de-magalhães, pinguim-de-papua, pinguim-saltador —, consulte [Enciclopédia dos pinguins: guia aprofundado dos pinguins do Xpark](https://penguin.penchan.co/guides/xpark/). Este texto não repete aquele guia, só recoloca o Xpark no mapa dos zoológicos de Taiwan.
+> **📍 Guia Complementar**: Se você deseja conhecer os pinguins-de-magalhães e os pinguins-imperadores do Xpark como parte de um "roteiro de pinguins", consulte o [Enciclopédia de Pinguins: Guia Profundo dos Pinguins do Xpark](https://penguin.penchan.co/guides/xpark/). Este artigo não repete aquele guia, apenas posiciona o Xpark no mapa dos zoológicos de Taiwan.
 
-O Farglory Ocean Park em Hualien e o Yehliu Ocean World em Novo Taipé são a velha linha de exibição marinha de Taiwan. Farglory abriu em 2002, 51 hectares de montanha e mar amarrando golfinhos, leões-marinhos, brinquedos e hotel; Yehliu abriu em 1981, é o velho mundo marinho da costa norte, até hoje lembrado pelo teatro marinho e exibição aquática.
+O Ocean Paradise de Farglory, em Hualien, e o Yehliu Ocean World, em Nova Taipé, representam a linha antiga das exibições marinhas em Taiwan. O Farglory abriu em 2002, com um parque de 51 hectares que combina golfinhos, leões-marinhos, atrações de lazer e hotéis; o Yehliu abriu em 1981 e é um clássico do litoral norte, ainda lembrado por muitos devido ao seu teatro marinho e exibições de aquário.
 
-Aqui cabe uma correção de apuração: no chinês coloquial às vezes chama-se genericamente grandes shows de animais marinhos de "show de baleias e golfinhos", até dizendo errado "show de orcas". Pelo que dados públicos confirmam, os shows centrais de Farglory e Yehliu têm como protagonistas golfinhos, leões-marinhos e outros mamíferos marinhos; este texto não lista "orca" como animal-assinatura de parques atuais em Taiwan.
+É necessário fazer uma correção técnica aqui: na linguagem coloquial chinesa, às vezes usa-se o termo genérico "show de cetáceos" para apresentações de grandes animais marinhos, ou até mesmo o erro de chamar de "show de orcas". Com base nos dados públicos disponíveis atualmente, as exibições principais do Farglory e do Yehliu focam em mamíferos marinhos como golfinhos e leões-marinhos; este artigo não lista a "orca" como um animal assinatura dos parques existentes em Taiwan.
 
-Colocar museu, Xpark, Farglory, Yehliu na mesma seção não diz que são da mesma natureza. Museu puxa para museu e pesquisa educativa, Xpark é aquário urbano, Farglory é parque temático marinho, Yehliu guarda a forma do velho teatro marinho. Juntos compõem o espectro de "ver animais marinhos" em Taiwan: de espécimes, túneis, tanques, a shows, interação, roteiro de férias. Quanto mais completo o espectro, menos a classificação pode ser preguiçosa.
+Colocar o NMMBA, o Xpark, o Farglory e o Yehliu na mesma seção não significa que eles tenham a mesma natureza. O NMMBA inclina-se para o museu e pesquisa educativa; o Xpark é um aquário urbano; o Farglory é um parque temático marinho; e o Yehliu mantém o formato de um antigo teatro marinho. Juntos, eles compõem o espectro de "observação de animais marinhos" em Taiwan: desde espécimes, túneis e tanques até shows, interações e roteiros de férias. Quanto mais completo é o espectro, menos podemos simplificar as classificações.
 
-Até 25 de abril de 2026, a virada mais recente aconteceu em Hualien: o show de golfinhos "Salto das Ondas" do Farglory Ocean Park fez sua última apresentação em 6 de abril de 2026, e a direção anunciou transformação em base de proteção de golfinhos. Não é o tema ético deste texto, mas para o diretório marca a fronteira de uma era: o parque marinho continua, a forma do show de golfinhos está saindo de cena.
+Até 25 de abril de 2026, uma mudança significativa ocorreu em Hualien: o show de golfinhos "Aventura das Ondas" do Farglory Ocean Paradise realizou sua última apresentação em 6 de abril de 2026, e a administração declarou que o local se transformará em uma base de proteção de golfinhos. Este não é o tema ético deste artigo, mas para este diretório, ele marca o limite de uma era: os parques marinhos continuam existindo, mas o formato dos shows de golfinhos está saindo de cena.
 
 ## Pequenos parques e fazendas não devem todos entrar na conta de zoológico
 
