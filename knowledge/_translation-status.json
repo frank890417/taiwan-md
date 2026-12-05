@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T05:11:18+08:00",
-    "zhCommitHead": "14ea2d9d32",
+    "lastUpdated": "2026-12-06T05:21:01+08:00",
+    "zhCommitHead": "719c876258",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1210,
-        "fresh": 1170,
+        "fresh": 1171,
         "stale": 10,
         "metadata_stale": 23,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "pt": {
@@ -68281,7 +68281,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-05T21:11:38.727998+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 56525,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -80960,8 +80973,8 @@
           "sourceContentHash": "sha256:59ac9b88fba11ba7",
           "sourceBodyHash": "sha256:fee35c3e948e958c",
           "translatedAt": "2026-12-05T21:02:08.503548+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "91081b0f",
+          "translationLastModified": "2026-12-06T05:11:18+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 57985,
@@ -86521,8 +86534,8 @@
           "sourceContentHash": "sha256:185ab3b992900167",
           "sourceBodyHash": "sha256:aed9c312bdc8464d",
           "translatedAt": "2026-12-05T19:26:52.619788+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "91081b0f",
+          "translationLastModified": "2026-12-06T05:11:18+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 67115,
