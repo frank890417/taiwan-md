@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Referendum System: Written into the Constitution in 1947, Took 56 Years to Get a Law"
-description: 'On November 28, 2026, Taiwan''s nine-in-one local elections will coincide with a referendum ballot. After the Central Election Commission''s review, only one case—"Abolish the Non-Nuclear Home Policy"—qualified, numbered Case 22. Commission Chair Yu Ying-lung estimates vote counting will run until 2 a.m. the next day. This traces back to the Constitution''s 1947 provisions on initiative and referendum, the Referendum Act legislated in 2003, the 2018 night of ten cases bundled with the general election, the 2019 separation of referendums from elections, and the 2025 pendulum swing binding them together again.'
+title: "Taiwan's Referendum System: Written into the Constitution in 1947, but Took 56 Years to Get a Law"
+description: 'On November 28, 2026, Referendum Proposal No. 22, "Abolish the Non-Nuclear Homeland," was held alongside nine-in-one elections; the Central Election Commission announced its passage on December 4. This timeline traces back from the 1947 Constitution''s provisions for initiative and referendum, to the Referendum Act passed in 2003, the 2018 night of ten referendums tied to a general election, the 2019 decoupling, and the 2025 pendulum swing back toward integration.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
-    'referendum',
-    'Citizen Referendum Act',
+    'Referendum',
+    'Referendum Act',
     'Central Election Commission',
-    'electoral system',
-    'direct democracy',
-    '2026 nine-in-one elections',
+    'Electoral System',
+    'Direct Democracy',
+    '2026 Nine-in-One Elections',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -22,116 +22,120 @@ curation: 'incubating'
 rationale:
   why_this_hook: '從 2026 年 11 月 28 日那張票開場（中選會估開票到隔日凌晨 2 時），再把時間往回推到 1947 年憲法的創制複決，用「同一件事的兩個極端」（票很少與票很多）當敘事軸，比從法條沿革講起更能說明這套制度為什麼每次都被爭論。'
   whats_excluded: '不寫個別公投案的政策立場（核能、食安、同婚等案只列編號、主題與結果，不評價該不該過），不預測 11 月 28 日的結果，也不列每一案的主文全文。'
-  where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案採遠見與壹蘋新聞對中選會審議結果的報導，開票時間的估計是主委在記者會的預估，不是保證。'
+  where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '795b09242'
-sourceContentHash: 'sha256:48c356865c14b441'
-sourceBodyHash: 'sha256:b97308b257831927'
-translatedAt: '2026-11-02T20:27:29.779815+00:00'
+sourceCommitSha: '47bf890f8c'
+sourceContentHash: 'sha256:544dab997033189a'
+sourceBodyHash: 'sha256:85d978c739b4b76a'
+translatedAt: '2026-12-05T01:49:56+08:00'
 ---
 
-# Taiwan's Referendum System: Written into the Constitution in 1947, Took 56 Years to Get a Law
+# Taiwan's Referendum System: Written into the Constitution in 1947, but Took 56 Years to Get a Law
 
-> **30-second overview:** On November 28, 2026, Taiwan will elect 11,051 local officials while casting a referendum ballot. After the Central Election Commission reviewed three referendum proposals submitted by the Legislative Yuan, only "Abolish the Non-Nuclear Home Policy" qualified, numbered Case 22. Commission Chair Yu Ying-lung estimates that if bundled with the general election, vote counting will run until 2 a.m. the next day. This system traces from the Constitution's 1947 provisions on "initiative and referendum," the Citizen Referendum Act enacted in 2003, ten cases bundled with the general election in 2018, separation in 2019, and rebundling in 2025.
+> **30-Second Overview:** On November 28, 2026, Taiwan held local elections with 11,051 candidates running; on the same day, a referendum was also cast. After the Central Election Commission (CEC) reviewed three referendum proposals submitted by the Legislative Yuan, only "Abolish the Non-Nuclear Homeland" became an official case, designated as Proposal No. 22. On December 4, the CEC announced the results: 7,434,677 votes in favor and 4,557,768 votes against; Proposal No. 22 passed. [^11] This system began with the "initiative and referendum" provisions of the 1947 Constitution, saw the enactment of the _Referendum Act_ in 2003, experienced ten referendums tied to a general election in 2018, was decoupled in 2019, and swung back toward integration in 2025.
 
-**Keywords:** referendum, Citizen Referendum Act, Central Election Commission, 2018 ten cases, referendum bundled with general election
+**Keywords**: Referendum, Referendum Act, Central Election Commission, 2018 Ten Referendums, Referendums Tied to General Elections
 
 ---
 
-## The Ballot on November 28
+## The Vote on November 28
 
-The Central Election Commission announced the local official elections on August 20, 2026, setting the voting date for November 28 to elect 11,051 local officials across 8,906 electoral districts and 18,244 polling stations, with approximately 19.65 million eligible voters, including roughly 600,000 first-time voters.[^1]
+On August 20, 2026, the CEC issued the announcement for the local official elections, setting the voting day for November 28. The election aimed to select 11,051 local officials across 8,906 constituencies and 18,244 polling stations, involving approximately 19.65 million voters, including over 600,000 first-time voters. [^1]
 
-Eight days later, the Central Election Commission held a committee meeting to review three referendum cases referred by the Legislative Yuan. Commission Chair Yu Ying-lung announced the results at a press conference: the "Abolish the Non-Nuclear Home Policy referendum" was approved, while the other two cases—"Corporal Punishment into Law" and "Traffic Fines Dedicated to Road Safety Improvement"—were rejected for failing to meet the Citizen Referendum Act's requirement of "major policy initiative or referendum."[^2] By mid-October, this remained the only nationwide referendum to qualify in this term, numbered Case 22.[^3]
+Eight days later, the CEC commission reviewed three referendum proposals requested by the Legislative Yuan. Chairperson Yu Ying-lung announced at a press conference that the "Abolish the Non-Nuclear Homeland" referendum was confirmed as an official case. However, two other proposals—"Codifying Flogging into Law" and "Using Traffic Fines Specifically to Improve Road Safety"—were rejected because they did not meet the _Referendum Act_ requirements for the "initiative or referendum on major policies." [^2] By mid-October, this remained the only national referendum case established for this term, numbered as Proposal No. 22. [^3]
 
-Earlier that same day at another press conference, when asked what would happen if all three cases were bundled into the November 28 election, Yu Ying-lung estimated vote counting would run until 2 a.m. the next day.[^4] This statement has a ready comparison: on November 24, 2018, ten referendum cases were voted on simultaneously with local elections, and at many polling stations people were still queuing after voting hours ended, with vote counting dragging into the late night.[^5]
+At an earlier press conference on the same day, when asked what would happen if all three proposals were merged into the November 28 elections, Yu Ying-lung estimated that ballot counting might last until 2:00 AM the following day. [^4] This statement has a direct historical parallel: on November 24, 2018, ten referendum proposals were voted on simultaneously with local elections; many polling stations had people still queuing after voting hours ended, and ballot counting dragged late into the night. [^5]
 
-The dilemma facing system designers is concentrated in the gap between these two scenes: too few cases and the referendum is said to lack legitimacy; too many cases and the electoral machinery breaks down. Taiwan has walked both ends of this line.
+The dilemma facing system designers is condensed in the gap between these two scenes: if there are too few votes, the referendum is criticized for lacking legitimacy; if there are too many, the election administration is overwhelmed. Taiwan has experienced both ends of this spectrum.
 
-## Those Two Words Written into the Constitution in 1947
+## The Two Words Written into the Constitution in 1947
 
-The Republic of China Constitution, which took effect in 1947, states in Article 17 that the people have the rights of election, recall, initiative, and referendum. In other words, direct democracy was not something added to the constitutional level later—it was there from the beginning.[^6]
+The _Constitution of the Republic of China_ was implemented in 1947. Article 17 states that the people have the rights to election, recall, initiative, and referendum. In other words, direct democracy was not something added later at the constitutional level; it has been there from the beginning. [^6]
 
-But "written into the Constitution" and "having a clear path to follow" are two different things. How to propose initiative and referendum, how many signatures are needed, what the passage threshold is, and who reviews it all require a law to connect these elements. That law is the Citizen Referendum Act, which was enacted by the Legislative Yuan in December 2003.[^6] From the Constitution taking effect to the referendum law going into effect, 56 years passed.
+However, "being written in the Constitution" and "having a path to follow" are two different things. How an initiative or referendum is proposed, how many signatures are required, what the passing threshold is, and who reviews them all require a law to connect the dots. That law is the _Referendum Act_, which completed its legislative process in the Legislative Yuan in December 2003. [^6] It took 56 years from the implementation of the Constitution to the rollout of the Referendum Act.
 
-## One Law and Its First Real Test (2003)
+## One Law and Its First Real-World Test (2003)
 
-The referendum law's first use came on March 20, 2004, when two cases were held on the same day as the presidential election: Case 1 "Strengthen National Defense" and Case 2 "Equal Negotiations," both proposed by the sitting president under the referendum law's defensive referendum provision.[^6] Both cases had over 90% approval votes, but with a 45% turnout, falling short of the then-required threshold of "half of all eligible voters," both failed to pass.[^6]
+The first time the _Referendum Act_ was put to use was on March 20, 2004, when two proposals were held on the same day as the presidential election: Proposal No. 1, "Strengthening National Defense," and Proposal No. 2, "Equal Negotiations." Both were proposed by the then-president under the defensive referendum clauses of the _Referendum Act_. [^6] While both received over 90% approval, the voter turnout was only 45%, failing to meet the threshold at the time of "one-half of the total number of eligible voters," so neither passed. [^6]
 
-Another round came in 2008 with four cases total: "Investigate Party Assets" and "Anti-Corruption" on January 12 alongside legislative elections, and "Taiwan Joins the United Nations" and "Pragmatic Return to the UN" on March 22 alongside the presidential election.[^6] All four cases had approval votes between 58% and 94%, with turnout between 26% and 36%, and all failed to pass.[^6]
+Another round came in 2008 with four proposals: on January 12, "Abolishing Party Assets" and "Anti-Corruption" were held alongside legislative elections; on March 22, "Taiwan Joining the UN" and "Pragmatic Unification" were held alongside the presidential election. [^6] The approval rates for all four were between 58% and 94%, but turnout ranged from 26% to 36%, resulting in none of them passing. [^6]
 
-The problem in that decade lay in the shape of the threshold: it required both more than half of voters to participate and more than half of valid votes to approve, which meant a case had to simultaneously mobilize both supporters and opponents to vote. Subsequent amendments mainly addressed this double threshold.
+The problem during those years lay in the shape of the threshold: it required both a majority turnout and a majority of valid votes in favor, meaning a single proposal had to simultaneously mobilize both supporters and opponents to go out and vote. Subsequent amendments have primarily focused on addressing this double threshold.
 
-## Seven Changes in Lowering the Threshold (2017)
+## The Seven Changes to Lower the Threshold (2017)
 
-In December 2017, the Legislative Yuan passed amendments to the referendum law, completely restructuring this threshold.[^6] The seven main changes were:
+In December 2017, the Legislative Yuan passed amendments to the _Referendum Act_, completely restructuring this threshold. [^6] There were seven major changes:
 
-- Proposal threshold lowered from 0.5% of total presidential election voters to 0.1%
-- Signature threshold lowered from 5% to 1.5%
-- Passage threshold lowered from half of all eligible voters to one-quarter, eliminating the original overall turnout requirement and replacing it with "valid approval votes reaching at least one-quarter of all eligible voters and exceeding disapproval votes"
-- Referendum voting age lowered from 20 to 18
-- Abolished the Referendum Review Committee with veto and determination powers, replaced by the Central Election Commission conducting formal review
-- Added authorization for electronic signature verification codes
-- Allowed nationwide referendums to use absentee voting, with implementation methods to be established by separate legislation
+- The proposal threshold was lowered from 0.5% of the total number of presidential and vice-presidential electors to 0.01%.
+- The signature threshold was lowered from 5% to 1.5%.
+- The passing threshold was changed from one-half of all electors to one-fourth, and the original total turnout threshold was abolished; instead, a proposal passes if "valid affirmative votes reach at least one-quarter of the total number of eligible voters and exceed the number of negative votes."
+- The referendum voting age was lowered from 20 to 18.
+- The Referendum Review Committee, which held veto and determination powers, was abolished, replaced by a formal review conducted by the CEC.
+- Authorization for electronic signature authentication was added.
+- Absentee voting was permitted for national referendums, though the implementation method was to be determined by separate law.
 
-Two of these items have important caveats: although absentee voting was written into the law, the legislation for implementation methods was never enacted, so in practice voters still must return to their registered district to vote.[^6] Electronic signatures have also not been established, with signatures still relying on paper.[^6] These two issues resurface periodically because they determine one thing: how much time a supporter must invest to get their opinion onto that ballot.
+The key details of two of these changes were contained in proviso clauses: although absentee voting was written into the law, the implementing legislation was never passed, so in practice, voters still had to vote in their registered districts. [^6] Electronic signatures had also not yet been established, so signatures still relied on paper. [^6] These two issues have been raised periodically since, because they determine a fundamental cost: how much time a supporter must invest to get their opinion onto that ballot.
 
-## The Night of Ten Cases Bundled with the General Election (2018)
+## The Night Ten Referendums Tied to the Election (2018)
 
-The first major test after loosening the threshold came in 2018. This year saw the most nationwide referendum cases in Taiwan's history—ten cases (Cases 7 through 16)—voted on the same day as the nine-in-one local elections.[^6] Seven cases passed, covering issues including air pollution, coal-fired power generation, food imports from Japanese nuclear disaster areas, and three cases related to marriage and same-sex education. Two cases—"Rename Taiwan for the 2020 Tokyo Olympics" and "Protect Same-Sex Marriage through Civil Law"—failed to pass.[^6][^5]
+The first major test after the thresholds were loosened came in 2018. This was the year with the highest number of national referendum proposals in Taiwan's history, totaling ten (Proposals No. 7 to No. 16), voted on the same day as the nine-in-one local elections. [^6] Seven proposals passed, covering issues such as air pollution, coal-fired power plants, food imports from Japanese nuclear disaster areas, and three proposals related to marriage and LGBTQ+ education; however, "Taiwan's Official Name at the 2020 Tokyo Olympics" and "Protecting Same-Sex Marriage via Civil Law" failed to pass. [^6][^5]
 
-The scene on vote-counting night became a collective memory of that year: after voting hours ended, many polling stations still had people queuing to vote, and counting was dragged into the late night.[^5] With referendum and election ballots proceeding simultaneously and so many referendum cases, electoral capacity and voting flows were pushed to their limits on the same day.
+The scenes on the night of the vote became a collective memory for that year: after voting hours ended, many people were still queuing outside polling stations, and ballot counting was dragged into the late night. [^5] With referendums and election ballots being processed simultaneously and such a high number of referendum cases, both electoral capacity and voter flow were pushed to their limits on a single day.
 
-## The Year Referendums Separated from General Elections (2019)
+## The Year Referendums Were Decoupled from General Elections (2019)
 
-In June 2019, the Legislative Yuan amended the referendum law again, explicitly stipulating that citizen referendums would no longer be held on the same day as nationwide elections, and would instead be held on the fourth Saturday of August every two years beginning in 2021.[^6] Supporters argued this would prevent polling stations from being overwhelmed by two types of ballots, and referendum issues would not be overshadowed by the competitive atmosphere of elections.
+In June 2019, the Legislative Yuan amended the _Referendum Act_ again, stipulating that referendums would no longer be held simultaneously with national elections, and instead would be held on the fourth Saturday of August every two years starting from 2021. [^6] Supporters argued this would prevent polling stations from being clogged by two types of ballots and ensure that referendum discussions were not swallowed by the confrontational atmosphere of political elections.
 
-The first referendum after separation was held on December 18, 2021, with four cases: restart Nuclear Plant No. 4, oppose Ractopamine-treated pork, bundle referendums with general elections, and relocate the Third LNG Terminal. This was the second referendum after the 2017 threshold-lowering amendment and the first after the 2019 new referendum date, so it was not held simultaneously with any election.[^5] Notably, one case's subject was itself "bundle referendums with general elections," meaning voters were asked to take a position on whether this system should be bundled together.
+The first event after decoupling was the four-proposal referendum on December 18, 2021: restarting Nuclear Power Plant No. 4, opposing _Lái-zhū_ (imported pork with Ractopamine), tying referendums to general elections, and relocating the San-Jie (Three Links) facility. This was the second referendum since the 2017 threshold lowering and the first after the 2019 addition of a dedicated referendum day; thus, it was not held alongside any election. [^5] Notably, one of the themes was "Tying Referendums to General Elections," meaning voters were asked to express their stance on whether this very system should be integrated or not.
 
-Next came the 2022 constitutional amendment citizen referendum, with the subject of lowering the age of civic rights to 18. This type of referendum follows the constitutional amendment procedure rather than the referendum law, with signature and age thresholds set by the constitutional amendment itself, differing from ordinary referendums.[^6]
+Next was the 2022 constitutional amendment referendum, themed around lowering the voting age to 18. This type of constitutional referendum follows the procedures for constitutional amendments rather than the _Referendum Act_; its signature and age thresholds are governed by the supplementary provisions of the Constitution, making it different from general referendums. [^6]
 
 ## Nuclear Plant No. 3, 29.53%, and the Pendulum (2025)
 
-On August 23, 2025, Case 21 "Restart Nuclear Plant No. 3" was held. The turnout was 29.53%, the third-lowest in referendum voting history, with approval votes at 74.17%, but valid approval votes did not reach the threshold of one-quarter of all eligible voters, so it failed to pass.[^7] This case made very clear the shape of the threshold after the 2017 amendment: in a low-turnout situation, even with a high approval percentage, a case can still fail.
+On August 23, 2025, the Proposal No. 21 referendum, "Restarting Nuclear Power Plant No. 3," was held. The turnout was 29.53%, the third lowest in referendum history; while affirmative votes accounted for 74.17%, the valid affirmative votes did not reach the threshold of one-quarter of the total number of eligible voters, so it failed to pass. [^7] This case clearly illustrated the shape of the threshold after the 2017 amendment: in cases of low turnout, even a high percentage of approval may not be enough to pass.
 
-The pendulum swung back in November 2025: the Legislative Yuan passed amendments to the referendum law, changing the referendum voting date to "within three to six months after the referendum case is officially approved" and requiring it to be held together with nationwide elections during that period.[^8][^9] This essentially reconnected the 2019 separation design, only with the condition written as "merge if timing is close." After the president promulgated this amendment, the legal database shows the Citizen Referendum Act amendment date as December 3, 2025.[^10]
+The pendulum swung back in November 2025: the Legislative Yuan passed an amendment to the _Referendum Act_, changing the referendum voting date to "within three to six months after the announcement of the referendum case's establishment," and stating that it should be held in conjunction with any national election occurring during that period. [^8][^9] This effectively reconnected the design that had been decoupled in 2019, though the condition was phrased as "merging if the timing is close." Following the President's promulgation of this amendment, the official record for the _Referendum Act_ in the legal database shows an amendment date of December 3, 2025. [^10]
 
-Thus came the 2026 situation: on November 28 local elections day, Case 22 would be voted on together. When the Central Election Commission chair stated the vote-counting time estimate, the scene from that 2018 night was actually the origin of that number.[^4]
+Thus, we arrived at the situation in 2026: on the day of the local elections on November 28, Proposal No. 22 was voted on together. When the CEC Chairperson gave his estimate for the counting time before the vote, the scenes from that night in 2018 were essentially the origin of those numbers. [^4]
 
-## Why This Line Is Worth Remembering
+On December 4, the CEC commission reviewed the voting results. The number of eligible voters for Proposal No. 22 was 20,003,835; there were 7,434,677 votes in favor and 4,557,768 votes against. Since affirmative votes exceeded negative votes and accounted for 37.17% of the total number of eligible voters—exceeding the one-quarter threshold (5,000,959 votes)—the CEC announced that it had passed. [^11]
 
-When you lay out every debate, the Taiwan referendum system is truly weighing only three things over and over again.
+## Why This Timeline is Worth Remembering
 
-On one side of the scale is the threshold: the problem with those six cases in 2004 and 2008 was that the threshold was too strict—voter mobilization succeeded, but they couldn't pass the bar; after switching to the one-quarter system in 2017, the problem shifted to the other side, where low voter turnout combined with a high approval rate could still result in failure, as seen with Case 21 in 2025. On the other side is electoral capacity: the year with ten cases on the same day pushed polling station capacity to its limit, leading to the decoupling in 2019; after decoupling, the level of public discussion regarding referendums was questioned, leading to the re-bundling in 2025. The third side is "whose opinions can make it onto that ballot," which depends on whether signatures require paper forms and whether absentee voting is permitted—both of which are still awaiting implementing regulations. [^6]
+When looking at every debate laid bare, Taiwan's referendum system is truly weighing only three things.
 
-None of these three things are ever purely technical issues; every single one is recalculated on the political stage. And the traces left by the system are easy to identify: which year the law was amended, which article was changed, what the voter turnout was, and whether the threshold was one-quarter or one-half. Laying these numbers out by year reveals the process of how this island has been learning to use direct democracy while simultaneously adjusting its own container.
+On one side of the scale is the threshold: the problem with those six cases in 2004 and 2008 was that the threshold was too strict—voters were mobilized, but they couldn't pass; after changing to the one-quarter system in 2017, the problem shifted to the other side, where low turnout combined with high approval could still result in failure, as seen in Proposal No. 21 in 2025. On the second side is electoral capacity: the year of ten simultaneous proposals pushed polling station capacity to its limit, leading to the 2019 decoupling; after decoupling, the intensity of referendum discussions was questioned, leading to the 2025 reintegration. The third side is "whose opinion gets onto that ballot," which depends on whether signatures must be paper-based and whether absentee voting is permitted—and both of these are still waiting for implementing legislation. [^6]
+
+None of these three things are purely technical issues; each has been recalculated on the political stage. And the traces left by the system are easy to identify: which year the law was amended, which article was changed, what the turnout was, and whether the threshold was one-quarter or one-half. Arranging these numbers by year reveals the process of how this island is learning to use direct democracy while simultaneously adjusting its own container.
 
 **Further Reading**:
 
-- [CEC System](/en/politics/central-election-commission) — The agency that manages the entire path of a referendum from proposal and signature collection to voting
-- [History of Voting Thresholds](/en/politics/voting-rights-threshold-history) — The line determining who is eligible to walk into a polling station has also been amended many times along the way
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The other half of the ballot on November 28
-- [Taiwan and Nuclear Energy Debates](/en/society/taiwan-nuclear-debate) — Regarding Case 22 itself: the restart of Nuclear Plant No. 3 is being reviewed stage by stage, and the condition of "social consensus" has been placed into the same day's referendum vote
+- [CEC System](/en/politics/central-election-commission) — The agency that manages the entire path of a referendum from proposal and signatures to voting.
+- [History of Voting Thresholds](/en/politics/voting-rights-threshold-history) — The line determining who is eligible to enter a polling station, which has also been amended repeatedly.
+- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The other half of the vote on November 28.
+- [Discussions on Taiwan and Nuclear Energy](/en/society/taiwan-nuclear-debate) — Regarding Proposal No. 22 itself: the debate over Nuclear Plant No. 3 is being reviewed stage by stage, and the condition of "social consensus" was placed into the same day's referendum.
 
 ## References
 
-[^1]: [Central Election Commission Announces Nine-in-One Election; November 28 to Elect 11,051 Local Officials (Central News Agency, August 20, 2026)](https://www.cna.com.tw/news/aipl/202608200078.aspx) — Central Election Commission announcement of local official elections: voting date November 28, 11,051 officials to be elected, 8,906 electoral districts, 18,244 polling stations, approximately 19.65 million eligible voters, roughly 600,000 first-time voters.
+[^1]: [CEC announces Nine-in-One elections; 11/28 to elect 11,051 officials (CNA, 2026-08-20)](https://www.cna.com.tw/news/aipl/202608200078.aspx) — The CEC issued the announcement for local official elections: voting day Nov 28, electing 11,051 officials, 8,906 constituencies, 18,244 polling stations, approx. 19.65 million voters, and over 600,000 first-time voters.
 
-[^2]: [Legislative Yuan Submits 3 Referendum Cases for Year-End Election; Central Election Commission Announces "Only 1 Case Approved" (Apple Daily News, August 28, 2026)](https://news.nextapple.com/politics/20260828/1E94D0031D6C661ED393B95D2F1B7D54) — Central Election Commission committee meeting reviewed three cases submitted by the Legislative Yuan: "Abolish the Non-Nuclear Home Policy referendum" approved, "Corporal Punishment into Law" and "Traffic Fines Dedicated to Road Safety Improvement" rejected for failing to meet the referendum law's major policy initiative or referendum requirement, with Commission Chair Yu Ying-lung explaining to the media.
+[^2]: [Legislature pushes 3 referendum cases to end-of-year elections; CEC announces "only 1 case passed" (Ettoday, 2026-08-28)](https://news.nextapple.com/politics/20260828/1E94D0031D6C661ED393B95D2F1B7D54) — The CEC commission reviewed the 3 cases from the Legislative Yuan: "Abolish the Non-Nuclear Homeland" became an official case; "Codifying Flogging into Law" and "Using Traffic Fines Specifically to Improve Road Safety" were rejected for not meeting major policy initiative/referendum requirements, as explained by Chairperson Yu Ying-lung.
 
-[^3]: [2026 Nine-in-One Elections with Referendum! Fourth Nuclear Power Referendum in 8 Years, What Is "Abolish the Non-Nuclear Home Policy" About This Time? (Vision Magazine, October 14, 2026)](https://www.gvm.com.tw/article/133754) — Report on the Central Election Commission's review results and the numbering of "National Citizen Referendum Case 22," noting this is the only referendum to qualify in this term.
+[^3]: [2026 Nine-in-One elections tied with referendums! The 4th nuclear power referendum in 8 years; what is "Abolish the Non-Nuclear Homeland" voting on this time? (Vista Magazine, 2026-10-14)](https://www.gvm.com.tw/article/133754) — Reports on the CEC review results and the numbering of "National Referendum Proposal No. 22," noting it is the only established referendum for this term.
 
-[^4]: [Yu Ying-lung: If 3 Referendum Cases Bundled with November 28 General Election, Estimated Vote Counting Until 2 a.m. Next Day (Public Television News, August 20, 2026)](https://news.pts.org.tw/article/823287) — Central Election Commission Chair's estimate of vote-counting time at the election announcement press conference, the source of the opening figure in this article.
+[^4]: [Yu Ying-lung: If 3 referendum cases are merged into 11/28 elections, counting may last until 2 AM the next day (PTS News, 2026-08-20)](https://news.pts.org.tw/article/823287) — The CEC Chairperson's estimate of ballot counting time during the election announcement press conference is the source of the opening figures in this article.
 
-[^5]: [Is Referendum a Large-Scale Poll? 7 Cases Passed in 2018 Referendum, What Happened After? (Public Television News, December 9, 2021)](https://news.pts.org.tw/article/557885) — Review of 2018 when referendum cases passed for the first time with 7 cases total, and summary of the 2021 four major referendums (restart Nuclear Plant No. 4, oppose Ractopamine-treated pork, bundle referendums with general elections, relocate Third LNG Terminal) as Taiwan's fourth time holding referendums.
+[^5]: [Is a referendum just a large poll? 7 referendums passed in 2018, what happened next? (PTS News, 2021-12-09)](https://news.pts.org.tw/article/557885) — A review of 2018, the first time referendum cases passed (totaling 7), and a summary of the background for the 4th national referendum in Taiwan's history in 2021.
 
-[^6]: [Republic of China Nationwide Citizen Referendum — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%85%A8%E5%9C%8B%E6%80%A7%E5%85%AC%E6%B0%91%E6%8A%95%E7%A5%A8) — List of past referendums and amendment highlights (two cases in 2004, four cases in 2008, seven changes in 2017, ten cases in 2018 with results, separation in 2019, 2022 constitutional referendum procedure differences), with sources for each case marked as the Central Election Commission.
+[^6]: [National Referendums in the Republic of China — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%85%A8%E5%9C%8B%E6%80%A7%E5%85%AC%E6%B0%91%E6%8A%95%E7%A5%A8) — Lists of past referendums and key amendments (the two cases in 2004, four cases in 2008, seven changes in 2017, ten cases and results in 2018, decoupling in 2019, and procedural differences for the 2022 constitutional referendum); the entry cites the Central Election Commission as the source for each case.
 
-[^7]: [Nuclear Plant No. 3 Restart Referendum Turnout 29.53% Third-Lowest in History; Approval Votes Over 70% Failed to Meet Threshold (Central News Agency, August 23, 2025)](https://www.cna.com.tw/news/aipl/202508230199.aspx) — Case 21 turnout 29.53%, approval votes 74.17%, failed to reach one-quarter of eligible voters threshold and did not pass.
+[^7]: [Turnout for Nuclear Plant No. 3 restart referendum at 29.53%, 3rd lowest ever; affirmative votes exceed 70% but fail threshold (CNA, 2025-08-23)](https://www.cna.com.tw/news/aipl/202508230199.aspx) — Proposal No. 21 had a turnout of 29.53% and an approval rate of 74.17%, but failed to reach the one-quarter threshold of eligible voters.
 
-[^8]: [Referendum Bundled with General Election Passes Third Reading (Epoch Times, November 21, 2025)](https://www.epochtimes.com/b5/25/11/21/n14640461.htm) — Legislative Yuan passed third reading of amendments to Article 23 of the Citizen Referendum Act, with referendum voting to be held within three to six months after case approval, officially returning "referendum bundled with general election" that was cancelled in 2019.
+[^8]: [Legislature passes Referendum Act changes (The Epoch Times, 2025-11-21)](https://www.epochtimes.com/b5/25/11/21/n14640461.htm) — The Legislative Yuan passed the third reading of the amendment to Article 23 of the _Referendum Act_, allowing voting within three to six months after a referendum case is announced, officially returning the "referendums tied to general elections" that were abolished in 2019.
 
-[^9]: [Legislature Passes Referendum Act Changes (Taipei Times, November 22, 2025)](https://www.taipeitimes.com/News/front/archives/2025/11/22/2003847631) — English-language report on the same amendment: referendums and nationwide elections will be held together when their timing is close.
+[^9]: [Legislature passes Referendum Act changes (Taipei Times, 2025-11-22)](https://www.taipeitimes.com/News/front/archives/2025/11/22/2003847631) — English report on the same amendment: referendums will be held together when the schedules of referendums and national elections are close.
 
-[^10]: [Citizen Referendum Act (National Laws and Regulations Database)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050) — Current provisions and official record showing "amendment date: Republic of China year 114, December 3," which can be used to verify the promulgation date of the 2025 amendment.
+[^10]: [Referendum Act (National Law Database)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050) — Current provisions and official records showing "Amendment Date: December 3, 2025," used to verify the promulgation timing of the 2025 amendment.
+
+[^11]: [Commission announces results for National Referendum Proposal No. 22 (Central Election Commission, 2026-12-04)](https://web.cec.gov.tw/central/article/66571) — Primary source from the CEC press release: on Dec 4, the commission reviewed the results for Proposal No. 22; 20,003,835 eligible voters, 7,434,677 in favor, 4,557,768 against; affirmative votes accounted for 37.17% of total eligible voters, exceeding the one-quarter threshold, resulting in a "passed" outcome.

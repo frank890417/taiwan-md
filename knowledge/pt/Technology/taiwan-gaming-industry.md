@@ -1,14 +1,14 @@
 ---
-title: 'Indústria de jogos e entretenimento digital de Taiwan'
-description: 'Do agente pioneiro ao desenvolvedor original, como Taiwan encontrou sua voz no mercado global de jogos'
+title: 'Indústria de Jogos e Entretenimento Digital em Taiwan'
+description: 'Em 2024, o valor da produção das indústrias de jogos eletrônicos e eSports em Taiwan é estimado em cerca de NT$ 126 bilhões; com menos de 0,4% da população mundial, o país detém aproximadamente 2% do mercado. A indústria começou com a distribuição na década de 1980: a Softstar foi fundada em 1983, a Daxiu lançou "Xuan-Yuan Sword" em 1990 e a Gamania distribuiu "Lineage" e "MapleStory". Na década de 2010, houve o surgimento de conteúdos originais: Rayark conquistou jogadores do mundo todo com os jogos de ritmo musical "Cytus" e "Deemo", enquanto a Red Candle Games transformou memórias da lei marcial e crenças folclóricas em experiências de jogo com "Detention" e "Devotion", sendo que "Detention" foi adaptado para um filme em 2019.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     'Indústria de jogos',
     'Entretenimento digital',
-    'Cultura criativa',
-    'Tecnologia',
+    'Criatividade cultural',
+    'Setor tecnológico',
     'Jogos independentes',
   ]
 subcategory: '數位娛樂'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-11-17T23:33:43.532344+00:00'
+translatedAt: '2026-12-04T21:11:52.939285+00:00'
 ---
 
 # Indústria de jogos e entretenimento digital de Taiwan

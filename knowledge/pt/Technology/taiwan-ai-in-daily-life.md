@@ -1,16 +1,16 @@
 ---
-title: 'O cotidiano da IA em Taiwan — quando a inteligência artificial chega às ruas e vielas'
-description: 'Os taiwaneses interagem com IA mais de dez vezes por dia, mas a maioria não sabe que está falando com IA'
+title: 'O cotidiano da IA em Taiwan — Quando a inteligência artificial chega às ruas e becos'
+description: 'Em clínicas comunitárias, médicos realizam avaliações de risco de diabetes em 25 segundos, algo que antes levava 20 minutos; gerentes de lojas de conveniência resolvem pedidos de alimentos frescos em 3 minutos, o que antes levava 15; e quem responde às dúvidas no LINE muitas vezes não é um humano. Os taiwaneses interagem com a IA dezenas de vezes todos os dias, mas raramente percebem isso. Do sistema AI-on-DM implantado em cerca de 20 mil clínicas de base e do LINE, que possui 22 milhões de usuários ativos mensais, até o uso de drones para pulverização agrícola e plataformas de educação personalizada, a IA está crescendo de baixo para cima ao longo da infraestrutura de vida existente, transformando Taiwan em uma ilha de IA.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
     'IA',
-    'inteligência artificial',
+    'Inteligência Artificial',
     'LINE',
-    'saúde inteligente',
-    'agricultura inteligente',
-    'tecnologia cotidiana',
+    'Saúde Inteligente',
+    'Agricultura Inteligente',
+    'Tecnologia do Cotidiano',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-07-31T09:04:21+08:00'
+translatedAt: '2026-12-04T20:50:12.420393+00:00'
 ---
 
 > Naquela clínica de medicina interna na esquina da sua rua, o médico leva 25 segundos para completar uma avaliação de risco de diabetes que antes levava 20 minutos. O atendente da FamilyMart resolve em três minutos o pedido de alimentos frescos que antes levava quinze. A pergunta que você faz ao atendimento no LINE não é respondida por uma pessoa. Os taiwaneses interagem com IA mais de dez vezes por dia, mas quase ninguém percebe isso.

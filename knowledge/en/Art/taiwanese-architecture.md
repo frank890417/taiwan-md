@@ -1,6 +1,6 @@
 ---
 title: 'Taiwanese Architecture'
-description: 'From the slate houses of the Paiwan people and the red brick halls left by Matsunosuke Moriyama, to the lines laid by Wang Da-hong for modern architecture, and Huang Sheng-yuan''s wall-less public buildings amidst Yilan''s rice paddies. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as "insisting on locality within globalization."'
+description: 'The dry-stone slab houses of the Paiwan and Rukai peoples can sway during earthquakes without collapsing; the Dutch rebuilt Fort San Domingo using bastion systems; Matsunosuke Moriyama left behind over twenty red-brick government buildings; Wang Da-hong laid the foundation for modern architecture with his Harvard training; Taipei 101 stands firm in a seismic zone thanks to its 660-ton tuned mass damper; and Huang Sheng-yuan builds wall-less public structures amidst the rice fields of Yilan. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as "insisting on locality within globalization."'
 date: 2026-03-28
 category: 'Art'
 tags:
@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '9be0c5314'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:af80f0616e9c061e'
 sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-10-15T19:26:00.377810+00:00'
+translatedAt: '2026-12-04T19:24:51.938936+00:00'
 ---
 
 # Taiwanese Architecture: A Layered Poem of Cultural Convergence

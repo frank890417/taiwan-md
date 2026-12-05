@@ -1,6 +1,6 @@
 ---
 title: 'Đa dạng sinh học'
-description: 'Diện tích Đài Loan chỉ chiếm 0,025% toàn cầu, nhưng sở hữu hơn 50.000 loài sinh vật, tỷ lệ che phủ rừng 60,71% xếp hạng thứ 33 thế giới.'
+description: 'Dù diện tích chỉ chiếm 0,025% đất liền toàn cầu, hòn đảo này là nơi ghi nhận hơn 50.000 loài sinh vật, với tỷ lệ loài thú đặc hữu lên tới 71%, và tỷ lệ che phủ rừng đạt 60,71%, gấp đôi mức trung bình toàn cầu. Từ mực nước biển đến đỉnh Ngọc Sơn cao 3.952 mét, các đai sinh thái theo chiều dọc hoàn chỉnh đã cô đọng các đới khí hậu từ nhiệt đới đến hàn đới. Tuy nhiên, điểm nóng đa dạng này cũng đang ẩn chứa những cuộc khủng hoảng: loài hổ đá chỉ còn khoảng 500 con, báo gấm Đài Loan đã được tuyên bố tuyệt chủng, trong khi cò thìa mặt đen lại phục hồi từ 288 con lên 6.162 con, viết nên một câu chuyện về sự xoay chuyển số phận thông qua nỗ lực bảo tồn xuyên quốc gia.'
 date: 2026-03-21
 category: 'Nature'
 tags:
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T01:02:12.394474+00:00'
+translatedAt: '2026-12-04T21:20:24.641411+00:00'
 ---
 
 # Đa dạng sinh học

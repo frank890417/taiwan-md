@@ -1,16 +1,16 @@
 ---
 title: 'Xi Murong'
-description: 'Taiwan''s best-selling poet of the 1980s. After the publication of "Seven Mile Fragrance" in 1981, it was reprinted seven times within a single year, setting a record for modern poetry sales in Taiwan. Her collection "Youth Without Regret" continued her simple and sincere poetic style, and "A Flowering Tree" became a classic in Chinese-language poetry. Born into the Chahar Mongols, she was a professionally trained oil painter. After her first trip to the grasslands in 1989, her work shifted toward ethnic cultural writing. In 2019, "Naming My Memories" looked back on a life of wandering. Her poetry collections have sold over a million copies, and she has received accolades such as the Sun Yat-sen Literary Award and the National Literary Award.'
+description: 'Taiwan''s best-selling poet of the 1980s, also a classically trained oil painter and descendant of the Mongol Chahar tribe. Her 1981 collection "Seven Miles of Fragrance" went through seven reprints within a year of publication, setting a sales record for modern Taiwanese poetry; the poem "A Flowering Tree" became a Chinese-language poetry classic. After her first visit to the Mongolian steppe in 1989, her poetic vision shifted from urban lyricism to ethnic cultural writing. In 2019, with "I Name My Memories," she looked back on a life of wandering; her poetry collections have sold over one million copies in total, and she has received the Zhongshan Literary Award and the National Literary Award.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'People',
     'Xi Murong',
-    'Seven Mile Fragrance',
+    'Seven Miles of Fragrance',
     'Youth Without Regret',
     'Poet',
-    'Mongol',
+    'Mongolian',
     'Essayist',
   ]
 subcategory: '文學'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/席慕蓉.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:d991df46b210ff83'
 sourceBodyHash: 'sha256:1f26407bb0738827'
-translatedAt: '2026-11-24T04:39:43.150402+00:00'
+translatedAt: '2026-12-04T21:24:26.146415+00:00'
 ---
 
 # Xi Mu-rong: A Poetic Symphony of Grasslands and Modernity

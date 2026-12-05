@@ -1,30 +1,32 @@
 ---
-title: 'Chiu Chi-hung: Da falha no Web 2.0 à reconstrução do ecossistema de publicidade digital de Taiwan com mentalidade de engenheiro'
-description: 'O doutor em Ciência da Computação pela Universidade Chiao Tung, Chiu Chi-hung, aprendeu com o fracasso do site Web 2.0 funP e fundou a cacaFly Tecnologia Shengyang em 2009. Com mentalidade de engenheiro, trouxe dados e tecnologia para a indústria publicitária, tornando-se um gigante das agências de publicidade de Taiwan para plataformas internacionais como Facebook e Google; ao mesmo tempo, através de papéis como membro do comitê de decisão da Era da Força, consultor municipal do Governo da Cidade de Taipé e presidente da DMA, continua a impulsionar a inovação e a regulação da indústria de publicidade digital de Taiwan.'
+title: "Chiu Chi-hung: Rising from Web 2.0 Failure, Reshaping Taiwan's Digital Advertising Ecosystem with an Engineer's Mindset"
+description: 'Ao se reinventar a partir do fracasso do Web 2.0 que queimou quase NT$20 milhões, ele remodelou a indústria de publicidade digital de Taiwan com uma mentalidade de engenheiro. Doutor em Ciência da Computação pela Universidade Nacional Chiao Tung, fundou em 2006 o site de rede social funP Push King; após três anos queimando quase NT$20 milhões, mudou de direção em 2009 para fundar a cacaFly Saint Yang Technology; em 2011 tornou-se agente oficial de publicidade do Facebook em Taiwan, conquistando sucessivamente as agências de plataformas internacionais como Google, LINE, Microsoft, Spotify, e estabelecendo sub-marcas como adHub e TenMax. Ele já atuou como consultor municipal do Governo da Cidade de Taipei, candidatou-se a membro do comitê de decisão do Novo Partido do Poder, e, na qualidade de presidente da DMA, impulsionou questões de cibersegurança e combate a fraudes; nos últimos anos, tem se voltado para marketing de inteligência artificial e redes de mídia de varejo.'
 date: 2026-04-26
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '科技與企業'
 tags:
-  - 'Publicidade digital'
-  - 'Empreendedorismo tecnológico'
-  - 'MarTech'
-  - 'Era da Força'
-  - 'Chiu Chi-hung'
-  - 'cacaFly'
-  - 'Marketing com inteligência artificial'
-  - 'RMN'
-readingTime: 25
+  [
+    'Publicidade digital',
+    'Empreendedorismo tecnológico',
+    'MarTech',
+    'Novo Partido do Poder',
+    'Chiu Chi-hung',
+    'cacaFly',
+    'Marketing de inteligência artificial',
+    'RMN',
+  ]
+subcategory: '科技與企業'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-07-25T07:55:57+08:00'
+translatedAt: '2026-12-04T20:10:54.432491+00:00'
 ---
 
 > **Visão geral em 30 segundos**: O doutor em Ciência da Computação pela Universidade Chiao Tung, Chiu Chi-hung, apelidado de "Grande Hipopótamo". Desde criança demonstrou forte interesse por programação de software, tendo obtido o terceiro lugar na Feira Nacional de Ciências no ensino médio e ingressado no Departamento de Engenharia da Computação da Universidade Nacional Chiao Tung via recomendação por "talento especial" [^4]. Em 2006, influenciado pela onda Web 2.0, fundou com sócios o site de rede social funP (Tuītuīwáng), que apesar do sucesso inicial faliu em 2007 por falta de modelo de negócio claro, queimando cerca de 20 milhões de novos dólares taiwaneses em três anos [^8] [^10]. Em 2009, ele se reergueu das cinzas e fundou a cacaFly Tecnologia Shengyang, começando como agente oficial de publicidade do Facebook em Taiwan e posteriormente obtendo credenciais de agente para Google, LINE, Microsoft, Spotify e outras plataformas internacionais, além de criar sub-marcas como adHub, TenMax, BeingDigital, construindo o mais completo ecossistema local de publicidade digital de Taiwan [^9] [^11]. Além das conquistas comerciais, Chiu também atuou ativamente na política, tendo sido consultor municipal do Governo da Cidade de Taipé e, em 2019, candidatado a membro do comitê de decisão da Era da Força, tentando reformar a política com o pensamento tecnológico de um "chefe de esquerda" [^20] [^21]. Nos últimos anos, tem se dedicado ativamente ao layout de marketing com inteligência artificial (IA) e redes de mídia de varejo (RMN), continuando a liderar a transformação da indústria MarTech de Taiwan [^1] [^2] [^3].

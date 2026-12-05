@@ -1,6 +1,6 @@
 ---
-title: 'Wang Yung-ching : du magasin de riz au Sixième Craqueur, vingt ans de combat, le grand drame successoral après sa mort'
-description: "Wang Yung-ching, originaire de Xindian à Taipei, est né en 1917 dans une famille paysanne pauvre. À 15 ans, il quitte l'école, emprunte de l'argent à son père pour ouvrir un magasin de riz, notant le cycle de consommation de riz de chaque foyer porte à porte. En 1954, il fonde Formosa Plastics, surnommé plus tard le « Dieu de la gestion ». En 1973, il propose le Sixième Craqueur, rejeté à plusieurs reprises par le gouvernement ; après près de vingt ans de démarches, il obtient l'autorisation, et la production de masse débute en 1998 à Mailiao, dans le Yunlin. Il décède à New York en 2008, à l'âge de 92 ans, et le conflit successoral familial s'enflamme jusqu'aux alentours de 2022."
+title: "Wang Yung-ching : de la boutique de riz aux vingt ans de lutte pour le Sixth Naphtha Cracker, et l'intrigue successorale après sa mort"
+description: "D'apprenti dans une boutique de riz à « Dieu du management », il a parcouru en 92 ans la chaîne industrielle la plus longue de l'histoire industrielle de Taïwan. Né en 1917 dans une famille d'agriculteurs pauvres à Xindian, Taipei, il a quitté l'école à 15 ans et emprunté 200 yens pour ouvrir une boutique de riz, notant minutieusement le cycle de consommation de chaque foyer. En 1954, il fonde Taiwan Plastics ; en 1973, sa proposition pour le projet du Sixth Naphtha Cracker est rejetée à plusieurs reprises par le gouvernement, et après près de vingt ans de lutte, le projet est enfin approuvé avec une production lancée en 1998 à Mailiao, Yunlin. Il a également fondé l'hôpital Chang Gung en hommage à sa mère. Décédé à New York en 2008 à l'âge de 92 ans, les disputes successorales entre ses trois familles se sont prolongées jusqu'aux environs de 2022."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Technologie et entreprise',
     'Groupe Formosa Plastics',
     'Industrie pétrochimique',
-    'Sixième Craqueur',
+    'Sixth Naphtha Cracker',
     'Entrepreneur',
   ]
 subcategory: '科技與企業'
@@ -22,10 +22,10 @@ evolveHistory:
     action: 'seo'
     reason: 'SC 28 天 13,511 曝光 100 點擊（0.74%），查詢「王永慶哪裡人」56、「王永慶是誰」22 曝光；description 第一句先答台北新店人，從 181 字履歷串縮短。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/王永慶.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:09b83ca512f814fd'
 sourceBodyHash: 'sha256:2035945bf29ced7a'
-translatedAt: '2026-11-06T04:45:49.006018+00:00'
+translatedAt: '2026-12-04T20:58:37.682307+00:00'
 ---
 
 # Wang Yung-ching : du rizier à la bataille de vingt ans pour la Sixième Raffinerie, puis le feuilleton de la succession

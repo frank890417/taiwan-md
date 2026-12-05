@@ -1,31 +1,32 @@
 ---
 title: "Chiu Chi-hung: Rising from Web 2.0 Failure to Reshape Taiwan's Digital Advertising Ecosystem with an Engineer's Mindset"
-description: "NCTU computer science PhD Nathan Chiu took lessons from the failure of his Web 2.0 platform funP and founded cacaFly in 2009. By applying an engineer's data-driven approach to advertising, he built Taiwan's leading digital ad agency for Facebook, Google, and other international platforms — while also engaging in politics as a Taiwan Statebuilding Party committee member and Taipei City mayoral advisor."
+description: "After pivoting from a Web 2.0 venture that burned nearly NT$20 million, he used his engineering mindset to reshape Taiwan's digital advertising industry. A PhD in Computer Science from National Chiao Tung University, he founded the social networking site funP in 2006; after spending nearly NT$20 million over three years, he pivoted to found cacaFly in 2009. In 2011, he became an official Facebook advertising agency in Taiwan and subsequently secured agencies for international platforms including Google, LINE, Microsoft, and Spotify, establishing sub-brands like adHub and TenMax. He has served as a municipal advisor for the Taipei City Government, ran for a decision-making committee member for the New Power Party, and promoted issues such as cybersecurity and fraud prevention as the Chairman of DMA. Recently, he has been focusing on AI marketing and Retail Media Networks (RMN)."
 date: 2026-04-26
+category: 'People'
 tags:
   [
-    'digital advertising',
-    'tech entrepreneurship',
+    'Digital Advertising',
+    'Tech Entrepreneurship',
     'MarTech',
-    'Taiwan Statebuilding Party',
+    'New Power Party',
     'Chiu Chi-hung',
     'cacaFly',
-    'AI marketing',
+    'AI Marketing',
     'RMN',
   ]
-category: 'People'
+subcategory: '科技與企業'
 author: 'Taiwan.md Contributors'
-readingTime: 25
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-05-01T08:56:11+08:00'
-featured: false
+translatedAt: '2026-12-04T20:04:22.378451+00:00'
 ---
 
 > **30-second overview:** Nathan Chiu (邱繼弘), PhD in computer science from National Chiao Tung University and nicknamed "Big Hippo," showed an intense interest in software from a young age, won third place at the National Science Fair in high school, and was admitted to NCTU's CS program through a "special talent" track [^4]. In 2006, swept up in the Web 2.0 wave, he co-founded the social website funP (推推王 / PushPush King); despite a moment of prominence, the site failed in 2007 for lack of a business model — nearly NT$20 million burned over three years [^8][^10]. In 2009, he pivoted from the wreckage and founded cacaFly Technology (聖洋科技), starting as Facebook's official Taiwanese ad agency and subsequently adding Google, LINE, Microsoft, Spotify, and other international platforms, while building sub-brands adHub, TenMax, and BeingDigital to create Taiwan's most comprehensive domestic digital advertising ecosystem [^9][^11]. Beyond his commercial achievements, Chiu has actively engaged in politics, serving as a Taipei City mayoral advisor, and in 2019 running for a decision-making committee seat in the Taiwan Statebuilding Party (時代力量), seeking to infuse "left-wing boss" tech thinking into politics [^20][^21]. More recently he has aggressively positioned cacaFly around AI marketing and retail media networks (RMN), continuing to lead the transformation of Taiwan's MarTech industry [^1][^2][^3].

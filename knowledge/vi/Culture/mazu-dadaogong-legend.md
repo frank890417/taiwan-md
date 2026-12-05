@@ -1,15 +1,15 @@
 ---
-title: 'Câu chuyện tình yêu giữa Mẫu Tử và Đại Đạo Công: Dự báo thời tiết lãng mạn nhất Đài Loan'
-description: '"Mẫu Tử mưa, Đại Đạo Công gió" không chỉ là thành ngữ khí tượng học, mà còn chứa đựng một câu chuyện tình yêu và thù hận giữa hai vị thần'
+title: 'Truyền thuyết tình yêu giữa Mẫu Tổ và Đại Đạo Công: Dự báo thời tiết lãng mạn nhất của Đài Loan'
+description: 'Mỗi năm ngày 15 tháng 3 âm lịch, ngày sinh của Đại Đạo Công chắc chắn có gió, ngày 23 tháng 3 âm lịch, ngày sinh của Mẫu Tổ chắc chắn có mưa. Người Đài Loan dùng câu "Gió Đại Đạo Công, Mưa Mẫu Tổ" để ghi chép quy luật thời tiết hàng nghìn năm. Truyền thuyết dân gian cho rằng đây là oán gia tình địch của hai vị thần: Đại Đạo Công cầu hôn bị từ chối, vì yêu thành hận, trong ngày sinh của Mẫu Tổ làm mưa trút xuống; Mẫu Tổ không chịu thua, năm sau thổi bay mũ quan của hắn. Đằng sau cuộc chiến tranh gió mưa ngàn năm này, thực chất là quan sát khoa học về sự chuyển đổi từ gió mùa đông bắc sang gió mùa tây nam, cũng là trí tuệ dân gian của tổ tiên khi dung nhập kiến thức khí tượng vào niềm tin.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
     'Văn hóa Đài Loan',
-    'niềm tin dân gian',
-    'Mẫu Tử',
+    'Niềm tin dân gian',
+    'Mẫu Tổ',
     'Bảo Sinh Đại Đế',
-    'thành ngữ khí tượng học',
+    'Thành ngữ khí tượng',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-09-22T08:09:29+08:00'
+translatedAt: '2026-12-04T21:55:40.059584+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Vào mỗi năm, ngày 15 tháng 3 âm lịch (sinh nhật Bảo Sinh Đại Đế) luôn có gió mạnh, ngày 23 tháng 3 (sinh nhật Mẫu Tử) luôn có mưa. Người dân Đài Loan dùng câu tục ngữ "Đại Đạo Công gió, Mẫu Tử mưa" để ghi nhớ hàng ngàn năm quy luật khí tượng. Nhưng truyền thuyết dân gian lại kể rằng, đằng sau đó là một câu chuyện tình yêu chưa hoàn thành giữa hai vị thần.

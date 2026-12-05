@@ -1,16 +1,10 @@
 ---
-title: 'Die Liebesgeschichte von Mazu und Da Dao Gong: Taiwans romantischste Wettervorhersage'
-description: '„Mazu-Graupenregen, Da-Dao-Gong-Wind“ ist nicht nur ein Wetterrätsel, sondern verbirgt eine göttliche Liebesgeschichte'
+title: 'Die Liebeslegende von Mazu und Daodegong: Taiwans romantischste Wettervorhersage'
+description: 'Jedes Jahr am 15. Tag des dritten Mondmonats weht am Geburtstag von Daodegong garantiert Wind, und am 23. Tag des dritten Monats regnet es am Geburtstag von Mazu unweigerlich. Die Taiwaner nutzen den Spruch „Wind von Daodegong, Regen von Mazu“, um dieses jahrtausendealte meteorologische Muster festzuhalten. Volkslegenden besagen, dies sei die Liebesgeschichte zweier Gottheiten: Daodegong wurde bei einem Heiratsantrag abgewiesen und verfiel aus Liebe zum Hass, weshalb er am Geburtstag von Mazu sintflutartige Regenfälle heraufbeschwor; Mazu ließ sich jedoch nicht unterkriegen und wehte ihm im darauffolgenden Jahr seinen Beamtenhut weg. Hinter diesem jahrtausendealten Kampf aus Wind und Regen verbirgt sich in Wirklichkeit die wissenschaftliche Beobachtung des Wechsels vom Nordostmonsun zum Südwestmonsun – ein Beispiel für die Volksweisheit der Vorfahren, meteorologisches Wissen in den Glauben zu integrieren.'
 date: 2026-03-21
 category: 'Culture'
 tags:
-  [
-    'Taiwanesische Kultur',
-    'Volksglaube',
-    'Mazu',
-    'Baopopeng-Daishi',
-    'Wettersprüche',
-  ]
+  ['Taiwan-Kultur', 'Volksglaube', 'Mazu', 'Baosheng Dadi', 'Wetterweisheiten']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
 featured: false
@@ -18,10 +12,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-04T21:35:46.744247+00:00'
 ---
 
 > **30-Sekunden-Überblick**: Jedes Jahr am 15. Tag des 3. Mondmonats (lunarischer Kalender) weht beim Geburtstag von Baopopeng-Daishi starker Wind, und am 23. Tag des 3. Mondmonats, am Geburtstag von Mazu, regnet es. Taiwanesische Menschen bewahren diese Wetterregel in dem Spruch „Da-Dao-Gong-Wind, Mazu-Graupenregen“ seit tausenden von Jahren. Doch die Volkslegende sagt, dass dies auf eine unvollendete Liebesgeschichte zwischen zwei Göttern zurückzuführen ist.

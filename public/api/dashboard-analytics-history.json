@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T22:03:11Z",
+  "generatedAt": "2026-12-04T22:03:51Z",
   "ga": {
-    "startDate": "2025-12-04",
-    "endDate": "2026-12-03",
-    "totals": { "activeUsers": 770198, "screenPageViews": 1127485 },
+    "startDate": "2025-12-05",
+    "endDate": "2026-12-04",
+    "totals": { "activeUsers": 776246, "screenPageViews": 1135426 },
     "daily": [
       { "date": "2026-03-17", "activeUsers": 28, "screenPageViews": 847 },
       { "date": "2026-03-18", "activeUsers": 29133, "screenPageViews": 63463 },
@@ -266,13 +266,14 @@
       { "date": "2026-11-30", "activeUsers": 6981, "screenPageViews": 8308 },
       { "date": "2026-12-01", "activeUsers": 6493, "screenPageViews": 7693 },
       { "date": "2026-12-02", "activeUsers": 6384, "screenPageViews": 8182 },
-      { "date": "2026-12-03", "activeUsers": 6421, "screenPageViews": 7628 }
+      { "date": "2026-12-03", "activeUsers": 6331, "screenPageViews": 7628 },
+      { "date": "2026-12-04", "activeUsers": 6372, "screenPageViews": 7941 }
     ]
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-03",
-    "totals": { "clicks": 201003, "impressions": 20219463 },
+    "endDate": "2026-12-04",
+    "totals": { "clicks": 202744, "impressions": 20486793 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -2103,30 +2104,37 @@
       },
       {
         "date": "2026-12-02",
-        "clicks": 1905,
-        "impressions": 240216,
-        "ctr": 0.79,
-        "position": 6.93
+        "clicks": 1920,
+        "impressions": 241085,
+        "ctr": 0.8,
+        "position": 6.92
       },
       {
         "date": "2026-12-03",
-        "clicks": 720,
-        "impressions": 98854,
-        "ctr": 0.73,
-        "position": 6.86
+        "clicks": 1775,
+        "impressions": 257904,
+        "ctr": 0.69,
+        "position": 7.31
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 671,
+        "impressions": 107411,
+        "ctr": 0.62,
+        "position": 7.17
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-03T22:03:11Z",
-      "dataThrough": "2026-12-03",
+      "fetchedAt": "2026-12-04T22:03:51Z",
+      "dataThrough": "2026-12-04",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-03T22:03:11Z",
-      "dataThrough": "2026-12-03",
+      "fetchedAt": "2026-12-04T22:03:51Z",
+      "dataThrough": "2026-12-04",
       "status": "fresh",
       "error": null
     }

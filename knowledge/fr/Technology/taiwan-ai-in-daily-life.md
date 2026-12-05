@@ -1,30 +1,30 @@
 ---
-title: "L'IA au quotidien à Taïwan — quand l'intelligence artificielle s'invite dans la vie de tous les jours"
-description: "Les habitants de Taïwan interagissent avec l'IA des dizaines de fois par jour, sans toujours le savoir"
+title: "Le quotidien de l'IA à Taïwan : quand l'intelligence artificielle s'invite dans chaque rue"
+description: "Dans les cliniques de quartier, les médecins réalisent en 25 secondes une évaluation des risques de diabète qui nécessitait autrefois 20 minutes ; les gérants de supérettes règlent en 3 minutes des commandes de produits frais qui prenaient jadis 15 minutes ; et sur LINE, ce n'est souvent pas un humain qui répond au service client. Les Taïwanais interagissent avec l'IA plus d'une dizaine de fois par jour sans s'en rendre compte. Du déploiement de l'AI-on-DM dans environ 20 000 cliniques de base, à LINE avec ses 22 millions d'utilisateurs actifs mensuels, en passant par les drones agricoles et la plateforme Yincai, l'IA s'est développée de bas en haut le long des infrastructures existantes pour faire de Taïwan une île de l'IA."
 date: 2026-03-29
+category: 'Technology'
 tags:
   [
     'IA',
     'intelligence artificielle',
     'LINE',
-    'santé connectée',
+    'santé intelligente',
     'agriculture intelligente',
     'technologie du quotidien',
   ]
 subcategory: '社群與數位文化'
-category: 'Technology'
 author: 'p3nchan'
-readingTime: 8
 featured: false
+lastVerified: 2026-03-29
+lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-lastVerified: 2026-03-29
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-04-14T12:32:55+08:00'
-lastHumanReview: false
+translatedAt: '2026-12-04T20:49:48.586203+00:00'
 ---
 
 > Dans la clinique de quartier au coin de votre rue, le médecin boucle en 25 secondes une évaluation du risque diabétique qui prenait autrefois 20 minutes. L'employé du FamilyMart règle en trois minutes sa commande de plats préparés, là où il fallait en compter quinze. La réponse au message que vous envoyez au service client sur LINE ne vient pas d'un humain. Les habitants de Taïwan interagissent avec l'IA des dizaines de fois par jour — et presque personne ne s'en rend compte.

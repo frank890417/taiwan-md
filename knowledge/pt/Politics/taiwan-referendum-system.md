@@ -1,16 +1,16 @@
 ---
-title: 'O sistema de referendos de Taiwan: escrito na Constituição em 1947, esperou 56 anos por uma lei'
-description: 'Na eleição de 9 de novembro de 2026, Taiwan votará simultaneamente em uma cédula de referendo — após análise da Comissão Eleitoral Central, apenas "Abolir a Política de Energia Livre de Energia Nuclear" foi aprovado, numerado como caso nº 22; o presidente da comissão estima que a apuração durará até 2 da manhã do dia seguinte. Rastreando essa linha para trás: a Constituição de 1947 já previa iniciativa e referendo; a Lei de Referendo foi promulgada apenas em 2003; em 2018, dez casos foram vinculados à eleição geral; em 2019, referendos e eleições foram separados; em 2025, foram vinculados novamente.'
+title: 'O sistema de referendo em Taiwan: escrito na Constituição desde 1947, mas levou 56 anos para ter uma lei'
+description: 'O 22º referendo "Fim da era nuclear", votado junto com as eleições locais em 28 de novembro de 2026, foi aprovado conforme anunciado pela CEC em 4 de dezembro. Esta trajetória remonta à iniciativa e ao referendo previstos na Constituição de 1947, passa pela Lei do Referendo de 2003, a noite de espera com dez propostas vinculadas às eleições em 2018, o desvinculo em 2019 e o retorno desse vínculo em 2025.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
     'referendo',
-    'Lei de Referendo',
-    'Comissão Eleitoral Central',
+    'Lei do Referendo',
+    'CEC',
     'sistema eleitoral',
-    'democracia direta',
-    'eleição de 9 de novembro de 2026',
+    'direitos democráticos diretos',
+    '2026 eleições locais',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -22,116 +22,120 @@ curation: 'incubating'
 rationale:
   why_this_hook: '從 2026 年 11 月 28 日那張票開場（中選會估開票到隔日凌晨 2 時），再把時間往回推到 1947 年憲法的創制複決，用「同一件事的兩個極端」（票很少與票很多）當敘事軸，比從法條沿革講起更能說明這套制度為什麼每次都被爭論。'
   whats_excluded: '不寫個別公投案的政策立場（核能、食安、同婚等案只列編號、主題與結果，不評價該不該過），不預測 11 月 28 日的結果，也不列每一案的主文全文。'
-  where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案採遠見與壹蘋新聞對中選會審議結果的報導，開票時間的估計是主委在記者會的預估，不是保證。'
+  where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '795b09242'
-sourceContentHash: 'sha256:48c356865c14b441'
-sourceBodyHash: 'sha256:b97308b257831927'
-translatedAt: '2026-11-02T20:35:46.821879+00:00'
+sourceCommitSha: '47bf890f8c'
+sourceContentHash: 'sha256:544dab997033189a'
+sourceBodyHash: 'sha256:85d978c739b4b76a'
+translatedAt: '2026-12-05T01:50:46+08:00'
 ---
 
-# O sistema de referendos de Taiwan: escrito na Constituição em 1947, esperou 56 anos por uma lei
+# O sistema de referendo em Taiwan: escrito na Constituição desde 1947, mas levou 56 anos para ter uma lei
 
-> **Resumo em 30 segundos:** Em 28 de novembro de 2026, Taiwan elegará 11.051 funcionários públicos locais e votará simultaneamente em uma cédula de referendo. Após análise da Comissão Eleitoral Central sobre 3 propostas de referendo encaminhadas pelo Legislativo, apenas "Abolir a Política de Energia Livre de Energia Nuclear" foi aprovado, numerado como caso nº 22; o presidente da comissão estima que, se combinado com a eleição geral, a apuração durará até 2 da manhã do dia seguinte. Esse sistema começou com "iniciativa e referendo" na Constituição de 1947, teve sua Lei de Referendo promulgada em 2003, viu dez casos vinculados à eleição geral em 2018, foi desvinculado em 2019 e vinculado novamente em 2025.
+> **Resumo em 30 segundos:** Em 28 de novembro de 2026, Taiwan realizou as eleições para cargos públicos locais, com 11.051 candidatos, e no mesmo dia houve a votação de um referendo. Após a Comissão Eleitoral Central (CEC) analisar três propostas enviadas pelo Legislativo, apenas a proposta "Fim da era nuclear" foi validada, sendo numerada como a 22ª proposta. Em 4 de dezembro, a CEC anunciou o resultado: 7.434.677 votos a favor e 4.557.768 votos contra, aprovando a 22ª proposta. [^11] Este sistema começou com a "iniciativa e o referendo" da Constituição de 1947, teve a Lei do Referendo apenas em 2003, viu dez propostas vinculadas às eleições em 2018, foram desvinculadas em 2019 e voltaram a ser vinculadas em 2025.
 
-**Palavras-chave**: referendo, Lei de Referendo, Comissão Eleitoral Central, dez casos de 2018, referendo vinculado à eleição geral
+**Palavras-chave**: referendo, Lei do Referendo, CEC, dez propostas de 2018, referendo vinculado às eleições
 
 ---
 
-## A cédula de 28 de novembro
+## O voto de 28 de novembro
 
-A Comissão Eleitoral Central publicou em 20 de agosto de 2026 o edital da eleição de funcionários públicos locais, marcando a votação para 28 de novembro, quando serão eleitos 11.051 funcionários públicos locais, envolvendo 8.906 zonas eleitorais e 18.244 locais de votação, com aproximadamente 19,65 milhões de eleitores, dos quais cerca de 600 mil são eleitores de primeira vez.[^1]
+A CEC publicou, em 20 de agosto de 2026, o edital para as eleições de cargos públicos locais, definindo o dia da votação para 28 de novembro. Seriam eleitos 11.051 representantes locais, abrangendo 8.906 distritos e 18.244 seções eleitorais, com um eleitorado de aproximadamente 19,65 milhões de pessoas, incluindo cerca de 600 mil jovens votando pela primeira vez. [^1]
 
-Oito dias depois, a Comissão Eleitoral Central realizou sessão de comissários para analisar 3 propostas de referendo encaminhadas pelo Legislativo. O presidente Yiu Ying-lung anunciou o resultado em coletiva de imprensa: "Referendo para Abolir a Política de Energia Livre de Energia Nuclear" foi aprovado; as outras duas propostas — "Pena de Açoite na Lei" e "Multas de Trânsito Dedicadas à Melhoria da Segurança Viária" — foram rejeitadas por não atenderem ao requisito da Lei de Referendo de "iniciativa ou referendo sobre política importante".[^2] Até meados de outubro, este permanecia como o único referendo nacional aprovado neste período, numerado como caso nº 22.[^3]
+Oito dias depois, o comitê da CEC analisou três propostas de referendo solicitadas pelo Legislativo. O presidente da CEC, Yu Ying-lung (游盈隆), anunciou em coletiva de imprensa: a proposta "Fim da era nuclear" foi validada; no entanto, as propostas "Institucionalização da punição por chicote" e "Uso de multas de trânsito para melhoria da segurança viária" foram rejeitadas por não cumprirem os requisitos de "iniciativa ou referendo sobre políticas importantes" estabelecidos pela Lei do Referendo. [^2] Até meados de outubro, esta permanecia como a única proposta de referendo nacional validada para o período, sob o número 22. [^3]
 
-No início da mesma coletiva de imprensa, quando perguntado o que aconteceria se os 3 casos fossem todos combinados com a eleição de 28 de novembro, Yiu estimou que a apuração duraria até 2 da manhã do dia seguinte.[^4] Essa observação tem um grupo de comparação pronto: em 24 de novembro de 2018, dez propostas de referendo foram votadas simultaneamente com a eleição local, muitos locais de votação ainda tinham pessoas na fila após o encerramento do horário de votação, e a apuração se estendeu até altas horas da noite.[^5]
+Em uma coletiva de imprensa realizada mais cedo no mesmo dia, ao ser questionado sobre o que aconteceria se as três propostas fossem integradas às eleições de 28 de novembro, Yu Ying-lung estimou que a contagem de votos se estenderia até as 2h da manhã do dia seguinte. [^4] Essa frase tem um paralelo histórico direto: em 24 de novembro de 2018, dez propostas de referendo foram votadas simultaneamente com as eleições locais; muitas seções eleitorais ainda tinham pessoas em filas após o encerramento da votação, e a contagem de votos arrastou-se até tarde da noite. [^5]
 
-O dilema enfrentado pelos formuladores de política se concentra exatamente nessa lacuna entre os dois cenários: poucos votos e o referendo é acusado de falta de legitimidade; muitos votos e a administração eleitoral é sobrecarregada. Taiwan já caminhou pelos dois extremos dessa linha.
+O dilema enfrentado pelos designers do sistema resume-se ao contraste entre essas duas imagens: se houver poucos votos, o referendo é criticado por falta de legitimidade; se houver votos demais, a logística eleitoral entra em colapso. Taiwan já percorreu ambos os extremos dessa linha.
 
-## Aqueles dois caracteres escritos na Constituição em 1947
+## As duas palavras escritas na Constituição em 1947
 
-A _Constituição da República da China_ entrou em vigor em 1947, e o Artigo 17 estabelecia que o povo tem direitos de eleição, revogação, iniciativa e referendo. Em outras palavras, a democracia direta não era algo adicionado posteriormente ao nível constitucional — estava lá desde o início.[^6]
+A Constituição da República da China (Taiwan) entrou em vigor em 1947, e seu Artigo 17 estabelece que o povo possui o direito de eleger, destituir, propor iniciativas e realizar referendos. Ou seja, os direitos democráticos diretos não foram algo adicionado posteriormente ao nível constitucional; eles estiveram lá desde o início. [^6]
 
-Mas "estar escrito na Constituição" e "ter um caminho claro a seguir" são duas coisas diferentes. Como apresentar propostas de iniciativa e referendo, quantas assinaturas são necessárias, qual é o limiar de aprovação e quem faz a revisão — tudo isso requer uma lei que conecte esses pontos. Essa lei é a _Lei de Referendo_, promulgada no Legislativo em dezembro de 2003.[^6] Do início da vigência da Constituição até a entrada em vigor da Lei de Referendo, passaram-se 56 anos.
+Contudo, "estar escrito na Constituição" e "ter um caminho viável para seguir" são coisas distintas. Como propor uma iniciativa ou referendo, quantas assinaturas são necessárias, qual é o quórum de aprovação e quem deve revisar tudo isso exige uma lei que conecte esses pontos. Essa lei é a Lei do Referendo, que foi concluída pelo Legislativo em dezembro de 2003. [^6] Entre a implementação da Constituição e a entrada em vigor da Lei do Referendo, passaram-se 56 anos.
 
 ## Uma lei e seu primeiro teste prático (2003)
 
-Após a Lei de Referendo entrar em vigor, foi usada pela primeira vez em 20 de março de 2004, com dois casos votados no mesmo dia da eleição presidencial: caso nº 1 "Fortalecer a Defesa Nacional" e caso nº 2 "Negociação em Igualdade de Condições", ambos propostos pelo presidente em exercício sob a cláusula de referendo defensivo da Lei de Referendo.[^6] Ambos os casos tiveram mais de 90% de votos favoráveis, mas a taxa de comparecimento foi de 45%, não atingindo o limiar de "metade dos eleitores" da época, portanto ambos não foram aprovados.[^6]
+A primeira vez que a Lei do Referendo foi utilizada foi em 20 de março de 2004, quando duas propostas foram realizadas no mesmo dia da eleição presidencial: a Proposta 1, "Fortalecimento da Defesa Nacional", e a Proposta 2, "Negociações de Igualdade", ambas propostas pelo então presidente com base nas cláusulas de referendo defensivo da lei. [^6] Ambas tiveram mais de 90% de votos favoráveis, mas a participação foi de apenas 45%, não atingindo o limite de "metade do número de eleitores" exigido na época, resultando na reprovação de ambas. [^6]
 
-Em 2008, houve outra rodada com 4 casos: em 12 de janeiro, votados no mesmo dia da eleição legislativa, "Investigar Propriedades do Partido" e "Combater Corrupção"; em 22 de março, votados no mesmo dia da eleição presidencial, "Taiwan Ingressar nas Nações Unidas" e "Retorno Pragmático às Nações Unidas".[^6] Os votos favoráveis em todos os quatro casos ficaram entre 58% e 94%, a taxa de comparecimento entre 26% e 36%, e nenhum foi aprovado.[^6]
+Em 2008, houve uma nova rodada com quatro propostas: em 12 de janeiro, junto às eleições para legisladores, as propostas "Contra o patrimônio partidário" e "Contra a corrupção"; e em 22 de março, junto à eleição presidencial, as propostas "Taiwan na ONU" e "Retorno pragmático à unificação". [^6] Os votos favoráveis às quatro ficaram entre 58% e 94%, mas a participação variou entre 26% e 36%, fazendo com que todas fossem reprovadas. [^6]
 
-O problema daquela década residia na forma do limiar: exigia-se tanto que o número de votantes ultrapassasse a metade quanto que a maioria dos votos válidos fosse favorável, o que equivalia a mobilizar simultaneamente apoiadores e opositores para sair e votar. As revisões posteriores da lei tratavam principalmente de resolver esse duplo limiar.
+O problema naquela década residia no formato do quórum: era necessário tanto que mais da metade dos eleitores votasse, quanto que mais da metade dos votos válidos fosse favorável. Isso significava que uma proposta precisava mobilizar simultaneamente apoiadores e opositores para irem às urnas. As reformas posteriores focaram principalmente em tratar esse duplo obstáculo.
 
-## Os sete pontos da redução de limiar (2017)
+## As sete mudanças na redução do quórum (2017)
 
-Em dezembro de 2017, o Legislativo aprovou uma revisão da Lei de Referendo, desmontando e reorganizando completamente esse limiar.[^6] As principais mudanças foram sete:
+Em dezembro de 2017, o Legislativo aprovou uma emenda à Lei do Referendo, reestruturando completamente esses obstáculos. [^6] As principais mudanças foram sete:
 
-- Limiar de apresentação reduzido de 0,5% do total de eleitores da eleição presidencial para 0,1%
-- Limiar de assinatura reduzido de 5% para 1,5%
-- Limiar de aprovação reduzido do total de eleitores para um quarto, eliminando o requisito anterior de taxa de comparecimento total, substituído por "votos favoráveis válidos atingindo pelo menos um quarto do total de eleitores e superando votos contrários"
-- Idade de voto reduzida de 20 para 18 anos
-- Abolição da Comissão de Revisão de Referendos com poder de veto e reconhecimento, substituída por revisão formal pela Comissão Eleitoral Central
-- Adição de autorização para código de autenticação de assinatura eletrônica
-- Permissão para referendos nacionais usarem votação fora do domicílio, mas o método de implementação deve ser estabelecido por lei separada
+- O limite para proposição caiu de 0,5% do total de eleitores para presidente e vice-presidente para 0,01%.
+- O limite de assinaturas caiu de 5% para 1,5%.
+- O quórum de aprovação mudou de metade dos eleitores para um quarto, e o antigo limite de participação total foi removido; agora, a proposta é aprovada se os votos favoráveis válidos atingirem pelo menos um quarto do total de eleitores e forem superiores aos votos contrários.
+- A idade para votar em referendos foi reduzida de 20 para 18 anos.
+- O Comitê de Revisão de Referendos, que possuía poder de veto e decisão, foi extinto, passando a revisão formal para a CEC.
+- Foi autorizada a implementação de códigos de autenticação para assinaturas eletrônicas.
+- Foi permitida a votação por correspondência (voto não presencial) em referendos nacionais, mas o método de execução deve ser definido por outra lei.
 
-Dois desses pontos têm ressalvas importantes: embora votação fora do domicílio tenha sido incluída na lei, a lei que estabelece o método de implementação nunca foi promulgada, portanto na prática ainda é necessário retornar ao domicílio para votar.[^6] Assinatura eletrônica também não foi estabelecida, permanecendo em papel.[^6] Essas duas questões são periodicamente retomadas porque determinam o custo de uma coisa: quanto tempo um apoiador precisa investir para que sua opinião entre naquela cédula.
+Dois pontos importantes constavam em cláusulas de ressalva: embora o voto não presencial tenha sido incluído na lei, a legislação sobre como executá-lo nunca foi criada, então, na prática, ainda é necessário votar no domicílio eleitoral. [^6] A assinatura eletrônica também ainda não havia sido estabelecida, dependendo ainda do papel. [^6] Esses dois temas foram revisitados periodicamente porque determinam o custo de um processo: quanto tempo um apoiador precisa investir para que sua opinião chegue à urna.
 
-## Aquela noite de dez casos vinculados à eleição geral (2018)
+## A noite das dez propostas vinculadas às eleições (2018)
 
-O primeiro grande teste após a flexibilização dos limiar foi em 2018. Esse foi o ano com o maior número de propostas de referendo nacional na história de Taiwan, com dez casos (casos nº 7 a nº 16), votados no mesmo dia da eleição local de 9 de novembro.[^6] Sete casos foram aprovados, com temas abrangendo poluição do ar, geração de energia a carvão, importação de alimentos de áreas afetadas por desastres nucleares no Japão, e três casos relacionados a casamento e educação LGBTQ+; os dois casos "Renomear Taiwan para os Jogos Olímpicos de Tóquio 2020" e "Garantir casamento entre pessoas do mesmo sexo pela Lei Civil" não foram aprovados.[^6][^5]
+O primeiro grande teste após a flexibilização dos limites ocorreu em 2018. Este foi o ano com o maior número de propostas de referendo na história de Taiwan, totalizando dez (da Proposta 7 à 16), votadas no mesmo dia das eleições locais. [^6] Sete delas foram aprovadas, cobrindo temas como poluição do ar, geração de energia a carvão, importação de alimentos de áreas afetadas pelo desastre nuclear japonês e três propostas relacionadas ao casamento e educação LGBTQ+; as duas propostas "Nome oficial de Taiwan nos Jogos Olímpicos de Tóquio 2020" e "Garantia do casamento entre pessoas do mesmo sexo via Código Civil" não foram aprovadas. [^6][^5]
 
-A cena da noite de apuração se tornou memória coletiva daquele ano: após o encerramento do horário de votação, muitos locais de votação ainda tinham pessoas na fila esperando para votar, e a apuração se estendeu até altas horas da noite.[^5] Com cédulas de referendo e cédulas eleitorais sendo processadas simultaneamente e muitos casos de referendo, a capacidade administrativa eleitoral e o fluxo de votação foram levados ao limite no mesmo dia.
+A cena na noite da contagem tornou-se uma memória coletiva daquele ano: após o encerramento da votação, muitas pessoas ainda faziam filas do lado de fora das seções eleitorais, e a contagem foi arrastada até tarde da noite. [^5] Com referendos e eleições ocorrendo simultaneamente e um grande volume de propostas, a capacidade logística e o fluxo de votantes foram levados ao limite extremo em um único dia.
 
-## O ano em que referendos e eleições gerais foram desvinculados (2019)
+## O ano do desvinculo entre referendo e eleições (2019)
 
-Em junho de 2019, o Legislativo revisou novamente a Lei de Referendo, estabelecendo explicitamente que referendos nacionais não seriam mais realizados simultaneamente com eleições nacionais, e que passariam a ser realizados a partir de 2021, no quarto sábado de agosto a cada dois anos.[^6] Os apoiadores argumentavam que assim os locais de votação não seriam sobrecarregados com dois tipos de cédulas, e a discussão sobre temas de referendo não seria ofuscada pela atmosfera competitiva das eleições.
+Em junho de 2019, o Legislativo alterou novamente a Lei do Referendo, estabelecendo que os referendos não seriam mais realizados simultaneamente com as eleições nacionais, passando a ocorrer no quarto sábado de agosto de cada dois anos, a partir de 2021. [^6] O argumento dos defensores era que isso evitaria o congestionamento das seções eleitorais com dois tipos de cédulas e impediria que o debate sobre os temas do referendo fosse engolido pelo clima de confronto das campanhas eleitorais.
 
-O primeiro referendo após a separação foi em 18 de dezembro de 2021, com quatro casos: Reativar a Usina Nuclear Nº 4, Rejeitar Carne de Porco com Ractopamina, Referendo Vinculado à Eleição Geral, e Realocar o Terminal de Gás Natural Nº 3.[^5] Foi o segundo referendo após a redução de limiar em 2017 e o primeiro após a nova data de referendo estabelecida em 2019, portanto não foi realizado simultaneamente com nenhuma eleição.[^5] Vale notar que um dos casos tinha como tema "Referendo Vinculado à Eleição Geral", ou seja, os eleitores foram solicitados a se manifestar sobre se esse sistema deveria estar vinculado ou não.
+O primeiro evento após a separação foi o referendo de quatro propostas em 18 de dezembro de 2021: reinício da usina nuclear de quarta geração, contra carne suína com ração importada, vinculação do referendo às eleições e realocação da sede da San-Jie. Foi o segundo referendo após a reforma de 2017 e o primeiro após a nova data estabelecida em 2019, portanto, não ocorreu junto a nenhuma eleição. [^5] Vale notar que o tema de uma das propostas era justamente "o vínculo do referendo com as eleições", o que significava que os eleitores foram chamados a se manifestar sobre se esse sistema deveria ou não ser mantido unido.
 
-Em seguida, houve a Consulta Constitucional de 2022, com o tema de reduzir a idade de direitos cívicos para 18 anos. Esse tipo de consulta segue o procedimento de Emenda Constitucional em vez da Lei de Referendo, com limiares de assinatura e idade especificados pela Emenda Constitucional, diferente dos referendos comuns.[^6]
+Em seguida, houve o referendo constitucional de 2022 para reduzir a idade de cidadania para 18 anos. Este tipo de referendo segue o procedimento de emendas constitucionais e não o da Lei do Referendo; os limites de assinaturas e de idade são definidos pelas próprias cláusulas de emenda, sendo diferente de um referendo comum. [^6]
 
-## Reator Nº 3, 29,53% e o pêndulo (2025)
+## Usina nuclear, 29,53% e o pêndulo (2025)
 
-Em 23 de agosto de 2025, foi realizado o referendo do caso nº 21 "Reativar o Reator Nº 3". A taxa de comparecimento foi de 29,53%, a terceira mais baixa na história dos referendos, com 74,17% de votos favoráveis, mas os votos favoráveis válidos não atingiram um quarto do total de eleitores, portanto não foi aprovado.[^7] Esse caso deixou muito claro o formato do limiar após a revisão de 2017: em caso de baixa taxa de comparecimento, mesmo que a proporção de apoio seja muito alta, pode não ser aprovado.
+Em 23 de agosto de 2025, ocorreu a 21ª proposta, "Reinício da usina nuclear de quarta geração". A participação foi de 29,53%, a terceira mais baixa na história dos referendos; os votos favoráveis representaram 74,17%, mas como os votos favoráveis válidos não atingiram o limite de um quarto do total de eleitores, a proposta foi reprovada. [^7] Este caso ilustrou claramente o novo formato do quórum após a reforma de 2017: em situações de baixa participação, mesmo com uma alta proporção de votos favoráveis, a proposta pode não passar.
 
-O pêndulo oscilou de volta em novembro de 2025: o Legislativo aprovou uma revisão da Lei de Referendo, alterando a data de votação do referendo para "dentro de três a seis meses após a publicação da aprovação do caso" e "deve ser combinada com eleições nacionais durante esse período".[^8][^9] Isso equivalia a reconectar o design desvinculado de 2019, apenas com a condição reescrita como "combinar se os períodos forem próximos". Após a promulgação pelo presidente, a data de revisão da _Lei de Referendo_ no banco de dados de regulamentações permaneceu em 3 de dezembro de 2025.[^10]
+O pêndulo voltou em novembro de 2025: o Legislativo aprovou uma emenda à Lei do Referendo, alterando a data de votação para "dentro de três a seis meses após o anúncio da validade da proposta", devendo ser realizada conjuntamente com as eleições nacionais que ocorrerem nesse período. [^8][^9] Isso equivale a trazer de volta o design desvinculado de 2019, mas com a condição de "se os períodos forem próximos, realizam-se juntos". Após a promulgação pelo presidente, a data de revisão da Lei do Referendo no banco de dados regulatório parou em 3 de dezembro de 2025. [^10]
 
-Assim chegou-se à situação de 2026: em 28 de novembro, no dia da eleição local, o caso nº 22 seria votado simultaneamente. Quando o presidente da Comissão Eleitoral Central divulgou a estimativa de tempo de apuração, a cena daquela noite de 2018 era na verdade a origem daquele número.[^4]
+Assim, chegou o cenário de 2026: no dia das eleições locais, 28 de novembro, a 22ª proposta foi votada conjuntamente. Quando o presidente da CEC estimou o tempo de contagem antes da votação, a imagem daquela noite de 2018 era, na verdade, a origem daquele número. [^4]
 
-## Por que esta linha vale a pena lembrar
+Em 4 de dezembro, o comitê da CEC revisou os resultados da votação. O número de eleitores para a 22ª proposta era de 20.003.835 pessoas; houve 7.434.677 votos a favor e 4.557.768 votos contra. Os votos favoráveis foram superiores aos contrários, representando 37,17% do total de eleitores, superando o limite de um quarto (5.000.959 votos), e a CEC anunciou a aprovação. [^11]
 
-Se você abrir cada uma das controvérsias, verá que o sistema de referendo de Taiwan na verdade só pesa três coisas na balança.
+## Por que esta trajetória merece ser lembrada
 
-No primeiro prato está o limiar: o problema dos seis casos de 2004 e 2008 era que o limiar era demasiado rigoroso, os votos saíram mas não passaram; depois da mudança para o regime de um quarto em 2017, o problema mudou para o outro lado — baixa participação eleitoral combinada com alta proporção de aprovação ainda pode resultar em não aprovação, e o Caso 21 de 2025 é exatamente essa combinação. O segundo prato é a capacidade operacional eleitoral: o ano com dez casos no mesmo dia levou a capacidade dos locais de votação ao limite, daí o desvinculamento de 2019; depois do desvinculamento, o calor do debate sobre referendos foi questionado, daí a revinculação de 2025. O terceiro prato é "de quem a opinião consegue entrar naquela cédula", o que depende de se a subscrição exige papel, se os eleitores fora do domicílio podem votar, e essas duas coisas ainda estão à espera da lei de modalidades de implementação.[^6]
+Ao analisar cada debate, percebe-se que o sistema de referendo em Taiwan está constantemente equilibrando apenas três coisas.
 
-Nenhuma dessas três coisas é jamais um problema puramente técnico; cada vez elas são recalculadas no cenário político. E as marcas deixadas pelo sistema são fáceis de reconhecer: em que ano se alterou a lei, qual artigo foi alterado, qual foi a participação eleitoral, se o limiar era um quarto ou metade. Alinhar esses números por ano é justamente o processo de como esta ilha aprende a usar direitos civis diretos enquanto ajusta o seu próprio recipiente.
+Em uma extremidade da balança está o quórum: o problema das seis propostas de 2004 e 2008 era um limite rigoroso demais, onde os votos eram mobilizados mas não passavam; após a mudança para o sistema de um quarto em 2017, o problema mudou de lado, onde baixa participação somada a uma alta proporção de votos favoráveis ainda pode resultar em reprovação, como visto na 21ª proposta de 2025. Na outra extremidade está a capacidade logística: o ano com dez propostas simultâneas levou a capacidade das seções eleitorais ao limite, resultando no desvinculo de 2019; após o desvinculo, o calor do debate sobre os referendos foi questionado, levando ao retorno em 2025. A terceira extremidade é "quem consegue fazer sua opinião chegar à urna", o que depende de as assinaturas serem em papel ou eletrônicas e se o voto não presencial é possível — e ambos os temas ainda aguardam leis de execução. [^6]
+
+Essas três questões nunca são puramente técnicas; cada uma é recalculada no campo político. E as marcas deixadas pelo sistema são fáceis de identificar: em que ano houve reforma, qual artigo foi alterado, qual foi a participação e se o quórum era de um quarto ou metade. Organizar esses números por ano revela o processo de como esta ilha aprende a usar os direitos democráticos diretos enquanto ajusta seu próprio recipiente.
 
 **Leitura complementar**:
 
-- [Sistema da Comissão Eleitoral Central](/pt/politics/central-election-commission) — o órgão que leva os casos de referendo da proposta, subscrição até à votação
-- [Histórico dos limiares do direito de voto](/pt/politics/voting-rights-threshold-history) — a linha de quem tem qualificação para entrar no local de votação também foi sendo alterada ao longo do tempo
-- [Eleições unificadas de 2026](/politics/2026 九合一選舉) — a outra metade desta cédula de 28 de novembro
-- [Discussão sobre energia nuclear em Taiwan](/pt/society/taiwan-nuclear-debate) — o próprio tema do Caso 22: o fecho do Reator 3 da Central Nuclear 3 está em análise, a "condição de consenso social" foi colocada no referendo do mesmo dia
+- [Sistema da CEC](/pt/politics/central-election-commission) — O órgão que percorre todo o caminho de uma proposta de referendo, desde a proposição e assinatura até a votação.
+- [Histórico dos limites de direito ao voto](/pt/politics/voting-rights-threshold-history) — A linha que define quem tem o direito de entrar em uma seção eleitoral também foi construída através de sucessivas reformas.
+- [Eleições locais de 2026](/politics/2026 九合一選舉) — A outra metade do voto de 28 de novembro.
+- [Discussões sobre Taiwan e energia nuclear](/pt/society/taiwan-nuclear-debate) — O tema da 22ª proposta em si: a questão da usina nuclear é analisada etapa por etapa, e a condição de "consenso social" foi colocada na mesma cédula de votação do dia.
 
 ## Referências
 
-[^1]: [Comissão Eleitoral Central anuncia eleição de 9 de novembro — 11.051 funcionários públicos locais serão eleitos (Agência Central de Notícias, 20 de agosto de 2026)](https://www.cna.com.tw/news/aipl/202608200078.aspx) — A Comissão Eleitoral Central publicou o edital da eleição de funcionários públicos locais: data de votação 28 de novembro, 11.051 funcionários públicos a eleger, 8.906 zonas eleitorais, 18.244 locais de votação, aproximadamente 19,65 milhões de eleitores, cerca de 600 mil eleitores de primeira vez.
+[^1]: [CEC anuncia eleições locais; 11/28 elegerá 11.051 cargos (CNA, 2026-08-20)](https://www.cna.com.tw/news/aipl/202608200078.aspx) — A CEC publicou o edital para as eleições de cargos públicos locais: dia da votação em 28 de novembro, eleição de 11.051 cargos, 8.906 distritos, 18.244 seções eleitorais, aproximadamente 19,65 milhões de eleitores e cerca de 600 mil jovens votando pela primeira vez.
 
-[^2]: [Legislativo encaminha 3 propostas de referendo para eleição de final de ano — Comissão Eleitoral Central anuncia "apenas 1 caso aprovado" (Yiapple News, 28 de agosto de 2026)](https://news.nextapple.com/politics/20260828/1E94D0031D6C661ED393B95D2F1B7D54) — A Comissão Eleitoral Central realizou sessão de comissários para analisar 3 casos: "Referendo para Abolir a Política de Energia Livre de Energia Nuclear" foi aprovado, "Pena de Açoite na Lei" e "Multas de Trânsito Dedicadas à Melhoria da Segurança Viária" foram rejeitadas por não atenderem ao requisito de "iniciativa ou referendo sobre política importante" da Lei de Referendo, com explicação do presidente Yiu Ying-lung.
+[^2]: [Legislativo propõe 3 referendos para eleições de fim de ano; CEC anuncia "apenas 1 aprovado" (ETtoday, 2026-08-28)](https://news.nextapple.com/politics/20260828/1E94D0031D6C661ED393B95D2F1B7D54) — O comitê da CEC analisou as 3 propostas enviadas pelo Legislativo: a proposta "Fim da era nuclear" foi validada, enquanto "Institucionalização da punição por chicote" e "Uso de multas de trânsito para melhoria da segurança viária" foram rejeitadas por não cumprirem os requisitos de política importante da Lei do Referendo, conforme explicado pelo presidente Yu Ying-lung.
 
-[^3]: [Eleição de 9 de novembro de 2026 com referendo! Quarto referendo sobre energia nuclear em 8 anos, o que "Abolir a Política de Energia Livre de Energia Nuclear" está votando desta vez? (Revista Vision, 14 de outubro de 2026)](https://www.gvm.com.tw/article/133754) — Reportagem sobre resultado da análise da Comissão Eleitoral Central e numeração "Caso Nº 22 de Referendo Nacional", indicando que este é o único referendo nacional aprovado neste período.
+[^3]: [Eleições locais de 2026 com referendo! O 4º referendo nuclear em 8 anos; o que está sendo votado em "Fim da era nuclear"? (Business Weekly, 2026-10-14)](https://www.gvm.com.tw/article/133754) — Reportagem sobre os resultados da análise da CEC e a numeração da "22ª Proposta de Referendo Nacional", indicando que esta é a única proposta validada para este período.
 
-[^4]: [Yiu Ying-lung: Se 3 casos de referendo forem combinados com eleição de 28 de novembro, estima-se que apuração durará até 2 da manhã do dia seguinte (Notícias PTS, 20 de agosto de 2026)](https://news.pts.org.tw/article/823287) — Estimativa do presidente da Comissão Eleitoral Central sobre tempo de apuração em coletiva de imprensa de anúncio de eleição, origem do número de abertura deste artigo.
+[^4]: [Yu Ying-lung: Se as 3 propostas forem integradas às eleições de 11/28, contagem deve ir até as 2h da manhã (PTS News, 2026-08-20)](https://news.pts.org.tw/article/823287) — A estimativa do presidente da CEC sobre o tempo de contagem durante a coletiva de imprensa do edital eleitoral é a fonte dos números iniciais deste artigo.
 
-[^5]: [Referendo é uma grande pesquisa de opinião? 7 casos de referendo foram aprovados em 2018, o que aconteceu depois? (Notícias PTS, 9 de dezembro de 2021)](https://news.pts.org.tw/article/557885) — Retrospectiva do primeiro ano em que casos de referendo foram aprovados em 2018, totalizando 7 casos, e compilação do contexto dos quatro grandes referendos de 2021 (Reativar Usina Nuclear Nº 4, Rejeitar Carne de Porco com Ractopamina, Referendo Vinculado à Eleição Geral, Realocar Terminal de Gás Natural Nº 3) como a 4ª vez que Taiwan realizou referendos.
+[^5]: [Referendo é uma pesquisa de opinião em larga escala? Em 2018, 7 propostas foram aprovadas; o que aconteceu depois? (PTS News, 2021-12-09)](https://news.pts.org.tw/article/557885) — Relembra a primeira vez em 2018 que propostas de referendo foram aprovadas (totalizando 7) e contextualiza os quatro grandes referendos de 2021 como o quarto evento histórico desse tipo em Taiwan.
 
-[^6]: [Referendo Nacional da República da China — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%85%A8%E5%9C%8B%E6%80%A7%E5%85%AC%E6%B0%91%E6%8A%95%E7%A5%A8) — Lista de referendos históricos e pontos-chave de revisão legislativa (dois casos em 2004, quatro casos em 2008, sete mudanças em 2017, dez casos em 2018 e resultados de cada caso, desvinculamento em 2019, diferença de procedimento da Consulta Constitucional de 2022), com cada caso marcado com fonte da Comissão Eleitoral Central.
+[^6]: [Referendo Nacional da República da China (Taiwan) — Wikipédia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%85%A8%E5%9C%8B%E6%80%A7%E5%85%AC%E6%B0%91%E6%8A%95%E7%A5%A8) — Lista de referendos históricos e pontos principais das reformas (as duas propostas de 2004, as quatro de 2008, as sete mudanças de 2017, as dez de 2018 e seus resultados, o desvinculo de 2019 e as diferenças procedimentais do referendo constitucional de 2022); o artigo indica que a fonte dos dados para cada caso é a Comissão Eleitoral Central.
 
-[^7]: [Referendo de Reativação do Reator Nº 3 com taxa de comparecimento de 29,53% — terceira mais baixa na história — votos favoráveis ultrapassam 70% mas não atingem limiar (Agência Central de Notícias, 23 de agosto de 2025)](https://www.cna.com.tw/news/aipl/202508230199.aspx) — Caso nº 21 com taxa de comparecimento de 29,53%, votos favoráveis em 74,17%, não atingindo limiar de um quarto do total de eleitores e não sendo aprovado.
+[^7]: [Participação no referendo sobre reinício da usina nuclear é de 29,53%, a 3ª mais baixa da história; votos favoráveis superam 70% mas não atingem o quórum (CNA, 2025-08-23)](https://www.cna.com.tw/news/aipl/202508230199.aspx) — A 21ª proposta teve participação de 29,53%, votos favoráveis de 74,17%, sendo reprovada por não atingir o limite de um quarto do total de eleitores.
 
-[^8]: [Referendo vinculado à eleição geral aprovado em terceira leitura (Epoch Times, 21 de novembro de 2025)](https://www.epochtimes.com/b5/25/11/21/n14640461.htm) — O Legislativo aprovou em terceira leitura a revisão do Artigo 23 da _Lei de Referendo_, com votação de referendo realizada dentro de três a seis meses após publicação de aprovação do caso, com "referendo vinculado à eleição geral" oficialmente retornando após cancelamento em 2019.
+[^8]: [Aprovação da vinculação do referendo às eleições (ETtoday, 2025-11-21)](https://www.epochtimes.com/b5/25/11/21/n14640461.htm) — O Legislativo aprovou em terceira leitura a emenda ao Artigo 23 da Lei do Referendo; as votações ocorrerão entre três a seis meses após o anúncio da validade da proposta, marcando o retorno oficial do "vínculo do referendo com as eleições" que havia sido cancelado em 2019.
 
-[^9]: [Legislature passes Referendum Act changes (Taipei Times, 22 de novembro de 2025)](https://www.taipeitimes.com/News/front/archives/2025/11/22/2003847631) — Reportagem em inglês do mesmo evento legislativo: quando cronograma de referendo e eleição nacional forem próximos, serão combinados.
+[^9]: [Legislature passes Referendum Act changes (Taipei Times, 2025-11-22)](https://www.taipeitimes.com/News/front/archives/2025/11/22/2003847631) — Reportagem em inglês sobre a mesma reforma: referendos serão realizados conjuntamente quando o cronograma for próximo ao das eleições nacionais.
 
-[^10]: [Lei de Referendo (Banco de Dados de Regulamentações Nacionais)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050) — Texto atual e registro oficial "Data de Revisão: Ano 114 da República da China, 3 de dezembro" para verificar o momento de promulgação da revisão de 2025.
+[^10]: [Lei do Referendo (Banco de Dados Regulatório Nacional)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050) — Texto atual e registro oficial com "Data de Revisão: 3 de dezembro de 2025", usado para verificar o momento da promulgação da reforma de 2025.
+
+[^11]: [Esta Comissão anuncia os resultados da votação da 22ª Proposta de Referendo Nacional (CEC, 2026-12-04)](https://web.cec.gov.tw/central/article/66571) — Fonte primária do comunicado de imprensa da CEC: em 4 de dezembro, o comitê revisou os resultados da 22ª proposta; 20.003.835 eleitores, 7.434.677 votos a favor, 4.557.768 votos contra; os votos favoráveis representaram 37,17% do total de eleitores, superando o limite de um quarto, resultando na aprovação.

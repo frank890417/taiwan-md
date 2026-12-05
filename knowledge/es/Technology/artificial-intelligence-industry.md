@@ -1,9 +1,9 @@
 ---
 title: 'Industria de la Inteligencia Artificial (IA)'
-description: 'Desde la fabricación de chips de NVIDIA hasta la creación de un ecosistema de IA: cómo Taiwán encuentra su posición en la era de la inteligencia artificial'
+description: 'En 2024, los ingresos relacionados con la IA de TSMC superaron el 50% de sus ingresos totales, y los chips de NVIDIA y AMD se fabrican en Taiwán. Sin embargo, el camino desde "fabricar chips para otros" hasta "utilizar la propia IA" no es sencillo: el Consejo Ejecutivo ha lanzado cuatro estrategias principales (expandir capacidad de cómputo, conectar cadenas con escenarios, atraer talento y mostrar aplicaciones), pero aún el 70% de las empresas no han implementado realmente la IA. Desde la interpretación de imágenes patológicas de Cloud Vision hasta la inspección de calidad mediante IA de Delta Electronics, Taiwán busca su posicionamiento mediante la integración de hardware y software y aplicaciones verticales, mientras enfrenta los desafíos de la competencia por el talento y la guerra tecnológica entre China y Estados Unidos.'
 date: 2026-03-20
 category: 'Technology'
-tags: ['Tecnología', 'IA', 'Inteligencia Artificial', 'Industria tecnológica']
+tags: ['Tecnología', 'IA', 'Inteligencia Artificial', 'Industria Tecnológica']
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T12:03:21+08:00'
+translatedAt: '2026-12-04T21:19:58.354444+00:00'
 ---
 
 > **Resumen en 30 segundos:** Gracias a que TSMC fabrica los chips de IA de NVIDIA, Taiwán ocupa una posición clave en la cadena de suministro global de hardware de IA. Tras la explosión de la IA generativa en 2023, Taiwán ha pasado de «fabricar chips para otros» a reflexionar sobre «cómo utilizar la IA». El gobierno impulsa cuatro estrategias principales de IA, pero el 70 % de las empresas aún no han superado el umbral de la digitalización con IA. Taiwán está transitando de la fabricación por contrato (OEM) hacia la innovación en aplicaciones de IA.

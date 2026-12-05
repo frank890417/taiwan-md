@@ -1,14 +1,14 @@
 ---
-title: 'La industria de videojuegos y entretenimiento digital de Taiwán'
-description: 'Desde los distribuidores iniciales hasta los desarrolladores originales, cómo Taiwán ha encontrado su voz en el mercado global de juegos'
+title: 'Industria del videojuego y entretenimiento digital de Taiwán'
+description: "En 2024, se estima que el valor de la industria de videojuegos y deportes electrónicos de Taiwán alcance aproximadamente NT$126 mil millones, y con menos del 0,4 % de la población mundial, representa alrededor del 2 % del mercado. La industria comenzó en la década de 1980 como agente: Softstar se fundó en 1983, C&E lanzó 'Xuan-Yuan Sword' en 1990, y Game Orange actuó como agente de 'Lineage' y 'MapleStory'; en la década de 2010 surgieron creaciones originales: 'Cytus' y 'Deemo' de Rayark conquistaron a jugadores globales con su jugabilidad de ritmo musical, y 'Detention' y 'Devotion' de Red Candle transformaron la memoria de la ley marcial y las creencias populares en experiencias de juego; 'Detention' fue adaptada al cine en 2019."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'Industria de videojuegos',
+    'Industria del videojuego',
     'Entretenimiento digital',
-    'Cultura creativa',
-    'Tecnología',
+    'Industria cultural y creativa',
+    'Industria tecnológica',
     'Videojuegos independientes',
   ]
 subcategory: '數位娛樂'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-11-17T23:32:01.764172+00:00'
+translatedAt: '2026-12-04T21:11:05.084774+00:00'
 ---
 
 # La industria de videojuegos y entretenimiento digital de Taiwán

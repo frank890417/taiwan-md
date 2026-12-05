@@ -1,17 +1,17 @@
 ---
 title: 'Tịch Mộ Dung'
-description: 'Nhà thơ bán chạy nhất tại Đài Loan những năm 1980, năm 1981 tập thơ "Thất lý hương" xuất bản chưa đầy một năm đã tái bản bảy lần, thiết lập kỷ lục bán sách thơ hiện đại tại Đài Loan; tác phẩm "Thanh xuân không oán giận" tiếp tục phong cách thơ giản dị, chân thành, bài thơ "Một cái cây nở hoa" trở thành kinh điển thơ ngữ Hán. Bà xuất thân từ bộ Chahar của người Mông Cổ, là họa sĩ dầu chuyên nghiệp, sau khi lần đầu đặt chân lên thảo nguyên năm 1989 đã chuyển hướng viết về văn hóa dân tộc. Năm 2019 tác phẩm "Tôi đặt tên cho ký ức" ngắm nhìn lại một đời bèo dạt, tổng doanh số các tập thơ vượt quá một triệu bản, và được vinh danh bằng Giải Văn nghệ Trung Sơn, Giải Văn nghệ Quốc gia.'
+description: 'Nhà thơ bán chạy nhất Đài Loan vào những năm 1980, đồng thời là một họa sĩ sơn dầu được đào tạo bài bản và là hậu duệ của bộ tộc Chahar thuộc Mông Cổ. Sau khi tập thơ "Thất Lý Hương" xuất bản năm 1981, tác phẩm đã tái bản bảy lần chỉ trong vòng một năm, lập kỷ lục doanh số thơ hiện đại tại Đài Loan; bài thơ "Một cái cây nở hoa" đã trở thành tác phẩm kinh điển của thi ca Hoa ngữ. Sau lần đầu đặt chân lên thảo nguyên Mông Cổ vào năm 1989, tầm nhìn thơ ca của bà đã chuyển dịch từ trữ tình đô thị sang viết về văn hóa dân tộc. Năm 2019, với tập "Tôi đặt tên cho ký ức", bà nhìn lại cuộc đời phiêu bạt của mình. Tổng lượng bán ra của các tập thơ đạt hơn một triệu bản, đồng thời bà cũng được vinh danh với Giải thưởng Văn nghệ Trung Sơn và Giải thưởng Văn nghệ Quốc gia.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Nhân vật',
     'Tịch Mộ Dung',
-    'Thất lý hương',
-    'Thanh xuân không oán giận',
+    'Thất Lý Hương',
+    'Thanh xuân không oán hận',
     'Nhà thơ',
     'Dân tộc Mông Cổ',
-    'Nhà văn tùy bút',
+    'Nhà tản văn',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/席慕蓉.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:d991df46b210ff83'
 sourceBodyHash: 'sha256:1f26407bb0738827'
-translatedAt: '2026-11-24T04:48:55.367506+00:00'
+translatedAt: '2026-12-04T21:26:53.936826+00:00'
 ---
 
 # Tích Mộc Dung: Giao hưởng thơ giữa cỏ cỏ và thế đại
