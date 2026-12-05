@@ -1,22 +1,22 @@
 ---
-title: 'Museum Hak Asasi Manusia Nasional: Nama-nama yang Tidak Tertulis di Batu Nisan Air Mata'
-description: 'Pada 17 Mei 1999, Hari Hak Asasi Manusia Internasional, Lee Teng-hui dengan tangan sendiri membuka "Batu Nisan Air Mata" di Pulau Hijau. Bo Yang menulis 28 karakter yang merangkum semua tangisan malam ibu-ibu panjang, namun tidak menulis nama satu pun dari mereka yang melakukan kekerasan. Enam tahun persiapan, 2018 diluncurkan, 2025 anggaran dibekukan. Museum yang dibangun negara sendiri untuk mengenang apa yang negara lakukan, 39 tahun sejak pencabutan darurat militer, tidak ada satu pun pelaku kekerasan yang mengalami pengadilan.'
+title: 'Museum Hak Asasi Manusia Nasional: Nama-nama yang Tidak Tertulis di Monumen Air Mata'
+description: 'Pada 17 Mei 2018, korban politik berusia 88 tahun, Tsai Kun-lin, mengatakan dalam upacara peresmian di Green Island bahwa ia berharap suatu hari nanti dapat mengetahui siapa yang membunuh teman-temannya. Museum ini dibangun oleh negara sendiri untuk memperingati apa yang telah dilakukannya; setelah persiapan selama 16 tahun dan melewati tiga masa kepresidenan, museum ini akhirnya berdiri. Mengelola dua kawasan peringatan Teror Putih di Jingmei dan Green Island, museum ini telah membangun basis data keadilan transisional yang mencakup 9.915 catatan tentang orang-orang yang diadili; namun dalam 39 tahun sejak pencabutan darurat militer, belum ada satu pun pelaku yang diadili secara hukum. Pada Januari 2025, mayoritas koalisi biru dan putih di Legislatif membekukan 30% biaya operasionalnya, yang kemudian dicairkan seluruhnya setelah 107 hari, menjadi kasus pertama bagi kementerian pusat.'
 date: 2026-05-26
 category: 'History'
 tags:
   [
-    'sejarah',
+    'Sejarah',
     'Museum Hak Asasi Manusia Nasional',
-    'teror putih',
+    'Teror Putih',
     'Jingmei',
-    'Pulau Hijau',
-    'keadilan transisional',
+    'Green Island',
+    'Keadilan Transisional',
     'Peristiwa Formosa',
     'Peristiwa Taiyuan',
-    'Bo Yang',
+    'Bai Yang',
     'Tsai Kun-lin',
-    'darurat militer',
-    'hak asasi',
+    'Darurat Militer',
+    'Hak Asasi Manusia',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-05T09:52:35.439059+00:00'
 ---
 
 # Museum Hak Asasi Manusia Nasional: Nama-nama yang Tidak Tertulis di Batu Nisan Air Mata

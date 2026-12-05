@@ -1,26 +1,26 @@
 ---
-title: 'Wanhua: Tempat Teramai di Taipei Era Qing, Kini Distrik dengan Usia Rata-rata Tertua di Taipei'
-description: "Longshan Temple Wanhua dibangun oleh orang dari Sanyi Quanzhou pada tahun 1738 dan akan berusia 288 tahun pada tahun 2026, 137 tahun lebih tua dari Taipei Fu era Qing. Pertengkaran antar-distrik di Dingxia pada tahun 1853 mendorong penduduk Tong'an ke Dadao Cheng, menanamkan perpecahan dua abad di Taiwan Utara. Setelah pendudukan Jepang, nama diubah menjadi Wanhua, ditetapkan sebagai distrik pada tahun 1990, dan film 'Wanhua' disutradarai oleh Chiu Ching-che pada tahun 2010; indeks penuaannya saat ini adalah 320,78%, yang tertinggi di seluruh kota. Jalan tertua di Taipei ini masih menyalakan dupa pertama di halaman kuil pada pukul enam pagi."
+title: 'Manka: Tempat Paling Ramai di Taipei Masa Dinasti Qing, Kini Menjadi Distrik dengan Usia Rata-rata Tertua di Taipei'
+description: 'Manka adalah transliterasi dari kata bahasa Ketagalan yang berarti "kano". Pada tahun 1738, penduduk dari Tiga Distrik Quanzhou berpatungan untuk membangun Kuil Longshan, 137 tahun lebih awal sebelum pemerintah Qing mendirikan Prefektur Taipei. Pada tahun 1853, konflik bersenjata Dingxiajiao mendorong penduduk Tong''an yang kalah ke arah Dadaocheng, menanamkan perbedaan sejarah di Taiwan Utara selama dua abad berikutnya. Pada masa pendudukan Jepang tahun 1920, namanya diubah menjadi Wanhua, kemudian distrik Wanhua dibentuk pada tahun 1990, dan pada tahun 2010 Niu Cheng-ze menyutradarai film "Manka". Saat ini, indeks penuaan wilayah ini mencapai 320,78%, tertinggi di seluruh kota, namun dupa pertama di halaman kuil pada pukul enam pagi masih terus menyala; jalan tertua di Taipei ini telah menempuh perjalanan selama 288 tahun.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Wanhua',
+    'Manka',
     'Wanhua',
     'Kota Taipei',
     'Distrik Bersejarah',
-    'Longshan Temple',
+    'Kuil Longshan',
     'Bopiliao',
-    'Pertengkaran Dingxia',
+    'Dingxiajiao',
     'Suku Ketagalan',
-    'Kolonis Chen Lai-chang',
-    'Yi Fu Er Lu San Wanhua',
-    'Periode Qing',
-    'Revisi Kota Era Jepang',
-    'Qingshimu Ancestral Temple',
-    'Qingshan Palace',
-    'Huaxi Street',
-    'Qingcao Alley',
+    'Chen Laizhang Ken Hao',
+    'Yi Fu Er Lu San Manka',
+    'Masa Dinasti Qing',
+    'Reformasi Perkotaan Masa Pendudukan Jepang',
+    'Kuil Leluhur Qingshui',
+    'Istana Qingshan',
+    'Jalan Huaxi',
+    'Gang Qingcao',
     'Seri Distrik Bersejarah',
   ]
 subcategory: '歷史街區 / 台北市萬華區'
@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:2be6a02448305e7a'
 sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-09-22T17:53:24.724606+00:00'
+translatedAt: '2026-12-05T10:29:54.309161+00:00'
 ---
 
 # Wanhua: Tempat Paling Ramai di Taipei Era Qing, Kini Distrik dengan Usia Rata-rata Tertua di Taipei

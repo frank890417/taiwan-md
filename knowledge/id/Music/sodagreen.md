@@ -1,16 +1,16 @@
 ---
-title: 'Sodagreen: Mereka Butuh Dua Puluh Tahun untuk Tahu Bahwa Nama Mereka Juga Harus Disengketakan'
-description: 'Empat mahasiswa berkumpul di panggung Golden Melody Festival National Cheng Kung University pada tahun 2001, ditemukan oleh Lin Wei-che pada Festival Laut Gongliao tahun 2003. Setelah menyanyikan The Fourth Trilogy of Weiva dan berkeliling Beijing dan Berlin, mereka diadili pada tahun 2019, dan baru mendapatkan kembali nama mereka di Taipei Arena pada tahun 2023—Sodagreen butuh dua puluh tahun untuk belajar: hal pertama yang harus dilakukan oleh band indie Taiwan adalah mendaftarkan nama grup tersebut.'
+title: 'Sodagreen: Mereka Menghabiskan Dua Puluh Tahun Baru Menyadari Bahwa Nama Mereka Sendiri Pun Harus Disengketakan di Pengadilan'
+description: 'Pada panggung Penghargaan Jin Xuan Universitas Nanshan tahun 2001, empat mahasiswa memenangkan Penghargaan Grup Paling Populer dengan lagu berjudul Mengintip; pada Festival Laut Gongliao tahun 2003, produser Lin Wei-che mendengarkan mereka di panggung kecil rock gelombang panas dan hanya berkata, "Inilah grupnya". Sejak saat itu, rangkaian karya keempat Wawa melintasi Taitung, London, Beijing, dan Berlin, dengan album Musim Dingin yang Belum Berakhir berhasil membawa pulang lima Penghargaan Golden Melody sekaligus; namun sejak tahun 2019, mereka harus berhadapan di pengadilan karena sengketa merek dagang nama grup, sehingga keenam anggota memecah nama mereka menjadi Wu Chin-ting untuk terus bermusik. Hingga pada tahun 2022 Lin Wei-che menyatakan bahwa "saatnya untuk melepaskan", dan pada tahun 2023 di hadapan dua puluh ribu penonton di Taipei Arena, Wu Qing-feng akhirnya meneriakkan kembali, "Kami adalah Sodagreen".'
 date: 2026-06-09
 category: 'Music'
 tags:
   [
     'Sodagreen',
-    'Yutingti',
-    'Wu Qingfeng',
+    'Wu Chin-ting',
+    'Wu Qing-feng',
     'Musik Taiwan',
     'Hak Cipta',
-    'Proyek Weiva',
+    'Proyek Wawa',
     'Lin Wei-che',
   ]
 subcategory: '獨立與搖滾'
@@ -25,483 +25,487 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
 viewpointFormed: true
 translatedFrom: 'Music/蘇打綠.md'
-sourceCommitSha: 'ac048ecf8'
-sourceContentHash: 'sha256:9cf99b2480b3617d'
+sourceCommitSha: '14d15e8c3d'
+sourceContentHash: 'sha256:0b7436a5f5ecebd9'
 sourceBodyHash: 'sha256:343b0b4aed90195f'
-translatedAt: '2026-09-25T21:28:34.485338+00:00'
+translatedAt: '2026-12-05T11:00:47.755949+00:00'
 ---
 
-# Soda Green: Mereka Baru Tahu Setelah Dua Puluh Tahun Bahwa Nama Mereka Juga Harus Disengketakan
+# Sodagreen: Mereka Menghabiskan Dua Puluh Tahun Baru Menyadari Bahwa Nama Mereka Sendiri Pun Harus Digugat
 
-> **Ringkasan 30 Detik:** Pada Mei 2001, empat mahasiswa meraih penghargaan grup paling populer di panggung Golden Melody Festival Universitas Politik Nasional dengan lagu 〈Mengintip〉; grup itu bernama "Soda Green". Dua puluh dua tahun kemudian, di Taipei Arena, vokalis Wu Qingfeng menarik napas dalam-dalam dan berteriak "Kami adalah 'Soda Green'!", menandai berakhirnya perang hukum yang berlangsung selama empat tahun[^1]. Di antaranya ada _The Fourth Trilogy_ Weiwa yang berkeliling London, Beijing, Berlin, dan Taitung; kemenangan lima penghargaan dari Golden Melody ke-27 《Winter Unfinished》[^2]; encore terakhir di Liberty Square dengan 20.000 orang pada tahun 2017[^3]; serta serangkaian kloning "Fish Thread", gugatan merek dagang, penuntutan pidana, dan lima kekalahan berturut-turut dari Lin Weizhe setelah tahun 2019[^4]. Artikel ini adalah kisah dua puluh tahun grup ini bergerak dari klub mahasiswa ke pengadilan, dan dari pengadilan kembali ke Taipei Arena.
+> **Ringkasan 30 Detik:** Pada Mei 2001, di panggung Golden Melody Awards NCCU, empat mahasiswa memenangkan penghargaan grup paling populer dengan lagu 〈Peep〉; grup itu bernama "Sodagreen". Dua puluh dua tahun kemudian di Taipei Arena, vokalis Wu Qing-feng menarik napas dalam-dalam dan berseru, "Kami adalah 'Sodagreen'!", sebuah pernyataan yang menandai berakhirnya perang hukum selama empat tahun[^1]. Di tengah perjalanan ini, terdapat Vivaldi Quartet yang berkelana ke London, Beijing, Berlin, hingga Taitung; terdapat album 《Winter Unfinished》 yang menyapu bersih lima penghargaan di Golden Melody Awards ke-27[^2]; terdapat encore terakhir dengan dua puluh ribu orang yang bernyanyi bersama di Plaza Kebebasan pada tahun 2017[^3]; dan juga rangkaian kemunculan "Yuding-si", gugatan merek dagang, tuntutan pidana, serta lima kekalahan beruntun Lin Wei-che setelah tahun 2019[^4]. Artikel ini mengisahkan dua puluh tahun perjalanan grup musik ini dari sebuah klub mahasiswa menuju ruang pengadilan, dan kembali dari ruang pengadilan ke panggung Taipei Arena.
 
-Pada Mei 2001, di Gymnasium Universitas Politik Nasional. Di panggung final Golden Melody Festival Universitas Politik Nasional ke-18, empat mahasiswa berdiri bersama. Vokalis Wu Qingfeng, mahasiswa tingkat satu jurusan Sastra Tionghoa. Bassis Hsieh Xinyi, jurusan Manajemen Bisnis. Drummer Shi Junwei, jurusan Sosiologi; dan gitaris "Xing Ge" adalah teman SMA Qingfeng[^5]. Nama mereka adalah "Soda Green", dan pada hari itu mereka memenangkan penghargaan grup paling populer dengan lagu 〈Mengintip〉[^5].
+Mei 2001, Gimnasium Universitas Nasional Politik (NCCU). Di atas panggung final Golden Melody Awards NCCU ke-18, empat mahasiswa berdiri bersama. Vokalis Wu Qing-feng, mahasiswa tahun pertama jurusan Sastra Tionghoa. Pemain bass Hsieh Hsin-yi, jurusan Manajemen Bisnis. Pemain drum Shi Chun-wei, jurusan Sosiologi; dan pemain gitar "Xin-ge" adalah teman SMA Qing-feng[^5]. Nama mereka adalah "Sodagreen", dan hari itu mereka memenangkan penghargaan grup paling populer dengan lagu 〈Peep〉[^5].
 
-Tidak ada yang menyangka bahwa dua puluh dua tahun kemudian, ketika vokalis berteriak di panggung Taipei Arena, "Kami adalah 'Soda Green'!", ia sedang mengumumkan berakhirnya perang hukum yang berlangsung selama empat tahun[^1].
+Tidak ada yang menyangka bahwa dua puluh dua tahun kemudian, ketika sang vokalis meneriakkan kalimat "Kami adalah 'Sodagreen'!" di panggung Taipei Arena, ia sedang mengumumkan berakhirnya perang hukum yang berlangsung selama empat tahun[^1].
 
-Itu adalah kurva dua puluh tahun sebuah grup musik bergerak dari klub mahasiswa ke pengadilan, dan dari pengadilan kembali ke Taipei Arena.
+Itu adalah sebuah busur perjalanan dua puluh tahun bagi sebuah grup musik: dari klub mahasiswa menuju ruang pengadilan, dan dari ruang pengadilan kembali ke panggung Taipei Arena.
 
-## 「窺」: Band yang Meraih Juara Pertama di Golden Melody Awards Universitas Politik
+---
 
-Golden Melody Awards ke-18 diselenggarakan pada tahun 2001. Tempatnya adalah Gymnasium Universitas Politik, dan penyelenggaraannya dilakukan oleh Departemen Kurikulum Universitas Politik bersama klub mahasiswa[^6]. Golden Melody memiliki tempat tersendiri dalam sejarah kompetisi musik kampus Taiwan: ia sejajar dengan Taipei Cup dari National Taiwan University (NTU) dan Fu Jen Star dari National Cheng Kung University (NCKU) sebagai tiga penghargaan musik kampus utama di Taiwan. Sejak diselenggarakan pada tahun 1984 hingga 2026, acara ini telah mencapai empat puluh edisi. Pada masa-masa awal, ia merupakan sisa dari tren lagu rakyat; sekitar tahun 2000, ia bertransformasi menjadi inkubator band independen: grup seperti Chen Qizhen, Nuomi Tuan, Ziran Juan, dan Soda Green mulai dikenal di kancah musik melalui kompetisi ini[^6].
+## 「Kui」: Juara Kategori Band pada Golden Melody Awards NCCU
 
-Keempat anggota awal yang membentuk band harus menyajikan satu karya untuk mengikuti kompetisi. Wu Qingfeng menampilkan lagu 〈窺〉 (Kūi) yang ia tulis saat masih kelas tiga SMA. Asal usul lagu ini bahkan lebih tua dari kompetisinya: pada tahun 1999, di bawah "Tianyun Award" di sekolah menengah atas NTU, Wu Qingfeng memenangkan juara dengan 〈窺〉[^7]. Saat itu ia berusia tujuh belas tahun.
+Edisi ke-18 Golden Melody Awards NCCU adalah penyelenggaraan tahun 2001. Lokasinya berada di Gimnasium NCCU, yang diselenggarakan secara kolaboratif oleh Departemen Instruksi Kurikuler NCCU dan organisasi mahasiswa[^6]. Golden Melody Awards memiliki posisi khusus dalam sejarah kompetisi menyanyi di kampus-kampus Taiwan: ia sejajar dengan Shida Cup dari Normal University dan Furen Star dari Fu Jen Catholic University sebagai tiga penghargaan musik kampus terbesar di Taiwan. Kompetisi ini telah berlangsung selama empat puluh edisi, dari tahun 1984 hingga 2026. Pada masa awal, kompetisi ini merupakan sisa-sisa semangat era lagu rakyat (minge), namun sekitar tahun 2000, ia bertransformasi menjadi inkubator bagi band indie: grup seperti Chen Chien-chan, Nuomi, Natural捲 (Natural Roll), dan Sodagreen semuanya dikenal oleh industri musik melalui panggung kompetisi ini[^6].
 
-Pada hari final Golden Melody Awards, mereka membawakan 〈窺〉. Mereka berhasil meraih penghargaan Popularitas Terbaik untuk Grup Band[^5][^7].
+Empat mahasiswa yang pertama kali membentuk band harus memiliki satu karya untuk mengikuti kompetisi. Wu Qing-feng mengeluarkan lagu 〈Kui〉 yang ia tulis saat kelas tiga SMA. Asal-usul lagu ini bahkan lebih awal daripada kompetisi itu sendiri: pada tahun 1999, dalam kategori kreasi "Tianyun Award" di SMA Affiliated to National Taiwan Normal University, Wu Qing-feng memenangkan juara pertama dengan lagu 〈Kui〉[^7]. Saat itu ia berusia tujuh belas tahun.
 
-Kata "Soda" dalam nama Soda Green diusulkan oleh drummer Shi Junwei: kesan segar seperti gelembung yang menyegarkan[^8]. Sementara "Green" adalah warna favorit Wu Qingfeng. Nama band pun terbentuk seperti itu, tanpa latar belakang cerita yang mendalam. Dalam wawancara selanjutnya, mereka juga mengaku bahwa nama tersebut hanyalah mudah diucapkan dan diingat[^8].
+Pada hari final Golden Melody Awards, mereka menyanyikan 〈Kui〉. Mereka berhasil membawa pulang penghargaan popularitas terbaik untuk kategori band[^5][^7].
 
-> 💡 **Tahukah Anda?** Dibandingkan dengan banyak nama band yang dirancang secara konseptual, tiga kata "Soda Green" adalah gabungan dari preferensi dua anggota—satu menyarankan rasa, satu lagi menyarankan warna. Nama band tersebut tidak memiliki makna mendalam, malah menjadikannya wadah yang mudah diinterpretasikan dan ditambahkan berbagai makna. Dua puluh tahun kemudian, ketika nama ini masuk ke pengadilan merek dagang, tidak ada yang memperdebatkan "apa arti asli" dari tiga kata tersebut—yang diperdebatkan adalah "siapa yang mendaftarkannya lebih dulu."
+Kata "Soda" dalam Sodagreen diusulkan oleh sang drummer, Shi Jun-wei: menggambarkan sensasi kesegaran gelembung yang melegakan[^8]. Sedangkan "Green" adalah warna favorit Wu Qing-feng. Nama band terbentuk begitu saja tanpa ada kiasan mendalam. Dalam wawancara di kemudian hari, mereka juga mengakui bahwa nama itu dipilih hanya karena enak didengar dan mudah diingat[^8].
 
-Dari Mei 2001 hingga Maret 2003, selama hampir dua tahun, Soda Green mengalami ketidakstabilan. Selama periode itu, ada tiga gitaris yang berganti: Yan Ting, Xiao Wei, dan Hong Ru[^5]. Pergantian anggota dalam band mahasiswa adalah hal yang sangat umum di kancah musik kampus: ritme kehidupan para anggota—kuliah, magang, purna tugas, lintas universitas—seringkali menguji kelangsungan sebuah band.
+> 💡 **Tahukah Anda?** Dibandingkan dengan banyak nama band yang sengaja dirancang dengan konsep tertentu, tiga kata "Sodagreen" adalah gabungan dari preferensi dua anggota—satu mengusulkan rasa, satu mengusulkan warna. Nama band ini tidak memiliki makna filosofis, namun justru hal inilah yang membuatnya menjadi wadah yang mudah diinterpretasikan secara beragam di kemudian hari. Dua puluh tahun kemudian, ketika nama ini masuk ke pengadilan merek dagang, tidak ada yang memperdebatkan "apa arti asli dari tiga kata ini"—yang diperdebatkan adalah "siapa yang mendaftarkannya lebih dulu".
 
-Lintasan akademis Wu Qingfeng sendiri: setelah lulus dari sekolah menengah atas NTU, pada tahun 2000 ia masuk ke Departemen Bahasa Mandarin di National Cheng Kung University (NCKU) melalui seleksi khusus[^9]. Wiki arsip NCKU: wiki sejarah kampus yang dibangun oleh perpustakaan universitas ini mencatat rekam jejak penerimaan mahasiswa melalui seleksi tersebut. Selama kuliah, ia tidak hanya berada di Departemen Bahasa Mandarin; ia juga pernah terlibat dalam radio, paduan suara, dan desain piringan hitam. Citra awal Soda Green berbeda dari narasi "lagu rakyat kampus NCKU"; ia lebih dekat dengan gelombang band independen yang muncul di kampus-kampus Taiwan pada akhir 90-an hingga awal 2000-an: mungkin tidak selalu ada label rekaman, mungkin tidak selalu ada studio, tetapi setiap kampus memiliki sebuah grup band, dan setiap grup bereksplorasi di panggung kompetisi kampus.
+Dari Mei 2001 hingga Maret 2003, selama hampir dua tahun, kondisi Sodagreen tidak stabil. Di tengah periode tersebut, gitaris mereka berganti sebanyak tiga kali: Yan-ting, Xiao-wei, dan Hong-ru[^5]. Band mahasiswa dengan anggota yang sering berganti adalah hal yang sangat lumrah di lingkungan musik kampus: ritme kehidupan anggota seperti kuliah, magang, wajib militer, hingga perpindahan antar kampus sering kali menarik dan menguji keberlangsungan sebuah band.
 
-She Xinyi adalah salah satu teman pertama Wu Qingfeng yang ia temui di NCKU. Ia mengambil jurusan Manajemen Bisnis dan merupakan junior dari Shi Junwei di tim renang NCKU: ini adalah era koneksi komunitas kampus yang berlapis, jalur pembentukan band biasanya adalah sekelompok orang yang terhubung dari satu kegiatan klub ke kegiatan klub lain lalu membentuk grup, sangat berbeda dengan jalur profesional "kebutuhan musik dulu baru mencari anggota"[^5].
+Jejak akademis Wu Qing-feng sendiri: setelah lulus dari SMA Affiliated to National Taiwan Normal University, ia masuk ke Departemen Bahasa Mandarin di National Political Science University (NCCU) melalui jalur rekomendasi pada tahun 2000[^9]. Menurut NCCU Memory Network—wiki sejarah universitas yang dibangun oleh Perpustakaan NCCU—catatan penerimaan melalui jalur rekomendasi ini tetap tersimpan. Selama masa kuliah, ia tidak hanya berdiam di Departemen Bahasa Mandarin; ia juga mencoba berbagai hal mulai dari radio, paduan suara, hingga desain rekaman. Citra awal Sodagreen berbeda dengan konteks "lagu rakyat kampus NCCU"; mereka lebih mendekati gelombang kemunculan band indie di kampus Universitas Taiwan pada akhir 90-an hingga awal 2000-an: label musik mungkin belum ada, studio mungkin belum tersedia, tetapi setiap kampus memiliki satu grup band, dan setiap grup band sedang meraba jalan mereka di panggung kompetisi kampus.
 
-Maret 2003 adalah tonggak penting dalam sejarah Soda Green. Pada bulan itu, tiga anggota baru bergabung secara bertahap: He Jingyang (dari Program Pascasarjana Administrasi Publik NCKU, gitar akustik, kemudian menjadi pemimpin band dengan nama panggilan Afu), Liu Jiakai (dari Departemen Psikologi NCKU, gitar elektrik), dan Gong Yuqi (magister dari National University of the Arts, piano dan cello, dengan nama panggilan Agong)[^5][^10]. Dengan empat anggota awal ditambah ketiga orang ini, formasi enam anggota Soda Green terbentuk.
+Hsieh Hsin-yi adalah salah satu dari kelompok teman pertama yang dikenal Wu Qing-feng di NCCU. Ia mengambil jurusan Manajemen Bisnis, dan ia merupakan junior atau senior dari Shi Jun-wei di tim renang NCCU: ini adalah era di mana komunitas kampus saling terhubung secara berlapis; jalur pembentukan sebuah band biasanya berasal dari sekelompok orang yang sama yang terhubung dari satu kegiatan organisasi ke organisasi lainnya lalu membentuk band, sangat berbeda dengan jalur profesional di mana "industri musik mencari orang berdasarkan kebutuhan"[^5].
 
-Namun, ada sedikit perbedaan sumber sejarah di sini. Wikipedia bahasa Mandarin mencatat tanggal bergabungnya He Jingyang pada Maret 2003, tetapi He Jingyang sendiri pernah mengatakan dalam wawancara Yahoo setelahnya bahwa ia baru bergabung "pada hari ulang tahunnya di tahun 2004 ketika Qingfeng mengirim pesan kepadanya"[^10]. Kedua versi tersebut berbeda satu tahun, dan hingga kini belum ada otoritas yang menyatukan perbedaan ini. Perbedaan ingatan mengenai tanggal masuknya seorang anggota sebanyak itu mungkin mencerminkan satu hal: pada periode itu, "Soda Green" adalah nama yang cair, bukan formasi tetap; siapa yang dianggap anggota resmi, dan siapa yang datang untuk pertunjukan tertentu, batasannya kabur.
+Maret 2003 merupakan titik penting dalam sejarah Sodagreen. Pada bulan ini, tiga anggota baru bergabung secara berturut-turut: He Jing-yang (Pascasarjana Administrasi Publik NCCU, gitar akustik, yang kemudian menjadi pemimpin band dengan nama panggilan A-fu), Liu Chia-kai (Departemen Psikologi NCCU, gitar elektrik), dan Kung Yu-chi (Program Magister Studi Musik di Universitas Seni Taipei, piano dan viola, dengan nama panggilan A-kung)[^5][^10]. Dengan tambahan tiga orang ini ke dalam empat anggota asli, formasi enam orang Sodagreen pun terbentuk.
 
-> 📝 **Catatan Kurator**: Keenam anggota tersebar di Departemen Bahasa Mandarin, Manajemen Bisnis, Sosiologi, Program Pascasarjana Administrasi Publik, Psikologi, dan National University of the Arts—lima departemen dan dua universitas. Kombinasi disiplin ilmu yang beragam ini kemudian diperkuat dalam proyek Weiwade: sebuah band berani beralih dari lagu rakyat ke rock, melintasi musik klasik Tiongkok (Guokue), hingga orkestra megah; hal ini mungkin terkait dengan fakta bahwa keenam pembentuknya memiliki latar belakang sosiologi, musik, administrasi publik, dan psikologi. Kata "band" sering diasosiasikan dengan "sekumpulan mahasiswa jurusan musik," tetapi Soda Green adalah contoh kebalikannya sejak awal.
+Namun, terdapat sedikit perbedaan dalam catatan sejarah. Wikipedia bahasa Mandarin mencatat waktu bergabungnya He Jing-yang adalah Maret 2003, tetapi He Jing-yang sendiri dalam wawancara Yahoo di kemudian hari pernah mengatakan bahwa ia baru bergabung setelah "menerima pesan dari Qing-feng pada hari ulang tahunnya di tahun 2004"[^10]. Kedua versi ini berselisih satu tahun, dan hingga kini belum ada pernyataan otoritatif yang menyatukan perbedaan ini. Perbedaan ingatan yang begitu besar mengenai tanggal masuk seorang anggota mungkin mencerminkan satu hal: pada masa itu, "Sodagreen" adalah sebuah nama yang cair dan bukan formasi yang tetap; batas antara siapa yang dianggap anggota resmi dan siapa yang hanya datang untuk membantu satu pertunjukan adalah kabur.
 
-## Jurusan Sastra Tionghoa, Manajemen Bisnis, Ilmu Sosial, dan Fakultas Musik Beida
+> 📝 **Catatan Kurator**: Keenam anggota tersebar di Departemen Bahasa Mandarin, Manajemen Bisnis, Sosiologi, Pascasarjana Administrasi Publik, Psikologi, dan Pascasarjana Studi Musik Universitas Seni Taipei—lima departemen/program studi dari dua universitas. Kombinasi multidisiplin ini akan terlihat lebih nyata dalam Proyek Vivaldi di kemudian hari: sebuah band yang berani melompat dari folk ke rock, ke musik tradisional Tionghoa, hingga ke musik klasik yang megah, mungkin tidak lepas hubungannya dengan fakta bahwa enam orang pembentuknya terdiri dari mereka yang belajar sosiologi, studi musik, administrasi publik, dan psikologi. Kata "band" sering dibayangkan sebagai "sekelompok mahasiswa jurusan musik", namun Sodagreen sejak awal adalah pengecualian.
 
-Jika kita melihat latar belakang akademis keenam anggota band secara terpisah, akan muncul gambaran yang menarik:
+---
 
-**Wu Qingfeng** (Vokal Utama, Penulis Lagu), lahir pada 30 Agustus 1982, berasal dari Kaohsiung. Ia lulus dari Sekolah Menengah Atas Afiliasi Universitas National Taiwan, kemudian melanjutkan studi selama setahun di University of Birmingham, Inggris, sejak tahun 2004. Sejak memenangkan penghargaan _High School Heavenly Rhyme_ untuk 〈Mengintip〉, kepadatan lirik dan komposisi yang ia tulis jauh melebihi vokalis band rock pada umumnya[^9].
+## Departemen Sastra Tionghoa, Manajemen Bisnis, Sosiologi, dan Pascasarjana Musik TNUA
 
-**She Xinyi** (Bass), lahir pada 16 April 1982, dari jurusan Manajemen Bisnis Universitas National Taiwan. Ia adalah salah satu dari empat pendiri Suadalu Green, dan dalam banyak wawancara ia diposisikan sebagai "manajer rumah tangga band"—mengurus administrasi, mengelola waktu, dan mengoordinasikan komunikasi.
+Jika kita melihat latar belakang akademis keenam anggota ini, akan muncul sebuah pola yang menarik:
 
-**Shi Junwei** (Drum), lahir pada 26 Agustus 1979, dari jurusan Sosiologi Universitas National Taiwan. Yamaha mencantumkannya di halaman artis Taiwan, menjadikannya salah satu dari sedikit anggota band Taiwan yang memiliki hubungan sponsor dengan merek peralatan internasional[^11]. Kata "Soda" adalah usulan darinya.
+**Wu Qing-feng** (vokalis, penulis lagu), lahir pada 30 Agustus 1982, berasal dari Kaohsiung, lulusan SMAS Affiliated Senior High School of NTNU, dan merupakan mahasiswa Departemen Sastra Tionghoa di NCCU. Sejak tahun 2004, ia sempat menempuh studi selama satu tahun di University of Birmingham, Inggris. Dimulai dari kemenangannya dalam kompetisi Tianyun di masa SMA melalui lagu 〈窥〉 (Peek), kepadatan karya lirik dan musik yang ia tulis jauh lebih tinggi dibandingkan vokalis band rock pada umumnya[^9].
 
-**He Jingyang** (Gitar Akustik, Pemimpin Band), lahir pada 4 April 1982, dari Institut Administrasi Publik Universitas National Taiwan. Ia kemudian menjabat sebagai pemimpin band Suadalu Green.
+**Hsieh Hsin-yi** (bas), lahir pada 16 April 1982, Departemen Manajemen Bisnis NCCU. Ia adalah salah satu dari empat pendiri Sodagreen, yang dalam banyak wawancara kemudian diposisikan sebagai "ketua urusan rumah tangga band"—mengelola administrasi, waktu, dan komunikasi.
 
-**Liu Jiakai** (Gitar Elektrik), lahir pada 5 Februari 1982, dari jurusan Psikologi Universitas National Taiwan.
+**Shi Chun-wei** (drum), lahir pada 26 Agustus 1979, Departemen Sosiologi NCCU. Yamaha mencantumkannya dalam halaman artis Taiwan, menjadikannya salah satu dari sedikit pemain drum band Taiwan yang memiliki hubungan endorsement dengan merek peralatan internasional[^11]. Istilah "Sodagreen" (Soda) adalah usulannya.
 
-**Gong Yuqi** (Piano, Cello), lahir pada 16 Desember 1980, lulusan program magister di Fakultas Musik Beida: ia adalah satu-satunya anggota Suadalu Green dengan latar belakang pendidikan musik formal. Ia juga yang menyelesaikan partitur simfoni untuk proyek Weva di 《Musim Dingin Belum Selesai》 sendirian selama tiga bulan[^12].
+**Ho Ching-yang** (gitar akustik, pemimpin band), lahir pada 4 April 1982, Pascasarjana Administrasi Publik NCCU. Ia kemudian menjabat sebagai pemimpin band Sodagreen.
 
-Jika kita sejajarkan jurusan keenam orang tersebut: Sastra Tionghoa, Manajemen Bisnis, Ilmu Sosial, Administrasi Publik, Psikologi, dan Musik. Tiga jurusan berada dalam ranah manajemen dan kebijakan, dua di ranah humaniora sosial, dan satu di bidang musik. Kombinasi ini tidak dapat disebut "tipikal" jika dilihat pada band indie mana pun.
+**Liu Chia-kai** (gitar elektrik), lahir pada 5 Februari 1982, Departemen Psikologi NCCU.
 
-Kisah pembentukan band ini cenderung diremehkan pada tingkat ini. Kerangka penulisan yang umum untuk band indie Taiwan adalah "sekumpulan mahasiswa pecinta musik berkumpul"—tetapi titik awal kelompok Suadalu Green adalah di kampus Universitas National Taiwan, pada periode waktu yang sama, saling mengenal, dan seseorang mengusulkan untuk mendaftar kompetisi kampus. Kompetisi kampus adalah motivasi pertama; karya-karya baru muncul belakangan.
+**Kung Yu-chi** (piano, viola), lahir pada 16 Desember 1980, program Magister di Pascasarjana Musik TNUA: satu-satunya anggota Sodagreen yang memiliki latar belakang pendidikan musik formal. Dialah orang yang kemudian mengurung diri selama tiga bulan untuk menyelesaikan skor simfoni bagi 70 orang dalam proyek Vivaldi 《冬 未了》 (Winter Unfinished) sendirian[^12].
 
-Perbedaan urutan ini terlihat kecil, tetapi memengaruhi keseluruhan cerita selanjutnya. Sebuah band yang berawal dari kompetisi kampus berbeda dengan band yang berawal dari rekaman demo. Keduanya memiliki cara ketergantungan pada industri musik yang berbeda. Yang pertama terbiasa dengan _loop_ "tampil panggung dan didengar"; sementara yang kedua terbiasa dengan _loop_ "masuk studio rekaman dan berkolaborasi dengan produser". Ketika Suadalu Green kemudian direkrut oleh Lin Weizhe untuk masuk ke arus utama, mereka sudah melatih aksi "tampil panggung dan didengar" selama dua hingga tiga tahun: itu adalah naluri yang tidak ada dalam demo.
+Jika kita menyandingkan disiplin ilmu keenam orang ini: Sastra Tionghoa, Manajemen Bisnis, Sosiologi, Administrasi Publik, Psikologi, dan Musik. Tiga departemen berada di bidang manajemen dan kebijakan, dua departemen di bidang humaniora dan sosial, dan satu di bidang musik. Kombinasi ini tidak bisa dianggap "tipikal" jika dibandingkan dengan band indie mana pun.
 
-## "Hanya Grup Ini": Panggung Rock Festival Laut Gongliao yang Mengguncang
+Cerita tentang pembentukan band sering kali diremehkan pada level ini. Kerangka penulisan umum untuk band indie Taiwan adalah "sekelompok mahasiswa yang mencintai musik berkumpul menjadi satu"—tetapi titik awal kelompok Sodagreen ini adalah berada di kampus NCCU pada periode waktu yang sama, saling mengenal, dan seseorang mengusulkan untuk mendaftar kompetisi kampus. Kompetisi kampus adalah motivasi pertama, sedangkan karya musik justru datang kemudian.
 
-![Penampilan langsung Soda Green di The Wall Taipei pada 12 Maret 2008, dengan vokalis utama Wu Qingfeng dan lima anggota band](/article-images/music/sodagreen-the-wall-2008.webp)
-_12 Maret 2008, Soda Green tampil live di The Wall Taipei. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodagreen-20080312TheWall.jpg)._
+Perbedaan urutan ini tampak kecil, tetapi akan memengaruhi seluruh cerita selanjutnya. Sebuah band yang berangkat dari kompetisi kampus memiliki cara ketergantungan terhadap industri musik yang berbeda dengan band yang berangkat dari demo rekaman. Yang pertama terbiasa dengan siklus "naik panggung, didengar"; yang kedua terbiasa dengan siklus "masuk studio, berkolaborasi dengan produser". Ketika Sodagreen kemudian diambil oleh Lin Wei-che untuk masuk ke arus utama (mainstream), mereka telah melatih tindakan "naik panggung dan didengar" selama dua hingga tiga tahun: itu adalah sebuah insting yang tidak ada di dalam demo.
 
-Pada Juli 2003, di Pantai Fuklong, Kota Gongliao, New Taipei. Festival Musik Laut ke-4.
+## 「Inilah Grup Tersebut」: Panggung Rock Gelombang Panas di Konser Laut Gongliao
 
-Saat itu, Soda Green masih merupakan grup mahasiswa tanpa album. Mereka mendaftar untuk panggung "Heat Wave Rock" di festival tersebut: panggung ini bukan tingkat yang sama dengan panggung utama festival; Heat Wave Rock adalah panggung kecil, digunakan untuk pertunjukan kampus dan independen [^5]. Festival tersebut adalah salah satu bagian dari tur pembubaran "Summer Print": sebelumnya mereka telah tampil di Ximending, Utopia Tainan, markas rahasia ATT Kaohsiung, Lao Nu Taichung, dan Pameran Universitas Taipei [^5]. Tur standar untuk grup mahasiswa yang tampil di berbagai panggung kecil di seluruh Taiwan tidak ada yang istimewa.
+![12 Maret 2008, penampilan live Sodagreen di The Wall Gongguan, Taipei, vokalis Wu Qing-feng bersama lima anggota lainnya di atas panggung](/article-images/music/sodagreen-the-wall-2008.webp)
+_12 Maret 2008, Sodagreen tampil live di The Wall Gongguan, Taipei. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodagreen-20080312TheWall.jpg)._
 
-Namun, pada hari itu, ada seseorang di penonton bernama Lin Weizhe.
+Juli 2003, Pantai Fulong di Distrik Gongliao, New Taipei City. Festival Musik Laut edisi keempat.
 
-Lin Weizhe adalah seorang produser senior di kancah musik Taiwan saat itu. Di masa muda ia pernah menjadi vokalis utama band Baboo, dan sejak tahun 1990-an ia beralih ke belakang layar, mengerjakan produksi untuk Chen Shanni, Yang Naiwen, Chen Qizhen, dan Soda Green [^13]. Di bawah panggung kecil Heat Wave Rock di Festival Laut Gongliao, ia mendengar suara Wu Qingfeng.
+Saat itu, Sodagreen masih merupakan sebuah band mahasiswa tanpa album. Mereka mendaftar untuk panggung 「Rock Gelombang Panas」 (Heatwave Rock) di festival tersebut: panggung ini tidak berada pada level yang sama dengan panggung utama festival laut; Heatwave Rock adalah panggung kecil yang diperuntukkan bagi penampilan band kampus dan band independen[^5]. Pada festival kali itu, mereka sedang menjalani salah satu jadwal tur perpisahan 「Musim Panas yang Tercetak」: sebelumnya mereka telah berkeliling ke Ximending, Tainan Utopia, Kaohsiung ATT Secret Base, Taichung Liven, dan Expo Universitas Taipei[^5]. Sebuah tur standar bagi band mahasiswa yang berkeliling ke berbagai lokasi kecil di seluruh Taiwan, tidak ada yang istimewa.
 
-Kemudian dalam wawancara dengan Weekly Today, ia menggambarkan penilaian saat itu dengan satu kalimat:
+Namun, pada hari itu, ada seseorang di bawah panggung bernama Lin Wei-che.
 
-> "Hanya grup ini." [^13]
+Lin Wei-che saat itu sudah menjadi produser senior di industri musik Taiwan. Di masa mudanya, ia adalah vokalis band Baboo, dan pada tahun 1990-an beralih ke peran di balik layar, memproduseri artis seperti Sandee Chan, Pinning Yang, Cheer Chen, dan Sodagreen[^13]. Di bawah panggung kecil Heatwave Rock dalam Festival Musik Laut Gongliao tersebut, ia mendengar suara Wu Qing-feng.
 
-Momen ini kemudian sering dikutip, tetapi detail di sekitarnya sering disederhanakan. Konteks yang lebih akurat adalah sebagai berikut: orang-orang di kancah musik pada saat itu yang pernah mendengar demo Wu Qingfeng memiliki reaksi yang sangat beragam terhadap suara tersebut. Beberapa merasa "tidak maskulin dan tidak feminin," sementara yang lain menganggapnya unik. Lin Weizhe kemudian mengubah kontroversi ini menjadi kata yang lebih hangat: "berubah-ubah antara maskulin dan feminin" (忽男忽女) — yang ditulis dalam materi album Soda Green [^14]. Karakter "hū" jauh lebih lembut daripada "bù."
+Belakangan, dalam sebuah wawancara dengan _Next Magazine_, ia menggunakan satu kalimat untuk mendeskripsikan penilaiannya saat itu:
 
-Lin Weizhe tidak langsung menerima suara itu sepenuhnya. Dalam wawancara selanjutnya, ia pernah mengenang bahwa ketika pertama kali mendengar suara Wu Qingfeng, ia sebenarnya merasa sedikit jijik, tetapi tubuhnya lebih jujur daripada hatinya: setelah mendengarkan lagu itu sampai selesai, barulah ia menyadari dirinya telah tersedot masuk. Sumber asli dari bagian ini telah dicari berulang kali di internet dan hanya dapat ditemukan dalam versi turunan; oleh karena itu, artikel ini menggunakannya sebagai konteks latar belakang, bukan kutipan langsung.
+> 「Inilah grup tersebut.」[^13]
 
-Lin Weizhe memutuskan untuk menandatangani Soda Green, memasukkan mereka ke bawah label independennya sendiri, "Lin Weizhe Music Company." Makna keputusan ini tidak kentara pada saat itu, tetapi hal itu akan menentukan hubungan Soda Green dengan pasar arus utama selama lebih dari sepuluh tahun: dan dua puluh tahun kemudian, keputusan ini akan kembali menantang semua orang dalam bentuk yang berbeda.
+Momen ini kemudian dikutip berulang kali, namun detail di sekitarnya sering kali disederhanakan. Konteks yang lebih akurat adalah sebagai berikut: pada saat itu, reaksi orang-orang di industri musik yang telah mendengar demo Wu Qing-feng terhadap suaranya sangat terbelah. Ada yang merasa suaranya 「tidak laki-laki dan tidak perempuan」, ada pula yang menganggapnya unik. Lin Wei-che kemudian mengubah perdebatan ini menjadi istilah yang lebih hangat: 「antara laki-laki dan perempuan」 (忽男忽女)—yang dituliskan dalam materi promosi album Sodagreen[^14]. Kata 「忽」 (tiba-tiba/antara) terasa jauh lebih lembut daripada kata 「不」 (tidak).
 
-Pada 30 Mei 2004, Soda Green merilis musik secara resmi untuk pertama kalinya di konser "School Rock" yang diadakan oleh National Cheng Kung University [^15]. Chen Shanni dan Chen Qizhen juga tampil bersama mereka: kedua wanita ini adalah perwakilan vokal indie Taiwan saat itu, dan penampilan Soda Green bersama mereka sama dengan diperkenalkan secara resmi ke dalam lingkaran tersebut. Yang dirilis adalah single dari dua lagu, diterbitkan oleh Lin Weizhe Music Company, menjadikannya CD komersial pertama Soda Green sejak pembentukan band. Lin Weizhe Music Company kemudian menamai 30 Mei sebagai "Hari Soda Green"—tanggal ini berlanjut hingga pernyataan pada tahun 2022 ketika Lin Weizhe menyerahkan merek dagang di FB, dan ia memilih tanggal 30 Mei [^16].
+Lin Wei-che tidak langsung menerima suara tersebut sepenuhnya dalam satu kali dengar. Dalam wawancara di kemudian hari, ia mengenang bahwa saat pertama kali mendengar suara Wu Qing-feng, sebenarnya ada sedikit rasa keberatan di hatinya, namun tubuhnya lebih jujur daripada hatinya: tubuhnya mendengarkan lagu itu sampai selesai, barulah ia menyadari bahwa dirinya telah tersedot ke dalamnya. Sumber asli dari pernyataan ini telah berpindah-pindah melalui pencarian internet, dan versi lengkapnya hanya dapat ditemukan dalam kutipan sekunder: oleh karena itu, artikel ini menjadikannya sebagai konteks latar belakang dan bukan kutipan langsung.
 
-Pada 3 September 2005, Soda Green merilis album berjudul sama, _Soda Green_. Diproduksi oleh Lin Weizhe Music Company, dengan Lin Weizhe sebagai produser, berisi 11 lagu selama 53 menit 40 detik [^17]. Pra-pemesanan menyertakan majalah kecil _sodazine 1_: ini adalah tradisi unik Soda Green di masa awal; setiap album dilengkapi dengan majalah kecil yang dikompilasi oleh anggota band sendiri, berisi lirik, latar belakang penulisan, foto, dan catatan pribadi. Seri majalah kecil ini kemudian menjadi bagian dari koleksi penggemar.
+Lin Wei-che memutuskan untuk mengontrak Sodagreen dan memasukkan mereka ke bawah label independen miliknya, 「Lin Wei-che Music 社」. Signifikansi dari keputusan ini tidak terlihat mencolok pada saat itu, namun hal tersebut akan menentukan hubungan Sodagreen dengan pasar arus utama selama lebih dari sepuluh tahun berikutnya: serta dua puluh tahun kemudian, keputusan ini akan kembali mempertanyakan semua orang dalam bentuk yang berbeda.
 
-Album pertama masuk nominasi untuk Penghargaan Golden Melody ke-17 untuk Grup Terbaik, meskipun tidak memenangkan penghargaan, namun mendapat perhatian sistem Golden Melody.
+Pada 30 Mei 2004, Sodagreen merilis musik mereka secara resmi untuk pertama kalinya dalam konser 「School Rock」 yang diadakan di Universitas Nanda (NCU)[^15]. Di panggung yang sama juga hadir Sandee Chan dan Cheer Chen: keduanya adalah representasi suara indie wanita Taiwan saat itu. Tampil satu panggung dengan mereka berarti Sodagreen secara resmi diperkenalkan ke dalam lingkaran ini. Yang dirilis adalah single berisi dua lagu, diterbitkan oleh Lin Wei-che Music 社, dan merupakan CD komersial resmi pertama sejak berdirinya Sodagreen. Lin Wei-che Music 社 kemudian menamai tanggal 30 Mei sebagai 「Hari Sodagreen」—tanggal ini terus berlanjut hingga pernyataan Lin Wei-che di FB pada tahun 2022 saat ia melepaskan merek dagangnya, di mana ia juga memilih tanggal 30 Mei[^16].
 
-> 📝 **Catatan Kurator**: Keberadaan label independen "Lin Weizhe Music Company" memiliki makna dalam industri musik indie Taiwan pada saat itu. Pada periode tersebut, grup independen memiliki beberapa jalan untuk bertahan hidup di sistem arus utama: direkrut oleh lima perusahaan rekaman besar, bekerja sama dengan agensi arus utama, atau melakukannya sendiri. "Lin Weizhe Music Company" mengambil variasi dari jalan ketiga: seorang produser senior dengan pengalaman produksi arus utama mendirikan label kecil dan memasukkan grup yang ia sukai ke dalamnya. Jalan ini relatif avant-garde pada saat itu, tetapi juga menanamkan satu masalah: ketika produser adalah pemilik label, pihak kontrak, dan pemegang merek dagang sekaligus, hubungan kekuasaan antara artis dan produser menjadi lebih intim dan kabur daripada "artis vs perusahaan" yang tipikal.
+Pada 3 September 2005, Sodagreen merilis album pertama mereka dengan judul yang sama, 《Sodagreen》. Diproduseri oleh Lin Wei-che Music 社 dengan Lin Wei-che sebagai produser, berisi 11 lagu dengan durasi 53 menit 40 detik[^17]. Pre-order album ini menyertakan sebuah buku berjudul 《Sodazine 1》: sebuah tradisi unik Sodagreen di masa awal, di mana setiap album akan disertai dengan majalah kecil yang disusun sendiri oleh para anggota band, berisi lirik, latar belakang penulisan, foto, dan catatan harian. Seri majalah kecil ini kemudian menjadi bagian dari koleksi para penggemar.
+
+Album pertama tersebut masuk dalam nominasi Best Band pada Golden Melody Awards ke-17; meski tidak menang, mereka mulai mendapat perhatian dari sistem Golden Melody.
+
+> 📝 **Catatan Kurator**: Keberadaan label independen 「Lin Wei-che Music 社」 memiliki makna tersendiri dalam industri musik indie Taiwan saat itu. Pada periode tersebut, ada beberapa jalan bagi band indie untuk bertahan di sistem arus utama: dikontrak oleh salah satu dari lima perusahaan rekaman besar, bekerja sama dengan agensi manajemen arus utama, atau merintis sendiri. 「Lin Wei-che Music 社」 mengambil variasi dari jalan ketiga: seorang produser senior dengan pengalaman produksi arus utama membuka label kecil dan memasukkan band yang ia incar ke dalamnya. Jalan ini relatif progresif pada masanya, namun juga menanamkan sebuah persoalan: ketika produser secara bersamaan menjabat sebagai pemilik label, pihak lawan dalam kontrak, dan pemegang hak merek dagang, maka hubungan kekuasaan antara artis dan produser menjadi lebih intim sekaligus lebih kabur dibandingkan model tipikal 「artis vs perusahaan」.
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/in8NNzwFa-s" title="MV Asli 'Xiao Qing Ge' Soda Green 2006" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/in8NNzwFa-s" title="Sodagreen 〈Little Love Song〉 2006 Original MV" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_〈Xiao Qing Ge〉, lagu utama album *Xiao Yu Zhou* tahun 2006. Wu Qingfeng menyusun lirik dan musik sendirian, diterbitkan oleh Lin Weizhe Music Company, dan kemudian memenangkan Penghargaan Golden Melody ke-18 untuk Komposer Terbaik._
+_〈Little Love Song〉 (小情歌), lagu utama dari album 《Little Universe》 pada Oktober 2006. Lirik dan musik ditulis sepenuhnya oleh Wu Qing-feng, diterbitkan oleh Lin Wei-che Music 社, yang kemudian memenangkan Best Composition pada Golden Melody Awards ke-18 tahun 2007._
 
-## Vivaldi Mengajak Mereka ke London, Beijing, dan Berlin
+---
 
-![Foto konser tur dunia sepuluh tahunan "Auditory and Illusions in the Air" pada tahun 2014 di Small Arena, dengan pencahayaan panggung menampilkan Soda Green](/article-images/music/sodagreen-vivaldi-tour-2014-07.webp)
-_Tiga kali pertunjukan langsung dari tur dunia sepuluh tahunan "Auditory and Illusions in the Air" pada Juli 2014 di Small Arena Taipei. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
+## Vivaldi Membawa Mereka ke London, Beijing, dan Berlin
 
-Pada tanggal 20 Oktober 2006, Soda Green merilis album rekaman kedua mereka, 《Xiao Zhou》[^18]. Dua titik penting dalam album tersebut adalah lagu utama dengan judul yang sama dan 〈Xiao Qing Ge〉. Lirik dan musik 〈Xiao Qing Ge〉 sepenuhnya dikerjakan oleh Wu Qingfeng; melodi yang jernih dan lirik yang sehari-hari menjadikan lagu ini wajib diputar di KTV mahasiswa Taiwan pada masa itu.
+![Sodagreen tampil di bawah lampu panggung pada konser tur dunia perayaan 10 tahun 「Audiovisual dalam Udara」 di arena Smashing tahun 2014](/article-images/music/sodagreen-vivaldi-tour-2014-07.webp)
+_Lokasi langsung tiga pertunjukan beruntun di Taipei Arena untuk tur dunia perayaan 10 tahun 「Audiovisual dalam Udara」 pada Juli 2014. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
 
-Pada Penghargaan Golden Melody ke-18 tahun 2007, Soda Green memenangkan penghargaan Band Terbaik dengan 《Xiao Zhou》, dan 〈Xiao Qing Ge〉 memenangkan penghargaan Komposer Terbaik (Wu Qingfeng) [^2]. Dari penemuan oleh Lin Weizhe di Festival Laut Gongliao pada tahun 2003 hingga meraih penghargaan Band Terbaik pertama, mereka membutuhkan waktu kurang dari empat tahun.
+Pada 20 Oktober 2006, Sodagreen merilis album studio kedua mereka, 《小宇宙》 (Little Universe)[^18]. Lagu utama dengan judul yang sama dan 〈小情歌〉 (Little Love Song) adalah dua titik memori dalam album tersebut. Lirik dan melodi 〈小情歌〉 dikerjakan sepenuhnya oleh Wu Qing-feng; melodi yang bersih dan lirik yang bergaya bahasa sehari-hari membuat lagu ini masuk ke dalam daftar wajib nyanyi di KTV mahasiswa Taiwan pada masa itu.
 
-Pada album rekaman ketiga yang dirilis pada tahun yang sama, 《Wú Yǔ Lín Bǐ De Měilì》, terdapat lagu berjudul 〈Sijì Kuángxiǎng〉. Lagu ini kemudian diidentifikasi sebagai benih dari Proyek Vivaldi: lirik dan melodinya sudah mengandung cetak biru konsep perubahan musim, tetapi belum dikembangkan menjadi seri album selama beberapa tahun [^19].
+Pada Golden Melody Awards ke-18 tahun 2007, Sodagreen memenangkan Penghargaan Grup Terbaik dengan album 《小宇宙》, dan 〈小情歌〉 memenangkan Penghargaan Komposer Terbaik (Wu Qing-feng)[^2]. Dari saat ditemukan oleh Lin Wei-che di Festival Lautan Gongliao pada tahun 2003 hingga meraih penghargaan Grup Terbaik pertama di Golden Melody Awards, waktu yang berlalu kurang dari empat tahun.
 
-Pada Penghargaan Golden Melody ke-19 tahun 2008, Soda Green kembali memenangkan penghargaan Band Terbaik dengan 《Wú Yǔ Lín Bǐ De Měilì》[^2]. Memenangkan penghargaan Band Terbaik dua tahun berturut-turut berarti mereka telah beralih dari "musisi baru yang diperhatikan industri Golden Melody" menjadi "band yang terkonfirmasi oleh industri Golden Melody."
+Dalam album studio ketiga mereka yang dirilis pada tahun yang sama, 《無與倫比的美麗》 (Unparalleled Beauty), terdapat sebuah lagu berjudul 〈四季狂想〉 (Seasonal Rhapsody). Lagu ini kemudian dianggap sebagai benih dari Proyek Vivaldi: lirik dan melodinya telah membawa konsep awal tentang perputaran empat musim, namun belum diperbesar menjadi rangkaian seri album yang melintasi beberapa tahun[^19].
 
-Apa yang terjadi selanjutnya adalah Proyek Vivaldi.
+Pada Golden Melody Awards ke-19 tahun 2008, Sodagreen kembali memenangkan Penghargaan Grup Terbaik dengan 《無與倫比的美麗》[^2]. Memenangkan penghargaan Grup Terbaik selama dua tahun berturut-turut berarti mereka telah berpindah posisi dari "pendatang baru yang diperhatikan lingkaran Golden Melody" menjadi "grup musik yang telah dikonfirmasi oleh lingkaran Golden Melody".
 
-Proyek Vivaldi: Nama ini diambil dari konser biola Antonio Vivaldi, 《Musim》; ini adalah ambisi yang relatif istimewa dalam sejarah musik populer berbahasa Tionghoa bagi Soda Green. Seri ini mencakup **empat musim, empat kota, empat emosi, dan empat album** [^20]. Seluruh seri dimulai dengan album pertama pada tahun 2009 dan ditutup oleh album terakhir pada tahun 2015, diselingi dua album yang tidak termasuk dalam seri Vivaldi, dengan total rentang waktu enam setengah tahun.
+Hal berikutnya adalah Proyek Vivaldi.
 
-Linimasa tersusun seperti ini:
+Proyek Vivaldi: Namanya diambil dari konduktor Barok Antonio Vivaldi dengan karya 〈The Four Seasons〉 (Empat Musim) untuk biola: ini adalah sebuah ambisi Sodagreen yang relatif istimewa dalam sejarah musik pop Mandarin. Proyek ini mencakup **empat musim, empat kota, empat emosi, dan empat album**[^20]. Seluruh rangkaian dimulai dari album pertama pada tahun 2009 hingga diakhiri dengan album terakhir pada tahun 2015, dengan dua album yang tidak termasuk dalam seri Vivaldi di antaranya, dengan total rentang waktu enam setengah tahun.
 
-**Musim Semi - Matahari Cerah**: Dirilis pada 8 Mei 2009, ini adalah album rekaman kelima Soda Green, dengan kota tematik Taitung dan gaya musik "Keindahan Pedesaan Folk" [^21]. Tim rekaman mengganti studio besar dengan lingkungan alami di Taitung, berpadu dengan nuansa musik lokal. Ini adalah album pertama dari Proyek Vivaldi, dan yang menetapkan konsep keseluruhan seri ini.
+Garis waktunya adalah sebagai berikut:
 
-**Musim Panas / Mania**: Dirilis pada 11 September 2009, ini adalah album rekaman keenam, direkam di Miloco Studios "The Pool" di London: sebuah studio rekaman legendaris yang dibeli oleh Roger Waters dari Pink Floyd pada tahun 1970-an dan kemudian diambil alih oleh Miloco. Biaya Soda Green untuk merekam album ini dilaporkan mendekati sepuluh juta Dolar Taiwan [^22]. Gaya musiknya adalah rock dan Britpop.
+**春・日光 (Spring · Sunlight)**: Dirilis pada 8 Mei 2009, merupakan album studio kelima Sodagreen, kota temanya adalah Taitung, dengan gaya musik "folk musim semi"[^21]. Tim rekaman mengganti studio besar dengan lingkungan alam di Taitung untuk dipadukan dengan nuansa musik lokal. Ini adalah album pertama dalam Proyek Vivaldi, sekaligus album yang menetapkan konsep seluruh rangkaian tersebut.
 
-**Musim Gugur: Kisah**: Dirilis pada 18 September 2013, ini adalah album rekaman kesembilan, dengan kota tematik Beijing dan gaya musik "Keindahan Puitis Tionghoa," di mana alat musik tradisional Tionghoa seperti _guzheng_, _erhu_, dan _suona_ digunakan secara ekstensif dalam aransemen [^23]. Ada jeda penuh empat tahun antara Musim Panas dan Musim Gugur: di antaranya Soda Green merilis album yang tidak termasuk dalam Vivaldi, 《Nǐ Zài Bànnǎo Shénme》 (11 November 2011, album kedelapan), sementara A-Fu (He Jingyang) menjalani wajib militer, dan A-Gong (Gong Yuqi) juga menghadapi penjadwalan wajib militer, memaksa rencana Musim Gugur/Musim Dingin untuk ditunda [^5].
+**夏／狂熱 (Summer / Frenzy)**: Dirilis pada 11 September 2009, merupakan album studio keenam, lokasi rekaman di Miloco Studios "The Pool", London: sebuah studio legendaris yang dibeli oleh Roger Waters dari Pink Floyd pada tahun 1970-an dan kemudian diambil alih oleh Miloco. Biaya Sodagreen untuk merekam album ini dilaporkan mendekati NT$10 juta[^22]. Gaya musiknya adalah rock dan Britpop.
 
-**Musim Dingin Belum Selesai**: Dirilis pada 4 November 2015, ini adalah album rekaman kesepuluh, dengan kota tematik Berlin dan gaya musik "Klasik yang Agung," direkam bekerja sama dengan German Pops Orchestra (orkestra simfoni 60 orang) [^24].
+**秋：故事 (Autumn: Stories)**: Dirilis pada 18 September 2013, merupakan album studio kesembilan, kota temanya adalah Beijing, dengan gaya musik "nuansa klasik Tiongkok yang puitis", menggunakan banyak instrumen tradisional Tiongkok seperti guzheng, erhu, dan suona dalam aransemennya[^23]. Ada jeda empat tahun penuh dari musim panas ke musim gugur: di antaranya Sodagreen merilis album yang tidak termasuk dalam seri Vivaldi, 《你在煩惱什麼》 (What Are You Worried About) (11 November 2011, album kedelapan), sementara pada saat yang sama Afu (He Jing-yang) sedang menjalani wajib militer dan A-Gong (Gong Yu-qi) juga menghadapi pengaturan wajib militer, sehingga rencana musim gugur dan musim dingin terpaksa diundur[^5].
 
-Empat album, empat kota, empat musim, empat gaya musik. Sebuah band independen merencanakan seri konsep selama enam setengah tahun seperti ini; tidak ada padanan kedua dalam sejarah indie Taiwan.
+**冬 未了 (Winter Unfinished)**: Dirilis pada 4 November 2015, merupakan album studio kesepuluh, kota temanya adalah Berlin, dengan gaya musik "klasik yang agung", bekerja sama dengan German Pops Orchestra (orkestra pop Jerman beranggotakan 60 orang) untuk rekaman[^24].
 
-Dalam ulasan keseluruhan Proyek Vivaldi pada tahun 2016, flipermag menyimpulkan dengan satu kalimat:
+Empat album, empat kota, empat musim, dan empat gaya musik. Bagi sebuah grup indie, merencanakan rangkaian konsep selama enam setengah tahun seperti ini tidak memiliki pembanding kedua dalam sejarah indie Taiwan.
 
-> "‘Musim Semi’ di Taitung adalah folk yang hangat, ‘Musim Panas’ di London adalah rock yang penuh semangat, ‘Musim Gugur’ di Beijing adalah puisi yang melankolis, dan ‘Musim Dingin’ di Berlin adalah klasik yang agung." [^20]
+_flipermag_ menutup ulasan umum Proyek Vivaldi dalam sebuah artikel tahun 2016 dengan satu kalimat:
 
-Detail produksi 《Musim Dingin Belum Selesai》 patut mendapatkan perhatian khusus. A-Gong (Gong Yuqi), satu-satunya anggota Soda Green dengan latar belakang pendidikan musik formal: menghabiskan tiga bulan dalam isolasi untuk menyelesaikan partitur simfoni 70 orang [^12]. Saat merekam di Berlin, mereka bekerja sama dengan German Pops Orchestra yang berjumlah 60 orang. Sebuah band indie Taiwan berkolaborasi merekam seluruh album dengan orkestra profesional asing adalah hal yang sangat jarang pada saat itu.
+> 「'Musim Semi' di Taitung adalah folk yang hangat, 'Musim Panas' di London adalah rock yang penuh gairah, 'Musim Gugur' di Beijing adalah puisi yang melankolis, dan 'Musim Dingin' di Berlin adalah klasik yang agung.」[^20]
 
-> 💡 **Tahukah Anda?** Album kedua Proyek Vivaldi, 《Musim Panas / Mania》, direkam di Miloco Studios London dan biayanya dilaporkan mendekati sepuluh juta Dolar Taiwan [^22]. Sebuah band independen berani menghabiskan sepuluh juta Dolar Taiwan untuk merekam satu album di London; angka ini hampir tidak masuk akal dalam industri musik indie Taiwan pada saat itu—kebanyakan band indie memiliki anggaran rekaman kurang dari sepersepuluh angka tersebut. Menyebut Proyek Vivaldi sebagai "barang mewah" bukanlah berlebihan, tetapi kemewahan ini menghasilkan sesuatu: enam setengah tahun kemudian, Penghargaan Golden Melody ke-27 memberikan lima penghargaan sekaligus untuk 《Musim Dingin Belum Selesai》.
+Detail produksi 《冬 未了》 layak untuk dihentikan sejenak. A-Gong (Gong Yu-qi), satu-satunya anggota Sodagreen dengan latar belakang pendidikan musik formal: ia mengurung diri selama tiga bulan untuk menyelesaikan partitur simfoni bagi 70 orang[^12]. Saat rekaman di Berlin, mereka bekerja sama dengan orkestra simfoni beranggotakan 60 orang dari German Pops Orchestra. Kerja sama grup indie Taiwan dengan orkestra profesional luar negeri untuk merekam seluruh album adalah spesifikasi yang sangat jarang terjadi pada masa itu.
 
-Hasil Penghargaan Golden Melody ke-27 pada tahun 2016 adalah penobatan resmi dari seluruh Proyek Vivaldi:
+> 💡 **Tahukah Anda?** Album kedua Proyek Vivaldi, 《夏／狂熱》, direkam di Miloco Studios London, dengan biaya dilaporkan mendekati NT$10 juta[^22]. Sebuah grup indie berani menghabiskan NT$10 juta untuk pergi ke London demi merekam satu album; angka ini hampir tidak masuk akal dalam industri musik indie Taiwan saat itu—anggaran rekaman sebagian besar grup indie untuk satu album bahkan tidak sampai sepersepuluh dari jumlah tersebut. Menyebut Proyek Vivaldi sebagai "barang mewah" bukanlah hal yang berlebihan, namun kemewahan ini membuahkan hasil: enam setengah tahun kemudian, Golden Melody Awards ke-27 memberikan lima penghargaan sekaligus kepada 《冬 未了》.
 
-- Album berbahasa Mandarin Terbaik: **《Musim Dingin Belum Selesai》**
-- Band Terbaik: **Soda Green**
-- Produser Album Terbaik: **Lin Weizhe**
-- Penulis Lirik Terbaik: **Wu Qingfeng** (〈Tā Jǔ Qǐ Yòushǒu Diǎnmíng〉)
-- Aransemen Terbaik: **Soda Green + Lin Weizhe** (〈Tòngkuài De Āiyàn〉) [^25]
+Hasil Golden Melody Awards ke-27 pada tahun 2016 merupakan penobatan resmi bagi seluruh rangkaian Proyek Vivaldi:
 
-Lima penghargaan Golden Melody untuk satu album; ini adalah kasus yang langka dalam sejarah Penghargaan Golden Melody Taiwan. Dari Penghargaan ke-18 pada tahun 2007 hingga Penghargaan ke-27 pada tahun 2016, Soda Green memenangkan tiga penghargaan "Band Terbaik": sebuah band meraih penghargaan Band Terbaik sebanyak tiga kali, yang berarti posisi mereka telah mapan dalam sistem juri arus utama industri berbahasa Tionghoa.
+- Album Mandarin Terbaik: **《冬 未了》**
+- Grup Terbaik: **Sodagreen**
+- Produser Album Terbaik: **Lin Wei-che**
+- Penulis Lirik Terbaik: **Wu Qing-feng** (untuk 〈他舉起右手點名〉)
+- Arranger Terbaik: **Sodagreen + Lin Wei-che** (untuk 〈痛快的哀艷〉)[^25]
 
-Kritikus musik Hou An menulis ulasan saat 《Musim Dingin Belum Selesai》 dirilis, dan salah satu kalimatnya dikutip oleh banyak penggemar:
+Lima penghargaan Golden Melody untuk satu album adalah kasus yang langka dalam sejarah Golden Melody Awards di Taiwan. Dari edisi ke-18 tahun 2007 hingga edisi ke-27 tahun 2016, Sodagreen telah membawa pulang gelar "Grup Terbaik" sebanyak tiga kali: sebuah grup yang memenangkan Grup Terbaik Golden Melody sebanyak tiga kali berarti posisi mereka dalam sistem juri arus utama di industri musik berbahasa Mandarin telah stabil.
 
-> "Tidak ada jawaban, biasanya adalah satu-satunya jawaban kehidupan." [^26]
+Kritikus musik Hou An menulis ulasan saat 《冬 未了》 dirilis, dan ada satu kalimat di dalamnya yang dikutip oleh banyak penggemar musik:
 
-Kritikus musik Ji Ming Shui kemudian menulis ulasan keseluruhan Proyek Vivaldi di media independen "Standpoint News." Dia menempatkan seluruh seri dalam konteks diskusi tentang "transisi band indie Taiwan dari independen menuju pasar," berpendapat bahwa hubungan antara independen dan pasar bukanlah dikotomi hitam-putih, dan kemasan yang indah serta kemampuan musik bukanlah dua hal yang saling eksklusif [^27].
+> 「Tidak adanya jawaban, biasanya adalah satu-satunya jawaban bagi kehidupan.」[^26]
 
-Kalimat ini kemudian menjadi kerangka pemahaman Proyek Vivaldi: Soda Green tidak "beralih" dari independen ke arus utama; apa yang mereka lakukan adalah membongkar dikotomi antara konsep "independen" dan "kesuksesan pasar arus utama" yang biasanya saling bertentangan.
+Sementara itu, kritikus musik Ji Ming Shui menulis ulasan umum Proyek Vivaldi di media independen "Stand News". Ia menempatkan seluruh rangkaian ini dalam konteks diskusi tentang grup indie Taiwan yang "bergerak dari independen menuju pasar", berpendapat bahwa hubungan antara independensi dan pasar bukanlah dikotomi hitam-putih, dan kemasan yang indah serta kemampuan musik bukanlah dua hal yang saling eksklusif[^27].
 
-Setelah Proyek Vivaldi selesai, pada paruh kedua tahun 2016, Soda Green mengumumkan tur perpisahan "After Summer": lima kota, sembilan pertunjukan: Beijing (dengan judul yang sama + 《Xiao Zhou》), Guangzhou (《Wú Yǔ Lín Bǐ De Měilì》 + 《Míngtiān Rìguāng》), Hong Kong (陪我歌唱 + 十年一刻), Shanghai (夏狂熱 + 你在煩惱什麼), dan Wuhan (秋故事 + 冬未了) [^28]. Setiap pertunjukan disatukan oleh dua lagu dari album yang berbeda sebagai tema.
+Kalimat ini kemudian menjadi kerangka pemahaman bagi Proyek Vivaldi: Sodagreen tidak "beralih" dari independen ke arus utama; yang mereka lakukan adalah meruntuhkan dikotomi antara konsep "independen" dan "kesuksesan pasar arus utama" yang biasanya dipertentangkan.
 
-Soda Green menggunakan tur ini untuk mencocokkan karya selama dua belas tahun: mulai dari album dengan nama yang sama pada tahun 2005 hingga 《Musim Dingin Belum Selesai》 pada tahun 2015; dan menuju momen yang tidak ada yang duga di tahun 2017.
+Setelah Proyek Vivaldi berakhir, pada paruh kedua tahun 2016 Sodagreen mengumumkan tur perpisahan "After Summer": lima kota, sembilan pertunjukan: Beijing (judul yang sama + 《小宇宙》), Guangzhou (《無與倫比的美麗》 + 《春日光》), Hong Kong (陪我歌唱 + 十年一刻), Shanghai (《夏狂熱》 + 《你在煩惱什麼》), dan Wuhan (《秋故事》 + 《冬未了》)[^28]. Setiap pertunjukan menggunakan lagu-lagu dari dua album sebagai temanya.
+
+Sodagreen menggunakan tur ini untuk merepresentasikan seluruh karya mereka selama dua belas tahun: dari album debut tahun 2005 hingga 《冬 未了》 pada tahun 2015, menuju momen tahun 2017 yang tidak pernah diduga oleh siapa pun akan terjadi.
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/NA4otP-v6iI" title="MV Asli Soda Green 《Wú Yǔ Lín Bǐ De Měilì》 2007" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/NA4otP-v6iI" title="Sodagreen 〈無與倫比的美麗〉 2007 Original MV" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_MV asli 《Wú Yǔ Lín Bǐ De Měilì》 tahun 2007 — terdapat dalam album dengan nama yang sama, album rekaman ketiga Soda Green, di mana 〈Sijì Kuángxiǎng〉 adalah titik awal Proyek Vivaldi, dan juga membuat Soda Green memenangkan Band Terbaik pada Penghargaan Golden Melody ke-19 tahun 2008._
+_MV asli 〈無與倫比的美麗〉 tahun 2007 — termasuk dalam album dengan judul yang sama, album studio ketiga Sodagreen. Lagu 〈四季狂想〉 dalam album ini adalah titik awal benih Proyek Vivaldi, yang juga membawa Sodagreen memenangkan Grup Terbaik pada Golden Melody Awards ke-19 tahun 2008._
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/mvAJ-KwhGrk" title="Rekaman Live Soda Green 《Kuángrè》Fever di The Pool London" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/mvAJ-KwhGrk" title="Sodagreen 〈狂熱〉 Fever Live in The Pool Dokumentasi Rekaman London" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_Rekaman selama proses rekaman 《Musim Panas / Mania》 oleh Soda Green di Miloco Studios London pada tahun 2009, yang kemudian dirilis oleh saluran resmi. Studio rekaman legendaris yang awalnya dibeli oleh Roger Waters dari Pink Floyd, kemudian diambil alih oleh Miloco. Sangat jarang ada band independen Taiwan yang berani terbang ke sini untuk merekam pada saat itu._
+_Dokumentasi selama masa rekaman 《夏／狂熱》 oleh Sodagreen di Miloco Studios "The Pool", London pada tahun 2009, yang kemudian dirilis melalui saluran resmi. Studio legendaris yang dibeli Roger Waters dari Pink Floyd di masa awal, yang kemudian dikelola oleh Miloco. Seorang grup indie Taiwan yang berani terbang ke sini untuk rekaman adalah kasus yang hampir unik pada masa itu._
 
 ## Encore Terakhir di Plaza Kebebasan
 
-![Pemandangan panggung tur dunia sepuluh tahunan "Audio dan Ilusi di Udara" pada tahun 2014, dengan Soda Green tampil](/article-images/music/sodagreen-vivaldi-tour-2014-09.webp)
-_Lokasi tur dunia sepuluh tahunan "Audio dan Ilusi di Udara" pada tanggal 1 Januari 2014 — dari perayaan sepuluh tahun pada 2014 hingga encore terakhir di Plaza Kebebasan pada 2017, Soda Green telah menyelesaikan masa kejayaannya. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
+![Bagian depan panggung tur dunia perayaan 10 tahun 「Audiovisual dalam Udara」 pada tahun 2014, saat Sodagreen sedang tampil](/article-images/music/sodagreen-vivaldi-tour-2014-09.webp)
+_Lokasi tur dunia perayaan 10 tahun 「Audiovisual dalam Udara」 tahun 2014 — Dari perayaan 10 tahun 2014 hingga encore terakhir di Plaza Kebebasan pada 2017, Sodagreen telah menyelesaikan masa kejayaan arus utamanya. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
 
-Tanggal 1 Januari 2017, National Concert Hall (Aula Konser Nasional).
+1 Januari 2017, National Concert Hall.
 
-Pada hari itu, Soda Green berkolaborasi dengan NSO Orchestra dalam konser yang disebut "Proyek Musik" [^29]. Ini adalah band Taiwan pertama yang tampil di National Concert Hall: sebelum itu, panggung National Concert Hall dianggap sebagai ranah musik klasik, opera, dan seni lintas disiplin; band pop tidak termasuk dalam daftar tersebut.
+Hari itu, Sodagreen berkolaborasi dengan NSO National Symphony Orchestra dalam sebuah konser berjudul 「Music Project」[^29]. Ini menjadikan Sodagreen sebagai grup musik Taiwan pertama yang menggelar konser di National Concert Hall: sebelum itu, panggung National Concert Hall secara de facto dianggap sebagai ranah musik klasik, opera, dan seni lintas genre, sehingga grup musik pop tidak termasuk dalam daftar tersebut.
 
-Setelah "Proyek Musik" berakhir, ceritanya belum selesai. Pada malam itu, Soda Green membangun panggung sendiri di Arts Plaza Liangtang (yang kini dikenal sebagai Plaza Kebebasan), terbuka untuk permintaan lagu dari penggemar: mereka menyebut acara ini sebagai "Encore Terakhir" [^3]. Diperkirakan ada sekitar dua puluh ribu orang di luar ruangan.
+Setelah 「Music Project」 berakhir, ceritanya belum selesai. Malam itu juga, Sodagreen menggunakan dana pribadi untuk membangun sebuah panggung di Plaza Seni Two Chambers (yang sekarang dikenal luas sebagai Plaza Kebebasan) dan membuka kesempatan bagi penggemar untuk meminta lagu: mereka menyebut pertunjukan ini sebagai 「Encore Terakhir」[^3]. Di luar area diperkirakan terdapat sekitar 20.000 orang.
 
-Wu Qingfeng berteriak kepada semua orang di panggung itu:
+Di atas panggung tersebut, Wu Qing-feng berseru kepada semua orang:
 
-> "Halo teman-teman dari seluruh alam semesta, kami adalah Soda Green." [^3]
+> 「Halo teman-teman di seluruh alam semesta, kami adalah Sodagreen.」[^3]
 
-Kalimat ini kemudian muncul kembali dalam versi lain pada acara kecil di Chitou pada tahun 2023. Namun, pada tanggal 1 Januari 2017, kalimat tersebut adalah sebuah perpisahan.
+Kalimat ini kemudian kembali dalam versi lain pada acara Chi Tang Ying Ye di Taipei Arena tahun 2023. Namun, pada saat 1 Januari 2017 tersebut, kalimat ini merupakan sebuah perpisahan.
 
-Keesokan harinya, tanggal 2 Januari 2017, Soda Green secara resmi mengumumkan hiatus [^5].
+Keesokan harinya, 2_Januari 2017, Sodagreen secara resmi mengumumkan hiatus[^5].
 
-Mengenai alasan hiatus, versi resmi saat itu adalah "hiatus selama tiga tahun" — pernyataan ini diumumkan oleh Lin Weizhe pada tanggal 1 Oktober 2016 [^30]. Dengan rencana tersebut, mereka seharusnya kembali pada tahun 2019.
+Mengenai alasan hiatus, versi resmi saat itu adalah "hiatus selama tiga tahun" — pernyataan ini diumumkan oleh Lin Wei-che kepada publik pada 1 Oktober 2016[^30]. Dengan rencana hiatus selama tiga tahun, mereka seharusnya kembali tampil pada tahun 2019.
 
-Namun, kejadian-kejadian selanjutnya merusak semua rencana.
+Namun, peristiwa selanjutnya mengacaukan semua rencana tersebut.
 
-Pada paruh kedua tahun 2019, ketika anggota Soda Green mencoba merilis musik dengan nama "Fish Thread" (魚丁糸), hubungan hukum antara mereka dan perusahaan di bawah Lin Weizhe mulai memasuki proses peradilan. Dalam proses litigasi yang dimulai pada tahun 2020, Wu Qingfeng berulang kali menyatakan secara di luar pengadilan dan dalam surat gugatan: hiatus itu "dipaksa oleh Lin Weizhe," "dia ingin saya tidak terlibat dengan Soda Green selama lima tahun," dan "dia meminta saya untuk keluar sendirian, yang saya tolak tegas" [^31]. Pernyataan-pernyataan ini adalah versi sepihak dari peristiwa dalam litigasi, yaitu tuduhan dan pembelaan dalam proses hukum; artikel ini mencatatnya sebagai "pernyataan dalam litigasi," bukan fakta sejarah.
+Pada paruh kedua tahun 2019, ketika anggota Sodagreen mencoba merilis musik baru dengan nama 「Oae Ru」, hubungan hukum antara mereka dengan Lin Wei-che dan perusahaan di bawah naungannya mulai memasuki proses peradilan. Dalam proses litigasi yang dimulai sejak tahun 2020, Wu Qing-feng secara bertahap menyatakan di luar persidangan maupun dalam dokumen gugatan: hiatus tersebut "dipaksa oleh Lin Wei-che", "dia ingin saya tidak berpartisipasi dalam Sodagreen selama lima tahun", dan "dia ingin saya keluar dari grup untuk berkarier solo namun saya menolaknya dengan tegas"[^31]. Pernyataan-pernyataan ini merupakan klaim sepihak dalam peristiwa litigasi, berupa tuduhan dan pembelaan dalam prosedur hukum; artikel ini mencatatnya sebagai "pernyataan dalam litigasi" dan bukan sebagai fakta sejarah.
 
-Sebagai tanggapan, pernyataan Lin Weizhe mengenai pengabaian merek dagang pada tahun 2022 menggambarkan keadaan saat itu seperti ini:
+Sebaliknya, dalam pernyataan pelepasan merek dagang pada tahun 2022, Lin Wei-che mendeskripsikan situasi saat itu sebagai berikut:
 
-> "Ketika pandemi paling parah, saya mengelola diri sendiri di rumah, berpikir dengan tenang, mengingat semua kenangan masa lalu." [^32]
+> 「Pada masa pandemi yang paling parah, saya mengelola diri sendiri dengan tetap di rumah, berpikir dengan tenang, dan mengenang kembali setiap momen di masa lalu.」[^32]
 
-Kedua versi tersebut berbeda; inilah kebiasaan dalam litigasi. Yang dapat kita pastikan adalah: pada tanggal 2 Januari 2017, Soda Green mengumumkan hiatus; dan pada tanggal 6 September 2019, Wu Qingfeng merilis album rekaman pertamanya, _Space Man_ (太空人): album ini diposisikan sebagai kompilasi karya pribadi selama masa hiatus, dan tidak melibatkan pengunduran diri [^33].
+Kedua belah pihak memiliki versi yang berbeda, dan ini adalah hal yang lumrah dalam peristiwa litigasi. Yang dapat kita pastikan adalah: pada 2 Januari 2017, Sodagreen mengumumkan hiatus; pada 6 September 2019, Wu Qing-feng merilis album studio pribadinya yang pertama berjudul 《The Astronaut》: album ini diposisikan sebagai kumpulan karya pribadi selama masa hiatus dan tidak melibatkan pengunduran diri dari grup[^33].
 
-Versi resmi mengenai hiatus, pernyataan sepihak dalam litigasi, dan refleksi pasca-kejadian Lin Weizhe: ketiga versi tersebut mengarah pada interpretasi yang berbeda, tetapi mereka memiliki jangkar waktu yang sama: encore terakhir di Plaza Kebebasan pada tanggal 1 Januari 2017 adalah langkah terakhir Soda Green dengan nama "Soda Green." Mereka harus menunggu hingga tahun 2023 untuk tampil di kecil konser (Xiao Judan) lagi dengan nama tersebut.
+Versi resmi mengenai hiatus, pernyataan sepihak dalam litigasi, dan kilas balik Lin Wei-che: ketiga versi tersebut mengarah pada interpretasi yang berbeda, namun mereka memiliki satu jangkar waktu yang sama: encore terakhir di Plaza Kebebasan pada 1 Januari 2017 adalah langkah terakhir yang ditempuh Sodagreen dengan nama "Sodagreen". Berikutnya, mereka baru akan kembali berdiri di Taipei Arena menggunakan nama tersebut pada tahun 2023.
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/IeAkBljDmI4" title="Encore Terakhir di Plaza Kebebasan pada 1 Januari 2017" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/IeAkBljDmI4" title="2017-01-01 Lokasi Encore Terakhir Plaza Kebebasan" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_Pada tanggal 1 Januari 2017, Soda Green di encore terakhir di Plaza Kebebasan. Sekitar dua puluh ribu orang. Mengumumkan hiatus keesokan harinya._
+_1 Januari 2017, lokasi encore terakhir Sodagreen di Plaza Kebebasan. Sekitar 20.000 orang. Mengumumkan hiatus keesokan harinya._
 
----
+## 「Orang yang pernah saya anggap sebagai ayah」
 
-## "Orang yang Pernah Saya Anggap Sebagai Ayah"
+Selama dua hingga tiga tahun setelah masa hiatus, para anggota Sodagreen mencoba merilis musik kembali dengan nama 「Oae Ding Si」. Namun, hubungan hukum antara 「Oae Ding Si」 dan 「Sodagreen」 memasuki serangkaian prosedur hukum antara tahun 2019 hingga 2021.
 
-Dalam dua hingga tiga tahun setelah pembubaran grup, anggota Soda Green mencoba merilis musik lagi dengan nama "Fish Thread". Namun, hubungan hukum antara "Fish Thread" dan "Soda Green" memasuki serangkaian proses peradilan antara tahun 2019 dan 2021.
+Urutan gugatan jika dibentangkan adalah sebagai berikut[^34]:
 
-Rangkaian gugatan tersebut adalah sebagai berikut[^34]:
+| Tahap                           | Tanggal    | Isi                                                                                                                                                                                                                             | Hasil                                                                                                                            |
+| ------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Provisi Perdata                 | Mulai 2019 | Lin Wei-che mengajukan permohonan sebanyak dua kali                                                                                                                                                                             | Keduanya ditolak                                                                                                                 |
+| Gugatan Perdata Tingkat Pertama | 2020-04-16 | Pengadilan Kekayaan Intelektual No. 134 Civil Intellectual Property Case 108                                                                                                                                                    | Menolak gugatan penggugat                                                                                                        |
+| Dakwaan Pidana                  | 2020-02-24 | Kejaksaan Distrik Taipei mendakwa Wu Qing-feng melanggar Undang-Undang Hak Cipta (Cakupan: Sept 2019 - April 2019 di Hunan TV, Kaohsiung Beer Music Festival 7-11, Makau, SMHS, Gongliao Sea Festival, Chengdu Chuyin Festival) | Nomor perkara Taipei District Court 109 Intellectual Property Case No. 5                                                         |
+| Banding Perdata (Tingkat Kedua) | 2021-04-01 | Banding di Pengadilan Kekayaan Intelektual                                                                                                                                                                                      | Banding ditolak (Kalah sepenuhnya dalam tuntutan ganti rugi NT$5 juta; dari tingkat pertama NT$8 juta → tingkat kedua NT$5 juta) |
+| Sidang Pidana Tingkat Pertama   | 2021-06-15 | Putusan pidana tingkat pertama Pengadilan Distrik Taipei                                                                                                                                                                        | Wu Qing-feng dan Harry Kun's Carnival Co., Ltd. dinyatakan tidak bersalah                                                        |
+| Banding Pidana                  | 2021-09-01 | Pihak Lin Wei-che                                                                                                                                                                                                               | Melepaskan hak banding                                                                                                           |
 
-| Tahap                          | Tanggal          | Isi                                                                                                                                                                                                                                               | Hasil                                                                                                           |
-| :----------------------------- | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------------------------------------- |
-| Penangguhan Perdata            | Mulai 2019       | Lin Weizhe mengajukan dua permohonan berturut-turut                                                                                                                                                                                               | Kedua kali ditolak                                                                                              |
-| Sidang Perdata Tingkat Pertama | 16 April 2020    | Pengadilan Kekayaan Intelektual No. 134, 108 Civil Case                                                                                                                                                                                           | Gugatan penggugat ditolak                                                                                       |
-| Penuntutan Pidana              | 24 Februari 2020 | Kejaksaan Utara menuntut Wu Qingfeng melanggar Undang-Undang Hak Cipta (cakupan: Hunan Satellite TV 2019/4-9, Festival Bir 7-11 Kaohsiung, Macau, Sekolah Menengah Atas Universitas Sastra, Festival Laut Gongliao, Festival Chengdu Sound, dll.) | Kasus No. North Court 109 Intellectual Property Case 5                                                          |
-| Sidang Perdata Tingkat Kedua   | 1 April 2021     | Pengadilan Kekayaan Intelektual tingkat kedua                                                                                                                                                                                                     | Banding ditolak (gagal total atas klaim 5 juta; dari 8 juta di tingkat pertama menjadi 5 juta di tingkat kedua) |
-| Sidang Pidana Tingkat Pertama  | 15 Juni 2021     | Putusan sidang pidana tingkat pertama Pengadilan Utara                                                                                                                                                                                            | Wu Qingfeng dan Harikun's Carnival Co. tidak bersalah                                                           |
-| Banding Pidana                 | 1 September 2021 | Pihak Lin Weizhe                                                                                                                                                                                                                                  | Mengurungkan banding                                                                                            |
+Total: Lin Wei-che mengalami empat kekalahan berturut-turut dalam kasus perdata terhadap Wu Qing-feng ditambah satu kekalahan dalam kasus pidana, total lima kekalahan berturut-turut[^35]. Angka 「275 lagu ciptaan yang dikumpulkan Qing-feng」 yang disebutkan dalam laporan Liberty Times bukanlah cakupan pelanggaran yang dimaksud dalam surat gugatan: 275 lagu adalah jumlah total karya pribadi Qing-feng hingga titik waktu tersebut, dan harus dibedakan dari cakupan litigasi[^36].
 
-Total: Lin Weizhe mengalami lima kekalahan berturut-turut terhadap Wu Qingfeng, yaitu empat kali di perdata dan satu kali di pidana[^35]. Angka "Qingfeng menciptakan 275 lagu" yang disebutkan dalam laporan Liberty Times bukanlah lingkup pelanggaran yang dirujuk oleh gugatan: 275 adalah total kreasi pribadi Qingfeng hingga saat itu, terpisah dari cakupan litigasi[^36].
+Pada 30 Maret 2021, sesaat sebelum putusan banding perdata diumumkan, Wu Qing-feng dikerumuni oleh media di luar pengadilan. Ia mengatakan kalimat berikut:
 
-Tidak lama sebelum putusan tingkat kedua pada tanggal 30 Maret 2021, Wu Qingfeng dikerumuni media di luar pengadilan. Ia mengatakan hal ini:
+> 「Guru yang selama ini saya percayai secara buta, seseorang yang pernah saya anggap sebagai ayah, mengapa bisa menjadi seperti ini.」[^36]
 
-> "Guru yang selalu saya percayai secara buta, seseorang yang pernah saya anggap sebagai ayah, mengapa bisa menjadi seperti ini."[^36]
+Kata kunci dari kalimat ini adalah 「pernah saya anggap」—menggunakan bentuk lampau dengan kata kerja 「menganggap」, bukan versi bentuk sekarang dengan sudut pandang subjektif seperti 「saya menganggapnya sebagai ayah」. Banyak media sekunder yang mengutip kalimat ini kemudian menuliskannya sebagai 「saya selalu menganggapnya sebagai ayah」, namun jika dibandingkan dengan catatan jurnalis Liberty Times pada hari itu, kata aslinya adalah 「orang yang pernah saya anggap sebagai ayah」. Perbedaan ini bukanlah masalah obsesi terhadap ketepatan retorika: 「pernah saya anggap」 membawa beban yang lebih berat daripada 「selalu menganggapnya」; yang pertama adalah bukti kematian sebuah hubungan, sedangkan yang kedua hanyalah sebuah pernyataan emosional.
 
-Kata kunci dalam kalimat ini adalah "pernah dianggap" — bentuk lampau ditambah kata kerja "dianggap", bukan versi waktu kini dengan sudut pandang subjektif seperti "Saya menganggapnya sebagai ayah". Banyak media sekunder yang kemudian menerjemahkan ucapan ini menuliskannya sebagai "Saya selalu menganggapnya sebagai ayah," tetapi berdasarkan rekaman reporter Liberty Times pada hari itu, ucapan aslinya adalah "orang yang pernah saya anggap sebagai ayah." Perbedaan ini bukan masalah kesempurnaan retorika: "pernah dianggap" membawa bobot lebih besar daripada "selalu menganggap"; yang pertama adalah surat kematian sebuah hubungan, sedangkan yang kedua hanyalah deklarasi emosional.
+Dua bulan kemudian, pada 11 Mei 2021, Wu Qing-feng mengunggah pernyataan publik sepanjang 4.000 kata di FB. Pernyataan ini dikutip secara lengkap oleh banyak media pada saat itu. Pembukaan pernyataannya adalah sebagai berikut:
 
-Dua bulan kemudian, pada tanggal 11 Mei 2021, Wu Qingfeng memposting pernyataan publik sepanjang 4000 kata di FB. Pernyataan ini ditranskrip secara lengkap oleh banyak media saat itu. Awal dari pernyataan tersebut adalah:
+> 「Baik secara logika maupun perasaan, saya tidak memiliki hutang apa pun, dan saya telah bertindak dengan wajar, sah, serta memenuhi seluruh kewajiban saya.」[^37]
 
-> "Saya tidak memiliki kekurangan sedikit pun dalam hal prinsip atau perasaan, dan saya telah bertindak dengan benar, sah, serta penuh kebajikan."[^37]
+Kalimat 「baik secara logika maupun perasaan, saya tidak memiliki hutang apa pun」 menggunakan struktur kalimat paralel dari bahasa Mandarin klasik untuk menempatkan argumen hukum dan argumen emosional pada tingkat yang sama. Kemudian, beberapa media sekunder meringkas bagian ini menjadi 「saya tidak merasa bersalah sedikit pun」 dalam judul mereka, tetapi 「tidak merasa bersalah sedikit pun」 bukanlah versi kata demi kata dari teks asli FB. Artikel ini menggunakan kalimat asli FB 「baik secara logika maupun perasaan, saya tidak memiliki hutang apa pun」 sebagai kutipan.
 
-Frasa "tidak memiliki kekurangan sedikit pun dalam hal prinsip atau perasaan" menggunakan struktur kalimat ganda yang berasal dari bahasa klasik, menempatkan argumen hukum dan argumen emosional pada tingkat yang sama. Kemudian, beberapa media sekunder meringkas bagian ini menjadi "Saya tidak memiliki rasa bersalah sedikit pun" untuk judul, tetapi "tidak memiliki rasa bersalah sedikit pun" bukanlah terjemahan kata demi kata dari teks asli FB. Artikel ini mengutip "saya dalam prinsip dan perasaan tidak memiliki kekurangan sedikit pun" dari teks asli FB.
+Bagian penutup dari pernyataan 4.000 kata tersebut adalah kalimat berikut:
 
-Akhir dari pernyataan 4000 kata ini adalah:
+> 「Begitu musik kehilangan jiwanya, ia hanya akan menyisakan teknik; dan begitu hukum mengabaikan hati nurani serta menciptakan celah, ia hanyalah sekadar teks belaka.」[^37]
 
-> "Begitu musik kehilangan jiwanya, ia hanya menyisakan teknik; dan begitu hukum mengabaikan hati nurani, menciptakan celah, ia hanyalah rangkaian kata."[^37]
+Ketika seorang musisi sedang dalam litigasi merek dagang, ia menyejajarkan musik dan hukum sebagai dua sistem yang berpotensi kehilangan hati nurani. Beban dari kalimat ini terletak pada fakta bahwa ia tidak sedang menuduh pihak lawan, melainkan menuduh seluruh struktur yang memaksa seseorang sampai ke pengadilan.
 
-Seorang insan musik yang dalam gugatan merek dagang menempatkan musik dan hukum sejajar sebagai dua sistem yang berpotensi kehilangan hati nurani—bobot kalimat ini terletak pada fakta bahwa itu bukan tuduhan terhadap pihak lain, melainkan tuduhan terhadap seluruh struktur yang membawa seseorang ke pengadilan.
-
-> ⚠️ **Sudut Pandang Kontroversial**: Pada Juni 2025, sidang tingkat pertama Pengadilan Kekayaan Intelektual memutuskan Lin Weizhe harus membayar kompensasi sebesar 23,55 juta, dan Soda Green menang. Namun, klaim awal yang diajukan oleh Soda Green adalah penipuan pendapatan konser dan royalti senilai hampir 470 juta[^38]. Perang ini dimulai dengan permohonan penangguhan perdata pada tahun 2019, berlanjut ke kompensasi kekayaan intelektual pada tahun 2025—sudah lebih dari enam tahun—dan belum berakhir. Kesenjangan antara jumlah kompensasi dan jumlah klaim awal adalah bagian yang harus diselesaikan dalam litigasi ini selama beberapa tahun ke depan.
+> ⚠️ **Pandangan Kontroversial**: Pada Juni 2025, Pengadilan Kekayaan Intelektual dalam sidang tingkat pertama memutuskan Lin Wei-che harus membayar ganti rugi sebesar NT$23,55 juta, dan Sodagreen memenangkan gugatan. Namun, cakupan tuduhan awal dari Sodagreen adalah penggelapan pendapatan konser dan hak cipta yang mendekati NT$470 juta[^38]. Pertempuran ini telah berlangsung lebih dari enam tahun, dimulai dari permohonan provisi perdata pada 2019 hingga putusan ganti rugi kekayaan intelektual pada 2025—dan, ini belum berakhir. Selisih antara jumlah ganti rugi yang diputuskan dengan jumlah tuduhan awal adalah bagian yang akan terus berjalan dalam beberapa tahun ke depan dari litigasi ini.
 
 ## Membongkar Nama Sebuah Band
 
-Pada 23 Agustus 2019, "Yu Ding Shi Co., Ltd." mendaftarkan perusahaan di Kementerian Ekonomi[^39]. Pada tanggal 3 Juli 2020, mereka secara resmi mengumumkan melalui nama band baru, "Yu Ding Shi," untuk merilis musik; konser pertama dengan nama "Yu Ding Shi" diadakan pada tanggal 31 Juli[^39].
+Pada 23 Agustus 2019, "Oden Music Co., Ltd." melakukan pendaftaran perusahaan di Kementerian Ekonomi[^39]. Pada 3 Juli 2020, mereka secara resmi mengumumkan kepada publik menggunakan nama band "Oaeen" (魚丁糸) untuk merilis musik; pada 31 Juli, mereka mengadakan konser pertama dengan nama "Oaeen"[^39].
 
-Nama "Yu Ding Shi" adalah dekonstruksi dari Suadalu:
+Nama "Oaeen" (魚丁糸) adalah hasil dekonstruksi karakter dari Sodagreen:
 
-- Su = 艹 + 魚 + 禾
-- Da = 扌 + 丁
-- Lu = 糸 + 彔
+- 蘇 (Sū) = 艹 + 魚 + 禾
+- 打 (Dǎ) = 扌 + 丁
+- 綠 (Lǜ) = 糸 + 彔
 
-Dengan mengambil tiga radikal—"Yu," "Ding," dan "Shi"—mereka membentuk "Yu Ding Shi." Ejaan bahasa Inggrisnya, Oaeen, juga diambil dari nama band lama, "S**o**d**a**gr**een**," menyembunyikan nama yang direbut di dalam huruf-huruf nama baru.
+Dengan mengambil tiga radikal yaitu "魚" (ikan), "丁" (ding/pria), dan "糸" (benang), terbentuklah nama "魚丁糸". Dalam bahasa Inggris ditulis sebagai Oaeen: kelima huruf ini juga dipilih dari nama band lama "S**o**d**a**gr**een**", menyembunyikan huruf-huruf dari nama yang telah diambil ke dalam huruf-huruf nama baru tersebut.
 
-Konsep dekonstruksi ini sebenarnya tidak muncul pada tahun 2019. Nama ini telah digunakan dalam rekaman demo bahkan sebelum album berjudul sama dirilis oleh Suadalu pada tahun 2005. Pada tahun 2016, ketika Suadalu sedang melakukan tur perpisahan _After Summer_, mereka juga pernah tampil di panggung kecil Festival Musik Laut dengan nama samaran "Yu Ding Shi": itu adalah pertunjukan ritualistik untuk kembali ke tempat segala sesuatu dimulai menggunakan "nama samaran."
+Konsep dekonstruksi karakter ini sebenarnya tidak muncul pada tahun 2019. Jauh sebelum perilisan album pertama Sodagreen yang berjudul sama pada tahun 2005, mereka sudah pernah menggunakan nama ini pada kaset pratinjau (_preview disc_). Pada tahun 2016, saat Sodagreen sedang menjalani tur perpisahan _After Summer_, mereka juga pernah mendaftarkan nama alter ego "Oaeen" untuk panggung kecil di Ocean Music Festival: itu adalah sebuah pertunjukan ritualistik yang menggunakan "nama alter ego" untuk kembali ke tempat di mana semuanya bermula.
 
-Nama samaran "Yu Ding Shi" dari keenam anggota band adalah sebagai berikut[^40]:
+Berikut adalah nama panggung alter ego "Oaeen" dari keenam anggota band[^40]:
 
-| Nama Asli | Samaran Yu Ding Shi                |
-| --------- | ---------------------------------- |
-| Qingfeng  | Rishe (Matahari Terbit)            |
-| Xinyi     | Xiangwo (Aroma Aku)                |
-| Xiaowei   | Banü (Wanita Delapan)              |
-| Afu       | Ketian (Ladang yang Dapat Dimakan) |
-| Jiakai    | Shidou (Biji/Buah Kecil)           |
-| Agung     | Jinba (Delapan Emas)               |
+| Nama Asli | Alter Ego Oaeen |
+| --------- | --------------- |
+| Qing Feng | Ri Chu          |
+| Xin Yi    | Xiang Wo        |
+| Xiao Wei  | Ba Nü           |
+| Ah Fu     | Ke Tian         |
+| Jia Kai   | Shi Dou         |
+| Ah Gong   | Jin Ba          |
 
-Setiap nama samaran adalah rekonfigurasi atau modifikasi dari salah satu radikal dalam nama asli: "Qingfeng → Rishe" menggunakan "Ri" (matahari) dari karakter Qing ditambah citra Feng; "Xinyi → Xiangwo" menggunakan "Xiang" (aroma) dari karakter Xin ditambah simetri Yi; dan "Xiaowei → Banü" adalah dekonstruksi langsung. Nama penggemar adalah "Fuping" (Eceng Gondok), dan para penggemar memanggilnya "Chitang"—nama konser di Xiao Ju Dan pada tahun 2023, "Chitang Yingye," berasal dari nama penggemar "Chitang."
+Setiap nama panggung adalah penyusunan ulang atau variasi dari radikal tertentu dalam nama asli mereka: "Qing Feng → Ri Chu" menggunakan radikal "日" (matahari) dari karakter Qing ditambah dengan citra Feng; "Xin Yi → Xiang Wo" menggunakan "香" (wangi) dari karakter Xin ditambah dengan simetri dari Yi; "Xiao Wei → Ba Nü" adalah dekonstruksi karakter secara langsung. Sebutan untuk penggemar mereka adalah "Floating Duckweed" (浮萍), dan penggemar memanggil diri mereka "Chi Tang" (池堂)—nama konser di Taipei Arena tahun 2023, 「池堂影夜」 (_Shadows of Chi Tang at Night_), merupakan pengembangan dari nama klub penggemar "Chi Tang".
 
-Keberadaan "Yu Ding Shi" jauh melampaui sekadar pengganti. Ini adalah dekonstruksi, sebuah persona samaran, dan sebuah protes: ketika tiga karakter "Suadalu" tidak dapat digunakan karena masalah hak merek dagang, mereka memecah ketiga karakter tersebut, mengambil radikalnya, dan menyusun ulang menjadi nama lain untuk terus membuat musik.
+Keberadaan "Oaeen" jauh melampaui sekadar pengganti. Ini adalah sebuah dekonstruksi, sebuah alter ego, dan sebuah protes: ketika tiga kata "Sodagreen" tidak dapat digunakan karena masalah kepemilikan merek dagang, mereka memecah ketiga kata tersebut, memilih radikalnya, dan menyusunnya kembali menjadi nama lain untuk terus bermusik.
 
-> 📝 **Catatan Kurator**: Jika melihat "Yu Ding Shi" dalam konteks seni independen dan simbol perlawanan di Taiwan, akan terlihat kesamaan semangatnya dengan tradisi "penggantian nama melalui homofon" atau "penggantian nama melalui dekonstruksi" yang umum digunakan dalam gerakan sosial Taiwan pasca-1990-an—nama itu sendiri adalah wadah perlawanan. Perbedaannya adalah: dekonstruksi dalam gerakan sosial sering kali memecah nama lawan menjadi sesuatu yang buruk (misalnya mengubah nama resmi menjadi kata hinaan), sementara Yu Ding Shi memecah dan mempertahankan nama mereka sendiri, sebuah tindakan "saya menyembunyikan nama saya untuk sementara tetapi Anda bisa melihatnya." Tindakan ini tidak provokatif, tetapi sangat teguh—sebuah band yang namanya telah dirampas terus mengatakan "kami masih ada" melalui dekonstruksi.
+> 📝 **Catatan Kurator**: Jika melihat "Oaeen" dalam konteks musik indie Taiwan dan simbol perlawanan, akan ditemukan bahwa semangatnya sejalan dengan tradisi "perubahan nama melalui homofon" atau "perubahan nama melalui dekonstruksi karakter" yang sering digunakan dalam gerakan sosial di Taiwan sejak tahun 1990-an—di mana nama itu sendiri menjadi pembawa pesan perlawanan. Perbedaannya adalah: dekonstruksi dalam gerakan sosial sering kali memecah nama pihak lawan menjadi sesuatu yang buruk (misalnya mengubah nama resmi menjadi konotasi negatif), sedangkan Oaeen mempertahankan nama asli mereka dengan cara memecahnya; ini adalah pendekatan "saya menyembunyikan nama saya sendiri untuk sementara, tetapi Anda bisa mengenalinya". Tindakan ini tidak bersifat provokatif, namun sangat teguh—sebuah band yang telah dirampas nama aslinya, menggunakan cara dekonstruksi karakter untuk terus berkata, "Kami masih di sini."
 
-Setelah pembentukan Yu Ding Shi, mereka meluncurkan proyek yang lebih besar: merekam ulang semua karya dari era Suadalu.
+Setelah Oaeen terbentuk, mereka memulai sebuah rencana yang lebih besar: melakukan "rekaman ulang" (_remake_) terhadap semua karya dari era Sodagreen.
 
-Album pertama dari proyek rekonstruksi ini adalah versi Yu Ding Shi dari album berjudul sama yang pertama kali dirilis oleh Suadalu, diberi nama 《Album dengan Nama Berbeda》[^41]. Album tersebut dirilis secara digital pada 14 Januari 2022 dan fisik pada 18 Februari. Yang kedua adalah rilis bersamaan 《Alam Kecil (Edisi Yu)》.
+Proyek rekaman ulang pertama adalah versi Oaeen dari album pertama Sodagreen yang berjudul sama, dengan judul 《不同名專輯》 (_Untitled Album_)[^41]. Dirilis secara digital pada 14 Januari 2022, dan dirilis dalam bentuk fisik pada 18 Februari. Karya kedua, 《小宇宙 (魚版)》 (_Little Universe - Fish Version_), diluncurkan secara bersamaan.
 
-Pengaturan proyek rekonstruksi ini adalah: setiap album rekaman dibuat dengan "anggaran ganda" dan menampilkan "jumlah lagu ganda." 11 lagu asli diperluas menjadi 22, sebagian merupakan aransemen ulang dari lagu lama, dan sebagian lagi adalah _B-side_ yang belum dirilis pada saat itu. Seluruh proyek ini ditargetkan untuk merekam ulang lebih dari 200 lagu[^41]: angka ini adalah target yang diumumkan oleh Yu Ding Shi sendiri, terpisah dari "275 lagu" dalam lingkup gugatan hukum.
+Pengaturan proyek rekaman ulang ini adalah: setiap album rekaman ulang menggunakan "anggaran dua kali lipat" untuk merekam "jumlah lagu dua kali lipat". 11 lagu asli akan diperluas menjadi 22 lagu, sebagian merupakan aransemen baru dari lagu lama, dan sebagian lagi adalah _B-side_ yang tidak dirilis pada periode tersebut. Seluruh proyek ini ditargetkan untuk merekam ulang lebih dari 200 lagu[^41]: angka ini adalah target yang diumumkan sendiri oleh Oaeen, dan harus dibedakan dari "275 lagu" yang menjadi cakupan dalam tuntutan hukum.
 
-Rekonstruksi _Waiwa_ (musim gugur) juga termasuk dalam rencana tersebut, dan dilanjutkan hingga tahun 2025 sesuai jadwal.
+Rekaman ulang untuk _Vivaldi's Four Seasons_ juga masuk dalam rencana, dengan progres yang berlanjut hingga tahun 2025.
 
-Makna proyek rekonstruksi ini adalah: ketika nama "Suadalu" belum kembali ke tangan mereka antara tahun 2019 hingga 2022, mereka menggunakan nama "Yu Ding Shi" untuk menyanyikan ulang, mengaransemen ulang, dan merekam ulang semua lagu dari era Suadalu. "Yu Ding Shi" menjadi lapisan hukum yang memungkinkan lagu-lagu Suadalu terus dinyanyikan secara langsung, terus dibeli, dan terus menghasilkan pendapatan: dan setiap kali Yu Ding Shi menyanyikan lagu Suadalu, itu sama dengan sedikit memisahkan lagu-lagu tersebut dari kepemilikan hukum aslinya.
+Makna dari proyek rekaman ulang ini adalah: ketika nama "Sodagreen" belum kembali ke tangan mereka antara tahun 2019 hingga 2022, mereka menggunakan nama "Oaeen" untuk menyanyikan kembali, mengaransemen kembali, dan merekam kembali semua lagu era Sodagreen. "Oaeen" menjadi cangkang hukum yang memungkinkan lagu-lagu Sodagreen untuk terus dinyanyikan secara langsung, terus dapat dibeli, dan terus menghasilkan pendapatan: selain itu, setiap kali Oaeen menyanyikan lagu Sodagreen, itu sama saja dengan memisahkan lagu-lagu tersebut sedikit demi sedikit dari kepemilikan hukum yang asli.
 
-## 「Sudah Dilepaskan」dan 「Kami adalah Sodagreen」
+## 「Sudah Saatnya Melepaskan」 dan 「Kami adalah Sodagreen」
 
-30 Mei 2022: Pada hari ulang tahun pembentukan Sodagreen, yaitu tanggal yang sama dengan perilisan _Air di dalam Ilusi_ dari School Rock National Taiwan University pada tahun 2004; Lin Weizhe membuat pernyataan di FB, mengumumkan pengabaian hak merek dagang "Sodagreen".
+30 Mei 2022: Pada hari jadi pembentukan Sodagreen, yaitu tanggal yang sama dengan perilisan 《空氣中的視聽與幻覺》 (Audiovisual dan Ilusi dalam Udara) saat acara School Rock di Universitas Nanhua tahun 2004: Lin Wei-che mengunggah sebuah pernyataan di FB, mengumumkan pengunduran dirinya dari kepemilikan merek dagang 「蘇打綠 Sodagreen」.
 
 Paragraf kunci dari pernyataan tersebut adalah sebagai berikut[^32][^42]:
 
-> "Ketika masalah ini sampai pada titik ini, ada suara batin yang mengatakan kepada saya 'sudah dilepaskan'."
+> 「Hal ini telah sampai pada titik hari ini, ada sebuah suara batin yang mengatakan kepada saya bahwa 『sudah saatnya melepaskan』.」
 >
-> "Saat pandemi paling parah, saya mengelola diri sendiri di rumah, berpikir dengan tenang, mengingat semua kenangan masa lalu. Saya tahu bahwa saya harus membuat keputusan, melepaskan masa lalu, baik yang baik maupun yang buruk sama saja. Jadi, saya memutuskan untuk melepaskan hak merek dagang. Dan mendoakan nama ini memiliki masa depan yang lebih baik."
+> 「Di masa pandemi yang paling parah, saya mengelola diri sendiri dengan tetap di rumah, berpikir dalam diam, dan mengenang setiap momen di masa lalu. Saya tahu saya harus membuat keputusan, melepaskan masa lalu, tidak peduli itu baik atau buruk. Oleh karena itu, saya memutuskan untuk melepaskan kepemilikan merek dagang ini. Dan saya mendoakan agar nama ini memiliki masa depan yang lebih baik.」
 >
-> "Hukum membantu mengklarifikasi fakta, tetapi juga menghancurkan perasaan dan kepercayaan antarmanusia."
+> 「Hukum membantu memperjelas fakta, namun juga menghancurkan perasaan dan kepercayaan antar manusia.」
 >
-> "Hidup itu singkat, semoga semua orang sehat dan aman, saya doakan kalian."
+> 「Life is short, saya harap semua orang sehat dan selamat, doa terbaik untuk kalian.」
 
-Tiga kata "sudah dilepaskan" sering dikutip. Namun konteks lengkapnya adalah "Ketika masalah ini sampai pada titik ini, ada suara batin yang mengatakan kepada saya 'sudah dilepaskan'"—seorang pihak yang kalah dalam lima gugatan menggambarkan keputusan untuk melepaskan merek dagang sebagai arahan dari "suara batin". Pernyataan ini diterbitkan secara lengkap oleh berbagai media seperti CNA dan Blow.
+Tiga kata 「sudah saatnya melepaskan」 (該放下了) dikutip secara luas. Namun konteks lengkapnya adalah 「Hal ini telah sampai pada titik hari ini, ada sebuah suara batin yang mengatakan kepada saya bahwa 『sudah saatnya melepaskan』」—seorang pihak yang mengalami lima kekalahan beruntun dalam gugatan hukum, mendeskripsikan keputusan untuk melepaskan merek dagang tersebut sebagai panduan dari sebuah "suara batin". Pernyataan ini diterbitkan secara lengkap oleh berbagai media seperti CNA, Blow, dan Marie Claire.
 
-Proses hukum terkait merek dagang tidak se-dramatis pernyataan tersebut. Enam merek dagang terkait "Sodagreen" yang dilepaskan oleh Lin Weizhe: lima di antaranya diajukan oleh perusahaan musik Lin Weizhe antara tahun 2007 hingga 2008 dan dialihkan ke perusahaan pada tahun 2013; sisanya diajukan langsung oleh perusahaan pada Maret 2013[^43]. Pelepasan merek dagang oleh Lin Weizhe tidak secara otomatis diperoleh oleh anggota Sodagreen: setelah ia melepaskannya, seseorang harus mengajukannya kembali. Hasil akhirnya adalah: Badan Kekayaan Intelektual Kementerian Ekonomi (TIPO) mengumumkan pada 1 Oktober 2022 bahwa nama grup "Sodagreen" telah memperoleh hak merek dagang dari "Sodagreen Co., Ltd." untuk jangka waktu 10 tahun[^44].
+Proses penanganan hukum atas merek dagang tidaklah sedramatis pernyataannya. Ada total enam merek dagang terkait 「蘇打綠 Sodagreen」 yang ditinggalkan oleh Lin Wei-che: lima di antaranya diajukan oleh Lin Wei-che Music Society antara tahun 2007 hingga 2008, lalu dialihkan ke perusahaan pada tahun 2013; satu lainnya diajukan langsung oleh perusahaan pada Maret 2013[^43]. Pengunduran diri Lin Wei-che dari merek dagang tidak berarti anggota Sodagreen secara otomatis mendapatkannya: setelah ia melepaskannya, harus ada seseorang yang mengajukan permohonan baru. Hasil akhirnya adalah: Taiwan Intellectual Property Office (TIPO) mengumumkan pada 1 Oktober 2022, bahwa nama grup 「蘇打綠」 telah memperoleh hak merek dagang oleh 「蘇打綠有限公司」 (Sodagreen Co., Ltd.) untuk jangka waktu 10 tahun[^44].
 
 18 Februari 2023. Taipei Arena.
 
-Konser yang diadakan oleh Sodagreen dengan nama "Yutingshi", berjudul _Malam di Aula Cihang_: "Cihang" adalah kode nama penggemar, dan "Malam" adalah citra malam hari. Dua pertunjukan, dua puluh ribu penonton[^1]. Ketika vokalis naik ke panggung dan menarik napas dalam-dalam, ia berteriak:
+Konser yang diadakan Sodagreen dengan nama 「魚丁糸」 (Wu Tsing-yen) berjudul 《池堂影夜》: 「池堂」 adalah kode untuk klub penggemar, dan 「影夜」 adalah citra malam hari. Dua pertunjukan, dua puluh ribu penonton[^1]. Saat vokalis berdiri di atas panggung dan menarik napas dalam-dalam, hal yang ia teriakkan adalah:
 
-> "Halo teman-teman di seluruh alam semesta, kami adalah 'Sodagreen'!"[^1]
+> 「Halo teman-teman di seluruh alam semesta, kami adalah 『蘇打綠』!」[^1]
 
-Kalimat ini pernah muncul sekali saat encore terakhir di Freedom Square pada tahun 2017. Saat itu adalah perpisahan. Kali ini, di Taipei Arena pada _Malam Cihang_, adalah kembalinya.
+Kalimat ini pernah muncul sekali pada saat encore terakhir di Plaza Kebebasan tahun 2017. Saat itu adalah sebuah perpisahan. Namun pada 《池堂影夜》 di Taipei Arena tahun 2023 ini, ini adalah sebuah kepulangan.
 
-Tiga bulan kemudian, 30 Mei 2023: lagi-lagi tanggal 30 Mei: Sodagreen mengadakan konser gratis _Sodagreen Round 2_ di Chiang Ching-kuang Memorial Hall. Wu Qingfeng mengatakan sesuatu di atas panggung[^45]:
+Tiga bulan kemudian, 30 Mei 2023: Kembali lagi tanggal 30 Mei: Sodagreen mengadakan konser gratis 《蘇打綠 Round 2》 di Memorial Hall Chiang Kai-shek. Wu Qing-feng berkata di atas panggung[^45]:
 
-> "Sudah lama menunggu, enam tahun ya, akhirnya bisa mengatakannya, kami adalah Sodagreen."
+> 「Sudah menunggu sangat lama, sekitar 6 tahun, akhirnya saya bisa mengatakannya, kami adalah Sodagreen.」
 
-Angka "enam tahun" itu dihitung dari hari pengumuman pembubaran pada 2 Januari 2017 hingga tahun 2023.
+Angka 「6 tahun」 ini dihitung dari hari pengumuman hiatus pada 2 Januari 2017 hingga tahun 2023.
 
-Setelah kembali, tur internasional Sodagreen dilanjutkan. Pada 22-24 Maret 2024, tiga kali di Hong Kong Coliseum: ini adalah pemberhentian pertama dalam tur _Seperempat Puluh Tahun_[^46]. Pada 20 April 2025, OVO Arena Wembley di London: ini adalah konser skala arena pertama Sodagreen di London. Pada 29 Mei 2025, Tokyo[^47].
+Setelah kembali, tur internasional Sodagreen dimulai kembali. Pada 22-24 Maret 2024, tiga pertunjukan di Hong Kong Coliseum: ini adalah pemberhentian pertama dalam kembalinya tur 《二十年一刻》 (Satu Momen Dua Puluh Tahun)[^46]. Pada 20 April 2025, OVO Arena Wembley, London: ini adalah pertama kalinya Sodagreen mengadakan konser tingkat arena di London. Pada 29 Mei 2025, Tokyo[^47].
 
-> 💡 **Tahukah Anda?** Penampilan luar negeri pertama Sodagreen adalah pada 11 Agustus 2007, di Cultural Center Politecnico di Singapore untuk konser "Spesial Hijau Musim Panas"[^48]. Dari Singapura hingga Wembley Arena di London, busur tur internasional ini telah berjalan hampir delapan belas tahun.
+> 💡 **Tahukah Anda?** Pertunjukan luar negeri pertama Sodagreen adalah pada 11 Agustus 2007, dalam konser 「今年夏天特別綠」 (Musim Panas Ini Sangat Hijau) yang diadakan di Pusat Kebudayaan Republic Polytechnic, Singapura[^48]. Dari Singapura hingga Wembley Arena di London, busur tur luar negeri ini telah menempuh perjalanan hampir delapan belas tahun.
 
-## Biaya Les 470 Juta: Pelajaran Merek Dagang bagi Band Indie Taiwan
+## Biaya Kuliah NT$470 Juta: Pelajaran Merek Dagang bagi Band Indie Taiwan
 
-Pada Juni 2025, pengadilan tingkat pertama di bidang kekayaan intelektual memutuskan bahwa Lin Weizhe harus membayar Suadalu sebesar 23,55 juta [^38]. Cakupan klaim awal yang diajukan oleh Suadalu adalah: penipuan pendapatan konser dan royalti, diperkirakan hampir 470 juta. Perbedaan antara jumlah ganti rugi 23,55 juta dan klaim awal 470 juta akan diselesaikan dalam proses litigasi selama beberapa tahun ke depan. Hingga artikel ini ditutup, belum ada kesimpulan pasti mengenai apakah pihak Lin Weizhe akan mengajukan banding atau bagaimana hasil dari pengadilan tingkat kedua.
+Pada Juni 2025, Pengadilan Kekayaan Intelektual dalam putusan tingkat pertama menyatakan: Lin Wei-che harus membayar ganti rugi sebesar NT$23,55 juta kepada Sodagreen[^38]. Cakupan tuntutan awal Sodagreen adalah: penggelapan pendapatan konser dan hak cipta yang diperkirakan mencapai hampir NT$470 juta. Kesenjangan antara putusan ganti rugi NT$23,55 juta dengan tuntutan awal sebesar NT$470 juta merupakan bagian dari proses hukum yang masih harus berjalan selama beberapa tahun ke depan. Apakah pihak Lin Wei-che akan mengajukan banding dan bagaimana hasil tingkat kedua, belum ada keputusan pasti saat artikel ini selesai disusun.
 
-Seluruh proses litigasi Suadalu telah dibahas secara luas di kalangan hukum Taiwan. Beberapa kantor hukum—Copyright Notes, tandemlaw, Juchun Law Firm, khcattorney (pengacara Tu Yunhao), dan weleadlaw—telah menganalisis kasus ini [^49][^50]. Dari analisis-analisis tersebut, dapat ditarik tiga konsensus di kalangan praktisi hukum:
+Seluruh proses litigasi Sodagreen telah dibahas secara luas di kalangan hukum Taiwan. Berbagai firma hukum seperti: Copyright Notes, tandemlaw, Juqun Law Firm, khcattorney (Pengacara Tu Yun-hao), dan weleadlaw: semuanya telah menulis analisis kasus mengenai perkara ini[^49][^50]. Dari analisis tersebut, dapat disimpulkan tiga konsensus di dunia hukum:
 
-Pertama, **hukum merek dagang Taiwan menggunakan sistem pendaftaran**. Siapa yang mendaftarkan lebih dulu ke TIPO (Administrasi Kekayaan Intelektual Kementerian Ekonomi), dialah pemegang hak merek dagang, dan hal ini tidak secara langsung terkait dengan "siapa yang pertama menggunakan nama ini" atau "siapa perwakilan dari nama tersebut". Suadalu telah tampil dengan nama itu sejak tahun 2003, tetapi karena baru didaftarkan oleh Lin Weizhe Music Company pada tahun 2007, maka Lin Weizhe Music Company adalah pendaftar pertama.
+Pertama, **hukum merek dagang di Taiwan menganut sistem pendaftaran (_registration system_)**. Siapa pun yang mendaftar lebih dulu ke TIPO (Taiwan Intellectual Property Office/Biro Kekayaan Intelektual Kementerian Ekonomi), dialah yang memegang hak merek dagang; hal ini tidak berhubungan langsung dengan "siapa yang menggunakan nama tersebut lebih dulu" atau "siapa perwakilan dari nama tersebut". Sodagreen telah menggunakan nama ini untuk tampil sejak tahun 2003, namun karena pendaftaran merek baru dilakukan oleh Lin Wei-che Music oleh Lin Wei-che pada tahun 2007, maka pihak yang mendaftar lebih dulu adalah Lin Wei-che Music.
 
-Kedua, **jika kontrak manajemen tidak secara eksplisit mengatur "kepemilikan merek dagang", maka merek dagang milik pendaftar**. Artinya, merek dagang dimiliki oleh perusahaan manajemen atau label rekaman, bukan oleh artisnya. Kontrak Suadalu dengan Lin Weizhe Music Company pada tahun itu tidak memiliki klausul yang jelas mengenai atribusi hak merek dagang.
+Kedua, **jika kontrak manajemen tidak memiliki perjanjian tertulis mengenai "kepemilikan merek dagang", maka merek tersebut milik pendaftar**. Artinya, merek tersebut milik perusahaan manajemen atau label, bukan milik artis. Kontrak Sodagreen dengan Lin Wei-che Music pada saat itu tidak memiliki klausul yang secara eksplisit mengatur kepemilikan hak merek dagang.
 
-Ketiga, **band seharusnya mendaftarkan merek dagang sejak debut**: Ini adalah saran konsisten dari kalangan hukum untuk semua band indie. Biaya pendaftaran merek dagang tidak mahal dan prosesnya tidak rumit, tetapi hal ini dapat mencegah perang hukum yang memakan waktu sepuluh, lima belas, atau dua puluh tahun di kemudian hari.
+Ketiga, **band seharusnya mengajukan merek dagang saat mereka memulai debut**: Ini adalah saran konsisten dari kalangan hukum bagi semua band indie. Biaya pengajuan merek dagang tidak mahal dan prosesnya tidak rumit, namun hal ini dapat menghindari perang hukum yang memakan waktu lama sepuluh, lima belas, atau dua puluh tahun kemudian.
 
-Pengacara Tu Yunhao secara khusus menyoroti satu poin dalam analisis kasusnya: kunci dari putusan tingkat kedua bukanlah penentuan popularitas seperti "apakah netizen bisa menyebutkan nama lengkap anggota band", melainkan berdasarkan prinsip **"sistem pendaftaran"** hukum merek dagang [^51]. Pengingat ini patut dicatat, karena banyak laporan berita menyederhanakan kasus ini menjadi perdebatan tentang "dukungan netizen" atau "pengakuan pasar," padahal logika pengadilan tidak beroperasi seperti itu.
+Pengacara Tu Yun-hao secara khusus menunjukkan satu poin dalam analisis kasusnya: kunci dari putusan tingkat kedua bukanlah penentuan popularitas seperti "apakah netizen bisa menyebutkan nama lengkap anggota band", melainkan berdasarkan prinsip "sistem pendaftaran" dalam hukum merek dagang[^51]. Pengingat ini patut dicatat, karena banyak laporan berita menyederhanakan kasus ini menjadi debat tentang "apakah netizen mendukung" atau "apakah pasar mengenal mereka", padahal logika pengadilan tidak bekerja seperti itu.
 
-Apa yang telah dipelajari oleh industri musik indie Taiwan dari litigasi Suadalu selama dua puluh tahun?
+Dari litigasi selama dua puluh tahun yang dialami Sodagreen ini, apa yang telah dipelajari oleh industri musik indie Taiwan secara keseluruhan?
 
-Dampak yang paling langsung adalah: antara tahun 2022 hingga 2025, jumlah band indie di Taiwan yang secara proaktif mendaftar merek dagang ke TIPO meningkat secara signifikan. Permintaan konsultasi hukum terhadap industri musik juga meningkat. Tindakan "mendaftarkan merek dagang sebelum debut" telah berubah dari tindakan yang dulunya dianggap "terlalu komersial dan tidak cukup indie" menjadi bentuk perlindungan diri dasar.
+Dampak yang paling langsung adalah: antara tahun 2022 hingga 2025, jumlah band indie di Taiwan yang secara proaktif mengajukan merek dagang ke TIPO meningkat secara signifikan. Permintaan konsultasi firma hukum terhadap industri musik juga meningkat. Tindakan "mengajukan merek dagang sebelum debut" yang dulunya dianggap sebagai langkah yang "terlalu komersial dan kurang indie", kini telah berubah menjadi bentuk perlindungan diri yang mendasar.
 
-Dari sudut pandang ini, litigasi Suadalu selama empat tahun bukan hanya mengorbankan waktu, uang, dan emosi mereka sendiri: tetapi juga merupakan pendidikan hukum kolektif bagi band indie Taiwan. Jumlah gugatan 470 juta, ganti rugi 23,55 juta, dan proses pengadilan selama enam setengah tahun adalah pelajaran yang mereka berikan kepada seluruh industri.
+Dilihat dari sudut pandang ini, litigasi selama empat tahun yang dialami Sodagreen tidak hanya memakan waktu, uang, dan emosi mereka sendiri: ini juga merupakan sebuah edukasi hukum kolektif bagi band-band indie di Taiwan. Nilai gugatan NT$470 juta, ganti rugi putusan sebesar NT$23,55 juta, dan proses pengadilan selama enam setengah tahun adalah pelajaran yang mereka ambil demi kepentingan seluruh industri.
 
-✦ **Hal pertama yang harus dilakukan oleh band indie di Taiwan adalah mendaftarkan nama grup.**
+✦ **Hal pertama yang harus dilakukan band indie Taiwan saat memulai debut adalah mendaftarkan nama band mereka terlebih dahulu.**
 
-# "Kami adalah 'Sodagreen'!"
+## "Kami adalah 『Sodagreen』!"
 
-Pada tanggal 18 Februari 2023, di panggung Taipei Arena, Wu Qingfeng menarik napas dalam-dalam dan berteriak: "Halo teman-teman dari seluruh alam semesta, kami adalah 'Sodagreen'!"
+Pada 18 Februari 2023, di atas panggung Taipei Arena, Wu Qing-feng menarik napas dalam-dalam dan berseru: "Halo teman-teman di seluruh alam semesta, kami adalah 『Sodagreen』!"
 
-Dua puluh ribu penonton menangis bersama.
+Dua puluh ribu penonton menangis bersama-sama.
 
-Sudah dua puluh dua tahun sejak panggung Golden Melody Awards Universitas Politik Nasional pada tahun 2001, dan sejak mereka membentuk band.
+Tepat dua puluh dua tahun berlalu sejak panggung Golden Melody Awards di Universitas Nanshan pada tahun 2001, dan sejak hari mereka membentuk band tersebut.
 
-Pemuda yang memenangkan penghargaan Tianyun saat SMA dan mendaftar kompetisi menyanyi kampus bersama seniornya saat kuliah masih bernyanyi hingga kini. Hanya saja, kali ini ia bisa menyanyikan "Lagu Cinta Kecil" miliknya tanpa memerlukan izin siapa pun.
+Pemuda yang memenangkan penghargaan Tianyun saat kelas tiga SMA dan langsung membentuk band bersama seniornya untuk mendaftar kompetisi menyanyi kampus saat tahun pertama kuliah, kini masih terus bernyanyi. Hanya saja kali ini, ia tidak lagi membutuhkan izin dari siapa pun untuk menyanyikan 〈Little Love Song〉 miliknya sendiri.
 
 ---
 
 **Bacaan Lanjutan**:
 
-- [Chang Hsien dan An Pu](/id/music/deserts-chang-and-anpu) — Pernyataan politik dari vokalis independen sezaman, kolektif band independen
-- [Musik Independen Taiwan](/id/music/indie-music-scene) — Ekosistem band indie di Taiwan
-- [Budaya Festival Musik Taiwan](/id/music/taiwan-music-festival-culture) — Festival Laut Gangliao dan platform penemuan band independen
-- [Mayday](/id/music/mayday-band) — Band ikonik Taiwan lainnya yang dibentuk pada tahun 1997, sebagai perbandingan model manajemen yang berbeda
-- [Golden Melody Awards](/id/music/pop-music-and-golden-melody-awards) — Konteks Sodagreen menyapu bersih Golden Melody
+- [Chang Hsuan dan Anpu](/id/music/deserts-chang-and-anpu) — Vokalis indie di era yang sama, pernyataan politik kolektif band indie
+- [Musik Independen Taiwan](/id/music/indie-music-scene) — Ekosistem band indie Taiwan
+- [Budaya Festival Musik Taiwan](/id/music/taiwan-music-festival-culture) — Festival Musik Lautan Keelung (Golden Goose) dan platform penemuan band indie
+- [Mayday](/id/music/mayday-band) — Band ikonik Taiwan lainnya yang didirikan pada tahun 1997, sebagai perbandingan model manajemen yang berbeda
+- [Golden Melody Awards](/id/music/pop-music-and-golden-melody-awards) — Konteks dominasi Sodagreen di Golden Melody Awards
 
 ---
 
 ## Sumber Gambar
 
-Artikel ini menggunakan gambar berlisensi CC BY-SA 4.0 dari Wikimedia Commons, semuanya di-_cache_ di `public/article-images/music/` untuk menghindari tautan panas:
+Artikel ini menggunakan gambar berlisensi Wikimedia Commons CC BY-SA 4.0, semuanya telah di-cache di `public/article-images/music/` untuk menghindari hotlinking:
 
-- [Tur Dunia Sodagreen Sepuluh Tahun 2014 - Penglihatan dan Ilusi di Udara (potongan enam orang)](https://commons.wikimedia.org/wiki/Category:Sodagreen) — Foto: Solomon203, 2014, CC BY-SA 4.0
+- [2014 Sodagreen 10th Anniversary World Tour - Audiovisual dan Ilusi dalam Udara (enam orang cropped)](https://commons.wikimedia.org/wiki/Category:Sodagreen) — Foto: Solomon203, 2014, CC BY-SA 4.0
 
 ---
 
 ## Referensi
 
-[^1]: [Suadalu Green Konser Rahasia di Cihang, 18 Februari 2023](https://www.chinatimes.com/realtimenews/20230218004344-260404) — Laporan berita real-time dari China Times yang merekam momen lengkap ketika Wu Qingfeng menyatakan 'Kami adalah Suadalu!' di konser kecil di Taipei pada 18 Februari 2023, beserta reaksi paduan suara penonton sebanyak dua puluh ribu orang.
+[^1]: [China Times 18-02-2023 Sods Green Chitang Movie Night Live](https://www.chinatimes.com/realtimenews/20230218004344-260404) — Laporan berita terkini China Times, mendokumentasikan momen lengkap saat Wu Qingfeng mengumumkan "Kami adalah 'Sodagreen'!" di Taipei Arena pada acara Chitang Movie Night tanggal 18-02-2023, dengan reaksi nyanyian bersama dari dua puluh ribu penonton.
 
-[^2]: [Entri Wikipedia Suadalu (Rekor Penghargaan Lagu)](https://zh.wikipedia.org/zh-tw/蘇打綠) — Artikel utama Suadalu di Wikipedia bahasa Mandarin, yang mencantumkan rekor lengkap mereka memenangkan lima penghargaan besar untuk album 'Winter Unfinished' dan tiga kali sebagai grup terbaik dalam Festival Lagu.
+[^2]: [Sodagreen entri Wikipedia bahasa Mandarin (Rekor Golden Melody Awards)](https://zh.wikipedia.org/zh-tw/蘇打綠) — Entri utama Sodagreen di Wikipedia bahasa Mandarin, yang mencantumkan secara lengkap catatan tiga kali kemenangan Grup Terbaik (ke-18 / 19 / 27) di Golden Melody Awards serta lima penghargaan untuk album "Winter Melon".
 
-[^3]: [Laporan Encore Terakhir di Plaza Liberty](https://www.juksy.com/article/58079) — Laporan langsung dari majalah Juksy pada awal 2017, yang mencatat detail 'encore terakhir' ketika anggota band membangun panggung sendiri di Plaza Liberty setelah acara 'Proyek Musik Nasional' berakhir pada 1 Januari 2017.
+[^3]: [Laporan langsung ansambel terakhir di Plaza Kebebasan](https://www.juksy.com/article/58079) — Laporan lapangan awal tahun 2017 dari majalah Juksy, mendokumentasikan detail acara "Encore Terakhir" di mana para anggota band menggunakan dana pribadi untuk membangun panggung di Plaza Kebebasan setelah berakhirnya program "Music Project" di National Concert Hall pada 01-01-2017.
 
-[^4]: [Laporan Gugatan 470 Juta dari Mirror Weekly](https://www.mirrormedia.mg/story/20250819ent010) — Liputan mendalam dari Mirror Weekly tertanggal 19 Agustus 2025, yang merangkum lingkup dan kemajuan gugatan Suadalu terhadap Lin Weizhe terkait tuduhan pencurian hak cipta konser senilai hampir 470 juta.
+[^4]: [Mirror Media laporan gugatan NT$470 juta](https://www.mirrormedia.mg/story/20250819ent010) — Laporan mendalam Mirror Media tanggal 19-08-2025, merangkum cakupan tuduhan dan kemajuan hukum terkait gugatan Sodagreen terhadap Lin Wei-che mengenai konser dan penggelapan hak cipta dengan nilai mendekati NT$470 juta.
 
-[^5]: [Entri Utama Wikipedia Suadalu](https://zh.wikipedia.org/zh-tw/蘇打綠) — Artikel lengkap Suadalu di Wikipedia bahasa Mandarin, termasuk garis waktu dari pembentukan band pada April 2001, penetapan formasi enam orang pada Maret 2003, Festival Laut Gongliao pada Juli 2003, hingga sebelum hiatus.
+[^5]: [Sodagreen entri utama Wikipedia bahasa Mandarin](https://zh.wikipedia.org/zh-tw/蘇打綠) — Entri lengkap Sodagreen di Wikipedia bahasa Mandarin, mencakup pembentukan band pada April 2001, penetapan formasi enam orang pada Maret 2003, Festival Laut Gongliao Juli 2003, dan kronologi lengkap sebelum masa hiatus.
 
-[^6]: [Halaman Sejarah Resmi Jin Xuan Award Universitas Politik Nasional](https://www.nccu.edu.tw/news/detail/52) — Dokumen sejarah resmi dari National Chengchi University (NCCU), yang mencatat sejarah lengkap dan pemenang setiap edisi Jin Xuan Award sejak edisi pertama pada tahun 1984.
+[^6]: [Halaman resmi sejarah Golden Melody Awards NCCU](https://www.nccu.edu.tw/news/detail/52) — Data sejarah resmi Universitas Nasional Nanda dari Perpustakaan Universitas Nasional Nanda, mencatat sejarah lengkap Golden Melody Awards NCCU sejak edisi pertama tahun 1984 hingga para pemenang setiap tahunnya.
 
-[^7]: [Entri Wikipedia Wu Qingfeng](https://zh.wikipedia.org/zh-hant/吳青峰) — Artikel pribadi Wu Qingfeng di Wikipedia bahasa Mandarin, yang mencatat latar belakang pendidikan dan karir seperti juara kelompok kreatif di Shida Junior High School pada tahun 1999, penghargaan popularitas grup terbaik di Jin Xuan Award NCCU pada tahun 2001, dan penerimaan masuk ke departemen Tiongkok di NCCU.
+[^7]: [Wu Qingfeng entri Wikipedia bahasa Mandarin](https://zh.wikipedia.org/zh-hant/吳青峰) — Entri pribadi Wu Qingfeng di Wikipedia bahasa Mandarin, mencatat riwayat pendidikan dan pengalaman seperti juara kategori komposisi penghargaan Tianyun di SMA Affiliated Senior High School of NTNU tahun 1999, Penghargaan Popularitas Terbaik kategori grup di Golden Melody Awards NCCU tahun 2001, serta penerimaan melalui jalur rekomendasi di Departemen Bahasa Mandarin NCCU.
 
-[^8]: [Marie Claire 50944: Penamaan Fish Thread dan Kisah Suadalu](https://www.marieclaire.com.tw/entertainment/music/50944) — Liputan mendalam dari Marie Claire pada tahun 2020, yang mencatat kisah penamaan band Suadalu yang dibentuk oleh drummer Shi Junwei dengan menggabungkan 'Suadalu' (dari nama) dan 'Lu' (hijau) yang paling disukai Wu Qingfeng.
+[^8]: [Marie Claire 50944 Penamaan Accuse Shine dan kiasan Sodagreen](https://www.marieclaire.com.tw/entertainment/music/50944) — Laporan mendalam Marie Claire tahun 2020, mencatat asal-usul nama band Sodagreen yang dibentuk dari usulan drummer Shi Jun-wei dengan kata "Soda" ditambah warna hijau "Green" yang paling disukai Wu Qingfeng.
 
-[^9]: [Entri Wu Qingfeng di Jaringan Memori NCCU](https://nccuwiki.lib.nccu.edu.tw/index.php/吳青峰) — Wiki sejarah kampus NCCU yang dibangun oleh perpustakaan, merupakan catatan primer tentang penerimaan Wu Qingfeng ke departemen Tiongkok di Universitas Politik pada tahun 2000.
+[^9]: [Entri Wu Qingfeng di situs Memori NCCU](https://nccuwiki.lib.nccu.edu.tw/index.php/吳青峰) — Wiki sejarah kampus NCCU yang dibangun oleh Perpustakaan Universitas Nasional Nanda, merupakan catatan tangan pertama mengenai masuknya Wu Qingfeng ke Departemen Bahasa Mandarin NCCU melalui jalur rekomendasi pada tahun 2000.
 
-[^10]: [Entri Wikipedia He Jingyang](https://zh.wikipedia.org/zh-tw/何景揚) — Artikel pribadi He Jingyang di Wikipedia bahasa Mandarin, yang mencatat latar belakangnya dari Institut Administrasi Publik NCCU, bergabung dengan Suadalu sebagai gitaris akustik pada Maret 2003, dan perbedaan pendapat mengenai tanggal masuk band dalam wawancara Yahoo tahun 2004.
+[^10]: [He Jing-yang entri Wikipedia bahasa Mandarin](https://zh.wikipedia.org/zh-tw/何景揚) — Entri pribadi He Jing-yang di Wikipedia bahasa Mandarin, mencatat studi di Institut Administrasi Publik NCCU, bergabung dengan Sodagreen sebagai pemain gitar akustik pada Maret 2003, serta perbedaan informasi mengenai waktu bergabungnya pada hari ulang tahun tahun 2004 dalam wawancara Yahoo.
 
-[^11]: [Halaman Artis Shi Junwei Yamaha](https://tw.yamaha.com/zh/artists/j/jun_wei_shi.html) — Halaman artis resmi Taiwan dari merek instrumen Yamaha, merupakan catatan primer tentang peran Shi Junwei sebagai drummer dan endorsement peralatan, termasuk latar belakang pendidikan di Departemen Sosiologi NCCU.
+[^11]: [Halaman artis Yamaha Shi Jun-wei](https://tw.yamaha.com/zh/artists/j/jun_wei_shi.html) — Halaman resmi artis Yamaha Taiwan, merupakan catatan tangan pertama mengenai identitas Shi Jun-wei sebagai drummer dan duta peralatan musik, termasuk informasi latar belakang pendidikan di Departemen Sosiologi NCCU.
 
-[^12]: [Entri Wikipedia Suadalu 'Winter Unfinished'](https://zh.wikipedia.org/zh-tw/冬_未了) — Artikel album 'Winter Unfinished' di Wikipedia bahasa Mandarin, yang mencatat proses produksi di mana A Gong (Gong Yuqi) menyelesaikan partitur orkestra untuk 70 orang sendirian setelah mengasingkan diri selama tiga bulan, dan kolaborasi dengan German Pops Orchestra beranggotakan 60 orang.
+[^12]: [Sodagreen "Winter Melon" entri Wikipedia bahasa Mandarin](https://zh.wikipedia.org/zh-tw/冬_未了) — Entri album "Winter Melon" di Wikipedia bahasa Mandarin, mencatat proses produksi di mana Ah Gong (Gong Yu-qi) menyelesaikan skor simfoni untuk 70 orang sendirian selama tiga bulan isolasi, serta kolaborasi dengan German Pops Orchestra yang terdiri dari 60 pemain simfoni.
 
-[^13]: [Wawancara Lin Weizhe di Weekly Today](https://www.businesstoday.com.tw/article/category/154769/post/201512100013/) — Wawancara mendalam dari Weekly Today pada tahun 2015, di mana Lin Weizhe mengulas konteks lengkap ketika ia memutuskan 'inilah kelompoknya' saat menemukan Suadalu di Festival Laut Gongliao pada tahun 2003.
+[^13]: [Wawancara Lin Wei-che di Ini Weekly](https://www.businesstoday.com.tw/article/category/154769/post/201512100013/) — Wawancara mendalam Ini Weekly tahun 2015, di mana Lin Wei-che meninjau kembali konteks lengkap saat ia membuat keputusan instan "inilah grupnya" ketika menemukan Sodagreen pada Festival Laut Gongliao tahun 2003.
 
-[^14]: [Paragraf 'Laki-laki yang Tidak Jelas/Perempuan yang Tidak Jelas' Wikipedia Suadalu](https://zh.wikipedia.org/zh-tw/蘇打綠) — Detail dari artikel utama Suadalu di Wikipedia bahasa Mandarin, yang mencatat bagaimana Lin Weizhe mengubah ulasan musisi lain tentang suara Wu Qingfeng sebagai 'tidak maskulin dan tidak feminin' menjadi 'Laki-laki yang Tidak Jelas/Perempuan yang Tidak Jelas' untuk dicantumkan dalam materi rekaman.
+[^14]: [Bagian teks "Antara Pria dan Wanita" di Wikipedia Sodagreen](https://zh.wikipedia.org/zh-tw/蘇打綠) — Entri utama Sodagreen di Wikipedia bahasa Mandarin mencatat detail bagaimana Lin Wei-che mengubah komentar musisi lain tentang suara Wu Qingfeng yang "tidak pria tidak wanita" menjadi "antara pria dan wanita" dalam teks promosi album.
 
-[^15]: [Entri Wikipedia Penglihatan dan Ilusi di Udara](https://zh.wikipedia.org/zh-hant/空氣中的視聽與幻覺) — Artikel lagu tunggal perdana Suadalu di Wikipedia bahasa Mandarin, yang mencatat detail perilisan bersama dengan Chen Shan-ni dan Chen Qizhen pada konser School Rock NCCU tanggal 30 Mei 2004.
+[^15]: [Audiovisual dalam Udara entri Wikipedia bahasa Mandarin](https://zh.wikipedia.org/zh-hant/空氣中的視聽與幻覺) — Entri single perdana Sodagreen di Wikipedia bahasa Mandarin, mencatat detail debut bersama Sandee Chan dan Cheer Chen pada konser School Rock NCCU tanggal 30-05-2004.
 
-[^16]: [Blow (StreetVoice) Lin Wei-che's Full Statement, 30 May 2022](https://blow.streetvoice.com/60829/) — Majalah musik StreetVoice yang diterbitkan oleh Blow menampilkan secara lengkap pernyataan FB Lin Wei-che mengenai penyerahan merek dagang dan konteks sejarah 'Soda Green'.
+[^16]: [Blow (StreetVoice) Pernyataan Lengkap Lin Wei-che 30-05-2022](https://blow.streetvoice.com/60829/) — Blow, majalah musik di bawah naungan StreetVoice, memuat pernyataan lengkap FB dari Lin Wei-che mengenai pelepasan merek dagang pada 30-05-2022 serta konteks sejarah "Sodagreen Day".
 
-[^17]: [Entri Wikipedia zh.wikipedia untuk Soda Green (Album dengan nama yang sama)](<https://zh.wikipedia.org/zh-tw/蘇打綠_(專輯)>) — Entri Wikipedia bahasa Mandarin untuk album pertama berjudul sama dari Soda Green, dirilis pada 3 September 2005, diproduksi oleh Lin Wei-che Music, berisi 11 lagu selama 53 menit 40 detik, dan detail bonus pra-pemesanan 'Soda Magazine sodazine 1'.
+[^17]: [Sodagreen (Album dengan Judul yang Sama) Entri zh.wikipedia](<https://zh.wikipedia.org/zh-tw/蘇打綠_(專輯)>) — Entri Wikipedia bahasa Mandarin untuk album pertama Sodagreen, dirilis pada 03-09-2005, diproduksi oleh Lin Wei-che Music, terdiri dari 11 lagu dengan durasi 53 menit 40 detik, serta rincian hadiah pra-pesan "Sodazine 1".
 
-[^18]: [Entri Wikipedia zh.wikipedia untuk "Xiao Yu Zhou" (Dunia Kecil)](<https://zh.wikipedia.org/zh-tw/小宇宙_(蘇打綠專輯)>) — Entri Wikipedia bahasa Mandarin untuk album rekaman kedua dari Soda Green, dirilis pada 20 Oktober 2006, termasuk latar belakang penciptaan lirik dan musik 'Xiao Qing Ge'.
+[^18]: [“Little Universe” Entri zh.wikipedia](<https://zh.wikipedia.org/zh-tw/小宇宙_(蘇打綠專輯)>) — Entri Wikipedia bahasa Mandarin untuk album studio kedua Sodagreen, dirilis pada 20-10-2006, mencakup latar belakang penulisan lirik dan komposisi lagu "Little Love Song".
 
-[^19]: [Entri Wikipedia zh.wikipedia untuk "Keindahan yang Tak Tertandingi"](https://zh.wikipedia.org/zh-tw/無與倫比的美麗) — Entri Wikipedia bahasa Mandarin untuk album rekaman ketiga dari Soda Green, mencatat konteks di mana 'Fantasi Empat Musim' mulai muncul sebagai konsep proyek.
+[^19]: [“Unparalleled Beauty” Entri zh.wikipedia](https://zh.wikipedia.org/zh-tw/無與倫比的美麗) — Entri Wikipedia bahasa Mandarin untuk album studio ketiga Sodagreen, mencatat konteks munculnya konsep Vivaldi Project melalui lagu "Four Seasons Rhapsody".
 
-[^20]: [Ulasan Keseluruhan Proyek Vivaldi oleh flipermag](https://flipermag.com/2016/08/21/sodagreen-2/) — Ulasan mendalam dari majalah desain Flipermag pada 21 Agustus 2016, yang menyimpulkan Proyek Vivaldi sebagai gaya empat kota musim: 'Folklore Chun Tai, Rock London Musim Panas, Puisi Beijing Musim Gugur, Klasik Berlin Musim Dingin'.
+[^20]: [flipermag Tinjauan Umum Empat Kota Proyek Vivaldi](https://flipermag.com/2016/08/21/sodagreen-2/) — Ulasan mendalam dari majalah desain flipermag pada 21-08-2016, yang merangkum Proyek Vivaldi sebagai gaya empat musim di empat kota: "Folk Taitung di Musim Semi, Rock London di Musim Panas, Puisi Beijing di Musim Gugur, dan Klasik Berlin di Musim Dingin".
 
-[^21]: [Entri Wikipedia zh.wikipedia untuk "Musim Semi - Hari Cerah"](https://zh.wikipedia.org/zh-tw/春・日光) — Entri Wikipedia bahasa Mandarin untuk album pertama Proyek Vivaldi, dirilis pada 8 Mei 2009, dengan kota tematik Taitung dan nuansa musik folk musim semi.
+[^21]: [“Spring · Sunlight” Entri zh.wikipedia](https://zh.wikipedia.org/zh-tw/春・日光) — Entri Wikipedia bahasa Mandarin untuk album pertama Proyek Vivaldi, dirilis pada 08-05-2009, dengan tema kota Taitung yang bernuansa folk musim semi.
 
-[^22]: [Entri Wikipedia zh.wikipedia tentang "Musim Panas/Mania" dan detail rekaman di London](https://zh.wikipedia.org/zh-tw/夏／狂熱) — Entri Wikipedia bahasa Mandarin untuk album kedua Proyek Vivaldi, dirilis pada 11 September 2009, mencatat biaya sekitar sepuluh juta Dolar Taiwan untuk rekaman di 'The Pool' Miloco Studios, London.
+[^22]: [“Summer / Frenzy” Entri zh.wikipedia dan Detail Rekaman London](https://zh.wikipedia.org/zh-tw/夏／狂熱) — Entri Wikipedia bahasa Mandarin untuk album kedua Proyek Vivaldi, dirilis pada 11-09-2009, mencatat pengeluaran rekaman di Miloco Studios "The Pool", London yang mencapai hampir NT$10 juta.
 
-[^23]: [Entri Wikipedia zh.wikipedia tentang "Musim Gugur: Kisah"](https://zh.wikipedia.org/zh-tw/秋:故事) — Entri Wikipedia bahasa Mandarin untuk album ketiga Proyek Vivaldi, dirilis pada 18 September 2013, dengan kota tematik Beijing dan aransemen yang menggunakan instrumen tradisional Tiongkok seperti guzheng, erhu, dan suona.
+[^23]: [“Autumn: Stories” Entri zh.wikipedia](https://zh.wikipedia.org/zh-tw/秋:故事) — Entri Wikipedia bahasa Mandarin untuk album ketiga Proyek Vivaldi, dirilis pada 18-09-2013, dengan tema kota Beijing, menggunakan instrumen tradisional Tiongkok seperti guzheng, erhu, dan suona dalam aransemennya.
 
-[^24]: [Entri Wikipedia zh.wikipedia tentang "Musim Dingin Belum Selesai" dan kolaborasi dengan German Pops Orchestra](https://zh.wikipedia.org/zh-tw/冬_未了) — Entri Wikipedia bahasa Mandarin untuk album keempat Proyek Vivaldi, dirilis pada 4 November 2015, mencatat rekaman di Berlin bersama orkestra simfoni 60 orang, German Pops Orchestra.
+[^24]: [“Winter Unfinished” dan Entri Kolaborasi dengan German Pops Orchestra](https://zh.wikipedia.org/zh-tw/冬_未了) — Entri Wikipedia bahasa Mandarin untuk album keempat Proyek Vivaldi, dirilis pada 04-11-2015, mencatat rekaman di Berlin dan kolaborasi dengan orkestra simfoni beranggotakan 60 orang dari German Pops Orchestra.
 
-[^25]: [Arsip National Cultural Memory Bank - Penghargaan Golden Melody ke-27](https://memory.culture.tw/Home/Detail?Id=216201&IndexCode=Culture_Object) — Dokumen arsip resmi dari National Cultural Memory Bank mengenai penghargaan Golden Melody ke-27, termasuk daftar lengkap kelima penghargaan untuk 'Musim Dingin Belum Selesai'.
+[^25]: [Golden Melody Awards ke-27 — Arsip National Cultural Memory Bank](https://memory.culture.tw/Home/Detail?Id=216201&IndexCode=Culture_Object) — Data koleksi resmi dari National Cultural Memory Bank mengenai catatan pemenang Golden Melody Awards ke-27, termasuk daftar lengkap lima penghargaan besar untuk "Winter Unfinished".
 
-[^26]: [Ulasan Musik Hou An tentang "Musim Dingin Belum Selesai" di musictalk.blog](https://musictalk.blog/2015/11/07/【專輯】《冬-未了》-韋瓦第第終章一切回歸音樂/) — Ulasan musik panjang oleh kritikus Hou An di musictalk.blog pada 7 November 2015, yang merupakan sumber asli kalimat 'Tidak ada jawaban, biasanya adalah satu-satunya jawaban kehidupan'.
+[^26]: [Ulasan Musik Hou An untuk “Winter Unfinished” musictalk.blog](https://musictalk.blog/2015/11/07/【專輯】《冬-未了》-韋瓦第第終章一切回歸音樂/) — Ulasan musik panjang oleh kritikus Hou An di musictalk.blog pada 07-11-2015 mengenai "Winter Unfinished", yang merupakan sumber asli dari kalimat "Tidak ada jawaban, biasanya itulah satu-satunya jawaban dalam hidup".
 
-[^27]: [Ulasan Musik Ji Ming Shui: Dari Independen Menuju Pasar (Standpoint News)](https://www.thestandnews.com/culture/從獨立走向市場蘇打綠-韋瓦第計畫-總評/) — Ulasan keseluruhan Proyek Vivaldi oleh kritikus Ji Ming Shui yang diterbitkan di Standpoint News, menempatkan seluruh seri dalam konteks dialektis transisi dari band independen ke pasar.
+[^27]: [Ulasan Musik Ji Ming Shui: Dari Independen Menuju Pasar (The News Lens)](https://www.thestandnews.com/culture/從獨立走向市場蘇打綠-韋瓦第計畫-總評/) — Tinjauan umum Proyek Vivaldi yang diterbitkan oleh kritikus musik Ji Ming Shui di The News Lens, memposisikan seluruh seri dalam konteks dialektika dari band independen menuju pasar.
 
-[^28]: [Daftar Konser Soda Green zh.wikipedia](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Entri kronologis lengkap konser Soda Green di Wikipedia bahasa Mandarin, termasuk jadwal dan daftar lagu untuk tur perpisahan 'After Summer' di lima kota pada tahun 2016.
+[^28]: [Daftar Konser Sodagreen zh.wikipedia](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Entri kronologi lengkap konser Sodagreen di Wikipedia bahasa Mandarin, mencakup jadwal dan daftar lagu untuk tur perpisahan "After Summer" 2016 yang terdiri dari sembilan pertunjukan di lima kota.
 
-[^29]: [Halaman Resmi Proyek Musik NSO Orchestra Nasional](https://npac-nso.org/zh/program/2017) — Dokumen asli dari halaman acara orkestra nasional yang mencatat konser kolaborasi antara Soda Green dan NSO pada 1 Januari 2017, 'Proyek Musik'.
+[^29]: [Halaman Resmi Program Musik NSO National Symphony Orchestra](https://npac-nso.org/zh/program/2017) — Halaman program resmi National Symphony Orchestra, catatan tangan pertama mengenai konser kolaborasi Sodagreen dan NSO dalam "Music Project" pada 01-01-2017.
 
-[^30]: [Daftar Konser Soda Green zh.wikipedia — Pengumuman Libur Tahun 2016](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Entri daftar konser Wikipedia bahasa Mandarin yang mencatat pengumuman resmi Lin Wei-che pada 1 Oktober 2016 mengenai 'istirahat tiga tahun'.
+[^30]: [Daftar Konser Sodagreen zh.wikipedia — Pengumuman Hiatus 2016](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Entri daftar konser Sodagreen di Wikipedia bahasa Mandarin yang mencatat versi resmi pengumuman "hiatus selama tiga tahun" oleh Lin Wei-che pada 01-10-2016.
 
-[^31]: [Times報: Fish-Ding-Si merebut kembali Sodagreen](https://time.udn.com/udntime/story/122834/6982447) — Laporan mendalam dari United News Net Times yang menyusun narasi pihak anggota Sodagreen mengenai situasi sebelum dan sesudah pembubaran dalam proses litigasi, termasuk pernyataan sepihak Wu Qingfeng di luar pengadilan dan dalam surat gugatan.
+[^31]: [Bao Shiguang: Wu Tsing-yen Merebut Kembali Sodagreen](https://time.udn.com/udntime/story/122834/6982447) — Laporan tinjauan mendalam dari UDN Bao Shiguang yang merangkum pernyataan para anggota Sodagreen selama proses litigasi mengenai situasi sebelum dan sesudah hiatus, termasuk pernyataan sepihak Wu Qing-feng di luar pengadilan dan dalam dokumen gugatan.
 
-[^32]: [Kyodo News 30 Mei 2022 Pernyataan Lin Weizhe tentang Pengabaian Merek Dagang FB](https://www.cna.com.tw/news/amov/202205300081.aspx) — Berita instan dari Kyodo News pada 30 Mei 2022, menerbitkan secara lengkap pernyataan Lin Weizhe di FB mengenai pengunduran diri kepemilikan merek dagang 'Sodagreen'.
+[^32]: [CNA 2022-05-30 Pernyataan FB Lin Wei-che Melepaskan Merek Dagang](https://www.cna.com.tw/news/amov/202205300081.aspx) — Berita terkini dari Central News Agency (CNA) pada 30 Mei 2022, yang memuat teks lengkap pernyataan Lin Wei-che di FB mengenai pengumuman pelepasan hak kepemilikan merek dagang "Sodagreen".
 
-[^33]: [Entri Wikipedia 《Space Man》](<https://zh.wikipedia.org/zh-tw/太空人_(專輯)>) — Entri album rekaman studio pribadi pertama Wu Qingfeng dalam Bahasa Mandarin, dirilis pada 6 September 2019, yang merupakan karya pribadi selama masa pembubaran, bukan 'pembelotan'.
+[^33]: [Entri Wikipedia 《The Astronaut》](<https://zh.wikipedia.org/zh-tw/太空人_(專輯)>) — Entri Wikipedia bahasa Mandarin untuk album studio solo pertama Wu Qing-feng yang dirilis pada 06-09-2019; ini adalah karya pribadi selama masa hiatus dan bukan merupakan "keluar dari grup".
 
-[^34]: [Siaran Pers Pengadilan Distrik Taipei Utara Kehakiman Agung Taiwan No. 109 Zhi Su 5](https://www.judicial.gov.tw/tw/cp-1888-442101-c6828-1.html) — Siaran pers dari Pengadilan Distrik Taipei Utara di Taiwan yang mencatat nomor kasus dan lingkup kasus penuntutan Wu Qingfeng oleh Kejaksaan Taipei pada 24 Februari 2020, sebagai dokumen utama litigasi.
+[^34]: [Pengadilan Distrik Taipei: Siaran Pers Kasus Intelektual No. 5 Tahun 109](https://www.judicial.gov.tw/tw/cp-1888-442101-c6828-1.html) — Siaran pers Pengadilan Distrik Taipei, Taiwan, yang mencatat nomor kasus dan cakupan perkara penuntutan oleh Kejaksaan Distrik Taipei terhadap Wu Qing-feng atas pelanggaran undang-undang hak cipta pada 24-02-2020; merupakan data primer litigasi.
 
-[^35]: [Xu Xing Wen udn Lin Weizhe Lima Kali Kalah](https://stars.udn.com/star/story/10092/5533257) — Laporan dari United News Net Xu Xing Wen pada tahun 2021 yang menyusun urutan lengkap gugatan di mana Lin Weizhe mengalami empat kekalahan perdata dan satu kekalahan pidana terhadap Wu Qingfeng, total lima kali kalah.
+[^35]: [Xu Xingwen UDN: Lima Kekalahan Beruntun Lin Wei-che](https://stars.udn.com/star/story/10092/5533257) — Laporan rangkaian litigasi lengkap dari UDN Xu Xingwen tahun 2021 yang merangkum lima kekalahan beruntun Lin Wei-che, terdiri dari empat kekalahan perdata dan satu kekalahan pidana terhadap Wu Qing-feng.
 
-[^36]: [Liberty Times Pernyataan Luar Pengadilan Wu Qingfeng 30 Maret 2021](https://news.ltn.com.tw/news/society/breakingnews/3484046) — Berita instan dari Liberty Times pada 30 Maret 2021, mencatat transkrip kata per kata wawancara media dengan Wu Qingfeng di luar pengadilan yang menyatakan 'Saya orang yang pernah saya anggap sebagai ayah'.
+[^36]: [Liberty Times 2021-03-30 Pernyataan Wu Qing-feng di Luar Pengadilan](https://news.ltn.com.tw/news/society/breakingnews/3484046) — Berita terkini dari Liberty Times pada 30-03-2021, yang mencatat transkrip verbatim wartawan saat Wu Qing-feng berbicara kepada media di luar pengadilan mengenai "orang yang pernah saya anggap sebagai ayah".
 
-[^37]: [CTWANT Ringkasan Pernyataan Wu Qingfeng 4000 Kata](https://www.ctwant.com/article/116751) — Berita instan dari CTWANT Zhoukan Wang pada 11 Mei 2021, mentranskrip secara lengkap pernyataan FB sepanjang 4000 kata oleh Wu Qingfeng, termasuk dua bagian penting verbatim yang dimulai dengan 'Saya tidak berutang apa pun dalam hal moral atau emosional' dan diakhiri dengan 'Musik kehilangan jiwanya'.
+[^37]: [CTWANT Ringkasan Pernyataan 4.000 Kata Wu Qing-feng](https://www.ctwant.com/article/116751) — Berita terkini dari CTWANT pada 11-05-2021, yang mentranskrip lengkap pernyataan FB 4.000 kata dari Wu Qing-feng, termasuk dua bagian verbatim penting: pembuka "Saya tidak berutang apa pun baik secara logika maupun perasaan" dan penutup "Begitu musik kehilangan jiwanya".
 
-[^38]: [Mirror Weekly Ganti Nama Kompensasi Kekayaan Intelektual 23,55 Juta dan Gugatan 470 Juta](https://www.mirrormedia.mg/story/20250819ent010) — Laporan mendalam dari Mirror Weekly pada 19 Agustus 2025, mencatat ringkasan lengkap gugatan di mana Pengadilan Kekayaan Intelektual memutuskan Lin Weizhe harus membayar 23,55 juta pada sidang pertama bulan Juni 2025, sementara tuntutan asli Sodagreen menuduh penggelapan pendapatan konser dan royalti hampir 470 juta.
+[^38]: [Mirror Media: Gugatan Ganti Rugi Kekayaan Intelektual NT$23,55 Juta dan NT$470 Juta](https://www.mirrormedia.mg/story/20250819ent010) — Laporan mendalam Mirror Media pada 19-08-2025, yang mencatat ringkasan litigasi lengkap di mana Pengadilan Kekayaan Intelektual pada Juni 2025 memutuskan Lin Wei-che membayar ganti rugi NT$23,55 juta, sementara gugatan asli Sodagreen menuduh penggelapan pendapatan konser dan hak cipta sebesar hampir NT$470 juta.
 
-[^39]: [Mirror Weekly Ganti Nama Fish-Ding-Si](https://www.mirrormedia.mg/story/20200703edi014) — Laporan dari Mirror Weekly pada 3 Juli 2020, mencatat garis waktu lengkap pendaftaran perusahaan Fish-Ding-Si pada 23 Agustus 2019 dan pengumuman publik pada 3 Juli 2020 mengenai perilisan musik atas nama band Fish-Ding-Si.
+[^39]: [Mirror Media: Ganti Nama Menjadi Wu Tsing-yen](https://www.mirrormedia.mg/story/20200703edi014) — Laporan Mirror Media pada 03-07-2020, yang mencatat lini masa lengkap pendaftaran perusahaan Wu Tsing-yen Co., Ltd. pada 23-08-2019 dan pengumuman publik untuk merilis musik dengan nama band Wu Tsing-yen pada 03-07-2020.
 
-[^40]: [BIOS monthly Nama yang Hilang dan Ditemukan Kembali Kepercayaan](https://www.biosmonthly.com/article/11219) — Wawancara mendalam majalah budaya BIOS monthly, mencatat secara lengkap kisah di balik nama samaran keenam anggota Fish-Ding-Si (Qingfeng/Rizhu, Xinyi/Xiangwo, Xiaowei/Hanye, Afu/Koda, Jiakai/Shidu, Agong/Jinba).
+[^40]: [BIOS monthly: Nama yang Kembali Ditemukan dan Kepercayaan](https://www.biosmonthly.com/article/11219) — Wawancara mendalam majalah budaya BIOS monthly, yang mencatat lengkap asal-usul permainan kata dari nama panggung keenam anggota Wu Tsing-yen (Qing-feng/Ri-chu, Xin-yi/Xiang-wo, Xiao-wei/Ba-nv, A-fu/Ke-tian, Jia-kai/Shi-dou, A-gong/Jin-ba).
 
-[^41]: [Marie Claire Rencana Reproduksi 63071](https://www.marieclaire.com.tw/entertainment/music/63071) — Laporan mendalam dari Marie Claire yang mencatat pengaturan rencana reproduksi Fish-Ding-Si di mana setiap rekaman memiliki anggaran ganda dan lagu ganda, dengan perkiraan lebih dari 200 lagu direkam ulang.
+[^41]: [Marie Claire: Proyek Rekonstruksi 63071](https://www.marieclaire.com.tw/entertainment/music/63071) — Laporan mendalam Marie Claire yang mencatat pengaturan proyek rekonstruksi Wu Tsing-yen untuk merekam dua kali lipat jumlah lagu dengan anggaran dua kali lipat, dengan target rekaman ulang lebih dari 200 lagu.
 
-[^42]: [Blow (StreetVoice) Pernyataan Lengkap Lin Weizhe](https://blow.streetvoice.com/60829/) — Majalah musik di bawah Blow StreetVoice, menerbitkan secara lengkap versi pernyataan FB Lin Weizhe pada 30 Mei 2022 yang mencakup bagian penting seperti 'Sudah dilepaskan' dan 'Hukum membantu mengklarifikasi fakta tetapi menghancurkan emosi dan kepercayaan'.
+[^42]: [Blow (StreetVoice): Teks Lengkap Pernyataan Lin Wei-che](https://blow.streetvoice.com/60829/) — Majalah musik di bawah StreetVoice, Blow, yang pada 30-05-2022 memuat teks lengkap pernyataan FB Lin Wei-che mengenai pelepasan merek dagang, termasuk bagian penting seperti "Sudah saatnya melepaskan" dan "Hukum membantu memperjelas fakta tetapi menghancurkan perasaan dan kepercayaan".
 
-[^43]: [Catatan Hak Cipta Analisis Sengketa Merek Dagang](https://www.copyrightnote.org/ArticleContent.aspx?ID=1&aid=2955) — Situs web profesional hukum Catatan Hak Cipta menganalisis sengketa merek dagang Sodagreen, termasuk seluruh riwayat hukum di mana 6 merek dagang diajukan oleh Lin Weizhe Music pada periode 2007-2013 dan kemudian dialihkan ke perusahaan.
+[^43]: [Catatan Hak Cipta: Analisis Sengketa Merek Dagang](https://www.copyrightnote.org/ArticleContent.aspx?ID=1&aid=2955) — Analisis hukum dari situs profesional hukum Catatan Hak Cipta mengenai sengketa merek dagang Sodagreen, termasuk proses hukum lengkap dari 6 merek dagang yang diajukan oleh Lin Wei-che Music pada 2007-2013 sebelum dialihkan ke perusahaan lain.
 
-[^44]: [Pendaftaran Merek Dagang TIPO Biro Kekayaan Intelektual Kementerian Ekonomi](https://www.tipo.gov.tw/trademarks-tw/dl-282321-9388d4b6c10f42fdb9ac59961f7c1215.html) — Pengumuman merek dagang resmi dari Biro Kekayaan Intelektual Kementerian Ekonomi, data pengumuman utama bahwa nama band Sodagreen memperoleh hak merek dagang oleh perusahaan Sodagreen selama 10 tahun pada 1 Oktober 2022.
+[^44]: [Pengumuman Merek Dagang TIPO Kementerian Ekonomi](https://www.tipo.gov.tw/trademarks-tw/dl-282321-9388d4b6c10f42fdb9ac59961f7c1215.html) — Pengumuman resmi merek dagang dari TIPO (Taiwan Intellectual Property Office), Kementerian Ekonomi, yang merupakan data pengumuman primer pada 01-10-2022 mengenai perolehan hak merek dagang nama band Sodagreen oleh Sodagreen Co., Ltd. untuk jangka waktu 10 tahun.
 
-[^45]: [Mirror Weekly Sodagreen Round 2 Taipei Civic Center](https://www.mirrormedia.mg/story/20230530ent042) — Berita instan dari Mirror Weekly pada 30 Mei 2023, mencatat verbatim acara konser gratis Sodagreen Round 2 di Taipei Civic Center oleh Wu Qingfeng yang menyatakan '6 tahun, akhirnya bisa dikatakan, kami adalah Sodagreen'.
+[^45]: [Mirror Media: Sodagreen Round 2 di Memorial Hall Chiang Kai-shek](https://www.mirrormedia.mg/story/20230530ent042) — Berita terkini Mirror Media pada 30-05-2023, yang mencatat pernyataan langsung Wu Qing-feng dalam konser gratis Sodagreen Round 2 di Memorial Hall Chiang Kai-shek: "Sudah 6 tahun ya, akhirnya saya bisa mengatakannya, kami adalah Sodagreen".
 
-[^46]: [D Sugar Concert List - Twenty Years in a Moment Tour](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Daft Punk concert list dalam bahasa Mandarin Wikipedia, mencatat jadwal lengkap tiga pertunjukan di Hong Kong Coliseum pada Maret 2024 dan acara luar negeri berikutnya di London dan Tokyo pada tahun 2025.
+[^46]: [Daftar Konser Sodagreen — Tur Dua Puluh Tahun](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Wikipedia bahasa Mandarin mengenai daftar konser Sodagreen, mencatat jadwal lengkap tiga pertunjukan tur Dua Puluh Tahun di Hong Kong Coliseum pada Maret 2024 serta jadwal luar negeri berikutnya di London dan Tokyo pada tahun 2025.
 
-[^47]: [LiveNation UK 2025 Wembley Arena](https://www.livenation.co.uk/event/蘇打綠-二十年一刻-巡迴演唱會-sodagreen-20th-anniversary-concert-tour-london-tickets-edp1568973) — Halaman penjualan tiket resmi LiveNation Inggris, yang berisi data tiket asli bahasa Inggris untuk pertunjukan D Sugar di OVO Arena Wembley, London pada 20 April 2025.
+[^47]: [LiveNation UK 2025 Wembley Arena](https://www.livenation.co.uk/event/蘇打綠-二十年一刻-巡迴演唱會-sodagreen-20th-anniversary-concert-tour-london-tickets-edp1568973) — Halaman penjualan tiket resmi LiveNation Inggris, merupakan data tiket tangan pertama dalam bahasa Inggris untuk pertunjukan Sodagreen di OVO Arena Wembley, London pada 20-04-2025.
 
-[^48]: [Marie Claire Review of D Sugar's Overseas Tour by Chi Tang Ying Ye](https://www.marieclaire.com.tw/entertainment/music/70044) — Laporan ulasan Marie Claire pada tahun 2023 oleh Chi Tang Ying Ye, yang mencakup catatan sejarah penampilan luar negeri pertama D Sugar di Cultural Centre Politecnico di Singapore pada 11 Agustus 2007 dengan judul 'Green Special This Summer'.
+[^48]: [Marie Claire Tinjauan Malam Film Chidang Sodagreen Tur Luar Negeri](https://www.marieclaire.com.tw/entertainment/music/70044) — Laporan tinjauan Malam Film Chidang Marie Claire tahun 2023, mencakup catatan sejarah pertunjukan luar negeri pertama Sodagreen bertajuk "Special Green This Summer" di Pusat Kebudayaan Ngee Ann Polytechnic, Singapura pada 11-08-2007.
 
-[^49]: [tandemlaw Trademark Registration System Analysis](https://www.tandemlaw.com.tw/article/law-class/intellectual-property/549-2022-10-12) — Kolom analisis kekayaan intelektual dari firma hukum tandemlaw pada tanggal 12 Oktober 2022 mengenai kasus merek dagang D Sugar, menguraikan logika hukum seluruh sengketa dari sudut pandang sistem pendaftaran merek dagang.
+[^49]: [tandemlaw Analisis Prinsip Registrasi Merek Dagang](https://www.tandemlaw.com.tw/article/law-class/intellectual-property/549-2022-10-12) — Kolom analisis hak kekayaan intelektual dari firma hukum tandemlaw pada 12-10-2022 mengenai kasus merek dagang Sodagreen, menafsirkan logika hukum dari seluruh kontroversi tersebut dari sudut pandang prinsip registrasi dalam undang-undang merek dagang.
 
-[^50]: [Juchun Law Firm Trademark Case Analysis](http://www.giant-group.com.tw/law-detail-1035.html) — Kolom analisis hukum dari firma hukum Juchun mengenai sengketa merek dagang D Sugar, membahas prinsip hukum bahwa jika kontrak agensi tidak menentukan kepemilikan merek dagang, maka itu termasuk dalam pemilik terdaftar.
+[^50]: [Analisis Kasus Merek Dagang oleh Firma Hukum Juqun](http://www.giant-group.com.tw/law-detail-1035.html) — Kolom analisis hukum dari firma hukum Juqun mengenai sengketa merek dagang Sodagreen, membahas prinsip hukum bahwa jika kontrak manajemen tidak menentukan kepemilikan merek dagang secara eksplisit, maka merek tersebut menjadi milik pendaftar.
 
-[^51]: [Lawyer Du Yunhao: Is the Failure of Netizens to State Full Member Names a Key to Losing?](https://www.khcattorney.com/post/網友叫不出團員全名是否為敗訴關鍵？) — Artikel kolom hukum pribadi dari pengacara Du Yunhao, menganalisis secara mendalam bahwa inti putusan Pengadilan Kekayaan Intelektual bukanlah pengakuan popularitas 'apakah netizen dapat menyebutkan nama lengkap anggota', melainkan logika fundamental sistem pendaftaran merek dagang.
+[^51]: [Pengacara Du Yun-hao: Apakah Ketidakmampuan Netizen Menyebut Nama Lengkap Anggota Band Menjadi Kunci Kekalahan Gugatan?](https://www.khcattorney.com/post/網友叫不出團員全名是否為敗訴關鍵？) — Artikel kolom hukum pribadi Pengacara Du Yun-hao, menganalisis secara mendalam bahwa inti dari putusan Pengadilan Kekayaan Intelektual bukanlah penentuan popularitas berdasarkan "apakah netizen dapat menyebut nama lengkap anggota band", melainkan logika fundamental berdasarkan prinsip registrasi dalam undang-undang merek dagang.

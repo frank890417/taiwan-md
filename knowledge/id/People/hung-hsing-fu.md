@@ -1,19 +1,19 @@
 ---
-title: 'Hung Hsing-fu: Bintang Sastra Lokal yang Gugur Terlalu Dini'
-description: 'Salah satu novelis perwakilan terpenting dalam sastra lokal Taiwan pasca-perang. Lahir dari keluarga petani miskin di Erlin, Changhua, ia mengajar di sekolah dasar tingkat bawah di Taichung pada siang hari, dan menulis di malam hari untuk mengabadikan kehidupan pedesaan Taiwan yang sedang mengalami disintegrasi cepat. Melalui karya seperti "Heimian Qingzai", "Sanxi", dan "Wutu", ia berturut-turut memenangkan berbagai penghargaan sastra; "Sanxi" serta esai "Kesan Kapal Kertas" telah lama dimasukkan ke dalam buku teks sekolah menengah pertama dan atas. Tanpa meneriakkan slogan politik, ia hanya mengandalkan detail kehidupan yang mendalam untuk menyuarakan kaum petani dan rakyat kecil di lapisan bawah. Pada malam badai Andy tahun 1982, ia meninggal dunia secara mendadak akibat kecelakaan mobil dalam perjalanan pulang ke rumah pada usia tiga puluh dua tahun.'
+title: 'Hong Xingfu: Legenda Sastra Nativis yang Jatuh Terlalu Dini'
+description: 'Lahir pada 1949 di Erlin, Changhua, dalam keluarga miskin yang turun-temurun berprofesi sebagai petani. Nama aslinya adalah Hong Ma-cong, dan ia adalah anak sulung dalam keluarga. Siang hari ia mengajar di SD Da''nan di Xinshe, Taichung, dan SD Shekou di Shengang. Malam hari di bawah lampu meja di asrama guru, dengan karya-karya seperti "Heimian Qingzi", "Sanxi", dan "Wu Tu" ia menulis biografi pedesaan yang cepat runtuh, tanpa berteriak slogan politik, hanya dengan detail kehidupan yang penuh, ia memberikan suara bagi para petani. "Sanxi" dan "Zhichuan Yinxiang" lama dipilih masuk ke buku pelajaran SMA. Pada malam tifun Andy tahun 1982, ia meninggal dunia secara tiba-tiba akibat kecelakaan lalu lintas di jalan pulang, berusia 32 tahun.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Hung Hsing-fu',
-    'Sastra Lokal',
-    'Sastra Taiwan',
+    'Hong Xingfu',
+    'sastra nativis',
+    'sastra Taiwan',
     'Sanxi',
-    'Heimian Qingzai',
-    'Legenda Rakyat',
-    'Orang Desa',
-    'Kesan Kapal Kertas',
-    'Sastra Changhua',
+    'Heimian Qingzi',
+    'legenda rakyat kecil',
+    'orang desa',
+    'Zhichuan Yinxiang',
+    'sastra Changhua',
     'Erlin',
     'SD Shekou',
   ]
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: '6e8928c624'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-12-02T11:12:18.500450+00:00'
+translatedAt: '2026-12-05T10:57:15.128582+00:00'
 ---
 
 # Hong Xingfu: Bintang Agung Sastra Pedesaan yang Gugur Terlalu Dini

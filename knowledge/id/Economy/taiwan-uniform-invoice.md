@@ -1,16 +1,16 @@
 ---
-title: 'Faktur: Kertas Tahun 1951 yang Mengubah Seluruh Rakyat Menjadi Pemeriksa Pajak'
-description: "Pada Hari Tahun Baru 1951, Kepala Departemen Keuangan Ren Hsien-ch'un mencetak nomor undian pada kuitansi, membuat keserakahan konsumen mengawasi apakah toko membayar pajak. Dalam setahun, pendapatan PPN meningkat sebesar tujuh puluh lima persen. Lebih dari tujuh puluh tahun kemudian, desain ini bertahan lebih lama daripada penciptanya dan rezim otoriter saat ia lahir—sampai sebuah gejolak kode pada tahun 2024 memaksa orang bertanya: mengapa sistem ini masih layak dipercaya?"
+title: 'Faktur: Kertas 1951 yang Mengubah Seluruh Rakyat Menjadi Pemeriksa Pajak'
+description: 'Undian diadakan setiap dua bulan; jika tiga digit terakhir cocok, bisa ditukar dengan NT$200. Kertas ini sekaligus adalah kwitansi, undian, dan juga laporan untuk negara. Pada akhir 1950, Kepala Keuangan Ren Xiangqun merancang dua kebijakan, yang berlaku pada 1 Januari 1951, membuat konsumen meminta faktur ke toko untuk mengecek undian, dan dalam setahun menaikkan penerimaan pajak usaha sebesar 75 persen. Setelah pajak usaha diubah menjadi jenis nilai tambah pada 1986, ia juga menjadi bukti rantai transaksi perusahaan. Perancangnya dipenjara pada 1955 karena tidak melaporkan keberadaan kominis, baru dicabut putusannya pada 2019. Sistem ini berjalan 75 tahun tanpa henti, sampai 2024 undian pohon kumpul poin terbukti menggunakan bobot untuk memperbesar peluang menang.'
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Ekonomi',
-    'Faktur Terpadu',
-    'Sistem Pajak Keuangan',
-    "Ren Hsien-ch'un",
+    'Faktur Seragam',
+    'Sistem Keuangan dan Pajak',
+    'Ren Xiangqun',
     'Tata Kelola Digital',
-    'Kemanfaatan Publik',
+    'Kepentingan Umum',
   ]
 subcategory: '財政與稅制'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-19T04:43:12.719565+00:00'
+translatedAt: '2026-12-05T10:09:21.850314+00:00'
 ---
 
 # Faktur: Kertas Tahun 1951 yang Mengubah Seluruh Rakyat Menjadi Pemeriksa Pajak

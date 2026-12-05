@@ -1,18 +1,18 @@
 ---
-title: 'Nama Bahasa Inggris Anak-anak Taiwan: Mary, Kevin, dan Hak Penamaan Guru Bimbingan Belajar'
-description: "Dari membalik halaman buku di bimbingan belajar hingga Pinyin paspor dan konter Starbucks, nama itu tidak pernah Anda pilih. Sebuah sejarah penamaan yang membentang dari 'NO CHINESE, ENGLISH PLEASE' pada tahun 1983 oleh He Jia-ren dan bahasa Inggris Sesame Street, hingga amandemen parlemen pada tahun 2024 yang mengizinkan penggunaan nama tunggal suku, membawa masalah ini kembali ke jeda 30 detik itu."
+title: 'Nama Inggris Orang Taiwan Saat Kecil: Mary, Kevin, dan Hak Penamaan Guru Kursus Bahasa Inggris'
+description: 'Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Penelitian menunjukkan bahwa sebagian besar nama Inggris pertama pemuda Taiwan berasal dari guru bahasa Inggris pertama mereka, dengan 70,6% di antaranya merupakan nama tradisional dalam daftar top 1000 SSA Amerika Serikat. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.'
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
-    'nama bahasa inggris',
-    'bimbingan belajar anak',
+    'nama Inggris',
+    'kelas bahasa Inggris anak',
     'He Jia-ren',
-    'bahasa inggris sesame street',
-    'pinyin paspor',
+    'Sesame Street English',
+    'romanisasi paspor',
     'hak penamaan',
-    'penamaan asli penduduk asli',
-    'penggantian nama keluarga',
+    'pengakuan identitas masyarakat adat',
+    'perubahan nama keluarga',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-19T05:12:49.751804+00:00'
+translatedAt: '2026-12-05T10:20:30.085192+00:00'
 ---
 
 # Nama Bahasa Inggris Anak-anak Taiwan di Masa Kecil: Mary, Kevin, dan Hak Penamaan Guru Bimbingan Belajar
