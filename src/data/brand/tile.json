@@ -620,6 +620,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-history@2x": {
+      "src": "/brand/tile/render/cat-history@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-history-256": {
       "src": "/brand/tile/render/cat-history-256.webp",
       "w": 256,
@@ -629,6 +634,11 @@
       "src": "/brand/tile/render/cat-geography.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-geography@2x": {
+      "src": "/brand/tile/render/cat-geography@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-geography-256": {
       "src": "/brand/tile/render/cat-geography-256.webp",
@@ -640,6 +650,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-culture@2x": {
+      "src": "/brand/tile/render/cat-culture@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-culture-256": {
       "src": "/brand/tile/render/cat-culture-256.webp",
       "w": 256,
@@ -649,6 +664,11 @@
       "src": "/brand/tile/render/cat-food.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-food@2x": {
+      "src": "/brand/tile/render/cat-food@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-food-256": {
       "src": "/brand/tile/render/cat-food-256.webp",
@@ -660,6 +680,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-art@2x": {
+      "src": "/brand/tile/render/cat-art@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-art-256": {
       "src": "/brand/tile/render/cat-art-256.webp",
       "w": 256,
@@ -669,6 +694,11 @@
       "src": "/brand/tile/render/cat-music.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-music@2x": {
+      "src": "/brand/tile/render/cat-music@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-music-256": {
       "src": "/brand/tile/render/cat-music-256.webp",
@@ -680,6 +710,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-technology@2x": {
+      "src": "/brand/tile/render/cat-technology@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-technology-256": {
       "src": "/brand/tile/render/cat-technology-256.webp",
       "w": 256,
@@ -689,6 +724,11 @@
       "src": "/brand/tile/render/cat-nature.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-nature@2x": {
+      "src": "/brand/tile/render/cat-nature@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-nature-256": {
       "src": "/brand/tile/render/cat-nature-256.webp",
@@ -700,6 +740,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-people@2x": {
+      "src": "/brand/tile/render/cat-people@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-people-256": {
       "src": "/brand/tile/render/cat-people-256.webp",
       "w": 256,
@@ -709,6 +754,11 @@
       "src": "/brand/tile/render/cat-society.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-society@2x": {
+      "src": "/brand/tile/render/cat-society@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-society-256": {
       "src": "/brand/tile/render/cat-society-256.webp",
@@ -720,6 +770,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-economy@2x": {
+      "src": "/brand/tile/render/cat-economy@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-economy-256": {
       "src": "/brand/tile/render/cat-economy-256.webp",
       "w": 256,
@@ -730,6 +785,11 @@
       "w": 512,
       "h": 512
     },
+    "cat-lifestyle@2x": {
+      "src": "/brand/tile/render/cat-lifestyle@2x.webp",
+      "w": 1024,
+      "h": 1024
+    },
     "cat-lifestyle-256": {
       "src": "/brand/tile/render/cat-lifestyle-256.webp",
       "w": 256,
@@ -739,6 +799,11 @@
       "src": "/brand/tile/render/cat-politics.webp",
       "w": 512,
       "h": 512
+    },
+    "cat-politics@2x": {
+      "src": "/brand/tile/render/cat-politics@2x.webp",
+      "w": 1024,
+      "h": 1024
     },
     "cat-politics-256": {
       "src": "/brand/tile/render/cat-politics-256.webp",

@@ -473,16 +473,16 @@
     }
   },
   "wall": {
-    "hash": "7f5a877690952f81",
-    "ms": 10000,
+    "hash": "cf6984df6a8d668d",
+    "ms": 21899,
     "stats": null,
     "files": ["wall-4800.webp", "wall-2400.webp"],
     "shot": {
-      "at": "2026-12-04T15:02:49.269Z",
-      "canvas": [4800, 1920],
+      "at": "2026-12-05T04:56:30.128Z",
+      "canvas": [7200, 2880],
       "tiles": [20, 8],
-      "ppt": 320,
-      "lodP": null,
+      "ppt": 480,
+      "lodP": 320,
       "seg": 12,
       "tex": "wall",
       "height": "wall-height",
@@ -506,10 +506,10 @@
           "look": [0, 0, 0],
           "near": 4000,
           "far": 6000,
-          "vp": [0, 0, 4800, 1920]
+          "vp": [0, 0, 7200, 2880]
         }
       ],
-      "ms": 10000,
+      "ms": 21899,
       "outputs": [
         {
           "file": "wall-4800.webp",
@@ -517,7 +517,7 @@
           "h": 1920,
           "fmt": "webp",
           "q": 0.9,
-          "bytes": 1630220
+          "bytes": 1691572
         },
         {
           "file": "wall-2400.webp",
@@ -525,7 +525,7 @@
           "h": 960,
           "fmt": "webp",
           "q": 0.88,
-          "bytes": 616186
+          "bytes": 623174
         }
       ],
       "instrument": {
@@ -537,9 +537,9 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
@@ -742,18 +742,22 @@
     }
   },
   "cat-history": {
-    "hash": "f61783815dde9a2c",
-    "ms": 6156,
+    "hash": "632b73cd13109a89",
+    "ms": 6680,
     "stats": {
       "cMed": 0.11039806833320116,
-      "c90": 0.11365246844462418,
-      "l10": 0.41693731180617083,
-      "l90": 0.8167005197637648
+      "c90": 0.11366886837708355,
+      "l10": 0.4137073284484708,
+      "l90": 0.817133181658529
     },
-    "files": ["cat-history.webp", "cat-history-256.webp"],
+    "files": [
+      "cat-history.webp",
+      "cat-history@2x.webp",
+      "cat-history-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:04:55.616Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:56:30.216Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -773,7 +777,7 @@
       "gap": 0,
       "seed": 101,
       "cams": [],
-      "ms": 6156,
+      "ms": 6680,
       "outputs": [
         {
           "file": "cat-history.webp",
@@ -781,7 +785,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 53126
+          "bytes": 53540
+        },
+        {
+          "file": "cat-history@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 134772
         },
         {
           "file": "cat-history-256.webp",
@@ -789,7 +801,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 20666
+          "bytes": 20674
         }
       ],
       "instrument": {
@@ -801,26 +813,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-geography": {
-    "hash": "bd3cb69830b3cb7d",
-    "ms": 6104,
+    "hash": "d2737f6621a44534",
+    "ms": 6463,
     "stats": {
-      "cMed": 0.08867740949992756,
-      "c90": 0.09569090652795491,
-      "l10": 0.2886070529031066,
-      "l90": 0.8001606146700077
+      "cMed": 0.08870663710431795,
+      "c90": 0.09575629670017652,
+      "l10": 0.2850672283922823,
+      "l90": 0.8002880554347859
     },
-    "files": ["cat-geography.webp", "cat-geography-256.webp"],
+    "files": [
+      "cat-geography.webp",
+      "cat-geography@2x.webp",
+      "cat-geography-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:05:32.784Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:56:30.305Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -840,7 +856,7 @@
       "gap": 0,
       "seed": 108,
       "cams": [],
-      "ms": 6104,
+      "ms": 6463,
       "outputs": [
         {
           "file": "cat-geography.webp",
@@ -848,7 +864,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 50392
+          "bytes": 51052
+        },
+        {
+          "file": "cat-geography@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 131724
         },
         {
           "file": "cat-geography-256.webp",
@@ -856,7 +880,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 20394
+          "bytes": 20452
         }
       ],
       "instrument": {
@@ -868,26 +892,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-culture": {
-    "hash": "056c4d8bf9e0308f",
-    "ms": 6141,
+    "hash": "dfd31983587fc4c3",
+    "ms": 6821,
     "stats": {
-      "cMed": 0.09484213483502632,
+      "cMed": 0.09499614557222852,
       "c90": 0.1290994548278931,
-      "l10": 0.23124367222783063,
-      "l90": 0.7757539484574832
+      "l10": 0.22450389092706366,
+      "l90": 0.7767788398433134
     },
-    "files": ["cat-culture.webp", "cat-culture-256.webp"],
+    "files": [
+      "cat-culture.webp",
+      "cat-culture@2x.webp",
+      "cat-culture-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:05:32.809Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:56:30.391Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -907,7 +935,7 @@
       "gap": 0,
       "seed": 115,
       "cams": [],
-      "ms": 6141,
+      "ms": 6821,
       "outputs": [
         {
           "file": "cat-culture.webp",
@@ -915,7 +943,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 50794
+          "bytes": 51386
+        },
+        {
+          "file": "cat-culture@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 129024
         },
         {
           "file": "cat-culture-256.webp",
@@ -923,7 +959,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 20140
+          "bytes": 20276
         }
       ],
       "instrument": {
@@ -935,26 +971,26 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-food": {
-    "hash": "595832608c0fc16b",
-    "ms": 5974,
+    "hash": "afa8899012bbc72b",
+    "ms": 6545,
     "stats": {
-      "cMed": 0.09322885578224333,
-      "c90": 0.11554884239758034,
-      "l10": 0.48875745021656225,
+      "cMed": 0.09326525510987835,
+      "c90": 0.1162964618431923,
+      "l10": 0.4874693932920251,
       "l90": 0.8498554384260257
     },
-    "files": ["cat-food.webp", "cat-food-256.webp"],
+    "files": ["cat-food.webp", "cat-food@2x.webp", "cat-food-256.webp"],
     "shot": {
-      "at": "2026-12-04T15:05:32.835Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:56:30.479Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -974,7 +1010,7 @@
       "gap": 0,
       "seed": 122,
       "cams": [],
-      "ms": 5974,
+      "ms": 6545,
       "outputs": [
         {
           "file": "cat-food.webp",
@@ -982,7 +1018,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 53326
+          "bytes": 54288
+        },
+        {
+          "file": "cat-food@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 137472
         },
         {
           "file": "cat-food-256.webp",
@@ -990,7 +1034,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 20596
+          "bytes": 20764
         }
       ],
       "instrument": {
@@ -1002,26 +1046,26 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-art": {
-    "hash": "ae9c1a41b5af1c5a",
-    "ms": 6409,
+    "hash": "bac64fb467651b14",
+    "ms": 6487,
     "stats": {
-      "cMed": 0.11130389806582254,
+      "cMed": 0.11149166444050412,
       "c90": 0.13465031969556537,
-      "l10": 0.27599394095495394,
-      "l90": 0.7606335305975376
+      "l10": 0.2713975426009151,
+      "l90": 0.7612225105295314
     },
-    "files": ["cat-art.webp", "cat-art-256.webp"],
+    "files": ["cat-art.webp", "cat-art@2x.webp", "cat-art-256.webp"],
     "shot": {
-      "at": "2026-12-04T15:05:32.862Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:56:30.565Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1041,7 +1085,7 @@
       "gap": 0,
       "seed": 129,
       "cams": [],
-      "ms": 6409,
+      "ms": 6487,
       "outputs": [
         {
           "file": "cat-art.webp",
@@ -1049,7 +1093,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 52942
+          "bytes": 53592
+        },
+        {
+          "file": "cat-art@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 134462
         },
         {
           "file": "cat-art-256.webp",
@@ -1057,7 +1109,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 21108
+          "bytes": 21096
         }
       ],
       "instrument": {
@@ -1069,26 +1121,26 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-music": {
-    "hash": "1a40768174ddbe22",
-    "ms": 6045,
+    "hash": "b4a829efc199329c",
+    "ms": 6396,
     "stats": {
-      "cMed": 0.12144302655145817,
+      "cMed": 0.12159627526457434,
       "c90": 0.13569780436971574,
-      "l10": 0.3103804318261342,
+      "l10": 0.3072473458584982,
       "l90": 0.7999874087018998
     },
-    "files": ["cat-music.webp", "cat-music-256.webp"],
+    "files": ["cat-music.webp", "cat-music@2x.webp", "cat-music-256.webp"],
     "shot": {
-      "at": "2026-12-04T15:05:32.890Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:09.970Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1108,7 +1160,7 @@
       "gap": 0,
       "seed": 136,
       "cams": [],
-      "ms": 6045,
+      "ms": 6396,
       "outputs": [
         {
           "file": "cat-music.webp",
@@ -1116,7 +1168,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 58378
+          "bytes": 58984
+        },
+        {
+          "file": "cat-music@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 151432
         },
         {
           "file": "cat-music-256.webp",
@@ -1124,7 +1184,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 22572
+          "bytes": 22686
         }
       ],
       "instrument": {
@@ -1136,26 +1196,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-technology": {
-    "hash": "69abe6977161c414",
-    "ms": 6097,
+    "hash": "36146964afb5f585",
+    "ms": 6558,
     "stats": {
-      "cMed": 0.1078866558997407,
-      "c90": 0.12205812252590843,
-      "l10": 0.2345936795826569,
-      "l90": 0.8234812185696474
+      "cMed": 0.10819851978595121,
+      "c90": 0.12209752611527509,
+      "l10": 0.22987859629879853,
+      "l90": 0.8253787401207413
     },
-    "files": ["cat-technology.webp", "cat-technology-256.webp"],
+    "files": [
+      "cat-technology.webp",
+      "cat-technology@2x.webp",
+      "cat-technology-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:05:32.920Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:10.056Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1175,7 +1239,7 @@
       "gap": 0,
       "seed": 143,
       "cams": [],
-      "ms": 6097,
+      "ms": 6558,
       "outputs": [
         {
           "file": "cat-technology.webp",
@@ -1183,7 +1247,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 57230
+          "bytes": 57802
+        },
+        {
+          "file": "cat-technology@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 143706
         },
         {
           "file": "cat-technology-256.webp",
@@ -1191,7 +1263,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 22198
+          "bytes": 22296
         }
       ],
       "instrument": {
@@ -1203,26 +1275,26 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-nature": {
-    "hash": "05b3f4188fb772ca",
-    "ms": 6019,
+    "hash": "d16ba00bc0283490",
+    "ms": 6460,
     "stats": {
-      "cMed": 0.08849317982231604,
-      "c90": 0.09600639219669573,
-      "l10": 0.31726006519204314,
-      "l90": 0.8712881430645056
+      "cMed": 0.08867740949992756,
+      "c90": 0.09620566222908603,
+      "l10": 0.3135109095746008,
+      "l90": 0.8719759330740963
     },
-    "files": ["cat-nature.webp", "cat-nature-256.webp"],
+    "files": ["cat-nature.webp", "cat-nature@2x.webp", "cat-nature-256.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:10.444Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:10.144Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1242,7 +1314,7 @@
       "gap": 0,
       "seed": 150,
       "cams": [],
-      "ms": 6019,
+      "ms": 6460,
       "outputs": [
         {
           "file": "cat-nature.webp",
@@ -1250,7 +1322,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 56226
+          "bytes": 56780
+        },
+        {
+          "file": "cat-nature@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 145588
         },
         {
           "file": "cat-nature-256.webp",
@@ -1258,7 +1338,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 21884
+          "bytes": 21964
         }
       ],
       "instrument": {
@@ -1270,26 +1350,26 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-people": {
-    "hash": "12a05ac391602d9f",
-    "ms": 6146,
+    "hash": "7679049931386ac8",
+    "ms": 6766,
     "stats": {
-      "cMed": 0.11211531562385713,
+      "cMed": 0.11245040613469268,
       "c90": 0.12312669428350188,
-      "l10": 0.3084720467157722,
-      "l90": 0.8407603315034693
+      "l10": 0.3048583077009472,
+      "l90": 0.8414377826429493
     },
-    "files": ["cat-people.webp", "cat-people-256.webp"],
+    "files": ["cat-people.webp", "cat-people@2x.webp", "cat-people-256.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:10.471Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:10.244Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1309,7 +1389,7 @@
       "gap": 0,
       "seed": 157,
       "cams": [],
-      "ms": 6146,
+      "ms": 6766,
       "outputs": [
         {
           "file": "cat-people.webp",
@@ -1317,7 +1397,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 56914
+          "bytes": 57314
+        },
+        {
+          "file": "cat-people@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 143034
         },
         {
           "file": "cat-people-256.webp",
@@ -1325,7 +1413,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 22190
+          "bytes": 22314
         }
       ],
       "instrument": {
@@ -1337,26 +1425,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-society": {
-    "hash": "2141450220daabfb",
-    "ms": 6036,
+    "hash": "153d667bd9c7216c",
+    "ms": 6649,
     "stats": {
-      "cMed": 0.11621086282109182,
-      "c90": 0.12381916087199737,
-      "l10": 0.28553317180104554,
-      "l90": 0.8236028195108267
+      "cMed": 0.11628604056096632,
+      "c90": 0.12387319444002008,
+      "l10": 0.28119462147665564,
+      "l90": 0.8238385063017305
     },
-    "files": ["cat-society.webp", "cat-society-256.webp"],
+    "files": [
+      "cat-society.webp",
+      "cat-society@2x.webp",
+      "cat-society-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:06:10.497Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:10.335Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1376,7 +1468,7 @@
       "gap": 0,
       "seed": 164,
       "cams": [],
-      "ms": 6036,
+      "ms": 6649,
       "outputs": [
         {
           "file": "cat-society.webp",
@@ -1384,7 +1476,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 60232
+          "bytes": 60962
+        },
+        {
+          "file": "cat-society@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 152010
         },
         {
           "file": "cat-society-256.webp",
@@ -1392,7 +1492,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 22930
+          "bytes": 22958
         }
       ],
       "instrument": {
@@ -1404,26 +1504,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-economy": {
-    "hash": "154fad8afc4765d4",
-    "ms": 6382,
+    "hash": "5aebf37eb090ef74",
+    "ms": 6363,
     "stats": {
-      "cMed": 0.09857851020802183,
-      "c90": 0.12191804660916898,
-      "l10": 0.22954043786968428,
-      "l90": 0.7441524960841907
+      "cMed": 0.0986867432883969,
+      "c90": 0.12193561323438382,
+      "l10": 0.22213526966200647,
+      "l90": 0.744456159359833
     },
-    "files": ["cat-economy.webp", "cat-economy-256.webp"],
+    "files": [
+      "cat-economy.webp",
+      "cat-economy@2x.webp",
+      "cat-economy-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:06:10.523Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:10.425Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1443,7 +1547,7 @@
       "gap": 0,
       "seed": 171,
       "cams": [],
-      "ms": 6382,
+      "ms": 6363,
       "outputs": [
         {
           "file": "cat-economy.webp",
@@ -1451,7 +1555,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 57926
+          "bytes": 58580
+        },
+        {
+          "file": "cat-economy@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 154798
         },
         {
           "file": "cat-economy-256.webp",
@@ -1459,7 +1571,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 22336
+          "bytes": 22472
         }
       ],
       "instrument": {
@@ -1471,26 +1583,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-lifestyle": {
-    "hash": "7447e97b8747cd6d",
-    "ms": 6318,
+    "hash": "00ec479421ed044a",
+    "ms": 6490,
     "stats": {
-      "cMed": 0.09356159134822309,
-      "c90": 0.10163169806466434,
-      "l10": 0.44554746995285754,
-      "l90": 0.8440386491556036
+      "cMed": 0.09359719336995655,
+      "c90": 0.10166887907675541,
+      "l10": 0.44302248034086694,
+      "l90": 0.8442080508135211
     },
-    "files": ["cat-lifestyle.webp", "cat-lifestyle-256.webp"],
+    "files": [
+      "cat-lifestyle.webp",
+      "cat-lifestyle@2x.webp",
+      "cat-lifestyle-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:06:10.549Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:23.717Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1510,7 +1626,7 @@
       "gap": 0,
       "seed": 178,
       "cams": [],
-      "ms": 6318,
+      "ms": 6490,
       "outputs": [
         {
           "file": "cat-lifestyle.webp",
@@ -1518,7 +1634,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 46310
+          "bytes": 47238
+        },
+        {
+          "file": "cat-lifestyle@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 118986
         },
         {
           "file": "cat-lifestyle-256.webp",
@@ -1526,7 +1650,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 18332
+          "bytes": 18512
         }
       ],
       "instrument": {
@@ -1538,26 +1662,30 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-politics": {
-    "hash": "ebca53273ab6b118",
-    "ms": 6162,
+    "hash": "974942f7b187daab",
+    "ms": 6590,
     "stats": {
-      "cMed": 0.10444114374427972,
+      "cMed": 0.1046641802151447,
       "c90": 0.11335394812606041,
-      "l10": 0.34618688698883776,
-      "l90": 0.799038110509794
+      "l10": 0.3426756683892234,
+      "l90": 0.7996581312513054
     },
-    "files": ["cat-politics.webp", "cat-politics-256.webp"],
+    "files": [
+      "cat-politics.webp",
+      "cat-politics@2x.webp",
+      "cat-politics-256.webp"
+    ],
     "shot": {
-      "at": "2026-12-04T15:06:10.576Z",
-      "canvas": [1024, 1024],
+      "at": "2026-12-05T04:57:23.807Z",
+      "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
       "lodP": null,
@@ -1577,7 +1705,7 @@
       "gap": 0,
       "seed": 185,
       "cams": [],
-      "ms": 6162,
+      "ms": 6590,
       "outputs": [
         {
           "file": "cat-politics.webp",
@@ -1585,7 +1713,15 @@
           "h": 512,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 54410
+          "bytes": 55778
+        },
+        {
+          "file": "cat-politics@2x.webp",
+          "w": 1024,
+          "h": 1024,
+          "fmt": "webp",
+          "q": 0.92,
+          "bytes": 141146
         },
         {
           "file": "cat-politics-256.webp",
@@ -1593,7 +1729,7 @@
           "h": 256,
           "fmt": "webp",
           "q": 0.92,
-          "bytes": 21308
+          "bytes": 21312
         }
       ],
       "instrument": {
@@ -1605,9 +1741,9 @@
         },
         "three": "0.170.0",
         "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "build": "a432b6564687",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "8e52a90428",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }

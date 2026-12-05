@@ -260,15 +260,15 @@
     "key": "wall",
     "cols": 20,
     "rows": 8,
-    "ppt": 320,
+    "ppt": 480,
     "seg": 12,
     "disp": false,
     "gap": 1.6,
     "grout": true,
     "shadow": 1150,
     "map": 4096,
-    "w": 4800,
-    "h": 1920,
+    "w": 7200,
+    "h": 2880,
     "tex": "wall",
     "whole": true,
     "height": "wall-height",
@@ -283,14 +283,15 @@
         "look": [0, 0, 0],
         "near": 4000,
         "far": 6000,
-        "vp": [0, 0, 4800, 1920]
+        "vp": [0, 0, 7200, 2880]
       }
     ],
     "out": [
       {
         "file": "wall-4800.webp",
         "fmt": "webp",
-        "q": 0.9
+        "q": 0.9,
+        "w": 4800
       },
       {
         "file": "wall-2400.webp",
@@ -298,7 +299,8 @@
         "q": 0.88,
         "w": 2400
       }
-    ]
+    ],
+    "lodP": 320
   },
   {
     "key": "wall-close",
@@ -845,8 +847,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 101,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -855,6 +857,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-history@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-history-256.webp",
@@ -880,8 +888,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 108,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -890,6 +898,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-geography@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-geography-256.webp",
@@ -915,8 +929,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 115,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -925,6 +939,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-culture@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-culture-256.webp",
@@ -950,8 +970,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 122,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -960,6 +980,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-food@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-food-256.webp",
@@ -985,8 +1011,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 129,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -995,6 +1021,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-art@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-art-256.webp",
@@ -1020,8 +1052,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 136,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1030,6 +1062,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-music@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-music-256.webp",
@@ -1055,8 +1093,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 143,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1065,6 +1103,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-technology@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-technology-256.webp",
@@ -1090,8 +1134,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 150,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1100,6 +1144,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-nature@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-nature-256.webp",
@@ -1125,8 +1175,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 157,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1135,6 +1185,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-people@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-people-256.webp",
@@ -1160,8 +1216,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 164,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1170,6 +1226,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-society@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-society-256.webp",
@@ -1195,8 +1257,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 171,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1205,6 +1267,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-economy@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-economy-256.webp",
@@ -1230,8 +1298,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 178,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1240,6 +1308,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-lifestyle@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-lifestyle-256.webp",
@@ -1265,8 +1339,8 @@
     "gv": 2,
     "flaws": true,
     "seed": 185,
-    "w": 1024,
-    "h": 1024,
+    "w": 2048,
+    "h": 2048,
     "icon": true,
     "cams": [],
     "out": [
@@ -1275,6 +1349,12 @@
         "fmt": "webp",
         "q": 0.92,
         "w": 512
+      },
+      {
+        "file": "cat-politics@2x.webp",
+        "fmt": "webp",
+        "q": 0.92,
+        "w": 1024
       },
       {
         "file": "cat-politics-256.webp",
