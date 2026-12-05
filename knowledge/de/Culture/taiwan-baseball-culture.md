@@ -1,17 +1,17 @@
 ---
-title: 'Baseball-Kultur in Taiwan: Von den Helden der Freien Stadt bis zum Nationalspiel'
-description: 'Von der legendären Helden-Elementar-Schule bis zu den Tränen und Schweißperlen des chinesischen Profi-Baseballs – wie Baseball zum Nationalspiel Taiwans wurde'
+title: 'Taiwanesische Baseballkultur'
+description: 'Am 25. August 1968 besiegten Bunun-Kinder der Hongye-Grundschule im Yanping-Bezirk von Taitung mit selbstgemachten Holzschlägern die japanische Little-League-Auswahl mit 7:0. Dieser Sieg eröffnete das goldene Zeitalter des taiwanesischen Baseballs. Vom Gewinn der Weltmeisterschaft durch die Golden Dragon Little League 1969 über den Start der Profi-Ära 1990 bis hin zum Tiefpunkt des Spielmanipulationsskandals und der MLB-Bühne, auf der Chien-Ming Wang zwei Jahre in Folge 19 Siege erzielte – diese aus den USA stammende Sportart trägt das kollektive Gedächtnis und die Identität der Taiwaner und wird seit 2000 offiziell als „Nationalball“ bezeichnet.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'Baseball',
-    'Profi-Baseball in China',
-    'Helden-Elementar-Schule',
-    'Nationalspiel',
+    'Chinese Professional Baseball League',
+    'Hongye Little League',
+    'Nationalball',
     'Sport',
-    'Wang Chien-chung',
-    'Effekt von Shohei Ohtani',
+    'Chien-Ming Wang',
+    'Shohei-Ohtani-Effekt',
   ]
 subcategory: '運動文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-25T15:47:27+08:00'
+translatedAt: '2026-12-05T10:56:32.214693+00:00'
 ---
 
 # Baseball-Kultur in Taiwan

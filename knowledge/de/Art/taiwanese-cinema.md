@@ -1,19 +1,19 @@
 ---
-title: 'Taiwanische Spielfilme: Die sprechende Stimme neben dem Bildschirm und eine Filmgeschichte, die gestorben und wiederbelebt wurde'
-description: 'In den Kinos der 1930er Jahre improvisierten Redner auf Taiwanisch neben den Leinwänden für Stummfilme; neunzig Jahre später brachte „Seven Seas“ fünf Sprachen auf die Leinwand. Die taiwanesische Filmschule war einst einer der weltweit drittgrößten Produzenten von Spielfilmen, wurde aber zum Schweigen gebracht. Während neue Filme in Venedig den Goldenen Löwen gewannen, sanken die Kinokassen der nationalen Filme auf nur 0,36 %. Der taiwanische Film ist keine gerade Linie vom schlechten zum guten, sondern eine Geschichte, die immer wieder als tot erklärt und doch wiederbelebt wurde.'
+title: 'Taiwanesische Filme: Der Mann neben der Leinwand, der spricht, und eine Filmgeschichte, die stirbt und wieder lebt'
+description: 'In den Kinos von 1930 sprachen die Menschen auf der Leinwand nicht; die Benshi neben der Leinwand improvisierten auf Taiyu die Dialoge für Stummfilme. In den neunzig Jahren wurde der taiwanesische Film mindestens dreimal für tot erklärt: Taiyu-Filme waren einst das drittgrößte Produktionsland für Spielfilme weltweit, von über tausend Werken ist weniger als ein Fünftel erhalten. In derselben Ära, in der das Neue Kino in Venedig den Goldenen Löwen gewann, fiel der heimische Marktanteil 2003 auf 0,36 %. Bis 2008 brachte „Cape No. 7“ Mandarin, Taiyu, Japanisch, Englisch und Paiwan gemeinsam zurück auf die Leinwand und erzielte NT$530 Millionen an der Kinokasse. Heimische Filme sind keine Gerade von schlecht nach gut, sondern eine Geschichte, die immer wieder erstickt und wieder zum Leben erweckt wurde.'
 date: 2026-03-23
 category: 'Art'
 tags:
   [
     'Film',
-    'Taiwanisches Dialektfilm',
-    'Taiwanischer Neukino',
+    'Taiyu-Filme',
+    'Neues taiwanesisches Kino',
     'Hou Hsiao-hsien',
-    'Yang Cheng-chuan',
+    'Edward Yang',
     'Tsai Ming-liang',
     'Ang Lee',
-    'Wei De-sheng',
-    'Seven Seas',
+    'Wei Te-sheng',
+    'Cape No. 7',
     'Golden Horse Awards',
   ]
 subcategory: '電影'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-19T04:31:26.306824+00:00'
+translatedAt: '2026-12-05T10:02:51.958570+00:00'
 ---
 
 # Taiwanische Filme: Die Sprecher neben dem Film und eine filmische Geschichte des Sterbens und Wiederaufstehens

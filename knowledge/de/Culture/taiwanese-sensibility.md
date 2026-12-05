@@ -1,18 +1,18 @@
 ---
-title: 'Taiwanesische Sensibilität: Müssen wir erst koreanische Likes bekommen, um unsere alten Häuser schön zu finden?'
-description: '2008 gründete eine Gruppe in Tainan die Initiative „Old House Vitality“ und begann, ihre alten Häuser neu zu betrachten – elf Jahre bevor Koreaner mit „대만감성“ die taiwanischen Straßenszenen im Sturm eroberten. Doch als dieser Trend 2024 durch K-Pop-Kameras explodierte, verwendeten wir das Rahmenwerk „kultureller Export“ der Tourismusbehörde und des Kulturministeriums, als ob dieser ursprüngliche Blick erst von Koreanern bestätigt werden müsste, um zu zählen.'
+title: 'Taiwan-Sensibilität: Müssen Koreaner erst „Gefällt mir“ klicken, damit wir uns trauen, unsere alten Häuser schön zu finden?'
+description: 'Was koreanische Jugendliche „대만감성“ (Taiwan-Sensibilität) nennen, sind Eisenfenstergitter, Terrazzoböden und Gassen voller Motorroller – genau das, was Taiwaner als altmodisch empfinden und abreißen wollen. Doch schon 2008 starteten Tainaner die Initiative „Lao Wu Xin Li“, um ihre alten Häuser neu zu betrachten, und „Lao Wu Yan“ hatte 2013 bereits Tausende Fotos von Eisenfenstergittern gemacht – alles Jahre bevor der Begriff um 2019 in Südkorea auftauchte. Das koreanische „감성“ (Gamseong) bezeichnet die Fähigkeit, berührt zu werden, wobei das Subjekt die empfindende Person ist: Warum müssen die von Taiwan Berührten unbedingt erst Koreaner sein?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Taiwanesische Sensibilität',
+    'Taiwan-Sensibilität',
     '대만감성',
     'Südkorea',
     'Ästhetik',
     'Straßenszenen',
-    'Eisenfensterblumen',
-    'Alte Häuser Farben',
-    'Old House Vitality',
+    'Eisenfenstergitter',
+    'Lao Wu Yan',
+    'Lao Wu Xin Li',
     'Stadterneuerung',
     'Wang Congwei',
   ]
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:59:00.491473+00:00'
+translatedAt: '2026-12-05T10:13:45.523610+00:00'
 ---
 
 # Taiwan Sensibilität: Müssen wir erst auf koreanische Likes warten, um zuzugeben, dass unsere alten Häuser schön sind?

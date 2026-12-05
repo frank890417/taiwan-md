@@ -1,11 +1,11 @@
 ---
-title: 'A-Shen: Warum es nach elf Jahren täglicher Uploads trotz „dauerhafter Einstellung“ neue Videos gibt'
-description: 'Ein Gaming-Content-Creator, der seinen Kanal seit über zehn Jahren führt und angibt, elf Jahre lang ohne Unterbrechung täglich hochgeladen zu haben. Im Jahr 2021 stellte er das tägliche Hochladen ein, gab seine YouTube-Tätigkeit als Hauptberuf auf und wechselte zu einem entspannteren Upload-Rhythmus. 2023 erklärte er die dauerhafte Einstellung seines Hauptkanals und behielt nur noch Livestreams sowie „Gao Shen Ma“, eine gemeinsame Produktion mit Matan. Drei Jahre später erscheint auf dem Hauptkanal wieder ein langer Minecraft-Kooperationsfilm, während in der Kanalbeschreibung immer noch steht: „Ich mache Videos nur, wenn ich Lust habe, jetzt im Ruhestand“. Das Wort „Ruhestand“ wurde zwar nicht zurückgenommen, doch die Zuschauer haben den festen Termin für das nächste Video verloren.'
+title: 'AhShen: Warum es nach elf Jahren täglicher Uploads trotz „dauerhaftem Update-Stopp“ neue Videos gibt'
+description: 'Ein taiwanesischer Gaming-Content-Creator, der berichtet, wie er elf Jahre lang ohne Unterbrechung täglich Content hochgeladen hat. Er gründete seinen Kanal im Jahr 2009, stellte die täglichen Uploads 2021 ein und gab seine YouTube-Tätigkeit als Hauptberuf auf, um nur noch nach Lust und Laune zu posten. Im Jahr 2023 verkündete er, dass sein Hauptkanal ab dem 15. Oktober dauerhaft eingestellt wird und nur noch Livestreams sowie die gemeinsam mit Matan produzierte Show „Gao Shen Ma“ fortgeführt werden. Drei Jahre später erscheint auf dem Hauptkanal plötzlich wieder ein langer Minecraft-Kooperationsfilm, während in der Kanalbeschreibung immer noch steht: „Ich mache Videos nur, wenn ich Lust habe, jetzt im Ruhestand“. Der Rückzug aus dem Ruhestand betrifft nicht das Schaffen selbst, sondern den festen Termin für die nächste Folge, den das Publikum einst innehatte.'
 date: 2026-07-15
 category: 'People'
 tags:
   [
-    'A-Shen',
+    'AhShen',
     'YouTuber',
     'Minecraft',
     'Gao Shen Ma',
@@ -20,7 +20,7 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-07/阿神.md'
 readingTime: 18
 image: '/article-images/people/ashan-2026-return-minecraft.webp'
-imageAlt: 'In der Mitte des offiziellen Minecraft-Thumbnails sind zwei Mimic-Monster zu sehen, links und rechts davon die Block-Charaktere von A-Shen und Xuetú, mit dem Titel „Die gruseligsten Mimics in Minecraft“.'
+imageAlt: 'In der Mitte des offiziellen Minecraft-Thumbnails sind zwei Mimic-Monster zu sehen, flankiert von den Block-Charakteren von AhShen und Xuetu, mit dem Titel „Die gruseligsten Mimics in Minecraft“'
 imageCredit: '阿神官方 YouTube 頻道'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.youtube.com/watch?v=60n6gPUEl7s'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/阿神.md'
-sourceCommitSha: '2a5b98d9cd'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:5d4d8978fc43c7cd'
 sourceBodyHash: 'sha256:02c4e1b3fececdae'
-translatedAt: '2026-11-26T23:58:33.082361+00:00'
+translatedAt: '2026-12-05T10:21:39.562992+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Am 15. Juli 2026 wies A-Shens offizieller Kanal 3,31 Millionen Abonnenten und 5.622 Videos auf. Das neueste Kooperationsvideo zu Minecraft war erst einen Tag alt, doch in der Beschreibung stand immer noch „Ich mache Videos nur, wenn ich Spaß habe und im Ruhestand bin“. Er hatte selbst berichtet, elf Jahre lang täglich hochzuladen; 2021 hatte er die Vollzeitbeschäftigung auf YouTube aufgegeben, und 2023 kündigte er an, dass sein Hauptkanal keine Videos mehr veröffentlichen würde – aber er behielt „Gao Shen Ma“ bei, das er mit Ma Tian produzierte. Die drei Zustände zusammen machen den Ruhestand klar: Tägliche Updates waren nie ein öffentliches Versprechen; die Schöpfung ist auch nicht dauerhaft beendet.
