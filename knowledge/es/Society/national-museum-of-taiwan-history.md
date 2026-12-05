@@ -1,15 +1,15 @@
 ---
-title: 'Museo Nacional de Historia de Taiwán: la octava zona expositiva se llama «Tú también escribes historia»'
-description: 'El Museo Nacional de Historia de Taiwán, inaugurado en 2011, tiene una octava zona en su exposición permanente llamada «Tú también escribes historia». Esta institución nacional de tercer nivel abrió 140.000 piezas de su colección bajo la Open Government Data License 1.0, y su director, Chang Lung-chih, definió públicamente el museo como una plataforma de «escritura y creación colectiva de toda la ciudadanía». Cuando este museo nacional se encuentra con una base de conocimiento abierta, impulsada por la comunidad en la era de la IA, la memoria colectiva adquiere una segunda forma curatorial.'
+title: 'Museo Nacional de Historia de Taiwán: la octava sala se llama «Tú también eres quien escribe la historia»'
+description: 'En 1992, Lee Teng-hui y Lien Chan ordenaron su planificación; el Museo Nacional de Historia de Taiwán, que solo abrió el 29 de octubre de 2011, se ubicó en el distrito de Annan, Tainan, convirtiendo en un espacio expositivo físico la visión de la historia de la isla de Taiwán propuesta por Cao Yonghe en 1990. La exposición permanente, con sus ocho salas, recorre desde el arribo de los pueblos austronesios hasta la octava sala, «Tú también eres quien escribe la historia». Sus 140 000 piezas se publican bajo la «Licencia de Apertura de Datos Gubernamentales versión 1.0», permitiendo uso comercial y derivados. El director Zhang Rongzhi posiciona el museo como una «plataforma de acción de co-creación y escritura colectiva para toda la ciudadanía».'
 date: 2026-05-11
 category: 'Society'
 tags:
   [
     'Museo',
-    'perspectiva histórica insular de Taiwán',
-    'datos abiertos',
-    'memoria colectiva',
-    'Chang Lung-chih',
+    'Visión de la historia de la isla de Taiwán',
+    'Datos abiertos',
+    'Memoria colectiva',
+    'Zhang Rongzhi',
   ]
 subcategory: '文化機構'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-18T11:07:01.624280+00:00'
+translatedAt: '2026-12-05T03:52:52.104500+00:00'
 ---
 
 > **Panorama en 30 segundos:** El 29 de octubre de 2011, tras 13 años de preparación, el Museo Nacional de Historia de Taiwán abrió sus puertas en el distrito de Annan, Tainan. Convirtió en espacio expositivo físico la «perspectiva histórica insular de Taiwán» propuesta por Ts’ao Yung-ho en 1990: la exposición permanente «Esta tierra y esta gente: la historia de Taiwán» se divide en ocho grandes zonas, desde la llegada de los pueblos austronesios hasta la contemporánea «Tú también escribes historia». El museo abrió 140.000 piezas de su colección bajo la Open Government Data License 1.0, equivalente a CC BY 4.0. Tras ser elevado en 2021 a institución de tercer nivel, su director Chang Lung-chih definió el museo como una «plataforma de acción para la escritura y creación colectiva de toda la ciudadanía»[^13]. Cuando este museo nacional se encuentra con una base de conocimiento abierta, impulsada por la comunidad en la era de la IA, la memoria colectiva adquiere una segunda forma curatorial.

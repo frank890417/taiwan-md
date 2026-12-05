@@ -1,11 +1,11 @@
 ---
-title: "Blue Pigeon: Acercando la distancia de 'The Good Doctor' a la cámara"
-description: 'Pediatra graduado en la Facultad de Medicina de la Universidad Nacional de Taiwán y actual médico adjunto en la sucursal de Beidai de Apple Tree. Desde 2017 gestiona «El mundo médico de Blue Pigeon», evolucionando desde el conocimiento técnico hacia el análisis de series médicas y comentarios sobre la actualidad; durante la pandemia, sus vídeos explicativos sobre vacunas se integraron en el debate público. Bajo el lema «explicar la medicina de una forma que la audiencia pueda entender», utiliza YouTube para el análisis de series, Podcast para noticias médicas y la plataforma Fanggezzi para artículos extensos, además de publicar libros y dirigir conferencias, manteniendo siempre un límite justo entre lo profesional, lo artístico y las colaboraciones comerciales.'
+title: 'Cang Lan Ge: Llevar la distancia de la bata blanca a la cámara'
+description: 'Pediatra graduado de la Facultad de Medicina de la Universidad Nacional de Taiwán, actualmente médico adjunto en la sucursal de Beida de Apple Tree. Desde 2017 opera «El Mundo Médico de Cang Lan Ge». Pasó de videos de conocimiento técnico a análisis de dramas médicos y comentarios de actualidad; durante la pandemia entró en el debate público con explicaciones sobre vacunas, manteniendo el principio de «explicar la medicina de forma que la audiencia la entienda»: en YouTube hace análisis de series y películas, en podcast habla de noticias médicas, en Matters conserva artículos largos, también ha publicado libros y da conferencias, manteniendo durante mucho tiempo la línea de imparcialidad entre lo profesional, lo performativo y las colaboraciones comerciales.'
 date: 2026-08-16
 category: 'People'
 tags:
   [
-    'Blue Pigeon',
+    'Cang Lan Ge',
     'Wu Chi-ying',
     'Divulgación médica',
     'YouTube',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T03:37:34.818848+00:00'
+translatedAt: '2026-12-05T04:49:09.565104+00:00'
 ---
 
 > **Resumen en 30 segundos:**

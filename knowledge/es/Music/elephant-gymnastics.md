@@ -1,12 +1,12 @@
 ---
-title: 'Elephant Gymnastics: El trío taiwanés que se escucha aunque nadie cante'
-description: 'Desde la banda de coro de la Escuela Secundaria de Gao Shi Da y la Banda de Coro de Xiong Nu, hasta los escenarios internacionales como Fuji Rock, Camp Flog Gnaw y ArcTangent, Elephant Gymnastics ha hecho que el mundo escuche una voz taiwanesa sin vocalista durante 13 años. Después de ganar el premio del jurado de música en 2024, anunciaron un descanso prolongado; la película documental simultánea, The More Real Than Dreams, revela su estado al borde de la disolución antes de la gira de 2023.'
+title: 'Elephant Gym: El trío taiwanés cuya música se escucha sin necesidad de voces'
+description: 'Interpretaron un set completo en el escenario principal del Fuji Rock en Japón, y entre los tres o cuatro mil espectadores no se escuchó ni una sola palabra; esto no fue un error de la actuación, porque Elephant Gym no tiene vocalista. Formados en Kaohsiung en febrero de 2012, con el hermano Zhang Kai-xiang en la guitarra, la hermana Zhang Kai-ting situando el bajo como melodía principal y el junior Tu Chia-chin en la batería, durante 13 años han pasado por Camp Flog Gnaw, han asistido tres veces al SXSW, han llegado al ArcTangent en el Reino Unido y han firmado con el sello indie estadounidense Topshelf. Tras ganar el Premio del Jurado en los Golden Melody Awards en 2024, anunciaron un largo periodo de pausa, mientras que su documental «Más real que un sueño» revela la inminente disolución justo antes de su gira.'
 date: 2026-06-18
 category: 'Music'
 tags:
   [
     'banda',
-    'rock matemático',
+    'math rock',
     'instrumental',
     'Kaohsiung',
     'gira internacional',
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:35:41.350790+00:00'
+translatedAt: '2026-12-05T03:22:54.321720+00:00'
 ---
 
 # Elephant Gym: La banda de tres miembros de Taiwán que se puede escuchar aunque no canten

@@ -1,15 +1,16 @@
 ---
-title: 'CHTHONIC: la banda que lleva la historia de Taiwán al metal negro'
-description: 'CHTHONIC es una banda taiwanesa de metal formada en 1995 en Taipéi. Combina metal negro, erhu, lengua hokkina, mitos taiwaneses, narrativas de espíritus y traumas históricos, llevando temas como la masacre de Linshuang, el incidente de 228, el ejército de rescate de Takasago, el Terror Blanco y la cuestión de soberanía de Taiwán al escenario internacional del metal. No es solo el telón de fondo de Freddy Lim antes de su carrera política, sino una obra colectiva impulsada por Freddy, Doris, Jesse, Dani, CJ y otros miembros.'
+title: 'Chthonic: La banda que canta la historia de Taiwán a través del black metal'
+description: 'Formada en Taipéi en 1995, es descrita por el Taipei Times como la primera banda de black metal de Taiwán. Con un núcleo basado en el black metal, el erhu, el taiwanés, la mitología taiwanesa y las narrativas de espíritus, han llevado temas como la leyenda de la Hermana Lintou, el Incidente de Wushe, el Incidente 228, los Voluntarios Takasago, el Terror Blanco y la soberanía de Taiwán a la escena internacional del metal. En 2003, ganaron el premio a Mejor Banda en la 14.ª edición de los Golden Melody Awards con su álbum "Eternal Doom". No es solo el trasfondo previo a la carrera política del vocalista Freddy Lim, sino un cuerpo creativo completo construido por sus miembros: Freddy, Doris, Jesse, Dani y CJ.'
 date: 2026-07-10
 category: 'Music'
 tags:
   [
+    'Chthonic',
     'CHTHONIC',
-    'metal',
-    'metal negro',
-    'lengua hokkina',
-    'historia de Taiwán',
+    'Heavy Metal',
+    'Black Metal',
+    'Taiwanés',
+    'Historia de Taiwán',
     'Freddy Lim',
   ]
 subcategory: '重金屬 / 台灣史'
@@ -31,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-08T00:42:49+08:00'
+translatedAt: '2026-12-05T04:33:50.288768+00:00'
 ---
 
 # CHTHONIC: la banda que lleva la historia de Taiwán al metal negro

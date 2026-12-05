@@ -1,6 +1,6 @@
 ---
-title: 'Cai Heipi: el chico que creció con los nombres de las estaciones del MRT, metió Taiwán en las suscripciones de 260 000 personas'
-description: 'YouTuber taiwanés de contenido educativo, nacido en 2002, comenzó a hacer videos en la secundaria porque sentía que nadie abordaba temas de transporte; su primer trabajo fue curiosidades del MRT de Taipéi. Él solo se encargó de la investigación, los mapas, los guiones y la edición, acumulando más de cien videos sobre construcciones de transporte con la serie «Bar Ferroviario». A principios de 2025, tras una pausa de nueve meses, regresó en el duodécimo aniversario del canal con un cambio de nombre, lanzó la serie local «Taiwán 360», ese mismo año ganó el Premio Especial de Contribución de la 26ª edición de los Premios Golden Road, y sus videos incluso fueron incluidos en los libros de texto de geografía de secundaria.'
+title: 'Tsai Hei-pi: El chico que creció con los nombres de las estaciones de metro y puso a Taiwán en el corazón de sus 260,000 suscriptores'
+description: 'Tsai Ning-an, nacido en 2002, comenzó a grabar vídeos en la secundaria al notar la falta de contenido sobre transporte; su primera obra fue sobre curiosidades del Metro de Taipei. Gestionando él solo la investigación, los mapas, el guion y la edición, acumuló más de cien vídeos sobre infraestructuras de transporte con su serie "Railway Bar". Tras una pausa de nueve meses a principios de 2025, regresó en el duodécimo aniversario de su canal con un nuevo nombre y la serie local "Taiwán 360", enfocando su lente en rincones olvidados como Wuqiu. Ese mismo año recibió el Premio a la Contribución Especial en la 26.ª edición de los Golden Road Awards, y sus vídeos han sido incluidos en los libros de texto de geografía de secundaria.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'YouTuber',
     'Transporte',
     'Creador de contenido educativo',
-    "Cai Jie'an",
-    'Premio Golden Road',
+    'Tsai Ning-an',
+    'Golden Road Awards',
     'Geografía de Taiwán',
     'Ferrocarril',
   ]
@@ -25,10 +25,10 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-23_MRT_train_at_Platform,_Tamsui_Line.jpg'
 curation: 'incubating'
 translatedFrom: 'People/蔡黑皮.md'
-sourceCommitSha: '3f269cde5e'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:e43b16ae63cbdb17'
 sourceBodyHash: 'sha256:1cde30bd00a46d49'
-translatedAt: '2026-11-26T23:31:50.971105+00:00'
+translatedAt: '2026-12-05T04:01:15.020649+00:00'
 ---
 
 > **Resumen en 30 segundos:** Cai Jian-an (nombre del canal «Cai Heipi», nombre de usuario antiguo «Heipi») nació en 2002. Comenzó a grabar videos en la secundaria porque sentía que «nadie hacía contenido sobre el transporte» y su primer video fue «10 cosas que no sabías sobre el MRT de Taipéi». Doce años después, subió al escenario de la 26.ª edición de los Premios Jinlu, considerados el «Oscar del sector transporte», para recibir el Premio a la Contribución Especial. El núcleo de tensión de esta historia es que, en enero de 2025, anunció la pausa de sus publicaciones y el canal quedó en silencio durante seis meses; todos pensaron que desaparecería, pero la serie de raíces «Taiwán 360» tras su regreso mostró una fuerza aún más profunda. El especial sobre Wuzhou apareció en la portada del canal y las vistas superaron las 100.000. Un niño que creció memorizando nombres de estaciones de MRT terminó apuntando su lente hacia los rincones más olvidados del mapa. Este artículo no trata sobre el ascenso de un influencer, sino sobre cómo un creador encuentra su razón indispensable de existir dentro de la contradicción de «publicar y que nadie lo vea, pausar y que la gente espere».
