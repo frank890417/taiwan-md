@@ -1,11 +1,11 @@
 ---
-title: 'Threads in Taiwan: Von „Ich esse ein bisschen“ bis zum ägyptischen Studentenausweis – Wie eine Newsfeed-Wand zu einem digitalen Nachtmarkt wurde'
-description: 'Ende 2025 wurde ein in der Nähe der Sphinx in Ägypten gefundener Studentenausweis der National Taiwan University auf Threads zu einer internationalen Suche. Auf derselben Newsfeed-Wand locken Food-Fotos von Reisenden aus Japan und Korea die „Hallo, ich esse ein bisschen“-Katzen an. Das taiwanische „Cui“ vermischt belanglose Posts, gegenseitige Hilfe, Memes und öffentliche Diskussionen, wodurch Fremde kurzzeitig an denselben Tisch gesetzt werden, um Geschichten gemeinsam weiterzutragen.'
+title: 'Threads in Taiwan: Vom „Ich esse ein bisschen“ bis zum ägyptischen Studentenausweis – Wie eine Newsfeed-Wand zu einem digitalen Nachtmarkt wurde'
+description: 'Metas Werbetools erreichen in Taiwan 6,65 Millionen Threads-Nutzer, was fast drei Zehnteln der Internetbevölkerung entspricht. Die Plattform, die liebevoll „Cui“ genannt wird, ist zu einem Ort geworden, an dem die jüngere Generation besonders bereitwillig ihre Meinung äußert. Von saisonaler Weltlage-Müdigkeit wie „Ich bin XY und ich lehne den Schulbeginn ab“ über das unter Food-Fotos japanischer und koreanischer Touristen auftauchende „Hallo, ich esse ein bisschen“ bis hin zur grenzüberschreitenden Suche nach einem in Ägypten verlorenen Studentenausweis der NTU – dieser digitale Nachtmarkt drängt belanglose Posts, gegenseitige Hilfe, Memes und öffentliche Diskussionen auf denselben Feed. Gleichzeitig treten die Risiken von Kontosperrungen und Algorithmen zutage: Die aufgebauten sozialen Beziehungen können über Nacht verschwinden.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'Soziale Medien',
+    'Social Media',
     'Digitale Kultur',
     'Threads',
     'Memes',
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-03T10:21:25.875071+00:00'
+translatedAt: '2026-12-05T15:36:47.914933+00:00'
 ---
 
 # Threads in Taiwan: Von „Hallo, ich esse ein bisschen“ bis zum ägyptischen Studentenausweis – Wie eine Newsfeed-Wand zu einem digitalen Nachtmarkt wurde

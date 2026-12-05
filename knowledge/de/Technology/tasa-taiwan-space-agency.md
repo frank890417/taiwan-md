@@ -1,16 +1,16 @@
 ---
-title: 'National Space Center: Nach 32 Jahren ein Weltraumamt für ein Land, dessen Name noch nicht vollständig ist'
-description: '1991 hieß es „Vorbereitungsstelle“, ohne Namen, ohne Raketen und ohne eigenes Territorium. Nach 32 Jahren hat es Taiwan in den Namen aufgenommen; das Kontrollzentrum in Hsinchu überwacht nun rund um die Uhr den Herzschlag von neun Satelliten. Am Erdbeben vom 04/03 setzte es nach sechs Minuten nach dem Beben die Mission neu und erstellte innerhalb von drei Stunden Bilder. Es vervollständigt das letzte Stück – eine eigene Trägerrakete, sowie eine bereits genehmigte Mondmission, die frühestens 2028 startet.'
+title: 'National Space Center: Dreiunddreißig Jahre, um für ein Land ohne fertigen Namen eine Weltraumbehörde zu schaffen'
+description: 'Bei seiner Gründung im Jahr 1991 war es lediglich das „Vorbereitungsorgan für das nationale Weltraumprogramm“ und besaß nicht einmal einen offiziellen Namen. Dreiunddreißig Jahre später wurde es in eine öffentlich-rechtliche Körperschaft umgewandelt, und der englische Name änderte sich von NSPO zu TASA – zum ersten Mal mit „Taiwan“ im Namen. Heute überwacht das Kontrollzentrum in Hsinchu rund um die Uhr neun Satelliten im Orbit; nach dem Erdbeben in Hualien am 3. April wurden sechs Minuten später die Missionen der Fuquat-5 neu konfiguriert und drei Stunden später Bildaufnahmen erstellt. Dreißig Jahre lang gab das Zentrum nach außen hin an, das Wetter zu beobachten, bis es mit Fuquat-8 zugab, militärische Bewegungen zu überwachen. Das letzte Puzzleteil ist eine eigene Trägerrakete in den 2030er Jahren sowie eine Mondmission, die frühestens 2028 stattfinden wird.'
 date: 2026-06-04
 category: 'Technology'
 tags:
   [
-    'Nationales Weltraumzentrum',
+    'National Space Center',
     'TASA',
     'Weltraumtechnologie',
-    'Wu Zongxin',
-    'Fuwei',
-    'Weltraumsouveränität',
+    'Wu Tsung-hsin',
+    'Fuquat-Satellit',
+    'Weltraumhoheit',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Offizielle Grafik des Fuwei-Satelliten der Nationalen Weltraumzentrale'
+imageAlt: 'Offizielle Visualisierung des Fuquat-8 optischen Fernerkundungssatelliten der National Space Center'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T09:29:30.314956+00:00'
+translatedAt: '2026-12-05T14:09:21.328914+00:00'
 ---
 
 Im Musikvideo „Wangu“ (頑固) von Mayday im Jahr 2016 baut ein Mann mittleren Alters in einer Ödnis Raketen. Er wird als Verrückter dargestellt, der Tagträume hegt, und fliegt schließlich mit einer selbstgebauten Rakete in den Himmel. Die meisten Taiwanesen lernten Wu Zongxin zum ersten Mal nicht durch eine staatliche Institution kennen, sondern durch dieses Musikvideo: dieser „Raketenonkel“ [^1].

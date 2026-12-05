@@ -1,12 +1,12 @@
 ---
-title: 'Taiwans Bussystem: Wer übernimmt für die Menschen ohne Lenkrad, wenn der Hsinchu Busbetrieb geht?'
-description: 'Am Morgen des 15. September 2024 am Bahnhof Tonglu warteten über 30 Personen – von Kindergartenkindern bis hin zu 90-jährigen Senioren – auf die letzte Linie 5658 von Hsinchu Bus. Von der ersten Verbundlinie in Taipeh im Jahr 1977 bis hin zu ländlichen Gebieten, in denen nur noch zwei Fahrten pro Tag stattfinden, einem Durchschnittsalter der Fahrer von 51 Jahren und dem TPASS-Monatsticket, das die Nutzung in Hualien um fast 70 % steigerte: Busse transportieren stets diejenigen, die keine Wahl haben – Schüler, Senioren ohne Auto und Familien ohne Fahrzeug. Doch dieses System wird ihnen Stück für Stück entzogen.'
+title: 'Taiwans Bussystem: Wer übernimmt für diejenigen ohne eigenes Auto, wenn die Hsinchu Busse verschwinden?'
+description: 'Am Morgen des 15. September 2024 versammelten sich vor dem Bahnhof Tongluo in Miaoli über 30 Personen – von Kindergartenkindern bis hin zu 90-jährigen Senioren –, um sich mit Applaus von der letzten Fahrt der Linie 5658 von Hsinchu Bus verabschieden. Die Busse transportieren Menschen, die selbst kein Lenkrad in der Hand halten: Haushalte ohne eigenes Auto sind bei Ausflügen zu 53,3 % auf öffentliche Verkehrsmittel angewiesen, während dies bei Haushalten mit Auto nur zu 13,7 % der Fall ist. Doch genau dort, wo das System am dringendsten benötigt wird, stellt es den Betrieb ein – die Zahl der Fahrer im Fernbusverkehr ist in sechs Jahren um ein Drittel gesunken, bei einem Durchschnittsalter von 51 Jahren. Nachdem die großen Busse abgezogen sind, haben die „Glücklichen Gelben“ (Taxi-Shuttles) 12 Linien in Miaoli übernommen, wodurch die Abdeckung des öffentlichen Nahverkehrs in ländlichen Gebieten wieder auf 94 % gestiegen ist.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
     'Bus',
-    'Busunternehmen',
+    'Fernbus',
     'Öffentlicher Nahverkehr',
     'TPASS',
     'Ländliche Gebiete',
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-14T00:03:43.324603+00:00'
+translatedAt: '2026-12-05T14:49:43.329939+00:00'
 ---
 
 Am Morgen des 15. September 2024 vor dem Bahnhof Tonglu in Miaoli standen mehr als 30 Menschen unter der Bushaltestelle; die Jüngsten waren noch im Kindergartenalter, die Ältesten 90 Jahre alt. Sie warteten nicht auf einen Bus zur Arbeit oder zur Schule. Sie warteten auf die letzte Fahrt der Linie 5658 von Hsinchu Bus.

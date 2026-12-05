@@ -1,16 +1,16 @@
 ---
-title: 'Die Rechnung: Das Papier von 1951, das alle Bürger Taiwans zu Steuerprüfern machte'
-description: 'Am Neujahrstag 1951 ließ der 38-jährige Finanzdirektor Jen Hsien-chun Lotterienummern auf Kassenbons drucken und machte damit die Gewinngier der Verbraucher zum Wächter darüber, ob Geschäfte ihre Umsätze ehrlich meldeten – die Umsatzsteuereinnahmen stiegen binnen eines Jahres um 75 Prozent. Mehr als siebzig Jahre später hat dieses System seinen Erfinder überlebt und auch die autoritäre Herrschaft, unter der es entstand – bis ein Code-Skandal im Jahr 2024 zum ersten Mal die Frage aufwarf: Womit verdient dieses System eigentlich noch unser Vertrauen?'
+title: 'Rechnungen: Das Papier aus dem Jahr 1951, das die gesamte Bevölkerung zu Steuerprüfern machte'
+description: 'Alle zwei Monate findet eine Ziehung statt, bei der man mit den letzten drei Ziffernen NT$200 gewinnen kann. Dieses Papier ist gleichzeitig Quittung, Lotterie und ein Bericht an den Staat. Ende 1950 entwarf der Leiter des Finanzministeriums, Ren Xianqun, zwei Regelungen, die am Neujahrstag 1951 in Kraft traten. Dies veranlasste Verbraucher dazu, bei Händlern nach Rechnungen zu fragen, um die Gewinnzahlen abzugleichen, was die Umsatzsteuerinnahmen innerhalb eines Jahres um 75 % steigerte. Nach der Umstellung der Umsatzsteuer auf das Mehrwertsystem im Jahr 1986 wurde sie zum Beleg für die Überprüfung von Transaktionsketten in Unternehmen. Der Designer wurde 1955 unter dem Vorwurf, Verbrechen zu kennen, ohne sie zu melden, inhaftiert; sein Urteil wurde erst 2019 aufgehoben. Das System besteht seit 75 Jahren ohne Unterbrechung, bis 2024 durch die Manipulation der Gewinnwahrscheinlichkeit bei den Sammelbaum-Gewinnspielen Unregelmäßigkeiten bekannt wurden.'
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
-    'Einheitsrechnung',
-    'Finanz- und Steuersystem',
-    'Jen Hsien-chun',
-    'Digitale Verwaltung',
-    'Gemeinnützigkeit',
+    'Einheitliche Rechnung (Uniform Invoice)',
+    'Finanzsystem',
+    'Ren Xianqun',
+    'Digitale Governance',
+    'Gemeinwohl',
   ]
 subcategory: '財政與稅制'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-19T09:52:46.465933+00:00'
+translatedAt: '2026-12-05T14:19:51.672864+00:00'
 ---
 
 # Die Rechnung: Das Papier von 1951, das alle Bürger Taiwans zu Steuerprüfern machte

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T23:36:09+08:00",
-    "zhCommitHead": "83d29f59d1",
+    "lastUpdated": "2026-12-05T23:40:30+08:00",
+    "zhCommitHead": "096140c876",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1210,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 7,
-        "metadata_stale": 27,
+        "metadata_stale": 26,
         "missing": 9,
         "orphan": 0
       },
@@ -100,17 +100,17 @@
       },
       "ru": {
         "total_zh": 1210,
-        "fresh": 1174,
+        "fresh": 1175,
         "stale": 5,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 9,
         "orphan": 0
       },
       "de": {
         "total_zh": 1210,
-        "fresh": 1121,
+        "fresh": 1122,
         "stale": 29,
-        "metadata_stale": 51,
+        "metadata_stale": 50,
         "missing": 9,
         "orphan": 0
       }
@@ -3592,20 +3592,18 @@
         "en": {
           "path": "en/Music/little-tigers-taiwan-boy-band.md",
           "translatedFrom": "Music/小虎隊.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
-          "translatedAt": "2026-09-10T17:42:50+08:00",
+          "translatedAt": "2026-12-05T15:36:59.186832+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 36882,
+          "bytes": 37037,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Music/little-tigers-taiwan-boy-band.md",
@@ -23980,8 +23978,8 @@
           "sourceContentHash": "sha256:bfe2de7b51151cc7",
           "sourceBodyHash": "sha256:5858aa8df9b036bf",
           "translatedAt": "2026-12-05T21:24:44+08:00",
-          "translationLastCommit": "e95a1b46",
-          "translationLastModified": "2026-09-19T14:32:17+08:00",
+          "translationLastCommit": "096140c8",
+          "translationLastModified": "2026-12-05T23:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 26376,
@@ -26952,20 +26950,18 @@
         "de": {
           "path": "de/Technology/threads-in-taiwan.md",
           "translatedFrom": "Technology/Threads在台灣.md",
-          "sourceCommitSha": "1ec0df23b",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:7fe5c0e65f686049",
           "sourceBodyHash": "sha256:9ab688e1a6cc5330",
-          "translatedAt": "2026-11-03T10:21:25.875071+00:00",
+          "translatedAt": "2026-12-05T15:36:47.914933+00:00",
           "translationLastCommit": "e86c5439",
           "translationLastModified": "2026-11-03T20:20:26+08:00",
           "inferred": false,
           "footnoteDefs": 55,
-          "bytes": 154952,
+          "bytes": 155317,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -27758,20 +27754,18 @@
         "ru": {
           "path": "ru/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-19T06:31:33.486388+00:00",
+          "translatedAt": "2026-12-05T15:36:33.750602+00:00",
           "translationLastCommit": "cecb95ec",
           "translationLastModified": "2026-11-19T14:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 146707,
+          "bytes": 147337,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/tasa-taiwan-space-agency.md",
@@ -48108,8 +48102,8 @@
           "sourceContentHash": "sha256:af80f0616e9c061e",
           "sourceBodyHash": "sha256:a2382584d5d27df7",
           "translatedAt": "2026-12-05T14:10:12.314962+00:00",
-          "translationLastCommit": "1fa5dfee",
-          "translationLastModified": "2026-10-16T04:23:45+08:00",
+          "translationLastCommit": "096140c8",
+          "translationLastModified": "2026-12-05T23:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 30859,
@@ -137006,8 +137000,8 @@
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
           "translatedAt": "2026-12-05T14:04:14.843098+00:00",
-          "translationLastCommit": "f3fb0167",
-          "translationLastModified": "2026-11-27T09:03:31+08:00",
+          "translationLastCommit": "096140c8",
+          "translationLastModified": "2026-12-05T23:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 35777,
@@ -168650,8 +168644,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T14:42:29.556532+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "096140c8",
+          "translationLastModified": "2026-12-05T23:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 17581,
