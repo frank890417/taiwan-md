@@ -1,6 +1,6 @@
 ---
-title: 'Hứa Trác Vân: Hai ngón tay viết nên dòng sông lịch sử Trung Quốc, 95 năm cuộc đời của cụ ngoại vợ Vương Lực Hồng'
-description: 'Một nhà sử học đã dùng hai ngón tay viết nên một dòng sông lịch sử Trung Quốc. Sinh năm 1930 tại Hà Môn, năm 1949 theo Chính phủ Quốc dân chuyển sang Đài Loan, năm 1970 đến Pittsburgh. Dù khuyết tật bẩm sinh ở chi phải, phải ngồi xe lăn trọn đời, nhưng nhờ hai ngón tay còn có lực, ông gõ bàn phím hoàn thành gần bốn mươi tác phẩm. Ông đưa phương pháp khoa học xã hội vào giảng đường sử học Đài Loan, bác bỏ "trung tâm luận Trung Quốc", dùng tác phẩm "Vạn cổ giang hà" viết lịch sử Trung Quốc cho thời đại bình dân; năm 2024 đoạt giải Tang lần thứ sáu (Hàn học), toàn bộ tiền thưởng NT$50 triệu quyên góp thành lập "Học bổng Hứa - Tôn". Trước khi qua đời năm 2025, ông để lại câu: "Khi tôi thở hơi cuối cùng, tôi vẫn còn đang học hỏi".'
+title: 'Hứa Trác Vân: Dùng hai ngón tay viết nên dòng chảy lịch sử Trung Hoa, 95 năm cuộc đời của ông ngoại Vương Lực Hoành'
+description: 'Sinh năm 1930 tại đảo Cổ Lãng Tự, Hạ Môn, theo chính phủ Quốc dân sang Đài Loan năm 1949 và đến Pittsburgh vào năm 1970, nhà sử học này cả đời phải ngồi xe lăn do khuyết tật bẩm sinh. Những năm cuối đời, ông chỉ dùng hai ngón tay có khả năng cử động để gõ bàn phím, trải qua tám lần chỉnh sửa bản thảo mới hoàn thành tác phẩm "Kinh Vĩ Hoa Hạ". Ông là người đã đưa các phương pháp khoa học xã hội vào giảng đường sử học Đài Loan, viết nên lịch sử Trung Quốc dưới góc nhìn của tầng lớp bình dân qua tác phẩm "Vạn Cổ Giang Hà", đồng thời bác bỏ thuyết lấy Trung Quốc làm trung tâm. Năm 2024, ông được trao giải Học giả Hán học Tang (Tang Prize) lần thứ sáu và đã quyên góp toàn bộ số tiền thưởng 50 triệu Đài đô để thành lập Học bổng Hứa-Tôn; tháng 8 năm 2025, ông qua đời tại Pittsburgh hưởng thọ 95 tuổi, khi còn sống ông từng nói: "Ngay cả khoảnh khắc trút hơi thở cuối cùng, tôi vẫn đang học hỏi".'
 date: 2026-05-22
 category: 'People'
 tags:
@@ -10,11 +10,11 @@ tags:
     'Lịch sử Trung Quốc',
     'Lịch sử văn hóa',
     'Học giả',
-    'Vạn cổ giang hà',
-    'Giải Tang',
+    'Vạn Cổ Giang Hà',
+    'Giải thưởng Tang',
     'Đại học Pittsburgh',
     'Viện sĩ Viện Nghiên cứu Trung ương',
-    'Vương Lực Hồng',
+    'Vương Lực Hoành',
     'Lý Kiến Phục',
   ]
 subcategory: '科學與學術'
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-02T15:54:35.257114+00:00'
+translatedAt: '2026-12-05T05:01:51.526574+00:00'
 ---
 
 # Hứa Tước Vân: Hai ngón tay gõ nên một dòng sông lịch sử Trung Quốc, bác ngoại của Vương Lực Hùng trong chín mươi lăm năm

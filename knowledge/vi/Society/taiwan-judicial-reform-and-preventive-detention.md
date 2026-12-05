@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-08-09T11:16:34+08:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:44:35.869476+00:00'
 ---
 
 > **Tổng quan 30 giây:** Vào ngày 17 tháng 4 năm 2026, Viện Lập pháp Đài Loan ba lần đọc thông qua sửa đổi Luật Tố tụng Hình sự, đưa **lái xe gây chết, bị thương do say rượu** và **khai thác tình dục trẻ em** vào chế độ giam giữ phòng ngừa. Chế độ này khi được giới thiệu vào năm 1997 là một "biện pháp cuối cùng", chỉ áp dụng cho một vài tội danh trọng; 29 năm sau đã dần trở thành một công cụ thường quy. Động lực mở rộng xuất phát từ việc các vụ khai thác tình dục trẻ em tăng từ 1.213 vụ năm 2019 lên 3.354 vụ năm 2023[^11]; trong khi đó, những tiếng nói phản đối chỉ ra rằng, điều này có thể xâm phạm đường ranh giới hiến pháp của nguyên tắc yêu cầu vô tội[^8]. Vào cùng kỳ năm 2025, Viện Lập pháp cũng sửa đổi Luật Tổ chức Tòa án để nạn nhân có thể yêu cầu xem ý kiến bình luận từ phiên họp xem xét[^5]. Trọng tâm của tư pháp đang im lặng chuyển dịch từ "bảo vệ quy trình đối với bị cáo" sang "quyền được thông tin của nạn nhân"[^5].
@@ -43,26 +43,26 @@ Hai sửa đổi này được báo chí đưa tin song song cùng ngày, nên b
 
 Bài viết này cố gắng trả lời: chế độ giam giữ phòng ngừa là gì? Tại sao năm 2026 lại phải thay đổi như thế? Sự thay đổi này sẽ phải trả giá lý gì?
 
-## Từ 1997 đến 2026: 29 năm của chế độ giam giữ phòng ngừa
+## Từ năm 1997 đến năm 2026: 29 năm của chế độ giam giữ phòng ngừa
 
-### Ban đầu là một "biện pháp bất thường"
+### Vốn dĩ là một "biện pháp đặc biệt"
 
-Chế độ giam giữ phòng ngừa ở Đài Loan được thêm vào khi sửa đổi Luật Tố tụng Hình sự vào ngày 19 tháng 12 năm 1997 (thêm mục 101-1)[^6]. Lúc đó lý do lập pháp rất rõ ràng: mục đích của giam giữ là bảo vệ quy trình tố tụng hình sự (phòng chống trốn tẩu, phòng chống dàn cảm, phòng chống tiêu hủy bằng chứng), không phải là phạt bị cáo trước phán quyết.
+Chế độ giam giữ phòng ngừa của Đài Loan được bổ sung vào khi 《Luật Tố tụng Hình sự》 sửa đổi vào ngày 19 tháng 12 năm 1997 (bổ sung Điều 101-1) [^6]. Vào thời điểm đó, lý do lập pháp rất rõ ràng: mục đích cốt lõi của việc giam giữ là để bảo vệ quy trình tố tụng hình sự (phòng chống bỏ trốn, thông đồng làm chứng, tiêu hủy chứng cứ), chứ không phải là trừng phạt bị cáo trước khi có bản án.
 
-Nhưng một số tội danh (lúc đó dự tính là cưỡng hiếp tình dục, cưỡng đoạt tống tiền) có khả năng tái phạm cao, nếu để bị cáo trở về cộng đồng thì sẽ gây nguy hiểm trực tiếp cho công chúng. Chế độ giam giữ phòng ngừa được thiết kế cho các tình huống đặc biệt này như là một **biện pháp cuối cùng**.
+Tuy nhiên, một số loại tội phạm nhất định (vào thời điểm đó giả định là xâm hại tình dục, bắt cóc tống tiền) có khả năng tái phạm cao; nếu để bị cáo trở về cộng đồng, họ sẽ tạo ra mối đe dọa tức thời đối với công chúng. Giam giữ phòng ngừa được thiết kế như một **biện pháp cuối cùng** dành cho những tình huống đặc biệt này.
 
-Đây là một chế độ mà pháp luật Anh-Mỹ gọi là "preventive detention", pháp luật Đức gọi là "giam giữ vì nguy hiểm tái phạm". Khi nó bước vào luật tố tụng hình sự Đài Loan vào năm 1997, nó đi kèm với những điều kiện khá nghiêm ngặt.
+Đây là một chế độ mà hệ thống Thông luật (Anh-Mỹ) gọi là "preventive detention", còn hệ thống Dân luật (Đức) gọi là "giam giữ dựa trên khả năng tái phạm". Khi được đưa vào Luật Tố tụng Hình sự của Đài Loan năm 1997, các điều kiện đi kèm đã rất nghiêm ngặt.
 
-### Mở rộng bao nhiêu lần trong 29 năm?
+### Trong 29 năm qua, chế độ này đã mở rộng bao nhiêu lần?
 
-Sau gần 30 năm, điều khoản này trải qua sáu lần sửa đổi: 1999, 2002, 2006, 2018, 2020, đến 2026[^6]. **Mỗi lần sửa đổi, những tội danh được đưa vào chỉ tăng không giảm.**
+Trong gần 30 năm sau đó, điều khoản này đã trải qua năm lần sửa đổi: vào các năm 1999, 2002, 2006, 2020 và đến năm 2026 [^6]. **Mỗi lần sửa đổi, các tội danh được đưa vào đều chỉ có tăng chứ không giảm.**
 
-Một vài mốc quan trọng:
+Một số cột mốc quan trọng:
 
-- **17 tháng 12 năm 2018**: Viện Lập pháp ba lần đọc thông qua sửa đổi, đưa "những tội danh trọng với tỷ lệ tái phạm cao, những tội danh xâm phạm quyền tự chủ về thân thể hoặc quyết định tình dục, tội danh lừa đảo tăng nặng" tất cả vào phạm vi áp dụng của chế độ giam giữ phòng ngừa. Cấu xâm phạm tình dục được đưa vào lần đầu tiên[^7].
-- **17 tháng 4 năm 2026**: Lại ba lần đọc thông qua, kết hợp với bối cảnh sửa đổi của Luật Phòng ngừa Khai thác Tình dục Trẻ em và Trẻ vị thành niên và Luật Phòng ngừa Nguy hiểm của Tội danh Lừa đảo, đưa **lái xe gây chết, bị thương do say rượu** và **khai thác tình dục trẻ em** thêm vào, đồng thời thêm quy định rằng tòa án có thể thông báo cho các cơ quan chức năng hủy bỏ hộ chiếu của bị cáo trốn tẩu[^2].
+- **Ngày 17 tháng 12 năm 2019**: Lập pháp viện thông qua sửa đổi ở lần đọc thứ ba, liệt kê toàn bộ "các trọng tội có tỷ lệ tái phạm cao, các tội xâm phạm quyền tự chủ thân thể hoặc quyền tự quyết tình dục, và tội lừa đảo tăng nặng" vào đối tượng của giam giữ phòng ngừa. Quấy rối tình dục lần đầu tiên chính thức được đưa vào, điều khoản sửa đổi được công bố vào ngày 15 tháng 1 năm 2020 [^7].
+- **Ngày 17 tháng 4 năm 2026**: Tiếp tục thông qua ở lần đọc thứ ba, phù hợp với tiến trình sửa đổi của 《Luật Phòng chống Khai thác Tình dục Trẻ em và Thiếu niên》 và 《Luật Phòng chống Nguy hại từ Tội phạm Lừa đảo》, đưa thêm các hành vi **lái xe khi say rượu gây thương vong** và **khai thác tình dục trẻ em/thiếu niên** vào diện này; đồng thời bổ sung quy định cho phép tòa án thông báo cho cơ quan có thẩm quyền hủy hộ chiếu của bị cáo bỏ trốn [^2].
 
-Điều khoản này ban đầu được dành riêng cho một "biện pháp bất thường", hôm nay đã bao trùm lái xe, tội danh tình dục, lừa đảo, khai thác tình dục trẻ em, chiếm giữ phương tiện giao thông, sản xuất và buôn bán ma túy v.v...
+Điều khoản vốn dĩ được dành riêng cho "biện pháp đặc biệt" này, ngày nay đã bao phủ nhiều tình huống khác nhau như lái xe say rượu, tội phạm tình dục, lừa đảo, khai thác tình dục trẻ em/thiếu niên, bắt cóc phương tiện giao thông, sản xuất và buôn bán ma túy, v.v.
 
 ## Tại sao năm 2026 lại thay đổi như vậy
 
@@ -205,32 +205,32 @@ Lần tới khi Viện Lập pháp lại mở rộng điều khoản này — b�
 
 ## Tài liệu tham khảo
 
-[^1]: [快訊》立院三讀修正刑訴法 擴大預防性羈押納酒駕、兒少性剝削等罪](https://newtalk.tw/news/view/2026-04-17/) — Newtalk 新頭殼 ngày 17 tháng 4 năm 2026 tin tức nhanh, báo cáo nội dung sửa đổi Luật Tố tụng Hình sự được Viện Lập pháp ba lần đọc thông qua cùng ngày và những tội danh mới được đưa vào chế độ giam giữ phòng ngừa.
+[^1]: [Tin nhanh: Lập pháp viện thông qua lần ba sửa đổi Luật Tố tụng Hình sự, mở rộng phạm vi tạm giam phòng ngừa đối với các tội danh như lái xe khi say rượu, xâm hại tình dục trẻ em...](https://newtalk.tw/news/view/2026-04-17/) — Tin tức tức thời từ Newtalk (Tân Đầu Xác) ngày 17 tháng 4 năm 2026, đưa tin về nội dung sửa đổi Luật Tố tụng Hình sự đã được Lập pháp viện thông qua lần ba trong ngày và các tội danh mới được đưa vào diện tạm giam phòng ngừa.
 
-[^2]: [司法院關於刑事訴訟法修正案的公告](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Bản tin chính thức của Viện Tư pháp, giải thích ba điểm chính của sửa đổi Luật Tố tụng Hình sự năm 2026: hủy bỏ hộ chiếu, quy trình lấy mẫu không xâm lấn, mở rộng chế độ giam giữ phòng ngừa.
+[^2]: [Thông báo của Tòa án Hiến pháp về dự thảo sửa đổi Luật Tố tụng Hình sự](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Thông cáo báo chí chính thức của Tòa án Hiến pháp, giải thích ba trọng điểm của việc sửa đổi Luật Tố tụng Hình sự năm 2026: hủy bỏ hộ chiếu, quy trình thu thập chứng cứ không xâm lấn và mở rộng tạm giam phòng ngừa.
 
-[^3]: [司法院第 216 次院會決議關於預防性羈押擴大範圍](https://udn.com/news/story/7314/8999410) — Liên Hợp Quốc Tin tức (Đài Loan) báo cáo tháng 9 năm 2025, đăng tải vị trí nội bộ và lý do lập pháp của Viện Tư pháp về việc mở rộng phạm vi chế độ giam giữ phòng ngừa.
+[^3]: [Nghị quyết phiên họp viện lần thứ 216 của Tòa án Hiến pháp về việc mở rộng phạm vi tạm giam phòng ngừa](https://udn.com/news/story/7314/8999410) — Báo cáo của United Daily News (Liên hợp Tân văn mạng) tháng 9 năm 2025, đăng tải lập trường nội bộ và lý do lập pháp của phiên họp viện Tòa án Hiến pháp đối với việc mở rộng tạm giam phòng ngừa.
 
-[^5]: [法院組織法修正三讀 被害人得於裁判確定後聲請閱覽評議](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Hãng Tin tức Trung ương ngày 27 tháng 6 năm 2025 báo cáo, giải thích chi tiết hai cơ chế chính của sửa đổi Luật Tổ chức Tòa án (phân cấp công khai tòa án + quyền xem ý kiến bình luận của nạn nhân) và cuộc đấu tranh của các bên trong Viện Lập pháp.
+[^5]: [Luật Tổ chức Tòa án được thông qua lần ba, nạn nhân có quyền yêu cầu xem xét nghị án sau khi bản án có hiệu lực](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Báo cáo của Trung ương Xã (CNA) ngày 27 tháng 6 năm 2025, giải thích chi tiết hai cơ chế của dự thảo sửa đổi Luật Tổ chức Tòa án (phân cấp phát sóng trực tiếp phiên tòa + quyền xem xét nghị án của nạn nhân) và sự tranh luận giữa các đảng phái tại Lập pháp viện.
 
-[^6]: [刑事訴訟法修正歷程（全國法規資料庫）](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Cơ sở dữ liệu toàn quốc Bộ Tư pháp, lưu trữ hồ sơ sửa đổi hoàn chỉnh của Luật Tố tụng Hình sự kể từ khi giới thiệu chế độ giam giữ phòng ngừa vào ngày 19 tháng 12 năm 1997.
+[^6]: [Quá trình sửa đổi Luật Tố tụng Hình sự (Cơ sở dữ liệu quy định pháp luật toàn quốc)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Cơ sở dữ liệu quy định pháp luật toàn quốc của Bộ Tư pháp, lưu trữ hồ sơ sửa đổi đầy đủ kể từ khi đưa biện pháp tạm giam phòng ngừa vào Luật Tố tụng Hình sự ngày 19 tháng 12 năm 1997.
 
-[^7]: [刑訴法三讀 性騷擾納入預防性羈押](https://udn.com/news/story/6656/4232132) — Liên Hợp Quốc Tin tức ngày 17 tháng 12 năm 2018, ghi chép quá trình lập pháp của sửa đổi Luật Tố tụng Hình sự lần đầu tiên đưa quấy rối tình dục vào phạm vi áp dụng của chế độ giam giữ phòng ngừa.
+[^7]: [Quy trình tố tụng hình sự nước ta tiến tới cột mốc mới trong thực thi nhân quyền — Lập pháp viện thông qua lần ba các điều khoản sửa đổi Luật Tố tụng Hình sự liên quan đến hai Công ước](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Thông cáo báo chí của Tòa án Hiến pháp ngày 17 tháng 12 năm 2019: Lập pháp viện đã thông qua lần ba việc sửa đổi Luật Tố tụng Hình sự trong cùng ngày, đưa các loại tội phạm có tỷ lệ tái phạm cao, tội xâm phạm quyền tự chủ thân thể hoặc quyền tự quyết tình dục, tội lừa đảo tăng nặng, v.v., vào đối tượng tạm giam phòng ngừa (Điều 101-1). Các điều khoản sửa đổi đã được công bố theo [Lệnh Tổng thống](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) ngày 15 tháng 1 năm 2020.
 
-[^8]: [司改會羈押制度改革七大主張](https://udn.com/news/story/7321/9307969) — Liên Hợp Quốc Tin tức chuyên mục Pháp luật tiền tuyến, tổng hợp những chỉ trích có hệ thống và đề xuất cải cách về chế độ giam giữ của Quỹ Cải cách Tư pháp Dân sự.
+[^8]: [Bảy kiến nghị cải cách chế độ tạm giam của Hiệp hội Cải cách Tư pháp](https://udn.com/news/story/7321/9307969) — Chuyên mục Tiền tuyến Pháp luật của United Daily News (Liên hợp Tân văn mạng), tổng hợp các phê bình mang tính hệ thống và kiến nghị cải cách đối với chế độ tạm giam hiện hành từ Quỹ Cải cách Tư pháp Dân sự.
 
-[^9]: [勿以政治玩弄司法，羈押修法應回歸專業](https://www.jrf.org.tw/articles/3021) — Bài đăng chính thức của Quỹ Cải cách Tư pháp Dân sự (tháng 8 năm 2025), chỉ trích cơ sở lý luận và động lực lập pháp của đề xuất xóa bỏ "dàn cảm" của nhóm Đảng Nhân dân Đài Loan.
+[^9]: [Đừng dùng chính trị để thao túng tư pháp, việc sửa đổi luật tạm giam cần quay lại tính chuyên môn](https://www.jrf.org.tw/articles/3021) — Bài viết đóng góp ý kiến chính thức của Quỹ Cải cách Tư pháp Dân sự (tháng 8 năm 2025), phê bình cơ sở lý luận và động cơ sửa đổi luật của nhóm đảng Nhân dân khi đề xuất xóa bỏ căn cứ về 'sự cấu kết'.
 
-[^10]: [法務部反對刪除勾串羈押事由](https://news.pts.org.tw/article/766719) — Tin tức công cộng Đài Loan tháng 8 năm 2025, đăng tải phản ứng chính thức và lập luận của Bộ Tư pháp đối với đề xuất của nhóm Đảng Nhân dân Đài Loan.
+[^10]: [Bộ Tư pháp phản đối việc xóa bỏ căn cứ tạm giam do sự cấu kết](https://news.pts.org.tw/article/766719) — Báo cáo của PTSN (Công thị Tân văn) tháng 8 năm 2025, đăng tải phản hồi và lập luận chính thức của Bộ Tư pháp đối với đề xuất của nhóm đảng Nhân dân.
 
-[^11]: [兒少性剝削案件統計與防治作為](https://www.mohw.gov.tw/cp-16-73177-1.html) — Bản tin của Bộ Phúc lợi và Nhân sinh, lưu trữ dữ liệu thống kê về những vụ khai thác tình dục trẻ em từ năm 2019 đến 2023 và bối cảnh sửa đổi pháp luật của "Bốn luật phòng ngừa bạo lực tình dục".
+[^11]: [Thống kê các vụ xâm hại tình dục trẻ em và các biện pháp phòng chống](https://www.mohw.gov.tw/cp-16-73177-1.html) — Thông cáo báo chí của Bộ Y tế và Phúc lợi, bao gồm dữ liệu thống kê về các vụ xâm hại tình dục trẻ em giai đoạn 2019-2023 và bối cảnh sửa đổi 'Bốn đạo luật phòng chống bạo lực tình dục'.
 
-[^12]: [犯罪被害人保護協會](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Mục Wikipedia, tổng hợp lịch sử tổ chức của Hiệp hội Bảo vệ Nạn nhân Tội phạm kể từ khi thành lập năm 1999, quy mô vụ việc và quá trình thúc đẩy sửa đổi pháp luật năm 2023.
+[^12]: [Hiệp hội Bảo vệ Nạn nhân Tội phạm](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Mục từ Wikipedia, tổng hợp lịch sử tổ chức của hiệp hội kể từ khi thành lập năm 1999, quy mô các vụ việc và quá trình thúc đẩy sửa đổi luật năm 2023.
 
-[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Báo cáo của Tổ chức Giám sát Nhân quyền tháng 5 năm 2023, chỉ trích thói lệ giam giữ dài hạn của chế độ "kỵ lưu" của Nhật Bản vi phạm tiêu chuẩn nhân quyền quốc tế.
+[^13]: [Hệ thống "Công lý con tin" của Nhật Bản vi phạm quyền con người](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Báo cáo của Human Rights Watch tháng 5 năm 2023, phê bình thông lệ tạm giam kéo dài trong chế độ "giữ người" (koryu) của Nhật Bản là vi phạm các tiêu chuẩn nhân quyền quốc tế.
 
-[^14]: [從保釋制度到風險評估：美國審前羈押的改革](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Cơ sở dữ liệu tài liệu học thuật Huayee, so sánh một cách có hệ thống giữa Luật Cải cách Bảo lãnh Liên bang Mỹ năm 1984 và cải cách công cụ đánh giá rủi ro của tiểu bang New York năm 2019.
+[^14]: [Từ chế độ bảo lãnh đến đánh giá rủi ro: Cải cách việc tạm giam trước xét xử tại Hoa Kỳ](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Luận văn học thuật từ cơ sở dữ liệu học thuật Airiti Library, so sánh hệ thống giữa Luật Cải cách Bảo lãnh năm 1984 của Hoa Kỳ và cải cách công cụ đánh giá rủi ro tại bang New York năm 2019.
 
-[^15]: [德國刑事訴訟法第 116 條的羈押替代處分體系](http://www.criminalprocedurelaw.cn/zh/node/4847) — Cơ sở dữ liệu tài liệu Trung Quốc về Luật Tố tụng Hình sự, phân tích hệ thống ba tầng xử lý thay thế giam giữ và thực tế của chế độ giam giữ phòng ngừa của Đức.
+[^15]: [Hệ thống các biện pháp thay thế tạm giam theo Điều 116 Luật Tố tụng Hình sự Đức](http://www.criminalprocedurelaw.cn/zh/node/4847) — Cơ sở dữ liệu tài liệu tiếng Trung về nghiên cứu Luật Tố tụng Hình sự, phân tích ba tầng phân loại của việc tạm giam phòng ngừa tại Đức và thực tiễn các biện pháp thay thế.
 
-[^16]: [2017 司法改革國是會議決議摘要](https://www.president.gov.tw/Page/341) — Tài liệu chính thức của Văn phòng Tổng thống, lưu trữ nội dung hàng chục quyết định của Hội nghị Quốc gia Cải cách Tư pháp tháng 8 năm 2017 và tình hình thực hiện sau đó.
+[^16]: [Tóm tắt nghị quyết Hội nghị Quốc gia về Cải cách Tư pháp năm 2017](https://www.president.gov.tw/Page/341) — Tài liệu chính thức từ Phủ Tổng thống, bao gồm nội dung hàng chục nghị quyết của Hội nghị Quốc gia về Cải cách Tư pháp diễn ra vào tháng 8 năm 2017 và tình hình thực hiện sau đó.

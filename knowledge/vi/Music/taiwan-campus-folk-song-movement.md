@@ -1,17 +1,17 @@
 ---
-title: 'Phong trào nhạc dân gian Đài Loan'
-description: 'Từ "hát câu ca của chính mình" đến thay đổi toàn bộ làng nhạc quan hệ tốc độ — cuộc cách mạng văn hóa thuộc về giới trẻ trong những năm 1970'
+title: 'Phong trào dân ca Đài Loan'
+description: 'Vào ngày 3 tháng 12 năm 1976, tại buổi hòa nhạc Đạm Giang, Lý Song Trạch đã đập vỡ một chai Coca-Cola và đặt câu hỏi: "Tại sao chúng ta phải hát nhạc của người phương Tây?", từ đó khởi xướng một phong trào âm nhạc kéo dài suốt một thập kỷ. Từ tác phẩm "Hương sầu tứ vận" của Dương Huyền, những giai điệu cổ xưa của người bản địa qua giọng hát Hồ Đức Phu, đến các cuộc thi Giải Kim Vận và Phong cách dân ca đã thúc đẩy sự ra đời của thế hệ nghệ sĩ như Tề Dự, Thái Cầm, Diệp Giai Tu, Lý Kiến Phục... Những ca khúc như "Long đích truyền nhân" hay "Cây ô liu" đã lan tỏa khắp thế giới Hoa ngữ. Sau khi phong trào kết thúc, tinh thần "hát bài hát của chính mình" vẫn tiếp tục được kế thừa bởi La Đại Hữu, Trần Khởi Trinh và Trương Huyền.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Phong trào nhạc dân gian',
-    'Nhạc dân gian trên đại học',
-    'Giải thưởng Kim Vân',
-    'Lý Song Trác',
-    'Yang Hsien',
-    'Hu De-fu',
-    'Hát câu ca của chính mình',
+    'Phong trào dân ca',
+    'Dân ca học đường',
+    'Giải Kim Vận',
+    'Lý Song Trạch',
+    'Dương Huyền',
+    'Hồ Đức Phu',
+    'Hát bài hát của chính mình',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:49:39.008261+00:00'
+translatedAt: '2026-12-05T05:01:34.855488+00:00'
 ---
 
 # Phong trào nhạc dân gian Đài Loan

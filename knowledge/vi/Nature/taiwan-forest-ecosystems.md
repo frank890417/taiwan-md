@@ -1,15 +1,15 @@
 ---
 title: 'Hệ sinh thái rừng Đài Loan'
-description: 'Trong một khoảng cách ngang cực ngắn, hòn đảo này vươn từ mực nước biển lên đến đỉnh Ngọc Sơn, cô đọng trọn vẹn các loại hình rừng từ nhiệt đới đến cận Bắc Cực; với độ che phủ cao gấp đôi mức trung bình toàn cầu, nhưng hầu hết lại nằm trên các vách núi dựng đứng, phải chịu đựng bão lũ và động đất hàng năm, đây là một trong những khu rừng có mật độ cao nhất nhưng cũng mong manh nhất thế giới.'
+description: 'Nhìn về phía nam từ cảng Keelung, đỉnh chính của núi Ngọc Sơn cao 3.952 mét nằm cách đó 200 km, khoảng cách này cô đọng nên toàn bộ phổ rừng từ nhiệt đới đến cận Bắc Cực. Tỷ lệ che phủ 60,92% gấp đôi trung bình toàn cầu, nhưng rừng hầu như toàn bị chen chúc trên các dốc dựng trên 30 độ. Thời kỳ Nhật trị, ba trại gỗ lớn là A Li Sơn, Thái Bình Sơn và Bát Tiên Sơn đã khai thác hàng triệu mét khối gỗ thùng, rừng thùng nguyên sinh đã mất hơn 95%, mô phỏng biến đổi khí hậu cho thấy rừng vân sam trong tương lai có thể co lại gần 80%, thực vật cao núi sẽ không còn nơi trú ẩn.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Hệ sinh thái rừng',
-    'Phân bố theo chiều dọc',
-    'Tuyết tùng Đài Loan',
-    'Trầm hương/Cây bách',
-    'Vành đai mây mù',
+    'Sinh thái rừng',
+    'Phân bố dọc',
+    'Thông Đài Loan',
+    'Gỗ thùng',
+    'Đai mây sương',
     'Đa dạng sinh học',
   ]
 subcategory: '生態系統'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T15:59:49+08:00'
+translatedAt: '2026-12-05T06:09:12.945008+00:00'
 ---
 
 # Hệ sinh thái rừng Đài Loan

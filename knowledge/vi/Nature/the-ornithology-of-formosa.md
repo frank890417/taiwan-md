@@ -1,19 +1,19 @@
 ---
-title: 'Nghiên cứu Chim của Formosa: Một Phó Lãnh sự Anh, 201 Tên La-tinh, và Ngọn Núi Ông Không Bước Chân'
-description: 'Robert Swinhoe trở thành phó lãnh sự Anh đầu tiên tại Đài Loan năm 1861. Năm năm sau, ông để lại bài luận ghi chim Formosa bằng La-tinh lần đầu. Nhưng bản đồ chim chỉ vẽ từ vách biển — dãy núi trung tâm trống trải. Người bản địa gọi chim này hàng ngàn năm trước đó.'
+title: 'Điểu học Formosa: Một phó lãnh sự Anh, 201 tên gọi Latinh và những ngọn núi ông chưa từng đặt chân tới'
+description: 'Năm 1863 đánh dấu lần đầu tiên các loài chim tại Đài Loan được ghi chép bằng tiếng Latinh. Lãnh sự Anh tại Đài Loan là William Tait đã công bố một luận văn trên tạp chí 《The Ibis》 nhằm ghi chép hệ thống 201 loài chim, thông qua việc thuê 30 thợ săn và 6 thợ lột da để săn bắt mọi loài dọc theo đường bờ biển. Quyền đặt tên chưa bao giờ thuộc về Đài Loan. Tuy nhiên, ông chưa từng bước chân vào dãy núi Trung ương; phải đến năm 1906, loài Thần miêu (Yêu thái) mới được đưa vào hệ thống đặt tên thông qua hai chiếc lông đuôi trên mũ của người hướng dẫn tộc Tsou, trong khi những loài chim đó vốn đã được gọi tên bằng ngôn ngữ bản địa suốt hàng ngàn năm qua.'
 date: 2026-04-24
 category: 'Nature'
 tags:
   [
-    'bảo tàng học tự nhiên',
-    'Swinhoe',
-    'thế kỷ 19',
-    'chim học',
-    'bảo tàng thực dân',
-    'chim trĩ xanh bụng',
-    'chim khoang xanh Đài Loan',
-    'chim hoàng',
-    'người bản địa',
+    'Bách khoa học',
+    'William Tait',
+    'Thế kỷ 19',
+    'Điểu học',
+    'Bách khoa học thực dân',
+    'Khướu bụng xanh',
+    'Thúi xanh Đài Loan',
+    'Yêu thái',
+    'Người bản địa',
     'Sisil',
   ]
 subcategory: '博物學'
@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959c'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-09-28T08:43:09+08:00'
+translatedAt: '2026-12-05T05:33:18.506653+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Tháng 4 năm 1862, một mảnh lông màu xanh lam của chim kiến được một người săn bắn từ núi mang xuống hòn đảo.
