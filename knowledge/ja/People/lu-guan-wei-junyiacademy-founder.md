@@ -1,37 +1,39 @@
 ---
-title: '呂冠緯：医師免許を取りながら白衣を着なかった彼が、人を救うより証明が難しい一事に賭けた'
-description: '彼は医師免許を取りながら白衣を着なかった。方新舟が立ち上げた均一教育プラットフォームを引き継ぎ、オンライン自学で台湾の教育格差を埋めようとした。だが世界の研究はほぼ一方向を指す。この種のツールが最も役立つのは、もともと不足していない子どもたちだ、と。十二年が経ったいまも、彼が賭けた事の成立を証明する独立の証拠はない。「証明できない」と向き合う彼のやり方こそ、彼が何を手放したかよりも記憶に値する。'
+title: '呂冠緯：医師免許を取得しながら白衣を着なかった、彼は救命よりも困難な「証明」に賭けた'
+description: '2012年、台湾大学医学部7年生だった呂冠緯は雲林分院での実習中、介護者が病気になり、代わりに診察に付き添ってもらうことになった隔世教養の少女に出会いました。彼は「もし自分が彼女だったら、台大医学部に合格できたか」と自問しました。2013年に医師免許を取得したものの、研修医としての訓練には進まず、方新舟から手術を前に「少なくとも10年」という託しを受け、均一教育プラットフォームを引き継ぎました。12年後、プラットフォームの登録アカウント数は528万に達しましたが、世界的な研究結果はほぼ一致しています。オンライン学習は、もともと設備やサポートに恵まれている子供たちを最も助けるものであり、彼がその状況を逆転させたことを証明できる独立した対照研究は存在しません。'
 date: 2026-04-05
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '教育與社會'
 tags:
   [
     '教育',
     '均一教育プラットフォーム',
     'オンライン学習',
-    '教育テクノロジー',
-    '社会的企業',
-    '農山漁村教育',
+    'エドテック',
+    '社会企業',
+    '僻地教育',
     'AI教育',
-    '教育の公平',
+    '教育の平等',
     '方新舟',
   ]
-readingTime: 18
+subcategory: '教育與社會'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-14
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-06-17T02:19:12+08:00'
+readingTime: 18
+researchReport: 'reports/research/2026-06/呂冠緯.md'
 image: '/article-images/people/lu-guan-wei-portrait-2020.webp'
 imageCredit: '總統府 / 攝影 Mori'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chairman_of_Junyi_Academy_Kuan-wei_Lu_20201123.jpg'
+relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/呂冠緯.md'
+sourceCommitSha: 'd6420fe005'
+sourceContentHash: 'sha256:31321e2281658622'
+sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
+translatedAt: '2026-12-05T06:41:58.728898+00:00'
 ---
 
 # 呂冠緯：医師免許を取りながら白衣を着なかった彼が、人を救うより証明が難しい一事に賭けた
