@@ -1230,7 +1230,10 @@ const mandarinArticleHref = isZh
     flex-direction: column;
     gap: 0.25rem;
     min-width: 0;
-    flex: 1;
+    /* 基準寬度用內容寬：空間不夠時讓 .card-meta（分歧類型標籤）換到下一行。
+       原本 flex: 1（基準 0）讓這欄能縮到比詞還窄，外語標籤較長時詞會溢出、
+       被標籤蓋住（2026-12-05 /es/terminology/ 實測「下拉式方塊」） */
+    flex: 1 1 auto;
   }
   .taiwan-word {
     font-family: var(--font-editorial, Georgia, serif);
