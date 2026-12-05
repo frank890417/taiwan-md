@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan Michelin: The Price Beneath the Stars and a Redefinition'
-description: 'When the Michelin Guide landed in Taiwan in 2018, it appeared to be the glory of international accreditation, but in reality it rewrote the survival rules of the restaurant industry — the restaurants that were "almost good enough" became the biggest victims.'
+title: 'Michelin Taiwan: The Cost of Starlight and Its Redefinition'
+description: "The first Michelin Guide Taipei in 2018 featured 110 restaurants with 20 starred establishments. In 2021, the Green Star arrived in Taiwan to honor sustainable dining. By the eighth edition in 2025, it expanded from just Taipei to seven cities and counties, featuring 419 selections. What truly changed was not the business of the starred restaurants, but rather that those 'nearly qualified' restaurants had to bear the costs of chasing stars without the corresponding foot traffic to support them, often ending up in a worse position than those who didn't play the game at all. This is a story about the re-stratification of Taiwan's dining industry."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Michelin Guide',
-    'fine dining',
-    'starred restaurants',
-    'Taiwan cuisine',
-    'restaurant industry',
+    'Michelin',
+    'Fine Dining',
+    'Starred Restaurants',
+    'Taiwanese Cuisine',
+    'Food and Beverage Industry',
   ]
 subcategory: '精緻餐飲'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-11-18T17:07:24.388221+00:00'
+translatedAt: '2026-12-05T05:48:41.794291+00:00'
 ---
 
 # Taiwan Michelin: The Price Beneath the Stars and a Redefinition

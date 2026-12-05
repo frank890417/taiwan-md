@@ -1,30 +1,32 @@
 ---
 title: 'Taiwan Judicial Reform and Preventive Detention'
 description: "From its introduction in 1997 to its expanded application in April 2026 to include drunk driving and child sexual exploitation, preventive detention has been part of Taiwan's legal system for 29 years. While expanding protections for victims, the baseline of the presumption of innocence has been retreating — is this progress, or a form of structural compromise?"
+date: 2026-04-17
+category: 'Society'
+tags:
+  [
+    'judicial reform',
+    'preventive detention',
+    'child sexual exploitation',
+    'crime victims',
+    'human rights',
+    'presumption of innocence',
+    'Judicial Reform Foundation',
+    '2026 judicial reform',
+  ]
+subcategory: '司法與人權'
+author: 'Taiwan.md'
+featured: false
+lastVerified: 2026-04-17
+lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-05-01T12:53:58+08:00'
-category: 'Society'
-subcategory: '司法與人權'
-tags:
-  - 'judicial reform'
-  - 'preventive detention'
-  - 'child sexual exploitation'
-  - 'crime victims'
-  - 'human rights'
-  - 'presumption of innocence'
-  - 'Judicial Reform Foundation'
-  - '2026 judicial reform'
-author: 'Taiwan.md'
-date: 2026-04-17
-readingTime: 12
-lastVerified: 2026-04-17
-lastHumanReview: false
-featured: false
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:40:15.832278+00:00'
 ---
 
 > **30-second overview:** On April 17, 2026, the Legislative Yuan passed a third-reading amendment to the Code of Criminal Procedure, adding **drunk driving causing death or injury** and **child sexual exploitation** to the scope of preventive detention. When this system was introduced in 1997 as a "last resort," it was limited to a handful of serious crimes; 29 years later it has gradually become a routine tool. The impetus for expansion came from the explosion in child sexual exploitation cases from 1,213 cases in 2019 to 3,354 cases in 2023[^11]; opposing voices have pointed out that this may erode the constitutional baseline of the presumption of innocence[^8]. Simultaneously in 2025, the Legislative Yuan also amended the Court Organization Act to allow victims to petition to view deliberation records after verdict. The center of gravity in the judiciary is quietly shifting from "procedural protections for offenders" toward "victims' right to know."[^5]
@@ -41,26 +43,26 @@ These two amendments were reported side by side in the same news cycle, and outs
 
 This article attempts to answer: What is preventive detention? Why this particular reform in 2026? What costs does this reform carry?
 
-## From 1997 to 2026: Twenty-Nine Years of Preventive Detention
+## From 1997 to 2026: 29 Years of Preventive Detention
 
-### Originally a "Measure of Last Resort"
+### Originally an "Extraordinary Measure"
 
-Taiwan's preventive detention system was added by an amendment to the Code of Criminal Procedure on December 19, 1997 (adding Article 101-1).[^6] The legislative intent at the time was clear: the purpose of detention is to preserve the criminal proceedings (preventing flight, preventing evidence tampering, preventing evidence destruction) — not to punish defendants before a verdict.
+Taiwan's system of preventive detention was added during the amendment of the _Code of Criminal Procedure_ on December 19, 1997 (the addition of Article 101-1) [^6]. At that time, the legislative intent was clear: the purpose of detention is to preserve the criminal procedure (preventing flight, collusion, or destruction of evidence), not to punish a defendant before a verdict is reached.
 
-But certain crimes (the drafters had in mind sexual assault and kidnapping for ransom at the time) carry a high risk of reoffending; if defendants were allowed to return to the community, they would pose an immediate threat to the public. Preventive detention was designed as a **last resort** for these special circumstances.
+However, certain crimes (at the time, sexual assault and kidnapping for ransom were envisioned) carry a high risk of recidivism; if a defendant were released back into the community, they would pose an immediate threat to the public. Preventive detention was designed as a **last resort** for these specific circumstances.
 
-This is the system that English common law calls "preventive detention" and German law calls "Sicherungsverwahrung" (custody for public safety). When it entered Taiwan's Code of Criminal Procedure in 1997, it came with quite strict conditions.
+This is a system known in Anglo-American law as "preventive detention" and in German law as detention based on the possibility of recidivism. When it entered Taiwan's _Code of Criminal Procedure_ in 1997, it came with very strict conditions.
 
-### How Many Times Has It Been Expanded in Twenty-Nine Years?
+### How many times has it expanded over 29 years?
 
-Over the nearly 30 years since, this article has undergone six rounds of amendment: 1999, 2002, 2006, 2018, 2020, and 2026.[^6] **With each amendment, the offenses covered have only increased, never decreased.**
+In the nearly 30 years since, this article has undergone five amendments: 1999, 2002, 2006, 2020, and finally 2026 [^6]. **With every amendment, the list of included offenses has only grown.**
 
-Key moments:
+Key milestones include:
 
-- **December 17, 2018:** The Legislative Yuan passed a third-reading amendment adding "serious crimes with a high rate of reoffending, crimes violating bodily autonomy or sexual self-determination, and aggravated fraud" to the scope of preventive detention. Sexual harassment was formally included for the first time.[^7]
-- **April 17, 2026:** Another third-reading amendment, in the context of the Child and Youth Sexual Exploitation Prevention Act and the Fraud Crime Hazard Prevention Act amendments, further added **drunk driving causing death or injury** and **child sexual exploitation**, while also adding provisions allowing courts to notify authorities to cancel the passports of fleeing defendants.[^2]
+- **December 17, 2019**: The Legislative Yuan passed an amendment through its third reading, listing "serious crimes with high recidivism rates, crimes infringing upon bodily autonomy or sexual self-determination, and aggravated fraud" as subjects for preventive detention. Sexual harassment was formally included for the first time, with the amended article promulgated on January 15, 2020 [^7].
+- **April 17, 2026**: Another third reading was passed. In alignment with amendments to the _Child and Youth Sexual Exploitation Prevention Act_ and the _Fraud Crime Harm Prevention Act_, **death or injury caused by drunk driving** and **child sexual exploitation** were further incorporated. Simultaneously, a new provision was added allowing courts to notify competent authorities to revoke the passports of fugitive defendants [^2].
 
-This article, originally reserved as a "last resort measure," now covers a wide range of situations including drunk driving, sexual offenses, fraud, child sexual exploitation, hijacking of transportation, drug manufacture and trafficking, and more.
+This article, which was originally reserved as an "extraordinary measure," now covers a wide range of scenarios, including drunk driving, sexual crimes, fraud, child sexual exploitation, hijacking, and drug manufacturing or trafficking.
 
 ## Why This Particular Reform in 2026
 
@@ -203,32 +205,32 @@ The next time the Legislative Yuan expands this article — whether to combat th
 
 ## References
 
-[^1]: [Breaking: Legislative Yuan third-reads Code of Criminal Procedure amendment, expanding preventive detention to include drunk driving, child sexual exploitation and other offenses](https://newtalk.tw/news/view/2026-04-17/) — Newtalk News, April 17, 2026 breaking news, reporting the content of the Code of Criminal Procedure amendment passed by the Legislative Yuan that day and the newly included offense categories for preventive detention.
+[^1]: [Breaking News: Legislative Yuan Passes Third Reading of Criminal Procedure Code Amendment; Expands Preventive Detention to Include Drunk Driving, Child Sexual Exploitation, etc.](https://newtalk.tw/news/view/2026-04-17/) — Newtalk breaking news from April 17, 2026, reporting on the contents of the Criminal Procedure Code amendment passed during the third reading in the Legislative Yuan that day and the newly included offenses for preventive detention.
 
-[^2]: [Judicial Yuan announcement regarding Code of Criminal Procedure amendment](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Judicial Yuan official press release explaining the three main points of the 2026 Code of Criminal Procedure amendment: passport cancellation, non-invasive evidence collection procedures, and expansion of preventive detention.
+[^2]: [Judicial Yuan Announcement Regarding Amendments to the Criminal Procedure Code](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Official Judicial Yuan press release explaining the three key points of the 2026 Criminal Procedure Code amendments: passport cancellation, non-invasive evidence collection procedures, and the expansion of preventive detention.
 
-[^3]: [Judicial Yuan 216th plenary session resolution regarding expanded scope of preventive detention](https://udn.com/news/story/7314/8999410) — United Daily News, September 2025 report, publishing the Judicial Yuan's internal position on preventive detention expansion and its legislative rationale.
+[^3]: [Judicial Yuan 216th Plenary Session Resolution Regarding the Expanded Scope of Preventive Detention](https://udn.com/news/story/7314/8999410) — United Daily News report from September 2025, publishing the Judicial Yuan's internal stance and legislative reasoning regarding the expansion of preventive detention.
 
-[^5]: [Third-reading passage of Court Organization Act amendment: victims may petition to review deliberations after judgment becomes final](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Central News Agency, June 27, 2025 report, detailing the two major mechanisms of the Court Organization Act amendment (tiered court broadcasting + victims' right to review deliberations) and the cross-party confrontation in the Legislative Yuan.
+[^5]: [Court Organization Act Amendment Passes Third Reading; Victims May Apply to Review Deliberations After Judgment is Finalized](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Central News Agency report from June 27, 2025, detailing the two major mechanisms of the Court Organization Act amendment (tiered courtroom live streaming + victim's right to review deliberations) and the political maneuvering between ruling and opposition parties in the Legislative Yuan.
 
-[^6]: [Code of Criminal Procedure amendment history (National Laws and Regulations Database)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Ministry of Justice National Laws and Regulations Database, containing the complete amendment record of the Code of Criminal Procedure since preventive detention was introduced on December 19, 1997.
+[^6]: [History of Criminal Procedure Code Amendments (National Law Database)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Ministry of Justice National Law Database, containing the complete record of amendments to the Criminal Procedure Code since the introduction of preventive detention on December 19, 1997.
 
-[^7]: [Third-reading passage: sexual harassment included in preventive detention](https://udn.com/news/story/6656/4232132) — United Daily News, December 17, 2018 report, documenting that year's Code of Criminal Procedure amendment formally including sexual harassment in the scope of preventive detention for the first time.
+[^7]: [Taiwan's Criminal Procedure Enters a New Milestone in Human Rights Practice—Legislative Yuan Passes Third Reading of Criminal Procedure Code Amendments Regarding the Two Covenants](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Judicial Yuan press release from December 17, 2019: The Legislative Yuan passed the third reading of the Criminal Procedure Code amendment on that day, listing types such as serious crimes with higher recidivism rates, crimes infringing upon bodily autonomy or sexual self-determination, and aggravated fraud as subjects for preventive detention (Article 101-1). The amended provisions were promulgated by [Presidential Order](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) on January 15, 2020.
 
-[^8]: [Judicial Reform Foundation's seven key positions on detention system reform](https://udn.com/news/story/7321/9307969) — United Daily News legal affairs column, summarizing the Judicial Reform Foundation's systematic critique of the current detention system and its reform positions.
+[^8]: [Seven Major Proposals for Detention System Reform by the Judicial Reform Foundation](https://udn.com/news/story/7321/9307969) — Legal Front column of United Daily News, summarizing the systematic criticisms and reform proposals regarding the current detention system by the Taiwan Association for Human Rights (TAHR).
 
-[^9]: [Do not play politics with the judiciary; detention legislation should return to professionalism](https://www.jrf.org.tw/articles/3021) — Judicial Reform Foundation official commentary (August 2025), criticizing the theoretical basis and legislative motivation of the Taiwan People's Party caucus's proposal to delete the "evidence tampering" grounds.
+[^9]: [Do Not Play Politics with the Judiciary; Detention Law Amendments Should Return to Professionalism](https://www.jrf.org.tw/articles/3021) — Official op-ed from the Taiwan Association for Human Rights (2025 August), criticizing the theoretical basis and legislative motives of the Taiwan People's Party caucus's proposal to delete 'collusion' as a ground for detention.
 
-[^10]: [Ministry of Justice opposes deletion of evidence-tampering detention grounds](https://news.pts.org.tw/article/766719) — PTS News, August 2025 report, publishing the Ministry of Justice's formal response and arguments against the Taiwan People's Party caucus's proposal.
+[^10]: [Ministry of Justice Opposes Deletion of Collusion Grounds for Detention](https://news.pts.org.tw/article/766719) — PTS News report from August 2025, publishing the Ministry of Justice's formal response and arguments against the proposal by the Taiwan People's Party caucus.
 
-[^11]: [Statistics on child sexual exploitation cases and prevention measures](https://www.mohw.gov.tw/cp-16-73177-1.html) — Ministry of Health and Welfare press release, containing statistics on child sexual exploitation cases from 2019 to 2023 and the legislative context for the "four anti-sexual-violence laws."
+[^11]: [Statistics and Prevention Measures for Child Sexual Exploitation Cases](https://www.mohw.gov.tw/cp-16-73177-1.html) — Ministry of Health and Welfare press release, containing statistical data on child sexual exploitation cases from 2019-2023 and the legislative context of the 'Four Laws for the Prevention of Sexual Violence'.
 
-[^12]: [Crime Victim Protection Foundation](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Wikipedia entry, summarizing the foundation's organizational history since its 1999 founding, case volume, and the reform process of the 2023 legislative amendment.
+[^12]: [Crime Victims Protection Association](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Wikipedia entry, summarizing the organizational history, scale of cases, and the process of promoting law amendments in 2023 since the association's establishment in 1999.
 
-[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Human Rights Watch, May 2023 report, criticizing Japan's "goryuu" system's practice of extended pre-trial detention as violating international human rights standards.
+[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Human Rights Watch report from May 2023, criticizing Japan's 'detention' system and long-term detention practices for violating international human rights standards.
 
-[^14]: [From bail to risk assessment: reforming pre-trial detention in the United States](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Airiti academic database scholarly article, systematically comparing the U.S. Bail Reform Act of 1984 with the 2019 New York State risk assessment tool reform.
+[^14]: [From Bail Systems to Risk Assessment: Reforms in US Pretrial Detention](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Academic paper from Airiti Library, systematically comparing the US Bail Reform Act of 1984 with the 2019 New York State risk assessment tool reforms.
 
-[^15]: [Germany's Code of Criminal Procedure Article 116 system of alternative detention measures](http://www.criminalprocedurelaw.cn/zh/node/4847) — Criminal Procedure Law Studies Chinese database, analyzing Germany's three-tiered classification of preventive detention and alternative measure practice.
+[^15]: [The System of Alternative Measures to Detention under Article 116 of the German Code of Criminal Procedure](http://www.criminalprocedurelaw.cn/zh/node/4847) — Chinese-language database for Criminal Procedure Law research, analyzing Germany's three-tier classification of preventive detention and practical alternative measures.
 
-[^16]: [Summary of 2017 National Conference on Judicial Reform resolutions](https://www.president.gov.tw/Page/341) — Presidential Office official records, containing the dozens of resolutions from the August 2017 National Conference on Judicial Reform and subsequent implementation status.
+[^16]: [Summary of Resolutions from the 2017 National Conference on Judicial Reform](https://www.president.gov.tw/Page/341) — Official Presidential Office data, containing dozens of resolutions from the August 2017 National Conference on Judicial Reform and their subsequent implementation status.

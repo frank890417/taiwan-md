@@ -1,15 +1,15 @@
 ---
 title: 'Chang Chung-jen and Chang Chung-yi: Life Only Began After Their Bodies Were Separated'
-description: "In 1979, a multidisciplinary team of over 36 professionals from NTU Hospital performed a 12-hour surgery to separate brothers Chang Chung-jen and Chang Chung-yi. Born in Kaohsiung in 1976, the twins shared a pelvis and a third leg, marking Asia's first successful separation of tridactyl ischiopagus conjoined twins. However, the surgery was not the end of the story: through subsequent illnesses, prosthetics, rehabilitation, work, family, and media scrutiny, the two brothers slowly cultivated their own individual lives over 40 years, prompting Taiwan to rethink the distance between medical breakthroughs and personal autonomy."
+description: "On December 23, 1976, in a delivery room in Kaohsiung's Cianjhen District, the midwife first saw one infant's head and three legs, and only then saw the other child's body and head. Three years later, a 36-person multidisciplinary team at National Taiwan University Hospital took turns over 12 hours to complete Asia's first successful separation surgery for male conjoined twins with three legs and fused pelvises. But the surgery was not the end: the subsequent illnesses, prosthetics, rehabilitation, work, family, and media scrutiny allowed the two brothers to slowly grow their own lives over 40 years, and also led Taiwan to rethink the distance between medical breakthroughs and personal autonomy."
 date: 2026-08-20
 category: 'People'
 tags:
   [
     'Chang Chung-jen',
     'Chang Chung-yi',
-    'Conjoined twins',
-    'Separation surgery',
-    'NTU Hospital',
+    'conjoined twins',
+    'separation surgery',
+    'National Taiwan University Hospital',
   ]
 subcategory: '社會與公益'
 rationale:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: '19ed30a279'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-12-02T16:48:26.965581+00:00'
+translatedAt: '2026-12-05T05:03:09.568935+00:00'
 ---
 
 > **30-Second Overview**: In 1979, a 36-person multidisciplinary team at National Taiwan University Hospital performed a 12-hour separation surgery on Chang Chung-jen and Chang Chung-yi. This was a major breakthrough in Taiwan’s medical history, but not the end of the brothers’ story. The pain, rehabilitation, work, family life, and media gaze following the surgery are what made “becoming two people” a lifelong journey.

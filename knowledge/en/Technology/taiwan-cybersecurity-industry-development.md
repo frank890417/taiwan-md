@@ -1,15 +1,15 @@
 ---
-title: "Development of Taiwan's Cybersecurity Industry"
-description: 'From government policy to civilian innovation, how Taiwan has built a complete information security industry ecosystem amid global cyber threats'
+title: 'Taiwan Cybersecurity Industry Development'
+description: "In 2001, the Executive Yuan established the National Information and Communication Security Taskforce, marking the starting point of Taiwan's cybersecurity system. Having gone through six stages — incubation, infrastructure building, rapid growth, professionalization, industry integration, and intelligent transformation — Taiwan has formed an ecosystem guided by policy, driven by private innovation, and supported by academia. From Trend Micro's global deployment to Aegis Intelligence's AI cybersecurity innovations, Taiwan holds an important position in the international market; however, talent shortages, insufficient basic research, and a limited domestic market size remain core bottlenecks constraining industrial upgrading."
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'cybersecurity industry',
-    'network security',
-    'digital development',
-    'cybersecurity policy',
-    'technological innovation',
+    'Cybersecurity Industry',
+    'Cybersecurity',
+    'Digital Development',
+    'Cybersecurity Policy',
+    'Technological Innovation',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-11-17T17:32:56.526012+00:00'
+translatedAt: '2026-12-05T06:05:40.730798+00:00'
 ---
 
 # Development of Taiwan's Cybersecurity Industry

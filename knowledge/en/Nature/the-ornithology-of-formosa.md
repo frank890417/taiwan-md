@@ -1,6 +1,6 @@
 ---
-title: 'The Ornithology of Formosa: A British Vice-Consul, 201 Latin Names, and the Mountains He Never Entered'
-description: "In 1861, a 24-year-old Robert Swinhoe became Britain's first vice-consul to Taiwan. Five years later he left behind a paper that, for the first time, wrote Formosa's birds into Latin. But his bird map was traced from the coastline — and in the blank spaces of the Central Mountain Range, indigenous peoples had been calling these birds by their own names for thousands of years."
+title: 'Formosan Ornithology: A British Vice-Consul, 201 Latin Names, and the Mountains He Never Entered'
+description: '1863 was the year Taiwan''s birds were first recorded in Latin. British Consul Swinhoe published a paper in "The Ibis" systematically documenting 201 species. By employing 30 hunters and 6 skinners, he documented everything that could be shot along the coastline; yet the power of naming never resided in Taiwan. However, he never stepped foot into the Central Mountain Range. The Mikado Pheasant would not enter the naming system until 1906 via the two tail feathers on a Tsou guide''s headdress, even though those birds had already been called by their names in Indigenous languages for millennia.'
 date: 2026-04-24
 category: 'Nature'
 tags:
@@ -10,7 +10,7 @@ tags:
     '19th Century',
     'Ornithology',
     'Colonial Natural History',
-    "Swinhoe's Pheasant",
+    'Blue Whiskered Warbler',
     'Taiwan Blue Magpie',
     'Mikado Pheasant',
     'Indigenous Peoples',
@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-04-30T22:33:56+08:00'
+translatedAt: '2026-12-05T05:30:50.248815+00:00'
 ---
 
 > **30-second overview:** In April 1862, a blue pheasant skin was carried out of the mountains by a hunter and brought down to Tamsui.
