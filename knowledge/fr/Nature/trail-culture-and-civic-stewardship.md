@@ -1,9 +1,9 @@
 ---
-title: 'Culture des sentiers de Taïwan et protection citoyenne'
-description: "De l'Association des sentiers des mille li à la plateforme iTrail, exploration de la culture unique de protection des sentiers de Taïwan et de l'esprit de science citoyenne"
+title: 'Culture des sentiers à Taïwan et protection citoyenne'
+description: "En 2002, Lin Tsung-hung et Hsu Ming-chien ont lancé l'initiative « Adieu aux marches en pierre », invitant les randonneurs à envoyer des photos de travaux dégradant les sentiers locaux. En 2006, Huang Wu-hsiung, Ono et Hsu Jen-hsiu ont lancé le mouvement des sentiers de mille lieues, et en 2012, l'association a proposé « Zéro perte pour les sentiers naturels, zéro croissance pour les sentiers en béton ». Le réseau de protection des sentiers de Taïwan iTrail, lancé en juin 2024, a accumulé 2 702 signalements jusqu'en octobre 2026. Les bénévoles de l'association ont enquêté sur le revêtement des sentiers de montagne dans la région de Taipei-New Taipei ; en 2014, ils ont révélé que la proportion de sentiers en béton à Taipei était proche de 75 %, et une contre-enquête dix ans plus tard a montré une baisse à 47 %, bien que le revêtement en béton dans la région de Taipei-New Taipei ait encore augmenté d'environ 22 km."
 date: 2026-03-19
 category: 'Nature'
-tags: ['nature', 'sentiers', 'science citoyenne', 'conservation écologique']
+tags: ['nature', 'sentier', 'science citoyenne', 'conservation écologique']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:33:59.002451+00:00'
 ---
 
 # Culture des sentiers de Taïwan et protection citoyenne

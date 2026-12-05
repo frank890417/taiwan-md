@@ -1,19 +1,21 @@
 ---
-title: "Nouvelle génération d'idoles à Taïwan"
-description: 'En 2020, quelqu’un a investi 130 millions de NT$ pour créer des idoles à Taïwan. Quatre émissions ont remporté quatre Golden Bell Awards, plus de cinquante artistes ont fait leurs débuts – puis la popularité du groupe champion a chuté brutalement. Le problème le plus difficile de l’industrie des idoles à Taïwan a toujours été « comment survivre après le début ».'
+title: "La nouvelle génération d'idoles de Taïwan"
+description: "Après les débuts de S.H.E en 2001, Taïwan a attendu dix-neuf ans sans voir émerger de groupe d'idoles comparable. En 2020, le producteur Zhan Renxiong investit 1,3 milliard de nouveaux dollars taïwanais pour lancer l'émission « DD52 », où 104 jeunes filles montent sur scène. Six ans plus tard, cinq émissions ont remporté quatre Golden Bell Awards et plus de cinquante idoles ont débuté. Pourtant, le groupe vainqueur G.O.F a la plus faible présence sur les réseaux sociaux parmi les trois groupes formés, et les sept boys bands d'« Atom Boyz » ont vu leur popularité chuter brutalement après un an. Taïwan ne dispose d'aucune émission musicale régulière, laissant les idoles sans scène fixe après leurs débuts."
 date: 2026-04-23
 category: 'Culture'
 tags:
-  - 'idoles'
-  - 'concours de sélection'
-  - 'DD52'
-  - 'Atomic Boy'
-  - 'Future Girl'
-  - 'Cosmic Cheerleading Team'
-  - 'K-POP'
-  - 'musique pop de Taïwan'
-  - 'culture idol'
-  - 'Chan Jen-hsiung'
+  [
+    'idoles',
+    'télé-crochet',
+    'DD52',
+    'Atom Boyz',
+    'Next Girlz',
+    'Cosmic Angels',
+    'K-pop',
+    'musique pop taïwanaise',
+    'culture idol',
+    'Zhan Renxiong',
+  ]
 subcategory: '流行文化'
 author: 'Taiwan.md'
 featured: false
@@ -23,234 +25,237 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣新偶像世代.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:8258a0ced6980600'
 sourceBodyHash: 'sha256:3dda77b7510dd761'
-translatedAt: '2026-06-12T00:53:43+08:00'
+translatedAt: '2026-12-06T01:31:01+08:00'
 ---
 
-> **30 second overview:** Après les débuts de S.H.E en 2001, Taïwan n’a pas connu de groupe d’idoles à succès pendant dix-neuf ans. En 2020, le producteur Chan Jen-hsiung a investi 130 millions de NT$ pour créer l’émission de téléréalité « 菱格世代 DD52 », tentant de relancer la chaîne industrielle des idoles taïwanaises. Au cours des six années suivantes, DD52, Atomic Boy, Future Girl, Atomic Boy 2 et Cosmic Cheerleading Team – cinq émissions, quatre Golden Bell Awards, plus de cinquante idoles défilées, plus d’une dizaine de groupes – mais le groupe champion a souvent moins de visibilité que le deuxième, et les sept groupes masculins voient leur popularité « chuter brutalement » après un an. La facilité de faire leurs débuts et la difficulté de les maintenir constituent le problème structurel le plus profond de l’industrie des idoles à Taïwan.
+> **Aperçu en 30 secondes :** Après les débuts de S.H.E en 2001, Taïwan a attendu dix-neuf ans sans voir émerger de groupe d'idoles couronné de succès. En 2020, le producteur Zhan Renxiong mise 1,3 milliard de nouveaux dollars taïwanais sur l'émission de télé-crochet « DD52 », dans l'espoir de relancer la chaîne de l'industrie idol taïwanaise d'un seul coup. Les six années suivantes, DD52, Atom Boyz, Next Girlz, Atom Boyz 2, Cosmic Angels — cinq émissions, quatre Golden Bell Awards, plus de cinquante idoles débutantes, plus de dix groupes formés. Mais la notoriété du groupe vainqueur est souvent inférieure à celle du dauphin, les sept boys bands voient leur popularité s'effondrer « en falaise » après un an, et la facilité des débuts contraste avec la difficulté de durer, devenant le problème structurel le plus profond de l'industrie idol taïwanaise.
 
-Le 11 septembre 2001, le label Huayan International lance le trio féminin S.H.E. Au cours de la décennie suivante, Selina, Hebe et Ella ont vendu plus de 16 millions d’albums, devenant l’un des groupes féminins les plus réussis de l’histoire de la pop mandarine[^1].
+Le 11 septembre 2001, HIM International Music lance le trio féminin S.H.E. Pendant les dix années qui suivent, Selina, Hebe et Ella vendent plus de 16 millions d'albums, devenant l'un des groupes féminins les plus prospères de l'histoire de la pop mandopop[^1].
 
-Puis les groupes d’idoles taïwanais se sont interrompus.
+Puis les groupes d'idoles taïwanais s'éteignent.
 
-Ce n’est pas qu’on n’a pas essayé. Fahrenheit, Bang Bang Tang, Lollipop – ces noms ont brillé, mais aucun n’a résisté à la longévité de S.H.E. De 2001 à 2020, pendant exactement dix-neuf ans, la scène musicale taïwanaise n’a pas vu de groupe d’idoles comparable à S.H.E[^2]. Pendant ce temps, la Corée du Sud a transformé la K‑pop en une machine d’exportation culturelle mondiale, le système AKB48 du Japon s’est étendu à toute l’Asie, la RPC a produit en masse des groupes via des émissions de sélection, tandis que Taïwan, autrefois pilier de la pop mandarine, a presque fait défaut dans le domaine des groupes d’idoles.
+Ce n'est pas faute d'avoir essayé. Fahrenheit, Bang Bang Tang, Lollipop — ces noms ont tous brillé un temps, mais aucun n'a tenu la distance de S.H.E. De 2001 à 2020, dix-neuf ans pleins, la scène musicale taïwanaise n'a plus vu apparaître un seul groupe d'idoles à la hauteur de S.H.E[^2]. Pendant ce temps, la Corée du Sud transformait la K-pop en machine mondiale d'exportation culturelle, le système AKB48 du Japon s'étendait à toute l'Asie, les émissions de télé-crochet chinoises produisaient des groupes éphémères par lots. Et Taïwan, cette île qui définissait autrefois la pop mandopop, rendait presque copie blanche sur le chapitre des groupes d'idoles.
 
-En 2020, quelqu’un a décidé d’arrêter d’attendre.
-
----
-
-## Le pari de 130 millions
-
-Le 12 juin 2020, « 菱格世代 DD52 » a été diffusé simultanément sur YouTube et ETtoday[^2].
-
-Le budget de DD52 dépassait largement celui des émissions de sélection contemporaines. Le producteur Chan Jen-hsiung (l’un des meilleurs créateurs d’émissions de variétés à Taïwan) a collaboré avec Liang Ting-hao, injectant **130 millions de NT$**. Ce chiffre était cinq à six fois le budget moyen des programmes similaires à l’époque. Seules les chansons originales ont coûté 18 millions, et les installations techniques représentaient 2,5 fois celles de « Star Avenue »[^2].
-
-104 jeunes filles, âgées de 13 à 25 ans, ont été réparties en quatre équipes : Hurricane, Blaze Love, Pink Fun et White Diamond[^3]. Les mentors principaux étaient [Yang Cheng‑lin](/fr/people/rainie-yang) et Pan Wei‑bo, tandis que le corps enseignant comprenait Chen Li‑nong, EggPlant Egg, Wang Xin‑ling, [Hsiao Jing‑teng](/fr/people/jam-hsiao), Zhou Xing‑zhe, [Wei Ru‑xuan](/fr/people/waa-wei-singer), 9m88, Wu Zhuoyuan et seize autres musiciens[^3].
-
-Treize épisodes de deux heures chacun. La finale a eu lieu le 4 septembre 2020.
-
-Blaze Love a obtenu 57,9 points, Hurricane 55,4 points, soit une différence de 2,5 points[^3].
-
-Le groupe champion Blaze Love a fait ses débuts sous le nom « G.O.F » (Girls On Fire). Le deuxième, Hurricane, a été signé par le producteur Felipe Z (Felipe.Z) et a créé AOA Entertainment Lab « 星鏈艾歐亞 », débouchant sous le nom « HUR+ »[^4]. Pink Fun a quant à lui lancé le projet « PINK FUN » simultanément[^3].
-
-DD52 a remporté le **prix de la meilleure émission de variétés aux 56ᵉ Golden Bell Awards**[^3].
-
-Mais la véritable histoire commence après la finale.
-
-> **📝 Note du curateur**  
-> Chan Jen-hsiung a déclaré à un journaliste : « Beaucoup de parents soutiennent leurs filles qui poursuivent leurs rêves ; avec un budget suffisant, les groupes féminins sont plus faciles à gérer que les groupes masculins. » Cette remarque paraît pragmatique, mais elle révèle un problème profond de l’industrie : les groupes d’idoles sont souvent le produit du producteur, pas le choix des membres.
+2020, quelqu'un décide de ne plus attendre.
 
 ---
 
-## Quand la popularité du champion s’éteint
+## Le pari du 1,3 milliard
 
-Après leurs débuts, G.O.F a rapidement perdu en visibilité. PINK FUN a connu des départs de membres. Parmi les trois groupes, c’est **le deuxième, HUR, qui a le plus longtemps survécu**[^5].
+Le 12 juin 2020, « DD52 » démarre simultanément sur YouTube et ETtoday[^2].
 
-Les données de présence sur les réseaux sociaux sont implacables : G.O.F 517 mentions, PINK FUN 621, HUR 604 — le champion affiche le chiffre le plus bas. En 2026, six ans plus tard, seul HUR (désormais [HUR+](/fr/people/hur-plus-band)) continue de sortir des albums, d’organiser des concerts et de financer un séjour en Corée pour promouvoir ses titres[^4].
+Les moyens de DD52 dépassent largement ceux des télé-crochets contemporains. Le producteur Zhan Renxiong (l'un des faiseurs d'émissions les plus doués du divertissement taïwanais) s'associe à Liang Tinghao et engage un budget de production de **1,3 milliard de nouveaux dollars taïwanais**. Ce chiffre représente cinq à six fois le budget des émissions du même type à Taïwan à l'époque. Les seules chansons originales coûtent 18 millions, les installations techniques valent 2,5 fois celles de « One Million Star »[^2].
 
-Ce revirement n’est pas le fruit du hasard. Le producteur de HUR+, Felipe Z, a suivi une voie totalement différente de celle du champion : il n’a pas copié la Corée.
+104 jeunes filles, âgées de 13 à 25 ans en moyenne, sont réparties en quatre groupes : Hurricane (tempête, piques), Blaze Love (cœur ardent), Pink Fun (pink fun), White Diamond (diamant blanc)[^3]. Les mentors principaux sont [Yang Chenglin](/fr/people/rainie-yang) et Pan Weibai, l'équipe de mentors volants comprend Chen Linong, EggPlantEgg, Wang Xinling, [Xiao Jingteng](/fr/people/jam-hsiao), Zhou Xingzhe, [Wei Ruxuan](/fr/people/waa-wei-singer), 9m88, Wu Zhuoyuan et seize autres musiciens[^3].
 
-> **✦** « En fait, plus nous sommes différents, mieux c’est. Si nous utilisions la même formule que la Corée, comment Taïwan pourrait‑elle gagner ? »[^4]
+Treize épisodes, deux heures chacun. La finale a lieu le 4 septembre 2020.
 
-Pourtant, l’héritage le plus important de DD52 dépasse tout groupe sorti : il a prouvé que 104 jeunes filles étaient prêtes à monter sur la scène d’une émission d’idoles, que le public était présent, que les mentors étaient disponibles et que les Golden Bell Awards étaient prêts à récompenser. **L’offre a toujours été suffisante, le problème réside dans la demande.**
+Blaze Love 57,9 points, Hurricane 55,4 points. Écart de 2,5 points[^3].
+
+Le vainqueur Blaze Love débute sous le nom de « G.O.F » (Girls On Fire). Le dauphin Hurricane, six membres, est signé par le producteur Felipe.Z qui crée AOA Entertainment Lab, et débute sous le nom de « [HUR+](/fr/people/hur-plus-band) »[^4]. Pink Fun débute simultanément sous son nom[^3].
+
+DD52 remporte le **prix de la meilleure émission de variétés au 56e Golden Bell Awards**[^3].
+
+Mais la vraie histoire commence après la finale.
+
+> **📝 Note du commissaire**
+> Zhan Renxiong a confié aux journalistes : « Beaucoup de parents soutiennent le rêve de leur fille, les capacités sont là, et les girls bands sont plus faciles à gérer que les boys bands. » Cette phrase sonne pragmatique, mais elle révèle aussi un problème profond de l'industrie idol taïwanaise : ici, les groupes sont souvent l'œuvre des producteurs, pas le choix des membres eux-mêmes.
 
 ---
 
-## Quatre‑vingts garçons, sept groupes
+## Quand la notoriété du vainqueur s'évapore
 
-Le 17 avril 2022, la version masculine de DD52 est arrivée. « Atomic Boy » a été diffusé sur TVBS[^6].
+Après ses débuts, G.O.F voit sa notoriété dégringoler. Pink Fun traverse une crise de départs de membres. Parmi les trois groupes formés, c'est paradoxalement **le dauphin HUR, le dernier à débuter, qui survit le plus longtemps**[^5].
 
-Quatre‑vingts garçons ont été répartis en huit planètes, chaque groupe comptant dix membres. Les mentors étaient Chen Chia‑hua (Ella), Zhou Tang‑hao, Hsieh Kun‑ta et Tian Yi‑de[^6]. Le format était similaire à DD52, mais le nombre de groupes était plus de deux fois supérieur.
+Les chiffres de présence sur les réseaux sont cruels : G.O.F 517 mentions, Pink Fun 621 mentions, HUR 604 mentions[^5]. Le vainqueur a le plus faible score. Et six ans plus tard, en 2026, parmi les trois groupes, seul HUR (désormais [HUR+](/fr/people/hur-plus-band)) sort encore des albums, donne encore des concerts, et organise encore du financement participatif pour aller promouvoir en Corée[^4].
 
-Le groupe champion, Uranus, est devenu U:NUS, tandis que le deuxième, Earth, a pris le nom Ozone. Au 11 novembre 2023, **trente‑quatre participants formaient sept groupes**[^6].
+Ce renversement n'est pas un hasard. Le producteur de HUR+, Felipe, a emprunté une voie radicalement différente de celle du vainqueur : il ne copie pas la Corée.
+
+> **✦** « En fait, plus on est différents, mieux c'est. Si on utilise la même recette que la Corée, comment Taïwan pourrait-il gagner ? »[^4]
+
+Mais l'héritage le plus important de DD52 dépasse n'importe quel groupe formé : il a prouvé que Taïwan avait 104 filles prêtes à monter sur la scène d'un télé-crochet idol, un public prêt à regarder, des mentors prêts à enseigner, et un Golden Bell prêt à récompenser. **L'offre n'a jamais manqué, le problème est en aval.**
+
+---
+
+## Quatre-vingts garçons, sept groupes
+
+Le 17 avril 2022 arrive la version garçons de DD52. « Atom Boyz » démarre sur TVBS[^6].
+
+Quatre-vingts garçons sont répartis en huit planètes, dix par groupe. L'équipe de mentors change : Chen Jiahua (Ella), Zhou Tanghao, Xie Kunda, Tian Yide[^6]. Le format ressemble à DD52, mais avec une différence cruciale : le nombre de groupes formés est plus du double.
+
+Le vainqueur Uranus devient U:NUS, le dauphin Terre devient Ozone. Au novembre 2023, **trente-quatre participants forment sept groupes qui débutent**[^6].
 
 Sept.
 
-> **📝 Note du curateur**  
-> Sept groupes semblent refléter une volonté d’« offrir plus d’opportunités ». En réalité, c’est une stratégie mortelle. Le marché taïwanais des idoles est déjà limité ; diviser le public entre sept groupes signifie que chaque groupe ne reçoit qu’un septième de l’attention disponible.
+> **📝 Note du commissaire**
+> Sept groupes, ça ressemble à une « chance pour plus de gens » bienveillante. En réalité, c'est une décision stratégique fatale. Le bassin d'audience du marché idol taïwanais est déjà petit, le diviser en sept ne laisse à chaque groupe qu'un septième de l'attention.
 
-Key News a analysé Atomic Boy un an après ses débuts et a conclu : la popularité a « chuté brutalement »[^7].
+Le site Key Comment Network analyse la situation un an après les débuts d'Atom Boyz, conclusion sans appel : popularité en « chute en falaise »[^7].
 
-> **✦** « Les groupes moins populaires ont du mal à être vus. » « La plupart des musiques restent confinées aux fans, difficile de percer. »[^7]
+> **✦** « Les groupes les moins populaires ont du mal à se faire voir. » « La plupart de la musique semble cantonnée aux cercles de fans, impossible de percer. »[^7]
 
-En une année, chaque groupe a produit au maximum un album, six titres et deux concerts, sans scènes de promotion en Corée, sans projets d’expansion à l’étranger, les agences choisissant de « se concentrer uniquement sur le marché taïwanais »[^7]. Le marché taïwanais ne peut pas soutenir sept groupes masculins.
+En un an, sept groupes, chacun sort au maximum un album, six chansons, deux concerts. Pas de scène de promotion musicale, pas de plan d'expansion à l'étranger, les agences choisissent de « se cantonner au marché taïwanais »[^7]. Or la taille du marché taïwanais ne peut pas faire vivre sept boys bands.
 
-Cependant, Atomic Boy a aussi laissé des points positifs. Ozone a été le premier groupe masculin de la nouvelle génération à donner un concert à la Petite Pomme, attirant dix‑mille fans. U:NUS a mis en avant la composition et l’interprétation, étant qualifié de « groupe masculin entièrement auto‑compositeur »[^6]. Ces cas montrent le potentiel des idoles taïwanaises, mais la structure industrielle ne suit pas.
+Mais Atom Boyz laisse aussi des points lumineux. Ozone devient le premier groupe de la nouvelle génération à remplir la Taipei Arena pour un concert solo, dix mille fans présents. U:NUS mise sur l'écriture-composition, surnommé par les fans « boys band tout-auteur nouvelle espèce »[^6]. Ces cas prouvent que les idoles taïwanaises ont du potentiel, c'est la structure industrielle qui ne suit pas.
 
-Atomic Boy a remporté le **prix du meilleur réalisateur aux 58ᵉ Golden Bell Awards**[^6].
-
----
-
-## Les artistes déjà lancés reviennent
-
-En juillet 2023, le format des émissions de sélection a évolué. « Future Girl » ne recherchait plus des novices, mais **des groupes féminins déjà actifs**[^8].
-
-Six groupes se sont affrontés : Sun‑light Orange, Mint Crystal, Obsidian Elf, Purple Moonlight, Crimson Shadow (formation de neuf membres de [HUR+](/fr/people/hur-plus-band)), Azure Little Bear, plus une équipe cachée débloquée par le vote du public, Ghost Crystal[^8].
-
-Le groupe champion, Azure Little Bear (GenBlue), a remporté six titres en neuf rondes, a gagné le prix du million de voitures, puis, le 2 septembre 2024, a fait ses débuts en Corée avec le single « COCOCO », devenant le premier cas de succès d’une émission taïwanaise exportée vers le marché coréen[^8].
-
-Le moment le plus mémorable du programme a été un conflit. Les juges ont jugé la performance de Crimson Shadow (HUR+) « trop agressive », et le producteur Felipe Z a répliqué sur les réseaux :
-
-> **✦** « Vivez‑vous à l’âge de pierre ? »[^9]
-
-Cette remarque touche une tension centrale de la culture des idoles à Taïwan : les attentes du public et des juges – douceur et mignonnerie ou performances plus agressives ? En Corée, le style « girl crush » à la BLACKPINK est déjà dominant ; à Taïwan, ce changement esthétique est encore en cours.
-
-Future Girl a remporté le **prix de la meilleure émission de variétés aux 59ᵉ Golden Bell Awards**[^8].
+Atom Boyz remporte le **prix de la meilleure réalisation au 58e Golden Bell Awards**[^6].
 
 ---
 
-## La quatrième fois, toujours Chan Jen-hsiung
+## Ceux qui ont déjà débuté remettent le couvert
 
-Le 24 août 2024, « Atomic Boy 2 » a été lancé[^10].
+Juillet 2023, le format du télé-crochet évolue encore. « Next Girlz » ne recrute pas des inconnues, mais des **girls bands déjà en activité**[^8].
 
-Cinquante‑quatre participants, six planètes, diffusion sur TVBS, LINE TV et Hami Video. Le groupe champion, Small Planet, a formé le groupe de sept membres F.F.O, dont l’album « Future For One » a atteint la première place simultanément sur les classements quotidien et hebdomadaire de Book River. Le groupe limité ARKis a débuts le lendemain. Un mécanisme appelé « Projet Arche de Noé » a permis la création d’un groupe supplémentaire[^10].
+Six groupes s'affrontent : Orange Soleil, Crystal Menthe, Elf Obsidienne, Lumière Lune Pourpre, Séduction Écarlate (la formation limitée à neuf de [HUR+](/fr/people/hur-plus-band)), Petit Ours Bleu Fantôme, plus un groupe caché débloqué par le vote du public : Crystal Fantôme[^8].
 
-À ce stade, le système de sélection de Chan Jen-hsiung s’est clairement structuré :
+Le vainqueur Petit Ours Bleu Fantôme (GenBlue) remporte six des neuf manches, empoche le prix d'une voiture de luxe à un million, et débute en Corée le 2 septembre 2024 avec le single 〈COCOCO〉, devenant le premier cas réussi d'exportation vers le marché coréen depuis le système de télé-crochet taïwanais[^8].
 
-| Émission     | Année | Sexe | Nombre de débuts               | Golden Bell                                  |
-| ------------ | ----- | ---- | ------------------------------ | -------------------------------------------- |
-| DD52         | 2020  | F    | 3 groupes                      | ✅ Prix de la meilleure émission de variétés |
-| Atomic Boy   | 2022  | M    | 7 groupes (34 personnes)       | ✅ Prix du meilleur réalisateur              |
-| Future Girl  | 2023  | F    | catalyse les groupes existants | ✅ Prix de la meilleure émission de variétés |
-| Atomic Boy 2 | 2024  | M    | 2 groupes + groupe limité      | ✅ Prix de la meilleure émission de variétés |
+Ce qui mérite le plus d'être retenu dans cette émission, c'est pourtant un conflit survenu en cours de route. Les juges critiquent la prestation de Séduction Écarlate (HUR+) comme « trop agressive », le producteur Felipe répond sur les réseaux :
 
-**Quatre émissions, quatre Golden Bell Awards.** Les émissions de sélection taïwanaises réussissent en matière de production. Le problème demeure : que se passe‑t‑il après ?
+> **✦** « On vit à l'âge de pierre ? »[^9]
 
-Atomic Boy 2 a remporté le **prix de la meilleure émission de variétés aux 60ᵉ Golden Bell Awards**[^10].
+Cette phrase touche une tension centrale de la culture idol taïwanaise : le public et les juges attendent-ils des idoles qu'elles soient douces et mignonnes, ou acceptent-ils un style de scène offensif ? En Corée, le girl crush style BLACKPINK est déjà mainstream ; à Taïwan, ce basculement esthétique est encore en cours.
 
-> **💡 Le saviez‑vous**  
-> Les quatre émissions de sélection de Chan Jen-hsiung (DD52, Atomic Boy, Future Girl, Atomic Boy 2) ont remporté quatre prix entre les 56ᵉ et 60ᵉ Golden Bell Awards, soit en moyenne un prix par édition. Kick‑Pa Entertainment (co‑entreprise de Game Orange et Chan Jen-hsiung) est devenu le producteur le plus constant dans la catégorie « sélection d’idoles » de l’histoire des Golden Bell Awards.
+Next Girlz remporte le **prix de la meilleure émission de variétés au 59e Golden Bell Awards**[^8].
 
 ---
 
-## Un nouveau facteur hors du système de Chan Jen-hsiung
+## Quatrième round, encore Zhan Renxiong
 
-Le 7 mars 2026, une émission de sélection d’idoles indépendante a été lancée : « Cosmic Cheerleading Team »[^11].
+Le 24 août 2024, « Atom Boyz 2 » démarre[^10].
 
-Produit par Wei‑Lai Television et Titan Star Creative, le producteur B2 Chen Yen‑ming a sélectionné 30 filles parmi un vaste casting, visant à former un groupe de neuf membres[^11].
+Cinquante-quatre participants, six planètes, TVBS plus LINE TV plus Hami Video. Le vainqueur Astéroïde forme le groupe de sept F.F.O, l'album de débuts « Future For One » prend la tête des classements temps réel et hebdomadaire de Books.com.tw en précommande. Le groupe limité par popularité ARKis débute le lendemain. Il y a aussi un mécanisme « Projet Arche de Noé » qui forme un autre groupe limité[^10].
 
-Deux particularités rendent ce programme notable.
+À ce stade, le système de télé-crochet idol de Zhan Renxiong a cristallisé un modèle clair :
 
-Premièrement, **le point d’entrée est la culture des cheerleaders**. Depuis 2023, les cheerleaders du baseball professionnel taïwanais sont devenus un phénomène culturel à part entière. Des personnalités comme [Li Duo‑hui](/fr/people/lee-da-hye), Bian He‑lu et Nan Min‑jeong ont une influence qui dépasse largement le stade de baseball. Cosmic Cheerleading Team a canalisé cette énergie dans une émission d’idoles, créant une fusion culturelle précise[^11].
+| Émission    | Année | Sexe    | Débutants                  | Golden Bell                    |
+| ----------- | ----- | ------- | -------------------------- | ------------------------------ |
+| DD52        | 2020  | Filles  | 3 groupes                  | ✅ Meilleure émission variétés |
+| Atom Boyz   | 2022  | Garçons | 7 groupes 34 pers.         | ✅ Meilleure réalisation       |
+| Next Girlz  | 2023  | Filles  | Catalyse groupes existants | ✅ Meilleure émission variétés |
+| Atom Boyz 2 | 2024  | Garçons | 2 groupes + limités        | ✅ Meilleure émission variétés |
 
-Deuxièmement, **l’animateur est Sung‑min (Silver‑Kk) de SUPER JUNIOR**. Un idole coréen de premier plan participe directement à la production taïwanaise en tant qu’animateur permanent, bien au‑delà du simple rôle de mentor invité. Les candidats se rendent en Corée pour une formation professionnelle[^11]. C’est la première fois qu’une émission taïwanaise intègre directement des ressources coréennes, dépassant le simple mimétisme de format.
+**Quatre émissions, quatre Golden Bell.** Le télé-crochet idol taïwanais réussit sur le plan de la « fabrication d'émissions ». La question est : et après l'émission ?
 
-Cosmic Cheerleading Team était toujours en diffusion en avril 2026[^11].
+Atom Boyz 2 remporte le **prix de la meilleure émission de variétés au 60e Golden Bell Awards**[^10].
 
----
-
-## Une autre expérience : le modèle étranger lutte huit ans à Taïwan
-
-En février 2018, la branche taïwanaise d’AKB48, TPE48, a officiellement fait ses débuts avec quarante membres[^12].
-
-Quatre mois plus tard, la société de gestion a fait faillite, les employés n’ont pas été payés pendant trois mois. AKS (la société mère japonaise d’AKB48) a résilié la licence, et le groupe a dû changer de nom pour devenir AKB48 Team TP afin de poursuivre ses activités[^12].
-
-C’est un parcours totalement différent de celui de DD52. DD52 est « indigène », né d’une émission de sélection locale, financé par le public, les mentors et les fonds taïwanais. TPE48 est un « modèle importé », transplantant le système de théâtre, les « hand‑shaking » et la logique opérationnelle complète du système 48 japonais.
-
-> **⚠️ Point de vue controversé**  
-> L’industrie des idoles à Taïwan doit‑elle « se construire elle‑même » ou « importer un modèle » ? Le système DD52 montre que Taïwan peut produire des programmes primés, mais les groupes ne durent pas. Le système TPE48 prouve que le modèle étranger peut survivre (le groupe a maintenu son activité sous le nom AKB48 Team TP jusqu’en 2026), mais il n’a jamais percé au‑delà d’un public de niche. Aucun des deux chemins n’a réellement réussi ; la réponse pourrait résider dans une troisième voie propre à Taïwan.
-
-TPE48 a annoncé en janvier 2026 son retour au nom TPE48, relançant l’activité après huit ans de lutte[^12]. Ma Jia‑ling, première membre étrangère officielle d’AKB48, reste le symbole le plus marquant de cette histoire.
+> **💡 Le saviez-vous ?**
+> Les quatre émissions de télé-crochet idol du système Zhan Renxiong (DD52, Atom Boyz, Next Girlz, Atom Boyz 2) ont remporté quatre prix entre le 56e et le 60e Golden Bell Awards, soit une moyenne d'un prix par édition. Kick Power Entertainment (cofondée par Gamania et Zhan Renxiong) devient la machine à gagner la plus stable de l'histoire des Golden Bell dans la catégorie télé-crochet idol.
 
 ---
 
-## Le véritable problème des idoles à Taïwan
+## La nouvelle variable hors système Zhan Renxiong
 
-Six ans, cinq émissions, plus de cinquante idoles défilées, plus d’une dizaine de groupes. Les chiffres semblent animés, mais trois problèmes structurels restent non résolus.
+Le 7 mars 2026 démarre un télé-crochet idol qui n'appartient pas au système Zhan Renxiong : « Cosmic Angels »[^11].
 
-**Premièrement, l’absence de scènes de promotion musicale.**  
-En Corée, des programmes comme M Countdown, Music Bank, Inkigayo ou Show! Music Center offrent chaque semaine au moins quatre occasions aux groupes d’idoles de présenter leurs nouveaux titres, d’accroître leur visibilité et de viser le sommet[^7]. Taïwan ne possède aucun programme similaire. Après leurs débuts, les idoles ne comptent que sur les variétés et leurs propres concerts, sans plateforme régulière.
+Produit par VLTV et Titan Star Creative, producteur B2 Chen Yanming. Trente filles sélectionnées après une vaste audition, objectif : former un groupe de neuf[^11].
 
-**Deuxièmement, la taille des agences.**  
-Les trois grands conglomérats coréens (HYBE, SM, JYP) génèrent des revenus annuels de plusieurs centaines de milliards de wons. Les agences taïwanaises, que ce soit Kick‑Pa, Wildfire ou AOA Entertainment Lab, sont nettement plus petites. Felipe Z a investi 50 millions de NT$ dans HUR+, mais a déclaré que « trois à quatre millions étaient suffisants, la réalité étant trois à quatre cents millions »[^4] : **un écart de dix fois**.
+Deux particularités rendent cette émission notable.
 
-**Troisièmement, la facilité du début.**  
-DD52 a produit trois groupes, Atomic Boy sept, Atomic Boy 2 deux groupes supplémentaires plus des projets limités. Chaque sélection augmente l’offre d’idoles, mais l’attention du public ne croît pas proportionnellement. Quand sept groupes masculins se partagent le même marché, chaque groupe ne reçoit qu’un septième des ressources et de la visibilité[^7].
+Premier point, **l'angle d'attaque est la culture cheerleader**. Les cheerleaders de la ligue professionnelle de baseball taïwanaise sont devenues un phénomène culturel autonome après 2023. L'influence sur les réseaux de [Li Duohui](/fr/people/lee-da-hye), Bian Helü, Nan Minzhen dépasse depuis longtemps le stade. Cosmic Angels greffe cette énergie sur le télé-crochet idol, une greffe culturelle précise[^11].
 
-> **📝 Note du curateur**  
-> Le contraste est ironique : Taïwan excelle dans la production d’émissions de sélection d’idoles (quatre Golden Bell Awards le prouvent), mais reste en phase de démarrage pour l’industrie elle‑même. Les émissions sont ponctuelles, l’industrie doit être continue. Taïwan maîtrise la première, mais apprend encore la seconde.
+Deuxième point, **l'animateur est Eunhyuk de SUPER JUNIOR**. Une idole coréenne de premier plan participe directement à la production d'un télé-crochet idol taïwanais, en animateur résident tout au long de l'émission, bien au-delà du simple passage de mentor volant. Les candidates finalistes partent en Corée pour un entraînement professionnel[^11]. C'est la première fois qu'un télé-crochet taïwanais importe directement les ressources professionnelles coréennes, dépassant le stade de l'imitation de format.
+
+Cosmic Angels est encore en diffusion en avril 2026[^11].
 
 ---
 
-## Ceux qui ont survécu
+## L'autre expérience : huit ans de lutte du système étranger à Taïwan
 
-Malgré le récit « début facile, survie difficile », certains cas montrent des trajectoires différentes.
+Février 2018, la branche taïwanaise d'AKB48, TPE48, débute officiellement avec quarante membres[^12].
 
-Le producteur de [HUR+](/fr/people/hur-plus-band) a adopté une stratégie « pas comme les groupes coréens », permettant au groupe de survivre six ans, avec trois albums, un financement participatif pour aller en Corée, et des membres d’origines mongoles, britanniques, indonésiennes et vietnamiennes, chaque nouveau membre ciblant un marché spécifique[^4].
+Quatre mois plus tard, la société d'exploitation fait faillite, les employés ne sont pas payés pendant trois mois. AKS (maison mère japonaise d'AKB48) retire sa licence, le groupe est forcé de changer de nom pour AKB48 Team TP et continue[^12].
 
-[ Lian Ying ](/fr/people/lien-ying) (danseuse principale de HUR+) a quitté le groupe pour une carrière solo, sortant en 2025 l’EP « EZ », mêlant hip‑hop et R&B. Ses fans ont financé une scène d’anniversaire à Dadaocheng et ont diffusé des publicités de soutien simultanément à Taïwan, au Japon et en Thaïlande[^13]. La culture de soutien à la K‑pop se localise progressivement dans les communautés de fans taïwanais.
+C'est une voie idol complètement différente de celle du système DD52. DD52 est « endogène », partie d'un télé-crochet, utilisant le public taïwanais, les mentors taïwanais, l'argent taïwanais pour bâtir une filière. TPE48 est « licence étrangère », transplantant le modèle japonais de théâtre permanent, de séances de dédicaces, toute la logique d'exploitation du système 48.
 
-GenBlue (Azure Little Bear) a, après sa victoire dans Future Girl, effectivement débuts en Corée en 2024. Ozone a été le premier groupe masculin de la nouvelle génération à organiser un concert à la Petite Pomme. F.F.O a reçu une reconnaissance de marché avec son album de lancement[^10].
+> **⚠️ Point de vue controversé**
+> L'industrie idol taïwanaise doit-elle « construire la sienne » ou « greffer celle des autres » ? Le système DD52 prouve que Taïwan peut produire des émissions primées aux Golden Bell, mais les groupes formés ne durent pas. Le système TPE48 prouve qu'un modèle étranger peut durer (après renommage, il tient jusqu'au retour au nom TPE48 en 2026), mais sans jamais percer au-delà du cercle d'initiés. Les deux routes n'ont pas vraiment réussi, peut-être la réponse n'est-elle pas dans l'alternative, mais dans la découverte d'une troisième voie propre à Taïwan.
 
-Ces exemples restent modestes, mais chaque cas constitue **une preuve de survie**. Dans un marché où la durée de vie moyenne d’un groupe d’idoles est inférieure à trois ans, chaque année supplémentaire représente une victoire.
+TPE48 annonce en janvier 2026 le retour au nom original TPE48, repartant à zéro après huit ans de lutte[^12]. Ma Jialing (première membre étrangère de l'histoire d'AKB48 à devenir membre officielle) est le nom le plus symbolique de cette histoire.
 
 ---
 
-## Les questions auxquelles Taïwan répond
+## Le vrai dilemme de l'idole taïwanaise
 
-En 2026, l’industrie des idoles à Taïwan poursuit trois axes : les sélections de Chan Jen‑hsiung (la série Atomic Boy continue de créer de nouveaux groupes), les nouvelles tentatives indépendantes (Cosmic Cheerleading Team) et les groupes survivants du temps DD52 (HUR+, GenBlue en Corée).
+Six ans, cinq émissions, plus de cinquante idoles débutantes, plus de dix groupes. Les chiffres ont l'air animés, mais trois problèmes structurels restent non résolus.
 
-Taïwan ne deviendra pas le second K‑pop — la taille du marché, la structure industrielle et le sol culturel diffèrent. Mais Taïwan répond à sa propre question : **dans une île de 23 millions d’habitants dominée par le K‑pop, peut‑on créer ses propres idoles ?**
+**Premier, pas de scène de promotion musicale.**
 
-La réponse n’est pas encore claire. Mais ceux qui restent sur scène — les seconds qui vivent plus longtemps que les champions, les artistes qui se lancent en solo, les fans qui financent leurs propres scènes — écrivent chaque performance, chaque album, chaque campagne de financement, un centimètre à la fois, la réponse.
+La Corée a M Countdown, Music Bank, Inkigayo, Show! Music Core, au moins quatre émissions hebdomadaires où les groupes idol montent sur scène pour chanter leur nouveau titre, accumuler de l'exposition, viser la première place[^7]. Taïwan n'a **aucune** émission régulière de ce type. Après leurs débuts, les idoles, hors passages en variétés et leurs propres concerts, n'ont presque aucune scène fixe où se produire.
+
+**Deuxième, les agences sont trop petites.**
+
+Les trois grandes agences coréennes (HYBE, SM, JYP) ont des chiffres d'affaires annuels de plusieurs centaines à plusieurs milliers de milliards de wons. Les agences idol taïwanaises, qu'il s'agisse de Kick Power et Wild Fire du système DD52, ou de AOA Entertainment Lab de HUR+, sont d'une tout autre échelle. Felipe a investi 50 millions pour HUR+, mais lui-même dit : « Prévu 30-40 millions suffisant, réel besoin 300-400 millions »[^4]. **Un écart de dix fois**.
+
+**Troisième, débuter est trop facile.**
+
+DD52 sort trois groupes, Atom Boyz en sort sept, Atom Boyz 2 en remet deux plus des groupes limités. Chaque télé-crochet gonfle l'offre d'idoles débutantes, mais l'attention du public ne croît pas proportionnellement. Quand sept boys bands se partagent le même marché, chacun ne récupère qu'un septième des ressources et de l'attention[^7].
+
+> **📝 Note du commissaire**
+> Voici une ironie : Taïwan a une capacité **mondiale** à produire des émissions de télé-crochet idol, quatre Golden Bell le prouvent. Mais sa capacité à produire une **industrie** idol en est encore aux balbutiements. L'émission est ponctuelle, l'industrie est continue. Taïwan excelle dans la première, apprend encore la seconde.
+
+---
+
+## Ceux qui survivent
+
+Mais sous le grand récit « débuter facile, durer difficile », certains cas tracent d'autres routes.
+
+[HUR+](/fr/people/hur-plus-band) : le producteur Felipe use de la stratégie « ne pas ressembler à un groupe coréen » pour faire survivre le groupe six ans, trois albums, financement participatif pour promotion en Corée, nationalités des membres couvrant Mongolie, Royaume-Uni, Indonésie et ascendance vietnamienne, chaque nouvelle recrue correspondant à un marché cible[^4].
+
+[Lian Ying](/fr/people/lien-ying) (danseuse principale de HUR+) : partie du groupe vers le solo, sort en 2025 l'EP personnel « EZ », orienté hip-hop et R&B. Ses fans organisent un financement participatif pour une scène d'anniversaire à Dadaocheng, achètent des panneaux publicitaires de soutien synchronisés à Taïwan, Japon et Thaïlande[^13]. La culture de soutien style K-pop se localise dans les communautés de fans d'idoles taïwanaises.
+
+GenBlue (Petit Ours Bleu Fantôme) : après sa victoire à Next Girlz, débute vraiment en Corée en 2024. Ozone : premier groupe de la nouvelle génération à faire un concert solo à la Taipei Arena. F.F.O : album de débuts validé par le marché[^10].
+
+Ces cas restent limités en ampleur, mais chacun est une **preuve de survie**. Sur un marché où la durée de vie moyenne d'un groupe idol est inférieure à trois ans, chaque année de plus est une victoire.
+
+---
+
+## La question à laquelle Taïwan répond maintenant
+
+En 2026, l'industrie idol taïwanaise fait tourner trois lignes en parallèle : le système de télé-crochet de Zhan Renxiong (la série Atom Boyz continue de générer de nouveaux groupes), la nouvelle tentative hors système (Cosmic Angels), et la route que tracent eux-mêmes les groupes survivants de l'ère DD52 (HUR+ part en Corée, GenBlue débute en Corée).
+
+Taïwan ne deviendra pas une deuxième Corée — la taille du marché ne le permet pas, la structure industrielle ne le supporte pas, le terreau culturel est différent. Mais Taïwan répond à sa manière à une question : **à l'ère où la K-pop domine l'Asie, une île de vingt-trois millions d'habitants peut-elle faire naître ses propres idoles ?**
+
+La réponse n'est pas encore là. Mais ceux qui sont encore sur scène : le groupe dauphin qui vit plus longtemps que le vainqueur, l'individu qui trace sa route hors du groupe, la communauté de fans qui finance elle-même ses scènes. Ils écrivent la réponse, centimètre par centimètre, à chaque spectacle, chaque album, chaque financement participatif.
 
 ---
 
 ## Lectures complémentaires
 
-- [HUR+](/fr/people/hur-plus-band) — deuxième du DD52, le seul groupe encore actif six ans plus tard. « Pas comme les groupes coréens, c’est la clé pour ne pas être dépassé ».
-- [Lian Ying](/fr/people/lien-ying) — danseuse principale de HUR+, exemple d’une membre de groupe qui passe en solo.
-- [Yang Cheng‑lin](/fr/people/rainie-yang) — mentor principal du DD52, elle-même issue du système d’idoles depuis vingt‑cinq ans.
-- [Jolin Tsai](/fr/people/jolin-tsai) — « reine du talent » taïwanaise, [Lian Ying](/fr/people/lien-ying) la cite comme « ma déesse ».
-- [Musique pop de Taïwan](/fr/music/golden-melodies-legacy-taiwan-pop-music) — comment Taïwan occupe le centre de la scène musicale mandarine.
-- [Culture du baseball à Taïwan](/fr/culture/taiwan-baseball-culture) — le socle de la culture des cheerleaders, point d’entrée de Cosmic Cheerleading Team.
+- [HUR+](/fr/people/hur-plus-band) — Dauphin de DD52, seul groupe encore actif six ans plus tard. « Ne pas ressembler à un groupe coréen, pour avoir une chance de ne pas perdre face aux groupes coréens »
+- [Lian Ying](/fr/people/lien-ying) — Danseuse principale de HUR+, cas d'école d'une membre de girls band taïwanaise qui tente le solo
+- [Yang Chenglin](/fr/people/rainie-yang) — Mentor principal de DD52, elle aussi issue du système idol et qui a conquis son autonomie en vingt-cinq ans
+- [Cai Yilin](/fr/people/jolin-tsai) — « Reine née sur place » de Taïwan, [Lian Ying](/fr/people/lien-ying) la cite ouvertement comme « ma déesse »
+- [Musique pop taïwanaise](/fr/music/golden-melodies-legacy-taiwan-pop-music) — Comment Taïwan occupe une position centrale sur l'échiquier de la musique mandopop
+- [Culture du baseball à Taïwan](/fr/culture/taiwan-baseball-culture) — Le terreau de la culture cheerleader, point d'entrée de Cosmic Angels
 
 ## Références
 
-[^1]: [S.H.E - Wikipédia](https://zh.wikipedia.org/wiki/S.H.E) — article Wikipédia, ventes d’albums, place dans l’histoire des groupes féminins mandarin.
+[^1]: [S.H.E - Wikipédia](https://zh.wikipedia.org/wiki/S.H.E) — Article Wikipédia, recense les débuts 2001 de S.H.E, records de ventes, statut historique dans les girls bands mandopop.
 
-[^2]: [1.3 億布局偶像產業鏈 - 鏡週刊](https://www.mirrormedia.mg/story/20200622insight001/) — article approfondi de Mirror Media 2020, budget DD52 (1,800 millions pour les chansons originales, matériel 2,5 fois Star Avenue), vide de groupes d’idoles depuis S.H.E.
+[^2]: [1,3 milliard pour structurer la filière idol - Mirror Media](https://www.mirrormedia.mg/story/20200622insight001/) — Reportage approfondi 2020 de Mirror Media, révèle la répartition du budget de DD52 (chansons originales 18 millions, installations 2,5 fois One Million Star), ainsi que le vide de 19 ans sans grand girls band réussi depuis S.H.E et la volonté de le combler.
 
-[^3]: [菱格世代 DD52 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%8F%B1%E6%A0%BC%E4%B8%96%E4%BB%A3) — article Wikipédia, liste des 104 participants, mentors Yang Cheng‑lin et Pan Wei‑bo, scores 57,9 vs 55,4, prix du 56ᵉ Golden Bell.
+[^3]: [DD52 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%8F%B1%E6%A0%BC%E4%B8%96%E4%BB%A3) — Article Wikipédia, recense la liste complète des 104 participantes en quatre groupes, mentors principaux Yang Chenglin et Pan Weibai, finale Blaze Love 57,9 vs Hurricane 55,4, prix de la meilleure émission variétés au 56e Golden Bell.
 
-[^4]: [為 HUR 狠砸 5 千萬 - NOWnews](https://www.nownews.com/news/6221950) — reportage NOWnews 2023, citation de Felipe Z « plus différent, mieux », investissement 50 millions vs besoin réel de 300‑400 millions.
+[^4]: [Pari de 50 millions pour HUR - NOWnews](https://www.nownews.com/news/6221950) — Reportage NOWnews 2023, citations de Felipe « plus on est différents mieux c'est », « on pousse une industrie », écart entre 50 millions investis et 300-400 millions réellement nécessaires.
 
-[^5]: [DD52 冠軍出道後就此順遂？ - Medium](https://medium.com/choosebp/菱格世代dd52-hur-g-o-f-6dfa2489de1e) — analyse du volume de mentions sur les réseaux, G.O.F 517, PINK FUN 621, HUR 604, champion le moins présent, second le plus durable.
+[^5]: [Le vainqueur de DD52 a-t-il eu la vie facile ? - Medium](https://medium.com/choosebp/菱格世代dd52-hur-g-o-f-6dfa2489de1e) — Analyse de présence sociale, G.O.F 517 / Pink Fun 621 / HUR 604, le vainqueur a la plus faible notoriété, le dauphin survit le plus longtemps.
 
-[^6]: [原子少年 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B4) — article Wikipédia, 80 participants, 8 planètes, 7 groupes (34 personnes), U:NUS champion, Ozone groupe populaire, prix du 58ᵉ Golden Bell.
+[^6]: [Atom Boyz - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B4) — Article Wikipédia, recense 80 participants en huit planètes, 7 groupes 34 débutants, U:NUS vainqueur / Ozone groupe populaire, prix de la meilleure réalisation au 58e Golden Bell.
 
-[^7]: [原子少年七團人氣斷層下滑 - 關鍵評論網](https://www.thenewslens.com/) — analyse du New Lens, « 斷層式下滑 », partage du public, manque de scènes de promotion, agences limitées.
+[^7]: [Les sept groupes d'Atom Boyz, popularité en chute libre - Key Comment Network](https://www.thenewslens.com/) — Article d'analyse de Key Comment Network, souligne la « chute en falaise » un an après les débuts, sept groupes se partagent un public limité, pas de scène de promotion, agences sans expansion internationale.
 
-[^8]: [未來少女 - Wikipédia](https://zh.wikipedia.org/zh-hant/%E6%9C%AA%E4%BE%86%E5%B0%91%E5%A5%B3) — article Wikipédia, six groupes en compétition, GenBlue champion, sortie coréenne 2024 avec « COCOCO », prix du 59ᵉ Golden Bell.
+[^8]: [Next Girlz - Wikipédia](https://zh.wikipedia.org/zh-hant/%E6%9C%AA%E4%BE%86%E5%B0%91%E5%A5%B3) — Article Wikipédia, recense le format six groupes, GenBlue six victoires sur neuf manches, débuts coréens 2024 avec 〈COCOCO〉, premier cas d'exportation réussie vers la Corée depuis le système taïwanais, prix de la meilleure émission variétés au 59e Golden Bell.
 
-[^9]: [緋紅魅影被評太侵略性 - NOWnews](https://www.nownews.com/news/6248884) — NOWnews, réponse de Felipe Z « 活在石器時代嗎 ».
+[^9]: [Séduction Écarlate jugée trop agressive - NOWnews](https://www.nownews.com/news/6248884) — Reportage NOWnews sur la réponse de Felipe aux critiques des juges sur HUR+ « trop agressif » : « On vit à l'âge de pierre ? »
 
-[^10]: [原子少年 2 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B42) — article Wikipédia, 54 participants, 6 planètes, groupes F.F.O / ARKis, prix du 60ᵉ Golden Bell, quatre victoires consécutives de Chan Jen‑hsiung.
+[^10]: [Atom Boyz 2 - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B42) — Article Wikipédia, recense 54 participants six planètes, F.F.O / ARKis débuts, prix de la meilleure émission variétés au 60e Golden Bell, système Zhan Renxiong quatre Golden Bell d'affilée.
 
-[^11]: [宇宙啦啦隊 - Wikipédia](https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%95%A6%E5%95%A6%E9%9A%8A) — article Wikipédia, animateur Silver‑Kk, 30 sélectionnées parmi 800, production Wei‑Lai, diffusion depuis mars 2026.
+[^11]: [Cosmic Angels - Wikipédia](https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%95%A6%E5%95%A6%E9%9A%8A) — Article Wikipédia, recense Eunhyuk animateur, près de 800 candidates pour 30 retenues, production VLTV hors système Zhan Renxiong, diffusion mars 2026.
 
-[^12]: [AKB48 Team TP - Wikipedia](https://en.wikipedia.org/wiki/AKB48_Team_TP) — article anglais, lancement 2018, crise financière, résiliation d’Aks, renommage Team TP, retour au nom TPE48 en 2026.
+[^12]: [AKB48 Team TP - Wikipédia](https://en.wikipedia.org/wiki/AKB48_Team_TP) — Article Wikipédia anglais, recense débuts 2018, crise financière, retrait licence AKS, renommage Team TP, retour au nom TPE48 en 2026, huit ans complets.
 
-[^13]: [CheerSPOT 台日泰應援計畫 - Threads](https://www.threads.com/@cheerspottw/post/DRwI5LGEi_Z) — post Threads 2025, campagne de soutien pour le EP « EZ » de Lian Ying, publicités simultanées à Taïwan, Japon, Thaïlande, édition limitée à 500 ensembles.
+[^13]: [Projet soutien Taïwan-Japon-Thaïlande CheerSPOT - Threads](https://www.threads.com/@cheerspottw/post/DRwI5LGEi_Z) — Publication CheerSPOT 2025 sur le projet de soutien pour l'EP « EZ » de Lian Ying, panneaux publicitaires synchronisés trois pays, 500 lots limités.

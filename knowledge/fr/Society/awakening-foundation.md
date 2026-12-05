@@ -1,15 +1,15 @@
 ---
-title: 'Femmes Nouvelles : Comment un magazine a introduit les « affaires domestiques » dans la loi'
-description: "En 1982, sous la loi martiale, Li Yuanzhen, Cao Ailan, Zheng Zhihui et d'autres ont fondé le magazine Femmes Nouvelles, traitant de harcèlement sexuel, de garde d'enfants et de droit sans passer par un parti politique. Femmes Nouvelles a ensuite investi la rue et le lobbying, promouvant l'éducation à l'égalité des genres et la prévention de la violence familiale ; son héritage réside dans le paradoxe d'un mouvement féministe qui, ayant évité les zones interdites par la politique via le média du magazine, a dû finalement affronter ses propres divergences de ligne au sein des institutions."
+title: 'Femmes Nouvelles Connaissances : comment un magazine a fait entrer les « affaires domestiques » dans la loi'
+description: "En 1982, pendant la période de la loi martiale, Lee Yuan-chen, Cao Ai-lan, Cheng Chih-hui et d'autres ont fondé le magazine Femmes Nouvelles Connaissances. La publication mensuelle comportait une rubrique juridique et des lettres de lecteurs, abordant le harcèlement sexuel au travail et les difficultés de garde d'enfants des femmes au foyer. Le 10 janvier 1987, elle a organisé avec d'autres groupes la grande marche de la rue Huaxi. En novembre de la même année, elle s'est restructurée en fondation. Depuis 1994, elle forme des bénévoles pour le conseil juridique. En 2004, elle a formé une alliance avec des organisations civiles pour faire pression, et la loi sur l'égalité des sexes dans l'éducation a été adoptée en troisième lecture le 4 juin. Quant à l'affaire des prostituées publiques de 1997, elle a mis en lumière les divergences au sein du mouvement des femmes sur le travail du sexe, la classe et les stratégies de réforme."
 date: 2026-08-16
 category: 'Society'
 tags:
   [
-    'Mouvement des femmes',
-    'Féminisme',
-    'Égalité des genres',
-    'Femmes Nouvelles',
-    'Mouvement social',
+    'mouvement des femmes',
+    'féminisme',
+    'égalité des sexes',
+    'Femmes Nouvelles Connaissances',
+    'mouvement social',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,13 +19,13 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/婦女新知.md'
-sourceCommitSha: '6b051e31b'
-sourceContentHash: 'sha256:32dfc005e4785017'
-sourceBodyHash: 'sha256:fc834459f5ff6d06'
-translatedAt: '2026-09-11T22:12:15+08:00'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:b4d65d3b7386f104'
+sourceBodyHash: 'sha256:3588c948bde865fe'
+translatedAt: '2026-12-05T23:44:22.762368+00:00'
 ---
 
-> **Vue d'ensemble en 30 secondes :** En 1982, Taïwan était encore sous loi martiale ; Li Yuanzhen, Cao Ailan, Zheng Zhihui et d'autres fondèrent le mensuel _Femmes Nouvelles_ (Fùnyǔ Zhīxīn). Plutôt que de réduire le féminisme à des slogans, elles ont commencé par analyser les corps féminins dans la publicité, le harcèlement sexuel au travail, les dilemmes de garde des femmes au foyer et les colonnes juridiques, transformant « ce qui se passe chez moi » en problème public discutable. Après sa restructuration en fondation en 1987, ce chemin né sur le papier s'est étendu vers la rue, le Yuan législatif et les écoles ; mais il a également révélé, lors de l'affaire des prostituées légales de 1997, les divergences internes au mouvement féministe concernant la classe sociale, le travail du sexe et les stratégies de réforme.
+> **Aperçu en 30 secondes :** En 1982, Taïwan était encore sous la loi martiale. Li Yuanzhen, Cao Ailan, Zheng Zhihui et d'autres fondèrent le mensuel _Femmes Nouvelles_. Elles n'ont pas fait du féminisme un simple slogan, mais sont parties de la représentation du corps féminin dans la publicité, du harcèlement sexuel au travail, des difficultés de garde d'enfants des femmes au foyer et d'une chronique juridique, pour faire de « ce qui se passe chez moi » un problème public dont on peut discuter. Après sa transformation en fondation en 1987, cette voie partie du papier a atteint la rue, le Yuan législatif et les écoles ; mais elle a aussi exposé, lors de l'affaire des maisons closes de 1997, les divergences internes au mouvement des femmes sur la classe, le travail du sexe et les stratégies de réforme.
 
 ## Commencer par un magazine qui n'a pas l'air politique
 
@@ -45,23 +45,23 @@ Ainsi, _Zhixin_ a décomposé l'inégalité abstraite des genres en scènes reco
 
 Il s'agit d'un féminisme pragmatique. Il ne demande pas d'abord à chaque lecteur d'accepter un même cadre théorique, mais invite le lecteur à découvrir : « Ce n'est pas seulement moi qui rencontre cela. » Lorsque la honte d'une personne devient une expérience discutable par un groupe, les questions peuvent quitter la pièce privée pour entrer dans l'organisation et le système.
 
-## Après la levée de la loi martiale, le papier commence à pousser vers la rue
+## Après la levée de la loi martiale, les pages commencent à faire pousser des rues
 
-Le 10 janvier 1987, _Zhixin_, en collaboration avec le Projet Rainbow, l'Association des droits humains de Taïwan et des groupes autochtones, a initié une marche de protestation dans la rue Huaxi contre la traite des êtres humains et pour la protection des jeunes prostituées. La même année, après la levée de la loi martiale, la société éditrice a été restructurée en Fondation Femmes Nouvelles en novembre. Le 10 janvier de l'année suivante, _Zhixin_, Rainbow et d'autres groupes comme _Fuyuan_ ont à nouveau organisé une grande marche de secours pour les jeunes prostituées. C'est le tournant où l'on est passé d'une « action féministe sous le nom de magazine » à une présence publique dans la rue, obligeant les médias à traiter frontalement les questions soulevées par les groupes de femmes. [^2]
+Le 10 janvier 1987, Femmes Nouvelles, en collaboration avec le Projet Arc-en-ciel, l'Association taïwanaise des droits de l'homme et des groupes autochtones, lance une grande marche sur la rue Huaxi pour protester contre la traite d'êtres humains et manifester sa préoccupation pour les mineures prostituées. Après la levée de la loi martiale la même année, le magazine se restructure en novembre pour devenir la Fondation Femmes Nouvelles. L'année suivante, le 10 janvier, Femmes Nouvelles, le Projet Arc-en-ciel, l'Association d'aide aux femmes et d'autres groupes organisent à nouveau une grande marche pour le sauvetage des mineures prostituées. C'est un tournant qui marque le passage du « faire de l'action féministe sous le nom d'un magazine » à l'occupation publique de la rue, obligeant également les médias à traiter de front les questions soulevées par les groupes féministes.[^2]
 
-La restructuration n'était pas qu'un changement de nom d'organisation. L'historique officiel note que _Zhixin_ a commencé à former des volontaires pour le conseil juridique féminin en 1994, offrant des consultations téléphoniques juridiques sur le mariage et la famille, servant plus de deux mille personnes par an. Il est progressivement passé de l'édition et de l'éducation à la plaidoyer législatif, la supervision des politiques et les services publics. [^4]
+La restructuration ne se limite pas à un changement de nom organisationnel. Selon les archives officielles, Femmes Nouvelles forme dès 1994 des bénévoles pour la consultation juridique des femmes, offrant une assistance téléphonique en droit du mariage et de la famille, avec plus de deux mille consultations par an. L'organisation évolue également progressivement de la publication et de l'éducation vers la défense de projets de loi, la surveillance des politiques et le service public.[^4]
 
-La chercheuse anglophone Elizabeth Frost compare Femmes Nouvelles à la Ligue des Femmes au Foyer : la première adopte plus souvent le plaidoyer politique et le lobbying inter-partis, tandis que la seconde privilégie l'action environnementale initiée depuis la communauté et la vie familiale. Cette comparaison nous rappelle que le mouvement féministe n'a pas un seul modèle « correct » de mobilisation de masse. Le lobbying institutionnel et la mobilisation quotidienne sont deux techniques politiques différentes mais mutuellement soutenantes. [^5]
+La chercheuse Elizabeth Frost compare la Fondation Femmes Nouvelles et l'Alliance des femmes au foyer : la première privilégie davantage la défense de politiques et le lobbying transpartisan, tandis que la seconde tend à promouvoir l'action environnementale à partir de la communauté et de la vie quotidienne. Cette comparaison nous rappelle qu'il n'existe pas un seul modèle « correct » de mobilisation pour le mouvement féministe. Le lobbying institutionnel et la mobilisation quotidienne sont deux techniques politiques distinctes qui peuvent se soutenir mutuellement.[^5]
 
-Après la levée de la loi martiale, les questions de Femmes Nouvelles ne se sont pas limitées au mariage hétérosexuel et à la maternité. Le Musée national d'histoire de Taïwan enregistre que le magazine a ensuite traité du féminisme lesbien, de l'autonomie des désirs et de la dépénalisation du travail du sexe. Les questions actuelles de la fondation incluent les droits des partenaires, l'égalité matrimoniale, l'autonomie corporelle et le travail du sexe. Ces questions n'ont pas besoin d'être assemblées en une ligne droite sans rupture, mais montrent que les frontières de l'« égalité des genres » continuent d'être redéfinies. [^1] [^4]
+Après la levée de la loi martiale, les sujets de la Fondation Femmes Nouvelles ne se cantonnent pas au mariage hétérosexuel et à la maternité. Le Musée national d'histoire de Taïwan rapporte que le magazine a par la suite abordé le mouvement féministe lesbien, l'autonomie érotique et la décriminalisation du travail sexuel. Les sujets actuels de la fondation incluent les droits des partenaires, l'égalité du mariage, l'autonomie corporelle et le travail sexuel. Ces sujets n'ont pas à former une ligne continue sans rupture, mais on peut y voir les frontières de l'« égalité des genres » être continuellement redéfinies.[^1] [^4]
 
-Les images de la marche des fiertés gay de Taïwan en 2005 laissent une coupe transversale concrète de la présence de la Fondation Femmes Nouvelles dans l'espace public. La photo ne prouve pas qu'une loi spécifique a été obtenue par un seul groupe, ni ne peut être inversée pour reconstituer le moment de la création en 1982. Elle prouve que Femmes Nouvelles a continué, après l'entrée dans le XXIe siècle, à porter les questions de genre et d'orientation sexuelle dans la rue, faisant voir ensemble le logo de l'organisation et ses revendications. [^10]
+Les images de la Marche des fiertés de Taïwan en 2005 conservent une trace concrète de la présence de la Fondation Femmes Nouvelles dans l'espace public. Une photo ne peut prouver qu'une loi spécifique a été promue par un seul groupe, ni ne peut être extrapolée jusqu'à la scène de la fondation en 1982. Ce qu'elle prouve, c'est qu'après son entrée dans le XXIe siècle, Femmes Nouvelles continue d'apporter les questions de genre et d'orientation sexuelle dans la rue, rendant visible à la fois son logo et ses revendications.[^10]
 
-![Logo de la Fondation Femmes Nouvelles lors de la marche des fiertés gay de Taïwan en 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
+![Logo de la Fondation Femmes Nouvelles lors de la Marche des fiertés de Taïwan en 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
 
-_Image : Logo de la Fondation Femmes Nouvelles lors de la marche des fiertés gay de Taïwan en 2005 ; Photographie : Atinncnu ; 15 octobre 2005 ; Wikimedia Commons ; Domaine public. L'image est intégrée via une URL chaude uniquement, sans téléchargement ni re-hébergement. [^10]_
+_Image : Logo de la Fondation Femmes Nouvelles lors de la Marche des fiertés de Taïwan en 2005 ; photo : Atinncnu ; 15 octobre 2005 ; Wikimedia Commons ; domaine public. L'image est uniquement intégrée par lien direct, sans téléchargement ni réhébergement.[^10]_
 
-📝 Note du conservateur : **Une marche ne se transforme pas automatiquement en loi. Mais sans avoir d'abord organisé l'expérience des personnes, la loi a du mal à savoir qui protéger.**
+📝 Note du commissaire : **Une manifestation ne se transforme pas automatiquement en loi. Mais sans avoir d'abord organisé les expériences des personnes, la loi aurait du mal à savoir qui protéger.**
 
 ## Loi sur la prévention de la violence familiale : lorsque la loi entre pour la première fois dans la maison
 
@@ -132,22 +132,22 @@ Voici le relais que ce magazine a laissé à Taïwan. Ce n'est pas une publicati
 
 ## Références
 
-[^1]: [Musée national d'histoire de Taïwan : Agir sous le nom de magazine, une réalité féministe - _Femmes Nouvelles_ (Awakening) (1982-)](https://women.nmth.gov.tw/?p=2127) — Compile le contexte de création de _Femmes Nouvelles_, les questions de la période de loi martiale, l'interaction avec les lecteurs, les actions de rue et les divergences de ligne après la levée de la loi martiale.
+[^1]: [Musée national de l'histoire de Taïwan : Sous le nom d'un magazine, agir pour le mouvement des femmes — « Awakening » (1982–)](https://women.nmth.gov.tw/?p=2127) — Compilé par le Musée national de l'histoire de Taïwan, sur le contexte de fondation de « Awakening », les enjeux de la période de la loi martiale, les interactions avec les lectrices, les actions de rue et les divergences de ligne après la levée de la loi martiale.
 
-[^2]: [Musée national d'histoire de Taïwan : La voix précurseur du mouvement féministe - Fondation Femmes Nouvelles (1982-)](https://women.nmth.gov.tw/?p=2115) — Compile les membres fondateurs, la marche et la restructuration de 1987, les jalons de la réforme juridique et les divergences organisationnelles de l'affaire des prostituées légales de 1997, par le site d'histoire féminine du musée.
+[^2]: [Musée national de l'histoire de Taïwan : La voix pionnière qui a conduit la tendance du mouvement des femmes — Fondation Awakening (1982–)](https://women.nmth.gov.tw/?p=2115) — Compilé par le site des archives féminines du musée, sur les membres fondatrices, la manifestation et la réorganisation de 1987, les étapes de la réforme juridique et la divergence organisationnelle lors de l'affaire des maisons closes publiques de 1997.
 
-[^3]: [Système d'ajout de valeur des connaissances des thèses de master et doctorat de la Bibliothèque nationale : Étude sur la promotion des questions de droits des femmes par le magazine _Femmes Nouvelles_ dans les années 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Recense la bibliographie et le résumé d'une thèse de master de 2019, analysant le développement du mouvement féministe à travers la relation entre le magazine, la prise de conscience féminine, le mouvement social et la réforme juridique.
+[^3]: [Système de valorisation des connaissances des thèses de master et doctorat de la Bibliothèque nationale : Étude sur la promotion des enjeux féministes par le magazine « Awakening » dans les années 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Inclut la bibliographie et le résumé d'une thèse de master de 2019, analysant le développement du mouvement des femmes à travers les liens entre le magazine, la conscience féminine, les mouvements sociaux et la réforme juridique.
 
-[^4]: [Fondation Femmes Nouvelles : Présentation](https://www.awakening.org.tw/about) — Historique officiel de la fondation et description des travaux actuels, incluant la création en 1982, la restructuration en 1987, les services de conseil juridique, le plaidoyer politique et les questions promues récemment.
+[^4]: [Fondation Awakening : Présentation](https://www.awakening.org.tw/about) — Historique officiel de la fondation et description de ses travaux actuels, incluant sa création en 1982, sa réorganisation en 1987, les services de consultation juridique, le plaidoyer politique et les enjeux récents.
 
-[^5]: [Taiwan Insight : The Entangled Histories of Taiwan’s Women’s Movements](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Article de recherche en anglais comparant les origines organisationnelles, les stratégies de lobbying, la mobilisation de base, les résultats juridiques et les critiques d'élitisme de Femmes Nouvelles et de la Ligue des Femmes au Foyer.
+[^5]: [Taiwan Insight : Les histoires entremêlées des mouvements de femmes à Taïwan](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Article de recherche en anglais comparant les origines organisationnelles, les stratégies de lobbying, la mobilisation de base, les résultats juridiques et les critiques d'élitisme de la Fondation Awakening et de l'Alliance des femmes au foyer.
 
-[^6]: [Musée national d'histoire de Taïwan : La loi entre dans la maison, brisant la distinction sphère publique/privée - Loi sur la prévention de la violence familiale](https://women.nmth.gov.tw/?p=2149) — Compile l'affaire Deng Ruwen de 1993, la loi sur la violence familiale de 1998, le système des ordonnances de protection et la participation des groupes de femmes, expliquant les limites de l'intervention juridique dans la famille.
+[^6]: [Musée national de l'histoire de Taïwan : La loi entre dans la maison, brisant la division entre sphères publique et privée — Loi sur la prévention de la violence domestique](https://women.nmth.gov.tw/?p=2149) — Compile l'affaire Deng Ru-wen de 1993, la loi sur la violence domestique de 1998, le système d'ordonnances de protection et la participation des groupes de femmes, et explique les limites de l'intervention juridique dans la famille.
 
-[^7]: [Musée national d'histoire de Taïwan : Promouvoir l'éducation à l'égalité des sexes et la loi sur l'éducation à l'égalité des genres](https://women.nmth.gov.tw/?p=2144) — Compile l'examen des manuels de 1988, la proposition de réforme de l'éducation de 1995, la coalition de promotion civile de 2004 et le processus d'adoption de la loi sur l'éducation à l'égalité des genres.
+[^7]: [Musée national de l'histoire de Taïwan : Promotion de l'éducation à l'égalité des sexes et de la Loi sur l'éducation à l'égalité des sexes](https://women.nmth.gov.tw/?p=2144) — Compile l'examen des manuels scolaires de 1988, la proposition de réforme éducative de 1995, l'alliance civile de 2004 et le processus d'adoption de la Loi sur l'éducation à l'égalité des sexes.
 
-[^8]: [Système partagé des règlements du Ministère de l'Éducation : Loi sur l'éducation à l'égalité des genres](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Texte original des règlements actuels de la base de données du Ministère de l'Éducation, fournissant les informations de publication de la loi sur l'éducation à l'égalité des genres et son premier article sur les objectifs législatifs.
+[^8]: [Système partagé des réglementations du Ministère de l'Éducation : Loi sur l'éducation à l'égalité des sexes](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Texte original de la réglementation en vigueur dans la base de données juridiques du Ministère de l'Éducation, fournissant les données de promulgation et l'article premier sur le but législatif de la Loi sur l'éducation à l'égalité des sexes.
 
-[^9]: [Base de données historique du mouvement féministe : Présentation](https://awakening.lib.tku.edu.tw/intro.aspx) — Présente le projet de préservation des archives numériques ayant la Fondation Femmes Nouvelles comme colonne vertébrale, expliquant l'objectif de collectionner _Femmes Nouvelles_, _Sāodòng_ et les registres d'activisme et de mouvement annuels.
+[^9]: [Base de données des archives historiques du mouvement Awakening : Présentation](https://awakening.lib.tku.edu.tw/intro.aspx) — Présente le projet de préservation numérique d'archives centré sur la Fondation Awakening, expliquant l'objectif de collecte de « Awakening », « Troubles » et des dossiers de plaidoyer et de mouvements des années passées.
 
-[^10]: [Wikimedia Commons : Fondation Awakening sur Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — La page d'image indique que le photographe est Atinncnu, la date de prise de vue est le 15 octobre 2005, et que le titulaire des droits d'auteur a publié l'œuvre dans le domaine public mondial.
+[^10]: [Wikimedia Commons : Fondation Awakening à la Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — La page de l'image indique le photographe Atinncnu, la date de prise de vue du 15 octobre 2005, et mentionne que le titulaire des droits a consacré l'œuvre au domaine public mondial.

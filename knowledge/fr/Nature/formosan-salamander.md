@@ -1,36 +1,37 @@
 ---
-title: "Le sourire d'un vestige glaciaire : l'histoire centenaire et la protection technologique des salamandres de Taïwan"
-description: "Dans les profondeurs des montagnes de Taïwan, cinq espèces endémiques de salamandres portent en silence la mémoire de l'ère glaciaire. Elles sont des indicateurs des écosystèmes alpins, mais aussi le récit d'un siècle d'explorations scientifiques, de rectifications taxonomiques et de sacrifices. En 2025, une percée dans les techniques d'éclosion artificielle offre un nouvel espoir à ces « esprits souriants des hautes montagnes »."
+title: "Le sourire des vestiges de l'ère glaciaire : l'histoire centenaire des salamandres de Taiwan et la voie de leur protection technologique"
+description: "En 1919, le chercheur japonais Chu Nan-jen-po a collecté un amphibien jamais vu auparavant à Alishan. Taiwan compte cinq espèces endémiques de salamandres ; elles habitent les sources de ruisseaux à plus de 2000 mètres d'altitude, constituant la limite méridionale de la répartition mondiale du genre Hynobius. En 2016, le docteur Lai Jun-xiang est décédé en tombant d'une falaise lors d'une enquête au pic nord de Qilai. À partir de 2023, l'équipe du professeur Chu You-ting de l'Université nationale de Taiwan collabore avec Taiwan Mobile pour l'incubation artificielle ; le taux d'éclosion de la salamandre de Guanwu atteint 95 %. En janvier 2025, le bureau du parc national de Shei-Pa a annoncé que l'identité de deux de ces espèces avait été confondue pendant un siècle."
 date: 2026-04-26
-author: 'idlccp1984'
-category: Nature
+category: 'Nature'
 tags:
   [
-    salamandres de Taïwan,
-    vestiges glaciaires,
-    espèces endémiques de Taïwan,
-    esprits souriants des hautes montagnes,
-    Lü Guangyang,
-    Lai Chunxiang,
-    Zhu Youtian,
-    éclosion artificielle,
-    conservation écologique,
-    changement climatique,
-    Parc national de Shepao,
-    Taiwan Mobile,
-    Université nationale de Taïwan,
+    'salamandre',
+    "vestige de l'ère glaciaire",
+    'espèce endémique de Taiwan',
+    'esprit des hautes montagnes au sourire',
+    'Lu Guang-yang',
+    'Lai Jun-xiang',
+    'Chu You-ting',
+    'incubation artificielle',
+    'conservation écologique',
+    'changement climatique',
+    'parc national de Shei-Pa',
+    'Taiwan Mobile',
+    'Université nationale de Taiwan',
   ]
-readingTime: 15
+subcategory: '野生動物'
+author: 'idlccp1984'
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Nature/台灣山椒魚.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Nature/台灣山椒魚.md'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:f7dcaba73d149276'
 sourceBodyHash: 'sha256:af337db2aac9897d'
-translatedAt: 2026-05-01T20:54:17+08:00
-featured: false
+translatedAt: '2026-12-05T23:19:55.940495+00:00'
 ---
 
 > **Aperçu en 30 secondes :** L'île subtropicale de Taïwan abrite cinq espèces de salamandres, vestiges de l'ère glaciaire. Elles survivent en silence dans les sources de ruisseaux alpins au-dessus de 2 000 mètres d'altitude, leurs yeux ronds et les courbes relevées de leur bouche leur valant le surnom de « sourire ». De la confusion taxonomique d'il y a un siècle aux décennies de recherches acharnées des scientifiques, en passant par le sacrifice ultime de certains d'entre eux, l'histoire des salamandres de Taïwan est un miracle écologique et une réflexion profonde sur la coexistence entre l'humanité et la nature. En 2025, Taiwan Mobile et l'équipe du professeur Zhu Youtian de l'Université nationale de Taïwan ont réussi l'éclosion artificielle, ouvrant une lueur d'espoir pour l'avenir de ces esprits des hautes montagnes.
