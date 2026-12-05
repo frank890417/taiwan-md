@@ -1,37 +1,39 @@
 ---
-title: '뤼관웨이: 의사 면허를 땄지만 흰 가운을 입지 않은 그는 사람을 살리는 일보다 증명하기 더 어려운 일에 걸었다'
-description: "그는 의사 면허를 땄지만 흰 가운을 입지 않았고, 팡신저우의 쥔이 교육 플랫폼을 이어받아 온라인 자기주도학습으로 타이완의 교육 격차를 메우려 했다. 그러나 전 세계 연구는 거의 한쪽을 가리킨다. 이런 도구는 애초에 부족하지 않은 아이들에게 가장 도움이 된다는 것이다. 12년이 지난 지금, 그가 건 일은 여전히 성공했다는 독립적 증거가 없다. 그리고 그가 '증명할 수 없음'을 대하는 방식은 그가 무엇을 포기했는가보다 더 기억할 만하다."
+title: '뤼관웨이: 의사 면허를 취득했지만 백의를 입지 않은 그는, 사람을 구하는 것보다 증명하기 어려운 일에 도박을 걸었다'
+description: "2012년, 타이완대학교 의학과 7학년이었던 뤼관웨이는 윈린 분원에서 실습하던 중, 보호자가 병이 나 대신 진료를 동행해달라고 부탁한 조카뻘의 어린 소녀를 만났다. 그는 스스로에게 질문했다. '만약 내가 저 아이라면, 타이완대학교 의학과에 합격할 수 있을까?' 2013년 그는 의사 면허를 취득했지만 레지던트 수련 과정은 거치지 않았고, 대신 팡신저우가 수술 전 '최소 10년'을 약속하며 맡긴 균일교육플랫폼(Junyi Education Platform)을 이어받았다. 12년 후, 이 플랫폼은 528만 개의 등록 계정을 확보했으나, 전 세계적인 연구 결과는 거의 일치된 의견을 보인다. 온라인 자학은 원래 장비와 돌봄이 부족하지 않은 아이들에게 가장 큰 도움이 된다는 것이며, 그가 이 상황을 역전시켰음을 증명할 수 있는 독립적인 대조 연구 또한 존재하지 않는다."
 date: 2026-04-05
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '教育與社會'
 tags:
   [
     '교육',
-    '쥔이 교육 플랫폼',
+    '균일교육플랫폼',
     '온라인 학습',
-    '교육 기술',
+    '에듀테크',
     '사회적 기업',
-    '농산어촌 교육',
+    '벽지 교육',
     'AI 교육',
     '교육 평등',
     '팡신저우',
   ]
-readingTime: 18
+subcategory: '教育與社會'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-14
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-06-17T01:18:25+08:00'
+readingTime: 18
+researchReport: 'reports/research/2026-06/呂冠緯.md'
 image: '/article-images/people/lu-guan-wei-portrait-2020.webp'
 imageCredit: '總統府 / 攝影 Mori'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chairman_of_Junyi_Academy_Kuan-wei_Lu_20201123.jpg'
+relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/呂冠緯.md'
+sourceCommitSha: 'd6420fe005'
+sourceContentHash: 'sha256:31321e2281658622'
+sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
+translatedAt: '2026-12-05T07:27:24.632102+00:00'
 ---
 
 # 뤼관웨이: 의사 면허를 땄지만 흰 가운을 입지 않은 그는 사람을 살리는 일보다 증명하기 더 어려운 일에 걸었다

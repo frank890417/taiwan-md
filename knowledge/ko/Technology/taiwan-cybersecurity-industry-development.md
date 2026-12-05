@@ -1,9 +1,10 @@
 ---
-title: '타이완 자산산업 발전'
-description: '정부 정책에서 민간 혁신까지, 타이완이 전 세계 네트워크 위협 속에서 완전한 정보 보안 산업 생태계를 구축하는 방법'
+title: '대만 사이버 보안 산업 발전'
+description: '2001년 행정원 국가정보통신안보회의가 설립된 것은 대만 사이버 보안 체계의 시작점이었습니다. 태동기, 기반 시설 구축기, 급속 성장기, 전문화기, 산업 통합기, 그리고 지능형 전환기에 이르는 6단계를 거치며, 대만은 정책 유도, 민간 혁신, 학술적 지원이 어우러진 생태계를 형성했습니다. 트렌드 마이크로(Trend Micro)의 글로벌 전략부터 오의지혜(Aoyee Intelligence)의 AI 보안 혁신에 이르기까지 국제 시장에서 중요한 위치를 차지하고 있습니다. 하지만 인력 부족, 기초 연구 미흡, 국내 시장 규모의 한계는 여전히 산업 업그레이드를 가로막는 핵심 병목 현상으로 남아 있습니다.'
 date: 2026-03-19
 category: 'Technology'
-tags: ['자산산업', '네트워크 보안', '디지털 발전', '자산정책', '기술 혁신']
+tags:
+  ['사이버 보안 산업', '네트워크 보안', '디지털 발전', '보안 정책', '기술 혁신']
 subcategory: '數位與網路'
 author: 'Taiwan.md'
 featured: true
@@ -14,10 +15,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-11-17T16:53:09.552435+00:00'
+translatedAt: '2026-12-05T06:08:21.776293+00:00'
 ---
 
 # 타이완 자산산업 발전
