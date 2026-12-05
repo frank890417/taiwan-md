@@ -1,13 +1,13 @@
 ---
-title: "Cinéma taïwanais : la voix à côté de l'écran, et l'histoire d'un cinéma mort, puis ressuscité"
-description: 'En 1930, un benshi improvisait en taïwanais les films muets ; 90 ans plus tard, *Cape No. 7* fait résonner cinq langues sur un même écran. Entre les deux, le cinéma en taïwanais, jadis 3e producteur mondial, est étouffé et le Nouveau Cinéma primé à Venise pendant que le box-office national tombe à 0,36 %. Pas une ligne du pire au meilleur : une histoire sans cesse déclarée morte, puis ressuscitée.'
+title: "Le cinéma national taïwanais : l'homme qui parle à côté de l'écran, et une histoire du cinéma qui meurt et revit"
+description: "En 1930, dans les salles de cinéma, les personnages à l'écran ne parlent pas ; le benshi à côté de l'écran improvise les dialogues en taïwanais pour les films muets. Pendant quatre-vingt-dix ans, le cinéma taïwanais a été déclaré mort au moins trois fois : le cinéma en taïwanais fut le troisième producteur mondial de films de fiction, mais sur plus de mille œuvres, il en subsiste moins d'un cinquième ; au moment où le Nouveau Cinéma taïwanais remportait le Lion d'or à Venise, la part de marché locale chutait à 0,36 % en 2003 ; ce n'est qu'en 2008, avec « Cape No. 7 », que le mandarin, le taïwanais, le japonais, l'anglais et le paiwan reviennent ensemble sur les écrans, générant NT$530 millions de recettes. Le cinéma national n'est pas une ligne droite du mauvais au bon, c'est une histoire qui se fait étrangler et revivre à maintes reprises."
 date: 2026-03-23
 category: 'Art'
 tags:
   [
-    'cinéma',
-    'films en taïwanais',
-    'Nouveau Cinéma taïwanais',
+    'Film',
+    'Films en taïwanais',
+    'Nouveau cinéma taïwanais',
     'Hou Hsiao-hsien',
     'Edward Yang',
     'Tsai Ming-liang',
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-19T02:59:35.058163+00:00'
+translatedAt: '2026-12-05T11:52:57.254708+00:00'
 ---
 
 # Cinéma taïwanais : la voix à côté de l'écran, et l'histoire d'un cinéma mort, puis ressuscité

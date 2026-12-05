@@ -1,16 +1,16 @@
 ---
-title: 'La facture : ce papier de 1951 qui a transformé le peuple entier en agents du fisc'
-description: "Le 1er janvier 1951, Ren Xianqun, directeur du Département des finances, a imprimé des numéros de loterie sur les reçus, faisant du désir de gain des consommateurs le gardien de la conformité fiscale des commerçants, augmentant les recettes de la taxe sur les affaires de 75 % en un an. Plus de soixante-dix ans plus tard, ce système a survécu à son inventeur et au régime autoritaire qui l'a vu naître — jusqu'à ce qu'un scandale de code informatique en 2024 ne pose pour la première fois la question : pourquoi ce système mérite-t-il encore notre confiance ?"
+title: 'Factures : ce papier de 1951 qui a transformé chaque citoyen en inspecteur fiscal'
+description: "Tirée tous les deux mois, avec la possibilité de gagner NT$200 si les trois derniers chiffres correspondent, cette feuille est à la fois un reçu, un ticket de loterie et un rapport destiné à l'État. Fin 1950, le directeur du département des finances Ren Hsien-chun a élaboré deux mesures qui ont été mises en œuvre le jour de l'An 1951, incitant les consommateurs à réclamer leurs factures auprès des commerçants pour participer au tirage, ce qui a augmenté les recettes de la taxe sur le chiffre d'affaires de 75 % en un an. Après le passage à la taxe sur la valeur ajoutée en 1986, elle est devenue une preuve permettant aux entreprises de vérifier les chaînes de transactions. Le concepteur a été emprisonné en 1955 pour avoir caché des informations sur des bandits et n'a vu sa condamnation annulée qu'en 2019 ; le système, lui, n'a jamais cessé depuis 75 ans, jusqu'à ce que le tirage de l'arbre à points numériques en 2024 soit révélé comme utilisant un système de pondération pour augmenter artificiellement les taux de gain."
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Économie',
-    'Facture unifiée',
+    'Facture unique',
     'Système fiscal',
-    'Ren Xianqun',
+    'Ren Hsien-chun',
     'Gouvernance numérique',
-    'Intérêt public',
+    'Bien public',
   ]
 subcategory: '財政與稅制'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-19T03:33:02.792525+00:00'
+translatedAt: '2026-12-05T12:23:46.240013+00:00'
 ---
 
 # La facture : ce papier de 1951 qui a transformé le peuple entier en agents du fisc
