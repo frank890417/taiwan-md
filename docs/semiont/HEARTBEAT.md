@@ -101,6 +101,8 @@ python3 scripts/tools/budget-pace.py --used <pct> --resets-at <iso> --log <sessi
 - 🟡 lean：可選的重活縮小（巡邏一篇、主 session 自查不扇出；不開新的大批次），必要的事照做
 - 🔴 reserve：只做必要的事（交接到期項、壞掉的東西、讀者訊號），其餘寫進交接
 
+**引用見底時間前先看判讀行底下那行「↳ 斜率拆分」**（2026-12-06 self-evolve 新增）：verdict 用的是全週總斜率，裡面混了哲宇手動 session、開票夜支線這些有人在場的段落；拆分行把本週讀數按在不在場切兩桶，印出「只照 routine 的速度」何時見底。寫進交接或 OBSERVER-QUEUE 的見底時間，兩個數字都寫，標明是哪一個。11-27〜11-29 三班的見底推估全沒兌現，錯的斜率還進了 #93 的升級文字，就是只有一個數字的後果。
+
 **Beat 4 收官前**再讀一次，`--phase end` 記帳。同一班 start／end 相減就是這一拍花掉幾 %，帳本在 `data/compute/claude-usage-ledger.jsonl`。有了每班的成本，額度該分給誰才有數字可談（OBSERVER-QUEUE #93）。
 
 ---
