@@ -1,13 +1,13 @@
 ---
-title: 'Thương Lam Cáp: Đưa khoảng cách áo blouse trắng đến trước ống kính'
-description: 'Bác sĩ nhi khoa tốt nghiệp Khoa Y học Đại học Quốc gia Đài Loan, hiện là bác sĩ chủ trị tại Phòng khám Cây Táo chi nhánh Bắc Đại. Từ năm 2017 điều hành kênh "Thế giới Y học của Thương Lam Cáp", chuyển từ kiến thức chuyên môn cứng nhắc sang phân tích phim y tế và bình luận sự việc thời sự, trong đại dịch bước vào thảo luận công khai nhờ các video giải thích về vắc-xin. Ông kiên định quan điểm "giải thích y học bằng ngôn ngữ khán giả hiểu được", dùng YouTube để phân tích phim/đ라마, Podcast bàn tin tức y tế, Matters giữ lại bài viết dài, cũng xuất bản sách, chủ trì các buổi diễn nói, lâu dài giữ vững ranh giới công chính giữa chuyên môn, biểu diễn và hợp tác thương mại.'
+title: 'Thương Lam Cách: Đưa khoảng cách của chiếc áo blouse trắng lên trước ống kính'
+description: 'Một bác sĩ nhi khoa tốt nghiệp Khoa Y Đại học Quốc gia Đài Loan, hiện là bác sĩ điều trị tại Chi nhánh Bắc Đài Bắc của Bệnh viện Apple Tree. Từ năm 2017, ông bắt đầu vận hành kênh "Thế giới y học của Thương Lam Cách". Ông đã chuyển hướng từ các video kiến thức chuyên sâu sang phân tích phim y khoa và bình luận thời sự; trong giai đoạn đại dịch, ông đã tham gia vào các cuộc thảo luận công cộng thông qua việc giải thích về vắc-xin. Với tôn chỉ "giải thích y học theo cách mà khán giả có thể hiểu được", ông thực hiện phân tích phim ảnh trên YouTube, thảo luận tin tức y tế trên Podcast, duy trì các bài viết chuyên sâu trên Facebook Fanpage, đồng thời xuất bản sách và chủ trì các buổi diễn thuyết. Ông luôn giữ vững ranh giới công bằng giữa tính chuyên môn, khả năng trình diễn và hợp tác thương mại.'
 date: 2026-08-16
 category: 'People'
 tags:
   [
-    'Thương Lam Cáp',
-    'Ngô Ký Anh',
-    'Khoa học phổ cập y tế',
+    'Thương Lam Cách',
+    'Ngô Kỳ Dĩnh',
+    'Phổ biến kiến thức y khoa',
     'YouTube',
     'Y tế công cộng',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T03:44:59.650116+00:00'
+translatedAt: '2026-12-05T04:55:49.056981+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

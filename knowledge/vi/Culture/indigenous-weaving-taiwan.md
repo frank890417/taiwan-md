@@ -1,15 +1,15 @@
 ---
-title: 'Văn hóa dệt thổ cẩm của các dân tộc bản địa Đài Loan: Dệt ký ức gia đình lên cơ thể'
-description: 'Từ sợi cây gai dầu Thái Nhã, trang phục trăm năm của người Xa Hạ đến kỹ thuật dệt xen kẽ của người Bê Nam, bài viết lý giải cách thức nghề dệt kết nối sinh mệnh phụ nữ, dòng tộc, bản sắc dân tộc, trật tự nghi lễ và sự hồi sinh văn hóa đương đại; đồng thời xem xét trách nhiệm và giới hạn của bảo tàng, truyền thống bộ lạc và hệ thống tài sản văn hóa trong việc lưu giữ kỹ thuật truyền thống.'
+title: 'Văn hóa dệt vải của các dân tộc bản địa Đài Loan: Dệt lại ký ức gia đình lên thân mình'
+description: 'Từ việc trồng, tước sợi, se chỉ đến nhuộm màu cây gai dầu của người Atayal đều đòi hỏi thời gian và ký ức trong từng bước thực hiện. Để chuẩn bị cho đại lễ mười năm tại đèo Basda, các nữ thợ dệt Saisiyat ở Miêu Lật đã dành ba năm để học lại kỹ thuật vốn đã bị gián đoạn và tái chế mười bộ trang phục sau khi đối chiếu với những chiếc áo dài được lưu giữ trong bảo tàng từ gần một thế kỷ trước. Người dân tộc Puyuma sử dụng kỹ thuật dệt kẹp và hoa văn hình thoi để thể hiện trật tự bản sắc, và đã được đăng ký là nghề thủ công truyền thống của huyện Đài Đông vào năm 2024. Từ vòng đời của người phụ nữ, các quy phạm gaga cho đến việc lưu trữ trong bảo tàng và sự truyền dạy trong bộ lạc, câu hỏi về việc những tấm vải này được bảo tồn như thế nào và ai là người quyết định cách thức truyền thừa vẫn luôn là một vấn đề tiếp diễn.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
     'Dân tộc bản địa',
-    'Dệt may',
-    'Thủ công mỹ nghệ truyền thống',
+    'Dệt vải',
+    'Thủ công truyền thống',
     'Trang phục',
-    'Hồi sinh văn hóa',
+    'Phục hưng văn hóa',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:24:13.657321+00:00'
+translatedAt: '2026-12-05T05:00:43.391150+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Nghề dệt của các dân tộc bản địa Đài Loan không chỉ là việc thêm một hoa văn đẹp lên bề mặt vải, mà là việc dệt vật liệu, cơ thể, dòng tộc và trật tự địa phương vào cuộc sống. Người Thái Nhã lấy cây gai dầu làm nguyên liệu chính; từ trồng trọt, tách sợi, chải sợi, xoắn sợi, nhuộm màu đến dệt toàn bộ khung cửi, mỗi công đoạn đều cần thời gian và ký ức. Các thợ dệt người Xa Hạ đã dành ba năm để học lại kỹ thuật vốn bị gián đoạn, nhằm làm trang phục lễ hội cho gia đình dựa trên các hiện vật được bảo tàng thu thập cách đây gần một trăm năm. Nghề dệt của người Bê Nam thể hiện thẩm mỹ và quan hệ xã hội thông qua kỹ thuật dệt xen kẽ (夾織 - _jiāzhī_) và hoa văn hình thoi, cùng với trật tự thân phận trong trang phục. Những câu chuyện này đều chỉ ra rằng nghề dệt không chỉ là một thủ công, mà còn là ngôn ngữ, quan hệ họ hàng, giới tính, nghi lễ và tri thức về đất đai. Sự hồi sinh ngày nay không chỉ là làm lại những bộ quần áo cổ xưa, mà là để bộ lạc tự quyết định kiến thức nào có thể được truyền, cách thức truyền đạt, và truyền cho ai.
