@@ -341,9 +341,6 @@ const subcategories = Object.entries(subcatCounts)
   .sort((a, b) => b[1] - a[1])
   .map(([name, count]) => ({ name, count }));
 
-// Serialize for client-side JS
-const termsJSON = JSON.stringify(terms);
-
 // Client-side strings (filter toggle, result count, expand toggle, fork popup).
 const ui = {
   filter: tt('filter.toggle'),
@@ -828,8 +825,7 @@ const mandarinArticleHref = isZh
   </main>
 </Layout>
 
-<script define:vars={{ termsJSON, ui }}>
-  const terms = JSON.parse(termsJSON);
+<script define:vars={{ ui }}>
   const grid = document.getElementById('terms-grid');
   const noResults = document.getElementById('no-results');
   const searchInput = document.getElementById('term-search');
