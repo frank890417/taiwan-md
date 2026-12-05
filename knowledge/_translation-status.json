@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T21:34:23+08:00",
-    "zhCommitHead": "99bb6f4bc6",
+    "lastUpdated": "2026-12-05T22:00:08+08:00",
+    "zhCommitHead": "b210038761",
     "totalZh": 1206,
     "activeLanguages": [
       "en",
@@ -68,9 +68,9 @@
       },
       "id": {
         "total_zh": 1206,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 8,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 5,
         "orphan": 0
       },
@@ -100,9 +100,9 @@
       },
       "ru": {
         "total_zh": 1206,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 4,
-        "metadata_stale": 21,
+        "metadata_stale": 20,
         "missing": 5,
         "orphan": 0
       },
@@ -58134,20 +58134,18 @@
         "id": {
           "path": "id/Lifestyle/taiwan-street-trees.md",
           "translatedFrom": "Lifestyle/台灣行道樹.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:7bab938a85015557",
           "sourceBodyHash": "sha256:800ceb548d451acd",
-          "translatedAt": "2026-09-26T05:40:26.285983+00:00",
+          "translatedAt": "2026-12-05T13:26:22.590668+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 98127,
+          "bytes": 104686,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-street-trees.md",
@@ -108508,20 +108506,18 @@
         "ru": {
           "path": "ru/People/che-yu-wu.md",
           "translatedFrom": "People/吳哲宇.md",
-          "sourceCommitSha": "22108ed2",
+          "sourceCommitSha": "2bed706fb1",
           "sourceContentHash": "sha256:0e292f506d0cb8f2",
           "sourceBodyHash": "sha256:d5006d749a563353",
-          "translatedAt": "2026-09-10T12:00:00+08:00",
+          "translatedAt": "2026-12-05T13:47:00.888370+00:00",
           "translationLastCommit": "80bf9131",
           "translationLastModified": "2026-11-16T20:26:30+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 99501,
+          "bytes": 88437,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/che-yu-wu.md",
@@ -169718,8 +169714,8 @@
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
           "translatedAt": "2026-12-05T11:50:56.727566+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "b2100387",
+          "translationLastModified": "2026-12-05T21:34:23+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 68787,
@@ -241346,11 +241342,11 @@
           "sourceContentHash": "sha256:568c29d1e1668c32",
           "sourceBodyHash": "sha256:ad0f6df167e4338c",
           "translatedAt": "2026-12-05T13:25:54.971807+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "b2100387",
+          "translationLastModified": "2026-12-05T21:34:23+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 57810,
+          "bytes": 57812,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
