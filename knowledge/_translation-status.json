@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T01:09:27+08:00",
-    "zhCommitHead": "ee87a6bf86",
+    "lastUpdated": "2026-12-06T01:12:10+08:00",
+    "zhCommitHead": "eb605ea34f",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -52,9 +52,9 @@
       },
       "fr": {
         "total_zh": 1210,
-        "fresh": 1168,
+        "fresh": 1169,
         "stale": 7,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 9,
         "orphan": 0
       },
@@ -68,9 +68,9 @@
       },
       "id": {
         "total_zh": 1210,
-        "fresh": 1166,
+        "fresh": 1167,
         "stale": 10,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 9,
         "orphan": 0
       },
@@ -3594,8 +3594,8 @@
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
           "translatedAt": "2026-12-05T15:36:59.186832+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "eb605ea3",
+          "translationLastModified": "2026-12-06T01:09:27+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 37037,
@@ -57654,20 +57654,18 @@
         "id": {
           "path": "id/Lifestyle/taiwan-bus-system.md",
           "translatedFrom": "Lifestyle/台灣的公車系統.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:7d3802fe03c60e03",
           "sourceBodyHash": "sha256:24a950fc8509e96a",
-          "translatedAt": "2026-10-13T22:42:03.674182+00:00",
+          "translatedAt": "2026-12-05T17:11:43.462679+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
           "footnoteDefs": 39,
-          "bytes": 62264,
+          "bytes": 62400,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-bus-system.md",
@@ -72044,11 +72042,11 @@
           "sourceContentHash": "sha256:0989f07af63c2d2b",
           "sourceBodyHash": "sha256:911bf6acff0d4788",
           "translatedAt": "2026-12-05T17:04:45.101767+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "eb605ea3",
+          "translationLastModified": "2026-12-06T01:09:27+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25271,
+          "bytes": 25273,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -136926,8 +136924,8 @@
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
           "translatedAt": "2026-12-05T16:29:54.317990+00:00",
-          "translationLastCommit": "acb61024",
-          "translationLastModified": "2026-11-27T09:01:49+08:00",
+          "translationLastCommit": "eb605ea3",
+          "translationLastModified": "2026-12-06T01:09:27+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 31891,
@@ -231662,20 +231660,18 @@
         "fr": {
           "path": "fr/Culture/taiwan-baseball-culture.md",
           "translatedFrom": "Culture/台灣棒球文化.md",
-          "sourceCommitSha": "25b97c085",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
-          "translatedAt": "2026-09-25T16:58:23+08:00",
+          "translatedAt": "2026-12-05T17:09:53.277489+00:00",
           "translationLastCommit": "e4a632e3",
           "translationLastModified": "2026-09-25T19:47:04+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 17045,
+          "bytes": 17608,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-baseball-culture.md",

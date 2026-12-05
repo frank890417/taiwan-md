@@ -1,30 +1,30 @@
 ---
-title: '타이완 야구 문화'
-description: '홍엽 소년야구의 전설에서 중화직업야구의 눈땀까지——야구는 어떻게 타이완의 "국구(國球)"가 되었는가'
+title: '대만 야구 문화'
+description: "1968년 8월 25일, 타이둥현 옌핑향 홍예 초등학교의 부눈족 아이들이 직접 만든 나무 방망이를 들고 일본 소년 야구 스타팀을 7:0으로 격파하며 대만 야구의 황금기를 열었습니다. 1969년 진룽 소년 야구팀의 세계 대회 우승부터 1990년 프로야구 원년 개막, 승부조작 스캔들의 침체기, 그리고 왕젠민이 메이저리그에서 2년 연속 19승을 거둔 순간에 이르기까지, 미국에서 유래한 이 스포츠는 대만 사람들의 공동 기억과 정체성을 담아내며 2000년부터 공식적으로 '국구(國球)'라 불리고 있습니다."
 date: 2026-03-18
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '運動文化'
 tags:
   [
     '야구',
-    '중화직업야구',
-    '홍엽 소년야구',
+    'CPBL',
+    '홍예 소년 야구',
     '국구',
-    '체육',
+    '스포츠',
     '왕젠민',
     '오타니 쇼헤이 효과',
   ]
+subcategory: '運動文化'
+author: 'Taiwan.md Contributors'
+difficulty: 'beginner'
 readingTime: 10
+featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-27T00:56:39+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-05T17:04:56.745628+00:00'
 ---
 
 # 타이완 야구 문화

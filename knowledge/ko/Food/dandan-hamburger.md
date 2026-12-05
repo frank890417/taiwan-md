@@ -1,9 +1,9 @@
 ---
-title: '단단버거: 한 그릇의 면선羹(면사골)과 북상하지 않은 패스트푸드 브랜드'
-description: '1984년 가오슝시 전진구에서 시작된 단단버거는 햄버거, 튀긴 치킨, 감자튀김, 면선羹, 스로우저우(살코미죽)를 동일한 메뉴에 담았다. 브랜드는 장기간 가오슝, 타이난, 핑둥에 집중하여 남부 한정성을 매장 분포에서 독자가 이를 이해하는 방식으로 전환시켰다. 공개 자료는 기점과 메뉴를 설명할 수 있지만, 북상하지 않은 이유에 대한 단일 공식 답변은 제공하지 않는다.'
+title: '단단 버거: 미엔시엔겅 한 그릇, 그리고 북상하지 않는 패스트푸드 브랜드'
+description: "1984년 단단 버거가 가오슝 전진구 치셴 2로에 첫 매장을 열었을 때, 같은 해 맥도날드가 대만에 진출했다. 40년 동안 이곳의 메뉴판에는 햄버거, 치킨, 감자튀김과 함께 미엔시엔겅(면선갱), 고기죽, 미고가 공존해 왔으며, 매장은 가오슝, 타이난, 핑둥 지역에 집중되어 있다. 2008년 38개, 2019년 초 43개라는 매장 수는 각각의 시점이 존재하지만, '왜 북상하지 않는가'에 대해서는 여전히 공식적인 답변이 없다. 여기에는 확인 가능한 주소, 메뉴, 연도를 명확히 기록하였으며, 찾을 수 없는 답은 그 자리에 남겨두었다."
 date: 2026-08-22
 category: 'Food'
-tags: ['단단버거', '가오슝', '남부 패스트푸드', '면선羹', '대만 간식']
+tags: ['단단 버거', '가오슝', '남부 패스트푸드', '미엔시엔겅', '대만 간식']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -22,10 +22,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-09T22:08:55+08:00'
+translatedAt: '2026-12-05T16:30:20.563490+00:00'
 ---
 
 # 단단버거: 한 그릇의 면선羹(면사골)과 북상하지 않은 패스트푸드 브랜드
