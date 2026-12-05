@@ -1,35 +1,37 @@
 ---
-title: '국정 공휴일: “출근하지 않아도 되는 날”로 쓴 타이완사'
-description: '중화민국(ROC)의 첫 법정 국정 공휴일은 쌍십절도, 원단도 아니라 1997년의 2·28이었다. 일본 통치기 6월 17일의 “치정기념일”에서 2025년 입법원에서 격론이 벌어진 “광복 vs 종전”까지, 달력의 모든 빨간 글자는 어떤 정권이 타이완이 무엇을 기념해야 하는지, 누구에게 속하는지를 답한 흔적이다. 그러나 휴일은 결코 국민국가의 문제만이 아니었다. 그것은 동시에 노동자가 쉬어야 하는가의 문제이기도 하다.'
+title: "공휴일: '쉬는 날'로 써 내려간 대만사"
+description: '중화민국 최초의 법정 공휴일은 쌍십절도,元旦(신정)도 아닌 1997년에야 휴무가 지정된 2·28 기념일이다. 일제강점기 6월 17일의 시정기념일이 대만민중당에 의해 치정기념일로 개명된 사건부터, 2025년 입법원에서 《기념일 및 절일 실시 조례》가 삼독(三讀) 통과되며 촉발된 광복절과 종전 기념일을 둘러싼 사관 논쟁까지, 달력 위의 모든 빨간 글씨는 특정 정권이 대만이 무엇을 기념해야 하는지, 그리고 누구의 것인지를 답하는 과정이다. 또한 휴일은 노동권 문제와도 직결되며, 약 22만 명의 가사 이주 노동자들은 《노동기준법》조차 적용받지 못하고 있다.'
 date: 2026-06-19
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '制度與政策'
 tags:
   [
-    '국정 공휴일',
-    '기념일 및 명절 실시 조례',
+    '공휴일',
+    '기념일 및 절일 실시 조례',
     '2·28',
     '광복절',
     '노동권',
-    '전환기 정의',
-    '국민 정체성',
-    '일례일휴',
+    '이행기 정의',
+    '국가 정체성',
+    '주 5일제(일례일휴)',
   ]
+subcategory: '制度與政策'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 18
+featured: false
 lastVerified: 2026-06-19
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/國定假日.md'
+image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
+imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
+relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-06-20T00:37:14+08:00'
-image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
-imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
-difficulty: 'intermediate'
+translatedAt: '2026-12-05T10:46:27.356075+00:00'
 ---
 
 # 국정 공휴일: “출근하지 않아도 되는 날”로 쓴 타이완사
