@@ -2,9 +2,7 @@
 title: 'Reforma judicial de Taiwan e o sistema de prisão preventiva'
 description: 'Desde a sua introdução em 1997 até a expansão em abril de 2026 para incluir condução sob efeito de álcool com resultado morte ou lesão e exploração sexual de crianças e adolescentes, a prisão preventiva em Taiwan percorreu 29 anos. Ao mesmo tempo em que se amplia a proteção das vítimas, a linha de base da presunção de inocência recua: isso é progresso ou um compromisso estrutural?'
 date: 2026-04-17
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '司法與人權'
 tags:
   [
     'Reforma judicial',
@@ -16,17 +14,19 @@ tags:
     'Fundação para a Reforma Judicial',
     'Reforma judicial de 2026',
   ]
-readingTime: 12
+subcategory: '司法與人權'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-17
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-07-25T10:53:20+08:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:34:49.458595+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 17 de abril de 2026, o Yuan Legislativo aprovou em terceira leitura a emenda ao _Código de Processo Penal_, incluindo **condução sob efeito de álcool com resultado morte ou lesão** e **exploração sexual de crianças e adolescentes** no âmbito da prisão preventiva. Quando esse instituto foi introduzido em 1997, era um "último recurso", limitado a alguns crimes graves; 29 anos depois, tornou-se gradualmente uma ferramenta rotineira. A força motriz da expansão vem do aumento dos casos de exploração sexual de crianças e adolescentes, que saltaram de 1.213 em 2019 para 3.354 em 2023[^11]; as vozes contrárias alertam que isso pode corroer a base constitucional da presunção de inocência[^8]. Em 2025, no mesmo período, o Yuan Legislativo também alterou a _Lei de Organização dos Tribunais_ para permitir que as vítimas solicitem acesso às opiniões de deliberação dos juízes. O centro de gravidade do sistema judicial está se deslocando silenciosamente da "garantia processual do agressor" para o "direito à informação da vítima"[^5].
@@ -43,26 +43,26 @@ Essas duas emendas, noticiadas no mesmo dia, dificultaram a leitura imediata de 
 
 Este artigo tenta responder: o que é a prisão preventiva? Por que a emenda de 2026 foi feita assim? Que preço se paga com essa mudança?
 
-## De 1997 a 2026: 29 anos de prisão preventiva
+## De 1997 a 2026: os 29 anos da prisão preventiva
 
-### Originalmente, um "meio excepcional"
+### Originalmente um "meio extraordinário"
 
-O sistema de prisão preventiva de Taiwan foi inserido na emenda de 19 de dezembro de 1997 ao _Código de Processo Penal_ (novo artigo 101-1)[^6]. Na época, a justificativa legislativa era clara: a finalidade da prisão é garantir o processo penal (evitar fuga, conluio ou destruição de provas), não punir o réu antecipadamente.
+O sistema de prisão preventiva em Taiwan foi adicionado com a emenda ao 《Código de Processo Penal》 em 19-12-1997 (inclusão do Artigo 101-A) [^6]. Naquela época, a justificativa legislativa era clara: o propósito da detenção é preservar o processo penal (evitar fuga, colusão de testemunhas ou destruição de provas), e não punir o réu antes de uma sentença.
 
-Contudo, certos crimes (então previstos: violência sexual, sequestro para resgate) apresentam alta probabilidade de reincidência; se o réu retornasse à comunidade, representaria ameaça imediata ao público. A prisão preventiva foi desenhada para esses cenários excepcionais como **último recurso**.
+No entanto, certos crimes (na época, pensados como agressão sexual ou sequestro para resgate) apresentam um alto risco de reincidência; se o réu fosse liberado de volta à comunidade, representaria uma ameaça imediata ao público. A prisão preventiva foi desenhada como um **último recurso** para esses cenários especiais.
 
-Trata-se de um instituto conhecido no _common law_ como _preventive detention_ e no direito alemão como "prisão por probabilidade de reincidência". Ao entrar no _Código de Processo Penal_ taiwanês em 1997, veio acompanhado de condições bastante rigorosas.
+Este é um sistema que no Direito Anglo-Saxão é chamado de "preventive detention" e no Direito Alemão de detenção baseada na possibilidade de reincidência. Quando foi introduzido no Código de Processo Penal de Taiwan em 1997, as condições aplicáveis eram bastante rigorosas.
 
-### Quantas vezes se expandiu em 29 anos?
+### Quantas vezes se expandiu nestes 29 anos?
 
-Nos quase 30 anos seguintes, esse dispositivo passou por seis emendas: 1999, 2002, 2006, 2018, 2020 e 2026[^6]. **Em cada emenda, os crimes incluídos só aumentaram, nunca diminuíram.**
+Nos quase 30 anos seguintes, este artigo passou por cinco emendas: 1999, 2002, 2006, 2020 e, finalmente, 2026 [^6]. **A cada emenda, o número de crimes incluídos apenas aumentou.**
 
-Alguns marcos-chave:
+Alguns marcos fundamentais:
 
-- **17 de dezembro de 2018**: O Yuan Legislativo aprovou em terceira leitura a inclusão de "crimes graves com alta taxa de reincidência, crimes que violam a autonomia corporal ou a autodeterminação sexual, e fraude agravada" no rol da prisão preventiva. O assédio sexual entrou formalmente pela primeira vez[^7].
-- **17 de abril de 2026**: Nova aprovação em terceira leitura, no contexto das emendas à _Lei de Prevenção e Controle da Exploração Sexual de Crianças e Adolescentes_ e à _Lei de Prevenção e Controle dos Danos da Fraude_, incluiu **condução sob efeito de álcool com resultado morte ou lesão** e **exploração sexual de crianças e adolescentes**, além de prever a notificação às autoridades competentes para cancelamento de passaporte de réus foragidos[^2].
+- **17 de dezembro de 2019**: O Legislativo aprovou em terceira leitura uma emenda que incluiu todos os "crimes graves com alta taxa de reincidência, crimes que violam a autonomia corporal ou a autodeterminação sexual e crimes de fraude agravada" como alvos da prisão preventiva. O assédio sexual foi incluído formalmente pela primeira vez, com o texto da emenda publicado em 15 de janeiro de 2020 [^7].
+- **17 de abril de 2026**: Nova aprovação em terceira leitura, acompanhando o contexto das emendas à 《Lei de Prevenção da Exploração Sexual de Crianças e Adolescentes》 e à 《Lei de Prevenção de Riscos de Crimes de Fraude》, incluindo mais amplamente os casos de **causar morte ou ferimentos por condução sob efeito de álcool** e a **exploração sexual de crianças e adolescentes**, além de adicionar o dispositivo que permite ao tribunal notificar as autoridades competentes para cancelar o passaporte de réus em fuga [^2].
 
-Uma cláusula originalmente reservada a "meios excepcionais" cobre hoje cenários como condução sob efeito de álcool, crimes sexuais, fraude, exploração sexual de menores, sequestro de veículos, fabricação e tráfico de drogas, entre outros.
+Este artigo, que originalmente era reservado como um "meio extraordinário", hoje já abrange diversos cenários, como condução sob efeito de álcool, crimes sexuais, fraude, exploração sexual de menores, sequestro de meios de transporte e fabricação e venda de drogas.
 
 ## Por que a emenda de 2026
 
@@ -205,32 +205,32 @@ Da próxima vez que o Yuan Legislativo ampliar novamente esse dispositivo — se
 
 ## Referências
 
-[^1]: [快訊》立院三讀修正刑訴法 擴大預防性羈押納酒駕、兒少性剝削等罪](https://newtalk.tw/news/view/2026-04-17/) — Newtalk 新頭殼, 17 de abril de 2026, notícia em tempo real sobre a aprovação em terceira leitura da emenda ao _Código de Processo Penal_ e os novos crimes incluídos na prisão preventiva.
+[^1]: [Plantão: Legislativo aprova em terceira leitura a alteração da Lei de Processo Penal; expande a detenção preventiva para crimes como direção sob efeito de álcool e exploração sexual de menores](https://newtalk.tw/news/view/2026-04-17/) — Notícia de última hora do Newtalk (新頭殼) de 17 de abril de 2026, reportando o conteúdo das alterações à Lei de Processo Penal aprovadas em terceira leitura pelo Legislativo naquele dia e os novos tipos de crimes incluídos na detenção preventiva.
 
-[^2]: [司法院關於刑事訴訟法修正案的公告](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Comunicado oficial do Yuan Judicial, explicando os três pontos principais da emenda de 2026: cancelamento de passaporte, procedimento de coleta de provas não invasivo, expansão da prisão preventiva.
+[^2]: [Comunicado do Judiciário sobre a proposta de alteração da Lei de Processo Penal](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Comunicado oficial do Judiciário explicando os três pontos principais das alterações à Lei de Processo Penal em 2026: cancelamento de passaportes, procedimentos de coleta de provas não invasivos e expansão da detenção preventiva.
 
-[^3]: [司法院第 216 次院會決議關於預防性羈押擴大範圍](https://udn.com/news/story/7314/8999410) — United Daily News, setembro de 2025, reportagem sobre a posição interna e a justificativa legislativa do Yuan Judicial para a expansão da prisão preventiva.
+[^3]: [Resolução da 216ª Sessão Plenária do Judiciário sobre a expansão do escopo da detenção preventiva](https://udn.com/news/story/7314/8999410) — Reportagem da United Daily News (聯合新聞網) de setembro de 2025, contendo a posição interna e as razões legislativas do Judiciário em relação à expansão da detenção preventiva.
 
-[^5]: [法院組織法修正三讀 被害人得於裁判確定後聲請閱覽評議](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Agência Central de Notícias, 27 de junho de 2025, reportagem detalhada sobre os dois mecanismos da emenda (transmissão escalonada + acesso das vítimas às deliberações) e o embate parlamentar.
+[^5]: [Lei de Organização Judiciária aprovada em terceira leitura; vítimas podem solicitar acesso às deliberações após a sentença ser finalizada](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Reportagem da Central News Agency (中央社) de 27 de junho de 2025, detalhando os dois mecanismos da alteração à Lei de Organização Judiciária (transmissão ao vivo de tribunais por níveis + direito de acesso das vítimas às deliberações) e o embate político no Legislativo.
 
-[^6]: [刑事訴訟法修正歷程（全國法規資料庫）](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Base de Dados Nacional de Leis do Ministério da Justiça, registra o histórico completo de emendas ao _Código de Processo Penal_ desde a introdução da prisão preventiva em 19 de dezembro de 1997.
+[^6]: [Histórico de alterações da Lei de Processo Penal (Base de Dados de Regulamentações Nacionais)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Base de dados de regulamentações nacionais do Ministério da Justiça, contendo o registro completo das alterações à Lei de Processo Penal desde a introdução da detenção preventiva em 19 de dezembro de 1997.
 
-[^7]: [刑訴法三讀 性騷擾納入預防性羈押](https://udn.com/news/story/6656/4232132) — United Daily News, 17 de dezembro de 2018, registro do processo legislativo que incluiu pela primeira vez o assédio sexual no âmbito da prisão preventiva.
+[^7]: [O procedimento de processo penal de nosso país atinge um novo marco na prática dos direitos humanos — Legislativo aprova em terceira leitura as alterações à Lei de Processo Penal relativas aos dois pactos internacionais](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Comunicado do Judiciário de 17 de dezembro de 2019: O Legislativo aprovou em terceira leitura naquele dia a alteração da Lei de Processo Penal, incluindo como alvos da detenção preventiva tipos de crimes com altas taxas de reincidência, crimes que violam a autonomia corporal ou a autodeterminação sexual e crimes de fraude agravada (Artigo 101-1). As cláusulas alteradas foram promulgadas pelo [Decreto Presidencial](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) em 15 de janeiro de 2020.
 
-[^8]: [司改會羈押制度改革七大主張](https://udn.com/news/story/7321/9307969) — United Daily News, seção Jurídico, compilação das críticas sistêmicas e propostas de reforma da Fundação para a Reforma Judicial sobre o sistema de prisão.
+[^8]: [Sete propostas de reforma do sistema de detenção da Comissão de Reforma Judicial](https://udn.com/news/story/7321/9307969) — Coluna 'Frente Jurídica' da United Daily News (聯合新聞網), compilando as críticas sistemáticas e propostas de reforma da Fundação de Reforma Judicial Civil sobre o atual sistema de detenção.
 
-[^9]: [勿以政治玩弄司法，羈押修法應回歸專業](https://www.jrf.org.tw/articles/3021) — Artigo de opinião oficial da Fundação para a Reforma Judicial (agosto de 2025), criticando a base teórica e a motivação da proposta do TPP de eliminar o fundamento "conluio".
+[^9]: [Não use a política para manipular o judiciário; a reforma da lei de detenção deve retornar ao profissionalismo](https://www.jrf.org.tw/articles/3021) — Artigo de opinião oficial da Fundação de Reforma Judicial Civil (agosto de 2025), criticando a base teórica e as motivações legislativas da proposta do grupo parlamentar do Partido Popular para excluir o motivo de 'conluio'.
 
-[^10]: [法務部反對刪除勾串羈押事由](https://news.pts.org.tw/article/766719) — Public Television Service, agosto de 2025, reportagem com a resposta oficial e a argumentação do Ministério da Justiça à proposta do TPP.
+[^10]: [Ministério da Justiça opõe-se à exclusão do motivo de detenção por conluio](https://news.pts.org.tw/article/766719) — Reportagem da PTS News (公視新聞) de agosto de 2025, contendo a resposta oficial e a argumentação do Ministério da Justiça à proposta do grupo parlamentar do Partido Popular.
 
-[^11]: [兒少性剝削案件統計與防治作為](https://www.mohw.gov.tw/cp-16-73177-1.html) — Comunicado do Ministério da Saúde e Bem-Estar, com estatísticas de 2019-2023 sobre exploração sexual de menores e o contexto legislativo das "quatro leis contra a violência sexual".
+[^11]: [Estatísticas de casos de exploração sexual de menores e medidas de prevenção](https://www.mohw.gov.tw/cp-16-73177-1.html) — Comunicado de imprensa do Ministério da Saúde e Bem-Estar Social, contendo dados estatísticos de casos de exploração sexual de menores entre 2019-2023 e o contexto das alterações às 'Quatro Leis de Prevenção da Violência Sexual'.
 
-[^12]: [犯罪被害人保護協會](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Verbete da Wikipédia, resume a história organizacional, volume de casos e o processo de impulso da emenda de 2023 desde a fundação em 1999.
+[^12]: [Associação de Proteção às Vítimas de Crimes](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Entrada da Wikipédia, compilando a história organizacional da associação desde sua fundação em 1999, a escala de seus casos e o processo de promoção das alterações legislativas de 2023.
 
-[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Human Rights Watch, maio de 2023, relatório criticando a praxe de longa detenção no sistema _kōryū_ japonês como violação de padrões internacionais de direitos humanos.
+[^13]: [O sistema de "Justiça de Reféns" do Japão viola direitos](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Relatório da Human Rights Watch de maio de 2023, criticando a prática de detenção prolongada do sistema de "detenção" (koryu) japonês como uma violação dos padrões internacionais de direitos humanos.
 
-[^14]: [從保釋制度到風險評估：美國審前羈押的改革](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Artigo acadêmico da Airiti Library, comparação sistemática da _Lei de Reforma da Fiança_ de 1984 e da reforma de avaliação de risco de Nova York em 2019.
+[^14]: [Da fiança à avaliação de risco: reformas da detenção pré-julgamento nos EUA](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Artigo acadêmico da base de dados de literatura acadêmica Airiti (華藝學術資料庫), comparando sistematicamente a Lei de Reforma da Fiança de 1984 dos EUA com a reforma das ferramentas de avaliação de risco do estado de Nova York em 2019.
 
-[^15]: [德國刑事訴訟法第 116 條的羈押替代處分體系](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de dados chinesa de pesquisa em processo penal, análise da classificação tripartite e da prática das alternativas à prisão preventiva na Alemanha.
+[^15]: [O sistema de medidas alternativas à detenção no Artigo 116 da Lei de Processo Penal Alemã](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de dados de pesquisa sobre a Lei de Processo Penal, analisando as três classificações da detenção preventiva alemã e a prática de medidas alternativas.
 
-[^16]: [2017 司法改革國是會議決議摘要](https://www.president.gov.tw/Page/341) — Dados oficiais da Presidência, compilação das dezenas de resoluções da Conferência Nacional de Reforma Judicial de agosto de 2017 e seu acompanhamento posterior.
+[^16]: [Resumo das resoluções da Conferência Nacional de Reforma Judicial de 2017](https://www.president.gov.tw/Page/341) — Dados oficiais da Presidência, contendo dezenas de resoluções da Conferência Nacional de Reforma Judicial de agosto de 2017 e o status de sua implementação subsequente.

@@ -1,14 +1,14 @@
 ---
 title: 'Desenvolvimento da Indústria de Cibersegurança em Taiwan'
-description: 'Da política governamental à inovação privada, como Taiwan constrói um ecossistema completo de segurança da informação diante das ameaças cibernéticas globais'
+description: 'Em 2001, o Conselho Nacional de Cibersegurança foi estabelecido pelo Executivo, marcando o início do sistema de segurança cibernética de Taiwan. Passando por seis estágios — germinação, infraestrutura, crescimento rápido, profissionalização, integração industrial e transformação inteligente —, Taiwan formou um ecossistema sustentado por diretrizes políticas, inovação privada e apoio acadêmico. Desde a presença global da Trend Micro até a inovação em IA de segurança da Auwi Intelligence, o país ocupa uma posição importante no mercado internacional; contudo, a escassez de talentos, a insuficiência de pesquisa básica e o tamanho limitado do mercado interno ainda são os principais gargalos que restringem a atualização da indústria.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Indústria de cibersegurança',
-    'segurança cibernética',
+    'indústria de cibersegurança',
+    'segurança de rede',
     'desenvolvimento digital',
-    'políticas de cibersegurança',
+    'política de cibersegurança',
     'inovação tecnológica',
   ]
 subcategory: '數位與網路'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-11-17T17:32:38.849214+00:00'
+translatedAt: '2026-12-05T06:09:06.403371+00:00'
 ---
 
 # Desenvolvimento da Indústria de Cibersegurança em Taiwan

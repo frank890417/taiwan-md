@@ -1,32 +1,32 @@
 ---
-title: 'Ornitologia de Formosa: um vice-cônsul britânico, 201 nomes latinos e a montanha que ele não pisou'
-description: 'Em 1861, aos 24 anos, Swinhoe tornou-se o primeiro vice-cônsul britânico em Taiwan. Cinco anos depois, ao partir, deixou um artigo que fez o mundo escrever pela primeira vez as aves de Taiwan em latim. Mas o seu mapa ornitológico era um mapa traçado a partir da linha de costa — no vazio da Cordilheira Central, os povos indígenas já chamavam essas aves nas suas línguas há milénios.'
-date: '2026-04-24'
-author: 'Taiwan.md'
+title: 'Ornitologia de Formosa: um vice-cônsul britânico, 201 nomes latinos e a montanha que ele nunca pisou'
+description: '1863 foi o ano em que as aves de Taiwan foram escritas em latim pela primeira vez. O cônsul britânico em Taiwan, Swinhoe, publicou um artigo no The Ibis registrando sistematicamente 201 espécies de aves, contratou 30 caçadores e 6 preparadores de peles, e abateu todos os pássaros que pôde ao longo da costa; o direito de nomeação nunca esteve em Taiwan. Mas ele nunca pôs os pés na Cordilheira Central, e o faisão-imperial teve de esperar até 1906 para entrar no sistema de nomenclatura a partir de duas penas da cauda no adorno de cabeça de um guia do povo Tsou, enquanto aquelas aves já eram chamadas por seus nomes nas línguas indígenas há milênios.'
+date: 2026-04-24
 category: 'Nature'
-subcategory: '博物學'
 tags:
   [
-    'História natural',
+    'História Natural',
     'Swinhoe',
     'Século XIX',
     'Ornitologia',
-    'História natural colonial',
-    'Faisão-de-ventre-azul',
+    'História Natural Colonial',
+    'Faisão-de-Swinhoe',
     'Gralha-azul-de-Taiwan',
     'Faisão-imperial',
     'Povos indígenas',
     'Sisil',
   ]
+subcategory: '博物學'
+author: 'Taiwan.md'
 readingTime: 10
 featured: false
-lastVerified: '2026-04-24'
+lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959c'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-07-24T20:15:18+08:00'
+translatedAt: '2026-12-05T05:29:02.942594+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Em abril de 1862, uma pele de faisão azul foi trazida por caçadores da montanha até Tamsui.

@@ -1,15 +1,15 @@
 ---
-title: 'Michelin em Taiwan: O Preço e a Redefinição Sob o Brilho das Estrelas'
-description: 'Em 2018, o Michelin chegou a Taiwan; embora fosse um prêmio de reconhecimento internacional, ele redefiniu as regras de sobrevivência da indústria alimentícia — os restaurantes "quase aptos" acabaram sendo os maiores prejudicados.'
+title: 'Michelin em Taiwan: O Custo sob as Estrelas e a Redefinição do Setor'
+description: 'O primeiro guia Michelin de Taipei, lançado em 2018, incluiu 110 restaurantes, com 20 recebendo estrelas. Em 2021, a Estrela Verde chegou a Taiwan para premiar estabelecimentos com práticas sustentáveis. Já na oitava edição, em 2025, o guia expandiu-se de uma única cidade para sete condados, abrangendo 419 selecionados. O que realmente mudou não foi o negócio dos restaurantes estrelados, mas sim o fato de que aqueles que estavam "quase lá" precisam arcar com os custos de buscar o reconhecimento sem o fluxo de clientes correspondente, acabando em situação pior do que os que nem sequer participam deste jogo. Esta é uma história sobre a reclassificação da indústria gastronômica de Taiwan.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Michelin',
-    'alta gastronomia',
-    'restaurantes estrelados',
-    'culinária de Taiwan',
-    'indústria de alimentos',
+    'Gastronomia refinada',
+    'Restaurantes estrelados',
+    'Gastronomia de Taiwan',
+    'Indústria gastronômica',
   ]
 subcategory: '精緻餐飲'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-11-18T17:01:55.989191+00:00'
+translatedAt: '2026-12-05T05:44:55.851748+00:00'
 ---
 
 # Michelin em Taiwan: O Preço e a Redefinição Sob o Brilho das Estrelas
