@@ -1,15 +1,15 @@
 ---
-title: 'Awakening Foundation: Bagaimana Sebuah Majalah Membawa "Urumah Tangga" ke Dalam Hukum'
-description: 'Pada 1982 di era hukum darurat, Li Yuan-zhen, Cao Ai-lan, Zheng Zhi-hui dan lainnya tidak mendirikan partai politik terlebih dahulu, melainkan menerbitkan majalah yang membahas pelecehan seksual, pengasuhan anak, dan hukum. *Awakening Foundation* kemudian turun ke jalan, masuk ke ruang lobi, mendorong pendidikan kesetaraan gender dan pencegahan kekerasan dalam rumah tangga; kontras yang ditinggalkannya adalah gerakan perempuan yang paling awal menghindari zona terlarang politik lewat "majalah", pada akhirnya harus berhadapan dengan perbedaan aliran di dalam sistem.'
+title: 'Women''s New Knowledge: Bagaimana Sebuah Majalah Membawa "Urusan Rumah Tangga" ke Ranah Hukum'
+description: "Pada masa darurat militer tahun 1982, Li Yuan-zhen, Cao Ai-lan, Zheng Zhi-hui, dan lainnya mendirikan Women's New Knowledge Magazine. Majalah bulanan ini menyediakan kolom hukum dan surat pembaca, mulai membahas isu pelecehan seksual di tempat kerja hingga kesulitan pengasuhan anak yang dihadapi ibu rumah tangga. Pada 10 Januari 1987, majalah ini bersama kelompok lain memelopori pawai besar di Jalan Huaxi, dan pada November tahun yang sama bertransformasi menjadi yayasan. Sejak 1994, mereka mulai melatih sukarelawan konsultasi hukum. Pada tahun 2004, melalui koalisi dengan organisasi masyarakat sipil untuk melakukan lobi, Undang-Undang Pendidikan Kesetaraan Gender berhasil disahkan pada pembacaan ketiga tanggal 4 Juni. Sementara itu, insiden pekerja seks publik pada tahun 1997 memicu perbedaan pandangan di dalam gerakan perempuan mengenai pekerjaan seks, kelas sosial, dan strategi reformasi."
 date: 2026-08-16
 category: 'Society'
 tags:
   [
-    'gerakan perempuan',
-    'feminisme',
-    'kesetaraan gender',
-    'Awakening Foundation',
-    'gerakan sosial',
+    'Gerakan Perempuan',
+    'Feminisme',
+    'Kesetaraan Gender',
+    "Women's New Knowledge",
+    'Gerakan Sosial',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,13 +19,13 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/婦女新知.md'
-sourceCommitSha: '6b051e31b'
-sourceContentHash: 'sha256:32dfc005e4785017'
-sourceBodyHash: 'sha256:fc834459f5ff6d06'
-translatedAt: '2026-09-12T02:30:18+08:00'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:b4d65d3b7386f104'
+sourceBodyHash: 'sha256:3588c948bde865fe'
+translatedAt: '2026-12-05T23:52:01.478416+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada 1982, Taiwan masih di bawah hukum darurat. Li Yuan-zhen, Cao Ai-lan, Zheng Zhi-hui, dan lainnya mendirikan majalah bulanan _Awakening Foundation_. Mereka tidak menulis feminisme sebagai slogan, melainkan memulai dari tubuh perempuan di iklan, pelecehan seksual di tempat kerja, kesulitan pengasuhan anak ibu rumah tangga, dan rubrik hukum, mengubah "hal yang terjadi di rumahku" menjadi isu publik yang bisa dibahas. Setelah 1987 dibentuk sebagai yayasan, jalan yang bermula dari kertas ini mencapai jalanan, Yuan Legislatif, dan sekolah; namun pada 1997 peristiwa prostitute publik memunculkan perbedaan aliran internal gerakan perempuan soal kelas, pekerjaan seks, dan strategi reformasi.
+> **Ringkasan 30 Detik:** Pada tahun 1982, saat Taiwan masih berada di bawah hukum darurat militer, Li Yuan-zhen, Cao Ai-lan, Zheng Zhi-hui, dan lainnya mendirikan majalah bulanan 《婦女新知》 (_Awakening Magazine_). Mereka tidak menulis feminisme sebagai slogan semata, melainkan memulainya dari representasi tubuh perempuan dalam iklan, pelecehan seksual di tempat kerja, kesulitan pengasuhan anak yang dihadapi ibu rumah tangga, hingga kolom hukum, guna mengubah "hal-hal yang terjadi di rumah saya" menjadi isu publik yang dapat didiskusikan. Setelah direorganisasi menjadi sebuah yayasan pada tahun 1987, jalur yang dimulai dari media cetak ini merambah ke jalanan, Legislatif, dan sekolah; namun, dalam insiden prostitusi legal pada tahun 1997, gerakan perempuan juga menyingkap adanya perbedaan pandangan internal mengenai kelas sosial, pekerja seks, dan strategi reformasi.
 
 ## Memulai dari Sebuah Majalah yang Tidak Mirip Majalah Politik
 
@@ -45,23 +45,23 @@ Oleh itu, Awakening memecah ketidaksetaraan gender abstrak menjadi skenario yang
 
 Ini feminisme yang sangat pragmatis. Ia tidak menuntut setiap pembaca menerima satu teori yang sama, tapi membuat pembaca menyadari: "Ternyata bukan aku sendirian yang mengalaminya." Ketika rasa malu seorang individu jadi pengalaman yang bisa dibahas sekelompok, isu barulah bisa keluar dari kamar pribadi, masuk ke organisasi dan sistem.
 
-## Pasca Hukum Darurat, Kertas Mulai Menumbuhkan Jalanan
+## Pasca-Pencabutan Darurat: Dari Halaman Kertas ke Jalanan
 
-10 Januari 1987, Awakening bekerja sama dengan Proyek Pelangi, Asosiasi Hak Asasi Manusia Taiwan, dan kelompok suku asli menggelar demonstrasi besar di Jalan Huaxi menentang perdagangan manusia dan peduli anak-anak pekerja seks. Tahun itu hukum darurat dicabut, perusahaan majalah pada November mereorganisasi menjadi Yayasan Awakening Foundation. Tahun berikutnya 10 Januari, Awakening, Pelangi, dan Yayasan Bantuan Perempuan (YBP) menggelar demonstrasi penyelamatan anak pekerja seks. Inilah titik balik dari "bernama majalah menjalankan nyata gerakan perempuan" menuju jalanan terbuka, memaksa media mulai menghadapi masalah yang diajukan kelompok perempuan. [^2]
+Pada 10 Januari 1987, proyek _New Knowledge and Rainbow_, Taiwan Association for Human Rights, serta kelompok masyarakat adat bekerja sama untuk menyelenggarakan pawai besar di Jalan Hsiasi guna memprotes perdagangan manusia dan menunjukkan kepedulian terhadap anak perempuan yang dieksploitasi secara seksual. Pada tahun yang sama setelah pencabutan darurat, majalah tersebut direorganisasi menjadi Yayasan _New Knowledge for Women_ pada bulan November. Pada 10 Januari tahun berikutnya, kelompok-kelompok seperti _New Knowledge_, _Rainbow_, dan _Women's Aid_ kembali menyelenggarakan pawai besar untuk penyelamatan anak perempuan yang dieksploitasi secara seksual. Ini merupakan titik balik dari "menggunakan nama majalah untuk menjalankan gerakan perempuan" menuju aksi terbuka di jalanan, sekaligus memaksa media untuk mulai menangani masalah-masalah yang diajukan oleh kelompok perempuan secara langsung. [^2]
 
-Reorganisasi bukan sekadar ganti nama organisasi. Sejarah resmi mencatat, sejak 1994 Awakening melatih relawan konsultasi hukum perempuan, menyediakan konsultasi telepon hukum pernikahan dan keluarga, melayani lebih dari dua ribu orang per tahun. Ia juga berangsur dari penerbitan dan pendidikan, masuk ke advokasi undang-undang, pengawasan kebijakan, dan pelayanan publik. [^4]
+Reorganisasi ini bukan sekadar mengganti nama organisasi. Menurut catatan sejarah resmi, sejak tahun 1994, _New Knowledge_ melatih sukarelawan konsultasi hukum perempuan untuk menyediakan layanan konsultasi hukum melalui telepon terkait pernikahan dan keluarga, dengan jumlah layanan mencapai lebih dari dua ribu orang setiap tahunnya. Organisasi ini juga secara bertahap berkembang dari penerbitan dan pendidikan menuju advokasi undang-undang, pengawasan kebijakan, dan layanan publik. [^4]
 
-Peneliti bahasa Inggris Elizabeth Frost membandingkan Awakening Foundation dengan Aliansi Ibu Rumah Tangga: cenderung melakukan advokasi kebijakan dan lobi lintas partai, sedangkan Aliansi Ibu Rumah Tangga lebih condong mendorong aksi lingkungan dari komunitas dan kehidupan keluarga. Perbandingan ini mengingatkan, gerakan perempuan tidak hanya punya satu pola massa yang "benar". Lobi ke sistem dan mobilisasi sehari-hari, dua teknik politik berbeda yang bisa saling mendukung. [^5]
+Peneliti bahasa Inggris, Elizabeth Frost, membandingkan _New Knowledge for Women_ dengan _Citizens' Coalition for Gender Justice_: yang pertama lebih sering melakukan advokasi kebijakan dan lobi lintas partai, sedangkan yang kedua lebih cenderung mendorong aksi lingkungan melalui kehidupan komunitas dan keluarga. Perbandingan ini mengingatkan kita bahwa gerakan perempuan tidak hanya memiliki satu model massa yang "benar". Lobi institusional dan mobilisasi harian adalah dua teknik politik yang berbeda namun dapat saling mendukung. [^5]
 
-Pasca hukum darurat, isu Awakening tidak berhenti di pernikahan heteroseksual dan kemakmuran. Catatan Museum Sejarah Nasional Taiwan, majalah kemudian menangani gerakan perempuan lesbian, autonomi erotik, dan de-kriminalisasi pekerjaan seks. Isu yayasan saat ini mencakup hak pasangan, pernikahan setara, otonomi tubuh, dan pekerjaan seks. Isu-isu ini tak harus disusun jadi garis lurus tanpa retak, tapi terlihat batas "kesetaraan gender" terus ditanya ulang. [^1] [^4]
+Pasca-pencabutan darurat, isu-isu _New Knowledge for Women_ tidak berhenti pada pernikahan heteroseksual dan peran ibu. Museum Sejarah Nasional Taiwan mencatat bahwa majalah tersebut selanjutnya menangani gerakan perempuan lesbian, otonomi hasrat, dan dekriminalisasi pekerja seks. Isu-isu yang diangkat yayasan saat ini mencakup hak-hak pasangan, kesetaraan pernikahan, otonomi tubuh, dan pekerjaan seks. Isu-isu ini tidak harus disusun menjadi satu garis lurus tanpa celah, namun dapat terlihat bahwa batasan "kesetaraan gender" terus dipertanyakan kembali. [^1] [^4]
 
-Gambar Parada Pride Taiwan 2005 meninggalkan potret konkret kehadiran Yayasan Awakening Foundation di ruang publik. Foto tak bisa membuktikan suatu undang-undang dicapai oleh satu kelompok sendirian, juga tak bisa direkonstruksi mundur ke tempat terbit 1982. Foto membuktikan, Awakening masuk abad ke-21 tetap membawa isu gender dan orientasi seksual ke jalanan, membuat logo organisasi dan tuntutan ikut terlihat. [^10]
+Citra dari Taiwan Pride 2005 meninggalkan potongan konkret mengenai kehadiran Yayasan _New Knowledge for Women_ di ruang publik. Foto tersebut tidak dapat membuktikan bahwa suatu undang-undang didorong secara tunggal oleh satu kelompok tertentu, dan juga tidak bisa ditarik mundur sebagai momen peluncuran tahun 1982. Namun, foto itu dapat membuktikan bahwa setelah memasuki abad ke-21, _New Knowledge for Women_ tetap membawa isu gender dan orientasi seksual ke jalanan, sehingga logo organisasi dan tuntutan mereka dapat terlihat bersama-sama. [^10]
 
-![Logo Yayasan Awakening Foundation di Parada Pride Taiwan 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
+![Logo Yayasan New Knowledge for Women dalam Taiwan Pride 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
 
-_Gambar: Logo Yayasan Awakening Foundation di Parada Pride Taiwan 2005; Foto: Atinncnu; 15 Oktober 2005; Wikimedia Commons; Domain Publik. Gambar hanya disematkan via hotlink, tidak diunduh atau di-hosting ulang. [^10]_
+_Foto: Logo Yayasan New Knowledge for Women dalam Taiwan Pride 2005; Fotografer: Atinncnu; 15 Oktober 2005; Wikimedia Commons; Domain Publik. Gambar hanya digunakan melalui tautan panas (hotlink), tidak diunduh atau dihosting ulang. [^10]_
 
-📝 Catatan Kurator: **Satu demonstrasi tak otomatis jadi undang-undang. Tapi tanpa mengorganisir pengalaman orang terlebih dahulu, hukum pun sulit tahu harus melindungi siapa.**
+📝 Catatan Kurator: **Sebuah pawai tidak akan otomatis menjadi undang-undang. Namun, tanpa mengorganisir pengalaman manusia terlebih dahulu, hukum akan sulit mengetahui siapa yang harus dilindungi.**
 
 ## UU KDRT: Saat Hukum Pertama Kali Masuk Rumah
 
@@ -132,22 +132,22 @@ Inilah tongkat estafet yang majalah itu tinggalkan untuk Taiwan. Ia bukan majala
 
 ## Referensi
 
-[^1]: [Museum Sejarah Nasional Taiwan: Bernama Majalah Menjalankan Nyata Gerakan Perempuan─*Awakening Foundation* (Awakening) (1982–)](https://women.nmth.gov.tw/?p=2127) — Disusun Museum Sejarah Nasional Taiwan latar belakang terbit _Awakening Foundation_, isu era hukum darurat, interaksi pembaca, aksi jalanan, dan perbedaan aliran pasca hukum darurat.
+[^1]: [Museum Sejarah Nasional Taiwan: Atas Nama Majalah, Menjalankan Gerakan Perempuan — 《Awakening》 (1982–)](https://women.nmth.gov.tw/?p=2127) — Disusun oleh Museum Sejarah Nasional Taiwan mengenai latar belakang pendirian 《Awakening》, isu-isu selama masa darurat militer, interaksi pembaca, aksi jalanan, serta perbedaan haluan setelah berakhirnya masa darurat militer.
 
-[^2]: [Museum Sejarah Nasional Taiwan: Suara Perdana Mengarah Arus Gerakan Perempuan─Yayasan Awakening Foundation (1982–)](https://women.nmth.gov.tw/?p=2115) — Disitus sejarah perempuan museum disusun pendiri, demonstrasi 1987 dan reorganisasi, node reformasi hukum, dan perbedaan aliran organisasi peristiwa prostitute publik 1997.
+[^2]: [Museum Sejarah Nasional Taiwan: Pionir yang Memimpin Arus Gerakan Perempuan — Yayasan Awakening (1982–)](https://women.nmth.gov.tw/?p=2115) — Disusun oleh situs web arsip sejarah perempuan museum mengenai anggota pendiri, parade dan restrukturisasi tahun 1987, titik-titik reformasi hukum, serta perbedaan organisasi dalam insiden pekerja seks komersial tahun 1997.
 
-[^3]: [Sistem Nilai Tambah Tesis Perpustakaan Nasional: Kajian Majalah _Awakening Foundation_ 1980–1990 Mendorong Isu Hak Perempuan](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Mencatat bibliografi dan abstrak tesis 2019, menganalisis perkembangan gerakan perempuan dari kaitan majalah, kesadaran perempuan, gerakan sosial, dan reformasi hukum.
+[^3]: [Sistem Penambahan Nilai Pengetahuan Tesis dan Disertasi Perpustakaan Nasional: Penelitian tentang Majalah 《Awakening》 dalam Mendorong Isu Hak Perempuan pada Tahun 1980-1990an](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Memuat bibliografi dan abstrak tesis magister tahun 2019, menganalisis perkembangan gerakan perempuan melalui hubungan antara majalah, kesadaran perempuan, gerakan sosial, dan reformasi hukum.
 
-[^4]: [Yayasan Awakening Foundation: Profil](https://www.awakening.org.tw/about) — Sejarah resmi yayasan dan keterangan kerja saat ini, mencakup pendirian 1982, reorganisasi 1987, layanan konsultasi hukum, advokasi kebijakan, dan isu terbaru.
+[^4]: [Yayasan Awakening: Profil Singkat](https://www.awakening.org.tw/about) — Penjelasan mengenai sejarah resmi yayasan dan pekerjaan saat ini, termasuk pendirian pada tahun 1982, restrukturisasi pada tahun 1987, layanan konsultasi hukum, advokasi kebijakan, serta isu-isu yang didorong dalam beberapa tahun terakhir.
 
-[^5]: [Taiwan Insight: Sejarah Terjalin Gerakan Perempuan Taiwan](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Artikel penelitian bahasa Inggris membandingkan asal organisasi, strategi lobi, mobilisasi akar rumput, hasil hukum, dan kritik elit Awakening Foundation dan Aliansi Ibu Rumah Tangga.
+[^5]: [Taiwan Insight: The Entangled Histories of Taiwan’s Women’s Movements](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Artikel penelitian berbahasa Inggris yang membandingkan asal-usul organisasi, strategi lobi, mobilisasi akar rumput, hasil hukum, serta kritik terhadap elitisme antara Yayasan Awakening dan Liga Ibu Rumah Tangga (婦女新知與主婦聯盟).
 
-[^6]: [Museum Sejarah Nasional Taiwan: Hukum Masuk Rumah, Memecah Pembagian Ranah Publik/Privat─UU Pencegahan KDRT](https://women.nmth.gov.tw/?p=2149) — Menyusun kasus Deng Ru-wen 1993, UU KDRT 1998, sistem perintah perlindungan, dan partisipasi kelompok perempuan, serta menjelaskan keterbatasan intervensi hukum ke keluarga.
+[^6]: [Museum Sejarah Nasional Taiwan: Hukum Masuk ke Dalam Rumah, Mendobrak Pembagian Ranah Publik/Privat — Undang-Undang Pencegahan Kekerasan dalam Rumah Tangga](https://women.nmth.gov.tw/?p=2149) — Menyusun catatan mengenai kasus Deng Ru-wen tahun 1993, Undang-Undang Kekerasan Dalam Rumah Tangga tahun 1998, sistem perintah perlindungan, serta partisipasi kelompok perempuan, dan menjelaskan batasan intervensi hukum dalam keluarga.
 
-[^7]: [Museum Sejarah Nasional Taiwan: Mendorong Pendidikan Kesetaraan Dua Gender dan UU Pendidikan Kesetaraan Gender](https://women.nmth.gov.tw/?p=2144) — Menyusun pemeriksaan buku teks 1988, usulan reformasi pendidikan 1995, Aliansi Penduduk Mendorong 2004, dan proses lolos UU Pendidikan Kesetaraan Gender.
+[^7]: [Museum Sejarah Nasional Taiwan: Mendorong Pendidikan Kesetaraan Gender dan Undang-Undang Pendidikan Kesetaraan Gender](https://women.nmth.gov.tw/?p=2144) — Menyusun catatan mengenai peninjauan materi ajar tahun 1988, proposal reformasi pendidikan tahun 1995, aliansi pendorong masyarakat sipil tahun 2004, dan proses pengesahan Undang-Undang Pendidikan Kesetaraan Gender.
 
-[^8]: [Sistem Bersama Peraturan Kementerian Pendidikan: UU Pendidikan Kesetaraan Gender](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Basis data peraturan Kementerian Pendidikan teks peraturan berlaku, menyediakan data pengumuman UU Pendidikan Kesetaraan Gender dan Pasal 1 tujuan legislasi.
+[^8]: [Sistem Bersama Peraturan yang Dikelola Kementerian Pendidikan: Undang-Undang Pendidikan Kesetaraan Gender](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Teks asli peraturan saat ini dari basis data peraturan Kementerian Pendidikan, menyediakan informasi pengumuman Undang-Undang Pendidikan Kesetaraan Gender dan tujuan legislatif Pasal 1.
 
-[^9]: [Basis Data Sejarah Gerakan Awakening Foundation: Profil](https://awakening.lib.tku.edu.tw/intro.aspx) — Memperkenalkan rencana preservasi arsip digital bertulang punggung Yayasan Awakening Foundation, menjelaskan tujuan pengarsipan _Awakening Foundation_, _Sao Dong_, serta catatan advokasi dan gerakan bertahun-tahun.
+[^9]: [Basis Data Arsip Sejarah Gerakan Awakening: Profil Singkat](https://awakening.lib.tku.edu.tw/intro.aspx) — Memperkenalkan proyek pelestarian arsip digital yang berpusat pada Yayasan Awakening, menjelaskan tujuan pengarsipan 《Awakening》, 《Sǎodòng》, serta catatan advokasi dan gerakan dari tahun ke tahun.
 
-[^10]: [Wikimedia Commons: Yayasan Awakening Foundation di Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — Halaman gambar mencatat fotografer Atinncnu, tanggal ambil 15 Oktober 2005, dan pemilik hak cipta melepaskan karya ke domain publik worldwide.
+[^10]: [Wikimedia Commons: Awakening Foundation on Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — Halaman gambar mencatat fotografer adalah Atinncnu, tanggal pengambilan foto adalah 15 Oktober 2005, dan menyatakan bahwa pemegang hak cipta telah merilis karya tersebut ke domain publik dunia (worldwide public domain).

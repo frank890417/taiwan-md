@@ -1,9 +1,9 @@
 ---
-title: 'Budaya Jalan Kaki Taiwan dan Perlindungan Warga Negara'
-description: 'Dari Asosiasi Jalan Kaki Seribu Mil ke platform iTrail, menjelajahi budaya perlindungan jalan kaki khas Taiwan dan semangat sains warga negaranya'
+title: 'Budaya Jalur Pendakian Taiwan dan Perlindungan Warga'
+description: 'Pada tahun 2002, Lin Zonghong dan Xu Mingqian meluncurkan "Selamat Tinggal Tangga Batu", meminta para pendaki mengirim foto-foto proyek yang merusak jalur pendakian di berbagai tempat. Pada tahun 2006, Huang Wuxiong, Ono, dan Xu Renxiu meluncurkan Gerakan Jalur Pendakian Seribu Kilometer, pada tahun 2012 asosiasi mengusulkan "Jalur Pendakian Alami Kerugian Nol, Jalur Pendakian Semen Pertumbuhan Nol". Jaringan Perlindungan Jalur Pendakian iTrail Taiwan yang diluncurkan pada Juni 2024, hingga Oktober 2026 telah mengumpulkan 2.702 laporan. Relawan asosiasi menyelidiki permukaan jalur pendakian pegunungan pinggiran kota Taipei dan New Taipei, pada tahun 2014 mengumumkan proporsi jalur pendakian semen di Kota Taipei hampir 75%, sepuluh tahun kemudian peninjauan ulang turun menjadi 47%, namun permukaan semen di wilayah Taipei-New Taipei justru bertambah net sekitar 22 kilometer.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['alam', 'jalan kaki', 'sains warga negara', 'konservasi ekologi']
+tags: ['Alam', 'Jalur Pendakian', 'Sains Warga', 'Konservasi Ekologi']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:44:50.207255+00:00'
 ---
 
 # Budaya Jalan Kaki Taiwan dan Perlindungan Warga Negara

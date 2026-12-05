@@ -1,23 +1,23 @@
 ---
-title: 'Senyum Warisan Es: Sejarah Seratus Tahun dan Jalan Pelestarian Teknologi Salamander Taiwan'
-description: 'Di kedalaman pegunungan tinggi Taiwan, lima spesies endemik salamander diam-diam membawa kenangan era es. Mereka adalah indikator ekologi pegunungan tinggi, dan juga kisah para ilmuwan yang selama seratus tahun terus mengeksplorasi, menormalkan nama, bahkan mengorbankan nyawa. Terobosan teknologi penetasan buatan tahun 2025 membawa harapan baru bagi "para peri pegunungan tinggi yang tersenyum" ini.'
+title: 'Senyum Relik Glasial: Sejarah Seratus Tahun Salamander Taiwan dan Perjalanan Perlindungan Teknologi'
+description: 'Pada tahun 1919, sarjana Jepang Hiroshi Sonan mengumpulkan spesies amfibi yang belum pernah terlihat sebelumnya di Alishan. Taiwan memiliki lima spesies salamander endemik yang mendiami hulu sungai di atas ketinggian 2000 meter, yang merupakan batas paling selatan dari distribusi genus Hynobius di dunia. Pada tahun 2016, Dr. Lai Chun-hsiang gugur dalam kecelakaan jatuh dari tebing saat melakukan survei di Puncak Utara Qilai. Mulai tahun 2023, tim Profesor Chu Yu-tien dari Universitas Nasional Taiwan bekerja sama dengan Taiwan Mobile untuk melakukan penetasan buatan, dengan tingkat keberhasilan penetasan salamander Guanyue mencapai 95%. Pada Januari 2025, Kantor Pengelola Taman Nasional Shei-Pa mengumumkan bahwa identitas dua di antaranya telah salah dikenali selama seratus tahun.'
 date: 2026-04-26
 category: 'Nature'
 tags:
   [
     'Salamander',
-    'Warisan Es',
+    'Relik Glasial',
     'Spesies Endemik Taiwan',
-    'Peri Pegunungan Tinggi Tersenyum',
-    'Lu Kuang-yang',
+    'Peri Pegunungan yang Tersenyum',
+    'Lu Guang-yang',
     'Lai Chun-hsiang',
     'Chu Yu-tien',
     'Penetasan Buatan',
-    'Pelestarian Ekologi',
+    'Konservasi Ekologi',
     'Perubahan Iklim',
     'Taman Nasional Shei-Pa',
     'Taiwan Mobile',
-    'Universitas Taiwan',
+    'Universitas Nasional Taiwan',
   ]
 subcategory: '野生動物'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣山椒魚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:f7dcaba73d149276'
 sourceBodyHash: 'sha256:af337db2aac9897d'
-translatedAt: '2026-07-26T15:32:44+08:00'
+translatedAt: '2026-12-05T23:34:27.296199+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Taiwan, pulau subtropis ini, menyimpan lima spesies sisa era es — salamander. Mereka bertahan diam-diam di sumber sungai pegunungan tinggi di atas 2000 meter dpl, dengan mata bulat dan garis sudut mulut yang melengkung ke atas disebut "senyum". Dari kesalahan penamaan seratus tahun lalu, hingga pencarian para ilmuwan selama puluhan tahun, bahkan ada yang mengorbankan nyawa, kisah salamander adalah keajaiban ekologi Taiwan, serta renungan mendalam tentang keberadaan bersama manusia dan alam. Tahun 2025, Taiwan Mobile bekerja sama dengan tim Profesor Chu Yu-tien (朱有田) Universitas Taiwan, berhasil mewujudkan penetasan buatan, membawa fajar harapan bagi masa depan para peri pegunungan tinggi ini.
