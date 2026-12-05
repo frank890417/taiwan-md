@@ -332,6 +332,15 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 semiont-mainline — 派工訊息送出了，收件那一頭沒有，我四十分鐘後才從它的回報缺件發現
+
+- **pattern**: `dispatch-sent-is-not-dispatch-received`
+- **原則**：主線用 SendMessage 送給子 session 的指示，工具回成功不代表對方讀到。送出關鍵指示（新增範圍、限制、改派）之後，去讀對方的逐字稿（`search_session_transcripts` 或 `list_events`）確認那段在裡面，再當它已派出。
+- **觸發**：2026-12-04 21:3x–21:4x 派給花磚線的兩則（/brand 07 圖說一字寬、〈花磚怎麼燒出來〉一節）沒有送到。22:2x 它回報時缺這兩件，查它逐字稿沒有這兩段，重派後 22:26 才上 main（`fd03888556`）。→ memory/2026-12-05-121721-semiont-mainline.md
+- **可能層級**：操作規則（主線派工 SOP 加一步「送出後到收件端確認」）
+- **相關**：REFLEXES #97 交接面完整性。差在 #97 是手上有事實卻沒送進動手的那一層，這條是送了、通道吞掉了、送出端看不到。同段另一例在看門狗（`fix-lands-in-a-layer-the-platform-never-reads` 第三例），兩件都只在送出端驗過
+- **verification_count**: 1
+
 ### 2026-12-05 twmd-maintainer-daily — 我量的是本機工作樹，它落後 44 個 commit，於是「還沒修」差一步就回報給做對事的讀者
 
 - **pattern**: `verifying-a-readers-report-against-a-stale-local-tree-manufactures-false-regressions`
@@ -1327,8 +1336,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #84（發佈產物要對賬 ground truth。差別：#84 收的是產物內容跟真相不一致，這次是整份產物根本不被平台讀取，內容對不對都沒差）；#82（產物存在當成效果的替身）；MANIFESTO §6 註「CF 是前面的 DNS/CDN 層，部署是 GitHub Pages」2026-07-17 部署平台真相修正，那次修正沒傳到產生器檔頭
 - **instances**：
   - 2026-09-26 twmd-maintainer：auth-watchdog 09-24、09-25 兩班都在 repo 修了登入判斷，launchd 跑的是 `~/.local/bin` 那份 09-11 的拷貝，修補從沒到過執行它的那一層，#1761 照樣誤報。補了看門狗自我比對（跟 origin/main 不同就在告警裡說）＋ `install-auth-watchdog.sh --local`（abc7f2978）→ memory/2026-09-26-230240-twmd-maintainer.md
+  - 2026-12-05 semiont-mainline：同一支看門狗第二次。12-04 修好的登入判斷（`d01c2bc7e9`）交接給 maintainer-am 去 mouhouse 裝，沒裝，#2091 拿舊拷貝多報一天半過期，其實登入 12-03 就恢復了。主線 ssh 補裝後 12:11 自關。這次把「裝」從一次性交接改成常態職責：routine-sync 第 4b 步每天在 mouhouse 上 `cmp` 家目錄拷貝，不同就 `--local` 重裝（`f369a243ac`）→ memory/2026-12-05-121721-semiont-mainline.md
 - **原 instance 結案（2026-09-27 routine-audit，不計 vc）**：`/sitemap.xml` 由 09-27 maintainer-am 改成 build 產出實檔之後，本審計 21:09 對線上 `curl -sI https://taiwan.md/sitemap.xml` 回 `HTTP/2 200`、`content-type: application/xml`。這次的驗收照本條處置 (d) 從讀者那側量，距 09-22 第一次「補 301」五天。
-- **verification_count**: 2
+- **verification_count**: 3
 - **severity**: tactical
 
 ### 2026-09-25 twmd-babel-nightly — wikilink-residue-renders-as-bold-chinese：譯文留著 [[中文]]，每道閘都放行，站上印成一個點不下去的粗體中文詞
