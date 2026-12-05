@@ -54,3 +54,32 @@ def test_cli_exit_codes(capsys):
     assert M.main(["--used", "60", "--resets-at", "2026-10-14T12:00:00Z", "--now", "2026-10-09T12:00:00Z"]) == 1
     assert M.main(["--used", "90", "--resets-at", "2026-10-14T12:00:00Z", "--now", "2026-10-09T12:00:00Z"]) == 2
     assert "lean" in capsys.readouterr().out
+
+
+# ── 2026-12-06 self-evolve：斜率拆分（見底推估被觀察者在場的段落帶偏，vc=3）────
+def test_split_separates_present_segments():
+    # 前 24 小時沒人：12%；24〜30 小時哲宇在場：再燒 18%；30〜48 小時沒人：再 6%
+    pts = [(at(24), 12.0), (at(30), 30.0)]
+    marks = [at(25)]
+    sp = M.split_slope(pts, marks, at(48), 36.0, RESET)
+    assert sp["present_hours"] == 6.0 and sp["present_used_pct"] == 18.0
+    assert sp["quiet_hours"] == 42.0 and sp["quiet_used_pct"] == 18.0
+    assert sp["quiet_rate"] < sp["all_rate"]  # 負面斷言：在場段不能混進 routine 斜率
+
+
+def test_split_lead_window_counts_session_started_just_before_reading():
+    # 手動 session 在讀數前一小時開始：起點落在區間起點往前兩小時內，整段算在場
+    sp = M.split_slope([(at(10), 5.0)], [at(9)], at(20), 25.0, RESET)
+    assert sp["present_used_pct"] == 25.0 and sp["quiet_rate"] is None
+
+
+def test_split_line_says_when_quiet_pace_is_safe():
+    sp = M.split_slope([], [], at(48), 20.0, RESET)
+    line = M.split_line(sp, 120)
+    assert "重置前用不完" in line and "不改 verdict" in line
+
+
+def test_session_start_parses_handle():
+    t, h = M.session_start("2026-12-06-023827-semiont-heartbeat")
+    assert h == "semiont-heartbeat" and t.hour == 2
+    assert M.session_start("2026-11-23-heartbeat") == (None, None)
