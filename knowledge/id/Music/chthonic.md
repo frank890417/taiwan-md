@@ -1,17 +1,17 @@
 ---
 title: 'Chthonic: Band yang Menyanyikan Sejarah Taiwan ke dalam Black Metal'
-description: 'Chthonic adalah band heavy metal Taiwan yang didirikan di Taipei pada 1995, dengan black metal, erhu, bahasa Taiwan, mitos Taiwan, narasi arwah, dan trauma sejarah sebagai intinya, membawa Lin Tou Jie, Peristiwa Wushe, Peristiwa 228, Pasukan Sukarela Takasago, Terreur Blanche, dan isu kedaulatan Taiwan ke panggung metal internasional. Ia bukan sekadar latar belakang Freddy Lim sebelum masuk politik, melainkan sebuah badan kreatif yang didukung bersama oleh Freddy, Doris, Jesse, Dani, CJ, dan anggota lainnya.'
+description: 'Terbentuk di Taipei pada 1995, dideskripsikan oleh "Taipei Times" sebagai band black metal pertama Taiwan. Dengan black metal, erhu, bahasa Taiwan, mitos Taiwan, dan narasi arwah sebagai inti, band ini membawa Lin Tou Jie, Peristiwa Musha, Peristiwa 228, Pasukan Relawan Takasago, Teror Putih, dan isu kedaulatan Taiwan ke panggung metal internasional. Pada 2003, dengan album "Relentless Recurrence", mereka memenangkan penghargaan Band Terbaik ke-14 Golden Melody Awards. Band ini bukan sekadar latar belakang vokalis Freddy Lim (Lin Chang-tso) sebelum masuk politik, melainkan entitas kreatif utuh yang dibangun bersama oleh anggota Freddy, Doris, Jesse, Dani, CJ, dan lainnya.'
 date: 2026-07-10
 category: 'Music'
 tags:
   [
     'Chthonic',
     'CHTHONIC',
-    'heavy metal',
-    'black metal',
-    'bahasa Taiwan',
-    'sejarah Taiwan',
-    'Freddy Lim',
+    'Heavy Metal',
+    'Black Metal',
+    'Bahasa Taiwan',
+    'Sejarah Taiwan',
+    'Freddy Lim (Lin Chang-tso)',
   ]
 subcategory: '重金屬 / 台灣史'
 author: 'Taiwan.md Contributors'
@@ -32,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-05T04:01:55.635317+00:00'
 ---
 
 # Chthonic: Band yang Menyanyikan Sejarah Taiwan ke dalam Black Metal

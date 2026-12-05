@@ -1,19 +1,19 @@
 ---
-title: 'Budaya Kue dan Pastri Taiwan'
-description: 'Dari Fengyan-gao Yu Zhen Zhai di Lukang tahun 1877 hingga kue telur merah Chen Yao-xun yang ludes dalam 30 detik, inilah kisah 150 tahun lapisan sejarah pastri Taiwan. Mencakup revolusi kue nanas kotak Yi Fu Tang era penjajahan Jepang, eksperimen kue telur berbentuk zaitun Bao Quan Fengyuan, kontrak budidaya nanas lokal seluas 270 hektar di kaki Gunung Bagua, transformasi teknik kulit minyak membungkus kulit renyah, hingga toko kue tradisional yang bersanding dengan juara roti dunia di meja makan Festival Pertengahan Musim Gugur.'
+title: 'Budaya Kue dan Roti Taiwan'
+description: 'Pada tahun 1877, Yu Zhen Zhai di Lukang dibuka pada era Guangxu Dinasti Qing, resep Feng Yan Gao diwariskan lima generasi selama seratus empat puluh delapan tahun. Dari Mestre A Ming di Shengang yang memperbaiki roti malt menjadi Sun Cake, roti nenas besar dari I Fu Tang masa penjajahan Jepang dikecilkan menjadi bentuk kotak, hingga Bao Quan di Fengyuan menciptakan Egg Yolk Pastry, SunnyHills menggunakan nenas lokal mendorong kontrak tanam seluas dua ratus tujuh puluh hektar, teknik seribu lapis kulit minyak membungkus lapisan minyak mendukung penjualan harian empat ratus ribu biji Lava Custard Pastry, Han Bing Gelato, serta Egg Yolk Pastry Merah Tanah juara dunia roti yang habis terjual dalam kurang dari tiga puluh detik. Dalam seratus lima puluh tahun berganti wajah tak terhitung, lapisan isian besarnya tidak berubah.'
 date: 2026-05-03
 category: 'Food'
 tags:
   [
-    'kue dan pastri',
-    'kue tradisional Tionghoa',
-    'kue nanas',
-    'kue telur kuning',
-    'taiyangbing',
-    'Pertengahan Musim Gugur',
-    'oleh-oleh',
-    'kulit renyah (you su)',
-    'budaya kuliner',
+    'Kue dan Roti',
+    'Han Bing',
+    'Kue Nenas',
+    'Kue Kuning Telur',
+    'Kue Matahari',
+    'Festival Musim Gugur',
+    'Oleh-oleh',
+    'Kulit Minyak Lapis',
+    'Budaya Kuliner',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-10T23:27:02+08:00'
+translatedAt: '2026-12-05T04:54:16.080107+00:00'
 ---
 
 # Budaya Kue dan Pastri Taiwan

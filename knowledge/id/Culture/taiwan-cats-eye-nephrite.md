@@ -1,17 +1,17 @@
 ---
-title: 'Mata Kucing Taiwan: Bagaimana Seberkas Cahaya dari Deposit Hualien Masuk ke Memori Lokal'
-description: 'Mata kucing Taiwan merujuk pada material yang menunjukkan *chatoyancy* dalam batu *nephrite* di area Fengtian, Hualien. Pita cahaya berasal dari kombinasi serat paralel dan pemotongan permukaan melengkung, yang juga menarik sejarah deposit asbes, penambang, pengolahan rumah tangga, keahlian ukir giok, dan konservasi museum lokal. Artikel ini dimulai dari seberkas cahaya, mengidentifikasi perbedaan mineral dan efek mata kucing, lalu kembali pada bagaimana sebuah tambang menjadi memori lokal.'
+title: "Cat's Eye Taiwan: Bagaimana Seberkas Cahaya Masuk ke Dalam Memori Lokal dari Jalur Mineral Hualien"
+description: "Cat's Eye Taiwan bukanlah nama julukan untuk batu permata chrysoberyl cat's eye, melainkan varietas visual dari giok kilap Taiwan (Taiwan Sphene) yang menunjukkan efek mata kucing di daerah Fengtian, Hualien: serat-serat yang tersusun sejajar di dalam batu, yang setelah dipotong dan diasah dengan sudut lengkung yang tepat, akan menghasilkan seberkas cahaya terang yang bergerak mengikuti arah cahaya. Dari giok penyerta yang dianggap sebagai batu limbah di samping tambang asbes pada tahun 1930-an, kembali menarik perhatian pada tahun 1956, mencapai puncak penambangan pada tahun 1975, hingga suara pengasahan giok dari rumah tangga yang merangkap pabrik dan para penambang yang memikul batu turun gunung, di balik seberkas cahaya tersebut terdapat seluruh kerja keras dan memori lokal dari sebuah pegunungan tambang."
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'Mata Kucing Taiwan',
+    "Cat's Eye Taiwan",
     'Giok Taiwan',
-    '*Chatoyancy*',
+    'Sphene Mata Kucing',
     'Giok Fengtian',
     'Hualien',
     'Mineral',
-    'Ukir Giok',
+    'Ukiran Giok',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Pemandangan pegunungan di Kabupaten Hualien, area deposit *nephrite* Taiwan'
+imageAlt: 'Pemandangan pegunungan di Kabupaten Hualien, wilayah tempat jalur mineral giok kilap Taiwan berada'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-23T22:11:56+08:00'
+translatedAt: '2026-12-05T03:41:02.149609+00:00'
 ---
 
 # Mata Kucing Taiwan: Bagaimana Seberkas Cahaya dari Deposit Hualien Masuk ke Memori Lokal

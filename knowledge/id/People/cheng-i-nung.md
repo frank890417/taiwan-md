@@ -1,6 +1,6 @@
 ---
-title: 'Enno Cheng: Menulis Lagu Paling Jujur dengan Bahasa Paling Asing — Tujuh Tahun dari Coming Out 2016 hingga Dua Anugerah Golden Melody Bahasa Taiwan 2023'
-description: "Pelaku kreatif lintas disiplin yang lahir pada 1987 di Yilan, ayahnya adalah sutradara Cheng Wen-tang, ibunya adalah musisi senior yang pernah menjadi penyanyi tamu. Tahun 2007 debut sebagai pemain utama, penulis skenario, dan penyusun musik film 'Summer's Tail', nominasi Golden Horse Award untuk Pemeran Baru Terbaik; 2011 merilis album pertama 'Neptune' sepenuhnya dalam komposisi Mandarin; 2016 coming out di Facebook, bulan yang sama bercerai dengan Yang Cheng-tang; 2022 merilis album pertama penuh bahasa Taiwan 'Mercury Retrograde', 2023 memenangkan Golden Melody Award untuk Penyanyi Wanita Terbaik Bahasa Taiwan dan Album Terbaik Bahasa Taiwan, meninggalkan pidato penerimaan 'Bahasa Taiwan mengajarkanku untuk menunduk'."
+title: 'Enno Cheng: Menulis Lagu Paling Jujur dengan Bahasa yang Paling Asing—Tujuh Tahun dari Pengungkapan Identitas pada 2016 hingga Dua Penghargaan Golden Melody Hokkien pada 2023'
+description: 'Lahir di Yilan pada tahun 1987, ia adalah putri dari sutradara Cheng Wen-tang dan seorang musisi berpengalaman yang pernah menjadi penyanyi kafe. Ia memulai debutnya pada tahun 2007 sebagai pemeran utama sekaligus penulis skenario dan komposer musik untuk film "The Summer''s Tail" yang disutradarai ayahnya, serta masuk nominasi Aktor Baru Terbaik Golden Horse Awards; album pertamanya "Neptune" pada tahun 2011 sepenuhnya berisi karya dalam bahasa Mandarin; ia mengungkapkan identitas LGBTQ+-nya di Facebook pada tahun 2016, dan pada bulan yang sama resmi bercerai dengan mantan suaminya Yang Ta-cheng; merilis album penuh berbahasa Hokkien pertamanya "Mercury Retrograde" pada tahun 2022, serta memenangkan dua penghargaan Golden Melody Awards untuk Penyanyi Wanita Hokkien Terbaik dan Album Hokkien Terbaik pada tahun 2023, dengan pidato kemenangan yang berkesan: "Bahasa Hokkien mengajarkan saya untuk menundukkan kepala".'
 date: 2026-04-18
 category: 'People'
 tags:
@@ -8,16 +8,16 @@ tags:
     'Tokoh',
     'Enno Cheng',
     'Enno Cheng',
-    'Musik Bahasa Taiwan',
-    'Anugerah Golden Melody',
+    'Musik Hokkien',
+    'Golden Melody Awards',
     'Mercury Retrograde',
     'Mercury Retrograde',
     'Cheng Wen-tang',
-    'Mighty Tiger Chocolate',
-    'Untuk Uranus',
-    'Neptunus',
-    'Yang Cheng-tang',
-    'Fire EX.',
+    'Tiger Chocolate',
+    'To Uranus',
+    'Neptune',
+    'Yang Ta-cheng',
+    'Fire Extinguisher',
     'Narasi Identitas',
     'Musik Independen',
   ]
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/鄭宜農.md'
 readingTime: 18
 translatedFrom: 'People/鄭宜農.md'
-sourceCommitSha: 'fc0798f30d'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:9978590a40b2bfce'
 sourceBodyHash: 'sha256:2eaa36629936ca3c'
-translatedAt: '2026-11-27T04:36:06.790770+00:00'
+translatedAt: '2026-12-05T04:19:53.563912+00:00'
 ---
 
 > **Rangkuman 30 detik:** Enno Cheng lahir 19 Maret 1987 di Yilan, ayahnya adalah sutradara Sinema Baru Taiwan Cheng Wen-tang. Debut tahun 2007 sebagai aktris utama _The Tail of Summer_ yang disutradarai ayahnya + penulis naskah + komposer musik, dinominasikan Golden Horse Award 44 untuk Best New Performer; album musik pribadi pertama _Neptune_ 2011; 3 Januari 2016 mengumumkan identitas lesbian di Facebook, bulan yang sama menandatangani perceraian dengan mantan suami Yang Da-zheng (vokalis Firefighters); merilis album pertama sepenuhnya berbahasa Taiwanese _Mercury Retrograde_ 2022; 1 Juli 2023 di acara Taiwan Music Awards 34 memenangkan penghargaan ganda Best Taiwanese Language Female Singer + Best Taiwanese Language Album. Dalam wawancara album dia mengatakan: "Jadi saya langsung menggunakan bahasa yang tidak saya familiar, membuat diri saya sendiri kesulitan." — mengubah kesulitan kreatif menjadi metode mengungkapkan kejujuran.

@@ -1,15 +1,15 @@
 ---
-title: 'Blue Pigeon: Membawa Jarak Jas Putih ke Depan Lensa'
-description: 'Dokter anak lulusan Fakultas Kedokteran NTU, saat ini menjabat sebagai dokter spesialis di Dr. Appletree cabang Beitou. Sejak 2017 mengelola "Dunia Medis Blue Pigeon", bertransformasi dari pengetahuan teknis ke analisis drama medis dan komentar isu terkini.'
+title: 'Cang Lan Ge: Memindahkan Jarak Jas Putih ke Depan Kamera'
+description: 'Dokter anak yang lulus dari Fakultas Kedokteran Universitas Taiwan, saat ini menjabat sebagai dokter spesialis di Cabang Beida Apple Tree, mengelola "Dunia Medis Cang Lan Ge" sejak 2017. Ia beralih dari video pengetahuan teknis ke analisis drama medis dan komentar aktual, masuk ke diskusi publik lewat penjelasan vaksin selama pandemi, mempertahankan prinsip "menjelaskan kedokteran dengan cara yang bisa dipahami penonton": analisis film/drama di YouTube, berdiskusi berita medis di Podcast, menyimpan artikel panjang di Fangkezi, juga menerbitkan buku dan mengisi seminar, lama menjaga garis netral di antara profesionalitas, penampilan, dan kerja sama komersial.'
 date: 2026-08-16
 category: 'People'
 tags:
   [
-    'Blue Pigeon',
-    'Wu Chi-ying',
-    'edukasi medis',
+    'Cang Lan Ge',
+    'Wu Qiying',
+    'Kedokteran Populer',
     'YouTube',
-    'kesehatan masyarakat',
+    'Kesehatan Masyarakat',
   ]
 subcategory: '醫療與公共溝通'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T12:26:35+08:00'
+translatedAt: '2026-12-05T04:13:07.772589+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

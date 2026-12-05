@@ -1,16 +1,16 @@
 ---
-title: 'A-Shen: Mengapa Masih Ada Video Baru Setelah "Berhenti Update Selamanya" Pasca 11 Tahun Update Harian'
-description: 'Kreator konten gim yang membangun kanal selama lebih dari satu dekade dan mengaku tidak pernah berhenti update harian selama 11 tahun; berhenti update harian pada 2021, meninggalkan pekerjaan utama di YouTube untuk mengunggah secara santai, lalu menyatakan penghentian permanen kanal utama pada 2023 dengan hanya menyisakan siaran langsung dan "Gao Shen Ma" hasil kolaborasi dengan Matian. Tiga tahun kemudian, video kerja sama Minecraft muncul kembali di kanal utama, sementara deskripsi kanal masih tertulis "pensiun, saya buat video hanya jika ingin". Yang ditarik kembali dari kata "pensiun" adalah hari tetap jadwal episode berikutnya yang pernah dimiliki penonton.'
+title: 'Alvin: Setelah Sebelas Tahun Mengunggah Video Setiap Hari, Mengapa Masih Ada Video Baru Meski Telah "Berhenti Selamanya"'
+description: 'Seorang kreator konten gim Taiwan yang menceritakan pengalamannya mengunggah video setiap hari tanpa henti selama sebelas tahun. Membangun kanal pada tahun 2009, ia berhenti melakukan unggahan harian pada tahun 2021 dan meninggalkan pekerjaan utama di YouTube untuk beralih ke gaya unggahan santai. Pada tahun 2023, ia mengumumkan bahwa kanal utamanya akan berhenti diperbarui selamanya mulai 15 Oktober, dan hanya menyisakan siaran langsung serta program "Gao Shen Ma" yang diproduksi bersama Matan. Tiga tahun kemudian, video kolaborasi panjang Minecraft muncul kembali di kanal utamanya, sementara deskripsi kanal masih tertulis "Saya pensiun dan bebas membuat video sesuka hati": Yang ditarik kembali saat pensiun bukanlah kreativitas itu sendiri, melainkan jadwal tetap episode berikutnya yang pernah dimiliki oleh penonton.'
 date: 2026-07-15
 category: 'People'
 tags:
   [
-    'A-Shen',
+    'Alvin',
     'YouTuber',
     'Minecraft',
     'Gao Shen Ma',
-    'budaya internet Taiwan',
-    'kerja kreator',
+    'Budaya Internet Taiwan',
+    'Kerja Kreator',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-07/阿神.md'
 readingTime: 18
 image: '/article-images/people/ashan-2026-return-minecraft.webp'
-imageAlt: 'Thumbnail resmi Minecraft menampilkan dua monster "humanoid palsu" di tengah, dengan karakter kotak A-Shen dan Xuetu di kiri dan kanan; judul bertuliskan "Humanoid Palsu Paling Menakutkan di Minecraft"'
+imageAlt: 'Thumbnail resmi Minecraft menampilkan dua monster mimik di tengah, dengan karakter blok Alvin dan Xuetu di sisi kiri dan kanan, serta judul bertuliskan "Mimik Paling Menakutkan di Minecraft"'
 imageCredit: '阿神官方 YouTube 頻道'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.youtube.com/watch?v=60n6gPUEl7s'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/阿神.md'
-sourceCommitSha: '2a5b98d9cd'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:5d4d8978fc43c7cd'
 sourceBodyHash: 'sha256:02c4e1b3fececdae'
-translatedAt: '2026-11-27T07:30:36+08:00'
+translatedAt: '2026-12-05T03:53:15.633811+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 15 Juli 2026, kanal resmi A-Shen menunjukkan 3,31 juta pelanggan dan 5.622 video; video kerja sama Minecraft terbaru baru saja diunggah satu hari yang lalu, namun deskripsinya masih tertulis "pensiun, saya buat video hanya jika ingin". Ia pernah mengaku melakukan update harian selama 11 tahun, meninggalkan pekerjaan utama YouTube pada 2021, dan pada 2023 menyatakan penghentian publikasi video di kanal utamanya, namun tetap mempertahankan siaran langsung serta "Gao Shen Ma" yang diproduksi bersama Matian. Dengan menyandingkan ketiga status tersebut, makna "pensiun" menjadi jelas: update harian bukan lagi sebuah janji publik, namun kreativitas pun tidak berakhir selamanya.
