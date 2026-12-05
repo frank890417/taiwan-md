@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T02:09:35+08:00",
-    "zhCommitHead": "5fd7b27c8e",
+    "lastUpdated": "2026-12-06T02:10:01+08:00",
+    "zhCommitHead": "39d560951d",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1210,
-        "fresh": 1168,
+        "fresh": 1169,
         "stale": 9,
         "metadata_stale": 24,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "es": {
@@ -5990,8 +5990,8 @@
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
           "translatedAt": "2026-12-05T17:27:10.937000+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "39d56095",
+          "translationLastModified": "2026-12-06T02:09:36+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 69784,
@@ -51040,8 +51040,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-05T17:04:20.400764+00:00",
-          "translationLastCommit": "94198e5b",
-          "translationLastModified": "2026-11-07T12:27:13+08:00",
+          "translationLastCommit": "39d56095",
+          "translationLastModified": "2026-12-06T02:09:36+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 112124,
@@ -64468,7 +64468,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/doublethink-lab.md",
+          "translatedFrom": "Society/台灣民主實驗室.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:6ceb4537a3a1b038",
+          "sourceBodyHash": "sha256:1552e5d243b14d6d",
+          "translatedAt": "2026-12-05T17:49:49.847464+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 54,
+          "bytes": 56246,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/doublethink-lab.md",
@@ -73878,8 +73891,8 @@
           "sourceContentHash": "sha256:6f804a54cc46f969",
           "sourceBodyHash": "sha256:891cffde295deb7f",
           "translatedAt": "2026-12-05T16:16:09.353565+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "39d56095",
+          "translationLastModified": "2026-12-06T02:09:36+08:00",
           "inferred": false,
           "footnoteDefs": 58,
           "bytes": 130878,
@@ -168766,8 +168779,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T17:30:32.085735+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "39d56095",
+          "translationLastModified": "2026-12-06T02:09:36+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 26532,

@@ -1,15 +1,15 @@
 ---
-title: 'Ruang Merokok di Taipei: Kotak Kaca yang Bernapas di Kota Bebas Rokok'
-description: 'Pada tanggal 7 Mei 2026, sebuah kotak transparan didirikan di samping Pintu Keluar No. 6 Stasiun MRT Ximen, menjadi ruang merokok bertekanan negatif luar ruangan pertama di Taiwan. Ketika pintu dibuka, angin ditiup masuk dan tidak keluar. Taipei ingin menjadi kota bebas asap rokok, tetapi terlebih dahulu membangun rumah kaca untuk merokok di jalanan. Dari larangan yang memotong sebagian paru-paru pada tahun 1984 hingga kadar asap rokok di dalam mencapai 3,2% dan hampir setengahnya di luar pintu, kotak ini menampung satu batang rokok legal dan kontrak ruang publik yang belum selesai oleh sebuah kota.'
+title: 'Ruang Merokok Taipei: Kotak Kaca yang Bisa Bernapas di Tengah Kota Bebas Rokok'
+description: 'Pada 7 Mei 2026, ruang merokok luar ruangan dengan tekanan negatif pertama di Taiwan didirikan di samping Pintu Keluar 6 Stasiun MRT Ximen: begitu pintu dibuka, angin akan masuk ke dalam dan tidak akan keluar, sehingga aroma rokok terperangkap di dalam kotak kaca transparan. Ini adalah babak terbaru dari perjuangan panjang empat puluh tahun melawan bahaya rokok: setelah Yan Dao menjalani operasi pengangkatan sebagian paru-paru pada tahun 1984, Yayasan Dong dimungkinkan untuk terbentuk; sejak tahun 2009, larangan merokok di dalam ruangan diberlakukan sepenuhnya, menurunkan tingkat paparan asap rokok pasif di dalam ruangan dari 27,8% menjadi 3,2%, namun di luar ruangan angkanya masih tersisa 48,9%. Bahkan kelompok anti-rokok menentang pembangunan ruang merokok, dengan alasan bahwa semakin nyaman fasilitas tersebut dibangun, semakin jauh hal itu dari tujuan awal untuk mendorong orang berhenti merokok.'
 date: 2026-07-13
 category: 'Society'
 tags:
   [
     'ruang merokok',
-    'kota bebas asap rokok',
-    'pencegahan bahaya tembakau',
-    'asap rokok bekas',
-    'ruang merokok bertekanan negatif',
+    'kota bebas rokok',
+    'pencegahan bahaya rokok',
+    'asap rokok pasif',
+    'ruang merokok tekanan negatif',
     'kesehatan masyarakat',
     'Ximending',
     'rokok elektrik',
@@ -35,11 +35,13 @@ sporeLinks:
     date: '2026-07-14'
     url: 'https://x.com/taiwandotmd/status/2076992601543327976'
 relatedDiary: ['2026-07-14-193334-manual']
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Society/台北吸菸室.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:8fda552b52db75a7'
 sourceBodyHash: 'sha256:670589f45a540af9'
-translatedAt: '2026-11-17T02:09:57.143327+00:00'
+translatedAt: '2026-12-05T16:35:58.310845+00:00'
 ---
 
 Di luar Pintu Keluar Jalur MRT Ximen 6, ruang merokok bertekanan negatif pertama di seluruh Taiwan: sebuah kotak kaca transparan dengan bingkai hitam yang berdiri di trotoar. Foto: _Huahua Daily_ / Reporter Chang Xiangying (komentar editorial penggunaan wajar).

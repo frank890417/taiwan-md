@@ -1,17 +1,17 @@
 ---
 title: 'Xi Murong'
-description: "Penyair paling laris di Taiwan pada tahun 1980-an, pada 1981 buku 'Qili Xiang' diterbitkan dan dalam setahun telah dicetak ulang tujuh kali, mencatatkan rekor penjualan puisi modern Taiwan; 'Muda Tanpa Penyesalan' melanjutkan gaya puisi yang sederhana dan tulus, 'Satu Pohon Berbunga' menjadi klasik puisi berbahasa Mandarin; ia berasal dari suku Chahar Mongolia, adalah pelukis minyak profesional, pada 1989 pertama kali menginjakkan kaki di padang rumput lalu beralih ke penulisan budaya etnis, pada 2019 'Aku Menamakan Kenangan' menengok kembali seumur hidup pengembaraan, total penjualan kumpulan puisi melebihi satu juta eksemplar, dan memenangkan Penghargaan Sastra Zhongshan, Penghargaan Sastra Nasional, dll."
+description: 'Penyair terlaris di Taiwan pada tahun 1980-an, sekaligus seorang pelukis minyak terlatih dan keturunan suku Chahar Mongolia. Setelah penerbitan buku "Seven Mile Fragrance" (Qi Li Xiang) pada tahun 1981, buku tersebut dicetak ulang sebanyak tujuh kali dalam satu tahun, memecahkan rekor penjualan puisi modern di Taiwan, dengan karya "A Flowering Tree" menjadi klasik dalam puisi berbahasa Mandarin. Setelah pertama kali menginjakkan kaki di padang rumput Mongolia pada tahun 1989, cakrawala puisinya beralih dari lirik perkotaan menuju penulisan budaya etnis. Pada tahun 2019, ia menoleh kembali ke masa hidupnya yang penuh pengembaraan melalui buku "Naming My Memories". Total penjualan kumpulan puisinya telah melampaui satu juta eksemplar, serta menerima penghargaan bergengsi seperti Penghargaan Sastra Zhongshan dan Penghargaan Seni Nasional.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Tokoh',
     'Xi Murong',
-    'Qili Xiang',
-    'Muda Tanpa Penyesalan',
+    'Seven Mile Fragrance',
+    'Youth Without Regret',
     'Penyair',
-    'Suku Mongolia',
-    'Penulis Esai',
+    'Suku Mongol',
+    'Penulis Prosa',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/席慕蓉.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:d991df46b210ff83'
 sourceBodyHash: 'sha256:1f26407bb0738827'
-translatedAt: '2026-11-24T04:43:09.773921+00:00'
+translatedAt: '2026-12-05T17:29:37.772241+00:00'
 ---
 
 # Xi Murong: Simfoni Puisi antara Padang Rumput dan Modernitas

@@ -1,19 +1,19 @@
 ---
-title: 'Sistem Bus di Taiwan: Setelah Hsinchu Bus Berhenti Beroperasi, Siapa yang Akan Melayani Mereka yang Tidak Memiliki Kendaraan'
-description: 'Pada pagi hari 15 September 2024 di Stasiun Kereta Api Tongluo, lebih dari 30 orang—mulai dari anak-anak taman kanak-kanak hingga lansia berusia 90 tahun—menunggu bus terakhir Hsinchu Bus rute 5658. Dari rute kemitraan pertama di Taipei pada tahun 1977, hingga kondisi di daerah terpencil yang hanya tersisa dua jadwal sehari dengan rata-rata usia pengemudi 51 tahun, serta lonjakan penggunaan TPASS hampir 70% di Hualien; bus selalu mengangkut mereka yang tidak memiliki pilihan: pelajar, lansia yang tidak menyetir, dan keluarga tanpa kendaraan, namun layanan ini perlahan-lahan mulai ditarik dari bawah kaki mereka.'
+title: 'Sistem Bus Taiwan: Setelah Hsinchu Bus Berhenti Operasi, Siapa yang Akan Melayani Orang-orang Tanpa Mobil?'
+description: 'Pada pagi 15 September 2024, di depan Stasiun Kereta Api Tongluo Miaoli, lebih dari 30 orang — mulai dari anak-anak taman kanak-kanak hingga lansia berusia 90 tahun — bertepuk tangan mengucapkan selamat tinggal pada perjalanan terakhir Hsinchu Bus 5658. Bus mengangkut orang-orang yang tidak memiliki mobil: 53,3% rumah tangga tanpa kendaraan bergantung pada transportasi umum saat bepergian, sedangkan rumah tangga dengan kendaraan hanya 13,7%. Namun sistem ini justru berhenti beroperasi di tempat yang paling membutuhkannya — sopir bus antar kota berkurang sepertiga dalam enam tahun, rata-rata usia 51 tahun; setelah bus besar mundur, Xingfu Xiao Huang (Bahagia Bus Kuning Kecil) mengambil alih 12 rute di Miaoli, cakupan transportasi umum pedalaman naik kembali ke 94%.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
-    'bus',
-    'layanan bus',
-    'transportasi umum',
+    'Bus',
+    'Angkutan Penumpang',
+    'Transportasi Umum',
     'TPASS',
-    'daerah terpencil',
-    'kesetaraan transportasi',
-    'bus listrik',
-    'data terbuka',
-    'kelangkaan pengemudi',
+    'Pedalaman',
+    'Keadilan Transportasi',
+    'Bus Listrik',
+    'Data Terbuka',
+    'Kekurangan Sopir',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T22:42:03.674182+00:00'
+translatedAt: '2026-12-05T17:11:43.462679+00:00'
 ---
 
 Pada pagi hari tanggal 15 September 2024, di depan Stasiun Kereta Api Tonglu, Miaoli. Lebih dari 30 orang berdiri di bawah papan pemberhentian bus; yang termuda masih duduk di taman kanak-kanak, dan yang tertua berusia 90 tahun. Mereka tidak sedang menunggu bus untuk berangkat kerja, bukan pula bus untuk pergi sekolah. Mereka sedang menunggu perjalanan terakhir bus Hsinchu Bus rute 5658.
