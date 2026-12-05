@@ -1651,6 +1651,15 @@
 :root[data-theme='dark'] .term-page .expand-section p {
   color: var(--color-ink-soft);
 }
+/* 外語版才有（2026-12-05 #2172）：詞義行（#333）是外語讀者唯一讀得懂的那一行，
+ * 不能跟著卡片底色一起消失；「中文原文」標籤原本是淺黃底深黃字，暗色下改半透明。 */
+:root[data-theme='dark'] .term-page .card-gloss {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] .term-page .zh-orig {
+  background: color-mix(in srgb, #f0c75e 16%, transparent);
+  color: #f0c75e;
+}
 :root[data-theme='dark'] .term-page .fork-tree-btn {
   border-color: var(--color-border);
 }
