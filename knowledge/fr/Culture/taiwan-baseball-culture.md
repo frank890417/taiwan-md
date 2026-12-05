@@ -1,17 +1,17 @@
 ---
-title: 'La culture du baseball à Taïwan'
-description: 'Des légendes des jeunes de Hongye aux larmes et à la sueur de la ligue professionnelle taïwanaise : comment le baseball est devenu le « sport national » de Taïwan'
+title: 'Culture du baseball à Taïwan'
+description: "Le 25 août 1968, des enfants de l'ethnie Bunun de l'école primaire Hongye, dans la commune de Yanping à Taitung, ont battu l'équipe vedette japonaise par 7 à 0 en utilisant des battes en bois artisanales. Cette victoire a marqué le début de l'âge d'or du baseball taïwanais. De la victoire de l'équipe Golden Dragon au championnat du monde en 1969 et du lancement de la ligue professionnelle en 1990, jusqu'aux périodes de crise liées aux scandales de matchs truqués et à l'ascension de Wang Chien-ming avec ses 19 victoires consécutives en MLB, ce sport d'origine américaine porte la mémoire collective et l'identité du peuple taïwanais. Depuis l'an 2000, il est officiellement considéré comme le « sport national »."
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'baseball',
-    'ligue professionnelle taïwanaise',
-    'jeune de Hongye',
+    'CPBL',
+    'Little League de Hongye',
     'sport national',
     'sport',
     'Wang Chien-ming',
-    'effet Ohtani',
+    'effet Shohei Ohtani',
   ]
 subcategory: '運動文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-25T16:58:23+08:00'
+translatedAt: '2026-12-05T17:09:53.277489+00:00'
 ---
 
 # La culture du baseball à Taïwan

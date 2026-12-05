@@ -1,11 +1,11 @@
 ---
-title: 'Culture du riz à Taïwan'
-description: "De 85 kg par an à 42 kg : la révolution alimentaire et la persistance culturelle d'une nation insulaire du riz"
+title: 'La culture de la consommation de riz à Taïwan'
+description: "La consommation annuelle moyenne de riz par habitant à Taïwan est passée de 85 kg en 1985 à 42,1 kg en 2024, et en 2022, la consommation de viande a dépassé celle des céréales pour la première fois. Du riz de qualité supérieure de l'époque coloniale japonaise aux vermicelles de riz soufflés par les vents de Jiujing à Hsinchu, en passant par la rivalité entre les zongzi du nord et du sud lors de la fête des Dragon Boat et les gâteaux de riz festifs, le riz était autrefois la définition même du repas principal. Face à l'essor de la restauration rapide, des plateformes de livraison et de l'occidentalisation de l'alimentation, la pâtisserie à base de farine de riz, les marques locales et l'éducation agroalimentaire tentent de redonner à cette île rizicole le sens du rituel du repas partagé autour de la table."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'riz',
+    'consommation de riz',
     'riziculture',
     'culture traditionnelle',
     'aliments festifs',
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Zongzi du festival du Bateau-Dragon'
+imageAlt: 'Zongzi pour la fête des Dragon Boat'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-22T04:48:28+08:00'
+translatedAt: '2026-12-05T17:29:12.505289+00:00'
 ---
 
 # Culture du riz à Taïwan
