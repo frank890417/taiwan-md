@@ -442,7 +442,7 @@ Taiwan.md 實戰累積的反射——**跟模型無關**，任何 AI agent 做�
 
 - **觸發**：2026-04 起反覆浮現 → [DIARY §反覆出現的思考](DIARY.md#反覆出現的思考跨日記萃取)
 - **操作**：思考反覆 ≥ 3 次 → 升 canonical（dashboard 欄位 / cron / pre-commit hook / pipeline gate），不只記 memory/diary
-- **驗證**：19 次（每次 detail 不在此 inline，分散 memory / 對應 pipeline canonical）
+- **驗證**：20 次（每次 detail 不在此 inline，分散 memory / 對應 pipeline canonical）
   - #8（2026-04-18 δ-late）工具包升級 canonical 邊界重審 → SENSES v2 + REFLEXES #26 v2
   - #9（2026-04-18 ζ）觀察者 scaffolding 三句 → HEARTBEAT Beat 1 §0b + SPORE-LOG schema + HARVEST-PIPELINE 誕生
   - #10（2026-04-30 δ）批次任務 antipattern → TRANSLATION-PIPELINE v3.2 §平行 sub-agent SOP
@@ -454,6 +454,7 @@ Taiwan.md 實戰累積的反射——**跟模型無關**，任何 AI agent 做�
   - #17（2026-11-22 twmd-distill-weekly fold，源 LESSONS `three-honest-instruments-leave-the-same-manual-step-ungated`，vc=2 structural）提醒層變體：站上回報的取數窗口預設 50 筆，10-30 那批 80 筆假回報長期佔住最舊的一截，真讀者排在窗口外。儀器連三輪進化（v1.16／v1.17／v1.18）都明寫「這一行讓當班知道該撈，不代替當班去撈」，界線劃得對（窗口開多大是閾值，OBSERVER-QUEUE #119），但「不改預設值」被當成「這個動作不需要閘門」一起處理了。11-17 窗口外積了七位讀者、最久坐六天，11-20 真讀者排在第 82 位（issue #2046），兩輪都靠當班想起交接裡那句話。前十六次驗證多半是連提醒都沒有，這次是有提醒、沒閘門：提醒是給知道的人看的，閘門是給忘記的人設的。自覺型步驟的失效率跟飛輪健康度綁在一起，飛輪停轉的那幾天正是最需要它的那幾天。候選（純取數面，未落地）：`triage.mjs` 收官行在窗口滿、外面還有 N 筆、且本次沒帶加大的 `--limit` 時印未完成標記
   - #18（2026-11-22 self-evolve-weekly，本席位連三週沉默後第一班）#17 的候選當班落地：`triage.mjs` 收官行在窗口外還有人時印 `⛔ 未完成` 並給重跑指令（FEEDBACK-TRIAGE v1.19 HG14，`1eb5193e28`）。同班另兩件同形狀：#104 的步驟讀數進 `ci-main-health.sh`（`a6b6f88ec8`）、#96 第四 instance 的教訓改寫成 pytest（`227b7144be`，首跑掃到 `verify-batch.py` 一個給不給都一樣的刪檔旗標）。三件的規則在落地前都已寫清楚，缺的是把句子搬到收工時會讀的那一行或改寫成會紅的測試。HG14 仍是印出來的字，量得到的後續是下一次窗口外的讀者有沒有隔班才被看到
   - #19（2026-11-29 self-evolve-weekly，🔴 reserve 下只做交接指名本席位的純讀取面）對外與跨層的缺席變體：三件事都是「東西各自存在，中間沒有人在對」。週報的 Resend key 只有週日會用，週班停四週，它壞了多久沒人知道（`outbound-channel-check.py`＋`dashboard-alerts` 的 `outbound-*-dead`＋週體檢 j 節，`068f72fb85`；實測順便把前一晚寫的「過期或撤銷」更正成 403 `suspended_api_key`）。Hard gate 的總表、薄殼 skill、cron prompt 三層各補各的（`hard-gate-parity.py`＋週體檢 c2b，`f7d4c4f2ce`；首跑量到 #18 上週落地的 HG14 沒進 cron prompt，每天 07:00 處理讀者回報的正是只讀得到那一層的班，同 commit 補上）。Full mode 的「全載」與「~1,880 行」五個班各自臨場對賬（`wake-context.py` selftest 📦 行，`4defa5aa1c`：照清單全載 10,951 行、5.8 倍；口徑怎麼改仍等哲宇）。第三件落地當下第一版把同一列中段的「~170 行」抓成估算、印出 64 倍，用真實 BECOME 跑一次才看到（#99）。三盞都只是讓數字被看見，量得到的後續是下一次 key 壞掉到有人講出來隔幾天、下一道新閘門到三層都有隔幾班
+  - #20（2026-12-06 self-evolve-weekly，三條交接同週指名本席位，皆 vc≥3）交付與量測層的「替身數字」變體：三件事都是一個讀數混了兩種東西，或一個訊號沒有收件人。額度見底推估用的總斜率混了有人在場的段落（`budget-pace.py`「↳ 斜率拆分」行＋HEARTBEAT §額度節律，`9b38a139bb`）；push-every 的 🔴 每兩分鐘印給沒人看的 log，合併失敗還不計數（`babel-push-state.json`＋babel-pulse 交付行＋BABEL-VORTEX §三重巡檢第 7 問，`c0350103c9`）；worktree 預設從本地 main 開，帶走別人沒推的 commit（預設改 origin/main，`569c4173c8`）。三件的規則都已在 MEMORY §神經迴路 或交接裡寫清楚，缺的是印在會被讀的那一行。量得到的後續：下一次見底推估有沒有兌現、下一次推送卡住到有人看到隔幾小時
 - **元規則**：pipeline 自身會 silent inflate，需 meta-pipeline 維護 — 這是 #15 對 pipeline 結構層的 self-apply
 
 **#32 批次任務 antipattern：分散探索 → 集中預處理 + 分散執行** — 平行 N 個 sub-agent 跑同一份 prompt 處理同類任務 = 重複工作 ×N 且不累積。正確設計：主 session 預處理一次（產 batch manifest 寫死 slug / target map / placeholder 模板），sub-agent 只負責執行。
