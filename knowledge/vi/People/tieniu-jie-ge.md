@@ -1,6 +1,6 @@
 ---
-title: 'Sắt Ngưu Ngũ Gia Vĩ: "Kiệt ca đừng mà" nổi tiếng suốt 13 năm, người thủ vai Kiệt ca từ khước từ đến việc thản nhiên chấp nhận'
-description: 'Năm 2013, Ngũ Gia Vĩ, khi đó đang làm việc trong ngành xuất bản, đã nói trước ống kính rằng "Kiệt ca chính là do tôi diễn". Anh đóng vai kẻ gây hại trong một bộ phim giáo dục về bình đẳng giới của Viện Nghiên cứu Giáo dục Quốc gia, và câu thoại "Kiệt ca đừng mà" trong phim đã nổi tiếng suốt 13 năm qua. Anh từng từ chối mọi lời mời đóng lại vai Kiệt ca, có lúc từng hối hận, nhưng sau đó anh nói rằng mình muốn "thản nhiên chấp nhận bản thân chính là Kiệt ca", để rồi nhận quảng cáo và đứng trên sân khấu nhạc kịch meme. Mục đích ban đầu của bộ phim này là nhằm nhắn nhủ học sinh rằng: Nam giới cũng có thể bị xâm hại tình dục.'
+title: 'Sắt Ngưu Ngũ Gia Vĩ: "Kiệt ca đừng mà" nổi tiếng suốt 13 năm, người thủ vai Kiệt ca từ chối khéo léo đến việc thản nhiên chấp nhận'
+description: 'Tháng 7 năm 2013, Ngũ Gia Vĩ, khi đó đang làm việc trong ngành xuất bản, đã nói trước ống kính rằng "Kiệt ca chính là do tôi đóng". Anh vào vai kẻ gây hại trong phim giáo dục bình đẳng giới của Viện Nghiên cứu Giáo dục Quốc gia mang tên "Nếu biết trước: Con trai cũng có thể bị xâm hại tình dục"; câu thoại "Kiệt ca đừng mà" trong phim đã nổi tiếng suốt 13 năm qua. Anh từng khước từ mọi lời mời đóng lại vai Kiệt ca và có lúc cảm thấy hối hận, nhưng sau đó anh nói rằng mình cần phải "thản nhiên chấp nhận bản thân chính là Kiệt ca", để rồi tiếp nhận quảng cáo trò chơi và đứng trên sân khấu nhạc kịch meme; vào năm 2023, anh chia sẻ rằng vẫn chưa nghĩ ra cách giải thích với con trai về nhân vật mà cha mình từng thủ vai. Mục đích ban đầu của bộ phim này là muốn nhắn nhủ tới học sinh rằng: Con trai cũng có thể bị xâm hại tình dục.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -10,8 +10,8 @@ tags:
     'Kiệt ca',
     'Kiệt ca đừng mà',
     'Kiệt ca đừng mà',
-    'Nếu sớm biết nam giới cũng có thể bị xâm hại tình dục',
-    'Wán GAME',
+    'Nếu biết trước con trai cũng có thể bị xâm hại tình dục',
+    'WanGAME',
     'YouTuber',
     'Meme',
     'Giáo dục bình đẳng giới',
@@ -42,10 +42,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鐵牛杰哥.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:015dd447dc8ae669'
 sourceBodyHash: 'sha256:9ab8023205bdc033'
-translatedAt: '2026-11-19T10:52:57.819125+00:00'
+translatedAt: '2026-12-05T15:51:35.533564+00:00'
 ---
 
 Vào tháng 7 năm 2013, Ngũ Gia Vĩ (Wu Jiawei) đã đứng trước ống kính của ETtoday News để lên tiếng về một nhân vật mà mình từng thủ vai: "Thưa quý vị khán giả, Kiệt Ca chính là nhân vật do tôi đóng, bản thân tôi không xấu đến thế..."[^1]

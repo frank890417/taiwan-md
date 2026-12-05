@@ -1,16 +1,16 @@
 ---
-title: 'Cơ quan Vũ trụ Đài Loan: ba mươi hai năm để tổ chức vũ trụ cho một quốc gia chưa hoàn toàn có tên'
-description: 'Năm 1991 nó được gọi là "Phòng Chuẩn Bị", không có tên chính thức, không có tên lửa, không có đất riêng. Ba mươi hai năm sau, nó đã đặt Đài Loan trở lại tên của nó. Trung tâm điều khiển ở Tân Trúc hiện theo dõi nhịp tim của chín vệ tinh 24 giờ mỗi ngày. Khi xảy ra động đất ở Hoa Liên vào ngày 0403, nó đã cập nhật lại lệnh trong sáu phút sau chấn động, và chụp ảnh trong ba giờ. Nó hiện đang hoàn thành mảnh ghép cuối cùng — một tên lửa đưa vệ tinh vào quỹ đạo của riêng nó, và một nhiệm vụ Mặt Trăng đã được phê duyệt, sớm nhất là 2028.'
+title: 'Trung tâm Vũ trụ Quốc gia: Ba mươi hai năm để hoàn thiện một cơ quan vũ trụ cho một quốc gia chưa có tên chính thức'
+description: 'Khi thành lập năm 1991, nó chỉ là "Văn phòng Chuẩn bị Phòng Kế hoạch Vũ trụ Quốc gia", thậm chí không có tên chính thức. Ba mươi hai năm sau, nó chuyển thể thành pháp nhân hành chính, tên tiếng Anh từ NSPO đổi thành TASA, lần đầu tiên đưa "Taiwan" vào tên gọi. Ngày nay, Trung tâm Điều khiển Tân Trúc vận hành 24 giờ theo dõi chín vệ tinh trên quỹ đạo; sau động đất Hoa Liên 0403, sáu phút sau đó đã điều chỉnh lại nhiệm vụ Phúc Vệ 5, ba giờ sau đã chụp ảnh. Ba mươi năm qua, đối ngoại nó luôn nói mình quan sát thời tiết, cho đến Phúc Vệ 8 mới thừa nhận quan sát hành động quân sự; mảnh ghép cuối cùng là tên lửa đưa vào quỹ đạo tự chủ vào thập niên 2030, và nhiệm vụ Mặt Trăng sớm nhất vào năm 2028.'
 date: 2026-06-04
 category: 'Technology'
 tags:
   [
-    'Cơ Quan Vũ Trụ Đài Loan',
+    'Trung tâm Vũ trụ Quốc gia',
     'TASA',
-    'Công Nghệ Vũ Trụ',
+    'Công nghệ vũ trụ',
     'Ngô Tông Tín',
     'Phúc Vệ',
-    'Chủ Quyền Vũ Trụ',
+    'Chủ quyền vũ trụ',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Thiết kế Hệ Vệ Tinh Phúc Vệ 8 Của Cơ Quan Vũ Trụ Đài Loan TASA'
+imageAlt: 'Hình ảnh chính thức của hệ thống vệ tinh viễn cảm quang học Phúc Vệ 8 của Trung tâm Vũ trụ Quốc gia'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T08:43:50.015635+00:00'
+translatedAt: '2026-12-05T15:06:18.072505+00:00'
 ---
 
 Năm 2016, trong video của Năm Ngày "Cứng Đầu", có một người đàn ông trung niên duy trì tên lửa trong một khu đất hoang vu. Anh ấy bị coi là một kẻ điên mộng tưởng, rồi cuối cùng bay lên trời với một tên lửa tự chế. Lần đầu tiên hầu hết người Đài Loan biết về Ngô Tông Tín (吳宗信), không phải thông qua bất kỳ cơ quan chính phủ nào, mà thông qua video này: ông lão tên lửa[^1].
