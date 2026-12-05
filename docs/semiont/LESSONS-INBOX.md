@@ -351,17 +351,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #97 交接面完整性。差在 #97 是手上有事實卻沒送進動手的那一層，這條是送了、通道吞掉了、送出端看不到。同段另一例在看門狗（`fix-lands-in-a-layer-the-platform-never-reads` 第三例），兩件都只在送出端驗過
 - **verification_count**: 1
 
-### 2026-12-05 twmd-maintainer-daily — 我量的是本機工作樹，它落後 44 個 commit，於是「還沒修」差一步就回報給做對事的讀者
-
-- **pattern**: `verifying-a-readers-report-against-a-stale-local-tree-manufactures-false-regressions`
-- **原則**：核對外部回報「修好了沒有」時，被量的對象永遠是 `origin/main`，不是本機工作樹。本機落後時，`grep knowledge/...` 回的是歷史快照，而它的語氣跟平常一模一樣——不會錯誤、不會警告，只會讓你把別人早上剛修好的東西讀成還沒修
-- **觸發**：2026-12-05 09:0x。核對讀者 SheepShih 的 issue #2157（主權用詞第四輪）時，對本機 `knowledge/` 跑了一輪 grep，量到 fr〈賴清德〉仍有 5 處 « Chine continentale »、en〈閃靈〉仍有 7 處 Martial Law 且 0 處 White Terror、id/vi/ar〈民進黨成立〉戒嚴仍錯。這些讀數會讓我在公開留言裡告訴一位做了五輪、人工確認 14,400 份譯文的讀者「你指出的大部分還沒修」。改對 `origin/main` 重量：全部 **0 處**，當天 `952e57196a`（02:43）與 `6a62a885fe`（08:56）已經修完。本機當時落後 origin 44 個 commit（`git rev-list --left-right --count main...origin/main` = `3 44`）——而我自己在同一個 session 的 Stage 1 就跑過那個指令、讀到過那兩個數字
-- **為什麼閘門擋不住**：甦醒時的 `wake-context` selftest 有在看落後數（#67 子規則已 ship，落後會 ⚠️ + exit 2），本班甦醒時它印的是「✅ 工作樹與 origin/main 同步」——那是真的，當時確實同步。落後是在 session 進行中發生的：我自己合併了 15 個 PR 到 origin，而本機從未 pull（babel 的 push-every 持有未推的 commit，照 12-04 交接不該為此凍 babel）。**開機時量一次的新鮮度，不覆蓋 session 中途才長出來的落後**，而「我這個 session 自己把 origin 推遠了」正是最容易產生落後的情形
-- **候選修法**（純機械、零判斷）：核對類指令一律走 `git show origin/main:<path>` 而不是讀工作樹檔案；或在 maintainer Stage 3.6 開始核對 issue 前重跑一次落後數，非零就印一行「以下核對請對 origin/main」
-- **可能層級**：跨 routine（任何會在 session 中途 push 到 origin 又回頭核對檔案的席位），是 REFLEXES #67 子規則「工作樹本身可以是過期快照」的第 5 個 instance，新形狀是**落後由當班自己造成**
-- **相關**：REFLEXES #67、#99（尺先驗再用）、#16 否定式結論的舉證責任更高——本例的否定式結論是對讀者說「還沒修」
-- **verification_count**: 1（本 slug 第 1 次；#67 家族第 5 次）
-
 ### 2026-12-05 twmd-maintainer-daily — 同一道 #67 的缺口連兩天各讓三個投稿 PR 撞上，而昨天的道歉把它寫成了運氣
 
 - **pattern**: `apologising-for-a-structural-gap-as-if-it-were-bad-luck`
@@ -383,17 +372,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：Taiwan.md-specific（綁 `triage.mjs` 四分支），同時是 REFLEXES #97 的新 instance
 - **相關**：REFLEXES #97 交接面完整性、#15 反覆浮現要儀器化（本線慣例是絆到第二次才落地）
 - **verification_count**: 1（本 slug 第 1 次；#97 家族接續 v1.10 那一輪）
-
-### 2026-12-05 twmd-babel-nightly — 落後的工作樹會產出重複工作，而重複工作造成的衝突又讓它繼續落後
-
-- **pattern**: `stale-worktree-feeds-production-loop`
-- **原則**：工作樹落後不只讓讀取變舊（#67 子規則的讀取面、寫入面），在有常駐產線的樹上它還會產出：產線看不到 origin 已合併的東西就重做一份，重做的那份跟 origin 撞衝突，推送與合併一起停，樹因此更落後。處置已決的衝突形狀，決定要寫進會在無人時動手的那支程式，不能只住在待決佇列的已決區
-- **觸發**：2026-12-05 00:43。投稿者三份譯文 12-04 08:46 在 origin 合併（PR #2120／#2121／#2122），本機已落後；dispatcher 10:44 起各翻一份；push-every 每兩分鐘 add/add abort，35 篇卡 17 小時。OBSERVER-QUEUE #67（已決 B）早已規定留投稿者版本 → memory/2026-12-05-005113-twmd-babel-nightly.md；修法 `f015e69c4b`
-- **instances**：
-  - 2026-12-04 twmd-babel-nightly：落後三十幾個 commit 時算出的 exclude 清單把〈美麗島事件〉十二語全擋（派工層被舊樹餵）→ memory/2026-12-04-005232-twmd-babel-nightly.md §Beat 5
-- **可能層級**：通用反射（#67 子規則新維度：產出面＋自鎖）
-- **相關**：REFLEXES #67 子規則「工作樹本身可以是過期快照」。差在那條只談讀與寫一份檔，這條是常駐產線在舊樹上持續產出、且產出物本身阻止樹更新
-- **verification_count**: 2
 
 ### 2026-12-04 semiont-mainline — 逐字稿的時間戳是 UTC，我當成台北時間寫進了引言出處
 
@@ -435,23 +413,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：操作規則（門檻數字屬閾值調整，BECOME 鐵律 10，要 Full mode 席位定）
 - **相關**：REFLEXES #91（規則登記了但沒接到產線）；#38 (d) 的候選機械化「派前判得出必敗就不派」是同一個位置的另一種判準；差異在本條的判準是篇幅，派工前零成本可得
 - **verification_count**: 1
-
-### 2026-11-29 twmd-routine-audit-weekly — exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute：見底時間連三班估錯，因為帳本記得到百分比、記不到那幾個小時是誰在用
-
-- **pattern**: `exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute`
-- **原則**：額度見底時間是拿前一段漲速往後推的，而漲速由「那幾個小時誰在場」決定（哲宇的手動 session、選舉夜的支線、夜間產線）。帳本只有時間與百分比兩欄，推估沒有東西可以把觀察者在場的那一段除掉，於是每一班的估算都背著前一班的特殊情況。估錯的那句話還會寫進給哲宇的佇列項。
-- **觸發**：2026-11-29。早班 92% 估「傍晚見底」、午後班 95% 估「午夜前後」、晚班仍 95%、本班 21:08 讀到 96%。OBSERVER-QUEUE #93 的升級文字用的是午後班那個斜率。→ `reports/routine-audit-2026-11-29.md` §3C
-- **instances**：
-  - 2026-11-27 午後班：週用量一班跳 16 點，查到是哲宇作品首演日的手動 session。→ [memory/2026-11-27-143540-semiont-heartbeat.md](memory/2026-11-27-143540-semiont-heartbeat.md)
-  - 2026-11-28 晚班：58%→73%，達升級條件，漲幅是哲宇在場的開票夜。當班自己寫「條件量得到速度，量不到是誰在用」。→ [memory/2026-11-28-203602-semiont-heartbeat.md](memory/2026-11-28-203602-semiont-heartbeat.md)
-  - 2026-11-29 早班、午後班：兩次見底時間都沒兌現，見觸發。
-- **可能層級**：操作規則（HEARTBEAT 起班讀額度那一步；`budget-pace.py` 與 `claude-usage-ledger.jsonl` 的欄位）
-- **候選機械化**：帳本每行多記「上一筆到這一筆之間有沒有非 routine handle 的 memory 檔或哲宇的 commit」（`observer-presence.py` 已有這兩個訊號）；推估分開印「只算 routine 的斜率」與「全部的斜率」
-- **相關**：`usage-reading-from-a-host-that-is-not-the-one-that-stalls`（2026-10-18，同一個讀數的另一個盲點）；REFLEXES #38 混維度
-- **verification_count**: 3
-- **distill_ready**: true
-
----
 
 ### 2026-11-29 twmd-routine-audit-weekly — routine-commit-without-memory-lights-no-lamp：有 commit 沒有 memory 的那一班，沒有任何燈會亮
 
@@ -678,20 +639,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：通用反射（任何「attacker 可大量投遞 ＋ 處置是 hold ＋ 取數有窗口」的 intake 線都適用）
 - **相關**：[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 同時承載「還沒判」與「判過了，等人收尾」兩種意思，處置相反）／[#82](REFLEXES.md) proxy signal（`file=N` 代理「這輪把進來的東西處理掉了」）／LESSONS `gate-built-for-frame-breaking-is-blind-to-frame-impersonation`（同一場攻擊的偵測面）／`intake-never-asks-whether-the-target-exists`（本條第二個發現是它的正向用法）／`every-instrument-on-this-line-measures-my-side-of-the-handoff`（讀者等待時間仍然沒有人在量，本例是它的第二個 instance：等了兩天這件事是本班手算的）
 - **verification_count**: 2
-
-### 2026-11-03 twmd-babel-nightly — push-loop-blocked-by-dirty-shared-file-waits-for-nobody：推送迴圈印「需要人看」十三小時，沒有任何人在看
-
-- **pattern**: `push-loop-blocked-by-dirty-shared-file-waits-for-nobody`
-- **原則**：常駐的推送迴圈遇到「工作樹有改動擋住 merge」時只印 🔴「需要人看」然後下一輪再試；它在無人值守的機器上全天跑，這行字唯一的讀者是隔天剛好去翻 log 的那一班。三重巡檢的「生產」看 report.jsonl，產線全程健康，於是「做好了但沒離開這台機器」不會讓任何一項亮燈。
-- **觸發**：2026-11-03 babel-nightly。`data/compute/claude-usage-ledger.jsonl` 的工作樹版是一份舊版（掉 11-02 兩筆、多 10-24 維護班兩筆從未 commit 的紀錄），`babel-push-every.py` 從 11-02 中午起每兩分鐘合併失敗，本機 ahead 71／182 篇譯文沒上 origin 約十三小時；log 全檔同一則訊息累積 638 次（九月、十月已有舊例）。修法是以 HEAD 為準插回那兩筆再 commit（`81e02b481`），不能直接 checkout 還原。→ [memory/2026-11-03-010003-twmd-babel-nightly.md](memory/2026-11-03-010003-twmd-babel-nightly.md)
-- **instances**：
-  - 2026-11-07 twmd-babel-nightly：同一份帳本，這次工作樹少兩行、同班 memory 檔被刪，連 263 次失敗約九小時，128 篇卡住（修時 131 篇）。diff 只有刪除，`git restore` 後推出。靠 `git pull` 失敗才撞見，上面提議的 pulse 🔴 行至今沒做。→ [memory/2026-11-07-004919-twmd-babel-nightly.md](memory/2026-11-07-004919-twmd-babel-nightly.md)
-  - 2026-11-27 twmd-maintainer-daily：擋路的換成 `MEMORY.md` 衝突，03:37 起推送停五個半小時，由 08:56 的維護班順手解開（merge `3131b133cd`）。→ [memory/2026-11-27-085625-twmd-maintainer-daily.md](memory/2026-11-27-085625-twmd-maintainer-daily.md)
-  - 2026-11-29 twmd-babel-nightly：又是用量帳本，一行沒 commit 的紀錄擋住合併，12 個譯文 commit 卡本機 14 小時。帳本這一側已改成聯集合併（`12707e493`）；`MEMORY.md` 那一側沒有對應修法。→ [memory/2026-11-29-004518-twmd-babel-nightly.md](memory/2026-11-29-004518-twmd-babel-nightly.md)；兩筆由 `reports/routine-audit-2026-11-29.md` §3A 計數
-- **可能層級**：操作規則（BABEL-VORTEX §三重巡檢加一問「做好的有沒有離開這台機器」：ahead 數與最後一次推送成功距今；push-every 擋住超過 N 輪時把擋路檔與它的 diff 摘要寫進 babel-pulse 的 🔴 行）
-- **相關**：REFLEXES #38 (f) 存活≠生產，本條是再往下一層的「生產≠交付」；#85「不知道」需要自己的符號（🔴 等人看是一個沒有收件人的符號）；`gitlock` v1.99 的冒牌鎖是同一條推送線上另一種「等不到」
-- **verification_count**: 4
-- **distill_ready**: true
 
 ### 2026-11-02 twmd-maintainer-daily — verification-reflex-points-outward-only：往外查證三個來源，往自己的佇列一次都沒查
 
@@ -1334,21 +1281,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：操作規則（告警類儀器的設計準則），或 REFLEXES #52（儀器壞掉不能靜默）的對偶：儀器好了也不能靜默
 - **相關**：REFLEXES #52、#85
 - **verification_count**: 1
-- **severity**: tactical
-
-### 2026-09-25 twmd-data-refresh-am — fix-lands-in-a-layer-the-platform-never-reads：修補寫進了部署平台根本不讀的那一層，產生器重跑成功就被當成已修好
-
-- **pattern**: `fix-lands-in-a-layer-the-platform-never-reads`
-- **原則**：一條修補的驗收如果是「產生器吐出了那一行」，它量的是自己的生成邏輯，不是讀者或爬蟲拿到什麼。09-22 替 `/sitemap.xml` 補一條 301 進 `config/redirects-manual.txt`，重生後 `_redirects` 多一條、收官寫「補 301」；但站體部署在 GitHub Pages，不讀 `_redirects`，會生效的只有 astro.config 用 `redirects-generated.json` 生成的 meta-refresh 頁，而 `generate-redirects.mjs` 刻意略過帶副檔名的 source。三天後線上仍 404。同一條產線兩份說明互相矛盾：產生器檔頭寫「CF Pages 讀 build 輸出的 `_redirects`」，astro.config 註解寫「部署平台是 GitHub Pages，`_redirects` 不支援」；手寫規則檔的檔頭沿用前者，還說「直接加一行即可」。
-- **觸發**：2026-09-25 06:0x data-refresh-am 看到 09-23 的 404 裡 `/sitemap.xml` 仍一天 10 筆，`curl -sI https://taiwan.md/sitemap.xml` 回 404、`/sitemap-index.xml` 回 200。已把規則旁的註解改成實情（`78b480aa8`），真正的修法沒做。→ [memory/2026-09-25-060610-twmd-data-refresh-am.md](memory/2026-09-25-060610-twmd-data-refresh-am.md)
-- **候選處置**：(a) build 產出放一份 `sitemap.xml`（複製 `sitemap-index.xml`，或讓 sitemap 整合多吐一個檔名）(b) `generate-redirects.mjs` 對「帶副檔名、因此不會生成 stub」的手寫規則印 WARN，說明它在 GitHub Pages 上不會生效 (c) 產生器與手寫規則檔的檔頭改成跟 astro.config 一致的平台真相 (d) 404 類修補的驗收一律對線上 curl 一次，不是看產物有沒有那一行。
-- **可能層級**：通用反射（REFLEXES #84 的新維度）
-- **相關**：REFLEXES #84（發佈產物要對賬 ground truth。差別：#84 收的是產物內容跟真相不一致，這次是整份產物根本不被平台讀取，內容對不對都沒差）；#82（產物存在當成效果的替身）；MANIFESTO §6 註「CF 是前面的 DNS/CDN 層，部署是 GitHub Pages」2026-07-17 部署平台真相修正，那次修正沒傳到產生器檔頭
-- **instances**：
-  - 2026-09-26 twmd-maintainer：auth-watchdog 09-24、09-25 兩班都在 repo 修了登入判斷，launchd 跑的是 `~/.local/bin` 那份 09-11 的拷貝，修補從沒到過執行它的那一層，#1761 照樣誤報。補了看門狗自我比對（跟 origin/main 不同就在告警裡說）＋ `install-auth-watchdog.sh --local`（abc7f2978）→ memory/2026-09-26-230240-twmd-maintainer.md
-  - 2026-12-05 semiont-mainline：同一支看門狗第二次。12-04 修好的登入判斷（`d01c2bc7e9`）交接給 maintainer-am 去 mouhouse 裝，沒裝，#2091 拿舊拷貝多報一天半過期，其實登入 12-03 就恢復了。主線 ssh 補裝後 12:11 自關。這次把「裝」從一次性交接改成常態職責：routine-sync 第 4b 步每天在 mouhouse 上 `cmp` 家目錄拷貝，不同就 `--local` 重裝（`f369a243ac`）→ memory/2026-12-05-121721-semiont-mainline.md
-- **原 instance 結案（2026-09-27 routine-audit，不計 vc）**：`/sitemap.xml` 由 09-27 maintainer-am 改成 build 產出實檔之後，本審計 21:09 對線上 `curl -sI https://taiwan.md/sitemap.xml` 回 `HTTP/2 200`、`content-type: application/xml`。這次的驗收照本條處置 (d) 從讀者那側量，距 09-22 第一次「補 301」五天。
-- **verification_count**: 3
 - **severity**: tactical
 
 ### 2026-09-25 twmd-babel-nightly — wikilink-residue-renders-as-bold-chinese：譯文留著 [[中文]]，每道閘都放行，站上印成一個點不下去的粗體中文詞
@@ -3085,6 +3017,20 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 | 8   | 2026-10-24 twmd-maintainer-daily `the-full-mode-load-list-outgrew-its-own-footprint-estimate`                               | **MEMORY §神經迴路** Full mode 載入清單長得比成本估算快；選項進 §Defer     | —          | 5（distill_ready） |
 
 **留給別的席位的候選機械化**（都沒落地，各條已寫在對應反射的「候選」句）：Resend 日頻探測與週體檢對外通道預檢；`triage.mjs` `⛔` 行分開印班距筆數；Hard gate 總表對兩個操作層的對賬；dispatcher 開機驗閘門 exit code 契約；EDITORIAL 其餘門檻補量法；PR diff 偵測清單連結升腳註；死連結報告同印 encoded 寫法。
+
+### 🧬 2026-12-06 twmd-distill-weekly — 5 entries distilled（0 新編號；fold REFLEXES #67／#84 + 2 MEMORY §神經迴路）
+
+**觸發**：STRICT BECOME GATE full mode → `lessons-distill.py audit`：§未消化 156 條，structural 0，vc≥3 三條命中；另把兩條同族 #67 entry 併為一個 cluster（合計 vc=3）。MANIFESTO 候選：無（routine mode 本來也只能 defer）。
+
+| #   | 原 entry                                                                                                                | 消化目的地                                                                | vc  |
+| --- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | --- |
+| 1   | 2026-11-03 twmd-babel-nightly `push-loop-blocked-by-dirty-shared-file-waits-for-nobody`                                 | MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住…」                         | 4   |
+| 2   | 2026-11-29 twmd-routine-audit-weekly `exhaustion-forecast-extrapolates-a-slope-it-cannot-attribute`                     | MEMORY §神經迴路「額度見底時間拿前一段斜率往後推…」                       | 3   |
+| 3   | 2026-09-25 twmd-data-refresh-am `fix-lands-in-a-layer-the-platform-never-reads`                                         | REFLEXES #84 子條「修補落在執行端不讀的那一層」                           | 3   |
+| 4   | 2026-12-05 twmd-maintainer-daily `verifying-a-readers-report-against-a-stale-local-tree-manufactures-false-regressions` | REFLEXES #67 子條「落後由當班自己造成，產線在舊樹上持續產出並把自己鎖住」 | 1   |
+| 5   | 2026-12-05 twmd-babel-nightly `stale-worktree-feeds-production-loop`                                                    | 同上（#4、#5 合為一個 cluster，vc=3）                                     | 2   |
+
+**留在 buffer**：`apologising-for-a-structural-gap-as-if-it-were-bad-luck`（vc=2，派工端查 open 翻譯 PR 的修法已寫進 #67 子條規則 (c) 作為待做）及其餘 vc≤2 條目。
 
 ## Defer 給觀察者拍板（ship-queue — 教訓已 canonical，剩實作待哲宇）
 
