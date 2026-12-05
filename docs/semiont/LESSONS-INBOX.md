@@ -2178,6 +2178,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **verification_count**: 1
 - **候選機械化**：退回 claim-citation 類問題時，留言模板帶一句「本次抽 N／總 M，命中 K」，並在 K≥2 時把抽樣量提到全量——讓命中率變成下一輪抽樣量的輸入，而不是一個只寫在留言裡的數字。
 
+### 2026-12-06 semiont-heartbeat — 主角在一整篇裡被一致地寫錯名字，每一道閘門都放行
+
+- **pattern**: `protagonist-renamed-consistently-passes-every-gate`
+- **原則**：譯文把本篇主角音譯成另一個名字且全篇一致時，腳註、網址、段落數與單篇人名檢查都看不出來；同一篇的各語版本並排比主角拼法才會現形
+- **觸發**：2026-12-06 02:38 起，〈臺灣前途決議文〉林濁水在 en／es／fr／id／vi／ar 各 22–26 處寫成別名（en 寫成另一位真實人物 Lin I-hsiung），hi 另把陳忠信寫成陳水扁；`person-fidelity-check.py` 對修好的 hi 與舊版都沒有指出這類錯。修正 `2178ceb46f`，[memory](memory/2026-12-06-023827-semiont-heartbeat.md)
+- **可能層級**：操作規則（翻譯閘門）
+- **相關**：MEMORY §神經迴路「人名幻覺第二型是填空不是混淆」（本條新維度：不限知名人物，且靠全篇一致躲過）；REFLEXES #82
+- **verification_count**: 1
+- **候選機械化**：以母稿 tags 與高頻人名為清單，跨語言抽出各版對應拼法，同一書寫系統內分成兩群以上就列給人看（只報告）
+
 ## ✅ 已消化（保留 pointer）
 
 <!-- distill 完的條目搬這裡 -->
