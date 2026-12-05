@@ -59,6 +59,13 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-05 台灣花磚 — maintainer-pr-sweep 歸檔（貢獻者 CKS40660 以 PR #2173 交稿，當日 merge＋heal）
+
+- **Article**: [knowledge/Culture/台灣花磚.md](../../knowledge/Culture/台灣花磚.md)
+- **Pipeline**: 無——貢獻者投稿（PR #2173 merge commit `aa37006475`），對應 INBOX 2026-12-03 哲宇點名的 P0 NEW 條目。投稿者自述由 AI 起草、未逐句審閱
+- **Heal**：Sonnet 對 6 個腳註逐條讀原文（中央社、TVBS、遠見、深井明比古 PDF、臺史博、館方官網）＋ Commons API 核兩張圖授權，10 條 9 條逐字相符；改一處「顯示家世」→原文「彰顯富貴」。補 `curation: incubating`、slug `taiwan-flower-tiles`、〈鐵窗花〉回連
+- **待補**：INBOX 已轉 EVOLVE，維持 P0（技法、產地廠名、堀込憲二年代說、母題寓意出處、篇幅約 2,270 字）
+
 ### 2026-12-04 台灣公投制度＋台灣與核能的討論 EVOLVE — 第 22 案公告結果
 
 - **Path**: knowledge/Politics/台灣公投制度.md、knowledge/Society/台灣與核能的討論.md
