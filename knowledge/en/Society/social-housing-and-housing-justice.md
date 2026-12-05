@@ -1,15 +1,15 @@
 ---
-title: 'Social Housing and Residential Justice'
-description: 'How Taiwan achieves residential justice through social housing policies, ensuring everyone has a place to live'
+title: 'Social Housing and Housing Justice'
+description: 'With Taipei''s house price-to-income ratio at 16.43, an average family would need to work for sixteen years without spending a cent to afford a home, making housing one of Taiwan''s most urgent policy issues. The "8 Years, 200,000 Social Housing Units" initiative launched in 2016 follows a dual track of constructing 120,000 units directly and managing 80,000 units through subleasing and management services. The government estimates that by the end of 2024, the total will reach 213,980 units, achieving 107% of the target. The Housing Act mandates that at least 40% of social housing be rented to disadvantaged groups and 20% to families with children, with rents set at 30% to 80% of market rates, utilizing mixed-income design to prevent the concentration of poverty.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'social housing',
-    'residential justice',
-    'housing policy',
-    'rental management',
-    'urban renewal',
+    'Social Housing',
+    'Housing Justice',
+    'Housing Policy',
+    'Subleasing and Management',
+    'Urban Renewal',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T13:04:21+08:00'
+translatedAt: '2026-12-05T17:04:45.101767+00:00'
 ---
 
 # Social Housing and Residential Justice

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T01:03:37+08:00",
-    "zhCommitHead": "26d0e55778",
+    "lastUpdated": "2026-12-06T01:09:27+08:00",
+    "zhCommitHead": "ee87a6bf86",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1210,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 7,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 9,
         "orphan": 0
       },
@@ -36,17 +36,17 @@
       },
       "ko": {
         "total_zh": 1210,
-        "fresh": 1166,
+        "fresh": 1167,
         "stale": 9,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 9,
         "orphan": 0
       },
       "es": {
         "total_zh": 1210,
-        "fresh": 1166,
+        "fresh": 1167,
         "stale": 11,
-        "metadata_stale": 24,
+        "metadata_stale": 23,
         "missing": 9,
         "orphan": 0
       },
@@ -92,25 +92,25 @@
       },
       "ar": {
         "total_zh": 1210,
-        "fresh": 1166,
+        "fresh": 1167,
         "stale": 10,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 9,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1210,
-        "fresh": 1176,
+        "fresh": 1177,
         "stale": 5,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 9,
         "orphan": 0
       },
       "de": {
         "total_zh": 1210,
-        "fresh": 1122,
+        "fresh": 1123,
         "stale": 29,
-        "metadata_stale": 50,
+        "metadata_stale": 49,
         "missing": 9,
         "orphan": 0
       }
@@ -3714,8 +3714,8 @@
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
           "translatedAt": "2026-12-05T16:36:11.607339+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "cf109b40",
+          "translationLastModified": "2026-12-06T01:03:38+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 38897,
@@ -50998,8 +50998,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-05T15:09:50.548608+00:00",
-          "translationLastCommit": "a5db3329",
-          "translationLastModified": "2026-11-07T12:06:42+08:00",
+          "translationLastCommit": "cf109b40",
+          "translationLastModified": "2026-12-06T01:03:38+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 70325,
@@ -51044,20 +51044,18 @@
         "ru": {
           "path": "ru/Lifestyle/taiwan-queuing-culture.md",
           "translatedFrom": "Lifestyle/排隊.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
-          "translatedAt": "2026-11-07T02:35:33.153910+00:00",
+          "translatedAt": "2026-12-05T17:04:20.400764+00:00",
           "translationLastCommit": "94198e5b",
           "translationLastModified": "2026-11-07T12:27:13+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 111368,
+          "bytes": 112124,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Lifestyle/taiwan-queuing-culture.md",
@@ -72042,20 +72040,18 @@
         "en": {
           "path": "en/Society/social-housing-and-housing-justice.md",
           "translatedFrom": "Society/社會住宅與居住正義.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "b3d91b836c",
           "sourceContentHash": "sha256:0989f07af63c2d2b",
           "sourceBodyHash": "sha256:911bf6acff0d4788",
-          "translatedAt": "2026-10-02T13:04:21+08:00",
+          "translatedAt": "2026-12-05T17:04:45.101767+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 24601,
+          "bytes": 25271,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/social-housing-and-housing-justice.md",
@@ -75238,20 +75234,18 @@
         "ar": {
           "path": "ar/Society/public-housing-justice.md",
           "translatedFrom": "Society/國宅與居住正義.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "3986697bd5",
           "sourceContentHash": "sha256:aab8147d38e7da5e",
           "sourceBodyHash": "sha256:72dccf40750266ac",
-          "translatedAt": "2026-11-19T08:08:55.248200+00:00",
+          "translatedAt": "2026-12-05T17:04:07.084960+00:00",
           "translationLastCommit": "9ce62fd2",
           "translationLastModified": "2026-11-19T17:39:49+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 85714,
+          "bytes": 86224,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ru": {
           "path": "ru/Society/public-housing-justice.md",
@@ -107642,20 +107636,18 @@
         "de": {
           "path": "de/People/lin-liang-childrens-literature.md",
           "translatedFrom": "People/林良.md",
-          "sourceCommitSha": "20dcddf339",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:ff949a14cc54475a",
           "sourceBodyHash": "sha256:99fcaed64626278d",
-          "translatedAt": "2026-11-25T05:21:04.924822+00:00",
+          "translatedAt": "2026-12-05T17:04:33.913688+00:00",
           "translationLastCommit": "3c51def6",
           "translationLastModified": "2026-11-25T14:52:07+08:00",
           "inferred": false,
           "footnoteDefs": 37,
-          "bytes": 34104,
+          "bytes": 34149,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -169912,8 +169904,8 @@
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
           "translatedAt": "2026-12-05T16:05:13.735483+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "cf109b40",
+          "translationLastModified": "2026-12-06T01:03:38+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 67107,
@@ -174710,20 +174702,18 @@
         "es": {
           "path": "es/Food/dandan-hamburger.md",
           "translatedFrom": "Food/丹丹漢堡.md",
-          "sourceCommitSha": "e974b4c9e",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
-          "translatedAt": "2026-09-09T21:26:51+08:00",
+          "translatedAt": "2026-12-05T22:50:12+08:00",
           "translationLastCommit": "db8c390c",
           "translationLastModified": "2026-09-22T00:50:12+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 36393,
+          "bytes": 34119,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/dandan-hamburger.md",
@@ -231638,20 +231628,18 @@
         "ko": {
           "path": "ko/Culture/taiwan-baseball-culture.md",
           "translatedFrom": "Culture/台灣棒球文化.md",
-          "sourceCommitSha": "25b97c085",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
-          "translatedAt": "2026-09-27T00:56:39+08:00",
+          "translatedAt": "2026-12-05T17:04:56.745628+00:00",
           "translationLastCommit": "94a613b5",
           "translationLastModified": "2026-09-27T00:57:04+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 15895,
+          "bytes": 16394,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-baseball-culture.md",

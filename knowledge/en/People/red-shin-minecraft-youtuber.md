@@ -1,14 +1,14 @@
 ---
-title: "Ashen: After Eleven Years of Daily Uploads, Why Are There Still New Videos After a 'Permanent Hiatus'?"
-description: "A game commentary creator who established their channel over ten years ago and claimed to have never missed a daily update in eleven years. In 2021, they stopped daily uploads, quit YouTube as a full-time job, and switched to casual posting. In 2023, they announced the main channel would permanently cease updates, retaining only livestreams and 'Gaoshenma' co-produced with Matian. Three years later, the main channel reappeared with a Minecraft collaboration long-form video; the channel description still reads 'retired, I only film when I feel like it.' The retraction of the word 'retirement' is the fixed next-episode schedule that viewers once held."
+title: 'Andrew: Why are there still new videos after eleven years of daily uploads and a "permanent hiatus"'
+description: 'A Taiwanese gaming content creator who describes his eleven-year streak of uninterrupted daily uploads. He established his channel in 2009, stopped daily updates in 2021, and transitioned from YouTube as a full-time job to a more casual upload schedule. In 2023, he announced that his main channel would permanently stop updating starting October 15, retaining only livestreams and the co-produced series "Gao Shen Ma" with Matt. Three years later, Minecraft collaboration long-form videos have reappeared on his main channel, while his channel bio still reads "I''ll film whenever I feel like it in retirement": what was retracted upon retirement wasn''t the creation itself, but the fixed schedule that viewers once held.'
 date: 2026-07-15
 category: 'People'
 tags:
   [
-    'Ashen',
+    'Andrew',
     'YouTuber',
     'Minecraft',
-    'Gaoshenma',
+    'Gao Shen Ma',
     'Taiwanese Internet Culture',
     'Creator Labor',
   ]
@@ -20,7 +20,7 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-07/阿神.md'
 readingTime: 18
 image: '/article-images/people/ashan-2026-return-minecraft.webp'
-imageAlt: "The official Minecraft thumbnail features two imposter monsters in the center, with Ashen and Snow Rabbit's block characters on either side, and the title reads 'Minecraft's Scariest Imposter'."
+imageAlt: 'The official Minecraft thumbnail features two Doppelganger monsters in the center, flanked by the blocky characters of Andrew and Xuetu, with the title reading "The Scariest Minecraft Doppelgangers"'
 imageCredit: '阿神官方 YouTube 頻道'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.youtube.com/watch?v=60n6gPUEl7s'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/阿神.md'
-sourceCommitSha: '2a5b98d9cd'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:5d4d8978fc43c7cd'
 sourceBodyHash: 'sha256:02c4e1b3fececdae'
-translatedAt: '2026-11-27T00:18:25.365543+00:00'
+translatedAt: '2026-12-05T16:29:54.317990+00:00'
 ---
 
 > **30-Second Overview:** On July 15, 2026, A Shen's official channel showed 3.31 million subscribers and 5,622 videos; the latest collaborative Minecraft long-form video was uploaded only one day prior, yet its description still read "Retiring, I only make videos when I feel like it." He once claimed to have uploaded daily for eleven years, leaving his full-time YouTube career in 2021 and announcing a halt to uploads on his main channel in 2023, while continuing to produce "Gaoshénma" with Ma Tian via live streams. Seeing these three statuses together makes the meaning of retirement clear: daily updates were no longer an open commitment, nor had creation permanently ended.

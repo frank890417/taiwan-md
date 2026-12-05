@@ -1,15 +1,15 @@
 ---
-title: 'The Little Tigers: Bought Melodies, Filled with Our Own Youth'
-description: "In 1988, a Chinese Television Agency (CTV) talent show sought three boys to accompany the girl group Little Cats; the result was an idol group covering Japanese songs and imitating Japan's Shonentai. From selling 200,000 copies in five days to being chased by fans from Taipei to Kaohsiung, and finally crossing the Strait in 1991: almost all parts were imported, yet Taiwan remembered it as the most solid generation of youth. The three most popular bodies later crossed the Strait as well."
+title: 'Little Tigers: Purchased Melodies Filled with Their Own Youth'
+description: 'In July 1988, the CTS talent show "Youth Grand Battle" selected three boys to accompany the female group Little Cats, creating a pre-designed idol group. Modeled after Japan''s Shonentai, their biggest hit "Green Apple Paradise" was a licensed cover of a Shonentai song with Chinese lyrics added. Their first album in 1989 sold nearly 200,000 copies in five days, with fans following them from Taipei all the way to Kaohsiung. By 1991, they had even brought their songs of youth across the Taiwan Strait. While almost all the components were imported, Taiwan metabolized them into the most enduring youthful memory for an entire generation.'
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
 tags:
   [
-    'Taiwan Pop Music',
+    'Taiwanese Pop Music',
     'Idol Groups',
-    'The Little Tigers',
-    '1980s Music',
+    'Little Tigers',
+    '80s Music',
     'Youth Culture',
   ]
 subcategory: '流行文化'
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-10T17:42:50+08:00'
+translatedAt: '2026-12-05T15:36:59.186832+00:00'
 ---
 
 # The Little Tigers: Bought Melodies, Filled with Our Own Youth
