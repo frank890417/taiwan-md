@@ -1,16 +1,16 @@
 ---
-title: 'Văn hóa ẩm thực từ gạo của Đài Loan'
-description: 'Từ 85 kg/năm xuống còn 42 kg: Cuộc cách mạng ẩm thực và sự kiên trì văn hóa của một đảo nước gạo'
+title: 'Văn hóa ẩm thực gạo tại Đài Loan'
+description: 'Lượng tiêu thụ gạo bình quân đầu người của người dân Đài Loan đã giảm từ 85 kg vào năm 1985 xuống còn 42,1 kg vào năm 2024; đặc biệt vào năm 2022, lượng tiêu thụ thịt lần đầu tiên vượt qua ngũ cốc. Từ loại gạo Bồng Lai thời kỳ Nhật thuộc, đến bún gạo được thổi bởi gió Cửu Giáng vùng Tân Trúc, hay cuộc chiến bánh chưng Nam - Bắc trong dịp Tết Đoan Ngọ cùng các loại bánh làm từ bột gạo trong lễ hội, cơm từng là định nghĩa cốt lõi của một "bữa ăn chính". Đối mặt với làn sóng ăn ngoài, các nền tảng giao hàng và sự Tây hóa trong chế độ ăn uống, việc ứng dụng bột gạo vào làm bánh, xây dựng thương hiệu địa phương và giáo dục nông nghiệp thực phẩm đang nỗ lực giúp hòn đảo lúa gạo này tìm lại cảm giác thiêng liêng của những bữa cơm sum họp gia đình.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'ẩm thực từ gạo',
-    'gạo lứt',
+    'văn hóa ăn gạo',
+    'lúa gạo',
     'văn hóa truyền thống',
-    'món ăn lễ hội',
+    'thực phẩm lễ hội',
     'nông nghiệp',
-    'biến đổi ẩm thực',
+    'sự thay đổi trong chế độ ăn uống',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Bánh chưng ngày Tết Nguyên Đán'
+imageAlt: 'Bánh chưng dịp Tết Đoan Ngọ'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-23T22:11:54+08:00'
+translatedAt: '2026-12-05T17:29:25.687759+00:00'
 ---
 
 # Văn hóa ẩm thực từ gạo của Đài Loan
