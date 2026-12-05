@@ -10,10 +10,11 @@
 //
 // 用法：node docs/brand/tile/hero-wall.mjs
 //   輸出四張，都從牆的正中間往兩邊裁（首頁背景置中靠底、高度撐滿，螢幕越寬看到越多欄）：
-//     hero-wall-s.webp   1320 寬：手機 ≤480px
-//     hero-wall-m.webp   2160 寬：481–768px
-//     hero-wall.webp     4300 寬：769–1920px
+//     hero-wall-s.webp   1320 寬：螢幕寬不到 480px
+//     hero-wall-m.webp   2160 寬：480–767px
+//     hero-wall.webp     4300 寬：768–1920px
 //     hero-wall-xl.webp  整面：1921px 以上
+//   （分界跟著 Tailwind 4 的 max-[480px]、max-[768px]：寫的是「小於」，不含等於）
 //   寬度怎麼算：每排 334 像素，首頁一排在桌機 152px、手機 124px 高，
 //   所以桌機一個 CSS 像素對 2.2 個檔案像素、手機 2.7 個；各檔寬度＝該級距最寬的螢幕 × 這個倍數。
 //   這張在首屏，可能是最大內容繪製（LCP）的那個元素，所以分級載入，品質 76（1:1 跟 84 並排看不出差）。
