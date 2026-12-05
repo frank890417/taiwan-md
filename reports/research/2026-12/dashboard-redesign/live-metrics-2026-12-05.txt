@@ -1,0 +1,243 @@
+desktop-1440-dark dark
+mobile-390-dark dark
+{
+ "tIdle": 2603,
+ "secs": [
+  {
+   "id": "vitals",
+   "h": 280,
+   "top": 628,
+   "h2": "生命徵象 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 5,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "activity",
+   "h": 384,
+   "top": 965,
+   "h2": "最近活動 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 11,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "registry",
+   "h": 1420,
+   "top": 1406,
+   "h2": "文章總覽表 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 3989,
+   "canvases": 0,
+   "tables": 1,
+   "rows": 1205,
+   "buttons": 7
+  },
+  {
+   "id": "health-distribution",
+   "h": 492,
+   "top": 2882,
+   "h2": "健康分布 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 4,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "organism",
+   "h": 745,
+   "top": 3430,
+   "h2": "器官解剖 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 16,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "translation",
+   "h": 1724,
+   "top": 4231,
+   "h2": "翻譯覆蓋 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 13,
+   "canvases": 0,
+   "tables": 1,
+   "rows": 14,
+   "buttons": 0
+  },
+  {
+   "id": "i18n-ui-coverage",
+   "h": 1587,
+   "top": 6012,
+   "h2": "介面字串翻譯覆蓋率 資料更新 2026-12-05 13:29 (19 分鐘前)",
+   "svgs": 173,
+   "canvases": 0,
+   "tables": 1,
+   "rows": 13,
+   "buttons": 0
+  },
+  {
+   "id": "immune",
+   "h": 1306,
+   "top": 7656,
+   "h2": "免疫系統 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 8,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 1
+  },
+  {
+   "id": "spores",
+   "h": 1595,
+   "top": 9019,
+   "h2": "繁殖系統 — 孢子與成效 資料更新 2026-12-05 13:29 (19 分",
+   "svgs": 20,
+   "canvases": 0,
+   "tables": 2,
+   "rows": 12,
+   "buttons": 0
+  },
+  {
+   "id": "contributors",
+   "h": 2106,
+   "top": 10670,
+   "h2": "貢獻者排行榜 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 30,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "growth",
+   "h": 419,
+   "top": 12832,
+   "h2": "成長時間軸 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 1,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "content-analysis",
+   "h": 773,
+   "top": 13308,
+   "h2": "內容成長分析 資料更新 2026-12-05 13:30 (19 分鐘前)",
+   "svgs": 1,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "ops-status",
+   "h": 2175,
+   "top": 14138,
+   "h2": "營運狀態",
+   "svgs": 5,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "analytics",
+   "h": 4163,
+   "top": 16369,
+   "h2": "即時脈搏 資料更新 2026-12-05 06:03 (7 小時前)",
+   "svgs": 15,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "supporters",
+   "h": 2259,
+   "top": 20589,
+   "h2": "",
+   "svgs": 17,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  },
+  {
+   "id": "next-steps",
+   "h": 445,
+   "top": 22905,
+   "h2": "下一步",
+   "svgs": 4,
+   "canvases": 0,
+   "tables": 0,
+   "rows": 0,
+   "buttons": 0
+  }
+ ],
+ "domNodes": 54070,
+ "scrollH": 24398,
+ "nav": {
+  "dcl": 1445,
+  "load": 1459
+ },
+ "lcp": 1580,
+ "api": [
+  {
+   "n": "/api/dashboard-vitals.json",
+   "t": 667,
+   "d": 690,
+   "dur": 213
+  },
+  {
+   "n": "/api/dashboard-articles.json",
+   "t": 397412,
+   "d": 1995949,
+   "dur": 669
+  },
+  {
+   "n": "/api/dashboard-translations.json",
+   "t": 2884,
+   "d": 32213,
+   "dur": 205
+  },
+  {
+   "n": "/api/dashboard-organism.json",
+   "t": 2310,
+   "d": 37553,
+   "dur": 224
+  },
+  {
+   "n": "/api/dashboard-i18n.json",
+   "t": 967,
+   "d": 4466,
+   "dur": 229
+  },
+  {
+   "n": "/api/dashboard-analytics.json",
+   "t": 13107,
+   "d": 66466,
+   "dur": 240
+  },
+  {
+   "n": "/api/contributors.json",
+   "t": 4377,
+   "d": 34620,
+   "dur": 155
+  },
+  {
+   "n": "/api/dashboard-spores.json",
+   "t": 6452,
+   "d": 53631,
+   "dur": 193
+  }
+ ],
+ "totalTransfer": 1103488,
+ "totalDecoded": 4468584,
+ "nRes": 41
+}
