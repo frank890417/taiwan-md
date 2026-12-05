@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-28T23:10:53.619028+00:00'
+translatedAt: '2026-12-05T23:45:09.185710+00:00'
 ---
 
 > **Resumo em 30 segundos:** As grades de ferro (tiechuanghua) já apareciam na arquitetura de Taiwan durante o período colonial japonês, mas foram interrompidas pela reciclagem de metais durante a guerra. Elas se popularizaram entre o final da década de 1960 e a de 1970, acompanhando o aumento das residências e do suprimento de aço. Além de funções de segurança, iluminação e decoração, elas registram as profissões, crenças e memórias familiares dos moradores nas ruas. Este artigo percorre desde as 48 grades do Legislativo de Taiwan em 1958 até os registros de campo de Lao Wu Yan (老屋顏), a preservação de casas antigas em Lukang e a compreensão da tensão entre conservação e uso.
@@ -131,9 +131,11 @@ Essa distinção pode parecer conservadora, mas é o respeito mais fundamental a
 
 Na próxima vez que caminhar pelos becos de Taiwan, não tenha pressa em procurar uma casa antiga bonita. Olhe primeiro para as janelas. Veja se há um canto assimétrico, um padrão que lembre uma lembrança de viagem, uma flor parcialmente escondida por um vaso ou uma camada de tinta preta desbotada. Talvez não haja o nome do autor ali, mas alguém já desenhou diante de um artesão, alguém a instalou por segurança e alguém colocou ali o que mais desejava deixar para ver além da porta.
 
-## Leitura Complementar
+## Leitura complementar
 
-Para situar as grades de ferro em um contexto arquitetônico maior, leia sobre a [Arquitetura de Taiwan](/pt/art/taiwanese-architecture/) no Taiwan.md, comparando como bairros históricos, pisos de granilite e o reuso de casas antigas preservam conjuntamente a memória residencial.
+Se você quiser recolocar as grades de ferro em um contexto arquitetônico mais amplo, pode continuar lendo a [Arquitetura de Taiwan](/pt/art/taiwanese-architecture/) do Taiwan.md e, em seguida, comparar como bairros históricos, terrazzo e reutilização de casas antigas preservam juntos a memória residencial.
+
+Outro tipo de decoração igualmente embutida na fachada de casas antigas, que dá voz a uma família, veja 〈Azulejos de Taiwan〉.
 
 ## Referências
 

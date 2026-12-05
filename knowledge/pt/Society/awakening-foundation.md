@@ -1,15 +1,15 @@
 ---
-title: 'Awakening Foundation: como uma revista levou os "assuntos domésticos" para a lei'
-description: 'Em 1982, durante o período da lei marcial, Li Yuan-chen, Cao Ai-lan, Cheng Chih-hui e outros não fundaram primeiro um partido, mas criaram uma revista que falava de assédio sexual, creches e direito. A Awakening Foundation depois foi às ruas, entrou no lobby legislativo, impulsionou a educação para a igualdade de género e a prevenção da violência doméstica; o contraste que deixou é que o movimento feminista que primeiro usou uma "revista" para contornar áreas políticas proibidas, acabou por ter de confrontar as suas próprias divergências internas dentro do sistema.'
+title: 'New Knowledge para Mulheres: Como uma revista levou as "questões domésticas" para o âmbito jurídico'
+description: 'Durante o período de lei marcial em 1982, Li Yuan-zhen, Cao Ai-lan, Zheng Zhi-hui e outros fundaram a editora da revista New Knowledge para Mulheres. A publicação mensal contava com colunas jurídicas e cartas dos leitores, abordando desde o assédio sexual no local de trabalho até as dificuldades de cuidado infantil enfrentadas pelas donas de casa. Em 10 de janeiro de 1987, a revista e outros grupos organizaram uma grande marcha na Rua Huaxi; em novembro do mesmo ano, foi reestruturada como fundação, passando a formar voluntários para consultoria jurídica a partir de 1994. Em 2004, através de uma aliança com organizações civis para fazer lobby, a Lei de Educação para a Igualdade de Gênero foi aprovada em sua terceira leitura em 4 de junho. Já o incidente dos trabalhadores sexuais públicos em 1997 trouxe à tona as divergências internas do movimento feminista sobre trabalho sexual, classe e estratégias de reforma.'
 date: 2026-08-16
 category: 'Society'
 tags:
   [
     'movimento feminista',
     'feminismo',
-    'igualdade de género',
-    'Awakening Foundation',
-    'movimento social',
+    'igualdade de gênero',
+    'New Knowledge para Mulheres',
+    'movimentos sociais',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,13 +19,13 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/婦女新知.md'
-sourceCommitSha: '6b051e31b'
-sourceContentHash: 'sha256:32dfc005e4785017'
-sourceBodyHash: 'sha256:fc834459f5ff6d06'
-translatedAt: '2026-09-12T11:18:08+08:00'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:b4d65d3b7386f104'
+sourceBodyHash: 'sha256:3588c948bde865fe'
+translatedAt: '2026-12-05T23:36:23.321220+00:00'
 ---
 
-> **Resumo em 30 segundos:** Em 1982, Taiwan ainda estava sob lei marcial. Li Yuan-chen, Cao Ai-lan, Cheng Chih-hui e outros fundaram a revista mensal _Awakening Foundation_. Elas não transformaram o feminismo em slogan, mas partiram dos corpos femininos na publicidade, do assédio sexual no local de trabalho, das dificuldades das donas de casa com creches e de uma coluna jurídica, tornando "o que acontece na minha casa" um problema público discutível. Após a reorganização como fundação em 1987, este caminho nascido do papel chegou às ruas, ao Yuan Legislativo e às escolas; mas também expôs, no caso da legalização da prostituição de 1997, as divisões internas do movimento feminista sobre classe, trabalho sexual e estratégias de reforma.
+> **Resumo de 30 segundos:** Em 1982, enquanto Taiwan ainda vivia sob a lei marcial, Li Yuan-chen, Cao Ai-lan, Cheng Chih-hui e outras fundaram o periódico mensal 《婦女新知》 (_Awakening Foundation Magazine_). Elas não transformaram o feminismo em meros slogans; em vez disso, partiram da representação do corpo feminino em anúncios, do assédio sexual no local de trabalho, dos dilemas de cuidado infantil enfrentados pelas donas de casa e de colunas jurídicas para transformar "o que acontece em casa" em uma questão pública passível de debate. Após a reestruturação como fundação em 1987, esse caminho iniciado no papel estendeu-se às ruas, ao Legislativo e às escolas; contudo, o incidente das prostitutas públicas em 1997 também expôs divergências internas do movimento feminista sobre classe, trabalho sexual e estratégias de reforma.
 
 ## Começar por uma revista que não parecia publicação política
 
@@ -45,23 +45,23 @@ Por isso, a _Awakening_ desmontou a desigualdade de género abstrata em cenário
 
 É um feminismo muito pragmático. Não exige primeiro que cada leitora aceite a mesma teoria, mas faz a leitora descobrir: "afinal não sou só eu". Quando a vergonha de uma pessoa se torna experiência discutível por um grupo, o tema pode sair do quarto privado e entrar na organização e no sistema.
 
-## Após o fim da lei marcial, o papel começa a ganhar ruas
+## Após o fim da Lei Marcial, as páginas começaram a ganhar as ruas
 
-A 10 de janeiro de 1987, a _Awakening_ colaborou com o Projeto Arco-Íris, a Associação de Direitos Humanos de Taiwan e grupos indígenas para lançar a grande marcha na Rua Huaxi contra o tráfico de pessoas e em defesa de menores prostituídas. No mesmo ano, após o fim da lei marcial, a editora reorganizou-se em novembro como Fundação Awakening. No ano seguinte, a 10 de janeiro, a _Awakening_, o Arco-Íris e a Fundação de Ajuda às Mulheres organizaram outra grande marcha de resgate de menores prostituídas. Foi a virada de "em nome da revista fazer o movimento feminista" para a rua pública, obrigando a mídia a enfrentar frontalmente as questões levantadas pelos grupos de mulheres.[^2]
+Em 10 de janeiro de 1987, em uma colaboração entre os projetos _New Knowledge_ (Xinzhi) e _Rainbow_, a Associação de Direitos Humanos de Taiwan e grupos indígenas, foi organizada uma grande marcha na Rua Huaxi para protestar contra o tráfico de pessoas e expressar apoio às jovens prostitutas. No mesmo ano, após o fim da Lei Marcial, a editora foi reestruturada em novembro para se tornar a _Awakening Foundation_. Em 10 de janeiro do ano seguinte, grupos como _New Knowledge_, _Rainbow_ e a fundação de apoio à mulher organizaram outra grande marcha de resgate às jovens prostitutas. Este foi o ponto de virada da estratégia de "agir em nome da revista para realizar o movimento feminista" para a ocupação pública das ruas, forçando a mídia a lidar diretamente com as questões levantadas pelas organizações de mulheres. [^2]
 
-A reorganização não foi apenas mudar de nome. A história oficial regista que a _Awakening_ começou em 1994 a formar voluntárias de consultoria jurídica feminina, oferecendo consultoria telefónica sobre direito matrimonial e familiar, com mais de dois mil atendimentos por ano. Também passou gradualmente da publicação e educação para a advocacia legislativa, fiscalização de políticas e serviço público.[^4]
+A reestruturação não foi apenas uma mudança de nome organizacional. De acordo com os registros oficiais de evolução, a partir de 1994, a _New Knowledge_ passou a formar voluntários para consultoria jurídica feminina, oferecendo aconselhamento telefônico sobre leis de casamento e família, atendendo mais de duas mil pessoas anualmente. A organização também evoluiu gradualmente da publicação e educação para o advocacy legislativo, supervisão de políticas e serviços públicos. [^4]
 
-A investigadora Elizabeth Frost compara a Awakening Foundation com a Aliança das Donas de Casa (Homemakers United Foundation): a primeira adota mais frequentemente advocacia política e lobby transpartidário, a segunda inclina-se mais para a ação ambiental a partir da comunidade e da vida familiar. Esta comparação lembra-nos que o movimento feminista não tem apenas um "modelo correto" de massas. O lobby institucional e a mobilização quotidiana são duas tecnologias políticas diferentes mas que se podem apoiar mutuamente.[^5]
+A pesquisadora Elizabeth Frost comparou a _Awakening Foundation_ com a _Citizens' Coalition for Gender Justice_: a primeira adota com mais frequência o advocacy de políticas e o lobby transpartidário, enquanto a segunda tende a promover ações ambientais a partir da vida comunitária e familiar. Essa comparação nos lembra que o movimento feminista não possui apenas um modelo "correto" de mobilização de massas. O lobby institucional e a mobilização cotidiana são duas técnicas políticas diferentes, mas que podem se apoiar mutuamente. [^5]
 
-Após o fim da lei marcial, os temas da Awakening Foundation não ficaram no casamento heterossexual e na maternidade. O Museu Nacional de História de Taiwan regista que a revista depois abordou o movimento lésbico, a autonomia erótica e a descriminalização do trabalho sexual. Os temas atuais da fundação incluem direitos de parceria, casamento igualitário, autonomia corporal e trabalho sexual. Estes temas não precisam de formar uma linha contínua sem rupturas, mas mostram que as fronteiras da "igualdade de género" continuam a ser reinterrogadas.[^1] [^4]
+Após o fim da Lei Marcial, as pautas da _Awakening Foundation_ não se limitaram ao casamento heterossexual e à maternidade. Registros do Museu Nacional de História de Taiwan indicam que a revista tratou posteriormente de temas como o movimento feminista lésbico, autonomia sexual e a descriminalização do trabalho sexual. As pautas atuais da fundação incluem direitos dos parceiros, igualdade no casamento, autonomia corporal e trabalho sexual. Essas questões não precisam ser vistas como uma linha contínua e sem rupturas, mas é possível notar que as fronteiras da "igualdade de gênero" continuam sendo constantemente questionadas. [^1] [^4]
 
-As imagens da Parada do Orgulho de Taiwan de 2005 deixam um corte concreto da presença da Awakening Foundation no espaço público. A foto não prova que certa lei foi promovida por um só grupo, nem se pode retroprojetar para a cena de fundação de 1982. O que prova é que a Awakening Foundation, ao entrar no século XXI, continuava a levar temas de género e orientação sexual à rua, fazendo ver a sua marca e as suas reivindicações juntas.[^10]
+As imagens da Parada do Orgulho de Taiwan em 2005 oferecem um recorte concreto da presença da _Awakening Foundation_ no espaço público. As fotos não podem provar que uma determinada lei foi alcançada por um único grupo, nem podem ser retroagidas ao momento da fundação em 1982. O que elas comprovam é que, ao entrar no século XXI, a _Awakening Foundation_ continuou levando as questões de gênero e orientação sexual para as ruas, fazendo com que o símbolo da organização e suas reivindicações fossem vistos juntos. [^10]
 
-![Logótipo da Awakening Foundation na Parada do Orgulho de Taiwan 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
+![Logotipo da Awakening Foundation na Parada do Orgulho de Taiwan 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
 
-_Imagem: Logótipo da Awakening Foundation na Parada do Orgulho de Taiwan 2005; fotografia: Atinncnu; 15 de outubro de 2005; Wikimedia Commons; domínio público. Imagem apenas incorporada via hotlink, não descarregada nem re-hospedada.[^10]_
+_Imagem: Logotipo da Awakening Foundation na Parada do Orgulho de Taiwan 2005; Fotografia: Atinncnu; 15 de outubro de 2005; Wikimedia Commons; Domínio público. A imagem foi apenas incorporada via URL direta, sem download ou re-hospedagem. [^10]_
 
-📝 **Nota da curadoria:** **Uma marcha não vira lei automaticamente. Mas sem primeiro organizar a experiência das pessoas, a lei dificilmente saberá a quem proteger.**
+📝 Nota do Curador: **Uma manifestação não se transforma automaticamente em lei. Mas, sem organizar primeiro as experiências das pessoas, é difícil para a lei saber quem deve proteger.**
 
 ## Lei da violência doméstica: quando a lei entrou em casa pela primeira vez
 
@@ -132,22 +132,22 @@ Mas este caminho não tem um final limpo. Da revista à fundação, das cartas d
 
 ## Referências
 
-[^1]: [Museu Nacional de História de Taiwan: Em nome da revista, fazer o movimento feminista — _Awakening Foundation_ (1982–)](https://women.nmth.gov.tw/?p=2127) — Organizado pelo Museu Nacional de História de Taiwan, abrange o contexto de fundação da _Awakening Foundation_, temas do período da lei marcial, interação com leitoras, ações de rua e divergências de linha após o fim da lei marcial.
+[^1]: [Museu Nacional de História de Taiwan: Em nome da revista, a prática do movimento feminista — "Awakening" (1982–)](https://women.nmth.gov.tw/?p=2127) — Organizado pelo Museu Nacional de História de Taiwan sobre o contexto de fundação da revista "Awakening", os temas durante o período de lei marcial, a interação com os leitores, as ações de rua e as divergências de linha após o fim da lei marcial.
 
-[^2]: [Museu Nacional de História de Taiwan: A voz pioneira que liderou a tendência do movimento feminista — Fundação Awakening Foundation (1982–)](https://women.nmth.gov.tw/?p=2115) — Pelo site de materiais de história das mulheres do museu, organiza membros fundadores, marchas e reorganização de 1987, marcos de reforma legal e divergência organizacional no caso da prostituição de 1997.
+[^2]: [Museu Nacional de História de Taiwan: A voz que liderou a onda do movimento feminista — Fundação Awakening (1982–)](https://women.nmth.gov.tw/?p=2115) — Organizado pelo site de materiais históricos sobre mulheres do museu, detalhando os membros fundadores, as manifestações e a reestruturação de 1987, os marcos da reforma legal e as divergências organizacionais no incidente das prostitutas públicas em 1997.
 
-[^3]: [Sistema de Valor Acrescido de Teses do Biblioteca Nacional: Estudo sobre o impulso de temas de direitos das mulheres pela revista _Awakening Foundation_ nos anos 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Inclui bibliografia e resumo da tese de mestrado de 2019, analisa o desenvolvimento do movimento feminista a partir da correlação entre revista, consciencialização feminina, movimento social e reforma legal.
+[^3]: [Sistema de Valorização de Conhecimento de Teses e Dissertações da Biblioteca Nacional: Uma investigação sobre a promoção de questões de direitos das mulheres pela revista "Awakening" nas décadas de 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Contém a bibliografia e o resumo de uma dissertação de mestrado de 2019, analisando o desenvolvimento do movimento feminista através da relação entre a revista, a consciência feminina, os movimentos sociais e as reformas legais.
 
-[^4]: [Awakening Foundation: apresentação](https://www.awakening.org.tw/about) — História oficial e descrição dos trabalhos atuais da fundação, incluindo fundação em 1982, reorganização em 1987, serviços de consultoria jurídica, advocacia política e temas impulsionados nos últimos anos.
+[^4]: [Fundação Awakening: Introdução](https://www.awakening.org.tw/about) — Histórico oficial e descrição das atividades atuais da fundação, incluindo sua fundação em 1982, reestruturação em 1987, serviços de consultoria jurídica, advocacia política e temas promovidos nos últimos anos.
 
-[^5]: [Taiwan Insight: As histórias entrelaçadas dos movimentos de mulheres de Taiwan](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Artigo de investigação em inglês compara a Awakening Foundation e a Aliança das Donas de Casa em origens organizacionais, estratégias de lobby, mobilização de base, resultados legais e crítica de elitismo.
+[^5]: [Taiwan Insight: The Entangled Histories of Taiwan’s Women’s Movements](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Artigo de pesquisa em inglês que compara as origens organizacionais, estratégias de lobby, mobilização de base, resultados legais e críticas sobre a elitização entre a Fundação Awakening e a Liga das Donas de Casa.
 
-[^6]: [Museu Nacional de História de Taiwan: A lei entra em casa, rompendo a divisão público/privado — Lei de Prevenção e Tratamento da Violência Doméstica](https://women.nmth.gov.tw/?p=2149) — Organiza o caso Teng Ju-wen de 1993, a lei anti-violência doméstica de 1998, o sistema de ordens de proteção e a participação de grupos de mulheres, explicando os limites da intervenção legal na família.
+[^6]: [Museu Nacional de História de Taiwan: A lei entrando nas casas, quebrando a divisão entre as esferas pública e privada — Lei de Prevenção da Violência Doméstica](https://women.nmth.gov.tw/?p=2149) — Organizado sobre o caso Deng Ru-wen em 1993, a Lei de Violência Doméstica de 1998, o sistema de ordens de proteção e a participação de grupos de mulheres, explicando as limitações da intervenção legal no ambiente familiar.
 
-[^7]: [Museu Nacional de História de Taiwan: Impulso da educação para a igualdade entre sexos e da Lei de Educação para a Igualdade de Género](https://women.nmth.gov.tw/?p=2144) — Organiza a verificação de manuais de 1988, a proposta de reforma educativa de 1995, a aliança civil de 2004 e o processo de aprovação da Lei de Educação para a Igualdade de Género.
+[^7]: [Museu Nacional de História de Taiwan: Promoção da educação para a igualdade entre os sexos e a Lei de Educação para a Igualdade de Gênero](https://women.nmth.gov.tw/?p=2144) — Organizado sobre a revisão de materiais didáticos em 1988, propostas de reforma educacional em 1995, a coalizão de promoção civil em 2004 e o processo de aprovação da Lei de Educação para a Igualdade de Gênero.
 
-[^8]: [Sistema Comum de Regulamentos do Ministério da Educação: Lei de Educação para a Igualdade de Género](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Base de dados de regulamentos do Ministério da Educação com o texto original atual, fornece dados de promulgação e artigo primeiro com o objetivo legislativo.
+[^8]: [Sistema Compartilhado de Regulamentos Supervisionados pelo Ministério da Educação: Lei de Educação para a Igualdade de Gênero](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Texto original da legislação atual do banco de dados regulatório do Ministério da Educação, fornecendo informações sobre a promulgação da Lei de Educação para a Igualdade de Gênero e o seu objetivo legislativo no Artigo 1º.
 
-[^9]: [Base de Dados de História do Movimento Awakening Foundation: apresentação](https://awakening.lib.tku.edu.tw/intro.aspx) — Apresenta o plano de preservação digital de história com a Awakening Foundation como espinha dorsal, explica o propósito de colecionar _Awakening Foundation_, _騷動_ e registos de advocacia e movimento ao longo dos anos.
+[^9]: [Base de Dados Históricos do Movimento Awakening: Introdução](https://awakening.lib.tku.edu.tw/intro.aspx) — Apresenta o projeto de preservação de materiais históricos digitais centrado na Fundação Awakening, explicando o propósito de arquivar a revista "Awakening", a publicação "Sǎodòng" e os registros de advocacia e movimentos ao longo dos anos.
 
-[^10]: [Wikimedia Commons: Awakening Foundation na Parada do Orgulho de Taiwan 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — Página da imagem regista o fotógrafo Atinncnu, data de 15 de outubro de 2005, e indica que o titular dos direitos lançou a obra em domínio público mundial.
+[^10]: [Wikimedia Commons: Awakening Foundation on Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — A página da imagem registra o fotógrafo como Atinncnu, a data da fotografia como 15 de outubro de 2005, e indica que o detentor dos direitos autorais liberou a obra para o domínio público mundial.

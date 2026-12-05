@@ -1,9 +1,9 @@
 ---
-title: 'Cultura de Trilhas em Taiwan e Defesa Cívica'
-description: 'Do Associação das Trilhas Milhas ao sistema iTrail, explorando a cultura única de defesa de trilhas e o espírito da ciência cidadã em Taiwan.'
+title: 'Cultura de trilhas e proteção cidadã em Taiwan'
+description: 'Em 2002, Lin Tsung-hung e Hsu Ming-chien lançaram a campanha "Adeus aos Degraus de Pedra", pedindo que montanhistas enviassem fotos de obras que destruíam trilhas em várias localidades. Em 2006, Huang Wu-hsiung, Ono e Hsu Jen-hsiu iniciaram o Movimento Trilha de Mil Quilômetros; em 2012, a associação propôs "Perda zero de trilhas naturais, crescimento zero de trilhas de cimento". A rede de proteção de trilhas iTrail Taiwan, lançada em junho de 2024, acumulou 2.702 relatos até outubro de 2026. Voluntários da associação investigaram o pavimento de trilhas periurbanas na região de Taipei-Novo Taipei: em 2014, foi divulgado que a proporção de trilhas de cimento em Taipei chegava a quase 75%; dez anos depois, uma reavaliação mostrou queda para 47%, mas o pavimento de cimento na região metropolitana ainda aumentou líquido em cerca de 22 quilômetros.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['Natureza', 'Trilha', 'Ciência Cidadã', 'Conservação Ecológica']
+tags: ['Natureza', 'Trilhas', 'Ciência cidadã', 'Conservação ecológica']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:31:31.763986+00:00'
 ---
 
 # Cultura de Trilhas em Taiwan e Defesa Cívica

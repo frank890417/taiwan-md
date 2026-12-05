@@ -1,21 +1,21 @@
 ---
-title: 'O sorriso das relíquias glaciares: a jornada centenária e a proteção tecnológica das salamandras de Taiwan'
-description: "Nas profundezas das altas montanhas de Taiwan, cinco espécies endémicas de salamandras carregam silenciosamente a memória do período glacial. Elas são indicadores da ecologia de alta montanha, e também protagonistas de uma história centenária de cientistas que exploraram, reclassificaram e até deram a vida por elas. O avanço da tecnologia de incubação artificial em 2025 trouxe nova esperança para estes 'espíritos sorridentes das altas montanhas'."
+title: 'O Sorriso dos Relíquias Glaciais: A História Centenária e a Jornada de Proteção Tecnológica das Salamandras de Taiwan'
+description: 'Em 1919, o estudioso japonês Hiroshi Sonan coletou um anfíbio nunca antes visto em Alishan. Taiwan possui cinco espécies endêmicas de salamandras que habitam as nascentes de rios acima de 2.000 metros de altitude, representando o limite sul da distribuição do gênero Hynobius no mundo. Em 2016, o Dr. Lai Chun-hsiang faleceu em um acidente ao cair de um penhasco durante uma expedição no Pico Norte de Qilai. A partir de 2023, a equipe do Professor Chu Yu-tien da Universidade Nacional de Taiwan, em colaboração com a Taiwan Mobile, iniciou a incubação artificial, alcançando uma taxa de eclosão de 95% para a salamandra de Guanwu. Em janeiro de 2025, o Escritório de Administração do Parque Nacional Shei-Pa anunciou que a identidade de duas dessas espécies foi erroneamente identificada por um século.'
 date: 2026-04-26
 category: 'Nature'
 tags:
   [
-    'salamandras',
-    'relíquias glaciares',
-    'espécies endémicas de Taiwan',
-    'espíritos sorridentes das altas montanhas',
-    'Lu Kuang-yang',
+    'salamandra',
+    'relíquia glacial',
+    'espécie endêmica de Taiwan',
+    'espíritos sorridentes das montanhas',
+    'Lu Guang-yang',
     'Lai Chun-hsiang',
     'Chu Yu-tien',
     'incubação artificial',
     'conservação ecológica',
     'mudanças climáticas',
-    'Parque Nacional de Shei-Pa',
+    'Parque Nacional Shei-Pa',
     'Taiwan Mobile',
     'Universidade Nacional de Taiwan',
   ]
@@ -28,10 +28,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣山椒魚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:f7dcaba73d149276'
 sourceBodyHash: 'sha256:af337db2aac9897d'
-translatedAt: '2026-07-25T10:53:20+08:00'
+translatedAt: '2026-12-05T23:04:16.464848+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Taiwan, esta ilha subtropical, esconde cinco relíquias do período glacial — as salamandras. Elas sobrevivem discretamente nas nascentes de riachos de alta montanha acima de 2000 metros de altitude; os seus olhos arredondados e o traço levemente ascendente da boca valeram-lhes o epíteto de "sorriso". De um erro de nomenclatura há cem anos, passando por décadas de perseguição incansável por cientistas — alguns dos quais pagaram com a vida —, a história das salamandras é um milagre ecológico de Taiwan e uma reflexão profunda sobre a coexistência entre humanos e natureza. Em 2025, a Taiwan Mobile uniu-se à equipa do professor Chu Yu-tien da Universidade Nacional de Taiwan e alcançou a incubação artificial com sucesso, trazendo uma alvorada para o futuro destes espíritos de alta montanha.
