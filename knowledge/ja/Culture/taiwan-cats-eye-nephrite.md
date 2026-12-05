@@ -1,6 +1,6 @@
 ---
-title: '台湾キャッツアイ：一条の光は花蓮の鉱脈からどのように地域の記憶へたどり着いたか'
-description: '台湾キャッツアイとは、花蓮豊田の台湾閃玉のうちキャッツアイ効果を示す材料を指す。光の帯は平行な繊維と弧面研磨から生まれ、石綿鉱の採掘や運搬、家庭内加工、玉彫りの技、博物館の保存活動へとつながる。本稿は動く光から出発し、鉱物と光学効果の違いを見分けたうえで、鉱山がどう地域の記憶になったかへ立ち返る。'
+title: '台湾キャッツアイ：一条の光がいかにして花蓮の鉱脈から地域の記憶へと刻まれたか'
+description: '台湾キャッツアイとは、金緑色の猫目石（キャッツアイ）の別名ではなく、花蓮県豊田一帯で採掘される台湾閃玉に見られるキャッツアイ効果を持つ視覚的品種のことです。石の中に平行に並んだ繊維が、正しい方向に弧面研磨されることで初めて、光に合わせて動く一条の輝きが現れます。1930年代にアスベスト鉱山の傍らで廃石扱いされていた伴生玉から、1956年の再発見、1975年の採掘ピークを経て、鉱夫が石を背負って山を下り、家庭がそのまま工場となって玉を磨く音が響いた時代まで。一条の光の背後には、鉱山全体の労働と地域の記憶が詰まっています。'
 date: 2026-08-22
 category: 'Culture'
 tags:
@@ -11,7 +11,7 @@ tags:
     '豊田玉',
     '花蓮',
     '鉱物',
-    '玉彫り',
+    '玉彫刻',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: '台湾閃玉の鉱脈が位置する花蓮県の山地景観'
+imageAlt: '台湾閃玉の鉱脈が存在する、花蓮県の山岳風景'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-26T23:27:09+08:00'
+translatedAt: '2026-12-05T16:30:06.999702+00:00'
 ---
 
 # 台湾キャッツアイ：一条の光は花蓮の鉱脈からどのように地域の記憶へたどり着いたか
