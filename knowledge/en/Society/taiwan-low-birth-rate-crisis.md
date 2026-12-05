@@ -1,6 +1,6 @@
 ---
 title: "The Island's Last Song: The 0.695 That Even the Year of the Dragon Couldn't Save"
-description: "2024 is the Year of the Dragon, a time when Taiwanese people should be rushing to have children for good luck. Yet, this year saw 715 fewer babies than the previous one, marking the first time in 48 years that the 'magic' of the Dragon Year has failed. The following year, the fertility rate plummeted to 0.695. However, the true code has never been that Taiwanese people don't want children (over 70% of married couples have two or more children), but rather that they aren't getting married. While the government has spent ten years throwing money at those who 'dare not give birth,' no country in the world has ever successfully bought its fertility rate back."
+description: "2024 is the Year of the Dragon, a time when Taiwanese people should be rushing to have children for good luck. Yet, this year saw 715 fewer babies than the previous one, marking the first time in 48 years that the 'magic' of the Dragon Year has failed; the following year, the total fertility rate plummeted to 0.695. The government has spent nearly NT$500 billion over ten years to encourage childbirth, but the problem has never been that Taiwanese people don't want children—over 70% of married couples have two or more children. The real collapse is in marriage rates; money is being sent to married families, while the deficit lies with those who remain unmarried. Furthermore, no country in the world has ever successfully bought its way back to a higher fertility rate."
 date: 2026-03-24
 category: 'Society'
 tags:
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-18T21:01:50.665422+00:00'
+translatedAt: '2026-12-05T08:20:14.925004+00:00'
 ---
 
 # The Island's Last Song: Even a Dragon Year Can't Save the 0.695

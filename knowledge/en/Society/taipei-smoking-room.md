@@ -1,18 +1,18 @@
 ---
-title: 'Taipei Smoking Booth: In a Smoke-Free City, a Glass Box That Breathes'
-description: "On May 7, 2026, a transparent box stood beside Exit 6 of Ximen MRT Station — Taiwan's first outdoor negative-pressure smoking booth. When the door opens, air flows inward, not outward. Taipei aims to be a smoke-free city, yet first built a glass house for smoking on the streets. From 1984 when Yen Tao had a lung lobe removed, to indoor secondhand smoke dropping to 3.2% while nearly half remains outside, this box holds a legal cigarette and a public-space contract the city has yet to finish negotiating."
+title: 'Taipei Smoking Room: In the Smoke-Free City, That Breathing Glass Box'
+description: "On May 7, 2026, Taiwan's first outdoor negative-pressure smoking room was erected next to Exit 6 of Ximen MRT Station: when the door opens, air flows inward, not outward, trapping the smoke smell inside the transparent glass box. This is the latest chapter in the forty-year anti-tobacco campaign: after Yen Tao lost a lung lobe in 1984, the John Tung Foundation was established; since 2009, indoor smoking has been completely banned, indoor secondhand smoke exposure dropped from 27.8% to 3.2%, yet outdoors it remains at 48.9%. Even anti-smoking groups oppose building smoking rooms, arguing that the more comfortable they are, the further they stray from the original goal of helping people quit."
 date: 2026-07-13
 category: 'Society'
 tags:
   [
-    'Smoking Booth',
+    'Smoking Room',
     'Smoke-Free City',
     'Tobacco Control',
     'Secondhand Smoke',
-    'Negative-Pressure Smoking Booth',
+    'Negative-Pressure Smoking Room',
     'Public Health',
     'Ximending',
-    'E-cigarettes',
+    'E-cigarette',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ relatedDiary: ['2026-07-14-193334-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北吸菸室.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:8fda552b52db75a7'
 sourceBodyHash: 'sha256:670589f45a540af9'
-translatedAt: '2026-11-06T06:55:25.125347+00:00'
+translatedAt: '2026-12-05T09:13:56.026146+00:00'
 ---
 
 _Outside Ximen MRT Station Exit 6, Taiwan's first outdoor negative-pressure smoking room: a black-framed transparent glass box standing on the sidewalk. Photo: Huahua Daily / Reporter Zhang Xiang-ying (fair use editorial commentary)._

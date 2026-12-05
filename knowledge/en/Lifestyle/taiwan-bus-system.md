@@ -1,19 +1,19 @@
 ---
-title: "Taiwan's Bus System: After Hsinchu Bus Drives Away, Who Will Pick Up the People Without Steering Wheels?"
-description: "On the morning of September 15, 2024, at Tongluo Railway Station, more than 30 people, from kindergarten children to a 90-year-old elder, boarded the last Hsinchu Bus 5658 service. From Taipei's first joint-operation route in 1977, to rural areas left with only two services a day, drivers averaging 51 years old, and TPASS monthly passes driving Hualien ridership up by nearly 70 percent, buses have always carried people with no other choice: students commuting to school, older adults who do not drive, families without cars. And this system is being pulled out from under them, route by route."
+title: "Taiwan's Bus System: After Hsinchu Bus Departs, Who Will Pick Up Those Without a Steering Wheel"
+description: 'On the morning of September 15, 2024, in front of Tongluo Station in Miaoli, more than 30 people—ranging from kindergarteners to 90-year-old seniors—clapped to bid farewell to the final run of Hsinchu Bus route 5658. The bus carries those without a steering wheel in their hands: 53.3% of carless households rely on public transportation for outings, compared to only 13.7% of car-owning households. However, this system is being suspended first in the places that need it most—the number of highway bus drivers has decreased by one-third over six years, with an average age of 51; after large buses exited, Happiness Taxis took over 12 routes in Miaoli, bringing the public transportation coverage rate in remote areas back up to 94%.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
-    'Bus',
-    'Intercity Bus',
-    'Public Transportation',
+    'bus',
+    'passenger transport',
+    'public transportation',
     'TPASS',
-    'Rural Areas',
-    'Transportation Equity',
-    'Electric Bus',
-    'Open Data',
-    'Driver Shortage',
+    'remote areas',
+    'transportation equity',
+    'electric bus',
+    'open data',
+    'driver shortage',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T05:46:15.399498+00:00'
+translatedAt: '2026-12-05T09:32:46.148752+00:00'
 ---
 
 On the morning of September 15, 2024, in front of Tongluo Railway Station in Miaoli. More than 30 people stood beneath the bus stop sign; the youngest were still in kindergarten, the oldest was 90. They were not waiting for a bus to work, nor for a bus to school. They were waiting for the last Hsinchu Bus 5658 service.

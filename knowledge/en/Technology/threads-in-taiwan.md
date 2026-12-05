@@ -1,6 +1,6 @@
 ---
-title: 'Threads in Taiwan: From "I Eat a Little" to Egyptian Student IDs—How a Feed Became a Digital Night Market'
-description: 'By late 2025, a National Taiwan University student ID found near the Great Sphinx in Egypt becomes a transnational search mission on Threads. Within the same feed, food photos from Japanese and Korean travelers attract the "Hello, I eat a little" cat meme. Taiwan''s "Cui" (Threads) crowds junk posts, mutual aid, memes, and public discourse together, letting strangers sit at the same table briefly before passing stories along to distant shores.'
+title: 'Threads in Taiwan: From "I''ll just have a little" to an Egyptian Student ID—How a Feed Became a Digital Night Market'
+description: 'Meta''s advertising tools can reach 6.65 million Threads users in Taiwan, accounting for nearly 30% of the country''s online population. This platform, nicknamed "Cui," has become a space where the younger generation is particularly willing to speak up. From seasonal cynicism like "I am [X], and I disagree with school starting," to the flood of "Hello, I''ll just have a little" comments under food photos from Japanese and Korean travelers, to the international relay effort by netizens to find a lost NTU student ID in Egypt—this digital night market squeezes nonsense, mutual aid, memes, and public discussion into a single feed. However, it also brings risks of account bans and algorithmic shifts: the relationships built on an account can vanish in an instant.'
 date: 2026-03-24
 category: 'Technology'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-02T05:52:05.260377+00:00'
+translatedAt: '2026-12-05T09:48:40.211119+00:00'
 ---
 
 # Threads in Taiwan: From "Hello, I'll eat a little" to an Egyptian Student ID—How a News Feed Became a Digital Night Market

@@ -1,6 +1,6 @@
 ---
 title: "Guling Street: The Book Street Left by the Japanese, Edward Yang's Youth, the Nationalist Government's Palace"
-description: "Guling Street is a 1.2-kilometer street in Taipei. In 1922 it was called Sakuma-cho, and in 1947 it was renamed after Guling on Mount Lu in Jiangxi. After the war, books left by the Japanese were set up along the roadside, becoming Taiwan's first used-book street; at its peak there were over 200 bookstalls. In 1961, 16-year-old Mao Wu stabbed to death 15-year-old Liu Min on this street, and Edward Yang made a film about it. The bookstalls have moved away, but the palace-style National History Museum and the 1921 lotus pond remain."
+description: 'A 1.2-kilometer street in Taipei, named Sakuma-chō during the 1922 town name reform, and only receiving its current name in 1947 by borrowing "Guling" from Mount Lu in Jiangxi. In 1945 the Japanese were repatriated; books they couldn''t take were sold cheaply along the street, and Songlin Bookstore opened the same year, making this Taiwan''s first used-book street, with over 200 shops at its peak. In 1961, 16-year-old Mao Wu stabbed 15-year-old Liu Min to death on the street; 30 years later Edward Yang made it into a 237-minute film. The bookstalls moved to Guanghua Market starting in 1974, while the palace-style museum complex and the 1921 lotus pond remain in place.'
 date: 2026-05-21
 category: 'Geography'
 tags:
@@ -13,12 +13,12 @@ tags:
     'Used Book Street',
     'Edward Yang',
     'Guling Street Youth Murder Case',
-    'National History Museum',
+    'National Museum of History',
     'Taipei Botanical Garden',
-    'Guling Street Little Theater',
-    'Sakuma-cho',
-    'Kodama-cho',
-    'Guanghua Mall',
+    'Guling Street Small Theater',
+    'Sakuma-chō',
+    'Kodama-chō',
+    'Guanghua Market',
     'Songlin Bookstore',
     'Historic Street District Series',
   ]
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-06T04:51:42.223542+00:00'
+translatedAt: '2026-12-05T08:49:56.397997+00:00'
 ---
 
 # Guling Street: The Book Street the Japanese Left Behind, Edward Yang's Adolescents, and the Nationalist Government's Palaces
