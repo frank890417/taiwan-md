@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T03:03:18+08:00",
-    "zhCommitHead": "f505c37fa0",
+    "lastUpdated": "2026-12-06T03:50:31+08:00",
+    "zhCommitHead": "0c8cb9bc4f",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1210,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 7,
         "metadata_stale": 24,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1210,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 15,
         "metadata_stale": 19,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "id": {
@@ -86450,10 +86450,36 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/penguins-in-taiwan.md",
+          "translatedFrom": "Society/台灣的企鵝.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:185ab3b992900167",
+          "sourceBodyHash": "sha256:aed9c312bdc8464d",
+          "translatedAt": "2026-12-05T19:26:52.619788+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 71,
+          "bytes": 67115,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/penguins-in-taiwan.md",
+          "translatedFrom": "Society/台灣的企鵝.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:185ab3b992900167",
+          "sourceBodyHash": "sha256:aed9c312bdc8464d",
+          "translatedAt": "2026-12-05T19:38:24.718650+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 71,
+          "bytes": 78161,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -168764,8 +168790,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T17:29:25.687759+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "0c8cb9bc",
+          "translationLastModified": "2026-12-06T03:03:18+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 19593,
