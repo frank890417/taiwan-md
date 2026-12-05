@@ -177,9 +177,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Company landscape',
     'home.tools.companies.desc':
       "Taiwan's largest listed companies by market value, sortable and filterable.",
-    'home.tools.converter.name': 'Terminology converter',
+    'home.tools.converter.name': 'Taiwan and China terminology',
     'home.tools.converter.desc':
-      'Paste a passage and replace PRC usage with the words people use in Taiwan.',
+      'The different words Taiwan and China use for the same thing, and where each one came from.',
     'home.tools.shape.name': 'The shape of Taiwan',
     'home.tools.shape.desc':
       'A correctly drawn outline of Taiwan, with SVG and geodata files free to reuse.',
@@ -479,9 +479,9 @@ export const homeUI = {
     'home.tools.companies.name': '企業マップ',
     'home.tools.companies.desc':
       '台湾で時価総額が大きい上場企業。並べ替えと絞り込みができます。',
-    'home.tools.converter.name': '用語変換ツール',
+    'home.tools.converter.name': '台湾と中国の用語対照',
     'home.tools.converter.desc':
-      '文章を貼り付けると、中国の用語を台湾での言い方に置き換えます。',
+      '同じものを台湾と中国では違う言葉で呼びます。その対照と、それぞれの由来。',
     'home.tools.shape.name': '台湾のかたち',
     'home.tools.shape.desc':
       '正しく描いた台湾の輪郭。SVGと地理データをそのまま使えます。',
@@ -784,9 +784,9 @@ export const homeUI = {
     'home.tools.companies.name': '기업 지도',
     'home.tools.companies.desc':
       '대만에서 시가총액이 큰 상장사. 정렬과 필터가 가능합니다.',
-    'home.tools.converter.name': '용어 변환기',
+    'home.tools.converter.name': '대만과 중국의 용어 대조',
     'home.tools.converter.desc':
-      '글을 붙여 넣으면 중국식 용어를 대만에서 쓰는 말로 바꿔 줍니다.',
+      '같은 것을 대만과 중국은 서로 다른 말로 부릅니다. 그 대조와 각각의 유래.',
     'home.tools.shape.name': '대만의 모양',
     'home.tools.shape.desc':
       '제대로 그린 대만의 윤곽. SVG와 지리 데이터 파일을 그대로 가져다 쓸 수 있습니다.',
@@ -1099,9 +1099,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Bản đồ doanh nghiệp',
     'home.tools.companies.desc':
       'Các công ty niêm yết có giá trị vốn hóa lớn nhất Đài Loan, có thể sắp xếp và lọc.',
-    'home.tools.converter.name': 'Công cụ chuyển đổi thuật ngữ',
+    'home.tools.converter.name': 'Thuật ngữ Đài Loan và Trung Quốc',
     'home.tools.converter.desc':
-      'Dán một đoạn văn, công cụ sẽ đổi cách dùng từ của Trung Quốc đại lục sang cách nói của người Đài Loan.',
+      'Những từ khác nhau mà Đài Loan và Trung Quốc dùng cho cùng một điều, và nguồn gốc của từng từ.',
     'home.tools.shape.name': 'Hình dạng Đài Loan',
     'home.tools.shape.desc':
       'Đường viền Đài Loan được vẽ đúng; tệp SVG và dữ liệu địa lý có thể dùng thẳng.',
@@ -1412,9 +1412,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Peta Perusahaan',
     'home.tools.companies.desc':
       'Perusahaan tercatat dengan kapitalisasi pasar terbesar di Taiwan, bisa diurutkan dan difilter.',
-    'home.tools.converter.name': 'Pengonversi Istilah',
+    'home.tools.converter.name': 'Terminologi Taiwan dan Tiongkok',
     'home.tools.converter.desc':
-      'Tempel sebuah teks, lalu ganti istilah gaya Tiongkok daratan dengan kata-kata yang dipakai di Taiwan.',
+      'Kata-kata berbeda yang dipakai Taiwan dan Tiongkok untuk hal yang sama, beserta asal-usul masing-masing.',
     'home.tools.shape.name': 'Bentuk Taiwan',
     'home.tools.shape.desc':
       'Garis bentuk Taiwan yang digambar dengan benar; berkas SVG dan data geografisnya bisa langsung dipakai.',
@@ -1725,9 +1725,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Mapa empresarial',
     'home.tools.companies.desc':
       'As maiores empresas de capital aberto de Taiwan por valor de mercado, que podem ser ordenadas e filtradas.',
-    'home.tools.converter.name': 'Conversor de terminologia',
+    'home.tools.converter.name': 'Terminologia de Taiwan e da China',
     'home.tools.converter.desc':
-      'Cole um texto e troque os termos da RPC pelas palavras usadas em Taiwan.',
+      'As palavras diferentes que Taiwan e a China usam para a mesma coisa, e a origem de cada uma.',
     'home.tools.shape.name': 'A forma de Taiwan',
     'home.tools.shape.desc':
       'O contorno de Taiwan desenhado corretamente, com arquivos SVG e geográficos de uso livre.',
@@ -2037,9 +2037,9 @@ export const homeUI = {
     'home.tools.companies.name': 'कंपनियों का नक्शा',
     'home.tools.companies.desc':
       'बाज़ार मूल्य के हिसाब से ताइवान की सबसे बड़ी सूचीबद्ध कंपनियाँ, जिन्हें क्रमबद्ध और छाँटा जा सकता है।',
-    'home.tools.converter.name': 'शब्दावली परिवर्तक',
+    'home.tools.converter.name': 'ताइवान और चीन की शब्दावली',
     'home.tools.converter.desc':
-      'कोई अनुच्छेद चिपकाइए और चीनी शब्दों को वे शब्द बनाइए जो ताइवान के लोग बोलते हैं।',
+      'वे अलग-अलग शब्द जिन्हें ताइवान और चीन एक ही चीज़ के लिए इस्तेमाल करते हैं, और हर एक का मूल।',
     'home.tools.shape.name': 'ताइवान का आकार',
     'home.tools.shape.desc':
       'ताइवान की सही खींची गई रूपरेखा, SVG और भौगोलिक फ़ाइलें सीधे इस्तेमाल के लिए।',
@@ -2345,9 +2345,9 @@ export const homeUI = {
     'home.tools.companies.name': 'خريطة الشركات',
     'home.tools.companies.desc':
       'أكبر الشركات المدرجة في تايوان من حيث القيمة السوقية، يمكن ترتيبها وتصفيتها.',
-    'home.tools.converter.name': 'محوّل المصطلحات',
+    'home.tools.converter.name': 'مصطلحات تايوان والصين',
     'home.tools.converter.desc':
-      'الصق نصًا واستبدل المصطلحات الصينية بالألفاظ التي يستخدمها أهل تايوان.',
+      'الكلمات المختلفة التي تستخدمها تايوان والصين للشيء نفسه، وأصل كلٍّ منها.',
     'home.tools.shape.name': 'شكل تايوان',
     'home.tools.shape.desc':
       'مخطط صحيح لحدود تايوان، وملفات SVG والملفات الجغرافية متاحة لإعادة الاستخدام.',
@@ -2654,9 +2654,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Карта компаний',
     'home.tools.companies.desc':
       'Крупнейшие публичные компании Тайваня по рыночной стоимости, с сортировкой и фильтрами.',
-    'home.tools.converter.name': 'Конвертер терминологии',
+    'home.tools.converter.name': 'Терминология Тайваня и Китая',
     'home.tools.converter.desc':
-      'Вставьте текст и замените материковые китайские выражения словами, которыми пользуются на Тайване.',
+      'Разные слова, которыми Тайвань и Китай называют одно и то же, и происхождение каждого из них.',
     'home.tools.shape.name': 'Контур Тайваня',
     'home.tools.shape.desc':
       'Правильно нарисованный контур Тайваня; файлы SVG и геоданные можно свободно использовать.',
@@ -2968,9 +2968,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Unternehmenslandschaft',
     'home.tools.companies.desc':
       'Taiwans größte börsennotierte Unternehmen nach Marktwert, sortier- und filterbar.',
-    'home.tools.converter.name': 'Terminologie-Konverter',
+    'home.tools.converter.name': 'Terminologie Taiwan und China',
     'home.tools.converter.desc':
-      'Füge einen Text ein und ersetze Begriffe aus der VR China durch die Wörter, die man in Taiwan verwendet.',
+      'Die verschiedenen Wörter, die Taiwan und China für dasselbe verwenden, und woher sie jeweils kommen.',
     'home.tools.shape.name': 'Die Form Taiwans',
     'home.tools.shape.desc':
       'Ein korrekt gezeichneter Umriss Taiwans, mit SVG- und Geodaten-Dateien zur freien Wiederverwendung.',
@@ -3565,9 +3565,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Paysage des entreprises',
     'home.tools.companies.desc':
       'Les plus grandes entreprises cotées de Taïwan par capitalisation, triables et filtrables.',
-    'home.tools.converter.name': 'Convertisseur de terminologie',
+    'home.tools.converter.name': 'Terminologie Taïwan et Chine',
     'home.tools.converter.desc':
-      'Collez un texte et remplacez les usages de la RPC par les mots employés à Taïwan.',
+      'Les mots différents que Taïwan et la Chine emploient pour la même chose, et l’origine de chacun.',
     'home.tools.shape.name': 'La forme de Taïwan',
     'home.tools.shape.desc':
       'Un contour de Taïwan correctement dessiné, avec des fichiers SVG et géographiques librement réutilisables.',
@@ -3879,9 +3879,9 @@ export const homeUI = {
     'home.tools.companies.name': 'Mapa empresarial',
     'home.tools.companies.desc':
       'Las empresas cotizadas de Taiwán con mayor valor de mercado, que se pueden ordenar y filtrar.',
-    'home.tools.converter.name': 'Conversor de terminología',
+    'home.tools.converter.name': 'Terminología de Taiwán y China',
     'home.tools.converter.desc':
-      'Pega un texto y cambia los términos de la RPC por los que se usan en Taiwán.',
+      'Las palabras distintas que Taiwán y China usan para lo mismo, y de dónde viene cada una.',
     'home.tools.shape.name': 'La forma de Taiwán',
     'home.tools.shape.desc':
       'El contorno de Taiwán bien dibujado, con archivos SVG y geográficos que puedes reutilizar libremente.',
