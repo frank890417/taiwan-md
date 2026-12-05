@@ -143,9 +143,9 @@ In 2018, _Battlefields of Asura_ (政治) pushed post-war Taiwan and contemporar
 
 After Freddy Lim entered parliament, CHTHONIC's activity level temporarily decreased, but the band did not disappear.
 
-In 2019, CHTHONIC held the "Taiwan Grand Triumph" concert on Ketagalan Boulevard; in 2020, they collaborated with Trivium vocalist Matt Heafy on a new version of "Breaking the Night"; in 2021, they left a live performance at Megaport Fest; around the 228 Memorial Day in 2023, they released "Pattonkan" (護國山), bringing the White Terror victim Kao Sheng-sheng (高一生) and his family's memory back into song. _CNA_ reported that "Pattonkan" was inspired by the families of political victims; [^11][^12] the following year, the song was recommended by the Grammy program _Global Spin_, making CHTHONIC the first Taiwanese band to appear on the show. [^16]
+In 2019, CHTHONIC held the "Taiwan Grand Triumph" concert on Ketagalan Boulevard; in 2020, they collaborated with Trivium vocalist Matt Heafy on a new version of "Breaking the Night"; in 2021, they left a live performance at Megaport Fest; around the 228 Memorial Day in 2023, they released "Pattonkan" (護國山), bringing the White Terror victim Kao Yi-sheng (高一生) and his family's memory back into song. _CNA_ reported that "Pattonkan" was inspired by the families of political victims; [^11][^12] the following year, the song was recommended by the Grammy program _Global Spin_, making CHTHONIC the first Taiwanese band to appear on the show. [^16]
 
-"Pattonkan" shows that CHTHONIC's later works continue to deal with the same core: victims have letters, children, songs, and tribal memories. As the band writes from Wushe, 228, and Takasago Army all the way to Kao Sheng-sheng and Kao Ju-hua (高菊花), Taiwan's history gradually moves away from a mere sequence of events and becomes an echo passed down through families.
+"Pattonkan" shows that CHTHONIC's later works continue to deal with the same core: victims have letters, children, songs, and tribal memories. As the band writes from Wushe, 228, and Takasago Army all the way to Kao Yi-sheng and Kao Ju-hua (高菊花), Taiwan's history gradually moves away from a mere sequence of events and becomes an echo passed down through families.
 
 The 2025 song "Million Times" (百萬遍) connects this line to family memory and the sense of reincarnation. These recent works do not need to overshadow CHTHONIC's first twenty years of creation, but they prove one thing: CHTHONIC's core has not vanished due to politics, elections, or changes in member roles. It is still processing those voices from Taiwan's history that keep returning.
 
@@ -193,7 +193,7 @@ This listening path is like an auditory map of an underground historiography. CH
 
 [^11]: [閃靈新歌「護國山」 創作靈感自政治受難者家屬](https://www.cna.com.tw/news/amov/202303010342.aspx) — _CNA_ 2023 report on the inspiration for "Pattonkan" and its connection to families of White Terror victims, supplementing how recent works continue historical memory themes.
 
-[^12]: [高一生](https://zh.wikipedia.org/wiki/%E9%AB%98%E4%B8%80%E7%94%9F) — Kao Sheng-sheng entry used as a source index for "Pattonkan" commemorating Kao Sheng-sheng and Kao Ju-hua, echoing the content of family letters, and related _CNA_ and _The New Messenger_ sources.
+[^12]: [高一生](https://zh.wikipedia.org/wiki/%E9%AB%98%E4%B8%80%E7%94%9F) — Kao Yi-sheng entry used as a source index for "Pattonkan" commemorating Kao Yi-sheng and Kao Ju-hua, echoing the content of family letters, and related _CNA_ and _The New Messenger_ sources.
 
 [^13]: [Chthonic (band)](https://en.wikipedia.org/wiki/Chthonic_%28band%29) — English Wikipedia entry used as a source index for CHTHONIC's stage costumes, spirit money, symbols, militarized visuals, and live ritual descriptions; text uses conservative paraphrasing.
 

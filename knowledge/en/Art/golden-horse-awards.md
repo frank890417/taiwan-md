@@ -123,7 +123,7 @@ Who Could Enter the Golden Horse Awards: From Mandarin National Policy to No Man
 Source: Taipei Golden Horse Film Festival Executive Committee "Award Evolution"
 ```
 
-In the fourteen editions from 1996 to 2009 after the door opened wide, Taiwan directors won Best Narrative Feature only four times: Ang Lee's _Crouching Tiger, Hidden Dragon_ and _Lust, Caution_, Chang Tso-chi's _The Best of Times_, and Doze Niu's _Monga_[^37][^38][^39][^40]. The remaining ten editions went to directors from Hong Kong, mainland China, and elsewhere — _In the Heat of the Sun_, _Comrades: Almost a Love Story_, _Infernal Affairs_, _Kung Fu Hustle_, and _The Warlords_ were among them[^35][^41].
+In the fourteen editions from 1996 to 2009 after the door opened wide, Taiwan directors won Best Narrative Feature only four times: Ang Lee's _Crouching Tiger, Hidden Dragon_ and _Lust, Caution_, Chang Tso-chi's _The Best of Times_, and Leon Dai's _No Puedo Vivir Sin Ti_[^37][^38][^39][^40]. The remaining ten editions went to directors from Hong Kong, mainland China, and elsewhere — _In the Heat of the Sun_, _Comrades: Almost a Love Story_, _Infernal Affairs_, _Kung Fu Hustle_, and _The Warlords_ were among them[^35][^41].
 
 In 1997, the Golden Horse Awards added the "Grand Jury Prize" and "Special Jury Prize" to encourage Taiwan films and film workers; the film award was later renamed "Best Taiwan Film of the Year," then "Formosa Film Award," and in 2007 settled on "Outstanding Taiwan Film of the Year"[^2]. In 2008, _Cape No. 7_ received this Taiwan-only film award, while that year's Best Narrative Feature went to Peter Chan's _The Warlords_[^42]. By 2011, the Executive Committee abolished this Taiwan-only film award, offering only a single-sentence official reason: "to adapt to the trend of Chinese-language film co-productions"[^2]. The individual award "Outstanding Taiwan Film Worker of the Year" has continued to the present[^43].
 
@@ -315,7 +315,7 @@ This article uses 5 Creative Commons licensed images, all cached in `public/arti
 
 [^39]: [44th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2007) — Official nominees and winners database 2007 page; Best Feature Film was "Lust, Caution", Ang Lee won Best Director for the same film.
 
-[^40]: [46th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Official nominees and winners database 2009 page; Best Feature Film was "Cannot Live Without You", Doze Niu won Best Director for the same film.
+[^40]: [46th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Official nominees and winners database 2009 page; Best Feature Film was "No Puedo Vivir Sin Ti", Leon Dai won Best Director for the same film.
 
 [^41]: [Nominees and Winners Database 1996–2009 (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=1997) — Official nominees and winners database yearly pages; this page shows 1997 "Comrades: Almost a Love Story" won Best Feature Film, other editions switched via URL parameters, e.g. [2003 "Infernal Affairs"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2003), [2005 "Kung Fu Hustle"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2005).
 
