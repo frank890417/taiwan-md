@@ -1,16 +1,16 @@
 ---
-title: '타이완의 쌀 음식 문화'
-description: '연간 85kg에서 42kg으로: 한 쌀 섬나라의 식문화 혁명과 문화적 고집'
+title: '대만의 쌀 식문화'
+description: "대만인의 연간 1인당 쌀 소비량은 1985년 85kg에서 2024년 42.1kg으로 급감했으며, 2022년에는 육류 소비량이 처음으로 곡물 소비량을 넘어섰습니다. 일제강점기 시절의 폰라이미(蓬萊米)와 신주 구장풍(九降風)이 불어 만든 쌀국수부터, 단오절의 남북 종자(粽子) 대전과 명절 음식인 과례(粿類)에 이르기까지, 쌀밥은 과거 '정식 식사' 그 자체를 정의하는 기준이었습니다. 외식과 배달 플랫폼의 확산, 서구화된 식습관의 물결 속에서 최근에는 쌀가루 베이킹, 지역 브랜드 육성, 식농 교육 등을 통해 이 쌀의 섬이 함께 둘러앉아 식사하던 의례적인 가치를 되찾으려 노력하고 있습니다."
 date: 2026-03-23
 category: 'Food'
-tags: ['쌀 음식', '쌀', '전통 문화', '명절 음식', '농업', '식문화 변천']
+tags: ['쌀 식문화', '벼/쌀', '전통 문화', '명절 음식', '농업', '식생활 변화']
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: '단오절 종자'
+imageAlt: '단오절의 종자(粽子)'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -19,10 +19,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-22T04:48:27+08:00'
+translatedAt: '2026-12-05T17:28:39.604543+00:00'
 ---
 
 # 타이완의 쌀 음식 문화
