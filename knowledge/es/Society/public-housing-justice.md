@@ -1,14 +1,14 @@
 ---
-title: 'Vivienda pública nacional y justicia habitacional: las viviendas baratas construidas por el gobierno, y la escalera de activos que terminaron creando'
-description: 'En 1985, las viviendas públicas nacionales Chenggong costaban 67.000 dólares taiwaneses por ping y aun así nadie las quería; un antiguo jefe de barrio reunió 400.000 dólares taiwaneses para el pago inicial y compró una unidad. Cuarenta años después, la misma dirección se acerca al millón por ping. La vivienda pública nacional debía ser una herramienta para «ayudar a la gente a comprar una casa», pero nunca incorporó una compuerta para recuperar la plusvalía: el subsidio público terminó convertido en patrimonio privado de quienes compraron primero. En 2026, Taoyuan volvió a instalar esa compuerta, lo que equivale a admitir el error de la política de vivienda pública nacional.'
+title: 'Vivienda pública y justicia habitacional: ¿De quién es la escalera de riqueza creada por las casas baratas del gobierno?'
+description: 'En 1985, los apartamentos de la vivienda pública de Chenggong se vendían sin éxito a NT$67,000 por ping; cuarenta años después, el precio medio en la misma dirección se acerca al millón de NT$ por ping. Tras la legislación de 1975, el gobierno construyó viviendas públicas para familias de menores ingresos, las cuales originalmente tenían un sistema cerrado donde los sucesores debían cumplir con requisitos de compra. Sin embargo, tras la reforma legal de 2002 que eliminó estas restricciones, las viviendas entraron formalmente en el mercado libre, y la plusvalía generada por los subsidios públicos terminó beneficiando a quienes compraron temprano. En 2015, se derogó la normativa para pasar a un modelo de vivienda social de solo alquiler sin venta; en mayo de 2026, Taoyuan aprobó en tercera lectura la ley de vivienda asequible, que reinstala el control de no poder revender por encima del precio de compra original, mientras que el Ministerio del Interior defiende volver al modelo de solo alquiler.'
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'vivienda pública nacional',
+    'vivienda pública',
     'justicia habitacional',
     'política de vivienda',
-    'justicia intergeneracional',
+    'justicia generacional',
     'vivienda asequible',
   ]
 subcategory: '人權與平等'
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-18T22:21:26.391331+00:00'
+translatedAt: '2026-12-05T02:16:23.472795+00:00'
 ---
 
 # Vivienda nacional y justicia habitacional: ¿Para quién construyó el gobierno estas viviendas asequibles su escalera de riqueza?
