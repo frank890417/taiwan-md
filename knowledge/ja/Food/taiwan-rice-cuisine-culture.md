@@ -1,16 +1,16 @@
 ---
-title: '台湾の食文化'
-description: '年間消費量85kgから42kgへ：米を主食とする島国が迎えた食の革命と伝統の堅持'
+title: '台湾の米食文化'
+description: '台湾人の年間平均米消費量は、1985年の85kgから2024年には42.1kgへと減少しており、2022年には肉類の消費量が初めて穀類を上回りました。日治時代の蓬莱米や新竹の九降風が吹く場所で作られる米粉から、端午節における南北の粽（ちまき）論争や節慶の粿（クォイ）に至るまで、かつて米飯は「正餐」そのものの定義でした。外食やデリバリープラットフォームの普及、食の欧米化が進む中で、米粉を使った製菓、ローカルブランド、そして食農教育が、この稲作の島国に囲卓を囲む儀式感を取り戻そうとしています。'
 date: 2026-03-23
 category: 'Food'
-tags: ['米食', '米', '伝統文化', '祝祭食品', '農業', '食の変化']
+tags: ['米食', '稲作', '伝統文化', '節慶食品', '農業', '食生活の変化']
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: '端午節（だんごくじつ）の粽子（ちまき）'
+imageAlt: '端午節の粽'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -19,10 +19,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-25T12:01:27+08:00'
+translatedAt: '2026-12-05T14:09:45.814369+00:00'
 ---
 
 # 台湾の米食文化
