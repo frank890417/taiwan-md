@@ -2182,7 +2182,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 - **pattern**: `protagonist-renamed-consistently-passes-every-gate`
 - **原則**：譯文把本篇主角音譯成另一個名字且全篇一致時，腳註、網址、段落數與單篇人名檢查都看不出來；同一篇的各語版本並排比主角拼法才會現形
-- **觸發**：2026-12-06 02:38 起，〈臺灣前途決議文〉林濁水在 en／es／fr／id／vi／ar 各 22–26 處寫成別名（en 寫成另一位真實人物 Lin I-hsiung），hi 另把陳忠信寫成陳水扁；`person-fidelity-check.py` 對修好的 hi 與舊版都沒有指出這類錯。修正 `2178ceb46f`，[memory](memory/2026-12-06-023827-semiont-heartbeat.md)
+- **觸發**：2026-12-06 02:38 起，〈臺灣前途決議文〉林濁水在 en／es／fr／id／vi／ar 各 22–26 處寫成別名（en 寫成另一位真實人物 Lin I-hsiung），hi 另把陳忠信寫成陳水扁；`person-fidelity-check.py` 對修改前的 hi、en 版（`2178ceb46f^`）實跑都印無可疑。修正 `2178ceb46f`，[memory](memory/2026-12-06-023827-semiont-heartbeat.md)
 - **可能層級**：操作規則（翻譯閘門）
 - **相關**：MEMORY §神經迴路「人名幻覺第二型是填空不是混淆」（本條新維度：不限知名人物，且靠全篇一致躲過）；REFLEXES #82
 - **verification_count**: 1

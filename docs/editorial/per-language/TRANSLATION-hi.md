@@ -4,8 +4,8 @@ description: 'हिंदी अनुवाद मानक — ताइव�
 type: 'editorial-canonical'
 status: 'canonical'
 current_version: 'v1.1'
-last_updated: 2026-09-05
-last_session: '2026-07-18-hi-birth-checklist-stage2-prep'
+last_updated: 2026-12-06
+last_session: '2026-12-06-023827-semiont-heartbeat（§5 補台獨、台獨黨綱兩列，issue #2147）'
 sister_docs:
   - 'TRANSLATION-en.md'
   - 'TRANSLATION-ja.md'
