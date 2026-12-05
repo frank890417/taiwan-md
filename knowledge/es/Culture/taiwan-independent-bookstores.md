@@ -1,6 +1,6 @@
 ---
-title: 'Cultura de las librerías independientes en Taiwán: cómo un libro se convierte en el salón de un lugar'
-description: 'Desde la historia de Chongqing Nan Lu, Wenluoting y la librería Tangshan, hasta las micro-librerías de Guanshan, Pinglin, Changbin y Penghu, comprenda cómo las librerías independientes de Taiwán reorganizan la selección de libros, la memoria local, la lectura de migrantes, el género, la cultura indígena y los lazos comunitarios en espacios públicos frente a descuentos, la era digital y la presión del alquiler.'
+title: 'Cultura de las librerías independientes en Taiwán: Cómo un libro se convierte en la sala de estar de un lugar'
+description: 'Desde la librería Ruicheng en Taichung en 1912 y la librería cultural de Chiang Wei-shui, hasta la librería Tangshan y los callejones de Wenluoting inaugurados en 1982, las librerías taiwanesas han pasado de ser espacios de iluminación y movimientos sociales a convertirse en un sector minorista comprimido por las guerras de descuentos, los alquileres y la lectura digital. Mientras las cadenas y los canales en línea redefinen los precios, las microlibrerías de Guanshan, Pinglin, Changbin y Penghu sobreviven mediante la curaduría de libros, conferencias, café y la recopilación de elementos locales. Aquí rastreamos cómo las librerías se convierten en la sala de estar de la comunidad y examinamos los costes reales detrás de los subsidios, la logística y el trabajo.'
 date: 2026-08-20
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'librerías independientes',
     'cultura de la lectura',
     'regeneración local',
-    'editorial',
+    'publicación',
     'comunidad',
   ]
 subcategory: '出版與媒體'
@@ -28,10 +28,10 @@ rationale:
   where_it_hedges: '台灣究竟有多少家獨立書店，因書店定義、登記狀態與調查年份不同而有差異。文中保留來源各自的時間與統計口徑，不將約兩百家、兩百多家、八百六十九家等數字混寫成同一個現況答案。'
   whos_pushing_back: '反對把獨立書店浪漫化成不必計算成本的文化英雄，也反對把書店只看成能被電商價格取代的零售店。本文同時檢視補助治理、折扣制度、房租、勞動與社群經營的矛盾。'
 translatedFrom: 'Culture/台灣獨立書店.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:ca0e8449c59c7f3c'
 sourceBodyHash: 'sha256:a33d52837bb11fe8'
-translatedAt: '2026-11-29T05:19:14+08:00'
+translatedAt: '2026-12-05T04:59:31.332722+00:00'
 ---
 
 > **Resumen en 30 segundos:** Las librerías independientes en Taiwán no son un modelo de tienda fijo, sino una forma de gestión que vincula el criterio de selección de libros, la escala del espacio y las relaciones públicas. Pueden estar en el sótano de una universidad en Taipéi, o escondidas en las calles antiguas de Guanshan, junto a la carretera de Changbin o en los callejones de Penghu. Una librería vende libros, pero lo que hace con más frecuencia es organizar encuentros para lectores desconocidos y preservar un lenguaje que pueda seguir contándose para la comunidad. Desde las calles de libros de Chongqing Nan Lu y las librerías de humanidades de Wenluoting, hasta los microespacios en pueblos pequeños e islas remotas, cada una enfrenta desafíos distintos en cuanto a descuentos, logística, alquiler y demografía; sin embargo, todas responden a lo mismo: cómo un lugar permite que los libros —y los lectores— que son difíciles de ver, se encuentren. Este valor no sustituye la necesidad de ingresos, pero explica por qué, tras los descuentos en internet y la lectura digital, todavía hay personas dispuestas a apostar su alquiler, su tiempo y su vida en una estantería de libros.

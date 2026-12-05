@@ -1,32 +1,32 @@
 ---
-title: 'La ornitología de Formosa: un vicecónsul británico, 201 nombres latinos y la montaña en la que nunca entró'
-description: 'En 1861, Robert Swinhoe, de 24 años, se convirtió en el primer vicecónsul británico destinado en Taiwán. Cuando cinco años después abandonó la isla, dejó tras de sí un artículo que, por primera vez, escribió las aves de Taiwán en latín. Pero su mapa ornitológico era un mapa trazado desde la costa: en el vacío de la cordillera central, los pueblos indígenas ya habían nombrado esas aves en sus lenguas desde hacía milenios.'
+title: 'Ornitología de Formosa: un vicecónsul británico, 201 nombres latinos y las montañas que nunca pisó'
+description: '1863 fue el año en que las aves de Taiwán se registraron por primera vez en latín. El cónsul británico en Taiwán, John Swainson, publicó un artículo en «The Ibis» documentando sistemáticamente 201 especies; contrató a 30 cazadores y 6 taxidermistas para cazar todo lo que fuera posible a lo largo de la costa. El derecho de nomenclatura nunca perteneció a Taiwán. Sin embargo, nunca llegó a adentrarse en la Cordillera Central; el faisán de Mikado no entraría en el sistema de nomenclatura hasta 1906, tras ser identificado por las dos plumas de su cola en los tocados de los guías Tsou, aunque esas aves ya habían sido nombradas en lenguas indígenas durante milenios.'
 date: 2026-04-24
-author: 'Taiwan.md'
 category: 'Nature'
-subcategory: '博物學'
 tags:
   [
-    '博物學',
-    '史溫侯',
-    '19世紀',
-    '鳥類學',
-    '殖民博物學',
-    '藍腹鷴',
-    '台灣藍鵲',
-    '帝雉',
-    '原住民',
+    'Naturalismo',
+    'John Swainson',
+    'Siglo XIX',
+    'Ornitología',
+    'Naturalismo colonial',
+    'Cotorra de pecho azul',
+    'Arrendajo de Formosa',
+    'Faisán de Mikado',
+    'Pueblos indígenas',
     'Sisil',
   ]
+subcategory: '博物學'
+author: 'Taiwan.md'
 readingTime: 10
+featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
-featured: false
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-05-01T20:54:23+08:00'
+translatedAt: '2026-12-05T05:32:50.133498+00:00'
 ---
 
 > **Panorama en 30 segundos:** En abril de 1862, un cazador bajó de la montaña una piel azul de faisán y la llevó a Tamsuy.

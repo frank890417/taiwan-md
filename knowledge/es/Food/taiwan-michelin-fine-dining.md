@@ -1,6 +1,6 @@
 ---
-title: 'Michelin en Taiwán: el precio bajo las estrellas y una redefinición'
-description: 'La llegada de Michelin a Taiwán en 2018 pareció un honor de certificación internacional, pero en realidad redefinió las reglas de supervivencia de la industria restaurantera: los restaurantes que «casi califican» se convirtieron en las mayores víctimas.'
+title: 'Michelin en Taiwán: el precio bajo las estrellas y la redefinición'
+description: 'En 2018, la primera Guía Michelin Taipéi incluyó 110 restaurantes, 20 de ellos con estrellas; en 2021, la Estrella Verde llegó a Taiwán para reconocer a los restaurantes con gestión sostenible; para 2025, en su octava edición, se expandió desde una sola ciudad, Taipéi, a siete condados y ciudades, con 419 establecimientos seleccionados. Lo que realmente cambió no fue el negocio de los restaurantes con estrellas, sino que aquellos restaurantes que «casi calificaban» deben asumir el coste de perseguir estrellas, sin el flujo de clientes correspondiente para respaldarlos, y terminan peor que los restaurantes que no participan en este juego. Es una historia sobre la reclasificación de la industria de la restauración en Taiwán.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Michelin',
     'alta cocina',
     'restaurantes con estrella',
-    'gastronomía taiwanesa',
-    'industria restaurantera',
+    'gastronomía de Taiwán',
+    'industria de la restauración',
   ]
 subcategory: '精緻餐飲'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-11-18T16:26:18.570700+00:00'
+translatedAt: '2026-12-05T05:54:15.088518+00:00'
 ---
 
 # Michelin en Taiwán: el precio bajo las estrellas y una redefinición

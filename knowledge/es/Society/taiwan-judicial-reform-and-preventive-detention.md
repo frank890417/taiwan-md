@@ -2,31 +2,31 @@
 title: 'La reforma judicial de Taiwán y la detención preventiva'
 description: 'Desde su introducción en 1997 hasta su ampliación en abril de 2026 para incluir la conducción bajo los efectos del alcohol con resultado de muerte o lesiones y la explotación sexual de menores, la detención preventiva ha recorrido 29 años en Taiwán. Mientras se amplía la protección de las víctimas, el principio de presunción de inocencia también retrocede: ¿es esto un progreso o un compromiso estructural?'
 date: 2026-04-17
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '司法與人權'
 tags:
   [
-    reforma judicial,
-    detención preventiva,
-    explotación sexual de menores,
-    víctimas de delitos,
-    derechos humanos,
-    presunción de inocencia,
-    JRF,
-    reforma judicial 2026,
+    'reforma judicial',
+    'detención preventiva',
+    'explotación sexual de menores',
+    'víctimas de delitos',
+    'derechos humanos',
+    'presunción de inocencia',
+    'JRF',
+    'reforma judicial 2026',
   ]
-readingTime: 12
+subcategory: '司法與人權'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-17
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-05-01T20:54:23+08:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:43:10.360882+00:00'
 ---
 
 > **Resumen en 30 segundos:** El 17 de abril de 2026, el Yuan Legislativo aprobó en tercera lectura una enmienda a la Ley de Enjuiciamiento Criminal que incorporó la **conducción bajo los efectos del alcohol con resultado de muerte o lesiones** y la **explotación sexual de menores** al régimen de detención preventiva. Este sistema, introducido en 1997 como "último recurso" y limitado inicialmente a unos pocos delitos graves, se ha convertido gradualmente en una herramienta habitual a lo largo de 29 años. El impulso de la ampliación proviene del aumento de casos de explotación sexual de menores, que pasaron de 1.213 en 2019 a 3.354 en 2023[^11]; las voces en contra señalan que esto podría erosionar el principio constitucional de presunción de inocencia[^8]. En el mismo período de 2025, el Yuan Legislativo también modificó la Ley Orgánica de los Tribunales para permitir a las víctimas solicitar acceso a las deliberaciones judiciales. El centro de gravedad de la justicia se está desplazando silenciosamente de la "garantía procesal del acusado" hacia el "derecho de información de la víctima"[^5].
@@ -43,26 +43,26 @@ Ambas enmiendas fueron publicadas por la prensa el mismo día, y al público le 
 
 Este artículo intenta responder: ¿qué es la detención preventiva? ¿por qué se reformó así en 2026? ¿qué coste tiene esta reforma?
 
-## De 1997 a 2026: 29 años de detención preventiva
+## De 1997 a 2026: los 29 años de la detención preventiva
 
-### Originalmente un "recurso excepcional"
+### Originalmente era un «recurso excepcional»
 
-El sistema de detención preventiva de Taiwán se introdujo el 19 de diciembre de 1997, con la enmienda a la Ley de Enjuiciamiento Criminal (artículo 101-1, nuevo)[^6]. En aquel momento, la justificación legislativa era clara: la finalidad de la detención era garantizar el procedimiento penal (evitar la fuga, la connivencia entre acusados y la destrucción de pruebas), no castigar al acusado antes de la sentencia.
+El sistema de detención preventiva en Taiwán se añadió mediante una enmienda a la 《Ley de Enjuiciamiento Criminal》 el 19 de diciembre de 1997 (incorporando el nuevo artículo 101-1) [^6]. En aquel entonces, el fundamento legislativo era muy claro: el propósito de la detención es preservar el proceso penal (evitar la fuga, la colusión de testigos o la destrucción de pruebas), no castigar al acusado antes de una sentencia.
 
-Sin embargo, ciertos delitos (en aquel entonces se pensaba en agresiones sexuales y secuestro con exigencia de rescate) presentaban una alta probabilidad de reincidencia; si se dejaba al acusado en libertad en la comunidad, representaba una amenaza inmediata para el público. La detención preventiva fue diseñada como un **último recurso** para este tipo de situaciones excepcionales.
+Sin embargo, ciertos delitos (en aquel momento se contemplaban agresiones sexuales y secuestros con fines de extorsión) presentan un alto riesgo de reincidencia; si el acusado regresaba a la comunidad, podría representar una amenaza inmediata para el público. La detención preventiva fue diseñada como un **último recurso** para este tipo de situaciones especiales.
 
-Se trata de un sistema que en el derecho anglosajón se denomina "preventive detention" y en el derecho alemán "detención por probabilidad de reincidencia". Cuando se incorporó a la Ley de Enjuiciamiento Criminal de Taiwán en 1997, las condiciones asociadas eran bastante estrictas.
+Se trata de un sistema que en el derecho anglosajón se denomina _preventive detention_ y en el derecho alemán se conoce como «detención por riesgo de reincidencia». Cuando se incorporó a la Ley de Enjuiciamiento Criminal de Taiwán en 1997, las condiciones impuestas eran sumamente estrictas.
 
-### ¿Cuántas veces se amplió en 29 años?
+### ¿Cuántas veces se ha ampliado en estos 29 años?
 
-En los casi 30 años transcurridos, este artículo ha sido enmendado en seis ocasiones: 1999, 2002, 2006, 2018, 2020 y 2026[^6]. **Cada enmienda ha ampliado el catálogo de delitos, sin excepción.**
+En los casi 30 años posteriores, este artículo ha pasado por cinco enmiendas: 1999, 2002, 2006, 2020 y 2026[^6]. **Con cada enmienda, la lista de delitos incluidos solo ha crecido.**
 
 Algunos hitos clave:
 
-- **17 de diciembre de 2018:** El Yuan Legislativo aprobó en terrea lectura una enmienda que incluyó como sujetos de detención preventiva los "delitos graves con alta tasa de reincidencia, delitos contra la autonomía corporal o la autodeterminación sexual, y estafa agravada". El acoso sexual se incorporó por primera vez de manera formal[^7].
-- **17 de abril de 2026:** Se aprobó nuevamente en tercera lectura, en el contexto de las enmiendas a la Ley para la Prevención de la Explotación Sexual de Niños y Adolescentes y a la Ley para la Prevención de los Peligros de los Delitos de Estafa, incorporando de forma adicional la **conducción bajo los efectos del alcohol con resultado de muerte o lesiones** y la **explotación sexual de menores**, y añadiendo la potestad del tribunal de notificar a la autoridad competente para revocar el pasaporte de acusados fugitivos[^2].
+- **17 de diciembre de 2019**: El Yuan Legislativo aprobó en tercera lectura una enmienda que incluyó como sujetos de detención preventiva a «delitos graves con alta tasa de reincidencia, delitos contra la autonomía corporal o la autodeterminación sexual, y el delito agravado de estafa». El acoso sexual se incorporó formalmente por primera vez, y el texto modificado se publicó el 15 de enero de 2020[^7].
+- **17 de abril de 2026**: Se aprobó nuevamente en tercera lectura. En consonancia con las reformas de la 《Ley para la Prevención de la Explotación Sexual de Niños y Adolescentes》 y la 《Ley para la Prevención del Daño por Delitos de Estafa》, se incluyeron específicamente los **delitos de conducción bajo los efectos del alcohol que causen lesiones o muerte** y la **explotación sexual de menores**. Al mismo tiempo, se añadió una disposición que permite al tribunal notificar a las autoridades competentes para la anulación del pasaporte de un acusado en fuga[^2].
 
-Un artículo originalmente reservado para "medidas excepcionales" cubre hoy la conducción bajo los efectos del alcohol, delitos sexuales, estafa, explotación sexual de menores, secuestro de medios de transporte, fabricación y tráfico de drogas, entre otros supuestos.
+Este artículo, que originalmente se reservaba como un «recurso excepcional», hoy ya cubre múltiples escenarios, incluyendo conducción bajo los efectos del alcohol, delitos sexuales, estafas, explotación sexual de menores, secuestro de medios de transporte y fabricación o venta de drogas.
 
 ## ¿Por qué se reformó así en 2026
 
@@ -205,32 +205,32 @@ La próxima vez que el Yuan Legislativo amplíe este artículo —ya sea para co
 
 ## Referencias
 
-[^1]: [Noticia de última hora: El Yuan Legislativo aprueba en tercera lectura la enmienda a la Ley de Enjuiciamiento Criminal, ampliando la detención preventiva a la conducción bajo los efectos del alcohol y la explotación sexual de menores](https://newtalk.tw/news/view/2026-04-17/) — Noticia en tiempo real de Newtalk, 17 de abril de 2026, que informa sobre el contenido de la enmienda a la Ley de Enjuiciamiento Criminal aprobada ese día por el Yuan Legislativo y los nuevos delitos incorporados a la detención preventiva.
+[^1]: [Última hora: El Legislativo aprueba en tercera lectura la enmienda a la Ley de Procedimiento Penal; se amplía la detención preventiva para delitos como conducción bajo los efectos del alcohol y explotación sexual de menores](https://newtalk.tw/news/view/2026-04-17/) — Noticia de última hora de Newtalk (新頭殼) del 17 de abril de 2026, que informa sobre el contenido de la enmienda a la Ley de Procedimiento Penal aprobada en tercera lectura por el Legislativo ese día y los nuevos delitos incluidos para la detención preventiva.
 
-[^2]: [Comunicado del Poder Judicial sobre la enmienda a la Ley de Enjuiciamiento Criminal](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Comunicado oficial del Poder Judicial que explica los tres puntos clave de la enmienda a la Ley de Enjuiciamiento Criminal de 2026: revocación de pasaportes, procedimientos de obtención de pruebas no invasivos y ampliación de la detención preventiva.
+[^2]: [Anuncio del Poder Judicial sobre la enmienda a la Ley de Procedimiento Penal](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Comunicado oficial del Poder Judicial que explica los tres puntos clave de la enmienda de 2026 a la Ley de Procedimiento Penal: cancelación de pasaportes, procedimientos de obtención de pruebas no invasivos y ampliación de la detención preventiva.
 
-[^3]: [Resolución de la sesión número 216 del Consejo del Poder Judicial sobre la ampliación de la detención preventiva](https://udn.com/news/story/7314/8999410) — Reportaje de United Daily News, septiembre de 2025, que recoge la posición interna del Consejo del Poder Judicial y la justificación legislativa para la ampliación de la detención preventiva.
+[^3]: [Resolución de la 216.ª sesión plenaria del Poder Judicial sobre la ampliación del alcance de la detención preventiva](https://udn.com/news/story/7314/8999410) — Reportaje de United Daily News (聯合新聞網) de septiembre de 2025, que recoge la postura interna y los motivos legislativos del Poder Judicial respecto a la ampliación de la detención preventiva.
 
-[^5]: [Enmienda a la Ley Orgánica de los Tribunales aprobada en tercera lectura: las víctimas podrán solicitar acceso a las deliberaciones tras la firmeza de la sentencia](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Reportaje de la Agencia Central de Noticias, 27 de junio de 2025, que detalla los dos mecanismos de la enmienda a la Ley Orgánica de los Tribunales (transmisión escalonada de audiencias + derecho de las víctimas a acceder a las deliberaciones) y el debate parlamentario.
+[^5]: [Aprobada en tercera lectura la enmienda a la Ley de Organización de los Tribunales; las víctimas podrán solicitar la revisión de las deliberaciones tras la sentencia firme](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Reportaje de la Agencia Central de Noticias (CNA) del 27 de junio de 2025, que detalla los dos mecanismos de la enmienda a la Ley de Organización de los Tribunales (transmisión en vivo de audiencias por niveles + derecho de las víctimas a revisar las deliberaciones) y el debate político en el Legislativo.
 
-[^6]: [Historial de enmiendas a la Ley de Enjuiciamiento Criminal (Base de Datos de Legislación Nacional)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Base de Datos de Legislación Nacional del Ministerio de Justicia, que recoge el historial completo de enmiendas a la Ley de Enjuiciamiento Criminal desde la introducción de la detención preventiva el 19 de diciembre de 1997.
+[^6]: [Historial de enmiendas a la Ley de Procedimiento Penal (Base de Datos Nacional de Normas)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Base de datos nacional de normas del Ministerio de Justicia, que recopila el registro completo de las enmiendas a la Ley de Procedimiento Penal desde la introducción de la detención preventiva el 19 de diciembre de 1997.
 
-[^7]: [Enmienda a la Ley de Enjuiciamiento Criminal aprobada en tercera lectura: el acoso sexual se incorpora a la detención preventiva](https://udn.com/news/story/6656/4232132) — Reportaje de United Daily News, 17 de diciembre de 2018, que documenta el proceso legislativo de la enmienda de ese año, que incorporó por primera vez formalmente el acoso sexual al ámbito de aplicación de la detención preventiva.
+[^7]: [El procedimiento penal de nuestro país alcanza un nuevo hito en la práctica de los derechos humanos: El Legislativo aprueba en tercera lectura las enmiendas a la Ley de Procedimiento Penal relativas a los dos pactos internacionales](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Comunicado de prensa del Poder Judicial del 17 de diciembre de 2019: El Legislativo aprobó ese día la enmienda a la Ley de Procedimiento Penal, incluyendo como sujetos de detención preventiva tipos de delitos con alta tasa de reincidencia, delitos que vulneran la autonomía corporal o la autodeterminación sexual, y delitos de fraude agravado (Artículo 101-1). Las disposiciones enmendadas fueron promulgadas mediante el [decreto presidencial](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) del 15 de enero de 2020.
 
-[^8]: [Las siete propuestas principales de la JRF para la reforma del sistema de detención](https://udn.com/news/story/7321/9307969) — Sección de primera línea legal de United Daily News, que recoge las críticas sistemáticas y propuestas de reforma de la Fundación para la Reforma Judicial sobre el sistema de detención vigente.
+[^8]: [Siete propuestas de reforma del sistema de detención de la Comisión de Reforma Judicial](https://udn.com/news/story/7321/9307969) — Columna 'Frente Legal' de United Daily News (聯合新聞網), que recopila las críticas sistemáticas y las propuestas de reforma de la Fundación para la Reforma Judicial de la Sociedad Civil hacia el sistema de detención actual.
 
-[^9]: ["No jugar con la justicia por motivos políticos; la reforma de la detención debe volver a la profesionalidad"](https://www.jrf.org.tw/articles/3021) — Artículo de opinión oficial de la Fundación para la Reforma Judicial (agosto de 2025), que critica la base académica y las motivaciones legislativas de la propuesta del Partido Popular de eliminar el supuesto de "connivencia".
+[^9]: [No jueguen con la justicia por motivos políticos; la reforma de la ley de detención debe volver al ámbito profesional](https://www.jrf.org.tw/articles/3021) — Artículo de opinión oficial de la Fundación para la Reforma Judicial de la Sociedad Civil (agosto de 2025), que critica la base teórica y los motivos de la propuesta del grupo parlamentario del Partido del Pueblo (TPP) para eliminar el motivo de 'conexión con otros delitos' (勾串).
 
-[^10]: [El Ministerio de Justicia se opone a la eliminación del supuesto de detención por connivencia](https://news.pts.org.tw/article/766719) — Reportaje de la cadena de televisión pública, agosto de 2025, que recoge la respuesta formal del Ministerio de Justicia a la propuesta del Partido Popular y su argumentación.
+[^10]: [El Ministerio de Justicia se opone a la eliminación del motivo de detención por conexión con otros delitos](https://news.pts.org.tw/article/766719) — Reportaje de PTS News (公視新聞) de agosto de 2025, que recoge la respuesta oficial y los argumentos del Ministerio de Justicia ante la propuesta del grupo parlamentario del Partido del Pueblo (TPP).
 
-[^11]: [Estadísticas y medidas de prevención de casos de explotación sexual de menores](https://www.mohw.gov.tw/cp-16-73177-1.html) — Comunicado de prensa del Ministerio de Salud y Bienestar, que recoge los datos estadísticos de casos de explotación sexual de menores entre 2019 y 2023 y el contexto legislativo de las "cuatro leyes de prevención de la violencia sexual".
+[^11]: [Estadísticas y medidas de prevención de casos de explotación sexual de menores](https://www.mohw.gov.tw/cp-16-73177-1.html) — Comunicado de prensa del Ministerio de Salud y Bienestar Social, que recopila los datos estadísticos de casos de explotación sexual de menores entre 2019 y 2023 y el contexto legislativo de las 'Cuatro Leyes de Prevención de la Violencia Sexual'.
 
-[^12]: [Fundación de Protección de Víctimas de Delitos](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Entrada de Wikipedia que recoge la historia organizativa de la fundación desde su creación en 1999, el volumen de casos gestionados y el proceso legislativo de la enmienda de 2023.
+[^12]: [Asociación de Protección de Víctimas de Delitos](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Entrada de Wikipedia, que recopila la historia organizativa de dicha asociación desde su fundación en 1999, su escala de casos y el proceso de promoción de la reforma legislativa de 2023.
 
-[^13]: [El sistema de "justicia rehén" de Japón viola los derechos humanos](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Informe de Human Rights Watch, mayo de 2023, que critica la práctica de detención prolongada del sistema de "kōryū" japonés por violar los estándares internacionales de derechos humanos.
+[^13]: [El sistema de "justicia de rehenes" de Japón viola los derechos](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Informe de Human Rights Watch de mayo de 2023, que critica la práctica de detenciones prolongadas del sistema de 'detención preventiva' (koryu) en Japón por violar los estándares internacionales de derechos humanos.
 
-[^14]: [Del sistema de fianza a la evaluación de riesgos: la reforma de la detención previa al juicio en Estados Unidos](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Artículo académico de la base de datos Airiti Library, que compara sistemáticamente la Ley Federal de Reforma de la Fianza de 1984 con la reforma de las herramientas de evaluación de riesgos del estado de Nueva York en 2019.
+[^14]: [De la fianza a la evaluación de riesgos: Reformas de la detención preventiva en EE. UU.](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Artículo académico de la base de datos académicas Airiti Library, que compara sistemáticamente la Ley de Reforma de la Fianza de 1984 en EE. UU. con la reforma de las herramientas de evaluación de riesgos del estado de Nueva York en 2019.
 
-[^15]: [El sistema de medidas alternativas a la detención del artículo 116 de la Ley de Enjuiciamiento Criminal de Alemania](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de datos en chino de investigación en derecho procesal penal, que analiza la clasificación de tres niveles de la detención preventiva alemana y la práctica de las medidas alternativas.
+[^15]: [El sistema de medidas alternativas a la detención según el Artículo 116 de la Ley de Procedimiento Penal alemana](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de datos de documentos en chino sobre estudios de la Ley de Procedimiento Penal, que analiza la clasificación de tres niveles de la detención preventiva en Alemania y la práctica de las medidas alternativas.
 
-[^16]: [Resumen de las resoluciones de la Conferencia Nacional de Reforma Judicial de 2017](https://www.president.gov.tw/Page/341) — Documento oficial de la Oficina Presidencial, que recoge el contenido de las decenas de resoluciones de la Conferencia Nacional de Reforma Judicial de agosto de 2017 y su estado de implementación posterior.
+[^16]: [Resumen de resoluciones de la Conferencia Nacional sobre la Reforma Judicial de 2017](https://www.president.gov.tw/Page/341) — Documentación oficial de la Presidencia, que recopila decenas de resoluciones de la Conferencia Nacional sobre la Reforma Judicial de agosto de 2017 y su implementación posterior.

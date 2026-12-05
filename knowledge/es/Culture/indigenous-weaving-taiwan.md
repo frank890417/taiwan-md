@@ -1,14 +1,14 @@
 ---
-title: 'La cultura del tejido de las naciones indígenas de Taiwán: Tejiendo la memoria familiar en la ropa'
-description: 'Desde el ramio de los Atayal, la indumentaria centenaria de los Seediq hasta la técnica de tejido en relieve de los Puyuma, comprender cómo el tejido de las naciones indígenas de Taiwán conecta la vida de las mujeres, los patrones familiares, la identidad étnica, el orden ritual y la revitalización cultural contemporánea; también examinar las responsabilidades y limitaciones del sistema de patrimonio cultural en la preservación de las técnicas tradicionales.'
+title: 'Cultura del tejido de los pueblos indígenas de Taiwán: tejiendo la memoria familiar sobre el cuerpo'
+description: 'Para el pueblo Atayal, el proceso del cáñamo desde el cultivo, el desfibrado y el hilado hasta el teñido requiere tiempo y memoria. Las tejedoras Saisiyat de Miaoli, con el fin de prepararse para el Gran Festival de Pasda, dedicaron tres años a reaprender técnicas interrumpidas y recrear diez piezas de vestimenta tras comparar sus trabajos con las túnicas largas coleccionadas en museos hace casi cien años. El pueblo Puyuma utiliza el tejido de inserción y los patrones de diamantes para mostrar el orden de identidad, siendo registrado como artesanía tradicional del condado de Taitung en 2024. Desde la vida de las mujeres y las normas gaga hasta las colecciones de museos y la transmisión tribal, cómo se preservan estas telas y quién decide cómo transmitirlas son preguntas que siguen vigentes.'
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'naciones indígenas',
+    'pueblos indígenas',
     'tejido',
     'artesanía tradicional',
-    'indumentaria',
+    'vestimenta',
     'revitalización cultural',
   ]
 subcategory: '族群文化'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:03:48.901931+00:00'
+translatedAt: '2026-12-05T04:57:35.616319+00:00'
 ---
 
 > **Resumen en 30 segundos:** El tejido de las naciones indígenas de Taiwán no consiste simplemente en añadir un bonito patrón a un trozo de tela, sino en tejer juntos los materiales, el cuerpo, la familia y el orden local en la vida. Los Atayal utilizan el ramio como material importante; desde su cultivo, pelado, raspado, torsión, teñido hasta el cebado del telar, cada paso requiere tiempo y memoria. Las tejedoras Seediq, para que su familia pueda vestir la indumentaria del ritual _Pasta’ay_, reanalizaron la ropa coleccionada por el museo hace casi un siglo y tardaron tres años en reaprender una técnica que había estado interrumpida. El tejido tradicional Puyuma, mediante el tejido en relieve y los patrones de rombos, muestra la estética del grupo y las relaciones sociales a través del orden de la indumentaria. Estas historias señalan conjuntamente que el tejido es tanto un oficio como un lenguaje, un parentesco, un género, un ritual y un conocimiento territorial. La revitalización actual no se trata solo de hacer que la ropa antigua se parezca a la original, sino de permitir que las comunidades decidan nuevamente qué conocimiento puede transmitirse, cómo transmitirse y a quién transmitírselo.
