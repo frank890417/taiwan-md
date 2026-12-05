@@ -1,6 +1,6 @@
 ---
 title: 'Tsai Eng-meng: Quería reescribir su propia entrada de Wikipedia, pero el tribunal primero pregunta quién tiene la pluma'
-description: 'En 2024, Tsai Eng-meng, insatisfecho con la descripción en la Wikipedia en chino sobre su adquisición de medios y sus relaciones con China, exigió que la Asociación Wikimedia de Taiwán tolerara su edición libre; perdió en primera y segunda instancia. Este juicio, que superficialmente trata sobre la reputación, desmonta en realidad los límites de poder entre la plataforma, la asociación, los administradores y los editores anónimos.'
+description: 'En 2024, Tsai Eng-meng, insatisfecho con la descripción en la Wikipedia en chino sobre su adquisición de medios y las relaciones a ambos lados del estrecho, exigió que la Asociación Wikimedia de Taiwán tolerara su edición libre; perdió en primera y segunda instancia. Este juicio, que superficialmente trata sobre la reputación, desmonta en realidad los límites de poder entre la plataforma, la asociación, los administradores y los editores anónimos.'
 date: 2026-08-16
 category: 'People'
 tags:
@@ -25,7 +25,7 @@ sourceBodyHash: 'sha256:04d4784a133b2499'
 translatedAt: '2026-09-12T01:20:01+08:00'
 ---
 
-El 18 de marzo de 2024, en los expedientes del Tribunal Distrital Civil de Taipéi, apareció una pregunta que, aunque parecía una disputa en internet, debía responderse mediante la ley: ¿quién puede reescribir la entrada de Wikipedia sobre Tsai Eng-meng? En ese momento, la entrada contenía narrativas controvertidas sobre su adquisición de medios, sus relaciones con China y el gobierno chino. Tsai Eng-meng consideraba que esto ya había dañado su reputación y sus derechos de personalidad. [^1]
+El 18 de marzo de 2024, en los expedientes del Tribunal Distrital Civil de Taipéi, apareció una pregunta que, aunque parecía una disputa en internet, debía responderse mediante la ley: ¿quién puede reescribir la entrada de Wikipedia sobre Tsai Eng-meng? En ese momento, la entrada contenía narrativas controvertidas sobre su adquisición de medios, las relaciones a ambos lados del estrecho y el gobierno chino. Tsai Eng-meng consideraba que esto ya había dañado su reputación y sus derechos de personalidad. [^1]
 
 Tsai Eng-meng interpuso una demanda civil contra la Asociación Wikimedia de Taiwán y contra sus secretarios generales anteriores y actuales, solicitando que los demandados toleraran su edición libre de la entrada de Wikipedia en chino titulada «Tsai Eng-meng». Cuando este artículo se refiere a «demandar a las organizaciones relacionadas con Wikipedia», se refiere precisamente a esta demanda contra la Asociación Wikimedia de Taiwán y otros demandados, sin considerar a la asociación taiwanesa, a la Fundación Wikimedia ni a la comunidad de la Wikipedia en chino como un mismo sujeto legal. [^1] [^2] [^3]
 
@@ -85,7 +85,7 @@ Estas cuatro disputas de contenido no necesitaban definir la verdad o falsedad f
 
 Tsai Eng-meng no estuvo conforme con la sentencia de primera instancia y apeló. El 22 de julio de 2026, el Tribunal Superior de Taiwán desestimó la apelación, manteniendo el resultado de la derrota de Tsai Eng-meng; el caso aún puede apelarse, no debe escribirse como ya definitivo y final. [^4] [^5]
 
-Las razones de la segunda instancia avanzaron un paso más allá de la primera. Un informe de _Libre Times_ señaló que el texto relacionado con «mostrar lealtad al Partido Comunista Chino» ya había sido eliminado antes de la demanda o durante el proceso de juicio. El resto del contenido sobre la adquisición del grupo China Times, las relaciones con China y la seguridad nacional pertenece a asuntos que aceptan el comentario público. [^4]
+Las razones de la segunda instancia avanzaron un paso más allá de la primera. Un informe de _Libre Times_ señaló que el texto relacionado con «mostrar lealtad al Partido Comunista Chino» ya había sido eliminado antes de la demanda o durante el proceso de juicio. El resto del contenido sobre la adquisición del grupo China Times, las relaciones a ambos lados del estrecho y la seguridad nacional pertenece a asuntos que aceptan el comentario público. [^4]
 
 El Tribunal Superior también notó que la entrada tenía fuentes de datos y notas. Según la compilación de la sentencia por _United Daily News_, el tribunal consideró que estos contenidos no violaban las directrices de la Wikipedia en chino sobre punto de vista neutral, verificabilidad y difamación, y no excedían el rango de comentario razonable. [^5]
 

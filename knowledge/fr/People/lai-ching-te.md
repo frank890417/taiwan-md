@@ -131,7 +131,7 @@ Les partisans considèrent Lai Ching-te comme l’incarnation concrète de l’a
 
 ### Points de vue des critiques
 
-Les critiques soulignent que la majorité réduite à l’assemblée limite fortement l’espace de dialogue inter-partisanique, et que le taux de réalisation des promesses électorales et l’absence de flexibilité dans les politiques liées aux relations avec la Chine constituent les principales préoccupations soulevées par les observateurs.
+Les critiques soulignent que la majorité réduite à l’assemblée limite fortement l’espace de dialogue inter-partisanique, et que le taux de réalisation des promesses électorales et l’absence de flexibilité dans les politiques liées aux relations inter-détroit constituent les principales préoccupations soulevées par les observateurs.
 
 ## Controverses et défis
 
@@ -139,7 +139,7 @@ La carrière politique de Lai Ching-te a toujours été entourée de controverse
 
 ### Controverses politiques
 
-En septembre 2017, alors qu’il venait d’être nommé Premier ministre, Lai Ching-te a déclaré lors d’une session parlementaire : « Je suis un travailleur politique engagé pour l’indépendance de Taïwan, et je ne changerai pas cette position quelle que soit la fonction que je remplirai. » Le groupe parlementaire du Parti républicain national a immédiatement critiqué cette déclaration, accusant Lai de mener Taïwan vers le conflit. [^9] Les partisans le considèrent comme un homme politique courageux à dire la vérité, tandis que les critiques jugent que cette prise de position risque d’exacerber les tensions. L’opposition continue de remet en question la flexibilité de sa politique envers la Chine, craignant qu’elle puisse accroître les risques de conflit dans le détroit de Taïwan.
+En septembre 2017, alors qu’il venait d’être nommé Premier ministre, Lai Ching-te a déclaré lors d’une session parlementaire : « Je suis un travailleur politique engagé pour l’indépendance de Taïwan, et je ne changerai pas cette position quelle que soit la fonction que je remplirai. » Le groupe parlementaire du Parti républicain national a immédiatement critiqué cette déclaration, accusant Lai de mener Taïwan vers le conflit. [^9] Les partisans le considèrent comme un homme politique courageux à dire la vérité, tandis que les critiques jugent que cette prise de position risque d’exacerber les tensions. L’opposition continue de remet en question la flexibilité de sa politique inter-détroit, craignant qu’elle puisse accroître les risques de conflit dans le détroit de Taïwan.
 
 ### Écart entre promesses électorales et exécution
 
@@ -160,7 +160,7 @@ Certains observateurs estiment que le récit de « médecin politique » est exc
 
 Lai Ching-te a établi plusieurs records constitutionnels (premier vice-président à être élu président, premier président issu de la médecine depuis l’élection directe), et sa carrière politique illustre la possibilité de mobilité sociale en Taïwan — d’un fils de mineur à la présidence.
 
-Cependant, en tant que président en exercice, sa place dans l’histoire reste à écrire. Les partisans le voient comme un nouveau modèle de « gouvernance professionnelle », tandis que les critiques estiment qu’il y a un écart entre ses résultats politiques et ses promesses électorales. L’évaluation finale de Lai Ching-te par la société taïwanaise dépendra de la réalisation concrète de ses politiques et de l’évolution des relations avec la Chine au cours de son mandat.
+Cependant, en tant que président en exercice, sa place dans l’histoire reste à écrire. Les partisans le voient comme un nouveau modèle de « gouvernance professionnelle », tandis que les critiques estiment qu’il y a un écart entre ses résultats politiques et ses promesses électorales. L’évaluation finale de Lai Ching-te par la société taïwanaise dépendra de la réalisation concrète de ses politiques et de l’évolution des relations inter-détroit au cours de son mandat.
 
 Depuis sa prise de fonction, la question de la diplomatie a également suscité une attention particulière. En mai 2026, lors de sa visite à Eswatini, le roi Nswazi III a envoyé un avion royal Airbus A340 à Taipei pour l’accueillir, symbolisant la reconnaissance continue des relations diplomatiques entre le seul pays africain allié de Taïwan, et marquant un événement emblématique de la diplomatie de Lai Ching-te.
 
