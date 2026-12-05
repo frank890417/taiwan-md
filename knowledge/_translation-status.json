@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T23:35:25+08:00",
-    "zhCommitHead": "998810f26c",
-    "totalZh": 1206,
+    "lastUpdated": "2026-12-05T23:35:49+08:00",
+    "zhCommitHead": "5d5e66709f",
+    "totalZh": 1210,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1206,
-        "fresh": 1174,
-        "stale": 5,
-        "metadata_stale": 22,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1167,
+        "stale": 7,
+        "metadata_stale": 27,
+        "missing": 9,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1206,
-        "fresh": 1178,
-        "stale": 2,
-        "metadata_stale": 21,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1171,
+        "stale": 4,
+        "metadata_stale": 26,
+        "missing": 9,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1206,
-        "fresh": 1171,
-        "stale": 7,
-        "metadata_stale": 23,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 9,
+        "metadata_stale": 28,
+        "missing": 9,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1206,
-        "fresh": 1171,
-        "stale": 9,
-        "metadata_stale": 21,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 11,
+        "metadata_stale": 26,
+        "missing": 9,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1206,
-        "fresh": 1173,
-        "stale": 5,
-        "metadata_stale": 23,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1166,
+        "stale": 7,
+        "metadata_stale": 28,
+        "missing": 9,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1206,
-        "fresh": 1171,
-        "stale": 13,
-        "metadata_stale": 17,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 15,
+        "metadata_stale": 22,
+        "missing": 9,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1206,
-        "fresh": 1172,
-        "stale": 8,
-        "metadata_stale": 21,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1165,
+        "stale": 10,
+        "metadata_stale": 26,
+        "missing": 9,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1206,
-        "fresh": 1178,
-        "stale": 3,
-        "metadata_stale": 20,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1171,
+        "stale": 5,
+        "metadata_stale": 25,
+        "missing": 9,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1206,
-        "fresh": 1157,
-        "stale": 21,
-        "metadata_stale": 23,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1150,
+        "stale": 23,
+        "metadata_stale": 28,
+        "missing": 9,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1206,
-        "fresh": 1173,
-        "stale": 8,
-        "metadata_stale": 20,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1166,
+        "stale": 10,
+        "metadata_stale": 25,
+        "missing": 9,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1206,
-        "fresh": 1181,
-        "stale": 3,
-        "metadata_stale": 17,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1174,
+        "stale": 5,
+        "metadata_stale": 22,
+        "missing": 9,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1206,
-        "fresh": 1128,
-        "stale": 27,
-        "metadata_stale": 46,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1121,
+        "stale": 29,
+        "metadata_stale": 51,
+        "missing": 9,
         "orphan": 0
       }
     },
@@ -10110,8 +10110,8 @@
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
           "translatedAt": "2026-12-05T14:50:47.375585+00:00",
-          "translationLastCommit": "725b20c2",
-          "translationLastModified": "2026-11-19T15:03:37+08:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 68668,
@@ -64455,6 +64455,52 @@
         }
       }
     },
+    "Society/台灣民主實驗室.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:6ceb4537a3a1b038",
+        "bodyHash": "sha256:1552e5d243b14d6d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Society/賽鴿.md": {
       "zh": {
         "lastCommit": "28abca02",
@@ -71171,10 +71217,10 @@
     },
     "Society/婦女新知.md": {
       "zh": {
-        "lastCommit": "6b051e31",
-        "lastModified": "2026-08-18T19:05:01+08:00",
-        "contentHash": "sha256:32dfc005e4785017",
-        "bodyHash": "sha256:fc834459f5ff6d06"
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
+        "contentHash": "sha256:b4d65d3b7386f104",
+        "bodyHash": "sha256:3588c948bde865fe"
       },
       "translations": {
         "en": {
@@ -71190,8 +71236,10 @@
           "footnoteDefs": 10,
           "bytes": 21952,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ja": {
           "path": "ja/Society/awakening-foundation.md",
@@ -71206,8 +71254,10 @@
           "footnoteDefs": 10,
           "bytes": 24839,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ko": {
           "path": "ko/Society/awakening-foundation.md",
@@ -71222,8 +71272,10 @@
           "footnoteDefs": 10,
           "bytes": 22154,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "es": {
           "path": "es/Society/awakening-foundation.md",
@@ -71238,8 +71290,10 @@
           "footnoteDefs": 10,
           "bytes": 25552,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "fr": {
           "path": "fr/Society/awakening-foundation.md",
@@ -71254,8 +71308,10 @@
           "footnoteDefs": 10,
           "bytes": 26376,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "vi": {
           "path": "vi/Society/awakening-foundation.md",
@@ -71270,8 +71326,10 @@
           "footnoteDefs": 10,
           "bytes": 29432,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "id": {
           "path": "id/Society/awakening-foundation.md",
@@ -71286,8 +71344,10 @@
           "footnoteDefs": 10,
           "bytes": 20896,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "pt": {
           "path": "pt/Society/awakening-foundation.md",
@@ -71302,8 +71362,10 @@
           "footnoteDefs": 10,
           "bytes": 23032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "hi": {
           "path": "hi/Society/awakening-foundation.md",
@@ -71318,8 +71380,10 @@
           "footnoteDefs": 10,
           "bytes": 49701,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ar": {
           "path": "ar/Society/awakening-foundation.md",
@@ -71334,8 +71398,10 @@
           "footnoteDefs": 10,
           "bytes": 30360,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ru": {
           "path": "ru/Society/awakening-foundation.md",
@@ -71350,8 +71416,10 @@
           "footnoteDefs": 10,
           "bytes": 38312,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "de": {
           "path": "de/Society/awakening-foundation.md",
@@ -71366,8 +71434,10 @@
           "footnoteDefs": 10,
           "bytes": 23841,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         }
       }
     },
@@ -80717,6 +80787,52 @@
         }
       }
     },
+    "Society/台灣的事實查核生態.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:59ac9b88fba11ba7",
+        "bodyHash": "sha256:fee35c3e948e958c"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Society/台灣體育發展與奧運.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -86216,6 +86332,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/台灣的企鵝.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:185ab3b992900167",
+        "bodyHash": "sha256:aed9c312bdc8464d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -94507,8 +94669,8 @@
     },
     "Nature/台灣步道文化與公民守護.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:d52ac46a55e0087a",
         "bodyHash": "sha256:7ff26ffe138f6405"
       },
@@ -94526,8 +94688,10 @@
           "footnoteDefs": 16,
           "bytes": 21986,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Nature/trail-culture-and-civic-stewardship.md",
@@ -94542,8 +94706,10 @@
           "footnoteDefs": 16,
           "bytes": 23365,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Nature/trail-culture-and-civic-stewardship.md",
@@ -94558,8 +94724,10 @@
           "footnoteDefs": 16,
           "bytes": 21780,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Nature/trail-culture-and-civic-stewardship.md",
@@ -94574,8 +94742,10 @@
           "footnoteDefs": 16,
           "bytes": 25587,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Nature/trail-culture-and-civic-stewardship.md",
@@ -94590,8 +94760,10 @@
           "footnoteDefs": 16,
           "bytes": 26129,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Nature/trail-culture-and-civic-stewardship.md",
@@ -94606,8 +94778,10 @@
           "footnoteDefs": 16,
           "bytes": 28360,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Nature/trail-culture-and-civic-stewardship.md",
@@ -94622,8 +94796,10 @@
           "footnoteDefs": 16,
           "bytes": 21578,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Nature/trail-culture-and-civic-stewardship.md",
@@ -94638,8 +94814,10 @@
           "footnoteDefs": 16,
           "bytes": 23886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Nature/trail-culture-and-civic-stewardship.md",
@@ -94654,8 +94832,10 @@
           "footnoteDefs": 16,
           "bytes": 51347,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Nature/trail-culture-and-civic-stewardship.md",
@@ -94670,8 +94850,10 @@
           "footnoteDefs": 16,
           "bytes": 32119,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Nature/trail-culture-and-civic-stewardship.md",
@@ -94686,8 +94868,10 @@
           "footnoteDefs": 16,
           "bytes": 36429,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Nature/trail-culture-and-civic-stewardship.md",
@@ -94702,8 +94886,10 @@
           "footnoteDefs": 16,
           "bytes": 23934,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -95113,8 +95299,8 @@
     },
     "Nature/台灣山椒魚.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:f7dcaba73d149276",
         "bodyHash": "sha256:af337db2aac9897d"
       },
@@ -95132,8 +95318,10 @@
           "footnoteDefs": 20,
           "bytes": 24110,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Nature/formosan-salamander.md",
@@ -95148,8 +95336,10 @@
           "footnoteDefs": 20,
           "bytes": 25758,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Nature/formosan-salamander.md",
@@ -95164,8 +95354,10 @@
           "footnoteDefs": 20,
           "bytes": 24802,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Nature/formosan-salamander.md",
@@ -95180,8 +95372,10 @@
           "footnoteDefs": 20,
           "bytes": 28995,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Nature/formosan-salamander.md",
@@ -95196,8 +95390,10 @@
           "footnoteDefs": 20,
           "bytes": 28439,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Nature/formosan-salamander.md",
@@ -95212,8 +95408,10 @@
           "footnoteDefs": 20,
           "bytes": 30663,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Nature/formosan-salamander.md",
@@ -95228,8 +95426,10 @@
           "footnoteDefs": 20,
           "bytes": 25651,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Nature/formosan-salamander.md",
@@ -95244,8 +95444,10 @@
           "footnoteDefs": 20,
           "bytes": 27429,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Nature/formosan-salamander.md",
@@ -95260,8 +95462,10 @@
           "footnoteDefs": 20,
           "bytes": 54329,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Nature/formosan-salamander.md",
@@ -95276,8 +95480,10 @@
           "footnoteDefs": 20,
           "bytes": 34040,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Nature/formosan-salamander.md",
@@ -95292,8 +95498,10 @@
           "footnoteDefs": 20,
           "bytes": 43101,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Nature/formosan-salamander.md",
@@ -95308,8 +95516,10 @@
           "footnoteDefs": 20,
           "bytes": 28869,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -98378,8 +98588,8 @@
           "sourceContentHash": "sha256:af5bd3cc5a11c549",
           "sourceBodyHash": "sha256:7b55c8bf8318f623",
           "translatedAt": "2026-12-05T14:20:13.972883+00:00",
-          "translationLastCommit": "5662fa47",
-          "translationLastModified": "2026-10-10T23:40:42+08:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 13100,
@@ -108893,8 +109103,8 @@
     },
     "People/呱吉.md": {
       "zh": {
-        "lastCommit": "67c4c72f",
-        "lastModified": "2026-11-04T08:34:43+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:14b3fdc10f7aebe5",
         "bodyHash": "sha256:c809a24a3b6ba0e4"
       },
@@ -108912,8 +109122,10 @@
           "footnoteDefs": 12,
           "bytes": 22396,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ja": {
           "path": "ja/People/froggy-chiu.md",
@@ -108928,8 +109140,10 @@
           "footnoteDefs": 12,
           "bytes": 23162,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ko": {
           "path": "ko/People/froggy-chiu.md",
@@ -108944,8 +109158,10 @@
           "footnoteDefs": 12,
           "bytes": 24589,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "es": {
           "path": "es/People/froggy-chiu.md",
@@ -108960,8 +109176,10 @@
           "footnoteDefs": 12,
           "bytes": 25974,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "fr": {
           "path": "fr/People/froggy-chiu.md",
@@ -108976,8 +109194,10 @@
           "footnoteDefs": 12,
           "bytes": 26903,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "vi": {
           "path": "vi/People/froggy-chiu.md",
@@ -108992,8 +109212,10 @@
           "footnoteDefs": 12,
           "bytes": 28319,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "id": {
           "path": "id/People/froggy-chiu.md",
@@ -109008,8 +109230,10 @@
           "footnoteDefs": 12,
           "bytes": 25318,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "pt": {
           "path": "pt/People/froggy-chiu.md",
@@ -109024,8 +109248,10 @@
           "footnoteDefs": 12,
           "bytes": 22481,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "hi": {
           "path": "hi/People/froggy-chiu.md",
@@ -109040,8 +109266,10 @@
           "footnoteDefs": 12,
           "bytes": 51501,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ar": {
           "path": "ar/People/froggy-chiu.md",
@@ -109056,8 +109284,10 @@
           "footnoteDefs": 12,
           "bytes": 31167,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ru": {
           "path": "ru/People/froggy-chiu.md",
@@ -109072,8 +109302,10 @@
           "footnoteDefs": 12,
           "bytes": 37029,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "de": {
           "path": "de/People/froggy-chiu.md",
@@ -109088,8 +109320,10 @@
           "footnoteDefs": 12,
           "bytes": 25005,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         }
       }
     },
@@ -111156,8 +111390,8 @@
           "sourceContentHash": "sha256:1a1a9598d9221fe9",
           "sourceBodyHash": "sha256:74a863b5d0baa755",
           "translatedAt": "2026-12-05T14:02:53.129510+00:00",
-          "translationLastCommit": "59467495",
-          "translationLastModified": "2026-11-25T15:40:41+08:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 34506,
@@ -152330,8 +152564,8 @@
           "sourceContentHash": "sha256:7bf4114050e0bd18",
           "sourceBodyHash": "sha256:56cd3707ce723649",
           "translatedAt": "2026-12-05T14:41:52.394766+00:00",
-          "translationLastCommit": "d176143c",
-          "translationLastModified": "2026-11-24T14:04:00+08:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 11407,
@@ -168382,8 +168616,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T14:09:45.814369+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 16942,
@@ -198501,10 +198735,10 @@
     },
     "History/林爽文事件.md": {
       "zh": {
-        "lastCommit": "ef8369ee",
-        "lastModified": "2026-11-04T08:32:06+08:00",
-        "contentHash": "sha256:8769d861b656bda2",
-        "bodyHash": "sha256:e4ff63840e8f7331"
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:f71ad61008d61c9c",
+        "bodyHash": "sha256:c6270640e6c62260"
       },
       "translations": {
         "en": {
@@ -198520,8 +198754,10 @@
           "footnoteDefs": 12,
           "bytes": 19599,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ja": {
           "path": "ja/History/lin-shuang-wen-rebellion.md",
@@ -198536,8 +198772,10 @@
           "footnoteDefs": 12,
           "bytes": 19473,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ko": {
           "path": "ko/History/lin-shuang-wen-rebellion.md",
@@ -198552,8 +198790,10 @@
           "footnoteDefs": 12,
           "bytes": 19159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "es": {
           "path": "es/History/lin-shuang-wen-rebellion.md",
@@ -198568,8 +198808,10 @@
           "footnoteDefs": 12,
           "bytes": 22472,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "fr": {
           "path": "fr/History/lin-shuang-wen-rebellion.md",
@@ -198584,8 +198826,10 @@
           "footnoteDefs": 12,
           "bytes": 23132,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "vi": {
           "path": "vi/History/lin-shuang-wen-rebellion.md",
@@ -198600,8 +198844,10 @@
           "footnoteDefs": 12,
           "bytes": 23019,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "id": {
           "path": "id/History/lin-shuang-wen-rebellion.md",
@@ -198616,8 +198862,10 @@
           "footnoteDefs": 12,
           "bytes": 19104,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "pt": {
           "path": "pt/History/lin-shuang-wen-rebellion.md",
@@ -198632,8 +198880,10 @@
           "footnoteDefs": 12,
           "bytes": 20126,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "hi": {
           "path": "hi/History/lin-shuang-wen-rebellion.md",
@@ -198648,8 +198898,10 @@
           "footnoteDefs": 12,
           "bytes": 46104,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ar": {
           "path": "ar/History/lin-shuang-wen-rebellion.md",
@@ -198664,8 +198916,10 @@
           "footnoteDefs": 12,
           "bytes": 26932,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ru": {
           "path": "ru/History/lin-shuang-wen-rebellion.md",
@@ -198680,8 +198934,10 @@
           "footnoteDefs": 12,
           "bytes": 31964,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "de": {
           "path": "de/History/lin-shuang-wen-rebellion.md",
@@ -198696,8 +198952,10 @@
           "footnoteDefs": 12,
           "bytes": 21086,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         }
       }
     },
@@ -224383,6 +224641,52 @@
         }
       }
     },
+    "Culture/台灣花磚.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:3b2fa8f442261e9f",
+        "bodyHash": "sha256:7923b9b2a6e9979d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/台灣原住民族16族文化地圖.md": {
       "zh": {
         "lastCommit": "22286539",
@@ -226405,8 +226709,8 @@
     },
     "Culture/台灣新偶像世代.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:8258a0ced6980600",
         "bodyHash": "sha256:3dda77b7510dd761"
       },
@@ -226424,8 +226728,10 @@
           "footnoteDefs": 13,
           "bytes": 22579,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Culture/taiwan-new-idol-generation.md",
@@ -226440,8 +226746,10 @@
           "footnoteDefs": 13,
           "bytes": 26664,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Culture/taiwan-new-idol-generation.md",
@@ -226456,8 +226764,10 @@
           "footnoteDefs": 13,
           "bytes": 26227,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Culture/taiwan-new-idol-generation.md",
@@ -226472,8 +226782,10 @@
           "footnoteDefs": 13,
           "bytes": 26935,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Culture/taiwan-new-idol-generation.md",
@@ -226488,8 +226800,10 @@
           "footnoteDefs": 13,
           "bytes": 24428,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Culture/taiwan-new-idol-generation.md",
@@ -226504,8 +226818,10 @@
           "footnoteDefs": 13,
           "bytes": 30931,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Culture/taiwan-new-idol-generation.md",
@@ -226520,8 +226836,10 @@
           "footnoteDefs": 13,
           "bytes": 21218,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Culture/taiwan-new-idol-generation.md",
@@ -226536,8 +226854,10 @@
           "footnoteDefs": 13,
           "bytes": 23744,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Culture/taiwan-new-idol-generation.md",
@@ -226552,8 +226872,10 @@
           "footnoteDefs": 13,
           "bytes": 48530,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Culture/taiwan-new-idol-generation.md",
@@ -226568,8 +226890,10 @@
           "footnoteDefs": 13,
           "bytes": 33305,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Culture/taiwan-new-idol-generation.md",
@@ -226584,8 +226908,10 @@
           "footnoteDefs": 13,
           "bytes": 38161,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Culture/taiwan-new-idol-generation.md",
@@ -226600,8 +226926,10 @@
           "footnoteDefs": 13,
           "bytes": 25452,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -230871,9 +231199,9 @@
     },
     "Culture/鐵窗花.md": {
       "zh": {
-        "lastCommit": "28abca02",
-        "lastModified": "2026-11-19T17:44:01+08:00",
-        "contentHash": "sha256:def335d4114c8b87",
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:aba76ea5609c1379",
         "bodyHash": "sha256:fc143e859b0c1c51"
       },
       "translations": {
@@ -230890,8 +231218,10 @@
           "footnoteDefs": 11,
           "bytes": 20692,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ja": {
           "path": "ja/Culture/taiwan-iron-window-grilles.md",
@@ -230906,8 +231236,10 @@
           "footnoteDefs": 11,
           "bytes": 20969,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ko": {
           "path": "ko/Culture/taiwan-iron-window-grilles.md",
@@ -230922,8 +231254,10 @@
           "footnoteDefs": 11,
           "bytes": 22514,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "es": {
           "path": "es/Culture/taiwan-iron-window-grilles.md",
@@ -230938,8 +231272,10 @@
           "footnoteDefs": 11,
           "bytes": 20868,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "fr": {
           "path": "fr/Culture/taiwan-iron-window-grilles.md",
@@ -230954,8 +231290,10 @@
           "footnoteDefs": 11,
           "bytes": 21906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "vi": {
           "path": "vi/Culture/taiwan-iron-window-grilles.md",
@@ -230970,8 +231308,10 @@
           "footnoteDefs": 11,
           "bytes": 26997,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "id": {
           "path": "id/Culture/taiwan-iron-window-grilles.md",
@@ -230986,8 +231326,10 @@
           "footnoteDefs": 11,
           "bytes": 19166,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "pt": {
           "path": "pt/Culture/taiwan-iron-window-grilles.md",
@@ -231002,8 +231344,10 @@
           "footnoteDefs": 11,
           "bytes": 21886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "hi": {
           "path": "hi/Culture/taiwan-iron-window-grilles.md",
@@ -231018,8 +231362,10 @@
           "footnoteDefs": 11,
           "bytes": 47537,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ar": {
           "path": "ar/Culture/taiwan-iron-window-grilles.md",
@@ -231034,8 +231380,10 @@
           "footnoteDefs": 11,
           "bytes": 30595,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ru": {
           "path": "ru/Culture/taiwan-iron-window-grilles.md",
@@ -231050,8 +231398,10 @@
           "footnoteDefs": 11,
           "bytes": 34140,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "de": {
           "path": "de/Culture/taiwan-iron-window-grilles.md",
@@ -231066,8 +231416,10 @@
           "footnoteDefs": 11,
           "bytes": 22762,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         }
       }
     },

@@ -1,18 +1,18 @@
 ---
-title: '대만 아침 식사 문화: 2만 개의 가게가 같은 아침 식사를 팔지만 아무도 소유하지 않는다'
-description: "1955년, 융화 중정교 앞 세 개의 두유 가게 중 '융화 두유' 간판을 단 곳은 남지 않았다. 70년 후, 농축 두유와 공장 토스트가 개업 장벽을 허물자 행정 법원은 '미X미'를 취약 상표로 규정했고, 한 거리는 미아미, 홍예, 짜오안미즈청 같은 가게들로 가득 찼다. 이 아침 식사는 방식을 지키지 못하고, 이름을 지키지 못하며, 프라이팬 앞의 몸을 지키지 못했기에 2만 개의 가게가 공유하는 새벽이 되었다."
+title: '대만 아침 식사 문화: 2만 개 가게가 같은 아침 식사를 팔지만, 아무도 그것을 소유하지 않는다'
+description: "1955년 무렵, 융허 중정 다리 머리에는 세 콩국 가게가 나란히 있었는데, '융허 두장' 간판을 건 가게는 나중에 폐업했고, 살아남은 동해 두장이 '세계 두장 대왕'으로 이름을 바꿔 1975년 대만 최초로 24시간 영업하는 콩국 가게를 열었다. 1981년 린쿤옌이 '메이얼메이'를 열었는데, 상표를 신청하지 않아 행정법원이 '메이X메이'를 약한 상표로 규정했고, 한 간판이 거리의 '메이요우메이', '홍예', '조안 메이즈청' 등으로 갈라졌다. 2025년 대만 전역의 아침 식사 가게가 2만 곳을 돌파해 거의 동일한 메뉴를 팔지만, 그 어떤 것도 만든 이의 이름을 말할 수 없다."
 date: 2026-03-18
 category: 'Food'
 tags:
   [
-    '아침식사',
-    '아침식당',
-    '두유',
-    '계란토스트',
-    '음식문화',
-    '이민음식',
+    '아침 식사',
+    '아침 식사 가게',
+    '콩국',
+    '계란 부침',
+    '식문화',
+    '이민 식문화',
     '상표',
-    '노동현장',
+    '노동 현장',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: '대만식 아침 식사: 햄버거, 계란 토스트와 음료 한 잔이 테이블 위에 놓여 있다'
+imageAlt: '대만식 아침 식사 한 상: 햄버거, 계란 부침, 그리고 음료 한 잔이 테이블 위에 놓여 있다.'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-24T00:03:11.084053+00:00'
+translatedAt: '2026-12-05T14:03:25.481185+00:00'
 ---
 
 # 타이완 아침 식사 문화: 2만 군데 가게가 같은 아침 식사를 팔지만, 아무도 그것을 소유하지 않는다
