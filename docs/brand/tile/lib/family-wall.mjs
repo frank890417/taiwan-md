@@ -25,6 +25,9 @@ import {
   sprigsOf,
   budEdge,
   PAL,
+  WALLG,
+  JC,
+  edgeC,
 } from '../build-r6.mjs';
 import { CATEGORY_GLAZE, categoryCell } from './category-tiles.mjs';
 
@@ -204,6 +207,114 @@ export function greenBlock({
         : budEdge(F.bud),
     grout: null,
     line: familyLine('qing'),
+    mode,
+    ppt,
+  });
+}
+
+// 首頁主視覺的深色漸層牆（2026-12-05 試作，哲宇挑之前不上站）
+//   12/05 13:0x 他看完三個主視覺變體：「好像看起來都不太好看，有可能渲染漸層深色的花磚嗎～（每塊越來越深(? 但都是以現在那個漸層色去做規劃」
+// 大牆的文法照舊（20×8、棋盤、每隔四片一塊島磚、中心花八種輪、標誌磚四角玫瑰），顏色全換成首頁漸層的顏色：
+//   底：首頁漸層在那一排中線高度的顏色（上 #0e2018 → 下 #1a3c34），一排比一排深，往上走越暗
+//   花、葉、島、凸線：同一個顏色往上提一點明度，原本越淺的地方提越多（lift）。整面是同一個釉，只差深淺
+//   交會點的花、橫向的邊花坐在兩排之間，取兩排中間的顏色
+//   checker：大牆的棋盤（原本釉白磚那一半）底色多提一點點，留住一深一淺的節奏
+// top、bottom 是「要上的釉色」。燒出來會被燈光推亮或推暗，先燒一次量每排的顏色，再回頭校這兩個值。
+// 凸線的顏色每片跟著那一排走，所以場景不給 line（渲染器改用貼圖上的線色）。
+const DEEP_GROUNDS = [
+  'qing',
+  'jiu',
+  'lanque',
+  'xiangsi',
+  'butter',
+  'kulian',
+  'zhuan',
+];
+const isLogoW = (i, j) => mod(i, 4) === 2 && mod(j, 4) === 2;
+const labOf = (c) => {
+  const [L, C, h] = toOklch(c);
+  return [L, C * Math.cos(h), C * Math.sin(h)];
+};
+const mixLab = (c, d, t) => {
+  const p = labOf(c),
+    q = labOf(d);
+  const [L, a, b] = p.map((v, i) => v + (q[i] - v) * t);
+  return [L, Math.hypot(a, b), Math.atan2(b, a)];
+};
+export function deepWall({
+  cols = 20,
+  rows = 8,
+  mode = 'page',
+  ppt,
+  top = '#0e2018',
+  bottom = '#1a3c34',
+  lift = 0.1,
+  chroma = 1.3,
+  line = 1.1,
+  checker = 0.012,
+} = {}) {
+  const at = (t, dL = 0) => {
+    const [L0, C, h] = mixLab(top, bottom, Math.min(1, Math.max(0, t)));
+    const L = L0 + dL;
+    return {
+      ground: oklch(L, C, h),
+      f: (hex) => {
+        const l0 = toOklch(hex)[0];
+        return oklch(L + lift * l0, C * (1 + (chroma - 1) * l0), h);
+      },
+      ln: oklch(L + lift * line, C * chroma, h),
+    };
+  };
+  const rowT = (j) => (j + 0.5) / rows;
+  const paint = (svg, R) =>
+    `<g style="--ln:${R.ln}">${svg.replace(/#[0-9a-fA-F]{6}\b/g, (m) => R.f(m))}</g>`;
+  const cellAt = (i, j) => {
+    let body,
+      soft = false;
+    if (isLogoW(i, j)) {
+      const k = (i - 2) / 4 + ((j - 2) / 4) * 5;
+      const p = PAL[DEEP_GROUNDS[mod((i + 3 * j) / 2, 7)]];
+      body =
+        (mod(k, 2) === 0 ? sprigsOf(p) : '') + islandBody(p, FILLS[mod(k, 4)]);
+    } else {
+      soft = mod(i + j, 2) === 1;
+      const g = soft ? 'cream' : DEEP_GROUNDS[mod((i + 3 * j) / 2, 7)];
+      body = `<g transform="translate(50 50)">${BODIES[BODY_KEYS[mod(i + 2 * j, 8)]].draw(WALLG[g])}</g>`;
+    }
+    const R = at(rowT(j), soft ? checker : 0);
+    return { ground: R.ground, body: paint(body, R) };
+  };
+  const logoAt = (a, b) =>
+    a >= 0 && b >= 0 && a < cols && b < rows && isLogoW(a, b);
+  const junction = (i, j) => {
+    const R = at(j / rows);
+    if (
+      logoAt(i - 1, j - 1) ||
+      logoAt(i, j - 1) ||
+      logoAt(i - 1, j) ||
+      logoAt(i, j)
+    )
+      return paint(CORNERS.rose.draw(JC.rose), R);
+    const k = (i + j) % 2 ? 'fan' : 'daisy';
+    return paint(CORNERS[k].draw(JC[k]), R);
+  };
+  const edge = (i, j, dir) => {
+    if (dir === 'h')
+      return j > 0 && j < rows && !logoAt(i, j - 1) && !logoAt(i, j)
+        ? paint(budEdge(edgeC), at(j / rows))
+        : '';
+    return i > 0 && i < cols && !logoAt(i - 1, j) && !logoAt(i, j)
+      ? paint(budEdge(edgeC), at(rowT(j)))
+      : '';
+  };
+  return wallSvg({
+    cols,
+    rows,
+    cells: grid(cols, rows, 0, cellAt),
+    junction,
+    edge,
+    grout: mode === 'page' ? at(0, -0.06).ground : null,
+    line: 'var(--ln)',
     mode,
     ppt,
   });

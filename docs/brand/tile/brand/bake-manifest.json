@@ -1,7 +1,7 @@
 {
   "mark-light": {
-    "hash": "ed47d9a20e717b42",
-    "ms": 6432,
+    "hash": "2b7cc1bc820c8f2e",
+    "ms": 6600,
     "stats": {
       "cMed": 0.062355293143714886,
       "c90": 0.12398526066307938,
@@ -20,7 +20,7 @@
       "mark-light-32.png"
     ],
     "shot": {
-      "at": "2026-12-04T15:02:46.940Z",
+      "at": "2026-12-05T05:51:45.292Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -41,7 +41,7 @@
       "gap": 0,
       "seed": 0,
       "cams": [],
-      "ms": 6432,
+      "ms": 6600,
       "outputs": [
         {
           "file": "mark-light.webp",
@@ -124,17 +124,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "mark-dark": {
-    "hash": "00b74d5bb17f70ef",
-    "ms": 6467,
+    "hash": "0c206b2cac48ea7a",
+    "ms": 6614,
     "stats": {
       "cMed": 0.02109104805666138,
       "c90": 0.12731084017484465,
@@ -153,7 +153,7 @@
       "mark-dark-32.png"
     ],
     "shot": {
-      "at": "2026-12-04T15:02:47.051Z",
+      "at": "2026-12-05T05:51:45.416Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -174,7 +174,7 @@
       "gap": 0,
       "seed": 0,
       "cams": [],
-      "ms": 6467,
+      "ms": 6614,
       "outputs": [
         {
           "file": "mark-dark.webp",
@@ -257,21 +257,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hero-light": {
-    "hash": "d6595a3fcdfd88f6",
-    "ms": 5894,
+    "hash": "940ca28bf9297b55",
+    "ms": 6129,
     "stats": null,
     "files": ["hero-light.webp", "hero-light@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:02:47.558Z",
+      "at": "2026-12-05T05:51:45.951Z",
       "canvas": [3200, 3200],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -299,7 +299,7 @@
           "vp": [0, 0, 3200, 3200]
         }
       ],
-      "ms": 5894,
+      "ms": 6129,
       "outputs": [
         {
           "file": "hero-light.webp",
@@ -326,21 +326,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hero-dark": {
-    "hash": "5c659dd6a51b670e",
-    "ms": 6094,
+    "hash": "106881f56eb9c83a",
+    "ms": 6216,
     "stats": null,
     "files": ["hero-dark.webp", "hero-dark@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:02:48.049Z",
+      "at": "2026-12-05T05:51:46.458Z",
       "canvas": [3200, 3200],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -368,7 +368,7 @@
           "vp": [0, 0, 3200, 3200]
         }
       ],
-      "ms": 6094,
+      "ms": 6216,
       "outputs": [
         {
           "file": "hero-dark.webp",
@@ -395,21 +395,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "macro": {
-    "hash": "af647a72b74fdad0",
-    "ms": 27753,
+    "hash": "339d30e4dfa56ee4",
+    "ms": 27945,
     "stats": null,
     "files": ["macro.webp", "macro@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:02:48.504Z",
+      "at": "2026-12-05T05:51:46.931Z",
       "canvas": [3200, 2400],
       "tiles": [1, 1],
       "ppt": 6144,
@@ -437,7 +437,7 @@
           "vp": [0, 0, 3200, 2400]
         }
       ],
-      "ms": 27753,
+      "ms": 27945,
       "outputs": [
         {
           "file": "macro.webp",
@@ -464,21 +464,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "wall": {
-    "hash": "cf6984df6a8d668d",
-    "ms": 21899,
+    "hash": "470afa751ba57175",
+    "ms": 22476,
     "stats": null,
     "files": ["wall-4800.webp", "wall-2400.webp"],
     "shot": {
-      "at": "2026-12-05T04:56:30.128Z",
+      "at": "2026-12-05T05:51:47.725Z",
       "canvas": [7200, 2880],
       "tiles": [20, 8],
       "ppt": 480,
@@ -509,7 +509,7 @@
           "vp": [0, 0, 7200, 2880]
         }
       ],
-      "ms": 21899,
+      "ms": 22476,
       "outputs": [
         {
           "file": "wall-4800.webp",
@@ -536,21 +536,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "wall-close": {
-    "hash": "0700104e1b345aee",
-    "ms": 26370,
+    "hash": "0443e382760dd5d3",
+    "ms": 26929,
     "stats": null,
     "files": ["wall-close.webp", "wall-close@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:03:59.231Z",
+      "at": "2026-12-05T05:52:59.334Z",
       "canvas": [3600, 1800],
       "tiles": [9, 5],
       "ppt": 960,
@@ -578,7 +578,7 @@
           "vp": [0, 0, 3600, 1800]
         }
       ],
-      "ms": 26370,
+      "ms": 26929,
       "outputs": [
         {
           "file": "wall-close.webp",
@@ -605,21 +605,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "mold": {
-    "hash": "efd7905cf1ff0a70",
-    "ms": 5526,
+    "hash": "a63cd9dbe4e07604",
+    "ms": 5934,
     "stats": null,
     "files": ["mold.webp"],
     "shot": {
-      "at": "2026-12-04T15:03:59.465Z",
+      "at": "2026-12-05T05:52:59.586Z",
       "canvas": [2400, 1200],
       "tiles": [4, 2],
       "ppt": 1024,
@@ -650,7 +650,7 @@
           "vp": [0, 0, 2400, 1200]
         }
       ],
-      "ms": 5526,
+      "ms": 5934,
       "outputs": [
         {
           "file": "mold.webp",
@@ -669,21 +669,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "grammar": {
-    "hash": "9cb7b40427135e26",
-    "ms": 4450,
+    "hash": "4e5c8d07bdfc9e0b",
+    "ms": 4528,
     "stats": null,
     "files": ["grammar.webp"],
     "shot": {
-      "at": "2026-12-04T15:03:59.599Z",
+      "at": "2026-12-05T05:52:59.728Z",
       "canvas": [2700, 900],
       "tiles": [6, 2],
       "ppt": 768,
@@ -714,7 +714,7 @@
           "vp": [0, 0, 2700, 900]
         }
       ],
-      "ms": 4450,
+      "ms": 4528,
       "outputs": [
         {
           "file": "grammar.webp",
@@ -733,17 +733,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-history": {
-    "hash": "632b73cd13109a89",
-    "ms": 6680,
+    "hash": "0931234e7659bc0b",
+    "ms": 7981,
     "stats": {
       "cMed": 0.11039806833320116,
       "c90": 0.11366886837708355,
@@ -756,7 +756,7 @@
       "cat-history-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:56:30.216Z",
+      "at": "2026-12-05T05:54:03.831Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -777,7 +777,7 @@
       "gap": 0,
       "seed": 101,
       "cams": [],
-      "ms": 6680,
+      "ms": 7981,
       "outputs": [
         {
           "file": "cat-history.webp",
@@ -812,17 +812,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-geography": {
-    "hash": "d2737f6621a44534",
-    "ms": 6463,
+    "hash": "5170901f2371818f",
+    "ms": 7655,
     "stats": {
       "cMed": 0.08870663710431795,
       "c90": 0.09575629670017652,
@@ -835,7 +835,7 @@
       "cat-geography-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:56:30.305Z",
+      "at": "2026-12-05T05:54:50.990Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -856,7 +856,7 @@
       "gap": 0,
       "seed": 108,
       "cams": [],
-      "ms": 6463,
+      "ms": 7655,
       "outputs": [
         {
           "file": "cat-geography.webp",
@@ -891,17 +891,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-culture": {
-    "hash": "dfd31983587fc4c3",
-    "ms": 6821,
+    "hash": "357b33d809e3bb4e",
+    "ms": 7719,
     "stats": {
       "cMed": 0.09499614557222852,
       "c90": 0.1290994548278931,
@@ -914,7 +914,7 @@
       "cat-culture-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:56:30.391Z",
+      "at": "2026-12-05T05:54:51.092Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -935,7 +935,7 @@
       "gap": 0,
       "seed": 115,
       "cams": [],
-      "ms": 6821,
+      "ms": 7719,
       "outputs": [
         {
           "file": "cat-culture.webp",
@@ -970,17 +970,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-food": {
-    "hash": "afa8899012bbc72b",
-    "ms": 6545,
+    "hash": "c9911cc177086f31",
+    "ms": 7798,
     "stats": {
       "cMed": 0.09326525510987835,
       "c90": 0.1162964618431923,
@@ -989,7 +989,7 @@
     },
     "files": ["cat-food.webp", "cat-food@2x.webp", "cat-food-256.webp"],
     "shot": {
-      "at": "2026-12-05T04:56:30.479Z",
+      "at": "2026-12-05T05:54:51.196Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1010,7 +1010,7 @@
       "gap": 0,
       "seed": 122,
       "cams": [],
-      "ms": 6545,
+      "ms": 7798,
       "outputs": [
         {
           "file": "cat-food.webp",
@@ -1045,17 +1045,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-art": {
-    "hash": "bac64fb467651b14",
-    "ms": 6487,
+    "hash": "58f23a2a1cf325ba",
+    "ms": 8404,
     "stats": {
       "cMed": 0.11149166444050412,
       "c90": 0.13465031969556537,
@@ -1064,7 +1064,7 @@
     },
     "files": ["cat-art.webp", "cat-art@2x.webp", "cat-art-256.webp"],
     "shot": {
-      "at": "2026-12-05T04:56:30.565Z",
+      "at": "2026-12-05T05:54:51.303Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1085,7 +1085,7 @@
       "gap": 0,
       "seed": 129,
       "cams": [],
-      "ms": 6487,
+      "ms": 8404,
       "outputs": [
         {
           "file": "cat-art.webp",
@@ -1120,17 +1120,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-music": {
-    "hash": "b4a829efc199329c",
-    "ms": 6396,
+    "hash": "396a064eb1f229c6",
+    "ms": 7582,
     "stats": {
       "cMed": 0.12159627526457434,
       "c90": 0.13569780436971574,
@@ -1139,7 +1139,7 @@
     },
     "files": ["cat-music.webp", "cat-music@2x.webp", "cat-music-256.webp"],
     "shot": {
-      "at": "2026-12-05T04:57:09.970Z",
+      "at": "2026-12-05T05:54:51.416Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1160,7 +1160,7 @@
       "gap": 0,
       "seed": 136,
       "cams": [],
-      "ms": 6396,
+      "ms": 7582,
       "outputs": [
         {
           "file": "cat-music.webp",
@@ -1195,17 +1195,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-technology": {
-    "hash": "36146964afb5f585",
-    "ms": 6558,
+    "hash": "8f32e4757fe77ab9",
+    "ms": 7752,
     "stats": {
       "cMed": 0.10819851978595121,
       "c90": 0.12209752611527509,
@@ -1218,7 +1218,7 @@
       "cat-technology-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:57:10.056Z",
+      "at": "2026-12-05T05:54:51.528Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1239,7 +1239,7 @@
       "gap": 0,
       "seed": 143,
       "cams": [],
-      "ms": 6558,
+      "ms": 7752,
       "outputs": [
         {
           "file": "cat-technology.webp",
@@ -1274,17 +1274,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-nature": {
-    "hash": "d16ba00bc0283490",
-    "ms": 6460,
+    "hash": "2d972d780b4564da",
+    "ms": 8118,
     "stats": {
       "cMed": 0.08867740949992756,
       "c90": 0.09620566222908603,
@@ -1293,7 +1293,7 @@
     },
     "files": ["cat-nature.webp", "cat-nature@2x.webp", "cat-nature-256.webp"],
     "shot": {
-      "at": "2026-12-05T04:57:10.144Z",
+      "at": "2026-12-05T05:55:35.814Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1314,7 +1314,7 @@
       "gap": 0,
       "seed": 150,
       "cams": [],
-      "ms": 6460,
+      "ms": 8118,
       "outputs": [
         {
           "file": "cat-nature.webp",
@@ -1349,17 +1349,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-people": {
-    "hash": "7679049931386ac8",
-    "ms": 6766,
+    "hash": "fd2517a47d06ca69",
+    "ms": 7913,
     "stats": {
       "cMed": 0.11245040613469268,
       "c90": 0.12312669428350188,
@@ -1368,7 +1368,7 @@
     },
     "files": ["cat-people.webp", "cat-people@2x.webp", "cat-people-256.webp"],
     "shot": {
-      "at": "2026-12-05T04:57:10.244Z",
+      "at": "2026-12-05T05:55:35.904Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1389,7 +1389,7 @@
       "gap": 0,
       "seed": 157,
       "cams": [],
-      "ms": 6766,
+      "ms": 7913,
       "outputs": [
         {
           "file": "cat-people.webp",
@@ -1424,17 +1424,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-society": {
-    "hash": "153d667bd9c7216c",
-    "ms": 6649,
+    "hash": "5b3a726631bc3c23",
+    "ms": 7929,
     "stats": {
       "cMed": 0.11628604056096632,
       "c90": 0.12387319444002008,
@@ -1447,7 +1447,7 @@
       "cat-society-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:57:10.335Z",
+      "at": "2026-12-05T05:55:35.993Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1468,7 +1468,7 @@
       "gap": 0,
       "seed": 164,
       "cams": [],
-      "ms": 6649,
+      "ms": 7929,
       "outputs": [
         {
           "file": "cat-society.webp",
@@ -1503,17 +1503,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-economy": {
-    "hash": "5aebf37eb090ef74",
-    "ms": 6363,
+    "hash": "58045fcc34f6d48f",
+    "ms": 7076,
     "stats": {
       "cMed": 0.0986867432883969,
       "c90": 0.12193561323438382,
@@ -1526,7 +1526,7 @@
       "cat-economy-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:57:10.425Z",
+      "at": "2026-12-05T05:55:36.085Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1547,7 +1547,7 @@
       "gap": 0,
       "seed": 171,
       "cams": [],
-      "ms": 6363,
+      "ms": 7076,
       "outputs": [
         {
           "file": "cat-economy.webp",
@@ -1582,17 +1582,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-lifestyle": {
-    "hash": "00ec479421ed044a",
-    "ms": 6490,
+    "hash": "ddd75df6e01a3883",
+    "ms": 6531,
     "stats": {
       "cMed": 0.09359719336995655,
       "c90": 0.10166887907675541,
@@ -1605,7 +1605,7 @@
       "cat-lifestyle-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:57:23.717Z",
+      "at": "2026-12-05T05:55:36.167Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1626,7 +1626,7 @@
       "gap": 0,
       "seed": 178,
       "cams": [],
-      "ms": 6490,
+      "ms": 6531,
       "outputs": [
         {
           "file": "cat-lifestyle.webp",
@@ -1661,17 +1661,17 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "cat-politics": {
-    "hash": "974942f7b187daab",
-    "ms": 6590,
+    "hash": "3735b3b5ac6fb9e9",
+    "ms": 6464,
     "stats": {
       "cMed": 0.1046641802151447,
       "c90": 0.11335394812606041,
@@ -1684,7 +1684,7 @@
       "cat-politics-256.webp"
     ],
     "shot": {
-      "at": "2026-12-05T04:57:23.807Z",
+      "at": "2026-12-05T05:55:36.254Z",
       "canvas": [2048, 2048],
       "tiles": [1, 1],
       "ppt": 3072,
@@ -1705,7 +1705,7 @@
       "gap": 0,
       "seed": 185,
       "cams": [],
-      "ms": 6590,
+      "ms": 6464,
       "outputs": [
         {
           "file": "cat-politics.webp",
@@ -1740,21 +1740,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "a432b6564687",
-        "bake": "b42c0693b07a",
-        "commit": "8e52a90428",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-history": {
-    "hash": "2e1db533932b1354",
-    "ms": 6119,
+    "hash": "30e1afa471b35718",
+    "ms": 6223,
     "stats": null,
     "files": ["hub-history.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.153Z",
+      "at": "2026-12-05T05:56:13.536Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -1785,7 +1785,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6119,
+      "ms": 6223,
       "outputs": [
         {
           "file": "hub-history.webp",
@@ -1804,21 +1804,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-geography": {
-    "hash": "df82dcad9f810b49",
-    "ms": 6024,
+    "hash": "8f2a2d0380639c1c",
+    "ms": 6080,
     "stats": null,
     "files": ["hub-geography.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.245Z",
+      "at": "2026-12-05T05:56:13.630Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -1849,7 +1849,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6024,
+      "ms": 6080,
       "outputs": [
         {
           "file": "hub-geography.webp",
@@ -1868,21 +1868,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-culture": {
-    "hash": "ca2021a81bc5c825",
-    "ms": 6129,
+    "hash": "8bfcf9baa4f5cf22",
+    "ms": 6033,
     "stats": null,
     "files": ["hub-culture.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.342Z",
+      "at": "2026-12-05T05:56:13.726Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -1913,7 +1913,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6129,
+      "ms": 6033,
       "outputs": [
         {
           "file": "hub-culture.webp",
@@ -1932,21 +1932,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-food": {
-    "hash": "db12054704ed8994",
-    "ms": 6434,
+    "hash": "4ffde1e3e62c7be0",
+    "ms": 6403,
     "stats": null,
     "files": ["hub-food.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.437Z",
+      "at": "2026-12-05T05:56:13.822Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -1977,7 +1977,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6434,
+      "ms": 6403,
       "outputs": [
         {
           "file": "hub-food.webp",
@@ -1996,21 +1996,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-art": {
-    "hash": "60ecbf5a4bfd422f",
-    "ms": 6195,
+    "hash": "7d14ae62a5877186",
+    "ms": 6213,
     "stats": null,
     "files": ["hub-art.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.532Z",
+      "at": "2026-12-05T05:56:13.917Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2041,7 +2041,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6195,
+      "ms": 6213,
       "outputs": [
         {
           "file": "hub-art.webp",
@@ -2060,21 +2060,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-music": {
-    "hash": "6ad7b3e95f61a295",
-    "ms": 6096,
+    "hash": "e85af6986a8b63c9",
+    "ms": 6102,
     "stats": null,
     "files": ["hub-music.webp"],
     "shot": {
-      "at": "2026-12-04T15:06:48.627Z",
+      "at": "2026-12-05T05:56:14.013Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2105,7 +2105,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6096,
+      "ms": 6102,
       "outputs": [
         {
           "file": "hub-music.webp",
@@ -2124,21 +2124,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-technology": {
-    "hash": "d9023db88f47f8fc",
-    "ms": 6119,
+    "hash": "24cf39304966bd67",
+    "ms": 6205,
     "stats": null,
     "files": ["hub-technology.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.316Z",
+      "at": "2026-12-05T05:56:51.505Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2169,7 +2169,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6119,
+      "ms": 6205,
       "outputs": [
         {
           "file": "hub-technology.webp",
@@ -2188,21 +2188,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-nature": {
-    "hash": "51dd8c092c6e6ed5",
-    "ms": 6066,
+    "hash": "e667c7e094c9a971",
+    "ms": 6100,
     "stats": null,
     "files": ["hub-nature.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.417Z",
+      "at": "2026-12-05T05:56:51.605Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2233,7 +2233,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6066,
+      "ms": 6100,
       "outputs": [
         {
           "file": "hub-nature.webp",
@@ -2252,21 +2252,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-people": {
-    "hash": "cca7e1be66bf2f4d",
-    "ms": 6269,
+    "hash": "3a5cad00396fbc4a",
+    "ms": 6205,
     "stats": null,
     "files": ["hub-people.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.526Z",
+      "at": "2026-12-05T05:56:51.709Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2297,7 +2297,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6269,
+      "ms": 6205,
       "outputs": [
         {
           "file": "hub-people.webp",
@@ -2316,21 +2316,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-society": {
-    "hash": "4ba7f81b0486bb98",
-    "ms": 6606,
+    "hash": "70c5869e1e657b57",
+    "ms": 6549,
     "stats": null,
     "files": ["hub-society.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.632Z",
+      "at": "2026-12-05T05:56:51.826Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2361,7 +2361,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6606,
+      "ms": 6549,
       "outputs": [
         {
           "file": "hub-society.webp",
@@ -2380,21 +2380,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-economy": {
-    "hash": "f631b1ce822a20f3",
-    "ms": 6236,
+    "hash": "07044f7ca4e3d219",
+    "ms": 6179,
     "stats": null,
     "files": ["hub-economy.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.729Z",
+      "at": "2026-12-05T05:56:51.921Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2425,7 +2425,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6236,
+      "ms": 6179,
       "outputs": [
         {
           "file": "hub-economy.webp",
@@ -2444,21 +2444,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-lifestyle": {
-    "hash": "9bc6594abba97951",
-    "ms": 6169,
+    "hash": "e898853a8e080ad2",
+    "ms": 6018,
     "stats": null,
     "files": ["hub-lifestyle.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:26.817Z",
+      "at": "2026-12-05T05:56:52.008Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2489,7 +2489,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6169,
+      "ms": 6018,
       "outputs": [
         {
           "file": "hub-lifestyle.webp",
@@ -2508,21 +2508,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "hub-politics": {
-    "hash": "8689f89dca2d340b",
-    "ms": 6109,
+    "hash": "c6f97835eb704e38",
+    "ms": 6188,
     "stats": null,
     "files": ["hub-politics.webp"],
     "shot": {
-      "at": "2026-12-04T15:07:33.155Z",
+      "at": "2026-12-05T05:56:58.707Z",
       "canvas": [1600, 800],
       "tiles": [10, 6],
       "ppt": 400,
@@ -2553,7 +2553,7 @@
           "vp": [0, 0, 1600, 800]
         }
       ],
-      "ms": 6109,
+      "ms": 6188,
       "outputs": [
         {
           "file": "hub-politics.webp",
@@ -2572,27 +2572,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
-  "home-green": {
-    "hash": "c5388afa2912f38d",
-    "ms": 10087,
-    "stats": null,
-    "files": ["home-green.webp"]
-  },
   "panel": {
-    "hash": "7fe86d5ed670cf0e",
-    "ms": 10962,
+    "hash": "54ef26b82565c8e2",
+    "ms": 11302,
     "stats": null,
     "files": ["panel-1600.webp", "panel-1600@2x.webp", "panel-800.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:00.296Z",
+      "at": "2026-12-05T05:53:00.469Z",
       "canvas": [3200, 3200],
       "tiles": [4, 4],
       "ppt": 1024,
@@ -2623,7 +2617,7 @@
           "vp": [0, 0, 3200, 3200]
         }
       ],
-      "ms": 10962,
+      "ms": 11302,
       "outputs": [
         {
           "file": "panel-1600.webp",
@@ -2658,21 +2652,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "panel-oblique": {
-    "hash": "63377dee3344fd52",
-    "ms": 10894,
+    "hash": "d94538ad6e404438",
+    "ms": 11003,
     "stats": null,
     "files": ["panel-oblique.webp", "panel-oblique@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:00.788Z",
+      "at": "2026-12-05T05:53:00.952Z",
       "canvas": [3600, 2250],
       "tiles": [4, 4],
       "ppt": 1024,
@@ -2700,7 +2694,7 @@
           "vp": [0, 0, 3600, 2250]
         }
       ],
-      "ms": 10894,
+      "ms": 11003,
       "outputs": [
         {
           "file": "panel-oblique.webp",
@@ -2727,21 +2721,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "junction": {
-    "hash": "9fbda0b7ec64efcf",
-    "ms": 10771,
+    "hash": "ac77d4de540456f1",
+    "ms": 11100,
     "stats": null,
     "files": ["junction.webp", "junction@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:01.249Z",
+      "at": "2026-12-05T05:53:01.408Z",
       "canvas": [2800, 2800],
       "tiles": [2, 2],
       "ppt": 2048,
@@ -2772,7 +2766,7 @@
           "vp": [0, 0, 2800, 2800]
         }
       ],
-      "ms": 10771,
+      "ms": 11100,
       "outputs": [
         {
           "file": "junction.webp",
@@ -2799,21 +2793,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "flaw": {
-    "hash": "f201284aebbcdc0d",
-    "ms": 28019,
+    "hash": "7e6918e605551f9f",
+    "ms": 28988,
     "stats": null,
     "files": ["flaw.webp", "flaw@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:54.286Z",
+      "at": "2026-12-05T05:54:02.085Z",
       "canvas": [3200, 2400],
       "tiles": [1, 1],
       "ppt": 6144,
@@ -2841,7 +2835,7 @@
           "vp": [0, 0, 3200, 2400]
         }
       ],
-      "ms": 28019,
+      "ms": 28988,
       "outputs": [
         {
           "file": "flaw.webp",
@@ -2868,21 +2862,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "field": {
-    "hash": "d6747ce2b8f0bfba",
-    "ms": 12561,
+    "hash": "1bb12f8bca57cbb0",
+    "ms": 16146,
     "stats": null,
     "files": ["field.webp", "field@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:55.103Z",
+      "at": "2026-12-05T05:54:03.155Z",
       "canvas": [3600, 2250],
       "tiles": [8, 6],
       "ppt": 640,
@@ -2912,7 +2906,7 @@
           "vp": [0, 0, 3600, 2250]
         }
       ],
-      "ms": 12561,
+      "ms": 16146,
       "outputs": [
         {
           "file": "field.webp",
@@ -2939,19 +2933,19 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-line": {
-    "hash": "8ac7df30afa77779",
+    "hash": "5945220538c41013",
     "files": ["steps-1-line.webp", "steps-1-line@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:01:42.817Z",
+      "at": "2026-12-05T05:50:28.369Z",
       "canvas": [1600, 1600],
       "flat": "steps-height",
       "ms": null,
@@ -2981,19 +2975,19 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-color": {
-    "hash": "5f265733dc470e9d",
+    "hash": "a06fa2f3b23eb777",
     "files": ["steps-2-color.webp", "steps-2-color@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:01:43.291Z",
+      "at": "2026-12-05T05:50:28.610Z",
       "canvas": [1600, 1600],
       "flat": "steps-raw-color",
       "ms": null,
@@ -3023,19 +3017,19 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-dull": {
-    "hash": "82f0d96b5b443c6d",
+    "hash": "4c94f66488e9c3c9",
     "files": ["steps-3-dull.webp", "steps-3-dull@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:01:43.748Z",
+      "at": "2026-12-05T05:50:28.833Z",
       "canvas": [1600, 1600],
       "flat": "steps-color",
       "ms": null,
@@ -3065,21 +3059,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-relief": {
-    "hash": "bcea0b3af9ce6be1",
-    "ms": 302,
+    "hash": "3e73a32c7e0872bb",
+    "ms": 375,
     "stats": null,
     "files": ["steps-4-relief.webp", "steps-4-relief@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:55.245Z",
+      "at": "2026-12-05T05:54:03.323Z",
       "canvas": [1600, 1600],
       "tiles": [2, 2],
       "ppt": 1024,
@@ -3110,7 +3104,7 @@
           "vp": [0, 0, 1600, 1600]
         }
       ],
-      "ms": 302,
+      "ms": 375,
       "outputs": [
         {
           "file": "steps-4-relief.webp",
@@ -3137,21 +3131,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-glaze": {
-    "hash": "3881fc299386bd7e",
-    "ms": 2419,
+    "hash": "4444fd110fc9ad52",
+    "ms": 2887,
     "stats": null,
     "files": ["steps-5-glaze.webp", "steps-5-glaze@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:55.415Z",
+      "at": "2026-12-05T05:54:03.531Z",
       "canvas": [1600, 1600],
       "tiles": [2, 2],
       "ppt": 1024,
@@ -3182,7 +3176,7 @@
           "vp": [0, 0, 1600, 1600]
         }
       ],
-      "ms": 2419,
+      "ms": 2887,
       "outputs": [
         {
           "file": "steps-5-glaze.webp",
@@ -3209,21 +3203,21 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
-        "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }
   },
   "steps-fired": {
-    "hash": "30a921b7c925a622",
-    "ms": 2807,
+    "hash": "d07e3141d8af81bc",
+    "ms": 3577,
     "stats": null,
     "files": ["steps-6-fired.webp", "steps-6-fired@2x.webp"],
     "shot": {
-      "at": "2026-12-04T15:04:55.590Z",
+      "at": "2026-12-05T05:54:03.730Z",
       "canvas": [1600, 1600],
       "tiles": [2, 2],
       "ppt": 1024,
@@ -3254,7 +3248,7 @@
           "vp": [0, 0, 1600, 1600]
         }
       ],
-      "ms": 2807,
+      "ms": 3577,
       "outputs": [
         {
           "file": "steps-6-fired.webp",
@@ -3281,10 +3275,74 @@
           "maxTexture": 16384
         },
         "three": "0.170.0",
-        "glaze": "6ddf14dbcb68",
-        "build": "0aeddace03de",
+        "glaze": "0df493fe1eea",
+        "build": "7fe73e809236",
+        "bake": "72076f7667f7",
+        "commit": "b3fb0371fb",
+        "host": "darwin 27.2.0 arm64 · Apple M4 Max"
+      }
+    }
+  },
+  "hero-deep": {
+    "hash": "c83132a2f0be14f2",
+    "ms": 21975,
+    "stats": null,
+    "files": ["hero-deep.webp"],
+    "shot": {
+      "at": "2026-12-05T05:42:54.810Z",
+      "canvas": [7200, 2880],
+      "tiles": [20, 8],
+      "ppt": 480,
+      "lodP": 320,
+      "seg": 12,
+      "tex": "hero-deep",
+      "height": "hero-deep-height",
+      "glaze": {
+        "gv": 2,
+        "flaws": true,
+        "crawl": false
+      },
+      "light": {
+        "shadow": 1150,
+        "map": 4096
+      },
+      "grout": true,
+      "gap": 1.6,
+      "seed": 0,
+      "cams": [
+        {
+          "fov": 10,
+          "pos": [0, 4920, 0],
+          "up": [0, 0, -1],
+          "look": [0, 0, 0],
+          "near": 4000,
+          "far": 6000,
+          "vp": [0, 0, 7200, 2880]
+        }
+      ],
+      "ms": 21975,
+      "outputs": [
+        {
+          "file": "hero-deep.webp",
+          "w": 7200,
+          "h": 2880,
+          "fmt": "webp",
+          "q": 0.9,
+          "bytes": 2707868
+        }
+      ],
+      "instrument": {
+        "browser": "Chromium 147.0.7727.15（Playwright headless，ANGLE Metal）",
+        "gl": {
+          "vendor": "Google Inc. (Apple)",
+          "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Max, Unspecified Version)",
+          "maxTexture": 16384
+        },
+        "three": "0.170.0",
+        "glaze": "0df493fe1eea",
+        "build": "3a7ac274d680",
         "bake": "b42c0693b07a",
-        "commit": "bf2d159fdf",
+        "commit": "b3fb0371fb",
         "host": "darwin 27.2.0 arm64 · Apple M4 Max"
       }
     }

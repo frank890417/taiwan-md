@@ -41,7 +41,7 @@ import {
   categoryTile,
 } from './lib/category-tiles.mjs';
 import { MOTIFS } from './lib/motifs.mjs';
-import { categoryBlock, familyLine } from './lib/family-wall.mjs';
+import { categoryBlock, familyLine, deepWall } from './lib/family-wall.mjs';
 import { CRAFT } from './lib/motifs-craft.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -631,6 +631,51 @@ CATEGORY_ORDER.forEach((s, k) =>
     ]),
   ),
 );
+// 首頁主視覺的深色漸層牆（12/05 試作，哲宇挑之前不上站）。lib/family-wall.mjs 的 deepWall。
+// 跟 wall 同一個相機、同一組燈與釉（MAT），畫布直接是 wall 的 1.5 倍（7200×2880，每片約 334 px）；lodP 釘 320，釉粒跟大牆一樣。
+// 素坯與磚縫換深色（r6/glaze.js 的 bodyColor、groutColor），不給 line：凸線的顏色跟著每一排的貼圖走。
+const DEEP_SCENE = (key, q = 0.9) => ({
+  key,
+  cols: 20,
+  rows: 8,
+  ppt: 480,
+  lodP: 320,
+  seg: 12,
+  disp: false,
+  gap: 1.6,
+  grout: true,
+  groutColor: '#0a1511',
+  bodyColor: '#13251f',
+  shadow: 1150,
+  map: 4096,
+  w: 7200,
+  h: 2880,
+  tex: key,
+  whole: true,
+  height: `${key}-height`,
+  ...MAT,
+  cams: [
+    {
+      fov: 10,
+      pos: [0, 4920, 0],
+      up: [0, 0, -1],
+      look: [0, 0, 0],
+      near: 4000,
+      far: 6000,
+      vp: [0, 0, 7200, 2880],
+    },
+  ],
+  out: [{ file: `${key}.webp`, fmt: 'webp', q }],
+});
+// 第一次燒照首頁漸層原色上釉（#0e2018 → #1a3c34），量出來每排中位數暗了 0.01–0.03（OKLab L）、偏綠一點、彩度多一成
+// （燈與釉把顏色往下推）。照「燒出來 ≈ 0.8 × 上釉 + 0.034」反推，上釉改成下面兩個，燒出來才落在首頁漸層上。
+const DEEP_GLAZE = { top: '#13251f', bottom: '#25443d' };
+// 12/05 試過把花紋收淡（lift 0.055、0.03）與「字底下素面磚」兩種，13:2x 哲宇看第一版說「字會跟後面打架」、
+// 素面那版說「再想別的」；13:38 選了「沉進夜色」（一排一排淡進首頁漸層，hero-wall.mjs 做成品圖）：牆本身照第一版
+const DEEP_TAKES = {
+  'hero-deep': { ...DEEP_GLAZE },
+};
+for (const k of Object.keys(DEEP_TAKES)) SCENES.push(DEEP_SCENE(k));
 // ── 手冊用圖出 2x（12/04 22:4x 哲宇：「識別手冊裡面的圖有沒有辦法再升級2x解析度啊....我螢幕上看有一點糊」）──
 // 量法：檔案像素 ÷ 手冊上的顯示寬（CSS px）要 ≥ 2，Retina 才不糊（docs/brand/tile/check-res.mjs）。
 // f：畫布放大幾倍（vp 跟著放大）。原本的檔名照舊、寬度不變，只是改從大畫布縮下來；另出一張 @2x，/brand 用 srcset 挑。
@@ -907,3 +952,7 @@ fs.writeFileSync(
   bigWall({ ...STEPS, mode: 'color', ppt: 1024 }),
 );
 console.log('手冊〈花磚怎麼燒出來〉貼圖 4 張');
+// 首頁主視覺的深色漸層牆的貼圖：一樣放最後（理由同上）
+for (const [k, o] of Object.entries(DEEP_TAKES))
+  blockTex(k, (mode) => deepWall({ ...o, mode, ppt: 480 }));
+console.log(`首頁深色漸層牆貼圖 ${Object.keys(DEEP_TAKES).length * 3} 張`);

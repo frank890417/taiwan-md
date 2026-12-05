@@ -832,8 +832,9 @@ async function renderScene(sc, texDir) {
   });
   const T = 100 - sc.gap;
   const bodyGeo = new RoundedBoxGeometry(T, 7.6, T, 6, 1.3);
+  // 素坯與磚縫的顏色：預設是淺色的牆；深色牆（12/05 首頁主視覺試作）給 sc.bodyColor、sc.groutColor
   const bodyMat = new THREE.MeshStandardMaterial({
-    color: '#e6dccb',
+    color: sc.bodyColor || '#e6dccb',
     roughness: 0.85,
   });
   const geos = [bodyGeo];
@@ -896,7 +897,10 @@ async function renderScene(sc, texDir) {
   if (sc.grout) {
     const g = new THREE.Mesh(
       new THREE.PlaneGeometry(sc.cols * 100, sc.rows * 100),
-      new THREE.MeshStandardMaterial({ color: '#d8d0bf', roughness: 0.92 }),
+      new THREE.MeshStandardMaterial({
+        color: sc.groutColor || '#d8d0bf',
+        roughness: 0.92,
+      }),
     );
     g.rotation.x = -Math.PI / 2;
     g.position.y = -1.6;
