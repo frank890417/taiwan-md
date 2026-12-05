@@ -1,30 +1,30 @@
 ---
-title: 'La cultura del béisbol en Taiwán'
-description: 'Desde la leyenda del equipo infantil de Hongye hasta las lágrimas y el sudor de la Liga China de Béisbol Profesional: cómo el béisbol se convirtió en el «deporte nacional» de Taiwán'
+title: 'Cultura del béisbol en Taiwán'
+description: 'El 25 de agosto de 1968, un grupo de niños de la etnia Bunun de la escuela primaria Hongye, en el municipio de Yanping, Taitung, utilizó bates de madera fabricados por ellos mismos para derrotar al equipo estrella de béisbol infantil de Japón con un marcador de 7:0. Esta victoria marcó el inicio de la era dorada del béisbol en Taiwán. Desde la conquista del campeonato mundial por el equipo Jinlong en 1969 y el inicio de la liga profesional en 1990, pasando por los momentos bajos causados por escándalos de apuestas amañadas hasta la presencia de Chien-Ming Wang en las Grandes Ligas con 19 victorias consecutivas durante dos años, este deporte originario de Estados Unidos alberga la memoria colectiva y la identidad del pueblo taiwanés, siendo denominado oficialmente como el "deporte nacional" desde el año 2000.'
 date: 2026-03-18
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '運動文化'
 tags:
   [
     'béisbol',
     'CPBL',
-    'equipo infantil Hongye',
+    'Béisbol infantil de Hongye',
     'deporte nacional',
     'deportes',
     'Chien-Ming Wang',
     'efecto Shohei Ohtani',
   ]
+subcategory: '運動文化'
+author: 'Taiwan.md Contributors'
+difficulty: 'beginner'
 readingTime: 10
+featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-26T19:10:21+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-05T17:28:51.706635+00:00'
 ---
 
 # La cultura del béisbol en Taiwán
