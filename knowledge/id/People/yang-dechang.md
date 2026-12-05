@@ -1,6 +1,6 @@
 ---
-title: 'Edward Yang: Dengan Logika Paling Dingin Seorang Insinyur, Menyutradarai Kesepian Paling Panas di Hati Manusia'
-description: "Sutradara yang pernah bekerja tujuh tahun sebagai insinyur perangkat lunak kapal selam di Amerika Serikat, pada awal usia tiga puluhan menyerahkan segalanya untuk kembali ke Taiwan belajar membuat film, melalui karya-karya seperti 'A Brighter Summer Day' dan 'Yi Yi' membedah kebingungan kelas menengah Taipei, pada tahun 2000 meraih Penghargaan Sutradara Terbaik di Festival Film Cannes berkat 'Yi Yi', menjadi sutradara Taiwan pertama yang memperoleh penghargaan tersebut. Namun film yang dikagumi seluruh dunia sebagai kagum itu, selama tujuh belas tahun saat sang sutradara masih hidup tidak pernah diputar di bioskop Taiwan — ia menggunakan metode paling dingin untuk mengabadikan bagian belakang kepala kita yang tak terlihat."
+title: 'Edward Yang: Menggunakan Logika Terdingin Seorang Insinyur untuk Mengabadikan Kesepian yang Paling Menghangatkan Hati'
+description: 'Setelah melepaskan pekerjaannya selama tujuh tahun sebagai pemrogram sistem kendali kapal selam di Seattle, Edward Yang kembali ke Taiwan untuk belajar pembuatan film. Ia hanya menyelesaikan tujuh setengah film fitur: persiapan produksi "A Brighter Summer Day" memakan waktu lima tahun, dan "Yi Yi" menjadikannya sutradara Taiwan pertama yang memenangkan Penghargaan Sutradara Terbaik di Cannes, namun film tersebut tidak tayang di bioskop Taiwan selama tujuh belas tahun sebelum ia wafat. Ia mengurung Zhang Zhen yang berusia tiga belas atau empat belas tahun di dalam ruangan gelap untuk memancing ekspresi ketakutannya, dan menggunakan interaksi intensitas tinggi untuk melahirkan generasi sineas seperti Chen Xiang-chi dan Chen Yi-wen. Sebelum meninggal pada tahun 2007, ia sedang memegang kuas untuk menggambar sketsa animasi yang belum selesai, dan baru jatuh koma setelah mengirimkannya kepada teman lamanya.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Tokoh',
     'Edward Yang',
     'Sutradara',
-    'Film Baru Taiwan',
+    'New Cinema Taiwan',
     'Festival Film Cannes',
     'Film',
     'Taipei',
@@ -26,10 +26,10 @@ imageSource: 'https://www.tfam.museum/yiyiey'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/楊德昌.md'
-sourceCommitSha: '3a631dabd5'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:c2aa8f15ab2b1700'
 sourceBodyHash: 'sha256:7119ad62eb825546'
-translatedAt: '2026-12-02T15:55:18.368607+00:00'
+translatedAt: '2026-12-05T00:49:25.080615+00:00'
 ---
 
 **Ringkasan 30 detik:** Yang De-chang (1947-2007) bekerja sebagai insinyur perangkat lunak kapal selam di Amerika Serikat selama tujuh tahun, dan pada awal usia tiga puluhan menyerahkan segalanya untuk kembali ke Taiwan belajar membuat film. Ia menggunakan storyboard tangan presisi insinyur, dengan lensa paling dingin membedah kebingungan kelas menengah Taipei, menghasilkan karya seperti 《牯嶺街少年殺人事件》 dan 《一一》 yang kini masuk daftar 100 teratas sejarah film, dan menjadi orang Taiwan pertama yang meraih Penghargaan Sutradara Terbaik Cannes. Namun "kedinginan" itu berbayar mahal—di lokasi syuting ia memarahi aktor hingga mereka menghadap dinding, hubungan dengan Hou Hsiao-hsien dari dekat jadi terpisah, dan membuat 《一一》 selama 17 tahun saat ia hidup tidak pernah tayang di bioskop Taiwan. Yang ia sutradarai bukan pernah cerita orang lain, melainkan sisi kita sendiri yang tak terlihat.
