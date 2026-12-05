@@ -1,15 +1,15 @@
 ---
-title: 'O Pequeno Homem Verde: Do Contador Regressivo ao Sinal de Trânsito e Além'
-description: 'Antes do pequeno homem verde, os pedestres liam sinais estáticos de pessoas vermelhas e verdes; Taipé transformou-o em uma animação com contagem regressiva, tornando-o depois um veículo de criatividade local, lenda urbana e debate sobre segurança no trânsito.'
+title: 'O Homem Verde: Da Contagem Regressiva aos Limites dos Sinais de Trânsito'
+description: "Em 1998, Taipei integrou a contagem regressiva e animações antropomórficas nos sinais de pedestres, permitindo que a figura verde, antes estática, mudasse o passo conforme o tempo restante; quando faltavam menos de 10 segundos, o 'homem verde' acelerava o ritmo. Este sinal humano originou-se do design de Karl Peglau na Alemanha Oriental em 1961, mas a versão animada de Taipei tornou a contagem abstrata algo visível, passando da inovação de engenharia para a memória coletiva, gerando variantes locais, lendas urbanas e debates sobre segurança, até o fim oficial da animação de caminhada rápida em 2026."
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'pequeno homem verde',
-    'sinal de pedestres',
-    'design de trânsito',
-    'cultura taiwanesa',
-    'design urbano',
+    'Homem Verde',
+    'Sinal de pedestre',
+    'Design de trânsito',
+    'Cultura de Taiwan',
+    'Design urbano',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-26T10:22:52+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T13:01:00.787706+00:00'
 ---
 
-## Lendo os segundos no cruzamento
+## Primeiro, a contagem regressiva nos cruzamentos
 
-Em 1998, o governo municipal de Taipé integrou contagem regressiva e animação de figura humana nos sinais de pedestres, permitindo que a silhueta verde originalmente estática mudasse de ritmo conforme o tempo de passagem. [^1] No dia 18 de março do ano seguinte, o primeiro sinal de pedestres combinando contagem regressiva com animação do pequeno homem verde foi ativado no cruzamento da Rua Songzhi e Rua Songshou. [^2] Quando a contagem regressiva cai abaixo de 10 segundos, o pequeno homem verde acelera o passo. [^1]
+Em 1998, o governo de Taipé introduziu a contagem regressiva e animações humanas nos sinais de pedestres, permitindo que a figura humana verde, antes estática, mudasse o passo conforme o tempo restante para a travessia. [^1] Em 18 de março do ano seguinte, o cruzamento das ruas Songzhi e Songshou, em Taipé, tornou-se o local de implementação do primeiro sinal de pedestres combinando contagem regressiva com a animação do "pequeno homem verde". [^2] Quando faltam menos de 10 segundos para o fim da contagem, o pequeno homem verde acelera o passo. [^1]
 
-_Ver também: [Placa explicativa do local de nascimento do pequeno homem verde no cruzamento de Songzhi e Songshou, e sinal de pedestres](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Leia também: [Placa explicativa sobre o local de nascimento do pequeno homem verde e os sinais de pedestres no cruzamento das ruas Songzhi e Songshou](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Imagem: Placa "Local de Nascimento do Pequeno Homem Verde", placa de rua e sinal de pedestres no cruzamento de Songzhi e Songshou. Registro de campo publicado pelo Departamento de Trânsito de Taipé em 2016; esta imagem é da localização original, **não é fotografia do dia da ativação em 1999**. [^17]_
+_Foto: Placa explicativa do "local de nascimento do pequeno homem verde", sinalização de rua e sinais de pedestres no cruzamento das ruas Songzhi e Songshou. Registro de campo publicado pelo Departamento de Trânsito de Taipé em 2016; esta foto é do local da instalação original, **e não foi tirada no dia da implementação em 1999**. [^17]_
 
-_Ver também: [Animação Doodle do Google para o 17º aniversário do pequeno homem verde](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Leia também: [Doodle do Google para o 17º aniversário do pequeno homem verde](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Imagem: Animação do 17º aniversário do pequeno homem verde do Google Doodles. A imagem é incorporada via link direto original; fonte em [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/). [^1]_
+_Foto: Animação do Google Doodles para o 17º aniversário do pequeno homem verde. Imagem incorporada via link direto; fonte disponível em [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/). [^1]_
 
-Este design transforma "quantos segundos restam" em uma ação que os pedestres podem compreender sem ler um manual de instruções. Os números fornecem informação precisa, enquanto o ritmo converte a pressão do tempo em um padrão visível aos olhos. Os pedestres não precisam memorizar regras de trânsito para sentir, pela mudança na tela, que o tempo de passagem está diminuindo.
+Este design transformou a questão de "quantos segundos restam" em uma ação que os pedestres podem compreender sem precisar ler um manual de instruções. Os números fornecem informações precisas, enquanto o ritmo dos passos transforma a pressão do tempo em um compasso visível a olho nu. Assim, os pedestres não precisam decorar as regras de trânsito com antecedência; eles conseguem sentir, através da mudança visual, que o tempo para atravessar está diminuindo.
 
-> 📝 **Nota do curador**: O número regressivo diz quantos segundos restam; o ritmo faz as pessoas sentirem o peso daqueles segundos. O maior sucesso do pequeno homem verde é colocar a engenharia de trânsito em uma linguagem que o corpo compreende instantaneamente.
+> 📝 **Nota do Curador**: Os números da contagem regressiva dizem às pessoas quantos segundos restam, mas o ritmo dos passos faz com que elas sintam o peso desses segundos. O maior sucesso do pequeno homem verde foi traduzir a engenharia de tráfego para uma linguagem que o corpo compreende instantaneamente.
 
-## Antes da animação, o sinal era um conjunto de poses fixas
+## Antes da animação, os sinais eram apenas poses fixas
 
-Antes do pequeno homem verde, os pedestres não enfrentavam apenas uma luz sem imagem. Sinais de pedestres mais antigos já usavam figuras humanas para distinguir "parar" de "ir", mas as figuras em si eram imóveis. A versão mais representativa veio da Alemanha Oriental: o psicólogo do trânsito Karl Peglau (卡爾・佩格勞) propôs em 1961 um design de figuras vermelhas e verdes, buscando usar "cor mais forma" para reforçar sinais de trânsito que dependiam principalmente da cor, tornando mais fácil para os pedestres notá-los. [^3]
+Antes do surgimento do pequeno homem verde, os pedestres não enfrentavam apenas uma luz sem imagem. Os primeiros sinais de pedestres já utilizavam formas humanas para distinguir entre "parar" e "seguir", mas a figura humana em si era estática. A versão mais representativa veio da Alemanha Oriental: o psicólogo de tráfego Karl Peglau propôs, em 1961, o design de figuras humanas em vermelho e verde, com o objetivo de reforçar os sinais de trânsito — que dependiam principalmente das cores — através da combinação de "cor e forma", tornando-os mais fáceis de notar pelos pedestres. [^3]
 
-![Imagem estática de figuras vermelha e verde Ampelmännchen de 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![Imagens estáticas das figuras humanas em vermelho e verde do Ampelmännchen da Alemanha Oriental de 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Imagem: Ampelmännchen estático, vermelho e verde. O design original foi concluído por Karl Peglau em 1961; tanto a versão SVG quanto o design original estão em domínio público. [^4]_
+_Figura: Ampelmännchen estático em vermelho e verde. O design original foi concluído por Karl Peglau em 1961; tanto a versão SVG quanto o design original estão em domínio público. [^4]_
 
-A mensagem deste par de figuras era simples: a figura verde em postura de passada indica que é seguro passar, a figura vermelha com os braços abertos e imóvel indica parar. Elas não mudam de velocidade conforme os segundos restantes, nem incluem números regressivos ou histórias de personagens. Segundo o DDR Museum, o design de Peglau era inicialmente muito grande, precisando ser reduzido e simplificado para caber nos equipamentos existentes, sendo testado em 1969 na Avenida Unter den Linden em Berlim. [^3]
+A mensagem deste par de figuras humanas era muito simples: a figura verde em pose de passo indicava que era possível atravessar, enquanto a figura vermelha, com os braços abertos e imóvel, indicava parada. Elas não alteravam a velocidade de acordo com os segundos restantes, nem incluíam números de contagem regressiva ou histórias sobre o personagem. Segundo registros do DDR Museum, o design de Peglau inicialmente era grande demais e precisou ser reduzido e simplificado para ser instalado nas luminárias existentes, sendo testado posteriormente em 1969 na Unter den Linden, em Berlim. [^3]
 
-![Sinal de pedestres com figura verde fixa ao lado da Avenida Unter den Linden em Berlim](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Sinal de pedestre com figura humana verde estática próximo à Unter den Linden, em Berlim](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Imagem: Ampelmännchen estático em cruzamento de Berlim. O fotógrafo Arbalete liberou a foto como domínio público; a imagem é incorporada apenas via link direto original. [^5]_
+_Figura: Cena real do Ampelmännchen estático em um cruzamento de Berlim. O fotógrafo Arbalete liberou a foto para o domínio público; a imagem é incorporada apenas via hotlink original. [^5]_
 
-Para Taiwan, o ponto-chave em 1998 não foi "primeiro uso de sinal de pedestres com figura humana", mas integrar a contagem regressiva e animação ao sinal de passagem/proibição estático já existente. A apresentação do Ministério do Interior também resume a inovação de Taipé como "pequeno homem verde dinâmico + contador regressivo". [^6] Portanto, para responder "como era o pequeno homem verde antes de aparecer", a resposta mais precisa é: era uma figura humana fixa que caminhava com luz verde e ficava imóvel com luz vermelha, não uma animação que acelerava quadro a quadro.
+Para Taiwan, o marco de 1998 não foi o "primeiro uso de sinais de pedestres com figuras humanas", mas sim a evolução dos sinais estáticos de "permitido/proibido atravessar" para incluir contagem regressiva e animação. A introdução do Departamento de Imigração do Ministério do Interior também resume a inovação de Taipé como o "pequeno homem verde dinâmico + temporizador de contagem regressiva". [^6] Portanto, para responder à pergunta "como era antes do pequeno homem verde", a resposta mais precisa é: eram figuras humanas fixas — caminhando no verde e paradas no vermelho — e não uma animação que caminha quadro a quadro.
 
-> 📝 **Nota do curador**: Esclarecer esta pré-história permite ver onde está a inovação de Taipé. Não foi inventar uma figura do zero, mas estender o sinal estático que apenas dizia "ir" ou "parar" para uma interface que simultaneamente transmite tempo restante e ritmo de passada.
+> 📝 **Nota do Curador**: É preciso distinguir esta pré-história para entender onde reside a inovação de Taipé. Não se trata da invenção de uma figura humana do nada, mas sim da transformação de um sinal estático que apenas dizia "siga" ou "pare" em uma interface que transmite simultaneamente o tempo restante e o ritmo do passo.
 
 ## Tecnicamente, não é um efeito especial
 
@@ -75,23 +75,23 @@ Em setembro de 2019, a Corporação Postal Chinesa emitiu "Selos de Construção
 
 Do Doodle do Google aos selos, o pequeno homem verde gradualmente saiu do estado de "ser visto apenas quando a luz está verde". Ele é preservado, compartilhado e colecionado, permitindo que um símbolo funcional do cruzamento entre na memória cultural. Esta transformação não requer mitificar o pequeno homem verde. O que merece mais atenção é como um design que milhões de pessoas passam despercebido diariamente se torna, quando recontextualizado, uma experiência taiwanesa que pode ser narrada.
 
-## Criatividade local, começando a superar uma única figura
+## Criatividade local: indo além de uma silhueta humana
 
-Uma vez que o pequeno homem verde se torna linguagem urbana comum, governos locais começam a adicionar suas próprias histórias a ele. Em 2018, Pingtung lançou uma versão do Dia dos Namorados: quando a luz está verde, um par de figuras caminha junto; quando está vermelha, o homem se ajoelha para proposta de casamento; Taiwan Today reportou que este lote de sinais temáticos operava em 45 cruzamentos em Pingtung. [^8] No mesmo mês de maio, Pingtung lançou uma versão familiar, com a imagem de luz vermelha mostrando marido e esposa grávida, e luz verde mostrando a família de três; o relatório registra 37 conjuntos de versão familiar mais 39 conjuntos de versão de proposta, totalizando 76 conjuntos de sinais de animação criativa. [^9]
+Assim que o pequeno homem verde se torna uma linguagem urbana comum, os governos locais começam a adicionar suas próprias histórias ao design. Em 2018, Pingtung lançou uma versão de Dia dos Namorados: no sinal verde, um casal caminha junto; no sinal vermelho, o homem se ajoelha para pedir a mão da parceira em casamento. Segundo o _Taiwan Today_, esses semáforos temáticos operavam na época em 45 cruzamentos do condado de Pingtung. [^8] Em maio do mesmo ano, Pingtung lançou uma versão familiar, onde a imagem do sinal vermelho mostrava um marido com sua esposa grávida, e o sinal verde exibia uma família de três pessoas caminhando juntas; os relatos indicam que, somando as 37 unidades da versão familiar às 39 da versão de pedido de casamento, o total de semáforos com animações criativas chegou a 76 unidades. [^9]
 
-_Ver também: [Sinais de pequeno homem verde versão proposta de casamento e versão familiar em Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Leia também: [Os sinais do pequeno homem verde em versões de pedido de casamento e familiar em Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-*Imagem: Esquerda é versão de proposta, direita é versão familiar; a legenda original indica que a fonte da foto é a Agência Central de Notícias, imagem fornecida pelo *Taipei Times* via link direto original. [^9]*
+_Foto: À esquerda, a versão de pedido de casamento; à direita, a versão familiar; a legenda original indica que a fonte da foto é a CNA, com a imagem fornecida pelo 《Taipei Times》 via link original. [^9]_
 
-A cidade de Chiayi integrou a imagem local de frango com molho de soja nos sinais de pedestres. O governo municipal instalou caixas de luz em testes no cruzamento de Rua Minzu e Rua Wenhua, e nos cruzamentos de Rua Zhongzheng, Rua Xingzhong e Rua Guanghua, permitindo que o frango acompanhe o pequeno homem verde em imagens LED dinâmicas, combinado com slogans de segurança no trânsito. [^10] Um detalhe desta abordagem é crítico: o Departamento de Trânsito de Chiayi deixou claro que sinais de pedestres envolvem segurança, orientação e identificação unificada, devendo manter a "figura humana" para indicar estado de passagem. O frango foi colocado em caixa de luz adicional, não substituindo o pequeno homem verde. [^10]
+Já a cidade de Chiayi incorporou a imagem local do arroz com frango (turkey rice) ao sistema de sinais de pedestres. A prefeitura realizou um projeto-piloto instalando caixas de luz nos cruzamentos das ruas Minzu e Wenhua, bem como nas ruas Zhongzheng, Xingzhong e Guanghua, permitindo que o frango acompanhasse o pequeno homem verde por meio de imagens dinâmicas em LED, acompanhado de slogans de segurança no trânsito. [^10] Um detalhe crucial dessa abordagem: o Departamento de Trânsito de Chiayi afirmou explicitamente que, como os sinais de pedestres envolvem segurança, orientação e identificação unificada, é obrigatório manter a representação do "humano" para indicar o status de travessia. O frango foi colocado em uma caixa de luz adicional, em vez de substituir o pequeno homem verde. [^10]
 
-_Ver também: [Sinal criativo de pequeno homem verde com frango no cruzamento de Rua Wenhua e Rua Minzu em Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Leia também: [Os sinais criativos de pedestres com o frango e o pequeno homem verde nos cruzamentos das ruas Wenhua e Minzu, em Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Imagem: Caixa de luz com imagem de frango adicionada pela cidade de Chiayi ao lado do sinal de pedestres com pequeno homem verde. A imagem original é do Departamento de Trânsito de Chiayi. [^10]_
+_Foto: A cidade de Chiayi instalou caixas de luz com imagens de frango ao lado dos sinais de pedestres do pequeno homem verde. A fonte original da imagem é o Departamento de Trânsito da Prefeitura de Chiayi. [^10]_
 
-A cidade de Hsinchu também introduziu imagem do cavalo saltador Rody em um cruzamento durante "Hsinchu Celebrating the New Year" em 2026. O Departamento de Marketing Urbano afirmou que o design deve manter as instruções claras de luz vermelha e verde originais, com a premissa de não afetar legibilidade e segurança no trânsito, com expansão futura dependendo de feedback do público e efetividade real. [^11] Das variações de amor e família em Pingtung, frango em Chiayi, até personagem festivo em Hsinchu, o escopo das variantes locais já vai muito além do "quão rápido o pequeno homem verde caminha".
+Durante o período de celebrações do Ano Novo em Hsinchu, em 2026, a cidade também introduziu a imagem do cavalo saltitante Rody em um cruzamento da área urbana. O Departamento de Marketing Urbano afirmou que o design deve preservar as indicações claras dos sinais vermelho e verde originais e que a expansão futura dependerá do feedback dos cidadãos e da eficácia prática, desde que não afete a legibilidade ou a segurança viária. [^11] Do amor e da família em Pingtung, ao frango de Chiayi, até o personagem festivo de Hsinchu, o alcance das variações locais já ultrapassou em muito a questão inicial de "se o pequeno homem verde anda rápido ou não".
 
-> 📝 **Nota do curador**: A parte mais difícil da característica local não é inventar um personagem fofo, mas garantir que, depois que o personagem aparece, os pedestres ainda consigam ler "posso passar agora?" em um relance.
+> 📝 **Nota do Curador**: O aspecto mais difícil da especialidade local não é criar um personagem fofo, mas garantir que, após a sua introdução, o pedestre ainda consiga entender num relance se "pode atravessar agora".
 
 ## Do sinal para a lenda urbana
 

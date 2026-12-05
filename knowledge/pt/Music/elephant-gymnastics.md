@@ -1,6 +1,6 @@
 ---
-title: 'Elephant Gym: o trio taiwanês onde ninguém canta, mas a música se ouve'
-description: 'Desde bandas estudantis dos clubes de música popular da Affiliated Senior High School of National Taiwan Normal University e da Kaohsiung Girls'' Senior High School, até ao palco vermelho do Fuji Rock, Camp Flog Gnaw e ArcTangent, os Elephant Gym levaram 13 anos para fazer o mundo ouvir uma voz taiwanesa sem vocalista. Após vencerem o Prémio do Júri dos Golden Melody Awards em 2024, anunciaram um hiato de longa duração; o documentário lançado simultaneamente "Mais Real que Sonhos" revela a beira da dissolução às vésperas da digressão de 2023.'
+title: 'Elephant Gym: o trio de Taiwan sem vocalista, mas cuja música se ouve'
+description: 'No palco vermelho do Fuji Rock, no Japão, tocaram o set completo; a plateia de três a quatro mil pessoas não ouviu uma única letra do começo ao fim — não foi um acidente de percurso, pois o Elephant Gym simplesmente não tem vocalista. Formados em fevereiro de 2012 em Kaohsiung, o irmão mais velho Chang Kai-hsiang na guitarra, a irmã mais nova Chang Kai-ting leva o baixo à posição de melodia principal, e o colega mais novo Tu Chia-chin na bateria. Em 13 anos, subiram ao palco do Camp Flog Gnaw, participaram três vezes do SXSW, entraram no ArcTangent do Reino Unido e assinaram com a gravadora indie americana Topshelf. Após vencerem o Prêmio do Júri do Golden Melody Awards em 2024, anunciaram um longo hiato, e o documentário "Mais Real que um Sonho" revelou simultaneamente a beira da separação às vésperas da turnê.'
 date: 2026-06-18
 category: 'Music'
 tags:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:48:59.790108+00:00'
+translatedAt: '2026-12-05T11:55:40.886586+00:00'
 ---
 
 # Elephant Gym: o trio de Taiwan que faz você ouvir a canção mesmo sem ninguém cantando
