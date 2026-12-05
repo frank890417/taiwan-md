@@ -18,6 +18,7 @@ description: （每天 05:30 Asia/Taipei = 21:30 UTC）。讓這台機器上的 
    - 機器版是新的（在這台改過但 git 沒收）→ `python3 scripts/tools/routine-sync.py --harvest`，然後 commit 讓 git 學會。
    - **判不出來 → 停手，兩份都留著，寫進 memory §Handoff 交給觀察者**。猜錯方向等於刪掉別人的工作。
 4. 有 cron / enabled 漂移（工具會印 `⏰` / `🔌` 那兩行）→ 用 scheduled-tasks MCP 把 live 改成 SSOT 的值（`mcp__scheduled-tasks__update_scheduled_task`）。**例外**：SSOT 說 enabled 但 live 是 disabled，而 ROUTINE.md 的 §⏸️ PAUSED 表或註腳寫了「哲宇 directive 停用」→ **live 才是對的，不要擅自打開**，改成把 SSOT 對齊 live 並在 memory 記一筆（誤開一條被刻意關掉的 routine 比漏開嚴重）。
+4b. 家目錄裡的看門狗拷貝（launchd 每小時跑的是 `~/.local/bin/taiwanmd-auth-watchdog.sh`，不是 repo 那份）：`cmp -s ~/.local/bin/taiwanmd-auth-watchdog.sh scripts/tools/mouhouse/auth-watchdog.sh` 不同 → `bash scripts/tools/mouhouse/install-auth-watchdog.sh --local`，把 dry-run 那行寫進 memory。拷貝不存在或 exit 2（這台沒裝過看門狗）就跳過。由來：12-04 修的登入判斷交給維護班去裝，維護班沒裝，#2091 多開了一天半（12-05 主線改用 ssh 補裝）。
 5. SSOT 列了但這台沒有的 task（`prompt-missing-on-machine`）→ `--apply` 會把 prompt 寫出來，但**排程本身要另外建**：用 `mcp__scheduled-tasks__create_scheduled_task`，taskId／cron／model 全照 ROUTINE.md 排程表那一列，prompt 用剛寫出來的那份檔案內容。建完再跑一次第 2 步驗。
 6. 收官：如果第 3-5 步真的動了東西 → `git add` 只加自己碰的（`docs/semiont/routine-prompts/`、`reports/routine-prompt-drift/`、`docs/semiont/ROUTINE.md`），**禁 `git add .`**（REFLEXES #6），commit 標 `🧬 [routine] twmd-routine-sync: ...` → `git push origin main`。什麼都沒動就不 commit。
 7. memory 一行寫進 docs/semiont/MEMORY.md 索引（走 /twmd-finale）：對賬結果（幾項一致／幾項修了／往哪個方向修）+ 沒解決的漂移 + Handoff。**零漂移也要記一行**，不然「這條有沒有在跑」下次沒人看得出來。
