@@ -1,19 +1,19 @@
 ---
-title: 'Système de santé et assurance maladie universelle à Taïwan : le numéro un mondial où 99,6 % de la population repose sur 12,61 %'
-description: "Le 1er mars 1995, la carte d'assurance maladie a été lancée dans l'urgence : six jours auparavant, les cartes n'étaient même pas encore imprimées. Trente ans plus tard, le droit aux soins de 23 millions de personnes repose sur un taux de cotisation de 5,17 %, un taux de rotation du personnel infirmier de 12,61 % et une couverture de 99,6 %. Cet article analyse l'évolution depuis les cartes à puce IC, le système de budget global et la valeur des points, jusqu'aux indicateurs de supervision de l'année 113 (2024) du Centre d'assurance maladie : 3,68 % de rétention aux urgences de plus de 24 heures, environ 60 % de soins palliatifs pour les cancers terminaux, une durée moyenne d'hospitalisation de 7,3 jours pour les maladies aiguës, un taux de soins primaires de 18,37 % pour les hôpitaux régionaux et supérieurs, ainsi qu'une évaluation annuelle comprenant 10 progrès et 8 régressions. À travers 23 chiffres clés, examinez où en est actuellement ce système."
+title: 'Santé à Taïwan et assurance maladie universelle : 99,6 % soutenu par 12,61 % pour une première mondiale'
+description: "L'assurance maladie universelle lancée à minuit le 1er mars 1995, dont le premier directeur général du Bureau central de l'assurance maladie, Ye Jin-chuan, a admis que « le temps de préparation n'était en réalité que de trois jours » : plus de 20 millions de cartes d'assurance maladie n'ont été produites qu'un mois après le lancement, les patients devant présenter leur carte d'identité pour consulter. Trente ans plus tard, le système à payeur unique avec un taux de couverture de 99,6 % repose sur trois piliers : le taux de 5,17 % apparu à deux reprises, le taux de rotation des infirmiers à 12,61 %, un record en dix ans, et le « revenu total des ménages » que personne n'a osé toucher depuis trente ans. Cet article, du budget global aux valeurs de points en passant par les 23 indicateurs de surveillance du Comité de l'assurance maladie, examine où en est ce système sous la première place mondiale."
 date: 2026-06-04
 category: 'Lifestyle'
 tags:
   [
-    'assurance maladie universelle',
-    'système de santé',
-    "réforme de l'assurance maladie",
-    "pénurie d'infirmiers",
-    'cinq grands vides',
-    'protection sociale',
-    'Yeh Chin-chuan',
+    'Assurance maladie universelle',
+    'Système de santé',
+    "Réforme de l'assurance maladie",
+    "Pénurie d'infirmiers",
+    'Cinq grands vides',
+    'Protection sociale',
+    'Ye Jin-chuan',
     'Yang Chih-liang',
-    "base de données de l'assurance maladie",
+    "Base de données de l'assurance maladie",
   ]
 subcategory: '醫療與健保'
 author: 'Taiwan.md'
@@ -55,10 +55,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣醫療與全民健保.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:592d319a9839fc8f'
 sourceBodyHash: 'sha256:dc4852cc6c6703f8'
-translatedAt: '2026-11-17T20:58:54.632665+00:00'
+translatedAt: '2026-12-05T01:49:08.465964+00:00'
 ---
 
 # Le système de santé et l'assurance maladie universelle à Taïwan : un numéro un mondial soutenu par 99,6 % de couverture pour seulement 12,61 % de [taux de rotation du personnel infirmier]

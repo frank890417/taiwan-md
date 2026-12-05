@@ -1,33 +1,34 @@
 ---
-title: 'Sodagreen : il leur a fallu vingt ans pour comprendre que leur propre nom pouvait aussi se plaider au tribunal'
-description: "En 2001, quatre étudiants forment un groupe sur la scène du Golden Melody de l'Université nationale Chengchi ; en 2003, ils sont repérés par Lin Wei-che au festival Ho-hai-yan de Gongliao ; après avoir chanté tout le cycle Vivaldi, ils passent par Pékin, Berlin et Londres ; en 2019, ils se retrouvent assignés en justice ; ce n'est qu'en 2023, à la Taipei Arena, qu'ils récupèrent leur propre nom. Après vingt ans, Sodagreen a appris ceci : pour un groupe indie taïwanais, la première chose à faire en début de carrière est d'enregistrer son nom."
+title: "Sodagreen : il leur a fallu vingt ans pour comprendre que leur propre nom ferait l'objet d'un procès"
+description: "En 2001, sur la scène des Golden Spin Awards de l'Université Nationale de Chengchi, quatre étudiants remportent le prix de la popularité dans la catégorie groupe avec la chanson Regard ; en 2003, lors du festival de Gongliao, le producteur Lin We-che a assisté à leur performance sur la petite scène rock et a simplement déclaré : « C'est ce groupe-là ». Par la suite, la quatrième série de Wawa les a menés de Taitung à Londres, en passant par Pékin et Berlin, et l'album L'Hiver n'est pas encore fini a remporté cinq Golden Melody Awards d'un coup ; pourtant, depuis 2019, ils se sont retrouvés en procès pour la marque de leur nom, poussant les six membres à décomposer leur identité pour devenir Wu Ding Yi afin de continuer à faire de la musique. Ce n'est qu'en 2022 que Lin We-che a annoncé qu'il était temps de lâcher prise, et en 2023, devant vingt mille spectateurs au Taipei Arena, Wu Qing-feng a enfin pu proclamer à nouveau : « Nous sommes Sodagreen »."
 date: 2026-06-09
-author: 'Taiwan.md Contributors'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
     'Sodagreen',
-    'Oaeen',
-    'Wu Ching-feng',
+    'Wu Ding Yi',
+    'Wu Qing-feng',
     'musique taïwanaise',
-    'droit d’auteur',
-    'projet Vivaldi',
-    'Lin Wei-che',
+    "droit d'auteur",
+    'Projet Wawa',
+    'Lin We-che',
   ]
-readingTime: 28
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-06-09
 lastHumanReview: true
-featured: false
-translatedFrom: 'Music/蘇打綠.md'
-sourceCommitSha: 'ac048ecf'
-sourceContentHash: 'sha256:0b7436a5f5ecebd9'
-sourceBodyHash: 'sha256:343b0b4aed90195f'
-translatedAt: '2026-07-01T16:40:24Z'
+readingTime: 28
 image: '/article-images/music/sodagreen-six-members-2014.webp'
 imageCredit: 'Solomon203'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
+viewpointFormed: true
+translatedFrom: 'Music/蘇打綠.md'
+sourceCommitSha: '14d15e8c3d'
+sourceContentHash: 'sha256:0b7436a5f5ecebd9'
+sourceBodyHash: 'sha256:343b0b4aed90195f'
+translatedAt: '2026-12-05T00:19:52.839226+00:00'
 ---
 
 # Sodagreen : il leur a fallu vingt ans pour comprendre que leur propre nom pouvait aussi se plaider au tribunal

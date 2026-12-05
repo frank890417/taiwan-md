@@ -1,21 +1,21 @@
 ---
-title: 'Crise climatique et transition vers le zéro émission nette à Taïwan : le jour où le référendum sur la centrale nucléaire no 3 a échoué, le choix des limites physiques ne faisait que commencer'
-description: "Référendum du 23 août 2025 sur la prolongation de la centrale nucléaire no 3 : 4,34 millions de voix favorables, 74 % de oui, mais un taux de participation de 29,53 % insuffisant pour atteindre le seuil. Le référendum a échoué ; le lendemain, Lai Ching-te a posé trois principes, et sept mois plus tard, le 27 mars 2026, Taipower déposait une demande de prolongation auprès du Conseil de sûreté nucléaire. 98 % de l'énergie importée, 9 000 milliards de dollars taïwanais pour le zéro émission nette, un objectif géothermique de 200 MW dont seuls 7,4 MW construits, la septième capacité mondiale d'éolien en mer, le site de stockage définitif d'Onkalo, le nucléaire de quatrième génération de TerraPower : la question énergétique de cette île n'a jamais été une question politique, mais une question de limites physiques."
+title: "Crise climatique et transition vers le zéro net à Taïwan : le jour où le référendum sur la centrale de Maanshan a échoué, les choix dictés par les limites physiques n'ont fait que commencer"
+description: "Le 23 août 2025, lors du référendum sur la prolongation de l'exploitation de la centrale nucléaire de Maanshan : 4,34 millions de voix pour, 74 % d'opinions favorables, mais un taux de participation de 29,53 %, n'atteignant pas le seuil requis. Le lendemain, Lai Ching-te a énoncé trois principes : « sécurité nucléaire garantie, solution pour les déchets nucléaires et consensus social ». Sept mois plus tard, Taipower a soumis la demande de prolongation à l'Autorité de sécurité nucléaire, avec une possible reprise dès 2028. Cette île qui dépend à 98 % des importations d'énergie s'est engagée à investir NT$ 9 billions pour atteindre le zéro net en 2050, mais la géothermie accuse un retard de 27 fois par rapport à l'objectif de 2030, et la promesse de transfert des 97 672 barils de déchets nucléaires de Lanyu a été rompue quatre fois, alors que Taïwan a connu une hausse de température de 1,6 °C en un siècle. Rejeter une proposition par vote démocratique tout en la faisant avancer simultanément par l'administration : la question de l'énergie est avant tout une question de limites physiques."
 date: 2026-05-19
 category: 'Nature'
 tags:
   [
     'changement climatique',
-    'transition vers le zéro émission nette',
+    'transition vers le zéro net',
     'transition énergétique',
-    'centrale nucléaire no 3',
+    'centrale nucléaire de Maanshan',
     'déchets nucléaires',
     'hydrogène',
     'géothermie',
     'énergie marine',
-    'éolien en mer',
-    'solaire photovoltaïque',
-    'marché du carbone',
+    'éolien offshore',
+    'énergie solaire photovoltaïque',
+    'échange de crédits carbone',
     'Lanyu',
     'climat extrême',
   ]
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-19T14:07:02.711513+00:00'
+translatedAt: '2026-12-05T01:19:52.384788+00:00'
 ---
 
 # Crise climatique et transition vers le zéro émission nette à Taïwan : le jour où le référendum sur la centrale nucléaire no 3 a échoué, le choix des limites physiques ne faisait que commencer

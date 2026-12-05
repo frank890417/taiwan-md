@@ -1,31 +1,32 @@
 ---
-title: 'Pommes de terre toxiques : au-delà de 200 ppm, il y a aussi 30 ppm, 14 jours et 15 ans de cicatrices de sécurité alimentaire'
-description: "Le 29 avril 2026, Chen Binhua, porte-parole du Bureau chinois des affaires taïwanaises, a critiqué le gouvernement de Lai Ching-te à propos de « pommes de terre toxiques », l'accusant de « sacrifier une fois de plus la santé de la population comme gage de soumission aux États-Unis ». Le véritable coeur de la controverse traverse trois niveaux : l'écart de 150 fois entre la limite de résidus du CIPC, inhibiteur de germination, fixée à 0,2 ppm dans l'UE et à 30 ppm à Taïwan ; la question de savoir comment 85 agents effectivement en poste aux frontières pourraient « inspecter une par une » 300 millions de pommes de terre ; et les 15 ans de cicatrices de sécurité alimentaire accumulées depuis le scandale des plastifiants de 2011, socle exact sur lequel ce récit vient prendre appui."
+title: 'Pommes de terre toxiques : au-delà des 200 ppm, les cicatrices de la sécurité alimentaire liées aux 30 ppm, aux 14 jours et aux 15 ans'
+description: "L'accord commercial réciproque entre Taïwan et les États-Unis, dont le protocole d'accord a été signé le 16 janvier 2026 et l'accord final le 13 février, modifie la réglementation : pour les pommes de terre destinées à la transformation aux États-Unis, une légère germination ne permet plus le passage, mais nécessite désormais un retrait individuel des tubercules, et la mise sur le marché est autorisée si le taux de solanine est inférieur à 200 ppm. Le 29 avril, Chen Bin-hua, porte-parole du Bureau des affaires de Taïwan, a critiqué ces mesures en utilisant les termes de « pommes de terre toxiques » et de « tribut », ce à quoi le Bureau des affaires chinois, le ministère de la Santé et du Bien-être ainsi que l'Exécutif ont répliqué le même jour. La controverse s'articule autour de trois niveaux : les résidus de CIPC (inhibiteur de germination) à 30 ppm à Taïwan contre 0,01 ppm dans l'Union européenne, la capacité des 85 employés frontaliers à inspecter 300 millions d'unités importées par an, et les cicatrices de la sécurité alimentaire accumulées depuis l'affaire des phtalates en 2011, soit 15 ans de passif."
 date: 2026-04-30
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '國際關係'
 tags:
   [
     'pommes de terre toxiques',
     'sécurité alimentaire',
     'guerre cognitive',
-    'relations inter-détroit',
+    'relations transstrait',
     'accord ART',
     'solanine',
     'CIPC',
   ]
+subcategory: '國際關係'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
-featured: false
+image: '/article-images/society/du-mali-maine-potato-1940.webp'
+imageAlt: "Saison de la récolte des pommes de terre dans le comté d'Aroostook, Maine, États-Unis (1940, pris par l'Agricultural Safety Bureau ; les écoles ne commençaient pas avant la fin de la récolte) — L'aspect réel des pommes de terre américaines avant leur arrivée à Taïwan"
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/毒馬鈴薯認知作戰.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:6f804a54cc46f969'
 sourceBodyHash: 'sha256:891cffde295deb7f'
-translatedAt: '2026-06-13T01:49:53+08:00'
-image: '/article-images/society/du-mali-maine-potato-1940.webp'
+translatedAt: '2026-12-05T01:02:37.624954+00:00'
 ---
 
 > **Vue d’ensemble en 30 secondes :** Le 29 avril 2026, lors d’une conférence de presse régulière, Chen Binhua, porte-parole du Bureau chinois des affaires taïwanaises, a employé l’expression « pommes de terre toxiques » pour critiquer le gouvernement du Parti démocrate progressiste, l’accusant « d’abandonner ouvertement le seuil minimal de la sécurité alimentaire » et, « après avoir autorisé le porc à la ractopamine, de servir de nouveau des pommes de terre toxiques sur la table des simples gens de Taïwan ». Le déclencheur était l’ajustement des conditions de quarantaine à l’importation pour les pommes de terre américaines destinées à la transformation, dans le cadre de l’« accord sur le commerce réciproque » (ART) entre Taïwan et les États-Unis, dont le MOU a été signé le 16 janvier et le contrat finalisé le 13 février : en cas de faible germination, il ne s’agirait plus de renvoyer tout le lot, mais d’« éliminer chaque tubercule concerné », les pommes de terre pouvant être admises si la concentration en solanine reste inférieure à 200 ppm. Le Conseil des affaires continentales, le ministère de la Santé et du Bien-être et le Yuan exécutif ont tous réfuté ces accusations le 29 avril. Mais le « réel » traverse trois niveaux. Pour comprendre cette guerre narrative, il faut examiner simultanément le niveau scientifique (que signifie 200 ppm ? et derrière ce chiffre, il y a aussi 30 ppm), le niveau de gouvernance (un traité signé en 28 jours + comment 85 agents frontaliers peuvent-ils « inspecter chaque pomme de terre ») et le niveau de confiance (les 15 ans de cicatrices allant des plastifiants de 2011 au porc à la ractopamine de 2024). Le récit du PCC a **visé juste** sur ce socle, et ce socle est réel.
