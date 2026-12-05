@@ -1,16 +1,16 @@
 ---
-title: 'La cultura alimentaria de Taiwán: del arroz como sustento principal a la revolución dietética'
-description: 'De consumir 85 kg a 42 kg de arroz al año: una revolución dietética y persistencia cultural en una nación isleña productora de arroz.'
+title: 'Cultura del consumo de arroz en Taiwán'
+description: 'El consumo anual de arroz por persona en Taiwán ha caído de 85 kg en 1985 a 42,1 kg en 2024, y en 2022 el consumo de carne superó por primera vez al de los cereales. Desde el arroz de alta calidad de la era colonial japonesa y los fideos de arroz soplados por los vientos de Jiujing en Hsinchu, hasta la batalla entre los zongzi del norte y el sur durante el Festival del Bote de Dragón y los pasteles tradicionales de festividades, el arroz fue en sí mismo la definición de una comida principal. Ante la ola de comidas fuera de casa, las plataformas de entrega a domicilio y la occidentalización de la dieta, la repostería con harina de arroz, las marcas locales y la educación agroalimentaria intentan que esta isla de arroz recupere el sentido de ritual de comer juntos alrededor de la mesa.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Alimentación',
+    'consumo de arroz',
     'arroz',
     'cultura tradicional',
-    'alimentos festivos',
+    'comida festiva',
     'agricultura',
-    'cambio dietético',
+    'cambios en la dieta',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Zongzi del Festival del Día del Medio Otoño'
+imageAlt: 'Zongzi para el Festival del Bote de Dragón'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-22T08:09:28+08:00'
+translatedAt: '2026-12-05T14:42:29.556532+00:00'
 ---
 
 # La cultura alimentaria de Taiwán

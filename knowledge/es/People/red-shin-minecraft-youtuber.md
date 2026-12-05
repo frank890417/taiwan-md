@@ -1,16 +1,16 @@
 ---
-title: 'Ah Shen: Tras 11 años de actualizaciones diarias, ¿por qué hay nuevos videos tras el «cese permanente»?'
-description: 'Creador de gameplays que lleva más de diez años con su canal y afirma haber subido contenido cada día sin interrupción durante once años. En 2021 dejó las actualizaciones diarias, abandonó su trabajo a tiempo completo en YouTube y pasó a subir vídeos de forma esporádica. En 2023 anunció el cese permanente de actualizaciones en su canal principal, manteniendo solo directos y el programa «Gaoshenma» que produce junto a Matian. Tres años después, el canal principal reaparece con un largometraje colaborativo de Minecraft; la descripción del canal sigue diciendo «retirado, grabo cuando me apetece», y la retirada de la palabra «retirado» devuelve a la audiencia el día fijo del próximo episodio que antes tenía garantizado.'
+title: 'A-Shen: tras once años de subidas diarias, ¿por qué siguen saliendo nuevos vídeos tras el «cese permanente»?'
+description: 'El creador taiwanés de gameplays que relata once años de actualizaciones diarias sin interrupción: canal creado en 2009, en 2021 deja las subidas diarias y su trabajo a tiempo completo en YouTube para pasar a subidas esporádicas; en 2023 anuncia que el canal principal cesará permanentemente sus actualizaciones a partir del 15 de octubre, conservando solo directos y el programa «Gaoshenma» hecho con Ma Tian. Tres años después reaparece en el canal principal un largo vídeo colaborativo de Minecraft; la descripción del canal sigue diciendo «ya estoy jubilado, grabo cuando me apetece»: lo que se retira no es la creación en sí, sino la cita fija del próximo episodio que el público tenía en sus manos.'
 date: 2026-07-15
 category: 'People'
 tags:
   [
-    'Ah Shen',
+    'A-Shen',
     'YouTuber',
     'Minecraft',
     'Gaoshenma',
     'cultura de internet de Taiwán',
-    'trabajo de creadores',
+    'labor de creadores',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -20,7 +20,7 @@ lastHumanReview: false
 researchReport: 'reports/research/2026-07/阿神.md'
 readingTime: 18
 image: '/article-images/people/ashan-2026-return-minecraft.webp'
-imageAlt: 'En la miniatura oficial de Minecraft, en el centro hay dos monstruos de humanos falsos, a los lados están los personajes en bloques de Ah Shen y Xue Tu, el título dice «El humano falso más terrorífico de Minecraft»'
+imageAlt: 'En la miniatura oficial de Minecraft, en el centro hay dos monstruos impostores, a los lados están los personajes en bloques de A-Shen y Xue Tu, el título dice «El impostor más terrorífico de Minecraft»'
 imageCredit: '阿神官方 YouTube 頻道'
 imageLicense: 'Fair use editorial commentary'
 imageSource: 'https://www.youtube.com/watch?v=60n6gPUEl7s'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/阿神.md'
-sourceCommitSha: '2a5b98d9cd'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:5d4d8978fc43c7cd'
 sourceBodyHash: 'sha256:02c4e1b3fececdae'
-translatedAt: '2026-11-27T00:13:50.334959+00:00'
+translatedAt: '2026-12-05T14:04:14.843098+00:00'
 ---
 
 > **Resumen de 30 segundos:** El 15 de julio de 2026, el canal oficial de A Shen mostraba 3.31 millones de suscriptores y 5,622 videos; su más reciente largometraje en colaboración con Minecraft solo había estado disponible un día, pero la descripción seguía diciendo "Me retiro y hago videos porque me gusta". Él había declarado haber subido contenido diariamente durante once años, abandonó YouTube como trabajo principal en 2021 y declaró una pausa de publicaciones en su canal principal en 2023, aunque mantuvo las transmisiones en vivo y el proyecto conjunto "Gao Shenma". Al juntar estas tres situaciones, se entiende que la jubilación ya no era una promesa pública; la creación tampoco había terminado permanentemente.
