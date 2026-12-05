@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T06:36:28+08:00",
-    "zhCommitHead": "8f857ab273",
+    "lastUpdated": "2026-12-06T07:24:24+08:00",
+    "zhCommitHead": "024992b35d",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -20,65 +20,65 @@
     "summary": {
       "en": {
         "total_zh": 1210,
-        "fresh": 1173,
+        "fresh": 1175,
         "stale": 7,
-        "metadata_stale": 23,
+        "metadata_stale": 21,
         "missing": 7,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1210,
-        "fresh": 1176,
+        "fresh": 1178,
         "stale": 4,
         "metadata_stale": 24,
-        "missing": 6,
+        "missing": 4,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1210,
-        "fresh": 1170,
+        "fresh": 1172,
         "stale": 9,
-        "metadata_stale": 24,
+        "metadata_stale": 22,
         "missing": 7,
         "orphan": 0
       },
       "es": {
         "total_zh": 1210,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 11,
-        "metadata_stale": 21,
+        "metadata_stale": 20,
         "missing": 7,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1210,
-        "fresh": 1174,
+        "fresh": 1176,
         "stale": 7,
-        "metadata_stale": 24,
+        "metadata_stale": 22,
         "missing": 5,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1210,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 15,
-        "metadata_stale": 18,
+        "metadata_stale": 17,
         "missing": 8,
         "orphan": 0
       },
       "id": {
         "total_zh": 1210,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 10,
         "metadata_stale": 23,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1210,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 5,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 6,
         "orphan": 0
       },
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1210,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 10,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 7,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1210,
-        "fresh": 1182,
+        "fresh": 1184,
         "stale": 5,
-        "metadata_stale": 17,
-        "missing": 6,
+        "metadata_stale": 16,
+        "missing": 5,
         "orphan": 0
       },
       "de": {
         "total_zh": 1210,
-        "fresh": 1127,
+        "fresh": 1128,
         "stale": 29,
         "metadata_stale": 48,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       }
     },
@@ -14523,7 +14523,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-05T23:16:11.889801+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 48962,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -14563,10 +14576,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-05T22:36:51.552450+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 71620,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-05T22:40:12.558791+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 42005,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -21252,7 +21291,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-05T22:48:17.764488+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 52617,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -21267,7 +21319,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/taiwan-cryptocurrency-and-virtual-assets.md",
+          "translatedFrom": "Economy/台灣加密貨幣與虛擬資產.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:dab1935994996805",
+          "sourceBodyHash": "sha256:3177611dae174f79",
+          "translatedAt": "2026-12-05T22:57:14.515265+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 44,
+          "bytes": 43752,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -80967,8 +81032,8 @@
           "sourceContentHash": "sha256:59ac9b88fba11ba7",
           "sourceBodyHash": "sha256:fee35c3e948e958c",
           "translatedAt": "2026-12-05T20:48:55.624913+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b7ea9601",
+          "translationLastModified": "2026-12-06T06:36:28+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 50252,
@@ -95649,20 +95714,18 @@
         "en": {
           "path": "en/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-05-01T08:56:11+08:00",
+          "translatedAt": "2026-12-05T23:16:01.814822+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 24110,
+          "bytes": 24529,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Nature/formosan-salamander.md",
@@ -95685,74 +95748,66 @@
         "ko": {
           "path": "ko/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-05-01T20:54:10+08:00",
+          "translatedAt": "2026-12-05T23:17:15.494717+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 24802,
+          "bytes": 25129,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-05-01T20:54:23+08:00",
+          "translatedAt": "2026-12-05T22:53:11.860813+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 28995,
+          "bytes": 29453,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-05-01T20:54:17+08:00",
+          "translatedAt": "2026-12-05T23:19:55.940495+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 28439,
+          "bytes": 28875,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-08-09T11:16:34+08:00",
+          "translatedAt": "2026-12-06T01:31:03+08:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 30663,
+          "bytes": 32196,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Nature/formosan-salamander.md",
@@ -95775,20 +95830,18 @@
         "pt": {
           "path": "pt/Nature/formosan-salamander.md",
           "translatedFrom": "Nature/台灣山椒魚.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:f7dcaba73d149276",
           "sourceBodyHash": "sha256:af337db2aac9897d",
-          "translatedAt": "2026-07-25T10:53:20+08:00",
+          "translatedAt": "2026-12-05T23:04:16.464848+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 20,
-          "bytes": 27429,
+          "bytes": 27794,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Nature/formosan-salamander.md",
@@ -109505,15 +109558,15 @@
         "es": {
           "path": "es/People/froggy-chiu.md",
           "translatedFrom": "People/呱吉.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-11-04T15:18:17.531596+00:00",
+          "translatedAt": "2026-12-06T01:30:59+08:00",
           "translationLastCommit": "cfa17d56",
           "translationLastModified": "2026-11-04T23:35:50+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 25974,
+          "bytes": 22671,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -227027,20 +227080,18 @@
         "en": {
           "path": "en/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-06-11T16:38:12Z",
+          "translatedAt": "2026-12-06T01:30:54+08:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 22579,
+          "bytes": 23402,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwan-new-idol-generation.md",
@@ -227063,20 +227114,18 @@
         "ko": {
           "path": "ko/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-06-11T16:38:39Z",
+          "translatedAt": "2026-12-05T22:52:30.626093+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 26227,
+          "bytes": 26641,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-new-idol-generation.md",
@@ -227097,20 +227146,18 @@
         "fr": {
           "path": "fr/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-06-12T00:53:43+08:00",
+          "translatedAt": "2026-12-06T01:31:01+08:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 24428,
+          "bytes": 25133,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-new-idol-generation.md",
@@ -227183,38 +227230,34 @@
         "ar": {
           "path": "ar/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-07-25T12:45:44+08:00",
+          "translatedAt": "2026-12-06T01:31:09+08:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 33305,
+          "bytes": 34304,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-07-25T15:39:25+08:00",
+          "translatedAt": "2026-12-06T01:31:11+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 38161,
+          "bytes": 38641,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwan-new-idol-generation.md",
