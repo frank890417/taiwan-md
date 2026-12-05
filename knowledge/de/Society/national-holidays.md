@@ -1,18 +1,18 @@
 ---
-title: 'Feiertage: Die Geschichte Taiwans, geschrieben durch „keinen Arbeitstag“'
-description: 'Der erste gesetzliche Feiertag der Republik China war nicht der 10. Oktober oder Neujahr, sondern der 228er-Tag im Jahr 1997. Von dem „Schandtag“ vom 17. Juni der japanischen Herrschaft bis zum Streit zwischen Legislative und Regierung über den „Wiederherstellungs- vs. Kriegsende“-Tag 2025 – jeder rote Tag im Kalender ist eine Antwort eines Regimes darauf, was Taiwan feiern soll und wem es gehört – aber ein Feiertag ist nie nur eine nationale Frage; er ist auch die Frage, ob Arbeiter ruhen sollen.'
+title: 'Feiertage: Eine Geschichte Taiwans, geschrieben mit „freien Tagen“'
+description: "Der erste gesetzliche Feiertag der Republik China war weder der Doppelzehn-Tag noch Neujahr, sondern erst der 28. Februar, der ab 1997 schulfrei wurde. Von der Zeit der japanischen Kolonialherrschaft, als der 17. Juni als Tag der Regierungsübernahme gefeiert wurde (den die Taiwan People's Party in „Tag der Schande über die Regierung“ umbenannte), bis hin zum Jahr 2025, als die dritte Lesung des „Gesetzes über die Durchführung von Gedenktagen und Feiertagen“ im Legislativ-Yuan eine Debatte über die Geschichtsbilder von der Rückkehr Taiwans (Guangfu) und dem Ende des Zweiten Weltkriegs entfachte: Jedes rote Datum im Kalender ist die Antwort eines Regimes darauf, was Taiwan gedenken sollte und wem es gehört. Gleichzeitig sind Feiertage eine Frage der Arbeitsrechte; etwa 220.000 häusliche Migranten fallen nicht einmal unter das Arbeitsgesetz."
 date: 2026-06-19
 category: 'Society'
 tags:
   [
-    'Nationalfeiertage',
-    'Gesetz über die Durchführung von Gedenktagen und Festen',
-    '228er-Tag',
-    'Wiederherstellungstag',
+    'Feiertage',
+    'Gesetz über die Durchführung von Gedenktagen und Feiertagen',
+    '22. Februar',
+    'Guangfu-Tag',
     'Arbeitsrechte',
-    'Übergangsgerechtigkeit',
+    'Transitional Justice',
     'Nationale Identität',
-    'Einmal ein Tag, einmal eine Pause',
+    'Ein Beispiel, ein Ruhetag',
   ]
 subcategory: '制度與政策'
 author: 'Taiwan.md'
@@ -28,10 +28,10 @@ relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-09-22T19:34:54.658556+00:00'
+translatedAt: '2026-12-05T07:39:37.176424+00:00'
 ---
 
 # Feiertage in Taiwan: Die Geschichte, geschrieben mit „keinen Arbeitstag“

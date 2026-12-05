@@ -1,15 +1,15 @@
 ---
-title: 'Die Entwicklung der Cybersicherheitsindustrie in Taiwan'
-description: 'Von staatlicher Politik bis zu privater Innovation: Wie Taiwan ein vollständiges Ökosystem für Informationssicherheit inmitten globaler Cyberbedrohungen aufbaut'
+title: 'Entwicklung der Cybersicherheitsbranche in Taiwan'
+description: 'Die Einrichtung des Nationalen Ausschusses für Cybersicherheit durch den Exekutiv-Yuan im Jahr 2001 markierte den Beginn des taiwanesischen Cybersicherheits-Systems. Nach sechs Phasen – von der Entstehung, dem Infrastrukturaufbau und schnellem Wachstum über Professionalisierung und Branchenintegration bis hin zur intelligenten Transformation – hat Taiwan ein Ökosystem aus politischer Steuerung, privater Innovation und akademischer Unterstützung geschaffen. Von der globalen Präsenz von Trend Micro bis hin zu KI-Sicherheitsinnovationen von Aether Intelligence nimmt das Land eine wichtige Position auf dem internationalen Markt ein. Dennoch bleiben Fachkräftemangel, unzureichende Grundlagenforschung und ein begrenztes Inlandsmarktvolumen die zentralen Engpässe für den Aufstieg der Branche.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Cybersicherheitsindustrie',
-    'Netzwerksicherheit',
-    'digitale Entwicklung',
-    'Sicherheitspolitik',
-    'technologische Innovation',
+    'Cybersicherheitsbranche',
+    'Netzsicherheit',
+    'Digitale Entwicklung',
+    'Cybersicherheitspolitik',
+    'Technologische Innovation',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-11-18T12:53:09.172607+00:00'
+translatedAt: '2026-12-05T06:09:40.322151+00:00'
 ---
 
 # Die Entwicklung der Cybersicherheitsindustrie in Taiwan

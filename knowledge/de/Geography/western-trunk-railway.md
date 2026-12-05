@@ -1,17 +1,17 @@
 ---
-title: 'Die Querstrecke: Eine Linie, die 1908 die Insel zusammennähte und den Kolonialismus festschrieb'
-description: 'Die erste Eisenbahnstrecke wurde 1887 von Liu Ming-cheung (劉銘傳) von Taipeh nach Norden gelegt; 1908 schloss die Querlinie Keelung, Taichung und Tainan zu einer Hauptachse. Sie transportierte Reis und Zucker für das Imperium und brachte einigen Bauern Nähe zum Markt; die Geschwindigkeit der Eisenbahn wurde nicht gerecht verteilt.'
+title: 'Die Transversale Eisenbahn: 1908 nähte eine Linie durch die Insel und hinterließ das Tempo der Kolonialisierung'
+description: 'Die im Jahr 1891 fertiggestellte, etwa 28 km lange Strecke von Taipeh nach Keelung war lediglich der Ausgangspunkt der von Liu Mingchuan hinterlassenen Kurzstrecke. Die Verbindung von Keelung nach Takao zu einer Nord-Süd-Hauptlinie war ein staatliches Großprojekt, das nach 1899 von der Kolonialregierung mittels Staatsanleihen und des Eisenbahnministeriums vorangetrieben wurde. Mit der Fertigstellung der gesamten Strecke im Jahr 1908 verkürzte sich die Reisezeit zwischen Nord und Süd auf etwa 14 Stunden; Reis, Zucker und Holz konnten schneller zu den Häfen transportiert werden. Untersuchungen zeigen zudem, dass das Einkommen aus bewässertem Land in Städten mit Eisenbahnanschluss um durchschnittlich etwa 60.000 Yen stieg. Diese Linie verstärkte gleichzeitig die imperiale Kontrolle, lokale Chancen und soziale Disparitäten – Geschwindigkeit war niemals für alle gleich verteilt.'
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'Querstrecke',
-    'Taiwan-Eisenbahn',
-    'japanische Kolonialzeit',
+    'Transversale Eisenbahn',
+    'Taiwanische Eisenbahn',
+    'Japanische Kolonialzeit',
     'Infrastruktur',
-    'koloniale Moderne',
+    'Koloniale Moderne',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-14T14:50:08+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T07:19:20.286508+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Am 20. April 1908 wurde die Querstrecke von Keelung nach Tainan fertiggestellt; am 24. Oktober desselben Jahres fand in Taichung Park eine durchgehende Eröffnung statt. Diese Linie transportierte Reis, Zucker und Holz schneller zu den Häfen und führte bei einigen angebundenen Städten zu landwirtschaftlichem Wohlstand. Sie ist keine einfache Geschichte der Modernisierung, sondern eine Linie, die imperiale Kontrolle, lokale Chancen und soziale Unterschiede gleichzeitig vergrößerte.
@@ -66,37 +66,37 @@ Am 20. April 1908 war die Querstrecke fertiggestellt. Am 24. Oktober fand die of
 
 > 📝 **Kuratorische Anmerkung**: Das offizielle Fest hinterließ das Bild der Vollendung; in den Bergen blieb die Zeit des Baus, des Erdbebens und der Reparatur zurück. Wenn man nur den Eröffnungstag betrachtet, wird die längste Wartezeit des Projekts abgeschnitten.
 
-## Wie eine Linie Distanzen veränderte
+## Wie eine einzelne Linie die Distanzen veränderte
 
-Vor der Querstrecke war die Bewegung zwischen Nord und Süd in Taiwan durch Straßen, Flüsse und Jahreszeiten begrenzt. Nach Fertigstellung benötigte die Reise von Norden nach Süden etwa 14 Stunden. Diese Geschwindigkeit definierte die „Inselreise“ zu dieser Zeit neu und machte den Zug zum wichtigsten Transportmittel für interregionale Reisen.[^7]
+Vor der Errichtung der Nord-Süd-Eisenbahn war die Fortbewegung in Taiwan von Straßen, Flüssen und den Jahreszeiten abhängig. Nach der Fertigstellung der Bahnstrecke dauerte die Reise von Norden nach Süden etwa 14 Stunden. Diese Geschwindigkeit definierte das „Reisen innerhalb der Insel“ neu und machte den Zug zum wichtigsten Transportmittel für regionale Mobilität. [^7]
 
-Der Wandel betraf nicht nur Reisende. Die Eisenbahn brachte Reis, Zucker, Holz und Mineralien aus dem Landesinneren zu den Häfen und verband sie mit dem Schifffahrtsnetz des Japanischen Imperiums. Englische Studien analysierten die Statistiken des Gouvernements Taiwan und stellten fest, dass der Standort und die Anordnung der Bahnhöfe hauptsächlich auf die Exportanforderungen ausgerichtet waren, d.h., den Transport landwirtschaftlicher Produkte zu den Häfen.[^6]
+Der Verkehr veränderte nicht nur die Reisegewohnheiten. Die Eisenbahn transportierte Reis, Zucker, Holz und Mineralien aus dem Hinterland zu den Häfen und verband diese mit dem Schifffahrtsnetz des japanischen Kaiserreichs. Eine englischsprachige Studie, die statistische Daten der Generalgouverneur-Verwaltung Taiwans zusammenfasste, wies darauf hin, dass die Lage der Bahnhöfe und die Streckenführung der Nord-Süd-Linie primär darauf ausgelegt waren, den Exportbedarf landwirtschaftlicher Erzeugnisse zu den Häfen zu bedienen. [^6]
 
-Diese Gestaltung erklärt auch, warum die Eisenbahn schnell mit Zucker-, Forst- und Bergbauzweigen verbunden war. Auf Karten aus den 1930er Jahren gab es neben der staatlichen Hauptlinie noch private Geschäftslinien, Firmenlinien und leichte Schienen, die durch menschliche oder tierische Kraft betrieben wurden. Die Dichte des Netzes spiegelte nicht nur touristischen Betrieb wider, sondern wie Industrie an Transportknotenpunkte angeschlossen war.[^8]
+Diese Planung erklärt auch, warum die Eisenbahn schnell mit Nebenlinien aus der Zucker-, Holz- und Bergbauindustrie verknüpft wurde. Auf staatlichen Archivkarten aus den 1930er Jahren sind neben den staatlichen Hauptstrecken auch private Geschäftslinien, betriebseigene Werksbahnen sowie leichte Schienenwege zu sehen, die durch menschliche oder tierische Kraft betrieben wurden. Die Dichte des Schienennetzes spiegelte nicht bloß touristisches Interesse wider, sondern verdeutlichte, wie Industriezweige an die Transportknotenpunkte angeschlossen wurden. [^8]
 
-### Drei Zeitpunkte: Wie die Eisenbahn zum Netz wurde
+### Drei Zeitpunkte: Wie die Eisenbahn zu einem Netz wurde
 
-| Jahr         | Ereignis                                                                | Was diese Zahl zeigt                                                                               |
-| :----------- | :---------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- |
-| 1908         | Vollendung der Querstrecke, ca. 14 Stunden Nord-Süd                     | Die Distanz zwischen Nord und Süd wurde erstmals in ein planbares Zeitraster komprimiert[^2] [^7]. |
-| 1922         | Eröffnung der Westküstenlinie von Zhunan nach Wangtian                  | Das Muster der westlichen Gebirgs- und Küstenlinien entstand[^2].                                  |
-| 1930er Jahre | Die Wanxin-Linie transportierte über 3,64 Millionen Passagiere pro Jahr | Auch private Nebenstrecken wurden zum Alltagstransport für die Stadtbewohner[^2].                  |
+| Jahr   | Ereignis                                                                  | Bedeutung der Zahl                                                                       |
+| ------ | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| 1908   | Fertigstellung der gesamten Nord-Süd-Linie, ca. 14 Std. von Nord nach Süd | Die Nord-Süd-Distanz wurde erstmals in einen planbaren Zeitrahmen komprimiert [^2] [^7]  |
+| 1922   | Eröffnung der Küstenlinie von Zhunan bis Wangtian                         | Das Gefüge aus zwei Hauptstrecken (Berg- und Küstenlinie) im Westen nahm Gestalt an [^2] |
+| 1930er | Die Wanshin-Linie beförderte jährlich über 3,64 Millionen Fahrgäste       | Auch private Nebenlinien wurden zu einem Teil des städtischen Alltagsverkehrs [^2]       |
 
-Was in dieser Tabelle am leichtesten übersehen wird, ist das Jahr 1922. Die Querstrecke hörte nicht nach der Eröffnung im Jahr 1908 auf zu wachsen. Die Küstenlinie schloss die Lücke der Gebirgsstrecke und verwandelte die Eisenbahn von einer Nord-Süd-Hauptachse in ein Netz, das abzweigen, Produktionsstätten anbinden und Häfen erreichen konnte.[^2]
+Der am leichtesten zu übersehende Punkt in dieser Tabelle ist das Jahr 1922. Die Nord-Süd-Linie hörte nach der Inbetriebnahme im Jahr 1908 nicht auf zu wachsen. Die Küstenlinie ergänzte die Bergstrecke um eine alternative Route und verwandelte die Eisenbahn von einer rein nord-südlichen Hauptader in ein Netz, das Ströme verteilen, Produktionsstätten anbinden und Häfen erreichen konnte. [^2]
 
-Ebenso bemerkenswert ist, dass die Eisenbahnen der 1930er Jahre nicht nur Fernreisende bedienten. Die Wanxin-Linie von Wanhua nach Xindian, obwohl nur 10,4 Kilometer lang, transportierte im Jahr 1930 über 3,64 Millionen Passagiere. Diese Zahl verwandelte die „Eisenbahn“ vom staatlichen Projekt in das tägliche Verkehrsmittel der Stadtbewohner.[^2]
+Ebenso bemerkenswert ist, dass die Eisenbahn in den 1930er Jahren nicht nur Fernreisende bediente. Die Wanshin-Linie von Wanhua nach Xindian war zwar nur 10,4 km lang, beförderte aber im Jahr 1930 über 3,64 Millionen Menschen. Diese Zahl rückt die „Eisenbahn“ weg vom reinen staatlichen Großprojekt hin zu einem täglichen Verkehrsmittel der Stadtbewohner. [^2]
 
-![Eisenbahnenetz von Taiwan aus dem Jahr 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Bild: Kartenmaterial der Taiwan Railway Administration aus dem Jahr 1950; Public Domain, bereitgestellt durch Wikimedia Commons._
+![Liniennetzplan der Taiwan Railway im Jahr 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
+_Abb.: Liniennetzplan, herausgegeben von der Taiwan Railway Administration im Jahr 1950; Public Domain, bereitgestellt über Wikimedia Commons._
 
-Diese Karte aus dem Jahr 1950 legt einen weiteren Wendepunkt offen: Die Querstrecke war nicht mehr nur ein Bauwerk der kolonialen Regierung, sondern wurde von der nachkriegszeitlichen Taiwan Railway Administration (臺灣鐵路管理局) zu einer räumlichen Vorstellung des öffentlichen Verkehrs neu organisiert. Die Karte beseitigte keine durch den Krieg entstandenen Schäden und zeigte auch nicht an, wie viel Nutzen jeder Ort erlangte. Sie zeichnete lediglich auf, „welche Orte miteinander verbunden waren".[^12]
+Dieser Liniennetzplan von 1950 zeigt einen weiteren Wendepunkt auf: Die Nord-Süd-Linie war nicht mehr nur das Ergebnis kolonialer Ingenieurskunst, sondern wurde von der nachkriegszeitlichen Taiwan Railway Administration zu einer räumlichen Vorstellung des öffentlichen Nahverkehrs neu geordnet. Die Karte beseitigte weder die durch den Krieg verursachten Schäden, noch legte sie dar, welche Orte wie stark profitierten. Sie zeichnete zunächst nur auf, „welche Orte miteinander verbunden wurden“. [^12]
 
-Der Export allein bedeutete jedoch nicht, dass die Region keinen Nutzen hatte. Wirtschaftshistorische Studien der LSE verglichen mit Daten von 1905 bis 1918 Städte mit und ohne Anbindung an die Eisenbahn und fanden heraus, dass die Einkommen aus bewässertem Land in Städten mit Schienenanbindung im Durchschnitt um etwa 60.000 Yen stiegen. Die Eisenbahn senkte Transportkosten und erweiterte Märkte und gab einigen Bauern einen Anreiz, Bewässerung zu investieren und Pflanzen zu verbessern.[^6]
+Dennoch bedeutete eine Exportorientierung nicht, dass die lokalen Regionen keinerlei Nutzen zogen. Eine wirtschaftshistorische Studie der LSE verglich auf Basis von Statistiken aus den Jahren 1905 bis 1918 Städte mit und ohne Eisenbahnanschluss. Dabei wurde festgestellt, dass in Städten mit Bahnanschluss das Einkommen aus bewässertem Ackerland um durchschnittlich etwa 60.000 Yen stieg. Die Eisenbahn senkte die Transportkosten, erweiterte die Märkte und gab den Bauern so einen stärkeren Anreiz, in Bewässerung und Fruchtverbesserung zu investieren. [^6]
 
-Die Studie mahnt jedoch auch an die Ungleichheit der Vorteile. Städte mit höherer Bevölkerungsdichte konnten paradoxerweise Einkommensverluste aus bewässertem Land verzeichnen. Der Wettbewerb um Land und die Urbanisierung verteilten die durch die Eisenbahn gebotenen Vorteile neu. Die Querstrecke war daher keine Linie, bei der „alle profitierten“, sondern eine, die Unterschiede beschleunigte.[^6]
+Die Studie mahnte jedoch auch an, dass die Vorteile ungleich verteilt waren. In Städten mit hoher Bevölkerungsdichte konnte das Einkommen aus bewässertem Land sogar sinken. Landkonkurrenz und Urbanisierung führten zu einer Umverteilung der durch die Eisenbahn gewonnenen Vorteile. Die Nord-Süd-Linie war somit keine Strecke, von der „alle gleichermaßen profitierten“, sondern eine Linie, die bestehende Unterschiede eher noch beschleunigte. [^6]
 
-![Sheng Hsing Station](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
-_Bild: Sheng Hsing Station; Nils Öberg, CC BY-SA 3.0, bereitgestellt durch Wikimedia Commons._
+![Shengxing Station](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
+_Abb.: Shengxing Station; Nils Öberg, CC BY-SA 3.0, bereitgestellt über Wikimedia Commons._
 
 ## Die Bergstrecke ist nicht der Hintergrund, sondern die Eisenbahn selbst
 

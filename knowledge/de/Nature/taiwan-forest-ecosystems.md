@@ -1,15 +1,15 @@
 ---
 title: 'Taiwans Waldökosysteme'
-description: 'Auf engstem Raum steigt die Insel vom Meeresspiegel bis zum Gipfel des Jadebergs (Yushan) an und bietet ein vollständiges Spektrum von den Tropen bis zur Subarktis; mit einer Waldbedeckung, die doppelt so hoch ist wie der globale Durchschnitt, ist er einer der dichtesten, aber auch fragilsten Wälder der Welt.'
+description: 'Blickt man vom Hafen Keelung aus nach Süden, so ragt der Gipfel des Yushan in 200 Kilometern Entfernung mit 3952 Metern empor. Diese Distanz umfasst das gesamte Waldspektrum von den Tropen bis zur subarktischen Zone. Mit einer Deckungsrate von 60,92 % liegt sie doppelt so hoch wie der weltweite Durchschnitt, doch die Wälder konzentrieren sich fast ausschließlich auf steile Hänge über 30 Grad. Während die drei großen Forstbetriebe Alishan, Taipingshan und Baxianshan während der japanischen Kolonialzeit Millionen Kubikmeter Hinoki-Holz abtransportierten, sind über 95 % der ursprünglichen Hinoki-Wälder verschwunden. Klimamodelle deuten zudem darauf hin, dass die Fichtenwälder in Zukunft um fast 80 % schrumpfen könnten, wodurch die Hochalpinen Pflanzen keinen Rückzugsraum mehr finden.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
     'Waldökosystem',
-    'vertikale Verteilung',
+    'Vertikale Verteilung',
     'Taiwan-Zeder',
-    'Hinoki',
-    'Nebelwald',
+    'Hinoki-Holz',
+    'Wolkenwaldzone',
     'Biodiversität',
   ]
 subcategory: '生態系統'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-16T00:53:31+08:00'
+translatedAt: '2026-12-05T07:23:58.941557+00:00'
 ---
 
 # Taiwans Waldökosysteme

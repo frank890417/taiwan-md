@@ -1,17 +1,17 @@
 ---
-title: 'justfont und die Entwicklung der taiwanischen Typografie: Mit dem Namen eines taiwanischen Tees die Schriftgestalter ins Rampenlicht rücken'
-description: 'Am Vormittag des 8. September 2015 ging auf flyingV eine nach taiwanischem Tee benannte Schriftart namens „Jin Xuan“ online. Innerhalb von 76 Minuten wurde die Marke von 1,5 Millionen NT$ überschritten, und letztendlich sammelten 7.667 Personen insgesamt 25,93 Millionen NT$. Während die Bevölkerung täglich diese Schrift liest, war der Markt einst so klein, dass er kaum eine Schriftgestaltungsfirma ernähren konnte. Von der Ming-Schrift von DynaFont über den Bleisatz in der Taiyuan Road bis hin zu Lin Xia, die ihre Wurzeln in der Malerei von Buddha-Statuen hat – dies ist die Geschichte darüber, wie Taiwan die Schriftgestalter aus dem Schatten ins Licht brachte.'
+title: 'justfont und die Entwicklung der Taiwan-Schriftarten: Mit dem Namen eines taiwanischen Tees die Schriftgestalter ins Rampenlicht rücken'
+description: 'Ein Set aus 14.524 traditionellen chinesischen Schriftzeichen – ein erfahrener Typograf zeichnet im Durchschnitt nur 3,8 Zeichen pro Tag. Am Vormittag des 8. September 2015 ging „Jin Xuan“ auf flyingV online, benannt nach einem taiwanischen Tee und noch nicht ganz fertiggestellt; innerhalb von 76 Minuten wurde die Marke von 1,5 Millionen NT$ überschritten, und letztendlich sammelten 7.667 Personen NT$ 25,93 Millionen ein. Von der Gründung von DynaFont im Jahr 1987 über die großen Plaketten am Guanghua-Markt und den Bleisatz in der Taiyuan Road bis hin zu Lin Xia, die als Buddha-Malerin begann, sowie den Open-Source-Schriften Fenyuan und Lanyang Mingti – wie eine Branche, die täglich von ganz Taiwan gelesen wird, zusammenbrach und wieder aufblühte.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'Schriftart',
+    'Schriftarten',
     'justfont',
     'Jin Xuan',
     'Source Han Sans',
     'DynaFont',
     'Moon Font',
-    'Lanyang Ming',
+    'Lanyang Mingti',
     'Design',
     'Open Source',
     'Crowdfunding',
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-02T02:32:44.441237+00:00'
+translatedAt: '2026-12-05T07:26:55.488675+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am Vormittag des 8. September 2015 startete das Crowdfunding für die JinXuan-Schriftart von justfont auf flyingV. Innerhalb von 76 Minuten wurde die Schwelle von NT$1,5 Millionen überschritten; letztendlich investierten 7.667 Personen insgesamt NT$25,93 Millionen. Dieser Artikel beginnt mit der Gründung von DynaComware im Jahr 1987 und betrachtet, wie eine Branche, die täglich von ganz Taiwan gelesen wird, zusammenbrach und wie eine Leserschaft geformt wurde. Er beleuchtet zudem die Schriftgestalter: Lin Hsia, die ursprünglich Buddha-Statuen zeichnete; Chang Chieh-kuan, der ein halbes Jahrhundert lang Bleilettern in der Taiyuan Road goss; Wang Shui-he, der im Alter von vierzehn Jahren mit dem Zeichnen von Werbeschildern begann, sowie die Open-Source-Schriftarten, die Lanyang Mincho und das Ökosystem unabhängiger Designer, die nach JinXuan entstanden sind.

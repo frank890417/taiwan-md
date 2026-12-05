@@ -1,15 +1,15 @@
 ---
-title: 'Der kleine grüne: Vom Countdown zur Fußgängerampel'
-description: 'Bevor der kleine grüne erschien, lasen Fußgänger zunächst statische rote und grüne Figuren; als Taipeh ihn in eine Countdown-Animation verwandelte, wurde er zum Träger lokaler Kreativität, städtischer Legenden und Verkehrsicherheitsdebatten.'
+title: 'Die kleine grüne Figur: Von der Countdown-Anzeige zur Grenze der Verkehrssignale'
+description: '1998 führte Taipeh die Countdown-Anzeige und menschenähnliche Animationen in Fußgängerampeln ein, sodass sich der Schritt der ursprünglich statischen grünen Figur je nach verbleibender Gehzeit veränderte; wenn weniger als 10 Sekunden verbleiben, beschleunigt die kleine grüne Figur ihren Gang. Dieses menschenähnliche Signal geht auf den Entwurf von Karl Peglau aus der DDR aus dem Jahr 1961 zurück. Die animierte Version in Taipeh machte den abstrakten Countdown sichtbar und ging so von einer technischen Innovation in das kollektive Gedächtnis über, was lokale Variationen, urbane Legenden und Sicherheitsdebatten auslöste, bis die Animation für das schnelle Gehen im Jahr 2026 offiziell ausläuft.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'Kleiner grüner',
+    'Grüne Fußgängerfigur',
     'Fußgängerampel',
     'Verkehrsdesign',
-    'taiwanesische Kultur',
-    'städtisches Design',
+    'Taiwan-Kultur',
+    'Stadtplanung',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-18T22:35:17+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T07:06:49.687142+00:00'
 ---
 
-## Zuerst an der Kreuzung gezählt
+## Zuerst das Countdown am Kreuzungspunkt
 
-1998 verhalf die Taipeher Stadtregierung den Countdown und eine animierte Figur in die Fußgängerampel, sodass die bisher statische grüne Figur ihren Schritt je nach verbleibender Zeit ändern konnte.[^1] Am 18. März des Folgejahres wurde an der Kreuzung Songzhi Straße und Songshou Straße die erste Fußgängerampel mit Countdown und animiertem kleinen grünen gestartet.[^2] Wenn noch weniger als 10 Sekunden übrig sind, beschleunigt der kleine grüne seinen Schritt.[^1]
+Im Jahr 1998 integrierte die Stadtverwaltung von Taipeh einen Countdown und menschenähnliche Animationen in die Fußgängerampeln, sodass sich die ursprünglich statische grüne Figur je nach verbleibender Gehzeit in ihrem Schritttempo verändern konnte. [^1] Am 18. März des Folgejahres wurde an der Kreuzung Songzhi Road und Songshou Road in Taipeh die erste Fußgängerampel in Betrieb genommen, die einen Countdown mit Animationen des „kleinen Grünen“ kombinierte. [^2] Wenn der Countdown weniger als 10 Sekunden anzeigt, beschleunigt der kleine Grüne seinen Schritt. [^1]
 
-_Weiter sehen: [Erklärungstafel und Fußgängerampel am Geburtsort des kleinen grünen an der Kreuzung Songzhi Straße und Songshou Straße](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Weiterführende Informationen: [Erklärungstafel zum Geburtsort des kleinen Grünen und die Fußgängerampel an der Kreuzung Songzhi Road und Songshou Road](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Foto: Erklärungstafel, Schilder und Fußgängerampel am „Geburtsort des kleinen grünen“ an der Kreuzung Songzhi Straße und Songshou Straße. Aufzeichnung der Taipeher Verkehrsbehörde vom Jahr 2016; dieses Foto stammt vom Originalstandort, **nicht vom Tag der Inbetriebnahme im Jahr 1999**.[^17]_
+_Bild: Die Erklärungstafel zum „Geburtsort des kleinen Grünen“, Straßenschilder und die Fußgängerampel an der Kreuzung Songzhi Road und Songshou Road. Eine vor Ort aufgenommene Aufnahme, veröffentlicht von der Verkehrsbehörde der Stadt Taipeh im Jahr 2016; dieses Foto zeigt den ursprünglichen Installationsort, **ist jedoch keine Aufnahme vom Tag der Inbetriebnahme im Jahr 1999**. [^17]_
 
-_Weiter sehen: [Google-Doodle zur 17. Geburt des kleinen grünen](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Weiterführende Informationen: [Google Doodle zur Animation zum 17. Geburtstag des kleinen Grünen](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Foto: Google-Doodle zur 17. Geburt des kleinen grünen. Das Bild ist als ursprünglicher Hotlink eingebettet; Quelle siehe [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Bild: Die Google Doodle-Animation zum 17. Geburtstag des kleinen Grünen. Das Bild ist als ursprünglicher Hotlink eingebettet, die Quelle finden Sie bei [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/). [^1]_
 
-Dieses Design verwandelte „noch wie viele Sekunden“ in eine Bewegung, die Fußgänger verstehen, ohne eine Anleitung lesen zu müssen. Die Zahlen lieferten präzise Informationen, der Schritt übersetzte den Zeitdruck in einen für das Auge wahrnahmbaren Rhythmus. Fußgänger mussten die Verkehrsregeln nicht auswendig lernen, um die Veränderung der Szene als Verkürzung der verbleibenden Zeit zu spüren.
+Dieses Design übersetzt die Information „wie viele Sekunden noch verbleiben“ in eine Bewegung, die Fußgänger verstehen können, ohne eine Bedienungsanleitung lesen zu müssen. Die Zahlen liefern präzise Informationen, während das Schritttempo den Zeitdruck in einen mit bloßem Auge erkennbaren Rhythmus verwandelt. Fußgänger müssen keine Verkehrsregeln auswendig lernen, um durch die Veränderung der Darstellung intuitiv zu spüren, dass die Zeit zum Überqueren der Straße kürzer wird.
 
-> 📝 **Kuratorische Notiz**: Die Countdown-Ziffern sagen, wie viele Sekunden noch bleiben, der Schritt lässt die Menschen zuerst spüren, wie schwer diese Sekunden sind. Das Größte am kleinen grünen ist, dass es den Verkehrsengineering in eine Sprache übersetzt, die der Körper sofort versteht.
+> 📝 **Anmerkung des Kurators**: Die Countdown-Zahlen sagen den Menschen, wie viele Sekunden noch bleiben, aber das Schritttempo lässt sie das Gewicht dieser Sekunden bereits spüren. Der größte Erfolg des kleinen Grünen liegt darin, die Verkehrstechnik in eine Sprache zu übersetzen, die der Körper sofort versteht.
 
-## Vor der Animation war das Licht eine Gruppe fester Posen
+## Vor der Animation waren die Signale eine Reihe fester Posen
 
-Der kleine grüne war nicht die einzige Figur, die Fußgänger sah. Frühere Fußgängerampeln hatten bereits eine Figur verwendet, um „Stopp“ und „Gehen“ zu unterscheiden, doch die Figur selbst war still. Die repräsentativste Version stammt aus der DDR: Der Verkehringenieur Karl Peglau schlug 1961 ein rotes und grünes Personenpaar vor, um durch „Farbe plus Form“ die vor allem auf Farbe angewiesene Verkehrsampel zu verstärken und Fußgänger aufmerksamer zu machen.[^3]
+Bevor der kleine Grüne erschien, sahen Fußgänger nicht nur einer leuchtenden Lampe ohne Bild entgegen. Frühere Fußgängerampeln nutzten bereits menschliche Silhouetten, um „Stopp“ und „Gehen“ zu unterscheiden, doch diese Figuren waren selbst unbeweglich. Die repräsentativste Version stammt aus der DDR: Der Verkehrspsychologe Karl Peglau schlug 1961 das Design mit roten und grünen Figuren vor. Ziel war es, die ursprünglich primär auf Farben angewiesenen Verkehrssignale durch „Farbe plus Form“ zu ergänzen, damit Fußgänger sie leichter wahrnehmen konnten. [^3]
 
-![Statisches rotes und grünes Ampelmännchen von 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![Statische rot-grüne Ampelmännchen-Figuren aus der DDR von 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Foto: Statisches rotes und grünes Ampelmännchen. Das ursprüngliche Design stammt von Karl Peglau, 1961 erstellt; SVG-Version und Originaldesign sind gemeinfrei.[^4]_
+_Bild: Statische rote und grüne Ampelmännchen. Das ursprüngliche Design wurde 1961 von Karl Peglau fertiggestellt; sowohl die SVG-Version als auch das Originaldesign sind gemeinfrei. [^4]_
 
-Die Botschaft dieser beiden Figuren war einfach: Die grüne Figur in Schrittposition bedeutet „dürfen gehen“, die rote Figur mit ausgestreckten Armen und stehendem Stand bedeutet „halten“. Sie änderten nicht ihre Geschwindigkeit je nach verbleibenden Sekunden, enthielten keine Countdown-Ziffern und keine Charaktergeschichten. Das DDR Museum berichtet, dass Peglaus Design zunächst zu groß war, daher zuerst verkleinert und vereinfacht werden musste, um in bestehende Leuchten einzupassen; 1969 wurde es an der Lindenstraße in Berlin getestet.[^3]
+Die Botschaft dieses Figurenparels war sehr simpel: Die grüne Figur in einer Schrittstellung signalisierte, dass man gehen konnte, während die rote Figur mit ausgebreiteten Armen unbeweglich stand und zum Anhalten aufforderte. Sie änderten ihre Geschwindigkeit nicht basierend auf der verbleibenden Zeit und enthielten weder Countdown-Zahlen noch eine Charaktergeschichte. Laut dem DDR Museum musste Peglaus Design zunächst aufgrund seiner Größe verkleinert und vereinfacht werden, um in bestehende Leuchten integriert werden zu können; 1969 wurde es schließlich auf der Berliner Unter den Linden getestet. [^3]
 
-![Statische grüne Fußgängerampel an einer Berliner Kreuzung](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Grünes statisches Fußgängerzeichen neben der Straße „Unter den Linden“ in Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Foto: Statisches Ampelmännchen an einer Berliner Kreuzung. Fotograf Arbalete hat das Bild als gemeinfrei veröffentlicht; das Bild ist als ursprünglicher Hotlink eingebettet.[^5]_
+_Bild: Realaufnahme der statischen Ampelmännchen an einer Berliner Kreuzung. Der Fotograf Arbalete hat das Foto als gemeinfrei veröffentlicht; das Bild ist nur als ursprünglicher Hotlink eingebettet. [^5]_
 
-Für Taiwan war 1998 nicht entscheidend, dass man nun einmal ein Personenpaar in der Ampel hatte, sondern dass man das bestehende statische „Gehen“- und „Halten“-Signal um einen Countdown und eine Animation erweitert hat. Die Einwanderungsbehörde des Innenministeriums fasst das taiwanesische Innovation kurz als „animierter kleiner grüner + Countdown-Timer“ zusammen.[^6] Daher ist die genaueste Antwort auf die Frage „Wie sah der kleine grüne vor seiner Erstarrung aus?“: Er war eine statische Figur, die grün geht und rot steht – nicht eine animierte Figur, die Schritt für Schritt läuft.
+Für Taiwan lag der entscheidende Moment im Jahr 1998 nicht in der „Erstmaligen Einführung von Fußgängerampeln mit menschlichen Figuren“, sondern darin, die ursprünglichen statischen Signale für „Gehen“ oder „Anhalten“ um einen Countdown und Animationen zu erweitern. Auch die Einführung durch das Immigration Department des Innenministeriums fasst die Innovation in Taipeh als „dynamischen kleinen Grünen + Countdown-Timer“ zusammen. [^6] Die präziseste Antwort auf die Frage, wie es vor dem kleinen Grünen aussah, lautet daher: Es waren feste menschliche Figuren – grün gehend, rot stehend –, und keine Animationen, die Schritt für Schritt liefen.
 
-> 📝 **Kuratorische Notiz**: Wenn man diese Vorgeschichte klar trennt, kann man erkennen, wo die Innovation von Taipeh liegt. Es ist nicht, einen neuen Menschen aus dem Nichts zu erfinden, sondern das bestehende statische Signal „gehen“ oder „halten“ in eine Schnittstelle zu erweitern, die gleichzeitig verbleibende Zeit und Schrittmuster vermittelt.
+> 📝 **Kuratorische Notiz**: Nur wenn man diese Vorgeschichte klar unterscheidet, erkennt man, worin die Innovation Taipehs tatsächlich bestand. Sie haben nicht einfach eine menschliche Figur erfunden, sondern das ursprünglich nur „Gehen“ oder „Stopp“ signalisierende statische Zeichen zu einer Schnittstelle erweitert, die gleichzeitig die verbleibende Zeit und den Schrittrhythmus vermittelt.
 
 ## Technisch gesehen ist es kein besonderes Effekt
 
@@ -75,23 +75,23 @@ Im September 2019 brachte die Post von China ein Set „Intelligente Verkehrsinf
 
 Vom Google-Doodle zur Briefmarke, der kleine grüne löste allmählich den Status „nur sichtbar, wenn das Licht grün ist“. Er wurde archiviert, geteilt und gesammelt, wodurch das funktionale Symbol an Straßenlaternen in das kulturelle Gedächtnis einzog. Dieser Wandel erforderte keine Mythisierung des kleinen grünen. Noch bedeutender ist, wie ein Design, das täglich von Millionen Menschen übersehen wird, nach seiner Neuinterpretation zur Erzählung einer taiwanesischen Erfahrung wird.
 
-## Lokale Kreativität – mehr als nur ein Mensch
+## Lokale Kreativität geht über die menschliche Form hinaus
 
-Sobald der kleine grüne zur gemeinsamen städtischen Sprache wurde, begannen die lokalen Regierungen, ihre eigene Geschichte in ihn einzubauen. 2018 brachte Pingtung eine Valentine’s Day-Version heraus: Bei grün gehen ein Paar gemeinsam, bei rot kniet der Mann zum Heiratsantrag. Taiwan Today berichtete, dass diese Themenampeln zu dieser Zeit an 45 Kreuzungen in Pingtung aktiv waren.[^8] Im Mai desselben Jahres brachte Pingtung eine Familienversion heraus, bei der die rote Lampe ein Ehepaar mit schwangerer Frau zeigt und die grüne Lampe eine Familie mit drei Personen zeigt; der Bericht erwähnt, dass insgesamt 37 Familienversionen und 39 Verlobungsversionen, also insgesamt 76 kreative animierte Ampeln, installiert wurden.[^9]
+Sobald der „kleine grüne“ zur gemeinsamen Sprache der Stadt geworden war, begannen die Lokalregierungen, ihre eigenen Geschichten in das Design einzuflechten. Im Jahr 2018 führte Pingtung eine Valentins-Edition ein: Bei Grün gehen zwei menschliche Figuren gemeinsam, bei Rot kniet ein Mann nieder, um einen Heiratsantrag zu machen; laut einem Bericht von _Taiwan Today_ waren diese thematischen Ampeln damals an 45 Kreuzungen im Landkreis Pingtung im Einsatz. [^8] Im Mai desselben Jahres führte Pingtung eine Familien-Edition ein, bei der das rote Bild einen Ehemann mit seiner schwangeren Frau zeigt, während bei Grün eine dreiköpfige Familie gemeinsam geht; Berichten zufolge gab es insgesamt 37 Sets der Familien-Edition und 39 Sets der Heiratsantrag-Edition, was die Gesamtzahl der kreativen Animationsampeln auf 76 Sets brachte. [^9]
 
-_Weiter sehen: [Pingtungs Verlobungs- und Familienversionen des kleinen grünen](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Weiterführende Informationen: [Die Heiratsantrag- und Familien-Versionen des kleinen grünen in Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Foto: Links die Verlobungsversion, rechts die Familienversion; die ursprüngliche Bildunterschrift gibt an, dass das Foto von der Agentur „Central News Agency“ stammt und von der Zeitschrift „Taipei Times“ als Hotlink zur Verfügung gestellt wurde.[^9]_
+_Bild: Links die Heiratsantrag-Version, rechts die Familien-Version; die Originalbildunterschrift gibt als Quelle die Central News Agency an; das Bild wird vom 《Taipei Times》 über den ursprünglichen Hotlink bereitgestellt. [^9]_
 
-Die Stadt Chiayi brachte das lokale Bild des Hähnchens mit Reis in das System der Fußgängerampel ein. Die Stadtverwaltung installierte an Kreuzungen der Minzu Straße und der Kultur Straße sowie der Zhongshan Straße, der Xingzhong Straße und der Guanghua Straße Leuchttafeln, in denen das Hähnchen als LED-Animation den kleinen grünen begleitete und Verkehrsicherheits-Slogans enthielt.[^10] Diese Maßnahme ist detailliert wichtig: Die Verkehrsabteilung von Chiayi gab ausdrücklich an, dass die Fußgängerampel sicherheitstechnisch, leitend und einheitlich erkennbar sein muss und daher weiterhin „Mensch“ anzeigen muss, um den Status des Gehens anzuzeigen. Das Hähnchen wurde in einer separaten Leuchttafel platziert, nicht als Ersatz für den kleinen grünen.[^10]
+Chiayi City integrierte hingegen das lokale Symbol des Hühnerreis (Turkey Rice) in das Fußgängerampelsystem. Die Stadtverwaltung testete an den Kreuzungen Minzu Road/Wenhua Road sowie Zhongzheng Road/Xingzhong Street/Guanghua Road die Installation zusätzlicher Lichtkästen, in denen ein Huhn als dynamisches LED-Bild den kleinen grünen begleitet, ergänzt durch Slogans zur Verkehrssicherheit. [^10] Ein entscheidendes Detail dieser Umsetzung: Die Verkehrsbehörde von Chiayi erklärte ausdrücklich, dass Fußgängerampeln die Sicherheit, die Orientierung und eine einheitliche Erkennbarkeit gewährleisten müssen, weshalb der Status des Überquerens weiterhin durch „Menschen“ angezeigt werden muss. Das Huhn wurde in einem zusätzlichen Lichtkasten platziert und nicht als Ersatz für den kleinen grünen eingesetzt. [^10]
 
-_Weiter sehen: [Chiayis kreative Ampel mit Hähnchen an der Kultur Straße und Minzu Straße](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Weiterführende Informationen: [Die kreativen Hühner-Ampeln am Fuße des kleinen grünen an der Wenhua Road und Minzu Road in Chiayi City](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Foto: Leuchttafel mit Hähnchenbild an der Fußgängerampel des kleinen grünen in Chiayi. Das Originalbild stammt von der Verkehrsabteilung der Stadt Chiayi.[^10]_
+_Bild: Chiayi City hat neben den Fußgängerampeln mit dem kleinen grünen zusätzliche Lichtkästen mit Hühnerbildern installiert. Das Originalbild stammt von der Verkehrsbehörde der Stadtverwaltung von Chiayi. [^10]_
 
-Die Stadt Hsinchu führte während des neujährlichen Events „Hsinchu-Gut-Jahr“ 2026 ein Bild von Rody, dem Springpfer, an einer Kreuzung in der Innenstadt ein. Das städtische Marketing-Büro erklärte, dass das Design das klar lesbare Signal der roten und grünen Lampe beibehalten muss und unter der Voraussetzung, dass die Erkennbarkeit und Verkehrssicherheit nicht beeinträchtigt werden, später entschieden wird, ob es erweitert wird – abhängig von der Rückmeldung der Bevölkerung und der tatsächlichen Wirksamkeit.[^11] Von Pingtungs Liebe und Familie, Chiayis Hähnchen bis Hsinchus Festtagsfiguren – die Variationen der lokalen Versionen überschreiten bei Weitem das ursprüngliche Thema „wie schnell läuft der kleine grüne?“.
+Auch in Hsinchu City wurde während des „Hsinchu Happy New Year“-Festivals im Jahr 2026 an einer Kreuzung im Stadtgebiet das Bild des Rody Springpferdes eingeführt. Die Abteilung für Stadtmarketing gab an, dass das Design die klare Anzeige der ursprünglichen roten und grünen Ampeln beibehalten muss. Voraussetzung sei, dass weder die Erkennbarkeit noch die Verkehrssicherheit beeinträchtigt werden; ob die Maßnahme ausgeweitet wird, hänge von den Rückmeldungen der Bürger und dem tatsächlichen Erfolg ab. [^11] Von der Liebe und Familie in Pingtung über das Huhn in Chiayi bis hin zu festlichen Charakteren in Hsinchu – die Bandbreite lokaler Variationen hat das ursprüngliche Thema „geht der kleine grüne schnell genug“ längst überschritten.
 
-> 📝 **Kuratorische Notiz**: Das Schwierigste an lokalen Besonderheiten ist nicht, eine niedliche Figur zu erfinden, sondern sicherzustellen, dass nach der Einführung der Figur die Menschen immer noch in einem Blick erkennen können, ob sie jetzt gehen können.
+> 📝 **Anmerkung des Kurators**: Die größte Herausforderung bei lokalen Besonderheiten besteht nicht darin, einen niedlichen Charakter zu entwerfen, sondern sicherzustellen, dass Fußgänger auch nach dessen Einführung auf einen Blick verstehen können: „Darf ich jetzt gehen?“
 
 ## Vom Licht zu städtischen Legenden
 
