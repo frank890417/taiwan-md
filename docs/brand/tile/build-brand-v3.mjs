@@ -653,6 +653,13 @@ const HI = {
   'steps-relief': { f: 4 / 3 },
   'steps-glaze': { f: 4 / 3 },
   'steps-fired': { f: 4 / 3 },
+  // 首頁用圖（12/05 哲宇：「首頁有用到花磚的地方看起來解析度不夠」；同日定「不要單獨渲染好了，我喜歡磚縫的細節」，
+  // 所以牆照舊整面燒、只是燒大）。展廳封面在 1920 寬 Retina 只有 1.15 倍、2560 寬 0.87 倍。
+  // 牆：畫布 1.5 倍（7200×2880，每片約 334 px），wall-4800 改從大畫布縮下來；cover-crop 從 wall-4800 裁出 wall-cover@2x。
+  // 不另出 @2x（wall-4800 本身就是 wall-2400 的兩倍）。
+  wall: { f: 1.5, ppt: 480, no2x: true },
+  // 主題磚：畫布 2048，512／256 照舊從大畫布縮下來，另出 1024 的 @2x 給首頁 srcset（256 不出 @2x，512 就是它的兩倍）。
+  ...Object.fromEntries(CATEGORY_ORDER.map((s) => [`cat-${s}`, { f: 2 }])),
 };
 const at2x = (file) => file.replace(/(\.\w+)$/, '@2x$1');
 for (const [i, sc] of SCENES.entries()) {
@@ -680,7 +687,7 @@ for (const [i, sc] of SCENES.entries()) {
     out: sc.out.flatMap((x) => {
       const w1 = x.w || w0;
       const one = { ...x, w: w1 };
-      return /-800\./.test(x.file)
+      return o.no2x || /-800\.|-256\./.test(x.file)
         ? [one]
         : [one, { ...x, file: at2x(x.file), w: Math.min(w1 * 2, W) }];
     }),

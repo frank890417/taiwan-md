@@ -548,6 +548,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     /* 磚與頁尾深底之間的一條陰影縫（主題磚的陰影也是這個寫法） */
     box-shadow: 0 1px 0 rgb(0 0 0 / 0.25);
   }
+  /* 1680px 以上磚邊長超過 88px，176px 高的圖在 Retina 上不到兩倍，換高 352px 的那張（只有寬螢幕＋高密度才載） */
+  @media (min-width: 1680px) and (min-resolution: 2dppx) {
+    .footer-tiles {
+      background-image: url('/images/footer-tiles@2x.webp');
+    }
+  }
   @media (max-width: 768px) {
     .footer-tiles {
       margin-block-end: 2.5rem;
