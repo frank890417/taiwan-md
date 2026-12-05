@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Klimakrise und Netto-Null-Transformation: Der Tag, an dem das Atomkraftwerk 3 zur Abstimmung kam, war erst der Anfang der physikalischen Grenzen'
-description: 'Abstimmung über die Verlängerung des Kernkraftwerks 3 am 23. August 2025: 4,34 Millionen Ja-Stimmen, 74 % Zustimmung, Wahlbeteiligung von 29,53 %, was unter der Schwelle lag. Da die Abstimmung scheiterte, legte Lai Ching-te am Tag danach drei Grundsätze vor, und sieben Monate später reichte Taipower am 27. März 2026 den Antrag auf Verlängerung beim Nuklearsicherheitsrat ein. 98 % der Energie stammen aus Importen, Netto-Null bei 9 Billionen TWD, Geothermieziel von 200 MW wurde mit nur 7,4 MW erreicht, Offshore-Windenergie ist die siebte weltweit, Onkalo als Endlager und TerraPower viertes Generation Kernkraft – die Energiefrage dieser Insel war nie eine politische Frage, sondern eine physikalische Grenze.'
+title: 'Taiwans Klimakrise und Netto-Null-Transformation: Ab dem Tag, an dem das Referendum über Kernkraftwerk Nr. 3 scheiterte, begann die Wahl der physikalischen Grenzen'
+description: 'Das Referendum am 23. August 2025 über die Lebensdauerverlängerung von Kernkraftwerk Nr. 3: 4,34 Millionen Ja-Stimmen, 74 % Zustimmung, aber eine Wahlbeteiligung von nur 29,53 %, womit die Hürde nicht erreicht wurde. Am nächsten Tag formulierte Lai Ching-te die drei Prinzipien „Kernelsicherheit gewährleistet, Lösung für Atommüll vorhanden, gesellschaftlicher Konsens“. Sieben Monate später reichte Taipower den Antrag auf Lebensdauerverlängerung bei der Nuclear Safety Commission ein, mit einer möglichen Wiederaufnahme des Betriebs frühestens 2028. Diese Insel, die zu 98 % von Energieimporten abhängig ist, hat versprochen, NT$ 9 Billionen zu investieren, um das Netto-Null-Ziel bis 2050 zu erreichen. Doch die Geothermie liegt noch 27-mal hinter dem Ziel für 2030 zurück, und das Versprechen zur Umsiedlung der 97.672 Fässer Atommüll auf Lanyu wurde bereits viermal gebrochen; Taiwan hat sich in hundert Jahren um 1,6 °C erwärmt. Wenn eine demokratische Abstimmung etwas ablehnt, während die Exekutive es gleichzeitig vorantreibt, dann ist das Thema Energie eine Frage der physikalischen Grenzen.'
 date: 2026-05-19
 category: 'Nature'
 tags:
@@ -8,14 +8,14 @@ tags:
     'Klimawandel',
     'Netto-Null-Transformation',
     'Energiewende',
-    'Atomkraftwerk 3',
-    'Kernabfall',
+    'Kernkraftwerk Nr. 3',
+    'Atommüll',
     'Wasserstoffenergie',
     'Geothermie',
     'Meeresenergie',
-    'Offshorewind',
+    'Offshore-Windenergie',
     'Photovoltaik',
-    'CO2-Handel',
+    'Emissionsrechtehandel',
     'Lanyu',
     'Extremwetter',
   ]
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
-sourceContentHash: 'sha256:3b72a54becd4e249'
+sourceCommitSha: 'f968b88fb5'
+sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-23T22:54:43.348194+00:00'
+translatedAt: '2026-12-05T01:36:26.833171+00:00'
 ---
 
 # Taiwanische Klimakrise und Netto-Null-Transformation: Die Wahl der physikalischen Grenzen begann nicht an dem Tag des Atomkraft-Referendums

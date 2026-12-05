@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Warteschlangen: Von verordneter Ordnung zu gemeinsam gehüteter Fairness'
-description: '1979 schrieb Taipeh das Anstehen in die Stadtverwaltung ein; MRT-Bahnsteige, Restaurant-Wartemarken und Schlangen vor beliebten Imbissen wandelten diese körperliche Disziplin später in die Sprache der Fairness im Alltagsservice um. Anstehen mag wie Zeitverschwendung wirken, lässt aber Fremde eine sichtbare Regel teilen.'
+title: 'Warteschlangen in Taiwan: Von vorgeschriebener Ordnung zu gemeinsam gewahrtem Fairness'
+description: 'Im Januar 1979 schlug der damalige Bürgermeister von Taipeh, Lee Teng-hui, die Idee einer „Warteschlangen-Bewegung“ vor, um das Prinzip des „Zuerst Kommenden, zuerst Bedient Werden“ und zivilisierte Manieren in die Stadtverwaltung zu integrieren. Nach der Eröffnung der MRT-Linie Wuzhou im Jahr 1996 wurden Bahnsteigmarkierungen und das Prinzip „Erst aussteigen, dann einsteigen“ zu täglichen Pendlergewohnheiten, während Nummerierungsautomaten die physischen Linien in nachverfolgbare Nummern verwandelten. Von Wartelisten in Restaurants über Korridore in Wahllokalen bis hin zu langen Schlangen vor Mobilfunkgeschäften zum Vertragswechsel – das Warten scheint zwar Zeit zu verschwenden, ermöglicht es Fremden jedoch, eine sichtbare Regel zu teilen. Was einst eine staatliche Anweisung an die Bürger war, dient heute als Maßstab für die Menschen, um die Fairness des Systems zu überprüfen.'
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
-    'Alltag',
-    'Anstehen',
+    'Leben',
+    'Warteschlangen',
     'MRT',
     'Stadtverwaltung',
-    'öffentliche Etikette',
+    'Öffentliche Etikette',
     'Konsumkultur',
   ]
 subcategory: '城市生活'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-05T23:28:13.953564+00:00'
+translatedAt: '2026-12-05T01:57:47.189480+00:00'
 ---
 
 # Taiwan und das Anstehen: Von verordneter Ordnung zu gemeinsam gehüteter Fairness

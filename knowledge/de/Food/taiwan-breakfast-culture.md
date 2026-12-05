@@ -1,18 +1,18 @@
 ---
-title: 'Die Frühstückskultur Taiwans: Zehntausende Läden verkaufen dasselbe Frühstück, aber niemand besitzt es'
-description: 'Im Jahr 1955 standen drei Tofu-Läden nebeneinander in Zhongzheng Bridge, und derjenige mit dem Schild „Yonghe Soy Milk“ blieb nicht übrig. Siebzig Jahre später senkten konzentrierte Sojamilch und Fabrikgebäck die Hürde für die Eröffnung, und das Verwaltungsgericht stufte „Mei X Mei“ als schwache Marke ein; eine ganze Straße wuchs mit Mei You Mei, Hong Ye und Zao An Meizicheng heran. Dieses Frühstück kann weder seinen Weg noch seinen Namen noch den Körper vor der Pfanne bewahren, also ist es zum Morgenessen von zwanzigtausend Läden geworden.'
+title: 'Taiwans Frühstückskultur: Zwanzigtausend Läden verkaufen dasselbe Frühstück, aber niemand besitzt es'
+description: 'Um 1955 gab es am Zhongzheng-Brückenkopf in Yonghe drei nebeneinander liegende Sojamilch-Läden; derjenige mit dem Schild „Yonghe Soy Milk“ schloss später, während der überlebende Laden „Donghai Soy Milk“ seinen Namen in „World Soy Milk King“ änderte und 1975 den ersten 24-Stunden-Betrieb in ganz Taiwan einführte. 1981 eröffnete Lin Kun-yan „Mei Er Mei“, meldete jedoch keine Marke an, woraufhin das Verwaltungsgericht die Struktur „Mei X Mei“ als schwache Marke einstufte – ein einzelnes Schild zerbrach in eine Vielzahl von Läden wie Mei You Mei, Hong Ye und Zao An Mei Zhi Cheng. Im Jahr 2025 gibt es in ganz Taiwan über zwanzigtausend Frühstücksläden, die fast identische Menüs verkaufen, doch niemand kann den Urheber eines einzigen Gerichts nennen.'
 date: 2026-03-18
 category: 'Food'
 tags:
   [
     'Frühstück',
     'Frühstücksladen',
-    'Tofu',
-    'Omelett',
+    'Sojamilch',
+    'Danbing',
     'Esskultur',
-    'Einwandererküche',
-    'Marke',
-    'Arbeitsplatz',
+    'Immigrantenküche',
+    'Markenrecht',
+    'Arbeitswelt',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: 'Ein taiwanesisches Frühstück: Hamburger, Omelett und ein Getränk auf dem Tisch'
+imageAlt: 'Ein taiwanesisches Frühstück: Ein Hamburger, Danbing und ein Getränk stehen auf dem Tisch.'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-25T22:46:09.557973+00:00'
+translatedAt: '2026-12-05T02:20:08.730253+00:00'
 ---
 
 # Die Frühstückskultur in Taiwan: Zehntausende Läden verkaufen dasselbe Frühstück, niemand besitzt es
