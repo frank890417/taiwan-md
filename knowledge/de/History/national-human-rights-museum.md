@@ -1,6 +1,6 @@
 ---
-title: 'Nationales Menschenrechtsmuseum: Die Namen auf der Tränen-Stele'
-description: 'Am Internationalen Tag der Menschenrechte 1999 enthüllte Lee Teng-hui persönlich die „Tränen-Stele“ auf Grüner Insel. Bai Yang schrieb 28 Zeichen, die das nächtliche Weinen aller Mütter zusammenfassten, doch keinen Namen eines Täters. Nach sechsjähriger Vorbereitung, Eröffnung 2018, Haushaltskürzung 2025. Ein Museum, das ein Staat selbst errichtete, um sich an das zu erinnern, was er tat – 39 Jahre nach Aufhebung des Kriegsrechts hat kein Täter je vor Gericht gestanden.'
+title: 'Nationales Menschenrechtsmuseum: Die Namen, die nicht auf dem Tränenden Denkmal stehen'
+description: 'Am 17. Mai 2018 sagte der 88-jährige politische Verfolgte Cai Kun-lin bei einer Einweihungszeremonie auf Green Island, dass er hoffe, eines Tages zu erfahren, wer seine Freunde getötet hat. Dieses Museum, das vom Staat selbst errichtet wurde, um an dessen eigenes Handeln zu erinnern, wurde nach 16 Jahren Vorbereitung und unter drei verschiedenen Präsidenten gegründet. Es verwaltet die beiden Gedenkstätten des Weißen Terrors in Jingmei und auf Green Island und hat eine Datenbank zur Übergangsjustiz mit 9.915 Datensätzen über Verfolgte erstellt; seit dem Ende der Militärregel vor 39 Jahren wurde jedoch kein einziger Täter gerichtlich zur Verantwortung gezogen. Im Januar 2025 fror die blau-weiße Mehrheit im Legislativ-Yuan dessen Betriebsmittel um 30 % ein, die nach 107 Tagen vollständig freigegeben wurden – ein beispielloser Vorgang unter allen zentralen Ministerien.'
 date: 2026-05-26
 category: 'History'
 tags:
@@ -9,13 +9,13 @@ tags:
     'Nationales Menschenrechtsmuseum',
     'Weißer Terror',
     'Jingmei',
-    'Grüne Insel',
-    'Übergangsgerechtigkeit',
-    'Kaohsiung-Zwischenfall',
+    'Green Island',
+    'Übergangsjustiz',
+    'Formosa-Incident',
     'Taiyuan-Zwischenfall',
     'Bai Yang',
-    'Tsai Kun-lin',
-    'Kriegsrecht',
+    'Cai Kun-lin',
+    'Militärregel',
     'Menschenrechte',
   ]
 subcategory: '戰後與威權'
@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-09-26T13:30:09.596290+00:00'
+translatedAt: '2026-12-05T02:04:00.978708+00:00'
 ---
 
 # Nationales Menschenrechtsmuseum: Die Namen auf dem Tränen-Stein

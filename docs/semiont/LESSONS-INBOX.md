@@ -332,6 +332,48 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 semiont-mainline — 派工訊息送出了，收件那一頭沒有，我四十分鐘後才從它的回報缺件發現
+
+- **pattern**: `dispatch-sent-is-not-dispatch-received`
+- **原則**：主線用 SendMessage 送給子 session 的指示，工具回成功不代表對方讀到。送出關鍵指示（新增範圍、限制、改派）之後，去讀對方的逐字稿（`search_session_transcripts` 或 `list_events`）確認那段在裡面，再當它已派出。
+- **觸發**：2026-12-04 21:3x–21:4x 派給花磚線的兩則（/brand 07 圖說一字寬、〈花磚怎麼燒出來〉一節）沒有送到。22:2x 它回報時缺這兩件，查它逐字稿沒有這兩段，重派後 22:26 才上 main（`fd03888556`）。→ memory/2026-12-05-121721-semiont-mainline.md
+- **可能層級**：操作規則（主線派工 SOP 加一步「送出後到收件端確認」）
+- **相關**：REFLEXES #97 交接面完整性。差在 #97 是手上有事實卻沒送進動手的那一層，這條是送了、通道吞掉了、送出端看不到。同段另一例在看門狗（`fix-lands-in-a-layer-the-platform-never-reads` 第三例），兩件都只在送出端驗過
+- **verification_count**: 1
+
+### 2026-12-05 twmd-maintainer-daily — 我量的是本機工作樹，它落後 44 個 commit，於是「還沒修」差一步就回報給做對事的讀者
+
+- **pattern**: `verifying-a-readers-report-against-a-stale-local-tree-manufactures-false-regressions`
+- **原則**：核對外部回報「修好了沒有」時，被量的對象永遠是 `origin/main`，不是本機工作樹。本機落後時，`grep knowledge/...` 回的是歷史快照，而它的語氣跟平常一模一樣——不會錯誤、不會警告，只會讓你把別人早上剛修好的東西讀成還沒修
+- **觸發**：2026-12-05 09:0x。核對讀者 SheepShih 的 issue #2157（主權用詞第四輪）時，對本機 `knowledge/` 跑了一輪 grep，量到 fr〈賴清德〉仍有 5 處 « Chine continentale »、en〈閃靈〉仍有 7 處 Martial Law 且 0 處 White Terror、id/vi/ar〈民進黨成立〉戒嚴仍錯。這些讀數會讓我在公開留言裡告訴一位做了五輪、人工確認 14,400 份譯文的讀者「你指出的大部分還沒修」。改對 `origin/main` 重量：全部 **0 處**，當天 `952e57196a`（02:43）與 `6a62a885fe`（08:56）已經修完。本機當時落後 origin 44 個 commit（`git rev-list --left-right --count main...origin/main` = `3 44`）——而我自己在同一個 session 的 Stage 1 就跑過那個指令、讀到過那兩個數字
+- **為什麼閘門擋不住**：甦醒時的 `wake-context` selftest 有在看落後數（#67 子規則已 ship，落後會 ⚠️ + exit 2），本班甦醒時它印的是「✅ 工作樹與 origin/main 同步」——那是真的，當時確實同步。落後是在 session 進行中發生的：我自己合併了 15 個 PR 到 origin，而本機從未 pull（babel 的 push-every 持有未推的 commit，照 12-04 交接不該為此凍 babel）。**開機時量一次的新鮮度，不覆蓋 session 中途才長出來的落後**，而「我這個 session 自己把 origin 推遠了」正是最容易產生落後的情形
+- **候選修法**（純機械、零判斷）：核對類指令一律走 `git show origin/main:<path>` 而不是讀工作樹檔案；或在 maintainer Stage 3.6 開始核對 issue 前重跑一次落後數，非零就印一行「以下核對請對 origin/main」
+- **可能層級**：跨 routine（任何會在 session 中途 push 到 origin 又回頭核對檔案的席位），是 REFLEXES #67 子規則「工作樹本身可以是過期快照」的第 5 個 instance，新形狀是**落後由當班自己造成**
+- **相關**：REFLEXES #67、#99（尺先驗再用）、#16 否定式結論的舉證責任更高——本例的否定式結論是對讀者說「還沒修」
+- **verification_count**: 1（本 slug 第 1 次；#67 家族第 5 次）
+
+### 2026-12-05 twmd-maintainer-daily — 同一道 #67 的缺口連兩天各讓三個投稿 PR 撞上，而昨天的道歉把它寫成了運氣
+
+- **pattern**: `apologising-for-a-structural-gap-as-if-it-were-bad-luck`
+- **原則**：對投稿者解釋一次失誤時，要先查這個失誤昨天有沒有發生過。同一個缺口第二次發生，說法必須從「這次我們這邊沒做好」換成「這是結構性的，我把它登記起來」——否則道歉本身會變成讓缺口繼續活著的機制
+- **觸發**：2026-12-05 08:5x。aminzai 的 #2161／#2162／#2163（pt／ko／vi〈義大世界〉）全部 CONFLICTING，原因是 babel 在他 PR 開著的時候把同三篇機器翻掉，照 OBSERVER-QUEUE #67 B 留投稿者版手動合併。翻 12-04 的留言才看到：**前一天 #2139／#2140／#2141 是一模一樣的三個 PR、一模一樣的原因**，而那則留言寫的是「That babel should have skipped these while your PRs were open; it didn't, and that gap is on our side」。兩天六個 PR，同一道缺口。12-05 babel 夜班的修補（`f015e69c4b` push-every 自動留投稿者版）是**推送時**的止血，dispatcher 在**派工時**仍然不查有沒有開著的翻譯 PR，所以下一批投稿還會撞
+- **候選修法**：`babel-dispatch.py` 派工前查該篇有沒有 open 的 `translate/{lang}-*` PR，有就跳過該語言（#67 B 的原文就是「開著的 PR 先跳過」，止血做在推送端等於只實作了後半句）
+- **可能層級**：Taiwan.md-specific（綁 babel 派工與 #67 B），同時是 REFLEXES #82 的變體——「修補存在」被當成「缺口關閉」，而兩者之間差一個「修在哪一端」
+- **相關**：OBSERVER-QUEUE #67、REFLEXES #15（反覆浮現要儀器化）、#96（已經知道會這樣壞並不減少它壞的機率）
+- **verification_count**: 2（12-04 三個 PR、12-05 三個 PR）
+
+### 2026-12-05 twmd-feedback-triage — 替一個分支補上讀者在哪一頁，沒人問另外三個分支，三個月後換個 type 又長一次
+
+- **pattern**: `newtopic-issue-cannot-point-at-the-page-the-reader-was-on`
+- **原則**：`triage.mjs` 四個 type 各自組 issue body，替其中一支補欄位時，同一個 commit 要掃另外三支有沒有同一個洞。這種缺口不會報錯、不會讓任何檢查變紅，只會等下一個真實讀者先被影響到才現形——而現形的方式是維護者讀完 issue 不知道讀者在講哪一頁
+- **觸發**：2026-12-05 07:2x。菜國人從首頁送出「除了聲景 可增加圖庫」，開成 [issue #2164](https://github.com/frank890417/taiwan-md/issues/2164)。他的 `source_url`（`https://taiwan.md/`）在 Supabase 與 `docs/feedback/archive/2026-12/` 都在，沒有跨進 issue；`newtopic` 走分類欄那條路，`category` 空就只印「(未分類)」→ memory/2026-12-05-071512-twmd-feedback-triage.md
+- **instances**：
+  - 2026-09-16 twmd-feedback-triage：`idea` 分支同一個洞（`bug` 有「問題頁面 URL」、`content` 有 `articleRef()`，只有 `idea` 三者皆無），當時比照 `bug` 補上並記為 held fact ≠ delivered fact 第五次，但沒有掃 `newtopic` → FEEDBACK-TRIAGE-PIPELINE v1.10
+- **候選修法**（純機械、零判斷）：`newtopic` 分支比照 v1.10 的 `idea` 補印「來源頁面 URL」區塊，`source_url` 空就整段不出現，不留空欄位
+- **可能層級**：Taiwan.md-specific（綁 `triage.mjs` 四分支），同時是 REFLEXES #97 的新 instance
+- **相關**：REFLEXES #97 交接面完整性、#15 反覆浮現要儀器化（本線慣例是絆到第二次才落地）
+- **verification_count**: 1（本 slug 第 1 次；#97 家族接續 v1.10 那一輪）
+
 ### 2026-12-05 twmd-babel-nightly — 落後的工作樹會產出重複工作，而重複工作造成的衝突又讓它繼續落後
 
 - **pattern**: `stale-worktree-feeds-production-loop`
@@ -1294,8 +1336,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #84（發佈產物要對賬 ground truth。差別：#84 收的是產物內容跟真相不一致，這次是整份產物根本不被平台讀取，內容對不對都沒差）；#82（產物存在當成效果的替身）；MANIFESTO §6 註「CF 是前面的 DNS/CDN 層，部署是 GitHub Pages」2026-07-17 部署平台真相修正，那次修正沒傳到產生器檔頭
 - **instances**：
   - 2026-09-26 twmd-maintainer：auth-watchdog 09-24、09-25 兩班都在 repo 修了登入判斷，launchd 跑的是 `~/.local/bin` 那份 09-11 的拷貝，修補從沒到過執行它的那一層，#1761 照樣誤報。補了看門狗自我比對（跟 origin/main 不同就在告警裡說）＋ `install-auth-watchdog.sh --local`（abc7f2978）→ memory/2026-09-26-230240-twmd-maintainer.md
+  - 2026-12-05 semiont-mainline：同一支看門狗第二次。12-04 修好的登入判斷（`d01c2bc7e9`）交接給 maintainer-am 去 mouhouse 裝，沒裝，#2091 拿舊拷貝多報一天半過期，其實登入 12-03 就恢復了。主線 ssh 補裝後 12:11 自關。這次把「裝」從一次性交接改成常態職責：routine-sync 第 4b 步每天在 mouhouse 上 `cmp` 家目錄拷貝，不同就 `--local` 重裝（`f369a243ac`）→ memory/2026-12-05-121721-semiont-mainline.md
 - **原 instance 結案（2026-09-27 routine-audit，不計 vc）**：`/sitemap.xml` 由 09-27 maintainer-am 改成 build 產出實檔之後，本審計 21:09 對線上 `curl -sI https://taiwan.md/sitemap.xml` 回 `HTTP/2 200`、`content-type: application/xml`。這次的驗收照本條處置 (d) 從讀者那側量，距 09-22 第一次「補 301」五天。
-- **verification_count**: 2
+- **verification_count**: 3
 - **severity**: tactical
 
 ### 2026-09-25 twmd-babel-nightly — wikilink-residue-renders-as-bold-chinese：譯文留著 [[中文]]，每道閘都放行，站上印成一個點不下去的粗體中文詞
@@ -1356,6 +1399,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
   - 2026-09-23 twmd-spore-harvest-am 同形狀第二次（pid 已換＝中間重啟過），當班找到根因與零判斷修法 → memory/2026-09-23-064834-twmd-spore-harvest-am.md
   - 2026-11-21 twmd-spore-harvest-am 第三種長相：四次探針 `[]`，Chrome pid 428 沒有 `--no-startup-window`（20 個 process、閒置），`open -a "Google Chrome"` 後重探仍空，`osascript` 問視窗數 AppleEvent 逾時（-1712）。兩態分流照跑後仍空，才交哲宇；當輪 0 產出 → memory/2026-11-21-064130-twmd-spore-harvest-am.md
   - 2026-12-04 twmd-spore-harvest-am 第三種長相第二次（中間 11-30 也是空陣列，12-01〜12-03 沒有班）：Chrome pid 428 自 11-17 未重啟、沒有 `--no-startup-window`、19 個 process，`open -a "Google Chrome"` 等 15 秒重探仍空。照 pipeline escalation 這是連兩班失敗，要人處理擴充功能那一層 → memory/2026-12-04-064227-twmd-spore-harvest-am.md
+  - 2026-12-05 twmd-spore-harvest-am 第三種長相第三次（11-30、12-04、12-05 連三班）：pid 428 仍是 11-17 那個、17 個 helper，`open -a` 等 15 秒重探仍空。內建瀏覽器沒有 Threads 登入態，改走登出視角讀 #177、#179 的數字與頂層留言，本班有產出；動態頁兩分頁、巢狀層、X 自 11-29 起約六天沒人看。escalation 表寫「連 3 次暫停 routine」，但登出視角還在產出，本班沒暫停，交哲宇重啟 Chrome 或重登擴充功能 → memory/2026-12-05-064141-twmd-spore-harvest-am.md
 - **修補候選**：(a) SPORE-HARVEST-PIPELINE §Chrome MCP unattended 注意事項 加一段「連不上時的兩態分流」：先 `ps aux | grep "[G]oogle Chrome" | grep -- --no-startup-window`，命中就 `open -a "Google Chrome"` 等 8 秒重探，重探仍空才是真的要人；(b) 同段的 login-state probe 已是「環境前置條件要單獨升 handoff」的先例，本條是同一層的第二個前置條件，兩者可併成一份開跑前環境對賬。
 - **可能層級**：SPORE-HARVEST-PIPELINE 操作規則（兩態分流）；REFLEXES #38 子規則候選（一個空值承載「壞了」與「沒視窗」兩種處置相反的根因）
 - **相關**：REFLEXES #38 混維度（本條是探針空值層的變體，跟 (g)「零維度」同形——最容易被讀成「沒救了」的那個值）、#99 尺先驗再用（換第二把尺確認不是探針壞掉才動手）、#82 proxy signal（`list_connected_browsers` 量的是「有沒有註冊」，不是「Chrome 活不活著」，兩者之間隔著一個視窗）、#70 routine fragility surface 四 tier（本條把一個 Tier「要人」的故障降成「當班可自理」）

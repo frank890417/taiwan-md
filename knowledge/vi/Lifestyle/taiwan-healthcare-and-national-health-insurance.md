@@ -1,12 +1,12 @@
 ---
-title: 'Y tế và Bảo hiểm Y tế Quốc gia Đài Loan: 99,6% được duy trì trên mức 12,61% đứng đầu thế giới'
-description: 'Thẻ bảo hiểm y tế vào ngày 1 tháng 3 năm 1995 được đưa ra trong tình trạng khẩn cấp: sáu ngày trước đó thậm chí còn chưa in xong thẻ. 30 năm sau, quyền lợi khám chữa bệnh của 23 triệu người đang được duy trì dựa trên mức phí 5,17%, tỷ lệ điều dưỡng nghỉ việc là 12,61% và tỷ lệ bao phủ đạt 99,6%. Bài viết này đi từ thẻ IC, cơ chế tổng ngân sách và giá trị điểm số cho đến các chỉ số giám sát năm 113 của Trung tâm Bảo hiểm Y tế: tỷ lệ lưu lại phòng cấp cứu quá 24 giờ là 3,68%, chăm sóc giảm nhẹ ung thư giai đoạn cuối khoảng 60%, thời gian nằm viện bệnh cấp tính là 7,3 ngày, tỷ lệ chăm sóc ban đầu tại các bệnh viện từ cấp khu vực trở lên là 18,37%, cùng với đánh giá tổng kết năm gồm 10 hạng mục tiến bộ và 8 hạng mục thụt lùi, sử dụng 23 con số để kiểm tra xem hệ thống này hiện đang đứng ở đâu.'
+title: 'Y tế Đài Loan và Bảo hiểm Y tế Quốc gia: Vị trí số một thế giới được duy trì bởi 99,6% trên nền tảng 12,61%'
+description: 'Chương trình Bảo hiểm Y tế Quốc gia (NHI) bắt đầu vận hành vào nửa đêm ngày 1 tháng 3 năm 1995. Tổng giám đốc đầu tiên của Cục Bảo hiểm Y tế Trung ương, ông Diệp Kim Xuyên (Ye Jin-chuan), tự thú nhận rằng "thời gian chuẩn bị thực chất chỉ có ba ngày": hơn 20 triệu thẻ bảo hiểm y tế phải đến một tháng sau khi triển khai mới được sản xuất kịp thời, khiến người dân phải dùng chứng minh thư để vào phòng khám trong ngày đầu tiên. Ba mươi năm sau, hệ thống bảo hiểm đơn nhất với tỷ lệ bao phủ 99,6% này đang đồng thời chịu áp lực từ ba yếu tố: mức phí đóng bảo hiểm 5,17% xuất hiện hai lần, tỷ lệ nghỉ việc của điều dưỡng đạt mức cao nhất trong mười năm qua là 12,61%, và "tổng thu nhập hộ gia đình" - một chỉ số không ai dám chạm tới suốt ba thập kỷ. Bài viết này phân tích từ tổng ngân sách, giá trị điểm đến 23 chỉ số giám sát của Hội đồng Bảo hiểm Y tế, nhằm kiểm tra xem đằng sau vị thế số một thế giới, hệ thống này hiện đang đứng ở đâu.'
 date: 2026-06-04
 category: 'Lifestyle'
 tags:
   [
-    'Bảo hiểm y tế quốc gia',
-    'Hệ thống y tế',
+    'Bảo hiểm Y tế Quốc gia',
+    'Chế độ y tế',
     'Cải cách bảo hiểm y tế',
     'Thiếu hụt điều dưỡng',
     'Ngũ đại giai không',
@@ -55,10 +55,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣醫療與全民健保.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:592d319a9839fc8f'
 sourceBodyHash: 'sha256:dc4852cc6c6703f8'
-translatedAt: '2026-11-19T00:04:10.409949+00:00'
+translatedAt: '2026-12-05T01:59:15.157831+00:00'
 ---
 
 # Y tế và Bảo hiểm Y tế Toàn dân Đài Loan: Đứng đầu thế giới với tỷ lệ bao phủ 99,6% dựa trên mức phí chỉ 12,61%

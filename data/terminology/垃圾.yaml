@@ -6,10 +6,15 @@ display:
   taiwan: 垃圾
   china: 垃圾
 
-notes: ''
+notes: |
+  同字異讀：台灣讀 ㄌㄜˋ ㄙㄜˋ（lèsè），中國讀 ㄌㄚ ㄐㄧ（lājī），見《兩岸常用詞典》。
+  教育部《重編國語辭典》與《國語辭典簡編本》只列 ㄌㄜˋ ㄙㄜˋ，沒有又音。
+  2026-12-04 有讀者在 Threads 提到這個讀音差。審音過程的原文本輪沒查到。
 
 sources:
   - 'fanhuaji-config'
+  - https://www.moedict.tw/c/%E5%9E%83%E5%9C%BE.json
+  - https://dict.revised.moe.edu.tw/dictView.jsp?ID=59361
 
 added: '2026-03-31'
-updated: '2026-09-05'
+updated: '2026-12-05'

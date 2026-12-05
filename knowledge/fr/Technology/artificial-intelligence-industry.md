@@ -1,10 +1,10 @@
 ---
-title: "L'industrie de l'intelligence artificielle (IA)"
-description: "De la fabrication des puces NVIDIA à la création d'un écosystème d'IA, comment Taïwan trouve sa place à l'ère de l'intelligence artificielle"
+title: "Industrie de l'intelligence artificielle (IA)"
+description: "En 2024, les revenus liés à l'IA de TSMC représentent plus de 50 % de son chiffre d'affaires total, et les puces de NVIDIA et AMD sont toutes fabriquées à Taïwan. Cependant, passer du rôle de « fabricant de puces pour autrui » à celui d'« utilisateur d'IA » est un parcours difficile : bien que l'Exécutif ait lancé quatre stratégies majeures (étendre la puissance de calcul, étendre les chaînes et les domaines d'application, attirer les talents et déployer les applications), 70 % des entreprises n'ont pas encore véritablement intégré l'IA. De l'interprétation d'images pathologiques par Cloud Vision au contrôle qualité par IA de Delta Electronics, Taïwan cherche sa place grâce à l'intégration matériel-logiciel et aux applications verticales, tout en faisant face à la guerre des talents et aux tensions technologiques entre la Chine et les États-Unis."
 date: 2026-03-20
 category: 'Technology'
 tags:
-  ['Technologie', 'IA', 'Intelligence Artificielle', 'Industrie technologique']
+  ['Technologie', 'IA', 'Intelligence artificielle', 'Industrie technologique']
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T12:03:21+08:00'
+translatedAt: '2026-12-04T21:20:10.727434+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Grâce à la capacité de TSMC à fabriquer les puces d'IA de NVIDIA, Taïwan occupe une position clé dans la chaîne d'approvisionnement mondiale du matériel d'IA. Après l'explosion de l'IA générative en 2023, Taïwan est passé de la simple « fabrication de puces pour autrui » à une réflexion sur « comment utiliser l'IA ». Le gouvernement promeut quatre stratégies majeures pour l'IA, mais 70 % des entreprises n'ont pas encore franchi le seuil de l'intégration technologique. Taïwan est en pleine transition de la sous-traitance matérielle vers l'innovation dans les applications d'IA.

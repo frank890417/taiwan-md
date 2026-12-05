@@ -1,21 +1,21 @@
 ---
-title: 'Wu Ming-yi: Das verschwundene Taiwan mit Facettenaugen zurückschreiben'
-description: 'Der Sohn eines Schuhladens, der zwischen den Arkaden und Fußgängerbrücken des Zhonghua-Einkaufszentrums aufwuchs, begann mit 29 Jahren mit „Aufzeichnungen über verlorene Schmetterlinge“ das Nature Writing und ist heute Professor für chinesische Literatur an der Nationalen Dong-Hwa-Universität. Er vereint Insekten, Fahrräder, verschwundene Einkaufszentren und die Pazifik-Müllinsel in einem einzigen Facettenauge: Der 2011 erschienene „Magier auf der Fußgängerbrücke“ ließ das bereits abgerissene Zhonghua-Einkaufszentrum auf dem Papier wiederauferstehen, die 2015 veröffentlichte „Geschichte des gestohlenen Fahrrads“ schaffte es mit ihrer englischen Übersetzung 2018 auf die Longlist des International Booker Prize – als erstes Werk eines taiwanischen Autors.'
+title: 'Wu Ming-yi: Mit Facettenaugen das verschwundene Taiwan zurückschreiben'
+description: 'Als jüngster Sohn eines Schuhgeschäfts in der Zhonghua-Mall begann er mit 29 Jahren mit „Die Chronik der Schmetterlinge“ sein naturorientiertes Schreiben und setzte sich selbst eine Frist: Wenn er keinen Erfolg erzielt, gibt er auf. Heute ist er Professor am Institut für Chinesische Literatur der Donghua-Universität und betrachtet Insekten, Fahrräder, die abgerissenen Einkaufszentren und die Müllinsel im Pazifik durch dasselbe Facettenauge. Mit „Der Magier auf der Fußgängerbrücke“ lässt er das Einkaufszentrum auf dem Papier wiederauferstehen; die englische Übersetzung von „Die Diebesjagd nach dem Fahrrad“ wurde 2018 für den International Booker Prize nominiert, womit er der erste taiwanesische Autor war, der die Longlist dieses Preises erreichte.'
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'Taiwan-Literatur',
-    'Nature Writing',
+    'Taiwanische Literatur',
+    'Naturerzählung',
     'Facettenaugen-Mensch',
-    'Die Geschichte des gestohlenen Fahrrads',
+    'Die Diebesjagd nach dem Fahrrad',
     'Der Magier auf der Fußgängerbrücke',
-    'Zhonghua-Einkaufszentrum',
+    'Zhonghua-Mall',
     'International Booker Prize',
     'Shidailun',
     'Hualien',
-    'Nationale Dong-Hwa-Universität',
+    'Donghua-Universität',
     'Ökoliteratur',
   ]
 subcategory: '文學與創作'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T16:34:25.081132+00:00'
+translatedAt: '2026-12-05T03:55:32.938160+00:00'
 ---
 
 # Wu Mingyi: Taiwan mit den „doppelten Augen“ zurückschreiben

@@ -225,7 +225,7 @@ Phong trào Hoa Hướng Dương (太陽花學運), Đảng Sức mạnh Thời 
 
 [^18]: [Chthonic thúc đẩy chiến dịch tham gia của Đài Loan tại Liên Hiệp Quốc trong phỏng vấn với NPR](https://www.taipeitimes.com/News/taiwan/archives/2007/08/09/2003373320) — Báo cáp của Thời Báo Đài Bắc năm 2007, tổng hợp cách Chthonic giải thích bằng tiếng Anh cho khán giả Mỹ trong thời gian biểu diễn tại Ozzfest, về sự cản trở trong tham gia quốc tế của Đài Loan và bản nhạc 'UNlimited Taiwan'.
 
-[^19]: [Bài hát mới của Chthonic 'Bảo vệ Tổ quốc' lấy cảm hứng từ gia đình nạn nhân khóc khuất chính trị](https://www.cna.com.tw/news/amov/202303010226.aspx) — Báo cáp của Cục Tin Đài Loan năm 2023, ghi lại nguồn cảm hứng của bài hát 'Bảo vệ Tổ quốc', gia đình nạn nhân thời kỳ Bão hòa Trắng và ký ức của gia đình Trường Hà, bổ sung cách các tác phẩm của Chthonic trong những năm gần đây duy trì chủ đề ký ức lịch sử.
+[^19]: [Bài hát mới của Chthonic 'Bảo vệ Tổ quốc' lấy cảm hứng từ gia đình nạn nhân khóc khuất chính trị](https://www.cna.com.tw/news/amov/202303010226.aspx) — Báo cáp của Cục Tin Đài Loan năm 2023, ghi lại nguồn cảm hứng của bài hát 'Bảo vệ Tổ quốc', gia đình nạn nhân thời kỳ Khủng bố Trắng và ký ức của gia đình Trường Hà, bổ sung cách các tác phẩm của Chthonic trong những năm gần đây duy trì chủ đề ký ức lịch sử.
 
 ## Tài liệu tham khảo
 

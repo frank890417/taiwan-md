@@ -1,17 +1,17 @@
 ---
-title: '타이완 민가 운동'
-description: "'자신의 노래를 부르다'에서 화어 음악계를 변화시키기까지—1970년대 젊은이들의 문화 혁명"
+title: '대만 민요 운동'
+description: '1976년 12월 3일 담강(淡江) 콘서트에서 이쌍택이 코카콜라 병을 던지며 "우리는 왜 서양 노래를 불러야 하는가"라고 질문하며 10년에 걸친 음악 운동의 서막을 알렸습니다. 양현의 《향수사운》, 호덕부의 원주민 고조(古調)부터 금운상과 민요풍 경연 대회를 통해 탄생한 제위, 채금, 엽가수, 이건복 세대에 이르기까지 《용의 전인》, 《올리브 나무》 등의 곡이 중화권 전역에 퍼졌습니다. 운동이 막을 내린 후에도 ''우리 자신의 노래를 부르자''는 정신은 나대우, 진기정, 장현으로 이어지며 계속되었습니다.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    '민가운동',
-    '캠퍼스민가',
+    '민요 운동',
+    '캠퍼스 민요',
     '금운상',
-    '리쌍쩌',
-    '양셴',
-    '후더푸',
-    '자신의노래를부르다',
+    '이쌍택',
+    '양현',
+    '호덕부',
+    '우리 자신의 노래를 부르자',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:34:26.541991+00:00'
+translatedAt: '2026-12-04T20:49:36.978333+00:00'
 ---
 
 # 타이완 민가 운동

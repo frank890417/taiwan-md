@@ -1,25 +1,25 @@
 ---
-title: "Yeh Ting-Hao : l'artiste audiovisuel qui forçait la technologie à produire des accidents par des usages « incorrects » et qui, à 43 ans, a laissé tout un écosystème"
-description: "Né à Taoyuan en 1981, formé en animation numérique au département d'arts appliqués de l'Université catholique Fu Jen puis à l'Institut d'art et technologie de l'Université nationale des arts de Taipei, ses amis l'appelaient PUTA. Depuis sa participation à la fondation du Lacking Sound Festival en 2007, la formation du duo audiovisuel HH avec Yao Chung-Han en 2013, la coanimation de TouchDesignerTW en 2017, puis la reprise de Fluid Noise en 2018, il a toujours poursuivi une même tâche : démonter les outils pour les rendre accessibles à davantage de personnes. Mort prématurément le 12 novembre 2024 à l'âge de 43 ans, il n'a pas laissé une simple liste d'œuvres personnelles, mais tout l'écosystème de l'art audiovisuel taïwanais."
+title: "Yeh Ting-Hao : l'artiste audiovisuel qui utilise la technologie de manière « incorrecte » pour provoquer l'imprévu, laissant un héritage écologique à l'âge de 43 ans"
+description: "Né à Taoyuan en 1981, diplômé en animation informatique à l'Université Fu Jen et titulaire d'un master au département des arts technologiques de l'Université des Arts de Taipei, ses amis l'appellent PUTA. En 2007, il participe à la création du festival Lost Voice et en devient le directeur l'année suivante ; en 2013, il forme le duo audiovisuel HH avec Yao Chung-han ; en 2017, il publie l'album Techno « remotion » réalisé avec des tubes fluorescents et fonde la communauté chinoise de TouchDesigner avec Chen Pin-chen ; en 2018, il reprend Fluid Noise pour en faire une plateforme de promotion cultivant la nouvelle génération de créateurs. Décédé prématurément le 12 novembre 2024 à l'âge de 43 ans, il ne laisse pas seulement une liste d'œuvres personnelles, mais toute une infrastructure pour l'art audiovisuel à Taïwan."
 date: 2026-05-22
 category: 'Art'
 tags:
   [
-    'art sonore',
-    'art audiovisuel',
-    'art des nouveaux médias',
-    'art contemporain',
+    'Art sonore',
+    'Art audiovisuel',
+    'Nouveaux médias',
+    'Art contemporain',
     'Yeh Ting-Hao',
     'PUTA',
     'Yeh Ting-Hao',
-    'Lacking Sound Festival',
+    'Lost Voice Festival',
     'HH',
-    'Yao Chung-Han',
+    'Yao Chung-han',
     'Fluid Noise',
     'Fluid Noise',
     'TouchDesignerTW',
-    'art technologique',
-    'audiovisuel',
+    'Art technologique',
+    'Audio-Visual',
   ]
 subcategory: '聲音與新媒體藝術'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ imageSource: 'https://www.youtube.com/watch?v=_-L_wAYDmBs'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/葉廷皓.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:a5453a6f1dbec222'
 sourceBodyHash: 'sha256:8bfc60cfb32ca5a1'
-translatedAt: '2026-09-21T13:43:35.094280+00:00'
+translatedAt: '2026-12-05T02:16:39.016533+00:00'
 ---
 
 ## Yeh Ting-Hao : l'artiste audiovisuel qui forçait la technologie à produire des accidents par des usages « incorrects » et qui, à 43 ans, a laissé tout un écosystème

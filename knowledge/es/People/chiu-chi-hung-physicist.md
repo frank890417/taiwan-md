@@ -1,8 +1,7 @@
 ---
-title: 'Chiu Chi-hung: surgiendo del fracaso de la Web 2.0, reconfigurando el ecosistema publicitario digital de Taiwán con mentalidad de ingeniero'
-description: 'Chiu Chi-hung, doctor en ingeniería informática de la Universidad Nacional Chiao Tung, extrajo lecciones del fracaso del sitio Web 2.0 funP y fundó cacaFly (Shengyang Technology) en 2009. Con mentalidad de ingeniero, introdujo datos y tecnología en la industria publicitaria, convirtiéndose en un gigante de representación publicitaria en Taiwán para plataformas internacionales como Facebook y Google; al mismo tiempo, a través de sus roles como miembro del comité de decisión de New Power Party, asesor municipal del Gobierno de la Ciudad de Taiwán y presidente de la DMA, ha impulsado continuamente la innovación y la regulación de la industria publicitaria digital taiwanesa.'
+title: 'Chiu Chi-hung: Resurgiendo del fracaso de la Web 2.0, remodelando el ecosistema publicitario digital de Taiwán con mentalidad de ingeniero'
+description: 'Tras recuperarse de un fracaso en la era Web 2.0 que le costó casi NT$20 millones, ha transformado la industria de la publicidad digital en Taiwán utilizando su mentalidad de ingeniero. Doctor en Ciencias de la Computación por la Universidad de Ciencia y Tecnología de Taiwán, fundó el sitio de redes sociales funP en 2006; tras tres años y una inversión perdida de casi NT$20 millones, se reinventó en 2009 fundando cacaFly. En 2011, se convirtió en la agencia publicitaria oficial de Facebook en Taiwán y ha obtenido sucesivamente representaciones de plataformas internacionales como Google, LINE, Microsoft y Spotify, estableciendo submarcas como adHub y TenMax. Ha servido como asesor municipal del Gobierno de la Ciudad de Taipei, se postuló como delegado de New Power Party y, como presidente de la DMA, ha promovido temas como la ciberseguridad y la lucha contra el fraude. Recientemente, se ha enfocado en el marketing con IA y las redes de medios minoristas (RMN).'
 date: 2026-04-26
-author: 'Taiwan.md Contributors'
 category: 'People'
 tags:
   [
@@ -15,17 +14,19 @@ tags:
     'marketing con inteligencia artificial',
     'RMN',
   ]
-readingTime: 25
+subcategory: '科技與企業'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-05-01T20:54:23+08:00'
-featured: false
+translatedAt: '2026-12-04T19:47:56.929573+00:00'
 ---
 
 > **Resumen en 30 segundos**: Chiu Chi-hung, doctor en ingeniería informática de la Universidad Nacional Chiao Tung, apodado «Hipopótamo». Desde joven mostró un profundo interés por la programación de software; en la secundaria obtuvo el tercer lugar en la Exposición Nacional de Ciencias y fue admitido en el Departamento de Ingeniería Informática de la Universidad Nacional Chiao Tung mediante selección especial por «talento excepcional» [^4]. En 2006, influido por la ola de la Web 2.0, cofundó el sitio de redes sociales funP (Tuī Tuī Wáng), que, pese a su momento de gloria, fracasó en 2007 por un modelo de negocio poco claro, quemando casi veinte millones de dólares taiwaneses en tres años [^8] [^10]. En 2009, resurgió de las ruinas y fundó cacaFly (Shengyang Technology), comenzando como agente publicitario general de Facebook en Taiwán, para luego obtener la representación de Google, LINE, Microsoft, Spotify y otras plataformas internacionales, y establecer submarcas como adHub, TenMax y BeingDigital, construyendo el ecosistema de publicidad digital local más completo de Taiwán [^9] [^11]. Más allá de sus logros empresariales, Chiu Chi-hung también se involucró activamente en la política: fue asesor municipal del Gobierno de la Ciudad de Taiwán y en 2019 se postuló como miembro del comité de decisión de New Power Party, intentando transformar la política con el pensamiento tecnológico de un «jefe de izquierda» [^20] [^21]. En los últimos años, se ha centrado activamente en el marketing con inteligencia artificial (IA) y las redes de medios minoristas (RMN), liderando continuamente la transformación de la industria MarTech en Taiwán [^1] [^2] [^3].

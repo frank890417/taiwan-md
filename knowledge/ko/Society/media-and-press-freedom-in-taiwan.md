@@ -1,9 +1,9 @@
 ---
-title: '타이완 미디어와 언론 자유'
-description: '당국 통제에서 미디어 전성시대까지: 타이완 언론 자유의 민주화 과정과 디지털 전환 과제'
+title: '대만 미디어와 언론 자유'
+description: '1951년부터 새로운 신문 면허 발급을 중단한 신문 금지령, 구 3대 방송사의 TV 독점은 계엄 시기 대만 언론의 기점이었다. 1988년 1월 1일 신문 금지령이 해제되고, 1993년 케이블 TV가 개방되었으며, 민시(民視)와 공공 텔레비전(公共電視台)이 차례로 개국해, 10년 사이에 언론 불모지에서 채널 정글로 변모했다. 2010년대 《보도자(報導者)》 등 인터넷 네이티브 미디어가 부상했고, 2018년 대만 팩트체크 센터가 설립되었다. 국경없는기자회 세계 언론 자유 지수에서 대만은 2026년 180개 국가 및 지역 중 28위를 기록했다.'
 date: 2026-03-18
 category: 'Society'
-tags: ['미디어', '언론자유', '민주화', '디지털전환', '미디어리터러시']
+tags: ['미디어', '언론 자유', '민주화', '디지털 전환', '미디어 리터러시']
 subcategory: '媒體與言論'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-04T20:51:35.113915+00:00'
 ---
 
 # 타이완 미디어와 언론 자유

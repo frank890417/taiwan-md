@@ -1,16 +1,16 @@
 ---
-title: 'Centro Espacial Nacional: Tras treinta y dos años, un centro espacial para una nación que aún no tiene nombre'
-description: "En 1991 se llamaba la 'Oficina de Preparación', sin nombre, sin cohetes ni tierra propia. Treinta y dos años después, puso a Taiwán en el mapa; ahora, el centro de control en Hsinchu monitorea los latidos de nueve satélites las 24 horas del día; durante el terremoto de Taitung el 3 de abril, reconfiguró la misión seis minutos después y realizó imágenes durante tres horas. Está completando la última pieza: un cohete propio en órbita y una misión lunar ya aprobada que despegará a más tardar en 2028."
+title: 'Centro Nacional de Operaciones Espaciales: treinta y dos años para completar una agencia espacial para un país que aún no terminaba de definir su nombre'
+description: 'Cuando se fundó en 1991, era solo la "Oficina Preparatoria del Programa Espacial Nacional", sin siquiera un nombre oficial. Treinta y dos años después, se transformó en una entidad jurídica administrativa, y su nombre en inglés cambió de NSPO a TASA, incluyendo por primera vez la palabra Taiwan en su denominación. Hoy, el centro de control de Hsinchu rastrea nueve satélites en órbita las 24 horas del día; tras el terremoto de Hualien el 3 de abril, reinició la misión del satélite FuSat-5 en seis minutos y obtuvo imágenes en tres horas. Durante treinta años, siempre dijo que se dedicaba a observar el clima, hasta que con el FuSat-8 admitió que también observa movimientos militares; su última pieza pendiente es un cohete de inserción orbital propio para la década de 2030, junto con una misión lunar prevista para 2028 como pronto.'
 date: 2026-06-04
 category: 'Technology'
 tags:
   [
-    'Centro Espacial Nacional',
+    'Centro Nacional de Operaciones Espaciales',
     'TASA',
-    'Tecnología espacial',
-    'Wu Zongxin',
-    'Fuwei',
-    'Soberanía espacial',
+    'tecnología espacial',
+    'Wu Tsung-hsin',
+    'satélite FuSat',
+    'soberanía espacial',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Visual oficial del sistema de satélites ópticos Fuwei VIII del Centro Espacial Nacional'
+imageAlt: 'Visual oficial del sistema del satélite de teledetección óptica FuSat-8 del Centro Nacional de Operaciones Espaciales'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-06T04:55:52.816905+00:00'
+translatedAt: '2026-12-04T18:05:22.335946+00:00'
 ---
 
 En el videoclip de 〈頑固〉 de Mayday en 2016, hay un hombre de mediana edad construyendo cohetes en una tierra baldía. Es tratado como un loco soñador y, al final, vuela hacia el cielo con un cohete hecho por él mismo. La mayoría de los taiwaneses conocieron a Wu Zongxin por primera vez no a través de ninguna institución nacional, sino a través de este videoclip: ese tío del cohete [^1].

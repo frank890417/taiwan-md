@@ -1,11 +1,11 @@
 ---
-title: 'Elephant Gym : un trio taïwanais sans chanteur mais dont on entend la chanson'
-description: "Des groupes étudiants des clubs de musique du lycée affilié à l'Université normale nationale de Taïwan et du lycée féminin de Kaohsiung jusqu'aux scènes du Fuji Rock, Camp Flog Gnaw et ArcTangent, Elephant Gym a mis 13 ans pour faire entendre au monde une voix taïwanaise sans chanteur principal. Après avoir remporté le prix du jury des Golden Melody Awards en 2024, ils ont annoncé une pause de longue durée ; le documentaire sorti simultanément « Plus réel que les rêves » révèle leur quasi-dissolution à la veille de leur tournée 2023."
+title: 'Elephant Gym : le trio taïwanais dont on entend la musique sans paroles'
+description: "Lors de leur passage sur la scène principale du Fuji Rock au Japon, les trois ou quatre mille spectateurs n'ont entendu aucune parole du début à la fin. Ce n'était pas un incident technique, car Elephant Gym n'a tout simplement pas de chanteur. Formé en février 2012 à Kaohsiung, le groupe se compose de Chang Kai-xiang à la guitare, de sa sœur Chang Kai-ting plaçant la basse au cœur de la mélodie, et du batteur Tu Chia-chin. En 13 ans, ils ont joué au Camp Flog Gnaw, se sont présentés trois fois au SXSW, ont participé au festival britannique ArcTangent et ont signé avec le label indie américain Topshelf. Après avoir remporté le Prix du Jury aux Golden Melody Awards en 2024, le groupe a annoncé une longue pause, tandis que le documentaire « Plus réel qu'un rêve » révèle les coulisses de leur dissolution imminente juste avant leur tournée."
 date: 2026-06-18
 category: 'Music'
 tags:
   [
-    'groupe',
+    'groupe de musique',
     'math rock',
     'instrumental',
     'Kaohsiung',
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:41:02.307655+00:00'
+translatedAt: '2026-12-05T02:23:43.449273+00:00'
 ---
 
 # Elephant Gym : le trio taïwanais dont on entend la chanson sans que personne ne chante

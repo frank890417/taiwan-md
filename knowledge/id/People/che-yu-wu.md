@@ -1,21 +1,21 @@
 ---
-title: 'Wu Che-Yu: Pembuat jam yang mendekati jiwa dengan 0 dan 1, dari mesin pinball ke dinding putih Venesia'
-description: "Seorang anak Taiwan yang terobsesi dengan sistem, memulai dari mesin pinball, animasi Flash, hingga simulator biologis, dan mencapai pameran tunggal di Biennale Venedig, Art Blocks, dan Taipei 101. Di tengah perjalanan, ia melewati NFT bernilai ratusan juta, kehancuran FTX dalam semalam, dan memulai kembali dengan absurditas Camus. Ia menyebut dirinya 'pembuat jam kuno', bersikeras untuk merancang mekanisme itu sendiri di era banjir AI, dan mendedikasikan sebagian waktu untuk menulis Markdown, meninggalkan SSOT sejati bagi Taiwan di era AI."
+title: 'Wu Che-Yu: Dari Meja Pinball ke Dinding Putih Venesia, Perakit Jam yang Mendekati Jiwa dengan 0 dan 1'
+description: 'Seniman media baru yang mengaku dirinya "perakit jam kuno", lahir di Taipei pada 1995, lulus dari Departemen Elektro Universitas Yang Ming Chiao Tung, Magister Media Digital Terpadu dari Universitas New York. Pada 2021 menjadi salah satu seniman Taiwan pertama yang naik ke Art Blocks, pada usia 26 tahun aset melebihi NT$100 juta dan muncul di majalah Global Views Monthly; pada 2022 kebangkrutan FTX membuat asetnya nol dalam semalam, ia berkata "Saya sebenarnya beruntung peristiwa itu terjadi". Pada 2023 menggelar pameran solo "Rumus Semesta" di Taipei 101, pada 2024 membawa "Ikan Jiwa" ke unit Personal Structures Biennale Venesia ke-60; pada 2026 memulai basis pengetahuan open source Taiwan.md, meninggalkan SSOT (Single Source of Truth) untuk kedaulatan pengetahuan Taiwan di era AI.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'seni media baru',
-    'seni generatif',
-    'karya pemrograman',
+    'Seni Media Baru',
+    'Seni Generatif',
+    'Koding Kreatif',
     'NFT',
-    'pendidikan',
+    'Pendidikan',
     'Wu Che-Yu',
     'Che-Yu Wu',
     'Taiwan.md',
-    'rumus semesta',
-    'ikan jiwa',
-    'biennale venedig',
+    'Rumus Semesta',
+    'Ikan Jiwa',
+    'Biennale Venesia',
   ]
 subcategory: '新媒體藝術'
 author: 'Taiwan.md Contributors'
@@ -324,10 +324,10 @@ lifeTree:
           note: '中間路徑：自己彈、給朋友聽，不上傳。但「讓陌生人聽」這個邊界沒被跨過，二十年的沉默就還在那裡。'
       sources: ['^34', '^36']
 translatedFrom: 'People/吳哲宇.md'
-sourceCommitSha: '22108ed2'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:0e292f506d0cb8f2'
 sourceBodyHash: 'sha256:d5006d749a563353'
-translatedAt: '2026-09-23T21:53:43.203898+00:00'
+translatedAt: '2026-12-05T00:20:05.898225+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Wu Zheyu (lahir di Taipei pada tahun 1995), adalah seorang seniman media baru, pembuat kode, dan pendidik. Ia lulus dari Departemen Teknik Universitas Nasional Yang Ming Chiao Tung dan meraih gelar Magister Media Digital Terintegrasi dari Universitas New York. Pada tahun 2021, ia menjadi salah satu seniman Taiwan pertama yang tampil di Art Blocks; _Far-View Magazine_ menampilkan kisah sampulnya tentang "mencapai kekayaan seratus juta pada usia 26 tahun"; setahun kemudian, setelah kehancuran FTX dan kembali ke nol, ia mengatakan dalam wawancara bahwa "ia sebenarnya bersyukur kejadian itu terjadi." Pada tahun 2023, ia mengadakan pameran tunggal 《Rumus Segala Sesuatu》 di Taipei 101, dan pada tahun 2024, ia berpartisipasi dalam bagian Personal Structures pada Biennale Venesia ke-60. Ia menyebut dirinya "pembuat jam kuno," dan pada Maret 2026, ia meluncurkan proyek sumber terbuka Taiwan.md untuk meninggalkan SSOT kedaulatan pengetahuan Taiwan di era AI; postingan Facebook tentang eksperimen simbiosis Muse AI pada bulan yang sama mendapatkan lebih dari enam ribu suka. Ia mendekatkan jiwa dengan 0 dan 1, yang selamanya tidak dapat tumpang tindih, tetapi proses pendekatan itu sendiri adalah karyanya.

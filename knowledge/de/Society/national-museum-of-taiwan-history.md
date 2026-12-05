@@ -1,15 +1,15 @@
 ---
-title: 'Nationale Republik China (Taiwan) Historisches Museum: Achte Dauerausstellung heißt „Du bist auch ein Geschichtenersteller“'
-description: '2011 eröffnetes Nationales Republik China (Taiwan) Historisches Museum, regelmäßige Ausstellung achte Halle heißt „Du bist auch ein Geschichtenersteller“. Staatliche Einrichtung dritter Kategorie veröffentlicht 140.000 Museumsgegenstände unter „Government Data Open License 1.0“. Direktor Zhang Longzhi positioniert das Museum als „plattformbasierte Mitmachinitiative für alle“. Wenn diese staatliche Institution auf die gemeinschaftsgestützte Open-Source-Wissensdatenbank der KI-Ära trifft, entsteht eine zweite Form der Ausstellung des kollektiven Gedächtnisses.'
+title: 'Nationalmuseum für Taiwan-Geschichte: achter Ausstellungsbereich heißt „Du schreibst auch Geschichte“'
+description: 'Das Nationalmuseum für Taiwan-Geschichte, dessen Planung 1992 von Lee Teng-hui und Lien Chan angeordnet wurde und das erst am 29. Oktober 2011 eröffnet wurde, befindet sich im Annan-Bezirk von Tainan und setzt die 1990 von Cao Yong-he vorgeschlagene inselgeschichtliche Perspektive Taiwans in eine physische Ausstellung um. Die Dauerausstellung führt durch acht Ausstellungsbereiche – von der Ankunft der Austronesier bis hin zum achten Ausstellungsbereich „Du schreibst auch Geschichte“. 140.000 Sammlungsobjekte werden unter der Open Government Data Lizenz 1.0 veröffentlicht, die kommerzielle Nutzung und Derivate erlaubt. Museumsdirektor Chang Lung-chih positioniert das Museum zudem als „Aktionsplattform für gemeinsames Schreiben und Gestalten aller Bürger“.'
 date: 2026-05-11
 category: 'Society'
 tags:
   [
     'Museum',
-    'taiwanesische Inselgeschichte',
-    'Open Data',
+    'Inselgeschichtliche Perspektive Taiwans',
+    'Offene Daten',
     'kollektives Gedächtnis',
-    'Zhang Longzhi',
+    'Chang Lung-chih',
   ]
 subcategory: '文化機構'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-05T04:00:09.497557+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am 29. Oktober 2011 eröffnete das nach 13 Jahren Planung eröffnete Nationales Republik China (Taiwan) Historisches Museum im Bezirk Annan in Tainan. Es baute Cao Yonghe 1990 vorgeschlagenen „taiwanische Inselgeschichte“-Ansatz in physische Ausstellung um: Die Dauerausstellung „Menschen und Land — Die Geschichte Taiwans“ in acht Hallen, von der Ankunft der Austronesischen Sprachen bis zur Gegenwart „Du bist auch ein Geschichtenersteller“. Das Museum veröffentlichte 140.000 Gegenstände unter der „Government Data Open License 1.0“ (entspricht CC BY 4.0). Nach der Aufwertung zum dritten Kategorieorgan in 2021 positionierte Direktor Zhang Longzhi das Museum als „plattformbasierte Mitmachinitiative für alle“[^13]。Wenn diese staatliche Institution auf die gemeinschaftsgestützte Open-Source-Wissensdatenbank der KI-Ära trifft, entsteht eine zweite Form der Ausstellung des kollektiven Gedächtnisses。

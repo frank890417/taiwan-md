@@ -118,7 +118,7 @@ Vì vậy, năm 1988 không đưa Đài Loan trực tiếp vào ánh sáng. Nó 
 ## Tài liệu tham khảo mở rộng
 
 - [Thời gian thi đấu](/vi/history/martial-law-era) — Nền tảng chính trị và pháp lý mà lệnh cấm báo dựa trên.
-- [Kỷ niệm trắng của Đài Loan](/vi/history/taiwan-white-terror) — Cách mà xuất bản, tư tưởng và các vụ án chính trị liên quan đến nhau.
+- [Khủng bố Trắng ở Đài Loan](/vi/history/taiwan-white-terror) — Cách mà xuất bản, tư tưởng và các vụ án chính trị liên quan đến nhau.
 - [Truyền thông và tự do báo chí của Đài Loan](/vi/society/media-and-press-freedom-in-taiwan) — Cấu trúc truyền thông và thách thức hiện đại sau khi dỡ bỏ lệnh cấm báo.
 
 ## Tài liệu tham khảo

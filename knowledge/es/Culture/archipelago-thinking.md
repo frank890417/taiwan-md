@@ -1,15 +1,15 @@
 ---
-title: 'Pensamiento archipelágico: devolver Taiwán al mapa del mundo malayo'
-description: 'Taiwán no es una isla aislada en la periferia china; también es el extremo nororiental del mundo malayo, la patria originaria de la familia lingüística austronesia y el punto de partida de la expansión por el Pacífico. Si giras el mapa 30 grados hacia el sur, verás otro sistema de coordenadas plenamente válido, pero omitido.'
+title: 'Pensamiento de archipiélago: situando a Taiwán en el mapa del mundo malayo'
+description: 'Si giramos el mapa de Taiwán 30 grados hacia el sur, vemos otro mapa diferente: Taiwán es el extremo noreste del mundo malayo (Nusantara), la cuna lingüística de los 400 millones de personas de las lenguas austronesias y el punto de partida de su expansión por el Pacífico. Hace 3500 años, los colgantes de jade de Fengtian en Hualien ya aparecían en sitios arqueológicos de Filipinas, Vietnam y Tailandia; el lingüista Blust estimó que nueve de las diez grandes ramas austronesias se encuentran en Taiwán; y la lengua Tao de Orchid Island comparte un 60% de similitud con el ivatan de Batanes. Este artículo restaura este mapa que ha sido omitido.'
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
-    'archipiélagos',
-    'familia austronesia',
+    'archipiélago',
+    'austronesios',
     'Nusantara',
-    'historia insular de Taiwán',
-    'pueblos indígenas',
+    'historia de la isla de Taiwán',
+    'indígenas',
     'geografía cultural',
   ]
 subcategory: '文化地理'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-18T19:27:43.196811+00:00'
+translatedAt: '2026-12-05T03:56:07.526119+00:00'
 ---
 
 > **Resumen en 30 segundos:** Al desplegar un mapa de Taiwán, la mayoría ve una pequeña isla en el borde de China continental. Pero si giras el mapa 30 grados en el sentido de las agujas del reloj y te extiendes hacia el sur, verás otro mapa igualmente válido: Taiwán es, al mismo tiempo, el extremo noreste del mundo malayo (Nusantara), la patria lingüística de los 400 millones de personas de las lenguas austronesias y el punto de partida de la expansión por el Pacífico. Un anillo de jade extraído en Fengtian, Hualien, ya aparecía hace 3500 años en yacimientos arqueológicos de las islas Batanes en Filipinas, Luzón, Vietnam y Tailandia. El lingüista Robert Blust dedujo, a partir de la diversidad léxica, que nueve de las diez grandes ramas austronesias se encuentran en Taiwán. Lo que hablan los Yami de Lanyu tiene un sesenta por ciento de similitud con lo que dicen los Ivatan de Batanes. El objetivo de este artículo es completar ese otro mapa omitido para que ambos mapas permitan ver la verdadera Taiwán.

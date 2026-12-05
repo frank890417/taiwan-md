@@ -1,6 +1,6 @@
 ---
 title: 'KI-Industrie'
-description: 'Von der Fertigung von NVIDIA-Chips bis zum Aufbau eines KI-Ökosystems: Wie Taiwan im KI-Zeitalter seine Position findet'
+description: "Im Jahr 2024 machte der KI-bezogene Umsatz von TSMC mehr als 50 % des Gesamtumsatzes aus; die Chips von NVIDIA und AMD stammen allesamt aus taiwanesischer Fertigung. Doch der Weg vom „Chips für andere herstellen“ hin zum „selbst KI nutzen“ ist nicht einfach: Die Regierung hat vier Strategien vorgestellt – Rechenleistung ausbauen, Anwendungsfelder vernetzen, Talente anziehen, Anwendungen demonstrieren –, dennoch haben rund 70 % der Unternehmen KI noch nicht wirklich eingeführt. Von Yunxiangs KI-gestützter pathologischer Bildanalyse bis hin zu Delta Electronics' KI-Qualitätsprüfung sucht Taiwan seine Positionierung durch Hard-Soft-Integration und vertikale Anwendungen, während es gleichzeitig dem Wettbewerb um Talente und dem technologischen Wettstreit zwischen China und den USA ausgesetzt ist."
 date: 2026-03-20
 category: 'Technology'
 tags: ['Technologie', 'KI', 'Künstliche Intelligenz', 'Technologiebranche']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-04T21:26:14.845375+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Taiwan nimmt dank der Fertigung von NVIDIA-KI-Chips durch TSMC eine Schlüsselposition in der globalen KI-Hardware-Lieferkette ein. Nach dem Ausbruch der generativen KI 2023 begann Taiwan, vom „Chips für andere herstellen“ zum „Wie wir KI nutzen“ zu denken. Die Regierung treibt vier KI-Strategien voran, doch sieben von zehn Unternehmen haben die Hürde zur KI-Einführung noch nicht genommen. Taiwan wandelt sich vom Hardware-Auftragsfertiger hin zur KI-Anwendungsinnovation.

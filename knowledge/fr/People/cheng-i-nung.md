@@ -1,6 +1,6 @@
 ---
-title: 'Enno Cheng : Écrire les chansons les plus honnêtes dans la langue la plus étrangère — Sept ans, de son coming out en 2016 à son double prix aux Golden Melody Awards en 2023'
-description: "Créatrice pluridisciplinaire née à Yilan en 1987, elle est la fille du réalisateur Cheng Wen-tang et d'une musicienne chevronnée qui a travaillé dans les bars. Elle a fait ses débuts en 2007 comme actrice principale, scénariste et composatrice de la bande originale de « L'arrière-saison de l'été », recevant une nomination au Golden Horse Awards pour le meilleur nouvel acteur ; son premier album, « Neptune », sorti en 2011, était entièrement composé en mandarin ; elle a fait son coming out sur Facebook en 2016, le même mois qu'elle divorçait de Yang Ta-cheng ; en 2022, elle a publié son premier album entièrement en taïwanais, « Mercury Retrograde », et en 2023, elle a remporté deux prix aux Golden Melody Awards : meilleure chanteuse de taïwanais et meilleur album de taïwanais, laissant derrière elle un discours de remerciement mémorable : « Le taïwanais m'a appris l'humilité »."
+title: 'Enno Cheng : écrire les chansons les plus honnêtes dans la langue la plus étrangère — sept ans de la révélation de son identité en 2016 aux doubles prix Golden Melody en taïwanais en 2023'
+description: "Née en 1987 à Yilan, son père est le réalisateur Cheng Wen-tang, sa mère est une musicienne chevronnée qui a chanté en résidence. En 2007, elle fait ses débuts en tant qu'héroïne, scénariste et compositrice de la musique du film « L'Été de la queue » réalisé par son père, et est nommée pour le Golden Horse Award du meilleur nouvel acteur ; en 2011, son premier album « Neptune » est entièrement composé en mandarin ; en 2016, elle révèle son identité LGBT sur Facebook, et le même mois, elle divorce de son ex-mari Yang Zhengzheng ; en 2022, elle sort son premier album entièrement en taïwanais « Rétrogradation de Mercure », et en 2023, elle remporte les doubles prix Golden Melody de la meilleure chanteuse taïwanaise et du meilleur album taïwanais, laissant dans son discours de remerciement la phrase « Le taïwanais m'a appris à baisser la tête »."
 date: 2026-04-18
 category: 'People'
 tags:
@@ -10,15 +10,15 @@ tags:
     'Enno Cheng',
     'Musique taïwanaise',
     'Golden Melody Awards',
-    'Mercury Retrograde',
-    'Mercury Retrograde',
+    'Rétrogradation de Mercure',
+    'Rétrogradation de Mercure',
     'Cheng Wen-tang',
-    'Tiger Chocolate',
-    'To Uranus',
+    'Chocolat Tigre Féroce',
+    'À Uranus',
     'Neptune',
-    'Yang Ta-cheng',
-    'Fire EX.',
-    "Narration de l'identité",
+    'Yang Zhengzheng',
+    'Extincteur',
+    "Récit d'identité",
     'Musique indépendante',
   ]
 subcategory: '音樂與表演'
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/鄭宜農.md'
 readingTime: 18
 translatedFrom: 'People/鄭宜農.md'
-sourceCommitSha: 'fc0798f30d'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:9978590a40b2bfce'
 sourceBodyHash: 'sha256:2eaa36629936ca3c'
-translatedAt: '2026-11-27T03:28:16.590783+00:00'
+translatedAt: '2026-12-05T04:49:58.515019+00:00'
 ---
 
 > **En 30 secondes :** Enno Cheng est née le 19 mars 1987 à Yilan. Son père est le réalisateur taïwanais Cheng Wen-tang. En 2007, elle fait ses débuts comme actrice, scénariste et compositrice de la bande originale de _Summer's Tail_ (_Les Contes de l'été_), réalisé par son père, et est nommée au 44e Golden Horse Awards dans la catégorie meilleure nouvelle actrice. En 2011, elle sort son premier album solo _Neptune_ (海王星). Le 3 janvier 2016, elle annonce son homosexualité sur Facebook et divorce le même mois de son ex-mari Yang Ta-chien (chanteur principal du groupe Fire EX.). En 2022, elle publie son premier album entièrement en taïwanais, _Mercury Retrograde_ (水逆). Le 1er juillet 2023, aux 34e Golden Melody Awards, elle remporte le double prix de la meilleure chanteuse taïwanaise et du meilleur album taïwanais. Lors d'une interview sur l'album, elle déclare : « J'ai décidé d'utiliser une langue que je ne maîtrise pas si bien, pour me mettre moi-même en difficulté. » — faire de la difficulté créative un vecteur d'honnêteté.

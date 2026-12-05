@@ -1,0 +1,29 @@
+id: 返工
+category: business
+subcategory: 職場與商業
+fork_type: A
+display:
+  taiwan: 重工
+  china: 返工
+etymology:
+  origin: 品質不合格、拉回來重新加工。《兩岸常用詞典》把這個義項標為大陸用語，例句「這項工程沒通過驗收，須返工」。台灣製造業說「重工」：PTT 科技業板 2018 年一篇心得寫「重工(rework)這項工作佔系統廠的工作百分比中，很大的一個比重」，同串有人以為標題在講重工業，也有人解釋「東西拉出來重新換零件」。可見「重工」是工廠行話，不是全民用語。
+  fork_cause: 同一個製造流程概念，兩邊的工廠各自定了名稱。
+usage:
+  taiwan_formal: true
+  taiwan_casual: false
+status: stable
+notes: |
+  只收「重做」這個義項。「返工」另有兩個用法要分開：
+  上班義是粵語（廣州、香港說「返工」＝去上班），屬港澳源，不能寫成普通話滲透；
+  返廠復工義見於報導中國廠區疫後復工的新聞。
+  誠信標註：台灣一般人（非製造業）怎麼說「品質不合要重做」，本輪查不到原文；台語辭典也沒有「返工」詞條。
+pending_verification:
+  question: 台灣非製造業口語怎麼說「品質不合格要重做」？
+  needs: PTT、Dcard 或台灣媒體在工程、裝潢、交件語境的原文用例。
+  opened: '2026-12-05'
+sources:
+  - https://www.moedict.tw/~%E8%BF%94%E5%B7%A5.json
+  - https://www.ptt.cc/bbs/Tech_Job/M.1524906646.A.930.html
+  - https://www.ptt.cc/bbs/Tech_Job/M.1581951035.A.174.html
+added: '2026-12-05'
+updated: '2026-12-05'

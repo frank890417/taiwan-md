@@ -1,14 +1,14 @@
 ---
-title: 'Boletim Eleitoral: O padrão de equidade distribuído pelo Estado, o divisor de águas para a propaganda eleitoral paga pelos candidatos'
-description: 'Aquele grosso boletim que todo eleitor recebe antes de votar é o resultado de uma evolução de design acumulada desde 1980. A lógica de divisão entre a distribuição estatal e o pagamento pelos candidatos separa o que "o candidato quer dizer" da influência dos anunciantes, sendo a parte mais barata e mais ignorada da infraestrutura democrática de Taiwan.'
+title: 'Boletim Eleitoral: O padrão de equidade fornecido pelo Estado e a distinção dos materiais de campanha financiados pelos candidatos'
+description: 'De acordo com o Artigo 47 da Lei de Eleição e Revogação de Cargos Públicos, as autoridades eleitorais devem reunir fotos, histórico acadêmico/profissional e propostas políticas dos candidatos para compilar o boletim eleitoral, que é entregue a cada domicílio no distrito eleitoral dois dias antes do dia da votação. Este sistema remonta a 1980, com mais de vinte milhões de cópias impressas em eleições nacionais. O boletim é distribuído pelo Estado e preenchido pelos candidatos; as autoridades eleitorais realizam apenas uma revisão formal, sem julgar o conteúdo das propostas políticas. Já os materiais de campanha são custeados pelos próprios candidatos e estão sujeitos a limites de gastos e regulamentações de doações políticas. O Japão e a Coreia do Sul possuem um modelo semelhante de distribuição estatal, enquanto nos Estados Unidos e no Reino Unido, o processo é gerido por cada estado ou financiado pelos próprios candidatos.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
     'Boletim Eleitoral',
-    'Lei de Eleições e Remoções de Funcionários Públicos',
-    'Comissão Central de Eleições',
-    'Propaganda Eleitoral',
+    'Lei de Eleição e Revogação de Cargos Públicos',
+    'Comissão Eleitoral Central',
+    'Materiais de Campanha',
     'Eleições de 2026',
   ]
 subcategory: '選舉制度'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-07-26T21:33:24+08:00'
+translatedAt: '2026-12-04T19:13:33.298554+00:00'
 ---
 
 Em meados de novembro de 2026, as caixas de correio de todos os eleitores de Taiwan receberão um grosso "Boletim Eleitoral".

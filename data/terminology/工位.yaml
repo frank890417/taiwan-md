@@ -1,0 +1,23 @@
+id: 工位
+category: business
+subcategory: 職場與商業
+fork_type: A
+display:
+  taiwan: 位子 / 座位
+  china: 工位
+etymology:
+  origin: 辦公室裡每個人坐的那張桌子，台灣上班族說「位子」。「工位」隨中國職場內容進來，2025 年 10 月新唐人報導中國年輕人「專門花錢租工位，假裝自己有工作」，PTT 轉貼時推文直接回「都失業了怎麼不拿紙箱去公園 還租位子」。同年 11 月有台灣網友在標題寫「在工位上滑手機」，內文自己又寫「偶爾會直接在位子上玩手機」，同一個人兩種說法並存；推文有人點名「工位 對岸用語」。
+  fork_cause: 中國職場話題（假裝上班、工位文化）在台灣社群流傳，詞跟著話題一起進來。
+usage:
+  taiwan_formal: false
+  taiwan_casual: true
+status: emerging
+notes: |
+  滲透中的詞：台灣網友已有自用，也有人指認。
+  誠信標註：「座位」只在 104 職場文章的搜尋摘要看到，沒有讀到原頁；「位子」有兩處台灣原文。
+  首見時間與中國側一手用例本輪沒查到，中國側目前只有海外中文媒體的報導轉述。
+sources:
+  - https://www.ptt.cc/bbs/Gossiping/M.1763108142.A.1EF.html
+  - https://www.ptt.cc/bbs/Gossiping/M.1792582706.A.E83.html
+added: '2026-12-05'
+updated: '2026-12-05'

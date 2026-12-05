@@ -1,22 +1,22 @@
 ---
-title: 'Bảo tàng Nhân quyền Quốc gia: Những cái tên không được viết trên Bia Nước mắt'
-description: 'Ngày 10 tháng 12 năm 1999, Lý Đăng Huy tự tay khai mạc "Bia Nước mắt" trên Lục Đảo, Bạch Dương viết 28 chữ tả hết đêm dài của mọi bà mẹ khóc, nhưng không viết tên một kẻ gây hại nào. Sáu năm chuẩn bị, năm 2018 khai mạc, năm 2025 ngân sách bị phong tỏa. Một bảo tàng quốc gia được xây để tưởng niệm những gì chính nó đã làm, nhưng 39 năm sau giải tuyên, không một kẻ gây hại nào bị xét xử.'
+title: 'Bảo tàng Nhân quyền Quốc gia: Những cái tên không được khắc trên bia đá lệ rơi'
+description: 'Vào ngày 17 tháng 5 năm 2018, ông Thái Khôn Lâm (Tsai Kun-lin), một nạn nhân chính trị 88 tuổi, đã phát biểu tại lễ khánh thành ở Đảo Lục đảo rằng ông hy vọng một ngày nào đó sẽ biết được ai là kẻ đã sát hại bạn mình. Bảo tàng này do chính nhà nước xây dựng để tưởng niệm những gì chính mình đã làm, trải qua 16 năm chuẩn bị và ba đời tổng thống mới được thành lập; quản lý hai khu di tích kỷ niệm Khủng bố Trắng tại Cảnh Mỹ và Đảo Lục đảo, đồng thời xây dựng cơ sở dữ liệu công lý chuyển đổi với 9.915 hồ sơ về những người bị xét xử. Trong suốt 39 năm kể từ khi dỡ bỏ thiết quân luật, chưa có một kẻ thủ ác nào phải chịu sự phán xét của tư pháp. Vào tháng 1 năm 2025, đa số phe Xanh và Trắng tại Lập pháp viện đã đóng băng 30% chi phí hoạt động của bảo tàng, nhưng sau 107 ngày, toàn bộ số tiền đã được giải tỏa, trở thành trường hợp đầu tiên đối với các bộ ngành trung ương.'
 date: 2026-05-26
 category: 'History'
 tags:
   [
-    'lịch sử',
+    'Lịch sử',
     'Bảo tàng Nhân quyền Quốc gia',
     'Khủng bố Trắng',
     'Cảnh Mỹ',
-    'Lục Đảo',
-    'chuyển đổi công bằng',
-    'Sự kiện Đảo Đẹp',
+    'Đảo Lục đảo',
+    'Công lý chuyển đổi',
+    'Sự kiện Đảo Mỹ Lệ',
     'Sự kiện Thái Nguyên',
-    'Bạch Dương',
-    'Thái Huỳnh Quỳnh',
-    'thiết quân luật',
-    'nhân quyền',
+    'Bách Dương',
+    'Thái Khôn Lâm',
+    'Thiết quân luật',
+    'Nhân quyền',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-11-18T15:51:16.229430+00:00'
+translatedAt: '2026-12-05T02:05:28.274565+00:00'
 ---
 
 # Bảo tàng Nhân quyền Quốc gia: Những cái tên không được viết trên Bia Nước mắt

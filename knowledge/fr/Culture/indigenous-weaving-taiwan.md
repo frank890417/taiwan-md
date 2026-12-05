@@ -1,6 +1,6 @@
 ---
-title: 'La culture du tissage des peuples autochtones de Taïwan : Tisser la mémoire familiale sur le corps'
-description: "Du chanvre de l'ethnie Atayal aux vêtements centennaires des Saisiyat, en passant par la technique de tissage à double armure des Paiwan, comprendre comment le tissage des peuples autochtones de Taïwan relie la vie des femmes, les motifs familiaux, l'identité ethnique, l'ordre rituel et la revitalisation culturelle contemporaine, tout en examinant les responsabilités et les limites des musées, de la transmission au sein des communautés et du système du patrimoine culturel dans la préservation des savoir-faire traditionnels."
+title: 'Culture du tissage des peuples autochtones de Taïwan : tisser la mémoire familiale sur soi'
+description: "Pour le peuple Atayal, chaque étape de la culture du ramie — de la plantation et l'écorçage au filage et à la teinture — exige du temps et de la mémoire. Afin de préparer le grand festival de Pasda pour les tisserandes Saisiyat de Miaoli, des artisanes ont passé trois ans à réapprendre des techniques interrompues et à recréer dix pièces de vêtements en s'inspirant des robes traditionnelles conservées dans les musées depuis près d'un siècle. Le peuple Puyuma utilise le tissage à fils de trame insérés et des motifs en losange pour exprimer l'ordre social, une technique inscrite en 2024 comme artisanat traditionnel du comté de Taitung. De la vie des femmes aux normes gaga, en passant par les collections muséales et la transmission tribale, la question de savoir comment ces tissus sont préservés et qui décide de leur mode de transmission demeure un sujet de réflexion constant."
 date: 2026-08-21
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Peuples autochtones',
     'Tissage',
     'Artisanat traditionnel',
-    'Vêtements',
+    'Vêtements traditionnels',
     'Revitalisation culturelle',
   ]
 subcategory: '族群文化'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:23:37.564645+00:00'
+translatedAt: '2026-12-05T04:55:36.685564+00:00'
 ---
 
 > **En bref en 30 secondes :** Le tissage des peuples autochtones de Taïwan ne consiste pas à ajouter un beau motif sur un tissu, mais à tisser ensemble les matériaux, le corps, la famille et l'ordre local dans la vie. Pour l'ethnie Atayal, le chanvre est un matériau essentiel ; de la culture à l'écorçage, au grattage, au filage, à la teinture et à l'ourdissage, chaque étape nécessite du temps et de la mémoire. Les tisseuses Saisiyat, pour permettre à leur famille de porter les vêtements du rituel _Bastaway_, ont réanalysé les vêtements collectés il y a près d'un siècle dans les musées et ont mis trois ans à réapprendre une technique interrompue. Le tissage traditionnel Paiwan se caractérise par le tissage à double armure, les motifs losanges et l'ordre des vêtements reflétant l'esthétique et les relations sociales du groupe. Ces histoires montrent conjointement que le tissage est à la fois un artisanat, un langage, un lien de parenté, une question de genre, un rituel et un savoir lié à la terre. La revitalisation d'aujourd'hui ne consiste pas seulement à reproduire fidèlement les anciens vêtements, mais à permettre aux communautés de décider à nouveau quelles connaissances transmettre, comment les transmettre et à qui.

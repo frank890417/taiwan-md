@@ -1,15 +1,15 @@
 ---
-title: "La légende d'amour entre Mazu et Da Dao Gong : la prévision météorologique la plus romantique de Taïwan"
-description: "« Le vent de Da Dao Gong, la pluie de Mazu » n'est pas qu'un proverbe météo ; il cache une histoire d'amour et de rancœur entre divinités."
+title: "La légende d'amour de Mazu et Dadaogong : la prévision météorologique la plus romantique de Taïwan"
+description: "Chaque année, le 15e jour du 3e mois lunaire, jour de l'anniversaire de Dadaogong, le vent souffle immanquablement ; le 23e jour du 3e mois, jour de l'anniversaire de Mazu, il pleut immanquablement. Les Taïwanais ont consigné pendant des millénaires cette régularité météorologique dans le dicton « vent de Dadaogong, pluie de Mazu ». La légende populaire raconte qu'il s'agit d'une histoire d'amour et de haine entre ces deux divinités : Dadaogong, sa demande en mariage ayant été refusée, par amour changé en haine, fit tomber une pluie torrentielle le jour de l'anniversaire de Mazu ; Mazu, ne voulant pas être en reste, fit s'envoler son chapeau officiel l'année suivante. Derrière cette guerre millénaire de vent et de pluie se cache en réalité l'observation scientifique de la transition de la mousson du nord-est vers la mousson du sud-ouest, ainsi que la sagesse populaire des ancêtres qui ont intégré les connaissances météorologiques dans leurs croyances."
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
     'Culture taïwanaise',
-    'croyances populaires',
+    'Croyances populaires',
     'Mazu',
     'Baosheng Dadi',
-    'proverbes météorologiques',
+    'Dictons météorologiques',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-08-04T17:39:49+08:00'
+translatedAt: '2026-12-04T21:34:53.016069+00:00'
 ---
 
 > **Aperçu en 30 secondes** : Chaque année, le vent souffle impérativement lors de l'anniversaire de Baosheng Dadi (le 15 du troisième mois lunaire), et la pluie tombe sans faute lors de celui de Mazu (le 23 du même mois). Les Taïwanais utilisent le proverbe « Le vent de Da Dao Gong, la pluie de Mazu » pour enregistrer ces cycles météorologiques millénaires. Cependant, la légende populaire raconte qu'il s'agit de l'histoire d'un amour inachevé entre deux divinités.

@@ -1,16 +1,16 @@
 ---
-title: '국가우주센터: 32년, 아직 이름을 갖추지 못한 나라에 우주청을 마련하다'
-description: "1991년 그것은 '준비처'라 불렸으며, 이름도, 로켓도, 자신의 땅도 없었다. 32년 후 그것은 'Taiwan'을 이름에 되돌려 놓았고, 지금 신추의 관제센터는 24시간 아홉 위성의 심박을 추적하고 있다. 0403 화롄 지진 그날, 그것은 진후 6분 만에 임무를 재설정하고 3시간 만에 영상을 촬영했다. 그것은 마지막 퍼즐 조각인 자체 궤도 진입 로켓과, 이미 승인되어 빠르면 2028년 발사 예정인 달 탐사 임무를 채워가고 있다."
+title: '국가우주센터: 32년의 세월을 들여, 아직 이름조차 다 갖추지 못한 국가를 위해 우주국을 완성하다'
+description: "1991년 설립 당시에는 정식 명칭도 없는 '국가우주계획실 준비처'에 불과했습니다. 32년 후 행정법인으로 개편되면서 영문 명칭이 NSPO에서 TASA로 바뀌었고, 처음으로 명칭에 Taiwan을 포함하게 되었습니다. 오늘날 신주 관제센터는 24시간 내내 궤도상의 위성 9기를 추적하며, 지난 0403 화롄 지진 발생 6분 만에 포푸(福五) 임무를 재설정하고 3시간 만에 영상을 촬영했습니다. 지난 30년 동안 대외적으로는 기상 관측을 한다고 말해왔으나, 포푸(福八) 위성에 이르러서야 군사 활동을 관측하고 있음을 인정했습니다. 마지막 퍼즐 조각은 2030년대의 자체 궤도 진입 로켓과 이르면 2028년에 예정된 달 탐사 임무입니다."
 date: 2026-06-04
 category: 'Technology'
-tags: ['국가우주센터', 'TASA', '우주 기술', '오종신', '복위', '우주 주권']
+tags: ['국가우주센터', 'TASA', '우주 기술', '우종신', '포푸 위성', '우주 주권']
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: '국가우주센터 복위 8호 광학 원격측정 위성 은하 공식 비주얼'
+imageAlt: '국가우주센터 포푸 8호 광학 원격 탐사 위성 성계 공식 비주얼'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -27,10 +27,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-06T16:45:56.095266+00:00'
+translatedAt: '2026-12-04T21:37:48.461932+00:00'
 ---
 
 2016년, 메이데이(五月天)의 〈완고〉 뮤직비디오에는 황무지에서 로켓을 만드는 중년 남자가 등장한다. 그는 백일몽을 꾸는 괴짜 취급을 받다가, 마지막에는 직접 만든 로켓을 등에 메고 하늘로 날아간다. 대다수 타이완인이 우쭝신(吳宗信)을 처음 알게 된 것은 어떤 국가기관을 통해서가 아니라 이 뮤직비디오를 통해서였다. 바로 그 “로켓 아저씨”였다[^1].

@@ -1,15 +1,15 @@
 ---
-title: 'Museum Sejarah Nasional Republik Tiongkok (Taiwan): Pameran Kedelapan Bernama "Anda Juga Penulis Sejarah"'
-description: 'Museum Sejarah Nasional yang dibuka pada tahun 2011, pameran permanen kedelapan berjudul "Anda Juga Penulis Sejarah". Institusi tingkat nasional ini merilis seratus empat puluh ribu koleksi melalui Syarat Lisensi Data Terbuka Pemerintah (versi 1.0), dan direktur Zhang Long-zhi memposisikan museum sebagai "platform kolaboratif seluruh rakyat." Ketika museum tingkat nasional ini bertemu dengan basis pengetahuan sumber terbuka yang didorong oleh komunitas di era AI, memori kolektif mendapatkan bentuk kuratorial kedua.'
+title: 'Museum Sejarah Nasional Taiwan: Zona Pameran Ke-8 Bernama "Kamu Juga Adalah Orang yang Menulis Sejarah"'
+description: 'Pada tahun 1992, Lee Teng-hui dan Lien Chan menginstruksikan pembangunan Museum Sejarah Nasional Taiwan yang baru diresmikan pada 29 Oktober 2011, berlokasi di Distrik Annan, Tainan, mengubah perspektif sejarah pulau Taiwan yang diajukan oleh Cao Yong-he pada tahun 1990 menjadi ruang pameran fisik. Pameran permanen dengan delapan zona pameran dimulai dari kedatangan suku Austronesia hingga zona ke-8 "Kamu Juga Adalah Orang yang Menulis Sejarah", 140.000 koleksi dipublikasikan di bawah "Ketentuan Lisensi Data Terbuka Pemerintah Versi 1.0", memungkinkan penggunaan komersial dan turunan, direktur museum Zhang Rong-zhi memposisikan museum sebagai "platform aksi kolaboratif seluruh rakyat".'
 date: 2026-05-11
 category: 'Society'
 tags:
   [
-    'museum',
-    'pandangan sejarah Taiwan',
-    'data terbuka',
-    'memori kolektif',
-    'Zhang Long-zhi',
+    'Museum',
+    'Perspektif Sejarah Pulau Taiwan',
+    'Data Terbuka',
+    'Memori Kolektif',
+    'Zhang Rong-zhi',
   ]
 subcategory: '文化機構'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-18T00:53:06+08:00'
+translatedAt: '2026-12-05T02:26:11.829531+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada tanggal 29 Oktober 2011, Museum Sejarah Nasional Republik Tiongkok (Taiwan), yang telah disiapkan selama 13 tahun, dibuka di Anan, Tainan. Museum ini mewujudkan "Pandangan Sejarah Taiwan" yang diajukan oleh Tsao Yung-he pada tahun 1990: delapan pameran permanen, dari kedatangan suku Austronesia hingga era kontemporer dengan tema "Anda Juga Penulis Sejarah." Pihak museum merilis seratus empat puluh ribu koleksi melalui Syarat Lisensi Data Terbuka Pemerintah (setara CC BY 4.0). Setelah ditingkatkan menjadi institusi tingkat tiga pada tahun 2021, direktur Zhang Long-zhi memposisikan museum sebagai "platform aksi kolaboratif seluruh rakyat" [^13]. Ketika museum tingkat nasional ini bertemu dengan basis pengetahuan sumber terbuka yang didorong oleh komunitas di era AI, memori kolektif mendapatkan bentuk kuratorial kedua.

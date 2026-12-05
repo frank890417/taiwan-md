@@ -1,15 +1,15 @@
 ---
-title: 'Elephant Gym: The Taiwanese Trio the World Can Hear Without Vocals'
-description: "From student bands in the Hot Music Societies of National Taiwan Normal University Affiliated High School and Kaohsiung Municipal Kaohsiung High School, to the Red Stage at Fuji Rock, Camp Flog Gnaw, and ArcTangent, Elephant Gym spent 13 years making the world hear a vocal-less Taiwanese voice. After winning the Golden Melody Awards Panel Award in 2024, they announced an extended hiatus; the simultaneously released documentary 'More Real Than a Dream' reveals their near-breakup before the 2023 tour."
+title: 'Elephant Gym: The Taiwanese trio with no singer, yet the songs are heard'
+description: "At Japan's Fuji Rock Red Stage, they performed a full set; the audience of three to four thousand heard not a single lyric from start to finish — this wasn't a performance accident, because Elephant Gym has no vocalist to begin with. Formed in February 2012 in Kaohsiung, older brother Chang Kai-hsiang plays guitar, younger sister Chang Kai-ting places the bass in the lead melody role, and bandmate Tu Chia-chin handles drums. Over 13 years they've played Camp Flog Gnaw, appeared at SXSW three times, entered the UK's ArcTangent, and signed with US indie label Topshelf. After winning the Golden Melody Awards Jury Prize in 2024, they announced a long hiatus; the documentary 'More Real Than Dreams' simultaneously revealed the band's near-breakup on the eve of their tour."
 date: 2026-06-18
 category: 'Music'
 tags:
   [
-    'Band',
-    'Math Rock',
+    'band',
+    'math rock',
     'instrumental',
     'Kaohsiung',
-    'International Tour',
+    'international tour',
     'Topshelf',
     'Fuji Rock',
     'SXSW',
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:28:36.405426+00:00'
+translatedAt: '2026-12-05T02:47:51.536169+00:00'
 ---
 
 # Elephant Gym: The Taiwanese Trio You Can Hear Without Anyone Singing

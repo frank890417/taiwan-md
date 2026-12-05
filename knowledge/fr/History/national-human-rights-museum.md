@@ -1,29 +1,33 @@
 ---
-title: 'Musée national des droits humains : les noms absents du monument des larmes'
-description: 'Le 10 décembre 1999, Journée internationale des droits humains, Lee Teng-hui inaugura lui-même, à Green Island, le « monument des larmes ». Bo Yang y grava 28 caractères qui disent les longues nuits de pleurs de toutes les mères, sans inscrire le nom d’un seul auteur des violences. Six ans de préparation, inauguration en 2018, budget gelé en 2025. Dans ce musée qu’un État a lui-même construit pour commémorer ce qu’il a fait, trente-neuf ans après la levée de la loi martiale, aucun auteur n’a été jugé par la justice.'
+title: "Musée national des droits de l'homme : les noms non inscrits sur la stèle des larmes"
+description: "Le 17 mai 2018, lors d'une cérémonie d'inauguration à Green Island, Tsai Kun-lin, une victime politique de 88 ans, a exprimé son espoir de savoir un jour qui avait tué ses amis. Ce musée, construit par l'État pour commémorer ses propres actes, a nécessité 16 ans de préparation et le passage de trois présidents avant d'être établi. Il supervise deux sites commémoratifs de la Terreur blanche, Jingmei et Green Island, et gère une base de données de justice transitionnelle recensant 9 915 cas de personnes condamnées. En 39 ans depuis la levée de la loi martiale, aucun coupable n'a été traduit en justice. En janvier 2025, la majorité bleue et blanche du Yuan législatif a gelé 30 % de son budget de fonctionnement, avant que la totalité ne soit dégelée 107 jours plus tard, faisant de ce cas un précédent parmi les ministères centraux."
 date: 2026-05-26
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
-    'Histoire',
-    'Musée national des droits humains',
+    'histoire',
+    "Musée national des droits de l'homme",
     'Terreur blanche',
     'Jingmei',
     'Green Island',
-    'Justice transitionnelle',
-    'Incident de Formosa',
+    'justice transitionnelle',
+    'Incident de Formose',
     'Incident de Taiyuan',
-    'Bo Yang',
+    'Bai Yang',
     'Tsai Kun-lin',
-    'Loi martiale',
-    'Droits humains',
+    'loi martiale',
+    "droits de l'homme",
   ]
-readingTime: 16
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-26
 lastHumanReview: false
-featured: true
+readingTime: 16
+image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
+imageCredit: '總統府'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
 sporeLinks:
   - id: 93
     platform: 'threads'
@@ -32,14 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-06-16T16:54:51Z'
-image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
-imageCredit: '總統府'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
+translatedAt: '2026-12-05T01:58:58.884903+00:00'
 ---
 
 # Musée national des droits humains : les noms absents du monument des larmes

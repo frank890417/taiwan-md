@@ -1,15 +1,15 @@
 ---
-title: 'Elephant Gym: Das taiwanische Trio ohne Sänger, dessen Musik man überall hört'
-description: "Vom Schülerbands der Kaohsiung Normal University High School und der Kaohsiung Girls' High School bis zu Auftritten auf der Fuji Rock Red Stage, Camp Flog Gnaw und ArcTangent – Elephant Gym brauchte 13 Jahre, um der Welt eine taiwanische Stimme ohne Frontman zu zeigen. Nach dem Gewinn des Golden Melody Award Jury Prize 2024 kündigten sie eine längere Bandpause an; der gleichzeitig veröffentlichte Dokumentarfilm „Realer als Träume“ enthüllt die Auflösungskrise kurz vor der Tournee 2023."
+title: 'Elephant Gym: Das taiwanesische Trio, dessen Musik man hört, ohne dass jemand singt'
+description: 'Sie spielten ein komplettes Set auf der Fuji Rock Main Stage in Japan, doch die drei- bis viertausend Zuschauer vor der Bühne hörten kein einziges Wort – das war kein Auftrittsfehler, denn Elephant Gym hat von Grund auf keinen Sänger. Die 2012 im Februar in Kaohsiung gegründete Band besteht aus dem älteren Bruder Chang Kai-hsiang an der Gitarre, der jüngeren Schwester Chang Kai-ting, die den Bass in den Vordergrund rückt, und dem Junior Tu Chia-chin am Schlagzeug. In den letzten 13 Jahren standen sie auf dem Camp Flog Gnaw, traten dreimal beim SXSW auf, spielten beim britischen ArcTangent und unterzeichneten einen Vertrag mit dem US-Indie-Label Topshelf. Nach dem Gewinn des Jurypreises der Golden Melody Awards im Jahr 2024 kündigten sie eine lange Pause an; der Dokumentarfilm „Realer als ein Traum“ enthüllt gleichzeitig die drohende Auflösung kurz vor ihrer Tournee.'
 date: 2026-06-18
 category: 'Music'
 tags:
   [
     'Band',
     'Math Rock',
-    'instrumental',
+    'Instrumental',
     'Kaohsiung',
-    'internationale Tournee',
+    'Internationale Tournee',
     'Topshelf',
     'Fuji Rock',
     'SXSW',
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:50:54.391161+00:00'
+translatedAt: '2026-12-05T03:10:15.819230+00:00'
 ---
 
 # Elephant Gym: Das taiwanische Trio ohne Sänger, dessen Musik man trotzdem hört

@@ -1,15 +1,15 @@
 ---
-title: 'Budaya Pertenunan Masyarakat Adat Taiwan: Menenun Kenangan Keluarga ke Tubuh Sendiri'
-description: 'Dari rami Atayal, pakaian berusia seratus tahun Saisiyat hingga teknik interlocking Puyuma—pahami cara pertenunan masyarakat adat Taiwan menghubungkan kehidupan perempuan, pola keluarga, identitas etnis, tatanan ritual, dan revitalisasi budaya kontemporer; juga meninjau tanggung jawab dan keterbatasan koleksi museum, transmisi di kampung, dan sistem cagar budaya dalam melestarikan keterampilan tradisional.'
+title: 'Budaya Tenun Masyarakat Asli Taiwan: Menenun Kembali Kenangan Keluarga ke Atas Badan'
+description: "Rami suku Atayal dari penanaman, pengupasan, pemintalan hingga pewarnaan, setiap langkah memerlukan waktu dan kenangan. Perempuan tenun Saisiyat di Miaoli untuk festival besar sepuluh tahun Pas-ta'ai, membandingkan dengan baju panjang yang disimpan di museum sejak hampir seratus tahun lalu, menghabiskan tiga tahun belajar kembali teknik yang sudah terputus, membuat ulang sepuluh potong pakaian. Suku Puyuma dengan tenun sisip dan pola belah ketupat menampilkan tatanan identitas, pada 2024 terdaftar sebagai Kerajinan Tradisional Kabupaten Taitung. Dari kehidupan perempuan, aturan gaga hingga koleksi museum dan warisan desa, bagaimana kain-kain ini disimpan, siapa yang menentukan bagaimana cara mewariskannya, adalah pertanyaan yang terus diajukan."
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'masyarakat adat',
-    'pertenunan',
-    'kerajinan tradisional',
-    'pakaian',
-    'revitalisasi budaya',
+    'Masyarakat Asli',
+    'Tenun',
+    'Kerajinan Tradisional',
+    'Pakaian',
+    'Revitalisasi Budaya',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:10:08.652032+00:00'
+translatedAt: '2026-12-05T04:51:32.315761+00:00'
 ---
 
 > **Ikhtisar 30 detik:** Pertenunan masyarakat adat Taiwan bukan sekadar menambahkan pola indah ke permukaan kain, melainkan menenun bahan, tubuh, keluarga, dan tatanan tempat ke dalam kehidupan sehari-hari. Atayal menggunakan rami sebagai material utama, dari penanaman, pengupasan, pengikisan, pemintal, pencelupan hingga persiapan lusi, setiap langkah membutuhkan waktu dan memori. Penenun Saisiyat, untuk membuat keluarga mengenakan pakaian ritual Pastaai, menganalisis ulang kaus panjang Saisiyat yang dikoleksi museum hampir seratus tahun lalu, dan menghabiskan tiga tahun mempelajari kembali teknik yang telah terputus. Pertenunan Puyuma menampilkan teknik interlocking, pola berlian, dan tatanan identitas pakaian untuk mengekspresikan estetika dan hubungan sosial etnis. Cerita-cerita ini bersama menunjukkan bahwa pertenunan adalah kerajinan sekaligus bahasa, hubungan keluarga, gender, pengetahuan ritual dan tanah. Revitalisasi hari ini bukan hanya membuat pakaian kuno terlihat sama, tetapi membiarkan kampung memutuskan ulang pengetahuan mana yang bisa diteruskan, bagaimana cara meneruskannya, dan untuk siapa.

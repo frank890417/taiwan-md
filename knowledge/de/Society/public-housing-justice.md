@@ -1,12 +1,12 @@
 ---
-title: 'Nationaler Wohnbau und Wohnungsgerechtigkeit: Wem dienen die günstigen Regierungswohnungen am Ende als Vermögensaufzug?'
-description: '1985 kostete ein Ping im Chenggong-Nationalwohnbau NT$67.000 und fand trotzdem keine Käufer; ein alter Dorfvorsteher legte NT$400.000 als Anzahlung zusammen und kaufte. Vierzig Jahre später nähert sich dieselbe Adresse NT$1 Million pro Ping. Der Nationalwohnbau war ursprünglich ein Instrument, um „den Menschen den Kauf einer Wohnung zu ermöglichen“, doch es wurde nie eine Klausel zur Rückführung der Wertsteigerung eingebaut, sodass öffentliche Subventionen letztlich zu privatem Vermögen der Frühkäufer wurden. 2026 setzt Taoyuan diese Klausel nun wieder ein – was einem Eingeständnis des Fehlers beim Nationalwohnbau gleichkommt.'
+title: 'Sozialwohnungen und soziale Wohngerechtigkeit: Wessen Vermögensleiter wird durch den günstigen staatlichen Wohnungsbau letztlich finanziert?'
+description: '1985 waren die Sozialwohnungen in Chenggong noch für 67.000 NT$ pro Ping unverkauft; vierzig Jahre später nähert sich der Durchschnittspreis an derselben Adresse der Millionengrenze pro Ping. Nach der Gesetzgebung im Jahr 1975 baute die Regierung Sozialwohnungen für einkommensschwächere Familien. Ursprünglich gab es einen geschlossenen Kreislauf, bei dem Käufer bestimmte Qualifikationen erfüllen mussten; nach der Gesetzesänderung im Jahr 2002 wurde dieser aufgehoben und die Wohnungen traten offiziell in den freien Markt ein. Der durch öffentliche Subventionen erzeugte Wertzuwachs kam somit allein den frühen Käufern zugute. Im Jahr 2015 wurden die Regelungen abgeschafft und man stellte auf Sozialwohnungen um, die nur vermietet, aber nicht verkauft werden dürfen. Im Mai 2026 wurde in Taoyuan das Gesetz für bezahlbaren Wohnraum in der dritten Lesung verabschiedet, welches die Sperre wieder einführt, wonach ein Weiterverkauf den ursprünglichen Kaufpreis nicht überschreiten darf, während das Innenministerium auf eine Rückkehr zum reinen Mietmodell beharrt.'
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'Nationaler Wohnbau',
-    'Wohnungsgerechtigkeit',
+    'Sozialwohnungen',
+    'Wohngerechtigkeit',
     'Wohnungspolitik',
     'Generationengerechtigkeit',
     'Bezahlbarer Wohnraum',
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-19T04:56:09.761066+00:00'
+translatedAt: '2026-12-05T02:10:13.833694+00:00'
 ---
 
 # Nationalwohnungen und Wohnungsgerechtigkeit: Die billigen Häuser, die der Staat baute, wurden am Ende zu wessen Vermögens-Leiter?

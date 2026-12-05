@@ -1,10 +1,19 @@
 id: waiter
 category: daily
 fork_type: B
+auto_convert: false # 2026-12-05：autoconvert-sweep 命中自家正文 16 處，服務員在台灣也是通用詞
 display:
   taiwan: 服務生
   china: 服務員
-notes: 台灣說「服務生」，中國說「服務員」
+notes: |
+  台灣餐廳裡多說「服務生」，中國多說「服務員」，差在偏好，兩個詞台灣都用。
+  《重編國語辭典》與《兩岸常用詞典》兩個詞都收、都沒標地區；只有「服務員」指機關雜勤人員的義項標「陸」。
+  聯合報 2020 年同一篇報導兩個詞並用。2026-12-04 有讀者在 Threads 說她從小說服務生，提到這頁。
+  fork_type 是否該從 B 改成 F 部分重疊，留下一輪連同整批匯入條目一起看。
 sources:
-- 台灣餐飲業常用術語
+  - 台灣餐飲業常用術語
+  - https://www.moedict.tw/c/%E6%9C%8D%E5%8B%99%E5%93%A1.json
+  - https://www.moedict.tw/a/%E6%9C%8D%E5%8B%99%E7%94%9F.json
+  - https://udn.com/news/story/120913/4554784
 added: '2026-03-30'
+updated: '2026-12-05'

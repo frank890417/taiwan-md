@@ -1,25 +1,22 @@
 {
   "images": [
     {
-      "filename": "mark.svg",
+      "filename": "mark.png",
       "idiom": "universal"
     },
     {
-      "filename": "mark-dark.svg",
-      "idiom": "universal",
       "appearances": [
         {
           "appearance": "luminosity",
           "value": "dark"
         }
-      ]
+      ],
+      "filename": "mark-dark.png",
+      "idiom": "universal"
     }
   ],
   "info": {
     "author": "xcode",
     "version": 1
-  },
-  "properties": {
-    "preserves-vector-representation": true
   }
 }

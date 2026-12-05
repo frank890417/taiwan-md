@@ -1,29 +1,33 @@
 ---
-title: 'Museo Nacional de Derechos Humanos: los nombres que no figuran en el Monumento de las Lágrimas'
-description: 'El Día Internacional de los Derechos Humanos de 1999, Lee Teng-hui inauguró personalmente en la Isla Verde el Monumento de las Lágrimas. Bo Yang escribió 28 caracteres que condensaban el largo llanto nocturno de todas las madres, pero no escribió el nombre de ningún perpetrador. Seis años de preparación, inauguración oficial en 2018, presupuesto congelado en 2025. Un museo construido por el propio Estado para conmemorar lo que el propio Estado hizo: en los 39 años transcurridos desde el levantamiento de la ley marcial, ningún perpetrador ha sido sometido a juicio.'
+title: 'Museo Nacional de los Derechos Humanos: Los nombres no escritos en el Monumento de las Lágrimas'
+description: 'El 17 de mayo de 2018, Tsai Kun-lin, una víctima política de 88 años, expresó durante una ceremonia de inauguración en Green Island su deseo de saber algún día quién mató a sus amigos. Este museo, construido por el propio Estado para conmemorar sus propios actos, tardó 16 años en prepararse y atravesó tres mandatos presidenciales antes de su fundación. Supervisa dos parques conmemorativos del Terror Blanco, Jingmei y Green Island, y ha establecido una base de datos de justicia transicional con 9,915 registros de personas procesadas. En los 39 años transcurridos desde el fin de la ley marcial, ningún perpetrador ha sido juzgado judicialmente. En enero de 2025, la mayoría azul y blanca del Legislativo congeló el 30% de sus gastos operativos, los cuales fueron totalmente desbloqueados 107 días después, siendo el primer caso entre todos los ministerios centrales.'
 date: 2026-05-26
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
-    'historia',
-    'Museo Nacional de Derechos Humanos',
+    'Historia',
+    'Museo Nacional de los Derechos Humanos',
     'Terror Blanco',
     'Jingmei',
-    'Isla Verde',
-    'justicia transicional',
-    'incidente de Formosa',
-    'incidente de Taiyuan',
-    'Bo Yang',
+    'Green Island',
+    'Justicia transicional',
+    'Incidente de la Isla Hermosa',
+    'Incidente de Taiyuan',
+    'Bai Yang',
     'Tsai Kun-lin',
-    'ley marcial',
-    'derechos humanos',
+    'Ley marcial',
+    'Derechos humanos',
   ]
-readingTime: 16
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-26
 lastHumanReview: false
-featured: true
+readingTime: 16
+image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
+imageCredit: '總統府'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
 sporeLinks:
   - id: 93
     platform: 'threads'
@@ -32,14 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-06-16T16:54:57Z'
-image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
-imageCredit: '總統府'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
+translatedAt: '2026-12-05T02:04:57.329893+00:00'
 ---
 
 # Museo Nacional de Derechos Humanos: los nombres que no figuran en el Monumento de las Lágrimas

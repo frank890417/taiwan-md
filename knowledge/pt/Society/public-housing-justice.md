@@ -1,15 +1,15 @@
 ---
-title: 'Habitação nacional e justiça habitacional: as casas baratas do governo acabaram por alimentar a escada rolante de ativos de quem?'
-description: 'Em 1985, a Chenggong Habitação Nacional custava 67 mil por ping e ninguém queria; o velho chefe de bairro juntou 400 mil de entrada para comprar. Quarenta anos depois, o mesmo endereço se aproxima de um milhão por ping. A habitação nacional nasceu para "ajudar o povo a comprar casa", mas nunca instalou a comporta de recuperação da valorização; o subsídio público acabou virando ativo privado dos compradores iniciais. Em 2026, Taoyuan recolocou essa comporta, o que equivale a pedir desculpas pela habitação nacional.'
+title: 'Habitação Social e Justiça Habitacional: Quem realmente se beneficia da valorização dos imóveis subsidiados pelo governo?'
+description: 'Em 1985, o preço por ping do Complexo de Habitação Pública de Chenggong era de NT$67.000 e ainda havia excesso de oferta; quarenta anos depois, a média de preço para o mesmo endereço aproxima-se de NT$1 milhão por ping. Com a legislação de 1975, o governo construiu habitações sociais para famílias de baixa renda, originalmente com restrições que exigiam qualificações específicas para os sucessores. Após a alteração da lei em 2002 que removeu essas restrições, os imóveis entraram formalmente no mercado livre, e toda a valorização gerada pelos subsídios públicos acabou nas mãos dos primeiros compradores. Em 2015, as regulamentações foram revogadas em favor de habitações sociais apenas para aluguel; em maio de 2026, Taoyuan aprovou em terceira leitura a proposta de Habitação Acessível, que reintroduz o controle de não permitir a revenda por um valor superior ao preço original de compra, enquanto o Ministério do Interior defende o retorno ao modelo de apenas aluguel, sem venda.'
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'habitação nacional',
-    'justiça habitacional',
-    'política habitacional',
-    'justiça intergeracional',
-    'habitação acessível',
+    'Habitação Pública',
+    'Justiça Habitacional',
+    'Política Habitacional',
+    'Justiça Geracional',
+    'Habitação Acessível',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-19T04:21:34.888218+00:00'
+translatedAt: '2026-12-05T02:06:06.271527+00:00'
 ---
 
 # Habitação Nacional e justiça habitacional: as casas baratas que o governo construiu, no fim, alimentaram a escada de ativos de quem?

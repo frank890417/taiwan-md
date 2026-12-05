@@ -1,6 +1,6 @@
 ---
-title: 'Xu Zhuoyun: dos dedos escriben el largo río de la historia china, los noventa y cinco años del tío abuelo materno de Wang Leehom'
-description: 'Un historiador que escribió el largo río de la historia china con dos dedos. Nacido en Xiamen en 1930, cruzó a Taiwán con el Gobierno Nacionalista en 1949 y llegó a Pittsburgh en 1970, con una discapacidad física congénita que le obligó a usar silla de ruedas toda su vida, pero con dos dedos que podían ejercer fuerza escribió en el teclado cerca de cuarenta obras. Introdujo los métodos de las ciencias sociales en las aulas de historiografía taiwanesa, rechazó el «centrismo chino», y con «Ríos eternos» escribió la historia china para la era de la gente común; ganador del Premio Tang de Sinología en su sexta edición en 2024, donó la totalidad del premio de NT$50 millones para crear la «Beca Xu-Sun». Antes de fallecer en 2025, dejó la frase: «En el momento de mi último aliento, sigo aprendiendo».'
+title: 'Xu Zhuoyun: Escribiendo el largo río de la historia de China con dos dedos, los noventa y cinco años del tío abuelo de Wang Leehom'
+description: 'Historiador nacido en la isla de Gulangyu, Xiamen, en 1930, que llegó a Taiwán con el gobierno nacionalista en 1949 y se trasladó a Pittsburgh en 1970. Con una discapacidad física congénita, utilizó una silla de ruedas toda su vida y, en su vejez, empleó solo dos dedos funcionales para teclear, revisando su obra ocho veces hasta completar "Jingwei Huaxia". Introdujo los métodos de las ciencias sociales en las aulas de historia de Taiwán y escribió la historia de China desde la perspectiva de la gente común en "Wangu Jianghe", rechazando el eurocentrismo o sinocentrismo. En 2024, recibió el sexto Premio Tang de Sinología y donó la totalidad del premio de NT$50 millones para establecer la Beca Xu-Sun; falleció en Pittsburgh en agosto de 2025 a la edad de 95 años, habiendo dicho en vida: "En el momento de mi último aliento, todavía estaré aprendiendo".'
 date: 2026-05-22
 category: 'People'
 tags:
@@ -10,12 +10,12 @@ tags:
     'historia de China',
     'historia cultural',
     'académico',
-    'Ríos eternos',
+    'Wangu Jianghe',
     'Premio Tang',
     'Universidad de Pittsburgh',
     'Académico de la Academia Sinica',
     'Wang Leehom',
-    'Li Jianfu',
+    'Lee Jianfu',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-03T20:10:59.138066+00:00'
+translatedAt: '2026-12-05T00:19:26.137571+00:00'
 ---
 
 # Hsu Cho-yun: Dos dedos escriben un largo río de historia china, los noventa y cinco años del tío abuelo de Wang Leehom

@@ -1,9 +1,9 @@
 ---
-title: 'La poésie moderne de Taïwan'
-description: "Comment des expérimentations modernistes issues de trois cabinets d'étude ont, par accident, engendré une révolution poétique profondément ancrée dans le terroir"
+title: 'Poésie moderne taïwanaise'
+description: "Le 15 janvier 1956, Ji Xian a déclaré à Taipei que « la poésie moderne est une transplantation horizontale et non une succession verticale ». À partir de ce moment, 102 poètes issus des trois grands cercles littéraires — Modern Poetry Society, Blue Star et Genesis — ont entamé des expérimentations modernistes radicales. Personne n'aurait pu prédire que ce mouvement d'occidentalisation allait, vingt ans plus tard, engendrer par accident la révolution poétique la plus ancrée dans le terroir : le grand débat de 1977 sur la littérature locale (Xiangtu). Wu Sheng est retourné aux champs avec son œuvre « La Terre », tandis que Xiang Yang a construit une théorie de la poésie en taïwanais. Au cœur de cette rébellion la plus radicale, les poètes ont accidentellement découvert l'identité locale la plus profonde."
 date: 2026-03-23
 category: 'Art'
-tags: ['Littérature', 'Poésie', 'Poésie moderne', 'Littérature du terroir']
+tags: ['littérature', 'poésie', 'poésie moderne', 'littérature locale']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-08-04T12:41:09+08:00'
+translatedAt: '2026-12-04T21:22:34.755798+00:00'
 ---
 
 # La poésie moderne de Taïwan : une prophétie locale inattendue

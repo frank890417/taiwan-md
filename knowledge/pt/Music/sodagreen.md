@@ -1,16 +1,16 @@
 ---
-title: 'Sodagreen: eles levaram vinte anos para descobrir que o próprio nome também precisa ir a tribunal'
-description: 'Quatro estudantes no palco do Golden Melody Awards da NCCU em 2001, descobertos por Lin Wei-che no Hohaiyan Rock Festival de 2003, completaram o Projeto Vivaldi percorrendo Pequim e Berlim, foram processados em 2019 e só em 2023 recuperaram seu nome no Taipei Arena — o Sodagreen percorreu vinte anos para aprender: a primeira coisa que uma banda indie de Taiwan deve fazer ao estrear é registrar o nome do grupo.'
+title: 'Sodagreen: Eles levaram vinte anos para descobrir que até o próprio nome seria alvo de um processo judicial'
+description: 'Em 2001, no palco do Prêmio Jinxuan da Universidade Nacional de Chengchi, quatro estudantes conquistaram o prêmio de maior popularidade na categoria de banda com a canção Espreitar; em 2003, durante o Festival de Música de Gongliao, o produtor Lin Wei-che assistiu à apresentação no pequeno palco de rock sob uma onda de calor e disse apenas: "É este grupo". Desde então, a quarta série de projetos de Wawa percorreu Taitung, Londres, Pequim e Berlim, e com o álbum Inverno Inacabado, conquistaram cinco prêmios Golden Melody de uma só vez; no entanto, a partir de 2019, devido a disputas de marca registrada sobre o nome da banda, os seis integrantes separaram as letras do nome para formar Wu Ding Yi e continuaram fazendo música. Somente em 2022, quando Lin Wei-che anunciou que "era hora de deixar para trás", diante de vinte mil espectadores no Taipei Arena em 2023, Wu Qing-feng finalmente voltou a proclamar: "Nós somos o Sodagreen".'
 date: 2026-06-09
 category: 'Music'
 tags:
   [
     'Sodagreen',
-    'Oaeen',
-    'Wu Ching-feng',
-    'música de Taiwan',
-    'direitos autorais',
-    'Projeto Vivaldi',
+    'Wu Ding Yi',
+    'Wu Qing-feng',
+    'Música de Taiwan',
+    'Direitos Autorais',
+    'Projeto Wawa',
     'Lin Wei-che',
   ]
 subcategory: '獨立與搖滾'
@@ -25,501 +25,487 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
 viewpointFormed: true
 translatedFrom: 'Music/蘇打綠.md'
-sourceCommitSha: 'ac048ecf8'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:0b7436a5f5ecebd9'
 sourceBodyHash: 'sha256:343b0b4aed90195f'
-translatedAt: '2026-07-31T09:04:21+08:00'
+translatedAt: '2026-12-04T23:31:38.513677+00:00'
 ---
 
-# Sodagreen: eles levaram vinte anos para descobrir que o próprio nome também precisa ir a tribunal
+# Sodagreen: Eles levaram vinte anos para descobrir que até o próprio nome exigiria um processo judicial
 
-> **Resumo de 30 segundos:** Em maio de 2001, quatro estudantes no palco do Golden Melody Awards da NCCU venceram o prêmio de melhor popularidade na categoria banda com a música 〈Espiar〉, o grupo se chamava "Sodagreen". Vinte e dois anos depois no Taipei Arena, o vocalista Wu Ching-feng respirou fundo e gritou "Nós somos o 'Sodagreen'!", anunciando o fim de uma batalha legal de quatro anos[^1]. Pelo meio, o Projeto Vivaldi passou por Londres, Pequim, Berlim, Taitung; o 27º Golden Melody Awards rendeu cinco prêmios para 《Winter Endless》[^2]; o último bis na Liberty Square em 2017 reuniu vinte mil pessoas[^3]; e após 2019 veio uma série de divisões "Oaeen", processos de marca registrada, acusações criminais, cinco derrotas consecutivas de Lin Wei-che[^4]. Este artigo traça os vinte anos desta banda, de clube estudantil ao tribunal, do tribunal de volta ao Taipei Arena.
+> **Resumo de 30 segundos:** Em maio de 2001, no palco do Golden Melody Awards da NCCU, quatro estudantes conquistaram o prêmio de maior popularidade na categoria de banda com a canção 〈Peep〉; o nome do grupo era "Sodagreen". Vinte e dois anos depois, no Taipei Arena, o vocalista Wu Qingfeng respirou fundo e gritou: "Nós somos 'Sodagreen'!", declarando o fim de uma batalha jurídica de quatro anos[^1]. No meio desse caminho, houve a quarta suíte de Vivaldi que passou por Londres, Pequim, Berlim e Taitung; houve o álbum 《Winter Unfinished》 que levou cinco prêmios de uma só vez no 27º Golden Melody Awards[^2]; houve o último bis cantado em coro por vinte mil pessoas na Praça da Liberdade em 2017[^3]; e também houve, após 2019, uma série de desdobramentos com a marca "Fire Sand", processos de marcas registradas, indiciamentos criminais e as cinco derrotas consecutivas de Lin Wei-che[^4]. Este artigo narra os vinte anos desta banda, desde o seu início como um clube estudantil até entrar nos tribunais, e do tribunal de volta ao Taipei Arena.
 
-Em maio de 2001, no ginásio da National Chengchi University. No palco da final da 18ª edição do Golden Melody Awards da NCCU, quatro estudantes estavam juntos. O vocalista Wu Ching-feng, calouro de Letras Chinesas. A baixista Hsieh Hsin-yi, Administração. O baterista Shih Chun-wei, Sociologia; o guitarrista "Hsiao-wei" era amigo de colégio de Ching-feng[^5]. O nome deles era "Sodagreen", e naquele dia levaram o prêmio de melhor popularidade na categoria banda com a música 〈Espiar〉[^5].
+Maio de 2001, Ginásio da Universidade Nacional de Chengchi. No palco da final do 18º Golden Melody Awards da NCCU, quatro estudantes estavam juntos. O vocalista Wu Qingfeng, calouro do Departamento de Língua e Literatura Chinesa; a baixista Hsieh Hsin-yi, do Departamento de Administração de Empresas; o baterista Shi Jun-wei, do Departamento de Sociologia; e o guitarrista "Xin-ge", um amigo de escola de Wu Qingfeng[^5]. O nome deles era "Sodagreen" e, naquele dia, eles conquistaram o prêmio de maior popularidade na categoria de banda com a canção 〈Peep〉[^5].
 
-Ninguém imaginava que, vinte e dois anos depois, quando o vocalista gritou "Nós somos o 'Sodagreen'!" no palco do Taipei Arena, ele estava anunciando o fim de uma longa batalha legal de quatro anos[^1].
+Ninguém imaginaria que, vinte e dois anos depois, quando o vocalista gritasse a frase "Nós somos 'Sodagreen'!" no palco do Taipei Arena, ele estaria declarando o fim de uma batalha jurídica de quatro anos[^1].
 
-Era a curva de vinte anos de uma banda que foi de clube estudantil ao tribunal, e do tribunal de volta ao Taipei Arena.
-
----
-
-## 「Espiar」: aquele primeiro lugar na categoria banda do Golden Melody Awards da NCCU
-
-A 18ª edição do Golden Melody Awards da NCCU foi em 2001. O local era o ginásio da NCCU, organizado pelo Escritório de Orientação Extracurricular e pela Associação de Clubes Estudantis da NCCU[^6]. O Golden Melody Awards da NCCU ocupa um lugar na história dos concursos de canto campus em Taiwan: junto com o Golden Melody Awards da NTNU e a Estrela da Fu Jen, formam os três grandes prêmios musicais campus de Taiwan, realizados desde 1984 até 2026, já somando quarenta edições. Nos primeiros anos predominava o folk, por volta de 2000 virou incubadora de bandas independentes: Cheer Chen, Nomi, Natural Q, Sodagreen foram descobertos pelo meio musical neste palco[^6].
-
-Quatro estudantes montando uma banda pela primeira vez, para participar precisavam de uma obra. Wu Ching-feng tirou da gaveta a música que escreveu no terceiro ano do colégio, 〈Espiar〉. A história desta música é anterior ao próprio concurso: em 1999, no prêmio "Melodia Celestial" do colégio afiliado à NTNU, categoria composição, Wu Ching-feng venceu com 〈Espiar〉[^7]. Tinha dezessete anos.
-
-No dia da final do Golden Melody Awards, cantaram 〈Espiar〉. O prêmio de melhor popularidade na categoria banda foi para eles[^5][^7].
-
-O "Soda" do Sodagreen foi sugestão do baterista Shih Chun-wei: sensação refrescante de bolhas[^8]. "Green" era a cor favorita de Wu Ching-feng. O nome surgiu assim, sem nenhuma alusão profunda. Em entrevistas posteriores também admitiram francamente que era apenas algo que soava bem e era fácil de lembrar[^8].
-
-> 💡 **Você sabia?** Diferente de muitos nomes de banda conceituais, "Sodagreen" são três caracteres empilhados a partir das preferências de dois integrantes — um sugeriu o sabor, outro a cor. O nome não tinha significado profundo, o que depois o tornou um recipiente fácil de receber as mais variadas interpretações. Vinte anos depois, quando este nome entrou no tribunal de marcas, ninguém discutia "o que estes três caracteres significavam originalmente" — discutia-se "quem registrou primeiro".
-
-De maio de 2001 a março de 2003, quase dois anos, o Sodagreen não era estável. No meio, o guitarrista trocou três vezes: Yen-ting, Hsiao-wei, Hung-ju[^5]. Uma banda estudantil com integrantes rotativos é algo comum no meio musical campus: estudos, estágios, serviço militar, ritmos de vida entre campi puxando a continuidade de uma banda.
-
-A trajetória acadêmica do próprio Wu Ching-feng: formou-se no colégio afiliado à NTNU, em 2000 entrou na National Chengchi University, Letras Chinesas, por recomendação[^9]. O site Memória da NCCU: wiki de história da universidade construído pela biblioteca: guardou o registro desta entrada por recomendação. Durante a faculdade não ficou só no departamento de Letras, passou por rádio campus, coral, design de capas. A imagem inicial do Sodagreen diferia do "folk campus da NCCU", era mais próxima da onda de bandas indie que surgiu nos campi de Taiwan entre fim dos anos 90 e início dos 2000: selo não necessariamente tinha, estúdio não necessariamente tinha, mas cada campus tinha uma banda, e cada banda tateava nos palcos de concursos campus.
-
-Hsieh Hsin-yi foi o primeiro grupo de amigos que Wu Ching-feng fez na NCCU. Ela cursava Administração, e Shih Chun-wei era seu veterano no time de natação da NCCU: era uma época de conexões em camadas entre comunidades campus, o caminho de formação de uma banda costumava ser a mesma turma indo de uma atividade de clube para outra e montando o grupo, completamente diferente da trilha profissional "o meio musical tem demanda e vai procurar gente"[^5].
-
-Março de 2003 é um marco importante na história do Sodagreen. Neste mês, três novos integrantes entraram sucessivamente: Ho Ching-yang (mestrado em Administração Pública da NCCU, violão, depois virou líder, apelido A-fu), Liu Chia-kai (Psicologia da NCCU, guitarra elétrica), Kung Yu-chi (mestrado em Musicologia da Taipei National University of the Arts, piano e viola, apelido A-kung)[^5][^10]. Os quatro originais mais estes três, a formação de seis do Sodagreen se consolidou.
-
-Mas aqui há uma pequena divergência documental. A Wikipédia em chinês registra a entrada de Ho Ching-yang em março de 2003, mas o próprio Ho em entrevista posterior ao Yahoo disse que foi "no meu aniversário de 2004, Ching-feng me mandou mensagem" que entrou[^10]. As duas versões diferem em um ano, até hoje não há uma fonte autoritária que una esta divergência. A data de entrada de um integrante ser lembrada com tanta diferença talvez reflita uma coisa: naquela época, "Sodagreen" era um nome fluido, não um quadro fixo, quem contava como integrante oficial, quem vinha ajudar num show, a fronteira era nebulosa.
-
-> 📝 **Nota do curador**: Seis integrantes espalhados por Letras, Administração, Sociologia, mestrado em Administração Pública, Psicologia, mestrado em Musicologia da TNUA — cinco departamentos, duas universidades. Esta combinação multidisciplinar seria ampliada no Projeto Vivaldi: uma banda que ousa ir do folk ao rock, ao tradicional chinês, ao clássico sinfônico, tem a ver com seis pessoas que desde o início tinham quem lia sociologia, quem lia musicologia, quem lia administração pública, quem lia psicologia. "Banda" costuma ser imaginada como "um grupo de estudantes de música", mas o Sodagreen desde o início foi contraexemplo.
+Essa é a trajetória de vinte anos de uma banda que partiu de um clube estudantil para os tribunais e, dos tribunais, retornou ao Taipei Arena.
 
 ---
 
-## Letras, Administração, Sociologia, mestrado em Musicologia da TNUA
+## 「Peeking」: O Primeiro Lugar na Categoria de Banda do Golden Melody Awards da NCCU
 
-Colocando os backgrounds acadêmicos dos seis lado a lado, surge um quadro interessante:
+A 18ª edição do Golden Melody Awards da NCCU ocorreu em 2001. O local foi o Ginásio da Universidade Nacional Chengchi (NCCU) e a organização foi realizada conjuntamente pelo Departamento de Instrução Curricular da NCCU e por clubes estudantis[^6]. O Golden Melody Awards ocupa um lugar especial na história das competições de canto universitárias em Taiwan: ao lado do troféu da Universidade Normal de Taiwan (NTNU Cup) e do "Ferreira Star" da Universidade Fu Jen, ele compõe o trio de grandes prêmios musicais universitários de Taiwan. Realizado desde 1984 até 2026, o evento já completou quarenta edições. Nos primeiros anos, refletia o resquício do movimento de música folk; por volta do ano 2000, transformou-se em um incubador de bandas independentes: grupos como Chen Chien-chu, Nuomi, Natural捲 e Sodagreen foram descobertos pelo cenário musical através deste palco de competição[^6].
 
-**Wu Ching-feng** (vocal, composição), nascido em 30/08/1982, de Kaohsiung, formado no colégio afiliado à NTNU, Letras da NCCU, a partir de 2004 fez intercâmbio de um ano na University of Birmingham, Reino Unido. Desde o campeonato de composição do "Melodia Celestial" no colégio com 〈Espiar〉, sua densidade de criação de letras e música é muito superior à de vocalistas de bandas de rock comuns[^9].
+Quatro estudantes que estavam formando sua primeira banda precisavam de uma composição para participar. Wu Qingfeng apresentou 〈Peeking〉 (窺), uma canção que ele escreveu no terceiro ano do ensino médio. A origem dessa música é anterior à própria competição: em 1999, na categoria de composição do prêmio "Tianyun" da Escola Secundária Anexa à NTNU, Wu Qingfeng conquistou o primeiro lugar com 〈Peeking〉[^7]. Na época, ele tinha dezessete anos.
 
-**Hsieh Hsin-yi** (baixo), nascida em 16/04/1982, Administração da NCCU, uma das quatro fundadoras do Sodagreen, depois em muitas entrevistas era posicionada como "a gerente doméstica da banda" — cuidava de administração, agenda, comunicação.
+No dia da final do Golden Melody Awards, eles cantaram 〈Peeking〉 e levaram o prêmio de maior popularidade na categoria de banda[^5][^7].
 
-**Shih Chun-wei** (bateria), nascido em 26/08/1979, Sociologia da NCCU. A Yamaha o lista na página de artistas de Taiwan, é um dos poucos bateristas de banda de Taiwan com relação de endosso com marca internacional de instrumentos[^11]. "Soda" foi sugestão dele.
+As duas palavras "Soda" no nome Sodagreen foram sugeridas pelo baterista Shi Jun-wei: a sensação refrescante de bolhas de refrigerante[^8]. O "Green" (verde) é a cor favorita de Wu Qingfeng. O nome da banda foi formado assim, sem qualquer alusão profunda. Em entrevistas posteriores, eles admitiram que o nome era apenas fácil de pronunciar e memorizar[^8].
 
-**Ho Ching-yang** (violão, líder), nascido em 04/04/1982, mestrado em Administração Pública da NCCU. O papel de líder do Sodagreen depois coube a ele.
+> 💡 **Você sabia?** Ao contrário de muitos nomes de bandas que são conceitos deliberadamente projetados, as três palavras "Sodagreen" são a sobreposição das preferências de dois membros — um sugeriu o sabor e o outro a cor. O nome não possui um significado profundo; pelo contrário, isso permitiu que ele se tornasse um "recipiente" no qual várias interpretações pudessem ser aplicadas posteriormente. Vinte anos depois, quando esse nome chegou ao tribunal de marcas registradas, ninguém discutia "o que as três palavras significavam originalmente" — a disputa era sobre "quem as registrou primeiro".
 
-**Liu Chia-kai** (guitarra elétrica), nascido em 05/02/1982, Psicologia da NCCU.
+De maio de 2001 a março de 2003, durante quase dois anos, o Sodagreen passou por períodos de instabilidade. Nesse intervalo, o guitarrista mudou três vezes: Yan-ting, Xiao-wei e Hong-ru[^5]. Mudanças constantes de membros são extremamente comuns em bandas estudantis no cenário musical universitário: o ritmo de vida dos estudantes — estudos, estágios, serviço militar ou a transição entre diferentes universidades — dita se uma banda consegue sobreviver.
 
-**Kung Yu-chi** (piano, viola), nascido em 16/12/1980, mestrado em Musicologia da TNUA: o único integrante do Sodagreen com formação musical acadêmica. O fechamento de três meses compondo sozinho a partitura sinfônica para 70 músicos do 《Winter Endless》 foi ele[^12].
+A trajetória acadêmica de Wu Qingfeng: após graduar-se na Escola Secundária Anexa à NTNU, ele ingressou no Departamento de Língua e Literatura Chinesa da Universidade Nacional Chengchi em 2000 por meio de recomendação especial[^9]. No site de memórias da NCCU (o wiki da história da universidade construído pela biblioteca da NCCU), esse registro de admissão por recomendação foi preservado. Durante o período universitário, ele não se limitou ao departamento de literatura; ele teve experiências com rádio, corais e design de encartes de discos. A imagem inicial do Sodagreen era diferente do contexto das "músicas folk do campus da NCCU"; aproximava-se mais da onda de bandas indie que surgiu nas universidades de Taiwan entre o final dos anos 90 e o início dos anos 2000: talvez não houvesse gravadoras ou estúdios, mas cada campus tinha sua própria banda, e cada banda explorava seu caminho nos palcos de competições universitárias.
 
-Alinhando os seis backgrounds: Letras, Administração, Sociologia, Administração Pública, Psicologia, Musicologia. Três em gestão e políticas, dois em humanidades e sociais, um em música. Em qualquer banda indie esta combinação não é "típica".
+Hsieh Hsin-yi foi uma das primeiras amigas que Wu Qingfeng conheceu na NCCU. Ela cursava Administração de Empresas e era colega de Shi Jun-wei no clube de natação da NCCU: era uma era de conexões em camadas na comunidade universitária, onde o caminho de formação de uma banda geralmente envolvia um grupo de pessoas conectadas de uma atividade de clube para outra até formarem o grupo, algo completamente diferente da trajetória profissional de "encontrar pessoas após a demanda do mercado musical existir"[^5].
 
-A história da formação da banda neste nível costuma ser subestimada. O enredo comum para bandas indie de Taiwan é "um grupo de estudantes apaixonados por música se juntou" — mas o ponto de partida desta turma foi o campus da NCCU, no mesmo período, se conhecendo, alguém propôs inscrever-se no concurso campus. O concurso campus foi a primeira motivação, a obra veio depois.
+Março de 2003 foi um marco importante na história do Sodagreen. Nesse mês, três novos membros juntaram-se sucessivamente: He Jing-yang (Mestrado em Administração Pública da NCCU, violão, que mais tarde se tornaria o líder da banda, apelidado de A-Fu), Liu Chia-kai (Departamento de Psicologia da NCCU, guitarra elétrica) e Kung Yu-chi (Mestrado em Música da Universidade de Artes de Taipei, piano e viola de arco, apelidado de A-Kung)[^5][^10]. Com os quatro membros originais somados a esses três, a formação de seis integrantes do Sodagreen foi estabelecida.
 
-Esta diferença de ordem parece pequena, mas afeta toda a história posterior. Uma banda nascida de concurso campus e uma banda nascida de demo gravado têm formas diferentes de depender da indústria musical. A primeira acostuma com o loop "subir no palco, ser ouvida"; a segunda com "entrar no estúdio, colaborar com produtor". Quando o Sodagreen foi levado por Lin Wei-che para o mainstream, eles já tinham treinado "subir no palco, ser ouvida" por dois ou três anos: era um instinto que não estava no demo.
+No entanto, há uma pequena divergência nos registros históricos. A Wikipédia em chinês registra a entrada de He Jing-yang em março de 2003, mas o próprio He Jing-yang mencionou em uma entrevista posterior ao Yahoo que ele só se juntou à banda quando "recebeu uma mensagem de Qingfeng no dia do seu aniversário em 2004"[^10]. Há uma diferença de um ano entre as duas versões, e até hoje não há uma fonte definitiva que unifique essa discrepância. O fato de a memória sobre a data de entrada de um membro variar tanto pode refletir algo: naquela época, "Sodagreen" era um nome fluido em vez de uma formação fixa; quem era considerado membro oficial e quem estava apenas ajudando em uma apresentação tinha fronteiras nebulosas.
 
-> 📝 **Nota do curador**: A existência do selo independente "Lin Wei-che Music Community" tinha significado na indústria indie musical de Taiwan da época. Bandas independentes daquela época, para sobreviver no sistema mainstream, tinham algumas rotas: ser contratada pelas cinco grandes gravadoras, fechar com agenciamento mainstream, se virar sozinha. A "Lin Wei-che Music Community" trilhou uma variante da terceira rota: um produtor veterano com experiência mainstream abriu um pequeno selo, acolheu as bandas que admirava. Esta rota era relativamente vanguardista na época, mas também plantou um problema: quando o produtor é simultaneamente dono do selo, contraparte contratual, detentor da marca, a relação de poder entre artista e produtor torna-se mais íntima — e mais nebulosa — que o típico "artista vs empresa".
+> 📝 **Nota do Curador**: Os seis membros estavam espalhados pelos departamentos de Literatura Chinesa, Administração de Empresas, Sociologia, Administração Pública, Psicologia e Música da Universidade de Artes de Taipei — cinco departamentos e duas universidades. Essa combinação multidisciplinar seria ampliada no futuro "Projeto Vivaldi": o fato de uma banda ousar transitar do folk para o rock, do rock para a música tradicional e do tradicional para o grandioso clássico pode não ter relação com o fato de que, entre as seis pessoas que a compunham, havia estudantes de sociologia, música, administração pública e psicologia. A palavra "banda" é frequentemente imaginada como "um grupo de estudantes de cursos de música", mas o Sodagreen foi, desde o início, a exceção.
 
----
+## Departamentos de Letras, Gestão, Sociologia e o Mestrado em Música da PNU
 
-## "É esta formação": o palco Hot Wave do Hohaiyan Rock Festival
+Ao analisar a formação acadêmica dos seis membros, surge um panorama interessante:
 
-![12 de março de 2008, Sodagreen no The Wall em Taipei, vocalista Wu Ching-feng com os cinco integrantes](/article-images/music/sodagreen-the-wall-2008.webp)
-_12 de março de 2008, Sodagreen no The Wall em Taipei ao vivo. Foto: usuário Wikipedia Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodagreen-20080312TheWall.jpg)._
+**Wu Qingfeng** (vocalista, compositor e letrista), nascido em 30 de agosto de 1982, natural de Kaohsiung. Graduou-se na High School Affiliated to National Taiwan Normal University e cursou Letras na Universidade Nacional Chengchi (NCCU). Em 2004, viajou para o Reino Unido para realizar um intercâmbio de um ano na University of Birmingham. Desde sua vitória no prêmio de rima de High School em 〈窺〉, a densidade de suas composições e letras tem sido muito superior à de vocalistas de bandas de rock comuns[^9].
 
-Julho de 2003, praia de Fulong, distrito de Gongliao, Nova Taipé. 4º Hohaiyan Rock Festival.
+**Hsieh Hsin-yi** (baixo), nascida em 16 de abril de 1982, do departamento de Gestão da NCCU. Foi uma das quatro integrantes fundadoras do Sodagreen e, em diversas entrevistas, é descrita como a "chefe de logística da banda" — responsável pela administração, gestão de tempo e comunicação.
 
-O Sodagreen na época ainda era uma banda estudantil sem álbum. Inscreveram-se no palco "Hot Wave" do Hohaiyan: este palco não tem o mesmo nível do palco principal, o Hot Wave é palco pequeno, para bandas campus e independentes[^5]. Naquele Hohaiyan, eles faziam parte da turnê de despedida do "Verão Impresso": antes ainda passaram por Ximending, Utopia em Tainan, Base Secreta ATT em Kaohsiung, Old Noah em Taichung, Expo da Universidade de Taipei[^5]. Turnê padrão de banda estudantil por pequenos palcos por toda Taiwan, nada de especial.
+**Shi Chun-wei** (bateria), nascido em 26 de agosto de 1979, do departamento de Sociologia da NCCU. A Yamaha o lista em sua página de artistas de Taiwan, sendo um dos poucos bateristas de bandas taiwanesas com endosso de uma marca internacional de equipamentos[^11]. Foi ele quem sugeriu o nome "Sodagreen" (Su-da-lü).
 
-Mas na plateia naquele dia estava uma pessoa, chamada Lin Wei-che.
+**Ho Ching-yang** (violão, líder da banda), nascido em 4 de abril de 1982, do instituto de Administração Pública da NCCU. Ele assumiu posteriormente o papel de líder do Sodagreen.
 
-Lin Wei-che, na época já era produtor veterano do meio musical de Taiwan. Nos primeiros anos foi vocalista da banda Baboo, nos anos 90 virou bastidores, produziu Sandee Chan, Faith Yang, Cheer Chen, Sodagreen[^13]. No pequeno palco Hot Wave do Hohaiyan, ouviu a voz de Wu Ching-feng.
+**Liu Chia-kai** (guitarra elétrica), nascido em 5 de fevereiro de 1982, do departamento de Psicologia da NCCU.
 
-Depois, em entrevista à Business Weekly, descreveu o julgamento daquele momento em uma frase:
+**Kung Yu-chi** (piano, viola), nascido em 16 de dezembro de 1980, mestre pelo instituto de música da Universidade de Artes de Taipei (PNU). Ele é o único membro com formação acadêmica profissional em música. Foi ele quem, durante o projeto Vivaldi 《冬 未了》, passou três meses em isolamento para completar sozinho a partitura de uma orquestra de 70 músicos[^12].
 
-> "É esta formação."[^13]
+Colocando as áreas de estudo dos seis lado a lado: Letras, Gestão, Sociologia, Administração Pública, Psicologia e Música. Três departamentos voltados para gestão e políticas públicas, dois para humanidades e ciências sociais, e um para música. Essa combinação não seria considerada "típica" em qualquer banda indie.
 
-Este momento foi repetidamente citado depois, mas os detalhes ao redor costumam ser simplificados. O contexto mais preciso é: na época, gente do meio que ouviu o demo de Wu Ching-feng reagia de forma polarizada. Uns achavam "nem homem nem mulher", outros achavam único. Lin Wei-che depois reescreveu esta controvérsia em um termo mais caloroso: "ora homem ora mulher" — escreveu no texto do encarte do Sodagreen[^14]. O "ora" (忽) é vários graus mais suave que "não" (不).
+A história da formação da banda costuma ser subestimada nesse aspecto. O enquadramento comum para bandas indie de Taiwan é "um grupo de estudantes apaixonados por música que se uniram" — mas o ponto de partida do Sodagreen foi um grupo de pessoas no campus da NCCU, no mesmo período, que se conheciam e que, após uma sugestão, decidiram se inscrever em uma competição universitária. A competição acadêmica foi a motivação inicial; a criação das obras veio depois.
 
-Lin Wei-che não aceitou aquela voz de uma vez. Em entrevistas posteriores lembrou que da primeira vez que ouviu a voz de Wu Ching-feng, por dentro até teve certa rejeição, mas o corpo foi mais honesto que a mente: o corpo ouviu a música até o fim, e só então percebeu que já tinha sido sugado para dentro. Esta passagem original na rede passou por várias voltas, hoje só se encontra versão completa em retransmissões de segunda mão: por isso este artigo a trata como contexto de fundo, não como citação direta.
+Essa diferença de ordem parece pequena, mas impacta toda a história subsequente. Uma banda que parte de competições universitárias tem uma relação com a indústria musical diferente de uma que parte de demos gravadas. A primeira está habituada ao ciclo de "subir ao palco e ser ouvida"; a segunda está habituada ao ciclo de "entrar no estúdio e colaborar com produtores". Quando o Sodagreen foi recrutado por Lin Wei-che para entrar no mainstream, eles já praticavam o ato de "subir ao palco e ser ouvido" há dois ou três anos: era um instinto que não estava presente em uma simples demo.
 
-Lin Wei-che decidiu assinar com o Sodagreen, colocando-os sob seu selo independente "Lin Wei-che Music Community". O significado desta decisão na época não era óbvio, mas determinaria a relação do Sodagreen com o mercado mainstream nos dez anos seguintes: e vinte anos depois, esta decisão voltaria a interrogar a todos de outra forma.
+## 「É esta banda」: O palco de rock da onda de calor do festival de Fulong
 
-Em 30 de maio de 2004, o Sodagreen fez no "School Rock" da NCCU sua primeira estreia oficial de música[^15]. No mesmo palco estavam Sandee Chan e Cheer Chen: as duas eram as representantes do indie feminino de Taiwan na época, o Sodagreen dividindo palco com elas equivalia a ser formalmente apresentado a este círculo. Lançaram um single de duas faixas, publicado pela Lin Wei-che Music Community, o primeiro CD comercial oficial do Sodagreen desde a formação. A Lin Wei-che Music Community depois batizou 30 de maio de "Dia do Sodagreen" — esta data se manteve até 2022, quando Lin Wei-che no Facebook publicou a declaração de abertura de mão da marca, também escolheu 30 de maio[^16].
+![12 de março de 2008, Sodagreen em uma apresentação ao vivo no The Wall, Gongguan, Taipé; o vocalista Wu Qingfeng e os outros cinco membros no palco](/article-images/music/sodagreen-the-wall-2008.webp)
+_12 de março de 2008, Sodagreen ao vivo no The Wall, Gongguan, Taipé. Foto: usuário da Wikipedia Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sodagreen-20080312TheWall.jpg)._
 
-Em 3 de setembro de 2005, o Sodagreen lançou o primeiro álbum homônimo 《Sodagreen》. Produção da Lin Wei-che Music Community, Lin Wei-che como produtor, 11 faixas, 53 min 40 seg[^17]. Na pré-venda vinha um 《Sodazine 1》: tradição única inicial do Sodagreen, cada álbum vinha com uma revista feita pelos integrantes, com letras, bastidores, fotos, anotações. Esta série de revistas depois virou item de colecionador dos fãs.
+Julho de 2003, Praia de Fulong, distrito de Gongliao, Nova Taipei. 4ª edição do Festival de Música Oceânica.
 
-O álbum de estreia foi indicado ao 17º Golden Melody Awards de melhor banda, não ganhou, mas entrou no radar do sistema Golden Melody.
+Na época, o Sodagreen era apenas uma banda estudantil sem um álbum lançado. Eles se inscreveram no palco "Heatwave Rock" do festival: este palco não tinha o mesmo nível de importância que o palco principal do festival; o Heatwave Rock era um palco menor, destinado a bandas universitárias e independentes[^5]. Naquela edição do festival, eles estavam em turnê com o show de despedida da banda 「印夏天」 (Summer in India): antes disso, já haviam passado por Ximending, o Utopia em Tainan, o ATT Secret Base em Kaohsiung, o L'Old No no em Taichung e a Feira Universitária de Taipé[^5]. Uma turnê padrão de uma banda estudantil por pequenos locais de todo Taiwan, sem nada de extraordinário.
+
+Mas, naquele dia, havia alguém na plateia chamado Lin Wei-che.
+
+Lin Wei-che já era um produtor veterano no cenário musical de Taiwan. Nos seus primeiros anos, foi o vocalista da banda Baboo e, na década de 1990, passou para os bastidores, produzindo artistas como Sandee Chan, Naiwen Yang, Cheer Chen e Sodagreen[^13]. Debaixo daquele pequeno palco Heatwave Rock no festival de Gongliao, ele ouviu a voz de Wu Qingfeng.
+
+Mais tarde, em uma entrevista à revista _Next Magazine_, ele descreveu o seu julgamento naquele momento com uma única frase:
+
+> 「É esta banda.」[^13]
+
+Este momento foi citado repetidamente ao longo dos anos, mas os detalhes que o cercam costumam ser simplificados. O contexto mais preciso é este: na época, as reações de quem ouvia as demos de Wu Qingfeng no meio musical eram polarizadas. Alguns achavam a voz "nem masculina, nem feminina", enquanto outros a consideravam única. Lin Wei-che transformou essa controvérsia em um termo com mais sensibilidade: 「忽男忽女」 (ora masculino, ora feminino) — termo que foi incluído nos textos de encarte dos discos do Sodagreen[^14]. A palavra 「忽」 (ora/subitamente) é muito mais gentil do que o uso de 「不」 (não).
+
+Lin Wei-che não aceitou aquela voz completamente de primeira. Em entrevistas posteriores, ele relembrou que, ao ouvir a voz de Wu Qingfeng pela primeira vez, sentiu uma certa resistência interna, mas seu corpo foi mais honesto que sua mente: ele ouviu a música inteira e só então percebeu que já havia sido absorvido por ela. Como a fonte original dessa fala passou por várias versões na internet e o registro completo só é encontrado em relatos de terceiros, este artigo trata o relato como contexto histórico, não como uma citação direta.
+
+Lin Wei-che decidiu assinar com o Sodagreen, integrando-os à sua própria gravadora independente, a "Lin Wei-che Music". O significado dessa decisão não parecia grandioso na época, mas ela determinaria a relação do Sodagreen com o mercado mainstream nos dez anos seguintes — e, vinte anos depois, essa decisão retornaria para questionar a todos de uma forma diferente.
+
+Em 30 de maio de 2004, o Sodagreen lançou oficialmente sua primeira música no concerto 「School Rock」 realizado na Universidade de Política Nacional (NCCU)[^15]. No mesmo palco estavam Sandee Chan e Cheer Chen: ambas eram representantes das vozes femininas indie de Taiwan na época. Dividir o palco com elas significava que o Sodagreen estava sendo formalmente introduzido nesse círculo. O lançamento consistiu em um single com duas faixas, publicado pela Lin Wei-che Music, sendo o primeiro CD comercial oficial desde a fundação do grupo. Mais tarde, a Lin Wei-che Music nomeou o dia 30 de maio como o 「Dia do Sodagreen」 — uma data que perdurou até 2022, quando Lin Wei-che publicou um comunicado no Facebook desistindo da marca, escolhendo também o dia 30 de maio para isso[^16].
+
+Em 3 de setembro de 2005, o Sodagreen lançou seu primeiro álbum homônimo, 《蘇打綠》 (Sodagreen). Produzido pela Lin Wei-che Music com Lin Wei-che como produtor, o álbum continha 11 músicas e durava 53 minutos e 40 segundos[^17]. Como brinde de pré-venda, foi entregue um livreto chamado 《sodazine 1》: uma tradição única do Sodagreen em seus primeiros anos, onde cada álbum vinha acompanhado de uma pequena revista editada pelos próprios membros, contendo letras, contextos de composição, fotos e notas pessoais. Essa série de livretos tornou-se, mais tarde, um item de colecionador para os fãs.
+
+O primeiro álbum foi indicado ao 17º Golden Melody Awards na categoria de Melhor Banda; embora não tenha vencido, chamou a atenção do sistema do prêmio.
+
+> 📝 **Nota do Curador**: A existência da gravadora independente "Lin Wei-che Music" teve um significado importante na indústria musical indie de Taiwan naquela época. Naquele período, as bandas independentes tinham alguns caminhos para sobreviver no sistema mainstream: serem contratadas por uma das cinco grandes gravadoras, colaborar com agências de talentos mainstream ou fazer tudo por conta própria. A "Lin Wei-che Music" seguiu uma variante do terceiro caminho: um produtor veterano com experiência em produções mainstream abriu uma pequena gravadora para incluir as bandas que ele valorizava. Esse era um caminho relativamente vanguardista na época, mas também plantou uma questão: quando o produtor é simultaneamente o dono da gravadora, a contraparte contratual e o detentor da marca registrada, a relação de poder entre o artista e o produtor torna-se muito mais íntima e, ao mesmo tempo, mais ambígua do que o modelo típico de "artista vs. empresa".
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/in8NNzwFa-s" title="Sodagreen〈Little Love Song〉2006 MV original" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/in8NNzwFa-s" title="蘇打綠〈小情歌〉2006 原版 MV" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_〈Little Love Song〉outubro de 2006, faixa principal do álbum 《Little Universe》. Wu Ching-feng sozinho fez letra e música, publicado pela Lin Wei-che Music Community, depois venceu melhor compositor no 18º Golden Melody Awards de 2007._
+_〈小情歌〉 (Little Love Song), single principal do álbum 《小宇宙》 (Little Universe) de outubro de 2006. Composição e letra de Wu Qingfeng, publicado pela Lin Wei-che Music; venceu o prêmio de Melhor Composição no 18º Golden Melody Awards em 2007._
 
 ---
 
-## Vivaldi os levou a Londres, Pequim, Berlim
+## Vivaldi os levou a Londres, Pequim e Berlim
 
-![Julho de 2014, "Audiovisual e Ilusão no Ar" turnê mundial de 10 anos no Taipei Arena, palco do Sodagreen sob luzes](/article-images/music/sodagreen-vivaldi-tour-2014-07.webp)
-_Julho de 2014, "Audiovisual e Ilusão no Ar" turnê mundial de 10 anos, três noites no Taipei Arena. Foto: usuário Wikipedia Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
+![Cena da banda Sodagreen se apresentando sob as luzes do palco durante a turnê mundial de 10 anos de "Audiovisual e Ilusão no Ar" no Taipei Arena em 2014](/article-images/music/sodagreen-vivaldi-tour-2014-07.webp)
+_Ao vivo nas três noites consecutivas no Taipei Arena em julho de 2014, durante a turnê mundial de 10 anos de 《空氣中的視聽與幻覺》. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
 
-Em 20 de outubro de 2006, o Sodagreen lançou o segundo álbum de estúdio 《Little Universe》[^18]. A faixa-título e 〈Little Love Song〉 são os dois marcos do álbum. 〈Little Love Song〉 teve letra e música inteiramente de Wu Ching-feng, a melodia limpa, a letra coloquial, colocaram a música na lista obrigatória de KTV dos universitários de Taiwan daquela época.
+Em 20 de outubro de 2006, o Sodagreen lançou seu segundo álbum de estúdio, 《小宇宙》[^18]. A faixa-título homônima e 〈小情歌〉 são os dois pontos memoráveis do álbum. Com composição e letra assinadas por Wu Qing-feng, a melodia limpa e a letra coloquial colocaram essa canção na lista de músicas indispensáveis no KTV dos estudantes universitários de Taiwan naquela época.
 
-No 18º Golden Melody Awards de 2007, o Sodagreen com 《Little Universe》 levou melhor banda, 〈Little Love Song〉 levou melhor compositor (Wu Ching-feng)[^2]. Da descoberta no Hohaiyan em 2003 ao primeiro Golden Melody de melhor banda, passaram-se menos de quatro anos.
+No 18º Golden Melody Awards em 2007, o Sodagreen venceu o prêmio de Melhor Banda com 《小宇宙》, e 〈小情歌〉 rendeu a Wu Qing-feng o prêmio de Melhor Compositor[^2]. Desde que foi descoberto por Lin Wei-che no Festival de Música de Goryeo em 2003 até conquistar seu primeiro Golden Melody como Melhor Banda, passaram-se menos de quatro anos.
 
-No mesmo ano saiu o terceiro álbum de estúdio 《Incomparable Beauty》, com uma música chamada 〈Four Seasons Capriccio〉. Esta música depois foi reconhecida como o embrião do Projeto Vivaldi: letra e melodia já traziam o conceito embrionário da rotação das quatro estações, mas ainda não tinha sido ampliado para uma série de álbuns atravessando anos[^19].
+No terceiro álbum de estúdio lançado no mesmo ano, 《無與倫比的美麗》, há uma canção chamada 〈四季狂想〉. Esta música foi posteriormente reconhecida como o embrião do Projeto Vivaldi: a letra e a melodia já carregavam o esboço conceitual da passagem das quatro estações, mas ainda não haviam sido expandidas para uma série de álbuns que atravessaria vários anos[^19].
 
-No 19º Golden Melody Awards de 2008, o Sodagreen com 《Incomparable Beauty》 levou melhor banda pela segunda vez[^2]. Duas edições consecutivas levando melhor banda significava que eles já tinham saído de "novatos notados pelo Golden Melody" para "banda confirmada pelo Golden Melody".
+No 19º Golden Melody Awards em 2008, o Sodagreen conquistou novamente o prêmio de Melhor Banda com 《無與倫比的美麗》[^2]. Ganhar o prêmio de Melhor Banda por dois anos consecutivos significava que eles haviam deixado de ser "novatos notados pelo círculo do Golden Melody" para se tornarem uma "banda confirmada pelo círculo do Golden Melody".
 
-O que vem a seguir é o Projeto Vivaldi.
+O que veio a seguir foi o Projeto Vivaldi.
 
-Projeto Vivaldi: nome vem das 《Quatro Estações》 do compositor barroco Antonio Vivaldi: é uma ambição de especificação relativamente especial na história da música pop chinesa. Inclui **quatro estações, quatro cidades, quatro emoções, quatro álbuns**[^20]. A série toda começou em 2009 com o primeiro álbum, terminou em 2015 com o último, no meio intercalados dois álbuns fora da série Vivaldi, extensão total de seis anos e meio.
+O Projeto Vivaldi: o nome é inspirado nas concertos para violino 《As Quatro Estações》 do compositor barroco Antonio Vivaldi. É uma ambição particularmente especial na história da música pop em língua chinesa, envolvendo **quatro estações, quatro cidades, quatro emoções e quatro álbuns**[^20]. A série completa começou com o primeiro álbum em 2009 e terminou com o último em 2015, intercalada por dois álbuns que não pertenciam à série Vivaldi, totalizando um período de seis anos e meio.
 
-Linha do tempo assim:
+A linha do tempo organiza-se assim:
 
-**Primavera・Luz do Dia**: 8 de maio de 2009, 5º álbum de estúdio, cidade-tema Taitung, estilo "folk primaveril"[^21]. Equipe de gravação trocou grande estúdio pelo ambiente natural de Taitung, integrando-se à atmosfera musical local. Primeiro do Projeto Vivaldi, também o que ancorou o conceito de toda a série.
+**Spring · Sunlight (春・日光)**: lançado em 8 de maio de 2009, é o quinto álbum de estúdio do Sodagreen. A cidade temática é Taitung e o estilo musical é "folk primaveril"[^21]. A equipe de gravação substituiu grandes estúdios pelo ambiente natural de Taitung, fundindo-o com a atmosfera musical local. Este foi o primeiro álbum do Projeto Vivaldi e o que ancorou o conceito de toda a série.
 
-**Verão／Fúria**: 11 de setembro de 2009, 6º álbum, local de gravação Miloco Studios "The Pool" em Londres: lendário estúdio dos anos 70 comprado por Roger Waters do Pink Floyd, depois gerido pela Miloco. O gasto do Sodagreen lá, segundo reportagens, beirava dez milhões de dólares taiwaneses[^22]. Estilo rock e Britpop.
+**Summer / Frenzy (夏／狂熱)**: lançado em 11 de setembro de 2009, é o sexto álbum de estúdio. O local de gravação foi o Miloco Studios "The Pool" em Londres: um estúdio lendário adquirido por Roger Waters, do Pink Floyd, na década de 1970 e posteriormente gerido pela Miloco. Os custos de gravação do Sodagreen nesse estúdio foram relatados como próximos de NT$ 10 milhões[^22]. O estilo musical é rock e Britpop.
 
-**Outono: Histórias**: 18 de setembro de 2013, 9º álbum, cidade-tema Pequim, estilo "poesia nacional", arranjos com uso extensivo de guzheng, erhu, suona e outros instrumentos tradicionais chineses[^23]. Do verão ao outono separaram quatro anos inteiros: no meio o Sodagreen lançou um álbum fora do Vivaldi 《What Are You Worrying About》 (11/11/2011, 8º), ao mesmo tempo A-fu (Ho Ching-yang) servia o exército, A-kung (Kung Yu-chi) também tinha arranjo de serviço militar, outono e inverno foram forçados a adiar[^5].
+**Autumn: Stories (秋：故事)**: lançado em 18 de setembro de 2013, é o nono álbum de estúdio. A cidade temática é Pequim e o estilo é "estético tradicional chinês", utilizando amplamente instrumentos tradicionais como o guzheng, erhu e suona na arranjo[^23]. Houve um intervalo de quatro anos entre o verão e o outono: nesse período, o Sodagreen lançou o oitavo álbum, 《你在煩惱什麼》 (11 de novembro de 2011), que não pertencia à série Vivaldi. Além disso, Afu (He Jing-yang) estava servindo ao exército e A-Gong (Gong Yu-qi) também enfrentava o serviço militar, forçando o adiamento dos planos para outono e inverno[^5].
 
-**Inverno Inacabado**: 4 de novembro de 2015, 10º álbum, cidade-tema Berlim, estilo "clássico solene", gravado em colaboração com German Pops Orchestra (Orquestra Pop Alemã, orquestra sinfônica de 60 músicos)[^24].
+**Winter Unfinished (冬 未了)**: lançado em 4 de novembro de 2015, é o décimo álbum de estúdio. A cidade temática é Berlim e o estilo é "clássico solene", gravado em colaboração com a German Pops Orchestra (uma orquestra sinfônica de 60 músicos)[^24].
 
-Quatro álbuns, quatro cidades, quatro estações, quatro estilos. Uma banda indie planejar uma série conceitual atravessando seis anos e meio, na história indie de Taiwan não há segundo grupo de comparação.
+Quatro álbuns, quatro cidades, quatro estações, quatro estilos musicais. Para uma banda independente planejar uma série conceitual que durasse seis anos e meio, não há outro paralelo na história do indie em Taiwan.
 
-A flipermag em 2016 fez um balanço do Projeto Vivaldi fechando com uma frase:
+Em uma análise geral do Projeto Vivaldi publicada pela flipermag em 2016, o texto conclui com uma frase:
 
-> "A 'Primavera' em Taitung pertence ao folk caloroso, o 'Verão' em Londres pertence ao rock apaixonado, o 'Outono' em Pequim pertence à poesia melancólica, o 'Inverno' em Berlim pertence ao clássico solene."[^20]
+> "『Primavera』 em Taitung é um folk caloroso; 『Verão』 em Londres é um rock apaixonado; 『Outono』 em Pequim é uma poesia melancólica; 『Inverno』 em Berlim é um clássico solene."[^20]
 
-Os detalhes de produção do 《Winter Endless》 merecem uma pausa especial. O único com formação musical acadêmica do Sodagreen, A-kung: Kung Yu-chi: sozinho, recluso por três meses, completou uma partitura sinfônica para 70 músicos[^12]. Na gravação em Berlim, colaboraram com a orquestra sinfônica de 60 da German Pops Orchestra. Banda indie de Taiwan gravando álbum inteiro com orquestra sinfônica profissional no exterior, na época era especificação muito rara.
+Os detalhes de produção de 《冬 未了》 merecem uma pausa especial. A-Gong (Gong Yu-qi), o único membro do Sodagreen com formação musical acadêmica, passou três meses isolado para completar a partitura de uma orquestra de 70 músicos[^12]. Durante as gravações em Berlim, eles colaboraram com a orquestra sinfônica de 60 músicos da German Pops Orchestra. Para uma banda indie taiwanesa colaborar com uma orquestra profissional estrangeira para gravar um álbum inteiro, era um padrão extremamente raro na época.
 
-> 💡 **Você sabia?** O segundo do Projeto Vivaldi 《Verão／Fúria》 gravado no Miloco Studios em Londres, gasto segundo reportagens beirava dez milhões de dólares taiwaneses[^22]. Uma banda indie ousar gastar dez milhões para ir a Londres gravar um álbum, este número na indústria indie musical de Taiwan da época era quase antissenso comum — a maioria das bandas indie gravava álbum com orçamento menos de um décimo disso. Chamar o Projeto Vivaldi de "artigo de luxo" não é exagero, mas o luxo teve retorno: seis anos e meio depois, o 27º Golden Melody Awards de uma vez deu cinco prêmios ao 《Winter Endless》.
+> 💡 **Você sabia?** O segundo álbum do Projeto Vivaldi, 《夏／狂熱》, foi gravado no Miloco Studios em Londres, com custos relatados próximos de NT$ 10 milhões[^22]. Uma banda independente ousar gastar NT$ 10 milhões para gravar um álbum em Londres era algo quase sem precedentes na indústria musical indie de Taiwan daquela época — o orçamento de gravação da maioria das bandas indie não chegava a um décimo desse valor. Não é exagero chamar o Projeto Vivaldi de "artigo de luxo", mas foi um luxo produtivo: seis anos e meio depois, o 27º Golden Melody Awards concedeu de uma só vez cinco prêmios ao 《冬 未了》.
 
-O resultado do 27º Golden Melody Awards de 2016 foi a coroação oficial de toda a série Vivaldi:
+Os resultados do 27º Golden Melody Awards em 2016 foram a coroação oficial de toda a série do Projeto Vivaldi:
 
-- Melhor álbum mandarim: **《Winter Endless》**
-- Melhor banda: **Sodagreen**
-- Melhor produtor de álbum: **Lin Wei-che**
-- Melhor letrista: **Wu Ching-feng** (〈He Raised His Right Hand to Name〉)
-- Melhor arranjador: **Sodagreen + Lin Wei-che** (〈Glorious Sorrow〉)[^25]
+- Melhor Álbum de Mandarim: **《冬 未了》**
+- Melhor Banda: **Sodagreen**
+- Melhor Produtor de Álbum: **Lin Wei-che**
+- Melhor Letrista: **Wu Qing-feng** (por 〈他舉起右手點名〉)
+- Melhor Arranjador: **Sodagreen + Lin Wei-che** (por 〈痛快的哀艷〉)[^25]
 
-Um álbum cinco Golden Melody, este desempenho na história do Golden Melody é caso raro. Do 18º em 2007 ao 27º em 2016, o Sodagreen levou "melhor banda" três vezes: uma banda levar três vezes o Golden Melody de melhor banda significa que sua posição no sistema de avaliação mainstream da música chinesa já era estável.
+Ganhar cinco prêmios Golden Melody com um único álbum é um caso raro na história do premiação em Taiwan. De 2007 (18º) até 2016 (27º), o Sodagreen conquistou o título de "Melhor Banda" três vezes: uma banda vencendo três vezes o prêmio de Melhor Banda no Golden Melody significa que seu status dentro do sistema de jurados principais da cena musical de língua chinesa já estava consolidado.
 
-O crítico Hou An escreveu uma resenha na época do 《Winter Endless》, com uma frase muito citada pelos fãs:
+O crítico musical Hou An escreveu uma crítica na época do lançamento de 《冬 未了》, contendo uma frase que foi citada por muitos fãs:
 
-> "Não ter resposta, costuma ser a única resposta da vida."[^26]
+> "Não ter uma resposta é, geralmente, a única resposta da vida."[^26]
 
-O crítico Ji Ming-shui escreveu no media independente "Stand News" um balanço do Projeto Vivaldi. Colocou a série toda no debate das bandas indie de Taiwan "do independente para o mercado", achando que a relação entre independente e mercado não é dicotomia preto-e-branco, embalagem refinada e ofício musical não são coisas mutuamente exclusivas[^27].
+O crítico Ji Ming-shui escreveu uma análise geral do Projeto Vivaldi no meio independente "The News". Ele colocou toda a série no contexto da discussão sobre as bandas indie de Taiwan "indo do independente para o mercado", argumentando que a relação entre o independente e o mercado não é uma dicotomia de preto e branco, e que um embalagem refinada e habilidade musical não são coisas mutuamente exclusivas[^27].
 
-Esta frase depois virou o quadro de entendimento do Projeto Vivaldi: o Sodagreen não "virou" mainstream vindo do independente, eles fizeram foi pegar "independente" e "sucesso no mercado mainstream" — dois conceitos que o hábito opõe — e derrubar diretamente essa oposição.
+Essa frase tornou-se a moldura pela qual o Projeto Vivaldi é compreendido: o Sodagreen não "migrou" do independente para o mainstream; o que eles fizeram foi derrubar diretamente a oposição entre os conceitos de "independente" e "sucesso no mercado mainstream", que costumam ser colocados um contra o outro.
 
-Após o fechamento do Projeto Vivaldi, o Sodagreen no segundo semestre de 2016 anunciou a turnê de despedida "After Summer": cinco cidades, nove shows: Pequim (homônimo + Little Universe), Guangzhou (Incomparable Beauty + Spring Daylight), Hong Kong (Sing With Me + Ten Years Moment), Shanghai (Summer Frenzy + What Are You Worrying About), Wuhan (Autumn Stories + Winter Endless)[^28]. Cada show usava o repertório de dois álbuns como tema.
+Após o encerramento do Projeto Vivaldi, o Sodagreen anunciou na segunda metade de 2016 a turnê de despedida "After Summer": cinco cidades, nove shows: Pequim (álbum homônimo + 《小宇宙》), Guangzhou (《無與倫比的美麗》 + 《春日光》), Hong Kong (《陪我歌唱》 + 《十年一刻》), Xangai (《夏狂熱》 + 《你在煩惱什麼》) e Wuhan (《秋故事》 + 《冬未了》)[^28]. Cada show utilizava faixas de dois álbuns para compor o tema.
 
-O Sodagreen usou esta turnê para corresponder a doze anos de obra: do álbum homônimo de 2005 ao 《Winter Endless》 de 2015: e caminhou para aquele momento de 2017 que ninguém previu.
+Com essa turnê, o Sodagreen correspondeu a toda a sua obra de doze anos: desde o álbum homônimo de 2005 até 《冬 未了》 de 2015, caminhando em direção ao momento de 2017 que ninguém esperava que acontecesse.
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/NA4otP-v6iI" title="Sodagreen〈Incomparable Beauty〉2007 MV original" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/NA4otP-v6iI" title="Sodagreen 〈無與倫比的美麗〉 2007 MV original" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_〈Incomparable Beauty〉MV original de 2007 — faixa do álbum homônimo, terceiro álbum de estúdio do Sodagreen, o 〈Four Seasons Capriccio〉 deste álbum é o ponto de partida do Projeto Vivaldi, também rendeu ao Sodagreen o 19º Golden Melody Awards de melhor banda em 2008._
+_MV original de 2007 de 〈無與倫比的美麗〉 — incluído no álbum homônimo, o terceiro álbum de estúdio do Sodagreen. A canção 〈四季狂想〉 deste álbum foi o ponto de partida para o Projeto Vivaldi e levou o Sodagreen a vencer como Melhor Banda no 19º Golden Melody Awards em 2008._
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/mvAJ-KwhGrk" title="Sodagreen〈Frenzy〉Fever Live in The Pool documentário de gravação em Londres" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/mvAJ-KwhGrk" title="Sodagreen 〈狂熱〉 Fever Live in The Pool registro de gravação em Londres" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_Período de gravação do 《Verão／Fúria》 do Sodagreen em 2009 no Miloco Studios "The Pool" em Londres, documentário lançado pelo canal oficial. O lendário estúdio comprado nos primeiros anos por Roger Waters do Pink Floyd, depois gerido pela Miloco. Uma banda indie de Taiwan ousar vir gravar aqui, na época era quase caso único._
+_Registro do período de gravação de 《夏／狂熱》 pelo Sodagreen no Miloco Studios "The Pool" em Londres, em 2009, posteriormente lançado pelo canal oficial. O lendário estúdio foi adquirido por Roger Waters, do Pink Floyd, anos atrás e depois assumido pela Miloco. Na época, era quase um caso isolado uma banda independente de Taiwan voar até lá para gravar._
 
----
+## O Último Bis na Praça da Liberdade
 
-## O último bis na Liberty Square
+![Primeiro plano do palco durante a turnê mundial de 10 anos de "Audiovisual e Ilusão no Ar" em 2014, com Sodagreen se apresentando](/article-images/music/sodagreen-vivaldi-tour-2014-09.webp)
+_Show da turnê mundial de 10 anos de "Audiovisual e Ilusão no Ar" em 2014 — Da turnê de 10 anos em 2014 ao último bis na Praça da Liberdade em 2017, Sodagreen completou seu auge mainstream. Foto: Wikipedia user Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
 
-![2014 "Audiovisual e Ilusão no Ar" turnê mundial de 10 anos, palco do Sodagreen em ação](/article-images/music/sodagreen-vivaldi-tour-2014-09.webp)
-_2014 "Audiovisual e Ilusão no Ar" turnê mundial de 10 anos ao vivo — do 10º aniversário em 2014 ao último bis na Liberty Square em 2017, o Sodagreen completou seu auge mainstream. Foto: usuário Wikipedia Solomon203, CC BY-SA 3.0. [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sodagreen)._
+1 de janeiro de 2017, National Concert Hall.
 
-1º de janeiro de 2017, National Concert Hall.
+Naquele dia, Sodagreen colaborou com a NSO (National Symphony Orchestra) em um concerto chamado "Music Project"[^29]. Este foi o momento em que Sodagreen se tornou a primeira banda taiwanesa a realizar um show no National Concert Hall: antes disso, o palco do National Concert Hall era considerado por padrão um espaço para música clássica, ópera e artes interdisciplinares; bandas de pop não constavam nessa lista.
 
-Naquele dia o Sodagreen fez com a NSO National Symphony Orchestra um concerto chamado "Projeto Música"[^29]. Foi a primeira vez que uma banda de Taiwan subiu ao palco do National Concert Hall para fazer show: antes disso, o palco do National Concert Hall era tido por padrão como domínio de música clássica, ópera, arte interdisciplinar, banda pop não estava na lista.
+Após o término do "Music Project", a história ainda não havia acabado. Naquela mesma noite, Sodagreen custeou a montagem de um palco na Praça de Artes do National Theater and Concert Hall (conhecida hoje por todos como Praça da Liberdade) e permitiu que os fãs escolhessem as músicas: eles chamaram este evento de "Último Bis"[^3]. Estima-se que cerca de 20 mil pessoas estivessem do lado de fora.
 
-Após o "Projeto Música", a história não acabou. Naquela noite, o Sodagreen na Liberty Square (a praça entre os dois salões, como todos conhecem hoje) montou do próprio bolso um palco, abriu para fãs pedirem músicas: chamaram este show de "último bis"[^3]. Plateia estimada em vinte mil pessoas.
+Wu Qingfeng gritou para todos naquele palco:
 
-Wu Ching-feng naquele palco gritou para todos:
+> 「Olá a todos os amigos do universo, nós somos Sodagreen.」[^3]
 
-> "Olá amigos de todo o universo, nós somos o Sodagreen."[^3]
+Essa frase retornaria em outra versão no Taipei Arena durante o show "Chitang de Sodagreen" em 2023. Mas, no momento de 1º de janeiro de 2017, essa frase era um adeus.
 
-Esta frase depois na noite do Taipei Arena em 2023 voltaria em outra versão. Mas em 1º de janeiro de 2017, era uma despedida.
+No dia seguinte, 2 de janeiro de 2017, Sodagreen anunciou oficialmente o hiato[^5].
 
-No dia seguinte, 2 de janeiro de 2017, o Sodagreen anunciou oficialmente hiato[^5].
+Sobre o motivo do hiato, a versão oficial na época era de um "hiato de três anos" — esta afirmação foi anunciada por Lin Wei-che em 1º de outubro de 2016[^30]. Com o hiato de três anos, o retorno estava planejado para 2019.
 
-Sobre o motivo do hiato, a versão oficial na época era "hiato de três anos" — este anúncio foi feito por Lin Wei-che em 1º de outubro de 2016[^30]. Três anos de hiato, pelo plano, deviam voltar em 2019.
+Mas os eventos subsequentes desestruturaram todos os planos.
 
-Mas o que veio depois bagunçou todos os planos.
+No segundo semestre de 2019, quando os membros do Sodagreen tentaram lançar novas músicas sob o nome "Accusefive", a relação jurídica entre eles e Lin Wei-che (e sua empresa) entrou em processo judicial. Durante o processo de litígio iniciado em 2020, Wu Qingfeng declarou sucessivamente fora dos tribunais e em petições: que o hiato foi 「imposto por Lin Wei-che」, que 「ele queria que eu não participasse do Sodagreen por cinco anos」 e que 「ele queria que eu deixasse a banda para seguir carreira solo, o que eu recusei terminantemente」[^31]. Essas declarações são versões unilaterais de eventos em litígio, constituindo acusações e defesas dentro de um processo jurídico; este artigo as registra como "declarações em litígio" e não como fatos históricos.
 
-No segundo semestre de 2019, quando os integrantes do Sodagreen tentaram relançar música com o nome "Oaeen", a relação legal com Lin Wei-che e suas empresas entrou em processo judicial. A partir de 2020, Wu Ching-feng em declarações extrajudiciais e em petições afirmou: o hiato "foi forçado por Lin Wei-che", "ele queria que eu cinco anos não participasse do Sodagreen", "ele queria que eu saísse para carreira solo, recusei terminantemente"[^31]. Estas declarações pertencem às alegações de uma das partes no litígio, são acusações e defesas no processo legal, este artigo as registra como "declarações no processo" e não como fato histórico.
+Em contrapartida, na declaração de renúncia à marca registrada em 2022, Lin Wei-che descreveu o estado da época da seguinte forma:
 
-Correspondentemente, Lin Wei-che na declaração de abertura de mão da marca em 2022 descreveu o estado da época assim:
+> 「No período mais grave da pandemia, eu estava em gestão autônoma, em casa, refletindo silenciosamente e me lembrando de cada detalhe do passado.」[^32]
 
-> "Na época mais grave da pandemia, me isolei em casa, pensei quietamente, lembrei do passado ponto a ponto."[^32]
+As versões das duas partes são diferentes, o que é comum em eventos sob litígio. O que podemos confirmar é: em 2 de janeiro de 2017, Sodagreen anunciou o hiato; em 6 de setembro de 2019, Wu Qingfeng lançou seu primeiro álbum de estúdio solo, 《太空人》 (Astronaut): este álbum foi posicionado como uma compilação de trabalhos individuais durante o período de hiato, não envolvendo a saída da banda[^33].
 
-As duas versões divergem, é o comum em eventos litigiosos. O que podemos confirmar é: 2 de janeiro de 2017, Sodagreen anuncia hiato; 6 de setembro de 2019, Wu Ching-feng lança primeiro álbum solo 《Astronaut》: este álbum posicionado como organização de obras pessoais durante o hiato, não envolve saída da banda[^33].
-
-Versão oficial do hiato, declarações unilaterais no processo, retrospectiva posterior de Lin Wei-che: três versões apontam interpretações diferentes, mas têm uma mesma âncora temporal: 1º de janeiro de 2017, aquele último bis na Liberty Square, foi o último passo do Sodagreen com o nome "Sodagreen". A próxima vez que subissem ao Taipei Arena com este nome, teria que esperar 2023.
+A explicação oficial do hiato, as declarações unilaterais no litígio e a retrospectiva posterior de Lin Wei-che: as três versões apontam para interpretações diferentes, mas todas compartilham um marco temporal comum: aquele último bis na Praça da Liberdade em 1º de janeiro de 2017 foi o último passo dado por Sodagreen sob o nome "Sodagreen". A próxima vez que eles subiram ao Taipei Arena com esse nome, só ocorreria em 2023.
 
 <div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
-  <iframe src="https://www.youtube.com/embed/IeAkBljDmI4" title="2017-01-01 último bis na Liberty Square ao vivo" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/IeAkBljDmI4" title="2017-01-01 Praça da Liberdade Último Bis ao vivo" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-_1º de janeiro de 2017, Sodagreen no último bis na Liberty Square. Cerca de vinte mil pessoas. No dia seguinte anunciou hiato._
+_1 de janeiro de 2017, Sodagreen no show do último bis na Praça da Liberdade. Cerca de 20 mil pessoas. O hiato foi anunciado no dia seguinte._
 
 ---
 
-## "A pessoa que eu um dia vi como pai"
+## 「A pessoa que eu costumava considerar como um pai」
 
-Nos dois ou três anos após o hiato, os integrantes do Sodagreen tentaram relançar música com o nome "Oaeen". Mas a relação legal entre "Oaeen" e "Sodagreen" entraria entre 2019 e 2021 em uma série de processos judiciais.
+Nos dois ou três anos após o hiato, os membros do Sodagreen tentaram lançar novas músicas sob o nome 「魚丁糸」 (Mandarin Fish). No entanto, a relação jurídica entre 「魚丁糸」 e o Sodagreen entrou em uma série de processos judiciais entre 2019 e 2021.
 
-A sequência processual aberta é assim[^34]:
+A sequência dos litígios é a seguinte[^34]:
 
-| Fase                  | Data           | Conteúdo                                                                                                                                                                                                          | Resultado                                                                                                        |
-| --------------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Medida cautelar cível | 2019 em diante | Lin Wei-che pediu duas vezes                                                                                                                                                                                      | Ambas indeferidas                                                                                                |
-| 1ª instância cível    | 16/04/2020     | Tribunal de Propriedade Intelectual 108 Min Zhu Su 134                                                                                                                                                            | Improcedente                                                                                                     |
-| Acusação criminal     | 24/02/2020     | Promotoria de Taipei acusa Wu Ching-feng por violação da Lei de Direitos Autorais (escopo: 2019/4-9 Hunan TV, 7-11 Festival Cerveja Kaohsiung, Macau, colégio afiliado NTNU, Hohaiyan, Chengdu Chao Yin Festival) | Processo 109 Zhi Su 5                                                                                            |
-| 2ª instância cível    | 01/04/2021     | 2ª instância do Tribunal de Propriedade Intelectual                                                                                                                                                               | Recurso improcedente (indenização 5 milhões totalmente perdida; 1ª instância 8 milhões → 2ª instância 5 milhões) |
-| 1ª instância criminal | 15/06/2021     | Sentença criminal 1ª instância do Tribunal de Taipei                                                                                                                                                              | Wu Ching-feng, empresa Harry's Crazy Co. inocentes                                                               |
-| Recurso criminal      | 01/09/2021     | Lado de Lin Wei-che                                                                                                                                                                                               | Desistiu do recurso                                                                                              |
+| Fase                        | Data             | Conteúdo                                                                                                                                                                                                                                       | Resultado                                                                                                                                   |
+| --------------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Medida Cautelar Civil       | A partir de 2019 | Lin Wei-che solicitou duas vezes                                                                                                                                                                                                               | Ambas as solicitações foram indeferidas                                                                                                     |
+| Primeira Instância Civil    | 16/04/2020       | Tribunal de Propriedade Intelectual, Caso 108 Min-Zhu Su No. 134                                                                                                                                                                               | Improcedência do pedido do autor                                                                                                            |
+| Indiciamento Criminal       | 24/02/2020       | Procuradoria de Taipei indiciou Wu Qingfeng por violação da Lei de Direitos Autorais (Escopo: Hunan TV em 04-09/2019, Festival de Cerveja de Kaohsiung 7-11, Macau, Shida Fuzhong, Ritual Marítimo de Gongliao, Festival de Música de Chengdu) | Número do caso: Taipei District Court 109 Zhi-Su No. 5                                                                                      |
+| Segunda Instância Civil     | 01/04/2021       | Segunda instância no Tribunal de Propriedade Intelectual                                                                                                                                                                                       | Apelação indeferida (derrota total na busca por NT$ 5 milhões; da primeira instância de NT$ 8 milhões → segunda instância de NT$ 5 milhões) |
+| Primeira Instância Criminal | 15/06/2021       | Sentença de primeira instância do Tribunal Distrital de Taipei                                                                                                                                                                                 | Wu Qingfeng e a empresa Harry Kun's Carnival Co., Ltd. foram declarados inocentes                                                           |
+| Apelação Criminal           | 01/09/2021       | Parte de Lin Wei-che                                                                                                                                                                                                                           | Desistência da apelação                                                                                                                     |
 
-Total: Lin Wei-che contra Wu Ching-feng, quatro derrotas cíveis mais uma criminal, cinco derrotas[^35]. O Liberty Times menciona "Ching-feng acumulou 275 composições" este número não é o escopo de violação na petição: 275 é o total de composições pessoais de Ching-feng até aquele momento, deve ser separado do escopo do processo[^36].
+Total: Lin Wei-che sofreu quatro derrotas civis consecutivas contra Wu Qingfeng, somadas a uma derrota criminal, totalizando cinco derrotas[^35]. A menção no relatório do _Liberty Times_ sobre o número "275 composições acumuladas por Qingfeng" não se refere ao escopo de infração indicado na petição: 275 é o número total de composições individuais de Qingfeng até aquele momento, e deve ser distinguido do escopo do litígio[^36].
 
-Em 30 de março de 2021, pouco antes da sentença da 2ª instância cível, Wu Ching-feng foi cercado pela mídia na porta do tribunal. Disse isto:
+Em 30 de março de 2021, pouco antes da sentença da segunda instância civil, Wu Qingfeng foi cercado pela mídia na saída do tribunal. Ele disse o seguinte:
 
-> "O professor em quem eu cegamente acreditava, uma pessoa que eu **um dia vi como pai**, por que virou assim?"[^36]
+> 「O professor em quem eu sempre acreditei cegamente, uma pessoa que eu costumava considerar como um pai, por que se tornou assim?」[^36]
 
-A palavra-chave desta frase é "um dia vi" — passado mais "vi como" (視為), não "eu sempre tratei como pai" essa versão presente mais subjetiva. Muitos veículos de segunda mão depois escreveram "eu sempre tratei ele como pai", mas confrontando o registro do repórter do Liberty Times naquele dia, a frase original é "uma pessoa que eu um dia vi como pai". Esta diferença não é purismo retórico: "um dia vi como" carrega mais peso que "sempre tratei como", o primeiro é um atestado de óbito de uma relação, o segundo apenas uma declaração emocional.
+A palavra-chave nesta frase é 「costumava considerar」 — o uso do passado com o verbo "considerar", e não uma versão no presente com perspectiva subjetiva como "eu o considero meu pai". Muitos veículos de mídia secundários que relataram essas palavras posteriormente escreveram "eu sempre o considerei um pai", mas, comparando com o registro original do repórter do _Liberty Times_ naquele dia, a frase original era 「uma pessoa que eu costumava considerar como um pai」. Esta diferença não é um purismo retórico: 「costumava considerar」 carrega muito mais peso do que 「sempre o considerei」; a primeira é a prova da morte de um relacionamento, enquanto a segunda é apenas uma declaração emocional.
 
-Dois meses depois, 11 de maio de 2021, Wu Ching-feng publicou no Facebook uma declaração pública de 4000 caracteres. Na época foi integralmente retranscrita por vários veículos. O início da declaração é assim:
+Dois meses depois, em 11 de maio de 2021, Wu Qingfeng publicou uma declaração pública de 4.000 palavras no Facebook. Esta declaração foi transcrita integralmente por vários meios de comunicação na época. O início da declaração foi assim:
 
-> "Na razão, na emoção, não tenho nenhuma dívida, sou razoável, legal, benevolente até o fim."[^37]
+> 「Em termos de razão e de sentimento, não devo nada a ninguém; fui totalmente razoável, legal e cumpri todos os meus deveres.」[^37]
 
-"Na razão, na emoção, não tenho nenhuma dívida" usa um duplo espelho do chinês clássico, colocando argumentação legal e argumentação emocional no mesmo nível. Parte da mídia de segunda mão depois condensou para "não tenho um pingo de remorso" no título, mas "não tenho um pingo de remorso" não é a versão caractere por caractere do original no Facebook. Este artigo adota do original no Facebook "na razão, na emoção, não tenho nenhuma dívida" como citação.
+A frase 「Em termos de razão e de sentimento, não devo nada a ninguém」 utiliza uma estrutura paralela derivada do chinês clássico, tratando o argumento jurídico e o argumento emocional no mesmo nível. Posteriormente, parte da mídia secundária condensou este trecho em "não sinto um pingo de culpa" nos títulos, mas "não sinto um pingo de culpa" não é a versão literal do texto original do Facebook. Este artigo utiliza 「Em termos de razão e de sentimento, não devo nada a ninguém」, conforme o original do Facebook, como citação.
 
-O final desta declaração de 4000 caracteres é assim:
+O encerramento desta declaração de 4.000 palavras foi esta frase:
 
-> "A música uma vez que perde a alma, só resta técnica; a lei uma vez que ignora o coração humano, produz brechas, vira apenas texto."[^37]
+> 「Uma vez que a música perde a alma, resta apenas a técnica; e uma vez que a lei ignora o coração humano e gera lacunas, torna-se apenas texto.」[^37]
 
-Um músico num processo de marca colocando música e lei lado a lado como dois sistemas que podem perder o coração humano, o peso desta frase está em que não é acusação ao outro, é acusação a toda uma estrutura que faz gente ir parar no tribunal.
+Quando um músico, durante um litígio de marca registrada, coloca a música e a lei lado a lado como dois sistemas que podem perder o coração humano, o peso desta frase reside no fato de que não é uma acusação contra a outra parte, mas sim uma acusação contra toda uma estrutura que leva as pessoas ao tribunal.
 
-> ⚠️ **Ponto de controvérsia**: Em junho de 2025, o Tribunal de Propriedade Intelectual em 1ª instância condenou Lin Wei-che a pagar 23,55 milhões, Sodagreen venceu. Mas o escopo da ação original do Sodagreen era apropriação de receitas de shows e direitos autorais: estimado em quase 470 milhões[^38]. Esta batalha desde a medida cautelar de 2019 até a condenação de 2025 no tribunal de propriedade intelectual já passa de seis anos — e **ainda não acabou**. A diferença entre o valor condenado e o valor alegado na ação original é a parte que este processo ainda vai levar anos para percorrer.
+> ⚠️ **Ponto de controvérsia**: Em junho de 2025, a primeira instância do Tribunal de Propriedade Intelectual decidiu que Lin Wei-che deveria pagar NT$ 23,55 milhões, com vitória para o Sodagreen. No entanto, o escopo da acusação original do Sodagreen era a apropriação indébita de quase NT$ 470 milhões em receitas de shows e direitos autorais[^38]. Esta batalha começou com o pedido de medida cautelar civil em 2019 e chegou à indenização por propriedade intelectual em 2025, totalizando mais de seis anos — e ainda não terminou. A disparidade entre o valor da indenização e o valor alegado na acusação original é a parte que este litígio continuará a percorrer nos próximos anos.
 
----
+## Desconstruindo o nome de uma banda
 
-## Desmontando o nome de uma banda
+Em 23 de agosto de 2019, a "Oaeen Co., Ltd." realizou o seu registo comercial no Ministério da Economia[^39]. Em 3 de julho de 2020, eles anunciaram oficialmente ao público, sob o nome da banda, que passariam a lançar música como "Oaeen"; em 31 de julho, realizaram o primeiro concerto sob o nome "Oaeen"[^39].
 
-Em 23 de agosto de 2019, a "Oaeen Co. Ltd." registrou-se no Ministério de Assuntos Econômicos[^39]. Em 3 de julho de 2020, anunciaram oficialmente como banda lançar música com o nome "Oaeen"; 31 de julho fizeram o primeiro show como "Oaeen"[^39].
+O nome "Oaeen" é uma desconstrução das palavras de Sodagreen (Sodagreen):
 
-"Oaeen" (魚丁糸) é a desconstrução do Sodagreen (蘇打綠):
+- 蘇 (Sū) = 艹 + 魚 + 禾
+- 打 (Dǎ) = 扌 + 丁
+- 綠 (Lǜ) = 糸 + 彔
 
-- 蘇 = 艹 + 魚 + 禾
-- 打 = 扌 + 丁
-- 綠 = 糸 + 彔
+Ao extrair os três radicais "魚" (peixe), "丁" (homem/adulto) e "糸" (seda), formou-se "魚丁糸" (Oaeen). A grafia em inglês é Oaeen: estas cinco letras também foram selecionadas a partir do antigo nome da banda, "S**o**d**a**gr**een**", escondendo as letras retiradas dentro do novo nome.
 
-Pegam os radicais "peixe" (魚), "ding" (丁), "seda" (糸), formam "Oaeen" (魚丁糸). Em inglês escreve-se Oaeen: estas cinco letras também saíram do antigo nome "S**o**d**a**gr**een**", escondendo o nome tirado dentro das letras do novo nome.
+Esta ideia de desconstrução não surgiu apenas em 2019. Já em 2005, antes do lançamento do primeiro álbum homónimo de Sodagreen, eles já utilizavam este nome em discos de audição prévia. Em 2016, quando Sodagreen realizava a digressão de despedida _After Summer_, eles também se inscreveram num palco secundário do Ocean Music Festival sob o pseudónimo "Oaeen": foi uma performance ritualística que utilizou o "nome de alter ego" para regressar ao local onde tudo começou.
 
-Esta ideia de desconstrução não nasceu em 2019. Já em 2005, antes do primeiro álbum homônimo do Sodagreen, usaram este nome na fita demo. Em 2016, quando o Sodagreen estava na turnê de despedida After Summer, também subiram ao pequeno palco do Hohaiyan com o nome "alter ego" "Oaeen": foi uma performance ritualística de voltar com "nome alter ego" ao local onde tudo começou.
+Os nomes artísticos de "alter ego" dos seis membros da Oaeen são os seguintes[^40]:
 
-Os seis integrantes com seus nomes alter ego "Oaeen" são assim[^40]:
+| Nome Real | Alter Ego Oaeen |
+| --------- | --------------- |
+| Qingfeng  | Rìchū           |
+| Xinyi     | Xiāngwǒ         |
+| Xiaowei   | Bānǚ            |
+| Afu       | Kětián          |
+| Jiakai    | Shǐdòu          |
+| Agong     | Jīnbā           |
 
-| Nome real  | Alter ego Oaeen        |
-| ---------- | ---------------------- |
-| Ching-feng | Nascer do Sol (日出)   |
-| Hsin-yi    | Perfume Eu (香我)      |
-| Hsiao-wei  | Oito Mulheres (八女)   |
-| A-fu       | Campo Permitido (可田) |
-| Chia-kai   | Porco Feijão (豕豆)    |
-| A-kung     | Ouro Oito (金八)       |
+Cada nome artístico é uma recombinação ou variação de um radical do nome real: "Qingfeng → Rìchū" utiliza o radical "日" (sol) da palavra Qing e a imagem de Feng; "Xinyi → Xiāngwǒ" utiliza o "香" (perfume) de Xin com a simetria de Yi; "Xiaowei → Bānǚ" é uma desconstrução direta. O nome dos fãs é "Floating Duckweed" (Fúpíng), e os fãs chamam-se "Chitang" — o título do concerto de 2023 no Taipei Arena, 「池堂影夜」, derivou diretamente do nome do clube de fãs "Chitang".
 
-Cada nome artístico é recomposição ou transformação de algum radical do nome real: "Ching-feng → Nascer do Sol" usa o "sol" (日) do "ching" (青) mais a imagem de "feng" (峰); "Hsin-yi → Perfume Eu" usa o "perfume" (香) do "hsin" (馨) mais o simétrico de "yi" (儀); "Hsiao-wei → Oito Mulheres" é desconstrução direta. Código dos fãs chama-se "Lentilha-d'água" (浮萍), fã-clube chama-se "Sala do Lago" (池堂) — o nome deste show no Taipei Arena em 2023 "Noite de Sombras da Sala do Lago" (池堂影夜) vem do fã-clube "Sala do Lago".
+A existência da Oaeen vai muito além de ser um mero substituto. É uma desconstrução, um alter ego e um protesto: quando as três palavras de "Sodagreen" não puderam ser usadas devido a questões de propriedade de marca, eles desconstruíram essas palavras, selecionaram os radicais e recombinaram-nos num novo nome para continuar a fazer música.
 
-A existência do "Oaeen" vai muito além de substituto. É uma desconstrução, um alter ego, um protesto: quando "Sodagreen" estes três caracteres por causa da titularidade da marca não podiam ser usados, eles desmontaram estes três caracteres, extraíram os radicais, recompostos em outro nome, continuaram fazendo música.
+> 📝 **Nota do Curador**: Ao observar a Oaeen no contexto da música indie e dos símbolos de resistência em Taiwan, percebe-se que o seu espírito partilha semelhanças com a tradição de "mudar nomes por homofonia" ou "mudar nomes por desconstrução" usada nos movimentos sociais taiwaneses desde a década de 1990 — o próprio nome torna-se um veículo de resistência. A diferença é que, nos movimentos sociais, a desconstrução serve frequentemente para tornar o nome do adversário ofensivo (por exemplo, alterando um nome oficial para algo pejorativo), enquanto a Oaeen desconstrói e preserva o seu próprio nome original; é uma abordagem de "estou a esconder temporariamente o meu próprio nome, mas você consegue reconhecê-lo". Este ato não é provocador, mas é firme — uma banda que foi privada do seu nome original usa a desconstrução para continuar a dizer: "nós ainda estamos aqui".
 
-> 📝 **Nota do curador**: Colocando "Oaeen" no fio da indie de Taiwan e dos símbolos de protesto, descobre-se que seu espírito comunica com a tradição pós-anos-90 dos movimentos sociais de Taiwan de "renomeação por homofonia", "renomeação por desconstrução" — o próprio nome é veículo do protesto. Diferença está em: a desconstrução dos movimentos sociais costuma desmontar o nome do outro para ficar feio (ex: transformar nome oficial em pejorativo), Oaeen desmonta o **próprio** nome original preservando-o, é um "eu escondo meu nome original temporariamente mas você consegue ver" . Este gesto não provoca, mas é firme — uma banda privada do nome original, usa desconstrução para continuar dizendo "nós ainda estamos".
+Após a formação da Oaeen, eles lançaram um plano maior: "reproduzir" e regravar todas as obras da era Sodagreen.
 
-Após a criação do Oaeen, eles iniciaram um plano maior: "regravar" todas as obras da era Sodagreen.
+A primeira peça deste projeto de reprodução foi a versão da Oaeen do primeiro álbum homónimo de Sodagreen, intitulado 《不同名專輯》 (Álbum Sem Nome)[^41]. Foi lançado digitalmente em 14 de janeiro de 2022 e em formato físico em 18 de fevereiro. A segunda peça foi o lançamento simultâneo de 《小宇宙（魚版）》 (Little Universe - Versão Peixe).
 
-A primeira do plano de regravação é a versão Oaeen do primeiro álbum homônimo do Sodagreen, batizada 《Álbum de Nome Diferente》[^41]. 14 de janeiro de 2022 lançamento digital, 18 de fevereiro lançamento físico. Segunda é 《Little Universe (Versão Peixe)》 lançada junto.
+A premissa do projeto de reprodução é: cada álbum de reprodução deve ser gravado com o "dobro do orçamento" e conter o "dobro de faixas". As 11 músicas originais são expandidas para 22, sendo algumas novas arranjos das antigas e outras B-sides não lançadas na época. O plano prevê a regravação de mais de 200 canções[^41]: este número é o objetivo anunciado pela própria Oaeen, devendo ser distinguido das "275 canções" mencionadas no âmbito do litígio.
 
-A configuração do plano de regravação é: cada álbum regravado com "orçamento dobrado" gravando "repertório dobrado". As 11 faixas originais expandidas para 22, parte rearranjos de velhas músicas, parte B-sides inéditas da época. Plano todo prevê regravar mais de 200 músicas[^41]: este número é meta pública do próprio Oaeen, separada das "275 músicas" do escopo do processo.
+A reprodução da _Vivaldi's Four Seasons_ também está planeada, com a continuidade prevista até 2025.
 
-A regravação da quarta estação do Vivaldi também está no plano, seguindo cronograma até 2025.
+O significado deste projeto de reprodução reside aqui: enquanto o nome "Sodagreen" não voltava para as mãos deles entre 2019 e 2022, eles usaram o nome "Oaeen" para cantar, arranjar e gravar novamente todas as canções da era Sodagreen. A Oaeen tornou-se uma "casca jurídica" que permite que as músicas de Sodagreen continuem a ser cantadas ao vivo, compradas e a gerar rendimentos: além disso, cada vez que a Oaeen canta uma música de Sodagreen, está a separar ligeiramente essas canções da sua propriedade jurídica original.
 
-O significado do plano de regravação está aqui: quando o nome "Sodagreen" entre 2019 e 2022 ainda não tinha voltado para as mãos deles, eles usaram o nome "Oaeen" para cantar de novo todas as músicas da era Sodagreen, rearranjar de novo, gravar de novo. "Oaeen" virou uma carcaça legal que permite as músicas do Sodagreen continuarem sendo cantadas ao vivo, continuarem sendo compradas, continuarem gerando receita: e, cada vez que Oaeen canta música do Sodagreen, equivale a cortar um pouco estas músicas da titularidade legal original.
+## "É hora de deixar para trás" e "Nós somos Sodagreen"
 
----
+30 de maio de 2022: no aniversário de formação da Sodagreen — a mesma data de 2004, quando o grupo lançou 《空氣中的視聽與幻覺》 (Audiovisual e Ilusão no Ar) no School Rock da Universidade de Nanshan — Lin Wei-che publicou um comunicado no Facebook anunciando que desistiria da propriedade da marca "Sodagreen".
 
-## "Já devia largar" e "Nós somos o Sodagreen"
+Os trechos cruciais do comunicado eram os seguintes[^32][^42]:
 
-30 de maio de 2022: dia da formação do Sodagreen, ou seja, 2004 aquele "School Rock" da NCCU lançando 《Audiovisual e Ilusão no Ar》 na mesma data: Lin Wei-che no Facebook publicou declaração anunciando abertura de mão da titularidade da marca "Sodagreen Sodagreen".
-
-Trechos-chave da declaração[^32][^42]:
-
-> "Esta história chegando hoje, uma voz interior me diz 'já devia largar'."
+> "Este assunto chegou ao ponto de hoje, e há uma voz interior me dizendo que 'é hora de deixar para trás'."
 >
-> "Na época mais grave da pandemia, me isolei em casa, pensei quietamente, lembrei do passado ponto a ponto. Sei que devo tomar uma decisão, largar o passado, bom ou ruim tudo igual. Por isso decido abrir mão da titularidade da marca. E abençoo este nome para ter futuro melhor."
+> "Durante o período mais grave da pandemia, eu gerenciei minha própria rotina em casa, refletindo silenciosamente e lembrando-me de cada detalhe do passado. Eu sabia que precisava tomar uma decisão, deixar o passado para trás, independentemente de ser bom ou ruim. Por isso, decidi renunciar à propriedade da marca. E desejo que este nome tenha um futuro melhor."
 >
-> "A lei ajuda a clarificar fatos, mas também destrói o afeto e a confiança entre pessoas."
+> "A lei ajuda a esclarecer os fatos, mas também destrói os sentimentos e a confiança entre as pessoas."
 >
-> "Life is short, desejo saúde e paz a todos, abençoo vocês."
+> "Life is short, espero que todos tenham saúde e paz. Desejo o melhor a vocês."
 
-"Já devia largar" (該放下了) três caracteres foram amplamente citados. Mas o contexto completo é "esta história chegando hoje, uma voz interior me diz 'já devia largar'" — uma parte que perdeu cinco processos seguidos, descreve a decisão de abrir mão da marca como guia de uma "voz interior". Esta declaração foi integralmente publicada pela CNA, Blow, Marie Claire entre outros.
+As três palavras "é hora de deixar para trás" foram amplamente citadas. No entanto, o contexto completo era: "Este assunto chegou ao ponto de hoje, e há uma voz interior me dizendo que 'é hora de deixar para trás'" — uma parte envolvida em cinco derrotas consecutivas em processos judiciais descrevendo a decisão de renunciar à marca como uma orientação de uma "voz interior". Este comunicado foi publicado na íntegra por diversos veículos de comunicação, como a Central News Agency, Blow e Marie Claire.
 
-O trâmite legal da marca não foi tão dramático quanto a declaração. Lin Wei-che abriu mão de seis marcas relacionadas a "Sodagreen Sodagreen": cinco foram pedidas pela Lin Wei-che Music Community entre 2007 e 2008, transferidas para a empresa em 2013; outra foi pedida diretamente pela empresa em março de 2013[^43]. Lin Wei-che abrir mão não significa que integrantes do Sodagreen obtêm automaticamente: após abrir mão, alguém precisa pedir de novo. Resultado final: o Escritório de Propriedade Intelectual do Ministério de Assuntos Econômicos (TIPO) em 1º de outubro de 2022 publicou, o nome "Sodagreen" obtido pela "Sodagreen Co. Ltd." com direito de marca por 10 anos[^44].
+O processo jurídico de tratamento da marca não foi tão dramático quanto o comunicado. Lin Wei-che abandonou um total de seis marcas relacionadas à "Sodagreen": cinco delas foram solicitadas pela Lin Wei-che Music Society entre 2007 e 2008, sendo transferidas para a empresa em 2013; a outra foi solicitada diretamente pela empresa em março de 2013[^43]. A renúncia de Lin Wei-che à marca não significava que os membros da Sodagreen a obteriam automaticamente: após sua desistência, era necessário que alguém fizesse um novo pedido. O resultado final foi: em 1º de outubro de 2022, o Departamento de Propriedade Intelectual (TIPO) do Ministério da Economia anunciou que o nome do grupo "Sodagreen" teve o direito de marca obtido pela "Sodagreen Co., Ltd." por um período de 10 anos[^44].
 
 18 de fevereiro de 2023. Taipei Arena.
 
-Show do Sodagreen como "Oaeen", nome 《Noite de Sombras da Sala do Lago》: "Sala do Lago" é código do fã-clube, "Sombras da Noite" é imagem noturna. Dois shows, vinte mil espectadores[^1]. Quando o vocalista subiu ao palco, respirou fundo, gritou:
+A Sodagreen realizou um concerto sob o nome de "Wu Ding-si", intitulado 《池堂影夜》: "Chi Tang" é o codinome do fã-clube, e "Ying Ye" evoca a imagem da noite. Duas apresentações, vinte mil espectadores[^1]. Quando o vocalista subiu ao palco e respirou fundo, o que ele gritou foi:
 
-> "Olá amigos de todo o universo, nós somos o **'Sodagreen'**!"[^1]
+> "Olá a todos os amigos de todo o universo, nós somos a 'Sodagreen'!"[^1]
 
-Esta frase na Liberty Square em 2017 no último bis já tinha aparecido uma vez. Aquela foi despedida. Esta no Taipei Arena em 2023 na Noite de Sombras da Sala do Lago, foi volta.
+Essa frase já havia aparecido uma vez durante o último bis na Praça da Liberdade em 2017. Naquela ocasião, era uma despedida. Em 2023, no concerto 《池堂影夜》 na Taipei Arena, era um retorno.
 
-Três meses depois, 30 de maio de 2023: de novo 30 de maio: Sodagreen no Chiang Kai-shek Memorial Hall fez show gratuito 《Sodagreen Round 2》. Wu Ching-feng no palco disse[^45]:
+Três meses depois, em 30 de maio de 2023: novamente o dia 30 de maio. A Sodagreen realizou o concerto gratuito 《Sodagreen Round 2》 no Memorial Hall de Chiang Kai-shek. Wu Qingfeng disse no palco[^45]:
 
-> "Esperamos muito tempo, 6 anos né, finalmente posso dizer, nós somos o Sodagreen."
+> "Esperei muito tempo, uns 6 anos, para finalmente poder dizer: nós somos a Sodagreen."
 
-"6 anos" este número, é de 2 de janeiro de 2017 anunciando hiato até 2023.
+O número "6 anos" refere-se ao período contado desde o anúncio do hiato em 2 de janeiro de 2017 até 2023.
 
-Após o retorno, a turnê internacional do Sodagreen reativou. 22 a 24 de março de 2024, três noites no Hong Kong Coliseum: primeira parada da turnê de retorno "Vinte Anos Num Instante"[^46]. 20 de abril de 2025, Londres OVO Arena Wembley: primeira vez do Sodagreen fazendo show nível arena em Londres. 29 de maio de 2025, Tóquio[^47].
+Após o retorno, a turnê internacional da Sodagreen foi reiniciada. De 22 a 24 de março de 2024, três shows no Coliseu de Hong Kong: esta foi a primeira etapa do retorno com a turnê 《二十年一刻》[^46]. Em 20 \ de abril de 2025, no OVO Arena Wembley, em Londres: este será o primeiro concerto da Sodagreen em uma arena de grande porte em Londres. Em 29 de maio de 2025, em Tóquio[^47].
 
-> 💡 **Você sabia?** O primeiro show no exterior do Sodagreen foi 11 de agosto de 2007, no Republic Polytechnic Cultural Centre em Singapura, show "Verão Especial Green Deste Ano"[^48]. De Singapura ao Wembley Arena em Londres, este arco de turnê no exterior levou quase dezoito anos.
+> 💡 **Você sabia?** A primeira apresentação internacional da Sodagreen foi em 11 de agosto de 2007, no Centro Cultural do Republic Polytechnic, em Singapura, com o concerto "Special Green This Summer"[^48]. De Singapura à Wembley Arena em Londres, esse arco de turnês internacionais percorreu quase dezoito anos.
 
----
+## Mensalidade de NT$ 470 milhões: a lição de marcas registradas para as bandas indie de Taiwan
 
-## Mensalidade 470 milhões: a aula de marca das bandas indie de Taiwan
+Em junho de 2025, o tribunal de primeira instância do Tribunal de Propriedade Intelectual proferiu a sentença: Lin Wei-che deve pagar NT$ 23,55 milhões à Sodagreen[^38]. O escopo original das acusações da Sodagreen incluía a apropriação indébita de receitas de shows e direitos autorais, estimadas em quase NT$ 470 milhões. A discrepância entre a indenização de NT$ 23,55 milhões e a acusação inicial de NT$ 470 milhões faz parte do processo judicial que ainda levará alguns anos para ser concluído. Se Lin Wei-che irá recorrer e qual será o resultado da segunda instância, não havia uma conclusão definitiva no momento em que este artigo foi finalizado.
 
-Em junho de 2025, o Tribunal de Propriedade Intelectual em 1ª instância sentenciou: Lin Wei-che deve pagar ao Sodagreen 23,55 milhões[^38]. Escopo da ação original do Sodagreen: apropriação de receitas de shows e direitos autorais: estimado em quase 470 milhões. A distância entre 23,55 milhões condenados e 470 milhões alegados é a parte que o processo ainda vai levar anos para percorrer. Se o lado de Lin Wei-che recorre, como fica a 2ª instância, no fechamento deste artigo ainda não há definição.
+Todo o processo judicial da Sodagreen foi amplamente discutido nos círculos jurídicos de Taiwan. Diversos escritórios de advocacia — Copyright Notes, tandemlaw, Juqun Law Firm, khcattorney (advogado Tu Yun-hao) e weleadlaw — escreveram análises de caso sobre este processo[^49][^50]. A partir dessas análises, podem-se sintetizar três consensos no meio jurídico:
 
-Todo o processo do Sodagreen é amplamente discutido no meio jurídico de Taiwan. Vários escritórios: Notas de Direitos Autorais, tandemlaw, Giant Law, khcattorney (advogado Du Yun-hao), weleadlaw: todos escreveram análises de caso[^49][^50]. Destas análises dá para extrair três consensos do meio jurídico:
+Primeiro, **a lei de marcas de Taiwan adota o princípio do registro**. Quem registra primeiro no TIPO (Taiwan Intellectual Property Office) detém o direito da marca; isso não tem relação direta com "quem usou o nome primeiro" ou "quem é o representante desse nome". A Sodagreen já utilizava esse nome para apresentações desde 2003, mas como a Lin Wei-che Music foi apenas em 2007 que solicitou o registro, quem registrou primeiro foi a Lin Wei-che Music.
 
-Primeiro, **a lei de marcas de Taiwan adota o princípio do registro**. Quem registrar primeiro no TIPO (Escritório de Propriedade Intelectual do Ministério de Assuntos Econômicos) detém o direito de marca, não tem relação direta com "quem usou o nome primeiro" "quem representa este nome". O Sodagreen usava este nome em shows desde 2003, mas como só em 2007 a Lin Wei-che Music Community pediu a marca, quem registrou primeiro foi a Lin Wei-che Music Community.
+Segundo, **se o contrato de agenciamento não estipular por escrito a "titularidade da marca", a marca pertence ao registrador**. Ou seja, à empresa de agenciamento ou gravadora, e não aos artistas. O contrato que a Sodagreen assinou na época com a Lin Wei-che Music não possuía cláusulas claras sobre a titularidade dos direitos de marca.
 
-Segundo, **se o contrato de agenciamento não tem "titularidade da marca" preto no branco, a marca pertence a quem registrou**. Ou seja, empresa de agenciamento ou selo, não o artista. O contrato do Sodagreen com a Lin Wei-che Music Community na época não tinha cláusula clara sobre titularidade da marca.
+Terceiro, **as bandas devem solicitar o registro da marca logo no início da carreira**: este é o conselho unânime do meio jurídico para todas as bandas indie. O custo do pedido de marca não é alto e o processo não é complexo, mas ele pode evitar uma batalha judicial exaustiva após dez, quinze ou vinte anos.
 
-Terceiro, **bandas devem pedir marca na estreia**: este é o conselho unânime do meio jurídico para todas as bandas indie. Pedido de marca não é caro, processo não é complexo, mas evita daqui dez, quinze, vinte anos uma batalha legal longa e inútil.
+O advogado Tu Yun-hao destacou um ponto específico em sua análise de caso: a chave da sentença de segunda instância não foi o reconhecimento da popularidade — como "se os internautas conseguem dizer o nome completo dos membros" —, mas sim o princípio do "registro" baseado na lei de marcas[^51]. Este lembrete merece atenção, pois muitos relatos jornalísticos simplificaram o caso como um debate sobre "o apoio dos internautas" ou "o reconhecimento do mercado", mas a lógica do tribunal não funciona dessa forma.
 
-O advogado Du Yun-hao em sua análise destaca um ponto: o ponto-chave da 2ª instância **não** é "se internautas conseguem decorar nome completo dos integrantes" esse tipo de reconhecimento de notoriedade, mas sim baseado no princípio do "registro" da lei de marcas[^51]. Este lembrete vale registrar, porque muitas notícias simplificam este caso para "internautas apoiam ou não", "mercado reconhece ou não" debate, mas a lógica do tribunal não opera assim.
+O que a indústria musical indie de Taiwan aprendeu, como um todo, com este litígio de vinte anos da Sodagreen?
 
-O que a indústria indie musical de Taiwan como um todo aprendeu com esta batalha de vinte anos do Sodagreen?
+O impacto mais direto é que, entre 2022 e 2025, o número de bandas indie em Taiwan que solicitaram proativamente o registro de marcas no TIPO aumentou significativamente. A demanda por consultoria jurídica para a indústria musical também cresceu. O ato de "solicitar o registro da marca antes da estreia da banda", que antes era visto como algo "comercial demais ou pouco indie", tornou-se uma forma básica de autoproteção.
 
-Impacto mais direto: entre 2022 e 2025, o número de bandas indie de Taiwan que proativamente vão ao TIPO pedir marca subiu visivelmente. A demanda de consultoria de escritórios jurídicos para a indústria musical também subiu. "Banda na estreia primeiro pede marca" esta coisa, de uma ação que no passado era considerada "muito comercial, não indie o suficiente", virou uma autoproteção básica.
+Sob este ângulo, os quatro anos de litígio da Sodagreen custaram não apenas o tempo, o dinheiro e a emoção deles próprios: foi também uma educação jurídica coletiva para as bandas indie de Taiwan. O valor da causa de NT$ 470 milhões, a indenização de NT$ 23,55 milhões e os seis anos e meio de procedimentos judiciais são uma lição que eles deram em nome de toda a indústria.
 
-Neste ângulo, os quatro anos de processo do Sodagreen, o que pagaram não foi só seu tempo, dinheiro, emoção: foi uma aula de direito coletiva para as bandas indie de Taiwan. 470 milhões de valor de ação, 23,55 milhões de condenação, seis anos e meio de tramitação, é a aula que eles deram para toda a indústria.
+✦ **A primeira coisa que uma banda indie de Taiwan deve fazer ao estrear é registrar o nome do grupo.**
 
-✦ **A primeira coisa que uma banda indie de Taiwan deve fazer na estreia é registrar o nome do grupo.**
+## "Nós somos o 『Sodagreen』!"
 
----
+Em 18 de fevereiro de 2023, no palco do Taipei Arena, Wu Qingfeng respirou fundo e gritou: "Olá a todos os amigos do universo, nós somos o 『Sodagreen』!"
 
-## "Nós somos o 'Sodagreen'!"
+Os vinte mil espectadores presentes choraram juntos.
 
-18 de fevereiro de 2023, no palco do Taipei Arena, Wu Ching-feng respirou fundo, gritou: "Olá amigos de todo o universo, nós somos o 'Sodagreen'!"
+Passaram-se exatamente vinte e dois anos desde aquele palco no Golden Melody Awards da Universidade de Nanshan em 2001, e desde o dia em que eles formaram a banda.
 
-Vinte mil espectadores choraram juntos.
-
-Distância do palco do Golden Melody Awards da NCCU em 2001, distância do dia que montaram a banda, vinte e dois anos inteiros.
-
-Aquele menino que no terceiro ano do colégio ganhou o Melodia Celestial, no primeiro ano da faculdade já com veteranos montou banda para concurso campus, hoje ainda canta. Só que desta vez, ele não precisa da permissão de ninguém, para cantar seu próprio 〈Little Love Song〉.
+Aquele rapaz que ganhou o prêmio Tianyun no terceiro ano do ensino médio e que, logo no primeiro ano da universidade, formou uma banda com veteranos para se inscrever em competições de canto no campus, continua cantando até hoje. Apenas que, desta vez, ele não precisa mais da permissão de ninguém para cantar sua própria 〈Xiao Qing Ge〉 (Pequena Canção de Amor).
 
 ---
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Deserts Chang e Anpu](/pt/music/deserts-chang-and-anpu) — voz feminina indie da mesma época, posicionamento político do coletivo de bandas independentes
-- [Música independente de Taiwan](/pt/music/indie-music-scene) — ecossistema de bandas indie de Taiwan
-- [Cultura de festivais musicais de Taiwan](/pt/music/taiwan-music-festival-culture) — Hohaiyan e plataformas de descoberta de bandas independentes
-- [Mayday](/pt/music/mayday-band) — outra banda marco de Taiwan formada em 1997, contraponto de modelo de agenciamento diferente
-- [Golden Melody Awards](/pt/music/pop-music-and-golden-melody-awards) — contexto do Sodagreen varrendo o Golden Melody
+- [Chang Hsu e Anpu](/pt/music/deserts-chang-and-anpu) — Voz feminina indie da mesma época; manifestações políticas coletivas de bandas independentes
+- [Música independente de Taiwan](/pt/music/indie-music-scene) — O ecossistema das bandas indie em Taiwan
+- [Cultura de festivais de música em Taiwan](/pt/music/taiwan-music-festival-culture) — O Festival de Música de Fulong e plataformas de descoberta de bandas independentes
+- [Mayday](/pt/music/mayday-band) — Outra banda emblemática de Taiwan, fundada em 1997, para comparação de diferentes modelos de gestão
+- [Golden Melody Awards](/pt/music/pop-music-and-golden-melody-awards) — O contexto das conquistas do Sodagreen no Golden Melody Awards
 
 ---
 
 ## Fontes das imagens
 
-Este artigo usa imagens Wikimedia Commons licença CC BY-SA 4.0, todas em cache em `public/article-images/music/` para evitar hotlink:
+Este artigo utiliza imagens sob a licença CC BY-SA 4.0 do Wikimedia Commons, todas armazenadas em cache em `public/article-images/music/` para evitar hotlinking:
 
-- [2014 Sodagreen 10 anos turnê mundial - Audiovisual e Ilusão no Ar (seis pessoas recortada)](https://commons.wikimedia.org/wiki/Category:Sodagreen) — Foto: Solomon203, 2014, CC BY-SA 4.0
+- [2014 Sodagreen 10th Anniversary World Tour - Audiovisual e Ilusão no Ar (versão cortada com seis pessoas)](https://commons.wikimedia.org/wiki/Category:Sodagreen) — Foto: Solomon203, 2014, CC BY-SA 4.0
 
 ---
 
 ## Referências
 
-[^1]: [China Times 2023-02-18 Sodagreen Noite de Sombras da Sala do Lago ao vivo](https://www.chinatimes.com/realtimenews/20230218004344-260404) — Reportagem imediata do China Times, registra o 2023-02-18 Noite de Sombras da Sala do Lago no Taipei Arena Wu Ching-feng anunciando "Nós somos o 'Sodagreen'!" na íntegra, reação de vinte mil espectadores cantando junto.
+[^1]: [China Times 18/02/2023 Show de Cinema Chitang de Sodagreen](https://www.chinatimes.com/realtimenews/20230218004344-260404) — Reportagem de notícias de última hora do China Times, registrando o momento completo em 18/02/2023 no Taipei Arena durante o Show de Cinema Chitang, quando Wu Qingfeng anunciou: "Nós somos 'Sodagreen'!", com a reação de um coro de vinte mil espectadores.
 
-[^2]: [Sodagreen zh.wikipedia verbete (registro Golden Melody)](https://zh.wikipedia.org/zh-tw/蘇打綠) — Wikipédia em chinês verbete principal do Sodagreen, lista completa três Golden Melody melhor banda (18º / 19º / 27º) e 《Winter Endless》 um álbum cinco prêmios grandes.
+[^2]: [Entrada da Sodagreen na Wikipedia zh (Registros do Golden Melody Awards)](https://zh.wikipedia.org/zh-tw/蘇打綠) — Entrada principal da Sodagreen na Wikipédia em chinês, listando integralmente os registros de Melhor Banda nos Golden Melody Awards por três edições (18ª, 19ª e 27ª) e os cinco grandes prêmios do álbum "Winter Melon".
 
-[^3]: [Reportagem último bis na Liberty Square](https://www.juksy.com/article/58079) — Revista Juksy Street Star 2017 reportagem ao vivo, registra detalhes do 2017-01-01 National Concert Hall "Projeto Música" acabando integrantes do próprio bolso montando palco na Liberty Square "último bis".
+[^3]: [Reportagem do último bis na Praça da Liberdade](https://www.juksy.com/article/58079) — Reportagem de início de 2017 da revista Juksy, registrando os detalhes do "último bis" ocorrido em 01/01/2017, após o encerramento do projeto "Music Plan" no National Concert Hall, onde os membros da banda montaram um palco na Praça da Liberdade com recursos próprios.
 
-[^4]: [Mirror Weekly reportagem 470 milhões processo](https://www.mirrormedia.mg/story/20250819ent010) — Mirror Weekly 2025-08-19 reportagem profunda, organiza escopo da acusação de apropriação de shows e direitos autorais perto de 470 milhões do Sodagreen contra Lin Wei-che e andamento processual.
+[^4]: [Reportagem da Mirror Media sobre o processo de NT$ 470 milhões](https://www.mirrormedia.mg/story/20250819ent010) — Reportagem profunda da Mirror Media em 19/08/2025, organizando o escopo das acusações e o progresso do processo judicial movido pela Sodagreen contra Lin Wei-che, envolvendo valores próximos a NT$ 470 milhões relativos a shows e apropriação indevida de direitos autorais.
 
-[^5]: [Sodagreen zh.wikipedia verbete principal](https://zh.wikipedia.org/zh-tw/蘇打綠) — Wikipédia em chinês verbete completo do Sodagreen, contém 2001-04 formação, 2003-03 seis pessoas confirmadas, 2003-07 Hohaiyan, linha do tempo completa antes do hiato.
+[^5]: [Entrada principal da Sodagreen na Wikipedia zh](https://zh.wikipedia.org/zh-tw/蘇打綠) — Entrada completa da Sodagreen na Wikipédia em chinês, incluindo a formação do grupo em 04/2001, a consolidação da formação de seis membros em 03/2003, o Festival de Pesca de Gongliao em 07/2003 e a cronologia completa antes da pausa nas atividades.
 
-[^6]: [Página histórica oficial Golden Melody Awards da NCCU](https://www.nccu.edu.tw/news/detail/52) — Dados oficiais de história da National Chengchi University, registra Golden Melody Awards da NCCU desde 1984 primeira edição até hoje história completa e vencedores de todas edições.
+[^6]: [Página oficial do histórico do Golden Melody Awards da NCCU](https://www.nccu.edu.tw/news/detail/52) — Dados oficiais do histórico da Universidade Nacional de Chengchi (NCCU), registrando a história completa do Golden Melody Awards da NCCU desde a primeira edição em 1984 e seus vencedores de cada edição.
 
-[^7]: [Wu Ching-feng zh.wikipedia verbete](https://zh.wikipedia.org/zh-hant/吳青峰) — Wikipédia em chinês verbete individual de Wu Ching-feng, registra 1999 colégio afiliado NTNU Melodia Celestial categoria composição campeão, 2001 Golden Melody Awards da NCCU categoria banda melhor popularidade, entrada por recomendação na Letras da NCCU etc.
+[^7]: [Entrada de Wu Qingfeng na Wikipedia zh](https://zh.wikipedia.org/zh-hant/吳青峰) — Entrada individual de Wu Qingfeng na Wikipédia em chinês, registrando sua trajetória acadêmica e profissional, como o título de campeão do grupo de composição no prêmio Tianyun da High School Affiliated to NTNU em 1999, o Prêmio de Popularidade da Categoria Banda no Golden Melody Awards da NCCU em 2001, e sua admissão por recomendação no Departamento de Língua e Literatura da NCCU.
 
-[^8]: [Marie Claire 50944 nomeação Oaeen e anedota Sodagreen](https://www.marieclaire.com.tw/entertainment/music/50944) — Marie Claire 2020 reportagem profunda, registra nome Sodagreen pelo baterista Shih Chun-wei sugeriu "Soda" mais Wu Ching-feng cor favorita "Green" composição.
+[^8]: [Marie Claire 50944 Sobre a nomenclatura de Fire Sand e a alusão à Sodagreen](https://www.marieclaire.com.tw/entertainment/music/50944) — Reportagem profunda da Marie Claire em 2020, registrando a história por trás do nome da banda Sodagreen, composto pela sugestão de "Soda" pelo baterista Shi Jun-wei somada ao "Verde" (Green), cor favorita de Wu Qingfeng.
 
-[^9]: [Memória da NCCU verbete Wu Ching-feng](https://nccuwiki.lib.nccu.edu.tw/index.php/吳青峰) — Wiki de história da NCCU construída pela biblioteca, é registro de primeira mão de Wu Ching-feng 2000 recomendação entrando na Letras da NCCU.
+[^9]: [Entrada de Wu Qingfeng no Site de Memórias da NCCU](https://nccuwiki.lib.nccu.edu.tw/index.php/吳青峰) — Wiki do histórico da NCCU construído pela Biblioteca da Universidade Nacional de Chengchi, servindo como um registro primário da admissão de Wu Qingfeng no Departamento de Língua e Literatura da NCCU via recomendação em 2000.
 
-[^10]: [Ho Ching-yang zh.wikipedia verbete](https://zh.wikipedia.org/zh-tw/何景揚) — Wikipédia em chinês verbete individual de Ho Ching-yang, registra mestrado Administração Pública NCCU, março 2003 entrou Sodagreen violão, divergência com entrevista Yahoo dele 2004 aniversário entrada.
+[^10]: [Entrada de He Jing-yang na Wikipedia zh](https://zh.wikipedia.org/zh-tw/何景揚) — Entrada individual de He Jing-yang na Wikipédia em chinês, registrando seu mestrado no Instituto de Administração Pública da NCCU, sua entrada na Sodagreen como violonista em março de 2003, e a divergência com o relato da própria pessoa em uma entrevista ao Yahoo sobre ter entrado na banda no aniversário de 2004.
 
-[^11]: [Yamaha página artista Shih Chun-wei](https://tw.yamaha.com/zh/artists/j/jun_wei_shi.html) — Página oficial de artistas Yamaha Taiwan, registro de primeira mão de identidade baterista Shih Chun-wei e endosso de equipamento, contém Sociologia NCCU etc.
+[^11]: [Página do artista Shi Jun-wei na Yamaha](https://tw.yamaha.com/zh/artists/j/jun_wei_shi.html) — Página oficial de artistas da Yamaha Instrumentos Taiwan, servindo como registro primário da identidade de Shi Jun-wei como baterista e seu endosso de equipamentos, incluindo dados acadêmicos como o Departamento de Sociologia da NCCU.
 
-[^12]: [Sodagreen 《Winter Endless》 zh.wikipedia verbete](https://zh.wikipedia.org/zh-tw/冬_未了) — Wikipédia em chinês verbete álbum 《Winter Endless》, registra A-kung (Kung Yu-chi) recluso três meses sozinho completou partitura sinfônica 70 músicos, colaboração German Pops Orchestra 60 músicos processo de produção.
+[^12]: [Entrada do álbum "Winter Melon" da Sodagreen na Wikipedia zh](https://zh.wikipedia.org/zh-tw/冬_未了) — Entrada do álbum "Winter Melon" na Wikipédia em chinês, registrando o processo de produção onde A-Gong (Gong Yu-qi) passou três meses isolado completando a partitura sinfônica para 70 músicos, e a colaboração com a orquestra de 60 músicos German Pops Orchestra.
 
-[^13]: [Business Weekly entrevista Lin Wei-che](https://www.businesstoday.com.tw/article/category/154769/post/201512100013/) — Business Weekly 2015 entrevista profunda, Lin Wei-che retrospectiva 2003 Hohaiyan descoberta Sodagreen momento julgamento "é esta formação" contexto completo.
+[^13]: [Entrevista de Lin Wei-che na Chinatoday](https://www.businesstoday.com.tw/article/category/154769/post/201512100013/) — Entrevista profunda da Chinatoday em 2015, onde Lin Wei-che relembra o contexto completo do momento em que, durante o Festival de Pesca de Gongliao em 2003, decidiu instantaneamente: "É este grupo" ao descobrir a Sodagreen.
 
-[^14]: [Sodagreen zh.wikipedia trecho "ora homem ora mulher"](https://zh.wikipedia.org/zh-tw/蘇打綠) — Wikipédia em chinês verbete principal Sodagreen registra Lin Wei-che transformar outros músicos sobre voz Wu Ching-feng "nem homem nem mulher" em "ora homem ora mulher" escrito no encarte detalhe.
+[^14]: [Trecho de texto da Sodagreen na Wikipedia zh sobre "Ora Masculino, Ora Feminino"](https://zh.wikipedia.org/zh-tw/蘇打綠) — A entrada principal da Sodagreen na Wikipédia em chinês detalha como Lin Wei-che reescreveu o comentário de outros músicos sobre a voz de Wu Qingfeng ser "nem homem nem mulher" para "ora masculino, ora feminino", incluindo isso nos textos do encarte do disco.
 
-[^15]: [Audiovisual e Ilusão no Ar zh.wikipedia verbete](https://zh.wikipedia.org/zh-hant/空氣中的視聽與幻覺) — Wikipédia em chinês verbete single de estreia Sodagreen, registra 2004-05-30 NCCU School Rock show com Sandee Chan, Cheer Chen mesmo palco estreia detalhes.
+[^15]: [Entrada de "Audiovisual e Ilusão no Ar" na Wikipedia zh](https://zh.wikipedia.org/zh-hant/空氣中的視聽與幻覺) — Entrada do primeiro single da Sodagreen na Wikipédia em chinês, registrando os detalhes da estreia no show School Rock da NCCU em 30/05/2004, dividindo o palco com Sandee Chan e Cheer Chen.
 
-[^16]: [Blow (StreetVoice) Lin Wei-che 2022-05-30 declaração íntegra](https://blow.streetvoice.com/60829/) — Blow revista música StreetVoice, 2022-05-30 publica íntegra declaração FB Lin Wei-che abre mão marca e histórico "Dia do Sodagreen".
+[^16]: [Blow (StreetVoice) Declaração Completa de Lin We-che de 30/05/2022](https://blow.streetvoice.com/60829/) — Blow, revista musical da StreetVoice, publicou em 30/05/2022 o texto completo da declaração de Lin We-che no FB sobre a renúncia à marca registrada e o contexto histórico do "Sodagreen Day".
 
-[^17]: [Sodagreen (álbum homônimo) zh.wikipedia verbete](<https://zh.wikipedia.org/zh-tw/蘇打綠_(專輯)>) — Wikipédia em chinês verbete primeiro álbum homônimo Sodagreen, 2005-09-03 lançamento, Lin Wei-che Music Community produção, 11 faixas, 53 min 40 seg, brinde pré-venda 《Sodazine 1》 detalhes.
+[^17]: [Sodagreen (álbum homônimo) entrada na zh.wikipedia](<https://zh.wikipedia.org/zh-tw/蘇打綠_(專輯)>) — Entrada da Wikipédia em chinês sobre o primeiro álbum homônimo de Sodagreen, lançado em 03/09/2005, produzido pela Lin We-che Music, com 11 faixas, 53 minutos e 40 segundos, incluindo detalhes sobre o brinde de pré-venda "Sodazine 1".
 
-[^18]: [《Little Universe》 zh.wikipedia verbete](<https://zh.wikipedia.org/zh-tw/小宇宙_(蘇打綠專輯)>) — Wikipédia em chinês verbete segundo álbum estúdio Sodagreen, 2006-10-20 lançamento, contém 〈Little Love Song〉 background criação letra música.
+[^18]: [“Little Universe” entrada na zh.wikipedia](<https://zh.wikipedia.org/zh-tw/小宇宙_(蘇打綠專輯)>) — Entrada da Wikipédia em chinês sobre o segundo álbum de estúdio de Sodagreen, lançado em 20/10/2006, incluindo o contexto da composição de "Little Love Song".
 
-[^19]: [《Incomparable Beauty》 zh.wikipedia verbete](https://zh.wikipedia.org/zh-tw/無與倫比的美麗) — Wikipédia em chinês verbete terceiro álbum estúdio Sodagreen, registra 〈Four Seasons Capriccio〉 como embrião conceitual Projeto Vivaldi contexto.
+[^19]: [“Unparalleled Beauty” entrada na zh.wikipedia](https://zh.wikipedia.org/zh-tw/無與倫比的美麗) — Entrada da Wikipédia em chinês sobre o terceiro álbum de estúdio de Sodagreen, registrando o contexto do surgimento do conceito do Projeto Vivaldi com a canção "Four Seasons Rhapsody".
 
-[^20]: [flipermag balanço quatro cidades Projeto Vivaldi](https://flipermag.com/2016/08/21/sodagreen-2/) — flipermag revista design 2016-08-21 comentário profundo, resume Projeto Vivaldi como "Primavera Taitung folk, Verão Londres rock, Outono Pequim poesia, Inverno Berlim clássico" quatro cidades quatro estações estilos.
+[^20]: [flipermag Avaliação Geral das Quatro Cidades do Projeto Vivaldi](https://flipermag.com/2016/08/21/sodagreen-2/) — Crítica profunda da revista de design flipermag em 21/08/2016, que resume o Projeto Vivaldi nos estilos das quatro cidades e estações: "Primavera em Taitung (folk), Verão em Londres (rock), Outono em Pequim (poesia) e Inverno em Berlim (clássico)".
 
-[^21]: [《Primavera・Luz do Dia》 zh.wikipedia verbete](https://zh.wikipedia.org/zh-tw/春・日光) — Wikipédia em chinês verbete primeiro álbum Projeto Vivaldi, 2009-05-08 lançamento, cidade-tema Taitung, estilo folk primaveril.
+[^21]: [“Spring · Sunlight” entrada na zh.wikipedia](https://zh.wikipedia.org/zh-tw/春・日光) — Entrada da Wikipédia em chinês sobre o primeiro álbum do Projeto Vivaldi, lançado em 08/05/2009, com a cidade tema Taitung e um estilo folk primaveril.
 
-[^22]: [《Verão／Fúria》 zh.wikipedia verbete e detalhes gravação Londres](https://zh.wikipedia.org/zh-tw/夏／狂熱) — Wikipédia em chinês verbete segundo álbum Projeto Vivaldi, 2009-09-11 lançamento, Londres Miloco Studios "The Pool" gravação gasto perto dez milhões dólares taiwaneses registro.
+[^22]: [“Summer / Frenzy” entrada na zh.wikipedia e detalhes da gravação em Londres](https://zh.wikipedia.org/zh-tw/夏／狂熱) — Entrada da Wikipédia em chinês sobre o segundo álbum do Projeto Vivaldi, lançado em 11/09/2009, com registros de que os gastos de gravação no Miloco Studios "The Pool" em Londres chegaram a quase NT$ 10 milhões.
 
-[^23]: [《Outono: Histórias》 zh.wikipedia verbete](https://zh.wikipedia.org/zh-tw/秋:故事) — Wikipédia em chinês verbete terceiro álbum Projeto Vivaldi, 2013-09-18 lançamento, cidade-tema Pequim, arranjos usam guzheng, erhu, suona etc instrumentos tradicionais chineses.
+[^23]: [“Autumn: Stories” entrada na zh.wikipedia](https://zh.wikipedia.org/zh-tw/秋:故事) — Entrada da Wikipédia em chinês sobre o terceiro álbum do Projeto Vivaldi, lançado em 18/09/2013, com a cidade tema Pequim e arranjos utilizando instrumentos tradicionais chineses como guzheng, erhu e suona.
 
-[^24]: [《Winter Endless》 e German Pops Orchestra colaboração verbete](https://zh.wikipedia.org/zh-tw/冬_未了) — Wikipédia em chinês verbete quarto álbum Projeto Vivaldi, 2015-11-04 lançamento, Berlim gravação com German Pops Orchestra 60 músicos sinfônica registro.
+[^24]: [“Winter Unfinished” e colaboração com German Pops Orchestra entrada na zh.wikipedia](https://zh.wikipedia.org/zh-tw/冬_未了) — Entrada da Wikipédia em chinês sobre o quarto álbum do Projeto Vivaldi, lançado em 04/11/2015, registrando a gravação em Berlim e a colaboração com a orquestra sinfônica de 60 músicos German Pops Orchestra.
 
-[^25]: [27º Golden Melody Awards — registro Arquivo Nacional de Memória Cultural](https://memory.culture.tw/Home/Detail?Id=216201&IndexCode=Culture_Object) — Arquivo Nacional de Memória Cultural registro oficial 27º Golden Melody Awards ganhadores, contém 《Winter Endless》 cinco prêmios grandes lista completa.
+[^25]: [27ª Golden Melody Awards — Registros do National Cultural Memory Bank](https://memory.culture.tw/Home/Detail?Id=216201&IndexCode=Culture_Object) — Dados oficiais arquivados no National Cultural Memory Bank sobre os vencedores da 27ª Golden Melody Awards, incluindo a lista completa dos cinco grandes prêmios de "Winter Unfinished".
 
-[^26]: [Resenha Hou An 《Winter Endless》 musictalk.blog](https://musictalk.blog/2015/11/07/【專輯】《冬-未了》-韋瓦第第終章一切回歸音樂/) — Crítico Hou An em musictalk.blog 2015-11-07 resenha longa 《Winter Endless》, "não ter resposta, costuma ser a única resposta da vida" frase fonte original.
+[^26]: [Crítica musical de Hou An para “Winter Unfinished” em musictalk.blog](https://musictalk.blog/2015/11/07/【專輯】《冬-未了》-韋瓦第第終章一切回歸音樂/) — Longa crítica musical de Hou An no musictalk.blog em 07/11/2015 sobre "Winter Unfinished", sendo a fonte original da frase "Não há resposta, e geralmente essa é a única resposta da vida".
 
-[^27]: [Resenha Ji Ming-shui: do independente para o mercado (Stand News)](https://www.thestandnews.com/culture/從獨立走向市場蘇打綠-韋瓦第計畫-總評/) — Crítico Ji Ming-shui no Stand News publicou balanço Projeto Vivaldi, do debate banda indie para o mercado dialética contextualiza série toda.
+[^27]: [Crítica musical de Ji Ming Shui: Do Independente ao Mercado (The News)](https://www.thestandnews.com/culture/從獨立走向市場蘇打綠-韋瓦第計畫-總評/) — Avaliação geral do Projeto Vivaldi publicada pelo crítico Ji Ming Shui no The News, posicionando toda a série dentro do contexto dialético de uma banda independente caminhando para o mercado.
 
-[^28]: [Lista shows Sodagreen zh.wikipedia](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Wikipédia em chinês lista shows Sodagreen ano completo, contém 2016 "After Summer" turnê despedida cinco cidades nove shows cenas e arranjo repertório.
+[^28]: [Lista de concertos de Sodagreen zh.wikipedia](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Cronologia completa dos concertos de Sodagreen na Wikipédia em chinês, incluindo as nove apresentações em cinco cidades da turnê de despedida "After Summer" de 2016.
 
-[^29]: [NSO National Symphony Orchestra Projeto Música página oficial](https://npac-nso.org/zh/program/2017) — Página oficial programa NSO, 2017-01-01 Sodagreen com NSO colaboração "Projeto Música" concerto registro de primeira mão.
+[^29]: [Página oficial do Programa Musical NSO da National Symphony Orchestra](https://npac-nso.org/zh/program/2017) — Página oficial de programação da National Symphony Orchestra, com registros primários do concerto de colaboração entre Sodagreen e a NSO no âmbito do "Music Project" em 01/01/2017.
 
-[^30]: [Lista shows Sodagreen zh.wikipedia — 2016 anúncio hiato](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Wikipédia em chinês lista shows Sodagreen registra 2016-10-01 Lin Wei-che anuncia externamente "hiato três anos" versão oficial.
+[^30]: [Lista de concertos de Sodagreen zh.wikipedia — Anúncio de hiato em 2016](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — A entrada da lista de concertos de Sodagreen na Wikipédia em chinês registra a versão oficial do anúncio feito por Lin We-che em 01/10/2016 sobre o "hiato de três anos".
 
-[^31]: [Report Time Oaeen recupera Sodagreen](https://time.udn.com/udntime/story/122834/6982447) — UDN Report Time retrospectiva profunda, organiza declarações externas dos integrantes Sodagreen no processo antes/depois hiato, contém Wu Ching-feng extrajudicial e em petição declarações unilaterais.
+[^31]: [Bao Shiguang: Wu Qingfeng recupera Sodagreen](https://time.udn.com/udntime/story/122834/6982447) — Uma reportagem de retrospectiva profunda da UDN Bao Shiguang, organizando o contexto antes e depois da suspensão das atividades do grupo com base nas declarações públicas dos membros de Sodagreen durante o processo judicial, incluindo as declarações unilaterais de Wu Qingfeng fora do tribunal e em sua petição.
 
-[^32]: [CNA 2022-05-30 Lin Wei-che abre mão marca declaração FB](https://www.cna.com.tw/news/amov/202205300081.aspx) — Agência Central de Notícias 2022-05-30 notícia imediata, publica íntegra Lin Wei-che no FB anuncia abre mão "Sodagreen Sodagreen" titularidade marca declaração completa.
+[^32]: [CNA 30-05-2022: Declaração no FB de Lin Wei-che desistindo da marca](https://www.cna.com.tw/news/amov/202205300081.aspx) — Notícia de última hora da Central News Agency (CNA) de 30 de maio de 2022, contendo o texto completo da declaração feita por Lin Wei-che no Facebook anunciando a renúncia à propriedade da marca "Sodagreen".
 
-[^33]: [《Astronaut》 zh.wikipedia verbete](<https://zh.wikipedia.org/zh-tw/太空人_(專輯)>) — Wikipédia em chinês verbete primeiro álbum solo estúdio Wu Ching-feng, 2019-09-06 lançamento, é obra pessoal durante hiato não "saída da banda".
+[^33]: [Entrada na Wikipedia sobre 《太空人》 (Astronaut)](<https://zh.wikipedia.org/zh-tw/太空人_(專輯)>) — Entrada da Wikipédia em chinês sobre o primeiro álbum de estúdio solo de Wu Qingfeng, lançado em 06/09/2019; trata-se de um trabalho individual durante o período de suspensão das atividades, não uma "saída do grupo".
 
-[^34]: [Judicial Yuan Tribunal de Taipei nota 109 Zhi Su 5](https://www.judicial.gov.tw/tw/cp-1888-442101-c6828-1.html) — Judicial Yuan Tribunal Distrital de Taipei nota, registra 2020-02-24 Promotoria de Taipei acusa Wu Ching-feng violação Lei Direitos Autorais número processo e escopo caso, é dado de primeira mão do processo.
+[^34]: [Tribunal Judicial: Comunicado de imprensa do Tribunal Distrital de Taipei sobre o caso 109 Zhi-Su No. 5](https://www.judicial.gov.tw/tw/cp-1888-442101-c6828-1.html) — Comunicado de imprensa do Tribunal Distrital de Taipei, registrando o número do caso e o escopo dos fatos da acusação feita pela Procuradoria de Taipei contra Wu Qingfeng por violação da Lei de Direitos Autorais em 24/02/2020; é um documento primário do processo judicial.
 
-[^35]: [UDN Stars Lin Wei-che cinco derrotas](https://stars.udn.com/star/story/10092/5533257) — UDN Stars 2021 organiza Lin Wei-che contra Wu Ching-feng cível quatro derrotas mais criminal uma derrota total cinco derrotas sequência processual reportagem completa.
+[^35]: [Xu Xingwen UDN: As cinco derrotas consecutivas de Lin Wei-che](https://stars.udn.com/star/story/10092/5533257) — Reportagem da UDN Xu Xingwen de 2021, organizando a sequência completa dos processos judiciais em que Lin Wei-che sofreu cinco derrotas consecutivas: quatro em casos cíveis contra Wu Qingfeng e uma em um caso criminal.
 
-[^36]: [Liberty Times 2021-03-30 Wu Ching-feng declaração porta tribunal](https://news.ltn.com.tw/news/society/breakingnews/3484046) — Liberty Times 2021-03-30 notícia imediata, registra Wu Ching-feng na porta do tribunal para mídia "pessoa que eu um dia vi como pai" registro caractere por caractere do repórter no momento.
+[^36]: [Liberty Times 30-03-2021: Declarações de Wu Qingfeng fora do tribunal](https://news.ltn.com.tw/news/society/breakingnews/3484046) — Notícia de última hora da Liberty Times de 30 de março de 2021, contendo a transcrição literal dos registros jornalísticos do momento em que Wu Qingfeng disse à mídia do lado de fora do tribunal: "A pessoa que eu costumava considerar como um pai".
 
-[^37]: [CTWANT resumo declaração 4000 caracteres Wu Ching-feng](https://www.ctwant.com/article/116751) — CTWANT 2021-05-11 notícia imediata, transcreve íntegra declaração 4000 caracteres FB Wu Ching-feng, contém "na razão, na emoção, não tenho nenhuma dívida" abertura e "música uma vez que perde a alma" final duas passagens importantes verbatim.
+[^37]: [CTWANT: Resumo da declaração de 4.000 palavras de Wu Qingfeng](https://www.ctwant.com/article/116751) — Notícia de última hora da CTWANT de 11/05/2021, transcrevendo integralmente a declaração de 4.000 palavras de Wu Qingfeng no Facebook, incluindo os trechos importantes: "Não devo nada, nem em termos de razão, nem em termos de sentimento" no início e "Uma vez que a música perde sua alma" no final.
 
-[^38]: [Mirror Weekly condenação propriedade intelectual 23,55 milhões e 470 milhões processo](https://www.mirrormedia.mg/story/20250819ent010) — Mirror Weekly 2025-08-19 reportagem profunda, registra Tribunal Propriedade Intelectual 2025 junho 1ª instância condena Lin Wei-che pagar 23,55 milhões, Sodagreen ação original acusa apropriação shows e direitos autorais perto 470 milhões panorama processual completo.
+[^38]: [Mirror Media: Processos de indenização por propriedade intelectual de NT$ 23,55 milhões e NT$ 470 milhões](https://www.mirrormedia.mg/story/20250819ent010) — Reportagem profunda da Mirror Media de 19/08/2025, registrando o panorama completo do processo judicial onde o Tribunal de Propriedade Intelectual condenou Lin Wei-che a pagar NT$ 23,55 milhões em primeira instância em junho de 2025, enquanto a ação original de Sodagreen alegava a apropriação indevida de quase NT$ 470 milhões em receitas de shows e direitos autorais.
 
-[^39]: [Mirror Weekly mudança nome Oaeen](https://www.mirrormedia.mg/story/20200703edi014) — Mirror Weekly 2020-07-03 reportagem, registra Oaeen Co. Ltd. 2019-08-23 registro empresa, 2020-07-03 anuncia externamente como banda Oaeen lançar música linha do tempo completa.
+[^39]: [Mirror Media: Mudança de nome para Wu Ding-si](https://www.mirrormedia.mg/story/20200703edi014) — Reportagem da Mirror Media de 03/07/2020, registrando a linha do tempo completa desde o registro da empresa Wu Ding-si Co., Ltd. em 23/08/2019 até o anúncio público de lançar música sob o nome da banda Wu Ding-si em 03/07/2020.
 
-[^40]: [BIOS monthly nome recuperado e acreditar](https://www.biosmonthly.com/article/11219) — BIOS monthly revista cultural entrevista profunda, registra completo Oaeen seis integrantes nomes alter ego (Ching-feng/Nascer do Sol, Hsin-yi/Perfume Eu, Hsiao-wei/Oito Mulheres, A-fu/Campo Permitido, Chia-kai/Porco Feijão, A-kung/Ouro Oito) desconstrução anedota.
+[^40]: [BIOS monthly: O nome e a crença recuperados](https://www.biosmonthly.com/article/11219) — Entrevista profunda da revista cultural BIOS monthly, registrando integralmente a história por trás dos nomes artísticos de cada um dos seis membros de Wu Ding-si (Qingfeng/Risshu, Xinyi/Xiangwo, Xiaowei/Banyu, Afu/Kedian, Jia-kai/Shidou, Agong/Jinba), baseados na decomposição de caracteres.
 
-[^41]: [Marie Claire 63071 plano regravação](https://www.marieclaire.com.tw/entertainment/music/63071) — Marie Claire reportagem profunda, registra plano regravação Oaeen cada álbum orçamento dobrado repertório dobrado, prevê regravar mais de 200 músicas configuração.
+[^41]: [Marie Claire: Projeto de Reedição 63071](https://www.marieclaire.com.tw/entertainment/music/63071) — Reportagem profunda da Marie Claire, registrando a configuração do projeto de reedição de Wu Ding-si, que prevê o dobro de orçamento para gravar o dobro de faixas, com a intenção de regravar mais de 200 músicas.
 
-[^42]: [Blow (StreetVoice) Lin Wei-che declaração íntegra completa](https://blow.streetvoice.com/60829/) — Blow revista música StreetVoice, 2022-05-30 publica íntegra declaração FB Lin Wei-che abre mão marca "já devia largar" "lei ajuda clarificar fatos mas destrói afeto e confiança" etc passagens importantes versão completa.
+[^42]: [Blow (StreetVoice): Texto completo da declaração de Lin Wei-che](https://blow.streetvoice.com/60829/) — Revista musical Blow, sob a StreetVoice, publicando em 30/05/2022 o texto completo da declaração de Lin Wei-che no Facebook sobre desistir da marca, incluindo trechos importantes como "É hora de deixar isso para trás" e "A lei ajuda a esclarecer os fatos, mas destrói os sentimentos e a confiança".
 
-[^43]: [Notas Direitos Autorais análise disputa marca](https://www.copyrightnote.org/ArticleContent.aspx?ID=1&aid=2955) — Notas Direitos Autorais site jurídico profissional análise disputa marca Sodagreen, contém 6 marcas 2007-2013 por Lin Wei-che Music Community pedidas, depois transferidas empresa histórico legal completo.
+[^43]: [Notas de Direitos Autorais: Análise da disputa de marca](https://www.copyrightnote.org/ArticleContent.aspx?ID=1&aid=2955) — Análise jurídica do site profissional de direitos autorais sobre a disputa da marca Sodagreen, incluindo o histórico jurídico completo de 6 marcas solicitadas pela Lin Wei-che Music Co. entre 2007 e 2013 e posteriormente transferidas para outra empresa.
 
-[^44]: [TIPO Escritório Propriedade Intelectual Ministério Assuntos Econômicos publicação marca](https://www.tipo.gov.tw/trademarks-tw/dl-282321-9388d4b6c10f42fdb9ac59961f7c1215.html) — Publicação oficial marca TIPO, 2022-10-01 nome Sodagreen por Sodagreen Co. Ltd. obtém direito marca por 10 anos dado de primeira mão.
+[^44]: [TIPO (Departamento de Propriedade Intelectual do Ministério da Economia): Anúncio de Marca](https://www.tipo.gov.tw/trademarks-tw/dl-282321-9388d4b6c10f42fdb9ac59961f7c1215.html) — Anúncio oficial de marca do Departamento de Propriedade Intelectual do Ministério da Economia, contendo dados primários de 01/10/2022 informando que o direito de marca do nome do grupo Sodagreen foi obtido pela Sodagreen Co., Ltd. por um período de 10 anos.
 
-[^45]: [Mirror Weekly Sodagreen Round 2 Chiang Kai-shek Memorial Hall](https://www.mirrormedia.mg/story/20230530ent042) — Mirror Weekly 2023-05-30 notícia imediata, registra Sodagreen Chiang Kai-shek Memorial Hall Round 2 show gratuito Wu Ching-feng "6 anos né, finalmente posso dizer, nós somos o Sodagreen" verbatim ao vivo.
+[^45]: [Mirror Media: Sodagreen Round 2 no Memorial Hall de Chiang Kai-shek](https://www.mirrormedia.mg/story/20230530ent042) — Notícia de última hora da Mirror Media de 30/05/2023, registrando a transcrição literal do momento em que Wu Qingfeng disse durante o show gratuito 'Sodagreen Round 2' no Memorial Hall de Chiang Kai-shek: "Faz 6 anos, finalmente posso dizer: nós somos Sodagreen".
 
-[^46]: [Lista shows Sodagreen — turnê Vinte Anos Num Instante](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Wikipédia em chinês lista shows Sodagreen, registra 2024-03 Vinte Anos Num Instante turnê Hong Kong Coliseum três noites e后续 2025 Londres, Tóquio exterior cenas arranjo completo.
+[^46]: [Lista de concertos do Sodagreen — Turnê Vinte Anos em um Instante](https://zh.wikipedia.org/zh-tw/蘇打綠演唱會列表) — Página da Wikipédia em chinês com a lista de concertos do Sodagreen, registrando as três apresentações da turnê Vinte Anos em um Instante no Hong Kong Coliseum em março de 2024 e o cronograma das futuras apresentações internacionais em Londres e Tóquio em 2025.
 
-[^47]: [LiveNation UK 2025 Wembley Arena](https://www.livenation.co.uk/event/蘇打綠-二十年一刻-巡迴演唱會-sodagreen-20th-anniversary-concert-tour-london-tickets-edp1568973) — Página oficial venda ingressos LiveNation UK, é dado de primeira mão bilheteria inglês Sodagreen 2025-04-20 Londres OVO Arena Wembley cena.
+[^47]: [LiveNation UK 2025 Wembley Arena](https://www.livenation.co.uk/event/蘇打綠-二十年一刻-巡迴演唱會-sodagreen-20th-anniversary-concert-tour-london-tickets-edp1568973) — Página oficial de venda de ingressos da LiveNation Reino Unido, contendo dados primários em inglês para a apresentação do Sodagreen no OVO Arena Wembley, em Londres, em 20-04-2025.
 
-[^48]: [Marie Claire retrospectiva Noite de Sombras da Sala do Lago turnê exterior Sodagreen](https://www.marieclaire.com.tw/entertainment/music/70044) — Marie Claire 2023 Noite de Sombras da Sala do Lago retrospectiva, contém Sodagreen 2007-08-11 Singapura Republic Polytechnic Cultural Centre "Verão Especial Green Deste Ano" primeiro show exterior registro histórico.
+[^48]: [Marie Claire: Retrospectiva da turnê internacional do Sodagreen no Chi Tang Movie Night](https://www.marieclaire.com.tw/entertainment/music/70044) — Reportagem de retrospectiva do Chi Tang Movie Night da Marie Claire em 2023, incluindo o registro histórico da primeira apresentação internacional do Sodagreen em 11-08-2007, no Centro Cultural do Republic Polytechnic, em Singapura.
 
-[^49]: [tandemlaw análise princípio registro marca](https://www.tandemlaw.com.tw/article/law-class/intellectual-property/549-2022-10-12) — tandemlaw escritório 2022-10-12 coluna análise caso marca Sodagreen, do ângulo lei marcas princípio registro resolve toda disputa lógica legal.
+[^49]: [tandemlaw: Análise do Princípio de Registro de Marcas](https://www.tandemlaw.com.tw/article/law-class/intellectual-property/549-2022-10-12) — Coluna de análise de propriedade intelectual do escritório de advocacia tandemlaw, publicada em 12-10-2022, interpretando a lógica jurídica da controvérsia sob a perspectiva do princípio de registro da Lei de Marcas.
 
-[^50]: [Giant Law análise caso marca](http://www.giant-group.com.tw/law-detail-1035.html) — Giant Law escritório análise coluna disputa marca Sodagreen, discute contrato agenciamento se não define titularidade marca então pertence a quem registrou princípio legal.
+[^50]: [Análise de caso de marca pelo Escritório Jurídico Juqun](http://www.giant-group.com.tw/law-detail-1035.html) — Coluna de análise jurídica do Escritório Jurídico Juqun sobre a disputa de marca do Sodagreen, discutindo o princípio jurídico de que, se o contrato de agenciamento não especificar a titularidade da marca, ela pertence ao registrado.
 
-[^51]: [Advogado Du Yun-hao: internautas não decorarem nome completo integrantes é chave derrota?](https://www.khcattorney.com/post/網友叫不出團員全名是否為敗訴關鍵？) — Artigo coluna jurídica pessoal advogado Du Yun-hao, analisa fundo sentença Tribunal Propriedade Intelectual núcleo não é "internautas conseguem ou não decorar nome completo integrantes" reconhecimento notoriedade, mas baseado em lei marcas princípio registro lógica fundamental.
+[^51]: [Advogado Tu Yun-hao: O fato de internautas não saberem os nomes completos dos membros é a chave para a derrota judicial?](https://www.khcattorney.com/post/網友叫不出團員全名是否為敗訴關鍵？) — Artigo de coluna jurídica pessoal do advogado Tu Yun-hao, analisando profundamente que o cerne da decisão do Tribunal de Propriedade Intelectual não foi o reconhecimento de notoriedade baseado em "se os internautas conseguem dizer o nome completo dos membros", mas sim a lógica fundamental do princípio de registro da Lei de Marcas.

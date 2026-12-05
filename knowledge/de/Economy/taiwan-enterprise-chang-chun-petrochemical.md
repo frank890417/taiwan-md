@@ -1,119 +1,119 @@
 ---
-title: 'Taiwan-Unternehmen: Changchun Petrochemie'
-description: 'Von einer kleinen Fabrik in Tainan 1949 zum globalen Chemiegiganten – die Geschichte des unsichtbaren Champions, der „nicht an der Börse ging und kein Geld nahm“'
+title: 'Taiwan-Unternehmen: Chang Chun Petrochemical'
+description: '1949 gründeten Liao Ming-kun, Lin Shu-hung und Cheng Hsin-yi mit 50 US-Dollar in Tainan eine Fabrik, die mit Industrierharzen begann. 75 Jahre später ist die Chang Chun Group zu einem Chemiekonzern mit über 12.000 Mitarbeitern, einem Jahresumsatz von über 430 Milliarden NT$ und Standorten in 18 Ländern herangewachsen. Durch die Beibehaltung der Philosophie „nicht börsennotiert, keine Kredite“ und einen hohen Anteil an Eigenforschung hat sich Chang Chun von VAM bis PVA vertikal aufgestellt, führt im optischen PVA weltweit und ist in die Halbleiter-Elektronikchemikalien-Lieferkette eingestiegen. Von Handyhüllen über Autoteile bis zu Sportschuhsohlen – Chang Chuns Materialien sind allgegenwärtig; dieses unauffällige Unternehmen ist der verborgene Champion der taiwanesischen Fertigungsindustrie.'
 date: 2026-03-20
 category: 'Economy'
-tags: ['Wirtschaft', 'Unternehmen', 'Petrochemie', 'Chemie']
+tags: ['Economy', 'Unternehmen', 'Petrochemie', 'Chemieindustrie']
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：長春石化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:52c5476d48498d3c'
+sourceCommitSha: 'f6d049f619'
+sourceContentHash: 'sha256:81c6503004dbf854'
 sourceBodyHash: 'sha256:908aaa826fb63ea3'
-translatedAt: '2026-09-11T16:37:41+08:00'
+translatedAt: '2026-12-05T01:51:14+08:00'
 ---
 
-> **30-Sekunden-Zusammenfassung:** Im Jahr 1949 gründeten Liao Mingkun (廖銘昆), Lin Shuhong (林書鴻) und Cheng Xinyi (鄭信義) in Tainan mit 50 US-Dollar die Changchun Chemical, die von einer kleinen Fabrik zu einem globalen Chemiekonzern mit einem Jahresumsatz von über 400 Milliarden Yuan heranwuchs. Mit ihrer Philosophie „keine Börsennotierung, kein Fremdkapital“ haben sie über sieben Jahrzehnte Bestand gehalten und sind ein seltener unsichtbarer Champion in Taiwan, der inmitten globaler Chemiegiganten in Europa und Nordamerika erfolgreich ist.[^1]
+> **30-Sekunden-Überblick:** 1949 gründeten Liao Ming-kun, Lin Shu-hung und Cheng Hsin-yi mit 50 US-Dollar in Tainan das Chang Chun Chemical Werk, das sich von einer kleinen Fabrik zu einem globalen Chemiekonzern mit einem Jahresumsatz von über 400 Milliarden NT$ entwickelte. Seit über siebzig Jahren hält das Unternehmen an der 경영philosophie „nicht börsennotiert, keine Kredite“ fest, setzt auf einen hohen Anteil an Eigenforschung und ist einer der wenigen taiwanesischen „Hidden Champions“, der sich in der Zange der europäisch-amerikanischen Chemie-Giganten behaupten konnte. [^1]
 
-In einem Industriegebiet in Annan, Tainan, gibt es ein Unternehmen, von dem Sie vielleicht nie gehört haben, dessen Produkte aber möglicherweise in Ihren Händen sind. Handyhüllen, Kfz-Teile, Sportschuhsohlen und sogar Medizintechnik können mit chemischen Materialien hergestellt werden, die dieses Unternehmen produziert. Das Unternehmen erzielt einen Umsatz von über 400 Milliarden Yuan, ist jedoch nie an der Börse gewesen und hat niemals Kredite aufgenommen; es bleibt seit 75 Jahren diskret – es heißt Changchun Petrochemie.
+Im Industriegebiet von Annan in Tainan gibt es ein Unternehmen, das Sie vielleicht noch nie gehört haben, dessen Produkte aber möglicherweise gerade in Ihrer Hand sind. Ihr Handygehäuse, Autoteile, Sportschuhsohlen, sogar Medizinprodukte – all das könnte Materialien verwenden, die es herstellt. Dieser Konzern erwirtschaftet über 400 Milliarden NT$ Umsatz, geht aber nicht an die Börse, nimmt keine Kredite auf und wahrt seit 75 Jahren ein niedriges Profil – er heißt Chang Chun Petrochemical.
 
-## 1949: Der Chemie-Traum inmitten des Krieges
+## 1949: Der Chemiestraum mitten im Krieg
 
-Im Juli 1949 gründeten Liao Mingkun, Lin Shuhong und Cheng Xinyi in Tainan mit 50 US-Dollar eine Fabrik zur Herstellung von Industrieharzen. Alle drei stammten der Industrieschule Taipeh (heute Taiwan University of Technology) aus der japanischen Kolonialzeit und galten als herausragend; sie wurden später in der Branche als „Drei Drachen“ bezeichnet. Damals waren fast alle chemischen Rohstoffe in Taiwan importiert, und ihr Ziel war direkt: Damit Taiwan Industrie entwickeln konnte, brauchte es eigene chemische Materialien.[^1]
+Im Juli 1949 gründeten Liao Ming-kun, Lin Shu-hung und Cheng Hsin-yi mit 50 US-Dollar gemeinsam eine Fabrik in Tainan und begannen mit der Produktion von Industrierharzen. Alle drei hatten die Taipei Industrial School (heute Taipei Tech) zur japanischen Kolonialzeit absolviert und gehörten alle dem Drachen-Jahrgang an; später wurden sie in der Branche als die „drei Drachen“ bezeichnet. Damals hing Taiwan bei fast allen chemischen Rohstoffen von Importen ab; ihr Ziel war direkt: Wenn Taiwan Industrie entwickeln will, braucht es eigene chemische Materialien. [^1]
 
-Die Anfangsjahre waren äußerst schwierig. Die Fabrik verfügte nur über einige einfache Anlagen, die Produktqualität war instabil und die Kundenbasis gering. Aber die drei Gründer teilten eine Eigenschaft: sie kompromittierten niemals die Qualität; sie waren bereit, Verluste hinzunehmen, um die Technologie zu meistern. Diese pragmatische Hartnäckigkeit wurde später zum Kern der Unternehmensphilosophie von Changchun.
+Die Gründungsphase war extrem hart. Die Fabrik verfügte nur über wenige primitive Anlagen, die Produktqualität war instabil, Kunden gab es kaum. Doch alle drei Gründer teilten eine Eigenschaft: Bei der Qualität machten sie keine Kompromisse, lieber nahmen sie Verluste in Kauf, als die Technik nicht zu durchdringen. Diese pragmatische Beharrlichkeit wurde später zum Kern der Chang Chun Unternehmenskultur.
 
-## Die Beharrlichkeit in technologischer Selbstständigkeit
+## Die Beharrlichkeit auf technischer Eigenständigkeit
 
-Das beeindruckendste an Changchun ist ihre Beharren auf Technologie. Während viele Unternehmen in der Chemiebranche, die Kosten-Effizienz betont, fertige Technologien kaufen, bestand Changchun auf eigener Forschung und Entwicklung (F&E).
+Das Bewundernswerteste an Chang Chun ist seine Beharrlichkeit bei der Technik. In einer Chemiebranche, die auf Kosteneffizienz bedacht ist, wählen die meisten Unternehmen den Kauf fertiger Technologien, doch Chang Chun besteht auf eigener Forschung.
 
-In den 1970er Jahren, als andere taiwanesische Chemieunternehmen noch Auftragsfertigung leisteten, investierte Changchun bereits massiv in F&E. Der Konsens des Gründungsteams war: Technologie kann gekauft werden, aber Wettbewerbsvorteile nicht.
+Bereits in den 1970er Jahren, als andere taiwanesische Chemiefabriken noch Auftragsfertigung betrieben, investierte Chang Chun massiv in Forschung und Entwicklung. Der Konsens des Gründungsteams war: Technik kann man kaufen, aber Wettbewerbsvorteile nicht.
 
-Diese Entscheidung wurde damals als „Geldfresser“ angesehen. Hohe F&E-Investitionen, hohes Risiko und lange Amortisationszeiten führten dazu, dass viele dachten, ein kleines Unternehmen bräuchte das nicht. Aber Changchun hielt daran fest, und das Ergebnis bewies, dass die Richtung richtig war.
+Diese Entscheidung galt damals als „Geldverbrennung“. Forschungsinvestitionen sind hoch, risikoreich, die Amortisationszeit lang; viele meinten, ein kleines Unternehmen brauche das nicht. Doch Chang Chun blieb dabei, und das Ergebnis bewies, dass die Richtung richtig war.
 
-Changchun betont langfristig einen hohen Anteil an eigener F&E,[^1] diese technologische Akkumulation gibt den Produkten von Changchun einen Differenzierungsvorteil; wenn Kunden spezielle Anforderungen haben, kann Changchun maßgeschneiderte Lösungen anbieten und nicht nur Standardware liefern.
+Die Chang Chun Group betont langfristig einen hohen Anteil an Eigenforschung [^1]; diese technischen Akkumulationen verschaffen den Produkten differenzierte Vorteile. Wenn Kunden besondere Bedürfnisse haben, kann Chang Chun maßgeschneiderte Lösungen bieten, statt nur Standardware zu liefern.
 
-## Die Sturköpf-Philosophie: „Keine Börsennotierung, kein Fremdkapital“
+## Die sture Philosophie: „Nicht börsennotiert, keine Kredite“
 
-In den 1980er Jahren erlebte der taiwanesische Aktienmarkt einen Aufschwung, und viele Unternehmen gingen an die Börse, um Kapital für Expansion zu beschaffen. Changchun erfüllte vollkommen die Kriterien für eine Börsengang; Maklerhäuser und Investmentbanken kamen, aber das Gründungsteam lehnte vehement ab.
+In den 1980er Jahren erlebte Taiwans Aktienmarkt einen Aufschwung, viele Unternehmen gingen an die Börse, um Kapital für Expansion aufzutreiben. Chang Chuns Größe und Ertragskraft erfüllten die Börsengangsvoraussetzungen vollständig; Wertpapierfirmen und Investmentbanken hatten angefragt, doch das Gründungsteam lehnte entschieden ab.
 
-Der Grund war einfach: „Ein Börsengang bedeutet Verantwortung gegenüber den Aktionären, und die Aktionäre wollen kurzfristige Gewinne, aber F&E erfordert langfristige Investitionen.“
+Der Grund war simpel: „An der Börse muss man den Aktionären Rechenschaft ablegen, die wollen kurzfristigen Gewinn, aber Technologieforschung braucht langfristige Investition.“
 
-Noch „sturer“ war Changchun auch bei Bankkrediten. In einer Ära, in der die meisten Unternehmen durch Schulden expandierten, wuchs Changchun mit Eigenkapital. Dies führte zu einem langsameren Wachstum von Changchun, aber es machte das Unternehmen besonders widerstandsfähig gegenüber Wirtschaftskrisen.
+Noch „sturer“ war, dass Chang Chun auch Bankkredite kaum nutzte. In einer Ära, in der die meisten Unternehmen durch Verschuldung expandierten, bestand Chang Chun auf Wachstum aus Eigenmitteln. Das ließ die Expansionsgeschwindigkeit langsamer erscheinen, machte das Unternehmen aber bei Wirtschaftskrisen besonders robust.
 
-Während der Finanzkrise 2008 gerieten viele Chemieunternehmen aufgrund zu hoher Verschuldung in Schwierigkeiten; Changchun hingegen konnte dank des geringen Schuldendrucks Gegeninvestitionen tätigen und einige angeschlagene Wettbewerber übernehmen.
+Bei der Finanzkrise 2008 gerieten viele Chemiefabriken wegen zu hoher Verschuldung in Not, Chang Chun dagegen konnte dank fehlendem Schuldenpressure gegen den Trend investieren und einige in Schwierigkeiten geratene Wettbewerber übernehmen.
 
-## Vom Tainan zum globalen Chemieimperium
+## Von Tainan zum globalen Chemie-Imperium
 
-In den 1990er Jahren begann Changchun auch, Fabriken auf dem chinesischen Festland zu errichten, als taiwanesische Unternehmer nach Westen expandierten. Aber Changguns Internationalisierungsstrategie hatte eine Besonderheit: Sie errichteten nicht nur Produktionsstätten, sondern bauten auch Forschungszentren vor Ort.
+In den 1990er Jahren, mit dem massiven Vorstoß taiwanesischer Unternehmen nach Westen, begann Chang Chun auch im chinesischen Festland Fabriken zu bauen. Doch Chang Chuns Internationalisierungsstrategie hatte eine Besonderheit: Nicht nur Produktionsstätten wurden errichtet, sondern auch Forschungszentren vor Ort.
 
-Diese Vorgehensweise wurde damals als Risiko des „Technologietransfers“ angesehen, aber die Logik von Changchun war: Nur durch ein tiefes Verständnis der lokalen Marktanforderungen konnten wirklich anwendbare Produkte entwickelt werden.
+Dies galt damals als Risiko für „Technologieabfluss“, doch Chang Chuns Logik war: Nur wer die lokalen Marktanforderungen tief versteht, kann wirklich passende Produkte entwickeln.
 
-Die Realität hat gezeigt, dass diese Strategie richtig war. Die F&E-Teams von Changchun in China bedienten nicht nur chinesische Kunden, sondern entwickelten auch viele Produkte, die später auf dem globalen Markt erfolgreich waren.
+Die Tatsachen bewiesen, dass die Strategie richtig war. Chang Chuns Forschungsmannschaften in China bedienten nicht nur chinesische Kunden, sondern entwickelten auch viele Produkte, die später auf dem Weltmarkt sehr erfolgreich waren.
 
-Heute hat der Changchun Group Standorte in 18 Ländern mit über 12.000 Mitarbeitern und einem Jahresumsatz von über 430 Milliarden Yuan. Der Wandel von einer kleinen Fabrik in Tainan zu einem globalen Chemiegiganten dauerte 75 Jahre.
+Heute hat die Chang Chun Group in 18 Ländern weltweit Standorte, über 12.000 Mitarbeiter und einen Jahresumsatz von über 430 Milliarden NT$. Von einer kleinen Fabrik in Tainan zum globalen Chemie-Riesen – dieser Wandel dauerte 75 Jahre.
 
-## PVA: Ein unerwarteter Weltmarktführer
+## PVA: Ein unerwarteter globaler Spitzenreiter
 
-Unter den zahlreichen Produktlinien von Changchun ist Polyvinylalkohol (PVA) das repräsentativste „Weltmeisterprodukt“. PVA wird breit in Folien, Fasern, Klebstoffe und optische Polarisationsfolien (ein Schlüsselbestandteil bei LCDs) eingesetzt. Die globale Marktanteile von Changchun im Bereich PVA für Optik sind führend; es ist einer der größten PVA-Hersteller weltweit und ein wichtiger Lieferant für große Panelhersteller in Japan, Südkorea und Taiwan.[^3]
+Unter Chang Chuns vielen Produktlinien ist der repräsentativste „globale Nummer eins“ Polyvinylalkohol (PVA, Polyvinyl Alcohol). PVA wird breit in Folien, Fasern, Klebstoffen und optischen Polarisationsfolien (Schlüsselkomponente von Flüssigkristallbildschirmen) eingesetzt. Die Chang Chun Group liegt im Bereich optischer PVA-Folien weltweit an der Spitze, ist einer der weltweit größten PVA-Hersteller und wichtiger Lieferant der großen Panel-Hersteller in Japan, Südkorea und Taiwan. [^3]
 
-Dieser Status beruht auf Jahrzehnten der Prozessakkumulation, wobei Qualitätskontrolle und Prozessverbesserung unerlässlich sind. Die technischen Indikatoren von optischem PVA, wie Molekulargewichtsverteilung und Hydrolysegrad, erfordern einen weitaus höheren Standard als bei Industrie-PVA; Changchun hat ein prozessuales Wissenssystem in dieser Technologie entwickelt, das nicht schnell zu replizieren ist.
+Diese Position beruht auf jahrzehntelanger Prozessakkumulation; Qualitätskontrolle und Prozessverbesserung sind unverzichtbar. Die technischen Kennwerte von optischem PVA – Molekulargewichtsverteilung, Verseifungsgrad etc. – liegen weit über denen von Industrie-PVA, der Toleranzspielraum ist extrem klein; auf diesem Technologiepfad hat Chang Chun ein nur schwer nachahmbares Prozesswissenssystem aufgebaut.
 
-## Das Geheimnis der Upstream-Produktion: Die vertikale Kette von VAM zu PVA
+## Das Geheimnis der Vorstufe: Die vertikale Kette von VAM zu PVA
 
-Der direkte Rohstoff für PVA ist Vinylacetatmonomer (VAM). Bei der Herstellung von optischem PVA ist die Kontrolle der Reinheit des VAM die erste Hürde – jeder Verunreinigung im Rohmaterial kann die Polarisationsleistung des Endprodukts beeinträchtigen.
+Direkter Rohstoff für PVA ist Vinylacetat-Monomer (VAM, Vinyl Acetate Monomer). Um optischen PVA herzustellen, ist die Reinheitskontrolle von VAM die erste Hürde – jede Verunreinigung im Rohstoff kann die Polarisationsleistung des Endprodukts mindern.
 
-Changchun ging einen seltenen Weg: Sie produzierten selbst VAM. Das bedeutet, dass Changchun die Qualitätsvariablen bereits an der Rohstoffquelle kontrollierte. Lieferanten, die VAM extern bezogen, konnten nur innerhalb der festgelegten Spezifikationen verfahren; Changchun hingegen konnte die Rohspezifikation auf molekularer Ebene definieren und den Prozess entsprechend abstimmen. Von der VAM-Reinigung über die PVA-Polymerisation bis zur Beschichtung von Optikfolien – diese Kette ist intern bei der Changchun Group vertikal integriert, was den nachgelagerten Panelherstellern einen langfristigen Lieferpartner bietet, mit dem sie die Spezifikationen auf molekularer Ebene gemeinsam definieren können.[^5]
+Chun ging einen seltenen Weg: VAM selbst herzustellen. Das bedeutet, Chang Chun kontrolliert die Qualitätsvariablen bereits am Rohstoffende. Hersteller, die VAM zukaufen, können den Prozess nur innerhalb festgelegter Spezifikationen anpassen; Chang Chun dagegen kann die Rohstoffspezifikationen auf molekularer Ebene definieren und den Prozess daran anpassen. Von der VAM-Reinigung über die PVA-Polymerisation bis zur Beschichtung optischer Folien – diese Kette ist im Chang Chun Konzern intern vertikal verknüpft, sodass die nachgelagerten Panel-Hersteller einen langfristigen Lieferpartner erhalten, der mit ihnen ab Molekelebene Spezifikationen gemeinsam definieren kann. [^5]
 
-Acetaldehyd, Essigsäure und Vinylacetat (VAM) – diese Kohlenstoffchemie-Grundkette wurde in den Anlagen von Changchun aufgebaut. Diese vertikale Anordnung von Grundmaterial bis zu der Feinbearbeitung unterscheidet die Grenzkostenstruktur von Changchun grundlegend von der reineren nachgelagerten Verarbeitung, was einer der Gründe ist, warum Changchun auch bei mehreren globalen Rohstoffpreisschwankungen stabil liefern konnte.
+Acetaldehyd, Essigsäure, Vinylacetat (VAM) – diese kohlenstoffchemische Basiskette wurde in Chang Chuns Werksgeländen von Grund auf aufgebaut. Eine solche vertikale Aufstellung vom Grundrohstoff bis zur Präzisionsverarbeitung macht Chang Chuns Grenzkostenstruktur grundlegend anders als die reiner nachgelagerter Verarbeiter und ist einer der Gründe, warum Chang Chun bei mehrmaligen globalen Rohstoffpreisschocks dennoch stabil liefern konnte.
 
-## Halbleiter-Elektronenchemikalien
+## Halbleiter-Elektronikchemikalien
 
-Die Changchun Group ist ein wichtiger Lieferant von Elektronenchemikalien für die Halbleiterprozesse in Taiwan. Zu den hergestellten elektronischen Chemikalien gehören: hochreine Lösungsmittel zur Reinigung von ICs, Chemikalien für Fotolacke und Materialien für Wafer-Packaging. Waferhersteller wie TSMC fordern eine Reinheit der Elektronenchemikalien auf ppb-Niveau (ein Milliardstel), und die Prozessakkumulation von Changchun bei der Hochreinigung ermöglicht es ihnen, in diese hochschwelligen Lieferketten einzutreten.[^3]
+Die Chang Chun Group ist ein wichtiger Lieferant taiwanesischer Halbleiterprozess-Elektronikchemikalien. Zu ihren Produkten gehören: ultrahochreine Lösungsmittel für die IC-Prozessreinigung, Photolack-Chemikalien sowie Wafer-Level-Verpackungsmaterialien. TSMC und andere Wafer-Fabriken fordern bei Elektronikchemikalien Reinheitsgrade im ppb-Bereich (Parts per Billion); Chang Chuns Prozessakkumulation in der Hochreinigung ermöglicht den Eintritt in diese extrem anspruchsvolle Lieferkette. [^3]
 
-Die taiwanesische Halbleiterindustrie ist hauptsächlich im Norden und Zentrum Taiwans konzentriert. Da mehrere Chemieanlagen von Changchun geografisch nahe an diesen Zentren liegen und das Produktionsprinzip „keine kritischen Prozesse auslagern“ verfolgt wird, ist Changchun eine seltene Quelle für selbst hergestellte Elektronenchemikalien in der taiwanesischen lokalen Lieferkette.
+Taiwans Halbleiterindustrie konzentriert sich auf den Norden und die Mitte; Chang Chuns mehrere Chemiewerksstandorte in Taiwan liegen geografisch nah daran, und die Produktionsphilosophie „kein Outsourcing kritischer Prozesse“ macht Chang Chun zu einer seltenen einheimischen Quelle für selbst hergestellte Elektronikchemikalien in Taiwans Halbleiter-Lieferkette.
 
-## Changchun-Materialien im Smartphone
+## Chang Chun Materialien in Ihrem Handy
 
-Obwohl die Produkte von Changchun hauptsächlich B2B sind und dem Endverbraucher nicht zugänglich sind, sind sie allgegenwärtig.
+Chun Chuns Produkte sind zwar hauptsächlich B2B, für Endverbraucher unsichtbar, aber tatsächlich allgegenwärtig.
 
-Die Gehäuse Ihres Smartphones könnten aus Kunststoff von Changchun sein; das Schutzmaterial der internen Leiterplatte könnte eine Elektronenchemikalie von Changchun sein; auch das Gehäuse des Ladegeräts könnte ein Flammschutzmaterial von Changchun sein.
+Ihr Smartphone: Das Gehäuse könnte aus Chang Chuns Engineering-Kunststoff sein; das Schutzmaterial der internen Leiterplatte könnte Chang Chuns Elektronikchemikalie sein; das Ladegerät-Gehäuse könnte ebenfalls aus Chang Chuns flammhemmendem Material bestehen.
 
-Ihr Auto, vom Armaturenbrett bis zu den Motorteilen, kann Materialien von Changchun verwenden. Besonders im Zeitalter der Elektrofahrzeuge spielen die von Changchun entwickelten hitzebeständigen und isolierenden Materialien eine Schlüsselrolle in Batteriesystemen.
+Ihr Auto: Vom Armaturenbrett bis zu Motorkomponenten – überall könnten Chang Chuns Materialien stecken. Besonders im Elektroauto-Zeitalter spielen Chang Chuns entwickelte hochhitzebeständige, hochisolierende Materialien in Batteriesystemen eine Schlüsselrolle.
 
-Selbst die Sportschuhe, die Sie tragen, könnten ihre Elastizität aus einer speziellen Gummiformel von Changchun beziehen; die Haltbarkeit des Obermaterials könnte durch die Faserbehandlungstechnologie von Changchun stammen.
+Sogar Ihre Sportschuhe: Die Elastizität der Sohle könnte aus Chang Chuns spezieller Gummimischung stammen; die Strapazierfähigkeit des Schuhs aus Chang Chuns Faserbehandlungstechnologie.
 
 ## Die Herausforderung der Nachfolge
 
-Die Changchun Group wird derzeit von der zweiten Generation geführt, wobei Liao Longxing (廖龍星), Sohn von Liao Mingkun, Vorsitzender ist. Lin Shuhong, einer der Mitbegründer, lebt bis 2024 und ist einer der ältesten aktiven Manager in der taiwanesischen Chemieindustrie. Die neue Führungsebene steht vor Herausforderungen, die sich grundlegend von der Gründungszeit unterscheiden.[^2]
+Die Chang Chun Group wird derzeit von der zweiten Generation geführt; Liao Ming-kuns Sohn Liao Lung-hsing ist Vorstandsvorsitzender. Mitgründer Lin Shu-hung war bis 2024 noch am Leben und einer der dienstältesten aktiven Manager der taiwanesischen Chemieindustrie. Die Herausforderungen für das neue Managementteam unterscheiden sich grundlegend von der Gründerzeit. [^2]
 
-Die globale Industrie durchläuft einen dramatischen Wandel. Umweltvorschriften werden immer strenger, Kundenanforderungen an Nachhaltigkeit steigen, und die digitale Transformation definiert die Produktionsweise neu.
+Die globale Chemieindustrie durchläuft radikale Veränderungen. Umweltvorschriften werden strenger, Kunden fordern zunehmend Nachhaltigkeit, die digitale Transformation definiert Produktionsweisen neu.
 
-Die junge Generation bei Changchun muss eine Antwort für das neue Zeitalter finden, während sie den Geist der Gründer bewahrt. Ihre „grüne Chemie“-Initiativen entwickeln umweltfreundlichere Materialien und Prozesse; Investitionen in Smart Factories nutzen KI- und IoT-Technologien zur Steigerung der Produktionseffizienz.
+Die jüngere Generation bei Chang Chun muss den Gründergeist bewahren und gleichzeitig Antworten für die neue Zeit finden. Sie treiben „Grüne Chemie“-Projekte voran, entwickeln umweltfreundlichere Materialien und Prozesse; investieren in Smart-Factory-Projekte, nutzen KI und IoT zur Steigerung der Produktionseffizienz.
 
-## Die Zukunft des unsichtbaren Champions
+## Die Zukunft des Hidden Champions
 
-Die Geschichte von Changchun repräsentiert ein Potenzial der taiwanesischen Fertigungsindustrie: Man muss nicht das Größte sein, sondern man muss das Stärkste sein.
+Chun Chuns Geschichte verkörpert eine Möglichkeit der taiwanesischen Fertigungsindustrie: Man muss nicht der Größte sein, aber der Stärkste.
 
-In einem globalen Industrieszenario, das von Giganten wie BASF aus Deutschland, DuPont aus den USA und Mitsubishi Chemical aus Japan dominiert wird, hat Changchun mit dem Charakter eines taiwanesischen Unternehmens in Nischenmärkten Fuß gefasst und in einigen Bereichen sogar eine führende Rolle eingenommen.
+In einer globalen Chemielandschaft, die von deutschen BASF, amerikanischen DuPont, japanischen Mitsubishi Chemical etc. dominiert wird, hat sich Chang Chun als taiwanesisches Unternehmen in Nischenmärkten behauptet und in manchen Bereichen sogar die Führungsrolle übernommen.
 
-Dieser Erfolg beruht auf der Hingabe zur Technologie, der Verpflichtung zu Qualität und dem Glauben an den langfristigen Horizont. Das Niedrigschulden- und langfristige Investitionsmodell von Changchun hat in mehreren globalen Konjunkturzyklen eine relativ stabile finanzielle Struktur beibehalten.
+Dieser Erfolg stammt aus Beharrlichkeit bei der Technik, Festhalten an Qualität und Glauben an Langfristigkeit. Chang Chuns Niedrigverschuldungs- und Langfristtechnologie-Investitionsmodell bewahrte über mehrere globale Konjunkturzyklen hinweg eine relativ stabile Finanzstruktur.
 
-Die Chemieindustrie wird sich zukünftig in Richtung mehr Umweltfreundlichkeit, Intelligenz und Individualisierung entwickeln. Mit ihrem 75 Jahre akkumulierten technologischen Fundament und ihrer globalen Präsenz hat Changchun die Chance, in der neuen Wettbewerbslandschaft eine wichtigere Rolle zu spielen.
+Die zukünftige Chemieindustrie wird sich in Richtung umweltfreundlicher, intelligenter, maßgeschneiderter Entwicklung bewegen. Mit 75 Jahren akkumulierter technischer Substanz und globaler Aufstellung hat Chang Chun die Chance, im neuen Wettbewerbsgefüge eine noch wichtigere Rolle zu spielen.
 
-Was noch wichtiger ist, Changchun hat etwas bewiesen: Im globalen Wettbewerb muss ein taiwanesisches Unternehmen nicht die größte oder das reichste sein, sondern es muss über die stärkste Technologie und den festesten Glauben verfügen.
+Noch wichtiger: Chang Chun hat bewiesen, dass taiwanesische Unternehmen im globalen Wettbewerb nicht unbedingt die größte Skala oder das meiste Kapital brauchen, aber unbedingt die stärkste Technik und den festesten Glauben.
 
 ## Referenzen
 
-[^1]: [Changchun Group — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%95%B7%E6%98%A5%E9%9B%86%E5%9C%98) — – Geschichte der Changchun Group, einschließlich der Gründung durch Liao Mingkun, Lin Shuhong und Cheng Xinyi im Jahr 1949
+[^1]: [Chang Chun Group — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%95%B7%E6%98%A5%E9%9B%86%E5%9C%98) — Geschichte der Chang Chun Group, einschließlich der Gründung 1949 durch Liao Ming-kun, Lin Shu-hung und Cheng Hsin-yi.
 
-[^2]: [Jin Choukan: Sonderbericht zu Changchun Petrochemie](https://www.businesstoday.com.tw/article/category/80407/post/200806050022/) — – Geschäftsphilosophie und Nachfolgeplanung der Changchun Group
+[^2]: [Business Weekly: Chang Chun Petrochemical Special](https://www.businesstoday.com.tw/article/category/80407/post/200806050022/) — Chang Chun Groups 경영philosophie und Nachfolgeplanung.
 
-[^3]: [Offizielle Website der Changchun Group](https://www.cgpc.com.tw/) — – Unternehmensportfolio, globale Standorte und technische Produktvorstellungen
+[^3]: [Chang Chun Group Official Website](https://www.cgpc.com.tw/) — Konzern-Geschäftsbereiche, globale Standorte und Produkttechnologie-Einführung.
 
-[^4]: [Wikipedia: Polyvinylalkohol (PVA)](https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87) — – PVA-Prozesse, Anwendungsbereiche und Spezifikationen für Optikfolien
+[^4]: [Wikipedia: Polyvinylalkohol (PVA)](https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87) — PVA-Prozess, Anwendungsbereiche und Spezifikationen für optische Folien-PVA.
 
-[^5]: [Forschungszentrum für Industrie-Technologie: Entwicklung der taiwanesischen Chemieindustrie](https://www.itri.org.tw/) — – Analyse der Struktur der taiwanesischen Chemieindustrie, des Anteils an Eigenentwicklung und von Hochleistungsmaterialien
+[^5]: [Industrial Technology Research Institute: Entwicklung der taiwanesischen Chemieindustrie](https://www.itri.org.tw/) — Struktur der taiwanesischen Chemieindustrie, Eigenforschungsanteil und Trendanalyse bei Hochleistungsmaterialien.

@@ -1,0 +1,23 @@
+id: 老年友好型
+category: daily-life
+subcategory: 社會福利
+fork_type: C
+auto_convert: false # 「友好」在台灣有國際關係義（友好城市、友好關係），不可整詞轉換
+display:
+  taiwan: 高齡友善
+  china: 老年友好型
+etymology:
+  origin: 英文 age-friendly、X-friendly 的兩種譯法。中國用「友好型」，《咬文嚼字》2026 年十大流行語把「××友好型」列第三，例子就是「老年友好型社區」。台灣政府用「友善」：衛福部 2012 年說明「作為各城市推動高齡友善城市的指引」，國健署每年辦「健康城市暨高齡友善城市」評選，全文沒出現「友好」。
+  fork_cause: 同一個英文構詞，兩邊在政策文件裡選了不同的中文對應。
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  分歧已經存在，但本輪在台灣網域查不到「友好型」的自用例，屬於還沒傳進來的那一型，收進來當時間序列的起點。
+  「環境友好型／環境友善」「用戶友好型／使用者友善」兩組本輪沒查到台灣原文，先不寫進值。
+sources:
+  - https://news.bjd.com.cn/2026/12/01/12050325.shtml
+  - https://www.mohw.gov.tw/cp-3159-24140-1.html
+added: '2026-12-05'
+updated: '2026-12-05'

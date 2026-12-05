@@ -1,6 +1,6 @@
 ---
-title: 'Pemikiran Kepulauan: Menempatkan Taiwan Kembali ke Peta Dunia Melayu'
-description: 'Taiwan bukan pulau terpencil di pinggiran dunia Tionghoa, melainkan ujung timur laut dunia Melayu (Nusantara), tanah asal suku Austronesia, dan titik awal penyebaran ke Pasifik. Putar peta 30 derajat ke selatan, Anda akan melihat sistem koordinat lain yang sama validnya namun terlupakan.'
+title: 'Pemikiran Kepulauan: Menempatkan Taiwan Kembali ke dalam Peta Dunia Melayu'
+description: 'Putar peta Taiwan 30 derajat ke arah selatan, dan Anda akan melihat peta yang berbeda: Taiwan adalah ujung timur laut Nusantara, tanah air linguistik bagi 400 juta penutur rumpun Austronesia, dan titik awal penyebaran di Pasifik. Artefak giok dari Fengtian, Hualien, telah ditemukan di situs arkeologi Filipina, Vietnam, dan Thailand sejak 3500 tahun yang lalu; ahli linguistik Blust memperkirakan sembilan dari sepuluh cabang utama Austronesia berada di Taiwan; bahasa Tao di Lanyu memiliki kemiripan hingga 60% dengan bahasa Ivatan di Batanes. Artikel ini melengkapi peta yang sempat terabaikan tersebut.'
 date: 2026-05-17
 category: 'Culture'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Austronesia',
     'Nusantara',
     'Sejarah Pulau Taiwan',
-    'Masyarakat Adat',
+    'Penduduk Asli',
     'Geografi Budaya',
   ]
 subcategory: '文化地理'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-18T22:56:06+08:00'
+translatedAt: '2026-12-05T02:48:43.516624+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Buka peta Taiwan, mayoritas orang melihat pulau kecil di pinggiran daratan Tionghoa. Namun putar peta 30 derajat searah jarum jam, lalu perpanjang ke selatan, Anda akan melihat peta lain yang sama validnya: Taiwan sekaligus ujung timur laut Nusantara, tanah asal bahasa Austronesia yang didiami 400 juta orang, dan titik awal sejarah penyebaran ke Pasifik. Sebuah giok berbentuk _jue_ (玦) dari Fenghua, Hualien, 3.500 tahun lalu sudah muncul di situs arkeologi Pulau Batan, Luzon, Vietnam, dan Thailand. Ahli linguistik Robert Blust dari keragaman kosakata menyimpulkan bahwa sembilan dari sepuluh cabang utama Austronesia ada di Taiwan. Bahasa orang Tao di Pulau Orchid (Lanyu) memiliki 60% kemiripan dengan bahasa Ivatan di Batan. Artikel ini bermaksud melengkapi peta terlupakan itu, agar kedua peta bersama-sama mengungkap Taiwan yang nyata.

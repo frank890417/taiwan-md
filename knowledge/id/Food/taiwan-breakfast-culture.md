@@ -1,18 +1,18 @@
 ---
-title: 'Budaya Sarapan Taiwan: Dua puluh ribu toko menjual sarapan yang sama, dan tidak ada seorang pun yang memilikinya'
-description: 'Pada tahun 1955, di seberang Jembatan Zhongzheng di Yonghe, tiga kedai susu kedelai berjejer, tetapi salah satu yang memasang papan nama "Yonghe Soy Milk" tidak bertahan. Tujuh puluh tahun kemudian, dengan penurunan hambatan masuk dari susu kental dan roti pabrikan, pengadilan administrasi mengklasifikasikan "Mei X Mei" sebagai merek lemah, dan seluruh jalan dipenuhi oleh Mei You Mei, Hong Ye, dan Zaonan Meizicheng. Makanan ini tidak bisa mempertahankan resepnya, nama, atau tubuh di depan wajan, sehingga menjadi sarapan yang digunakan bersama oleh dua puluh ribu toko.'
+title: 'Budaya Sarapan Taiwan: Dua Puluh Ribu Toko Menjual Menu Sarapan yang Sama, Namun Tak Ada Satu Pun yang Memilikinya'
+description: 'Sekitar tahun 1955, terdapat tiga toko susu kedelai yang berjajar di dekat Jembatan Zhongzheng, Yonghe; toko dengan papan nama "Yonghe Doujiang" akhirnya tutup, sementara Donghai Doujiang yang bertahan mengubah namanya menjadi Raja Susu Kedelai Dunia, dan pada tahun 1975 mempelopori toko susu kedelai yang buka 24 jam pertama di Taiwan. Pada tahun 1981, Lin Kun-yan membuka Mei Er Mei tanpa mendaftarkan merek dagang, sehingga pengadilan administratif menetapkan format "Mei X Mei" sebagai merek lemah, yang mengakibatkan satu papan nama pecah menjadi berbagai nama seperti Mei You Mei, Hong Ye, dan Zao An Mei Zhi Cheng di seluruh jalan. Pada tahun 2025, jumlah toko sarapan di seluruh Taiwan melampaui dua puluh ribu, menjual menu yang hampir serupa, namun tidak ada yang bisa menyebutkan pencipta dari satu pun hidangan tersebut.'
 date: 2026-03-18
 category: 'Food'
 tags:
   [
     'sarapan',
-    'kedai sarapan',
+    'toko sarapan',
     'susu kedelai',
-    'panekuk telur',
+    'danbing',
     'budaya kuliner',
     'kuliner imigran',
     'merek dagang',
-    'tempat kerja',
+    'lokasi kerja',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: 'Satu porsi sarapan Taiwan: hamburger, panekuk telur, dan segelas minuman di atas meja'
+imageAlt: 'Satu set sarapan khas Taiwan: hamburger, danbing, dan segelas minuman di atas meja'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-21T22:00:07.959048+00:00'
+translatedAt: '2026-12-05T01:34:32.624504+00:00'
 ---
 
 # Budaya Sarapan Taiwan: Dua Puluh Ribu Kedai Menjual Makanan yang Sama, Tidak Ada yang Memilikinya

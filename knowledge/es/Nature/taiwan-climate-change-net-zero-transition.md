@@ -1,19 +1,19 @@
 ---
-title: 'Crisis climática y transición hacia el cero neto en Taiwán: la elección del límite físico comenzó el día que falló el referéndum de la planta nuclear Nucles 3'
-description: 'Referéndum sobre la extensión de la planta nuclear Nucles 3 (23 de agosto de 2025): 4,34 millones de votos a favor (74 %), pero con una participación del 29,53 %, insuficiente para alcanzar el umbral. El referéndum no prosperó, pero al día siguiente Lai Ching-te estableció tres principios y, siete meses después, Taipower solicitó la extensión ante el Consejo de Seguridad Nuclear el 27 de marzo de 2026. Con una dependencia energética de importaciones del 98 %, una inversión de 9 billones de TWD para el cero neto, objetivos de geotermia de 200 MW frente a solo 7,4 MW construidos, la séptima mayor capacidad de eólica marina del mundo, el repositorio final Onkalo y la energía nuclear de cuarta generación de TerraPower: el problema energético de esta isla nunca ha sido político, sino una cuestión de límites físicos.'
+title: 'Crisis climática y transición hacia el cero neto en Taiwán: El día que falló el referéndum sobre la central nuclear de Maanshan, comenzaron las opciones bajo los límites físicos'
+description: 'Referéndum del 23 de agosto de 2025 sobre la extensión de la vida útil de la central nuclear de Maanshan: 4.34 millones de votos a favor, un 74% de apoyo, pero con una participación del 29.53%, no se alcanzó el umbral necesario. Al día siguiente, Lai Ching-te propuso tres principios: "seguridad nuclear garantizada, solución para los residuos nucleares y consenso social". Siete meses después, Taipower presentó la solicitud de extensión ante la Comisión de Seguridad Nuclear, con una posible reactivación en 2028. Esta isla que depende en un 98% de las importaciones de energía se ha comprometido a invertir NT$9 billones para alcanzar el cero neto en 2050; sin embargo, la energía geotérmica está a 27 veces de su objetivo para 2030, y la promesa de trasladar los 97,672 barriles de residuos nucleares de Lanyu ha fallado cuatro veces, mientras que Taiwán ha experimentado un aumento de temperatura de 1.6°C en un siglo. Votar democráticamente para rechazar algo mientras el poder ejecutivo lo impulsa simultáneamente demuestra que la cuestión energética es una cuestión de límites físicos.'
 date: 2026-05-19
 category: 'Nature'
 tags:
   [
     'cambio climático',
-    'transición al cero neto',
+    'transición hacia el cero neto',
     'transición energética',
-    'Nucles 3',
+    'central nuclear de Maanshan',
     'residuos nucleares',
-    'hidrógeno',
-    'geotermia',
-    'energía oceánica',
-    'eólica marina',
+    'energía de hidrógeno',
+    'energía geotérmica',
+    'energía marina',
+    'energía eólica marina',
     'energía solar fotovoltaica',
     'comercio de créditos de carbono',
     'Lanyu',
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-19T13:41:27.124432+00:00'
+translatedAt: '2026-12-05T01:48:34.140140+00:00'
 ---
 
 # Crisis climática y transición hacia el cero neto en Taiwán: la elección del límite físico comenzó el día que falló el referéndum de la planta nuclear Nucles 3

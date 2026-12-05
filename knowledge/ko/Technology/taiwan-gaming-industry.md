@@ -1,10 +1,9 @@
 ---
-title: '타이완 게임 산업과 디지털 엔터테인먼트'
-description: '초기 대행사부터 오리지널 개발사에 이르기까지, 타이완은 어떻게 글로벌 게임 시장에서 자신만의 목소리를 찾았는가'
+title: '대만 게임 산업과 디지털 엔터테인먼트'
+description: '2024년 대만의 비디오 게임 및 e스포츠 산업 생산 가치는 약 NT$1,260억으로 추산됩니다. 세계 인구의 0.4% 미만인 대만이 시장의 약 2%를 차지하고 있습니다. 이 산업은 1980년대 퍼블리싱을 중심으로 성장했습니다. 1983년 지관(智冠) 설립, 1990년 대우(大宇)의 《軒轅劍(헌원검)》 출시, 게임오렌지(Gamania)의 《리니지》 및 《메이플스토리》 퍼블리싱 등이 그 예입니다. 2010년대에는 독창적인 오리지널 콘텐츠가 부상했습니다. 레이아(Rayark)의 《Cytus》와 《Deemo》는 음악 리듬 게임 방식으로 전 세계 플레이어를 사로잡았으며, 레드코크(Red Candle Games)의 《返校(Detention)》와 《還願(Devotion)》은 계엄령 시대의 기억과 민속 신앙을 게임 경험으로 승화시켰습니다. 특히 《返校(Detention)》은 2019년 영화로도 제작되었습니다.'
 date: 2026-03-18
 category: 'Technology'
-tags:
-  ['게임 산업', '디지털 엔터테인먼트', '문화 창조', '기술 산업', '인디 게임']
+tags: ['게임 산업', '디지털 엔터테인먼트', '문화 창의', 'IT 산업', '인디 게임']
 subcategory: '數位娛樂'
 readingTime: 11
 author: 'Taiwan.md'
@@ -14,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-11-17T23:13:30.895578+00:00'
+translatedAt: '2026-12-04T21:10:38.898581+00:00'
 ---
 
 # 타이완 게임 산업과 디지털 엔터테인먼트

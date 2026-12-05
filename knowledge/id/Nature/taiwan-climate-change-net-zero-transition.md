@@ -1,6 +1,6 @@
 ---
-title: 'Krisis Iklim Taiwan dan Transisi Net Zero: Hari Referendum Nuklir Tiga Gagal, Pilihan Batas Fisik Baru Saja Dimulai'
-description: '23 Agustus 2025 referendum perpanjangan operasi Nuklir Tiga: 4,34 juta suara setuju, 74% setuju, tingkat partisipasi 29,53% tidak mencapai ambang batas. Referendum gagal, keesokan harinya Lai Ching-te mengeluarkan tiga prinsip, tujuh bulan kemudian Taiwan Power Company pada 27 Maret 2026 mengajukan permohonan perpanjangan ke Badan Keamanan Nuklir. 98% energi bergantung impor, 9 triliun dolar Taiwan net zero, target panas bumi 200 MW hanya tercapai 7,4 MW, kapasitas terpasang angin lepas pantai peringkat ketujuh global, tempat pembuangan akhir Onkalo, nuklir generasi keempat TerraPower——masalah energi pulau ini bukan pernah soal politik, melainkan soal batas fisik.'
+title: 'Krisis Iklim dan Transisi Net Zero Taiwan: Pilihan Batas Fisik Baru Dimulai Saat Referendum Nuklir Ketiga Gagal'
+description: 'Referendum perpanjangan masa operasional PLTN Ketiga pada 23 Agustus 2025: 4,34 juta suara setuju, tingkat persetujuan 74%, namun tingkat partisipasi 29,53% tidak mencapai ambang batas; keesokan harinya Lai Ching-te menetapkan tiga prinsip yaitu "keamanan nuklir terjamin, solusi limbah nuklir tersedia, dan konsensus sosial". Tujuh bulan kemudian, Taipower mengajukan permohonan perpanjangan masa operasional ke Komisi Keamanan Nuklir, yang paling cepat akan dimulai kembali pada tahun 2028. Pulau yang 98% energinya bergantung pada impor ini berjanji menginvestasikan NT$9 triliun untuk mencapai Net Zero 2050, namun kapasitas panas bumi masih kurang 27 kali lipat dari target 2030, dan janji pemindahan 97.672 barel limbah nuklir di Lanyu telah gagal empat kali, sementara suhu Taiwan meningkat 1,6°C dalam seabad. Menolak satu hal melalui pemungutan suara demokratis sementara departemen eksekutif mendorongnya secara bersamaan membuat isu energi menjadi isu tentang batas fisik.'
 date: 2026-05-19
 category: 'Nature'
 tags:
@@ -8,14 +8,14 @@ tags:
     'perubahan iklim',
     'transisi net zero',
     'transisi energi',
-    'Nuklir Tiga',
+    'PLTN Ketiga',
     'limbah nuklir',
     'energi hidrogen',
     'panas bumi',
     'energi laut',
     'angin lepas pantai',
-    'fotovoltaik surya',
-    'perdagangan hak karbon',
+    'tenaga surya',
+    'perdagangan kredit karbon',
     'Lanyu',
     'iklim ekstrem',
   ]
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-19T08:43:05.133311+00:00'
+translatedAt: '2026-12-05T01:03:09.876261+00:00'
 ---
 
 # Krisis Iklim Taiwan dan Transisi Menuju Netral Karbon: Setelah Referendum Nuklir-3 Gagal, Pilihan Batas Fisik Baru Saja Dimulai

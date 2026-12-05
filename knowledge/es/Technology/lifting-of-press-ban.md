@@ -118,7 +118,7 @@ Por lo tanto, 1988 no llevó directamente a Taiwán a la luz. Entregó un espaci
 ## Lecturas adicionales
 
 - [Periodo de Ley Marcial](/es/history/martial-law-era) — El contexto político y legal al que estaba adherida la prohibición de periódicos.
-- [Terrorismo Blanco en Taiwán](/es/history/taiwan-white-terror) — Cómo se conectaban las publicaciones, el pensamiento y los casos políticos.
+- [Terror Blanco en Taiwán](/es/history/taiwan-white-terror) — Cómo se conectaban las publicaciones, el pensamiento y los casos políticos.
 - [Medios y Libertad de Prensa en Taiwán](/es/society/media-and-press-freedom-in-taiwan) — La estructura mediática tras la abolición de la prohibición de periódicos y las dificultades contemporáneas.
 
 ## Referencias

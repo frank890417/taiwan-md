@@ -1,6 +1,6 @@
 ---
 title: 'Tai Tzu-ying'
-description: "Born in 1994 in Qianzhen, Kaohsiung, Taiwan's badminton queen Tai Tzu-ying picked up a racket at age 7 and became Taiwan's youngest Division A badminton player at 12. In 2016 she first reached world No. 1, becoming Taiwan's first badminton world champion, accumulating 214 weeks at No. 1 — the longest record in women's singles history. With 32 World Tour titles, three All England Open championships, and a silver medal at the 2021 Tokyo Olympics, she set a benchmark. Her versatile playing style and career win rate exceeding 73% have redefined Taiwan's position in international badminton."
+description: "Taiwan's first badminton world number one. Born in Qianzhen, Kaohsiung in 1994, she picked up a racket at age 7 and became Taiwan's youngest A-grade badminton player at 12. She first reached the world number one ranking in 2016 and accumulated a total of 214 weeks at the top in 2022, setting a record for the longest duration in women's singles history. Throughout her career, she has won 32 BWF World Tour titles and three All England Open championships. After winning a silver medal at the 2021 Tokyo Olympics, her versatile playing style and career win rate of over 73% have redefined Taiwan's position in the international badminton arena."
 date: 2026-03-21
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'People',
     'Tai Tzu-ying',
     'Badminton',
-    'World No. 1',
+    'World Number One',
     'Olympics',
     'Athlete',
     'Taiwan',
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:1a1c26aae26ed9f8'
 sourceBodyHash: 'sha256:72bb27cc8697bfee'
-translatedAt: '2026-11-24T04:03:10.902955+00:00'
+translatedAt: '2026-12-04T20:59:51.664557+00:00'
 ---
 
 # Tai Tzu-ying

@@ -1,15 +1,15 @@
 ---
-title: 'A lenda de amor de Mazu e Baosheng Dadi: a previsão meteorológica mais romântica de Taiwan'
-description: '"Chuva da avó Mazu, vento do avô Baosheng" não é apenas um provérbio meteorológico, esconde uma história de amor e ódio entre divindades'
+title: 'A Lenda de Amor entre Mazu e Daogong: A Previsão Meteorológica Mais Romântica de Taiwan'
+description: 'Todos os anos, no dia 15 do terceiro mês lunar, o aniversário de Daogong, sopra ventos; no dia 23 do mesmo mês, o aniversário de Mazu, chove. Os taiwaneses usam a expressão "Vento de Daogong, Chuva de Mazu" para registrar este padrão meteorológico milenar. Segundo as lendas populares, isso reflete o amor e o ódio entre as duas divindades: Daogong teria tido seu pedido de casamento rejeitado e, por amor transformado em rancor, faz chover torrencialmente no aniversário de Mazu; Mazu, não querendo ficar atrás, sopra o chapéu oficial dele no ano seguinte. Por trás desta batalha milenar de ventos e chuvas, reside na verdade a observação científica da transição entre a monção de nordeste e a monção de sudoeste, revelando a sabedoria folclórica dos antepassados ao integrar o conhecimento meteorológico à fé.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'cultura de Taiwan',
-    'crenças populares',
+    'Cultura de Taiwan',
+    'Crenças Folclóricas',
     'Mazu',
     'Baosheng Dadi',
-    'provérbios meteorológicos',
+    'Provérbios Meteorológicos',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/媽祖與大道公的傳說.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:e0f0df37674e0a42'
 sourceBodyHash: 'sha256:0cf1fac1d7c9b8b4'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-04T21:34:58.735681+00:00'
 ---
 
 > **Resumo em 30 segundos**: Todos os anos, no 15.º dia do terceiro mês lunar, aniversário de Baosheng Dadi, venta obrigatoriamente; no 23.º dia do terceiro mês lunar, aniversário de Mazu, chove obrigatoriamente. O povo de Taiwan usa o provérbio "Vento do avô Baosheng, chuva da avó Mazu" para registar esta regularidade meteorológica de mil anos. Mas a lenda popular diz que isto se deve a uma história de amor inacabada entre as duas divindades.

@@ -1,19 +1,19 @@
 ---
-title: 'La sanidad en Taiwán y el Seguro Nacional de Salud: un modelo mundial donde el 99.6% se sostiene sobre un 12.61%'
-description: 'La tarjeta del seguro nacional lanzada el 1 de marzo de 1995 fue una carrera contra el tiempo: seis días antes ni siquiera se habían terminado de imprimir. 30 años después, el derecho a la atención médica de 23 millones de personas se sostiene sobre una tasa de cotización del 5.17%, una tasa de rotación de enfermería del 12.61% y una cobertura del 99.6%. Este artículo analiza desde las tarjetas IC, el sistema de presupuesto global y los valores de puntos, hasta los indicadores de supervisión del Consejo Nacional de Salud para el año 113 (2024): un 3.68% de pacientes en urgencias esperando más de 24 horas, aproximadamente un 60% de cuidados paliativos para cáncer terminal, una estancia media de 7.3 días en camas agudas y una tasa de atención primaria en hospitales regionales o superiores del 18.37%. Con una evaluación anual que muestra 10 avances y 8 retrocesos, utilizamos 23 cifras para examinar dónde se encuentra este sistema actualmente.'
+title: 'Salud en Taiwán y el Seguro Nacional de Salud: El número uno del mundo con un 99.6% de cobertura sostenido por un 12.61%'
+description: 'El Seguro Nacional de Salud (NHI), lanzado a la medianoche del 1 de marzo de 1995, tuvo según el primer gerente general de la Autoridad de Gestión de Salud Central, Yeh Chin-chuan, un «tiempo de preparación de solo tres días»: más de veinte millones de tarjetas de seguro se terminaron de fabricar apenas un mes después del lanzamiento, por lo que los ciudadanos debían presentar su documento de identidad para entrar a consulta ese día. Treinta años después, este sistema de pagador único con una cobertura del 99.6% se sostiene simultáneamente sobre tres pilares críticos: una tasa de contribución que ha alcanzado el 5.17% en dos ocasiones, una tasa de rotación de enfermería del 12.61% (la más alta en diez años) y el «ingreso total familiar», un parámetro que nadie se ha atrevido a tocar en tres décadas. Este artículo analiza desde los presupuestos globales y el valor de los puntos hasta los 23 indicadores de supervisión del Consejo de Salud, examinando dónde se encuentra este sistema bajo su estatus de líder mundial.'
 date: 2026-06-04
 category: 'Lifestyle'
 tags:
   [
     'Seguro Nacional de Salud',
-    'Sistema sanitario',
-    'Reforma del seguro médico',
+    'Sistema médico',
+    'Reforma del seguro de salud',
     'Escasez de enfermería',
-    'Cinco grandes vacíos',
+    'Cinco vacíos',
     'Bienestar social',
     'Yeh Chin-chuan',
     'Yang Chih-liang',
-    'Base de datos del Seguro Nacional de Salud',
+    'Base de datos del seguro de salud',
   ]
 subcategory: '醫療與健保'
 author: 'Taiwan.md'
@@ -55,10 +55,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣醫療與全民健保.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:592d319a9839fc8f'
 sourceBodyHash: 'sha256:dc4852cc6c6703f8'
-translatedAt: '2026-11-17T20:46:19.125559+00:00'
+translatedAt: '2026-12-05T01:58:44.198947+00:00'
 ---
 
 # Sanidad en Taiwán y el Seguro Nacional de Salud: un número uno mundial sostenido por un 99,6% sobre un 12,61%

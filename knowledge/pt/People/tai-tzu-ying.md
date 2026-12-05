@@ -1,14 +1,14 @@
 ---
 title: 'Tai Tzu-ying'
-description: 'Nascida em 1994 no distrito de Cianjhen, em Kaohsiung, a rainha do badminton de Taiwan começou a jogar aos 7 anos e, aos 12, tornou-se a atleta mais jovem da divisão principal de badminton de Taiwan. Em 2016, alcançou pela primeira vez o número 1 do mundo, tornando-se a primeira campeã mundial de badminton de Taiwan, acumulando 214 semanas no topo do ranking — o recorde mais longo da história do individual feminino. Com 32 títulos do circuito mundial, três títulos do All England Open e a medalha de prata nos Jogos Olímpicos de Tóquio 2021, ela estabeleceu um padrão. Com seu estilo de jogo versátil e uma taxa de vitórias na carreira superior a 73%, redefiniu a posição de Taiwan no badminton internacional.'
+description: 'A primeira rainha mundial de badminton de Taiwan, nascida em 1994 em Qianzhen, Kaohsiung. Começou a jogar aos 7 anos e tornou-se a jogadora de badminton de primeira divisão mais jovem de Taiwan aos 12 anos. Alcançou o primeiro lugar no ranking mundial pela primeira vez em 2016 e, em 2022, acumulou um total de 214 semanas como número um do mundo, estabelecendo o recorde mais longo na história do simples feminino. Ao longo da sua carreira, conquistou 32 títulos no Circuito Mundial e três títulos do All England Open. Conquistou a medalha de prata nos Jogos Olímpicos de Tóquio 2021 e, com o seu estilo de jogo versátil e uma taxa de vitória na carreira superior a 73%, redefiniu o posicionamento de Taiwan no cenário internacional do badminton.'
 date: 2026-03-21
 category: 'People'
 tags:
   [
-    'Personalidade',
+    'Personalidades',
     'Tai Tzu-ying',
     'Badminton',
-    'Número 1 mundial',
+    'Rainha Mundial',
     'Olimpíadas',
     'Atleta',
     'Taiwan',
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:1a1c26aae26ed9f8'
 sourceBodyHash: 'sha256:72bb27cc8697bfee'
-translatedAt: '2026-11-24T04:06:38.669512+00:00'
+translatedAt: '2026-12-04T21:01:41.425239+00:00'
 ---
 
 # Tai Tzu-ying

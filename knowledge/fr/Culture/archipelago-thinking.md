@@ -1,15 +1,15 @@
 ---
 title: 'Pensée archipélagique : replacer Taïwan sur la carte du monde malais'
-description: "Taïwan n'est pas seulement une île isolée aux marges du monde chinois : c'est aussi l'extrémité nord-est du monde malais, le foyer originel des langues austronésiennes et le point de départ de leur diffusion dans le Pacifique. Faites pivoter la carte de 30 degrés vers le sud, et vous verrez apparaître un autre système de coordonnées, parfaitement cohérent mais longtemps omis."
+description: "En faisant pivoter la carte de Taïwan de 30 degrés vers le sud, on découvre une autre cartographie : Taïwan est l'extrémité nord-est du monde malais (Nusantara), la terre ancestrale linguistique des 400 millions d'Austronésiens et le point de départ de l'expansion dans le Pacifique. Il y a 3500 ans, des anneaux de jade de Fengtian à Hualien étaient déjà présents sur des sites archéologiques aux Philippines, au Vietnam et en Thaïlande ; le linguiste Blust a estimé que neuf des dix branches austronésiennes se trouvent à Taïwan ; la langue Tao de l'île de Lanyu partage 60 % de similitudes avec l'ivatan de Batanes. Cet article vient compléter cette carte qui avait été omise."
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
     'archipel',
-    'langues austronésiennes',
+    'Austronésiens',
     'Nusantara',
-    'histoire insulaire de Taïwan',
-    'peuples autochtones',
+    "histoire de l'île de Taïwan",
+    'autochtones',
     'géographie culturelle',
   ]
 subcategory: '文化地理'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-18T19:30:29.494541+00:00'
+translatedAt: '2026-12-05T03:56:19.533855+00:00'
 ---
 
 > **Résumé en 30 secondes :** En déployant une carte de Taïwan, la plupart des gens voient une petite île située à la périphérie du continent chinois. Mais si vous faites pivoter la carte de 30 degrés dans le sens des aiguilles d'une montre et que vous étendez votre regard vers le sud, vous découvrirez une autre carte tout aussi valable : Taïwan est simultanément l'extrémité nord-est du monde _Nusantara_, la terre ancestrale linguistique de 400 millions d'Austronésiens et le point de départ de l'expansion dans le Pacifique. Un anneau de jade prélevé à Fengtian, Hualien, apparaissait déjà il y a 3 500 ans dans des sites archéologiques aux Philippines (Batanes, Luçon), au Vietnam et en Thaïlande. Le linguiste Robert Blust a déduit, grâce à la diversité du vocabulaire, que neuf des dix branches de la famille austronésienne se trouvent à Taïwan. La langue parlée par le peuple Tao de Lanyu partage 60 % de similitudes avec l'ivatan de Batanes. Cet article tente de reconstituer cette autre carte oubliée, afin que ces deux visions puissent ensemble révéler le véritable visage de Taïwan.

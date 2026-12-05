@@ -1,6 +1,6 @@
 ---
-title: '台湾の朝食文化：2万軒の店が同じ朝食を売っている、誰もそれを所有していない'
-description: '1955年、永和の中正橋のたもとに並んで3軒の豆乳店があり、「永和豆乳」という看板を掲げていた店は残っていない。70年後、濃縮豆乳と工場製のクレープが開店の敷居を下げ、行政裁判所が「美X美」を弱い商標と判定し、一本の通りに美又美、弘爺、早安美芝城が生えた。この食事は調理方法を守れず、名前を守れず、焼き台の前の身体を守れず、だからそれは2万軒の店が共有する夜明けになった。'
+title: '台湾の朝食文化：2万軒の店が同じ朝食を売っているが、誰もその持ち主を知らない'
+description: '1955年頃、永和の中正橋付近には3軒の豆乳店が並んでいました。「永和豆漿」という看板を掲げていた店は後に閉店し、生き残った「東海豆漿」は「世界豆漿大王」と改名。1975年には台湾で初めて24時間営業の豆乳店を開拓しました。1981年に林坤炎が「美而美」を開店しましたが、商標登録を行わなかったため、行政裁判所によって「美X美」という形式は識別力の弱い商標と定義されました。その結果、一つの看板が街中に溢れる「美又美」、「弘爺」、「早安美芝城」へと分裂していきました。2025年、台湾の朝食店は2万軒を超え、ほぼ共通のメニューを販売していますが、その料理の作り手が誰であるかを語る人は誰もいません。'
 date: 2026-03-18
 category: 'Food'
 tags:
@@ -8,9 +8,9 @@ tags:
     '朝食',
     '朝食店',
     '豆乳',
-    '卵焼きクレープ',
+    '蛋餅',
     '食文化',
-    '移民食文化',
+    '移民の食文化',
     '商標',
     '労働現場',
   ]
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: '台湾式朝食：ハンバーガー、卵焼きクレープ、飲料が机の上に置かれている'
+imageAlt: '台湾式の朝食：ハンバーガー、蛋餅、そして飲み物がテーブルに並んでいます'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-26T17:15:28.495351+00:00'
+translatedAt: '2026-12-05T02:12:54.148837+00:00'
 ---
 
 # 台湾の朝食文化：2万軒の店が同じ朝食を売っているが、誰もそれを所有していない

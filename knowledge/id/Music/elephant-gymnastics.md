@@ -1,6 +1,6 @@
 ---
-title: 'Elephant Gymnastics: Trio Taiwan yang Bisa Didengar Lagunya Meskipun Tanpa Penyanyi'
-description: "Dari grup musik di SMA National Taiwan High School dan Girls' High School hingga panggung Fuji Rock, Camp Flog Gnaw, dan ArcTangent, Elephant Gymnastics telah membuat dunia mendengar suara Taiwan tanpa vokalis selama 13 tahun. Setelah memenangkan penghargaan juri Golden Melody pada tahun 2024, mereka mengumumkan hiatus jangka panjang; film dokumenter yang dirilis bersama, 'More Real Than Dreams', mengungkap hampir bubarnya band menjelang tur tahun 2023."
+title: 'Elephant Gym: Trio Taiwan yang Lagunya Bisa Didengar Meski Tanpa Vokal'
+description: 'Menampilkan set lagu lengkap di panggung utama Fuji Rock Jepang, tiga hingga empat ribu penonton tidak mendengar satu baris lirik pun dari awal hingga akhir. Ini bukanlah kecelakaan pertunjukan, karena Elephant Gym memang tidak memiliki vokalis. Terbentuk di Kaohsiung pada Februari 2012, grup ini terdiri dari Zhang Kai-xiang pada gitar, adiknya Zhang Kai-ting yang menempatkan bass sebagai melodi utama, dan junior Tu Chia-chin pada drum. Selama 13 tahun, mereka telah tampil di Camp Flog Gnaw, tiga kali di SXSW, masuk ke ArcTangent Inggris, dan menandatangani kontrak dengan label indie Amerika, Topshelf. Setelah memenangkan Penghargaan Juri Golden Melody Awards pada tahun 2024, mereka mengumumkan masa hiatus yang panjang, sementara film dokumenter "More Real Than a Dream" mengungkap kondisi mereka yang hampir bubar tepat sebelum tur.'
 date: 2026-06-18
 category: 'Music'
 tags:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T03:30:12.917728+00:00'
+translatedAt: '2026-12-05T01:59:28.674820+00:00'
 ---
 
 # Elephant Gym: Trio dari Taiwan yang Musiknya Terdengar Walau Tanpa Vokalis

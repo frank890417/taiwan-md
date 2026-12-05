@@ -1,33 +1,34 @@
 ---
-title: 'Sodagreen: Tardaron veinte años en descubrir que incluso su nombre también daba lugar a una demanda'
-description: 'En 2001, cuatro estudiantes se unieron en el escenario del Premio Jin Xuan de la Universidad Nacional Chengchi; en 2003, fueron descubiertos por Lin Weizhe en el Festival del Mar de Gongliao; tras completar la Cuarta Parte de la serie Vivaldi y recorrer Pekín y Berlín, fueron demandados en 2019 y solo en 2023 lograron recuperar su nombre en el Estadio Pequeno de Taiwán. Tras veintidós años, Sodagreen aprendió que la primera regla para debutar como banda indie en Taiwán es registrar el nombre del grupo.'
+title: 'Sodagreen: Les tomó veinte años descubrir que incluso su nombre sería objeto de un litigio'
+description: 'En 2001, en el escenario de los Premios Golden Spin de la Universidad Nacional de Chengchi, cuatro estudiantes ganaron el premio a la banda más popular con su canción Mirar; en 2003, durante el Festival de la Playa de Gongliao, el productor Lin We-che escuchó su actuación en el pequeño escenario de rock bajo una ola de calor y solo dijo: "Es este grupo". Desde entonces, la cuarta serie de Wawa recorrió Taitung, Londres, Pekín y Berlín, y con el álbum Invierno Inacabado se llevó de golpe cinco premios Golden Melody; sin embargo, a partir de 2019, debido a una disputa legal por la marca registrada del nombre de la banda, los seis integrantes dividieron sus caracteres para convertirse en Wu Ding Yi y continuar haciendo música. No fue hasta 2022 que Lin We-che anunció que "era hora de dejarlo ir", y en 2023, ante veinte mil espectadores en el Taipei Arena, Wu Qing-feng volvió a proclamar: "Nosotros somos Sodagreen".'
 date: 2026-06-09
-author: 'Taiwan.md Contributors'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
     'Sodagreen',
-    'Yuding Si',
-    'Wu Qingfeng',
-    'Música de Taiwán',
-    'Derechos de autor',
-    'Proyecto Vivaldi',
-    'Lin Weizhe',
+    'Wu Ding Yi',
+    'Wu Qing-feng',
+    'música taiwanesa',
+    'derechos de autor',
+    'Proyecto Wawa',
+    'Lin We-che',
   ]
-readingTime: 28
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-06-09
 lastHumanReview: true
-featured: false
-translatedFrom: 'Music/蘇打綠.md'
-sourceCommitSha: 'ac048ecf8'
-sourceContentHash: 'sha256:0b7436a5f5ecebd9'
-sourceBodyHash: 'sha256:343b0b4aed90195f'
-translatedAt: '2026-07-24T10:40:42+08:00'
+readingTime: 28
 image: '/article-images/music/sodagreen-six-members-2014.webp'
 imageCredit: 'Solomon203'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2014%E8%98%87%E6%89%93%E7%B6%A010%E5%91%A8%E5%B9%B4%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%A9%BA%E6%B0%A3%E4%B8%AD%E7%9A%84%E8%A6%96%E8%81%BD%E8%88%87%E5%B9%BB%E8%A6%BA-42.jpg'
+viewpointFormed: true
+translatedFrom: 'Music/蘇打綠.md'
+sourceCommitSha: '14d15e8c3d'
+sourceContentHash: 'sha256:0b7436a5f5ecebd9'
+sourceBodyHash: 'sha256:343b0b4aed90195f'
+translatedAt: '2026-12-05T00:34:39.541081+00:00'
 ---
 
 # Sodagreen: Tardaron veinte años en descubrir que incluso su nombre también daba lugar a una demanda
