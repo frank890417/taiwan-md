@@ -874,6 +874,11 @@
       "src": "/brand/tile/render/hub-politics.webp",
       "w": 1600,
       "h": 800
+    },
+    "hero-deep": {
+      "src": "/brand/tile/render/hero-deep.webp",
+      "w": 7200,
+      "h": 2880
     }
   },
   "downloads": [
