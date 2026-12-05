@@ -1,17 +1,17 @@
 ---
-title: 'Olho de gato de Taiwan: como um fio de luz saiu das veias de Hualien e entrou na memória local'
-description: 'O olho de gato de Taiwan refere-se ao material de nefrite de Taiwan da região de Fengtian, em Hualien, que exibe chatoyancy. A faixa luminosa resulta da combinação de fibras paralelas e lapidação em cabochão, puxando também a história de minas de amianto, transporte por mineiros, processamento doméstico, artes de lapidação de jade e preservação em museus locais. O artigo parte de um fio de luz móvel, distingue mineral e efeito olho de gato, e retorna a como uma mina se tornou memória de lugar.'
+title: 'Olho de gato de Taiwan: como um raio de luz das veias minerais de Hualien entrou na memória local'
+description: 'O olho de gato de Taiwan não é um sinônimo taiwanês do olho de gato de crisoberilo, mas uma variedade visual que exibe o efeito olho de gato no jade nefrita de Taiwan na região de Fengtian, Hualien: fibras dispostas em paralelo dentro da pedra, que, quando lapidadas em cabochão com a orientação correta, produzem uma faixa brilhante que se move com a luz. Desde os anos 1930, quando era tratado como rocha desperdício nas minas de amianto, até 1956, quando voltou à atenção, e 1975, auge da extração, passando pelos mineiros carregando pedras montanha abaixo e o som de lapidação de jade em casas que funcionavam como fábricas, por trás de um raio de luz está o trabalho de toda uma mina e a memória local.'
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'olho de gato de Taiwan',
-    'jade de Taiwan',
-    'nefrite olho de gato',
-    'jade de Fengtian',
+    'Olho de gato de Taiwan',
+    'Jade de Taiwan',
+    'Jade nefrita olho de gato',
+    'Jade de Fengtian',
     'Hualien',
-    'mineral',
-    'lapidação de jade',
+    'Mineral',
+    'Escultura em jade',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Paisagem montanhosa do condado de Hualien, onde se encontram as veias de nefrite de Taiwan'
+imageAlt: 'Paisagem montanhosa do condado de Hualien, área onde se encontram as veias de jade nefrita de Taiwan'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-25T16:58:26+08:00'
+translatedAt: '2026-12-05T17:13:01.198937+00:00'
 ---
 
 # Olho de gato de Taiwan: como um fio de luz saiu das veias de Hualien e entrou na memória local

@@ -1,15 +1,15 @@
 ---
-title: 'Dan Dan Burger: Um Prato de Noodles e uma Rede de Fast Food que Não Avançou para o Norte'
-description: 'Nascida na loja Qixian em Qianjin, Kaohsiung, em 1984, a Dan Dan Burger coloca hambúrgueres, frango frito, batatas fritas, noodles, mingau magro e arroz glutinoso no mesmo cardápio. A marca se concentrou por muito tempo em Kaohsiung, Tainan e Pingtung, o que levou os leitores a entenderem sua distribuição regional limitada. Embora dados públicos revelem a origem e os pratos, não há uma resposta oficial única para o motivo de não ter expandido para o norte.'
+title: 'Dandan Burger: Uma tigela de sopa de fios de trigo e uma marca de fast-food que não seguiu para o norte'
+description: 'Em 1984, a Dandan Burger abriu sua primeira loja na Rua Qixian 2, no distrito de Qianjin, em Kaohsiung, no mesmo ano em que o McDonald''s entrava em Taiwan. Ao longo de quarenta anos, seu menu tem coexistido com hambúrgueres, frango frito e batatas fritas junto com sopa de fios de trigo (mianxian geng), mingau de carne magra e bolo de arroz; suas lojas concentram-se há muito tempo em Kaohsiung, Tainan e Pingtung. O número de lojas era de 38 em 2008 e de 43 no início de 2019, mas até hoje não há uma resposta oficial para o "porquê de não expandir para o norte". Aqui, listamos claramente os endereços, pratos e anos que podem ser verificados, deixando as respostas impossíveis de encontrar onde elas pertencem.'
 date: 2026-08-22
 category: 'Food'
 tags:
   [
-    'Dan Dan Burger',
+    'Dandan Burger',
     'Kaohsiung',
-    'Fast Food do Sul',
-    'Noodles',
-    'Comida Típica de Taiwan',
+    'Fast-food do sul',
+    'Sopa de fios de trigo',
+    'Petiscos taiwaneses',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-08-22
 lastHumanReview: false
 image: '/article-images/food/kaohsiung-city-sunset.webp'
-imageAlt: 'Pôr do sol no centro da cidade e na baía de Kaohsiung'
+imageAlt: 'O pôr do sol no centro da cidade de Kaohsiung e na baía'
 imageCredit: 'Heeheemalu / Wikimedia Commons'
 readingTime: 9
 rationale:
@@ -29,10 +29,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-22T17:41:08+08:00'
+translatedAt: '2026-12-05T17:29:50.604472+00:00'
 ---
 
 # Dan Dan Burger: Um Prato de Noodles e uma Rede de Fast Food que Não Avançou para o Norte

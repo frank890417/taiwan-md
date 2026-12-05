@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T02:41:38+08:00",
-    "zhCommitHead": "5bb5de342c",
+    "lastUpdated": "2026-12-06T02:52:09+08:00",
+    "zhCommitHead": "cd06fb52cd",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1210,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 5,
         "metadata_stale": 17,
-        "missing": 9,
+        "missing": 8,
         "orphan": 0
       },
       "de": {
@@ -64506,8 +64506,8 @@
           "sourceContentHash": "sha256:6ceb4537a3a1b038",
           "sourceBodyHash": "sha256:1552e5d243b14d6d",
           "translatedAt": "2026-12-05T17:59:32.013775+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cd06fb52",
+          "translationLastModified": "2026-12-06T02:41:38+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 66322,
@@ -64557,7 +64557,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/doublethink-lab.md",
+          "translatedFrom": "Society/台灣民主實驗室.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:6ceb4537a3a1b038",
+          "sourceBodyHash": "sha256:1552e5d243b14d6d",
+          "translatedAt": "2026-12-05T18:41:59.175050+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 54,
+          "bytes": 97383,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -168709,8 +168722,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T17:29:12.505289+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "cd06fb52",
+          "translationLastModified": "2026-12-06T02:41:38+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 16695,
@@ -231727,8 +231740,8 @@
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
           "translatedAt": "2026-12-05T17:09:53.277489+00:00",
-          "translationLastCommit": "e4a632e3",
-          "translationLastModified": "2026-09-25T19:47:04+08:00",
+          "translationLastCommit": "cd06fb52",
+          "translationLastModified": "2026-12-06T02:41:38+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 17608,
