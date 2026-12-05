@@ -1,13 +1,13 @@
 ---
-title: 'Le mouvement de la chanson folklorique de Taïwan'
-description: 'De « chanter ses propres chansons » à la transformation du monde musical sinophone : la révolution culturelle de la jeunesse des années 1970.'
+title: 'Le mouvement de la chanson folklorique taïwanaise'
+description: "Lors du concert de Tamkang le 3 décembre 1976, Li Shuang-ze a brisé une bouteille de Coca-Cola en demandant : « Pourquoi chantons-nous des chansons d'étrangers ? », lançant ainsi un mouvement musical qui allait durer dix ans. Des quatre rimes de la nostalgie de Yang Hsien aux chants anciens des peuples autochtones de Hu De-fu, en passant par les concours Golden Voice et Folk Wind qui ont révélé des artistes comme Qi Yu, Tsai Chin, Yeh Chia-hsiu et Li Chien-fu, des titres tels que « Descendants du Dragon » et « L'Olivier » se sont répandus dans tout le monde sinophone. Après la fin du mouvement, l'esprit de « chanter ses propres chansons » a été perpétué par Lo Ta-yu, Cheer Chen et Anais."
 date: 2026-03-18
 category: 'Music'
 tags:
   [
     'mouvement de la chanson folklorique',
     'chanson de campus',
-    'Golden Voice Awards',
+    'Golden Voice Award',
     'Li Shuang-ze',
     'Yang Hsien',
     'Hu De-fu',
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:35:20.961168+00:00'
+translatedAt: '2026-12-05T16:30:47.516442+00:00'
 ---
 
 # Le mouvement de la chanson folklorique de Taïwan

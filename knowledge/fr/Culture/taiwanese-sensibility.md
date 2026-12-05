@@ -1,20 +1,20 @@
 ---
-title: 'Sensibilité taïwanaise : devons-nous attendre que les Coréens « likent » pour oser dire que nos vieilles maisons sont belles ?'
-description: "En 2008, un groupe de personnes à Tainan a lancé le mouvement « La force des vieilles maisons », commençant ainsi à redécouvrir leur propre patrimoine architectural, soit onze ans avant que les Coréens n'utilisent l'expression « Daeman Gamseong » pour s'enthousiasmer pour les paysages urbains de Taïwan. Pourtant, alors que cette tendance explose en 2024 sous l'objectif de la K-pop, nous continuons à l'aborder via le prisme de l'« exportation culturelle » de l'Administration du Tourisme et du Ministère de la Culture, comme si ce regard originel ne comptait que s'il était d'abord validé par un « like » coréen."
+title: "Sensibilité taïwanaise : faut-il que les Coréens likent d'abord pour que nous osions dire que nos vieilles maisons sont belles ?"
+description: "Ce que les jeunes Coréens appellent « Daeman-gamseong » (sensibilité taïwanaise), ce sont les grilles en fer forgé, les sols en terrazzo et les ruelles remplies de scooters, soit exactement ce que les Taïwanais trouvent vieux et veulent démolir. Pourtant, les habitants de Tainan ont lancé dès 2008 l'initiative « Rénovation de vieilles maisons » pour réexaminer leurs vieilles demeures, et Yan Lao-wu avait déjà photographié des milliers de grilles en fer forgé en 2013, bien avant l'apparition de ce terme vers 2019 en Corée. Le coréen « gamseong » désigne la capacité d'être ému, le sujet étant la personne qui ressent ; pourquoi ceux que Taïwan émeut doivent-ils d'abord être des Coréens ?"
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'Sensibilité taïwanaise',
-    'Daeman Gamseong',
-    'Corée',
+    'Sensibilité taïwanaise',
+    'Corée du Sud',
     'Esthétique',
-    'Paysage urbain',
-    'Motifs de fenêtres en fer forgé',
-    'Esthétique des vieilles maisons',
-    'La force des vieilles maisons',
+    'Paysage de rue',
+    'Grilles en fer forgé',
+    'Yan Lao-wu',
+    'Rénovation de vieilles maisons',
     'Renouvellement urbain',
-    'Wang Cong-wei',
+    'Wang Tsung-wei',
   ]
 subcategory: '區域特色'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:51:23.232235+00:00'
+translatedAt: '2026-12-05T15:04:42.643175+00:00'
 ---
 
 # La sensibilité taïwanaise : faut-il un like coréen avant d’oser dire que nos vieilles maisons sont belles ?

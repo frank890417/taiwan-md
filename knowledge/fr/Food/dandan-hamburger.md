@@ -1,14 +1,14 @@
 ---
-title: "Dan Dan Burger : Une bolée de mianxian geng et une marque de restauration rapide qui n'a jamais fait le choix de se diriger vers le nord"
-description: "Fondée en 1984 dans le quartier de Qianjin à Kaohsiung, la marque Dan Dan Burger propose sur un même menu des hamburgers, du poulet frit, des frites, du mianxian geng (soupe de vermicelles) et de la bouillie de porc maigre. En restant concentrée sur le sud du pays (Kaohsiung, Tainan, Pingtung), la marque a fait de sa limitation géographique un élément central de son identité. Si les données publiques permettent de retracer ses origines et son offre culinaire, aucune réponse officielle unique n'explique pourquoi la marque a refusé de s'étendre vers le nord."
+title: "Dandan Burger : un bol de soupe de vermicelles et une marque de restauration rapide qui ne s'est jamais étendue vers le nord"
+description: "En 1984, Dandan Burger a ouvert son premier établissement sur la route Qixian 2nd dans le district de Qianjin à Kaohsiung, la même année que l'arrivée de McDonald's à Taïwan. Depuis quarante ans, son menu propose simultanément des hamburgers, du poulet frit et des frites, ainsi que de la soupe de vermicelles (mianxian geng), du porridge de porc et du gâteau de riz. Ses points de vente sont principalement concentrés à Kaohsiung, Tainan et Pingtung. Le nombre de restaurants est passé de 38 en 2008 à 43 au début de 2019, mais la question « pourquoi ne pas s'étendre vers le nord » n'a toujours pas de réponse officielle. Ce document répertorie clairement les adresses, les plats et les années vérifiables, tout en laissant les questions sans réponse là où elles se trouvent."
 date: 2026-08-22
 category: 'Food'
 tags:
   [
-    'Dan Dan Burger',
+    'Dandan Burger',
     'Kaohsiung',
     'Restauration rapide du sud',
-    'Mianxian geng',
+    'Soupe de vermicelles',
     'Snacks taïwanais',
   ]
 subcategory: '經典小吃'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-08-22
 lastHumanReview: false
 image: '/article-images/food/kaohsiung-city-sunset.webp'
-imageAlt: 'Coucher de soleil sur le centre-ville de Kaohsiung et son port'
+imageAlt: 'Coucher de soleil sur le centre-ville et le port de Kaohsiung'
 imageCredit: 'Heeheemalu / Wikimedia Commons'
 readingTime: 9
 rationale:
@@ -29,10 +29,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-09T22:08:55+08:00'
+translatedAt: '2026-12-05T15:51:19.622627+00:00'
 ---
 
 # Dan Dan Burger : Une bolée de mianxian geng et une marque de restauration rapide qui n'a jamais fait le choix de se diriger vers le nord
