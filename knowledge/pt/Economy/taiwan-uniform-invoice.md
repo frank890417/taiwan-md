@@ -1,16 +1,16 @@
 ---
-title: 'Fatura: aquele papel de 1951 que transformou toda a população em fiscais tributários'
-description: 'No dia de Ano Novo de 1951, o diretor financeiro de 38 anos Ren Xiangqun imprimiu números de sorteio nos recibos, fazendo a ganância dos consumidores vigiar se os lojistas declaravam impostos — a receita do imposto sobre vendas subiu 75% em um ano. Mais de setenta anos depois, esse design viveu mais que seu inventor e mais que o regime autoritário que o viu nascer — até uma polêmica de código em 2024 fazer alguém perguntar pela primeira vez: por que ainda devemos confiar neste sistema?'
+title: 'Faturas: o papel de 1951 que transformou toda a população em auditores fiscais'
+description: 'Com sorteios bimestrais onde acertar os três últimos dígitos garante NT$200, este papel funciona simultaneamente como recibo, bilhete de loteria e relatório para o Estado. No final de 1950, o Diretor do Departamento de Finanças, Ren Hsien-chun, elaborou dois regulamentos que entraram em vigor no Ano Novo de 1951, levando os consumidores a exigirem faturas dos comerciantes para conferir os prêmios, o que elevou a arrecadação do imposto sobre vendas em 75% num ano. Após a transição para o imposto sobre o valor agregado em 1986, tornou-se também um comprovante para as empresas cruzarem as cadeias de transações. O seu criador foi preso em 1955 por omitir informações sobre criminosos, tendo sua sentença anulada apenas em 2019; o sistema manteve-se ininterrupto por 75 anos, até que em 2024 o sorteio da árvore de pontos acumulados foi exposto por manipular pesos para aumentar artificialmente as taxas de premiação.'
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Economia',
     'Fatura Unificada',
-    'Sistema Fiscal Tributário',
-    'Ren Xiangqun',
+    'Sistema Fiscal',
+    'Ren Hsien-chun',
     'Governança Digital',
-    'Interesse Público',
+    'Bem Público',
   ]
 subcategory: '財政與稅制'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-18T19:22:00.001502+00:00'
+translatedAt: '2026-12-05T01:59:42.148349+00:00'
 ---
 
 # Fatura: aquele papel de 1951 que transformou toda a população em fiscais tributários

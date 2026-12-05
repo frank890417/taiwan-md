@@ -1,19 +1,19 @@
 ---
-title: 'Saúde e Seguro de Saúde Nacional em Taiwan: O número um do mundo com 99,6% de cobertura sustentada por 12,61%'
-description: 'O cartão do seguro de saúde de 1 de março de 1995 foi lançado às pressas: seis dias antes, nem sequer tinham sido impressos. 30 anos depois, o direito médico de 23 milhões de pessoas sustenta-se sobre uma taxa de contribuição de 5,17%, uma taxa de rotatividade de enfermagem de 12,61% e uma cobertura de 99,6%. Este artigo percorre desde os cartões IC, o sistema de orçamento global e valores de pontos até aos indicadores de monitoramento do Conselho Nacional de Seguro de Saúde para o ano de 123 (2024): retenção em emergências por mais de 24 horas a 3,68%, cuidados paliativos para câncer terminal em cerca de 60%, internação em leitos agudos por 7,3 dias, taxa de cuidados primários em hospitais regionais ou superiores de 18,37%, além de uma avaliação anual com 10 avanços e 8 retrocessos, utilizando 23 indicadores numéricos para examinar o estado atual deste sistema.'
+title: 'Saúde e o Seguro de Saúde Nacional em Taiwan: O número um do mundo mantendo 99,6% com apenas 12,61%'
+description: 'O Seguro de Saúde Nacional (NHI), lançado à meia-noite de 1 de março de 1995, teve o seu primeiro Diretor Geral da Central de Seguro de Saúde, Yeh Chin-chuan, a declarar que "o tempo de preparação foi, na verdade, de apenas três dias": mais de 20 milhões de cartões de seguro de saúde só foram produzidos um mês após o lançamento, e os cidadãos tiveram de usar o seu documento de identidade para entrar nas consultas naquele dia. Trinta anos depois, este sistema de pagador único com uma taxa de cobertura de 99,6% sustenta-se simultaneamente em três frentes: a alíquota de 5,17% que surgiu duas vezes, a taxa de rotatividade de enfermagem de 12,61% (a mais alta em dez anos) e o "rendimento total familiar", que ninguém ousou alterar em trinta anos. Este artigo analisa desde o montante global e o valor por ponto até aos 23 indicadores de monitorização do Conselho de Seguro de Saúde, examinando onde este sistema se encontra atualmente sob a fachada de ser o número um do mundo.'
 date: 2026-06-04
 category: 'Lifestyle'
 tags:
   [
     'Seguro de Saúde Nacional',
-    'Sistema de Saúde',
-    'Reforma do Seguro de Saúde',
-    'Escassez de Enfermagem',
-    'Cinco Grandes Vazios',
-    'Bem-estar Social',
+    'Sistema de saúde',
+    'Reforma do seguro de saúde',
+    'Escassez de enfermagem',
+    'Cinco grandes vazios',
+    'Bem-estar social',
     'Yeh Chin-chuan',
     'Yang Chih-liang',
-    'Base de Dados do Seguro de Saúde',
+    'Base de dados do seguro de saúde',
   ]
 subcategory: '醫療與健保'
 author: 'Taiwan.md'
@@ -55,10 +55,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣醫療與全民健保.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:592d319a9839fc8f'
 sourceBodyHash: 'sha256:dc4852cc6c6703f8'
-translatedAt: '2026-11-17T21:30:00.342128+00:00'
+translatedAt: '2026-12-05T01:34:48.839886+00:00'
 ---
 
 # Saúde em Taiwan e o Seguro Nacional de Saúde: O número um do mundo, com 99,6% de cobertura sustentados por 12,61%

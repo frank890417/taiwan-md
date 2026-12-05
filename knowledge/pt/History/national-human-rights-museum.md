@@ -1,6 +1,6 @@
 ---
-title: 'Museu Nacional dos Direitos Humanos: os nomes que não estão no Monumento das Lágrimas'
-description: 'No Dia Internacional dos Direitos Humanos de 1999, Lee Teng-hui inaugurou pessoalmente o "Monumento das Lágrimas" em Ilha Verde; Bo Yang escreveu 28 caracteres que resumem as longas noites de choro de todas as mães, mas não escreveu o nome de um único perpetrador. Seis anos de preparação, inauguração em 2018, orçamento congelado em 2025. Um museu que o próprio país construiu para memorializar seus próprios atos; 39 anos após o fim da lei marcial, nenhum perpetrador enfrentou julgamento judicial.'
+title: 'Museu Nacional dos Direitos Humanos: os nomes que não constam no Monumento das Lágrimas'
+description: 'Em 17 de maio de 2018, o sofredor político de 88 anos Tsai Kun-lin disse na cerimônia de inauguração em Ilha Verde que esperava que um dia soubesse quem matou seu amigo. Este museu, construído pelo próprio país para memorializar seus próprios atos, levou 16 anos de preparação e três presidentes para ser criado, administra os dois parques memorial do Terror Branco em Jingmei e Ilha Verde, e criou um banco de dados de justiça de transição com 9.915 registros de pessoas julgadas; nos 39 anos desde o fim da lei marcial, nenhum perpetrador foi julgado judicialmente. Em janeiro de 2025, a maioria azul-branca no Yuan Legislativo congelou 30% de seu orçamento operacional; 107 dias depois, foi totalmente desbloqueado, tornando-se o primeiro caso entre os ministérios centrais.'
 date: 2026-05-26
 category: 'History'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Ilha Verde',
     'Justiça de Transição',
     'Incidente de Formosa',
-    'Incidente de Tianyuan',
+    'Incidente de Taiyuan',
     'Bo Yang',
     'Tsai Kun-lin',
     'Lei Marcial',
@@ -29,16 +29,17 @@ imageCredit: '總統府'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
 sporeLinks:
-  [
-    "{'id': 93, 'platform': 'threads', 'date': '2026-05-26', 'url': 'https://www.threads.com/@taiwandotmd/post/DYzG-R1k5Ze'}",
-  ]
+  - id: 93
+    platform: 'threads'
+    date: '2026-05-26'
+    url: 'https://www.threads.com/@taiwandotmd/post/DYzG-R1k5Ze'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-07-29T07:32:34+08:00'
+translatedAt: '2026-12-05T01:50:07.652175+00:00'
 ---
 
 # Museu Nacional dos Direitos Humanos: os nomes que não estão no Monumento das Lágrimas
