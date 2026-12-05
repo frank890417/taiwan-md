@@ -1,6 +1,6 @@
 ---
 title: 'Wang Yung-ching: From Rice Shop to the Twenty-Year Struggle for the Sixth Naphtha Cracker, and the Posthumous Inheritance Battle'
-description: 'Wang Yung-ching was from Xindian, Taipei. Born in 1917 to a poor farming family, he dropped out of school at 15, borrowed money from his father to open a rice shop, and went door-to-door recording each household''s rice consumption cycle. In 1954 he founded Formosa Plastics, later earning the title "God of Management." In 1973 he proposed the Sixth Naphtha Cracker, which was repeatedly rejected by the government; after nearly twenty years of persistence it was finally approved, and mass production began in Mailiao, Yunlin in 1998. He passed away in New York in 2008 at age 92, and the family inheritance dispute that followed continued until around 2022.'
+description: 'From a rice shop apprentice to the "God of Management," he spent 92 years traversing the longest industrial chain in Taiwan''s industrial history. Born in 1917 to a poor farming family in Xindian, Taipei, he dropped out of school at 15 and borrowed 200 Japanese yen to open a rice shop, recording each household''s rice consumption cycle door-to-door. In 1954, he founded Taiwan Plastic (later Formosa Plastics Group). In 1973, he proposed the Sixth Naphtha Cracker, which was repeatedly rejected by the government; after nearly twenty years of struggle, it was approved and began mass production in Mailiao, Yunlin in 1998. He also founded Chang Gung Memorial Hospital in his mother''s name. He passed away in New York in 2008 at the age of 92, and the inheritance dispute among his three families continued until around 2022.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -22,10 +22,10 @@ evolveHistory:
     action: 'seo'
     reason: 'SC 28 天 13,511 曝光 100 點擊（0.74%），查詢「王永慶哪裡人」56、「王永慶是誰」22 曝光；description 第一句先答台北新店人，從 181 字履歷串縮短。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/王永慶.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:09b83ca512f814fd'
 sourceBodyHash: 'sha256:2035945bf29ced7a'
-translatedAt: '2026-11-06T04:27:45.426605+00:00'
+translatedAt: '2026-12-04T20:56:59.775404+00:00'
 ---
 
 # Yung-ching Wang: From a Rice Shop to the Twenty-Year Battle for the Sixth Naphtha Cracker, and the Posthumous Family Inheritance War

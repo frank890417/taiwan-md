@@ -1,15 +1,15 @@
 ---
 title: 'Xi Murong'
-description: 'Bestseller-Autorin der 1980er Jahre in Taiwan; ihr 1981 veröffentlichter Band „Qilixiang“ erlebte innerhalb eines Jahres sieben Neuauflagen und stellte einen Verkaufsrekord für moderne taiwanesische Lyrik auf. „Wuyuan de qingchun“ setzte den schlichten, aufrichtigen Stil fort, das Gedicht „Yike kaihua de shu“ wurde zum Klassiker der chinesischsprachigen Poesie. Sie stammt aus dem mongolischen Tschahar-Stamm, ist akademisch ausgebildete Ölgemäldemalerin, wandte sich nach ihrer ersten Reise in die Steppe 1989 der Schriftstellerei über ethnische Kultur zu, blickte 2019 in „Wo gei jiyi mingming“ auf ein Leben in der Diaspora zurück, ihre Gedichtsammlungen verkauften sich insgesamt über eine Million Mal, und sie erhielt unter anderem den Sun-Yat-sen-Literaturpreis und den Nationalen Literaturpreis.'
+description: 'Die erfolgreichste taiwanische Lyrikerin der 1980er Jahre, ausgebildete Ölgemälerin und Nachfahrin des Chahar-Mongolenstammes. Nach der Veröffentlichung von „Sieben Meilen Jasmin“ im Jahr 1981 wurde das Werk innerhalb eines Jahres siebenmal nachgedruckt, was einen Rekord für den Verkauf moderner taiwanischer Lyrik aufstellte; ihr Gedicht „Ein blühender Baum“ gilt als Klassiker der chinesischsprachigen Poesie. Seit ihrem ersten Besuch der mongolischen Steppe im Jahr 1989 wandelte sich ihr lyrischer Fokus von urbaner Lyrik hin zur kulturellen Identität ihres Volkes. Mit dem Werk „Ich nenne die Erinnerung beim Namen“ blickte sie 2019 auf ihr bewegtes Leben zurück. Ihre Gedichtbände haben eine Gesamtauflage von über einer Million Exemplaren erreicht und wurden mit dem Zhongshan Literary Award sowie dem National Literary Award ausgezeichnet.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Persönlichkeit',
+    'Person',
     'Xi Murong',
-    'Qilixiang',
-    'Jugend ohne Reue',
-    'Dichterin',
+    'Sieben Meilen Jasmin',
+    'Reuelose Jugend',
+    'Lyrikerin',
     'Mongolen',
     'Essayistin',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/席慕蓉.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:d991df46b210ff83'
 sourceBodyHash: 'sha256:1f26407bb0738827'
-translatedAt: '2026-11-24T04:29:44.167955+00:00'
+translatedAt: '2026-12-04T21:29:53.996694+00:00'
 ---
 
 # Xi Murong: Die Symphonie von Steppe und Moderne

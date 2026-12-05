@@ -1,17 +1,17 @@
 ---
-title: 'The Taiwan Folk Song Movement'
-description: 'From "singing one''s own songs" to transforming the entire Chinese-language music scene — the cultural revolution of the youth in the 1970s'
+title: 'Taiwanese Folk Song Movement'
+description: 'On December 3, 1976, during a concert at Tamkang University, Li Shuang-ze smashed a Coca-Cola bottle and asked, "Why do we sing foreign songs?", igniting a decade-long musical movement. From Yang Hsien''s "Four Rhymes of Nostalgia" and Hu De-fu''s indigenous melodies to the Golden Voice Award and Folk Song contests that produced generations of artists like Qi Yu, Tsai Chin, Yeh Chia-hsiu, and Li Jian-fu, songs like "Descendants of the Dragon" and "Olive Tree" spread throughout the Chinese-speaking world. After the movement concluded, the spirit of "singing our own songs" was carried forward by artists such as Lo Ta-yu, Cheer Chen, and Sandee Lin.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Folk song movement',
-    'campus folk songs',
-    'Jin Yun Award',
-    'Li Shuangze',
-    'Yang Xian',
-    'Hu Defu',
-    'Sing Your Own Songs',
+    'Folk Song Movement',
+    'Campus Folk',
+    'Golden Voice Award',
+    'Li Shuang-ze',
+    'Yang Hsien',
+    'Hu De-fu',
+    'Singing Our Own Songs',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 translatedFrom: 'Music/台灣民歌運動.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:f0f0fee4c84405d0'
 sourceBodyHash: 'sha256:61e39c0d29fd318e'
-translatedAt: '2026-11-02T00:43:19.420393+00:00'
+translatedAt: '2026-12-04T20:49:12.861938+00:00'
 ---
 
 # The Taiwan Folk Song Movement

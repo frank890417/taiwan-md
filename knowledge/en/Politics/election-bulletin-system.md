@@ -1,243 +1,250 @@
 ---
-title: 'Election Bulletins: The State-Distributed Baseline of Fairness, and the Split-Stream of Candidate-Funded Campaign Literature'
-description: "That thick bulletin every voter receives before casting a ballot is the product of design evolution accumulated since 1980. The split-stream logic — state-distributed vs. candidate-funded — separates 'what candidates want to say' from the influence of advertisers. It is the cheapest and most overlooked piece of Taiwan's democratic infrastructure."
+title: 'Election Bulletins: A State-Provided Fair Standard and the Separation of Self-Funded Campaign Materials'
+description: "Under Article 47 of the Public Officials Election and Recall Act, election authorities must compile candidates' photos, backgrounds, and platforms into bulletins to be delivered to households two days before voting; this system dates back to 1980."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags:
+  [
+    'Election Bulletin',
+    'Public Officials Election and Recall Act',
+    'Central Election Commission',
+    'Campaign Materials',
+    '2026 Elections',
+  ]
 subcategory: '選舉制度'
-tags: ['選舉公報', '公職人員選舉罷免法', '中選會', '競選文宣', '2026選舉']
-readingTime: 10
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-05-28T05:08:33+08:00'
+translatedAt: '2026-12-05T01:49:56+08:00'
 ---
 
-In early November 2026, a thick "election bulletin" will appear in mailboxes across Taiwan.
+In early November 2026, voters across Taiwan will find a thick "Election Bulletin" in their mailboxes.
 
-The cover bears the seal of the CEC (Central Election Commission). Inside are the policy platforms, educational backgrounds, and campaign platforms of every candidate in the race. The moment an 18-year-old first-time voter opens that bulletin, they are encountering one of Taiwan's cheapest yet most effective pieces of democratic infrastructure — a printed document that separates "what candidates want to say" from the influence of advertisers.
+The cover bears the seal of the Central Election Commission (CEC), and inside are the political platforms, educational backgrounds, and professional experiences of every candidate in the election. The moment an 18-year-old voting for the first time flips through this bulletin, they are interacting with Taiwan's cheapest and most effective piece of democratic infrastructure—a printed document that carves "what the candidate wants to say" away from the influence of advertisers.
 
-Most voters will flip through a few pages before tossing it in the recycling bin. But behind this seemingly ordinary booklet lies institutional evolution accumulated since 1980, and a clear design choice: the state bears the minimum cost of ensuring every candidate is "heard," while candidates themselves bear the additional expense of wanting to be heard more. The split-stream logic of state-distributed vs. candidate-funded has been accumulating ever since.
+Most voters will flip through a few pages and toss it into the recycling bin. But behind this seemingly ordinary booklet lies an institutional evolution accumulating since 1980. It is a deliberate design choice: the state bears the minimum cost to ensure all candidates are "heard," while candidates bear the extra expense if they wish to be heard more loudly. The logic of separating state-provided distribution from candidate self-funding has been building since then.
 
-The election bulletin is the most concrete, most visible, and most overlooked piece of Taiwan's democratic infrastructure.
+The election bulletin is the most concrete, visible, yet most overlooked piece of Taiwan's democratic infrastructure.
 
 ## Legal Basis: Three Articles Written into the Election and Recall Act
 
-The election bulletin is not an administrative custom — it is a legally mandated electoral obligation.
+An election bulletin is not an administrative custom; it is a legal mandate for election duties.
 
-Article 47 of the _Civil Servants Election and Recall Act_ stipulates: The election commission shall compile each candidate's ballot number, photograph, name, date of birth, sex, place of birth, recommending party, education, experience, and policy platform, and shall compile and print an election bulletin, delivering it to every household in the electoral district two days before voting day[^1].
+Article 47 of the _Public Officials Election and Recall Act_ stipulates: The Election Commission shall compile data including each candidate's ballot number, photograph, name, date of birth, gender, place of birth, recommended political party, educational background, professional experience, and political platform to print an election bulletin, which shall be delivered to every household in the electoral district two days before the election day[^1].
 
-Article 48 sets out the rules and character limits for filling in education and experience; Article 49 defines the legal boundaries of policy platform content — it must not "incite others to commit the crime of insurrection or treason," "violate the provisions of any other criminal statute," or contain "circumstances in violation of Article 51"[^2].
+Article 48 regulates the standards for filling in education and experience and imposes word count limits; Article 49 defines the legal boundaries of political platforms—prohibiting content such as "inciting others to commit crimes of internal rebellion or external threats," "committing crimes stipulated by other criminal laws," or "violating circumstances under Article 51"[^2].
 
-These three articles may seem dry, but they form the skeleton of the entire election bulletin system: **the state has an obligation to print, to deliver, and to police the lower bound of content; candidates have an obligation to submit and to take responsibility for what they fill in.**
+These three articles may seem dry, but they are the skeleton of the entire bulletin system: **the state has the duty to print, the duty to deliver, and the duty to regulate the lower limit of content; candidates have the duty to submit and the duty to be responsible for what they write.**
 
-The biggest difference from campaign literature lies here. Campaign literature is the candidate's own speech (regulated by Article 49 of the _Civil Servants Election and Recall Act_ and the _Political Donations Act_, but relatively loosely), whereas the election bulletin is an official document distributed by the state — once printed and mailed, it carries the formal legitimacy of a state organ. Precisely because of this legitimacy, content review must be rigorous, yet not so rigorous that it becomes censorship.
+This is where it differs most from campaign materials. Campaign materials are a candidate's own speech (regulated by Article 49 of the _Public Officials Election and Recall Act_ and the _Political Donations Act_, but relatively loosely), whereas the election bulletin is an official document sent on behalf of the state—once printed and mailed, it carries the formal legitimacy of a state agency. Because of this legitimacy, content review must be rigorous, yet it cannot be so rigorous that it becomes censorship of speech.
 
-## How an Election Bulletin Is Made: A Six-Week Relay Race
+## How Bulletins Are Made: A Six-Week Relay Race
 
-If you ask a seasoned election official "how is an election bulletin made," they will tell you it is roughly a six-week relay race. Each leg has a clear statutory timeline, a clear margin for error, and a clear assignment of responsibility.
+If you ask a veteran election official "how an election bulletin is made," they will tell you it is a roughly six-week relay race. Every leg has a clear statutory timeline, a clear margin for error, and clear lines of responsibility.
 
-**Leg 1: Candidates submit their entries.** When registering to run, candidates fill in their education, experience, and policy platforms according to prescribed fields. Education is divided into "highest education" and "second-highest education"; experience is divided into "two most recent principal positions held"; and policy platforms have character limits that vary by election type (approximately 1,000 characters for Legislative Yuan candidates, around 600 for city/county councilors, and fewer for village chiefs)[^3].
+**Leg One: Candidate Submission.** When registering to run, candidates fill in their education, experience, and platforms according to prescribed fields. Education is divided into "highest degree" and "second highest degree"; experience is divided into the "two most recent major experiences"; and political platforms have word count limits (depending on the election type, approximately 1,000 words for Legislative Yuan elections, 600 for county/city councilors, and even fewer for village/neighborhood chiefs)[^3].
 
-Candidates must be aware as they fill these in: this content will be sent to every voter's household in the form of a state bulletin. Write something too vague and no one will read it; write something too inflammatory and it will be rejected; write something untrue and you may be reported. This tension is itself part of the institutional design.
+Candidates must realize while filling this out: this content will be sent to every voter's home in the form of a state bulletin. If written too vaguely, no one will want to read it; if too inflammatory, it will be rejected; if untruthful, they may be reported. This tension is itself part of the institutional design.
 
-**Leg 2: Formal review by the CEC and local election commissions.** After receiving candidates' submissions, the CEC (for central elections) or local election commissions (for local elections) conduct a formal review. "Formal review" means checking whether "the format complies with regulations," "the character count is within the limit," and "the content does not violate prohibited clauses" — **it does not review "whether the policy platform is feasible" or "whether the education and experience are genuine"**[^4].
+**Leg Two: Formal Review by the CEC and Local Election Commissions.** Upon receiving submissions, the Central Election Commission (for national elections) or local election commissions (for local elections) conduct a formal review. "Formal review" means checking if "the format complies with regulations," "word counts are within limits," and "prohibited clauses are not violated." **It does NOT review whether "the political platform is feasible" or "whether the education/experience is truthful"**[^4].
 
-This division of labor is important. If the CEC were to proactively review "whether a policy platform is feasible," it would amount to a state organ judging which political positions may be communicated — tantamount to speech censorship. So the CEC's review stops at the formal level: Does your text fit the character limit? Does your platform incite insurrection? Does the education field include a school name? Whether that school name is real, whether the platform is empty talk, or whether the experience is inflated — those are matters for voters, the media, and prosecutors to verify after the fact.
+This division of labor is crucial. If the CEC actively reviewed "whether a platform is feasible," it would become a state agency deciding which political views can be communicated—equivalent to censorship. Therefore, the CEC's review stops at the formal level: Does your text meet the word count? Does your platform incite internal rebellion? Does your education field include a school name? Whether that school name is real, whether the platform is empty rhetoric, or whether the experience is exaggerated is for voters, the media, and investigators to verify later.
 
-**Leg 3: Lottery to determine ballot numbers.** Candidate ballot numbers are determined by lottery, and this number also determines the order of appearance in the bulletin — candidate number 1 appears first, candidate number 2 second, and so on. All candidates' page layouts are identical (this is the core of the fairness principle), but the reading order is determined by lottery, so the fact that "candidates with earlier ballot numbers have a higher probability of being read" is a structural reality[^5].
+**Leg Three: Drawing Lots for Ballot Numbers.** Candidates' ballot numbers are determined by drawing lots. This number also determines the layout order in the bulletin—number 1 comes first, number 2 follows, and so on. The layout format for all candidates is identical (the core of the principle of fairness), but the reading order is decided by the draw; thus, it is a structural fact that "candidates with earlier numbers have a higher probability of being read"[^5].
 
-**Leg 4: Printing and proofreading.** The CEC compiles all candidates' information into page layouts and sends them to the printer. The number of copies is calculated based on the number of eligible voters (one per voter) + copies for polling station use + archival copies. National elections routinely require printing over 20 million copies[^6]. Proofreading is conducted by dedicated CEC staff and the printer in a double-check process — a single misprinted character can spark controversy.
+**Leg Four: Printing and Proofreading.** The CEC compiles all candidate data into layouts and sends them to the printer. The number of copies is calculated based on the number of voters (one per voter) + copies for polling station staff + archival copies; for national elections, this often exceeds 20 million copies[^6]. Proofreading involves double-checking by specialized CEC personnel and the printing plant—a single typo can trigger controversy.
 
-**Leg 5: Delivery.** By law, the bulletin must be delivered to every household in the electoral district **two days before voting day**. In practice, the CEC works with the postal service, mobilizing large numbers of mail carriers for intensive delivery in the week before the election. The legal obligation to "deliver to every household" means delivery to the registered address, so voters whose registered domicile differs from their actual place of residence may not receive it — one of the system's structural blind spots.
+**Leg Five: Delivery.** By law, it must be delivered to every household in the electoral district **two days before** election day. In practice, the CEC collaborates with the post office, mobilizing a large number of mail carriers for intensive delivery in the week leading up to the election. The legal obligation to "deliver to every household" refers to delivery to the registered household address; therefore, voters whose actual residence differs from their registered address may not receive it—this is one of the structural blind spots of the system.
 
-**Leg 6: The last bulletin on voting day.** An enlarged version of the election bulletin is also posted at polling stations, so voters who never read the bulletin or never received it can still see candidate information at the last moment before casting their ballot.
+**Leg Six: The Final Bulletin on Election Day.** Enlarged versions of the election bulletin are also posted at polling stations so that voters who did not read the bulletin or did not receive it can still see candidate information at the last moment before voting.
 
-Six weeks, five handoffs, over 20 million printed copies, a single statutory deadline. This relay race must be run again every four years (with the staggered schedules of county/city executive, legislative, and presidential elections), and it has almost never had a major failure.
+Six weeks, five handovers, 20 million printed copies, and a statutory deadline. This relay race repeats every four years (with schedules for mayors/county heads, legislators, and presidents overlapping) and almost never suffers a major failure.
 
-## Why Is the Bulletin Content Self-Reported by Candidates?
+## Why is Bulletin Content Filled in by Candidates?
 
-The education, experience, and policy platforms in the election bulletin are **entirely self-reported by the candidates**. The CEC does not verify, edit, or comment on them — it only conducts a formal review.
+The education, experience, and political platforms in the election bulletin are **all filled in by the candidates themselves**. The CEC does not verify, edit, or comment; it only performs formal review.
 
-This design may seem unsettling at first: candidates write their own content, so who guarantees it is true?
+At first glance, this design may seem unsettling: who guarantees that what a candidate writes is true?
 
-The answer is: **law + media + civil society organizations + post-election prosecution**.
+The answer is: **Law + Media + Civil Society + Post-Election Prosecution**.
 
-A candidate who fills in false education credentials on the bulletin may violate Article 214 of the _Criminal Code_ — the offense of causing a public officer to make a false entry in a public document — because the bulletin is an official document printed and issued after CEC review, and filling in false information amounts to causing the CEC, a government organ, to record untrue content. There have indeed cases in which candidates were prosecuted and even sentenced for false education credentials on the bulletin[^7].
+If a candidate enters false educational background in the bulletin, they may violate Article 214 of the _Criminal Code_ (making false entries by a public servant)—because the bulletin is an official document printed and issued after being reviewed by the CEC, entering false information is equivalent to causing the CEC, a public agency, to record false content. Historically, there have indeed been cases where candidates were prosecuted or even sentenced due to false educational claims in bulletins[^7].
 
-But this verification mechanism is **ex-post**. Before the election, the media, civil society organizations, and opposing campaigns scrutinize the bulletin content, and any suspected irregularities are publicly exposed. After the election, if serious falsification is discovered, an election invalidity lawsuit may be filed. Pre-election, candidates themselves are responsible for truthfulness; post-election verification is handled by society and the judiciary.
+However, this verification mechanism is **ex post facto**. Before the vote, the media, civil society, and opposing camps scrutinize the bulletin's content; if discrepancies are found, they are publicly exposed. After the vote, if major falsehoods are discovered, a lawsuit to invalidate the election can be filed. The candidate is responsible for truthfulness during the pre-election phase, while society and the judiciary handle verification afterward.
 
-This division of labor is consistent with the design philosophy behind how CEC commissioners are selected ("conducting elections in a way least susceptible to monopolization by any single political force") — the state organ does not serve as "arbiter of truth" but distributes judgment responsibilities across different actors: candidates bear their own responsibility, media and civil society verify after the fact, and the judiciary prosecutes after the fact. The CEC only guards the formal baseline[^8].
+This division of labor is consistent with the design philosophy behind how CEC members are selected ("to ensure elections are not easily monopolized by any single political force")—state agencies do not act as "arbiters of truth," but rather distribute the responsibility of judgment among different actors: candidates take responsibility for themselves, media and civil society verify afterward, and the judiciary prosecutes afterward. The CEC only guards the formal baseline[^8].
 
-## Bulletin vs. Campaign Literature: The Split-Stream of Two Funding Pools
+## Bulletin vs. Campaign Materials: The Divergence of Two Funding Pools
 
-This is the most easily overlooked yet most precisely designed feature of Taiwan's electoral system: **the election bulletin is distributed by the state; campaign literature is funded by candidates themselves**.
+This is the most easily overlooked yet most logically precise design in Taiwan's electoral system: **the election bulletin is provided by the state, while campaign materials are self-funded by candidates**.
 
-The printing and delivery costs of the election bulletin are covered by the state budget — candidates pay nothing. The pages for education, experience, and policy platforms are completely equal for all candidates — whether you are a four-term incumbent legislator or a first-time outsider candidate, your space in the bulletin is exactly the same size.
+The costs for printing and mailing the election bulletin are covered by the state budget; candidates do not pay a cent. Regarding the space for education, experience, and platforms, all candidates are completely equal—whether you are a four-term incumbent legislator or a first-time newcomer, your layout size in the bulletin is exactly the same.
 
-Campaign literature (flyers, billboards, loudspeaker trucks, advertisements) is entirely self-funded by candidates, subject to the campaign spending caps in Article 38 of the _Civil Servants Election and Recall Act_[^9] and the income-source regulations of the _Political Donations Act_[^10]. Wealthier candidates can spend more on campaign literature, but no matter how much they spend, their space in the election bulletin is exactly the same as their poorest opponent's.
+Campaign materials (flyers, billboards, campaign trucks, advertisements) are entirely self-funded by candidates, subject to the campaign expenditure limits under Article 38 of the _Public Officials Election and Recall Act_[^9] and the income source regulations of the _Political Donations Act_[^10]. Wealthy candidates can spend more on campaign materials, but no matter how much they spend, their layout in the election bulletin remains identical to that of their poorest opponent.
 
-The spirit of this dual-track design is: **the state guarantees every candidate a minimum level of being heard (the bulletin); the market determines additional volume (self-funded literature)**. It is not "egalitarianism" (requiring all candidates to spend the same amount) nor "laissez-faire" (letting candidates spend however much they want), but a hybrid of "guaranteed floor + free competition."
+The spirit of this dual-track design is: **the state guarantees every candidate a minimum level of being heard (the bulletin), while the market determines additional volume (self-funded materials)**. It is not "egalitarianism" (requiring all candidates to spend the same amount) nor is it "laissez-faire" (allowing candidates to spend as much as they want); rather, it is a hybrid design of "guaranteed floor + free competition."
 
-The paradox is that bulletins and self-funded literature often use the same photograph and the same policy slogans — candidates treat the bulletin content as the "lowest common denominator" of their campaign messaging, then amplify it through self-funded literature. So what you read in the bulletin often also appears on flyers, billboards, and Facebook ads. The state-distributed minimum baseline, in turn, becomes the content foundation for candidates' self-funded campaign literature.
+Paradoxically, bulletins and self-funded materials often use the same photo and the same political slogans—candidates treat the content in the bulletin as the "lowest common denominator" of their campaign discourse, which they then amplify through self-funded materials. Thus, what you read in the bulletin will often appear on flyers, billboards, and Facebook ads. The state-provided minimum standard becomes the content foundation for a candidate's self-funded campaign.
 
-## From 1980 to 2026: The Design Evolution of the Election Bulletin
+## From 1980 to 2026: The Evolutionary Design of Election Bulletins
 
-The legal basis for the election bulletin can be traced back to the 1980 _Civil Servants Election and Recall Act during the Period of Communist Rebellion_[^11]. The original version was relatively crude: black-and-white printing, narrow page layouts, stricter character limits on policy platforms, and extremely low-resolution candidate photographs.
+The legal basis for election bulletins can be traced back to the 1980 _Public Officials Election and Recall Act during the Period of Mobilization for the Suppression of Communist Rebellion_[^11]. That version was relatively crude: black-and-white printing, cramped layouts, stricter word limits for platforms, and very low-resolution candidate photos.
 
-Over more than four decades, the election bulletin has undergone several important evolutions:
+Over forty years, election bulletins have undergone several important evolutions:
 
-**1980s:** The election bulletin existed as an "election administration document," with virtually no aesthetic consideration in its layout and design. Candidate policy platforms were mostly in list form, and the education and experience fields were brief.
+**The 1980s**: The bulletin existed primarily as an "election administration document," with almost no aesthetic consideration in layout or design. Candidate platforms were mostly bulleted lists, and education/experience fields were brief.
 
-**1990s:** After the lifting of martial law intensified electoral competition, character limits for policy platforms in the bulletin were gradually relaxed, and some candidates began presenting concrete policy arguments rather than mere slogans. Color printing was introduced in the late 1990s, and candidate photographs became the visual focal point of bulletin pages.
+**The 1990s**: As electoral competition intensified after democratization, word limits for platform sections were gradually relaxed. Some candidates began presenting specific policy discourses rather than just slogans. Color printing was gradually introduced in the late 1990s, making candidate photos a visual centerpiece of the layout.
 
-**2000s:** After the first party alternation in power, the bulletin's role shifted from "party-state policy communication" to "candidate personal discourse platform." Candidates became increasingly deliberate about bulletin page design, and some parties even hired designers to assist with layout — although the page format was fixed, there was still room to play with color schemes, photographic style, and the rhetorical rhythm of policy text.
+**The 2000s**: Following the rotation of political parties, the role of the bulletin shifted from "conveying state directives" to a "platform for individual candidate discourse." Candidates became more intentional with their layout design; some political parties even hired designers to assist with typesetting—though formats remained fixed, there was more room for color schemes, photo styles, and the linguistic rhythm of the text.
 
-**2010s:** After the spread of smartphones, questions arose about whether "physical delivery" of the bulletin was still necessary. But the CEC and most academic research concluded that **the physical bulletin remains a legally mandated delivery item that cannot be replaced** — because it ensures that even voters least skilled with smartphones, and voters least proactive about seeking candidate information, can still access candidates' policy platforms.
+**The 2010s**: With the ubiquity of smartphones, the necessity of "physical delivery" of bulletins began to be questioned. However, the conclusion reached by the CEC and many academic studies is that **the physical bulletin remains a statutory deliverable and cannot be replaced**—because it ensures that even voters who are not tech-savvy or do not actively search for candidate information can still access their platforms.
 
-**2020s:** Electronic bulletins became standard. The CEC website offers complete PDF downloads, and some referendums shifted to primarily electronic versions with paper as a supplement (particularly during the 2018 referendum-held-concurrently-with-election, when the bulletin became extremely thick and paper printing costs surged)[^12]. But the legal obligation for physical delivery has not been abolished.
+**The 2020s**: Electronic versions of bulletins have become standard. The CEC website provides full PDF downloads, and some referendums have shifted to electronic versions as the primary method with paper as a supplement (especially during the 2018 referendum-linked election when bulletins became extremely thick and paper printing costs skyrocketed)[^12]. However, the statutory obligation for physical delivery has not been abolished.
 
-Across forty-six years of evolution, the logic has not changed: state-distributed, self-reported by candidates, uniform format, formal review. The technological carrier has changed, design aesthetics have changed, character limits have changed, digitization has changed — but the core design choice has never been overturned.
+Through forty-six years of evolution, the logic remains unchanged: state-provided, candidate-filled, unified format, formal review. The technical medium changes, design aesthetics change, word limits change, and digitalization status changes, but the core design choice has never been overturned.
 
-## International Comparison: Taiwan's Election Bulletin Is Relatively Rare
+## International Comparison: Taiwan's Election Bulletin is Relatively Rare Globally
 
-The election bulletin system is not common worldwide.
+The system of election bulletins is not universal.
 
-**Japan:** The _senkyo kōhō_ (election bulletin) system is the most similar to Taiwan's — state-distributed, self-reported by candidates, uniform format, delivered to households[^13]. Japan's election bulletin history dates back to the 1925 _Universal Suffrage Act_, predating Taiwan's. The Japanese version is more concise than Taiwan's, with smaller photographs, stricter character limits on policy platforms, and an almost government-document level of austerity.
+**Japan**: The _Senkyo Koho_ (選挙公報) system is most similar to Taiwan's—state-provided, candidate-filled, unified format, and delivered to households[^13]. Japan's bulletin history dates back to the 1925 _General Election Law_, predating Taiwan. The Japanese version is more concise than Taiwan's, with smaller photos and stricter word limits, appearing almost as dispassionate as a government document.
 
-**South Korea:** The election bulletin (선거공보) is state-distributed + the National Election Commission website fully publishes an electronic version[^14]. South Korea's bulletin design is closer to a modern magazine style than Japan's or Taiwan's, and candidates can present themselves in an almost advertising-like manner within the prescribed rules.
+**South Korea**: The state provides election bulletins (_Seongeo Gongbo_), supplemented by the complete public disclosure of electronic versions on the National Election Commission website[^14]. South Korean bulletin design is closer to modern magazine styles than Japan or Taiwan, allowing candidates to present themselves in an almost advertising-like manner within regulations.
 
-**The United States:** **There is no national-level concept of a "bulletin."** Each state decides independently whether to provide a voter guide. California, Oregon, and Washington have relatively complete state-level voter guides, but most states — including Texas and Florida — do not[^15]. Federal elections (presidential, congressional) have no national-level official bulletin whatsoever — candidate information relies entirely on media coverage, campaign websites, and self-funded advertising.
+**United States**: **There is no concept of a national-level "bulletin."** Each state decides for itself whether to provide voter guides; California, Oregon, and Washington have relatively comprehensive state-level voter guides, but most states like Texas and Florida do not[^15]. For federal elections (President, Congress), there is absolutely no official national-level bulletin—candidate information relies entirely on media coverage, campaign websites, and self-funded advertising.
 
-**United Kingdom:** Candidates' "election addresses" are printed and mailed at the candidate's own expense; the state does not intervene in content or bear costs[^16]. Parliament provides a subsidy through Royal Mail allowing candidates to mail at reduced rates (one per voter), but content is entirely determined by the candidates. This design completely erases the line between "bulletin" and "self-funded literature" — everything candidates send to voters' homes is "self-funded literature."
+**United Kingdom**: A candidate's "election address" is printed and mailed at the candidate's own expense; the state does not intervene in content or bear costs[^16]. Parliament passed measures allowing candidates to mail these (one per voter) at a lower cost via Royal Mail, but the content is entirely determined by the candidate. This design completely erases the line between "bulletin" and "self-funded materials"—everything sent to voters' homes is "self-funded campaign material."
 
-Laying these four comparisons side by side, the position of Taiwan's election bulletin is clear: **it has a bulletin where the US does not (the US has none), is fairer than the UK's system (UK candidates self-fund), is richer than Japan's (Japan has stricter character limits), and is close to South Korea's but with greater emphasis on paper delivery**.
+Comparing these four, Taiwan's position is clear: **It has a bulletin unlike the US (which has none), it is fairer than the UK (where candidates pay for everything), and it is richer than Japan (which has stricter word limits), being similar to South Korea but emphasizing physical delivery.**
 
-This position is not accidental — it is the accumulation of a series of "should we do it this way?" decisions since 1980. Each time, the choice was "the state should distribute it," "it should be delivered to households," "page space should be equal," "content should be self-reported by candidates."
+This position is no accident; it is the accumulation of a series of "should we do this" decisions since 1980. Every time, the path chosen was: "the state should provide," "it should be delivered to households," "layouts should be equal," and "content should be filled in by candidates."
 
-## Structural Problems: Blind Spots and Tensions in the Bulletin System
+## Structural Issues: Blind Spots and Tensions in the Bulletin System
 
-The election bulletin system is not without problems. From 1980 to the present, several structural tensions have persisted:
+The election bulletin system is not without problems. Since 1980, several structural tensions have persisted:
 
-**1. Delivery rate: The gap between registered domicile and actual residence**
+**1. Delivery Rate: The Gap Between Registered Address and Actual Residence**
 
-The bulletin is delivered to registered addresses. But Taiwan has a large number of voters who are "living elsewhere while their registration remains at their hometown" — students studying in other cities, workers on assignment, middle-aged people who have moved to metropolitan areas without transferring their household registration. These people do not receive the physical bulletin and must proactively visit the CEC website to access the electronic version for information[^17].
+Bulletins are delivered to the registered household address. However, Taiwan has a large number of voters who are "living elsewhere while their registration remains in their hometown"—students studying in other counties, professionals working away from home, or middle-aged people living in urban areas without updating their registration. These people do not receive physical bulletins and must actively check the CEC website for electronic versions to obtain information[^17].
 
-CEC data shows that every election, a significant proportion of bulletins are returned as "no one to receive" or "incorrect address." This gap has no short-term solution — unless the law is amended to "deliver to actual place of residence," which would involve larger changes to the Household Registration Act.
+CEC data shows that in every election, a significant proportion of bulletins are returned due to "no recipient" or "incorrect address." This gap is difficult to solve in the short term—unless laws are changed to "deliver based on actual residence," but that would involve much larger changes to the Household Registration Act.
 
-**2. Information density: The reading burden for voters in the six special municipalities**
+**2. Information Density: The Reading Burden for Voters in Major Cities**
 
-In the six special municipalities — Taipei, New Taipei, Taoyuan, Taichung, Tainan, and Kaohsiung — a single election may feature dozens of candidates (when city/county councilors, legislators, mayors, and village chiefs are all up for election simultaneously). The election bulletin becomes as thick as a catalog, and ordinary voters simply cannot read it cover to cover.
+In the six major metropolitan areas (Taipei, New Taipei, Taoyuan, Taichung, Tainan, Kaohsiung), a single election might feature dozens of candidates (if county/city councilors, legislators, mayors, and village chiefs are all up for election at once). The election bulletin becomes like a thick catalog, making it impossible for ordinary voters to read page by page.
 
-There is no perfect solution to this problem. Limiting candidate character counts would compress policy expression space; not limiting them makes the bulletin excessively thick. The current design maintains character limits but lets voters decide for themselves how much to read — the bulletin's role is to "ensure information availability" rather than "ensure information is read."
+There is no perfect solution. Limiting candidate word counts would compress the space for expressing platforms; not limiting them would make the bulletin too thick. The current design maintains word limits but leaves it to voters to decide how much to read—the role of the bulletin is "to ensure information is available" rather than "to ensure information is read."
 
-**3. Page equality vs. the tension of ballot number lottery**
+**3. Tension Between Layout Equality and Ballot Number Drawing**
 
-All candidates have identical formatting — but page **order** is determined by ballot number lottery. Candidates with earlier ballot numbers appear earlier in the bulletin and have a higher probability of being read. This is a structural inequality, but the current design choice is "to randomize the inequality through lottery," avoiding systematic bias from methods like "sorting by stroke count of surname," which would still follow a predictable pattern.
+All candidates have a consistent format—but the **order** of the layout is determined by the ballot number draw. Candidates with earlier numbers appear earlier in the bulletin, increasing their probability of being read. This is a structural inequality, but the current design choice is to "turn inequality into randomness through drawing," avoiding systematic bias that would arise from methods like "sorting by surname stroke count."
 
-**4. Bulletin language: A blind spot in Taiwan's multilingual society**
+**4. Bulletin Language: Blind Spots in Taiwan's Multilingual Society**
 
-Taiwan's election bulletins are primarily in Chinese. As the immigrant population grows and indigenous language revitalization movements advance, "whether bulletins should be provided in multilingual versions" has begun to emerge as an issue[^18]. Currently, some electoral districts provide indigenous-language versions or Southeast Asian language summaries, but the cost and technical barriers to full multilingualization remain high.
+Taiwan's election bulletins are primarily in Chinese. With the increasing population of new residents and the advancement of Indigenous language revitalization movements, the question of "whether bulletins should provide multilingual versions" has become an issue[^18]. Currently, some electoral districts provide Indigenous language versions or Southeast Asian language summaries, but the cost and technical threshold for full multilingualism remain high.
 
-## Referendum Bulletins: Consistent Logic but Exploding Page Counts
+## Referendum Bulletins: Consistent Logic but Exploding Layouts
 
-Referendum bulletins follow the same logic as candidate bulletins — state-distributed, self-reported by the proposing side, uniform format, formal review — but the structure differs slightly[^19]:
+The logic for referendum bulletins is the same as candidate bulletins—state-provided, filled in by proponents, unified format, formal review—but the structure differs slightly[^19]:
 
-- **Pro statement:** Written by the referendum proposal's lead proposer
-- **Con statement:** Collected according to the _Referendum Act_ regulations (if a con side submits one)
-- **CEC position statement:** Supplementary explanation of the referendum's legal scope and implementation conditions
+- **Proponent Opinion Statement**: Written by the lead proposer of the referendum.
+- **Opponent Opinion Statement**: Collected according to the _Referendum Act_ (if an opponent is identified).
+- **CEC Position Statement**: Supplementary explanation regarding the legal scope and implementation conditions of the referendum.
 
-During the 2018 referendum held concurrently with the general election, there were ten referendum questions on the ballot (same-sex marriage, the Tokyo Olympics naming dispute, air pollution, nuclear power, etc.). The election bulletin plus the referendum bulletin became extremely thick, and some voters reported "voting without finishing reading it." After this event, the _Referendum Act_ was amended to decouple referendums from general elections (changing to a dedicated referendum voting day every two years), partly to avoid overloading the bulletin with information[^20].
+During the 2018 referendums held alongside general elections, there were ten total proposals (same-sex marriage, Dong'ao name change, air pollution, nuclear power, etc.) being voted on simultaneously. The election bulletin, combined with the referendum bulletins, became extremely thick; some voters reported "voting without having finished reading." Following this event, the _Referendum Act_ was amended to decouple referendums from general elections (moving to a biennial referendum day), partly to avoid information overload in the bulletins[^20].
 
-## Observation Points for the 2026 Election Bulletin
+## Observation Points for the 2026 Election Bulletins
 
-For the nine-in-one election on November 28, 2026, election bulletins will be delivered to households in early November. If you want to use this election to observe how the bulletin system operates, here are several points worth noting:
+For the 2026 Nine-in-One Elections on November 28, 2026, election bulletins will be delivered to households in early November. If you want to observe the operation of the bulletin system during this election, there are several noteworthy points:
 
-**1. Do candidates make good use of bulletin space?**
+**1. Do candidates make good use of the bulletin layout?**
 
-Traditional candidates (local factions, incumbent councilors) typically treat the bulletin as "a procedural legal document to go through the motions," with content leaning toward the formulaic (lists of education and experience + policy slogans). Younger candidates (small parties, first-time candidates) tend to treat the bulletin as "free campaign literature" and invest more thought into crafting policy arguments. Observing the difference between the two reveals generational shifts in campaign culture.
+Traditional candidates (local factions, incumbents) usually view the bulletin as a "formal statutory document," with content leaning toward standardized lists (education, experience + slogans). Younger candidates (small parties, first-timers) tend to treat the bulletin as "free campaign material" and invest more effort into designing their platform discourse. Observing the difference between the two can reveal generational shifts in electoral culture.
 
-**2. Specificity of policy platforms**
+**2. The specificity of political platforms**
 
-Vague slogans like "boost the economy," "serve the people," and "build a livable city" are common on bulletins. But some candidates write verifiable commitments like "within four years, secure the extension of MRT Line X to District Y" or "promote a certain local autonomy ordinance." The degree of specificity often reveals whether a candidate is trying to scam votes or actually has policy preparation.
+Vague slogans like "boost the economy," "serve the people," or "build a livable city" are common in bulletins. However, some candidates write specific, verifiable promises such as "striving to extend MRT Line X to District Y within four years" or "promoting local autonomy ordinance Z." The level of specificity often reveals whether a candidate is trying to trick voters or truly has policy preparations.
 
-**3. Education and experience verification**
+**3. Verification of education and experience**
 
-Media outlets and civil society organizations (such as Watchout, READr, PNN, etc.) typically verify candidate bulletin content before elections, especially education credentials and key experience[^21]. If falsification is found, it is publicly exposed. The 2026 election should see similar post-facto verification efforts, with the bulletin serving as the primary source material for these checks.
+Media and civil society groups (such as WOS, READr, PNN, etc.) usually conduct fact-checks on candidate bulletin content before the election, especially regarding education and major experiences[^21]. If falsehoods are found, they are publicly exposed. The 2026 election should see similar post-election verification actions; the bulletin serves as the raw data source for these checks.
 
 **4. Digital version traffic**
 
-The number of downloads and page views of the electronic bulletin on the CEC website will be made public after the election, revealing the usage ratio of "physical bulletin vs. electronic bulletin." If electronic version traffic continues to rise, future discussions about amending the law to make physical bulletins "optional" may emerge.
+The number of downloads and views of electronic bulletins on the CEC website will be made public after the election, revealing the usage ratio of "physical vs. electronic bulletins." If digital traffic continues to rise, discussions about amending laws to make physical bulletins "optional" may emerge in the future.
 
-## Conclusion: Separating Candidates from the Influence of Advertisers
+## Conclusion: Cutting Candidates Away from the Influence of Advertisers
 
-What the election bulletin system does is simple: give every candidate an equally sized page, send it to every voter's household at state expense, do not allow advertisers to intervene, do not allow page space to be bought with money.
+The function of the election bulletin system is very simple: give every candidate an equally sized space, use state funds to deliver it to every voter's home, disallow advertiser intervention, and prevent layouts from being bought with money.
 
-This design is cheap. The unit cost of an election bulletin may be less than NT$10, yet it is one of the highest-value components of Taiwan's democratic infrastructure. It ensures that:
+This design is inexpensive. The unit cost of one election bulletin may be less than NT$10, yet it is one of the most cost-effective components of Taiwan's democratic infrastructure. It ensures:
 
-- The poorest candidate can still be heard
-- The voter least skilled with smartphones can still read candidate information
-- No matter how wealthy an advertiser is, they cannot buy space in the bulletin
-- What candidates say carries the formal endorsement of a state organ (provided the content is legal and education/experience are truthful)
+- Even the poorest candidates can be heard.
+- Even voters who cannot use smartphones can read candidate information.
+- No matter how wealthy an advertiser is, they cannot buy space in the bulletin.
+- What a candidate says carries the formal endorsement of a state agency (provided the content is legal and the background is truthful).
 
-It does not solve all problems. Wealthy candidates can still amplify their voices through self-funded literature; voters whose registered domicile does not match their actual residence may still not receive it; the ballot number lottery still gives some candidates an advantage; and excessive bulletin information density still deters readers.
+It does not solve all problems. Wealthy candidates can still amplify their voices through self-funded materials, voters with mismatched registrations may still miss them, ballot number draws will still favor some candidates, and high information density may still deter readers.
 
-But none of this changes the bulletin's role as a **minimum guarantee**. Its design philosophy is: the state is not responsible for ensuring all candidates are heard equally, but the state is responsible for ensuring all candidates are heard at a minimum level. The rest is left to the candidates themselves, the voters themselves, the market itself.
+But none of this affects the role of the election bulletin as a **minimum guarantee**. Its design philosophy is: the state is not responsible for making sure all candidates are heard equally, but the state is responsible for ensuring every candidate is heard at least once. The rest is left to the candidates, the voters, and the market.
 
-From 1980 to 2026, this split-stream logic has never changed. If you open that election bulletin this November, flip through a few pages, and toss it in the recycling bin, you are participating in a design choice that has never been overturned in forty-six years — a printed document that separates "what candidates want to say" from the influence of advertisers.
+From 1980 to 2026, this logic of separation has not changed. If you flip through that election bulletin this November and toss it into the recycling bin after a few pages, you are participating in a design choice that has never been overturned in forty-six years—a printed document that carves "what the candidate wants to say" away from the influence of advertisers.
 
-Cheap, unglamorous, overlooked — but it has always been there.
-
----
-
-[Politics Hub](/politics) · 2026 九合一選舉 (2026 Nine-in-One Election) · 九合一選舉是什麼 (What Is the Nine-in-One Election) · 中選會制度 (CEC System) · 政治獻金透明度 (Political Donation Transparency) · 村里長制度 (Village Chief System)
+It is cheap, unglamorous, and overlooked, but it has always been there.
 
 ---
 
-[^1]: [Civil Servants Election and Recall Act, Article 47](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — Laws and Regulations Database of the Republic of China, legal basis for election bulletins
+[Politics Hub](/politics) · [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) · [What are Nine-in-One Elections?](/en/politics/nine-in-one-elections-explained/) · [CEC System](/en/politics/central-election-commission/) · [Political Donation Transparency](/en/politics/political-donation-transparency/) · [Village and Neighborhood Chief System](/en/politics/village-chief-system/)
 
-[^2]: [Civil Servants Election and Recall Act, Articles 48–49](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Bulletin content regulations and prohibited clauses
+---
 
-[^3]: [Central Election Commission — Candidate Registration and Bulletin Production](https://web.cec.gov.tw/central/cms/election) — CEC election operations information page
+[^1]: [Public Officials Election and Recall Act, Article 47](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=47) — National Law Database, legal basis for election bulletins.
 
-[^4]: [Central Election Commission Organization Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — CEC authority and formal review boundaries
+[^2]: [Public Officials Election and Recall Act, Articles 48-49](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Regulations on bulletin content and prohibited clauses.
 
-[^5]: [Candidate Ballot Number Lottery Regulations](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Ballot number determination method and schedule
+[^3]: [Central Election Commission — Candidate Registration and Bulletin Production](https://web.cec.gov.tw/central/cms/election) — CEC operational instructions page.
 
-[^6]: [Central Election Commission — Election Bulletin Print Quantity Information](https://web.cec.gov.tw/) — Historical bulletin print run statistics
+[^4]: [Organic Act of the Central Election Commission](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — CEC powers and boundaries of formal review.
 
-[^7]: [Criminal Code, Article 214 — Causing a Public Officer to Make a False Entry](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Legal basis for criminal liability for false education credentials on candidate bulletins
+[^5]: [Regulations for Drawing Lots for Candidate Ballot Numbers](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020021) — Methods and timeline for determining ballot numbers.
 
-[^8]: Wang Yeh-lih (2016), _Comparative Electoral Systems_ — Wu-Nan Book, 6th edition, chapter on Taiwan's election administration review system
+[^6]: [Central Election Commission — Explanation of Election Bulletin Printing Quantities](https://web.cec.gov.tw/) — Statistics on bulletin printing volumes over the years.
 
-[^9]: [Civil Servants Election and Recall Act, Article 38](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Campaign spending cap regulations
+[^7]: [Criminal Code, Article 214: Making False Entries by a Public Servant](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&flno=214) — Legal basis for criminal liability regarding false educational claims in bulletins.
 
-[^10]: [Political Donations Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Campaign literature funding source regulations
+[^8]: Wang, Yeh-li (2016) _Comparative Electoral Systems_ — Wunan Publishing, 6th Edition, chapter on Taiwan's electoral administration and review system.
 
-[^11]: [Civil Servants Election and Recall Act during the Period of Communist Rebellion (1980 enacted version)](https://law.moj.gov.tw/) — Original legal basis for the election bulletin system
+[^9]: [Public Officials Election and Recall Act, Article 38](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020010&flno=38) — Regulations on campaign expenditure limits.
 
-[^12]: [Central Election Commission — Electronic Election Bulletin Section](https://web.cec.gov.tw/) — Bulletin digitization progress and PDF downloads
+[^10]: [Political Donations Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020042) — Regulations on sources of funding for campaign materials.
 
-[^13]: [Japan Ministry of Internal Affairs and Communications — Election Bulletin System](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Official Japanese election bulletin information
+[^11]: [Public Officials Election and Recall Act during the Period of Mobilization for the Suppression of Communist Rebellion (1980 Legislative Version)](https://law.moj.gov.tw/) — The original legal basis for the election bulletin system.
 
-[^14]: [Republic of Korea National Election Commission — 선거공보](https://www.nec.go.kr/) — South Korean election bulletin website
+[^12]: [Central Election Commission — Electronic Election Bulletin Section](https://web.cec.gov.tw/) — Progress on digitalization and PDF downloads.
 
-[^15]: [Ballotpedia — State Voter Guides](https://ballotpedia.org/Voter_information) — Comparison of US state voter guide systems
+[^13]: [Ministry of Internal Affairs, Japan — Election Bulletin System](https://www.soumu.go.jp/senkyo/senkyo_s/news/seido/koho.html) — Official explanation of Japan's election bulletins.
 
-[^16]: [UK Electoral Commission — Candidate Election Addresses](https://www.electoralcommission.org.uk/) — UK candidate election literature system
+[^14]: [National Election Commission, Republic of Korea — 선거공보](https://www.nec.go.kr/) — South Korean election bulletin website.
 
-[^17]: Su Yen-tu (2023), "Democratic Defense and Electoral Integrity" — Academia Sinica Institutum Iurisprudentiae election systems research, chapter on bulletin delivery rates
+[^15]: [Ballotpedia — State Voter Guides](https://ballotpedia.org/Voter_information) — Comparison of voter guide systems across US states.
 
-[^18]: [Council of Indigenous Peoples — Indigenous Language Election Information](https://www.cip.gov.tw/) — Progress on multilingual election information
+[^16]: [UK Electoral Commission — Candidate election addresses](https://www.electoralcommission.org.uk/) — UK candidate campaign material system.
 
-[^19]: [Referendum Act, Article 18](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Referendum bulletin production regulations
+[^17]: Su, Yen-tu (2023) "Democratic Defense and Electoral Integrity" — Academia Sinica Institute of Law research on electoral systems, chapter on bulletin delivery rates.
 
-[^20]: [Referendum Act Amendment History](https://www.ly.gov.tw/) — Legislative Yuan 2019 Referendum Act amendment records, decoupling of referendums from general elections
+[^18]: [Council of Indigenous Peoples — Indigenous Language Election Information](https://www.cip.gov.tw/) — Progress on multilingual election information.
 
-[^21]: [PTS News Network (PNN) — Election Bulletin Special Feature](https://news.pts.org.tw/) — Media series on verification of candidate bulletin education and experience
+[^19]: [Referendum Act, Article 18](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0020050&flno=18) — Regulations for producing referendum bulletins.
+
+[^20]: [History of Amendments to the Referendum Act](https://www.ly.gov.tw/) — Legislative Yuan records on the 2019 amendment decoupling referendums from general elections.
+
+[^21]: [PTS PNN — Election Bulletin Special Report](https://news.pts.org.tw/) — Media series on verifying candidate backgrounds in bulletins.

@@ -1,17 +1,17 @@
 ---
-title: 'Chiu Chi-hung: Từ bài học Web 2.0 đến cuộc cách mạng quảng cáo số của Đài Loan'
-description: 'Tiến sĩ khoa học máy tính từ Đại học Giao thông Đài Loan, Chiu Chi-hung lấy bài học từ sự thất bại của trang web xã hội funP, rồi vào năm 2009 thành lập cacaFly Corporation. Ông đã sử dụng tư duy kỹ sư để đưa dữ liệu và công nghệ vào ngành quảng cáo, trở thành một trong những gã khổng lồ quảng cáo Đài Loan cho các nền tảng quốc tế như Facebook và Google; đồng thời thông qua vai trò là ủy viên quyết định của Đảng Sức mạnh Thời đại, cố vấn chính sách thành phố Đài Bắc, và chủ tịch DMA, ông tiếp tục thúc đẩy đổi mới và quy chuẩn trong ngành quảng cáo số của Đài Loan.'
+title: 'Khâu Kế Hoằng: Trỗi dậy từ thất bại của Web 2.0, tái định hình hệ sinh thái quảng cáo kỹ thuật số Đài Loan bằng tư duy kỹ sư'
+description: 'Sau thất bại của dự án Web 2.0 tiêu tốn gần 20 triệu Đài Tân tệ, ông đã chuyển mình và tái định hình ngành quảng cáo kỹ thuật số tại Đài Loan bằng tư duy của một kỹ sư. Là Tiến sĩ Khoa học Máy tính tại Đại học Giao thông, năm 2006 ông sáng lập mạng xã hội funP; sau khi tiêu tốn gần 20 triệu Đài Tân tệ trong ba năm, ông đã chuyển hướng thành lập cacaFly (Thánh Dương Khoa Kỹ) vào năm 2009. Năm 2011, công ty trở thành đại lý quảng cáo chính thức của Facebook tại Đài Loan, sau đó lần lượt giành được quyền đại lý cho các nền tảng quốc tế như Google, LINE, Microsoft, Spotify, đồng thời xây dựng các thương hiệu con như adHub và TenMax. Ông từng giữ chức cố vấn đô thị của Chính quyền Thành phố Đài Bắc, ứng cử Ủy viên Quyết sách của đảng Thời Đại Lực lượng, và với tư cách Chủ tịch Hiệp hội DMA, ông đã thúc đẩy các vấn đề về an ninh mạng và chống lừa đảo. Những năm gần đây, ông đang tập trung vào lĩnh vực tiếp thị AI và mạng lưới truyền thông bán lẻ (RMN).'
 date: 2026-04-26
 category: 'People'
 tags:
   [
-    'quảng cáo số',
-    'khởi nghiệp công nghệ',
+    'Quảng cáo kỹ thuật số',
+    'Khởi nghiệp công nghệ',
     'MarTech',
-    'Đảng Sức mạnh Thời đại',
-    'Chiu Chi-hung',
+    'Thời Đại Lực lượng',
+    'Khâu Kế Hoằng',
     'cacaFly',
-    'tiếp thị trí tuệ nhân tạo',
+    'Tiếp thị trí tuệ nhân tạo',
     'RMN',
   ]
 subcategory: '科技與企業'
@@ -23,10 +23,10 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/邱繼弘.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:1260b9482a373397'
 sourceBodyHash: 'sha256:60f774f7923d2a36'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-04T20:18:59.552218+00:00'
 ---
 
 > **Tổng quan 30 giây**: Tiến sĩ khoa học máy tính từ Đại học Giao thông Đài Loan, Chiu Chi-hung (綽號「大河馬」). Từ nhỏ ông đã có niềm đam mê sâu sắc với lập trình phần mềm, đạt được giải ba tại Kỳ Hội thảo Khoa học Toàn quốc lúc còn là học sinh trung học, và được tuyển vào Khoa Kỹ thuật Máy tính tại Đại học Giao thông Đài Loan thông qua chương trình tài năng đặc biệt [^4]. Năm 2006, chịu ảnh hưởng của làn sóng Web 2.0, ông cùng các cộng sự khác tạo lập trang web xã hội funP (Vua Đề cử), mặc dù ban đầu có nhiều tiếng tăm nhưng lại thất bại vì mô hình kinh doanh không rõ ràng vào năm 2007, đốt cháy gần hai mươi triệu đô la trong ba năm [^8] [^10]. Năm 2009, ông tái sinh từ tro tàn, thành lập cacaFly Corporation, bắt đầu với vai trò là đại lý quảng cáo toàn quốc của Facebook trên Đài Loan, sau đó liên tiếp nhận được quyền đại lý cho Google, LINE, Microsoft, Spotify và các nền tảng quốc tế khác, đồng thời thành lập các thương hiệu con như adHub, TenMax, BeingDigital, xây dựng hệ sinh thái quảng cáo số địa phương hoàn chỉnh nhất của Đài Loan [^9] [^11]. Ngoài thành tích kinh doanh, Chiu Chi-hung cũng tích cực tham gia vào chính trường, từng là cố vấn chính sách thành phố Đài Bắc, và vào năm 2019 đã đăng ký tham gia cuộc bầu chọn ủy viên quyết định của Đảng Sức mạnh Thời đại, cố gắng sử dụng tư duy công nghệ của một "nhà chủ trương phía tả" để cải tạo chính trường [^20] [^21]. Gần đây, ông tích cực triển khai tiếp thị trí tuệ nhân tạo (AI) và mạng lưới đa phương tiện bán lẻ (RMN), tiếp tục dẫn dắt ngành công nghiệp MarTech của Đài Loan chuyển đổi [^1] [^2] [^3].

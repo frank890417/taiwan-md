@@ -1,14 +1,14 @@
 ---
-title: "L'industrie du jeu vidéo et du divertissement numérique à Taïwan"
-description: 'Du passage des distributeurs aux développeurs originaux, comment Taïwan a trouvé sa voix dans le marché mondial du jeu vidéo'
+title: 'Industrie du jeu et divertissement numérique à Taïwan'
+description: "En 2024, la valeur de production des secteurs du jeu vidéo et de l'e-sport à Taïwan est estimée à environ NT$ 126 milliards ; avec moins de 0,4 % de la population mondiale, le pays occupe environ 2 % du marché. L'industrie a débuté par la distribution dans les années 1980 : SoftWorld a été fondée en 1983, DaDu a publié « Xuanyuan Sword » en 1990, et Gamania a distribué « Lineage » et « MapleStory ». Dans les années 2010, la création originale a émergé, avec Rayark dont « Cytus » et « Deemo » ont conquis les joueurs du monde entier grâce à leur gameplay musical rythmique, et Red Candle Games qui a transformé les souvenirs de la loi martiale et les croyances folkloriques en expériences de jeu avec « Detention » et « Devotion ». « Detention » a d'ailleurs été adapté en film en 2019."
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'industrie du jeu vidéo',
+    'industrie du jeu',
     'divertissement numérique',
-    'création culturelle',
-    'technologie',
+    'industries culturelles et créatives',
+    'secteur technologique',
     'jeux indépendants',
   ]
 subcategory: '數位娛樂'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-10-03T03:14:53+08:00'
+translatedAt: '2026-12-04T21:10:51.178939+00:00'
 ---
 
 # L'industrie du jeu vidéo et du divertissement numérique à Taïwan

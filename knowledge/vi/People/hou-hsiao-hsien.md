@@ -1,16 +1,16 @@
 ---
 title: 'Hầu Hiếu Hiền'
-description: 'Đại sư của Làng điện ảnh mới Đài Loan đã lật đổ ngữ pháp điện ảnh bằng pha dài và "khách quan nhìn chăm chú", từ chối pha cận cảnh, để máy quay phục vụ diễn viên. Năm 1989, ông giành Giải Vàng Venice đầu tiên của Đài Loan với "Thành phố bi thương", năm 1993 "Kịch mộng nhân sinh" giành Giải Ban giám khảo Cannes, năm 1998 "Hải thượng hoa" được quay toàn bộ bằng tiếng Thượng Hải, năm 2015 "Kích khách NiẾc Ẩn Nương" lại giành Giải Đạo diễn xuất sắc nhất Cannes. Thẩm mỹ của ông ảnh hưởng đến các danh đạo như Gia Trương Khắc, Kore-eda Hirokazu. Năm 2023, ông nghỉ hưu do bệnh Alzheimer, để lại cho điện ảnh Hoa ngữ một ngôn ngữ hình ảnh độc nhất vô nhị.'
+description: 'Bậc thầy của Làn sóng mới Đài Loan, người đã lật đổ các quy tắc điện ảnh bằng những cú máy dài và cái nhìn "khách quan". Ông là người Hakka sinh tại Mai Huyện, Quảng Đông, khi một tuổi chuyển đến khu quân đội Phượng Sơn, Cao Hùng. Năm 1989, ông giành được Sư tử vàng tại Venice với tác phẩm "Bé tình thành thị" (A City of Sadness); năm 1993, ông nhận Giải thưởng Ban giám khảo tại Cannes với "Hí mộng nhân sinh"; năm 1998, bộ phim "Hải thượng hoa" (Flowers of Shanghai) được quay hoàn toàn bằng tiếng Thượng Hải; và năm 2015, ông tiếp tục giành giải Đạo diễn xuất sắc nhất tại Cannes với "Thích khách Nhiếp Ẩn Nương" (The Assassin). Tư duy thẩm mỹ của ông đã ảnh hưởng sâu sắc đến các đạo diễn danh tiếng như Giả Chương Kha, Kore-eda Hirokazu. Ông chính thức nghỉ hưu vào năm 2023 do mắc bệnh Alzheimer, để lại một ngôn ngữ hình ảnh độc nhất vô nhị cho điện ảnh Hoa ngữ.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Hầu Hiếu Hiền',
-    'Làng điện ảnh mới Đài Loan',
-    'Giải Vàng Venice',
+    'Làn sóng mới Đài Loan',
+    'Sư tử vàng Venice',
     'Liên hoan phim Cannes',
     'Thẩm mỹ điện ảnh',
-    'Pha dài',
+    'Cú máy dài',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -177,10 +177,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/侯孝賢.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:16a0f8bff9cea010'
 sourceBodyHash: 'sha256:4bfda7146e522cab'
-translatedAt: '2026-11-24T03:59:30.058774+00:00'
+translatedAt: '2026-12-04T19:52:05.742820+00:00'
 ---
 
 # Hầu Hiếu Hiền

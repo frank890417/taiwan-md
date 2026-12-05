@@ -1,6 +1,6 @@
 ---
-title: 'Mídia e liberdade de imprensa em Taiwan'
-description: 'Do controle partidário durante o regime autoritário à era da guerra mediática: o percurso de democratização da liberdade de imprensa em Taiwan e os desafios da transformação digital'
+title: 'Mídia de Taiwan e Liberdade de Imprensa'
+description: "A censura de jornais, com a suspensão da emissão de novas licenças desde 1951, e o monopólio televisivo das 'Três Grandes Emissoras' marcaram o início da mídia em Taiwan durante o período de lei marcial. Com o fim da censura de jornais em 1º de janeiro de 1988 e a abertura da televisão a cabo em 1993, canais como a PTS e a FTV começaram a transmitir, transformando o país de um deserto midiático em uma selva de canais em apenas uma década. Na década de 2010, surgiram veículos nativos digitais como o The Reporter, seguido pela fundação do Taiwan FactCheck Center em 2018. No Índice Mundial de Liberdade de Imprensa da Repórteres Sem Fronteiras, Taiwan ocupou a 28ª posição entre 180 países e territórios em 2026."
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T01:55:33+08:00'
+translatedAt: '2026-12-04T20:51:58.441773+00:00'
 ---
 
 # Mídia e liberdade de imprensa em Taiwan

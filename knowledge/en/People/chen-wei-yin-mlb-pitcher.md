@@ -1,6 +1,6 @@
 ---
 title: 'Wei-Yin Chen'
-description: 'The first Taiwanese left-handed pitcher to move directly from the NPB to Major League Baseball. After winning the Central League ERA title in 2009, he recorded 46 wins and 32 losses during his four years with the Orioles. In 2016, he signed a five-year, $80 million (approximately NT$2.5 billion) contract with the Marlins—the largest contract for a Taiwanese athlete at the time. However, due to injuries, taxes, and agent commissions, he only took home 47% of the total. With 96 combined wins in Japan and the US and 59 MLB wins, he ranks second only to Chien-Ming Wang. His career includes 219 MLB appearances and 846 strikeouts, reflecting the tug-of-war between professional sports dreams and commercial realities.'
+description: 'The first Taiwanese left-handed pitcher to move directly from the NPB to Major League Baseball. In 2009, he won the Central League ERA title with a 1.54 ERA. During his four years with the Orioles, he recorded 46 wins and 32 losses in 117 starts. In 2016, he signed a five-year, $80 million (approximately NT$2.5 billion) contract with the Marlins—the largest contract for a Taiwanese athlete at the time—though he only received 47% after taxes and agent commissions. With 96 combined wins in Japan and the US and 59 MLB wins, he ranks second only to Chien-Ming Wang. Announcing his retirement in February 2025, his 20-year career reflects the tug-of-war between professional sports dreams and commercial realities.'
 date: 2026-03-22
 category: 'People'
 tags:
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'People/陳偉殷.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:ffd25b21bdd9c278'
 sourceBodyHash: 'sha256:7ce7a4f8a7dcd5c0'
-translatedAt: '2026-11-24T04:43:09.793457+00:00'
+translatedAt: '2026-12-04T21:25:56.689806+00:00'
 ---
 
 > **30-second overview:** Wei-Yin Chen was the first Taiwanese pitcher to jump directly from NPB to MLB,

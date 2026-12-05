@@ -164,7 +164,7 @@ Los F-16V Block 70, originalmente programados para 2024, se retrasaron hasta 202
 - [Lu Shiow-yen](/es/people/lu-hsiu-yan) — Vicepresidenta del Kuomintang / alcaldesa de Taichung; adoptó una posición intermedia de "800 000 a 1 billón" en la controversia de compras militares de 2026.
 - [Hsu Chiao-hsin](/es/people/hsu-chiao-hsin) — Legisladora del Kuomintang / principal impulsora de la versión de 800 000 millones en compras militares; arquetipo político que chocó repetidamente con Lai Ching-te en la sala de interrogatorios.
 - [Chi Lin-lian](/es/people/ji-lin-lian) — Vicepresidenta del Kuomintang / general en retiro; detonó la división interna en el Kuomintang sobre la línea de compras militares en la reunión del Comité Permanente del 29 de abril.
-- [Samuel Yin](/es/people/samuel-yin-yan-liang) — El método de prefabricación que redujo la construcción de plantas de TSMC, Google y Microsoft en Taiwán a 100 días, infraestructura oculta de la competitividad de semiconductores; al mismo tiempo, arquetipo del empresario taiwánés con apuesta dual en ambas orillas tras su declaración de 2013 de que "la reunificación es inevitable".
+- [Samuel Yin](/es/people/samuel-yin-yan-liang) — El método de prefabricación que redujo la construcción de plantas de TSMC, Google y Microsoft en Taiwán a 100 días, infraestructura oculta de la competitividad de semiconductores; al mismo tiempo, arquetipo del empresario taiwánés con apuesta dual en ambas orillas tras su declaración de 2013 de que "la unificación es inevitable".
 
 ## Referencias
 

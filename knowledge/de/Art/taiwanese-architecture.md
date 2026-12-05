@@ -1,6 +1,6 @@
 ---
 title: 'Taiwanische Architektur'
-description: 'Von den Schieferhäusern der Paiwan bis hin zu den Backsteingebäuden von Matsunosuke Moriyama, von den Linien Wang Da-hong, die das Fundament für die moderne Architektur legten, bis hin zu den grenzenlosen öffentlichen Gebäuden von Huang Sheng-yuan inmitten der Reisfelder von Yilan. In den letzten vierhundert Jahren prallte die Baukunst der indigenen Völker, der Niederländer, Japaner und Han-Chinesen auf dieser Insel aufeinander – eine hybride Identität, die die Biennale der Architektur in Venedig einst als „das Festhalten an der Lokalität inmitten der Globalisierung“ beschrieb.'
+description: 'Die Trockenmauer-Schieferhäuser der Paiwan und Rukai können bei Erdbeben schwanken, ohne einzustürzen; die Niederländer bauten Fort San Domingo als Bastion wieder auf; Matsunosuke Moriyama hinterließ über zwanzig rote Backsteingebäude; Wang Da-hong legte mit seiner Ausbildung in Harvard den Grundstein für die moderne Architektur; Taipei 101 nutzt eine 660 Tonnen schwere Dämpfungskugel, um in der Erdbebenzone stabil zu bleiben; und Huang Sheng-yuan errichtete öffentliche Gebäude ohne Zäune inmitten der Reisfelder von Yilan. In den letzten vierhundert Jahren prallte die Baukunst der indigenen Völker, der Niederländer, der Japaner und der Han-Chinesen auf dieser Insel aufeinander – eine hybride Qualität, die die Biennale der Architektur in Venedig einst als „Beharren auf dem Lokalen in der Globalisierung“ beschrieb.'
 date: 2026-03-28
 category: 'Art'
 tags:
@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '9be0c5314'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:af80f0616e9c061e'
 sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-10-15T19:17:29.655328+00:00'
+translatedAt: '2026-12-04T20:35:08.585947+00:00'
 ---
 
 # Architektur in Taiwan: Die dreidimensionale Poesie des kulturellen Zusammenflusses

@@ -1,10 +1,10 @@
 ---
-title: 'Taiwan''s Homophonic Taboo Culture: Why Does "Four" Cause Society to Skip Floors?'
-description: 'From the absence of the 4th floor in hospitals to the astronomical bidding for license plate "8888," Taiwan''s sensitivity to homophones is among the highest in the world.'
+title: "Taiwanese Homophone Taboos: Why Does the Number 'Four' Make Society Skip Floors?"
+description: 'Elevator buttons jump directly from the 3rd to the 5th floor, and waiters might refer to four guests as "3+1" because the pronunciation of "four" is similar to "death," leading to a collective avoidance in society. Linkou Chang Gung Memorial Hospital in Guishan, Taoyuan, uses a place name to bypass this; a license plate "AMG-8888" was auctioned for NT$889,000 in 2017; and wedding red envelopes favor even numbers while avoiding "4" and "8." People in Northern Taiwan are less sensitive to the number "four" than those in the South, while commercial establishments adopt a universal approach to avoid it. From floor numbers and menus to red envelope amounts, numbers are more than just digits—they are carriers of hope and fear.'
 date: 2026-03-21
 category: 'Culture'
 tags:
-  ['Taiwan Culture', 'Folk Beliefs', 'Homophonic Culture', 'Numerical Taboos']
+  ['Taiwanese Culture', 'Folk Beliefs', 'Homophone Culture', 'Numerical Taboos']
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d88f480a1e1f7ae0'
 sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-08-04T17:39:49+08:00'
+translatedAt: '2026-12-04T21:30:06.968678+00:00'
 ---
 
 > **30-Second Overview**: In Taiwan, the homophone "four" (sì) = "death" (sǐ) causes society to collectively avoid this number; elevators jump directly from the 3rd to the 5th floor, and restaurants may ask guests for "3+1 people" instead of four. Meanwhile, auspicious homophones drive license plate "8888" to bids of 890,000 TWD, and wedding red envelope amounts follow a complex numerology.

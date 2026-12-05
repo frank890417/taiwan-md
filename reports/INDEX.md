@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-04 06:07
+last_generated: 2026-12-05 06:07
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,13 +12,13 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-04 06:07** · 頂層 \*.md 共 **339** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-05 06:07** · 頂層 \*.md 共 **342** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   791 | 43.6 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   793 | 43.6 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
 | `editorial-room/`                |   116 | 1.0 MB   | —                                                    |
@@ -26,12 +26,13 @@ type: auto-index
 | `weekly/`                        |    48 | 10.1 MB  | Self-evolve weekly digest                            |
 | `article-projection/`            |    47 | 839.7 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
-| `routine-prompt-drift/`          |    36 | 117.4 KB | —                                                    |
+| `routine-prompt-drift/`          |    38 | 123.5 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
 | `factcheck/`                     |    22 | 687.9 KB | —                                                    |
 | `project-deep-audit-2026-09-07/` |    22 | 528.3 KB | —                                                    |
 | `babel/`                         |    20 | 9.2 MB   | —                                                    |
+| `announcements/`                 |    17 | 29.6 MB  | —                                                    |
 | `maintainer/`                    |    16 | 308.9 KB | —                                                    |
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
 | `probe/`                         |    13 | 261.4 KB | BECOME §Step 7 探測器報告                            |
@@ -40,7 +41,6 @@ type: auto-index
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
 | `babel-tier4/`                   |     8 | 5.5 KB   | —                                                    |
 | `babel-quarantine/`              |     7 | 268.0 KB | —                                                    |
-| `announcements/`                 |     6 | 2.4 MB   | —                                                    |
 | `babel-jobs/`                    |     5 | 246.4 KB | —                                                    |
 | `babel-patches/`                 |     5 | 3.4 MB   | —                                                    |
 | `terminology-review/`            |     5 | 1.8 MB   | —                                                    |
@@ -48,12 +48,12 @@ type: auto-index
 | `music-media-audit/`             |     4 | 115.5 KB | Music 條目 media audit (json + md)                   |
 | `terminology-trends/`            |     3 | 36.2 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 205.3 KB | —                                                    |
+| `404-monitor/`                   |     2 | 244.9 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 140.2 KB | —                                                    |
+| `newsroom/`                      |     2 | 141.0 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -117,8 +117,9 @@ type: auto-index
 - `2026-04-13` [ssodt-spore-linkback-plan-2026-04-13](ssodt-spore-linkback-plan-2026-04-13.md)
 - `2026-04-12` [semiont-public-pages-plan-2026-04-12](semiont-public-pages-plan-2026-04-12.md)
 
-### evolution (47)
+### evolution (48)
 
+- `2026-12-04` [brand-identity-v3-evolution-plan-2026-12-04](brand-identity-v3-evolution-plan-2026-12-04.md)
 - `2026-11-29` [evolution-roadmap-2026-11-29](evolution-roadmap-2026-11-29.md) — Evolution Roadmap 2026-11-29
 - `2026-11-19` [design-homepage-about-evolution-2026-11-19](design-homepage-about-evolution-2026-11-19.md) — 首頁與「關於」頁的進化：分析與建議
 - `2026-10-23` [design-data-hub-evolution-2026-10-23](design-data-hub-evolution-2026-10-23.md) — 資料台灣 v2：台灣資料策展中樞設計報告
@@ -271,8 +272,10 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (156)
+### ops (158)
 
+- `2026-12-04` [spore-distribution-research-2026-12-04](spore-distribution-research-2026-12-04.md) — 孢子發佈與收成：有沒有比瀏覽器自動化更穩的接法
+- `2026-12-04` [threads-受眾-reader-critique-2026-12-04](threads-受眾-reader-critique-2026-12-04.md)
 - `2026-12-02` [design-embed-modules-2026-12-02](design-embed-modules-2026-12-02.md) — 嵌入式模組：把 Taiwan.md 的文章、用語、數據做成別人網站放得進去的小卡
 - `2026-12-02` [design-identity-colors-sitewide-2026-12-02](design-identity-colors-sitewide-2026-12-02.md) — 整站換成識別系統 v2 色彩：設計報告
 - `2026-12-02` [design-mini-taiwan-pulse-modules-2026-12-02](design-mini-taiwan-pulse-modules-2026-12-02.md) — Mini Taiwan Pulse 能搬進 Taiwan.md 的東西，與 tw-map 模組規格
@@ -438,9 +441,12 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (4 files)
+### 2026-12 (7 files)
 
-- Type breakdown: ops: 4
+- Type breakdown: ops: 6 / evolution: 1
+  - `2026-12-04` [brand-identity-v3-evolution-plan-2026-12-04](brand-identity-v3-evolution-plan-2026-12-04.md)
+  - `2026-12-04` [spore-distribution-research-2026-12-04](spore-distribution-research-2026-12-04.md)
+  - `2026-12-04` [threads-受眾-reader-critique-2026-12-04](threads-受眾-reader-critique-2026-12-04.md)
   - `2026-12-02` [design-embed-modules-2026-12-02](design-embed-modules-2026-12-02.md)
   - `2026-12-02` [design-identity-colors-sitewide-2026-12-02](design-identity-colors-sitewide-2026-12-02.md)
   - `2026-12-02` [design-mini-taiwan-pulse-modules-2026-12-02](design-mini-taiwan-pulse-modules-2026-12-02.md)

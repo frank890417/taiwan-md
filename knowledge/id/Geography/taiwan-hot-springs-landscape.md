@@ -1,31 +1,31 @@
 ---
 title: 'Lanskap Mata Air Panas Taiwan'
-description: 'Dari "Air Perempuan Penyihir" ke 15 Besar Surga Mata Air Panas Global, Bagaimana Tabrakan Lempeng Tektonik Memasak Kode Penyembuhan Pulau Ini'
+description: 'Pada tahun 1893, pedagang kapur barus Jerman bernama Oli menemukan air panas belerang yang mendidih yang disebut orang Han sebagai "Sup Penyihir" di Beitou; tiga tahun kemudian, orang Jepang bernama Hirata Genro membuka "Tengu-an", yang menjadi penginapan mata air panas pertama di Taiwan. Tabrakan Lempeng Eurasia dan Lempeng Laut Filipina sebesar 7 hingga 8 sentimeter per tahun memproduksi lebih dari 150 titik mata air panas di pulau ini, kepadatannya masuk 15 besar dunia: mata air panas vulkanik Beitou, air panas kecantikan di dataran rendah Jiaoxi, aliran liar di kawah Zhiben, dan kolam lumpur hitam satu-satunya di seluruh Taiwan di Guanziling, bersama-sama melahirkan industri pariwisata dengan nilai produksi tahunan ratusan miliar dolar Taiwan Baru.'
 date: 2026-03-23
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags:
   [
-    'Mata Air Panas',
-    'Geologi',
-    'Gunung Api',
-    'Budaya Mata Air Panas',
-    'Pariwisata',
-    'Gerakan Lempeng',
+    'mata air panas',
+    'geologi',
+    'gunung api',
+    'budaya mata air panas',
+    'pariwisata',
+    'pergerakan lempeng tektonik',
   ]
+subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
-readingTime: 12
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
+difficulty: 'beginner'
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣溫泉地景.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:5501454d0b0366dd'
 sourceBodyHash: 'sha256:7e3bd7915270078d'
-translatedAt: '2026-07-25T06:34:15+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-04T20:28:38.085429+00:00'
 ---
 
 # Lanskap Mata Air Panas Taiwan

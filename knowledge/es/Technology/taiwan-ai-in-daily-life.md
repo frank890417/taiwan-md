@@ -1,30 +1,30 @@
 ---
-title: 'La vida cotidiana con IA en Taiwán: cuando la inteligencia artificial llega a las calles'
-description: 'Los taiwaneses interactúan con la IA más de diez veces al día, pero la mayoría no sabe que está hablando con una IA'
+title: 'El día a día de la IA en Taiwán: cuando la inteligencia artificial llega a cada rincón'
+description: 'En las clínicas comunitarias, los médicos completan una evaluación de riesgo de diabetes en 25 segundos, algo que antes tomaba 20 minutos; los gerentes de tiendas de conveniencia gestionan pedidos de alimentos frescos en 3 minutos, cuando antes tardaban 15; y quienes responden a las consultas de atención al cliente en LINE no suelen ser personas. Los taiwaneses interactúan con la IA decenas de veces al día sin apenas darse cuenta. Desde el despliegue de AI-on-DM en aproximadamente 20,000 clínicas de atención primaria y los 22 millones de usuarios activos mensuales de LINE, hasta el uso de drones para la agricultura y plataformas de aprendizaje personalizado como Yincai, la IA está creciendo desde abajo hacia arriba a lo largo de las infraestructuras de vida existentes, convirtiendo al país en una isla de IA.'
 date: 2026-03-29
+category: 'Technology'
 tags:
   [
     'IA',
-    'inteligencia artificial',
+    'Inteligencia artificial',
     'LINE',
-    'medicina inteligente',
-    'agricultura inteligente',
-    'tecnología cotidiana',
+    'Salud inteligente',
+    'Agricultura inteligente',
+    'Tecnología cotidiana',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
-readingTime: 8
-category: 'Technology'
-lastVerified: 2026-03-29
 featured: false
+lastVerified: 2026-03-29
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Technology/台灣AI日常.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Technology/台灣AI日常.md'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: 2026-05-01T22:19:10+08:00
+translatedAt: '2026-12-04T20:45:30.857019+00:00'
 ---
 
 > En la clínica de medicina interna de la esquina de tu barrio, el médico completa en 25 segundos una evaluación de riesgo de diabetes que antes tomaba 20 minutos. El empleado de FamilyMart confirma en tres minutos un pedido de comida fresca que antes requería quince. La consulta de servicio al cliente que envías por LINE no la responde una persona. Los taiwaneses interactúan con la IA más de diez veces al día, pero casi nadie se da cuenta.

@@ -1,14 +1,14 @@
 ---
-title: '台湾ゲーム産業とデジタルエンターテイメント'
-description: '代理商から創作開発者へ──台湾が世界ゲーム市場で自らの声を見つけるまで'
+title: '台湾のゲーム産業とデジタルエンターテインメント'
+description: '2024年の台湾におけるビデオゲームおよびeスポーツ産業の産出額は、約NT$1,260億と予測されています。世界人口の0.4%に満たない規模ながら、市場の約2%を占めています。この産業は1980年代の代理店ビジネスから始まりました。智冠が1983年に設立され、大宇が1990年に『軒轅剣』をリリース、Gamania（遊戲橘子）が『リネージュ』や『メイプルストーリー』の代理店を務めました。2010年代にはオリジナル作品が台頭し、Rayarkの『Cytus』や『Deemo』は音楽リズムゲームとして世界中のプレイヤーを魅了しました。また、赤燭ゲームズの『返校（Detention）』や『還願（Devotion）』は、戒厳令時代の記憶や民俗信仰をゲーム体験へと昇華させ、『返校』は2019年に映画化もされました。'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     'ゲーム産業',
-    'デジタルエンターテイメント',
-    '文化創造',
-    'テクノロジー業',
+    'デジタルエンターテインメント',
+    '文化創意',
+    'テクノロジー産業',
     'インディーゲーム',
   ]
 subcategory: '數位娛樂'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-11-17T23:18:44.678962+00:00'
+translatedAt: '2026-12-04T21:19:07.502931+00:00'
 ---
 
 # 台湾ゲーム産業とデジタルエンターテイメント

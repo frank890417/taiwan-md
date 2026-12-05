@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Independent Bookstore Culture: How a Book Becomes a Place's Living Room"
-description: "From the history of Chongqing South Road, Wenluo Ding, and Tangshan Bookstore to the micro-bookstores in Guanshan, Pinglin, Changbin, and Penghu, understanding how Taiwan's independent bookstores reorganize book selection, local memory, migrant worker reading, gender issues, Indigenous culture, and community relations into public spaces amid discount wars, digital reading, and rent pressure, while examining the real costs of subsidies, logistics, labor, and local revitalization."
+title: "Taiwan's Independent Bookstore Culture: How a Book Becomes a Community Living Room"
+description: "From the Ruicheng Bookstore in Taichung and Chiang Wei-shui's Cultural Bookstore in 1912, to the Tangshan Bookstore and Wenluoting alleys established in 1982, Taiwan's bookstores have evolved from spaces of enlightenment and social movements into a retail industry compressed by price wars, high rents, and digital reading. As chains and online channels rewrite pricing, micro-bookstores in Guanshan, Pinglin, Changbin, and Penghu are surviving through curated selections, lectures, coffee, and local ethnographic collection. This explores how bookstores become the living rooms of a community while examining the true costs behind subsidies, logistics, and labor."
 date: 2026-08-20
 category: 'Culture'
 tags:
   [
-    'Independent Bookstores',
-    'Reading Culture',
-    'Local Revitalization',
-    'Publishing',
-    'Community',
+    'independent bookstore',
+    'reading culture',
+    'regional revitalization',
+    'publishing',
+    'community',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ rationale:
   where_it_hedges: '台灣究竟有多少家獨立書店，因書店定義、登記狀態與調查年份不同而有差異。文中保留來源各自的時間與統計口徑，不將約兩百家、兩百多家、八百六十九家等數字混寫成同一個現況答案。'
   whos_pushing_back: '反對把獨立書店浪漫化成不必計算成本的文化英雄，也反對把書店只看成能被電商價格取代的零售店。本文同時檢視補助治理、折扣制度、房租、勞動與社群經營的矛盾。'
 translatedFrom: 'Culture/台灣獨立書店.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:ca0e8449c59c7f3c'
 sourceBodyHash: 'sha256:a33d52837bb11fe8'
-translatedAt: '2026-11-29T05:19:37+08:00'
+translatedAt: '2026-12-04T18:59:18.152147+00:00'
 ---
 
 > **30-Second Overview:** Taiwan's independent bookstores are not a fixed store format, but a way of operating that binds book selection judgment, spatial scale, and public relations together. They may be located in a basement in Taipei's university district, or hidden on Guanshan Old Street, along the Changbin Highway, or in a Penghu alley. Bookstores sell books, but what they do more often is arrange encounters for stranger-readers, and preserve for a place a language that can continue to be spoken. From the book street of Chongqing South Road to the humanities bookstores of Wenluo Ding, to the micro-spaces of small towns and outlying islands, they face different problems of discounts, logistics, rent, and population, yet all answer the same question: how does a place let hard-to-see books and readers meet? This value cannot replace revenue problems, but it explains why, after online discounts and digital reading, people are still willing to bet their rent, time, and lives on a row of bookshelves.

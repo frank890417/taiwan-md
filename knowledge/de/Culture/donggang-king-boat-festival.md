@@ -1,17 +1,17 @@
 ---
-title: 'Das „Wang-Ping-Fest“ in Donggang: Wie ein Schiff, das nicht auf dem Wasser segelt, die Erinnerung der Region transportiert'
-description: 'Das Wang-Ping-Fest in Donggang ist mehr als nur ein Tempelfest mit dem Verbrennen des Königsschiffs; es bewahrt durch königliche Schiffe, Trägerkorps, Prozessionen und Rituale das maritime Gedächtnis, die Glaubensordnung, die Handwerkskunst und die lokale Selbsthilfe der Fischergemeinden in Pingtung.'
+title: 'Donggang Wang-Fest: Wie ein Schiff, das niemals zu Wasser gelassen wird, die Erinnerungen einer Region trägt'
+description: 'Alle drei Jahre feiert Donggang in Pingtung mit acht Tagen und sieben Nächten ritueller Zeremonien die Ankunft der göttlichen Boten. Den Abschluss bildet das rituelle Verbrennen des kunstvoll gefertigten Königs-Schiffs am Strand. Dieses bedeutende nationale Volksfest besteht aus weit mehr als nur dem Verbrennen des Schiffes: Von der Schiffsbauphase im Vorjahr über die Einladung der Gottheiten, die Prozessionen und die Zeremonien bis hin zur feierlichen Verabschiedung – das gesamte System wird durch die Zusammenarbeit der lokalen Gruppen, der Schiffsbauer und der Familien getragen. Die Menschen in Donggang nutzen den Zyklus dieser Feste als gemeinschaftlichen Kalender für wichtige Lebensereignisse wie Hochzeiten und Geburten. Anhand des Königs-Schiffs, der lokalen Viertelgruppen und des Schutzes des kulturellen Erbes lässt sich verstehen, wie diese Tradition in der Moderne fortbesteht.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    'Volksbräuche',
+    'Brauchtum',
     'Immaterielles Kulturerbe',
-    'Wángyé-Verehrung',
+    'Wangye-Glauben',
     'Donggang',
     'Pingtung',
-    'Maritimes Kulturerbe',
-    'Lokales Gemeinwesen',
+    'Meereskultur',
+    'Lokale Gesellschaft',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-25T01:48:24+08:00'
+translatedAt: '2026-12-04T20:22:17.017939+00:00'
 ---
 
 # Das Wang-Ping-Fest in Donggang

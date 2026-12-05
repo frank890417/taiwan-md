@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Medien und Pressefreiheit'
-description: 'Von der Parteiherrschaft zur Medienkriegsära: Der demokratische Wandel und die digitalen Herausforderungen der taiwanesischen Pressefreiheit'
+title: 'Taiwanische Medien und Pressefreiheit'
+description: 'Das Zeitungsverbot, das ab 1951 die Vergabe neuer Lizenzen stoppte, sowie das Fernsehmonopol der „Drei großen Sender“ markierten den Beginn der taiwanischen Medienlandschaft während der Ära des Kriegsrechts. Mit der Aufhebung des Zeitungsverbots am 1. Januar 1988 und der Öffnung des Kabelfernsehens im Jahr 1993 folgten die Sendestarts von PTS und FTV, wodurch sich das Land innerhalb eines Jahrzehnts von einer Medienwüste zu einem Dschungel an Kanälen entwickelte. In den 2010er Jahren gewannen digitale Medien wie „The Reporter“ an Bedeutung, und 2018 wurde das Taiwan FactCheck Center gegründet. Im Pressefreiheit-Index von Reporter ohne Grenzen belegt Taiwan im Jahr 2026 den 28. Platz von 180 Ländern und Gebieten.'
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Medien',
     'Pressefreiheit',
     'Demokratisierung',
-    'Digitalisierung',
+    'Digitale Transformation',
     'Medienkompetenz',
   ]
 subcategory: '媒體與言論'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T00:52:49+08:00'
+translatedAt: '2026-12-04T21:14:29.507786+00:00'
 ---
 
 # Taiwan Medien und Pressefreiheit

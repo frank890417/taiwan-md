@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-03T22:06:03Z",
-  "total": 1200,
-  "flagged": 748,
+  "timestamp": "2026-12-04T22:06:45Z",
+  "total": 1201,
+  "flagged": 750,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -815,6 +815,11 @@
       "reasons": "未人工審核; 塑膠句7個; 英式短句開場3處"
     },
     {
+      "file": "lifestyle/義大世界.md",
+      "score": 8,
+      "reasons": "年份僅0個; 未人工審核; 塑膠句1個; 分號7個; 英式短句開場4處; 稀薄段落×1"
+    },
+    {
       "file": "lifestyle/台灣郵政.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句4個; 英式短句開場5處"
@@ -1063,6 +1068,11 @@
       "file": "society/台灣國防與軍事現代化.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句1個; 分號4個; 英式短句開場4處"
+    },
+    {
+      "file": "society/台灣與核能的討論.md",
+      "score": 4,
+      "reasons": "空洞詞9個; 未人工審核; 稀薄段落×1"
     },
     {
       "file": "society/慈濟.md",

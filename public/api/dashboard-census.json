@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "generator": "scripts/tools/article-census.py",
-  "head": "ca00a0982",
+  "head": "77e21e72e",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1198,
+  "n": 1199,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-06",
-      "end": "2026-12-04",
+      "start": "2026-11-07",
+      "end": "2026-12-05",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,14 +38,14 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 4, "C": 885, "D": 243 },
-  "curation_counts": { "none": 141, "incubating": 1054, "verified": 3 },
-  "curation_reason_counts": { "none": 374, "unverified": 568, "thin": 112 },
-  "cover_counts": { "local": 313, "none": 885 },
-  "c_subtypes": { "C3": 778, "C2": 101, "C1": 6 },
+  "tier_counts": { "A": 5, "B": 4, "C": 886, "D": 243 },
+  "curation_counts": { "none": 141, "incubating": 1055, "verified": 3 },
+  "curation_reason_counts": { "none": 375, "unverified": 568, "thin": 112 },
+  "cover_counts": { "local": 313, "none": 886 },
+  "c_subtypes": { "C3": 779, "C2": 101, "C1": 6 },
   "distribution": {
     "all": {
-      "n": 1189,
+      "n": 1190,
       "cjk": {
         "p5": 1257,
         "p10": 1496,
@@ -54,8 +54,8 @@
         "p50": 3110,
         "p75": 4624,
         "p90": 6043,
-        "n": 1189,
-        "mean": 3544.8
+        "n": 1190,
+        "mean": 3544.7
       },
       "fn_defs": {
         "p5": 0,
@@ -65,7 +65,7 @@
         "p50": 11,
         "p75": 20,
         "p90": 36,
-        "n": 1189,
+        "n": 1190,
         "mean": 15.9
       }
     },
@@ -80,7 +80,7 @@
         "p75": 6082,
         "p90": 7355,
         "n": 409,
-        "mean": 4789.8
+        "mean": 4790.1
       },
       "fn_defs": {
         "p5": 5,
@@ -95,7 +95,7 @@
       }
     },
     "no_evidence": {
-      "n": 612,
+      "n": 613,
       "cjk": {
         "p5": 1214,
         "p10": 1363,
@@ -104,8 +104,8 @@
         "p50": 2657,
         "p75": 3760,
         "p90": 4704,
-        "n": 612,
-        "mean": 2899.6
+        "n": 613,
+        "mean": 2900.2
       },
       "fn_defs": {
         "p5": 0,
@@ -115,22 +115,22 @@
         "p50": 10,
         "p75": 14,
         "p90": 20,
-        "n": 612,
+        "n": 613,
         "mean": 10.9
       }
     },
     "incubating": {
-      "n": 1054,
+      "n": 1055,
       "cjk": {
         "p5": 1245,
         "p10": 1457,
-        "p25": 1957,
-        "p33": 2315,
-        "p50": 3102,
-        "p75": 4625,
+        "p25": 1962,
+        "p33": 2316,
+        "p50": 3108,
+        "p75": 4624,
         "p90": 6046,
-        "n": 1054,
-        "mean": 3534.2
+        "n": 1055,
+        "mean": 3534.1
       },
       "fn_defs": {
         "p5": 0,
@@ -140,33 +140,33 @@
         "p50": 12,
         "p75": 20,
         "p90": 36,
-        "n": 1054,
+        "n": 1055,
         "mean": 16.1
       }
     },
     "recent_45d": {
-      "n": 54,
+      "n": 50,
       "cjk": {
-        "p5": 999,
+        "p5": 987,
         "p10": 1079,
         "p25": 1235,
         "p33": 1297,
-        "p50": 1816,
-        "p75": 2535,
-        "p90": 4652,
-        "n": 54,
-        "mean": 2455.8
+        "p50": 1943,
+        "p75": 2630,
+        "p90": 3543,
+        "n": 50,
+        "mean": 2227.8
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
         "p25": 1,
         "p33": 2,
-        "p50": 3,
-        "p75": 11,
-        "p90": 24,
-        "n": 54,
-        "mean": 13.8
+        "p50": 4,
+        "p75": 12,
+        "p90": 21,
+        "n": 50,
+        "mean": 10.8
       }
     }
   },
@@ -3061,14 +3061,14 @@
     "knowledge/Politics/議員制度.md",
     "knowledge/People/唐新民.md",
     "knowledge/Politics/九合一選舉是什麼.md",
-    "knowledge/Society/太陽花學運.md",
-    "knowledge/People/徐巧芯.md",
     "knowledge/Politics/村里長制度.md",
+    "knowledge/People/徐巧芯.md",
+    "knowledge/Society/太陽花學運.md",
     "knowledge/People/施明德.md",
     "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
-    "knowledge/People/傅崐萁.md",
     "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
     "knowledge/Society/台灣的道德課去哪了.md",
+    "knowledge/People/傅崐萁.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3430,6 +3430,7 @@
     "knowledge/Lifestyle/洗腎與透析.md",
     "knowledge/Lifestyle/溫泉文化.md",
     "knowledge/Lifestyle/糖尿病.md",
+    "knowledge/Lifestyle/義大世界.md",
     "knowledge/Lifestyle/自付差額特材.md",
     "knowledge/Lifestyle/臺北市立兒童新樂園.md",
     "knowledge/Lifestyle/護理人力與三班護病比.md",
@@ -9726,6 +9727,16 @@
       "ir": 0,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/Lifestyle/義大世界.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Lifestyle/自付差額特材.md": {

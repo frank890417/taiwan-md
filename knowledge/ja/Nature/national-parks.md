@@ -1,9 +1,9 @@
 ---
-title: '国家公園'
-description: '36,197平方キロメートルの狭隘な土地に9つの国家公園を立ち入れ、その密度は世界トップレベルの保護奇跡'
+title: '国立公園'
+description: '墾丁や玉山から東沙環礁まで、台湾では36,197平方キロメートルの土地に9つの国立保護区と1つの都市型自然公園を設置しており、その保護面積は75万ヘクタールに達し、その密度は世界トップクラスです。過去42年間で、ヘラシギの全世界の個体数は288羽から7,746羽へと増加し、その約6割が台湾で越冬しています。また、台湾固有種のミナミカムムシトラウトは絶滅の危機にあった200尾から1.6万尾まで復元され、台湾黒熊の個体数も20年間で倍増しました。この高密度な保全実験は、「面積が問題なのではなく、精度の高さこそが重要である」ということを証明しています。'
 date: 2026-03-17
 category: 'Nature'
-tags: ['自然', '国家公園', '生態保護', '観光', '環境保護']
+tags: ['自然', '国立公園', '生態系保全', '観光', '環境保護']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:02+08:00'
+translatedAt: '2026-12-04T20:45:08.016504+00:00'
 ---
 
 # 国家公園

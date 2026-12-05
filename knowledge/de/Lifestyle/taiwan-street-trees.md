@@ -1,6 +1,6 @@
 ---
-title: 'Taiwans Straßenbäume: Eine nach einem Baum benannte Straße und eine seit hundert Jahren ungetroffene Entscheidung'
-description: 'Die Hausnummer 292, Abschnitt 2, Qiedong-Straße in Changhua-Stadt stammt von einem alten Qiedong-Baum, dessen Alter umstritten ist – die Straße passt sich dem Baum an, nicht der Baum der Straße. Von Tashiro Anteis Baumpflanztheorie 1898 über das massenhafte Pflanzen von Schwarzbretterbäumen in den 1980er-Jahren bis hin zur Petition von über 6000 Menschen 2026, die ein Verbot von Kappungsschnitten forderte – jede Generation Taiwanese hat Entscheidungen für die Straßenbäume getroffen. Doch jene Schnitt-Richtlinie mit der Formulierung „grundsätzlich verboten“ ist bis heute lediglich „zur Referenz und Anwendung durch die jeweiligen Behörden“.'
+title: 'Taiwans Straßenbäume: Eine Straße, die nach Bäumen benannt ist, und eine hundertjährige Entscheidung ohne Abschluss'
+description: "Das Schicksal eines Straßenbaums wurde bereits zur Hälfte entschieden, an dem Tag, als er in das zwei Meter tiefe und 1,2 Meter breite Pflanzloch gesetzt wurde. Von Tashiro Adasuke's Baumpflanztheorie im Jahr 1898 und den in den 1980er Jahren als „politische Bäume“ bezeichneten Blackboard-Bäumen bis hin zu den über 6.500 Unterzeichnern im Jahr 2026, die ein Verbot des radikalen Rückschnitts fordern – jede Generation der Taiwaner hat Entscheidungen für die Bäume auf den Straßen getroffen. Doch die Richtlinie mit dem Vermerk „strikt untersagt“ dient bis heute nur als Referenz für die Behörden, und die Anzahl der Straßenbäume in Taipeh ist in dreißig sechs Jahren nur um etwas mehr als tausend gestiegen."
 date: 2026-08-04
 category: 'Lifestyle'
 tags:
@@ -9,11 +9,11 @@ tags:
     'Stadtwald',
     'Baumschutz',
     'Grüner Tunnel',
-    'Shu-Wang-Gong',
-    'Kappungsschnitt',
-    'Tashiro Antei',
-    'Schwarzbretterbaum',
-    'Taiwan-Koelreuterie',
+    'Shu Wang Gong',
+    'Radikaler Rückschnitt',
+    'Tashiro Adasuke',
+    'Blackboard-Baum',
+    'Taiwan Flame Tree',
     'Parkverwaltung',
   ]
 subcategory: '街景與公共空間'
@@ -35,10 +35,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣行道樹.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:7bab938a85015557'
 sourceBodyHash: 'sha256:800ceb548d451acd'
-translatedAt: '2026-09-25T04:11:17.851448+00:00'
+translatedAt: '2026-12-04T18:59:07.216300+00:00'
 ---
 
 # Taiwans Straßenbäume: Eine nach einem Baum benannte Straße und eine hundertjährige unvollendete Entscheidung

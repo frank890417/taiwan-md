@@ -1,6 +1,6 @@
 ---
-title: 'Industri AI Kecerdasan Buatan'
-description: 'Dari memproduksi chip NVIDIA hingga membangun ekosistem AI, bagaimana Taiwan menemukan posisinya di era AI'
+title: 'Industri Kecerdasan Buatan (AI)'
+description: 'Pada tahun 2024, pendapatan terkait AI dari TSMC mencakup lebih dari 50% dari total pendapatannya, dan chip dari NVIDIA serta AMD semuanya diproduksi di Taiwan. Namun, transisi dari sekadar "membuat chip untuk orang lain" menjadi "menggunakan AI sendiri" bukanlah jalan yang mudah: meskipun pemerintah telah meluncurkan empat strategi utama yaitu memperluas daya komputasi, menghubungkan rantai pasok dengan skenario penggunaan, menarik talenta, dan memamerkan aplikasi, masih ada 70% perusahaan yang belum benar-benar mengadopsi AI. Dari interpretasi citra patologi oleh Cloud Vision hingga pemeriksaan kualitas berbasis AI dari Delta Electronics, Taiwan sedang mencari posisinya melalui integrasi perangkat keras-lunak dan aplikasi vertikal, sembari menghadapi tantangan perebutan talenta serta perang teknologi antara Tiongkok dan Amerika Serikat.'
 date: 2026-03-20
 category: 'Technology'
 tags: ['Teknologi', 'AI', 'Kecerdasan Buatan', 'Industri Teknologi']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-04T21:22:47.003466+00:00'
 ---
 
 > **Ringkasan 30 detik:** Taiwan berkat TSMC yang memproduksi chip AI NVIDIA, menempati posisi kunci dalam rantai pasokan keras AI global. Setelah ledakan AI generatif 2023, Taiwan mulai berpikir dari "membuat chip untuk orang lain" ke "bagaimana menggunakan AI", pemerintah mendorong empat strategi AI utama, namun tujuh puluh persen perusahaan belum melampaui ambang adopsi AI. Taiwan sedang bertransisi dari pemasaran keras ke inovasi aplikasi AI.

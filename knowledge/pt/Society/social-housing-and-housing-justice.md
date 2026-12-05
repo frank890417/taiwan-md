@@ -1,15 +1,15 @@
 ---
-title: 'Habitação Social e Justiça Habitacional'
-description: 'Como Taiwan, através da política de habitação social, realiza a justiça habitacional, para que todos tenham um lugar para se estabelecer'
+title: 'Habitação social e justiça habitacional'
+description: 'A relação entre o preço dos imóveis e a renda em Taipei é de 16,43 vezes; uma família média precisaria de dezesseis anos sem comer nem beber para comprar uma casa, tornando a habitação uma das questões políticas mais urgentes em Taiwan. O programa "200 mil unidades de habitação social em 8 anos", lançado em 2016, prevê a construção direta de 120 mil unidades e o arrendamento e gestão de 80 mil unidades em duas frentes paralelas; o governo estimou, no final de 2023, que até o final de 2024 o total atingiria 213.980 unidades, com uma taxa de realização de 107%. A Lei de Habitação determina que pelo menos 40% das unidades de habitação social sejam alugadas a grupos vulneráveis e 20% a famílias formadas por casamento e com filhos; os aluguéis correspondem a 30% a 80% dos valores de mercado, e o desenho de convivência mista visa evitar a concentração de pobreza.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Habitação social',
-    'justiça habitacional',
-    'política habitacional',
-    'arrendamento e gestão delegada',
-    'renovação urbana',
+    'Justiça habitacional',
+    'Política habitacional',
+    'Arrendamento e gestão',
+    'Renovação urbana',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T05:15:36+08:00'
+translatedAt: '2026-12-04T20:19:57.580170+00:00'
 ---
 
 # Habitação Social e Justiça Habitacional

@@ -1,6 +1,6 @@
 ---
 title: 'Hou Hsiao-hsien'
-description: 'A master of Taiwan New Cinema who subverted film grammar with long takes and an "objective gaze," refusing close-ups and letting the camera follow the actors. In 1989, he won Taiwan''s first Venice Golden Lion with "A City of Sadness"; in 1993, "The Puppetmaster" won the Cannes Jury Prize; in 1998, "Flowers of Shanghai" was filmed entirely in Shanghainese; in 2015, "The Assassin" won him Best Director at Cannes again. His aesthetics influenced directors like Jia Zhangke and Hirokazu Kore-eda. He retired in 2023 due to Alzheimer''s disease, leaving a unique visual language for Chinese-language cinema.'
+description: "A master of the Taiwan New Cinema movement who revolutionized cinematic grammar through long takes and an objective gaze. Born in Meixian, Guangdong, and raised in a Hakka military dependents' village in Fengshan, Kaohsiung from age one, he won Taiwan's first Golden Lion at the Venice Film Festival in 1989 for A City of Sadness. He received the Jury Prize at Cannes in 1993 for The Puppetmaster, filmed Hai Gui Hua entirely in Shanghainese in 1998, and won Best Director at Cannes in 2015 for The Assassin. His aesthetic has influenced renowned directors such as Jia Zhangke and Hirokazu Kore-eda. He retired in 2023 due to Alzheimer's disease, leaving behind a unique visual language for Chinese-language cinema."
 date: 2026-03-24
 category: 'People'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Taiwan New Cinema',
     'Venice Golden Lion',
     'Cannes Film Festival',
-    'Film Aesthetics',
+    'Cinematic Aesthetics',
     'Long Take',
   ]
 subcategory: '電影與戲劇'
@@ -177,10 +177,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/侯孝賢.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:16a0f8bff9cea010'
 sourceBodyHash: 'sha256:4bfda7146e522cab'
-translatedAt: '2026-11-24T03:39:43.370493+00:00'
+translatedAt: '2026-12-04T19:43:29.710877+00:00'
 ---
 
 # Hou Hsiao-hsien
