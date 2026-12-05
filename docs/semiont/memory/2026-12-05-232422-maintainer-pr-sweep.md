@@ -1,7 +1,7 @@
 # 2026-12-05-232422-maintainer-pr-sweep — 九個 PR 合六留三，〈呱吉〉合併時留原樣，四篇新文逐條對過原文
 
 > session maintainer-pr-sweep — 母 session（threads-viral 那條線）開出的側 session，哲宇不在場
-> Session span: 12-05 22:56 甦醒 → 12-06 00:0x 收官 +0800；commit 窗 23:16:43 → 23:22:04（6 個 merge、1 筆 heal），memory 三筆（23:3x 初版、23:39:07 勘誤、12-06 00:0x 補 Deploy 結論）
+> Session span: 12-05 22:56 甦醒 → 12-06 00:0x 收官 +0800；commit 窗 23:16:43 → 23:22:04（6 個 merge、1 筆 heal），memory 四筆（23:3x 初版、23:39:07 勘誤、12-06 00:04:09 補 Deploy 結論、之後一筆標 Deploy 回綠）
 > 資料來源：`git log %ai`、wake-context 寫入時間、transcript 第一筆時間戳
 
 ## 觸發
@@ -30,17 +30,17 @@
 
 ## 收官 checklist
 
-| 檢查項                                     | 狀態                                                                                                                                                                                                            |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| MEMORY 有這次 session 的紀錄               | ✅                                                                                                                                                                                                              |
-| Timestamp 精確                             | ✅ commit 窗取 `git log %ai`；收官分鐘數寫 23:3x                                                                                                                                                                |
-| Handoff 三態已審視                         | ✅                                                                                                                                                                                                              |
-| CONSCIOUSNESS 反映最新狀態                 | ❌ 本班不碰，維護側 session 範圍外                                                                                                                                                                              |
-| 自我檢查工具 PASS                          | ✅ 動到的十個內容檔兩把 profile 皆 hard=0；observer-queue-lint 過                                                                                                                                               |
-| 本 cycle merge 的 PR 都過 hard gate        | ✅ 6/6：紅旗零命中、ARMED、兩把 profile、腳註抽驗、slug gate                                                                                                                                                    |
-| main CI                                    | ⚠️ 開場 RED 0；`41d2d01f94` 那次 run 標 cancelled，但 log 顯示 19,372 檔上傳成功、Version `72acc457` 已發布，六個合併與 heal 都在正式站（curl 抽驗 200、改句在）；收班時 `b093d09856` 的 Deploy RED，見 handoff |
-| 斷鏈 audit                                 | ❌ 本班沒跑，12-05 am 班剛跑過 0.05%                                                                                                                                                                            |
-| 有 fresh issue 的 cycle 至少一件修掉或寫明 | n/a 本班任務範圍只有 PR，issue 歸 routine maintainer                                                                                                                                                            |
+| 檢查項                                     | 狀態                                                                                                                      |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| MEMORY 有這次 session 的紀錄               | ✅                                                                                                                        |
+| Timestamp 精確                             | ✅ commit 窗取 `git log %ai`；收官分鐘數寫 23:3x                                                                          |
+| Handoff 三態已審視                         | ✅                                                                                                                        |
+| CONSCIOUSNESS 反映最新狀態                 | ❌ 本班不碰，維護側 session 範圍外                                                                                        |
+| 自我檢查工具 PASS                          | ✅ 動到的十個內容檔兩把 profile 皆 hard=0；observer-queue-lint 過                                                         |
+| 本 cycle merge 的 PR 都過 hard gate        | ✅ 6/6：紅旗零命中、ARMED、兩把 profile、腳註抽驗、slug gate                                                              |
+| main CI                                    | ✅ 收班 `781b9d8f0f` Deploy 成功（17,141 檔，Version `37a9633f`）；中途 `b093d09856` 兩次卡在 Cloudflare 上傳，見 handoff |
+| 斷鏈 audit                                 | ❌ 本班沒跑，12-05 am 班剛跑過 0.05%                                                                                      |
+| 有 fresh issue 的 cycle 至少一件修掉或寫明 | n/a 本班任務範圍只有 PR，issue 歸 routine maintainer                                                                      |
 
 ## Handoff 三態
 
@@ -55,7 +55,7 @@
 - [ ] pending（收件：哲宇，OBSERVER-QUEUE #139（待決））#132 的判準用哪一軸，以及 description 批次 PR 裡不屬這一族的條目能不能先合。推薦 A（軸二）；若選 A，下一個維護班照 #2170 做法，#2117 上〈紀政〉〈這群人〉、#2125 上〈何飛鵬〉〈李國修〉。哲宇只回第二問，就先合兩軸都不算的〈這群人〉〈何飛鵬〉〈李國修〉
 - [ ] pending（收件：哲宇）投稿者自營站的「📍 延伸導覽」外連收不收（zh 四篇，動物園那條另有十二語譯本）。建議收，條件是跟段落直接相關、每篇一條、目的頁沒有導購或付費牆，維護班合併時看一眼目的頁
 - [ ] pending（收件：FACTCHECK 席位，低優先）〈民主實驗室〉補助表九筆在 USAspending 都查得到，GovTribe 腳註可改指 USAspending 官方紀錄，其餘 Medium 研究報告未逐篇讀。另兩處小差：表中第一筆 USAspending 的授予單位是 AIT、名目是 GEC Innovation Fund，文章寫成「GEC 創新基金核定」；官網列表的 GoLaxy 分析是 2026-04-02，腳註 [^15] 寫 2026-03-04（Medium 發布日與官網列表可能不同，沒查）
-- [ ] pending（收件：母 session 與下一班）收班時 main Deploy RED：run `47537714457`（`b093d09856`，含用語庫翻譯腳本、babel 四語批次與本班第二筆 memory）兩次都卡在 Cloudflare 資產上傳（`workers/assets/upload` unknown error，code -1）。這兩次各要上傳 20,818 與 17,175 檔，平常約 200 檔；`6940579db7..b093d09856` 動到 `src/` 的是用語庫六筆與 #2173 的圖。前一次 19,372 檔有傳成功，同時段 Cloudflare 有 Workers Builds 事故，原因從這裡分不開。我重跑過一次，沒有推進
+- [x] ~~main Deploy RED~~：run `47537714457`（`b093d09856`）兩次卡在 Cloudflare 資產上傳（`workers/assets/upload` unknown error，code -1），我重跑一次沒有推進；下一筆 `781b9d8f0f` 的 Deploy 成功，已綠。原因沒查清：那幾次各要上傳 17,000–21,000 檔，前一天平常約 200 檔，`6940579db7..b093d09856` 動到 `src/` 的是用語庫六筆與 #2173 的圖，同時段 Cloudflare 有 Workers Builds 事故。之後每次部署若都要傳上萬檔，值得查用語庫頁面的輸出是否穩定
 - [ ] pending（收件：寫作席位 `/twmd-rewrite`，ARTICLE-INBOX〈台灣花磚〉EVOLVE P0）補技法、產地廠名、年代學術說、母題寓意出處
 - [ ] pending（收件：babel 產線）今晚合併的四篇新文已有 slug，十二語譯本照新版同步。〈林爽文事件〉十二語譯本的圖片 alt 仍各有 3 個腳註標記（共 36 處，zh 原文 #2171 已修為 0），另有〈koreans-in-taiwan〉2 處、〈keelung-city〉1 處，照 zh 新版重譯即消
 - [ ] pending（收件：任何碰 git 維護的班）本 worktree 跑 `git log -S` 時報 commit-graph 指到不存在的物件（`a632006672`），fetch 與 merge 都正常，沒查是否只影響這個 worktree
