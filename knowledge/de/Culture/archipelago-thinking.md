@@ -1,16 +1,16 @@
 ---
-title: 'Archipelagisches Denken: Taiwan auf der Landkarte der Nusantara zurückfinden'
-description: 'Taiwan ist keine isolierte Insel am Rande Chinas, sondern ein Nordostrand des Malaysischen Weltgebietes (Nusantara), die Ursprungsregion der Austronesier und ein Ausgangspunkt der pazifischen Expansion. Eine 30-Grad-Drehung nach Süden enthüllt ein ebenso gültiges, aber übersehenes Koordinatensystem.'
+title: 'Archipel-Denken: Taiwan zurück auf die Karte der malaiischen Welt setzen'
+description: 'Dreht man die Karte Taiwans um 30 Grad nach Süden, sieht man eine andere Karte: Taiwan ist der nordöstliche Zipfel der malaiischen Welt Nusantara, die sprachliche Urheimat von 400 Millionen Austronesiern, der Ausgangspunkt der pazifischen Expansion. Vor 3500 Jahren tauchten die Jade-Ohrringe von Fengtian in Hualien bereits an archäologischen Stätten auf den Philippinen, in Vietnam und Thailand auf; der Linguist Blust berechnete, dass neun der zehn Hauptzweige der austronesischen Sprachen in Taiwan liegen; die Tao-Sprache auf Lanyu und die Ivatan-Sprache auf den Batanes-Inseln sind zu 60 Prozent gegenseitig verständlich. Dieser Artikel fügt diese fehlende Karte wieder ein.'
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
     'Archipel',
-    'Austronesien',
+    'Austronesische Sprachen',
     'Nusantara',
-    'Taiwangeschichte',
-    'indigene Völker',
-    'Kulturgeographie',
+    'Inselgeschichte Taiwans',
+    'Indigene Völker',
+    'Kulturgeografie',
   ]
 subcategory: '文化地理'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00e'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-19T23:34:49.920030+00:00'
+translatedAt: '2026-12-05T04:08:16.039460+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Breitet man eine Karte von Taiwan aus, sehen die meisten Menschen ein kleines Eiland am Rande des chinesischen Festlands. Dreht man die Karte jedoch um 30 Grad im Uhrzeigersinn und erweitert den Blick nach Süden, offenbart sich eine weitere, ebenso gültige Karte: Taiwan ist gleichzeitig der nordöstliche Rand der malaiischen Welt (Nusantara), die sprachliche Heimat von 400 Millionen Austronesiern und der Ausgangspunkt der Ausbreitung im Pazifik. Ein vor 3500 Jahren in Fengtian, Hualien, gefundener Jade-Ring (Jue) tauchte bereits in archäologischen Stätten auf den Batanes-Inseln, Luzon, in Vietnam und in Thailand auf. Der Linguist Robert Blust leitete aus der lexikalischen Vielfalt ab, dass neun der zehn großen austronesischen Sprachfamilien in Taiwan beheimatet sind. Die Sprache der Tao auf Lanyu weist eine 60-prozentige Ähnlichkeit mit der Sprache der Ivatan auf den Batanes-Inseln auf. Dieser Artikel versucht, die andere, übersehene Karte wieder sichtbar zu machen, damit beide Karten gemeinsam das wahre Taiwan zeigen.
