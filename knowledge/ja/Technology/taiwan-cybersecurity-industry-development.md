@@ -1,6 +1,6 @@
 ---
 title: '台湾のサイバーセキュリティ産業の発展'
-description: '政府の政策から民間の革新まで、台湾が世界中のサイバー脅威の中で包括的な情報セキュリティ産業エコシステムを構築する方法'
+description: '2001年に行政院が国家資通安全会報を設立したことが、台湾におけるサイバーセキュリティ体制の起点となりました。萌芽、基盤整備、急成長、専門化、産業統合、そしてインテリジェント化への転換という6つの段階を経て、台湾は政策による誘導、民間によるイノベーション、学術的な支援が組み合わさったエコシステムを形成しています。Trend Microのグローバル展開から、Aletheia Intelligence（奧義智慧）によるAIセキュリティ・イノベーションに至るまで、国際市場において重要な地位を占めています。しかし、人材不足、基礎研究の不足、そして国内市場規模の限定性が、産業アップグレードを阻む核心的なボトルネックとなっています。'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -8,7 +8,7 @@ tags:
     'サイバーセキュリティ産業',
     'ネットワークセキュリティ',
     'デジタル発展',
-    'サイバーセキュリティ政策',
+    'セキュリティ政策',
     '技術革新',
   ]
 subcategory: '數位與網路'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-10-04T05:18:00+08:00'
+translatedAt: '2026-12-05T09:32:57.720355+00:00'
 ---
 
 # 台湾のサイバーセキュリティ産業の発展

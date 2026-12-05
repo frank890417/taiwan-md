@@ -1,35 +1,37 @@
 ---
-title: '国定休日：「出勤しなくてよい日」で書かれた台湾史'
-description: '中華民国で最初の法定国定休日は、双十節でも元日でもなく、1997 年の二二八でした。日本統治時代の 6 月 17 日「恥政記念日」から、2025 年に立法院で紛糾した「光復 vs 終戦」まで、暦上の赤字はそれぞれ、ある政権が台湾は何を記念すべきか、誰に属するのかに答えたものです。ただし、休日は国民国家の問題だけではありません。それは同時に、労働者が休むべきかどうかという問題でもあります。'
+title: '国定休日：「働かなくていい」で書かれた台湾史'
+description: '中華民国最初の法定国定休日は双十節でも元旦でもなく、1997年になって初めて休日とされた二二八事件である。日治時代の6月17日「始政記念日」が台湾民衆党によって「恥政記念日」と改名され、2025年に立法院で『記念日及節日実施条例』が三読され、光復と終戦をめぐる歴史観論争を引き起こすに至るまで、カレンダーの赤字の一つ一つが、ある政権による「台湾が何を記念し、誰のものか」という問いへの回答である。休日制定は同時に労働権の問題でもあり、約22万人の家事移住労働者には『労働基準法』さえ適用されていない。'
 date: 2026-06-19
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '制度與政策'
 tags:
   [
     '国定休日',
-    '記念日及び祝祭日実施条例',
-    '二二八',
+    '記念日及節日実施条例',
+    '二二八事件',
     '光復節',
     '労働権',
     '移行期正義',
-    '国民的アイデンティティ',
+    '国族認同',
     '一例一休',
   ]
+subcategory: '制度與政策'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 18
+featured: false
 lastVerified: 2026-06-19
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/國定假日.md'
+image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
+imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
+relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-06-20T00:37:14+08:00'
-image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
-imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
-difficulty: 'intermediate'
+translatedAt: '2026-12-05T09:14:28.093103+00:00'
 ---
 
 # 国定休日：「出勤しなくてよい日」で書かれた台湾史

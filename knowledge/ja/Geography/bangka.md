@@ -1,45 +1,47 @@
 ---
-title: '艋舺：清朝統治下の台北で最もにぎわった場所、いまは台北で平均年齢が最も高い区'
-description: '艋舺龍山寺は、1738 年に泉州三邑出身者が資金を出し合って建立してから 2026 年で 288 年となり、清朝の台北府より 137 年早く存在していました。1853 年の頂下郊拼という械闘は同安人を大稲埕へ押し出し、北台湾の 2 世紀にわたる分岐を植え付けました。日本統治時代後に萬華へ改称され、1990 年に区が設置され、2010 年に鈕承澤が映画『艋舺』を撮りました。高齢化指数は現在 320.78% で市内最高です。この台北最古の街では、朝 6 時、廟埕の最初の線香がいまも燃えています。'
+title: '艋舺：清領時代の台北で最も賑わった場所、現在は台北で平均年齢が最も高い区'
+description: '艋舺はケタガラン語で「丸木舟」を意味する音訳です。1738年、泉州三邑の人々が共同出資で龍山寺を建立しました。これは清廷が台北府を設置するより137年早いことでした。1853年、頂下郊拼という大規模な械闘が起こり、敗れた同安人を大稻埕へと追いやり、北台湾における二世紀にわたる分岐の種を蒔きました。日本統治時代の1920年、萬華と改名され、1990年に万華区が設置されました。2010年には鈕承澤監督が映画『艋舺』を撮影し、現在では高齢化指数320.78%で市内最高となっていますが、しかし、午前6時の廟前広場で最初の線香が今も燃え続けています。この台北最古の街は、すでに288年の歳月を刻んでいます。'
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市萬華區'
 tags:
   [
     '艋舺',
-    '萬華',
+    '万華',
     '台北市',
     '歴史街区',
     '龍山寺',
     '剝皮寮',
     '頂下郊拼',
     'ケタガラン族',
-    '陳賴章墾号',
+    '陳賴章墾號',
     '一府二鹿三艋舺',
-    '清朝統治期',
-    '日本統治時代の市区改正',
+    '清領時代',
+    '日治時代の市区改正',
     '清水祖師廟',
     '青山宮',
     '華西街',
     '青草巷',
     '歴史街区シリーズ',
   ]
-readingTime: 22
+subcategory: '歷史街區 / 台北市萬華區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-06-16T17:04:12Z'
+readingTime: 22
+researchReport: 'reports/research/2026-05/wanhua.md'
+series: '歷史街區系列（台北 batch 1）'
 image: '/article-images/geography/wanhua-longshan-temple-2016.webp'
 imageCredit: 'Bernard Gagnon'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/艋舺.md'
+sourceCommitSha: '8be271e4eb'
+sourceContentHash: 'sha256:2be6a02448305e7a'
+sourceBodyHash: 'sha256:da886e84510f3d63'
+translatedAt: '2026-12-05T08:50:31.696119+00:00'
 ---
 
 # 艋舺：清朝統治下の台北で最もにぎわった場所、いまは台北で平均年齢が最も高い区
@@ -269,7 +271,7 @@ _華西街観光夜市。Photo: Wikimedia Commons contributor, [CC BY-SA via Wik
 
 [^8]: [萬華區 — 維基百科（行政沿革）](https://zh.wikipedia.org/zh-tw/%E8%90%AC%E8%8F%AF%E5%8D%80) — 「1990 年合併龍山、雙園區（廈安里除外）與部分古亭、城中區成立萬華區」という公式記載、1920 年大正 9 年の「市区改正」と台北州・台北市の同時成立、艋舺の「萬華」への正式改称を記載しています。
 
-[^9]: [陳賴章 — 維基百科](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) + [陳賴章墾號的墾照 — 國立臺灣歷史博物館](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — 1709 年（清康熙 48 年）、陳逢春、賴永和、陳天章、陳憲伯、戴天樞の 5 人が合股して「陳賴章」墾号を名乗り、諸羅県に大佳臘の開墾を申請したこと、開墾許可の範囲が現在の南萬華から円山、八里から新荘までの台北盆地の大部分を含んでいたことを示しています。
+[^9]: [陳賴章 — 維基百科](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) — + [陳賴章墾號的墾照 — 國立臺灣歷史博物館](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — 1709 年（清康熙 48 年）、陳逢春、賴永和、陳天章、陳憲伯、戴天樞の 5 人が合股して「陳賴章」墾号を名乗り、諸羅県に大佳臘の開墾を申請したこと、開墾許可の範囲が現在の南萬華から円山、八里から新荘までの台北盆地の大部分を含んでいたことを示しています
 
 [^10]: [剝皮寮 — 維基百科](https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE) — 剝皮寮の地名考証に関する四つの説（杉皮剝ぎ、獣皮剝ぎ、福皮藔、北皮藔の発音転換）、「乾隆 28 年（1763 年）『北皮藔街』の名称がすでに艋舺の地契に現れている」こと、街区範囲「北臨老松國小，東至昆明街，南面廣州街，西接康定路」、2009 年 6 月 19 日に西側修復が竣工し正式開放されたことを記載しています。
 
@@ -295,7 +297,7 @@ _華西街観光夜市。Photo: Wikimedia Commons contributor, [CC BY-SA via Wik
 
 [^21]: [艋舺龍山寺官網 — 古蹟分級沿革](https://www.lungshan.org.tw/tw/) — 廟側の公式原文：「民國七十四年經內政部公告艋舺龍山寺為二級古蹟」（民国 74 年は西暦 1985 年 8 月 19 日）。
 
-[^22]: [文化部 — 艋舺龍山寺升格國定古蹟新聞稿](https://www.moc.gov.tw/information_250_94779.html) + [國家文化資產網 — 艋舺龍山寺](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — 文化部は 2018 年 11 月 12 日、艋舺龍山寺と大龍峒保安宮を国定古跡に格上げすると公告しました。1997 年の文化資産保存法改正時に、直轄市指定の 6 件の古跡が同時に格上げされなかった遺漏を補正するものです。
+[^22]: [文化部 — 艋舺龍山寺升格國定古蹟新聞稿](https://www.moc.gov.tw/information_250_94779.html) — + [國家文化資產網 — 艋舺龍山寺](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — 文化部は 2018 年 11 月 12 日、艋舺龍山寺と大龍峒保安宮を国定古跡に格上げすると公告しました。1997 年の文化資産保存法改正時に、直轄市指定の 6 件の古跡が同時に格上げされなかった遺漏を補正するものです
 
 [^23]: [誓死捍衛生存權──臺北市廢除公娼事件（1997.09-1999.03） — 國立臺灣歷史博物館臺灣女人](https://women.nmth.gov.tw/?p=2151) — 1997 年 9 月、当時の台北市長である陳水扁が廃娼を宣言したこと、台北市議会が 7 月 30 日に『台北市娼妓管理弁法』の廃止を可決したこと、1999 年 3 月 27 日に公娼が一時的に 2 年間復業したこと、1972 年に公娼が萬華宝斗里（華西街一帯）へ集中したことを記載する公式歴史資料です。
 
