@@ -1,17 +1,16 @@
 ---
-title: 'ダンタンハンバーガー：一皿の麺線羹と、北へ進まないファストフードブランド'
-description: '1984年に高雄市前金区七賢店で創業したダンタンハンバーガーは、ハンバーガー、フライドチキン、ポテトフライ、麺線羹を一つのメニューに収めています。このブランドは長らく高雄、台南、屏東に集中しており、南部限定という店舗分布が読者の理解の仕方となっています。公開情報では創業地とメニューは説明できますが、北へ進まない理由については単一の公式な答えはありません。'
+title: 'タンタンバーガー：一杯の麺線羹と、北上することのないファストフードブランド'
+description: '1984年、タンタンバーガーは高雄市前金区七賢二路に第一号店をオープンしました。同年、マクドナルドが台湾に進出しています。40年間にわたり、そのメニューにはハンバーガー、フライドチキン、フライドポテトと同時に、麺線羹（ミェンシエンゲン）、肉粥、米糕（ミーガオ）が並んでいます。店舗は長らく高雄、台南、屏東に集中しています。2008年には38店舗、2019年初には43店舗と、店舗数はそれぞれの時期に記録されていますが、「なぜ北上しないのか」については、今も公式な答えはありません。ここでは確認可能な住所、メニュー、年次を明記し、見つからない答えについてはそのままにしておきます。'
 date: 2026-08-22
 category: 'Food'
-tags:
-  ['ダンタンハンバーガー', '高雄', '南部ファストフード', '麺線羹', '台湾グルメ']
+tags: ['タンタンバーガー', '高雄', '南部ファストフード', '麺線羹', '台湾小吃']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-22
 lastHumanReview: false
 image: '/article-images/food/kaohsiung-city-sunset.webp'
-imageAlt: '高雄市の中心部と港湾の夕焼け'
+imageAlt: '高雄市の中心部と港湾に沈む夕日'
 imageCredit: 'Heeheemalu / Wikimedia Commons'
 readingTime: 9
 rationale:
@@ -23,10 +22,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-25T04:57:26+08:00'
+translatedAt: '2026-12-05T13:12:53.368254+00:00'
 ---
 
 # ダンタンハンバーガー：一皿の麺線羹と、北へ進まないファストフードブランド
