@@ -1,6 +1,6 @@
 ---
-title: 'Pônei do Pôr do Sol: De um fundo de Photo Booth a Coachella, 14 anos cantando o pôr do sol de Taipei em inglês'
-description: "Em 2010, um estudante de 19 anos escolheu aleatoriamente o preset 'Sunset Rollercoaster' no Mac Photo Booth como avatar do MySpace. 14 anos depois, a banda se tornou a primeira banda taiuanesa convidada em mais de 20 anos do Coachella. Em inglês, City Pop subtropical, sem apoio institucional, eles usaram uma silhueta de montanha-russa tirada espontaneamente para mostrar ao mundo como a Taiwan pode ser ouvida."
+title: 'Sunset Rollercoaster: De uma foto de fundo do Photo Booth ao Coachella, os 14 anos cantando o pôr do sol de Taipei em inglês'
+description: 'Um estudante de 19 anos escolheu casualmente o fundo padrão "Sunset Rollercoaster" no Photo Booth do Mac para sua foto de perfil no MySpace; era Taipei, em 2010. A banda lançou seu primeiro álbum em 2011 e se dissolveu, mas se reuniu em 2015 após o vocalista passar por uma cirurgia de correção de miopia de 1300 graus. "My Jinji" ultrapassou 100 milhões de reproduções no Spotify. 14 anos depois, esta banda independente, que não depende do sistema industrial e canta sobre a Taipei subtropical inteiramente em inglês, subiu ao palco do Coachella, tornando-se a primeira banda taiwanesa convidada em mais de vinte anos; seu trabalho em colaboração com o grupo coreano Hyukoh, "AAA", foi indicado a nove categorias no 36º Golden Melody Awards, vencendo três prêmios principais.'
 date: 2026-05-23
 category: 'Music'
 tags:
@@ -8,7 +8,7 @@ tags:
     'banda independente',
     'city-pop',
     'turnê internacional',
-    'Prêmio de Música Tainan',
+    'Golden Melody Awards',
     'coachella',
     'hyukoh',
     'taipei',
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-09-24T04:37:48.064395+00:00'
+translatedAt: '2026-12-05T14:08:34.942395+00:00'
 ---
 
 # Sunset Rollercoaster: Dos fundos de um booth de fotos a Coachella — 14 anos cantando o pôr do sol de Taipé em inglês

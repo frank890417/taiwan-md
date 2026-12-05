@@ -1,16 +1,16 @@
 ---
-title: 'Budaya Makanan Beras di Taiwan'
-description: 'Dari 85 kg per tahun turun ke 42 kg: revolusi makanan dan kegigihan budaya sebuah negara pulau beras'
+title: 'Budaya Konsumsi Beras di Taiwan'
+description: 'Konsumsi beras tahunan rata-rata penduduk Taiwan turun dari 85 kg pada tahun 1985 menjadi 42,1 kg pada tahun 2024, dan pada tahun 2022 konsumsi daging untuk pertama kalinya melampaui biji-bijian. Dari beras Hourai pada masa penjajahan Jepang dan bihun yang ditiup angin kencang Jiujing di Hsinchu, hingga persaingan bakcang utara dan selatan serta berbagai kue tradisional saat festival Dragon Boat, nasi pernah menjadi definisi dari makanan utama itu sendiri. Menghadapi gelombang makan di luar, platform pengiriman makanan, dan westernisasi pola makan, penggunaan tepung beras, merek lokal, serta edukasi pertanian dan pangan sedang berupaya membantu negara kepulauan padi ini menemukan kembali rasa ritual makan bersama di meja makan.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'makanan beres',
-    'beras',
+    'konsumsi beras',
+    'padi',
     'budaya tradisional',
-    'makanan festivitas',
+    'makanan festival',
     'pertanian',
-    'transformasi makanan',
+    'perubahan pola makan',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'kue beras Hari Kemenangan'
+imageAlt: 'Bakcang saat Festival Dragon Boat'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-23T11:48:22+08:00'
+translatedAt: '2026-12-05T14:46:28.518810+00:00'
 ---
 
 # Budaya Makanan Beras di Taiwan

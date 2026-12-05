@@ -1,18 +1,18 @@
 ---
-title: 'La culture du petit-déjeuner à Taïwan : vingt mille boutiques vendent le même repas, mais personne ne le possède'
-description: "En 1955, trois boutiques de lait de soja se tenaient côte à côte au pont Zhongzheng à Yonghe ; celle portant l'enseigne « Yonghe Soy Milk » n'a pas survécu. Soixante-dix ans plus tard, le lait de soja concentré et les crêpes industrielles ont abaissé la barrière à l'entrée, et le tribunal administratif a qualifié « Mei X Mei » de marque faible, faisant proliférer dans toute une rue des établissements comme Mei You Mei, Hong Ye et Zaonan Meizicheng. Ce repas ne peut pas garder sa méthode, ni son nom, ni le corps devant la plaque de cuisson, c'est pourquoi il est devenu un petit-déjeuner partagé par vingt mille boutiques."
+title: "Culture du petit-déjeuner à Taïwan : vingt mille établissements vendent le même menu, mais personne n'en est l'auteur"
+description: "Vers 1955, trois boutiques de lait de soja se faisaient face près du pont Zhongzheng à Yonghe. Celle arborant l'enseigne « Yonghe Soy Milk » a fini par fermer, tandis que la survivante, Donghai Soy Milk, est devenue le célèbre World Soy Milk King, créant en 1975 le premier établissement de lait de soja ouvert 24h/24 à Taïwan. En 1981, Lin Kun-yen a ouvert Mei Er Mei sans déposer de marque ; le tribunal administratif a alors qualifié la structure « Mei X Mei » de marque faible, ce qui a fragmenté l'enseigne en une multitude de variantes comme Mei You Mei, Hong Ye ou Chao An Mei Zhi Cheng. En 2025, on compte plus de vingt mille établissements de petit-déjeuner à Taïwan proposant des menus quasi identiques, sans que personne ne puisse nommer l'auteur d'un seul de ces plats."
 date: 2026-03-18
 category: 'Food'
 tags:
   [
     'petit-déjeuner',
-    'boutique de petit-déjeuner',
+    'restaurant de petit-déjeuner',
     'lait de soja',
-    "crêpe d'œuf",
-    'culture alimentaire',
-    'cuisine des migrants',
-    'marque',
-    'lieu de travail',
+    'danbing',
+    'culture culinaire',
+    'cuisine migratoire',
+    'marque déposée',
+    'milieu de travail',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: "Un petit-déjeuner taïwanais : un hamburger, une crêpe d'œuf et un verre sur la table"
+imageAlt: "Un petit-déjeuner taïwanais composé d'un hamburger, d'un danbing et d'une boisson posés sur une table"
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-25T16:11:38.058351+00:00'
+translatedAt: '2026-12-05T13:26:09.648953+00:00'
 ---
 
 # La culture du petit-déjeuner à Taïwan : vingt mille boutiques vendent le même petit-déjeuner, et personne ne le possède

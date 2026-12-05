@@ -1,13 +1,13 @@
 ---
-title: 'Yahoo! Kimo: de «venderlo todo» a quedarse solo con dos caminos'
-description: 'Desde la fusión de 2001, los servicios de subastas y conocimiento, hasta la salida del Super Mall en 2023 y la creación en 2024 de una empresa conjunta de comercio electrónico con Uni-President, cómo Yahoo! Kimo pasó de ser un portal a una plataforma con una división del trabajo más clara.'
+title: 'Yahoo! Kimo: de "vender de todo" a quedarse solo con dos caminos'
+description: 'En 2001, Yahoo Taiwán y Kimo se fusionaron, integrando búsqueda, correo, noticias, conocimiento y compras en un mismo portal para dirigir el tráfico hacia transacciones mediante subastas y centros comerciales. En 2021, Yahoo Kimo Knowledge+ pasó a modo de solo lectura antes de cesar su servicio; en 2023, el Super Mall finalizó sus operaciones; y en 2024, el negocio de comercio electrónico formó una empresa conjunta con el Grupo Uni-President, mientras que el contenido mediático y la publicidad permanecieron en Yahoo. Esta plataforma, que creó hábitos bajo la premisa de "vender de todo", terminó redefiniendo su oferta eliminando servicios para responder qué es lo que realmente quiere vender.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'Yahoo Kimo',
+    'Yahoo! Kimo',
     'historia de internet en Taiwán',
-    'portal web',
+    'portales web',
     'comercio electrónico',
   ]
 subcategory: '企業列傳'
@@ -18,156 +18,156 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/Yahoo-kimo.md'
-sourceCommitSha: '77e6f2321'
-sourceContentHash: 'sha256:7df2ff2e71f9fe3f'
-sourceBodyHash: 'sha256:854e7c117a8a7154'
-translatedAt: '2026-09-19T11:59:04+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:bfe2de7b51151cc7'
+sourceBodyHash: 'sha256:5858aa8df9b036bf'
+translatedAt: '2026-12-05T21:24:44+08:00'
 ---
 
-> **Resumen en 30 segundos:** En 2001, Yahoo Taiwán y el sitio Kimo se fusionaron, y Yahoo! Kimo reunió búsqueda, correo, noticias, conocimiento y compras bajo una misma marca. [^1] Este tipo de «portal web» fue durante mucho tiempo la primera parada de muchos taiwaneses al abrir el navegador; también convirtió las subastas y el centro comercial en negocio de comercio electrónico. [^2] Pero en 2023 el Super Mall cesó su servicio, y en 2024 el negocio de comercio electrónico formó una empresa conjunta con el grupo Uni-President; lo que queda de Yahoo! Kimo ya no es «tenerlo todo», sino dos caminos más nítidos: el centro comercial y las subastas. [^4] [^6]
+> **Resumen en 30 segundos:** En 2001, Yahoo Taiwán y el sitio Kimo se fusionaron, integrando búsqueda, correo electrónico, noticias, conocimiento y compras bajo una misma marca: Yahoo! Kimo. [^1] Este tipo de "portal web" fue alguna vez la primera parada de muchos taiwaneses al abrir su navegador; también convirtió las subastas y los centros comerciales en un negocio de comercio electrónico. [^2] Sin embargo, tras el cierre del Super Mall en 2023 y la creación de una empresa conjunta para el negocio de comercio electrónico con el Grupo Uni-President en 2024, lo que queda de Yahoo! Kimo ya no es "de todo", sino dos caminos más claros: el centro comercial y las subastas. [^4] [^6]
 
 ![Logotipo de Yahoo! Kimo 2019](https://commons.wikimedia.org/wiki/Special:FilePath/Yahoo!_Kimo_logo_2019.png)
 
-_Imagen: logotipo de Yahoo! Kimo 2019; imagen procedente de la [página de archivo de Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Kimo_logo_2019.png), el campo de autor indica Yahoo! Kimo y, según la descripción de la página, se trata de un logotipo de texto de dominio público por no alcanzar el umbral de originalidad; no obstante, hay que tener en cuenta las restricciones de marca registrada y otros derechos no de autor._
+_Imagen: Logotipo de Yahoo! Kimo 2019; imagen procedente de la [página de archivo de Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Kimo_logo_2019.png), el campo de autor indica Yahoo! Kimo. Según la descripción de dicha página, pertenece al dominio público como logotipo de texto que no alcanza el umbral de originalidad; se debe tener en cuenta la marca registrada y otras restricciones ajenas a los derechos de autor._
 
-Lo más contraintuitivo de Yahoo! Kimo no es que fuera grande, sino su giro: **una plataforma que construyó el hábito poniendo «todo en la portada» terminó teniendo que borrar servicios para volver a responder a qué quiere vender.**
+Lo más contraintuitivo de Yahoo! Kimo no es que haya sido enorme, sino su giro estratégico: **una plataforma que construyó hábitos bajo la premisa de "poner todo en la página de inicio" terminó teniendo que eliminar servicios para redefinir qué es lo que realmente quiere vender.**
 
-## 1998, la portada parecía un mapa de la ciudad
+## 1998: La página de inicio era como un mapa urbano
 
 ![Logotipo de Yahoo! Mail 1997–2009](<https://commons.wikimedia.org/wiki/Special:FilePath/Yahoo!_Mail_Logo_(1997-2009).svg>)
 
-_Imagen: logotipo temprano de Yahoo! Mail; imagen procedente de la [página de archivo de Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Yahoo!_Mail_Logo_(1997-2009).svg>), el campo de autor indica Yahoo!、Connormah y Blubberboy92, y la página la ofrece bajo la descripción de logotipo de texto de dominio público; no obstante, hay que tener en cuenta las restricciones de marca registrada y otros derechos no de autor.\_
+_Imagen: Logotipo temprano de Yahoo! Mail; imagen procedente de la [página de archivo de Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Yahoo!_Mail_Logo_(1997-2009).svg>), el campo de autor indica Yahoo!, Connormah y Blubberboy92. La página ofrece su uso como logotipo de texto en dominio público; se debe tener en cuenta la marca registrada y otras restricciones ajenas a los derechos de autor.\_
 
-En 1998, Yahoo entró en el mercado taiwanés y lanzó la versión en chino y el servicio de correo electrónico. En 1999, la web oficial de Yahoo Taiwán se puso en línea. [^1] En aquel entonces, internet no era como hoy: los usuarios no deslizaban entre una app y otra, sino que necesitaban un portal que les ordenara noticias, correo, búsqueda y otros sitios web.
+En 1998, Yahoo entró en el mercado de Taiwán lanzando su versión en chino y servicios de correo electrónico. En 1999, se puso en línea la página oficial de Yahoo Taiwán. [^1] Internet en aquel entonces no era como hoy; los usuarios no saltaban entre aplicaciones, sino que necesitaban un portal que organizara las noticias, el correo, las búsquedas y otros sitios web por ellos.
 
-El sitio Kimo seguía otra ruta local. Según la revista mensual de Taiwan Sugar, Yahoo! Kimo se fundó en 2001, cuando Yahoo adquirió el portal local Kimo y lanzó a continuación el sitio de subastas. El anuncio de televisión de aquel año usó la frase «¡Todo es raro, todo se vende, nada extraña!» para meter la idea de la plataforma directo en el salón. [^2]
+Kimo, por su parte, representaba una ruta local distinta. Según una retrospectiva de la revista _Taisugar Monthly_, Yahoo! Kimo se fundó en 2001 tras la adquisición de Kimo, un portal local taiwanés, por parte de Yahoo, aprovechando el impulso para lanzar también su sitio de subastas. En aquel año, los anuncios televisivos llevaban la idea de la plataforma directamente a los hogares con el eslogan: "¡Todo es raro, todo se vende, nada es extraño!". [^2]
 
-Esa frase publicitaria suena a broma, pero daba en el clavo de la lógica comercial del portal: la plataforma primero aglutinaba la atención de la gente y luego hacía que noticias, publicidad, subastas y compras compartieran el mismo flujo de visitantes. La Agencia Central de Noticias (CNA) describía en 2023 el Super Mall como una combinación del flujo transaccional B2C con el tirón de clientes C2C, además de ofrecer herramientas para que los vendedores abrieran tienda. [^4] Esa descripción se acerca más al papel real de la plataforma que «Yahoo solo vende cosas»: simultáneamente establecía las reglas de la transacción y dejaba que otros hicieran negocio dentro.
+Aunque la frase sonaba a broma, en realidad describía la lógica comercial de un portal web: la plataforma primero reunía la atención de las personas y luego permitía que las noticias, la publicidad, las subastas y las compras compartieran ese mismo grupo de visitantes. Un informe de la agencia Central News Agency (CNA) en 2023 describió el Super Mall como una combinación del proceso de transacción B2C con el flujo de compradores C2C, proporcionando herramientas para que los vendedores abrieran sus tiendas. [^4] Esta descripción es más cercana al papel real de la plataforma que decir simplemente "Yahoo solo vende cosas": organizaba las reglas de transacción y, al mismo tiempo, permitía que otros hicieran negocios allí.
 
-📝 **Nota del curador:** Un portal no es «genial porque lo tiene todo», sino que ordena las pocas cosas que el usuario hace cada día en una secuencia que no requiere pensar.
+📝 **Nota del curador:** Un portal web no es "increíble porque tiene de todo", sino porque organiza las tareas diarias del usuario en una secuencia que no requiere pensar.
 
-## 2001, dos nombres se funden en un portal
+## 2001: Dos nombres se fusionan en un solo portal
 
-La cronología oficial de Yahoo marca 2001 como un hito clave: Yahoo Taiwán y el sitio Kimo se fusionaron y, en septiembre del mismo año, lanzaron Yahoo Kimo Subastas. [^1] La entrada al comercio electrónico en Taiwán dejó de ser solo ayudar a encontrar webs para pasar a emparejar compradores y vendedores.
+El cronograma oficial de Yahoo registra el año 2001 como un nodo clave: la fusión de Yahoo Taiwán con Kimo y el lanzamiento de Yahoo! Kimo Auctions en septiembre de ese mismo año. [^1] A partir de entonces, el portal de compras por internet en Taiwán no solo servía para encontrar sitios web, sino que empezó a conectar a compradores y vendedores.
 
-Lo especial de las subastas es que no consistían en meter productos en unos grandes almacenes en línea, sino en convertir la propia transacción en una función de la plataforma. La revista de Taiwan Sugar registra que los servicios de comercio electrónico de Yahoo! Kimo incluían centro comercial, subastas y Super Mall. La CNA, por su parte, señala que el Super Mall combinaba flujo transaccional B2C, tirón C2C y herramientas para vendedores. [^2] [^4] Esa combinación permitía a Yahoo! Kimo no solo vender su propia mercancía, sino obtener posición a partir de las transacciones, las tiendas y el tráfico.
+La particularidad de las subastas radicaba en que no consistían en colocar productos en un gran almacén en línea, sino en convertir la transacción misma en una función de la plataforma. _Taisugar Monthly_ registra que los servicios de comercio electrónico de Yahoo! Kimo incluían el centro comercial, las subastas y el Super Mall. Por su parte, CNA señaló que el Super Mall combinaba procesos de transacción B2C, el dinamismo de compra C2C y herramientas para vendedores. [^2] [^4] Esta combinación permitió que Yahoo! Kimo no solo vendiera sus propios productos, sino que también obtuviera una posición a través de las transacciones, los comercios y el tráfico.
 
-En 2003, la cronología oficial de Yahoo registra que los artículos en línea en subastas superaron el millón. En 2004, se lanzó Yahoo Kimo Conocimiento+. En 2007, Yahoo Kimo adquirió formalmente Wretch (無名小站). En 2008, se lanzó el Super Mall. [^1] Estos servicios parecen dispersos, pero juntos lograban una cosa: poner «buscar respuestas», «leer artículos», «escribir blog» y «comprar cosas» alrededor de una misma cuenta y marca.
+En 2003, el cronograma oficial de Yahoo registró más de un millón de artículos en subastas en línea. En 2004, se lanzó Yahoo! Kimo Knowledge+. En 2007, Yahoo adquirió oficialmente Wretch (無名小站). En 2008, se lanzó el Super Mall. [^1] Aunque estos servicios parecían dispersos, cumplían un objetivo común: situar "buscar respuestas", "leer artículos", "escribir blogs" y "comprar cosas" dentro de la misma cuenta y ecosistema de marca.
 
-📝 **Nota del curador:** La expansión de Yahoo! Kimo no fue solo añadir funciones, sino transformar «¿qué hago hoy en internet?» en «voy primero a Yahoo a ver».
+📝 **Nota del curador:** La expansión del territorio de Yahoo! Kimo no fue una simple adición de funciones, sino convertir el "qué voy a hacer hoy en internet" en un "primero entraré en Yahoo a ver qué hay".
 
-## El alto tráfico fue el foso más sólido
+## El alto tráfico fue alguna vez su foso más sólido
 
-Un artículo de 2015 de la revista de Taiwan Sugar repasa el desarrollo del comercio electrónico de Yahoo! Kimo, citando el centro comercial de 2004 y el Super Mall de 2009 como hitos importantes. El artículo describe cómo Yahoo! Kimo dirigía el tráfico del portal hacia las compras, conectando búsqueda, contenido y transacción. [^2]
+Un artículo de _Taisugar Monthly_ de 2015 analizó la evolución del comercio electrónico de Yahoo! Kimo, señalando el centro comercial de 2004 y el Super Mall de 2009 como hitos importantes. El texto describe cómo, en aquel entonces, Yahoo! Kimo dirigía el tráfico del portal hacia las compras, conectando la búsqueda, el contenido y las transacciones. [^2]
 
-El mismo artículo registra que Yahoo! Kimo hizo de la compra móvil su foco principal, con la app de subastas diseñada por el equipo taiwanés, integrando en el escenario móvil la publicación de productos, formas de pago, precios, reglas de envío y filtrado por valoraciones. [^2] Esos detalles muestran que la plataforma no se limitó a encoger la web de escritorio al móvil, sino que ajustó el camino que compradores y vendedores recorren para cerrar la transacción.
+El mismo artículo registra que Yahoo! Kimo apostó fuertemente por las compras móviles; su aplicación de subastas fue diseñada por un equipo taiwanés e integraba la publicación de productos, métodos de pago, precios, reglas de envío y filtros de valoración para su uso en dispositivos móviles. [^2] Estos detalles demuestran que la plataforma no solo redujo la versión de escritorio al móvil, sino que ajustó la ruta que compradores y vendedores debían seguir para completar una transacción.
 
-Cuando la revista de Taiwan Sugar 정리 (resumió) en 2015 la estrategia de compra móvil de Yahoo! Kimo, destacó específicamente pagos, logística, funciones para compradores y vendedores, publicación de productos y filtrado por valoraciones. Esos detalles aparentemente operativos son precisamente lo que decide si la plataforma convierte el tráfico en transacciones y si los comerciantes quieren quedarse. [^2] El reto de la plataforma, por tanto, no está solo en «tener o no tráfico», sino en si el tráfico permite completar transacciones con fluidez y retener a los comerciantes.
+Al organizar la estrategia de compras móviles de Yahoo! Kimo en 2015, _Taisugar Monthly_ destacó aspectos como el flujo de dinero, la logística, las funciones para compradores/vendedores, la publicación de productos y los filtros de valoración. Estos diseños, que parecen puramente operativos, son en realidad los detalles que determinan si una plataforma puede convertir el tráfico en transacciones. [^2] Por tanto, el desafío de la plataforma no era solo "tener tráfico", sino lograr que ese tráfico permitiera completar transacciones con éxito y que los comerciantes quisieran quedarse.
 
-Informes sectoriales recientes sitúan a Yahoo! Kimo en el punto de inflexión de la competencia del comercio electrónico en Taiwán: el grupo Uni-President no compró simplemente un sitio de compras, sino que intenta reconectar el comercio minorista offline, la logística y la plataforma online. [^8] Esa perspectiva nos recuerda que la escala de una plataforma no puede medirse solo por el tráfico web. Cuando el hábito de compra se mueve al móvil y la logística y los servicios de fidelización cobran importancia, el portal en sí deja de ser el todo.
+Los informes industriales recientes sitúan a Yahoo! Kimo en un punto de inflexión de la competencia del comercio electrónico en Taiwán: el Grupo Uni-President no compró simplemente un sitio de compras, sino que intentó reconectar el comercio minorista físico, la logística y la plataforma en línea. [^8] Este enfoque nos recuerda que la escala de una plataforma no puede medirse solo por su tráfico web. Cuando los hábitos de compra se trasladan al móvil y la logística y los servicios de membresía se vuelven cruciales, el portal en sí deja de serlo todo.
 
-## Una plataforma, en realidad tres capas de negocio
+## Una plataforma que, en realidad, son tres negocios distintos
 
-Reducir Yahoo! Kimo a «portal web» o «sitio de compras» hace perder su verdadera estructura. Según fuentes públicas, gestiona al menos tres trabajos a la vez: atraer gente con contenido y búsqueda, permitir transacciones entre particulares en subastas, y dar cabida a comerciantes con centro comercial, Super Mall y herramientas para abrir tienda. [^1] [^2] [^4]
+Definir a Yahoo! Kimo simplemente como un "portal" o un "sitio de compras" omitiría su verdadera estructura. Según los datos públicos, gestionaba al menos tres funciones simultáneamente: el contenido y la búsqueda para atraer personas, las subastas para permitir transacciones individuales, y el centro comercial con herramientas para comercios para permitir la actividad empresarial. [^1] [^2] [^4]
 
-| Capa de la plataforma          | Servicios concretos                                          | Problema principal que resuelve                                                                                                                            |
-| ------------------------------ | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Atención y portal              | Búsqueda, noticias, correo electrónico, Conocimiento+        | ¿Dónde empieza el usuario su actividad diaria en internet? [^1]                                                                                            |
-| Transacción entre particulares | Yahoo Kimo Subastas                                          | ¿Cómo publica un particular un artículo, encuentra comprador y reduce la incertidumbre del intercambio entre extraños mediante valoraciones y reglas? [^2] |
-| Gestión del comerciante        | Centro comercial, Super Mall, herramientas para abrir tienda | ¿Cómo obtiene el comerciante tráfico, expone productos y conecta pagos, logística y posventa a la plataforma? [^2] [^4]                                    |
+| Nivel de la plataforma | Servicio específico                                     | Problema principal que resuelve                                                                                                                         |
+| :--------------------- | :------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Atención y portal      | Búsqueda, noticias, correo electrónico, Knowledge+      | Dónde debe ir el usuario para comenzar su actividad diaria en internet. [^1]                                                                            |
+| Transacción individual | Yahoo! Kimo Auctions                                    | Cómo un individuo publica productos, encuentra compradores y reduce la incertidumbre de transacciones desconocidas mediante valoraciones y reglas. [^2] |
+| Gestión comercial      | Centro comercial, Super Mall, herramientas para tiendas | Cómo los comercios obtienen tráfico, muestran productos y conectan pagos, logística y posventa con la plataforma. [^2] [^4]                             |
 
-Esas tres capas son interdependientes, pero no son el mismo negocio. El portal necesita contenido y tráfico; las subastas necesitan multitud de compradores y vendedores; el centro comercial necesita que el comerciante confíe en que la plataforma traerá pedidos estables. Cuando esos servicios comparten marca, cuenta y tráfico, la integración es ventaja. Cuando cada servicio exige capacidades operativas distintas, la integración se vuelve coste. Por eso luego «enfocarse en servicios nucleares» no fue solo borrar ítems. [^4] [^6]
+Estos tres niveles dependen entre sí, pero no son el mismo tipo de negocio. El portal necesita contenido y tráfico; las subastas necesitan un gran volumen de compradores y vendedores; y el centro comercial debe hacer que los comerciantes crean que la plataforma puede aportar pedidos estables. Cuando estos servicios comparten marca, cuenta y tráfico, la integración se convierte en una ventaja. Pero cuando cada servicio requiere capacidades operativas distintas, la integración también se convierte en un coste. Esta es precisamente la razón por la cual "centrarse en los servicios principales" no fue solo una eliminación de elementos, sino una decisión estratégica. [^4] [^6]
 
-📝 **Nota del curador:** El verdadero activo del portal no es cuántos botones hay en la portada, sino si un mismo usuario puede moverse de forma natural entre contenido, preguntas y transacciones.
+📝 **Nota del curador:** El verdadero activo de un portal no es cuántos botones tiene su página de inicio, sino si un mismo usuario puede moverse con naturalidad entre el contenido, las preguntas y las transacciones.
 
-## Cuando «tenerlo todo» empieza a ser una carga
+## Cuando el "tener de todo" empezó a ser una carga
 
-El problema de Yahoo! Kimo no fue que un día se declarara fracasado. Storm Media reproduce el despacho de la CNA: en 2023 Yahoo! Kimo anunció el cese del Super Mall antes de fin de año, alegando ajuste de estrategia de comercio electrónico, integración de negocios y foco en servicios nucleares. Oficialmente se indicó que el futuro se centraría en el centro comercial y las subastas. [^4]
+El problema de Yahoo! Kimo no fue una declaración repentina de fracaso. Según reportó _The Reporter_ citando a CNA, en 2023 Yahoo! Kimo anunció que cerraría el Super Mall antes de fin de año para ajustar su estrategia de comercio electrónico, integrar negocios y centrarse en sus servicios principales. La empresa declaró entonces que se enfocaría más en el centro comercial y las subastas. [^4]
 
-Esa decisión parece una operación inversa a la filosofía del portal inicial. La era del portal requería juntar servicios; la madurez de la plataforma exige concentrar recursos en los pocos servicios que aún generan transacción y recurrencia. Cerrar el Super Mall no equivale a que Yahoo! Kimo desaparezca. Es reescribir la pregunta «¿cuántos negocios debe atender la plataforma?» por «¿en qué negocios merece la pena seguir invirtiendo?».
+Esta decisión es casi la operación inversa de la filosofía de los primeros portales web. En la era de los portales, era necesario agrupar todos los servicios; una vez madura la plataforma, hay que concentrar los recursos en unos pocos servicios que aún generen transacciones y visitas recurrentes. El cierre del Super Mall no significa la desaparición de Yahoo! Kimo, sino la reescritura de la pregunta "¿cuántos negocios debe atender la plataforma?" por "¿qué negocios merece la pena seguir financiando?".
 
-Otro ejemplo con más peso emocional es Conocimiento+. Un informe de 2021 registra que Yahoo Kimo Conocimiento+ pasó primero a modo solo lectura y luego cesó el servicio. Para muchos usuarios fue el lugar donde consultar dudas, resolver deberes y buscar guías de videojuegos. [^7] Al cerrar, dejó no solo un plazo para descargar datos, sino la memoria compartida de una generación de internautas sobre las «20 puntos por resolver».
+Otro ejemplo con mayor carga emocional fue Knowledge+. Informes de 2021 registraron que Yahoo! Kimo Knowledge+ pasó primero a modo de solo lectura y luego cesó su servicio. Para muchos usuarios, era el lugar para buscar información, resolver dudas académicas o encontrar guías de videojuegos. [^7] Al cerrar el servicio, no solo se perdió un plazo para descargar datos, sino también la memoria colectiva de una generación de internautas que acudía a las "20 respuestas" para resolver sus problemas.
 
-📝 **Nota del curador:** Lo más difícil de apagar en una plataforma no suele ser el servidor, sino la sensación de los usuarios de que siempre estará ahí.
+📝 **Nota del curador:** Lo más difícil de apagar en una plataforma no suele ser el servidor, sino la sensación temporal de los usuarios de que siempre estará ahí.
 
-## 2024, portal y comercio electrónico se separan
+## 2024: Separación entre el portal y el comercio electrónico
 
-En septiembre de 2024, Yahoo anunció oficialmente la finalización de la empresa conjunta de comercio electrónico en Taiwán con el grupo Uni-President. Uni-President posee el 80 %, Yahoo el 20 %, y el consejero delegado de Yahoo Taiwán y director general de Yahoo para Asia, Jerry Huang (黃吉樂), asume la dirección de la empresa conjunta. [^6] El comunicado oficial delimita claramente: noticias, bolsa y finanzas, deportes, motos y coches, y demás canales de contenido multimedia, servicios de producto y negocio publicitario no entran en esta operación y siguen perteneciendo al grupo Yahoo. [^6]
+En septiembre de 2024, Yahoo anunció la finalización de una empresa conjunta para los negocios de comercio electrónico en Taiwán con el Grupo Uni-President. Uni-President posee el 80% y Yahoo el 20%. La gestión de la nueva empresa estará a cargo de Huang Chi-le (黃吉樂), CEO de Yahoo Taiwán y Director General de Yahoo Asia. [^6] El anuncio oficial también aclaró que los canales de contenido mediático (noticias, finanzas, deportes, automoción), así como los servicios de productos y publicidad, no forman parte de esta transacción y permanecen bajo el Grupo Yahoo. [^6]
 
-Ese corte es importante. En 2001, la fusión puso portal, contenido y transacción bajo el mismo techo. En 2024, la operación entrega el negocio de comercio electrónico a un grupo local con recursos de retail, logística y marcas de vida, mientras el contenido multimedia y la publicidad se quedan en Yahoo. The Critical Review (關鍵評論網) sitúa esta inversión en la competencia de minoristas offline entrando online, señalando que Uni-President invirtió primero 25 millones de dólares, unos 780 millones de dólares taiwaneses, en el negocio de comercio electrónico de Yahoo Taiwán. [^8]
+Este deslinde es fundamental. En la fusión de 2001, la marca mantenía el portal, el contenido y las transacciones bajo un mismo techo. La transacción de 2024 entrega el negocio de comercio electrónico a un grupo local con recursos en retail, logística y marcas de consumo, mientras deja el contenido mediático y la publicidad en Yahoo. _The News Lens_ situó esta inversión en el contexto de la competencia de los minoristas físicos por entrar en el mundo digital, señalando que Uni-President invirtió inicialmente 25 millones de dólares (aproximadamente NT$780 millones) en el negocio de comercio electrónico de Yahoo Taiwán. [^8]
 
-El comunicado oficial de Yahoo también especifica que la empresa conjunta seguirá usando la marca de comercio electrónico de Yahoo Taiwán e integrará en la cooperación servicios de fidelización, economía de puntos, pagos electrónicos, retail y recursos logísticos. [^6] Esos son planes oficiales para la dirección futura, no resultados ya alcanzados. El artículo puede confirmar la estructura accionarial y el alcance de la cooperación, no profetizar que la integración vaya a tener éxito seguro.
+El comunicado oficial de Yahoo también especificó que la empresa conjunta entre Uni-President y Yahoo continuará utilizando la marca de comercio electrónico de Yahoo Taiwán, e integrará servicios de membresía, economía de puntos, pagos electrónicos, retail y recursos logísticos en su visión de colaboración. [^6] Estos son planes oficiales para el futuro, no resultados ya consolidados. Lo que el artículo puede confirmar es la estructura de propiedad y el alcance de la cooperación, no predecir un éxito inevitable de la integración.
 
-📝 **Nota del curador:** El Yahoo! Kimo de 2024 no entrega el portal, sino que confía la «transacción» a quien se parece más a un minorista. Su futuro, por tanto, no depende solo del tráfico, sino de si online y offline logran realmente conectarse.
+📝 **Nota del curador:** El Yahoo! Kimo de 2024 no está entregando su portal, sino que está entregando las "transacciones" a quienes se parecen más a un minorista. Su futuro dependerá no solo del tráfico, sino de si el mundo online y el offline pueden conectarse realmente.
 
-## Qué deja esta plataforma
+## ¿Qué deja esta plataforma?
 
-Según la cronología oficial de Yahoo, Yahoo! Kimo llegó a encadenar subastas, Conocimiento+, Wretch, Super Mall, Yahoo TV, app de noticias y servicios móviles en una misma historia. [^1] Según la revista de Taiwan Sugar y la CNA, también demostró cómo el comercio electrónico en Taiwán puede operar simultáneamente B2C, C2C y plataforma de apertura de tiendas. [^2] [^4]
+Según el cronograma oficial de Yahoo, Yahoo! Kimo integró en una misma historia las subastas, Knowledge+, Wretch, el Super Mall, Yahoo TV, la aplicación de noticias y los servicios móviles. [^1] Según _Taisugar Monthly_ y CNA, también demostró cómo el comercio electrónico en Taiwán puede gestionar simultáneamente modelos B2C, C2C y plataformas para comercios. [^2] [^4]
 
-Pero «dejar» no puede entenderse solo como lista de productos. Yahoo! Kimo deja una forma de ordenar la vida digital taiwanesa: primero entro al portal, luego busco; primero miro la portada, luego decido si leo noticias, envío correo, compro cosas o voy a Conocimiento+ a hacer una pregunta. Ese hábito de uso no durará para siempre, pero llegó a atar la memoria digital de toda una generación a una sola URL.
+Pero "dejar algo" no debe entenderse solo como una lista de productos. Lo que Yahoo! Kimo deja es una forma de organizar la vida digital en Taiwán: primero entrar al portal y buscar; primero mirar la página de inicio y luego decidir si leer noticias, enviar un correo, comprar algo o hacer una pregunta en Knowledge+. Este hábito de uso no durará para siempre, pero vinculó la memoria digital de toda una generación a una sola dirección URL.
 
-Un artículo de Storm Media que repasa cómo Yahoo fue superado por Google atribuye el éxito de Yahoo al modelo de portal y monetización publicitaria, y sitúa el posterior desacelerón en el contexto de decisiones de producto y adquisiciones. [^3] Esa valoración no debe tomarse como única respuesta. Nos recuerda que la historia de una plataforma no puede explicarse solo con «quién era más usable», sino también viendo cómo eligió su modelo de ingresos, los límites de sus servicios y el siguiente giro.
+Un artículo de _The Reporter_ que analiza cómo Google superó a Yahoo atribuye el éxito de este último al modelo de portal web y la monetización publicitaria, situando su posterior pérdida de impulso en el contexto de sus decisiones de producto y adquisiciones. [^3] Los comentarios de ese artículo no deben tomarse como la única respuesta; nos recuerdan que la historia de una plataforma no se explica solo por "quién es más útil", sino por cómo elige sus modelos de ingresos, sus límites de servicio y su próximo giro estratégico.
 
-Hoy, al volver a mirar Yahoo! Kimo, la descripción más precisa no es «ya pasó de moda» ni «sigue estando en todas partes». Lo más cercano a la realidad es: pasó de ser una marca que concentraba todas las entradas a ser una plataforma taiwanesa que debe calcular por separado contenido, publicidad y comercio electrónico. La fusión de 2001 convirtió dos nombres en un portal. La empresa conjunta de 2024 hace que los negocios dentro de ese portal se redistribuyan.
+Al observar hoy a Yahoo! Kimo, la descripción más precisa no es "ya pasó de moda" ni "sigue estando en todas partes". Es más bien: ha pasado de ser una marca que concentraba todos los puntos de entrada a convertirse en una plataforma digital taiwanesa donde el contenido, la publicidad y el comercio electrónico deben calcularse por separado. La fusión de 2001 convirtió dos nombres en un portal; la empresa conjunta de 2024 ha hecho que los negocios dentro de ese portal vuelvan a dividirse.
 
-**Yahoo! Kimo antes hacía que la gente volviera cada día porque «lo vendía todo»; ahora tiene que demostrar con lo que deja que sigue mereciendo ser abierto.**
+**Yahoo! Kimo solía atraer a la gente cada día con la promesa de "vender de todo"; ahora, debe demostrar que todavía merece ser abierto por lo que decide conservar.**
 
-## Una portada, tres negocios distintos
+## Una página de inicio, tres negocios diferentes
 
-| Periodo   | Servicios concretos que deja la plataforma                    | Qué hacen esos servicios                                                                                               |
-| --------- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| 1998–2001 | Versión en chino, correo electrónico, portal web, subastas    | Primero trae al usuario, luego engancha la transacción. [^1] [^2]                                                      |
-| 2003–2009 | Subastas, Conocimiento+, centro comercial, Super Mall         | De la transacción entre particulares se extiende a la tienda del comerciante y la compra empresarial. [^1] [^2] [^4]   |
-| 2023–2024 | Cese del Super Mall, empresa conjunta de comercio electrónico | Concentra recursos en centro comercial y subastas, e incorpora los recursos de retail de Uni-President. [^4] [^5] [^6] |
+| Periodo   | Servicios específicos dejados por la plataforma            | Función de estos servicios                                                                                                    |
+| :-------- | :--------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- |
+| 1998–2001 | Versión en chino, correo electrónico, portal web, subastas | Atraer al usuario primero y luego conectar con las transacciones. [^1] [^2]                                                   |
+| 2003–2009 | Subastas, Knowledge+, centro comercial, Super Mall         | Extenderse desde la transacción individual hacia la apertura de tiendas y compras corporativas. [^1] [^2] [^4]                |
+| 2023–2024 | Cierre del Super Mall, empresa conjunta de e-commerce      | Concentrar recursos en el centro comercial y las subastas, integrando los recursos de retail de Uni-President. [^4] [^5] [^6] |
 
-Esta tabla no dice que Yahoo! Kimo solo tenga tres fases, ni comprime la compleja historia corporativa en tres viñetas. Solo destaca tres «formas en que la plataforma y el usuario se encuentran»: primero crea hábito con la portada, luego amplía alcance con la transacción, finalmente recorta qué servicios merece la pena mantener.
+Esta tabla no pretende decir que Yahoo! Kimo solo tuvo tres etapas, ni reducir su compleja historia corporativa a tres cuadros. Solo selecciona tres momentos de "cómo la plataforma se encontró con el usuario": primero creando hábitos mediante la página de inicio, luego expandiendo el alcance mediante las transacciones, y finalmente redefiniendo qué servicios mantener.
 
-El usuario de la era del portal a menudo no necesita saber qué empresa de contenido o qué vendedor hay detrás. Basta con recordar ese portal. Para la plataforma, esa memoria vale mucho, porque un solo inicio de sesión trae múltiples conductas: leer, buscar, enviar correo, preguntar y comprar. [^1] [^2]
+En la era de los portales, el usuario a menudo no necesitaba saber qué empresa de contenido o qué vendedor había detrás; solo necesitaba recordar ese portal. Para una plataforma, este tipo de memoria es valiosa porque un solo inicio de sesión puede generar múltiples comportamientos: lectura, búsqueda, envío de correos, preguntas y compras. [^1] [^2]
 
-Pero esa misma integración trae riesgo. Cuando los distintos servicios crecen a distinta velocidad, la plataforma debe elegir entre «seguir manteniendo todos los servicios» y «concentrar recursos». El cierre del Super Mall en 2023 es una elección de concentración confirmada públicamente por Yahoo! Kimo. No anunció la salida de todo el comercio electrónico, sino que mantuvo centro comercial y subastas. [^4]
+Sin embargo, esta misma integración conlleva riesgos. Cuando los diferentes servicios crecen a ritmos distintos, la plataforma debe elegir entre "mantener todos los servicios" o "concentrar recursos". El cierre del Super Mall en 2023 fue una decisión de centralización confirmada públicamente por Yahoo! Kimo. No anunció su salida total del comercio electrónico, sino que dejó el centro comercial y las subastas. [^4]
 
-## Del anuncio de subastas a la pantalla móvil
+## De la publicidad en subastas a la pantalla móvil
 
-Los primeros anuncios de televisión de Yahoo! Kimo Subastas presentaban la transacción como algo en lo que cualquiera puede participar. La frase registrada por la revista de Taiwan Sugar —«¡Todo es raro, todo se vende, nada extraña!»— describe de forma muy directa la imaginación de una plataforma C2C: el producto no tiene que ser preseleccionado por unos grandes almacenes, el vendedor lo sube él mismo y el comprador juzga mediante búsqueda y valoraciones. [^2]
+Los primeros anuncios televisivos de Yahoo! Kimo Auctions presentaban la transacción como algo en lo que cualquiera podía participar. La frase registrada por _Taisugar Monthly_, "¡Todo es raro, todo se vende, nada es extraño!", también comunicaba de forma directa la idea de una plataforma C2C: los productos no tenían que ser seleccionados previamente por un gran almacén; el vendedor podía publicarlos y el comprador decidía mediante búsquedas y valoraciones. [^2]
 
-Los datos de 2015 muestran que Yahoo! Kimo puso la compra móvil en el centro de la estrategia y diseñó la app de subastas en torno a la publicación rápida del vendedor y el filtrado de pago y envío por parte del comprador. [^2] Es un giro fácil de pasar por alto: el móvil no solo cambió dónde lee la gente las noticias, también cambió cuándo un pequeño vendedor puede poner un artículo a la venta.
+Los datos de 2015 muestran que Yahoo! Kimo puso las compras móviles en el centro de su estrategia, diseñando la aplicación de subastas para que los vendedores pudieran publicar rápidamente y los compradores pudieran filtrar métodos de pago y envío. [^2] Este es un giro fácil de pasar por alto: el móvil no solo cambió dónde leen las noticias los usuarios, sino cuándo pueden los pequeños vendedores poner sus productos a la venta.
 
-La «localización» de la plataforma, por tanto, no solo está en el idioma de la portada. También está en los métodos de pago familiares para el usuario taiwanés, la recogida en supermercado, las valoraciones del vendedor y las opciones logísticas. Esos detalles de la vida diaria no necesitan convertirse en eslógan. Ellos mismos son donde la plataforma se engancha a lo cotidiano. [^2]
+La "localización" de la plataforma no se refleja solo en el idioma de la página de inicio. También se manifiesta en los métodos de pago familiares para el usuario taiwanés, la recogida en tiendas de conveniencia, las valoraciones de vendedores y las opciones logísticas. Estos detalles cotidianos no necesitan ser eslóganes; son, en sí mismos, los puntos donde la plataforma se conecta con la vida diaria. [^2]
 
-Al repasar la competencia global de Yahoo, Storm Media sitúa la clave del portal en contenido gratis y monetización publicitaria, y vincula los problemas posteriores a juicios de producto y adquisiciones. [^3] Esa es una visión sectorial, no la única explicación de toda la historia de Yahoo! Kimo en Taiwán. La historia de la filial taiwanesa incluye también al Kimo local, los usuarios de subastas, los preguntantes de Conocimiento+ y la posterior cooperación con el retail.
+Al revisar la competencia global de Yahoo, _The Reporter_ sitúa la clave de los portales en el contenido gratuito y la monetización publicitaria, vinculando los problemas posteriores de Yahoo con sus decisiones de producto y adquisiciones. [^3] Esta es una visión industrial, no la única explicación de la historia de Yahoo! Kimo en Taiwán. La historia de su división local incluye también al Kimo original, a los usuarios de subastas, a quienes preguntaban en Knowledge+ y la posterior colaboración con el sector retail.
 
-## Tras la empresa conjunta, ¿la marca sigue siendo la misma?
+## Tras la empresa conjunta, ¿sigue siendo la misma marca?
 
-La CNA informó en 2024 de la aprobación de la operación de concentración por la Comisión de Competencia Justa, registrando que Uni-President obtendría el 80 % del negocio de comercio electrónico de Yahoo Taiwán, manteniendo Yahoo el 20 %. Ambas partes planean, con una transacción global de unos 100 millones de dólares y posteriores inversiones operativas, continuar usando la marca de comercio electrónico de Yahoo Taiwán. [^5]
+Cuando la Comisión de Comercio Justo aprobó la fusión en 2024, CNA registró que Uni-President adquiriría el 80% de las acciones del negocio de comercio electrónico de Yahoo Taiwán, mientras que Yahoo conservaría el 20%. Ambas partes planean continuar con la marca de comercio electrónico de Yahoo Taiwán mediante una transacción global de aproximadamente 100 millones de dólares y posteriores inversiones operativas. [^5]
 
-El comunicado oficial de Yahoo del mismo día precisa que Uni-President posee el 80 % de la empresa conjunta de comercio electrónico, Yahoo el 20 %, y que Jerry Huang (黃吉樂), consejero delegado de Yahoo Taiwán y director general de Yahoo para Asia, asume la dirección de la empresa conjunta. Noticias, bolsa y finanzas, deportes, motos y coches, y demás contenido y negocio publicitario no entran en la operación. [^6]
+Un comunicado de Yahoo del mismo día aclaró que Uni-President posee el 80% de la empresa conjunta de e-commerce y Yahoo el 20%, con Huang Chi-le como CEO. Los negocios de contenido (noticias, finanzas, deportes, automoción) y publicidad no forman parte de esta sociedad. [^6]
 
-Las dos fuentes tienen ángulos distintos: la CNA trata la operación de concentración y el trasfondo de la transacción; Yahoo oficial trata la arquitectura de cooperación y su propia planificación. Juntas permiten ver que no es un simple «Yahoo comprado por alguien», sino que el negocio de comercio electrónico, el contenido multimedia y el negocio publicitario se separan en lógicas organizativas distintas.
+Los dos informes tienen ángulos distintos: CNA trata sobre el proceso de fusión y el contexto de la transacción; Yahoo trata sobre la estructura de cooperación y su propia planificación. Al poner ambos juntos, se observa que esto no es simplemente "quién compró a Yahoo", sino una división de los negocios de e-commerce, contenido mediático y publicidad en diferentes lógicas organizativas.
 
-The Critical Review, en un informe de principios de 2024, sitúa la inversión de Uni-President en la competencia de minoristas offline entrando online, señalando que la primera fase fue de 25 millones de dólares, unos 780 millones de dólares taiwaneses. [^8] Esas cifras de fases distintas no deben mezclarse como una sola transacción. Lo que se puede confirmar es que el próximo capítulo de Yahoo! Kimo ya no es solo empresas de internet compitiendo entre sí, sino que los grupos de retail también están reordenando las entradas online.
+_The News Lens_, en un informe de principios de 2024, situó la inversión de Uni-President en la competencia de los minoristas físicos por entrar en el entorno digital, señalando que la primera fase de inversión fue de 25 millones de dólares (aprox. NT$780 millones). [^8] Estas cifras de distintas fases no deben confundirse como una única transacción. Lo que es seguro es que el siguiente capítulo de Yahoo! Kimo ya no trata solo de la competencia entre empresas de internet, sino de cómo los grupos de retail también están reorganizando sus propios portales en línea.
 
-## Fuentes y licencias de las imágenes
+## Fuentes de imágenes y licencias
 
-Las imágenes proceden todas de las páginas de archivo de Wikimedia Commons, no son redibujadas ni generadas por IA. Ambas páginas de archivo las marcan como «logotipos de texto de dominio público por no alcanzar el umbral de originalidad»; eso no equivale a renunciar a marcas registradas, identificación de marca u otras restricciones legales, por lo que este artículo usa las imágenes solo como ilustración editorial para identificación histórica y de la plataforma, sin implicar respaldo oficial de Yahoo. [^9] [^10]
+Las imágenes provienen de las páginas de archivo de Wikimedia Commons, no han sido redibujadas ni generadas por IA. Ambas páginas de archivos están marcadas como "logotipos de texto en dominio público que no alcanzan el umbral de originalidad de derechos de autor"; esto no significa la renuncia a marcas registradas, identidad de marca u otras restricciones legales. Por lo tanto, este artículo utiliza las imágenes solo como ilustraciones editoriales para fines históricos e identificación de la plataforma, sin implicar un respaldo oficial de Yahoo. [^9] [^10]
 
 ## Referencias
 
-[^1]: [Cronología de Yahoo｜Blog oficial de Yahoo](https://promo.campaign.yahoo.com.tw/corpblog/history.php) — Informe de Yahoo News
+[^1]: [Cronograma de Yahoo｜Blog oficial de Yahoo](https://promo.campaign.yahoo.com.tw/corpblog/history.php) — Reportaje de noticias de Yahoo
 
-[^2]: [Reportaje de portada — La diversión de la compra móvil: presentación de plataformas conocidas (2) Yahoo Kimo sostiene la compra online con alto tráfico｜Comunicación de Taiwan Sugar](https://www.taisugar.com.tw/Monthly/CPN.aspx?ms=1401&p=13385615&s=13385623) — Material de la web oficial de Taiwan Sugar
+[^2]: [Historia de portada—Compras móviles con diversión: Introducción a plataformas conocidas (2) Yahoo! Kimo sostiene las compras online gracias al alto tráfico｜Comunicación Taisugar](https://www.taisugar.com.tw/Monthly/CPN.aspx?ms=1401&p=13385615&s=13385623) — Datos del sitio oficial de Taisugar
 
-[^3]: [Yahoo Kimo fue el número uno mundial, ¿por qué lo superó Google? Expertos revelan 3 claves fatales｜Storm Media](https://www.storm.mg/lifestyle/4782350) — Artículo de Storm Media
+[^3]: [Yahoo! Kimo fue el número uno en el mundo, ¿por qué Google lo superó? Expertos revelan 3 claves fatales｜The Reporter](https://www.storm.mg/lifestyle/4782350) — Artículo especial de The Reporter
 
-[^4]: [Yahoo Kimo ajusta estrategia de comercio electrónico: Super Mall cierra a fin de año｜CNA](https://www.cna.com.tw/news/afe/202307040216.aspx) — Despacho de la Agencia Central de Noticias
+[^4]: [Yahoo! Kimo ajusta su estrategia de e-commerce; el Super Mall cierra a fin de año｜CNA](https://www.cna.com.tw/news/afe/202307040216.aspx) — Reportaje de CNA
 
-[^5]: [Operación de concentración de Yahoo Kimo aprobada: Uni-President: marca Yahoo de comercio electrónico seguirá usándose｜CNA](https://www.cna.com.tw/news/afe/202407170364.aspx) — Despacho de la Agencia Central de Noticias
+[^5]: [Aprobada la fusión de Yahoo! Kimo; Uni-President: Se mantendrá la marca de comercio electrónico de Yahoo｜CNA](https://www.cna.com.tw/news/afe/202407170364.aspx) — Reportaje de CNA
 
-[^6]: [Yahoo y Uni-President completan empresa conjunta de comercio electrónico en Taiwán, profundizan despliegue de economía digital｜Blog oficial de Yahoo](https://promo.campaign.yahoo.com.tw/corpblog/article.php?u=3ac34fa8-785a-4f40-9ec9-44efece80c1a) — Informe de Yahoo News
+[^6]: [Yahoo y el Grupo Uni-President completan la empresa conjunta de comercio electrónico en Taiwán, profundizando su despliegue en la economía digital｜Blog oficial de Yahoo](https://promo.campaign.yahoo.com.tw/corpblog/article.php?u=3ac34fa8-785a-4f40-9ec9-44efece80c1a) — Reportaje de noticias de Yahoo
 
-[^7]: [¡Ni 20 puntos lo resuelven! «Yahoo Kimo Conocimiento+» anuncia cierre; internautas lloran: lágrimas de una era｜Storm Media](https://www.storm.mg/article/3587910) — Artículo de Storm Media
+[^7]: [¡Ni con 20 puntos se resuelve! "Yahoo! Kimo Knowledge+" anuncia su cierre; los internautas lloran: es el fin de una era｜The Reporter](https://www.storm.mg/article/3587910) — Artículo especial de The Reporter
 
-[^8]: [Bomba en el comercio electrónico: Uni-President anuncia inversión de 780 millones TWD en Yahoo Taiwán, ¿qué ambición hay detrás?｜The Critical Review](https://www.thenewslens.com/article/198585) — Véase el enlace original para datos complementarios
+[^8]: [Bomba en el e-commerce: Uni-President anuncia inversión de NT$780 millones en Yahoo Taiwán, ¿cuál es su ambición?｜The News Lens](https://www.thenewslens.com/article/198585) — Ver detalles adicionales en el contenido del enlace original
 
-[^9]: [File:Yahoo! Kimo logo 2019.png｜Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Kimo_logo_2019.png) — Véase el enlace original para datos complementarios
+[^9]: [File:Yahoo! Kimo logo 2019.png｜Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Kimo_logo_2019.png) — Ver detalles adicionales en el contenido del enlace original
 
-[^10]: [File:Yahoo! Mail Logo (1997-2009).svg｜Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Mail_Logo_%281997-2009%29.svg) — Véase el enlace original para datos complementarios
+[^10]: [File:Yahoo! Mail Logo (1997-2009).svg｜Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yahoo!_Mail_Logo_%281997-2009%29.svg) — Ver detalles adicionales en el contenido del enlace original

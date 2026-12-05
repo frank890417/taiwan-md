@@ -1,24 +1,28 @@
 ---
-title: 'サンセット・ローラーコースター：一枚のPhoto Booth背景写真からCoachellaへ、台北の夕陽を英語で歌った14年'
-description: '2010年、19歳の学生がMacのPhoto Boothで「Sunset Rollercoaster」のプリセットをMySpaceのプロフィール画像に選んだ。14年後、このバンドはコーチェラ・フェスティバルが創設されて20年以上で初めて大舞台に招待された台湾のバンドとなった。全英語、亜熱帯シティ・ポップ、音楽産業の体制に頼らず、彼らは一枚の何気なく撮ったローラーコースターのシルエットで、台湾が世界に最も聴かれる形を実現した。'
+title: 'Sunset Rollercoaster：Photo Boothの背景写真一枚からコーチェラへ、全編英語で台北の夕陽を歌い続けた14年'
+description: '19歳の学生がMacのPhoto Boothで何気なく「Sunset Rollercoaster」のデフォルト背景をMySpaceのプロフィール画像に選んだのは、2010年の台北だった。バンドは2011年に1stアルバムをリリースした直後に解散し、2015年にボーカルが1300度の近視で徴兵免除となったことをきっかけに再結成。「My Jinji」がSpotifyで1億回再生を突破。14年後、業界の体制に頼らず、全編英語で亜熱帯の台北を歌うこのインディーズバンドがコーチェラ・フェスティバルのステージに立ち、20年以上ぶりに招待された台湾のバンドとなった。韓国のHyukohとのコラボレーション作『AAA』は第36回金曲賞で9部門にノミネートされ、3冠を獲得した。'
 date: 2026-05-23
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '獨立與搖滾'
 tags:
   [
-    'インディーバンド',
-    'city-pop',
+    'インディーズバンド',
+    'シティ・ポップ',
     '国際ツアー',
-    '金曲獎',
-    'coachella',
-    'hyukoh',
+    '金曲賞',
+    'コーチェラ',
+    'ヒュコ',
     '台北',
   ]
-readingTime: '12min'
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: true
+image: '/article-images/music/sunset-rollercoaster-live-2018.webp'
+imageCredit: '大梦谭 (damengtan) / Wikimedia Commons'
+imageLicense: 'CC BY 2.5'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%90%BD%E6%97%A5%E9%A3%9E%E8%BD%A6%EF%BC%81_(1).jpg'
+readingTime: '12min'
 sporeLinks:
   - id: 101
     platform: 'threads'
@@ -31,14 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-05-28T05:08:34+08:00'
-image: '/article-images/music/sunset-rollercoaster-live-2018.webp'
-imageCredit: '大梦谭 (damengtan) / Wikimedia Commons'
-imageLicense: 'CC BY 2.5'
-imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%90%BD%E6%97%A5%E9%A3%9E%E8%BD%A6%EF%BC%81_(1).jpg'
+translatedAt: '2026-12-05T13:26:01.597382+00:00'
 ---
 
 # サンセット・ローラーコースター：一枚のPhoto Booth背景写真からCoachellaへ、台北の夕陽を英語で歌った14年

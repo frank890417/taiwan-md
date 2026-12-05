@@ -1,20 +1,20 @@
 ---
-title: 'Sensibilidad taiwanesa: ¿hace falta el «me gusta» coreano para decir que nuestras casas antiguas son hermosas?'
-description: 'En 2008, Tainan lanzó el movimiento «Vitalidad de las Casas Antiguas» y volvió a mirar sus propias casas antiguas, once años antes de que los coreanos bautizaran las calles de Taiwán como «대만감성». Cuando la moda estalló en 2024 con el K-pop, seguimos usando el marco oficial de «exportación cultural», como si esa primera mirada solo contara tras un «me gusta» coreano.'
+title: "Sensibilidad taiwanesa: ¿necesitamos que los coreanos nos den un 'like' para atrevernos a decir que nuestras casas antiguas son hermosas?"
+description: 'Para los jóvenes coreanos, el término «estética taiwanesa» (대만감성) se refiere a las flores de hierro en las ventanas, los suelos de terrazo y los callejones llenos de motocicletas; es decir, aquello que los taiwaneses consideran viejo y desean demoler. Sin embargo, en Tainan ya se lanzaba la iniciativa «Renacimiento de las casas antiguas» en 2008 para revalorizar estas viviendas, y el proyecto Old House Face ya había capturado miles de fotos de flores de hierro en 2013, mucho antes de que este término apareciera en Corea hacia 2019. En coreano, «gamseong» (감성) se refiere a la capacidad de ser conmovido, donde el sujeto es quien siente; si las personas han quedado cautivadas por Taiwán, ¿por qué tienen que ser primero los coreanos?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Sensibilidad taiwanesa',
-    '대만감성',
-    'Corea del Sur',
-    'Estética',
-    'Paisaje urbano',
-    'Rejas de hierro ornamentales',
-    'Rostro de Casas Antiguas',
-    'Vitalidad de las Casas Antiguas',
-    'Renovación urbana',
-    'Wang Tsung-wei',
+    'sensibilidad taiwanesa',
+    'estética taiwanesa',
+    'Corea',
+    'estética',
+    'paisaje urbano',
+    'flores de hierro',
+    'Old House Face',
+    'Renacimiento de las casas antiguas',
+    'regeneración urbana',
+    'Wang Cong-wei',
   ]
 subcategory: '區域特色'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:50:03.759047+00:00'
+translatedAt: '2026-12-05T13:25:54.971807+00:00'
 ---
 
 # Sensibilidad taiwanesa: ¿necesitamos que los coreanos le den «me gusta» primero para atrevernos a decir que nuestras casas antiguas son hermosas?

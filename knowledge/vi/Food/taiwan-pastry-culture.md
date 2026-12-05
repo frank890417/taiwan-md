@@ -1,6 +1,6 @@
 ---
 title: 'Văn hóa bánh kẹo Đài Loan'
-description: 'Từ bánh Phượng Nhãn của Ngọc Trân Trai (Lộc Cảng) năm 1877 đến bánh lòng đỏ trứng đất đỏ của Trần Diệu Huấn bán hết trong chưa đầy 30 giây, câu chuyện về các tầng lớp văn hóa bánh kẹo Đài Loan suốt 150 năm.'
+description: 'Năm 1877, tiệm Ngọc Trân Trai tại Lộc Cảng đã mở cửa vào thời Quang Tự nhà Thanh, với công thức bánh Phượng Nhãn được truyền thừa qua năm thế hệ suốt 148 năm. Từ việc sư phụ A Minh ở Thần Cương cải tiến bánh mạch nha thành bánh Thái Dương, đến việc tiệm Nhất Phúc Đường thời Nhật thuộc thu nhỏ bánh dứa thành dạng khối vuông; từ việc Bảo Tuyền ở Phong Nguyên phát minh ra bánh trứng muối, cho đến cách Wei Re Shan Qiu thúc đẩy mô hình canh tác liên kết trên 270 héc-ta với dứa đất; từ kỹ nghệ ngàn lớp dùng lớp vỏ dầu bao bọc lớp vỏ bơ giúp dòng bánh lưu tâm (liu xin su) và bánh Hán Gelato đạt doanh số 400.000 chiếc mỗi ngày, cho đến món bánh trứng muối hồng thổ được nhà vô địch bánh mì thế giới mở bán chưa đầy 30 giây đã cháy hàng. Trong suốt 150 năm qua, dù diện mạo đã thay đổi vô số lần, nhưng tầng lớp hương vị của nhân bánh về cơ bản vẫn không đổi.'
 date: 2026-05-03
 category: 'Food'
 tags:
@@ -8,11 +8,11 @@ tags:
     'bánh kẹo',
     'bánh Hán',
     'bánh dứa',
-    'bánh lòng đỏ trứng',
-    'bánh thái dương',
+    'bánh trứng muối',
+    'bánh Thái Dương',
     'Trung thu',
     'quà lưu niệm',
-    'vỏ bánh ngậy',
+    'vỏ bánh ngàn lớp',
     'văn hóa ẩm thực',
   ]
 subcategory: '烘焙與甜點'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-11T08:04:50+08:00'
+translatedAt: '2026-12-05T14:10:42.238039+00:00'
 ---
 
 # Văn hóa bánh kẹo Đài Loan

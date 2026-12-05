@@ -1,17 +1,23 @@
 ---
-title: 'Dan Dan Burger: Semangkuk Mie dan Merek Cepat Saji yang Tak Pernah Bergerak ke Utara'
-description: 'Dimulai dari gerai di Qianjin, Kaohsiung pada tahun 1984, Dan Dan Burger menyajikan burger, ayam goreng, kentang goreng, mie, sup daging tanpa lemak, dan bubur nasi dalam satu menu. Merek ini secara historis terkonsentrasi di Kaohsiung, Tainan, dan Pingtung, yang juga membentuk cara pembaca memahami distribusinya di wilayah selatan. Data publik dapat menjelaskan asal usul dan hidangan, tetapi tidak ada jawaban resmi tunggal mengenai alasan mengapa merek ini tidak berekspansi ke utara.'
+title: 'Dandan Burger: Sebuah Mangkuk Mie Sua, dan Sebuah Merek Fast Food yang Tidak Pernah Bergerak ke Utara'
+description: 'Pada tahun 1984, Dandan Burger membuka toko pertamanya di Jalan Qixian Kedua, Distrik Qianjin, Kaohsiung, tahun yang sama McDonald''s masuk ke Taiwan. Selama empat puluh tahun, menunya menyediakan sekaligus burger, ayam goreng, kentang goreng, mie sua, bubur daging, dan nasi ketan, dengan cabang yang lama berkonsentrasi di Kaohsiung, Tainan, dan Pingtung. Pada tahun 2008 ada 38 cabang, awal tahun 2019 ada 43 cabang, masing-masing jumlah memiliki tanggal tercatat, dan pertanyaan "mengapa tidak ke utara" hingga kini tidak memiliki jawaban resmi. Di sini kami menulis dengan jelas alamat, menu, dan tahun yang dapat diverifikasi, serta membiarkan jawaban yang tidak ditemukan tetap di tempatnya.'
 date: 2026-08-22
 category: 'Food'
 tags:
-  ['Dan Dan Burger', 'Kaohsiung', 'Cepat Saji Selatan', 'Mie', 'Kuliner Taiwan']
+  [
+    'Dandan Burger',
+    'Kaohsiung',
+    'Fast Food Selatan',
+    'Mie Sua',
+    'Jajanan Taiwan',
+  ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-22
 lastHumanReview: false
 image: '/article-images/food/kaohsiung-city-sunset.webp'
-imageAlt: 'Matahari terbenam di pusat kota dan pelabuhan Kaohsiung'
+imageAlt: 'Matahari terbenam di pusat kota Kaohsiung dan pelabuhannya'
 imageCredit: 'Heeheemalu / Wikimedia Commons'
 readingTime: 9
 rationale:
@@ -23,10 +29,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Sunset_over_the_city_centre_of_Kaohsiung,_Taiwan.jpg'
 translatedFrom: 'Food/丹丹漢堡.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:74f73b542d15e4ba'
 sourceBodyHash: 'sha256:c5e18daca97dc004'
-translatedAt: '2026-09-25T04:57:28+08:00'
+translatedAt: '2026-12-05T13:19:33.822418+00:00'
 ---
 
 # Dan Dan Burger: Semangkuk Mie dan Merek Cepat Saji yang Tak Pernah Bergerak ke Utara

@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T21:23:26+08:00",
-    "zhCommitHead": "02d8a2d86d",
-    "totalZh": 1206,
+    "lastUpdated": "2026-12-05T23:36:09+08:00",
+    "zhCommitHead": "83d29f59d1",
+    "totalZh": 1210,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1206,
-        "fresh": 1168,
-        "stale": 6,
+        "total_zh": 1210,
+        "fresh": 1167,
+        "stale": 7,
         "metadata_stale": 27,
-        "missing": 5,
+        "missing": 9,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1206,
-        "fresh": 1172,
-        "stale": 2,
-        "metadata_stale": 27,
-        "missing": 5,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1206,
-        "fresh": 1166,
-        "stale": 8,
-        "metadata_stale": 27,
-        "missing": 5,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1206,
-        "fresh": 1166,
-        "stale": 10,
-        "metadata_stale": 25,
-        "missing": 5,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1206,
-        "fresh": 1167,
-        "stale": 6,
-        "metadata_stale": 28,
-        "missing": 5,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1206,
-        "fresh": 1165,
-        "stale": 14,
-        "metadata_stale": 22,
-        "missing": 5,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1206,
-        "fresh": 1167,
-        "stale": 8,
-        "metadata_stale": 26,
-        "missing": 5,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1206,
+        "total_zh": 1210,
         "fresh": 1171,
         "stale": 4,
         "metadata_stale": 26,
-        "missing": 5,
+        "missing": 9,
+        "orphan": 0
+      },
+      "ko": {
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 9,
+        "metadata_stale": 28,
+        "missing": 9,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 11,
+        "metadata_stale": 26,
+        "missing": 9,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1210,
+        "fresh": 1166,
+        "stale": 7,
+        "metadata_stale": 28,
+        "missing": 9,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1210,
+        "fresh": 1164,
+        "stale": 15,
+        "metadata_stale": 22,
+        "missing": 9,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1210,
+        "fresh": 1165,
+        "stale": 10,
+        "metadata_stale": 26,
+        "missing": 9,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1210,
+        "fresh": 1171,
+        "stale": 5,
+        "metadata_stale": 25,
+        "missing": 9,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1206,
-        "fresh": 1155,
-        "stale": 21,
-        "metadata_stale": 25,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1150,
+        "stale": 23,
+        "metadata_stale": 28,
+        "missing": 9,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1206,
-        "fresh": 1170,
-        "stale": 8,
-        "metadata_stale": 23,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1166,
+        "stale": 10,
+        "metadata_stale": 25,
+        "missing": 9,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1206,
+        "total_zh": 1210,
         "fresh": 1174,
-        "stale": 4,
-        "metadata_stale": 23,
-        "missing": 5,
+        "stale": 5,
+        "metadata_stale": 22,
+        "missing": 9,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1206,
-        "fresh": 1124,
-        "stale": 27,
-        "metadata_stale": 50,
-        "missing": 5,
+        "total_zh": 1210,
+        "fresh": 1121,
+        "stale": 29,
+        "metadata_stale": 51,
+        "missing": 9,
         "orphan": 0
       }
     },
@@ -1292,8 +1292,8 @@
           "sourceContentHash": "sha256:5ffbb5b925e1997f",
           "sourceBodyHash": "sha256:cda00c8983ea5b23",
           "translatedAt": "2026-12-05T12:36:17.719336+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "0f3f1653",
+          "translationLastModified": "2026-12-05T22:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 101719,
@@ -3764,20 +3764,18 @@
         "ru": {
           "path": "ru/Music/little-tigers-taiwan-boy-band.md",
           "translatedFrom": "Music/小虎隊.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:3550fb52e312828d",
           "sourceBodyHash": "sha256:4cfd214b3bc19b4d",
-          "translatedAt": "2026-09-10T07:58:54+08:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translatedAt": "2026-12-05T13:23:41.623616+00:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 57704,
+          "bytes": 58192,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Music/little-tigers-taiwan-boy-band.md",
@@ -5092,20 +5090,18 @@
         "fr": {
           "path": "fr/Music/chthonic.md",
           "translatedFrom": "Music/閃靈.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5359669ce8",
           "sourceContentHash": "sha256:428539ef61aee065",
           "sourceBodyHash": "sha256:ca8382bb6533d023",
-          "translatedAt": "2026-09-09T21:26:51+08:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translatedAt": "2026-12-05T14:23:54.579650+00:00",
+          "translationLastCommit": "d6ac7fd8",
+          "translationLastModified": "2026-12-05T23:02:19+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 35286,
+          "bytes": 35442,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Music/chthonic.md",
@@ -5114,8 +5110,8 @@
           "sourceContentHash": "sha256:428539ef61aee065",
           "sourceBodyHash": "sha256:ca8382bb6533d023",
           "translatedAt": "2026-12-05T12:58:50.249911+00:00",
-          "translationLastCommit": "c4e0c00d",
-          "translationLastModified": "2026-12-05T14:43:10+08:00",
+          "translationLastCommit": "f56aa99c",
+          "translationLastModified": "2026-12-05T21:24:22+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 39850,
@@ -5142,20 +5138,18 @@
         "pt": {
           "path": "pt/Music/chthonic.md",
           "translatedFrom": "Music/閃靈.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "5359669ce8",
           "sourceContentHash": "sha256:428539ef61aee065",
           "sourceBodyHash": "sha256:ca8382bb6533d023",
-          "translatedAt": "2026-09-09T19:34:16+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translatedAt": "2026-12-05T14:18:53.902420+00:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 31927,
+          "bytes": 32103,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Music/chthonic.md",
@@ -5840,38 +5834,34 @@
         "en": {
           "path": "en/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-21T20:49:49.470764+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translatedAt": "2026-12-05T14:50:33.744863+00:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 44494,
+          "bytes": 44825,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-05-28T05:08:34+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translatedAt": "2026-12-05T13:26:01.597382+00:00",
+          "translationLastCommit": "17b17f4d",
+          "translationLastModified": "2026-12-05T22:00:29+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 53857,
+          "bytes": 54153,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Music/sunset-rollercoaster.md",
@@ -5912,20 +5902,18 @@
         "fr": {
           "path": "fr/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-21T21:54:26.254195+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translatedAt": "2026-12-05T14:05:16.905788+00:00",
+          "translationLastCommit": "d6ac7fd8",
+          "translationLastModified": "2026-12-05T23:02:19+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 49058,
+          "bytes": 49478,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Music/sunset-rollercoaster.md",
@@ -5948,38 +5936,34 @@
         "id": {
           "path": "id/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-22T18:33:34.500683+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translatedAt": "2026-12-05T14:24:20.653145+00:00",
+          "translationLastCommit": "4b580091",
+          "translationLastModified": "2026-12-05T23:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 46474,
+          "bytes": 46830,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-24T04:37:48.064395+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translatedAt": "2026-12-05T14:08:34.942395+00:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 46334,
+          "bytes": 46723,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Music/sunset-rollercoaster.md",
@@ -6002,20 +5986,18 @@
         "ar": {
           "path": "ar/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-07-30T22:54:35+08:00",
+          "translatedAt": "2026-12-05T14:09:06.574128+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 57589,
+          "bytes": 58057,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Music/sunset-rollercoaster.md",
@@ -7240,8 +7222,8 @@
           "sourceContentHash": "sha256:f9e17206eee03c4e",
           "sourceBodyHash": "sha256:b2179659aae39566",
           "translatedAt": "2026-12-05T12:36:33.431850+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 71145,
@@ -10108,56 +10090,50 @@
         "en": {
           "path": "en/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T06:32:52.728537+00:00",
-          "translationLastCommit": "7815c472",
-          "translationLastModified": "2026-11-19T15:31:23+08:00",
+          "translatedAt": "2026-12-05T14:01:39.160478+00:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 59339,
+          "bytes": 59750,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T06:13:49.950693+00:00",
-          "translationLastCommit": "725b20c2",
-          "translationLastModified": "2026-11-19T15:03:37+08:00",
+          "translatedAt": "2026-12-05T14:50:47.375585+00:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 68030,
+          "bytes": 68668,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T04:35:57.218746+00:00",
-          "translationLastCommit": "f9b336ee",
-          "translationLastModified": "2026-11-19T13:07:17+08:00",
+          "translatedAt": "2026-12-05T13:25:41.064808+00:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 54411,
+          "bytes": 54869,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwan-uniform-invoice.md",
@@ -10184,8 +10160,8 @@
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
           "translatedAt": "2026-12-05T12:23:46.240013+00:00",
-          "translationLastCommit": "8873332e",
-          "translationLastModified": "2026-11-19T11:49:42+08:00",
+          "translationLastCommit": "03ceb1e2",
+          "translationLastModified": "2026-12-05T21:23:27+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 67594,
@@ -10296,20 +10272,18 @@
         "de": {
           "path": "de/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T09:52:46.465933+00:00",
+          "translatedAt": "2026-12-05T14:19:51.672864+00:00",
           "translationLastCommit": "ded35bca",
           "translationLastModified": "2026-11-19T19:23:55+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 68478,
+          "bytes": 68894,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -23954,20 +23928,18 @@
         "en": {
           "path": "en/Economy/yahoo-kimo-taiwan.md",
           "translatedFrom": "Economy/Yahoo-kimo.md",
-          "sourceCommitSha": "77e6f2321",
-          "sourceContentHash": "sha256:7df2ff2e71f9fe3f",
-          "sourceBodyHash": "sha256:854e7c117a8a7154",
-          "translatedAt": "2026-09-11T12:15:06+08:00",
-          "translationLastCommit": "038a01dd",
-          "translationLastModified": "2026-09-11T12:32:47+08:00",
+          "sourceCommitSha": "1955c074c9",
+          "sourceContentHash": "sha256:bfe2de7b51151cc7",
+          "sourceBodyHash": "sha256:5858aa8df9b036bf",
+          "translatedAt": "2026-12-05T21:24:41+08:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 22751,
+          "bytes": 23113,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+24 -14"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/yahoo-kimo-taiwan.md",
@@ -23992,8 +23964,8 @@
           "sourceContentHash": "sha256:bfe2de7b51151cc7",
           "sourceBodyHash": "sha256:5858aa8df9b036bf",
           "translatedAt": "2026-12-05T18:59:18+08:00",
-          "translationLastCommit": "980b98da",
-          "translationLastModified": "2026-09-13T01:59:35+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 25533,
@@ -24004,38 +23976,34 @@
         "es": {
           "path": "es/Economy/yahoo-kimo-taiwan.md",
           "translatedFrom": "Economy/Yahoo-kimo.md",
-          "sourceCommitSha": "77e6f2321",
-          "sourceContentHash": "sha256:7df2ff2e71f9fe3f",
-          "sourceBodyHash": "sha256:854e7c117a8a7154",
-          "translatedAt": "2026-09-19T11:59:04+08:00",
+          "sourceCommitSha": "1955c074c9",
+          "sourceContentHash": "sha256:bfe2de7b51151cc7",
+          "sourceBodyHash": "sha256:5858aa8df9b036bf",
+          "translatedAt": "2026-12-05T21:24:44+08:00",
           "translationLastCommit": "e95a1b46",
           "translationLastModified": "2026-09-19T14:32:17+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 24938,
+          "bytes": 26376,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+24 -14"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/yahoo-kimo-taiwan.md",
           "translatedFrom": "Economy/Yahoo-kimo.md",
-          "sourceCommitSha": "77e6f2321",
-          "sourceContentHash": "sha256:7df2ff2e71f9fe3f",
-          "sourceBodyHash": "sha256:854e7c117a8a7154",
-          "translatedAt": "2026-09-19T11:59:05+08:00",
-          "translationLastCommit": "ea71e4b7",
-          "translationLastModified": "2026-09-19T14:24:12+08:00",
+          "sourceCommitSha": "1955c074c9",
+          "sourceContentHash": "sha256:bfe2de7b51151cc7",
+          "sourceBodyHash": "sha256:5858aa8df9b036bf",
+          "translatedAt": "2026-12-05T21:24:46+08:00",
+          "translationLastCommit": "d6ac7fd8",
+          "translationLastModified": "2026-12-05T23:02:19+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 25650,
+          "bytes": 26674,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+24 -14"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Economy/yahoo-kimo-taiwan.md",
@@ -24044,8 +24012,8 @@
           "sourceContentHash": "sha256:bfe2de7b51151cc7",
           "sourceBodyHash": "sha256:5858aa8df9b036bf",
           "translatedAt": "2026-12-05T18:59:22+08:00",
-          "translationLastCommit": "8d58e5e1",
-          "translationLastModified": "2026-09-19T14:56:45+08:00",
+          "translationLastCommit": "f56aa99c",
+          "translationLastModified": "2026-12-05T21:24:22+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 31462,
@@ -24072,20 +24040,18 @@
         "pt": {
           "path": "pt/Economy/yahoo-kimo-taiwan.md",
           "translatedFrom": "Economy/Yahoo-kimo.md",
-          "sourceCommitSha": "77e6f2321",
-          "sourceContentHash": "sha256:7df2ff2e71f9fe3f",
-          "sourceBodyHash": "sha256:854e7c117a8a7154",
-          "translatedAt": "2026-09-12T11:18:08+08:00",
-          "translationLastCommit": "9eaeef5d",
-          "translationLastModified": "2026-09-12T19:01:44+08:00",
+          "sourceCommitSha": "1955c074c9",
+          "sourceContentHash": "sha256:bfe2de7b51151cc7",
+          "sourceBodyHash": "sha256:5858aa8df9b036bf",
+          "translatedAt": "2026-12-05T18:59:25+08:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 23606,
+          "bytes": 21852,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+24 -14"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/yahoo-kimo-taiwan.md",
@@ -27630,20 +27596,18 @@
         "en": {
           "path": "en/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-06T21:52:13.720747+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translatedAt": "2026-12-05T13:25:07.019420+00:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 84902,
+          "bytes": 85172,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/tasa-taiwan-space-agency.md",
@@ -27712,56 +27676,50 @@
         "vi": {
           "path": "vi/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-19T08:43:50.015635+00:00",
+          "translatedAt": "2026-12-05T15:06:18.072505+00:00",
           "translationLastCommit": "bd42cf9c",
           "translationLastModified": "2026-11-22T08:54:34+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 102264,
+          "bytes": 102533,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-19T04:20:08.529876+00:00",
-          "translationLastCommit": "c1c009f2",
-          "translationLastModified": "2026-11-19T13:08:35+08:00",
+          "translatedAt": "2026-12-05T14:08:21.699582+00:00",
+          "translationLastCommit": "4b580091",
+          "translationLastModified": "2026-12-05T23:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 87373,
+          "bytes": 87754,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-19T06:19:35.281339+00:00",
-          "translationLastCommit": "71e2d497",
-          "translationLastModified": "2026-11-19T16:02:57+08:00",
+          "translatedAt": "2026-12-05T13:28:07.176920+00:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 88689,
+          "bytes": 88972,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/tasa-taiwan-space-agency.md",
@@ -27818,20 +27776,18 @@
         "de": {
           "path": "de/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-19T09:29:30.314956+00:00",
+          "translatedAt": "2026-12-05T14:09:21.328914+00:00",
           "translationLastCommit": "d7b64ea4",
           "translationLastModified": "2026-11-19T17:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 90118,
+          "bytes": 90535,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -31360,20 +31316,18 @@
         "vi": {
           "path": "vi/Technology/taiwan-gaming-industry.md",
           "translatedFrom": "Technology/台灣遊戲產業與數位娛樂.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "b3d91b836c",
           "sourceContentHash": "sha256:d2d08f4f883aa3cc",
           "sourceBodyHash": "sha256:6159201bd426eed7",
-          "translatedAt": "2026-10-02T19:39:47.443759+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translatedAt": "2026-12-05T14:46:06.990705+00:00",
+          "translationLastCommit": "6f7761ad",
+          "translationLastModified": "2026-12-05T23:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 14897,
+          "bytes": 15721,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/taiwan-gaming-industry.md",
@@ -40030,11 +39984,11 @@
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
           "translatedAt": "2026-12-05T12:19:52.011449+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "17b17f4d",
+          "translationLastModified": "2026-12-05T22:00:29+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 77843,
+          "bytes": 77849,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -40078,11 +40032,11 @@
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
           "translatedAt": "2026-12-05T11:52:57.254708+00:00",
-          "translationLastCommit": "8873332e",
-          "translationLastModified": "2026-11-19T11:49:42+08:00",
+          "translationLastCommit": "03ceb1e2",
+          "translationLastModified": "2026-12-05T21:23:27+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 76588,
+          "bytes": 76594,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -40138,20 +40092,18 @@
         "hi": {
           "path": "hi/Art/taiwanese-cinema.md",
           "translatedFrom": "Art/台灣電影.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
-          "translatedAt": "2026-11-03T22:34:32.992361+00:00",
+          "translatedAt": "2026-12-05T14:08:51.390351+00:00",
           "translationLastCommit": "2077c41c",
           "translationLastModified": "2026-11-19T01:18:05+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 143402,
+          "bytes": 143813,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Art/taiwanese-cinema.md",
@@ -44764,20 +44716,18 @@
         "id": {
           "path": "id/Art/yeh-ting-hao.md",
           "translatedFrom": "Art/葉廷皓.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:a5453a6f1dbec222",
           "sourceBodyHash": "sha256:8bfc60cfb32ca5a1",
-          "translatedAt": "2026-09-26T12:31:50.815393+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translatedAt": "2026-12-05T14:10:56.440008+00:00",
+          "translationLastCommit": "4b580091",
+          "translationLastModified": "2026-12-05T23:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 56532,
+          "bytes": 58587,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Art/yeh-ting-hao.md",
@@ -48154,20 +48104,18 @@
         "es": {
           "path": "es/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "9be0c5314",
+          "sourceCommitSha": "5359669ce8",
           "sourceContentHash": "sha256:af80f0616e9c061e",
           "sourceBodyHash": "sha256:a2382584d5d27df7",
-          "translatedAt": "2026-10-15T19:26:28.090782+00:00",
+          "translatedAt": "2026-12-05T14:10:12.314962+00:00",
           "translationLastCommit": "1fa5dfee",
           "translationLastModified": "2026-10-16T04:23:45+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 30623,
+          "bytes": 30859,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Art/taiwanese-architecture.md",
@@ -50958,8 +50906,8 @@
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
           "translatedAt": "2026-12-05T12:38:25.918777+00:00",
-          "translationLastCommit": "e09a882c",
-          "translationLastModified": "2026-11-07T07:47:05+08:00",
+          "translationLastCommit": "17b17f4d",
+          "translationLastModified": "2026-12-05T22:00:29+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 81687,
@@ -51060,38 +51008,34 @@
         "pt": {
           "path": "pt/Lifestyle/taiwan-queuing-culture.md",
           "translatedFrom": "Lifestyle/排隊.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
-          "translatedAt": "2026-11-07T02:32:25.777717+00:00",
+          "translatedAt": "2026-12-05T15:09:50.548608+00:00",
           "translationLastCommit": "a5db3329",
           "translationLastModified": "2026-11-07T12:06:42+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 69852,
+          "bytes": 70325,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Lifestyle/taiwan-queuing-culture.md",
           "translatedFrom": "Lifestyle/排隊.md",
-          "sourceCommitSha": "67c4c72fc4",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:4be9409cec6c3551",
           "sourceBodyHash": "sha256:34547022abab25ff",
-          "translatedAt": "2026-11-20T14:09:43.284101+00:00",
+          "translatedAt": "2026-12-05T14:19:07.131258+00:00",
           "translationLastCommit": "58fdf308",
           "translationLastModified": "2026-11-21T00:47:36+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 146633,
+          "bytes": 147813,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/taiwan-queuing-culture.md",
@@ -57810,20 +57754,18 @@
         "de": {
           "path": "de/Lifestyle/taiwan-bus-system.md",
           "translatedFrom": "Lifestyle/台灣的公車系統.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:7d3802fe03c60e03",
           "sourceBodyHash": "sha256:24a950fc8509e96a",
-          "translatedAt": "2026-10-14T00:03:43.324603+00:00",
+          "translatedAt": "2026-12-05T14:49:43.329939+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 39,
-          "bytes": 64639,
+          "bytes": 64967,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -58146,20 +58088,18 @@
         "id": {
           "path": "id/Lifestyle/taiwan-street-trees.md",
           "translatedFrom": "Lifestyle/台灣行道樹.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:7bab938a85015557",
           "sourceBodyHash": "sha256:800ceb548d451acd",
-          "translatedAt": "2026-09-26T05:40:26.285983+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translatedAt": "2026-12-05T13:26:22.590668+00:00",
+          "translationLastCommit": "4b580091",
+          "translationLastModified": "2026-12-05T23:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 98127,
+          "bytes": 104686,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-street-trees.md",
@@ -64286,11 +64226,11 @@
           "sourceContentHash": "sha256:8fda552b52db75a7",
           "sourceBodyHash": "sha256:670589f45a540af9",
           "translatedAt": "2026-12-05T12:19:11.316118+00:00",
-          "translationLastCommit": "dceed115",
-          "translationLastModified": "2026-11-17T10:12:23+08:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 100080,
+          "bytes": 100082,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -64512,6 +64452,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/台灣民主實驗室.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:6ceb4537a3a1b038",
+        "bodyHash": "sha256:1552e5d243b14d6d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -71231,10 +71217,10 @@
     },
     "Society/婦女新知.md": {
       "zh": {
-        "lastCommit": "6b051e31",
-        "lastModified": "2026-08-18T19:05:01+08:00",
-        "contentHash": "sha256:32dfc005e4785017",
-        "bodyHash": "sha256:fc834459f5ff6d06"
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
+        "contentHash": "sha256:b4d65d3b7386f104",
+        "bodyHash": "sha256:3588c948bde865fe"
       },
       "translations": {
         "en": {
@@ -71250,8 +71236,10 @@
           "footnoteDefs": 10,
           "bytes": 21952,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ja": {
           "path": "ja/Society/awakening-foundation.md",
@@ -71266,8 +71254,10 @@
           "footnoteDefs": 10,
           "bytes": 24839,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ko": {
           "path": "ko/Society/awakening-foundation.md",
@@ -71282,8 +71272,10 @@
           "footnoteDefs": 10,
           "bytes": 22154,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "es": {
           "path": "es/Society/awakening-foundation.md",
@@ -71298,8 +71290,10 @@
           "footnoteDefs": 10,
           "bytes": 25552,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "fr": {
           "path": "fr/Society/awakening-foundation.md",
@@ -71314,8 +71308,10 @@
           "footnoteDefs": 10,
           "bytes": 26376,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "vi": {
           "path": "vi/Society/awakening-foundation.md",
@@ -71330,8 +71326,10 @@
           "footnoteDefs": 10,
           "bytes": 29432,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "id": {
           "path": "id/Society/awakening-foundation.md",
@@ -71346,8 +71344,10 @@
           "footnoteDefs": 10,
           "bytes": 20896,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "pt": {
           "path": "pt/Society/awakening-foundation.md",
@@ -71362,8 +71362,10 @@
           "footnoteDefs": 10,
           "bytes": 23032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "hi": {
           "path": "hi/Society/awakening-foundation.md",
@@ -71378,8 +71380,10 @@
           "footnoteDefs": 10,
           "bytes": 49701,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ar": {
           "path": "ar/Society/awakening-foundation.md",
@@ -71394,8 +71398,10 @@
           "footnoteDefs": 10,
           "bytes": 30360,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "ru": {
           "path": "ru/Society/awakening-foundation.md",
@@ -71410,8 +71416,10 @@
           "footnoteDefs": 10,
           "bytes": 38312,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         },
         "de": {
           "path": "de/Society/awakening-foundation.md",
@@ -71426,8 +71434,10 @@
           "footnoteDefs": 10,
           "bytes": 23841,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -2"
         }
       }
     },
@@ -72486,20 +72496,18 @@
         "ko": {
           "path": "ko/Society/medical-care-act.md",
           "translatedFrom": "Society/醫療法.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:e8a58b1a136736d4",
-          "sourceBodyHash": "sha256:ea66b01e071e78a8",
-          "translatedAt": "2026-11-19T04:05:32.080891+00:00",
-          "translationLastCommit": "f9b336ee",
-          "translationLastModified": "2026-11-19T13:07:17+08:00",
+          "sourceCommitSha": "f968b88fb5",
+          "sourceContentHash": "sha256:65167019e1cc608b",
+          "sourceBodyHash": "sha256:3559546ba11e55b0",
+          "translatedAt": "2026-12-05T14:51:01.462425+00:00",
+          "translationLastCommit": "83d29f59",
+          "translationLastModified": "2026-12-05T23:35:49+08:00",
           "inferred": false,
           "footnoteDefs": 62,
-          "bytes": 88529,
+          "bytes": 92307,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/medical-care-act.md",
@@ -75691,12 +75699,12 @@
           "sourceCommitSha": "b1a5fea0",
           "sourceContentHash": "sha256:f622a7c42dce34d6",
           "sourceBodyHash": "sha256:2558980b3f59cb6f",
-          "translatedAt": "2026-09-23T07:28:04+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translatedAt": "2026-12-05T20:44:18+08:00",
+          "translationLastCommit": "25d0f973",
+          "translationLastModified": "2026-12-05T20:44:37+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 26784,
+          "bytes": 25964,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -77730,20 +77738,18 @@
         "de": {
           "path": "de/Society/benzopyrene-food-safety-incident.md",
           "translatedFrom": "Society/苯駢芘食安事件.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:036e3f58784db1c4",
+          "sourceCommitSha": "63a5d7b598",
+          "sourceContentHash": "sha256:da39db3f5bf79f35",
           "sourceBodyHash": "sha256:03c7ddf0f1c105ec",
-          "translatedAt": "2026-09-26T12:47:01.002921+00:00",
+          "translatedAt": "2026-12-05T13:47:15.115684+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 74,
-          "bytes": 108559,
+          "bytes": 111569,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -78330,8 +78336,8 @@
           "sourceContentHash": "sha256:670bf6306d125685",
           "sourceBodyHash": "sha256:58df60a34bbdc3ea",
           "translatedAt": "2026-12-05T13:01:42.145259+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 93369,
@@ -80778,6 +80784,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/台灣的事實查核生態.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:59ac9b88fba11ba7",
+        "bodyHash": "sha256:fee35c3e948e958c"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -86280,6 +86332,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/台灣的企鵝.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:185ab3b992900167",
+        "bodyHash": "sha256:aed9c312bdc8464d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -94571,8 +94669,8 @@
     },
     "Nature/台灣步道文化與公民守護.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:d52ac46a55e0087a",
         "bodyHash": "sha256:7ff26ffe138f6405"
       },
@@ -94590,8 +94688,10 @@
           "footnoteDefs": 16,
           "bytes": 21986,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Nature/trail-culture-and-civic-stewardship.md",
@@ -94606,8 +94706,10 @@
           "footnoteDefs": 16,
           "bytes": 23365,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Nature/trail-culture-and-civic-stewardship.md",
@@ -94622,8 +94724,10 @@
           "footnoteDefs": 16,
           "bytes": 21780,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Nature/trail-culture-and-civic-stewardship.md",
@@ -94638,8 +94742,10 @@
           "footnoteDefs": 16,
           "bytes": 25587,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Nature/trail-culture-and-civic-stewardship.md",
@@ -94654,8 +94760,10 @@
           "footnoteDefs": 16,
           "bytes": 26129,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Nature/trail-culture-and-civic-stewardship.md",
@@ -94670,8 +94778,10 @@
           "footnoteDefs": 16,
           "bytes": 28360,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Nature/trail-culture-and-civic-stewardship.md",
@@ -94686,8 +94796,10 @@
           "footnoteDefs": 16,
           "bytes": 21578,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Nature/trail-culture-and-civic-stewardship.md",
@@ -94702,8 +94814,10 @@
           "footnoteDefs": 16,
           "bytes": 23886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Nature/trail-culture-and-civic-stewardship.md",
@@ -94718,8 +94832,10 @@
           "footnoteDefs": 16,
           "bytes": 51347,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Nature/trail-culture-and-civic-stewardship.md",
@@ -94734,8 +94850,10 @@
           "footnoteDefs": 16,
           "bytes": 32119,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Nature/trail-culture-and-civic-stewardship.md",
@@ -94750,8 +94868,10 @@
           "footnoteDefs": 16,
           "bytes": 36429,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Nature/trail-culture-and-civic-stewardship.md",
@@ -94766,8 +94886,10 @@
           "footnoteDefs": 16,
           "bytes": 23934,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -95177,8 +95299,8 @@
     },
     "Nature/台灣山椒魚.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:f7dcaba73d149276",
         "bodyHash": "sha256:af337db2aac9897d"
       },
@@ -95196,8 +95318,10 @@
           "footnoteDefs": 20,
           "bytes": 24110,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Nature/formosan-salamander.md",
@@ -95212,8 +95336,10 @@
           "footnoteDefs": 20,
           "bytes": 25758,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Nature/formosan-salamander.md",
@@ -95228,8 +95354,10 @@
           "footnoteDefs": 20,
           "bytes": 24802,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Nature/formosan-salamander.md",
@@ -95244,8 +95372,10 @@
           "footnoteDefs": 20,
           "bytes": 28995,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Nature/formosan-salamander.md",
@@ -95260,8 +95390,10 @@
           "footnoteDefs": 20,
           "bytes": 28439,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Nature/formosan-salamander.md",
@@ -95276,8 +95408,10 @@
           "footnoteDefs": 20,
           "bytes": 30663,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Nature/formosan-salamander.md",
@@ -95292,8 +95426,10 @@
           "footnoteDefs": 20,
           "bytes": 25651,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Nature/formosan-salamander.md",
@@ -95308,8 +95444,10 @@
           "footnoteDefs": 20,
           "bytes": 27429,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Nature/formosan-salamander.md",
@@ -95324,8 +95462,10 @@
           "footnoteDefs": 20,
           "bytes": 54329,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Nature/formosan-salamander.md",
@@ -95340,8 +95480,10 @@
           "footnoteDefs": 20,
           "bytes": 34040,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Nature/formosan-salamander.md",
@@ -95356,8 +95498,10 @@
           "footnoteDefs": 20,
           "bytes": 43101,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Nature/formosan-salamander.md",
@@ -95372,8 +95516,10 @@
           "footnoteDefs": 20,
           "bytes": 28869,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -98438,20 +98584,18 @@
         "ja": {
           "path": "ja/Nature/biodiversity.md",
           "translatedFrom": "Nature/生態多樣性.md",
-          "sourceCommitSha": "825528805",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:af5bd3cc5a11c549",
           "sourceBodyHash": "sha256:7b55c8bf8318f623",
-          "translatedAt": "2026-10-02T01:04:14.605391+00:00",
-          "translationLastCommit": "5662fa47",
-          "translationLastModified": "2026-10-10T23:40:42+08:00",
+          "translatedAt": "2026-12-05T14:20:13.972883+00:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 12534,
+          "bytes": 13100,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Nature/biodiversity.md",
@@ -108520,20 +108664,18 @@
         "ru": {
           "path": "ru/People/che-yu-wu.md",
           "translatedFrom": "People/吳哲宇.md",
-          "sourceCommitSha": "22108ed2",
+          "sourceCommitSha": "2bed706fb1",
           "sourceContentHash": "sha256:0e292f506d0cb8f2",
           "sourceBodyHash": "sha256:d5006d749a563353",
-          "translatedAt": "2026-09-10T12:00:00+08:00",
-          "translationLastCommit": "80bf9131",
-          "translationLastModified": "2026-11-16T20:26:30+08:00",
+          "translatedAt": "2026-12-05T13:47:00.888370+00:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 99501,
+          "bytes": 88437,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/che-yu-wu.md",
@@ -108961,8 +109103,8 @@
     },
     "People/呱吉.md": {
       "zh": {
-        "lastCommit": "67c4c72f",
-        "lastModified": "2026-11-04T08:34:43+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:14b3fdc10f7aebe5",
         "bodyHash": "sha256:c809a24a3b6ba0e4"
       },
@@ -108980,8 +109122,10 @@
           "footnoteDefs": 12,
           "bytes": 22396,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ja": {
           "path": "ja/People/froggy-chiu.md",
@@ -108996,8 +109140,10 @@
           "footnoteDefs": 12,
           "bytes": 23162,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ko": {
           "path": "ko/People/froggy-chiu.md",
@@ -109012,8 +109158,10 @@
           "footnoteDefs": 12,
           "bytes": 24589,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "es": {
           "path": "es/People/froggy-chiu.md",
@@ -109028,8 +109176,10 @@
           "footnoteDefs": 12,
           "bytes": 25974,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "fr": {
           "path": "fr/People/froggy-chiu.md",
@@ -109044,8 +109194,10 @@
           "footnoteDefs": 12,
           "bytes": 26903,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "vi": {
           "path": "vi/People/froggy-chiu.md",
@@ -109060,8 +109212,10 @@
           "footnoteDefs": 12,
           "bytes": 28319,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "id": {
           "path": "id/People/froggy-chiu.md",
@@ -109076,8 +109230,10 @@
           "footnoteDefs": 12,
           "bytes": 25318,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "pt": {
           "path": "pt/People/froggy-chiu.md",
@@ -109092,8 +109248,10 @@
           "footnoteDefs": 12,
           "bytes": 22481,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "hi": {
           "path": "hi/People/froggy-chiu.md",
@@ -109108,8 +109266,10 @@
           "footnoteDefs": 12,
           "bytes": 51501,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ar": {
           "path": "ar/People/froggy-chiu.md",
@@ -109124,8 +109284,10 @@
           "footnoteDefs": 12,
           "bytes": 31167,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ru": {
           "path": "ru/People/froggy-chiu.md",
@@ -109140,8 +109302,10 @@
           "footnoteDefs": 12,
           "bytes": 37029,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "de": {
           "path": "de/People/froggy-chiu.md",
@@ -109156,8 +109320,10 @@
           "footnoteDefs": 12,
           "bytes": 25005,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         }
       }
     },
@@ -111220,20 +111386,18 @@
         "ja": {
           "path": "ja/People/cang-lan-ge-doctor.md",
           "translatedFrom": "People/蒼藍鴿.md",
-          "sourceCommitSha": "eaf22e5cf8",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:1a1a9598d9221fe9",
           "sourceBodyHash": "sha256:74a863b5d0baa755",
-          "translatedAt": "2026-11-25T06:50:43.351053+00:00",
-          "translationLastCommit": "59467495",
-          "translationLastModified": "2026-11-25T15:40:41+08:00",
+          "translatedAt": "2026-12-05T14:02:53.129510+00:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 34569,
+          "bytes": 34506,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/cang-lan-ge-doctor.md",
@@ -116558,11 +116722,11 @@
           "sourceContentHash": "sha256:c2aa8f15ab2b1700",
           "sourceBodyHash": "sha256:7119ad62eb825546",
           "translatedAt": "2026-12-05T11:53:59.613275+00:00",
-          "translationLastCommit": "28cc80b3",
-          "translationLastModified": "2026-12-03T03:03:04+08:00",
+          "translationLastCommit": "f56aa99c",
+          "translationLastModified": "2026-12-05T21:24:22+08:00",
           "inferred": false,
           "footnoteDefs": 92,
-          "bytes": 86792,
+          "bytes": 86806,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -120630,8 +120794,8 @@
           "sourceContentHash": "sha256:e43b16ae63cbdb17",
           "sourceBodyHash": "sha256:1cde30bd00a46d49",
           "translatedAt": "2026-12-05T12:59:02.838789+00:00",
-          "translationLastCommit": "77d3d190",
-          "translationLastModified": "2026-11-27T09:03:48+08:00",
+          "translationLastCommit": "99bb6f4b",
+          "translationLastModified": "2026-12-05T21:25:25+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 34593,
@@ -136822,56 +136986,50 @@
         "ko": {
           "path": "ko/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:13:26.081804+00:00",
-          "translationLastCommit": "d5e0dd82",
-          "translationLastModified": "2026-11-27T09:02:23+08:00",
+          "translatedAt": "2026-12-05T14:42:07.481133+00:00",
+          "translationLastCommit": "83d29f59",
+          "translationLastModified": "2026-12-05T23:35:49+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 35358,
+          "bytes": 35507,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:13:50.334959+00:00",
+          "translatedAt": "2026-12-05T14:04:14.843098+00:00",
           "translationLastCommit": "f3fb0167",
           "translationLastModified": "2026-11-27T09:03:31+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 35812,
+          "bytes": 35777,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:22:47.570041+00:00",
-          "translationLastCommit": "bd586951",
-          "translationLastModified": "2026-11-27T09:03:15+08:00",
+          "translatedAt": "2026-12-05T14:10:26.708871+00:00",
+          "translationLastCommit": "d6ac7fd8",
+          "translationLastModified": "2026-12-05T23:02:19+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 37232,
+          "bytes": 37291,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/red-shin-minecraft-youtuber.md",
@@ -152402,20 +152560,18 @@
         "ja": {
           "path": "ja/People/li-mei-shu.md",
           "translatedFrom": "People/李梅樹.md",
-          "sourceCommitSha": "f75a0392a4",
+          "sourceCommitSha": "4cc4218b72",
           "sourceContentHash": "sha256:7bf4114050e0bd18",
           "sourceBodyHash": "sha256:56cd3707ce723649",
-          "translatedAt": "2026-11-24T04:45:02.499598+00:00",
-          "translationLastCommit": "d176143c",
-          "translationLastModified": "2026-11-24T14:04:00+08:00",
+          "translatedAt": "2026-12-05T14:41:52.394766+00:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 11275,
+          "bytes": 11407,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/li-mei-shu.md",
@@ -152626,20 +152782,18 @@
         "ko": {
           "path": "ko/People/tieniu-jie-ge.md",
           "translatedFrom": "People/鐵牛杰哥.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "4412b8d6bf",
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
-          "translatedAt": "2026-11-19T04:57:49.417822+00:00",
-          "translationLastCommit": "f9b336ee",
-          "translationLastModified": "2026-11-19T13:07:17+08:00",
+          "translatedAt": "2026-12-05T14:10:00.560341+00:00",
+          "translationLastCommit": "83d29f59",
+          "translationLastModified": "2026-12-05T23:35:49+08:00",
           "inferred": false,
           "footnoteDefs": 44,
-          "bytes": 54641,
+          "bytes": 54813,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/tieniu-jie-ge.md",
@@ -152702,8 +152856,8 @@
           "sourceContentHash": "sha256:015dd447dc8ae669",
           "sourceBodyHash": "sha256:9ab8023205bdc033",
           "translatedAt": "2026-12-05T12:33:39.150739+00:00",
-          "translationLastCommit": "4bfe2c55",
-          "translationLastModified": "2026-11-20T08:09:19+08:00",
+          "translationLastCommit": "99bb6f4b",
+          "translationLastModified": "2026-12-05T21:25:25+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 53108,
@@ -159476,20 +159630,18 @@
         "ru": {
           "path": "ru/People/hung-hsing-fu.md",
           "translatedFrom": "People/洪醒夫.md",
-          "sourceCommitSha": "6e8928c624",
+          "sourceCommitSha": "5359669ce8",
           "sourceContentHash": "sha256:7a0754dc62002a77",
           "sourceBodyHash": "sha256:f80ea3550618f493",
-          "translatedAt": "2026-12-02T17:29:23.938633+00:00",
-          "translationLastCommit": "64fa8957",
-          "translationLastModified": "2026-12-03T02:17:19+08:00",
+          "translatedAt": "2026-12-05T13:25:08.279014+00:00",
+          "translationLastCommit": "55e84eb9",
+          "translationLastModified": "2026-12-05T22:00:08+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 47148,
+          "bytes": 46720,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/hung-hsing-fu.md",
@@ -168460,20 +168612,18 @@
         "ja": {
           "path": "ja/Food/taiwan-rice-cuisine-culture.md",
           "translatedFrom": "Food/台灣米食文化.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
-          "translatedAt": "2026-09-25T12:01:27+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translatedAt": "2026-12-05T14:09:45.814369+00:00",
+          "translationLastCommit": "5d5e6670",
+          "translationLastModified": "2026-12-05T23:35:25+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16370,
+          "bytes": 16942,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/taiwan-rice-cuisine-culture.md",
@@ -168496,20 +168646,18 @@
         "es": {
           "path": "es/Food/taiwan-rice-cuisine-culture.md",
           "translatedFrom": "Food/台灣米食文化.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
-          "translatedAt": "2026-09-22T08:09:28+08:00",
+          "translatedAt": "2026-12-05T14:42:29.556532+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16965,
+          "bytes": 17581,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/taiwan-rice-cuisine-culture.md",
@@ -168550,38 +168698,34 @@
         "id": {
           "path": "id/Food/taiwan-rice-cuisine-culture.md",
           "translatedFrom": "Food/台灣米食文化.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
-          "translatedAt": "2026-09-23T11:48:22+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translatedAt": "2026-12-05T14:46:28.518810+00:00",
+          "translationLastCommit": "4b580091",
+          "translationLastModified": "2026-12-05T23:35:05+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 14778,
+          "bytes": 15431,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Food/taiwan-rice-cuisine-culture.md",
           "translatedFrom": "Food/台灣米食文化.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f6d049f619",
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
-          "translatedAt": "2026-09-23T22:11:58+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translatedAt": "2026-12-05T14:46:49.938943+00:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16186,
+          "bytes": 16868,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Food/taiwan-rice-cuisine-culture.md",
@@ -168590,8 +168734,8 @@
           "sourceContentHash": "sha256:d06ea631387761c6",
           "sourceBodyHash": "sha256:1e5405f424ed35fc",
           "translatedAt": "2026-12-05T13:22:07.797576+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "0f3f1653",
+          "translationLastModified": "2026-12-05T22:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 33174,
@@ -169676,20 +169820,18 @@
         "en": {
           "path": "en/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-24T02:40:21.617224+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translatedAt": "2026-12-05T14:09:34.079685+00:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 58860,
+          "bytes": 59017,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/taiwan-breakfast-culture.md",
@@ -169710,20 +169852,18 @@
         "ko": {
           "path": "ko/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-24T00:03:11.084053+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translatedAt": "2026-12-05T14:03:25.481185+00:00",
+          "translationLastCommit": "83d29f59",
+          "translationLastModified": "2026-12-05T23:35:49+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 63704,
+          "bytes": 63945,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Food/taiwan-breakfast-culture.md",
@@ -169732,8 +169872,8 @@
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
           "translatedAt": "2026-12-05T11:50:56.727566+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "b2100387",
+          "translationLastModified": "2026-12-05T21:34:23+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 68787,
@@ -169744,38 +169884,34 @@
         "fr": {
           "path": "fr/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-25T16:11:38.058351+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translatedAt": "2026-12-05T13:26:09.648953+00:00",
+          "translationLastCommit": "d6ac7fd8",
+          "translationLastModified": "2026-12-05T23:02:19+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 68265,
+          "bytes": 68445,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-09T15:01:50+08:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translatedAt": "2026-12-05T13:26:56.355113+00:00",
+          "translationLastCommit": "6f7761ad",
+          "translationLastModified": "2026-12-05T23:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 70481,
+          "bytes": 70666,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/taiwan-breakfast-culture.md",
@@ -169846,20 +169982,18 @@
         "ru": {
           "path": "ru/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-21T10:03:55.234007+00:00",
+          "translatedAt": "2026-12-05T14:10:10.865577+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 97759,
+          "bytes": 98654,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/taiwan-breakfast-culture.md",
@@ -171342,8 +171476,8 @@
           "sourceContentHash": "sha256:84fedf7e71c858f7",
           "sourceBodyHash": "sha256:11af51a72bee452a",
           "translatedAt": "2026-12-05T12:55:15.372765+00:00",
-          "translationLastCommit": "71a5bc17",
-          "translationLastModified": "2026-09-13T07:31:11+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 37180,
@@ -171390,20 +171524,18 @@
         "vi": {
           "path": "vi/Food/mai-dang-le-burger.md",
           "translatedFrom": "Food/麥當樂.md",
-          "sourceCommitSha": "b79e85b11",
-          "sourceContentHash": "sha256:1eec7db88151a213",
-          "sourceBodyHash": "sha256:09d674a05740ab52",
-          "translatedAt": "2026-09-09T15:01:50+08:00",
-          "translationLastCommit": "389c169b",
-          "translationLastModified": "2026-09-09T15:55:38+08:00",
+          "sourceCommitSha": "6c5d80ea01",
+          "sourceContentHash": "sha256:84fedf7e71c858f7",
+          "sourceBodyHash": "sha256:11af51a72bee452a",
+          "translatedAt": "2026-12-05T14:08:54.267310+00:00",
+          "translationLastCommit": "6f7761ad",
+          "translationLastModified": "2026-12-05T23:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 44509,
+          "bytes": 44478,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+9 -9"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "id": {
           "path": "id/Food/mai-dang-le-burger.md",
@@ -171478,20 +171610,18 @@
         "ru": {
           "path": "ru/Food/mai-dang-le-burger.md",
           "translatedFrom": "Food/麥當樂.md",
-          "sourceCommitSha": "b79e85b11",
-          "sourceContentHash": "sha256:1eec7db88151a213",
-          "sourceBodyHash": "sha256:09d674a05740ab52",
-          "translatedAt": "2026-09-21T00:58:37+08:00",
+          "sourceCommitSha": "6c5d80ea01",
+          "sourceContentHash": "sha256:84fedf7e71c858f7",
+          "sourceBodyHash": "sha256:11af51a72bee452a",
+          "translatedAt": "2026-12-05T21:24:54+08:00",
           "translationLastCommit": "ca266587",
           "translationLastModified": "2026-09-21T05:23:25+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 51318,
+          "bytes": 56504,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+9 -9"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "de": {
           "path": "de/Food/mai-dang-le-burger.md",
@@ -174578,8 +174708,8 @@
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
           "translatedAt": "2026-12-05T13:12:53.368254+00:00",
-          "translationLastCommit": "f5b6a053",
-          "translationLastModified": "2026-09-25T06:13:44+08:00",
+          "translationLastCommit": "17b17f4d",
+          "translationLastModified": "2026-12-05T22:00:29+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 37899,
@@ -174666,8 +174796,8 @@
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
           "translatedAt": "2026-12-05T13:19:33.822418+00:00",
-          "translationLastCommit": "2f8f6d1b",
-          "translationLastModified": "2026-09-25T08:38:17+08:00",
+          "translationLastCommit": "99bb6f4b",
+          "translationLastModified": "2026-12-05T21:25:25+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 32887,
@@ -174730,20 +174860,18 @@
         "ru": {
           "path": "ru/Food/dandan-hamburger.md",
           "translatedFrom": "Food/丹丹漢堡.md",
-          "sourceCommitSha": "e974b4c9e",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:74f73b542d15e4ba",
           "sourceBodyHash": "sha256:c5e18daca97dc004",
-          "translatedAt": "2026-09-09T15:33:03+08:00",
+          "translatedAt": "2026-12-05T14:49:28.022096+00:00",
           "translationLastCommit": "7d2147b6",
           "translationLastModified": "2026-10-10T23:19:55+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 55574,
+          "bytes": 54392,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/dandan-hamburger.md",
@@ -178494,20 +178622,18 @@
         "vi": {
           "path": "vi/Food/taiwan-pastry-culture.md",
           "translatedFrom": "Food/台灣糕餅文化.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:da156bdcc66f3839",
           "sourceBodyHash": "sha256:0ccf3caa8312faf1",
-          "translatedAt": "2026-10-11T08:04:50+08:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translatedAt": "2026-12-05T14:10:42.238039+00:00",
+          "translationLastCommit": "6f7761ad",
+          "translationLastModified": "2026-12-05T23:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 39124,
+          "bytes": 39985,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/taiwan-pastry-culture.md",
@@ -198609,10 +198735,10 @@
     },
     "History/林爽文事件.md": {
       "zh": {
-        "lastCommit": "ef8369ee",
-        "lastModified": "2026-11-04T08:32:06+08:00",
-        "contentHash": "sha256:8769d861b656bda2",
-        "bodyHash": "sha256:e4ff63840e8f7331"
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:f71ad61008d61c9c",
+        "bodyHash": "sha256:c6270640e6c62260"
       },
       "translations": {
         "en": {
@@ -198628,8 +198754,10 @@
           "footnoteDefs": 12,
           "bytes": 19599,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ja": {
           "path": "ja/History/lin-shuang-wen-rebellion.md",
@@ -198644,8 +198772,10 @@
           "footnoteDefs": 12,
           "bytes": 19473,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ko": {
           "path": "ko/History/lin-shuang-wen-rebellion.md",
@@ -198660,8 +198790,10 @@
           "footnoteDefs": 12,
           "bytes": 19159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "es": {
           "path": "es/History/lin-shuang-wen-rebellion.md",
@@ -198676,8 +198808,10 @@
           "footnoteDefs": 12,
           "bytes": 22472,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "fr": {
           "path": "fr/History/lin-shuang-wen-rebellion.md",
@@ -198692,8 +198826,10 @@
           "footnoteDefs": 12,
           "bytes": 23132,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "vi": {
           "path": "vi/History/lin-shuang-wen-rebellion.md",
@@ -198708,8 +198844,10 @@
           "footnoteDefs": 12,
           "bytes": 23019,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "id": {
           "path": "id/History/lin-shuang-wen-rebellion.md",
@@ -198724,8 +198862,10 @@
           "footnoteDefs": 12,
           "bytes": 19104,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "pt": {
           "path": "pt/History/lin-shuang-wen-rebellion.md",
@@ -198740,8 +198880,10 @@
           "footnoteDefs": 12,
           "bytes": 20126,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "hi": {
           "path": "hi/History/lin-shuang-wen-rebellion.md",
@@ -198756,8 +198898,10 @@
           "footnoteDefs": 12,
           "bytes": 46104,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ar": {
           "path": "ar/History/lin-shuang-wen-rebellion.md",
@@ -198772,8 +198916,10 @@
           "footnoteDefs": 12,
           "bytes": 26932,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "ru": {
           "path": "ru/History/lin-shuang-wen-rebellion.md",
@@ -198788,8 +198934,10 @@
           "footnoteDefs": 12,
           "bytes": 31964,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         },
         "de": {
           "path": "de/History/lin-shuang-wen-rebellion.md",
@@ -198804,8 +198952,10 @@
           "footnoteDefs": 12,
           "bytes": 21086,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 3,
+          "diffSummary": "+11 -3"
         }
       }
     },
@@ -205994,11 +206144,11 @@
           "sourceContentHash": "sha256:cf36b43868cfc58f",
           "sourceBodyHash": "sha256:cafaccb40b199771",
           "translatedAt": "2026-12-05T11:54:56.990938+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "99bb6f4b",
+          "translationLastModified": "2026-12-05T21:25:25+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 60879,
+          "bytes": 60881,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -206792,8 +206942,8 @@
           "sourceContentHash": "sha256:d42a13d401176a58",
           "sourceBodyHash": "sha256:240cad04d9fcb9fe",
           "translatedAt": "2026-12-05T12:24:04.291733+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "f56aa99c",
+          "translationLastModified": "2026-12-05T21:24:22+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 78000,
@@ -217872,8 +218022,8 @@
           "sourceContentHash": "sha256:5faf80cdc2b8a27e",
           "sourceBodyHash": "sha256:9fcb7bf07ccdb803",
           "translatedAt": "2026-12-05T12:23:30.630781+00:00",
-          "translationLastCommit": "393eb40b",
-          "translationLastModified": "2026-09-14T23:57:45+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 40126,
@@ -224491,6 +224641,52 @@
         }
       }
     },
+    "Culture/台灣花磚.md": {
+      "zh": {
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:3b2fa8f442261e9f",
+        "bodyHash": "sha256:7923b9b2a6e9979d"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/台灣原住民族16族文化地圖.md": {
       "zh": {
         "lastCommit": "22286539",
@@ -226513,8 +226709,8 @@
     },
     "Culture/台灣新偶像世代.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
+        "lastCommit": "c1e7d4e2",
+        "lastModified": "2026-12-05T15:29:14+08:00",
         "contentHash": "sha256:8258a0ced6980600",
         "bodyHash": "sha256:3dda77b7510dd761"
       },
@@ -226532,8 +226728,10 @@
           "footnoteDefs": 13,
           "bytes": 22579,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Culture/taiwan-new-idol-generation.md",
@@ -226548,8 +226746,10 @@
           "footnoteDefs": 13,
           "bytes": 26664,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Culture/taiwan-new-idol-generation.md",
@@ -226564,8 +226764,10 @@
           "footnoteDefs": 13,
           "bytes": 26227,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Culture/taiwan-new-idol-generation.md",
@@ -226580,8 +226782,10 @@
           "footnoteDefs": 13,
           "bytes": 26935,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Culture/taiwan-new-idol-generation.md",
@@ -226596,8 +226800,10 @@
           "footnoteDefs": 13,
           "bytes": 24428,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Culture/taiwan-new-idol-generation.md",
@@ -226612,8 +226818,10 @@
           "footnoteDefs": 13,
           "bytes": 30931,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Culture/taiwan-new-idol-generation.md",
@@ -226628,8 +226836,10 @@
           "footnoteDefs": 13,
           "bytes": 21218,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Culture/taiwan-new-idol-generation.md",
@@ -226644,8 +226854,10 @@
           "footnoteDefs": 13,
           "bytes": 23744,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Culture/taiwan-new-idol-generation.md",
@@ -226660,8 +226872,10 @@
           "footnoteDefs": 13,
           "bytes": 48530,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Culture/taiwan-new-idol-generation.md",
@@ -226676,8 +226890,10 @@
           "footnoteDefs": 13,
           "bytes": 33305,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Culture/taiwan-new-idol-generation.md",
@@ -226692,8 +226908,10 @@
           "footnoteDefs": 13,
           "bytes": 38161,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Culture/taiwan-new-idol-generation.md",
@@ -226708,8 +226926,10 @@
           "footnoteDefs": 13,
           "bytes": 25452,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -229106,20 +229326,18 @@
         "ar": {
           "path": "ar/Culture/donggang-king-boat-festival.md",
           "translatedFrom": "Culture/東港迎王船.md",
-          "sourceCommitSha": "3f9e184dc",
+          "sourceCommitSha": "ef95f05d91",
           "sourceContentHash": "sha256:d56573864b826475",
           "sourceBodyHash": "sha256:1750eec6a44e0473",
-          "translatedAt": "2026-09-26T10:22:55+08:00",
+          "translatedAt": "2026-12-05T14:19:22.447291+00:00",
           "translationLastCommit": "35c5c7b4",
           "translationLastModified": "2026-10-31T08:41:39+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 42121,
+          "bytes": 42654,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/donggang-king-boat-festival.md",
@@ -230852,8 +231070,8 @@
           "sourceContentHash": "sha256:5e5770eef2bf018d",
           "sourceBodyHash": "sha256:ff3076b0f7411892",
           "translatedAt": "2026-12-05T12:58:25.977072+00:00",
-          "translationLastCommit": "cb67b622",
-          "translationLastModified": "2026-09-27T20:35:37+08:00",
+          "translationLastCommit": "03ceb1e2",
+          "translationLastModified": "2026-12-05T21:23:27+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 71678,
@@ -230981,9 +231199,9 @@
     },
     "Culture/鐵窗花.md": {
       "zh": {
-        "lastCommit": "28abca02",
-        "lastModified": "2026-11-19T17:44:01+08:00",
-        "contentHash": "sha256:def335d4114c8b87",
+        "lastCommit": "cc8c43d5",
+        "lastModified": "2026-12-05T23:22:04+08:00",
+        "contentHash": "sha256:aba76ea5609c1379",
         "bodyHash": "sha256:fc143e859b0c1c51"
       },
       "translations": {
@@ -231000,8 +231218,10 @@
           "footnoteDefs": 11,
           "bytes": 20692,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ja": {
           "path": "ja/Culture/taiwan-iron-window-grilles.md",
@@ -231016,8 +231236,10 @@
           "footnoteDefs": 11,
           "bytes": 20969,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ko": {
           "path": "ko/Culture/taiwan-iron-window-grilles.md",
@@ -231032,8 +231254,10 @@
           "footnoteDefs": 11,
           "bytes": 22514,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "es": {
           "path": "es/Culture/taiwan-iron-window-grilles.md",
@@ -231048,8 +231272,10 @@
           "footnoteDefs": 11,
           "bytes": 20868,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "fr": {
           "path": "fr/Culture/taiwan-iron-window-grilles.md",
@@ -231064,8 +231290,10 @@
           "footnoteDefs": 11,
           "bytes": 21906,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "vi": {
           "path": "vi/Culture/taiwan-iron-window-grilles.md",
@@ -231080,8 +231308,10 @@
           "footnoteDefs": 11,
           "bytes": 26997,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "id": {
           "path": "id/Culture/taiwan-iron-window-grilles.md",
@@ -231096,8 +231326,10 @@
           "footnoteDefs": 11,
           "bytes": 19166,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "pt": {
           "path": "pt/Culture/taiwan-iron-window-grilles.md",
@@ -231112,8 +231344,10 @@
           "footnoteDefs": 11,
           "bytes": 21886,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "hi": {
           "path": "hi/Culture/taiwan-iron-window-grilles.md",
@@ -231128,8 +231362,10 @@
           "footnoteDefs": 11,
           "bytes": 47537,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ar": {
           "path": "ar/Culture/taiwan-iron-window-grilles.md",
@@ -231144,8 +231380,10 @@
           "footnoteDefs": 11,
           "bytes": 30595,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "ru": {
           "path": "ru/Culture/taiwan-iron-window-grilles.md",
@@ -231160,8 +231398,10 @@
           "footnoteDefs": 11,
           "bytes": 34140,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         },
         "de": {
           "path": "de/Culture/taiwan-iron-window-grilles.md",
@@ -231176,8 +231416,10 @@
           "footnoteDefs": 11,
           "bytes": 22762,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -0"
         }
       }
     },
@@ -231482,20 +231724,18 @@
         "vi": {
           "path": "vi/Culture/taiwan-baseball-culture.md",
           "translatedFrom": "Culture/台灣棒球文化.md",
-          "sourceCommitSha": "25b97c085",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
-          "translatedAt": "2026-09-23T22:11:54+08:00",
-          "translationLastCommit": "4674b71b",
-          "translationLastModified": "2026-09-24T03:18:05+08:00",
+          "translatedAt": "2026-12-05T14:24:07.757096+00:00",
+          "translationLastCommit": "6f7761ad",
+          "translationLastModified": "2026-12-05T23:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 20247,
+          "bytes": 20941,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-baseball-culture.md",
@@ -231516,20 +231756,18 @@
         "pt": {
           "path": "pt/Culture/taiwan-baseball-culture.md",
           "translatedFrom": "Culture/台灣棒球文化.md",
-          "sourceCommitSha": "25b97c085",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
-          "translatedAt": "2026-09-25T16:58:26+08:00",
-          "translationLastCommit": "5e473cf6",
-          "translationLastModified": "2026-09-25T21:29:01+08:00",
+          "translatedAt": "2026-12-05T14:24:33.167145+00:00",
+          "translationLastCommit": "8e70eb06",
+          "translationLastModified": "2026-12-05T23:01:41+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 16035,
+          "bytes": 16657,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/taiwan-baseball-culture.md",
@@ -231538,8 +231776,8 @@
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
           "translatedAt": "2026-12-05T13:01:14.193867+00:00",
-          "translationLastCommit": "17bf3b1d",
-          "translationLastModified": "2026-09-25T13:18:55+08:00",
+          "translationLastCommit": "0f3f1653",
+          "translationLastModified": "2026-12-05T22:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 35574,
@@ -231550,20 +231788,18 @@
         "ar": {
           "path": "ar/Culture/taiwan-baseball-culture.md",
           "translatedFrom": "Culture/台灣棒球文化.md",
-          "sourceCommitSha": "25b97c085",
+          "sourceCommitSha": "86c13b3fa6",
           "sourceContentHash": "sha256:82a373ca1ee51cf4",
           "sourceBodyHash": "sha256:fc1ffe59248c5ac1",
-          "translatedAt": "2026-09-25T08:55:36+08:00",
+          "translatedAt": "2026-12-05T14:49:13.704585+00:00",
           "translationLastCommit": "f0ba60da",
           "translationLastModified": "2026-09-28T11:33:48+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 22186,
+          "bytes": 23035,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/taiwan-baseball-culture.md",
@@ -241308,20 +241544,18 @@
         "en": {
           "path": "en/Culture/taiwanese-sensibility.md",
           "translatedFrom": "Culture/台灣感性.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:568c29d1e1668c32",
           "sourceBodyHash": "sha256:ad0f6df167e4338c",
-          "translatedAt": "2026-10-20T08:46:20.814576+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translatedAt": "2026-12-05T14:20:03.279640+00:00",
+          "translationLastCommit": "254d6a7d",
+          "translationLastModified": "2026-12-05T23:02:00+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 52111,
+          "bytes": 52374,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwanese-sensibility.md",
@@ -241360,38 +241594,34 @@
         "es": {
           "path": "es/Culture/taiwanese-sensibility.md",
           "translatedFrom": "Culture/台灣感性.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:568c29d1e1668c32",
           "sourceBodyHash": "sha256:ad0f6df167e4338c",
-          "translatedAt": "2026-10-20T08:50:03.759047+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translatedAt": "2026-12-05T13:25:54.971807+00:00",
+          "translationLastCommit": "b2100387",
+          "translationLastModified": "2026-12-05T21:34:23+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 57429,
+          "bytes": 57812,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/taiwanese-sensibility.md",
           "translatedFrom": "Culture/台灣感性.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:568c29d1e1668c32",
           "sourceBodyHash": "sha256:ad0f6df167e4338c",
-          "translatedAt": "2026-10-20T08:51:23.232235+00:00",
+          "translatedAt": "2026-12-05T15:04:42.643175+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 60701,
+          "bytes": 60775,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwanese-sensibility.md",
@@ -243512,20 +243742,18 @@
         "ru": {
           "path": "ru/Culture/taiwan-cats-eye-nephrite.md",
           "translatedFrom": "Culture/貓眼石.md",
-          "sourceCommitSha": "998b8bdb1",
+          "sourceCommitSha": "de07d0852f",
           "sourceContentHash": "sha256:51233924254f4114",
           "sourceBodyHash": "sha256:3a79800811848f46",
-          "translatedAt": "2026-09-23T22:12:04+08:00",
+          "translatedAt": "2026-12-05T14:19:37.429997+00:00",
           "translationLastCommit": "8fed7e29",
           "translationLastModified": "2026-09-24T18:18:41+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 61582,
+          "bytes": 62019,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwan-cats-eye-nephrite.md",

@@ -1,16 +1,17 @@
 ---
-title: 'CHTHONIC: Nhóm nhạc kéo lịch sử Đài Loan vào kim loại đen'
-description: 'CHTHONIC là nhóm nhạc kim loại nặng thành lập tại Đài Bắc năm 1995, lấy đen kim loại, nhạc cụ dân gian, tiếng Hokkien, truyền thuyết Đài Loan và những vết thương lịch sử làm trọng tâm, đưa các vấn đề như sự kiện Tháng Hai 228, bạo loạn Thái Nguyên, quân đội Takasago, thời kỳ Khủng bố Trắng và câu hỏi chủ quyền Đài Loan lên sân khấu quốc tế. Đây không chỉ là nền tảng nhạc trước khi Lin Chia-cheng (Freddy Lim) vào chính trị, mà là một thể thái sáng tạo do các thành viên Freddy, Doris, Jesse, Dani, CJ cùng xây dựng.'
+title: 'Chthonic: Ban nhạc đưa lịch sử Đài Loan vào âm nhạc Black Metal'
+description: 'Thành lập tại Đài Bắc vào năm 1995, ban nhạc được tờ Taipei Times mô tả là nhóm nhạc Black Metal đầu tiên của Đài Loan. Lấy cốt lõi là dòng nhạc Black Metal kết hợp cùng đàn nhị, tiếng Đài Loan, thần thoại và những câu chuyện về linh hồn Đài Loan, nhóm đã đưa các chủ đề như Chị Lâm Đầu, Sự kiện Wushe, Sự kiện 228, Đội Nghĩa dũng Takasago, Khủng bố Trắng và vấn đề chủ quyền Đài Loan lên sân khấu Metal quốc tế. Năm 2003, ban nhạc đã giành giải Nhóm nhạc xuất sắc nhất tại Giải thưởng Âm nhạc Golden Melody lần thứ 14 với album Vòng lặp vĩnh cửu. Đây không chỉ là nền tảng trước khi ca sĩ chính Freddy Lin tham gia chính trường, mà là một thực thể sáng tạo hoàn chỉnh được xây dựng bởi các thành viên như Freddy, Doris, Jesse, Dani và CJ.'
 date: 2026-07-10
 category: 'Music'
 tags:
   [
+    'Chthonic',
     'CHTHONIC',
-    'kim loại nặng',
-    'kim loại đen',
-    'tiếng Hokkien',
-    'lịch sử Đài Loan',
-    'Freddy Lim',
+    'Heavy Metal',
+    'Black Metal',
+    'Tiếng Đài Loan',
+    'Lịch sử Đài Loan',
+    'Lâm Sưởng Tá',
   ]
 subcategory: '重金屬 / 台灣史'
 author: 'Taiwan.md Contributors'
@@ -31,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-10T03:36:16+08:00'
+translatedAt: '2026-12-05T12:58:50.249911+00:00'
 ---
 
 # CHTHONIC: Nhóm nhạc kéo lịch sử Đài Loan vào kim loại đen

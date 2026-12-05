@@ -1,6 +1,6 @@
 ---
 title: 'Arquitectura de Taiwán'
-description: 'Desde las casas de piedra del pueblo Paiwan y los edificios de ladrillo rojo dejados por Matsunosuke Moriyama, pasando por las líneas de Wang Da-hong que sentaron las bases de la arquitectura moderna, hasta las construcciones públicas sin muros de Huang Sheng-yuan entre los arrozales de Yilan. Durante cuatrocientos años, la sabiduría constructiva de los pueblos indígenas, los holandeses, los japoneses y los han ha colisionado en esta isla; la Bienal de Arquitectura de Venecia describió alguna vez este carácter híbrido como "mantener la localidad en medio de la globalización".'
+description: 'Las casas de piedra seca de los pueblos Paiwan y Rukai pueden balancearse con los terremotos sin colapsar; los holandeses reconstruyeron el Fuerte San Domingo utilizando un sistema de baluartes; Matsunosuke Moriyama dejó más de veinte edificios de ladrillo rojo; Wang Da-hong sentó las bases de la arquitectura moderna con su formación en Harvard; Taipei 101 se mantiene estable en una zona sísmica gracias a una bola de amortiguamiento de 660 toneladas; y Huang Sheng-yuan construyó edificios públicos sin muros entre los arrozales de Yilan. Durante cuatrocientos años, la sabiduría constructiva de los pueblos indígenas, los holandeses, los japoneses y los han ha colisionado en esta isla, una cualidad híbrida que la Bienal de Arquitectura de Venecia describió como "mantener la localidad en la globalización".'
 date: 2026-03-28
 category: 'Art'
 tags:
@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '9be0c5314'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:af80f0616e9c061e'
 sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-10-15T19:26:28.090782+00:00'
+translatedAt: '2026-12-05T14:10:12.314962+00:00'
 ---
 
 # Arquitectura taiwanesa: un poema tridimensional de convergencia cultural
