@@ -1,16 +1,16 @@
 ---
-title: 'Pensamento arquipelágico: recolocar Taiwan no mapa do mundo malaio'
-description: 'Taiwan não é uma ilha isolada na fronteira do mundo sinítico; é também a extremidade nordeste do mundo malaio, a pátria original da família linguística austronésia e o ponto de partida da expansão pelo Pacífico. Rode o mapa 30 graus para sul e verá outro sistema de coordenadas igualmente válido, mas omitido.'
+title: 'Pensamento Arquipélago: Colocando Taiwan de Volta no Mapa do Mundo Malaio'
+description: 'Ao girar o mapa de Taiwan 30 graus para o sul, vê-se outro mapa: Taiwan é a extremidade nordeste do mundo malaio (Nusantara), a pátria linguística dos 400 milhões de pessoas de línguas austronésias e o ponto de partida da expansão pelo Pacífico. Há 3500 anos, ornamentos de jade encontrados em Fengtian, Hualien, já apareciam em sítios arqueológicos nas Filipinas, Vietnã e Tailândia; o linguista Blust estimou que nove das dez grandes linhagens austronésias estão em Taiwan; a língua Tao de Lanyu tem 60% de semelhança com a língua Ivatan de Batanes. Este artigo reconstrói esse mapa que foi deixado de lado.'
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
-    'Arquipélago',
-    'Línguas austronésias',
+    'arquipélago',
+    'austronésios',
     'Nusantara',
-    'História insular de Taiwan',
-    'Povos indígenas',
-    'Geografia cultural',
+    'história da ilha de Taiwan',
+    'indígenas',
+    'geografia cultural',
   ]
 subcategory: '文化地理'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-18T19:42:43.329616+00:00'
+translatedAt: '2026-12-05T03:56:44.464954+00:00'
 ---
 
 > **Resumo em 30 segundos:** Ao abrir um mapa de Taiwan, a maioria das pessoas vê uma pequena ilha na margem da China continental. Mas se você girar o mapa 30 graus no sentido horário e estender o olhar para o sul, verá outro mapa igualmente válido: Taiwan é, simultaneamente, o extremo nordeste do mundo malaio (Nusantara), a pátria linguística de 400 milhões de pessoas de línguas austronésias e o ponto de partida da expansão pelo Pacífico. Um anel de jade coletado em Fengtian, Hualien, já aparecia há 3.500 anos em sítios arqueológicos nas Ilhas Batan, Luzon, no Vietnã e na Tailândia. O linguista Robert Blust deduziu, através da diversidade lexical, que nove dos dez principais ramos das línguas austronésias estão em Taiwan. A língua falada pelo povo Tao de Lanyu tem 60% de semelhança com a dos Ivatan de Batan. O objetivo deste artigo é restaurar esse outro mapa omitido, permitindo que ambos sejam vistos juntos para revelar o verdadeiro Taiwan.

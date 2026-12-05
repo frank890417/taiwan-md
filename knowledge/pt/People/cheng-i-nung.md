@@ -1,6 +1,6 @@
 ---
 title: 'Enno Cheng: Escrevendo as canções mais honestas na língua mais estranha — Sete anos desde a revelação de sua identidade em 2016 até os dois prêmios de música em taiwanês no Golden Melody Awards em 2023'
-description: 'Criadora interdisciplinar nascida em Yilan em 1987, filha do diretor Cheng Wen-tang e de uma experiente musicista que atuou como cantora de bares. Estreou em 2007 como protagonista e roteirista de "The Tail of Summer", também compondo a trilha sonora, sendo indicada ao Golden Horse Awards como Melhor Atriz Revelação; em 2011, seu primeiro álbum, "Neptune", foi inteiramente composto em mandarim; em 2016, assumiu publicamente sua orientação sexual no Facebook e divorciou-se de Yang Ta-cheng no mesmo mês; em 2022, lançou seu primeiro álbum totalmente em taiwanês, "Mercury Retrograde"; em 2023, conquistou os prêmios de Melhor Cantora de Música em Taiwan e Melhor Álbum de Música em Taiwan no Golden Melody Awards, deixando o emocionante discurso de agradecimento: "O taiwanês me ensinou a baixar a cabeça".'
+description: 'Nascida em Yilan em 1987, é filha do diretor Cheng Wen-tang e de uma experiente musicista que já trabalhou como cantora de bares. Estreou em 2007 como protagonista, roteirista e compositora da trilha sonora de "The Tail of Summer", dirigida por seu pai, sendo indicada ao Golden Horse Awards como Melhor Atriz Revelação; em 2011, seu primeiro álbum, "Neptune", foi composto inteiramente em mandarim; em 2016, revelou publicamente sua identidade LGBTQ+ no Facebook e, no mesmo mês, assinou o divórcio de seu ex-marido Yang Ta-cheng; em 2022, lançou seu primeiro álbum totalmente em taiwanês, "Mercury Retrograde", e em 2023 conquistou os prêmios de Melhor Cantora de Música em Taiwan e Melhor Álbum de Música em Taiwan no Golden Melody Awards, deixando um discurso de premiação marcante: "O taiwanês me ensinou a baixar a cabeça".'
 date: 2026-04-18
 category: 'People'
 tags:
@@ -17,7 +17,7 @@ tags:
     'To Uranus',
     'Neptune',
     'Yang Ta-cheng',
-    'Fire Reducer',
+    'Fire EX.',
     'Narrativa de identidade',
     'Música independente',
   ]
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/鄭宜農.md'
 readingTime: 18
 translatedFrom: 'People/鄭宜農.md'
-sourceCommitSha: 'fc0798f30d'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:9978590a40b2bfce'
 sourceBodyHash: 'sha256:2eaa36629936ca3c'
-translatedAt: '2026-11-27T04:25:42.944707+00:00'
+translatedAt: '2026-12-05T04:51:54.625438+00:00'
 ---
 
 > **Resumo de 30 segundos:** Enno Cheng nasceu a 19 de março de 1987 em Yilan, filha do realizador de Novo Cinema taiwanês Cheng Wen-tang. Estreou-se em 2007 como protagonista, argumentista e compositora da banda sonora de _Summer's Tail_, realizado pelo pai, valendo-lhe uma nomeação a Melhor Nova Actriz nos 44.º Golden Horse Awards; em 2011 lança o primeiro álbum a solo _Neptune_; a 3 de janeiro de 2016 revela publicamente a sua orientação sexual no Facebook e divorcia-se do então marido Yang Ta-cheng (vocalista dos Fire EX.) no mesmo mês; em 2022 edita o primeiro álbum integral em taiwanês _Mercury Retrograde_; a 1 de julho de 2023, nos 34.º Golden Melody Awards, conquista Melhor Cantora Taiwanesa e Melhor Álbum Taiwanês. Em entrevista sobre o álbum, disse: «Então eu usei directamente uma língua com a qual não estava tão familiarizada, para me tornar difícil a mim mesma.» — transformar a dificuldade criativa em método de expressão honesta.
