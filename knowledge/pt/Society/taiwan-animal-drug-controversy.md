@@ -1,18 +1,18 @@
 ---
 title: 'Controvérsia sobre medicamentos veterinários em Taiwan'
-description: 'Em 1º de julho de 2026, entra em vigor um novo regulamento chamado "Regulamento de Gestão para o Uso de Medicamentos de Uso Humano em Cães, Gatos e Animais Não Económicos". Dos 701 medicamentos anunciados pelo governo, apenas 144 completaram o registo; o oxigénio medicinal de urgência tem zero registos. Mais de cem mil tutores assinaram uma petição a pedir o adiamento. É uma caixa que se arrasta desde 2012 e continua por fechar, e também a fresta onde esta ilha trata os animais de estimação como família, mas trata os seus medicamentos como mercadoria.'
+description: 'O governo anunciou 701 medicamentos de uso humano permitidos para cães e gatos; até abril de 2026, apenas cerca de 144 itens haviam completado o registro, com zero para oxigênio medicinal, dióxido de carbono e nitrogênio. O "Regulamento de Gestão do Uso de Medicamentos Humanos em Cães, Gatos e Animais Não Econômicos" está previsto para entrar em vigor em 1º de julho de 2026. Em 9 de abril, 100 mil tutores assinaram uma petição pedindo adiamento; no dia seguinte, o Ministério da Agricultura convocou uma negociação interministerial, prometendo não implementar a medida levianamente se a prática clínica permanecer inviável. Essa lacuna vem desde a "Lei de Assuntos Farmacêuticos" de 1970, um caso de medicamentos veterinários falsificados em 2012 e o Artigo 4 da "Lei de Proteção Animal" de 2015.'
 date: 2026-04-10
 category: 'Society'
 tags:
   [
     'Medicamentos veterinários',
-    'Médico veterinário',
-    'Lei dos Medicamentos',
+    'Medicina veterinária',
+    'Lei de Assuntos Farmacêuticos',
     'Lei de Proteção Animal',
-    'Animal de estimação',
-    'Uso de medicamentos humanos em veterinária',
+    'Animais de estimação',
+    'Uso de medicamentos humanos na veterinária',
     'Sistema de saúde',
-    'Agência de Inspeção Animal e Vegetal',
+    'Agência de Inspeção e Quarentena Animal e Vegetal',
   ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣動物用藥爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:670bf6306d125685'
 sourceBodyHash: 'sha256:58df60a34bbdc3ea'
-translatedAt: '2026-07-30T03:55:56+08:00'
+translatedAt: '2026-12-05T08:17:21.914552+00:00'
 ---
 
 > **Resumo de 30 segundos:** Em 1º de julho de 2026, entra em vigor um novo regulamento chamado "Regulamento de Gestão para o Uso de Medicamentos de Uso Humano em Cães, Gatos e Animais Não Económicos". Dos 701 medicamentos de uso humano anunciados pelo governo, apenas 144 completaram o registo como "medicamentos de proteção animal". Os três gases medicinais de uso comum em urgências — oxigénio, dióxido de carbono e azoto — têm todos registo zero. A 9 de abril, mais de cem mil tutores assinaram uma petição na Plataforma de Participação em Políticas Públicas a pedir o adiamento do regulamento. A 10 de abril, o Ministério da Agricultura convocou uma reunião interdepartamental, prometendo que "se a prática clínica continuar inviável, não avançaremos precipitadamente". Isto não é um problema novo de 2026; é uma caixa que se arrasta desde um caso de medicamentos veterinários falsificados em 2012, foi aberta acidentalmente pela legisladora Kao Chia-yu em 2022 e continua por fechar até hoje. Taiwan tem atualmente 3 milhões de cães e gatos tratados como família, e uma arquitetura legal que basicamente assume que são animais económicos. Este artigo tem cinco vozes a falar ao mesmo tempo; o autor não as sintetiza por você.

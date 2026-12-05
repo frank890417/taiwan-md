@@ -1,6 +1,6 @@
 ---
-title: 'O Último Canto da Ilha: Nem o Ano do Dragão Salvou o 0,695'
-description: '2024 era o Ano do Dragão, quando os taiwaneses costumam correr para ter filhos em busca de sorte, mas nasceram 715 bebés a menos que no ano anterior — a primeira vez em 48 anos que a "magia do Dragão" falhou. A taxa de fertilidade despencou para 0,695 no ano seguinte. Mas o verdadeiro enigma nunca foi os taiwaneses não quererem ter filhos (mais de 70% dos casados têm dois ou mais), e sim não casarem; o governo gasta há dez anos a subsidiar "quem não ousa ter filhos", mas nenhum país no mundo já conseguiu comprar de volta a taxa de fertilidade.'
+title: 'O Último Canto da Ilha: O 0,695 que nem o Ano do Dragão conseguiu salvar'
+description: "2024 é o Ano do Dragão, e os taiwaneses deveriam estar buscando a sorte através de novos nascimentos; no entanto, este ano teve 715 bebês a menos do que o anterior, marcando a primeira vez em 48 anos que a 'magia' do Ano do Dragão falhou. No ano seguinte, a taxa de fertilidade total desabou para 0,695. O governo investiu quase NT$ 500 bilhões em dez anos para incentivar a natalidade, mas o problema nunca foi que os taiwaneses não querem ter filhos — mais de 70% dos casais que se casam têm dois ou mais filhos. O verdadeiro colapso está na falta de casamento; o dinheiro é destinado às famílias casadas, mas o déficit reside naqueles que não se casam, e nenhum país no mundo jamais conseguiu reverter a queda da taxa de fertilidade apenas com recursos financeiros."
 date: 2026-03-24
 category: 'Society'
 tags:
@@ -8,10 +8,10 @@ tags:
     'baixa natalidade',
     'população',
     'taxa de fertilidade',
-    'não casamento',
-    'envelhecimento',
-    'política populacional',
-    'geração',
+    'falta de casamento',
+    'envelhecimento populacional',
+    'política demográfica',
+    'gerações',
   ]
 subcategory: '人口與世代'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-18T22:22:38.053468+00:00'
+translatedAt: '2026-12-05T09:01:47.786596+00:00'
 ---
 
 # O Último Canto da Ilha: Nem o Ano do Dragão Salvou o 0,695

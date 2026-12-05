@@ -1,20 +1,20 @@
 ---
-title: 'Sensibilidade taiwanesa: precisamos que os coreanos curtam primeiro para termos coragem de dizer que nossas casas antigas são bonitas?'
-description: 'Em 2008, um grupo de Tainan lançou o movimento “Apreço pelas Casas Antigas” e começou a olhar de outra forma para as próprias construções — onze anos antes de os coreanos se encantarem com as paisagens urbanas de Taiwan sob o rótulo “대만감성”. Mas, quando essa tendência explodiu em 2024 pelas lentes do K-pop, nós a apresentamos dentro do enquadramento de “exportação cultural” adotado pela Administração de Turismo e pelo Ministério da Cultura, como se aquele primeiro olhar só passasse a valer depois de receber a aprovação dos coreanos.'
+title: 'Estética de Taiwan: Será que precisamos que os coreanos curtam primeiro para termos coragem de dizer que nossas casas antigas são bonitas?'
+description: 'Para os jovens coreanos que usam o termo "대만감성" (estética taiwanesa), isso significa flores de ferro nas janelas, pisos de granilite e becos cheios de motocicletas — justamente as coisas que os taiwaneses consideram velhas e querem demolir. No entanto, em 2008, os moradores de Tainan já lançavam o movimento "Old House Power" para valorizar suas casas antigas, e em 2013, o projeto "Old House Face" já havia registrado milhares de fotos de flores de ferro. Ambos são muito anteriores ao surgimento desse termo na Coreia por volta de 2019. Em coreano, "감성" refere-se à capacidade de ser comovido, tendo como sujeito a pessoa que sente; por que aqueles que se emocionam com Taiwan precisam ser, obrigatoriamente, os coreanos?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'sensibilidade taiwanesa',
+    'Estética de Taiwan',
     '대만감성',
-    'Coreia do Sul',
-    'estética',
-    'paisagem urbana',
-    'grades ornamentais de ferro',
-    'Retratos de Casas Antigas',
-    'Apreço pelas Casas Antigas',
-    'renovação urbana',
-    'Wang Tsung-wei',
+    'Coreia',
+    'Estética',
+    'Cenário urbano',
+    'Flores de ferro',
+    'Old House Face',
+    'Old House Power',
+    'Renovação urbana',
+    'Wang Cong-wei',
   ]
 subcategory: '區域特色'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:55:03.551758+00:00'
+translatedAt: '2026-12-05T08:09:18.109977+00:00'
 ---
 
 # Sensibilidade taiwanesa: precisamos que os coreanos curtam primeiro para termos coragem de dizer que nossas casas antigas são bonitas?
