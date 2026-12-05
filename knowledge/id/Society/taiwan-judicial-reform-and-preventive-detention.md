@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-09-13T20:08:31.770142+00:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T07:53:49.492479+00:00'
 ---
 
 > **Ringkasan 30 detik:** 17 April 2026, Dewan Legislatif meloloskan bacaan ketiga perubahan **UU Acara Pidana**, memasukkan **mengemudi mabuk menyebabkan mati luka** dan **eksploitasi seksual anak** ke dalam **penahanan preventif**. Sistem ini saat diperkenalkan pada 1997 merupakan "upaya terakhir", terbatas pada beberapa kejahatan berat; 29 tahun kemudian telah berangsur-angsur menjadi instrumen rutin. Dorongan perluasan datang dari kasus eksploitasi seksual anak yang melonjak dari 1.213 kasus pada 2019 menjadi 3.354 kasus pada 2023[^11]; suara penolakan menilai hal ini mungkin mengikis batas bawah konstitusi atas presumpsi tidak bersalah[^8]. Pada periode yang sama 2025, Dewan Legislatif juga mengubah **UU Organisasi Pengadilan** agar korban dapat mengajukan permohonan untuk melihat pendapat musyawarah putusan. Fokus yudikatif sedang diam-diam bergeser dari "jaminan proses pelaku" menuju "hak korban untuk mengetahui"[^5].
@@ -43,26 +43,26 @@ Kedua perubahan ini dilaporkan berdampingan pada hari yang sama oleh media, memb
 
 Artikel ini mencoba menjawab: Apa itu penahanan preventif? Mengapa 2026 harus diubah begitu? Apa harga yang harus dibayar dengan perubahan ini?
 
-## Dari 1997 hingga 2026: 29 Tahun Penahanan Preventif
+## Dari 1997 ke 2026: 29 Tahun Penahanan Preventif
 
-### Awalnya Adalah Sebuah "Upaya Terakhir"
+### Awalnya Adalah "Upaya Terakhir"
 
-Sistem penahanan preventif Taiwan, ditetapkan pada saat Undang-Undang Acara Pidana (《刑事訴訟法》) diubah pada 19 Desember 1997 (penambahan Pasal 101 ayat 1)[^6]. Alasan legislatif saat itu sangat jelas: tujuan penahanan adalah menjaga proses acara pidana (mencegah pelarian, mencegah kolusi saksi, mencegah pemusnahan bukti), bukan menghukum terdakwa sebelum putusan.
+Sistem penahanan preventif Taiwan, ditambahkan saat UU Acara Pidana diubah pada 19 Desember 1997 (penambahan Pasal 101 ayat 1)[^6]. Alasan legislatif saat itu sangat jelas: tujuan penahanan adalah menjaga proses perkara pidana (mencegah pelarian, mencegah kolusi saksi, mencegah pemusnahan bukti), bukan menghukum terdakwa sebelum putusan.
 
-Namun kejahatan tertentu (yang saat itu diperkirakan adalah kejahatan seksual, penculikan untuk tebusan) memiliki kemungkinan reoffending yang tinggi, jika terdakwa dibiarkan kembali ke masyarakat, akan menimbulkan ancaman langsung bagi publik. Penahanan preventif dirancang untuk skenario khusus semacam ini sebagai **upaya terakhir**.
+Namun kejahatan tertentu (saat itu diperkirakan adalah kejahatan seksual, penculikan untuk meminta tebusan) memiliki kemungkinan tinggi melakukan kejahatan lagi, jika terdakwa dibiarkan kembali ke masyarakat, akan menimbulkan ancaman segera bagi publik. Penahanan preventif dirancang untuk skenario khusus semacam ini sebagai **upaya terakhir**.
 
-Ini adalah sistem yang dalam hukum Anglo-Amerika disebut "preventive detention", dalam hukum Jerman disebut "penahanan kemungkinan reoffending" (「再犯可能性羈押」). Sistem ini masuk ke Undang-Undang Acara Pidana Taiwan pada 1997 dengan syarat yang cukup ketat.
+Ini adalah sistem yang dalam hukum Anglo-Amerika disebut "preventive detention", dalam hukum Jerman disebut "penahanan berdasarkan kemungkinan kejahatan ulang". Ketika masuk ke UU Acara Pidana Taiwan pada 1997, syaratnya cukup ketat.
 
-### Berapa Kali Perluasan Selama 29 Tahun?
+### Berapa Kali Diperluas Selama 29 Tahun?
 
-Selama hampir 30 tahun berikutnya, pasal ini mengalami enam kali perubahan: 1999, 2002, 2006, 2018, 2020, hingga 2026[^6]. **Setiap kali perubahan, pasal-pasal kejahatan yang dicakup hanya bertambah, tidak berkurang.**
+Selama hampir 30 tahun setelahnya, pasal ini mengalami lima kali perubahan: 1999, 2002, 2006, 2020, hingga 2026[^6]. **Setiap perubahan, pasal-pasal kriminal yang dimasukkan hanya bertambah, tidak berkurang.**
 
 Beberapa titik kunci:
 
-- **17 Desember 2018**: Dewan Legislatif (立法院) loloskan bacaan ketiga perubahan, memasukkan "kejahatan berat dengan tingkat reoffending tinggi, kejahatan yang melanggar otonomi tubuh atau otonomi seksual, kejahatan penipuan berat" semuanya sebagai objek penahanan preventif. Pelecehan seksual pertama kali secara resmi dimasukkan[^7].
-- **17 April 2026**: Lagi lolos bacaan ketiga, seiring dengan konteks perubahan 《兒童及少年性剝削防制條例》 dan 《詐欺犯罪危害防制條例》, memasukkan lebih lanjut **mengemudi mabuk menyebabkan mati luka** dan **eksploitasi seksual anak remaja**, serta menambah ketentuan pengadilan dapat memberitahukan otoritas terkait untuk mencabut paspor terdakwa yang melarikan diri[^2].
+- **17 Desember 2019**: Dewan Legislatif loloskan bacaan ketiga perubahan, memasukkan "kejahatan berat dengan tingkat kejahatan ulang tinggi, kejahatan yang melanggar hak atas tubuh atau hak menentukan nasib seksual sendiri, kejahatan penipuan berat" semuanya sebagai objek penahanan preventif. Pelecehan seksual pertama kali secara resmi dimasukkan, pasal perubahan dipublikasikan pada 15 Januari 2020[^7].
+- **17 April 2026**: Lolos bacaan ketiga lagi, seiring dengan konteks perubahan Undang-Undang Pencegahan Eksploitasi Seksual Anak dan Remaja dan Undang-Undang Pencegahan Bahaya Kejahatan Penipuan, memasukkan **mengemudi mabuk yang mengakibatkan kematian atau luka** dan **eksploitasi seksual anak dan remaja** lebih lanjut, serta menambahkan ketentuan pengadilan dapat memberitahukan otoritas terkait untuk mencabut paspor terdakwa yang melarikan diri[^2].
 
-Pasal yang semula dicadangkan untuk "upaya terakhir", hari ini sudah mencakup mengemudi mabuk, kejahatan seksual, penipuan, eksploitasi seksual anak remaja, pembajakan transportasi, produksi dan perdagangan narkotika, serta berbagai skenario lain.
+Pasal yang awalnya disimpan untuk "upaya terakhir", hari ini sudah mencakup mengemudi mabuk, kejahatan seksual, penipuan, eksploitasi seksual anak dan remaja, pembajakan kendaraan, pembuatan dan perdagangan narkoba, serta berbagai skenario lain.
 
 ## Mengapa Perubahan Ini Dilakukan pada 2026
 
@@ -205,32 +205,32 @@ Saat Dewan Legislatif memperluas pasal ini lagi—apapun alasannya, سواء unt
 
 ## Referensi
 
-[^1]: [Berita Cepat: Dewan Legislatif Loloskan Bacaan Ketiga Perubahan UU Acara Pidana, Perluas Penahanan Preventif Termasuk Mengemudi Mabuk, Eksploitasi Seksual Anak, dll.](https://newtalk.tw/news/view/2026-04-17/) — Berita terbaru Newtalk 新頭殼 tanggal 17 April 2026, melaporkan isi perubahan UU Acara Pidana yang diloloskan bacaan ketiga Dewan Legislatif serta kejahatan baru yang dimasukkan ke dalam penahanan preventif.
+[^1]: [Berita Cepat》Yuan Legislatif Bacaan Ketiga Mengubah UU Acara Pidana, Memperluas Penahanan Pencegahan Termasuk Mabuk Mengemudi, Eksploitasi Seksual Anak, dan Kejahatan Lain](https://newtalk.tw/news/view/2026-04-17/) — Newtalk 17 April 2026 berita segera, melaporkan isi perubahan UU Acara Pidana yang disahkan bacaan ketiga oleh Yuan Legislatif pada hari itu serta kejahatan baru yang dimasukkan ke dalam penahanan pencegahan.
 
-[^2]: [Pengumuman Mahkamah Agung tentang Perubahan UU Acara Pidana](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Surat kabar resmi Mahkamah Agung, menjelaskan tiga poin utama perubahan UU Acara Pidana 2026: pencabutan paspor, prosedur pengambilan bukti non-invasif, perluasan penahanan preventif.
+[^2]: [Pengumuman Yuan Yudisial Mengenai Rancangan Perubahan UU Acara Pidana](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Pers resmi Yuan Yudisial, menjelaskan tiga poin utama perubahan UU Acara Pidana 2026: pencabutan paspor, prosedur pengambilan bukti non-invasif, perluasan penahanan pencegahan.
 
-[^3]: [Keputusan Rapat Ke-216 Mahkamah Agung tentang Perluasan Ruang Lingkup Penahanan Preventif](https://udn.com/news/story/7314/8999410) — Laporan United Daily News September 2025, memuat posisi internal dan alasan legislatif dewan Mahkamah Agung mengenai perluasan penahanan preventif.
+[^3]: [Keputusan Rapat Paripurna Yuan Yudisial Ke-216 Mengenai Perluasan Ruang Lingkup Penahanan Pencegahan](https://udn.com/news/story/7314/8999410) — United Daily News September 2025 melaporkan, memuat posisi internal dan alasan legislatif Yuan Yudisial mengenai perluasan penahanan pencegahan.
 
-[^5]: [Perubahan UU Organisasi Pengadilan Lolos Bacaan Ketiga: Korban Dapat Mengajukan Permohonan Tinjauan Musyawarah Setelah Putusan Berkekuatan Hukum Tetap](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Laporan Central News Agency tanggal 27 Juni 2025, menjelaskan rinci dua mekanisme utama perubahan UU Organisasi Pengadilan (pengkategorian siaran langsung sidang + hak korban meninjau musyawarah) serta perdebatan parlementer di Dewan Legislatif.
+[^5]: [UU Organisasi Pengadilan Diubah Bacaan Ketiga Korban Dapat Mengajukan Permintaan Melihat Diskusi Hakim Setelah Putusan Tetap](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Central News Agency 27 Juni 2025 melaporkan, menjelaskan rinci dua mekanisme utama perubahan UU Organisasi Pengadilan (penyiaran sidang bertingkat + hak korban melihat diskusi hakim) serta perdebatan koalisi-oposisi di Yuan Legislatif.
 
-[^6]: [Sejarah Perubahan UU Acara Pidana (Basis Data Hukum Nasional)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Basis Data Hukum Nasional Kementerian Hukum, mencatat riwayat perubahan lengkap UU Acara Pidana sejak diperkenalkannya penahanan preventif pada 19 Desember 1997.
+[^6]: [Sejarah Perubahan UU Acara Pidana (Basis Data Peraturan Nasional)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Basis Data Peraturan Nasional Kementerian Hukum, mencatat catatan perubahan lengkap UU Acara Pidana sejak diperkenalkannya penahanan pencegahan pada 19 Desember 1997.
 
-[^7]: [UU Acara Pidana Bacaan Ketiga: Pelecehan Seksual Dimasukkan ke Penahanan Preventif](https://udn.com/news/story/6656/4232132) — Laporan United Daily News 17 Desember 2018, mencatat proses legislatif perubahan UU Acara Pidana tahun tersebut yang pertama kali memasukkan pelecehan seksual secara resmi ke dalam cakupan penahanan preventif.
+[^7]: [Prosedur Pidana Negara Kita Memasuki Milestone Baru Praktek HAM—Yuan Legislatif Bacaan Ketiga Menyetujui Perubahan UU Acara Pidana Mengenai Dua Konvensi](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Pers Yuan Yudisial 17 Desember 2019: Yuan Legislatif pada hari itu menyetujui perubahan UU Acara Pidana, memasukkan kejahatan berat dengan tingkat kambuh tinggi, kejahatan yang melanggar hak otonomi tubuh atau hak menentukan seksual, kejahatan penipuan berat, dll. sebagai objek penahanan pencegahan (Pasal 101 ayat 1). Perubahan tersebut diumumkan melalui [Keputusan Presiden](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) tanggal 15 Januari 2020.
 
-[^8]: [Tujuh Gagasan Utama Reformasi Sistem Penahanan oleh Yayasan Reformasi Kehakiman](https://udn.com/news/story/7321/9307969) — Kolom Hukum United Daily News, merangkum kritik sistematis dan gagasan reformasi Yayasan Reformasi Kehakiman Taiwan terhadap sistem penahanan saat ini.
+[^8]: [Yayasan Reformasi Yudisial Tujuh Tuntutan Utama Reformasi Sistem Penahanan](https://udn.com/news/story/7321/9307969) — Rubrik Hukum United Daily News, merangkum kritik sistematis dan tuntutan reformasi Yayasan Reformasi Yudisial Rakyat terhadap sistem penahanan saat ini.
 
-[^9]: [Jangan Mainkan Politik dengan Kehakiman, Perubahan Penahanan Harus Kembali ke Profesionalisme](https://www.jrf.org.tw/articles/3021) — Artikel kontribusi resmi Yayasan Reformasi Kehakiman (Agustus 2025), mengkritik usulan fraksi Partai Rakyat Taiwan menghapus alasan 'kolusi' beserta landasan teoritis dan motivasi legislatifnya.
+[^9]: [Jangan Memainkan Yudisial dengan Politik, Perubahan Undang-Undang Penahanan Harus Kembali ke Profesionalisme](https://www.jrf.org.tw/articles/3021) — Surat pembaca resmi Yayasan Reformasi Yudisial Rakyat (Agustus 2025), mengkritik landasan teori dan motivasi legislatif usulan Fraksi Partai Rakyat untuk menghapus alasan "kolusi".
 
-[^10]: [Kementerian Hukum Menolak Penghapusan Alasan Penahanan Kolusi](https://news.pts.org.tw/article/766719) — Laporan PTS News Agustus 2025, memuat tanggapan resmi dan argumentasi Kementerian Hukum terhadap usulan fraksi Partai Rakyat Taiwan.
+[^10]: [Kementerian Hukum Menolak Penghapusan Alasan Penahanan Kolusi](https://news.pts.org.tw/article/766719) — PTS News Agustus 2025 melaporkan, memuat tanggapan dan argumentasi resmi Kementerian Hukum terhadap usulan Fraksi Partai Rakyat.
 
-[^11]: [Statistik Kasus Eksploitasi Seksual Anak dan Upaya Pencegahan](https://www.mohw.gov.tw/cp-16-73177-1.html) — Surat kabar Kementerian Kesehatan dan Kesejahteraan, berisi statistik kasus eksploitasi seksual anak 2019-2023 serta konteks legislatif 'Empat Undang-Undang Pencegahan Kekerasan Seksual'.
+[^11]: [Statistik Kasus Eksploitasi Seksual Anak dan Upaya Pencegahan](https://www.mohw.gov.tw/cp-16-73177-1.html) — Pers Kementerian Kesehatan dan Kesejahteraan, berisi data statistik kasus eksploitasi seksual anak 2019-2023 serta konteks legislatif "Empat Undang-Undang Pencegahan Kekerasan Seksual".
 
-[^12]: [Asosiasi Perlindungan Korban Kejahatan](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Entri Wikipedia, merangkum sejarah organisasi, skala kasus, dan riwayat pengusulan perubahan 2023 sejak didirikannya pada 1999.
+[^12]: [Asosiasi Perlindungan Korban Kejahatan](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Entri Wikipedia, merangkum sejarah organisasi, skala kasus, dan perjalanan advokasi perubahan undang-undang 2023 sejak didirikannya asosiasi pada 1999.
 
-[^13]: [Sistem "Keadilan Sandera" Jepang Melanggar Hak Asasi Manusia](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Laporan Human Rights Watch Mei 2023, mengkritik praktik penahanan jangka panjang sistem 'penahanan' Jepang yang melanggar standar hak asasi manusia internasional.
+[^13]: [Sistem "Keadilan Sandera" Jepang Melanggar Hak Asasi Manusia](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Laporan Human Rights Watch Mei 2023, mengkritik praktik penahanan jangka panjang sistem "kōryū" Jepang melanggar standar HAM internasional.
 
-[^14]: [Dari Sistem Jaminan ke Penilaian Risiko: Reformasi Penahanan Pra-Periksa di AS](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Makalah akademik Basis Data Akademik Huayi, membandingkan secara sistematis Undang-Undang Reformasi Jaminan AS 1984 dan reformasi alat penilaian risiko New York 2019.
+[^14]: [Dari Sistem Jaminan ke Penilaian Risiko: Reformasi Penahanan Pra-Periksa di Amerika Serikat](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Makalah akademis basis data Hua Yi, membandingkan secara sistematis Undang-Undang Reformasi Jaminan 1984 AS dan reformasi alat penilaian risiko New York 2019.
 
-[^15]: [Sistem Alternatif Penahanan Pasal 116 Kitab Undang-Undang Acara Pidana Jerman](http://www.criminalprocedurelaw.cn/zh/node/4847) — Basis Data Penelitian Hukum Acara Pidana bahasa Cina, menganalisis klasifikasi tiga tingkatan penahanan preventif Jerman dan praktik alternatif penahanan.
+[^15]: [Sistem Tindakan Alternatif Penahanan Pasal 116 KUHAP Jerman](http://www.criminalprocedurelaw.cn/zh/node/4847) — Basis data penelitian KUHAP bahasa Cina, menganalisis klasifikasi tiga tingkatan penahanan pencegahan Jerman dan praktik tindakan alternatif.
 
-[^16]: [Ringkasan Keputusan Konferensi Nasional Reformasi Kehakiman 2017](https://www.president.gov.tw/Page/341) — Data resmi Kantor Presiden, berisi puluhan isi keputusan dan status pelaksanaan selanjutnya Konferensi Nasional Reformasi Kehakiman Agustus 2017.
+[^16]: [Ringkasan Keputusan Konferensi Nasional Reformasi Yudisial 2017](https://www.president.gov.tw/Page/341) — Data resmi Istana Presiden, berisi puluhan isi keputusan Konferensi Nasional Reformasi Yudisial Agustus 2017 serta status pelaksanaan lanjutannya.

@@ -1,6 +1,6 @@
 ---
-title: 'Relokasi Jalur Kereta Api Taiwan ke Bawah Tanah: Setelah Rel Terkubur, Perhitungan di Atas Permukaan Baru Dimulai'
-description: 'Taipei menggunakan empat proyek selama lebih dari dua dekade untuk memindahkan jalur kereta api kota ke bawah tanah; Kaohsiung menghabiskan 12 tahun dengan biaya hampir NT$100 miliar dalam satu kali konstruksi; sementara Tainan akan mulai beroperasi pada Oktober 2026. Dari keterlambatan 34 menit pada kereta pertama di Kaohsiung, hingga proyek "Taipei Twin Stars" di samping Stasiun Taipei yang baru akan dimulai tiga puluh tahun kemudian, artikel ini menggunakan data resmi dan laporan dari tiga kota—Taipei, Kaohsiung, dan Tainan—untuk melihat apa saja beban yang masih tersisa di permukaan setelah rel kereta api dipindahkan ke bawah tanah.'
+title: 'Rel Kereta Api Taiwan di Bawah Tanah: Setelah Rel Masuk ke Bawah Tanah, Perhitungan Baru Dimulai di Permukaan'
+description: 'Pada dini hari 14 Oktober 2018, kereta pertama arah selatan yang melayani jalur bawah tanah Kaohsiung mengalami keterlambatan selama 34 menit. Proyek sepanjang 15,37 km dengan total biaya hampir NT$100 miliar dan masa konstruksi selama 12 tahun ini justru menjadikan pembukaan jalur sebagai titik awal dari daftar persoalan lainnya. Taipei menggunakan empat proyek selama lebih dari dua puluh tahun untuk memindahkan rel perkotaan ke bawah tanah, sementara Tainan direncanakan sejak 1991 dan baru akan beroperasi pada 2026, di mana penduduk di sepanjang jalurnya masih harus menanggung cicilan KPR. Pemindahan rel ke bawah tanah menyelesaikan masalah pembelahan kota oleh jalur kereta api, namun apa yang akan dibangun di lahan permukaan yang telah dikosongkan tersebut adalah perhitungan lain yang membutuhkan waktu lebih lama untuk diselesaikan.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,14 +10,14 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'Relokasi Kereta Api Bawah Tanah',
+    'rel kereta api bawah tanah',
     'Taipei',
     'Kaohsiung',
     'Tainan',
     'Biro Perkeretaapian',
-    'Integrasi Perkotaan',
-    'Pengembangan Area Stasiun',
-    'Perlintasan Sebidang',
+    'penyatuan kota',
+    'pengembangan kawasan stasiun',
+    'perlintasan sebidang',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-19T05:01:05+08:00'
+translatedAt: '2026-12-05T07:21:43.001308+00:00'
 ---
 
 # Relokasi Jalur Kereta Api Taiwan ke Bawah Tanah: Setelah Rel Terkubur, Perhitungan di Atas Permukaan Baru Dimulai

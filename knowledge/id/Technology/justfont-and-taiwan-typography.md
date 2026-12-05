@@ -1,20 +1,20 @@
 ---
-title: 'justfont dan Perkembangan Font Taiwan: Dengan Nama Sejenis Teh Taiwan, Membawa Pembuat Font ke Sinar Terang'
-description: 'Pada 8 September 2015 pagi, font "Jin Xuan" yang dinamai dari teh Taiwan diluncurkan di flyingV, menembus ambang 1,5 juta dalam 76 menit, akhirnya 7.667 orang mengumpulkan 25,93 juta. Font yang dibaca seluruh rakyat setiap hari, namun pasarnya pernah terlalu kecil untuk menghidupkan satu pun perusahaan pembuat font. Dari Heiti Hua Kang, cetakan timbal di Jalan Taiyuan, hingga Lin Xia yang berasal dari lukisan Buddha, ini adalah kisah Taiwan membawa pembuat font ke sinar terang.'
+title: 'justfont dan Perkembangan Tipografi Taiwan: Menggunakan Nama Teh Taiwan untuk Membawa Pembuat Huruf ke Bawah Sinar Matahari'
+description: 'Satu set font Mandarin Tradisional berisi 14.524 karakter, di mana seorang desainer tipografi senior rata-rata hanya dapat menggambar 3,8 karakter per hari. Pada pagi hari tanggal 8 September 2015, Jin Xuan—sebuah proyek font bernama teh Taiwan yang belum selesai—diluncurkan di flyingV, menembus ambang batas 1,5 juta dalam 76 menit, dan akhirnya mengumpulkan NT$25,93 juta dari 7.667 orang. Dari berdirinya HuaChang pada tahun 1987, toko stiker besar di Guanghua Digital Plaza, hingga huruf timbal di Jalan Taiyuan; dari Lin Xia yang memiliki latar belakang melukis patung Buddha, hingga font open-source Fenyuan dan Lanyang Mingti hasil translasi cetak blok; bagaimana sebuah industri yang dibaca oleh seluruh Taiwan setiap hari, bisa runtuh lalu tumbuh kembali.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'font',
+    'tipografi',
     'justfont',
     'Jin Xuan',
     'Source Han Sans',
-    'Hua Kang',
-    'Arphic',
+    'HuaChang',
+    'DynaFont',
     'Lanyang Mingti',
     'desain',
-    'open source',
-    'crowdfunding',
+    'open-source',
+    'penggalangan dana massal',
   ]
 subcategory: '設計與工藝'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-07-31T22:46:19+08:00'
+translatedAt: '2026-12-05T07:25:44.066609+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 8 September 2015 pagi, font Jin Xuan milik justfont diluncurkan untuk penggalangan dana di flyingV, menembus ambang 1,5 juta New Taiwan Dollar dalam 76 menit, akhirnya 7.667 orang menyumbangkan total 25.930.099. Artikel ini dimulai dari pendirian Hua Kang pada 1987, menyaksikan bagaimana industri yang dibaca seluruh Taiwan setiap hari bisa runtuh, dan bagaimana sekelompok pembaca dikembangkan; juga bercerita tentang para pembuat font: Lin Xia yang berasal dari lukisan Buddha, Zhang Jieguan yang mencetak huruf timbal di Jalan Taiyuan selama setengah abad, Wang Shuhe yang memulai usia 14 tahun melukis papan nama, serta ekosistem font open source, Lanyang Mingti, dan desainer independen yang tumbuh setelah Jin Xuan.

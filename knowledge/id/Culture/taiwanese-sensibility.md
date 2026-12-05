@@ -1,20 +1,20 @@
 ---
-title: 'Sensibilitas Taiwan: Apakah Kita Baru Berani Mengatakan Rumah Tua Kita Indah Setelah Orang Korea Memberi Tanda Suka?'
-description: 'Pada 2008, sekelompok orang di Tainan memulai gerakan “Vitalitas Rumah Tua” dan mulai memandang kembali rumah-rumah tua mereka sendiri—sebelas tahun penuh sebelum orang Korea menggandrungi lanskap jalanan Taiwan dengan sebutan “대만감성”. Namun, ketika tren ini meledak melalui lensa K-pop pada 2024, kita justru membicarakannya memakai kerangka “ekspor budaya” dari Administrasi Pariwisata dan Kementerian Kebudayaan, seolah-olah tatapan paling awal itu baru berarti setelah mendapat tanda suka dari orang Korea.'
+title: "Estetika Taiwan: Apakah Kita Harus Menunggu Orang Korea Memberi 'Like' Baru Berani Mengatakan Rumah Tua Kita Indah?"
+description: 'Anak muda Korea menggunakan istilah "대만감성" (estetika Taiwan) untuk menggambarkan jendela besi bermotif, lantai terrazzo, dan gang-gang yang dipenuhi sepeda motor—hal-hal yang sering dianggap usang dan ingin dihancurkan oleh orang Taiwan. Namun, penduduk Tainan sudah memulai gerakan "Lao Wu Xin Li" pada tahun 2008 untuk menghargai kembali rumah tua mereka, dan Lao Wu Yan telah memotret ribuan jendela besi bermotif sejak tahun 2013; keduanya jauh lebih awal daripada istilah yang baru muncul di Korea sekitar tahun 2019 ini. Kata "감성" dalam bahasa Korea merujuk pada kemampuan untuk merasa tersentuh, dengan subjeknya adalah orang yang merasakan emosi tersebut; mengapa orang yang tersentuh oleh keindahan Taiwan haruslah orang Korea terlebih dahulu?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'sensibilitas Taiwan',
+    'Estetika Taiwan',
     '대만감성',
     'Korea',
-    'estetika',
-    'lanskap jalanan',
-    'teralis jendela besi dekoratif',
-    'Wajah Rumah Tua',
-    'Vitalitas Rumah Tua',
-    'pembaruan perkotaan',
-    'Wang Tsung-wei',
+    'Estetika',
+    'Pemandangan Jalan',
+    'Jendela Besi Bermotif',
+    'Lao Wu Yan',
+    'Lao Wu Xin Li',
+    'Pembaruan Perkotaan',
+    'Wang Cong-wei',
   ]
 subcategory: '區域特色'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-11-18T15:52:56.851917+00:00'
+translatedAt: '2026-12-05T06:46:38.871907+00:00'
 ---
 
 # Sensibilitas Taiwan: Apakah Kita Baru Berani Mengatakan Rumah Tua Kita Indah Setelah Orang Korea Memberi Tanda Suka?

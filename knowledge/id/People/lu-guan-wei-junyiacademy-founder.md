@@ -1,6 +1,6 @@
 ---
-title: 'Lü Guan-wei: Lulus Ujian Izin Praktik Dokter Tapi Tidak Mengenakan Jas Putih, Ia Bertaruh pada Sesuatu yang Lebih Sulit Dibuktikan daripada Menyelamatkan Nyawa'
-description: 'Ia lulus ujian izin praktik dokter namun tidak mengenakan jas putih, mengambil alih platform pendidikan Junyi yang didirikan Fang Xin-zhou, ingin menggunakan pembelajaran mandiri daring untuk meratakan kesenjangan pendidikan Taiwan. Namun penelitian global hampir sepakat: alat semacam ini paling membantu anak-anak yang dari awal sudah tidak kekurangan. Dua belas tahun berlalu, dia bertaruh pada hal yang hingga kini tidak memiliki bukti independen yang membuktikan keberhasilannya, dan cara dia menghadapi "tidak dapat dibuktikan" itu lebih layak diingat daripada apa yang ia tinggalkan.'
+title: 'Lu Guanwei: Lulus Ujian Lisensi Dokter Tetapi Tidak Memakai Jas Putih, Ia Bertaruh pada Sesuatu yang Lebih Sulit Dibuktikan daripada Menyelamatkan Nyawa'
+description: 'Pada tahun 2012, Lu Guanwei, mahasiswa tahun 7 Fakultas Kedokteran Universitas Taiwan, sedang magang di Rumah Sakit Cabang Yunlin ketika bertemu seorang gadis kecil yang dibesarkan oleh kakek neneknya, yang harus menemani pengasuhnya yang sakit ke rumah sakit. Ia bertanya pada dirinya sendiri: jika dia yang berada di posisi gadis itu, apakah ia bisa lulus masuk Fakultas Kedokteran Universitas Taiwan? Pada tahun 2013 ia lulus ujian lisensi dokter, tetapi tidak mengikuti pelatihan residency, dan justru mengambil alih platform pendidikan Junyi yang dititipkan Fang Xinzhou sebelum operasi dengan permintaan "setidaknya sepuluh tahun". Dua belas tahun kemudian platform telah mengumpulkan 5,28 juta akun terdaftar, namun penelitian global hampir sepakat: pembelajaran mandiri daring paling membantu anak-anak yang dari awal tidak kekurangan fasilitas dan pendampingan, dan tidak ada penelitian kontrol independen yang dapat membuktikan ia telah membalikkan realitas tersebut.'
 date: 2026-04-05
 category: 'People'
 tags:
@@ -11,9 +11,9 @@ tags:
     'Teknologi Pendidikan',
     'Perusahaan Sosial',
     'Pendidikan Daerah Terpencil',
-    'AI Pendidikan',
+    'Pendidikan AI',
     'Keadilan Pendidikan',
-    'Fang Xin-zhou',
+    'Fang Xinzhou',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:31321e2281658622'
 sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-07-27T10:39:02+08:00'
+translatedAt: '2026-12-05T06:37:32.173154+00:00'
 ---
 
 # Lü Guan-wei: Lulus Ujian Izin Praktik Dokter Tapi Tidak Mengenakan Jas Putih, Ia Bertaruh pada Sesuatu yang Lebih Sulit Dibuktikan daripada Menyelamatkan Nyawa
