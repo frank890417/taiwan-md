@@ -1,0 +1,1440 @@
+---
+/**
+ * terminology-index.template.astro — 用語庫索引頁（/terminology 與 12 個 /{lang}/terminology）。
+ *
+ * 2026-12-05 用語庫多語化第一期（#2172，reports/design-terminology-i18n-2026-12-05.md §三）：
+ * 從 src/pages/terminology/index.astro 原樣搬出來，語言從網址判斷。外語版原本是轉回
+ * 中文頁的轉址頁（<title> 一律是日文），外語讀者點導覽列、首頁工具卡、頁尾都會被送走。
+ *
+ * 中文版輸出維持原樣（介面字改走 src/i18n/terminology.ts 的 zh-TW 區塊，字不變）。
+ * 外語版的差別都包在 !isZh 分支裡：
+ *   - 台灣說法、中國說法是內容，中文原樣顯示，前面加該語言的標籤；
+ *   - 詞義：有 data/terminology/_i18n/{lang}.json 的 gloss 用它，否則用 yaml 的 english；
+ *   - 說明（notes、etymology 各欄、usage.exceptions）沒有譯文時照中文顯示，前面標「中文原文」；
+ *   - 卡片不連到 /terminology/{詞}（那是中文詞條頁），只就地展開；
+ *   - 不放轉換器與語言分支樹（兩頁都只有中文）；子分類篩選列先不出（57 個子分類名稱是
+ *     資料，還沒有譯名，出了就是一排外語讀者讀不到的按鈕）；
+ *   - 分歧類型多一段 A–F 說明，外語讀者沒有中文讀者的背景知識。
+ *
+ * 第二期的譯文住 data/terminology/_i18n/{lang}.json：{ id: { gloss, notes, origin,
+ * taiwan_path, china_path, fork_cause, exceptions } }。id 跟詞條頁同一個（yaml 的 id，
+ * 沒有就是檔名）。逐欄覆蓋：哪一欄有譯文就用譯文、拿掉那一欄的「中文原文」標籤，
+ * 沒有的欄位照中文。fork_point 與 sources 不在譯文範圍，照原文。
+ */
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import { readdir, readFile } from 'fs/promises';
+import { existsSync } from 'fs';
+import { resolve, join } from 'path';
+import { getLangFromUrl } from '../i18n/utils';
+import { useTerminologyT } from '../i18n/terminology';
+import { resolveStaticHref } from '../utils/staticRoutes';
+import { localizeArticlePath } from '../utils/dataConfig';
+
+const lang = getLangFromUrl(Astro.url);
+const isZh = lang === 'zh-TW';
+const tt = useTerminologyT(lang);
+
+// ── Build-time: read all YAML files in data/terminology/ ──────────────────────
+import { parse as parseYaml } from 'yaml';
+
+interface TermEntry {
+  id: string;
+  /** Resolved per-term page slug (= d.id || filename stem). Set during parse. */
+  _slug?: string;
+  category: string;
+  fork_type: string; // A / B / C / D / E / F
+  display: {
+    taiwan: string;
+    china?: string;
+    hongkong?: string;
+    southeast_asia?: string;
+  };
+  english?: string;
+  etymology: {
+    origin?: string;
+    taiwan_path?: string;
+    china_path?: string;
+    fork_point?: string;
+    fork_cause?: string;
+  };
+  usage?: {
+    taiwan_formal?: boolean;
+    taiwan_casual?: boolean;
+    exceptions?: string;
+  };
+  status?: string;
+  subcategory?: string;
+  notes?: string;
+  sources?: string[];
+  added?: string;
+  updated?: string;
+}
+
+const termDir = resolve(process.cwd(), 'data/terminology');
+const files = await readdir(termDir);
+const terms: TermEntry[] = [];
+
+for (const file of files) {
+  if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
+  const raw = await readFile(join(termDir, file), 'utf-8');
+  try {
+    const d = parseYaml(raw) as TermEntry;
+    // Support both display.{taiwan,china} and top-level {taiwan,china} formats
+    if (d && !d.display && ((d as any).taiwan || (d as any).china)) {
+      (d as any).display = {
+        taiwan: (d as any).taiwan || '',
+        china: (d as any).china || '',
+      };
+      if (!(d as any).fork_type && (d as any).type) {
+        (d as any).fork_type = (d as any).type;
+      }
+    }
+    if (d && d.display && d.display.taiwan) {
+      // Resolve the per-term page slug the SAME way [id].astro getStaticPaths
+      // does (d.id || filename stem) so the card's link can't drift from the
+      // route it points at.
+      d._slug = (d.id || file.replace(/\.yaml$/, '')).toString();
+      terms.push(d);
+    }
+  } catch {
+    // skip malformed
+  }
+}
+
+// ── 第二期譯文（外語版）：data/terminology/_i18n/{lang}.json，不存在就退回中文 ──
+// 底線開頭，上面的 yaml 迴圈本來就跳過。existsSync 先問一次，讓「檔案不存在」也進
+// 頁面輸入帳（src/utils/build-deps.ts 的 fs 攔截），之後補上檔案時這頁會被重建。
+type TermTranslation = Partial<
+  Record<
+    | 'gloss'
+    | 'notes'
+    | 'origin'
+    | 'taiwan_path'
+    | 'china_path'
+    | 'fork_cause'
+    | 'exceptions',
+    string
+  >
+>;
+let translations: Record<string, TermTranslation> = {};
+let hasTranslationFile = false;
+if (!isZh) {
+  const trPath = join(termDir, '_i18n', `${lang}.json`);
+  if (existsSync(trPath)) {
+    try {
+      const parsed = JSON.parse(await readFile(trPath, 'utf-8'));
+      if (parsed && typeof parsed === 'object') {
+        translations = parsed as Record<string, TermTranslation>;
+        hasTranslationFile = true;
+      }
+    } catch {
+      // 壞掉的譯文檔不擋整頁，退回中文
+    }
+  }
+}
+const trText = (v: unknown): string =>
+  typeof v === 'string' ? v.split('\n').join(' ').trim() : '';
+
+// Mirror [id].astro's inclusion + cleaning rule so a card only links to a
+// per-term page when that page actually exists (entry has display.taiwan + a
+// meaningful, differing display.china). Cards that fail this still render —
+// they just aren't wrapped in a link (no 404s).
+const RESERVED_TERM_SLUGS = new Set(['converter', 'index']);
+function cleanChinaSource(raw: string): string {
+  if (!raw || raw.startsWith('N/A') || raw.startsWith('（無')) return raw;
+  let s = raw;
+  s = s.replace(/（[^）]*）/g, '');
+  s = s.replace(/\([^)]*\)/g, '');
+  if (s.includes('/')) s = s.split('/')[0];
+  return s.trim();
+}
+// Placeholder scrubbing — mirror [id].astro (2026-06-22): ~1,655 legacy entries
+// (1997/ThunderKO import) carry literal filler ("台灣用法"/"中國用法") in the etymology
+// paths. [id].astro scrubs them, but the browse-grid card expand rendered them raw
+// (2026-07-10 audit HIGH bug). Treat filler as empty so cards never show 詞源 junk.
+const PLACEHOLDERS = new Set([
+  '台灣用法',
+  '台灣用語',
+  '中國用法',
+  '中國用語',
+  '用法',
+  '無',
+]);
+const scrubFiller = (s: string): string =>
+  PLACEHOLDERS.has((s || '').trim()) ? '' : (s || '').trim();
+// Attribution-only notes (來源：… / CC0 credit) are metadata, not card content.
+const scrubNotes = (s: string): string =>
+  /^(來源|出處|資料來源|圖片來源|credit)/i.test((s || '').trim()) ||
+  /CC0|caris-events|invade/i.test(s || '')
+    ? ''
+    : (s || '').trim();
+
+// Returns the per-term page slug for an entry, or '' if no page exists for it.
+// NB: no first-wins dedup here (unlike getStaticPaths) — on the lone duplicate-id
+// collision (給力/讚 both id=awesome) both cards simply link to the one page that
+// id resolves to. The page is guaranteed to exist because both entries clear the
+// same content filter, so there's no 404 risk; worst case a sibling term's card
+// points at the winner's page.
+// 外語版一律回 ''：/terminology/{詞} 是中文詞條頁，外語卡片只就地展開（第三期才有外語詞條頁）。
+function resolvePageSlug(t: TermEntry): string {
+  if (!isZh) return '';
+  const taiwan = (t.display?.taiwan || '').trim();
+  const chinaRaw = (t.display?.china || '').trim();
+  if (!taiwan || !chinaRaw || chinaRaw === taiwan) return '';
+  const chinaClean = cleanChinaSource(chinaRaw);
+  if (
+    !chinaClean ||
+    chinaClean === taiwan ||
+    chinaClean.startsWith('N/A') ||
+    chinaClean.startsWith('（無')
+  )
+    return '';
+  const slug = t._slug || '';
+  if (!slug || RESERVED_TERM_SLUGS.has(slug)) return '';
+  return slug;
+}
+
+// Sort by fork_type then taiwan display（所有語言都照中文詞排，詞本身就是內容）
+terms.sort((a, b) => {
+  const ft = (a.fork_type || 'Z').localeCompare(b.fork_type || 'Z');
+  if (ft !== 0) return ft;
+  return (a.display?.taiwan || '').localeCompare(
+    b.display?.taiwan || '',
+    'zh-TW',
+  );
+});
+
+const totalTerms = terms.length;
+const totalSources = (() => {
+  const seen = new Set<string>();
+  for (const t of terms) {
+    for (const s of t.sources || []) if (s) seen.add(s.trim());
+  }
+  return seen.size;
+})();
+
+const forkTypeColors: Record<string, string> = {
+  A: '#e74c3c',
+  B: '#3498db',
+  C: '#9b59b6',
+  D: '#27ae60',
+  E: '#f39c12',
+  F: '#607d8b',
+};
+const forkKeys = Object.keys(forkTypeColors);
+const forkTypeLabels: Record<string, string> = Object.fromEntries(
+  forkKeys.map((k) => [k, tt(`fork.${k}`)]),
+);
+
+// Pre-process cards data for template (avoid complex expressions in JSX)
+interface CardData {
+  fork_type: string;
+  taiwan: string;
+  china: string;
+  hongkong: string;
+  english: string;
+  fork_label: string;
+  fork_color: string;
+  fork_point: string;
+  notes_short: string;
+  notes_full: string;
+  origin: string;
+  taiwan_path: string;
+  china_path: string;
+  fork_cause: string;
+  exceptions: string;
+  sources: string[];
+  subcategory: string;
+  /** /terminology/{slug} target, or '' if this entry has no per-term page. */
+  page_slug: string;
+  /** 外語版的詞義（_i18n 譯文 gloss，否則 english）。中文版不用。 */
+  gloss: string;
+  /** 外語版哪些說明欄位已經是譯文（是的話不標「中文原文」）。 */
+  tr: Record<string, boolean>;
+}
+
+const cards: CardData[] = terms.map((t) => {
+  const forkColor = forkTypeColors[t.fork_type] || '#999';
+  const forkLabel = forkTypeLabels[t.fork_type] || t.fork_type;
+  const tr = translations[t._slug || ''] || {};
+  const trNotes = trText(tr.notes);
+  const notesClean =
+    trNotes || scrubNotes((t.notes || '').split('\n').join(' '));
+  // 中文 90 字約等於拉丁語系 180 字元
+  const shortMax = trNotes ? 180 : 90;
+  const notesShort =
+    notesClean.length > shortMax
+      ? notesClean.slice(0, shortMax) + '…'
+      : notesClean;
+  const pick = (key: keyof TermTranslation, zhValue: string): string =>
+    trText(tr[key]) || zhValue;
+  return {
+    page_slug: resolvePageSlug(t),
+    fork_type: t.fork_type || '',
+    taiwan: t.display?.taiwan || '',
+    china: t.display?.china || '',
+    hongkong: t.display?.hongkong || '',
+    english: t.english || '',
+    fork_label: forkLabel,
+    fork_color: forkColor,
+    fork_point: scrubFiller(t.etymology?.fork_point || ''),
+    notes_short: notesShort,
+    notes_full: notesClean,
+    origin: pick(
+      'origin',
+      scrubFiller((t.etymology?.origin || '').split('\n').join(' ')),
+    ),
+    taiwan_path: pick(
+      'taiwan_path',
+      scrubFiller((t.etymology?.taiwan_path || '').split('\n').join(' ')),
+    ),
+    china_path: pick(
+      'china_path',
+      scrubFiller((t.etymology?.china_path || '').split('\n').join(' ')),
+    ),
+    fork_cause: pick(
+      'fork_cause',
+      scrubFiller((t.etymology?.fork_cause || '').split('\n').join(' ')),
+    ),
+    exceptions: pick(
+      'exceptions',
+      (t.usage?.exceptions || '').split('\n').join(' ').trim(),
+    ),
+    sources: (t.sources || []).filter(Boolean),
+    subcategory: t.subcategory || '',
+    gloss: trText(tr.gloss) || (t.english || '').trim(),
+    tr: {
+      notes: Boolean(trNotes),
+      origin: Boolean(trText(tr.origin)),
+      taiwan_path: Boolean(trText(tr.taiwan_path)),
+      china_path: Boolean(trText(tr.china_path)),
+      fork_cause: Boolean(trText(tr.fork_cause)),
+      exceptions: Boolean(trText(tr.exceptions)),
+    },
+  };
+});
+
+// Expand sections, in display order. Labels come from the string table.
+const expandFields: {
+  field: 'origin' | 'taiwan_path' | 'china_path' | 'fork_cause' | 'exceptions';
+  label: string;
+}[] = [
+  { field: 'origin', label: tt('expand.origin') },
+  { field: 'taiwan_path', label: tt('expand.taiwanPath') },
+  { field: 'china_path', label: tt('expand.chinaPath') },
+  { field: 'fork_cause', label: tt('expand.forkCause') },
+  { field: 'exceptions', label: tt('expand.exceptions') },
+];
+const zhOriginal = tt('card.zhOriginal');
+/** 外語版、而且這一欄還沒有譯文 → 這段是中文原文。 */
+const isZhText = (c: CardData, field: string): boolean => !isZh && !c.tr[field];
+
+// Collect subcategories with counts (sorted by count desc, skip empty)
+const subcatCounts: Record<string, number> = {};
+for (const c of cards) {
+  if (c.subcategory) {
+    subcatCounts[c.subcategory] = (subcatCounts[c.subcategory] || 0) + 1;
+  }
+}
+const subcategories = Object.entries(subcatCounts)
+  .sort((a, b) => b[1] - a[1])
+  .map(([name, count]) => ({ name, count }));
+
+// Serialize for client-side JS
+const termsJSON = JSON.stringify(terms);
+
+// Client-side strings (filter toggle, result count, expand toggle, fork popup).
+const ui = {
+  filter: tt('filter.toggle'),
+  count: tt('result.count'),
+  expandShow: tt('card.expandShow'),
+  expandHide: tt('card.expandHide'),
+  origin: tt('popup.origin'),
+  forkPoint: tt('popup.forkPoint'),
+  sameWord: tt('popup.sameWord'),
+  taiwan: tt('popup.taiwan'),
+  china: tt('popup.china'),
+};
+
+// 數字：中文版照舊（hero 用原始數字、meta 用 en-US 千分位）；外語版照該語言的格式，
+// 阿拉伯文跟首頁一樣用西式數字（src/components/home/home-i18n.ts formatCount）。
+const fmtCount = (n: number): string => {
+  if (isZh) return String(n);
+  try {
+    return new Intl.NumberFormat(lang === 'ar' ? 'en' : lang).format(n);
+  } catch {
+    return String(n);
+  }
+};
+const fmtMeta = (n: number): string =>
+  isZh ? n.toLocaleString('en-US') : fmtCount(n);
+
+// hero 數字列：{n} 包成 <strong>，前後的字由各語言決定語序
+const statParts = (key: string): [string, string] => {
+  const s = tt(key);
+  const i = s.indexOf('{n}');
+  return i === -1 ? ['', ` ${s}`] : [s.slice(0, i), s.slice(i + 3)];
+};
+const stats = [
+  { n: fmtCount(totalTerms), parts: statParts('hero.stat.terms') },
+  { n: fmtCount(forkKeys.length), parts: statParts('hero.stat.types') },
+  { n: fmtCount(totalSources), parts: statParts('hero.stat.sources') },
+];
+
+// meta description（2026-11-04 evolve）：原本沒傳，線上是全站預設句。
+// 數字跟 hero 的「N 個詞條／N 個來源」同一個來源。標題不帶站名與表情符號，
+// 站名由 Layout 的 withBrand 補。
+const metaDescription = tt('meta.description', {
+  terms: fmtMeta(totalTerms),
+  sources: fmtMeta(totalSources),
+});
+
+// 頁尾連結：外語版走該語言存在的頁面；文章沒有該語言譯本就不放（不送讀者去中文頁）。
+const contributeHref = isZh
+  ? '/contribute'
+  : resolveStaticHref(lang, '/contribute');
+const MANDARIN_ARTICLE = '/culture/台灣華語的演化';
+const mandarinArticleHref = isZh
+  ? MANDARIN_ARTICLE
+  : localizeArticlePath(MANDARIN_ARTICLE, lang);
+---
+
+<!--
+  Phase 6 partial migration — terminology/index.astro
+  ───────────────────────────────────────────────────
+  - Wrappers (header, filter bar, grid container, footer, fork popup)
+    moved to inline Tailwind
+  - `.term-page` kept as hook. The old global.css exemption
+    `body.page-default main.term-page { padding-top: 0 }` is gone: since
+    2026-10-23 the header offset only applies to Layout's #main-content
+  - Repeating card pattern (.term-card + all .card-* / .expand-* /
+    .fork-badge / .fork-point children) stays in scoped <style>
+    because it repeats per term (~100s of cards)
+  - .filter-btn / .subcat-btn stay scoped because they use the
+    `.active` state class + `--fork-color` CSS variable for the
+    per-type accent color; inlining would need both [&.active]:
+    AND arbitrary `hover:border-[var(--fork-color)]` on every button
+-->
+<Layout
+  lang={lang}
+  title={tt('meta.title')}
+  description={metaDescription}
+  readerSettings={true}
+>
+  <main class="term-page flex min-h-screen flex-col bg-[#f8f8f8]">
+    <!-- ── Header（共用 PageHero 元件） ─────────────────────── -->
+    <PageHero
+      bgVariant="solid"
+      bgColor="#1a1a2e"
+      bgTone="dark"
+      titleVariant="inherit"
+      titleSize="md"
+      containerWidth="wide"
+      padding="default"
+    >
+      <Fragment slot="title">
+        {tt('hero.title')}
+        <span
+          class="mt-[0.2em] block font-[var(--font-ui,system-ui,sans-serif)] text-[0.45em] font-normal tracking-[0.04em] opacity-[0.65]"
+          >{tt('hero.titleSub')}</span
+        >
+      </Fragment>
+      <Fragment slot="subtitle">
+        {tt('hero.intro1')}<br /><br />
+        {tt('hero.intro2')}
+      </Fragment>
+      <Fragment slot="meta">
+        {
+          stats.map((s, i) => (
+            <Fragment>
+              {i > 0 && <span class="opacity-40">｜</span>}
+              <span class="[&_strong]:text-[1.05em] [&_strong]:text-white">
+                {s.parts[0]}
+                <strong>{s.n}</strong>
+                {s.parts[1]}
+              </span>
+            </Fragment>
+          ))
+        }
+      </Fragment>
+
+      {
+        isZh ? (
+          <div class="mt-6 flex flex-wrap justify-center gap-2">
+            <a
+              href="/terminology/converter"
+              class="inline-flex items-center gap-[0.4rem] whitespace-nowrap rounded-lg border border-white/25 bg-white/10 px-4 py-[0.45rem] text-[0.88rem] font-semibold text-white no-underline transition-[background,border-color] duration-150 hover:border-white/40 hover:bg-white/20 hover:no-underline"
+            >
+              {tt('hero.btn.converter')}
+            </a>
+            <a
+              href="/fork-graph"
+              class="inline-flex items-center gap-[0.4rem] whitespace-nowrap rounded-lg border border-white/25 bg-white/10 px-4 py-[0.45rem] text-[0.88rem] font-semibold text-white no-underline transition-[background,border-color] duration-150 hover:border-white/40 hover:bg-white/20 hover:no-underline"
+            >
+              {tt('hero.btn.forkGraph')}
+            </a>
+          </div>
+        ) : (
+          <Fragment>
+            {!hasTranslationFile && (
+              <p class="mx-auto mt-4 max-w-[600px] text-[0.88rem] leading-[1.6] opacity-75">
+                {tt('hero.notice')}
+              </p>
+            )}
+            <details class="fork-legend mx-auto mt-5 max-w-[640px] text-start">
+              <summary class="cursor-pointer text-[0.9rem] font-semibold">
+                {tt('legend.summary')}
+              </summary>
+              <dl class="m-0 mt-3 grid gap-[0.6rem] text-[0.85rem] leading-[1.55]">
+                {forkKeys.map((k) => (
+                  <div>
+                    <dt class="flex items-center gap-2 font-semibold">
+                      <span
+                        class="inline-block h-[0.6rem] w-[0.6rem] shrink-0 rounded-full"
+                        style={`background: ${forkTypeColors[k]}`}
+                        aria-hidden="true"
+                      />
+                      {forkTypeLabels[k]}
+                    </dt>
+                    <dd class="m-0 ps-[1.1rem] opacity-80">
+                      {tt(`fork.${k}.desc`)}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </details>
+          </Fragment>
+        )
+      }
+    </PageHero>
+
+    <!-- ── Filter bar ─────────────────────────────────────────── -->
+    <div
+      class="sticky top-0 z-10 border-b border-[#e5e5e5] bg-white shadow-[0_2px_8px_rgba(0,0,0,0.06)]"
+      id="filter-bar"
+    >
+      <div
+        class="mx-auto flex max-w-[72rem] flex-wrap items-center gap-4 px-[var(--space-page-x,2rem)] py-[0.85rem] max-[640px]:flex-col max-[640px]:items-stretch max-[640px]:px-4 max-[640px]:py-3"
+      >
+        <div
+          class="js-filter-group flex flex-1 flex-wrap gap-[0.4rem]"
+          role="group"
+          aria-label={tt('filter.forkAria')}
+        >
+          <button class="filter-btn active" data-fork="all"
+            >{tt('filter.all')}</button
+          >
+          {
+            Object.entries(forkTypeLabels).map(([key, label]) => (
+              <button
+                class="filter-btn"
+                data-fork={key}
+                style={`--fork-color: ${forkTypeColors[key]}`}
+              >
+                {label}
+              </button>
+            ))
+          }
+        </div>
+        <div class="flex min-w-[180px] items-center gap-2 max-[640px]:w-full">
+          <input
+            id="term-search"
+            type="search"
+            placeholder={tt('search.placeholder')}
+            aria-label={tt('search.aria')}
+            class="w-[180px] rounded-md border-[1.5px] border-[#ddd] px-[0.8rem] py-[0.38rem] font-[inherit] text-[0.9rem] outline-none transition-colors duration-200 focus:border-[#1a1a2e] max-[640px]:w-full max-[640px]:flex-1"
+          />
+          <span
+            id="result-count"
+            class="whitespace-nowrap text-[0.8rem] text-[#888]"></span>
+          <button
+            id="filter-toggle"
+            type="button"
+            aria-expanded="true"
+            aria-controls="filter-bar"
+            class="ms-auto inline-flex shrink-0 items-center gap-[0.3rem] whitespace-nowrap rounded-md border-[1.5px] border-[#ddd] bg-white px-[0.7rem] py-[0.34rem] font-[inherit] text-[0.8rem] text-[#444] transition-colors duration-150 hover:border-[#999] hover:text-[#1a1a2e]"
+          >
+            <span id="filter-toggle-label">{tt('filter.toggle')}</span>
+            <span
+              id="filter-toggle-icon"
+              aria-hidden="true"
+              class="text-[0.65rem] leading-none transition-transform duration-150"
+              >▲</span
+            >
+          </button>
+        </div>
+        {
+          isZh && (
+            <div
+              class="js-filter-group js-subcat-group mt-[0.6rem] flex w-full flex-wrap gap-[0.35rem] border-t border-[#eee] pt-[0.6rem]"
+              role="group"
+              aria-label={tt('filter.subcatAria')}
+            >
+              <button class="subcat-btn active" data-subcat="all">
+                {tt('filter.subcatAll')}
+              </button>
+              {subcategories.map((s) => (
+                <button class="subcat-btn" data-subcat={s.name}>
+                  {s.name}{' '}
+                  <span class="text-[0.65rem] opacity-60">{s.count}</span>
+                </button>
+              ))}
+            </div>
+          )
+        }
+      </div>
+    </div>
+
+    <!-- ── Cards grid ─────────────────────────────────────────── -->
+    <div
+      class="mx-auto box-border w-full max-w-[72rem] flex-1 px-[var(--space-page-x,2rem)] py-8 max-[640px]:px-4 max-[640px]:py-5"
+    >
+      <div
+        class="grid grid-cols-3 gap-5 max-[1024px]:grid-cols-2 max-[640px]:grid-cols-1"
+        id="terms-grid"
+      >
+        {
+          cards.map((c, i) => (
+            <div
+              class="term-card"
+              data-fork={c.fork_type}
+              data-taiwan={c.taiwan}
+              data-china={c.china}
+              data-notes={c.notes_full}
+              data-gloss={isZh ? undefined : c.gloss}
+              data-subcat={c.subcategory}
+              data-id={`card-${i}`}
+              role="article"
+              tabindex="0"
+              aria-expanded="false"
+            >
+              <div class="card-top">
+                <div class="card-main">
+                  {isZh ? (
+                    c.page_slug ? (
+                      <a
+                        class="taiwan-word taiwan-word-link"
+                        href={`/terminology/${encodeURIComponent(c.page_slug)}`}
+                        title={tt('card.linkTitle', { w: c.taiwan })}
+                      >
+                        {c.taiwan}
+                      </a>
+                    ) : (
+                      <span class="taiwan-word">{c.taiwan}</span>
+                    )
+                  ) : (
+                    <Fragment>
+                      <span class="word-label">{tt('card.taiwanLabel')}</span>
+                      <span class="taiwan-word" lang="zh-Hant-TW">
+                        {c.taiwan}
+                      </span>
+                    </Fragment>
+                  )}
+                  {c.china &&
+                    (isZh ? (
+                      <span class="china-word">
+                        {tt('card.chinaPrefix') + c.china}
+                      </span>
+                    ) : (
+                      <span class="china-word">
+                        <span class="word-label-inline">
+                          {tt('card.chinaLabel')}
+                        </span>
+                        <span lang="zh-Hant">{c.china}</span>
+                      </span>
+                    ))}
+                  {c.hongkong &&
+                    (isZh ? (
+                      <span class="hk-word">
+                        {tt('card.hkPrefix') + c.hongkong}
+                      </span>
+                    ) : (
+                      <span class="hk-word">
+                        <span class="word-label-inline">
+                          {tt('card.hkLabel')}
+                        </span>
+                        <span lang="zh-Hant">{c.hongkong}</span>
+                      </span>
+                    ))}
+                </div>
+                <div class="card-meta">
+                  <button
+                    class="fork-tree-btn"
+                    title={tt('card.forkTreeTitle')}
+                    aria-label={tt('card.forkTreeAria', { w: c.taiwan })}
+                    data-tw={c.taiwan}
+                    data-cn={c.china || c.taiwan}
+                    data-origin={c.origin || ''}
+                    data-fork-point={c.fork_point || ''}
+                    data-fork-type={c.fork_type}
+                    data-fork-color={c.fork_color}
+                    data-tw-path={c.taiwan_path || ''}
+                    data-cn-path={c.china_path || ''}
+                  >
+                    🌿
+                  </button>
+                  <span
+                    class="fork-badge"
+                    style={`background: ${c.fork_color}22; color: ${c.fork_color}; border-color: ${c.fork_color}44`}
+                  >
+                    {c.fork_label}
+                  </span>
+                  {c.fork_point && (
+                    <span
+                      class="fork-point"
+                      lang={isZh ? undefined : 'zh-Hant'}
+                    >
+                      {c.fork_point}
+                    </span>
+                  )}
+                </div>
+              </div>
+              {!isZh && c.gloss && (
+                <p class="card-gloss">
+                  <span class="word-label-inline">{tt('card.gloss')}</span>
+                  {c.gloss}
+                </p>
+              )}
+              {c.notes_short &&
+                (isZhText(c, 'notes') ? (
+                  <p class="card-notes-short">
+                    <span class="zh-orig">{zhOriginal}</span>
+                    <span lang="zh-Hant">{c.notes_short}</span>
+                  </p>
+                ) : (
+                  <p class="card-notes-short">{c.notes_short}</p>
+                ))}
+              <div class="card-expand" aria-hidden="true">
+                <div class="expand-content">
+                  {expandFields.map(
+                    ({ field, label }) =>
+                      c[field] && (
+                        <div class="expand-section">
+                          <h4>
+                            {label}
+                            {isZhText(c, field) && (
+                              <span class="zh-orig">{zhOriginal}</span>
+                            )}
+                          </h4>
+                          <p lang={isZhText(c, field) ? 'zh-Hant' : undefined}>
+                            {c[field]}
+                          </p>
+                        </div>
+                      ),
+                  )}
+                  {c.sources.length > 0 && (
+                    <div class="expand-section sources-section">
+                      <h4>{tt('expand.sources')}</h4>
+                      <ul>
+                        {c.sources.map((src) => (
+                          <li>{src}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {isZh && c.english && (
+                    <div class="expand-english">
+                      {tt('expand.english')} <em>{c.english}</em>
+                    </div>
+                  )}
+                </div>
+              </div>
+              <button
+                class="expand-toggle"
+                aria-label={tt('card.expandAria', { w: c.taiwan })}
+              >
+                <span class="toggle-text">{tt('card.expandShow')}</span>
+                <span class="toggle-icon">▼</span>
+              </button>
+            </div>
+          ))
+        }
+      </div>
+      <p
+        class="hidden py-12 text-center text-[0.95rem] text-[#999]"
+        id="no-results"
+      >
+        {tt('noResults')}
+      </p>
+    </div>
+
+    <!-- ── Footer ─────────────────────────────────────────────── -->
+    <div
+      class="mt-auto bg-[#1a1a2e] px-[var(--space-page-x,2rem)] py-8 text-white max-[640px]:px-4 max-[640px]:py-6"
+    >
+      <div class="mx-auto flex max-w-[72rem] flex-col gap-3">
+        <div
+          class="flex flex-wrap items-center gap-4 max-[640px]:flex-col max-[640px]:items-start"
+        >
+          <a
+            href="https://github.com/taiwan-md/taiwan-md/tree/main/data/terminology"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-[0.3rem] text-[0.9rem] text-white/75 no-underline transition-colors duration-150 hover:text-white hover:underline"
+          >
+            {tt('footer.github')}
+          </a>
+          <a
+            href={contributeHref}
+            class="rounded-md border border-white/30 bg-white/15 px-4 py-[0.4rem] text-[0.9rem] !font-semibold !text-white no-underline transition-colors duration-150 hover:bg-white/[0.22] hover:!no-underline"
+          >
+            {tt('footer.contribute')}
+          </a>
+          {
+            mandarinArticleHref && (
+              <a
+                href={mandarinArticleHref}
+                class="py-[0.3rem] text-[0.9rem] text-white/75 no-underline transition-colors duration-150 hover:text-white hover:underline"
+              >
+                {tt('footer.article')}
+              </a>
+            )
+          }
+        </div>
+        <p class="m-0 text-[0.8rem] opacity-45">
+          {tt('footer.note')}
+        </p>
+      </div>
+    </div>
+    <!-- ── Fork Tree Popup ────────────────────────────────────── -->
+    <div
+      class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/50 p-4 backdrop-blur-[4px] [&.visible]:flex"
+      id="fork-popup"
+      aria-hidden="true"
+    >
+      <div
+        class="relative max-h-[90vh] w-full max-w-[560px] overflow-y-auto rounded-2xl bg-white p-6 shadow-[0_20px_60px_rgba(0,0,0,0.2)]"
+      >
+        <button
+          class="fork-popup-close absolute end-3 top-3 flex h-8 w-8 items-center justify-center rounded-full border-none bg-[#f0f0f0] text-base transition-colors duration-150 hover:bg-[#ddd]"
+          aria-label={tt('popup.close')}>✕</button
+        >
+        <h3
+          class="m-0 mb-4 text-[1.2rem] font-bold text-[#1a1a2e]"
+          id="fork-popup-title"
+        >
+        </h3>
+        <div class="mb-4 overflow-x-auto">
+          <svg id="fork-popup-svg" width="100%" height="180"></svg>
+        </div>
+        <div
+          class="text-[0.85rem] leading-[1.6] text-[#555] [&_.info-label]:min-w-[3.5rem] [&_.info-label]:whitespace-nowrap [&_.info-label]:font-semibold [&_.info-label]:text-[#333] [&_.info-row]:mb-[0.4rem] [&_.info-row]:flex [&_.info-row]:gap-2"
+          id="fork-popup-info"
+        >
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>
+
+<script define:vars={{ termsJSON, ui }}>
+  const terms = JSON.parse(termsJSON);
+  const grid = document.getElementById('terms-grid');
+  const noResults = document.getElementById('no-results');
+  const searchInput = document.getElementById('term-search');
+  const resultCount = document.getElementById('result-count');
+  const filterBtns = document.querySelectorAll('.filter-btn');
+
+  let currentFork = 'all';
+  let currentSubcat = 'all';
+  let currentQuery = '';
+
+  function applyFilters() {
+    const cards = grid ? grid.querySelectorAll('.term-card') : [];
+    let visible = 0;
+    cards.forEach((card) => {
+      const fork = card.dataset.fork || '';
+      const subcat = card.dataset.subcat || '';
+      const taiwan = (card.dataset.taiwan || '').toLowerCase();
+      const china = (card.dataset.china || '').toLowerCase();
+      const notes = (card.dataset.notes || '').toLowerCase();
+      // 外語版多一個詞義欄可搜（中文版沒有 data-gloss，恆為空字串）
+      const gloss = (card.dataset.gloss || '').toLowerCase();
+      const q = currentQuery.toLowerCase();
+
+      const forkMatch = currentFork === 'all' || fork === currentFork;
+      const subcatMatch = currentSubcat === 'all' || subcat === currentSubcat;
+      const queryMatch =
+        !q ||
+        taiwan.includes(q) ||
+        china.includes(q) ||
+        notes.includes(q) ||
+        gloss.includes(q);
+
+      const show = forkMatch && subcatMatch && queryMatch;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+
+    if (noResults) {
+      noResults.classList.toggle('hidden', visible !== 0);
+    }
+    if (resultCount) {
+      resultCount.textContent =
+        currentFork !== 'all' || currentSubcat !== 'all' || currentQuery
+          ? ui.count.replace('{n}', String(visible))
+          : '';
+    }
+  }
+
+  // Filter bar collapse. Default state lives in CSS (mobile closed /
+  // desktop open) so it works without JS; data-filter-open only appears
+  // once the reader actually presses the button.
+  const filterBar = document.getElementById('filter-bar');
+  const filterToggle = document.getElementById('filter-toggle');
+  const filterToggleLabel = document.getElementById('filter-toggle-label');
+  const isNarrow = () => window.matchMedia('(max-width: 640px)').matches;
+  const filtersOpen = () =>
+    filterBar?.dataset.filterOpen === 'true' ||
+    (filterBar?.dataset.filterOpen !== 'false' && !isNarrow());
+
+  function syncFilterToggle() {
+    if (!filterToggle || !filterToggleLabel) return;
+    const open = filtersOpen();
+    filterToggle.setAttribute('aria-expanded', String(open));
+    // 收起來的時候要看得出現在篩的是什麼，否則等於把狀態藏起來
+    const active = [];
+    if (currentFork !== 'all') {
+      const btn = document.querySelector(
+        `.filter-btn[data-fork="${currentFork}"]`,
+      );
+      if (btn) active.push(btn.textContent.trim());
+    }
+    if (currentSubcat !== 'all') active.push(currentSubcat);
+    filterToggleLabel.textContent =
+      !open && active.length
+        ? `${ui.filter} · ${active.join(' · ')}`
+        : ui.filter;
+  }
+
+  function setFiltersOpen(open) {
+    if (!filterBar) return;
+    filterBar.dataset.filterOpen = String(open);
+    syncFilterToggle();
+  }
+
+  filterToggle?.addEventListener('click', () => setFiltersOpen(!filtersOpen()));
+  window.addEventListener('resize', syncFilterToggle);
+  syncFilterToggle();
+
+  // Filter buttons
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFork = btn.dataset.fork || 'all';
+      applyFilters();
+      // 手機上選完就收起來，讓結果立刻看得到
+      if (isNarrow()) setFiltersOpen(false);
+      else syncFilterToggle();
+    });
+  });
+
+  // Subcategory filter buttons
+  const subcatBtns = document.querySelectorAll('.subcat-btn');
+  subcatBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      subcatBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentSubcat = btn.dataset.subcat || 'all';
+      applyFilters();
+      if (isNarrow()) setFiltersOpen(false);
+      else syncFilterToggle();
+    });
+  });
+
+  // Search
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      currentQuery = e.target.value;
+      applyFilters();
+    });
+  }
+
+  // Expand/collapse cards
+  function toggleCard(card) {
+    const isOpen = card.getAttribute('aria-expanded') === 'true';
+    card.setAttribute('aria-expanded', String(!isOpen));
+    const expand = card.querySelector('.card-expand');
+    const toggleText = card.querySelector('.toggle-text');
+    const toggleIcon = card.querySelector('.toggle-icon');
+    if (expand) {
+      expand.style.maxHeight = isOpen ? '0' : expand.scrollHeight + 'px';
+      expand.setAttribute('aria-hidden', String(isOpen));
+    }
+    if (toggleText)
+      toggleText.textContent = isOpen ? ui.expandShow : ui.expandHide;
+    if (toggleIcon) toggleIcon.style.transform = isOpen ? '' : 'rotate(180deg)';
+  }
+
+  document.querySelectorAll('.term-card').forEach((card) => {
+    const btn = card.querySelector('.expand-toggle');
+    if (btn) {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleCard(card);
+      });
+    }
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleCard(card);
+      }
+    });
+  });
+
+  // ── Fork Tree Popup ──────────────────────────────────────────
+  const popup = document.getElementById('fork-popup');
+  const popupTitle = document.getElementById('fork-popup-title');
+  const popupInfo = document.getElementById('fork-popup-info');
+  const popupSvg = document.getElementById('fork-popup-svg');
+  const popupClose = popup?.querySelector('.fork-popup-close');
+
+  // Escape before injecting into innerHTML/SVG. Terms like 'AT&T' / 'R&D' / english
+  // slugs carry & and < which would break the SVG <text> and info rows (converter.astro
+  // already escapes; index.astro did not — 2026-07-10 fix, defense-in-depth on trusted YAML).
+  // Raw values are kept for textContent / equality; e*() variants are for innerHTML sites.
+  function escHtml(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+  // 介面字（src/i18n/terminology.ts）也走同一個跳脫，跟資料一視同仁
+  const L = {
+    origin: escHtml(ui.origin),
+    forkPoint: escHtml(ui.forkPoint),
+    sameWord: escHtml(ui.sameWord),
+    taiwan: escHtml(ui.taiwan),
+    china: escHtml(ui.china),
+  };
+  function openForkPopup(btn) {
+    const tw = btn.dataset.tw;
+    const cn = btn.dataset.cn;
+    const origin = btn.dataset.origin;
+    const forkPoint = btn.dataset.forkPoint;
+    const forkType = btn.dataset.forkType;
+    const forkColor = btn.dataset.forkColor;
+    const twPath = btn.dataset.twPath;
+    const cnPath = btn.dataset.cnPath;
+    const eTw = escHtml(tw),
+      eCn = escHtml(cn),
+      eOrigin = escHtml(origin),
+      eForkPoint = escHtml(forkPoint),
+      eTwPath = escHtml(twPath),
+      eCnPath = escHtml(cnPath);
+
+    popupTitle.innerHTML = window.twmdIcon('leaf') + ' ';
+    popupTitle.append(`${tw}${cn && cn !== tw ? ` / ${cn}` : ''}`);
+
+    // Draw mini fork tree with SVG (no D3 needed for single term)
+    const W = 500,
+      H = 160;
+    const sameTerm = !cn || cn === tw;
+    popupSvg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    popupSvg.innerHTML = '';
+
+    // Layout: origin node left → fork point center → two branches right
+    const ox = 60,
+      oy = H / 2;
+    const fx = W * 0.45,
+      fy = H / 2;
+    const twX = W - 80,
+      twY = 50;
+    const cnX = W - 80,
+      cnY = H - 50;
+
+    // Path: origin → fork
+    const pathOriginFork = `M${ox},${oy} C${fx - 40},${oy} ${fx - 40},${fy} ${fx},${fy}`;
+    // Path: fork → taiwan
+    const pathTW = `M${fx},${fy} C${fx + 60},${fy} ${twX - 60},${twY} ${twX},${twY}`;
+    // Path: fork → china
+    const pathCN = sameTerm
+      ? ''
+      : `M${fx},${fy} C${fx + 60},${fy} ${cnX - 60},${cnY} ${cnX},${cnY}`;
+
+    const twColor = '#e74c3c';
+    const cnColor = '#3498db';
+    const originColor = '#888';
+
+    let svg = `
+      <path d="${pathOriginFork}" fill="none" stroke="${originColor}" stroke-width="2" stroke-dasharray="6,3"/>
+      <path d="${pathTW}" fill="none" stroke="${twColor}" stroke-width="2.5"/>
+      ${!sameTerm ? `<path d="${pathCN}" fill="none" stroke="${cnColor}" stroke-width="2.5"/>` : ''}
+      <circle cx="${ox}" cy="${oy}" r="6" fill="${originColor}"/>
+      <circle cx="${fx}" cy="${fy}" r="5" fill="#555"/>
+      <circle cx="${twX}" cy="${twY}" r="7" fill="${twColor}"/>
+      ${!sameTerm ? `<circle cx="${cnX}" cy="${cnY}" r="7" fill="${cnColor}"/>` : ''}
+      <text x="${ox}" y="${oy - 14}" text-anchor="middle" font-size="11" fill="#888">${L.origin}</text>
+      <text x="${fx}" y="${fy - 14}" text-anchor="middle" font-size="10" fill="#888">${eForkPoint || L.forkPoint}</text>
+      <text x="${twX}" y="${twY - 14}" text-anchor="middle" font-size="12" font-weight="700" fill="${twColor}">🇹🇼 ${eTw}</text>
+      ${!sameTerm ? `<text x="${cnX}" y="${cnY + 22}" text-anchor="middle" font-size="12" font-weight="700" fill="${cnColor}">🇨🇳 ${eCn}</text>` : ''}
+    `;
+
+    if (sameTerm) {
+      // F type: same word, different feel
+      svg += `<text x="${twX}" y="${twY + 20}" text-anchor="middle" font-size="10" fill="#888">${L.sameWord}</text>`;
+    }
+
+    popupSvg.innerHTML = svg;
+
+    // Info section
+    let info = '';
+    if (origin)
+      info += `<div class="info-row"><span class="info-label">${L.origin}</span><span>${eOrigin}</span></div>`;
+    if (twPath)
+      info += `<div class="info-row"><span class="info-label">${L.taiwan}</span><span>${eTwPath}</span></div>`;
+    if (cnPath)
+      info += `<div class="info-row"><span class="info-label">${L.china}</span><span>${eCnPath}</span></div>`;
+    popupInfo.innerHTML = info;
+
+    popup.classList.add('visible');
+    popup.setAttribute('aria-hidden', 'false');
+  }
+
+  function closeForkPopup() {
+    popup.classList.remove('visible');
+    popup.setAttribute('aria-hidden', 'true');
+  }
+
+  // Bind click events
+  document.querySelectorAll('.fork-tree-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openForkPopup(btn);
+    });
+  });
+
+  popupClose?.addEventListener('click', closeForkPopup);
+  popup?.addEventListener('click', (e) => {
+    if (e.target === popup) closeForkPopup();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && popup?.classList.contains('visible'))
+      closeForkPopup();
+  });
+</script>
+
+<style>
+  /* ── Filter bar collapse ─────────────────────────────────────
+     這條列是 sticky 的，裡面有 6 個分歧類型 + 40 幾個子分類按鈕。
+     在手機上它們疊起來會蓋掉大半個畫面，讀者往下捲也躲不掉
+     （issue #1612 / #1614 兩位讀者各自回報同一件事）。
+
+     預設值走 media query 而不是 JS：手機收起、桌機展開，關掉
+     JavaScript 也是這個行為。#filter-bar 的 data-filter-open 只在
+     使用者真的按了按鈕之後才出現，用來覆寫該尺寸的預設。 */
+  @media (max-width: 640px) {
+    #filter-bar:not([data-filter-open='true']) .js-filter-group {
+      display: none;
+    }
+  }
+  @media (min-width: 641px) {
+    #filter-bar[data-filter-open='false'] .js-filter-group {
+      display: none;
+    }
+  }
+  /* 展開時也不讓它吃掉整個畫面——子分類那組自己捲 */
+  #filter-bar .js-subcat-group {
+    max-height: 38vh;
+    overflow-y: auto;
+  }
+  #filter-bar[data-filter-open='false'] #filter-toggle-icon,
+  #filter-bar:not([data-filter-open='true']) #filter-toggle-icon {
+    transform: rotate(180deg);
+  }
+  @media (min-width: 641px) {
+    #filter-bar:not([data-filter-open='false']) #filter-toggle-icon {
+      transform: none;
+    }
+  }
+
+  /* ── Filter buttons (repeat × N fork types, per-type --fork-color
+     accent, JS-toggled .active state — scoped is cleaner than 7+
+     Tailwind arbitrary variants per button) ────────────────────── */
+  .filter-btn {
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    border: 1.5px solid #ddd;
+    background: white;
+    font-size: 0.82rem;
+    cursor: pointer;
+    color: #444;
+    transition: all 0.15s;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .filter-btn:hover {
+    border-color: var(--fork-color, #3498db);
+    color: var(--fork-color, #3498db);
+    background: color-mix(in srgb, var(--fork-color, #3498db) 8%, white);
+  }
+  .filter-btn.active {
+    background: var(--fork-color, #1a1a2e);
+    border-color: var(--fork-color, #1a1a2e);
+    color: white;
+  }
+  .filter-btn[data-fork='all'].active {
+    background: #1a1a2e;
+    border-color: #1a1a2e;
+  }
+
+  /* ── Subcategory buttons (same .active pattern) ──────────────── */
+  .subcat-btn {
+    padding: 0.2rem 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 999px;
+    background: white;
+    font-size: 0.72rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: #666;
+    white-space: nowrap;
+  }
+  .subcat-btn:hover {
+    border-color: #999;
+    color: #333;
+  }
+  .subcat-btn.active {
+    background: #1a1a2e;
+    color: white;
+    border-color: #1a1a2e;
+  }
+
+  /* ── Term card pattern (repeats × 100s of terms) ─────────────── */
+  .term-card {
+    background: white;
+    border-radius: 12px;
+    border: 1.5px solid #eee;
+    padding: 1.25rem 1.25rem 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    cursor: default;
+    transition:
+      box-shadow 0.18s,
+      border-color 0.18s;
+    outline: none;
+  }
+  .term-card:hover,
+  .term-card:focus {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.09);
+    border-color: #ccc;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .card-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+    flex: 1;
+  }
+  .taiwan-word {
+    font-family: var(--font-editorial, Georgia, serif);
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    font-weight: 700;
+    color: #1a1a2e;
+    line-height: 1.2;
+    word-break: keep-all;
+  }
+  /* When the term has a per-term page, the heading word becomes a link.
+     Keep the heading look; add a subtle underline-on-hover affordance. */
+  a.taiwan-word-link {
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.15s;
+  }
+  a.taiwan-word-link:hover {
+    color: #00695c;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .china-word {
+    font-size: 0.82rem;
+    color: #888;
+    word-break: keep-all;
+  }
+  .hk-word {
+    font-size: 0.78rem;
+    color: #aaa;
+    word-break: keep-all;
+  }
+  .card-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+    flex-shrink: 0;
+  }
+  .fork-tree-btn {
+    background: none;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0.15rem 0.35rem;
+    line-height: 1;
+    transition:
+      background 0.15s,
+      border-color 0.15s;
+    opacity: 0.6;
+  }
+  .fork-tree-btn:hover {
+    background: #f0f7f0;
+    border-color: #4a9;
+    opacity: 1;
+  }
+
+  /* ── Card children (.fork-badge / .fork-point) ──────────────── */
+  .fork-badge {
+    font-size: 0.72rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    border: 1px solid;
+    font-weight: 600;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+  .fork-point {
+    font-size: 0.72rem;
+    color: #aaa;
+    word-break: keep-all;
+    text-align: end;
+    max-width: 180px;
+  }
+  .card-notes-short {
+    font-size: 0.83rem;
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* ── 外語版才有的標籤：台灣說法／中國說法、詞義、「中文原文」 ──── */
+  .word-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #999;
+    line-height: 1.3;
+  }
+  .word-label-inline {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #999;
+    margin-inline-end: 0.4em;
+  }
+  .card-gloss {
+    font-size: 0.85rem;
+    color: #333;
+    line-height: 1.45;
+    margin: 0;
+  }
+  .zh-orig {
+    display: inline-block;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: #8a6d1f;
+    background: #fbf3dc;
+    border-radius: 4px;
+    padding: 0.05rem 0.35rem;
+    margin-inline-end: 0.45em;
+    vertical-align: 0.08em;
+  }
+  .expand-section h4 .zh-orig {
+    margin-inline-start: 0.5em;
+    margin-inline-end: 0;
+  }
+  .fork-legend summary {
+    list-style-position: inside;
+  }
+
+  /* ── Expand section ──────────────────────────────────────────── */
+  .card-expand {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .expand-content {
+    padding-top: 0.75rem;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 0.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .expand-section h4 {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #888;
+    margin: 0 0 0.25rem;
+  }
+  .expand-section p {
+    font-size: 0.82rem;
+    color: #444;
+    line-height: 1.6;
+    margin: 0;
+    white-space: pre-wrap;
+  }
+  .sources-section ul {
+    margin: 0;
+    padding: 0;
+    padding-inline-start: 1.1em;
+    list-style: disc;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .sources-section li {
+    font-size: 0.78rem;
+    color: #666;
+    line-height: 1.4;
+  }
+  .expand-english {
+    font-size: 0.78rem;
+    color: #888;
+    font-style: italic;
+    padding-top: 0.25rem;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  /* ── Expand toggle button ────────────────────────────────────── */
+  .expand-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.78rem;
+    color: #888;
+    padding: 0.4rem 0;
+    margin-top: 0.1rem;
+    width: 100%;
+    font-family: inherit;
+    transition: color 0.15s;
+  }
+  .expand-toggle:hover {
+    color: #1a1a2e;
+  }
+  .toggle-icon {
+    font-size: 0.65rem;
+    transition: transform 0.25s;
+    display: inline-block;
+  }
+
+  /* ── Fork popup (also still used by fork-graph popup CSS hooks
+     — the JS-rendered .info-row / .info-label content receives
+     styling via arbitrary child variants in the markup above) ── */
+</style>
