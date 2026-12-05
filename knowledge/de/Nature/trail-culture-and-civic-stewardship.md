@@ -1,9 +1,9 @@
 ---
-title: 'Wanderwegkultur und bürgerschaftlicher Schutz in Taiwan: Von der Trail-Pflege bis zur Citizen Science'
-description: 'Von der Vereinigung des Thousand Mile Trail Association (千里步道協會) bis zur iTrail-Plattform: Eine Erkundung der einzigartigen Kultur des Wegeschutzes und des wissenschaftlichen Engagements in Taiwan.'
+title: 'Taiwans Wanderweg-Kultur und bürgerschaftlicher Schutz'
+description: 'Im Jahr 2002 riefen Lin Zong-hong und Xu Ming-qian die Kampagne „Auf Wiedersehen, Steinstufen“ ins Leben und baten Wanderer, Fotos von Bauarbeiten an beschädigten Wegen aus verschiedenen Regionen einzusenden. Im Jahr 2006 initiierten Huang Wu-xiong, Ono und Xu Ren-xiu die „Thousand-Mile Trail“-Bewegung, woraufhin der Verband im Jahr 2012 die Forderung „Null Verlust an natürlichen Wanderwegen, Null Zuwachs an Betonwegen“ aufstellte. Das im Juni 2024 ins Leben gerufene iTrail Taiwan Trail Protection Network verzeichnete bis Oktober 2026 insgesamt 2702 Meldungen. Bei Untersuchungen der Bodenbeläge in den Vorstadt-Wanderwegen von Neu-Taipeh gaben Vereinsfreiwillige im Jahr 2014 bekannt, dass der Anteil an Betonwegen in Taipeh bei fast 75 % lag; eine Nachprüfung zehn Jahre später ergab einen Rückgang auf 47 %, obwohl die Betonflächen in der Region Neu-Taipeh netto dennoch um etwa 22 Kilometer zugenommen haben.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['Natur', 'Wanderweg', 'Citizen Science', 'Naturschutz']
+tags: ['Natur', 'Wanderwege', 'Citizen Science', 'Ökologischer Naturschutz']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:52+08:00'
+translatedAt: '2026-12-05T23:32:55.361998+00:00'
 ---
 
 # Wanderwegkultur und bürgerschaftlicher Schutz in Taiwan
