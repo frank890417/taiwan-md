@@ -1,17 +1,17 @@
 ---
-title: '대형 체조: 노래를 부르지 않지만 들리는 대만 3인조'
-description: '고시대학부중 합창단과 웅녀 합창단 학생 밴드에서부터 Fuji Rock 무대, Camp Flog Gnaw, ArcTangent에 이르기까지, 대형 체조는 13년 동안 보컬 없이도 세계가 들을 수 있는 대만 사운드를 만들어왔습니다. 2024년 골든 디스크 심사위원상을 수상한 후, 그들은 장기간 활동 중단을 선언했으며, 동시에 개봉하는 다큐멘터리 《꿈보다 더 현실》은 2023년 투어 직전의 해체 위기를 폭로합니다.'
+title: '엘리펀트 짐: 아무도 노래하지 않아도 노래가 들리는 대만 3인조'
+description: '일본 후지 록 레드 스테이지에서 세트리스트 전곡을 연주했고, 관객 3~4천 명이 처음부터 끝까지 가사 한 줄 듣지 못했지만, 이는 공연 사고가 아니었다. 애초에 엘리펀트 짐에게는 보컬이 없기 때문이다. 2012년 2월 가오슝에서 결성되어, 오빠 장카이샹(張凱翔)이 기타, 여동생 장카이팅(張凱婷)이 베이스 주선율을, 동생 두자친(涂嘉欽)이 드럼을 맡았다. 13년간 캠프 플로그 나우(Camp Flog Gnaw), 세 차례 SXSW, 영국 아크탠전트(ArcTangent) 무대에 올랐고, 미국 인디 레이블 탑셸프(Topshelf)와 계약했다. 2024년 금곡상 심사위원상 수상 후 긴 휴식기를 선언했고, 다큐멘터리 《꿈보다 더 진짜》가 투어 직전 해체 위기를 동시에 폭로했다.'
 date: 2026-06-18
 category: 'Music'
 tags:
   [
     '밴드',
-    '수학 록',
-    'instrumental',
+    '매스 록',
+    '인스트루멘탈',
     '가오슝',
     '국제 투어',
-    'Topshelf',
-    'Fuji Rock',
+    '탑셸프',
+    '후지 록',
     'SXSW',
   ]
 subcategory: '當代樂團 / 出海樂團'
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T04:34:20.316975+00:00'
+translatedAt: '2026-12-05T02:48:20.353993+00:00'
 ---
 
 # 대형 체조: 노래를 부르지 않았지만 들을 수 있는 타이완 3인조
