@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T19:49:46+08:00",
-    "zhCommitHead": "44554ec344",
+    "lastUpdated": "2026-12-05T19:52:06+08:00",
+    "zhCommitHead": "7deae2be9b",
     "totalZh": 1206,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1206,
-        "fresh": 1165,
+        "fresh": 1166,
         "stale": 7,
-        "metadata_stale": 29,
+        "metadata_stale": 28,
         "missing": 5,
         "orphan": 0
       },
@@ -36,9 +36,9 @@
       },
       "ko": {
         "total_zh": 1206,
-        "fresh": 1162,
+        "fresh": 1163,
         "stale": 11,
-        "metadata_stale": 28,
+        "metadata_stale": 27,
         "missing": 5,
         "orphan": 0
       },
@@ -76,9 +76,9 @@
       },
       "pt": {
         "total_zh": 1206,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 6,
-        "metadata_stale": 28,
+        "metadata_stale": 27,
         "missing": 5,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1206,
-        "fresh": 1120,
+        "fresh": 1121,
         "stale": 27,
-        "metadata_stale": 54,
+        "metadata_stale": 53,
         "missing": 5,
         "orphan": 0
       }
@@ -40030,20 +40030,18 @@
         "en": {
           "path": "en/Art/taiwanese-cinema.md",
           "translatedFrom": "Art/台灣電影.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
-          "translatedAt": "2026-11-19T06:12:44.577243+00:00",
+          "translatedAt": "2026-12-05T11:50:26.118824+00:00",
           "translationLastCommit": "7815c472",
           "translationLastModified": "2026-11-19T15:31:23+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 70088,
+          "bytes": 70299,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/taiwanese-cinema.md",
@@ -40066,20 +40064,18 @@
         "ko": {
           "path": "ko/Art/taiwanese-cinema.md",
           "translatedFrom": "Art/台灣電影.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "1fd605b8a4",
           "sourceContentHash": "sha256:801c0bf77fbb44e8",
           "sourceBodyHash": "sha256:d018fcf42d34d25c",
-          "translatedAt": "2026-11-03T18:08:07.529897+00:00",
+          "translatedAt": "2026-12-05T11:50:42.738583+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 69975,
+          "bytes": 70382,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Art/taiwanese-cinema.md",
@@ -41864,8 +41860,8 @@
           "sourceContentHash": "sha256:c319037b014f6d92",
           "sourceBodyHash": "sha256:e70331ca189709d8",
           "translatedAt": "2026-12-05T10:59:50.679543+00:00",
-          "translationLastCommit": "157edcc5",
-          "translationLastModified": "2026-12-05T15:05:00+08:00",
+          "translationLastCommit": "7deae2be",
+          "translationLastModified": "2026-12-05T19:49:46+08:00",
           "inferred": false,
           "footnoteDefs": 100,
           "bytes": 81640,
@@ -44876,20 +44872,18 @@
         "de": {
           "path": "de/Art/yeh-ting-hao.md",
           "translatedFrom": "Art/葉廷皓.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:a5453a6f1dbec222",
           "sourceBodyHash": "sha256:8bfc60cfb32ca5a1",
-          "translatedAt": "2026-09-26T23:27:07+08:00",
+          "translatedAt": "2026-12-05T11:50:12.743896+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 59204,
+          "bytes": 59740,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -58196,20 +58190,18 @@
         "pt": {
           "path": "pt/Lifestyle/taiwan-street-trees.md",
           "translatedFrom": "Lifestyle/台灣行道樹.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:7bab938a85015557",
           "sourceBodyHash": "sha256:800ceb548d451acd",
-          "translatedAt": "2026-09-09T15:25:08+08:00",
+          "translatedAt": "2026-12-05T11:01:36.005935+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 92387,
+          "bytes": 100198,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Lifestyle/taiwan-street-trees.md",
@@ -87554,11 +87546,11 @@
           "sourceContentHash": "sha256:322c4c022d4678f9",
           "sourceBodyHash": "sha256:68d627d331e8bf54",
           "translatedAt": "2026-12-05T10:44:16.289277+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "7deae2be",
+          "translationLastModified": "2026-12-05T19:49:46+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 53079,
+          "bytes": 53081,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -96444,8 +96436,8 @@
           "sourceContentHash": "sha256:e17f8ccac18bf65b",
           "sourceBodyHash": "sha256:65e86904ae441416",
           "translatedAt": "2026-12-05T10:03:34.875044+00:00",
-          "translationLastCommit": "c0e73f55",
-          "translationLastModified": "2026-10-10T23:13:40+08:00",
+          "translationLastCommit": "7deae2be",
+          "translationLastModified": "2026-12-05T19:49:46+08:00",
           "inferred": false,
           "footnoteDefs": 45,
           "bytes": 72401,
@@ -210830,11 +210822,11 @@
           "sourceContentHash": "sha256:2be6a02448305e7a",
           "sourceBodyHash": "sha256:da886e84510f3d63",
           "translatedAt": "2026-12-05T10:14:26.510116+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "7deae2be",
+          "translationLastModified": "2026-12-05T19:49:46+08:00",
           "inferred": false,
           "footnoteDefs": 32,
-          "bytes": 60140,
+          "bytes": 60148,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
