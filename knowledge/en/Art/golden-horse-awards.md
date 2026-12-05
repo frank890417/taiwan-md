@@ -315,7 +315,7 @@ This article uses 5 Creative Commons licensed images, all cached in `public/arti
 
 [^39]: [44th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2007) — Official nominees and winners database 2007 page; Best Feature Film was "Lust, Caution", Ang Lee won Best Director for the same film.
 
-[^40]: [46th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Official nominees and winners database 2009 page; Best Feature Film was "Cannot Live Without You", Doze Niu won Best Director for the same film.
+[^40]: [46th Golden Horse Awards Nominees and Winners List (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Official nominees and winners database 2009 page; Best Feature Film was "No Puedo Vivir Sin Ti", Leon Dai won Best Director for the same film.
 
 [^41]: [Nominees and Winners Database 1996–2009 (Taipei Golden Horse Film Festival Executive Committee)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=1997) — Official nominees and winners database yearly pages; this page shows 1997 "Comrades: Almost a Love Story" won Best Feature Film, other editions switched via URL parameters, e.g. [2003 "Infernal Affairs"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2003), [2005 "Kung Fu Hustle"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2005).
 

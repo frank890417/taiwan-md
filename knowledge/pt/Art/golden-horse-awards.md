@@ -314,7 +314,7 @@ Este artigo utiliza 5 imagens sob licença Creative Commons, todas armazenadas e
 
 [^39]: [Lista de Indicados e Vencedores da 44ª Edição (Comitê Executivo do Golden Horse Awards de Taipei)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2007) — Página de 2007 do banco de dados oficial de indicados e vencedores; o Melhor Filme de Drama foi "Lust, Caution", e Ang Lee venceu como Melhor Diretor pelo mesmo filme.
 
-[^40]: [Lista de Indicados e Vencedores da 46ª Edição (Comitê Executivo do Golden Horse Awards de Taipei)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Página de 2009 do banco de dados oficial de indicados e vencedores; o Melhor Filme de Drama foi "Cape No. 7", e Leon Dai venceu como Melhor Diretor pelo mesmo filme.
+[^40]: [Lista de Indicados e Vencedores da 46ª Edição (Comitê Executivo do Golden Horse Awards de Taipei)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2009) — Página de 2009 do banco de dados oficial de indicados e vencedores; o Melhor Filme de Drama foi "No Puedo Vivir Sin Ti", e Leon Dai venceu como Melhor Diretor pelo mesmo filme.
 
 [^41]: [Banco de Dados de Indicados e Vencedores 1996–2009 (Comitê Executivo do Golden Horse Awards de Taipei)](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=1997) — Páginas por edição do banco de dados oficial; esta página refere-se a "Comrades: Almost a Love Story" vencendo o Melhor Filme de Drama em 1997, e as demais edições podem ser alternadas via parâmetros de URL, como [2003 "Infernal Affairs"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2003) e [2005 "Kung Fu Hustle"](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2005).
 
