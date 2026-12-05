@@ -1,11 +1,11 @@
 ---
-title: 'Giftkartoffeln: Jenseits von 200 ppm gibt es noch 30 ppm, 14 Tage und 15 Jahre an Narben der Lebensmittelsicherheit'
-description: 'Am 29. April 2026 kritisierte Chen Binhua, Sprecher des Taiwan-Büros Chinas, die Regierung Lai Ching-te mit dem Begriff „Giftkartoffeln“ und warf ihr vor, die Gesundheit der Bevölkerung erneut als Eintrittskarte für die Anbiederung an die USA zu opfern. Der eigentliche Kern des Streits erstreckt sich über drei Ebenen: der 150-fache Unterschied bei CIPC-Rückständen (Keimhemmer) zwischen EU 0,2 und Taiwan 30 ppm, wie 85 tatsächlich eingestellte Grenzbeamte 300 Millionen Stück „einzeln prüfen“ sollen, und die seit dem Plastifizierer-Skandal 2011 angesammelten 15 Jahre an Narben der Lebensmittelsicherheit — das Fundament, auf dem diese Erzählung fußt.'
+title: 'Giftige Kartoffeln: Jenseits von 200 ppm – 30 ppm, 14 Tage und 15 Jahre Narben der Lebensmittelsicherheit'
+description: 'Das taiwanisch-amerikanische Abkommen über gegenseitigen Handel, das am 16. Januar 2026 ein MOU unterzeichnete und am 13. Februar 2026 die Unterzeichnung abschloss, änderte die Regelung für US-Verarbeitungskartoffeln: geringe Keimung wird nun stückweise aussortiert, und Solanin unter 200 ppm wird zugelassen. Am 29. April kritisierte Chen Binhua, Sprecher des Taiwan Affairs Office, mit den Begriffen „giftige Kartoffeln“ und „Investiturgeschenk“; der Festlandausschuss, das Gesundheits- und Wohlfahrtsministerium und der Exekutiv-Yuan wiesen dies am selben Tag zurück. Der Streit erstreckt sich über drei Ebenen: Rückstände des Keimhemmstoffs CIPC – Taiwan 30 ppm gegenüber EU 0,01 ppm –, wie 85 tatsächlich eingestellte Grenzbeamte jährlich 300 Millionen Knollen kontrollieren sollen, sowie die seit dem Plastifizierer-Skandal 2011 angesammelten 15 Jahre Narben in der Lebensmittelsicherheit.'
 date: 2026-04-30
 category: 'Society'
 tags:
   [
-    'Giftkartoffeln',
+    'Giftige Kartoffeln',
     'Lebensmittelsicherheit',
     'Kognitive Kriegsführung',
     'Cross-Strait-Beziehungen',
@@ -19,14 +19,14 @@ featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
 image: '/article-images/society/du-mali-maine-potato-1940.webp'
-imageAlt: 'Kartoffelerntezeit in Aroostook County, Maine, USA (1940, aufgenommen von der US Farm Security Administration; Schulen öffneten nicht vor Abschluss der Kartoffelernte) — das wahre Gesicht US-amerikanischer Kartoffeln vor ihrem Transport nach Taiwan'
+imageAlt: 'Die Kartoffelerntezeit in Aroostook County, Maine, USA (1940, aufgenommen von der US Farm Security Administration; Schulen öffneten nicht vor Abschluss der Kartoffelernte) – das wahre Aussehen US-amerikanischer Kartoffeln vor ihrem Transport nach Taiwan'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/毒馬鈴薯認知作戰.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:6f804a54cc46f969'
 sourceBodyHash: 'sha256:891cffde295deb7f'
-translatedAt: '2026-09-26T08:53:31.611297+00:00'
+translatedAt: '2026-12-05T01:13:09.127140+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am 29. April 2026 verwendete Chen Bin-hua, Sprecher des Taiwan-Büros Chinas, auf einer routinemäßigen Pressekonferenz den Begriff „giftige Kartoffeln“, um die DPP-Regierung dafür zu kritisieren, sie habe „offenbar die Untergrenze der Lebensmittelsicherheit aufgegeben“ und „nach der Öffnung für Ractopamin-Schweinefleisch nun giftige Kartoffeln auf die Tische der taiwanesischen Bevölkerung gebracht“. Der Auslöser war die Anpassung der Einfuhrquarantänebedingungen für US-amerikanische Verarbeitungskartoffeln im Rahmen des am 16. Januar unterzeichneten MOU und am 13. Februar finalisierten taiwanisch-US-amerikanischen „Abkommens über gleichberechtigten Handel“ (ART): Bei geringem Keimansatz wird nun „jede einzelne Kartoffel aussortiert“ statt die gesamte Charge zurückzuweisen, und Kartoffeln mit einem Solanin-Gehalt unter 200 ppm dürfen passieren. Der Festlandausschuss, das Gesundheitsministerium und der Exekutiv-Yuan wiesen dies am selben Tag, dem 29. April, zurück. Doch die „Wahrheit“ erstreckt sich über drei Ebenen. Um diesen Narrativkrieg zu durchschauen, muss man gleichzeitig die wissenschaftliche Ebene betrachten (Was sind 200 ppm? Dahinter stehen noch 30 ppm), die Governance-Ebene (wie können 85 Grenzbeamte bei einem in 28 Tagen abgeschlossenen Abkommen „jede einzelne Kartoffel prüfen“?) und die Vertrauensebene (die 15 Jahre Narben vom Plastifizierer-Skandal 2011 bis zum Ractopamin-Schweinefleisch 2024). Das KPCh-Narrativ **trifft genau** dieses Fundament — und das Fundament ist real.

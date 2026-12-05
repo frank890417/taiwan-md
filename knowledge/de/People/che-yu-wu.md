@@ -1,11 +1,11 @@
 ---
-title: 'Che-Yu Wu: Vom Flipperautomaten zu den weißen Wänden Venedigs – der Uhrmacher, der mit 0 und 1 der Seele naht'
-description: "Ein taiwanesischer Junge, der von Systemen fasziniert war, begann mit Flipperautomaten, Flash-Animationen und biologischen Simulatoren und gelangte bis zur Venedig-Biennale, Art Blocks und der Taipei-101-Trilogie-Ausstellung. Dazwischen erlebte er NFT-Erlöse in Milliardenhöhe, den FTX-Crash über Nacht und einen Neuanfang im Zeichen von Camus' Absurdismus. Er nennt sich selbst einen „alten Uhrmacher“, besteht darauf, im Zeitalter der KI-generierten Flut die Mechanismen selbst von Hand zu entwerfen, und widmet einen Teil seiner Zeit dem Schreiben von Markdown, um Taiwan im KI-Zeitalter eine echte SSOT (Single Source of Truth) zu hinterlassen."
+title: 'Che-Yu Wu: Vom Flipperautomaten zu den weißen Wänden Venedigs – Ein Uhrmacher, der mit Nullen und Einsen der Seele näherkommt'
+description: 'Ein New-Media-Künstler, der sich selbst als „alter Uhrmacher“ bezeichnet. Geboren 1995 in Taipeh, Absolvent des Fachbereichs Elektrotechnik der National Yang Ming Chiao Tung University und Master in Integrated Digital Media der New York University. 2021 gehörte er zu den ersten taiwanischen Künstlern, die auf Art Blocks vertreten waren; mit 26 Jahren erreichte sein Vermögen die Marke von NT$ 100 Millionen und er landete auf dem Cover des Magazins Vision. Nach dem Zusammenbruch von FTX im Jahr 2022, der ihn über Nacht alles kostete, sagte er: „Eigentlich bin ich froh, dass dieses Ereignis eingetreten ist“. 2023 veranstaltete er seine Einzelausstellung „Formula of All Things“ im Taipei 101; 2024 brachte er sein Werk „Soul Fish“ in die Sektion Personal Structures der 60. Biennale von Venedig; 2026 initiierte er die Open-Source-Wissensdatenbank Taiwan.md, um eine Single Source of Truth (SSOT) für die Wissenshoheit Taiwans im KI-Zeitalter zu schaffen.'
 date: 2026-04-20
 category: 'People'
 tags:
   [
-    'Neue Medienkunst',
+    'New Media Art',
     'Generative Kunst',
     'Programmierkunst',
     'NFT',
@@ -13,9 +13,9 @@ tags:
     'Che-Yu Wu',
     'Che-Yu Wu',
     'Taiwan.md',
-    'Weltformel',
-    'Seelenfisch',
-    'Venedig-Biennale',
+    'Formula of All Things',
+    'Soul Fish',
+    'Biennale von Venedig',
   ]
 subcategory: '新媒體藝術'
 author: 'Taiwan.md Contributors'
@@ -324,10 +324,10 @@ lifeTree:
           note: '中間路徑：自己彈、給朋友聽，不上傳。但「讓陌生人聽」這個邊界沒被跨過，二十年的沉默就還在那裡。'
       sources: ['^34', '^36']
 translatedFrom: 'People/吳哲宇.md'
-sourceCommitSha: '22108ed2'
+sourceCommitSha: '2bed706fb1'
 sourceContentHash: 'sha256:0e292f506d0cb8f2'
 sourceBodyHash: 'sha256:d5006d749a563353'
-translatedAt: '2026-09-25T08:36:40.937122+00:00'
+translatedAt: '2026-12-05T00:50:18.818394+00:00'
 ---
 
 > **30 Sekunden Überblick:** Wu Che-yu (Che-Yu Wu, 1995 in Taipeh geboren), Medienkünstler, Creative Coder, Pädagoge. Absolvent der Elektrotechnik der National Yang Ming Chiao Tung University, Master in Integrated Digital Media an der New York University. 2021 wurde er einer der ersten taiwanesischen Künstler auf Art Blocks; das Titelthema von Global Views Monthly beschrieb ihn als „Vermögen über 100 Millionen mit 26 Jahren“; ein Jahr später brach FTX zusammen und sein Vermögen ging auf null zurück – in einem Interview sagte er: „Ich bin eigentlich froh, dass dieses Ereignis passiert ist.“ 2023 kehrte er für seine Soloausstellung «Weltformel» nach Taipei 101 zurück, 2024 trat er in die 60. Venedig-Biennale im Bereich Personal Structures ein. Er nennt sich selbst „alten Uhrmacher“, im März 2026 initiierte er das Open-Source-Projekt Taiwan.md, um für die Wissenssouveränität Taiwans im KI-Zeitalter ein SSOT zu hinterlassen; im selben Monat erhielt ein Facebook-Post zum Muse-KI-Symbiose-Experiment über 6000 Likes. Er nähert sich mit 0 und 1 der Seele, wird sie nie vollständig überlappen können, doch genau dieser Annäherungsprozess selbst ist das Werk.
