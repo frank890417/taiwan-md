@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-05T22:00:47+08:00",
-    "zhCommitHead": "17b17f4d31",
+    "lastUpdated": "2026-12-05T22:07:54+08:00",
+    "zhCommitHead": "bf9a9918cb",
     "totalZh": 1206,
     "activeLanguages": [
       "en",
@@ -20,41 +20,41 @@
     "summary": {
       "en": {
         "total_zh": 1206,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 6,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 5,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1206,
-        "fresh": 1173,
+        "fresh": 1174,
         "stale": 2,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 5,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1206,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 8,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 5,
         "orphan": 0
       },
       "es": {
         "total_zh": 1206,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 10,
-        "metadata_stale": 24,
+        "metadata_stale": 23,
         "missing": 5,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1206,
-        "fresh": 1168,
+        "fresh": 1169,
         "stale": 6,
-        "metadata_stale": 27,
+        "metadata_stale": 26,
         "missing": 5,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1206,
-        "fresh": 1124,
+        "fresh": 1125,
         "stale": 27,
-        "metadata_stale": 50,
+        "metadata_stale": 49,
         "missing": 5,
         "orphan": 0
       }
@@ -5908,20 +5908,18 @@
         "fr": {
           "path": "fr/Music/sunset-rollercoaster.md",
           "translatedFrom": "Music/落日飛車.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:a199eb8f6aa7f0fc",
           "sourceBodyHash": "sha256:2680b892b33ad9fa",
-          "translatedAt": "2026-09-21T21:54:26.254195+00:00",
+          "translatedAt": "2026-12-05T14:05:16.905788+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 49058,
+          "bytes": 49478,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Music/sunset-rollercoaster.md",
@@ -10104,20 +10102,18 @@
         "en": {
           "path": "en/Economy/taiwan-uniform-invoice.md",
           "translatedFrom": "Economy/發票.md",
-          "sourceCommitSha": "be13f0452",
+          "sourceCommitSha": "2b6d78482c",
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
-          "translatedAt": "2026-11-19T06:32:52.728537+00:00",
+          "translatedAt": "2026-12-05T14:01:39.160478+00:00",
           "translationLastCommit": "7815c472",
           "translationLastModified": "2026-11-19T15:31:23+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 59339,
+          "bytes": 59750,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/taiwan-uniform-invoice.md",
@@ -10144,8 +10140,8 @@
           "sourceContentHash": "sha256:3dd86d4390d8efbd",
           "sourceBodyHash": "sha256:971a1a8aa9b5930a",
           "translatedAt": "2026-12-05T13:25:41.064808+00:00",
-          "translationLastCommit": "f9b336ee",
-          "translationLastModified": "2026-11-19T13:07:17+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 54869,
@@ -23986,8 +23982,8 @@
           "sourceContentHash": "sha256:bfe2de7b51151cc7",
           "sourceBodyHash": "sha256:5858aa8df9b036bf",
           "translatedAt": "2026-12-05T18:59:18+08:00",
-          "translationLastCommit": "980b98da",
-          "translationLastModified": "2026-09-13T01:59:35+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 25533,
@@ -77716,20 +77712,18 @@
         "de": {
           "path": "de/Society/benzopyrene-food-safety-incident.md",
           "translatedFrom": "Society/苯駢芘食安事件.md",
-          "sourceCommitSha": "69b3afd91",
-          "sourceContentHash": "sha256:036e3f58784db1c4",
+          "sourceCommitSha": "63a5d7b598",
+          "sourceContentHash": "sha256:da39db3f5bf79f35",
           "sourceBodyHash": "sha256:03c7ddf0f1c105ec",
-          "translatedAt": "2026-09-26T12:47:01.002921+00:00",
+          "translatedAt": "2026-12-05T13:47:15.115684+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 74,
-          "bytes": 108559,
+          "bytes": 111569,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -111204,20 +111198,18 @@
         "ja": {
           "path": "ja/People/cang-lan-ge-doctor.md",
           "translatedFrom": "People/蒼藍鴿.md",
-          "sourceCommitSha": "eaf22e5cf8",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:1a1a9598d9221fe9",
           "sourceBodyHash": "sha256:74a863b5d0baa755",
-          "translatedAt": "2026-11-25T06:50:43.351053+00:00",
+          "translatedAt": "2026-12-05T14:02:53.129510+00:00",
           "translationLastCommit": "59467495",
           "translationLastModified": "2026-11-25T15:40:41+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 34569,
+          "bytes": 34506,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/cang-lan-ge-doctor.md",
@@ -136824,20 +136816,18 @@
         "es": {
           "path": "es/People/red-shin-minecraft-youtuber.md",
           "translatedFrom": "People/阿神.md",
-          "sourceCommitSha": "2a5b98d9cd",
+          "sourceCommitSha": "b864b73411",
           "sourceContentHash": "sha256:5d4d8978fc43c7cd",
           "sourceBodyHash": "sha256:02c4e1b3fececdae",
-          "translatedAt": "2026-11-27T00:13:50.334959+00:00",
+          "translatedAt": "2026-12-05T14:04:14.843098+00:00",
           "translationLastCommit": "f3fb0167",
           "translationLastModified": "2026-11-27T09:03:31+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 35812,
+          "bytes": 35777,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/red-shin-minecraft-youtuber.md",
@@ -169692,20 +169682,18 @@
         "ko": {
           "path": "ko/Food/taiwan-breakfast-culture.md",
           "translatedFrom": "Food/台灣早餐文化.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "f968b88fb5",
           "sourceContentHash": "sha256:592a1ee77a9e83df",
           "sourceBodyHash": "sha256:be2608c0c19c56d2",
-          "translatedAt": "2026-09-24T00:03:11.084053+00:00",
+          "translatedAt": "2026-12-05T14:03:25.481185+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 41,
-          "bytes": 63704,
+          "bytes": 63945,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Food/taiwan-breakfast-culture.md",
@@ -171320,8 +171308,8 @@
           "sourceContentHash": "sha256:84fedf7e71c858f7",
           "sourceBodyHash": "sha256:11af51a72bee452a",
           "translatedAt": "2026-12-05T12:55:15.372765+00:00",
-          "translationLastCommit": "71a5bc17",
-          "translationLastModified": "2026-09-13T07:31:11+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 37180,
@@ -217850,8 +217838,8 @@
           "sourceContentHash": "sha256:5faf80cdc2b8a27e",
           "sourceBodyHash": "sha256:9fcb7bf07ccdb803",
           "translatedAt": "2026-12-05T12:23:30.630781+00:00",
-          "translationLastCommit": "393eb40b",
-          "translationLastModified": "2026-09-14T23:57:45+08:00",
+          "translationLastCommit": "bf9a9918",
+          "translationLastModified": "2026-12-05T22:00:47+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 40126,
