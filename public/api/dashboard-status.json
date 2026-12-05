@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T22:08:23.273Z",
+  "generated_at": "2026-12-05T18:10:58.833Z",
   "routines": {
-    "fetched_at": "2026-12-05T06:08:20+08:00",
+    "fetched_at": "2026-12-06T02:10:55+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -10,12 +10,8 @@
         "cadence_human": "每天 07:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-04T07:13:56+08:00",
+        "last_fire": "2026-12-05T07:15:12+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -66,6 +62,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -76,12 +76,8 @@
         "cadence_human": "每天 00:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-05T00:51:13+08:00",
+        "last_fire": "2026-12-06T01:02:58+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -132,6 +128,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "fired"
           }
         ]
@@ -142,12 +142,8 @@
         "cadence_human": "每天 06:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-04T06:07:43+08:00",
+        "last_fire": "2026-12-05T06:09:47+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -198,6 +194,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -211,10 +211,6 @@
         "last_fire": "2026-11-29T03:17:29+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-23",
             "state": "idle"
           },
@@ -264,6 +260,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -274,12 +274,8 @@
         "cadence_human": "每天 05:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-04T06:14:49+08:00",
+        "last_fire": "2026-12-05T06:13:59+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -330,6 +326,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -343,10 +343,6 @@
         "last_fire": null,
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-23",
             "state": "idle"
           },
@@ -396,6 +392,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -406,12 +406,8 @@
         "cadence_human": "每天 08:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-04T08:32:53+08:00",
+        "last_fire": "2026-12-05T09:09:55+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -462,6 +458,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -472,12 +472,8 @@
         "cadence_human": "每週日 01:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-29T01:03:01+08:00",
+        "last_fire": "2026-12-06T01:06:38+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "idle"
@@ -529,6 +525,10 @@
           {
             "date": "2026-12-05",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
           }
         ]
       },
@@ -541,10 +541,6 @@
         "last_fire": "2026-07-18T19:09:26+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-23",
             "state": "missed"
           },
@@ -594,6 +590,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -607,10 +607,6 @@
         "last_fire": "2026-11-29T21:08:30+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-23",
             "state": "idle"
           },
@@ -660,6 +656,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -673,10 +673,6 @@
         "last_fire": "2026-12-05T05:39:53+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-23",
             "state": "fired"
           },
@@ -727,6 +723,10 @@
           {
             "date": "2026-12-05",
             "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "idle"
           }
         ]
       },
@@ -739,10 +739,6 @@
         "last_fire": "2026-11-29T04:08:14+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
-          {
             "date": "2026-11-23",
             "state": "idle"
           },
@@ -792,6 +788,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -802,12 +802,8 @@
         "cadence_human": "每天 06:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-04T06:42:27+08:00",
+        "last_fire": "2026-12-05T06:41:41+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "fired"
-          },
           {
             "date": "2026-11-23",
             "state": "fired"
@@ -858,6 +854,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -871,10 +871,6 @@
         "last_fire": "2026-06-14T08:03:52+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-23",
             "state": "missed"
           },
@@ -924,6 +920,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -937,10 +937,6 @@
         "last_fire": "2026-06-14T17:40:39+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-23",
             "state": "missed"
           },
@@ -990,6 +986,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -1003,10 +1003,6 @@
         "last_fire": "2026-11-30T01:15:25+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "idle"
-          },
-          {
             "date": "2026-11-23",
             "state": "fired"
           },
@@ -1056,6 +1052,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -1066,12 +1066,8 @@
         "cadence_human": "每月 5 日 10:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-05T11:00:53+08:00",
+        "last_fire": "2026-12-05T10:53:13+08:00",
         "grid14": [
-          {
-            "date": "2026-11-22",
-            "state": "idle"
-          },
           {
             "date": "2026-11-23",
             "state": "idle"
@@ -1122,6 +1118,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -1135,10 +1135,6 @@
         "last_fire": "2026-11-29T02:06:19+08:00",
         "grid14": [
           {
-            "date": "2026-11-22",
-            "state": "missed"
-          },
-          {
             "date": "2026-11-23",
             "state": "idle"
           },
@@ -1188,6 +1184,10 @@
           },
           {
             "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
             "state": "idle"
           }
         ]
@@ -1361,7 +1361,7 @@
     {
       "ts": "2026-12-03",
       "level": "yellow",
-      "text": "MEMORY.md 索引 inline 99 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "text": "MEMORY.md 索引 inline 114 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
       "source": "MEMORY.md"
     },
     {
@@ -1373,7 +1373,7 @@
     {
       "ts": "2026-10-23",
       "level": "yellow",
-      "text": "資料台灣 10/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 704 天）、nhi-coverage（年資料，期間到 2024-12-31，已 704 天）、rd-gdp（年資料，期間到 2024-12-31，已 704 天）、ghg-emissions（年資料，期間到 2024-12-31，已 704 天）、museums（年資料，期間到 2024-12-31，已 704 天） 等 10 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "text": "資料台灣 9/66 個指標的數字過期：median-earnings（年資料，期間到 2024-12-31，已 705 天）、nhi-coverage（年資料，期間到 2024-12-31，已 705 天）、rd-gdp（年資料，期間到 2024-12-31，已 705 天）、ghg-emissions（年資料，期間到 2024-12-31，已 705 天）、museums（年資料，期間到 2024-12-31，已 705 天） 等 9 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json"
     },
     {
@@ -1385,29 +1385,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-04T21:41:00Z",
+      "ts": "2026-12-05T17:24:52Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [routine] twmd-routine-sync: 收成與用語兩份排程 prompt 照 git 更新，機器舊版存證"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 巴別塔夜班續命，九篇新文卡在輪首 slug 表的原因修掉，日記補五語"
     },
     {
-      "ts": "2026-12-04T21:23:13Z",
+      "ts": "2026-12-05T17:07:57Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: ja 批次 12 篇（unified dispatcher, worker=macm4max+nemo）"
+      "title": "Deploy to Cloudflare: 🧬 [routine] memory: 選後一週探測收官，三條進 INBOX、黃仁勳那條期限改到聽證後"
     },
     {
-      "ts": "2026-12-04T21:10:39Z",
-      "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: pt 批次 12 篇（unified dispatcher, worker=macm4max+nemo）"
+      "ts": "2026-12-05T16:59:09Z",
+      "conclusion": "failure",
+      "title": "PR Frontmatter Gate: Create 顏睿軍.md"
     },
     {
-      "ts": "2026-12-04T20:37:50Z",
+      "ts": "2026-12-05T16:59:09Z",
+      "conclusion": "success",
+      "title": "PR Content Review: Create 顏睿軍.md"
+    },
+    {
+      "ts": "2026-12-05T16:47:27Z",
       "conclusion": "success",
       "title": "Deploy to Cloudflare: Merge remote-tracking branch 'origin/main'"
-    },
-    {
-      "ts": "2026-12-04T20:26:34Z",
-      "conclusion": "success",
-      "title": "Routine stall alert: Routine stall alert"
     }
   ]
 }
