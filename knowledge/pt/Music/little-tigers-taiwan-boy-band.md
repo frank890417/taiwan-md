@@ -1,16 +1,16 @@
 ---
-title: 'Little Tigers: Melodia comprada, preenchida com a própria juventude'
-description: 'Em 1988, um programa de talentos da CTS procurava três rapazes para acompanhar as Little Cats em canto e dança, e acabou selecionando um grupo idol que fazia covers de músicas japonesas e imitava o grupo japonês Shonentai. De vender 200 mil cópias em cinco dias, a ser perseguidos por fãs de Taipei a Kaohsiung, até cruzarem o Estreito em 1991. Quase todas as peças eram importadas, mas Taiwan o registrou como a juventude mais sólida de uma geração, e os três membros mais famosos acabaram todos cruzando o Estreito.'
+title: 'Little Tigers: Melodias compradas, preenchidas com a própria juventude'
+description: 'Em julho de 1988, o programa de talentos da CTS, "Youth Showdown", selecionou três rapazes para acompanhar o grupo feminino Little Cats, criando um grupo de ídolos planejado: seguindo o modelo do grupo japonês Shonentai, o maior sucesso, "Green Apple Paradise", foi adquirido através dos direitos autorais da canção original do Shonentai com nova letra em chinês. O primeiro álbum, lançado em 1989, vendeu quase 200 mil cópias em cinco dias, com fãs seguindo o grupo de Taipei até Kaohsiung; em 1991, eles levaram a juventude para além do Estreito. Embora quase todas as peças fossem importadas, Taiwan metabolizou isso na memória de juventude mais sólida de uma geração inteira.'
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
 tags:
   [
-    'Música pop taiwanesa',
-    'Grupo idol',
+    'música pop taiwanesa',
+    'grupo de ídolos',
     'Little Tigers',
-    'Música dos anos 80',
-    'Cultura da juventude',
+    'música dos anos 80',
+    'cultura juvenil',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-10T03:38:09.628347+00:00'
+translatedAt: '2026-12-05T16:36:11.607339+00:00'
 ---
 
 # Pequenos Tigres: a melodia comprada, preenchida com a própria juventude

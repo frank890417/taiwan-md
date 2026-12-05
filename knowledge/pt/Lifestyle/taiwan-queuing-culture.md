@@ -1,12 +1,12 @@
 ---
-title: 'Fila na Tailândia: da ordem exigida à equidade compartilhada'
-description: 'Em 1979, a prefeitura de Taipei incorporou a fila na governança urbana; plataformas de metrô, máquinas de chamada em restaurantes e as filas diante dos snacks populares transformaram posteriormente essa disciplina corporal em uma linguagem de equidade para serviços cotidianos. A fila parece desperdiçar tempo, mas permite que estranhos compartilhem uma regra visível.'
+title: 'Filas em Taiwan: Da ordem imposta à justiça compartilhada'
+description: 'Em janeiro de 1979, o então prefeito de Taipei, Lee Teng-hui, propôs o conceito do Movimento de Filas, integrando a ordem de chegada e o civismo na governança urbana; após a inauguração da Linha Wuzhou do metrô em 1996, as marcações nas plataformas e a regra de desembarcar antes de embarcar transformaram essa disciplina corporal em um hábito diário de deslocamento, enquanto os sistemas de chamada converteram o posicionamento físico em números rastreáveis. De esperas em restaurantes e corredores de seções eleitorais a longas filas para troca de contratos em lojas de telecomunicações, esperar em fila pode parecer uma perda de tempo, mas permite que estranhos compartilhem uma regra visível; o que antes era algo que o governo ensinava ao povo, hoje tornou-se a régua pela qual os cidadãos verificam se o sistema é justo.'
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
     'Vida cotidiana',
-    'Fila',
+    'Filas',
     'Metrô',
     'Governança urbana',
     'Etiqueta pública',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-07T02:32:25.777717+00:00'
+translatedAt: '2026-12-05T15:09:50.548608+00:00'
 ---
 
 # Filas em Taiwan: da ordem imposta à equidade compartilhada
