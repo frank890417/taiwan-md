@@ -1,15 +1,15 @@
 ---
-title: 'The Little Green Man: From Countdown to Traffic Signal Boundaries'
-description: 'Before the little green man appeared, pedestrians first read static red and green figures. When Taipei turned it into a countdown animation, it became a carrier of local creativity, urban legends, and traffic safety debates.'
+title: 'Little Green Man: From Countdown Timers to the Boundaries of Traffic Signals'
+description: "In 1998, Taipei introduced countdown timers and humanoid animations into pedestrian signals, making the originally static green figure change its pace according to crossing time — the Little Green Man would speed up when the countdown fell below 10 seconds. This humanoid signal originated from the 1961 design by Karl Peglau of East Germany, and Taipei's animated version made the abstract countdown visible, turning an engineering innovation into collective memory while also sparking local variants, urban legends, and safety debates, until the fast-walk animation was officially retired in 2026."
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
     'Little Green Man',
-    'pedestrian signals',
-    'traffic design',
-    'Taiwanese culture',
-    'urban design',
+    'Pedestrian Signals',
+    'Traffic Design',
+    'Taiwan Culture',
+    'Urban Design',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-20T00:52:34+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T13:13:54.261622+00:00'
 ---
 
-## First, Counting Down at Intersections
+## Counting Down at the Intersection First
 
-In 1998, the Taipei City Government incorporated countdown timers and human-shaped animations into pedestrian signals, allowing the originally static green figure to change pace according to the remaining crossing time.[^1] On March 18 of the following year, the intersection of Songzhi Road and Songshan Road in Taipei became the first to feature a pedestrian signal combining countdown timing with animated little green man graphics.[^2] When the countdown drops below 10 seconds, the little green man quickens its pace.[^1]
+In 1998, the Taipei City Government integrated countdown timers and human-figure animations into pedestrian signals, allowing the originally static green human silhouette to change its pace according to the crossing time.[^1] On March 18 the following year, the first pedestrian signal combining a countdown timer with little green man animation was activated at the intersection of Songzhi Road and Songshou Road in Taipei.[^2] When the countdown fell below 10 seconds, the little green man would quicken its pace.[^1]
 
-_Extended viewing: [The birthplace plaque and pedestrian signal of the little green man at Songzhi Road and Songshan Road intersection](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Further viewing: [Little Green Man Birthplace Interpretive Sign and Pedestrian Signal at Songzhi Road and Songshou Road Intersection](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Photo: The "birthplace" plaque, street signs, and pedestrian signals at the Songzhi Road and Songshan Road intersection. A 2016 on-site record published by the Taipei City Transportation Commission; this image is a photo of the inaugural location, **not taken on the day of the 1999 launch**.[^17]_
+_Figure: The "Little Green Man Birthplace" interpretive sign, street sign, and pedestrian signal at the intersection of Songzhi Road and Songshou Road. On-site record released by the Taipei City Department of Transportation in 2016; this photo shows the first installation location, **not taken on the day of activation in 1999**.[^17]_
 
-_Extended viewing: [Google's animated Doodle for the little green man's 17th birthday](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Further viewing: [Google Animated Doodle for Little Green Man's 17th Birthday](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Photo: Google Doodles' animated little green man celebrating its 17th birthday. Image embedded via original hotlink; source: [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Figure: Google Doodles' Little Green Man 17th birthday animation. Image embedded via original hotlink; source at [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
 
-This design translates "how many seconds remain" into an action that pedestrians can understand without reading instructions. Numbers provide precise information, while pace converts time pressure into a rhythm visible to the naked eye. Pedestrians can sense the remaining crossing time through changes in the animation without first memorizing traffic rules.
+This design transformed "how many seconds remain" into an action pedestrians could understand without reading a manual. The numbers provided precise information, while the pace converted time pressure into a visually discernible rhythm. Pedestrians did not need to memorize traffic rules first; they could sense the crossing time shrinking from the changes on the display.
 
-> 📝 **Curator's Note**: The countdown numbers tell you how many seconds are left, while the pace makes you feel the weight of those seconds. The little green man's greatest success lies in bringing traffic engineering into a language the body can read instantly.
+> 📝 **Curator's Note**: The countdown numbers tell you how many seconds are left; the pace lets you feel the weight of those seconds first. The little green man's greatest success was putting traffic engineering into a language the body immediately understands.
 
-## Before Animation, Signals Were a Set of Static Poses
+## Before the Animation, Signals Were a Set of Fixed Poses
 
-Before the little green man appeared, pedestrians were not simply facing a lamp without graphics. Earlier pedestrian signals already used human figures to distinguish "stop" from "go," but the figures themselves were static. The most representative version came from East Germany: traffic psychologist Karl Peglau proposed the red and green human figure design in 1961, aiming to use "color plus shape" to reinforce what was originally a signal relying mainly on color, making it easier for pedestrians to notice.[^3]
+Before the little green man appeared, pedestrians did not face only a light without imagery. Earlier pedestrian signals already used human figures to distinguish "stop" from "go," but the figures themselves were fixed and motionless. The most representative version came from East Germany: traffic psychologist Karl Peglau proposed a red-and-green human figure design in 1961, intending to reinforce traffic signals that originally relied primarily on color with "color plus shape," making them easier for pedestrians to notice.[^3]
 
-![The static red and green human figures of East Germany's 1961 Ampelmännchen](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![1961 East German Ampelmännchen static red-and-green figure image](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Photo: Static red and green Ampelmännchen. The original design was completed by Karl Peglau in 1961; both the SVG version and the original design are in the public domain.[^4]_
+_Figure: Static red and green Ampelmännchen. Original design completed by Karl Peglau in 1961; both SVG version and original design are in the public domain.[^4]_
 
-The message conveyed by these two figures was simple: the green figure in a stepping posture indicates it is safe to proceed, while the red figure with arms outstretched and standing still indicates to stop. They do not change speed based on remaining seconds, nor do they contain countdown numbers or character stories. The DDR Museum records that Peglau's design was initially too large and had to be reduced and simplified to fit existing lamp fixtures, later being tested on Berlin's Boulevard der Republik in 1969.[^3]
+The message of this pair of figures was simple: the green figure in a striding posture indicated permission to cross, while the red figure with arms outstretched, standing still, indicated stop. They did not change speed based on remaining seconds, nor did they include countdown numbers or character narratives. The DDR Museum records that Peglau's design was initially too large and had to be reduced and simplified to fit into existing fixtures; it was later trialed in 1969 on Unter den Linden in Berlin.[^3]
 
-![A green static human figure pedestrian signal on the side of Berlin's Boulevard der Republik](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Static green figure pedestrian signal beside Unter den Linden in Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Photo: A static Ampelmännchen pedestrian signal at a Berlin intersection. Photographer Arbalete released the photo into the public domain; image embedded via original hotlink.[^5]_
+_Figure: Static Ampelmännchen in situ at a Berlin intersection. Photographer Arbalete released the photo into the public domain; image embedded via original hotlink only.[^5]_
 
-For Taiwan, the key in 1998 was not "first use of human-shaped pedestrian signals," but rather connecting the existing static "proceed/proceed no entry" signals with countdown timers and animation. The Ministry of the Interior's National Immigration Agency also summarized Taipei's innovation as "dynamic little green man + countdown timer."[^6] Therefore, to answer "what did the little green man look like before it appeared," the most accurate answer is: it was a fixed human figure that walks on green light and stands still on red light, rather than an animated figure that walks faster in frames.
+For Taiwan, the key in 1998 was not the "first use of anthropomorphic pedestrian signals," but rather taking the existing static "walk/don't walk" signals and further adding countdown timers and animation. The Ministry of the Interior National Immigration Agency's introduction also summarizes Taipei's innovation as "dynamic little green man + countdown timer."[^6] Therefore, to answer "what did the little green man look like before it appeared," the most precise answer is: it was a fixed figure — green light walking, red light standing — not a frame-by-frame fast-walking animation.
 
-> 📝 **Curator's Note**: Only by clarifying this prehistory can we see where Taipei's innovation lies. It did not invent a human figure out of thin air, but rather extended the static signal that only said "go" or "stop" into an interface that simultaneously conveys remaining time and pace.
+> 📝 **Curator's Note**: Only by clarifying this prehistory can we see where Taipei's innovation lay. It did not invent a human figure out of thin air, but extended a static signal that only said "go" or "stop" into an interface that simultaneously conveys remaining time and stepping rhythm.
 
 ## Technically, It's Not Just a Special Effect
 
@@ -75,23 +75,23 @@ In September 2019, Chunghwa Post issued the "Taiwan Smart Transportation Constru
 
 From Google Doodle to stamps, the little green man gradually broke free from the state of "only visible when the light is green." It was saved, shared, and collected, allowing functional symbols at intersections to enter cultural memory. This transformation did not require mythologizing the little green man. More noteworthy is how a design passed by millions of people every day became a tellable Taiwanese experience after being re-framed.
 
-## Local Creativity, Beyond Just One Figure
+## Local Creativity Begins to Surpass a Single Human Figure
 
-Once the little green man became a shared urban language, local governments began adding their own stories to it. In 2018, Pingtung launched a Valentine's Day version: during green light, a pair of figures walk together; during red light, the man kneels to propose. Taiwan Today reported that these themed signals were deployed at 45 intersections in Pingtung County.[^8] In May of the same year, Pingtung launched a family version, where the red light shows a husband with his pregnant wife, and the green light shows a family of three walking together. Reports stated that 37 family versions plus 39 proposal versions, totaling 76 creative animated signals.[^9]
+Once the little green man became a shared urban language, local governments began adding their own stories to it. In 2018, Pingtung launched a Valentine's Day version: during the green light, a pair of human figures walk together; during the red light, the man kneels to propose. Taiwan Today reported that these themed signals were operating at 45 intersections in Pingtung County at the time.[^8] In May of the same year, Pingtung introduced a family version: the red light showed a husband and pregnant wife, while the green light showed a family of three walking together; reports noted 37 family versions plus 39 proposal versions, bringing the total number of creative animated signals to 76 sets.[^9]
 
-_Extended viewing: [The proposal and family versions of Pingtung's little green man signals](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Extended viewing: [Pingtung's Proposal and Family Version Little Green Man Signals](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Photo: Left is the proposal version, right is the family version; original caption states photo source as Central News Agency, image provided by Taipei Times via original hotlink.[^9]_
+_Image: Left is the proposal version, right is the family version; the original caption clearly states the photo source is Central News Agency, image provided by Taipei Times via original hotlink.[^9]_
 
-Chiayi City incorporated the local image of turkey rice into the pedestrian signal system. The city government installed light boxes at the intersections of Minzu Road and Wenhua Road, as well as Zhongshan Road and Xingzhong Street and Guanghua Road, allowing a turkey to accompany the little green man with LED dynamic imagery, paired with traffic safety slogans. The details of this approach are critical: the Chiayi City Transportation Bureau explicitly stated that pedestrian signals involve safety, guidance, and unified identification, and must retain the display of "human" to indicate crossing status. The turkey was placed in an additional light box, rather than replacing the little green man.[^10]
+Chiayi City placed the local imagery of turkey rice into the pedestrian signal system. The city government installed light boxes at the intersections of Minzu Road and Wenhua Road, as well as Zhongzheng Road, Xingzhong Street, and Guanghua Road on a trial basis, letting a turkey accompany the little green man in dynamic LED imagery, paired with traffic safety slogans.[^10] The details of this approach are key: the Chiayi City Transportation Division explicitly stated that pedestrian signals involve safety, guidance, and unified recognition, and must retain the "human" figure to display passage status. The turkey was placed in an additional light box, not replacing the little green man.[^10]
 
-_Extended viewing: [Chiayi City's turkey little green man creative signals at Wenhua Road and Minzu Road intersection](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Extended viewing: [Chiayi City's Turkey Little Green Man Creative Signals at Wenhua Road and Minzu Road Intersection](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Photo: Chiayi City installing turkey image light boxes next to the little green man pedestrian signals. Original source: Chiayi City Government Transportation Bureau.[^10]_
+_Image: Chiayi City added a turkey imagery light box next to the little green man pedestrian signal. Original image source: Chiayi City Government Transportation Division.[^10]_
 
-Hsinchu City also introduced Rody the jumping horse imagery at an intersection in the city center during the 2026 "Hsinchu Over the New Year" period. The Urban Marketing Office stated that the design must retain the clear indication of the original red and green lights, and whether to expand will depend on public feedback and actual effectiveness, under the premise of not affecting recognition and traffic safety.[^11] From Pingtung's love and family themes, Chiayi's turkey, to Hsinchu's festival characters, the scope of local variations has far exceeded the initial "how fast the little green man walks."
+During the 2026 "Hsinchu Good Year" period, Hsinchu City also introduced the Rody jumping horse imagery at one downtown intersection. The City Marketing Office stated that the design must retain the original clear red and green light indications, with the premise of not affecting recognition and traffic safety; whether to expand further will depend on public feedback and actual effectiveness.[^11] From Pingtung's love and family, to Chiayi's turkey, to Hsinchu's festive characters, the scope of local variants has far exceeded the original question of "whether the little green man walks fast or not."
 
-> 📝 **Curator's Note**: The hardest part of local characteristics is not coming up with a cute character, but ensuring that after the character appears, pedestrians can still read "can I cross now?" at a glance.
+> 📝 **Curator's Note**: The hardest part of local character isn't coming up with a cute figure, but ensuring that after the figure appears, pedestrians can still read at a glance "can I cross now or not."
 
 ## From Signal Lights to Urban Legends
 

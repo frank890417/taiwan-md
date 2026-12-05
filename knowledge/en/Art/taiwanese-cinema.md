@@ -1,12 +1,12 @@
 ---
-title: 'Taiwanese Cinema: The Voice Beside the Screen and a History of Films That Died and Came Back to Life'
-description: 'In 1930s cinemas, narrators stood beside the screen using Taiwanese to provide improvised commentary for silent films; ninety years later, "Cape No. 7" brought five different languages back to the silver screen together. Taiwanese-language films were once the world''s third-largest producer of feature films before being stifled, and during the years when New Cinema won the Golden Lion in Venice, the box office share for local films in theaters plummeted to just 0.36%. Taiwanese cinema is not a straight line from bad to good, but a history of repeatedly being declared dead only to be brought back to life.'
+title: 'Taiwanese Cinema: The Voice Beside the Screen and a History of Movies That Died and Came Back to Life'
+description: 'In 1930s movie theaters, the people on screen were silent, while narrators beside the screen used Taiwanese to provide improvised commentary for silent films. Over ninety years, Taiwanese cinema has been declared dead at least three times: Taiwanese-language films were once the world''s third-largest producer of feature films, yet less than one-fifth of their thousand-plus works still exist; during the same era that the New Cinema movement won the Golden Lion in Venice, its local market share plummeted to 0.36% in 2003; it wasn''t until 2008 that "Cape No. 7" brought Mandarin, Taiwanese, Japanese, English, and Paiwanese back to the screen together, earning NT$530 million at the box office. Taiwanese cinema is not a straight line from bad to good, but a history of being repeatedly stifled only to come back to life.'
 date: 2026-03-23
 category: 'Art'
 tags:
   [
     'Cinema',
-    'Taiwanese-language film',
+    'Taiwanese-language films',
     'Taiwan New Cinema',
     'Hou Hsiao-hsien',
     'Edward Yang',
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-19T06:12:44.577243+00:00'
+translatedAt: '2026-12-05T11:50:26.118824+00:00'
 ---
 
 # Taiwan's Domestic Cinema: The Voice Beside the Screen and a History of a Film That Died and Came Back to Life

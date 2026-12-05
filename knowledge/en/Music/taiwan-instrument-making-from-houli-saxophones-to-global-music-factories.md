@@ -1,17 +1,17 @@
 ---
-title: 'Taiwanese Instrument Manufacturing: Taiwanese Hands in the Global Soundscape'
-description: "In the late 1940s, Zhang Lianchang, a picture framer from Houli, salvaged a burnt Japanese saxophone near a fire and welded Taiwan's first brass instrument; later, millions of guitars from Jupiter on the Nanzi line and the ticking music boxes from Otaru all passed through Taiwanese hands. This memory of a sound-making supply chain is more worthy of preservation than that of fighting heroes."
+title: "Taiwan's Musical Instrument Manufacturing: The Taiwanese Hands Behind the World's Sounds"
+description: "In the late 1940s, Houli picture framer Chang Lien-chang disassembled a fire-damaged Japanese saxophone into nearly 400 parts, using silver solder to create Taiwan's first brass instrument. Starting from this salvaged brass, Houli grew into an instrument cluster of about thirty factories; Jupiter from Guoling in Zhongli entered American school bands; Yamaha guitars from the Nanzih Industrial Park were once exported to over seventy countries; and the music box movements from Kyoei in Wufeng still chime in shops in Otaru. This sonic supply chain memory is more worth preserving than any single market share figure."
 date: 2026-07-17
 category: 'Music'
 tags:
   [
-    'instrument manufacturing',
-    'Houli saxophone',
-    'guitar',
-    'music box',
-    'Gongxueshe',
+    'Musical Instrument Manufacturing',
+    'Houli Saxophone',
+    'Guitar',
+    'Music Box',
+    'Kung Fu Music',
     'Jupiter',
-    'precision manufacturing',
+    'Precision Manufacturing',
     'Taichung',
     'Kaohsiung',
   ]
@@ -33,10 +33,10 @@ relatedDiary: ['2026-07-17-221115-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣樂器製造.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:5ffbb5b925e1997f'
 sourceBodyHash: 'sha256:cda00c8983ea5b23'
-translatedAt: '2026-09-24T05:39:15.613604+00:00'
+translatedAt: '2026-12-05T12:19:37.459721+00:00'
 ---
 
 # Taiwan's Instrument Manufacturing Industry: Taiwanese Hands in Global Soundscapes
