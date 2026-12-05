@@ -1,19 +1,19 @@
 ---
-title: 'Forschung zu den Vögeln von Formosa: Ein britischer Vizekonsul, 201 lateinische Namen und der Berg, den er nie betrat'
-description: '1861 wurde der 24-jährige Robert Swinhoe zum ersten britischen Vizekonsul in Taiwan ernannt. Als er fünf Jahre später abreiste, hinterließ er eine Abhandlung, mit der die Welt das erste Mal lateinisch in die Vogel Taiwans schrieb. Doch seine Vogelkarte begann am Küstenstrand — im Herzen der Zentralgebirge blieb der Raum leer, in dem die indigenen Völker ihre Vögel seit Jahrtausenden in ihrer Muttersprache nannten.'
+title: 'Ornithologie auf Formosa: Ein britischer Vizekonsul, 201 lateinische Namen und Berge, die er nie betrat'
+description: 'Das Jahr 1863 markiert das erste Mal, dass die Vögel Taiwans in lateinischer Sprache dokumentiert wurden. Der britische Konsul in Taiwan, William Swinhoe, veröffentlichte in „The Ibis“ eine Arbeit, in der er systematisch 201 Vogelarten aufzeichnete. Er engagierte 30 Jäger und 6 Präparatoren, um alles entlang der Küstenlinie zu erlegen – das Recht auf Benennung lag jedoch nie in Taiwan. Das Zentralgebirge betrat er jedoch nie; erst 1906 gelangte der Mikado-Fasan über die zwei Schwanzfedern am Kopfschmuck der Tsou-Führer in das Benennungssystem, obwohl diese Vögel in den Sprachen der indigenen Völker bereits seit Jahrtausenden so genannt wurden.'
 date: 2026-04-24
 category: 'Nature'
 tags:
   [
     'Naturkunde',
-    'Robert Swinhoe',
+    'William Swinhoe',
     '19. Jahrhundert',
     'Ornithologie',
-    'koloniale Naturkunde',
-    'Schweifphesen',
-    'Blaue Raben',
-    'Mikadohuhn',
-    'indigene Völker',
+    'Koloniale Naturwissenschaft',
+    'Blaukehlchen',
+    'Taiwan-Laubsänger',
+    'Mikado-Fasan',
+    'Indigene Völker',
     'Sisil',
   ]
 subcategory: '博物學'
@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959c'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-09-09T11:46:03+08:00'
+translatedAt: '2026-12-05T05:39:10.174676+00:00'
 ---
 
 > **30-Sekunden-Überblick:** April 1862 wurde ein blauer Hühnerbalg vom Jäger vom Berg ins Tamsui gebracht.
