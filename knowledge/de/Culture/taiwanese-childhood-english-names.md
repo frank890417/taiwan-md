@@ -1,18 +1,18 @@
 ---
-title: 'Englische Namen aus der taiwanischen Kindheit: Mary, Kevin und die Namensgebungsmacht der Nachhilfelehrer'
-description: 'Vom Seitenumblättern in der Nachhilfeschule bis zur Starbucks-Theke: Dieser Name war nie einer, den man sich selbst ausgesucht hat. Eine Namensgeschichte von Hess 1983 und Sesame Street Englishs Slogan „NO CHINESE, ENGLISH PLEASE" 1987 bis zur Gesetzesänderung 2024, die den alleinigen Eintrag indigener Namen erlaubt – zurückgeführt auf jene 30-sekündige Pause.'
+title: 'Englische Vornamen von Taiwanern in der Kindheit: Mary, Kevin und die Namensgewalt der Nachhilfelehrer'
+description: 'Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Studien zeigen, dass der erste englische Name der meisten jungen Taiwaner von ihrem ersten Englischlehrer stammt; 70,6 % davon entfallen auf traditionelle Namen aus den Top 1000 der US SSA. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.'
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
-    'Englische Namen',
-    'Englischschulen für Kinder',
-    'Hess',
+    'Englische Vornamen',
+    'Kinder-Englischkurse',
+    'He Chia-jen',
     'Sesame Street English',
-    'Pass-Romanisierung',
-    'Namensrecht',
-    'Namensrektifikation der Indigenen',
-    'Sōshi-kaimei',
+    'Reisepass-Lautschrift',
+    'Namensgewalt',
+    'Identität indigener Völker',
+    'Namensänderung',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-19T06:32:02.292752+00:00'
+translatedAt: '2026-12-05T12:19:26.036356+00:00'
 ---
 
 # Englische Namen aus der taiwanischen Kindheit: Mary, Kevin und die Namensgebungsmacht der Nachhilfelehrer

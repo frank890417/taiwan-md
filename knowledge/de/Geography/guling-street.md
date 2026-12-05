@@ -1,26 +1,26 @@
 ---
-title: 'Guling-Straße: die von Japanern hinterlassene Buchstraße, Edward Yangs Jugendlicher, der Palast der Nationalregierung'
-description: 'Die Guling-Straße ist eine 1,2 Kilometer lange Straße in Taipeh. 1922 hieß sie Sakuma-chō, 1947 wurde sie nach dem Guling des Lushan in Jiangxi umbenannt. Nach dem Krieg wurden die von Japanern hinterlassenen Bücher am Straßenrand ausgelegt, wodurch sie zur ersten Antiquariatsstraße Taiwans wurde; auf ihrem Höhepunkt gab es über zweihundert Buchstände. 1961 erstach der 16-jährige Mao Wu auf dieser Straße die 15-jährige Liu Min; Edward Yang verfilmte den Fall. Die Buchstände sind verschwunden, doch der palastartige Historische Museum und der 1921 angelegte Lotus-Teich sind noch vorhanden.'
+title: 'Guling Street: Eine von Japanern geprägte Buchstraße, die Jugend von Edward Yang und der Palast der Nationalregierung'
+description: 'Eine 1,2 Kilometer lange Straße in Taipeh, die bei der Umbenennung der Stadtviertel im Jahr 1922 Sakuma-machi hieß und erst 1947 nach dem Berg Lushan in Jiangxi nach Guling benannt wurde. Nach der Repatriierung der Japaner im Jahr 1945 wurden die zurückgelassenen Bücher zu niedrigen Preisen am Straßenrand verkauft; im selben Jahr eröffnete die Songlin-Buchhandlung, wodurch dieser Ort zur ersten Gebrauchtbuchstraße Taiwans wurde, die auf ihrem Höhepunkt über 200 Geschäfte umfasste. 1961 erstach der 16-jährige Mao Wu den 15-jährigen Liu Min auf dieser Straße – ein Ereignis, das Edward Yang 30 Jahre später in einem 237-minütigen Film verarbeitete. Während die Buchläden ab 1974 in das Guanghua-Marktviertel umzogen, sind die palastartigen Museen und der Lotus-Teich von 1921 noch immer vor Ort zu finden.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Guling-Straße',
-    'Nanhai-Akademie',
+    'Guling Street',
+    'Nanhai Academy',
     'Taipeh',
-    'Zhongzheng-Distrikt',
-    'historisches Viertel',
-    'Antiquariatsstraße',
+    'Zhongzheng District',
+    'Historisches Viertel',
+    'Gebrauchtbuchstraße',
     'Edward Yang',
-    'Guling-Straße-Jugendmord',
+    'Der Mord an Guling Street',
     'Nationales Historisches Museum',
-    'Botanischer Garten Taipeh',
-    'Kleines Theater Guling-Straße',
-    'Sakuma-chō',
-    'Kodama-chō',
-    'Guanghua Einkaufszentrum',
-    'Songlin Buchhandlung',
-    'Serie historischer Viertel',
+    'Taipeh Botanical Garden',
+    'Guling Street Little Theater',
+    'Sakuma-machi',
+    'Kodama-machi',
+    'Guanghua Digital Plaza',
+    'Songlin-Buchhandlung',
+    'Serie Historische Viertel',
   ]
 subcategory: '歷史街區 / 台北市中正區'
 author: 'Taiwan.md Contributors'
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-19T10:14:31.491203+00:00'
+translatedAt: '2026-12-05T12:36:49.501105+00:00'
 ---
 
 # Guling Street: Die von den Japanern hinterlassene Buchstraße, Hou Hsiao-hsien's Jugendliche und die Paläste der Republik China

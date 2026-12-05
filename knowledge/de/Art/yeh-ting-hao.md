@@ -1,24 +1,24 @@
 ---
-title: 'Yeh Ting-Hao: Der audiovisuelle Künstler, der Technologie „falsch“ nutzte – und mit 43 ein Ökosystem hinterließ'
-description: '1981 in Taoyuan geboren, Freunde nannten ihn PUTA. Von der Mitgründung des Lacking Sound Festival 2007 über HH mit Yao Chung-Han 2013 bis zur Übernahme von Fluid Noise 2018 tat er stets dasselbe: Werkzeuge auseinandernehmen, damit mehr Menschen sie nutzen können. Er starb am 12. November 2024 mit 43 Jahren – und hinterließ nicht Werke, sondern das Ökosystem der taiwanesischen audiovisuellen Kunst.'
+title: 'Yeh Ting-Hao: Der Audiovisuelle Künstler, der durch „unrichtige“ Technologie Unfälle provozierte und im Alter von 43 Jahren ein ganzes Ökosystem hinterließ'
+description: 'Geboren 1981 in Taoyuan, studierte er Computeranimation an der Fu Jen Catholic University und absolvierte ein Masterstudium am Graduate Institute of Technology and Art der University of Taipei; Freunde nennen ihn PUTA. 2007 war er Mitbegründer des Deaf Festival (Shishengji) und übernahm im Folgejahr die Leitung; 2013 gründete er mit Yao Chung-han das Audiovisuelle Duo HH, 2017 veröffentlichte er das Techno-Album „remotion“, das mit Leuchtstoffröhren arbeitete, und gründete im selben Jahr gemeinsam mit Chen Pin-chen die chinesischsprachige TouchDesigner-Community; 2018 übernahm er Fluid Noise (Zaoliu) und wandelte es in eine Plattform zur Förderung der nächsten Generation von Kreativen um. Er verstarb am 12. November 2024 im Alter von 43 Jahren. Was er hinterlässt, ist nicht nur eine Liste persönlicher Werke, sondern die gesamte Infrastruktur der audiovisuellen Kunst in Taiwan.'
 date: 2026-05-22
 category: 'Art'
 tags:
   [
-    'Klangkunst',
+    'Sound Art',
     'Audiovisuelle Kunst',
-    'Neue Medienkunst',
+    'New Media Art',
     'Zeitgenössische Kunst',
     'Yeh Ting-Hao',
     'PUTA',
     'Yeh Ting-Hao',
-    'Lacking Sound Festival',
+    'Deaf Festival',
     'HH',
-    'Yao Chung-Han',
+    'Yao Chung-han',
     'Fluid Noise',
     'Fluid Noise',
     'TouchDesignerTW',
-    'Technologie-Kunst',
+    'Technologiekunst',
     'Audio-Visual',
   ]
 subcategory: '聲音與新媒體藝術'
@@ -26,7 +26,7 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-22
 lastHumanReview: false
-researchReport: reports/research/2026-05/yeh-ting-hao.md
+researchReport: 'reports/research/2026-05/yeh-ting-hao.md'
 readingTime: 22
 image: '/article-images/art/yeh-ting-hao-reverberation-hero-2024.webp'
 imageCredit: '臺中國家歌劇院 NTT'
@@ -35,10 +35,10 @@ imageSource: 'https://www.youtube.com/watch?v=_-L_wAYDmBs'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/葉廷皓.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:a5453a6f1dbec222'
 sourceBodyHash: 'sha256:8bfc60cfb32ca5a1'
-translatedAt: '2026-09-26T23:27:07+08:00'
+translatedAt: '2026-12-05T11:50:12.743896+00:00'
 ---
 
 ## Yeh Ting-Hao: Der audiovisuelle Künstler, der mit „falscher“ Nutzung von Technologie Zufälle erzwang – und mit 43 ein ganzes Ökosystem hinterließ
