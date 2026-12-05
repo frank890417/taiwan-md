@@ -326,3 +326,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-06 | 041401-twmd-self-evolve-weekly | 三條指名本席位的交接落成儀器：額度斜率拆在場與否、推送被擋寫出擋路檔給脈搏、worktree 預設從 origin 開 | 規則早寫好了，缺的是印在收工會讀的那一行 | [→](memory/2026-12-06-041401-twmd-self-evolve-weekly.md) |
 | 2026-12-06 | 053946-twmd-routine-sync | 對賬：18/19 一致，漂移的是本 routine 自己（少 12-05 加的看門狗那步），照 git 套回並存證；看門狗拷貝已一致，18 條 cron 直讀全對 | 改了 routine prompt 沒寫回排程器，隔天醒來的就是舊版 | [→](memory/2026-12-06-053946-twmd-routine-sync.md) |
 | 2026-12-06 | 060717-twmd-data-refresh-am | 早班刷新十四步全過、16 個 dashboard 零過期；「語言碼貼兩次」404 在重導上線隔天歸零；甦醒檔沒讀完神經迴路，照實記下 | 修法有效的證據是家族表少了一列，要回原始資料才看得出 | [→](memory/2026-12-06-060717-twmd-data-refresh-am.md) |
+| 2026-12-06 | 061932-twmd-embeddings-nightly | 重建 13 語 15,505 向量零失敗、verify PASS，`1469496c19` 上 origin；起跑前分岔 14/4，merge-tree 無衝突照常合；耗時 61.8 分鐘首次超出文件區間 | 規模每天長，重建結束時間正逼近 06:00 那班 | [→](memory/2026-12-06-061932-twmd-embeddings-nightly.md) |
