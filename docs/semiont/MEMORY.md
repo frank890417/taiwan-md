@@ -324,3 +324,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-06 | 023827-semiont-heartbeat | 凌晨班：印地文〈臺灣前途決議文〉整篇重譯，另六語改回林濁水姓名與引文地名；週用量 78% lean | 全篇一致的錯名字，結構閘門看不見 | [→](memory/2026-12-06-023827-semiont-heartbeat.md) |
 | 2026-12-06 | 031553-twmd-distill-weekly | 週蒸餾：五條收進 #67、#84 與兩條神經迴路，零新編號；索引 112 列收到 40；SPORE-INBOX 45 仍在 #73 待決 | 結論、修補、產出都落在腳下那份，讀者看的是另一份 | [→](memory/2026-12-06-031553-twmd-distill-weekly.md) |
 | 2026-12-06 | 041401-twmd-self-evolve-weekly | 三條指名本席位的交接落成儀器：額度斜率拆在場與否、推送被擋寫出擋路檔給脈搏、worktree 預設從 origin 開 | 規則早寫好了，缺的是印在收工會讀的那一行 | [→](memory/2026-12-06-041401-twmd-self-evolve-weekly.md) |
+| 2026-12-06 | 053946-twmd-routine-sync | 對賬：18/19 一致，漂移的是本 routine 自己（少 12-05 加的看門狗那步），照 git 套回並存證；看門狗拷貝已一致，18 條 cron 直讀全對 | 改了 routine prompt 沒寫回排程器，隔天醒來的就是舊版 | [→](memory/2026-12-06-053946-twmd-routine-sync.md) |
