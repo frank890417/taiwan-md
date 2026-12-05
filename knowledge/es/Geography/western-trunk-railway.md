@@ -1,17 +1,17 @@
 ---
-title: 'La vía transversal de 1908: una línea que cosió la isla y preservó la velocidad colonial'
-description: 'En 1887, Liu Mingchuan tendió el primer tramo ferroviario hacia el norte desde Taipéi; en 1908, la línea transversal conectó Keelung, Taichung y Takao en un solo eje. Transportaba arroz y azúcar para el imperio, pero también acercó a algunos agricultores a los mercados; la velocidad que trajo el ferrocarril nunca se distribuyó con igualdad.'
+title: 'Ferrocarril Longitudinal: una línea que unió la isla en 1908 y dejó huella de la velocidad colonial'
+description: 'El tramo de unos 28 km entre Taipéi y Keelung completado en 1891 era solo el punto de partida de la línea corta dejada por Liu Mingchuan; lo que conectó Keelung con Takao para formar la línea principal norte-sur fue un proyecto nacional impulsado por el gobierno colonial tras 1899 mediante bonos públicos y el Ministerio de Ferrocarriles. Con la finalización de toda la línea en 1908, los viajes entre el norte y el sur se redujeron a unas 14 horas, permitiendo que el arroz, el azúcar y la madera llegaran más rápido a los puertos; las investigaciones también revelan que los ingresos por tierras de riego en las ciudades conectadas al ferrocarril aumentaron en promedio unos 60,000 yenes. Esta línea amplificó simultáneamente el control imperial, las oportunidades locales y las disparidades sociales; la velocidad nunca se distribuyó de manera equitativa para todos.'
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'Vía transversal',
-    'Ferrocarril de Taiwán',
-    'Período colonial japonés',
+    'Ferrocarril Longitudinal',
+    'Ferrocarriles de Taiwán',
+    'Periodo de ocupación japonesa',
     'Infraestructura',
     'Modernidad colonial',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-11T09:15:51+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T08:15:08.195048+00:00'
 ---
 
 > **Resumen en 30 segundos:** El 20 de abril de 1908, la línea transversal de Keelung a Takao (actual Kaohsiung) quedó completa; el 24 de octubre del mismo año, el Gobierno General de Taiwán celebró la ceremonia de inauguración completa en el Parque de Taichung. Esta línea no solo aceleró el envío de arroz, azúcar y madera a los puertos, sino que también permitió que algunas ciudades conectadas al ferrocarril experimentaran un crecimiento en los ingresos agrícolas. No es una historia simple de modernización, sino una línea que amplificó simultáneamente el control imperial, las oportunidades locales y las diferencias sociales.
@@ -66,37 +66,37 @@ El 20 de abril de 1908, la línea transversal quedó completa. El 24 de octubre,
 
 > 📝 **Nota del curador:** La ceremonia oficial deja una imagen de finalización, pero en las montañas quedan los tiempos de construcción, terremoto y reparación; si solo se mira el día de la inauguración, la espera más larga de la obra sería recortada.
 
-## Cómo una línea cambió la distancia
+## Cómo una línea cambió la noción de distancia
 
-Antes de la línea transversal, el movimiento norte-sur en Taiwán estaba sujeto a carreteras, ríos y estaciones climáticas. Tras su finalización, el viaje de norte a sur requería aproximadamente 14 horas. Esta velocidad redefinió en ese momento el «viaje intrainsular», convirtiendo al tren en la herramienta principal de movimiento interregional.[^7]
+Antes del ferrocarril transversal, el movimiento de norte a sur en Taiwán estaba limitado por los caminos, los ríos y las estaciones. Tras la finalización del ferrocarril, el trayecto de norte a sur requería aproximadamente 14 horas. Esta velocidad redefinió en su momento el concepto de «viaje dentro de la isla», convirtiendo al tren en la principal herramienta de movilidad interregional. [^7]
 
-El transporte cambió no solo a los viajeros. El ferrocarril llevó arroz, azúcar, madera y minerales desde el interior a los puertos, conectándolos a la red de navegación del imperio japonés. Estudios en inglés que recopilan los datos estadísticos del Gobierno General de Taiwán indican que la ubicación de las estaciones y la configuración de la ruta de la línea transversal servían principalmente a la demanda de exportación de productos agrícolas hacia los puertos.[^6]
+El transporte no solo cambió para los viajeros. El ferrocarril transportaba arroz, azúcar, madera y minerales desde el interior hacia los puertos, conectándolos con la red de navegación del Imperio japonés. Investigaciones en inglés que recopilan datos estadísticos del Gobierno General de Taiwán señalan que la ubicación de las estaciones y la configuración de la línea transversal respondían principalmente a la demanda de exportación para trasladar productos agrícolas hacia los puertos. [^6]
 
-Este diseño también explica por qué el ferrocarril se conectó rápidamente con las líneas secundarias de la industria azucarera, forestal y minera. En los mapas de archivos nacionales de la década de 1930, además de la línea troncal estatal, existían líneas comerciales privadas, líneas dedicadas a empresas y vías ligeras impulsadas por mano de obra o animales. La densidad de la red ferroviaria no reflejaba solo el auge turístico, sino cómo las industrias se conectaban a los nodos de transporte.[^8]
+Este diseño también explica por qué el ferrocarril se conectó rápidamente con ramales de las industrias azucarera, forestal y minera. En los mapas de los archivos nacionales de la década de 1930, además de las líneas principales estatales, existían líneas comerciales privadas, líneas exclusivas de empresas y vías ligeras impulsadas por tracción humana o animal. La densidad de la red ferroviaria no reflejaba simplemente un auge turístico, sino cómo las industrias se conectaban con los nodos de transporte. [^8]
 
-### Tres momentos clave para ver cómo el ferrocarril se convirtió en una red
+### Tres momentos clave para entender cómo el ferrocarril se convirtió en red
 
-| Tiempo         | Evento                                                                           | ¿Qué indica esta cifra?                                                                    |
-| -------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| 1908           | Finalización completa de la línea transversal, aprox. 14 horas entre norte y sur | La distancia norte-sur se comprimía por primera vez en un horario planificable[^2] [^7]    |
-| 1922           | Apertura completa de la línea costera de Zhuzhixian a Wangtian                   | Se consolida la estructura de dos líneas troncales, montaña y mar, en la costa oeste[^2]   |
-| Década de 1930 | La línea Wanxin transportó más de 3,64 millones de pasajeros en un año           | Las líneas secundarias privadas también podían convertirse en transporte diario urbano[^2] |
+| Año            | Suceso                                                                     | Qué explica esta cifra                                                                      |
+| -------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| 1908           | Finalización de la línea transversal; ~14 h entre el norte y Kaohsiung     | La distancia norte-sur se comprimió por primera vez en un itinerario planificable [^2] [^7] |
+| 1922           | Apertura total de la línea costera desde Zhunan hasta la costa de Wangtian | Se consolidó la estructura de las dos líneas principales: la de montaña y la costera [^2]   |
+| Década de 1930 | La línea Wan-Xin transportó más de 3,64 millones de pasajeros al año       | Las líneas privadas también podían convertirse en transporte cotidiano urbano [^2]          |
 
-Lo más fácil de pasar por alto en esta tabla es 1922. La línea transversal no dejó de crecer tras su inauguración en 1908. La línea costera complementó la ruta alternativa de la línea de montaña, convirtiendo al ferrocarril de una línea troncal norte-sur en una red capaz de distribuir el tráfico, conectar zonas de producción y puertos.[^2]
+Lo que más fácilmente se pasa por alto en esta tabla es el año 1922. El crecimiento de la línea transversal no se detuvo tras su puesta en marcha en 1908. La línea costera completó una ruta alternativa a la línea de montaña, transformando el ferrocarril de un tronco principal norte-sur en una red capaz de diversificar flujos, conectar zonas de producción y unir con los puertos. [^2]
 
-También es digno de nota que en la década de 1930, el ferrocarril no solo servía a viajeros de larga distancia. La línea Wanxin, de Wanhua a Xindian, aunque solo tenía 10,4 km, transportó a más de 3,64 millones de personas en 1930. Esta cifra devuelve el «ferrocarril» de proyecto estatal a la herramienta de transporte que los residentes urbanos utilizaban diariamente.[^2]
+Del mismo modo, cabe destacar que en la década de 1930 el ferrocarril no solo servía a los viajeros de larga distancia. La línea Wan-Xin, que iba de Wanhua a Xindian, aunque solo tenía 10,4 km, transportó más de 3,64 millones de personas en 1930. Esta cifra hizo que el «ferrocarril» pasara de ser una obra estatal a convertirse en un medio de transporte utilizado diariamente por los residentes urbanos. [^2]
 
 ![Mapa de la red ferroviaria de Taiwán de 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Foto: Mapa de la red publicado por la Administración de Ferrocarriles de Taiwán en 1950; dominio público, proporcionado por Wikimedia Commons._
+_Imagen: Mapa publicado por la Administración de Ferrocarriles de Taiwán en 1950; Dominio público, proporcionado por Wikimedia Commons._
 
-Este mapa de 1950 expone en el papel otro punto de inflexión: la línea transversal ya no era solo el resultado de la obra del gobierno colonial, sino que fue reorganizada por la Administración de Ferrocarriles de Taiwán en la posguerra como una imaginación espacial de transporte público. El mapa no eliminó los daños dejados por la guerra ni explicó cuántos beneficios recibió cada lugar. Solo trazó inicialmente «qué lugares estaban conectados».[^12]
+Este mapa de 1950 muestra otro punto de inflexión sobre el papel: la línea transversal dejó de ser solo un logro de ingeniería del gobierno colonial para ser reorganizada por la Administración de Ferrocarriles de Taiwán tras la guerra como una concepción espacial del transporte público. El mapa no elimina los daños dejados por la guerra ni explica cuántos beneficios obtuvo cada lugar; simplemente traza primero «qué lugares quedaron conectados». [^12]
 
-Sin embargo, orientarse a la exportación no significa que los lugares no obtuvieran ningún beneficio. Un estudio de historia económica del LSE que compara datos estadísticos de 1905 a 1918 entre ciudades con y sin conexión ferroviaria encontró que las ciudades conectadas al ferrocarril vieron un aumento promedio de unos 60.000 en en los ingresos de las tierras de riego. El ferrocarril redujo los costos de transporte, amplió los mercados y dio a algunos agricultores más incentivos para invertir en riego y mejorar los cultivos.[^6]
+Sin embargo, un modelo orientado a la exportación no significa que las regiones locales carecieran totalmente de beneficios. Un estudio de historia económica de la LSE comparó los datos estadísticos de 1905 a 1918 entre ciudades con y sin conexión ferroviaria, descubriendo que en las ciudades conectadas al ferrocarril, los ingresos por tierras de regadío aumentaron en promedio unos NT$60,000 (en yenes de la época). El ferrocarril redujo los costes de transporte y amplió el mercado, lo que también incentivó a algunos agricultores a invertir en riego y mejora de cultivos. [^6]
 
-El estudio advierte simultáneamente que los beneficios no fueron equitativos. En las ciudades con mayor densidad de población, los ingresos de las tierras de riego podrían haber disminuido. La competencia por la tierra y la urbanización redistribuyeron los beneficios que el ferrocarril trajo. La línea transversal, por tanto, no fue una línea de «todos se benefician», sino una línea que amplió más rápidamente las diferencias.[^6]
+El estudio advierte también que los beneficios no fueron equitativos. En las ciudades con mayor densidad de población, los ingresos por tierras de regadío podrían haber disminuido. La competencia por la tierra y la urbanización redistribuyeron los beneficios traídos por el ferrocarril. Por tanto, la línea transversal no fue una vía donde «todos se beneficiaron», sino una vía que aceleró la ampliación de las desigualdades. [^6]
 
 ![Estación Sheng Hsing](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
-_Foto: Estación Sheng Hsing; Nils Öberg, CC BY-SA 3.0, proporcionado por Wikimedia Commons._
+_Imagen: Estación Sheng Hsing; Nils Öberg, CC BY-SA 3.0, proporcionado por Wikimedia Commons._
 
 ## La línea de montaña no es el fondo, es el propio ferrocarril
 

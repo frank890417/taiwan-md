@@ -1,6 +1,6 @@
 ---
-title: 'Taiwán: ferrocarril subterráneo — cuando los rieles bajan a tierra, la cuenta en superficie recién empieza'
-description: 'Taipéi en cuatro proyectos y más de veinte años, Kaohsiung en doce años y casi mil millones de dólares neotaiwaneses de una sola vez, Tainan con inauguración en octubre de 2026: desde el retraso de 34 minutos del primer tren en Kaohsiung hasta las torres gemelas junto a la estación de Taipéi que esperan más de treinta años para empezar, esta crónica recorre los datos oficiales y reportajes de tres ciudades para ver qué cuentas quedan pendientes en superficie tras enterrar la vía.'
+title: 'Soterramiento de los ferrocarriles en Taiwán: una vez bajo tierra, comienza el verdadero balance'
+description: 'En la madrugada del 14 de octubre de 2018, el primer tren hacia el sur tras la inauguración del soterramiento ferroviario de Kaohsiung se retrasó 34 minutos. Este proyecto, con una longitud de 15,37 km, un presupuesto total cercano a los NT$100.000 millones y 12 años de construcción, convirtió la apertura en el punto de partida de una nueva lista de desafíos. Taipéi utilizó cuatro proyectos durante más de veinte años para llevar las vías urbanas bajo tierra; Tainan pasó de su planificación en 1991 a su inauguración en 2026, con residentes que aún cargan con hipotecas a lo largo del trayecto. El soterramiento resuelve el problema de las vías que dividen la ciudad, pero qué se hará con el espacio liberado en la superficie es una cuenta que tardará mucho más en saldarse.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,13 +10,13 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'ferrocarril subterráneo',
+    'soterramiento ferroviario',
     'Taipéi',
     'Kaohsiung',
     'Tainan',
     'Administración de Ferrocarriles',
-    'sutura urbana',
-    'desarrollo de áreas de estación',
+    'integración urbana',
+    'desarrollo de zonas de estaciones',
     'pasos a nivel',
   ]
 subcategory: '交通與基礎設施'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-18T00:49:38+08:00'
+translatedAt: '2026-12-05T07:07:27.204563+00:00'
 ---
 
 # Taiwán: ferrocarril subterráneo — cuando los rieles bajan a tierra, la cuenta en superficie recién empieza

@@ -1,19 +1,19 @@
 ---
-title: 'Lü Kuan-wei: Obtuvo el título de médico pero no usó la bata blanca; apostó por algo más difícil de demostrar que salvar vidas'
-description: 'Obtuvo el título de médico pero no usó la bata blanca; asumió la dirección de la Plataforma de Educación Uniforme (Junyi) de Fang Hsin-chou, buscando eliminar la brecha educativa en Taiwán mediante el autoestudio en línea. Sin embargo, la evidencia global es casi unánime: esta herramienta beneficia principalmente a quienes ya cuentan con recursos. Tras doce años, lo que apostó carece de pruebas independientes que demuestren su éxito, y la forma en que enfrenta la «incapacidad de demostrarlo» es más digna de recordar que lo que dejó atrás.'
+title: 'Lu Guan-wei: Aprobó el examen de licencia médica pero no se puso la bata blanca; apostó por algo más difícil de demostrar que salvar vidas'
+description: 'En 2012, Lu Guan-wei, estudiante de séptimo año de Medicina en la Universidad Nacional de Taiwán, realizaba sus prácticas en la sucursal de Yunlin. Allí conoció a una niña criada por sus abuelos que, debido a la enfermedad de su cuidadora, le pidió que la acompañara a su consulta; Lu se preguntó si él habría sido capaz de ingresar en la Facultad de Medicina de la NTU en su lugar. En 2013, obtuvo su licencia médica pero decidió no entrar en el programa de residencia, aceptando en su lugar el encargo de Fang Xin-zhou de liderar la Fundación Junyi Education Platform durante "al menos diez años". Doce años después, la plataforma ha acumulado 5.28 millones de cuentas registradas, pero las investigaciones globales son casi unánimes: el aprendizaje en línea ayuda más a los niños que ya cuentan con equipos y acompañamiento, y no existen estudios controlados independientes que demuestren que él haya revertido esta situación.'
 date: 2026-04-05
 category: 'People'
 tags:
   [
-    'educación',
-    'Plataforma de Educación Uniforme (Junyi)',
-    'aprendizaje en línea',
-    'tecnología educativa',
-    'empresa social',
-    'educación en zonas rurales',
-    'educación con IA',
-    'equidad educativa',
-    'Fang Hsin-chou',
+    'Educación',
+    'Fundación Junyi Education Platform',
+    'Aprendizaje en línea',
+    'Tecnología educativa',
+    'Empresa social',
+    'Educación en zonas rurales',
+    'IA educativa',
+    'Equidad educativa',
+    'Fang Xin-zhou',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:31321e2281658622'
 sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-07-27T06:21:30+08:00'
+translatedAt: '2026-12-05T07:40:50.819479+00:00'
 ---
 
 # Lü Kuan-wei: Obtuvo el título de médico pero no usó la bata blanca; apostó por algo más difícil de demostrar que salvar vidas

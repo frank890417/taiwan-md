@@ -1,17 +1,17 @@
 ---
-title: 'justfont y el desarrollo tipográfico en Taiwán: con el nombre de un té taiwanés, sacaron a la luz a quienes crean las letras'
-description: 'El 8 de septiembre de 2015 por la mañana, una tipografía llamada Jinxuan —nombrada en honor a un té taiwanés— apareció en flyingV y superó el umbral de 1,5 millones en 76 minutos; al cierre, 7.667 personas habían aportado 25,93 millones de dólares taiwaneses. Todo el país leía sus caracteres a diario, pero el mercado era tan pequeño que ninguna empresa fabricante de tipografías podía subsistir. Desde la MingLiU de DynaFont hasta los tipos de plomo de la calle Taiyuan, pasando por Lin Xia, que comenzó pintando estatuas de Buda, esta es la historia de cómo Taiwán sacó a la luz a quienes crean las letras.'
+title: 'justfont y el desarrollo de las tipografías en Taiwán: usar el nombre de un té taiwanés para sacar a los diseñadores a la luz del sol'
+description: 'Una familia de 14,524 caracteres chinos tradicionales; un diseñador tipográfico experimentado solo puede dibujar un promedio de 3.8 caracteres al día. La mañana del 8 de septiembre de 2015, Jin Xuan —una fuente con nombre de té taiwanés que aún no estaba terminada— se lanzó en flyingV, superando el umbral de 1.5 millones en solo 76 minutos, y finalmente recaudó NT$25.93 millones con la participación de 7,667 personas. Desde la fundación de DynaComware en 1987, pasando por los grandes paquetes de fuentes del Guanghua Digital Plaza y el tipo móvil de la calle Taiyuan, hasta Lin Xia (quien comenzó dibujando estatuas de Buda), la fuente de código abierto Fenyuan y la Lanyang Ming traducida desde xilografía: cómo una industria que todo Taiwán lee a diario colapsó y cómo volvió a crecer.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
     'tipografía',
     'justfont',
-    'Jinxuan',
+    'Jin Xuan',
     'Source Han Sans',
-    'DynaFont',
-    'Arphic',
-    'Lan Yang Ming Ti',
+    'DynaComware',
+    'Moon Design',
+    'Lanyang Ming',
     'diseño',
     'código abierto',
     'crowdfunding',
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-18T03:41:25.562871+00:00'
+translatedAt: '2026-12-05T07:25:16.390350+00:00'
 ---
 
 > **Resumen en 30 segundos:** El 8 de septiembre de 2015 por la mañana, la tipografía Jinxuan de justfont apareció en la plataforma de crowdfunding flyingV. Alcanzó su meta en **76 minutos**, superó los 10 millones en **11 horas** y los 20 millones en **58 horas**; al cierre, 7.667 personas habían invertido 25.930.099 dólares taiwaneses en una tipografía que aún no existía[^1]. Este artículo arranca en 1987, con la fundación de DynaFont, y muestra cómo una industria leída por toda Taiwán se vino abajo, cómo se fue educando a sus lectores; también habla de las personas que crean las letras: Lin Xia, que llegó al diseño tipográfico tras pintar estatuas de Buda; Zhang Jiekuan, que fundía tipos de plomo en la calle Taiyuan durante medio siglo; Wang Shuihe, que entró al oficio a los catorce años pintando rótulos. Y habla de lo que surgió después de Jinxuan: las tipografías de código abierto, Lan Yang Ming Ti y el ecosistema de diseñadores independientes.

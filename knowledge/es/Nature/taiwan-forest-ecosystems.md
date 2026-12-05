@@ -1,15 +1,15 @@
 ---
 title: 'Ecosistemas forestales de Taiwán'
-description: 'En una distancia horizontal muy corta, esta isla asciende desde el nivel del mar hasta la cima del monte Yushan, concentrando una gama forestal completa desde el trópico hasta el subártico.'
+description: 'Mirando hacia el sur desde el puerto de Keelung, el pico principal del Monte Yushan se alza a 3,952 metros de altura a doscientos kilómetros de distancia; esta trayectoria condensa un espectro forestal completo que va desde lo tropical hasta lo subártico. Con una tasa de cobertura del 60.92%, que es el doble del promedio mundial, los bosques se concentran casi por completo en pendientes pronunciadas de más de treinta grados. Durante la era del dominio japonés, las tres grandes zonas forestales de Alishan, Taipingshan y Baxianshan transportaron millones de metros cúbicos de madera de ciprés; hoy, más del 95% de los bosques primarios de ciprés han desaparecido. Además, las simulaciones del cambio climático indican que los bosques de abetos podrían reducirse casi un 80% en el futuro, dejando a la flora de alta montaña sin lugar donde refugiarse.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
     'ecosistema forestal',
     'distribución vertical',
-    'Tsuga chinensis',
+    'Taiwán cypress',
     'ciprés',
-    'zona de nubes',
+    'zona de nubes y niebla',
     'biodiversidad',
   ]
 subcategory: '生態系統'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T15:59:47+08:00'
+translatedAt: '2026-12-05T07:20:07.418894+00:00'
 ---
 
 # Ecosistemas forestales de Taiwán
