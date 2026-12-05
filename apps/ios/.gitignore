@@ -3,3 +3,6 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 App/Resources/Packs/
+
+# App 圖示產生器沒選上的那一版（build-app-icon.py 會重產）
+tools/app-icon/staging-*/
