@@ -1,19 +1,19 @@
 ---
-title: 'Hệ thống xe buýt Đài Loan: Khi Khách vận Tân Trúc rời đi, còn ai chở những người không có vô lăng'
-description: 'Sáng ngày 15 tháng 9 năm 2024, ga Đồng La, Miêu Lật, hơn 30 người từ trẻ em mẫu giáo đến cụ ông 90 tuổi xếp hàng chờ chuyến xe cuối cùng 5658 của Khách vận Tân Trúc. Từ đường liên vận thứ nhất ở Đài Bắc năm 1977, tới TPASS giúp Hoa Liên tăng vượt 69%, xe buýt chở người không có cách khác: trẻ em học sinh, cụ ông bà không còn đi xe máy, gia đình không có xe, và nó đang bị rút khỏi dưới chân những người đó từng người một.'
+title: 'Hệ thống xe buýt tại Đài Loan: Khi Hsinchu Bus rời đi, ai sẽ tiếp nhận những người không có tay lái'
+description: 'Sáng ngày 15 tháng 9 năm 2024, trước ga đường sắt Tongluo, huyện Miaoli, hơn 30 người từ trẻ nhỏ mẫu giáo đến những cụ già 90 tuổi đã cùng vỗ tay tiễn biệt chuyến xe cuối cùng của tuyến Hsinchu Bus 5658. Những hành khách trên xe là những người không có quyền tự chủ về phương tiện: các gia đình không có xe hơi phụ thuộc vào giao thông công cộng tới 53,3% khi ra ngoài, trong khi các gia đình có xe hơi chỉ là 13,7%. Tuy nhiên, hệ thống này đang dần ngừng hoạt động tại chính những nơi cần nó nhất — số lượng tài xế xe khách đường dài đã giảm một phần ba sau sáu năm, độ tuổi trung bình là 51; sau khi xe buýt lớn rút lui, các chuyến xe taxi màu vàng hạnh phúc đã tiếp quản 12 tuyến đường tại Miaoli, giúp tỷ lệ bao phủ giao thông công cộng tại vùng sâu vùng xa tăng trở lại mức 94%.'
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
     'xe buýt',
-    'khách vận',
-    'vận tải công cộng',
+    'vận tải hành khách',
+    'giao thông công cộng',
     'TPASS',
-    'vùng thôn quê',
-    'công bằng giao thông',
+    'vùng sâu vùng xa',
+    'bình đẳng giao thông',
     'xe buýt điện',
-    'mở cửa dữ liệu',
-    'tình trạng thiếu tài xế',
+    'dữ liệu mở',
+    'thiếu hụt tài xế',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T05:56:44.807070+00:00'
+translatedAt: '2026-12-05T08:36:08.850626+00:00'
 ---
 
 Sáng ngày 15 tháng 9 năm 2024, trước ga Đồng La, Miêu Lật. Hơn 30 người xếp hàng ở dưới cái cột chỉ dẫn, em nhỏ nhất vừa học mẫu giáo, người lớn tuổi nhất 90 tuổi. Họ không chờ xe đi làm, cũng không chờ xe đi học. Họ đang chờ chuyến xe cuối cùng 5658 của Khách vận Tân Trúc.

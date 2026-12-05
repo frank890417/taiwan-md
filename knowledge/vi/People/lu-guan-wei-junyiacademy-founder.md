@@ -1,19 +1,19 @@
 ---
-title: 'Lữ Quán Vĩ: Đỗ tấn cấp bằng bác sĩ nhưng không mặc áo blouse trắng, anh đã cược trên một điều khó chứng minh hơn cả cứu người'
-description: 'Anh đỗ tấn cấp bằng bác sĩ nhưng không mặc áo blouse trắng, tiếp lấy nền tảng giáo dục Junyi của Phương Tân Châu, muốn dùng tự học trực tuyến xóa tan khoảng cách giáo dục ở Đài Loan. Nhưng nghiên cứu toàn cầu hầu như một chiều: công cụ này giúp đỡ những đứa trẻ không bao giờ thiếu thốn. Mười hai năm đã qua, cái mà anh cược vẫn chưa có bằng chứng độc lập nào chứng minh rằng nó đã thành hiện thực, và cách anh đối mặt với "không thể chứng minh" lại xứng đáng được nhớ hơn anh đã từ bỏ điều gì.'
+title: 'Lữ Quán Vĩ: Đã thi đỗ chứng chỉ bác sĩ nhưng không khoác lên mình chiếc áo blouse trắng, anh đánh cược vào một việc còn khó chứng minh hơn cả cứu người'
+description: 'Năm 2012, Lữ Quán Vĩ khi đang là sinh viên năm thứ bảy khoa Y Đại học Quốc gia Đài Loan thực tập tại bệnh viện phân viện Vân Lâm, đã gặp một cô bé được nuôi dưỡng bởi thế hệ cách biệt đang phải thay người chăm sóc bị bệnh để nhờ anh đi cùng khám bệnh. Anh tự hỏi nếu là cô bé đó, liệu có thể thi đỗ vào khoa Y của Đại học Quốc gia Đài Loan hay không. Năm 2013, anh đã thi đỗ chứng chỉ bác sĩ nhưng không tham gia chương trình đào tạo bác sĩ nội trú, mà tiếp nhận Nền tảng Giáo dục Junyi sau lời ủy thác "ít nhất mười năm" của Phương Tân Chu trước khi lên bàn mổ. Mười hai năm sau, nền tảng đã tích lũy được 5,28 triệu tài khoản đăng ký, nhưng các nghiên cứu toàn cầu hầu như đều đồng thuận rằng: việc tự học trực tuyến giúp ích nhất cho những đứa trẻ vốn đã không thiếu thiết bị và sự đồng hành, và cũng chưa có nghiên cứu đối chứng độc lập nào chứng minh được anh đã đảo ngược thực trạng này.'
 date: 2026-04-05
 category: 'People'
 tags:
   [
-    'giáo dục',
-    'nền tảng giáo dục Junyi',
-    'tự học trực tuyến',
-    'công nghệ giáo dục',
-    'doanh nghiệp xã hội',
-    'giáo dục vùng sâu vùng xa',
-    'AI và giáo dục',
-    'công bằng giáo dục',
-    'Phương Tân Châu',
+    'Giáo dục',
+    'Nền tảng Giáo dục Junyi',
+    'Học trực tuyến',
+    'Công nghệ giáo dục',
+    'Doanh nghiệp xã hội',
+    'Giáo dục vùng sâu vùng xa',
+    'Giáo dục AI',
+    'Bình đẳng giáo dục',
+    'Phương Tân Chu',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -21,20 +21,19 @@ featured: false
 lastVerified: 2026-06-14
 lastHumanReview: false
 readingTime: 18
-researchReport: reports/research/2026-06/呂冠緯.md
+researchReport: 'reports/research/2026-06/呂冠緯.md'
 image: '/article-images/people/lu-guan-wei-portrait-2020.webp'
 imageCredit: '總統府 / 攝影 Mori'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chairman_of_Junyi_Academy_Kuan-wei_Lu_20201123.jpg'
-relatedDiary:
-  - 2026-06-14-013210-呂冠緯-evolve
+relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:31321e2281658622'
 sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-08-09T09:26:48+08:00'
+translatedAt: '2026-12-05T09:01:21.916726+00:00'
 ---
 
 # Lữ Quán Vĩ: Đỗ tấn cấp bằng bác sĩ nhưng không mặc áo blouse trắng, anh đã cược trên một điều khó chứng minh hơn cả cứu người

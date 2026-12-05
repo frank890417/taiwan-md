@@ -1,19 +1,19 @@
 ---
-title: 'Cảm thức Đài Loan: Phải chăng chúng ta cần người Hàn Quốc nhấn thích trước, rồi mới dám nói những ngôi nhà cũ của mình rất đẹp?'
-description: 'Năm 2008, một nhóm người ở Đài Nam đã phát động phong trào “Sức sống mới của nhà cổ”, bắt đầu nhìn lại những ngôi nhà cũ của chính mình—sớm hơn tròn 11 năm so với khi người Hàn Quốc say mê cảnh phố Đài Loan dưới tên gọi “대만감성”. Thế nhưng, khi trào lưu này bùng nổ qua ống kính K-pop vào năm 2024, chúng ta lại dùng khuôn khổ “xuất khẩu văn hóa” của Cục Du lịch và Bộ Văn hóa để diễn giải, như thể ánh nhìn ban đầu ấy phải được người Hàn Quốc nhấn thích trước thì mới có giá trị.'
+title: 'Cảm thức Đài Loan: Có phải chúng ta phải đợi người Hàn Quốc nhấn thích trước thì mới dám tự hào nói rằng những ngôi nhà cũ của mình rất đẹp?'
+description: 'Những người trẻ Hàn Quốc dùng thuật ngữ "대만감성" (Cảm thức Đài Loan) để chỉ những họa tiết cửa sắt, sàn đá mài và những con ngõ đầy xe máy - vốn là những thứ mà người Đài Loan thường chê cũ kỹ và muốn phá dỡ. Thế nhưng, từ năm 2008, người dân Tainan đã khởi xướng phong trào "Lão ốc hân lực" (Sức mạnh của nhà cũ) để nhìn lại những ngôi nhà cổ của mình; đến năm 2013, dự án Lão Ốc Nhan cũng đã chụp hàng nghìn bức ảnh về họa tiết cửa sắt, tất cả đều xuất hiện sớm hơn thuật ngữ mới chỉ bắt đầu tại Hàn Quốc vào khoảng năm 2019 này. Trong tiếng Hàn, "감성" (Cảm thức) chỉ khả năng bị lay động, chủ thể là người cảm nhận; vậy tại sao những người bị Đài Loan làm cho lay động nhất định phải là người Hàn Quốc?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'cảm thức Đài Loan',
+    'Cảm thức Đài Loan',
     '대만감성',
     'Hàn Quốc',
-    'mỹ học',
-    'cảnh quan đường phố',
-    'hoa sắt cửa sổ',
+    'Mỹ học',
+    'Cảnh quan đường phố',
+    'Họa tiết cửa sắt',
     'Lão Ốc Nhan',
-    'Sức sống mới của nhà cổ',
-    'tái thiết đô thị',
+    'Lão ốc hân lực',
+    'Chỉnh trang đô thị',
     'Vương Thông Uy',
   ]
 subcategory: '區域特色'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:52:42.411786+00:00'
+translatedAt: '2026-12-05T09:17:00.890021+00:00'
 ---
 
 # Cảm thức Đài Loan: Phải chăng chúng ta cần người Hàn Quốc nhấn thích trước, rồi mới dám nói những ngôi nhà cũ của mình rất đẹp?

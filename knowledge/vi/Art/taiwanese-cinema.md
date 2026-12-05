@@ -1,20 +1,20 @@
 ---
-title: 'Điện ảnh Đài Loan: người bên cạnh màn hình, và một lịch sử điện ảnh chết lại sống'
-description: 'Năm 1930, một người dịch nghĩa đứng bên cạnh màn hình tại rạp chiếu phim kể lại những bộ phim câm bằng tiếng Đài; chín mươi năm sau, *Phía bắc đầm biển* để năm thứ tiếng cùng vang lên trên màn hình. Phim tiếng Đài từng là quốc gia sản xuất phim tâm trạng lớn thứ ba toàn cầu nhưng bị chặn đứt, những năm Điện ảnh mới Đài Loan giành huy chương vàng ở Venice thì tỷ lệ vé phim quốc gia tại rạp chỉ còn 0,36%. Phim quốc gia không phải là một đường thẳng từ tồi tệ đến tốt, mà là một lịch sử được tuyên bố chết đi và sống lại nhiều lần.'
+title: 'Điện ảnh Đài Loan: Người thuyết minh bên màn ảnh và lịch sử của một nền điện ảnh chết đi sống lại'
+description: 'Trong các rạp chiếu phim vào năm 1930, những nhân vật trên màn ảnh không thể nói chuyện, thay vào đó là các thuyết minh viên đứng bên cạnh dùng tiếng Đài Loan để lồng tiếng ngẫu hứng cho phim câm. Trong suốt chín mươi năm qua, điện ảnh Đài Loan đã ít nhất ba lần bị tuyên bố là đã chết: Phim tiếng Đài từng là quốc gia sản xuất phim truyện lớn thứ ba thế giới, nhưng hiện nay chưa tới một phần năm trong số hơn một nghìn tác phẩm còn tồn tại; cùng thời điểm mà Làn sóng Mới Đài Loan giành giải Sư tử vàng tại Venice, thị phần nội địa lại rơi xuống mức 0,36% vào năm 2003; cho đến năm 2008, khi "Cape No. 7" đưa tiếng Quan thoại, tiếng Đài, tiếng Nhật, tiếng Anh và tiếng Paiwan cùng trở lại màn ảnh, đạt doanh thu phòng vé 530 triệu NT$. Điện ảnh quốc gia không phải là một đường thẳng đi từ tệ đến tốt, mà là một lịch sử liên tục bị bóp nghẹt rồi lại hồi sinh.'
 date: 2026-03-23
 category: 'Art'
 tags:
   [
-    'điện ảnh',
-    'phim tiếng Đài',
-    'Điện ảnh mới Đài Loan',
+    'Điện ảnh',
+    'Phim tiếng Đài',
+    'Làn sóng Mới Đài Loan',
     'Hầu Hiếu Hiền',
     'Dương Đức Xương',
-    'Thái Minh Lương',
+    'Thái Minh Lượng',
     'Lý An',
     'Ngụy Đức Thánh',
-    'Phía bắc đầm biển',
-    'Giải thưởng Tây Mã',
+    'Cape No. 7',
+    'Giải Kim Mã',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-03T20:21:35.039994+00:00'
+translatedAt: '2026-12-05T08:20:43.566993+00:00'
 ---
 
 # Điện ảnh Đài Loan: người bên cạnh màn hình, và một lịch sử điện ảnh chết lại sống

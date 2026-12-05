@@ -1,11 +1,11 @@
 ---
-title: 'Sự phát triển của ngành công nghiệp an ninh mạng Đài Loan'
-description: 'Từ chính sách của chính phủ đến sự đổi mới của khu vực tư nhân, Đài Loan xây dựng hệ sinh thái an ninh thông tin hoàn chỉnh trong bối cảnh các mối đe dọa không gian mạng toàn cầu.'
+title: 'Phát triển ngành an ninh mạng của Đài Loan'
+description: 'Năm 2001, Viện Hàn lâm Hành chính thành lập Hội nghị An ninh Thông tin Quốc gia, đánh dấu điểm khởi đầu cho hệ thống an ninh mạng của Đài Loan. Trải qua sáu giai đoạn: nảy mầm, xây dựng cơ sở hạ tầng, tăng trưởng nhanh chóng, chuyên nghiệp hóa, tích hợp ngành và chuyển đổi thông minh, Đài Loan đã hình thành hệ sinh thái với sự dẫn dắt của chính sách, đổi mới của tư nhân và hỗ trợ của học thuật. Từ chiến lược toàn cầu của Trend Micro đến đổi mới AI an ninh mạng của Aegis, Đài Loan chiếm vị trí quan trọng trên thị trường quốc tế; tuy nhiên, thiếu hụt nhân tài, nghiên cứu cơ bản chưa đủ và quy mô thị trường nội địa hạn hẹp vẫn là những nút thắt cốt lõi kìm hãm nâng cấp ngành.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Ngành công nghiệp an ninh mạng',
+    'Ngành an ninh mạng',
     'An ninh mạng',
     'Phát triển kỹ thuật số',
     'Chính sách an ninh mạng',
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-10-04T05:18:00+08:00'
+translatedAt: '2026-12-05T08:16:04.580180+00:00'
 ---
 
 # Sự phát triển của ngành công nghiệp an ninh mạng Đài Loan

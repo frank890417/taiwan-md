@@ -1,15 +1,15 @@
 ---
-title: 'Michelin tại Đài Loan: Cái giá dưới ánh sao và sự tái định nghĩa'
-description: 'Năm 2018, Michelin đổ bộ vào Đài Loan; bề ngoài là vinh quang được quốc tế công nhận, nhưng thực chất đã phân chia lại quy tắc sinh tồn của ngành ẩm thực—những nhà hàng "gần đạt chuẩn" lại trở thành nạn nhân lớn nhất.'
+title: 'Michelin Đài Loan: Giá phải trả dưới ánh sao và sự định nghĩa lại'
+description: "Năm 2018, cuốn đầu tiên của 'Hướng dẫn Michelin Taipei' ghi nhận 110 nhà hàng, 20 nhà hàng nhận sao; năm 2021, Sao Xanh đến Đài Loan để vinh danh các nhà hàng kinh doanh bền vững; đến năm 2025, kỳ thứ tám mở rộng từ một thành phố Taipei ra bảy tỉnh thành, với 419 nhà hàng được tuyển chọn. Điều thực sự thay đổi không phải là doanh thu của các nhà hàng nhận sao, mà là những nhà hàng 'gần như đủ tiêu chuẩn' phải gánh chi phí theo đuổi sao Michelin nhưng không có luồng khách tương ứng hỗ trợ, thậm chí còn tệ hơn các nhà hàng không tham gia cuộc chơi này. Đây là câu chuyện về việc phân cấp lại ngành ẩm thực Đài Loan."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Michelin',
-    'Ẩm thực tinh hoa',
-    'Nhà hàng sao',
-    'Ẩm thực Đài Loan',
-    'Ngành dịch vụ ăn uống',
+    'ẩm thực cao cấp',
+    'nhà hàng sao Michelin',
+    'ẩm thực Đài Loan',
+    'ngành ẩm thực',
   ]
 subcategory: '精緻餐飲'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-10-08T15:35:35+08:00'
+translatedAt: '2026-12-05T08:08:50.069218+00:00'
 ---
 
 # Michelin tại Đài Loan: Cái giá dưới ánh sao và sự tái định nghĩa
