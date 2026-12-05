@@ -1,8 +1,7 @@
 ---
-// Redirect to root terminology page (language-neutral utility)
+// 用語庫索引頁的外語版：跟中文頁共用同一個 template，語言從網址判斷（2026-12-05 #2172）。
+// 之前這裡是轉回 /terminology 的轉址頁，外語讀者會被送回中文頁。
+import TerminologyIndexTemplate from '../../../templates/terminology-index.template.astro';
 ---
 
-<meta http-equiv="refresh" content="0;url=/terminology" />
-<link rel="canonical" href="/terminology" />
-<title>用語集へリダイレクト中…</title>
-<p>Redirecting to <a href="/terminology">/terminology</a>…</p>
+<TerminologyIndexTemplate />

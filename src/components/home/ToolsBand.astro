@@ -134,9 +134,15 @@ const tiles: Tile[] = [
     desc: th('home.tools.companies.desc'),
     fig: 'companies',
   },
+  // 轉換器只有中文（處理的是中文文字）。外語版這一格改連該語言的用語庫索引頁，
+  // 卡名與說明在 home.ts 也改成「台灣和中國對同一件事的不同說法」（2026-12-05 #2172）。
+  // data-ga-label 跟著改成 terminology，外語版點的是用語庫不是轉換器。
   {
-    id: 'converter',
-    href: resolveStaticHref(lang, '/terminology/converter'),
+    id: lang === 'zh-TW' ? 'converter' : 'terminology',
+    href: resolveStaticHref(
+      lang,
+      lang === 'zh-TW' ? '/terminology/converter' : '/terminology',
+    ),
     name: th('home.tools.converter.name'),
     desc: th('home.tools.converter.desc'),
     fig: 'converter',
