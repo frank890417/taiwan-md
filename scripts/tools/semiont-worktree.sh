@@ -6,7 +6,7 @@
 #
 # Usage:
 #   scripts/tools/semiont-worktree.sh new <letter> [--from <ref>]   # 開新 worktree（symlink node_modules）
-#                                                                    # --from 預設 main；本地 main 領先 origin 時用 --from origin/main 避免夾帶未推 commit
+#                                                                    # --from 預設 origin/main（2026-12-06 起）；要帶本地 main 的未推 commit 才明寫 --from main
 #   scripts/tools/semiont-worktree.sh list            # 目前 worktree 清單
 #   scripts/tools/semiont-worktree.sh ship            # 在 worktree 內跑：push + 自毀
 #   scripts/tools/semiont-worktree.sh prune           # 清 > 24h 無動靜的 worktree
@@ -21,7 +21,12 @@ case "$CMD" in
   new)
     LETTER="${2:?Usage: semiont-worktree new <session-letter> [--from <ref>]}"
     shift 2 || true
-    FROM_REF="main"
+    # 預設 origin/main（2026-12-06 self-evolve，REFLEXES #67 子規則「工作樹本身可以是過期快照」）：
+    # 主工作樹上有 babel 產線持續 commit、push-every 數到門檻才推，本地 main 經常領先 origin
+    # 十幾個別人的 commit。舊預設 main 只印一行警告，ship 時 rebase 照樣把它們一起推上去，
+    # 同一批 commit 在兩邊變兩個 hash（11-29 七篇卡 3.7 小時就是這樣來的）。12-05 maintainer、
+    # 12-06 distill 兩班把它寫成交接，指名本席位。隔離的本意是只帶自己的東西出去。
+    FROM_REF="origin/main"
     while [ "$#" -gt 0 ]; do
       case "$1" in
         --from)
@@ -45,9 +50,12 @@ case "$CMD" in
 
     mkdir -p "${WORKTREES_DIR}"
 
-    # --from origin/main 時先 fetch，確保 ref 是最新（失敗就 fail-loud 停下）
+    # --from origin/main 時先 fetch，確保 ref 是最新；離線時退回本地 main 並明說
     if [ "${FROM_REF}" = "origin/main" ]; then
-      git fetch origin main
+      if ! git fetch -q origin main; then
+        echo "⚠️  fetch origin 失敗（離線？），改從本地 main 開；ship 前記得看它會帶哪些 commit 上去"
+        FROM_REF="main"
+      fi
     fi
 
     # detached HEAD，避免 main branch already checked out 衝突
@@ -84,7 +92,7 @@ case "$CMD" in
     echo "  1. 本 worktree checkout 在 main（共享 branch），直接 commit 直推"
     echo "  2. ship 時用：bash scripts/tools/semiont-worktree.sh ship"
     echo "  3. ARTICLE-INBOX 等 shared file 跨 worktree 會有 rebase 需要（正常協作語意）"
-    echo "  4. 本地 main 與 origin 分歧時，用 --from origin/main 開 worktree 避免夾帶未推 commit"
+    echo "  4. 本 worktree 預設從 origin/main 開；要帶本地 main 的未推 commit 才用 --from main"
     ;;
 
   list)
@@ -102,6 +110,10 @@ case "$CMD" in
     # 先 fetch + rebase 到 origin/main tip，再推 HEAD:main
     git fetch origin main
     git rebase origin/main
+    # 推之前把要推的 commit 全列出來：worktree 若是從本地 main 開的，這裡會看到別人的 commit
+    SHIP_COUNT="$(git rev-list --count origin/main..HEAD)"
+    echo "📤 即將推上 origin/main 的 commit：${SHIP_COUNT} 個"
+    git log --format='   %h %an  %s' origin/main..HEAD | head -20
     git push origin HEAD:main
     cd "${ROOT}"
     git worktree remove "${CURRENT}" --force
@@ -129,7 +141,7 @@ semiont-worktree.sh — 多 session 平行 worktree 管理
 Usage:
   $0 new <letter> [--from <ref>]   # 開新 worktree（.worktrees/YYYYMMDD-<letter>/）
                     # 自動 symlink node_modules / .env / .credentials，複製 husky 包裝腳本（hooks 才會跑）
-                    # --from 預設 main；本地 main 領先 origin 時用 --from origin/main
+                    # --from 預設 origin/main；要帶本地 main 的未推 commit 才明寫 --from main
   $0 list            # 列出現有 worktree
   $0 ship            # 在 worktree 內：pull rebase + push + 自毀
   $0 prune           # 清掉 > 24h 未動的 worktree
