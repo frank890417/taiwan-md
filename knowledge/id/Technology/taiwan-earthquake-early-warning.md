@@ -1,15 +1,15 @@
 ---
-title: 'Peringatan Dini Gempa: Taiwan Bisa Membeli Waktu Tambah Sepuluh Detik, Tapi Tidak Bisa Membeli Waktu di Dekat Pusat Gempa'
-description: 'Pasca gempa Jiji 1999, peneliti seperti Wu Yimin memasang sensor gelombang P murah ke jaringan peringatan dini gempa Taiwan; gempa Hualien 2024 kembali mengingatkan bahwa sistem bisa memperkirakan magnitudo dan intensitas dalam hitungan detik, namun mungkin merendahkan intensitas akibat arah retakan dan distribusi stasiun. Yang benar-benar dikembangkan Taiwan bukan prediksi gempa, melainkan mengubah waktu singkat menjadi keputusan mitigasi bencana nyata.'
+title: 'Peringatan Dini Gempa: Taiwan Bisa Memperoleh Puluhan Detik Tambahan, Namun Tidak Di Sekitar Episentrum'
+description: 'Setelah gempa terjadi, gelombang P yang tiba pertama kali memiliki kecepatan tinggi dan amplitudo biasanya lebih kecil, sedangkan gelombang S yang lebih destruktif masih berada di belakang; peringatan dini gempa besar memanfaatkan celah fisik ini. Taiwan sejak gempa Jiji tahun 1999 secara bertahap menghubungkan observasi, komunikasi, dan mitigasi bencana di sekolah; P-Alert yang mulai beroperasi pada 2013 dengan sensor berbiaya rendah membentuk jaringan kepadatan tinggi 786 stasiun, pada jarak seratus kilometer dari episentrum mungkin dapat memperoleh lebih dari sepuluh detik tambahan, namun di dekat episentrum mungkin tidak mendapatkan apa pun; gempa Hualien 2024 justru menunjukkan bahwa estimasi magnitudo dapat terpengaruh oleh arah retakan dan distribusi stasiun.'
 date: 2026-08-19
 category: 'Technology'
 tags:
   [
-    'peringatan dini gempa',
+    'Peringatan Dini Gempa',
     'P-Alert',
-    'teknologi mitigasi bencana',
-    'ilmu gempa',
-    'ketahanan sosial',
+    'Teknologi Mitigasi Bencana',
+    'Ilmu Gempa',
+    'Ketahanan Sosial',
   ]
 subcategory: '防災科技'
 author: 'Taiwan.md Contributors'
@@ -19,148 +19,148 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 10
 translatedFrom: 'Technology/地震預警系統.md'
-sourceCommitSha: '53d3624d7'
-sourceContentHash: 'sha256:91d2e06ad3b432cd'
-sourceBodyHash: 'sha256:326a1e569da021aa'
-translatedAt: '2026-09-11T17:03:13+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:8ecbda1ce4216015'
+sourceBodyHash: 'sha256:75c9a6e5a001effb'
+translatedAt: '2026-12-05T05:48:52.785057+00:00'
 ---
 
-> **Ringkasan 30 detik:** Pasca gempa Jiji 1999, Taiwan secara bertahap menghubungkan observasi gempa, komunikasi real-time, dan mitigasi bencana sekolah. Peringatan dini gempa kuat hari ini bukan prediksi, melainkan setelah gempa terjadi, memanfaatkan gelombang P yang tiba lebih dulu untuk mengirim notifikasi sebelum gelombang S yang lebih destruktif tiba; semakin jauh dari epicentrum, semakin mungkin mendapatkan beberapa detik hingga puluhan detik tambahan, semakin dekat dengan epicentrum, semakin mungkin tidak mendapat apa pun. Gempa Hualien 2024 menunjukkan, tantangan sebenarnya bukan hanya "cepat", tapi juga apakah bisa memperkirakan intensitas dengan benar saat arah retakan berubah.
+> **Ringkasan 30 detik:** Setelah gempa bumi Chi-Chi 1999, Taiwan menghubungkan observasi gempa, komunikasi real-time, dan mitigasi bencana di sekolah secara bertahap. Peringatan cepat gempa kuat hari ini bukan prediksi, melainkan setelah gempa sudah terjadi, memanfaatkan gelombang P yang tiba lebih dulu untuk mengirim notifikasi sebelum gelombang S yang lebih destruktif tiba; semakin jauh dari pusat gempa, semakin mungkin mendapat beberapa detik hingga puluhan detik tambahan, semakin dekat, semakin mungkin tidak mendapat apa pun. Gempa bumi Hualien 2024 menunjukkan, tantangan sebenarnya bukan hanya "cepat", tetapi juga apakah bisa memperkirakan intensitas dengan benar saat arah retakan berubah.
 
-# Sensor Murah Wu Yimin, Dimulai dari Satu Pertanyaan
+# Sensor Harga Rendah Wu Yimin, Dimulai dari Satu Pertanyaan
 
-Pada 21 September 1999 pukul 01:47 dini hari, gempa Jiji mendorong masalah mitigasi gempa Taiwan dari buku teks ke depan pintu setiap keluarga. Gempa magnitudo 7,6 ini menyebabkan lebih dari 2.400 orang meninggal dan lebih dari 11.000 orang terluka. Penelitian dan reformasi teknik yang datang kemudian, juga mengubah "apakah bisa melakukan satu hal lagi sebelum gempa kuat tiba" menjadi masalah tingkat negara.[^1]
+Pada 21 September 1999 pukul 01:47 dini hari, gempa bumi Chi-Chi mendorong masalah mitigasi gempa Taiwan dari buku teks ke depan pintu setiap keluarga. Gempa berukuran 7,6 ini menewaskan lebih dari 2.400 orang dan melukai lebih dari 11.000 orang. Penelitian dan reformasi teknik yang datang kemudian, juga mengubah "apakah bisa melakukan satu hal lagi sebelum gempa kuat tiba" menjadi masalah tingkat negara.[^1]
 
-![Peta intensitas gempa Jiji 1999 (Public domain; USGS, via Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/8/81/1999_Chi-Chi_earthquake_intensity_map.jpg)
+![Peta intensitas gempa bumi Chi-Chi 1999 (Public domain; USGS, via Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/8/81/1999_Chi-Chi_earthquake_intensity_map.jpg)
 
-_Gambar: Peta intensitas gempa Jiji 1999. Public domain; [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1999_Chi-Chi_earthquake_intensity_map.jpg).[^11]_
+_Gambar: Peta intensitas gempa bumi Chi-Chi 1999. Public domain; [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1999_Chi-Chi_earthquake_intensity_map.jpg).[^11]_
 
-![Peta lokasi epicentrum gempa Jiji 1999 (Public domain; USGS, via Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/8/80/Taiwan_M7.6_earthquake_1999_map.jpg)
+![Peta lokasi epicentrum gempa bumi Chi-Chi 1999 (Public domain; USGS, via Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/8/80/Taiwan_M7.6_earthquake_1999_map.jpg)
 
-_Gambar: Peta lokasi epicentrum gempa Jiji. Public domain; [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taiwan_M7.6_earthquake_1999_map.jpg).[^12]_
+_Gambar: Peta lokasi epicentrum gempa Chi-Chi. Public domain; [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taiwan_M7.6_earthquake_1999_map.jpg).[^12]_
 
-Tim peneliti Profesor Wu Yimin (吳逸民) dari Departemen Ilmu Geologi Universitas Nasional Taiwan, kemudian mengembangkan alarm gelombang P berbiaya rendah. Alat ini tidak menunggu seluruh gempa berakhir, melainkan membaca gelombang P yang tiba paling awal, lalu memperkirakan seberapa besar guncangan yang akan datang. Kunci ide ini bukan membuat instrumen menebak "besok gempa di mana", melainkan mengubah gempa yang sudah terjadi menjadi informasi yang masih sempat digunakan.[^2]
+Tim penelitian Prof. Wu Yimin dari Departemen Ilmu Geologi Universitas Nasional Taiwan, kemudian mengembangkan alat peringatan gelombang P berbiaya rendah. Alat ini tidak menunggu seluruh gempa berakhir, melainkan membaca gelombang P yang tiba paling awal terlebih dahulu, lalu memperkirakan seberapa besar gempa susulan. Kunci ide ini, bukan membuat instrumen menebak "besok gempa di mana", melainkan mengubah gempa yang sudah terjadi menjadi informasi yang masih sempat digunakan.[^2]
 
-📝 Catatan Kurator: Bagian paling anti-intuisi dari peringatan dini gempa Taiwan, adalah semakin tidak mirip "ramalan", semakin dekat dengan teknologi yang benar-benar bisa menyelamatkan nyawa.
+📝 Catatan kurator: Hal paling kontradiktif dalam peringatan cepat gempa Taiwan, adalah semakin tidak seperti "ramalan", semakin dekat dengan teknologi yang benar-benar bisa menyelamatkan nyawa.
 
-Sejak 1991, Taiwan secara bertahap membangun stasiun gempa kuat lapangan bebas, mengumpulkan data gempa kuat. Gempa Jiji meninggalkan banyak catatan dekat patahan, memungkinkan peneliti menaruh gelombang gempa, kondisi tanah, dan respons bangunan di satu peta yang sama. Tinjauan Universitas Donghua (東華大學) menunjuk, data observasi ini kemudian mendukung peringatan cepat gempa, desain tahan gempa, dan penelitian teknik gempa.[^3]
+Sejak 1991, Taiwan secara bertahap membangun stasiun gempa kuat lapangan bebas, mengumpulkan data gempa kuat. Gempa Chi-Chi meninggalkan banyak catatan dekat patahan, memungkinkan peneliti menaruh gelombang gempa, tanah, dan respons bangunan di satu peta yang sama. Tinjauan Universitas Dong Hwa menunjukkan, data observasi ini kemudian mendukung peringatan cepat gempa, desain tahan gempa, dan penelitian teknik gempa.[^3]
 
-P-Alert yang mulai beroperasi 2013, menyusun sensor MEMS berbiaya rendah menjadi jaringan kepadatan tinggi. Halaman proyek Lembaga Ilmu Bumi Akademia Sinica (中央研究院地球科學研究所) saat ini mencantumkan 786 stasiun. Stasiun-stasiun ini tidak hanya mengeluarkan alarm lokal, tapi juga menyediakan informasi gempa real-time dan data gelombang, memungkinkan peneliti cepat membuat peta intensitas (shakemap).[^4]
+P-Alert yang mulai beroperasi 2013, menyusun sensor MEMS berbiaya rendah menjadi jaringan kepadatan tinggi. Halaman proyek Lembaga Ilmu Bumi Akademia Sinica saat ini mencantumkan 786 stasiun. Stasiun-stasiun ini tidak hanya mengeluarkan peringatan lokal, tetapi juga menyediakan informasi gempa real-time dan data gelombang, memungkinkan peneliti cepat membuat peta intensitas.[^4]
 
-"Murah" di sini bukan berarti murahan, tapi strategi kepadatan. Kalau setiap stasiun harus pakai instrumen mahal, jaringan sulit dipasang cukup rapat. Kalau biaya sensor turun, lebih banyak stasiun bisa ditempatkan di kampus, lembaga penelitian, dan berbagai wilayah, sistem jadi bisa lebih awal melihat gempa mulai dari mana, ke mana arahnya.
+"Biaya rendah" di sini bukan berarti murah meriah, melainkan strategi kepadatan. Jika setiap stasiun harus menggunakan instrumen mahal, jaringan sulit dipasang cukup padat. Jika biaya sensor turun, lebih banyak stasiun bisa ditempatkan di kampus, lembaga penelitian, dan berbagai wilayah, sistem pun bisa lebih awal melihat gempa mulai dari mana dan ke arah mana.
 
-Kepadatan ini juga mengubah kegunaan informasi pasca-gempa. P-Alert tidak hanya menjawab "mana yang goncang dulu", tapi juga merangkai sinyal real-time tiap stasiun jadi peta intensitas, biar unit penyelamatan duluan lihat arah yang mungkin terdampak. Penelitian gempa Dapu Chiayi 2025 menunjukkan, P-Alert menghasilkan peta intensitas detail 36 detik setelah gempa. Sebagian sensor lokal dalam radius 30 km dari epicentrum, juga mungkin memberikan notifikasi lebih awal dari alarm tipe regional.[^9]
+Kepadatan ini juga mengubah kegunaan informasi pasca-gempa. P-Alert tidak hanya menjawab "mana yang goyang dulu", tapi juga menyusun sinyal real-time tiap stasiun menjadi peta intensitas, agar unit penyelamatan bisa lebih dulu melihat arah yang mungkin terdampak. Penelitian gempa bumi Dapu Chiayi 2025 menunjukkan, P-Alert menghasilkan peta intensitas detail 36 detik setelah gempa. Sebagian sensor lokal dalam radius 30 km dari epicentrum, juga mungkin memberikan notifikasi lebih awal dari peringatan tipe regional.[^9]
 
 ![Patahan Chelungpu menembus lintasan olahraga kampus (CC BY-SA 2.0; Bob Yeats/Oregon State University, via Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/c/c7/Running_track_after_1999_Chichi_earthquake_in_Taiwan.jpg)
 
-_Gambar: Foto lokasi patahan Chelungpu menembus lintasan olahraga kampus Taiwan pasca gempa 1999. Fotografer Bob Yeats; sumber Oregon State University; [lisensi CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Running_track_after_1999_Chichi_earthquake_in_Taiwan.jpg).[^13]_
+_Gambar: Foto lokasi patahan Chelungpu menembus lintasan olahraga kampus Taiwan pasca-gempa 1999. Penulis Bob Yeats; sumber Oregon State University; [lisensi CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); [halaman berkas Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Running_track_after_1999_Chichi_earthquake_in_Taiwan.jpg).[^13]_
 
 # Peringatan Bukan Prediksi: Gelombang P Datang Duluan, Gelombang S Lebih Destruktif
 
-Pasca gempa, yang tiba paling dulu adalah gelombang P. Kecepatannya lebih cepat, amplitudo biasanya lebih kecil. Berikutnya tiba gelombang S dan gelombang permukaan, yang sering bawa guncangan lebih kuat. Peringatan dini gempa kuat memanfaatkan celah fisik ini: stasiun terima gelombang P dulu, sistem cepat hitung lokasi dan magnitudo, lalu sebelum gelombang S tiba, kirim laporan ke wilayah yang mungkin terdampak.[^5]
+Setelah gempa terjadi, yang tiba paling dulu adalah gelombang P. Kecepatannya lebih cepat, amplitudo biasanya lebih kecil. Berikutnya tiba gelombang S dan gelombang permukaan, yang sering membawa guncangan lebih kuat. Peringatan cepat gempa kuat memanfaatkan celah fisik ini: stasiun menerima gelombang P dulu, sistem cepat memproses lokasi dan ukuran, lalu sebelum gelombang S tiba, mengabarkan ke wilayah yang mungkin terdampak.[^5]
 
-Badan Meteorologi Pusat (中央氣象署) memisahkan teknis ini dengan jelas dari prediksi gempa. Peringatan adalah "laporan cepat setelah gempa terjadi". Prediksi adalah usaha memperkirakan waktu, lokasi, dan magnitudo sebelum gempa terjadi, yang saat ini masih bukan pekerjaan yang bisa diselesaikan akurat jangka pendek.[^5]
+Badan Meteorologi Taiwan memisahkan teknis ini dengan jelas dari prediksi gempa. Peringatan adalah "laporan cepat setelah gempa sudah terjadi". Prediksi adalah mencoba memperkirakan waktu, lokasi, dan ukuran sebelum gempa terjadi, saat ini masih bukan pekerjaan yang bisa diselesaikan dengan akurat jangka pendek.[^5]
 
-Bagi Taiwan, beberapa detik ini bukan unit ilmu abstrak. Penjelasan Badan Meteorologi Pusat menunjuk, prosedur saat ini untuk gempa berasa magnitudo menengah-besar dekat pantai 10 km di pulau Taiwan, rata-rata butuh 20 hingga 30 detik pasca terjadinya untuk menyelesaikan info awal dan perkiraan intensitas. Wilayah jarak 100 km dari epicentrum ke luar, mungkin mendapat waktu peringatan sekitar 10 detik atau lebih.[^5]
+Bagi Taiwan, beberapa detik ini bukan unit ilmu abstrak. Penjelasan Badan Meteorologi menunjang, operasi saat ini untuk gempa berukuran sedang-besar yang terasa di pantai dekat pulau Taiwan dalam radius 10 km, rata-rata sekitar 20 hingga 30 detik setelah terjadi menyelesaikan informasi awal dan perkiraan intensitas. Wilayah berjarak lebih dari 100 km dari epicentrum, mungkin mendapat waktu peringatan sekitar 10 detik atau lebih.[^5]
 
-Jarak jadi penentu bersamaan nilai dan batas peringatan. Tempat sangat dekat epicentrum, gelombang S mungkin tiba sebelum sistem selesai membaca, membentuk zona buta peringatan. Tempat lebih jauh, info meski tiba lebih lambat, tapi bisa berperan di perlambatan kereta, pemberhentian pabrik, pemadaman gas, atau pengungsian orang di tempat.[^5]
+Jarak oleh karena itu menentukan nilai dan batas peringatan sekaligus. Tempat sangat dekat dengan epicentrum, gelombang S mungkin tiba sebelum sistem selesai memproses, membentuk zona buta peringatan. Tempat lebih jauh, meski informasi tiba lebih lambat, yet bisa berperan dalam memperlambat kereta, menghentikan pabrik, memutus gas, atau orang mengungsi di tempat.[^5]
 
-📝 Catatan Kurator: Satuan peringatan bukan cuma "akurat nggak", tapi "sepuluh detik ini bisa bikin siapa lakuin apa duluan".
+📝 Catatan kurator: Satuan peringatan bukan hanya "akurat atau tidak", tapi "sepuluh detik ini bisa biarkan siapa melakukan apa dulu".
 
-Peringatan lokal tipe onsite langsung baca gelombang P di dekat pengguna, perkirakan guncangan lokal selanjutnya. Peringatan tipe regional mengintegrasikan banyak stasiun dekat hiposentrum, lokasi dan estimasi magnitudo, lalu hitung intensitas wilayah lain. Keduanya bisa jadi sistem komposit, prioritaskan hasil yang lebih cepat memenuhi standar penerbitan.[^3]
+Peringatan lokal langsung membaca gelombang P di dekat pengguna, memperkirakan guncangan yang akan datang di tempat itu. Peringatan regional mengintegrasikan banyak stasiun dekat hiposentrum, menentukan lokasi, memperkirakan ukuran, lalu menghitung intensitas wilayah lain. Keduanya bisa membentuk sistem komposit, memprioritaskan hasil yang lebih cepat memenuhi standar penerbitan.[^3]
 
-Layanan peringatan gempa HP Badan Meteorologi Pusat juga jelas menandai, notifikasi dikirim sekitar 10 hingga 15 detik pasca gempa, dan hanya pakai sebagian data dekat epicentrum demi kecepatan, jadi perkiraan intensitas dan rasa aktual bisa beda.[^10]
+Layanan peringatan gempa HP Badan Meteorologi juga jelas menandai, notifikasi dikirim sekitar 10 hingga 15 detik setelah gempa, dan hanya menggunakan sebagian data dekat epicentrum demi kecepatan, sehingga perkiraan intensitas dan rasa aktual bisa berbeda.[^10]
 
-Ini juga jelasin kenapa alarm gempa nggak bisa cuma liat satu aplikasi HP. Nilai alarm datang dari sambungan stasiun, algoritma, komunikasi, sisi penerima, dan prosedur tanggap. Kurang satu potong, sisanya mungkin cuma suara di layar.
+Ini juga menjelaskan kenapa alarm gempa tidak bisa hanya mengandalkan satu aplikasi HP. Nilai alarm berasal dari koneksi stasiun, algoritma, komunikasi, sisi penerima, dan prosedur tanggap. Kurang satu bagian, sisanya mungkin cuma suara di layar.
 
-# Gempa Hualien Bikin "Cepat" Ketemu Masalah Arah
+# Gempa Hualien Membuat "Cepat" Menemui Masalah Arah
 
-Gempa Hualien 6 Februari 2018, jadi kasus uji penting P-Alert. Tim peneliti menganalisis performa jaringan gempa kuat berbiaya rendah magnitudo 6,4 ini, dan demonstrasikan bagaimana stasiun kepadatan tinggi cepat menghasilkan peta intensitas dan info alarm lokal pasca gempa.[^6] Tinjauan akademis menunjuk, saat gempa Hualien 2018, sistem tipe regional keluarkan alarm, tapi jaringan lokal tipe onsite P-Alert masih bisa di sebagian zona buta memberikan peringatan sekitar 2 hingga 8 detik.[^6]
+Gempa Hualien 6 Februari 2018, menjadi kasus penting P-Alert diuji. Tim penelitian menganalisis kinerja jaringan gempa kuat berbiaya rendah dalam gempa berukuran 6,4 ini, dan menunjukkan bagaimana stasiun kepadatan tinggi cepat menghasilkan peta intensitas dan informasi peringatan lokal pasca-gempa.[^6] Tinjauan akademis menunjang, dalam gempa Hualien 2018, setelah sistem regional mengeluarkan alarm, jaringan lokal P-Alert tetap bisa memberikan peringatan sekitar 2 hingga 8 detik di sebagian zona buta.[^6]
 
-3 April 2024, lepas pantai Hualien terjadi gempa magnitudo 7,4. Penelitian lanjutan menunjuk, sistem Badan Meteorologi Pusat dalam 15 detik estimasi magnitudo 6,8. Karena estimasi terlalu rendah, wilayah metropolitan Taipei tidak terima alarm di bawah ambang aslinya, padahal intensitas aktual yang dirasakan Taipei capai 5 lemah.[^7]
+3 April 2024, lepas pantai Hualien terjadi gempa berukuran 7,4. Penelitian lanjutan menunjang, sistem Badan Meteorologi dalam 15 detik memperkirakan ukuran 6,8. Karena perkiraan terlalu rendah, wilayah metropolitan Taipei tidak menerima alarm di bawah ambang asli, padahal intensitas aktual yang dirasakan Taipei mencapai 5 lemah.[^7]
 
-Ini bukan cerita "sistem gagal total", justru pertanyaan lebih sulit: saat retakan gempa cepat meluas ke arah tertentu, kalau sistem awal cuma lihat sebagian stasiun, distribusi stasiun dan arah data mungkin bikin magnitudo kelebihan atau kekurangan estimasi. Penelitian temukan, pakai stasiun sisi utara saja muncul kelebihan estimasi, pakai stasiun sisi selatan saja mungkin kekurangan estimasi. Gimana stasiun tersebar, langsung pengaruh baca peringatan.[^7]
+Ini bukan cerita "sistem gagal total", justru pertanyaan lebih sulit: saat retakan gempa memperpanjang ke arah tertentu dengan cepat, jika sistem awal hanya melihat sebagian stasiun, distribusi stasiun dan arah data mungkin membuat ukuran diperkirakan terlalu tinggi atau terlalu rendah. Penelitian menemukan, hanya menggunakan stasiun sisi utara muncul overestimation, hanya menggunakan stasiun sisi selatan mungkin underestimation. Bagaimana stasiun tersebar, langsung mempengaruhi interpretasi peringatan.[^7]
 
-Gempa Hualien 2024 juga ngingetin, magnitudo sendirian nggak tentuin kerusakan. Penelitian bandingin gempa Hualien 2018 dan 2024 menunjuk, gempa 2018 lebih dangkal, dan patahan Milun (米崙斷層) retak menembus kota Hualien, gerakan tanah lokal sangat kuat. Gempa 2024 magnitudo lebih besar, tapi hiposentrum lebih dalam, nggak ada retak permukaan yang sama, jadi pola kerusakan beda.[^8]
+Gempa Hualien 2024 juga mengingatkan, ukuran tidak sendirian menentukan kerusakan. Penelitian membandingkan gempa Hualien 2018 dan 2024 menunjang, gempa 2018 lebih dangkal, dan patahan Milun retak menembus kota Hualien, gerakan tanah lokal sangat kuat. Gempa 2024 ukuran lebih besar, tapi hiposentrum lebih dalam, tidak ada retak permukaan yang sama, sehingga pola kerusakan kedua gempa berbeda.[^8]
 
-📝 Catatan Kurator: Angka lebih besar, nggak pasti berarti luka kota lebih besar. Yang benar-benar tentuin orang kena luka, masih ada kedalaman, arah, lokasi, dan bangunan.
+📝 Catatan kurator: Angka lebih besar, tidak pasti berarti luka kota lebih besar. Yang benar-benar menentukan manusia कैसे terluka,还有 kedalaman、arah、lokasi bangunan。
 
-Penelitian pasca gempa Hualien juga menunjuk, peringatan real-time dan jaringan berbagi data gempa membantu pengungsian dan tanggap, tapi itu cuma bagian ketahanan. Desain tahan gempa, penguatan gedung sekolah, alur keputusan pemerintah daerah, organisasi sipil, dan pengalaman pengungsian, sama-sama tentuin alarm bunyi terus bisa ubah info jadi aksi.[^8]
+Penelitian pasca-gempa Hualien juga menunjang, peringatan real-time dan jaringan berbagi data gempa membantu memfasilitasi evakuasi dan tanggap darurat, tapi itu hanya bagian dari ketahanan. Ketahanan gempa bangunan, penguatan sekolah, alur keputusan pemerintah daerah, organisasi sipil, dan pengalaman mengungsi, sama-sama menentukan apakah alarm berbunyi bisa mengubah informasi menjadi tindakan.[^8]
 
-# Dari Stasiun ke Pabrik, Sepuluh Detik Harus Dikasih ke Siapa Dulu
+# Dari Stasiun ke Pabrik, Puluhan Detik Harus Dialokasikan ke Siapa Dulu
 
-## Siswa SMA Kelas 1 Ubah Zona Buta Jadi Satu Aplikasi
+## Siswa SMA Kelas 1 Mengubah Zona Buta Peringatan Menjadi Sebuah Aplikasi
 
-Lin Rui (林睿) waktu SMA kelas 1 di Fudan High School (復旦高中) Taoyuan, mulai mikir "ada nggak caranya lebih cepat tau gempa mau datang". Dia dan Guo Chenyu (郭宸毓) nggak mulai dari topik lomba sains atau tugas guru, tapi beli bahan sendiri, rakit sensor percepatan, terus kirim data guncangan ke server. Kotak ini, lebih kecil dari power bank, biaya per unit nggak lewat 800 Dollar Taiwan Baru. Nanti keduanya luaskan stasiun, bikin tim lintas sekolah 15 orang ExpTech, bikin aplikasi DPIP cuaca ekstrem dan peringatan cepat gempa.[^15] [^16]
+Lin Rui saat masih duduk di bangku kelas 1 SMA Fudan di Taoyuan mulai memikirkan, "Apakah ada cara untuk lebih cepat mengetahui gempa akan datang?" Dia dan Guo Zhenyu tidak memulai dari topik lomba sains atau tugas guru, melainkan membeli bahan sendiri, merakit sensor percepatan, lalu mengirimkan getaran yang terdeteksi ke server. Kotak ini lebih kecil dari _power bank_, biaya per unit tidak melebihi NT$800. Kemudian keduanya memperluas jaringan stasiun, membentuk tim lintas sekolah ExpTech beranggotakan 15 orang, dan melahirkan aplikasi DPIP untuk informasi cepat bencana cuaca dan gempa. [^15] [^16]
 
-Saat Central News Agency (中央社) liput 2024, tim sudah pasang lebih 150 sensor buatan sendiri di sekolah dan rumah warga. DPIP kirim sinyal stasiun ke server, lalu bedasarkan lokasi pengguna estimasi waktu tiba gelombang dan besaran goncangan. Yang dihadapin bukan "meramal" gempa, tapi mengubah selisih waktu alarm regional tingkat negara belum selesai hitung, jadi lapisan observasi sipil yang bisa duluan notifikasi pengguna.[^14]
+Pada liputan CNA tahun 2024, tim sudah memasang lebih dari 150 seismometer buatan sendiri di sekolah dan rumah warga. DPIP meneruskan sinyal stasiun ke server, lalu memperkirakan waktu tiba gelombang gempa dan besar guncangan berdasarkan lokasi pengguna. Yang dihadapi bukan "meramalkan" gempa, melainkan mengubah selisih waktu sebelum peringatan wilayah tingkat nasional selesai dihitung, menjadi lapisan observasi sipil yang bisa memberi tahu pengguna lebih dulu. [^14]
 
-📝 Catatan Kurator: Cerita Lin Rui bukan "pelajar SMA kalahkan Badan Meteorologi", tapi memecah teknologi mitigasi jadi masalah yang pelajar juga bisa mulai: bikin sensor dulu, biar data balik, baru mikir bisa nggak di orang paling dekat epicentrum terima alarm resmi duluan, kasih satu pintu penilaian tambahan.
+📝 **Catatan Kurator**: Kisah Lin Rui bukan tentang "pelajar SMA mengalahkan Badan Meteorologi", melainkan memecah teknologi mitigasi bencana menjadi masalah yang bisa dikerjakan siswa: buat sensor dulu, biarkan data kembali, baru pikirkan apakah bisa memberikan pintu keputusan tambahan bagi orang terdekat dengan epicentrum sebelum peringatan resmi tiba.
 
-DPIP nanti nggak cuma urus peringatan cepat gempa. Perpustakaan publik ExpTech jelasin DPIP sebagai platform integrasi info mitigasi, integrasi alarm gempa kuat real-time, intensitas real-time, laporan gempa, cuaca, dan berbagai peringatan bencana. Jaringan observasi TREM-Net-nya tersusun dari dua sub-sistem: observasi gempa kuat dan observasi micro-gempa. Perubahan ini penting: satu aplikasi yang mulai dari SMA, akhirnya bukan cuma suara alarm di HP, tapi naro observasi, layanan data, dan antarmuka pengguna dalam satu masalah mitigasi publik.[^17]
+DPIP kemudian tidak hanya menangani informasi cepat gempa. Perpustakaan kode terbuka ExpTech mendeskripsikannya sebagai platform integrasi informasi mitigasi, yang mengintegrasikan peringatan real-time gempa kuat, intensitas real-time, laporan gempa, cuaca, dan berbagai peringatan bencana. Jaringan observasinya, TREM-Net, tersusun dari dua subsistem: observasi gempa kuat dan observasi micro-gempa. Pergeseran ini penting: sebuah aplikasi yang bermula di bangku SMA, akhirnya bukan sekadar suara alarm di genggaman, melainkan menempatkan observasi, layanan data, dan antarmuka pengguna dalam satu kerangka masalah mitigasi publik. [^17]
 
-DPIP juga bikin "aplikasi sipil bisa nggak ganti alarm resmi" jadi pertanyaan salah. Lin Rui dan tim tetap butuh data Badan Meteorologi, kemampuan observasi-lapor, dan antarmuka kerja sama. Stasiun sipil justru isi kepadatan, sinyal lokal, dan kecepatan sisi pengguna. Bila kedua sisi tahu batas sendiri, kerja sama baru nggak bungkus beberapa detik jadi "pasti aman".[^14] [^15] [^17]
+DPIP juga membuat pertanyaan "apakah aplikasi sipil bisa menggantikan peringatan resmi" menjadi pertanyaan yang salah. Lin Rui dan timnya tetap memerlukan data, kemampuan observasi, dan antarmuka kerja sama dari Badan Meteorologi. Stasiun sipil justru melengkapi kepadatan, sinyal lapangan, dan kecepatan sisi pengguna. Bila kedua pihak sadar akan batas masing-masing, kerja sama tidak akan membungkus beberapa detik sebagai "jaminan pasti aman". [^14] [^15] [^17]
 
-Skenario aplikasi yang dicantumkan Badan Meteorologi Pusat cukup konkret: alat transportasi cepat bisa perlambat, pipa gas atau sistem penunjang hayat bisa ditutup, lini produksi pabrik bisa berhenti, hard disk komputer juga bisa duluan jeda baca-tulis. Fungsi-fungsi ini nggak minta orang paham seluruh seismologi, tapi nyambungkan alarm ke kontrol otomatis yang sudah dirancang.[^5]
+Badan Meteorologi Pusat mencantumkan skenario aplikasi yang sangat konkret: transportasi kecepatan tinggi bisa memperlambat, saluran gas atau sistem penunjang hidup bisa dimatikan, lini produksi pabrik bisa dihentikan, _hard disk_ komputer juga bisa dijeda baca-tulis terlebih dahulu. Fungsi-fungsi ini tidak mewajibkan manusia memahami seismologi secara utuh, cukup menyalurkan alarm ke sistem kontrol otomatis yang sudah dirancang. [^5]
 
-Sekolah adalah aplikasi lain. Awal dorong peringatan dini gempa kuat, sistem ambil SD/SMP seluruh negara sebagai objek uji dan promosi, sebab sekolah punya tanggung jawab tanggap jelas, juga punya kesempatan latihan rutin "alarm bunyi terus lakuin apa".[^5]
+Sekolah adalah skenario lain. Saat awal mendorong peringatan real-time gempa kuat, sistem menjadikan SD/SMP/SMA seluruh negara sebagai objek uji coba dan promosi, karena sekolah memiliki tanggung jawab tanggap darurat yang jelas, serta kesempatan melatih "apa yang harus dilakukan setelah alarm berbunyi" di hari biasa. [^5]
 
-Tinjauan Universitas Donghua juga sebut, Taiwan sudah bertahap kembangkan peringatan lokal tipe onsite, tipe regional, dan tipe komposit, serta perluas pesan ke kecepatan tinggi rel, rel konvensional, lift, gas, listrik, dan panduan lari dll bayangan aplikasi. Masalah geser dari "ada nggak alarm" ke "peralatan mana sudah nyambung, orang mana tahu langkah selanjutnya".[^3]
+Tinjauan Universitas Donghua menyebutkan, Taiwan telah bertahap mengembangkan peringatan tipe lokal, tipe wilayah, dan tipe campuran, serta memperluas pesan ke kecepatan tinggi rel, kereta api, lift, gas, listrik, dan petunjuk evakuasi. Pertanyaan bergeser dari "apakah ada alarm" ke "peralatan mana yang sudah tersambung, orang mana yang tahu langkah selanjutnya". [^3]
 
-Lebih penting, data peringatan bisa bantu prioritas saat goncangan belum total berhenti. Peta intensitas nggak langsung bilang petugas penyelamat gedung mana pasti roboh, tapi bisa taruh observasi stasiun, kondisi tanah, dan arah retak di satu ruang, duluan tandai wilayah butuh verifikasi. Ini bikin nilai P-Alert bukan cuma di beberapa detik sebelum alarm, tapi juga di peta info pertama pasca alarm.[^4] [^9]
+Lebih penting lagi, data peringatan bisa membantu menetapkan prioritas saat guncangan belum sepenuhnya berhenti. Peta intensitas tidak langsung memberitahu petugas penyelamat gedung mana yang pasti roboh, tetapi mampu menempatkan observasi stasiun, kondisi tanah, dan arah retak dalam satu ruang yang sama, menandai area yang perlu diverifikasi terlebih dahulu. Hal ini membuat nilai P-Alert tidak hanya pada beberapa detik sebelum alarm, tetapi juga pada peta informasi pertama setelah alarm. [^4] [^9]
 
-Bagi orang biasa, fungsi paling penting alarm sering lebih kecil: berhenti lari, jauhi kaca, lindung di tempat, tunggu goncangan utama lewat baru pindah. Kalau taruh semua harapan di alarm duluan berapa lama, malah mungkin lupa bangunan, pengikatan furnitur, dan latihan rutin才是 skala waktu lebih panjang的保护。
+Bagi orang umum, fungsi alarm yang paling vital justru lebih kecil: berhenti lari, menjauhi kaca, berlindung di tempat, tunggu guncangan utama lewat baru pindah. Jika semua harapan digantungkan pada seberapa cepat alarm datang, justru mengabaikan bahwa bangunan, pengikatan furnitur, dan latihan rutin adalah perlindungan pada skala waktu yang lebih panjang.
 
-# Nggak Bisa Jamin Setiap Kali Bunyi, Itu Tempat Sistem Harus Bicara Jelas
+# Tidak Bisa Menjamin Setiap Kali Berbunyi, Itulah Yang Harus Dijelaskan Sistem
 
-Peringatan dini gempa kuat punya beberapa batas struktural. Wilayah dekat epicentrum mungkin jatuh ke zona buta peringatan. Dua gempa kalau beruntun dalam waktu sangat singkat, sistem mungkin sulit bedain gelombang. Noise latar stasiun, kualitas komunikasi, atau gangguan manusia, juga bisa bikin alarm palsu. Badan Meteorologi Pusat eksplisit tulis batas-batas ini di penjelasan teknis, bukan bungkus alarm jadi jaminan sempurna.[^5]
+Peringatan real-time gempa kuat memiliki beberapa keterbatasan struktural. Area dekat epicentrum bisa jatuh ke zona buta peringatan. Dua gempa yang terjadi beruntun dalam waktu sangat singkat bisa menyulitkan sistem membedakan bentuk gelombang. Kebisingan latar stasiun, kualitas komunikasi, atau gangguan manusia, juga bisa memicu alarm palsu. Badan Meteorologi Pusat secara eksplisit menuliskan keterbatasan ini dalam penjelasan teknis, bukan membungkus alarm sebagai jaminan sempurna. [^5]
 
-Penelitian gempa Hualien 2024 ngekspos batas lain ke terang: sistem mesti putusin saat data belum lengkap, tapi hadapi ketidakpastian arah retak gempa besar, distribusi spasial stasiun, dan estimasi magnitudo. Parameter lebih stabil, konfigurasi stasiun lebih lengkap, dan info laporan kedua, semuanya arah penelitian terus perbaiki.[^7]
+Penelitian gempa Hualien 2024 menyingkap keterbatasan lain ke permukaan: sistem harus mengambil keputusan saat data belum lengkap, namun harus menghadapi ketidakpastian arah retak gempa besar, distribusi spasial stasiun, dan estimasi magnitudo. Parameter lebih stabil, konfigurasi stasiun lebih menyeluruh, dan informasi laporan kedua, semuanya menjadi arah perbaikan berkelanjutan. [^7]
 
-Jadi, "tidak terima alarm" nggak bisa langsung sama dengan "tidak ada risiko gempa", "terima alarm" juga nggak sama dengan "tau bencana di mana". Alarm adalah satu pintu komunikasi risiko, belakangnya masih butuh desain bangunan, organisasi komunitas, kontrol lalu lintas, medis, dan penyelamatan bersama tangani.
+Oleh karena itu, "tidak menerima alarm" tidak boleh disamakan dengan "tidak ada risiko gempa", "menerima alarm" juga tidak sama dengan "mengetahui bencana akan terjadi di mana". Alarm adalah satu pintu masuk komunikasi risiko, di belakangnya masih diperlukan desain bangunan, organisasi masyarakat, kontrol lalu lintas, medis, dan penyelamatan yang bekerja sama.
 
-📝 Catatan Kurator: Teknologi mitigasi dewasa bukan janji nggak salah, tapi nandain dulu di mana kesalahan mungkin muncul, biar orang tau lapisan perlindungan selanjutnya di mana.
+📝 **Catatan Kurator**: Teknologi mitigasi yang matang bukan berjanji tidak akan salah, melainkan menandai terlebih dahulu di mana kesalahan mungkin terjadi, agar orang tahu di mana lapisan perlindungan berikutnya.
 
-# Taiwan Beli Bukan Masa Depan, Tapi Pilihan
+# Yang Taiwan Beli Bukan Masa Depan, Melainkan Pilihan
 
-Dari sensor gelombang P murah tim Wu Yimin, ke P-Alert beroperasi 2013, sampai alarm regional Badan Meteorologi Pusat, Taiwan ngumpulin bukan satu penemuan terisolasi, tapi satu set pengalaman nyambungin ilmu gempa ke sistem publik.[^2] [^4] [^5] [^9]
+Dari sensor gelombang P berbiaya rendah tim Wu Yimin, ke P-Alert yang beroperasi sejak 2013, hingga peringatan wilayah Badan Meteorologi Pusat, yang dikumpulkan Taiwan bukan satu penemuan terisolasi, melainkan satu set pengalaman menghubungkan ilmu gempa ke tata kelola publik. [^2] [^4] [^5] [^9]
 
-Pengalaman ini juga bawa kondisi geografis Taiwan sendiri: pulau nggak terlalu besar, gempa sering, penduduk dan industri sangat terkonsentrasi, kepadatan stasiun dan kecepatan peringatan mesti dituntut bersamaan. Bagi masyarakat yang nggak bisa tau kapan gempa terjadi lebih dulu, kemajuan paling pragmatis bukan nemu ramalan ajaib, tapi bikin setiap alarm lebih dekat ke realita, setiap bangunan lebih tahan goncangan, setiap orang tau sepuluh detik itu bisa lakuin apa.
+Pengalaman ini juga membawa kondisi geografis Taiwan sendiri: pulau tidak terlalu luas, gempa sering, populasi dan industri sangat terkonsentrasi, kepadatan stasiun dan kecepatan peringatan harus dituntut bersamaan. Bagi masyarakat yang tidak bisa mengetahui kapan gempa akan terjadi, kemajuan paling pragmatis bukan menemukan ramalan ajaib, melainkan membuat setiap alarm semakin mendekati realitas, setiap bangunan semakin mampu menahan guncangan, dan setiap orang mengetahui apa yang bisa dilakukan dalam beberapa detik itu.
 
-Saat alarm berikutnya bunyi, sistem mungkin cuma beliin beberapa wilayah beberapa detik. Tapi kalau detik-detik itu sudah nyambung ke keputusan kereta, pabrik, sekolah, dan keluarga, sudah bukan hitung mundur. Itu adalah cara Taiwan, di kondisi nggak bisa meramal gempa, tetap pilih siap lebih awal.
+Saat alarm berbunyi lagi, sistem mungkin hanya membelikan beberapa detik bagi sebagian wilayah. Tapi jika detik-detik itu sudah tersambung ke keputusan kereta, pabrik, sekolah, dan keluarga, maka itu bukan lagi hitungan mundur. Itu adalah cara Taiwan, di bawah ketidakmampuan meramal gempa, tetap memilih untuk mempersiapkan diri lebih awal.
 
 ## Referensi
 
-[^1]: [A preliminary report on the 1999 Chi-Chi (Taiwan) earthquake](https://www.usgs.gov/publications/a-preliminary-report-1999-chi-chi-taiwan-earthquake) — Halaman detail publikasi Survei Geologi AS, mencatat laporan survei awal gempa Jiji, sebagai titik awal sejarah perkembangan teknologi mitigasi Taiwan.
+[^1]: [Laporan pendahuluan tentang gempa bumi Chi-Chi (Taiwan) 1999](https://www.usgs.gov/publications/a-preliminary-report-1999-chi-chi-taiwan-earthquake) — Halaman detail publikasi United States Geological Survey (USGS), mencatat laporan penyelidikan awal gempa bumi Chi-Chi, sebagai titik awal sejarah pengembangan teknologi mitigasi bencana di Taiwan.
 
-[^2]: [以低價位 P 波警報器建置即時強地動觀測系統及其於地震預警之運用](https://www.airitilibrary.com/Article/Detail/U0001-0108201312590300) — Halaman detail penelitian menjelaskan membangun sistem observasi gempa kuat real-time dengan sensor MEMS murah, dan memverifikasi waktu keluaran laporan peringatan dan peta intensitas dengan kasus gempa 2013.
+[^2]: [Membangun sistem observasi getaran kuat real-time dengan alarm gelombang P berbiaya rendah dan penerapannya dalam peringatan dini gempa bumi](https://www.airitilibrary.com/Article/Detail/U0001-0108201312590300) — Halaman detail penelitian menjelaskan pembangunan sistem observasi getaran kuat real-time menggunakan sensor MEMS berbiaya rendah, dan memvalidasi waktu produksi laporan peringatan dini dan peta intensitas dengan kasus gempa bumi tahun 2013.
 
-[^3]: [從921地震到0403地震，淺談台灣地震防災科技的發展](https://journal.ndhu.edu.tw/%E5%BE%9E921%E5%9C%B0%E9%9C%87%E5%88%B00403%E5%9C%B0%E9%9C%87%EF%BC%8C%E6%B7%BA%E8%AB%87%E5%8F%B0%E7%81%A3%E5%9C%B0%E9%9C%87%E9%98%B2%E7%81%BD%E7%A7%91%E6%8A%80%E7%9A%84%E7%99%BC%E5%B1%95/) — Peneliti gempa Universitas Donghua meninjau jaringan observasi, prinsip peringatan, skenario aplikasi, dan konteks mitigasi gempa 921 dan 0403.
+[^3]: [Dari gempa bumi 921 ke gempa bumi 0403, tinjauan singkat perkembangan teknologi mitigasi gempa bumi di Taiwan](https://journal.ndhu.edu.tw/%E5%BE%9E921%E5%9C%B0%E9%9C%87%E5%88%B00403%E5%9C%B0%E9%9C%87%EF%BC%8C%E6%B7%BA%E8%AB%87%E5%8F%B0%E7%81%A3%E5%9C%B0%E9%9C%87%E9%98%B2%E7%81%BD%E7%A7%91%E6%8A%80%E7%9A%84%E7%99%BC%E5%B1%95/) — Peneliti gempa bumi Universitas Donghua meninjau jaringan observasi, prinsip peringatan dini, skenario aplikasi, serta konteks mitigasi bencana gempa bumi 921 dan 0403.
 
-[^4]: [P-Alert](https://palert.earth.sinica.edu.tw/) — Halaman proyek P-Alert Akademia Sinica menjelaskan latar proyek, operasi sejak 2013, dan jaringan observasi kepadatan tinggi 786 stasiun.
+[^4]: [P-Alert](https://palert.earth.sinica.edu.tw/) — Halaman proyek P-Alert Akademia Sinica menjelaskan latar belakang proyek, operasional sejak 2013, dan jaringan observasi kepadatan tinggi dengan 786 stasiun.
 
-[^5]: [地震速報－強震即時警報原理](https://scweb.cwa.gov.tw/zh-tw/guidance/eew/3) — Badan Meteorologi Pusat menjelaskan beda peringatan dan prediksi, prinsip gelombang P dan S, waktu peringatan, zona buta, dan batas alarm palsu.
+[^5]: [Peringatan Cepat Gempa Bumi – Prinsip Alarm Real-time Gempa Kuat](https://scweb.cwa.gov.tw/zh-tw/guidance/eew/3) — Administrasi Cuaca Pusat (CWA) Taiwan menjelaskan perbedaan antara peringatan dini dan prediksi, prinsip gelombang P dan S, waktu efektif peringatan dini, serta batasan zona buta dan alarm palsu.
 
-[^6]: [A Review on the Development of Earthquake Warning System Using Low-Cost Sensors in Taiwan](https://pmc.ncbi.nlm.nih.gov/articles/PMC8622038/) — Tinjauan akademis pakai gempa Hualien 2018 jelaskan beda peringatan tipe regional dan onsite, serta performa P-Alert di zona buta memberikan peringatan 2 hingga 8 detik.
+[^6]: [Tinjauan tentang Pengembangan Sistem Peringatan Dini Gempa Bumi Menggunakan Sensor Berbiaya Rendah di Taiwan](https://pmc.ncbi.nlm.nih.gov/articles/PMC8622038/) — Tinjauan akademis menggunakan gempa bumi Hualien 2018 untuk menjelaskan perbedaan antara peringatan dini tipe regional dan tipe on-site, serta performa P-Alert dalam menyediakan peringatan dini 2 hingga 8 detik di zona buta peringatan dini.
 
-[^7]: [Magnitude determination for earthquake early warning using P-alert low-cost sensors during 2024 Mw7.4 Hualien, Taiwan earthquake](https://www.nature.com/articles/s41598-025-97748-z) — Penelitian estimasi magnitudo awal, masalah merendahkan, pengaruh arah retak dan distribusi stasiun saat gempa Hualien 2024.
+[^7]: [Penentuan magnitudo untuk peringatan dini gempa bumi menggunakan sensor berbiaya rendah P-Alert selama gempa bumi Hualien, Taiwan Mw7.4 2024](https://www.nature.com/articles/s41598-025-97748-z) — Penelitian estimasi magnitudo awal gempa bumi Hualien 2024, masalah subestimasi, arah retakan, dan pengaruh distribusi stasiun.
 
-[^8]: [Earthquake disaster resilience in Taiwan observed from the April 2024 ML 7.1 Hualien earthquake](https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2025.1593942/full) — Penelitian lintas negara merangkum perbedaan hiposentrum, tindakan tahan gempa, berbagi data peringatan, dan ketahanan bencana gempa Hualien April 2024.
+[^8]: [Ketahanan bencana gempa bumi di Taiwan diamati dari gempa bumi Hualien April 2024 ML 7.1](https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2025.1593942/full) — Penelitian lintas negara menyusun perbedaan hiposentrum, tindakan tahan gempa, berbagi data peringatan dini, dan ketahanan bencana gempa bumi Hualien 2024.
 
-[^9]: [Performance of the P-Alert real-time shakemaps system and onsite warning during the 2025 ML6.4 Dapu earthquake](https://link.springer.com/article/10.1007/s44195-025-00086-w) — Penelitian selisih waktu peta intensitas P-Alert, peringatan lokal, dan alarm regional Badan Meteorologi saat gempa Dapu 2025.
+[^9]: [Kinerja sistem peta getaran real-time P-Alert dan peringatan on-site selama gempa bumi Dapu ML6.4 2025](https://link.springer.com/article/10.1007/s44195-025-00086-w) — Penelitian selisih waktu antara peta intensitas P-Alert, peringatan on-site, dan alarm regional Administrasi Cuaca Pusat selama gempa bumi Dapu 2025.
 
-[^10]: [Earthquake App](https://www.cwa.gov.tw/V8/E/S/eservice/app/app_e.html) — Badan Meteorologi Pusat menjelaskan notifikasi peringatan gempa HP dikirim sekitar 10 hingga 15 detik pasca gempa, serta batas perkiraan intensitas, zona buta, dan kesalahan info.
+[^10]: [Aplikasi Gempa Bumi](https://www.cwa.gov.tw/V8/E/S/eservice/app/app_e.html) — Administrasi Cuaca Pusat menjelaskan notifikasi peringatan dini gempa bumi di ponsel dikirim sekitar 10 hingga 15 detik setelah gempa terjadi, serta batasan estimasi intensitas, zona buta, dan kesalahan informasi.
 
-[^11]: [File:1999 Chi-Chi earthquake intensity map.jpg](https://commons.wikimedia.org/wiki/File:1999_Chi-Chi_earthquake_intensity_map.jpg) — Halaman berkas Wikimedia Commons menandai peta intensitas USGS ini Public domain; teks pakai URL aslinya, nggak unduh gambar.
+[^11]: [Berkas:Peta intensitas gempa bumi Chi-Chi 1999.jpg](https://commons.wikimedia.org/wiki/File:1999_Chi-Chi_earthquake_intensity_map.jpg) — Halaman berkas Wikimedia Commons menandakan peta intensitas USGS ini sebagai domain publik; teks menggunakan URL berkas aslinya, tidak mengunduh gambar.
 
-[^12]: [File:Taiwan M7.6 earthquake 1999 map.jpg](https://commons.wikimedia.org/wiki/File:Taiwan_M7.6_earthquake_1999_map.jpg) — Halaman berkas Wikimedia Commons menandai peta epicentrum gempa Jiji USGS ini Public domain; teks pakai URL aslinya, nggak unduh gambar.
+[^12]: [Berkas:Peta gempa bumi Taiwan M7.6 1999.jpg](https://commons.wikimedia.org/wiki/File:Taiwan_M7.6_earthquake_1999_map.jpg) — Halaman berkas Wikimedia Commons menandakan peta epicentrum gempa bumi Chi-Chi USGS ini sebagai domain publik; teks menggunakan URL berkas aslinya, tidak mengunduh gambar.
 
-[^13]: [File:Running track after 1999 Chichi earthquake in Taiwan.jpg](https://commons.wikimedia.org/wiki/File:Running_track_after_1999_Chichi_earthquake_in_Taiwan.jpg) — Halaman berkas Wikimedia Commons menandai fotografer Bob Yeats, sumber Oregon State University, lisensi CC BY-SA 2.0; teks pertahankan kredit fotografer, sumber, dan tautan lisensi.
+[^13]: [Berkas:Trek lari setelah gempa bumi Chichi 1999 di Taiwan.jpg](https://commons.wikimedia.org/wiki/File:Running_track_after_1999_Chichi_earthquake_in_Taiwan.jpg) — Halaman berkas Wikimedia Commons mencantumkan penulis Bob Yeats, sumber Oregon State University, lisensi CC BY-SA 2.0; teks mempertahankan tautan penulis, sumber, dan lisensi.
 
-[^14]: [高中生組團開發DPIP地震速報APP 自製地震儀還設客服向民眾釋疑](https://www.cna.com.tw/news/ahel/202404260334.aspx) — Liputan Central News Agency soal Lin Rui, Guo Chenyu, tim ExpTech, lebih 150 sensor buatan sendiri, fungsi App, dan kerja sama Badan Meteorologi.
+[^14]: [Siswa SMA berkelompok mengembangkan Aplikasi Peringatan Cepat Gempa DPIP, seismometer buatan sendiri bahkan dilengkapi layanan pelanggan untuk menjawab pertanyaan masyarakat](https://www.cna.com.tw/news/ahel/202404260334.aspx) — Central News Agency (CNA) melaporkan Lin Rui, Guo Chenyu, tim ExpTech, lebih dari 150 seismometer buatan sendiri, fungsi aplikasi, dan kerja sama dengan Administrasi Cuaca Pusat.
 
-[^15]: [開發50萬下載DPIP地震速報App，復旦高中畢業生林睿](https://today.line.me/tw/v3/article/2DONplz) — Halaman detail artikel LINE TODAY catat Lin Rui mulai R&D SMA kelas 1, sensor murah, 180 titik observasi, tim 15 orang, dan perjalanan pengembangan masa SMA.
+[^15]: [Mengembangkan Aplikasi Peringatan Cepat Gempa DPIP dengan 500.000 unduhan, lulusan SMA Fudan Lin Rui](https://today.line.me/tw/v3/article/2DONplz) — Halaman detail artikel LINE TODAY mencatat Lin Rui mulai penelitian sejak kelas 1 SMA, sensor berbiaya rendah, 180 titik observasi, tim 15 orang, dan perjalanan pengembangan selama SMA.
 
-[^16]: [高中生團隊開發！地震APP「獲氣象署簽約」 設客服助釋疑](https://news.tvbs.com.tw/life/2468525) — Halaman detail artikel TVBS kutip wawancara Central News Agency, catat identitas SMA Lin Rui, tim 15 orang, lebih 150 sensor buatan sendiri, kerja sama Badan Meteorologi, dan penanganan alarm palsu.
+[^16]: [Tim Pelajar SMA Mengembangkan Aplikasi Gempa! «Berkontrak dengan Badan Meteorologi» Menyediakan Layanan Pelanggan untuk Membantu Klarifikasi](https://news.tvbs.com.tw/life/2468525) — Halaman detail artikel TVBS mengutip wawancara CNA, mencatat identitas Lin Rui sebagai pelajar SMA, tim 15 orang, lebih dari 150 seismometer buatan sendiri, kerja sama dengan Badan Meteorologi, dan penanganan alarm palsu.
 
-[^17]: [ExpTechTW/DPIP: Disaster Prevention Information Platform](https://github.com/ExpTechTW/DPIP) — Perpustakaan publik resmi DPIP jelasin App integrasi gempa, cuaca, dan peringatan bencana, serta perkenalan jaringan observasi TREM-Net yang diurus ExpTech dan sumber datanya.
+[^17]: [ExpTechTW/DPIP: Platform Informasi Pencegahan Bencana](https://github.com/ExpTechTW/DPIP) — Repositori publik resmi DPIP menjelaskan bahwa App mengintegrasikan gempa, cuaca, dan peringatan bencana, serta memperkenalkan jaringan observasi TREM-Net yang dikelola ExpTech dan sumber datanya.

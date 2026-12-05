@@ -1,15 +1,15 @@
 ---
-title: 'Si Kecil Hijau: Batasan Antara Penghitung Waktu Mundur dan Lampu Lalu Lintas'
-description: 'Sebelum munculnya Si Kecil Hijau, pejalan kaki membaca bentuk statis merah dan hijau; setelah Taipei mengubahnya menjadi animasi hitung mundur, ia menjadi wadah kreativitas lokal, legenda urban, dan perdebatan keselamatan lalu lintas.'
+title: 'Manusia Hijau Kecil: Dari Hitung Mundur ke Batas Sinyal Lalu Lintas'
+description: 'Pada tahun 1998, Taipei memasukkan hitung mundur dan animasi berbentuk manusia ke dalam sinyal pejalan kaki, membuat sosok hijau yang awalnya diam mengubah langkahnya sesuai waktu lintas; ketika hitung mundur kurang dari 10 detik, Manusia Hijau Kecil akan mempercepat langkah. Sinyal berbentuk manusia ini berasal dari desain Karl Peglau Jerman Timur tahun 1961, sedangkan versi animasi Taipei membuat hitung mundur abstrak menjadi terlihat, dari inovasi teknik masuk ke kenangan kolektif, juga memicu varian lokal, legenda urban, dan perdebatan keamanan, hingga animasi berjalan cepat secara resmi pensiun pada tahun 2026.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'Si Kecil Hijau',
-    'sinyal pejalan kaki',
-    'desain transportasi',
-    'budaya Taiwan',
-    'desain perkotaan',
+    'Manusia Hijau Kecil',
+    'Sinyal Pejalan Kaki',
+    'Desain Lalu Lintas',
+    'Budaya Taiwan',
+    'Desain Perkotaan',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-23T07:28:02+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T06:00:03.223916+00:00'
 ---
 
-## Membaca Detik di Persimpangan
+## Hitungan Mundur Pertama di Simpang
 
-Pada tahun 1998, Pemerintah Kota Taipei memasukkan animasi hitung mundur dan bentuk manusia ke dalam sinyal pejalan kaki, memungkinkan sosok hijau yang tadinya statis untuk mengubah langkah sesuai waktu penyeberangan. Pada tanggal 18 Maret tahun berikutnya, persimpangan Songzhi Road dan Songshou Road di Taipei menjadi lokasi pertama yang mengaktifkan sinyal pejalan kaki yang menggabungkan hitung mundur dan animasi Si Kecil Hijau.[^2] Ketika hitungan mundur kurang dari 10 detik, Si Kecil Hijau akan mempercepat langkahnya.[^1]
+Pada tahun 1998, Pemerintah Kota Taipei memasang hitungan mundur dan animasi berbentuk manusia ke dalam sinyal pejalan kaki, memungkinkan bayangan hijau yang semula diam berubah langkahnya mengikuti waktu lintas.[^1] Pada 18 Maret tahun berikutnya, persimpangan Jalan Sung-chih dan Jalan Sung-shou di Kota Taipei mengaktifkan sinyal pejalan kaki pertama yang menggabungkan hitungan mundur dengan animasi Si Kecil Hijau.[^2] Saat hitungan mundur kurang dari 10 detik, Si Kecil Hijau akan mempercepat langkahnya.[^1]
 
-_Lihat lebih lanjut: [Papan penjelasan dan sinyal pejalan kaki di lokasi kelahiran Si Kecil Hijau di Songzhi Road dan Songshou Road](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Lihat Lebih Lanjut: [Paparan Penjelasan Tempat Kelahiran Si Kecil Hijau dan Sinyal Pejalan Kaki di Persimpangan Jalan Sung-chih dan Jalan Sung-shou](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Gambar: Papan penjelasan "Lokasi Kelahiran Si Kecil Hijau" di Songzhi Road dan Songshou Road, rambu jalan, dan sinyal pejalan kaki. Rekaman lapangan yang dirilis oleh Biro Transportasi Kota Taipei pada tahun 2016; gambar ini adalah foto lokasi pertama, **bukan diambil pada hari aktivasi tahun 1999**.[^17]_
+_Gambar: Paparan penjelasan "Tempat Kelahiran Si Kecil Hijau", rambu jalan, dan sinyal pejalan kaki di persimpangan Jalan Sung-chih dan Jalan Sung-shou. Catatan lapangan yang diterbitkan oleh Dinas Lalu Lintas Kota Taipei pada 2016; gambar ini adalah foto lokasi pemasangan pertama, **bukan foto pada hari aktifasi 1999**.[^17]_
 
-_Lihat lebih lanjut: [Doodle animasi untuk ulang tahun ke-17 Si Kecil Hijau dari Google](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Lihat Lebih Lanjut: [Google Membuat Doodle Animasi untuk Ulang Tahun ke-17 Si Kecil Hijau](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Gambar: Animasi ulang tahun ke-17 Si Kecil Hijau dari Google Doodles. Gambar disematkan melalui tautan asli, sumber lihat [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Gambar: Animasi Ulang Tahun ke-17 Si Kecil Hijau dari Google Doodles. Gambar disematkan dengan tautan panas asli, sumber lihat [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
 
-Desain ini mengubah "berapa detik tersisa" menjadi gerakan yang dapat dipahami tanpa perlu membaca manual oleh pejalan kaki. Angka memberikan informasi yang tepat, sementara langkah-langkah mengubah tekanan waktu menjadi ritme yang terlihat mata. Pejalan kaki tidak perlu menghafal aturan lalu lintas untuk merasakan bahwa waktu penyeberangan semakin pendek dari perubahan pada layar.
+Desain ini mengubah "sisa berapa detik" menjadi gerakan yang bisa dipahami pejalan kaki tanpa perlu membaca manual. Angka memberikan informasi presisi, sedangkan langkah mengubah tekanan waktu menjadi irama yang dapat dibedakan mata telanjang. Pejalan kaki tidak perlu menghafal aturan lalu lintas terlebih dahulu, cukup merasakan waktu lintas yang mengecil dari perubahan tampilan.
 
-> 📝 **Catatan Kurator**: Angka hitung mundur memberi tahu berapa detik tersisa, sedangkan langkah-langkah membuat orang merasakan bobot detik-detik tersebut. Keberhasilan terbesar Si Kecil Hijau adalah memasukkan rekayasa lalu lintas ke dalam bahasa yang langsung dipahami oleh tubuh.
+> 📝 **Catatan Kurator**: Angka hitungan mundur memberitahu sisa detik, sedangkan langkah membuat orang merasakan beratnya detik-detik itu terlebih dahulu. Keberhasilan terbesar Si Kecil Hijau adalah memasukkan rekayasa lalu lintas ke dalam bahasa yang tubuh langsung mengerti.
 
-## Sebelum Animasi, Sinyal Adalah Postur Tetap
+## Sebelum Animasi, Sinyal Sudah Berupa Satu Set Pose Tetap
 
-Sebelum munculnya Si Kecil Hijau, pejalan kaki tidak hanya berhadapan dengan lampu tanpa gambar. Sinyal pejalan kaki sebelumnya telah menggunakan bentuk manusia untuk membedakan "berhenti" dan "jalan", tetapi sosok manusianya itu statis. Versi yang paling representatif berasal dari Jerman Timur: ilmuwan psikologi lalu lintas Karl Peglau memperkenalkan desain bentuk merah dan hijau pada tahun 1961, bertujuan untuk memperkuat sinyal lalu lintas yang awalnya sangat bergantung pada warna dengan menambahkan "warna dan bentuk," sehingga pejalan kaki lebih mudah memperhatikan.[^3]
+Sebelum Si Kecil Hijau muncul, pejalan kaki tidak hanya menghadapi lampu tanpa gambar. Sinyal pejalan kaki yang lebih awal sudah menggunakan sosok manusia untuk membedakan "berhenti" dan "jalan", tetapi sosok manusia itu sendiri statis tidak bergerak. Versi paling representatif berasal dari Jerman Timur: psikolog lalu lintas Karl Peglau pada tahun 1961 mengusulkan desain sosok merah dan hijau, ingin memperkuat sinyal lalu lintas yang awalnya terutama mengandalkan warna dengan "warna ditambah bentuk", agar pejalan kaki lebih mudah memperhatikannya.[^3]
 
-![Gambar bentuk manusia statis merah dan hijau dari Jerman Timur tahun 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![1961 年東德 Ampelmännchen 的固定紅綠人形圖像](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Gambar: Ampelmännchen merah dan hijau yang statis. Desain asli diselesaikan oleh Karl Peglau pada tahun 1961; versi SVG dan desain asli keduanya berada di domain publik.[^4]_
+_Gambar: Ampelmännchen merah dan hijau statis. Desain asli oleh Karl Peglau diselesaikan pada 1961; versi SVG dan desain asli keduanya domain publik.[^4]_
 
-Pesan dari kedua sosok manusia ini sangat sederhana: bentuk hijau dengan langkah lebar menunjukkan bahwa boleh berjalan, sementara bentuk merah dengan lengan terentang dan berdiri diam menunjukkan berhenti. Mereka tidak mengubah kecepatan berdasarkan sisa detik, juga tidak menyertakan angka hitung mundur atau cerita karakter. Museum DDR mencatat bahwa desain Peglau awalnya harus diperkecil dan disederhanakan karena ukurannya yang terlalu besar untuk dipasang pada perlengkapan lampu yang sudah ada, dan kemudian diuji coba pada tahun 1969 di Unter den Linden, Berlin.[^3]
+Pesan pasangan sosok ini sangat sederhana: sosok hijau dengan pose melangkah menunjukkan boleh lewat, sosok merah membuka lengan lebar, berdiri diam, menunjukkan berhenti. Mereka tidak mengubah kecepatan karena sisa detik, dan tidak berisi angka mundur atau cerita karakter. DDR Museum mencatat, desain Peglau awalnya karena ukurannya terlalu besar, harus dikecilkan dan disederhanakan untuk dipasang ke lampu yang sudah ada, kemudian pada 1969 dicobakan di Jalan Unter den Linden Berlin.[^3]
 
-![Sinyal pejalan kaki bentuk manusia hijau statis di samping Unter den Linden, Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![柏林菩提樹下大街旁的綠色固定人形行人號誌](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Gambar: Ampelmännchen statis di persimpangan Berlin. Foto dirilis oleh fotografer Arbalete sebagai domain publik; gambar hanya disematkan melalui tautan asli.[^5]_
+_Gambar: Ampelmännchen statis di persimpangan Berlin. Fotografer Arbalete merilis foto ke domain publik; gambar hanya disematkan dengan tautan panas asli.[^5]_
 
-Bagi Taiwan, kunci pada tahun 1998 bukanlah "penggunaan pertama sinyal pejalan kaki berbentuk manusia," melainkan penambahan hitung mundur dan animasi ke sinyal lalu lintas statis yang sudah ada. Pengenalan dari Biro Imigrasi Kementerian Dalam Negeri juga merangkum inovasi Taipei sebagai "Si Kecil Hijau dinamis + penghitung waktu mundur."[^6] Oleh karena itu, untuk menjawab "seperti apa sebelum Si Kecil Hijau muncul," jawaban yang paling akurat adalah: ia adalah sosok manusia statis yang berjalan saat lampu hijau dan berdiri saat lampu merah, bukan animasi yang bergerak frame demi frame.
+Bagi Taiwan, kunci tahun 1998 bukanlah "pertama kali menggunakan sinyal pejalan kaki berbentuk sosok manusia", melainkan memasangkan sinyal statis lewat/larangan lewat yang sudah ada dengan hitung mundur dan animasi. Perkenalan Biro Imigrasi Kementerian Dalam Negeri juga merangkum inovasi Taipei sebagai "Si Kecil Hijau Dinamis + Penghitung Waktu Mundur".[^6] Oleh karena itu, untuk menjawab "seperti apa Si Kecil Hijau sebelum muncul", jawaban paling tepat adalah: ia adalah sosok tetap berjalan di lampu hijau, berdiri di lampu merah, bukan animasi yang berlari cepat frame demi frame.
 
-> 📝 **Catatan Kurator**: Dengan memisahkan sejarah ini, kita dapat melihat letak inovasi Taipei. Ini bukanlah penemuan bentuk manusia dari ketiadaan, melainkan perluasan sinyal statis yang hanya mengatakan "jalan" atau "berhenti" untuk mengirimkan antarmuka yang secara bersamaan menyampaikan sisa waktu dan ritme langkah.
+> 📝 **Catatan Kurator**: Memisahkan sejarah awal ini dengan jelas, barulah terlihat di mana inovasi Taipei. Ia bukan menciptakan sosok manusia dari hampa, melainkan memperluas sinyal statis yang awalnya hanya berkata "jalan" atau "berhenti", menjadi antarmuka yang sekaligus menyampaikan sisa waktu dan irama langkah.
 
 ## Secara Teknik, Ia Bukan Efek Khusus
 
@@ -75,23 +75,23 @@ Pada September 2019, Pos Taiwan menerbitkan "Prangko Pembangunan Transportasi Ce
 
 Dari Doodle Google hingga prangko, Si Kecil Hijau secara bertahap lepas dari status "hanya terlihat saat lampu hijau." Ia disimpan, dibagikan ulang, dan dikoleksi, yang membuat simbol fungsional persimpangan memasuki memori budaya. Perubahan ini tidak memerlukan mitologisasi Si Kecil Hijau. Yang lebih menarik adalah bagaimana sebuah desain yang setiap hari dilewati oleh jutaan orang dapat menjadi pengalaman Taiwan yang bisa diceritakan setelah dibingkai ulang.
 
-## Kreativitas Lokal, Melampaui Satu Sosok Manusia
+## Kreativitas Daerah, Mulai Melampaui Satu Bentuk Manusia
 
-Begitu Si Kecil Hijau menjadi bahasa bersama kota, pemerintah daerah mulai menambahkan cerita mereka sendiri padanya. Pada tahun 2018, Pingtung meluncurkan versi Hari Valentine: sepasang sosok manusia berjalan saat lampu hijau, dan pria berlutut untuk melamar saat lampu merah; Taiwan Today melaporkan bahwa sinyal bertema ini beroperasi di 45 persimpangan di Kabupaten Pingtung pada saat itu.[^8] Pada bulan Mei tahun yang sama, Pingtung kembali merilis versi keluarga, di mana layar lampu merah menampilkan suami dan istri hamil, sementara lampu hijau menunjukkan tiga anggota keluarga berjalan; laporan mencatat bahwa total 76 sinyal animasi kreatif dicapai dengan 37 set versi keluarga dan 39 set versi lamaran.[^9]
+Si Kecil Hijau begitu menjadi bahasa bersama kota, pemerintah daerah mulai menambahkan cerita mereka sendiri padanya. Tahun 2018 Pingtung meluncurkan edisi Hari Valentine: saat lampu hijau sepasang sosok berjalan bersama, saat lampu merah pria berlutut melamar; Taiwan Today melaporkan, batch sinyal tema tersebut saat itu beroperasi di 45 persimpangan di Kabupaten Pingtung.[^8] Bulan Mei tahun yang sama, Pingtung meluncurkan edisi keluarga, tampilan lampu merah berubah menjadi suami dan istri hamil, lampu hijau menampilkan keluarga tiga orang berjalan bersama; laporan mencatat, 37 unit edisi keluarga ditambah 39 unit edisi lamaran, total sinyal animasi kreatif mencapai 76 unit.[^9]
 
-_Lihat lebih lanjut: [Sinyal Si Kecil Hijau versi Lamaran dan Keluarga di Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Tautan Terkait: [Versi Lamaran dan Keluarga Si Kecil Hijau Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Gambar: Kiri adalah versi lamaran, kanan adalah versi keluarga; keterangan gambar asli menyebutkan sumber foto dari CNA, dan gambar disediakan oleh Taipei Times melalui tautan asli.[^9]_
+_Gambar: kiri adalah versi lamaran, kanan adalah versi keluarga; keterangan gambar asli menyatakan sumber foto dari CNA, gambar disediakan oleh Taipei Times melalui tautan panas asli.[^9]_
 
-Kota Chiayi memasukkan citra lokal _roast chicken_ (ayam panggang) ke dalam sistem sinyal pejalan kaki. Pemerintah kota menguji coba penambahan kotak lampu di persimpangan Minzu Road, Wenhua Road, serta Zhongzheng Road, Xingzhong Street, dan Guanghua Road, memungkinkan ayam LED menampilkan gambar dinamis bersama Si Kecil Hijau, dilengkapi dengan slogan promosi keselamatan lalu lintas.[^10] Detail dari praktik ini sangat penting: Biro Transportasi Kota Chiayi secara tegas menyatakan bahwa sinyal pejalan kaki melibatkan keamanan, panduan, dan pengenalan yang seragam, sehingga harus mempertahankan tampilan "manusia" untuk menunjukkan status penyeberangan. Ayam ditempatkan di kotak lampu tambahan, bukan menggantikan Si Kecil Hijau.[^10]
+Kota Chiayi memasukkan citra lokal nasi kalkun ke dalam sistem sinyal pejalan kaki. Pemerintah kota memasang kotak lampu tambahan di persimpangan Jalan Minzu dan Jalan Wenhua, serta Jalan Zhongzheng, Jalan Xingzhong, dan Jalan Guanghua secara uji coba, memungkinkan kalkun dengan gambar bergerak LED menemani Si Kecil Hijau, serta dilengkapi slogan keselamatan lalu lintas.[^10] Detail praktik ini sangat krusial: Dinas Lalu Lintas Kota Chiayi menyatakan dengan tegas, sinyal pejalan kaki melibatkan keselamatan, panduan, dan pengenalan seragam, harus mempertahankan tampilan "manusia" untuk menampilkan status lalu lintas. Kalkun ditempatkan di kotak lampu tambahan, bukan menggantikan Si Kecil Hijau.[^10]
 
-_Lihat lebih lanjut: [Sinyal kreatif ayam Si Kecil Hijau di Wenhua Road dan Minzu Road, Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Tautan Terkait: [Sinyal Kreatif Kalkun Si Kecil Hijau di Persimpangan Jalan Wenhua dan Jalan Minzu Kota Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Gambar: Kotak lampu gambar ayam yang ditambahkan di samping sinyal pejalan kaki Si Kecil Hijau di Kota Chiayi. Sumber asli gambar adalah Biro Transportasi Pemerintah Kota Chiayi.[^10]_
+_Gambar: Kota Chiayi memasang kotak lampu bergambar kalkun di samping sinyal pejalan kaki Si Kecil Hijau. Sumber gambar asli dari Dinas Lalu Lintas Pemerintah Kota Chiayi.[^10]_
 
-Kota Hsinchu juga memperkenalkan gambar kuda goyang Rody selama "Tahun Baru Imlek Hsinchu" pada tahun 2026 di salah satu persimpangan kota. Dinas Pemasaran Kota menyatakan bahwa desain harus mempertahankan indikasi lampu merah dan hijau yang jelas, dengan asumsi tidak memengaruhi tingkat pengenalan dan keselamatan lalu lintas; apakah akan diperluas atau tidak akan dilihat dari umpan balik publik dan hasil aktual.[^11] Dari cinta dan keluarga di Pingtung, ayam di Chiayi, hingga karakter festival di Hsinchu, jangkauan variasi lokal telah jauh melampaui "apakah Si Kecil Hijau berjalan cepat atau lambat" pada awalnya.
+Kota Hsinchu selama periode "Hsinchu Merayakan Tahun Baru dengan Bahagia" 2026, juga di satu persimpangan di area kota memperkenalkan gambar Rody kuda lompat. Dinas Pemasaran Kota menyatakan, desain harus mempertahankan petunjuk jelas lampu merah dan hijau asli, dengan prasyarat tidak mempengaruhi tingkat pengenalan dan keselamatan lalu lintas, apakah akan diperluas selanjutnya masih akan bergantung pada umpan balik masyarakat dan efektivitas aktual.[^11] Dari cinta dan keluarga Pingtung, kalkun Chiayi, hingga tokoh perayaan Hsinchu, cakupan varian lokal sudah jauh melampaui "Si Kecil Hijau berjalan cepat atau tidak" awalnya.
 
-> 📝 **Catatan Kurator**: Bagian tersulit dari ciri khas lokal bukanlah menciptakan karakter yang lucu, tetapi memastikan bahwa pejalan kaki masih dapat memahami "apakah boleh lewat sekarang" dalam sekejap mata setelah karakter itu muncul.
+> 📝 **Catatan Kurator**: Bagian tersulit dari karakteristik lokal, bukan menciptakan tokoh lucu, melainkan memastikan setelah tokoh muncul, pejalan kaki tetap bisa dalam sekejap memahami "sekarang bisa menyeberang atau tidak".
 
 ## Dari Sinyal Menjadi Legenda Urban
 

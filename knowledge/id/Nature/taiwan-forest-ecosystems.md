@@ -1,14 +1,14 @@
 ---
 title: 'Ekosistem Hutan Taiwan'
-description: 'Dalam jarak horizontal yang sangat pendek, pulau ini mendaki dari permukaan laut hingga puncak Gunung Yushan, merangkum seluruh tipe hutan dari tropis hingga subarktik; dengan tingkat tutupan hutan dua kali lipat rata-rata global, namun hampir semuanya terkonsentrasi di dinding gunung vertikal yang menghadapi tantangan tahunan badai topan, gempa bumi, dan hujan lebat.'
+description: 'Melihat ke arah selatan dari Pelabuhan Keelung, Puncak Yushan yang berjarak dua ratus kilometer memiliki ketinggian 3.952 meter; jarak ini merangkum spektrum hutan lengkap dari tropis hingga subarktik. Dengan tingkat tutupan sebesar 60,92%, angka ini dua kali lipat dari rata-rata global, namun hutan tersebut hampir seluruhnya terkonsentrasi di lereng curam dengan kemiringan di atas tiga puluh derajat. Selama masa penjajahan Jepang, tiga kawasan hutan besar yaitu Alishan, Taipingshan, dan Baxianshan mengangkut jutaan meter kubik kayu aras (hinoki), yang menyebabkan lebih dari 95% hutan aras asli telah menghilang. Simulasi perubahan iklim juga menunjukkan bahwa hutan cemara mungkin akan menyusut hampir 80% di masa depan, sehingga tanaman pegunungan tidak akan memiliki tempat lagi untuk bertahan.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Ekosistem hutan',
+    'ekosistem hutan',
     'distribusi vertikal',
-    'Taiwan Shan (Taiwan Cedar)',
-    'Hinoki',
+    'Taiwan Cypress',
+    'kayu aras',
     'zona awan kabut',
     'keanekaragaman hayati',
   ]
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T12:42:56+08:00'
+translatedAt: '2026-12-05T06:08:56.059393+00:00'
 ---
 
 # Ekosistem Hutan Taiwan

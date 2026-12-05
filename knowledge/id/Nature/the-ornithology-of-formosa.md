@@ -1,30 +1,32 @@
 ---
-title: 'Ornitologi Formosa: Seorang Wakil Konsul Inggris, 201 Nama Latin, dan Gunung yang Tidak Pernah Ia Tapakkan Kaki'
-description: 'Pada tahun 1861, Swinhoe berusia 24 tahun menjadi wakil konsul Inggris pertama yang bertugas di Taiwan. Lima tahun kemudian saat ia pergi, ia meninggalkan sebuah makalah yang membuat dunia pertama kali menuliskan burung-burung Taiwan dalam bahasa Latin. Namun peta burungnya adalah peta yang digambar dari garis pantai—di kekosongan Pegunungan Tengah, orang asli sudah memanggil burung-burung itu dengan bahasa suku mereka selama ribuan tahun.'
-date: '2026-04-24'
-author: 'Taiwan.md'
+title: 'Ornitologi Formosa: Seorang Wakil Konsul Inggris, 201 Nama Latin, dan Gunung yang Tidak Pernah Dia Injak'
+description: 'Tahun 1863 adalah tahun pertama burung-burung Taiwan dicatat dalam bahasa Latin. Wakil konsul Inggris di Taiwan, Robert Swinhoe, menerbitkan makalah di jurnal *The Ibis* yang secara sistematis mencatat 201 spesies burung, mempekerjakan 30 pemburu dan 6 ahli pembedahan kulit, menembak dan mengumpulkan semua burung yang bisa mereka dapatkan di sepanjang garis pantai, namun hak penamaan tidak pernah ada di tangan Taiwan. Namun dia tidak pernah menginjak Pegunungan Tengah, dan burung kuau raja harus menunggu hingga 1906 baru masuk ke sistem penamaan melalui dua helai bulu ekor di hiasan kepala pemandu suku Tsou, padahal burung-burung itu sudah disebut dalam bahasa suku asli sejak ribuan tahun.'
+date: 2026-04-24
 category: 'Nature'
-subcategory: '博物學'
 tags:
-  - 'sejarah alam'
-  - 'Swinhoe'
-  - 'abad ke-19'
-  - 'ornitologi'
-  - 'sejarah alam kolonial'
-  - 'ayam hutan Swinhoe'
-  - 'kepudang Taiwan'
-  - 'kucing hutan Mikado'
-  - 'orang asli'
-  - 'Sisil'
-readingTime: '10'
-lastVerified: '2026-04-24'
-lastHumanReview: 'true'
+  [
+    'ilmu pengetahuan alam',
+    'Robert Swinhoe',
+    'abad ke-19',
+    'ornitologi',
+    'sejarah natural kolonial',
+    'kuau Swinhoe',
+    'gagak biru Taiwan',
+    'kuau raja',
+    'masyarakat adat',
+    'Sisil',
+  ]
+subcategory: '博物學'
+author: 'Taiwan.md'
+readingTime: 10
 featured: false
+lastVerified: 2026-04-24
+lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959c'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-07-24T20:15:16+08:00'
+translatedAt: '2026-12-05T05:28:37.917744+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada April 1862, seekor kulit kucing hutan biru dibawa oleh seorang pemburu dari gunung ke Danshui.

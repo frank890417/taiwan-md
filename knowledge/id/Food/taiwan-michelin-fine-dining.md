@@ -1,14 +1,14 @@
 ---
-title: 'Michelin di Taiwan: Harga di Bawah Cahaya Bintang dan Redefinisi'
-description: 'Ketika Michelin mendarat di Taiwan pada tahun 2018, yang tampak sebagai kehormatan internasional, sebenarnya telah membagi ulang aturan kelangsungan hidup industri kuliner—dan restoran yang "hampir memenuhi syarat" justru menjadi korban terbesar.'
+title: 'Michelin Taiwan: Harga di Balik Cahaya Bintang dan Pendefinisian Ulang'
+description: 'Edisi pertama "Michelin Guide Taipei" pada tahun 2018 mencakup 110 restoran dengan 20 di antaranya meraih bintang. Pada tahun 2021, Michelin Green Star hadir di Taiwan untuk menghargai restoran yang menjalankan praktik berkelanjutan. Hingga edisi kedelapan pada tahun 2025, cakupannya meluas dari satu kota Taipei menjadi tujuh kabupaten/kota dengan 419 restoran terpilih. Perubahan nyata bukan terjadi pada bisnis restoran berbintang, melainkan pada restoran-restoran yang "hampir memenuhi syarat"; mereka harus menanggung biaya untuk mengejar status bintang tanpa dukungan arus pengunjung yang sepadan, sehingga kondisinya justru lebih buruk daripada restoran yang tidak ikut dalam permainan ini. Ini adalah sebuah kisah tentang pendefinisian ulang hierarki industri kuliner di Taiwan.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Michelin',
-    'Kuliner Halus',
-    'Restoran Bintang',
-    'Makanan Taiwan',
+    'Fine Dining',
+    'Restoran Berbintang',
+    'Kuliner Taiwan',
     'Industri Kuliner',
   ]
 subcategory: '精緻餐飲'
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-11-18T13:03:33.243634+00:00'
+translatedAt: '2026-12-05T05:33:30.383351+00:00'
 ---
 
 # Michelin di Taiwan: Harga di Bawah Cahaya Bintang dan Redefinisi

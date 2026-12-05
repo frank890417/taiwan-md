@@ -1,15 +1,15 @@
 ---
-title: 'Buku Petunjuk Pemilu: Standar Keadilan yang Disediakan Negara, Pemisahan Materi Kampanye Biaya Sendiri Calon'
-description: 'Buku tebal yang diterima setiap pemilih sebelum memilih, adalah evolusi desain yang terakumulasi sejak 1980. Logika pemisahan antara penyediaan negara vs biaya sendiri calon, memisahkan "apa yang ingin disampaikan calon" dari pengaruh pengiklan, adalah salah satu infrastruktur demokrasi Taiwan yang termurah namun paling terabaikan.'
+title: 'Buletin Pemilihan: Standar Keadilan yang Disediakan Negara, Pemisahan Biaya Materi Kampanye Mandiri Kandidat'
+description: 'Berdasarkan Pasal 47 Undang-Undang Pemilihan dan Pemberhentian Pejabat Publik, otoritas pemilihan wajib mengumpulkan foto, latar belakang pendidikan/pengalaman, serta visi misi kandidat untuk dicetak dalam buletin, yang kemudian dikirimkan ke setiap rumah tangga di daerah pemilihan dua hari sebelum hari pemungutan suara. Sistem ini dapat ditelusuri kembali ke tahun 1980, dengan jumlah cetakan lebih dari 20 juta salinan untuk pemilihan tingkat nasional. Buletin disediakan oleh negara dan diisi sendiri oleh kandidat; otoritas pemilihan hanya melakukan peninjauan formal tanpa menilai isi visi misi. Sementara itu, materi kampanye dibiayai sendiri oleh kandidat dan tunduk pada batasan anggaran serta regulasi sumbangan politik. Desain penyediaan oleh negara yang serupa juga diterapkan di Jepang dan Korea Selatan, sedangkan Amerika Serikat dan Inggris menyerahkan pengelolaannya kepada masing-masing negara bagian atau biaya mandiri kandidat.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Buku Petunjuk Pemilu',
-    'Undang-Undang Pemilihan dan Penarikan Kembali Pejabat Publik',
-    'Komisi Pemilihan Pusat',
+    'Buletin Pemilihan',
+    'Undang-Undang Pemilihan dan Pemberhentian Pejabat Publik',
+    'Komisi Pemilihan Umum',
     'Materi Kampanye',
-    'Pemilu 2026',
+    'Pemilihan 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/選舉公報.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:dbb211cf0ddd5fb6'
 sourceBodyHash: 'sha256:2cdc1f033ad2b6b9'
-translatedAt: '2026-07-30T21:23:59.825242+00:00'
+translatedAt: '2026-12-05T04:59:55.576522+00:00'
 ---
 
 Awal November 2026, kotak surat para pemilih di seluruh Taiwan akan menerima sebuah buletin pemilihan tebal.
