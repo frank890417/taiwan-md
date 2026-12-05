@@ -1,6 +1,6 @@
 ---
 title: "justfont et l'évolution de la typographie à Taïwan : utiliser le nom d'un thé taïwanais pour mettre les créateurs de polices sous les projecteurs"
-description: "Le matin du 8 septembre 2015, une police de caractères nommée « Jin Xuan » d'après un thé taïwanais a été lancée sur flyingV. En seulement 76 minutes, elle a franchi la barre des 1,5 million de NT$, pour finalement récolter NT$25,93 millions auprès de 7 667 contributeurs. Alors que tout le monde lit quotidiennement ces caractères, le marché était autrefois trop restreint pour faire vivre une quelconque entreprise de création typographique. De la police Ming de DynaFont aux caractères en plomb des anciennes imprimeries, en passant par Lin Hsia qui a commencé par dessiner des statues de Bouddha, voici l'histoire de la manière dont Taïwan a permis aux créateurs de polices de sortir de l'ombre."
+description: "Une police de caractères chinois traditionnel comprenant 14 524 glyphes ; un typographe expérimenté ne peut dessiner en moyenne que 3,8 caractères par jour. Le matin du 8 septembre 2015, Jin Xuan, une police nommée d'après un thé taïwanais et encore en cours de création, a été lancée sur flyingV, dépassant le seuil de 1,5 million en seulement 76 minutes, pour finalement récolter NT$ 25,93 millions auprès de 7 667 contributeurs. De la fondation de DynaComware en 1987, aux grands albums de Guanghua, aux caractères en plomb de la rue Taiyuan, en passant par Lin Xia issue du dessin de statues de Bouddha, l'open source de Fenyuan et le style Lanyang Ming issu de la xylographie : comment une industrie lue quotidiennement dans toute l'île de Taïwan a pu s'effondrer puis renaître."
 date: 2026-04-29
 category: 'Technology'
 tags:
@@ -9,8 +9,8 @@ tags:
     'justfont',
     'Jin Xuan',
     'Source Han Sans',
-    'DynaFont',
-    'Moon Font',
+    'DynaComware',
+    'Moon Design',
     'Lanyang Ming',
     'design',
     'open source',
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-18T02:06:51.088719+00:00'
+translatedAt: '2026-12-05T06:35:59.566166+00:00'
 ---
 
 > **Résumé en 30 secondes :** Le matin du 8 septembre 2015, la police de caractères Jin Xuan de justfont a été lancée en financement participatif sur flyingV. En seulement 76 minutes, elle a franchi le seuil des NT$1,5 million, pour finalement récolter NT$25,93 millions auprès de 7 667 contributeurs. Cet article retrace l'histoire depuis la création de HuaChang en 1987, examinant comment une industrie lue quotidiennement par tout le peuple taïwanais s'est effondrée et comment une génération de lecteurs a été formée ; il rend également hommage aux créateurs de caractères : Lin Hsia, issue du dessin de statues de Bouddha ; Chang Chieh-kuan, qui a fondu des caractères en plomb sur la route de Taiyuan pendant un demi-siècle ; Wang Shui-ho, entré dans le métier à quatorze ans en peignant des enseignes ; ainsi que les polices open source, la police Lanyang Mincho et l'écosystème des designers indépendants qui ont émergé après Jin Xuan.

@@ -1,17 +1,17 @@
 ---
-title: "Le chemin de fer transversal : en 1908, une ligne a cousu l'île et figé la vitesse coloniale"
-description: "En 1887, Liu Ming-chuan posa la première section de la voie ferrée au nord de Taipei. En 1908, la ligne transversale relia Keelung, Taichung et Takao en un tronc commun. Elle servit l'exportation de riz et de sucre pour l'Empire, tout en rapprochant certains agriculteurs des marchés ; la vitesse apportée par le chemin de fer n'a jamais été distribuée de manière égale."
+title: "Chemin de fer Transversal : en 1908, une ligne qui a cousu l'île et marqué le rythme de la colonisation"
+description: "La ligne de Taipei à Keelung, longue d'environ 28 km et achevée en 1891, n'était que le point de départ de la courte section laissée par Liu Mingchuan. C'est le gouvernement colonial qui, après 1899, a transformé l'axe Keelung-Takao en une ligne principale nord-sud grâce à des obligations publiques et au ministère des Chemins de fer. L'achèvement complet de la ligne en 1908 a réduit le voyage entre le nord et le sud à environ 14 heures, permettant un transport plus rapide du riz, du sucre et du bois vers les ports. Des recherches indiquent également que les revenus des terres irriguées dans les villes reliées au rail ont augmenté en moyenne d'environ 60 000 yens japonais. Cette ligne a simultanément amplifié le contrôle impérial, les opportunités locales et les disparités sociales ; la vitesse n'a jamais été répartie de manière égale pour tous."
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'chemin de fer transversal',
-    'chemin de fer de Taïwan',
-    'période coloniale japonaise',
-    'infrastructure',
-    'modernité coloniale',
+    'Chemin de fer transversal',
+    'Chemins de fer de Taïwan',
+    'Époque coloniale japonaise',
+    'Infrastructures',
+    'Modernité coloniale',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-11T18:29:45+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T07:08:34.386089+00:00'
 ---
 
 > **En 30 secondes :** Le 20 avril 1908, la ligne transversale reliant Keelung à Takao (actuelle Kaohsiung) fut achevée ; le 24 octobre de la même année, le gouvernement général de Taïwan organisa une cérémonie de inauguration dans le parc de Taichung. Cette ligne permit d'acheminer plus rapidement riz, sucre et bois vers les ports, tout en générant une croissance des revenus agricoles dans certaines villes reliées au réseau. Il ne s'agit pas d'une simple histoire de modernisation, mais d'une ligne qui a simultanément amplifié le contrôle impérial, les opportunités locales et les disparités sociales.
@@ -66,37 +66,37 @@ Le 20 avril 1908, la ligne transversale fut entièrement achevée. Le 24 octobre
 
 > 📝 **Note du conservateur** : La cérémonie officielle laisse une image achevée, mais ce qui reste dans les montagnes est le temps des travaux, des séismes et des réparations ; si l'on ne regarde que la date d'ouverture, la plus longue attente du projet est effacée.
 
-## Comment une ligne a changé la distance
+## Comment une ligne a changé la notion de distance
 
-Avant l'achèvement de la ligne transversale, les déplacements entre le nord et le sud de Taïwan étaient tributaires des routes, des rivières et des saisons. Une fois la voie ferrée terminée, le trajet du nord au sud ne nécessitait qu'environ 14 heures. Cette vitesse redéfinissait alors le « voyage intra-insulaire », faisant du train l'outil principal de déplacement inter-régional.[^7]
+Avant la ligne transversale, les déplacements du nord au sud de Taïwan étaient tributaires des routes, des rivières et des saisons. Une fois le chemin de fer achevé, il fallait environ 14 heures pour traverser l'île du nord au sud. Cette vitesse a redéfini à l'époque le concept de « voyage intérieur », faisant du train le principal moyen de transport interrégional. [^7]
 
-Le transport ne changeait pas seulement les passagers. Le chemin de fer acheminait riz, sucre, bois et minerais de l'intérieur des terres vers les ports, les reliant ensuite au réseau maritime de l'Empire japonais. Les études en anglais compilant les données statistiques du gouvernement général de Taïwan indiquent que la position des gares et la configuration de la ligne de la transversale servaient principalement aux besoins d'exportation des produits agricoles vers les ports.[^6]
+Le transport n'a pas seulement transformé la mobilité des voyageurs. Le chemin de fer acheminait le riz, le sucre, le bois et les minerais de l'intérieur des terres vers les ports, les connectant ensuite au réseau maritime de l'Empire japonais. Des recherches en anglais synthétisant les données statistiques du Gouvernement général de Taïwan indiquent que l'emplacement des gares et la configuration de la ligne transversale servaient principalement à répondre aux besoins d'exportation des produits agricoles vers les ports. [^6]
 
-Cette conception explique également pourquoi les chemins de fer se sont rapidement connectés aux embranchements des industries du sucre, de l'exploitation forestière et des mines. Sur les cartes des archives nationales des années 1930, en dehors du tronc commun nationalisé, existaient des lignes commerciales privées, des lignes dédiées aux entreprises et des voies légères propulsées par la main-d'œuvre ou les animaux. La densité du réseau ferroviaire ne reflétait pas simplement une animation touristique, mais la manière dont les industries étaient connectées aux nœuds de transport.[^8]
+Cette conception explique également pourquoi le chemin de fer s'est rapidement interconnecté avec des lignes secondaires liées aux industries sucrière, forestière et minière. Sur les cartes des archives nationales des années 1930, outre les lignes principales d'État, on trouvait des lignes commerciales privées, des lignes industrielles dédiées et des voies légères actionnées par la force humaine ou animale. La densité du réseau ferroviaire ne reflétait pas simplement l'effervescence touristique, mais la manière dont les industries étaient raccordées aux nœuds de transport. [^8]
 
-### Trois moments clés pour voir comment le chemin de fer est devenu un réseau
+### Trois moments clés pour comprendre comment le chemin de fer est devenu un réseau
 
-| Moment      | Événement                                                                              | Ce que ce chiffre révèle                                                                      |
-| ----------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| 1908        | Achevement complet de la ligne transversale, environ 14 heures entre le nord et le sud | La distance nord-sud fut pour la première fois compressée en un planning prévisible[^2] [^7]  |
-| 1922        | Ouverture complète de la section Wangtian (côté mer) entre Zhuzi et le littoral        | La configuration des deux troncs communs, montagne et mer, sur la côte ouest s'est formée[^2] |
-| Années 1930 | La ligne Wanxin transporta plus de 3,64 millions de passagers en une année             | Les embranchements privés pouvaient également devenir un transport quotidien urbain[^2]       |
+| Année       | Événement                                                                         | Signification du chiffre                                                                         |
+| ----------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1908        | Achèvement complet de la ligne transversale, environ 14 h entre le nord et le sud | La distance nord-sud est compressée pour la première fois en un itinéraire planifiable [^2] [^7] |
+| 1922        | Ouverture complète de la ligne côtière de Zhunan à Wangtian                       | La structure des deux lignes principales (montagneuse et côtière) de l'ouest se dessine [^2]     |
+| Années 1930 | Plus de 3,64 millions de passagers par an sur la ligne Wanshin                    | Les lignes secondaires privées deviennent aussi un moyen de transport urbain quotidien [^2]      |
 
-Ce qui est le plus souvent ignoré dans ce tableau est l'année 1922. La ligne transversale n'a pas cessé de croître après son inauguration en 1908. La ligne côtière a fourni une alternative à la ligne de montagne, transformant le chemin de fer d'un tronc commun nord-sud en un réseau capable de diviser le trafic, de relier les zones de production et les ports.[^2]
+L'année 1922 est l'élément le plus facile à négliger dans ce tableau. La croissance de la ligne transversale ne s'est pas arrêtée après sa mise en service en 1908. La ligne côtière a complété la ligne montagneuse en offrant un itinéraire alternatif, transformant le chemin de fer d'un simple axe nord-sud en un réseau capable de répartir le flux, de relier les zones de production et de connecter les ports. [^2]
 
-Il est également notable que, dans les années 1930, le chemin de fer ne servait pas seulement les passagers de longue distance. La ligne Wanxin, reliant Wanhua à Xindian, bien que longue de seulement 10,4 km, transporta plus de 3,64 millions de passagers en 1930. Ce chiffre ramène le « chemin de fer » du statut d'ingénierie d'État à celui de moyen de transport quotidien pour les résidents urbains.[^2]
+Il est également remarquable de noter que dans les années 1930, le chemin de fer ne servait pas uniquement aux voyageurs de longue distance. La ligne Wanshin, reliant Wanhua à Xindian, ne mesurait que 10,4 km, mais transportait plus de 3,64 millions de passagers en 1930. Ce chiffre fait passer le « chemin de fer » du statut de projet national à celui d'outil de transport quotidien pour les résidents urbains. [^2]
 
-![Carte du réseau ferroviaire de Taïwan, 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Légende : Carte du réseau publiée par l'Administration des chemins de fer de Taïwan en 1950 ; domaine public, fourni par Wikimedia Commons._
+![Carte du réseau ferroviaire de Taïwan en 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
+_Image : Carte publiée par l'Administration ferroviaire de Taïwan en 1950 ; Domaine public, via Wikimedia Commons._
 
-Cette carte de 1950 expose un autre tournant sur le papier : la ligne transversale n'était plus seulement le fruit du projet colonial, mais avait été restructurée par l'Administration des chemins de fer de Taïwan d'après-guerre en une conception spatiale des transports publics. La carte n'efface pas les dommages laissés par la guerre, ni elle n'explique combien chaque localité a bénéficié de ces changements. Elle se contente de tracer « quels lieux ont été reliés entre eux ».[^12]
+Cette carte de 1950 met en lumière un autre tournant : la ligne transversale n'est plus seulement le résultat technique du gouvernement colonial, mais elle est réorganisée par l'Administration ferroviaire de Taïwan d'après-guerre comme une vision spatiale des transports publics. La carte ne gomme pas les dommages laissés par la guerre et n'indique pas non plus les bénéfices reçus par chaque localité. Elle se contente d'illustrer d'abord « quels endroits sont reliés entre eux ». [^12]
 
-Cependant, une orientation exportatrice n'implique pas que les localités n'aient tiré aucun profit. Une étude d'histoire économique du LSE, comparant les données statistiques de 1905 à 1918 entre les villes desservies et non desservies par le rail, a constaté que les villes reliées au chemin de fer ont vu leurs revenus fonciers d'irrigation augmenter en moyenne de 60 000 yens. Le chemin de fer a réduit les coûts de transport et élargi les marchés, incitant également certains agriculteurs à investir dans l'irrigation et l'amélioration des cultures.[^6]
+Cependant, une économie orientée vers l'exportation ne signifie pas que les régions locales n'en ont tiré aucun profit. Des études d'histoire économique de la LSE, comparant les données statistiques de 1905 à 1918 entre les villes desservies et celles qui ne l'étaient pas, ont révélé que dans les villes reliées au rail, les revenus des terres irriguées augmentaient en moyenne d'environ 60 000 yens. Le chemin de fer réduisait les coûts de transport et élargissait les marchés, incitant ainsi certains agriculteurs à investir dans l'irrigation et l'amélioration des cultures. [^6]
 
-L'étude rappelle toutefois que les bénéfices ne sont pas distribués équitablement. Dans les villes où la densité de population a augmenté, les revenus fonciers d'irrigation ont pu diminuer. La concurrence foncière et l'urbanisation ont redistribué les avantages apportés par le chemin de fer. La ligne transversale n'est donc pas une ligne « dont tout le monde profite », mais une ligne qui a amplifié plus rapidement les disparités.[^6]
+L'étude souligne également que les bénéfices n'étaient pas répartis équitablement. Dans les villes où la densité de population augmentait, les revenus des terres irriguées pouvaient au contraire diminuer. La compétition pour la terre et l'urbanisation ont redistribué les avantages apportés par le rail. La ligne transversale n'était donc pas une ligne dont « tout le monde bénéficiait », mais une ligne qui a accéléré l'accentuation des disparités. [^6]
 
 ![Gare de Shenghsing](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
-_Légende : Gare de Shenghsing ; Nils Öberg, CC BY-SA 3.0, fourni par Wikimedia Commons._
+_Image : Gare de Shenghsing ; Nils Öberg, CC BY-SA 3.0, via Wikimedia Commons._
 
 ## La ligne de montagne n'est pas un décor, c'est le chemin de fer lui-même
 

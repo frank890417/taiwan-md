@@ -1,6 +1,6 @@
 ---
-title: "L'enfouissement des voies ferrées à Taïwan : une fois les rails sous terre, le véritable bilan commence en surface"
-description: "Taipei a mis plus de vingt ans pour enterrer ses voies via quatre projets ; Kaohsiung a investi près de 100 milliards de NT$ en douze ans ; Tainan ouvrira en octobre 2026. Entre retards et délais de développement, découvrez les défis urbains après l'enfouissement."
+title: 'Souterrainisation du réseau ferroviaire de Taïwan : après la mise sous terre des voies, la facture en surface ne fait que commencer'
+description: "Le 14 octobre 2018 à l'aube, le premier train en direction du sud de la ligne souterraine de Kaohsiung a accusé 34 minutes de retard ; ce projet long de 15,37 km, d'un coût total d'environ 100 milliards de dollars NT et réalisé en 12 ans, a fait de la mise en service le point de départ d'une toute nouvelle liste de tâches. Taipei a mis plus de vingt ans et quatre projets pour faire passer son réseau ferroviaire urbain sous terre ; Tainan, planifiée depuis 1991, n'a vu sa ligne mise en service qu'en 2026, et certains riverains portent encore le poids de leur prêt immobilier. La mise sous terre des voies résout le problème de la coupure urbaine par le chemin de fer ; quant à l'avenir des terrains libérés, c'est une autre facture qui demandera encore plus de temps à être réglée."
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,13 +10,13 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'Enfouissement ferroviaire',
+    'Souterrainisation ferroviaire',
     'Taipei',
     'Kaohsiung',
     'Tainan',
     'Bureau des chemins de fer',
     'Couture urbaine',
-    'Développement de zones de gares',
+    'Développement des secteurs de gare',
     'Passage à niveau',
   ]
 subcategory: '交通與基礎設施'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-19T08:53:32+08:00'
+translatedAt: '2026-12-05T06:54:44.131165+00:00'
 ---
 
 # L'enfouissement des voies ferrées à Taïwan : une fois les rails sous terre, le véritable bilan commence en surface

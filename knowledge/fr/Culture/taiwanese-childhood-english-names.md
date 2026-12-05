@@ -1,18 +1,18 @@
 ---
-title: "Les noms anglais des Taïwanais dans l'enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours privés"
-description: "Des pages tournées dans les cours privés à la romanisation du passeport, puis au comptoir de Starbucks, ce nom n'a jamais été celui que vous aviez choisi. Une histoire de la nomination qui va de Hess en 1983 et du « NO CHINESE, ENGLISH PLEASE » de Sesame Street English en 1987 jusqu'à la réforme législative de 2024 autorisant l'inscription du seul nom autochtone, et qui ramène la question à ces 30 secondes de silence."
+title: 'Les prénoms anglais des Taïwanais durant leur enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours particuliers'
+description: "Le premier jour de classe, l'enseignant d'anglais consulte la liste et donne le prénom John à Zhang San et Mary à A-Tao ; personne ne lève la main pour dire qu'ils en ont déjà un. En 1983, He Jia-ren a ouvert la première succursale, suivie par la formation de Gimme, Giraffe et Sesame Street English. Les recherches montrent que le premier prénom anglais de la plupart des jeunes Taïwanais provient de leur premier professeur d'anglais, et 70,6 % d'entre eux figurent dans le top 1000 des prénoms traditionnels de l'SSA américain. Des trois systèmes de transcription des passeports aux interrogatoires de la douane à l'aéroport, jusqu'à la modification de la « Loi sur les noms » en 2024 permettant aux autochtones d'avoir leur propre nom de clan, l'acte de nomination imposé n'a jamais été aboli, seul le donneur de nom a changé."
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
-    'nom anglais',
+    'prénom anglais',
     "cours d'anglais pour enfants",
-    'Hess',
+    'He Jia-ren',
     'Sesame Street English',
-    'romanisation des passeports',
-    'droit de nommer',
-    'rectification des noms autochtones',
-    'politique de changement de nom',
+    'transcription des passeports',
+    'droit de nomination',
+    'reconnaissance du nom des autochtones',
+    'changement de nom par création',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-18T19:20:00.598421+00:00'
+translatedAt: '2026-12-05T07:25:29.831932+00:00'
 ---
 
 # Les noms anglais des Taïwanais dans l'enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours privés

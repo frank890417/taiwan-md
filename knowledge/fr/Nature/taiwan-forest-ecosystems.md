@@ -1,16 +1,16 @@
 ---
-title: "L'écosystème forestier de Taïwan"
-description: "Sur une distance horizontale extrêmement courte, cette île s'élève du niveau de la mer au sommet du Yu Shan, concentrant une gamme complète de formations forestières du tropical au subarctique, où le casuarina, les cyprès millénaires et le genévrier du Yu Shan occupent chacun leur niche ; un taux de couverture double de la moyenne mondiale, pourtant presque entièrement confiné aux parois verticales, soumis chaque année aux typhons, séismes et pluies diluviennes, faisant de ces forêts l'une des plus denses et des plus fragiles de la planète."
+title: 'Écosystèmes forestiers de Taïwan'
+description: "En regardant vers le sud depuis le port de Keelung, le sommet principal du mont Yushan, situé à deux cents kilomètres, culmine à 3 952 mètres ; cette distance condense tout le spectre forestier, du tropical au subarctique. Avec un taux de couverture de 60,92 %, soit le double de la moyenne mondiale, les forêts sont pourtant presque toutes concentrées sur des pentes abruptes dépassant les trente degrés. À l'époque coloniale japonaise, les trois grands domaines forestiers d'Alishan, Taipingshan et Baxianshan ont exploité des millions de mètres cubes de cyprès ; aujourd'hui, plus de 95 % des forêts primaires de cyprès ont disparu. De plus, les simulations du changement climatique indiquent que les forêts d'épicéas pourraient diminuer de près de 80 % à l'avenir, ne laissant aucun refuge aux plantes de haute montagne."
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'écologie forestière',
-    'distribution verticale',
-    'cèdre de Taïwan',
-    'bois de cyprès',
-    'ceinture de brume',
-    'biodiversité',
+    'Écosystème forestier',
+    'Distribution verticale',
+    'Taiwan fir',
+    'Cyprès',
+    'Zone de nuages et de brouillard',
+    'Biodiversité',
   ]
 subcategory: '生態系統'
 readingTime: 15
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T15:59:48+08:00'
+translatedAt: '2026-12-05T07:20:18.993042+00:00'
 ---
 
 # L'écosystème forestier de Taïwan

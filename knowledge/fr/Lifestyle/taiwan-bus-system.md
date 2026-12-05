@@ -1,16 +1,16 @@
 ---
-title: 'Le système de bus de Taïwan : quand Hsinchu Bus s’en va, qui vient chercher celles et ceux qui n’ont pas de volant'
-description: 'Le matin du 15 septembre 2024, devant la gare ferroviaire de Tongluo, plus de 30 personnes, des enfants de maternelle à des aînés de 90 ans, sont montées dans le dernier bus 5658 de Hsinchu Bus. De la première ligne exploitée en réseau à Taipei en 1977 aux zones rurales qui ne gardent plus que deux services par jour, de l’âge moyen des conducteurs, 51 ans, au pass mensuel TPASS qui a fait bondir la fréquentation à Hualien de près de 70 %, les bus ont toujours transporté celles et ceux qui n’ont pas le choix : les adolescents qui vont à l’école, les personnes âgées qui ne conduisent pas, les familles sans voiture. Et c’est précisément sous leurs pieds que ces lignes sont en train d’être retirées, une par une.'
+title: 'Le système de bus à Taïwan : après le départ de Hsinchu Bus, qui prendra le relais pour ceux qui ne peuvent pas conduire ?'
+description: "Le matin du 15 septembre 2024, devant la gare de Tongluo dans le comté de Miaoli, plus de 30 personnes, des enfants en bas âge aux seniors de 90 ans, ont applaudi pour saluer le dernier passage de la ligne 5658 de Hsinchu Bus. Le bus transporte ceux qui n'ont pas de volant entre les mains : 53,3 % des foyers sans voiture dépendent des transports publics pour leurs déplacements, contre seulement 13,7 % pour les foyers motorisés. Pourtant, ce système est en train de s'arrêter précisément là où il est le plus nécessaire — le nombre de conducteurs de bus interurbains a chuté d'un tiers en six ans, avec un âge moyen de 51 ans ; après le retrait des grands bus, les taxis jaunes de la « ligne du bonheur » ont repris 12 lignes à Miaoli, faisant remonter le taux de couverture des transports publics en zone rurale à 94 %."
 date: 2026-06-25
 category: 'Lifestyle'
 tags:
   [
     'bus',
-    'autocar',
-    'transports publics',
+    'transport interurbain',
+    'transports en commun',
     'TPASS',
-    'zones rurales isolées',
-    'équité des transports',
+    'zones rurales',
+    'équité de transport',
     'bus électrique',
     'données ouvertes',
     'pénurie de conducteurs',
@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-25-204254-公車系統']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣的公車系統.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:7d3802fe03c60e03'
 sourceBodyHash: 'sha256:24a950fc8509e96a'
-translatedAt: '2026-10-13T05:54:09.916621+00:00'
+translatedAt: '2026-12-05T07:41:03.385125+00:00'
 ---
 
 Le matin du 15 septembre 2024, devant la gare ferroviaire de Tongluo, dans le comté de Miaoli. Plus de 30 personnes se tenaient sous l’arrêt, des enfants encore à l’école maternelle jusqu’à une personne de 90 ans. Elles n’attendaient ni le bus du travail ni celui de l’école. Elles attendaient le dernier service du 5658 de Hsinchu Bus.
