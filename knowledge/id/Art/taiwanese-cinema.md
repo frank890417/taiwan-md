@@ -1,6 +1,6 @@
 ---
-title: 'Film Nasional Taiwan: Orang yang Berbicara di Samping Layar Perak, dan Sejarah Film yang Berulang Kali Mati dan Bangkit'
-description: 'Di bioskop tahun 1930, benshi berdiri di samping layar menggunakan bahasa Taiwan untuk mengimprovisasikan dialog film diam; sembilan puluh tahun kemudian, "Cape No. 7" membuat lima bahasa kembali bersama ke layar perak. Film berbahasa Taiwan pernah menjadi produsen film drama terbesar ketiga di dunia namun dimatikan paksa; pada era film baru meraih Singa Emas di Venesia, pendapatan tiket film nasional di bioskop justru anjlok hingga hanya 0,36%. Film nasional bukan garis lurus dari jelek ke baik, melainkan sejarah yang berulang kali diumumkan mati dan bangkit kembali.'
+title: 'Film Nasional Taiwan: Orang yang Bicara di Samping Layar, dan Sejarah Film yang Mati dan Hidup Kembali'
+description: "Pada tahun 1930, di dalam bioskop, orang-orang di layar tidak berbicara, dan pembicara di samping layar menggunakan bahasa Taiwan untuk mengimprovisasikan dialog film bisu. Selama sembilan puluh tahun, film Taiwan dinyatakan mati setidaknya tiga kali: film berbahasa Taiwan pernah menjadi produsen film cerita terbesar ketiga di dunia, lebih dari seribu karya kini tersisa kurang dari satu per lima; pada era yang sama film baru Taiwan meraih Singa Emas di Venesia, pangsa pasar domestiknya justru turun ke 0,36% pada 2003; hingga 2008 film 'Cape No. 7' membawa bahasa Mandarin, Taiwan, Jepang, Inggris, dan Paiwan kembali ke layar, mengumpulkan NT$5,3 miliar. Film nasional bukan garis lurus dari jelek ke bagus, melainkan sejarah yang berulang kali dimatikan dan dihiduplkan kembali."
 date: 2026-03-23
 category: 'Art'
 tags:
@@ -14,7 +14,7 @@ tags:
     'Ang Lee',
     'Wei Te-sheng',
     'Cape No. 7',
-    'Penghargaan Kuda Emas',
+    'Golden Horse Awards',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-03T16:56:32.987070+00:00'
+translatedAt: '2026-12-05T08:22:20.481162+00:00'
 ---
 
 # Film Nasional Taiwan: Orang yang Bicara di Samping Layar, dan Sejarah Film yang Mati dan Hidup Kembali

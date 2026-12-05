@@ -1,18 +1,18 @@
 ---
-title: "Hari Libur Nasional: Sejarah Taiwan yang Ditulis dengan 'Tidak Bekerja'"
-description: "Hari libur nasional pertama Republik Tiongkok, bukan 10 Oktober atau Tahun Baru, melainkan 228 tahun. Dari 'Hari Peringatan Kehormatan' pada 17 Juni era pemerintahan Jepang hingga perdebatan sengit di Dewan Legislatif pada tahun 2025 antara 'Pemulihan vs Akhir Perang', setiap hari merah di kalender adalah jawaban suatu rezim tentang apa yang harus diperingati Taiwan dan untuk siapa—tetapi libur juga tidak hanya masalah nasional, tetapi juga apakah pekerja berhak beristirahat."
+title: "Hari Libur Nasional: Sejarah Taiwan yang Ditulis dengan 'Tidak Perlu Kerja'"
+description: 'Hari libur nasional resmi pertama Republik Cina bukan Hari Double Ten, bukan Tahun Baru, melainkan Peristiwa 228 yang baru diliburkan pada 1997. Mulai dari Hari Peringatan Pemerintahan 17 Juni masa kolonial Jepang yang diganti nama oleh Partai Rakyat Taiwan menjadi Hari Peringatan Pemerintahan yang Memalukan, hingga Parlemen Taiwan meloloskan tiga bacaan Undang-Undang Pelaksanaan Hari Peringatan dan Hari Libur pada 2025 yang memicu perang naratif sejarah tentang Pemulangan dan Akhir Perang; setiap tanggal merah di kalender adalah jawaban suatu rezim tentang apa yang harus diperingati Taiwan dan milik siapa Taiwan. Hari libur sekaligus adalah isu hak buruh, sekitar 220 ribu pekerja migran rumah tangga bahkan tidak tercakup dalam Undang-Undang Standar Ketenagakerjaan.'
 date: 2026-06-19
 category: 'Society'
 tags:
   [
     'Hari Libur Nasional',
-    'Peraturan Hari Peringatan',
+    'Undang-Undang Pelaksanaan Hari Peringatan dan Hari Libur',
     '228',
-    'Hari Pemulihan',
-    'Hak Kerja',
-    'Keadilan Transisi',
-    'Identitas Nasional',
-    'Satu Hari Istirahat',
+    'Hari Pemulangan',
+    'Hak Buruh',
+    'Keadilan Transisional',
+    'Identitas Bangsa',
+    'Satu Minggu Satu Libur',
   ]
 subcategory: '制度與政策'
 author: 'Taiwan.md'
@@ -28,10 +28,10 @@ relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-09-17T09:54:28.999916+00:00'
+translatedAt: '2026-12-05T09:17:40.670517+00:00'
 ---
 
 # Hari Libur Nasional: Sejarah Taiwan yang Ditulis dengan "Tidak Perlu Bekerja"

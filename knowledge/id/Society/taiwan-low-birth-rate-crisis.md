@@ -1,15 +1,15 @@
 ---
-title: 'Nyanyian Terakhir Pulau: Angka 0,695 yang Tidak Bisa Diselamatkan Bahkan di Tahun Naga'
-description: '2024 adalah tahun Naga, saat di mana orang Taiwan seharusnya bergegas melahirkan demi keberuntungan. Namun, tahun ini justru mencatat 715 bayi lebih sedikit dibandingkan tahun sebelumnya, menandakan hilangnya keajaiban tahun Naga untuk pertama kalinya dalam 48 tahun. Tahun berikutnya, angka kelahiran anjlok hingga 0,695. Namun, kode rahasianya bukanlah karena orang Taiwan tidak mau melahirkan (lebih dari tujuh puluh persen pasangan setelah menikah memiliki dua anak atau lebih), melainkan karena mereka tidak menikah; pemerintah telah menggelontorkan dana selama sepuluh tahun untuk mengatasi fenomena "tidak berani melahirkan", namun tidak ada satu pun negara di dunia yang berhasil membeli kembali angka kelahiran mereka.'
+title: 'Nyanyian Terakhir Pulau: Angka 0,695 yang Tak Terbendung Bahkan di Tahun Naga'
+description: '2024 adalah Tahun Naga, saat di mana masyarakat Taiwan seharusnya bergegas melahirkan demi keberuntungan. Namun, tahun ini justru mencatat kelahiran 715 bayi lebih sedikit dibandingkan tahun sebelumnya; untuk pertama kalinya dalam 48 tahun, keajaiban Tahun Naga tidak berlaku. Pada tahun berikutnya, total tingkat fertilitas anjlok hingga 0,695. Pemerintah telah menggelontorkan hampir NT$500 miliar selama sepuluh tahun untuk mendorong kelahiran, tetapi kuncinya bukanlah masyarakat Taiwan enggan memiliki anak; lebih dari 70% pasangan yang menikah memiliki dua anak atau lebih. Masalah sebenarnya adalah fenomena tidak menikah; dana diberikan kepada keluarga yang sudah menikah, sementara celah kekurangan populasi justru ada pada mereka yang belum menikah. Belum ada satu pun negara di dunia yang berhasil membeli kembali tingkat fertilitas mereka.'
 date: 2026-03-24
 category: 'Society'
 tags:
   [
     'penurunan angka kelahiran',
     'populasi',
-    'angka kelahiran',
+    'tingkat fertilitas',
     'tidak menikah',
-    'penuaan penduduk',
+    'penuaan populasi',
     'kebijakan kependudukan',
     'generasi',
   ]
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-19T01:46:14.032361+00:00'
+translatedAt: '2026-12-05T08:36:22.283712+00:00'
 ---
 
 # Nyanyian Terakhir Sang Pulau: Angka 0,695 yang Tak Terelakkan Bahkan di Tahun Naga

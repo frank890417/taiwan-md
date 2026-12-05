@@ -1,6 +1,6 @@
 ---
-title: 'Industri Semikonduktor: Dari Transfer Teknologi RCA ke Nitida Gallium dan Pengemasan Kuantum dalam Revolusi Material 50 Tahun'
-description: 'Gunung suci pelindung negara Taiwan mendominasi proses mutakhir global berkat jasa foundry-nya, namun nitida gallium di dalam charger cepat, CoWoS di bawah chip AI, dan pendingin pengencer di atas qubit — medan perang ilmu material untuk 50 tahun ke depan baru saja dibuka.'
+title: 'Industri Semikonduktor: Revolusi Material 50 Tahun dari Transfer Teknologi RCA hingga Gallium Nitrida dan Pengemasan Kuantum'
+description: 'Pada tahun 1973, ITRI menghabiskan NT$4,5 juta untuk membeli teknologi sirkuit terpadu dari RCA Amerika Serikat dan mengirim 19 insinyur ke AS untuk pelatihan; biaya pendidikan ini menjadi batu penjuru pertama bagi kerajaan semikonduktor Taiwan. Pada tahun 1987, Morris Chang mendirikan TSMC, mempelopori model manufaktur murni (pure-play foundry) yang belum pernah ada sebelumnya. Empat puluh tahun kemudian, proses 2nm memimpin dunia dengan produksi massal di Kaohsiung; Gallium Nitrida memperkecil kepala pengisi daya cepat Anda, pengemasan CoWoS menopang chip AI NVIDIA, dan medan tempur berikutnya telah meluas ke chip kuantum serta ilmu material, namun Taiwan belum mengamankan posisi manufaktur dalam era kuantum.'
 date: 2026-03-17
 category: 'Technology'
 tags:
@@ -8,12 +8,12 @@ tags:
     'semikonduktor',
     'TSMC',
     'TSMC',
-    'nitida gallium',
+    'Gallium Nitrida',
     'pengemasan 3D',
     'CoWoS',
     'komputer kuantum',
-    'proses mutakhir',
-    'perisai silikon',
+    'proses maju',
+    'Silicon Shield',
     'ilmu material',
   ]
 subcategory: '半導體與硬體'
@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-02T19:52:00.185776+00:00'
+translatedAt: '2026-12-05T09:01:34.698218+00:00'
 ---
 
 # Industri Semikonduktor: Dari Transfer Teknologi RCA ke Nitrogen Galium dan Kemasan Kuantum dalam 50 Tahun Revolusi Material

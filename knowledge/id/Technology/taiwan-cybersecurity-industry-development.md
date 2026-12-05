@@ -1,13 +1,13 @@
 ---
-title: 'Perkembangan Industri Keamanan Siber Taiwan'
-description: 'Dari kebijakan pemerintah hingga inovasi swasta, bagaimana Taiwan membangun ekosistem industri keamanan informasi yang lengkap di tengah ancaman siber global'
+title: 'Pengembangan Industri Keamanan Siber Taiwan'
+description: 'Pembentukan Rapat Nasional Keamanan Komunikasi dan Informasi oleh Yuan Administratif pada tahun 2001 merupakan titik awal sistem keamanan siber Taiwan. Setelah melewati enam tahap: perkembangan awal, pembangunan infrastruktur, pertumbuhan cepat, profesionalisasi, integrasi industri, hingga transformasi cerdas, Taiwan telah membentuk ekosistem yang dipandu kebijakan, inovasi swasta, dan dukungan akademik, dari ekspansi global Trend Micro hingga inovasi keamanan siber AI oleh Aegis Intelligence, menempati posisi penting di pasar internasional; namun kelangkaan talenta, penelitian dasar yang minim, dan ukuran pasar domestik yang terbatas tetap menjadi hambatan utama bagi peningkatan industri.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
     'Industri Keamanan Siber',
     'Keamanan Jaringan',
-    'Pembangunan Digital',
+    'Pengembangan Digital',
     'Kebijakan Keamanan Siber',
     'Inovasi Teknologi',
   ]
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-10-04T00:51:58+08:00'
+translatedAt: '2026-12-05T08:09:13.278292+00:00'
 ---
 
 # Perkembangan Industri Keamanan Siber Taiwan
