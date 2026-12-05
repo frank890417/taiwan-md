@@ -1,16 +1,16 @@
 ---
-title: 'Tư duy hải đảo: Đưa Đài Loan quay trở về một phần của thế giới Malaya'
-description: 'Đài Loan không phải một hòn đảo cô lập ở rìa Trung Hoa, mà còn là đầu mút đông bắc của thế giới Malaya, quê hương của bốn trăm triệu người nói ngôn ngữ Nam Đảo, và điểm khởi đầu của sự mở rộng Thái Bình Dương. Xoay bản đồ về phía nam 30 độ, bạn sẽ nhìn thấy một hệ tọa độ khác, hoàn toàn thành lập nhưng bị bỏ quên.'
+title: 'Tư duy quần đảo: Đặt Taiwan trở lại bản đồ thế giới Mã Lai'
+description: 'Xoay bản đồ Taiwan về phía nam 30 độ, ta thấy một bản đồ khác: Taiwan là cực đông bắc của thế giới Mã Lai Nusantara, quê hương ngôn ngữ của 400 triệu người thuộc ngữ hệ Nam Đảo, và điểm khởi đầu của sự lan rộng ra Thái Bình Dương. 3.500 năm trước, các ngọc bội từ di tích Phù Điền (Hoa Liên) đã xuất hiện tại các di tích khảo cổ ở Philippines, Việt Nam và Thái Lan; ngôn ngữ học gia Blust suy tính rằng chín trong mười nhánh chính của ngữ hệ Nam Đảo có nguồn gốc từ Taiwan; tiếng Tao (Lan Yü) và tiếng Ivatan (Batan) có 60% mức độ tương thông. Bài viết này bổ sung lại bản đồ bị bỏ quên này.'
 date: 2026-05-17
 category: 'Culture'
 tags:
   [
-    'hải đảo',
-    'ngôn ngữ Nam Đảo',
+    'Quần đảo',
+    'Ngữ hệ Nam Đảo',
     'Nusantara',
-    'lịch sử đảo Đài Loan',
-    'dân tộc bản địa',
-    'địa lý văn hóa',
+    'Sử đảo Taiwan',
+    'Người bản địa',
+    'Địa lý văn hóa',
   ]
 subcategory: '文化地理'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ viewpoint_formed: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/群島思維.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:da7a8eb43a26882e'
 sourceBodyHash: 'sha256:3ca31f4ebc8ab851'
-translatedAt: '2026-11-19T00:23:50.359718+00:00'
+translatedAt: '2026-12-05T04:12:39.632736+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Khi trải một bản đồ Đài Loan ra, đa số mọi người sẽ thấy đó là một hòn đảo nhỏ nằm ở rìa đại lục Trung Hoa. Nhưng nếu xoay bản đồ theo chiều kim đồng hồ 30 độ và mở rộng về phía nam, bạn sẽ thấy một bản đồ khác cũng hoàn toàn hợp lệ: Đài Loan đồng thời là điểm cực đông bắc của thế giới Mã Lai (Nusantara), là quê hương ngôn ngữ của 400 triệu người thuộc ngữ hệ Nam Đảo, và là điểm khởi đầu của lịch sử di cư khắp Thái Bình Dương. Một chiếc ngọc khuyết được khai thác từ Phong Điền (Fengtien), Hoa Liên, đã xuất hiện tại các di chỉ khảo cổ ở đảo Batanes, Luzon (Philippines), Việt Nam và Thái Lan từ 3500 năm trước. Nhà ngôn ngữ học Robert Blust đã dựa trên sự đa dạng của từ vựng để suy luận rằng 9 trong số 10 nhánh chính của ngữ hệ Nam Đảo đều nằm tại Đài Loan. Ngôn ngữ của người Tao ở đảo Lan Dự (Lanyu) có tới 60% sự tương đồng với người Ivatan ở Batanes. Bài viết này muốn thực hiện việc bổ sung lại một bản đồ khác đã bị bỏ lỡ, để hai bản đồ cùng hiển thị một Đài Loan chân thực nhất.

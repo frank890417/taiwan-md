@@ -1,12 +1,12 @@
 ---
-title: 'Museu Nacional de História de Taiwan: A Oitava Galeria Chama-se "Você Também Escreve a História"'
-description: 'Inaugurado em 2011, o Museu Nacional de História de Taiwan tem sua oitava galeria permanente chamada "Você Também Escreve a História". A instituição nacional de terceiro nível disponibiliza 140 mil itens do acervo sob a Licença de Dados Abertos do Governo 1.0, e o diretor Chang Lung-chih define publicamente o museu como "plataforma de ação para coescrita e cocriação por todo o povo". Quando este museu nacional encontra uma base de conhecimento open-source impulsionada pela comunidade na era da IA, a memória coletiva ganha uma segunda forma de curadoria.'
+title: 'Museu Nacional de História de Taiwan: a oitava área de exposição chama-se "Você também é quem escreve a história"'
+description: 'O Museu Nacional de História de Taiwan, cuja criação foi instruída por Lee Teng-hui e Lien Chan em 1992 e que só abriu as portas em 29 de outubro de 2011, está localizado no distrito de Annan, em Tainan. O museu materializa a visão da história da ilha de Taiwan proposta por Cao Yong-he em 1990. As oito grandes áreas das exposições permanentes percorrem desde a chegada dos povos austronésios até à oitava área, "Você também é quem escreve a história". Os 140.000 itens do acervo estão disponíveis sob os "Termos de Licença de Dados Abertos do Governo Versão 1.0", permitindo uso comercial e derivações. O diretor Chang Lung-chih posiciona o museu como uma "plataforma de ação para a coautoria e cocriação de todo o povo".'
 date: 2026-05-11
 category: 'Society'
 tags:
   [
     'museu',
-    'visão de história da ilha de Taiwan',
+    'visão da história da ilha de Taiwan',
     'dados abertos',
     'memória coletiva',
     'Chang Lung-chih',
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-14T22:17:18.397328+00:00'
+translatedAt: '2026-12-05T03:53:28.173248+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 29 de outubro de 2011, o Museu Nacional de História de Taiwan, preparado durante 13 anos, inaugurou-se no distrito de Annan, em Tainan. Ele transformou em espaço expositivo físico a "visão de história da ilha de Taiwan" proposta por Ts'ao Yung-ho em 1990: a exposição permanente "Esta Terra, Este Povo — A História de Taiwan" em oito grandes galerias, desde a chegada dos povos austronésios até o contemporâneo "Você Também Escreve a História". A instituição disponibiliza 140 mil itens do acervo sob a _Licença de Dados Abertos do Governo 1.0_ (equivalente a CC BY 4.0), e em 2021, após ser elevada a órgão de terceiro nível, o diretor Chang Lung-chih posicionou o museu como "plataforma de ação para coescrita e cocriação por todo o povo"[^13]. Quando este museu nacional encontra uma base de conhecimento open-source impulsionada pela comunidade na era da IA, a memória coletiva ganha uma segunda forma de curadoria.

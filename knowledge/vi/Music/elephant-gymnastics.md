@@ -1,15 +1,15 @@
 ---
-title: 'Đại Tượng Tử Cửu: Nhóm Tam Người Được Nghe Thấy Nhưng Không Có Ai Hát ở Đảo Bắc'
-description: 'Từ ban nhạc học sinh của Học viện Đại học Thượng Hải và Học viện Đại học Hoa Nho, cho tới sân khấu đỏ tại Fuji Rock, Camp Flog Gnaw và ArcTangent, Đại Tượng Tử Cửu dành 13 năm để thế giới nghe thấy một tiếng nói miền Đảo Bắc không có ca sĩ chính. Sau khi giành giải của Hội đồng bình duyệt Kim Nhạc vào năm 2024, họ công bố nghỉ nhóm lâu dài; phim tài liệu đồng thời ra mắt là《Thực tế Hơn Giấc Mơ》, hé lộ khoảnh khắc gần chia ly trước chuyến biểu diễn quanh năm 2023.'
+title: 'Elephant Gym: Nhóm nhạc ba người Đài Loan khiến khán giả nghe thấy giai điệu dù không có lời hát'
+description: 'Diễn trọn vẹn danh sách bài hát trên sân khấu chính của Fuji Rock Nhật Bản, nhưng hàng ngàn khán giả bên dưới lại không nghe thấy một lời ca nào từ đầu đến cuối. Đây không phải là sự cố biểu diễn, bởi Elephant Gym vốn dĩ không có ca sĩ hát chính. Thành lập tại Cao Hùng vào tháng 2 năm 2012, với anh trai Trương Khải Tường chơi guitar, em gái Trương Khải Đình đưa tiếng bass lên vị trí giai điệu chủ đạo và đàn em Đồ Gia Khâm chơi trống. Trong suốt 13 năm, nhóm đã đứng trên sân khấu Camp Flog Gnaw, ba lần góp mặt tại SXSW, tiến vào ArcTangent của Anh và ký hợp đồng với hãng thu âm indie Topshelf của Mỹ. Sau khi giành giải Ban giám khảo tại Giải thưởng Âm nhạc Golden Melody năm 2024, nhóm thông báo bước vào một giai đoạn tạm dừng hoạt động kéo dài, cùng lúc đó bộ phim tài liệu "Thật hơn cả giấc mơ" cũng hé lộ tình trạng cận kề tan rã ngay trước thềm chuyến lưu diễn.'
 date: 2026-06-18
 category: 'Music'
 tags:
   [
     'Ban nhạc',
-    'Nhạc rock toán học',
-    'instrumental',
-    'Hải Châu',
-    'Biểu diễn quốc tế',
+    'Math rock',
+    'Nhạc không lời',
+    'Cao Hùng',
+    'Lưu diễn quốc tế',
     'Topshelf',
     'Fuji Rock',
     'SXSW',
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Elephant_Gym_Portland_2024
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/大象體操.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:f9e17206eee03c4e'
 sourceBodyHash: 'sha256:b2179659aae39566'
-translatedAt: '2026-10-10T03:05:14.818698+00:00'
+translatedAt: '2026-12-05T03:40:47.306882+00:00'
 ---
 
 # Đại Tượng Thể Cổ: Nhóm ba người của Đài Loan ai cũng nghe thấy nhưng không ai hát

@@ -1,19 +1,19 @@
 ---
-title: "Taiwan's Pastry Culture"
-description: "From the 1877 fengyan gao (phoenix-eye cake) of Lukang's Yuzhenzhai to Chen Yao-hsun's red-soil salted egg yolk pastries that sold out in under 30 seconds, a 150-year layered story of Taiwan's pastries. In between: the square pineapple cake revolution of Yifutang during the Japanese era, Fengyuan Baquan's olive-shaped egg yolk pastry experiments, 270 hectares of contract-farmed native pineapples at the foot of Bagua Mountain, the craft breakthrough of oil-skin-wrapping-oil-flake, and century-old Han bakeries sharing the Mid-Autumn table with world bread champions."
+title: 'Taiwanese Pastry Culture'
+description: "In 1877, Lukang's Yuzhenzhai opened during the Qing Guangxu era, and its fengyan cake recipe has been passed down through five generations for 148 years. From Master A-Ming of Shengang improving the malt cake into the sun cake, to the Japanese-era Yifutang downsizing its large pineapple cake into squares, to Fengyuan Baquan inventing the egg yolk pastry, and Mild Heat Hill using native pineapples to drive 270 hectares of contract farming — the thousand-layer craft of oil skin wrapping oil pastry supports daily sales of 400,000 lava custard pastries, Hanbing Gelato, and the world bread champion's red soil egg yolk pastry that sells out in under 30 seconds upon release. Over 150 years, countless faces have changed, but the layers of filling have largely remained the same."
 date: 2026-05-03
 category: 'Food'
 tags:
   [
-    'pastries',
-    'Han pastries',
-    'pineapple cakes',
-    'egg yolk pastries',
-    'sun cakes',
+    'Pastries',
+    'Hanbing',
+    'Pineapple Cake',
+    'Egg Yolk Pastry',
+    'Sun Cake',
     'Mid-Autumn Festival',
-    'gift boxes',
-    'oil-flake pastry',
-    'food culture',
+    'Souvenirs',
+    'Flaky Pastry',
+    'Food Culture',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-11T01:05:39+08:00'
+translatedAt: '2026-12-05T04:59:25.805596+00:00'
 ---
 
 # Taiwan's Pastry Culture

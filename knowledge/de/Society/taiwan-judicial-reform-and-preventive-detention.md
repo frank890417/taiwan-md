@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-09-11T12:47:23+08:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:48:23.454027+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Am 17. April 2026 verabschiedete der Gesetzgeber eine Änderung des Strafprozessgesetzes, die **Todesfälle und Verletzungen durch Fahruntüchtigkeit** sowie **Kindesmissbrauch** in den Kreis der präventiven Freiheitsentziehung aufnahm. Als „Ultima Ratio“ wurde dieses System 1997 eingeführt und beschränkte sich zunächst auf bestimmte schwere Verbrechen; nach 29 Jahren ist es zu einem gängigen Instrument geworden. Der Anstoß kam durch den Anstieg von Kindesmissbrauchsfällen von 1.213 im Jahr 2019 auf 3.354 im Jahr 2023[^11]; Kritiker warnen jedoch, dass dies die verfassungsrechtliche Grenze der Unschuldsvermutung untergraben könnte[^8]. Im selben Jahr (2025) passte der Gesetzgeber zudem das Gerichtsverwaltungsgesetz an, um Opfern zu ermöglichen, die Beratungsergebnisse des Richters einzusehen. Der Fokus der Justiz verschiebt sich allmählich von „verfahrensrechtlichem Schutz des Täters“ hin zum „Recht auf Information des Opfers“[^5].
@@ -45,24 +45,24 @@ Dieser Artikel versucht zu beantworten: Was ist präventive Freiheitsentziehung?
 
 ## Von 1997 bis 2026: 29 Jahre präventive Freiheitsentziehung
 
-### Ursprünglich ein „Ultima Ratio“
+### Ursprünglich als „außerordentliche Maßnahme“ gedacht
 
-Das System der präventiven Freiheitsentziehung in Taiwan wurde mit der Änderung des Strafprozessgesetzes vom 19. Dezember 1997 eingeführt (Hinzufügung von Artikel 101-1)[^6]. Damals war die gesetzliche Begründung klar: Die Inhaftierung sollte den strafprozessualen Ablauf sichern (Flucht verhindern, Beweismittelverheimlichung verhindern, Beweisvernichtung verhindern), nicht der Täter bestrafen, bevor ein Urteil gefällt wurde.
+Das System der präventiven Freiheitsentziehung in Taiwan wurde mit der Änderung der „Strafprozessordnung“ am 19. Dezember 1997 eingeführt (Hinzufügung von Artikel 101-1) [^6]. Damals war die Begründung für den Gesetzgeber sehr klar: Der eigentliche Zweck einer Haft ist die Sicherung des Strafverfahrens (Verhinderung von Flucht, Absprache von Zeugen oder Vernichtung von Beweismitteln) und nicht die Bestrafung des Beschuldigten vor einem Urteil.
 
-Bei bestimmten Straftaten (damals gedacht waren sexuelle Angriffe und Erpressung) bestand das Risiko eines Wiederholungsdelikts; wenn die Angeklagten in die Gemeinschaft entlassen wurden, stellten sie eine unmittelbare Bedrohung für die Öffentlichkeit dar. Die präventive Freiheitsentziehung war daher als **Ultima Ratio** für solche Sonderfälle konzipiert.
+Bestimmte Straftaten (damals waren sexuelle Übergriffe und Entführungen zu Entführungszwecken gemeint) weisen jedoch eine hohe Rückfallwahrscheinlichkeit auf. Würde man die Beschuldigten in die Gemeinschaft entlassen, könnte dies eine unmittelbare Gefahr für die Öffentlichkeit darstellen. Die präventive Freiheitsentziehung wurde als **Ultima Ratio** (letztes Mittel) für diese speziellen Situationen konzipiert.
 
-Dies ist ein System, das im angelsächsischen Recht als „preventive detention“ und im deutschen Recht als „Wiederholungsgefährdungshaft“ bezeichnet wird. Als es 1997 in das taiwanesische Strafprozessrecht eingeführt wurde, war es mit strengen Bedingungen verbunden.
+Es handelt sich um ein System, das im anglo-amerikanischen Recht als „preventive detention“ und im deutschen Recht als Haft zur Sicherung der Rückfallverhinderung bezeichnet wird. Als es 1997 in die taiwanische Strafprozessordnung aufgenommen wurde, waren die damit verbundenen Bedingungen äußerst streng.
 
-### Wie oft wurde es in 29 Jahren erweitert?
+### Wie oft wurde das Gesetz in den 29 Jahren ausgeweitet?
 
-In den fast 30 Jahren danach wurde dieser Artikel sechsmal geändert: 1999, 2002, 2006, 2018 und 2020 bis 2026[^6]. **Bei jeder Änderung wurden nur Straftaten hinzugefügt, nie entfernt.**
+In den folgenden fast 30 Jahren erfuhr dieser Artikel fünf Änderungen: 1999, 2002, 2006, 2020 und schließlich 2026 [^6]. **Mit jeder Änderung wurden die einschlägigen Straftatbestände erweitert, niemals reduziert.**
 
-Einige Schlüsselpunkte:
+Einige entscheidende Meilensteine:
 
-- **Am 17. Dezember 2018** verabschiedete der Gesetzgeber eine Änderung, die „schwere Verbrechen mit hohem Rückfallrisiko, Verletzungen der körperlichen oder sexuellen Selbstbestimmung sowie schwere Betrugsdelikte“ als Anlass für präventive Freiheitsentziehung festschrieb. Die sexuelle Belästigung wurde erstmals offiziell aufgenommen[^7].
-- **Am 17. April 2026** wurde sie erneut verabschiedet und erweiterte die Anwendung auf **Todesfälle/Verletzungen durch Fahruntüchtigkeit** und **Kindesmissbrauch**, passend zu den Änderungen des „Gesetzes zur Verhütung von Kindesmissbrauch“ und des „Gesetzes zur Verhütung von Betrugsdelikten“. Zudem wurde die Befugnis hinzugefügt, dass das Gericht zuständige Behörden über die Entziehung der Reisepässe bei Flucht informieren kann[^2].
+- **17. Dezember 2019**: Das Parlament verabschiedete in dritter Lesung eine Änderung, die „schwere Verbrechen mit hoher Rückfallquote, Straftaten gegen die körperliche Selbstbestimmung oder die sexuelle Selbstbestimmung sowie erschwerter Betrug“ als Gegenstand der präventiven Freiheitsentziehung festlegte. Sexuelle Belästigung wurde damit zum ersten Mal offiziell aufgenommen; die geänderte Fassung wurde am 15. Januar 2020 veröffentlicht [^7].
+- **17. April 2026**: Erneut wurde in dritter Lesung eine Änderung verabschiedet. Im Kontext der Reformen des „Gesetzes zur Prävention sexueller Ausbeutung von Kindern und Jugendlichen“ sowie des „Gesetzes zur Prävention der Gefahren durch Betrugskriminalität“ wurden **Tötungen oder Verletzungen infolge von Trunkenheit am Steuer** sowie die **sexuelle Ausbeutung von Kindern und Jugendlichen** weiter in den Anwendungsbereich aufgenommen. Gleichzeitig wurde neu festgelegt, dass Gerichte die zuständigen Behörden benachrichtigen können, um den Reisepass eines flüchtigen Beschuldigten zu annullieren [^2].
 
-Dieser Artikel, der ursprünglich für ein „Ultima Ratio“ reserviert war, umfasst heute eine Vielzahl von Fällen wie Fahruntüchtigkeit, sexuelle Straftaten, Betrug, Kindesmissbrauch, Entführung von Verkehrsmitteln und Drogenherstellung.
+Dieser Artikel, der ursprünglich als „außerordentliche Maßnahme“ reserviert war, deckt heute eine Vielzahl von Szenarien ab, darunter Trunkenheit am Steuer, Sexualdelikte, Betrug, sexuelle Ausbeutung von Kindern und Jugendlichen, die Entführung von Transportmitteln sowie den Handel mit und die Herstellung von Drogen.
 
 ## Warum die Änderung 2026?
 
@@ -205,32 +205,32 @@ Wenn der Gesetzgeber das System erneut erweitert – sei es zur Bekämpfung eine
 
 ## Referenzen
 
-[^1]: [Eilmeldung: Gesetzgeber verabschiedet Änderung des Strafprozessgesetzes, erweitert präventive Freiheitsentziehung um Fahruntüchtigkeit und Kindesmissbrauch](https://newtalk.tw/news/view/2026-04-17/) — Newtalk/Shin Chew Echtzeitnachrichten vom 17. April 2026, die die Änderungen des Strafprozessgesetzes und die neu aufgenommenen Straftaten bei der präventiven Freiheitsentziehung berichten.
+[^1]: [Eilmeldung: Legislativversammlung verabschiedet Änderung der Strafprozessordnung in dritter Lesung; präventive Haft wird auf Trunkenheit am Steuer, sexuellen Missbrauch von Kindern und Jugendlichen sowie ähnliche Delikte ausgeweitet](https://newtalk.tw/news/view/2026-04-17/) — Newtalk (Newstand), Eilmeldung vom 17. April 2026, berichtet über die am selben Tag von der Legislativversammlung in dritter Lesung verabschiedeten Änderungen der Strafprozessordnung und die neu aufgenommenen Straftatbestände für die präventive Haft.
 
-[^2]: [Mitteilung des Obersten Gerichtshofs bezüglich der Änderung des Strafprozessgesetzes](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Offizielle Pressemitteilung des Obersten Gerichtshofs, in der drei Hauptpunkte der Gesetzesänderung von 2026 dargelegt werden: Entzug des Reisepasses, nicht-invasive Beweiserhebung und Erweiterung der präventiven Freiheitsentziehung.
+[^2]: [Bekanntmachung des Justizministeriums zur Änderung der Strafprozessordnung](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Offizielle Pressemitteilung des Justizministeriums, die drei Schwerpunkte der Strafprozessordnungsreform 2026 erläutert: Annullierung von Pässen, nicht-invasive Beweisverfahren und die Ausweitung der präventiven Haft.
 
-[^3]: [Beschluss des 216. Sitzungsjahres des Obersten Gerichtshofs zur Erweiterung des Anwendungsbereichs der präventiven Freiheitsentziehung](https://udn.com/news/story/7314/8999410) — Nachrichtenagentur vom September 2025, die die interne Position und Begründung des Obersten Gerichtshofs bezüglich der Erweiterung der präventiven Freiheitsentziehung veröffentlicht.
+[^3]: [Beschluss der 216. Sitzung des Justizministeriums zur Ausweitung des Bereichs der präventiven Haft](https://udn.com/news/story/7314/8999410) — Bericht von United Daily News vom September 2025, der die interne Position und die legislativen Gründe des Justizministeriums zur Ausweitung der präventiven Haft darlegt.
 
-[^5]: [Änderung des Gerichtsverwaltungsgesetzes verabschiedet: Opfer können nach Urteilsfeststellung Einsicht in Beratungsergebnisse ersuchen](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Nachrichtenagentur vom 27. Juni 2025, die die beiden Mechanismen der Änderung des Gerichtsverwaltungsgesetzes (Stufenweise Live-Übertragung + Recht auf Einsichtnahme durch Opfer) und den Kampf zwischen Regierungsparteien und Opposition detailliert beschreibt.
+[^5]: [Änderung des Gerichtsorganisationsgesetzes in dritter Lesung verabschiedet; Opfer können nach Rechtskraft des Urteils Einsicht in die Beratung nehmen](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Bericht der Zentralen Nachrichtenagentur (CNA) vom 27. Juni 2025, der die zwei Mechanismen der Änderung des Gerichtsorganisationsgesetzes (gestufte Live-Übertragung von Gerichtsverhandlungen + Einsichtsrecht der Opfer in die Beratung) sowie den politischen Schlagabtausch in der Legislativversammlung detailliert beschreibt.
 
-[^6]: [Historie der Strafprozessrechtsänderungen (Nationale Rechtsdatenbank)](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Nationale Rechtsdatenbank des Ministeriums für Rechtsprechung, die die vollständige Änderungsgeschichte der präventiven Freiheitsentziehung seit ihrer Einführung am 19. Dezember 1997 enthält.
+[^6]: [Verlauf der Änderungen der Strafprozessordnung (Nationale Rechtsdatenbank)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Nationale Rechtsdatenbank des Justizministeriums, enthält die vollständigen Aufzeichnungen der Änderungen der Strafprozessordnung seit der Einführung der präventiven Haft am 19. Dezember 1997.
 
-[^7]: [Strafprozessrechtsänderung verabschiedet: Sexuelle Belästigung aufgenommen in die präventive Freiheitsentziehung](https://udn.com/news/story/6656/4232132) — Nachrichtenagentur vom 17. Dezember 2018, die den Gesetzgebungsprozess dokumentiert, bei dem sexuelle Belästigung erstmals offiziell in den Anwendungsbereich der präventiven Freiheitsentziehung aufgenommen wurde.
+[^7]: [Taiwans Strafverfahren erreichen einen neuen Meilenstein in der Umsetzung der Menschenrechte – Legislativversammlung verabschiedet Änderungen der Strafprozessordnung gemäß den beiden UN-Pakten in dritter Lesung](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Pressemitteilung des Justizministeriums vom 17. Dezember 2019: Die Legislativversammlung verabschiedete am selben Tag die Änderung der Strafprozessordnung, die schwere Straftaten mit hoher Rückfallquote, Straftaten gegen die körperliche Selbstbestimmung oder sexuelle Selbstbestimmung sowie erschwerter Betrug als Gegenstand der präventiven Haft (Artikel 101-1) festlegt. Die geänderten Bestimmungen wurden durch [Präsidentenverordnung](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) am 15. Januar 2020 bekannt gemacht.
 
-[^8]: [Die sieben Forderungen des JSC zur Reform des Haftsystems](https://udn.com/news/story/7321/9307969) — Rechtsspalte der Nachrichtenagentur, die die systematische Kritik und die Reformforderungen der Privatorganisation für Justizreform an das geltende Haftsystem zusammenfasst.
+[^8]: [Sieben Forderungen der Kommission für Justizreform zur Reform des Haftsystems](https://udn.com/news/story/7321/9307969) — Kolumne 'Legal Front' von United Daily News, die die systematische Kritik und die Reformforderungen der Foundation for Legal Aid and Human Rights an dem derzeitigen Haftsystem zusammenfasst.
 
-[^9]: [Nicht die Justiz durch Politik manipulieren: Die Haftrechtsänderung muss professionell sein](https://www.jrf.org.tw/articles/3021) — Offizielles Schreiben des JSC (August 2025), das die wissenschaftliche Grundlage und die Reformmotivation der Vorlage der MP kritisiert, bei der der Grund der „Beeinflussung“ gestrichen wurde.
+[^9]: [Keine Instrumentalisierung der Justiz für politische Zwecke; die Reform des Haftrechts sollte zur Fachkompetenz zurückkehren](https://www.jrf.org.tw/articles/3021) — Offizieller Gastbeitrag der Foundation for Legal Aid and Human Rights (August 2025), der die theoretische Grundlage und die Motivlage des Antrags der Fraktion der Taiwan People's Party zur Streichung des Grundes der „Verschwörung“ kritisiert.
 
-[^10]: [Ministerium für Rechtsprechung lehnt Streichung des Begriffs der Beeinflussung ab](https://news.pts.org.tw/article/766719) — Nachrichtenagentur vom August 2025, die die offizielle Antwort und Argumentation des Ministeriums für Rechtsprechung auf die Vorlage der MP veröffentlicht.
+[^10]: [Justizministerium spricht sich gegen die Streichung des Haftgrundes 'Verschwörung' aus](https://news.pts.org.tw/article/766719) — Bericht von PTS News vom August 2025, der die offizielle Reaktion und Argumentation des Justizministeriums auf den Vorschlag der Fraktion der Taiwan People's Party wiedergibt.
 
-[^11]: [Statistiken zu Kindesmissbrauchsfällen und Präventionsmaßnahmen](https://www.mohw.gov.tw/cp-16-73177-1.html) — Pressemitteilung des Gesundheitsministeriums, die die Statistiken von 2019 bis 2023 zu Kindesmissbrauchsfällen und den Reformkontext der „Vier Gesetze zur Verhütung sexueller Gewalt“ enthält.
+[^11]: [Statistiken zu Fällen von sexuellem Missbrauch von Kindern und Jugendlichen sowie Präventionsmaßnahmen](https://www.mohw.gov.tw/cp-16-73177-1.html) — Pressemitteilung des Ministeriums für Gesundheit und Soziales, enthält statistische Daten zu Fällen von sexuellem Missbrauch von Kindern und Jugendlichen im Zeitraum 2019–2023 sowie den Kontext der Gesetzesänderungen der „Vier Gesetze zur Prävention sexualisierter Gewalt“.
 
-[^12]: [Vereinigung zum Schutz von Kriminalitätsopfern](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Wikipedia-Eintrag, der die Geschichte der Organisation seit ihrer Gründung im Jahr 1999, das Ausmaß der Fälle und den Reformprozess von 2023 zusammenfasst.
+[^12]: [Vereinigung zum Schutz von Kriminalitätsopfern](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Wikipedia-Eintrag, der die Organisationsgeschichte seit der Gründung 1999, das Ausmaß der Fälle und den Prozess der Gesetzesreform im Jahr 2023 zusammenfasst.
 
-[^13]: [Japans „Geiselrecht“ verletzt Rechte](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Bericht von Human Rights Watch vom Mai 2023, der die langjährige Praxis der vorgerichtlichen Inhaftierung in Japan als Verstoß gegen internationale Menschenrechtsstandards kritisiert.
+[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Bericht von Human Rights Watch vom Mai 2023, der die langfristige Praxis der Inhaftierung im japanischen „Haftsystem“ als Verstoß gegen internationale Menschenrechtsstandards kritisiert.
 
-[^14]: [Vom Bürgschaftssystem zur Risikobewertung: Die Reform der präventiven Freiheitsentziehung in den USA](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Wissenschaftliche Arbeit aus dem Datenbank-Archiv, die das US-Gesetz zur Bürgschaftsreform von 1984 und die Reform des Risikobewertungsinstruments in New York von 2019 systematisch vergleicht.
+[^14]: [Vom Kautionssystem zur Risikobewertung: Reformen der Untersuchungshaft in den USA](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Akademische Arbeit aus der Airiti Library, die das US-Bail Reform Act von 1984 systematisch mit der Reform der Risikobewertungsinstrumente im Bundesstaat New York aus dem Jahr 2019 vergleicht.
 
-[^15]: [Das System der Ersatzmaßnahmen für die Freiheitsentziehung gemäß Artikel 116 des deutschen Strafprozessgesetzes](http://www.criminalprocedurelaw.cn/zh/node/4847) — Chinesische Rechtsdatenbank, die die dreistufige Klassifizierung und die Praxis der Ersatzmaßnahmen bei der präventiven Freiheitsentziehung in Deutschland analysiert.
+[^15]: [Das System der Haftalternativen gemäß § 116 der deutschen Strafprozessordnung](http://www.criminalprocedurelaw.cn/zh/node/4847) — Chinesische Datenbank für strafprozessrechtliche Studien, analysiert die dreistufige Klassifizierung der präventiven Haft in Deutschland und die Praxis der Haftalternativen.
 
-[^16]: [Zusammenfassung der Beschlüsse des Nationalen Gipfeltreffens zur Justizreform 2017](https://www.president.gov.tw/Page/341) — Offizielle Dokumentation des Präsidentenamtes, die die Dutzenden von Beschlüssen vom Nationalen Gipfeltreffen im August 2017 und deren Umsetzung enthält.
+[^16]: [Zusammenfassung der Beschlüsse der Nationalen Konferenz zur Justizreform 2017](https://www.president.gov.tw/Page/341) — Offizielle Unterlagen des Präsidialamtes, enthalten die Inhalte dutzender Beschlüsse der Nationalen Konferenz zur Justizreform vom August 2017 sowie deren anschließende Umsetzung.

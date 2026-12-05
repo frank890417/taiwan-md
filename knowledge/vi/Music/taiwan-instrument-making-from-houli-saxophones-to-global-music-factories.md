@@ -1,19 +1,19 @@
 ---
-title: 'Ngành sản xuất nhạc cụ Đài Loan: Những bàn tay Đài Loan đã đi qua trong âm nhạc thế giới'
-description: 'Cuối những năm 1940, Trương Liên Xương, một người đóng khung tranh ở Hậu Lý, đã tháo một cây kèn saxophone Nhật Bản bị cháy đen bên cạnh đám cháy và hàn ra chiếc nhạc cụ đồng đầu tiên của Đài Loan; sau này, bốn triệu cây đàn guitar từ Jupiter trên dây chuyền Nam Tử, và những chiếc hộp âm thanh vang lên tại cửa hàng Tiểu Đô, đều đã từng được người Đài Loan chạm vào. Ký ức về chuỗi cung ứng có khả năng tạo ra âm thanh này còn đáng lưu giữ hơn cả sự hiện diện của các anh hùng chiến đấu.'
+title: 'Ngành chế tạo nhạc cụ Đài Loan: Những bàn tay Đài Loan đã đi qua âm nhạc thế giới'
+description: 'Cuối những năm 1940, nghệ nhân dán tranh tại Hậu Lý là Trương Liên Xương tháo rời một cây saxophone Nhật Bản bị cháy đen trong đám cháy thành gần 400 linh kiện, hàn bằng bạc Longyin chế tạo ra ống đồng đầu tiên của Đài Loan. Từ cây ống đồng được nhặt về này, Hậu Lý phát triển thành cụm chế tạo nhạc cụ khoảng 30 nhà máy; Jupiter tại Quá Linh, Trung Lịch tiến vào đội nhạc trường học Mỹ; ghi-ta Yamaha tại khu chế xuất Nam Ký đã xuất khẩu ra hơn 70 quốc gia; động cơ hộp nhạc Hiệp Anh tại Vù Phong cho đến nay vẫn reo reo trong các cửa hàng tại Otaru. Ký ức về chuỗi cung ứng biết nói này xứng đáng được lưu giữ hơn bất kỳ con số thị phần đơn lẻ nào.'
 date: 2026-07-17
 category: 'Music'
 tags:
   [
-    'sản xuất nhạc cụ',
+    'chế tạo nhạc cụ',
     'saxophone Hậu Lý',
-    'guitar',
+    'ghi-ta',
     'hộp nhạc',
-    'Công học xã',
+    'Công Học Xã',
     'Jupiter',
-    'sản xuất chính xác',
+    'chế tạo chính xác',
     'Đài Trung',
-    'Cao Khẩu',
+    'Cao Hùng',
   ]
 subcategory: '樂器與製造'
 author: 'Taiwan.md'
@@ -33,10 +33,10 @@ relatedDiary: ['2026-07-17-221115-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣樂器製造.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:5ffbb5b925e1997f'
 sourceBodyHash: 'sha256:cda00c8983ea5b23'
-translatedAt: '2026-09-22T15:37:34.255765+00:00'
+translatedAt: '2026-12-05T03:54:21.578179+00:00'
 ---
 
 # Ngành sản xuất nhạc cụ Đài Loan: Những bàn tay Đài Loan đi qua trong bản giao hưởng thế giới

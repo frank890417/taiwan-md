@@ -1,10 +1,10 @@
 ---
-title: "Blue Pigeon: Trazendo a distância de 'The White Coat Diaries' para frente das câmeras"
-description: 'Médico pediatra formado pela Faculdade de Medicina da Universidade Nacional Taiwan, atualmente atua como médico assistente na unidade de Beitou do Apple Tree. Desde 2017, gerencia o canal "O Mundo Médico de Blue Pigeon", evoluindo de conhecimentos técnicos para análises de dramas médicos e comentários sobre atualidades; durante a pandemia, entrou no debate público com vídeos explicativos sobre vacinas. Com o lema de "explicar a medicina de uma forma que o público entenda", ele utiliza o YouTube para análise de filmes e séries, o Podcast para discutir notícias médicas e o blog Fanggezi para textos longos, além de publicar livros e ministrar palestras, mantendo sempre uma linha ética entre profissionalismo, entretenimento e parcerias comerciais.'
+title: 'Cang Lan Ge: Trazendo a distância do jaleco branco para frente das câmeras'
+description: 'Médico pediatra graduado pela Faculdade de Medicina da Universidade Nacional Taiwan, atualmente médico assistente na Unidade de Beitou do Apple Tree. Desde 2017, gerencia o canal "Cang Lan Ge''s Medical World". Ele evoluiu de vídeos de conhecimento técnico para análises de dramas médicos e comentários sobre atualidades; durante a pandemia, entrou no debate público com explicações sobre vacinas, mantendo o princípio de "explicar a medicina de uma forma que o público entenda". Utiliza o YouTube para análise de filmes e séries, Podcasts para discutir notícias médicas e o blog Fanggezzi para textos longos, além de publicar livros e ministrar palestras, mantendo sempre um limite justo entre profissionalismo, entretenimento e parcerias comerciais.'
 date: 2026-08-16
 category: 'People'
 tags:
-  ['Blue Pigeon', 'Wu Qi-ying', 'Divulgação Médica', 'YouTube', 'Saúde Pública']
+  ['Cang Lan Ge', 'Wu Qi-ying', 'Divulgação Médica', 'YouTube', 'Saúde Pública']
 subcategory: '醫療與公共溝通'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T03:38:40.213928+00:00'
+translatedAt: '2026-12-05T04:40:23.518423+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

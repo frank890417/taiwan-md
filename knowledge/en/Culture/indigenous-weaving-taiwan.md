@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan Indigenous Weaving Culture: Weaving Family Memory Back onto the Body'
-description: 'From Atayal ramie and Saisiyat century-old garments to Paiwan interlocking-weave techniques, this article explores how Taiwan Indigenous weaving connects women’s lives, family patterns, ethnic identity, ritual order, and contemporary cultural revitalization, while also examining the responsibilities and limitations of museum collections, tribal transmission, and cultural heritage systems in preserving traditional crafts.'
+title: 'Taiwan Indigenous Weaving Culture: Weaving Family Memories Back onto the Body'
+description: "For the Atayal people, every step of working with ramie—from planting and stripping to spinning thread and dyeing—requires time and memory. To prepare for the Basdta Festival, Saisiyat weavers in Miaoli spent three years relearning interrupted techniques and recreating ten pieces of traditional clothing by referencing long gowns collected in museums nearly a century ago. The Puyuma people use tapestry weaving and diamond patterns to express social hierarchy, with their craft being registered as Taitung County's traditional craft in 2024. From the female life cycle and gaga norms to museum collections and tribal transmission, how these fabrics are preserved and who decides how they are passed down remains a continuous question."
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Indigenous peoples',
-    'weaving',
-    'traditional crafts',
-    'clothing',
-    'cultural revitalization',
+    'Indigenous Peoples',
+    'Weaving',
+    'Traditional Craft',
+    'Clothing',
+    'Cultural Revitalization',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '原住民族織布的族名、語詞、禁忌與技法具有部落和家族差異。本文依各來源的族群、地點、訪談年份與出版脈絡敘述，不把不同族群的織紋、工具與儀式混成一套全台灣原住民族共同規則。'
   whos_pushing_back: '反對把織布浪漫化成女性天生的美德，也反對只用商品銷售、展覽件數或技藝認證衡量傳承。真正需要追問的是，誰可以學、誰可以記錄、哪些知識應被公開，以及部落如何決定傳統在當代生活中的位置。'
 translatedFrom: 'Culture/原住民織布.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:e56ce4cd86cc45fe'
 sourceBodyHash: 'sha256:0221e0902ecca787'
-translatedAt: '2026-11-20T08:01:57.470604+00:00'
+translatedAt: '2026-12-05T04:56:47.585048+00:00'
 ---
 
 > **30-Second Overview:** Taiwan Indigenous weaving is not about adding a pretty pattern to a piece of cloth; it is about weaving materials, the body, family, and local order into daily life. For the Atayal, ramie is a crucial material, and every step—from planting, stripping, and scraping the fiber, to spinning, dyeing, and warping—requires time and memory. Saisiyat weavers spent three years relearning a technique that had been interrupted to analyze garments collected by museums nearly a century ago, ensuring their families could wear the proper attire for the Pasta’i (Bashadai) ritual. Paiwan weaving displays ethnic aesthetics and social relationships through interlocking weave techniques, diamond patterns, and the hierarchical order of clothing. These stories collectively indicate that weaving is not just a craft, but also a language, a kinship system, a gendered practice, a ritual order, and land-based knowledge. Today’s revitalization is not merely about making ancient-looking clothes; it is about allowing tribes to decide which knowledge can be transmitted, how it is transmitted, and to whom.
