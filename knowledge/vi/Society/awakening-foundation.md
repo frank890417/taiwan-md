@@ -1,6 +1,6 @@
 ---
-title: 'Tri Thức Phụ Nữ: Một Tạp Chí Đã Đưa "Việc Nhà" Vào Phạm Vi Pháp Lý'
-description: 'Trong thời kỳ giới nghiêm năm 1982, Lý Nguyên Trinh (李元貞), Tào Ái Lan (曹愛蘭), Trịnh Chí Tuệ (鄭至慧) và những người khác đã sáng lập một tạp chí bàn về quấy rối tình dục, chăm sóc trẻ em và pháp luật. Sau này, 《Tri Thức Phụ Nữ》 đã tiến ra đường phố, tham gia vận động hành lang để thúc đẩy giáo dục bình đẳng giới và phòng chống bạo lực gia đình; sự đối lập mà nó để lại là phong trào phụ nữ ban đầu né tránh khu vực chính trị bằng "tạp chí", cuối cùng buộc phải đối mặt trực diện với những khác biệt trong hệ thống.'
+title: 'Phụ Nữ Tân Tri: Một cuốn tạp chí đã đưa "việc nhà" vào luật pháp như thế nào'
+description: 'Vào thời kỳ thiết quân luật năm 1982, Lý Nguyên Trân, Tào Ái Lan, Trịnh Chí Tuệ và những người khác đã thành lập Nhà xuất bản Tạp chí Phụ Nữ Tân Tri. Ấn phẩm hàng tháng này có các chuyên mục pháp luật và thư gửi độc giả, bắt đầu từ việc thảo luận về quấy rối tình dục tại nơi làm việc và khó khăn trong việc chăm sóc trẻ của các bà nội trợ. Ngày 10 tháng 1 năm 1987, tạp chí đã cùng các tổ chức khác khởi xướng cuộc đại diễu hành tại phố Hoa Tây; vào tháng 11 cùng năm, tổ chức được cải tổ thành quỹ tài chính và bắt đầu đào tạo tình nguyện viên tư vấn pháp luật từ năm 1994. Năm 2004, thông qua việc lập liên minh với các tổ chức dân sự để vận động hành lang, Luật Giáo dục Bình đẳng Giới đã được thông qua tại kỳ đọc lần thứ ba vào ngày 4 tháng 6. Trong khi đó, sự kiện công khai mại dâm năm 1997 đã làm lộ rõ những bất đồng trong nội bộ phong trào phụ nữ về vấn đề lao động tình dục, giai cấp và chiến lược cải cách.'
 date: 2026-08-16
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Phong trào phụ nữ',
     'Chủ nghĩa nữ quyền',
     'Bình đẳng giới',
-    'Tri Thức Phụ Nữ',
+    'Phụ Nữ Tân Tri',
     'Phong trào xã hội',
   ]
 subcategory: '人權與平等'
@@ -19,13 +19,13 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/婦女新知.md'
-sourceCommitSha: '6b051e31b'
-sourceContentHash: 'sha256:32dfc005e4785017'
-sourceBodyHash: 'sha256:fc834459f5ff6d06'
-translatedAt: '2026-09-14T14:50:01+08:00'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:b4d65d3b7386f104'
+sourceBodyHash: 'sha256:3588c948bde865fe'
+translatedAt: '2026-12-05T23:45:03.894876+00:00'
 ---
 
-> **Tóm tắt 30 giây:** Năm 1982, khi Đài Loan vẫn đang trong thời kỳ giới nghiêm, Lý Nguyên Trinh (李元貞), Tào Ái Lan (曹愛蘭), và Trịnh Chí Tuệ (鄭至慧) đã sáng lập tạp chí hàng tháng 《Tri Thức Phụ Nữ》. Họ không viết chủ nghĩa nữ quyền thành khẩu hiệu, mà bắt đầu từ các bài báo về cơ thể phụ nữ trong quảng cáo, quấy rối tình dục nơi công sở, khó khăn chăm sóc trẻ em của nội trợ và chuyên mục pháp luật, biến "chuyện xảy ra trong nhà tôi" thành vấn đề công cộng có thể thảo luận. Sau khi tái cấu trúc thành một quỹ vào năm 1987, con đường bắt đầu từ trang giấy này đã vươn ra đường phố, Quốc hội và trường học; nhưng nó cũng bộc lộ sự khác biệt nội bộ của phong trào phụ nữ về giai cấp, công việc tình dục và chiến lược cải cách trong vụ án mại dâm hợp pháp năm 1997.
+> **Tóm tắt trong 30 giây:** Năm 1982, khi Đài Loan vẫn còn trong thời kỳ thiết quân luật, Lý Nguyên Trinh (Li Yuanzhen), Tào Ái Lan (Cao Ailan), Trịnh Chí Tuệ (Zheng Zhihui) cùng các cộng sự đã sáng lập tạp chí nguyệt san 《Tri Thức Phụ Nữ》 (Awakening). Thay vì biến chủ nghĩa nữ quyền thành những khẩu hiệu sáo rỗng, họ bắt đầu từ việc phân tích hình ảnh cơ thể phụ nữ trong quảng cáo, vấn đề quấy rối tình dục tại nơi làm việc, khó khăn về chăm sóc trẻ của các bà nội trợ cho đến các chuyên mục pháp luật, từ đó biến "những chuyện xảy ra trong gia đình" trở thành những vấn đề công cộng có thể thảo luận. Sau khi cải tổ thành quỹ vào năm 1987, con đường khởi nguồn từ mặt báo này đã lan tỏa ra đường phố, đến với Lập pháp viện và các trường học; tuy nhiên, sự kiện mại dâm công khai năm 1997 cũng đã bộc lộ những bất đồng nội bộ trong phong trào phụ nữ về vấn đề giai cấp, lao động tình dục và chiến lược cải cách.
 
 ## Bắt đầu từ một tạp chí không giống ấn phẩm chính trị
 
@@ -45,23 +45,23 @@ Vì vậy, _Tri Thức Phụ Nữ_ đã tách sự bất bình đẳng giới tr
 
 Đây là một chủ nghĩa nữ quyền rất thực tế. Nó không yêu cầu người đọc chấp nhận cùng một lý thuyết trước, mà trước hết khiến độc giả nhận ra: "Hóa ra đây không chỉ mình tôi gặp." Khi sự xấu hổ của một cá nhân trở thành kinh nghiệm mà cả một nhóm có thể thảo luận, vấn đề mới có cơ hội rời khỏi phòng riêng và đi vào tổ chức và hệ thống.
 
-## Sau khi dỡ bỏ giới nghiêm, trang giấy bắt đầu vươn ra đường phố
+## Sau khi giải tỏa thiết quân luật, những con đường bắt đầu mọc lên từ mặt giấy
 
-Ngày 10 tháng 1 năm 1987, _Tri Thức Phụ Nữ_ đã hợp tác với Dự án Cầu Vồng (彩虹專案), Hiệp hội Nhân quyền Đài Loan và các nhóm bản địa để tổ chức cuộc tuần hành lớn ở khu Hoa Tây phản đối buôn người và quan tâm đến trẻ em gái bị bóc lột. Sau khi dỡ bỏ giới nghiêm trong năm đó, nhà xuất bản đã tái cấu trúc thành Quỹ _Tri Thức Phụ Nữ_ vào tháng 11. Ngày 10 tháng 1 năm sau, _Tri Thức Phụ Nữ_, Dự án Cầu Vồng và các nhóm hỗ trợ phụ nữ lại tổ chức cuộc tuần hành giải cứu trẻ em gái bị bóc lột. Đây là bước ngoặt từ "thực hiện phong trào phụ nữ dưới danh nghĩa tạp chí" sang đường phố công khai, buộc giới truyền thông phải xử lý một cách tích cực những vấn đề mà các nhóm phụ nữ đưa ra.[^2]
+Ngày 10 tháng 1 năm 1987, dự án Tân Tri (Xinzhi) và Thái Hồng (Caihong), cùng với Hiệp hội Nhân quyền Đài Loan và các nhóm dân tộc thiểu số đã hợp tác tổ chức cuộc tuần hành lớn tại phố Hoa Tây nhằm phản đối nạn buôn người và quan tâm đến những trẻ em mại dâm. Cùng năm đó, sau khi lệnh thiết quân luật được bãi bỏ, tòa soạn tạp chí đã cải tổ thành Quỹ Tri Thức Phụ Nữ vào tháng 11. Ngày 10 tháng 1 năm sau, các nhóm như Tân Tri, Thái Hồng và Phụ Viện (Fuyuan) lại chủ trì cuộc tuần hành lớn giải cứu trẻ em mại dâm. Đây là bước ngoặt chuyển mình từ việc "dùng danh nghĩa tạp chí để thực hiện các hoạt động phong trào phụ nữ" sang việc công khai xuống đường, đồng thời buộc truyền thông phải đối mặt trực diện với những vấn đề mà các nhóm phụ nữ đặt ra. [^2]
 
-Việc tái cấu trúc không chỉ đơn thuần là thay đổi tên tổ chức. Hồ sơ chính thức ghi lại rằng _Tri Thức Phụ Nữ_ đã đào tạo tình nguyện viên tư vấn pháp luật cho phụ nữ từ năm 1994, cung cấp dịch vụ tư vấn qua điện thoại về hôn nhân và gia đình, với hơn hai nghìn lượt phục vụ mỗi năm. Nó cũng dần chuyển từ xuất bản và giáo dục sang vận động lập pháp, giám sát chính sách và dịch vụ công.[^4]
+Việc cải tổ không chỉ đơn thuần là thay đổi tên gọi tổ chức. Theo hồ sơ lịch sử chính thức, từ năm 1994, Tân Tri đã bắt đầu đào tạo các tình nguyện viên tư vấn pháp luật cho phụ nữ, cung cấp dịch vụ tư vấn pháp lý qua điện thoại về hôn nhân và gia đình với hơn hai nghìn lượt phục vụ mỗi năm. Tổ chức này cũng dần chuyển mình từ xuất bản và giáo dục sang vận động lập pháp, giám sát chính sách và dịch vụ công cộng. [^4]
 
-Nhà nghiên cứu người Anh Elizabeth Frost đã so sánh _Tri Thức Phụ Nữ_ với Liên minh Nội trợ: bên trước thường thực hiện vận động chính sách và vận động xuyên đảng nhiều hơn, còn bên sau lại thiên về thúc đẩy hành động môi trường từ cộng đồng và đời sống gia đình. Sự so sánh này nhắc nhở chúng ta rằng phong trào phụ nữ không chỉ có một mô hình quần chúng "chính xác". Vận động hệ thống và huy động hàng ngày là hai kỹ thuật chính trị khác nhau nhưng có thể hỗ trợ lẫn nhau.[^5]
+Nhà nghiên cứu tiếng Anh Elizabeth Frost đã đặt Quỹ Tri Thức Phụ Nữ cạnh Liên minh Nội trợ (Chufu) để so sánh: nhóm trước thường áp dụng các biện pháp vận động chính sách và vận động hành lang xuyên đảng phái, trong khi nhóm sau thiên về thúc đẩy các hành động môi trường từ đời sống cộng đồng và gia đình. Sự so sánh này nhắc nhở chúng ta rằng phong trào phụ nữ không chỉ có một mô hình quần chúng "đúng đắn" duy nhất. Vận động thể chế và huy động thường nhật là hai kỹ thuật chính trị khác nhau nhưng có thể hỗ trợ lẫn nhau. [^5]
 
-Sau khi dỡ bỏ giới nghiêm, các vấn đề của _Tri Thức Phụ Nữ_ cũng không dừng lại ở hôn nhân dị tính và vai trò làm mẹ. Bảo tàng Lịch sử Quốc gia Đài Loan ghi nhận rằng tạp chí sau này đã xử lý phong trào phụ nữ đồng tính, quyền tự chủ tình dục và việc phi tội đối với công việc tình dục. Các vấn đề hiện tại của quỹ bao gồm quyền lợi bạn đời, bình đẳng hôn nhân, tự chủ cơ thể và công việc tình dục. Những vấn đề này không cần phải được ghép thành một đường thẳng không gián đoạn, nhưng có thể thấy ranh giới của "bình đẳng giới" liên tục được chất vấn.[^1] [^4]
+Sau khi giải tỏa thiết quân luật, các chủ đề của Quỹ Tri Thức Phụ Nữ cũng không dừng lại ở hôn nhân dị tính và thiên chức làm mẹ. Bảo tàng Lịch sử Quốc gia Đài Loan ghi nhận rằng tạp chí sau đó đã xử lý các vấn đề về phong trào phụ nữ đồng giới, quyền tự chủ tình dục và phi hình sự hóa lao động tình dục. Các vấn đề hiện tại của Quỹ bao gồm quyền lợi bạn đời, bình đẳng hôn nhân, quyền tự chủ thân thể và lao động tình dục. Những vấn đề này không nhất thiết phải được nối thành một đường thẳng không có đứt gãy, nhưng có thể thấy rằng ranh giới của "bình đẳng giới" liên tục được đặt ra để truy vấn lại. [^1] [^4]
 
-Hình ảnh cuộc tuần hành đồng tính Đài Loan năm 2005 là một lát cắt cụ thể về sự hiện diện của Quỹ _Tri Thức Phụ Nữ_ trong không gian công cộng. Bức ảnh không chứng minh rằng bất kỳ luật nào được một tổ chức duy nhất thúc đẩy, cũng không thể truy ngược lại bối cảnh sáng lập năm 1982. Nó chỉ chứng minh rằng sau khi bước vào thế kỷ 21, _Tri Thức Phụ Nữ_ vẫn đưa các vấn đề giới và xu hướng tính dục ra đường phố, để biểu tượng tổ chức và yêu cầu được nhìn thấy.[^10]
+Hình ảnh từ Tuần hành Tự hào Đài Loan năm 2005 đã để lại một lát cắt cụ thể về sự hiện diện của Quỹ Tri Thức Phụ Nữ trong không gian công cộng. Những bức ảnh này không thể chứng minh một đạo luật cụ thể nào được thúc đẩy bởi duy nhất một tổ chức, cũng không thể dùng để truy ngược về thời điểm thành lập năm 1982. Điều chúng có thể chứng minh là khi bước vào thế kỷ XXI, Tri Thức Phụ Nữ vẫn tiếp tục đưa các vấn đề giới tính và xu hướng tính dục ra đường phố, để biểu tượng của tổ chức và những yêu sách được nhìn thấy cùng một lúc. [^10]
 
-![Biểu tượng Quỹ Tri Thức Phụ Nữ trong cuộc tuần hành đồng tính Đài Loan năm 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
+![Biểu tượng của Quỹ Tri Thức Phụ Nữ trong Tuần hành Tự hào Đài Loan 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
 
-_Hình ảnh: Biểu tượng Quỹ Tri Thức Phụ Nữ trong cuộc tuần hành đồng tính Đài Loan năm 2005; Nhiếp ảnh: Atinncnu; Ngày 15 tháng 10 năm 2005; Wikimedia Commons; Miền công cộng. Hình ảnh chỉ được nhúng bằng URL nhiệt, không tải xuống hoặc lưu trữ lại.[^10]_
+_Ảnh: Biểu tượng của Quỹ Tri Thức Phụ Nữ trong Tuần hành Tự hào Đài Loan 2005; Nhiếp ảnh: Atinncnu; Ngày 15 tháng 10 năm 2005; Wikimedia Commons; Phạm công cộng. Hình ảnh chỉ được nhúng qua liên kết trực tiếp, không tải xuống hoặc lưu trữ lại. [^10]_
 
-📝 Ghi chú của người biên tập: **Một cuộc tuần hành sẽ không tự trở thành luật. Nhưng nếu kinh nghiệm con người chưa được tổ chức, thì pháp luật cũng khó biết phải bảo vệ ai.**
+📝 Ghi chú của giám tuyển: **Một cuộc tuần hành sẽ không tự động trở thành luật pháp. Nhưng nếu không tổ chức những kinh nghiệm của con người lại trước tiên, thì luật pháp cũng rất khó biết được cần phải bảo vệ ai.**
 
 ## Luật phòng chống bạo lực gia đình: Khi pháp luật lần đầu bước vào nhà
 
@@ -132,22 +132,22 @@ Nhưng con đường này không có một điểm kết thúc sạch sẽ. Từ
 
 ## Tài liệu tham khảo
 
-[^1]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Dưới danh nghĩa tạp chí, thực hiện phong trào phụ nữ—《Tri Thức Phụ Nữ》 (Awakening) (1982–)](https://women.nmth.gov.tw/?p=2127) — Được Bảo tàng Lịch sử Quốc gia Đài Loan tổng hợp về bối cảnh sáng lập _Tri Thức Phụ Nữ_, các vấn đề trong thời kỳ giới nghiêm, tương tác độc giả, hoạt động đường phố và sự khác biệt về đường lối sau khi dỡ bỏ giới nghiêm.
+[^1]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Nhân danh tạp chí, thực thi phong trào phụ nữ — 《Awakening》 (Phụ nữ Tân tri) (1982–)](https://women.nmth.gov.tw/?p=2127) — Tổng hợp bởi Bảo tàng Lịch sử Quốc gia Đài Loan về bối cảnh sáng lập tạp chí 《Awakening》, các vấn đề trong thời kỳ thiết quân luật, sự tương tác với độc giả, các hoạt động đường phố và sự phân hóa lộ trình sau khi dỡ bỏ thiết quân luật.
 
-[^2]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Tiếng nói tiên phong dẫn dắt xu hướng phụ nữ—Quỹ Tri Thức Phụ Nữ (1982–)](https://women.nmth.gov.tw/?p=2115) — Được trang web tư liệu lịch sử phụ nữ của bảo tàng tổng hợp về các thành viên sáng lập, cuộc tuần hành năm 1987 và sự tái cấu trúc, các điểm cải cách pháp luật và sự khác biệt tổ chức trong vụ án mại dâm hợp pháp năm 1997.
+[^2]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Tiếng vang dẫn dắt làn sóng phong trào phụ nữ — Quỹ Awakening (1982–)](https://women.nmth.gov.tw/?p=2115) — Được tổng hợp từ trang web tư liệu lịch sử phụ nữ của Bảo tàng, bao gồm các thành viên sáng lập, cuộc tuần hành và cải tổ năm 1987, các cột mốc cải cách pháp luật và sự phân hóa tổ chức trong sự kiện công nhân mại dâm năm 1997.
 
-[^3]: [Hệ thống giá trị luận văn thạc sĩ Thư viện Quốc gia: Nghiên cứu về việc tạp chí _Tri Thức Phụ Nữ_ thúc đẩy các vấn đề quyền phụ nữ trong những năm 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Lưu trữ mục và tóm tắt luận văn thạc sĩ năm 2019, phân tích sự phát triển của phong trào phụ nữ thông qua mối liên hệ giữa tạp chí, tự nhận thức của phụ nữ, phong trào xã hội và cải cách pháp luật.
+[^3]: [Hệ thống gia tăng giá trị tri thức luận văn Thạc sĩ/Tiến sĩ của Thư viện Quốc gia: Nghiên cứu về việc tạp chí 《Awakening》 thúc đẩy các vấn đề quyền phụ nữ trong thập niên 1980-1990](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Bao gồm danh mục và tóm tắt luận văn thạc sĩ năm 2019, phân tích sự phát triển của phong trào phụ nữ thông qua mối liên hệ giữa tạp chí, sự tự thức tỉnh của phụ nữ, các phong trào xã hội và cải cách pháp luật.
 
-[^4]: [Quỹ Tri Thức Phụ Nữ: Giới thiệu](https://www.awakening.org.tw/about) — Mô tả lịch sử chính thức và công việc hiện tại của quỹ, bao gồm sự thành lập năm 1982, tái cấu trúc năm 1987, dịch vụ tư vấn pháp lý và các vấn đề được thúc đẩy trong những năm gần đây.
+[^4]: [Quỹ Awakening: Giới thiệu chung](https://www.awakening.org.tw/about) — Giới thiệu về quá trình hình thành chính thức và các hoạt động hiện tại của Quỹ, bao gồm việc thành lập năm 1982, cải tổ năm 1987, dịch vụ tư vấn pháp lý, vận động chính sách và các vấn đề thúc đẩy trong những năm gần đây.
 
-[^5]: [Taiwan Insight: Những lịch sử rối rắm của phong trào phụ nữ Đài Loan](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Bài nghiên cứu tiếng Anh so sánh nguồn gốc tổ chức, chiến lược vận động, huy động cơ sở, thành quả pháp lý và sự chỉ trích về tính tinh hoa của _Tri Thức Phụ Nữ_ với Liên minh Nội trợ.
+[^5]: [Taiwan Insight: Những lịch sử đan xen của phong trào phụ nữ Đài Loan](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — Bài nghiên cứu tiếng Anh so sánh nguồn gốc tổ chức, chiến lược vận động hành lang, huy động cơ sở, thành quả pháp lý và những phê bình về sự tinh hoa hóa giữa Quỹ Awakening và Liên minh các bà nội trợ.
 
-[^6]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Pháp luật bước vào nhà, phá vỡ ranh giới công/tư—Luật Phòng chống Bạo lực Gia đình](https://women.nmth.gov.tw/?p=2149) — Tổng hợp vụ án Đặng Như Văn năm 1993, Luật phòng chống bạo lực gia đình năm 1998, hệ thống lệnh bảo vệ và sự tham gia của các nhóm phụ nữ, đồng thời giải thích những hạn chế của việc pháp luật can thiệp vào gia đình.
+[^6]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Pháp luật vào tận cửa nhà, phá vỡ ranh giới công/tư — Luật Phòng chống Bạo lực Gia đình](https://women.nmth.gov.tw/?p=2149) — Tổng hợp về vụ án Đặng Như Văn năm 1993, Luật Bạo lực Gia đình năm 1998, chế độ lệnh bảo vệ và sự tham gia của các nhóm phụ nữ, đồng thời giải thích những hạn chế khi pháp luật can thiệp vào gia đình.
 
-[^7]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Thúc đẩy giáo dục bình đẳng hai giới và Luật Giáo dục Bình đẳng Giới](https://women.nmth.gov.tw/?p=2144) — Tổng hợp việc xem xét sách giáo khoa năm 1988, đề xuất cải cách giáo dục năm 1995, liên minh thúc đẩy dân sự năm 2004 và quá trình thông qua Luật Giáo dục Bình đẳng Giới.
+[^7]: [Bảo tàng Lịch sử Quốc gia Đài Loan: Thúc đẩy giáo dục bình đẳng giới tính và Luật Giáo dục Bình đẳng Giới](https://women.nmth.gov.tw/?p=2144) — Tổng hợp về việc kiểm tra giáo trình năm 1988, đề xuất cải cách giáo dục năm 1995, liên minh thúc đẩy dân sự năm 2004 và quá trình thông qua Luật Giáo dục Bình đẳng Giới.
 
-[^8]: [Hệ thống quy định của Bộ Giáo dục: Luật Giáo dục Bình đẳng Giới](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Văn bản pháp luật hiện hành trong cơ sở dữ liệu của Bộ Giáo dục, cung cấp tài liệu công bố và mục đích lập pháp của Luật Giáo dục Bình đẳng Giới.
+[^8]: [Hệ thống dùng chung các quy định do Bộ Giáo dục quản lý: Luật Giáo dục Bình đẳng Giới](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — Văn bản pháp luật hiện hành từ cơ sở dữ liệu quy định của Bộ Giáo dục, cung cấp thông tin công bố về Luật Giáo dục Bình đẳng Giới và mục đích lập pháp tại Điều 1.
 
-[^9]: [Cơ sở dữ liệu tư liệu phong trào phụ nữ: Giới thiệu](https://awakening.lib.tku.edu.tw/intro.aspx) — Giới thiệu dự án lưu trữ tư liệu số với trọng tâm là Quỹ _Tri Thức Phụ Nữ_, giải thích mục đích lưu giữ các ấn phẩm 《Tri Thức Phụ Nữ》, 《Sao Động》 và hồ sơ vận động/phong trào qua các năm.
+[^9]: [Cơ sở dữ liệu tư liệu lịch sử phong trào Awakening: Giới thiệu chung](https://awakening.lib.tku.edu.tw/intro.aspx) — Giới thiệu về dự án lưu trữ tư liệu kỹ thuật số lấy Quỹ Awakening làm nòng cốt, giải thích mục đích lưu trữ các ấn phẩm 《Awakening》, 《Sāo dòng》 (Sự xao động) cùng các hồ sơ vận động và phong trào qua các năm.
 
-[^10]: [Wikimedia Commons: Quỹ Tri Thức Phụ Nữ tại Tuần hành Tự hào Đài Loan 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — Trang hình ảnh ghi nhận nhiếp ảnh gia là Atinncnu, ngày chụp là 15 tháng 10 năm 2005, và nêu rõ tác giả đã công bố tác phẩm vào miền công cộng toàn cầu.
+[^10]: [Wikimedia Commons: Quỹ Awakening tại Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — Trang hình ảnh ghi nhận người chụp là Atinncnu, ngày chụp là 15 tháng 10 năm 2005, và nêu rõ chủ sở hữu bản quyền đã phát hành tác phẩm vào phạm vi công cộng toàn thế giới (worldwide public domain).

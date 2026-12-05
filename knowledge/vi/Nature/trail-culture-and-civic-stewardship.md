@@ -1,9 +1,9 @@
 ---
-title: 'Văn hóa con đường đi bộ và bảo vệ công dân ở Đài Loan'
-description: 'Từ Hội đồng bằng lối đi bộ ngàn dặm đến nền tảng iTrail, khám phá văn hóa bảo vệ con đường đi bộ độc đáo và tinh thần khoa học công dân của Đài Loan'
+title: 'Văn hóa đường mòn Đài Loan và sự bảo vệ của công dân'
+description: 'Năm 2002, Lâm Tông Hoằng và Từ Minh Khiêm đã khởi xướng chiến dịch "Tạm biệt bậc thang đá", kêu gọi những người yêu núi gửi ảnh về các công trình phá hoại đường mòn tại nhiều nơi. Năm 2006, Hoàng Vũ Hùng, Tiểu Dã và Từ Nhân Tu khởi xướng phong trào Đường mòn ngàn dặm; đến năm 2012, hiệp hội đã đề xuất mục tiêu "Không tổn thất đường mòn tự nhiên, không gia tăng đường mòn bê tông". Đến tháng 10 năm 2026, mạng lưới bảo vệ đường mòn Đài Loan iTrail được khởi xướng vào tháng 6 năm 2024 đã tích lũy được 2.702 báo cáo. Các tình nguyện viên của hiệp hội đã khảo sát bề mặt các đường mòn ngoại ô vùng Song Bắc; kết quả công bố năm 2014 cho thấy tỷ lệ đường mòn bê tông tại thành phố Đài Bắc chiếm gần 75%, sau mười năm kiểm tra lại con số này giảm xuống còn 47%, nhưng diện tích bề mặt bê tông tại khu vực Song Bắc vẫn tăng ròng khoảng 22 km.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['Tự nhiên', 'con đường đi bộ', 'khoa học công dân', 'bảo vệ sinh thái']
+tags: ['Tự nhiên', 'Đường mòn', 'Khoa học công dân', 'Bảo tồn sinh thái']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:34:12.827688+00:00'
 ---
 
 # Văn hóa con đường đi bộ và bảo vệ công dân ở Đài Loan

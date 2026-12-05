@@ -1,27 +1,20 @@
 ---
 title: 'Thế hệ thần tượng mới của Đài Loan'
-description: 'Năm 2020, có người đã chi 1.3 tỷ để tạo ra những thần tượng tại Đài Loan. Bốn chương trình giành bốn Chuông vàng, hơn năm mươi người ra mắt — rồi tiếng nói của nhóm vô địch bắt đầu sụt giảm dốc. Phần khó nhất của ngành công nghiệp thần tượng Đài Loan từ lâu là: "làm thế nào để sống sót sau khi ra mắt".'
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Culture/台灣新偶像世代.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8258a0ced6980600'
-sourceBodyHash: 'sha256:3dda77b7510dd761'
-translatedAt: '2026-08-09T11:16:34+08:00'
+description: 'Sau khi S.H.E ra mắt vào năm 2001, Đài Loan đã trải qua suốt 19 năm không có nhóm nhạc thần tượng nào đủ tầm so sánh. Năm 2020, nhà sản xuất Chiêm Nhân Hùng (Zhan Renxiong) đã đầu tư 130 triệu New Taiwan dollar để thực hiện chương trình "Thế hệ Kim cương DD52", đưa 104 cô gái lên sân khấu tuyển chọn. Trong sáu năm sau đó, năm chương trình đã giành được bốn giải Kim Chung, với hơn 50 thần tượng ra mắt. Tuy nhiên, sức ảnh hưởng cộng đồng của nhóm quán quân G.O.F lại thấp nhất trong ba nhóm ra mắt; nhóm nam Atom Boyz cũng chứng kiến sự "sụt giảm nghiêm trọng" về mức độ nổi tiếng chỉ sau một năm ra mắt. Do Đài Loan thiếu các chương trình quảng bá âm nhạc định kỳ, các thần tượng gần như không có sân khấu cố định để đứng sau khi ra mắt.'
 date: 2026-04-23
 category: 'Culture'
 tags:
   [
     'thần tượng',
-    'chương trình tuyển chọn',
+    'tuyển chọn tài năng',
     'DD52',
-    'Nguyên tử thiếu niên',
-    'Cô gái tương lai',
-    'Vũ trụ Đội cổ vũ',
+    'Atom Boyz',
+    'Future Girls',
+    'Cosmic Angels',
     'K-POP',
-    'nhạc pop Đài Loan',
+    'nhạc Pop Đài Loan',
     'văn hóa thần tượng',
-    'Trần Nhân Hùng',
+    'Chiêm Nhân Hùng',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md'
@@ -29,233 +22,240 @@ featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
 readingTime: 13
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Culture/台灣新偶像世代.md'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:8258a0ced6980600'
+sourceBodyHash: 'sha256:3dda77b7510dd761'
+translatedAt: '2026-12-06T01:31:03+08:00'
 ---
 
-> **Tổng quan 30 giây:** Sau khi S.H.E ra mắt năm 2001, Đài Loan đã trải qua mười chín năm không có nhóm thần tượng thành công. Năm 2020, nhà sản xuất Trần Nhân Hùng đã chi 1.3 tỷ đồng Đài Loan để tạo ra chương trình tuyển chọn _《Bộ lạc kim cương DD52》_, nhằm khôi phục lại chuỗi ngành công nghiệp thần tượng Đài Loan. Trong sáu năm tiếp theo, DD52, Nguyên tử thiếu niên, Cô gái tương lai, Nguyên tử thiếu niên 2, Vũ trụ đội cổ vũ — năm chương trình, bốn giải Chuông vàng, hơn năm mươi thần tượng ra mắt, hơn mười nhóm. Nhưng tiếng nói của nhóm vô địch thường không bằng nhóm á quân, bảy nam nhóm sau một năm ra mắt bị "sụt giảm dốc về mặt độ phổ biến", và sự khó khăn về ra mắt dễ nhưng duy trì khó đã trở thành vấn đề cấu trúc sâu nhất của ngành công nghiệp thần tượng Đài Loan.
+> **Tóm tắt trong 30 giây:** Sau khi S.H.E ra mắt vào năm 2001, Đài Loan đã trải qua trọn vẹn 19 năm không có nhóm nhạc thần tượng nào thành công rực rỡ. Năm 2020, nhà sản xuất Chiêm Nhân Hùng (Zhan Renxiong) đã chi 130 triệu New Taiwan dollar để tạo ra chương trình tuyển chọn "Thế hệ Kim cương DD52", với tham vọng tái khởi động chuỗi cung ứng ngành công nghiệp thần tượng Đài Loan thông qua một chương trình duy nhất. Trong sáu năm tiếp theo, với năm chương trình bao gồm DD52, Atom Boyz, Future Girls, Atom Boyz 2 và Cosmic Angels, họ đã giành được bốn giải Kim Chung, đưa hơn 50 thần tượng ra mắt thuộc hơn mười nhóm nhạc. Tuy nhiên, sức ảnh hưởng của nhóm quán quân thường không bằng nhóm á quân; nhóm nam gồm bảy thành viên cũng chứng kiến sự "sụt giảm nghiêm trọng" về mức độ nổi tiếng chỉ sau một năm ra mắt. Khó khăn trong việc "dễ ra mắt nhưng khó duy trì" đã trở thành vấn đề cấu trúc sâu sắc nhất của ngành công nghiệp thần tượng Đài Loan.
 
-Ngày 11 tháng 9 năm 2001, Huayang International Music đã phát hành nhóm nữ ba thành viên S.H.E. Trong mười năm tiếp theo, Selina, Hebe, Ella đã bán được hơn 16 triệu bản ghi, trở thành một trong những nhóm nữ thành công nhất trong lịch sử nhạc pop Hoa ngữ[^1].
+Ngày 11 tháng 9 năm 2001, Hualayan International đã ra mắt nhóm nhạc nữ ba thành viên S.H.E. Trong mười năm tiếp theo, Selina, Hebe và Ella đã bán được hơn 16 triệu bản thu âm, trở thành một trong những nhóm nhạc nữ thành công nhất trong lịch sử nhạc Pop Hoa ngữ[^1].
 
-Rồi những nhóm thần tượng của Đài Loan bị gián đoạn.
+Sau đó, dòng chảy các nhóm nhạc thần tượng tại Đài Loan đã bị đứt đoạn.
 
-Không phải không ai thử. Ferris Wheel, Boyz II Men, Lollipop — những cái tên này đều từng tỏa sáng, nhưng không ai có thể tồn tại đủ lâu như S.H.E. Từ năm 2001 đến năm 2020, mười chín năm liên tiếp, nền âm nhạc Đài Loan không xuất hiện bất kỳ nhóm thần tượng nào có thể so sánh với S.H.E[^2]. Trong thời gian này, Hàn Quốc đã biến K-pop thành một cỗ máy xuất khẩu văn hóa toàn cầu, AKB48 của Nhật Bản đã mở rộng khắp toàn bộ Châu Á, các chương trình tuyển chọn của Trung Quốc tạo ra các nhóm giới hạn hàng loạt. Trong khi đó, Đài Loan, hòn đảo từng định nghĩa âm nhạc pop Hoa ngữ, gần như đã trắng tay trong vấn đề về nhóm thần tượng.
+Không phải là không có ai cố gắng. Fei Lun Hai (Flymen), Lollipop, Lollipop F — những cái tên này đã từng lóe sáng, nhưng không một nhóm nào trụ vững được lâu như S.H.E. Từ năm 2001 đến năm 2020, suốt 19 năm ròng rã, làng nhạc Đài Loan không còn xuất hiện thêm bất kỳ nhóm nhạc thần tượng nào có thể sánh ngang với S.H.E[^2]. Trong khoảng thời gian này, Hàn Quốc đã đẩy mạnh ngành công nghiệp K-pop thành một cỗ máy xuất khẩu văn hóa toàn cầu, hệ thống AKB48 của Nhật Bản mở rộng ra khắp châu Á, và các chương trình tuyển chọn tại Trung Quốc sản xuất hàng loạt các nhóm nhạc giới hạn. Trong khi đó, Đài Loan — hòn đảo từng định nghĩa nên dòng nhạc Pop Hoa ngữ — gần như đã bỏ trống hoàn toàn mảng nhóm nhạc thần tượng.
 
-Năm 2020, có người quyết định không chờ đợi nữa.
-
----
-
-## 1.3 tỷ đồng của sự cá cược
-
-Ngày 12 tháng 6 năm 2020, _《Bộ lạc kim cương DD52》_ được phát sóng đồng thời trên YouTube và ETtoday[^2].
-
-Quy mô của DD52 vượt xa những chương trình tuyển chọn cùng thời đại. Nhà sản xuất Trần Nhân Hùng (một trong những người tài năng nhất trong làng giải trí Đài Loan) hợp tác với Lương Đình Hào, đầu tư **1.3 tỷ đồng Đài Loan** vào ngân sách sản xuất. Con số này gấp năm đến sáu lần so với các chương trình cùng loại tại Đài Loan vào thời điểm đó. Chỉ để tạo ra bài hát gốc thôi đã tốn 18 triệu, cấu hình phần cứng gấp 2.5 lần của _《Đường dẫn sao》_[^2].
-
-104 cô gái, tuổi trung bình từ mười ba đến hai mươi lăm tuổi, được chia thành bốn nhóm: Lốc xoáy Đen (Hurricane), Trái tim lửa (Blaze Love), Hoa hồng hồng (Pink Fun), Kim cương trắng (White Diamond)[^3]. Những huấn luyện viên chính là [Dương Trinh Lân](/vi/people/rainie-yang) và Phan Vệ Bạch, với danh sách những huấn luyện viên bay bao gồm Trần Lập Nông, Cây Cà Chua, Vương Tâm Linh, [Tiêu Kính Đằng](/vi/people/jam-hsiao), Chu Hưng Triết, [Ngô Nhân Tuyên](/vi/people/waa-wei-singer), 9m88, Ngô Trác Nguyên và mười bảy nhạc sĩ khác[^3].
-
-Mười ba tập, mỗi tập hai tiếng. Đêm chung kết diễn ra vào ngày 4 tháng 9 năm 2020.
-
-Trái tim lửa 57.9 điểm, Lốc xoáy Đen 55.4 điểm. Chênh lệch 2.5 điểm[^3].
-
-Nhóm vô địch Trái tim lửa ra mắt với tên "G.O.F" (Girls On Fire). Nhóm á quân Lốc xoáy Đen sáu thành viên được ký hợp đồng bởi nhà sản xuất Felipe.Z, thành lập AOA Entertainment Lab Xing Lian Ai Ou A, ra mắt với tên "[HUR+](/vi/people/hur-plus-band)"[^4]. Nhóm Hoa hồng hồng ra mắt cùng lúc dưới tên "PINK FUN"[^3].
-
-DD52 giành được **Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 56**[^3].
-
-Nhưng câu chuyện thực sự bắt đầu sau đêm chung kết.
-
-> **📝 Ghi chú Cố vấn**
-> Trần Nhân Hùng từng nói với một nhà báo: "Nhiều bố mẹ hỗ trợ con gái mình theo đuổi ước mơ, nếu có khả năng, thì các cô gái trong nhóm còn dễ quản lý hơn các chàng trai." Câu nói này nghe có vẻ thực tế, nhưng nó cũng bộc lộ một vấn đề rất sâu sắc trong ngành công nghiệp thần tượng Đài Loan: những nhóm thần tượng ở đây thường là các tác phẩm của nhà sản xuất, chứ không phải lựa chọn của chính các thành viên.
+Năm 2020, có người quyết định không chờ đợi thêm nữa.
 
 ---
 
-## Khi tiếng nói của vô địch bắt đầu biến mất
+## Canh bạc 130 triệu New Taiwan dollar
 
-G.O.F ra mắt, tiếng nói của nhóm nhanh chóng sụt giảm. PINK FUN gặp phải những biến cố khi thành viên rời đội. Trong ba nhóm ra mắt, ngược lại là **á quân HUR** sống lâu nhất[^5].
+Ngày 12 tháng 6 năm 2020, chương trình "Thế hệ Kim cương DD52" đã được phát sóng đồng thời trên YouTube và ETtoday[^2].
 
-Dữ liệu so sánh tiếng nói mạng xã hội rất tàn nhẫn: G.O.F 517 bài, PINK FUN 621 bài, HUR 604 bài[^5]. Con số của vô địch là thấp nhất. Và sáu năm sau vào năm 2026, trong ba nhóm chỉ có HUR (bây giờ gọi là [HUR+](/vi/people/hur-plus-band)) vẫn đang phát hành album, vẫn tổ chức buổi hòa nhạc, vẫn gây quỹ để đi Hàn Quốc phát hành bài hát[^4].
+Quy mô của DD52 vượt xa các chương trình tuyển chọn cùng thời. Nhà sản xuất Chiêm Nhân Hùng (một trong những người giỏi làm chương trình nhất trong giới giải trí Đài Loan) đã hợp tác với Lương Đình Hào (Liang Tinghao), đầu tư ngân sách sản xuất lên tới **130 triệu New Taiwan dollar**. Con số này cao gấp 5 đến 6 lần so với các chương trình cùng loại tại Đài Loan vào thời điểm đó. Chỉ riêng chi phí cho các ca khúc gốc đã tiêu tốn 18 triệu, và quy mô phần cứng gấp 2,5 lần chương trình "Star Avenue"[^2].
 
-Sự đảo ngược này không phải là ngẫu nhiên. Nhà sản xuất Felipe.Z của HUR+ đã đi một con đường hoàn toàn khác với vô địch: anh ta không sao chép Hàn Quốc.
+104 cô gái, với độ tuổi trung bình từ 13 đến 25, được chia thành bốn nhóm: Hurricane (Phong Bạo Hắc Đào), Blaze Love (Liệt Diễm Chi Tâm), Pink Fun (Phấn Hồng Mai Hoa) và White Diamond (Tuyết Toản Thạch)[^3]. Các huấn luyện viên chính bao gồm [Dương Thừa Lâm](/vi/people/rainie-yang) (Rainie Yang) và Phan Vĩ Bách (Wilber Pan); dàn huấn luyện viên khách mời bao gồm 17 nghệ sĩ như Trần Lập Nông (Chen Linong), nhóm nhạc Eason (Qie Zi Dan), Vương Tâm Lăng (Cyndi Wang), [Tiêu Kính Đằng](/vi/people/jam-hsiao) (Jam Hsiao), Châu Hưng Triết (Eric Chou), [Ngụy Như Huyên](/vi/people/waa-wei-singer) (Waa Wei), 9m88, Ngô Trác Nguyên (Stella Hsu)...[^3]
 
-> **✦** "Thực tế, chúng tôi càng khác biệt thì càng tốt. Nếu sử dụng công thức và thủ đoạn tương tự như Hàn Quốc, Đài Loan làm sao có thể cạnh tranh được?"[^4]
+Chương trình gồm 13 tập, mỗi tập kéo dài hai giờ. Vòng chung kết diễn ra vào ngày 4 tháng 9 năm 2020.
 
-Nhưng di sản lớn nhất mà DD52 để lại, vượt qua bất kỳ nhóm nào ra mắt: nó đã chứng minh rằng Đài Loan có 104 cô gái sẵn sàng đứng trên sân khấu chọn thần tượng, có khán giả sẵn sàng xem, có giáo viên sẵn sàng dạy, có Chuông vàng sẵn sàng trao. **Phía cung cấp từ lâu đã đủ, vấn đề nằm ở phía sau.**
+Blaze Love đạt 57,9 điểm, Hurricane đạt 55,4 điểm. Cách biệt là 2,5 điểm[^3].
+
+Nhóm quán quân Blaze Love đã ra mắt với tên gọi "G.O.F" (Girls On Fire). Nhóm á quân Hurricane gồm sáu thành viên đã được nhà sản xuất Felipe.Z ký hợp đồng, thành lập AOA Entertainment Lab và ra mắt với tên gọi "[HUR+](/vi/people/hur-plus-band)"[^4]. Nhóm Pink Fun cũng ra mắt đồng thời với tên gọi "PINK FUN"[^3].
+
+DD52 đã giành được **Giải Chương trình Giải trí tại Giải Kim Chung lần thứ 56**[^3].
+
+Nhưng câu chuyện thực sự chỉ mới bắt đầu sau vòng chung kết.
+
+> **📝 Ghi chú của người giám tuyển**
+> Chiêm Nhân Hùng từng nói với phóng viên một câu: "Nhiều phụ huynh ủng hộ con gái theo đuổi ước mơ, nguồn lực cũng đủ, và nhóm nhạc nữ cũng dễ quản lý hơn nhóm nhạc nam." Câu nói này nghe có vẻ thực tế, nhưng cũng ám chỉ một vấn đề sâu sắc của ngành công nghiệp thần tượng Đài Loan: các nhóm nhạc ở đây thường là "tác phẩm" của nhà sản xuất, chứ không phải sự lựa chọn của chính các thành viên.
 
 ---
 
-## Tám mươi chàng trai, bảy nhóm
+## Khi sức ảnh hưởng của quán quân dần biến mất
 
-Ngày 17 tháng 4 năm 2022, bản nam của DD52 đã tới. _《Nguyên tử thiếu niên ATOM BOYZ》_ được phát sóng trên TVBS[^6].
+Sau khi ra mắt, sức ảnh hưởng của G.O.F nhanh chóng đi xuống. PINK FUN lại gặp phải sóng gió về việc thành viên rời nhóm. Trong ba nhóm ra mắt, trái lại, **nhóm á quân HUR ra mắt muộn nhất** lại là nhóm trụ vững lâu nhất[^5].
 
-Tám mươi chàng trai được chia thành tám hành tinh, mỗi nhóm mười người. Danh sách những huấn luyện viên thay đổi thành Trần Gia Hoa (Ella), Chu Thang Hào, Tạ Quân Đạt, Điền Nhất Đức[^6]. Quy mô tương tự như DD52, nhưng có một khác biệt quan trọng: số lượng nhóm ra mắt gấp hơn hai lần so với DD52.
+Dữ liệu so sánh sức ảnh hưởng trên mạng xã hội rất tàn khốc: G.O.F đạt 517 lượt thảo luận, PINK FUN đạt 621 lượt, còn HUR đạt 604 lượt[^5]. Con số của nhóm quán quân là thấp nhất. Và sáu năm sau, vào năm 2026, trong ba nhóm này chỉ có HUR (hiện gọi là [HUR+](/vi/people/hur-plus-band)) vẫn đang phát hành album, tổ chức concert và huy động vốn để sang Hàn Quốc quảng bá âm nhạc[^4].
 
-Vô địch Vương Tinh biến thành U:NUS, á quân Trái đất biến thành Ozone. Tính đến tháng 11 năm 2023, **ba mươi bốn thí sinh tạo thành bảy nhóm ra mắt**[^6].
+Sự đảo ngược này không phải ngẫu nhiên. Nhà sản xuất của HUR+ là Felipe đã đi một con đường hoàn toàn khác với nhóm quán quân: ông không sao chép Hàn Quốc.
+
+> **✦** "Thực ra chúng tôi càng khác biệt càng tốt. Nếu cứ dùng cùng một công thức và chiêu trò như Hàn Quốc, làm sao Đài Loan có thể thắng được?"[^4]
+
+Nhưng di sản lớn nhất mà DD52 để lại vượt xa bất kỳ nhóm nhạc nào đã ra mắt: nó chứng minh rằng Đài Loan có 104 cô gái sẵn sàng đứng trên sân khấu tuyển chọn thần tượng, có khán giả sẵn sàng xem, có huấn luyện viên sẵn sàng dạy và có giải Kim Chung sẵn sàng trao giải. **Phía cung ứng chưa bao giờ thiếu, vấn đề nằm ở phía hậu cần.**
+
+---
+
+## Tám mươi chàng trai, bảy nhóm nhạc
+
+Ngày 17 tháng 4 năm 2022, phiên bản nhóm nhạc nam của DD52 đã xuất hiện. Chương trình "Atom Boyz" được phát sóng trên TVBS[^6].
+
+80 chàng trai được chia thành tám hành tinh, mỗi nhóm mười người. Dàn huấn luyện viên đổi thành Trần Gia Hoa (Ella), Châu Thang Hào (Zhou Tanghao), Tạ Khôn Đạt (Xie Kunda) và Điền Nhất Đức (Tian Yide)[^6]. Quy mô tương đương với DD52, nhưng có một điểm khác biệt then chốt: số lượng nhóm nhạc ra mắt nhiều hơn gấp đôi so với DD52.
+
+Nhóm quán quân Uranus trở thành U:NUS, á quân Earth trở thành Ozone. Tính đến tháng 11 năm 2023, **34 thí sinh đã tạo thành 7 nhóm nhạc để ra mắt**[^6].
 
 Bảy nhóm.
 
-> **📝 Ghi chú Cố vấn**
-> Bảy nhóm nghe có vẻ như là một cách tiếp cận "khoan dung" để "cho nhiều người cơ hội". Trên thực tế, đây là một quyết định chiến lược chết người. Thị trường các thần tượng Đài Loan có lượng khán giả vốn không lớn, bảy nhóm chia sẻ từng phần nhỏ này, mỗi nhóm chỉ nhận được một phần bảy sự chú ý.
+> **📝 Ghi chú của người giám tuyển**
+> Việc có bảy nhóm nghe có vẻ như một cách tiếp cận nhân văn nhằm "tạo cơ hội cho nhiều người hơn". Thực tế, đây là một quyết định chiến lược mang tính chí mạng. Thị trường khán giả của thần tượng Đài Loan vốn đã không lớn, việc bảy nhóm nhạc cùng chia sẻ thị trường này khiến sự chú ý dành cho mỗi nhóm chỉ còn lại một phần bảy.
 
-Mạng Nhận xét Quan trọng đã thực hiện một phân tích một năm sau khi Nguyên tử thiếu niên ra mắt, kết luận rất trực tiếp: độ phổ biến bị "sụt giảm dốc"[^7].
+Trang tin Keynote Comment làm một phân tích sau một năm Atom Boyz ra mắt, kết luận rất trực diện: mức độ nổi tiếng "sụt giảm nghiêm trọng"[^7].
 
-> **✦** "Những nhóm có độ phổ biến thấp hơn sẽ rất khó có cơ hội được nhìn thấy." "Hầu hết âm nhạc có vẻ chỉ lưu thông giữa những người hâm mộ, khó vượt qua được ranh giới."[^7]
+> **✦** "Những nhóm có mức độ nổi tiếng thấp sẽ rất khó có cơ hội được nhìn thấy." "Phần lớn âm nhạc dường như chỉ lưu hành trong cộng đồng người hâm mộ, khó có thể bứt phá."[^7]
 
-Trong một năm, bảy nhóm mỗi nhóm tối đa phát hành một album, sáu bài hát, hai buổi hòa nhạc. Không có sân khấu phát hành bài, không có kế hoạch mở rộng nước ngoài, công ty quản lý chọn "về cơ bản chỉ giữ lại thị trường Đài Loan"[^7]. Và quy mô thị trường Đài Loan không thể nuôi sống bảy nam nhóm.
+Trong vòng một năm, mỗi nhóm trong số bảy nhóm chỉ ra mắt tối đa một album, sáu bài hát và hai buổi concert. Không có sân khấu quảng bá, không có kế hoạch mở rộng ra nước ngoài, công ty quản lý chọn chiến lược "chỉ tập trung duy trì thị trường Đài Loan"[^7]. Trong khi quy mô của thị trường Đài Loan không đủ sức nuôi sống bảy nhóm nhạc nam.
 
-Nhưng Nguyên tử thiếu niên cũng để lại những điểm sáng. Ozone trở thành nhóm nam thế hệ mới đầu tiên tổ chức chuyên đề tại Tiểu khí tượng, với mười ngàn người hâm mộ có mặt. U:NUS chủ yếu tập trung vào sáng tác lời bài hát, được người hâm mộ gọi là "một dòng nam nhóm mới mẻ toàn bộ hát"[^6]. Những trường hợp cá biệt này chứng minh rằng các thần tượng Đài Loan có tiềm năng, nhưng cấu trúc ngành không theo kịp.
+Tuy nhiên, Atom Boyz cũng để lại những điểm sáng. Ozone đã trở thành nhóm nhạc nam thế hệ mới đầu tiên tổ chức concert riêng tại Nhà thi đấu Tiểu Cự Đàm với hàng vạn người hâm mộ tham dự. U:NUS tập trung vào khả năng sáng tác ca khúc và được người hâm mộ gọi là "loại hình nhóm nhạc nam toàn năng mới"[^6]. Những trường hợp này chứng minh rằng thần tượng Đài Loan có tiềm năng, nhưng cấu trúc ngành công nghiệp chưa theo kịp.
 
-Nguyên tử thiếu niên giành được **Giải thưởng Đạo diễn tại Lễ trao giải Chuông vàng lần thứ 58**[^6].
-
----
-
-## Những người đã ra mắt đánh lại một lần
-
-Tháng 7 năm 2023, định dạng của chương trình tuyển chọn phát triển thêm. _《Cô gái tương lai NEXT GIRLZ》_ không chọn những người chưa biết đến, mà chọn **những nhóm nữ đã ra mắt**[^8].
-
-Sáu nhóm đối đầu: Cam ánh nắng, Lạc tinh bạc hà, Yêu tinh đen mã não, Ánh trăng tím, Ảo ảnh đỏ sẫm ([HUR+](/vi/people/hur-plus-band) anh chị em giới hạn chín người), Gấu nhỏ xanh lam, cộng với một đội bí ẩn được mở khóa bởi bình chọn của khán giả Tinh thể ma (幽靈水晶)[^8].
-
-Vô địch Gấu nhỏ xanh lam (GenBlue) giành chiến thắng trong chín vòng thi, với sáu lần vô địch, nhận giải thưởng xe hơi triệu đô, sau đó vào ngày 2 tháng 9 năm 2024 ra mắt ở Hàn Quốc với đơn ca 〈COCOCO〉, trở thành trường hợp đầu tiên của hệ thống chọn thần tượng Đài Loan thành công xuất khẩu sang thị trường Hàn Quốc[^8].
-
-Điều đáng ghi lại nhất về chương trình này lại là một cuộc xung đột trong quá trình. Ban giám khảo phê bình phần biểu diễn của Ảo ảnh đỏ sẫm (HUR+) là "quá xâm lợi", nhà sản xuất Felipe.Z đã trả lời trên mạng xã hội:
-
-> **✦** "Sống trong thời đá sao?"[^9]
-
-Câu nói này chạm tới một căng thẳng cốt lõi trong văn hóa thần tượng Đài Loan: những gì mà khán giả và ban giám khảo Đài Loan mong đợi từ những thần tượng, là ngọt ngào và dễ thương hay có thể chấp nhận phong cách biểu diễn mang tính xâm lợi? Ở Hàn Quốc, girl crush kiểu BLACKPINK đã trở thành dòng chính; ở Đài Loan, sự thay đổi này trong thẩm mỹ vẫn đang diễn ra.
-
-Cô gái tương lai giành được **Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 59**[^8].
+Atom Boyz đã giành được **Giải Đạo diễn Chương trình tại Giải Kim Chung lần thứ 58**[^6].
 
 ---
 
-## Lần thứ tư, vẫn là Trần Nhân Hùng
+## Những người đã ra mắt tái đấu một lần nữa
 
-Ngày 24 tháng 8 năm 2024, _《Nguyên tử thiếu niên 2》_ được phát sóng[^10].
+Tháng 7 năm 2023, hình thức chương trình tuyển chọn tiếp tục tiến hóa. "Future Girls NEXT GIRLZ" không chọn những người bình thường, mà chọn **những nhóm nhạc nữ đã ra mắt**[^8].
 
-Năm mươi bốn người, sáu hành tinh, TVBS cộng LINE TV cộng Hami Video. Vô địch Nhóm hành tinh nhỏ tạo thành bảy người nhóm F.F.O, album ra mắt 《Future For One》 đặt trước xếp hạng top bảng Kho lưu trữ. Nhóm giới hạn nổi tiếng ARKis ra mắt hôm sau. Còn có một cơ chế gọi là "kế hoạch tàu Noah" để tạo thành một nhóm giới hạn khác[^10].
+Sáu nhóm đối đầu: Sun Orange, Mint Crystal, Obsidian Elf, Purple Moonlight, Crimson Phantom (đội hình giới hạn 9 người của [HUR+](/vi/people/hur-plus-band)) và GenBlue, cùng với một đội ẩn được mở khóa bởi bình chọn của khán giả là Ghost Crystal[^8].
 
-Đến đây, hệ thống chương trình tuyển chọn thần tượng Đài Loan của Trần Nhân Hùng đã hình thành một mô hình rõ ràng:
+Nhóm quán quân GenBlue đã giành được sáu lần vô địch trong chín vòng thi đấu, nhận giải thưởng xe hơi trị giá hàng triệu, sau đó vào ngày 2 tháng 9 năm 2024 đã ra mắt tại Hàn Quốc với đĩa đơn 〈COCOCO〉, trở thành trường hợp đầu tiên của hệ thống tuyển chọn Đài Loan xuất khẩu thành công sang thị trường Hàn Quốc[^8].
 
-| Chương trình           | Năm  | Giới tính | Người ra mắt           | Chuông vàng                   |
-| ---------------------- | ---- | --------- | ---------------------- | ----------------------------- |
-| DD52                   | 2020 | Nữ        | 3 nhóm                 | ✅ Giải Chương trình Giải trí |
-| Nguyên tử thiếu niên   | 2022 | Nam       | 7 nhóm 34 người        | ✅ Giải Đạo diễn              |
-| Cô gái tương lai       | 2023 | Nữ        | Xúc tác nhóm sẵn có    | ✅ Giải Chương trình Giải trí |
-| Nguyên tử thiếu niên 2 | 2024 | Nam       | 2 nhóm + nhóm giới hạn | ✅ Giải Chương trình Giải trí |
+Điều đáng ghi nhận nhất của chương trình này lại là một cuộc xung đột trong quá trình thi đấu. Ban giám khảo đã chỉ trích màn trình diễn của Crimson Phantom (HUR+) là "quá hung hăng", nhà sản xuất Felipe đã đáp trả trên mạng xã hội một câu:
 
-**Bốn chương trình, bốn giải Chuông vàng.** Ngành công nghiệp chương trình tuyển chọn thần tượng Đài Loan thành công trong việc "tạo ra chương trình". Vấn đề là: sau khi tạo xong chương trình thì sao?
+> **✦** "Các người đang sống ở thời kỳ đồ đá à?"[^9]
 
-Nguyên tử thiếu niên 2 giành được **Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 60**[^10].
+Câu nói này chạm đến mâu thuẫn cốt lõi trong văn hóa thần tượng Đài Loan: Kỳ vọng của khán giả và giám khảo Đài Loan đối với thần tượng rốt cuộc là sự ngọt ngào đáng yêu, hay họ có thể chấp nhận phong cách trình diễn mang tính tấn công mạnh mẽ? Tại Hàn Quốc, phong cách "girl crush" kiểu BLACKPINK đã là xu hướng chủ đạo; tại Đài Loan, sự chuyển dịch thẩm mỹ này vẫn đang trong quá trình diễn ra.
 
-> **💡 Bạn có biết không**
-> Bốn chương trình tuyển chọn thần tượng trong hệ thống Trần Nhân Hùng (DD52, Nguyên tử thiếu niên, Cô gái tương lai, Nguyên tử thiếu niên 2) đã giành được bốn giải thưởng giữa Lễ trao giải Chuông vàng lần thứ 56 đến lần thứ 60, trung bình mỗi kỳ trao giải đều có một giải. Kick Pa Entertainment (hợp tác giữa Yeuzu Cầu và Trần Nhân Hùng) đã trở thành cỗ máy chiến thắng ổn định nhất trong lịch sử Chuông vàng trong danh mục chương trình tuyển chọn thần tượng.
+Future Girls đã giành được **Giải Chương trình Giải trí tại Giải Kim Chung lần thứ 59**[^8].
 
 ---
 
-## Biến số mới thoát khỏi Trần Nhân Hùng
+## Lần thứ tư, vẫn là Chiêm Nhân Hùng
 
-Ngày 7 tháng 3 năm 2026, một chương trình tuyển chọn thần tượng không thuộc hệ thống Trần Nhân Hùng đã được phát sóng: _《Vũ trụ Đội cổ vũ Cosmic Angels》_[^11].
+Ngày 24 tháng 8 năm 2024, "Atom Boyz 2" chính thức lên sóng[^10].
 
-Được sản xuất độc lập bởi Đài Vệ Lai Điện thoại và Titan Star Culture, nhà sản xuất B2 Trần Yên Minh. Từ những cuộc sơ tuyển quy mô lớn, chọn ra ba mươi cô gái, mục tiêu chọn ra chín người để thành lập nhóm[^11].
+54 người, sáu hành tinh, phát sóng trên TVBS kết hợp với LINE TV và Hami Video. Nhóm quán quân Asteroid gồm bảy thành viên F.F.O đã ra mắt với album "Future For One", đạt vị trí quán quân cả trên bảng xếp hạng đặt trước của Books.com.tw lẫn bảng xếp hạng tuần. Nhóm giới hạn ARKis cũng ra mắt ngay ngày hôm sau. Ngoài ra còn có một cơ chế gọi là "Dự án Tàu Nô-ê" để thành lập một nhóm giới hạn khác[^10].
 
-Hai tính chất đặc biệt khiến chương trình này đáng chú ý.
+Đến đây, mô hình tuyển chọn thần tượng Đài Loan của hệ thống Chiêm Nhân Hùng đã hình thành một khuôn mẫu rõ rệt:
 
-Thứ nhất, **điểm đầu vào là văn hóa đội cổ vũ**. Đội cổ vũ bóng chày chuyên nghiệp Đài Loan sau năm 2023 đã trở thành một hiện tượng văn hóa độc lập. Những cái tên như [Lý Đa Huệ](/vi/people/lee-da-hye), Biên Hạo Luật, Nam Minh Trinh đã có tác động mạng xã hội vượt xa ngoài sân bóng chày. Vũ trụ Đội cổ vũ đưa năng lượng này vào chương trình tuyển chọn thần tượng, là một phép ghép văn hóa chính xác[^11].
+| Chương trình | Năm  | Giới tính | Số lượng ra mắt           | Giải Kim Chung                |
+| :----------- | :--- | :-------- | :------------------------ | :---------------------------- |
+| DD52         | 2020 | Nữ        | 3 nhóm                    | ✅ Giải Chương trình Giải trí |
+| Atom Boyz    | 2022 | Nam       | 7 nhóm (34 người)         | ✅ Giải Đạo diễn              |
+| Future Girls | 2023 | Nữ        | Thúc đẩy các nhóm hiện có | ✅ Giải Chương trình Giải trí |
+| Atom Boyz 2  | 2024 | Nam       | 2 nhóm + Nhóm giới hạn    | ✅ Giải Chương trình Giải trí |
 
-Thứ hai, **người chủ trì là Eun Hyuk của SUPER JUNIOR**. Một thần tượng hàng đầu Hàn Quốc trực tiếp tham gia vào sản xuất chương trình tuyển chọn thần tượng Đài Loan, với vai trò người dẫn chương trình thường trực toàn bộ quá trình, vượt xa mức độ của những huấn luyện viên bay. Những thí sinh tham gia sẽ được đào tạo chuyên nghiệp tại Hàn Quốc[^11]. Đây là lần đầu tiên chương trình tuyển chọn Đài Loan đưa các tài nguyên chuyên nghiệp của Hàn Quốc trực tiếp vào, vượt qua mức độ bắt chước định dạng.
+**Bốn chương trình, bốn giải Kim Chung.** Việc "làm chương trình" tuyển chọn thần tượng tại Đài Loan là một thành công. Vấn đề là: sau khi chương trình kết thúc thì sao?
 
-Vũ trụ Đội cổ vũ vẫn đang phát sóng vào tháng 4 năm 2026[^11].
+Atom Boyz 2 đã giành được **Giải Chương trình Giải trí tại Giải Kim Chung lần thứ 60**[^10].
 
----
-
-## Một loại thử nghiệm khác: sự vật lộn tám năm của hệ thống nước ngoài tại Đài Loan
-
-Tháng 2 năm 2018, chi nhánh Đài Loan của AKB48 TPE48 chính thức ra mắt, với đội hình bốn mươi người[^12].
-
-Bốn tháng sau, công ty vận hành phá sản, nhân viên không được lương trong ba tháng. AKS (công ty mẹ Nhật Bản của AKB48) chấm dứt giấy phép, nhóm bị buộc phải đổi tên thành AKB48 Team TP để tiếp tục hoạt động[^12].
-
-Đây là một con đường thần tượng hoàn toàn khác với hệ thống DD52. DD52 là "tự sinh bản địa", bắt đầu từ chương trình tuyển chọn, sử dụng khán giả Đài Loan, giáo viên Đài Loan, vốn Đài Loan để xây dựng một chuỗi sản xuất. TPE48 là "cấp phép nước ngoài", dịch chuyển mô hình buổi diễn nhà hát Nhật Bản, văn hóa shake hands, toàn bộ logic vận hành của hệ thống 48 người.
-
-> **⚠️ Quan điểm gây tranh cãi**
-> Ngành công nghiệp thần tượng Đài Loan cuối cùng nên "tự xây" hay "dịch chuyển của người khác"? Hệ thống DD52 chứng minh rằng Đài Loan có thể tạo ra một chương trình chiến thắng Chuông vàng, nhưng những nhóm ra mắt không sống lâu. Hệ thống TPE48 chứng minh rằng mô hình nước ngoài có thể hoạt động bền vững (sau khi đổi tên, nó tồn tại cho đến năm 2026 quay trở lại tên gốc), nhưng chưa bao giờ vượt qua vòng tròn người hâm mộ nhỏ. Cả hai con đường đều chưa thực sự thành công, có lẽ câu trả lời không nằm trong hai lựa chọn, mà là tìm thấy con đường thứ ba riêng của Đài Loan.
-
-TPE48 vào tháng 1 năm 2026 công bố quay trở lại tên gốc TPE48, sau tám năm vật lộn khởi động lại[^12]. Mã Gia Linh (người nước ngoài đầu tiên chính thức trở thành thành viên AKB48) là cái tên mang tính biểu tượng nhất trong giai đoạn lịch sử này.
+> **💡 Bạn có biết**
+> Bốn chương trình tuyển chọn thần tượng thuộc hệ thống Chiêm Nhân Hùng (DD52, Atom Boyz, Future Girls, Atom Boyz 2) đã giành được bốn giải thưởng trong giai đoạn từ Giải Kim Chung lần thứ 56 đến lần thứ 60, trung bình mỗi năm đều có một giải. Tiko Entertainment (liên doanh giữa Gamania và Chiêm Nhân Hùng) đã trở thành "cỗ máy đoạt giải" ổn định nhất trong hạng mục tuyển chọn thần tượng tại lịch sử Giải Kim Chung.
 
 ---
 
-## Khó khăn thực sự của các thần tượng Đài Loan
+## Biến số mới thoát ly khỏi hệ thống Chiêm Nhân Hùng
 
-Sáu năm, năm chương trình, hơn năm mươi thần tượng ra mắt, hơn mười nhóm. Con số trông rất sôi động, nhưng phía sau có ba vấn đề cấu trúc chưa được giải quyết.
+Ngày 7 tháng 3 năm 2026, một chương trình tuyển chọn thần tượng không thuộc hệ thống của Chiêm Nhân Hùng đã lên sóng: "Cosmic Angels" (Vũ Trụ Lạc Lạc Đội)[^11].
 
-**Thứ nhất, không có sân khấu phát hành bài hát.**
+Chương trình do đài truyền hình Videoland và Titan Cultural tự sản xuất, với nhà sản xuất là B2 Trần Ngạn Minh (Chen Yanming). Từ cuộc tuyển chọn quy mô lớn, chương trình chọn ra 30 cô gái với mục tiêu thành lập một nhóm nhạc 9 người[^11].
 
-Hàn Quốc có M Countdown, Music Bank, Inkigayo, Show! Trung tâm âm nhạc, mỗi tuần ít nhất bốn chương trình cho phép các nhóm thần tượng lên sân khấu biểu diễn bài hát mới, tích lũy lượng tiếp xúc, cạnh tranh cho một vị trí[^7]. Đài Loan không có bất kỳ chương trình thường xuyên nào như vậy. Sau khi ra mắt, bên cạnh việc tham gia các chương trình giải trí thương mại và tổ chức riêng các buổi hòa nhạc của mình, các thần tượng gần như không có sân khấu cố định để đứng.
+Có hai đặc điểm khiến chương trình này đáng chú ý.
 
-**Thứ hai, quy mô của công ty quản lý không thể hỗ trợ.**
+Thứ nhất, **điểm tiếp cận là văn hóa cổ vũ (cheerleader)**. Các đội cổ vũ trong giải bóng chày chuyên nghiệp Đài Loan đã trở thành một hiện tượng văn hóa độc lập sau năm 2023. Những cái tên như [Lý Đa Tuệ](/vi/people/lee-da-hye) (Li Duohui), Biên Hà Luật (Bian Helü), Nam Mân Trinh (Nan Minzhen) đã có sức ảnh hưởng cộng đồng vượt xa khỏi khuôn khổ sân bóng chày. Việc "Cosmic Angels" đưa nguồn năng lượng này vào tuyển chọn thần tượng là một sự kết hợp văn hóa đầy chính xác[^11].
 
-Ba công ty quản lý lớn của Hàn Quốc (HYBE, SM, JYP) có doanh thu hàng năm từ hàng trăm tỷ đến hàng ngàn tỷ won Hàn Quốc. Các công ty quản lý thần tượng của Đài Loan, dù là Kick Pa của hệ thống DD52, Lửa hoang dã, hay AOA Entertainment Lab của HUR+, quy mô đều nhỏ hơn nhiều. Felipe.Z đã đầu tư năm mươi triệu để quản lý HUR+, nhưng anh ta tự nói "ước tính ban đầu ba đến bốn mươi triệu có thể, thực tế cần ba đến bốn trăm triệu"[^4]. **Mười lần chênh lệch**.
+Thứ hai, **người dẫn chương trình là Eunhyuk của SUPER JUNIOR**. Một thần tượng hàng đầu Hàn Quốc trực tiếp tham gia vào quá trình sản xuất tuyển chọn tại Đài Loan với vai trò người dẫn chương trình thường trực, vượt xa mức độ chỉ xuất hiện với tư cách huấn luyện viên khách mời. Các thí sinh cũng được đưa sang Hàn Quốc để nhận sự đào tạo chuyên nghiệp[^11]. Đây là lần đầu tiên một chương trình tuyển chọn tại Đài Loan đưa trực tiếp các nguồn lực chuyên môn từ Hàn Quốc vào, vượt qua cấp độ mô phỏng định dạng thông thường.
 
-**Thứ ba, ra mắt quá dễ dàng.**
+Tính đến tháng 4 năm 2026, "Cosmic Angels" vẫn đang trong quá trình phát sóng[^11].
 
-DD52 ra mắt ba nhóm, Nguyên tử thiếu niên ra mắt bảy nhóm, Nguyên tử thiếu niên 2 lại ra mắt hai nhóm cộng nhóm giới hạn. Mỗi lần tuyển chọn đều tăng lượng cung thần tượng ra mắt, nhưng sự chú ý của khán giả không tăng theo tỷ lệ. Khi bảy nam nhóm cùng chia sẻ cùng một thị trường, mỗi nhóm chỉ nhận được một phần bảy tài nguyên và sự chú ý[^7].
+---
 
-> **📝 Ghi chú Cố vấn**
-> Có một tương phản mỉa mai ở đây: Đài Loan có khả năng tạo ra **chương trình** tuyển chọn thần tượng ở mức độ thế giới, bốn giải Chuông vàng chứng minh điều này. Nhưng khả năng tạo ra **ngành công nghiệp** thần tượng vẫn ở giai đoạn khởi động. Chương trình là một lần, ngành công nghiệp là liên tục. Đài Loan giỏi cái trước, vẫn đang học cái sau.
+## Một thử nghiệm khác: Cuộc vật lộn tám năm của hệ thống hải ngoại tại Đài Loan
+
+Tháng 2 năm 2018, chi nhánh Đài Loan của AKB48 là TPE48 chính thức ra mắt với đội hình 40 người[^12].
+
+Bốn tháng sau, công ty vận hành phá sản, nhân viên không được trả lương trong ba tháng. AKS (công ty mẹ tại Nhật Bản của AKB48) đã chấm dứt ủy quyền, khiến nhóm buộc phải đổi tên thành AKB48 Team TP để tiếp tục hoạt động[^12].
+
+Đây là một lộ trình thần tượng hoàn toàn khác với hệ thống DD52. DD52 là "nguồn gốc bản địa", bắt đầu từ chương trình tuyển chọn, sử dụng khán giả Đài Loan, huấn luyện viên Đài Loan và nguồn vốn Đài Loan để xây dựng một chuỗi ngành nghề. TPE48 là "ủy quyền hải ngoại", cấy ghép mô hình biểu diễn tại nhà hát, văn hóa bắt tay (handshake event) và toàn bộ logic vận hành của hệ thống 48 từ Nhật Bản.
+
+> **⚠️ Quan điểm tranh luận**
+> Ngành công nghiệp thần tượng Đài Loan rốt cuộc nên "tự xây dựng" hay "cấy ghép từ bên ngoài"? Hệ thống DD52 chứng minh Đài Loan có thể làm ra những chương trình đoạt giải Kim Chung, nhưng các nhóm ra mắt không tồn tại lâu. Hệ thống TPE48 chứng minh mô hình hải ngoại có thể vận hành bền vững (sau khi đổi tên đã trụ vững đến năm 2026 trước khi trở lại tên cũ TPE48), nhưng chưa bao giờ bứt phá khỏi cộng đồng người hâm mộ nhỏ lẻ. Cả hai con đường đều chưa thực sự thành công, có lẽ câu trả lời không nằm ở việc chọn một trong hai, mà là tìm ra con đường thứ ba của riêng Đài Loan.
+
+Tháng 1 năm 2026, TPE48 thông báo trở lại với tên gọi cũ sau tám năm vật lộn để bắt đầu lại từ đầu[^12]. Mã Gia Linh (Ma Jialing) — thành viên chính thức người nước ngoài đầu tiên của AKB48 — là cái tên mang tính biểu tượng nhất trong lịch sử này.
+
+---
+
+## Khó khăn thực sự của thần tượng Đài Loan
+
+Sáu năm, năm chương trình, hơn 50 thần tượng ra mắt, hơn mười nhóm nhạc. Những con số trông có vẻ náo nhiệt, nhưng đằng sau đó là ba vấn đề cấu trúc chưa được giải quyết.
+
+**Thứ nhất, thiếu sân khấu quảng bá.**
+
+Hàn Quốc có M Countdown, Music Bank, Inkigayo, Show! Music Core, với ít nhất bốn chương trình mỗi tuần để các nhóm nhạc thần tượng lên sân khấu biểu diễn ca khúc mới, tích lũy độ phủ sóng và tranh giành vị trí số một[^7]. Đài Loan không có bất kỳ chương trình định kỳ nào như vậy. Sau khi ra mắt, ngoài việc tham gia các show giải trí và tổ chức concert riêng, các thần tượng gần như không có sân khấu cố định để đứng[^7].
+
+**Thứ hai, quy mô của các công ty quản lý không đủ sức chống đỡ.**
+
+Doanh thu hàng năm của ba "ông lớn" ngành giải trí Hàn Quốc (HYBE, SM, JYP) đều nằm trong khoảng từ vài chục đến vài trăm tỷ Won. Các công ty quản lý thần tượng tại Đài Loan, dù là Tiko hay Wildfire thuộc hệ thống DD52, hay AOA Entertainment Lab của HUR+, đều có quy mô nhỏ hơn nhiều. Felipe đã đầu tư 50 triệu để vận hành HUR+, nhưng chính ông nói rằng "ban đầu ước tính 30-40 triệu là khả thi, nhưng thực tế cần tới 300-400 triệu"[^4]. **Một khoảng cách gấp mười lần.**
+
+**Thứ ba, việc ra mắt quá dễ dàng.**
+
+DD52 cho ra đời ba nhóm, Atom Boyz cho ra bảy nhóm, Atom Boyz 2 lại cho thêm hai nhóm và một nhóm giới hạn. Mỗi đợt tuyển chọn đều làm tăng lượng cung thần tượng, nhưng sự chú ý của khán giả không tăng trưởng tương ứng. Khi bảy nhóm nhạc nam cùng chia sẻ một thị trường, nguồn lực và sự quan tâm mà mỗi nhóm nhận được chỉ còn là một phần bảy[^7].
+
+> **📝 Ghi chú của người giám tuyển**
+> Có một sự so sánh đầy mỉa mai ở đây: Khả năng làm **chương trình** tuyển chọn thần tượng của Đài Loan đạt đẳng cấp thế giới, bốn giải Kim Chung đã chứng minh điều đó. Nhưng khả năng xây dựng **ngành công nghiệp** thần tượng vẫn còn đang ở giai đoạn khởi đầu. Chương trình chỉ mang tính nhất thời, còn ngành công nghiệp mới mang tính bền vững. Đài Loan giỏi vế trước, nhưng vẫn đang học vế sau.
 
 ---
 
 ## Những người sống sót
 
-Nhưng dưới đại kiến "ra mắt dễ, duy trì khó", có những trường hợp cá biệt đang đi một con đường khác.
+Tuy nhiên, dưới bức tranh lớn về việc "dễ ra mắt nhưng khó duy trì", một số trường hợp đang đi theo những con đường khác biệt.
 
-Nhà sản xuất Felipe.Z của [HUR+](/vi/people/hur-plus-band) sử dụng chiến lược "không giống nhóm Hàn" để giữ cho nhóm tồn tại sáu năm, ba album, gây quỹ để đi Hàn Quốc phát hành bài hát, quốc tịch thành viên trải rộng giữa Mông Cổ, Anh, Indonesia và máu Việt Nam, mỗi thành viên mới gia nhập đều tương ứng với một thị trường mục tiêu[^4].
+Nhà sản xuất Felipe của [HUR+](/vi/people/hur-plus-band) đã sử dụng chiến lược "không giống nhóm nhạc Hàn" để giúp nhóm tồn tại được sáu năm, với ba album, huy động vốn sang Hàn Quốc quảng bá, và các thành viên có quốc tịch trải dài từ Mông Cổ, Anh, Indonesia đến dòng máu Việt Nam; mỗi thành viên mới gia nhập đều tương ứng với một thị trường mục tiêu[^4].
 
-[Liên Vinh](/vi/people/lien-ying) (vũ công chính của HUR+) bắt đầu từ nhóm đi solo, năm 2025 phát hành EP cá nhân 《EZ》, chọn con đường hip hop và R&B. Những người hâm mộ của cô ấy tổ chức sân khấu ứng viên sinh nhật tại Đại Đào Thành (大稻埕), quảng cáo ứng viên phát trực tiếp đồng thời tại ba nơi: Đài Loan, Nhật Bản và Thái Lan[^13]. Văn hóa ứng viên kiểu K-pop đang được địa phương hóa bởi cộng đồng người hâm mộ các thần tượng Đài Loan.
+[Liên Dĩnh](/vi/people/lien-ying) (Lian Ying) (vũ công chính của HUR+) đã đi từ nhóm nhạc sang con đường solo, phát hành EP cá nhân "EZ" vào năm 2025 theo phong cách Hip-hop và R&B. Người hâm mộ của cô đã huy động vốn để tổ chức sân khấu ủng hộ sinh nhật tại Đại Đạo Thành (Dadaocheng), đồng thời chạy quảng cáo ủng hộ đồng thời tại ba nơi Đài Loan, Nhật Bản và Thái Lan[^13]. Văn hóa ủng hộ kiểu K-pop đang được bản địa hóa bởi cộng đồng người hâm mộ thần tượng Đài Loan.
 
-GenBlue (Gấu nhỏ xanh lam) chiến thắng Cô gái tương lai, năm 2024 thực sự đi Hàn Quốc ra mắt. Ozone trở thành nhóm nam thế hệ mới đầu tiên tổ chức chuyên đề tại Tiểu khí tượng. Album ra mắt của F.F.O được thị trường ghi nhận[^10].
+Sau khi giành chức vô địch Future Girls, GenBlue đã thực sự sang Hàn Quốc ra mắt vào năm 2024. Ozone trở thành nhóm nhạc nam thế hệ mới đầu tiên tổ chức concert riêng tại Nhà thi đấu Tiểu Cự Đàm. Album ra mắt của F.F.O cũng nhận được sự công nhận từ thị trường[^10].
 
-Những trường hợp này quy mô có giới hạn, nhưng mỗi một đều là **bằng chứng tồn tại**. Trong một thị trường mà tuổi thọ trung bình của nhóm thần tượng không đến ba năm, mỗi lần tồn tại thêm một năm là một chiến thắng.
+Những trường hợp này có quy mô hạn chế, nhưng mỗi trường hợp đều là **minh chứng cho sự tồn tại**. Trong một thị trường mà tuổi thọ trung bình của một nhóm nhạc thần tượng chưa đầy ba năm, sống thêm được một năm chính là một chiến thắng.
 
 ---
 
 ## Câu hỏi mà Đài Loan đang trả lời
 
-Vào thời điểm 2026 hiện tại, ngành công nghiệp thần tượng Đài Loan đồng thời có ba đường tiến hành: chương trình tuyển chọn của hệ thống Trần Nhân Hùng (loạt Nguyên tử thiếu niên vẫn đang tạo ra nhóm mới), những cố gắng mới thoát khỏi Trần Nhân Hùng (Vũ trụ Đội cổ vũ), cũng như những nhóm sống sót từ thời đại DD52 tự tìm ra đường sống (HUR+ đi Hàn Quốc, GenBlue ra mắt ở Hàn Quốc).
+Tại thời điểm năm 2026, ngành công nghiệp thần tượng Đài Loan đang vận hành đồng thời ba dòng chảy: các chương trình tuyển chọn của hệ thống Chiêm Nhân Hùng (loạt Atom Boyz vẫn đang tiếp tục tạo ra nhóm mới), những nỗ lực mới thoát ly khỏi hệ thống Chiêm Nhân Hùng (Cosmic Angels), và con đường tự thân của các nhóm nhạc sống sót từ thời đại DD52 (HUR+ sang Hàn Quốc, GenBlue ra mắt tại Hàn Quốc).
 
-Đài Loan sẽ không trở thành Hàn Quốc thứ hai — quy mô thị trường không cho phép, cấu trúc ngành không hỗ trợ, và đất trời văn hóa cũng không giống. Nhưng Đài Loan đang trả lời một câu hỏi theo cách của riêng mình: **vào thời đại K-pop thống trị toàn bộ châu Á, một hòn đảo với hai tỷ ba trăm triệu dân, có thể nuôi dưỡng được những thần tượng thuộc về chính mình không?**
+Đài Loan sẽ không trở thành một Hàn Quốc thứ hai — quy mô thị trường không cho phép, cấu trúc ngành công nghiệp không hỗ trợ, và nền tảng văn hóa cũng khác biệt. Nhưng Đài Loan đang dùng cách của riêng mình để trả lời một câu hỏi: **Trong kỷ nguyên K-pop thống trị toàn châu Á, liệu một hòn đảo với 23 triệu dân có thể nuôi dưỡng được những thần tượng của riêng mình?**
 
-Câu trả lời vẫn chưa xuất hiện. Nhưng những người vẫn còn đứng trên sân khấu: những nhóm mà á quân sống lâu hơn vô địch, những cá nhân từ nhóm đi ra đường riêng của mình, cộng đồng người hâm mộ tự tổ chức quỹ cho sân khấu. Họ đang trả lời bằng mỗi buổi biểu diễn, mỗi album, mỗi lần gây quỹ, từng chút một.
+Câu trả lời vẫn chưa có. Nhưng đối với những người vẫn đang đứng trên sân khấu: những nhóm á quân sống lâu hơn quán quân, những cá nhân tự tìm ra lối đi riêng từ nhóm nhạc, hay cộng đồng người hâm mộ tự huy động vốn để tạo nên sân khấu — họ đang dùng từng buổi biểu diễn, từng album, và mỗi lần huy động vốn để viết nên câu trả lời đó, từng chút một.
 
 ---
 
 ## Đọc thêm
 
-- [HUR+](/vi/people/hur-plus-band) — Á quân DD52, nhóm duy nhất vẫn phát hành album sáu năm sau. "Không giống nhóm Hàn, mới có cơ hội không thua nhóm Hàn"
-- [Liên Vinh](/vi/people/lien-ying) — Vũ công chính HUR+, trường hợp thử nghiệm của thành viên nhóm nữ Đài Loan đi solo
-- [Dương Trinh Lân](/vi/people/rainie-yang) — Huấn luyện viên chính của DD52, cô ấy tự lịch sử hai mươi lăm năm bước ra khỏi hệ thống thần tượng với tự chủ
-- [Thái Y Lâm](/vi/people/jolin-tsai) — Nữ hoàng tài năng "Đài Loan", [Liên Vinh](/vi/people/lien-ying) công khai gọi cô ấy là "vị thần của tôi"
-- [Nhạc pop Đài Loan](/vi/music/golden-melodies-legacy-taiwan-pop-music) — Đài Loan chiếm trọng tâm trong bản đồ âm nhạc Hoa ngữ như thế nào
-- [Văn hóa bóng chày Đài Loan](/vi/culture/taiwan-baseball-culture) — Mẹ ruột của văn hóa đội cổ vũ, điểm khởi hành cho Vũ trụ Đội cổ vũ
+- [HUR+](/vi/people/hur-plus-band) — Á quân DD52, nhóm nhạc duy nhất vẫn còn phát hành album sau sáu năm. "Không giống nhóm nhạc Hàn mới có cơ hội không thua nhóm nhạc Hàn."
+- [Liên Dĩnh](/vi/people/lien-ying) — Vũ công chính của HUR+, trường hợp thực nghiệm về việc thành viên nhóm nhạc nữ Đài Loan đi con đường solo.
+- [Dương Thừa Lâm](/vi/people/rainie-yang) — Huấn luyện viên chính của DD52, câu chuyện 25 năm tự giành lấy quyền tự chủ từ hệ thống thần tượng của chính bà.
+- [Thái Y Lâm](/vi/people/jolin-tsai) (Jolin Tsai) — "Thiên hậu tài năng" của Đài Loan, [Liên Dĩnh](/vi/people/lien-ying) đã công khai gọi bà là "vị thần của tôi".
+- [Nhạc Pop Đài Loan](/vi/music/golden-melodies-legacy-taiwan-pop-music) — Cách Đài Loan chiếm giữ vị trí trung tâm trong bản đồ âm nhạc Hoa ngữ.
+- [Văn hóa bóng chày Đài Loan](/vi/culture/taiwan-baseball-culture) — Nguồn gốc của văn hóa cổ vũ, điểm tiếp cận của Cosmic Angels.
 
 ## Tài liệu tham khảo
 
-[^1]: [S.H.E - Wikipedia](https://zh.wikipedia.org/wiki/S.H.E) — Mục nhập Wikipedia, ghi lại thành lập S.H.E năm 2001, kỷ lục bán đĩa, vị trí lịch sử của nhóm nữ Hoa ngữ.
+[^1]: [S.H.E - Wikipedia](https://zh.wikipedia.org/wiki/S.H.E) — Mục từ Wikipedia, ghi lại sự ra mắt năm 2001 của S.H.E, kỷ lục doanh số album và vị thế lịch sử của nhóm nhạc nữ Hoa ngữ.
 
-[^2]: [1.3 tỷ bố trí chuỗi ngành công nghiệp thần tượng - Tạp chí Gương](https://www.mirrormedia.mg/story/20200622insight001/) — Báo cáo chuyên sâu của Tạp chí Gương năm 2020, tiết lộ phân bổ ngân sách 1.3 tỷ của DD52 (bài hát gốc 18 triệu, phần cứng gấp 2.5 lần của Đường dẫn sao), và 19 năm kể từ S.H.E không có nhóm nữ thành công quy mô lớn, khoảng trống thị trường mà chương trình muốn đột phá.
+[^2]: [Đầu tư 130 triệu cho chuỗi cung ứng thần tượng - Mirror Media](https://www.mirrormedia.mg/story/20200622insight001/) — Phóng sự chuyên sâu năm 2020 của Mirror Media, tiết lộ phân bổ ngân sách 130 triệu của DD52 (18 triệu cho ca khúc gốc, phần cứng gấp 2,5 lần Star Avenue), cũng như khoảng trống thị trường sau 19 năm kể từ S.H.E không có nhóm nhạc nữ lớn thành công và tham vọng đột phá của chương trình.
 
-[^3]: [Bộ lạc kim cương DD52 - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%8F%B1%E6%A0%BC%E4%B8%96%E4%BB%A3) — Mục nhập Wikipedia, ghi lại danh sách 104 người bốn nhóm hoàn chỉnh, huấn luyện viên chính Dương Trinh Lân Phan Vệ Bạch, đêm chung kết Trái tim lửa 57.9 điểm so với Lốc xoáy Đen 55.4 điểm, Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 56.
+[^3]: [Thế hệ Kim cương DD52 - Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%8F%B1%E6%A0%BC%E4%B8%96%E4%BB%A3) — Mục từ Wikipedia, ghi lại danh sách đầy đủ 104 người chia làm bốn nhóm, huấn luyện viên chính Dương Thừa Lâm và Phan Vĩ Bách, kết quả chung kết Blaze Love 57,9 điểm vs Hurricane 55,4 điểm, Giải Chương trình Giải trí Kim Chung lần thứ 56.
 
-[^4]: [Cho HUR tàn trá năm mươi triệu - NOWnews](https://www.nownews.com/news/6221950) — Báo cáo NOWnews năm 2023, trích dẫn câu nói của Felipe.Z "Khác biệt càng nhiều càng tốt" "Chúng ta đang tiến hành một sự phát triển của ngành công nghiệp", khoảng cách giữa đầu tư năm mươi triệu và nhu cầu thực tế ba đến bốn trăm triệu.
+[^4]: [Đầu tư 50 triệu cho HUR - NOWnews](https://www.nownews.com/news/6221950) — Tin tức năm 2023 của NOWnews, trích dẫn lời Felipe "càng khác biệt càng tốt", "chúng tôi đang thúc đẩy một ngành công nghiệp", và sự chênh lệch giữa khoản đầu tư 50 triệu với nhu cầu thực tế 300-400 triệu.
 
-[^5]: [DD52 vô địch thoải mái sau ra mắt? - Medium](https://medium.com/choosebp/菱格世代dd52-hur-g-o-f-6dfa2489de1e) — Phân tích tiếng nói mạng xã hội, G.O.F 517 bài / PINK FUN 621 bài / HUR 604 bài, tiếng nói vô địch thấp nhất, á quân lại sống lâu nhất.
+[^5]: [Quán quân DD52 ra mắt xong là thuận buồm xuôi gió? - Medium](https://medium.com/choosebp/菱格世代dd52-hur-g-o-f-6dfa2489de1e) — Phân tích sức ảnh hưởng cộng đồng: G.O.F 517 lượt / PINK FUN 621 lượt / HUR 604 lượt, sức ảnh hưởng của quán quân thấp nhất, á quân lại tồn tại lâu nhất.
 
-[^6]: [Nguyên tử thiếu niên - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B4) — Mục nhập Wikipedia, ghi lại tám mươi người tám hành tinh phân nhóm, danh sách 7 nhóm 34 người ra mắt, U:NUS vô địch / Ozone nhóm nổi tiếng, Giải thưởng Đạo diễn tại Lễ trao giải Chuông vàng lần thứ 58.
+[^6]: [Atom Boyz - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B4) — Mục từ Wikipedia, ghi lại việc chia nhóm theo tám hành tinh, danh sách 34 người thuộc 7 nhóm ra mắt, U:NUS là quán quân / Ozone là nhóm nổi tiếng, Giải Đạo diễn Kim Chung lần thứ 58.
 
-[^7]: [Nguyên tử thiếu niên bảy nhóm sụt giảm dốc về mặt độ phổ biến - Mạng Nhận xét Quan trọng](https://www.thenewslens.com/) — Bài phân tích của Mạng Nhận xét Quan trọng, chỉ ra sau một năm ra mắt của Nguyên tử thiếu niên "sụt giảm dốc", bảy nhóm chia sẻ khán giả có hạn, thiếu sân khấu phát hành bài hát, công ty quản lý không mở rộng thị trường nước ngoài.
+[^7]: [Sự sụt giảm mức độ nổi tiếng của bảy nhóm Atom Boyz - Keynote Comment](https://www.thenewslens.com/) — Bài phân tích của Keynote Comment, chỉ ra sự "sụt giảm nghiêm trọng" sau một năm ra mắt của bảy nhóm Atom Boyz, việc chia sẻ khán giả hạn hẹp, thiếu sân khấu quảng bá và công ty quản lý chưa mở rộng thị trường nước ngoài.
 
-[^8]: [Cô gái tương lai - Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9C%AA%E4%BE%86%E5%B0%91%E5%A5%B3) — Mục nhập Wikipedia, ghi lại định dạng thi đấu sáu nhóm, Gấu nhỏ xanh lam chín vòng sáu lần vô địch, GenBlue ra mắt Hàn Quốc 2024 đơn ca 〈COCOCO〉, Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 59.
+[^8]: [Future Girls - Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9C%AA%E4%BE%86%E5%B0%91%E5%A5%B3) — Mục từ Wikipedia, ghi lại thể thức đối đầu sáu nhóm, GenBlue giành 6 lần vô địch trong 9 vòng, đĩa đơn ra mắt tại Hàn Quốc 〈COCOCO〉 năm 2024, Giải Chương trình Giải trí Kim Chung lần thứ 59.
 
-[^9]: [Ảo ảnh đỏ sẫm bị phê bình quá xâm lợi - NOWnews](https://www.nownews.com/news/6248884) — Báo cáo NOWnews về câu trả lời của Felipe.Z khi nhận phê bình từ ban giám khảo chương trình về biểu diễn HUR+ "quá xâm lợi": "Sống trong thời đá sao?"
+[^9]: [Crimson Phantom bị đánh giá quá hung hăng - NOWnews](https://www.nownews.com/news/6248884) — Tin tức của NOWnews về việc Felipe đáp trả ban giám khảo chỉ trích màn trình diễn của HUR+ là "quá hung hăng": "Các người đang sống ở thời kỳ đồ đá à?"
 
-[^10]: [Nguyên tử thiếu niên 2 - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B42) — Mục nhập Wikipedia, ghi lại năm mươi bốn người sáu hành tinh, F.F.O / ARKis ra mắt, Giải thưởng Chương trình Giải trí tại Lễ trao giải Chuông vàng lần thứ 60, hệ thống Trần Nhân Hùng liên tiếp bốn kỳ giành Chuông vàng.
+[^10]: [Atom Boyz 2 - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E5%AD%90%E5%B0%91%E5%B9%B42) — Mục từ Wikipedia, ghi lại 54 người chia làm sáu hành tinh, sự ra mắt của F.F.O / ARKis, Giải Chương trình Giải trí Kim Chung lần thứ 60, hệ thống Chiêm Nhân Hùng giành bốn giải Kim Chung liên tiếp.
 
-[^11]: [Vũ trụ Đội cổ vũ - Wikipedia](https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%95%A6%E5%95%A6%E9%9A%8A) — Mục nhập Wikipedia, ghi lại Eun Hyuk chủ trì, sơ tuyển gần 800 người lấy 30 người, sản xuất độc lập Đài Vệ Lai thoát khỏi hệ thống Trần Nhân Hùng, khởi động tháng 3 năm 2026.
+[^11]: [Cosmic Angels - Wikipedia](https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%95%A6%E5%95%A6%E9%9A%8A) — Mục từ Wikipedia, ghi lại việc Eunhyuk dẫn chương trình, tuyển chọn 30 người từ gần 800 ứng viên, do Videoland sản xuất thoát ly khỏi hệ thống Chiêm Nhân Hùng, phát sóng tháng 3 năm 2026.
 
-[^12]: [AKB48 Team TP - Wikipedia](https://en.wikipedia.org/wiki/AKB48_Team_TP) — Mục nhập Wikipedia tiếng Anh, ghi lại ra mắt 2018, khủng hoảng tài chính, AKS chấm dứt cấp phép, đổi tên Team TP, quay trở lại TPE48 năm 2026, dòng thời gian hoàn chỉnh tám năm.
+[^12]: [AKB48 Team TP - Wikipedia](https://en.wikipedia.org/wiki/AKB48_Team_TP) — Mục từ Wikipedia tiếng Anh, ghi lại sự ra mắt năm 2018, khủng hoảng tài chính, việc AKS chấm dứt ủy quyền, đổi tên thành Team TP và hành trình tám năm trở lại TPE48 vào năm 2026.
 
-[^13]: [CheerSPOT kế hoạch ứng viên Đài-Nhật-Thái - Threads](https://www.threads.com/@cheerspottw/post/DRwI5LGEi_Z) — Bài viết kế hoạch ứng viên CheerSPOT năm 2025, ghi lại kế hoạch ứng viên kèm theo phát hành EP 《EZ》 của Liên Vinh, quảng cáo ứng viên phát trực tiếp đồng thời tại ba nơi: Đài Loan, Nhật Bản, Thái Lan, giới hạn 500 bộ.
+[^13]: [CheerSPOT Dự án ủng hộ Đài-Nhật-Thái - Threads](https://www.threads.com/@cheerspottw/post/DRwI5LGEi_Z) — Bài đăng dự án ủng sự năm 2025 của CheerSPOT, ghi lại các quảng cáo ủng hộ đồng thời tại Đài Loan, Nhật Bản và Thái Lan cho EP "EZ" của Liên Dĩnh, giới hạn 500 bộ.
