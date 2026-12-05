@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T04:41:06+08:00",
-    "zhCommitHead": "0f27ee7fc5",
+    "lastUpdated": "2026-12-06T05:11:18+08:00",
+    "zhCommitHead": "14ea2d9d32",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1210,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 7,
         "metadata_stale": 23,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1210,
-        "fresh": 1174,
+        "fresh": 1175,
         "stale": 4,
         "metadata_stale": 24,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1210,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 9,
         "metadata_stale": 24,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "es": {
         "total_zh": 1210,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 11,
         "metadata_stale": 22,
-        "missing": 8,
+        "missing": 7,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1210,
-        "fresh": 1172,
+        "fresh": 1173,
         "stale": 7,
         "metadata_stale": 24,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       },
       "vi": {
@@ -64592,8 +64592,8 @@
           "sourceContentHash": "sha256:6ceb4537a3a1b038",
           "sourceBodyHash": "sha256:1552e5d243b14d6d",
           "translatedAt": "2026-12-05T18:52:30.650532+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "14ea2d9d",
+          "translationLastModified": "2026-12-06T04:41:06+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 65193,
@@ -68253,7 +68253,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-05T20:41:27.317638+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 62988,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -80890,19 +80903,71 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T20:32:11.063363+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 47920,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T20:48:55.624913+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 50252,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T20:53:16.534874+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 57336,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T21:02:08.503548+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 57985,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -86555,8 +86620,8 @@
           "sourceContentHash": "sha256:185ab3b992900167",
           "sourceBodyHash": "sha256:aed9c312bdc8464d",
           "translatedAt": "2026-12-05T20:28:49.068905+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "14ea2d9d",
+          "translationLastModified": "2026-12-06T04:41:06+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 64901,
