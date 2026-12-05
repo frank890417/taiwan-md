@@ -1,15 +1,23 @@
 id: 不客氣
 category: daily-life
 fork_type: semantic
+auto_convert: false # 2026-12-05：道謝回答義兩岸通用，轉換器會把正文的「不客氣」改成「不會」
 
 display:
   taiwan: 不會
   china: 不客氣
 
-notes: ''
+notes: |
+  ⚠️ 本條分歧待重判（2026-12-05 用語趨勢輪）：《兩岸常用詞典》「不客氣」回應道謝的義項沒有「陸」標記，
+  兩岸差別只在讀音標注。台灣人回道謝常說「不會」（台語「免客氣」的對應），但「不客氣」台灣也說，
+  聯合新聞網 2024 年報導下的台灣留言：「對，我們都說不會或是不用謝、不客氣等」。
+  現在的頁面會說「不客氣是中國大陸的常見說法」，這句不成立；整條要改判還是撤下，交觀察者決定（OBSERVER-QUEUE）。
+  本輪先關掉轉換器，避免「他不客氣地吃起來」被改成「他不會地吃起來」。
 
 sources:
   - 'fanhuaji-config'
+  - https://www.moedict.tw/c/%E4%B8%8D%E5%AE%A2%E6%B0%A3.json
+  - https://udn.com/news/story/120911/7941995
 
 added: '2026-03-31'
-updated: '2026-03-31'
+updated: '2026-12-05'

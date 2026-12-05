@@ -17,14 +17,18 @@ notes: |
   屬中國方言源，不是網路新造詞；分歧只在欺騙義，「晃動」義不算。
   誠信標註：「唬弄」《重編》無詞條，兩岸常用詞典有（亦作「糊弄」）。
   台灣欄目前缺台灣網友原話，下方欠條記著。
+  2026-12-05 補：PTT HuGe 板 2010-04-24 有網友把「忽悠: 欺騙」列進「內地／大陸用詞」對照，台灣網友十六年前就把它當需要解釋的外來詞。
+  「唬爛」《兩岸常用詞典》標「臺」，義為吹牛、誇大不實，跟欺騙義只部分重疊，不寫進台灣欄；「晃點」三部辭典都沒收。
 pending_verification:
-  question: 台灣口語對應「忽悠」的實際說法是什麼？「唬弄」目前只有辭典，「晃點」「唬爛」只有網路文章摘要。
-  needs: 補台灣網友或媒體的原話，以及東北方言來源的辭書出處。
+  question: 台灣網友在「欺騙、哄人」這個義項上實際說什麼（唬弄／騙／唬爛）？
+  needs: 台灣網友或媒體的原話；東北方言辭書原文（《东北方言大词典》2012 有書目，線上只見前頁）。
   opened: '2026-11-05'
 sources:
   - https://www.moedict.tw/c/%E5%BF%BD%E6%82%A0.json
   - https://dict.revised.moe.edu.tw/search.jsp?word=忽悠&md=1
   - https://www.moedict.tw/c/%E5%94%AC%E5%BC%84.json
   - https://en.wikipedia.org/wiki/Huyou_skits
+  - https://www.ptt.cc/bbs/HuGe/M.1272100779.A.894.html
+  - https://www.moedict.tw/c/%E5%94%AC%E7%88%9B.json
 added: '2026-11-05'
-updated: '2026-11-05'
+updated: '2026-12-05'

@@ -1,0 +1,25 @@
+id: 文旦
+category: food
+fork_type: semantic
+auto_convert: false # 兩岸同形，收錄目的是保存誤判紀錄
+display:
+  taiwan: 文旦 / 柚子
+  china: 文旦 / 柚子
+etymology:
+  origin: 中秋前後的麻豆文旦。2024 年 9 月 Threads 有人說「在台灣請說柚子，我們沒有叫文旦的東西」，風傳媒以〈「在台灣請說柚子！」文旦被指是支語〉報導，柚農回「麻豆文旦是學名」。2026 年 9 月 NOWnews 舊事重提，引農糧署說法：文旦是柚類的一種，俗稱的柚子大多是指文旦，但文旦只是柚子的其中一種。《重編國語辭典》收「文旦」，說明是柚的栽培品種、臺灣廣為栽培；教育部《臺灣台語常用詞辭典》也收「文旦 bûn-tàn」。
+  fork_cause: 沒有分歧。指認來自把品種名跟統稱弄混。
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  ⚠️ 誤判案例：「文旦是支語」不成立，文旦是台灣產業端與辭典都在用的品種名，台語也有讀音。
+  原貼文沒有「支語」兩個字，報導正文寫「中國用詞」，「支語」只出現在媒體標題。
+  品種原產華南是植物來源，不是用語從中國傳入的證據。
+sources:
+  - https://www.storm.mg/lifestyle/5236637
+  - https://www.nownews.com/news/6877697
+  - https://www.moedict.tw/a/%E6%96%87%E6%97%A6.json
+  - https://sutian.moe.edu.tw/zh-hant/su/873/
+added: '2026-12-05'
+updated: '2026-12-05'

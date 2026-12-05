@@ -1,0 +1,27 @@
+id: 誤區
+category: daily-life
+subcategory: 日常用語
+fork_type: A
+display:
+  taiwan: 錯誤 / 錯誤觀念
+  china: 誤區
+etymology:
+  origin: 《兩岸常用詞典》把「誤區」標為大陸用語，釋義是長期形成的錯誤認識或做法，例句「走出誤區」。台灣網友已經會用：2025 年 10 月 PTT 有人發文「覺得出國便宜實際上是感覺誤區吧」，推文馬上回「錯誤就錯誤，三小誤區，又是哪來的支語」；同年 5 月另一篇標題「進入了減肥的誤區?」底下則沒人指認。
+  fork_cause: 中國養生、理財、教育類內容大量用「走出誤區」「X 大誤區」當標題，台灣讀者跟著吸收。
+usage:
+  taiwan_formal: false
+  taiwan_casual: true
+status: emerging
+notes: |
+  被指認與被自用同時存在，還在滲透中。
+  誠信標註：「迷思」作為台灣對應說法，本輪只有搜尋摘要（uptogo、三立「迷思」標籤頁），沒有讀到原頁，所以先不寫進值；「錯誤」有推文原話支持。
+pending_verification:
+  question: 台灣媒體與日常說「X 大誤區」的地方，原本多半寫「迷思」嗎？
+  needs: 讀到一兩頁台灣媒體用「迷思」對應同一語境的原文。
+  opened: '2026-12-05'
+sources:
+  - https://www.moedict.tw/~%E8%AA%A4%E5%8D%80.json
+  - https://www.ptt.cc/bbs/Gossiping/M.1760371794.A.33F.html
+  - https://www.ptt.cc/bbs/Gossiping/M.1746181959.A.944.html
+added: '2026-12-05'
+updated: '2026-12-05'

@@ -1,0 +1,24 @@
+id: 投屏
+category: tech
+subcategory: 硬體與裝置
+fork_type: A
+display:
+  taiwan: 投放 / 投影 / 鏡射
+  china: 投屏
+etymology:
+  origin: 把手機或電腦畫面送到電視上的動作。Google 台灣繁中說明頁〈從 Chrome 投放到電視〉寫「你投放的影片或圖片會顯示在電腦和電視上」；BenQ 台灣 2021 年的教學標題是「手機畫面投影／鏡射到電視」，正文說「把手機、平板甚至電腦的畫面或影片投放到電視上」。同一頁正文沒出現「投屏」，標籤卻掛著「手機投屏」。中國說「投屏」，華為中國支援頁、中國社群新聞（例如網民在商場「投屏」悼念）都這樣用。
+  fork_cause: 「屏」系詞族（鎖屏、黑屏、截屏、大屏）的一員，台灣介面在地化走「畫面／螢幕／投放」，中國走「屏」。
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: shifting
+notes: |
+  台灣廠商頁面正文用投影、鏡射，標籤放「投屏」，看起來是在接搜尋流量，這是推論，來源沒有明說。
+  本輪沒找到台灣網友逐字指認「投屏」是支語的原文。
+  港澳：App Store 上「鏡像投屏」類 App 有港澳區上架（僅搜尋摘要），不足以判港澳源。
+sources:
+  - https://support.google.com/chromecast/answer/3228332?hl=zh-Hant
+  - https://www.benq.com/zh-tw/knowledge-center/technology/tv-how-to-wirelessly-project-mobile-phone-to-television.html
+  - https://www.ptt.cc/bbs/Gossiping/M.1760005260.A.46E.html
+added: '2026-12-05'
+updated: '2026-12-05'

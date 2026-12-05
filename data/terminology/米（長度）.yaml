@@ -1,0 +1,27 @@
+id: 米（長度）
+category: daily-life
+subcategory: 度量衡
+fork_type: semantic
+auto_convert: false # 同形風險極高（食物的米），且「米」在台灣也是法定名稱
+display:
+  taiwan: 公尺 / 米
+  china: 米
+etymology:
+  origin: 公制長度單位 meter 的名稱。2026 年 7 月 PTT 有人發〈脆熱議：米是支語，台灣叫公尺！〉，說「明明就有公尺可以用」。台灣法規的答案在經濟部公告《法定度量衡單位及其所用之倍數、分數之名稱、定義及代號》：長度基本單位寫「米或公尺 (meter)」，代號「m（米或公尺）」。標準檢驗局 113 年版《法定度量衡單位使用指南》說「105 年以後長度基本單位『m』採用『米』或『公尺』並行」，而且指南本身「如非另有必要」一律寫「米」。《重編國語辭典》也把「公尺」解釋成「法制單位『米』的俗稱」。
+  fork_cause: 兩邊都合法，差在日常偏好。台灣口語多說公尺，法規與標準文件兩個並列，中國只說米。
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  ⚠️ 誤判案例：「米是支語」不成立，米在台灣是法定名稱，政府指南正式行文用米。
+  誠信標註：「105 年以前法定名只有米」是從指南與辭典推出來的，74 年與 92 年版公告原文沒讀到。
+  日常生活與新聞裡公尺與米哪個多，本輪沒有語料資料。PTT 推文「米是日據時代來的」沒有查證，不採。
+  同一份公告也把厘米、千米、毫米列為法定名稱，詞庫裡 公分／公里／公釐 等條目的方向待回看（見 OBSERVER-QUEUE）。
+sources:
+  - https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100052
+  - https://www.bsmi.gov.tw/wSite/public/Data/f1564455164912.pdf
+  - https://www.bsmi.gov.tw/wSite/public/Data/f1719287903616.pdf
+  - https://www.moedict.tw/a/%E5%85%AC%E5%B0%BA.json
+added: '2026-12-05'
+updated: '2026-12-05'
