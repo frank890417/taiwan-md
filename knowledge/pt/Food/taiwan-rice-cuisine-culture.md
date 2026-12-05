@@ -1,16 +1,16 @@
 ---
-title: 'Cultura Alimentar de Taiwan'
-description: 'De 85 kg a 42 kg por ano: A revolução alimentar e a persistência cultural de uma nação do arroz'
+title: 'Cultura Alimentar do Arroz em Taiwan'
+description: 'O consumo anual de arroz por pessoa em Taiwan caiu de 85 kg em 1985 para 42,1 kg em 2024, e em 2022 o consumo de carne superou o de cereais pela primeira vez. Desde o arroz de alta qualidade do período colonial japonês e os fios de arroz soprados pelo vento de Jiujing em Hsinchu, até a disputa entre os diferentes estilos de zongzi do norte e sul no Festival do Barco Dragão e as iguarias de arroz festivas, o arroz já foi a própria definição de uma refeição principal. Diante da onda de alimentação fora de casa, plataformas de entrega e ocidentalização da dieta, a panificação com farinha de arroz, as marcas locais e a educação alimentar e agrícola estão tentando fazer com que esta ilha de arroz recupere o senso de ritual de comer ao redor da mesa.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Alimentação à base de arroz',
-    'Arroz',
-    'Cultura tradicional',
-    'Comida festiva',
-    'Agricultura',
-    'Mudança alimentar',
+    'consumo de arroz',
+    'arroz',
+    'cultura tradicional',
+    'comidas festivas',
+    'agricultura',
+    'mudanças alimentares',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Zongzi do Festival do Meio do Verão'
+imageAlt: 'Zongzi do Festival do Barco Dragão'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-23T22:11:58+08:00'
+translatedAt: '2026-12-05T14:46:49.938943+00:00'
 ---
 
 # Cultura Alimentar de Taiwan

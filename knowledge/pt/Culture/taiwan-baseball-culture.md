@@ -1,16 +1,16 @@
 ---
 title: 'Cultura do Beisebol em Taiwan'
-description: 'Das lendas dos jovens de Hongye até o suor e lágrimas da CPBL — como o beisebol se tornou o "esporte nacional" de Taiwan'
+description: 'Em 25 de agosto de 1968, crianças da etnia Bunun da Escola Primária Hongye, no município de Yanping, Taitung, usando tacos de madeira feitos à mão, derrotaram a estrela do beisebol infantil japonês por 7 a 0. Esta vitória deu início à era de ouro do beisebol em Taiwan. Desde a conquista do campeonato mundial pela equipe Jinlong em 1969 e o início da liga profissional em 1990, passando pelos baixos momentos dos escândalos de manipulação de jogos até o palco da MLB com as duas temporadas consecutivas de 19 vitórias de Chien-Ming Wang, este esporte originário dos Estados Unidos carrega a memória coletiva e a identidade do povo taiwanês, sendo oficialmente chamado de "esporte nacional" desde o ano 2000.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'beisebol',
     'CPBL',
-    'jovens de Hongye',
+    'Beisebol Infantil de Hongye',
     'esporte nacional',
     'esportes',
-    'Wang Chien-min',
+    'Chien-Ming Wang',
     'efeito Shohei Ohtani',
   ]
 subcategory: '運動文化'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-25T16:58:26+08:00'
+translatedAt: '2026-12-05T14:24:33.167145+00:00'
 ---
 
 # Cultura do Beisebol em Taiwan

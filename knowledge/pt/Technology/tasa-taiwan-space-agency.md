@@ -1,6 +1,6 @@
 ---
-title: 'Centro Espacial Nacional: Trinta e dois anos para um país sem nome ter uma agência espacial'
-description: "Em 1991, era chamado de 'Escritório Preparatório', sem nome, sem foguetes e sem território próprio. Trinta e dois anos depois, ele colocou Taiwan no nome; agora, o centro de controle em Hsinchu monitora os batimentos cardíacos de nove satélites 24 horas por dia. No dia do terremoto de Hualien em 04/03, reconfigurou a missão seis minutos após o tremor e realizou imagens em três horas. Ele está completando a última peça: um foguete de lançamento próprio e uma missão lunar já aprovada, com lançamento previsto para, no mínimo, 2028."
+title: 'Centro Espacial Nacional: trinta e dois anos para criar uma agência espacial para um país que ainda não tem um nome oficial'
+description: 'Quando foi criado em 1991, era apenas o "Escritório de Preparação do Programa Espacial Nacional", sem sequer ter um nome oficial. Trinta e dois anos depois, transformou-se em uma pessoa jurídica administrativa, com o nome em inglês mudando de NSPO para TASA, pela primeira vez incluindo "Taiwan" no nome. Hoje, o centro de controle de Hsinchu monitora 24 horas por dia nove satélites em órbita; seis minutos após o terremoto de Hualien em 3 de abril, reconfigurou a missão do FORMOSAT-5 e obteve imagens em três horas. Durante trinta anos, disse publicamente que observava o tempo, até o FORMOSAT-8 admitir que observava movimentos militares; a última peça do quebra-cabeça é o foguete orbital próprio na década de 2030 e a missão lunar o mais cedo em 2028.'
 date: 2026-06-04
 category: 'Technology'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Centro Espacial Nacional',
     'TASA',
     'Tecnologia Espacial',
-    'Wu Zongxin',
-    'Fuwei',
+    'Wu Tsung-hsin',
+    'FORMOSAT',
     'Soberania Espacial',
   ]
 subcategory: '太空與前沿'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Visual oficial do sistema de satélites ópticos da Fuwei número oito do Centro Espacial Nacional'
+imageAlt: 'Visualização oficial da galáxia do satélite de sensoriamento remoto óptico FORMOSAT-8 do Centro Espacial Nacional'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T06:19:35.281339+00:00'
+translatedAt: '2026-12-05T13:28:07.176920+00:00'
 ---
 
 Em 2016, no videoclipe de 〈Wangu〉 (Teimoso) do Mayday, um homem de meia-idade constrói foguetes em uma área desolada. Ele é tratado como um louco que sonha acordado e, no final, voa para o céu carregando um foguete feito por ele mesmo. A maioria dos taiuanês descobriu Wu Zongxin pela primeira vez não através de nenhuma instituição nacional, mas sim por este videoclipe: aquele senhor do foguete [^1].

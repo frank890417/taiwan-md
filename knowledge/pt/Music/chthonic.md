@@ -1,16 +1,16 @@
 ---
-title: 'Chthonic: a banda que canta a história de Taiwan no black metal'
-description: 'Chthonic é uma banda taiwanesa de heavy metal formada em 1995 em Taipé, tendo como núcleo o black metal, o erhu, o taiwanês, a mitologia de Taiwan, narrativas de espíritos e traumas históricos, levando a Lin Tou-jie, o Incidente de Wushe, o Incidente 228, os Voluntários Takasago, o Terror Branco e a questão da soberania de Taiwan aos palcos internacionais do metal. Não é apenas o pano de fundo da carreira política de Freddy Lim, mas um corpo criativo sustentado em conjunto pelos integrantes Freddy, Doris, Jesse, Dani e CJ.'
+title: 'Chthonic: A banda que canta a história de Taiwan através do Black Metal'
+description: "Formada em Taipei em 1995, é descrita pelo Taipei Times como a primeira banda de black metal de Taiwan. Com o black metal, o erhu, o taiwanês, a mitologia taiwanesa e narrativas sobre espíritos como núcleo, a banda levou temas como a Lenda da Irmã Lintou, o Incidente de Wushe, o Incidente 228, os Voluntários Takasago, o Terror Branco e questões de soberania de Taiwan para o cenário internacional do metal. Em 2003, venceu o prêmio de Melhor Banda no 14º Golden Melody Awards com o álbum 'Eternal Doom'. A banda não é apenas o pano de fundo antes da carreira política do vocalista Freddy Lim, mas um corpo criativo completo sustentado pelos membros Freddy, Doris, Jesse, Dani e CJ."
 date: 2026-07-10
 category: 'Music'
 tags:
   [
     'Chthonic',
     'CHTHONIC',
-    'heavy metal',
-    'black metal',
-    'taiwanês',
-    'história de Taiwan',
+    'Heavy Metal',
+    'Black Metal',
+    'Taiwanês',
+    'História de Taiwan',
     'Freddy Lim',
   ]
 subcategory: '重金屬 / 台灣史'
@@ -32,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-09T19:34:16+08:00'
+translatedAt: '2026-12-05T14:18:53.902420+00:00'
 ---
 
 # Chthonic: a banda que canta a história de Taiwan no black metal
