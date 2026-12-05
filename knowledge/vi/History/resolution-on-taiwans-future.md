@@ -1,6 +1,6 @@
 ---
 title: 'Bản quyết định Tương lai Đài Loan: Hai từ «hiện nay», đã đủ hai mươi bảy năm'
-description: 'Năm 1999, Lãm Trắc Thủy thêm từ «hiện nay» vào trước «quốc hiệu Trung Hoa Dân Quốc», khiến phe Dân tiến rất bất mãn. Hai từ này vừa an ủi phe độc lập vừa thu hút cử tri trung lập, mở cánh cửa cho lần đầu tiên thay đổi đảng nắm quyền vào năm 2000. Hai mươi bảy năm sau, thế hệ trẻ Đài Loan cho rằng «Đài Loan từ lâu đã độc lập» là điều hiển nhiên, nhưng họ không biết kiến thức này xuất phát từ một tài liệu mang tính mơ hồ.'
+description: 'Năm 1999, Lâm Trọc Thủy thêm từ «hiện nay» vào trước «quốc hiệu Trung Hoa Dân Quốc», khiến phe Dân tiến rất bất mãn. Hai từ này vừa an ủi phe độc lập vừa thu hút cử tri trung lập, mở cánh cửa cho lần đầu tiên thay đổi đảng nắm quyền vào năm 2000. Hai mươi bảy năm sau, thế hệ trẻ Đài Loan cho rằng «Đài Loan từ lâu đã độc lập» là điều hiển nhiên, nhưng họ không biết kiến thức này xuất phát từ một tài liệu mang tính mơ hồ.'
 date: 2026-05-17
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Đảng Dân tiến',
     'Bản quyết định Tương lai',
     'Đường lĩnh sự độc lập Đài Loan',
-    'Lãm Trắc Thủy',
+    'Lâm Trọc Thủy',
     'Kuo Ching-chang',
     'Chen Chung-hsin',
     'Quan hệ hai bờ eo biển',
@@ -41,21 +41,21 @@ translatedAt: '2026-10-10T09:17:00+08:00'
 
 # Bản quyết định Tương lai Đài Loan: Hai từ «hiện nay», đã đủ hai mươi bảy năm
 
-> **30 giây tóm tắt:** Ngày 8 tháng 5 năm 1999, Đảng Dân tiến thông qua Bản quyết định Tương lai Đài Loan tại Kaohsiung, hoàn thành chuyển đổi hướng đi bằng câu «Đài Loan, dĩ nhiên theo hiến pháp hiện hành gọi là Trung Hoa Dân Quốc, nhưng không thuộc sở về Trung Hoa Nhân Dân Cộng hòa». Hai từ «hiện nay» mà Lãm Trắc Thủy thêm vào trước «quốc hiệu» khiến phe độc lập cảm thấy «có cơ hội thay đổi trong tương lai», trong khi cử tri trung lập thấy «Đảng Dân tiến cuối cùng cũng thực tế rồi». Tài liệu này mở ra cánh cửa cho lần đầu tiên thay đổi đảng nắm quyền vào năm 2000, đồng thời trở thành nền tảng cho suốt hai mươi bảy năm truyền luận hai bờ eo biển kể từ đó, cho đến ngày hôm nay vẫn chưa ai dám làm rõ sự mơ hồ của nó.
+> **30 giây tóm tắt:** Ngày 8 tháng 5 năm 1999, Đảng Dân tiến thông qua Bản quyết định Tương lai Đài Loan tại Kaohsiung, hoàn thành chuyển đổi hướng đi bằng câu «Đài Loan, dĩ nhiên theo hiến pháp hiện hành gọi là Trung Hoa Dân Quốc, nhưng không thuộc sở về Trung Hoa Nhân Dân Cộng hòa». Hai từ «hiện nay» mà Lâm Trọc Thủy thêm vào trước «quốc hiệu» khiến phe độc lập cảm thấy «có cơ hội thay đổi trong tương lai», trong khi cử tri trung lập thấy «Đảng Dân tiến cuối cùng cũng thực tế rồi». Tài liệu này mở ra cánh cửa cho lần đầu tiên thay đổi đảng nắm quyền vào năm 2000, đồng thời trở thành nền tảng cho suốt hai mươi bảy năm truyền luận hai bờ eo biển kể từ đó, cho đến ngày hôm nay vẫn chưa ai dám làm rõ sự mơ hồ của nó.
 
 Mùa xuân năm 1999, Kuo Ching-chang nhận được một nhiệm vụ: viết một tài liệu mới về quan điểm hai bờ eo biển cho Đảng Dân tiến. Chen Shui-bian thông qua người đứng đầu bộ phận bí thư lúc bấy giờ là Ngoại Hoa (Nguyễn Tập Cương) đề xuất hướng đi, muốn thay thế «quốc gia Đài Loan» trong đường lĩnh sự độc lập bằng «Trung Hoa Dân Quốc», thu hút cử tri trung lập.[^1]
 
-Kuo Ching-chang viết «quốc hiệu Trung Hoa Dân Quốc». Lãm Trắc Thủy nhận bản nháp, thêm hai từ vào trước «quốc hiệu»: «hiện nay».
+Kuo Ching-chang viết «quốc hiệu Trung Hoa Dân Quốc». Lâm Trọc Thủy nhận bản nháp, thêm hai từ vào trước «quốc hiệu»: «hiện nay».
 
 «Hệ thống Dân tiến rất bất mãn.»[^2]
 
-«Hiện nay» ngụ ý quốc hiệu có thể thay đổi trong tương lai, làm suy giảm sức cam kết đối với cử tri trung lập. Nhưng Lãm Trắc Thủy kiên trì: nếu không thêm hai từ này, đương đẳn có nghĩa là Đảng Dân tiến chính thức chấp nhận Trung Hoa Dân Quốc làm quốc hiệu vĩnh viễn, phe độc lập không thể đồng ý. Ông tin rằng việc duy trì danh hiệu Trung Hoa Dân Quốc mang lại chi phí thực tế: các cơ quan đại diện nước ngoài có thể bị buộc phải đóng cửa, «quốc gia phải ra nước ngoài quan trọng hơn».[^3]
+«Hiện nay» ngụ ý quốc hiệu có thể thay đổi trong tương lai, làm suy giảm sức cam kết đối với cử tri trung lập. Nhưng Lâm Trọc Thủy kiên trì: nếu không thêm hai từ này, đương đẳn có nghĩa là Đảng Dân tiến chính thức chấp nhận Trung Hoa Dân Quốc làm quốc hiệu vĩnh viễn, phe độc lập không thể đồng ý. Ông tin rằng việc duy trì danh hiệu Trung Hoa Dân Quốc mang lại chi phí thực tế: các cơ quan đại diện nước ngoài có thể bị buộc phải đóng cửa, «quốc gia phải ra nước ngoài quan trọng hơn».[^3]
 
-Cuối cùng, Bản quyết định Tương lai Đài Loan đã được thông qua theo phiên bản của Lãm Trắc Thủy. Hai từ này vừa an ủi cả hai phía, đồng thời gieo mầm cho một sự mơ hồ trong chính trường Đài Loan mà đến ngày nay vẫn chưa ai dám giải quyết.
+Cuối cùng, Bản quyết định Tương lai Đài Loan đã được thông qua theo phiên bản của Lâm Trọc Thủy. Hai từ này vừa an ủi cả hai phía, đồng thời gieo mầm cho một sự mơ hồ trong chính trường Đài Loan mà đến ngày nay vẫn chưa ai dám giải quyết.
 
 ## Tám năm thay đổi hướng đi
 
-Khởi điểm của Bản quyết định Tương lai Đài Loan là năm 1991. Ngày 13 tháng 10 năm đó, Đảng Dân tiến thông qua Đường lĩnh sự độc lập, đề xuất «xây dựng một Cộng hòa Đài Loan có chủ quyền và độc lập tự chủ».[^4] Người soạn thảo chính là Lãm Trắc Thủy. Bản đề xuất kèm theo một điều kiện: mục tiêu xây dựng quốc gia «nên được toàn thể cư dân Đài Loan thông qua bình chọn cử tri quyết định», nhưng tín hiệu cốt lõi không mơ hồ: Đảng Dân tiến muốn xây dựng quốc gia.
+Khởi điểm của Bản quyết định Tương lai Đài Loan là năm 1991. Ngày 13 tháng 10 năm đó, Đảng Dân tiến thông qua Đường lĩnh sự độc lập, đề xuất «xây dựng một Cộng hòa Đài Loan có chủ quyền và độc lập tự chủ».[^4] Người soạn thảo chính là Lâm Trọc Thủy. Bản đề xuất kèm theo một điều kiện: mục tiêu xây dựng quốc gia «nên được toàn thể cư dân Đài Loan thông qua bình chọn cử tri quyết định», nhưng tín hiệu cốt lõi không mơ hồ: Đảng Dân tiến muốn xây dựng quốc gia.
 
 Bốn năm sau, ngày 14 tháng 9 năm 1995, tại Washington, Hoa Kỳ. Ngồi trong nhà tù chính trị hai mươi lăm năm, Thạch Minh Đức (Shih Ming-de), với tư cách Chủ tịch Đảng Dân tiến, nói với khán giả quốc tế một câu trở thành điểm xoay chiều: «Nếu Đảng Dân tiến lên làm chủ, không cần thiết và cũng sẽ không tuyên bố độc lập Đài Loan, vì Đài Loan đã độc lập được nửa thế kỷ rồi».[^5] Đối với cộng đồng quốc tế là an ủi, nhưng đối với phe độc lập trong nội bộ đảng là gây phẫn nộ. Câu nói này được tranh luận khẩn trương trong nội bộ đảng, cuối cùng trở thành sự đồng thuận của toàn bộ đảng, gieo mầm cho Bản quyết định Tương lai Đài Loan bốn năm sau.
 
@@ -69,19 +69,19 @@ Sau kết quả bầu cử, sự phản chiếu rất mạnh. Tháng 5 năm 1996
 
 Tất cả áp lực tích lũy từ mọi phía đều chỉ về một hướng: con đường độc lập xây dựng quốc gia không thể đi đến đâu, cần chuyển đổi thực tế không thể trì hoãn thêm.
 
-> **📝 Ghi chú biên tập viên:** Câu chuyện của Bản quyết định Tương lai Đài Loan thường được kể lại như «chiến thắng của phe thực tế». Nhưng những người thúc đẩy sự chuyển đổi hướng đi, đều là những người từng định nghĩa hướng đi ban đầu. Người nói «không cần phải tuyên bố độc lập» là Thạch Minh Đức — người đã trải qua hai mươi lăm năm trong nhà tù vì độc lập Đài Loan; Lãm Trắc Thủy — người từng soạn thảo Đường lĩnh sự độc lập — bốn năm sau, trong một tài liệu tiếp nối cùng tinh thần, ông thêm hai từ biến «xây dựng quốc gia» thành «công nhận hiện thực». Những người thúc đẩy sự chuyển đổi, đều là những người từng đi xa nhất trong hành trình ban đầu.
+> **📝 Ghi chú biên tập viên:** Câu chuyện của Bản quyết định Tương lai Đài Loan thường được kể lại như «chiến thắng của phe thực tế». Nhưng những người thúc đẩy sự chuyển đổi hướng đi, đều là những người từng định nghĩa hướng đi ban đầu. Người nói «không cần phải tuyên bố độc lập» là Thạch Minh Đức — người đã trải qua hai mươi lăm năm trong nhà tù vì độc lập Đài Loan; Lâm Trọc Thủy — người từng soạn thảo Đường lĩnh sự độc lập — bốn năm sau, trong một tài liệu tiếp nối cùng tinh thần, ông thêm hai từ biến «xây dựng quốc gia» thành «công nhận hiện thực». Những người thúc đẩy sự chuyển đổi, đều là những người từng đi xa nhất trong hành trình ban đầu.
 
 ## Ba người viết nên sự mơ hồ
 
 Chen Chung-hsin đư ra giải pháp thỏa thuận then chốt: không sửa đổi Đường lĩnh sự độc lập, nhưng đồng thời thông qua một bản quyết định mới. [^11] Chen Chung-hsin dùng bút danh là Hang Chi (杭之), từng làm biên tập viên tại Tạp chí Đài Loan Đẹp (美麗島雜誌), là một trong những trí thức sớm nhất tham gia vào hoạt động chính trị bằng lời viết. Giải pháp của ông trả lời chính xác thực tế chính trị trong nội bộ đảng: Đường lĩnh sự độc lập không được chạm vào, vì chạm vào nghĩa là đối đầu với phe đồng cam; nhưng nếu không bước ra khỏi khung của Đường lĩnh sự độc lập, cuộc bầu cử tổng thống năm 2000 sẽ không thắng. Sử dụng một tài liệu mới để vượt qua tài liệu cũ, để cả hai tồn tại mà không phủ nhận nhau — chính là bước đầu tiên của chiến lược mơ hồ.
 
-Nhóm soạn thảo gồm ba người, mỗi người đại diện cho một lực lượng khác nhau. Kuo Ching-chang là tác giả chính, đứng về phía Dân tiến thực tế; Chen Chung-hsin điều phối các phe, là một nhà trí thức chuyên nghiệp từ thời gian làm biên tập Tạp chí Đài Loan Đẹp cho đến nay; Lãm Trắc Thủy giữ chuẩn mực đường lĩnh, đại diện cho sự kiên định lý thuyết của Phong trào mới. Lãm Trắc Thủy tự mô tả: «(Tôi) đóng vai trò ngăn ngừa Bản quyết định Tương lai quá nghiêng về phía Chen Shui-bian và Hoa Ngoại». [^12]
+Nhóm soạn thảo gồm ba người, mỗi người đại diện cho một lực lượng khác nhau. Kuo Ching-chang là tác giả chính, đứng về phía Dân tiến thực tế; Chen Chung-hsin điều phối các phe, là một nhà trí thức chuyên nghiệp từ thời gian làm biên tập Tạp chí Đài Loan Đẹp cho đến nay; Lâm Trọc Thủy giữ chuẩn mực đường lĩnh, đại diện cho sự kiên định lý thuyết của Phong trào mới. Lâm Trọc Thủy tự mô tả: «(Tôi) đóng vai trò ngăn ngừa Bản quyết định Tương lai quá nghiêng về phía Chen Shui-bian và Hoa Ngoại». [^12]
 
 Ngày 8 tháng 5 năm 1999, Hội nghị đại biểu toàn quốc lần thứ tám của Đảng Dân tiến, lần thứ hai của Hội nghị toàn thể, Kaohsiung. Bản quyết định Tương lai Đài Loan được thông qua. [^13]
 
 Đoạn văn cốt lõi của tài liệu được viết rất tinh tế:
 
-> **✦** «Đài Loan là một quốc gia có chủ quyền độc lập, lãnh thổ của nó chỉ giới hạn ở Đài Loan, Hải Dương, Kim Tử và các đảo phụ thuộc, cùng với vùng biển và nước lãnh thổ theo quy định của luật pháp quốc tế. Đài Loan, dĩ nhiên theo hiến pháp hiện hành gọi là Trung Hoa Dân Quốc, nhưng không thuộc sở về Trung Hoa Nhân Dân Cộng hòa; bất kỳ thay đổi nào liên quan đến trạng thái độc lập cũng phải thông qua bình chọn của toàn thể cư dân Đài Loan».
+> **✦** «Đài Loan là một quốc gia có chủ quyền độc lập, lãnh thổ của nó chỉ giới hạn ở Đài Loan, Bành Hồ, Kim Môn, Mã Tổ và các đảo phụ thuộc, cùng với vùng biển và nước lãnh thổ theo quy định của luật pháp quốc tế. Đài Loan, dĩ nhiên theo hiến pháp hiện hành gọi là Trung Hoa Dân Quốc, nhưng không thuộc sở về Trung Hoa Nhân Dân Cộng hòa; bất kỳ thay đổi nào liên quan đến trạng thái độc lập cũng phải thông qua bình chọn của toàn thể cư dân Đài Loan».
 
 Lời mở đầu của Bản quyết định Tương lai Đài Loan ông đảng lại lịch sử dân chủ hoá của Đài Loan, chỉ ra «thông qua sự nỗ lực chung của Đảng Dân tiến và toàn dân trong nhiều năm đã buộc Đảng Quốc dân từ bỏ trạng thái khẩn cấp và độc quyền đảng, chấp nhận cải cách dân chủ», khiến Đài Loan «trở thành một quốc gia dân chủ độc lập thực sự». [^27] Bảy điểm chính phủ phúc hợp khung quốc gia hoàn chỉnh: Đài Loan là quốc gia có chủ quyền độc lập (điểm đầu), không thuộc sở về Trung Hoa Nhân Dân Cộng hòa (điểm thứ hai), nên tham gia vào cộng đồng quốc tế và tham gia Liên Hợp Quốc (điểm thứ ba), nên từ bỏ quan điểm một Trung Quốc (điểm thứ tư), nên hoàn thiện cơ chế bình chọn (điểm thứ năm), các phe phái nên xây dựng sự đồng thuận quốc tế (điểm thứ sáu), hai bờ eo biển nên thông qua đối thoại xây dựng khung hòa bình (điểm thứ bảy).
 
@@ -121,15 +121,15 @@ Thái Văn Văn (Cai Yingwen) trong tám năm ở vị trí, dựa trên Bản q
 
 Đường lĩnh sự độc lập không bị đóng băng, vì việc đóng băng cần một cuộc bỏ phiếu chính thức, một cuộc bỏ phiếu chính thức đồng nghĩa với việc đảng phải trả lời một câu hỏi không thể trả lời: Đảng Dân tiến có thực sự ủng hộ độc lập Đài Loan hay không? Bản quyết định Tương lai Đài Loan cũng không chính thức thay thế Đường lĩnh sự độc lập, vì «thay thế» chính là một hành động rõ ràng, đồng nghĩa với việc công nhận ba mươi năm trước đó là sai lầm. Đảng chọn làm gì cũng không, để sự mơ hồ tiếp tục hoạt động.
 
-Ba người soạn thảo sau hai mươi bảy năm đã đi theo những con đường khác nhau. Kuo Ching-chang năm 2023 rời khỏi Đảng Dân tiến, chuyển sang làm bình luận viên chính trị trên truyền hình, chỉ trích cựu công ty của mình, sự chuyển đổi lớn đến mức các đồng chủ cũ ngạ cứng. [^22] Lãm Trắc Thủy năm 2006 do đó liên quan tới vụ tham nhũng của Chen Shui-bian nên từ chức làm Phó Nghị sĩ, nhưng vẫn ở lại trong nội bộ đảng, liên tục nhận xét về chính trị bằng độ chính xác của ngôn ngữ trong Bản quyết định Tương lai, trở thành người phê bình nội bộ trong đảng không khoan nhượng. [^23] Chen Chung-hsin rời khỏi mặt trận chính trị sau khi từ chức Phó Thư ký Hội đồng An ninh Quốc gia. Ba người trong cùng một buổi họp vào năm 1999 viết cùng một tài liệu, hai mươi bảy năm sau, tài liệu họ viết vẫn là nền tảng cho truyền luận hai bờ eo biển của Đài Loan.
+Ba người soạn thảo sau hai mươi bảy năm đã đi theo những con đường khác nhau. Kuo Ching-chang năm 2023 rời khỏi Đảng Dân tiến, chuyển sang làm bình luận viên chính trị trên truyền hình, chỉ trích cựu công ty của mình, sự chuyển đổi lớn đến mức các đồng chủ cũ ngạ cứng. [^22] Lâm Trọc Thủy năm 2006 do đó liên quan tới vụ tham nhũng của Chen Shui-bian nên từ chức làm Phó Nghị sĩ, nhưng vẫn ở lại trong nội bộ đảng, liên tục nhận xét về chính trị bằng độ chính xác của ngôn ngữ trong Bản quyết định Tương lai, trở thành người phê bình nội bộ trong đảng không khoan nhượng. [^23] Chen Chung-hsin rời khỏi mặt trận chính trị sau khi từ chức Phó Thư ký Hội đồng An ninh Quốc gia. Ba người trong cùng một buổi họp vào năm 1999 viết cùng một tài liệu, hai mươi bảy năm sau, tài liệu họ viết vẫn là nền tảng cho truyền luận hai bờ eo biển của Đài Loan.
 
-1. **Tháng 10 năm 1991** — Đảng Dân tiến thông qua Đường lĩnh sự độc lập, đề xuất «xây dựng Cộng hòa Đài Loan», người soạn thảo Lãm Trắc Thủy
+1. **Tháng 10 năm 1991** — Đảng Dân tiến thông qua Đường lĩnh sự độc lập, đề xuất «xây dựng Cộng hòa Đài Loan», người soạn thảo Lâm Trọc Thủy
 2. **Tháng 9 năm 1995** — Thạch Minh Đức tại Washington tuyên bố «không cần và cũng sẽ không tuyên bố độc lập Đài Loan»
 3. **Tháng 3 năm 1996** — Bành Minh Minh với 21.13% số phiếu thất bại nặng chất, áp lực chuyển đổi hướng đi tăng mạnh
 4. **Tháng 5 năm 1999** — Bản quyết định Tương lai Đài Loan được thông qua tại Kaohsiung, «theo hiến pháp gọi là Trung Hoa Dân Quốc» trở thành sự đồng thuận mới
 5. **Tháng 3 năm 2000** — Chen Shui-bian được bầu làm Tổng thống, lần đầu tiên thay đổi đảng nắm quyền
 6. **Tháng 9 năm 2007** — Bản quyết định Quốc gia bình thường được thông qua, cố gắng tiến tới độc lập pháp lý, sau kết quả bầu cử thất bại năm 2008 bị bỏ qua
-7. **Tháng 5 năm 2026** — Lai Chính Đức dựa trên Bản quyết định Tương lai đưa ra «hai nghĩa vụ chính của độc lập Đài Loan», Lãm Trắc Thủy đánh giá «rất phù hợp»
+7. **Tháng 5 năm 2026** — Lai Chính Đức dựa trên Bản quyết định Tương lai đưa ra «hai nghĩa vụ chính của độc lập Đài Loan», Lâm Trọc Thủy đánh giá «rất phù hợp»
 
 ## «Rất phù hợp»
 
@@ -137,9 +137,9 @@ Ngày 17 tháng 5 năm 2026. Bối cảnh là áp lực quốc tế sau cuộc g
 
 Đảng Quốc dân tiểu thư Chiang Wan-an (jiang wan-an) hỏi lại: Đảng Dân tiến có muốn xóa bỏ Đường lĩnh sự độc lập không? Nghị sĩ Đảng Dân tiến Thẩm Bạch Dương (Shen Bochun) trả lời: «Bây giờ là Bản quyết định Tương lai Đài Loan, số phận của Đài Loan phải do hai mươi ba triệu người dân quyết định... anh không học pháp lý sao?» [^25]
 
-Cùng ngày, Tổng thống phủ nhấn mạnh trở lại vào ngôn ngữ «Trung Hoa Dân Quốc là quốc gia dân chủ có chủ quyền độc lập». Lãm Trắc Thủy viết ba từ trên Facebook: «Rất phù hợp». Ông nói điều này giúp «hít một hơi sâu», cho rằng chính phủ «cuối cùng cũng bỏ qua những sai lầm từ năm 2020». [^26]
+Cùng ngày, Tổng thống phủ nhấn mạnh trở lại vào ngôn ngữ «Trung Hoa Dân Quốc là quốc gia dân chủ có chủ quyền độc lập». Lâm Trọc Thủy viết ba từ trên Facebook: «Rất phù hợp». Ông nói điều này giúp «hít một hơi sâu», cho rằng chính phủ «cuối cùng cũng bỏ qua những sai lầm từ năm 2020». [^26]
 
-Hai mươi bảy năm trước, Lãm Trắc Thủy thêm hai từ «hiện nay» vào trước «quốc hiệu». Hai mươi bảy năm sau, ông vẫn đang sử dụng độ chính xác của hai từ này để đo lường từng câu nói của chính phủ.
+Hai mươi bảy năm trước, Lâm Trọc Thủy thêm hai từ «hiện nay» vào trước «quốc hiệu». Hai mươi bảy năm sau, ông vẫn đang sử dụng độ chính xác của hai từ này để đo lường từng câu nói của chính phủ.
 
 Những người trẻ hai mươi tuổi ở Đài Loan cảm thấy «Đài Loan từ lâu đã độc lập» là điều hiển nhiên. Bản quyết định Tương lai Đài Loan sẽ không xuất hiện trong sách giáo khoa của họ. Họ nhận được một kết luận đã được đóng gói sẵn, sau đó là những cuộc đấu tranh, sự thỏa thuận và cuộc chiến hai từ đã bị nén lại bởi hai mươi bảy năm thời gian. Họ không biết kiến thức này xuất phát từ một hội nghị đại biểu Đảng Dân tiến tại Kaohsiung năm 1999, từ ba người cùng một bàn thảo luận kỹ lưỡng, từ một từ được thêm vào: «hiện nay». Thành công lớn nhất của Bản quyết định Tương lai Đài Loan là khiến chính nó trở nên không cần phải được nhớ tới.
 
@@ -147,11 +147,11 @@ Những người trẻ hai mươi tuổi ở Đài Loan cảm thấy «Đài Loa
 
 ## Tài liệu tham khảo
 
-[^1]: [Lãm Trắc Thủy ‹Bí mật của Bản quyết định Tương lai Đài Loan›](https://talk.ltn.com.tw/article/paper/130246) — Bình luận tự do của Tạp chí Tự do 2007.5.14, Lãm Trắc Thủy nhớ lại Chen Shui-bian thông qua Hoa Ngoại (Nguyễn Tập Cương) thúc đẩy sửa đổi Đường lĩnh sự độc lập.
+[^1]: [Lâm Trọc Thủy ‹Bí mật của Bản quyết định Tương lai Đài Loan›](https://talk.ltn.com.tw/article/paper/130246) — Bình luận tự do của Tạp chí Tự do 2007.5.14, Lâm Trọc Thủy nhớ lại Chen Shui-bian thông qua Hoa Ngoại (Nguyễn Tập Cương) thúc đẩy sửa đổi Đường lĩnh sự độc lập.
 
-[^2]: [Lãm Trắc Thủy thảo luận về quá trình soạn thảo Bản quyết định Tương lai](https://newtalk.tw/news/view/2021-07-11/602408) — Đầu mới 2021.7.11, nguyên bản «thêm từ «hiện nay» vào trước «quốc hiệu», hệ thống Dân tiến rất bất mãn».
+[^2]: [Lâm Trọc Thủy thảo luận về quá trình soạn thảo Bản quyết định Tương lai](https://newtalk.tw/news/view/2021-07-11/602408) — Đầu mới 2021.7.11, nguyên bản «thêm từ «hiện nay» vào trước «quốc hiệu», hệ thống Dân tiến rất bất mãn».
 
-[^3]: [Cuộc phỏng vấn Lãm Trắc Thủy (cùng Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lãm Trắc Thủy giải thích lý do thêm «hiện nay», đề cập các cơ quan đại diện nước ngoài có thể bị buộc phải đóng cửa.
+[^3]: [Cuộc phỏng vấn Lâm Trọc Thủy (cùng Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lâm Trọc Thủy giải thích lý do thêm «hiện nay», đề cập các cơ quan đại diện nước ngoài có thể bị buộc phải đóng cửa.
 
 [^4]: [Đường lĩnh sự độc lập](https://zh.wikipedia.org/zh-tw/台獨黨綱) — Ngày 13 tháng 10 năm 1991, Hội nghị đại biểu toàn quốc lần thứ năm của Đảng Dân tiến thông qua.
 
@@ -167,9 +167,9 @@ Những người trẻ hai mươi tuổi ở Đài Loan cảm thấy «Đài Loa
 
 [^10]: [Tranh luận lớn về chính sách Trung Quốc của Đảng Dân tiến](https://zh.wikipedia.org/zh-tw/民主進步黨) — Từ ngày 13 đến 15 tháng 2 năm 1998 tại Trường Luật Đại học Đài Loan, Hứa Hữu Sương (許信良) «tiến ra phương Tây dũng cảm» vs Phong trào mới «vững chắc cốt lõi, từng bước tiến», đồng thuận thành «vững chắc cốt lõi, tiến ra phương Tây».
 
-[^11]: [Lãm Trắc Thủy ‹Bí mật của Bản quyết định Tương lai Đài Loan›](https://talk.ltn.com.tw/article/paper/130246) — Bình luận tự do của Tạp chí Tự do 2007.5.14, Chen Chung-hsin đề xuất giải pháp «không sửa đổi Đường lĩnh sự độc lập, nhưng thông qua Bản quyết định Tương lai».
+[^11]: [Lâm Trọc Thủy ‹Bí mật của Bản quyết định Tương lai Đài Loan›](https://talk.ltn.com.tw/article/paper/130246) — Bình luận tự do của Tạp chí Tự do 2007.5.14, Chen Chung-hsin đề xuất giải pháp «không sửa đổi Đường lĩnh sự độc lập, nhưng thông qua Bản quyết định Tương lai».
 
-[^12]: [Cuộc phỏng vấn Lãm Trắc Thủy (cùng Tạp chí Tự do 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lãm Trắc Thủy tự mô tả vai trò của mình trong quá trình soạn thảo.
+[^12]: [Cuộc phỏng vấn Lâm Trọc Thủy (cùng Tạp chí Tự do 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lâm Trọc Thủy tự mô tả vai trò của mình trong quá trình soạn thảo.
 
 [^13]: [Bản quyết định Tương lai Đài Loan](https://zh.wikipedia.org/zh-tw/臺灣前途決議文) — Ngày 8 tháng 5 năm 1999, Hội nghị đại biểu toàn quốc lần thứ tám của Đảng Dân tiến, lần thứ hai của Hội nghị toàn thể, được thông qua, toàn bản khác tại [Quỷ đất Đài Loan mới](https://www.twpeace.org.tw/wordpress/?p=2727).
 
@@ -191,13 +191,13 @@ Những người trẻ hai mươi tuổi ở Đài Loan cảm thấy «Đài Loa
 
 [^22]: [Kuo Ching-chang](https://zh.wikipedia.org/zh-tw/郭正亮) — Ngày 19 tháng 5 năm 2023 công bố rời khỏi Đảng Dân tiến, hiện là nhà bình luận chính trị.
 
-[^23]: [Lãm Trắc Thủy](https://zh.wikipedia.org/zh-tw/林濁水) — Ngày 13 tháng 11 năm 2006 do liên quan tới vụ tiền tài nghiệp vụ của Chen Shui-bian cùng với Lý Văn Trung (Lee Wen-chung) từ chức làm Nghị sĩ.
+[^23]: [Lâm Trọc Thủy](https://zh.wikipedia.org/zh-tw/林濁水) — Ngày 13 tháng 11 năm 2006 do liên quan tới vụ tiền tài nghiệp vụ của Chen Shui-bian cùng với Lý Văn Trung (Lee Wen-chung) từ chức làm Nghị sĩ.
 
 [^24]: [Lai Chính Đức đưa ra hai nghĩa vụ chính của độc lập Đài Loan](https://www.ettoday.net/news/20260517/3167412.htm) — ETtoday 2026.5.17, Lai Chính Đức phản hồi áp lực sau cuộc gặp Trump - Tập.
 
 [^25]: [Thẩm Bạch Dương phản hồi Chiang Wan-an](https://news.ltn.com.tw/news/politics/breakingnews/5440164) — Báo Tự do 2026.5.17, Nghị sĩ Đảng Dân tiến trả lời câu hỏi của Đảng Quốc dân.
 
-[^26]: [Lãm Trắc Thủy đánh giá «rất phù hợp» với tuyên bố của chính phủ](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lãm Trắc Thủy cho rằng chính phủ «cuối cùng cũng bỏ qua những sai lầm từ năm 2020».
+[^26]: [Lâm Trọc Thủy đánh giá «rất phù hợp» với tuyên bố của chính phủ](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lâm Trọc Thủy cho rằng chính phủ «cuối cùng cũng bỏ qua những sai lầm từ năm 2020».
 
 [^27]: [Toàn bản Bản quyết định Tương lai Đài Loan](https://www.twpeace.org.tw/wordpress/?p=2727) — Quỷ đất Đài Loan mới lưu trữ lời mở đầu và bảy điểm chính.
 

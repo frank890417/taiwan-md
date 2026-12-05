@@ -1,6 +1,6 @@
 ---
 title: 'Resolución sobre el futuro de Taiwán: dos caracteres — «actualmente» — sostuvieron veintisiete años'
-description: 'En 1999, Lin Ching-chung añadió las palabras «actualmente» antes de «República de China» en la Resolución sobre el futuro de Taiwán, lo que indignó a los seguidores de Chen Shui-bian. Estas dos palabras calmaron tanto a los independentistas como a los votantes centrales, abriendo la puerta a la primera rotación de partidos en el poder en 2000. Veintisiete años después, los jóvenes taiwaneses consideran que «Taiwán siempre ha sido independiente» como un conocimiento común, sin saber que esta idea proviene de un documento lleno de ambigüedades.'
+description: 'En 1999, Lin Cho-shui añadió las palabras «actualmente» antes de «República de China» en la Resolución sobre el futuro de Taiwán, lo que indignó a los seguidores de Chen Shui-bian. Estas dos palabras calmaron tanto a los independentistas como a los votantes centrales, abriendo la puerta a la primera rotación de partidos en el poder en 2000. Veintisiete años después, los jóvenes taiwaneses consideran que «Taiwán siempre ha sido independiente» como un conocimiento común, sin saber que esta idea proviene de un documento lleno de ambigüedades.'
 date: 2026-05-17
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Partido Demócrata Progresivo',
     'Resolución sobre el futuro de Taiwán',
     'Plataforma de independencia de Taiwán',
-    'Lin Ching-chung',
+    'Lin Cho-shui',
     'Kuo Chung-liang',
     'Chen Chung-hsin',
     'Relaciones entre Taiwán y China continental',
@@ -41,21 +41,21 @@ translatedAt: '2026-10-10T12:07:01+08:00'
 
 # Resolución sobre el futuro de Taiwán: dos caracteres — «actualmente» — sostuvieron veintisiete años
 
-> **Resumen en 30 segundos:** El 8 de mayo de 1999, el Partido Demócrata Progresivo aprobó en Kaohsiung la Resolución sobre el futuro de Taiwán, completando una transformación ideológica con la frase: «Taiwán, por supuesto, según la Constitución actual se llama República de China, pero no pertenece a la República Popular China de China continental». Las dos palabras «actualmente» que Lin Ching-chung añadió antes de «República de China» hicieron que los independentistas sintieran que «tal vez en el futuro se pueda cambiar», mientras que los votantes centrales sintieron que «el Partido Demócrata Progresivo aceptó la realidad». Este documento abrió la puerta a la primera rotación de partidos en el poder en 2000, y se convirtió en la base de las discusiones sobre Taiwán y China continental durante los veintisiete años siguientes, sin que nadie se atreva a aclarar sus ambigüedades.
+> **Resumen en 30 segundos:** El 8 de mayo de 1999, el Partido Demócrata Progresivo aprobó en Kaohsiung la Resolución sobre el futuro de Taiwán, completando una transformación ideológica con la frase: «Taiwán, por supuesto, según la Constitución actual se llama República de China, pero no pertenece a la República Popular China de China continental». Las dos palabras «actualmente» que Lin Cho-shui añadió antes de «República de China» hicieron que los independentistas sintieran que «tal vez en el futuro se pueda cambiar», mientras que los votantes centrales sintieron que «el Partido Demócrata Progresivo aceptó la realidad». Este documento abrió la puerta a la primera rotación de partidos en el poder en 2000, y se convirtió en la base de las discusiones sobre Taiwán y China continental durante los veintisiete años siguientes, sin que nadie se atreva a aclarar sus ambigüedades.
 
 En la primavera de 1999, Kuo Chung-liang recibió una misión: escribir un nuevo documento sobre la postura hacia China continental para el Partido Demócrata Progresivo. Chen Shui-bian, a través del entonces secretario general del partido, You Hsi-chieh, impulsó la dirección: reemplazar «República de China» en la plataforma de independencia de Taiwán con «Taiwán independiente», para ganar votantes centrales.[^1]
 
-Kuo Chung-liang escribió «República de China». Lin Ching-chung recibió el borrador y añadió dos palabras antes de «República de China»: «actualmente».
+Kuo Chung-liang escribió «República de China». Lin Cho-shui recibió el borrador y añadió dos palabras antes de «República de China»: «actualmente».
 
 «A los seguidores de Chen Shui-bian no les gustó nada.»[^2]
 
-«Actualmente» implica que el nombre del país podría cambiar en el futuro, debilitando el compromiso hacia los votantes centrales. Pero Lin Ching-chung insistió: sin estas dos palabras, significaría que el Partido Demócrata Progresivo acepta oficialmente la República de China como nombre permanente, algo que los independentistas no podrían aceptar. Consideró que mantener el nombre de la República de China tenía un costo real: las representaciones en el extranjero podrían ser cerradas, «lo más importante es que el país pueda salir».[^3]
+«Actualmente» implica que el nombre del país podría cambiar en el futuro, debilitando el compromiso hacia los votantes centrales. Pero Lin Cho-shui insistió: sin estas dos palabras, significaría que el Partido Demócrata Progresivo acepta oficialmente la República de China como nombre permanente, algo que los independentistas no podrían aceptar. Consideró que mantener el nombre de la República de China tenía un costo real: las representaciones en el extranjero podrían ser cerradas, «lo más importante es que el país pueda salir».[^3]
 
-Finalmente, la resolución fue aprobada con la versión de Lin Ching-chung. Estas dos palabras calmaron a ambos lados, pero también sembraron una ambigüedad en la política taiwanesa que nadie ha querido aclarar hasta hoy.
+Finalmente, la resolución fue aprobada con la versión de Lin Cho-shui. Estas dos palabras calmaron a ambos lados, pero también sembraron una ambigüedad en la política taiwanesa que nadie ha querido aclarar hasta hoy.
 
 ## Ocho años de giro
 
-El origen de la Resolución sobre el futuro de Taiwán se remonta a 1991. El 13 de octubre de ese año, el Partido Demócrata Progresivo aprobó la plataforma de independencia de Taiwán, proponiendo «establecer una República de Taiwán con soberanía e independencia autónoma».[^4] El autor del borrador fue Lin Ching-chung. El manifiesto incluía una condición: la construcción del estado «debe ser decidida por todos los habitantes de Taiwán mediante un voto ciudadano», pero la señal central no era ambigua: el Partido Demócrata Progresivo quería construir un estado.
+El origen de la Resolución sobre el futuro de Taiwán se remonta a 1991. El 13 de octubre de ese año, el Partido Demócrata Progresivo aprobó la plataforma de independencia de Taiwán, proponiendo «establecer una República de Taiwán con soberanía e independencia autónoma».[^4] El autor del borrador fue Lin Cho-shui. El manifiesto incluía una condición: la construcción del estado «debe ser decidida por todos los habitantes de Taiwán mediante un voto ciudadano», pero la señal central no era ambigua: el Partido Demócrata Progresivo quería construir un estado.
 
 Cuatro años después, el 14 de septiembre de 1995, en Washington, Estados Unidos. Después de pasar veinticinco años en prisiones políticas, Lee Teng-hui, como presidente del Partido Demócrado Progresivo, dijo ante una audiencia internacional una frase que se convertiría en el punto de inflexión: «Si el Partido Demócrao Progresivo llega al poder, no necesitará ni anunciará la independencia de Taiwán, porque Taiwán ya ha sido independiente durante medio siglo».[^5] Para la comunidad internacional fue una calma, pero para los independentistas dentro del partido fue un golpe. Esta frase fue debatida varias veces dentro del partido, y finalmente se convirtió en el consenso de todo el partido, sembrando la semilla de la Resolución sobre el futuro de Taiwán cuatro años después.
 
@@ -69,13 +69,13 @@ Las presiones externas también aumentaron. El 30 de junio de 1998, el president
 
 Todas las presiones convergentes apuntaban en la misma dirección: el camino hacia la independencia y la construcción de un estado no era viable, y la transformación pragmática no podía seguir pospuesta.
 
-> **📝 Nota del editor:** La historia de la Resolución sobre el futuro de Taiwán suele contarse como «la victoria de los pragmáticos». Pero quienes impulsaron el giro ideológico eran los mismos que habían definido la dirección original. Lee Teng-hui, quien dijo «no es necesario anunciar la independencia», era la persona que había pasado más tiempo encarcelada por la independencia de Taiwán; Lin Ching-chung, quien redactó originalmente la plataforma de independencia de Taiwán, añadió ocho años después dos palabras en un documento que continuaba el mismo espíritu, convirtiendo «construir un estado» en «reconocer la realidad». Quienes impulsaron el giro eran los mismos que habían caminado más lejos.
+> **📝 Nota del editor:** La historia de la Resolución sobre el futuro de Taiwán suele contarse como «la victoria de los pragmáticos». Pero quienes impulsaron el giro ideológico eran los mismos que habían definido la dirección original. Lee Teng-hui, quien dijo «no es necesario anunciar la independencia», era la persona que había pasado más tiempo encarcelada por la independencia de Taiwán; Lin Cho-shui, quien redactó originalmente la plataforma de independencia de Taiwán, añadió ocho años después dos palabras en un documento que continuaba el mismo espíritu, convirtiendo «construir un estado» en «reconocer la realidad». Quienes impulsaron el giro eran los mismos que habían caminado más lejos.
 
 ## Tres personas escribieron la ambigüedad
 
 Chen Chung-hsin propuso la clave del compromiso: no modificar la plataforma de independencia de Taiwán, sino aprobar un nuevo documento de resolución.[^11] Chen Chung-hsin, con el seudónimo de Hang Chih, fue editor principal de la revista «Isla Bella», y era uno de los primeros intelectuales en intervenir políticamente a través de la escritura. Su propuesta respondía con precisión a la realidad política del partido: la plataforma de independencia de Taiwán no podía tocarse, porque tocarla significaría una guerra declarada contra los defensores más radicales; pero sin salir del marco de la plataforma de independencia de Taiwán, las elecciones presidenciales de 2000 no podrían ganarse. Usar un nuevo documento para rodear al antiguo, permitiendo que coexistieran sin negarse mutuamente, era ya en sí mismo el primer paso de la estrategia de ambigüedad.
 
-El grupo de redacción estaba compuesto por tres personas, cada una representando una fuerza diferente. Kuo Chung-liang escribió el borrador, apoyando la pragmática electoral de Chen Shui-bian; Chen Chung-hsin coordinó a todas las facciones, como intelectual que había pasado del editorship de «Isla Bella» a la vida política; Lin Ching-chung controlaba los límites ideológicos, representando la firmeza teórica de la nueva corriente. Lin Ching-chung lo dijo así: «(Yo) desempeñé el papel de evitar que la resolución se inclinara demasiado hacia Chen Shui-bian y You Hsi-chieh».[^12]
+El grupo de redacción estaba compuesto por tres personas, cada una representando una fuerza diferente. Kuo Chung-liang escribió el borrador, apoyando la pragmática electoral de Chen Shui-bian; Chen Chung-hsin coordinó a todas las facciones, como intelectual que había pasado del editorship de «Isla Bella» a la vida política; Lin Cho-shui controlaba los límites ideológicos, representando la firmeza teórica de la nueva corriente. Lin Cho-shui lo dijo así: «(Yo) desempeñé el papel de evitar que la resolución se inclinara demasiado hacia Chen Shui-bian y You Hsi-chieh».[^12]
 
 El 8 de mayo de 1999, en la segunda sesión general de la octava Asamblea Nacional del Partido Demócrata Progresivo, en Kaohsiung, se aprobó la Resolución sobre el futuro de Taiwán.[^13]
 
@@ -121,15 +121,15 @@ Tsai Ing-wen, durante sus ocho años en el cargo, desarrolló las «cuatro firme
 
 La plataforma de independencia de Taiwán no fue congelada, porque congelarla requeriría una votación oficial, y una votación oficial significaría que el partido tendría que responder una pregunta que no puede responder: ¿el Partido Demócrata Progresivo todavía defiende la independencia de Taiwán? La Resolución sobre el futuro de Taiwán tampoco reemplazó oficialmente a la plataforma de independencia de Taiwán, porque «reemplazar» es una acción clara, equivalente a reconocer que los treinta años anteriores de dirección hacia la construcción de un estado estaban equivocados. El partido prefirió no hacer nada, dejando que la ambigüedad continuara funcionando.
 
-Los tres redactores siguieron caminos diferentes veintisiete años después. Kuo Chung-liang se retiró del Partido Demócrata Progresivo en 2023, convirtiéndose en comentarista político en televisión, con una postura tan radical que sorprendió a sus antiguos compañeros.[^22] Lin Ching-chung dimitió del congreso en 2006 debido al escándalo de gastos oficiales de Chen Shui-bian, pero permaneció dentro del partido, continuando a comentar la política con la precisión del lenguaje de la Resolución sobre el futuro de Taiwán, convirtiéndose en el crítico interno más implacable del partido.[^23] Chen Chung-hsin se retiró discretamente de la vida política después de dejar su puesto como subsecretario del Consejo de Asuntos Nacionales. Los tres escribieron el mismo documento en la misma mesa en 1999, y veintisiete años después, el documento que escribieron sigue siendo la base de las discusiones sobre Taiwán y China continental.
+Los tres redactores siguieron caminos diferentes veintisiete años después. Kuo Chung-liang se retiró del Partido Demócrata Progresivo en 2023, convirtiéndose en comentarista político en televisión, con una postura tan radical que sorprendió a sus antiguos compañeros.[^22] Lin Cho-shui dimitió del congreso en 2006 debido al escándalo de gastos oficiales de Chen Shui-bian, pero permaneció dentro del partido, continuando a comentar la política con la precisión del lenguaje de la Resolución sobre el futuro de Taiwán, convirtiéndose en el crítico interno más implacable del partido.[^23] Chen Chung-hsin se retiró discretamente de la vida política después de dejar su puesto como subsecretario del Consejo de Asuntos Nacionales. Los tres escribieron el mismo documento en la misma mesa en 1999, y veintisiete años después, el documento que escribieron sigue siendo la base de las discusiones sobre Taiwán y China continental.
 
-1. **Octubre de 1991** — El Partido Demócrata Progresivo aprobó la plataforma de independencia de Taiwán, proponiendo «establecer la República de Taiwán», autor: Lin Ching-chung
+1. **Octubre de 1991** — El Partido Demócrata Progresivo aprobó la plataforma de independencia de Taiwán, proponiendo «establecer la República de Taiwán», autor: Lin Cho-shui
 2. **Septiembre de 1995** — Lee Teng-hui anunció en Washington: «No es necesario ni se anunciará la independencia de Taiwán»
 3. **Marzo de 1996** — Peng Chun-han obtuvo el 21.13% de los votos y fue derrotado, aumentando la presión para el cambio de dirección
 4. **Mayo de 1999** — La Resolución sobre el futuro de Taiwán fue aprobada en Kaohsiung, estableciendo «según la Constitución actual se llama República de China» como nuevo consenso
 5. **Marzo de 2000** — Chen Shui-bian fue elegido presidente, logrando la primera rotación de partidos
 6. **Septiembre de 2007** — Se aprobó la Resolución sobre un Estado normal, intentando avanzar hacia la independencia legal, pero fue archivada después de la derrota electoral del año siguiente
-7. **Mayo de 2026** — Lai Ching-te definió «dos grandes significados de la independencia de Taiwán», y Lin Ching-chung lo calificó como «muy adecuado»
+7. **Mayo de 2026** — Lai Ching-te definió «dos grandes significados de la independencia de Taiwán», y Lin Cho-shui lo calificó como «muy adecuado»
 
 ## «Muy adecuado»
 
@@ -137,9 +137,9 @@ Los tres redactores siguieron caminos diferentes veintisiete años después. Kuo
 
 El líder del Partido Nacionalista, Chiang Wan-an, preguntó: ¿el Partido Demócrata Progresivo quiere eliminar la plataforma de independencia de Taiwán? El legislador del Partido Demócrata Progresivo Shen Po-yang respondió: «Ahora es la Resolución sobre el futuro de Taiwán, el futuro de Taiwán lo decidirán los dos millones trescientos mil taiwaneses... ¿no estudió derecho?».[^25]
 
-Ese mismo día, el Palacio Presidencial emitió una declaración que volvió al lenguaje de «la República de China es un Estado democrático soberano e independiente». Lin Ching-chung escribió tres palabras en Facebook: «muy adecuado». Dijo que esto le permitió «respirar un poco», considerando que el gobierno «finalmente se ha desmarcado del error desde 2020».[^26]
+Ese mismo día, el Palacio Presidencial emitió una declaración que volvió al lenguaje de «la República de China es un Estado democrático soberano e independiente». Lin Cho-shui escribió tres palabras en Facebook: «muy adecuado». Dijo que esto le permitió «respirar un poco», considerando que el gobierno «finalmente se ha desmarcado del error desde 2020».[^26]
 
-Veintisiete años antes, Lin Ching-chung añadió dos palabras «actualmente» antes de «República de China». Veintisiete años después, sigue usando la precisión de estas dos palabras para medir cada palabra del gobierno.
+Veintisiete años antes, Lin Cho-shui añadió dos palabras «actualmente» antes de «República de China». Veintisiete años después, sigue usando la precisión de estas dos palabras para medir cada palabra del gobierno.
 
 Los jóvenes taiwaneses de veinte años sienten que «Taiwán siempre ha sido independiente» como un conocimiento común. La Resolución sobre el futuro de Taiwán no aparecerá en sus libros de texto. Reciben una conclusión ya empaquetada, y las luchas, compromisos y juegos de palabras detrás de las dos palabras han sido aplanados por veintisiete años de tiempo. No saben que esta idea común proviene de una sesión de representantes del partido en Kaohsiung en 1999, de tres personas que discutieron minuciosamente el lenguaje en la misma mesa, de una palabra añadida: «actualmente». El mayor éxito de la Resolución sobre el futuro de Taiwán es haber logrado que nadie necesite recordarla.
 
@@ -147,11 +147,11 @@ Los jóvenes taiwaneses de veinte años sienten que «Taiwán siempre ha sido in
 
 ## Referencias
 
-[^1]: [Lin Ching-chung: El secreto de la Resolución sobre el futuro de Taiwán](https://talk.ltn.com.tw/article/paper/130246) — Comentario de Libertad Times 2007.5.14, Lin Ching-chung recuerda cómo Chen Shui-bian impulsó la modificación de la plataforma de independencia de Taiwán a través de You Hsi-chieh.
+[^1]: [Lin Cho-shui: El secreto de la Resolución sobre el futuro de Taiwán](https://talk.ltn.com.tw/article/paper/130246) — Comentario de Libertad Times 2007.5.14, Lin Cho-shui recuerda cómo Chen Shui-bian impulsó la modificación de la plataforma de independencia de Taiwán a través de You Hsi-chieh.
 
-[^2]: [Lin Ching-chung habla sobre el proceso de redacción de la Resolución sobre el futuro de Taiwán](https://newtalk.tw/news/view/2021-07-11/602408) — Nuevo cabezal 2021.7.11, texto original: «Añadir las palabras «actualmente» antes de «República de China» no agradó a los seguidores de Chen Shui-bian».
+[^2]: [Lin Cho-shui habla sobre el proceso de redacción de la Resolución sobre el futuro de Taiwán](https://newtalk.tw/news/view/2021-07-11/602408) — Nuevo cabezal 2021.7.11, texto original: «Añadir las palabras «actualmente» antes de «República de China» no agradó a los seguidores de Chen Shui-bian».
 
-[^3]: [Entrevista con Lin Ching-chung (misma Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Ching-chung explica por qué añadió «actualmente», mencionando que las representaciones en el extranjero podrían ser cerradas.
+[^3]: [Entrevista con Lin Cho-shui (misma Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Cho-shui explica por qué añadió «actualmente», mencionando que las representaciones en el extranjero podrían ser cerradas.
 
 [^4]: [Plataforma de independencia de Taiwán](https://zh.wikipedia.org/zh-tw/台獨黨綱) — Aprobada el 13 de octubre de 1991 en la quinta Asamblea Nacional del Partido Demócrata Progresivo.
 
@@ -167,9 +167,9 @@ Los jóvenes taiwaneses de veinte años sienten que «Taiwán siempre ha sido in
 
 [^10]: [Gran debate sobre política hacia China continental del Partido Demócrata Progresivo](https://zh.wikipedia.org/zh-tw/民主進步黨) — Del 13 al 15 de febrero de 1998 en la Facultad de Derecho de la Universidad Nacional de Taiwán, Hsu Hsin-liang «avanzar audazmente» vs nueva corriente «fortalecer la base y avanzar gradualmente», comprometiéndose en «fortalecer la base y avanzar hacia el exterior».
 
-[^11]: [Lin Ching-chung: El secreto de la Resolución sobre el futuro de Taiwán](https://talk.ltn.com.tw/article/paper/130246) — Libertad Times 2007.5.14, Chen Chung-hsin propuso la solución de compromiso de «no modificar la plataforma de independencia de Taiwán, pero aprobar la Resolución sobre el futuro de Taiwán».
+[^11]: [Lin Cho-shui: El secreto de la Resolución sobre el futuro de Taiwán](https://talk.ltn.com.tw/article/paper/130246) — Libertad Times 2007.5.14, Chen Chung-hsin propuso la solución de compromiso de «no modificar la plataforma de independencia de Taiwán, pero aprobar la Resolución sobre el futuro de Taiwán».
 
-[^12]: [Entrevista con Lin Ching-chung (misma Libertad Times 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Ching-chung describe el papel que desempeñó en el proceso de redacción.
+[^12]: [Entrevista con Lin Cho-shui (misma Libertad Times 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Cho-shui describe el papel que desempeñó en el proceso de redacción.
 
 [^13]: [Resolución sobre el futuro de Taiwán](https://zh.wikipedia.org/zh-tw/臺灣前途決議文) — Aprobada el 8 de mayo de 1999 en la segunda sesión general de la octava Asamblea Nacional del Partido Demócrata Progresivo, texto completo disponible en [Fundación Nueva Taiwán para la Paz](https://www.twpeace.org.tw/wordpress/?p=2727).
 
@@ -191,13 +191,13 @@ Los jóvenes taiwaneses de veinte años sienten que «Taiwán siempre ha sido in
 
 [^22]: [Kuo Chung-liang](https://zh.wikipedia.org/zh-tw/郭正亮) — Anunció su retiro del Partido Demócrata Progresivo el 19 de mayo de 2023, y actualmente es comentarista político.
 
-[^23]: [Lin Ching-chung](https://zh.wikipedia.org/zh-tw/林濁水) — Dijo renuncia al congreso el 13 de noviembre de 2006 debido al escándalo de gastos oficiales de Chen Shui-bian y Lee Wen-chung.
+[^23]: [Lin Cho-shui](https://zh.wikipedia.org/zh-tw/林濁水) — Dijo renuncia al congreso el 13 de noviembre de 2006 debido al escándalo de gastos oficiales de Chen Shui-bian y Lee Wen-chung.
 
 [^24]: [Lai Ching-te define las dos grandes significaciones de la independencia de Taiwán](https://www.ettoday.net/news/20260517/3167412.htm) — ETtoday 2026.5.17, Lai Ching-te respondió a la presión tras la reunión de Trump y Xi Jinping.
 
 [^25]: [Shen Po-yang responde a Chiang Wan-an](https://news.ltn.com.tw/news/politics/breakingnews/5440164) — Libertad Times 2026.5.17, legislador del Partido Demócrata Progresivo responde a las críticas del Partido Nacionalista.
 
-[^26]: [Lin Ching-chung califica de «muy adecuado» la declaración del gobierno](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lin Ching-chung considera que el gobierno «finalmente se ha desmarcado del error desde 2020».
+[^26]: [Lin Cho-shui califica de «muy adecuado» la declaración del gobierno](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lin Cho-shui considera que el gobierno «finalmente se ha desmarcado del error desde 2020».
 
 [^27]: [Texto completo de la Resolución sobre el futuro de Taiwán](https://www.twpeace.org.tw/wordpress/?p=2727) — La Fundación Nueva Taiwán para la Paz recopila el texto original de la introducción y los siete puntos principales.
 

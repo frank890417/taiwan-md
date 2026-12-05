@@ -1,6 +1,6 @@
 ---
 title: 'Resolusi Masa Depan Taiwan: Dua Kata "Saat Ini" yang Bertahan Selama Dua Puluh Tujuh Tahun'
-description: 'Pada 1999, Lin Chih-cheng menambahkan dua kata "saat ini" sebelum "Republik Tiongkok" dalam Resolusi Masa Depan Taiwan, yang membuat para separuh jauh tidak senang. Dua kata ini menenangkan kelompok separuh jauh dan pemilih tengah, membuka pintu untuk pergantian pertama partai di tahun 2000. Dua puluh tujuh tahun kemudian, generasi muda Taiwan merasa "Taiwan sudah pasti merdeka" adalah hal yang wajar, namun mereka tidak menyadari bahwa kesepakatan ini berasal dari sebuah dokumen yang penuh kembigihan.'
+description: 'Pada 1999, Lin Cho-shui menambahkan dua kata "saat ini" sebelum "Republik Tiongkok" dalam Resolusi Masa Depan Taiwan, yang membuat para separuh jauh tidak senang. Dua kata ini menenangkan kelompok separuh jauh dan pemilih tengah, membuka pintu untuk pergantian pertama partai di tahun 2000. Dua puluh tujuh tahun kemudian, generasi muda Taiwan merasa "Taiwan sudah pasti merdeka" adalah hal yang wajar, namun mereka tidak menyadari bahwa kesepakatan ini berasal dari sebuah dokumen yang penuh kembigihan.'
 date: 2026-05-17
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Demokrasi dan Keadilan',
     'Resolusi Masa Depan',
     'Garis Partai Kemandirian',
-    'Lin Chih-cheng',
+    'Lin Cho-shui',
     'Guo Zhengliang',
     'Chen Zhongxin',
     'Hubungan Lintas Selat',
@@ -41,21 +41,21 @@ translatedAt: '2026-10-10T09:17:01+08:00'
 
 # Resolusi Masa Depan Taiwan: Dua Kata "Saat Ini" yang Bertahan Selama Dua Puluh Tujuh Tahun
 
-> **30 detik gambaran:** Pada 8 Mei 1999, Demokrasi dan Keadilan memutuskan Resolusi Masa Depan Taiwan di Kaohsiung, menggunakan kalimat "Taiwan, memang secara konstitusi saat ini disebut Republik Tiongkok, tetapi tidak berada di bawah kontrol Republik Rakyat Tiongkok" untuk menyelesaikan transformasi arah. Lin Chih-cheng menambahkan dua kata "saat ini" sebelum "konstitusi", membuat para separuh jauh merasa "mungkin suatu hari nanti bisa diubah", sementara pemilih tengah merasa "Demokrasi dan Keadilan akhirnya realistis". Dokumen ini membuka pintu untuk pergantian pertama partai pada tahun 2000, dan menjadi dasar bagi seluruh wacana lintas selat Taiwan selama dua puluh tujuh tahun berikutnya, hingga kini tidak ada yang berani memastikan kekaburannya.
+> **30 detik gambaran:** Pada 8 Mei 1999, Demokrasi dan Keadilan memutuskan Resolusi Masa Depan Taiwan di Kaohsiung, menggunakan kalimat "Taiwan, memang secara konstitusi saat ini disebut Republik Tiongkok, tetapi tidak berada di bawah kontrol Republik Rakyat Tiongkok" untuk menyelesaikan transformasi arah. Lin Cho-shui menambahkan dua kata "saat ini" sebelum "konstitusi", membuat para separuh jauh merasa "mungkin suatu hari nanti bisa diubah", sementara pemilih tengah merasa "Demokrasi dan Keadilan akhirnya realistis". Dokumen ini membuka pintu untuk pergantian pertama partai pada tahun 2000, dan menjadi dasar bagi seluruh wacana lintas selat Taiwan selama dua puluh tujuh tahun berikutnya, hingga kini tidak ada yang berani memastikan kekaburannya.
 
 Pada musim semi 1999, Guo Zhengliang menerima tugas: menulis dokumen baru tentang sikap lintas selat untuk Demokrasi dan Keadilan. Chen Shui-bian melalui Sekretaris Jenderal Partai saat itu, You Xi-kun, mengarahkan agar "Republik Tiongkok" menggantikan "Republik Tiongkok" dalam garis partai kemerdekaan, untuk mendapatkan pemilih tengah.[^1]
 
-Guo Zhengliang menulis "nama negara adalah Republik Tiongkok". Lin Chih-cheng membaca rancangan, menambahkan dua kata sebelum "nama negara": "saat ini".
+Guo Zhengliang menulis "nama negara adalah Republik Tiongkok". Lin Cho-shui membaca rancangan, menambahkan dua kata sebelum "nama negara": "saat ini".
 
 "Sistem partai sangat tidak senang."[^2]
 
-"Saat ini" berarti nama negara mungkin akan berubah di masa depan, melemahkan komitmen terhadap pemilih tengah. Namun Lin Chih-cheng bersikeras: tanpa dua kata ini, berarti Demokrasi dan Keadilan secara resmi menerima Republik Tiongkok sebagai nama negara tetap, dan para separuh jauh tidak akan setuju. Dia yakin biaya untuk tetap menggunakan nama Republik Tiongkok sangat nyata: kantor representasi luar negeri mungkin akan dipaksa untuk ditutup, "negara harus bisa keluar lebih penting."[^3]
+"Saat ini" berarti nama negara mungkin akan berubah di masa depan, melemahkan komitmen terhadap pemilih tengah. Namun Lin Cho-shui bersikeras: tanpa dua kata ini, berarti Demokrasi dan Keadilan secara resmi menerima Republik Tiongkok sebagai nama negara tetap, dan para separuh jauh tidak akan setuju. Dia yakin biaya untuk tetap menggunakan nama Republik Tiongkok sangat nyata: kantor representasi luar negeri mungkin akan dipaksa untuk ditutup, "negara harus bisa keluar lebih penting."[^3]
 
-Akhirnya, resolusi disetujui dengan versi Lin Chih-cheng. Dua kata ini menenangkan kedua belah pihak, dan menanamkan sebuah kekaburan dalam politik Taiwan yang hingga kini tidak ada yang berani memastikan.
+Akhirnya, resolusi disetujui dengan versi Lin Cho-shui. Dua kata ini menenangkan kedua belah pihak, dan menanamkan sebuah kekaburan dalam politik Taiwan yang hingga kini tidak ada yang berani memastikan.
 
 ## Perubahan Arah Selama Delapan Tahun
 
-Titik awal Resolusi Masa Depan adalah pada tahun 1991. Pada 13 Oktober tahun itu, Demokrasi dan Keadilan menyetujui garis partai kemerdekaan, mengusulkan "mendirikan Republik Tiongkok yang merdeka dan berdaulat".[^4] Penulis aslinya adalah Lin Chih-cheng. Platform partai dilengkapi dengan syarat: pendirian negara harus "ditentukan oleh seluruh penduduk Taiwan melalui suara rakyat", namun sinyal intinya tidak ambigu: Demokrasi dan Keadilan ingin mendirikan negara.
+Titik awal Resolusi Masa Depan adalah pada tahun 1991. Pada 13 Oktober tahun itu, Demokrasi dan Keadilan menyetujui garis partai kemerdekaan, mengusulkan "mendirikan Republik Tiongkok yang merdeka dan berdaulat".[^4] Penulis aslinya adalah Lin Cho-shui. Platform partai dilengkapi dengan syarat: pendirian negara harus "ditentukan oleh seluruh penduduk Taiwan melalui suara rakyat", namun sinyal intinya tidak ambigu: Demokrasi dan Keadilan ingin mendirikan negara.
 
 Empat tahun kemudian, pada 14 September 1995, Washington, AS. Setelah dua puluh lima tahun ditangkur di penjara politik, Shi Ming-de, sebagai ketua Demokrasi dan Keadilan, berkata di hadapan audiens internasional yang kemudian menjadi titik balik: "Jika Demokrasi dan Keadilan berkuasa, tidak perlu dan tidak akan mengumumkan kemerdekariaan Taiwan, karena Taiwan sudah merdeka setengah abad."[^5] Untuk masyarakat internasional ini adalah penenang, untuk separuh jauh dalam partai ini adalah sorogan. Kalimat ini mengalami beberapa kali perdebatan dalam partai, akhirnya menjadi konsensus seluruh partai, menanamkan benih untuk Resolusi Masa Depan empat tahun kemudian.
 
@@ -69,13 +69,13 @@ Tekanan eksternal juga semakin meningkat. Pada 30 Juni 1998, Presiden AS Bill Cl
 
 Tekanan dari semua arah ini semuanya menuju satu arah: jalan untuk kemerdekaria dan pendirian negara tidak mungkin, transformasi realistis tidak bisa ditunda lagi.
 
-> **📝 Catatan editor:** Cerita Resolusi Masa Depan sering disampaikan sebagai "kemenangan para realis". Namun, yang mendorong transformasi arah adalah orang-orang yang pada tahun-tahun sebelumnya menjadi definisi arah. Shi Ming-de yang berkata "tidak perlu mengumumkan kemerdekaria" adalah orang yang paling lama ditangkur karena kemerdekaria Taiwan; Lin Chih-cheng yang menulis garis partai kemerdekaria, delapan tahun kemudian menambahkan dua kata pada dokumen lanjutan yang sama, mengubah "pendirian negara" menjadi "mengakui status quo". Yang mendorong transformasi adalah orang-orang yang pada tahun-tahun sebelumnya berjalan paling jauh.
+> **📝 Catatan editor:** Cerita Resolusi Masa Depan sering disampaikan sebagai "kemenangan para realis". Namun, yang mendorong transformasi arah adalah orang-orang yang pada tahun-tahun sebelumnya menjadi definisi arah. Shi Ming-de yang berkata "tidak perlu mengumumkan kemerdekaria" adalah orang yang paling lama ditangkur karena kemerdekaria Taiwan; Lin Cho-shui yang menulis garis partai kemerdekaria, delapan tahun kemudian menambahkan dua kata pada dokumen lanjutan yang sama, mengubah "pendirian negara" menjadi "mengakui status quo". Yang mendorong transformasi adalah orang-orang yang pada tahun-tahun sebelumnya berjalan paling jauh.
 
 ## Tiga Orang yang Menulis Kekaburan
 
 Chen Zhong-xin mengusulkan solusi kompromi kunci: tidak memodifikasi garis partai kemerdekaria, tetapi menerima resolusi baru.[^11] Chen Zhong-xin menggunakan nama panggung Hang Chi, pernah menjadi editor di majalah "Indah Pulau", adalah salah satu dari para intelektual pertama yang menggunakan tulisan untuk terlibat dalam gerakan politik. Solusinya menjawab secara tepat realitas politik dalam partai: garis partai kemerdekaria tidak boleh disentuh, karena menyentuhnya berarti menyerang secara terbuka kepada kelompok hijau tua; tetapi jika tidak keluar dari kerangka garis partai kemerdekaria, pemilihan presiden 2000 tidak bisa dimenangkan. Menggunakan dokumen baru untuk mengelilingi dokumen lama, membiarkan keduanya berdampingan tanpa saling menolak, memang adalah langkah pertama dari strategi kekaburan.
 
-Kelompok penulis tiga orang, masing-masing mewakili tiga kekuatan. Guo Zhengliang menjadi penulis utama, berdiri di sisi realistis pemilu dari sistem partai; Chen Zhong-xin menjadi mediator antar kelompok, seorang intelektual sastra yang pernah dari "Indah Pulau" sebagai editor hingga keluar dari partai; Lin Chih-cheng menjadi penjaga batasan arah, mewakili teknis baru. Lin Chih-cheng sendiri berkata: "(Saya) bertindak sebagai penghalang agar resolusi tidak condong terlalu jauh ke arah Chen Shui-bian dan You Xi-kun."[^12]
+Kelompok penulis tiga orang, masing-masing mewakili tiga kekuatan. Guo Zhengliang menjadi penulis utama, berdiri di sisi realistis pemilu dari sistem partai; Chen Zhong-xin menjadi mediator antar kelompok, seorang intelektual sastra yang pernah dari "Indah Pulau" sebagai editor hingga keluar dari partai; Lin Cho-shui menjadi penjaga batasan arah, mewakili teknis baru. Lin Cho-shui sendiri berkata: "(Saya) bertindak sebagai penghalang agar resolusi tidak condong terlalu jauh ke arah Chen Shui-bian dan You Xi-kun."[^12]
 
 Pada 8 Mei 1999, Perhimpunan Nasional Partai Demokrasi dan Keadilan ke-8, pertemuan kedua seluruh perwakilwakil, di Kaohsiung. Resolusi Masa Depan disetujui.[^13]
 
@@ -121,15 +121,15 @@ Tsai Ing-wen, selama delapan tahun di jabatannya, mengembangkan "empat komitmen"
 
 Garis partai kemerdekaria tidak dibekukan, karena membekukannya membutuhkan pemungutan suara resmi, pemungutan suara resmi berarti partai harus menjawab pertanyaan yang tidak bisa dijawab: apakah Demokrasi dan Keadilan masih mendukung kemerdekaria Taiwan? Resolusi Masa Depan juga tidak secara resmi menggantikan garis partai kemerdekaria, karena "menggantikan" sendiri adalah tindakan yang jelas, setara dengan mengakui bahwa tiga puluh tahun sebelumnya, jalan untuk pendirian negara salah. Partai memilih untuk tidak melakukan apa-apa, membiarkan kekaburan terus berfungsi.
 
-Tiga penulis asli, dua puluh tujuh tahun kemudian, masing-masing berjalan ke arah yang berbeda. Guo Zhengliang keluar dari Demokrasi dan Keadilan pada 2023, beralih menjadi komentator politik di televisi, kecenderungan politiknya sangat berubah, membuat rekan-rekannya dulu heran.[^22] Lin Chih-cheng pada 2006 karena kasus korupsi Chen Shui-bian mengundurkan diri dari kursi legislatif, namun tetap tinggal dalam partai, terus mengomentari isu politik dengan ketelitian bahasa Resolusi Masa Depan, menjadi komentator internal yang paling tegas dalam partai.[^23] Chen Zhong-xin setelah mengundurkan diri dari Sekretaris Jenderal Dewan Keamanan Nasional, secara samar menarik diri dari politik. Tiga orang ini pada 1999 menulis dokumen yang sama di meja yang sama, dua puluh tujuh tahun kemudian, dokumen yang mereka tulis masih menjadi landasan wacana lintas selat Taiwan.
+Tiga penulis asli, dua puluh tujuh tahun kemudian, masing-masing berjalan ke arah yang berbeda. Guo Zhengliang keluar dari Demokrasi dan Keadilan pada 2023, beralih menjadi komentator politik di televisi, kecenderungan politiknya sangat berubah, membuat rekan-rekannya dulu heran.[^22] Lin Cho-shui pada 2006 karena kasus korupsi Chen Shui-bian mengundurkan diri dari kursi legislatif, namun tetap tinggal dalam partai, terus mengomentari isu politik dengan ketelitian bahasa Resolusi Masa Depan, menjadi komentator internal yang paling tegas dalam partai.[^23] Chen Zhong-xin setelah mengundurkan diri dari Sekretaris Jenderal Dewan Keamanan Nasional, secara samar menarik diri dari politik. Tiga orang ini pada 1999 menulis dokumen yang sama di meja yang sama, dua puluh tujuh tahun kemudian, dokumen yang mereka tulis masih menjadi landasan wacana lintas selat Taiwan.
 
-1. **Oktober 1991** — Demokrasi dan Keadilan menyetujui garis partai kemerdekaria, mengusulkan "mendirikan Republik Tiongkok", penulis asli Lin Chih-cheng
+1. **Oktober 1991** — Demokrasi dan Keadilan menyetujui garis partai kemerdekaria, mengusulkan "mendirikan Republik Tiongkok", penulis asli Lin Cho-shui
 2. **September 1995** — Shi Ming-de di Washington mengumumkan "tidak perlu dan tidak akan mengumumkan kemerdekaria Taiwan"
 3. **Maret 1996** — Peng Ming-min dengan 21,13% suara mengalami kekalahan besar, tekanan transformasi arah meningkat tajam
 4. **Mei 1999** — Resolusi Masa Depan disetujui di Kaohsiung, "secara konstitusi saat ini disebut Republik Tiongkok" menjadi konsensus baru
 5. **Maret 2000** — Chen Shui-bian terpilih presiden, pergantian pertama partai
 6. **September 2007** — Resolusi Negara Normal disetujui, mencoba melangkah ke kemerdekaria hukum, setelah kekalahan pemilu tahun berikutnya ditarik
-7. **Mei 2026** — Lai Qing-de menggunakan Resolusi Masa Depan untuk menentukan "dua makna kemerdekaria", Lin Chih-cheng menilai "sangat sesuai"
+7. **Mei 2026** — Lai Qing-de menggunakan Resolusi Masa Depan untuk menentukan "dua makna kemerdekaria", Lin Cho-shui menilai "sangat sesuai"
 
 ## "Sangat Sesuai"
 
@@ -137,9 +137,9 @@ Pada 17 Mei 2026. Latar belakangnya adalah tekanan internasional setelah pertemu
 
 Lawan dari Partai Nasional, Jiang Wan-an, bertanya: apakah Demokrasi dan Keadilan ingin menghapus garis partai kemerdekaria? Legislatif Demokrasi dan Keadilan, Shen Bo-xiang, menjawab: "Sekarang ini adalah Resolusi Masa Depan Taiwan, masa depan Taiwan ditentukan oleh seluruh dua puluh tiga juta orang Taiwan... bukan kan dia kuliah hukum?"[^25]
 
-Pada hari yang sama, pernyataan dari Kantor Presiden kembali ke bahasa "Republik Tiongkok adalah negara demokrasi yang merdeka dan berdaulat". Lin Chih-cheng menulis tiga kata di Facebook: "sangat sesuai". Dia berkata hal ini membuat orang "merasa lega", merasa pemerintah "akhirnya melepas kesalahan sejak 2020".[^26]
+Pada hari yang sama, pernyataan dari Kantor Presiden kembali ke bahasa "Republik Tiongkok adalah negara demokrasi yang merdeka dan berdaulat". Lin Cho-shui menulis tiga kata di Facebook: "sangat sesuai". Dia berkata hal ini membuat orang "merasa lega", merasa pemerintah "akhirnya melepas kesalahan sejak 2020".[^26]
 
-Dua puluh tujuh tahun yang lalu, Lin Chih-cheng menambahkan dua kata "saat ini" sebelum "nama negara". Dua puluh tujuh tahun kemudian, dia masih menggunakan ketelitian dari dua kata ini untuk mengukur setiap kalimat pemerintah.
+Dua puluh tujuh tahun yang lalu, Lin Cho-shui menambahkan dua kata "saat ini" sebelum "nama negara". Dua puluh tujuh tahun kemudian, dia masih menggunakan ketelitian dari dua kata ini untuk mengukur setiap kalimat pemerintah.
 
 Generasi muda Taiwan berusia dua puluh tahun merasa "Taiwan sudah pasti merdeka" adalah hal yang wajar. Resolusi Masa Depan tidak akan muncul di buku teks mereka. Mereka menerima kesimpulan yang sudah dikemas, sementara perdebatan, kompromi, dan perang kata dari dua kata itu telah dilumat selama dua puluh tujuh tahun. Mereka tidak menyadari bahwa kesepakatan ini berasal dari kongres perwakilwakil partai di Kaohsiung pada 1999, berasal dari tiga orang yang menyempurnakan kalimat di meja yang sama, berasal dari sebuah kata yang ditambahkan: "saat ini". Keberhasilan terbesar Resolusi Masa Depan adalah membuat dirinya tidak perlu untuk diingat.
 
@@ -147,11 +147,11 @@ Generasi muda Taiwan berusia dua puluh tahun merasa "Taiwan sudah pasti merdeka"
 
 ## Referensi
 
-[^1]: [Lin Chih-cheng: "Rahasia Resolusi Masa Depan Taiwan"](https://talk.ltn.com.tw/article/paper/130246) — Komentar bebas Liputan 2007.5.14, Lin Chih-cheng mengingat Chen Shui-bian mendorong modifikasi garis partai kemerdekaria melalui You Xi-kun.
+[^1]: [Lin Cho-shui: "Rahasia Resolusi Masa Depan Taiwan"](https://talk.ltn.com.tw/article/paper/130246) — Komentar bebas Liputan 2007.5.14, Lin Cho-shui mengingat Chen Shui-bian mendorong modifikasi garis partai kemerdekaria melalui You Xi-kun.
 
-[^2]: [Lin Chih-cheng tentang proses penulisan Resolusi Masa Depan](https://newtalk.tw/news/view/2021-07-11/602408) — Newtalk 2021.7.11, kutipan asli "menambahkan dua kata 'saat ini' sebelum 'nama negara', sistem partai sangat tidak senang."
+[^2]: [Lin Cho-shui tentang proses penulisan Resolusi Masa Depan](https://newtalk.tw/news/view/2021-07-11/602408) — Newtalk 2021.7.11, kutipan asli "menambahkan dua kata 'saat ini' sebelum 'nama negara', sistem partai sangat tidak senang."
 
-[^3]: [Wawancara Lin Chih-cheng (sama Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Chih-cheng menjelaskan alasan menambahkan "saat ini", menyebutkan kantor representasi luar negeri mungkin akan dipaksa untuk ditutup.
+[^3]: [Wawancara Lin Cho-shui (sama Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Cho-shui menjelaskan alasan menambahkan "saat ini", menyebutkan kantor representasi luar negeri mungkin akan dipaksa untuk ditutup.
 
 [^4]: [Garis Partai Kemerdekaria](https://zh.wikipedia.org/zh-tw/台獨黨綱) — Disetujui pada 13 Oktober 1991, Kongres Nasional Partai Demokrasi dan Keadilan ke-5, pertama.
 
@@ -167,9 +167,9 @@ Generasi muda Taiwan berusia dua puluh tahun merasa "Taiwan sudah pasti merdeka"
 
 [^10]: [Perdebatan Besar Kebijakan Tiongkok Demokrasi dan Keadilan](https://zh.wikipedia.org/zh-tw/民主進步黨) — 13-15 Februari 1998 di Fakultas Hukum Universitas Nasional Taiwan, Xu Xin-liang "maju ke luar dengan berani" vs gerakan baru "kuatkan dasar, progresif", akhirnya mencapai kompromi "kuatkan dasar, maju ke luar".
 
-[^11]: [Lin Chih-cheng: "Rahasia Resolusi Masa Depan Taiwan"](https://talk.ltn.com.tw/article/paper/130246) — Liputan bebas 2007.5.14, Chen Zhong-xin mengusulkan solusi kompromi "tidak memodifikasi garis partai kemerdekaria, tetapi menerima Resolusi Masa Depan".
+[^11]: [Lin Cho-shui: "Rahasia Resolusi Masa Depan Taiwan"](https://talk.ltn.com.tw/article/paper/130246) — Liputan bebas 2007.5.14, Chen Zhong-xin mengusulkan solusi kompromi "tidak memodifikasi garis partai kemerdekaria, tetapi menerima Resolusi Masa Depan".
 
-[^12]: [Wawancara Lin Chih-cheng (sama Liputan bebas 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Chih-cheng menggambarkan perannya dalam proses penulisan.
+[^12]: [Wawancara Lin Cho-shui (sama Liputan bebas 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Cho-shui menggambarkan perannya dalam proses penulisan.
 
 [^13]: [Resolusi Masa Depan Taiwan](https://zh.wikipedia.org/zh-tw/臺灣前途決議文) — Disetujui pada 8 Mei 1999, Kongres Nasional Partai Demokrasi dan Keadilan ke-8, pertemuan kedua seluruh perwakilwakil. Lihat juga [Yayasan Damai Taiwan Baru](https://www.twpeace.org.tw/wordpress/?p=2727) untuk teks lengkap.
 
@@ -191,13 +191,13 @@ Generasi muda Taiwan berusia dua puluh tahun merasa "Taiwan sudah pasti merdeka"
 
 [^22]: [Guo Zhengliang](https://zh.wikipedia.org/zh-tw/郭正亮) — 19 Mei 2023 mengumumkan keluarnya dari Demokrasi dan Keadilan, kini sebagai komentator politik.
 
-[^23]: [Lin Chih-cheng](https://zh.wikipedia.org/zh-tw/林濁水) — 13 November 2006 karena kasus biaya resmi Chen Shui-bian bersama Li Wen-zhong mengundurkan diri dari kursi legislatif.
+[^23]: [Lin Cho-shui](https://zh.wikipedia.org/zh-tw/林濁水) — 13 November 2006 karena kasus biaya resmi Chen Shui-bian bersama Li Wen-zhong mengundurkan diri dari kursi legislatif.
 
 [^24]: [Lai Qing-de Menentukan Dua Makna Kemerdekaria](https://www.ettoday.net/news/20260517/3167412.htm) — ETtoday 2026.5.17, Lai Qing-de berbicara saat menanggapi tekanan setelah pertemuan antara Presiden AS dan Presiden Tiongkok.
 
 [^25]: [Shen Bo-xiang Menanggapi Jiang Wan-an](https://news.ltn.com.tw/news/politics/breakingnews/5440164) — Liputan bebas 2026.5.17, legislatif Demokrasi dan Keadilan menjawab pertanyaan dari Partai Nasional.
 
-[^26]: [Lin Chih-cheng Menilai Pernyataan Pemerintah "Sangat Sesuai"](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lin Chih-cheng merasa pemerintah "akhirnya melepas kesalahan sejak 2020".
+[^26]: [Lin Cho-shui Menilai Pernyataan Pemerintah "Sangat Sesuai"](https://news.tvbs.com.tw/politics/3206164) — TVBS 2026.5.17, Lin Cho-shui merasa pemerintah "akhirnya melepas kesalahan sejak 2020".
 
 [^27]: [Teks Lengkap Resolusi Masa Depan Taiwan](https://www.twpeace.org.tw/wordpress/?p=2727) — Yayasan Damai Taiwan Baru mengumpulkan pendahuluan dan tujuh poin utama asli.
 

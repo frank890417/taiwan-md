@@ -1,6 +1,6 @@
 ---
 title: "Déclaration sur l'avenir de Taïwan : deux mots, « actuellement », qui ont tenu vingt-sept ans"
-description: "En 1999, Lin Chih-cheng ajouta les mots « actuellement » devant « République de Chine » dans la Déclaration sur l'avenir de Taïwan, ce qui ne plut pas aux partisans de la ligne dure. Ces deux mots apaisèrent à la fois les indépendantistes et les électeurs centristes, ouvrant la voie à la première rotation au pouvoir en 2000. Vingt-sept ans plus tard, les jeunes Taïwanais considèrent comme évident que « Taïwan a toujours été indépendant », sans savoir que cette évidence provient d'un document parsemé d'ambiguïtés."
+description: "En 1999, Lin Cho-shui ajouta les mots « actuellement » devant « République de Chine » dans la Déclaration sur l'avenir de Taïwan, ce qui ne plut pas aux partisans de la ligne dure. Ces deux mots apaisèrent à la fois les indépendantistes et les électeurs centristes, ouvrant la voie à la première rotation au pouvoir en 2000. Vingt-sept ans plus tard, les jeunes Taïwanais considèrent comme évident que « Taïwan a toujours été indépendant », sans savoir que cette évidence provient d'un document parsemé d'ambiguïtés."
 date: 2026-05-17
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Parti démocrate de progrès',
     "Déclaration sur l'avenir de Taïwan",
     'Programme indépendantiste',
-    'Lin Chih-cheng',
+    'Lin Cho-shui',
     'Kuo Cheng-hsiung',
     'Chen Chung-hsin',
     'relations transdésertiques',
@@ -41,21 +41,21 @@ translatedAt: '2026-10-10T12:07:02+08:00'
 
 # Déclaration sur l'avenir de Taïwan : deux mots, « actuellement », qui ont tenu vingt-sept ans
 
-> **Résumé en 30 secondes :** Le 8 mai 1999, le Parti démocrate de progrès adopta à Kaohsiung la Déclaration sur l'avenir de Taïwan, en déclarant : « Taïwan, bien sûr, est actuellement appelée République de Chine selon la Constitution, mais elle ne dépend pas de la République populaire de Chine. » Lin Chih-cheng ajouta les mots « actuellement » devant « République de Chine », ce qui fit croire aux indépendantistes qu’il y avait « possibilité de changer plus tard », tandis que les électeurs centristes pensaient que « le Parti démocrate de progrès acceptait l’état actuel ». Ce document ouvrit la voie à la première rotation au pouvoir en 2000, et devint l’assise de la rhétorique transdésertique durant vingt-sept ans, sans qu’aucun n’ose éclaircir ses ambiguïtés.
+> **Résumé en 30 secondes :** Le 8 mai 1999, le Parti démocrate de progrès adopta à Kaohsiung la Déclaration sur l'avenir de Taïwan, en déclarant : « Taïwan, bien sûr, est actuellement appelée République de Chine selon la Constitution, mais elle ne dépend pas de la République populaire de Chine. » Lin Cho-shui ajouta les mots « actuellement » devant « République de Chine », ce qui fit croire aux indépendantistes qu’il y avait « possibilité de changer plus tard », tandis que les électeurs centristes pensaient que « le Parti démocrate de progrès acceptait l’état actuel ». Ce document ouvrit la voie à la première rotation au pouvoir en 2000, et devint l’assise de la rhétorique transdésertique durant vingt-sept ans, sans qu’aucun n’ose éclaircir ses ambiguïtés.
 
 Au printemps 1999, Kuo Cheng-hsiung reçoit une mission : rédiger un nouveau document sur la position transdésertique du Parti démocrate de progrès. Chen Shui-bian, via le secrétaire général du parti, You Hsi-chuen, oriente la direction : remplacer « République de Chine » par « République de Taïwan » dans le programme indépendantiste, pour conquérir les électeurs centristes.[^1]
 
-Kuo Cheng-hsiung écrit « République de Chine ». Lin Chih-cheng reçoit le projet, et ajoute deux mots devant « République de Chine » : « actuellement ».
+Kuo Cheng-hsiung écrit « République de Chine ». Lin Cho-shui reçoit le projet, et ajoute deux mots devant « République de Chine » : « actuellement ».
 
 « Les partisans de la ligne dure de Chen étaient très contrariés. »[^2]
 
-Le mot « actuellement » implique que le nom du pays pourrait changer plus tard, affaiblissant l’engagement envers les électeurs centristes. Mais Lin Chih-cheng insiste : sans ces deux mots, cela signifie que le Parti démocrate de progrès accepte officiellement la République de Chine comme nom permanent, ce que les indépendantistes ne pourraient accepter. Il estime que maintenir le drapeau de la République de Chine a un coût réel : les bureaux de représentation à l’étranger risquent d’être contraints de fermer, « il est plus important que le pays puisse sortir. »[^3]
+Le mot « actuellement » implique que le nom du pays pourrait changer plus tard, affaiblissant l’engagement envers les électeurs centristes. Mais Lin Cho-shui insiste : sans ces deux mots, cela signifie que le Parti démocrate de progrès accepte officiellement la République de Chine comme nom permanent, ce que les indépendantistes ne pourraient accepter. Il estime que maintenir le drapeau de la République de Chine a un coût réel : les bureaux de représentation à l’étranger risquent d’être contraints de fermer, « il est plus important que le pays puisse sortir. »[^3]
 
-Finalement, la Déclaration sur l'avenir de Taïwan fut adoptée dans la version de Lin Chih-cheng. Ces deux mots apaisèrent les deux camps, mais plantèrent aussi une ambiguïté en politique taïwanaise, qu’aucun n’a osé lever à ce jour.
+Finalement, la Déclaration sur l'avenir de Taïwan fut adoptée dans la version de Lin Cho-shui. Ces deux mots apaisèrent les deux camps, mais plantèrent aussi une ambiguïté en politique taïwanaise, qu’aucun n’a osé lever à ce jour.
 
 ## Huit ans de virage
 
-Le point de départ de la Déclaration sur l'avenir de Taïwan remonte à 1991. Le 13 octobre de cette année-là, le Parti démocrate de progrès adopta le programme indépendantiste, prônant « l’établissement d’une République de Taïwan indépendante et autonome ».[^4] L’auteur du texte était Lin Chih-cheng. Le programme comportait une condition : la création de l’État devait être « soumise au choix et à la décision du peuple de Taïwan via un référendum », mais le message central était clair : le Parti démocrate de progrès voulait créer un État.
+Le point de départ de la Déclaration sur l'avenir de Taïwan remonte à 1991. Le 13 octobre de cette année-là, le Parti démocrate de progrès adopta le programme indépendantiste, prônant « l’établissement d’une République de Taïwan indépendante et autonome ».[^4] L’auteur du texte était Lin Cho-shui. Le programme comportait une condition : la création de l’État devait être « soumise au choix et à la décision du peuple de Taïwan via un référendum », mais le message central était clair : le Parti démocrate de progrès voulait créer un État.
 
 Quatre ans plus tard, le 14 septembre 1995, à Washington. Lee Teng-hui, après avoir passé vingt-cinq ans dans des prisons politiques, déclare devant un public international, dans une phrase devenue l’origine du tournant : « Si le Parti démocrate de progrès prend le pouvoir, il n’est ni nécessaire ni souhaitable d’annoncer l’indépendance de Taïwan, car Taïwan a déjà été indépendante depuis un demi-siècle. »[^5] C’était apaisant pour la communauté internationale, mais choquant pour les indépendantistes du parti. Cette phrase fut débattue à l’intérieur du parti, puis devint le consensus du parti entier, semant la graine de la Déclaration sur l'avenir de Taïwan quatre ans plus tard.
 
@@ -69,19 +69,19 @@ Les pressions extérieures augmentaient également. Le 30 juin 1998, le préside
 
 Toutes ces pressions convergentes pointaient dans la même direction : la voie de l’indépendance par la création d’un État est bloquée, il est temps de se tourner vers la pragmatisme.
 
-> **📝 Note de l’éditeur :** L’histoire de la Déclaration sur l'avenir de Taïwan est souvent racontée comme « la victoire des pragmatiques ». Mais ceux qui ont poussé au tournant sont tous les mêmes personnes qui avaient défini la ligne d’origine. Lee Teng-hui, qui déclare « ne pas avoir besoin d’annoncer l’indépendance », est celui qui a passé le plus longtemps en prison pour l’indépendance de Taïwan ; Lin Chih-cheng, qui a rédigé le programme indépendantiste, ajoute huit ans plus tard deux mots dans un document spirituel continu, transformant « créer un État » en « reconnaître l’état actuel ». Ceux qui ont poussé au tournant sont tous les mêmes personnes qui avaient parcouru le plus long chemin.
+> **📝 Note de l’éditeur :** L’histoire de la Déclaration sur l'avenir de Taïwan est souvent racontée comme « la victoire des pragmatiques ». Mais ceux qui ont poussé au tournant sont tous les mêmes personnes qui avaient défini la ligne d’origine. Lee Teng-hui, qui déclare « ne pas avoir besoin d’annoncer l’indépendance », est celui qui a passé le plus longtemps en prison pour l’indépendance de Taïwan ; Lin Cho-shui, qui a rédigé le programme indépendantiste, ajoute huit ans plus tard deux mots dans un document spirituel continu, transformant « créer un État » en « reconnaître l’état actuel ». Ceux qui ont poussé au tournant sont tous les mêmes personnes qui avaient parcouru le plus long chemin.
 
 ## Les trois personnes qui ont écrit l’ambiguïté
 
 Chen Chung-hsin propose la solution de compromis clé : ne pas modifier le programme indépendantiste, mais adopter un nouveau document de déclaration. Chen Chung-hsin, de son vrai nom Hang Chih, a été rédacteur en chef du magazine _Beauty Island_, et fut l’un des premiers intellectuels à s’engager politiquement à travers l’écriture. Sa proposition répond précisément à la réalité politique du parti : le programme indépendantiste est intouchable, car le toucher serait une déclaration de guerre aux partisans de la ligne dure ; mais sans sortir du cadre du programme indépendantiste, les élections présidentielles de 2000 seraient perdues. Contourner le vieux document par un nouveau, permettant aux deux documents de coexister sans se contredire, est déjà une première stratégie d’ambiguïté.
 
-Les trois membres du groupe de rédaction représentent chacun une force différente. Kuo Cheng-hsiung rédige le texte, au nom de la pragmatique électorale de Chen Shui-bian ; Chen Chung-hsin arbitrage les différentes factions, passant de l’éditorial du magazine _Beauty Island_ à la scène politique ; Lin Chih-cheng contrôle la ligne idéologique, représentant la rigueur théorique du courant nouveau. Lin Chih-cheng déclare : « (Je) joue le rôle d’empêcher la déclaration de s’incliner trop vers Chen Shui-bian et la ligne centriste. »[^12]
+Les trois membres du groupe de rédaction représentent chacun une force différente. Kuo Cheng-hsiung rédige le texte, au nom de la pragmatique électorale de Chen Shui-bian ; Chen Chung-hsin arbitrage les différentes factions, passant de l’éditorial du magazine _Beauty Island_ à la scène politique ; Lin Cho-shui contrôle la ligne idéologique, représentant la rigueur théorique du courant nouveau. Lin Cho-shui déclare : « (Je) joue le rôle d’empêcher la déclaration de s’incliner trop vers Chen Shui-bian et la ligne centriste. »[^12]
 
 Le 8 mai 1999, lors de la deuxième session de la huitième assemblée nationale du Parti démocrate de progrès à Kaohsiung, la Déclaration sur l'avenir de Taïwan est adoptée.[^13]
 
 Le passage central du document est rédigé avec une précision remarquable :
 
-> **✦** « Taïwan est un État souverain indépendant, dont le territoire ne s’étend qu’à Taïwan, Pékin, Jinmen et leurs îles dépendantes, ainsi qu’aux eaux territoriales et zones contiguës conformément au droit international. Taïwan, bien sûr, est actuellement appelée République de Chine selon la Constitution, mais ne dépend pas de la République populaire de Chine. Toute modification de l’état actuel de l’indépendance doit être décidée par le peuple de Taïwan via un référendum. »
+> **✦** « Taïwan est un État souverain indépendant, dont le territoire ne s’étend qu’à Taïwan, Penghu, Kinmen, Matsu et leurs îles dépendantes, ainsi qu’aux eaux territoriales et zones contiguës conformément au droit international. Taïwan, bien sûr, est actuellement appelée République de Chine selon la Constitution, mais ne dépend pas de la République populaire de Chine. Toute modification de l’état actuel de l’indépendance doit être décidée par le peuple de Taïwan via un référendum. »
 
 L’introduction de la déclaration rappelle l’histoire de la démocratisation de Taïwan, soulignant que « grâce aux efforts communs du Parti démocrate de progrès et du peuple durant des années, nous avons contraint le Parti nationaliste à abandonner l’état d’urgence et le monopole politique, à accepter les réformes démocratiques », faisant de Taïwan « un État démocratique indépendant en fait ».[^27] Les sept principes couvrent l’ensemble du cadre d’identité nationale : Taïwan est un État souverain indépendant (premier point), ne dépend pas de la République populaire de Chine (deuxième point), devrait participer à la communauté internationale et adhérer aux Nations Unies (troisième point), devrait rejeter l’idée d’un seul Chine (quatrième point), devrait compléter la législation des référendums (cinquième point), les partis au pouvoir devraient établir un consensus extérieur (sixième point), les deux rives devraient construire un cadre de paix par le dialogue (septième point).
 
@@ -121,15 +121,15 @@ Tsai Ing-wen, durant ses huit années de mandat, développe à partir de la Déc
 
 Le programme indépendantiste n’a pas été gelé, car le geler nécessiterait un vote formel, et un vote formel impliquerait que le parti doit répondre à une question qu’il ne peut pas répondre : le Parti démocrate de progrès soutient-il encore l’indépendance de Taïwan ? La Déclaration sur l'avenir de Taïwan n’a pas non plus officiellement remplacé le programme indépendantiste, car « remplacer » est une action claire, équivalente à admettre que les trente ans précédents d’efforts pour créer un État étaient erronés. Le parti a choisi de ne rien faire, laissant l’ambiguïté fonctionner.
 
-Les trois rédacteurs ont pris des chemins différents vingt-sept ans plus tard. Kuo Cheng-hsiung quitte le Parti démocrate de progrès en 2023, devenant commentateur politique et critiquant ouvertement son ancien employeur, un retournement si radical que ses anciens collègues sont étonnés.[^22] Lin Chih-cheng démissionne de l’assemblée en 2006 à cause de l’affaire des frais officiels de Chen Shui-bian, mais reste au sein du parti, continuant à commenter l’actualité avec la précision du langage de la Déclaration sur l'avenir de Taïwan, devenant le critique interne le plus implacable du parti.[^23] Chen Chung-hsin, après avoir quitté sa position de secrétaire adjoint du Conseil des affaires nationales, disparaît discrètement de la scène politique. Les trois hommes ont écrit le même document autour de la même table en 1999, et vingt-sept ans plus tard, le document qu’ils ont écrit reste la base de la rhétorique transdésertique de Taïwan.
+Les trois rédacteurs ont pris des chemins différents vingt-sept ans plus tard. Kuo Cheng-hsiung quitte le Parti démocrate de progrès en 2023, devenant commentateur politique et critiquant ouvertement son ancien employeur, un retournement si radical que ses anciens collègues sont étonnés.[^22] Lin Cho-shui démissionne de l’assemblée en 2006 à cause de l’affaire des frais officiels de Chen Shui-bian, mais reste au sein du parti, continuant à commenter l’actualité avec la précision du langage de la Déclaration sur l'avenir de Taïwan, devenant le critique interne le plus implacable du parti.[^23] Chen Chung-hsin, après avoir quitté sa position de secrétaire adjoint du Conseil des affaires nationales, disparaît discrètement de la scène politique. Les trois hommes ont écrit le même document autour de la même table en 1999, et vingt-sept ans plus tard, le document qu’ils ont écrit reste la base de la rhétorique transdésertique de Taïwan.
 
-1. **Octobre 1991** — Le Parti démocrate de progrès adopte le programme indépendantiste, prônant la création de la République de Taïwan, rédigé par Lin Chih-cheng
+1. **Octobre 1991** — Le Parti démocrate de progrès adopte le programme indépendantiste, prônant la création de la République de Taïwan, rédigé par Lin Cho-shui
 2. **Septembre 1995** — Lee Teng-hui déclare à Washington : « Il n’est ni nécessaire ni souhaitable d’annoncer l’indépendance de Taïwan »
 3. **Mars 1996** — Peng Ching-kun obtient 21,13 % et subit une défaite cuisante, la pression pour un tournant de ligne augmente
 4. **Mai 1999** — La Déclaration sur l'avenir de Taïwan est adoptée à Kaohsiung, « actuellement appelée République de Chine selon la Constitution » devient le nouveau consensus
 5. **Mars 2000** — Chen Shui-bian est élu président, première rotation au pouvoir
 6. **Septembre 2007** — La Déclaration sur la normalisation de l’État est adoptée, tentant d’aller vers l’indépendance juridique, mais mise de côté après une défaite électorale cuisante l’année suivante
-7. **Mai 2026** — Lai Ching-te définit « les deux significations majeures de l’indépendance » selon la Déclaration sur l'avenir de Taïwan, Lin Chih-cheng commente : « Très approprié »
+7. **Mai 2026** — Lai Ching-te définit « les deux significations majeures de l’indépendance » selon la Déclaration sur l'avenir de Taïwan, Lin Cho-shui commente : « Très approprié »
 
 ## « Très approprié »
 
@@ -137,9 +137,9 @@ Les trois rédacteurs ont pris des chemins différents vingt-sept ans plus tard.
 
 Ma Ying-jeou de l’opposition nationaleiste rétorque : le Parti démocrate de progrès veut-il supprimer le programme indépendantiste ? Le député du Parti démocrate de progrès Shen Poy-hsiang répond : « Maintenant, c’est la Déclaration sur l'avenir de Taïwan, l’avenir de Taïwan est décidé par les vingt-trois millions de personnes de Taïwan… N’est-il pas un juriste ? »[^25]
 
-La même journée, le palais présidentiel réaffirme sa position : « la République de Chine est un État démocratique souverain indépendant ». Lin Chih-cheng publie trois mots sur Facebook : « Très approprié ». Il dit que cela lui permet de « reprendre un bon souffle », estimant que le gouvernement a enfin « abandonné les erreurs depuis 2020 ».[^26]
+La même journée, le palais présidentiel réaffirme sa position : « la République de Chine est un État démocratique souverain indépendant ». Lin Cho-shui publie trois mots sur Facebook : « Très approprié ». Il dit que cela lui permet de « reprendre un bon souffle », estimant que le gouvernement a enfin « abandonné les erreurs depuis 2020 ».[^26]
 
-Vingt-sept ans plus tôt, Lin Chih-cheng avait ajouté deux mots, « actuellement », devant « République de Chine ». Vingt-sept ans plus tard, il mesure toujours l’exactitude de chaque déclaration du gouvernement avec ces deux mots.
+Vingt-sept ans plus tôt, Lin Cho-shui avait ajouté deux mots, « actuellement », devant « République de Chine ». Vingt-sept ans plus tard, il mesure toujours l’exactitude de chaque déclaration du gouvernement avec ces deux mots.
 
 Les jeunes Taïwanais de vingt ans considèrent que « Taïwan a toujours été indépendante » comme une évidence. La Déclaration sur l'avenir de Taïwan n’apparaîtra pas dans leurs manuels scolaires. Ils reçoivent une conclusion déjà empaquetée, et les luttes, compromis et batailles sémantiques autour de deux mots ont été lissés par vingt-sept ans de temps. Ils ignorent que cette évidence provient d’une session des délégués à Kaohsiung en 1999, d’un débat entre trois personnes autour d’une même table, et d’un mot ajouté : « actuellement ». La plus grande réussite de la Déclaration sur l'avenir de Taïwan est de s’être rendue inutile d’être mémorée.
 
@@ -147,11 +147,11 @@ Les jeunes Taïwanais de vingt ans considèrent que « Taïwan a toujours été 
 
 ## Sources
 
-[^1]: [Lin Chih-cheng, « Le secret de la Déclaration sur l'avenir de Taïwan »](https://talk.ltn.com.tw/article/paper/130246) — Commentaire libre du Journal de l’information, 14 mai 2007, Lin Chih-cheng se souvient que Chen Shui-bian a poussé You Hsi-chuen à modifier le programme indépendantiste.
+[^1]: [Lin Cho-shui, « Le secret de la Déclaration sur l'avenir de Taïwan »](https://talk.ltn.com.tw/article/paper/130246) — Commentaire libre du Journal de l’information, 14 mai 2007, Lin Cho-shui se souvient que Chen Shui-bian a poussé You Hsi-chuen à modifier le programme indépendantiste.
 
-[^2]: [Lin Chih-cheng parle du processus de rédaction de la Déclaration sur l'avenir de Taïwan](https://newtalk.tw/news/view/2021-07-11/602408) — Nouveau point de vue, 11 juillet 2021, texte original : « Ajouter les mots « actuellement » devant « République de Chine » a contrarié les partisans de la ligne dure de Chen. »
+[^2]: [Lin Cho-shui parle du processus de rédaction de la Déclaration sur l'avenir de Taïwan](https://newtalk.tw/news/view/2021-07-11/602408) — Nouveau point de vue, 11 juillet 2021, texte original : « Ajouter les mots « actuellement » devant « République de Chine » a contrarié les partisans de la ligne dure de Chen. »
 
-[^3]: [Entretien avec Lin Chih-cheng (même source Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Chih-cheng explique pourquoi il a ajouté « actuellement », mentionnant que les bureaux de représentation à l’étranger pourraient être contraints de fermer.
+[^3]: [Entretien avec Lin Cho-shui (même source Newtalk 2021.7.11)](https://newtalk.tw/news/view/2021-07-11/602408) — Lin Cho-shui explique pourquoi il a ajouté « actuellement », mentionnant que les bureaux de représentation à l’étranger pourraient être contraints de fermer.
 
 [^4]: [Programme indépendantiste](https://zh.wikipedia.org/zh-tw/台獨黨綱) — Adopté le 13 octobre 1991 lors de la cinquième assemblée nationale du Parti démocrate de progrès.
 
@@ -167,9 +167,9 @@ Les jeunes Taïwanais de vingt ans considèrent que « Taïwan a toujours été 
 
 [^10]: [Débat sur la politique chinoise du Parti démocrate de progrès](https://zh.wikipedia.org/zh-tw/民主進步黨) — Du 13 au 15 février 1998 à la faculté de droit de l’Université nationale de Taïwan, Hsu Hsin-liang défend « l’ouverture audacieuse » contre le courant nouveau avec « l’approche prudente », aboutissant à un compromis : « ouverture prudente ».
 
-[^11]: [Lin Chih-cheng, « Le secret de la Déclaration sur l'avenir de Taïwan »](https://talk.ltn.com.tw/article/paper/130246) — Journal de l’information, 14 mai 2007, Chen Chung-hsin propose la solution de compromis de « ne pas modifier le programme indépendantiste, mais adopter la Déclaration sur l'avenir de Taïwan ».
+[^11]: [Lin Cho-shui, « Le secret de la Déclaration sur l'avenir de Taïwan »](https://talk.ltn.com.tw/article/paper/130246) — Journal de l’information, 14 mai 2007, Chen Chung-hsin propose la solution de compromis de « ne pas modifier le programme indépendantiste, mais adopter la Déclaration sur l'avenir de Taïwan ».
 
-[^12]: [Entretien avec Lin Chih-cheng (même source Journal de l’information 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Chih-cheng raconte le rôle qu’il a joué lors de la rédaction.
+[^12]: [Entretien avec Lin Cho-shui (même source Journal de l’information 2007.5.14)](https://talk.ltn.com.tw/article/paper/130246) — Lin Cho-shui raconte le rôle qu’il a joué lors de la rédaction.
 
 [^13]: [Déclaration sur l'avenir de Taïwan](https://zh.wikipedia.org/zh-tw/臺灣前途決議文) — Adoptée le 8 mai 1999 lors de la deuxième session de la huitième assemblée nationale du Parti démocrate de progrès, le texte complet est disponible sur [la Fondation pour la paix de Taïwan](https://www.twpeace.org.tw/wordpress/?p=2727).
 
@@ -191,13 +191,13 @@ Les jeunes Taïwanais de vingt ans considèrent que « Taïwan a toujours été 
 
 [^22]: [Kuo Cheng-hsiung](https://zh.wikipedia.org/zh-tw/郭正亮) — A annoncé sa sortie du Parti démocrate de progrès le 19 mai 2023, et est désormais commentateur politique.
 
-[^23]: [Lin Chih-cheng](https://zh.wikipedia.org/zh-tw/林濁水) — A démissionné de l’assemblée le 13 novembre 2006 à cause de l’affaire des frais officiels de Chen Shui-bian et de Li Wen-chung.
+[^23]: [Lin Cho-shui](https://zh.wikipedia.org/zh-tw/林濁水) — A démissionné de l’assemblée le 13 novembre 2006 à cause de l’affaire des frais officiels de Chen Shui-bian et de Li Wen-chung.
 
 [^24]: [Lai Ching-te définit les deux significations majeures de l’indépendance](https://www.ettoday.net/news/20260517/3167412.htm) — ETtoday, 17 mai 2026, discours de Lai Ching-te face à la pression internationale après la réunion de Trump et Xi Jinping.
 
 [^25]: [Shen Poy-hsiang répond à Ma Ying-jeou](https://news.ltn.com.tw/news/politics/breakingnews/5440164) — Journal de l’information, 17 mai 2026, réponse du député du Parti démocrate de progrès à la critique de l’opposition nationaleiste.
 
-[^26]: [Lin Chih-cheng commente la déclaration du gouvernement : « Très approprié »](https://news.tvbs.com.tw/politics/3206164) — TVBS, 17 mai 2026, Lin Chih-cheng estime que le gouvernement a enfin « abandonné les erreurs depuis 2020 ».
+[^26]: [Lin Cho-shui commente la déclaration du gouvernement : « Très approprié »](https://news.tvbs.com.tw/politics/3206164) — TVBS, 17 mai 2026, Lin Cho-shui estime que le gouvernement a enfin « abandonné les erreurs depuis 2020 ».
 
 [^27]: [Texte complet de la Déclaration sur l'avenir de Taïwan](https://www.twpeace.org.tw/wordpress/?p=2727) — Fondation pour la paix de Taïwan, inclut l’introduction et les sept principes.
 
