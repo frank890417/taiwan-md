@@ -1,17 +1,17 @@
 ---
-title: 'The South-North Railway: In 1908, a Single Line Stitched the Island Together and Left Behind the Speed of Colonialism'
-description: 'In 1887, Liu Ming-chuan laid the first section of railway northward from Taipei; in 1908, the South-North Line connected Keelung, Taichung, and Takao into a main trunk. It transported rice and sugar for the empire, while allowing some farmers to access markets closer; the speed brought by the railway was never equally distributed among all.'
+title: 'North-South Railway: In 1908 a single line stitched the island together, also leaving behind the speed of colonization'
+description: 'The roughly 28-kilometer railway from Taipei to Keelung completed in 1891 was merely the short-line starting point left by Liu Mingchuan; the linking of Keelung to Takao (Kaohsiung) into a north-south trunk line was a national project driven by the colonial government through government bonds and the Railway Ministry after 1899. When the full line was completed in 1908, north-south travel was shortened to about 14 hours, and rice, sugar, and timber reached ports more quickly; research also found that cities connected to the railway saw irrigated land revenue increase by an average of about 60,000 Japanese yen. This line simultaneously amplified imperial control, local opportunities, and social disparities — speed was never equally distributed among all.'
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'South-North Railway',
-    'Taiwan Railways',
+    'North-South Railway',
+    'Taiwan Railway',
     'Japanese Colonial Period',
     'Infrastructure',
     'Colonial Modernity',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-11T08:54:03+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T08:13:17.874632+00:00'
 ---
 
 > **30-Second Overview:** On April 20, 1908, the South-North Railway from Keelung to Takao was completed; on October 24 of the same year, the Taiwan Governor-General’s Office held the completion ceremony in Taichung Park. This line not only delivered rice, sugar, and timber to the ports faster, but also enabled agricultural income growth in some cities connected to the railway. It is not a simple story of modernization, but a line that simultaneously amplified imperial control, local opportunities, and social disparities.
@@ -66,37 +66,37 @@ On April 20, 1908, the South-North Railway was fully completed. On October 24, t
 
 > 📝 **Curator’s Note:** The official ceremony leaves behind an image of completion, but what remains in the mountains is the time of construction, earthquakes, and repairs; if one only looks at the opening day, the longest waits within the project are cut out.
 
-## How a Line Changed Distance
+## How One Line Changed Distance
 
-Before the South-North Railway, movement between north and south Taiwan was constrained by roads, rivers, and seasons. After the railway’s completion, travel from north to south took approximately 14 hours. This speed redefined "island travel" at the time, making the train the primary tool for cross-regional movement. [^7]
+Before the Western Trunk Line, north–south travel in Taiwan was constrained by roads, rivers, and seasons. After the railway was completed, the trip from north to south took about 14 hours. That speed already redefined "in-island travel" at the time, making the train the primary mode of cross-regional transport.[^7]
 
-What changed was not just the passengers. The railway transported rice, sugar, timber, and minerals from the interior to the ports, connecting them to the Japanese Empire’s shipping network. English-language research compiling statistics from the Taiwan Governor-General’s Office indicates that the station locations and route configurations of the South-North Line primarily served the export demand for moving agricultural products to ports. [^6]
+Transportation changed more than passenger movement. The railway carried rice, sugar, timber, and minerals from the interior to the ports, where they connected to the Japanese Empire's shipping network. English-language research compiling Government-General of Taiwan statistics notes that the placement of Western Trunk Line stations and route alignment primarily served the export demand for moving agricultural products to ports.[^6]
 
-This design also explains why the railway quickly connected with branch lines for the sugar, forestry, and mining industries. On 1930s national archive maps, outside the state-owned trunk lines, there were also privately operated commercial lines, enterprise-specific lines, and light tracks powered by human or animal labor. The density of the railway network reflected not merely tourist bustle, but how industries were connected to transport nodes. [^8]
+This design also explains why the railway quickly linked up with sugar, forestry, and mining branch lines. On 1930s National Archives maps, beyond the state-owned main lines there were private commercial lines, dedicated industrial lines, and human- or animal-powered light railways. The density of the rail network reflects not mere tourism bustle, but how industry was plugged into transport nodes.[^8]
 
-### Three Time Points: Seeing How the Railway Became a Network
+### Three Time Points, Seeing How the Railway Became a Network
 
-| Time  | Event                                                          | What This Number Indicates                                                                        |
-| ----- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| 1908  | South-North Line fully completed, north-south approx. 14 hours | The north-south distance was compressed into a schedulable itinerary for the first time [^2] [^7] |
-| 1922  | Bamboo-North to Wangtian Coast Line fully opened               | The pattern of two trunk lines, mountain and sea, on the west coast took shape [^2]               |
-| 1930s | Wanxin Line carried over 3.64 million passengers annually      | Private branch lines could also become daily urban transport [^2]                                 |
+| Time  | Event                                                         | What This Figure Shows                                                                         |
+| ----- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| 1908  | Western Trunk Line fully completed; north–south ~14 hours     | North–south distance compressed into a plannable schedule for the first time[^2] [^7]          |
+| 1922  | Zhunan–Wangtian Coastal Line fully opened                     | The dual main-line structure of Mountain and Coastal lines on the western plain took shape[^2] |
+| 1930s | Wanshin Line carried over 3.64 million passengers in one year | Even a private branch line could become daily urban transport[^2]                              |
 
-What is most easily overlooked in this table is the year 1922. The South-North Line did not stop growing after its 1908 opening. The Coast Line provided an alternative route to the Mountain Line, transforming the railway from a single north-south trunk into a network capable of分流 (diverting flow), connecting production areas, and connecting ports. [^2]
+The most easily overlooked entry in this table is 1922. The Western Trunk Line did not stop growing after its 1908 completion. The Coastal Line supplemented the Mountain Line with an alternate route, turning the railway from a single north–south trunk into a network that could divert traffic, reach production areas, and reach ports.[^2]
 
-Notably, in the 1930s, railways served not only long-distance travelers. The Wanxin Line, running from Wanhua to Xindian, was only 10.4 kilometers long, yet in 1930 it transported over 3.64 million passengers. This number brought the "railway" back from a state project to a transportation tool that urban residents rode daily. [^2]
+Equally noteworthy: 1930s railways served more than long-distance passengers. The Wanshin Line ran only 10.4 km from Wanhua to Xindian, yet carried over 3.64 million passengers in 1930. That figure brings "the railway" back from a national engineering project to the daily transport tool of city residents.[^2]
 
-![1950 Taiwan Railway Route Map](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Figure: Route map published by the Taiwan Railways Administration in 1950; Public domain, provided via Wikimedia Commons._
+![1950 Taiwan railway route map](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
+_Figure: 1950 route map published by the Taiwan Railways Administration; Public domain, via Wikimedia Commons._
 
-This 1950 route map laid another turning point bare on paper: the South-North Line was no longer just the engineering achievement of the colonial government, but was reorganized by the post-war Taiwan Railways Administration into a spatial imagination of public transport. The map did not eliminate the damage left by war, nor did it explain how much benefit each locality received. It simply drew out "which places were connected." [^12]
+This 1950 route map spreads another turning point on paper: the Western Trunk Line was no longer just a colonial government engineering achievement, but had been reorganized by the postwar Taiwan Railways Administration into a spatial imagination of public transport. The map does not erase war damage, nor does it explain how much benefit each place received. It simply draws "which places are connected" first.[^12]
 
-However, export-orientation did not mean localities received no benefits. Economic history research from LSE, comparing statistics from 1905 to 1918 between cities with and without railway access, found that cities connected to the railway saw an average increase in irrigation land income of approximately 60,000 yen. The railway lowered transport costs and expanded markets, giving some farmers greater incentive to invest in irrigation and improved crops. [^6]
+However, export orientation does not mean localities gained nothing. LSE economic history research comparing connected and unconnected cities using 1905–1918 statistics found that cities linked to the railway saw average irrigated-land revenue increase by about 60,000 Japanese yen. The railway lowered transport costs, expanded markets, and gave some farmers stronger incentives to invest in irrigation and improved crops.[^6]
 
-The research simultaneously warns that benefits were not evenly distributed. In cities with rising population density, irrigation land income might actually decline. Land competition and urbanization redistributed the benefits brought by the railway. The South-North Line was therefore not a line where "everyone benefited," but a line that accelerated the amplification of disparities. [^6]
+The study also cautions that benefits were not evenly distributed. In cities where population density rose, irrigated-land revenue could actually decline. Land competition and urbanization redistributed the gains the railway brought. The Western Trunk Line was therefore not a line where "everyone benefits," but a line that amplified differences faster.[^6]
 
-![Sheng Hsing Station](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
-_Figure: Sheng Hsing Station; Nils Öberg, CC BY-SA 3.0, provided via Wikimedia Commons._
+![Shengxing Station](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
+_Figure: Shengxing Station; Nils Öberg, CC BY-SA 3.0, via Wikimedia Commons._
 
 ## The Mountain Line Is Not Background, but the Railway Itself
 

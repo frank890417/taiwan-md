@@ -1,15 +1,15 @@
 ---
-title: 'justfont and Taiwan’s Type Development: Bringing Type Designers Into the Sunlight With the Name of a Taiwanese Tea'
-description: 'On the morning of September 8, 2015, a typeface named after a Taiwanese tea, Jin Xuan, went live on flyingV, broke through its NT$1.5 million threshold in 76 minutes, and ultimately raised NT$25.93 million from 7,667 backers. Everyone in Taiwan reads its letters every day, yet the market was once too small to sustain even a single type-making company. From DynaComware’s MingLiU, to lead type on Taiyuan Road, to Lin Hsia’s beginnings painting Buddhist images, this is the story of how Taiwan brought type designers into the sunlight.'
+title: 'justfont and the Development of Taiwanese Typefaces: Bringing Type Designers into the Sunlight Using a Taiwanese Tea Name'
+description: 'A set of 14,524 Traditional Chinese characters; on average, a senior type designer can only draw 3.8 characters per day. On the morning of September 8, 2015, Jinxuan—named after a Taiwanese tea and still in progress—launched on flyingV, surpassing the NT$1.5 million threshold in just 76 minutes, eventually raising NT$25.93 million from 7,667 people. From the founding of DynaFont in 1987, to the large-scale printing at Guanghua Market and the lead type on Taiyuan Road; from Lin Xia, who began by drawing Buddha statues, to the open-source Fenyuan and the woodblock-translated Lanyang Ming typeface—this is a story of how an industry read by all of Taiwan every single day collapsed and how it grew back.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'typefaces',
+    'typeface',
     'justfont',
-    'Jin Xuan',
+    'Jinxuan',
     'Source Han Sans',
-    'DynaComware',
+    'DynaFont',
     'Arphic',
     'Lanyang Ming',
     'design',
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-18T03:18:03.518506+00:00'
+translatedAt: '2026-12-05T07:24:47.800300+00:00'
 ---
 
 > **30-second overview:** On the morning of September 8, 2015, justfont’s Jin Xuan typeface launched a crowdfunding campaign on flyingV, broke through its NT$1.5 million target in 76 minutes, and ultimately drew NT$25.93 million from 7,667 backers. This piece begins with the founding of DynaComware in 1987 and follows how an industry read daily by all of Taiwan collapsed, how a community of readers was taught into being, and how the people who make type came into view: Lin Hsia, who began by painting Buddhist images; Chang Chieh-kuan, who cast lead type on Taiyuan Road for half a century; Wang Shui-he, who entered the trade at fourteen painting signs; and the open-source typefaces, Lanyang Ming, and independent designer ecosystem that grew after Jin Xuan.

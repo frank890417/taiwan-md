@@ -1,37 +1,39 @@
 ---
-title: 'Lu Kuan-wei: He Passed the Medical Licensing Exam but Never Put on a White Coat, Betting Instead on Something Harder to Prove Than Saving Lives'
-description: "He passed the medical licensing exam but never put on a white coat. Instead, he took over the Junyi Academy platform founded by Fang Hsin-chou, hoping to use online self-directed learning to narrow Taiwan's educational divide. But global research points almost unanimously in the other direction: these tools help most the children who already have what they need. Twelve years later, there is still no independent evidence proving that his wager has paid off. How he faces that inability to prove success is more worth remembering than what he gave up."
+title: 'Kuan-Wei Lu: Passed the Medical Licensing Exam but Never Wore the White Coat; He Gambled on Something Harder to Prove Than Saving Lives'
+description: 'In 2012, Kuan-Wei Lu, a seventh-year student at National Taiwan University College of Medicine, was interning at the Yunlin Branch. He met a young girl being raised by her grandparents who asked him to accompany her to an appointment because her caregiver was ill; he wondered if, in her position, he could have ever passed the entrance exam for NTU Medicine. In 2013, although he passed his medical licensing exam, he chose not to enter residency training. Instead, he accepted the entrustment of Fang Xin-zhou, who, before undergoing surgery, asked him to lead the Junyi Education Platform for "at least ten years." Twelve years later, the platform has accumulated 5.28 million registered accounts, yet global research is almost unanimous: online self-learning most benefits children who already have access to equipment and companionship, and there are no independent controlled studies proving he has reversed this trend.'
 date: 2026-04-05
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '教育與社會'
 tags:
   [
-    'education',
-    'Junyi Academy',
-    'online learning',
-    'educational technology',
-    'social enterprise',
-    'rural education',
-    'AI education',
-    'educational equity',
-    'Fang Hsin-chou',
+    'Education',
+    'Junyi Education Platform',
+    'Online Learning',
+    'EdTech',
+    'Social Enterprise',
+    'Rural Education',
+    'AI Education',
+    'Educational Equity',
+    'Fang Xin-zhou',
   ]
-readingTime: 18
+subcategory: '教育與社會'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-14
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-06-17T01:18:25+08:00'
+readingTime: 18
+researchReport: 'reports/research/2026-06/呂冠緯.md'
 image: '/article-images/people/lu-guan-wei-portrait-2020.webp'
 imageCredit: '總統府 / 攝影 Mori'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chairman_of_Junyi_Academy_Kuan-wei_Lu_20201123.jpg'
+relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/呂冠緯.md'
+sourceCommitSha: 'd6420fe005'
+sourceContentHash: 'sha256:31321e2281658622'
+sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
+translatedAt: '2026-12-05T07:39:49.790445+00:00'
 ---
 
 # Lu Kuan-wei: He Passed the Medical Licensing Exam but Never Put on a White Coat, Betting Instead on Something Harder to Prove Than Saving Lives

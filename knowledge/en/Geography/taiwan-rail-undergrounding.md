@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Railway Undergrounding: The Real Reckoning Begins After the Tracks Go Underground'
-description: "Taipei took four projects and over twenty years to put its urban railways underground; Kaohsiung did it in twelve years and nearly NT$100 billion in a single construction phase; Tainan's first phase opened in October 2026. From the 34-minute delay of Kaohsiung's inaugural train to the Taipei Twin Towers beside Taipei Main Station waiting over thirty years to break ground, this article draws on official data and reporting from Taipei, Kaohsiung, and Tainan to examine what accounts remain unsettled on the surface after the tracks go underground."
+title: 'Taiwan Railway Undergroundization: The Real Accounting Only Begins After the Tracks Go Underground'
+description: 'In the early morning of October 14, 2018, the first southbound train following the completion of the Kaohsiung Railway Undergroundization project was delayed by 34 minutes. This project, spanning 15.37 kilometers with a total budget of nearly NT$100 billion and taking 12 years to construct, turned its opening into merely the starting point of another checklist. Taipei moved its urban railways underground through four separate projects over twenty years; Tainan planned its project in 1991 but will not complete it until 2026, with residents along the route still carrying mortgage debts. While moving tracks underground solves the problem of railways splitting cities apart, what the reclaimed surface land becomes is a different debt that will take much longer to settle.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,14 +10,14 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'Railway undergrounding',
+    'Railway Undergroundization',
     'Taipei',
     'Kaohsiung',
     'Tainan',
     'Railway Bureau',
-    'urban stitching',
-    'station area development',
-    'level crossings',
+    'Urban Stitching',
+    'Station Area Development',
+    'Level Crossings',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-19T12:03:50+08:00'
+translatedAt: '2026-12-05T07:07:02.127161+00:00'
 ---
 
 # Taiwan Railway Undergrounding: The Real Reckoning Begins After the Tracks Go Underground

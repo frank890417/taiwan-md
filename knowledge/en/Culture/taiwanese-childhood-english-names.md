@@ -1,18 +1,18 @@
 ---
-title: 'Taiwanese Childhood English Names: Mary, Kevin, and the Naming Authority of Cram-School Teachers'
-description: 'From turning pages in a cram school to passport romanization to the Starbucks counter, that name was never one you chose. A history of naming that runs from Hess in 1983 and Sesame Street English''s 1987 slogan, "NO CHINESE, ENGLISH PLEASE," through the Legislative Yuan''s 2024 amendment allowing Indigenous names to appear alone, bringing the question back to that 30-second pause.'
+title: "Taiwanese People's English Names in Childhood: Mary, Kevin, and the Naming Authority of Cram School Teachers"
+description: 'On the first day of class, the English teacher looked at the roster, naming Zhang San "John" and A-Tao "Mary" — no one raised their hand to say they already had one. In 1983, Ho Chia-jen opened the first branch, followed by the establishment of Giraffe, Giraffe English, and Sesame Street English. Research shows that most Taiwanese youths'' first English name came from their first English teacher, with 70.6% falling within the US SSA top 1000 traditional names. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.'
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
     'English names',
     "children's English classes",
-    'Hess',
+    'Ho Chia-jen',
     'Sesame Street English',
     'passport romanization',
-    'naming rights',
+    'naming authority',
     'Indigenous name rectification',
-    'soshi-kaimei',
+    'Sōshi-kaimei policy',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-18T19:18:43.172327+00:00'
+translatedAt: '2026-12-05T07:27:13.822543+00:00'
 ---
 
 # Taiwanese Childhood English Names: Mary, Kevin, and the Naming Authority of Cram-School Teachers

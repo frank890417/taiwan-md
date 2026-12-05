@@ -1,32 +1,32 @@
 ---
-title: "Taiwan's Animal Drug Controversy: Where an Island Treats Pets as Family but Pet Medicines as Commodities"
-description: "On July 1, 2026, a new Taiwan regulation on human drugs used for companion animals is set to take effect. Of 701 approved drugs, only 144 have been registered. Medical oxygen: zero. 100,000+ pet owners have signed a petition to delay it. This is a ten-year legal gap traced back to a 2012 counterfeit drug case, a Pandora's box opened in 2022 by a legislator, and a first-ever conviction in 2024."
+title: 'Controversy Over Veterinary Use of Human Medicines in Taiwan'
+description: "The government announced 701 human medicines available for use in dogs and cats, but by April 2026, only about 144 items will have completed registration; medical oxygen, carbon dioxide, and nitrogen all remain at zero. The 'Regulations Governing the Use of Human Medicines for Dogs, Cats, and Non-Economic Animals' is scheduled to take effect on July 1, 2026. On April 9, a petition signed by 100,000 pet owners demanded a delay; the following day, the Ministry of Agriculture convened inter-ministerial consultations, promising not to implement the regulations lightly if clinical practice remains hindered. This regulatory gap has evolved from the 1970 Pharmaceutical Affairs Act and a 2012 animal counterfeit drug case through Article 4 of the 2015 Animal Protection Act to the present day."
 date: 2026-04-10
+category: 'Society'
 tags:
   [
-    'animal drugs',
     'veterinary medicine',
-    'pharmaceutical affairs act',
-    'animal protection act',
+    'veterinary medicine',
+    'Pharmaceutical Affairs Act',
+    'Animal Protection Act',
     'pets',
-    'extralabel drug use',
-    'healthcare system',
-    'regulation',
+    'human medicine for veterinary use',
+    'medical system',
+    'Bureau of Food and Drug Safety and Inspection',
   ]
 subcategory: '動物與倫理'
-category: 'Society'
 author: 'Taiwan.md'
 featured: false
-readingTime: 18
 lastVerified: 2026-04-10
 lastHumanReview: false
+readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣動物用藥爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:670bf6306d125685'
 sourceBodyHash: 'sha256:58df60a34bbdc3ea'
-translatedAt: '2026-05-25T21:06:51Z'
+translatedAt: '2026-12-05T07:54:08.921188+00:00'
 ---
 
 > **30-Second Overview:** On July 1, 2026, a Taiwan regulation called the _Administrative Rules for Using Human Drugs on Dogs, Cats, and Non-Economic Animals_ is set to take effect. Of the 701 approved human drugs on the government's list, only 144 have completed registration as "animal protection drugs." Medical gases — oxygen, carbon dioxide, nitrogen — are at zero. On April 9, over 100,000 pet owners signed a petition to delay the rule. On April 10, the Ministry of Agriculture convened an emergency cross-ministry meeting and pledged that "if implementation proves unworkable in practice, it will not be rushed through." This isn't a 2026 problem. It's a ten-year legal gap that began with a 2012 counterfeit-drug case, was accidentally thrown open by Legislator Kao Chia-yu in 2022, and was complicated by a first-ever conviction in 2024. Taiwan now has three million registered dogs and cats treated as family members, and a legal framework that still largely assumes they are livestock. This article keeps five voices speaking at once. The author does not synthesize them for you.

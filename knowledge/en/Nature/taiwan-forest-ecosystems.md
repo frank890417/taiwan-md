@@ -1,15 +1,15 @@
 ---
 title: "Taiwan's Forest Ecosystems"
-description: 'Within a very short horizontal distance, this island rises from sea level to the summit of Yushan, condensing a complete range of forest types from the tropics to the subarctic; with a high coverage rate double the global average, these forests are squeezed onto vertical cliffs, enduring typhoons, earthquakes, and heavy rains annually, making them some of the densest yet most fragile forests in the world.'
+description: 'Looking south from Keelung Port, the main peak of Yushan stands 3,952 meters high, two hundred kilometers away; this distance encapsulates a complete forest spectrum ranging from tropical to subarctic. While the 60.92% forest cover is twice the global average, most forests are concentrated on steep slopes above 30 degrees. During the Japanese colonial period, the three major forest farms of Alishan, Taipingshan, and Baxianshan transported millions of cubic meters of cypress; today, over 95% of the original cypress forests have disappeared. Climate change simulations further indicate that spruce forests could shrink by nearly 80% in the future, leaving alpine plants with nowhere to retreat.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Forest Ecosystems',
+    'Forest Ecosystem',
     'Vertical Distribution',
     'Taiwan Cypress',
-    'Hinoki',
-    'Cloud Forest',
+    'Cypress',
+    'Cloud Forest Zone',
     'Biodiversity',
   ]
 subcategory: '生態系統'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T15:59:43+08:00'
+translatedAt: '2026-12-05T07:19:30.681104+00:00'
 ---
 
 # Taiwan's Forest Ecosystems
