@@ -1,6 +1,6 @@
 ---
-title: 'Taman Nasional: Keajaiban Konservasi di Pulau Kecil'
-description: 'Dengan 9 taman nasional yang menempati area seluas 36.197 kilometer persegi, kepadatan ini adalah keajaiban konservasi kelas dunia.'
+title: 'Taman Nasional'
+description: 'Dari Kenting dan Yushan hingga Atol Dongsha, Taiwan telah menetapkan 9 kawasan lindung tingkat nasional di atas lahan seluas 36.197 kilometer persegi, ditambah dengan 1 taman alam tipe perkotaan, dengan total luas area perlindungan mencapai 750.000 hektar, sebuah kepadatan yang menempati peringkat teratas di dunia. Selama 42 tahun terakhir, jumlah total burung Spoonbill Crested secara global meningkat dari 288 ekor menjadi 7.746 ekor, dengan sekitar enam puluh persen menghabiskan musim dingin di Taiwan; ikan Salmon Formosa berhasil dipulihkan dari kondisi kritis sebanyak 200 ekor menjadi 16.000 ekor; dan populasi Beruang Hitam Taiwan meningkat dua kali lipat dalam 20 tahun. Eksperimen konservasi dengan kepadatan tinggi ini membuktikan bahwa luas lahan bukanlah hambatan, melainkan ketepatanlah kuncinya.'
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Alam',
     'Taman Nasional',
     'Konservasi Ekologi',
-    'Pariwisata',
+    'Wisata',
     'Perlindungan Lingkungan',
   ]
 subcategory: '國家公園與步道'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:07+08:00'
+translatedAt: '2026-12-04T20:36:25.238320+00:00'
 ---
 
 # Taman Nasional

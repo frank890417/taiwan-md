@@ -1,14 +1,14 @@
 ---
 title: 'Tai Tzu-ying'
-description: 'Tai Tzu-ying, lahir pada 1994 di Qianjin, Kaohsiung, adalah ratu bulu tangkis Taiwan. Ia mulai memegang raket pada usia 7 tahun dan menjadi pemain bulu tangkis kelas atas termuda Taiwan pada usia 12 tahun. Pada 2016, ia pertama kali menduduki peringkat pertama dunia, menjadi pemain bulu tangkis Taiwan pertama yang mencapai posisi nomor satu dunia. Ia mengumpulkan 214 minggu sebagai nomor satu dunia, mencatat rekor terpanjang dalam sejarah putri tunggal. Dengan 32 gelar World Tour, tiga gelar All England Open, dan medali perak Olimpiade Tokyo 2021, ia menetapkan standar baru. Gaya bermainnya yang bervariasi dan tingkat kemenangan karir di atas 73% mendefinisikan ulang posisi Taiwan di panggung bulu tangkis internasional.'
+description: 'Pemain bulu tangkis nomor satu dunia pertama dari Taiwan, lahir di Qianzhen, Kaohsiung pada tahun 1994. Ia mulai memegang raket pada usia 7 tahun dan menjadi pemain bulu tangkis kelas A termuda di Taiwan pada usia 12 tahun. Pada tahun 2016, ia pertama kali mencapai peringkat satu dunia, dan pada tahun 2022, akumulasi minggu sebagai pemain nomor satu dunia mencapai 214 minggu, memecahkan rekor terlama dalam sejarah tunggal putri. Sepanjang kariernya, ia telah meraih 32 gelar juara BWF World Tour dan tiga gelar All England Open, serta memenangkan medali perak di Olimpiade Tokyo 2021. Dengan gaya permainan yang sangat variatif dan tingkat kemenangan karier lebih dari 73%, ia mendefinisikan ulang posisi Taiwan di kancah bulu tangkis internasional.'
 date: 2026-03-21
 category: 'People'
 tags:
   [
     'Tokoh',
     'Tai Tzu-ying',
-    'Bulu tangkis',
-    'Nomor Satu Dunia',
+    'Bulu Tangkis',
+    'Pemain Nomor Satu Dunia',
     'Olimpiade',
     'Atlet',
     'Taiwan',
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:1a1c26aae26ed9f8'
 sourceBodyHash: 'sha256:72bb27cc8697bfee'
-translatedAt: '2026-11-24T04:06:16.416226+00:00'
+translatedAt: '2026-12-04T21:06:22.235419+00:00'
 ---
 
 # Tai Tzu-ying

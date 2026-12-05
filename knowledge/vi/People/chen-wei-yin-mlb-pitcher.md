@@ -1,6 +1,6 @@
 ---
-title: 'Trần Vĩ Ân (Wei-Yin Chen)'
-description: 'Pitcher người Đài Loan đầu tiên chuyển trực tiếp từ NPB sang MLB, từng vô địch ERA Central League năm 2009, đạt 46 thắng 32 bại trong 4 năm tại Orioles, ký hợp đồng kỷ lục 80 triệu USD với Marlins năm 2016 nhưng thực nhận chỉ 47% do thuế và phí môi giới.'
+title: 'Trần Vĩ Ân'
+description: 'Vị 투수 tay trái đầu tiên của Đài Loan chuyển trực tiếp từ NPB sang MLB, năm 2009 anh giành chức vô địch tự trách của Liên minh Trung ương NPB với tỷ lệ 1.54. Trong 4 năm thi đấu cho Baltimore Orioles, anh ra sân khởi động 117 trận, ghi được 46 thắng 32 bại. Năm 2016, anh ký hợp đồng 5 năm trị giá 80 triệu USD (khoảng NT$2,5 tỷ) với Miami Marlins – hợp đồng lớn nhất lịch sử cho vận động viên Đài Loan – tuy nhiên sau thuế và hoa hồng đại lý, anh chỉ thực nhận 47%. Tổng thắng thua tại Mỹ và Nhật đạt 96 thắng, trong đó 59 thắng tại MLB chỉ sau Vương Kiến Dân. Tháng 2 năm 2025 tuyên bố nghỉ hưu, sự nghiệp 20 năm phản ánh cuộc kéo co giữa giấc mơ thể thao chuyên nghiệp và thực tế thương mại.'
 date: 2026-03-22
 category: 'People'
 tags:
@@ -9,10 +9,10 @@ tags:
     'Bóng chày',
     'Thể thao',
     'Vận động viên chuyên nghiệp',
+    'Đại liên minh',
     'MLB',
-    'Major League Baseball',
     'NPB',
-    'Nhật Bản',
+    'NPB Nhật Bản',
   ]
 subcategory: '體育'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'People/陳偉殷.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:ffd25b21bdd9c278'
 sourceBodyHash: 'sha256:7ce7a4f8a7dcd5c0'
-translatedAt: '2026-11-24T11:37:49+08:00'
+translatedAt: '2026-12-04T21:29:21.498761+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Trần Vĩ Ân (Wei-Yin Chen) là cầu thủ ném bóng người Đài Loan đầu tiên chuyển trực tiếp từ giải Nhật Bản (NPB) sang giải Mỹ (MLB). Năm 2016, anh ký hợp đồng kỷ lục dành cho vận động viên Đài Loan trị giá 80 triệu USD (khoảng 2,5 tỷ New Taiwan dollar) trong 5 năm, nhưng do các khoản thuế và phí môi giới, thực tế anh chỉ nhận được 47%. Tổng cộng tại Nhật và Mỹ anh có 96 trận thắng, riêng tại MLB có 59 trận thắng, xếp sau Vương Kiến Dân (Chien-Ming Wang) với 68 trận thắng.

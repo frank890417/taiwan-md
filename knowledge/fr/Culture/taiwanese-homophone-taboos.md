@@ -1,13 +1,13 @@
 ---
-title: 'Culture des homophones et tabous numériques à Taïwan : pourquoi le chiffre « 4 » fait-il sauter les étages dans toute la société ?'
-description: "De l'absence du 4e étage dans les hôpitaux aux enchères records de plaques d'immatriculation « 8888 », la sensibilité des Taïwanais aux homophones est parmi les plus élevées au monde."
+title: 'La culture des tabous homophoniques à Taïwan : pourquoi le chiffre « 4 » pousse-t-il la société à sauter des étages ?'
+description: "Les boutons d'ascenseur passent directement du 3e au 5e étage, et les serveurs appellent parfois un groupe de quatre clients « 3+1 », car la prononciation de « quatre » est proche de celle de « mort », incitant la société à l'éviter collectivement. L'hôpital Chang Gung de Linkou, situé à Guishan, Taoyuan, utilise le nom du lieu pour contourner les superstitions ; une plaque d'immatriculation « AMG-8888 » a été vendue en 2017 pour NT$ 889 000. Les enveloppes rouges de mariage privilégient les nombres pairs tout en évitant le « 4 » et le « 8 ». La sensibilité au chiffre « 4 » est moins marquée dans le nord que dans le sud, tandis que les établissements commerciaux adoptent une approche uniforme pour l'éviter. Des étages aux menus en passant par les montants des enveloppes rouges, les chiffres ne sont pas seulement des nombres, mais des vecteurs d'espoir et de crainte."
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'Culture taïwanaise',
+    'culture taïwanaise',
     'croyances populaires',
-    'culture des homophones',
+    'culture homophonique',
     'tabous numériques',
   ]
 subcategory: '節慶與禮俗'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d88f480a1e1f7ae0'
 sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-08-04T17:39:49+08:00'
+translatedAt: '2026-12-04T21:30:36.460600+00:00'
 ---
 
 > **Aperçu en 30 secondes** : À Taïwan, l'homophone entre « quatre » (sì) et « mort » (sǐ) pousse la société à éviter collectivement ce chiffre ; les ascenseurs passent directement du 3e au 5e étage, et les restaurateurs demandent « 3+1 personnes » au lieu de « quatre ». Parallèlement, les homophones de bon augure ont permis à une plaque d'immatriculation « 8888 » d'être adjugée pour 890 000 TWD, et l'enveloppe rouge (_hongbao_) des mariages suit une numérologie complexe.

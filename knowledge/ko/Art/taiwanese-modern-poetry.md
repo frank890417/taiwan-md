@@ -1,6 +1,6 @@
 ---
-title: '타이완 현대시'
-description: '세 개의 서재에서 시작된 모더니즘 실험, 어떻게 뜻밖의 향토적 시가 혁명을 낳았나'
+title: '대만 현대시'
+description: '1956년 1월 15일, 기현이 타이베이에서 "신시는 횡적인 이식이지 종적인 계승이 아니다"라고 선언하자, 현대시사, 란싱, 창세기 세 대형 시사의 102명 시인들이 급진적인 모더니즘 실험을 시작했다. 아무도 예상하지 못했던 이 서구화 운동이 20년 후 뜻밖에 가장 향토적인 시 혁명을 낳았다: 1977년 향토문학 논쟁의 총결산에서 오성이 《토》로 들판으로 돌아왔고, 향양이 타이완어 시 이론을 구축했으며, 가장 급진적인 반란 속에서 시인들은 뜻밖에 가장 깊은 층위의 토착적 정체성을 발견했다.'
 date: 2026-03-23
 category: 'Art'
 tags: ['문학', '시', '현대시', '향토문학']
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 6
 curation: 'incubating'
 translatedFrom: 'Art/台灣現代詩.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:76772688d61c205f'
 sourceBodyHash: 'sha256:444e69e75502ca5e'
-translatedAt: '2026-08-04T12:41:10+08:00'
+translatedAt: '2026-12-04T21:22:23.493892+00:00'
 ---
 
 # 타이완 현대시: 뜻밖의 토착화 예언

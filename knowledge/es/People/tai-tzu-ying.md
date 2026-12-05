@@ -1,6 +1,6 @@
 ---
 title: 'Tai Tzu-ying'
-description: 'Nacida en 1994 en Kaohsiung, es la reina del bádminton de Taiwán. Comenzó a jugar a los 7 años y a los 12 se convirtió en la jugadora más joven de la liga A de Taiwán. En 2016 alcanzó por primera vez el primer puesto del ranking mundial, convirtiéndose en la primera mujer taiwanesa en ser número uno del mundo en bádminton. Ostenta el récord histórico de mayor permanencia como número uno en individuales femeninos con 214 semanas. Con 32 títulos en el BWF World Tour, tres victorias en el All England Open y una medalla de plata en los Juegos Olímpicos de Tokio 2021, ha establecido un nuevo estándar. Gracias a su estilo de juego versátil y un porcentaje de victorias de carrera superior al 73%, ha redefinido la posición de Taiwán en el bádminton internacional.'
+description: 'La primera número uno del mundo en bádminton de Taiwán. Nacida en 1994 en Kaohsiung, comenzó a jugar a los 7 años y se convirtió en la jugadora de primera división más joven de Taiwán a los 12 años. Alcanzó el primer puesto mundial por primera vez en 2016 y para 2022 acumuló un total de 214 semanas como número uno, estableciendo el récord histórico más largo en la modalidad de singles femenino. A lo largo de su carrera ha obtenido 32 títulos del BWF World Tour y tres victorias en el All England Open. Ganó la medalla de plata en los Juegos Olímpicos de Tokio 2021 y, con su estilo de juego versátil y una tasa de victoria de más del 73%, ha redefinido el lugar de Taiwán en el bádminton internacional.'
 date: 2026-03-21
 category: 'People'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Bádminton',
     'Número uno del mundo',
     'Juegos Olímpicos',
-    'Atletas',
+    'Atleta',
     'Taiwán',
   ]
 subcategory: '體育'
@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:1a1c26aae26ed9f8'
 sourceBodyHash: 'sha256:72bb27cc8697bfee'
-translatedAt: '2026-11-24T04:04:23.536291+00:00'
+translatedAt: '2026-12-04T21:00:42.945233+00:00'
 ---
 
 # Tai Tzu-ying

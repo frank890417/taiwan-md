@@ -1,12 +1,12 @@
 ---
-title: 'National Parks: A Conservation Miracle with 9 Parks in 36,197 Square Kilometers'
-description: "With a density that ranks among the world's best, Taiwan houses nine national parks within 36,197 square kilometers, representing an ecological marvel."
+title: 'National Parks'
+description: 'From Kenting and Yushan to the Dongsha Atoll, Taiwan has designated 9 national-level protected areas across its 36,197 square kilometers of land, plus 1 metropolitan nature park, with protected areas reaching 750,000 hectares — a density ranking among the highest globally. Over 42 years, the global population of Black-faced Spoonbills has grown from 288 to 7,746, with about 60% wintering in Taiwan; the Formosan Landlocked Salmon has recovered from a critically endangered 200 individuals to 16,000; and the Formosan Black Bear population has doubled in 20 years. This high-density conservation experiment proves: area is not the enemy, precision is.'
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
     'Nature',
-    'National Park',
+    'National Parks',
     'Ecological Conservation',
     'Tourism',
     'Environmental Protection',
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:01+08:00'
+translatedAt: '2026-12-04T20:35:01.771871+00:00'
 ---
 
 # National Parks

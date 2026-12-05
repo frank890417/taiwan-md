@@ -1,15 +1,15 @@
 ---
-title: 'Rumah Sosial dan Keadilan Tempat Tinggal'
-description: 'Bagaimana Taiwan mewujudkan keadilan tempat tinggal melalui kebijakan rumah sosial, sehingga setiap orang memiliki tempat yang layak untuk hidup dan berkembang'
+title: 'Perumahan Sosial dan Keadilan Hunian'
+description: 'Rasio harga rumah terhadap pendapatan di Kota Taipei mencapai 16,43 kali, sehingga keluarga umum harus tidak makan tidak minum selama enam belas tahun baru mampu membeli rumah, menjadikan perumahan salah satu isu kebijakan paling mendesak di Taiwan. Program "200.000 Unit Perumahan Sosial dalam 8 Tahun" yang diluncurkan pada 2016 berjalan dengan dua jalur: pembangunan langsung 120.000 unit dan sewa kelola 80.000 unit. Pemerintah memperkirakan pada akhir 2023 bahwa hingga akhir 2024 total akan mencapai 213.980 unit, dengan tingkat pencapaian 107%. Undang-Undang Perumahan menetapkan bahwa minimal 40% perumahan sosial disewakan kepada kelompok rentan, 20% kepada keluarga menikah beranak, sewa sebesar 30% hingga 80% dari harga pasar, dan desain campuran diterapkan untuk menghindari konsentrasi kemiskinan.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'rumah sosial',
-    'keadilan tempat tinggal',
-    'kebijakan perumahan',
-    'sewa kelola',
-    'perbaikan perkotaan',
+    'Perumahan Sosial',
+    'Keadilan Hunian',
+    'Kebijakan Perumahan',
+    'Sewa Kelola',
+    'Pembaruan Perkotaan',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T05:15:36+08:00'
+translatedAt: '2026-12-04T20:09:13.875947+00:00'
 ---
 
 # Rumah Sosial dan Keadilan Tempat Tinggal

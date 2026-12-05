@@ -1,15 +1,15 @@
 ---
 title: 'Parcs nationaux'
-description: '36 197 km² logent 9 parcs nationaux : une densité exceptionnelle, parmi les plus élevées au monde, qui fait de Taïwan un véritable miracle de la conservation.'
+description: "De Kenting à Yushan en passant par l'atoll de Dongsha, Taïwan a désigné 9 zones de protection nationales sur ses 36 197 km² de territoire, ainsi qu'un parc naturel métropolitain, portant la superficie protégée à 750 000 hectares, une densité parmi les plus élevées au monde. En 42 ans, la population mondiale de l'ibis à face noire est passée de 288 à 7 746 individus, dont environ 60 % hivernent à Taïwan ; le saumon cerise de Taïwan est remonté de 200 spécimens en danger critique à 16 000, et la population de l'ours noir de Taïwan a doublé en 20 ans. Cette expérience de conservation à haute densité prouve que la superficie n'est pas l'ennemie, la précision l'est."
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
-    'nature',
-    'parcs nationaux',
-    'conservation de la biodiversité',
-    'tourisme',
-    "protection de l'environnement",
+    'Nature',
+    'Parcs nationaux',
+    'Conservation écologique',
+    'Tourisme',
+    "Protection de l'environnement",
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:05+08:00'
+translatedAt: '2026-12-04T20:45:46.020375+00:00'
 ---
 
 # Parcs nationaux

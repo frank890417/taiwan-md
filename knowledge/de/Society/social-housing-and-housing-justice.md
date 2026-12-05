@@ -1,14 +1,14 @@
 ---
-title: 'Sozialer Wohnbau und Wohnrechtsgerechtigkeit'
-description: 'Wie Taiwan durch soziale Wohnbaupolitik Wohnrechtsgerechtigkeit verwirklicht, damit jeder einen Ort zum Leben hat'
+title: 'Sozialer Wohnungsbau und soziale Gerechtigkeit beim Wohnen'
+description: 'Das Verhältnis von Immobilienpreisen zu Einkommen liegt in Taipeh bei 16,43; normale Haushalte müssten sechzehn Jahre lang ohne jegliche Ausgaben sparen, um ein Haus kaufen zu können. Wohnen ist zu einem der dringendsten politischen Themen in Taiwan geworden. Die 2016 ins Leben gerufene Initiative „200.000 Sozialwohnungen in 8 Jahren“ verfolgt einen Doppelansatz: den direkten Bau von 120.000 Einheiten sowie die Verwaltung durch Untervermietung (Subletting) von 80.000 Einheiten. Die Regierung schätzt, dass bis Ende 2024 insgesamt 213.980 Einheiten zur Verfügung stehen werden, was einer Erfüllungsquote von 107 % entspricht. Das Wohnungsgesetz schreibt vor, dass mindestens 40 % der Sozialwohnungen an benachteiligte Gruppen und 20 % an Familien mit Kindern vermietet werden müssen. Die Mieten liegen bei 30 % bis 80 % des Marktpreises, wobei durch ein Design zur gemischten Bewohnung eine Konzentration von Armut vermieden werden soll.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Sozialer Wohnbau',
-    'Wohnrechtsgerechtigkeit',
-    'Wohnbaupolitik',
-    'Mietverwaltung',
+    'Sozialer Wohnungsbau',
+    'Soziale Gerechtigkeit beim Wohnen',
+    'Wohnungspolitik',
+    'Untervermietungsverwaltung',
     'Stadterneuerung',
   ]
 subcategory: '人權與平等'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-02T05:15:38+08:00'
+translatedAt: '2026-12-04T20:50:51.085075+00:00'
 ---
 
 # Sozialer Wohnbau und Wohnrechtsgerechtigkeit

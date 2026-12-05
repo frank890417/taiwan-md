@@ -1,15 +1,15 @@
 ---
 title: 'Architecture de Taïwan'
-description: "Des maisons en pierre du peuple Paiwan aux bâtiments en briques rouges laissés par Matsunosuke Moriyama, des lignes de Wang Da-hong qui ont jeté les bases de l'architecture moderne aux édifices publics sans clôture construits par Huang Sheng-yuan au milieu des rizières d'Yilan. Au cours des quatre cents dernières années, la sagesse architecturale des autochtones, des Hollandais, des Japonais et des Chinois s'est entrechoquée sur cette île, une caractéristique hybride que la Biennale d'architecture de Venise a décrite comme « maintenir la localité dans la mondialisation »."
+description: "Les maisons en pierre sèche des peuples Paiwan et Rukai peuvent osciller lors de séismes sans s'effondrer, les Hollandais ont reconstruit le Fort San Domingo selon un système de bastion, Matsunosuke Moriyama a laissé plus d'une vingtaine de bâtiments en briques rouges, Wang Da-hong a posé les bases de l'architecture moderne grâce à sa formation à Harvard, Taipei 101 tient bon dans une zone sismique grâce à son amortisseur de 660 tonnes, et Huang Sheng-yuan a érigé des bâtiments publics sans clôtures au milieu des rizières d'Yilan. Au cours des quatre cents dernières années, les savoir-faire constructifs des autochtones, des Hollandais, des Japonais et des Han se sont entrechoqués sur cette île, une caractéristique hybride que la Biennale d'architecture de Venise a décrite comme « maintenir la localité dans la mondialisation »."
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'Architecture',
-    'Culture',
-    'Histoire',
-    'Autochtones',
-    'Période coloniale japonaise',
+    'architecture',
+    'culture',
+    'histoire',
+    'autochtones',
+    'période coloniale japonaise',
   ]
 subcategory: '建築'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '9be0c5314'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:af80f0616e9c061e'
 sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-10-15T19:06:13.650845+00:00'
+translatedAt: '2026-12-04T19:22:53.845254+00:00'
 ---
 
 # L'architecture de Taïwan : un poème en volumes au carrefour des civilisations

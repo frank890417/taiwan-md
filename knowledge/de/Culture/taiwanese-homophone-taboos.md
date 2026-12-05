@@ -1,9 +1,9 @@
 ---
-title: 'Taiwans Homophon-Tabukultur: Warum die „Vier“ die ganze Gesellschaft Stockwerke überspringen lässt'
-description: 'Vom fehlenden vierten Stock in Spitälern bis zu Nummernschildern mit 8888, die zu Rekordpreisen versteigert werden – die Sensibilität der Taiwaner für Homophone sucht weltweit ihresgleichen'
+title: 'Taiwanische Homophon-Tabukultur: Warum die Zahl „Vier“ die Gesellschaft dazu bringt, Stockwerke zu überspringen?'
+description: 'Aufblasbare Aufzugsknöpfe springen von der 3. direkt in die 5. Etage, und Kellner bezeichnen eine Gruppe von vier Gästen als „3+1“, da die Aussprache von „Vier“ dem Wort für „Tod“ ähnelt, was zu einer kollektiven Vermeidung in der Gesellschaft führt. Das Linkou Chang Gung Memorial Hospital in Guishan, Taoyuan, nutzt den Ortsnamen geschickt aus; ein Nummernschild mit der Aufschrift „AMG-8888“ wurde 2017 für NT$ 889.000 versteigert. Bei Hochzeitsgeldumschlägen wird auf gerade Zahlen geachtet, während die Zahlen „4“ und „8“ gemieden werden. Während die Sensibilität gegenüber der Zahl „Vier“ im Norden weniger stark ausgeprägt ist als im Süden, vermeiden kommerzielle Einrichtungen sie einheitlich als Sicherheitsmaßnahme. Von Stockwerken und Speisekarten bis hin zu den Beträgen in Geldumschlägen – Zahlen sind nicht nur Ziffern, sondern Träger von Hoffnungen und Ängsten.'
 date: 2026-03-21
 category: 'Culture'
-tags: ['Taiwan-Kultur', 'Volksglaube', 'Homophon-Kultur', 'Zahlen-Tabus']
+tags: ['Taiwanische Kultur', 'Volksglaube', 'Homophon-Kultur', 'Zahlen-Tabus']
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
 featured: false
@@ -11,10 +11,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣諧音禁忌文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d88f480a1e1f7ae0'
 sourceBodyHash: 'sha256:ab7935ab2e6c6ed8'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-04T21:32:57.512670+00:00'
 ---
 
 > **30-Sekunden-Überblick**: In Taiwan führt das Homophon „vier“ = „Tod“ dazu, dass die gesamte Gesellschaft diese Zahl kollektiv meidet – Aufzüge springen vom 3. direkt in den 5. Stock, in Restaurants fragen Kellner statt „vier Personen“ nach „3+1 Personen“. Gleichzeitig lassen Glück bringende Homophone Nummernschilder wie 8888 auf 890.000 NT$ steigen, und auch bei Hochzeits-Geldgeschenken gibt es eine komplexe Zahlenlehre.

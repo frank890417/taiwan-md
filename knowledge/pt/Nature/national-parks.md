@@ -1,15 +1,15 @@
 ---
 title: 'Parques Nacionais'
-description: '36.197 km² abrigam 9 parques nacionais — uma densidade que coloca Taiwan entre os maiores milagres de conservação do mundo'
+description: 'Desde Kenting e Yushan até o atol de Dongsha, Taiwan designou 9 áreas protegidas de nível nacional em seus 36.197 km² de terra, além de 1 parque natural de tipo urbano, alcançando uma área protegida de 750.000 hectares, com uma densidade que figura entre as mais altas do mundo. Ao longo de 42 anos, a população global de colhereiros-de-face-preta passou de 288 para 7.746 indivíduos, com cerca de 60% invernando em Taiwan; o salmão-de-cerejeira-de-Taiwan recuperou-se de 200 exemplares em perigo para 16.000; e a população de urso-negro-de-Taiwan dobrou em 20 anos. Este experimento de conservação de alta densidade prova: a área não é o inimigo, a precisão é.'
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
-    'natureza',
-    'parques nacionais',
-    'conservação ecológica',
-    'turismo',
-    'proteção ambiental',
+    'Natureza',
+    'Parques Nacionais',
+    'Conservação Ecológica',
+    'Turismo',
+    'Proteção Ambiental',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/國家公園.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:8fb4efae01fb8f38'
 sourceBodyHash: 'sha256:d14d99364c1c4106'
-translatedAt: '2026-09-19T11:59:08+08:00'
+translatedAt: '2026-12-04T20:47:53.013543+00:00'
 ---
 
 # Parques Nacionais

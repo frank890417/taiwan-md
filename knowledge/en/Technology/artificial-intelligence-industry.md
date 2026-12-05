@@ -1,6 +1,6 @@
 ---
-title: 'AI Industry'
-description: 'From manufacturing NVIDIA chips to building an AI ecosystem: how Taiwan is finding its position in the AI era'
+title: 'AI Artificial Intelligence Industry'
+description: 'In 2024, TSMC''s AI-related revenue accounted for over 50% of its total revenue, and chips from NVIDIA and AMD are all made in Taiwan. However, the transition from "making chips for others" to "using AI ourselves" is a difficult path: despite the Executive Yuan launching four major strategies—expanding computing power, connecting supply chains with application fields, attracting talent, and showcasing applications—70% of enterprises have yet to truly implement AI. From Cloud Vision''s pathological image interpretation to Delta Electronics'' AI quality inspection, Taiwan is seeking its position through hardware-software integration and vertical applications, while simultaneously facing the challenges of talent competition and the US-China tech war.'
 date: 2026-03-20
 category: 'Technology'
 tags: ['Technology', 'AI', 'Artificial Intelligence', 'Tech Industry']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T12:03:20+08:00'
+translatedAt: '2026-12-04T21:18:53.999412+00:00'
 ---
 
 > **30-Second Overview:** Leveraging TSMC's production of NVIDIA AI chips, Taiwan holds a critical position in the global AI hardware supply chain. Following the 2023 generative AI explosion, Taiwan has shifted from "manufacturing chips for others" to contemplating "how to utilize AI." While the government is promoting four major AI strategies, seventy percent of enterprises have yet to cross the threshold of AI integration. Taiwan is transitioning from hardware OEM/ODM toward AI application innovation.

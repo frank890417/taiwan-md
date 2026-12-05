@@ -1,6 +1,6 @@
 ---
 title: 'Li Mei-shu'
-description: 'Pintor taiwanés nacido en Sanxia en 1902, que en 1935 obtuvo el primer premio de la Exposición de Arte de Taiwán con su obra «La joven descansando». Fue el único artista en Taiwán que lideró la reconstrucción de templos tradicionales bajo una estética académica. A partir de 1947, dedicó 36 años a dirigir la reconstrucción del Templo de los Ancestros de Sanxia, sustituyendo la copia de métodos antiguos por el dibujo de la naturaleza, invitando a pintores para realizar bocetos y llevando a estudiantes de arte al templo para crear. Gracias a esto, este templo rural es conocido como el «Palacio de las Artes Orientales», habiendo transformado profundamente las creencias populares mediante su pincel y estética. En sus últimos años, enseñó en la Escuela Nacional de Artes Especializadas, donde fundó el departamento de escultura.'
+description: 'Pintor realista taiwanés de la escuela impresionista, en 1935 obtuvo el primer premio especial en la Exposición de Taihoku con su obra «La joven descansando». Es el único artista en Taiwán que lideró la reconstrucción de templos tradicionales bajo una estética académica; desde 1947 dedicó 36 años a dirigir la reconstrucción del Templo Zushi en Sanxia, exigiendo a los artesanos abandonar los modelos tradicionales y sustituir la copia de métodos antiguos por el dibujo de la naturaleza. Invitó a pintores como Lin Yu-shan y Guo Xue-hu para realizar bocetos y llevó a estudiantes de la escuela de artes al templo para crear obras, logrando que este templo rural fuera aclamado como el «Palacio del Arte Oriental». En su etapa tardía, enseñó en la Escuela Nacional de Artes y fundó el departamento de escultura.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Arte',
     'Bellas artes',
     'Sanxia',
-    'Templo de los Ancestros',
+    'Templo Zushi',
     'Realismo',
-    'Exposición de Arte de Taiwán',
+    'Exposición de Taihoku',
   ]
 subcategory: '藝術與創作'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/李梅樹.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:7bf4114050e0bd18'
 sourceBodyHash: 'sha256:56cd3707ce723649'
-translatedAt: '2026-11-24T04:45:07.032106+00:00'
+translatedAt: '2026-12-04T21:28:22.342009+00:00'
 ---
 
 > **Resumen en 30 segundos:** Li Mei-shu no fue solo un pintor premiado en la Exposición de Arte de Taiwán, sino el único artista en Taiwán que lideró la reconstrucción de un templo tradicional bajo una estética académica. Desde 1947, dedicó 36 años a dirigir la reconstrucción del Templo Zushi de Sanxia, creando un espectáculo sin precedentes de "aplicación de lo occidental en Oriente", logrando que un templo rural sea aclamado como un "palacio del arte oriental".

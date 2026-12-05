@@ -1,13 +1,13 @@
 ---
 title: 'Hou Hsiao-hsien'
-description: "Maître du nouveau cinéma taïwanais qui a bouleversé la grammaire cinématographique par ses longs plans et son « regard objectif », refusant les gros plans et laissant la caméra suivre les acteurs. En 1989, il remporte le premier Lion d'or de Venise pour Taïwan avec « La Cité de la douleur ». En 1993, « Le Maître des marionnettes » obtient le Prix du jury à Cannes. En 1998, « Les Fleurs de Shanghai » est tourné entièrement en shanghaïen. En 2015, « The Assassin » lui vaut à nouveau le prix de la meilleure réalisation à Cannes. Son esthétique influence des réalisateurs comme Jia Zhangke et Hirokazu Kore-eda. En 2023, il prend sa retraite en raison de la maladie d'Alzheimer, laissant au cinéma sinophone un langage visuel unique."
+description: "Maître du Nouveau Cinéma Taïwanais qui a révolutionné la syntaxe cinématographique par l'usage de plans-séquences et d'un « regard objectif ». Né à Meixian, Guangdong, il est un Hakka ayant déménagé dans un village militaire de Fengshan, Kaohsiung, à l'âge d'un an. En 1989, il remporte le premier Lion d'Or de Taïwan à Venise avec « À l'argus de l'œil ». En 1993, il reçoit le Prix du Jury à Cannes pour « Good Men, Good Women ». En 1998, il réalise « Millenium Flowers » entièrement en shanghaien. En 2015, il remporte le prix du meilleur réalisateur à Cannes pour « The Assassin ». Son esthétique a influencé des réalisateurs de renom tels que Jia Zhangke et Hirokazu Kore-eda. Il a pris sa retraite en 2023 en raison de la maladie d'Alzheimer, laissant derrière lui un langage visuel unique dans le cinéma sinophone."
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'Hou Hsiao-hsien',
-    'Nouveau cinéma taïwanais',
-    "Lion d'or de Venise",
+    'Nouveau Cinéma Taïwanais',
+    "Lion d'Or de Venise",
     'Festival de Cannes',
     'Esthétique cinématographique',
     'Plan-séquence',
@@ -177,10 +177,10 @@ lifeTree:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/侯孝賢.md'
-sourceCommitSha: 'f75a0392a4'
+sourceCommitSha: '4cc4218b72'
 sourceContentHash: 'sha256:16a0f8bff9cea010'
 sourceBodyHash: 'sha256:4bfda7146e522cab'
-translatedAt: '2026-11-24T03:41:05.539279+00:00'
+translatedAt: '2026-12-04T19:32:52.093416+00:00'
 ---
 
 # Hou Hsiao-hsien

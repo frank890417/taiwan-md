@@ -1,6 +1,6 @@
 ---
 title: 'AI 인공지능 산업'
-description: 'NVIDIA 칩 제조부터 AI 생태계 구축까지, 타이완은 AI 시대에 어떻게 자신의 위치를 찾고 있는가'
+description: "2024년 TSMC의 AI 관련 매출이 총 매출의 50%를 넘어섰으며, NVIDIA와 AMD의 칩 모두 대만에서 제조됩니다. 하지만 '타인을 위한 칩 제조'에서 '자체적인 AI 활용'으로 나아가는 길은 쉽지 않습니다. 행정원이 연산 능력 확대, 인프라 구축, 인재 유치, 응용 분야 확장이라는 4대 전략을 내놓았음에도 불구하고, 여전히 기업의 70%는 AI를 본격적으로 도입하지 못한 상태입니다. 클라우드 이미지 병리 판독부터 Delta Electronics의 AI 품질 검사까지, 대만은 하드웨어와 소프트웨어의 통합 및 수직적 응용을 통해 입지를 다지는 동시에 인재 확보 경쟁과 미중 기술 전쟁이라는 시험대에 올라 있습니다."
 date: 2026-03-20
 category: 'Technology'
 tags: ['기술', 'AI', '인공지능', '기술 산업']
@@ -11,10 +11,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/AI人工智慧產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:bc36a1af91d28cb5'
 sourceBodyHash: 'sha256:9d1ac9fec38fa5d4'
-translatedAt: '2026-08-04T12:03:21+08:00'
+translatedAt: '2026-12-04T21:19:19.222641+00:00'
 ---
 
 > **30초 요약:** 타이완은 TSMC(台積電)의 NVIDIA AI 칩 제조 능력을 바탕으로 글로벌 AI 하드웨어 공급망에서 핵심적인 위치를 차지하고 있다. 2<0xC2>2023년 생성형 AI 열풍 이후, 타이완은 '남을 위해 칩을 만드는 것'에서 나아가 'AI를 어떻게 활용할 것인가'를 고민하기 시작했다. 정부는 AI 4대 전략을 추진하고 있으나, 여전히 기업의 70%가 AI 전환의 문턱을 넘지 못하고 있다. 타이완은 하드웨어 위탁 생산(OEM)에서 AI 응용 혁신으로 전환하는 과정에 있다.

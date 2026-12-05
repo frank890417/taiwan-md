@@ -1,20 +1,20 @@
 ---
-title: 'Cây phố Đài Loan: Một con đường mang tên một cây, và một quyết định chưa hoàn thành trong một trăm năm'
-description: 'Địa chỉ số 292, đoạn 2, đường Moca ở thành phố Chương Hóa — số nhà này được lấy từ tên một cây Moca già có tuổi đời chưa ai nói rõ. Không phải đường phục vụ cây, mà cây phục vụ đường. Từ lý thuyết trồng cây của Tanshiro Yasusada năm 1898, cây xanh bàng (được gọi là "cây chính trị") được trồng hàng loạt trong thập niên 1980, cho đến năm 2026 khi hơn sáu nghìn người ký đơn yêu cầu cấm cắt tỉa kiểu gạt cành, mỗi thế hệ người Đài Loan đều đã đưa ra quyết định về những cây trên phố. Chỉ là hướng dẫn sửa cắt tỉa viết "cấm hoàn toàn", đến hôm nay vẫn chỉ là "tham khảo để các cơ quan sử dụng".'
+title: 'Cây xanh đô thị Đài Loan: Con đường mang tên những hàng cây và quyết định kéo dài cả thế kỷ chưa hoàn tất'
+description: 'Số phận của một cây xanh đô thị đã được định đoạt một nửa ngay từ ngày nó được trồng xuống hố sâu hai mét, rộng một phẩy hai mét. Từ thuyết trồng cây của Tashiro Adasuke vào năm 1898, đến những cây sưa bị gọi là "cây chính trị" vào thập niên 1980, và gần đây nhất là hơn 6.500 người ký tên yêu cầu cấm kiểu cắt tỉa đầu cụt vào năm 2026, mỗi thế hệ người Đài Loan đều từng đưa ra quyết định thay cho những hàng cây trên phố. Tuy nhiên, bản hướng dẫn ghi "nghiêm cấm sử dụng" cho đến nay vẫn chỉ dừng lại ở mức tham khảo cho các cơ quan hữu quan, và trong suốt 36 năm qua, số lượng cây xanh đô thị tại Đài Bắc chỉ tăng thêm vỏn vẹn hơn một nghìn cây.'
 date: 2026-08-04
 category: 'Lifestyle'
 tags:
   [
-    'cây phố',
-    'lâm nghiệp đô thị',
-    'bảo vệ cây',
-    'hành lang xanh',
-    'thần cây',
-    'cắt tỉa gạt cành',
-    'Tanshiro Yasusada',
-    'cây xanh bàng',
-    'cây lũa Đài Loan',
-    'cục công viên',
+    'Cây xanh đô thị',
+    'Rừng đô thị',
+    'Bảo tồn cây xanh',
+    'Đường hầm xanh',
+    'Thụ Vương Công',
+    'Cắt tỉa đầu cụt',
+    'Tashiro Adasuke',
+    'Cây sưa',
+    'Cây Luan Đài Loan',
+    'Cục Công viên',
   ]
 subcategory: '街景與公共空間'
 author: 'Taiwan.md'
@@ -28,17 +28,17 @@ imageCredit: '林振宇 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:集集綠色隧道.jpg'
 rationale:
-  why_this_hook: 'Bắt đầu từ một con đường mang tên một cây (địa chỉ số 292, đoạn 2, đường Moca ở thành phố Chương Hóa), chuyển "cây là quyết định, không phải hình nền" thành một sự thật cụ thể phản trực giác, sau đó dùng các con số kỹ thuật về hố trồng, khoảng cách, không gian rễ để làm cho nó có thể xác minh được. Tránh viết thành "cây phố có rất nhiều câu chuyện đẹp", cũng tránh viết thành báo cáo tức thời về tranh cãi chặt cây ở Đài Bắc năm 2026.'
-  whats_excluded: 'Cây xoài hàng xóm thời kỳ Hà Lan ở Quan Điền/sông Tăng Văn (không có nguồn lịch sử, được xác định là truyền thuyết đô thị); tranh cãi ngân hạnh ở Seoul, Hàn Quốc dùng để so sánh quốc tế (chưa xác minh trong vòng này, và đã có so sánh với Nhật Bản và Singapore); ước tính tiền tệ dịch vụ sinh thái i-Tree và tỷ lệ phủ tán cây ở Đài Bắc (chưa nghiên cứu trong vòng này); đặt song song thời gian của Phong trào Hoa Mặt Trời và phong trào bảo vệ cây (cần xác minh thêm mối quan hệ giữa hai phong trào, và sẽ khiến đoạn tranh cãi đương đại trộn lẫn với kết nối chính trị bổ sung); tranh cãi kỹ thuật thống kê của các nghị sĩ thành phố Đài Bắc nghi ngờ số lượng trồng cây là bẫy để kiếm tiền (sẽ khiến phần tranh luận trượt vào chi tiết báo cáo giám sát); toàn bộ cơ chế kỹ thuật của bệnh nấm gốc và so sánh khác biệt tín ngưỡng thần cây Khách Gia/Mân Nam (cái sau không có tài liệu học thuật).'
-  where_it_hedges: 'Tuổi đời của cây Moca ở Chương Hóa được viết là "có nhiều lời nói khác nhau", không viết rõ năm cụ thể, các câu chuyện tín ngưỡng chỉ sử dụng các phiên bản mà nguồn thực sự ghi lại; mối quan hệ giữa Nguyễn Thúy Long và đại lộ Champs-Élysées chỉ được viết là "có nhiều lời nói, thiếu bằng chứng từ nhân vật"; cây phượng chỉ viết năm 1897 là năm chung, không viết rõ con đường nhập khẩu; thiệt hại từ bão Sudi được trình bày hai phiên bản có thể truy nguyên, không viết rõ một con số; di chuyển sinh tồn 11% ở Miêu Lật được ghi rõ chỉ từ một nguồn truyền thông; kích thước rễ chỉ sử dụng một phương pháp đo "hai lần chiều rộng tán cây" và được ghi rõ là một nguyên tắc kinh nghiệm của một vị bác sĩ cây; mười vạn người làm con của thần cây ở điện Bảo An, Tây Bộ được ghi rõ là lời nói của chùa chiều; nghiên cứu giảm nhiệt độ ở công viên Đại An không cụ thể cho một công viên nhất định, được ghi rõ là địa chỉ là công viên đô thị chứ không phải đường phố; tỷ lệ so sánh nhân sự 1.453 người ở Đài Bắc và hơn 100 người ở Cao Hùng được ghi rõ là chưa được chuyển đổi thành đơn vị trên một cây; yêu cầu từ năm 2026 được trích dẫn hoàn chỉnh, không bỏ cụt nửa sau của "cấm".'
-  whos_pushing_back: 'Ba câu hoàn chỉnh từ từng chữ từ giám đốc cục công viên Lân Thúc Phàm (cắt tỉa để bảo đảm an toàn công cộng) và lập trường "chính quyền thực sự có vẻ kiêu hãnh" của nghị sĩ Trương Văn Khiết được đặt song song; thị trưởng Tương Vạn An chỉ có bốn chữ "xử lý theo luật" trong làn sóng tranh cãi này, được thể hiện như thực tế mà không có điểm nối cứng; quan điểm an toàn cấp điện của công ty điện lực, kênh được thiết lập để cư dân chủ động yêu cầu di chuyển cây phố, và khung trách nhiệm an toàn của nghị sĩ Cao Gia Du đều được viết vào; không tìm thấy bất kỳ người hoặc tổ chức cụ thể nào công khai chủ trương "nên ưu tiên cho phát triển"; khoảng trống này chính là nội dung; cáo buộc về bán gỗ tỉa được ghi rõ là phát hành liên hợp của sáu tổ chức bảo vệ môi trường, thiếu bằng chứng từ chính phủ hoặc bên thứ ba trung lập; tiếng nói của đội tỉa cành hàng đầu không tồn tại trong báo cáo công khai, được viết bằng góc độ "ai chưa được hỏi".'
+  why_this_hook: '從一條用樹命名的路（彰化茄苳路二段 292 號）切入，把「樹是決定，不是背景」這件事變成一個反直覺的具體事實，再用樹穴、間距、根系空間的技術數字把它變成可驗證的機制。避免寫成「行道樹有很多美麗故事」的散文，也避免寫成 2026 年台北砍樹爭議的即時報導。'
+  whats_excluded: '荷蘭時期官田／曾文溪芒果行道樹（查無任何史料出處，判定為都市傳說）；韓國首爾銀杏爭議國際對照（本輪未查證，且已有日本、新加坡兩個對照）；i-Tree 生態系服務貨幣化估值與台北樹冠覆蓋率百分比（本輪未研究）；太陽花學運與護樹運動的時間並置（需另外查證兩者關係，且會讓當代爭議段落混入額外政治聯想）；台北市議員質疑植樹數字灌水的技術性統計爭議（會讓爭論段滑向監督報導細節）；褐根病完整技術機制與客家／閩南樹神信仰差異比較（後者查無學術文獻）。'
+  where_it_hedges: '彰化茄苳王公樹齡寫成眾說紛紜，不寫死具體年份，信仰故事只採來源條目實際記載的版本；顏水龍與香榭麗舍的關係只寫「說法不一、缺乏本人陳述佐證」；鳳凰木只寫 1897 這個共同年份，引進途徑不寫死單一版本；蘇迪勒颱風災損兩個可溯源版本並陳、不寫死單一數字；苗栗移植 11% 存活標明只溯源到單一媒體；根系尺寸只用「樹冠幅兩倍」一種量法並標明是單一樹醫生的經驗法則；西港保安宮十萬契子標明為廟方說法；大安森林公園降溫研究不具名為特定公園、標明場域是都市公園非街道；台北 1,453 人與高雄 100 多人的人力對比標明未換算成單位樹量；2026 年提案訴求逐字引完整，不截斷「禁止」後半句。'
+  whos_pushing_back: '公園處長藍舒凢三句完整逐字（修樹是為了公共安全）與議員張文潔「真的好大的官威」並列；市長蔣萬安在這波爭議中只有「依法來處置」四字，如實呈現不硬湊；台電的供電安全立場、居民主動申請移除行道樹的制度化管道、議員高嘉瑜的安全究責框架都寫進來；查不到任何公開主張「應優先讓路給開發」的倡議者，這個空缺本身寫成內容；修剪木料變賣指控標明是六個環保團體聯合發布、缺乏官方或中立第三方佐證；第一線修剪工班的聲音在公開報導裡不存在，用「誰沒有被問過」的角度寫出來。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣行道樹.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:7bab938a85015557'
 sourceBodyHash: 'sha256:800ceb548d451acd'
-translatedAt: '2026-08-09T09:26:48+08:00'
+translatedAt: '2026-12-04T18:07:23.628888+00:00'
 ---
 
 # Cây phố Đài Loan: Một con đường mang tên một cây, và một quyết định chưa hoàn thành trong một trăm năm

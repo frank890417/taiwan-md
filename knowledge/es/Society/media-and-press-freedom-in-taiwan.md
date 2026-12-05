@@ -1,11 +1,11 @@
 ---
 title: 'Medios de comunicación y libertad de prensa en Taiwán'
-description: 'Del control del partido-Estado a la era de los Estados combatientes mediáticos: la trayectoria democratizadora de la libertad de prensa en Taiwán y los desafíos de la transformación digital'
+description: "La prohibición de nuevas licencias de periódicos desde 1951 y el monopolio televisivo de las 'Tres Grandes Emisoras' marcaron el inicio de los medios en la era de la ley marcial. El 1 de enero de 1988 se levantó la censura de prensa y en 1993 se abrió la televisión por cable, con el lanzamiento sucesivo de PTS y FTV, transformando el desierto mediático en una selva de canales en solo una década. En la década de 2010 surgieron medios nativos digitales como Taiwan Report, y en 2018 se fundó el Taiwan FactCheck Center. Según el Índice Mundial de Libertad de Prensa de Reporteros Sin Fronteras, Taiwán ocupó el puesto 28 entre 180 países y territorios en 2026."
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Medios de comunicación',
+    'medios de comunicación',
     'libertad de prensa',
     'democratización',
     'transformación digital',
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣媒體與新聞自由.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:582905028c9e4b0e'
 sourceBodyHash: 'sha256:cbd2decd38c4f756'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-04T20:51:23.209143+00:00'
 ---
 
 # Medios de comunicación y libertad de prensa en Taiwán

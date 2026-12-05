@@ -1,15 +1,15 @@
 ---
 title: 'Biodiversity'
-description: 'Taiwan accounts for only 0.025% of global land area but hosts over 50,000 recorded species and has a forest cover rate of 60.71%, ranking 33rd globally.'
+description: "Despite occupying only 0.025% of the world's land area, this island records over 50,000 species, with endemic mammals accounting for as much as 71%. Its forest coverage of 60.71% is double the global average. From sea level to the 3,952-meter peak of Yushan, a complete vertical ecological gradient condenses climate zones ranging from tropical to frigid. However, this hotspot also hides crises: only about 500 Formosan clouded leopards remain, and while the Taiwan clouded leopard has been declared extinct [in certain contexts/subspecies], the Black-faced Spoonbill has seen its population recover from 288 to 6,162, writing a story of transnational conservation reversing fate."
 date: 2026-03-21
 category: 'Nature'
 tags:
   [
-    'biodiversity',
-    'endemic species',
-    'wildlife conservation',
-    'ecosystem',
-    'environmental protection',
+    'Biodiversity',
+    'Endemic Species',
+    'Biological Conservation',
+    'Ecosystem',
+    'Environmental Protection',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Nature/生態多樣性.md'
-sourceCommitSha: '825528805'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:af5bd3cc5a11c549'
 sourceBodyHash: 'sha256:7b55c8bf8318f623'
-translatedAt: '2026-10-02T01:00:48.128984+00:00'
+translatedAt: '2026-12-04T21:14:40.299647+00:00'
 ---
 
 # Biodiversity

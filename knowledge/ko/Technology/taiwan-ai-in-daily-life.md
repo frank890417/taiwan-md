@@ -1,22 +1,22 @@
 ---
-title: '대만의 AI 일상 — 인공지능이 골목 구석구석으로 들어오다'
-description: '대만 사람들은 매일 수십 번씩 AI와 상호작용하지만, 대부분은 자신이 AI와 대화하고 있다는 사실을 모른다'
+title: '대만의 AI 일상 — 인공지능이 거리와 골목으로 들어올 때'
+description: "지역 클리닉에서는 의사가 과거 20분이 걸리던 당뇨병 위험 평가를 25초 만에 완료합니다. 편의점 점장은 예전에 15분씩 걸리던 신선 식품 주문 업무를 3분 만에 끝냅니다. LINE에서 고객 문의에 답하는 것은 사람이 아닌 경우가 많습니다. 대만 사람들은 매일 수십 번씩 AI와 상호작용하지만, 이를 의식하는 경우는 드뭅니다. 약 2만 개의 기초 클리닉에 도입된 AI-on-DM부터 월간 활성 사용자가 2,200만 명에 달하는 LINE, 그리고 농업용 무인 방제 드론과 인재망(因材網)에 이르기까지, AI는 기존의 생활 기반 시설을 따라 아래에서부터 위로 성장하며 하나의 'AI 섬'을 이루고 있습니다."
 date: 2026-03-29
+category: 'Technology'
 tags: ['AI', '인공지능', 'LINE', '스마트 의료', '스마트 농업', '일상 기술']
 subcategory: '社群與數位文化'
-category: 'Technology'
 author: 'p3nchan'
-readingTime: 8
 featured: false
+lastVerified: 2026-03-29
+lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-lastVerified: 2026-03-29
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-04-14T06:47:03+08:00'
-lastHumanReview: false
+translatedAt: '2026-12-04T20:45:19.321991+00:00'
 ---
 
 > 동네 내과 의원에서 의사가 25초 만에 과거엔 20분이 걸렸던 당뇨 위험 평가를 끝냈다. 편의점 직원은 3분 만에 예전엔 15분 걸리던 신선식품 발주를 마쳤다. LINE으로 문의한 고객 서비스에 답장을 보낸 건 사람이 아니었다. 대만 사람들은 매일 수십 번씩 AI와 상호작용하지만, 이 사실을 의식하는 사람은 거의 없다.

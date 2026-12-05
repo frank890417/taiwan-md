@@ -1,19 +1,19 @@
 ---
-title: 'Taiwan Enterprise: Chang Chun Petrochemical'
-description: "From a small Tainan factory in 1949 to a global chemical giant — the hidden champion story of 'never going public, never borrowing money'"
+title: 'Taiwanese Enterprise: Chang Chun Group'
+description: 'In 1949, Liao Ming-kun, Lin Shu-hung, and Cheng Hsin-yi established a factory in Tainan with just $50 USD. Starting from industrial resins, the company has grown over 75 years into a petrochemical group with more than 12,000 employees, annual revenues exceeding NT$430 billion, and locations in 18 countries. Adhering to a philosophy of "not listing on the stock market and not borrowing money" alongside a high proportion of independent R&D, Chang Chun has built a vertical layout from VAM to PVA. Their optical-grade PVA ranks among the best globally, and they have successfully entered the semiconductor electronic chemical supply chain. From mobile phone casings and automotive parts to athletic shoe soles, Chang Chun''s materials are everywhere; this low-profile enterprise is a true hidden champion of Taiwan''s manufacturing industry.'
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Economy'
+tags: ['Economy', 'Enterprise', 'Petrochemical Industry', 'Chemical Industry']
 subcategory: '企業列傳'
-tags: ['Economy', '企業', '石化業', '化工']
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-featured: false
 translatedFrom: 'Economy/台灣企業：長春石化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:52c5476d48498d3c'
+sourceCommitSha: 'f6d049f619'
+sourceContentHash: 'sha256:81c6503004dbf854'
 sourceBodyHash: 'sha256:908aaa826fb63ea3'
-translatedAt: '2026-05-15T15:39:39+08:00'
+translatedAt: '2026-12-04T21:03:27.473406+00:00'
 ---
 
 > **30-second overview:** In 1949, Liao Ming-kun, Lin Shu-hon, and Cheng Hsin-i co-founded Chang Chun Chemical in Tainan with US$50. From a small factory, it grew into a global chemical group with annual revenue exceeding NT$40 billion. For over 70 years, the company has adhered to a "never go public, never borrow" management philosophy, insisting on a high proportion of in-house R&D. It is one of the few hidden champions from Taiwan that has carved out a space amid the dominance of Western chemical giants.[^1]
@@ -76,15 +76,15 @@ The Chang Chun Group is an important supplier of electronic chemicals for Taiwan
 
 Taiwan's semiconductor industry is concentrated in northern and central Taiwan, and Chang Chun's multiple chemical plants are geographically proximate. Combined with a production philosophy of "never outsourcing critical processes," Chang Chun has become a rare domestically sourced electronic chemical supplier within Taiwan's local semiconductor supply chain.
 
-## Chang Chun Materials in Your Phone
+## Chang Chun Materials in Your Smartphone
 
-Although Chang Chun's products are primarily B2B and invisible to the average consumer, they are all around us.
+Although Chang Chun's products are primarily B2B and are not directly accessible to general consumers, they are actually all around us.
 
-Your smartphone — its case may be made from Chang Chun's engineering plastics; the protective materials on its internal circuit boards may be Chang Chun's electronic chemicals; the charger housing may also be Chang Chun's flame-retardant material.
+The casing of your smartphone might be made of Chang Chun's engineering plastics; the protective materials for internal circuit boards might be Chang Chun's electronic chemicals; and the housing of your charger might also be composed of Chang Chun's flame-retardant materials.
 
-Your car — from the dashboard to engine components, Chang Chun's materials may be used throughout. Especially in the electric vehicle era, Chang Chun's high-heat-resistant, high-insulation materials play a critical role in battery systems.
+Your car, from the dashboard to engine components, may use Chang Chun materials. Particularly in the era of electric vehicles, the high heat resistance and high insulation materials developed by Chang Chun play a critical role in battery systems.
 
-Even the athletic shoes you wear — the elasticity of the soles may come from Chang Chun's special rubber compounds; the durability of the uppers may come from Chang Chun's fiber treatment technology.
+Even the athletic shoes you wear—the elasticity of the soles might come from Chang Chun's special rubber formulas, while the durability of the uppers may result from Chang Chun's fiber treatment technologies.
 
 ## The Succession Challenge
 
@@ -94,26 +94,26 @@ The global chemical industry is undergoing dramatic change. Environmental regula
 
 The younger generation at Chang Chun must preserve the founders' spirit while finding answers for a new era. Their "Green Chemistry" initiative is developing more environmentally friendly materials and processes; their smart factory investments use AI and IoT technologies to improve production efficiency.
 
-## The Future of a Hidden Champion
+## The Future of the Hidden Champion
 
-Chang Chun's story represents a possibility for Taiwan's manufacturing sector: you don't have to be the biggest, but you have to be the strongest.
+The story of Chang Chun represents a possibility for Taiwan's manufacturing industry: you do not necessarily have to be the largest, but you must be the strongest.
 
-In a global chemical industry dominated by giants like Germany's BASF, America's DuPont, and Japan's Mitsubishi Chemical, Chang Chun — as a Taiwanese enterprise — has secured a firm foothold in niche markets and even achieved leadership in certain areas.
+In a global chemical industry landscape dominated by giants such as Germany's BASF, America's DuPont, and Japan's Mitsubishi Chemical, Chang Chun has established a firm foothold in niche markets as a Taiwanese enterprise, even achieving leadership positions in certain sectors.
 
-This success stems from an obsession with technology, a commitment to quality, and a belief in long-termism. Chang Chun's low-debt, long-term technology investment model has maintained a relatively stable financial structure through multiple global economic cycles.
+This success stems from an obsession with technology, a commitment to quality, and a belief in long-termism. Through its model of low debt and long-term technical investment, Chang Chun has maintained a relatively stable financial structure through multiple global economic cycles.
 
-The future of the chemical industry will move toward greener, smarter, and more customized directions. With 75 years of accumulated technological depth and global presence, Chang Chun is well positioned to play an even more important role in the new competitive landscape.
+The future of the chemical industry will evolve toward more environmentally friendly, smarter, and more customized directions. Leveraging 75 years of accumulated technical expertise and a global footprint, Chang Chun has the opportunity to play an even more significant role in the new competitive landscape.
 
-More importantly, Chang Chun has proven one thing: in global competition, a Taiwanese enterprise does not necessarily need the largest scale or the most capital — but it must have the strongest technology and the most unwavering conviction.
+More importantly, Chang Chun has proven one thing: in the face of global competition, Taiwanese companies do not necessarily need the largest scale or the most capital, but they must possess the strongest technology and the most unwavering conviction.
 
 ## References
 
-[^1]: [Chang Chun Group — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%95%B7%E6%98%A5%E9%9B%86%E5%9C%98) — History of the Chang Chun Group, including the 1949 founding by Liao Ming-kun, Lin Shu-hon, and Cheng Hsin-i.
+[^1]: [Chang Chun Group — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%95%B7%E6%98%A5%E9%9B%86%E5%9C%98) — History of the Chang Chun Group, including its founding in 1949 by Liao Ming-kun, Lin Shu-hung, and Cheng Hsin-yi.
 
-[^2]: [Business Today: Chang Chun Petrochemical Feature](https://www.businesstoday.com.tw/article/category/80407/post/200806050022/) — Chang Chun Group's management philosophy and succession planning.
+[^2]: [CommonWealth Magazine: Chang Chun Petrochemical Special Report](https://www.businesstoday.com.tw/article/category/80407/post/200806050022/) — Management philosophy and succession planning of the Chang Chun Group.
 
-[^3]: [Chang Chun Group Official Website](https://www.cgpc.com.tw/) — Group business overview, global operations, and product technology introduction.
+[^3]: [Chang Chun Group Official Website](https://www.cgpc.com.tw/) — Introduction to the group's business landscape, global locations, and product technologies.
 
-[^4]: [Wikipedia: Polyvinyl Alcohol (PVA)](https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87) — PVA manufacturing processes, applications, and optical-film-grade PVA specifications.
+[^4]: [Wikipedia: Polyvinyl Alcohol (PVA)](https://zh.wikipedia.org/wiki/%E8%81%9A%E4%B9%99%E7%83%AF%E9%86%87) — PVA manufacturing processes, application fields, and specifications for PVA used in optical films.
 
-[^5]: [Industrial Technology Research Institute: Taiwan Chemical Industry Development](https://www.itri.org.tw/) — Taiwan chemical industry structure, proportion of in-house R&D, and high-performance materials trend analysis.
+[^5]: [Industrial Technology Research Institute (ITRI): Development of Taiwan's Chemical Industry](https://www.itri.org.tw/) — Analysis of the structure of Taiwan's chemical industry, the proportion of independent R&D, and trends in high-performance materials.

@@ -1,15 +1,15 @@
 ---
-title: 'Nhà ở xã hội và công lý nhà ở'
-description: 'Taiwan hiện thực hóa công lý nhà ở như thế nào nhờ chính sách nhà ở xã hội, giúp mỗi người đều có nơi an thân lập nghiệp'
+title: 'Nhà ở xã hội và công bằng về nhà ở'
+description: 'Tỷ lệ giá nhà trên thu nhập tại Thành phố Đài Bắc là 16,43 lần, một gia đình trung bình phải không ăn không uống mười sáu năm mới có thể mua nhà, vấn đề nhà ở trở thành một trong những chủ đề chính sách cấp bách nhất của Đài Loan. Chương trình «Nhà ở xã hội 200.000 hộ trong 8 năm» được thúc đẩy năm 2016 với mô hình hai đường song song: trực tiếp xây dựng 120.000 hộ và thuê bao quản lý 80.000 hộ. Chính phủ ước tính đến cuối năm 2023 rằng đến cuối năm 2024 tổng số sẽ đạt 213.980 hộ, tỷ lệ hoàn thành 107%. Luật Nhà ở quy định nhà ở xã hội phải cho thuê ít nhất 40% cho người yếu thế, 20% cho gia đình kết hôn sinh con, tiền thuê từ 30% đến 80% giá thị trường, và thiết kế xã hội hòa nhập để tránh tập trung nghèo.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Nhà ở xã hội',
-    'Công lý nhà ở',
+    'Công bằng về nhà ở',
     'Chính sách nhà ở',
-    'Bao thuê quản lý',
-    'Đô thị cập nhật',
+    'Thuê bao quản lý',
+    'Đô thị tái phát triển',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社會住宅與居住正義.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:0989f07af63c2d2b'
 sourceBodyHash: 'sha256:911bf6acff0d4788'
-translatedAt: '2026-10-01T23:59:56.696233+00:00'
+translatedAt: '2026-12-04T20:28:04.807122+00:00'
 ---
 
 # Nhà ở xã hội và công bằng về nhà ở

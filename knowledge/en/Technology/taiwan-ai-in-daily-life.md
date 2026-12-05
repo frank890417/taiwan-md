@@ -1,30 +1,30 @@
 ---
-title: "Taiwan's AI Everyday — When Artificial Intelligence Enters the Streets and Alleyways"
-description: "Taiwanese people interact with AI more than a dozen times a day, but most don't know they're talking to AI."
+title: 'AI in Daily Life in Taiwan: When Artificial Intelligence Enters Every Corner of the Streets'
+description: "In community clinics, doctors complete diabetes risk assessments in 25 seconds that used to take 20 minutes; convenience store managers handle fresh food ordering in 3 minutes instead of the previous 15; and the ones replying to customer service inquiries on LINE are often not humans. Taiwanese people interact with AI dozens of times every day without much awareness. From the deployment of AI-on-DM in approximately 20,000 primary care clinics and LINE's 22 million monthly active users, to drone agricultural spraying and Yincai Network, AI is growing into an 'AI Island' from the bottom up, following existing lifestyle infrastructures."
 date: 2026-03-29
+category: 'Technology'
 tags:
   [
     'AI',
-    'artificial intelligence',
+    'Artificial Intelligence',
     'LINE',
-    'smart healthcare',
-    'smart agriculture',
-    'everyday technology',
+    'Smart Healthcare',
+    'Smart Agriculture',
+    'Everyday Technology',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
-readingTime: 8
-category: 'Technology'
-lastVerified: 2026-03-29
 featured: false
+lastVerified: 2026-03-29
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:53da925e7fa0c8af'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-05-01T14:11:02+08:00'
+translatedAt: '2026-12-04T20:44:28.565840+00:00'
 ---
 
 > The neighborhood clinic near your home: the doctor completed a diabetes risk assessment in 25 seconds that used to take 20 minutes. The FamilyMart clerk tapped for three minutes to handle what used to take fifteen minutes of fresh-food ordering. The customer service that responded to your LINE message wasn't a person. Taiwanese people interact with AI more than a dozen times a day — and almost no one realizes it.
