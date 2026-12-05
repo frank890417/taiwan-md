@@ -1,16 +1,16 @@
 ---
-title: 'Pusat Antariksa Nasional: Tiga Puluh Dua Tahun Membangun Badan Antariksa untuk Negara yang Namanya Belum Lengkap'
-description: "Pada tahun 1991, ia disebut 'Kantor Persiapan', tanpa nama, tanpa roket, dan tanpa tanah sendiri. Setelah tiga puluh dua tahun, ia memasukkan Taiwan ke dalam namanya; kini pusat kendali di Hsinchu memantau detak jantung sembilan satelit selama 24 jam; pada gempa Hoa Lin tanggal 3 April, ia mengatur ulang misi enam menit setelah gempa dan mengambil citra selama tiga jam. Ia sedang melengkapi bagian terakhir—sebuah roket yang mampu mencapai orbit sendiri, dan misi bulan yang telah disetujui dengan peluncuran tercepat pada tahun 2028."
+title: 'Pusat Antariksa Nasional: Menghabiskan Tiga Puluh Dua Tahun untuk Membentuk Badan Antariksa bagi Negara yang Bahkan Belum Menentukan Nama Lengkapnya'
+description: 'Saat didirikan pada tahun 1991, lembaga ini hanyalah "Kantor Persiapan Program Antariksa Nasional" dan bahkan belum memiliki nama resmi. Tiga puluh dua tahun kemudian, ia berubah menjadi badan hukum administratif, dengan nama bahasa Inggris yang berubah dari NSPO menjadi TASA, untuk pertama kalinya memasukkan kata Taiwan ke dalam namanya. Saat ini, pusat kendali Hsinchu memantau sembilan satelit di orbit selama 24 jam; enam menit setelah gempa Hualien pada 3 April, misi Formosat-5 segera diatur ulang dan pengambilan citra dilakukan dalam tiga jam. Selama tiga puluh tahun, lembaga ini selalu menyatakan bahwa mereka memantau cuaca, hingga peluncuran Formosat-8 barulah mereka mengakui bahwa yang dipantau adalah pergerakan militer; komponen terakhir yang dibutuhkan adalah roket peluncur mandiri pada dekade 2030-an, serta misi ke bulan paling cepat pada tahun 2028.'
 date: 2026-06-04
 category: 'Technology'
 tags:
   [
     'Pusat Antariksa Nasional',
     'TASA',
-    'teknologi antariksa',
-    'Wu Zongxin',
-    'Fuwei',
-    'kedaulatan antariksa',
+    'Teknologi Antariksa',
+    'Wu Tsung-hsin',
+    'Formosat',
+    'Kedaulatan Antariksa',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Visual resmi konstelasi satelit optik Fuwei nomor delapan dari Pusat Antariksa Nasional'
+imageAlt: 'Visual resmi sistem satelit penginderaan jauh optik Formosat-8 dari Pusat Antariksa Nasional'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T04:20:08.529876+00:00'
+translatedAt: '2026-12-05T14:08:21.699582+00:00'
 ---
 
 Pada tahun 2016, dalam video musik 〈頑固〉 dari Mayday, seorang pria paruh baya membuat roket di tanah tandus. Ia dianggap sebagai orang gila yang melamun, dan akhirnya terbang ke langit dengan membawa roket buatan sendiri. Kebanyakan orang Taiwan pertama kali mengenal Wu Zongxin bukan melalui lembaga negara mana pun, tetapi melalui video musik ini: Pria Roket itu [^1].

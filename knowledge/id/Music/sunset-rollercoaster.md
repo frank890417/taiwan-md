@@ -1,17 +1,17 @@
 ---
-title: 'Sunset Rollercoaster: 14 Tahun dari Foto Booth Menjadi Coachella, Menyanyikan Matahari Terbenam Taipei dalam Bahasa Inggris Sepenuhnya'
-description: 'Pada tahun 2010, seorang mahasiswa berusia 19 tahun secara acak memilih preset "Sunset Rollercoaster" di Mac Photo Booth sebagai foto profil MySpace. 14 tahun kemudian, band ini menjadi band Taiwan pertama yang diundang ke festival Coachella setelah lebih dari dua puluh tahun. Dengan musik City Pop subtropis dan berbahasa Inggris sepenuhnya, tanpa bergantung pada sistem industri, mereka menciptakan cara paling terdengar dunia untuk Taiwan dengan siluet roller coaster yang diambil secara acak.'
+title: 'Sunset Rollercoaster: Dari Foto Latar Photo Booth Menuju Coachella, 14 Tahun Menyanyikan Matahari Terbenam Taipei dalam Bahasa Inggris'
+description: 'Seorang siswa berusia 19 tahun secara acak memilih latar belakang default "Sunset Rollercoaster" di Photo Booth Mac sebagai foto profil MySpace-nya; itu adalah tahun 2010 di Taipei. Band ini bubar setelah merilis album pertama pada tahun 2011, lalu terbentuk kembali pada tahun 2015 karena vokalisnya menjalani operasi laser akibat rabun jauh sebesar 1300 derajat. Lagu 〈My Jinji〉 telah mencapai lebih dari 100 juta putaran di Spotify. 14 tahun kemudian, band indie yang tidak bergantung pada sistem industri dan menyanyikan tentang Taipei subtropis dalam bahasa Inggris ini berhasil tampil di Coachella, menjadi band Taiwan pertama yang diundang dalam lebih dari dua dekade; kolaborasi mereka dengan Hyukoh asal Korea Selatan berjudul 《AAA》 masuk nominasi sembilan kategori di Golden Melody Awards ke-36 dan memenangkan tiga penghargaan utama.'
 date: 2026-05-23
 category: 'Music'
 tags:
   [
-    'band independen',
+    'band indie',
     'city-pop',
     'tur internasional',
-    'penghargaan lagu',
+    'Golden Melody Awards',
     'coachella',
     'hyukoh',
-    'taipei',
+    'Taipei',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-09-22T18:33:34.500683+00:00'
+translatedAt: '2026-12-05T14:24:20.653145+00:00'
 ---
 
 # Sunset Rollercoaster: Dari Foto Booth Menjadi Coachella, Kisah 14 Tahun Menyanyikan Matahari Terbenam Taipei dalam Bahasa Inggris
