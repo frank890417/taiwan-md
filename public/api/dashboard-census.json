@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "generator": "scripts/tools/article-census.py",
-  "head": "77e21e72e",
+  "head": "eef083302",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1199,
+  "n": 1208,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-07",
-      "end": "2026-12-05",
+      "start": "2026-11-08",
+      "end": "2026-12-06",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,35 +38,35 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 4, "C": 886, "D": 243 },
-  "curation_counts": { "none": 141, "incubating": 1055, "verified": 3 },
-  "curation_reason_counts": { "none": 375, "unverified": 568, "thin": 112 },
-  "cover_counts": { "local": 313, "none": 886 },
-  "c_subtypes": { "C3": 779, "C2": 101, "C1": 6 },
+  "tier_counts": { "A": 5, "B": 4, "C": 894, "D": 243 },
+  "curation_counts": { "none": 141, "incubating": 1064, "verified": 3 },
+  "curation_reason_counts": { "none": 379, "unverified": 573, "thin": 112 },
+  "cover_counts": { "local": 314, "none": 894 },
+  "c_subtypes": { "C3": 786, "C2": 102, "C1": 6 },
   "distribution": {
     "all": {
-      "n": 1190,
+      "n": 1199,
       "cjk": {
-        "p5": 1257,
-        "p10": 1496,
-        "p25": 2020,
-        "p33": 2392,
-        "p50": 3110,
-        "p75": 4624,
-        "p90": 6043,
-        "n": 1190,
-        "mean": 3544.7
+        "p5": 1258,
+        "p10": 1499,
+        "p25": 2030,
+        "p33": 2411,
+        "p50": 3134,
+        "p75": 4626,
+        "p90": 6018,
+        "n": 1199,
+        "mean": 3551.8
       },
       "fn_defs": {
         "p5": 0,
         "p10": 1,
         "p25": 7,
         "p33": 9,
-        "p50": 11,
+        "p50": 12,
         "p75": 20,
-        "p90": 36,
-        "n": 1190,
-        "mean": 15.9
+        "p90": 37,
+        "n": 1199,
+        "mean": 16.1
       }
     },
     "walked_rewrite": {
@@ -78,9 +78,9 @@
         "p33": 3692,
         "p50": 4663,
         "p75": 6082,
-        "p90": 7355,
+        "p90": 7386,
         "n": 409,
-        "mean": 4790.1
+        "mean": 4791.7
       },
       "fn_defs": {
         "p5": 5,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 613,
+      "n": 621,
       "cjk": {
         "p5": 1214,
-        "p10": 1363,
-        "p25": 1798,
-        "p33": 1998,
-        "p50": 2657,
-        "p75": 3760,
-        "p90": 4704,
-        "n": 613,
-        "mean": 2900.2
+        "p10": 1364,
+        "p25": 1806,
+        "p33": 2009,
+        "p50": 2672,
+        "p75": 3786,
+        "p90": 4722,
+        "n": 621,
+        "mean": 2923.3
       },
       "fn_defs": {
         "p5": 0,
@@ -114,23 +114,23 @@
         "p33": 8,
         "p50": 10,
         "p75": 14,
-        "p90": 20,
-        "n": 613,
-        "mean": 10.9
+        "p90": 21,
+        "n": 621,
+        "mean": 11.4
       }
     },
     "incubating": {
-      "n": 1055,
+      "n": 1064,
       "cjk": {
         "p5": 1245,
         "p10": 1457,
-        "p25": 1962,
-        "p33": 2316,
-        "p50": 3108,
-        "p75": 4624,
-        "p90": 6046,
-        "n": 1055,
-        "mean": 3534.1
+        "p25": 1963,
+        "p33": 2325,
+        "p50": 3131,
+        "p75": 4626,
+        "p90": 6043,
+        "n": 1064,
+        "mean": 3542.2
       },
       "fn_defs": {
         "p5": 0,
@@ -139,34 +139,34 @@
         "p33": 9,
         "p50": 12,
         "p75": 20,
-        "p90": 36,
-        "n": 1055,
-        "mean": 16.1
+        "p90": 37,
+        "n": 1064,
+        "mean": 16.3
       }
     },
     "recent_45d": {
-      "n": 50,
+      "n": 57,
       "cjk": {
-        "p5": 987,
-        "p10": 1079,
-        "p25": 1235,
-        "p33": 1297,
-        "p50": 1943,
-        "p75": 2630,
-        "p90": 3543,
-        "n": 50,
-        "mean": 2227.8
+        "p5": 999,
+        "p10": 1091,
+        "p25": 1280,
+        "p33": 1331,
+        "p50": 2128,
+        "p75": 2867,
+        "p90": 4698,
+        "n": 57,
+        "mean": 2438.7
       },
       "fn_defs": {
         "p5": 1,
         "p10": 1,
-        "p25": 1,
-        "p33": 2,
-        "p50": 4,
-        "p75": 12,
-        "p90": 21,
-        "n": 50,
-        "mean": 10.8
+        "p25": 2,
+        "p33": 3,
+        "p50": 6,
+        "p75": 15,
+        "p90": 37,
+        "n": 57,
+        "mean": 13.7
       }
     }
   },
@@ -3007,6 +3007,7 @@
     "knowledge/History/台灣盜版史.md",
     "knowledge/History/嘉義農林.md",
     "knowledge/History/太平輪.md",
+    "knowledge/History/林爽文事件.md",
     "knowledge/History/瘧疾根除.md",
     "knowledge/History/美援.md",
     "knowledge/History/蓬萊米.md",
@@ -3061,14 +3062,15 @@
     "knowledge/Politics/議員制度.md",
     "knowledge/People/唐新民.md",
     "knowledge/Politics/九合一選舉是什麼.md",
-    "knowledge/Politics/村里長制度.md",
     "knowledge/People/徐巧芯.md",
-    "knowledge/Society/太陽花學運.md",
     "knowledge/People/施明德.md",
+    "knowledge/Politics/村里長制度.md",
+    "knowledge/Society/太陽花學運.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
     "knowledge/People/黃宏成台灣阿成世界偉人財神總統.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
-    "knowledge/People/傅崐萁.md",
+    "knowledge/People/凹與山.md",
+    "knowledge/People/賴清德.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3230,6 +3232,7 @@
     "knowledge/Economy/台灣企業：長春石化.md",
     "knowledge/Economy/台灣企業：長榮海運.md",
     "knowledge/Economy/台灣企業：鴻海精密.md",
+    "knowledge/Economy/台灣加密貨幣與虛擬資產.md",
     "knowledge/Economy/台灣動畫代工.md",
     "knowledge/Economy/台灣國際貿易政策.md",
     "knowledge/Economy/台灣外貿與全球供應鏈.md",
@@ -3237,6 +3240,7 @@
     "knowledge/Economy/台灣機械工具產業.md",
     "knowledge/Economy/台灣產業轉型升級.md",
     "knowledge/Economy/台灣科技園區外圍商圈生態.md",
+    "knowledge/Economy/台灣線上課程.md",
     "knowledge/Economy/台灣股市與資本市場.md",
     "knowledge/Economy/台灣自媒體創作者經濟.md",
     "knowledge/Economy/台灣農業現代化發展.md",
@@ -3372,7 +3376,6 @@
     "knowledge/History/日治時期.md",
     "knowledge/History/日治時期臺灣社會運動.md",
     "knowledge/History/東寧王國.md",
-    "knowledge/History/林爽文事件.md",
     "knowledge/History/森山松之助與日治州廳建築.md",
     "knowledge/History/民主化.md",
     "knowledge/History/消失的遊樂園.md",
@@ -3503,8 +3506,8 @@
     "knowledge/People/何飛鵬.md",
     "knowledge/People/侯孝賢.md",
     "knowledge/People/傅兆玄.md",
+    "knowledge/People/傅崐萁.md",
     "knowledge/People/八田與一.md",
-    "knowledge/People/凹與山.md",
     "knowledge/People/劉安婷.md",
     "knowledge/People/劉德音.md",
     "knowledge/People/劉銘傳.md",
@@ -3577,6 +3580,7 @@
     "knowledge/People/林強.md",
     "knowledge/People/林懷民.md",
     "knowledge/People/林書豪.md",
+    "knowledge/People/林爽文.md",
     "knowledge/People/林百里.md",
     "knowledge/People/林義傑.md",
     "knowledge/People/林義雄.md",
@@ -3636,7 +3640,6 @@
     "knowledge/People/豬哥亮.md",
     "knowledge/People/賈永婕.md",
     "knowledge/People/賴和.md",
-    "knowledge/People/賴清德.md",
     "knowledge/People/賴聲川.md",
     "knowledge/People/趙自強.md",
     "knowledge/People/連穎.md",
@@ -3748,8 +3751,12 @@
     "knowledge/Society/台灣斜槓世代.md",
     "knowledge/Society/台灣月老地圖.md",
     "knowledge/Society/台灣有哪些動物園.md",
+    "knowledge/Society/台灣民主實驗室.md",
     "knowledge/Society/台灣海外僑民與離散社群.md",
     "knowledge/Society/台灣環境正義與鄰避爭議.md",
+    "knowledge/Society/台灣的事實查核生態.md",
+    "knowledge/Society/台灣的企鵝.md",
+    "knowledge/Society/台灣的詐騙與打詐.md",
     "knowledge/Society/台灣省籍矛盾.md",
     "knowledge/Society/台灣社區與里文化.md",
     "knowledge/Society/台灣統獨光譜.md",
@@ -3778,6 +3785,7 @@
     "knowledge/Society/法輪功在台灣.md",
     "knowledge/Society/為台灣而教TFT.md",
     "knowledge/Society/環保與永續發展.md",
+    "knowledge/Society/生成式AI與台灣的資訊戰.md",
     "knowledge/Society/當兵.md",
     "knowledge/Society/疊杯.md",
     "knowledge/Society/社會住宅與居住正義.md",
@@ -4904,6 +4912,16 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/台灣花磚.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6109,6 +6127,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Economy/台灣加密貨幣與虛擬資產.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Economy/台灣動畫代工.md": {
       "c": "none",
       "cr": false,
@@ -6205,6 +6233,16 @@
       "i": 7,
       "il": 0,
       "ir": 7,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/台灣線上課程.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -8862,9 +8900,9 @@
     "knowledge/History/林爽文事件.md": {
       "c": "none",
       "cr": false,
-      "i": 0,
+      "i": 3,
       "il": 0,
-      "ir": 0,
+      "ir": 3,
       "m": 0,
       "d": 0,
       "f": 0
@@ -11849,6 +11887,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/林爽文.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/People/林獻堂.md": {
       "c": "none",
       "cr": false,
@@ -14289,6 +14337,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/台灣民主實驗室.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 7,
+      "d": 6,
+      "f": 0
+    },
     "knowledge/Society/台灣流浪動物文化.md": {
       "c": "local",
       "cr": true,
@@ -14329,6 +14387,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/台灣的事實查核生態.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/Society/台灣的企鵝.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 6,
+      "d": 5,
+      "f": 0
+    },
     "knowledge/Society/台灣的年級生世代.md": {
       "c": "local",
       "cr": true,
@@ -14337,6 +14415,16 @@
       "ir": 0,
       "m": 4,
       "d": 4,
+      "f": 0
+    },
+    "knowledge/Society/台灣的詐騙與打詐.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 4,
+      "d": 2,
       "f": 0
     },
     "knowledge/Society/台灣的道德課去哪了.md": {
@@ -14857,6 +14945,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/生成式AI與台灣的資訊戰.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 7,
+      "d": 4,
       "f": 0
     },
     "knowledge/Society/當兵.md": {

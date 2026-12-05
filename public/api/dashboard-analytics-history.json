@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T22:03:51Z",
+  "generatedAt": "2026-12-05T22:02:43Z",
   "ga": {
-    "startDate": "2025-12-05",
-    "endDate": "2026-12-04",
-    "totals": { "activeUsers": 776246, "screenPageViews": 1135426 },
+    "startDate": "2025-12-06",
+    "endDate": "2026-12-05",
+    "totals": { "activeUsers": 789937, "screenPageViews": 1154285 },
     "daily": [
       { "date": "2026-03-17", "activeUsers": 28, "screenPageViews": 847 },
       { "date": "2026-03-18", "activeUsers": 29133, "screenPageViews": 63463 },
@@ -267,13 +267,14 @@
       { "date": "2026-12-01", "activeUsers": 6493, "screenPageViews": 7693 },
       { "date": "2026-12-02", "activeUsers": 6384, "screenPageViews": 8182 },
       { "date": "2026-12-03", "activeUsers": 6331, "screenPageViews": 7628 },
-      { "date": "2026-12-04", "activeUsers": 6372, "screenPageViews": 7941 }
+      { "date": "2026-12-04", "activeUsers": 6295, "screenPageViews": 7941 },
+      { "date": "2026-12-05", "activeUsers": 13747, "screenPageViews": 18859 }
     ]
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-04",
-    "totals": { "clicks": 202744, "impressions": 20486793 },
+    "endDate": "2026-12-05",
+    "totals": { "clicks": 204331, "impressions": 20715585 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -2111,30 +2112,37 @@
       },
       {
         "date": "2026-12-03",
-        "clicks": 1775,
-        "impressions": 257904,
+        "clicks": 1781,
+        "impressions": 258285,
         "ctr": 0.69,
         "position": 7.31
       },
       {
         "date": "2026-12-04",
-        "clicks": 671,
-        "impressions": 107411,
-        "ctr": 0.62,
-        "position": 7.17
+        "clicks": 1537,
+        "impressions": 236740,
+        "ctr": 0.65,
+        "position": 7.14
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 715,
+        "impressions": 99082,
+        "ctr": 0.72,
+        "position": 7.29
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-04T22:03:51Z",
-      "dataThrough": "2026-12-04",
+      "fetchedAt": "2026-12-05T22:02:43Z",
+      "dataThrough": "2026-12-05",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-04T22:03:51Z",
-      "dataThrough": "2026-12-04",
+      "fetchedAt": "2026-12-05T22:02:43Z",
+      "dataThrough": "2026-12-05",
       "status": "fresh",
       "error": null
     }

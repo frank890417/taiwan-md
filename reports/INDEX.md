@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-05 06:07
+last_generated: 2026-12-06 06:06
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,21 +12,21 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-05 06:07** · 頂層 \*.md 共 **342** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-06 06:06** · 頂層 \*.md 共 **344** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |   793 | 43.6 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |   845 | 46.0 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
 | `editorial-room/`                |   116 | 1.0 MB   | —                                                    |
 | `assets/`                        |    64 | 3.6 MB   | —                                                    |
-| `weekly/`                        |    48 | 10.1 MB  | Self-evolve weekly digest                            |
+| `weekly/`                        |    50 | 10.7 MB  | Self-evolve weekly digest                            |
 | `article-projection/`            |    47 | 839.7 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
-| `routine-prompt-drift/`          |    38 | 123.5 KB | —                                                    |
+| `routine-prompt-drift/`          |    39 | 127.2 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
 | `factcheck/`                     |    22 | 687.9 KB | —                                                    |
@@ -34,8 +34,8 @@ type: auto-index
 | `babel/`                         |    20 | 9.2 MB   | —                                                    |
 | `announcements/`                 |    17 | 29.6 MB  | —                                                    |
 | `maintainer/`                    |    16 | 308.9 KB | —                                                    |
+| `probe/`                         |    14 | 278.2 KB | BECOME §Step 7 探測器報告                            |
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
-| `probe/`                         |    13 | 261.4 KB | BECOME §Step 7 探測器報告                            |
 | `cover-image-health/`            |    10 | 895.1 KB | —                                                    |
 | `article-census/`                |     9 | 3.3 MB   | —                                                    |
 | `ab-tests/`                      |     8 | 182.9 KB | Editorial v6 A/B test                                |
@@ -46,14 +46,14 @@ type: auto-index
 | `terminology-review/`            |     5 | 1.8 MB   | —                                                    |
 | `translation-research/`          |     5 | 338.0 KB | 巴別塔 5 lang research                               |
 | `music-media-audit/`             |     4 | 115.5 KB | Music 條目 media audit (json + md)                   |
-| `terminology-trends/`            |     3 | 36.2 KB  | —                                                    |
+| `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 244.9 KB | —                                                    |
+| `404-monitor/`                   |     2 | 205.1 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 141.0 KB | —                                                    |
+| `newsroom/`                      |     2 | 141.8 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -272,8 +272,10 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (158)
+### ops (160)
 
+- `2026-12-05` [design-dashboard-redesign-2026-12-05](design-dashboard-redesign-2026-12-05.md) — /dashboard 改版研究：從二十七個螢幕的長頁，到一套說得清楚每個數字的儀表板
+- `2026-12-05` [design-terminology-i18n-2026-12-05](design-terminology-i18n-2026-12-05.md) — 用語庫多語化設計：外語讀者點進來不再跳回中文
 - `2026-12-04` [spore-distribution-research-2026-12-04](spore-distribution-research-2026-12-04.md) — 孢子發佈與收成：有沒有比瀏覽器自動化更穩的接法
 - `2026-12-04` [threads-受眾-reader-critique-2026-12-04](threads-受眾-reader-critique-2026-12-04.md)
 - `2026-12-02` [design-embed-modules-2026-12-02](design-embed-modules-2026-12-02.md) — 嵌入式模組：把 Taiwan.md 的文章、用語、數據做成別人網站放得進去的小卡
@@ -441,9 +443,11 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (7 files)
+### 2026-12 (9 files)
 
-- Type breakdown: ops: 6 / evolution: 1
+- Type breakdown: ops: 8 / evolution: 1
+  - `2026-12-05` [design-dashboard-redesign-2026-12-05](design-dashboard-redesign-2026-12-05.md)
+  - `2026-12-05` [design-terminology-i18n-2026-12-05](design-terminology-i18n-2026-12-05.md)
   - `2026-12-04` [brand-identity-v3-evolution-plan-2026-12-04](brand-identity-v3-evolution-plan-2026-12-04.md)
   - `2026-12-04` [spore-distribution-research-2026-12-04](spore-distribution-research-2026-12-04.md)
   - `2026-12-04` [threads-受眾-reader-critique-2026-12-04](threads-受眾-reader-critique-2026-12-04.md)

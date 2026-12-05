@@ -161,7 +161,7 @@
     "region": "north",
     "link": "/art/%E5%8F%B0%E7%81%A3%E9%9B%BB%E5%BD%B1",
     "lang": "zh-TW",
-    "desc": "1930 年戲院裡，辯士站在銀幕旁用台語替默片即興口白；九十年後，《海角七號》讓五種語言一起回到銀幕上。台語片曾是全球第三大劇情片產國卻被掐死，新電影在威尼斯拿金獅的那些年，戲院裡的國片票房卻跌到只剩 0.36%。國片不是一條從爛到好的直線，是一部反覆被宣告死亡又活過來的歷史。",
+    "desc": "1930 年的戲院裡，銀幕上的人不會說話，銀幕旁的辯士用台語替默片即興口白。九十年間，台灣電影被宣告死亡至少三次：台語片曾是全球第三大劇情片產國，逾千部作品現存不到五分之一；新電影在威尼斯拿下金獅的同一段年頭，本土市佔卻在 2003 年跌到 0.36%；直到 2008 年《海角七號》讓國語、台語、日語、英語、排灣語一起回到銀幕，開出 5.3 億票房。國片不是一條從爛到好的直線，是一部反覆被掐死又活過來的歷史。",
     "city": "台北"
   },
   {
@@ -425,7 +425,7 @@
     "region": "north",
     "link": "/art/%E9%87%91%E9%A6%AC%E7%8D%8E",
     "lang": "zh-TW",
-    "desc": "1963 年，反串梁山伯的香港演員凌波來台北領獎，評審拿不定該給影帝還是影后，另開了一個特別獎。這座 1962 年只收國語片、要「配合國策」的獎，後來一屆一屆放寬誰能報名，1996 年納入大陸片，2007 年起不以華語為主的片也能報名。台灣片常因此在自家輸掉最佳劇情片，門沒有關回去。2026 年第 63 屆，這座獎給了香港片。",
+    "desc": "1963 年，反串梁山伯的香港演員凌波來台北領獎，評審在影帝與影后之間拿不定主意，只好另開一個特別獎。這座 1962 年只收國語片、要「配合國策」的獎，往後一屆一屆放寬誰能報名：1996 年納入大陸片，2007 年起不以華語為主的片也能報名。台灣片常因此在自家輸掉最佳劇情片，門沒有關回去；2026 年第 63 屆，最佳劇情片給了香港片《善男信女》。",
     "city": "台北"
   },
   {
@@ -579,7 +579,7 @@
     "region": "north",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B0%8F%E6%99%82%E5%80%99%E7%9A%84%E8%8B%B1%E6%96%87%E5%90%8D%E5%AD%97",
     "lang": "zh-TW",
-    "desc": "從補習班翻書頁到護照拼音到星巴克吧台，那個名字從來不是你選的。一條從 1983 何嘉仁、1987 芝麻街美語的「NO CHINESE, ENGLISH PLEASE」一路走到 2024 立法院修法允許單列族名的命名史，把問題還原回那 30 秒的停頓。",
+    "desc": "開班第一天，英文老師看著名單，把張三取名 John、阿桃取名 Mary，沒人舉手說自己已經有了。1983 年何嘉仁開了第一家分校，吉的堡、長頸鹿、芝麻街美語接著成軍。研究顯示，多數台灣青年的第一個英文名來自第一位英文老師，70.6% 落在美國 SSA top 1000 的傳統名字。從護照拼音三系、機場海關的審問，到 2024 年《姓名條例》修法允許原住民單列族名，被指派的命名動作從未廢除，只是換了發名字的人。",
     "city": "台北"
   },
   {
@@ -656,7 +656,7 @@
     "region": "north",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E6%84%9F%E6%80%A7",
     "lang": "zh-TW",
-    "desc": "2008 年，台南一群人就發起「老屋欣力」，開始重新看自己的老房子，比韓國人用「대만감성」瘋台灣街景整整早了十一年。可是當這股風潮在 2024 年被 K-pop 鏡頭引爆，我們卻沿用觀光署、文化部的「文化輸出」框架去講它，彷彿那份最早的凝視，得先被韓國人按過讚，才算數。",
+    "desc": "韓國年輕人取名叫「대만감성」的，是鐵窗花、磨石子地板和停滿機車的巷子，也就是台灣人嫌老舊、想拆掉的東西。可是台南人 2008 年就發起「老屋欣力」回頭看自己的老屋，老屋顏 2013 年已拍下上千張鐵窗花照片，都比這個約 2019 年才在韓國出現的詞更早。韓文的「감성」指的是被打動的能力，主詞是那個感受的人；被台灣打動的人，為什麼一定要先是韓國人？",
     "city": "台北"
   },
   {
@@ -759,6 +759,17 @@
     "city": "台北"
   },
   {
+    "title": "台灣花磚：從日本窯廠目錄訂來的磚，怎麼變成屋脊上的祝福",
+    "lat": 23.48,
+    "lng": 120.449,
+    "category": "culture",
+    "region": "south",
+    "link": "/culture/%E5%8F%B0%E7%81%A3%E8%8A%B1%E7%A3%9A",
+    "lang": "zh-TW",
+    "desc": "台灣花磚是日治時期從日本進口的彩釉浮雕磁磚，常見說法落在 1915 至 1935 年，戰時停產。它在日本窯廠是目錄裡的編號商品，到了台灣卻被嵌上屋脊與外牆，替一戶人家講富貴與多子。從一次耗時四小時的切牆搶救寫起，談花磚怎麼來、為何消失，以及嘉義台灣花磚博物館的人把它救回來所付出的代價與爭議。",
+    "city": "嘉義"
+  },
+  {
     "title": "黃金時代的餘韻：從孟臣壺到塑膠杯，台灣茶換了一百年的容器",
     "lat": 25.055121,
     "lng": 121.504179,
@@ -793,8 +804,8 @@
   },
   {
     "title": "台灣製香文化與香腳原鄉",
-    "lat": 23.48,
-    "lng": 120.449,
+    "lat": 23.477575,
+    "lng": 120.447757,
     "category": "culture",
     "region": "south",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E8%A3%BD%E9%A6%99%E6%96%87%E5%8C%96%E8%88%87%E9%A6%99%E8%85%B3%E5%8E%9F%E9%84%89",
@@ -2075,7 +2086,7 @@
     "region": "north",
     "link": "/food/%E5%8F%B0%E7%81%A3%E7%B1%B3%E5%85%B6%E6%9E%97%E8%88%87%E7%B2%BE%E7%B7%BB%E9%A4%90%E9%A3%B2",
     "lang": "zh-TW",
-    "desc": "2018 年米其林登陸台灣，表面上是國際認證的榮耀，實際上重新劃分了餐飲業的生存規則——「幾乎夠格」的餐廳，反而成了最大受害者。",
+    "desc": "2018 年首本《米其林指南臺北》收錄 110 間餐廳、20 家摘星，2021 年綠星來到台灣表彰永續經營的餐廳，到 2025 年第八屆從台北一座城市擴展至七個縣市、419 間入選。真正改變的不是得星餐廳的生意，而是那些「幾乎夠格」的餐廳必須承擔追星成本，卻沒有相應客流支撐，反而比不參與這場遊戲的餐廳更慘。這是一場關於台灣餐飲業重新分級的故事。",
     "city": "台北"
   },
   {
@@ -2724,7 +2735,7 @@
     "region": "north",
     "link": "/geography/%E4%B9%9D%E4%BB%BD",
     "lang": "zh-TW",
-    "desc": "九份從採樟煮腦的山村變成金礦聚落，礦業退場後又被電影、茶樓與文化保存重新包裝。這篇文章把地名、產業、戲院與觀光放回同一條時間線。",
+    "desc": "地名來自九十口樟腦灶、以十口為一份的說法，約 1890 年發現金脈後，山坡上一度聚集三、四千戶淘金人口，1971 年正式停採。1931 年完工、可容納 543 名觀眾的昇平戲院，在礦業衰退與電視、錄影帶的夾擊下停業，2010 年核定為紀念性建築。1989 年《悲情城市》把階梯、霧氣與茶樓帶上銀幕，連《神隱少女》取景傳聞都被吉卜力與宮崎駿否認，觀光敘事與採礦時間至今仍須分開清點。",
     "city": "新北"
   },
   {
@@ -2988,7 +2999,7 @@
     "region": "north",
     "link": "/geography/%E5%8F%B0%E7%81%A3%E9%90%B5%E8%B7%AF%E5%9C%B0%E4%B8%8B%E5%8C%96",
     "lang": "zh-TW",
-    "desc": "台北分四個專案、花二十多年把市區鐵路送進地下，高雄用十二年、近千億元一次施工，台南則在 2026 年 10 月通車。從高雄通車首班車延誤 34 分鐘，到台北車站旁的雙星要等三十多年後才動工，這篇從台北、高雄、台南三座城市的官方資料與報導，看鐵軌下地之後，地面上還留下哪些要算的帳。",
+    "desc": "2018 年 10 月 14 日清晨，高雄鐵路地下化通車的首班南下列車延誤了 34 分鐘，這項全長 15.37 公里、總經費近千億元、施工 12 年的工程，把通車變成另一份清單的起點。台北用四個專案、二十多年把市區鐵路接進地下，台南從 1991 年規劃到 2026 年才通車，沿線仍有人背著房貸。鐵軌下地解決的是鐵路切開城市的問題，騰出來的地面要變成什麼，是另一筆得等更久的帳。",
     "city": "台北"
   },
   {
@@ -3373,7 +3384,7 @@
     "region": "north",
     "link": "/geography/%E7%89%AF%E5%B6%BA%E8%A1%97",
     "lang": "zh-TW",
-    "desc": "牯嶺街是台北一條 1.2 公里的街，1922 年叫佐久間町，1947 年借江西廬山的牯嶺改名。戰後日人留下的書擺上路邊，成了台灣第一條舊書街，極盛時有兩百多家書攤。1961 年 16 歲的茅武在這條街刺死 15 歲的劉敏，楊德昌拍成電影。書攤搬走了，宮殿式的歷史博物館和 1921 年的荷花池還在。",
+    "desc": "台北一條 1.2 公里的街，1922 年町名改正時叫佐久間町，1947 年才借江西廬山的牯嶺定名。1945 年日人遣返，帶不走的書擺上街邊低價兜售，松林書局同年開張，這裡成了台灣第一條舊書街，極盛時達 200 餘家。1961 年 16 歲的茅武在街上刺死 15 歲的劉敏，30 年後楊德昌拍成 237 分鐘的電影。書攤 1974 年起遷往光華商場，宮殿式博物館群與 1921 年的荷花池還在原地。",
     "city": "台北"
   },
   {
@@ -3433,14 +3444,14 @@
   },
   {
     "title": "縱貫鐵路：1908 年一條線把島嶼縫起來，也把殖民的速度留下來",
-    "lat": 24.144546,
-    "lng": 120.670768,
+    "lat": 24.396,
+    "lng": 120.783,
     "category": "geography",
     "region": "central",
     "link": "/geography/%E7%B8%B1%E8%B2%AB%E9%90%B5%E8%B7%AF",
     "lang": "zh-TW",
-    "desc": "1887 年劉銘傳從臺北向北鋪出第一段鐵路，1908 年縱貫線把基隆、臺中與打狗接成一條幹線。它為帝國運送米糖，也讓部分農民更靠近市場；鐵路帶來的速度，從來不是人人平等分配。",
-    "city": "台中"
+    "desc": "1891 年完成的臺北到基隆約 28 公里鐵路，只是劉銘傳留下的短線起點；把基隆到打狗接成南北幹線的，是 1899 年後殖民政府以公債與鐵道部推動的國家工程。1908 年全線完工，南北旅行縮短為約 14 小時，米、糖與木材更快送往港口，研究也發現接上鐵路的城市灌溉土地收入平均增加約 6 萬日圓。這條線同時放大帝國控制、地方機會與社會差異，速度從來不是人人平等分配。",
+    "city": "苗栗"
   },
   {
     "title": "台灣自來水：水龍頭背後的百年工程與乾旱焦慮",
@@ -3461,7 +3472,7 @@
     "region": "north",
     "link": "/geography/%E8%89%8B%E8%88%BA",
     "lang": "zh-TW",
-    "desc": "艋舺龍山寺 1738 年由泉州三邑人合資建廟到 2026 年 288 歲，比清廷的台北府早 137 年。1853 年的頂下郊拼一場械鬥把同安人推到了大稻埕，種下了北台灣兩個世紀的分岔。日治後改名萬華、1990 設區、2010 鈕承澤拍了《艋舺》，老化指數現在 320.78% 全市最高。這座台北最早的街，凌晨六點廟埕的第一炷香還在燒。",
+    "desc": "艋舺是凱達格蘭語「獨木舟」的音譯，1738 年泉州三邑人合資興建龍山寺，比清廷設台北府早了 137 年；1853 年頂下郊拼一場械鬥，把戰敗的同安人推向大稻埕，種下北台灣兩個世紀的分岔。日治 1920 年改名萬華，1990 年設萬華區，2010 年鈕承澤拍下《艋舺》，如今老化指數 320.78% 是全市最高，但凌晨六點廟埕的第一炷香仍在燃燒，這座台北最早的街已走了 288 年。",
     "city": "台北"
   },
   {
@@ -3483,7 +3494,7 @@
     "region": "central",
     "link": "/geography/%E8%8B%97%E6%A0%97%E7%B8%A3",
     "lang": "zh-TW",
-    "desc": "日治苗栗樟腦佔全台 95%，三義用煉樟樹頭起家做木雕。2002 年公館北河村辦了第一次桐花祭。2008 年劉政鴻接下 202 億負債的縣，2014 年離任時帳面 676 億。中間發生過朱馮敏喝農藥、張藥房強拆、客家圓樓 1.2 億蓋成蚊子館。今天 53 萬人住在這個 62.5% 客家比例全台第二高的縣裡。",
+    "desc": "日治時期苗栗的樟腦產量曾佔全台 95%，三義用煉樟剩下的樹頭起家做木雕，1958 年三位大湖鄉民從蘆洲扛回草莓苗，2002 年公館北河村辦了第一次桐花祭。2008 年劉政鴻接過約 202 億負債的縣，2014 年卸任時帳面已達 676 億，中間是 73 歲的朱馮敏喝下農藥、張藥房被怪手鏟平、1.2 億的客家圓樓變蚊子館。今天 53 萬人住在這個 62.5% 客家比例全台第二高的縣，兩個自我同時活著。",
     "city": "苗栗"
   },
   {
@@ -4616,7 +4627,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%8F%B0%E7%81%A3%E7%9A%84%E5%85%AC%E8%BB%8A%E7%B3%BB%E7%B5%B1",
     "lang": "zh-TW",
-    "desc": "2024 年 9 月 15 日早上，銅鑼火車站，30 多人從幼兒園小朋友等到 90 歲長者，搭新竹客運 5658 最後一班。從台北 1977 年第一條聯營路線，到偏鄉一天剩兩班、駕駛平均年齡 51 歲、TPASS 月票讓花蓮搭乘暴增近七成，公車載的始終是沒得選的人：通學的少年、不開車的長者、無車的家庭，而它正從這些人腳下被一條一條抽走。",
+    "desc": "2024 年 9 月 15 日早上，苗栗銅鑼火車站前，30 多人從幼兒園小朋友等到 90 歲長者，鼓掌送別新竹客運 5658 的最後一班。公車載的是手上沒有方向盤的人：無車家庭出門 53.3% 靠公共運輸，有車家庭只有 13.7%。但這套系統正從最需要它的地方先停駛——公路客運駕駛六年少了三分之一，平均年齡 51 歲；大巴退場後，幸福小黃接手苗栗 12 條路線，偏鄉公共運輸涵蓋率爬回 94%。",
     "city": "台北"
   },
   {
@@ -4726,7 +4737,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%B0%8F%E7%B6%A0%E4%BA%BA",
     "lang": "zh-TW",
-    "desc": "小綠人出現之前，行人先讀的是靜態紅、綠人形；臺北把它變成倒數動畫後，它又成為地方創意、都市傳說與交通安全辯論的載體。",
+    "desc": "1998 年臺北把倒數計時與人形動畫放進行人號誌，讓原本靜止的綠色人影依通行時間改變步伐，倒數未滿 10 秒時小綠人會加快步伐。這種人形訊號源自 1961 年東德卡爾・佩格勞的設計，而臺北的動畫版本把抽象的倒數變得可見，從工程創新走進集體記憶，也引發地方變體、都市傳說與安全辯論，直到 2026 年快走動畫正式退場。",
     "city": "台北"
   },
   {
@@ -5166,7 +5177,7 @@
     "region": "south",
     "link": "/nature/%E5%8F%B0%E7%81%A3%E5%B1%B1%E6%A4%92%E9%AD%9A",
     "lang": "zh-TW",
-    "desc": "在台灣高山深處，五種特有種山椒魚默默承載著冰河時期的記憶。牠們是高山生態指標，也是一段百年來科學家不斷探索、正名、甚至付出生命的故事。2025 年人工孵化技術的突破，為這些「微笑的高山精靈」帶來新希望。",
+    "desc": "1919 年，日本學者楚南仁博在阿里山採集到一種前所未見的兩棲類。台灣有五種特有種山椒魚，牠們棲息在海拔 2000 公尺以上的溪流源頭，是世界小鯢屬分布的最南界。2016 年，賴俊祥博士在奇萊北峰調查時墜崖殉職。2023 年起，台大朱有田教授團隊與台灣大哥大合作人工孵化，觀霧山椒魚孵化率達 95%。2025 年 1 月，雪霸國家公園管理處公告，其中兩種的身分被錯認了百年。",
     "city": "嘉義"
   },
   {
@@ -5188,7 +5199,7 @@
     "region": "central",
     "link": "/nature/%E5%8F%B0%E7%81%A3%E6%A3%AE%E6%9E%97%E7%94%9F%E6%85%8B%E7%B3%BB",
     "lang": "zh-TW",
-    "desc": "在極短水平距離內，這座島嶼從海平面攀升至玉山之巔，濃縮出從熱帶到亞北極的完整林相，木麻黃、千年檜木與玉山圓柏各據一方；高覆蓋率是全球平均值的兩倍，卻幾乎全擠在垂直山壁上，年年承受颱風、地震與暴雨的考驗，是全球密度最高也最脆弱的森林之一。",
+    "desc": "從基隆港向南望，兩百公里外的玉山主峰高 3952 公尺，這段距離濃縮出從熱帶到亞北極的完整森林光譜。60.92% 的覆蓋率是全球平均值的兩倍，森林卻幾乎全擠在三十度以上的陡坡。日治時期阿里山、太平山與八仙山三大林場運走數百萬立方公尺檜木，原始檜木林已消失九成五以上，氣候變遷的模擬更顯示雲杉林未來可能縮減近八成，高山植物將無處可退。",
     "city": "南投"
   },
   {
@@ -5199,7 +5210,7 @@
     "region": "north",
     "link": "/nature/%E5%8F%B0%E7%81%A3%E6%AD%A5%E9%81%93%E6%96%87%E5%8C%96%E8%88%87%E5%85%AC%E6%B0%91%E5%AE%88%E8%AD%B7",
     "lang": "zh-TW",
-    "desc": "從千里步道協會到iTrail平台，探索台灣獨特的步道守護文化與公民科學精神",
+    "desc": "2002 年，林宗弘與徐銘謙發起「石階再見」，請山友把各地破壞步道的工程照片寄來。2006 年黃武雄、小野、徐仁修發起千里步道運動，2012 年協會提出「天然步道零損失，水泥步道零成長」。2024 年 6 月發起的 iTrail 台灣步道守護網，到 2026 年 10 月累積 2702 筆回報。協會志工調查雙北郊山步道鋪面，2014 年公布台北市水泥步道比例將近 75%，十年後複查降到 47%，雙北水泥鋪面卻仍淨增約 22 公里。",
     "city": "台北"
   },
   {
@@ -5463,7 +5474,7 @@
     "region": "north",
     "link": "/nature/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99%E9%B3%A5%E9%A1%9E%E5%AD%B8",
     "lang": "zh-TW",
-    "desc": "1861 年，24 歲的史溫侯成為英國首任駐台副領事。五年後他離開時，留下一篇論文，讓世界第一次用拉丁文寫下台灣的鳥。但他的鳥類地圖，是一張從海岸線描出的地圖——中央山脈的空白裡，原住民已經用族語喊過這些鳥千年。",
+    "desc": "1863 年是台灣的鳥第一次被寫進拉丁文的一年。英國駐台領事史溫侯在《The Ibis》發表論文系統性記錄 201 種鳥，雇了 30 個獵人、6 個剝皮師，把海岸線上能打下來的都打下來，命名權從來不在台灣。但中央山脈他沒踏進去，帝雉要等到 1906 年才從鄒族嚮導頭飾上的兩根尾羽進入命名系統，而那些鳥在原住民族語裡早已被喊了千年。",
     "city": "新北"
   },
   {
@@ -5782,7 +5793,7 @@
     "region": "central",
     "link": "/people/%E5%91%82%E5%86%A0%E7%B7%AF",
     "lang": "zh-TW",
-    "desc": "他考過醫師執照卻沒披上白袍，接下方新舟的均一教育平台，要用線上自學抹平台灣的教育落差。但全球研究幾乎一面倒：這種工具最幫得到本來就不缺的孩子。十二年過去，他賭的事至今沒有獨立證據能證明成了，而他面對「無法證明」的方式，比他放棄了什麼更值得記得。",
+    "desc": "2012 年，台大醫學系大七的呂冠緯在雲林分院實習，遇見一個照顧者生病、換她陪診的隔代教養小女孩，自問如果是她，能不能考上台大醫學系。2013 年他考過醫師執照，卻沒進住院醫師訓練，接下方新舟開刀前託付「至少十年」的均一教育平台。十二年後平台累積 528 萬個註冊帳號，但全球研究幾乎一面倒：線上自學最幫得到本來就不缺設備與陪伴的孩子，也沒有獨立對照研究能證明他逆轉了這件事。",
     "city": "雲林"
   },
   {
@@ -6367,6 +6378,17 @@
     "lang": "zh-TW",
     "desc": "台裔美籍籃球運動員，1988年生於加州，台灣移民第九代。高中帶隊拿下加州州冠軍，卻沒有任何NCAA一級學校給他獎學金，選秀落選後15天內被兩支NBA球隊裁掉。2012年2月替補上陣，連續七場平均攻下24.4分，引爆「林來瘋」現象；2019年隨暴龍隊拿下NBA總冠軍，成為首位獲得NBA冠軍的亞裔美籍球員，2025年在台灣以年度MVP加總冠軍賽MVP退休。",
     "city": "新北"
+  },
+  {
+    "title": "林爽文：羅漢腳的皇帝，卻作不了臺灣的王",
+    "lat": 24.076172,
+    "lng": 120.546675,
+    "category": "people",
+    "region": "central",
+    "link": "/people/%E6%9E%97%E7%88%BD%E6%96%87",
+    "lang": "zh-TW",
+    "desc": "自朱一貴之後，這位天地會的領袖從大里起家，在1787年帶領民變，一度席捲臺灣，但在一年後敗給漳州、泉州、客家的族群分裂，最後被凌遲處死的過程。另外還有他死後，又發生了什麼事。",
+    "city": "彰化"
   },
   {
     "title": "林琪兒：從台北出生到近地軌道，那位在太空吹風笛的台裔醫師",
@@ -7916,7 +7938,7 @@
     "region": "north",
     "link": "/society/%E5%8F%B0%E5%8C%97%E5%90%B8%E8%8F%B8%E5%AE%A4",
     "lang": "zh-TW",
-    "desc": "2026 年 5 月 7 日，西門捷運 6 號出口旁立起一格透明的盒子，全台第一座戶外負壓吸菸室，門一開，風往裡灌不往外跑。台北要當無菸城市，卻先在街頭蓋了給人抽菸的玻璃屋。從嚴道割掉一片肺葉的 1984，到室內二手菸壓到 3.2%、門外還有近半，這格盒子裝著一支合法的菸，和一座城市還沒談完的公共空間契約。",
+    "desc": "2026 年 5 月 7 日，西門捷運 6 號出口旁立起全台第一座戶外負壓吸菸室：門一開，風往裡灌不往外跑，菸味被壓在透明的玻璃盒子裡。這是四十年菸害長征的最新一格：1984 年嚴道割掉一片肺葉後催生董氏基金會，2009 年起室內全面禁菸，室內二手菸暴露率從 27.8% 降到 3.2%，門外卻還剩 48.9%。連反菸團體都反對蓋吸菸室，理由是蓋得越舒服，越背離讓人戒菸的初衷。",
     "city": "台北"
   },
   {
@@ -8037,7 +8059,7 @@
     "region": "south",
     "link": "/society/%E5%8F%B0%E7%81%A3%E5%B0%91%E5%AD%90%E5%8C%96%E5%8D%B1%E6%A9%9F",
     "lang": "zh-TW",
-    "desc": "2024 是龍年，台灣人理應搶生求吉利，這一年卻比前一年還少了 715 個嬰兒，48 年來第一次龍年的魔法失效。隔年生育率崩到 0.695。但真正的密碼從來不是台灣人不生（婚後逾七成生兩胎以上），而是不婚；政府卻對著「不敢生」發了十年的錢，全世界也沒有一個國家把生育率買回來過。",
+    "desc": "2024 是龍年，台灣人理應搶生求吉利，這一年卻比前一年還少了 715 個嬰兒，48 年來第一次龍年的魔法失效；隔年總生育率崩到 0.695。政府十年砸了將近五千億催生，但密碼從來不是台灣人不生，婚後逾七成夫妻生到兩胎以上，真正塌掉的是不婚；錢發給了已婚家庭，缺口卻在沒結婚的人身上，而全世界沒有一個國家把生育率買回來過。",
     "city": "高雄"
   },
   {
@@ -8096,6 +8118,17 @@
     "city": "新竹"
   },
   {
+    "title": "台灣民主實驗室：從 2019 年的貼紙地圖到 China Index，研究境外對台灣的資訊操作",
+    "lat": 25.01631,
+    "lng": 121.458439,
+    "category": "society",
+    "region": "north",
+    "link": "/society/%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%AF%A6%E9%A9%97%E5%AE%A4",
+    "lang": "zh-TW",
+    "desc": "2019 年，吳銘軒在菲律賓一場沒有人穿鞋的東南亞數位權利營，與參加者用紅橙綠三色貼紙標出中國的影響力，他回憶那是 China Index 的起點。台灣民主實驗室此後發表指數、選舉觀察報告與民意調查，也在報告裡寫下假說與研究限制。它的指數方法受到學者評論，資金來源則成為政治人物質疑、各方公開回應的題目。",
+    "city": "新北"
+  },
+  {
     "title": "台灣流浪動物文化：從十二夜到石虎之死，動保跟野保的電車難題",
     "lat": 24.568634,
     "lng": 120.816646,
@@ -8138,6 +8171,28 @@
     "lang": "zh-TW",
     "desc": "探討台灣環境負擔分配不均現象，從焚化爐、核廢料到石化業的鄰避衝突，分析環境不平等問題與社會公義議題",
     "city": "台東"
+  },
+  {
+    "title": "台灣的事實查核生態：教育基金會、部落格長成的公司與志工寫查證回應的機器人",
+    "lat": 25.011292,
+    "lng": 121.472259,
+    "category": "society",
+    "region": "north",
+    "link": "/society/%E5%8F%B0%E7%81%A3%E7%9A%84%E4%BA%8B%E5%AF%A6%E6%9F%A5%E6%A0%B8%E7%94%9F%E6%85%8B",
+    "lang": "zh-TW",
+    "desc": "2025 年 12 月 7 日，Cofacts 在板橋辦第 50 次志工查核培訓，25 個名額全滿，活動頁寫著查核過程沒有標準格式。台灣事實查核中心則規定報告公布前至少三人核校。MyGoPen 從創辦人替岳母破解詐騙的部落格長成公司，旁邊還有 Meta 與 LINE 的查證計畫，以及行政院的即時澄清專區。同樣在查假訊息，各家怎麼運作、經費來自哪裡、如何說明自己的獨立性，說法各不相同。",
+    "city": "新北"
+  },
+  {
+    "title": "台灣的企鵝：屏東鋪碎冰的零度館，海生館的企鵝標售，和向日本借來的國王企鵝",
+    "lat": 25.03856,
+    "lng": 121.559278,
+    "category": "society",
+    "region": "north",
+    "link": "/society/%E5%8F%B0%E7%81%A3%E7%9A%84%E4%BC%81%E9%B5%9D",
+    "lang": "zh-TW",
+    "desc": "2023 年的報導記錄，位在屏東的海生館，飼育員每天早上 8 點先在企鵝走的路上鋪一層碎冰，館內長年維持在零度，館外是氣象署歸為終年炎熱的西南區。台北市立動物園在 2020 年向日本借來一對國王企鵝配對，2023 年全台的國王企鵝只有 15 隻，海生館的企鵝卻在 2022 年多到約 140 隻，辦了第三次公開標售。冷氣做得出零度，做不出剛好的企鵝隻數。",
+    "city": "台北"
   },
   {
     "title": "台灣的五到九年級生：草莓罵了三十年換三批人，斜掉的是腳下那座扶梯",
@@ -8323,7 +8378,7 @@
     "region": "north",
     "link": "/society/%E5%9C%8B%E5%AE%9A%E5%81%87%E6%97%A5",
     "lang": "zh-TW",
-    "desc": "中華民國第一個法定國定假日，不是雙十、不是元旦，是 1997 年的二二八。從日治 6 月 17 日的「恥政紀念日」到 2025 年立法院吵翻天的「光復 vs 終戰」，月曆上每個紅字都是某個政權在回答台灣該紀念什麼、屬於誰——但放假也從不只是國族問題，它同時是勞動者該不該休息。",
+    "desc": "中華民國第一個法定國定假日不是雙十、不是元旦，是 1997 年才放假的二二八。從日治 6 月 17 日的始政紀念日被台灣民眾黨改名恥政紀念日，到 2025 年立法院三讀《紀念日及節日實施條例》引爆光復與終戰的史觀論戰，月曆上每個紅字都是某個政權在回答台灣該紀念什麼、屬於誰；放假同時也是勞動權問題，約 22 萬名家事移工連《勞基法》都不適用。",
     "city": "台北"
   },
   {
@@ -8479,6 +8534,17 @@
     "lang": "zh-TW",
     "desc": "從1980年代「先污染、後治理」的煙囪之島，到1986年鹿港反杜邦運動點燃台灣環保意識、1988年環保署成立走向制度化，再到2011年福島核災後的能源轉型、2022年宣示2050淨零排放：台灣用40年從愛河變黑、PM2.5超標的代價中覺醒，如今資源回收率達60.1%，超過200家企業承諾科學減碳目標。",
     "city": "彰化"
+  },
+  {
+    "title": "生成式 AI 與台灣的資訊戰：假的變便宜了，查出誰在說話卻更難了",
+    "lat": 25.035085,
+    "lng": 121.557621,
+    "category": "society",
+    "region": "north",
+    "link": "/society/%E7%94%9F%E6%88%90%E5%BC%8FAI%E8%88%87%E5%8F%B0%E7%81%A3%E7%9A%84%E8%B3%87%E8%A8%8A%E6%88%B0",
+    "lang": "zh-TW",
+    "desc": "2023 年 8 月，一段 58 秒、聲音像柯文哲的假音檔寄進媒體信箱，民眾黨第一時間澄清，調查局用偵測軟體判定深偽可能性極高。聲音與臉孔的真假查得出來，留言區的帳號與廣告裡的名人臉孔，背後有沒有真人、是誰在操作，卻常常查不到。2024 年大選的幾份報告，看到的是大量假帳號與 AI 影片，Google 記錄到真人幾乎沒有互動，研究對長期影響的看法則不一。",
+    "city": "台北"
   },
   {
     "title": "黃武雄與台灣社區大學：把選票之外的民主搬進教室",
@@ -8752,7 +8818,7 @@
     "region": "north",
     "link": "/technology/justfont%E8%88%87%E5%8F%B0%E7%81%A3%E5%AD%97%E9%AB%94%E7%99%BC%E5%B1%95",
     "lang": "zh-TW",
-    "desc": "2015 年 9 月 8 日上午，一套以台灣茶命名的字型「金萱」在 flyingV 上線，76 分鐘衝破 150 萬門檻，最終 7,667 人集資 2,593 萬元。全民天天讀它的字，市場卻曾小到養不活任何一家造字公司。從華康的細明體、太原路上的鉛字，到畫佛像出身的林霞，這是台灣把做字的人帶到陽光下的故事。",
+    "desc": "一套 14,524 字的繁體中文字型，資深字型師平均一天只能畫 3.8 個字。2015 年 9 月 8 日上午，以台灣茶命名、還沒做完的金萱在 flyingV 上線，76 分鐘衝破 150 萬門檻，最終 7,667 人集資 2,593 萬元。從 1987 年華康成立、光華商場的大補帖、太原路上的鉛字，到畫佛像出身的林霞、開源的粉圓與雕版轉譯的蘭陽明體，一個天天被全台灣閱讀的產業，怎麼倒掉又怎麼長回來。",
     "city": "台北"
   },
   {
@@ -8774,7 +8840,7 @@
     "region": "north",
     "link": "/technology/%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD",
     "lang": "zh-TW",
-    "desc": "台灣護國神山靠代工稱霸全球先進製程，但快充頭裡的氮化鎵、AI 晶片下的 CoWoS、量子位元上方的稀釋冷凍機,下一個 50 年的材料科學戰場才剛擺開。",
+    "desc": "1973 年工研院花 450 萬美元向美國 RCA 買下積體電路技術，派 19 位工程師赴美受訓，這筆學費成了台灣半導體王國的第一塊基石。1987 年張忠謀創立台積電，開創前所未見的純代工模式；四十年後 2 奈米在高雄量產領先全球，氮化鎵縮小你的快充頭，CoWoS 封裝撐起 NVIDIA 的 AI 晶片，下一個戰場已延伸到量子晶片與材料科學，但量子時代的代工站位，台灣還沒拿下。",
     "city": "新竹"
   },
   {
@@ -8961,7 +9027,7 @@
     "region": "east",
     "link": "/technology/%E5%9C%B0%E9%9C%87%E9%A0%90%E8%AD%A6%E7%B3%BB%E7%B5%B1",
     "lang": "zh-TW",
-    "desc": "1999 年集集地震後，吳逸民等研究者把低價 P 波感測器接進台灣的地震預警網；2024 年花蓮地震又提醒人們，系統能在數秒內估算規模與震度，卻可能因破裂方向與測站分布低估震度。台灣真正發展出的，不是預知地震，而是把短暫時間變成真正的減災決策。",
+    "desc": "地震發生後，最先抵達的 P 波速度快、振幅通常較小，破壞力較大的 S 波還在後面，強震即時警報利用的正是這段物理差距。台灣從 1999 年集集地震後逐步把觀測、通訊與校園防災接在一起，2013 年運轉的 P-Alert 以低價感測器組成 786 站的高密度網路，距震央一百公里外可能多買到十秒以上，近震央卻可能什麼也等不到，2024 年花蓮地震更顯示規模估算會被破裂方向與測站分布牽著走。",
     "city": "花蓮"
   },
   {
@@ -9236,7 +9302,7 @@
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "شارع غولينغ هو شارع بطول 1.2 كيلومتر في تايبيه، كان يُسمى ساكوما-تاتش في عام 1922، وتم تغيير اسمه في عام 1947 استنادًا إلى منطقة غولينغ في جبل لوشان بمقاطعة جيانغشي. بعد الحرب، وُضعت الكتب التي تركها اليابانيون على جوانب الطريق، ليصبح أول شارع للكتب المستعملة في تايوان، حيث وصل في ذروته إلى أكثر من مائتي كشك كتب. في عام 1961، قام ماو وو البالغ من العمر 16 عامًا بطعن ليو مين البالغ من العمر 15 عامًا في هذا الشارع، وهي الحادثة التي صورها يانغ دي تشانغ في فيلمه. ورغم انتقال أكشاك الكتب، لا يزال المتحف التاريخي ذو الطراز القصراني وبركة زهرة اللوتس التي تعود لعام 1921 موجودين.",
+    "desc": "شارع بطول 1.2 كيلومتر في تايبيه، كان يُسمى ساكوما-تاتشوا عند تعديل أسماء الأحياء عام 1922، ولم يُسمَّ غولينغ استنادًا إلى جبل لوشان في جيانغشي إلا في عام 1947. بعد ترحيل اليابانيين في عام 1945، عُرضت الكتب التي لم يتمكنوا من أخذها للبيع بأسعار منخفضة على جوانب الشارع، وافتتحت مكتبة سونغ لين في نفس العام، ليصبح هذا المكان أول شارع للكتب المستعملة في تايوان، حيث وصل عدد المتاجر فيه إلى أكثر من 200 متجر في ذروته. في عام 1961، قام ماو وو البالغ من العمر 16 عامًا بطعن ليو مين البالغ من العمر 15 عامًا في الشارع، وبعد 30 عامًا، قام يانغ دي تشانغ بتحويل هذه الحادثة إلى فيلم مدته 237 دقيقة. انتقلت أكشاك الكتب إلى مجمع قوانغ هوا التجاري منذ عام 1974، بينما لا تزال مجموعة المتاحف ذات الطراز القصراني وبركة اللوتس التي تعود لعام 1921 في مكانها الأصلي.",
     "city": "台北"
   },
   {
@@ -9317,14 +9383,14 @@
     "city": "台東"
   },
   {
-    "title": "تغليف السكك الحديدية في تايوان تحت الأرض: بعد دفن القضبان، تبدأ الحسابات على السطح",
+    "title": "تخفيض السكك الحديدية في تايوان تحت الأرض: بعد دفن القضبان، تبدأ الحسابات الحقيقية على سطح الأرض",
     "lat": 22.625869,
     "lng": 120.295811,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "تنفيذ أربعة مشاريع في تايبيه استغرقت أكثر من عشرين عامًا لنقل السكك الحديدية تحت الأرض، بينما استغرق الأمر في كاوهسيونغ اثني عشر عامًا بتكلفة تقترب من مئة مليار دولار تايواني في مرحلة واحدة، أما تايانان فمن المقرر افتتاحها في أكتوبر 2026. من تأخر أول قطار جنوبي في كاوهسيونغ لمدة 34 دقيقة، إلى مشروع \"تايبيه توين ستارز\" بجوار محطة تايبيه الذي لن يبدأ العمل فيه إلا بعد أكثر من ثلاثين عامًا؛ تستعرض هذه المقالة عبر البيانات والتقارير الرسمية لمدن تايبيه وكاوهسيونغ وتايانان، ما هي الحسابات المتبقية على السطح بعد دفن القضبان.",
+    "desc": "في فجر 14 أكتوبر 2018، تأخر أول قطار متجه جنوباً في مشروع تخفيض سكك كاوهسيونغ الحديدية تحت الأرض لمدة 34 دقيقة. هذا المشروع الذي يمتد بطول 15.37 كيلومترًا، وبتكلفة إجمالية تقارب NT$100 مليار، واستغرق بناؤه 12 عامًا، جعل من تشغيل القطارات مجرد بداية لقائمة أخرى من التحديات. استخدمت تايبيه أربعة مشاريع على مدى أكثر من عشرين عامًا لدمج سكك المدينة تحت الأرض، بينما استمر تخطيط تاينان من عام 1991 حتى افتتاحه في عام 2026، ولا يزال السكان على طول المسار مثقلين بقروض العقارات. إن وضع السكك الحديدية تحت الأرض يحل مشكلة تقسيم السكك للشرائح الحضرية، ولكن ما الذي سيتحول إليه سطح الأرض المسترد، هو حساب آخر يتطلب انتظارًا أطول.",
     "city": "高雄"
   },
   {
@@ -9537,25 +9603,14 @@
     "city": "台北"
   },
   {
-    "title": "العطلات الرسمية: تاريخ تايوان المكتوب بـ\"عدم العمل\"",
-    "lat": 25.026987,
-    "lng": 121.56318,
-    "category": "society",
-    "region": "north",
-    "link": "/society/national-holidays",
-    "lang": "zh-TW",
-    "desc": "أول عطلة رسمية قانونية في جمهورية الصين (تايوان) ليست العاشر من أكتوبر، ولا يوم السنة الجديدة، بل هي العاشر والعشرين من أغسطس 1997. من \"يوم الذلة\" في 17 يونيو خلال الحكم الياباني حتى \"الاستعادة vs النهاية الحربية\" الذي أثاره البرلمان في عام 2025، كل حرف أحمر على التقويم هو جواب من نفاذٍ سياسي عن ما يجب أن تتذكره تايوان ومن تنتمي إليه—لكن الإجازة لم تكن قط مسألة وطنية وحدها، بل هي أيضًا سؤال حول ما إذا كان العمال يستحقون الراحة.",
-    "city": "台北"
-  },
-  {
-    "title": "الإسكان الحكومي والعدالة السكنية: من الذي يستفيد في النهاية من سلم الثروة الناتج عن المنازل الرخيصة التي تبنيها الحكومة؟",
+    "title": "الإسكان الحكومي والعدالة السكنية: من الذي يستفيد في النهاية من سلم الثروة الناتج عن المساكن الرخيصة التي تبنيها الحكومة؟",
     "lat": 25.025204,
     "lng": 121.568022,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "في عام 1985، لم يرغب أحد في شراء وحدة سكنية في مشروع 'تشنغ غونغ' بسعر 67 ألف دولار تايواني للبيوان الواحد، فقام رئيس حي مسن بجمع 400 ألف دولار تايواني كدفعة أولى لشرائها؛ وبعد أربعين عاماً، اقترب سعر نفس العنوان من مليون دولار تايواني للبيوان الواحد. كان الهدف الأصلي للإسكان الحكومي هو 'مساعدة الشعب على امتلاك مسكن'، لكنه لم يضع أبداً بوابات لمنع زيادة القيمة واسترداد الأرباح، مما حول الدعم العام في النهاية إلى أصول خاصة للمشترين الأوائل. وبقيام مدينة تاويوان في عام 2026 بإعادة وضع تلك البوابة، فإنها تعترف بالخطأ الذي ارتكب في سياسة الإسكان الحكومي.",
+    "desc": "في عام 1985، كان سعر القدم المربعة في إسكان 'تشنغ غونغ' (Succeeding Public Housing) يبلغ 67 ألف دولار تايواني ولم يكن يُباع، ولكن بعد أربعين عاماً، اقترب متوسط سعر نفس العنوان من مليون دولار تايواني للقدم المربعة الواحدة. في عام 1975، تم تشريع وبناء مساكن حكومية لبيعها للأسر ذات الدخل المنخفض، وكانت تتضمن في الأصل نظاماً مغلقاً يشترط وجود مؤهلات محددة للمشترين؛ ولكن بعد تعديل القانون وإلغاء هذا النظام في عام 2002، دخلت هذه المساكن رسمياً إلى السوق الحرة، مما جعل الزيادة في القيمة الناتجة عن الدعم العام تذهب بالكامل للمشترين الأوائل. وفي عام 2015، تم إلغاء اللوائح والتحول نحو مساكن مجتمعية للإيجار فقط دون البيع؛ وفي مايو 2026، تمت الموافقة في الثالثة من القراءات في تاويوان على قانون الإسكان الميسر، الذي يعيد وضع البوابة التي تمنع إعادة البيع بسعر يتجاوز سعر الشراء الأصلي، بينما تصر وزارة الداخلية على العودة إلى نظام الإيجار فقط دون البيع.",
     "city": "台北"
   },
   {
@@ -9603,14 +9658,14 @@
     "city": "台中"
   },
   {
-    "title": "Yeh Ting-Hao: Der audiovisuelle Künstler, der Technologie „falsch“ nutzte – und mit 43 ein Ökosystem hinterließ",
+    "title": "Yeh Ting-Hao: Der Audiovisuelle Künstler, der durch „unrichtige“ Technologie Unfälle provozierte und im Alter von 43 Jahren ein ganzes Ökosystem hinterließ",
     "lat": 25.030326,
     "lng": 121.561883,
     "category": "art",
     "region": "north",
     "link": "/art/yeh-ting-hao",
     "lang": "zh-TW",
-    "desc": "1981 in Taoyuan geboren, Freunde nannten ihn PUTA. Von der Mitgründung des Lacking Sound Festival 2007 über HH mit Yao Chung-Han 2013 bis zur Übernahme von Fluid Noise 2018 tat er stets dasselbe: Werkzeuge auseinandernehmen, damit mehr Menschen sie nutzen können. Er starb am 12. November 2024 mit 43 Jahren – und hinterließ nicht Werke, sondern das Ökosystem der taiwanesischen audiovisuellen Kunst.",
+    "desc": "Geboren 1981 in Taoyuan, studierte er Computeranimation an der Fu Jen Catholic University und absolvierte ein Masterstudium am Graduate Institute of Technology and Art der University of Taipei; Freunde nennen ihn PUTA. 2007 war er Mitbegründer des Deaf Festival (Shishengji) und übernahm im Folgejahr die Leitung; 2013 gründete er mit Yao Chung-han das Audiovisuelle Duo HH, 2017 veröffentlichte er das Techno-Album „remotion“, das mit Leuchtstoffröhren arbeitete, und gründete im selben Jahr gemeinsam mit Chen Pin-chen die chinesischsprachige TouchDesigner-Community; 2018 übernahm er Fluid Noise (Zaoliu) und wandelte es in eine Plattform zur Förderung der nächsten Generation von Kreativen um. Er verstarb am 12. November 2024 im Alter von 43 Jahren. Was er hinterlässt, ist nicht nur eine Liste persönlicher Werke, sondern die gesamte Infrastruktur der audiovisuellen Kunst in Taiwan.",
     "city": "台北"
   },
   {
@@ -9625,14 +9680,14 @@
     "city": "高雄"
   },
   {
-    "title": "Die Rechnung: Das Papier von 1951, das alle Bürger Taiwans zu Steuerprüfern machte",
+    "title": "Rechnungen: Das Papier aus dem Jahr 1951, das die gesamte Bevölkerung zu Steuerprüfern machte",
     "lat": 25.040517,
     "lng": 121.572562,
     "category": "economy",
     "region": "north",
     "link": "/economy/taiwan-uniform-invoice",
     "lang": "zh-TW",
-    "desc": "Am Neujahrstag 1951 ließ der 38-jährige Finanzdirektor Jen Hsien-chun Lotterienummern auf Kassenbons drucken und machte damit die Gewinngier der Verbraucher zum Wächter darüber, ob Geschäfte ihre Umsätze ehrlich meldeten – die Umsatzsteuereinnahmen stiegen binnen eines Jahres um 75 Prozent. Mehr als siebzig Jahre später hat dieses System seinen Erfinder überlebt und auch die autoritäre Herrschaft, unter der es entstand – bis ein Code-Skandal im Jahr 2024 zum ersten Mal die Frage aufwarf: Womit verdient dieses System eigentlich noch unser Vertrauen?",
+    "desc": "Alle zwei Monate findet eine Ziehung statt, bei der man mit den letzten drei Ziffernen NT$200 gewinnen kann. Dieses Papier ist gleichzeitig Quittung, Lotterie und ein Bericht an den Staat. Ende 1950 entwarf der Leiter des Finanzministeriums, Ren Xianqun, zwei Regelungen, die am Neujahrstag 1951 in Kraft traten. Dies veranlasste Verbraucher dazu, bei Händlern nach Rechnungen zu fragen, um die Gewinnzahlen abzugleichen, was die Umsatzsteuerinnahmen innerhalb eines Jahres um 75 % steigerte. Nach der Umstellung der Umsatzsteuer auf das Mehrwertsystem im Jahr 1986 wurde sie zum Beleg für die Überprüfung von Transaktionsketten in Unternehmen. Der Designer wurde 1955 unter dem Vorwurf, Verbrechen zu kennen, ohne sie zu melden, inhaftiert; sein Urteil wurde erst 2019 aufgehoben. Das System besteht seit 75 Jahren ohne Unterbrechung, bis 2024 durch die Manipulation der Gewinnwahrscheinlichkeit bei den Sammelbaum-Gewinnspielen Unregelmäßigkeiten bekannt wurden.",
     "city": "台北"
   },
   {
@@ -9713,14 +9768,14 @@
     "city": "台北"
   },
   {
-    "title": "Guling-Straße: die von Japanern hinterlassene Buchstraße, Edward Yangs Jugendlicher, der Palast der Nationalregierung",
+    "title": "Guling Street: Eine von Japanern geprägte Buchstraße, die Jugend von Edward Yang und der Palast der Nationalregierung",
     "lat": 25.037295,
     "lng": 121.563804,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "Die Guling-Straße ist eine 1,2 Kilometer lange Straße in Taipeh. 1922 hieß sie Sakuma-chō, 1947 wurde sie nach dem Guling des Lushan in Jiangxi umbenannt. Nach dem Krieg wurden die von Japanern hinterlassenen Bücher am Straßenrand ausgelegt, wodurch sie zur ersten Antiquariatsstraße Taiwans wurde; auf ihrem Höhepunkt gab es über zweihundert Buchstände. 1961 erstach der 16-jährige Mao Wu auf dieser Straße die 15-jährige Liu Min; Edward Yang verfilmte den Fall. Die Buchstände sind verschwunden, doch der palastartige Historische Museum und der 1921 angelegte Lotus-Teich sind noch vorhanden.",
+    "desc": "Eine 1,2 Kilometer lange Straße in Taipeh, die bei der Umbenennung der Stadtviertel im Jahr 1922 Sakuma-machi hieß und erst 1947 nach dem Berg Lushan in Jiangxi nach Guling benannt wurde. Nach der Repatriierung der Japaner im Jahr 1945 wurden die zurückgelassenen Bücher zu niedrigen Preisen am Straßenrand verkauft; im selben Jahr eröffnete die Songlin-Buchhandlung, wodurch dieser Ort zur ersten Gebrauchtbuchstraße Taiwans wurde, die auf ihrem Höhepunkt über 200 Geschäfte umfasste. 1961 erstach der 16-jährige Mao Wu den 15-jährigen Liu Min auf dieser Straße – ein Ereignis, das Edward Yang 30 Jahre später in einem 237-minütigen Film verarbeitete. Während die Buchläden ab 1974 in das Guanghua-Marktviertel umzogen, sind die palastartigen Museen und der Lotus-Teich von 1921 noch immer vor Ort zu finden.",
     "city": "台北"
   },
   {
@@ -9779,14 +9834,14 @@
     "city": "台北"
   },
   {
-    "title": "Taiwans Eisenbahn-Unterführung: Nachdem die Gleise unter die Erde verlegt wurden, beginnt erst die Abrechnung an der Oberfläche",
+    "title": "Taiwans Eisenbahnunterführung: Nachdem die Gleise unter die Erde verlegt wurden, beginnt die Abrechnung an der Oberfläche erst jetzt",
     "lat": 22.633388,
     "lng": 120.304842,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Taipeh teilte das Projekt in vier Abschnitte auf und brauchte über zwanzig Jahre, um die innerstädtische Eisenbahn unter die Erde zu verlegen; Kaohsiung benötigte zwölf Jahre und fast 100 Milliarden NT$ für einen einzigen Bauabschnitt; Tainan soll im Oktober 2026 in Betrieb gehen. Von der 34-minütigen Verspätung des ersten Zuges bei der Kaohsiung-Eröffnung bis zu den über dreißig Jahren Wartezeit bis zum Baubeginn der „Taipeh-Zwillingstürme“ neben dem Taipeh-Hauptbahnhof – dieser Artikel untersucht anhand offizieller Daten und Berichte aus Taipeh, Kaohsiung und Tainan, welche Rechnungen nach der Unterführung der Gleise an der Oberfläche noch offen sind.",
+    "desc": "Am Morgen des 14. Oktober 2018 verspätete sich der erste nach Süden fahrende Zug der Kaohsiunger Eisenbahnunterführung um 34 Minuten. Dieses 15,37 Kilometer lange Projekt mit Gesamtkosten von fast 1000 Milliarden Neuen Taiwan-Dollar und einer Bauzeit von 12 Jahren machte die Eröffnung zum Ausgangspunkt einer weiteren Liste. Taipeh brauchte vier Projekte und über zwanzig Jahre, um die innerstädtische Eisenbahn unter die Erde zu verlegen; Tainan plante ab 1991 und erst 2026 ging die Strecke in Betrieb, wobei Anwohner entlang der Strecke immer noch Hypotheken abzahlen. Die Verlegung der Gleise unter die Erde löst das Problem, dass die Eisenbahn die Stadt zerschneidet; was aus dem freigewordenen Gelände wird, ist eine weitere Rechnung, auf die man noch länger warten muss.",
     "city": "高雄"
   },
   {
@@ -9988,14 +10043,14 @@
     "city": "台北"
   },
   {
-    "title": "Nationaler Wohnbau und Wohnungsgerechtigkeit: Wem dienen die günstigen Regierungswohnungen am Ende als Vermögensaufzug?",
+    "title": "Sozialwohnungen und soziale Wohngerechtigkeit: Wessen Vermögensleiter wird durch den günstigen staatlichen Wohnungsbau letztlich finanziert?",
     "lat": 25.028189,
     "lng": 121.570366,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "1985 kostete ein Ping im Chenggong-Nationalwohnbau NT$67.000 und fand trotzdem keine Käufer; ein alter Dorfvorsteher legte NT$400.000 als Anzahlung zusammen und kaufte. Vierzig Jahre später nähert sich dieselbe Adresse NT$1 Million pro Ping. Der Nationalwohnbau war ursprünglich ein Instrument, um „den Menschen den Kauf einer Wohnung zu ermöglichen“, doch es wurde nie eine Klausel zur Rückführung der Wertsteigerung eingebaut, sodass öffentliche Subventionen letztlich zu privatem Vermögen der Frühkäufer wurden. 2026 setzt Taoyuan diese Klausel nun wieder ein – was einem Eingeständnis des Fehlers beim Nationalwohnbau gleichkommt.",
+    "desc": "1985 waren die Sozialwohnungen in Chenggong noch für 67.000 NT$ pro Ping unverkauft; vierzig Jahre später nähert sich der Durchschnittspreis an derselben Adresse der Millionengrenze pro Ping. Nach der Gesetzgebung im Jahr 1975 baute die Regierung Sozialwohnungen für einkommensschwächere Familien. Ursprünglich gab es einen geschlossenen Kreislauf, bei dem Käufer bestimmte Qualifikationen erfüllen mussten; nach der Gesetzesänderung im Jahr 2002 wurde dieser aufgehoben und die Wohnungen traten offiziell in den freien Markt ein. Der durch öffentliche Subventionen erzeugte Wertzuwachs kam somit allein den frühen Käufern zugute. Im Jahr 2015 wurden die Regelungen abgeschafft und man stellte auf Sozialwohnungen um, die nur vermietet, aber nicht verkauft werden dürfen. Im Mai 2026 wurde in Taoyuan das Gesetz für bezahlbaren Wohnraum in der dritten Lesung verabschiedet, welches die Sperre wieder einführt, wonach ein Weiterverkauf den ursprünglichen Kaufpreis nicht überschreiten darf, während das Innenministerium auf eine Rückkehr zum reinen Mietmodell beharrt.",
     "city": "台北"
   },
   {
@@ -10006,7 +10061,7 @@
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "Im September 2026 legte die Atomkommission im Rahmen des Verfahrens zur Erneuerung der Lizenz gemäß dem Gesetz über die Kontrolle von Kernreaktoranlagen 589 Prüfberichte vor, um den Plan der Taiwan Power Company für den Wiederbetrieb des Kernkraftwerks Maanshan zu genehmigen. Die gesetzlichen Regelungen definieren nicht, was unter den drei Bedingungen für einen Wiederbetrieb als gesellschaftlicher Konsens gilt. Am 28. November findet die Abstimmung über Fall 22 zeitgleich mit den neun lokalen Wahlen statt. Während die Begründung der Kuomintang fordert, fast 80 % der öffentlichen Meinung in Politik umzusetzen, erklärte der Fraktionsgeschäftsführer der DPP, ein Durchgehen wäre ein zu „überstürzter Schritt“ zum Wiederbetrieb. 34 Organisationen erklärten zudem, dies dürfe nicht als politische Bevollmächtigung für den Wiederstart genutzt werden.",
+    "desc": "Im September 2026 legte die Atomkommission 589 Prüfberichte vor, um den Plan der Taiwan Power Company zur Wiederinbetriebnahme des Kernkraftwerks Maanshan zu genehmigen. Die gesetzlichen Vorschriften definieren nicht, was unter den drei Bedingungen für einen Neustart als gesellschaftlicher Konsens gilt. Bei der Volksabstimmung zur 22. Vorlage am 28. November, die am 4. Dezember von der Zentralen Wahlkommission offiziell bestätigt wurde, stimmten etwa 7,43 Millionen Personen zu und etwa 4,56 Millionen lehnten ab. Vor der Abstimmung versuchte die Kuomintang, fast 80 % der Umfragewerte in politische Maßnahmen umzumünzen, während der Fraktionsgeschäftsführer der DPP erklärte, dass eine Wiederinbetriebnahme unmittelbar nach der Annahme „zu voreilig“ wäre. 34 Organisationen betonten zudem, dass das Ergebnis nicht als Autorisierung für den Neustart dienen dürfe.",
     "city": "屏東"
   },
   {
@@ -10032,14 +10087,14 @@
     "city": "台中"
   },
   {
-    "title": "Yeh Ting-Hao: The Audiovisual Artist Who Forced Accidents Out of 'Incorrect' Uses of Technology, Leaving Behind an Entire Ecosystem at 43",
+    "title": "Yeh Ting-Hao: The Audio-Visual Artist Who Forced Accidents Through \"Incorrect\" Use of Technology, Leaving Behind an Entire Ecosystem at Age 43",
     "lat": 25.033296,
     "lng": 121.567079,
     "category": "art",
     "region": "north",
     "link": "/en/art/yeh-ting-hao",
     "lang": "en",
-    "desc": "Born in Taoyuan in 1981, trained in computer animation at Fu Jen Catholic University's Department of Applied Arts and in technological art at Taipei National University of the Arts, Yeh Ting-Hao was known to friends as PUTA. From helping found Lacking Sound Festival in 2007, forming the audiovisual duo HH with Yao Chung-Han in 2013, co-running TouchDesignerTW in 2017, and taking over Fluid Noise in 2018, he was always doing one thing: taking tools apart so more people could use them. He died prematurely on November 12, 2024, at the age of 43. What he left behind was not a list of personal works, but the entire ecosystem of Taiwanese audiovisual art.",
+    "desc": "Born in Taoyuan in 1981, he majored in Computer Animation at Fu Jen Catholic University and earned a Master''s from the Graduate Institute of Science and Technology in Art at Taipei University of the Arts; his friends call him PUTA. In 2007, he co-founded the Deaf Festival (Shi Sheng Ji) and took over as curator the following year; in 2013, he formed the audio-visual duo HH with Yao Chung-Han; in 2017, he released the Techno album \"remotion\" made using fluorescent lights, and that same year, he co-founded the Chinese TouchDesigner community with Chen Pin-Chen; in 2018, he took over Fluid Noise (Zao Liu), transforming it into a promotional platform for nurturing new generation creators. He passed away prematurely on November 12, 2024, at the age of 43, leaving behind not just a list of personal works, but the entire infrastructure of Taiwan''s audio-visual art scene.",
     "city": "台北"
   },
   {
@@ -10127,7 +10182,7 @@
     "region": "north",
     "link": "/en/geography/guling-street",
     "lang": "en",
-    "desc": "Guling Street is a 1.2-kilometer street in Taipei. In 1922 it was called Sakuma-cho, and in 1947 it was renamed after Guling on Mount Lu in Jiangxi. After the war, books left by the Japanese were set up along the roadside, becoming Taiwan's first used-book street; at its peak there were over 200 bookstalls. In 1961, 16-year-old Mao Wu stabbed to death 15-year-old Liu Min on this street, and Edward Yang made a film about it. The bookstalls have moved away, but the palace-style National History Museum and the 1921 lotus pond remain.",
+    "desc": "A 1.2-kilometer street in Taipei, named Sakuma-chō during the 1922 town name reform, and only receiving its current name in 1947 by borrowing \"Guling\" from Mount Lu in Jiangxi. In 1945 the Japanese were repatriated; books they couldn''t take were sold cheaply along the street, and Songlin Bookstore opened the same year, making this Taiwan''s first used-book street, with over 200 shops at its peak. In 1961, 16-year-old Mao Wu stabbed 15-year-old Liu Min to death on the street; 30 years later Edward Yang made it into a 237-minute film. The bookstalls moved to Guanghua Market starting in 1974, while the palace-style museum complex and the 1921 lotus pond remain in place.",
     "city": "台北"
   },
   {
@@ -10197,14 +10252,14 @@
     "city": "台北"
   },
   {
-    "title": "Taiwan Railway Undergrounding: The Real Reckoning Begins After the Tracks Go Underground",
+    "title": "Taiwan Railway Undergroundization: The Real Accounting Only Begins After the Tracks Go Underground",
     "lat": 22.632962,
     "lng": 120.298479,
     "category": "geography",
     "region": "south",
     "link": "/en/geography/taiwan-rail-undergrounding",
     "lang": "en",
-    "desc": "Taipei took four projects and over twenty years to put its urban railways underground; Kaohsiung did it in twelve years and nearly NT$100 billion in a single construction phase; Tainan's first phase opened in October 2026. From the 34-minute delay of Kaohsiung's inaugural train to the Taipei Twin Towers beside Taipei Main Station waiting over thirty years to break ground, this article draws on official data and reporting from Taipei, Kaohsiung, and Tainan to examine what accounts remain unsettled on the surface after the tracks go underground.",
+    "desc": "In the early morning of October 14, 2018, the first southbound train following the completion of the Kaohsiung Railway Undergroundization project was delayed by 34 minutes. This project, spanning 15.37 kilometers with a total budget of nearly NT$100 billion and taking 12 years to construct, turned its opening into merely the starting point of another checklist. Taipei moved its urban railways underground through four separate projects over twenty years; Tainan planned its project in 1991 but will not complete it until 2026, with residents along the route still carrying mortgage debts. While moving tracks underground solves the problem of railways splitting cities apart, what the reclaimed surface land becomes is a different debt that will take much longer to settle.",
     "city": "高雄"
   },
   {
@@ -10417,14 +10472,14 @@
     "city": "台北"
   },
   {
-    "title": "National Housing and Housing Justice: The Cheap Homes Built by the Government, and Whose Asset Escalator They Ultimately Created",
+    "title": "Public Housing and Housing Justice: Whose Asset Ladder is the Government's Affordable Housing Building?",
     "lat": 25.028929,
     "lng": 121.562251,
     "category": "society",
     "region": "north",
     "link": "/en/society/public-housing-justice",
     "lang": "en",
-    "desc": "In 1985, Chenggong National Housing cost NT$67,000 per ping and still had no buyers; an old borough chief scraped together a NT$400,000 down payment and bought a unit. Forty years later, the same address is nearing NT$1 million per ping. National Housing was supposed to be a tool to help people afford homes, but it was never fitted with a gate to recapture appreciation. Public subsidy ultimately became private assets for early buyers. In 2026, Taoyuan put that gate back in, effectively admitting National Housing’s mistake.",
+    "desc": "In 1985, a unit in Chenggong Public Housing was unsold at NT$67,000 per ping; forty years later, the average price for the same address approaches NT$1 million per ping. Legislation in 1975 led the government to build public housing for lower-income families, originally featuring a closed loop where transferees had to meet eligibility requirements. After an amendment removed these restrictions in 2002, it officially entered the free market, meaning all value appreciation fueled by public subsidies went entirely to early buyers. In 2015, regulations were abolished in favor of social housing that is for rent only; in May 2026, Taoyuan's Affordable Housing Act passed its third reading, reinstating the gatekeeping mechanism that prevents resale prices from exceeding the original purchase price, while the Ministry of the Interior maintains that it should return to a rent-only model.",
     "city": "台北"
   },
   {
@@ -10472,14 +10527,14 @@
     "city": "台中"
   },
   {
-    "title": "Yeh Ting-Hao: el artista audiovisual que forzaba usos “incorrectos” de la tecnología hasta producir accidentes, y que a los 43 años dejó todo un ecosistema",
+    "title": "Yeh Ting-Hao: El artista audiovisual que utiliza la tecnología de forma «incorrecta» para provocar accidentes, dejando un legado ecológico a los 43 años",
     "lat": 25.040868,
     "lng": 121.559998,
     "category": "art",
     "region": "north",
     "link": "/art/yeh-ting-hao",
     "lang": "zh-TW",
-    "desc": "Nacido en Taoyuan en 1981, estudió animación por computadora en el Departamento de Artes Aplicadas de la Universidad Católica Fu Jen y luego en el Instituto de Arte y Tecnología de la Universidad Nacional de las Artes de Taipéi; sus amigos lo llamaban PUTA. Desde su participación en la fundación de Lacking Sound Festival en 2007, la formación del dúo audiovisual HH junto con Yao Chung-Han en 2013, la gestión conjunta de TouchDesignerTW en 2017 y la toma de posta de Fluid Noise en 2018, siempre hizo una misma cosa: desmontar las herramientas para que más personas pudieran usarlas. Murió prematuramente el 12 de noviembre de 2024, a los 43 años. Lo que dejó no fue una lista de obras individuales, sino todo un ecosistema para el arte audiovisual en Taiwán.",
+    "desc": "Nacido en Taoyuan en 1981, se especializó en animación por computadora en la Universidad Fu Jen y obtuvo una maestría en el Instituto de Arte y Tecnología de la Universidad de Artes de Taiwán; sus amigos lo llaman PUTA. En 2007 participó en la fundación del Festival Lost Voice y al año siguiente asumió su dirección; en 2013 formó el dúo audiovisual HH junto a Yao Chung-han, y en 2017 lanzó «remotion», un álbum de techno realizado con luces fluorescentes. Ese mismo año, junto a Chen Pin-chen, fundó la comunidad de habla china de TouchDesigner; en 2018 tomó las riendas de Fluid Noise, convirtiéndolo en una plataforma de promoción para cultivar a la nueva generación de creadores. Falleció prematuramente el 12 de noviembre de 2024 a los 43 años, dejando no solo una lista de obras personales, sino toda una infraestructura para el arte audiovisual en Taiwán.",
     "city": "台北"
   },
   {
@@ -10626,14 +10681,14 @@
     "city": "宜蘭"
   },
   {
-    "title": "Calle Guling: la calle de libros que dejaron los japoneses, el joven de Yang Dechang, el palacio del Gobierno Nacional",
+    "title": "Guli Lane: La calle de libros dejada por los japoneses, la juventud de Edward Yang y el palacio del Gobierno Nacionalista",
     "lat": 25.03357,
     "lng": 121.560877,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "La calle Guling es una calle de 1,2 km en Taipéi; en 1922 se llamaba Sakuma-cho y en 1947 fue renombrada en honor a Guling del monte Lu en Jiangxi. Tras la guerra, los libros dejados por los japoneses se colocaron al borde de la calle, convirtiéndose en la primera calle de libros usados de Taiwán, con más de doscientos puestos en su apogeo. En 1961, Mao Wu, de 16 años, apuñaló a muerte a Liu Min, de 15 años, en esta calle, y Yang Dechang la llevó al cine. Los puestos de libros se trasladaron, pero el museo histórico de estilo palaciego y el estanque de lotos de 1921 siguen allí.",
+    "desc": "Una calle de 1.2 km en Taipéi que se llamaba Sakuma-cho durante la reforma de los nombres de los barrios en 1922, y recibió el nombre de Guli tras la montaña Lushan en Jiangxi en 1947. Tras la repatriación de los japoneses en 1945, los libros que no pudieron llevarse se vendieron a bajo precio en las aceras; la librería Songlin abrió ese mismo año, convirtiendo este lugar en la primera calle de libros usados de Taiwán, llegando a tener más de 200 tiendas en su apogeo. En 1961, Mao Wu, de 16 años, apuñaló hasta la muerte a Liu Min, de 15, un evento que Edward Yang filmaría 30 años después en una película de 237 minutos. Los puestos de libros se trasladaron al Guanghua Digital Plaza a partir de 1974, pero el complejo de museos de estilo palaciego y el estanque de lotos de 1921 aún permanecen en su lugar original.",
     "city": "台北"
   },
   {
@@ -10670,14 +10725,14 @@
     "city": "高雄"
   },
   {
-    "title": "Condado de Miaoli: el condado hakka de carácter obstinado, que en ocho años eligió a un magistrado que duplicó la deuda del condado",
+    "title": "Condado de Miaoli: el condado hakka testarudo que en ocho años eligió a un magistrado que duplicó la deuda del condado",
     "lat": 24.568482,
     "lng": 120.816076,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "Durante la época colonial japonesa, el alcanfor de Miaoli representaba el 95 % de toda Taiwán; Sanyi inició su industria de talla en madera utilizando raíces de alcanfor. En 2002, la aldea Beihe en Gongguan celebró el primer Festival de las Flores de Tung. En 2008, Liu Cheng-hung asumió un condado con una deuda de 20,2 mil millones; al dejar el cargo en 2014, la deuda contable era de 67,6 mil millones. Durante su mandato ocurrieron incidentes como el suicidio de Zhu Feng-min bebiendo pesticida, la demolición forzosa de la farmacia Zhang y la Casa Redonda Hakka, construida con 120 millones, convertida en un elefante blanco. Hoy, 530.000 personas viven en este condado, que tiene la segunda proporción más alta de población hakka en Taiwán, con un 62,5 %.",
+    "desc": "Durante la época colonial japonesa, la producción de alcanfor de Miaoli llegó a representar el 95 % de toda Taiwán; Sanyi utilizó los troncos sobrantes de la destilación de alcanfor para iniciar su industria de talla en madera; en 1958, tres residentes de Dahu trajeron desde Luzhou plantones de fresa; en 2002, el pueblo de Beihe en Gongguan celebró el primer Festival de la Flor de Tung. En 2008, Liu Cheng-hung asumió un condado con una deuda de aproximadamente NT$20.200 millones; al dejar el cargo en 2014, la deuda contable ya alcanzaba los NT$67.600 millones. Entre medias, Zhu Feng-min, de 73 años, bebió pesticida; la farmacia Zhang fue demolida por una excavadora; el Hakka Round House de NT$120 millones se convirtió en un criadero de mosquitos. Hoy, 530.000 personas viven en este condado, que tiene la segunda proporción más alta de población hakka en Taiwán, con un 62,5 %; dos identidades coexisten.",
     "city": "苗栗"
   },
   {
@@ -10736,14 +10791,14 @@
     "city": "台東"
   },
   {
-    "title": "Taiwán: ferrocarril subterráneo — cuando los rieles bajan a tierra, la cuenta en superficie recién empieza",
+    "title": "Soterramiento de los ferrocarriles en Taiwán: una vez bajo tierra, comienza el verdadero balance",
     "lat": 22.631154,
     "lng": 120.298448,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Taipéi en cuatro proyectos y más de veinte años, Kaohsiung en doce años y casi mil millones de dólares neotaiwaneses de una sola vez, Tainan con inauguración en octubre de 2026: desde el retraso de 34 minutos del primer tren en Kaohsiung hasta las torres gemelas junto a la estación de Taipéi que esperan más de treinta años para empezar, esta crónica recorre los datos oficiales y reportajes de tres ciudades para ver qué cuentas quedan pendientes en superficie tras enterrar la vía.",
+    "desc": "En la madrugada del 14 de octubre de 2018, el primer tren hacia el sur tras la inauguración del soterramiento ferroviario de Kaohsiung se retrasó 34 minutos. Este proyecto, con una longitud de 15,37 km, un presupuesto total cercano a los NT$100.000 millones y 12 años de construcción, convirtió la apertura en el punto de partida de una nueva lista de desafíos. Taipéi utilizó cuatro proyectos durante más de veinte años para llevar las vías urbanas bajo tierra; Tainan pasó de su planificación en 1991 a su inauguración en 2026, con residentes que aún cargan con hipotecas a lo largo del trayecto. El soterramiento resuelve el problema de las vías que dividen la ciudad, pero qué se hará con el espacio liberado en la superficie es una cuenta que tardará mucho más en saldarse.",
     "city": "高雄"
   },
   {
@@ -10956,14 +11011,14 @@
     "city": "台北"
   },
   {
-    "title": "Vivienda pública nacional y justicia habitacional: las viviendas baratas construidas por el gobierno, y la escalera de activos que terminaron creando",
+    "title": "Vivienda pública y justicia habitacional: ¿De quién es la escalera de riqueza creada por las casas baratas del gobierno?",
     "lat": 25.025204,
     "lng": 121.561638,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "En 1985, las viviendas públicas nacionales Chenggong costaban 67.000 dólares taiwaneses por ping y aun así nadie las quería; un antiguo jefe de barrio reunió 400.000 dólares taiwaneses para el pago inicial y compró una unidad. Cuarenta años después, la misma dirección se acerca al millón por ping. La vivienda pública nacional debía ser una herramienta para «ayudar a la gente a comprar una casa», pero nunca incorporó una compuerta para recuperar la plusvalía: el subsidio público terminó convertido en patrimonio privado de quienes compraron primero. En 2026, Taoyuan volvió a instalar esa compuerta, lo que equivale a admitir el error de la política de vivienda pública nacional.",
+    "desc": "En 1985, los apartamentos de la vivienda pública de Chenggong se vendían sin éxito a NT$67,000 por ping; cuarenta años después, el precio medio en la misma dirección se acerca al millón de NT$ por ping. Tras la legislación de 1975, el gobierno construyó viviendas públicas para familias de menores ingresos, las cuales originalmente tenían un sistema cerrado donde los sucesores debían cumplir con requisitos de compra. Sin embargo, tras la reforma legal de 2002 que eliminó estas restricciones, las viviendas entraron formalmente en el mercado libre, y la plusvalía generada por los subsidios públicos terminó beneficiando a quienes compraron temprano. En 2015, se derogó la normativa para pasar a un modelo de vivienda social de solo alquiler sin venta; en mayo de 2026, Taoyuan aprobó en tercera lectura la ley de vivienda asequible, que reinstala el control de no poder revender por encima del precio de compra original, mientras que el Ministerio del Interior defiende volver al modelo de solo alquiler.",
     "city": "台北"
   },
   {
@@ -10978,14 +11033,14 @@
     "city": "苗栗"
   },
   {
-    "title": "Taiwán y el debate sobre la energía nuclear: tras las 589 opiniones de revisión de la Central Nuclear No. 3, el consenso social aún no tiene una vara de medir",
+    "title": "El debate sobre Taiwán y la energía nuclear: tras las 589 opiniones de revisión de la Tercera Central Nuclear, el consenso social aún no tiene una vara de medir",
     "lat": 22.004239,
     "lng": 120.751241,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "En septiembre de 2026, la Comisión de Seguridad Nuclear, siguiendo el procedimiento de renovación de licencia bajo la Ley de Regulación de Instalaciones de Reactores Nucleares, presentó 589 opiniones de revisión y aprobó el plan de Taipower para la operación continua de la Central Nuclear No. 3. Entre las tres condiciones para el reinicio, no hay regulación que defina qué cuenta como consenso social. El 28 de noviembre, el Caso No. 22 se votó el mismo día que las elecciones de los nueve en uno; la fundamentación del KMT decía convertir en política el casi 80 % de la opinión pública, el secretario general del grupo parlamentario del DPP dijo que su aprobación reiniciaría «demasiado rápido», y 34 grupos afirmaron que no debería usarse como autorización política para el reinicio.",
+    "desc": "En septiembre de 2026, la Comisión de Seguridad Nuclear presentó 589 opiniones de revisión, aprobando el plan de Taipower para la reoperación de la Tercera Central Nuclear. En cuanto a las tres condiciones para el reinicio, no existe consenso social sobre qué cuenta como tal, y la normativa no lo especifica. El referéndum del Caso No. 22 votado el 28 de noviembre, anunciado como aprobado por la Comisión Electoral Central el 4 de diciembre, obtuvo aproximadamente 7,43 millones de votos a favor y 4,56 millones en contra; antes de la votación, el Kuomintang buscaba convertir en política el casi 80 % de las encuestas; el secretario general del grupo legislativo del Partido Democrático Progresista dijo que aprobarlo y reiniciar de inmediato sería «demasiado precipitado», y 34 organizaciones afirmaron que no debería usarse como autorización para el reinicio.",
     "city": "屏東"
   },
   {
@@ -11011,14 +11066,14 @@
     "city": "台中"
   },
   {
-    "title": "Yeh Ting-Hao : l'artiste audiovisuel qui forçait la technologie à produire des accidents par des usages « incorrects » et qui, à 43 ans, a laissé tout un écosystème",
+    "title": "Yeh Ting-Hao : l'artiste audiovisuel qui utilise la technologie de manière « incorrecte » pour provoquer l'imprévu, laissant un héritage écologique à l'âge de 43 ans",
     "lat": 25.040879,
     "lng": 121.56099,
     "category": "art",
     "region": "north",
     "link": "/art/yeh-ting-hao",
     "lang": "zh-TW",
-    "desc": "Né à Taoyuan en 1981, formé en animation numérique au département d'arts appliqués de l'Université catholique Fu Jen puis à l'Institut d'art et technologie de l'Université nationale des arts de Taipei, ses amis l'appelaient PUTA. Depuis sa participation à la fondation du Lacking Sound Festival en 2007, la formation du duo audiovisuel HH avec Yao Chung-Han en 2013, la coanimation de TouchDesignerTW en 2017, puis la reprise de Fluid Noise en 2018, il a toujours poursuivi une même tâche : démonter les outils pour les rendre accessibles à davantage de personnes. Mort prématurément le 12 novembre 2024 à l'âge de 43 ans, il n'a pas laissé une simple liste d'œuvres personnelles, mais tout l'écosystème de l'art audiovisuel taïwanais.",
+    "desc": "Né à Taoyuan en 1981, diplômé en animation informatique à l'Université Fu Jen et titulaire d'un master au département des arts technologiques de l'Université des Arts de Taipei, ses amis l'appellent PUTA. En 2007, il participe à la création du festival Lost Voice et en devient le directeur l'année suivante ; en 2013, il forme le duo audiovisuel HH avec Yao Chung-han ; en 2017, il publie l'album Techno « remotion » réalisé avec des tubes fluorescents et fonde la communauté chinoise de TouchDesigner avec Chen Pin-chen ; en 2018, il reprend Fluid Noise pour en faire une plateforme de promotion cultivant la nouvelle génération de créateurs. Décédé prématurément le 12 novembre 2024 à l'âge de 43 ans, il ne laisse pas seulement une liste d'œuvres personnelles, mais toute une infrastructure pour l'art audiovisuel à Taïwan.",
     "city": "台北"
   },
   {
@@ -11143,14 +11198,14 @@
     "city": "宜蘭"
   },
   {
-    "title": "Rue Guling : la rue des livres laissée par les Japonais, l'adolescent d'Edward Yang, le palais du gouvernement nationaliste",
+    "title": "Rue Guling : la rue des livres laissée par les Japonais, l'adolescent de Yang De-chang, le palais du gouvernement nationaliste",
     "lat": 25.032166,
     "lng": 121.557416,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "La rue Guling est une rue de 1,2 km à Taipei. En 1922, elle s'appelait Sakuma-chō, et en 1947, elle a été renommée d'après le Guling du mont Lu au Jiangxi. Après la guerre, les livres laissés par les Japonais ont été installés le long de la rue, en faisant la première rue de livres d'occasion de Taïwan ; à son apogée, elle comptait plus de deux cents étals de livres. En 1961, Mao Wu, âgé de 16 ans, a poignardé à mort Liu Min, âgée de 15 ans, dans cette rue ; Edward Yang en a fait un film. Les étals de livres ont déménagé, mais le musée d'histoire de style palais et l'étang de lotus de 1921 sont toujours là.",
+    "desc": "Une rue de 1,2 km à Taipei, qui s'appelait Sakuma-chō lors de la réforme des noms de quartiers en 1922 et qui n'a reçu son nom actuel, Guling, emprunté au Guling du mont Lu au Jiangxi, qu'en 1947. En 1945, les Japonais sont rapatriés ; les livres qu'ils ne pouvaient emporter sont mis en vente à bas prix le long de la rue, et la librairie Songlin ouvre la même année. Ce lieu devient la première rue de livres d'occasion de Taïwan, comptant plus de 200 échoppes à son apogée. En 1961, Mao Wu, âgé de 16 ans, poignarde à mort Liu Min, 15 ans, dans la rue ; trente ans plus tard, Yang De-chang en fait un film de 237 minutes. Les étals de livres déménagent au centre commercial Guanghua à partir de 1974, tandis que le groupe de musées de style palais et l'étang aux lotus de 1921 restent sur place.",
     "city": "台北"
   },
   {
@@ -11253,14 +11308,14 @@
     "city": "南投"
   },
   {
-    "title": "L'enfouissement des voies ferrées à Taïwan : une fois les rails sous terre, le véritable bilan commence en surface",
+    "title": "Souterrainisation du réseau ferroviaire de Taïwan : après la mise sous terre des voies, la facture en surface ne fait que commencer",
     "lat": 22.629373,
     "lng": 120.307842,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Taipei a mis plus de vingt ans pour enterrer ses voies via quatre projets ; Kaohsiung a investi près de 100 milliards de NT$ en douze ans ; Tainan ouvrira en octobre 2026. Entre retards et délais de développement, découvrez les défis urbains après l'enfouissement.",
+    "desc": "Le 14 octobre 2018 à l'aube, le premier train en direction du sud de la ligne souterraine de Kaohsiung a accusé 34 minutes de retard ; ce projet long de 15,37 km, d'un coût total d'environ 100 milliards de dollars NT et réalisé en 12 ans, a fait de la mise en service le point de départ d'une toute nouvelle liste de tâches. Taipei a mis plus de vingt ans et quatre projets pour faire passer son réseau ferroviaire urbain sous terre ; Tainan, planifiée depuis 1991, n'a vu sa ligne mise en service qu'en 2026, et certains riverains portent encore le poids de leur prêt immobilier. La mise sous terre des voies résout le problème de la coupure urbaine par le chemin de fer ; quant à l'avenir des terrains libérés, c'est une autre facture qui demandera encore plus de temps à être réglée.",
     "city": "高雄"
   },
   {
@@ -11462,14 +11517,14 @@
     "city": "台北"
   },
   {
-    "title": "Logement national et justice résidentielle : ces logements bon marché construits par l'État, et l'ascenseur patrimonial qu'ils ont finalement créé",
+    "title": "Logements sociaux et justice résidentielle : à qui profite l'ascenseur patrimonial des logements abordables construits par l'État ?",
     "lat": 25.034975,
     "lng": 121.566646,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "En 1985, les logements de Chenggong, à 67 000 dollars taïwanais le ping, ne trouvaient pas preneur ; un ancien chef de quartier réunit 400 000 dollars taïwanais d'apport initial pour en acheter un. Quarante ans plus tard, à la même adresse, le prix approche le million par ping. Le logement national devait être un outil pour « aider la population à pouvoir acheter un logement », mais il n'a jamais été doté d'un sas de récupération de la plus-value : la subvention publique est finalement devenue le patrimoine privé de ceux qui avaient acheté tôt. En 2026, Taoyuan remet ce sas en place, ce qui revient à reconnaître l'erreur du logement national.",
+    "desc": "En 1985, le prix au mètre carré du complexe Success Social Housing était de 67 000 NT$ et les ventes stagnaient ; quarante ans plus tard, le prix moyen pour la même adresse frôle le million de NT$ par mètre carré. En 1975, la législation a permis à l'État de construire des logements sociaux destinés aux familles à faibles revenus, avec initialement un système de boucle fermée limitant les transferts aux acheteurs éligibles. Après la modification de la loi en 2002 supprimant cette restriction, ces logements sont officiellement entrés sur le marché libre, et la plus-value générée par les subventions publiques a profité exclusivement aux premiers acheteurs. En 2015, le règlement a été abrogé au profit du logement social locatif uniquement ; en mai 2026, Taoyuan a adopté en troisième lecture le projet de logements abordables visant à rétablir la restriction interdisant une revente supérieure au prix d'achat initial, tandis que le ministère de l'Intérieur préconise un retour au modèle exclusivement locatif.",
     "city": "台北"
   },
   {
@@ -11484,14 +11539,14 @@
     "city": "苗栗"
   },
   {
-    "title": "Débats sur le nucléaire à Taïwan : après les 589 avis d'examen de la centrale de Maanshan, la société manque toujours de critères pour définir un consensus",
+    "title": "Débat sur le nucléaire à Taïwan : après les 589 avis d'examen de la centrale de Maanshan, la société manque toujours de critères pour définir un consensus",
     "lat": 22.009213,
     "lng": 120.739944,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "En septembre 2026, conformément aux procédures de renouvellement de licence de la Loi sur le contrôle des installations nucléaires, la Commission de la sécurité nucléaire a émis 589 avis d'examen pour approuver le plan de redémarrage de la centrale de Maanshan de Taipower. Parmi les trois conditions du redémarrage, la réglementation ne précise pas ce qui constitue un consensus social. Le 28 novembre, le cas n°22 sera soumis au vote le même jour que les neuf référendums locaux ; le KMT soutient qu'il faut transformer près de 80 % de l'opinion publique en politique, tandis que le secrétaire général du groupe parlementaire du DPP affirme que passer au redémarrage dès l'approbation serait « aller trop vite », et 34 organisations affirment que cela ne doit pas servir de mandat politique pour le redémarrage.",
+    "desc": "En septembre 2026, la Commission de la sécurité nucléaire a présenté 589 avis d'examen pour approuver le plan de redémarrage de la centrale de Maanshan de Taipower. Parmi les trois conditions de redémarrage, la réglementation ne définit pas ce qui constitue un consensus social. Lors du référendum n°22 voté le 28 novembre et annoncé par la Commission électorale centrale le 4 décembre, il y a eu environ 7,43 millions de voix pour et 4,56 millions de voix contre. Avant le vote, le Kuomintang voulait transformer près de 80 % des sondages en politique, tandis que le secrétaire général du groupe parlementaire du DPP a déclaré que vouloir redémarrer dès l'approbation serait « aller trop vite ». Trente-quatre organisations ont affirmé que ce résultat ne devrait pas servir d'autorisation pour le redémarrage.",
     "city": "屏東"
   },
   {
@@ -11715,14 +11770,14 @@
     "city": "台北"
   },
   {
-    "title": "गुलिंग स्ट्रीट: जापानियों द्वारा छोड़ी गई किताबों की गली, एडवर्ड यांग का किशोर, राष्ट्रवादी सरकार का महल",
+    "title": "गुलिंग स्ट्रीट: जापानियों द्वारा छोड़ी गई किताबों की गली, एडवर्ड यांग के किशोर, राष्ट्रवादी सरकार का महल",
     "lat": 25.033633,
     "lng": 121.567846,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "गुलिंग स्ट्रीट ताइपे की एक 1.2 किलोमीटर लंबी सड़क है, जिसे 1922 में सकुमा-चो कहा जाता था, और 1947 में जियांग्शी के लुशान के गुलिंग के नाम पर इसका नाम बदल दिया गया। युद्ध के बाद जापानियों द्वारा छोड़ी गई किताबें सड़क किनारे लगाई गईं, जिससे यह ताइवान की पहली पुरानी किताबों की गली बन गई, अपने चरम पर यहां 200 से अधिक किताबों के स्टॉल थे। 1961 में 16 वर्षीय माओ वू ने इसी सड़क पर 15 वर्षीय लियू मिन की चाकू मारकर हत्या कर दी, जिसे एडवर्ड यांग ने फिल्माया। किताबों के स्टॉल हट गए, लेकिन महलनुमा इतिहास संग्रहालय और 1921 का कमल तालाब अभी भी मौजूद हैं।",
+    "desc": "ताइपे की एक 1.2 किलोमीटर लंबी गली, 1922 में टाउन नाम सुधार के समय इसे सकुइमा-चो कहा जाता था, 1947 में ही जियांग्शी के लुशान के गुलिंग से नाम लिया गया। 1945 में जापानियों को स्वदेश भेजा गया, ले न जा सकने वाली किताबें सड़क किनारे कम दाम पर बेची गईं, सोंग्लिन बुकस्टोर उसी साल खुला, यह ताइवान की पहली पुरानी किताबों की गली बन गई, चरम पर 200 से अधिक दुकानें थीं। 1961 में 16 वर्षीय माओ वू ने गली में 15 वर्षीय लियू मिन की चाकू मारकर हत्या कर दी, 30 साल बाद एडवर्ड यांग ने 237 मिनट की फिल्म बनाई। किताबों के स्टॉल 1974 से गुआंगहुआ मॉल चले गए, महलनुमा संग्रहालय समूह और 1921 का कमल तालाब अभी भी मूल स्थान पर हैं।",
     "city": "台北"
   },
   {
@@ -11814,14 +11869,14 @@
     "city": "南投"
   },
   {
-    "title": "ताइवान रेलवे का भूमिगतिकरण: पटरियों के नीचे जाने के बाद, ज़मीनी हिसाब-किताब शुरू होता है",
+    "title": "ताइवान रेलवे का भूमिगत होना: पटरियों के नीचे जाने के बाद, ज़मीनी हिसाब-किताब शुरू होता है",
     "lat": 22.626144,
     "lng": 120.306356,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "ताइपे ने चार परियोजनाओं के माध्यम से बीस से अधिक वर्षों में शहरी रेलवे को भूमिगत किया; काऊशुंग ने बारह वर्षों में NT$100 बिलियन के करीब खर्च कर एक बार में निर्माण किया; जबकि ताइनान में 2026 के अक्टूबर में परिचालन शुरू होगा। काऊशुंग में पहली ट्रेन के 34 मिनट देरी से चलने से लेकर ताइपे स्टेशन के पास 'ताइपे ट्विन स्टार्स' के निर्माण में तीस वर्षों से अधिक के इंतज़ार तक, यह लेख ताइपे, काऊशुंग और ताइनान के आधिकारिक आंकड़ों के माध्यम से बताता है कि पटरियों के नीचे जाने के बाद ज़मीन पर अभी कितने हिसाब बाकी हैं।",
+    "desc": "14 अक्टूबर, 2018 की सुबह, काऊशुंग रेलवे के भूमिगत होने के बाद चलने वाली पहली दक्षिण दिशा की ट्रेन 34 मिनट देरी से चली। 15.37 किलोमीटर लंबी, लगभग NT$100 बिलियन की कुल लागत और 12 वर्षों तक चले इस निर्माण कार्य ने परिचालन को एक नई सूची की शुरुआत बना दिया। ताइपे ने चार परियोजनाओं और बीस से अधिक वर्षों में शहरी रेलवे को भूमिगत किया, जबकि ताइनान 1991 की योजना से लेकर 2026 में परिचालन तक का लंबा सफर तय कर रहा है, जहाँ लोग अभी भी होम लोन के बोझ तले दबे हैं। पटरियों का भूमिगत होना शहर को दो हिस्सों में बांटने वाली समस्या को हल करता है, लेकिन खाली हुई ज़मीन का क्या बनेगा, यह एक ऐसा हिसाब है जिसके लिए और अधिक प्रतीक्षा करनी होगी।",
     "city": "高雄"
   },
   {
@@ -11968,14 +12023,14 @@
     "city": "台北"
   },
   {
-    "title": "ताइवान की सड़क के किनारे के पेड़: एक पेड़ के नाम पर रखी गई सड़क और सौ साल से अधूरा फैसला",
+    "title": "ताइवान के सड़क किनारे लगे पेड़: पेड़ों के नाम पर बसी एक सड़क, और सौ साल में न लिया जा सका निर्णय",
     "lat": 25.039675,
     "lng": 121.559987,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/taiwan-street-trees",
     "lang": "zh-TW",
-    "desc": "चांगहुआ शहर के काशू रोड सेगमेंट 2, नंबर 292 में, दरवाजे का नंबर एक पुराने काशू पेड़ के नाम पर रखा गया है जिसकी उम्र के बारे में अलग-अलग मत हैं — सड़क पेड़ के अनुसार बनाई गई, पेड़ पेड़ के अनुसार नहीं। 1898 में ताशिरो यासुसदा के वृक्षारोपण सिद्धांत से लेकर, 1980 के दशक में जंगली तरीके से लगाए गए ब्लैकबोर्ड पेड़ों तक, और 2026 में छह हजार से अधिक लोगों द्वारा सिर काटने वाली छंटाई पर प्रतिबंध लगाने की मांग करने वाली याचिका तक, ताइवान की हर पीढ़ी ने सड़क के पेड़ों के बारे में फैसले लिए हैं। बस यह है कि \"पूर्ण रूप से प्रतिबंधित\" लिखी गई छंटाई की मार्गदर्शिका आज भी केवल \"विभिन्न एजेंसियों के संदर्भ और उपयोग के लिए\" है।",
+    "desc": "एक सड़क किनारे लगे पेड़ का भाग्य उसी दिन आधा तय हो गया था, जिस दिन उसे दो मीटर गहरे और 1.2 मीटर चौड़े गड्ढे में लगाया गया था। 1898 में तशिरो अस्ते (Tashiro Yasusada) के वृक्षारोपण सिद्धांत से लेकर, 1980 के दशक में 'राजनीतिक पेड़' कहे जाने वाले ब्लैकबोर्ड ट्री तक, और 2026 में छह हजार पांच सौ से अधिक लोगों द्वारा हस्ताक्षर किए गए मांग पत्र तक, जो पेड़ों की अंधाधुंध छंटाई पर रोक लगाने की मांग करते हैं, ताइवान की हर पीढ़ी ने सड़कों पर लगे पेड़ों के लिए निर्णय लिए हैं। हालांकि, 'पूर्णतः उपयोग करने पर प्रतिबंध' वाला निर्देश आज भी केवल विभिन्न सरकारी निकायों के संदर्भ के लिए है, और इन छत्तीस वर्षों में ताइपे के सड़क किनारे लगे पेड़ों की संख्या में केवल एक हजार से अधिक की वृद्धि हुई है।",
     "city": "台北"
   },
   {
@@ -12012,14 +12067,14 @@
     "city": "花蓮"
   },
   {
-    "title": "चेंग यी-नुंग: सबसे अपरिचित भाषा में सबसे सच्चे गीत लिखना — 2016 में पहचान उजागर होने से 2023 में गोल्डन मेलोडी ताइवानी भाषा के दोहरे पुरस्कार तक का सात साल का सफर",
+    "title": "एनो चेंग: सबसे अनजानी भाषा में सबसे ईमानदार गीत लिखना—2016 में अपनी पहचान उजागर करने से लेकर 2023 के गोल्डन रिकॉर्ड (गोल्डन डिस्क) के दो ताइवानी पुरस्कारों तक के सात वर्ष",
     "lat": 24.757945,
     "lng": 121.748073,
     "category": "people",
     "region": "north",
     "link": "/people/cheng-i-nung",
     "lang": "zh-TW",
-    "desc": "1987 में यिलान में जन्मी बहु-क्षेत्रीय रचनाकार, जिनके पिता निर्देशक चेंग वेन-तांग हैं और माँ पूर्व गायिका वरिष्ठ संगीतकार हैं। 2007 में 'समर टेल' की नायिका, पटकथा लेखक और संगीतकार के रूप में डेब्यू किया, गोल्डन हॉर्स अवार्ड सर्वश्रेष्ठ नई अभिनेत्री के लिए नामांकित; 2011 में पहला एल्बम 'नेपच्यून' पूरी तरह से मंदारिन रचनाएँ; 2016 में फेसबुक पर सार्वजनिक रूप से समलैंगिक होने की घोषणा, उसी महीने यांग चेंग-चेंग से तलाक; 2022 में पहला पूर्ण ताइवानी भाषा एल्बम 'मरकरी रेट्रोग्रेड' जारी, 2023 में गोल्डन मेलोडी अवार्ड सर्वश्रेष्ठ ताइवानी भाषा गायिका और सर्वश्रेष्ठ ताइवानी भाषा एल्बम का दोहरा पुरस्कार जीता, 'ताइवानी भाषा ने मुझे झुकना सिखाया' जैसी पुरस्कार स्वीकृति टिप्पणी छोड़ी।",
+    "desc": "1987 में यिलान में जन्मी, इनके पिता निर्देशक चेंग वेन-तांग हैं और माता एक अनुभवी संगीतकार रही हैं। 2007 में उन्होंने अपने पिता द्वारा निर्देशित फिल्म ''समर टेल'' की अभिनेत्री, पटकथा लेखक और संगीतकार के रूप में पदार्पण किया, जिसके लिए उन्हें गोल्डन हॉर्स अवार्ड्स में सर्वश्रेष्ठ नए अभिनेता के लिए नामांकित किया गया था; 2011 में उनका पहला एल्बम ''नेपच्यून'' पूरी तरह से मंदारिन में था; 2016 में उन्होंने फेसबुक पर अपनी समलैंगिक पहचान सार्वजनिक की और उसी महीने अपने पूर्व पति यांग दा-ज़ेंग से तलाक लिया; 2022 में उन्होंने अपना पहला पूर्ण ताइवानी भाषा का एल्बम ''मर्करी रेट्रोग्रेड'' जारी किया, और 2023 में उन्होंने गोल्डन रिकॉर्ड अवार्ड्स में सर्वश्रेष्ठ ताइवानी महिला गायिका और सर्वश्रेष्ठ ताइवानी एल्बम के दो पुरस्कार जीते, साथ ही अपने पुरस्कार भाषण में \"ताइवानी भाषा ने मुझे झुकना सिखाया\" जैसे शब्द कहे।",
     "city": "宜蘭"
   },
   {
@@ -12155,14 +12210,14 @@
     "city": "台北"
   },
   {
-    "title": "ताइपे स्मोकिंग रूम: धूम्रपान मुक्त शहर में, सांस लेने वाला वह कांच का डिब्बा",
+    "title": "ताइपे का धूम्रपान कक्ष: धूम्रपान-मुक्त शहर में वह साँस लेने वाला कांच का बक्सा",
     "lat": 25.033625,
     "lng": 121.561615,
     "category": "society",
     "region": "north",
     "link": "/society/taipei-smoking-room",
     "lang": "zh-TW",
-    "desc": "7 मई, 2026 को, सिमेन मेट्रो स्टेशन के एग्जिट 6 के पास एक पारदर्शी डिब्बा खड़ा किया गया, जो ताइवान का पहला आउटडोर नेगेटिव प्रेशर स्मोकिंग रूम है। दरवाजा खुलते ही हवा अंदर की ओर आती है, बाहर नहीं भागती। ताइपे एक धूम्रपान मुक्त शहर बनना चाहता है, लेकिन उसने पहले सड़कों पर लोगों के धूम्रपान के लिए कांच के घर बना दिए हैं। 1984 की उस सख्त नीति से लेकर जिसने फेफड़ों का एक हिस्सा काट दिया था, से लेकर इनडोर सेकंड-हैंड स्मोक के 3.2% तक पहुँचने और दरवाजे के बाहर लगभग आधे होने तक, यह डिब्बा एक वैध सिगरेट और एक शहर के साथ अभी तक पूरे न हुए सार्वजनिक स्थान के अनुबंध को समेटे हुए है।",
+    "desc": "7 मई 2026 को शिमेन मेट्रो के 6 नंबर निकास के पास पूरे ताइवान का पहला आउटडोर नकारात्मक-दबाव धूम्रपान कक्ष स्थापित किया गया: दरवाजा खुलते ही हवा अंदर जाती है, बाहर नहीं निकलती, तंबाकू की गंध पारदर्शी कांच के बक्से में दबकर रह जाती है। यह चालीस साल के तंबाकू-नियंत्रण अभियान का नवीनतम पड़ाव है: 1984 में येन ताओ द्वारा एक फेफड़े का लोब कटवाने के बाद डोंग फाउंडेशन की स्थापना हुई, 2009 से इनडोर पूर्ण धूम्रपान प्रतिबंध लागू हुआ, इनडोर सेकेंडहैंड धूम्रपान एक्सपोजर दर 27.8% से घटकर 3.2% हो गई, लेकिन दरवाजे के बाहर अभी भी 48.9% बाकी है। यहां तक कि तंबाकू-विरोधी समूह भी धूम्रपान कक्ष बनाने का विरोध करते हैं, कारण यह है कि जितना अधिक आरामदायक बनाया जाता है, उतना ही यह लोगों को धूम्रपान छोड़ने के मूल उद्देश्य से भटकाता है।",
     "city": "台北"
   },
   {
@@ -12331,14 +12386,14 @@
     "city": "嘉義"
   },
   {
-    "title": "Jalan Guling: Jalan Buku yang Ditinggalkan Orang Jepang, Remaja Edward Yang, Istana Pemerintah Nasional",
+    "title": "Jalan Guling: Jalan Buku Peninggalan Orang Jepang, Remaja Edward Yang, Istana Pemerintah Nasional",
     "lat": 25.032664,
     "lng": 121.557096,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "Jalan Guling adalah jalan sepanjang 1,2 kilometer di Taipei, pada 1922 disebut Sakuma-chō, pada 1947 berganti nama mengacu pada Guling di Gunung Lu, Jiangxi. Pasca perang, buku-buku yang ditinggalkan orang Jepang dijual di pinggir jalan, menjadikannya jalan buku bekas pertama di Taiwan, pada puncaknya ada lebih dari dua ratus gerobak buku. Pada 1961, Mao Wu berusia 16 tahun menusuk sampai mati Liu Min berusia 15 tahun di jalan ini, disutradarai Edward Yang menjadi film. Gerobak buku sudah pindah, museum sejarah bergaya istana dan kolam teratai tahun 1921 masih ada.",
+    "desc": "Sebuah jalan sepanjang 1,2 kilometer di Taipei, pada tahun 1922 saat pembaharuan nama distrik disebut Sakuma-cho, baru pada tahun 1947 dinamai Guling meminjam nama Guling di Gunung Lushan, Jiangxi. Tahun 1945 orang Jepang direpatriasi, buku yang tidak bisa dibawa dijual murah di pinggir jalan, Toko Buku Songlin dibuka tahun yang sama, tempat ini menjadi jalan buku bekas pertama di Taiwan, pada puncaknya mencapai lebih dari 200 toko. Tahun 1961, Mao Wu berusia 16 tahun menusuk sampai mati Liu Min berusia 15 tahun di jalan ini, 30 tahun kemudian Edward Yang menyutradarai film berdurasi 237 menit. Kios buku mulai tahun 1974 dipindahkan ke Mal Guanghua, kelompok museum bergaya istana dan kolam teratai tahun 1921 masih berada di tempat asalnya.",
     "city": "台北"
   },
   {
@@ -12419,14 +12474,14 @@
     "city": "台北"
   },
   {
-    "title": "Relokasi Jalur Kereta Api Taiwan ke Bawah Tanah: Setelah Rel Terkubur, Perhitungan di Atas Permukaan Baru Dimulai",
+    "title": "Rel Kereta Api Taiwan di Bawah Tanah: Setelah Rel Masuk ke Bawah Tanah, Perhitungan Baru Dimulai di Permukaan",
     "lat": 22.629851,
     "lng": 120.299945,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Taipei menggunakan empat proyek selama lebih dari dua dekade untuk memindahkan jalur kereta api kota ke bawah tanah; Kaohsiung menghabiskan 12 tahun dengan biaya hampir NT$100 miliar dalam satu kali konstruksi; sementara Tainan akan mulai beroperasi pada Oktober 2026. Dari keterlambatan 34 menit pada kereta pertama di Kaohsiung, hingga proyek \"Taipei Twin Stars\" di samping Stasiun Taipei yang baru akan dimulai tiga puluh tahun kemudian, artikel ini menggunakan data resmi dan laporan dari tiga kota—Taipei, Kaohsiung, dan Tainan—untuk melihat apa saja beban yang masih tersisa di permukaan setelah rel kereta api dipindahkan ke bawah tanah.",
+    "desc": "Pada dini hari 14 Oktober 2018, kereta pertama arah selatan yang melayani jalur bawah tanah Kaohsiung mengalami keterlambatan selama 34 menit. Proyek sepanjang 15,37 km dengan total biaya hampir NT$100 miliar dan masa konstruksi selama 12 tahun ini justru menjadikan pembukaan jalur sebagai titik awal dari daftar persoalan lainnya. Taipei menggunakan empat proyek selama lebih dari dua puluh tahun untuk memindahkan rel perkotaan ke bawah tanah, sementara Tainan direncanakan sejak 1991 dan baru akan beroperasi pada 2026, di mana penduduk di sepanjang jalurnya masih harus menanggung cicilan KPR. Pemindahan rel ke bawah tanah menyelesaikan masalah pembelahan kota oleh jalur kereta api, namun apa yang akan dibangun di lahan permukaan yang telah dikosongkan tersebut adalah perhitungan lain yang membutuhkan waktu lebih lama untuk diselesaikan.",
     "city": "高雄"
   },
   {
@@ -12562,14 +12617,14 @@
     "city": "台北"
   },
   {
-    "title": "Pohon Peneduh Jalan Taiwan: Sebuah Jalan yang Dinamai Pohon, dan Keputusan yang Belum Selesai Selama Seratus Tahun",
+    "title": "Pohon Peneduh Jalan di Taiwan: Sebuah Jalan yang Dinamai dengan Pohon, dan Keputusan Beratus Tahun yang Tak Kunjung Usai",
     "lat": 25.035373,
     "lng": 121.5573,
     "category": "lifestyle",
     "region": "north",
     "link": "/lifestyle/taiwan-street-trees",
     "lang": "zh-TW",
-    "desc": "Jalan Tua Qi 2 Nomor 292, Kota Zhanghua, nomor rumah diambil dari nama pohon Qi tua yang usia pastinya masih diperdebatkan—jalan menyesuaikan dengan pohon, bukan pohon menyesuaikan dengan jalan. Dari teori penanaman pohon Tashiro Yasusada tahun 1898, pohon papan tulis yang ditanam secara masif pada tahun 1980-an, hingga lebih dari enam ribu orang menandatangani petisi pada tahun 2026 menuntut larangan pemangkasan jenis pemangkasan keras, setiap generasi orang Taiwan telah membuat keputusan tentang pohon-pohon di jalan. Hanya saja panduan pemangkasan yang tertulis \"dilarang sepenuhnya\" itu, hingga hari ini masih hanya \"untuk referensi dan penggunaan oleh berbagai lembaga\".",
+    "desc": "Nasib sebatang pohon peneduh jalan telah ditentukan setengahnya pada hari ia ditanam ke dalam lubang sedalam dua meter dan selebar 1,2 meter tersebut. Mulai dari teori penanaman pohon Tashiro Adasuke pada tahun 1898, pohon papan hitam yang dijuluki \"pohon politik\" pada era 1980-an, hingga lebih dari 6.500 orang yang menandatangani petisi pada tahun 2026 untuk melarang pemangkasan ekstrem (topping), setiap generasi masyarakat Taiwan telah membuat keputusan bagi pepohonan di jalanan. Namun, panduan yang bertuliskan \"dilarang keras digunakan\" tersebut hingga hari ini masih hanya menjadi referensi bagi berbagai instansi, dan jumlah pohon peneduh jalan di Taipei dalam tiga puluh enam tahun hanya bertambah sekitar seribu batang.",
     "city": "台北"
   },
   {
@@ -12848,14 +12903,14 @@
     "city": "台南"
   },
   {
-    "title": "金馬賞：中国語映画のみの対象から国籍を問わない形へ、自国の映画が敗北しても門戸は閉ざさない",
+    "title": "金馬奨：中国語映画のみから国籍不問へ、自国映画が負けても門戸を開き続ける",
     "lat": 25.025414,
     "lng": 121.560302,
     "category": "art",
     "region": "north",
     "link": "/ja/art/golden-horse-awards",
     "lang": "ja",
-    "desc": "1963年、梁山伯を女装で演じた香港の俳優・凌波が台北での授賞のために訪れた際、審査員が主演男優賞を与えるべきか主演女優賞を与えるべきか決められず、特別賞を新設しました。1962年当時は「国策に沿う」ことを条件に中国語映画のみを対象としていたこの賞は、回を重ねるごとに応募資格を緩和し、1996年には大陸映画を取り込み、2007年からは華語中心ではない映画も応募可能となりました。台湾の映画が自国の賞で最優秀作品賞を逃すことも少なくありませんが、その門戸が再び閉ざされることはありませんでした。2026年の第63回では、この賞は香港映画に贈られました。",
+    "desc": "1963年、男装で梁山伯を演じた香港の俳優・凌波が台北で授賞式に出席し、審査員が主演男優賞と主演女優賞のどちらにするか迷い、しかたなく特別賞を設けた。この賞は1962年、中国語映画のみを対象とし、「国策に協力」することを求められたものだが、以降、回を重ねるごとに応募資格が緩和された：1996年に中国大陸映画を受け入れ、2007年以降は中国語を主としない映画も応募可能となった。台湾映画はそのためか自国の授賞式で最優秀作品賞を逃すことが多いが、門戸を閉ざすことはなかった；2026年の第63回では、最優秀作品賞が香港映画『善男信女』に贈られた。",
     "city": "台北"
   },
   {
@@ -13068,14 +13123,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾国産映画：銀幕の傍らで語る人、そして死んでまた生き返った映画史",
+    "title": "台湾映画史：スクリーン脇の語り手と、死と再生を繰り返す映画の歴史",
     "lat": 25.039673,
     "lng": 121.55789,
     "category": "art",
     "region": "north",
     "link": "/ja/art/taiwanese-cinema",
     "lang": "ja",
-    "desc": "1930年、劇場で弁士が銀幕の傍らに立ち、台湾語で無声映画に即興で台詞を付けた。90年後、『海角七号』が5つの言語を一緒に銀幕に戻した。台湾語映画はかつて世界第3位の劇映画製作国だったが扼殺され、新映画がヴェネツィアで金獅賞を取ったあの頃、劇場での国産映画興行収入はわずか0.36%まで落ち込んだ。国産映画は「酷いものから良いものへ」という一直線ではなく、繰り返し死を宣告されながら蘇ってきた歴史だ。",
+    "desc": "1930年代の映画館では、スクリーンの登場人物は言葉を発しません。その代わり、傍らに立つ「弁士」が台湾語で無声映画に即興の台詞を添えていました。この90年間、台湾映画は少なくとも3度は死を宣告されました。かつて台湾語映画は世界第3位の劇映画製作国でしたが、1,000本を超える作品のうち現存するのは5分の1にも満たない状況です。また、台湾ニュー・シネマがヴェネツィアで金獅子賞を受賞した輝かしい時代にあっても、本土映画の市場シェアは2003年に0.36%まで落ち込みました。しかし2008年、『海角七号』によって国語、台湾語、日本語、英語、パイワン語が再びスクリーンに蘇り、興行収入5億3,000万NTドルを記録しました。台湾映画は単なる右肩上がりの直線ではなく、幾度も絶たれそうになりながら生き延びてきた歴史なのです。",
     "city": "台北"
   },
   {
@@ -13167,14 +13222,14 @@
     "city": "台北"
   },
   {
-    "title": "葉廷皓：テクノロジーの「正しくない」使い方から予期せぬ音像を引き出したアーティスト、43歳でひとつの生態系を遺しました",
+    "title": "イェ・ティンハオ：テクノロジーを「不正確」に使い、予期せぬ音響映像芸術を生み出すアーティスト。43歳で残した生態系",
     "lat": 25.026626,
     "lng": 121.558781,
     "category": "art",
     "region": "north",
     "link": "/ja/art/yeh-ting-hao",
     "lang": "ja",
-    "desc": "1981年に桃園で生まれ、輔仁大学応用美術学科でコンピューター・アニメーションを学び、台北芸術大学科技芸術研究所に進みました。友人たちは彼をPUTAと呼びました。2007年の失声祭創設への参加、2013年の姚仲涵との音像デュオHH結成、2017年のTouchDesignerTW共同運営、2018年の噪流の継承まで、彼は一貫してひとつのことを続けました。道具を解体し、より多くの人が使えるようにすることです。2024年11月12日に43歳で早逝した彼が遺したのは、個人作品のリストではなく、台湾の音像芸術というひとつの生態系でした。",
+    "desc": "1981年桃園生まれ。輔仁大学応用美術学科でコンピュータアニメーションを専攻し、北華芸術大学の科学技術芸術研究所で修士号を取得。友人からは「PUTA」と呼ばれている。2007年に「失声祭（Lost Voice Festival）」の共同設立に参加し、翌年にはディレクターに就任。2013年に姚仲涵と音響映像ユニット「HH」を結成。2017年には蛍光灯を用いたテクノ・アルバム『remotion』をリリースし、同年、陳品辰と共にTouchDesignerの中国語コミュニティを立ち上げた。2018年には「噪流（Fluid Noise）」を引き継ぎ、次世代のクリエイターを育成するプラットフォームへと転換させた。2024年11月12日、43歳の若さで逝去。彼が遺したのは個人の作品リストではなく、台湾における音響映像芸術の基盤そのものである。",
     "city": "台北"
   },
   {
@@ -13200,14 +13255,14 @@
     "city": "新北"
   },
   {
-    "title": "群島思考：台湾をマレー世界の地図に戻す",
+    "title": "群島思考：台湾をマレー世界の地図に位置づけ直す",
     "lat": 22.028771,
     "lng": 121.547614,
     "category": "culture",
     "region": "east",
     "link": "/ja/culture/archipelago-thinking",
     "lang": "ja",
-    "desc": "台湾は中華世界の辺境にある孤島だけではありません。マレー世界の北東端であり、オーストロネシア語族の原郷であり、太平洋への拡散の起点でもあります。地図を南へ 30 度回転させると、完全に成立していながら見落とされてきた、もう一つの座標系が見えてきます。",
+    "desc": "台湾の地図を南に30度回転させると、別の地図が見えてきます：台湾はマレー世界ヌサンタラの北東端、南島語族4億人の言語的故郷、太平洋への拡散の起点です。3500年前、花蓮豐田の玉玦がすでにフィリピン、ベトナム、タイの考古遺跡に出現しており；言語学者ブラストは南島語族の10大支系のうち9つが台湾にあると推定しており；蘭嶼のダワ語とバタン諸島のイバタン語は6割が通じ合います。この記事は、見落とされていたこの地図を補完します。",
     "city": "台東"
   },
   {
@@ -13321,14 +13376,14 @@
     "city": "桃園"
   },
   {
-    "title": "東港迎王平安祭典：水に下りない一隻の船が、いかに地域の記憶を運び去るか",
+    "title": "東港迎王平安祭典：水に浮かべない船が、どのように地域の記憶を運ぶのか",
     "lat": 22.68332,
     "lng": 120.489646,
     "category": "culture",
     "region": "south",
     "link": "/ja/culture/donggang-king-boat-festival",
     "lang": "ja",
-    "desc": "東港迎王平安祭典は単なる王船焼きの廟会ではなく、王船・轎班・遶境・王船法会・送王儀式を通じて、屏東の漁港集落の海洋記憶・信仰秩序・工芸技術・地域相互扶助を保存しています。本稿は王船・七角頭・三年一科・文化資産保存の観点から、この民俗がいかに現代に継承されているかを理解します。",
+    "desc": "3年に一度行われる「三年一科」。屏東県東港では、8天7夜にわたる儀式を通じて、天に代わって巡幸する王爺を迎え、最後には精巧に造られた王船を海辺で火に投じます。この国の重要な民俗行事は、単に王船を焼くだけではありません。前年から始まる造船、請王、巡行、王船法会から送王に至るまで、「七角頭」の轎班、造船師匠、そして各家庭の協力によって、一連の分業体制が支えられています。東港の人々は「どの科（祭典の回）」という言葉で結婚や出生を記録しており、この祭典が地域の共通カレンダーとなっていることがわかります。ここでは王船、七角頭、文化遺産保存を通じて、この民俗がいかにして現代へと継承されているかを理解します。",
     "city": "屏東"
   },
   {
@@ -13431,14 +13486,14 @@
     "city": "台東"
   },
   {
-    "title": "台湾先住民の織物文化：家族の記憶を身体に編み込む",
+    "title": "台湾先住民族の織物文化：家族の記憶を身に纏う",
     "lat": 24.748521,
     "lng": 121.748542,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/indigenous-weaving-taiwan",
     "lang": "ja",
-    "desc": "タイ雅族の苧麻、賽夏族の百年の衣装から卑南族の組紐技法まで、台湾先住民の織物が女性の生命、家族の系譜、集団的アイデンティティ、儀礼秩序、そして現代文化復興といかに結びついているかを考察し、博物館の所蔵品、部族の伝承、文化財制度が伝統技術を保存する上での責任と限界を検証します。",
+    "desc": "泰雅族（タイヤ族）の苧麻（ラミー）は、栽培、皮剥ぎ、糸紡ぎから染色に至るまで、あらゆる工程に時間と記憶を必要とします。苗栗県の賽夏族（サシャ族）の織り手たちは、パスタ・アオの大祭に向けて、博物館に収蔵されている約100年前の長衣を参考に、中断されていた技術を3年かけて学び直し、10着の衣装を製作しました。卑南族（ピナン族）は、夾織（きょうしょく）や菱形紋を用いて身分の秩序を表現しており、2024年には台東県の伝統工芸に登録されました。女性の生涯、gaga（掟）の規範から、博物館の収蔵品や部族内での伝承に至るまで、これらの布地がいかに保存され、誰がその伝承方法を決めるのかという問いは、今もなお繰り返されています。",
     "city": "宜蘭"
   },
   {
@@ -13640,14 +13695,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾キャッツアイ：一条の光は花蓮の鉱脈からどのように地域の記憶へたどり着いたか",
+    "title": "台湾キャッツアイ：一条の光がいかにして花蓮の鉱脈から地域の記憶へと刻まれたか",
     "lat": 23.994005,
     "lng": 121.59868,
     "category": "culture",
     "region": "east",
     "link": "/ja/culture/taiwan-cats-eye-nephrite",
     "lang": "ja",
-    "desc": "台湾キャッツアイとは、花蓮豊田の台湾閃玉のうちキャッツアイ効果を示す材料を指す。光の帯は平行な繊維と弧面研磨から生まれ、石綿鉱の採掘や運搬、家庭内加工、玉彫りの技、博物館の保存活動へとつながる。本稿は動く光から出発し、鉱物と光学効果の違いを見分けたうえで、鉱山がどう地域の記憶になったかへ立ち返る。",
+    "desc": "台湾キャッツアイとは、金緑色の猫目石（キャッツアイ）の別名ではなく、花蓮県豊田一帯で採掘される台湾閃玉に見られるキャッツアイ効果を持つ視覚的品種のことです。石の中に平行に並んだ繊維が、正しい方向に弧面研磨されることで初めて、光に合わせて動く一条の輝きが現れます。1930年代にアスベスト鉱山の傍らで廃石扱いされていた伴生玉から、1956年の再発見、1975年の採掘ピークを経て、鉱夫が石を背負って山を下り、家庭がそのまま工場となって玉を磨く音が響いた時代まで。一条の光の背後には、鉱山全体の労働と地域の記憶が詰まっています。",
     "city": "花蓮"
   },
   {
@@ -13717,14 +13772,14 @@
     "city": "嘉義"
   },
   {
-    "title": "台湾の独立系書店文化：一冊の本がいかにしてその土地のリビングルームになるのか",
+    "title": "台湾の独立系書店文化：一冊の本がいかにして地域の居間となるのか",
     "lat": 23.567196,
     "lng": 119.574084,
     "category": "culture",
     "region": "islands",
     "link": "/ja/culture/taiwan-independent-bookstores",
     "lang": "ja",
-    "desc": "重慶南路、温羅汀（ウェン・ルオ・ティン）、唐山書店の歴史から、関山、坪林、長濱、澎湖のマイクロ書店まで。割引競争、デジタル読書、家賃負担の中で、台湾の独立系書店がいかに選書、地域の記憶、移民の読書、ジェンダー、原住民族文化、コミュニティの関係を公共空間へと再編しているかを紐解き、補助金、物流、労働、地方創生の真のコストを検証します。",
+    "desc": "1912年の台中瑞成書局や蔣渭水の文化書局から、1982年に開店した唐山書店と温羅汀の路地裏に至るまで、台湾の書店は啓蒙や社会運動の空間から、割引競争、家賃、デジタル読書によって圧迫される小売業へと変遷してきました。チェーン店やオンライン販売が価格を書き換える中、関山、坪林、長濱、澎湖のマイクロ書店は、選書、講座、カフェ、そして地域調査を通じて生き残りを図っています。ここでは、書店がいかにして地域の居間（リビングルーム）となっていくのかを追跡し、補助金、物流、労働の背後にある真のコストを検証します。",
     "city": "澎湖"
   },
   {
@@ -13882,25 +13937,25 @@
     "city": "雲林"
   },
   {
-    "title": "台湾 VTuber：V皮の先に、仮想アイドルが現実に進出する理由とは",
+    "title": "台湾VTuber：Vモデルの枠を超え、誰がバーチャルアイドルを現実に連れてくるのか？",
     "lat": 22.632282,
     "lng": 120.303256,
     "category": "culture",
     "region": "south",
     "link": "/ja/culture/taiwan-vtuber",
     "lang": "ja",
-    "desc": "2017年Yahoo TVが虎妮を披露して以来、2025年までに3,000人を超えるVTuberがデビュー。高雄林小姐が顔出しせずに政治・時事のライブ配信を行う一方、南一書局や公視が教育や公共コンテンツにキャラクターを導入。一方、本土クリエーターは日本の成熟した産業チェーンと台湾視聴者のインタラクション習慣の間で道を探っている。",
+    "desc": "2017年にYahoo TVが「虎妮（Huni）」をリリースしました。4人組のチームが声優、技術、コミュニティ、企画を担当し、週に2〜3回のライブ配信を行いました。その8年後、2025年6月28日に新北Zeppで開催された「NEXUS 虚実の側」では、6人の演者がLEDウォールの背後に隠れ、光学式モーションキャプチャを用いて3Dライブを完遂し、1,500人以上の観客を動員しました。台湾では累計3,000人以上のVTuberがデビューしており、IP保護、教科書のキャラクター、公共メディアの金V賞といった独自の展開も見られます。しかし、基本的なVモデルの制作費はNT$1万からNT$8万かかり、収益はアルゴリズムによって変動するため、3,000人のデビューが3,000の安定した職業を意味するわけではありません。",
     "city": "高雄"
   },
   {
-    "title": "台湾人の子供時代の英語名：メアリー、ケビンと塾の先生の命名権",
+    "title": "台湾人の子供の頃の英語名：メアリー、ケビンと学習塾の先生の命名権",
     "lat": 25.029998,
     "lng": 121.562746,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/taiwanese-childhood-english-names",
     "lang": "ja",
-    "desc": "塾でページをめくるところからパスポートのローマ字表記、スターバックスのカウンターまで、その名前は決してあなたが選んだものではありません。1983年の何嘉仁、1987年のセサミストリート英語の「NO CHINESE, ENGLISH PLEASE」から2024年の立法院法改正で単独民族名の記載が認められるまでの命名の歴史が、あの30秒の沈黙に問題を還元します。",
+    "desc": "開講初日、英語の先生が名簿を見て、張三をジョン、阿桃をメアリーと名付けたが、誰も手を挙げて「すでに英語名を持っている」とは言わなかった。1983年、何嘉仁が最初の分校を開き、キディキャッスル、キリン英語、セサミストリート英語が相次いで設立された。研究によると、台湾の若者の大多数の最初の英語名は最初の英語の先生から来ており、70.6%が米国SSAトップ1000の伝統的な名前に含まれる。パスポートのローマ字表記3方式や空港税関での尋問から、2024年の『姓名条例』改正で原住民が単独で族名を名乗れるようになるまで、割り当てられる命名行為は決して廃止されず、ただ名付ける人が変わっただけだ。",
     "city": "台北"
   },
   {
@@ -13937,14 +13992,14 @@
     "city": "台南"
   },
   {
-    "title": "台湾感性：わたしたちは韓国人が先に「いいね」を押すまで、自分たちの古い家が美しいと言えないのか？",
+    "title": "台湾の感性：韓国人に「いいね」をされて初めて、自分の古い家が美しいと言えるのでしょうか？",
     "lat": 25.02909,
     "lng": 121.558567,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/taiwanese-sensibility",
     "lang": "ja",
-    "desc": "2008年、台南の人々が「老屋欣力」を発起し、自分たちの古い家を改めて見直し始めたのは、韓国人が「대만감성（台湾感性）」で台湾の街並みを熱狂的に撮影し始める11年も前のことだった。しかし、この潮流が2024年にK-popのカメラによって爆発的に広がると、わたしたちは観光署や文化部の「文化輸出」という枠組みで語り続け、まるであの最初のまなざしが、韓国人に「いいね」を押してもらって初めて成立するかのように振る舞った。",
+    "desc": "韓国の若者が「대만감성（台湾感性）」と呼ぶものは、鉄窓花（アイアンワーク）、モザイクタイル、バイクで埋め尽くされた路地といった、台湾人が古臭いとして壊したいと思っているものです。しかし、台南の人々は2008年にはすでに「老屋欣力」として自らの古い家を見つめ直し、老屋顏は2013年にはすでに千枚以上の鉄窓花の写真を撮影していました。これらはすべて、2019年頃に韓国で現れたこの言葉よりもずっと前のことです。韓国語の「감성（感性）」とは心を動かされる能力を指し、主語はその感情を持つ人です。台湾に心を動かされた人は、なぜ必ず先に韓国人でなければならないのでしょうか？",
     "city": "台北"
   },
   {
@@ -14498,14 +14553,14 @@
     "city": "高雄"
   },
   {
-    "title": "統一発票：1951年、全国民を税務調査員に変えたあの一枚の紙",
+    "title": "領収書：1951年に国民を税務調査員に変えた一枚の紙",
     "lat": 25.032881,
     "lng": 121.557099,
     "category": "economy",
     "region": "north",
     "link": "/ja/economy/taiwan-uniform-invoice",
     "lang": "ja",
-    "desc": "1951年、38歳の財政庁長任顕群が抽選番号を領収書に刷り込み、消費者の欲望で店の納税を監視させた結果、税収は1年で75%急増。70年以上を経た今も発明者や当時の威権体制より長く生き延びるこの仕組みは、2024年のプログラム騒動で初めて信頼性を問われた。",
+    "desc": "二ヶ月に一度抽選が行われ、下三桁が一致すれば200元を受け取れるこの紙は、領収書であり、宝くじでもあり、国家への報告書でもあります。1950年末、財政庁長の任顕群が二つの策を立案し、1951年の元旦に施行されました。これにより消費者は当選確認のために店から領収書を求めるようになり、一年間で営業税収を75%も押し上げました。1986年に営業税が付加価値税へと変わると、企業間の取引チェーンを照合するための証憑としての役割も担うようになりました。設計者は1955年に「匪を知りて報じず」の罪で投獄されましたが、2019年になってようやく判決が取り消されました。制度は75年間途切れることなく続いてきましたが、2024年にはポイント集めによる抽選において、重み付けによって当選率を操作していたことが発覚しました。",
     "city": "台北"
   },
   {
@@ -14740,14 +14795,14 @@
     "city": "花蓮"
   },
   {
-    "title": "ダンタンハンバーガー：一皿の麺線羹と、北へ進まないファストフードブランド",
+    "title": "タンタンバーガー：一杯の麺線羹と、北上することのないファストフードブランド",
     "lat": 22.634987,
     "lng": 120.297567,
     "category": "food",
     "region": "south",
     "link": "/ja/food/dandan-hamburger",
     "lang": "ja",
-    "desc": "1984年に高雄市前金区七賢店で創業したダンタンハンバーガーは、ハンバーガー、フライドチキン、ポテトフライ、麺線羹を一つのメニューに収めています。このブランドは長らく高雄、台南、屏東に集中しており、南部限定という店舗分布が読者の理解の仕方となっています。公開情報では創業地とメニューは説明できますが、北へ進まない理由については単一の公式な答えはありません。",
+    "desc": "1984年、タンタンバーガーは高雄市前金区七賢二路に第一号店をオープンしました。同年、マクドナルドが台湾に進出しています。40年間にわたり、そのメニューにはハンバーガー、フライドチキン、フライドポテトと同時に、麺線羹（ミェンシエンゲン）、肉粥、米糕（ミーガオ）が並んでいます。店舗は長らく高雄、台南、屏東に集中しています。2008年には38店舗、2019年初には43店舗と、店舗数はそれぞれの時期に記録されていますが、「なぜ北上しないのか」については、今も公式な答えはありません。ここでは確認可能な住所、メニュー、年次を明記し、見つからない答えについてはそのままにしておきます。",
     "city": "高雄"
   },
   {
@@ -14905,14 +14960,14 @@
     "city": "台中"
   },
   {
-    "title": "マクドナルド：台北駅前に現れた台湾発のハンバーガー店、本家と出会うまで6年を要した経緯",
+    "title": "マクドナル（麥當樂）：台北駅前に先に現れた台湾のハンバーガー店、6年後に本家と出会う",
     "lat": 25.038939,
     "lng": 121.564934,
     "category": "food",
     "region": "north",
     "link": "/ja/food/mai-dang-le-burger",
     "lang": "ja",
-    "desc": "1978年に台北駅前で開店した「マクダンラー」は、かつて台湾初のハンバーガー専門店と呼ばれていました。これはアメリカのマクドナルドではなく、台湾が独自に研究し、西洋のファストフードの手順を模倣した初期のブランドです。2階建ての簡易食堂から見られるこの店は、1980年代における台湾の都市生活、外食文化、そしてブランド主権の交錯点を示しています。",
+    "desc": "1978年7月8日、台北駅前、ヒルトンホテルの向かいに「マクドナル（麥當樂）」というアメリカンスタイルのファストフード店がオープンしました。ハンバーガー、フライドポテト、ミルクシェイクを提供し、2階には座席があり、10数分でランチを済ませたい人向けのお店でした。これはアメリカのマクドナルドではなく、繊維業者である陳進丁氏が5ヶ月かけて研究し、地元スタッフによって運営された先駆的な実験店舗でした。6年後に本家が進出したことで、次第に閉店へと向かいました。この消え去った店から、1980年代の台湾における都市生活とブランド主権がいかに交差していたかを見ることができます。",
     "city": "台北"
   },
   {
@@ -15147,14 +15202,14 @@
     "city": "高雄"
   },
   {
-    "title": "台湾の朝食文化：2万軒の店が同じ朝食を売っている、誰もそれを所有していない",
+    "title": "台湾の朝食文化：2万軒の店が同じ朝食を売っているが、誰もその持ち主を知らない",
     "lat": 25.034654,
     "lng": 121.568705,
     "category": "food",
     "region": "north",
     "link": "/ja/food/taiwan-breakfast-culture",
     "lang": "ja",
-    "desc": "1955年、永和の中正橋のたもとに並んで3軒の豆乳店があり、「永和豆乳」という看板を掲げていた店は残っていない。70年後、濃縮豆乳と工場製のクレープが開店の敷居を下げ、行政裁判所が「美X美」を弱い商標と判定し、一本の通りに美又美、弘爺、早安美芝城が生えた。この食事は調理方法を守れず、名前を守れず、焼き台の前の身体を守れず、だからそれは2万軒の店が共有する夜明けになった。",
+    "desc": "1955年頃、永和の中正橋付近には3軒の豆乳店が並んでいました。「永和豆漿」という看板を掲げていた店は後に閉店し、生き残った「東海豆漿」は「世界豆漿大王」と改名。1975年には台湾で初めて24時間営業の豆乳店を開拓しました。1981年に林坤炎が「美而美」を開店しましたが、商標登録を行わなかったため、行政裁判所によって「美X美」という形式は識別力の弱い商標と定義されました。その結果、一つの看板が街中に溢れる「美又美」、「弘爺」、「早安美芝城」へと分裂していきました。2025年、台湾の朝食店は2万軒を超え、ほぼ共通のメニューを販売していますが、その料理の作り手が誰であるかを語る人は誰もいません。",
     "city": "台北"
   },
   {
@@ -15213,14 +15268,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾のミシュラン：星光の下での代償と再定義",
+    "title": "台湾ミシュラン：星の輝きがもたらす代償と再定義",
     "lat": 25.031566,
     "lng": 121.56964,
     "category": "food",
     "region": "north",
     "link": "/ja/food/taiwan-michelin-fine-dining",
     "lang": "ja",
-    "desc": "2018年にミシュランが台湾に上陸した際、それは国際的な認証という名目の栄誉でしたが、実際には飲食業界の生存規則を再編しました。「ほぼ合格」だったレストランこそが最大の被害者となりました。",
+    "desc": "2018年に初版が発行された『ミシュランガイド台北』は、110軒のレストランを掲載し、そのうち20軒が星を獲得しました。2021年にはサステナビリティを評価する「グリーンスター」が台湾に導入され、2025年の第8回では、台北市から7つの県・市へと対象が拡大し、419軒が選出されました。真の変化は、星を獲得したレストランの業績ではなく、「あと一歩で選ばれそうだった」レストランたちが、星を追い求めるコストを負担しながらも、それに見合う客数を確保できず、むしろこのゲームに参加しないレストランよりも苦境に立たされているという点にあります。これは、台湾の飲食業界における新たな格付けを巡る物語です。",
     "city": "台北"
   },
   {
@@ -15242,7 +15297,7 @@
     "region": "central",
     "link": "/ja/food/taiwan-pastry-culture",
     "lang": "ja",
-    "desc": "1877年、鹿港（ろこう）玉珍齋（ぎょくちんさい）の鳳眼糕（ほうがんこう）から、販売開始30秒で完売する陳耀訓（チェン・ヤオシュン）の紅土蛋黄酥（こうど・たんゆーす）まで。日本統治時代の「一福堂（いっぷくどう）」によるパイナップルケーキ革命や、豊原（ほうげん）宝泉（ほうせん）の実験的な卵黄酥、八卦山（はっかさん）麓での270ヘクタールに及ぶ契約栽培、そして伝統的な漢餅（かんぺい）と世界一のパン職人が同じ中秋節の食卓を囲む、台湾菓子150年の物語。",
+    "desc": "1877年、鹿港の玉珍齋が清朝光緒年間に開店して以来、鳳眼糕のレシピは五代にわたって148年間受け継がれてきました。神岡の阿明師が麦芽餅を改良して太陽餅を生み出し、日治時代の一福堂のパイナップル大餅が小ぶりな形へと変化したこと、さらには豊原の宝泉が蛋黄酥を発明し、微熱山丘が土産パイナップルを用いて270ヘクタールの契約栽培を促進したことなど、その歴史は多岐にわたります。油皮で油酥を包む千層の技術は、1日40万個を売り上げる流心酥や漢餅（Gelato）、そして世界的なパンのチャンピオンが販売開始から30秒足らずで完売させる紅土蛋黄酥を支えてきました。150年の間に数え切れないほどの変化がありましたが、餡の層の重なりは今も変わらず受け継がれています。",
     "city": "彰化"
   },
   {
@@ -15257,14 +15312,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾の食文化",
+    "title": "台湾の米食文化",
     "lat": 24.801811,
     "lng": 120.963705,
     "category": "food",
     "region": "north",
     "link": "/ja/food/taiwan-rice-cuisine-culture",
     "lang": "ja",
-    "desc": "年間消費量85kgから42kgへ：米を主食とする島国が迎えた食の革命と伝統の堅持",
+    "desc": "台湾人の年間平均米消費量は、1985年の85kgから2024年には42.1kgへと減少しており、2022年には肉類の消費量が初めて穀類を上回りました。日治時代の蓬莱米や新竹の九降風が吹く場所で作られる米粉から、端午節における南北の粽（ちまき）論争や節慶の粿（クォイ）に至るまで、かつて米飯は「正餐」そのものの定義でした。外食やデリバリープラットフォームの普及、食の欧米化が進む中で、米粉を使った製菓、ローカルブランド、そして食農教育が、この稲作の島国に囲卓を囲む儀式感を取り戻そうとしています。",
     "city": "新竹"
   },
   {
@@ -15433,14 +15488,14 @@
     "city": "新北"
   },
   {
-    "title": "艋舺：清朝統治下の台北で最もにぎわった場所、いまは台北で平均年齢が最も高い区",
+    "title": "艋舺：清領時代の台北で最も賑わった場所、現在は台北で平均年齢が最も高い区",
     "lat": 25.032324,
     "lng": 121.559162,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/bangka",
     "lang": "ja",
-    "desc": "艋舺龍山寺は、1738 年に泉州三邑出身者が資金を出し合って建立してから 2026 年で 288 年となり、清朝の台北府より 137 年早く存在していました。1853 年の頂下郊拼という械闘は同安人を大稲埕へ押し出し、北台湾の 2 世紀にわたる分岐を植え付けました。日本統治時代後に萬華へ改称され、1990 年に区が設置され、2010 年に鈕承澤が映画『艋舺』を撮りました。高齢化指数は現在 320.78% で市内最高です。この台北最古の街では、朝 6 時、廟埕の最初の線香がいまも燃えています。",
+    "desc": "艋舺はケタガラン語で「丸木舟」を意味する音訳です。1738年、泉州三邑の人々が共同出資で龍山寺を建立しました。これは清廷が台北府を設置するより137年早いことでした。1853年、頂下郊拼という大規模な械闘が起こり、敗れた同安人を大稻埕へと追いやり、北台湾における二世紀にわたる分岐の種を蒔きました。日本統治時代の1920年、萬華と改名され、1990年に万華区が設置されました。2010年には鈕承澤監督が映画『艋舺』を撮影し、現在では高齢化指数320.78%で市内最高となっていますが、しかし、午前6時の廟前広場で最初の線香が今も燃え続けています。この台北最古の街は、すでに288年の歳月を刻んでいます。",
     "city": "台北"
   },
   {
@@ -15587,14 +15642,14 @@
     "city": "宜蘭"
   },
   {
-    "title": "牯嶺街：日本人が残した本の街、楊徳昌の少年、国府の宮殿",
+    "title": "牯嶺街：日本人が残した本屋街、エドワード・ヤンが描いた少年時代、国民政府の宮殿",
     "lat": 25.026274,
     "lng": 121.571065,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/guling-street",
     "lang": "ja",
-    "desc": "牯嶺街は台北の一本の長さ1.2キロメートルの通りで、1922年には佐久間町と呼ばれ、1947年に江西省廬山の牯嶺にちなんで改名されました。戦後、日本人が残した本が路傍に並べられ、台湾初の古書街となり、最盛期には200軒以上の書店がありました。1961年、16歳の茅武がこの通りで15歳の劉敏を刺殺し、楊徳昌が映画化しました。書店は移転しましたが、宮殿風の歴史博物館と1921年の蓮池は今も残っています。",
+    "desc": "台北にある全長1.2キロメートルの通りです。1922年の町名改正時には佐久間町と呼ばれていましたが、1947年に江西省廬山の「牯嶺」にちなんで現在の名になりました。1945年に日本人が引き揚げた際、持ち帰れなかった本が街角で安価に売られ、同年オープンした松林書局とともに、ここは台湾初の古書店街となり、全盛期には200軒以上が集まりました。1961年には16歳の茅武が街で15歳の劉敏を刺殺する事件が発生し、30年後にエドワード・ヤンによって237分の映画へと昇華されました。古書店は1974年から光華商場へと移りましたが、宮殿のような博物館群と1921年に造られた蓮池は今もその場所に残っています。",
     "city": "台北"
   },
   {
@@ -15675,14 +15730,14 @@
     "city": "新北"
   },
   {
-    "title": "九份：鉱山の終焉後、映画が山城に新たな名前を与えた経緯",
+    "title": "九份：鉱山が消えた後、映画が山の街を再命名する",
     "lat": 25.101768,
     "lng": 121.840551,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/jiufen",
     "lang": "ja",
-    "desc": "樟脳を煮る村から金鉱の集落へと変貌した九份は、鉱業の衰退を経て、映画や茶楼、文化保存活動によって再構築されました。本稿では、地名、産業、劇場、観光を一つの時系列に沿って整理いたします。",
+    "desc": "地名は九十の樟脳窯を十口ずつ「一份」としたことに由来するとされ、1890年頃に金脈が発見されると山腹に一時三、四千戸の淘金人口が集中、1971年に正式に採掘停止。1931年完成、543名収容の昇平戯院は鉱業衰退とテレビ・ビデオの台頭で閉館、2010年に記念性建築に指定。1989年『悲情城市』が階段・霧・茶樓をスクリーンに映し、『神隠しの少女』取材説もジブリと宮崎駿が否定、観光ナラティブと採掘の時間は今なお分けて整理する必要がある。",
     "city": "新北"
   },
   {
@@ -15873,14 +15928,14 @@
     "city": "台北"
   },
   {
-    "title": "三鶯線：14.29キロの通勤ショートカットと高架下で続く都市協商",
+    "title": "三鶯線：14.29kmの通勤ショートカット、そして高架下で続く都市との交渉",
     "lat": 25.007852,
     "lng": 121.466433,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/sanying-line",
     "lang": "ja",
-    "desc": "2023年12月24日未明、三峽介壽路で最終的なU型梁の吊り上げが完了。2026年6月30日、三鶯線がついに旅客を乗せて運行を開始します。この14.29キロの高架ショートカットは、三鶯と双北（シンペイ・ベイバイ）中心部の距離を縮めましたが、安全試験、騒音、乗り換え、都市再生の約束も日常に持ち込みました。",
+    "desc": "2026年6月30日に正式開業する三鶯線は、全長14.29km、12駅を備え、土城の頂埔から三峽を経て鶯歌までを結び、板南線や台湾鉄路への乗り換えを可能にします。2両編成の列車定員は330人で、バスによる接続や早朝・深夜の時間帯は既存路線が補完します。沿線の騒音問題、麦仔園の土地取得と住民の居住権の問題も、列車の運行とともに日常へと溶け込んでいきます。この記事では、乗り換え、輸送能力、そして土地ガバナンスの観点から、一つのMRTがいかにして都市に真に活用されていくのかを記録します。",
     "city": "新北"
   },
   {
@@ -16049,14 +16104,14 @@
     "city": "台東"
   },
   {
-    "title": "台湾鉄道地下化：線路を地下に送った後、地上での勘定が始まる",
+    "title": "台湾鉄道地下化：線路が地下に潜った後、地上での清算が始まるばかり",
     "lat": 25.039151,
     "lng": 121.568073,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/taiwan-rail-undergrounding",
     "lang": "ja",
-    "desc": "台北は4つの事業に分け20年以上かけて市街地鉄道を地下化し、高雄は12年・約1000億円で一括施工、台南は2026年10月に開業。高雄開業初日の始発列車が34分遅延したことから、台北駅隣の「台北双星」が30年以上経ってから着工するまで、3都市の公式資料と報道から、線路を地下に送った後に地上に残された課題を読み解く。",
+    "desc": "2018年10月14日早朝、高雄鉄道地下化開業の初の下り列車が34分遅延した。全長15.37キロメートル、総事業費ほぼNT$1,000億、工期12年のこの工事は、開業をまた別のリストの出発点に変えた。台北は4つの事業、20年以上をかけて市街地鉄道を地下に導き、台南は1991年の計画から2026年開業までかかり、沿線には今も住宅ローンを抱える人がいる。線路を地下に潜らせることは鉄道が都市を切り裂く問題を解決するが、空いた地上を何に変えるかは、もっと長く待たねばならないもう一つの清算だ。",
     "city": "台北"
   },
   {
@@ -16192,14 +16247,14 @@
     "city": "台北"
   },
   {
-    "title": "縦貫鉄道：1908 年、1 本線が島をつなぎ、植民地の速度を刻んだ",
+    "title": "縦貫線：1908年に一本の路線が島を縫い合わせ、植民地化の速度を刻み込んだ",
     "lat": 24.149263,
     "lng": 120.675476,
     "category": "geography",
     "region": "central",
     "link": "/ja/geography/western-trunk-railway",
     "lang": "ja",
-    "desc": "1887 年、劉銘傳が台北から北へ初線を敷設。1908 年の縦貫線が基隆・台中・打狗を結び、米・糖を港へ運んだ。鉄道がもたらした速度は、誰にでも平等に与えられるものではなかった。",
+    "desc": "1891年に完成した台北から基隆までの約28kmの鉄道は、劉銘伝が残した短距離路線の起点に過ぎませんでした。基隆から打狗（高雄）までを結び、南北の幹線としたのは、1899年以降に植民地政府が公債と鉄道部を通じて推進した国家プロジェクトです。1908年に全線が開通し、南北間の移動時間は約14時間に短縮され、米、砂糖、木材がより迅速に港へと運ばれるようになりました。研究によれば、鉄道が接続された都市の灌漑農地の収入は平均して約6万日本円増加しました。この路線は同時に、帝国の支配、地域の機会、そして社会格差を拡大させました。速度という恩恵は、決してすべての人に平等に分配されたわけではありません。",
     "city": "台中"
   },
   {
@@ -16610,14 +16665,14 @@
     "city": "屏東"
   },
   {
-    "title": "国家人権博物館：涙の碑に書かれなかった名前",
+    "title": "国家人権博物館：涙の碑に刻まれなかった名前",
     "lat": 25.040855,
     "lng": 121.523867,
     "category": "history",
     "region": "north",
     "link": "/ja/history/national-human-rights-museum",
     "lang": "ja",
-    "desc": "1999年の国際人権デー、李登輝は緑島で「涙の碑」を自ら除幕しました。柏楊は28字で、すべての母親が長い夜に流した涙を書き尽くしましたが、加害者の名前は一人も書きませんでした。6年の準備、2018年の看板除幕、2025年の予算凍結。国家が自ら建て、自らが行ったことを記念する博物館です。しかし解厳から39年、一人の加害者も司法裁判を受けていません。",
+    "desc": "2018年5月17日、88歳の政治的受難者である蔡焜霖氏は、緑島での除幕式において、いつの日か友を殺した者が誰であるかを知りたいと語りました。国家が自らの行いを記念するために建設したこの博物館は、16年の準備期間を経て、3人の総理を経て設立されました。景美と緑島の2つの白色テロ記念園区を管轄し、9,915件の裁判を受けた人々の移行期正義に関するデータベースを構築しています。戒厳令解除から39年が経過しましたが、加害者が司法審判を受けたことは一度もありません。2025年1月、立法院の藍白（国民党・民進党以外の勢力）多数派によって業務費の3割が凍結されましたが、107日後に全額が解凍され、中央各省庁における初の事例となりました。",
     "city": "台北"
   },
   {
@@ -17303,14 +17358,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾のバスシステム：新竹客運が走り去ったあと、ハンドルを持たない人々を誰が受け止めるのか",
+    "title": "台湾のバスシステム：新竹客運が撤退した後、ハンドルを握れない人々は誰が支えるのか",
     "lat": 25.032606,
     "lng": 121.563293,
     "category": "lifestyle",
     "region": "north",
     "link": "/ja/lifestyle/taiwan-bus-system",
     "lang": "ja",
-    "desc": "2024 年 9 月 15 日の朝、銅鑼駅では、幼稚園児から 90 歳の高齢者まで 30 人以上が、新竹客運 5658 の最終便に乗りました。台北で 1977 年に最初の共同運行路線が始まってから、地方部では 1 日 2 便だけになり、運転手の平均年齢は 51 歳となり、TPASS 月票で花蓮の乗車数が 7 割近く急増するまで、バスが運び続けてきたのはいつも選択肢のない人々でした。通学する少年、車を運転しない高齢者、車のない家庭です。そしてその足元から、バス路線は一本ずつ引き抜かれようとしています。",
+    "desc": "2024年9月15日の朝、苗栗銅鑼駅前では、幼稚園児から90歳の高齢者まで30人以上の人々が、新竹客運5658系統の最終便を見送るために拍手を送りました。バスに乗っているのは、自らハンドルを握ることができない人々です。車を持たない世帯の外出の53.3%が公共交通機関に頼っているのに対し、車を持つ世帯ではわずか13.7%にとどまります。しかし、このシステムは最も必要とされている場所から停止しつつあります。高速バスの運転手は6年間で3分の1減少し、平均年齢は51歳となりました。大型バスが撤退した後、「幸福小黄」が苗栗の12路線を引き継ぎ、偏遠地域の公共交通カバー率は94%まで回復しました。",
     "city": "台北"
   },
   {
@@ -17336,14 +17391,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾の医療と国民健康保険：99.6%のカバー率を12.61%の看護師離職率が支える世界一の制度",
+    "title": "台湾の医療と全民健康保険：99.6% が 12.61% の上に立つ世界一",
     "lat": 23.4792,
     "lng": 120.449928,
     "category": "lifestyle",
     "region": "south",
     "link": "/ja/lifestyle/taiwan-healthcare-and-national-health-insurance",
     "lang": "ja",
-    "desc": "1995年3月1日に開始された健康保険証は、準備不足で急遽導入されたものでした。それから30年、2,300万人の受診権利は、5.17%の保険料率、12.61%の看護師離職率、そして99.6%という高いカバー率の上に成り立っています。本記事では、ICカードや総額予算制度、点数制度から、113年度（2024年度）の管理指標である「救急外来での24時間以上の待機率 3.68%」「末期がんの緩和ケア率 約60%」「急性期病床の平均入院日数 7.3日」「地域病院以上の一次診療率 18.37%」までを詳しく解説します。さらに、10項目の進歩と8項目の後退を含む年度総評を通じ、23の数字を用いて現在の制度がどのような状況にあるかを検証します。",
+    "desc": "1995年3月1日真夜中に開始された全民健康保険。初代中央健保局総経理の葉金川氏は「準備期間は実質3日しかなかった」と述懐する：2000万枚以上の健保カードは開設後1か月でようやく作成が完了し、当日国民は身分証を持って診察室に入った。30年後、カバー率99.6%の単一保険者制度は3つのポイントで支えられている：2度現れた5.17%の保険料率、10年で新高の12.61%の看護師離職率、そして30年間誰も手を付けなかった「世帯総所得」。本稿では総額・点数から健保会の23項目の監理指標まで分解し、世界一の下でこの制度が今どこに立っているかを検証する。",
     "city": "嘉義"
   },
   {
@@ -17391,14 +17446,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾の列待ち：求められる秩序から、互いに守る公平へ",
+    "title": "台湾の行列：求められた秩序から、互いに守る公平性へ",
     "lat": 25.028105,
     "lng": 121.559799,
     "category": "lifestyle",
     "region": "north",
     "link": "/ja/lifestyle/taiwan-queuing-culture",
     "lang": "ja",
-    "desc": "1979年、台北市が列待ちを都市統治に取り入れました。MRTのホーム、レストランの呼び出し機、人気の屋台前の行列が、この身体的規律を日常サービスの公平な言語へと変えていきました。列待ちは一見時間の無駄に見えますが、見知らぬ人々が目に見えるルールを共有できるようにします。",
+    "desc": "1979年1月、当時の台北市長であった李登輝氏は「行列運動」の構想を掲げ、先着順と文明的な素養を都市統治に取り入れました。1996年のMRT木柵線の開通後は、ホームの標識や「降りてから乗る」というルールがこの身体的規律を日常の通勤動作へと変え、呼び出し機によって身体の列は追跡可能な番号へと変わりました。レストランの待ち行列から投票所の廊下、通信ショップでの契約変更のための長い列に至るまで、行列は一見時間の浪費のように見えますが、見えないルールを共有する見知らぬ人同士の場でもあります。それはかつて政府が国民に教えたことでしたが、今では制度が公平であるかを国民が測る尺度となっています。",
     "city": "台北"
   },
   {
@@ -17446,14 +17501,14 @@
     "city": "台北"
   },
   {
-    "title": "小緑人：倒数計時から交通信号の境界へ",
+    "title": "小さな緑の人：カウントダウンから交通信号の境界へ",
     "lat": 25.025341,
     "lng": 121.558924,
     "category": "lifestyle",
     "region": "north",
     "link": "/ja/lifestyle/taiwan-walking-green-man",
     "lang": "ja",
-    "desc": "小緑人が登場する前、歩行者が読み取っていたのは静止した赤・緑の人形だった。台北がそれを倒数アニメーションに変えたことで、それは地域の創意、都市伝説、交通安全議論の担い手となった。",
+    "desc": "1998年、台北はカウントダウンと人型アニメーションを歩行者信号に導入し、本来静止していた緑の人影が通行時間に合わせて歩調を変えるようになった。カウントダウンが10秒未満になると、小さな緑の人は歩調を速める。この人型信号は1961年、東ドイツのカール・ペグラウの設計に由来する。台北のアニメーション版は抽象的なカウントダウンを可視化し、工学的革新から集団的記憶へと浸透し、地方変種や都市伝説、安全性をめぐる議論を呼び起こし、2026年に早歩きアニメーションが正式に廃止されるまで続いた。",
     "city": "台北"
   },
   {
@@ -17666,14 +17721,14 @@
     "city": "台北"
   },
   {
-    "title": "蘇打綠：彼らが自分の名前でも訴訟を戦うまで20年かかった理由",
+    "title": "ソーダグリーン：自分たちの名前で裁判をすることになるとは、20年経って初めて知った",
     "lat": 25.026109,
     "lng": 121.565179,
     "category": "music",
     "region": "north",
     "link": "/ja/music/sodagreen",
     "lang": "ja",
-    "desc": "2001年に政大金旋賞のステージで4人の学生が結成、2003年に貢寮海祭で林暐哲に発掘され、韋瓦第第四部曲を歌い尽くして北京やベルリンを巡り、2019年に被告となり、2023年に小巨蛋で自らの名前を取り戻した——蘇打綠は20年の歳月をかけて学んだ。台湾のインディーバンドがデビューする際、まず団名を登録することの重要性である。",
+    "desc": "2001年、政大金旋奨の舞台で4人の学生が一曲「窺」でバンド部門の最優秀人気賞を獲得。2003年、貢寮海祭でプロデューサーの林暐哲（リン・ウェイチョー）が熱気あふれるロックの小舞台で聴き終え、「このグループだ」と言っただけだった。以降、「ヴィヴァルディ計画」四部作は台東、ロンドン、北京、ベルリンを巡り、『冬 未了』が一気に5つの金曲奨を受賞。2019年からはバンド名の商標を巡って法廷で争うことになり、6人は名前を分解して「オーデンシ」として音楽活動を続けた。2022年、林暐哲が「もう手放す時だ」と発表し、2023年、台北アリーナ（小巨蛋）の2万観客の前で、吳青峰（ウー・チンフォン）が再び「私たちはソーダグリーンです」と叫んだ。",
     "city": "台北"
   },
   {
@@ -17688,14 +17743,14 @@
     "city": "台南"
   },
   {
-    "title": "サンセット・ローラーコースター：一枚のPhoto Booth背景写真からCoachellaへ、台北の夕陽を英語で歌った14年",
+    "title": "Sunset Rollercoaster：Photo Boothの背景写真一枚からコーチェラへ、全編英語で台北の夕陽を歌い続けた14年",
     "lat": 25.03824,
     "lng": 121.559332,
     "category": "music",
     "region": "north",
     "link": "/ja/music/sunset-rollercoaster",
     "lang": "ja",
-    "desc": "2010年、19歳の学生がMacのPhoto Boothで「Sunset Rollercoaster」のプリセットをMySpaceのプロフィール画像に選んだ。14年後、このバンドはコーチェラ・フェスティバルが創設されて20年以上で初めて大舞台に招待された台湾のバンドとなった。全英語、亜熱帯シティ・ポップ、音楽産業の体制に頼らず、彼らは一枚の何気なく撮ったローラーコースターのシルエットで、台湾が世界に最も聴かれる形を実現した。",
+    "desc": "19歳の学生がMacのPhoto Boothで何気なく「Sunset Rollercoaster」のデフォルト背景をMySpaceのプロフィール画像に選んだのは、2010年の台北だった。バンドは2011年に1stアルバムをリリースした直後に解散し、2015年にボーカルが1300度の近視で徴兵免除となったことをきっかけに再結成。「My Jinji」がSpotifyで1億回再生を突破。14年後、業界の体制に頼らず、全編英語で亜熱帯の台北を歌うこのインディーズバンドがコーチェラ・フェスティバルのステージに立ち、20年以上ぶりに招待された台湾のバンドとなった。韓国のHyukohとのコラボレーション作『AAA』は第36回金曲賞で9部門にノミネートされ、3冠を獲得した。",
     "city": "台北"
   },
   {
@@ -17732,14 +17787,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾楽器製造業：世界の楽音の中を歩んできた台湾の手",
+    "title": "台湾楽器製造業：世界の楽音を歩んできた台湾の手",
     "lat": 22.624364,
     "lng": 120.293759,
     "category": "music",
     "region": "south",
     "link": "/ja/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories",
     "lang": "ja",
-    "desc": "1940年代末、后里の表装師張連昌が火事現場で焦げた日本製サックスを分解し、台湾初の銅管を溶接した。その後、校内吹奏楽部のJupiter、楠梓ラインの400万本のギター、小樽の店で鳴り響く霧峰の音櫛（オルゴールの櫛歯）など、すべてがかつて台湾人の手を経たものだ。この「音を奏でるサプライチェーンの記憶」は、争う英雄譚よりも遥かに留め置く価値がある。",
+    "desc": "1940年代末、后里の表装師・張連昌が、火災で焦げた日本製サックスを約400の部品に分解し、銀ロウで接合して台湾初の銅管を作り上げた。この一本の回収された銅から始まり、后里は約30社の工場が集まる楽器産地へと成長した。中壢・過嶺のジュピター（Jupiter）はアメリカのスクールバンドへ、楠梓加工区のヤマハ（山葉）ギターはかつて70カ国以上へ輸出され、霧峰・協櫻のオルゴール機構は今も小樽の店でチリンチリンと鳴り続けている。音を奏でるこのサプライチェーンの記憶は、どんな単一のシェア数字よりも残す価値がある。",
     "city": "高雄"
   },
   {
@@ -17799,14 +17854,14 @@
   },
   {
     "title": "生物多様性",
-    "lat": 24.566741,
-    "lng": 120.824618,
+    "lat": 23.476326,
+    "lng": 120.952742,
     "category": "nature",
     "region": "central",
     "link": "/ja/nature/biodiversity",
     "lang": "ja",
-    "desc": "台湾の面積は世界のわずか0.025%ながら、5万種以上の生物を有し、森林被覆率60.71%で世界第33位です。",
-    "city": "苗栗"
+    "desc": "陸地面積は世界のわずか0.025%に過ぎませんが、5万種を超える生物が記録されており、哺乳類の固有種率は71%に達します。森林被覆率は60.71%と世界平均の2倍です。海面から玉山主峰の3952メートルに至るまで、完全な垂直生態勾配が熱帯から寒帯までの気候帯を凝縮しています。しかし、このホットスポットには危機も潜んでいます。スナネコは約500頭しか残っておらず、台湾雲豹は絶滅が宣告されましたが、一方でヘラサギは288羽から6162羽まで復元され、国境を越えた保全活動が運命を逆転させた物語を綴っています。",
+    "city": "南投"
   },
   {
     "title": "クロツラヘラサギ：300羽から7000羽へ、この国境を越えた復元の奇跡が「成功の代償」に直面する",
@@ -18029,14 +18084,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾の気候危機とネットゼロ移行：第三原発の住民投票が不成立となった日、物理的上限をめぐる選択は始まったばかりです",
+    "title": "台湾の気候危機とネットゼロ転換：原発3号機国民投票が否決された日、物理的限界の選択はまだ始まったばかり",
     "lat": 22.038606,
     "lng": 121.552964,
     "category": "nature",
     "region": "east",
     "link": "/ja/nature/taiwan-climate-change-net-zero-transition",
     "lang": "ja",
-    "desc": "2025 年 8 月 23 日の第三原発運転延長住民投票：賛成 434 万票、賛成率 74%、投票率は 29.53% で成立要件に届きませんでした。住民投票は不成立となり、翌日に頼清徳は三原則を示し、7 か月後の 2026 年 3 月 27 日、台湾電力は運転延長申請を核安会へ提出しました。エネルギーの 98% を輸入に依存し、9 兆台湾ドルのネットゼロ、地熱目標 200 MW に対して実績 7.4 MW、洋上風力の設備容量は世界 7 位、Onkalo 最終処分場、TerraPower の第 4 世代原子力発電――この島のエネルギー問題は、最初から政治問題ではなく、物理的上限の問題です。",
+    "desc": "2025年8月23日、原発3号機の運転延長を問う国民投票が行われました。賛成票は434万票、賛成率74%でしたが、投票率29.53%が閾値に達しませんでした。翌日には頼清徳総統が「原子力安全に懸念なし、核廃棄物の解決策あり、社会的合意あり」の3原則を示し、7か月後に台湾電力公司が延長申請を原子力安全委員会に提出、最速で2028年に再稼働する見込みです。エネルギーの98%を輸入に頼るこの島は、2050年ネットゼロ達成に向け9兆ニュー台湾ドルを投じると約束していますが、地熱発電は2030年目標の27分の1にとどまり、蘭嶼の97,672本の核廃棄物移設の約束は4度反故にされ、台湾の百年間の気温上昇は1.6°Cに達しています。民主的な投票で否決されたことを行政が同時に推し進める——エネルギー問題は物理的限界の問題なのです。",
     "city": "台東"
   },
   {
@@ -18047,7 +18102,7 @@
     "region": "central",
     "link": "/ja/nature/taiwan-forest-ecosystems",
     "lang": "ja",
-    "desc": "極めて短い水平距離の中で、海抜ゼロメートルから玉山（ユーシャン）の頂へと登り詰めるこの島は、熱帯から亜北極に至る完全な森林相を凝縮しています。モクマオウ、千年のヒノキ、そして玉山円柏がそれぞれ独自の場所を占め、その森林被覆率は世界平均の2倍に達しますが、そのほとんどが垂直な山壁に密集しており、毎年台風や地震、豪雨の試練にさらされる、世界で最も密度が高く、かつ脆弱な森林の一つです。",
+    "desc": "基隆港から南を望むと、200キロメートル先にある玉山主峰は標高3,952メートルに達します。この距離には熱帯から亜北極に至る完全な森林スペクトルが凝縮されています。森林被覆率は60.92%と世界平均の2倍に及びますが、そのほとんどが30度以上の急斜面に集中しています。日本統治時代、阿里山、太平山、八仙山の三大林場からは数百万立方メートルのヒノキが運び出され、原生ヒノキ林はすでに95%以上が消失しました。気候変動のシミュレーションでは、将来的にトウヒ林が8割近く減少する可能性が示されており、高山植物は退避する場所を失おうとしています。",
     "city": "南投"
   },
   {
@@ -18183,14 +18238,14 @@
     "city": "屏東"
   },
   {
-    "title": "フォルモサ鳥類学：あるイギリス副領事、201のラテン名、そして彼が踏み込まなかった山",
+    "title": "フォルモサ鳥類学：ある英国副領事、201のラテン名、そして彼が足を踏み入れなかった山々",
     "lat": 25.173723,
     "lng": 121.443978,
     "category": "nature",
     "region": "north",
     "link": "/ja/nature/the-ornithology-of-formosa",
     "lang": "ja",
-    "desc": "1861年、24歳のスウィンホーがイギリス初代台湾駐在副領事となった。5年後に去るとき、彼は一本の論文を残した。それは世界が初めてラテン語で台湾の鳥を記録した文書だった。しかし彼の鳥類地図は、海岸線から描かれた地図だった。中央山脈の空白の中で、原住民たちはすでに自分たちの言語でその鳥を千年以上呼び続けていた。",
+    "desc": "1863年は、台湾の鳥類が初めてラテン語で記述された年です。英国駐台領事のスウィン・ホー（Swinhoe）は、『The Ibis』誌に論文を発表し、201種の鳥を体系的に記録しました。彼は30人の猟師と6人の剥製師を雇い、海岸線沿いで狩れるものはすべて狩り尽くしましたが、命名権が台湾にあることは一度もありませんでした。しかし、彼は中央山脈には足を踏み入れませんでした。ミヤマカワツバメ（帝雉）が命名体系に登場するのは1906年まで待たねばならず、それは先住民族のガイドの冠飾にある2本の尾羽を通じてのことでした。それらの鳥たちは、先住民族の言語ですでに千年以上前から呼ばれ続けていたのです。",
     "city": "新北"
   },
   {
@@ -18326,14 +18381,14 @@
     "city": "彰化"
   },
   {
-    "title": "蒼藍鴿：白衣の距離をカメラの前に届ける",
+    "title": "蒼藍鴿：白衣の距離をカメラの前に運ぶ",
     "lat": 25.029898,
     "lng": 121.569391,
     "category": "people",
     "region": "north",
     "link": "/ja/people/cang-lan-ge-doctor",
     "lang": "ja",
-    "desc": "台湾大学医学部卒業の小児科医師で、現在アップルツリー北大分院の主治医を務める。2017年から「蒼藍鴿の医学天地」を運営し、専門知識の提供から医療ドラマの解説や時事評論へと転向。パンデミック期間中にワクチン解説動画で公共の議論に参加した。彼は「視聴者が理解できる言葉で医学を説明する」という姿勢を貫き、YouTubeで映像作品の解説、Podcastで医療ニュースを語り、方格子で長文を残し、書籍を出版し、講演を行い、長年にわたり専門性、パフォーマンス、商業提携の間で公正な線引きを守り続けている。",
+    "desc": "台湾大学医学部卒業の小児科医師で、現在はアップルツリー北大分院の主治医を務める。2017年から「蒼藍鴿の医学天地」を運営。専門的な知識動画から医療ドラマの解説や時事評論へとシフトし、パンデミック時にはワクチン解説で公共の議論に加わった。「視聴者が分かる言葉で医学を伝える」をモットーに、YouTubeでドラマ解説、Podcastで医療ニュース、方格子で長文記事を発信し、書籍の出版や講演も行う。専門性、表現、商業提携の間で公正な立場を長く守り続けている。",
     "city": "台北"
   },
   {
@@ -18381,14 +18436,14 @@
     "city": "新北"
   },
   {
-    "title": "吳哲宇（Che-Yu Wu）：パチンコ台からヴェネツィアの白壁へ、0と1で魂に時計職人が迫る",
+    "title": "呉哲宇（Che-Yu Wu）：ピンボール台からヴェネツィアの白壁へ、0と1で魂に迫る時計職人",
     "lat": 25.025842,
     "lng": 121.557022,
     "category": "people",
     "region": "north",
     "link": "/ja/people/che-yu-wu",
     "lang": "ja",
-    "desc": "システムに魅了された台湾の少年が、パチンコ台、Flashアニメーション、生物シミュレータから出発し、ヴェネツィア・ビエンナーレ、Art Blocks、台北101三部作個展に至る。その間にNFTで資産が億を超え、FTXで一夜にしてゼロになり、カミュの不条理主義を再び出発点にする。自らを「古き時計職人」と称し、AI生成が氾濫する時代にあえてメカニズムそのものを手で設計し、時間の一部をMarkdownを書くことに費やし、AI時代の台湾に真のSSOTを残そうとしている。",
+    "desc": "自称「古い時計職人」のニューメディアアーティスト。1995年、台北生まれ。陽明交通大学電機工学科卒業、ニューヨーク大学統合デジタルメディア修士。2021年、Art Blocksに参加した最初の台湾人アーティストの一人となり、26歳で資産が1億ニュー台湾ドルを超え『遠見』の表紙を飾る。2022年、FTXの崩壊で一夜にして資産がゼロになり、「実はあの出来事が起きてよかったと思っている」と語った。2023年、台北101で『万物公式』個展を開催。2024年、『魂の魚』を第60回ヴェネツィア・ビエンナーレのPersonal Structures部門に出展。2026年、オープンソース知識ベースTaiwan.mdを立ち上げ、AI時代の台湾の知識主権のためにSSOTを残した。",
     "city": "台北"
   },
   {
@@ -18568,14 +18623,14 @@
     "city": "金門"
   },
   {
-    "title": "鄭宜農：最も馴染みのない言葉で最も誠実な歌を書く——2016年のカミングアウトから2023年金曲賞台湾語部門ダブル受賞までの7年間",
+    "title": "鄭宜農：最も馴染みのない言語で、最も誠実な歌を綴る——2016年のアイデンティティ公表から2023年金曲賞台湾語部門ダブル受賞までの7年間",
     "lat": 24.751492,
     "lng": 121.754334,
     "category": "people",
     "region": "north",
     "link": "/ja/people/cheng-i-nung",
     "lang": "ja",
-    "desc": "1987年、宜蘭県生まれのクロスオーバー・クリエイターです。父は映画監督の鄭文堂、母はかつて駐唱歌手として活動していたベテラン音楽家です。2007年、『夏天の尾巴（夏のしっぽ）』でヒロイン兼脚本・音楽を担当しデビューし、金馬奨最優秀新人賞にノミネートされました。2011年、初アルバム『海王星』を発表し、全曲が北京語（国語）による創作でした。2016年、Facebookでカミングアウトを公表し、同月楊大正と離婚しました。2022年、初の全曲台湾語アルバム『水逆』をリリースしました。2023年、金曲賞最優秀台湾語女性歌手賞と最優秀台湾語アルバム賞のダブル受賞を果たし、「台湾語が私に頭を下げることを教えてくれた」という受賞スピーチを残しました。",
+    "desc": "1987年宜蘭生まれ。父は映画監督の鄭文堂、母は元ライブハウスでのシンガーを務めたベテランミュージシャン。2007年に父が監督した『夏天的尾巴』でヒロイン兼脚本・音楽担当としてデビューし、金馬賞新人女優賞にノミネートされました。2011年のデビューアルバム『海王星』はすべて中国語による創作でした。2016年にはFacebookで自身の性的指向を公表し、同月には前夫の楊大正と離婚。2022年に初のフル台湾語アルバム『水逆』をリリースし、2023年には金曲賞で最優秀台湾語女性歌手賞と最優秀台湾語アルバム賞のダブル受賞を果たし、「台湾語が私に謙虚さを教えてくれた」という授賞コメントを残しました。",
     "city": "宜蘭"
   },
   {
@@ -18711,14 +18766,14 @@
     "city": "台北"
   },
   {
-    "title": "許倬雲：二本の指で中国史の長河を書き綴った、王力宏の妻の母方の祖父の95年",
+    "title": "許倬雲：二本の指で書き上げた中国史の大河、レオ・王の曾外祖父の95年",
     "lat": 25.032913,
     "lng": 121.562441,
     "category": "people",
     "region": "north",
     "link": "/ja/people/cho-yun-hsu-bridging-historian",
     "lang": "ja",
-    "desc": "二本の指で中国史の長河を書き綴った歴史学者。1930年、廈門生まれ。1949年、国民政府に従って台湾へ渡り、1970年にピッツバーグへ移った。先天性の肢体障害で生涯車椅子生活を余儀なくされたが、力を入れられる二本の指でキーボードを打ち、約40部の著作を完成させた。社会科学の手法を台湾の史学教室に導入し、「中国中心主義」を拒み、『万古江河』で庶民の視点から中国史を描いた。2024年第6回唐賞漢学賞受賞者。賞金5,000万ニュー台湾ドルを全額寄付し、「許-孫奨学金」を設立した。2025年に逝去する直前、「息を引き取る瞬間まで、私はまだ学び続けている」という言葉を残した。",
+    "desc": "1930年に厦門の鼓浪嶼で生まれ、1949年に国民政府と共に台湾へ渡り、1970年にピッツバーグへ渡った歴史学者。先天的な身体障害により生涯車椅子生活を送りながら、晩年は力を込めることができる二本の指でキーボードを叩き、八度もの改稿を経て『経緯華夏』を完成させました。彼は社会科学の手法を台湾の史学界に導入し、『万古江河』を通じて民衆の視点から中国史を記述し、中国中心主義を拒絶しました。2024年に第6回唐獎（タン賞）漢学賞を受賞し、5,000万元の賞金はすべて「許・孫奨学金」として寄付されました。2025年8月、ピッツバーグにて95歳で逝去。「息を引き取るその瞬間まで、私は学び続けている」という言葉を遺しました。",
     "city": "台北"
   },
   {
@@ -19129,14 +19184,14 @@
     "city": "彰化"
   },
   {
-    "title": "洪醒夫：早世した郷土文学の巨星",
+    "title": "洪醒夫：早逝した郷土文学の巨星",
     "lat": 24.083326,
     "lng": 120.535617,
     "category": "people",
     "region": "central",
     "link": "/ja/people/hung-hsing-fu",
     "lang": "ja",
-    "desc": "戦後台湾の郷土文学において最も重要な代表的小説家の一人。彰化県二林の貧しい農家に生まれ、昼間は台中の小学校で教鞭を執り、夜は急速に解体していく台湾の農村を描くために筆を執った。『黒面慶仔』、『散戲』、『吾土』が相次いで主要な文学賞を受賞し、『散戲』と随筆『紙船印象』は長年にわたり中高の教科書に採用されている。政治的なスローガンを掲げることなく、豊かな生活のディテールのみによって農民や底辺に生きる人々を代弁した。1982年の台風アンディが通過した夜、帰宅途中の交通事故により32歳の若さで急逝した。",
+    "desc": "1949年、彰化県二林鎮の代々農業を営む貧しい家庭に生まれ、本名は洪媽從、長男として育つ。昼間は台中県新社郷の大南国小と神岡郷の社口国小で教鞭を執り、夜は教職員宿舎のデスクランプの下で、『黒面慶仔』『散戯』『吾土』などの作品により、急速に解体しつつある農村の姿を描いた。政治的スローガンを掲げることなく、充実した生活のディテールのみで農民に声を与え、『散戯』と『紙船印象』は長年にわたり中高教科書に採用された。1982年、アンディ台風の夜、帰宅途中の交通事故で急逝、享年32歳。",
     "city": "彰化"
   },
   {
@@ -19602,14 +19657,14 @@
     "city": "高雄"
   },
   {
-    "title": "呂冠緯：医師免許を取りながら白衣を着なかった彼が、人を救うより証明が難しい一事に賭けた",
+    "title": "呂冠緯：医師免許を取得しながら白衣を着なかった、彼は救命よりも困難な「証明」に賭けた",
     "lat": 23.704197,
     "lng": 120.423924,
     "category": "people",
     "region": "central",
     "link": "/ja/people/lu-guan-wei-junyiacademy-founder",
     "lang": "ja",
-    "desc": "彼は医師免許を取りながら白衣を着なかった。方新舟が立ち上げた均一教育プラットフォームを引き継ぎ、オンライン自学で台湾の教育格差を埋めようとした。だが世界の研究はほぼ一方向を指す。この種のツールが最も役立つのは、もともと不足していない子どもたちだ、と。十二年が経ったいまも、彼が賭けた事の成立を証明する独立の証拠はない。「証明できない」と向き合う彼のやり方こそ、彼が何を手放したかよりも記憶に値する。",
+    "desc": "2012年、台湾大学医学部7年生だった呂冠緯は雲林分院での実習中、介護者が病気になり、代わりに診察に付き添ってもらうことになった隔世教養の少女に出会いました。彼は「もし自分が彼女だったら、台大医学部に合格できたか」と自問しました。2013年に医師免許を取得したものの、研修医としての訓練には進まず、方新舟から手術を前に「少なくとも10年」という託しを受け、均一教育プラットフォームを引き継ぎました。12年後、プラットフォームの登録アカウント数は528万に達しましたが、世界的な研究結果はほぼ一致しています。オンライン学習は、もともと設備やサポートに恵まれている子供たちを最も助けるものであり、彼がその状況を逆転させたことを証明できる独立した対照研究は存在しません。",
     "city": "雲林"
   },
   {
@@ -20042,14 +20097,14 @@
     "city": "台中"
   },
   {
-    "title": "鉄牛ウー・チアウェイ：「ジェイコー、イヤだ」が13年間バズり続け、ジェイコーを演じた彼が断り続けていたのが、やがて堂々と「自分がジェイコーだ」と受け入れるまで",
+    "title": "「鉄牛」伍嘉緯：「ジェゴ、やめて」が13年間流行。「ジェゴ」を演じた人物が、拒絶から受け入れへと変わるまで",
     "lat": 25.025333,
     "lng": 121.566674,
     "category": "people",
     "region": "north",
     "link": "/ja/people/tieniu-jie-ge",
     "lang": "ja",
-    "desc": "2013年、出版業で働いていたウー・チアウェイがカメラに向かって「ジェイコーは僕が演じた」と言った。彼が演じたのは、国家教育研究院の性平教育映像教材に登場する加害者だ。その中の「ジェイコー、イヤだ」というセリフが13年間バズり続けた。彼はジェイコーを再演するすべてのオファーを婉曲に断り、一度は後悔したが、後に「自分がジェイコーだということを堂々と受け入れる」と語り、CMに出演し、ミームミュージカルの舞台に立った。この映像が本来伝えたかったのは：男の子も性暴力の被害者になり得る、ということだ。",
+    "desc": "2013年7月、出版業界で働いていた伍嘉緯はカメラに向かって「ジェゴは僕が演じました」と言いました。彼が演じたのは、国家教育研究院のジェンダー平等教育ビデオ『もし知っていたら：男性も性被害に遭うことがある』に登場する加害者であり、作中の「ジェゴ、やめて（杰哥不要）」というセリフは13年もの間、流行語となりました。彼はかつて、ジェゴを再び演じてほしいというあらゆる依頼を断り、一度は後悔したこともありましたが、後に「自分がジェゴであることを潔く受け入れる」と語るようになりました。その後、ゲームの広告に携わったり、ミーム・ミュージカルに出演したりしています。2023年、彼は「息子にこれが父親が演じた役だとどう説明すればいいか、まだ考えられない」と語っています。このビデオが本来学生たちに伝えたかったことは、「男性も性被害に遭うことがある」ということです。",
     "city": "台北"
   },
   {
@@ -20148,7 +20203,7 @@
     "region": "south",
     "link": "/ja/people/tzuyu",
     "lang": "ja",
-    "desc": "13歳で家を離れ韓国へ渡り練習生となり、2015年にTWICEとしてデビューしました。デビューから47日後、中華民国の国旗を手にした8秒間の映像がスクリーンショットされ、その2ヶ月後には90秒間の謝罪動画を公開することになりました。この動画は台湾の大統領選挙の前夜に公開され、サウスチャイナ・モーニング・ポストの世論調査引用によれば、134万人の若年層の有権者に影響を与えたと推定されています。それから10年間、彼女はその90秒間について一言も語ることはありませんでした。ただひたすら踊り続け、アルバムをリリースし、2019年には世界で最も美しい顔の第1位に選ばれました。2025年11月、彼女は初めて高雄を訪れ、5万5千人の観衆を前に自筆の手紙を読み上げました。「離れたことはありません。それは従順だったからではなく、心から切望していたからです」と。",
+    "desc": "13歳で家を出て韓国へ渡った台南出身の少女は、2015年にTWICEとしてデビュー。47日後、韓国のバラエティ番組で中華民国の国旗を掲げた8秒間の映像が切り取られ、2016年1月15日に90秒の謝罪動画が公開されることになった。その動画は台湾総統選の前夜にリリースされ、『サウスチャイナ・モーニング・ポスト』が世論調査を引用し、約134万人の若年層有権者に影響を与えたと推計している。以降10年間、彼女はあの90秒について一言も語らず、ただ踊り続け、アルバムをリリースし続け、2025年11月に初めて高雄に戻り、5万5千人の前で直筆の手紙を読み上げた。",
     "city": "高雄"
   },
   {
@@ -20625,14 +20680,14 @@
     "city": "台北"
   },
   {
-    "title": "認知作戰：台湾情報戦場のAI工業化段階",
+    "title": "認知作戦：台湾の情報戦場におけるAI工業化段階",
     "lat": 25.030475,
     "lng": 121.559553,
     "category": "society",
     "region": "north",
     "link": "/ja/society/cognitive-warfare-against-taiwan",
     "lang": "ja",
-    "desc": "2024年12月に『中国統一戦線ドキュメンタリー』の視聴回数が200万回を突破。2025年第4四半期に、中国共産党系官媒アカウント1076件がDouyin（TikTok中国版）で56万本の動画を配信し、顔認識技術で台湾人57名を特定。2025年10月には、沈伯洋氏が重慶市公安局により「国家分裂罪」で正式立件された。認知戦はAI工業化と「台湾人による台湾批判」という新たな段階へ移行したが、「認知戦」という用語自体も台湾内部で濫用される緊張関係に晒されている。",
+    "desc": "2024年12月、『中国統戦ドキュメンタリー』が200万再生を突破し、2025年第四半期には1076の中国共産党公式メディアアカウントが抖音で56万本の動画を投稿、顔認識により57人の台湾人を特定しました。2025年10月には沈伯洋氏が重慶市公安により「分裂国家罪」で立件されました。認知作戦はAI工業化と「台湾を以って台湾を批判する」新段階に入りましたが、「認知作戦」という言葉自体も台湾内部で濫用される緊張を抱えています。",
     "city": "台北"
   },
   {
@@ -20667,6 +20722,17 @@
     "lang": "ja",
     "desc": "2026年7月21日午前0時、台湾で初めてのデリバリー特別法が施行された。1件あたり最低45元。その日、あるデリバリー配達員のもとに2件の注文が届いた。4.4キロと8.6キロ、報酬はどちらも90元だった。2019年の建国記念連休に2人の配達員が路上で亡くなってから、この28か条にたどり着くまで6年かかった。そしてこの法律は、彼らが従業員なのかどうかを意図的に答えていない。収入を実際に決めている配車アルゴリズムにも触れていない——施行1週目、地方に監督要員が何人いるのかさえ、まだ答えがない。",
     "city": "台中"
+  },
+  {
+    "title": "台湾民主実験室：2019年のステッカーマップからChina Indexまで、台湾に対する外部からの情報操作を研究する",
+    "lat": 25.037455,
+    "lng": 121.567802,
+    "category": "society",
+    "region": "north",
+    "link": "/ja/society/doublethink-lab",
+    "lang": "ja",
+    "desc": "2019年、呉銘軒はフィリピンで開催された、誰も靴を履いていない東南アジアのデジタル権利キャンプにおいて、参加者と共に赤・橙・緑の3色のステッカーを使って中国の影響力を地図に示しました。彼はそれがChina Indexの始まりだったと振り返ります。台湾民主実験室はその後、指数、選挙観察報告、世論調査を発表しており、報告書内には仮説や研究の限界についても記されています。その指数の手法は学者から批評を受け、資金源については政治家からの疑念や各方面による公開回答の対象となっています。",
+    "city": "台北"
   },
   {
     "title": "地震：地牛と共に踊る島の記憶",
@@ -20721,6 +20787,17 @@
     "link": "/ja/society/falun-gong-in-taiwan",
     "lang": "ja",
     "desc": "1995年、台湾初の法輪功修煉地点が陽明山の花時計のそばに静かに設立されました。それから30年、中国で「邪教」と認定され極端な迫害を受けたこの集団は、台湾では台大教授が率い、「社団法人」として登録される修煉現象に発展しました。法輪功の台湾での静かな存在は、単なる気功の伝播ではなく、台湾憲法が保障する宗教の自由の最前線でもあります。",
+    "city": "台北"
+  },
+  {
+    "title": "生成 AI と台湾の情報戦：偽造が容易になり、発信者の特定はより困難に",
+    "lat": 25.025533,
+    "lng": 121.560035,
+    "category": "society",
+    "region": "north",
+    "link": "/ja/society/generative-ai-and-taiwan-information-warfare",
+    "lang": "ja",
+    "desc": "2023年8月、柯文哲氏の声に酷似した58秒間の偽音声ファイルがメディアに送られました。民衆党は即座に否定しましたが、調査局の検知ソフトはディープフェイクである可能性が極めて高いと判定しました。声や顔の真偽は判別できても、コメント欄のアカウントや広告内の有名人の顔の背後に実在の人物がいるのか、誰が操作しているのかを突き止めることは困難な場合が多いのが現状です。2024年選挙に関するいくつかの報告書では、大量の偽アカウントやAI動画が確認されており、Googleの記録によれば実在の人間によるインタラクションはほとんど見られず、長期的な影響についての研究結果も分かれています。",
     "city": "台北"
   },
   {
@@ -20823,25 +20900,25 @@
     "city": "南投"
   },
   {
-    "title": "国定休日：「出勤しなくてよい日」で書かれた台湾史",
+    "title": "国定休日：「働かなくていい」で書かれた台湾史",
     "lat": 24.442837,
     "lng": 118.372219,
     "category": "society",
     "region": "islands",
     "link": "/ja/society/national-holidays",
     "lang": "ja",
-    "desc": "中華民国で最初の法定国定休日は、双十節でも元日でもなく、1997 年の二二八でした。日本統治時代の 6 月 17 日「恥政記念日」から、2025 年に立法院で紛糾した「光復 vs 終戦」まで、暦上の赤字はそれぞれ、ある政権が台湾は何を記念すべきか、誰に属するのかに答えたものです。ただし、休日は国民国家の問題だけではありません。それは同時に、労働者が休むべきかどうかという問題でもあります。",
+    "desc": "中華民国最初の法定国定休日は双十節でも元旦でもなく、1997年になって初めて休日とされた二二八事件である。日治時代の6月17日「始政記念日」が台湾民衆党によって「恥政記念日」と改名され、2025年に立法院で『記念日及節日実施条例』が三読され、光復と終戦をめぐる歴史観論争を引き起こすに至るまで、カレンダーの赤字の一つ一つが、ある政権による「台湾が何を記念し、誰のものか」という問いへの回答である。休日制定は同時に労働権の問題でもあり、約22万人の家事移住労働者には『労働基準法』さえ適用されていない。",
     "city": "金門"
   },
   {
-    "title": "国立台湾歴史博物館：第八展示区は「あなたも歴史を書く人」です",
+    "title": "国立台湾歴史博物館：第8展示区「あなたも歴史を書く人」",
     "lat": 22.994817,
     "lng": 120.222041,
     "category": "society",
     "region": "south",
     "link": "/ja/society/national-museum-of-taiwan-history",
     "lang": "ja",
-    "desc": "2011 年に開館した国立台湾歴史博物館の常設展第八展示区は「あなたも歴史を書く人」です。国家級の三級機関である同館は、《政府資料開放授権条款 1.0 版》により 14 万件の館蔵品を公開し、館長の張隆志は博物館を「全民共筆共創」と位置づけています。この国家級博物館が AI 時代のコミュニティ駆動型オープンソース知識ベースと出会うとき、集合的記憶には第二のキュレーションの形が生まれます。",
+    "desc": "1992年に李登輝と連戦が建設を指示し、2011年10月29日にようやく開館した国立台湾歴史博物館は、台南市安南区に位置し、曹永和が1990年に提唱した「台湾島史観」を実体的な展示空間として具現化しました。常設展の8つの展示区は、オーストロネシア語族の上陸から始まり、第8展示区「あなたも歴史を書く人」へと続いています。14万点の収蔵品は「政府資料開放授權條款 第1.0版」の下で公開され、商用および二次利用が許可されており、館長の張隆志は博物館を「全市民が共筆・共創する行動プラットフォーム」と位置づけています。",
     "city": "台南"
   },
   {
@@ -20867,14 +20944,14 @@
     "city": "屏東"
   },
   {
-    "title": "国民住宅と居住正義：政府が建てた安価な住宅、最終的に誰の資産エスカレーターを育てたのか",
+    "title": "公営住宅と居住の正義：政府が建設した安価な住宅は、最終的に誰の資産形成を助けているのか",
     "lat": 25.0346,
     "lng": 121.562153,
     "category": "society",
     "region": "north",
     "link": "/ja/society/public-housing-justice",
     "lang": "ja",
-    "desc": "1985年、成功国宅は一坪 NT$67,000 でも買い手がつかず、老里長が頭金 NT$400,000 をかき集めて購入した。40年後、同じ住所が一坪 NT$1,000,000 に迫っている。国宅は本来「国民が家を買えるようにする」ためのツールだったが、値上がり益を回収する仕組みを一度も設けず、公的補助金が結局は早期購入者の私的資産になってしまった。2026年、桃園がその仕組みを導入することは、国宅の間違いを認めることに等しい。",
+    "desc": "1985年に成功公営住宅（成功國宅）の坪単価が6.7万台湾ドルでありながら売れ残っていたのが、40年後には同じ住所の平均価格が坪100万台湾ドルに迫っています。1975年の立法により、政府は低所得世帯向けに公営住宅を建設しました。当初は譲受人に購入資格を求める制限がありましたが、2002年の法改正でそれが撤廃され、正式に自由市場へと組み込まれました。その結果、公共の補助金によって生み出された資産価値の上昇分は、すべて早期購入者のものとなりました。2015年には条例が廃止され、売却しない「社会住宅（社宅）」方式へと移行しました。2026年5月には桃園市で可処分住宅（アフォーダブル・ハウジング）に関する法案が三読通過し、「転売価格を元の購入価格を超えてはならない」という制限を再び導入することになりましたが、内政部は「売却せず賃貸のみとする」方針を主張しています。",
     "city": "台北"
   },
   {
@@ -20966,14 +21043,14 @@
     "city": "台北"
   },
   {
-    "title": "台北の喫煙室：無煙都市の中の、呼吸するガラスの箱",
+    "title": "台北の喫煙室：禁煙都市の中に存在する、呼吸するガラスの箱",
     "lat": 25.034499,
     "lng": 121.56384,
     "category": "society",
     "region": "north",
     "link": "/ja/society/taipei-smoking-room",
     "lang": "ja",
-    "desc": "2026年5月7日、西門MRT6番出口の脇に一つの透明な箱が立ちました。台湾初の屋外負圧式喫煙室です。扉を開けると、風は中へ吸い込まれ、外へは出ていきません。台北は無煙都市を目指しながら、まず街頭にたばこを吸うためのガラスの家を建てました。嚴道が肺葉を切除した1984年から、屋内の受動喫煙が3.2%まで下がり、扉の外ではなお半分近くが残る現在まで。この箱の中には、一本の合法なたばこと、この都市がまだ話し終えていない公共空間をめぐる契約が収まっています。",
+    "desc": "2026年5月7日、西門駅6番出口のそばに台湾初の屋外負圧式喫煙室が設置されました。ドアを開けても風が中へ流れ込み外へ漏れ出さない仕組みになっており、煙の臭いは透明なガラスの箱の中に閉じ込められます。これは40年にわたる喫煙被害防止への歩みにおける最新の一歩です。1984年に厳道氏が肺の一部を摘出したことがきっかけで董氏基金会が設立され、2009年からは屋内全面禁煙が実施されました。これにより屋内の受動喫煙曝露率は27.8%から3.2%へと低下しましたが、屋外では依然として48.9%が残っています。禁煙団体の中には、喫煙室を快適に作れば作るほど、禁煙を促すという本来の目的から遠ざかってしまうとして、喫煙室の設置に反対する声もあります。",
     "city": "台北"
   },
   {
@@ -21076,6 +21153,17 @@
     "city": "台北"
   },
   {
+    "title": "台湾のファクトチェック生態系：教育財団、ブログから成長した企業、そしてボランティアが検証回答を書くロボット",
+    "lat": 25.016344,
+    "lng": 121.458781,
+    "category": "society",
+    "region": "north",
+    "link": "/ja/society/taiwan-fact-checking-ecosystem",
+    "lang": "ja",
+    "desc": "2025年12月7日、Cofactsは板橋で第50回目のボランティア・ファクトチェック研修を開催し、定員25名は満席となりました。活動ページには、検証プロセスに標準的な形式はないと記されています。台湾ファクトチェックセンターでは、報告書の公開前に少なくとも3人の校閲を行うことが規定されています。MyGoPenは、創設者が義母のために詐欺を解明したブログから企業へと成長し、その傍らにはMetaやLINEの検証プロジェクト、そして行政院の即時澄清（即時反論）専用ページが存在します。同じように偽情報を検証していても、各組織の運営方法、予算の出所、独立性の説明の仕方はそれぞれ異なります。",
+    "city": "新北"
+  },
+  {
     "title": "台湾の5年生から9年生：30年使い古された「ストロベリー族」というレッテルと、傾斜し続けるエスカレーター",
     "lat": 25.039609,
     "lng": 121.566729,
@@ -21120,14 +21208,14 @@
     "city": "台北"
   },
   {
-    "title": "島の最後の歌声：辰年でも救えなかった0.695",
+    "title": "島の最後の歌声：龍の年でも救えなかった 0.695",
     "lat": 22.619103,
     "lng": 120.305693,
     "category": "society",
     "region": "south",
     "link": "/ja/society/taiwan-low-birth-rate-crisis",
     "lang": "ja",
-    "desc": "2024年は辰年であり、台湾では縁起を担いで出産が増えるはずでした。しかし、この年の新生児は前年より715人少なく、48年ぶりに辰年の魔法が効きませんでした。翌年、出生率は0.695まで崩落しました。けれども本当の鍵は、台湾の人々が子どもを産まないことではありません（結婚後は7割超が2人以上を産んでいます）。問題は未婚です。それにもかかわらず、政府は「産む勇気がない」人に向けて10年間お金を配り続けました。世界を見ても、出生率をお金で買い戻した国は一つもありません。",
+    "desc": "2024年は龍の年であり、台湾の人々は縁起を担いで子供を望むはずですが、今年は前年よりも715人も赤ちゃんが少なくなりました。48年ぶりに「龍の年の魔法」が効力を失い、翌年の合計特殊出生率は0.695まで崩壊しました。政府は10年間で約NT$5,000億を投じて少子化対策を行ってきましたが、問題の本質は台湾人が子供を産まないことではありません。結婚後の夫婦の7割以上が2人以上の子供を産んでおり、真に崩壊しているのは「非婚化」です。予算は既婚家庭に配られていますが、不足しているのは未婚の人々の層であり、世界中のどの国も出生率を金銭で買い戻せた例はありません。",
     "city": "高雄"
   },
   {
@@ -21153,14 +21241,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾と核エネルギーを巡る議論：核三廠の589項の審査意見を経て、社会的な合意形成にはまだ明確な基準がない",
-    "lat": 22.681022,
-    "lng": 120.486938,
+    "title": "台湾と核エネルギーに関する議論：核三廠の589項の審査意見を経て、社会的な合意形成にはまだ明確な基準がない",
+    "lat": 22.005022,
+    "lng": 120.747938,
     "category": "society",
     "region": "south",
     "link": "/ja/society/taiwan-nuclear-debate",
     "lang": "ja",
-    "desc": "2026年9月、核安会は原子力炉施設管制法の更新手続きに基づき589項の審査意見を提示し、台電による核三廠の再稼働計画を承認しました。再稼働に向けた3つの条件について、どのような状態が合意形成されたと言えるのか、法規には明記されていません。11月28日の第22号案件は九合一公投と同日に投票が行われます。国民党の理由書では「約8割の民意を政策に反映させるべき」と述べ、民進党団の幹事長は「可決されれば即再稼働となるのは早すぎる」と主張し、34の団体は「これを再稼働のための政治的授権として扱うべきではない」と述べています。",
+    "desc": "2026年9月、核安会は589項の審査意見を提示し、台電による核三廠の再稼働計画を承認しました。再稼働の3条件において、どのような状態が社会的な合意形成と言えるのかについては、法規制に明記されていません。11月28日に投票が行われた第22号公報は、12月4日に中央選挙委員会によって通過が公告され、賛成約743万票、反対約456万票となりました。投票前、国民党は世論調査の約8割の結果を政策に反映させようとしましたが、民進党団の幹事長は「通過したからといってすぐに再稼働するのは早すぎる」と述べ、34の団体はこれを再稼働の授権として扱うべきではないと主張しています。",
     "city": "屏東"
   },
   {
@@ -21505,14 +21593,14 @@
     "city": "台中"
   },
   {
-    "title": "justfontと台湾フォント開発：台湾茶の名前で、文字を作る人たちを日の当たる場所へ",
+    "title": "justfontと台湾の書体発展：台湾茶の一種の名を用い、文字を作る人々を陽の下へ導く",
     "lat": 25.040286,
     "lng": 121.572348,
     "category": "technology",
     "region": "north",
     "link": "/ja/technology/justfont-and-taiwan-typography",
     "lang": "ja",
-    "desc": "2015年9月8日の朝、台湾茶にちなんで命名されたフォント「金萱」がflyingVに登場し、76分で150万元の目標を突破。最終的に7,667人が2,593万元を集資した。全国民が毎日読むその文字を、かつての市場は一社の造字会社も養えないほど小さかった。華康の細明体、太原路の鉛字、仏画から入った林霞——これは台湾が、文字を作る人たちを日の当たる場所へ連れ出した物語だ。",
+    "desc": "14,524字の繁体中国語フォント一式を、ベテランの書体設計者が平均して1日でわずか3.8文字しか描けません。2015年9月8日午前、台湾茶の名を冠した未完成の「金萱」がflyingVで公開され、76分でNT$150万の目標を突破、最終的に7,667人からNT$2,593万の資金が集まりました。1987年の華康設立、光華商場の『大補帖』、太原路の鉛活字から、仏像彫刻出身の林霞、オープンソースの『粉圓』、彫版転写の『蘭陽明體』まで、毎日台湾中で読まれる産業がいかに衰退し、再び立ち上がったか。",
     "city": "台北"
   },
   {
@@ -21670,14 +21758,14 @@
     "city": "台中"
   },
   {
-    "title": "地震早期警報：台湾では十数秒を稼げるが、震央付近の時間は買えない",
+    "title": "地震早期警報：台湾は十数秒を稼げても、震央付近の時間は買えない",
     "lat": 23.990451,
     "lng": 121.594911,
     "category": "technology",
     "region": "east",
     "link": "/ja/technology/taiwan-earthquake-early-warning",
     "lang": "ja",
-    "desc": "1999年の集集地震後、呉逸民ら研究者が低価格のP波センサーを台湾の地震早期警報ネットワークに接続した。2024年の花蓮地震は再び人々に思い出させた：システムは数秒で規模と震度を推定できるが、破裂方向と観測点分布により震度を過小評価する可能性がある。台湾が真に開発したのは地震予知ではなく、短い時間を真の減災意思決定に変えることだ。",
+    "desc": "地震発生後、最初に到達するP波は速く振幅は通常小さいが、破壊力の大きいS波はその後に来る。強震即時警報はこの物理的な時間差を利用している。台湾は1999年集集地震後、観測・通信・校園防災を段階的に連携させ、2013年稼働のP-Alertが低価格センサーで786局の高密度ネットワークを構築。震央から100キロ以上離れていれば十数秒以上稼げるが、震央付近では何も得られない可能性があり、2024年花蓮地震は規模推定が破裂方向と観測点分布に左右されることを示した。",
     "city": "花蓮"
   },
   {
@@ -21780,14 +21868,14 @@
     "city": "新北"
   },
   {
-    "title": "国家宇宙センター：32年をかけて、まだ名前が揃っていない国のために宇宙局を揃える",
+    "title": "国家宇宙センター：32年をかけて、まだ正式名称を持たない国のために宇宙庁を整えた",
     "lat": 23.986116,
     "lng": 121.595652,
     "category": "technology",
     "region": "east",
     "link": "/ja/technology/tasa-taiwan-space-agency",
     "lang": "ja",
-    "desc": "1991年、それは「籌備処」と呼ばれ、名前もロケットも自分の土地もなかった。32年後、それは名前にTaiwanを取り戻し、今や新竹の管制センターが24時間体制で9基の衛星の鼓動を追っている。4月3日の花蓮地震の日、それは地震後6分で任務を再設定し、3時間で撮像した。それは最後のピースである自前の打ち上げロケットを補うとともに、すでに承認され、最速で2028年に始動する月探査ミッションを控えている。",
+    "desc": "1991年に設立された際、それは「国家太空計画室準備処」に過ぎず、正式名称さえなかった。32年後、行政法人へ改組され、英語名がNSPOからTASAへ変更され、初めて名称にTaiwanが含まれた。現在、新竹操作センターが24時間体制で9機の軌道上衛星を追跡し、2024年4月3日花蓮地震の発生から6分後にフォルモサット5号の任務を再設定、3時間後に撮像を行った。30年間、対外的には天気観測を行っているとしてきたが、フォルモサット8号で初めて軍事動向の監視であることを認めた。最後のピースは2030年代の自前の打ち上げロケット、そして最速で2028年の月探査ミッションである。",
     "city": "花蓮"
   },
   {
@@ -22077,14 +22165,14 @@
     "city": "屏東"
   },
   {
-    "title": "멍자: 청대 타이베이에서 가장 번화했던 곳, 지금은 타이베이에서 평균연령이 가장 높은 구",
+    "title": "망카: 청나라 시기 타이베이에서 가장 번화했던 곳, 현재는 타이베이 평균 연령이 가장 높은 구",
     "lat": 25.059776,
     "lng": 121.515296,
     "category": "geography",
     "region": "north",
     "link": "/ko/geography/bangka",
     "lang": "ko",
-    "desc": "멍자 룽산사는 1738년 취안저우 삼읍 사람들이 공동 출자해 세운 뒤 2026년에 288년이 되며, 청 조정의 타이베이부보다 137년 앞선다. 1853년의 정하교병이라는 무장 충돌은 퉁안 사람들을 다다오청으로 밀어냈고, 북타이완 두 세기에 걸친 분기의 씨앗을 심었다. 일본 통치 이후 완화로 개명되었고, 1990년에 구가 설치되었으며, 2010년 뉴청쩌가 《멍자》를 찍었다. 현재 노화지수는 320.78%로 시 전체에서 가장 높다. 타이베이에서 가장 이른 이 거리는 새벽 여섯 시 사원 앞마당의 첫 향이 아직도 타오르고 있다.",
+    "desc": "망카는 케타갈란어 '독목주(獨木舟)'의 음역이다. 1738년 천주 삼읍 사람들이 합자하여 용산사(龍山寺)를 건립했으며, 이는 청나라가 타이베이부(台北府)를 설치한 것보다 137년 앞선다. 1853년 정하교빙(頂下郊拼)이라는 무력 충돌이 일어나 패전한 동안(同安) 사람들을 다다오청(大稻埕)으로 밀어내 북대만 두 세기 분기의 씨앗을 뿌렸다. 일제강점기 1920년 만화(萬華)로 개명했고, 1990년 만화구(萬華區)를 설치했다. 2010년 뉴청쩌(鈕承澤)가 영화 《망카(艋舺)》를 촬영했으며, 현재 고령화 지수 320.78%로 시내 최고지만 새벽 6시 사당 마당의 첫 향불은 여전히 타오르고 있다. 이 타이베이에서 가장 오래된 거리는 이미 288년을 걸어왔다.",
     "city": "台北"
   },
   {
@@ -22110,14 +22198,14 @@
     "city": "嘉義"
   },
   {
-    "title": "고링가: 일본인이 남긴 책거리, 양덕창의 소년, 국민정부의 궁전",
+    "title": "구링가: 일본인이 남긴 책거리, 양덕창의 소년, 국민정부의 궁전",
     "lat": 25.028892,
     "lng": 121.572949,
     "category": "geography",
     "region": "north",
     "link": "/ko/geography/guling-street",
     "lang": "ko",
-    "desc": "고링가는 타이베이의 1.2km 길이의 거리로, 1922년에는 사쿠마초라 불렸으며, 1947년 강서 여산의 고링에서 이름을 따와 개명했다. 전후 일본인이 남긴 책들이 길가에 놓여 대만 최초의 헌책방 거리가 되었고, 전성기에는 200여 개의 책 노점이 있었다. 1961년 16세의 마오우가 이 거리에서 15세의 류민을 찔러 죽였고, 양덕창이 이를 영화로 만들었다. 책 노점들은 옮겨갔고, 궁전 형태의 역사박물관과 1921년의 연꽃 연못은 여전히 남아 있다.",
+    "desc": "타이베이 1.2km 길이의 거리로, 1922년 정명개정 때 '사쿠마초'라 불렸으며, 1947년에야 장시 여산의 구링에서 이름을 따왔다. 1945년 일본인 송환 때 가져가지 못한 책들이 거리에 저렴하게 팔리면서, 송림서국이 같은 해 문을 열었고, 이곳은 대만 최초의 헌책거리가 되어 전성기에는 200여 곳에 달했다. 1961년 16세의 마오우가 거리에서 15세의 류민을 찔러 죽였고, 30년 뒤 양덕창이 237분짜리 영화로 만들었다. 책 노점들은 1974년부터 광화상가로 이전했고, 궁전 양식의 박물관군과 1921년의 연꽃 연못은 여전히 그 자리에 있다.",
     "city": "台北"
   },
   {
@@ -22154,6 +22242,17 @@
     "city": "新竹"
   },
   {
+    "title": "지우펀: 광산이 사라진 후, 영화가 산촌의 이름을 다시 쓰다",
+    "lat": 25.113815,
+    "lng": 121.845588,
+    "category": "geography",
+    "region": "north",
+    "link": "/ko/geography/jiufen",
+    "lang": "ko",
+    "desc": "90개의 장뇌 가마를 10개씩 한 단위로 부른 데서 유래한 지명. 1890년경 금맥 발견 후 수천 가구의 채굴 인구가 모였으나 1971년 채굴이 종료되었다. 543석 규모의 셩핑 극장은 광업 쇠퇴와 매체의 변화로 폐업했으나 2010년 기념 건축물로 지정되었다. 1989년 영화 <비정성시>가 계단, 안개, 찻집을 스크린에 담아내며 관광지로 변모했다.",
+    "city": "新北"
+  },
+  {
     "title": "가오슝시: 1979년 직할시 승격 당시, 타이베이 감옥에는 가오슝 출신 여덟 명이 수감되어 있었다",
     "lat": 22.621272,
     "lng": 120.304446,
@@ -22187,14 +22286,14 @@
     "city": "馬祖"
   },
   {
-    "title": "미아오리 현: 고집 센 하카인의 현, 8년 만에 현 재정 부채를 두 배로 늘린 현장을 선출하다",
+    "title": "먀오리현: 객가의 강인함이 깃든 현, 8년 만에 현 재정 부채를 두 배로 늘린 현장을 뽑다",
     "lat": 24.566283,
     "lng": 120.813755,
     "category": "geography",
     "region": "central",
     "link": "/ko/geography/miaoli-county",
     "lang": "ko",
-    "desc": "일제 강점기 미아오리 장뇌가 전 대만의 95%를 차지했고, 싼이는 장뇌 나무 그루터기로 목조 산업을 일으켰다. 2002년 궁관 북하촌에서 첫 동화제가 열렸다. 2008년 류정홍이 202억 부채의 현을 떠맡아 2014년 퇴임 시 장부상 676억이 되었다. 중간에 주펑민 농약 음독, 장약방 강제 철거, 하카 원루 1.2억 원을 들여 모기관으로 지은 일 등이 있었다. 오늘 53만 명이 하카인 비율 62.5%로 전 대만 두 번째인 이 현에 산다.",
+    "desc": "일제강점기 먀오리의 장뇌 생산량은 대만 전체의 95%를 차지했었습니다. 싼의는 장뇌를 정제하고 남은 나무 밑동으로 목조각을 시작했고, 1958년 다후 향 주민 세 명은 루저우에서 딸기 모종을 메고 돌아왔으며, 2002년 궁관 베이허촌에서는 첫 번째 동백꽃 축제가 열렸습니다. 2008년 류정훙은 약 NT$202억의 부채를 안은 현을 물려받았으나, 2014년 임기를 마칠 때 장부상 부채는 NT$676억에 달했습니다. 그 과정에는 73세 주펑민의 농약 자살 사건, 장 약방이 포클레인에 밀려 허물어진 일, 그리고 NT$1.2억 규모의 객가 원루가 모기관으로 변해버린 일 등이 있었습니다. 오늘날 53만 명이 거주하는 이곳은 객가 비율이 62.5%로 대만에서 두 번째로 높은 현이며, 두 개의 자아가 동시에 공존하고 있습니다.",
     "city": "苗栗"
   },
   {
@@ -22286,14 +22385,14 @@
     "city": "台東"
   },
   {
-    "title": "타이완 철도 지하화: 철로가 땅 밑으로 들어간 뒤, 지상의 계산은 이제부터 시작이다",
+    "title": "대만 철도 지하화: 철로가 땅 밑으로 들어간 뒤, 지상의 계산은 이제부터 시작된다",
     "lat": 22.633303,
     "lng": 120.29746,
     "category": "geography",
     "region": "south",
     "link": "/ko/geography/taiwan-rail-undergrounding",
     "lang": "ko",
-    "desc": "타이베이는 4개 프로젝트를 통해 20여 년간 도심 철도를 지하화했고, 가오슝은 12년 동안 약 1,000억 대만 달러를 투입해 일괄 시공했으며, 타이난은 2026년 10월 개통을 앞두고 있다. 가오슝의 첫 열차 연착부터 타이베이역 인근 '타이베이 쌍성' 프로젝트의 지연까지, 세 도시의 사례를 통해 철도 지하화 이후 지상에 남겨진 과제들을 살펴본다.",
+    "desc": "2018년 10월 14일 새벽, 가오슝 철도 지하화 개통 후 첫 남행 열차가 34분 지연되었다. 총연장 15.37km, 총 예산 NT$1,000억 원에 육박하며 12년간 공사한 이 프로젝트는 개통과 동시에 또 다른 목록의 시작점이 되었다. 타이베이는 네 개의 프로젝트를 통해 20여 년간 도심 철도를 지하로 연결했고, 타이난은 1991년 계획부터 2026년 개통까지 긴 시간을 기다려야 하며 노선 주변 사람들은 여전히 주택 담보 대출을 안고 있다. 철로를 지하화함으로써 철도가 도시를 갈라놓는 문제는 해결되었지만, 확보된 지상을 무엇으로 채울 것인가는 더 오랜 시간이 걸릴 또 다른 과제다.",
     "city": "高雄"
   },
   {
@@ -22418,14 +22517,14 @@
     "city": "新北"
   },
   {
-    "title": "이대월세계(E-DA WORLD): 가오슝 산등성이에 세워진 하나의 도시, 놀이공원은 그 문일 뿐이다",
+    "title": "E-Da World: 가오슝 산꼭대기에 세운 도시, 테마파크는 정문일 뿐",
     "lat": 22.736936,
     "lng": 120.388314,
     "category": "lifestyle",
     "region": "south",
     "link": "/ko/lifestyle/e-da-world",
     "lang": "ko",
-    "desc": "2010년 겨울, 가오슝 다수구 관음산에 개장한 이대월세계는 90헥타르의 산등성이에 그리스 테마 놀이공원, 타이완 최초의 아울렛, 두 개의 호텔, 그리고 대학 도시를 동시에 담아냈다. 철강왕 린이서우(林義守)는 남부 타이완에 하나의 도시를 건설해 남북 격차를 메우고자 30년 동안 NT$500억을 투자했다. 개장 15년 후, 새해맞이 불꽃놀이는 여전하지만 2기 개발은 난항을 겪고 있으며 매출은 기대에 미치지 못한다. 하나의 도시는 짓는다고 해서 저절로 성장하는 것이 아니었다.",
+    "desc": "2010년 겨울, E-Da World가 가오슝 다수구 관음산 위에 문을 열었다. 90헥타르에 이르는 산 하나에 그리스 테마파크, 타이완 최초의 아웃렛, 호텔 두 곳, 대학 타운까지 한꺼번에 들어섰다. 철강 재벌 린이서우(林義守)는 30년과 신타이완 달러 500억을 들여 타이완 남부에 도시 하나를 세워 남북 격차를 메우려 했다. 개장 15년이 지난 지금도 연말 불꽃놀이는 여전히 화려하지만, 2기 개발은 멈춰 섰고 매출은 기대에 못 미쳤다 — 도시는 지어졌다고 저절로 자라나지 않는다.",
     "city": "高雄"
   },
   {
@@ -22506,14 +22605,14 @@
     "city": "苗栗"
   },
   {
-    "title": "타이완의 산림 생태계",
+    "title": "대만 산림 생태계",
     "lat": 23.465347,
     "lng": 120.954648,
     "category": "nature",
     "region": "central",
     "link": "/ko/nature/taiwan-forest-ecosystems",
     "lang": "ko",
-    "desc": "매우 짧은 수평 거리 내에서 해수면부터 위산(玉山) 정상까지 치솟으며 열대에서 아북극에 이르는 완전한 임상(林相)을 응축하고 있다. 목황(木麻黃), 천년 히노끼, 위산원백(玉山圓柏)이 각자의 영역을 차지하며, 높은 피복률은 세계 평균의 두 배에 달하지만 대부분 가파른 수직 절벽에 밀집해 있어 태풍, 지진, 폭우를 매년 견뎌내는 세계에서 가장 밀도가 높으면서도 취약한 산림 중 하나이다.",
+    "desc": "기륭항에서 남쪽을 바라보면 200km 떨어진 곳에 해발 3,952m의 위산 주봉이 솟아 있다. 이 거리에는 열대에서 아북극에 이르는 완전한 산림 스펙트럼이 응축되어 있다. 산림 피복률은 60.92%로 세계 평균의 두 배에 달하지만, 대부분의 숲은 30도 이상의 가파른 경사지에 밀집해 있다. 일제강점기 알리산, 타이핑산, 파셴산의 3대 임장에서 수백만 입방미터의 편백나무를 운반하면서 원시 편백림의 95% 이상이 사라졌다. 기후 변화 시뮬레이션에 따르면 향후 가문비나무 숲이 약 80% 감소할 수 있으며, 고산 식물들은 더 이상 물러날 곳이 없게 될 것이다.",
     "city": "南投"
   },
   {
@@ -22726,14 +22825,14 @@
     "city": "台北"
   },
   {
-    "title": "국민주택과 주거 정의: 정부가 지은 저렴한 주택은 결국 누구의 자산 사다리를 키웠나",
+    "title": "국가 주택과 주거 정의: 정부가 지은 저렴한 주택은 결국 누구의 자산 사다리가 되었나",
     "lat": 25.03989,
     "lng": 121.56943,
     "category": "society",
     "region": "north",
     "link": "/ko/society/public-housing-justice",
     "lang": "ko",
-    "desc": "1985년 성공 국민주택은 한 평 6.7만 위안이어도 원하는 사람이 없었고, 노년의 이장은 40만 위안의 계약금을 마련해 한 채를 샀다. 40년 뒤 같은 주소는 한 평 100만 위안에 가까워졌다. 국민주택은 본래 “사람들이 집을 살 수 있게 돕는” 도구였지만, 시세차익을 회수하는 문은 한 번도 달리지 않았다. 공공 보조금은 결국 먼저 산 사람의 사적 자산이 되었다. 2026년 타오위안은 그 문을 다시 달았고, 이는 국민주택을 대신해 잘못을 인정한 셈이다.",
+    "desc": "1985년 성공 국채(國宅)는 평당 6.7만 대만 달러에도 미분양 상태였으나, 40년이 지난 지금 동일 지번의 평균 가격은 평당 100만 대만 달러에 육박한다. 1975년 입법되어 저소득 가구에 판매하기 위해 정부가 건설한 국채는 본래 양수인이 구매 자격을 갖추어야 한다는 폐쇄적 구조를 가지고 있었으나, 2002년 법 개정으로 이 제한이 폐지되면서 본격적으로 자유 시장에 진입하게 되었다. 그 결과 공공 보조금으로 만들어진 가치 상승분은 모두 조기 구매자들의 몫이 되었다. 2015년에는 관련 조례가 폐지되고 매각하지 않고 임대만 하는 사회주택 방식으로 전환되었으며, 2026년 5월 타오위안에서는 전매 가격을 원 구매가 이하로 제한하는 관문을 다시 설치하는 '적정 가격 주택(Affordable Housing)' 법안이 삼독 통과될 예정이다. 반면 내정부는 다시 임대 전용 방식으로 회귀해야 한다고 주장하고 있다.",
     "city": "台北"
   },
   {
@@ -22759,14 +22858,14 @@
     "city": "屏東"
   },
   {
-    "title": "대만과 원자력에 관한 논의: 마굿(核三)에 대한 589개 심사 의견 이후, 사회적 합의를 가늠할 기준이 부재하다",
+    "title": "대만과 원자력에 관한 논의: 마굿(核三)에 대한 589개 검토 의견 이후, 사회적 합의를 측정할 기준이 아직 없다",
     "lat": 22.011276,
     "lng": 120.739473,
     "category": "society",
     "region": "south",
     "link": "/ko/society/taiwan-nuclear-debate",
     "lang": "ko",
-    "desc": "2026년 9월, 원자력안전위원회는 원자력시설 통제법의 허가 갱신 절차에 따라 589개의 심사 의견을 제시하며 대만전력(台電)의 마굿 재가동 계획을 승인했다. 재가동을 위한 세 가지 조건 중, 사회적 합의가 어느 정도 수준이어야 하는지에 대해서는 법규에 명시되어 있지 않다. 11월 28일 제22호 안건이 9개 지방 선거와 같은 날 투표를 진행하는 가운데, 국민당은 이유서를 통해 민의의 약 80%를 정책에 반영해야 한다고 주장했고, 민진당 의원총회 간사는 통과 시 즉각 재가동하는 것은 '너무 성급하다'고 말했으며, 34개 단체는 이를 재가동을 위한 정치적 권한으로 삼아서는 안 된다고 밝혔다.",
+    "desc": "2026년 9월 원자력안전위원회는 대만전력(台電)의 마굿 재가동 계획을 승인하며 589개의 검토 의견을 제시했다. 재가동을 위한 세 가지 조건 중 사회적 합의가 어느 정도여야 하는지에 대해서는 법규에 명시되어 있지 않다. 11월 28일 투표한 제22호 국민투표는 12월 4일 중앙선거관리위원회의 공고를 통해 통과되었으며, 찬성 약 743만 표, 반대 약 456만 표를 기록했다. 투표 전 국민당은 여론조사의 약 80%를 정책으로 전환하려 했으나, 민진당 총영은 통과 즉시 재가동하는 것은 '너무 성급하다'고 말했으며, 34개 단체는 이를 재가동 권한으로 삼아서는 안 된다고 주장했다.",
     "city": "屏東"
   },
   {
@@ -22924,14 +23023,14 @@
     "city": "嘉義"
   },
   {
-    "title": "Rua Guling: a rua de livros deixada pelos japoneses, o jovem de Yang De-chang, o palácio do Governo Nacionalista",
+    "title": "Rua Guling: a rua de livros deixada pelos japoneses, o adolescente de Yang Dechang, o palácio do Governo Nacionalista",
     "lat": 25.036727,
     "lng": 121.56983,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "A Rua Guling é uma rua de 1,2 km em Taipei, chamada em 1922 de Sakuma-chō e renomeada em 1947 com o nome de Guling do Monte Lu, em Jiangxi. Após a guerra, os livros deixados pelos japoneses foram colocados à beira da estrada, tornando-se a primeira rua de livros usados de Taiwan, chegando a ter mais de duzentas bancas de livros no seu auge. Em 1961, o jovem de 16 anos Mao Wu esfaqueou até a morte Liu Min, de 15 anos, nesta rua, e Yang De-chang fez um filme sobre o caso. As bancas de livros foram embora, mas o museu histórico em estilo palaciano e o lago de lótus de 1921 ainda permanecem.",
+    "desc": "Uma rua de 1,2 km em Taipei, chamada Sakuma-chō durante a reforma de nomes de bairros de 1922, só foi batizada com o nome Guling, do Monte Lu em Jiangxi, em 1947. Em 1945, com a repatriação dos japoneses, os livros que não puderam levar foram postos à venda a preços baixos nas ruas; a Livraria Songlin abriu no mesmo ano, tornando este local a primeira rua de livros usados de Taiwan, com mais de 200 lojas no auge. Em 1961, Mao Wu, de 16 anos, esfaqueou até a morte Liu Min, de 15 anos, na rua; trinta anos depois, Yang Dechang fez um filme de 237 minutos sobre o caso. A partir de 1974, as bancas de livros mudaram-se para o Mercado Guanghua, mas o complexo de museus em estilo palaciano e o lago de lótus de 1921 ainda permanecem no local original.",
     "city": "台北"
   },
   {
@@ -22968,14 +23067,14 @@
     "city": "馬祖"
   },
   {
-    "title": "Miaoli: O condado de pescoço forte Hakka, que elegeu um prefeito em oito anos para dobrar a dívida do tesouro",
+    "title": "Condado de Miaoli: o condado hakka de cabeça dura que em oito anos elegeu um magistrado que dobrou a dívida do condado",
     "lat": 24.561303,
     "lng": 120.822851,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "O cedro de Miaoli durante o domínio japonês representava 95% de Taiwan. Sanmi começou com a escultura em madeira usando os tocos das árvores de cedro. O primeiro Festival da Flor de Tung (Tung Hua) foi realizado na vila de Beihe, Gongguan, em 2002. Em 2008, Liu Chenghong assumiu o condado com uma dívida de 22 bilhões de NTD, e quando deixou o cargo em 2014, a conta estava em 67.6 bilhões. Houve incidentes como Chu Fengmin bebendo pesticida, Zhang Yaofang demolindo à força e o Castelo Hakka construído por 120 milhões para ser um museu de mosquitos. Hoje, 530 mil pessoas moram neste condado com 62,5% da população Hakka, o segundo maior em Taiwan.",
+    "desc": "Durante o período de domínio japonês, a produção de cânfora de Miaoli chegou a representar 95% de Taiwan. Sanyi começou a fazer esculturas em madeira usando os tocos deixados da destilação de cânfora. Em 1958, três moradores de Dahu trouxeram mudas de morango de Luzhou. Em 2002, a vila de Beihe, em Gongguan, realizou o primeiro Festival das Flores de Tung. Em 2008, Liu Cheng-hung assumiu um condado com uma dívida de aproximadamente NT$20,2 bilhões. Quando deixou o cargo em 2014, a dívida registrada já atingia NT$67,6 bilhões. No meio disso, Zhu Feng-min, de 73 anos, bebeu pesticida; a farmácia Zhang foi demolida por uma escavadeira; o tulou hakka de NT$120 milhões virou um criadouro de mosquitos. Hoje, 530 mil pessoas vivem neste condado, que tem a segunda maior proporção de hakka em Taiwan, 62,5%. Dois \"eus\" vivem simultaneamente.",
     "city": "苗栗"
   },
   {
@@ -23045,14 +23144,14 @@
     "city": "台北"
   },
   {
-    "title": "Ferrovia subterrânea de Taiwan: o verdadeiro acerto de contas começa depois que os trilhos vão para o subsolo",
+    "title": "Subterraneização ferroviária em Taiwan: depois que os trilhos vão para o subsolo, a conta do que fazer na superfície só começa",
     "lat": 22.630962,
     "lng": 120.295718,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Taipé dividiu em quatro projetos e levou mais de vinte anos para enviar a ferrovia urbana para o subsolo; Kaohsiung fez em doze anos, com quase cem bilhões, em uma única obra; Tainan inaugura em outubro de 2026. Do atraso de 34 minutos no primeiro trem de Kaohsiung à espera de mais de trinta anos para o início das obras das Torres Gêmeas de Taipé junto à Estação de Taipé, este artigo examina, a partir de dados oficiais e reportagens das três cidades, quais contas permanecem por acertar no nível do solo depois que os trilhos vão para o subsolo.",
+    "desc": "Na manhã de 14 de outubro de 2018, o primeiro trem com destino ao sul da subterraneização ferroviária de Kaohsiung atrasou 34 minutos. Essa obra, com 15,37 km de extensão, custo total de quase NT$100 bilhões e 12 anos de construção, transformou a inauguração no ponto de partida de outra lista. Taipei usou quatro projetos e mais de vinte anos para levar a ferrovia urbana para o subsolo; Tainan planejou desde 1991 e só deve inaugurar em 2026, enquanto moradores ao longo da linha ainda carregam hipotecas. Colocar os trilhos no subsolo resolve o problema de a ferrovia cortar a cidade; o que o solo liberado vai se tornar é outra conta que terá de esperar ainda mais.",
     "city": "高雄"
   },
   {
@@ -23144,14 +23243,14 @@
     "city": "嘉義"
   },
   {
-    "title": "E-DA World: Uma cidade no topo de uma montanha em Kaohsiung, onde o parque é apenas o portal",
+    "title": "E-Da World: Uma Cidade no Topo de uma Montanha em Kaohsiung, Onde o Parque Temático É Apenas o Portão",
     "lat": 22.742747,
     "lng": 120.398089,
     "category": "lifestyle",
     "region": "south",
     "link": "/lifestyle/e-da-world",
     "lang": "zh-TW",
-    "desc": "No inverno de 2010, o E-DA World foi inaugurado no Monte Guanyin, em Dashu, Kaohsiung. Em 90 hectares, o topo da montanha abriga um parque temático grego, o primeiro outlet de Taiwan, dois hotéis e uma cidade universitária. O magnata do aço Lin Yi-shou investiu NT$50 bilhões ao longo de 30 anos para construir uma cidade no sul de Taiwan e reduzir a disparidade regional. 15 anos após a inauguração, os fogos de artifício de Ano Novo continuam, mas o desenvolvimento da Fase 2 está estagnado e a receita não atingiu as expectativas; uma cidade não cresce sozinha apenas por ter sido construída.",
+    "desc": "No inverno de 2010, o E-Da World abriu no monte Guanyin, no distrito de Dashu, em Kaohsiung: 90 hectares que reúnem, ao mesmo tempo, um parque temático de tema grego, o primeiro outlet de Taiwan, dois hotéis e uma cidade universitária. O magnata do aço Lin I-shou passou 30 anos e investiu NT$50 bilhões tentando construir uma cidade no sul de Taiwan capaz de reduzir a distância entre o norte e o sul do país. Quinze anos depois da inauguração, os fogos de Ano Novo continuam acendendo o céu, mas a segunda fase do projeto está travada e a receita ficou abaixo do esperado — uma cidade não cresce sozinha só porque foi construída.",
     "city": "高雄"
   },
   {
@@ -23175,6 +23274,17 @@
     "lang": "zh-TW",
     "desc": "O celular vibra, a notificação mostra uma lista de nomes de produtos difíceis de entender, você clica em \"Declaração conforme\" e, legalmente, completa uma procuração de despacho aduaneiro. Em todo Taiwan, 7,59 milhões de pessoas se registraram neste aplicativo; em agosto de 2026, uma postagem viralizou e muitos descobriram pela primeira vez quem o opera: a Customs Trade Network, uma empresa listada onde o Ministério das Finanças detém 36,11% — participação estatal abaixo da maioria. Ao mesmo tempo, o limite de isenção de 2.000 dólares taiwaneses está sendo proposto para redução pela segunda vez pelo governo. Quem pagou a conta deste atalho de conveniência e quem, do início ao fim, não pôde dizer uma palavra.",
     "city": "桃園"
+  },
+  {
+    "title": "Árvores de rua de Taiwan: uma rua nomeada após uma árvore, e uma decisão de cem anos inacabada",
+    "lat": 25.028895,
+    "lng": 121.564263,
+    "category": "lifestyle",
+    "region": "north",
+    "link": "/lifestyle/taiwan-street-trees",
+    "lang": "zh-TW",
+    "desc": "O destino de uma árvore de rua é metade decidido no dia em que é plantada naquele buraco de dois metros de profundidade e 1,2 metros de largura. Desde a teoria de plantio de árvores de Tashiro Antei em 1898, passando pelas árvores-de-quadro-negro chamadas de \"árvores políticas\" nos anos 1980, até os mais de 6.500 pessoas que assinaram uma petição em 2026 exigindo a proibição da poda de topo, cada geração de taiwaneses tomou decisões pelas árvores das ruas. Apenas o guia que diz \"proibido o uso em qualquer caso\" permanece até hoje apenas como referência para as várias agências, enquanto as árvores de rua de Taipei aumentaram apenas em pouco mais de mil unidades em trinta e seis anos.",
+    "city": "台北"
   },
   {
     "title": "A Espada Yitian do Rio Da'an: A árvore mais alta da Ásia Oriental, escondida por setecentos anos onde não podemos chegar",
@@ -23276,14 +23386,14 @@
     "city": "台北"
   },
   {
-    "title": "Habitação nacional e justiça habitacional: as casas baratas do governo acabaram por alimentar a escada rolante de ativos de quem?",
+    "title": "Habitação Social e Justiça Habitacional: Quem realmente se beneficia da valorização dos imóveis subsidiados pelo governo?",
     "lat": 25.030837,
     "lng": 121.557668,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "Em 1985, a Chenggong Habitação Nacional custava 67 mil por ping e ninguém queria; o velho chefe de bairro juntou 400 mil de entrada para comprar. Quarenta anos depois, o mesmo endereço se aproxima de um milhão por ping. A habitação nacional nasceu para \"ajudar o povo a comprar casa\", mas nunca instalou a comporta de recuperação da valorização; o subsídio público acabou virando ativo privado dos compradores iniciais. Em 2026, Taoyuan recolocou essa comporta, o que equivale a pedir desculpas pela habitação nacional.",
+    "desc": "Em 1985, o preço por ping do Complexo de Habitação Pública de Chenggong era de NT$67.000 e ainda havia excesso de oferta; quarenta anos depois, a média de preço para o mesmo endereço aproxima-se de NT$1 milhão por ping. Com a legislação de 1975, o governo construiu habitações sociais para famílias de baixa renda, originalmente com restrições que exigiam qualificações específicas para os sucessores. Após a alteração da lei em 2002 que removeu essas restrições, os imóveis entraram formalmente no mercado livre, e toda a valorização gerada pelos subsídios públicos acabou nas mãos dos primeiros compradores. Em 2015, as regulamentações foram revogadas em favor de habitações sociais apenas para aluguel; em maio de 2026, Taoyuan aprovou em terceira leitura a proposta de Habitação Acessível, que reintroduz o controle de não permitir a revenda por um valor superior ao preço original de compra, enquanto o Ministério do Interior defende o retorno ao modelo de apenas aluguel, sem venda.",
     "city": "台北"
   },
   {
@@ -23298,14 +23408,14 @@
     "city": "台北"
   },
   {
-    "title": "O debate entre Taiwan e a energia nuclear: após as 589 opiniões de revisão da Usina Nuclear 3, o consenso social ainda não tem uma régua",
+    "title": "Discussões sobre Taiwan e energia nuclear: após as 589 opiniões de revisão da Central Nuclear nº 3, a sociedade ainda não tem um critério para o consenso social",
     "lat": 22.004496,
     "lng": 120.744953,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "Em setembro de 2026, a Comissão de Segurança Nuclear, seguindo o procedimento de renovação de licença da Lei de Controle de Instalações de Reatores Nucleares, apresentou 589 opiniões de revisão e aprovou o plano de reoperação da Usina Nuclear 3 da Taipower. Das três condições para a reativação, a legislação não define o que conta como consenso social. Em 28 de novembro, a Proposta 22 foi votada no mesmo dia das eleições \"nove em um\"; o livro de justificativas do Kuomintang (KMT) diz querer transformar em política a vontade de quase 80% da população, o secretário-geral do grupo parlamentar do Partido Democrático Progressista (DPP) afirmou que, se aprovada, a reativação seria \"um salto demasiado rápido\", e 34 organizações declararam que não se deve usá-la como autorização política para a reativação.",
+    "desc": "Em setembro de 2026, a Comissão de Segurança Nuclear apresentou 589 opiniões de revisão para aprovar o plano de reinicialização da Central Nuclear nº 3 da Taipower. Entre as três condições para a reativação, a legislação não define o que constitui um consenso social. No referendo da Proposta nº 22, votado em 28 de novembro e anunciado pela Comissão Eleitoral Central em 4 de dezembro, houve aproximadamente 7,43 milhões de votos a favor e 4,56 milhões de votos contra. Antes da votação, o Kuomintang tentou transformar quase 80% das pesquisas de opinião em política; já o secretário-geral do grupo parlamentar do Partido Progressista Democrático afirmou que reiniciar apenas porque foi aprovado seria um \"salto rápido demais\", enquanto 34 organizações declararam que isso não deve ser usado como uma autorização para a reativação.",
     "city": "屏東"
   },
   {
@@ -23430,14 +23540,14 @@
     "city": "台北"
   },
   {
-    "title": "Улица Гулиньцзэ: книжная улица, оставленная японцами, подросток Яна Дэчана, дворец нацправительства",
+    "title": "Гулинцзе: книжная улица японского периода, юность Эдварда Янга и дворцы Гоминьдана",
     "lat": 25.032086,
     "lng": 121.558324,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "Улица Гулиньцзэ — улица длиной 1,2 км в Тайбэи. В 1922 году она называлась Сакума-ти, в 1947 году переименована в честь Гулиня на горе Лушань в цзянси. После войны книги, оставленные японцами, выставили у дороги, и это стало первой улицей старых книг на Тайване; в расцвете здесь было более двухсот книжных ларьков. В 1961 году 16-летний Мао У на этой улице заколол 15-летнюю Лю Минь; Ян Дэчан снял об этом фильм. Книжные ларьки убрали, но дворецовидный Исторический музей и лотосовый пруд 1921 года всё ещё там.",
+    "desc": "Улица длиной 1,2 км в Тайбэе. При реформе топонимов в 1922 году она называлась Сакума-тё, а свое нынешнее название, заимствованное у горы Лушань в провинции Цзянси, получила лишь в 1947 году. После репатриации японцев в 1945 году оставленные книги выставили на продажу вдоль улиц по низким ценам; в том же году открылся книжный магазин «Сунлинь», и здесь сформировалась первая в Тайване улица букинистических магазинов, насчитывавшая в период расцвета более 200 лавок. В 1961 году 16-летний Мао У зарезал 15-летнего Лю Миня, а спустя 30 лет Эдвард Ян снял об этом 237-минутный фильм. С 1974 года книжные лавки переехали в торговый центр Гуанхуа, но комплекс дворцовых музеев и пруд с лотосами 1921 года всё еще находятся на прежнем месте.",
     "city": "台北"
   },
   {
@@ -23463,14 +23573,14 @@
     "city": "金門"
   },
   {
-    "title": "Мяоли: округ хакков-настойчивых, где за восемь лет избрали главу, удвоившего долги казначейства",
+    "title": "Уезд Мяоли: край стойкости хакка, который за восемь лет выбрал магистра, удвоившего долги бюджета",
     "lat": 24.557924,
     "lng": 120.828857,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "В период японского управления Мяоли производил 95% камфоры на всём Тайване, а Саньи заложил основу резьбы по дереву, перерабатывая корни камфорных деревьев. В 2002 году в деревне Бэйхэ округа Гуаньсянь прошёл первый фестиваль цветения тунговых деревьев. В 2008 году Лю Чжэньхун принял округ с долгами в 20,2 млрд, а к 2014 году, при уходе в отставку, задолженность по книгам достигла 67,6 млрд. Между тем произошли инциденты: Чжу Фэньминь выпила пестицид, аптеку Чжан снесли насильно, а хаккский тулу за 120 млн превратился в «музей комаров». Сегодня в этом округе, где хакки составляют 62,5% — второе по величине значение на Тайване — проживает 530 тысяч человек.",
+    "desc": "В период японского правления производство камфоры в Мяоли составляло 95% от всего объема на Тайване; мастера Саньи начали заниматься резьбой по дереву, используя пни оставшихся после перегонки камфоры деревьев. В 1958 году трое жителей волости Даху привезли рассаду клубники из Лучжоу, а в 2002 году в деревне Бэйхэ волости Гуаньгуа прошел первый Фестиваль цветов тонгхуа. В 2008 году Лю Чжэнхун принял управление уездом с долгом около NT$20,2 млрд, а к моменту его ухода в 2014 году задолженность достигла NT$67,6 млрд. За этот период произошли трагедии: самоубийство 73-летней Чжу Фэнминь с помощью пестицидов, снос аптеки Чжан экскаваторами и превращение хаккского круглого дома стоимостью NT$120 млн в «музей комаров». Сегодня 530 000 человек живут в этом уезде, где доля хакка составляет 62,5% (второй показатель по Тайваню), и здесь одновременно сосуществуют две разные реальности.",
     "city": "苗栗"
   },
   {
@@ -23529,14 +23639,14 @@
     "city": "台東"
   },
   {
-    "title": "Подземное размещение железных дорог на Тайване: когда рельсы уходят под землю, начинаются настоящие расчеты",
+    "title": "Подземное размещение железных дорог на Тайване: когда рельсы уйдут под землю, начнется настоящая работа с наземным пространством",
     "lat": 22.619304,
     "lng": 120.307034,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Тайбэй реализовывал четыре проекта более 20 лет; Гаосюн потратил 12 лет и почти 100 млрд NT$; открытие в Тайнане намечено на октябрь 2026 года.",
+    "desc": "Ранним утром 14 октября 2018 года первый поезд южного направления, следовавший по недавно открытому участку подземной железной дороги в Гаосюне, задержался на 34 минуты. Этот проект протяженностью 15,37 км с общим бюджетом почти NT$100 млрд и сроком строительства 12 лет превратил запуск движения лишь в начало нового списка задач. Тайбэй потратил более двадцати лет на реализацию четырех проектов по переносу городских железных дорог под землю; планирование в Тайнане началось в 1991 году, а запуск ожидается только в 2026-м, при этом жители вдоль путей все еще обременены ипотекой. Перенос рельсов под землю решает проблему разделения города железной дорогой, но вопрос о том, во что превратится освободившаяся наземная территория, — это еще одна задача, решение которой потребует гораздо больше времени.",
     "city": "高雄"
   },
   {
@@ -23771,25 +23881,36 @@
     "city": "高雄"
   },
   {
-    "title": "Нацжилищные комплексы и жилищная справедливость: дешевое жилье, построенное государством, в итоге создало чей имущественный лифт",
+    "title": "Государственные праздники: история Тайваня, написанная через «дни без работы»",
+    "lat": 25.040444,
+    "lng": 121.564025,
+    "category": "society",
+    "region": "north",
+    "link": "/society/national-holidays",
+    "lang": "zh-TW",
+    "desc": "Первый законный государственный праздник Республики Китай — не «Двойная десятка», не Новый год, а «28 февраля», ставший выходным только в 1997 году. От «Дня начала управления» 17 июня периода японского правления, переименованного Тайваньской народной партией в «День позорного управления», до третьего чтения Законодательным юанем в 2025 году «Закона о реализации памятных дней и праздников», разжегшего историографическую битву о «Восстановлении» и «Завершении войны» — каждая красная дата в календаре является ответом того или иного режима на вопросы, что Тайвань должна памятовать и кому она принадлежит; выходные дни одновременно являются проблемой трудовых прав: примерно 220 тысяч мигрантских работников по уходу за домом даже не охвачены «Законом о стандартах труда».",
+    "city": "台北"
+  },
+  {
+    "title": "Государственное жилье и справедливость в жилищной сфере: чьи активы растут благодаря дешевому жилью от правительства?",
     "lat": 25.035463,
     "lng": 121.568373,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "В 1985 году за пин в жилом комплексе «Чэнгун» просили 67 тысяч, и покупателей не было; старый староста общины собрал 400 тысяч первоначального взноса, потратив все сбережения. Сорок лет спустя тот же адрес приближается к миллиону за пин. Нацжилищные комплексы создавались как инструмент «помочь людям купить жилье», но никогда не были оснащены шлюзом возврата прироста стоимости — публичные субсидии в итоге превратились в частные активы ранних покупателей. В 2026 году Таоюань устанавливает этот шлюз обратно, что равносильно признанию ошибки нацжилищных комплексов.",
+    "desc": "В 1985 году государственное жилье «Сэнгун» не раскупалось по цене 67 000 тайваньских долларов за пин, а сорок лет спустя средняя цена по тем же адресам приблизилась к миллиону за пин. В 1975 году было принято законодательство, согласно которому правительство строило государственное жилье для продажи семьям с низким доходом; изначально существовал замкнутый цикл, требовавший наличия права на покупку у реципиентов, но после внесения поправок в 2002 году этот механизм был отменен, и жилье официально вышло на свободный рынок. В итоге весь прирост стоимости, созданный за счет государственных субсидий, достался тем, кто купил его раньше. В 2015 году постановление было отменено, и система перешла к модели социального жилья, которое сдается в аренду, но не продается; в мае 2026 года в Таоюане будет в третьем чтении принят закон о доступном жилье, который вернет ограничение, запрещающее перепродажу по цене выше первоначальной стоимости покупки, в то время как Министерство внутренних дел настаивает на возвращении к модели исключительно аренды без права продажи.",
     "city": "台北"
   },
   {
-    "title": "Дискуссии о ядерной энергии на Тайване: после 589 замечаний по проверке АЭС Лоулу, в обществе всё еще нет единого критерия общественного консенсуса",
+    "title": "Дискуссии о ядерной энергии на Тайване: после 589 замечаний по проверке станции Лоушу, в обществе всё еще нет единого критерия социального консенсуса",
     "lat": 22.012252,
     "lng": 120.738972,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "В сентябре 2026 года Комиссия по ядерной безопасности, следуя процедуре продления лицензии согласно Закону о контроле над ядерными реакторными установками, выдвинула 589 замечаний и утвердила план перезапуска АЭС Лоулу компанией Taipower. В трех условиях возобновления работы не прописано в законодательстве, что именно общество будет считать достижением консенсуса. 28 ноября, в день голосования по 22-му вопросу и девяти вопросам о референдуме, партия Гоминьдан заявила в своем обосновании о необходимости превратить почти 80% общественного мнения в государственную политику, в то время как секретарь фракции Демократической прогрессивной партии заявил, что перезапуск сразу после принятия решения — это «слишком быстрый скачок». При этом 34 группы заявили, что этот вопрос не должен служить политическим мандатом на возобновление использования ядерной энергии.",
+    "desc": "В сентябре 2026 года Комиссия по ядерной безопасности выдвинула 589 замечаний в рамках проверки плана Taipower по перезапуску атомной электростанции Лоушу. В трех условиях возобновления работы не прописано в законодательстве, что именно общество считает консенсусом. По результатам референдума №22, голосование по которому состоялось 28 ноября и был официально утвержден Центральной избирательной комиссией 4 декабря, за «за» проголосовали около 7,43 млн человек, против — около 4,56 млн. До голосования партия Гоминьдан стремилась превратить почти 80% рейтинга в политическую стратегию, в то время как секретарь фракции Демократической прогрессивной партии заявил, что объявление о перезапуске сразу после утверждения — это «слишком поспешный шаг», а 34 группы заявили, что результаты не должны служить мандатом на возобновление работы станции.",
     "city": "屏東"
   },
   {
@@ -23815,14 +23936,14 @@
     "city": "台中"
   },
   {
-    "title": "Văn hóa dệt thổ cẩm của các dân tộc bản địa Đài Loan: Dệt ký ức gia đình lên cơ thể",
+    "title": "Văn hóa dệt vải của các dân tộc bản địa Đài Loan: Dệt lại ký ức gia đình lên thân mình",
     "lat": 24.752993,
     "lng": 121.757031,
     "category": "culture",
     "region": "north",
     "link": "/culture/indigenous-weaving-taiwan",
     "lang": "zh-TW",
-    "desc": "Từ sợi cây gai dầu Thái Nhã, trang phục trăm năm của người Xa Hạ đến kỹ thuật dệt xen kẽ của người Bê Nam, bài viết lý giải cách thức nghề dệt kết nối sinh mệnh phụ nữ, dòng tộc, bản sắc dân tộc, trật tự nghi lễ và sự hồi sinh văn hóa đương đại; đồng thời xem xét trách nhiệm và giới hạn của bảo tàng, truyền thống bộ lạc và hệ thống tài sản văn hóa trong việc lưu giữ kỹ thuật truyền thống.",
+    "desc": "Từ việc trồng, tước sợi, se chỉ đến nhuộm màu cây gai dầu của người Atayal đều đòi hỏi thời gian và ký ức trong từng bước thực hiện. Để chuẩn bị cho đại lễ mười năm tại đèo Basda, các nữ thợ dệt Saisiyat ở Miêu Lật đã dành ba năm để học lại kỹ thuật vốn đã bị gián đoạn và tái chế mười bộ trang phục sau khi đối chiếu với những chiếc áo dài được lưu giữ trong bảo tàng từ gần một thế kỷ trước. Người dân tộc Puyuma sử dụng kỹ thuật dệt kẹp và hoa văn hình thoi để thể hiện trật tự bản sắc, và đã được đăng ký là nghề thủ công truyền thống của huyện Đài Đông vào năm 2024. Từ vòng đời của người phụ nữ, các quy phạm gaga cho đến việc lưu trữ trong bảo tàng và sự truyền dạy trong bộ lạc, câu hỏi về việc những tấm vải này được bảo tồn như thế nào và ai là người quyết định cách thức truyền thừa vẫn luôn là một vấn đề tiếp diễn.",
     "city": "宜蘭"
   },
   {
@@ -23936,25 +24057,25 @@
     "city": "嘉義"
   },
   {
-    "title": "Đường Cổ Linh: Phố sách người Nhật để lại, thiếu niên của Dương Đức Xương, cung điện của Quốc phủ",
+    "title": "Phố Cổ Lĩnh: Con phố sách người Nhật để lại, thanh niên của Dương Đức Xương, cung điện của Chính phủ Quốc dân",
     "lat": 25.029329,
     "lng": 121.562745,
     "category": "geography",
     "region": "north",
     "link": "/geography/guling-street",
     "lang": "zh-TW",
-    "desc": "Đường Cổ Linh là một con đường dài 1,2 km tại Đài Bắc, năm 1922 gọi là Trấn Cửu Giang Trấn, năm 1947 mượn tên Cổ Linh của núi Lô Sơn tại Giang Tây để đổi tên. Sau chiến tranh, sách người Nhật để lại được bày bán ven đường, trở thành phố sách cũ đầu tiên của Đài Loan, thời kỳ thịnh vượng nhất có hơn hai trăm quầy sách. Năm 1961, Mao Vũ 16 tuổi đâm chết Lữu Mẫn 15 tuổi trên con đường này, Dương Đức Xương đã quay thành phim. Quầy sách đã dời đi, nhưng bảo tàng lịch sử kiểu cung điện và ao sen năm 1921 vẫn còn đó.",
+    "desc": "Một con đường dài 1,2 km tại Đài Bắc, năm 1922 khi đổi tên phường gọi là Phường Tả Cửu Gian, đến năm 1947 mới mượn tên Cổ Lĩnh của núi Lư Sơn (Giang Tây) để đặt tên. Năm 1945 người Nhật bị đưa về nước, những cuốn sách không mang đi được bày bán ròng rã bên đường với giá rẻ, Thư quán Tùng Lâm khai trương cùng năm, nơi đây trở thành phố sách cũ đầu tiên của Đài Bắc, lúc đỉnh cao có hơn 200 cửa hàng. Năm 1961, Mao Vũ 16 tuổi đâm chết Lưu Mẫn 15 tuổi trên con phố này, 30 năm sau Dương Đức Xương quay thành phim dài 237 phút. Các quầy sách từ năm 1974 dời sang Trung tâm thương mại Quang Hoa, cụm bảo tàng kiểu cung điện và hồ sen năm 1921 vẫn còn nguyên tại chỗ.",
     "city": "台北"
   },
   {
-    "title": "Huyện Miêu Lịch: Huyện Khách Gia cứng đầu, tám năm bầu ra huyện trưởng khiến nợ quỹ huyện tăng gấp đôi",
+    "title": "Huyện Miêu Lật: Vùng đất người Khách Gia kiên cường, dùng 8 năm để bầu ra một vị Huyện trưởng khiến nợ công ngân sách tăng gấp đôi",
     "lat": 24.563201,
     "lng": 120.825351,
     "category": "geography",
     "region": "central",
     "link": "/geography/miaoli-county",
     "lang": "zh-TW",
-    "desc": "Thời kỳ Nhật trị, camphor của Miêu Lịch chiếm 95% toàn Đài Loan, Tam Nghĩa khởi nghiệp từ việc chế biến gốc cây camphor để làm điêu khắc gỗ. Năm 2002, xã Bắc Hà, huyện Công Quản tổ chức lễ hội Hoa Dầu Tong đầu tiên. Năm 2008, Lục Chính Hồng tiếp nhận huyện với nợ 202 tỷ, khi rời nhiệm năm 2014 sổ sách ghi nợ 676 tỷ. Giữa chừng xảy ra vụ Chu Phùng Mẫn uống thuốc trừ sâu, vụ cưỡng chế nhà thuốc Trương, và tòa nhà Nhà tròn Khách Gia 1,2 tỷ bị xây thành ổ muỗi. Hôm nay, 530.000 người sống trong huyện này, nơi tỷ lệ Khách Gia 62,5% là cao thứ hai toàn Đài Loan.",
+    "desc": "Thời kỳ Nhật trị, sản lượng long não của Miêu Lật từng chiếm 95% toàn Đài Loan; người dân Tam Nghĩa đã khởi nghiệp từ những gốc cây còn lại sau khi chưng cất long não để làm điêu khắc gỗ; năm 1958, ba người dân làng Đại Hồ đã gánh cây giống dâu tây từ Lô Châu về; năm 2002, thôn Bắc Hà, Công Quán tổ chức Lễ hội Hoa Đồng tử lần đầu tiên. Năm 2008, Lưu Chính Hồng tiếp quản huyện với khoản nợ khoảng NT$20,2 tỷ, đến khi mãn nhiệm vào năm 2014, con số trên sổ sách đã lên tới NT$67,6 tỷ; giữa giai đoạn đó là bi kịch cụ bà Chu Phùng Mẫn 73 tuổi uống thuốc trừ sâu, tiệm thuốc họ Trương bị máy xúc san phẳng, và tòa nhà tròn Khách Gia trị giá NT$120 triệu biến thành Bảo tàng Muỗi. Ngày nay, 530.000 người đang sinh sống tại huyện có tỷ lệ người Khách Gia cao thứ hai toàn Đài Loan (62,5%) này, nơi hai bản ngã cùng tồn tại song hành.",
     "city": "苗栗"
   },
   {
@@ -24002,14 +24123,14 @@
     "city": "台北"
   },
   {
-    "title": "Đường sắt Đài Loan ngầm hóa: Khi đường ray đã xuống lòng đất, các bài toán trên mặt đất mới thực sự bắt đầu",
+    "title": "Đường sắt Đài Loan ngầm hóa: Khi đường ray xuống lòng đất, bài toán trên mặt đất mới thực sự bắt đầu",
     "lat": 22.623662,
     "lng": 120.302945,
     "category": "geography",
     "region": "south",
     "link": "/geography/taiwan-rail-undergrounding",
     "lang": "zh-TW",
-    "desc": "Đài Bắc triển khai bốn dự án trong hơn 20 năm để đưa đường sắt nội đô xuống ngầm; Cao Hùng dùng 12 năm với kinh phí gần 100 tỷ NT$; Đài Nam dự kiến thông xe vào tháng 10/2026. Từ việc chuyến tàu đầu tiên tại Cao Hùng bị trễ 34 phút, đến việc dự án \"Song Tinh\" cạnh ga Đài Bắc phải chờ hơn 30 năm mới khởi công, bài viết dựa trên dữ liệu chính thức từ Đài Bắc, Cao Hùng và Đài Nam để phân tích những thách thức còn tồn đọng sau khi đường ray đã được ngầm hóa.",
+    "desc": "Rạng sáng ngày 14 tháng 10 năm 2018, chuyến tàu hướng về phía Nam đầu tiên sau khi dự án ngầm hóa đường sắt Cao Hùng đi vào hoạt động đã bị trễ 34 phút. Công trình dài 15,37 km này, với tổng kinh phí gần NT$100 tỷ và thời gian thi công kéo dài 12 năm, đã biến việc thông xe thành điểm khởi đầu cho một danh sách các vấn đề khác. Đài Bắc đã mất hơn 20 năm với bốn dự án chuyên biệt để đưa đường sắt đô thị xuống lòng đất; Tainan từ khi quy hoạch vào năm 1991 đến tận năm 2026 mới chính thức thông xe, trong khi người dân dọc tuyến vẫn đang phải gánh khoản vay mua nhà. Việc ngầm hóa đường ray giải quyết được vấn đề đường sắt chia cắt thành phố, nhưng việc biến không gian mặt đất vừa giải phóng được thành cái gì lại là một bài toán khác cần nhiều thời gian hơn để tính toán.",
     "city": "高雄"
   },
   {
@@ -24079,14 +24200,14 @@
     "city": "新北"
   },
   {
-    "title": "E-Da World: Một thành phố trên đỉnh núi Cao Hùng, công viên giải trí chỉ là cánh cửa",
+    "title": "E-Da World: Thành phố trên đỉnh núi ở Cao Hùng, nơi công viên chủ đề chỉ là cổng vào",
     "lat": 22.75042,
     "lng": 120.385848,
     "category": "lifestyle",
     "region": "south",
     "link": "/lifestyle/e-da-world",
     "lang": "zh-TW",
-    "desc": "Mùa đông năm 2010, E-Da World khai trương trên núi Quan Âm tại Đại Thụ, Cao Hùng. Trên diện tích 90 ha, nơi đây quy tụ công viên chủ đề Hy Lạp, trung tâm thương mại Outlet đầu tiên của Đài Loan, hai khách sạn và một khu đại học. \"Vua thép\" Lâm Nghĩa Thủ (Lin Yi-shou) đã dành 30 năm và NT$50 tỷ để xây dựng một thành phố tại miền Nam Đài Loan nhằm thu hẹp khoảng cách phát triển giữa hai miền. Sau 15 năm, dù pháo hoa đón năm mới vẫn rực rỡ, nhưng dự án giai đoạn hai đang gặp bế tắc và doanh thu chưa đạt kỳ vọng, cho thấy một thành phố không thể tự lớn mạnh chỉ bằng việc xây dựng xong.",
+    "desc": "Mùa đông năm 2010, E-Da World khai trương trên núi Quan Âm, quận Đại Thụ, Cao Hùng: 90 héc-ta đất đồi gom trọn một công viên chủ đề mang chủ đề Hy Lạp, trung tâm outlet đầu tiên của Đài Loan, hai khách sạn và cả một thị trấn đại học. Ông trùm thép Lâm Nghĩa Thủ (Lin I-shou) đã bỏ ra 30 năm và 50 tỷ đô la Đài Loan mới, với tham vọng dựng một thành phố ở miền Nam Đài Loan để thu hẹp khoảng cách Bắc – Nam. Mười lăm năm sau ngày khai trương, pháo hoa đón giao thừa vẫn rực rỡ mỗi năm, nhưng giai đoạn hai của dự án đã mắc kẹt, doanh thu không đạt như kỳ vọng — một thành phố không tự lớn lên chỉ vì đã được xây xong.",
     "city": "高雄"
   },
   {
@@ -24189,14 +24310,14 @@
     "city": "台北"
   },
   {
-    "title": "Nhà ở quốc gia và công lý cư trú: Những căn nhà giá rẻ do chính phủ xây dựng, cuối cùng trở thành thang máy tài sản cho ai?",
+    "title": "Nhà ở quốc gia và công bằng cư trú: Những căn nhà giá rẻ do chính phủ xây dựng cuối cùng trở thành thang nâng tài sản cho ai?",
     "lat": 25.029647,
     "lng": 121.557821,
     "category": "society",
     "region": "north",
     "link": "/society/public-housing-justice",
     "lang": "zh-TW",
-    "desc": "Năm 1985, nhà ở quốc gia Thành Công (Sheng-chong) có giá 67.000 Đài tệ/ping không ai mua, một trưởng thôn đã gom góp 400.000 Đài tệ tiền đặt cọc để mua; bốn mươi năm sau, cùng một địa chỉ đó giá đã tiệm cận 1 triệu Đài tệ/ping. Nhà ở quốc gia vốn là công cụ \"giúp người dân mua được nhà\", nhưng chưa từng lắp đặt cơ chế thu hồi giá trị gia tăng, khiến trợ cấp công cộng cuối cùng biến thành tài sản cá nhân của những người mua sớm. Năm 2026, Đào Viên đã lắp lại cơ chế đó, coi như một sự thừa nhận sai lầm cho chính sách nhà ở quốc gia.",
+    "desc": "Năm 1985, nhà ở Thành Công (Cheng Kung) với mức giá 67.000 Đài tệ mỗi ping vẫn còn tồn kho, nhưng bốn mươi năm sau, giá trung bình của cùng một địa chỉ đó đã tiến gần mức một triệu Đài tệ mỗi ping. Sau khi luật được ban hành vào năm 1975 và chính phủ xây dựng nhà ở quốc gia để bán cho các hộ gia đình có thu nhập thấp hơn, vốn dĩ đã thiết lập một vòng lặp khép kín yêu cầu người nhận chuyển nhượng phải có đủ tư cách mua, việc sửa đổi luật vào năm 2002 đã xóa bỏ quy định này khiến chúng chính thức bước vào thị trường tự do; kết quả là sự gia tăng giá trị nhờ trợ cấp công cộng đều thuộc về những người mua sớm. Năm 2015, các điều khoản bị bãi bỏ để chuyển sang mô hình nhà ở xã hội chỉ cho thuê không bán; đến tháng 5 năm 2026, dự luật về nhà ở có khả năng chi trả tại Đào Viên đã được thông qua lần ba, nhằm tái lập rào cản ngăn chặn việc bán lại với giá vượt quá giá mua ban đầu, trong khi Bộ Nội vụ lại chủ trương quay trở lại mô hình chỉ cho thuê không bán.",
     "city": "台北"
   },
   {

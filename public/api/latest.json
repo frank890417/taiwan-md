@@ -1,280 +1,316 @@
 {
-  "_generated": "2026-12-04T22:06:39.936Z",
+  "_generated": "2026-12-05T22:05:31.060Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "台灣與核能的討論：核三的 589 項審查意見之後，社會共識還沒有一把尺",
-        "desc": "2026 年 9 月核安會提出 589 項審查意見，核定台電的核三再運轉計畫。重啟三條件裡，社會有共識怎樣才算，法規沒有寫。11 月 28 日投票的第 22 案公投，12 月 4 日經中選會公告通過，同意約 743 萬票、不同意約 456 萬票；投票前國民黨要把民調的近八成化成政策，民進黨團幹事長說通過就重啟「跳得太快」，34 個團體說不應拿它當重啟授權。",
+        "title": "林爽文事件：清帝國如何重新學會治理臺灣",
+        "desc": "1786 年底起於中部的林爽文事件，不只是一場被清廷稱為平定的民變，也迫使帝國改變臺灣的港口、屯丁與築城政策。",
+        "category": "history",
+        "href": "/history/%E6%9E%97%E7%88%BD%E6%96%87%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-05T23:22:04+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣花磚：從日本窯廠目錄訂來的磚，怎麼變成屋脊上的祝福",
+        "desc": "台灣花磚是日治時期從日本進口的彩釉浮雕磁磚，常見說法落在 1915 至 1935 年，戰時停產。它在日本窯廠是目錄裡的編號商品，到了台灣卻被嵌上屋脊與外牆，替一戶人家講富貴與多子。從一次耗時四小時的切牆搶救寫起，談花磚怎麼來、為何消失，以及嘉義台灣花磚博物館的人把它救回來所付出的代價與爭議。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E8%8A%B1%E7%A3%9A",
+        "date": "2026-12-05T23:22:04+08:00",
+        "readingTime": 7,
+        "image": "/article-images/culture/jingwei-jiying-temple-flower-tiles.webp"
+      },
+      {
+        "title": "台灣鐵窗花：一扇防盜窗，怎麼焊出一戶人家的自傳",
+        "desc": "1950 至 1970 年代，鐵窗花隨著台灣住宅與鋼鐵供應一起普及。它原本為了防盜，後來卻把屋主的職業、信仰、旅行與家庭記憶留在街道立面上。從 1958 年立法院 48 格窗花、台中北屯的住宅窗格，到鹿港與安平老屋的街區脈絡，這些鐵件讓人看見老屋如何同時保護生活，也把生活展示給街道與後來的讀者，並理解保存與使用之間的拉扯。",
+        "category": "culture",
+        "href": "/culture/%E9%90%B5%E7%AA%97%E8%8A%B1",
+        "date": "2026-12-05T23:22:04+08:00",
+        "readingTime": 8,
+        "image": "/article-images/culture/beitun-houses-window-grills.webp"
+      },
+      {
+        "title": "台灣民主實驗室：從 2019 年的貼紙地圖到 China Index，研究境外對台灣的資訊操作",
+        "desc": "2019 年，吳銘軒在菲律賓一場沒有人穿鞋的東南亞數位權利營，與參加者用紅橙綠三色貼紙標出中國的影響力，他回憶那是 China Index 的起點。台灣民主實驗室此後發表指數、選舉觀察報告與民意調查，也在報告裡寫下假說與研究限制。它的指數方法受到學者評論，資金來源則成為政治人物質疑、各方公開回應的題目。",
         "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E8%88%87%E6%A0%B8%E8%83%BD%E7%9A%84%E8%A8%8E%E8%AB%96",
-        "date": "2026-12-04T21:05:00+08:00",
-        "readingTime": null,
-        "image": "/article-images/society/maanshan-nuclear-plant-2017.webp"
+        "href": "/society/%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%AF%A6%E9%A9%97%E5%AE%A4",
+        "date": "2026-12-05T23:22:04+08:00",
+        "readingTime": 14,
+        "image": ""
       },
       {
-        "title": "台灣公投制度：1947 年就寫進憲法，等了 56 年才等到一部法",
-        "desc": "2026 年 11 月 28 日跟九合一選舉同日投票的公投第 22 案「廢除非核家園」，中選會 12 月 4 日公告通過。這條線往回追，是 1947 年憲法裡就寫下的創制與複決、2003 年才立法的公投法、2018 年十案綁大選的排隊夜晚，以及 2019 年把公投和大選分開、2025 年又綁回來的鐘擺。",
-        "category": "politics",
-        "href": "/politics/%E5%8F%B0%E7%81%A3%E5%85%AC%E6%8A%95%E5%88%B6%E5%BA%A6",
-        "date": "2026-12-04T21:05:00+08:00",
+        "title": "台灣的事實查核生態：教育基金會、部落格長成的公司與志工寫查證回應的機器人",
+        "desc": "2025 年 12 月 7 日，Cofacts 在板橋辦第 50 次志工查核培訓，25 個名額全滿，活動頁寫著查核過程沒有標準格式。台灣事實查核中心則規定報告公布前至少三人核校。MyGoPen 從創辦人替岳母破解詐騙的部落格長成公司，旁邊還有 Meta 與 LINE 的查證計畫，以及行政院的即時澄清專區。同樣在查假訊息，各家怎麼運作、經費來自哪裡、如何說明自己的獨立性，說法各不相同。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E7%9A%84%E4%BA%8B%E5%AF%A6%E6%9F%A5%E6%A0%B8%E7%94%9F%E6%85%8B",
+        "date": "2026-12-05T23:22:04+08:00",
         "readingTime": 13,
         "image": ""
       },
       {
-        "title": "沈伯洋：他研究中國認知戰，後來被中國公安立案偵查",
-        "desc": "犯罪學者沈伯洋大學時參觀少年監獄，兩個拖地的少年向他鞠躬道謝；他後來研究中共對台資訊戰、共同創辦黑熊學院，二〇二五年被重慶公安以涉嫌分裂國家罪立案偵查。二〇二六年他代表民進黨參選台北市長，十一月二十八日以 45.69% 落敗，是民進黨在台北市長選舉史上的第二高票。",
-        "category": "people",
-        "href": "/people/%E6%B2%88%E4%BC%AF%E6%B4%8B",
-        "date": "2026-12-04T08:43:15+08:00",
-        "readingTime": 30,
-        "image": "/article-images/people/puma-shen-election-2024.webp"
-      },
-      {
-        "title": "蔣萬安：律師出身的台北市長，第一次以現任身分連任",
-        "desc": "2023 年 1 月，剛上任的蔣萬安戴著安全帽走進大巨蛋，說要符合法律規定才給使用執照。四年裡他經手輝達落腳北士科、都更與免費營養午餐，拆了公館圓環，提議遷走松山機場，警方搜索同志酒吧後他也出面道歉。2026 年 11 月 28 日，他代表國民黨以 78 萬 1,665 票、53.74% 連任台北市長。",
-        "category": "people",
-        "href": "/people/%E8%94%A3%E8%90%AC%E5%AE%89",
-        "date": "2026-12-04T08:43:15+08:00",
-        "readingTime": 25,
-        "image": "/article-images/people/chiang-wan-an-council-interpellation-2023.webp"
-      },
-      {
-        "title": "金馬獎：從只收國語片到不問國籍，自家電影常輸也不把門關上",
-        "desc": "1963 年，反串梁山伯的香港演員凌波來台北領獎，評審拿不定該給影帝還是影后，另開了一個特別獎。這座 1962 年只收國語片、要「配合國策」的獎，後來一屆一屆放寬誰能報名，1996 年納入大陸片，2007 年起不以華語為主的片也能報名。台灣片常因此在自家輸掉最佳劇情片，門沒有關回去。2026 年第 63 屆，這座獎給了香港片。",
-        "category": "art",
-        "href": "/art/%E9%87%91%E9%A6%AC%E7%8D%8E",
-        "date": "2026-12-04T02:59:53+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
-      },
-      {
-        "title": "台灣無人機產業：從台中玩具飛機到藍色清單，一張入場券給了雷虎",
-        "desc": "2025 年 9 月 21 日，雷虎科技的 Overkill FPV 自殺無人機通過美國國防部藍色清單（Blue UAS Cleared List）認證——台灣第一家，也是截至目前唯一一家。整份清單上 39 個整機平台、165 個元件，台灣只佔其中一個位子。2026 年 4 月四位美國跨黨派參議員共同提案《Blue Skies for Taiwan Act》要求建立台灣廠商快速通道；法案存在本身揭露一件事：台灣進得太慢，連美國自己都得立法降門檻。一家在台中做了四十六年遙控玩具飛機的公司，正計畫在俄亥俄州蓋第二座工廠。",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%94%A2%E6%A5%AD",
-        "date": "2026-12-04T00:50:30+08:00",
-        "readingTime": 16,
-        "image": "/article-images/technology/chung-shyang-ii-uav-2007.webp"
-      },
-      {
-        "title": "周子瑜",
-        "desc": "十三歲離家赴韓的台南女孩，2015年隨TWICE出道，47天後在韓國綜藝上拿起一面中華民國國旗，8秒鐘的鏡頭被截圖，換來2016年1月15日一段90秒的道歉影片。影片在台灣總統大選前夜釋出，南華早報引述民調估計影響了134萬名年輕選民。此後十年她沒再對那90秒說過一個字，只是繼續跳舞、發專輯，直到2025年11月第一次回到高雄，對著5.5萬人念出親筆信。",
-        "category": "people",
-        "href": "/people/%E5%91%A8%E5%AD%90%E7%91%9C",
-        "date": "2026-12-03T23:47:54+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "林良：淺是淺，但是要淺而有味",
-        "desc": "1946年抱著一箱書從廈門下船到基隆的青年，1948年進入剛創刊的《國語日報》擔任兒童版編輯，從此寫了七十三年。他提出「淺語的藝術」，主張孩子值得被當成完整的讀者，「看圖說話」專欄從1951年寫到95歲離世前一週，累積近六千篇。散文集《小太陽》再版超過一百三十刷，2012年獲國家文藝獎，2018年成為台灣兒童文學史上最年長的得獎者。",
-        "category": "people",
-        "href": "/people/%E6%9E%97%E8%89%AF",
-        "date": "2026-12-03T23:47:54+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "蒼藍鴿：把白袍的距離搬到鏡頭前",
-        "desc": "台大醫學系畢業的兒科醫師，現任蘋果樹北大分院主治醫師，2017年起經營「蒼藍鴿的醫學天地」。他從硬知識影片轉向醫療劇解析與時事評論，疫情期間以疫苗解說進入公共討論，秉持「用觀眾聽得懂的方式解釋醫學」：YouTube做影劇解析、Podcast談醫療新聞、方格子保留長文，也出版書籍、主持講座，長期在專業、表演與商業合作之間守住公正界線。",
-        "category": "people",
-        "href": "/people/%E8%92%BC%E8%97%8D%E9%B4%BF",
-        "date": "2026-12-03T23:47:54+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "阿神：十一年日更之後，「永久停更」為何仍有新片",
-        "desc": "自述十一年間每天日更從未中斷的台灣遊戲實況創作者，2009年建立頻道，2021年停止日更、放下YouTube正職改為佛系上傳，2023年宣布主頻道自10月15日起永久停止更新，只保留直播與和馬田共同製作的「搞神馬」。三年後主頻道重新出現Minecraft合作長片，頻道簡介仍寫著「退休我爽才拍片」：退休撤回的不是創作本身，是觀眾曾握有的固定下集日。",
-        "category": "people",
-        "href": "/people/%E9%98%BF%E7%A5%9E",
-        "date": "2026-12-03T23:47:54+08:00",
-        "readingTime": 18,
-        "image": "/article-images/people/ashan-2026-return-minecraft.webp"
-      },
-      {
-        "title": "選舉公報：國家配發的公平基準，候選人自費競選文宣的分流",
-        "desc": "依《公職人員選舉罷免法》第47條，選務機關須彙集候選人相片、學經歷與政見編印公報，於投票日二日前送達選區各戶，制度可溯至1980年，全國性選舉印製超過兩千萬份。公報由國家配發、候選人自填，選務機關只做形式審查、不判斷政見內容；競選文宣由候選人自費，受經費上限與政治獻金規範。同樣的國家配發設計，日本與韓國也有，美國與英國則交由各州或候選人自費處理。",
-        "category": "politics",
-        "href": "/politics/%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1",
-        "date": "2026-12-03T23:47:54+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "台灣建築",
-        "desc": "排灣與魯凱族的乾砌石板屋能隨地震搖擺而不崩塌，荷蘭人用稜堡制重建紅毛城，森山松之助留下二十多棟紅磚廳舍，王大閎以哈佛訓練為現代建築奠基，台北101用六百六十噸阻尼球站穩地震帶，黃聲遠則在宜蘭稻田間蓋起沒有圍牆的公共建築。四百年來原住民、荷蘭人、日本人與漢人的營造智慧在這座島上碰撞，威尼斯建築雙年展曾以「在全球化中堅持地方性」形容這種混血特質。",
-        "category": "art",
-        "href": "/art/%E5%8F%B0%E7%81%A3%E5%BB%BA%E7%AF%89",
-        "date": "2026-12-03T22:52:14+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "閃靈：把台灣歷史唱進黑金屬的樂團",
-        "desc": "1995年在台北成團，被《Taipei Times》描述為台灣第一支黑金屬樂團。以黑金屬、二胡、台語、台灣神話與亡靈敘事為核心，把林投姊、霧社事件、二二八事件、高砂義勇隊、白色恐怖與台灣主權議題推上國際金屬舞台，2003年以《永劫輪迴》拿下第14屆金曲獎最佳樂團。它不是主唱林昶佐從政前的背景板，而是由Freddy、Doris、Jesse、Dani、CJ等團員共同撐出的完整創作體。",
-        "category": "music",
-        "href": "/music/%E9%96%83%E9%9D%88",
-        "date": "2026-12-03T22:52:14+08:00",
-        "readingTime": null,
-        "image": "/article-images/music/chthonic-wacken-2019.webp"
-      },
-      {
-        "title": "張忠仁與張忠義：分開身體之後，人生才剛開始",
-        "desc": "1976年12月23日，高雄前鎮的接生房裡，助產士先看見一個嬰兒的頭、三隻腳，最後才看見另一個孩子的身體與頭。三年後，臺大醫院以36人多科團隊接力12小時，完成亞洲第一對成功分割的三肢坐骨連體男嬰手術。但手術不是句點：之後的病痛、義肢、復健、工作、家庭與媒體注視，讓兩兄弟在40年裡慢慢長出各自的人生，也讓台灣重新思考醫療突破與個人自主的距離。",
-        "category": "people",
-        "href": "/people/%E5%BC%B5%E5%BF%A0%E4%BB%81%E8%88%87%E5%BC%B5%E5%BF%A0%E7%BE%A9",
-        "date": "2026-12-03T22:52:14+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/ntu-hospital-old-building.webp"
-      },
-      {
-        "title": "洪醒夫：提早隕落的鄉土文學巨星",
-        "desc": "1949年生於彰化二林一個世代務農的貧苦家庭，本名洪媽從，是家中長子。白天在台中新社大南國小與神岡社口國小任教，夜晚在教職員宿舍的檯燈下，以〈黑面慶仔〉、〈散戲〉、〈吾土〉為急速解體的農村立傳，不喊政治口號，只憑飽滿的生活細節讓農民發聲，〈散戲〉與〈紙船印象〉長年選入國高中課本。1982年安迪颱風夜，他在返家途中因車禍驟逝，得年三十二歲。",
-        "category": "people",
-        "href": "/people/%E6%B4%AA%E9%86%92%E5%A4%AB",
-        "date": "2026-12-03T22:52:14+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "鄭宜農：用最陌生的語言寫最誠實的歌——從 2016 身份公開到 2023 金曲台語雙獎的七年",
-        "desc": "1987年生於宜蘭，父親是導演鄭文堂，母親是曾駐唱的資深音樂人。2007年以父親執導的《夏天的尾巴》女主角兼編劇、配樂出道，入圍金馬獎最佳新演員；2011年首張專輯《海王星》全為國語創作；2016年在Facebook公開同志身份，同月與前夫楊大正簽字離婚；2022年發行首張全台語專輯《水逆》，2023年拿下金曲獎最佳台語女歌手與最佳台語專輯雙獎，留下「台語教我低頭」的得獎感言。",
-        "category": "people",
-        "href": "/people/%E9%84%AD%E5%AE%9C%E8%BE%B2",
-        "date": "2026-12-03T22:52:14+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "台灣原住民族織布文化：把家族記憶織回身上",
-        "desc": "泰雅族的苧麻從種植、剝麻、捻線到染色，每一步都需要時間與記憶。苗栗賽夏織女為了巴斯達隘十年大祭，對照博物館裡近百年前收藏的長衣，花三年重學已中斷的技術、重製十件服飾。卑南族以夾織與菱形紋展現身分秩序，二零二四年登錄為臺東縣傳統工藝。從女性生命、gaga 規範到博物館典藏與部落傳習，這些布料如何被保存、由誰決定怎麼傳，是持續被追問的問題。",
-        "category": "culture",
-        "href": "/culture/%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%B9%94%E5%B8%83",
-        "date": "2026-12-03T22:44:27+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "台灣獨立書店文化：一本書如何變成一個地方的客廳",
-        "desc": "從一九一二年台中瑞成書局、蔣渭水的文化書局，到一九八二年開業的唐山書店與溫羅汀巷弄，台灣書店從啟蒙與社會運動的空間，走向被折扣戰、房租與數位閱讀壓縮的零售業。當連鎖與網路通路改寫價格，關山、坪林、長濱與澎湖的微型書店改用選書、講座、咖啡與地方採集活下去。這裡追蹤書店如何成為地方的客廳，並檢視補助、物流與勞動背後的真實成本。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E7%8D%A8%E7%AB%8B%E6%9B%B8%E5%BA%97",
-        "date": "2026-12-03T22:44:27+08:00",
+        "title": "台灣的企鵝：屏東鋪碎冰的零度館，海生館的企鵝標售，和向日本借來的國王企鵝",
+        "desc": "2023 年的報導記錄，位在屏東的海生館，飼育員每天早上 8 點先在企鵝走的路上鋪一層碎冰，館內長年維持在零度，館外是氣象署歸為終年炎熱的西南區。台北市立動物園在 2020 年向日本借來一對國王企鵝配對，2023 年全台的國王企鵝只有 15 隻，海生館的企鵝卻在 2022 年多到約 140 隻，辦了第三次公開標售。冷氣做得出零度，做不出剛好的企鵝隻數。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E7%9A%84%E4%BC%81%E9%B5%9D",
+        "date": "2026-12-05T23:22:04+08:00",
         "readingTime": 13,
-        "image": "/article-images/culture/penghu-independent-bookstore-exterior.webp"
+        "image": ""
       },
       {
-        "title": "東港迎王平安祭典：一艘不下水的船，如何載走地方的記憶",
-        "desc": "三年一科，屏東東港以八天七夜的科儀迎來代天巡狩的王爺，最後把精心打造的王船在海邊送上火焰。這場國家重要民俗不只是燒王船：從前一年開始的造船、請王、遶境、王船法會到送王，七角頭轎班、造船師傅與家戶添載撐起整套分工。東港人用「哪一科」標記婚姻與出生，說明祭典已成為地方共同年曆。這裡從王船、七角頭與文化資產保存，理解這項民俗如何在當代延續。",
+        "title": "台灣新偶像世代",
+        "desc": "2001 年 S.H.E 出道後，台灣整整十九年沒有再出現能相提並論的偶像團體。2020 年，製作人詹仁雄投入 1.3 億新台幣開播《菱格世代 DD52》，104 位女孩站上選秀舞台。此後六年，五個節目拿下四座金鐘獎，超過五十位偶像出道。但 DD52 冠軍團 G.O.F 的社群聲量在三個出道團體裡最低，原子少年七個男團出道一年後人氣「斷層式下滑」。台灣沒有常態性的打歌節目，偶像出道之後幾乎沒有固定的舞台可以站。",
         "category": "culture",
-        "href": "/culture/%E6%9D%B1%E6%B8%AF%E8%BF%8E%E7%8E%8B%E8%88%B9",
-        "date": "2026-12-03T22:44:27+08:00",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E6%96%B0%E5%81%B6%E5%83%8F%E4%B8%96%E4%BB%A3",
+        "date": "2026-12-05T15:29:14+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
+      {
+        "title": "冰河孑遺的微笑：台灣山椒魚的百年身世與科技守護之路",
+        "desc": "1919 年，日本學者楚南仁博在阿里山採集到一種前所未見的兩棲類。台灣有五種特有種山椒魚，牠們棲息在海拔 2000 公尺以上的溪流源頭，是世界小鯢屬分布的最南界。2016 年，賴俊祥博士在奇萊北峰調查時墜崖殉職。2023 年起，台大朱有田教授團隊與台灣大哥大合作人工孵化，觀霧山椒魚孵化率達 95%。2025 年 1 月，雪霸國家公園管理處公告，其中兩種的身分被錯認了百年。",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E5%B1%B1%E6%A4%92%E9%AD%9A",
+        "date": "2026-12-05T15:29:14+08:00",
         "readingTime": 15,
         "image": ""
       },
       {
-        "title": "丹丹漢堡：一碗麵線羹，和一個沒有往北走的速食品牌",
-        "desc": "一九八四年，丹丹漢堡在高雄前金區七賢二路開出第一家店，同一年麥當勞進入台灣。四十年來它的菜單同時放著漢堡、炸雞、薯條與麵線羹、瘦肉粥、米糕，門市長期集中在高雄、台南與屏東。二零零八年三十八家、二零一九年初四十三家的店數各有日期，而「為什麼不北上」至今沒有官方答案。這裡把能核對的地址、餐點與年份寫清楚，也把找不到的答案留在原地。",
-        "category": "food",
-        "href": "/food/%E4%B8%B9%E4%B8%B9%E6%BC%A2%E5%A0%A1",
-        "date": "2026-12-03T22:44:27+08:00",
-        "readingTime": 9,
-        "image": "/article-images/food/kaohsiung-city-sunset.webp"
-      },
-      {
-        "title": "台灣糕餅文化",
-        "desc": "1877 年鹿港玉珍齋在清光緒年間開店，鳳眼糕的配方五代人傳了一百四十八年。從神岡阿明師把麥芽餅改良成太陽餅、日治一福堂的鳳梨大餅被縮小方塊化，到豐原寶泉發明蛋黃酥、微熱山丘用土鳳梨帶動二百七十公頃契作，油皮包油酥的千層工藝撐起日銷四十萬顆的流心酥、漢餅 Gelato，以及世界麵包冠軍開賣不到三十秒完售的紅土蛋黃酥。一百五十年裡換了無數張臉，餡料的層次大致沒變。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E7%B3%95%E9%A4%85%E6%96%87%E5%8C%96",
-        "date": "2026-12-03T22:44:27+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "三鶯線：14.29 公里的通勤捷徑，和高架下尚未結束的城市協商",
-        "desc": "2026 年 6 月 30 日正式通車的三鶯線，全長 14.29 公里、設 12 座車站，從土城頂埔串聯三峽到鶯歌，轉乘板南線與臺鐵。兩節編組列車載客量 330 人，公車接駁與清晨晚間時段仍由既有路線補位；沿線噪音、麥仔園土地取得與居民居住權的問題，也隨列車進入日常。這篇文章從轉乘、運能與土地治理，記錄一條捷運如何被城市真正使用。",
-        "category": "geography",
-        "href": "/geography/%E4%B8%89%E9%B6%AF%E7%B7%9A",
-        "date": "2026-12-03T22:20:13+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "群島思維：把台灣放回馬來世界這一塊地圖",
-        "desc": "把台灣地圖往南旋轉 30 度，看見的是另一張地圖：台灣是馬來世界 Nusantara 的東北端、南島語族四億人的語言原鄉、太平洋擴散的起點。3500 年前花蓮豐田的玉玦已出現在菲律賓、越南、泰國的考古遺址；語言學家 Blust 推算南島十大支系九個在台灣；蘭嶼達悟語與巴丹 Ivatan 語有六成相通。這篇文章把這張被遺漏的地圖補回來。",
-        "category": "culture",
-        "href": "/culture/%E7%BE%A4%E5%B3%B6%E6%80%9D%E7%B6%AD",
-        "date": "2026-12-03T22:20:13+08:00",
-        "readingTime": null,
-        "image": "/article-images/culture/austronesian-migration-map.webp"
-      },
-      {
-        "title": "麥當樂：台北車站前先出現的台灣漢堡店，六年後才遇見原版",
-        "desc": "1978 年 7 月 8 日，台北車站前、希爾頓飯店對面，一家名叫「麥當樂」的美式速簡餐廳開幕，供應漢堡、薯條與奶昔，二樓設座位，想用十幾分鐘解決一頓午餐。它不是美國麥當勞，而是紡織業者陳進丁花五個月研究、由本地人員經營的先行實驗；六年後原版進場，它逐漸停業。從這間消失的店，可以看見台灣城市生活與品牌主權如何在 1980 年代交會。",
-        "category": "food",
-        "href": "/food/%E9%BA%A5%E7%95%B6%E6%A8%82",
-        "date": "2026-12-03T22:20:13+08:00",
+        "title": "台灣步道文化與公民守護",
+        "desc": "2002 年，林宗弘與徐銘謙發起「石階再見」，請山友把各地破壞步道的工程照片寄來。2006 年黃武雄、小野、徐仁修發起千里步道運動，2012 年協會提出「天然步道零損失，水泥步道零成長」。2024 年 6 月發起的 iTrail 台灣步道守護網，到 2026 年 10 月累積 2702 筆回報。協會志工調查雙北郊山步道鋪面，2014 年公布台北市水泥步道比例將近 75%，十年後複查降到 47%，雙北水泥鋪面卻仍淨增約 22 公里。",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E6%AD%A5%E9%81%93%E6%96%87%E5%8C%96%E8%88%87%E5%85%AC%E6%B0%91%E5%AE%88%E8%AD%B7",
+        "date": "2026-12-05T15:29:14+08:00",
         "readingTime": 8,
         "image": ""
       },
       {
-        "title": "蔡黑皮：那個背著捷運站名長大的男孩，把台灣裝進了 26 萬人的訂閱",
-        "desc": "2002 年出生的蔡覲安，高中時因覺得沒人做交通主題而開始拍片，第一支作品是台北捷運冷知識。他一人包辦資料、地圖、腳本與剪輯，以「鐵道吧」系列累積百部交通建設影片；2025 年初停更九個月後於頻道十二週年改名回歸，推出「臺灣三六零」鄉土系列，把鏡頭對準烏坵這類被遺忘的角落，同年獲第 26 屆金路獎特殊貢獻獎，影片更被收進高中地理教科書。",
+        "title": "呱吉：從「選里長」企劃到「上班不要看」熄燈，政治實驗留下了什麼",
+        "desc": "呱吉把原本打算拍成實境秀的選里長企劃，推進成一場從網路走進議會的民主開箱。他的故事不只關於網紅參政，也關於個人魅力如何變成公共溝通，以及一個內容團隊如何在流量、政治表態與組織成本之間耗盡。",
         "category": "people",
-        "href": "/people/%E8%94%A1%E9%BB%91%E7%9A%AE",
-        "date": "2026-12-03T22:20:13+08:00",
-        "readingTime": 13,
-        "image": "/article-images/people/mrt-tamsui-line-train-2017.webp"
+        "href": "/people/%E5%91%B1%E5%90%89",
+        "date": "2026-12-05T15:29:14+08:00",
+        "readingTime": 12,
+        "image": "/article-images/people/taipei-city-council-hall-front-view-20201031.webp"
       },
       {
-        "title": "鐵牛伍嘉緯：「杰哥不要」紅了十三年，演杰哥的人從婉拒走到坦然接受",
-        "desc": "2013 年 7 月，在出版業上班的伍嘉緯對著鏡頭說「杰哥就是我演的」。他演的是國家教育研究院性平教學片《如果早知道：男生也會被性侵》裡的加害者，片中那句「杰哥不要」紅了十三年。他婉拒過所有要他再演杰哥的邀約、一度後悔，後來說要「坦然接受自己就是杰哥」，接手遊廣告、站上迷因音樂劇；2023 年他說，還想不到怎麼跟兒子解釋這是爸爸演過的角色。這支片原本要告訴學生的是：男生也會被性侵。",
+        "title": "婦女新知：一本雜誌怎麼把「家務事」送進法律",
+        "desc": "1982 年戒嚴時期，李元貞、曹愛蘭、鄭至慧等人創辦婦女新知雜誌社，月刊設法律專欄與讀者投書，從職場性騷擾與家庭主婦的托育困境談起。1987 年 1 月 10 日它與其他團體發起華西街大遊行，同年 11 月改組為基金會，1994 年起培養法律諮詢志工。2004 年它與民間團體組成聯盟遊說，性別平等教育法在 6 月 4 日三讀通過。而 1997 年的公娼事件，讓婦運內部對性工作、階級與改革策略的分歧浮上檯面。",
+        "category": "society",
+        "href": "/society/%E5%A9%A6%E5%A5%B3%E6%96%B0%E7%9F%A5",
+        "date": "2026-12-05T15:29:14+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣米其林：星光下的代價與重新定義",
+        "desc": "2018 年首本《米其林指南臺北》收錄 110 間餐廳、20 家摘星，2021 年綠星來到台灣表彰永續經營的餐廳，到 2025 年第八屆從台北一座城市擴展至七個縣市、419 間入選。真正改變的不是得星餐廳的生意，而是那些「幾乎夠格」的餐廳必須承擔追星成本，卻沒有相應客流支撐，反而比不參與這場遊戲的餐廳更慘。這是一場關於台灣餐飲業重新分級的故事。",
+        "category": "food",
+        "href": "/food/%E5%8F%B0%E7%81%A3%E7%B1%B3%E5%85%B6%E6%9E%97%E8%88%87%E7%B2%BE%E7%B7%BB%E9%A4%90%E9%A3%B2",
+        "date": "2026-12-05T09:04:52+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣資安產業發展",
+        "desc": "2001 年行政院設立國家資通安全會報，是台灣資安體系的起點。歷經萌芽、基礎建設、快速成長、專業化、產業整合到智慧化轉型六個階段，台灣已形成政策引導、民間創新與學術支撐的生態，從趨勢科技的全球布局到奧義智慧的 AI 資安創新，在國際市場占有重要地位；但人才短缺、基礎研究不足與國內市場規模有限，仍是制約產業升級的核心瓶頸。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E8%B3%87%E5%AE%89%E7%94%A2%E6%A5%AD%E7%99%BC%E5%B1%95",
+        "date": "2026-12-05T09:04:52+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
+      {
+        "title": "福爾摩沙鳥類學：一個英國副領事、201 個拉丁名字，和他沒踏進去的山",
+        "desc": "1863 年是台灣的鳥第一次被寫進拉丁文的一年。英國駐台領事史溫侯在《The Ibis》發表論文系統性記錄 201 種鳥，雇了 30 個獵人、6 個剝皮師，把海岸線上能打下來的都打下來，命名權從來不在台灣。但中央山脈他沒踏進去，帝雉要等到 1906 年才從鄒族嚮導頭飾上的兩根尾羽進入命名系統，而那些鳥在原住民族語裡早已被喊了千年。",
+        "category": "nature",
+        "href": "/nature/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99%E9%B3%A5%E9%A1%9E%E5%AD%B8",
+        "date": "2026-12-05T09:04:52+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Yahoo!奇摩：從「什麼都賣」到只留下兩條路",
+        "desc": "2001 年 Yahoo 台灣與奇摩站合併，把搜尋、信箱、新聞、知識與購物放進同一個入口，靠拍賣和購物中心把入口流量導向交易。2021 年知識+ 先轉唯讀後終止服務，2023 年超級商城終止服務，2024 年電商業務與統一集團成立合資，媒體內容與廣告留在 Yahoo。這個靠「什麼都賣」建立習慣的平台，最後靠刪掉服務重新回答自己要賣什麼。",
+        "category": "economy",
+        "href": "/economy/Yahoo-kimo",
+        "date": "2026-12-05T09:04:52+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "小綠人：從倒數計時到交通訊號的邊界",
+        "desc": "1998 年臺北把倒數計時與人形動畫放進行人號誌，讓原本靜止的綠色人影依通行時間改變步伐，倒數未滿 10 秒時小綠人會加快步伐。這種人形訊號源自 1961 年東德卡爾・佩格勞的設計，而臺北的動畫版本把抽象的倒數變得可見，從工程創新走進集體記憶，也引發地方變體、都市傳說與安全辯論，直到 2026 年快走動畫正式退場。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%B0%8F%E7%B6%A0%E4%BA%BA",
+        "date": "2026-12-05T09:04:52+08:00",
+        "readingTime": 11,
+        "image": ""
+      },
+      {
+        "title": "林爽文：羅漢腳的皇帝，卻作不了臺灣的王",
+        "desc": "自朱一貴之後，這位天地會的領袖從大里起家，在1787年帶領民變，一度席捲臺灣，但在一年後敗給漳州、泉州、客家的族群分裂，最後被凌遲處死的過程。另外還有他死後，又發生了什麼事。",
         "category": "people",
-        "href": "/people/%E9%90%B5%E7%89%9B%E6%9D%B0%E5%93%A5",
-        "date": "2026-12-03T22:20:13+08:00",
+        "href": "/people/%E6%9E%97%E7%88%BD%E6%96%87",
+        "date": "2026-12-05T08:44:32+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "台灣司法改革與預防性羈押制度",
+        "desc": "從 1997 年引入到 2026 年四月擴大納入酒駕與兒少性剝削，預防性羈押在台灣走了 29 年。擴大保護被害人的同時，無罪推定的底線也在後退：這是進步，還是一種結構性的妥協？",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E5%8F%B8%E6%B3%95%E6%94%B9%E9%9D%A9%E8%88%87%E9%A0%90%E9%98%B2%E6%80%A7%E7%BE%88%E6%8A%BC%E5%88%B6%E5%BA%A6",
+        "date": "2026-12-05T00:52:45+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣有哪些動物園：最老的不在木柵，最大的也不只是動物園",
+        "desc": "從圓仔到海生館夜宿，台灣的動物園不是一張親子景點清單，而是一條城市、觀光與海洋教育一起長出的島內路線。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8B%95%E7%89%A9%E5%9C%92",
+        "date": "2026-12-05T00:45:15+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "認知作戰：台灣資訊戰場的 AI 工業化階段",
+        "desc": "2024 年 12 月《中國統戰紀錄片》衝破 200 萬觀看，2025 年第四季 1076 個中共官媒帳號在抖音發布 56 萬支影片、透過臉部辨識識別 57 位台灣人士，2025 年 10 月沈伯洋被重慶公安以「分裂國家罪」立案。認知作戰進入 AI 工業化與「以台批台」的新階段，但「認知作戰」這個詞本身也在台灣內部承受被濫用的張力。",
+        "category": "society",
+        "href": "/society/%E8%AA%8D%E7%9F%A5%E4%BD%9C%E6%88%B0",
+        "date": "2026-12-05T00:40:58+08:00",
+        "readingTime": 28,
+        "image": ""
+      },
+      {
+        "title": "生成式 AI 與台灣的資訊戰：假的變便宜了，查出誰在說話卻更難了",
+        "desc": "2023 年 8 月，一段 58 秒、聲音像柯文哲的假音檔寄進媒體信箱，民眾黨第一時間澄清，調查局用偵測軟體判定深偽可能性極高。聲音與臉孔的真假查得出來，留言區的帳號與廣告裡的名人臉孔，背後有沒有真人、是誰在操作，卻常常查不到。2024 年大選的幾份報告，看到的是大量假帳號與 AI 影片，Google 記錄到真人幾乎沒有互動，研究對長期影響的看法則不一。",
+        "category": "society",
+        "href": "/society/%E7%94%9F%E6%88%90%E5%BC%8FAI%E8%88%87%E5%8F%B0%E7%81%A3%E7%9A%84%E8%B3%87%E8%A8%8A%E6%88%B0",
+        "date": "2026-12-05T00:40:39+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣的線上課程：先募資再開課，試看與退費的新規則還在草案",
+        "desc": "Hahow 2015 年定下先募資、達標後才開課的規則，買家在開課前就先付款。數位部簡報指出，九成以上的線上課程消費爭議來自內容與預期不符、退費比例和違約金。現行的 2020 年規則已有第十八點規範退費，2023 年預告的修正草案想補上最低試看量與統一的退費級距，到 2026 年 12 月，行政院公告的版本仍是 2020 年生效的那一份。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E7%B7%9A%E4%B8%8A%E8%AA%B2%E7%A8%8B",
+        "date": "2026-12-05T00:39:11+08:00",
         "readingTime": 13,
-        "image": "/article-images/people/tie-niu-ironbull-20251101-comic-con.webp"
+        "image": ""
       },
       {
-        "title": "台灣貓眼：一條光如何從花蓮的礦脈走進地方記憶",
-        "desc": "台灣貓眼不是金綠寶石貓眼的台灣別名，而是花蓮豐田一帶臺灣閃玉中呈現貓眼效應的視覺品種：石頭裡平行排列的纖維，經過正確取向的弧面切磨，才會收出一條隨光移動的亮帶。從 1930 年代石棉礦旁被當成廢石的伴生玉，到 1956 年重新進入視野、1975 年開採高峰，再到礦工揹石下山、家庭即工廠的磨玉聲，一條光的背後是一整座礦山的勞動與地方記憶。",
-        "category": "culture",
-        "href": "/culture/%E8%B2%93%E7%9C%BC%E7%9F%B3",
-        "date": "2026-12-03T22:02:14+08:00",
-        "readingTime": 20,
-        "image": "/article-images/culture/hualien-jade-landscape-2011.webp"
+        "title": "台灣加密貨幣與虛擬資產：2013 年示警，2018 年納入洗錢防制，2026 年才有專法",
+        "desc": "2014 年，MaiCoin 創辦人劉世偉懶得回家，睡在公司的灰色沙發上，交易所有時一整天下來沒有一張交易單，那時候還沒有一條專為加密貨幣寫的法律。2018 年起，洗錢防制法成了管理平台的法源，登記辦法再把範圍加寬，專屬的法律卻要等到 2026 年才三讀。台灣先把它當成洗錢風險來管，才學著把它當成一個市場來管。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E8%88%87%E8%99%9B%E6%93%AC%E8%B3%87%E7%94%A2",
+        "date": "2026-12-05T00:38:42+08:00",
+        "readingTime": 12,
+        "image": ""
       },
       {
-        "title": "台灣樂器製造業：世界樂音裡走過的台灣手",
-        "desc": "1940 年代末，后里裱畫師張連昌把一把火災燒黑的日本薩克斯風拆開近四百個零件，熔龍銀焊接出台灣第一把銅管。從這把撿回來的銅開始，后里長成約三十家廠的樂器聚落，中壢過嶺的 Jupiter 走進美國校隊，楠梓加工區的山葉吉他曾外銷七十幾個國家，霧峰協櫻的音樂鈴機芯至今在小樽的店裡叮叮作響。這條會發聲的供應鏈記憶，比任何單一市佔數字更值得留下。",
-        "category": "music",
-        "href": "/music/%E5%8F%B0%E7%81%A3%E6%A8%82%E5%99%A8%E8%A3%BD%E9%80%A0",
-        "date": "2026-12-03T22:02:14+08:00",
-        "readingTime": 22,
-        "image": "/article-images/music/saxophone-craft-object-2017.webp"
+        "title": "台灣的詐騙與打詐：話術天天換，關卡設在門號、帳戶、平台和車手",
+        "desc": "2026 年夏天，一位阿嬤在郵局櫃台要領 24 萬元現金，行員照規定多問了一句用途。這一句問話接在一條很長的線上：1990 年代的電話詐騙、福建與肯亞的機房、2024 年的《詐欺犯罪危害防制條例》。話術可以天天換，台灣打詐的關卡可以歸成門號、帳戶、平台和車手四站，讓每一站的人都開口問一句：這是誰的，要拿去做什麼。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E7%9A%84%E8%A9%90%E9%A8%99%E8%88%87%E6%89%93%E8%A9%90",
+        "date": "2026-12-05T00:38:15+08:00",
+        "readingTime": 14,
+        "image": ""
       },
       {
-        "title": "大象體操：沒人在唱卻聽得到歌的台灣三人組",
-        "desc": "在日本 Fuji Rock 紅舞台演完整套曲目，台下三四千名觀眾從頭到尾沒聽到一句歌詞，這不是表演事故，因為大象體操本來就沒有主唱。2012 年 2 月在高雄成軍，哥哥張凱翔彈吉他、妹妹張凱婷把貝斯推到主旋律位置、學弟涂嘉欽打鼓，13 年裡站上 Camp Flog Gnaw、三度登上 SXSW、走進英國 ArcTangent，並與美國 indie 廠牌 Topshelf 簽約。2024 年拿下金曲獎評審團獎之後，宣布進入一段很長的休團期，紀錄片《比夢境更真實》同步揭露巡演前夕的瀕臨解散。",
-        "category": "music",
-        "href": "/music/%E5%A4%A7%E8%B1%A1%E9%AB%94%E6%93%8D",
-        "date": "2026-12-03T22:02:14+08:00",
-        "readingTime": null,
-        "image": "/article-images/music/elephant-gym-portland-2024.webp"
+        "title": "九份：礦山消失後，電影替山城重新命名",
+        "desc": "地名來自九十口樟腦灶、以十口為一份的說法，約 1890 年發現金脈後，山坡上一度聚集三、四千戶淘金人口，1971 年正式停採。1931 年完工、可容納 543 名觀眾的昇平戲院，在礦業衰退與電視、錄影帶的夾擊下停業，2010 年核定為紀念性建築。1989 年《悲情城市》把階梯、霧氣與茶樓帶上銀幕，連《神隱少女》取景傳聞都被吉卜力與宮崎駿否認，觀光敘事與採礦時間至今仍須分開清點。",
+        "category": "geography",
+        "href": "/geography/%E4%B9%9D%E4%BB%BD",
+        "date": "2026-12-04T23:39:14+08:00",
+        "readingTime": 11,
+        "image": ""
       },
       {
-        "title": "小虎隊：買來的旋律，填上自己的青春",
-        "desc": "1988 年 7 月，華視選秀節目《青春大對抗》為女子團體小貓隊挑出三個男生陪唱陪跳，拼出一個被設計的偶像團體：模式對標日本少年隊，最紅的〈青蘋果樂園〉買下少年隊原曲版權再填中文詞。1989 年首張專輯五天賣近二十萬張，粉絲一路從台北追到高雄，1991 年更把青春唱過海峽。零件幾乎全是進口的，台灣卻把它代謝成一整代人最堅固的青春記憶。",
-        "category": "music",
-        "href": "/music/%E5%B0%8F%E8%99%8E%E9%9A%8A",
-        "date": "2026-12-03T22:02:14+08:00",
+        "title": "台灣鐵路地下化：鐵軌下地之後，地面上的帳才開始算",
+        "desc": "2018 年 10 月 14 日清晨，高雄鐵路地下化通車的首班南下列車延誤了 34 分鐘，這項全長 15.37 公里、總經費近千億元、施工 12 年的工程，把通車變成另一份清單的起點。台北用四個專案、二十多年把市區鐵路接進地下，台南從 1991 年規劃到 2026 年才通車，沿線仍有人背著房貸。鐵軌下地解決的是鐵路切開城市的問題，騰出來的地面要變成什麼，是另一筆得等更久的帳。",
+        "category": "geography",
+        "href": "/geography/%E5%8F%B0%E7%81%A3%E9%90%B5%E8%B7%AF%E5%9C%B0%E4%B8%8B%E5%8C%96",
+        "date": "2026-12-04T23:39:14+08:00",
+        "readingTime": 10,
+        "image": "/article-images/geography/rail-undergrounding-taipei-twins-site-2024.webp"
+      },
+      {
+        "title": "縱貫鐵路：1908 年一條線把島嶼縫起來，也把殖民的速度留下來",
+        "desc": "1891 年完成的臺北到基隆約 28 公里鐵路，只是劉銘傳留下的短線起點；把基隆到打狗接成南北幹線的，是 1899 年後殖民政府以公債與鐵道部推動的國家工程。1908 年全線完工，南北旅行縮短為約 14 小時，米、糖與木材更快送往港口，研究也發現接上鐵路的城市灌溉土地收入平均增加約 6 萬日圓。這條線同時放大帝國控制、地方機會與社會差異，速度從來不是人人平等分配。",
+        "category": "geography",
+        "href": "/geography/%E7%B8%B1%E8%B2%AB%E9%90%B5%E8%B7%AF",
+        "date": "2026-12-04T23:39:14+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "地震預警：台灣能多買到十幾秒，卻買不到震央附近的時間",
+        "desc": "地震發生後，最先抵達的 P 波速度快、振幅通常較小，破壞力較大的 S 波還在後面，強震即時警報利用的正是這段物理差距。台灣從 1999 年集集地震後逐步把觀測、通訊與校園防災接在一起，2013 年運轉的 P-Alert 以低價感測器組成 786 站的高密度網路，距震央一百公里外可能多買到十秒以上，近震央卻可能什麼也等不到，2024 年花蓮地震更顯示規模估算會被破裂方向與測站分布牽著走。",
+        "category": "technology",
+        "href": "/technology/%E5%9C%B0%E9%9C%87%E9%A0%90%E8%AD%A6%E7%B3%BB%E7%B5%B1",
+        "date": "2026-12-04T23:39:14+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "台灣森林生態系",
+        "desc": "從基隆港向南望，兩百公里外的玉山主峰高 3952 公尺，這段距離濃縮出從熱帶到亞北極的完整森林光譜。60.92% 的覆蓋率是全球平均值的兩倍，森林卻幾乎全擠在三十度以上的陡坡。日治時期阿里山、太平山與八仙山三大林場運走數百萬立方公尺檜木，原始檜木林已消失九成五以上，氣候變遷的模擬更顯示雲杉林未來可能縮減近八成，高山植物將無處可退。",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E6%A3%AE%E6%9E%97%E7%94%9F%E6%85%8B%E7%B3%BB",
+        "date": "2026-12-04T23:39:14+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "苗栗縣：客家硬頸的縣，用八年選出讓縣庫翻倍負債的縣長",
+        "desc": "日治時期苗栗的樟腦產量曾佔全台 95%，三義用煉樟剩下的樹頭起家做木雕，1958 年三位大湖鄉民從蘆洲扛回草莓苗，2002 年公館北河村辦了第一次桐花祭。2008 年劉政鴻接過約 202 億負債的縣，2014 年卸任時帳面已達 676 億，中間是 73 歲的朱馮敏喝下農藥、張藥房被怪手鏟平、1.2 億的客家圓樓變蚊子館。今天 53 萬人住在這個 62.5% 客家比例全台第二高的縣，兩個自我同時活著。",
+        "category": "geography",
+        "href": "/geography/%E8%8B%97%E6%A0%97%E7%B8%A3",
+        "date": "2026-12-04T22:51:49+08:00",
         "readingTime": 16,
-        "image": "/article-images/music/little-tigers-xiaoyaoyou-album.webp"
+        "image": "/article-images/geography/miaoli-tung-blossom-festival-2023.webp"
       }
     ],
     "en": [
+      {
+        "title": "Taiwan's Future Resolution: Two Characters, \"Currently,\" Held Up for Twenty-Seven Years",
+        "desc": "In 1999, Lin Cho-shui added the two characters \"currently\" before \"Republic of China,\" which displeased the Chen faction. These two characters simultaneously soothed hardliners and middle voters, opening the door for the first peaceful transfer of power in 2000. Twenty-seven years later, Taiwan's young people take it for granted that \"Taiwan has always been independent,\" unaware that this common sense comes from a document full of ambiguity.",
+        "category": "history",
+        "href": "/en/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Golden Horse Awards: From Mandarin-only Films to Nationality-neutral, Keeping the Doors Open Even When Local Films Lose",
+        "desc": "In 1963, Hong Kong actress Ling Bo, famous for her cross-dressing role in Liang Shanbo, came to Taipei to receive an award. The judges couldn't decide between Best Actor and Best Actress, so they created a special award instead. This award, which in 1962 only accepted Mandarin films to \"align with national policy,\" has gradually loosened its eligibility criteria year after year: Mainland Chinese films were included in 1996, and since 2007, films not primarily in Chinese can also be nominated. Consequently, Taiwanese films often lose Best Feature Film at their own home awards, yet the doors have never been closed again; for the 63rd edition in 2026, Best Feature Film was awarded to the Hong Kong film \"The Good, the Bad, and the Ugly\".",
+        "category": "art",
+        "href": "/en/art/golden-horse-awards",
+        "date": "2026-12-05T15:05:00+08:00",
+        "readingTime": null,
+        "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
+      },
+      {
+        "title": "CHTHONIC: The Band Singing Taiwan's History into Black Metal",
+        "desc": "Formed in Taipei in 1995, they were described by the Taipei Times as Taiwan's first black metal band. Centering on black metal, the _erhu_, Taiwanese, mythology, and narratives of the deceased, they brought Lin-tou Jie, the Wushe Incident, the [228 Incident](/en/history/228-incident/), the Takasago Volunteers, the White Terror, and issues of Taiwan's sovereignty to the international metal stage. In 2003, they won Best Band at the 14th Golden Melody Awards with \"Eternal Doom.\" They are not merely a backdrop for vocalist Freddy Lim's political career, but a complete creative entity sustained by members such as Doris, Jesse, Dani, and CJ.",
+        "category": "music",
+        "href": "/en/music/chthonic",
+        "date": "2026-12-05T14:43:10+08:00",
+        "readingTime": null,
+        "image": "/article-images/music/chthonic-wacken-2019.webp"
+      },
+      {
+        "title": "What Zoos are in Taiwan: The Oldest isn't in Wuzhi, and the Largest is More Than Just a Zoo",
+        "desc": "From Yuan Zai to overnight stays at the Aquarium, Taiwan's zoos are not just a list of family attractions, but an island-wide route where urban life, tourism, and marine education grow together.",
+        "category": "society",
+        "href": "/en/society/taiwan-zoos",
+        "date": "2026-12-05T00:45:15+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "Chiang Wan-an: A Lawyer-Turned Taipei Mayor Seeking Re-election as an Incumbent for the First Time",
         "desc": "In January 2023, Mayor Chiang Wan-an put on a hard hat and walked into the Taipei Dome, saying a permit required meeting legal requirements. In four years he handled Nvidia's arrival at Beitou-Shilin, urban renewal and free school lunches, tore down the Gonguan Roundabout, and proposed moving Songshan Airport. On November 28, 2026, he won re-election with 781,665 votes, 53.74 percent.",
@@ -501,48 +537,12 @@
         "image": ""
       },
       {
-        "title": "Che-Yu Wu: From Pinball Machines to the White Walls of Venice, a Clockmaker Approaching the Soul with 0 and 1",
-        "desc": "A Taiwan boy obsessed with systems, starting from pinball machines, Flash animations, and biological simulators, making his way to the Venice Biennale, Art Blocks, and a trilogy of solo exhibitions at Taipei 101. In between: NFTs worth hundreds of millions, FTX wiping everything to zero overnight, and a fresh departure through Camus's absurdism. He calls himself an 'ancient clockmaker,' insisting on designing the mechanisms by hand in an era of rampant AI generation, and devotes part of his time to writing Markdown — leaving a true SSOT for Taiwan in the AI age.",
+        "title": "Wu Che-Yu (Che-Yu Wu): From Pinball Machines to Venice's White Walls, the Watchmaker Approaching the Soul with 0s and 1s",
+        "desc": "A new media artist who calls himself an \"ancient watchmaker,\" born in Taipei in 1995, graduated from the Department of Electrical Engineering at National Yang Ming Chiao Tung University, and holds a master's in Integrated Digital Media from New York University. In 2021, he became one of the first Taiwanese artists on Art Blocks; at age 26, his assets exceeded NT$100 million, landing him on the cover of Global Views Monthly. In 2022, the FTX collapse wiped him out overnight, yet he said, \"I'm actually glad that event happened.\" In 2023, he held his solo exhibition \"Formula for Everything\" at Taipei 101; in 2024, he brought \"Soul Fish\" to the Personal Structures section of the 60th Venice Biennale; in 2026, he launched the open-source knowledge base Taiwan.md, leaving a Single Source of Truth for Taiwan's knowledge sovereignty in the AI era.",
         "category": "people",
         "href": "/en/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
         "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Wet Market Names",
-        "desc": "If you shouted \"Shufen\" or \"Jia-hao\" on a street in Taiwan, how many people would turn around? These names are a microcosm of Taiwanese society, recording the collective imagination of different generations regarding a \"beautiful life.\"",
-        "category": "culture",
-        "href": "/en/culture/common-taiwanese-names",
-        "date": "2026-11-10T14:40:47+08:00",
-        "readingTime": 6,
-        "image": ""
-      },
-      {
-        "title": "Indigenous Names in Taiwan: From Personal Names to \"Dou\" and \"Feng\" — How Names Write Relationships",
-        "desc": "Indigenous names consist not only of personal names but may also link to parental names, clan names, house names, and life stages. The rare Saisiyat surnames \"Dou\" and \"Feng\" preserve clues from the intersection of clan names, historical registration, and family memory.",
-        "category": "culture",
-        "href": "/en/culture/indigenous-naming-taiwan",
-        "date": "2026-11-10T14:40:47+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Taiwanese Childhood English Names: Mary, Kevin, and the Naming Authority of Cram-School Teachers",
-        "desc": "From turning pages in a cram school to passport romanization to the Starbucks counter, that name was never one you chose. A history of naming that runs from Hess in 1983 and Sesame Street English's 1987 slogan, \"NO CHINESE, ENGLISH PLEASE,\" through the Legislative Yuan's 2024 amendment allowing Indigenous names to appear alone, bringing the question back to that 30-second pause.",
-        "category": "culture",
-        "href": "/en/culture/taiwanese-childhood-english-names",
-        "date": "2026-11-10T14:40:47+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "ASUS: From a Taipei Apartment to the World's No. 1 Motherboard Brand from Taiwan",
-        "desc": "ASUS is a Taiwanese brand founded in 1989 by four former Acer engineers in an apartment on Minsheng East Road in Taipei, with a capital of only NT$10 million. Starting with motherboards, it achieved over 40% global motherboard market share and ranked No. 1 for 15 consecutive years, while its PC shipments rank fifth worldwide. Unlike many Taiwanese tech firms, ASUS decided early on to operate its own brand rather than pure contract manufacturing, spinning off its OEM business as Pegatron in 2008 to focus solely on brand operations.",
-        "category": "economy",
-        "href": "/en/economy/asus-computer",
-        "date": "2026-11-04T08:31:33+08:00",
-        "readingTime": 8,
         "image": ""
       }
     ],
@@ -554,6 +554,15 @@
         "href": "/ja/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion",
         "date": "2026-12-05T02:43:56+08:00",
         "readingTime": 14,
+        "image": ""
+      },
+      {
+        "title": "台湾にはどんな動物園があるか：最古は木柵になく、最大も単なる動物園ではない",
+        "desc": "円仔から海生館の夜宿まで、台湾の動物園は単なる親子向けスポットリストではなく、都市・観光・海洋教育が共に育った島内ルートである。",
+        "category": "society",
+        "href": "/ja/society/taiwan-zoos",
+        "date": "2026-12-05T00:45:15+08:00",
+        "readingTime": 8,
         "image": ""
       },
       {
@@ -602,8 +611,8 @@
         "image": ""
       },
       {
-        "title": "台北の喫煙室：無煙都市の中の、呼吸するガラスの箱",
-        "desc": "2026年5月7日、西門MRT6番出口の脇に一つの透明な箱が立ちました。台湾初の屋外負圧式喫煙室です。扉を開けると、風は中へ吸い込まれ、外へは出ていきません。台北は無煙都市を目指しながら、まず街頭にたばこを吸うためのガラスの家を建てました。嚴道が肺葉を切除した1984年から、屋内の受動喫煙が3.2%まで下がり、扉の外ではなお半分近くが残る現在まで。この箱の中には、一本の合法なたばこと、この都市がまだ話し終えていない公共空間をめぐる契約が収まっています。",
+        "title": "台北の喫煙室：禁煙都市の中に存在する、呼吸するガラスの箱",
+        "desc": "2026年5月7日、西門駅6番出口のそばに台湾初の屋外負圧式喫煙室が設置されました。ドアを開けても風が中へ流れ込み外へ漏れ出さない仕組みになっており、煙の臭いは透明なガラスの箱の中に閉じ込められます。これは40年にわたる喫煙被害防止への歩みにおける最新の一歩です。1984年に厳道氏が肺の一部を摘出したことがきっかけで董氏基金会が設立され、2009年からは屋内全面禁煙が実施されました。これにより屋内の受動喫煙曝露率は27.8%から3.2%へと低下しましたが、屋外では依然として48.9%が残っています。禁煙団体の中には、喫煙室を快適に作れば作るほど、禁煙を促すという本来の目的から遠ざかってしまうとして、喫煙室の設置に反対する声もあります。",
         "category": "society",
         "href": "/ja/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -620,8 +629,8 @@
         "image": "/article-images/culture/meinong-paper-umbrella-2013.webp"
       },
       {
-        "title": "吳哲宇（Che-Yu Wu）：パチンコ台からヴェネツィアの白壁へ、0と1で魂に時計職人が迫る",
-        "desc": "システムに魅了された台湾の少年が、パチンコ台、Flashアニメーション、生物シミュレータから出発し、ヴェネツィア・ビエンナーレ、Art Blocks、台北101三部作個展に至る。その間にNFTで資産が億を超え、FTXで一夜にしてゼロになり、カミュの不条理主義を再び出発点にする。自らを「古き時計職人」と称し、AI生成が氾濫する時代にあえてメカニズムそのものを手で設計し、時間の一部をMarkdownを書くことに費やし、AI時代の台湾に真のSSOTを残そうとしている。",
+        "title": "呉哲宇（Che-Yu Wu）：ピンボール台からヴェネツィアの白壁へ、0と1で魂に迫る時計職人",
+        "desc": "自称「古い時計職人」のニューメディアアーティスト。1995年、台北生まれ。陽明交通大学電機工学科卒業、ニューヨーク大学統合デジタルメディア修士。2021年、Art Blocksに参加した最初の台湾人アーティストの一人となり、26歳で資産が1億ニュー台湾ドルを超え『遠見』の表紙を飾る。2022年、FTXの崩壊で一夜にして資産がゼロになり、「実はあの出来事が起きてよかったと思っている」と語った。2023年、台北101で『万物公式』個展を開催。2024年、『魂の魚』を第60回ヴェネツィア・ビエンナーレのPersonal Structures部門に出展。2026年、オープンソース知識ベースTaiwan.mdを立ち上げ、AI時代の台湾の知識主権のためにSSOTを残した。",
         "category": "people",
         "href": "/ja/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -647,8 +656,8 @@
         "image": ""
       },
       {
-        "title": "台湾人の子供時代の英語名：メアリー、ケビンと塾の先生の命名権",
-        "desc": "塾でページをめくるところからパスポートのローマ字表記、スターバックスのカウンターまで、その名前は決してあなたが選んだものではありません。1983年の何嘉仁、1987年のセサミストリート英語の「NO CHINESE, ENGLISH PLEASE」から2024年の立法院法改正で単独民族名の記載が認められるまでの命名の歴史が、あの30秒の沈黙に問題を還元します。",
+        "title": "台湾人の子供の頃の英語名：メアリー、ケビンと学習塾の先生の命名権",
+        "desc": "開講初日、英語の先生が名簿を見て、張三をジョン、阿桃をメアリーと名付けたが、誰も手を挙げて「すでに英語名を持っている」とは言わなかった。1983年、何嘉仁が最初の分校を開き、キディキャッスル、キリン英語、セサミストリート英語が相次いで設立された。研究によると、台湾の若者の大多数の最初の英語名は最初の英語の先生から来ており、70.6%が米国SSAトップ1000の伝統的な名前に含まれる。パスポートのローマ字表記3方式や空港税関での尋問から、2024年の『姓名条例』改正で原住民が単独で族名を名乗れるようになるまで、割り当てられる命名行為は決して廃止されず、ただ名付ける人が変わっただけだ。",
         "category": "culture",
         "href": "/ja/culture/taiwanese-childhood-english-names",
         "date": "2026-11-10T14:40:47+08:00",
@@ -782,8 +791,8 @@
         "image": ""
       },
       {
-        "title": "地震早期警報：台湾では十数秒を稼げるが、震央付近の時間は買えない",
-        "desc": "1999年の集集地震後、呉逸民ら研究者が低価格のP波センサーを台湾の地震早期警報ネットワークに接続した。2024年の花蓮地震は再び人々に思い出させた：システムは数秒で規模と震度を推定できるが、破裂方向と観測点分布により震度を過小評価する可能性がある。台湾が真に開発したのは地震予知ではなく、短い時間を真の減災意思決定に変えることだ。",
+        "title": "地震早期警報：台湾は十数秒を稼げても、震央付近の時間は買えない",
+        "desc": "地震発生後、最初に到達するP波は速く振幅は通常小さいが、破壊力の大きいS波はその後に来る。強震即時警報はこの物理的な時間差を利用している。台湾は1999年集集地震後、観測・通信・校園防災を段階的に連携させ、2013年稼働のP-Alertが低価格センサーで786局の高密度ネットワークを構築。震央から100キロ以上離れていれば十数秒以上稼げるが、震央付近では何も得られない可能性があり、2024年花蓮地震は規模推定が破裂方向と観測点分布に左右されることを示した。",
         "category": "technology",
         "href": "/ja/technology/taiwan-earthquake-early-warning",
         "date": "2026-10-10T23:46:16+08:00",
@@ -807,15 +816,6 @@
         "date": "2026-10-10T23:46:16+08:00",
         "readingTime": 12,
         "image": ""
-      },
-      {
-        "title": "タングステン：台湾には鉱山がないのに、世界中が欲しがる粉末を精製している——その立ち位置は想像以上に脆い",
-        "desc": "2026年7月1日、世界の六フッ化タングステン生産能力の約4分の1を握る日本の2工場が永久停止に追い込まれた。発端は8カ月前、台湾に関わる国会答弁のひと言だった。台湾はタングステンを産出しないが、60年前のスクラップ金属時代に磨いた精製技術で、半導体も切削工具も避けて通れない工程に食い込んだ。技術は本物だが、原料も市場も用途も、どれ一つ台湾が単独で決められるものはない。",
-        "category": "technology",
-        "href": "/ja/technology/taiwan-tungsten-supply-chain",
-        "date": "2026-10-10T23:46:16+08:00",
-        "readingTime": 20,
-        "image": "/article-images/technology/tungsten-filament-lightbulb-2018.webp"
       }
     ],
     "ko": [
@@ -847,8 +847,8 @@
         "image": ""
       },
       {
-        "title": "타이베이의 흡연실: 무연 도시 속의, 숨 쉬는 유리 상자",
-        "desc": "2026년 5월 7일, 시먼 MRT 6번 출구 옆에 투명한 상자 하나가 세워졌다. 대만 최초의 옥외 음압식 흡연실이다. 문을 열면 바람은 안으로 빨려 들어가고 밖으로는 나가지 않는다. 타이베이는 무연 도시를 지향하면서, 먼저 거리에 담배를 피우기 위한 유리집을 지었다. 옌다오가 폐엽을 잘라 낸 1984년부터, 실내의 간접흡연이 3.2%까지 내려가고 문밖에서는 여전히 절반 가까이가 남아 있는 현재까지. 이 상자 안에는 합법적인 담배 한 개비와, 이 도시가 아직 다 이야기하지 못한 공공 공간을 둘러싼 계약이 담겨 있다.",
+        "title": "타이베이 흡연실: 금연 도시 속, 숨 쉬는 유리 상자 한 칸",
+        "desc": "2026년 5월 7일, 시먼 지하철 6번 출구 옆에 대만 최초의 야외 음압 흡연실이 들어섰다: 문이 열리면 바람이 안으로 빨려 들어가고 밖으로 나가지 않아, 담배 연기가 투명한 유리 상자 안에 갇힌다. 이는 40년간의 흡연 피해와의 긴 투쟁의 최신 장면이다: 1984년 옌다오가 폐엽 하나를 절제한 후 동씨기금회가 설립되었고, 2009년부터 실내 전면 금연이 시행되어 실내 간접흡연 노출률이 27.8%에서 3.2%로 떨어졌지만, 문밖은 여전히 48.9%에 달한다. 심지어 금연 단체까지 흡연실 설치를 반대하는데, 그 이유는 흡연실을 더 편하게 만들수록 금연이라는 본래 취지에서 멀어지기 때문이다.",
         "category": "society",
         "href": "/ko/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -910,8 +910,8 @@
         "image": ""
       },
       {
-        "title": "우저위(Che-Yu Wu): 핀볼대에서 베네치아의 흰 벽까지, 0과 1로 영혼에 접근하는 시계공",
-        "desc": "시스템에 매혹된 한 타이완 소년은 핀볼대, Flash 애니메이션, 생물 시뮬레이터에서 출발해 베네치아 비엔날레, Art Blocks, 타이베이 101 3부작 개인전까지 나아갔다. 그 사이에는 NFT 자산 1억 돌파, FTX의 하룻밤 제로화, 카뮈의 부조리주의를 통한 재출발이 있었다. 그는 자신을 “오래된 시계공”이라 부르며, AI 생성물이 범람하는 시대에도 메커니즘 자체를 손수 설계하기를 고집한다. 또한 시간의 일부를 Markdown 작성에 쓰며, AI 시대의 타이완을 위해 진정한 SSOT를 남기려 한다.",
+        "title": "우저위(Che-Yu Wu): 슬롯머신에서 베네치아의 흰 벽까지, 0과 1로 영혼에 다가가는 시계공",
+        "desc": "스스로를 '고대의 시계공'이라 부르는 뉴미디어 아티스트. 1995년 타이베이 출생, 양밍교통대학교 전기공학과 졸업 및 뉴욕대학교 통합 디지털 미디어 석사 학위 취득. 2021년 Art Blocks에 입성한 첫 번째 대만 예술가가 되었으며, 26세에 자산 1억 대만 달러를 돌파하며 원견(遠見)지 표지를 장식함. 2022년 FTX 파산으로 하루아침에 모든 것을 잃었으나 \"사실 그 사건이 일어난 것이 다행\"이라고 말함. 2023년 타이베이 101에서 《만물의 공식》 개인전을 개최하였고, 2024년에는 〈영혼의 물고기〉를 제60회 베네치아 비엔날레 Personal Structures 섹션에 진출시킴. 2026년 오픈 소스 지식 베이스인 Taiwan.md를 발족하여 AI 시대 대만의 지식 주권을 위한 SSOT(단일 진실 공급원)를 구축하고자 함.",
         "category": "people",
         "href": "/ko/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -1081,8 +1081,8 @@
         "image": ""
       },
       {
-        "title": "타이완 독립 서점 문화: 책 한 권이 어떻게 지역의 거실이 되는가",
-        "desc": "중칭난로, 윈뤄팅, 탕산 서점의 역사부터 관산, 핑린, 창빈, 펑후의 미니 서점에 이르기까지, 타이완의 독립 서점이 할인 경쟁, 디지털 독서, 임대료 압박 속에서 어떻게 도서 선정, 지역 기억, 이주민 독서, 성별 이슈, 원주민 문화 및 공동체 관계를 재조직하여 공공 공간을 형성하는지 살펴보고 보조금, 물류, 노동 및 지역 재생의 실제 비용을 검토한다.",
+        "title": "대만 독립 서점 문화: 한 권의 책이 어떻게 한 지역의 거실이 되었는가",
+        "desc": "1912년 타이중 루이청 서국(瑞成書局)과 장웨이수이(蔣渭水)의 문화 서국(文化書局)에서부터 1982년 개업한 탕산 서점(唐山書店)과 원뤄팅 골목(溫羅汀巷弄)까지, 대만 서점은 계몽과 사회 운동의 공간에서 할인 경쟁, 임대료, 디지털 독서에 밀려난 소매업으로 변모했다. 체인과 온라인 유통이 가격을 다시 쓸 때, 관산(關山), 핑린(坪林), 창빈(長濱), 펑후(澎湖)의 소형 서점들은 큐레이션, 강연, 커피, 지역 채집으로 살아남으려 한다. 이곳은 서점이 어떻게 지역의 거실이 되었는지 추적하고, 보조금, 물류, 노동 뒤에 숨은 실제 비용을 살펴본다.",
         "category": "culture",
         "href": "/ko/culture/taiwan-independent-bookstores",
         "date": "2026-10-31T09:39:52+09:00",
@@ -1091,6 +1091,51 @@
       }
     ],
     "es": [
+      {
+        "title": "Resolución sobre el futuro de Taiwán: dos caracteres — «actualmente» — sostuvieron veintisiete años",
+        "desc": "En 1999, Lin Cho-shui añadió las palabras «actualmente» antes de «República de China» en la Resolución sobre el futuro de Taiwán, lo que indignó a los seguidores de Chen Shui-bian. Estas dos palabras calmaron tanto a los independentistas como a los votantes centrales, abriendo la puerta a la primera rotación de partidos en el poder en 2000. Veintisiete años después, los jóvenes taiwaneses consideran que «Taiwán siempre ha sido independiente» como un conocimiento común, sin saber que esta idea proviene de un documento lleno de ambigüedades.",
+        "category": "history",
+        "href": "/es/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Chthonic: La banda que canta la historia de Taiwán a través del black metal",
+        "desc": "Formada en Taipéi en 1995, es descrita por el Taipei Times como la primera banda de black metal de Taiwán. Con un núcleo basado en el black metal, el erhu, el taiwanés, la mitología taiwanesa y las narrativas de espíritus, han llevado temas como la leyenda de la Hermana Lintou, el Incidente de Wushe, el Incidente 228, los Voluntarios Takasago, el Terror Blanco y la soberanía de Taiwán a la escena internacional del metal. En 2003, ganaron el premio a Mejor Banda en la 14.ª edición de los Golden Melody Awards con su álbum \"Eternal Doom\". No es solo el trasfondo previo a la carrera política del vocalista Freddy Lim, sino un cuerpo creativo completo construido por sus miembros: Freddy, Doris, Jesse, Dani y CJ.",
+        "category": "music",
+        "href": "/es/music/chthonic",
+        "date": "2026-12-05T14:56:27+08:00",
+        "readingTime": null,
+        "image": "/article-images/music/chthonic-wacken-2019.webp"
+      },
+      {
+        "title": "Tsai Eng-meng: Quería reescribir su propia entrada de Wikipedia, pero el tribunal primero pregunta quién tiene la pluma",
+        "desc": "En 2024, Tsai Eng-meng, insatisfecho con la descripción en la Wikipedia en chino sobre su adquisición de medios y las relaciones a ambos lados del estrecho, exigió que la Asociación Wikimedia de Taiwán tolerara su edición libre; perdió en primera y segunda instancia. Este juicio, que superficialmente trata sobre la reputación, desmonta en realidad los límites de poder entre la plataforma, la asociación, los administradores y los editores anónimos.",
+        "category": "people",
+        "href": "/es/people/tsai-eng-meng",
+        "date": "2026-12-05T08:56:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "La Gran Revocatoria: La mayor ola de revocatorias en la historia, donde los 33 casos fallaron, midiendo cada escala de la democracia taiwanesa",
+        "desc": "En la noche del 26 de julio de 2025, se realizó el escrutinio simultáneo en un tercio de los distros electorales de Taiwán, y los 25 casos de revocatoria no lograron alcanzar el umbral necesario. Desde la Acción Bluebird hasta las peticiones que afirmaron superar los 1.3 millones de firmas, tras tres oleadas de votación con 33 casos sin éxito, esta ola de revocatorias, la mayor en la historia de Taiwán, no logró destituir a nadie, pero permitió medir por primera vez la capacidad de movilización democrática, la altura de los umbrales y el costo de la polarización.",
+        "category": "history",
+        "href": "/es/history/great-recall-movement-2024",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 22,
+        "image": "/article-images/history/recall-bluebird-legislative-yuan-2024.webp"
+      },
+      {
+        "title": "La abolición del monopolio periodístico: Cómo una isla de 31 periódicos fue entregada de la noche a la mañana al mercado",
+        "desc": "Tras 1951, la cantidad de periódicos en Taiwán fue limitada durante mucho tiempo a 31. El 1 de enero de 1988, se abolió la prohibición de periódicos, pasando de un sistema de licencias a uno de registro; el número de páginas, la ubicación de impresión y los precios dejaron de estar controlados por un mismo conjunto de prohibiciones. Esta no es una historia simple de libertad, ya que, tras la retirada del control político, la concentración del mercado, las guerras de promoción, la laboralidad periodística y la responsabilidad mediática tomaron el relevo inmediatamente. Los problemas dejados por esta transición siguen resonando en la era digital.",
+        "category": "technology",
+        "href": "/es/technology/lifting-of-press-ban",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "Justicia transicional en Taiwán",
         "desc": "Taiwán ha revocado casi seis mil sentencias condenatorias de la era autoritaria, pero casi ningún responsable ha sido llevado a juicio; esta brecha es más difícil de explicar que el propio Terror Blanco.",
@@ -1164,8 +1209,8 @@
         "image": "/article-images/society/taiwan-paraguay-embassy-inauguration-2016.webp"
       },
       {
-        "title": "La sala de fumar de Taipéi: la caja de cristal que respira dentro de una ciudad sin humo",
-        "desc": "El 7 de mayo de 2026 se levantó junto a la salida 6 del metro de Ximen una caja transparente: la primera sala de fumar exterior de presión negativa de Taiwán. Al abrir la puerta, el aire entra y no sale. Taipéi quiere ser una ciudad sin humo y, sin embargo, ha empezado construyendo en plena calle una casa de cristal para fumar. Desde 1984, cuando Yen Tao perdió un lóbulo pulmonar, hasta hoy, con el humo ajeno en interiores reducido al 3,2% y todavía casi la mitad puertas afuera, esta caja contiene un cigarrillo legal y un contrato sobre el espacio público que la ciudad aún no ha terminado de negociar.",
+        "title": "Sala de fumadores de Taipei: en la ciudad libre de humo, ese cubo de cristal que respira",
+        "desc": "El 7 de mayo de 2026, junto a la salida 6 del metro de Ximen, se erigió la primera sala de fumadores al aire libre de presión negativa de toda Taiwán: al abrirse la puerta, el aire fluye hacia adentro y no hacia afuera, y el olor a tabaco queda atrapado dentro del cubo de cristal transparente. Este es el último capítulo de la larga marcha de cuarenta años contra el tabaquismo: en 1984, tras la extirpación de un lóbulo pulmonar de Yen Tao, nació la Fundación Tung; desde 2009 se prohibió totalmente fumar en interiores, la tasa de exposición al humo de segunda mano en interiores pasó del 27,8 % al 3,2 %, pero en el exterior aún permanece el 48,9 %. Incluso los grupos antitabaco se oponen a la construcción de salas de fumadores, argumentando que cuanto más cómodas sean, más se alejan del objetivo original de hacer que la gente deje de fumar.",
         "category": "society",
         "href": "/es/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -1227,8 +1272,8 @@
         "image": ""
       },
       {
-        "title": "La ornitología de Formosa: un vicecónsul británico, 201 nombres latinos y la montaña en la que nunca entró",
-        "desc": "En 1861, Robert Swinhoe, de 24 años, se convirtió en el primer vicecónsul británico destinado en Taiwán. Cuando cinco años después abandonó la isla, dejó tras de sí un artículo que, por primera vez, escribió las aves de Taiwán en latín. Pero su mapa ornitológico era un mapa trazado desde la costa: en el vacío de la cordillera central, los pueblos indígenas ya habían nombrado esas aves en sus lenguas desde hacía milenios.",
+        "title": "Ornitología de Formosa: un vicecónsul británico, 201 nombres latinos y las montañas que nunca pisó",
+        "desc": "1863 fue el año en que las aves de Taiwán se registraron por primera vez en latín. El cónsul británico en Taiwán, John Swainson, publicó un artículo en «The Ibis» documentando sistemáticamente 201 especies; contrató a 30 cazadores y 6 taxidermistas para cazar todo lo que fuera posible a lo largo de la costa. El derecho de nomenclatura nunca perteneció a Taiwán. Sin embargo, nunca llegó a adentrarse en la Cordillera Central; el faisán de Mikado no entraría en el sistema de nomenclatura hasta 1906, tras ser identificado por las dos plumas de su cola en los tocados de los guías Tsou, aunque esas aves ya habían sido nombradas en lenguas indígenas durante milenios.",
         "category": "nature",
         "href": "/es/nature/the-ornithology-of-formosa",
         "date": "2026-11-17T10:10:33+08:00",
@@ -1299,8 +1344,8 @@
         "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
       },
       {
-        "title": "Che-Yu Wu: De la máquina de canicas a los muros blancos de Venecia, un relojero que se acerca al alma con 0 y 1",
-        "desc": "Un chico taiwanés obsesionado con los sistemas, que comenzó con máquinas de canicas, animaciones Flash y simuladores biológicos, y llegó a la Bienal de Venecia, Art Blocks y una trilogía de exposiciones individuales en el Taipei 101. En el camino: un patrimonio NFT que superó los cien millones, FTX que lo redujo a cero de la noche a la mañana, y un nuevo comienzo bajo el absurdo de Camus. Se autodenomina «relojero antiguo», insiste en diseñar personalmente los mecanismos en una era de generación masiva por IA, y dedica parte de su tiempo a escribir Markdown para dejar un verdadero SSOT de Taiwán para la era de la IA.",
+        "title": "Che-Yu Wu: De las máquinas de pinball a las paredes blancas de Venecia, el relojero que usa ceros y unos para acercarse al alma",
+        "desc": "Un artista de nuevos medios que se autodenomina \"antiguo relojero\". Nacido en Taipei en 1995, graduado en Ingeniería Eléctrica por la Universidad de Ciencia y Tecnología de Yang Ming y con una maestría en Medios Digitales Integrados por la Universidad de Nueva York. En 2021 se convirtió en uno de los primeros artistas taiwaneses en llegar a Art Blocks; a los 26 años, su patrimonio superaba los NT$100 millones, apareciendo en la portada de la revista Vision. Tras el colapso de FTX en 2022 que dejó sus activos en cero, afirmó: \"En realidad, me alegro de que ese evento haya ocurrido\". En 2023 realizó su exposición individual \"La fórmula de todas las cosas\" en Taipei 101, y en 2024 llevó su obra \"Soul Fish\" a la sección Personal Structures de la 60.ª Bienal de Venecia. En 2026 lanzó el repositorio de conocimiento de código abierto Taiwan.md, estableciendo una única fuente de verdad (SSOT) para la soberanía del conocimiento de Taiwán en la era de la IA.",
         "category": "people",
         "href": "/es/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -1315,54 +1360,54 @@
         "date": "2026-11-04T08:24:26+08:00",
         "readingTime": 8,
         "image": ""
-      },
-      {
-        "title": "Chen Chih-chung: elegido tres veces al Concejo Municipal de Kaohsiung, dos mandatos terminaron por disposición legal",
-        "desc": "El 18 de agosto de 2008 comenzó la orientación para nuevos estudiantes de la Facultad de Derecho de la Universidad de Virginia; Chen Chih-chung, quien iba a cursar el J.D., no se presentó y perdió su admisión ese mismo día. Posteriormente, el distrito de Cianjhen-Siaogang de Kaohsiung lo eligió tres veces para el Concejo Municipal; dos de esos mandatos terminaron en el momento en que las sentencias quedaron firmes, y en el intermedio cumplió 272 días de prisión. La sentencia firme de abril de 2023 no incluía la privación de derechos políticos. Un mes después, la cláusula anti-corrupción de la Ley de Elección y Revocación de Funcionarios Públicos, aprobada en tercera lectura, le impidió volver a registrarse como candidato.",
-        "category": "people",
-        "href": "/es/people/chen-chih-chung",
-        "date": "2026-11-02T16:19:12+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chih-chung-hero.webp"
-      },
-      {
-        "title": "Din Tai Fung: de tienda de aceite a estrella Michelin, cómo un xiaolongbao conquistó el paladar mundial",
-        "desc": "En 1958, Yang Bing-yi fundó la tienda de aceite Din Tai Fung en Taipéi. Tras su transformación y la gestión de la segunda generación, liderada por Yang Chi-hua, Din Tai Fung ha llevado los xiaolongbao de Taiwán al mundo con el estándar \"18 pliegues y 21 gramos\" y una filosofía de servicio centrada en las personas.",
-        "category": "food",
-        "href": "/es/food/din-tai-fung",
-        "date": "2026-10-31T08:41:46+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "Shen Pao-chen: un fuerte, un camino de montaña, y el Taiwán que la corte Qing se vio obligada a ver",
-        "desc": "El ministro imperial de defensa costera enviado a Taiwán tras el incidente de Mudan, quien anteriormente dirigió el Astillero de Fuzhou, llegó a Anping en junio de 1874 y transformó una crisis diplomática en levantamientos topográficos, construcción de fuertes, establecimiento de condados y caminos militares: construyó el Fuerte Eternal Golden Castle (Yizai Jincheng), estableció el condado de Hengchun, impulsó la apertura de las tres rutas de la montaña trasera y solicitó la construcción de un templo para Zheng Chenggong. Esta serie de obras de gobierno incorporó Taiwán más firmemente al mapa nacional de la corte Qing, pero también redujo la autonomía de los pueblos indígenas. No vivió para ver la creación de la provincia de Taiwán, pero ya había escrito en sus memoriales la justificación para la provincialización: un fuerte que une la historia de cómo el Estado re-midió Taiwán a finales de la dinastía Qing.",
-        "category": "people",
-        "href": "/es/people/shen-pao-chen",
-        "date": "2026-10-31T08:41:46+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "Empresas de Taiwán: ASE Group (日月光半導體)",
-        "desc": "En 1984, la familia liderada por Chang Yao-hung-ying trasladó su capital del sector de la construcción al empaquetado y prueba de semiconductores, fundando ASE en Kaohsiung. En 1989 se convirtió en la primera empresa de este sector en cotizar en Taiwán y, tras adquirir la surcoreana K&S en 1998, ofreció un servicio integral de «empaquetado + prueba». Tras 40 años, con unos ingresos de 10.100 millones de dólares en 2024 y una cuota de mercado global cercana al 45 %, se ha consolidado como el líder mundial y un campeón invisible que permite a los chips «vestirse» y someterse a un «chequeo médico».",
-        "category": "economy",
-        "href": "/es/economy/taiwan-enterprise-ase-semiconductor",
-        "date": "2026-10-31T08:41:39+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "De la «isla asesina de perros» al sacrificio cero: los cuarenta años de redención de la protección animal en Taiwán",
-        "desc": "En la década de 1990, Taiwán fue llamada internacionalmente «isla asesina de perros» por su trato cruel a los perros callejeros, e incluso aparecieron carteles de boicot turístico en aeropuertos japoneses. Desde la legislación de la «Ley de Protección Animal» en 1998 hasta el sacrificio cero total en 2017, esta es una movilización social sobre la redefinición del valor de la vida.",
-        "category": "history",
-        "href": "/es/history/animal-protection-in-taiwan",
-        "date": "2026-10-31T08:41:23+08:00",
-        "readingTime": 12,
-        "image": ""
       }
     ],
     "fr": [
+      {
+        "title": "Déclaration sur l'avenir de Taïwan : deux mots, « actuellement », qui ont tenu vingt-sept ans",
+        "desc": "En 1999, Lin Cho-shui ajouta les mots « actuellement » devant « République de Chine » dans la Déclaration sur l'avenir de Taïwan, ce qui ne plut pas aux partisans de la ligne dure. Ces deux mots apaisèrent à la fois les indépendantistes et les électeurs centristes, ouvrant la voie à la première rotation au pouvoir en 2000. Vingt-sept ans plus tard, les jeunes Taïwanais considèrent comme évident que « Taïwan a toujours été indépendant », sans savoir que cette évidence provient d'un document parsemé d'ambiguïtés.",
+        "category": "history",
+        "href": "/fr/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Le spectre de la souveraineté de Taïwan : quatre positions plus un statu quo, une carte identitaire redessinée en silence sur trente ans",
+        "desc": "En mai 2026, au cours des sept jours suivant la rencontre entre Trump et Xi, Lai Ching-te a réaffirmé à deux reprises la souveraineté de Taïwan en utilisant trois noms différents : « République de Chine », « Taïwan (République de Chine) » et « Taïwan ». Un président qui condense ces trois noms dans une seule phrase, « tous sont indépendants et souverains », est le microcosme du débat contemporain sur l'unité ou la séparation. En trente ans, ce que décrivait le cadre binaire n'existe plus.",
+        "category": "society",
+        "href": "/fr/society/taiwan-unification-independence-spectrum",
+        "date": "2026-12-05T09:03:09+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "Kinmen : les 56 heures de 1949 qui ont scellé le destin de l'île pendant 75 ans",
+        "desc": "À seulement 1,8 km de Xiamen et à 358 km de Taipei, Kinmen a été le théâtre de batailles décisives (1949, 1958) et d'une longue période de gouvernement militaire. Aujourd'hui, les navires vers le continent sont plus nombreux que les avions vers Taipei, illustrant une réalité géographique qui défie l'appartenance politique.",
+        "category": "geography",
+        "href": "/fr/geography/kinmen-county",
+        "date": "2026-12-05T08:59:40+08:00",
+        "readingTime": 16,
+        "image": "/article-images/geography/kinmen-hero.webp"
+      },
+      {
+        "title": "Lai Ching-te : du médecin des mines à la présidence de la République de Chine (Taïwan)",
+        "desc": "Président taïwanais numéro 16, il est le premier homme politique de l’histoire constitutionnelle à être élu président en tant que vice-président.",
+        "category": "people",
+        "href": "/fr/people/lai-ching-te",
+        "date": "2026-12-05T08:56:48+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Médias et liberté de la presse à Taïwan",
+        "desc": "L'interdiction de délivrer de nouvelles licences de journaux dès 1951 et le monopole télévisuel des « Trois Grandes Chaînes » marquent le début de l'ère médiatique sous la loi martiale à Taïwan. Le 1er janvier 1988, la censure de la presse est levée, suivie par l'ouverture de la télévision par câble en 1993 et le lancement successif de Formosa Television (FTV) et de Taiwan Public Television (PTS), transformant en dix ans un désert médiatique en une jungle de chaînes. Dans les années 2010, des médias natifs numériques tels que « The Reporter » ont émergé, suivis par la création du Taiwan FactCheck Center en 2018. Selon l'Indice mondial de la liberté de la presse de Reporters sans frontières, Taïwan se classe au 28e rang sur 180 pays et territoires en 2026.",
+        "category": "society",
+        "href": "/fr/society/media-and-press-freedom-in-taiwan",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
       {
         "title": "Prix Golden Horse : de la restriction aux films en mandarin à l'ouverture sans distinction de nationalité, ne fermant jamais la porte malgré les défaites du cinéma local",
         "desc": "En 1963, l'actrice hongkongaise Ling Bo, qui avait interprété le rôle masculin de Liang Shanbo, est venue à Taipei pour recevoir un prix. Le jury, hésitant entre le prix du meilleur acteur et celui de la meilleure actrice, a créé un prix spécial. Ce prix, qui en 1962 ne récompensait que les films en mandarin pour « s'aligner sur la politique nationale », a progressivement assoupli ses critères d'éligibilité au fil des années : il a intégré les films de Chine continentale en 1996, et depuis 2007, les films qui ne sont pas principalement en chinois peuvent également être nommés. Les films taïwanais perdent souvent le prix du meilleur film de fiction sur leur propre terrain à cause de cela, mais la porte n'a jamais été refermée. Pour la 63e édition en 2026, ce prix a été décerné à un film hongkongais.",
@@ -1409,8 +1454,8 @@
         "image": "/article-images/society/under-protest-rome-1960.webp"
       },
       {
-        "title": "Musée national de l’histoire de Taïwan : la huitième section s’intitule « Vous aussi, vous écrivez l’histoire »",
-        "desc": "Ouvert en 2011, le Musée national de l’histoire de Taïwan possède une huitième section d’exposition permanente intitulée « Vous aussi, vous écrivez l’histoire ». Institution nationale de troisième niveau, il rend publiques 140 000 pièces de collection sous la Licence gouvernementale d’ouverture des données, version 1.0 ; son directeur Chang Lung-chih présente publiquement le musée comme un espace d’« écriture et de création collectives par toute la population ». Quand ce musée national rencontre, à l’ère de l’IA, une base de connaissances open source portée par une communauté, la mémoire collective prend une seconde forme curatoriale.",
+        "title": "Musée national d'histoire de Taïwan : la huitième zone s'intitule « Vous aussi, vous écrivez l'histoire »",
+        "desc": "Le Musée national d'histoire de Taïwan, dont la création fut ordonnée par Lee Teng-hui et Lien Chan en 1992 et qui n'a ouvert ses portes que le 29 octobre 2011, est situé dans le district d'Annan à Tainan. Il concrétise sous forme d'espace d'exposition la perspective historique de l'île de Taïwan proposée par Cao Yong-he en 1990. Les huit zones des expositions permanentes mènent des peuples austronésiens arrivant sur les côtes jusqu'à la huitième zone, « Vous aussi, vous écrivez l'histoire ». Les 140 000 pièces de la collection sont publiées sous la « Licence de données ouvertes du gouvernement version 1.0 », autorisant l'usage commercial et les œuvres dérivées. Le directeur Chang Lung-chih positionne d'ailleurs le musée comme une « plateforme d'action pour la co-rédaction et la co-création par tous les citoyens ».",
         "category": "society",
         "href": "/fr/society/national-museum-of-taiwan-history",
         "date": "2026-12-05T02:43:56+08:00",
@@ -1499,8 +1544,8 @@
         "image": ""
       },
       {
-        "title": "Le fumoir de Taipei : la boîte de verre qui respire dans une ville sans fumée",
-        "desc": "Le 7 mai 2026, une boîte transparente s’est dressée à côté de la sortie 6 du métro Ximen : le premier fumoir extérieur à pression négative de Taïwan. On ouvre la porte, l’air entre et ne ressort pas. Taipei veut être une ville sans fumée et a pourtant commencé par bâtir en pleine rue une maison de verre pour fumer. De 1984, quand Yen Tao a perdu un lobe pulmonaire, à aujourd’hui, avec un tabagisme passif intérieur tombé à 3,2 % et encore près de la moitié dehors, cette boîte contient une cigarette légale et un contrat sur l’espace public que la ville n’a pas fini de négocier.",
+        "title": "Salles de fumeurs à Taipei : ces boîtes de verre qui respirent au sein d'une ville sans tabac",
+        "desc": "Le 7 mai 2026, la première salle de fumeurs extérieure à pression négative de Taïwan a été érigée près de la sortie 6 du métro Ximen : une fois la porte ouverte, l'air s'engouffre à l'intérieur sans s'échapper, emprisonnant l'odeur du tabac dans une boîte de verre transparente. C'est la dernière étape d'une lutte de quarante ans contre les méfaits du tabac : après que Yan Dao a subi une lobectomie en 1984, la Fondation Dong pour la santé a vu le jour ; depuis 2009, l'interdiction totale de fumer à l'intérieur a fait chuter le taux d'exposition à la fumée secondaire en intérieur de 27,8 % à 3,2 %, mais il reste encore 48,9 % à l'extérieur. Même les groupes anti-tabac s'opposent à la construction de ces salles, arguant que plus elles sont confortables, plus elles s'éloignent de l'objectif initial qui est d'inciter les gens à arrêter de fumer.",
         "category": "society",
         "href": "/fr/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -1580,61 +1625,79 @@
         "image": ""
       },
       {
-        "title": "Wu Che-Yu (Che-Yu Wu) : du flipper aux murs blancs de Venise, un horloger qui approche l'âme avec des 0 et des 1",
-        "desc": "Un garçon taïwanais fasciné par les systèmes, parti du flipper, de l'animation Flash et des simulateurs biologiques, pour atteindre la Biennale de Venise, Art Blocks et une trilogie d'expositions personnelles au Taipei 101. Entre un NFT qui franchit le cent millions, un effondrement FTX qui tout efface en une nuit, et un nouveau départ inspiré de l'absurdisme camusien. Il se dit lui-même « vieil horloger », refuse de sous-traiter la conception des mécanismes à l'ère de la génération par IA, et consacre une partie de son temps à écrire du Markdown pour laisser à Taïwan un véritable SSOT à l'ère de l'intelligence artificielle.",
+        "title": "Che-Yu Wu : de la machine à sous aux murs blancs de Venise, l'horloger qui utilise le 0 et le 1 pour approcher l'âme",
+        "desc": "Artiste de nouveaux médias se décrivant comme un « vieil horloger », né à Taipei en 1995, diplômé en génie électrique de l'Université National Yang Ming Chiao Tung et titulaire d'un master en médias numériques intégrés de l'Université de New York. En 2021, il devient l'un des premiers artistes taïwanais à figurer sur Art Blocks ; à 26 ans, sa fortune dépasse les cent millions de NT$, le faisant apparaître en couverture du magazine Vision. Après l'effondrement de FTX en 2022 qui a réduit ses actifs à néant en une nuit, il confie : « En réalité, je suis plutôt soulagé que cet événement se soit produit ». En 2023, il organise son exposition personnelle « La formule de toutes choses » à Taipei 101 ; en 2024, il présente « Soul Fish » dans la section Personal Structures de la 60e Biennale de Venise ; en 2026, il lance la base de connaissances open source Taiwan.md pour préserver la souveraineté des connaissances de Taïwan à l'ère de l'IA via une source unique de vérité (SSOT).",
         "category": "people",
         "href": "/fr/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
         "readingTime": 16,
         "image": ""
+      }
+    ],
+    "vi": [
+      {
+        "title": "Bản quyết định Tương lai Đài Loan: Hai từ «hiện nay», đã đủ hai mươi bảy năm",
+        "desc": "Năm 1999, Lâm Trọc Thủy thêm từ «hiện nay» vào trước «quốc hiệu Trung Hoa Dân Quốc», khiến phe Dân tiến rất bất mãn. Hai từ này vừa an ủi phe độc lập vừa thu hút cử tri trung lập, mở cánh cửa cho lần đầu tiên thay đổi đảng nắm quyền vào năm 2000. Hai mươi bảy năm sau, thế hệ trẻ Đài Loan cho rằng «Đài Loan từ lâu đã độc lập» là điều hiển nhiên, nhưng họ không biết kiến thức này xuất phát từ một tài liệu mang tính mơ hồ.",
+        "category": "history",
+        "href": "/vi/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
       },
       {
-        "title": "PX Mart : de coopérative insalubre au roi de la vente au détail à Taïwan",
-        "desc": "En 1998, Lin Min-hsiung reprend 66 centres de services vétustes et les transforme en un empire de 1 200 magasins grâce à une discipline de fer : « 20 % moins cher, 2 % de profit ».",
-        "category": "economy",
-        "href": "/fr/economy/pxmart-supermarket",
-        "date": "2026-11-04T08:27:45+08:00",
+        "title": "Chthonic: Ban nhạc đưa lịch sử Đài Loan vào âm nhạc Black Metal",
+        "desc": "Thành lập tại Đài Bắc vào năm 1995, ban nhạc được tờ Taipei Times mô tả là nhóm nhạc Black Metal đầu tiên của Đài Loan. Lấy cốt lõi là dòng nhạc Black Metal kết hợp cùng đàn nhị, tiếng Đài Loan, thần thoại và những câu chuyện về linh hồn Đài Loan, nhóm đã đưa các chủ đề như Chị Lâm Đầu, Sự kiện Wushe, Sự kiện 228, Đội Nghĩa dũng Takasago, Khủng bố Trắng và vấn đề chủ quyền Đài Loan lên sân khấu Metal quốc tế. Năm 2003, ban nhạc đã giành giải Nhóm nhạc xuất sắc nhất tại Giải thưởng Âm nhạc Golden Melody lần thứ 14 với album Vòng lặp vĩnh cửu. Đây không chỉ là nền tảng trước khi ca sĩ chính Freddy Lin tham gia chính trường, mà là một thực thể sáng tạo hoàn chỉnh được xây dựng bởi các thành viên như Freddy, Doris, Jesse, Dani và CJ.",
+        "category": "music",
+        "href": "/vi/music/chthonic",
+        "date": "2026-12-05T14:43:10+08:00",
+        "readingTime": null,
+        "image": "/article-images/music/chthonic-wacken-2019.webp"
+      },
+      {
+        "title": "Freddy Lim: Từ ca sĩ chính của Chthonic đến chính trường, người hát lịch sử Đài Loan thành tiếng nói công cộng",
+        "desc": "Freddy Lim, với tên tuổi ca sĩ chính của ban nhạc Chthonic, đã đưa sự kiện 228, Khủng bố Trắng, thảm họa Vũ Xã, thần thoại Đài Loan và âm vang tử cung vào âm nhạc kim loại đen công khai, cũng như cùng đồng nghiệp tạo nên Megaport Festival làm không gian văn hóa phía Nam. Âm nhạc, ý thức Đài Loan, thực hành văn hóa, chính trị thể chế, kinh nghiệm sống gia đình và vai trò công cộng sau khi rời chức, những điều này liên kết với nhau trong anh ta, tạo thành một con đường từ sân khấu đi vào xã hội, quốc hội và hiện trường quốc tế.",
+        "category": "people",
+        "href": "/vi/people/freddy-lim",
+        "date": "2026-12-05T14:43:10+08:00",
+        "readingTime": 14,
+        "image": "/article-images/people/freddy-lim-chthonic-founder.webp"
+      },
+      {
+        "title": "Giải phóng lệnh cấm báo: Làm thế nào một đảo có 31 ngày trở thành của thị trường",
+        "desc": "Sau năm 1951, số lượng báo ở Đài Loan lâu dài bị giới hạn ở khoảng 31 cuộn. Vào ngày 1 tháng 1 năm 1988, lệnh cấm báo được dỡ bỏ, từ hệ thống đặc phép chuyển sang hệ thống báo cáo, số trang, địa điểm in ấn và giá cả không còn bị kiểm soát bởi một hệ thống duy nhất. Đây không phải là một câu chuyện tự do đơn giản, vì sau khi kiểm soát chính trị rút lui, sự tập trung thị trường, chiến tranh khuyến mãi, lực lượng làm việc tin tức và trách nhiệm truyền thông ngay lập tức tiếp nhận. Những vấn đề để lại từ sự chuyển đổi này, ngay cả hôm nay trong thời đại mạng, vẫn còn vang lên.",
+        "category": "technology",
+        "href": "/vi/technology/lifting-of-press-ban",
+        "date": "2026-12-05T08:43:51+08:00",
         "readingTime": 8,
         "image": ""
       },
       {
-        "title": "Chen Chih-chung : élu trois fois au conseil municipal de Kaohsiung, mais deux mandats ont pris fin à cause de la loi",
-        "desc": "Le 18 août 2008, lors de la session d'orientation des nouveaux étudiants de la faculté de droit de l'Université de Virginie, Chen Chih-chung, qui s'apprêtait à étudier pour un J.D., ne s'est pas présenté et a perdu son éligibilité le jour même. Par la suite, les districts de Qianzhen et Xiaogang à Kaohsiung l'ont élu trois fois au conseil municipal ; cependant, deux de ses mandats ont pris fin au moment où le jugement est devenu définitif, période durant laquelle il a purgé une peine de 272 jours. Le verdict rendu en avril 2023 ne prévoyait pas la déchéance des droits civiques. Pourtant, l'amendement à la loi sur les élections et les révocations des fonctionnaires adopté un mois plus tard, visant à exclure certains profils politiques, l'a empêché de se présenter à nouveau comme candidat.",
-        "category": "people",
-        "href": "/fr/people/chen-chih-chung",
-        "date": "2026-11-02T16:19:12+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/chen-chih-chung-hero.webp"
+        "title": "Thành lập Đảng Tiến Bộ Dân Chủ: Ở Khách sạn Đài Bắc, các lực lượng ngoài đảng biến cấm trở thành tổ chức",
+        "desc": "Ngày 28 tháng 9 năm 1986, các cá nhân ngoài đảng tại Khách sạn Đài Bắc lớn ở Đài Bắc công bố thành lập Đảng Tiến Bộ Dân Chủ. Đây không chỉ là một buổi công bố tên đảng đơn thuần, mà là kết quả của tích lũy từ các cuộc bầu cử địa phương, tạp chí chính trị, văn phòng dịch vụ, phong trào đường phố và những câu hỏi kiểm tra trong nghị viện. Bài viết quay lại những hạn chế về tự do thành lập tổ chức ở cuối thời kỳ thiết quân luật, tái tạo Hội nghiên cứu công chính, Hội liên tập, nhóm bí mật lập đảng và hội thảo Đài Bắc, đồng thời giải thích cách việc lập đảng mở ra cánh cửa cho cạnh tranh đảng phái, nhưng không hoàn thành dân chủ hóa ngay trong ngày hôm đó.",
+        "category": "society",
+        "href": "/vi/society/dpp-founding",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 16,
+        "image": "/article-images/society/grand-hotel-taipei.webp"
       },
       {
-        "title": "Shen Bo-yang : il étudiait la guerre cognitive chinoise, puis la Chine l'a localisé sur des images satellites",
-        "desc": "En 2021, Shen Bo-yang et le chercheur en stratégie He Cheng-hui ont cofondé le Black Bear Academy, avec un don de 600 millions de NT$ de Cao Xing-cheng pour former trois millions de volontaires de la défense civile en trois ans. En février 2024, il est entré au Parlement en tant que député non circonscription du DPP. Le 28 octobre 2025, il est devenu le premier homme politique élu à Taïwan à faire l'objet d'une enquête criminelle par la Chine pour « crime de sécession », la CCTV diffusant un reportage spécial intitulé « Démasquer » avec l'avertissement « le prochain sera vous ». Le 1er janvier 2026, un compte Weibo chinois a utilisé des images satellites commerciales pour publier les coordonnées de sa résidence et de son lieu de travail à Taipei ; il a passé la Saint-Valentin dans un avion en direction de la France. Le 13 mai, le DPP l'a officiellement appelé à se présenter aux élections municipales de Taipei, précisément dans la ville dont les coordonnées avaient été marquées sur les images satellites.",
-        "category": "people",
-        "href": "/fr/people/puma-shen",
-        "date": "2026-11-02T12:36:00+08:00",
-        "readingTime": 18,
-        "image": "/article-images/people/puma-shen-election-2024.webp"
-      },
-      {
-        "title": "De « l'île tueuse de chiens » au zéro euthanasie : les quarante ans de rédemption de la protection animale à Taïwan",
-        "desc": "Dans les années 1990, Taïwan a été surnommée « l'île tueuse de chiens » par la communauté internationale en raison de son traitement cruel des chiens errants, au point que des panneaux appelant au boycott touristique sont apparus dans les aéroports japonais. De la promulgation de la « Loi sur la protection des animaux » en 1998 à l'instauration du « zéro euthanasie » complet en 2017, il s'agit d'un mouvement social qui a redéfini la valeur de la vie.",
-        "category": "history",
-        "href": "/fr/history/animal-protection-in-taiwan",
-        "date": "2026-10-31T08:41:23+08:00",
-        "readingTime": 12,
+        "title": "Dân tộc ngoại tỉnh: Từ tuổi trẻ bị buộc lụng đến sự thay đổi bản sắc trên đất nước Đài Loan",
+        "desc": "Vào năm 1949, hơn một triệu người đến từ đất nước chính truyện mang theo những vết thương và nỗi nhớ đã đến Đài Loan. Họ đồng thời là những người bị chính phủ ác tính nghi ngờ như \"tên tráng\" và những người bị bắt giữ, mất quê hương như \"tị nạn chiến tranh\". Bài viết này khám phá cách các dân tộc ngoại tỉnh trải qua bốn lần thương tích tinh thần, hoàn thành quá trình chuyển từ \"người tị nạn\" sang \"người cư trú\" bằng cách xây dựng lại bản sắc quốc gia.",
+        "category": "society",
+        "href": "/vi/society/mainlanders-in-taiwan",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 8,
         "image": ""
       },
       {
-        "title": "Le riz rouge de Shulin : l'usine est partie, mais les ferments restent dans la saucisse",
-        "desc": "Shulin fut l'unique usine de production de riz rouge de Taïwan, berceau du vin Honglu. En 2004, l'usine a fermé, mais le riz rouge survit à travers ses saucisses, ses sauces et son festival culturel.",
-        "category": "food",
-        "href": "/fr/food/shulin-red-yeast-rice",
-        "date": "2026-10-31T08:41:15+08:00",
-        "readingTime": null,
+        "title": "Truyền thông Đài Loan và Tự do Báo chí",
+        "desc": "Sự kiểm soát báo chí bằng cách ngừng cấp giấy phép mới từ năm 1951 cùng sự độc quyền truyền hình của 'Lão Tam Đài' là điểm khởi đầu của truyền thông Đài Loan thời kỳ thiết quân luật. Ngày 1 tháng 1 năm 1988, lệnh cấm báo chí được bãi bỏ; năm 1993, truyền hình cáp được mở cửa, các kênh như PTS và FTV lần lượt lên sóng, biến Đài Loan từ một 'sa mạc truyền thông' thành một 'rừng kênh truyền hình' chỉ trong vòng một thập kỷ. Những năm 2010 chứng kiến sự trỗi dậy của các phương tiện truyền thông thuần kỹ thuật số như Taiwan Reporter, và năm 2018, Trung tâm Kiểm chứng Sự thật Đài Loan được thành lập. Theo Chỉ số Tự do Báo chí Thế giới của Phóng viên Không biên giới, vào năm 2026, Đài Loan xếp thứ 28 trong số 180 quốc gia và vùng lãnh thổ.",
+        "category": "society",
+        "href": "/vi/society/media-and-press-freedom-in-taiwan",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 15,
         "image": ""
-      }
-    ],
-    "vi": [
+      },
       {
         "title": "Tạp chí Nhân Gian",
         "desc": "47 kỳ, bốn năm, một cuộc cách mạng yên tĩnh bằng ảnh và chữ — Khởi đầu của báo cáo văn học Đài Loan",
@@ -1708,8 +1771,8 @@
         "image": ""
       },
       {
-        "title": "Phòng hút thuốc ở Đài Bắc: Một chiếc hộp kính trong \"thành phố không khí sạch\"",
-        "desc": "Ngày 7 tháng 5 năm 2026, bên cạnh lối ra số 6 của ga tàu điện ngầm Tây Môn, một chiếc hộp kính trong suốt được lắp đặt, đó là phòng hút thuốc áp suất âm ngoài trời đầu tiên của toàn Đài Loan, sử dụng công nghệ hút gió để tạo ra áp suất khác biệt, khiến khói chỉ có thể vào không có thể ra ngoài. Đài Bắc muốn trở thành thành phố không khí sạch, nhưng lại trước tiên xây một ngôi nhà kính cho mọi người hút thuốc. Từ năm 1984 khi bác sĩ Yên Đạo cắt bỏ một thùy phổi vì hại của thuốc lá, đến hiện tại khí thải từ thuốc chỉ còn 3,2% trong nhà nhưng gần một nửa ngoài đường phố, chiếc hộp kính này chứa đựng một điếu thuốc hợp pháp, và một hợp đồng không gian công cộng của thành phố chưa được hoàn thành.",
+        "title": "Phòng hút thuốc tại Đài Bắc: Chiếc hộp kính biết thở giữa thành phố không khói thuốc",
+        "desc": "Ngày 7 tháng 5 năm 2026, bên cạnh lối ra số 6 của ga tàu điện ngầm Ximending đã được dựng lên phòng hút thuốc áp suất âm ngoài trời đầu tiên tại Đài Loan: Khi cửa mở, gió chỉ thổi vào trong chứ không thoát ra ngoài, mùi khói thuốc bị kìm hãm bên trong chiếc hộp kính trong suốt. Đây là bước tiến mới nhất trong cuộc hành trình dài 40 năm chống tác hại của thuốc lá: Sau khi Nghiêm Đạo cắt bỏ một thùy phổi vào năm 1984 đã thúc đẩy sự ra đời của Quỹ Dong (Dong Foundation), từ năm 2009 việc hút thuốc trong nhà hoàn toàn bị cấm, tỷ lệ tiếp xúc với khói thuốc thụ động trong nhà giảm từ 27,8% xuống còn 3,2%, nhưng bên ngoài cửa vẫn còn ở mức 48,9%. Ngay cả các nhóm chống thuốc lá cũng phản đối việc xây dựng phòng hút thuốc, với lý do rằng xây dựng càng thoải mái thì càng đi ngược lại mục tiêu ban đầu là giúp mọi người cai thuốc.",
         "category": "society",
         "href": "/vi/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -1744,8 +1807,8 @@
         "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
       },
       {
-        "title": "Ngô Triết Vũ (Che-Yu Wu)：từ mesas bóng đá đến bức tường trắng ở Venezia, một thợ đồng hồ cổ xưa cố gắng áp sát linh hồn bằng 0 và 1",
-        "desc": "Một cậu bé người Đài Loan mê mẩn hệ thống, khởi đầu từ mesas bóng đá, Flash animation, máy mô phỏng sinh học, bước vào Venezia Biennale, Art Blocks, triển lãm ba tác phẩm tại Taipei 101. Giữa đường đi, anh trải qua NFT phá trăm triệu, FTX sụp đổ một đêm, khởi động lại dưới ánh sáng của Camus. Anh tự gọi mình là \"một thợ đồng hồ cổ xưa\", kiên định thiết kế chính bộ cơ chế thay vì dựa vào AI trong thời đại sinh ra tràn ngập, đồng thời dành một phần thời gian viết Markdown để lại cho Đài Loan thời đại AI một SSOT thực sự.",
+        "title": "Ngô Triết Vũ (Che-Yu Wu): Từ máy chơi game đến những bức tường trắng tại Venice, người thợ đồng hồ dùng 0 và 1 để chạm tới linh hồn",
+        "desc": "Nghệ sĩ truyền thông mới tự nhận mình là \"người thợ đồng hồ cổ xưa\", sinh năm 1995 tại Đài Bắc, tốt nghiệp khoa Điện tử tại Đại học Dương Minh Giao Thông và thạc sĩ Truyền thông kỹ thuật số tích hợp tại Đại học New York. Năm 2021, ông trở thành một trong những nghệ sĩ Đài Loan đầu tiên xuất hiện trên Art Blocks; ở tuổi 26, tài sản vượt mốc NT$100 triệu và lên trang bìa tạp chí View Magazine; năm 2022, khi FTX sụp đổ khiến tài sản về không chỉ sau một đêm, ông chia sẻ: \"Thực ra tôi thấy rất may mắn vì sự kiện đó đã xảy ra\". Năm 2023, ông tổ chức triển lãm cá nhân \"Công thức vạn vật\" tại Taipei 101; năm 2024, tác phẩm \"Linh hồn cá\" được đưa vào phân khu Personal Structures tại Triển lãm Venice Biennale lần thứ 60; năm 2026, ông khởi xướng kho tri thức mã nguồn mở Taiwan.md, nhằm để lại một Nguồn sự thật duy nhất (SSOT) cho chủ quyền tri thức của Đài Loan trong kỷ nguyên AI.",
         "category": "people",
         "href": "/vi/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -1841,72 +1904,36 @@
         "date": "2026-10-31T08:41:15+08:00",
         "readingTime": 8,
         "image": ""
-      },
-      {
-        "title": "Nhuộm chàm: Hai trăm năm sau, trồng lại cùng một cây chàm",
-        "desc": "Tháng 8 năm 1999, Trần Cảnh Lâm hướng dẫn xưởng nhuộm Tam Hiệp nhuộm được chiếc khăn chàm đầu tiên trong bảy mươi năm. Từ hàng xuất khẩu lớn thời Thanh đến năm 1940 chỉ còn 10 hộ, ngành thủ công này phụ thuộc vào vi khuẩn sống và sự chờ đợi, ngày nay ở Tam Hiệp, Miaoli, Thái Bình, Thanh Liêu đều sinh ra các câu trả lời khác nhau: mục đích phục hưng là tìm lại một vạt màu sống hay là tìm một thương hiệu có thể bán?",
-        "category": "culture",
-        "href": "/vi/culture/taiwan-indigo-dyeing",
-        "date": "2026-10-31T08:40:59+08:00",
-        "readingTime": null,
-        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
-      },
-      {
-        "title": "Pinkoi: Một nền tảng Đài Loan không vội đẩy hàng vào để bán, nhưng gửi thiết kế qua biển",
-        "desc": "Tháng 8 năm 2011, Nhan Quân Đình cùng hai người bạn khởi nghiệp tại Đài Bắc. Thay vì biến Pinkoi thành thị trường giá rẻ hơn, họ dùng kiểm duyệt, cộng đồng, logistics xuyên biên giới và dịch vụ dữ liệu để tìm người mua cho những sản phẩm không chuẩn. Nơi khó nhất của nó cũng chính là vấn đề nó để lại: khi nền tảng ngày càng tốt ở việc đề xuất, lựa chọn giữa con người còn bao nhiêu không gian?",
-        "category": "economy",
-        "href": "/vi/economy/pinkoi",
-        "date": "2026-10-31T08:37:45+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "Doanh nghiệp Đài Loan: TSMC",
-        "desc": "Trương Trung Mưu, người rời Texas Instruments ở tuổi 54 và thành lập TSMC ở tuổi 56, đã vượt qua ba lần hoạn nạn và sống qua sáu thành phố trong mười tám năm đầu tiên. Ba mươi tám năm sau, vào ngày 3 tháng 3 năm 2025, Tổng thống Hoa Kỳ Donald Trump tại Nhà Trắng đã chỉ vào người kế nhiệm của Trương Trung Mưu là Ngụy Triết Gia và nói: \"Ông ấy là người đàn ông quan trọng nhất trong căn phòng này.\" Doanh thu quý I năm 2026 của TSMC đạt 35,9 tỷ USD. Trên một hòn đảo thường xuyên chịu bão lũ, thiếu nước và thiếu điện, họ đã xây dựng nên trái tim của nền văn minh kỹ thuật số nhân loại — nhưng khi trái tim này càng lớn, việc liệu hòn đảo này có thể gánh vác nổi cái giá phải trả hay không lại càng trở nên khó nói.",
-        "category": "economy",
-        "href": "/vi/economy/tsmc",
-        "date": "2026-10-31T08:37:45+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/tsmc-fabs-hsinchu-2020.webp"
-      },
-      {
-        "title": "Đến đây, thế nào, thế nào: Một câu khẩu hiệu trong đại bãi nhiệm đổi phe, lại bước vào cuộc bầu cử thị trưởng Taipei",
-        "desc": "Ngày 28 tháng 6 năm 2025, nhóm bãi nhiệm Vương Hồng Vi và người ủng hộ tại đường phố Đại Trực hô hào \"Đến đây, thế nào thế nào, đại bãi nhiệm, đại thành công\", đây là hồ sơ công khai sớm nhất có thể trực tiếp xác minh được hiện nay. Vương Hồng Vi tự cho là tự sáng tác, bình luận viên cho rằng nó xuất phát từ sự khiêu khích tại Viện Lập pháp, nhưng không có bản ghi âm hình gốc nào có thể độc lập xác minh để chứng minh nguồn gốc. Sau khi bỏ phiếu bác bỏ, cùng một câu nói này được phe chống bãi nhiệm sử dụng ngược lại, năm 2026 lại xuất hiện trong cuộc bầu cử thị trưởng Taipei.",
-        "category": "politics",
-        "href": "/vi/politics/lai-lai-lai-zenmeyang-chant",
-        "date": "2026-10-31T08:37:45+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Quân tộc Truku: Lấy lại tên gọi năm 2004, hơn 300 bản làng cũ vẫn cần được tìền tìm về lại",
-        "desc": "Năm 1914, chiến dịch Truku thay đổi bản làng, đất đai và con đường núi. Năm 2004, dân tộc Truku được công nhận lại. Bài viết đi từ Đắk Lâm, Truku, Tgdaya, Toda và suối Lìwū, nói về việc đặt lại tên gọi, lĩnh vực truyền thống, galang/alang, gaya, nghệ thao tminun, xăm mặt, săn trộm, ngôi nhà, nông nghiệp, đàn gỗ, kèn hồi, lễ tế tổ tiên và quản lý hiện đại, để hiểu cách tên gọi được lấy lại một cách sống động, đang được săn tìm và do chính cộng đồng người dân quyết định.",
-        "category": "culture",
-        "href": "/vi/culture/truku-people",
-        "date": "2026-10-31T08:37:20+08:00",
-        "readingTime": 15,
-        "image": "/article-images/culture/truku-people-mori-ushinosuke.webp"
-      },
-      {
-        "title": "Threads tại Đài Loan: Từ câu nói \"Tôi ăn một chút\" đến thẻ sinh viên ở Ai Cập, hành trình biến một dòng trạng thái thành chợ đêm kỹ thuật số",
-        "desc": "Vào cuối năm 2025, một chiếc thẻ sinh viên Đại học Quốc gia Đài Loan được tìm thấy gần tượng Nhân sư tại Ai Cập đã trở thành tâm điểm của cuộc tìm kiếm xuyên quốc gia trên Threads; cũng trên cùng một dòng trạng thái đó, những bức ảnh ẩm thực của du khách Nhật Bản và Hàn Quốc sẽ thu hút sự xuất hiện của chú mèo với câu nói \"Xin chào, tôi ăn một chút\". Sự \"giòn tan\" của Đài Loan đã kết nối những bài đăng vô thưởng vô phạt, sự tương trợ, meme và các cuộc thảo luận công cộng lại với nhau, khiến những người lạ tạm thời ngồi cùng một bàn, rồi tiếp nối câu chuyện truyền đi thật xa.",
-        "category": "technology",
-        "href": "/vi/technology/threads-in-taiwan",
-        "date": "2026-10-31T08:37:20+08:00",
-        "readingTime": 45,
-        "image": ""
-      },
-      {
-        "title": "Hi-Life: Từ sắc đỏ Quang Tuyền đến sắc xanh Liên Bang, cuộc bứt phá linh hồn của \"ông lớn thứ ba\" ngành cửa hàng tiện lợi Đài Loan",
-        "desc": "Là chuỗi cửa hàng tiện lợi duy nhất có huyết thống thuần bản địa trong số bốn ông lớn tại Đài Loan, Hi-Life đã làm thế nào để tự khẳng định mình trước sự kẹp chém của 7-ELEVEN và FamilyMart bằng việc \"tiên phong đặt trước mâm cỗ Tết\" và \"chuyển đổi số\"? Một cuộc tái cơ cấu quyền điều hành vào năm 2023 sẽ thay đổi gen di truyền của thương hiệu 35 năm tuổi này như thế nào?",
-        "category": "economy",
-        "href": "/vi/economy/hilife-convenience-store",
-        "date": "2026-10-31T08:37:20+08:00",
-        "readingTime": 12,
-        "image": ""
       }
     ],
     "id": [
+      {
+        "title": "Resolusi Masa Depan Taiwan: Dua Kata \"Saat Ini\" yang Bertahan Selama Dua Puluh Tujuh Tahun",
+        "desc": "Pada 1999, Lin Cho-shui menambahkan dua kata \"saat ini\" sebelum \"Republik Tiongkok\" dalam Resolusi Masa Depan Taiwan, yang membuat para separuh jauh tidak senang. Dua kata ini menenangkan kelompok separuh jauh dan pemilih tengah, membuka pintu untuk pergantian pertama partai di tahun 2000. Dua puluh tujuh tahun kemudian, generasi muda Taiwan merasa \"Taiwan sudah pasti merdeka\" adalah hal yang wajar, namun mereka tidak menyadari bahwa kesepakatan ini berasal dari sebuah dokumen yang penuh kembigihan.",
+        "category": "history",
+        "href": "/id/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Freddy Lim: Dari Vokalis Chthonic ke Dewan Perwakilan, Orang yang Menyanyikan Sejarah Taiwan Menjadi Suara Publik",
+        "desc": "Sebagai vokalis Chthonic Freddy, Freddy Lim memasukkan Peristiwa 228, Teror Putih, Peristiwa Musha, mitos Taiwan, dan metal berbahasa Taiwan ke dalam kenangan publik, dan bersama rekan-rekannya menjadikan Megaport Festival sebagai ruang budaya selatan. Musik, kesadaran Taiwan, praktik budaya, politik kelembagaan, pengalaman hidup keluarga, dan peran publik pasca-jabatan saling terkait padanya, membentuk jalur dari panggung menuju masyarakat, parlemen, dan panggung internasional.",
+        "category": "people",
+        "href": "/id/people/freddy-lim",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 14,
+        "image": "/article-images/people/freddy-lim-chthonic-founder.webp"
+      },
+      {
+        "title": "Partai Demokrasi Maju (DPP) Didirikan: Di Hotel Yuan Shan, Gerakan Luar Partai Mengubah Larangan Menjadi Organisasi",
+        "desc": "Pada 28 September 1986, tokoh luar partai mengumumkan pendirian Partai Demokrasi Maju (DPP) di Hotel Yuan Shan, Taipei. Ini bukanlah sekadar pengumuman nama partai, melainkan hasil akumulasi organisasi dari berbagai gerakan seperti pemilihan daerah, publikasi politik, kantor layanan, aksi jalanan, dan interpelasi di parlemen. Artikel ini kembali ke pembatasan asosiasi di akhir masa darurat militer, merekonstruksi koneksi antara Dewan Kebijakan Publik, Dewan Penyuntingan, Kelompok Rahasia Pendirian Partai, dan Konferensi Yuan Shan, serta menjelaskan bagaimana pendirian partai membuka pintu persaingan politik partai, tanpa menyelesaikan demokratisasi pada hari itu juga.",
+        "category": "society",
+        "href": "/id/society/dpp-founding",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 16,
+        "image": "/article-images/society/grand-hotel-taipei.webp"
+      },
       {
         "title": "Pemilihan Lokal 2026: Uji Tekan Infrastruktur Demokrasi di Era Perang Kognitif AI",
         "desc": "Pada 28 November 2026, sembilan jenis jabatan dipilih di 22 kabupaten dan kota di seluruh Taiwan. Partai Progresif Demokratik (DPP) memenangkan 10 wilayah, bertambah 5 kursi dibandingkan tahun 2022, dengan merebut Yilan, Kabupaten Hsinchu, Taichung, Yunlin, Changhua, dan Kota Chiayi; Kuomintang (KMT) mempertahankan Taipei, New Taipei, Keelung, dan Taoyuan, serta menambah kemenangan di Penghu dan Kinmen, dengan total 11 wilayah; kandidat independen Kao Hung-an terpilih kembali sebagai Walikota Hsinchu. Tingkat partisipasi pemilih untuk walikota kota metropolitan adalah 65,04%, dengan Taipei mencapai 72,14% yang tertinggi secara nasional, dan enam kota metropolitan masing-masing memiliki 3 kursi dari faksi biru dan hijau. Artikel ini mencatat uji tekan sistem sebelum pemilihan, serta melengkapi hasil penghitungan suara, perolehan suara partai, peta politik pasca-pemilihan, dan jumlah kursi anggota dewan.",
@@ -1935,8 +1962,8 @@
         "image": "/article-images/geography/beitou-hot-spring-museum-2020.webp"
       },
       {
-        "title": "Ruang Merokok di Taipei: Kotak Kaca yang Bernapas di Kota Bebas Rokok",
-        "desc": "Pada tanggal 7 Mei 2026, sebuah kotak transparan didirikan di samping Pintu Keluar No. 6 Stasiun MRT Ximen, menjadi ruang merokok bertekanan negatif luar ruangan pertama di Taiwan. Ketika pintu dibuka, angin ditiup masuk dan tidak keluar. Taipei ingin menjadi kota bebas asap rokok, tetapi terlebih dahulu membangun rumah kaca untuk merokok di jalanan. Dari larangan yang memotong sebagian paru-paru pada tahun 1984 hingga kadar asap rokok di dalam mencapai 3,2% dan hampir setengahnya di luar pintu, kotak ini menampung satu batang rokok legal dan kontrak ruang publik yang belum selesai oleh sebuah kota.",
+        "title": "Ruang Merokok Taipei: Kotak Kaca yang Bisa Bernapas di Tengah Kota Bebas Rokok",
+        "desc": "Pada 7 Mei 2026, ruang merokok luar ruangan dengan tekanan negatif pertama di Taiwan didirikan di samping Pintu Keluar 6 Stasiun MRT Ximen: begitu pintu dibuka, angin akan masuk ke dalam dan tidak akan keluar, sehingga aroma rokok terperangkap di dalam kotak kaca transparan. Ini adalah babak terbaru dari perjuangan panjang empat puluh tahun melawan bahaya rokok: setelah Yan Dao menjalani operasi pengangkatan sebagian paru-paru pada tahun 1984, Yayasan Dong dimungkinkan untuk terbentuk; sejak tahun 2009, larangan merokok di dalam ruangan diberlakukan sepenuhnya, menurunkan tingkat paparan asap rokok pasif di dalam ruangan dari 27,8% menjadi 3,2%, namun di luar ruangan angkanya masih tersisa 48,9%. Bahkan kelompok anti-rokok menentang pembangunan ruang merokok, dengan alasan bahwa semakin nyaman fasilitas tersebut dibangun, semakin jauh hal itu dari tujuan awal untuk mendorong orang berhenti merokok.",
         "category": "society",
         "href": "/id/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -2007,8 +2034,8 @@
         "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
       },
       {
-        "title": "Wu Che-Yu: Pembuat jam yang mendekati jiwa dengan 0 dan 1, dari mesin pinball ke dinding putih Venesia",
-        "desc": "Seorang anak Taiwan yang terobsesi dengan sistem, memulai dari mesin pinball, animasi Flash, hingga simulator biologis, dan mencapai pameran tunggal di Biennale Venedig, Art Blocks, dan Taipei 101. Di tengah perjalanan, ia melewati NFT bernilai ratusan juta, kehancuran FTX dalam semalam, dan memulai kembali dengan absurditas Camus. Ia menyebut dirinya 'pembuat jam kuno', bersikeras untuk merancang mekanisme itu sendiri di era banjir AI, dan mendedikasikan sebagian waktu untuk menulis Markdown, meninggalkan SSOT sejati bagi Taiwan di era AI.",
+        "title": "Wu Che-Yu: Dari Meja Pinball ke Dinding Putih Venesia, Perakit Jam yang Mendekati Jiwa dengan 0 dan 1",
+        "desc": "Seniman media baru yang mengaku dirinya \"perakit jam kuno\", lahir di Taipei pada 1995, lulus dari Departemen Elektro Universitas Yang Ming Chiao Tung, Magister Media Digital Terpadu dari Universitas New York. Pada 2021 menjadi salah satu seniman Taiwan pertama yang naik ke Art Blocks, pada usia 26 tahun aset melebihi NT$100 juta dan muncul di majalah Global Views Monthly; pada 2022 kebangkrutan FTX membuat asetnya nol dalam semalam, ia berkata \"Saya sebenarnya beruntung peristiwa itu terjadi\". Pada 2023 menggelar pameran solo \"Rumus Semesta\" di Taipei 101, pada 2024 membawa \"Ikan Jiwa\" ke unit Personal Structures Biennale Venesia ke-60; pada 2026 memulai basis pengetahuan open source Taiwan.md, meninggalkan SSOT (Single Source of Truth) untuk kedaulatan pengetahuan Taiwan di era AI.",
         "category": "people",
         "href": "/id/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -2149,36 +2176,36 @@
         "date": "2026-10-31T08:37:20+08:00",
         "readingTime": 12,
         "image": "/article-images/food/bando-ghost-festival-banquet-2017.webp"
-      },
-      {
-        "title": "Lin Yu-ting: Dari Tim Tinju SMP Yingge hingga Medali Emas Olimpiade Paris",
-        "desc": "Seorang atlet tinju yang memulai kariernya dari tim tinju SMP Yingge dan dilatih oleh pelatih Tseng Tzu-chiang selama sekitar 15 tahun. Pada Olimpiade Paris 2024, ia memenangkan medali emas kelas 57 kg putri setelah mengalahkan petinju Polandia dengan skor 5-0, membawa pulang medali emas tinju pertama untuk Taiwan di Olimpiade. Sesuai tradisi, ia menggendong pelatihnya berjalan sejenak setelah pertandingan. Dari kekalahan di babak pertama Olimpiade Tokyo dan pembatalan medali perunggu Kejuaraan Dunia 2023, hingga tetap tenang meraih emas di tengah kontroversi gender selama Olimpiade Paris, setelah memenangkan medali, ia mengajar di Departemen Pendidikan Jasmani Universitas Culture dan ditunjuk sebagai Duta Publik Nasional Anti-Perundungan.",
-        "category": "people",
-        "href": "/id/people/lin-yu-ting-boxer",
-        "date": "2026-10-24T08:48:31+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/lin-yu-ting-portrait.webp"
-      },
-      {
-        "title": "Douli: Pasangan di Samping SMP Longdu, Menenun Bambu Ketan Enam Puluh Tahun ke Dalam Sebuah Topi",
-        "desc": "Pada tahun 2017, Lin Rong-chun di Meinong, Kaohsiung, yang berusia delapan puluhan masih mengasah bilah bambu; pada 2014, nenek Chen Lian-chin di Longxi, Tainan, yang berusia 86 tahun dapat membuat satu topi dalam satu jam; di Fuli, Hualien, Xu Gui-zhu menjual satu buah pada 2016 seharga hanya 150 yuan; pada 2022, dokumenter 'Chuan, Chuan' dari Asosiasi Komunikasi Publik Tionghoa merekam Wu Jin-yun dan Xu Bao-mei di Miaoli yang telah melakukannya selama lima puluh tahun. Di Xionglin, Hsinchu, saat masa kejayaannya, setiap rumah menumpuk bambu ketan; di Lukitzi, Taoyuan, tiga puluh rumah memproduksi seratus topi sehari—saat ini, sebagian besar guru yang bisa membuat *douli* (topi bambu) kasar di seluruh pulau berusia di atas tujuh puluh tahun. Setelah kompensasi larangan penebangan di lahan cadangan penduduk asli ditingkatkan menjadi 60.000 yuan per hektar pada 2024, bahkan pasokan bahan bambu ketan pun terputus. *Douli* tidak hilang dari ladang; yang hilang adalah sepasang tangan yang mampu menyelipkan daun bambu ke dalam kerangka bilah bambu dan mengikatnya dengan benang kapas lapis demi lapis.",
-        "category": "culture",
-        "href": "/id/culture/bamboo-hat-craft",
-        "date": "2026-10-21T22:29:28+08:00",
-        "readingTime": "14",
-        "image": ""
-      },
-      {
-        "title": "Pendidikan di Pedesaan Taiwan: Yang Dibutuhkan Anak-anak Bukan Kisah Inspiratif, Melainkan Seluruh Sistem Dukungan yang Tak Terputus",
-        "desc": "Pendidikan di pedesaan bukan sekadar masalah 'sekolah di pegunungan lebih jauh'. Mulai dari mobilitas guru, pengajaran lintas usia, transportasi dan akomodasi, hingga dukungan keluarga, koneksi komunitas, serta imajinasi tunggal masyarakat tentang kesuksesan; kesulitan sebenarnya adalah ketika seorang anak meninggalkan ruang kelas, seluruh sistem pendukung sering kali terlepas lapis demi lapis.",
-        "category": "society",
-        "href": "/id/society/taiwan-rural-education",
-        "date": "2026-10-21T22:29:28+08:00",
-        "readingTime": "13",
-        "image": ""
       }
     ],
     "pt": [
+      {
+        "title": "Golden Horse Awards: De aceitar apenas filmes em mandarim a não questionar a nacionalidade, sem fechar as portas mesmo quando o cinema local perde",
+        "desc": "Em 1963, a atriz de Hong Kong Ling Bo, que interpretou Liang Shanbo em um papel cross-gender, veio a Taipei para receber um prêmio; os jurados não sabiam se deveriam conceder o prêmio de Melhor Ator ou Melhor Atriz e criaram um prêmio especial. Este prêmio, que em 1962 aceitava apenas filmes em mandarim para \"estar alinhado com as políticas nacionais\", foi flexibilizando seus critérios de inscrição edição após edição: incluiu filmes da China continental em 1996 e, a partir de 2007, permitiu a inscrição de filmes que não fossem baseados primariamente na língua chinesa. Por causa disso, os filmes taiwaneses frequentemente perdem o prêmio de Melhor Filme para produções estrangeiras em sua própria casa, mas as portas não foram fechadas novamente. Na 63ª edição em 2026, este prêmio foi concedido a um filme de Hong Kong.",
+        "category": "art",
+        "href": "/pt/art/golden-horse-awards",
+        "date": "2026-12-05T15:05:00+08:00",
+        "readingTime": null,
+        "image": "/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp"
+      },
+      {
+        "title": "Condado de Chiayi: 490 mil pessoas emprestam sua imagem ao Alishan, mas a capital no condado de Taibao é esquecida",
+        "desc": "Às cinco da manhã, as estantes de ostras na costa de Dongshi ainda estão na água; metade das ostras de todo o país vem deste mar. A cem quilômetros dali, a ferrovia florestal de Alishan, que se estende por 66,6 km e foi inaugurada em 1912, chega até as vastas áreas de floresta. No meio do caminho, ao lado da estação de trem de alta velocidade de Taibao, o Museu do Palácio Sul levou 15 anos para ser construído e recebeu 760 mil visitantes em 2018. Quando a sede do condado de Chiayi foi transferida da cidade de Chiayi para Taibao em 1991, o país passou a acreditar que Chiayi era apenas a cidade de Chiayi. Trinta e cinco anos depois, os 490 mil habitantes deste condado orbitam uma cidade de 270 mil pessoas que foi separada, apresentando um índice de envelhecimento de 174%, o mais alto de Taiwan.",
+        "category": "geography",
+        "href": "/pt/geography/chiayi-county",
+        "date": "2026-12-05T14:43:10+08:00",
+        "readingTime": 18,
+        "image": "/article-images/geography/alishan-shay-steam-train.webp"
+      },
+      {
+        "title": "2026 Zheng-Xi Meeting: The Ten Minutes of the First KMT-CCP Leadership Reunion in a Decade",
+        "desc": "Em 10 de abril de 2026, Zheng Liwen encontrou-se com Xi Jinping em Pequim, tornando-se a primeira líder de um partido político principal da República da China a encontrar o Secretário-Geral do Partido Comunista Chinês em dez anos. A conversa durou dez minutos, enquanto 100 navios da Marinha de Libertação operavam no Estreito de Taiwan. O que realmente representa esta \"Jornada da Paz\"?",
+        "category": "society",
+        "href": "/pt/society/2026-cheng-xi-meeting-kmt-ccp-decade-reunion",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 14,
+        "image": ""
+      },
       {
         "title": "Taittung: Duas ilhas remotas, um com presos políticos por quase trinta anos e outro com resíduos nucleares há mais de quarenta anos",
         "desc": "O condado de Taittung tem 210.000 habitantes espalhados por 3.515 quilômetros quadrados, a menor densidade do país, com apenas 60 pessoas por quilômetro quadrado, um décimo da capital Taipei. No entanto, este condado abriga os mais antigos assentamentos humanos de Taiwan (Sítio Beinan, há 5.300 anos, com 1.600 sarcófagos de pedra) e seis grupos indígenas (Amis, Beinan, Paiwan, Rukai, Bunun, Atayal), com uma proporção indígena de 37,5%, a mais alta de Taiwan. Entre 1951 e 1987, as ilhas Green Island e Huo Xiao Island detiveram presos políticos por quase trinta anos. A partir de maio de 1982, Lan Yu Longmen começou a receber resíduos nucleares, e depois de mais de quarenta anos, 97.672 barris ainda estão lá. Em 25 de agosto de 1968, sete crianças Bunun da Vila Hongye derrotaram as estrelas do time Kansai japonês (que não era um campeão mundial) com uma pontuação de sete a zero, e o mito nacional do beisebol taiwanês começou com este engano. As duas ilhas carregam o preço de uma ilha inteira.",
@@ -2252,8 +2279,8 @@
         "image": ""
       },
       {
-        "title": "Taipei: as cabines de fumadores de pressão negativa — numa cidade livre de fumo, as caixas de vidro que respiram",
-        "desc": "A 7 de maio de 2026, uma caixa transparente surgiu junto à saída 6 do metro de Ximending: a primeira cabine de fumadores de pressão negativa ao ar livre de Taiwan, onde o ar entra mas não sai. Taipei quer ser uma cidade livre de fumo, mas começa por construir casas de vidro nas ruas para as pessoas fumarem. Da remoção de um lobo pulmonar de Yen Tao em 1984, até à exposição ao fumo passivo em ambientes fechados cair para 3,2% enquanto lá fora permanece perto de 50%, esta caixa contém um cigarro legal e um contrato de espaço público que a cidade ainda não terminou de negociar.",
+        "title": "Salas de Fumo em Taipei: Aquela caixa de vidro que respira em uma cidade livre de fumo",
+        "desc": "Em 7 de maio de 2026, ao lado da saída 6 do Metro Ximen, foi erguida a primeira sala de fumo externa com pressão negativa de Taiwan: ao abrir a porta, o vento sopra para dentro e não para fora, mantendo o cheiro do cigarro confinado na caixa de vidro transparente. Este é o capítulo mais recente de uma jornada de quarenta anos contra os danos do tabaco: após Yan Dao ter parte de um pulmão removido em 1984, a Fundação Dong foi criada; desde 2009, o fumo tornou-se totalmente proibido em ambientes fechados, reduzindo a taxa de exposição ao fumo passivo em interiores de 27,8% para 3,2%, mas fora dos estabelecimentos a taxa ainda permanece em 48,9%. Até grupos antitabagistas se opõem à construção de salas de fumo, argumentando que quanto mais confortáveis elas forem, mais se distanciarão do objetivo original de incentivar as pessoas a parar de fumar.",
         "category": "society",
         "href": "/pt/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -2279,8 +2306,8 @@
         "image": "/article-images/economy/tsmc-fab21-arizona-2023.webp"
       },
       {
-        "title": "Wu Che-Yu (Che-Yu Wu): Da mesa de pinball às paredes brancas de Veneza, o relojoeiro que usa 0 e 1 para se aproximar da alma",
-        "desc": "Um rapaz taiwanês fascinado por sistemas, que partiu da mesa de pinball, animações Flash e simuladores biológicos até à Bienal de Veneza, Art Blocks e a trilogia de exposições individuais no Taipei 101. Pelo meio, passou por NFTs com valor superior a cem milhões, o colapso da FTX que levou tudo a zero numa noite, e o recomeço através do absurdismo de Camus. Ele autodenomina-se \"antigo relojoeiro\", insistindo em desenhar ele próprio os mecanismos na era da proliferação da IA generativa, e dedicando parte do seu tempo a escrever Markdown para deixar um verdadeiro SSOT para Taiwan na era da IA.",
+        "title": "Che-Yu Wu: De máquinas de pinball às paredes brancas de Veneza, o relojoeiro que usa 0 e 1 para se aproximar da alma",
+        "desc": "Um artista de novas mídias que se autodenomina um \"antigo relojoeiro\". Nascido em Taipei em 1995, graduou-se em Engenharia Elétrica pela Universidade Yang Ming Chiao Tung e possui mestrado em Mídia Digital Integrada pela Universidade de Nova York. Em 2021, tornou-se um dos primeiros artistas taiwaneses a publicar no Art Blocks; aos 26 anos, alcançou um patrimônio de mais de NT$ 100 milhões, estampando a capa da revista Vision. Com o colapso da FTX em 2022, viu tudo zerar da noite para o dia, mas afirmou: \"Na verdade, sinto sorte por esse evento ter acontecido\". Em 2023, realizou a exposição individual \"Formula of All Things\" no Taipei 101; em 2024, levou a obra \"Soul Fish\" para a seção Personal Structures da 60ª Bienal de Veneza; em 2026, lançou o repositório de conhecimento de código aberto Taiwan.md, estabelecendo uma SSOT (Fonte Única de Verdade) para a soberania do conhecimento de Taiwan na era da IA.",
         "category": "people",
         "href": "/pt/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -2315,8 +2342,8 @@
         "image": "/article-images/people/puma-shen-election-2024.webp"
       },
       {
-        "title": "Centro Espacial Nacional: Trinta e dois anos para um país sem nome ter uma agência espacial",
-        "desc": "Em 1991, era chamado de 'Escritório Preparatório', sem nome, sem foguetes e sem território próprio. Trinta e dois anos depois, ele colocou Taiwan no nome; agora, o centro de controle em Hsinchu monitora os batimentos cardíacos de nove satélites 24 horas por dia. No dia do terremoto de Hualien em 04/03, reconfigurou a missão seis minutos após o tremor e realizou imagens em três horas. Ele está completando a última peça: um foguete de lançamento próprio e uma missão lunar já aprovada, com lançamento previsto para, no mínimo, 2028.",
+        "title": "Centro Espacial Nacional: trinta e dois anos para criar uma agência espacial para um país que ainda não tem um nome oficial",
+        "desc": "Quando foi criado em 1991, era apenas o \"Escritório de Preparação do Programa Espacial Nacional\", sem sequer ter um nome oficial. Trinta e dois anos depois, transformou-se em uma pessoa jurídica administrativa, com o nome em inglês mudando de NSPO para TASA, pela primeira vez incluindo \"Taiwan\" no nome. Hoje, o centro de controle de Hsinchu monitora 24 horas por dia nove satélites em órbita; seis minutos após o terremoto de Hualien em 3 de abril, reconfigurou a missão do FORMOSAT-5 e obteve imagens em três horas. Durante trinta anos, disse publicamente que observava o tempo, até o FORMOSAT-8 admitir que observava movimentos militares; a última peça do quebra-cabeça é o foguete orbital próprio na década de 2030 e a missão lunar o mais cedo em 2028.",
         "category": "technology",
         "href": "/pt/technology/tasa-taiwan-space-agency",
         "date": "2026-10-31T08:41:31+08:00",
@@ -2421,36 +2448,18 @@
         "date": "2026-10-31T08:37:52+08:00",
         "readingTime": 8,
         "image": ""
-      },
-      {
-        "title": "Lin Yu-ting: Da equipe de boxe da Escola Secundária de Yingge à medalha de ouro nos Jogos Olímpicos de Paris",
-        "desc": "Atleta de boxe que começou na equipe de boxe da Escola Secundária de Yingge e foi treinada por Tseng Tzu-chiang por cerca de 15 anos. Em 2024, venceu a atleta polonesa por 5 a 0 na final da categoria de 57 kg feminino nos Jogos Olímpicos de Paris, conquistando a primeira medalha de ouro olímpica do boxe para Taiwan; após a vitória, ela seguiu a tradição de carregar seu treinador nos ombros por um trecho. De uma derrota na primeira rodada das Olimpíadas de Tóquio e da anulação de sua medalha de bronze no Campeonato Mundial de 2023, até enfrentar controvérsias de gênero durante as Olimpíadas de Paris mantendo a calma para conquistar o ouro. Após a vitória, ela passou a lecionar no Departamento de Educação Física da Universidade Cultura e foi nomeada Embaixadora Nacional de Bem Público contra o bullying.",
-        "category": "people",
-        "href": "/pt/people/lin-yu-ting-boxer",
-        "date": "2026-10-24T08:48:31+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/lin-yu-ting-portrait.webp"
-      },
-      {
-        "title": "Lei de Medicina: Quarenta anos de regulamentação institucional e tensões de mercado",
-        "desc": "Esta lei, promulgada em novembro de 1986, não regula o médico individual ou os pagamentos do Seguro Nacional de Saúde, mas sim a existência de hospitais e corporações médicas. Foram três reformas cruciais em quarenta anos: em 2004, introduziu-se o sistema de corporações médicas; em 2017, o Artigo 82 foi alterado para limitar a responsabilidade criminal dos médicos através de dois requisitos cumulativos; e em 8 de maio de 2026, após a terceira leitura, a proporção de enfermeiros por paciente em três turnos foi incluída na lei, com suspensão de atividade de até um ano para infratores. No entanto, 83% dos hospitais e 74% dos leitos pertencem ao setor privado; dos 315.000 profissionais licenciados, restam apenas 199.000 em atuação clínica. A lei consegue estipular \"quantos leitos um enfermeiro pode cuidar no máximo\", mas não consegue garantir que existam esses enfermeiros.",
-        "category": "society",
-        "href": "/pt/society/medical-care-act",
-        "date": "2026-10-21T22:29:28+08:00",
-        "readingTime": 18,
-        "image": "/article-images/society/ntu-hospital-pond-2011.webp"
-      },
-      {
-        "title": "Rayark Games: Um império musical fundado na estética e suas fissuras ao longo de quatorze anos",
-        "desc": "Em 2012, seis jovens da Faculdade de Informática e Engenharia da Universidade Nacional de Taiwan reuniram 30 milhões para criar o \"Cytus\", que alcançou o primeiro lugar nas paradas de 14 países em apenas um mês. Quatorze anos depois, eles têm a animação de Deemo, uma animação de partículas não entregue há onze anos, Sdorica entrando em modo de manutenção em fevereiro de 2026 e a decisão de demitir funcionários após o incidente do código Morse de ICE em 2020 para proteger o mercado chinês. A estética fez com que a Rayark fosse vista pelo mundo, mas também fez com que ela tropeçasse em todas as áreas que não fossem a música.",
-        "category": "technology",
-        "href": "/pt/technology/rayark-games",
-        "date": "2026-10-21T19:44:30+08:00",
-        "readingTime": 20,
-        "image": "/article-images/technology/rayark-cafe-2021.webp"
       }
     ],
     "hi": [
+      {
+        "title": "ताइवान भविष्य संकल्प: दो अक्षर 'वर्तमान', जो सत्ताईस साल से टिके हैं",
+        "desc": "1999 में लिन चो-शुई ने \"राष्ट्रीय नाम चीन गणराज्य\" के आगे \"वर्तमान\" जोड़ा और चेन शुई-बियान का खेमा नाराज़ हो गया। इन दो अक्षरों ने स्वतंत्रता-समर्थकों और मध्यमार्गी मतदाताओं को एक साथ आश्वस्त किया और 2000 के पहले सत्ता परिवर्तन का रास्ता खोला। सत्ताईस साल बाद ताइवान के युवाओं के लिए \"ताइवान स्वाभाविक रूप से स्वतंत्र है\" सामान्य ज्ञान है, पर वे नहीं जानते कि यह एक अस्पष्टता से भरे दस्तावेज़ से निकला है।",
+        "category": "history",
+        "href": "/hi/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T03:04:30+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
       {
         "title": "2026 नौ-इन-वन चुनाव: AI संज्ञानात्मक युद्ध युग में लोकतांत्रिक बुनियादी ढांचे का तनाव परीक्षण",
         "desc": "28 नवंबर 2026 को, पूरे ताइवान के 22 काउंटी और शहरों में नौ प्रकार के पदों के लिए चुनाव हुए। डेमोक्रेटिक प्रोग्रेसिव पार्टी (DPP) ने 10 काउंटी/शहर जीते, 2022 की तुलना में 5 अधिक सीटें, और यिलान, ह्सिंचु काउंटी, ताइचुंग, युनलिन, चांगहुआ और चियाई शहर को पलट दिया; कुओमिंतांग (KMT) ने ताइपे, न्यू ताइपे, केलॉन्ग, ताओयुआन को बरकरार रखा, और पेंगहू, किमेन को अतिरिक्त रूप से जीता, कुल 11 काउंटी/शहर; निर्दलीय गाओ होंग-आन ने ह्सिंचु शहर में पुनर्निर्वाचन जीता। विशेष नगरपालिका मेयर मतदान दर 65.04%, ताइपे शहर 72.14% के साथ राष्ट्रीय स्तर पर सर्वाधिक, छह विशेष नगरपालिकाओं में नीले और हरे प्रत्येक को 3 सीटें मिलीं। यह लेख चुनाव पूर्व के प्रणालीगत तनाव परीक्षण को दर्ज करता है, और मतगणना परिणाम, पार्टी वोट शेयर, चुनाव बाद का राजनीतिक मानचित्र और पार्षद सीटों को पूरक करता है।",
@@ -2488,8 +2497,8 @@
         "image": ""
       },
       {
-        "title": "ताइपे स्मोकिंग रूम: धूम्रपान मुक्त शहर में, सांस लेने वाला वह कांच का डिब्बा",
-        "desc": "7 मई, 2026 को, सिमेन मेट्रो स्टेशन के एग्जिट 6 के पास एक पारदर्शी डिब्बा खड़ा किया गया, जो ताइवान का पहला आउटडोर नेगेटिव प्रेशर स्मोकिंग रूम है। दरवाजा खुलते ही हवा अंदर की ओर आती है, बाहर नहीं भागती। ताइपे एक धूम्रपान मुक्त शहर बनना चाहता है, लेकिन उसने पहले सड़कों पर लोगों के धूम्रपान के लिए कांच के घर बना दिए हैं। 1984 की उस सख्त नीति से लेकर जिसने फेफड़ों का एक हिस्सा काट दिया था, से लेकर इनडोर सेकंड-हैंड स्मोक के 3.2% तक पहुँचने और दरवाजे के बाहर लगभग आधे होने तक, यह डिब्बा एक वैध सिगरेट और एक शहर के साथ अभी तक पूरे न हुए सार्वजनिक स्थान के अनुबंध को समेटे हुए है।",
+        "title": "ताइपे का धूम्रपान कक्ष: धूम्रपान-मुक्त शहर में वह साँस लेने वाला कांच का बक्सा",
+        "desc": "7 मई 2026 को शिमेन मेट्रो के 6 नंबर निकास के पास पूरे ताइवान का पहला आउटडोर नकारात्मक-दबाव धूम्रपान कक्ष स्थापित किया गया: दरवाजा खुलते ही हवा अंदर जाती है, बाहर नहीं निकलती, तंबाकू की गंध पारदर्शी कांच के बक्से में दबकर रह जाती है। यह चालीस साल के तंबाकू-नियंत्रण अभियान का नवीनतम पड़ाव है: 1984 में येन ताओ द्वारा एक फेफड़े का लोब कटवाने के बाद डोंग फाउंडेशन की स्थापना हुई, 2009 से इनडोर पूर्ण धूम्रपान प्रतिबंध लागू हुआ, इनडोर सेकेंडहैंड धूम्रपान एक्सपोजर दर 27.8% से घटकर 3.2% हो गई, लेकिन दरवाजे के बाहर अभी भी 48.9% बाकी है। यहां तक कि तंबाकू-विरोधी समूह भी धूम्रपान कक्ष बनाने का विरोध करते हैं, कारण यह है कि जितना अधिक आरामदायक बनाया जाता है, उतना ही यह लोगों को धूम्रपान छोड़ने के मूल उद्देश्य से भटकाता है।",
         "category": "society",
         "href": "/hi/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -2497,8 +2506,8 @@
         "image": "/article-images/society/taipei-ximending-smoking-booth-2026.webp"
       },
       {
-        "title": "वू चे-यू (Che-Yu Wu): पिनबॉल मशीन से वेनिस की सफेद दीवारों तक, 0 और 1 से आत्मा के घड़ीसाज़ तक पहुंचना",
-        "desc": "एक ताइवानी लड़का जो सिस्टम से मोहित था, पिनबॉल मशीन, फ्लैश एनिमेशन, बायोलॉजिकल सिमुलेटर से शुरू होकर वेनिस बिएननेल, आर्ट ब्लॉक्स, ताइपे 101 त्रयी एकल प्रदर्शनी तक पहुंचा। बीच में NFT ने 100 मिलियन पार किया, FTX एक रात में शून्य हो गया, कैमस के अस्तित्ववाद के साथ फिर से शुरुआत। वह खुद को \"प्राचीन घड़ीसाज़\" कहता है, AI जनरेशन की बाढ़ के युग में खुद तंत्र डिजाइन करने पर जोर देता है, और कुछ समय मार्कडाउन लिखने में लगाता है, AI युग के ताइवान के लिए एक वास्तविक SSOT छोड़ने के लिए।",
+        "title": "वू झे-यू (चे-यू वू): पिनबॉल टेबल से वेनिस की सफेद दीवारों तक, 0 और 1 से आत्मा के करीब पहुंचने वाले घड़ीसाज़",
+        "desc": "खुद को \"प्राचीन घड़ीसाज़\" कहने वाले नए मीडिया कलाकार, 1995 में ताइपे में जन्मे, यांग मिंग जियाओतोंग विश्वविद्यालय के इलेक्ट्रिकल इंजीनियरिंग विभाग से स्नातक, न्यूयॉर्क विश्वविद्यालय से इंटीग्रेटेड डिजिटल मीडिया में मास्टर्स। 2021 में आर्ट ब्लॉक्स पर आने वाले पहले ताइवानी कलाकारों में से एक बने, 26 साल की उम्र में संपत्ति NT$10 करोड़ पार कर युआन जियान पत्रिका के कवर पर आए; 2022 में FTX के ढहने से एक रात में शून्य पर आ गए, उन्होंने कहा, \"मैं वास्तव में खुश हूं कि वह घटना हुई\"। 2023 में ताइपे 101 में \"सर्वस्तु सूत्र\" एकल प्रदर्शनी आयोजित की, 2024 में \"आत्मा मछली\" को 60वें वेनिस बिएनले के पर्सनल स्ट्रक्चर्स खंड में ले गए; 2026 में ओपन-सोर्स नॉलेज बेस Taiwan.md शुरू किया, AI युग में ताइवान के ज्ञान संप्रभुता के लिए एकल सत्य स्रोत छोड़ गए।",
         "category": "people",
         "href": "/hi/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -2650,8 +2659,8 @@
         "image": ""
       },
       {
-        "title": "लू कुआनवेई: डॉक्टर का लाइसेंस होने के बावजूद सफेद कोट नहीं पहना, उन्होंने एक ऐसी चीज़ पर दांव लगाया जिसे बचाना भी मुश्किल है साबित करना",
-        "desc": "उन्होंने डॉक्टर का लाइसेंस प्राप्त किया लेकिन सफेद कोट नहीं पहना; वह नव-झोउ (New Zhou) के समान शिक्षा प्लेटफॉर्म से जुड़े और ऑनलाइन स्व-अध्ययन मंच का उपयोग ताइवान में शैक्षिक असमानता को कम करने के लिए करना चाहते थे। लेकिन वैश्विक शोध लगभग एकमत है: यह उपकरण उन बच्चों की सबसे अधिक मदद करता है जिनके पास पहले से ही पर्याप्त संसाधन हैं। बारह साल बाद, जिस चीज़ पर उन्होंने दांव लगाया था, उसे आज तक कोई स्वतंत्र प्रमाण साबित नहीं कर पाया है, और 'साबित न कर पाना' का उनका सामना करना, उनके छोड़ने के किसी भी काम से कहीं अधिक यादगार है।",
+        "title": "लु गुआन-वेई: डॉक्टर का लाइसेंस तो पा लिया पर सफेद कोट नहीं पहना, उन्होंने एक ऐसी चीज़ पर दांव लगाया जिसे साबित करना जीवन बचाने से भी कठिन है",
+        "desc": "2012 में, ताइपे नेशनल यूनिवर्सिटी के चिकित्सा विभाग के सातवें वर्ष के छात्र लु गुआन-वेई युनलिन शाखा अस्पताल में इंटर्नशिप कर रहे थे। वहां उनकी मुलाकात एक ऐसी छोटी बच्ची से हुई जिसकी देखभाल करने वाली महिला बीमार थी और उसे उसके साथ क्लिनिक जाना पड़ा। उन्होंने खुद से पूछा कि यदि वह उस बच्ची की जगह होते, तो क्या ताइपे नेशनल यूनिवर्सिटी के मेडिकल स्कूल में प्रवेश पा पाते? 2013 में उन्होंने डॉक्टर का लाइसेंस प्राप्त किया, लेकिन रेजिडेंसी प्रशिक्षण में शामिल नहीं हुए। इसके बजाय, उन्होंने फांग शिन-झोउ द्वारा सर्जरी से पहले सौंपे गए 'कम से कम दस वर्षों' के लक्ष्य वाले यूनिफाइड एजुकेशन प्लेटफॉर्म (Junyi Education Platform) की जिम्मेदारी ली। बारह साल बाद, इस प्लेटफॉर्म ने 5.28 मिलियन पंजीकृत खाते जमा कर लिए हैं, लेकिन वैश्विक शोध लगभग एकमत है: ऑनलाइन स्व-शिक्षण उन बच्चों की सबसे अधिक मदद करता है जिनके पास पहले से ही उपकरण और साथ मौजूद है, और ऐसा कोई स्वतंत्र नियंत्रित अध्ययन नहीं है जो यह साबित कर सके कि उन्होंने इस स्थिति को बदल दिया है।",
         "category": "people",
         "href": "/hi/people/lu-guan-wei-junyiacademy-founder",
         "date": "2026-10-31T08:41:46+08:00",
@@ -2711,18 +2720,36 @@
         "date": "2026-10-31T08:41:46+08:00",
         "readingTime": null,
         "image": "/article-images/society/under-protest-rome-1960.webp"
-      },
-      {
-        "title": "तियानशिया पत्रिका: ताइवान की 'सफलता' को चालीस वर्षों से रैंक कर रही है, जो पूंजी के सबसे करीब खड़ी है",
-        "desc": "जून 1981 में, एक वित्तीय पत्रिका जिसका नाम 'तियानशिया' था, इस प्रतिबंधित द्वीप पर शुरू हुई और पहले दो दिनों में दस हजार प्रतियां बिक गईं। इसके प्रणेता आर्थिक विद्वान गाओ शीजुन थे, और इसकी आत्मा संयुक्त राष्ट्र और न्यूयॉर्क टाइम्स के पत्रकार यिन युनपेंग थीं। चालीस साल बाद, यह ताइवान के सबसे भरोसेमंद मीडिया में से एक बन गई है, और 2000 बड़ी, 50 बड़ी और खुशहाल शहरों की 'सफलता को परिभाषित करने वाली' भी बन गई है। इसकी विश्वसनीयता का स्रोत और इसके रैंकिंग की शक्ति का स्रोत एक ही दूरी पर है।",
-        "category": "society",
-        "href": "/hi/society/commonwealth-magazine",
-        "date": "2026-10-31T08:41:46+08:00",
-        "readingTime": null,
-        "image": "/article-images/society/diane-ying-magsaysay.webp"
       }
     ],
     "ar": [
+      {
+        "title": "وثيقة مستقبل تايوان: كلمتان «حاليًا»، دعمتا إحدى العشرين عامًا",
+        "desc": "عام 1999، أضاف لين تشو شوي قبل «جمهورية الصين» كلمة «حاليًا»، فالمدعومون للاستقلال غاضبوا. كلمتان أنقذتا بين الاستقلاليين والناخبين المعتدلين، وفتحتا الباب لتدويل الحكم السياسي في عام 2000. بعد سبع وعشرين سنة، يجد الشباب في تايوان أن «تايوان منفردة منذ البداية» معقولٌ ثمين، لكنهم لا يعرفون أن هذا الفهم ينبع من وثيقة مبهمة.",
+        "category": "history",
+        "href": "/ar/history/resolution-on-taiwans-future",
+        "date": "2026-12-06T02:50:48+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "تأسيس حزب التقدم الديمقراطي: كيف حوّلت القوى خارجية الحظر إلى منظمة في فندق سيانshan",
+        "desc": "في 28 سبتمربر 1986، أعلن أعضاء خارج الحزب في فندق تايبيه الكبير عن تأسيس حزب التقدم الديمقراطي. لم يكن هذا مجرد إعلان حزبي بسيط، بل كان نتيجة تراكم لانتخابات محلية، ومجلات سياسية، ومكاتب خدمة، وحركات شعبية، وأسئلة برلمانية. يعود المقال إلى القيود على التكوين الاجتماعي في أواخر فترة الحظر، ويعيد بناء الاتصال بين المجلس السياسي، واللجنة المحررة، ومجموعة التكوين السري، والمؤتمر الكبير في فندق سيانshan، ويوضح كيف فتح التكوين باب المنافسة الحزبية دون أن يكمل عملية التحرير الديمقراطي في ذلك اليوم.",
+        "category": "society",
+        "href": "/ar/society/dpp-founding",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 16,
+        "image": "/article-images/society/grand-hotel-taipei.webp"
+      },
+      {
+        "title": "العطلات الرسمية: تاريخ تايوان المكتوب بعبارة \"لا عمل\"",
+        "desc": "أول عطلة رسمية في جمهورية الصين لم تكن ذكرى تأسيس الجمهورية ولا رأس السنة الميلادية، بل كانت ذكرى حادثة 228 التي أصبحت عطلة فقط في عام 1997. من \"يوم تأسيس الحكومة\" في 17 يونيو خلال الحقبة اليابانية الذي غيره حزب تايوان الشعبي إلى \"يوم ذكرى العار\"، وصولاً إلى الجدل التاريخي حول ذكرى استعادة الأرض ونهاية الحرب الذي أثاره إقرار \"قانون تنفيذ الأيام التذكارية والأعياد\" في البرلمان عام 2025؛ كل تاريخ باللون الأحمر على التقويم هو رد من سلطة ما حول ما يجب أن تخلده تايوان ولمن تنتمي. كما أن العطلات هي قضية حقوق عمالية، حيث إن حوالي 220 ألف عامل منزلي مهاجر لا ينطبق عليهم حتى \"قانون العمل\".",
+        "category": "society",
+        "href": "/ar/society/national-holidays",
+        "date": "2026-12-05T08:43:51+08:00",
+        "readingTime": 18,
+        "image": "/article-images/society/taipei-zhongshan-hall-2023.webp"
+      },
       {
         "title": "زواج المثيين في تايوان وحقوق المساواة بين الجنسين",
         "desc": "من السجن خلال فترة الطوارئ إلى أول قانون زواج مثليين في آسيا: كيف قضت 33 عاماً من سنة تشينغ-وي تشينغ-وي الصبرية والشهادة والقضايا تشكّل تعريف تايوان الجديد للزواج",
@@ -2823,8 +2850,8 @@
         "image": ""
       },
       {
-        "title": "تشي يو وو (Che-Yu Wu): من لعبة الرخام إلى الجدران البيضاء في البندقية، حارس الوقت الذي يقترب من الروح بالأصفار والواحدات",
-        "desc": "صبي تايواني مهووس بالأنظمة، بدأ من لعبة الرخام والرسوم المتحركة بـ Flash والمحاكيات البيولوجية، ووصل إلى بينالي البندقية وفن الكتل (Art Blocks) ومعرض «معادلة جميع الأشياء» الثلاثي في تايبيه 101. مر عبر أرباح NFT التي تجاوزت 100 مليون دولار، وانهيار FTX في ليلة واحدة، وفلسفة ألبير كامو للعبثية المستعادة. يطلق على نفسه «حارس الوقت القديم»، ويصر على تصميم الآليات بيديه في عصر الذكاء الاصطناعي المتفشي، وقد كرس بعض وقته لكتابة ملفات Markdown لترك مصدر الحقيقة الوحيد (SSOT) لتايوان في عصر الذكاء الاصطناعي.",
+        "title": "تشي-يو وو (Che-Yu Wu): من آلات القمار إلى الجدران البيضاء في البندقية، صانع ساعات يقترب من الروح باستخدام الصفر والواحد",
+        "desc": "فنان وسائط جديدة يصف نفسه بـ \"صانع الساعات القديم\"، ولد في تايبيه عام 1995، تخرج من قسم الهندسة الكهربائية بجامعة يانغ مينغ تشياو تشونغ، وحصل على ماجستير الوسائط الرقمية المتكاملة من جامعة نيويورك. في عام 2021، أصبح من أوائل الفنانين التايوانيين الذين عرضوا أعمالهم على Art Blocks، وفي سن الـ 26 تجاوزت ثروته 100 مليون دولار تايواني وظهر على غلاف مجلة Vision؛ ومع انهيار منصة FTX في عام 2022 وفقدان كل شيء في ليلة واحدة، قال: \"أنا في الواقع ممتن لوقوع ذلك الحدث\". في عام 2023، أقام معرضه الفردي \"صيغة كل شيء\" في تايبيه 101، وفي عام 2024 نقل عمله \"سمكة الروح\" إلى قسم Personal Structures في الدورة الستين لبينالي البندقية؛ وفي عام 2026، أطلق قاعدة المعرفة مفتوحة المصدر Taiwan.md، ليترك مصدراً واحداً للحقيقة (SSOT) من أجل السيادة المعرفية لتايوان في عصر الذكاء الاصطناعي.",
         "category": "people",
         "href": "/ar/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -2877,8 +2904,8 @@
         "image": "/article-images/people/puma-shen-election-2024.webp"
       },
       {
-        "title": "احتفالية استقبال الملك بسلام في تونغقانغ: كيف تحمل سفينة لا تنزل إلى الماء ذاكرة المكان",
-        "desc": "احتفالية استقبال الملك بسلام في تونغقانغ ليست مجرد احتفال معبد يحرق سفينة الملك، بل هي محفوظة من خلال سفينة الملك والحاملين والالتفاف حول المعبد وحفل سفينة الملك وطقس الإرسال، وتحافظ على الذاكرة البحرية لتجمع ميناء الصيد في بينتونغ والنظام العقائدي والمهارات الحرفية والمساعدة المتبادلة المحلية. تتناول هذه المقالة سفينة الملك والزوايا السبع والدورة الثلاثية وحفظ الممتلكات الثقافية، لفهم كيف يستمر هذا التقليد الشعبي في العصر المعاصر.",
+        "title": "مهرجان استقبال الملك في دونغغان: كيف تحمل سفينة لا تلمس الماء ذكريات المجتمع المحلي",
+        "desc": "كل ثلاث سنوات، تستقبل مدينة دونغغان في بينغتونغ 'الملك' الذي يتفقد المنطقة نيابة عن السماء من خلال طقوس دينية تمتد لثمانية أيام وسبع ليالٍ، وتنتهي بإحراق سفينة الملك المصنوعة بدقة على شاطئ البحر. هذا التقليد الشعبي الوطني الهام لا يقتصر فقط على حرق السفينة؛ بل يشمل سلسلة من العمليات تبدأ منذ العام السابق، من بناء السفينة، واستدعاء الملك، والجولات الدينية، وصولاً إلى مراسم سفينة الملك وطقوس توديعها. يعتمد هذا النظام المتكامل على تقسيم دقيق للعمل يشارك فيه فرق المحفات (Qijiaotou)، وبناة السفن، والأسر المحلية. يستخدم سكان دونغغان مصطلح 'أي دورة طقوس' لتمييز أحداث الزواج والميلاد، مما يدل على أن المهرجان قد أصبح تقويماً مشتركاً للمجتمع المحلي. من خلال سفينة الملك، وفرق المحفات، وصون التراث الثقافي، يمكننا فهم كيفية استمرار هذا التقليد الشعبي في العصر الحديث.",
         "category": "culture",
         "href": "/ar/culture/donggang-king-boat-festival",
         "date": "2026-10-31T08:41:39+08:00",
@@ -2965,39 +2992,12 @@
         "date": "2026-10-31T08:40:59+08:00",
         "readingTime": 13,
         "image": "/article-images/people/wanwan-2008-book-fair.webp"
-      },
-      {
-        "title": "طلاب الصف الخامس إلى التاسع في تايوان: \"جيل الفراولة\" الذي تعرض للشتائم ثلاثين عامًا وتغيرت فيه الأجيال، بينما مال السلم المتحرك تحت أقدامهم",
-        "desc": "عندما ظهر مصطلح \"جيل الفراولة\" لأول مرة عام 1993، كان يهاجم طلاب الصف الخامس الذين يعشقون مشروب \"ياكولت\"؛ وعلى مدار ثلاثين عامًا، تغيرت الأجيال المستهدفة بالشتائم لكن الوصف ظل كما هو. الحقيقة هي أن السلم المتحرك لمبدأ \"الجهد يؤدي إلى المكافأة\" هو ما تحرك بين الأجيال: فقد تباطأ حوالي عام 2002، وارتفعت تكلفة الدخول إليه بسبب أسعار العقارات، ثم انقسم إلى مسارين؛ مسار توقف تقريبًا لمن يعتمدون على الرواتب فقط، ومسار لا يزال يتحرك لمن يستندون إلى رأس مال والديهم.",
-        "category": "society",
-        "href": "/ar/society/taiwan-generations",
-        "date": "2026-10-31T08:40:59+08:00",
-        "readingTime": 18,
-        "image": "/article-images/society/budaixi-puppets-2023.webp"
-      },
-      {
-        "title": "ينابيع سوآو الباردة",
-        "desc": "مياه بدرجة 22 مئوية تقريباً على مدار العام لا تتفوق ببرودتها، بل بفقاعات ثاني أكسيد الكربون، وحمامات عمرها قرن، ومشروب الراموني، لتغيّر ذاكرة يومية لبلدة ميناء.",
-        "category": "geography",
-        "href": "/ar/geography/suao-cold-spring",
-        "date": "2026-10-31T08:37:52+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "بطاطا مميتة: خارج 200 جزء في المليون، هناك 30 جزء في المليون، 14 يومًا، وندبة أمن غذائي تعود إلى 15 عامًا",
-        "desc": "في 29 أبريل 2026، انتقدت المتحدثة باسم مكتب الصين لشؤون تايوان، تشين بين هوا، الحكومة التي يرأسها لاي تشينغ دي بوصفها «بطاطا مميتة»، قائلة إنها «مرة أخرى تضحي بصحة الناس من أجل التطاول على الولاات المتحدة». ينطلق الجوهر الحقيقي للخلاف على ثلاثة مستويات: الفجوة الكبيرة بين بقاء مادة منع التخزيم CIPC في الاتحاد الأوروبي (0.2 جزء في المليون) وتايوان (30 جزء في المليون) — أي بضعف 150، وكيف تم فحص 300 مليون بطاطس بواسطة 85 موظفًا موظفين على الحدود «واحدة تلو الأخرى»، إلى جانب الندبة الأمن غذائية التي تعود إلى 15 عامًا منذ أزمة المواد البلاستيكية عام 2011 — الأساس الذي يبني عليه هذا السرد.",
-        "category": "society",
-        "href": "/ar/society/poisoned-potato-cognitive-warfare-taiwan",
-        "date": "2026-10-31T08:37:45+08:00",
-        "readingTime": null,
-        "image": "/article-images/society/du-mali-maine-potato-1940.webp"
       }
     ],
     "ru": [
       {
-        "title": "Премия Золотая конема:",
-        "desc": "В 1963 году гонконгская актриса Лин Бо, исполнившая роль Маленького Ма в кросс-гендерной постановке «Любовь братьев Ма и Янь», приехала в Тайбэй для получения награды. Жюри не могло решить, присудить ей приз за лучшую мужскую или женскую роль, поэтому было учреждено специальное награждение. Эта премия, которая в 1962 году принимала только фильмы на мандаринском диалекте и должна была «соответствовать государственной политике», с каждым годом расширяла критерии допуска участников: в 1996 году были включены фильмы из материкового Китая, а с 2007 года заявку могут подать даже те картины, которые не ориентированы преимущественно на китайский язык. Из-за этого тайваньские фильмы часто проигрывают в собственной стране в номинации «Лучший игровой фильм», но двери премии остаются открытыми. На 63-й церемонии в 2026 году награду получил гонконгский фильм.",
+        "title": "Премия «Золотой конёк»: от приёма только мандариноговорящих фильмов до отказа от требований по национальности — свои фильмы часто проигрывают, но дверь не закрывают",
+        "desc": "В 1963 году хонконгская актриса Лин Бо, игравшая Лянь Шаньбо в переодетом виде, приехала в Тайбэй за наградой, судеи не могли решиться между лучшим актёрской и лучшей актрисой, поэтому учредили специальную премию. Эта награда, основанная в 1962 году и принимавшая только мандариноговорящие фильмы с требованием «соответствовать государственной политике», с каждой церемонией расширяла круг участников: в 1996 году были допущены фильмы с материкового Китая, а с 2007 года — фильмы, не являющиеся преимущественно китайскоязычными. Тайваньские фильмы из-за этого часто проигрывали в номинации «Лучший художественный фильм» на своей церемонии, но дверь не закрывали обратно; на 63-й церемонии в 2026 году «Лучший художественный фильм» достался хонконгскому фильму «Шаньнань Синьнюй».",
         "category": "art",
         "href": "/ru/art/golden-horse-awards",
         "date": "2026-12-05T02:43:56+08:00",
@@ -3023,8 +3023,8 @@
         "image": ""
       },
       {
-        "title": "Система автобусного сообщения на Тайване: кто придет на помощь тем, у кого нет возможности управлять автомобилем, когда Hsinchu Bus уйдет?",
-        "desc": "Утром 15 сентября 2024 года на станции Тунлуо более 30 человек — от дошкольников до 90-летних стариков — ждали последнего рейса автобуса Hsinchu Bus № 5658. От первой совместной маршрутной линии в Тайбэе в 1977 году до отдаленных районов, где остается всего два рейса в день, среднего возраста водителей 51 год и резкого роста числа поездок в Хуаляне почти на 70% благодаря проездным TPASS — автобусы всегда перевозят тех, у кого нет выбора: школьников, пожилых людей без прав и семьи без автомобиля. И сейчас эта возможность постепенно отнимается у них одна за другой.",
+        "title": "Автобусная система Тайваня: когда уходит Синьчжоу цзюань, кто подхватит тех, у кого нет руля",
+        "desc": "Утром 15 сентября 2024 года перед станцией Туньлуо в Мяоли более 30 человек — от детей детского сада до 90-летних стариков — аплодировали, провожая последний рейс 5658 компании Синьчжоу цзюань. В автобусе ехали те, у кого нет руля: 53,3% безавтомобильных семей пользуются общественным транспортом, а с автомобилем — всего 13,7%. Но эта система прекращается именно там, где она нужна больше всего — за шесть лет водителей межгородних автобусов стало на треть меньше, средний возраст 51 год; после ухода больших автобусов «Синьфу Сяохуан» взяла на себя 12 маршрутов в Мяоли, покрытие общественным транспортом в отдалённых районах вернулось к 94%.",
         "category": "lifestyle",
         "href": "/ru/lifestyle/taiwan-bus-system",
         "date": "2026-12-05T02:43:56+08:00",
@@ -3059,8 +3059,8 @@
         "image": ""
       },
       {
-        "title": "Тайбэйские курительные комнаты: стеклянные «дышащие» ящики в городе, провозглашающем себя бездымным",
-        "desc": "7 мая 2026 года у выхода №6 станции метро Сэньмэнь появился первый на Тайване открытый курительный бокс с отрицательным давлением. Тайбэй стремится стать бездымным городом, но для курения на улицах возводят стеклянные павильоны. От операции по удалению легкого в 1984 году до снижения уровня вторичного табачного дыма в помещениях до 3,2% — этот бокс олицетворяет легальную сигарету и незавершенный общественный договор города о пространстве.",
+        "title": "Комнаты для курения в Тайбэе: прозрачные стеклянные боксы, позволяющие дышать в бездымном городе",
+        "desc": "7 мая 2026 года рядом с выходом №6 станции метро Симэнь была возведена первая на Тайване уличная комната для курения с отрицательным давлением: при открытии двери воздух всасывается внутрь, а не выходит наружу, удерживая запах табака в прозрачном стеклянном боксе. Это новый этап сорокалетней борьбы с вредом курения: после того как в 1984 году Янь Дао удалили часть легкого, это послужило стимулом для создания Фонда Донг, а с 2009 года в помещениях был введен полный запрет на курение. Уровень воздействия пассивного курения в помещениях снизился с 27,8% до 3,2%, однако снаружи он все еще составляет 48,9%. Даже антитабачные организации выступают против строительства таких комнат, аргументируя это тем, что чем комфортнее условия для курения, тем дальше они уводят от первоначальной цели — побудить людей бросить курить.",
         "category": "society",
         "href": "/ru/society/taipei-smoking-room",
         "date": "2026-11-17T10:12:23+08:00",
@@ -3077,8 +3077,8 @@
         "image": "/article-images/lifestyle/nanmen-market-2023.webp"
       },
       {
-        "title": "Чэ Юй (Che-Yu Wu)：от механик пинбола к белым стенам Венеции, стремящийся к душе через ноль и один",
-        "desc": "Тайванский юноша, одержимый системами. От пинбола, Flash-анимации, биологических симуляторов — к Венецианской биеннале, Art Blocks и триптиху персональных выставок в Taipei 101. Между этим — крах NFT на миллиарды, падение FTX в один день, пересчёт через абсурдизм Камю. Он называет себя «древним часовым мастером», настоящий на том, чтобы в эпоху генеративного AI проектировать сами механизмы, и выделяет часть своего времени на написание Markdown, оставляя для Тайваня AI-эпохи истинный SSOT.",
+        "title": "Че-Юй У (Che-Yu Wu): от игровых автоматов до белых стен Венеции — часовщик, приближающийся к душе через 0 и 1",
+        "desc": "Новый медиахудожник, называющий себя «древним часовщиком». Родился в Тайбэе в 1995 году, окончил факультет электротехники Национального университета Янмин Цзяо Тун и получил степень магистра интегральных цифровых медиа в Нью-Йоркском университете. В 2021 году стал одним из первых тайваньских художников на платформе Art Blocks; в 26 лет его состояние превысило NT$100 миллионов, что вывело его на обложку журнала Vision; после краха FTX в 2022 году он потерял всё в одночасье, но сказал: «На самом деле я рад, что это произошло». В 2023 году провел персональную выставку «Формула всего» в Taipei 101, а в 2024 году представил работу «Духовная рыба» в рамках секции Personal Structures 60-й Венецианской биеннале. В 2026 году инициировал создание открытой базы знаний Taiwan.md, чтобы обеспечить суверенитет знаний Тайваня как единого источника истины (SSOT) в эпоху ИИ.",
         "category": "people",
         "href": "/ru/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -3239,8 +3239,8 @@
         "image": "/article-images/people/lin-yu-ting-portrait.webp"
       },
       {
-        "title": "Нацжилищные комплексы и жилищная справедливость: дешевое жилье, построенное государством, в итоге создало чей имущественный лифт",
-        "desc": "В 1985 году за пин в жилом комплексе «Чэнгун» просили 67 тысяч, и покупателей не было; старый староста общины собрал 400 тысяч первоначального взноса, потратив все сбережения. Сорок лет спустя тот же адрес приближается к миллиону за пин. Нацжилищные комплексы создавались как инструмент «помочь людям купить жилье», но никогда не были оснащены шлюзом возврата прироста стоимости — публичные субсидии в итоге превратились в частные активы ранних покупателей. В 2026 году Таоюань устанавливает этот шлюз обратно, что равносильно признанию ошибки нацжилищных комплексов.",
+        "title": "Государственное жилье и справедливость в жилищной сфере: чьи активы растут благодаря дешевому жилью от правительства?",
+        "desc": "В 1985 году государственное жилье «Сэнгун» не раскупалось по цене 67 000 тайваньских долларов за пин, а сорок лет спустя средняя цена по тем же адресам приблизилась к миллиону за пин. В 1975 году было принято законодательство, согласно которому правительство строило государственное жилье для продажи семьям с низким доходом; изначально существовал замкнутый цикл, требовавший наличия права на покупку у реципиентов, но после внесения поправок в 2002 году этот механизм был отменен, и жилье официально вышло на свободный рынок. В итоге весь прирост стоимости, созданный за счет государственных субсидий, достался тем, кто купил его раньше. В 2015 году постановление было отменено, и система перешла к модели социального жилья, которое сдается в аренду, но не продается; в мае 2026 года в Таоюане будет в третьем чтении принят закон о доступном жилье, который вернет ограничение, запрещающее перепродажу по цене выше первоначальной стоимости покупки, в то время как Министерство внутренних дел настаивает на возвращении к модели исключительно аренды без права продажи.",
         "category": "society",
         "href": "/ru/society/public-housing-justice",
         "date": "2026-10-24T01:26:42+08:00",
@@ -3267,6 +3267,15 @@
       }
     ],
     "de": [
+      {
+        "title": "Sonnenblumenbewegung: Die zwölf Jahre nach jenen dreißig Sekunden",
+        "desc": "Ein Abgeordneter las am Boden liegend dreißig Sekunden lang in ein Ansteckmikrofon. Daraus wurden 24 Tage Parlamentsbesetzung, das politische Erwachen einer Generation und der Anfang von Taiwans wirtschaftlicher Abwendung von China. Zwölf Jahre später ist das geforderte Gesetz nicht verabschiedet, doch die Studierenden gewannen einen Kampf, von dem sie nicht wussten, dass sie ihn führten.",
+        "category": "society",
+        "href": "/de/society/sunflower-movement",
+        "date": "2026-12-05T20:44:37+08:00",
+        "readingTime": null,
+        "image": ""
+      },
       {
         "title": "Zheng-Xi Treffen 2026: Zehn Minuten Wiedersehen der Spitzen von KMT und KPCh nach zehn Jahren",
         "desc": "Am 10. April 2026 traf Zheng Liwen in Peking Xi Jinping; sie war die erste führende Politikerin einer Hauptpartei Taiwans, die den Generalsekretär der KPChF getroffen hatte. Das Treffen dauerte zehn Minuten, während im Taiwanstraßengebiet etwa 100 Marineschiffe der Volksbefreiungsarmee operierten. Was ist dieser „Friedensbesuch“?",
@@ -3349,8 +3358,8 @@
         "image": ""
       },
       {
-        "title": "Che-Yu Wu: Vom Flipperautomaten zu den weißen Wänden Venedigs – der Uhrmacher, der mit 0 und 1 der Seele naht",
-        "desc": "Ein taiwanesischer Junge, der von Systemen fasziniert war, begann mit Flipperautomaten, Flash-Animationen und biologischen Simulatoren und gelangte bis zur Venedig-Biennale, Art Blocks und der Taipei-101-Trilogie-Ausstellung. Dazwischen erlebte er NFT-Erlöse in Milliardenhöhe, den FTX-Crash über Nacht und einen Neuanfang im Zeichen von Camus' Absurdismus. Er nennt sich selbst einen „alten Uhrmacher“, besteht darauf, im Zeitalter der KI-generierten Flut die Mechanismen selbst von Hand zu entwerfen, und widmet einen Teil seiner Zeit dem Schreiben von Markdown, um Taiwan im KI-Zeitalter eine echte SSOT (Single Source of Truth) zu hinterlassen.",
+        "title": "Che-Yu Wu: Vom Flipperautomaten zu den weißen Wänden Venedigs – Ein Uhrmacher, der mit Nullen und Einsen der Seele näherkommt",
+        "desc": "Ein New-Media-Künstler, der sich selbst als „alter Uhrmacher“ bezeichnet. Geboren 1995 in Taipeh, Absolvent des Fachbereichs Elektrotechnik der National Yang Ming Chiao Tung University und Master in Integrated Digital Media der New York University. 2021 gehörte er zu den ersten taiwanischen Künstlern, die auf Art Blocks vertreten waren; mit 26 Jahren erreichte sein Vermögen die Marke von NT$ 100 Millionen und er landete auf dem Cover des Magazins Vision. Nach dem Zusammenbruch von FTX im Jahr 2022, der ihn über Nacht alles kostete, sagte er: „Eigentlich bin ich froh, dass dieses Ereignis eingetreten ist“. 2023 veranstaltete er seine Einzelausstellung „Formula of All Things“ im Taipei 101; 2024 brachte er sein Werk „Soul Fish“ in die Sektion Personal Structures der 60. Biennale von Venedig; 2026 initiierte er die Open-Source-Wissensdatenbank Taiwan.md, um eine Single Source of Truth (SSOT) für die Wissenshoheit Taiwans im KI-Zeitalter zu schaffen.",
         "category": "people",
         "href": "/de/people/che-yu-wu",
         "date": "2026-11-16T20:26:30+08:00",
@@ -3502,8 +3511,8 @@
         "image": "/article-images/technology/chung-shyang-ii-uav-2007.webp"
       },
       {
-        "title": "Threads in Taiwan: Von „Ich esse ein bisschen“ bis zum ägyptischen Studentenausweis – Wie eine Newsfeed-Wand zu einem digitalen Nachtmarkt wurde",
-        "desc": "Ende 2025 wurde ein in der Nähe der Sphinx in Ägypten gefundener Studentenausweis der National Taiwan University auf Threads zu einer internationalen Suche. Auf derselben Newsfeed-Wand locken Food-Fotos von Reisenden aus Japan und Korea die „Hallo, ich esse ein bisschen“-Katzen an. Das taiwanische „Cui“ vermischt belanglose Posts, gegenseitige Hilfe, Memes und öffentliche Diskussionen, wodurch Fremde kurzzeitig an denselben Tisch gesetzt werden, um Geschichten gemeinsam weiterzutragen.",
+        "title": "Threads in Taiwan: Vom „Ich esse ein bisschen“ bis zum ägyptischen Studentenausweis – Wie eine Newsfeed-Wand zu einem digitalen Nachtmarkt wurde",
+        "desc": "Metas Werbetools erreichen in Taiwan 6,65 Millionen Threads-Nutzer, was fast drei Zehnteln der Internetbevölkerung entspricht. Die Plattform, die liebevoll „Cui“ genannt wird, ist zu einem Ort geworden, an dem die jüngere Generation besonders bereitwillig ihre Meinung äußert. Von saisonaler Weltlage-Müdigkeit wie „Ich bin XY und ich lehne den Schulbeginn ab“ über das unter Food-Fotos japanischer und koreanischer Touristen auftauchende „Hallo, ich esse ein bisschen“ bis hin zur grenzüberschreitenden Suche nach einem in Ägypten verlorenen Studentenausweis der NTU – dieser digitale Nachtmarkt drängt belanglose Posts, gegenseitige Hilfe, Memes und öffentliche Diskussionen auf denselben Feed. Gleichzeitig treten die Risiken von Kontosperrungen und Algorithmen zutage: Die aufgebauten sozialen Beziehungen können über Nacht verschwinden.",
         "category": "technology",
         "href": "/de/technology/threads-in-taiwan",
         "date": "2026-10-31T08:37:20+08:00",
@@ -3527,15 +3536,6 @@
         "date": "2026-10-24T08:48:31+08:00",
         "readingTime": 8,
         "image": "/article-images/people/lin-yu-ting-portrait.webp"
-      },
-      {
-        "title": "Das rotierende globale Herzstück: Die Transformation der taiwanesischen Fahrradindustrie vom Fertigungsreich zum Innovationszentrum",
-        "desc": "Wie ist das „Fahrradreich“ Taiwan von traditioneller Fertigung in den 1970er Jahren über die A-Team-Konkurrenz des Jahrhunderts bis hin zur heutigen Führung im Bereich High-End-Carbon, E-Bikes und ESG-grüner Produktion gelangt?",
-        "category": "technology",
-        "href": "/de/technology/taiwan-bicycle-industry",
-        "date": "2026-10-21T22:29:28+08:00",
-        "readingTime": 25,
-        "image": ""
       }
     ]
   }

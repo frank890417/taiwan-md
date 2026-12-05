@@ -1,20 +1,20 @@
 {
-  "totalArticles": 15613,
+  "totalArticles": 15648,
   "totalCategories": 15,
   "estimatedContributors": 82,
-  "totalTags": 9228,
+  "totalTags": 9203,
   "categories": [
     {
       "name": "people",
-      "count": 3926
+      "count": 3927
     },
     {
       "name": "society",
-      "count": 1677
+      "count": 1708
     },
     {
       "name": "culture",
-      "count": 1534
+      "count": 1535
     },
     {
       "name": "history",
@@ -26,7 +26,7 @@
     },
     {
       "name": "economy",
-      "count": 1157
+      "count": 1159
     },
     {
       "name": "geography",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Economy",
-      "count": 51
+      "count": 50
     },
     {
       "name": "YouTuber",
@@ -103,10 +103,6 @@
       "count": 26
     },
     {
-      "name": "원주민",
-      "count": 26
-    },
-    {
       "name": "文化",
       "count": 25
     },
@@ -115,8 +111,8 @@
       "count": 25
     },
     {
-      "name": "飲食文化",
-      "count": 24
+      "name": "원주민",
+      "count": 25
     },
     {
       "name": "台南",
@@ -127,12 +123,16 @@
       "count": 23
     },
     {
+      "name": "飲食文化",
+      "count": 23
+    },
+    {
       "name": "台灣文化",
       "count": 22
     },
     {
       "name": "高雄",
-      "count": 21
+      "count": 22
     },
     {
       "name": "기업",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1201,
+    "es": 1203,
     "hi": 1201,
-    "ko": 1201,
-    "en": 1201,
-    "ja": 1201,
-    "vi": 1201,
-    "de": 1201,
-    "fr": 1201,
-    "ru": 1201,
-    "zh-TW": 1201,
-    "id": 1201,
-    "ar": 1201,
-    "pt": 1201
+    "ko": 1203,
+    "en": 1203,
+    "ja": 1204,
+    "vi": 1202,
+    "de": 1203,
+    "fr": 1204,
+    "ru": 1204,
+    "zh-TW": 1210,
+    "id": 1204,
+    "ar": 1203,
+    "pt": 1204
   },
-  "lastUpdated": "2026-12-04T22:06:30.959Z",
-  "stars": 1262,
+  "lastUpdated": "2026-12-05T22:05:22.683Z",
+  "stars": 1279,
   "forks": 193,
-  "zhPages": 1199,
+  "zhPages": 1208,
   "languagePages": {
-    "zh-TW": 1199,
-    "en": 1201,
-    "ja": 1201,
-    "ko": 1201,
-    "es": 1201,
-    "fr": 1201,
-    "vi": 1201,
-    "id": 1201,
-    "pt": 1201,
+    "zh-TW": 1208,
+    "en": 1203,
+    "ja": 1204,
+    "ko": 1203,
+    "es": 1203,
+    "fr": 1204,
+    "vi": 1202,
+    "id": 1204,
+    "pt": 1204,
     "hi": 1201,
-    "ar": 1201,
-    "ru": 1201,
-    "de": 1201
+    "ar": 1203,
+    "ru": 1204,
+    "de": 1203
   },
-  "enPages": 1201,
-  "totalPages": 1199
+  "enPages": 1203,
+  "totalPages": 1208
 }

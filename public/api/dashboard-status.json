@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T18:10:58.833Z",
+  "generated_at": "2026-12-05T22:06:52.456Z",
   "routines": {
-    "fetched_at": "2026-12-06T02:10:55+08:00",
+    "fetched_at": "2026-12-06T06:06:50+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -208,7 +208,7 @@
         "cadence_human": "每週日 03:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-29T03:17:29+08:00",
+        "last_fire": "2026-12-06T03:15:53+08:00",
         "grid14": [
           {
             "date": "2026-11-23",
@@ -264,7 +264,7 @@
           },
           {
             "date": "2026-12-06",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -670,7 +670,7 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-05T05:39:53+08:00",
+        "last_fire": "2026-12-06T05:39:46+08:00",
         "grid14": [
           {
             "date": "2026-11-23",
@@ -726,7 +726,7 @@
           },
           {
             "date": "2026-12-06",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -736,7 +736,7 @@
         "cadence_human": "每週日 04:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-29T04:08:14+08:00",
+        "last_fire": "2026-12-06T04:14:01+08:00",
         "grid14": [
           {
             "date": "2026-11-23",
@@ -792,7 +792,7 @@
           },
           {
             "date": "2026-12-06",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -1132,7 +1132,7 @@
         "cadence_human": "每週日 02:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-11-29T02:06:19+08:00",
+        "last_fire": "2026-12-06T02:10:02+08:00",
         "grid14": [
           {
             "date": "2026-11-23",
@@ -1188,7 +1188,7 @@
           },
           {
             "date": "2026-12-06",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       }
@@ -1347,22 +1347,16 @@
   },
   "incidents": [
     {
-      "ts": "2026-12-04",
+      "ts": "2026-12-05",
       "level": "yellow",
-      "text": "2026-12-03 unknown family 單一路徑 '/__design' 命中 237 > 100/day",
+      "text": "2026-12-04 unknown family 單一路徑 '/__design' 命中 230 > 100/day",
       "source": "reports/404-monitor/latest.json"
     },
     {
-      "ts": "2026-12-04",
+      "ts": "2026-12-05",
       "level": "yellow",
-      "text": "2026-12-03 unknown family 單一路徑 '/__comments' 命中 235 > 100/day",
+      "text": "2026-12-04 unknown family 單一路徑 '/__comments' 命中 197 > 100/day",
       "source": "reports/404-monitor/latest.json"
-    },
-    {
-      "ts": "2026-12-03",
-      "level": "yellow",
-      "text": "MEMORY.md 索引 inline 114 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md"
     },
     {
       "ts": "2026-11-28",
@@ -1379,35 +1373,35 @@
     {
       "ts": "2026-07-05",
       "level": "yellow",
-      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.3（少 20.68 分）",
+      "text": "免疫 v3=59：漂移 — 多維度退化中，最大缺口 review_coverage=17.1（少 20.73 分）",
       "source": "dashboard-immune.json"
     }
   ],
   "deploys": [
     {
-      "ts": "2026-12-05T17:24:52Z",
+      "ts": "2026-12-05T21:40:50Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 巴別塔夜班續命，九篇新文卡在輪首 slug 表的原因修掉，日記補五語"
+      "title": "Deploy to Cloudflare: 🧬 [routine] twmd-routine-sync: 本 routine 自己的 prompt 照 git 補上看門狗那一步，機器…"
     },
     {
-      "ts": "2026-12-05T17:07:57Z",
+      "ts": "2026-12-05T20:15:43Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [routine] memory: 選後一週探測收官，三條進 INBOX、黃仁勳那條期限改到聽證後"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] memory: 週日自我進化收官，三條交接落成會被讀到的那一行"
     },
     {
-      "ts": "2026-12-05T16:59:09Z",
-      "conclusion": "failure",
-      "title": "PR Frontmatter Gate: Create 顏睿軍.md"
+      "ts": "2026-12-05T20:15:43Z",
+      "conclusion": "success",
+      "title": "Engineering contracts: 🧬 [semiont] memory: 週日自我進化收官，三條交接落成會被讀到的那一行"
     },
     {
-      "ts": "2026-12-05T16:59:09Z",
+      "ts": "2026-12-05T20:15:42Z",
       "conclusion": "success",
-      "title": "PR Content Review: Create 顏睿軍.md"
+      "title": "Python tests: 🧬 [semiont] memory: 週日自我進化收官，三條交接落成會被讀到的那一行"
     },
     {
-      "ts": "2026-12-05T16:47:27Z",
+      "ts": "2026-12-05T19:59:13Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: Merge remote-tracking branch 'origin/main'"
+      "title": "Routine stall alert: Routine stall alert"
     }
   ]
 }
