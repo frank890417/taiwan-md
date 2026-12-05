@@ -1,6 +1,6 @@
 ---
-title: "National Space Center: Thirty-two years to assemble a space agency for a country that hasn't even settled on a name"
-description: "In 1991 it was called the 'Preparatory Office,' with no name, no rockets, and no land of its own. Thirty-two years later it put 'Taiwan' back into its name; now the Hsinchu mission control center tracks the heartbeat of nine satellites 24/7. On the day of the April 3 Hualien earthquake, it reset its mission within six minutes and acquired imagery within three hours. It is now filling in the final piece — its own orbital launch vehicle — and a lunar mission that has already been approved, slated to launch as early as 2028."
+title: "National Space Center: Spending 32 Years Building a Space Agency for a Nation That Hadn't Even Settled on Its Name"
+description: "When it was established in 1991, it was merely the 'Preparatory Office for the National Space Program,' without even an official name. Thirty-two years later, it restructured as an administrative corporation, changing its English name from NSPO to TASA, incorporating 'Taiwan' into the title for the first time. Today, the Hsinchu Control Center tracks nine satellites in orbit 24 hours a day; following the April 3rd Hualien earthquake, it reset the FORMOSAT-5 mission and obtained imagery within six minutes and three hours. For thirty years, it claimed to be monitoring weather, only admitting it was observing military movements with the launch of FORMOSAT-8. The final piece of the puzzle is a domestically developed orbital launch vehicle in the 2030s and a lunar mission as early as 2028."
 date: 2026-06-04
 category: 'Technology'
 tags:
@@ -9,7 +9,7 @@ tags:
     'TASA',
     'Space Technology',
     'Wu Tsung-hsin',
-    'FormoSat',
+    'FORMOSAT',
     'Space Sovereignty',
   ]
 subcategory: '太空與前沿'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: "Official visual of the National Space Center's FormoSat-8 optical remote sensing satellite galaxy"
+imageAlt: 'Official visual of the National Space Center FORMOSAT-8 optical remote sensing satellite constellation'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-06T21:52:13.720747+00:00'
+translatedAt: '2026-12-05T13:25:07.019420+00:00'
 ---
 
 In 2016, Mayday's music video for "Stubborn" featured a middle-aged man building a rocket in a wasteland. He was treated as a daydreaming eccentric, and at the end he strapped on a homemade rocket and flew into the sky. Most Taiwanese people first came to know Jong-Shinn Wu not through any state institution, but through that music video: the "Rocket Uncle."[^1]

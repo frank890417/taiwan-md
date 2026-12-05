@@ -1,14 +1,14 @@
 ---
-title: 'Invoices: The Paper from 1951 That Turned All Citizens into Tax Inspectors'
-description: "On New Year's Day, 1951, Finance Director Ren Hsien-ch'un printed lottery numbers onto receipts, allowing consumers' greed to monitor businesses for tax reporting, which increased business tax revenue by seventy-five percent in one year. More than seven decades later, this system has outlived its inventor and the authoritarian rule of its birth—until a code controversy in 2024 forced people to ask: why is this system still trustworthy?"
+title: 'Invoice: The 1951 Slip That Turned Every Citizen into a Tax Auditor'
+description: 'Drawn once every two months, matching the last three digits wins NT$200. This slip serves simultaneously as a receipt, a lottery ticket, and a report to the state. At the end of 1950, Finance Director Ren Xianqun drafted two measures, which took effect on New Year''s Day 1951, prompting consumers to ask merchants for invoices to check the winning numbers and raising business tax revenue by 75% in a single year. After the business tax was changed to a value-added tax in 1986, it also became the voucher for cross-checking corporate transaction chains. The designer was imprisoned in 1955 for failing to report known communists, and the conviction was only overturned in 2019. The system has run uninterrupted for 75 years, with no draws missed, until 2024, when the "point-collection tree" lottery was revealed to have used weighting to inflate winning odds.'
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Economy',
-    'Unified Invoice',
+    'Uniform Invoice',
     'Fiscal Tax System',
-    "Ren Hsien-ch'un",
+    'Ren Xianqun',
     'Digital Governance',
     'Public Welfare',
   ]
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-19T06:32:52.728537+00:00'
+translatedAt: '2026-12-05T14:01:39.160478+00:00'
 ---
 
 # Invoices: The Paper from 1951 That Turned All Citizens into Tax Inspectors

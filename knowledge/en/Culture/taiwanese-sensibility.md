@@ -1,20 +1,20 @@
 ---
-title: 'Taiwanese Sensibility: Do We Need Koreans to Like It First Before We Dare Say Our Old Houses Are Beautiful?'
-description: "In 2008, a group in Tainan launched “Old House, New Life,” rediscovering their own old houses eleven years before Koreans coined “대만감성” for Taiwan's streetscapes. When the trend exploded via K-pop in 2024, we still reached for the government's “cultural export” framing, as if that earliest way of seeing only counted once Koreans had liked it first."
+title: 'Taiwanese Vibe: Do we need Koreans to like it first before we dare say our old houses are beautiful?'
+description: 'For young Koreans, the term "Taiwanese Vibe" (대만감성) refers to iron window flowers, terrazzo floors, and alleys filled with parked scooters—the very things Taiwanese people often find outdated or want to demolish. However, Tainan locals launched the "Old House Revival" movement back in 2008 to look back at their heritage, and Old House Yan had already photographed thousands of iron window flowers by 2013, both predating this term''s emergence in Korea around 2019. The Korean word "gamseong" (감성) refers to the capacity to be moved, with the subject being the person experiencing the feeling; why must those moved by Taiwan first be Koreans?'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Taiwanese Sensibility',
+    'Taiwanese Vibe',
     '대만감성',
     'South Korea',
     'Aesthetics',
-    'Streetscapes',
-    'Decorative Iron Window Grilles',
-    'Old House Face',
-    'Old House, New Life',
+    'Street Scenes',
+    'Iron Window Flowers',
+    'Old House Yan',
+    'Old House Revival',
     'Urban Renewal',
-    'Wang Tsung-wei',
+    'Wang Chung-wei',
   ]
 subcategory: '區域特色'
 author: 'Taiwan.md'
@@ -36,10 +36,10 @@ relatedDiary: ['2026-07-18-104133-taiwan-sensibility']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣感性.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:568c29d1e1668c32'
 sourceBodyHash: 'sha256:ad0f6df167e4338c'
-translatedAt: '2026-10-20T08:46:20.814576+00:00'
+translatedAt: '2026-12-05T14:20:03.279640+00:00'
 ---
 
 # Taiwanese Sensibility: Do We Need Koreans to Like It First Before We Dare Say Our Old Houses Are Beautiful?

@@ -1,18 +1,18 @@
 ---
-title: 'Taiwanese Breakfast Culture: Twenty Thousand Shops Sell the Same Breakfast, Yet No One Owns It'
-description: "In 1955, three soy milk shops lined up at Yonghe Zhongzheng Bridge; the one with the 'Yonghe Soy Milk' sign never left a trace. Seventy years later, concentrated soy milk and factory-made pastry skins tore down the barriers to opening a shop. The Judicial Yuan reclassified 'MexiMi' as a weak trademark, and an entire street sprouted Mii-Miii, Hongyi, and Morning Beautiful Rice Cake. This meal could not hold its recipe, could not hold its name, and could not hold the body standing in front of the griddle—so it became the shared dawn of twenty thousand shops."
+title: 'Taiwanese Breakfast Culture: Twenty Thousand Shops Selling the Same Meal, Yet No One Owns It'
+description: "Around 1955, three soy milk shops stood side-by-side near Zhongzheng Bridge in Yonghe. The one with the 'Yonghe Soy Milk' sign eventually closed, while the surviving Donghai Soy Milk rebranded as World Soy Milk King, pioneering Taiwan's first 24-hour soy milk shop in 1975. In 1981, Lin Kun-yen opened Mei Er Mei but failed to register the trademark; the Administrative Court subsequently classified 'Mei X Mei' as a weak trademark, causing one brand name to splinter into a street full of variations like Mei You Mei, Hong Ye, and Chao An Mei Zhi Cheng. By 2025, there are over twenty thousand breakfast shops across Taiwan selling almost identical menus, yet no one can name the creator of any single item."
 date: 2026-03-18
 category: 'Food'
 tags:
   [
-    'Breakfast',
-    'Breakfast Shop',
-    'Soy Milk',
-    'Egg Crepe',
-    'Food Culture',
-    'Immigrant Cuisine',
-    'Trademark',
-    'Workplace',
+    'breakfast',
+    'breakfast shop',
+    'soy milk',
+    'egg crepe',
+    'food culture',
+    'immigrant cuisine',
+    'trademark',
+    'labor scene',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ article: 'knowledge/Food/台灣早餐文化.md'
 researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: 'A Taiwanese breakfast: a hamburger, an egg crepe, and a drink on the table'
+imageAlt: 'A Taiwanese breakfast: a hamburger, an egg crepe, and a drink are placed on the table'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-24T02:40:21.617224+00:00'
+translatedAt: '2026-12-05T14:09:34.079685+00:00'
 ---
 
 # Taiwan Breakfast Culture: Twenty Thousand Shops Selling the Same Breakfast, and No One Owns It

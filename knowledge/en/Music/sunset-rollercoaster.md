@@ -1,13 +1,13 @@
 ---
-title: 'Sunset Rollercoaster: 14 Years From a Photo Booth Background to Coachella, Singing Taipei Sun in English'
-description: 'In 2010, a 19-year-old student randomly chose the "Sunset Rollercoaster" preset from Mac Photo Booth as their MySpace profile picture. Fourteen years later, this band became the first Taiwanese group invited to Coachella in over twenty years. With all-English, subtropical City Pop that doesn''t rely on the industrial system, they created the most globally heard version of Taiwan using a casual photo silhouette of a roller coaster.'
+title: 'Sunset Rollercoaster: From a Photo Booth Background to Coachella, 14 Years of Singing About Taipei Sunsets in English'
+description: 'In 2010 Taipei, a 19-year-old student randomly chose the "Sunset Rollercoaster" preset background in Mac''s Photo Booth as their MySpace avatar. The band disbanded after releasing their first album in 2011, only to reunite in 2015 when the lead singer underwent surgery for 1300-degree myopia. Their track "My Jinji" has surpassed 100 million streams on Spotify. Fourteen years later, this independent band—operating outside the industrial system and singing about subtropical Taipei entirely in English—has taken the stage at Coachella, becoming the first Taiwanese band invited in over twenty years. Their collaboration with Korea''s Hyukoh, "AAA," was nominated for nine awards at the 36th Golden Melody Awards and took home three trophies.'
 date: 2026-05-23
 category: 'Music'
 tags:
   [
     'indie band',
-    'city pop',
-    'international tour',
+    'city-pop',
+    'international touring',
     'Golden Melody Awards',
     'coachella',
     'hyukoh',
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-09-21T20:49:49.470764+00:00'
+translatedAt: '2026-12-05T14:50:33.744863+00:00'
 ---
 
 # Sunset Rollercoaster: The 14 Years from a Photo Booth Background to Coachella, Singing Taipei Sun in English
