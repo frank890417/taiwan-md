@@ -1,16 +1,17 @@
 ---
-title: "CHTHONIC : Un groupe de black metal qui chante l'histoire de Taïwan"
-description: "Fondé à Taipei en 1995, CHTHONIC est un groupe de metal lourd taïwanais qui place au cœur de son art le black metal, l'erhu, la langue taïwanaise (Hoklo), les mythes locaux, les récits des esprits et les traumatismes historiques. Il a porté sur la scène internationale du metal des figures telles que la Sœur Lin-tou, l'Incident de Wushe, l'Incident du 28 février, le Régiment Takasago, la Terreur blanche et la question de la souveraineté de Taïwan. Il ne s'agit pas simplement du passé politique de Lin Tsang-tso avant son entrée en politique, mais d'une entité créative portée par l'ensemble des membres : Freddy, Doris, Jesse, Dani et CJ."
+title: "Chthonic : le groupe qui chante l'histoire de Taïwan à travers le black metal"
+description: "Formé à Taipei en 1995, le groupe a été décrit par le Taipei Times comme le premier groupe de black metal taïwanais. En combinant le black metal, l'erhu, le taïwanais, la mythologie taïwanaise et les récits de fantômes, ils ont porté sur la scène métal internationale des thèmes tels que la légende de Lin Tou Jie, l'incident de Wushe, l'incident du 228, les troupes volontaires Takasago, la terreur blanche et les questions de souveraineté de Taïwan. En 2003, ils ont remporté le prix du meilleur groupe lors de la 14e cérémonie des Golden Melody Awards avec l'album « Eternal Samsara ». Ce n'est pas seulement le groupe qui précédait l'entrée en politique du chanteur Freddy Lim, mais un ensemble créatif complet porté par les membres Freddy, Doris, Jesse, Dani et CJ."
 date: 2026-07-10
 category: 'Music'
 tags:
   [
+    'Chthonic',
     'CHTHONIC',
-    'Metal lourd',
-    'Black metal',
-    'Langue tawanaise (Hoklo)',
+    'Heavy Metal',
+    'Black Metal',
+    'Taïwanais',
     'Histoire de Taïwan',
-    'Lin Tsang-tso',
+    'Freddy Lim',
   ]
 subcategory: '重金屬 / 台灣史'
 author: 'Taiwan.md Contributors'
@@ -31,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/閃靈.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:428539ef61aee065'
 sourceBodyHash: 'sha256:ca8382bb6533d023'
-translatedAt: '2026-09-09T21:26:51+08:00'
+translatedAt: '2026-12-05T14:23:54.579650+00:00'
 ---
 
 # CHTHONIC : Un groupe de black metal qui chante l'histoire de Taïwan

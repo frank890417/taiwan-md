@@ -1,6 +1,6 @@
 ---
-title: "Sunset Rollercoaster : 14 ans de musique en anglais, d'un fond de photo booth à Coachella"
-description: "En 2010, un étudiant de 19 ans a choisi par hasard le préréglage « Sunset Rollercoaster » pour son avatar MySpace avec Mac Photo Booth. Quatorze ans plus tard, ce groupe est devenu le premier groupe taïwanais invité à Coachella en plus de vingt ans. En anglais, dans une ambiance City Pop subtropicale et sans dépendre du système industriel, ils ont créé la manière dont Taïwan est entendu par le monde, à partir d'une silhouette de montagnes russes prise au hasard."
+title: "Sunset Rollercoaster : d'une photo de fond Photo Booth à Coachella, 14 ans à chanter le coucher de soleil de Taipei en anglais"
+description: "Un étudiant de 19 ans a choisi au hasard le fond par défaut « Sunset Rollercoaster » dans Photo Booth sur Mac pour en faire son avatar MySpace, c'était en 2010 à Taipei. Le groupe s'est séparé après la sortie de son premier album en 2011, et ne s'est reformé qu'en 2015 lorsque le chanteur a été exempté du service militaire en raison de sa myopie de 1300 degrés. « My Jinji » a dépassé les 100 millions d'écoutes sur Spotify. Quatorze ans plus tard, ce groupe indépendant qui ne compte pas sur l'industrie musicale et chante le Taipei subtropical entièrement en anglais monte sur la scène de Coachella, devenant le premier groupe taïwanais invité depuis plus de vingt ans ; leur collaboration avec le groupe coréen Hyukoh sur « AAA » a été nommée dans neuf catégories aux 36e Golden Melody Awards et en a remporté trois."
 date: 2026-05-23
 category: 'Music'
 tags:
@@ -8,10 +8,10 @@ tags:
     'groupe indépendant',
     'city-pop',
     'tournée internationale',
-    'prix musical',
-    'coachella',
-    'hyukoh',
-    'taipei',
+    'Golden Melody Awards',
+    'Coachella',
+    'Hyukoh',
+    'Taipei',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-09-21T21:54:26.254195+00:00'
+translatedAt: '2026-12-05T14:05:16.905788+00:00'
 ---
 
 # Sunset Rollercoaster : de la photo de cabine à Coachella, 14 ans d'un groupe chantant le coucher de soleil de Taipei en anglais
