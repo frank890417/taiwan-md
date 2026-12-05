@@ -31,7 +31,7 @@ translatedAt: '2026-12-04T21:01:18.285212+00:00'
 
 ## Tổng quan trong 30 giây
 
-Truyền thông Đài Loan phát triển từ sự độc quyền của nhà nước dưới thời kiêng cấm, sau giải kiêng thông qua "giải phóng cấm báo" và "giải phóng truyền hình", đến sinh thái đa phương tiện đa dạng ngày nay. Theo chỉ số tự do báo chí thế giới của Tổ chức Báo chí Không Biên Giới, Đài Loan xếp hạng thứ 28 trong tổng số 180 quốc gia và khu vực vào năm 2026, và thứ 24 vào năm 2025.[^1]
+Truyền thông Đài Loan phát triển từ sự độc quyền của nhà nước dưới thời kỳ thiết quân luật, sau khi dỡ bỏ thiết quân luật thông qua "giải phóng cấm báo" và "giải phóng truyền hình", đến sinh thái đa phương tiện đa dạng ngày nay. Theo chỉ số tự do báo chí thế giới của Tổ chức Báo chí Không Biên Giới, Đài Loan xếp hạng thứ 28 trong tổng số 180 quốc gia và khu vực vào năm 2026, và thứ 24 vào năm 2025.[^1]
 
 Hiện trạng truyền thông Đài Loan bao gồm các tập đoàn báo lớn, 5 kênh truyền hình vô tuyến (Đài Bắc, Trung Bắc, Hoa Bắc, Dân Bắc, Công Bắc), nhiều kênh cáp và vệ tinh, cùng với các phương tiện truyền thông sinh ra từ thập niên 2010.
 
@@ -47,23 +47,23 @@ Trong bối cảnh chiến tranh thông tin toàn cầu và đe dọa từ tin g
 
 Lịch sử truyền thông Đài Loan là một bản tóm tắt của lịch sử dân chủ hóa, trong vòng 70 năm đã trải qua nhiều thay đổi cơ cấu mà các nước khác cần hàng trăm năm để hoàn thành.
 
-## Thời kỳ kiêng cấm: Hệ thống truyền thông của đảng nhà nước (1949-1987)
+## Thời kỳ thiết quân luật: Hệ thống truyền thông của đảng nhà nước (1949-1987)
 
 ### Cơ chế kiểm soát truyền thông
 
-Trong thời kỳ kiêng cấm, sự điều chỉnh của truyền thông dựa trên "cấm báo" là yếu tố cốt lõi: Từ năm 1951, ngừng cấp phép cho các tờ báo mới, những tờ hiện có như《Trung Ương Nhật Báo》(báo chính thức của Đảng Quốc Dân Đoàn), 《Trung Quốc Thời Báo》, 《Liên Hiệp Báo》 tạo thành cấu trúc "ba tờ lớn", trong khi Tổng Cục An Ninh thì áp dụng kiểm duyệt trước khi xuất bản để kiểm soát nội dung tin tức. Về truyền hình, ba kênh cũ (sau này trở thành ba kênh chính thức) chiếm độ: Đài Bắc (1962, chính quyền tỉnh), Trung Bắc (1969, Đảng Quốc Dân Đoàn), Hoa Bắc (1971, quân đội), mỗi kênh đều phản ánh lợi ích của các phe tranh chính trị-quân sự, và các chương trình tin tức buổi tối hàng đêm phỏng trình chính sách của chính phủ. Về phát thanh, các đài chính thức như Đài Chính Thanh, Đài Trung Thanh, Đài Quân Thanh chiếm ưu thế, và cả phân bổ tần số và nội dung đều chịu sự kiểm soát nghiêm ngặt.
+Trong thời kỳ thiết quân luật, sự điều chỉnh của truyền thông dựa trên "cấm báo" là yếu tố cốt lõi: Từ năm 1951, ngừng cấp phép cho các tờ báo mới, những tờ hiện có như《Trung Ương Nhật Báo》(báo chính thức của Đảng Quốc Dân Đoàn), 《Trung Quốc Thời Báo》, 《Liên Hiệp Báo》 tạo thành cấu trúc "ba tờ lớn", trong khi Tổng Cục An Ninh thì áp dụng kiểm duyệt trước khi xuất bản để kiểm soát nội dung tin tức. Về truyền hình, ba kênh cũ (sau này trở thành ba kênh chính thức) chiếm độ: Đài Bắc (1962, chính quyền tỉnh), Trung Bắc (1969, Đảng Quốc Dân Đoàn), Hoa Bắc (1971, quân đội), mỗi kênh đều phản ánh lợi ích của các phe tranh chính trị-quân sự, và các chương trình tin tức buổi tối hàng đêm phỏng trình chính sách của chính phủ. Về phát thanh, các đài chính thức như Đài Chính Thanh, Đài Trung Thanh, Đài Quân Thanh chiếm ưu thế, và cả phân bổ tần số và nội dung đều chịu sự kiểm soát nghiêm ngặt.
 
 ### Vị trí chức năng của truyền thông
 
 Dưới hệ thống truyền thông của đảng nhà nước, chức năng của truyền thông được xác định rõ ràng: Tuyên truyền tư tưởng chống cộng hồi tái, phỏng thông tin về hiệu quả chính sách của chính phủ. Tuy nhiên, chức năng giải trí cũng không thể bỏ qua — sự phổ biến của ca nhạc truyền hình, múa rối, và các bộ phim tình cảm của Tương Dương, cùng với sức mạnh kết nối cộng đồng từ truyền phát thể thao, đều trong khoảng trống của sự kiểm soát độc tài, giữ gìn sức sống văn hóa phổ thông cho xã hội Đài Loan.
 
-Hệ thống kiểm soát này hoạt động gần như bốn mươi năm trước khi giải kiêng vào năm 1987, định hình kinh nghiệm tiếp xúc truyền thông cho nhiều thế hệ người Đài Loan.
+Hệ thống kiểm soát này hoạt động gần như bốn mươi năm trước khi dỡ bỏ thiết quân luật vào năm 1987, định hình kinh nghiệm tiếp xúc truyền thông cho nhiều thế hệ người Đài Loan.
 
-## Sau giải kiêng: Giải phóng truyền thông (1987-1996)
+## Sau khi dỡ bỏ thiết quân luật: Giải phóng truyền thông (1987-1996)
 
 ### Giải phóng cấm báo (1988)
 
-Vào ngày 1 tháng 1 năm 1988, cấm báo được chính thức giải phóng, mở ra thời kỳ chiến tranh truyền thông.[^2] Các tờ mới như《Thời Báo Tự Do》(tiền thân là《Nhật Báo Tự Cường》), 《Nhân Dân Nhật Báo》, 《Nhật Báo Đài Loan》 lần lượt thành lập hoặc mở rộng, mỗi nhà báo đều dùng chiến lược phát bản miễn phí để chiếm lĩnh độc giả, và cuộc thi công nghệ in màu cũng thúc đẩy cách mạng thiết kế bố cục. Quan điểm chính trị của truyền thông phân tách nhanh chóng trong giai đoạn này: 《Thời Báo Tự Do》 hưủng về phía độc lập, trong khi 《Trung Quốc Thời Báo》 và 《Liên Hiệp Báo》 hướng về phía trung lập, phản ánh thực tế đa dạng chính trị sau giải kiêng của Đài Loan.
+Vào ngày 1 tháng 1 năm 1988, cấm báo được chính thức giải phóng, mở ra thời kỳ chiến tranh truyền thông.[^2] Các tờ mới như《Thời Báo Tự Do》(tiền thân là《Nhật Báo Tự Cường》), 《Nhân Dân Nhật Báo》, 《Nhật Báo Đài Loan》 lần lượt thành lập hoặc mở rộng, mỗi nhà báo đều dùng chiến lược phát bản miễn phí để chiếm lĩnh độc giả, và cuộc thi công nghệ in màu cũng thúc đẩy cách mạng thiết kế bố cục. Quan điểm chính trị của truyền thông phân tách nhanh chóng trong giai đoạn này: 《Thời Báo Tự Do》 hưủng về phía độc lập, trong khi 《Trung Quốc Thời Báo》 và 《Liên Hiệp Báo》 hướng về phía trung lập, phản ánh thực tế đa dạng chính trị sau khi dỡ bỏ thiết quân luật của Đài Loan.
 
 ### Giải phóng truyền hình và mở cửa truyền hình cáp
 
@@ -103,7 +103,7 @@ Vào ngày 14 tháng 5 năm 2021, One Media công bố 《Báo Apple Đài Loan�
 
 ### Biểu hiện của tự do báo chí
 
-Theo chỉ số tự do báo chí thế giới của Tổ chức Báo chí Không Biên Giới, Đài Loan xếp hạng thứ 27 vào năm 2024, thứ 24 vào năm 2025, thứ 28 vào năm 2026; Tổ chức Tự Do Báo chí xếp hạng là "Tự Do". Trường hợp can thiệp trực tiếp của chính phủ vào nội dung tin tức đã giảm đáng kể so với thời kỳ kiêng cấm, và không gian cho phê bình chính sách của chính phủ cũng rộng mở ra. Tuy nhiên, áp lực chính trị và cản trở quảng cáo, sự tập trung sở hữu truyền thông, cũng như những mối đe dọa thỉnh thoảng đến an toàn cho nhà báo, vẫn là những rủi ro không thể bỏ qua.
+Theo chỉ số tự do báo chí thế giới của Tổ chức Báo chí Không Biên Giới, Đài Loan xếp hạng thứ 27 vào năm 2024, thứ 24 vào năm 2025, thứ 28 vào năm 2026; Tổ chức Tự Do Báo chí xếp hạng là "Tự Do". Trường hợp can thiệp trực tiếp của chính phủ vào nội dung tin tức đã giảm đáng kể so với thời kỳ thiết quân luật, và không gian cho phê bình chính sách của chính phủ cũng rộng mở ra. Tuy nhiên, áp lực chính trị và cản trở quảng cáo, sự tập trung sở hữu truyền thông, cũng như những mối đe dọa thỉnh thoảng đến an toàn cho nhà báo, vẫn là những rủi ro không thể bỏ qua.
 
 ### Cấu trúc sở hữu truyền thông
 

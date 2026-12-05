@@ -1,6 +1,6 @@
 ---
 title: 'CHTHONIC: Nhóm nhạc kéo lịch sử Đài Loan vào kim loại đen'
-description: 'CHTHONIC là nhóm nhạc kim loại nặng thành lập tại Đài Bắc năm 1995, lấy đen kim loại, nhạc cụ dân gian, tiếng Hokkien, truyền thuyết Đài Loan và những vết thương lịch sử làm trọng tâm, đưa các vấn đề như sự kiện Tháng Hai 228, bạo loạn Thái Nguyên, quân đội Takasago, thời kỳ Kỷ nguyên Trắng và câu hỏi chủ quyền Đài Loan lên sân khấu quốc tế. Đây không chỉ là nền tảng nhạc trước khi Lin Chia-cheng (Freddy Lim) vào chính trị, mà là một thể thái sáng tạo do các thành viên Freddy, Doris, Jesse, Dani, CJ cùng xây dựng.'
+description: 'CHTHONIC là nhóm nhạc kim loại nặng thành lập tại Đài Bắc năm 1995, lấy đen kim loại, nhạc cụ dân gian, tiếng Hokkien, truyền thuyết Đài Loan và những vết thương lịch sử làm trọng tâm, đưa các vấn đề như sự kiện Tháng Hai 228, bạo loạn Thái Nguyên, quân đội Takasago, thời kỳ Khủng bố Trắng và câu hỏi chủ quyền Đài Loan lên sân khấu quốc tế. Đây không chỉ là nền tảng nhạc trước khi Lin Chia-cheng (Freddy Lim) vào chính trị, mà là một thể thái sáng tạo do các thành viên Freddy, Doris, Jesse, Dani, CJ cùng xây dựng.'
 date: 2026-07-10
 category: 'Music'
 tags:
@@ -39,7 +39,7 @@ translatedAt: '2026-09-10T03:36:16+08:00'
 
 # CHTHONIC: Nhóm nhạc kéo lịch sử Đài Loan vào kim loại đen
 
-> **Tóm tắt 30 giây:** CHTHONIC là nhóm nhạc kim loại nặng thành lập tại Đài Bắc năm 1995. Nhóm kết hợp kim loại đen, kim loại tử, và kim loại giao hưởng với tiếng Hokkien, đàn kẹt, nhạc cụ dân gian, truyền thuyền Thái Nguyên, sự kiện Tháng Hai 228, quân đội Takasago, thời kỳ Kỷ nguyên Trắng và câu hỏi chủ quyền Đài Loan. Dẫn xuất từ sự khởi nguồn của nhạc thái dương, nhưng nhóm vẫn giữ vững vai trò của các thành viên khác như Doris Yeh (trưởng ban, bass), Jesse Liu (guitar), Dani Wang (trống), và CJ Gao trong việc duy trì sự sáng tạo đầy đủ. Nhiều người nghe nước ngoài lần đầu tiên nghe thấy lịch sử Đài Loan qua CHTHONIC, cũng như cách một quốc gia truyền đạt tiếng nói, ngôn ngữ và cảm giác chủ quyền của mình.
+> **Tóm tắt 30 giây:** CHTHONIC là nhóm nhạc kim loại nặng thành lập tại Đài Bắc năm 1995. Nhóm kết hợp kim loại đen, kim loại tử, và kim loại giao hưởng với tiếng Hokkien, đàn kẹt, nhạc cụ dân gian, truyền thuyền Thái Nguyên, sự kiện Tháng Hai 228, quân đội Takasago, thời kỳ Khủng bố Trắng và câu hỏi chủ quyền Đài Loan. Dẫn xuất từ sự khởi nguồn của nhạc thái dương, nhưng nhóm vẫn giữ vững vai trò của các thành viên khác như Doris Yeh (trưởng ban, bass), Jesse Liu (guitar), Dani Wang (trống), và CJ Gao trong việc duy trì sự sáng tạo đầy đủ. Nhiều người nghe nước ngoài lần đầu tiên nghe thấy lịch sử Đài Loan qua CHTHONIC, cũng như cách một quốc gia truyền đạt tiếng nói, ngôn ngữ và cảm giác chủ quyền của mình.
 
 Năm 1995, ở Đài Bắc, chưa có nhiều người biết đến kim loại đen. CHTHONIC thành lập trong năm đó, sau đó được mô tả bởi Taipei Times là nhóm kim loại đen đầu tiên của Đài Loan. Năm 2003, họ giành giải Nhất nhóm xuất sắc nhất tại lễ hội âm nhạc Gold Record lần thứ 14 với album "Vòng tròn vĩnh cửu". Một bài báo cùng thời gian cũng ghi nhận CHTHONIC biểu diễn tại hoạt động "Đặt lại tên gọi Đài Loan" trước cửa phủ Tổng thống, đưa truyền thuyền dân gian "Thái Nguyên" lên sân khấu. Từ những ngày đầu, CHTHONIC đã mặc trang phục xác chết, sử dụng kỹ thuật remix mạnh mẽ, hét lên với sức mạnh, đặt ra một câu hỏi cơ bản: Những truyền thuyền, sự đau thương và linh hồn của Đài Loan có thể trở thành phần cốt lõi của âm nhạc kim loại không?[^1]
 
@@ -51,7 +51,7 @@ Freddy Lim (Lin Chia-cheng) trong một cuộc phỏng vấn năm 2003 với Tai
 
 Hướng đi này sau này được kéo dài hơn nữa vào lịch sử hiện đại. "Seediq Bale" xử lý sự kiện Thái Nguyên và sự kháng cự của dân tộc Seediq chống Nhật. "Thập diện" (Mirror of Retribution) đưa sự kiện Tháng Hai 228 vào không gian địa ngục và công bằng. "Quân đội Takasago" (Takasago Army) nhìn lại những thanh niên bản địa của Đài Loan được Nhật Bản thu nhập vào quân đội trong Thế chiến thứ hai. "Bú-Tik" (Bú-Tik) hướng tới sự thuộc địa hóa, sự kháng cự và không gian quyền lực biểu tượng của đền thánh Bú-Tik. "Battlefields of Asura" (Chiến trường của Asura) đưa lịch sử sau chiến tranh của Đài Loan, quá trình dân chủ hóa và sự đấu tranh lên tới vị trí trung tâm hơn. Những chủ đề này dễ bị bỏ qua bởi một câu "rất có tính chính trị", nhưng trong sáng tạo của CHTHONIC, chúng giống như phiên bản dưới cùng của lịch sử Đài Loan: Những người chưa được sách giáo khoa đưa ra, trở lại sân khấu để tiếng nói.
 
-Sự khác biệt giữa CHTHONIC và những bài hát chính trị đơn thuần cũng trở nên rõ rệt ở đây. Nhóm đưa sự thật vào nhân vật, linh hồn, thần thoại, vòng quay và nghi lễ trên sân khấau. Người nghe có thể bị đánh bởi trống trượt và tiếng hét trước khi dần nhận ra: Phía sau những âm thanh này thực chất là Tháng Hai 228, Thái Nguyên, Kỷ nguyên Trắng, quân đội thuộc địa và những ký ức gia đình bị im lặng.
+Sự khác biệt giữa CHTHONIC và những bài hát chính trị đơn thuần cũng trở nên rõ rệt ở đây. Nhóm đưa sự thật vào nhân vật, linh hồn, thần thoại, vòng quay và nghi lễ trên sân khấau. Người nghe có thể bị đánh bởi trống trượt và tiếng hét trước khi dần nhận ra: Phía sau những âm thanh này thực chất là Tháng Hai 228, Thái Nguyên, Khủng bố Trắng, quân đội thuộc địa và những ký ức gia đình bị im lặng.
 
 ## Đàn kẹt, tiếng Hokkien và bức tường kim loại
 
@@ -153,13 +153,13 @@ Năm 2025, "Ngàn lần" tiếp tục dây chuyện này với ký ức gia đì
 
 Để hiểu CHTHONIC, không nhất thiếu phải bắt đầu từ lịch sử đầy đủ của nhóm.
 
-Có thể bắt đầu bằng "Vòng tròn vĩnh cửu", để cảm nhận cách nhóm kết nối Thái Nguyên và kim loại đen bằng tiếng Hokkien; sau đó nghe "Seediq Bale", "Thập diện", "Quân đội Takasao", "Bú-Tik" để xem nhóm cách đưa Thái Nguyên, Tháng Hai 228, Quân đội Takasao và sự thống trị thuộc địa vào vũ trụ album; tiếp theo nghe "Battlefields of Asura" để hiểu sau khi Lin Chia-cheng (Freddy Lim) vào chính trị, CHTHONIC vẫn cách xử lý lịch sử và hiện tại bằng cách nhóm; cuối cùng nghe "Bảo vệ quê hương" và "Ngàn lần" để xem CHTHONIC sau khi vào chính trị như thế nào quay lại gia đình, Kỷ nguyên Trắng và vòng quay của linh hồn.
+Có thể bắt đầu bằng "Vòng tròn vĩnh cửu", để cảm nhận cách nhóm kết nối Thái Nguyên và kim loại đen bằng tiếng Hokkien; sau đó nghe "Seediq Bale", "Thập diện", "Quân đội Takasao", "Bú-Tik" để xem nhóm cách đưa Thái Nguyên, Tháng Hai 228, Quân đội Takasao và sự thống trị thuộc địa vào vũ trụ album; tiếp theo nghe "Battlefields of Asura" để hiểu sau khi Lin Chia-cheng (Freddy Lim) vào chính trị, CHTHONIC vẫn cách xử lý lịch sử và hiện tại bằng cách nhóm; cuối cùng nghe "Bảo vệ quê hương" và "Ngàn lần" để xem CHTHONIC sau khi vào chính trị như thế nào quay lại gia đình, Khủng bố Trắng và vòng quay của linh hồn.
 
 Cách nghe này cũng tránh việc hiểu lầm CHTHONIC như một nhóm có quan điểm chính trị trước khi âm nhạc chỉ là bao bì. Đúng hơn, nhóm đã xử lý ngôn ngữ, lịch sử, linh hồn và danh tính trong âm nhạc trong nhiều năm, mới khiến những vấn đề chính trị tự nhiên xuất hiện trong tác phẩm.
 
 Con đường nghe này giống như một bản đồ âm thanh dưới lòng đất. CHTHONIC mang Đài Loan trở thành một nhóm kim loại có thể trình diễn tại các lễ hội âm nhạc quốc tế, đồng thời chứng minh rằng lịch sử Đài Loan có thể rời khỏi sách giáo khoa, đài tưởng niệm hoặc sự kiện tin tức, để vào những tiếng hét, đàn kẹt, tiếng Hokkien, thần thoại, kỹ thuật remix, sân khấau lễ hội âm nhạc, không gian bến cảng và cộng đồng người nghe dưới lòng đất. Khi những âm thanh này bùng nổ trên sân khấau kim loại toàn cầu, khán giả có thể bị sốc trước tiếng nói, rồi dần hỏi: Những linh hồn này đến từ đâu?
 
-**Đọc thêm:** Lin Chia-cheng (Freddy Lim), cảng lớn, [âm nhạc độc lập Đài Loan](/vi/music/indie-music-scene/), [Tháng Hai 228](/vi/history/228-incident/), Thái Nguyên, Kỷ nguyên Trắng
+**Đọc thêm:** Lin Chia-cheng (Freddy Lim), cảng lớn, [âm nhạc độc lập Đài Loan](/vi/music/indie-music-scene/), [Tháng Hai 228](/vi/history/228-incident/), Thái Nguyên, Khủng bố Trắng
 
 ## Nguồn hình ảnh
 
@@ -191,7 +191,7 @@ Con đường nghe này giống như một bản đồ âm thanh dưới lòng �
 
 [^10]: [Giải thưởng Nhất nhóm xuất sắc nhất (Gold Record)](https://zh.wikipedia.org/wiki/%E6%9C%80%E4%BD%B3%E6%A8%82%E5%9C%98%E7%8D%8E_%28%E9%87%91%E6%9B%B2%E7%8D%8E%29) — Trang Wikipedia tiếng Trung của giải thướng Nhất nhóm xuất sắc nhất (Gold Record) như một chỉ mục, tổng hợp "Battlefields of Asura" giành giải Nhất nhóm tại lễ hội âm nhạc Gold Record lần thứ 30 và nhận xét của ban giám khảo; không được sử dụng như một trục lý luận chính trong văn bản.
 
-[^11]: [Bài hát mới của CHTHONIC "Bảo vệ quê hương" lấy cảm hứng từ gia đình nạn nhân chính trị](https://www.cna.com.tw/news/amov/202303010342.aspx) — Báo cáo của Trung tâm Tin học năm 2023 về nguồn cảm hứng của "Bảo vệ quê hương" và bối cảnh gia đình nạn nhân Kỷ nguyên Trắng, bổ sung cho cách các tác phẩm gần đây tiếp tục chủ đề ký ức lịch sử.
+[^11]: [Bài hát mới của CHTHONIC "Bảo vệ quê hương" lấy cảm hứng từ gia đình nạn nhân chính trị](https://www.cna.com.tw/news/amov/202303010342.aspx) — Báo cáo của Trung tâm Tin học năm 2023 về nguồn cảm hứng của "Bảo vệ quê hương" và bối cảnh gia đình nạn nhân Khủng bố Trắng, bổ sung cho cách các tác phẩm gần đây tiếp tục chủ đề ký ức lịch sử.
 
 [^12]: [Gao Yi-sheng](https://zh.wikipedia.org/wiki/%E9%AB%98%E4%B8%80%E7%94%9F) — Trang Wikipedia của Gao Yi-sheng như một chỉ mục nguồn, tổng hợp thông tin về "Bảo vệ quê hương" tưởng nhớ Gao Yi-sheng và Gao Juju, phản ánh nội dung thư từ, cũng như các nguồn từ Trung tâm Tin học và Tân Sĩ.
 
