@@ -2250,6 +2250,16 @@ def topup_queue(worker: Worker, queue: TaskQueue, state: RunState, langs: list, 
         with state.lock:
             seen = set(state.round_seen) | set(state.in_flight)
             fail_counts = dict(state.fail_counts)
+        # 2026-12-06 babel-nightly：slug 表每次補貨重建，不沿用輪首快照。
+        # run 82771 第 10 輪 12-05 01:49 開輪、拍下 slug 表，之後 08:54 與 23:22
+        # 兩次合併補進九篇新文的 slug；八次補貨全拿輪首那份，九篇十二語一整天
+        # 都被判 TBD-NEEDS-SLUG、零派工，而 preflight 讀磁碟上的新表印「每篇都排得進」。
+        # 一輪可以跑一整天，輪首快照的壽命就是一整天。
+        try:
+            slug_map_path = build_slug_map(run_dir)
+            slug_map = json.loads(slug_map_path.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001 — 重建失敗就沿用輪首那份，不擋補貨
+            log(f"⚠️  top-up slug 表重建失敗，沿用輪首快照：{e}")
         per_lang: dict = {}
         state.topup_seq += 1
         seq = state.topup_seq
