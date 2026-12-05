@@ -1,11 +1,11 @@
 ---
-title: "Logement national et justice résidentielle : ces logements bon marché construits par l'État, et l'ascenseur patrimonial qu'ils ont finalement créé"
-description: "En 1985, les logements de Chenggong, à 67 000 dollars taïwanais le ping, ne trouvaient pas preneur ; un ancien chef de quartier réunit 400 000 dollars taïwanais d'apport initial pour en acheter un. Quarante ans plus tard, à la même adresse, le prix approche le million par ping. Le logement national devait être un outil pour « aider la population à pouvoir acheter un logement », mais il n'a jamais été doté d'un sas de récupération de la plus-value : la subvention publique est finalement devenue le patrimoine privé de ceux qui avaient acheté tôt. En 2026, Taoyuan remet ce sas en place, ce qui revient à reconnaître l'erreur du logement national."
+title: "Logements sociaux et justice résidentielle : à qui profite l'ascenseur patrimonial des logements abordables construits par l'État ?"
+description: "En 1985, le prix au mètre carré du complexe Success Social Housing était de 67 000 NT$ et les ventes stagnaient ; quarante ans plus tard, le prix moyen pour la même adresse frôle le million de NT$ par mètre carré. En 1975, la législation a permis à l'État de construire des logements sociaux destinés aux familles à faibles revenus, avec initialement un système de boucle fermée limitant les transferts aux acheteurs éligibles. Après la modification de la loi en 2002 supprimant cette restriction, ces logements sont officiellement entrés sur le marché libre, et la plus-value générée par les subventions publiques a profité exclusivement aux premiers acheteurs. En 2015, le règlement a été abrogé au profit du logement social locatif uniquement ; en mai 2026, Taoyuan a adopté en troisième lecture le projet de logements abordables visant à rétablir la restriction interdisant une revente supérieure au prix d'achat initial, tandis que le ministère de l'Intérieur préconise un retour au modèle exclusivement locatif."
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'logement national',
+    'logement social',
     'justice résidentielle',
     'politique du logement',
     'justice intergénérationnelle',
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-20T05:44:17.548689+00:00'
+translatedAt: '2026-12-05T02:05:11.667037+00:00'
 ---
 
 # Logements nationaux et justice résidentielle : les logements bon marché construits par l'État ont-ils fini par servir d'ascenseur patrimonial à qui ?
