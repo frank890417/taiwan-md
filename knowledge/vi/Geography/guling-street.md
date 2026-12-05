@@ -1,26 +1,26 @@
 ---
-title: 'Đường Cổ Linh: Phố sách người Nhật để lại, thiếu niên của Dương Đức Xương, cung điện của Quốc phủ'
-description: 'Đường Cổ Linh là một con đường dài 1,2 km tại Đài Bắc, năm 1922 gọi là Trấn Cửu Giang Trấn, năm 1947 mượn tên Cổ Linh của núi Lô Sơn tại Giang Tây để đổi tên. Sau chiến tranh, sách người Nhật để lại được bày bán ven đường, trở thành phố sách cũ đầu tiên của Đài Loan, thời kỳ thịnh vượng nhất có hơn hai trăm quầy sách. Năm 1961, Mao Vũ 16 tuổi đâm chết Lữu Mẫn 15 tuổi trên con đường này, Dương Đức Xương đã quay thành phim. Quầy sách đã dời đi, nhưng bảo tàng lịch sử kiểu cung điện và ao sen năm 1921 vẫn còn đó.'
+title: 'Phố Cổ Lĩnh: Con phố sách người Nhật để lại, thanh niên của Dương Đức Xương, cung điện của Chính phủ Quốc dân'
+description: 'Một con đường dài 1,2 km tại Đài Bắc, năm 1922 khi đổi tên phường gọi là Phường Tả Cửu Gian, đến năm 1947 mới mượn tên Cổ Lĩnh của núi Lư Sơn (Giang Tây) để đặt tên. Năm 1945 người Nhật bị đưa về nước, những cuốn sách không mang đi được bày bán ròng rã bên đường với giá rẻ, Thư quán Tùng Lâm khai trương cùng năm, nơi đây trở thành phố sách cũ đầu tiên của Đài Bắc, lúc đỉnh cao có hơn 200 cửa hàng. Năm 1961, Mao Vũ 16 tuổi đâm chết Lưu Mẫn 15 tuổi trên con phố này, 30 năm sau Dương Đức Xương quay thành phim dài 237 phút. Các quầy sách từ năm 1974 dời sang Trung tâm thương mại Quang Hoa, cụm bảo tàng kiểu cung điện và hồ sen năm 1921 vẫn còn nguyên tại chỗ.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Đường Cổ Linh',
-    'Nam Hải Học Viên',
+    'Phố Cổ Lĩnh',
+    'Nam Hải Học Viện',
     'Thành phố Đài Bắc',
     'Quận Trung Chính',
     'Khu phố lịch sử',
     'Phố sách cũ',
     'Dương Đức Xương',
-    'Vụ án giết người thiếu niên đường Cổ Linh',
+    'Vụ án sát nhân thanh niên Phố Cổ Lĩnh',
     'Bảo tàng Lịch sử Quốc gia',
     'Vườn thực vật Đài Bắc',
-    'Nhà hát nhỏ đường Cổ Linh',
-    'Trấn Cửu Giang Trấn',
-    'Nhĩ Ngọc Trấn',
+    'Nhà hát nhỏ Phố Cổ Lĩnh',
+    'Phường Tả Cửu Gian',
+    'Phường Nhi Ngọc',
     'Trung tâm thương mại Quang Hoa',
-    'Tùng Lâm Thư Cục',
-    'Loạt khu phố lịch sử',
+    'Thư quán Tùng Lâm',
+    'Loạt bài Khu phố lịch sử',
   ]
 subcategory: '歷史街區 / 台北市中正區'
 author: 'Taiwan.md Contributors'
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-05T23:32:50.678666+00:00'
+translatedAt: '2026-12-05T07:28:48.695279+00:00'
 ---
 
 # Phố Cửu Lĩnh: Phố sách cũ do người Nhật để lại, tuổi thơ của Dương Đức Xương, và điện lâu của chính phủ

@@ -1,20 +1,20 @@
 ---
-title: 'Cửa Hương: Khi mỏ đá hoang dã tan biến, bộ phim tái đặt tên cho thị trấn trên đồi'
-description: 'Cửa Hương từng là một ngôn làng khai thác sơn dầu, sau khi khoáng sản rút lui, nó được bộ phim, quán trà và bảo tồn văn hóa tái đóng gói. Bài viết này đưa tên địa danh, ngành công nghiệp, rạp chiếu và du lịch trở về cùng một dòng thời gian.'
+title: 'Cửu Phân: Sau khi mỏ đóng cửa, điện ảnh đặt tên lại cho thị trấn núi'
+description: 'Tên Cửu Phân bắt nguồn từ truyền thuyết về chín mươi lò nung camphor, cứ mười lò tính là một "phần". Khoảng năm 1890, sau khi phát hiện mạch vàng, sườn núi từng tập trung ba đến bốn nghìn hộ dân đào vàng, đến năm 1971 mới chính thức ngưng khai thác. Rạp Thăng Bình hoàn thành năm 1931, dung tích 543 khán giả, đã đóng cửa dưới tác động kép của sự suy thoái ngành mỏ và sự cạnh tranh của truyền hình, băng video, và năm 2010 được công nhận là di tích kiến trúc. Năm 1989, phim "Bi tình thành phố" đưa những bậc thang, sương mù và quán trà lên màn ảnh; ngay cả tin đồn lấy cảnh cho "Thần ẩn tiểu thư" cũng bị Studio Ghibli và Hayao Miyazaki bác bỏ. Cho đến nay, lời kể du lịch và lịch sử khai mỏ vẫn cần được tách biệt để kiểm điểm.'
 date: 2026-08-20
-subcategory: '城市與人文地理'
 category: 'Geography'
 tags:
   [
-    'Cửa Hương',
-    'Phong Thạch',
-    'khoáng sản',
-    'di sản công nghiệp',
-    'thành phố bi lụy',
-    'nhà chiếu Sương Bình',
+    'Cửu Phân',
+    'Thụy Phương',
+    'mỏ vàng',
+    'di sản khai mỏ',
+    'Bi tình thành phố',
+    'Rạp Thăng Bình',
     'du lịch văn hóa',
-    'ẩm thực',
+    'văn hóa ẩm thực',
   ]
+subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -22,159 +22,159 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '7a1e87e46'
-sourceContentHash: 'sha256:f6fbbce0517a5d1c'
-sourceBodyHash: 'sha256:ec15193c5eaa241b'
-translatedAt: '2026-09-14T14:50:01+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:011b3f056f20f689'
+sourceBodyHash: 'sha256:5954629f667758fe'
+translatedAt: '2026-12-05T07:12:38.693563+00:00'
 ---
 
-## 30 giây tóm tắt
+## 30 giây tổng quan
 
-Trước khi khai thác vàng, Cửa Hương chưa phải là một "thành phố chờ được khám phá". Theo tài liệu địa phương của Bộ Du lịch, nơi đây ban đầu kinh doanh bằng khai thác sơn dầu, và tên gọi "Cửa Hương" có liên quan đến cách chia sẻ của các nhà máy sơn dầu. Khoảng năm 1890, khi phát hiện mỏ vàng, dân số và vốn chủng nhanh chóng tập trung lên đồi núi, hình thành quy mô đô thị mới.[^10]
+Cửu Phân trước khi khai thác vàng không phải là một «thành phố trống chờ được khám phá». Theo tư liệu địa phương của Cục Du lịch Bộ Giao thông, nơi đây ban đầu lấy nghề khai thác tràm và nấu nao, tên «Cửu Phân» liên quan đến cách chia phần của lò nao. Khoảng năm 1890, sau khi phát hiện mạch vàng, dân số và vốn mới nhanh chóng tập trung vào sườn núi, hình thành quy mô'agglomération mới.[^10]
 
-Lần chuyển đổi thứ hai của Cửa Hương xảy ra sau khi công nghiệp khai thác kết thúc. Năm 1971, Cửa Hương chính thức ngừng khai thác vàng, và nhà chiếu Sương Bình cũng ngừng hoạt động dưới áp lực của truyền hình, băng đĩa, mất dân số và lỗ thẹng. Năm 1989, bộ phim "Thành phố bi lụy" ra mắt, đưa những cầu thang, sương mù và quán trà của Cửa Hương vào tầm nhìn của khán giả. Những công việc bảo tồn sau này không cố khôi phục lại một thành phố khoáng sản, mà đặt nhà chiếu, hồ sơ khoáng sản, văn hóa quán trà và tiêu dùng du lịch vào cùng một không gian kể chuyện.[^1] [^2] [^6] [^11]
+Lần chuyển biến thứ hai của Cửu Phân xảy ra sau khi ngành khai mỏ kết thúc. Năm 1971, Cửu Phân chính thức kết thúc khai thác vàng, Nhà hát Thăng Bình cũng trong vây hãm của truyền hình, băng video, dân số chảy đi và hoạt động lỗ vốn mà ngừng hoạt động. Năm 1989, phim «Thành phố bi thương» công chiếu, đưa những bậc thang, sương mù và quán trà của Cửu Phân vào tầm nhìn của khán giả điện ảnh. Sau đó, công tác bảo tồn không khôi phục nó thành một thành phố mỏ, mà đặt rạp hát, lưu trữ khai mỏ, văn hóa quán trà và tiêu dùng du lịch trong cùng một sự kể chuyện địa phương.[^1] [^2] [^6] [^11]
 
-![Quán trà A-Mei và phố chợ trên đồi, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
+![Quán trà A-Mei Cửu Phân và cảnh phố núi, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
-> Ảnh: Another Believer，〈A-Mei Tea House, Jiufen, 2024〉，Wikimedia Commons，CC BY-SA 4.0。[Trang tệp gốc](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg) 。[^9]
+> Hình ảnh: Another Believer, «A-Mei Tea House, Jiufen, 2024», Wikimedia Commons, CC BY-SA 4.0. [Trang tập tin gốc](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg). [^9]
 
-![Phố cổ Cửa Hương về đêm, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Jiufen%2C_November_27%2C_2024_-_181.jpg/1920px-Jiufen%2C_November_27%2C_2024_-_181.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
+![Cảnh đêm phố cổ Cửu Phân, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Jiufen%2C_November_27%2C_2024_-_181.jpg/1920px-Jiufen%2C_November_27%2C_2024_-_181.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
-> Ảnh: Another Believer，〈Jiufen, November 27, 2024 - 181〉，Wikimedia Commons，CC BY-SA 4.0。[Trang tệp gốc](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_181.jpg) 。Bức ảnh trình bày cảnh quan đêm hiện tại của phố cổ Cửa Hương，không sử dụng như hình ảnh lịch sử thời kỳ khoáng sản。[^13]
+> Hình ảnh: Another Believer, «Jiufen, November 27, 2024 - 181», Wikimedia Commons, CC BY-SA 4.0. [Trang tập tin gốc](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_181.jpg). Bức ảnh thể hiện cảnh đêm phố cổ Cửu Phân ngày nay, không dùng làm hình ảnh lịch sử thời khai mỏ. [^13]
 
-## Một dòng thời gian không chỉ dẫn đến vàng
+## Một đường thời gian không chỉ dẫn tới vàng
 
-Lịch sử Cửa Hương nên được đọc qua sự thay đổi của ngành công nghiệp, chứ không phải qua những biển hiệu cửa hàng trên phố cổ ngày nay. Dòng thời gian dưới đây xếp chồng ba thay đổi "khai thác", "chiếu phim" và "bảo tồn", cho thấy Cửa Hương không chỉ là một lần chuyển đổi, mà là nhiều lực lượng khác nhau lần lượt tiếp quản cùng một con phố trên đồi.
+Lịch sử Cửu Phân tốt nhất nên đọc từ sự thay đổi ngành công nghiệp, chứ không phải từ các biển hiệu cửa hàng trên phố cổ ngày nay. Dưới đây là đường thời gian liệt kê ba loại thay đổi 「khai vàng」「chiếu phim」「bảo tồn」 song song, cho thấy Cửu Phân không phải trải qua một lần chuyển đổi duy nhất, mà là vài lần những lực lượng khác nhau tiếp quản cùng một dốc núi.
 
-| Thời đại        | Thay đổi địa phương                                                                         | Không gian hoặc liệu để lại                                                                       |
-| --------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Khoảng năm 1890 | Phát hiện mỏ vàng, dân số lũy thớt nhanh chóng tập trung                                    | Đền thánh Phú Sơn trên mảnh đất, ký ức khai thác vàng khu vực Kim Quy Khe[^10]                    |
-| Năm 1893–1896   | Cửa Hương và Kim Quy Khe lần lượt nhận quyền khai thác, hóa đơn khoáng sản hóa              | Quyền khai thác Cửa Hương, quyền khai thác Kim Quy Khe và các phương pháp khai thác khác nhau[^2] |
-| Năm 1931        | Nhà chiếu Sương Bình hoàn thành, có thể chứa chứa 543 khán giả                              | Nhà chiếu hai tầng, hội trường và chức năng chiếu phim[^11]                                       |
-| Năm 1957–1971   | Mỏ Cửa Hương suy tàn, năm 1971 chính thức ngừng khai thác                                   | Dân số rời đi, mạng lưới thương mại đứt gãy[^1] [^2]                                              |
-| Năm 1989        | "Thành phố bi lụy" ra mắt, hình ảnh Cửa Hương xuất hiện trong luồng phim quốc tế            | Đường Thẳng, nhà chiếu Sương Bình, quán trà và cảnh quan mỏ[^6]                                   |
-| Năm 2009–2010   | Nhà chiếu Sương Bình đạt được bước ngoặt bảo tồn, được niêm yết làm công trình đáng nhớ     | Cơ sở văn hóa phố cổ và kế hoạch sửa chữa[^11]                                                    |
-| Năm 2010–2020   | Nhà chiếu Sương Bình chuyển đổi thành không gian trưng bày, triển lãm và văn hóa địa phương | Ghi âm nhân vật địa phương, triển lãm nhà chiếu cũ, đề xuất tham gia[^11]                         |
+| Thời kỳ         | Thay đổi địa phương                                                                      | Không gian hoặc tư liệu còn lại                                                                |
+| --------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Khoảng năm 1890 | Phát hiện mạch vàng, dân khai thác vàng tập trung nhanh chóng                            | Ký ức khai vàng quanh Địa chỉ Phúc Sơn Cung, khu vực Tiểu Kim Qua[^10]                         |
+| Năm 1893–1896   | Cửu Phân và Kim Qua Thạch lần lượt đạt được quyền khai mỏ, ngành khai khoáng thể chế hóa | Quyền khai mỏ Cửu Phân, quyền khai mỏ Kim Qua Thạch và các phương pháp khai thác khác nhau[^2] |
+| Năm 1931        | Thăng Bình Tọa hoàn thành, dung nạp 543 khán giả                                         | Rạp hát hai tầng,剧场 và chức năng chiếu phim[^11]                                             |
+| Năm 1957–1971   | Mỏ Cửu Phân suy thoái, năm 1971 chính thức ngừng khai thác                               | Dân số chảy đi, mạng lưới thương mại đứt gãy[^1] [^2]                                          |
+| Năm 1989        | 《Bi tình thành phố》 công chiếu, hình ảnh Cửu Phân bước vào lưu thông điện ảnh quốc tế  | Đường Trục Kỵ, Rạp Thăng Bình, trà lầu và cảnh quan mỏ[^6]                                     |
+| Năm 2009–2010   | Rạp Thăng Bình đạt được bước ngoặt bảo tồn, được liệt kê là kiến trúc kỷ niệm            | Cơ sở văn hóa phố cổ và kế hoạch tu sửa[^11]                                                   |
+| Năm 2010–2020   | Rạp Thăng Bình chuyển thành không gian triển diễn, trưng bày và văn hóa địa phương       | Ký lục nhân vật địa phương, triển lãm rạp hát cũ, đề xuất tham gia[^11]                        |
 
-Bảng này cũng nhắc nhở chúng ta rằng Cửa Hương không đơn giản là "khi khoáng sản kết thúc, bộ phim tiếp nhận". Nhà chiếu được xây dựng trước khi khoáng sản suy tàn, và việc ngừng hoạt động của nhà chiếu cũng muộn hơn so với thời kỳ hoàng kim của khai thác. Trước khi bộ phim biến Cửa Hương thành một cảnh quan lịch sử, chính nhà chiếu Sương Bình đã trải qua sự thay đổi từ nơi biểu diễn, nhà chiếu phim và không gian ký ức cộng đồng. [^11]
+Bảng này cũng nhắc nhở chúng ta, Cửu Phân không đơn giản là 「khai khoáng kết thúc, điện ảnh tiếp quản」。 Việc thành lập rạp hát sớm hơn sự suy thoái của khai khoáng, việc rạp hát đóng cửa lại muộn hơn đỉnh cao khai vàng. Trước khi điện ảnh quay Cửu Phân thành bối cảnh lịch sử, Rạp Thăng Bình bản thân đã trải qua sự thay đổi từ địa điểm biểu diễn, rạp chiếu phim đến không gian ký ức cộng đồng.[^11]
 
-## Trước khi khai thác: Nhà máy sơn dầu và tên địa danh
+## Trước khi khai vàng: Lò campho và tên địa danh
 
-Theo trang web địa phương chính thức của Bộ Du lịch, Cửa Hương trước khi khoáng sản thịnh hành từng kinh doanh bằng khai thác sơn dầu, địa phương có chín mươải nhà máy sơn dầu, mỗi mười nhà máy là một phần, do đó hình thành tên gọi "Cửa Hương". Đây là lời kể về lịch sử địa phương trên trang web du lịch, không thể coi là quy luật địa lý duy nhất, nhưng ít nhất nó đã hiệu chỉnh quan niệm "Cửa Hương chỉ xuất hiện từ năm 1890". [^10]
+Trang web địa điểm chính thức của Cục Du lịch Bộ Giao thông ghi rõ, trước khi mỏ vàng phát triển, Cửu Phân từng lấy khai thác gỗ campho nấu tinh dầu campho làm nghề chính, địa phương có chín mươi lò campho, tính mười lò là một "phân" (份), do đó hình thành thuyết pháp về tên địa danh "Cửu Phân". Đây là lời kể về lịch sử biến cố địa phương trên trang du lịch, không thể đơn độc coi là định luận duy nhất của địa danh học, nhưng nó ít nhất đã sửa chính thuyết pháp đơn giản hóa rằng "Cửu Phân chỉ xuất hiện từ năm 1890".[^10]
 
-Khoảng năm 1890, cư dân tại Đền thánh Phú Sơn tìm thấy mỏ vàng gần Kim Quy Khe, và dân số lũy thớt nhanh chóng tập trung. Theo số liệu chính thức, khu vực này từng tập trung ba đến bốn ngàn hộ gia đình lũy thớt. Con số này mô tả một đô thị khoáng sản tăng trưởng mạnh mẽ trong thời gian ngắn, không đồng nghĩa với dân số cố định lâu dài của Cửa Hương ngày nay. [^10]
+Khoảng năm 1890, cư dân tại vị trí gần Tiểu Kim Qua của Thổ Địa Từ Phúc Sơn Cung đào được mạch vàng, dân số đào vàng nhanh chóng tụ tập. Tài liệu chính thức ước tính, lúc đó làng xã một thời tụ tập ba, bốn nghìn hộ dân đào vàng. Con số này miêu tả một khu định cư khai khoáng phồng to nhanh chóng trong thời gian ngắn, không tương đương với dân số cố định lâu dài của Cửu Phân ngày nay.[^10]
 
-Lịch sử khai thác của Đại học Quốc gia Đài Loan cho thấy sự chuyển đổi này trong bối cảnh khu vực rộng lớn hơn: năm 1890, cát vàng sông Kelung được phát hiện, năm 1893, Cửa Hương phát hiện mỏ vàng, năm 1894, mỏ của Kim Quy Khe được phát hiện. Những người lục địa không bỗng dưng xây dựng một thành phố trong rừng, mà dần dần di chuyển theo sông, mỏ và tuyến đường giao thông. [^2]
+Lịch sử khai khoáng của Kho số liệu số Đại học Quốc gia Đài Loan lại đặt bước ngoặt này vào bối cảnh khu vực dài hơn: năm 1890 phát hiện cát vàng sông Cơ Long, năm 1893 Cửu Phân phát hiện mỏ vàng, năm 1894 Bản Sơn Kim Qua Thạch phát hiện thể quặng. Những người đào vàng không phải bỗng nhiên xây lên một thành phố giữa núi rừng, mà di chuyển dần theo dòng sông, mạch quặng và tuyến giao thông.[^2]
 
-Năm 1896, đầu tiên trong thời kỳ thuộc địa Nhật Bản ban hành Quy tắc Khoáng sản Đài Loan, quyền khai thác Cửa Hương do Fujita Shōzō sở hữu, trong khi Kim Quy Khe do Tanaka Chūgensuke sở hữu. Hai khu vực lân cận này từ thời điểm này chịu ảnh hưởng của sự quản lý và cách bố trí đầu tư khác nhau. [^2]
+Năm 1896, thời kỳ đầu thống trị của Nhật Bản ban hành Quy tắc Khoáng nghiệp Đài Loan, quyền khai khoáng Cửu Phân do Đằng Điền Truyền Tam Lang giành được, Kim Qua Thạch thì do Điền Trung Trưởng Binh Vệ giành được. Hai khu vực lân cận từ lúc này chịu ảnh hưởng của những chế độ quản lý và đầu tư khác nhau.[^2]
 
-Khoáng sản của Cửa Hương chủ yếu nằm trong lớp đá cẩm thạch dễ vỡ, vàng xuất hiện dưới dạng lá hoặc cành trên dòng kẽ thạch. Vàng của Kim Quy Khe thường hình thành trong đá bazan xâm nhập cứng hơn, và sau đó áp dụng phương pháp khai thác quy mô lớn. Cửa Hương từng phát triển hệ thống khai thác khu vực, trong khi Kim Quy Khe sử dụng phương pháp khai thác trực tiếp. Dù gọi cả hai là "Kim Cửa", nhưng tên gọi thuận tiện không nên thay thế hai lịch sử công nghiệp khác nhau. [^2] [^3]
+Mạch quặng Cửu Phân phần lớn nằm trong đá cát dễ vỡ, vàng xuất hiện dạng lá hoặc dạng cành cây trong mạch thạch anh. Vàng của Kim Qua Thạch thì đa số hình thành trong đá Andesit xâm nhập cứng, nơi sau áp dụng phương thức khai thác trực tiếp quy mô lớn, Cửu Phân thì từng phát triển ra chế độ khai thác phân khu thầu. Việc gọi chung hai nơi là "Kim Cửu" rất tiện lợi, nhưng tên gọi tắt tiện lợi đó không nên thay thế hai lịch sử công nghiệp khác biệt.[^2] [^3]
 
-## Đồi núi không phải là phụ bản, mà là tuyến đường lao động
+## Đồi dốc không phải là bối cảnh, là tuyến đường lao động
 
-Các công nhân khoáng sản, nhà thầu, chủ cửa hàng, nhóm biểu diễn và gia đình công nhân khoáng sản cùng nhau bước vào một con phố hẹp hẹp trên đồi núi, nơi nhà cửa chỉ có thể xếp chồng theo đường bờ. Những cầu thang nối các hầm mỏ, ngôi nhà, cửa hàng và nhà chiếu, nơi đường phố trước tiên là tuyến đường làm việc và sinh hoạt, sau đó mới trở thành tầm nhìn của du khách chụp ảnh. Tài liệu của Đại học Quốc gia Đài Loan cho rằng sự tập trung dân số, kiến trúc theo dốc và dân số khoáng sản là yếu tố then chốt trong việc hình thành đô thị trên đồi núi của Cửa Hương. [^2]
+Mỏ, nhà thầu, chủ hàng, đoàn kịch và gia đình mỏ cùng tiến vào sườn núi hạn hẹp, nhà cửa chỉ có thể chồng chép theo địa hình. Cầu thang kết nối miệng mỏ, nhà ở, cửa hàng và rạp hát, đường phố trước hết là tuyến đường làm việc và sống, sau này mới thành góc nhìn chụp ảnh của du khách. Tài liệu Đại học Đài Bắc coi đất hẹp người đông, xây nhà theo dốc và dân số khai mỏ tập trung là yếu tố then chốt hình thành thôn lạc thành núi Cửu Phân.[^2]
 
-Không dễ dàng để biểu diễn bằng một kiến trúc duy nhất. Quán trà, nhà chiếu, cửa hàng tạp hóa, hầm mỏ và khu nhà ở công nhân đều đáp ứng nhu cầu sinh hoạt khác nhau. Nếu chỉ bảo tồng những mặt tiền dễ chụp của quán trà mà không xử lý hầm mỏ, bệnh viện, trường học, giao thông và ký ức cộng đồng, thì chúng ta chỉ bảo tồng bên ngoài, chứ không phải cả khu đô thị.
+Loại thôn lạc này không dễ dùng một kiến trúc đơn lẻ đại diện. Trà lầu, rạp hát, tạp hóa, mỏ và ký túc xá mỗi loại đáp ứng nhu cầu sống khác nhau. Nếu chỉ bảo tồn mặt tiền trà lầu dễ lên hình nhất, mà không xử lý hang mỏ, bệnh viện, trường học, giao thông và ký ức cư dân, thì bảo tồn được chỉ là bề ngoài, không phải thôn lạc.
 
-![Phố cổ Cửa Hương trên đồi, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jiufen%2C_November_27%2C_2024_-_197.jpg/1920px-Jiufen%2C_November_27%2C_2024_-_197.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
+![九份老街坡地街巷，2024 年攝](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Jiufen%2C_November_27%2C_2024_-_197.jpg/1920px-Jiufen%2C_November_27%2C_2024_-_197.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
-> Ảnh: Another Believer，〈Jiufen, November 27, 2024 - 197〉，Wikimedia Commons，CC BY-SA 4.0。[Trang tệp gốc](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) 。Bức ảnh trình bày phố cổ và các con hẻm trên đồi hiện tại，không sử dụng như ảnh lịch sử thời kỳ khoáng sản。[^14]
+> Hình ảnh: Another Believer, "Jiufen, November 27, 2024 - 197", Wikimedia Commons, CC BY-SA 4.0. [Trang tập tin gốc](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg). Ảnh thể hiện phố cổ và đường dốc sườn núi ngày nay, không dùng làm ảnh lịch sử thời khai mỏ.[^14]
 
-Sự khác biệt giữa Cửa Hương và Kim Quy Khe cũng được thể hiện ở đây. Khi Bộ Quản lý Hồ sơ phát triển Quốc gia tổng hợp liệu kim của Kim Quy Khe, không chỉ để lại sản lượng vàng, mà còn bao gồm bản đồ hầm mỏ, bảng khám bệnh viện, đơn đăng ký ký túc xá sinh viên, lịch trình tàu hỏa và bản đề án công ty. Những tài liệu này biến khoáng sản thành một hệ thống quản lý công việc, đi khám, học tập và đi lại. [^1]
+Sự khác biệt giữa Cửu Phân và Kim Qua Thạch cũng thể hiện ở đây. Văn phòng Quản lý Lưu trữ Ủy ban Phát triển Quốc gia khi 정리 tư liệu Kim Qua Thạch, để lại không chỉ sản lượng vàng, mà còn bao gồm bản đồ hang mỏ, bảng khám bệnh viện, đơn xin ký túc xá sinh viên, giờ tàu hỏa và chương trình công ty. Những văn kiện này khôi phục khai mỏ thành một chế độ sắp xếp làm việc, khám bệnh, đi học và đi lại.[^1]
 
-## Nhà chiếu Sương Bình: Từ 543 ghế đến không gian văn hóa địa phương
+## Rạp hát Thăng Bình: Từ 543 ghế ngồi đến không gian văn hóa địa phương
 
-Nhà chiếu Sương Bình không chỉ được gán giá trị văn hóa sau khi "Thành phố bi lụy" được chiếu. Theo bài báo của Bộ Văn hóa, tiền thân "Nhà chiếu Sương Bình" hoàn thành năm 1931, là một tòa nhà hai tầng kết hợp biểu diễn kịch và chiếu phim, tầng một bằng đá, tầng hai chủ yếu bằng gỗ, có thể chứa chứa 543 khán giả. Nó trước tiên là cơ sở vui chơi của đô thị khoáng sản, sau đó mới trở thành công trình lịch sử được bảo tồn. [^11]
+Rạp hát Thăng Bình không phải chỉ được gán giá trị văn hóa sau khi phim 《悲情城市》 hoàn tất quay. Theo bài viết của Bộ Văn hóa, tiền thân "Thăng Bình tọa" (昇平座) hoàn thành năm 1931, là tòa nhà hai tầng kết hợp kịch viện và phòng chiếu phim, tầng một xây gạch, tầng hai chủ yếu bằng gỗ, có thể chứa 543 khán giả. Nó ban đầu là cơ sở giải trí của khu dân cư khai mỏ, sau này mới trở thành di tích lịch sử được bảo tồn. [^11]
 
-Từ năm 1950 đến 1960 là thời kỳ thịnh hành của nhà chiếu. Sự suy giảm của mỏ vàng, mất dân số và môi trường đầu tư khiến hoạt động ngày càng khó khăn. Vào những năm 1970, khi công nghiệp sản xuất phim phát triển, nhà chiếu từng chuyển đổi thành nhà chiếu phim, sau đó chịu ảnh hưởng của truyền hình, băng đĩa và phương tiện truyền thông mới, cuối cùng ngừng hoạt động do lỗ thẹng. Dòng chỉ dẫn này cụ thể hơn so với "nhà chiếu cũ chứng kiến sự thịnh vượt và suy tàn", vì nó chỉ ra rằng khán giả, phương tiện truyền thông và ngành công nghiệp đều thay đổi đồng thời. [^11]
+Thập niên 1950 đến 1960 là thời kỳ thịnh vượng của rạp hát. Ngành khai mỏ vàng suy thoái, dân số chảy đi và môi trường đầu tư thay đổi khiến hoạt động kinh doanh dần trở nên khó khăn. Thập niên 1970 công nghiệp phim ảnh trưởng thành, rạp hát từng chuyển型 thành rạp chiếu phim, sau đó lại chịu ảnh hưởng của truyền hình, băng video và phương tiện truyền thông mới, cuối cùng phải kết thúc hoạt động do lỗ vốn. Dòng suy diễn này cụ thể hơn so với "cũ rạp hát chứng kiến sự thịnh vượng và suy tàn", vì nó chỉ ra khán giả, phương tiện truyền thông và ngành công nghiệp cùng thay đổi đồng thời. [^11]
 
-Sau khi nhà chiếu ngừng hoạt động, tòa nhà gần như bị phá hủy. Theo bài báo của Bộ Văn hóa, năm 2009, địa phương đạt được bước ngoặt bảo tồn, năm 2010, nhà chiếu Sương Bình được phê duyệt làm công trình đáng nhớ và đề xuất kế hoạch cảnh quan không gian xung quanh. Sau đó, bởi Bảo tàng Vàng Quốc gia Đông Bắc Quản lý và vận hành, nhà chiếu dần trở thành không gian trưng bày và triển lãm văn hóa. [^11]
+Sau khi rạp hát ngừng hoạt động, tòa nhà差点 bị tháo dỡ. Theo bài viết của Bộ Văn hóa, năm 2009 địa phương đạt được bước ngoặt trong bảo tồn, năm 2010 Rạp hát Thăng Bình được phê duyệt là kiến trúc kỷ niệm, và đề xuất kế hoạch tạo dựng không gian cảnh quan xung quanh. Sau đó do Bảo tàng Vàng thành phố Tân Bắc điều hành quản lý, rạp hát dần chuyển thành không gian trưng bày và biểu diễn văn hóa. [^11]
 
-Trong giai đoạn từ năm 2010 đến 2020, Bảo tàng Vàng Quốc gia thông qua chương trình "Khám phá và ghi âm câu chuyện khoáng sản" phỏng vấn cư dân Cửa Hương, đưa câu chuyện nhân vật địa phương vào nhà chiếu chiếu, đồng thời cung cấp kế hoạch ngân sách tham gia, cho phép người dân đề xuất cách sử dụng không gian. Cách tiếp cận này thay đổi mối quan hệ quan sát của nhà chiếu: du khách không chỉ nhìn một tòa nhà cũ, mà còn thấy ai cung cấp câu chuyện, ai quyết định nội dung trưng bày. [^11]
+Trong giai đoạn 2010–2020, Bảo tàng Vàng thông qua "Khai phá và ghi chép câu chuyện mỏ vàng" (「礦山故事的發掘與記錄」) phỏng vấn cư dân Cửu Phân, đưa câu chuyện nhân vật địa phương vào rạp hát phát sóng, cũng cung cấp kế hoạch ngân sách tham gia, để người địa phương đề xuất về việc sử dụng không gian. Cách làm này thay đổi mối quan hệ quan sát của rạp hát: du khách không chỉ xem một tòa nhà cũ, mà còn thấy ai cung cấp câu chuyện, ai quyết định nội dung trưng bày. [^11]
 
-Hôm nay, khi bước vào nhà chiếu Sương Bình, bạn có thể thấy máy chiếu cũ, xe quảng cáo phim ba bánh, poster, quầy bán vé và cửa hàng tạp hóa được tái tạo. Những vật phẩm này không phải là toàn bộ thực tế thời kỳ khoáng sản, mà là bằng chứng được chọn lọc bởi nhà soạn trưng. Triển lãm có thể giúp con người hiểu lịch sử, nhưng cũng có thể xếp thứ tự cho lịch sử, vì vậy vẫn cần so sánh các hiện vật với ký ức cộng đồng và hồ sơ khoáng sản. [^11]
+Ngày nay bước vào Rạp hát Thăng Bình, có thể thấy máy chiếu kiểu cũ, xe ba bánh quảng cáo phim, afiș, cửa bán vé và cửa hàng tạp hóa phục chế. Những vật phẩm này không phải là toàn貌 nguyên thủy của thời khai mỏ, mà là bằng chứng được lựa chọn bởi việc curation sau này. Triển lãm giúp người ta hiểu lịch sử, cũng sắp xếp trật tự cho lịch sử, do đó vẫn cần đối chiếu các triển phẩm với ký ức cư dân và hồ sơ khai mỏ. [^11]
 
-## Khi vàng rời đi, bộ phim đến
+## Vàng thoái lui, điện ảnh xuất hiện
 
-Cửa Hương bắt đầu suy giảm từ năm 1957, và năm 1971 chính thức ngừng khai thác. Khoáng sản của Kim Quy Khe kéo dài đến năm 1987 khi Công ty Vàng Đài Loan ngừng hoạt động, và thời gian rời đi của hai nơi khác nhau. [^1] [^2]
+Cửu Phân từ sau năm 1957 bắt đầu suy thoái, năm 1971 chính thức kết thúc khai thác vàng. Ngành khai mỏ Kim Qua Thạch thì kéo dài đến năm 1987 khi Công ty Đài Kim đóng cửa, thời điểm rút lui của hai nơi khác nhau.[^1] [^2]
 
-Sau khi ngừng khai thác, điều đầu tiên biến mất không phải là ngôi nhà, mà là những người mà ngôi nhà phục vụ. Công nhân khoáng sản không còn đi ra vào hàng ngày, nhà chiếu mất khán giả cố định, cửa hàng mất khách hàng cố định, nhà thầu và gia đình cũng dần rời đi. "Sự suy tàn" sau này của Cửa Hương không phải là cảnh quan bỗng nhiên xấu đi, mà là mất mạng lưới làm việc duy trì cảnh quan.
+Sau khi khai mỏ kết thúc, thứ biến mất đầu tiên không phải là những ngôi nhà, mà là những người mà những ngôi nhà đó từng phục vụ. Các công nhân mỏ không còn đi lại hàng ngày, rạp chiếu phim mất đi khán giả cố định, cửa hàng mất đi khách hàng quen, các nhà thầu và gia đình cũng lần lượt rời đi. Sự «suy tàn» sau này của Cửu Phân không phải là cảnh quan bỗng nhiên trở nên xấu xí, mà là mạng lưới lao động duy trì cảnh quan bị đứt gãy.
 
-Trong những năm 1980, phim mới của Đài Loan bắt đầu sử dụng Cửa Hương và Kim Quy Khe như không gian câu chuyện. Wu Nianzhen từng khuyến khích bạn bè đến Cửa Hương quay phim, và các bộ phim như "Ngày một ngày trên bãi biển", "Thành phố bi lụy" và "Thiên đường" đưa những con hẻm, bệnh viện công nhân khoáng sản, ngôi nhà cũ và nhà chiếu vào màn ảnh. [^6] [^7]
+Đế niên 1980, Điện ảnh mới Đài Loan bắt đầu lấy Cửu Phân và Kim Qua Thạch làm không gian kể chuyện. Ngô Niêm Chân (Wu Nien-jen) từng khuyến khích bạn bè đến Cửu Phân quay phim, các tác phẩm như 《Một ngày ở bãi biển》, 《Bệ tình thành phố》, 《Đa Sang》 đã đưa những con dốc thành phố núi, bệnh viện công nhân mỏ, nhà cũ và rạp chiếu phim lên màn ảnh bạc.[^6] [^7]
 
-"Thành phố bi lụy" ra mắt năm 1989, dựa trên nền tảng chuyển đổi quyền lực và sự kiện ngày 28/2/2, và Hou Hsiao-hsien dùng dài cảnh quay sương mù, cầu thang và ngôi nhà của Cửa Hương, đồng thời giành giải Cẩm thạch vàng tại Lễ hội phim Venise. Bộ phim không ghi lại đầy đủ lịch sử công nghiệp của Cửa Hương, mà chọn những góc đường phố có thể mang câu chuyện, và sau đó đưa những góc đường phố ấy đến với khán giả xa xa với Phong Thạch. [^6]
+Tác phẩm 《Bệ tình thành phố》 công chiếu năm 1989 lấy bối cảnh chuyển giao chính quyền và sự kiện 28/2, Hầu Hiếu Hiền (Hou Hsiao-hsien) dùng các cảnh quay dài ghi lại sương mù, bậc thang và nhà cửa của Cửu Phân, và giành Giải Kim Sư tại Liên hoan phim Venice. Bộ phim không ghi chép trọn vẹn lịch sử công nghiệp của Cửu Phân, nó chọn lọc những góc phố có thể gánh vác câu chuyện, rồi mang những góc phố đó đến trước mặt khán giả xa xôi Thụy Phương.[^6]
 
-Trong cuộc phỏng vấn của "Phong Hoa Đài Loan", Wu Nianzhen nói rằng Cửa Hương vẫn rất đẹp ngay cả khi đang suy tàn, "giống như một bà lão tóc bạc". Ông cũng so sánh sự phát triển quá mức sau này với việc "tẩy trắng và thoa son cho bà lão này". Hai phép ẩn dụ này cùng nhau nói về không phải sự phản đối trước du lịch, mà là liệu nội dung cuộc sống có còn hiển thị khi bề ngoài của địa phương trở nên rực rỡ. [^7]
+Ngô Niêm Chân trong phỏng vấn trên 《Tạp chí Quang Hoa Đài Loan》 nói rằng Cửu Phân sau khi suy tàn vẫn rất đẹp, «giống như một bà già tóc trắng xóa». Ông cũng ví von sự phát triển quá độ sau này như việc «bôi phấn điểm son» cho vị bà già đó. Xét hai ẩn dụ này cùng nhau, vấn đề không phải là từ chối du lịch, mà là sau khi bề ngoài địa phương được làm đẹp, nội dung cuộc sống có còn nhìn thấy được hay không.[^7]
 
-## Truyền thuyết "Cô gái bí ẩn" và hình ảnh địa phương
+## Tin đồn «Thần ẩn thiếu nữ» và hình ảnh địa phương
 
-Mối liên hệ giữa Cửa Hương và "Cô gái bí ẩn" là một trong những sự nhầm lẫn thường thấy nhất trong câu chuyện du lịch. Nhiều văn bản du lịch tưởng tượng dải đèn đỏ và phòng tắm hồ nước như bằng chứng chụp, nhưng "Học thành phố" chỉ ra rằng nhà sản xuất Studio Ghibli và Miyazaki đã từng phủ nhận Cửa Hương là địa điểm quay phim của bộ phim. [^6]
+Mối liên hệ giữa Cửu Phân và 《Thần ẩn thiếu nữ》 là một trong những sự nhầm lẫn phổ biến nhất trong chuyện kể du lịch. Nhiều văn bản du lịch hình dung cảnh đèn lồng đỏ và nhà tắm thành bằng chứng lấy cảnh, nhưng 《Học thành phố》 tổng hợp chỉ ra rằng Studio Ghibli và Hayao Miyazaki đều từng phủ nhận Cửu Phân là địa điểm quay phim.[^6]
 
-Truyền thuyết này xứng đáng được đưa vào bài viết, không phải vì nó thú vị hơn lịch sử khai thác, mà vì nó minh chứng cho cách thức một nơi được tái kết nối bởi hình ảnh. Cửa Hương thực sự có những con hẻm, nhà chiếu và thời gian khoáng sản riêng, nhưng khán giả có thể đến với hình ảnh của một bộ phim khác. Khi sự nhầm lẫn trở thành kỳ vọng du lịch, nơi cần phải nỗ lực tách biệt "tương tự" và "quay tại đây".
+Cái tin đồn này đáng được đưa vào bài viết, không phải vì nó thú vị hơn lịch sử khai vàng, mà vì nó minh họa cho việc một địa phương bị hình ảnh ghép nối lại như thế nào. Cửu Phân thực tế có những đồi dốc, rạp chiếu phim và thời gian khai mỏ của riêng mình, nhưng du khách có thể đến mang theo hình ảnh của một bộ phim khác. Khi sự nhầm lẫn trở thành kỳ vọng du lịch, địa phương phải tốn công sức tách biệt «tương tự» và «lấy cảnh».
 
-## Quán trà và ẩm thực: Du lịch không chỉ bán một bức ảnh cũ
+## Trà lầu và ẩm thực: Du lịch không chỉ bán một tấm ảnh phố cổ
 
-Văn hóa quán trà của Cửa Hương không chỉ xuất hiện sau khi bộ phim ra mắt, và cũng không thể được đơn giản hóa thành "hương vị cũ". Nghiên cứu của Han Hsiu-li năm 2012, thông qua phỏng vấn sâu và tài liệu, phân tích lịch sử, văn hóa ẩm thực và môi trường du lịch của Cửa Hương, chỉ ra rằng ngành công nghiệp văn hóa địa phương do cảnh quan lịch sử, ký ức cuộc sống và sản phẩm văn hóa truyền thống cùng tạo nên, và văn hóa quán trà gắn liền với cảnh quan và nhịp sống của Cửa Hương. [^12]
+Văn hóa trà lầu của Cửu Phân không chỉ xuất hiện sau bộ phim, cũng không thể bị đơn giản hóa thành ba chữ 「cổ vị」。 Nghiên cứu của Hán Tú Lợi năm 2012 dựa trên phỏng vấn sâu và nghiên cứu tài liệu, phân tích lịch sử, văn hóa ẩm thực và môi trường du lịch của Cửu Phân, chỉ ra rằng ngành công nghiệp văn hóa địa phương được cấu thành bởi cảnh quan lịch sử, ký ức cuộc sống và sản phẩm văn hóa truyền thống, trong khi văn hóa trà lầu kết hợp với cảnh quan và nhịp độ sống của Cửu Phân.[^12]
 
-Nghiên cứu cũng chỉ ra rằng các cửa hàng trên phố cổ Cửa Hương thành lập hiệp hội thương mại, và tổ chức kinh doanh dần vững mạnh. Điều này cho thấy sự chuyển đổi du lịch không chỉ là kết quả của du khách bên ngoài, mà còn là do các chủ cửa hàng địa phương xây dựng không gian thương mại chung. Vấn đề nằm ở chỗ, khi thương hiệu của khu phố ngày càng rõ ràng, liệu ký ức cá nhân và phi thương mại còn có chỗ để được nhìn thấy. [^12]
+Nghiên cứu này cũng chỉ ra rằng các chủ cửa hàng trên phố cổ Cửu Phân thành lập hiệp hội thương mại khu chợ, tổ chức thương mại dần ổn định. Điều này cho thấy sự chuyển型 du lịch không phải là kết quả đơn phương từ du khách bên ngoài, các chủ cửa hàng địa phương cũng đang xây dựng không gian thương mại chung. Vấn đề nằm ở chỗ, khi thương hiệu chung của khu thương mại càng rõ rệt, thì cá nhân cư dân và ký ức phi thương mại còn có vị trí được nhìn thấy hay không.[^12]
 
-Do đó, ẩm thực Cửa Hương xứng đáng được viết như một mối quan hệ công nghiệp, chứ không phải là truyền thuyết nguồn gốc của món ăn vặt. Quán trà, bánh ngọt, mì gạo, bánh đa và quà lưu niệm đều có thể là một phần của nền kinh tế địa phương, nhưng nếu không có nguồn lịch sử cửa hàng hoặc nghiên cứu đáng tin cậy, chúng ta không nên tạo ra câu chuyện "truyền thống từ xưa" cho bất kỳ món ăn nào.
+Do đó, ẩm thực Cửu Phân đáng được viết dưới dạng quan hệ sản nghiệp, chứ không phải truyền thuyết nguồn gốc các món ăn vặt. Trà quán, món tráng miệng, viên khoai môn, bánh cỏ và quà lưu niệm đều có thể là một phần của kinh tế địa phương, nhưng nếu không có lịch sử cửa hàng đáng tin cậy hay nguồn nghiên cứu, thì không nên chế tạo câu chuyện 「tự cổ lưu truyền」 cho một món ăn đơn lẻ.
 
 ## Xung đột giữa bảo tồn và du lịch có nội dung cụ thể
 
-Mở cửa năm 2004, Bảo tàng Vàng Quốc gia Đông Bắc áp dụng triết lý bảo tàng sinh thái để bảo tồn di tích khoáng sản của Kim Quy Khe. Theo tài liệu của Bộ Văn hóa, khu vực lõi khoảng 4,5 hecta, sửa chữa các công trình như nhà ở Nhật, văn phòng khoáng sản, bếp ăn, khách sạn Tử Vương và một hầm mỏ, đồng thời tiếp tục thực hiện các cuộc phỏng vấn miệng, nghiên cứu tài sản văn hóa và phổ biến giáo dục. [^4]
+Bảo tàng Vàng khai trương tháng 11 năm 2004, dựa trên tư duy bảo tàng sinh thái để bảo tồn di tích khai mỏ Kim Qua Thạch. Theo tư liệu Bộ Văn hóa, khu vực cốt lõi khoảng 4,5 hecta, đã tu bổ bảy loại di tích bao gồm ký túc xá kiểu Nhật, văn phòng sự vụ khai mỏ, nhà ăn, khách sạn Thái tử và một hầm mỏ, đồng thời tiếp tục thực hiện phỏng vấn sử miệng, nghiên cứu di sản văn hóa và phổ biến giáo dục.[^4]
 
-Kế hoạch "Tái tạo hiện trường lịch sử" của Bộ Văn hóa trực tiếp liệt kê những thách thức của khu vực Hải Kim Cửa: ô nhiễm khoáng sản vẫn tồn tại, quan điểm sở hữu đất và cư dân địa phương về phát triển khác nhau, và việc bảo tồn và sử dụng lại không chỉ dựa vào việc sửa chữa các công trình. Kế hoạch đề xuất tiến hành từ nhu cầu địa phương, tham gia cộng đồng, tái sử dụng không gian lịch sử và nâng cao giá trị khoáng sản. [^5]
+Kế hoạch "Tái tạo hiện trường lịch sử" của Bộ Văn hóa thì liệt kê thẳng thắn những khó khăn của Thủy Kim Cửu: ô nhiễm khai mỏ vẫn còn tồn tại, chủ sở hữu đất và cư dân có những تصور khác nhau về phát triển, bảo tồn và hoạt hóa không thể chỉ dựa vào việc tu sửa kiến trúc. Kế hoạch đề xuất đẩy mạnh từ các hướng như nhu cầu địa phương, tham gia cộng đồng, tái sử dụng không gian lịch sử và nâng cao giá trị mỏ mỏ.[^5]
 
-![Đền Thánh Phong của Cửa Hương, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Jiufen_Qingyun_Temple%2C_Taiwan%2C_2024.jpg/1920px-Jiufen_Qingyun_Temple%2C_Taiwan%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
+![Thánh đường Thanh Vân Cửu Phân, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Jiufen_Qingyun_Temple%2C_Taiwan%2C_2024.jpg/1920px-Jiufen_Qingyun_Temple%2C_Taiwan%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
-> Ảnh: Another Believer，〈Jiufen Qingyun Temple, Taiwan, 2024〉，Wikimedia Commons，CC BY-SA 4.0。[Trang tệp gốc](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) 。Đây là hình ảnh kiến trúc đạo giáo trong khu vực đô thị hiện tại，không sử dụng ảnh như bằng chứng thời kỳ khoáng sản。[^15]
+> Hình ảnh: Another Believer, "Jiufen Qingyun Temple, Taiwan, 2024", Wikimedia Commons, CC BY-SA 4.0. [Trang tệp gốc](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg). Đây là hình ảnh kiến trúc tôn giáo trong làng xã ngày nay, không coi chính bức ảnh là bằng chứng của thời đại khai mỏ.[^15]
 
-Năm 2024, nghiên cứu "International Journal of Heritage Studies" phỏng vấn 18 cư dân và 16 du khách, tổng hợp bốn chủ đề liên tương nhau: ký ức, nhận thức tập thể, cảm giác thuộc về và du lịch đại chúng. Nghiên cứu cũng phát hiện ra sự bất đồng giữa cư dân và du khách trong việc hiểu biết về cảnh quan văn hóa tốt nhất. Kết quả này cho thấy "Cửa Hương rất thương mại hóa" vẫn còn quá sơ khai, và sự khác biệt thực sự nằm ở chỗ ai đưa phần cuộc sống nào thành cảnh quan, và ai chịu đựng chi phí hàng ngày từ du lịch. [^8]
+Nghiên cứu năm 2024 trên 《International Journal of Heritage Studies》 phỏng vấn 18 cư dân và 16 du khách, tổng hợp ra bốn chủ đề liên kết lẫn nhau: ký ức, nhận đồng tập thể, cảm giác thuộc về và du lịch đại chúng. Nghiên cứu cũng phát hiện cư dân và du khách hiểu khác nhau về cảnh quan văn hóa tối ưu. Kết quả này cho thấy nhận định "Cửu Phân rất thương mại hóa" vẫn còn quá phiến diện, sự khác biệt thực sự nằm ở ai biến đoạn đời nào thành cảnh quan, cũng như ai gánh chịu chi phí hàng ngày do du lịch mang lại.[^8]
 
-## Vấn đề của Cửa Hương hôm nay không phải là có nên được nhìn thấy
+## Vấn đề ngày nay của Cửu Phân không phải là việc có bị nhìn thấy hay không
 
-Cửa Hương đã được nhìn thấy rất nhiều lần: người lục địa thấy mỏ, công nhân khoáng sản thấy công việc, khán giả nhà chiếu thấy màn hình, người xem phim thấy không khí lịch sử, du khách thấy quán trà và biển biển, và cư dân thấy giao thông, tiền thuê nhà, rác thải, tiếng ồn và sinh kế. Không có một góc nhìn nào có thể đại diện cho Cửa Hương.
+Cửu Phân đã bị nhìn thấy nhiều lần: người khai thác vàng nhìn thấy mạch quặng, công nhân mỏ nhìn thấy việc làm, khán giả rạp hát nhìn thấy màn ảnh, khán giả điện ảnh nhìn thấy không khí lịch sử, du khách nhìn thấy các quán trà với núi biển, cư dân thì nhìn thấy giao thông, tiền thuê, rác thải, tiếng ồn và sinh kế. Không một ánh nhìn nào có thể đại diện đơn độc cho Cửu Phân.
 
-Điều thực sự cần duy trì là khoảng cách giữa các nguồn dữ liệu. Sự phát hiện mỏ vàng năm 1890, nhà chiếu Sương Bình năm 1931, việc ngừng khai thác năm 1971, "Thành phố bi lụy" năm 1989, phê duyệt công trình đáng nhớ năm 2010, và ngày nay là quán trà và khu thương mại du lịch, không nên được nén lại thành một câu chuyện mạch lạc "từ mỏ đến điểm đến". Mỗi lần chuyển đổi thay đổi người có thể sử dụng con phố trên đồi này, và thay đổi những gì sẽ được giữ lại.
+Điều thực sự cần duy trì là khoảng cách giữa các tư liệu. Việc phát hiện mạch vàng năm 1890, Rạp hát Thăng Bình năm 1931, việc ngưng khai thác năm 1971, 《Thành phố bi thương》 năm 1989, việc công nhận di tích kiến trúc kỷ niệm năm 2010, cũng như các quán trà và khu du lịch ngày nay, không thể bị nén thành một câu chuyện suôn sẻ «từ mỏ mỏ đến điểm du lịch». Mỗi lần chuyển biến đều thay đổi ai có thể sử dụng sườn núi này, cũng thay đổi những gì sẽ được giữ lại.
 
-Nếu bảo tồn Cửa Hương chỉ sửa chữa những cảnh quan dễ chụp nhất, sẽ mất đi hệ thống khai thác, lao động, ô nhiễm, mất dân số và tổ chức địa phương. Nếu chỉ coi cuộc sống của cư dân là liệu liệu du lịch, cư dân sẽ lại một lần nữa trở thành đối tượng bị quan sát. Kinh nghiệm bảo tồn nhà chiếu Sương Bình cho thấy, việc phỏng vấn nhân vật địa phương, triển lãm, hiện vật và sự quan sát của du khách có thể tồn tại đồng thời, nhưng điều kiện là nội dung trưng bày phải giải thích nguồn gốc, và cư dân phải tham gia vào cách sử dụng không gian. [^5] [^11]
+Nếu bảo tồn Cửu Phân chỉ tu sửa những cảnh đường đẹp nhất để chụp ảnh, sẽ mất đi chế độ khai mỏ, lao động, ô nhiễm, dân số chảy đi và tổ chức địa phương. Nếu chỉ coi cuộc sống cư dân làm nguyên liệu du lịch, cũng sẽ khiến người ở lại một lần nữa trở thành đối tượng bị quan sát. Kinh nghiệm bảo tồn Rạp hát Thăng Bình cho thấy, phỏng vấn nhân vật địa phương, biểu diễn, hiện vật và du khách quan sát có thể cùng tồn tại, nhưng điều kiện tiên quyết là nội dung trưng bày phải nêu rõ nguồn gốc, cũng phải để người địa phương tham gia quyết định cách sử dụng không gian.[^5] [^11]
 
 ## Đọc thêm
 
-- [Bộ Văn hóa Đảo quốc: Trải nghiệm không gian thời gian—Thí nghiệm không gian nhà chiếu Sương Bình của Cửa Hương](https://museums.moc.gov.tw/Notice/ColumnDetail/d2be4bd1-f91a-4581-b2f9-9d9764815ade)
-- [Bộ Du lịch: Trang web thông tin du lịch Đài Loan: Cửa Hương](https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=290)
-- [Thư viện Airiti: Văn hóa, công nghiệp, du lịch—Nghiên cứu môi trường ẩm thực du lịch Cửa Hương](https://www.airitilibrary.com/Article/Detail/20725388-201212-201301150011-201301150011-24-44)
-- [Wikimedia Commons: A-Mei Tea House, Jiufen, 2024](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg)
+- [Đảo Bảo tàng của Bộ Văn hóa: Du hành hành lang thời gian — Thử nghiệm không gian của Rạp hát Thăng Bình Cửu Phân](https://museums.moc.gov.tw/Notice/ColumnDetail/d2be4bd1-f91a-4581-b2f9-9d9764815ade)
+- [Cổng thông tin du lịch Đài Loan của Cục Du lịch Bộ Giao thông: Cửu Phân](https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=290)
+- [Airiti Library: Văn hóa, ngành công nghiệp, du lịch — Nghiên cứu môi trường du lịch ẩm thực Cửu Phân](https://www.airitilibrary.com/Article/Detail/20725388-201212-201301150011-201301150011-24-44)
+- [Wikimedia Commons: A-Mei Tea House, Cửu Phân, 2024](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg)
 
 ## Tài liệu tham khảo
 
-[^1]: [Bộ Quản lý Hồ sơ phát triển Quốc gia: Ký ức khoáng sản: Khám phá lịch sử trăm năm của Kim Quy Khe](https://www.archives.gov.tw/tw/arctw/69-1742.html) — 2023 năm cột mục hồ sơ chính thức, sử dụng hồ sơ quốc gia của Công ty Vàng Đài Loan để giải thích về thành phố khoáng sản, dân số lao động, sự chuyển đổi ngành công nghiệp và sự ngừng hoạt động năm 1987.
+[^1]: [Văn phòng Quản lý Lưu trữ Ủy ban Phát triển Quốc gia: Ký ức mỏ: Khám phá vinh quang lịch sử trăm năm Kim Qua Thạch](https://www.archives.gov.tw/tw/arctw/69-1742.html) — Năm 2023, chuyên mục lưu trữ chính thức sử dụng lưu trữ quốc gia của Công ty Kim Qua Thạch Đài Loan để giải thích về thành phố mỏ, dân số lao động, bước ngoặt ngành công nghiệp và việc đóng cửa năm 1987.
 
-[^2]: [Đại học Quốc gia Đài Loan: Lịch sử khai thác vàng của Kim Quy Khe và Cửa Hương](http://tcmb.digital.ntu.edu.tw/memory/geology/story_keelung/story3.html) — Trang web địa chất và kho lưu trữ số của Đại học Quốc gia Đài Loan, tổng hợp sự phát hiện cát vàng năm 1890, thay đổi quyền khai thác, hệ thống cho thuê và việc ngừng khai thác của Cửa Hương năm 1971.
+[^2]: [Lưu trữ số Đại học Quốc gia Đài Loan: Lịch sử khai thác vàng Kim Qua Thạch - Cửu Phân](http://tcmb.digital.ntu.edu.tw/memory/geology/story_keelung/story3.html) — Trang chuyên đề Geology và Lưu trữ số của Đại học Đài Loan tổng hợp phát hiện vàng cát năm 1890, thay đổi quyền khai mỏ, chế độ thầu và việc Cửu Phân ngừng khai thác năm 1971.
 
-[^3]: [Bảo tàng Vàng Quốc gia Đông Bắc: Thời kỳ hoàng kim của công nghiệp khai thác ở Kim Quy Khe & Cửa Hương](https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0G274570933667825954&sid=0G279429303854474724) — Bài viết triển lãm chính thức, bằng tiếng Anh giải thích sự mở rộng khai thác từ năm 1896 đến 1945, sự khác biệt giữa Kim Cửa và giá trị văn hóa của di tích khoáng sản.
+[^3]: [Bảo tàng Vàng thành phố Tân Bắc: Thời kỳ vinh quang của ngành khai mỏ tại Kim Qua Thạch và Cửu Phân](https://www.gep-en.ntpc.gov.tw/xmdoc/cont?xsmsid=0G274570933667825954&sid=0G279429303854474724) — Bài viết triển lãm chính thức giải thích bằng tiếng Anh về sự mở rộng khai mỏ từ 1896 đến 1945, sự khác biệt giữa Kim Qua Thạch và Cửu Phân cùng giá trị di sản văn hóa mỏ.
 
-[^4]: [Bộ Văn hóa Đảo quốc: Bảo tàng Vàng Quốc gia Đông Bắc](https://museums.moc.gov.tw/MusData/Detail?museumsId=8277f1e1-a8b9-4585-a4c5-93416206dbac) — Trang web bảo tàng của Bộ Văn hóa, ghi nhận năm mở cửa 2004, khu vực lõi 4,5 hecta, sửa chữa bảy loại di tích và triết lý bảo tàng sinh thái.
+[^4]: [Đảo Bảo tàng của Bộ Văn hóa: Bảo tàng Vàng thành phố Tân Bắc](https://museums.moc.gov.tw/MusData/Detail?museumsId=8277f1e1-a8b9-4585-a4c5-93416206dbac) — Trang dữ liệu bảo tàng của Bộ Văn hóa ghi chép khai trương năm 2004, khu vực cốt lõi 4,5 hecta, tu bổ bảy loại di tích và khái niệm bảo tàng sinh thái.
 
-[^5]: [Bộ Văn hóa tái tạo hiện trường lịch sử: Từ cảnh quan đến tầm nhìn—Di sản khoáng sản đồng đê và hoạt động sống](https://rhs.boch.gov.tw/rhs/plan.aspx?p=12) — Trang web kế hoạch bảo tồng chính thức, trực tiếp giải thích ô nhiễm khoáng sản, quan điểm phát triển đất, tham gia cộng đồng và hướng tiếp cận bảo tồn và sử dụng lại.
+[^5]: [Tái tạo hiện trường lịch sử của Bộ Văn hóa: Từ cảnh quan đến tầm nhìn — Truyền thừa và hoạt hóa di sản khai mỏ kim đồng thành phố Tân Bắc](https://rhs.boch.gov.tw/rhs/plan.aspx?p=12) — Trang kế hoạch bảo tồn chính thức trực tiếp giải thích ô nhiễm khai mỏ tại Thủy Kim Cửu, tranh chấp phát triển đất, tham gia cộng đồng và định hướng bảo tồn hoạt hóa.
 
-[^6]: [《Thành phố học》: 〈"Thành phố bi lụy" thực sự mạnh đến đâu? Thay đổi số phận của một thị trấn suy tàn〉](https://city.gvm.com.tw/article/99673) — 2023 báo cáo văn hóa đô thị, tổng hợp sự ra mắt của bộ phim, sự chuyển đổi du lịch của Cửa Hương, cảnh quan quay thực sự và truyền thuyết "Cô gái bí ẩn".
+[^6]: [《Học thành phố》：〈《Thành phố bi thương》 năm đó究竟 mạnh đến đâu? Thay đổi vận mệnh của thị trấn suy tàn "Cửu Phân" khiến nó hồi sinh〉](https://city.gvm.com.tw/article/99673) — Báo đạo văn hóa thành phố năm 2023 tổng hợp phát hành phim, chuyển đổi du lịch Cửu Phân, địa điểm quay thực tế và xác minh tin đồn lấy cảnh cho "Thần ẩn tiểu thư".
 
-[^7]: [《Phong Hoa Đài Loan》: 〈Đường dẫn của Wu Nianzhen, ngạc nhiên ở Kim Cửa〉](https://www.taiwan-panorama.com/Articles/Details?Guid=605f1010-7325-42de-9b72-525af2307b4f&CatId=7&postname=%E5%90%B3%E5%B0%8E%E5%B8%B6%E8%B7%AF%EF%BC%8C%E9%A9%9A%E8%B1%94%E6%B0%B4%E9%87%91%E4%B9%9D) — 2011 bài viết của Bộ Ngoại giao Phong Hoa, bao gồm cuộc phỏng vấn với Wu Nianzhen, lịch sử nhà chiếu Sương Bình, ký ức gia đình công nhân khoáng sản và lời dẫn gốc về sự thương mại hóa của Cửa Hương.
+[^7]: [《Tạp chí Quang Hoa Đài Loan》：〈Đạo diễn Wu dẫn đường, khiến Thủy Kim Cửu rực rỡ〉](https://www.taiwan-panorama.com/Articles/Details?Guid=605f1010-7325-42de-9b72-525af2307b4f&CatId=7&postname=%E5%90%B3%E5%B0%8E%E5%B8%B6%E8%B7%AF%EF%BC%8C%E9%A9%9A%E8%B1%94%E6%B0%B4%E9%87%91%E4%B9%9D) — Bài báo Tạp chí Quang Hoa của Bộ Ngoại giao năm 2011 bao gồm phỏng vấn Ngô Niêm Chân, biến cố rạp hát Thăng Bình, ký ức gia đình thợ mỏ và lời nói gốc về thương mại hóa Cửu Phân.
 
-[^8]: [Lin, Wang and Nyaupane, “The intersection of landscape values for tourists and residents in a mining heritage destination: a case study of Jiufen in Taiwan”](https://www.tandfonline.com/doi/abs/10.1080/13527258.2023.2289425) — 2024 nghiên cứu của "International Journal of Heritage Studies", phỏng vấn 18 cư dân và 16 du khách, phân tích xung đột giữa ký ức, nhận thức, cảm giác thuộc về và du lịch đại chúng.
+[^8]: [Lin, Wang and Nyaupane, “The intersection of landscape values for tourists and residents in a mining heritage destination: a case study of Jiufen in Taiwan”](https://www.tandfonline.com/doi/abs/10.1080/13527258.2023.2289425) — Tóm tắt nghiên cứu năm 2024 trên 《International Journal of Heritage Studies》, phỏng vấn 18 cư dân và 16 du khách, phân tích ký ức, nhận diện, sự thuộc về và xung đột với du lịch đại chúng.
 
-[^9]: [Wikimedia Commons: A-Mei Tea House, Jiufen, 2024](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg) — Trang web hình ảnh CC BY-SA 4.0, tác giả là Another Believer, cung cấp thông tin tác giả và giấy phép cho hình ảnh đầu tiên trong bài viết.
+[^9]: [Wikimedia Commons：A-Mei Tea House, Jiufen, 2024](https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen,_2024.jpg) — Trang hình ảnh CC BY-SA 4.0, tác giả Another Believer, cung cấp thông tin tác giả và cấp phép cho hình ảnh từ xa đầu tiên trong bài viết.
 
-[^10]: [Bộ Du lịch: Trang web thông tin du lịch Đài Loan: Cửa Hương](https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=290) — Trang web lịch sử địa phương chính thức của Bộ Du lịch, ghi nhận khai thác sơn dầu, nguồn gốc tên địa danh, sự phát hiện mỏ vàng khoảng năm 1890, sự tập trung dân số lũy thớt và câu chuyện địa phương về du lịch do bộ phim đưa ra.
+[^10]: [Cổng thông tin du lịch Đài Loan của Cục Du lịch Bộ Giao thông: Cửu Phân](https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=290) — Trang lịch sử điểm du lịch chính thức ghi chép khai thác camphor nấu não, nguồn gốc tên địa, phát hiện mạch vàng khoảng năm 1890, tập trung dân số đào vàng và câu chuyện địa phương về phim ảnh thúc đẩy du lịch.
 
-[^11]: [Bộ Văn hóa Đảo quốc: Trải nghiệm không gian thời gian—Thí nghiệm không gian nhà chiếu Sương Bình của Cửa Hương](https://museums.moc.gov.tw/Notice/ColumnDetail/d2be4bd1-f91a-4581-b2f9-9d9764815ade) — 2021 bài viết chính thức, ghi nhận nhà chiếu Sương Bình hoàn thành năm 1931, 543 ghế ngồi, lý do ngừng hoạt động, bước ngoặt bảo tồn từ năm 2009–2010 và sự tham gia triển lãm địa phương.
+[^11]: [Đảo Bảo tàng của Bộ Văn hóa: Du hành hành lang thời gian — Thử nghiệm không gian của Rạp hát Thăng Bình Cửu Phân](https://museums.moc.gov.tw/Notice/ColumnDetail/d2be4bd1-f91a-4581-b2f9-9d9764815ade) — Chuyên văn chính thức năm 2021 ghi chép Thăng Bình tọa hoàn thành năm 1931, 543 ghế, nguyên nhân đóng cửa, bước ngoặt bảo tồn 2009–2010 và biểu diễn tham gia của địa phương.
 
-[^12]: [Han Hsiu-li: 〈Văn hóa, công nghiệp, du lịch—Nghiên cứu môi trường ẩm thực du lịch Cửa Hương〉](https://www.airitilibrary.com/Article/Detail/20725388-201212-201301150011-201301150011-24-44) — 2012 tóm tắt luận văn của "Nghiên cứu du lịch đảo", sử dụng phỏng vấn sâu và tài liệu để phân tích văn hóa ẩm thực, quán trà, tổ chức khu phố và nhận thức địa phương của Cửa Hương.
+[^12]: [Hán Tú Lợi: 〈Văn hóa, ngành công nghiệp, du lịch — Nghiên cứu môi trường du lịch ẩm thực Cửu Phân〉](https://www.airitilibrary.com/Article/Detail/20725388-201212-201301150011-201301150011-24-44) — Tóm tắt luận văn năm 2012 trên 《Nghiên cứu Du lịch Đảo》 sử dụng phỏng vấn sâu và thảo luận văn献 để phân tích văn hóa ẩm thực Cửu Phân, trà lầu, tổ chức khu thương mại và nhận diện địa phương.
 
-[^13]: [Wikimedia Commons: Jiufen, November 27, 2024 - 181](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_181.jpg) — Trang web tệp hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, cung cấp thông tin về cảnh quan đêm phố cổ và giấy phép cho hình ảnh thứ hai trong bài viết.
+[^13]: [Wikimedia Commons：Jiufen, November 27, 2024 - 181](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_181.jpg) — Trang tập tin hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, cung cấp cảnh đêm phố cổ và thông tin cấp phép cho hình ảnh từ xa thứ hai trong bài viết.
 
-[^14]: [Wikimedia Commons: Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Trang web tệp hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi nhận hiện trạng hiện tại của phố cổ và các con hẻm trên đồi của Cửa Hương.
+[^14]: [Wikimedia Commons：Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Trang tập tin hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi lại diện mạo đương đại của phố cổ và con dốc phố Cửu Phân.
 
-[^15]: [Wikimedia Commons: Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Trang web tệp hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi nhận hình ảnh kiến trúc đạo giáo hiện tại của Cửa Hương.
+[^15]: [Wikimedia Commons：Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Trang tập tin hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi lại hình ảnh kiến trúc của Điện Thanh Vân Cửu Phân ngày nay.

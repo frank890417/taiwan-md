@@ -1,27 +1,27 @@
 ---
-title: 'Bangka: Quảng trường sôi động nhất Đài Bắc thời Thanh, giờ là quận có tuổi trung bình cao nhất'
-description: 'Miếu Long Sơn Bangka từ 1738 đến 2026 là 288 tuổi, được các cư dân tộc phương Tây xây dựng 137 năm trước khi Triều Thanh lập Phủ Đài Bắc. Năm 1853, trận Đỉnh Hạ Giao Phing đã đẩy người dân An Khai sang Đại Đạo Điền, tạo thành sự phân nhánh hai thế kỷ của miền Bắc Đài Loan. Sau kỳ Nhật trị đổi tên thành Vạn Hoa, năm 1990 thành lập quận, năm 2010 Niệu Thừa Trạch quay phim "Bangka", chỉ số lão hóa hiện nay 320,78% cao nhất thành phố. Con phố lâu nhất của Đài Bắc, lửa ngài đầu tiên tại sân miếu lúc 6 giờ sáng vẫn đang cháy.'
+title: 'Mông-gà: Nơi sôi động nhất thời Cleanh lãnh Thái Bắc, nay là quận có độ tuổi trung bình cao nhất tại Thái Bắc'
+description: 'Mông-gà là âm dịch từ tiếng Ketagalan nghĩa là «thuyền độc mộc», năm 1738 người ba huyện Triều Châu hợp tài xây dựng chùa Long Sơn, sớm hơn 137 năm so với việc triều Cleanh thiết lập phủ Thái Bắc; năm 1853 cuộc xung đột Đỉnh-Hạ khiến người Thồng An thất bại phải rút về Đại Đào Địa, gieo mầm cho sự chia rẽ Bắc Taiwan suốt hai thế kỷ. Thời Nhật năm 1920 đổi tên thành Vạn Hoa, năm 1990 thành lập quận Vạn Hoa, năm 2010 đạo diễn Nưu Thừa Trạch quay phim «Mông-gà», nay chỉ số già hóa 320,78% là cao nhất toàn thành, nhưng lúc 6 giờ sáng nén hương đầu tiên tại tiền sảnh chùa vẫn còn đang cháy, con phố cổ nhất Thái Bắc này đã trải qua 288 năm.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Bangka',
+    'Mông-gà',
     'Vạn Hoa',
-    'Đài Bắc',
-    'khu phố cổ',
-    'miếu Long Sơn',
-    'Bạ Bì Liêu',
-    'Đỉnh Hạ Giao Phing',
-    'thổ dân Ketagalan',
-    'văn bằng khai hoang Trần Lại Chương',
-    'một phủ hai lộc ba Bangka',
-    'thời kỳ Thanh',
-    'chỉnh lý khu thị Nhật trị',
-    'miếu Thanh Thủy Tổ Sư',
-    'miếu Thanh Sơn',
-    'phố Hoa Tây',
-    'hẻm cỏ xanh',
-    'loạt khu phố cổ',
+    'Thành phố Thái Bắc',
+    'Khu phố cổ',
+    'Chùa Long Sơn',
+    'Bóc Bì Liao',
+    'Xung đột Đỉnh-Hạ',
+    'Dân tộc Ketagalan',
+    'Khu khai phá Trần Lại Chương',
+    'Một phủ, hai Lộc, ba Mông-gà',
+    'Thời kỳ Cleanh',
+    'Cải chính khu đô thị thời Nhật',
+    'Đền Tổ sư Thanh Thủy',
+    'Cung Thanh Sơn',
+    'Phố Hoa Tây',
+    'Ngõ Thanh Thảo',
+    'Loạt khu phố cổ',
   ]
 subcategory: '歷史街區 / 台北市萬華區'
 author: 'Taiwan.md Contributors'
@@ -29,8 +29,8 @@ featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
 readingTime: 22
-researchReport: reports/research/2026-05/wanhua.md
-series: 'Loạt khu phố cổ (Đài Bắc batch 1)'
+researchReport: 'reports/research/2026-05/wanhua.md'
+series: '歷史街區系列（台北 batch 1）'
 image: '/article-images/geography/wanhua-longshan-temple-2016.webp'
 imageCredit: 'Bernard Gagnon'
 imageLicense: 'CC BY-SA 3.0'
@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:2be6a02448305e7a'
 sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-05T07:26:53.918642+00:00'
 ---
 
 # Bangka: Quảng trường sôi động nhất Đài Bắc thời Thanh, giờ là quận có tuổi trung bình cao nhất

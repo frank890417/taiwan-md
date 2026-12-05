@@ -1,17 +1,17 @@
 ---
-title: 'Đường sắt xuyên đảo: Một tuyến đường nối liền hòn đảo vào năm 1908, và lưu lại tốc độ của thời kỳ thuộc địa'
-description: 'Vào năm 1887, Lưu Minh Truyền (Liu Mingchuan) đã trải tuyến đường sắt đầu tiên từ Đài Bắc về phía Bắc; đến năm 1908, tuyến xuyên đảo đã kết nối Cơ Long, Đài Trung và Đả Cẩu thành một trục chính. Nó vận chuyển gạo và đường cho đế quốc, đồng thời giúp một số nông dân tiếp cận thị trường hơn; tốc độ mà đường sắt mang lại chưa bao giờ được phân bổ công bằng cho tất cả mọi người.'
+title: 'Đường sắt Xuyên đảo: Năm 1908, một tuyến đường kết nối hòn đảo và để lại dấu ấn về tốc độ của thời kỳ thuộc địa'
+description: 'Tuyến đường sắt dài khoảng 28 km từ Đài Bắc đến Cơ Long hoàn thành vào năm 1891 chỉ là điểm khởi đầu của đoạn ngắn do Lưu Minh Truyền để lại; việc kết nối Cơ Long với Đả Cẩu thành trục chính Nam - Bắc là công trình quốc gia được chính quyền thuộc địa thúc đẩy thông qua trái phiếu và Bộ Đường sắt sau năm 1899. Năm 1908, toàn tuyến hoàn thành, rút ngắn thời gian di chuyển Nam - Bắc xuống còn khoảng 14 giờ, giúp gạo, đường và gỗ được vận chuyển đến cảng nhanh hơn; các nghiên cứu cũng chỉ ra rằng những thành phố kết nối với đường sắt có thu nhập từ đất canh tác tăng trung bình khoảng 60.000 Yên Nhật. Tuyến đường này đồng thời khuếch đại sự kiểm soát của đế quốc, cơ hội địa phương và sự khác biệt xã hội, khi tốc độ chưa bao giờ được phân bổ bình đẳng cho tất cả mọi người.'
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'Đường sắt xuyên đảo',
+    'Đường sắt Xuyên đảo',
     'Đường sắt Đài Loan',
     'Thời kỳ Nhật trị',
     'Cơ sở hạ tầng',
     'Tính hiện đại thuộc địa',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-14T14:50:01+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T07:21:28.963731+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ngày 20 tháng 4 năm 1908, tuyến đường sắt xuyên từ Cơ Long đến Đả Cẩu hoàn thành; ngày 24 tháng 10 cùng năm, Tổng đốc phủ Đài Loan đã tổ chức lễ thông tuyến tại Công viên Đài Trung. Một mặt, nó giúp gạo, đường và gỗ được vận chuyển nhanh hơn đến cảng; mặt khác, các thành phố kết nối với đường sắt đã chứng kiến sự tăng trưởng thu nhập nông nghiệp. Đây không chỉ là một câu chuyện hiện đại hóa đơn thuần, mà còn là một tuyến đường đồng thời khuếch đại sự kiểm soát của đế quốc, cơ hội địa phương và sự khác biệt xã hội.
@@ -66,34 +66,34 @@ Ngày 20 tháng 4 năm 1908, tuyến xuyên đảo hoàn thành toàn bộ. Ngà
 
 > 📝 **Ghi chú của người biên tập:** Lễ nghi chính thức để lại hình ảnh sự hoàn thành, nhưng miền núi lại lưu giữ thời gian thi công, động đất và sửa chữa; nếu chỉ nhìn ngày thông tuyến, khoảng thời gian chờ đợi dài nhất trong dự án sẽ bị cắt bỏ.
 
-## Một tuyến đường đã thay đổi khoảng cách như thế nào?
+## Một tuyến đường đã thay đổi khoảng cách như thế nào
 
-Trước khi có đường sắt xuyên đảo, sự di chuyển Bắc-Nam của Đài Loan bị giới hạn bởi đường bộ, sông ngòi và mùa màng. Sau khi đường sắt hoàn thành, hành trình từ Bắc xuống Nam mất khoảng 14 giờ. Tốc độ này đã định nghĩa lại "du lịch nội đảo" vào thời điểm đó, khiến tàu hỏa trở thành công cụ di chuyển chính giữa các khu vực. [^7]
+Trước khi có tuyến đường sắt dọc đảo, việc di chuyển giữa miền Bắc và miền Nam Đài Loan bị hạn chế bởi đường bộ, sông ngòi và mùa vụ. Sau khi đường sắt hoàn thành, hành trình từ Bắc xuống Nam mất khoảng 14 giờ. Tốc độ này vào thời điểm đó đã định nghĩa lại khái niệm "du lịch nội đảo", biến tàu hỏa trở thành phương tiện di chuyển chính giữa các khu vực. [^7]
 
-Sự thay đổi không chỉ là của du khách. Đường sắt vận chuyển gạo, đường, gỗ và khoáng sản từ nội địa ra cảng, sau đó kết nối với mạng lưới hàng hải của đế quốc Nhật Bản. Các nghiên cứu bằng tiếng Anh đã tổng hợp dữ liệu thống kê của Tổng đốc phủ Đài Loan cho thấy vị trí nhà ga và bố cục tuyến xuyên đảo chủ yếu phục vụ nhu cầu xuất khẩu nông sản đến cảng. [^6]
+Giao thông thay đổi không chỉ đối với hành khách. Đường sắt đã vận chuyển gạo, đường, gỗ và khoáng sản từ nội địa đến các cảng biển, rồi kết nối với mạng lưới hàng hải của Đế quốc Nhật Bản. Các nghiên cứu bằng tiếng Anh tổng hợp dữ liệu thống kê của Phủ Tổng đốc Đài Loan chỉ ra rằng, vị trí các nhà ga và cấu hình lộ trình của tuyến đường sắt dọc đảo chủ yếu phục vụ nhu cầu xuất khẩu nông sản về phía cảng biển. [^6]
 
-Thiết kế này cũng giải thích tại sao đường sắt nhanh chóng kết nối với các nhánh phụ của ngành đường sắt mía, lâm nghiệp và khai khoáng. Trên bản đồ quốc gia những năm 1930, ngoài tuyến chính quốc hữu, còn có các tuyến thương mại tư nhân, tuyến chuyên dụng doanh nghiệp và đường ray nhẹ được kéo bằng sức người hoặc động vật. Mật độ mạng lưới đường sắt phản ánh không chỉ sự nhộn nhịp du lịch, mà còn cách thức công nghiệp được kết nối với các nút vận tải. [^8]
+Thiết kế này cũng giải thích tại sao đường sắt nhanh chóng kết nối với các tuyến nhánh của ngành đường, lâm nghiệp và khoáng nghiệp. Trên bản đồ lưu trữ quốc gia những năm 1930, ngoài các tuyến chính quốc doanh, còn có các tuyến kinh doanh tư nhân, tuyến chuyên dụng của doanh nghiệp và các đường ray nhẹ do sức người hoặc sức súc vật kéo. Mật độ của mạng lưới đường sắt không đơn thuần phản ánh sự nhộn nhịp của du lịch, mà cho thấy cách thức các ngành công nghiệp được kết nối vào các nút thắt vận tải. [^8]
 
-### Ba mốc thời gian, nhìn thấy đường sắt trở thành mạng lưới
+### Ba mốc thời gian cho thấy đường sắt trở thành mạng lưới như thế nào
 
-| Thời gian      | Sự kiện xảy ra                                            | Con số này nói lên điều gì                                                                    |
-| -------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| 1908           | Tuyến xuyên đảo hoàn thành toàn bộ, Bắc-Nam khoảng 14 giờ | Khoảng cách Bắc-Nam lần đầu tiên được nén lại thành một lịch trình có thể quy hoạch [^2] [^7] |
-| 1922           | Tuyến bờ biển Trúc Nam đến Vương Điền mở hoàn toàn        | Hình thái của hai trục núi và biển được hình thành [^2]                                       |
-| Thập niên 1930 | Tuyến Vạn Tân chở hơn 3,64 triệu lượt khách mỗi năm       | Các tuyến nhánh tư nhân cũng trở thành giao thông hàng ngày của người dân thành phố [^2]      |
+| Thời gian      | Sự kiện diễn ra                                             | Con số này nói lên điều gì                                                                       |
+| -------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Năm 1908       | Hoàn thành toàn bộ tuyến dọc đảo, Bắc—Cao mất khoảng 14 giờ | Khoảng cách Nam—Bắc lần đầu tiên được nén lại thành một lịch trình có thể lập kế hoạch [^2] [^7] |
+| Năm 1922       | Khai thông toàn bộ tuyến ven biển từ Chu Nam đến Vương Điền | Hình thành cấu trúc hai tuyến chính chạy qua vùng núi và vùng biển ở phía Tây [^2]               |
+| Những năm 1930 | Tuyến Vạn Tân vận chuyển hơn 3,64 triệu lượt khách mỗi năm  | Các tuyến nhánh tư nhân cũng có thể trở thành giao thông thường nhật của đô thị [^2]             |
 
-Điều dễ bị bỏ qua nhất trong bảng này là năm 1922. Đường sắt xuyên đảo không ngừng phát triển sau khi hoàn thành vào năm 1908. Tuyến biển đã bổ sung các tuyến thay thế cho tuyến núi, biến đường sắt từ một trục chính Bắc-Nam thành một mạng lưới có thể phân luồng, kết nối vùng sản xuất và cảng. [^2]
+Trong bảng này, mốc thời gian dễ bị bỏ qua nhất là năm 1922. Tuyến dọc đảo không ngừng phát triển sau khi thông xe vào năm 1908. Tuyến ven biển đã bổ sung lộ trình thay thế cho tuyến xuyên núi, biến đường sắt từ một trục chính Nam—Bắc thành một mạng lưới có thể phân luồng, kết nối vùng nguyên liệu và các cảng biển. [^2]
 
-Điều đáng chú ý khác là trong những năm 1930, đường sắt không chỉ phục vụ khách đi xa. Tuyến Vạn Tân từ Vạn Hoa đến Tân Điếm, mặc dù chỉ dài 10,4 km, nhưng vào năm 1930 đã vận chuyển hơn 3,64 triệu lượt khách. Con số này đưa "đường sắt" trở lại thành phương tiện giao thông mà cư dân thành phố sử dụng hàng ngày. [^2]
+Một điều cũng đáng chú ý là vào những năm 1930, đường sắt không chỉ phục vụ hành khách đi đường dài. Tuyến Vạn Tân chạy từ Vạn Hoa đến Tân Điếm, dù chỉ dài 10,4 km, nhưng vào năm 1930 đã vận chuyển hơn 3,64 triệu lượt khách. Con số này đưa "đường sắt" từ một công trình quốc gia trở lại thành phương tiện giao thông mà cư dân đô thị sử dụng hàng ngày. [^2]
 
-![Bản đồ tuyến đường sắt Đài Loan năm 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Hình: Bản đồ do Tổng cục Đường sắt Đài Loan xuất bản năm 1950; Miền công cộng, cung cấp bởi Wikimedia Commons._
+![Bản đồ đường sắt Đài Loan năm 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
+_Hình: Bản đồ lộ trình do Cục Đường sắt Đài Loan xuất bản năm 1950; Public domain, cung cấp bởi Wikimedia Commons._
 
-Bản đồ năm 1950 này phơi bày một bước ngoặt khác trên giấy: tuyến xuyên đảo không chỉ là thành quả của chính quyền thuộc địa, mà còn được Tổng cục Đường sắt Đài Loan sau chiến tranh tổ chức lại thành một hình dung không gian vận tải công cộng. Bản đồ không xóa bỏ thiệt hại do chiến tranh để lại, cũng không nói rõ mỗi nơi nhận được bao nhiêu lợi ích. Nó chỉ vẽ ra "những nơi nào được kết nối với nhau". [^12]
+Bản đồ năm 1950 này phơi bày một bước ngoặt khác trên mặt giấy: Tuyến dọc đảo không còn chỉ là thành quả công trình của chính quyền thực dân, mà đã được Cục Đường sắt Đài Loan thời hậu chiến tái cấu trúc thành một hình dung về không gian vận tải công cộng. Bản đồ không xóa đi những hư hại do chiến tranh để lại, cũng không giải thích mỗi địa phương nhận được bao nhiêu lợi ích. Nó chỉ trước tiên vẽ ra "những nơi nào đã được kết nối với nhau". [^12]
 
-Tuy nhiên, xuất khẩu không có nghĩa là địa phương hoàn toàn không có thu nhập. Nghiên cứu lịch sử kinh tế của Trường Kinh tế Luân Đôn (LSE) đã so sánh dữ liệu thống kê từ năm 1905 đến 1918 giữa các thành phố được kết nối với đường sắt và các thành phố chưa được kết nối, phát hiện rằng thu nhập đất tưới tiêu ở các thành phố kết nối với đường sắt tăng trung bình khoảng 60.000 Yên Nhật. Đường sắt đã giảm chi phí vận chuyển, mở rộng thị trường, và cũng tạo động lực cho một số nông dân đầu tư vào thủy lợi và cải tiến cây trồng. [^6]
+Tuy nhiên, định hướng xuất khẩu không đồng nghĩa với việc các địa phương hoàn toàn không có thu nhập. Nghiên cứu lịch sử kinh tế của LSE (Trường Kinh tế Luân Đôn) đã so sánh dữ liệu thống kê từ năm 1905 đến 1918 giữa các thành phố có đường sắt và chưa có đường sắt, phát hiện ra rằng tại những thành phố được kết nối với đường sắt, thu nhập từ đất canh tác trung bình tăng khoảng 60.000 Yên Nhật. Đường sắt giúp giảm chi phí vận tải, mở rộng thị trường, đồng thời tạo động lực cho một bộ phận nông dân đầu tư vào thủy lợi và cải tiến cây trồng. [^6]
 
-Nghiên cứu cũng nhắc nhở rằng lợi ích không đồng đều. Các thành phố có mật độ dân số tăng cao lại có thể thấy thu nhập đất tưới tiêu giảm. Sự cạnh tranh về đất đai và đô thị hóa đã phân bổ lại những lợi ích mà đường sắt mang lại. Vì vậy, tuyến xuyên đảo không phải là một tuyến "mọi người cùng hưởng lợi", mà là một tuyến khuếch đại sự khác biệt nhanh hơn. [^6]
+Nghiên cứu cũng cảnh báo rằng lợi ích không được phân bổ đồng đều. Tại các thành phố có mật độ dân số tăng cao, thu nhập từ đất canh tác thậm chí có thể giảm xuống. Sự cạnh tranh đất đai và quá trình đô thị hóa đã tái phân phối những lợi ích mà đường sắt mang lại. Do đó, tuyến dọc đảo không phải là một con đường mà "mọi người đều được hưởng lợi", mà là một con đường khiến sự khác biệt giữa các vùng miền càng trở nên rõ rệt hơn. [^6]
 
 ![Ga Thắng Hưng](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
 _Hình: Ga Thắng Hưng; Nils Öberg, CC BY-SA 3.0, cung cấp bởi Wikimedia Commons._

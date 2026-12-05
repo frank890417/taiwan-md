@@ -1,19 +1,19 @@
 ---
 title: 'justfont và sự phát triển phông chữ Đài Loan: Dùng tên một loại trà Đài Loan để đưa những người làm chữ ra ánh sáng'
-description: 'Sáng ngày 8 tháng 9 năm 2015, bộ phông chữ mang tên một loại trà Đài Loan là "Kim Huyên" đã chính thức ra mắt trên nền tảng flyingV, vượt mốc 1,5 triệu Đài Tân tệ chỉ trong 76 phút, cuối cùng thu hút 7.667 người tham gia với tổng số vốn huy động được là 25,93 triệu NT$. Người dân đọc những con chữ này mỗi ngày, nhưng thị trường từng nhỏ đến mức không thể nuôi sống bất kỳ công ty thiết kế phông chữ nào. Từ kiểu chữ Ming của Changhae, những con chữ chì trên đường Thái Nguyên, cho đến Lâm Hà với xuất thân từ họa sĩ vẽ tượng Phật, đây là câu chuyện về cách Đài Loan đưa những người làm nghề tạo chữ ra ánh sáng.'
+description: 'Một bộ phông chữ tiếng Trung phồn thể gồm 14.524 ký tự, trong khi một chuyên gia thiết kế phông chữ kỳ cựu trung bình mỗi ngày chỉ có thể vẽ được 3,8 chữ. Sáng ngày 8 tháng 9 năm 2015, dự án Jin Xuan (Kim Huyên) mang tên loại trà Đài Loan vẫn còn đang dang dở đã lên sóng trên flyingV, vượt mốc 1,5 triệu Đài tệ chỉ trong 76 phút, cuối cùng thu hút 7.667 người tham gia với tổng số tiền gây quỹ là NT$25,93 triệu. Từ sự thành lập của DynaComware vào năm 1987, đến các tiệm in ấn tại Guanghua, những con chữ chì trên đường Taiyuan, từ Lâm Hà (Lin Xia) xuất thân từ vẽ tượng Phật, cho đến phông chữ mã nguồn mở Fen Yuan (Phấn Viên) và Lan Yang Ming Ti (Lan Dương Minh Thể) được chuyển đổi từ khắc bản gỗ; một ngành công nghiệp được cả Đài Loan đọc mỗi ngày đã từng suy tàn rồi hồi sinh như thế nào.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
     'phông chữ',
     'justfont',
-    'Kim Huyên',
+    'Jin Xuan',
     'Source Han Sans',
-    'Changhae',
+    'DynaComware',
     'Moon Design',
-    'Lanyang Ming',
+    'Lan Yang Ming Ti',
     'thiết kế',
-    'nguồn mở',
+    'mã nguồn mở',
     'gọi vốn cộng đồng',
   ]
 subcategory: '設計與工藝'
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-18T03:23:58.390105+00:00'
+translatedAt: '2026-12-05T06:36:57.916349+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Sáng ngày 8 tháng 9 năm 2015, phông chữ Kim Xuyên (JinXuan) của justfont đã chính thức lên sàn gọi vốn trên flyingV. Chỉ trong vòng 76 phút, dự án đã vượt ngưỡng NT$1,5 triệu, và cuối cùng thu hút được 7.667 người tham gia với tổng số tiền là NT$25,93 triệu. Bài viết này bắt đầu từ sự thành lập của HuaKang vào năm 1987 để nhìn lại quá trình sụp đổ của một ngành công nghiệp vốn được cả Đài Loan đọc mỗi ngày, và cách mà một thế hệ độc giả đã được hình thành; đồng thời cũng kể về những người làm nghề chữ: Lâm Hà (Lin Xia) xuất thân từ vẽ tượng Phật, Trương Giới Quán (Zhang Jieguan) người đã đúc chữ chì suốt nửa thế kỷ trên đường Thái Nguyên, Vương Thủy Hà (Wang Shuihe) gia nhập nghề vẽ biển hiệu từ năm 14 tuổi, cũng như sự phát triển của các phông chữ mã nguồn mở, Lan Dương Minh Thể (Lanyang Ming) và hệ sinh thái nhà thiết kế độc lập sau sự xuất hiện của Kim Xuyên.

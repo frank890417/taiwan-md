@@ -1,18 +1,18 @@
 ---
-title: 'Tranh cãi về dùng thuốc cho động vật ở Đài Loan'
-description: 'Ngày 1 tháng 7 năm 2026, một quy định mới gọi là "Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế" sẽ có hiệu lực. Trong 701 loại thuốc nhân dùng mà chính phủ công bố, chỉ 144 loại hoàn thành đăng ký, khí y tế khẩn cấp không có loại nào được đăng ký, hơn 100.000 người nuôi thú cưng ký đơn yêu cầu hoãn lại. Đây là một câu chuyện bắt đầu từ năm 2012 mà cho đến hôm nay vẫn chưa đóng, là khe hở giữa đảo này—nơi coi thú cưng như thành viên gia đình—nhưng coi thuốc cho thú cưng như một hàng hóa thương mại.'
+title: 'Tranh cãi về việc sử dụng thuốc cho động vật tại Đài Loan'
+description: 'Chính phủ đã công bố 701 loại thuốc dùng cho người có thể sử dụng cho chó mèo, nhưng tính đến tháng 4 năm 2026 chỉ có khoảng 144 loại hoàn tất đăng ký; trong đó ba loại là oxy y tế, carbon dioxide và nitơ vẫn chưa được ghi nhận. "Biện pháp quản lý việc sử dụng thuốc dùng cho người đối với chó, mèo và động vật không phải động vật kinh tế" dự kiến sẽ có hiệu lực vào ngày 1 tháng 7 năm 2026. Vào ngày 9 tháng 4, hơn 100.000 chủ nuôi đã ký tên kiến nghị yêu cầu tạm hoãn; ngay ngày hôm sau, Bộ Nông nghiệp đã triệu tập các cuộc thảo luận liên bộ ngành và cam kết sẽ không dễ dàng áp dụng nếu thực tiễn lâm sàng vẫn gặp nhiều trở ngại. Khe hở pháp lý này đã kéo dài từ Luật Dược năm 1970, một vụ án thuốc giả cho động vật năm 2012, đến Điều 4 của Luật Bảo vệ Động vật năm 2015 và kéo dài cho tới tận ngày nay.'
 date: 2026-04-10
 category: 'Society'
 tags:
   [
-    'thuốc cho động vật',
-    'bác sĩ thú y',
-    'luật dược',
-    'luật bảo vệ động vật',
+    'thuốc dùng cho động vật',
+    'thú y',
+    'Luật Dược',
+    'Luật Bảo vệ Động vật',
     'thú cưng',
-    'dùng thuốc nhân cho động vật',
+    'dùng thuốc người cho thú',
     'hệ thống y tế',
-    'Cục kiểm dịch',
+    'Cục Phòng chống và Kiểm tra Thực phẩm và Dược phẩm',
   ]
 subcategory: '動物與倫理'
 author: 'Taiwan.md'
@@ -23,358 +23,358 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣動物用藥爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:670bf6306d125685'
 sourceBodyHash: 'sha256:58df60a34bbdc3ea'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-05T06:54:37.035125+00:00'
 ---
 
-> **30 giây tóm tắt:** Ngày 1 tháng 7 năm 2026, một quy định mới gọi "Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế" sẽ có hiệu lực. Trong 701 loại thuốc nhân dùng mà chính phủ công bố, chỉ có khoảng 144 loại hoàn thành đăng ký thành "thuốc bảo vệ động vật", khí y tế khẩn cấp (khí oxy, khí dioxide carbon, khí nitơ) ba loại hoàn toàn không có. Vào ngày 9 tháng 4, hơn 100.000 người nuôi thú cưng ký đơn yêu cầu hoãn lại trên nền tảng tham gia chính sách công cộng, ngày 10 tháng 4 Bộ Nông nghiệp triệu tập cuộc họp đa bộ, cam kết "nếu thực tế lâm sàng vẫn gặp khó, sẽ không vội vàng triển khai". Đây không phải một vấn đề mới của năm 2026, mà là một khe hở bắt đầu từ vụ thuốc giả cho động vật năm 2012, bị mở ra một cách bất ngờ bởi một nữ đại biểu vào năm 2022, và cho đến nay vẫn chưa đóng. Đài Loan hiện có 3 triệu con chó mèo được xem như là thành viên gia đình, nhưng lại có một khuôn khổ pháp luật cơ bản giả định chúng là động vật sinh kế. Bài viết này có năm tiếng nói đang nói chuyện, tác giả không giúp bạn tổng hợp.
+> **Tóm tắt trong 30 giây:** Vào ngày 1 tháng 7 năm 2026, một quy định mới mang tên 《Biện pháp quản lý việc sử dụng dược phẩm dành cho người đối với chó, mèo và động vật phi kinh tế》 sẽ chính thức có hiệu lực. Trong số 701 loại dược phẩm dành cho người được Chính phủ công bố, chỉ có 144 loại hoàn tất đăng ký dưới danh mục "thuốc dùng cho bảo vệ động vật"; đặc biệt, ba loại khí y tế thường dùng trong cấp cứu là oxy, CO2 và nitơ đều có con số bằng không. Ngày 9 tháng 4, hơn 100.000 chủ nuôi đã ký tên trên Nền tảng tham gia chính sách công yêu cầu tạm hoãn; ngày 10 tháng 4, Bộ Nông nghiệp đã triệu tập một cuộc thảo luận liên bộ ngành và cam kết rằng "nếu thực tế lâm sàng vẫn gặp trở ngại khó thực hiện, sẽ không mạo hiểm áp dụng một cách dễ dàng". Đây không phải là vấn đề mới của năm 2026, mà là một chiếc hộp mở ra từ vụ án thuốc giả dành cho động vật năm 2012, vô tình bị lập pháp viên Cao Gia Du (Ko Chia-yu) mở ra vào năm 2022 và đến nay vẫn chưa thể đóng lại. Đài Loan hiện có 3 triệu chú chó mèo được coi là thành viên trong gia đình, nhưng lại đang tồn tại một khung pháp lý về cơ bản mặc định chúng là động vật kinh tế. Bài viết này bao gồm tiếng nói của năm bên khác nhau, và tác giả sẽ không tổng hợp thay cho bạn.
 
-> **✦ Giải thích về định dạng bài viết:** Bài này dùng "truyện chính + tấm ghép quan điểm được đặt tên". Đường chính là trục thời gian, tấm ghép là năm vectơ cơ sở từ bác sĩ thú y, hiệp hội dược sĩ, đại biểu, Cục kiểm dịch, người nuôi thú cưng. Năm quan điểm này không bác bỏ lẫn nhau, không xác nhận lẫn nhau, chỉ xếp song song. Bạn sẽ không đọc được "cả hai bên đều có lý" ở phần kết, cũng sẽ không đọc được kết luận tổng hợp của tác giả. Đây là lần đầu tiên Taiwan.md thử nâng cấp quan điểm đa chiều từ callout thành khối có tên riêng—từ SSOT có thái độ, bước nhỏ hướng tới bình chứa những sự thật đa chiều.
+> **✦ Thuyết minh thử nghiệm định dạng bài viết:** Bài viết này áp dụng cấu trúc "Tự sự chính + Bảng góc nhìn định danh". Tuyến tự sự chính là trục thời gian, còn bảng góc nhìn bao gồm năm vectơ cơ bản: bác sĩ thú y, hiệp hội dược sĩ, lập pháp viên, Cục Phòng chống và Kiểm tra Nông nghiệp, và chủ nuôi. Năm góc nhìn này không phủ nhận hay xác thực lẫn nhau mà chỉ được đặt cạnh nhau. Bạn sẽ không đọc được một sự cân bằng giả tạo kiểu "cả hai bên đều có lý" ở phần kết, cũng không thấy kết luận tổng hợp của tác giả. Đây là lần đầu tiên Taiwan.md thử nghiệm việc nâng cấp các quan điểm đa chiều từ dạng callout lên thành các khối nội dung định danh — một bước tiến nhỏ từ việc đưa ra một SSOT (nguồn sự thật duy nhất) có thái độ hướng tới một "vật chứa" của những sự thật đa chiều.
 
 ---
 
-Sáng ngày 10 tháng 4 năm 2026, Cục kiểm dịch động vật và thực vật thuộc Bộ Nông nghiệp họp trong một phòng họp với Cục Quản lý dược phẩm Thực phẩm thuộc Bộ Y tế Phúc lợi, Hội đồng Hiệp hội Bác sĩ Thú y Toàn quốc Trung Hoa Dân Quốc, Hội đồng Hiệp hội Dược sĩ Toàn quốc Trung Hoa Dân Quốc[^1].
+Sáng ngày 10 tháng 4 năm 2026, Cục Phòng chống và Kiểm tra Nông nghiệp thuộc Bộ Nông nghiệp đã triệu tập Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi, Hiệp hội Thú y Toàn quốc và Hiệp hội Dược sĩ Toàn quốc[^1] tại một phòng họp.
 
-Người chủ trì cuộc họp là Giám đốc Cục, nhưng hai từ thực sự là trọng tâm trong phòng họp đó: "thuốc nhân dùng" và "thuốc bảo vệ động vật".
+Người chủ trì cuộc họp là Cục trưởng, nhưng nhân vật chính thực sự trong căn phòng đó là hai cụm từ: "dược phẩm dành cho người" và "thuốc dùng cho bảo vệ động vật".
 
-Một ngày trước—ngày 9 tháng 4—hơn 100.000 người nuôi thú cưng đã ký đơn yêu cầu trên nền tảng tham gia chính sách công cộng, yêu cầu chính phủ hoãn lại một quy định gọi là "Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế"[^2]. Quy định này được Cục kiểm dịch động vật và Cục dược phẩm phát hành chung ngày 26 tháng 2 năm 2024, dự kiến có hiệu lực vào ngày 1 tháng 7 năm 2026—giữa hai thời điểm này có hai năm bốn tháng, là khoảng thời gian để các công ty thuốc đăng ký lại các loại thuốc.
+Ngày hôm trước — ngày 9 tháng 4 — hơn 100.000 chủ nuôi đã ký tên trên Nền tảng tham gia chính sách công yêu cầu Chính phủ tạm hoãn một quy định mới mang tên 《Biện pháp quản lý việc sử dụng dược phẩm dành cho người đối với chó, mèo và động vật phi kinh tế》[^2]. Biện pháp này đã được Cục Phòng chống và Kiểm tra Nông nghiệp thuộc Bộ Nông nghiệp cùng Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi đồng ban hành vào ngày 26 tháng 2 năm 2024, dự kiến chính thức có hiệu lực vào ngày 1 tháng 7 năm 2026 — khoảng thời gian hai năm bốn tháng ở giữa là giai đoạn đệm để các nhà sản xuất dược phẩm đăng ký lại thuốc.
 
-Hai năm đã trôi qua. Trong 701 loại thuốc nhân dùng được công bố, chỉ hoàn thành đăng ký thành "thuốc bảo vệ động vật" khoảng 144 loại[^3]. Khí oxy y tế, khí dioxide carbon, khí nitơ ba loại hay dùng trong khẩn cấp hoàn toàn không được đăng ký.
+Hai năm đã trôi qua. Trong số 701 loại dược phẩm dành cho người được công bố, chỉ có khoảng 144 loại hoàn tất đăng ký dưới danh mục "thuốc dùng cho bảo vệ động vật"[^3]. Ba loại khí y tế thường dùng trong cấp cứu là oxy, CO2 và nitơ đều có con số bằng không.
 
-Một bác sĩ thú y để lại trên mạng xã hội một dòng chữ mà nhiều người nuôi thú cưng chia sẻ lại: "Tôi biết rằng lý thuyết thì người nuôi có thể chạy sang phòng khám dược 24 giờ đêm mua khí oxy. Vấn đề là, trong vòng 30 phút đi xe từ nhà bạn, có phòng khám dược 24 giờ bán khí y tế không?"
+Một bác sĩ thú y đã để lại một dòng trạng thái trên mạng xã hội khiến nhiều chủ nuôi phải chia sẻ lại: "Tôi biết về lý thuyết, chủ nuôi có thể chạy đến hiệu thuốc 24 giờ vào giữa đêm để mua oxy. Vấn đề là, trong vòng 30 phút lái xe từ nhà bạn, liệu có hiệu thuốc cung cấp khí y tế nào mở cửa 24 giờ không?"
 
-Câu hỏi này không có câu trả lời tốt. Câu trả lời tồi tệ của nó, là mười năm qua Đài Loan vẫn nói "tháng tới xử lý", "năm tới sửa" những tháng tới và năm tới đó.
+Câu hỏi này không có câu trả lời thỏa đáng. Câu trả lời tồi tệ nhất chính là những cái "tháng sau sẽ xử lý" hay "sang năm sẽ sửa" mà Đài Loan đã luôn nói trong suốt mười năm qua.
 
-Đây không phải vấn đề mới của năm 2026. Đây là một khe hở bắt đầu từ vụ thuốc giả cho động vật năm 2012, được một nữ đại biểu mở ra một cách bất ngờ vào năm 2022, và cho tới hôm nay vẫn chưa đóng.
+Đây không phải là một vấn đề mới của năm 2026. Đây là một chiếc hộp bắt đầu từ vụ án thuốc giả dành cho động vật năm 2012, vô tình được một lập pháp viên mở ra vào năm 2022, và đến tận hôm nay vẫn chưa thể đóng lại.
 
-Hôm nay nước này có 3 triệu con chó mèo được xem như là thành viên gia đình, và một khuôn khổ pháp luật cơ bản giả định những con vật này là động vật sinh kế[^4]. Khe hở giữa hai điều này, chính là không gian bài viết này muốn bước vào.
+Hiện tại, hòn đảo này có 3 triệu chú chó mèo được coi là thành viên trong gia đình, nhưng lại đang tồn tại một khung pháp lý về cơ bản mặc định những chú chó mèo này là động vật kinh tế[^4]. Khoảng trống giữa hai thực thể đó chính là không gian mà bài viết này muốn đi sâu vào.
 
-Về khe hở này, ít nhất có năm tiếng nói đang nói chuyện. Chúng nhìn thấy không phải một vấn đề giống nhau.
+Về khoảng trống này, có ít nhất năm tiếng nói đang lên tiếng. Những gì họ nhìn thấy không phải là cùng một vấn đề.
 
-## Một luật dược, hai thời đại
+## Một đạo Luật Dược phẩm, hai thời đại
 
-《Luật dược》được xây dựng năm 1970, lần đầu tiên sửa đổi lớn vào năm 1979[^5]. Thời đó ở Đài Loan, từ "thú cưng" gần như không tồn tại trong từ vựng pháp lý. Chó là để canh nhà, mèo là để bắt chuột. "Thuốc cho động vật" chỉ thuốc cho lợn bò gà vịt ngỗng, tức thuốc cho động vật sinh kế.
+《Luật Dược phẩm》 được ban hành vào năm 1970 và lần đầu tiên được sửa đổi lớn vào năm 1979[^5]. Ở Đài Loan thời kỳ đó, thuật ngữ "thú cưng" hầu như không tồn tại trong từ vựng pháp lý. Chó là để trông nhà, mèo là để bắt chuột. "Thuốc dùng cho động vật" khi ấy chỉ dùng để chỉ các loại thuốc dành cho lợn, bò, gà, vịt, ngỗng, hay nói cách khác là thuốc dùng cho động vật kinh tế.
 
-Vì vậy Điều 50 của 《Luật dược》quy định, những loại thuốc theo đơn không thể bán cho những người "không có giấy phép bán thuốc" hoặc "không được bộ y tế chấp thuận", không bao gồm phòng khám thú y. Điều 33 tiếp tục quy định, những người bán thuốc của công ty thuốc chỉ có thể bán thuốc cho tiệm thuốc, bệnh viện, phòng khám, trạm y tế.
+Do đó, Điều 50 của 《Luật Dược phẩm》 quy định rằng đối tượng bán thuốc kê đơn chỉ giới hạn ở "người có giấy phép kinh doanh dược phẩm" hoặc "người được cơ quan quản lý y tế phê duyệt", không bao gồm bệnh viện thú y. Điều 33 quy định chi tiết hơn rằng nhân viên kinh doanh dược phẩm của các công ty thuốc chỉ được phép chào bán sản phẩm tại các nhà thuốc, bệnh viện, phòng khám và trạm y tế.
 
-Phòng khám thú y không phải bệnh viện. Từ góc độ luật pháp những năm 1970 này, nó không phải.
+Bệnh viện thú y không phải là bệnh viện. Xét từ góc độ của đạo luật từ những năm 1970 này, câu trả lời là không.
 
-Thời gian tới năm 2015, Điều 4 của 《Luật bảo vệ động vật》được sửa đổi, thêm một điều khoản then chốt: khi động vật cần thuốc để điều trị bệnh mà lại thiếu, có thể do bộ chủ quản trung ương công bố cho phép dùng thuốc nhân dùng[^6].
+Thời gian trôi đến năm 2015, Điều 4 của 《Luật Bảo vệ Động vật》 được sửa đổi, bổ sung thêm một điều khoản then chốt: Trong trường hợp động vật thiếu thuốc cần thiết để điều trị bệnh, cơ quan quản lý trung ương có thể công bố cho phép sử dụng thuốc dùng cho người[^6].
 
-Vấn đề là: điều khoản này và Điều 50 của 《Luật dược》là xung đột với nhau. Luật bảo vệ động vật nói "được phép dùng", luật dược nói "mua không được". Một điều khoản của 2015 và một khuôn khổ những năm 1970 được buộc trong cùng một hệ thống pháp luật, không hiểu nhau.
+Vấn đề nằm ở chỗ: Điều khoản này xung đột với Điều 50 của 《Luật Dược phẩm》. Luật Bảo vệ Động vật nói "có thể dùng", nhưng Luật Dược phẩm lại nói "không thể mua". Một điều khoản từ năm 2015 và một cấu trúc pháp lý từ những năm 1970 bị trói buộc trong cùng một hệ thống pháp luật, nhưng chúng lại không hề "nhận ra" nhau.
 
-Mười năm qua, khe hở này chính là dây thép mà mọi phòng khám thú y ở Đài Loan đi qua mỗi ngày.
+Trong suốt mười năm qua, kẽ hở này chính là sợi dây thừng mà tất cả các bệnh viện thú y tại Đài Loan đang phải bước đi trên đó mỗi ngày.
 
-## 2012, một công ty thuốc và kinh doanh thuốc giả
+## 2012, phi vụ kinh doanh thuốc giả của một thương nhân dược phẩm
 
-Khe hở không bắt đầu từ 2015. Nó đã đi vào hành động từ năm 2012.
+Những kẽ hở này không phải mới bắt đầu từ năm 2015. Chúng đã tồn tại và được lợi dụng để gây án từ năm 2012.
 
-Năm đó, truyền thông tiết lộ một công ty thuốc tự sản xuất thuốc giả cho động vật, bán cho hàng trăm phòng khám thú y trên khắp Đài Loan[^7]. Cục kiểm dịch động vật (tiền thân của Cục kiểm dịch ngày nay) và Cục dược phẩm Bộ Y tế Phúc lợi cùng can thiệp điều tra. Sự kiện này lần đầu tiên mở ra cho công chúng thấy "thuốc để thú y dùng thực sự là cái gì".
+Năm đó, truyền thông đã phanh phui việc một thương nhân dược phẩm tự sản xuất thuốc giả dùng cho động vật và bán cho hàng trăm bệnh viện thú y trên khắp Đài Loan[^7]. Cục Phòng chống và Kiểm tra Nông nghiệp (tiền thân của Cục Phòng chống và Kiểm tra) cùng Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi đã đồng thời vào cuộc điều tra. Sự việc này lần đầu tiên đưa vấn đề "việc sử dụng thuốc trong thú y thực sự diễn ra như thế nào" ra ánh sáng trước công chúng.
 
-Một sự thật làm ngành xấu hổ bắt đầu lộ rõ: tủ thuốc của bác sĩ thú y, tràn ngập "thuốc nhân dùng" và "thuốc nước ngoài". Một loại thuốc tim chó tên Pimobendan từ Đức, khoảng thời gian từ khi ra đời tới khi nhập khẩu hợp pháp vào Đài Loan vượt quá mười năm, trong mười năm đó, tất cả những con chó tim bệnh ở Đài Loan dùng là thuốc nước ngoài[^8].
+Một sự thật khiến giới chuyên môn phải ngượng ngùng đã lộ diện: Trong tủ thuốc của các bác sĩ thú y tràn ngập "thuốc dùng cho người" và "thuốc xách tay". Một loại thuốc điều trị bệnh tim của Đức có tên Pimobendan đã có một khoảng trống kéo dài hơn mười năm từ khi ra đời cho đến khi được nhập khẩu hợp pháp vào Đài Loan; trong suốt mười năm đó, tất cả các chú chó bị bệnh tim trên toàn Đài Loan đều phải dùng thuốc xách tay[^8].
 
-Đây không phải hành vi vi phạm pháp luật của một số bác sĩ thú y. Đây là nhận thức mặc định âm thầm của toàn bộ ngành.
+Đây không phải là hành vi vi phạm pháp luật của một vài bác sĩ thú y cá biệt. Đây là một sự ngầm hiểu giữa các bên trong toàn bộ ngành công nghiệp này.
 
-> **Quan điểm │ Bác sĩ thú y Trần Lăng: Thuốc chính là thuốc**
+> **Góc nhìn │ Bác sĩ thú y Trần Lăng (Chen Ling): Thuốc cũng chỉ là thuốc mà thôi**
 >
-> Trần Lăng là viện trưởng Bệnh viện thú y chuyên khoa Nguyên Dã, đồng thời là tác giả cuốn sách 《Chúng ta đều cần sống tốt: Hiện trường thú y không ai biết》, cũng là một trong những thành viên sáng lập "Hiệp hội Bác sĩ thú y Đài Loan đang chuẩn bị thành lập". Khi cô viết bài 《Những quy định gây khó dễ, tranh cãi về dùng thuốc cho động vật bị bỏ bê: quan sát từ một bác sĩ thú y hành nghề》trên 《Bàn luận nhân dân》, cô đứng ở một vị trí kép: cô là bác sĩ thú y lâm sàng hàng ngày mở đơn thuốc, cũng là người quan tâm lâu năm tới quyền lợi lao động của bác sĩ thú y[^9]. Tủ thuốc của cô, chỉ có ba loại kháng sinh hợp pháp cho chó mèo ở Đài Loan: cephalexin, Baytril, cefovecin. Tất cả những loại kháng sinh khác mà thế giới hay dùng, ở Đài Loan chỉ được đăng ký ở dạng dùng cho lợn bò gà vịt—với con mèo nặng ba ký, đó là một quả bom liều lượng.
+> Trần Lăng là Viện trưởng Bệnh viện Chuyên khoa Động vật Hoang dã, đồng thời là tác giả cuốn sách 《Chúng ta đều phải ổn nhé: Hiện trường thú y không ai biết》, và cũng là một trong những thành viên sáng lập "Ban chuẩn bị Công đoàn Bác sĩ Thú y" tại Đài Loan. Khi viết bài 〈Những quy định gây trở ngại, tranh cãi về thuốc dùng cho động vật bị ngó lơ: Quan sát hành nghề của một bác sĩ thú y〉 trên chuyên mục 《Minh Nhân Đường》, bà đứng ở một vị thế kép: vừa là bác sĩ lâm sàng trực tiếp thăm khám và kê đơn mỗi ngày, vừa là nhà hoạt động lâu năm quan tâm đến quyền lợi lao động của bác sĩ thú y[^9]. Trong tủ thuốc của bà, loại kháng sinh hợp pháp dành cho chó mèo trên toàn Đài Loan chỉ có ba loại: cephalexin, Baytril và cefovecin. Những loại kháng sinh phổ biến khác trên thế giới thì tại Đài Loan chỉ được đăng ký dưới dạng chế phẩm dành cho lợn, bò, gà, vịt — đối với một chú mèo nặng ba kg, đó chẳng khác nào một "quả bom liều lượng".
 >
-> Về chuyện này, Trần Lăng viết một câu sau đó được truyền tay nhiều lần trong giới thú y:
+> Về vấn đề này, Trần Lăng đã viết một câu mà sau đó được truyền tai nhau rất nhiều lần trong giới thú y:
 >
-> **"Thuốc chỉ là thuốc thôi."**
+> **"Thuốc cũng chỉ là thuốc mà thôi."**
 >
-> Ý cô là: sinh học không biết sự phân loại thuốc nhân dùng hay thuốc động vật, chỉ có pháp luật biết.
+> Ý của bà là: Sinh học không phân biệt giữa thuốc người và thuốc thú y, chỉ có pháp luật mới phân biệt.
 >
-> Trần Lăng trong bài viết nhắc tới hai loại thuốc. Một loại là Pimobendan, thuốc tim chó do Đức sản xuất, khoảng thời gian từ khi ra đời tới khi nhập khẩu hợp pháp vào Đài Loan vượt quá mười năm, mười năm đó tất cả chó tim bệnh ở Đài Loan dùng đều là hàng nước ngoài. Loại khác là Palladia (Toceranib), thuốc điều trị khối u mô mỡ chó được FDA Mỹ phê duyệt, Đài Loan không có giấy phép thuốc, dùng thì là vi phạm pháp luật. Sử dụng thuốc nước ngoài chưa được phê duyệt, theo 《Luật quản lý thuốc động vật》có thể bị phạt tới 7 năm tù.
+> Trong bài viết, Trần Lăng có đề cập đến hai loại thuốc. Một là Pimobendan, thuốc điều trị bệnh tim cho chó sản xuất tại Đức, với khoảng trống kéo dài hơn mười năm từ khi ra đời đến khi được nhập khẩu hợp pháp vào Đài Loan; trong mười năm đó, các chú chó bị bệnh tim trên toàn Đài Loan đều dùng thuốc xách tay. Loại thứ hai là Palladia (Toceranib), một loại thuốc đích điều trị u tế bào béo cho chó đã được FDA Hoa Kỳ phê duyệt, nhưng tại Đài Loan không có giấy phép lưu hành thuốc, nên nếu sử dụng sẽ là vi phạm pháp luật. Việc sử dụng thuốc xách tay chưa qua phê duyệt có thể bị phạt tù lên đến 7 năm theo 《Luật Quản lý Thuốc dùng cho Động vật》.
 >
-> Trần Lăng cho rằng bác sĩ thú y đã học năm năm về dược lý học và dùng thuốc lâm sàng, nhưng đào tạo này gần như không được tính toán trước pháp luật, vì phòng khám thú y không phải "cơ sở chăm sóc y tế", bác sĩ thú y không thể trực tiếp mua thuốc theo đơn nhân dùng từ công ty thuốc. Cô viết ra một câu khác được truyền tay nhiều lần:
+> Trần Lăng cho rằng các bác sĩ thú y đã được đào tạo năm năm về dược lý học và sử dụng thuốc lâm sàng, nhưng sự đào tạo này gần như không có giá trị trước pháp luật, bởi vì bệnh viện thú y không phải là "cơ sở y tế", và bác sĩ thú y không thể trực tiếp mua thuốc kê đơn dành cho người từ các thương nhân dược phẩm. Bà đã viết thêm một câu nói khác cũng được truyền tụng rất nhiều:
 >
-> **"Người dầu cũng khó nấu nếu không có gạo."**
+> **"Khéo tay đến mấy cũng khó nấu cơm khi không có gạo."**
 >
-> Cô xem bộ quy định này là một phán đoán về giá trị, không chỉ là sự hỏng hóc kỹ thuật. Cô tin rằng nhà nước mặc định cuộc sống của động vật không xứng đáng nhận được chăm sóc y tế đầy đủ, mặc định này được viết trong khuôn khổ của pháp luật.
+> Bà xem hệ thống quy định này là một sự phán xét về giá trị, chứ không đơn thuần là sự thất bại về mặt kỹ thuật. Bà cho rằng nhà nước đang mặc định rằng sinh mạng của động vật không xứng đáng được chăm sóc y tế đầy đủ, và sự mặc định này đã được viết vào trong cấu trúc của luật pháp.
 
-## 2018, dự thảo đầu tiên và cuộc nội chiến của nó
+## 2018, bản dự thảo đầu tiên và cuộc nội chiến
 
-Năm 2018, Bộ Nông nghiệp lần đầu tiên công bố dự thảo 《Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế》[^10]. Dự thảo cho phép mở 600 loại thuốc nhân dùng cho bác sĩ thú y dùng, nhưng yêu cầu phòng khám thú y không thể trực tiếp mua từ công ty thuốc, phải đi qua tiệm thuốc làm trung gian.
+Năm 2018, Ủy ban Nông nghiệp (nay là Bộ Nông nghiệp) lần đầu tiên công bố bản dự thảo 《Biện pháp quản lý việc sử dụng dược phẩm dành cho người đối với chó, mèo và động vật không phải động vật kinh tế》[^10]. Bản dự thảo này cho phép bác sĩ thú y sử dụng 600 loại dược phẩm dành cho người, nhưng yêu cầu các bệnh viện thú y không được mua trực tiếp từ các công ty dược mà phải thông qua trung gian là nhà thuốc.
 
-Dự thảo này đốt lửa cho một cuộc chiến nghề nghiệp sáu năm vẫn chưa kết thúc.
+Bản dự thảo này đã châm ngòi cho một cuộc chiến nghề nghiệp kéo dài suốt sáu năm vẫn chưa kết thúc.
 
-Ngày 5 tháng 6 năm 2019, Hội đồng Hiệp hội Dược sĩ Toàn quốc tổ chức cuộc họp báo, công khai phản đối dự thảo này. Luận điểm cốt lõi của họ là: tách dược là nền tảng của hệ thống y tế Đài Loan, nguyên tắc này không nên mở một lỗ hổng cho y tế động vật. Phòng khám thú y có thể cấp đơn, tiệm thuốc phân phát, đó mới là thiết kế hệ thống đúng[^11].
+Ngày 5 tháng 6 năm 2019, Liên đoàn Hiệp hội Dược sĩ Toàn quốc đã tổ chức họp báo để công khai phản đối bản dự thảo này. Luận điểm cốt lõi của họ là: sự tách biệt giữa y tế và dược phẩm (y dược phân nghiệp) là nền tảng của hệ thống y tế Đài Loan, và nguyên tắc này không nên bị phá vỡ vì lĩnh vực y tế động vật. Bệnh viện động vật có thể kê đơn, còn nhà thuốc sẽ điều phối thuốc, đó mới là thiết kế chế độ đúng đắn[^11].
 
-Ngày 17 tháng 6 năm 2019, Hội đồng Hiệp hội Bác sĩ Thú y Toàn quốc Trung Hoa Dân Quốc phát hành một bản tuyên bố, trả lời hai chuyện: thứ nhất, bác sĩ thú y chấp nhận quản lý dòng chảy thuốc nhân dùng; thứ hai, hy vọng "dược sĩ hãy để cho động vật một con đường y tế thông thoáng và rộng rãi"[^12].
+Ngày 17 tháng 6 năm 2019, Liên đoàn Hiệp hội Bác sĩ Thú y Trung Hoa Dân Quốc (Đài Loan) đã đưa ra tuyên bố nhằm phản hồi hai vấn đề: Thứ nhất, các bác sĩ thú y chấp nhận việc quản lý lưu thông dược phẩm dành cho người; thứ hai, hy vọng "Hiệp hội Dược sĩ hãy để lại cho động vật một con đường sức khỏe thênh thang"[^12].
 
-Câu nói này sau đó trở thành phát ngôn mang tính biểu tượng của giới thú y về tranh cãi này.
+Câu nói này sau đó đã trở thành phát ngôn mang tính biểu tượng của giới thú y đối với cuộc tranh chấp này.
 
-Ngày 18 tháng 6 năm 2019, Cục dược phẩm Bộ Y tế Phúc lợi hòa giải giữa hai hiệp hội, đạt được ba điểm nhất trí: cách diễn giải luật pháp hiện hành, phát triển định dạng đơn thuốc, và xem xét lại những loại thuốc trong 597 loại đã công bố có sẵn giấy phép thuốc thú y[^13].
+Ngày 18 tháng 6 năm 2019, Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi đã đứng ra điều phối giữa hai hiệp hội và đạt được ba điểm đồng thuận: giải thích các quy định pháp luật hiện hành, phát triển định dạng đơn thuốc, và xem xét lại các hạng mục trong số 597 loại dược phẩm đã công bố vốn đã có chứng nhận thuốc thú y[^13].
 
-Dự thảo 2018 này vẫn giãn lại trong tranh cãi, giãn lại là sáu năm.
+Bản dự thảo năm 2018 này cứ thế dừng lại trong tranh cãi và bị gác lại suốt sáu năm.
 
-> **Quan điểm │ Hiệp hội Dược sĩ Toàn quốc: Không phải chúng tôi chặn**
+> **Góc nhìn │ Liên đoàn Hiệp hội Dược sĩ: Không phải chúng tôi ngăn cản**
 >
-> Tháng 4 năm 2026, Hội đồng Hiệp hội Dược sĩ Toàn quốc công khai làm rõ với 《Tin tức Nhân dân》một chuyện: quy định này đã được hoàn tất từ năm 2024, cấp khoảng thời gian hoãn lại hai năm, dược sĩ là "người phối hợp" chứ không phải người phản đối khi nói về dùng thuốc nhân dùng điều trị động vật[^14].
+> Vào tháng 4 năm 2026, Liên đoàn Hiệp hội Dược sĩ Toàn quốc đã công khai làm rõ một việc với 《People News》: biện pháp này thực chất đã được chốt từ năm 2024 và có thời gian đệm hai năm; dược sĩ là "người cộng tác" chứ không phải người phản đối trong việc sử dụng dược phẩm dành cho người để điều trị cho động vật[^14].
 >
-> Họ bác bỏ chủ yếu là một cách diễn giải dư luận: gắn số liệu "701 loại chỉ đăng ký 144 loại" thành "hiệp hội dược sĩ chặn việc đăng ký". Vị trí của hiệp hội dược sĩ là, đăng ký là việc giữa công ty thuốc và Cục kiểm dịch, không phải việc của dược sĩ. Tại sao công ty thuốc không đăng ký? Vì thị trường chó mèo quá nhỏ, thay đổi hộp bên ngoài, hủy bỏ tờ hướng dẫn nhân dùng, tái thị trường với chi phí có thể cao hơn doanh số kỳ vọng. Đây là cái gọi là sự trì hoãn hành chính và sự thất bại kép của logic thị trường, không phải trách nhiệm của hiệp hội dược sĩ.
+> Họ bác bỏ một cách diễn giải dư luận chính: đó là việc đọc con số "trong 701 hạng mục chỉ có 144 hạng mục được đăng ký" thành "Hiệp hội Dược sĩ đã ngăn cản việc đăng ký". Lập trường của Hiệp hội Dược sĩ là việc đăng ký là vấn đề giữa các công ty dược và Cục Phòng chống và Kiểm tra Nông nghiệp, không phải việc của dược sĩ. Tại sao các công ty dược không đăng ký? Bởi vì thị trường chó mèo quá nhỏ, chi phí để thay đổi bao bì bên ngoài, hủy bỏ tờ hướng dẫn sử dụng dành cho người và tái tung ra thị trường có thể cao hơn lợi nhuận dự kiến. Đây là sự thất bại kép của cả sự trì trệ hành chính lẫn logic thị trường, chứ không phải trách nhiệm của Hiệp hội Dược sĩ.
 >
-> Dưới bốn chữ "tách dược", hiệp hội dược sĩ còn có một luận điểm sâu hơn: trong tổng sử dụng kháng sinh nhân dùng của người Đài Loan, hơn 70% chảy tới động vật[^15]. Nếu phòng khám thú y mua trực tiếp không có dược sĩ kiểm soát lớp thứ hai, vấn đề kháng thuốc sẽ còn trở nên tồi tệ hơn. Với họ, đây không phải cuộc chiến lãnh địa, mà là một nguyên tắc—dùng thuốc cần một bên thứ ba kiểm tra, nguyên tắc này không thay đổi vì đối tượng là người hay động vật.
+> Dưới bốn chữ "y dược phân nghiệp", Hiệp hội Dược sĩ còn có một luận điểm sâu sắc hơn: trong tổng lượng sử dụng kháng sinh của con người tại Đài Loan, có hơn 70% được chuyển sang cho động vật[^15]. Nếu các bệnh viện thú y mua thuốc trực tiếp mà không có dược sĩ thực hiện lớp kiểm tra thứ hai, vấn đề kháng kháng sinh sẽ càng trở nên nghiêm trọng hơn. Đối với họ, đây không phải là cuộc chiến giành địa bàn, mà là một nguyên tắc — việc sử dụng thuốc cần có cơ chế kiểm tra của bên thứ ba, và nguyên tắc này không thay đổi dù đối tượng là người hay động vật.
 >
-> Cách diễn giải của hiệp hội dược sĩ khi họ tổ chức cuộc họp báo vào tháng 6 năm 2019, đến năm 2026 gần như không có gì thay đổi: "Chúng tôi không phản đối bác sĩ thú y dùng thuốc nhân dùng. Chúng tôi phản đối cách vượt qua khuôn khổ quản lý của luật dược."
+> Cấu trúc lập luận khi họ tổ chức họp báo vào tháng 6 năm 2019 cho đến tận năm 2026 hầu như không thay đổi: "Chúng tôi không phản đối bác sĩ thú y sử dụng dược phẩm dành cho người. Điều chúng tôi phản đối là phương thức lách qua khung quản lý của Luật Dược phẩm."
 >
-> Hiệp hội Dược sĩ Toàn quốc trong bản tuyên bố tháng 4 năm 2026 nói trực tiếp hơn: sự trì hoãn hành chính dẫn tới đăng ký không đủ, không phải dược sĩ chặn.
+> Trong tuyên bố vào tháng 4 năm 2026, Liên đoàn Hiệp hội Dược sĩ đã nói trực diện hơn: Sự trì trệ hành chính dẫn đến việc đăng ký không đầy đủ, chứ không phải do dược sĩ ngăn cản.
 
-## 2022, một nữ đại biểu mở ra cái hộp
+## 2022, chiếc hộp được mở ra bởi một lập pháp viên
 
-Cuối tháng 4 năm 2022, nữ đại biểu Lương Giai Du đăng một bài trên Facebook. Nguyên nhân bắt nguồn từ một người nuôi thú cưng tên Lâm kêu cứu: con chó của cô tên Angel bị u ác tính, vào cuối 2021 tới một phòng khám thú y ở Đài Bắc tên là Bệnh viện Thú y Thiên Đường để điều trị, bác sĩ sử dụng một loại thuốc tên là Palladia để điều trị u tế bào mỡ chó. Loại thuốc này được FDA Mỹ phê duyệt nhưng Đài Loan không có giấy phép. Angel sau đó suy thận cấp tính tử vong[^16].
+Vào cuối tháng 4 năm 2022, Lập pháp viên Cao Gia Du (Kao Chia-yu) đã đăng một bài viết trên Facebook. Nguyên nhân bắt nguồn từ lời khiếu nại của một chủ nuôi họ Lâm: chú chó của cô tên là Angel bị mọc khối u, vào cuối năm 2021 đã đến Bệnh viện Động vật Eden tại Đài Bắc để điều trị. Bác sĩ thú y đã sử dụng một loại thuốc nhắm trúng đích điều trị u tế bào mast cho chó có tên là Palladia. Loại thuốc này đã được FDA Hoa Kỳ phê duyệt, nhưng tại Đài Loan lại chưa có giấy phép lưu hành thuốc. Sau đó, Angel đã tử vong do suy thận cấp[^16].
 
-Bài đăng của Lương Giai Du buộc tội bác sĩ thú y dùng "thuốc bất hợp pháp". Cô có thể nghĩ rằng đây là một vấn đề pháp luật rõ ràng: bất hợp pháp là bất hợp pháp.
+Bài viết của Cao Gia Du cáo buộc bác sĩ thú y sử dụng "dược phẩm bất hợp pháp". Có lẽ bà đã nghĩ rằng đây là một vấn đề pháp lý rõ ràng: vi phạm pháp luật chính là vi phạm pháp luật.
 
-Bài đăng gây ra một cuộc nổi dậy.
+Bài đăng đã gây ra một làn sóng bùng nổ.
 
-Cộng đồng thú y, cộng đồng nuôi thú cưng, các tổ chức bảo vệ động vật, ngay cả những chủ nhân của những con chó tim và mèo ung thư từng dùng thuốc nước ngoài, tập hợp bao vây đại biểu này. Có người để lại bình luận trực tiếp nói: "Đại biểu cô sẽ giết những con chó mà chúng tôi đang cứu!"[^17]
+Cộng đồng thú y, cộng đồng chủ nuôi, các nhóm bảo vệ động vật, và thậm chí cả gia đình của những chú chó mắc bệnh tim hoặc ung thư vốn từ lâu đã phải sử dụng thuốc xách tay, đã cùng nhau "vây quét" vị lập pháp viên này. Có người đã để lại bình luận trực tiếp rằng: "Thưa Lập pháp viên, bà sẽ làm chết những chú chó mà chúng tôi đang cứu đấy!"[^17]
 
-Lương Giai Du sau đó xóa bài, công khai xin lỗi, và thừa nhận mình "tình cờ mở ra chiếc hộp Pandora"[^18]. Cô ngay sau đó triệu tập cuộc họp hòa giải đa bộ, mời công hội thú y, Cục kiểm dịch động vật, các tổ chức bảo vệ động vật, đạt được ba điểm nhất trí: nới lỏng điều kiện nhập khẩu thuốc động vật chưa được phê duyệt, tăng tốc độ xem xét hành chính, lập "nền tảng cấp cứu cần dùng thuốc nhân cho thú cưng"[^19].
+Cao Gia Du sau đó đã xóa bài viết, công khai xin lỗi và thừa nhận mình đã "vô tình mở ra chiếc hộp Pandora"[^18]. Ngay lập tức, bà đã triệu tập một cuộc họp điều phối liên bộ, mời Hiệp hội Bác sĩ Thú y, Cục Phòng chống và Kiểm tra Nông nghiệp thuộc Ủy ban Nông nghiệp, cùng các nhóm bảo vệ động vật để đạt được ba đồng thuận: nới lỏng điều kiện nhập khẩu đối với thuốc dùng cho động vật chưa được phê duyệt, đẩy nhanh tiến độ thẩm định hành chính, và thiết lập "Nền tảng nhu cầu khẩn cấp thuốc người để điều trị thú cưng"[^19].
 
-Sự cố chính trị này, là lần bự nhất trong mười năm qua thúc đẩy cải cách dùng thuốc cho động vật. Không phải vì chính sách có gì đặc biệt tốt, mà vì nó để cho một vấn đề lâu nay chìm dưới nước cuối cùng nổi lên.
+Sự cố chính trị này là cú hích lớn nhất thúc đẩy cải cách dược phẩm dành cho động vật trong mười năm qua. Không phải vì chính sách đó đặc biệt tốt, mà vì nó đã khiến một vấn đề vốn bị chôn vùi dưới mặt nước bấy lâu nay cuối cùng cũng nổi lên trên bề mặt.
 
-Nhưng có một chuyện trong câu chuyện này đáng dừng lại một phút: bà Lâm không phải đang buộc tội một bác sĩ thú y ngây thơ không cứu được. Cô tin rằng con chó của cô bị một loại thuốc chưa được phê duyệt giết chết. Và ba năm sau, Toà án Đất Đai Đài Bắc đồng ý với quan điểm của cô.
+Tuy nhiên, có một chi tiết trong câu chuyện này đáng để chúng ta dừng lại suy ngẫm: bà Lâm không hề cáo buộc một bác sĩ thú y vô tội đang cố cứu người mà không thành. Cô tin rằng chú chó của mình đã bị giết bởi một loại thuốc chưa được phê duyệt. Và ba năm sau, Tòa án Địa phương Đài Bắc đã đồng ý với quan điểm của cô.
 
-> **Quan điểm │ Nữ đại biểu Lương Giai Du: Lầm lạc trọng điểm**
+> **Góc nhìn │ Lập pháp viên Cao Gia Du: Nhầm lẫn trọng tâm**
 >
-> Lương Giai Du khi được phỏng vấn bởi 《NOWnews》sau sự kiện nói một câu: "Tôi tình cờ mở ra chiếc hộp Pandora."[^20]
+> Khi trả lời phỏng vấn của 《NOWnews》 sau sự việc, Cao Gia Du đã nói một câu: "Tôi vô tình mở ra chiếc hộp Pandora."[^20]
 >
-> Cô cũng thừa nhận chất vấn ban đầu của mình "lầm lạc trọng điểm". Cô lúc đầu nghĩ vấn đề là "có bác sĩ thú y dùng thuốc bất hợp pháp", lúc thực tế vấn đề là: dưới luật pháp hiện hành, bác sĩ thú y muốn dùng thuốc hợp pháp cơ bản làm không được. Bác sĩ thú y mà cô chất vấn có thể thực sự vi phạm pháp luật, nhưng nếu anh không vi phạm, con chó mà anh chăm sóc có thể chết sớm hơn.
+> Bà cũng thừa nhận rằng cuộc chất vấn ban đầu của mình đã "nhầm lẫn trọng tâm". Ban đầu bà nghĩ vấn đề là "có bác sĩ thú y sử dụng thuốc bất hợp pháp", nhưng thực tế vấn đề là: dưới khung pháp lý hiện hành, bác sĩ thú y hoàn toàn không thể sử dụng thuốc một cách hợp pháp. Vị bác sĩ thú y mà bà chất vấn có thể thực sự đã vi phạm pháp luật, nhưng nếu ông ấy không vi phạm, thì chú chó mà ông đang chăm sóc có lẽ đã chết từ sớm hơn rồi.
 >
-> Cô trong cuộc họp hòa giải đa bộ sau hứa với người nuôi thú cưng một chuyện: "Bệnh viện không cho thuốc có thể liên lạc tôi."[^21]
+> Trong cuộc họp điều phối liên bộ sau đó, bà đã hứa với các chủ nuôi một điều: "Nếu bệnh viện không cấp thuốc, có thể liên hệ với tôi."[^21]
 >
-> Câu nói này là một đại biểu dùng vốn chính trị cá nhân để che chỗ hổng của cấu trúc. Hiệu quả của nó cao hơn bất kỳ cuộc đàm phán đa bộ nào, nhưng bản thân nó là bằng chứng của sự phá vỡ hệ thống. Một hệ thống hoạt động bình thường, không cần có đại biểu để khi người nuôi thú cưng gặp khẩn cấp thì gọi điện tới để xin thuốc.
+> Câu nói này là một giải pháp tạm thời mà một lập pháp viên dùng vốn chính trị cá nhân để bù đắp cho những lỗ hổng mang tính cấu trúc. Hiệu quả của nó cao hơn bất kỳ cuộc thương lượng liên bộ nào, nhưng bản thân nó chính là minh chứng cho sự thất bại của hệ thống. Một hệ thống hoạt động bình thường sẽ không cần đến việc chủ nuôi phải gọi điện cho lập pháp viên để đòi thuốc khi gặp tình huống cấp cứu.
 >
-> Hành động tiếp theo của Lương Giai Du thúc đẩy công bố chính thức của 《Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế》vào tháng 2 năm 2024. Ở một mức độ nào đó, quy định mới này là phản ứng xích dây từ bài đăng Facebook đó đêm hôm đó.
+> Những hành động tiếp theo của Cao Gia Du đã thúc đẩy việc công bố chính thức 《Quy định quản lý việc sử dụng thuốc dùng cho người đối với chó, mèo và các động vật không mang tính kinh tế》 vào tháng 2 năm 2024. Ở một khía cạnh nào đó, quy định mới này chính là phản ứng dây chuyền từ bài viết trên Facebook của bà tối hôm đó.
 >
-> Cô trong sự kiện này đồng thời đóng bốn vai: người buộc tội, người gây hại, người hòa giải, và người thúc đẩy cải cách. Bốn vai này không thể rút gọn thành một danh tính, cũng không nên rút gọn.
+> Trong sự kiện này, bà đồng thời đóng bốn vai trò: người cáo buộc, người gây ra lỗi, người điều phối và người thúc đẩy cải cách. Bốn vai trò này không thể giản lược thành một danh tính duy nhất, và cũng không nên bị giản lược như vậy.
 
-## 2024 tháng 8, Bản án của Angel
+## Bản án của Angel vào tháng 8 năm 2024
 
-Tháng 8 năm 2024, Toà án Đất Đai Đài Bắc phán quyết vụ Angel của bà Lâm, trở thành vụ đầu tiên ở Đài Loan khi sử dụng thuốc bị cấm dẫn tới tử vong động vật bị phán quyết có tội của bác sĩ thú y[^22].
+Vào tháng 8 năm 2024, Tòa án Địa phương Đài Bắc đã đưa ra phán quyết đối với vụ việc chú chó Angel của bà Lâm, trở thành vụ án bác sĩ thú y đầu tiên tại Đài Loan bị kết tội do sử dụng thuốc cấm dẫn đến cái chết của động vật[^22].
 
-Tòa án xác định: bác sĩ thú y đó đã cho Angel sử dụng thuốc kháng ung thư chưa được phê duyệt mà không có sự đồng ý bằng văn bản của người nuôi, và liều lượng còn có tranh cãi. Angel tử vong do suy thận cấp tính. Công tố viên cũng nghi ngờ thuốc sử dụng có thể là thuốc giả.
+Tòa án xác định: Vị bác sĩ thú y này đã sử dụng loại thuốc chống ung thư chưa được phê duyệt cho Angel khi chưa có sự đồng ý bằng văn bản từ chủ nuôi, đồng thời liều lượng sử dụng cũng gây tranh cãi. Angel đã tử vong do suy thận cấp. Phía công tố cũng nghi ngờ loại thuốc được sử dụng có thể là thuốc giả.
 
-Bà Lâm sau khi có phán quyết nói một câu: "Angel kèm theo tôi nhiều năm, bây giờ tòa án cho cả hai chúng ta lẽ phải."[^23]
+Sau phán quyết, bà Lâm đã chia sẻ một câu: "Angel đã ở bên tôi rất nhiều năm, và giờ đây tòa án đã trả lại công lý cho cả hai chúng tôi."[^23]
 
-Cô cũng nhận được 150.000 đồng Đài Loan từ Cục kiểm dịch, là ngân quỹ báo cáo lần đầu tiên trong chế độ báo cáo thuốc động vật của Đài Loan.
+Bà cũng đã nhận được khoản tiền thưởng tố giác trị giá NT$150.000 từ Cục Phòng chống và Kiểm tra Nông nghiệp, đây là khoản tiền thưởng đầu tiên trong chế độ khen thưởng tố giác sử dụng thuốc cho động vật tại Đài Loan.
 
-Phán quyết này là một sự phức tạp hóa quan trọng đối với toàn bộ tranh cãi về dùng thuốc thú y. Lý thuyết chủ yếu trong mười năm qua là: bác sĩ thú y dùng thuốc nước ngoài là để cứu mạng, quy định không hợp lý mới bắt họ vi phạm pháp luật. Thuyết này cơ bản là đúng. Nhưng vụ Angel nhắc nhở mọi người: không phải mỗi lần dùng thuốc nước ngoài đều là để cứu mạng, có những lần chỉ là sơ suất chuyên môn, tính toán liều lượng sai, hoặc còn tồi tệ hơn.
+Phán quyết này là một bước ngoặt làm phức tạp hóa toàn bộ tranh cãi về việc sử dụng thuốc trong ngành thú y. Trong mười năm qua, luồng quan điểm chính thường là: các bác sĩ thú y sử dụng thuốc xách tay nhằm mục đích cứu mạng, và chính những quy định pháp luật bất hợp lý đã ép họ phải vi phạm pháp luật. Quan điểm này phần lớn là đúng. Tuy nhiên, vụ án Angel là lời nhắc nhở cho tất cả mọi người: không phải mọi trường hợp sử dụng thuốc xách tay đều là để cứu mạng; có những trường hợp đó là do sai sót chuyên môn, tính toán sai liều lượng, hoặc thậm chí tồi tệ hơn thế.
 
-Nói cách khác, nới lỏng quy định không chỉ là giải phóng bác sĩ thú y có thiện chí, mà còn để qua những người nên bị truy tố. Khái niệm "kiểm tra bên thứ ba" mà hiệp hội dược sĩ khăng khăng giữ, đột nhiên có được sự hỗ trợ của một vụ cụ thể.
+Nói cách khác, việc nới lỏng quy định không chỉ giải phóng cho những bác sĩ thú y có thiện chí, mà còn có thể dung túng cho những hành vi lạm dụng đáng lẽ phải bị truy cứu. Yêu cầu về "kiểm toán bên thứ ba" mà Hiệp hội Dược sĩ kiên trì theo đuổi, vào thời điểm này, đột nhiên đã có một tiền lệ cụ thể để minh chứng.
 
-Vụ Angel đồng thời chứng minh hai chuyện: quy định hiện tại để bác sĩ thú y có thiện chí rơi vào tình thế vi phạm pháp luật; nhưng khi sơ suất y tế thực sự xảy ra, quy định hiện tại lại là công cụ duy nhất để người nuôi thú cưng tìm cách truy tố. Một luật pháp vừa bảo vệ cái sai vừa bảo vệ cái đúng, đó chính là toàn bộ sự phức tạp của khe hở này.
+Vụ án của Angel đồng thời chứng minh hai điều: các quy định hiện hành đang đẩy những bác sĩ thú y có thiện chí vào tình thế vi phạm pháp luật; nhưng khi sai sót y tế thực sự xảy ra, thì chính các quy định hiện hành lại là công cụ duy nhất để chủ nuôi truy cứu trách nhiệm. Một bộ luật vừa bảo vệ cái sai, vừa bảo vệ cái đúng — đó chính là toàn bộ sự phức tạp nằm trong kẽ hở này.
 
-## 2024, quy định mới và thời gian hoãn lại hai năm
+## 2024, quy định mới và hai năm đệm
 
-Ngày 26 tháng 2 năm 2024, Cục kiểm dịch động vật Bộ Nông nghiệp và Cục dược phẩm Bộ Y tế Phúc lợi chung nhau công bố phiên bản chính thức của 《Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế》, dự kiến có hiệu lực ngày 1 tháng 7 năm 2026[^24]. Giữa hai thời điểm này có hai năm bốn tháng, thời gian để công ty thuốc điều chỉnh hộp bên ngoài, hủy bỏ tờ hướng dẫn nhân dùng, đăng ký lại với Cục kiểm dịch động vật thành "thuốc bảo vệ động vật".
+Ngày 26 tháng 2 năm 2024, Cục Phòng chống và Kiểm tra Nông nghiệp thuộc Bộ Nông nghiệp cùng với Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi đã phối hợp công bố bản chính thức của 《Biện pháp quản lý việc sử dụng thuốc dùng cho người đối với chó mèo và động vật không phải động vật kinh tế》, dự kiến sẽ có hiệu lực từ ngày 1 tháng 7 năm 2026[^24]. Khoảng thời gian đệm hai năm bốn tháng này nhằm giúp các nhà sản xuất dược phẩm có thời gian điều chỉnh bao bì bên ngoài, hủy bỏ tờ hướng dẫn sử dụng dành cho người và thực hiện đăng ký lại với Cục Phòng chống và Kiểm tra Nông nghiệp dưới danh mục "thuốc dùng cho bảo vệ động vật".
 
-Thiết kế quy định mới là chế độ kép: những loại thuốc đã đăng ký thành "thuốc bảo vệ động vật", công ty thuốc có thể cung cấp trực tiếp cho phòng khám thú y; những loại thuốc chưa đăng ký, người nuôi thú cưng phải giữ "giấy chứng minh mua thuốc" để mua tại tiệm thuốc.
+Thiết kế của quy định mới theo chế độ hai đường ray: Những loại thuốc đã được đăng ký là "thuốc dùng cho bảo vệ động vật" có thể được các nhà sản xuất cung cấp trực tiếp cho các bệnh viện thú y; đối với những loại thuốc chưa đăng ký, chủ nuôi sẽ cần phải có "giấy chứng nhận mua thuốc" để đến hiệu thuốc mua.
 
-Lý thuyết thì đây là sự thỏa hiệp giữa nguyên tắc tách dược và thực tế khẩn cấp động vật.
+Về mặt lý thuyết, đây là sự thỏa hiệp giữa nguyên tắc tách biệt giữa y tế và dược phẩm với thực tế cấp cứu động vật.
 
-Thực tế, sự thỏa hiệp này vỡ trước con số tỉ lệ đăng ký.
+Tuy nhiên về mặt thực tiễn, sự thỏa hiệp này đã thất bại trước những con số về tỷ lệ đăng ký.
 
-Tính tới tháng 4 năm 2026, trong 701 loại thuốc nhân dùng được công bố, chỉ hoàn thành đăng ký thành "thuốc bảo vệ động vật" khoảng 144 loại, tỉ lệ dưới ba mươi phần trăm[^25]. Đăng ký khí y tế là không.
+Tính đến tháng 4 năm 2026, trong số 701 loại thuốc dùng cho người được chính phủ công bố, chỉ có khoảng 144 loại hoàn thành việc đăng ký là "thuốc dùng cho bảo vệ động vật", chiếm tỷ lệ chưa tới 30%[^25]. Số lượng đăng ký đối với khí y tế là bằng không.
 
-> **Quan điểm │ Vị trí giữa của Cục kiểm dịch**
+> **Góc nhìn │ Vị thế trung gian của Cục Phòng chống và Kiểm tra Nông nghiệp**
 >
-> Cục kiểm dịch từ không bao giờ phát hành bản tuyên bố công khai thừa nhận bản thân bị kẹt. Nhưng từ kỷ lục hòa giải lịch sử và phát biểu chính thức xung quanh cuộc họp đa bộ tháng 4 năm 2026, có thể ghép nối được tình cảnh của cơ quan này:
+> Cục Phòng chống và Kiểm tra Nông nghiệp chưa bao giờ đưa ra một tuyên bố công khai nào thừa nhận rằng họ đang bị mắc kẹt. Tuy nhiên, từ hồ sơ thương lượng qua các năm và những phát ngôn chính thức trước và sau cuộc họp liên bộ vào ngày 10 tháng 4 năm 2026, có thể phác họa được tình cảnh của đơn vị này:
 >
-> Họ không phải cơ quan lập pháp, không thể sửa 《Luật dược》. Họ không phải cơ quan chủ quản tách dược, không thể quyết định phòng khám thú y mua trực tiếp được không được. Họ không phải cơ quan chủ quản công ty thuốc, không thể bắt công ty thuốc đăng ký[^26].
+> Họ không phải là cơ quan lập pháp, nên không thể sửa đổi 《Luật Dược phẩm》. Họ không phải là cơ quan quản lý chính về việc tách biệt y tế và dược phẩm, nên không thể quyết định liệu bệnh viện thú y có được phép mua thuốc trực tiếp hay không. Họ cũng không phải là cơ quan quản lý các nhà sản xuất dược phẩm, nên không thể ra lệnh cho các doanh nghiệp này đăng ký[^26].
 >
-> Những chuyện họ có thể làm có một đặc điểm chung: cần các cơ quan khác phối hợp.
+> Những việc họ có thể làm đều có một đặc điểm chung: Cần sự phối hợp từ các đơn vị khác.
 >
-> Ngày 9 tháng 4 năm 2026, đối mặt với áp lực dư luận của mười mươi ngàn chữ ký, Bộ Nông nghiệp phát hành một câu phát biểu chính thức: "Nếu thực tế lâm sàng vẫn gặp khó khăn, sẽ không vội vàng triển khai."[^27]
+> Ngày 9 tháng 4 năm 2026, đối mặt với áp lực dư luận từ bản kiến nghị có 100.000 chữ ký, Bộ Nông nghiệp đã đưa ra một phát ngôn chính thức với truyền thông rằng: "Nếu trong thực hành lâm sàng vẫn còn gặp nhiều trở ngại khó khăn, chúng tôi sẽ không mạo hiểm triển khai một cách dễ dàng."[^27]
 >
-> Câu này đồng thời thừa nhận quy định mới có thể không được triển khai, cũng đồng thời không hứa bất kỳ kế hoạch thay thế cụ thể nào. Hai thông tin tồn tại trong cùng một câu, vì chỉ có thể nói như vậy.
+> Câu nói này vừa thừa nhận rằng quy định mới có thể không thể đi vào đời sống, đồng thời cũng không đưa ra bất kỳ cam kết nào về các phương án thay thế cụ thể. Hai thông điệp tồn tại song hành trong cùng một câu nói, bởi vì thực sự họ chỉ có thể nói như vậy.
 >
-> Vị trí giữa của Cục kiểm dịch, không phải một thái độ, mà là một vị trí của cấu trúc. Nó bị một luật pháp những năm 1970, một điều khoản 2015, kích thước thị trường của 3 triệu con thú cưng, vị trí chuyên môn khác nhau của hai hiệp hội, và mười mươi ngàn người không muốn mất những người nhà của họ ghim vào bàn họp, mỗi một hướng đều không thể không phối hợp, mỗi một hướng đều kéo nó đi ngược lại.
+> Vị thế trung gian của Cục Phòng chống và Kiểm tra Nông nghiệp không phải là một thái độ, mà là một vị trí mang tính cấu trúc. Nó bị đóng đinh tại bàn họp bởi một đạo luật từ những năm 1970, một điều khoản từ năm 2015, quy mô thị trường 3 triệu thú cưng, lập trường nghề nghiệp của hai hiệp hội khác nhau, và 100.000 chủ nuôi không muốn mất đi người thân của mình; mỗi hướng đi đều buộc nó phải phối hợp, nhưng mỗi hướng đi cũng lại kéo nó về phía ngược lại.
 >
-> Đây không phải vấn đề hiệu suất, mà là vấn đề cấu trúc.
+> Đây không phải là vấn đề về hiệu suất, mà là vấn đề về cấu trúc.
 
-## 701 trong đó là 144
+## 144 trong số 701
 
-Tách 701 và 144 ra xem.
+Hãy tách hai con số 701 và 144 để xem xét.
 
-**701 loại** là số loại thuốc nhân dùng "được phép dùng cho chó mèo" mà chính phủ công bố. Bản sách này cơ bản mất mười năm mới mặc cả được. **144 loại** là hoàn thành đăng ký thành "thuốc bảo vệ động vật", công ty thuốc có thể cung cấp trực tiếp cho phòng khám thú y. **557 loại** còn lại tuy trong danh sách nhưng công ty không đi đăng ký, người nuôi thú cưng phải giữ "giấy chứng minh mua thuốc" tự mua tại tiệm thuốc. **Các loại khí y tế** (oxy, dioxide carbon, nitơ) số đăng ký là **0 loại**[^28].
+**701 hạng mục** là tổng số các loại "thuốc dùng cho người có thể sử dụng cho chó mèo" theo thông báo của chính phủ. Bản thân danh sách này đã phải mất mười năm thương thảo mới đưa ra được. **144 hạng mục** là số lượng sản phẩm đã hoàn tất đăng ký thành "thuốc dùng trong bảo vệ động vật", cho phép các công ty dược phẩm có thể cung ứng trực tiếp cho các bệnh viện thú y. **557 hạng mục** còn lại dù nằm trong danh sách, nhưng do các công ty dược không thực hiện đăng ký, nên chủ nuôi phải mang theo "chứng nhận mua thuốc" đến hiệu thuốc để tự mua. Số lượng đăng ký đối với **nhóm khí y tế** (oxy, carbon dioxide, nitơ) là **0** hạng mục[^28].
 
-Khí y tế là một trong những vật tư thường dùng nhất trong khẩn cấp động vật. Phù phổi chứa nước, bị xe tông, hồi sức gây mê đều cần cung cấp oxy. Nếu một phòng khám thú y ngày mới quy định có hiệu lực không có oxy dự trữ, bộ phận khẩn cấp của họ sẽ tức thời không hoạt động trên giấy.
+Khí y tế là một trong những vật tư tiêu hao được sử dụng thường xuyên nhất trong cấp cứu động vật. Phù phổi, chấn thương nặng do tai nạn xe cộ hay giám sát gây mê đều cần đến nguồn cung oxy. Nếu một bệnh viện thú y không có sẵn dự trữ oxy vào ngày quy định mới có hiệu lực, bộ phận cấp cứu của họ sẽ ngay lập tức rơi vào tình trạng tê liệt trên lý thuyết.
 
-Con số 144 trong các góc nhìn khác nhau có nghĩa khác nhau. Hiệp hội dược sĩ nói đây là sơ suất của công ty thuốc và cơ quan hành chính. Công hội thú y nói đây là sự thất bại của thiết kế hệ thống. Người nuôi thú cưng nói đây là khả năng cụ thể mà người nhà họ có thể chờ không được thuốc trong phòng khẩn cấp.
+Con số 144 mang những ý nghĩa khác nhau dưới các góc nhìn khác nhau. Hiệp hội Dược sĩ cho rằng đây là sự lơ là của các công ty dược và cơ quan hành chính. Hiệp hội Thú y cho rằng đây là thất bại trong thiết kế hệ thống. Còn chủ nuôi lại nói rằng đây là khả năng hiện hữu về việc người thân của họ có thể không chờ được thuốc trong phòng cấp cứu.
 
-Những cách nói đó đều đúng. Chúng không phải ba mô tả của cùng một chuyện—mà là ba sự thật trong ba hệ tọa độ khác nhau.
+Tất cả những cách nói này đều đúng. Chúng không phải là ba mô tả cho cùng một sự việc — mà là ba sự thật nằm trong ba hệ tọa độ khác nhau.
 
-> **Quan điểm │ Thư ký đơn chữ ký của người nuôi thú cưng: Con chó tôi là người nhà**
+> **Góc nhìn │ Bản kiến nghị của chủ nuôi: Chó của tôi là gia đình tôi**
 >
-> Đầu tháng 4 năm 2026, một đơn chữ ký được phát động trên nền tảng tham gia chính sách công cộng, tiêu đề là 《Xin sửa đổi 《Luật dược》, xóa bỏ khung hạn chế "sử dụng thuốc nhân dùng" làm trung tâm, và trước khi sửa đổi xin hoãn lại triển khai chế độ động vật ngày 1/7》[^29]. Ba ngày trong, vượt quá mười mươi ngàn lần ký, là lần huy động công dân lớn nhất trong lịch sử tranh cãi dùng thuốc động vật Đài Loan.
+> Đầu tháng 4 năm 2026, một bản kiến nghị đã được khởi xướng trên Nền tảng Tham gia Chính sách Công với tiêu đề 〈Kiến nghị sửa đổi 《Luật Dược phẩm》, xóa bỏ cấu trúc hạn chế lấy "thuốc dùng cho người" làm trung tâm, và tạm hoãn thực hiện quy định mới về động vật ngày 1/7 trước khi việc sửa luật hoàn tất〉[^29]. Trong vòng ba ngày, số lượng chữ ký đã vượt quá 100.000 người, trở thành cuộc huy động dân sự có quy mô lớn nhất trong lịch sử tranh cãi về thuốc dùng cho động vật tại Đài Loan.
 >
-> Luận điểm chính của đơn chữ ký, là yêu cầu sửa đổi 《Luật dược》chính nó—không phải vượt qua nó, mà là phá bỏ từ gốc "khung hạn chế căn cứ vào thuốc nhân dùng" của nó. Lập trường của những người ký là: nếu hệ thống muốn quản lý y tế động vật, nó phải thiết kế lại từ tầng kiến trúc, không thể dùng mệnh đề phụ của thuốc nhân dùng để ghép nối xáo trộn.
+> Trọng tâm lập luận của bản kiến nghị là yêu cầu sửa đổi chính 《Luật Dược phẩm》 — không phải tìm cách lách luật, mà là tháo dỡ tận gốc cấu trúc hạn chế "lấy thuốc dùng cho người làm trung tâm". Lập trường của những người ký tên là: Nếu hệ thống muốn xử lý y tế động vật, nó phải được thiết kế lại từ cấp độ cấu trúc, chứ không thể dùng các điều khoản phụ trợ của thuốc dùng cho người để chắp vá tạm bợ.
 >
-> Mười mươi ngàn người không có người nào là "chuyên gia". Họ là những người bình thường có ở nhà một con chó tim bệnh, một con mèo tiểu đường, một con chó động kinh, một con mèo ung thư già. Họ không cần đọc hết so sánh điều khoản của 《Luật dược》và 《Luật bảo vệ động vật》mới biết: nếu sau ngày 1 tháng 7 con vật nhà họ gặp khẩn cấp đêm, bệnh viện không có thuốc, đó là một chuyện họ không thể chấp nhận.
+> Trong số 100.000 người đó, không một ai là "chuyên gia". Họ là những người bình thường có một chú chó bị bệnh tim, một chú mèo bị tiểu đường, một chú chó bị động kinh hay một chú mèo già bị ung thư trong nhà. Họ không cần phải đọc hết và so sánh các điều khoản của 《Luật Dược phẩm》 và 《Luật Bảo vệ Động vật》 mới biết được rằng: Nếu sau ngày 1 tháng 7, thú cưng của họ phải đi cấp cứu vào nửa đêm mà bệnh viện không có thuốc, thì đó là điều họ không thể chấp nhận được.
 >
-> Cảm xúc chính của đơn chữ ký không phải tức giận, mà là sợ. Người nuôi thú cưng không quan tâm hiệp hội nào đúng hơn, họ quan tâm đến những người nhà họ còn sống qua lần tiếp theo hay không.
+> Sắc thái cảm xúc chủ đạo của cuộc kiến nghị không phải là giận dữ, mà là sợ hãi. Các chủ nuôi không quan tâm hiệp hội nào đúng hơn, họ chỉ quan tâm liệu người thân của mình có sống sót qua lần tiếp theo hay không.
 >
-> Trong lập trường của họ có một từ then chốt: "người nhà". Trên pháp luật, thú cưng vẫn là "tài sản", và "tài sản" theo 《Luật dân sự》không có nhu cầu khẩn cấp. Mười mươi ngàn chữ ký thực ra là yêu cầu hệ thống pháp luật thừa nhận một chuyện: Đài Loan đã có một dân số lớn (3 triệu con động vật + những người nuôi họ) sống trong tình trạng "pháp luật là tài sản, đời sống là người nhà" kép. Tình trạng kép này chính là độ sâu nhất trong tranh cãi này, dùng thuốc động vật chỉ là lần giật động mới nhất.
+> Trong lập trường của họ có một từ khóa then chốt: "Gia đình". Về mặt pháp lý, thú cưng vẫn là "tài sản", mà tài sản theo ý nghĩa của 《Luật Dân sự》 thì không có nhu cầu cấp cứu. 100.000 chữ ký thực chất đang yêu cầu hệ thống pháp luật thừa nhận một điều: Đài Loan đã có một bộ phận dân số khổng lồ (3 triệu con động vật + chủ nuôi của chúng) đang sống trong thân phận kép "về mặt pháp lý là tài sản, nhưng về đời sống là gia đình". Chính thân phận kép này mới là lớp vỏ địa chất dưới cùng của cuộc tranh cãi này, và việc sử dụng thuốc cho động vật chỉ là một trận động đất mới nhất xảy ra trên đó.
 
-## Các quốc gia khác làm sao
+## Các quốc gia khác thực hiện như thế nào
 
-Đài Loan không phải quốc gia đầu tiên gặp khe hở này. Những quốc gia khác cũng có 3 triệu con thú cưng, cũng có logic "thị trường quá nhỏ nên công ty thuốc không đăng ký", cũng có tình huống bác sĩ thú y muốn dùng thuốc nhân cứu mạng. Cách giải của họ không giống nhau.
+Đài Loan không phải là quốc gia đầu tiên gặp phải lỗ hổng này. Các quốc gia khác cũng có 3 triệu thú cưng, cũng có logic "thị trường quá nhỏ nên các hãng dược không đăng ký", và cũng có những tình huống bác sĩ thú y muốn dùng thuốc người để cứu mạng vật nuôi. Tuy nhiên, giải pháp của họ lại khác nhau.
 
-**Mỹ: AMDUCA 1994**
+**Hoa Kỳ: Đạo luật AMDUCA năm 1994**
 
-Trước năm 1994, pháp luật Mỹ gần giống Đài Loan hiện tại: chỉ cần bác sĩ thú y dùng thuốc được FDA phê duyệt mà cách dùng không tuân theo tờ hướng dẫn (ví dụ dùng cho động vật không được phê duyệt, liều lượng không được phê duyệt, cách dùng không được phê duyệt), là bất hợp pháp. Cái này gọi là "extralabel use", và trước năm 1994 nó bị cấm. Năm 1994 Quốc hội Mỹ thông qua 《Luật Làm Rõ Sử Dụng Thuốc Cho Động Vật》(Animal Medicinal Drug Use Clarification Act, AMDUCA), chính thức cho phép bác sĩ thú y dưới điều kiện "mối quan hệ thú y—khách hàng—bệnh nhân" (VCPR) được thành lập, có thể dùng thuốc theo đơn nhân dùng, thuốc nhân dùng bán tự do, thậm chí thuốc trộn phối cho động vật[^30].
+Trước năm 1994, luật pháp Hoa Kỳ cũng tương tự như Đài Loan hiện nay: Chỉ cần bác sĩ thú y sử dụng thuốc đã được FDA phê duyệt theo cách không phù hợp với tờ hướng dẫn sử dụng (ví dụ: dùng cho loài chưa được phê duyệt, liều lượng chưa được phê duyệt, hoặc đường dùng chưa được phê duyệt) thì sẽ bị coi là vi phạm pháp luật. Điều này được gọi là "extralabel use" (sử dụng ngoài nhãn), và trước năm 1994, hành vi này bị cấm. Năm 1994, Quốc hội Hoa Kỳ đã thông qua 《Đạo luật làm rõ việc sử dụng thuốc điều trị cho động vật》 (Animal Medicinal Drug Use Clarification Act, AMDUCA), chính thức cho phép bác sĩ thú y sử dụng thuốc kê đơn của người, thuốc không kê đơn của người, và thậm chí cả các loại thuốc phối hợp để điều trị cho động vật, với điều kiện phải thiết lập được "mối quan hệ giữa bác sĩ thú y - khách hàng - bệnh nhân" (VCPR) [^30].
 
-Thiết kế lõi của AMDUCA không phải "mở bản sách thêm một lần", mà là "dùng mối quan hệ chuyên môn làm cổng". Bác sĩ thú y chịu trách nhiệm trong khung VCPR, không cần đăng ký từng loại. Khuôn khổ pháp luật để tin tưởng vào phán đoán lâm sàng của bác sĩ thú y, đồng thời yêu cầu phán đoán này xảy ra trong một mối quan hệ y-bệnh có thể theo dõi lại.
+Thiết kế cốt lõi của AMDUCA không phải là "lập thêm một danh sách", mà là "sử dụng mối quan hệ chuyên môn làm cửa ngõ". Trong khuôn khổ VCPR, bác sĩ thú y sẽ chịu trách nhiệm và không cần phải đăng ký từng mục một. Cấu trúc pháp lý giao phó sự tin tưởng vào phán đoán lâm sàng của bác sĩ thú y, đồng thời yêu cầu phán đoán đó phải diễn ra trong một mối quan hệ y tế có thể truy xuất nguồn gốc.
 
-Logic của Mỹ là: công ty dược phẩm sẽ không bao giờ đăng ký đủ cho động vật, vì thị trường quá nhỏ. Thay vì để đăng ký làm con đường hợp pháp, không như để mối quan hệ chuyên môn làm con đường hợp pháp.
+Logic của Hoa Kỳ là: Các hãng dược sẽ không bao giờ thực hiện đăng ký đầy đủ cho động vật vì thị trường quá nhỏ. Thay vì coi việc đăng ký là kênh hợp pháp, họ chọn coi mối quan hệ chuyên môn là kênh hợp pháp.
 
-**Nhật: Cùng một luật quản lý hai loại**
+**Nhật Bản: Một bộ luật quản lý cả hai đối tượng**
 
-Nhật Bản để thuốc động vật và thuốc nhân dùng trong cùng một luật quản lý—《Luật dược phẩm, thiết bị y tế, v.v.》(lúc trước gọi là 《Luật dược》). Bác sĩ thú y hoặc người sở hữu cơ sở chẩn đoán động vật, để chẩn đoán, điều trị, hoặc ngăn ngừa bệnh động vật, được phép ngoại lệ sản xuất hoặc nhập khẩu thuốc động vật; nhưng "khi xảy ra vấn đề, bác sĩ thú y chịu trách nhiệm"[^31].
+Nhật Bản đặt thuốc dùng cho động vật và thuốc dùng cho người dưới sự quản lý của cùng một bộ luật — 《Luật dược phẩm, thiết bị y tế, v.v.》 (tên cũ là 《Luật Dược phẩm》). Để chẩn đoán, điều trị hoặc phòng ngừa bệnh tật cho động vật, các bác sĩ thú y hoặc người đứng đầu cơ sở khám chữa bệnh cho động vật được phép ngoại lệ sản xuất hoặc nhập khẩu dược phẩm dùng cho động vật; nhưng "khi có vấn đề xảy ra, bác sĩ thú y sẽ là người chịu trách nhiệm" [^31].
 
-Đặc điểm của mô hình Nhật: cùng một luật bao phủ thuốc nhân dùng và thuốc động vật, không để chúng rơi vào giữa hai luật đấu nhau. Tách pháp luật động vật bảo vệ Đài Loan Điều 4 và luật dược Điều 50 độc lập, liên kết của hai cái phải dùng một luật khác để khâu; mô hình Nhật từ đầu viết cả hai cái dưới cùng một mái nhà.
+Đặc điểm của mô hình Nhật Bản là: Cùng một bộ luật bao phủ cả thuốc người và thuốc động vật, không để hai loại này rơi vào tình trạng xung đột giữa hai bộ luật khác nhau. Tại Đài Loan, Điều 4 của Luật Bảo vệ Động vật và Điều 50 của Luật Dược phẩm hoạt động độc lập, sự kết nối giữa chúng phải dựa vào một quy định khác để lấp đầy lỗ hổng; trong khi cấu trúc của Nhật Bản ngay từ đầu đã đặt cả hai dưới cùng một mái nhà.
 
 **Lựa chọn của Đài Loan**
 
-Đài Loan không thiếu mẫu quốc tế. AMDUCA công khai có thể tra, mô hình Nhật mười năm qua thường bị trích dẫn. Lựa chọn của Đài Loan là đường thứ ba: làm 701 loại thuốc thành danh sách, yêu cầu công ty thuốc đăng ký từng loại thành "thuốc bảo vệ động vật", để hiệp hội dược sĩ tiếp tục giữ quyền kiểm tra trong khung tách dược, đồng thời thừa nhận phòng khám thú y có nhu cầu ngoại lệ lúc khẩn cấp.
+Đài Loan không thiếu các hình mẫu quốc tế. AMDUCA có thể tra cứu công khai, và mô hình của Nhật Bản cũng thường xuyên được trích dẫn trong mười năm qua. Đài Loan đã chọn con đường thứ ba: Lập một danh sách gồm 701 loại dược phẩm, yêu cầu các nhà thuốc phải đăng ký từng mục là "thuốc dùng cho bảo vệ động vật", nhằm giúp Hiệp hội Dược sĩ tiếp tục duy trì quyền kiểm tra trong khuôn khổ phân tách y tế và dược phẩm, đồng thời thừa nhận nhu cầu ngoại lệ của các bệnh viện thú y trong các trường hợp cấp cứu.
 
-Logic của con đường này là thỏa hiệp chính trị, không phải lý trí hệ thống. Nó phải đồng thời thỏa mãn hiệp hội dược sĩ, công hội thú y, người nuôi thú cưng, công ty thuốc, tổ chức bảo vệ động vật, Cục kiểm dịch, Cục dược phẩm, Viện Lập pháp—cái mà mỗi bên có thể chấp nhận cái cuối cùng lại chỉ còn lại một danh sách, và tỉ lệ đăng ký của danh sách này chỉ có hai mươi phần trăm.
+Logic của con đường này là sự thỏa hiệp chính trị, chứ không phải tính hợp lý về mặt chế độ. Nó phải đáp ứng cùng lúc yêu cầu của Hiệp hội Dược sĩ, Hiệp hội Bác sĩ Thú y, chủ nuôi, nhà thuốc, các nhóm bảo vệ động vật, Cục Phòng chống và Kiểm tra Nông nghiệp, Cục Quản lý Thực phẩm và Dược phẩm, và Lập pháp viện — thứ cuối cùng mà mọi bên có thể chấp nhận được chỉ là một danh sách, và tỷ lệ đăng ký của danh sách này hiện chỉ đạt mức 20%.
 
-Không phải quốc gia nào cũng cần đi cùng một con đường. Vấn đề là, Đài Loan đi con đường này mười năm, và còn chưa đi xong.
+Không phải quốc gia nào cũng cần đi chung một con đường. Vấn đề là, con đường mà Đài Loan đang đi đã kéo dài mười năm, và vẫn chưa đi tới đích.
 
-## Tính toán lạnh lẽo của logic thị trường
+## Phép toán lạnh lùng của logic thị trường
 
-Ngoài lời nói của mọi người, còn có một người chơi không phát biểu nhưng ảnh hưởng tất cả: thị trường.
+Bên ngoài tất cả những tiếng nói kia, vẫn còn một "người chơi" không lên tiếng nhưng lại ảnh hưởng đến mọi thứ: đó là thị trường.
 
-Đài Loan có 3 triệu con chó mèo được đăng ký trong cơ sở dữ liệu. Tính từ quy mô thị trường thuốc động vật toàn cầu 4.788 tỷ đô la Mỹ, thị trường thú cưng Đài Loan (bao gồm thức ăn, y tế, dụng cụ, dịch vụ) khoảng 500 tỷ đồng Đài Loan, trong đó y tế chiếm khoảng 20%, khoảng 100 tỷ[^32].
+Đài Loan có 3 triệu con chó mèo đã được đăng ký. Tính theo quy mô thị trường thuốc dùng cho động vật toàn cầu đạt 47,88 tỷ USD, thì thị trường thú cưng tại Đài Loan (bao gồm thực phẩm, y tế, đồ dùng và dịch vụ) đạt khoảng 50 tỷ Đài tệ, trong đó mảng y tế chiếm khoảng 20%, tương đương khoảng 10 tỷ Đài tệ[^32].
 
-Con số này nghe có vẻ rất lớn. Nhưng đối với các công ty dược phẩm quốc tế, nó khoảng một phần mười của Nhật Bản, hai mươi phần một của Mỹ[^33].
+Con số này nghe có vẻ lớn. Nhưng đối với các tập đoàn dược phẩm quốc tế, nó chỉ bằng khoảng một phần mười Nhật Bản và một phần hai mươi Hoa Kỳ[^33].
 
-Quyết định của các công ty dược phẩm quốc tế hoạt động như vậy: một loại thuốc muốn lên thị trường ở một quốc gia, cần hoàn thành xem xét và phê duyệt, dịch dữ liệu thử nghiệm lâm sàng, thiết kế lại bao bì, hợp đồng với đại lý, hệ thống giám sát sau bán hàng. Những chi phí này là cố định, dù bạn dự kiến bán 100 triệu hay 10 tỷ phiếu ở thị trường này.
+Quy trình ra quyết định của các hãng dược quốc tế vận hành như sau: Để một loại thuốc được lưu hành tại một quốc gia nào đó, cần phải hoàn tất việc đăng ký kiểm tra, dịch thuật tài liệu thử nghiệm lâm sàng, thiết kế lại bao bì, hợp đồng với nhà phân phối và hệ thống giám sát hậu mãi. Những chi phí này là cố định, bất kể bạn dự kiến sẽ bán được 1 triệu hay 10 tỷ đơn vị tại thị trường đó.
 
-Nếu doanh số kỳ vọng dưới một bội số nhất định của chi phí cố định, công ty dược phẩm sẽ thẳng từ bỏ thị trường này.
+Nếu doanh thu dự kiến thấp hơn một bội số nhất định của chi phí cố định, các hãng dược sẽ trực tiếp từ bỏ thị trường đó.
 
-Thị trường chó mèo của Đài Loan, đối với hầu hết các loại thuốc chuyên động vật, đều rơi dưới ngưỡng từ bỏ này.
+Đối với hầu hết các loại thuốc chuyên dụng cho động vật, thị trường chó mèo tại Đài Loan đều nằm dưới ngưỡng từ bỏ này.
 
-Đó là lý do tại sao Điều 4 của 《Luật bảo vệ động vật》mở thuốc nhân dùng: vì thị trường thuốc động vật mãi không đủ lớn, mãi sẽ không hút dược công ty phát triển địa phương hóa đầy đủ. Thuốc nhân dùng là một cách xương máu, để động vật chia sẻ lợi tức thị trường nhân dùng lớn.
+Đó là lý do tại sao Điều 4 của 《Luật Bảo vệ Động vật》 phải mở cửa cho phép sử dụng thuốc dùng cho người: Bởi vì thị trường thuốc dùng cho động vật sẽ mãi không đủ lớn, và sẽ không bao giờ thu hút được các hãng dược thực hiện đầy đủ việc nội địa hóa. Sử dụng thuốc dùng cho người là một hình thức "đi nhờ xe", giúp động vật có thể chia sẻ lợi ích từ quy mô thị trường của con người.
 
-Đó cũng là lý do tại sao bác sĩ thú y lâu nay dùng thuốc nước ngoài. Thuốc nước ngoài là một cách khác xương máu, từ thị trường lớn của Nhật Bản, Mỹ, Châu Âu, đem thuốc về đảo nhỏ này.
+Đây cũng là lý do tại sao các bác sĩ thú y từ lâu đã sử dụng thuốc xách tay. Thuốc xách tay là một kiểu "đi nhờ xe" khác, mang thuốc từ các thị trường lớn như Nhật Bản, Hoa Kỳ hay Châu Âu về hòn đảo nhỏ bé này.
 
-Đó cũng là lý do tại sao 701 loại chỉ 144 loại đăng ký. Đối với công ty thuốc, chi phí thay đổi hộp bên ngoài đăng ký lại, có thể cao hơn toàn năm doanh số của loại thuốc đó ở thị trường chó mèo Đài Loan.
+Đây cũng là lý do tại sao trong số 701 danh mục thì chỉ có 144 danh mục được đăng ký. Đối với các nhà kinh doanh dược phẩm, chi phí để thay đổi bao bì và đăng ký lại có thể còn cao hơn cả tổng doanh thu cả năm của loại thuốc đó tại thị trường chó mèo Đài Loan.
 
-Đây không phải sự hỏng hóc hành chính. Đây là kinh tế học.
+Đây không phải là sự thất bại của hành chính. Đây là kinh tế học.
 
-Nhưng điều này cũng không miễn trừ trách nhiệm của hệ thống. Vấn đề không phải "tại sao công ty thuốc không đăng ký", mà là "một hệ thống biết rõ thị trường quá nhỏ sẽ dẫn tới tỉ lệ đăng ký thấp, tại sao phải để đăng ký làm con đường hợp pháp duy nhất".
+Nhưng điều này cũng không thể miễn trừ trách nhiệm của hệ thống quản lý. Vấn đề không phải là "tại sao các hãng dược không đăng ký", mà vấn đề là "tại sao một hệ thống vốn đã biết rõ thị trường quá nhỏ sẽ dẫn đến tỷ lệ đăng ký thấp, lại vẫn coi việc đăng ký là kênh lưu thông hợp pháp duy nhất".
 
-Vấn đề này, thị trường không thể trả lời. Chỉ có chính trị mới trả lời được.
+Vấn đề này không có thị trường nào có thể trả lời. Chỉ có chính trị mới có thể trả lời.
 
-## Thuốc là thuốc, nhưng thuốc không chỉ là thuốc
+## Thuốc chỉ là thuốc, nhưng thuốc không chỉ đơn thuần là thuốc
 
-Trần Lăng viết: "Thuốc chỉ là thuốc thôi."
+Trần Lăng (Chen Ling) từng viết: "Thuốc cũng chỉ là thuốc mà thôi."
 
-Đây là một bác sĩ thú y ngồi trong phòng khám thú y, đối mặt với toàn bộ một khuôn khổ pháp luật, công hội, dự thảo, chữ ký, mười năm kéo tuột, dùng một câu trả lời tất cả câu hỏi. Thuốc là thuốc: sinh học không biết sự phân loại thuốc nhân dùng hay thuốc động vật, chỉ có pháp luật biết.
+Đó là câu trả lời duy nhất cho mọi vấn đề của một bác sĩ thú y khi phải ngồi trong bệnh viện động vật, đối mặt với cả một hệ thống luật pháp, hiệp hội, dự thảo, các bản kiến nghị và cuộc giằng co kéo dài suốt mười năm. Thuốc chỉ là thuốc: về mặt sinh học, không hề có sự phân loại giữa thuốc dành cho người và thuốc dành cho thú y, chỉ có luật pháp mới phân biệt điều đó.
 
-Nhưng chính Trần Lăng cũng biết, thuốc không chỉ là thuốc.
+Nhưng chính Trần Lăng cũng hiểu rằng, thuốc không chỉ đơn thuần là thuốc.
 
-Thuốc là thị trường. 3 triệu con thú cưng không nuôi nổi nghiên cứu phát triển loại thuốc chuyên dùng.
+Thuốc là thị trường. 3 triệu con thú cưng không đủ sức gánh vác chi phí nghiên cứu và phát triển (R&D) các loại dược phẩm chuyên dụng.
 
-Thuốc là ranh giới nghề nghiệp. Dược sĩ và bác sĩ thú y là hai danh tính chuyên môn, phía sau là hai luật của hai thời đại khác nhau.
+Thuốc là ranh giới nghề nghiệp. Dược sĩ và bác sĩ thú y là hai danh phận chuyên môn khác nhau, đứng sau họ là hai bộ luật được viết nên ở hai thời đại khác biệt.
 
-Thuốc là chính trị. 《Luật dược》viết năm 1970, sửa đổi Điều 4 của 《Luật bảo vệ động vật》vào năm 2015. Giữa hai luật này cách nhau toàn bộ sự chuyển đổi của Đài Loan về khái niệm "động vật là cái gì".
+Thuốc là chính trị. 《Luật Dược phẩm》 được soạn thảo vào năm 1970, trong khi Điều 4 của 《Luật Bảo vệ Động vật》 mới được sửa đổi vào năm 2015. Giữa hai bộ luật này là sự chuyển biến trong toàn bộ quan niệm của Đài Loan về câu hỏi "thế nào là động vật".
 
-Thuốc là tình cảm. Trong tên của 3 triệu con chó mèo, không có con nào tên là "tài sản".
+Thuốc là cảm xúc. Trong tên gọi của 3 triệu chú chó và mèo kia, không có con nào mang tên là "tài sản".
 
-Quy định mới vào ngày 1 tháng 7 năm 2026 có lên đường không, Bộ Nông nghiệp đang họp quyết định. Nhưng dù lên đường, dù hoãn, dù hoãn lại mười năm, có hai chuyện có lẽ không sẽ thay đổi:
+Liệu quy định mới này có được áp dụng đúng hạn vào ngày 1 tháng 7 năm 2026 hay không, Bộ Nông nghiệp đang họp để quyết định. Nhưng ngay cả khi nó được thực thi đúng hạn, dù có tạm hoãn, hay dù có bị trì hoãn thêm mười năm nữa, có hai điều có lẽ sẽ không thay đổi:
 
-Nước này coi thú cưng như nhân viên gia đình.
+Hòn đảo này coi thú cưng là gia đình.
 
-Nhưng coi thuốc của thú cưng như hàng hoá thương mại.
+Nhưng lại coi thuốc của thú cưng là hàng hóa.
 
-> **✦ Nước này coi thú cưng như nhân viên gia đình. Nhưng coi thuốc của thú cưng như hàng hoá thương mại. Hai câu này không phải mâu thuẫn—chúng là hai vectơ cơ sở.**
->
-> Hai câu này không phải mâu thuẫn. Chúng là hai vectơ cơ sở. Bạn muốn sống trong hình chiếu nào, là lựa chọn của bạn.
->
-> Bài này không chọn hộ bạn. Nó chỉ mở không gian, để bạn thấy nó không phải một đường thẳng, mà là một phòng ít nhất năm chiều, mỗi một mặt có một người đang nói chuyện.
+> **✦ Hòn đảo này coi thú cưng là gia đình. Nhưng lại coi thuốc của thú cưng là hàng hóa. Hai câu nói này không hề mâu thuẫn — chúng là hai vectơ cơ sở.**
+
+Hai câu nói này không mâu thuẫn. Chúng là hai vectơ cơ sở. Bạn muốn sống trong hình chiếu nào, đó là lựa chọn của bạn.
+
+Bài viết này không chọn thay bạn. Nó chỉ mở ra một không gian để bạn thấy rằng đây không phải là một đường thẳng, mà là một căn phòng có ít nhất năm chiều, nơi mỗi bức tường đều có một người đang lên tiếng.
 
 ---
 
 **Đọc thêm**
 
-- [Văn hóa động vật lưu lạc của Đài Loan](/vi/society/stray-animal-culture) — Từ Mười hai đêm tới không bắn, Đài Loan như thế nào tìm hiểu lại cách đối xử với những con vật trên đường; mặt khác của tranh cãi dùng thuốc động vật, là sự định nghĩa lại của nước này về chính bản thân danh tính động vật
-- [Đạo đức của vườn bách thú và động vật trình diễn](/vi/society/zoo-and-exhibition-animal-ethics) — Một trường chiến khác của động vật trong xã hội nhân loại "dùng thuốc và chăm sóc", cuối cùng là một đoạn khác của vấn đề giống nhau
-- [Hệ thống y tế Đài Loan và bảo hiểm y tế toàn dân](/vi/lifestyle/taiwan-healthcare-and-national-health-insurance) — Mặt kia của hệ thống dùng thuốc nhân dùng: toàn thế giới lớn nhất quốc gia thử nghiệm y tế, giữa đó và y tế động vật không có cây cầu hệ thống. "Nguyên tắc tách dược" trong bài viết này từ thời kỳ bảo hiểm y tế xây dựng
-- [Hệ thống y tế thảm họa của Đài Loan](/vi/technology/taiwan-disaster-medicine-system) — Đường dây dưới của y tế khẩn cấp người là 119 và lưới khẩn cấp, y tế khẩn cấp động vật thậm chí không có đường dây dưới như vậy, đối chiếu đọc sẽ thấy khoảng cách tài nguyên của hai hệ thống
-- [Pháp luật kép y tế tái sinh × nền tảng mRNA 30 năm](/vi/society/taiwan-regenerative-medicine-laws) — Pháp luật kép y tế tái sinh của cơ thể người năm 2024 thông qua, nền tảng mRNA Đài Loan đang học lại, cộng chia sẻ vấn đề "quốc gia quản lý công nghệ y tế tiên phong như thế nào" với tranh cãi dùng thuốc động vật của triết lý giám sát
+- [Văn hóa động vật lang thang tại Đài Loan](/vi/society/stray-animal-culture) — Từ "Twelve Nights" đến mục tiêu không giết mổ, Đài Loan đã học cách đối xử với các sinh mệnh trên đường phố như thế nào; ở phía bên kia của tranh cãi về sử dụng thuốc cho động vật chính là sự tái định nghĩa của hòn đảo này về bản thân thân phận của động vật.
+- [Vườn thú và đạo đức đối với động vật trình diễn](/vi/society/zoo-and-exhibition-animal-ethics) — Một lĩnh vực tranh cãi khác về "sử dụng thuốc và chăm sóc" của động vật trong xã hội loài người, là một phân đoạn khác của cùng một vấn đề với việc sử dụng thuốc cho thú cưng.
+- [Y tế Đài Loan và Bảo hiểm Y tế Quốc gia](/vi/lifestyle/taiwan-healthcare-and-national-health-insurance) — Phía bên kia của hệ thống sử dụng thuốc ở con người: Thí nghiệm y tế quốc gia lớn nhất thế giới, vốn không có cầu nối thể chế với y tế động vật. "Nguyên tắc tách biệt giữa kê đơn và cấp phát thuốc" trong bài viết này được thiết lập từ thời đại Bảo hiểm Y tế.
+- [Hệ thống y tế thảm họa tại Đài Loan](/vi/technology/taiwan-disaster-medicine-system) — Giới hạn cuối cùng của y tế cấp cứu con người là số 119 và mạng lưới sơ cứu, trong khi cấp cứu động vật thậm chí không có cả giới hạn đó; khi đối chiếu sẽ thấy sự chênh lệch về nguồn lực giữa hai hệ thống.
+- [Hai đạo luật về y học tái tạo × 30 năm mRNA](/vi/society/taiwan-regenerative-medicine-laws) — Hai đạo luật về y học tái tạo trên cơ thể người đã được thông qua vào năm 2024, nền tảng mRNA của Đài Loan đang trong quá trình hoàn thiện; cả hai đều chia sẻ chung triết lý quản lý về việc "nhà nước quản lý các công nghệ y tế tiên phong như thế nào" với tranh cãi sử dụng thuốc cho động vật.
 
-## Tham khảo
+## Tài liệu tham khảo
 
-[^1]: [Usnews liên hợp: Những câu hỏi thường gặp/quy định thuốc thú cưng mới 7 tháng sẽ lên đường hôm nay nhấn mạnh? Liên kết trực tiếp, ý kiến của mỗi bên xem ở đây](https://udn.com/news/story/7470/9433037) — Chương trình của cuộc họp hòa giải đa bộ ngày 10 tháng 4 năm 2026, đơn vị tham gia, cũng như bối cảnh dư luận trước và sau cuộc họp.
+[^1]: [United Daily News: Tổng hợp thông tin / Quy định mới về thuốc dùng cho thú cưng sẽ áp dụng vào tháng 7, liệu có được chốt vào hôm nay? Xem link livestream và ý kiến các bên tại đây](https://udn.com/news/story/7470/9433037) — Nội dung nghị trình, các đơn vị tham gia, cũng như bối cảnh dư luận trước và sau cuộc họp hiệp thương liên bộ diễn ra vào ngày 10 tháng 4 năm 2026.
 
-[^2]: [Tin tức PChome: Tranh cãi quy định thuốc thú cưng mới! 10 vạn người ký yêu cầu hoãn Cục kiểm dịch ngày mai họp chung phiên đóng cửa bị chỉ trích](https://news.pchome.com.tw/living/imedia/20260409/index-77572040068611287009.html) — Bản ghi chép sự kiện vượt quá mười mươi ngàn chữ ký ngày 9 tháng 4 năm 2026 yêu cầu hoãn quy định mới, bao gồm lời phê bình của các tổ chức dân sự về cuộc họp đóng cửa.
+[^2]: [PChome News: Quy định mới về thuốc thú cưng gây tranh cãi! 100.000 người ký tên yêu cầu tạm hoãn; Cục Kiểm dịch bị chỉ trích là thiếu minh bạch khi cuộc họp tham vấn chung biến thành họp kín vào ngày mai](https://news.pchome.com.tw/living/imedia/20260409/index-77572040068611287009.html) — Ghi chép về sự kiện vượt mốc 100.000 chữ ký yêu cầu tạm hoãn quy định mới vào ngày 9 tháng 4 năm 2026, bao gồm cả những chỉ trích của các tổ chức dân sự đối với cuộc họp kín.
 
-[^3]: [Mẹ em bé: Coi bác sĩ thế mà không thể dùng thuốc? 2026 quy định thuốc thú cưng mới hướng dẫn nguyễn: 8.000 chủ em bé sườn lo ký yêu cầu](https://www.mombaby.com.tw/articles/9936564) — Con số cụ thể 701 loại thuốc chỉ khoảng 144 loại hoàn thành đăng ký, khí y tế không đăng ký, cùng với cảnh báo của công hội thú y về gián đoạn y tế khẩn cấp động vật.
+[^3]: [Mama Baby: Đi khám bác sĩ nhưng không được dùng thuốc? Tổng hợp quy định mới về thuốc thú cưng năm 2026: 8.000 chủ nuôi đang lo lắng ký tên kiến nghị](https://www.mombaby.com.tw/articles/9936564) — Các con số cụ thể như trong tổng số 701 loại dược phẩm chỉ có khoảng 144 loại hoàn tất đăng ký, và số lượng khí y tế đăng ký bằng không, cùng với cảnh báo của Hiệp hội Thú y về việc gián đoạn điều trị cấp cứu cho động vật.
 
-[^4]: [Bộ Nông nghiệp: Những năm gần đây tình hình phát triển ngành công nghiệp thú cưng ở Đài Loan và các biện pháp quản lý liên quan](https://www.moa.gov.tw/ws.php?id=2446815) — Thống kê chính thức số lượng chó mèo được đăng ký ở Đài Loan vượt quá 3 triệu con, quy mô ngành công nghiệp thú cưng toàn bộ, phân tích thị trường tỉ lệ hộ nuôi 28,05%.
+[^4]: [Bộ Nông nghiệp: Tình hình phát triển ngành công nghiệp thú cưng tại Đài Loan những năm gần đây và các biện pháp quản lý liên quan](https://www.moa.gov.tw/ws.php?id=2446815) — Thống kê chính thức về số lượng chó mèo đã đăng ký tại Đài Loan vượt quá 3 triệu con, quy mô tổng thể của ngành công nghiệp thú cưng và phân tích thị trường với tỷ lệ hộ nuôi đạt 28,05%.
 
-[^5]: [Kho pháp luật quốc gia: Luật dược](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001) — Lịch sử phát triển 《Luật dược》được xây dựng năm 1970, sửa đổi lớn lần đầu vào năm 1979; Điều 50 hạn chế đối tượng bán thuốc theo đơn, Điều 33 hạn chế phạm vi quảng bá của nhân viên bán thuốc của công ty, đầy đủ nội dung điều khoản.
+[^5]: [Cơ sở dữ liệu Pháp luật Toàn quốc: Luật Dược phẩm](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001) — Lịch sử hình thành của 《Luật Dược phẩm》 được ban hành năm 1970 và lần sửa đổi lớn đầu tiên vào năm 1979; toàn văn Điều 50 về hạn chế đối tượng bán thuốc kê đơn và Điều 33 về hạn chế phạm vi tiếp thị của nhân viên kinh doanh dược phẩm.
 
-[^6]: [Kho pháp luật quốc gia: Luật bảo vệ động vật](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130015) — Nội dung Điều 4 của 《Luật bảo vệ động vật》năm 2015 được sửa đổi, mới thêm "khi động vật cần thuốc để điều trị bệnh mà thiếu, có thể do bộ chủ quản trung ương công bố cho phép dùng thuốc nhân dùng" cơ sở pháp lý.
+[^6]: [Cơ sở dữ liệu Pháp luật Toàn quốc: Luật Bảo vệ Động vật](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130015) — Điều 4 của 《Luật Bảo vệ Động vật》 theo bản sửa đổi năm 2015, bổ sung căn cứ pháp lý: "Khi động vật thiếu các loại thuốc cần thiết để điều trị bệnh, cơ quan quản lý trung ương có thể công bố cho phép sử dụng thuốc dùng cho người".
 
-[^7]: [Phong trào pháp luật trắng: Thuốc nhân dùng và hàng nước ngoài, tranh cãi năm mười của ngành thú y bị treo lơ lửng](https://plainlaw.me/subject/Human-medicine-parallel-goods-and-the-veterinarian-community) — Bắt đầu và kết thúc vụ động vật giả năm 2012, phân tích lịch sử khuôn khổ ngành công nghiệp dùng thuốc thú y, dữ liệu nền bố cảnh dùng thuốc hàng nước ngoài và nhân dùng lâu dài lưu thông.
+[^7]: [Phong trào Ngôn ngữ Pháp luật Bình dân: Thuốc người và hàng xách tay, tranh cãi kéo dài thập kỷ trong giới thú y](https://plainlaw.me/subject/Human-medicine-parallel-goods-and-the-veterinarian-community) — Diễn biến của vụ án thuốc giả động vật năm 2012, phân tích lịch sử cấu trúc ngành công nghiệp dược phẩm thú y, và bối cảnh lưu thông lâu dài của thuốc xách tay cùng thuốc dùng cho người.
 
-[^8]: [Vòng xoay: 《Đấu trường tách dược》——sổ tay sự kiện tranh cãi bác sĩ thú y dùng thuốc nhân dùng](https://wuo-wuo.com/infographics/lazypack/1277-drdruganddrvet) — Danh sách thời gian đầy đủ tranh cãi dùng thuốc thú y được vòng xoay sắp xếp, bao gồm khoảng thời gian mười năm rỗng của thuốc tim Pimobendan, khu vực xám pháp luật của thuốc khối u tế bào mỡ chó Palladia những ví dụ trường hợp cụ thể, cũng như lịch sử thúc đẩy từ 2014 tới nay từng giai đoạn.
+[^8]: [Wowo: 《Đấu trường chia tay Y - Dược》 —— Nhật ký các sự kiện tranh cãi về việc bác sĩ thú y sử dụng thuốc người](https://wuo-wuo.com/infographics/lazypack/1277-drdruganddrvet) — Dòng thời gian đầy đủ về các tranh cãi trong sử dụng thuốc thú y do Wowo tổng hợp, bao gồm các trường hợp cụ thể như khoảng trống 10 năm của thuốc tim mạch Pimobendan, vùng xám pháp lý của thuốc đích điều trị u tế bào Mast Palladia, và lịch sử thúc đẩy qua các giai đoạn từ năm 2014 đến nay.
 
-[^9]: [Bàn luận nhân dân: Trần Lăng/những quy định gây khó dễ, tranh cãi dùng thuốc động vật bị bỏ bê: quan sát từ một bác sĩ thú y hành nghề](https://opinion.udn.com/opinion/story/10124/6287495) — Mô tả trực tiếp bởi bác sĩ thú y Trần Lăng về các khó khăn dùng thuốc lâm sàng: hạn chế ba loại kháng sinh hợp pháp cephalexin, Baytril, cefovecin, tính chất liều lượng kinh tế động vật không phù hợp với động vật nhỏ, luận điểm cốt lõi "thuốc là thuốc thôi" và "bếp dầu khó nấu nếu không có gạo".
+[^9]: [Mingren Tang: Trần Lăng / Quy định gây trở ngại, tranh cãi về thuốc dùng cho động vật bị ngó lơ: Quan sát hành nghề của một bác sĩ thú y](https://opinion.udn.com/opinion/story/10124/6287495) — Mô tả trực tiếp của bác sĩ thú y Trần Lăng về những khó khăn trong lâm sàng: sự hạn chế của ba loại kháng sinh hợp pháp là cephalexin, Baytril, cefovecin; việc các dạng bào chế dành cho động vật kinh tế không phù hợp với động vật nhỏ; và các luận điểm cốt lõi giữa "thuốc cũng chỉ là thuốc" với "người khéo đến mấy cũng khó nấu cơm khi không có gạo".
 
-[^10]: [Những nhận xét quan trọng: Động vật có thể không có thể sử dụng thuốc nhân dùng để điều trị? Giao Du Cao mở "hộp Pandora" gây ra bao vây bác sĩ thú y và chủ nuôi thú cưng](https://www.thenewslens.com/article/164949) — Nội dung dự thảo 《Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế》năm 2018, mở rộng 600 loại thuốc nhân dùng cho quy hoạch cụ thể của bác sĩ thú y, cùng với khuôn khổ tranh cãi sau đó hoàn chỉnh.
+[^10]: [Critical Watch: Động vật có được sử dụng thuốc của con người để điều trị không? Cao Gia Du mở ra "chiếc hộp Pandora" dẫn đến sự công kích từ bác sĩ thú y và chủ nuôi](https://www.thenewslens.com/article/164949) — Nội dung dự thảo đầu tiên của 《Biện pháp quản lý việc sử dụng thuốc dùng cho người đối với chó, mèo và động vật không phải động vật kinh tế》 năm 2018, kế hoạch cụ thể về việc mở cửa cho 600 loại thuốc dùng cho người, và toàn bộ bối cảnh tranh cãi sau đó.
 
-[^11]: [Thời báo tự do: Hiệp hội dược sĩ lại nhấn mạnh ủng hộ quy định mới chuyển đổi thuốc nhân sang bảo vệ động vật Nhóm bảo tồn bản hoang yêu cầu hoãn lại vô thời hạn](https://news.ltn.com.tw/news/Taipei/breakingnews/5398300) — Tuyên bố vị trí chính thức của Hội đồng Hiệp hội Dược sĩ Toàn quốc, sự khăng khăng của nguyên tắc tách dược, cũng như bác bỏ lập luận "tỉ lệ đắc ký không đủ là hiệp hội dược sĩ chặn".
+[^11]: [Liberty Times: Hiệp hội Dược sĩ tái khẳng định ủng hộ quy định mới chuyển thuốc người thành thuốc thú y; Các nhóm bảo tồn động vật hoang dã yêu cầu trì hoãn vô thời hạn](https://news.ltn.com.tw/news/Taipei/breakingnews/5398300) — Tuyên bố lập trường chính thức của Liên đoàn Hiệp hội Dược sĩ toàn quốc, sự kiên định đối với nguyên tắc tách biệt giữa y tế và dược phẩm, và sự bác bỏ đối với nhận định cho rằng "việc đăng ký không đủ là do dược sĩ ngăn cản".
 
-[^12]: [Như trên](https://wuo-wuo.com/infographics/lazypack/1277-drdruganddrvet) — Nguyên văn của tuyên bố Hội đồng Hiệp hội Bác sĩ Thú y Toàn quốc ngày 17 tháng 6 năm 2019 và bối cảnh, bao gồm câu nói "dược sĩ hãy để cho động vật một con đường y tế thông thoáng và rộng rãi" gốc.
+[^12]: [Như trên](https://wuo-wuo.com/infographics/lazypack/1277-drdruganddrvet) — Nguyên văn và bối cảnh tuyên bố của Liên đoàn Hiệp hội Thú y toàn quốc vào ngày 17 tháng 6 năm 2019, bao gồm câu nói gốc: "Hiệp hội Dược sĩ để lại cho động vật một con đường sức khỏe rộng mở".
 
-[^13]: [Tin tức nhân dân: Chuyên đổi thuốc nhân sang bảo vệ động vật gây tranh cãi Hiệp hội dược sĩ làm rõ: sơ suất hành chính dẫn tỉ lệ đắc ký không đủ không phải hiệp hội dược sĩ chặn](https://www.peoplenews.tw/articles/healthcare/25801) — Buộc tội của hiệp hội dược sĩ về tỉ lệ không đủ đắc ký dẫn tới sơ suất hành chính công khai, ba điểm thống nhất được Cục dược phẩm Bộ Y tế Phúc lợi hòa giải ngày 18 tháng 6 năm 2019.
+[^13]: [People News: Chuyển thuốc người sang thuốc thú cưng gây tranh cãi; Hiệp hội Dược sĩ làm rõ: Sự chậm trễ trong hành chính dẫn đến việc đăng ký không đủ, không phải do dược sĩ ngăn cản](https://www.peoplenews.tw/articles/healthcare/25801) — Cáo buộc công khai của Hiệp hội Dược sĩ về việc sự trì trệ trong quản lý hành chính dẫn đến tỷ lệ đăng ký thấp, và ba điểm đồng thuận được điều phối bởi Cục Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi vào ngày 18 tháng 6 năm 2019.
 
-[^14]: [Như trên](https://www.peoplenews.tw/articles/healthcare/25801) — Hội đồng Hiệp hội Dược sĩ Toàn quốc nhấn mạnh "quy định đã được hoàn tất từ năm 2024, cấp khoảng thời gian hoãn lại hai năm", tuyên bố vị trí chính thức tự xưng là "người phối hợp chứ không phải người phản đối" về dùng thuốc nhân dùng điều trị động vật.
+[^14]: [Như trên](https://www.peoplenews.tw/articles/healthcare/25801) — Liên đoàn Hiệp hội Dược sĩ nhấn mạnh "Biện pháp đã được quyết định từ năm 2024, cho phép thời gian đệm hai năm", cùng tuyên bố lập trường chính thức tự nhận là "người hợp tác chứ không phải người phản đối".
 
-[^15]: [Vòng xoay: Một tranh chấp y tế, tình cờ tiết lộ khó khăn dùng thuốc bác sĩ thú y](https://wuo-wuo.com/report/newsfollow/1532-vet-medicine-0505?showall=1) — Dữ liệu thống kê hơn 70% kháng sinh nhân dùng của Đài Loan chảy vào động vật, lý thuyết giám sát kháng thuốc, cũng như lập luận hiệp hội dược sĩ nhấn mạnh sự cần thiết của kiểm tra bên thứ ba.
+[^15]: [Wowo: Từ một vụ tranh chấp y tế, tình cờ hé lộ khó khăn trong việc dùng thuốc của bác sĩ thú y](https://wuo-wuo.com/report/newsfollow/1532-vet-medicine-0505?showall=1) — Dữ liệu thống kê cho thấy hơn 70% lượng kháng sinh dùng cho người tại Đài Loan chảy sang động vật, các luận điểm về giám sát kháng thuốc, và lập luận của Hiệp hội Dược sĩ về sự cần thiết của việc kiểm tra từ bên thứ ba.
 
-[^16]: [TVBS: Mở hộp Pandora! Kiểm soát bác sĩ thú y dùng thuốc bị cấm Giao Du Cao bị chỉ trích "lầm lạc trọng điểm" xin lỗi](https://news.tvbs.com.tw/politics/1780846) — Bắt đầu và kết thúc sự kiện bài đăng Facebook của nữ đại biểu Lương Giai Du cuối tháng 4 năm 2022 buộc tội bác sĩ thú y dùng thuốc bất hợp pháp, ghi chép hoàn chỉnh xóa bài sau xin lỗi.
+[^16]: [TVBS: Mở ra chiếc hộp Pandora! Cáo buộc bác sĩ thú y dùng thuốc cấm, Cao Gia Du bị chỉ trích vì "nhầm lẫn trọng tâm" và phải xin lỗi](https://news.tvbs.com.tw/politics/1780846) — Toàn bộ hồ sơ về diễn biến sự việc Nghị sĩ Cao Gia Du đăng bài trên Facebook cáo buộc bác sĩ thú y sử dụng thuốc trái phép vào cuối tháng 4 năm 2022, cùng với việc xóa bài để xin lỗi sau đó.
 
-[^17]: [Thời báo tự do: Lương Giai Du kiểm soát bác sĩ thú y dùng thuốc bất hợp pháp bị chỉ trích Luật sư chỉ ra khó khăn thực tế](https://news.ltn.com.tw/news/politics/breakingnews/3911411) — Những phản ứng bao vây trong cộng đồng chủ nuôi thú cưng và cộng đồng thú y sau sự kiện Lương Giai Du, phân tích của luật sư về khó khăn thực tế của pháp luật, cũng như ghi chép "người duy trì đại biểu sẽ giết những con chó mà chúng tôi đang cứu" v.v. những phản ứng chủ nuôi thú cưng trực tiếp.
+[^17]: [Liberty Times: Bị chỉ trích vì cáo buộc bác sĩ thú y dùng thuốc trái phép, Cao Gia Du dù xóa bài vẫn bị phản ứng dữ dội; Luật sư chỉ ra khó khăn thực tế](https://news.ltn.com.tw/news/politics/breakingnews/3911411) — Ghi chép về làn sóng phản đối từ cộng đồng chủ nuôi và cộng đồng bác sĩ thú y sau sự việc của Cao Gia Du, phân tích của luật sư về những khó khăn pháp lý thực tế, cùng phản ứng trực tiếp từ các chủ nuôi như "Nghị sĩ, bà sẽ làm hại những chú chó mà chúng tôi đang cứu".
 
-[^18]: [NOWnews: Kiểm soát gây tranh cãi dùng thuốc thú y Lương Giai Du: tình cờ mở chiếc hộp Pandora](https://www.nownews.com/news/5791663) — Sự phản tỉnh của sự kiện Lương Giai Du sau khi được phỏng vấn, chính thức thừa nhận từ đầu từ "mở chiếc hộp Pandora" của đại biểu.
+[^18]: [NOWnews: Chất vấn gây tranh cãi về việc sử dụng thuốc của bác sĩ thú y; Cao Gia Du: Vô tình mở ra chiếc hộp Pandora](https://www.nownews.com/news/5791663) — Sự hối lỗi của Cao Gia Du trong các cuộc phỏng vấn sau sự việc, bao gồm nguyên văn lời của Nghị sĩ khi thừa nhận đã "vô tình mở ra chiếc hộp Pandora".
 
-[^19]: [ETtoday thú cưng mây: Lương Giai Du kiểm soát bác sĩ thú y dùng thuốc bất hợp pháp họp chung khẩn cấp Hứa chủ nuôi "bệnh viện không cho thuốc có thể liên lạc tôi"](https://pets.ettoday.net/news/2242745) — Ghi chép hoàn chỉnh Lương Giai Du triệu tập cuộc họp hòa giải đa bộ, ba điểm nhất trí (nới lỏng điều kiện nhập khẩu, tăng tốc độ xem xét, lập nền tảng khẩn cấp dùng thuốc thú cưng).
+[^19]: [ETtoday Pet Cloud: Cao Gia Du khẩn trương tổ chức họp sau cáo buộc bác sĩ thú y dùng thuốc trái phép; Cam kết với chủ nuôi "Nếu bệnh viện không cấp thuốc có thể liên hệ tôi"](https://pets.ettoday.net/news/2242745) — Hồ sơ đầy đủ về việc Cao Gia Du triệu tập cuộc họp điều phối liên bộ, đạt được ba đồng thuận (nới lỏng điều kiện nhập khẩu, đẩy nhanh thẩm định, thiết lập nền tảng thuốc khẩn cấp cho thú cưng).
 
-[^20]: [Như trên](https://www.nownews.com/news/5791663) — Nguồn gốc của "tình cờ mở chiếc hộp Pandora" nguyên văn của Lương Giai Du, bao gồm tuyên bố tự kiểm thảo "lầm lạc trọng điểm" sau sự kiện.
+[^20]: [Như trên](https://www.nownews.com/news/5791663) — Nguồn trích dẫn nguyên văn lời nói "vô tình mở ra chiếc hộp Pandora" của Cao Gia Du, bao gồm cả những phát biểu tự kiểm điểm về việc "đã nhầm lẫn trọng tâm" sau sự việc.
 
-[^21]: [Như trên](https://pets.ettoday.net/news/2242745) — Ghi chép bản vá chính trị Lương Giai Du hứa chủ nuôi "bệnh viện không cho thuốc có thể liên lạc tôi", cũng như nội dung ba điểm nhất trí của cuộc họp hòa giải đa bộ cụ thể.
+[^21]: [Như trên](https://pets.ettoday.net/news/2242745) — Ghi chép về cam kết chính trị của Cao Gia Du với chủ nuôi rằng "Nếu bệnh viện không cấp thuốc có thể liên hệ tôi", cũng như nội dung cụ thể của ba đồng thuận trong cuộc họp điều phối liên bộ.
 
-[^22]: [Thời báo tự do: Thuốc cấm giết chó vụ đầu tiên bác sĩ thú y bị phán quyết Chủ nuôi: tòa án còn công đạo](https://news.ltn.com.tw/news/life/breakingnews/4987973) — Phán quyết tháng 8 năm 2024 của Toà án Đất Đai Đài Bắc về vụ Angel, trở thành vụ đầu tiên ở Đài Loan được phán quyết có tội của bác sĩ thú y vì sử dụng thuốc động vật chưa được phê duyệt dẫn tới tử vong động vật, bà Lâm nhận được phần thưởng báo cáo lần đầu tiên 150.000 đồng.
+[^22]: [Liberty Times: Trường hợp đầu tiên bác sĩ thú y bị kết án vì thuốc cấm khiến chó tử vong; Chủ nuôi: Tòa án đã trả lại công lý](https://news.ltn.com.tw/news/life/breakingnews/4987973) — Bản án của Tòa án Địa phương Đài Bắc đối với vụ án Angel vào tháng 8 năm 2024, trở thành trường hợp đầu tiên tại Đài Loan một bác sĩ thú y bị kết tội khiến động vật tử vong do sử dụng thuốc dùng cho động vật chưa được phê duyệt; bà Lâm đã được trao khoản tiền thưởng tố giác thuốc dùng cho động vật đầu tiên trị giá NT$150,000.
 
-[^23]: [Như trên](https://news.ltn.com.tw/news/life/breakingnews/4987973) — Nguồn "Angel kèm theo tôi nhiều năm, bây giờ tòa án cho cả hai chúng ta lẽ phải" nguyên văn của bà Lâm, cùng với chi tiết tình hình vụ Palladia dùng thuốc chưa được phê duyệt và tử vong suy thận cấp tính.
+[^23]: [Như trên](https://news.ltn.com.tw/news/life/breakingnews/4987973) — Nguồn trích dẫn nguyên văn lời của bà Lâm: "Angel đã ở bên tôi rất nhiều năm, giờ đây tòa án đã trả lại công lý cho chúng tôi", cùng chi tiết vụ án về việc sử dụng thuốc Palladia chưa được phê duyệt dẫn đến tử vong do suy thận cấp.
 
-[^24]: [Bộ Nông nghiệp Cục kiểm dịch: nền tảng cấp cứu cần dùng thuốc nhân cho thú cưng](https://www.aphia.gov.tw/ws.php?id=21064) — Công bố phiên bản chính thức của 《Hướng dẫn quản lý sử dụng thuốc nhân dùng cho chó, mèo và động vật không phải sinh kế》ngày 26 tháng 2 năm 2024, khoảng thời gian hoãn lại hai năm, ngày có hiệu lực 1 tháng 7 năm 2026 tài liệu chính thức ghi chép.
+[^24]: [Cục Phòng chống và Kiểm tra Nông nghiệp: Nền tảng nhu cầu khẩn cấp thuốc dùng cho người để điều trị thú cưng](https://www.aphia.gov.tw/ws.php?id=21064) — Hồ sơ văn bản chính thức về việc công bố "Biện pháp quản lý sử dụng thuốc dùng cho người đối với chó, mèo và động vật không phải là động vật kinh tế" phiên bản chính thức ngày 26 tháng 2 năm 2024, thời gian đệm hai năm và ngày thực thi là 1 tháng 7 năm 2026.
 
-[^25]: [Usnews liên hợp: Cuộc họp chính sách thuốc thú cưng mới hôm nay Các tổ chức dân sự kêu gọi: đừng trở thành cuộc chiến quyền lực nhóm lợi ích](https://udn.com/news/story/7470/9433141) — Tiến độ cụ thể tháng 4 năm 2026 trong 701 loại thuốc nhân dùng công bố chỉ 144 loại hoàn thành đắc ký, liên minh bảo vệ động vật yêu cầu các tổ chức bảo vệ động vật và đại diện chủ nuôi thú cưng nên được bao gồm trong các đối tượng tham vấn.
+[^25]: [United Daily News: Nghiên cứu quy định mới về sử dụng thuốc cho thú cưng; Các tổ chức dân sự kêu gọi: Đừng biến thành cuộc tranh giành quyền lực giữa các nhóm nghề nghiệp](https://udn.com/news/story/7470/9433141) — Tiến độ cụ thể khi chỉ có 144 trong số 701 loại thuốc dùng cho người được công bố tính đến tháng 4 năm 2026 đã hoàn tất đăng ký; yêu cầu của Liên minh Bảo vệ Động vật về việc đối tượng tham vấn cần bao gồm các tổ chức bảo vệ động vật và đại diện chủ nuôi.
 
-[^26]: [Viện Lập pháp: Phân tích tranh chấp về động vật sử dụng thuốc nhân dùng](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=186574) — Phân tích chính sách của Cục pháp chế Viện Lập pháp về tranh cãi động vật sử dụng thuốc nhân dùng, bao gồm phân tích tương tác lẫn nhau của ba luật 《Luật dược》《Luật bảo vệ động vật》《Luật quản lý thuốc động vật》.
+[^26]: [Lập pháp viện: Nghiên cứu về tranh cãi trong việc sử dụng thuốc dùng cho người trên động vật](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=186574) — Nghiên cứu chính sách của Cục Pháp chế Lập pháp viện về các tranh cãi trong việc sử dụng thuốc dùng cho người trên động vật, bao gồm phân tích sự tương tác giữa ba đạo luật: 《Luật Dược phẩm》, 《Luật Bảo vệ Động vật》 và 《Luật Quản lý Thuốc dùng cho Động vật》.
 
-[^27]: [TaroNews: Thuốc nhân dùng cho chó mèo Bộ Nông nghiệp: nếu công tác khó được, sẽ không vội vàng lên đường](https://living.taronews.tw/2026/04/09/1171142/) — Bộ Nông nghiệp ngày 9 tháng 4 năm 2026 trả lời với truyền thông nguyên văn "nếu thực tế lâm sàng vẫn gặp khó khăn, sẽ không vội vàng triển khai" nguồn gốc.
+[^27]: [TaroNews: Sử dụng thuốc người cho chó mèo; Bộ Nông nghiệp: Nếu thực tế khó triển khai sẽ không vội vàng áp dụng](https://living.taronews.tw/2026/04/09/1171142/) — Nguồn trích dẫn nguyên văn phản hồi chính thức của Bộ Nông nghiệp đối với truyền thông vào ngày 9 tháng 4 năm 2026: "Nếu trên thực hành lâm sàng vẫn còn nhiều trở ngại, chúng tôi sẽ không mạo hiểm vội vàng triển khai".
 
-[^28]: [Vocus: 2026 quy định thuốc thú cưng mới "thiết kế hiện tại không phải để bảo vệ động vật, mà là để ngăn chặn nó được cứu"](https://vocus.cc/article/69d5fba3fd89780001a17d05) — Mối quan tâm cụ thể của bác sĩ thú y về khí y tế không thể cung cấp kịp thời, tính cấp thiết của sử dụng khí oxy trong bối cảnh khẩn cấp, cũng như lý thuyết hiện trường "trong vòng 30 phút đi xe từ nhà không có phòng khám dược 24 giờ bán khí y tế".
+[^28]: [Vocus: Quy định mới về thuốc cho thú cưng năm 2026 - "Chế độ hiện tại không phải để bảo vệ động vật, mà là ngăn cản chúng được cứu chữa"](https://vocus.cc/article/69d5fba3fd89780001a17d05) — Những lo ngại cụ thể của bác sĩ thú y về việc không thể cung cấp kịp thời khí y tế, nhu cầu cấp thiết về sử dụng oxy trong các tình huống cấp cứu, và lập luận tại hiện trường về việc "không có hiệu thuốc khí y tế hoạt động 24 giờ trong phạm vi lái xe 30 phút".
 
-[^29]: [Nền tảng tham gia chính sách công cộng: Xin sửa đổi 《Luật dược》xóa bỏ khung hạn chế "sử dụng thuốc nhân dùng" làm trung tâm, trước khi sửa đổi xin hoãn lại triển khai 7/1 quy định động vật mới](https://join.gov.tw/idea/detail/bd6f477a-ad26-4d39-89c0-5b591b73708c) — Nguồn gốc nguyên văn của sổ tay chữ ký chủ nuôi thú cưng tháng 4 năm 2026, khuôn khổ đòi hỏi, ghi chép chính thức vượt quá mười mươi ngàn chữ ký.
+[^29]: [Nền tảng Tham gia Chính sách Công: Kiến nghị sửa đổi 《Luật Dược phẩm》, xóa bỏ cấu trúc hạn chế lấy "thuốc dùng cho người" làm trung tâm, và tạm hoãn thực hiện quy định mới về động vật ngày 1/7 trước khi việc sửa luật hoàn tất](https://join.gov.tw/idea/detail/bd6f477a-ad26-4d39-89c0-5b591b73708c) — Nguồn trích dẫn nguyên văn bản kiến nghị của các chủ nuôi vào tháng 4 năm 2026, cấu trúc yêu cầu và hồ sơ chính thức về việc vượt qua mốc 100.000 chữ ký.
 
-[^30]: [Hiệp hội Bác sĩ Thú y Hoa Kỳ: Luật Làm Rõ Sử Dụng Thuốc Cho Động Vật (AMDUCA)](https://www.avma.org/resources-tools/animal-health-and-welfare/animal-health/amduca) — Giải thích chính thức của Hiệp hội Bác sĩ Thú y Mỹ về các nguyên tắc cốt lõi của AMDUCA năm 1994, bao gồm khung kiến trúc mối quan hệ VCPR, điều kiện cấp quyền sử dụng ngoài nhãn, và so sánh hệ thống dùng thuốc động vật Mỹ trước và sau 1994.
+[^30]: [Hiệp hội Y khoa Thú y Hoa Kỳ: Đạo luật làm rõ việc sử dụng thuốc điều trị cho động vật (AMDUCA)](https://www.avma.org/resources-tools/animal-health-and-welfare/animal-health/amduca) — Giải thích chính thức của Hiệp hội Thú y Hoa Kỳ về các nguyên tắc cốt lõi của AMDUCA năm 1994, bao gồm cấu trúc quan hệ bác sĩ - bệnh nhân VCPR, các điều kiện ủy quyền sử dụng ngoài nhãn (extralabel use), và sự đối chiếu giữa chế độ thuốc dùng cho động vật tại Hoa Kỳ trước và sau năm 1994.
 
-[^31]: [Bộ Nông lâm ngư sản Nhật: Tổng quan hệ thống dược phẩm động vật ở Nhật Bản](https://www.maff.go.jp/nval/bunya/pdf/yakujigaiyo071217.pdf) — Tổng quan chính thức hệ thống dược phẩm động vật Nhật Bản, bao gồm khuôn khổ quản lý thống nhất thuốc động vật và thuốc nhân dùng của 《Luật dược phẩm, thiết bị y tế, v.v.》, cũng như điều khoản ngoại lệ sản xuất/nhập khẩu của bác sĩ thú y và cơ sở chẩn đoán động vật.
+[^31]: [Bộ Nông Lâm Thủy sản Nhật Bản: Tổng quan về chế độ quản lý dược phẩm dành cho động vật tại Nhật Bản](https://www.maff.go.jp/nval/bunya/pdf/yakujigaiyo071217.pdf) — Tổng quan chính thức về chế độ thuốc dành cho động vật tại Nhật Bản, bao gồm khung pháp lý theo "Luật Dược phẩm và Thiết bị Y tế" nhằm quản lý thống nhất thuốc dùng cho động vật và người, cùng các điều khoản ngoại lệ về việc sản xuất/nhập khẩu dành cho bác sĩ thú y và chủ cơ sở khám chữa bệnh cho động vật.
 
-[^32]: [Tạp chí công nghệ toàn cầu: Ba mươi phần trăm Đài Loan nuôi thú cưng, quy mô thị trường vượt quá 500 tỷ! Hy vọng hoàn thiện chuỗi sản xuất từ sinh tới chết](https://news.gbimonthly.com/tw/article/show.php?num=63115) — Phân tích thị trường toàn bộ quy mô thị trường thú cưng Đài Loan vượt quá 500 tỷ đồng, tỉ lệ hộ nuôi 28,05%, tỷ lệ tăng hàng năm 8,89%, bao gồm dữ liệu cấu trúc thức ăn thú cưng chiếm 50% toàn bộ.
+[^32]: [Tạp chí Sinh học Toàn cầu: 30% hộ gia đình Đài Loan nuôi thú cưng, quy mô thị trường vượt 50 tỷ Đài tệ! Kỳ vọng hoàn thiện chuỗi cung ứng từ khi sinh ra đến khi mất đi](https://news.gbimonthly.com/tw/article/show.php?num=63115) — Phân tích thị trường với quy mô tổng thể tại Đài Loan vượt quá NT$50 tỷ, tỷ lệ hộ nuôi đạt 28,05% và tốc độ tăng trưởng hàng năm là 8,89%, bao gồm dữ liệu cấu trúc cho thấy thực phẩm thú cưng chiếm 50% toàn bộ thị trường.
 
-[^33]: [CIO Đài Loan: Dịch bệnh tình cờ tăng tốc phát triển kinh tế thú cưng toàn cầu](https://www.cio.com.tw/outbreak-accelerates-global-pet-economic-development/) — Quy mô thị trường dược phẩm động vật toàn cầu 478,8 tỷ đô la Mỹ, tỷ lệ tăng phức hợp hàng năm 5,4%, so sánh quy mô thị trường quốc tế Đài Loan.
+[^33]: [CIO Taiwan: Đại dịch vô tình thúc đẩy sự phát triển của nền kinh tế thú cưng toàn cầu](https://www.cio.com.tw/outbreak-accelerates-global-pet-economic-development/) — Dữ liệu về quy mô thị trường thuốc dành cho động vật toàn cầu đạt 47,88 tỷ USD, tốc độ tăng trưởng kép hàng năm là 5,4%, cùng các số liệu so sánh quy mô giữa thị trường Đài Loan và quốc tế.

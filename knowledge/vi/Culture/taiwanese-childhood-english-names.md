@@ -1,18 +1,18 @@
 ---
-title: 'Những cái tên Anh văn trong tuổi thơ người Đài Loan: Mary, Kevin và quyền lực đặt tên của cô giáo'
-description: 'Từ trang giáo trình cho tới mã Romanization hộ chiếu, rồi đến cốc cà phê Starbucks, cái tên đó từ chưa bao giờ là bạn chọn. Một lộ trình từ năm 1983 (Karen Hess), 1987 (Sesame English "NO CHINESE, ENGLISH PLEASE") cho tới 2024 (Viện Lập pháp Đài Loan cho phép chỉ ghi tên tộc), về một lịch sử đặt tên chính thức trong 30 giây giây im lặng đó.'
+title: 'Tên tiếng Anh của người Đài Loan khi còn nhỏ: Mary, Kevin và quyền đặt tên của giáo viên trung tâm dạy thêm'
+description: 'Ngày khai giảng đầu tiên, giáo viên tiếng Anh nhìn danh sách, đặt tên cho Trương Tam là John, cho A Đào là Mary, không ai giơ tay nói mình đã có tên. Năm 1983, Hà Gia Nhân mở trường phân hiệu đầu tiên, Kiddy Castle, Giraffe English, Sesame Street English tiếp tục được thành lập. Nghiên cứu cho thấy, tên tiếng Anh đầu tiên của đa số thanh niên Đài Loan đến từ giáo viên tiếng Anh đầu tiên, 70,6% nằm trong top 1000 tên truyền thống của SSA Mỹ. Từ ba hệ bính âm hộ chiếu, thẩm vấn tại hải quan sân bay, đến năm 2024 《Điều lệ Danh tính》 sửa đổi cho phép người bản địa đăng ký riêng danh tộc, hành động đặt tên bị chỉ định chưa bao giờ bị bãi bỏ, chỉ thay đổi người cấp tên.'
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
-    'cái tên Anh văn',
-    'trung tâm tiếng Anh cho trẻ',
-    'Karen Hess',
-    'Sesame English',
-    'mã Romanization hộ chiếu',
-    'quyền lực đặt tên',
-    'đặt lại tên cho người bản địa',
-    'tạo tên sắc lệnh',
+    'Tên tiếng Anh',
+    'Lớp Anh ngữ trẻ em',
+    'Hà Gia Nhân',
+    'Sesame Street English',
+    'Bính âm hộ chiếu',
+    'Quyền đặt tên',
+    'Chính danh người bản địa',
+    'Chính sách đổi họ tên theo kiểu Nhật (Sōshi-kaimei)',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-18T17:42:15.107952+00:00'
+translatedAt: '2026-12-05T06:46:34.937326+00:00'
 ---
 
 # Những cái tên Anh văn trong tuổi thơ người Đài Loan: Mary, Kevin và quyền lực đặt tên của cô giáo
