@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T06:05:10+08:00",
-    "zhCommitHead": "eef0833027",
+    "lastUpdated": "2026-12-06T06:25:45+08:00",
+    "zhCommitHead": "dc96948723",
     "totalZh": 1210,
     "activeLanguages": [
       "en",
@@ -44,34 +44,34 @@
       },
       "es": {
         "total_zh": 1210,
-        "fresh": 1170,
+        "fresh": 1171,
         "stale": 11,
-        "metadata_stale": 22,
+        "metadata_stale": 21,
         "missing": 7,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1210,
-        "fresh": 1173,
+        "fresh": 1174,
         "stale": 7,
         "metadata_stale": 24,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1210,
-        "fresh": 1168,
+        "fresh": 1169,
         "stale": 15,
-        "metadata_stale": 19,
+        "metadata_stale": 18,
         "missing": 8,
         "orphan": 0
       },
       "id": {
         "total_zh": 1210,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 10,
         "metadata_stale": 23,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "pt": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1210,
-        "fresh": 1126,
+        "fresh": 1127,
         "stale": 29,
         "metadata_stale": 48,
-        "missing": 7,
+        "missing": 6,
         "orphan": 0
       }
     },
@@ -14532,7 +14532,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-05T22:07:32.446508+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 45521,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -80999,7 +81012,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T22:17:19.676326+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 52828,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/taiwan-fact-checking-ecosystem.md",
@@ -81040,7 +81066,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/taiwan-fact-checking-ecosystem.md",
+          "translatedFrom": "Society/台灣的事實查核生態.md",
+          "sourceCommitSha": "cc8c43d5f9",
+          "sourceContentHash": "sha256:59ac9b88fba11ba7",
+          "sourceBodyHash": "sha256:fee35c3e948e958c",
+          "translatedAt": "2026-12-05T21:47:55.897867+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 53454,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -227042,20 +227081,18 @@
         "es": {
           "path": "es/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-06-11T16:38:50Z",
+          "translatedAt": "2026-12-05T22:07:06.779951+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 26935,
+          "bytes": 27406,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/taiwan-new-idol-generation.md",
@@ -227078,20 +227115,18 @@
         "vi": {
           "path": "vi/Culture/taiwan-new-idol-generation.md",
           "translatedFrom": "Culture/台灣新偶像世代.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "c1e7d4e276",
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
-          "translatedAt": "2026-08-09T11:16:34+08:00",
+          "translatedAt": "2026-12-06T01:31:03+08:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 30931,
+          "bytes": 32366,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-new-idol-generation.md",
