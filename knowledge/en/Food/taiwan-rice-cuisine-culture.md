@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Rice Food Culture"
-description: 'From 85 kg to 42 kg of rice consumed annually: A food revolution and cultural persistence in a rice island nation'
+title: 'Taiwanese Rice Culture'
+description: 'The average annual rice consumption per person in Taiwan has dropped from 85 kg in 1985 to 42.1 kg in 2024, with meat consumption surpassing grain consumption for the first time in 2022. From the Penglai rice and Hsinchu Jiujiang wind-dried rice noodles of the Japanese colonial period to the North-South Zongzi battle during the Dragon Boat Festival and various festive rice cakes, rice was once the very definition of a "main meal." Facing the waves of dining out, food delivery platforms, and Westernized diets, rice flour baking, local branding, and food and agriculture education are attempting to help this island nation rediscover the sense of ritual in gathering around the table for a meal.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Rice cuisine',
-    'Paddy',
-    'Traditional culture',
-    'Festival foods',
+    'Rice Consumption',
+    'Rice',
+    'Traditional Culture',
+    'Festive Foods',
     'Agriculture',
-    'Dietary change',
+    'Dietary Changes',
   ]
 subcategory: '主食與米麵'
 author: 'Taiwan.md Contributors'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/rice-dumpling-zongzi.webp'
-imageAlt: 'Dragon Boat Festival Zongzi (rice dumplings)'
+imageAlt: 'Zongzi for the Dragon Boat Festival'
 imageCredit: 'WeeWZ / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Rice_Dumpling_(Zongzi).jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f6d049f619'
 sourceContentHash: 'sha256:d06ea631387761c6'
 sourceBodyHash: 'sha256:1e5405f424ed35fc'
-translatedAt: '2026-09-22T04:48:26+08:00'
+translatedAt: '2026-12-05T17:28:13.774746+00:00'
 ---
 
 # Taiwan's Rice Food Culture
