@@ -1,29 +1,33 @@
 ---
-title: '국가인권박물관: 눈물의 비석에 쓰이지 않은 이름들'
-description: '1999년 국제 인권의 날, 리덩후이는 뤼다오에서 직접 「눈물의 비석」 제막식을 열었다. 보양은 스물여덟 글자로 모든 어머니의 긴 밤의 울음을 다 썼지만, 가해자의 이름은 하나도 쓰지 않았다. 6년의 준비, 2018년 현판식, 2025년 예산 동결. 국가가 스스로 저지른 일을 기념하기 위해 스스로 세운 박물관. 계엄 해제 39년 동안 사법 재판을 받은 가해자는 단 한 명도 없다.'
+title: '국가인권박물관: 눈물의 비석에 적히지 않은 이름들'
+description: '2018년 5월 17일, 88세의 정치적 희생자 차이쿤린(蔡焜霖)은 뤼다오(綠島)에서 열린 제막식에서 언젠가 자신의 친구를 죽인 이가 누구인지 알 수 있기를 바란다고 말했다. 국가 스스로가 저지른 일을 기념하기 위해 세운 이 박물관은 16년의 준비 기간과 세 명의 대통령을 거쳐 설립되었으며, 징메이(景美)와 뤼다오 두 곳의 백색공포 기념 구역을 관할하며 9,915건의 재판 대상자 관련 이행기 정의 데이터베이스를 구축했다. 계엄 해제 후 39년 동안 가해자가 사법 심판을 받은 사례는 단 한 건도 없었다. 2025년 1월, 입법원 내 범람파(국민당 및 국민·민중연합) 다수결에 의해 업무비의 30%가 동결되었으나, 107일 후 전액 해제되며 중앙 부처 중 첫 사례가 되었다.'
 date: 2026-05-26
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
     '역사',
     '국가인권박물관',
-    '백색테러',
+    '백색공포',
     '징메이',
     '뤼다오',
-    '전환기 정의',
+    '이행기 정의',
     '메이리다오 사건',
     '타이위안 사건',
-    '보양',
+    '바이양',
     '차이쿤린',
     '계엄',
     '인권',
   ]
-readingTime: 16
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-26
 lastHumanReview: false
-featured: true
+readingTime: 16
+image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
+imageCredit: '總統府'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
 sporeLinks:
   - id: 93
     platform: 'threads'
@@ -32,14 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:e16d4ee42050764a'
 sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-06-16T16:55:29Z'
-image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
-imageCredit: '總統府'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
+translatedAt: '2026-12-05T01:58:29.122676+00:00'
 ---
 
 # 국가인권박물관: 눈물의 비석에 쓰이지 않은 이름들
