@@ -44,6 +44,11 @@ RUN_BASE = Path("/tmp")  # babel-dispatch 的 run dir：/tmp/babel-unified-<時�
 ORPHAN_AFTER_MIN = 30
 # 一次 add→commit（含 prettier 與閘門）幾分鐘內結束；鎖拿超過這個時間，等鎖的人全都會逾時。
 LOCK_STUCK_MIN = 20
+# 交付巡檢（2026-12-06 self-evolve）：三重巡檢量存活與生產，「做好了但沒離開這台機器」
+# 不讓任何一項亮燈。push-every 的年齡門檻是 3 小時，最舊未推 commit 超過兩倍門檻還在，
+# 代表推送迴圈至少有一個門檻週期沒把東西送出去。
+UNDELIVERED_ALERT_H = 6
+PUSH_STATE = REPO / ".taiwanmd" / "babel-push-state.json"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gitlock  # noqa: E402
@@ -184,6 +189,45 @@ def leftover_staged() -> list:
         return []
     staged = [p for p in run(["git", "diff", "--cached", "--name-only", "-z"]).stdout.split("\0") if p]
     return [p for p in staged if run(["git", "diff", "--quiet", "HEAD", "--", p]).returncode == 0]
+
+
+def delivery(now_ts: float | None = None) -> dict:
+    """做好的有沒有離開這台機器。兩個來源各自量：git 直接量（不靠 push-every 活著）、
+    push-every 寫的狀態檔（擋路檔與 diff 摘要，讓 🔴 有收件人）。"""
+    import time as _t
+    now_ts = now_ts or _t.time()
+    ab = run(["git", "rev-list", "--left-right", "--count", "HEAD...origin/main"]).stdout.split()
+    ahead = int(ab[0]) if len(ab) == 2 and ab[0].isdigit() else None
+    stamps = [int(x) for x in run(["git", "log", "origin/main..HEAD", "--format=%at"]).stdout.split()
+              if x.isdigit()]
+    oldest_h = round((now_ts - min(stamps)) / 3600, 1) if stamps else 0.0
+    try:
+        state = json.loads(PUSH_STATE.read_text(encoding="utf-8")) if PUSH_STATE.exists() else {}
+    except (OSError, ValueError):
+        state = {"error": "babel-push-state.json 讀不了"}
+    alert = oldest_h >= UNDELIVERED_ALERT_H or bool(state.get("alert"))
+    return {"ahead": ahead, "oldest_unpushed_h": oldest_h, "alert": alert,
+            "last_push_ok_at": state.get("last_push_ok_at"), "stage": state.get("stage"),
+            "blocked_streak": state.get("blocked_streak"), "blockers": state.get("blockers", []),
+            "state_updated_at": state.get("updated_at")}
+
+
+def delivery_lines(d: dict) -> list:
+    """把交付狀態寫成 log 行；沒事回空清單。"""
+    if not d.get("alert"):
+        return []
+    head = (f"  🔴 做好的沒離開這台機器：ahead {d['ahead']}、最舊未推 {d['oldest_unpushed_h']} 小時"
+            f"（≥ {UNDELIVERED_ALERT_H} 或 push-every 已升級）；上次推送成功 {d.get('last_push_ok_at') or '狀態檔沒有紀錄'}"
+            f"；卡在 {d.get('stage') or '?'}、連續 {d.get('blocked_streak') or 0} 輪")
+    lines = [head]
+    for b in d.get("blockers", [])[:5]:
+        dirty = f"工作樹 +{b.get('added', 0)}/-{b.get('removed', 0)}" if b.get("worktree_dirty") else "工作樹乾淨（衝突）"
+        lines.append(f"    擋路檔 {b.get('path')}：{dirty}；origin 最後一次：{b.get('origin_last') or '?'}")
+        for h in b.get("diff_head", [])[:3]:
+            lines.append(f"      {h}")
+    if d.get("alert") and not d.get("blockers"):
+        lines.append("    狀態檔沒有擋路檔：看 .taiwanmd/babel-push.log 末段，或 push-every 沒在跑（pgrep -f babel-push-every）")
+    return lines
 
 
 TLC_CACHE = REPO / ".taiwanmd" / "target-language-cache.json"
@@ -392,6 +436,8 @@ def build_payload(rows: list) -> dict:
         # gap_total 是工作樹口徑；orphans 是工作樹有、origin 沒有、也沒有產線在管的譯文
         "uncommitted": uncommitted_translations(disp),
         "leftover_staged": leftover_staged(),
+        # 生產≠交付：做好的有沒有離開這台機器（2026-12-06 self-evolve）
+        "delivery": delivery(),
         # gap 算 fresh、實際不是目標語言的譯文（整篇錯語／尾段漂移）
         "language_mismatch": language_mismatch(),
         # gap 算 fresh、內容卻缺一大塊的譯文（截斷／無出處），同一次掃描
@@ -619,6 +665,8 @@ def main():
         log(f"  孤兒 {o['xy'].strip() or '?'} {o['path']}（{o['age_min']} 分鐘未 commit，不在活產線批次）")
     for p in payload["leftover_staged"]:
         log(f"  殘留暫存 {p}（index 跟 HEAD 不同、工作樹跟 HEAD 相同；會擋 push-every 合併 origin）")
+    for line in delivery_lines(payload.get("delivery") or {}):
+        log(line)
     held = gitlock.held_minutes()
     if held is not None and held < 0:
         log(f"  🔴 git 鎖路徑是一般檔案、不是目錄（{-held:.0f} 分鐘），所有等鎖的 commit 與合併都會逾時；下一次拿鎖會自動清掉")

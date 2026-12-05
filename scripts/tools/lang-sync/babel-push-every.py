@@ -56,6 +56,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -69,6 +70,11 @@ import gitlock  # noqa: E402
 
 GIT_LOCK = Path("/tmp/taiwan-md-git.lock")   # 跟 babel-dispatch.py git_lock_commit 同一把
 LOG = REPO / ".taiwanmd" / "babel-push.log"
+# 交付狀態（2026-12-06 self-evolve，MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住時只印
+# 需要人看，而無人值守的機器上沒有人在看」vc=4）：每次真的嘗試交付就覆寫一次。
+# 讀者是 babel-pulse（15 分鐘一跳、會進 babel-live.json 與 git），讓 🔴 有收件人；
+# 擋路的檔與 diff 摘要寫在這裡，下一個人不必去翻兩千行的 log 找哪一份檔擋住。
+STATE = REPO / ".taiwanmd" / "babel-push-state.json"
 
 # launchd 不讀 shell profile：python3 會落到 Apple 的 3.9（pre-push 呼叫的工具需要
 # 3.10+）、node／gh 不在 PATH 上（pre-push 的 UI 語言閘門要 node；git 的 credential
@@ -170,6 +176,50 @@ def blocking_orphans(output: str) -> list[str]:
 # 11-27 卡五個半小時、11-28 卡十四小時（12 個譯文 commit 推不出去）都是這一行。
 # .gitattributes 的 merge=union 只管兩邊都 commit 了的情形，管不到工作樹髒。
 APPEND_ONLY_LEDGERS = {"data/compute/claude-usage-ledger.jsonl"}
+
+
+CONFLICT_RE = re.compile(r"^CONFLICT \([^)]*\): .*?(?:Merge conflict in|in) (\S+)")
+
+
+def merge_blockers(output: str) -> list[str]:
+    """合併擋路的檔：「would be overwritten」清單＋「CONFLICT ... in X」兩種都收。"""
+    files = blocking_files(output)
+    for line in output.splitlines():
+        m = CONFLICT_RE.match(line.strip())
+        if m and m.group(1) not in files:
+            files.append(m.group(1))
+    return files
+
+
+def blocker_summary(path: str) -> dict:
+    """一份擋路檔的摘要：工作樹相對 HEAD 改了幾行、origin 上最後是誰動它。"""
+    num = git("diff", "--numstat", "HEAD", "--", path).stdout.split()
+    head = git("diff", "-U0", "HEAD", "--", path).stdout.splitlines()
+    hunk = [l for l in head if l[:1] in "+-" and not l.startswith(("+++", "---"))][:6]
+    last = git("log", "-1", "--format=%h %ci %s", "origin/main", "--", path).stdout.strip()
+    return {
+        "path": path,
+        "worktree_dirty": bool(num),
+        "added": int(num[0]) if num and num[0].isdigit() else 0,
+        "removed": int(num[1]) if len(num) > 1 and num[1].isdigit() else 0,
+        "diff_head": [l[:160] for l in hunk],
+        "origin_last": last[:200],
+    }
+
+
+def write_state(**kw) -> None:
+    """覆寫交付狀態檔。寫壞不擋推送（這是給讀者看的，不是控制流）。"""
+    try:
+        prev = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    except (OSError, ValueError):
+        prev = {}
+    prev.update(kw)
+    prev["updated_at"] = datetime.now().astimezone().isoformat(timespec="seconds")
+    try:
+        STATE.parent.mkdir(parents=True, exist_ok=True)
+        STATE.write_text(json.dumps(prev, ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError:
+        pass
 
 
 def blocking_files(output: str) -> list[str]:
@@ -311,7 +361,8 @@ def merge_origin() -> bool:
                 git("merge", "--abort")
             global LAST_MERGE_OUTPUT
             LAST_MERGE_OUTPUT = r.stdout + r.stderr
-            log(f"🔴 合併 origin/main 失敗（落後 {behind}），已 abort，本輪不推——需要人看：\n"
+            log(f"🔴 合併 origin/main 失敗（落後 {behind}），已 abort，本輪不推——需要人看"
+                f"（擋路檔與 diff 摘要寫在 {STATE.relative_to(REPO)}，babel-pulse 會讀）：\n"
                 + (r.stdout + r.stderr)[-1500:])
             return False
         log(f"🔀 合併 origin/main（落後 {behind} 個 commit）完成")
@@ -327,8 +378,12 @@ def push() -> tuple[bool, str]:
 
 
 def oldest_unpushed_age_hours() -> float:
-    """origin/main..HEAD 裡最舊那個 commit 距今幾小時；沒有未推送就回 0。"""
-    r = git("log", "origin/main..HEAD", "--format=%ct")
+    """origin/main..HEAD 裡最舊那個 commit 距今幾小時；沒有未推送就回 0。
+
+    用 author time（%at）不用 committer time（%ct）：rebase、cherry-pick 會把 committer
+    time 改成當下，年齡門檻跟著歸零。2026-12-06 self-evolve 那班開工時 `git pull --rebase`
+    把十個未推的 babel commit 的 %ct 全改成 04:08，三小時門檻因此重新起算。"""
+    r = git("log", "origin/main..HEAD", "--format=%at")
     stamps = [int(x) for x in r.stdout.split() if x.isdigit()]
     return (time.time() - min(stamps)) / 3600 if stamps else 0.0
 
@@ -353,17 +408,34 @@ def one_pass(min_files: int, blocked_streak: list, alert_after: int,
         return
     why = f"門檻 {min_files}" if len(files) >= min_files else f"最舊 {age:.1f} 小時 ≥ {max_age_hours:g}"
     log(f"📦 未推送譯文 {len(files)} 篇（{why}；ahead {ahead} / behind {behind}）")
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
     if not merge_origin():
+        # 舊版合併失敗不計連續被擋，11-03／11-07／11-29 三次帳本擋路各卡九到十四小時，
+        # 每兩分鐘一行 🔴 但從沒「升級」，因為計數器只長在推送那一側。
+        blocked_streak[0] += 1
+        blockers = merge_blockers(LAST_MERGE_OUTPUT)
+        write_state(last_attempt_at=now, stage="merge", blocked_streak=blocked_streak[0],
+                    alert=blocked_streak[0] >= alert_after, ahead=ahead,
+                    unpushed_translations=len(files), oldest_unpushed_h=round(age, 1),
+                    blockers=[blocker_summary(f) for f in blockers[:10]],
+                    error_tail=LAST_MERGE_OUTPUT[-800:])
         return
     ok, tail = push()
     if ok:
         blocked_streak[0] = 0
         a2, b2 = ahead_behind()
         log(f"✅ 推送完成 {len(files)} 篇（推後 ahead {a2} / behind {b2}）")
+        write_state(last_attempt_at=now, last_push_ok_at=now, stage="ok", blocked_streak=0,
+                    alert=False, ahead=a2, unpushed_translations=0, oldest_unpushed_h=0.0,
+                    blockers=[], error_tail="")
     else:
         blocked_streak[0] += 1
         level = "🔴" if blocked_streak[0] >= alert_after else "⏸️"
         log(f"{level} 推送被擋（連續第 {blocked_streak[0]} 次）：{tail[:600]}")
+        write_state(last_attempt_at=now, stage="push", blocked_streak=blocked_streak[0],
+                    alert=blocked_streak[0] >= alert_after, ahead=ahead,
+                    unpushed_translations=len(files), oldest_unpushed_h=round(age, 1),
+                    blockers=[], error_tail=tail[-800:])
 
 
 def main() -> int:
