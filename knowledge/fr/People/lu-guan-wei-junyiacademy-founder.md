@@ -1,37 +1,39 @@
 ---
-title: "Lu Kuan-wei : il a obtenu son diplôme de médecin mais n'a jamais enfilé la blouse blanche, pariant sur une chose plus difficile à prouver que sauver des vies"
-description: "Il a obtenu son diplôme de médecin mais n'a jamais enfilé la blouse blanche. À la place, il a repris la plateforme éducative Junyi Academy, fondée par Fang Hsin-chou, espérant utiliser l'apprentissage autonome en ligne pour combler le fossé éducatif de Taïwan. Mais la recherche mondiale pointe presque unanimement dans la direction opposée : ce type d'outils aide d'abord les enfants qui ne manquent déjà de rien. Douze ans plus tard, aucune preuve indépendante n'atteste que son pari a réussi. La façon dont il fait face à cette impossibilité de prouver mérite d'être retenue plus que ce à quoi il a renoncé."
+title: "Lu Guan-wei : Certifié médecin mais n'a pas revêtu la blouse blanche, il a parié sur une cause plus difficile à prouver que le fait de sauver des vies"
+description: "En 2012, Lu Guan-wei, étudiant en septième année de médecine à l'Université nationale de Taïwan, effectuait un stage à l'hôpital de Yunlin. Il y a rencontré une petite fille élevée par ses grands-parents qui, son soignant étant malade, lui a demandé de l'accompagner lors d'une consultation ; il s'est alors demandé s'il aurait pu réussir le concours de médecine de NTU à sa place. En 2013, bien qu'ayant obtenu son diplôme de médecin, il n'a pas intégré le programme de formation des résidents, choisissant plutôt de reprendre la plateforme éducative Junyi, après que Fang Xin-zhou lui a confié cette mission « pour au moins dix ans » avant une opération. Douze ans plus tard, la plateforme compte 5,28 millions de comptes enregistrés, mais les recherches mondiales sont quasi unanimes : l'auto-apprentissage en ligne aide principalement les enfants qui disposent déjà d'équipement et d'un accompagnement, et aucune étude comparative indépendante ne peut prouver qu'il a inversé cette tendance."
 date: 2026-04-05
-author: 'Taiwan.md'
 category: 'People'
-subcategory: '教育與社會'
 tags:
   [
-    'éducation',
-    'Junyi Academy',
-    'apprentissage en ligne',
-    'technologie éducative',
-    'entreprise sociale',
-    'éducation en milieu rural',
-    'éducation par IA',
-    'équité éducative',
-    'Fang Hsin-chou',
+    'Éducation',
+    'Plateforme éducative Junyi',
+    'Apprentissage en ligne',
+    'EdTech',
+    'Entreprise sociale',
+    'Éducation en zones rurales',
+    "Éducation par l'IA",
+    'Équité éducative',
+    'Fang Xin-zhou',
   ]
-readingTime: 18
+subcategory: '教育與社會'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-06-14
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-06-17T02:19:12+08:00'
+readingTime: 18
+researchReport: 'reports/research/2026-06/呂冠緯.md'
 image: '/article-images/people/lu-guan-wei-portrait-2020.webp'
 imageCredit: '總統府 / 攝影 Mori'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Chairman_of_Junyi_Academy_Kuan-wei_Lu_20201123.jpg'
+relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'People/呂冠緯.md'
+sourceCommitSha: 'd6420fe005'
+sourceContentHash: 'sha256:31321e2281658622'
+sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
+translatedAt: '2026-12-05T08:08:43.033127+00:00'
 ---
 
 # Lu Kuan-wei : il a obtenu son diplôme de médecin mais n'a jamais enfilé la blouse blanche, pariant sur une chose plus difficile à prouver que sauver des vies

@@ -1,6 +1,6 @@
 ---
-title: "Rue Guling : la rue des livres laissée par les Japonais, l'adolescent d'Edward Yang, le palais du gouvernement nationaliste"
-description: "La rue Guling est une rue de 1,2 km à Taipei. En 1922, elle s'appelait Sakuma-chō, et en 1947, elle a été renommée d'après le Guling du mont Lu au Jiangxi. Après la guerre, les livres laissés par les Japonais ont été installés le long de la rue, en faisant la première rue de livres d'occasion de Taïwan ; à son apogée, elle comptait plus de deux cents étals de livres. En 1961, Mao Wu, âgé de 16 ans, a poignardé à mort Liu Min, âgée de 15 ans, dans cette rue ; Edward Yang en a fait un film. Les étals de livres ont déménagé, mais le musée d'histoire de style palais et l'étang de lotus de 1921 sont toujours là."
+title: "Rue Guling : la rue des livres laissée par les Japonais, l'adolescent de Yang De-chang, le palais du gouvernement nationaliste"
+description: "Une rue de 1,2 km à Taipei, qui s'appelait Sakuma-chō lors de la réforme des noms de quartiers en 1922 et qui n'a reçu son nom actuel, Guling, emprunté au Guling du mont Lu au Jiangxi, qu'en 1947. En 1945, les Japonais sont rapatriés ; les livres qu'ils ne pouvaient emporter sont mis en vente à bas prix le long de la rue, et la librairie Songlin ouvre la même année. Ce lieu devient la première rue de livres d'occasion de Taïwan, comptant plus de 200 échoppes à son apogée. En 1961, Mao Wu, âgé de 16 ans, poignarde à mort Liu Min, 15 ans, dans la rue ; trente ans plus tard, Yang De-chang en fait un film de 237 minutes. Les étals de livres déménagent au centre commercial Guanghua à partir de 1974, tandis que le groupe de musées de style palais et l'étang aux lotus de 1921 restent sur place."
 date: 2026-05-21
 category: 'Geography'
 tags:
@@ -11,8 +11,8 @@ tags:
     'District de Zhongzheng',
     'Quartier historique',
     "Rue des livres d'occasion",
-    'Edward Yang',
-    "Affaire du meurtre d'adolescent de la rue Guling",
+    'Yang De-chang',
+    "Affaire du meurtre d'un adolescent de la rue Guling",
     "Musée national d'histoire",
     'Jardin botanique de Taipei',
     'Petit théâtre de la rue Guling',
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-06T00:25:37.709071+00:00'
+translatedAt: '2026-12-05T09:16:38.572522+00:00'
 ---
 
 # Guling Street : la rue des livres laissée par les Japonais, l’adolescent d’Edward Yang, le palais du gouvernement nationaliste

@@ -1,32 +1,32 @@
 ---
-title: 'La controverse sur les médicaments vétérinaires à Taïwan'
-description: "Le 1er juillet 2026, une nouvelle réglementation sur l'utilisation des médicaments humains chez les chiens et chats entre en vigueur. Sur les 701 médicaments annoncés par le gouvernement, seulement 144 ont complété leur enregistrement, l'oxygène médical d'urgence est à zéro, et plus de cent mille propriétaires d'animaux ont signé une pétition pour demander un report. Cette histoire, ouverte en 2012, révèle le fossé entre une île qui traite ses animaux comme des membres de la famille, mais leurs médicaments comme de simples marchandises."
+title: "Controverse sur l'utilisation de médicaments humains pour les animaux à Taïwan"
+description: "Le gouvernement a annoncé 701 médicaments humains utilisables pour les chiens et les chats, mais d'ici avril 2026, seuls environ 144 auront terminé leur enregistrement ; l'oxygène médical, le dioxyde de carbone et l'azote affichent un score de zéro. Les « Mesures de gestion de l'utilisation de médicaments humains pour les chiens, les chats et les animaux non économiques » doivent entrer en vigueur le 1er juillet 2026. Le 9 avril, cent mille propriétaires d'animaux ont signé une pétition demandant un report, et le lendemain, le ministère de l'Agriculture a convoqué des consultations interministérielles, promettant que la réglementation ne serait pas appliquée à la légère si les pratiques cliniques restaient entravées. Cette faille juridique remonte à la Loi sur les produits pharmaceutiques de 1970, à une affaire de faux médicaments vétérinaires en 2012 et à l'article 4 de la Loi sur la protection des animaux de 2015."
 date: 2026-04-10
+category: 'Society'
 tags:
   [
-    'médicaments vétérinaires',
-    'vétérinaires',
-    'loi pharmaceutique',
-    'loi sur la protection animale',
+    'médicaments pour animaux',
+    'médecine vétérinaire',
+    'Loi sur les produits pharmaceutiques',
+    'Loi sur la protection des animaux',
     'animaux de compagnie',
-    'médicaments humains pour animaux',
-    'système de santé',
-    'APHIA',
+    'utilisation de médicaments humains pour les animaux',
+    'système médical',
+    'Administration de la sécurité sanitaire des aliments et des médicaments',
   ]
 subcategory: '動物與倫理'
-category: 'Society'
 author: 'Taiwan.md'
 featured: false
-readingTime: 18
 lastVerified: 2026-04-10
 lastHumanReview: false
+readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣動物用藥爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:670bf6306d125685'
 sourceBodyHash: 'sha256:58df60a34bbdc3ea'
-translatedAt: '2026-05-25T21:07:36Z'
+translatedAt: '2026-12-05T08:15:45.916518+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes :** Le 1er juillet 2026, une réglementation intitulée _Règlement sur l'utilisation des médicaments humains chez les chiens, les chats et les animaux non économiques_ entre en vigueur. Sur les 701 médicaments humains annoncés, seuls 144 ont complété leur enregistrement en tant que « médicaments de protection animale ». L'oxygène médical, le dioxyde de carbone et l'azote — couramment utilisés aux urgences — affichent chacun un score de zéro. Le 9 avril, plus de cent mille propriétaires ont signé une pétition sur la plateforme nationale de participation citoyenne pour demander un report. Le 10 avril, le ministère de l'Agriculture a convoqué une réunion interministérielle, promettant de « ne pas mettre en œuvre la réforme à la légère si elle s'avère cliniquement impraticable ». Il ne s'agit pas d'un nouveau problème né en 2026 : c'est une boîte ouverte en 2012 par une affaire de faux médicaments vétérinaires, rouverte par accident en 2022 par une législatrice, et qui n'a toujours pas été refermée. Taïwan compte aujourd'hui 3 millions de chiens et chats traités comme des membres de la famille — dans un cadre légal qui les assimile fondamentalement à des animaux d'élevage. Cinq voix différentes s'expriment dans cet article. L'auteur ne les synthétise pas pour vous.

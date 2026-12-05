@@ -1,15 +1,15 @@
 ---
-title: "Le dernier chant de l'île : le 0,695 que même l'année du Dragon n'a pas sauvé"
-description: "2024 était l'année du Dragon : les Taïwanais auraient dû se hâter d'avoir des enfants pour porter chance. Cette année-là a pourtant compté 715 bébés de moins que l'année précédente : pour la première fois en 48 ans, la magie du Dragon n'a pas opéré. L'année suivante, le taux de fécondité s'est effondré à 0,695. Mais le vrai code n'a jamais été que les Taïwanais ne font pas d'enfants (après le mariage, plus de sept couples sur dix en ont deux ou plus), mais qu'ils ne se marient pas ; or l'État a versé de l'argent pendant dix ans à ceux qui « n'osent pas enfanter », alors qu'aucun pays au monde n'a jamais racheté son taux de fécondité à coups de subventions."
+title: "Le dernier chant de l'île : le 0,695 que même l'année du Dragon ne peut sauver"
+description: "2024 est l'année du Dragon, une période où les Taïwanais devraient normalement chercher la chance en faisant naître des enfants. Pourtant, cette année-là a enregistré 715 bébés de moins que l'année précédente, marquant l'échec de la magie de l'année du Dragon pour la première fois en 48 ans ; l'année suivante, le taux de natalité global s'est effondré à 0,695. Le gouvernement a investi près de 500 milliards de NT$ sur dix ans pour encourager la natalité, mais le problème n'a jamais été que les Taïwanais ne veulent pas d'enfants : plus de 70 % des couples mariés ont au moins deux enfants. Ce qui s'effondre réellement, c'est le mariage. L'argent est versé aux familles mariées, alors que le déficit se situe chez ceux qui ne se marient pas ; et aucun pays au monde n'a jamais réussi à racheter son taux de natalité."
 date: 2026-03-24
 category: 'Society'
 tags:
   [
-    'dénatalité',
+    'déclin de la natalité',
     'population',
-    'taux de fécondité',
-    'non-mariage',
-    'vieillissement',
+    'taux de natalité',
+    'célibat',
+    'vieillissement de la population',
     'politique démographique',
     'générations',
   ]
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-18T21:22:32.303214+00:00'
+translatedAt: '2026-12-05T08:35:53.893876+00:00'
 ---
 
 # Le dernier chant de l'île : le 0,695 que même l'année du Dragon n'a pas sauvé

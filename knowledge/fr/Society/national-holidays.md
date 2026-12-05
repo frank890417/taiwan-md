@@ -1,35 +1,37 @@
 ---
-title: "Jours fériés nationaux : une histoire de Taïwan écrite par les jours où l'on ne travaille pas"
-description: 'Le premier jour férié national légal de la République de Chine ne fut ni le Double-Dix, ni le Nouvel An, mais le 28-Février en 1997. Du « jour de commémoration du gouvernement honteux » du 17 juin sous la domination japonaise au tumulte de 2025 au Yuan législatif autour de « rétrocession vs fin de la guerre », chaque date en rouge sur le calendrier répond, pour un régime donné, à la question de ce que Taïwan doit commémorer et à qui il appartient. Mais les congés ne sont jamais seulement une affaire nationale : ils portent aussi sur le droit des travailleurs au repos.'
+title: 'Jours fériés : une histoire de Taïwan écrite par les « jours sans travail »'
+description: "Le premier jour férié légal de la République de Chine n'était ni le Double Dix, ni le Nouvel An, mais le 228, qui n'est devenu férié qu'en 1997. De l'anniversaire du début du gouvernement colonial japonais le 17 juin (renommé « anniversaire de la honte du gouvernement » par le Taiwan People's Party), aux débats historiques déclenchés en 2025 par la troisième lecture de la « Loi sur l'application des commémorations et des jours fériés » concernant la Restauration de la Chine et la fin de la guerre, chaque date en rouge sur le calendrier est une réponse d'un régime politique sur ce que Taïwan doit commémorer et à qui elle appartient. Les jours fériés sont également une question de droit du travail, car environ 220 000 travailleurs domestiques migrants ne bénéficient même pas de la Loi sur iroit du travail."
 date: 2026-06-19
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '制度與政策'
 tags:
   [
-    'jours fériés nationaux',
-    'Loi sur l’application des jours commémoratifs et des fêtes',
-    '28-Février',
-    'Jour de la rétrocession',
+    'jours fériés',
+    "Loi sur l'application des commémorations et des jours fériés",
+    '228',
+    'Fête de la Restauration',
     'droits du travail',
     'justice transitionnelle',
     'identité nationale',
-    'un jour de repos fixe et un jour de repos flexible',
+    'un jour de repos hebdomadaire et un jour de repos supplémentaire',
   ]
+subcategory: '制度與政策'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 18
+featured: false
 lastVerified: 2026-06-19
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/國定假日.md'
+image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
+imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
+relatedDiary: ['2026-06-19-103421-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國定假日.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:322c4c022d4678f9'
 sourceBodyHash: 'sha256:68d627d331e8bf54'
-translatedAt: '2026-06-20T00:37:14+08:00'
-image: '/article-images/society/taipei-zhongshan-hall-2023.webp'
-imageCredit: '台北中山堂（原台北公會堂），1945 年中國戰區臺灣省受降典禮在此舉行，隔年這天成為放假的光復節。攝影 Yu tptw，Wikimedia Commons，CC BY-SA 4.0'
-difficulty: 'intermediate'
+translatedAt: '2026-12-05T09:33:40.091595+00:00'
 ---
 
 # Jours fériés nationaux : une histoire de Taïwan écrite par les jours où l'on ne travaille pas
