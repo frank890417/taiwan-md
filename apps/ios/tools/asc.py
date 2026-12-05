@@ -238,6 +238,35 @@ def cmd_screenshots(display_type='APP_IPHONE_67', locale='zh-Hant'):
         print('  ', n, st['state'], st.get('errors') or '')
 
 
+def cmd_new_version(version_string):
+    """開新版本（例：1.0.1）。Apple 會把上一版的描述、關鍵字、截圖帶過來，這裡只建版本本身。"""
+    vs = get(f'v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=10')['data']
+    hit = next((v for v in vs if v['attributes']['versionString'] == version_string), None)
+    if hit:
+        print('  版本', version_string, '已存在', hit['attributes']['appStoreState'])
+        return
+    r = call('POST', 'v1/appStoreVersions', {'data': {
+        'type': 'appStoreVersions', 'attributes': {'platform': 'IOS', 'versionString': version_string},
+        'relationships': {'app': {'data': {'type': 'apps', 'id': APP_ID}}}}})['data']
+    print('  新版本', version_string, r['attributes']['appStoreState'], '✓')
+
+
+def cmd_whats_new():
+    """把 metadata.json 各語系的 whatsNew 寫進目前可編輯的版本（第一版不能填，所以分開一條）。"""
+    meta = json.load(open(os.path.join(STORE, 'metadata.json'), encoding='utf-8'))
+    v = version()
+    have = {l['attributes']['locale']: l['id'] for l in
+            get(f"v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}
+    for loc, m in meta['locales'].items():
+        if not m.get('whatsNew'):
+            continue
+        if loc not in have:
+            raise SystemExit(f'版本 {v["attributes"]["versionString"]} 沒有 {loc} 在地化，先跑 metadata')
+        call('PATCH', f'v1/appStoreVersionLocalizations/{have[loc]}', {'data': {
+            'type': 'appStoreVersionLocalizations', 'id': have[loc], 'attributes': {'whatsNew': m['whatsNew']}}})
+        print('  此版本新增內容', loc, '✓')
+
+
 def cmd_build(build_number):
     v = version()
     b = next(b for b in get(f'v1/builds?filter[app]={APP_ID}&filter[version]={build_number}')['data'])
@@ -253,6 +282,16 @@ def cmd_review_notes():
     v = version()
     # 電話是個人資料，只從環境變數讀，不寫進 repo：ASC_REVIEW_PHONE='+886 …' tools/asc.py review-notes
     phone = os.environ.get('ASC_REVIEW_PHONE')
+    if not phone:
+        # 沒給環境變數就沿用上一個送過審的版本留在 Apple 那邊的電話，不印出來、不寫進 repo
+        for old in get(f'v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=10')['data']:
+            if old['id'] == v['id']:
+                continue
+            d = get(f"v1/appStoreVersions/{old['id']}/appStoreReviewDetail").get('data')
+            if d and d['attributes'].get('contactPhone'):
+                phone = d['attributes']['contactPhone']
+                print('  聯絡電話沿用版本', old['attributes']['versionString'])
+                break
     if not phone:
         raise SystemExit('需要環境變數 ASC_REVIEW_PHONE（帶國碼）')
     attrs = {'contactFirstName': 'Che-Yu', 'contactLastName': 'Wu', 'contactEmail': 'taiwanmd@monoame.com',
