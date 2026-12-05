@@ -1,45 +1,47 @@
 ---
-title: "Bangka : le lieu le plus animé du Taipei sous les Qing est aujourd'hui le district dont l'âge moyen est le plus élevé à Taipei"
-description: "Le temple Longshan de Bangka, construit en 1738 grâce au financement collectif de migrants des trois districts de Quanzhou, aura 288 ans en 2026, soit 137 ans de plus que la préfecture de Taipei établie par les Qing. En 1853, l'affrontement armé du Dingxiajiaopin repoussa les gens de Tong'an vers Dadaocheng et planta les germes de deux siècles de bifurcation dans le nord de Taïwan. Rebaptisé Wanhua sous la domination japonaise, constitué en district en 1990, porté au cinéma par Doze Niu en 2010 avec Monga, il affiche aujourd'hui un indice de vieillissement de 320,78 %, le plus élevé de toute la ville. Dans cette plus ancienne rue de Taipei, le premier bâton d'encens brûle encore à six heures du matin sur le parvis du temple."
+title: "Wanhua : l'endroit le plus animé de Taipei sous la dynastie Qing, devenu aujourd'hui le district avec l'âge moyen le plus élevé de la ville"
+description: "Wanhua est la translittération du mot Atayal signifiant « pirogue ». En 1738, les habitants des trois districts de Quanzhou ont uni leurs fonds pour construire le temple Longshan, soit 137 ans avant que le gouvernement Qing n'établisse la préfecture de Taipei. En 1853, après un affrontement armé à Dingxiaojiao, les vaincus d'Tong'an furent poussés vers Dadaocheng, marquant ainsi une divergence historique pour le nord de Taïwan durant deux siècles. Renommée Wanhua en 1920 sous l'occupation japonaise, puis devenue le district de Wanhua en 1990, la zone a été immortalisée par le film Wanhua de Niu Cheng-ze en 2010. Aujourd'hui, avec un indice de vieillissement de 320,78 %, c'est le plus élevé de la ville, mais à six heures du matin, la première mèche d'encens devant le temple brûle toujours, témoignant des 288 ans d'histoire de ce quartier pionnier de Taipei."
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市萬華區'
 tags:
   [
-    'Bangka',
     'Wanhua',
+    'Wanhua District',
     'Taipei',
-    'quartier historique',
-    'temple Longshan',
+    'Quartier historique',
+    'Temple Longshan',
     'Bopiliao',
-    'Dingxiajiaopin',
-    'peuple Ketagalan',
-    'société de défrichement Chen-Lai-Zhang',
-    'une préfecture, deux Lu, trois Bangka',
-    'période Qing',
-    'réaménagement urbain sous la domination japonaise',
-    'temple du Patriarche Qingshui',
-    'temple Qingshan',
-    'rue Huaxi',
-    'ruelle des herbes médicinales',
-    'série des quartiers historiques',
+    'Affrontement de Dingxiaojiao',
+    'Peuple Ketagalan',
+    'Commerce Chen Laizhangken',
+    'Première préfecture, deuxième district de Lu, troisième Wanhua',
+    'Époque Qing',
+    "Réforme urbaine de l'ère japonaise",
+    "Temple de l'Ancêtre Qingshui",
+    'Palais Qingshan',
+    'Rue Huaxi',
+    'Ruelle des herbes médicinales',
+    'Série des quartiers historiques',
   ]
-readingTime: 22
+subcategory: '歷史街區 / 台北市萬華區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-06-16T17:05:54Z'
+readingTime: 22
+researchReport: 'reports/research/2026-05/wanhua.md'
+series: '歷史街區系列（台北 batch 1）'
 image: '/article-images/geography/wanhua-longshan-temple-2016.webp'
 imageCredit: 'Bernard Gagnon'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/艋舺.md'
+sourceCommitSha: '8be271e4eb'
+sourceContentHash: 'sha256:2be6a02448305e7a'
+sourceBodyHash: 'sha256:da886e84510f3d63'
+translatedAt: '2026-12-05T09:52:05.261819+00:00'
 ---
 
 # Bangka : le lieu le plus animé du Taipei sous les Qing est aujourd'hui le district dont l'âge moyen est le plus élevé à Taipei
@@ -269,7 +271,7 @@ Cet article utilise cinq images Wikimedia Commons sous licence CC BY-SA, toutes 
 
 [^8]: [District de Wanhua — Wikipédia, évolution administrative](https://zh.wikipedia.org/zh-tw/%E8%90%AC%E8%8F%AF%E5%8D%80) — Données officielles sur la fusion en 1990 des districts de Longshan et Shuangyuan, sauf Xia'an li, avec des portions de Guting et Chengzhong pour former le district de Wanhua ; en 1920, neuvième année de Taisho, le « réaménagement urbain » accompagne la création de la préfecture de Taipei et de la ville de Taipei, et Bangka est officiellement renommé « Wanhua ».
 
-[^9]: [Chen-Lai-Zhang — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) + [Autorisation de défrichement de la société Chen-Lai-Zhang — Musée national d'histoire de Taïwan](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — En 1709, quarante-huitième année de Kangxi des Qing, Chen Fengchun, Lai Yonghe, Chen Tianzhang, Chen Xianbo et Dai Tianshu formèrent une société appelée « Chen-Lai-Zhang » et demandèrent au comté de Zhuluo l'autorisation de défricher Dajiala. Le périmètre couvrait l'essentiel du bassin de Taipei, de l'actuel sud de Wanhua à Yuanshan, et de Bali à Xinzhuang.
+[^9]: [Chen-Lai-Zhang — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) — + [Autorisation de défrichement de la société Chen-Lai-Zhang — Musée national d'histoire de Taïwan](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — En 1709, quarante-huitième année de Kangxi des Qing, Chen Fengchun, Lai Yonghe, Chen Tianzhang, Chen Xianbo et Dai Tianshu formèrent une société appelée « Chen-Lai-Zhang » et demandèrent au comté de Zhuluo l'autorisation de défricher Dajiala. Le périmètre couvrait l'essentiel du bassin de Taipei, de l'actuel sud de Wanhua à Yuanshan, et de Bali à Xinzhuang
 
 [^10]: [Bopiliao — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE) — Étude des différentes explications du toponyme Bopiliao : écorçage de sapin, peaux animales, Fupiliao, glissement phonétique depuis Beipiliao ; « en 1763, vingt-huitième année de Qianlong, le nom "rue Beipiliao" apparaît déjà dans des titres fonciers de Bangka » ; périmètre du quartier « au nord, l'école élémentaire Laosong ; à l'est, Kunming Street ; au sud, Guangzhou Street ; à l'ouest, Kangding Road » ; mention de l'achèvement de la restauration de la partie ouest et de son ouverture officielle le 19 juin 2009.
 
@@ -295,7 +297,7 @@ Cet article utilise cinq images Wikimedia Commons sous licence CC BY-SA, toutes 
 
 [^21]: [Site officiel du temple Longshan de Bangka — Évolution du classement patrimonial](https://www.lungshan.org.tw/tw/) — Texte officiel du temple : « en la soixante-quatorzième année de la République, le ministère de l'Intérieur annonça que le temple Longshan de Bangka était classé monument historique de catégorie II », soit le 19 août 1985.
 
-[^22]: [Ministère de la Culture — Communiqué sur le reclassement du temple Longshan de Bangka en monument national](https://www.moc.gov.tw/information_250_94779.html) + [Base nationale du patrimoine culturel — Temple Longshan de Bangka](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — Le 12 novembre 2018, le ministère de la Culture annonça le reclassement du temple Longshan de Bangka et du temple Bao'an de Dalongdong en monuments nationaux, corrigeant le regret lié aux six monuments de municipalités spéciales qui n'avaient pas été simultanément reclassés lors de la révision de 1997 de la Loi sur la préservation du patrimoine culturel.
+[^22]: [Ministère de la Culture — Communiqué sur le reclassement du temple Longshan de Bangka en monument national](https://www.moc.gov.tw/information_250_94779.html) — + [Base nationale du patrimoine culturel — Temple Longshan de Bangka](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — Le 12 novembre 2018, le ministère de la Culture annonça le reclassement du temple Longshan de Bangka et du temple Bao'an de Dalongdong en monuments nationaux, corrigeant le regret lié aux six monuments de municipalités spéciales qui n'avaient pas été simultanément reclassés lors de la révision de 1997 de la Loi sur la préservation du patrimoine culturel
 
 [^23]: [Défendre jusqu'à la mort le droit à la survie : l'abolition des prostituées publiques à Taipei (1997.09-1999.03) — Taiwan Women, Musée national d'histoire de Taïwan](https://women.nmth.gov.tw/?p=2151) — En septembre 1997, le maire de Taipei Chen Shui-bian annonça l'abolition de la prostitution réglementée ; le conseil municipal de Taipei avait adopté le 30 juillet l'abrogation des Règles de gestion des prostituées de Taipei ; le 27 mars 1999, les prostituées publiques reprirent brièvement leur activité pour deux ans ; données historiques officielles sur la concentration des prostituées publiques en 1972 à Baodouli, Wanhua, autour de Huaxi Street.
 

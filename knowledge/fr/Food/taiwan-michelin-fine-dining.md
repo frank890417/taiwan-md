@@ -1,13 +1,13 @@
 ---
-title: 'Le Michelin à Taïwan : Le prix de la gloire sous les étoiles et la redéfinition'
-description: "En 2018, le guide Michelin est arrivé à Taïwan. Ce qui devait être une reconnaissance internationale a en réalité redéfini les règles de survie de l'industrie de la restauration, faisant des restaurants « presque dignes » les plus grandes victimes."
+title: 'Michelin Taïwan : le prix de la lumière et la redéfinition des standards'
+description: "En 2018, la première édition du « Guide Michelin Taipei » répertoriait 110 restaurants, dont 20 étoilés. En 2021, l'étoile verte est arrivée à Taïwan pour récompenser les établissements engagés dans le développement durable. En 2025, pour sa huitième édition, le guide s'est étendu de la seule ville de Taipei à sept comtés et villes, avec 419 établissements sélectionnés. Le véritable changement ne concerne pas le chiffre d'affaires des restaurants étoilés, mais plutôt ceux qui sont « presque au niveau » : ils doivent supporter les coûts liés à la quête de l'étoile sans bénéficier du flux de clients correspondant, se retrouvant dans une situation plus précaire que les restaurants qui ne participent pas à ce jeu. C'est l'histoire d'une nouvelle hiérarchisation de l'industrie de la restauration à Taïwan."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
     'Michelin',
-    'gastronomie',
-    'restaurant étoilé',
+    'gastronomie fine',
+    'restaurants étoilés',
     'cuisine taïwanaise',
     'industrie de la restauration',
   ]
@@ -21,10 +21,10 @@ imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣米其林與精緻餐飲.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d09fcb3d4fd0c37a'
 sourceBodyHash: 'sha256:2a3a16840af180a4'
-translatedAt: '2026-10-08T14:51:36+08:00'
+translatedAt: '2026-12-05T10:48:37.249123+00:00'
 ---
 
 # Le Michelin à Taïwan : le prix de la gloire sous les étoiles et la redéfinition

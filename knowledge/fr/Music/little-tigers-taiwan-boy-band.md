@@ -1,6 +1,6 @@
 ---
-title: 'Petits Tigres : Une mélodie importée, une jeunesse propre'
-description: "En 1988, un programme de télé-crochet de la TTV cherchait trois garçons pour accompagner les « Petits Chats ». Le résultat fut un groupe d'idoles reprenant des chansons japonaises et imitant le groupe japonais Shonentai. De vingt mille disques vendus en cinq jours à une fanbase les poursuivant de Taipei à Kaohsiung, jusqu'à leur tournée transdétroit en 1991. Composés presque entièrement de pièces importées, Taïwan les a pourtant gravés comme la jeunesse la plus solide d'une génération. Les trois corps les plus populaires ont ensuite tous traversé le détroit."
+title: 'Little Tigers : des mélodies achetées, remplies de leur propre jeunesse'
+description: "En juillet 1988, l'émission de talents de CTS « Youth Showdown » a sélectionné trois garçons pour accompagner le groupe féminin « Little Cats » en chantant et dansant, formant ainsi un groupe d'idoles conçu : le modèle était calqué sur le groupe japonais Shonentai, leur plus grand tube « Green Apple Paradise » a acheté les droits de la chanson originale de Shonentai et y a ajouté des paroles chinoises. En 1989, leur premier album s'est vendu à près de 200 000 exemplaires en cinq jours, les fans les ont suivis de Taipei jusqu'à Kaohsiung, et en 1991 ils ont même fait traverser leur jeunesse au-delà du détroit. Presque tous les éléments étaient importés, mais Taïwan les a métabolisés en le souvenir de jeunesse le plus solide d'une génération entière."
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
@@ -8,7 +8,7 @@ tags:
   [
     'Musique pop taïwanaise',
     "Groupe d'idoles",
-    'Petits Tigres',
+    'Little Tigers',
     'Musique des années 80',
     'Culture de la jeunesse',
   ]
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-05T10:07:18.747832+00:00'
 ---
 
 # Petits Tigres : Une mélodie importée, une jeunesse propre

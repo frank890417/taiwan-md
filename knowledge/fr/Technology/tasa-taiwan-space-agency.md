@@ -1,6 +1,6 @@
 ---
-title: "Centre spatial national : trente-deux ans pour doter d'une agence spatiale un pays qui n'avait pas encore de nom"
-description: "En 1991, elle s'appelait le « Bureau de préparation », sans nom, sans fusée, sans terrain propre. Trente-deux ans plus tard, elle a remis Taiwan dans son nom ; aujourd'hui, le centre de contrôle de Hsinchu suit 24 heures sur 24 le pouls de neuf satellites. Le jour du séisme de Hualien du 3 avril, elle a révisé sa mission six minutes après le tremblement de terre et pris des images en trois heures. Elle est en train de combler la dernière pièce manquante — sa propre fusée orbitale — ainsi qu'une mission lunaire déjà approuvée, qui pourrait décoller dès 2028."
+title: "Centre spatial national : trente-deux ans pour doter un pays qui n'avait pas encore de nom complet d'une agence spatiale"
+description: "Lors de sa création en 1991, il n'était qu'un « bureau préparatoire du programme spatial national », sans même de nom officiel. Trente-deux ans plus tard, il est devenu une personne morale de droit administratif, et son nom anglais est passé de NSPO à TASA, intégrant pour la première fois « Taiwan » dans son appellation. Aujourd'hui, le centre de contrôle de Hsinchu suit 24 heures sur 24 neuf satellites en orbite ; après le séisme de Hualien du 3 avril, il a réinitialisé la mission de Formosat-5 en six minutes et a effectué une imagerie trois heures plus tard. Pendant trente ans, l'agence a affirmé se concentrer sur la météorologie, jusqu'à ce que Formosat-8 admette surveiller les mouvements militaires ; la dernière pièce du puzzle sera le lancement d'une fusée nationale d'ici les années 2030, ainsi qu'une mission lunaire prévue dès 2028."
 date: 2026-06-04
 category: 'Technology'
 tags:
@@ -9,7 +9,7 @@ tags:
     'TASA',
     'Technologie spatiale',
     'Wu Tsung-hsin',
-    'FORMOSAT',
+    'Formosat',
     'Souveraineté spatiale',
   ]
 subcategory: '太空與前沿'
@@ -18,7 +18,7 @@ featured: true
 lastVerified: 2026-06-12
 lastHumanReview: false
 image: '/article-images/technology/formosat8-tasa-banner.webp'
-imageAlt: 'Visuel officiel du satellite de télédétection optique FORMOSAT-8 du Centre spatial national'
+imageAlt: 'Visuel officiel de la constellation du satellite de télédétection optique Formosat-8 du Centre spatial national'
 imageCredit: '國家太空中心 TASA（官方釋出，fair use editorial commentary）'
 imageLicense: 'Fair use editorial commentary（©TASA）'
 imageSource: 'https://www.tasa.org.tw/zh-TW/missions/detail/FORMOSAT-8'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/國家太空中心.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:451bca716e820c75'
 sourceBodyHash: 'sha256:e55206c67a0d4344'
-translatedAt: '2026-11-19T02:35:21.655662+00:00'
+translatedAt: '2026-12-05T11:00:20.060832+00:00'
 ---
 
 En 2016, dans le clip de la chanson _Wangu_ (Obstinés) de Mayday, on voit un homme d’âge mûr construire une fusée dans un terrain vague. Considéré comme un fou rêvant à une réalité impossible, il finit par s’envoler dans le ciel avec sa fusée artisanale. Pour la plupart des Taïwanais, la première connaissance de Wu Zongxin ne passe pas par une institution nationale, mais par ce clip : le « oncle fusée »[^1].
