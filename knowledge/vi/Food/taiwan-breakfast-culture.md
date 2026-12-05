@@ -1,39 +1,39 @@
 ---
-title: 'Nền văn hóa bữa sáng Đài Loan: Hai mươi ngàn quán bán cùng một bữa sáng, không ai sở hữu nó'
-description: 'Năm 1955, ba quán sữa đậu xếp hàng ở đầu cầu Chính Trung, Vĩnh Hòa. Bảy mươi năm sau, sữa đậu đặc đôi được bao bì và vỏ bánh từ nhà máy đã phá tan ngưỡng cửa kinh doanh. Tòa án quản lý hành chính định tính "Mỹ X Mỹ" là nhãn hiệu yếu, một cả con đường mọc lên những cửa hàng Mỹ Nho Mỹ, Hùng Chú, Sáng An Mỹ Chi Thành. Bữa cơm này không giữ được phương pháp, không giữ được tên gọi, không giữ được cơ thể trước bếp chiên, vì vậy nó trở thành sáng sớm được chia sẻ bởi hai mươi ngàn quán.'
+title: 'Văn hóa ăn sáng Đài Loan: Hai vạn cửa hàng bán cùng một phần ăn sáng, không ai sở hữu nó'
+description: 'Khoảng năm 1955, tại đầu cầu Trung Chính Vĩnh Hòa có ba cửa hàng đậu sữa song song; cửa hàng treo biển "Vĩnh Hòa Đậu Sữa" sau đó đóng cửa, cửa hàng Đông Hải Đậu Sữa còn lại đổi tên thành Thế Giới Đậu Sữa Đại Vương, năm 1975 khởi tạo cửa hàng đậu sữa hoạt động 24 giờ đầu tiên trên toàn Đài Loan. Năm 1981 Lâm Khôn Diễm mở "Mỹ Như Mỹ", không đăng ký thương hiệu, Tòa án Hành chính định tính "Mỹ X Mỹ" là thương hiệu yếu, một biển hiệu chia rẽ thành khắp phố "Mỹ Dư Mỹ", "Hồng Gia", "Tảo An Mỹ Chi Thành". Năm 2025 cửa hàng ăn sáng toàn Đài Loan vượt quá hai vạn, bán thực đơn gần như chung, nhưng không ai nói ra tác giả của bất cứ thứ gì.'
 date: 2026-03-18
 category: 'Food'
 tags:
   [
-    'bữa sáng',
-    'quán bữa sáng',
-    'sữa đậu',
-    'bánh trứng',
-    'nền văn hóa ẩm thực',
-    'ẩm thực nhập cư',
-    'nhãn hiệu',
-    'hiện trường lao động',
+    'Ăn sáng',
+    'Cửa hàng ăn sáng',
+    'Đậu sữa',
+    'Bánh trứng',
+    'Văn hóa ẩm thực',
+    'Ẩm thực di cư',
+    'Thương hiệu',
+    'Hiện trường lao động',
   ]
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-08-18
 lastHumanReview: false
-article: knowledge/Food/台灣早餐文化.md
-researchReport: reports/research/2026-08/台灣早餐文化.md
+article: 'knowledge/Food/台灣早餐文化.md'
+researchReport: 'reports/research/2026-08/台灣早餐文化.md'
 readingTime: 20
 image: '/article-images/food/taiwan-breakfast-hero-set.webp'
-imageAlt: 'Một bữa sáng theo kiểu Đài Loan: bánh mì, bánh trứng và một ly nước uống được đặt trên bàn'
+imageAlt: 'Một phần ăn sáng kiểu Đài Loan: hamburger, bánh trứng và một ly đồ uống đặt trên bàn'
 imageCredit: 'K1234567890y / Wikimedia Commons'
 imageLicense: 'CC0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣早餐文化.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:592a1ee77a9e83df'
 sourceBodyHash: 'sha256:be2608c0c19c56d2'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-05T13:26:56.355113+00:00'
 ---
 
 # Nền văn hóa bữa sáng Đài Loan: Hai mươi ngàn quán bán cùng một bữa sáng, không ai sở hữu nó

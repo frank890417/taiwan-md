@@ -1,17 +1,17 @@
 ---
 title: 'Văn hóa bóng chày Đài Loan'
-description: 'Từ truyền thuyết câu lạc bộ thanh thiếu niên Hồng Nhẫn cho tới nỗi đau và mồ hôi của Liga Bóng chày Trung Hoa — bóng chày như thế nào trở thành "quốc môn" của Đài Loan'
+description: 'Vào ngày 25 tháng 8 năm 1968, những đứa trẻ người tộc Bunun tại trường Tiểu học Hồng Diệp, xã Diên Bình, Đài Đông đã cầm gậy gỗ tự chế đánh bại đội thiếu niên ngôi sao Nhật Bản với tỷ số 7:0. Chiến thắng này đã mở ra kỷ nguyên vàng của bóng chày Đài Loan. Từ việc đội thiếu niên Kim Long giành chức vô địch thế giới năm 1969, sự khởi đầu của giải bóng chày chuyên nghiệp năm 1990, cho đến những giai đoạn trầm lắng do bê bối dàn xếp tỷ số và sân chơi Major League nơi Vương Kiến Dân đạt 19 trận thắng liên tiếp trong hai năm, môn thể thao có nguồn gốc từ Hoa Kỳ này đã mang theo ký ức và bản sắc chung của người dân Đài Loan, và chính thức được gọi là "Quốc cầu" từ năm 2000.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'bóng chày',
-    'Liga Bóng chày Trung Hoa',
-    'câu lạc bộ thanh thiếu niên Hồng Nhẫn',
-    'quốc môn',
+    'Giải bóng chày chuyên nghiệp Trung Hoa Mạch lập',
+    'Bóng chày thiếu niên Hồng Diệp',
+    'Quốc cầu',
     'thể thao',
-    'Vương Kiến Minh',
-    'hiệu ứng của Đại Bảo Tướng',
+    'Vương Kiến Dân',
+    'hiệu ứng Shohei Ohtani',
   ]
 subcategory: '運動文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-23T22:11:54+08:00'
+translatedAt: '2026-12-05T14:24:07.757096+00:00'
 ---
 
 # Văn hóa bóng chày Đài Loan

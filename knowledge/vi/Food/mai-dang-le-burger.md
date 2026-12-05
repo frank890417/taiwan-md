@@ -1,17 +1,17 @@
 ---
-title: 'Mạc Đương Lạc: Quán bánh mì Đài Loan xuất hiện trước Ga Đài Bắc, 6 năm sau mới gặp bản gốc'
-description: "Mạc Đương Lạc khai trương năm 1978 tại phía trước Ga Đài Bắc là cửa hàng bánh mì Đài Loan đầu tiên. Không phải là chi nhánh của McDonald's Mỹ, mà là một thương hiệu địa phương do Đài Loan tự nghiên cứu, mô phỏng quy trình dịch vụ nhanh của Mỹ; từ một nhà hàng tốc ký trên tầng hai, chúng ta có thể thấy làm thế nào nền văn hóa ăn uống thành phố Đài Loan, văn hóa ăn uống ngoài nhà, và chủ quyền thương hiệu gặp nhau vào những năm 1980."
+title: 'Mài Đàng Lạc: Cửa hàng hamburger của Taiwan xuất hiện trước tại ga Taipei, sáu năm sau mới gặp bản gốc'
+description: 'Ngày 8 tháng 7 năm 1978, trước ga Taipei, đối diện khách sạn Hilton, một nhà hàng nhanh kiểu Mỹ tên "Mài Đàng Lạc" khai trương, phục vụ hamburger, khoai tây chiên và milkshake, tầng hai có chỗ ngồi, dành cho người muốn dùng mười vài phút giải quyết bữa trưa. Nó không phải là McDonald''s của Mỹ, mà là thử nghiệm tiên phong do nhà công nghiệp dệt Trần Tiến Đinh nghiên cứu năm tháng, do nhân viên địa phương điều hành; sáu năm sau bản gốc vào cuộc, nó dần ngừng hoạt động. Từ cửa hàng biến mất này, có thể thấy cuộc sống đô thị của Taiwan và chủ quyền thương hiệu như thế nào giao thoa trong những năm 1980.'
 date: 2026-08-27
 category: 'Food'
 tags:
   [
-    'thực phẩm',
-    'ẩm thực Đài Loan',
-    'thức ăn nhanh',
+    'ẩm thực',
+    'ẩm thực Taiwan',
+    'đồ ăn nhanh',
     'lịch sử thương hiệu',
-    'Ga Đài Bắc',
+    'ga Taipei',
     'thập niên 1970',
-    'Mạc Đương Lạc',
+    'Mài Đàng Lạc',
   ]
 subcategory: '品牌史'
 author: 'Taiwan.md Contributors'
@@ -19,26 +19,26 @@ readingTime: 8
 featured: false
 lastVerified: 2026-08-27
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Food/麥當樂.md'
-sourceCommitSha: 'b79e85b11'
-sourceContentHash: 'sha256:1eec7db88151a213'
-sourceBodyHash: 'sha256:09d674a05740ab52'
-translatedAt: '2026-09-09T15:01:50+08:00'
+sourceCommitSha: '6c5d80ea01'
+sourceContentHash: 'sha256:84fedf7e71c858f7'
+sourceBodyHash: 'sha256:11af51a72bee452a'
+translatedAt: '2026-12-05T14:08:54.267310+00:00'
 ---
 
-# Mạc Đương Lạc: Quán bánh mì Đài Loan xuất hiện trước Ga Đài Bắc, 6 năm sau mới gặp bản gốc
+# Mạc Đương Lạc: Quán hamburger Đài Loan xuất hiện trước tại phía trước Ga Đài Bắc, sáu năm sau mới gặp bản gốc
 
-> **Tổng quan 30 giây:** Vào ngày 8 tháng 7 năm 1978, trên đường Trung Hiêu Tây phía trước Ga Đài Bắc, đối diện với khách sạn Hilton, khai trương một quán ăn nhanh kiểu Mỹ tên là "Mạc Đương Lạc". Nó phục vụ bánh mì, khoai tây chiên và kem sữa, áp dụng bếp mở, sản xuất cơ học hóa và chỗ ngồi tầng hai, với mục đích nén bữa trưa xuống còn chỉ mười mấy phút. Sáu năm sau, McDonald's Mỹ mới chính thức khai trương chi nhánh đầu tiên ở Đài Loan. Ngày nay, mọi người thường gọi Mạc Đương Lạc là "bản sao của McDonald's", nhưng cách gọi ngắn gọn này che giấu một sự thật đáng được nhớ hơn: trước khi các thương hiệu chuỗi quốc tế tiến vào, các nhà kinh doanh địa phương ở Đài Loan đã bắt đầu tưởng tượng liệu mọi người ở thành phố có thể sắp xếp lại bữa trưa của họ bằng bánh mì, khoai tây chiên và kem sữa hay không.
+> **Tóm tắt 30 giây:** Ngày 8 tháng 7 năm 1978, phía trước Ga Đài Bắc, đối diện Khách sạn Hilton trên đường Trung Hiếu Tây, mở một nhà hàng nhanh kiểu Mỹ tên là 「Mạc Đương Lạc」. Nó phục vụ hamburger, khoai tây chiên và sữa đánh, áp dụng nhà bếp mở, chế tác cơ giới hóa và chỗ ngồi tầng hai, muốn nén một bữa trưa xuống còn một chục phút. Sáu năm sau, McDonald's Mỹ mới chính thức mở cửa hàng đầu tiên tại Đài Loan. Ngày nay người ta thường gọi Mạc Đương Lạc là 「phiên bản nhái của McDonald's」, nhưng cái gọi tắt này che lấp một việc đáng nhớ hơn: trước khi các thương hiệu chuỗi quốc tế tiến trường, các doanh nhân địa phương Đài Loan đã bắt đầu tưởng tượng, người thành phố có thể dùng hamburger, khoai tây chiên và sữa đánh sắp xếp lại bữa trưa của mình hay không.
 
 ```tw-note
-Lưu ý
-Hai bức ảnh trong bài viết này đều là so sánh cảnh quan Ga Đài Bắc và đường Trung Hiêu Tây, không phải là ảnh lịch sử của chi nhánh gốc Mạc Đương Lạc. Các ảnh được cung cấp bởi eugene_o (CC BY 2.0) và CEphoto, Uwe Aranas (CC BY-SA 3.0), khi sử dụng phải giữ tác giả, giấy phép và liên kết đến trang Wikimedia Commons gốc.
+Chú thích
+Hai hình ảnh trong bài này đều là cảnh quan đối chiếu Ga Đài Bắc và đường Trung Hiếu Tây, không phải ảnh lịch sử cửa hàng gốc Mạc Đương Lạc. Hình ảnh lần lượt do eugene_o (CC BY 2.0) và CEphoto, Uwe Aranas (CC BY-SA 3.0) cung cấp, khi sử dụng phải giữ nguyên tác giả, giấy phép và liên kết trang gốc Wikimedia Commons.
 ```
 
-![Phía Trung Hiêu Tây của Ga Đài Bắc, làm so sánh cảnh quan với địa chỉ chi nhánh gốc của Mạc Đương Lạc; Ảnh của eugene_o, CC BY 2.0, từ Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
+![Cạnh đường Trung Hiếu Tây Ga Đài Bắc, làm cảnh quan đối chiếu cho địa điểm cửa hàng gốc Mạc Đương Lạc；Photo by eugene_o，CC BY 2.0，via Wikimedia Commons](<https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-![Ngoại hình Ga Đài Bắc, làm nền tảng của nút giao thông nơi Mạc Đương Lạc đóng quân; Ảnh của CEphoto, Uwe Aranas, CC BY-SA 3.0, từ Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
+![Ngoại quan Ga Đài Bắc, làm nền cảnh quan đối chiếu cho nút giao thông nơi Mạc Đương Lạc đặt chân；Photo by CEphoto, Uwe Aranas，CC BY-SA 3.0，via Wikimedia Commons](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Quán này không ở Mỹ, mà ở phía trước Ga Đài Bắc
 
@@ -142,18 +142,18 @@ Nó cũng nhắc nhở chúng ta rằng lịch sử ăn uống hiện đại c�
 
 Đây cũng là lý do tại sao ngày nay nhìn lại cụm từ "bản sao giả", cần thêm một chút khoảng cách. Nó chỉ ra điểm tương đồng giữa Mạc Đương Lạc và McDonald's, nhưng không trả lời một câu hỏi lớn hơn: **Khi một địa phương vẫn chưa có thương hiệu quốc tế, ai có quyền hạn trước tiên tưởng tượng cho địa phương đó về phong cách sống tương lai?**
 
-## Một bảng thời gian, hai loại "quán đầu tiên"
+## Một bảng thời gian, hai loại «đầu tiên»
 
-Mối quan hệ thời gian giữa Mạc Đương Lạc và McDonald's có thể được tổng hợp một cách đơn giản bằng bảng dưới đây. "Quán đầu tiên" ở đây phải được thêm các từ hạn định: Mạc Đương Lạc là người tiên phong của những quán bánh mì chuyên biệt địa phương sớm ở Đài Loan. McDonald's Mỹ là chi nhánh đầu tiên của thương hiệu đa quốc gia khai trương chính thức ở Đài Loan. Nếu kết hợp hai loại vào một chỗ, sẽ đặt các tầng lịch sử khác nhau vào cùng một sự kiện.
+Mối quan hệ thời gian giữa Mạc Đương Lạc và McDonald's có thể tóm gọn qua bảng dưới đây. Từ «đầu tiên» ở đây phải đi kèm từ hạn định: Mạc Đương Lạc là tiền phong của các cửa hàng chuyên bán hamburger bản địa giai đoạn đầu tại Đài Loan. McDonald's Mỹ thì là thương hiệu đa quốc gia đầu tiên chính thức triển khai cửa hàng tại Đài Loan. Nếu lẫn lộn hai cái, sẽ khiến những tầng lịch sử khác nhau bị kể như một chuyện duy nhất.
 
-| Thời gian           | Sự kiện                                                       | Ý nghĩa tài liệu lịch sử                                                          |
-| ------------------- | ------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| 8 tháng 7 năm 1978  | Mạc Đương Lạc khai trương ở phía trước Ga Đài Bắc             | Nhà kinh doanh địa phương biến thức ăn nhanh gọn kiểu Mỹ thành dịch vụ thương mại |
-| 16 tháng 7 năm 1978 | Báo Kinh tế Nhật báo công bố báo cáo một tuần sau khai trương | Bảo tồn địa chỉ, nhân vật, quy trình và ngôn ngữ từ cùng thời kỳ                  |
-| 28 tháng 1 năm 1984 | Trung tâm Dân sinh McDonald's Mỹ khai trương                  | Thương hiệu chuỗi toàn cầu chính thức tiến vào thị trường Đài Loan                |
-| Sau năm 1984        | Mạc Đương Lạc dần mất lợi thế thị trường và đóng cửa          | Người tiên phong phải đối mặt với cạnh tranh của chuỗi chuỗi quốc tế hệ thống     |
+| Thời gian           | Sự kiện                                                     | Ý nghĩa tư liệu                                                       |
+| ------------------- | ----------------------------------------------------------- | --------------------------------------------------------------------- |
+| 8 tháng 7 năm 1978  | Mạc Đương Lạc khai trương trước Ga Đài Bắc                  | Doanh nhân bản địa biến món ăn nhanh kiểu Mỹ thành dịch vụ thương mại |
+| 16 tháng 7 năm 1978 | 《Kinh tế Nhật báo》 đăng báo dẫn một tuần sau khai trương  | Lưu giữ địa chỉ cửa hàng, nhân vật, quy trình và ngôn ngữ cùng kỳ     |
+| 28 tháng 1 năm 1984 | McDonald's Mỹ khai trương Trung tâm Dân Sinh                | Thương hiệu chuỗi toàn cầu chính thức bước vào thị trường Đài Loan    |
+| Sau năm 1984        | Mạc Đương Lạc dần mất lợi thế thị trường và ngừng hoạt động | Tiền phong đối mặt cạnh tranh từ chuỗi quốc tế hệ thống hóa           |
 
-Hai dòng đầu tiên của bảng đến từ cùng một dữ liệu báo chí từ cùng thời kỳ, dòng thứ ba được xác nhận bởi bảng năm chính thức của McDonald's Đài Loan, dòng thứ tư là báo cáo tổng quan sau này của Báo Liên hợp. Do đó, mức độ bằng chứng của ba ngày đầu tiên và bản chất tường thuật của dòng thứ tư không hoàn toàn giống nhau. Ghi lại khoảng cách thời gian từ nguồn là kỹ năng cơ bản không thể bỏ qua khi viết lịch sử thương hiệu địa phương. [^1] [^2] [^3] [^4]
+Hai hàng đầu tiên trong bảng đến từ cùng một tư liệu báo chí đồng thời, hàng thứ ba được xác nhận bởi niên biểu chính thức của McDonald's Đài Loan, hàng thứ tư là sự hồi顾 của hệ thống Báo Liên hợp. Do đó, độ tin cậy bằng chứng của ba ngày tháng đầu và tính chất kể chuyện của hàng thứ tư không hoàn toàn giống nhau. Việc ghi rõ khoảng cách thời gian của nguồn tư liệu là kỹ năng cơ bản không thể thiếu khi viết lịch sử thương hiệu địa phương.[^1] [^2] [^3] [^4]
 
 ## Nhìn từ tài liệu lịch sử một quán ăn đã biến mất
 
@@ -179,9 +179,9 @@ Sáu năm sau, bản gốc McDonald's đến, hệ thống toàn cầu thay th�
 
 ## Giấy phép hình ảnh và đọc thêm
 
-[Phía Trung Hiêu Tây của Ga Đài Bắc: Trang hình ảnh Wikimedia Commons, CC BY 2.0](<[https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610](https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610)>).jpg)
+[Ga Đài Bắc phía đường Trung Hiếu Tây: trang hình ảnh Wikimedia Commons, CC BY 2.0](<https://commons.wikimedia.org/wiki/File:Taipei_Station_on_Zhongxiao_West_Road_(53948124610).jpg>)
 
-[Ngoại hình Ga Đài Bắc: Trang hình ảnh Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
+[Ngoại quan Ga Đài Bắc: trang hình ảnh Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-Station-03.jpg)
 
 ## Đọc thêm
 

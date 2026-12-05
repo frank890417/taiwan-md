@@ -1,15 +1,15 @@
 ---
-title: 'Ngành công nghiệp game và giải trí số của Đài Loan'
-description: 'Từ các đại lý sớm đến các nhà phát triển gốc, Đài Loan đã tìm thấy tiếng nói riêng của mình trên thị trường game toàn cầu như thế nào'
+title: 'Ngành công nghiệp trò chơi và giải trí kỹ thuật số Đài Loan'
+description: 'Giá trị sản lượng dự kiến của ngành trò chơi điện tử và thể thao điện tử Đài Loan năm 2024 đạt khoảng 126 tỷ Tân Đài tệ; dù chiếm chưa đầy 0,4% dân số thế giới nhưng đã nắm giữ khoảng 2% thị trường toàn cầu. Ngành công nghiệp này bắt đầu từ việc đại lý phân phối vào những năm 1980: SoftWorld thành lập năm 1983, Daewoo phát hành "Hiên Viên Kiếm" năm 1990, Gamania đại lý cho "Lineage" và "MapleStory"; đến thập niên 2010, các tác phẩm nguyên bản trỗi dậy mạnh mẽ, với "Cytus" và "Deemo" của Rayark chinh phục người chơi toàn cầu bằng lối chơi âm nhạc nhịp điệu, hay "Detention" và "Devotion" của Red Candle biến ký ức thời thiết quân luật và tín ngưỡng dân gian thành trải nghiệm trò chơi, trong đó "Detention" còn được chuyển thể thành phim vào năm 2019.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'Ngành công nghiệp game',
-    'Giải trí số',
+    'Ngành công nghiệp trò chơi',
+    'Giải trí kỹ thuật số',
     'Sáng tạo văn hóa',
     'Ngành công nghệ',
-    'Game độc lập',
+    'Trò chơi độc lập',
   ]
 subcategory: '數位娛樂'
 readingTime: 11
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣遊戲產業與數位娛樂.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'b3d91b836c'
 sourceContentHash: 'sha256:d2d08f4f883aa3cc'
 sourceBodyHash: 'sha256:6159201bd426eed7'
-translatedAt: '2026-10-02T19:39:47.443759+00:00'
+translatedAt: '2026-12-05T14:46:06.990705+00:00'
 ---
 
 # Ngành công nghiệp game và giải trí số của Đài Loan
