@@ -1,23 +1,19 @@
 ---
-translatedFrom: 'Society/台北吸菸室.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8fda552b52db75a7'
-sourceBodyHash: 'sha256:670589f45a540af9'
-translatedAt: '2026-11-17T02:09:57.143327+00:00'
-lang: 'ko'
-title: '타이베이의 흡연실: 무연 도시 속의, 숨 쉬는 유리 상자'
-description: '2026년 5월 7일, 시먼 MRT 6번 출구 옆에 투명한 상자 하나가 세워졌다. 대만 최초의 옥외 음압식 흡연실이다. 문을 열면 바람은 안으로 빨려 들어가고 밖으로는 나가지 않는다. 타이베이는 무연 도시를 지향하면서, 먼저 거리에 담배를 피우기 위한 유리집을 지었다. 옌다오가 폐엽을 잘라 낸 1984년부터, 실내의 간접흡연이 3.2%까지 내려가고 문밖에서는 여전히 절반 가까이가 남아 있는 현재까지. 이 상자 안에는 합법적인 담배 한 개비와, 이 도시가 아직 다 이야기하지 못한 공공 공간을 둘러싼 계약이 담겨 있다.'
+title: '타이베이 흡연실: 금연 도시 속, 숨 쉬는 유리 상자 한 칸'
+description: '2026년 5월 7일, 시먼 지하철 6번 출구 옆에 대만 최초의 야외 음압 흡연실이 들어섰다: 문이 열리면 바람이 안으로 빨려 들어가고 밖으로 나가지 않아, 담배 연기가 투명한 유리 상자 안에 갇힌다. 이는 40년간의 흡연 피해와의 긴 투쟁의 최신 장면이다: 1984년 옌다오가 폐엽 하나를 절제한 후 동씨기금회가 설립되었고, 2009년부터 실내 전면 금연이 시행되어 실내 간접흡연 노출률이 27.8%에서 3.2%로 떨어졌지만, 문밖은 여전히 48.9%에 달한다. 심지어 금연 단체까지 흡연실 설치를 반대하는데, 그 이유는 흡연실을 더 편하게 만들수록 금연이라는 본래 취지에서 멀어지기 때문이다.'
 date: 2026-07-13
 category: 'Society'
 tags:
-  - '흡연실'
-  - '무연 도시'
-  - '담배 위해 방지'
-  - '간접흡연'
-  - '음압식 흡연실'
-  - '공중보건'
-  - '시먼딩'
-  - '전자담배'
+  [
+    '흡연실',
+    '금연 도시',
+    '흡연 피해 방지',
+    '간접흡연',
+    '음압 흡연실',
+    '공중 보건',
+    '시먼딩',
+    '전자담배',
+  ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
 featured: false
@@ -38,8 +34,14 @@ sporeLinks:
     platform: 'x'
     date: '2026-07-14'
     url: 'https://x.com/taiwandotmd/status/2076992601543327976'
-relatedDiary:
-  - 2026-07-14-193334-manual
+relatedDiary: ['2026-07-14-193334-manual']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Society/台北吸菸室.md'
+sourceCommitSha: '1fd605b8a4'
+sourceContentHash: 'sha256:8fda552b52db75a7'
+sourceBodyHash: 'sha256:670589f45a540af9'
+translatedAt: '2026-12-05T09:15:02.596506+00:00'
 ---
 
 _시먼 MRT 6번 출구 밖, 대만 최초의 옥외 음압식 흡연실. 검은 테두리의 투명한 유리 상자가 보도 위에 서 있다. Photo: 花花日報 / 記者章湘瑩(fair use editorial commentary)._

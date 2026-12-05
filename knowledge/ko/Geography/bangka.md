@@ -1,45 +1,47 @@
 ---
-title: '멍자: 청대 타이베이에서 가장 번화했던 곳, 지금은 타이베이에서 평균연령이 가장 높은 구'
-description: '멍자 룽산사는 1738년 취안저우 삼읍 사람들이 공동 출자해 세운 뒤 2026년에 288년이 되며, 청 조정의 타이베이부보다 137년 앞선다. 1853년의 정하교병이라는 무장 충돌은 퉁안 사람들을 다다오청으로 밀어냈고, 북타이완 두 세기에 걸친 분기의 씨앗을 심었다. 일본 통치 이후 완화로 개명되었고, 1990년에 구가 설치되었으며, 2010년 뉴청쩌가 《멍자》를 찍었다. 현재 노화지수는 320.78%로 시 전체에서 가장 높다. 타이베이에서 가장 이른 이 거리는 새벽 여섯 시 사원 앞마당의 첫 향이 아직도 타오르고 있다.'
+title: '망카: 청나라 시기 타이베이에서 가장 번화했던 곳, 현재는 타이베이 평균 연령이 가장 높은 구'
+description: "망카는 케타갈란어 '독목주(獨木舟)'의 음역이다. 1738년 천주 삼읍 사람들이 합자하여 용산사(龍山寺)를 건립했으며, 이는 청나라가 타이베이부(台北府)를 설치한 것보다 137년 앞선다. 1853년 정하교빙(頂下郊拼)이라는 무력 충돌이 일어나 패전한 동안(同安) 사람들을 다다오청(大稻埕)으로 밀어내 북대만 두 세기 분기의 씨앗을 뿌렸다. 일제강점기 1920년 만화(萬華)로 개명했고, 1990년 만화구(萬華區)를 설치했다. 2010년 뉴청쩌(鈕承澤)가 영화 《망카(艋舺)》를 촬영했으며, 현재 고령화 지수 320.78%로 시내 최고지만 새벽 6시 사당 마당의 첫 향불은 여전히 타오르고 있다. 이 타이베이에서 가장 오래된 거리는 이미 288년을 걸어왔다."
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市萬華區'
 tags:
   [
-    '멍자',
-    '완화',
+    '망카',
+    '만화',
     '타이베이시',
-    '역사 가구',
-    '룽산사',
-    '보피랴오',
-    '정하교병',
+    '역사 거리',
+    '용산사',
+    '박피료',
+    '정하교빙',
     '케타갈란족',
-    '천라이장 개간호',
-    '일부이록삼멍자',
-    '청대 통치기',
-    '일본 통치기 시구개정',
-    '칭수이 조사묘',
-    '칭산궁',
-    '화시가',
-    '칭차오샹',
-    '역사 가구 시리즈',
+    '진내장 간호',
+    '일부 이록 삼망카',
+    '청나라 시기',
+    '일제 시구 개정',
+    '청수조사묘',
+    '청산궁',
+    '화시 거리',
+    '청초 골목',
+    '역사 거리 시리즈',
   ]
-readingTime: 22
+subcategory: '歷史街區 / 台北市萬華區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-06-16T16:55:29Z'
+readingTime: 22
+researchReport: 'reports/research/2026-05/wanhua.md'
+series: '歷史街區系列（台北 batch 1）'
 image: '/article-images/geography/wanhua-longshan-temple-2016.webp'
 imageCredit: 'Bernard Gagnon'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/艋舺.md'
+sourceCommitSha: '8be271e4eb'
+sourceContentHash: 'sha256:2be6a02448305e7a'
+sourceBodyHash: 'sha256:da886e84510f3d63'
+translatedAt: '2026-12-05T10:18:25.366037+00:00'
 ---
 
 # 멍자: 청대 타이베이에서 가장 번화했던 곳, 지금은 타이베이에서 평균연령이 가장 높은 구
@@ -269,7 +271,7 @@ _화시가 관광 야시장. 사진: Wikimedia Commons contributor, [CC BY-SA vi
 
 [^8]: [萬華區 — 維基百科（行政沿革）](https://zh.wikipedia.org/zh-tw/%E8%90%AC%E8%8F%AF%E5%8D%80) — “1990 年合併龍山、雙園區（廈安里除外）與部分古亭、城中區成立萬華區”라는 공식 기록. 1920년 다이쇼 9년 “시구개정”과 타이베이주·타이베이시의 동시 성립, 멍자의 공식 명칭이 “완화”로 바뀐 일을 기록한다.
 
-[^9]: [陳賴章 — 維基百科](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) + [陳賴章墾號的墾照 — 國立臺灣歷史博物館](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — 1709년(청 강희 48년) 천펑춘, 라이융허, 천톈장, 천셴보, 다이톈수 다섯 사람이 공동 출자해 “천라이장” 개간호를 만들고 주뤄현에 다자라 개간을 신청했다. 개간 허가 범위는 오늘의 남완화에서 위안산, 바리에서 신좡까지 타이베이 분지 대부분을 포괄했다.
+[^9]: [陳賴章 — 維基百科](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) — + [陳賴章墾號的墾照 — 國立臺灣歷史博物館](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — 1709년(청 강희 48년) 천펑춘, 라이융허, 천톈장, 천셴보, 다이톈수 다섯 사람이 공동 출자해 “천라이장” 개간호를 만들고 주뤄현에 다자라 개간을 신청했다. 개간 허가 범위는 오늘의 남완화에서 위안산, 바리에서 신좡까지 타이베이 분지 대부분을 포괄했다
 
 [^10]: [剝皮寮 — 維基百科](https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE) — 보피랴오 지명 고증의 네 설(삼나무 껍질 박피, 짐승 가죽 박피, 복피료, 북피료 발음 전환), “乾隆 28 年（1763 年）『北皮藔街』的名稱即出現於艋舺地契中”, 거리 범위 “北臨老松國小，東至昆明街，南面廣州街，西接康定路”, 2009년 6월 19일 서측 복원 준공 후 정식 개방 기록을 담고 있다.
 
@@ -295,7 +297,7 @@ _화시가 관광 야시장. 사진: Wikimedia Commons contributor, [CC BY-SA vi
 
 [^21]: [艋舺龍山寺官網 — 古蹟分級沿革](https://www.lungshan.org.tw/tw/) — 사원 측 공식 원문: “民國七十四年經內政部公告艋舺龍山寺為二級古蹟”(민국 74년은 서기 1985년 8월 19일).
 
-[^22]: [文化部 — 艋舺龍山寺升格國定古蹟新聞稿](https://www.moc.gov.tw/information_250_94779.html) + [國家文化資產網 — 艋舺龍山寺](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — 문화부는 2018년 11월 12일 멍자 룽산사와 다룽둥 바오안궁을 국정 고적으로 승격 공고했다. 이는 1997년 문화자산보존법 개정 때 직할시 지정 고적 6곳이 동시에 승격되지 못한 누락을 보완한 것이다.
+[^22]: [文化部 — 艋舺龍山寺升格國定古蹟新聞稿](https://www.moc.gov.tw/information_250_94779.html) — + [國家文化資產網 — 艋舺龍山寺](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — 문화부는 2018년 11월 12일 멍자 룽산사와 다룽둥 바오안궁을 국정 고적으로 승격 공고했다. 이는 1997년 문화자산보존법 개정 때 직할시 지정 고적 6곳이 동시에 승격되지 못한 누락을 보완한 것이다
 
 [^23]: [誓死捍衛生存權──臺北市廢除公娼事件（1997.09-1999.03） — 國立臺灣歷史博物館臺灣女人](https://women.nmth.gov.tw/?p=2151) — 1997년 9월 당시 타이베이시장 천수이볜의 폐창 선언, 타이베이시 의회가 7월 30일 《타이베이시 창기 관리방법》 폐지를 통과시킨 일, 1999년 3월 27일 공창이 2년 동안 잠시 영업을 재개한 일, 1972년 공창이 완화 바오더우리(화시가 일대)에 집중된 공식 역사 기록.
 
