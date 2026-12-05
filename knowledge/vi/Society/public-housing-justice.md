@@ -1,15 +1,15 @@
 ---
-title: 'Nhà ở quốc gia và công lý cư trú: Những căn nhà giá rẻ do chính phủ xây dựng, cuối cùng trở thành thang máy tài sản cho ai?'
-description: 'Năm 1985, nhà ở quốc gia Thành Công (Sheng-chong) có giá 67.000 Đài tệ/ping không ai mua, một trưởng thôn đã gom góp 400.000 Đài tệ tiền đặt cọc để mua; bốn mươi năm sau, cùng một địa chỉ đó giá đã tiệm cận 1 triệu Đài tệ/ping. Nhà ở quốc gia vốn là công cụ "giúp người dân mua được nhà", nhưng chưa từng lắp đặt cơ chế thu hồi giá trị gia tăng, khiến trợ cấp công cộng cuối cùng biến thành tài sản cá nhân của những người mua sớm. Năm 2026, Đào Viên đã lắp lại cơ chế đó, coi như một sự thừa nhận sai lầm cho chính sách nhà ở quốc gia.'
+title: 'Nhà ở quốc gia và công bằng cư trú: Những căn nhà giá rẻ do chính phủ xây dựng cuối cùng trở thành thang nâng tài sản cho ai?'
+description: 'Năm 1985, nhà ở Thành Công (Cheng Kung) với mức giá 67.000 Đài tệ mỗi ping vẫn còn tồn kho, nhưng bốn mươi năm sau, giá trung bình của cùng một địa chỉ đó đã tiến gần mức một triệu Đài tệ mỗi ping. Sau khi luật được ban hành vào năm 1975 và chính phủ xây dựng nhà ở quốc gia để bán cho các hộ gia đình có thu nhập thấp hơn, vốn dĩ đã thiết lập một vòng lặp khép kín yêu cầu người nhận chuyển nhượng phải có đủ tư cách mua, việc sửa đổi luật vào năm 2002 đã xóa bỏ quy định này khiến chúng chính thức bước vào thị trường tự do; kết quả là sự gia tăng giá trị nhờ trợ cấp công cộng đều thuộc về những người mua sớm. Năm 2015, các điều khoản bị bãi bỏ để chuyển sang mô hình nhà ở xã hội chỉ cho thuê không bán; đến tháng 5 năm 2026, dự luật về nhà ở có khả năng chi trả tại Đào Viên đã được thông qua lần ba, nhằm tái lập rào cản ngăn chặn việc bán lại với giá vượt quá giá mua ban đầu, trong khi Bộ Nội vụ lại chủ trương quay trở lại mô hình chỉ cho thuê không bán.'
 date: 2026-06-06
 category: 'Society'
 tags:
   [
     'Nhà ở quốc gia',
-    'Công lý cư trú',
+    'Công bằng cư trú',
     'Chính sách nhà ở',
     'Công bằng thế hệ',
-    'Nhà ở có thể chi trả',
+    'Nhà ở có khả năng chi trả',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-19T06:18:01.947740+00:00'
+translatedAt: '2026-12-05T09:52:20.890344+00:00'
 ---
 
 # Nhà ở quốc gia và công lý cư trú: Những căn nhà giá rẻ do chính phủ xây dựng, cuối cùng trở thành thang máy tài sản cho ai?

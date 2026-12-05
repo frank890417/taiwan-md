@@ -1,6 +1,6 @@
 ---
-title: 'Tiếng hát cuối cùng của hòn đảo: Con số 0,695 mà ngay cả năm Giáp Thìn cũng không thể cứu vãn'
-description: 'Năm 2024 là năm Giáp Thìn, lẽ ra người Đài Loan nên tranh thủ sinh con để cầu may mắn, nhưng năm nay số lượng trẻ sơ sinh lại giảm thêm 715 bé so với năm trước, đánh dấu lần đầu tiên sau 48 năm phép màu của năm Thìn mất hiệu lực. Sang năm tiếp theo, tỷ lệ sinh đã sụt giảm xuống còn 0,695. Tuy nhiên, mật mã thực sự chưa bao giờ nằm ở việc người Đài Loan không muốn sinh con (hơn 70% cặp đôi sau khi kết hôn sinh từ hai con trở lên), mà là do xu hướng không kết hôn; trong khi đó, chính phủ đã chi tiền suốt mười năm qua cho vấn đề "không dám sinh", nhưng trên thế giới chưa có quốc gia nào dùng tiền để mua lại được tỷ lệ sinh.'
+title: 'Giai điệu cuối cùng của đảo: Năm Long cũng không thể cứu vãn được con số 0.695'
+description: 'Năm 2024 là năm Long, người Taiwan vốn dĩ nên tranh nhau sinh con để cầu hiếu lộc, năm này lại ít hơn năm trước 715 em bé, lần đầu tiên trong 48 năm phép màu của năm Long thất hiệu; năm sau tỷ lệ sinh tổng hợp sụt giảm xuống 0,695. Chính phủ mười năm đầu tư gần 500 tỷ NT$ để khuyến khích sinh con, nhưng chìa khóa chưa bao giờ là người Taiwan không sinh, hơn 70% cặp vợ chồng sau khi kết hôn sinh được hai con trở lên, thực sự sụp đổ là việc không kết hôn; tiền được phát cho các gia đình đã kết hôn, khoảng trống lại nằm ở những người chưa kết hôn, trong khi trên toàn thế giới không có quốc gia nào từng mua lại được tỷ lệ sinh.'
 date: 2026-03-24
 category: 'Society'
 tags:
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-19T01:45:24.800384+00:00'
+translatedAt: '2026-12-05T10:08:21.619614+00:00'
 ---
 
 # Tiếng hát cuối cùng của đảo quốc: Con số 0,695 mà ngay cả năm Thìn cũng không thể cứu vãn

@@ -1,16 +1,16 @@
 ---
-title: 'Threads tại Đài Loan: Từ câu nói "Tôi ăn một chút" đến thẻ sinh viên ở Ai Cập, hành trình biến một dòng trạng thái thành chợ đêm kỹ thuật số'
-description: 'Vào cuối năm 2025, một chiếc thẻ sinh viên Đại học Quốc gia Đài Loan được tìm thấy gần tượng Nhân sư tại Ai Cập đã trở thành tâm điểm của cuộc tìm kiếm xuyên quốc gia trên Threads; cũng trên cùng một dòng trạng thái đó, những bức ảnh ẩm thực của du khách Nhật Bản và Hàn Quốc sẽ thu hút sự xuất hiện của chú mèo với câu nói "Xin chào, tôi ăn một chút". Sự "giòn tan" của Đài Loan đã kết nối những bài đăng vô thưởng vô phạt, sự tương trợ, meme và các cuộc thảo luận công cộng lại với nhau, khiến những người lạ tạm thời ngồi cùng một bàn, rồi tiếp nối câu chuyện truyền đi thật xa.'
+title: 'Threads tại Đài Loan: Từ 「Tôi ăn một chút」 đến thẻ sinh viên Ai Cập, một dòng thời gian động thái như thế nào trở thành chợ đêm số'
+description: 'Công cụ quảng cáo của Meta tại Đài Loan có thể tiếp cận 6,65 triệu người dùng Threads, chiếm gần ba phần mười dân số mạng toàn Đài Loan, nền tảng này được gọi thân mật là 「Giòn」 đã trở thành nơi mà thế hệ trẻ đặc biệt sẵn sàng phát ngôn. Từ 「Tôi là XX, tôi không đồng ý khai giảng」 mang tính bi quan theo mùa, đến 「Xin chào, tôi ăn một chút」 tràn lan dưới các bức ảnh ẩm thực của du khách Nhật Hàn, cho đến một thẻ sinh viên Đại học Quốc gia Đài Loan bị mất ở Ai Cập được người dùng mạng phối hợp tìm kiếm xuyên quốc gia, chợ đêm số này nhồi nhét văn vặt, hỗ trợ lẫn nhau, meme và thảo luận công cộng vào cùng một dòng thời gian động thái, cũng làm nổi bật rủi ro bị khóa tài khoản và thuật toán: mối quan hệ tích lũy của tài khoản, nói mất thì mất.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
     'Mạng xã hội',
-    'Văn hóa kỹ thuật số',
+    'Văn hóa số',
     'Threads',
     'Meme',
-    'Hỗ trợ trực tuyến',
-    'Văn hóa giới trẻ',
+    'Hỗ trợ lẫn nhau trực tuyến',
+    'Văn hóa thanh niên',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 45
 curation: 'incubating'
 translatedFrom: 'Technology/Threads在台灣.md'
-sourceCommitSha: '1ec0df23b'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:7fe5c0e65f686049'
 sourceBodyHash: 'sha256:9ab688e1a6cc5330'
-translatedAt: '2026-11-03T09:17:51.683544+00:00'
+translatedAt: '2026-12-05T11:01:03.074648+00:00'
 ---
 
 # Threads tại Đài Loan: Từ "Xin chào, tôi ăn một chút" đến thẻ sinh viên tại Ai Cập, hành trình biến một dòng thời gian thành chợ đêm kỹ thuật số

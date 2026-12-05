@@ -1,17 +1,17 @@
 ---
-title: 'Phòng hút thuốc ở Đài Bắc: Một chiếc hộp kính trong "thành phố không khí sạch"'
-description: 'Ngày 7 tháng 5 năm 2026, bên cạnh lối ra số 6 của ga tàu điện ngầm Tây Môn, một chiếc hộp kính trong suốt được lắp đặt, đó là phòng hút thuốc áp suất âm ngoài trời đầu tiên của toàn Đài Loan, sử dụng công nghệ hút gió để tạo ra áp suất khác biệt, khiến khói chỉ có thể vào không có thể ra ngoài. Đài Bắc muốn trở thành thành phố không khí sạch, nhưng lại trước tiên xây một ngôi nhà kính cho mọi người hút thuốc. Từ năm 1984 khi bác sĩ Yên Đạo cắt bỏ một thùy phổi vì hại của thuốc lá, đến hiện tại khí thải từ thuốc chỉ còn 3,2% trong nhà nhưng gần một nửa ngoài đường phố, chiếc hộp kính này chứa đựng một điếu thuốc hợp pháp, và một hợp đồng không gian công cộng của thành phố chưa được hoàn thành.'
+title: 'Phòng hút thuốc tại Đài Bắc: Chiếc hộp kính biết thở giữa thành phố không khói thuốc'
+description: 'Ngày 7 tháng 5 năm 2026, bên cạnh lối ra số 6 của ga tàu điện ngầm Ximending đã được dựng lên phòng hút thuốc áp suất âm ngoài trời đầu tiên tại Đài Loan: Khi cửa mở, gió chỉ thổi vào trong chứ không thoát ra ngoài, mùi khói thuốc bị kìm hãm bên trong chiếc hộp kính trong suốt. Đây là bước tiến mới nhất trong cuộc hành trình dài 40 năm chống tác hại của thuốc lá: Sau khi Nghiêm Đạo cắt bỏ một thùy phổi vào năm 1984 đã thúc đẩy sự ra đời của Quỹ Dong (Dong Foundation), từ năm 2009 việc hút thuốc trong nhà hoàn toàn bị cấm, tỷ lệ tiếp xúc với khói thuốc thụ động trong nhà giảm từ 27,8% xuống còn 3,2%, nhưng bên ngoài cửa vẫn còn ở mức 48,9%. Ngay cả các nhóm chống thuốc lá cũng phản đối việc xây dựng phòng hút thuốc, với lý do rằng xây dựng càng thoải mái thì càng đi ngược lại mục tiêu ban đầu là giúp mọi người cai thuốc.'
 date: 2026-07-13
 category: 'Society'
 tags:
   [
     'phòng hút thuốc',
-    'thành phố không khí sạch',
-    'kiểm soát tác hại của thuốc lá',
-    'khí thải thứ hai từ thuốc lá',
+    'thành phố không khói thuốc',
+    'kiểm soát tác hại thuốc lá',
+    'khói thuốc thụ động',
     'phòng hút thuốc áp suất âm',
-    'sức khỏe cộng đồng',
-    'Tây Môn',
+    'vệ sinh công cộng',
+    'Ximending',
     'thuốc lá điện tử',
   ]
 subcategory: '社區與日常'
@@ -35,11 +35,13 @@ sporeLinks:
     date: '2026-07-14'
     url: 'https://x.com/taiwandotmd/status/2076992601543327976'
 relatedDiary: ['2026-07-14-193334-manual']
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Society/台北吸菸室.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:8fda552b52db75a7'
 sourceBodyHash: 'sha256:670589f45a540af9'
-translatedAt: '2026-11-17T02:09:57.143327+00:00'
+translatedAt: '2026-12-05T10:29:36.094066+00:00'
 ---
 
 _Bên ngoài lối ra số 6 ga tàu điện ngầm Tây Môn, phòng hút thuốc áp suất âm ngoài trời đầu tiên của toàn Đài Loan: một chiếc hộp kính trong suốt có khung đen, đặt trên vỉa hè. Photo: Hoa Hoa Nhật Báo / Phóng viên Chương Tương Vân (fair use editorial commentary)._

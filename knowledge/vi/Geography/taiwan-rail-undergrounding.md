@@ -1,6 +1,6 @@
 ---
-title: 'Đường sắt Đài Loan ngầm hóa: Khi đường ray đã xuống lòng đất, các bài toán trên mặt đất mới thực sự bắt đầu'
-description: 'Đài Bắc triển khai bốn dự án trong hơn 20 năm để đưa đường sắt nội đô xuống ngầm; Cao Hùng dùng 12 năm với kinh phí gần 100 tỷ NT$; Đài Nam dự kiến thông xe vào tháng 10/2026. Từ việc chuyến tàu đầu tiên tại Cao Hùng bị trễ 34 phút, đến việc dự án "Song Tinh" cạnh ga Đài Bắc phải chờ hơn 30 năm mới khởi công, bài viết dựa trên dữ liệu chính thức từ Đài Bắc, Cao Hùng và Đài Nam để phân tích những thách thức còn tồn đọng sau khi đường ray đã được ngầm hóa.'
+title: 'Đường sắt Đài Loan ngầm hóa: Khi đường ray xuống lòng đất, bài toán trên mặt đất mới thực sự bắt đầu'
+description: 'Rạng sáng ngày 14 tháng 10 năm 2018, chuyến tàu hướng về phía Nam đầu tiên sau khi dự án ngầm hóa đường sắt Cao Hùng đi vào hoạt động đã bị trễ 34 phút. Công trình dài 15,37 km này, với tổng kinh phí gần NT$100 tỷ và thời gian thi công kéo dài 12 năm, đã biến việc thông xe thành điểm khởi đầu cho một danh sách các vấn đề khác. Đài Bắc đã mất hơn 20 năm với bốn dự án chuyên biệt để đưa đường sắt đô thị xuống lòng đất; Tainan từ khi quy hoạch vào năm 1991 đến tận năm 2026 mới chính thức thông xe, trong khi người dân dọc tuyến vẫn đang phải gánh khoản vay mua nhà. Việc ngầm hóa đường ray giải quyết được vấn đề đường sắt chia cắt thành phố, nhưng việc biến không gian mặt đất vừa giải phóng được thành cái gì lại là một bài toán khác cần nhiều thời gian hơn để tính toán.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -13,11 +13,11 @@ tags:
     'ngầm hóa đường sắt',
     'Đài Bắc',
     'Cao Hùng',
-    'Đài Nam',
+    'Tainan',
     'Cục Đường sắt',
     'kết nối đô thị',
     'phát triển khu vực nhà ga',
-    'đường ngang đường sắt',
+    'đường ngang',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a2'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-20T16:47:08+08:00'
+translatedAt: '2026-12-05T10:48:50.685725+00:00'
 ---
 
 # Đường sắt Đài Loan ngầm hóa: Khi đường ray đã xuống lòng đất, các bài toán trên mặt đất mới thực sự bắt đầu

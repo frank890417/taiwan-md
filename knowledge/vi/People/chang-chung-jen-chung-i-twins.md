@@ -1,14 +1,14 @@
 ---
 title: 'Trương Trung Nhân và Trương Trung Nghĩa: Sau khi tách rời cơ thể, cuộc đời mới thực sự bắt đầu'
-description: 'Năm 1979, đội ngũ đa khoa gồm hơn 36 người của Bệnh viện Đại học Quốc gia Đài Loan đã thực hiện ca phẫu thuật kéo dài 12 giờ để tách hai anh em Trương Trung Nhân và Trương Trung Nghĩa — những người sinh năm 1976 tại Cao Hùng, có chung xương chậu và chân thứ ba. Ca phẫu thuật này đã thiết lập kỷ lục về cặp trẻ sơ sinh dính liền ba chi ngồi được chia tách thành công đầu tiên tại châu Á. Tuy nhiên, ca phẫu thuật không phải là kết thúc của câu chuyện: những đau đớn bệnh tật, việc sử dụng chân giả, phục hồi chức năng, công việc, gia đình và sự chú ý của truyền thông trong suốt 40 năm sau đó đã giúp cả hai dần xây dựng nên cuộc đời riêng biệt, đồng thời khiến Đài Loan phải suy ngẫm lại về khoảng cách giữa những đột phá y học và quyền tự chủ cá nhân.'
+description: 'Ngày 23 tháng 12 năm 1976, trong phòng đẻ tại Tiền Trấn, Cao Hùng, hộ sinh viên trước thấy đầu một đứa trẻ, ba chân, cuối cùng mới thấy cơ thể và đầu của đứa trẻ kia. Ba năm sau, Bệnh viện Đại học Quốc gia Đài Loan huy động đội ngũ đa khoa 36 người luân phiên phẫu thuật trong 12 giờ, hoàn thành ca phẫu thuật tách song sinh dính nhau nam giới ba chi xương chậu đầu tiên thành công tại Châu Á. Nhưng phẫu thuật không phải là dấu chấm hết: những bệnh đau sau đó, chi giả, phục hồi chức năng, công việc, gia đình và sự quan tâm của truyền thông, đã khiến hai anh em trong 40 năm từ từ xây dựng nên cuộc đời riêng của mình, cũng khiến Đài Loan suy ngẫm lại khoảng cách giữa đột phá y khoa và tự chủ cá nhân.'
 date: 2026-08-20
 category: 'People'
 tags:
   [
     'Trương Trung Nhân',
     'Trương Trung Nghĩa',
-    'Trẻ dính liền',
-    'Phẫu thuật tách rời',
+    'Song sinh dính nhau',
+    'Phẫu thuật tách',
     'Bệnh viện Đại học Quốc gia Đài Loan',
   ]
 subcategory: '社會與公益'
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: '19ed30a279'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-12-02T12:32:45.670741+00:00'
+translatedAt: '2026-12-05T10:58:51.180114+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Năm 1979, Bệnh viện Đại học Đài Loan đã hoàn thành ca phẫu thuật tách rời kéo dài 12 giờ đối với Trương Trung Nhân và Trương Trung Nghĩa bằng sự hợp tác của đội ngũ hơn 36 người. Đây là một đột phá quan trọng trong lịch sử y học Đài Loan, nhưng không phải là hồi kết câu chuyện của hai anh em. Chính những bệnh tật, quá trình phục hồi, công việc, gia đình và sự chú ý của truyền thông sau ca phẫu thuật đã tạo nên cuộc sống thực sự dài hơi cho họ.
