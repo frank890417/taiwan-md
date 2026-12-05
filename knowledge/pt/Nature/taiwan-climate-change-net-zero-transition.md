@@ -1,23 +1,23 @@
 ---
-title: 'Crise climática e transição net-zero em Taiwan: no dia em que o referendo da Usina Nuclear 3 falhou, as escolhas dos limites físicos apenas começaram'
-description: 'Referendo de extensão da Usina Nuclear 3 em 23 ago 2025: 4,34 mi votos a favor, 74% de aprovação, comparecimento de 29,53% não atingiu o quórum. Referendo falhou, no dia seguinte Lai Ching-te apresentou três princípios, sete meses depois a Taipower submeteu pedido de extensão à Comissão de Segurança Nuclear em 27 mar 2026. 98% da energia importada, 9 tri NT$ para net-zero até 2050, meta geotérmica de 200 MW com apenas 7,4 MW instalados, eólica offshore em 7º no mundo, depósito final Onkalo, reatores de 4ª geração TerraPower — o problema energético desta ilha nunca foi político, é de limites físicos.'
+title: 'Crise Climática e Transição Net-Zero em Taiwan: No dia em que o referendo sobre a Central Nuclear de Maanshan falhou, as escolhas baseadas nos limites físicos apenas começaram'
+description: 'Referendo de 23 de agosto de 2025 sobre a extensão da vida útil da Central Nuclear de Maansan: 4,34 milhões de votos favoráveis, 74% de aprovação, mas com uma taxa de participação de 29,53%, não atingindo o quórum necessário. No dia seguinte, Lai Ching-te estabeleceu os três princípios de "segurança nuclear garantida, solução para resíduos nucleares e consenso social". Sete meses depois, a Taipower submeteu o pedido de extensão à Comissão de Segurança Nuclear, com possibilidade de reinício já em 2028. Esta ilha, que depende de importações para 98% da sua energia, prometeu investir NT$ 3 trilhões para atingir o Net-Zero até 2050, mas a energia geotérmica está 27 vezes aquém da meta de 2030, e a promessa de realocação dos 97.672 barris de resíduos nucleares de Lanyu falhou quatro vezes, enquanto Taiwan aqueceu 1,6°C em um século. Votar democraticamente para rejeitar algo enquanto o braço executivo o promove simultaneamente revela que a questão energética é, na verdade, uma questão de limites físicos.'
 date: 2026-05-19
 category: 'Nature'
 tags:
   [
-    'Mudança climática',
-    'Transição net-zero',
-    'Transição energética',
-    'Usina Nuclear 3',
-    'Resíduos nucleares',
-    'Hidrogênio',
-    'Geotérmica',
-    'Energia oceânica',
-    'Eólica offshore',
-    'Fotovoltaica',
-    'Comércio de créditos de carbono',
-    'Ilha das Orquídeas',
-    'Clima extremo',
+    'mudanças climáticas',
+    'transição net-zero',
+    'transição energética',
+    'Central Nuclear de Maanshan',
+    'resíduos nucleares',
+    'energia do hidrogênio',
+    'energia geotérmica',
+    'energia oceânica',
+    'energia eólica offshore',
+    'energia solar fotovoltaica',
+    'comércio de créditos de carbono',
+    'Lanyu',
+    'clima extremo',
   ]
 subcategory: '保育與環境'
 readingTime: 26
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-19T13:45:13.308196+00:00'
+translatedAt: '2026-12-05T01:03:26.337617+00:00'
 ---
 
 # Crise climática e transição net-zero em Taiwan: no dia em que o referendo da Usina Nuclear 3 falhou, as escolhas dos limites físicos apenas começaram
