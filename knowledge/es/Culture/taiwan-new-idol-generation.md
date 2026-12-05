@@ -1,32 +1,34 @@
 ---
 title: 'La nueva generación de ídolos de Taiwán'
-description: 'En 2020, alguien invirtió 130 millones de dólares taiwaneses en fabricar ídolos en Taiwán. Cuatro programas ganaron cuatro premios Golden Bell, más de cincuenta personas debutaron — y luego la popularidad del equipo campeón comenzó a caer en picado. Lo más difícil de la industria de ídolos taiwanesa siempre ha sido "cómo sobrevivir después del debut".'
+description: 'Tras el debut de S.H.E en 2001, Taiwán no vio surgir ningún grupo de ídolos comparable durante diecinueve años completos. En 2020, el productor Chan Jen-hsiung invirtió NT$130 millones para lanzar «Diamond Generation DD52», y 104 chicas subieron al escenario del programa de selección. En los seis años siguientes, cinco programas ganaron cuatro premios Golden Bell, y más de cincuenta ídolos debutaron. Pero el grupo campeón de DD52, G.O.F, tuvo la menor repercusión en redes sociales entre los tres grupos debutantes, y los siete grupos masculinos de Atom Boyz vieron su popularidad caer en picado un año después de su debut. Taiwán no cuenta con programas musicales regulares, por lo que los ídolos casi no tienen escenarios fijos donde actuar tras su debut.'
 date: 2026-04-23
-category: Culture
+category: 'Culture'
 tags:
-  - Ídolos
-  - Reality shows de talento
-  - DD52
-  - Atom Boyz
-  - Next Girlz
-  - Cosmic Angels
-  - K-POP
-  - Música pop taiwanesa
-  - Cultura de ídolos
-  - Chan Jen-hsiung
+  [
+    'ídolo',
+    'concurso de talentos',
+    'DD52',
+    'Atom Boyz',
+    'Future Girls',
+    'Cheerleaders Cósmicas',
+    'K-POP',
+    'música pop taiwanesa',
+    'cultura de ídolos',
+    'Chan Jen-hsiung',
+  ]
 subcategory: '流行文化'
 author: 'Taiwan.md'
-readingTime: 13
+featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣新偶像世代.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:8258a0ced6980600'
 sourceBodyHash: 'sha256:3dda77b7510dd761'
-translatedAt: '2026-06-11T16:38:50Z'
+translatedAt: '2026-12-05T22:07:06.779951+00:00'
 ---
 
 > **Resumen en 30 segundos:** Tras el debut de S.H.E en 2001, Taiwán pasó diecinueve años completos sin producir un grupo de ídolos exitoso. En 2020, el productor Chan Jen-hsiung invirtió 130 millones de dólares taiwaneses en crear el reality show de talento _Diamond Girls 52 (DD52)_, con la intención de relanzar la cadena industrial de ídolos taiwanesa a través de un solo programa. En los seis años siguientes, DD52, _Atom Boyz_, _Next Girlz_, _Atom Boyz 2_ y _Cosmic Angels_ — cinco programas, cuatro premios Golden Bell, más de cincuenta ídolos debutados y más de diez grupos. Pero la popularidad de los equipos campeones a menudo fue inferior a la de los subcampeones, siete grupos masculinos sufrieron una "caída abrupta" de popularidad un año después del debut, y la dificultad de sobrevivir tras debutar se convirtió en el problema estructural más profundo de la industria de ídolos de Taiwán.
