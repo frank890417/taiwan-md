@@ -57,7 +57,7 @@ En 1994, Taïwan organisait ses premières élections législatives pour le post
 
 ### La crise des missiles de 1996 : un choix décisif
 
-En 1996, la Chine continentale a lancé des exercices militaires avec des missiles au-dessus de Taïwan, mettant la région dans une situation de tension extrême. Face à cette crise, Lai Ching-te a pris une décision fondamentale : il a officiellement abandonné sa carrière médicale pour se consacrer pleinement à la politique. Selon des rapports, il estimait que la démocratie et la liberté de Taïwan méritaient d’être défendues par davantage de personnes engagées, ce qui l’a poussé à changer de voie.
+En 1996, la Chine a lancé des exercices militaires avec des missiles au-dessus de Taïwan, mettant la région dans une situation de tension extrême. Face à cette crise, Lai Ching-te a pris une décision fondamentale : il a officiellement abandonné sa carrière médicale pour se consacrer pleinement à la politique. Selon des rapports, il estimait que la démocratie et la liberté de Taïwan méritaient d’être défendues par davantage de personnes engagées, ce qui l’a poussé à changer de voie.
 
 La même année, il a été élu député au Congrès national avec la plus haute voix à Tainan, chargé de la mission de dissoudre le Congrès national. [^1] Cet événement symbolise l’abandon du système ancien et marque le début de sa carrière politique, qui s’est toujours accompagnée de la profonde démocratisation de Taïwan.
 
@@ -131,7 +131,7 @@ Les partisans considèrent Lai Ching-te comme l’incarnation concrète de l’a
 
 ### Points de vue des critiques
 
-Les critiques soulignent que la majorité réduite à l’assemblée limite fortement l’espace de dialogue inter-partisanique, et que le taux de réalisation des promesses électorales et l’absence de flexibilité dans les politiques liées aux relations avec la Chine continentale constituent les principales préoccupations soulevées par les observateurs.
+Les critiques soulignent que la majorité réduite à l’assemblée limite fortement l’espace de dialogue inter-partisanique, et que le taux de réalisation des promesses électorales et l’absence de flexibilité dans les politiques liées aux relations inter-détroit constituent les principales préoccupations soulevées par les observateurs.
 
 ## Controverses et défis
 
@@ -139,7 +139,7 @@ La carrière politique de Lai Ching-te a toujours été entourée de controverse
 
 ### Controverses politiques
 
-En septembre 2017, alors qu’il venait d’être nommé Premier ministre, Lai Ching-te a déclaré lors d’une session parlementaire : « Je suis un travailleur politique engagé pour l’indépendance de Taïwan, et je ne changerai pas cette position quelle que soit la fonction que je remplirai. » Le groupe parlementaire du Parti républicain national a immédiatement critiqué cette déclaration, accusant Lai de mener Taïwan vers le conflit. [^9] Les partisans le considèrent comme un homme politique courageux à dire la vérité, tandis que les critiques jugent que cette prise de position risque d’exacerber les tensions. L’opposition continue de remet en question la flexibilité de sa politique envers la Chine continentale, craignant qu’elle puisse accroître les risques de conflit dans le détroit de Taïwan.
+En septembre 2017, alors qu’il venait d’être nommé Premier ministre, Lai Ching-te a déclaré lors d’une session parlementaire : « Je suis un travailleur politique engagé pour l’indépendance de Taïwan, et je ne changerai pas cette position quelle que soit la fonction que je remplirai. » Le groupe parlementaire du Parti républicain national a immédiatement critiqué cette déclaration, accusant Lai de mener Taïwan vers le conflit. [^9] Les partisans le considèrent comme un homme politique courageux à dire la vérité, tandis que les critiques jugent que cette prise de position risque d’exacerber les tensions. L’opposition continue de remet en question la flexibilité de sa politique inter-détroit, craignant qu’elle puisse accroître les risques de conflit dans le détroit de Taïwan.
 
 ### Écart entre promesses électorales et exécution
 
@@ -160,7 +160,7 @@ Certains observateurs estiment que le récit de « médecin politique » est exc
 
 Lai Ching-te a établi plusieurs records constitutionnels (premier vice-président à être élu président, premier président issu de la médecine depuis l’élection directe), et sa carrière politique illustre la possibilité de mobilité sociale en Taïwan — d’un fils de mineur à la présidence.
 
-Cependant, en tant que président en exercice, sa place dans l’histoire reste à écrire. Les partisans le voient comme un nouveau modèle de « gouvernance professionnelle », tandis que les critiques estiment qu’il y a un écart entre ses résultats politiques et ses promesses électorales. L’évaluation finale de Lai Ching-te par la société taïwanaise dépendra de la réalisation concrète de ses politiques et de l’évolution des relations avec la Chine continentale au cours de son mandat.
+Cependant, en tant que président en exercice, sa place dans l’histoire reste à écrire. Les partisans le voient comme un nouveau modèle de « gouvernance professionnelle », tandis que les critiques estiment qu’il y a un écart entre ses résultats politiques et ses promesses électorales. L’évaluation finale de Lai Ching-te par la société taïwanaise dépendra de la réalisation concrète de ses politiques et de l’évolution des relations inter-détroit au cours de son mandat.
 
 Depuis sa prise de fonction, la question de la diplomatie a également suscité une attention particulière. En mai 2026, lors de sa visite à Eswatini, le roi Nswazi III a envoyé un avion royal Airbus A340 à Taipei pour l’accueillir, symbolisant la reconnaissance continue des relations diplomatiques entre le seul pays africain allié de Taïwan, et marquant un événement emblématique de la diplomatie de Lai Ching-te.
 
@@ -171,7 +171,7 @@ Depuis sa prise de fonction, la question de la diplomatie a également suscité 
 - [Défense nationale et modernisation militaire de Taïwan](/fr/society/taiwan-defense-modernization) — la politique la plus emblématique du mandat de Lai Ching-te : un budget spécial de 1,25 billion de NT$ et l’arrivée d’une escadrons de chars M1A2T
 - [Transition démocratique de Taïwan](/fr/history/taiwan-democratization) — le simple fait qu’un fils de mineur puisse devenir président est lui-même le fruit de la transition démocratique
 - [Li Yang](/fr/people/lee-yang-badminton) — le plus jeune membre du gouvernement jamais nommé par Lai Ching-te, ministre des Sports
-- [Shen Bozhi](/fr/people/puma-shen) — député non titulaire du Parti démocrate progressiste inscrit sur la liste des « séparatistes indépendantistes », est le premier homme politique taïwanais élu à être poursuivi par la Chine continentale pour crime de sécession
+- [Shen Bozhi](/fr/people/puma-shen) — député non titulaire du Parti démocrate progressiste inscrit sur la liste des « séparatistes indépendantistes », est le premier homme politique taïwanais élu à être poursuivi par la Chine pour crime de sécession
 - [Zhu Rongtai](/fr/people/cho-jung-tai) — Premier ministre nommé par Lai Ching-te en 2024, coordinateur de 38 ans, devenant en décembre 2025 le premier Premier ministre à ne pas être nommé par le président
 - [Xu Qixing](/fr/people/hsu-chiao-hsin) — député du Parti républicain national qui a engagé de vives discussions avec Lai Ching-te lors des séances parlementaires, porte-parole de la version 80 milliards de NT$ du débat sur l’armement en 2026
 - [Taïwan et Eswatini](/fr/society/taiwan-eswatini-relations) — le voyage de Lai Ching-te en mai 2026 à Eswatini, un moment historique où le roi a envoyé un Airbus A340 pour l’accueillir à Taipei

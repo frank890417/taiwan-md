@@ -1,6 +1,6 @@
 ---
 title: 'CHTHONIC: la banda que lleva la historia de Taiwán al metal negro'
-description: 'CHTHONIC es una banda taiwanesa de metal formada en 1995 en Taipéi. Combina metal negro, erhu, lengua hokkina, mitos taiwaneses, narrativas de espíritus y traumas históricos, llevando temas como la masacre de Linshuang, el incidente de 228, el ejército de rescate de Takasago, la represión blanca y la cuestión de soberanía de Taiwán al escenario internacional del metal. No es solo el telón de fondo de Freddy Lim antes de su carrera política, sino una obra colectiva impulsada por Freddy, Doris, Jesse, Dani, CJ y otros miembros.'
+description: 'CHTHONIC es una banda taiwanesa de metal formada en 1995 en Taipéi. Combina metal negro, erhu, lengua hokkina, mitos taiwaneses, narrativas de espíritus y traumas históricos, llevando temas como la masacre de Linshuang, el incidente de 228, el ejército de rescate de Takasago, el Terror Blanco y la cuestión de soberanía de Taiwán al escenario internacional del metal. No es solo el telón de fondo de Freddy Lim antes de su carrera política, sino una obra colectiva impulsada por Freddy, Doris, Jesse, Dani, CJ y otros miembros.'
 date: 2026-07-10
 category: 'Music'
 tags:
@@ -39,7 +39,7 @@ translatedAt: '2026-09-08T00:42:49+08:00'
 
 # CHTHONIC: la banda que lleva la historia de Taiwán al metal negro
 
-> **Resumen en 30 segundos:** CHTHONIC (閃靈) es una banda taiwanesa de metal formada en 1995 en Taipéi. Combina metal negro, death metal y metal sinfónico con lengua hokkina, erhu, instrumentos folclóricos, mitos como Linshuang, el [incidente de 228](/es/history/228-incident/), el ejército de rescate de Takasago, la represión blanca y la cuestión de soberanía de Taiwán. Freddy Lim (林昶佐) fue su vocalista principal, pero la banda también se mantiene gracias a Doris Ye (葉湘怡), Jesse Liu (劉笙彙), Dani Wang (汪子驤) y CJ Gao (高嘉嶸). Muchos fanáticos internacionales escucharon la historia de Taiwán por primera vez a través de CHTHONIC.
+> **Resumen en 30 segundos:** CHTHONIC (閃靈) es una banda taiwanesa de metal formada en 1995 en Taipéi. Combina metal negro, death metal y metal sinfónico con lengua hokkina, erhu, instrumentos folclóricos, mitos como Linshuang, el [incidente de 228](/es/history/228-incident/), el ejército de rescate de Takasago, el Terror Blanco y la cuestión de soberanía de Taiwán. Freddy Lim (林昶佐) fue su vocalista principal, pero la banda también se mantiene gracias a Doris Ye (葉湘怡), Jesse Liu (劉笙彙), Dani Wang (汪子驤) y CJ Gao (高嘉嶸). Muchos fanáticos internacionales escucharon la historia de Taiwán por primera vez a través de CHTHONIC.
 
 En 1995, Taipéi aún no sabía mucho sobre el metal negro. CHTHONIC se formó ese año y fue descrita por el _Taipei Times_ como la primera banda de metal negro de Taiwán. En 2003, ganaron el premio al Mejor Grupo en los Premios Gold Stone con su álbum _Eternal_. La misma publicación también mencionó que CHTHONIC actuó en una actividad de promoción en la explanada del Palacio Presidencial, llevando al escenario la figura folclórica de Linshuang. En ese momento, CHTHONIC ya usaba vestuario de cadáver, versiones pesadas y gritos, preguntando una cuestión antigua: ¿pueden los mitos, traumas y espíritus de Taiwán convertirse en el núcleo del metal?[^1]
 
@@ -51,7 +51,7 @@ En una entrevista con el _Taipei Times_ en 2003, Freddy Lim ubicó el origen de 
 
 Esta línea temática se extendió a la historia moderna. _Seediq Bale_ trató el incidente de Wushe y la resistencia del pueblo Seediq contra el Imperio japonés. _Mirror of Retribution_ (Los Diez Juicios) llevó el incidente de 228 al infierno y el juicio. _Takasago Army_ recordó a los jóvenes aborígenes taiwaneses reclutados por el Imperio japonés durante la Segunda Guerra Mundial. _Bú-Tik_ se enfocó en el espacio simbólico del templo de armas colonial, la disciplina y el poder. _Battlefields of Asura_ (Campos de Batalla de Asura) llevó la historia posterior de Taiwán, la democratización y las luchas contemporáneas a un nuevo nivel. Estos temas podrían parecer solo "muy políticos", pero en la obra de CHTHONIC son más bien versiones infernales de la historia de Taiwán: aquellos que no fueron bien documentados en los libros de texto regresan al escenario para hablar.
 
-La diferencia entre CHTHONIC y las canciones políticas convencionales también es clara aquí. CHTHONIC inserta hechos históricos en personajes, espíritus, mitos, ciclos de reencarnación y rituales escénicos. Los espectadores pueden ser golpeados primero por la percusión doble y los gritos, y luego descubrir lentamente que detrás de esos sonidos hay el incidente de 228, Wushe, la represión blanca, soldados colonials y memorias familiares silenciadas.
+La diferencia entre CHTHONIC y las canciones políticas convencionales también es clara aquí. CHTHONIC inserta hechos históricos en personajes, espíritus, mitos, ciclos de reencarnación y rituales escénicos. Los espectadores pueden ser golpeados primero por la percusión doble y los gritos, y luego descubrir lentamente que detrás de esos sonidos hay el incidente de 228, Wushe, el Terror Blanco, soldados colonials y memorias familiares silenciadas.
 
 ## El erhu, la lengua hokkina y el muro de sonido del metal
 
@@ -153,13 +153,13 @@ En 2025, _Million Echoes_ (Mil Veces) continúa esta línea de memoria familiar 
 
 Para entender a CHTHONIC, no es necesario comenzar con una historia completa de la banda.
 
-Puedes empezar con _Eternal_, escuchando cómo conectan Linshuang con el metal negro en lengua hokkina; luego escuchar _Seediq Bale_, _Mirror of Retribution_, _Takasago Army_ y _Bú-Tik_, viendo cómo la banda lleva temas como Wushe, 228, el ejército de rescate de Takasago y el colonialismo al universo del álbum; luego escuchar _Battlefields of Asura_, entendiendo cómo CHTHONIC sigue trabajando con historia y actualidad después de que Freddy Lim entrara en la política; finalmente escuchar _Patriot_ y _Million Echoes_, viendo cómo CHTHONIC regresa a familias, represión blanca y espíritus después de la etapa política.
+Puedes empezar con _Eternal_, escuchando cómo conectan Linshuang con el metal negro en lengua hokkina; luego escuchar _Seediq Bale_, _Mirror of Retribution_, _Takasago Army_ y _Bú-Tik_, viendo cómo la banda lleva temas como Wushe, 228, el ejército de rescate de Takasago y el colonialismo al universo del álbum; luego escuchar _Battlefields of Asura_, entendiendo cómo CHTHONIC sigue trabajando con historia y actualidad después de que Freddy Lim entrara en la política; finalmente escuchar _Patriot_ y _Million Echoes_, viendo cómo CHTHONIC regresa a familias, Terror Blanco y espíritus después de la etapa política.
 
 Escuchar así también evita malentender a CHTHONIC como una banda que primero tiene una postura política y luego usa la música como empaque. Más precisamente, es que CHTHONIC ha trabajado durante años con lenguas, historia, espíritus e identidad en la música, lo que hace que las temáticas políticas aparezcan de manera natural en sus obras.
 
 Este camino de escucha es más como un mapa sonoro de una historia subterránea. CHTHONIC le da a Taiwán una banda de metal que puede subir al escenario de festivales internacionales, demostrando que la historia de Taiwán puede salir de libros de texto, monumentos o noticias y entrar en gritos, erhu, lengua hokkina, mitos, versiones pesadas, escenarios de festivales, espacios costeros y comunidades underground. Cuando estos sonidos estallan en el escenario global del metal, el público puede ser impactado primero por el sonido y luego preguntar lentamente: ¿de dónde vienen estos espíritus?
 
-**Lecturas recomendadas:** Freddy Lim, festival de música en el puerto de Kaohsiung, [música independiente de Taiwán](/es/music/indie-music-scene/), [incidente de 228](/es/history/228-incident/), incidente de Wushe, represión blanca
+**Lecturas recomendadas:** Freddy Lim, festival de música en el puerto de Kaohsiung, [música independiente de Taiwán](/es/music/indie-music-scene/), [incidente de 228](/es/history/228-incident/), incidente de Wushe, Terror Blanco
 
 ## Fuentes de imágenes
 
@@ -191,7 +191,7 @@ Este camino de escucha es más como un mapa sonoro de una historia subterránea.
 
 [^10]: [最佳樂團獎（金曲獎）](https://zh.wikipedia.org/wiki/%E6%9C%80%E4%BD%B3%E6%A8%82%E5%9C%98%E7%8D%8E_%28%E9%87%91%E6%9B%B2%E7%8D%8E%29) — Entrada sobre el premio al Mejor Grupo de los Premios Gold Stone como índice, recopila que _Battlefields of Asura_ ganó el premio al Mejor Grupo en la 30ª edición y las palabras de los jueces; no se usa como pilar narrativo principal.
 
-[^11]: [閃靈新歌「護國山」 創作靈感自政治受難者家屬](https://www.cna.com.tw/news/amov/202303010342.aspx) — Central News Agency 2023 reporta la inspiración de _Patriot_ y el contexto de las familias de víctimas de la represión blanca, complementando cómo las obras recientes continúan la memoria histórica.
+[^11]: [閃靈新歌「護國山」 創作靈感自政治受難者家屬](https://www.cna.com.tw/news/amov/202303010342.aspx) — Central News Agency 2023 reporta la inspiración de _Patriot_ y el contexto de las familias de víctimas del Terror Blanco, complementando cómo las obras recientes continúan la memoria histórica.
 
 [^12]: [高一生](https://zh.wikipedia.org/wiki/%E9%AB%98%E4%B8%80%E7%94%9F) — Entrada sobre Chen Yichun como índice de fuentes, recopila la conexión de _Patriot_ con Chen Yichun y Chen Jihu, el contenido de las cartas y las fuentes relacionadas de Central News Agency y _The New York Times_.
 

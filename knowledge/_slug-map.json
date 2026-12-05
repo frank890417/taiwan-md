@@ -1,4 +1,9 @@
 {
+  "Economy/台灣加密貨幣與虛擬資產.md": "taiwan-cryptocurrency-and-virtual-assets",
+  "Economy/台灣線上課程.md": "taiwan-online-courses",
+  "People/林爽文.md": "lin-shuang-wen",
+  "Society/台灣的詐騙與打詐.md": "taiwan-fraud-and-anti-fraud",
+  "Society/生成式AI與台灣的資訊戰.md": "generative-ai-and-taiwan-information-warfare",
   "_readme": [
     "人工指定的英文 slug，給檔名是純中文、且還沒有任何語言譯文的文章。",
     "為什麼需要這個檔：slug 平常由 _translations.json 反推（任一語言的譯文檔名就是 slug）,",

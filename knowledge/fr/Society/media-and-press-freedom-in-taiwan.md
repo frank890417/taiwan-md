@@ -31,7 +31,7 @@ translatedAt: '2026-12-04T20:51:35.113892+00:00'
 
 ## Aperçu rapide
 
-Les médias taïwanais sont passés du monopole d'État durant l'ère militaire au paysage médiatique diversifié actuel, suite à la levée des restrictions sur la presse et la télévision après la fin de l'état d'urgence. Selon l'Indice mondial de liberté de la presse de Reporters sans frontières (RSF), Taïwan classait 24e en 2025 et 28e en 2026, parmi 180 pays et territoires. [^1]
+Les médias taïwanais sont passés du monopole d'État durant la période de la loi martiale au paysage médiatique diversifié actuel, suite à la levée des restrictions sur la presse et la télévision après la fin de l'état d'urgence. Selon l'Indice mondial de liberté de la presse de Reporters sans frontières (RSF), Taïwan classait 24e en 2025 et 28e en 2026, parmi 180 pays et territoires. [^1]
 
 Le paysage médiatique taïwanais comprend de grands journaux, cinq chaînes de télévision hertziennes (TVS, CTV, CTS, MBS, CCTV), de nombreux canaux câblés et satellitaires, ainsi que les médias natifs numériques apparus après la décennie 2010.
 
@@ -47,7 +47,7 @@ Dans le contexte des guerres de l'information mondiales et des menaces liées au
 
 L'histoire médiatique de Taïwan est une histoire condensée de la démocratisation, un changement systémique que d'autres nations ont mis des siècles à accomplir en 70 ans.
 
-## L'ère militaire : le système médiatique d'État (1949-1987)
+## La période de la loi martiale : le système médiatique d'État (1949-1987)
 
 ### Mécanismes de contrôle médiatique
 
@@ -103,7 +103,7 @@ Le 14 mai 2021, Echo International a annoncé que _Taiwan Apple Daily_ cesserait
 
 ### Performance de la liberté de la presse
 
-Selon l'Indice mondial de liberté de la presse de Reporters sans frontières, Taïwan était classé 27e en 2024, 24e en 2025 et 28e en 2026 ; Freedom House le classe comme « libre ». L'intervention directe du gouvernement dans le contenu des nouvelles a considérablement diminué par rapport à l'ère militaire, et l'espace pour que les médias critiquent la politique gouvernementale et mènent des enquêtes s'est nettement élargi. Cependant, la pression politique, les boycotts publicitaires, la concentration de la propriété médiatique et les menaces occasionnelles contre la sécurité des journalistes restent des problèmes à ne pas négliger.
+Selon l'Indice mondial de liberté de la presse de Reporters sans frontières, Taïwan était classé 27e en 2024, 24e en 2025 et 28e en 2026 ; Freedom House le classe comme « libre ». L'intervention directe du gouvernement dans le contenu des nouvelles a considérablement diminué par rapport à la période de la loi martiale, et l'espace pour que les médias critiquent la politique gouvernementale et mènent des enquêtes s'est nettement élargi. Cependant, la pression politique, les boycotts publicitaires, la concentration de la propriété médiatique et les menaces occasionnelles contre la sécurité des journalistes restent des problèmes à ne pas négliger.
 
 ### Structure de la propriété médiatique
 

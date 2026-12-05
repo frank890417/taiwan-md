@@ -332,6 +332,27 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-05 twmd-maintainer-daily — 我量的是本機工作樹，它落後 44 個 commit，於是「還沒修」差一步就回報給做對事的讀者
+
+- **pattern**: `verifying-a-readers-report-against-a-stale-local-tree-manufactures-false-regressions`
+- **原則**：核對外部回報「修好了沒有」時，被量的對象永遠是 `origin/main`，不是本機工作樹。本機落後時，`grep knowledge/...` 回的是歷史快照，而它的語氣跟平常一模一樣——不會錯誤、不會警告，只會讓你把別人早上剛修好的東西讀成還沒修
+- **觸發**：2026-12-05 09:0x。核對讀者 SheepShih 的 issue #2157（主權用詞第四輪）時，對本機 `knowledge/` 跑了一輪 grep，量到 fr〈賴清德〉仍有 5 處 « Chine continentale »、en〈閃靈〉仍有 7 處 Martial Law 且 0 處 White Terror、id/vi/ar〈民進黨成立〉戒嚴仍錯。這些讀數會讓我在公開留言裡告訴一位做了五輪、人工確認 14,400 份譯文的讀者「你指出的大部分還沒修」。改對 `origin/main` 重量：全部 **0 處**，當天 `952e57196a`（02:43）與 `6a62a885fe`（08:56）已經修完。本機當時落後 origin 44 個 commit（`git rev-list --left-right --count main...origin/main` = `3 44`）——而我自己在同一個 session 的 Stage 1 就跑過那個指令、讀到過那兩個數字
+- **為什麼閘門擋不住**：甦醒時的 `wake-context` selftest 有在看落後數（#67 子規則已 ship，落後會 ⚠️ + exit 2），本班甦醒時它印的是「✅ 工作樹與 origin/main 同步」——那是真的，當時確實同步。落後是在 session 進行中發生的：我自己合併了 15 個 PR 到 origin，而本機從未 pull（babel 的 push-every 持有未推的 commit，照 12-04 交接不該為此凍 babel）。**開機時量一次的新鮮度，不覆蓋 session 中途才長出來的落後**，而「我這個 session 自己把 origin 推遠了」正是最容易產生落後的情形
+- **候選修法**（純機械、零判斷）：核對類指令一律走 `git show origin/main:<path>` 而不是讀工作樹檔案；或在 maintainer Stage 3.6 開始核對 issue 前重跑一次落後數，非零就印一行「以下核對請對 origin/main」
+- **可能層級**：跨 routine（任何會在 session 中途 push 到 origin 又回頭核對檔案的席位），是 REFLEXES #67 子規則「工作樹本身可以是過期快照」的第 5 個 instance，新形狀是**落後由當班自己造成**
+- **相關**：REFLEXES #67、#99（尺先驗再用）、#16 否定式結論的舉證責任更高——本例的否定式結論是對讀者說「還沒修」
+- **verification_count**: 1（本 slug 第 1 次；#67 家族第 5 次）
+
+### 2026-12-05 twmd-maintainer-daily — 同一道 #67 的缺口連兩天各讓三個投稿 PR 撞上，而昨天的道歉把它寫成了運氣
+
+- **pattern**: `apologising-for-a-structural-gap-as-if-it-were-bad-luck`
+- **原則**：對投稿者解釋一次失誤時，要先查這個失誤昨天有沒有發生過。同一個缺口第二次發生，說法必須從「這次我們這邊沒做好」換成「這是結構性的，我把它登記起來」——否則道歉本身會變成讓缺口繼續活著的機制
+- **觸發**：2026-12-05 08:5x。aminzai 的 #2161／#2162／#2163（pt／ko／vi〈義大世界〉）全部 CONFLICTING，原因是 babel 在他 PR 開著的時候把同三篇機器翻掉，照 OBSERVER-QUEUE #67 B 留投稿者版手動合併。翻 12-04 的留言才看到：**前一天 #2139／#2140／#2141 是一模一樣的三個 PR、一模一樣的原因**，而那則留言寫的是「That babel should have skipped these while your PRs were open; it didn't, and that gap is on our side」。兩天六個 PR，同一道缺口。12-05 babel 夜班的修補（`f015e69c4b` push-every 自動留投稿者版）是**推送時**的止血，dispatcher 在**派工時**仍然不查有沒有開著的翻譯 PR，所以下一批投稿還會撞
+- **候選修法**：`babel-dispatch.py` 派工前查該篇有沒有 open 的 `translate/{lang}-*` PR，有就跳過該語言（#67 B 的原文就是「開著的 PR 先跳過」，止血做在推送端等於只實作了後半句）
+- **可能層級**：Taiwan.md-specific（綁 babel 派工與 #67 B），同時是 REFLEXES #82 的變體——「修補存在」被當成「缺口關閉」，而兩者之間差一個「修在哪一端」
+- **相關**：OBSERVER-QUEUE #67、REFLEXES #15（反覆浮現要儀器化）、#96（已經知道會這樣壞並不減少它壞的機率）
+- **verification_count**: 2（12-04 三個 PR、12-05 三個 PR）
+
 ### 2026-12-05 twmd-feedback-triage — 替一個分支補上讀者在哪一頁，沒人問另外三個分支，三個月後換個 type 又長一次
 
 - **pattern**: `newtopic-issue-cannot-point-at-the-page-the-reader-was-on`

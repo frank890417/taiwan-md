@@ -30,7 +30,7 @@ translatedAt: '2026-11-04T18:49:03.831116+00:00'
 ---
 
 > **30 giây tóm tắt:**
-> "Dân tộc ngoại tỉnh" là một phân khúc dân cư đặc biệt nhất sau chiến tranh tại Đài Loan, xuất phát từ hơn một triệu người di cư vào năm 1945–1950 do xung đột di cư. Họ từng được xem là nhóm ưu thế dưới chính sách ngôn ngữ truyền quốc, nhưng mặt sau lịch sử là: họ chịu hậu quả nghiêm trọng nhất trong thảm họa trắng, trở thành "người dân lạc lối" do nghèo đói vào những năm 50, thậm chí nhiều người trẻ bị bắt lụng để làm binh lính. Bài viết dẫn dắt bạn vào cuộc di chuyển tinh thần kéo dài một thế kỷ, từ "người đồng nhất bằng Trung Quốc" đến "người Đài Loan".
+> "Dân tộc ngoại tỉnh" là một phân khúc dân cư đặc biệt nhất sau chiến tranh tại Đài Loan, xuất phát từ hơn một triệu người di cư vào năm 1945–1950 do xung đột di cư. Họ từng được xem là nhóm ưu thế dưới chính sách ngôn ngữ truyền quốc, nhưng mặt sau lịch sử là: họ chịu hậu quả nghiêm trọng nhất trong Khủng bố Trắng, trở thành "người dân lạc lối" do nghèo đói vào những năm 50, thậm chí nhiều người trẻ bị bắt lụng để làm binh lính. Bài viết dẫn dắt bạn vào cuộc di chuyển tinh thần kéo dài một thế kỷ, từ "người đồng nhất bằng Trung Quốc" đến "người Đài Loan".
 
 ## Tuổi trẻ bị buộc lụng: Ai là "tị nạn chiến tranh"?
 
@@ -44,7 +44,7 @@ Sự kiện ngược lại là, nhiều người trong nhóm này không phải 
 
 Nghiên cứu của các nhà sử học Yang Mengxuan và Shen Youhua cho thấy, sự thay đổi bản sắc của các dân tộc ngoại tỉnh tại Đài Loan không phải là một hành trình tĩnh lặng; nó trải qua bốn lần thương tích lớn và quay trở lại [^10][^13]:
 
-1.  **Sợ hãi sinh tồn vào năm 1949 trước và sau đó**: Những người di cư vội vã đến Đài Loan đối mặt với nghèo đói cực đoan và không có nơi ở. Hơn nữa, họ trở thành mục tiêu nghi ngờ nhất của chính phủ ác tính. Theo thống kê từ "Cơ sở dữ liệu xử lý chính sách hành hạ Đài Loan", tỉ lệ người chịu hậu quả trong thời kỳ thảm họa trắng của dân tộc ngoại tỉnh chiếm từ 45% đến 46%, trong tỉ lệ dân số thì tỷ lệ bị bắt giữ cao hơn người bản làng [^14][^21].
+1.  **Sợ hãi sinh tồn vào năm 1949 trước và sau đó**: Những người di cư vội vã đến Đài Loan đối mặt với nghèo đói cực đoan và không có nơi ở. Hơn nữa, họ trở thành mục tiêu nghi ngờ nhất của chính phủ ác tính. Theo thống kê từ "Cơ sở dữ liệu xử lý chính sách hành hạ Đài Loan", tỉ lệ người chịu hậu quả trong thời kỳ Khủng bố Trắng của dân tộc ngoại tỉnh chiếm từ 45% đến 46%, trong tỉ lệ dân số thì tỷ lệ bị bắt giữ cao hơn người bản làng [^14][^21].
 2.  **Thức phát xác định vào năm 1958**: Sau khủng hoảng Hai bãi biển thứ hai, Jiang Jieshi (Khiếu Giới Thạch) bị ép buộc công bố sử dụng "các phương pháp chính trị" để hồi sinh đất nước. Điều này khiến họ nhận thức được thực tế "không thể về lại" và tâm lý bắt đầu chuyển từ "khách du xuất chiến tranh" sang "người cư trú" [^10].
 3.  **Xảo ma và gắn bó vào những năm 1980**: Sau khi được phép đi khám ph, các chiến sĩ trở về quê hương nhưng phát hiện ngôi nhà đã bị phá hủy do Cuộc cách mạng văn hóa, và có khoảng cách giá trị với người thân. Lần này đưa họ nhận thức được, Đài Loan chính là ngôi nhà thực sự [^10].
 4.  **Tái tạo sau khi giải phóng**: Cuộc di chuyển nhân quyền khiến một số người dân tộc ngoại tỉnh cảm thấy bị loại trừ. Họ bắt đầu qua viết chữ để tái tạo bản sắc. Thuân Thiên Tâm (Zhu Tianxin) công bố xuất bản "Hãy nhớ lại các anh em trong khu dân cư" vào năm 1992, biến khu dân cư thành một biểu tượng văn hóa và ngôi nhà mất mát [^15][^16].
@@ -74,7 +74,7 @@ Quá trình chuyển đổi bản sắc để lại những dấu ấn kỳ lạ
 
 - [Các dân tộc (người Hoa, người đồng bằng, người nguyên thủy ngoại tỉnh mới)](/vi/culture/ethnic-groups) — Hiểu rõ hơn về cách tương tác giữa các dân tộc trong bối cảnh lớn hơn.
 - [Lịch sử khu dân cư Đài Loan](/vi/history/taiwan-military-dependents-villages-history) — Bổ sung về không gian sinh sống, mạng lưới xã hội và trí nhớ văn hóa sau khi di cư.
-- [Thảm họa trắng Đài Loan](/vi/history/taiwan-white-terror) — Kết nối trải nghiệm của các dân tộc ngoại tỉnh trong hành chính ác tính và các vụ án chính trị.
+- [Khủng bố Trắng Đài Loan](/vi/history/taiwan-white-terror) — Kết nối trải nghiệm của các dân tộc ngoại tỉnh trong hành chính ác tính và các vụ án chính trị.
 
 ## Tham khảo
 

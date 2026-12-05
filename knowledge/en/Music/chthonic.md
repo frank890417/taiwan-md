@@ -1,6 +1,6 @@
 ---
 title: 'CHTHONIC: The Band That Sings Taiwanese History into Black Metal'
-description: "CHTHONIC is a Taiwanese heavy metal band formed in Taipei in 1995, centered on black metal, erhu, Tâi-gí (Taiwanese Hokkien), Taiwanese mythology, ghost narratives, and historical trauma, pushing figures like Lin Chang-tsuo, the Wenshe Incident, the 228 Incident, the Takasago Volunteer Corps, Martial Law, and Taiwan's sovereignty onto the international metal stage. It is not merely a backdrop for Lin Chang-tsuo’s political career, but a creative entity sustained by members like Freddy, Doris, Jesse, Dani, and CJ."
+description: "CHTHONIC is a Taiwanese heavy metal band formed in Taipei in 1995, centered on black metal, erhu, Tâi-gí (Taiwanese Hokkien), Taiwanese mythology, ghost narratives, and historical trauma, pushing themes like Sister Lintou, the Wushe Incident, the 228 Incident, the Takasago Volunteer Corps, the White Terror, and Taiwan's sovereignty onto the international metal stage. It is not merely a backdrop for Lin Chang-tsuo’s political career, but a creative entity sustained by members like Freddy, Doris, Jesse, Dani, and CJ."
 date: 2026-07-10
 category: 'Music'
 tags:
@@ -39,19 +39,19 @@ translatedAt: '2026-09-08T15:54:33+08:00'
 
 # CHTHONIC: The Band That Sings Taiwanese History into Black Metal
 
-> **30-Second Overview:** CHTHONIC is a Taiwanese heavy metal band formed in Taipei in 1995. Starting from black metal, death metal, and symphonic metal, they incorporate Tâi-gí (Taiwanese Hokkien), erhu, folk instruments, the Lin Tou Sisters, the Wenshe Incident, [the 228 Incident](/en/history/228-incident/), the Takasago Volunteer Corps, Martial Law, and a sense of Taiwanese sovereignty into extreme metal. Lead singer Freddy Lin Chang-tsuo later entered politics, but the band—led by bassist Doris Ye Xiang-yi, guitarist Jesse Liu Sheng-hui, drummer Dani Wang Zi-chou, and keyboardist CJ Gao Jia-yu—has maintained CHTHONIC as a complete creative entity. Many overseas metal fans first encountered Taiwanese history through CHTHONIC, witnessing how a nation's ghosts, language, and sovereignty were brought to the stage.
+> **30-Second Overview:** CHTHONIC is a Taiwanese heavy metal band formed in Taipei in 1995. Starting from black metal, death metal, and symphonic metal, they incorporate Tâi-gí (Taiwanese Hokkien), erhu, folk instruments, Sister Lintou, the Wushe Incident, [the 228 Incident](/en/history/228-incident/), the Takasago Volunteer Corps, the White Terror, and a sense of Taiwanese sovereignty into extreme metal. Lead singer Freddy Lin Chang-tsuo later entered politics, but the band—led by bassist Doris Ye Xiang-yi, guitarist Jesse Liu Sheng-hui, drummer Dani Wang Zi-chou, and keyboardist CJ Gao Jia-yu—has maintained CHTHONIC as a complete creative entity. Many overseas metal fans first encountered Taiwanese history through CHTHONIC, witnessing how a nation's ghosts, language, and sovereignty were brought to the stage.
 
-In 1995, few people knew what black metal was. CHTHONIC formed that year and was later described by the _Taipei Times_ as Taiwan's first black metal band. In 2003, they won Best Band at the 14th Golden Melody Awards with _Eternal Reincarnation_. The same report also mentioned their performance at a ceremony in front of the Presidential Office promoting the Taiwanese folk tale, "The Lin Tou Sisters." At that time, CHTHONIC was already performing with corpse paint, heavy metal, and screams, asking a very mature question: Could Taiwan's own mythology, trauma, and ghosts become the core of metal music?[^1]
+In 1995, few people knew what black metal was. CHTHONIC formed that year and was later described by the _Taipei Times_ as Taiwan's first black metal band. In 2003, they won Best Band at the 14th Golden Melody Awards with _Eternal Reincarnation_. The same report also mentioned their performance at a ceremony in front of the Presidential Office promoting the Taiwanese folk tale, "Sister Lintou." At that time, CHTHONIC was already performing with corpse paint, heavy metal, and screams, asking a very mature question: Could Taiwan's own mythology, trauma, and ghosts become the core of metal music?[^1]
 
 ## Taiwanese History in Black Metal
 
 From the beginning, CHTHONIC tied genre grammar to Taiwanese material.
 
-When Lin Chang-tsuo was interviewed by the _Taipei Times_ in 2003, he placed the band's origin in the cultural consciousness of black metal: Northern European black metal exhibits a resistance posture against ancient beliefs being replaced by Christianity, and CHTHONIC redirected that question to Taiwan—examining local memories suppressed by Sinocentric historiography, colonial history, and authoritarian politics. Early albums gradually established a Taiwanese cosmos composed of ghosts, deities, and historical wounds, moving from the migration of Han people and conflicts between Han and Indigenous myths to folk tales like The Lin Tou Sisters.[^1]
+When Lin Chang-tsuo was interviewed by the _Taipei Times_ in 2003, he placed the band's origin in the cultural consciousness of black metal: Northern European black metal exhibits a resistance posture against ancient beliefs being replaced by Christianity, and CHTHONIC redirected that question to Taiwan—examining local memories suppressed by Sinocentric historiography, colonial history, and authoritarian politics. Early albums gradually established a Taiwanese cosmos composed of ghosts, deities, and historical wounds, moving from the migration of Han people and conflicts between Han and Indigenous myths to folk tales like Sister Lintou.[^1]
 
-This trajectory later extended into modern history. _Seediq Bale_ addresses the Wenshe Incident and the Seediq resistance against Japan. _Mirror of Retribution_ places the 228 Incident within a hellish judgment imagination. _Takasago Army_ looks back at the Takasago Volunteer Corps conscripted by the Japanese Empire during World War II. _Bú-Tik_ focuses on colonialism, resistance, and the power space symbolized by Wude Hall. _Battlefields of Asura_ brings post-war Taiwan, democratization, struggle, and contemporary political consciousness to the forefront. These themes are easily glossed over with a phrase like "highly political," but in CHTHONIC's work, they are more like the underworld version of Taiwanese history: voices that were not properly placed in textbooks return to speak on stage.
+This trajectory later extended into modern history. _Seediq Bale_ addresses the Wushe Incident and the Seediq resistance against Japan. _Mirror of Retribution_ places the 228 Incident within a hellish judgment imagination. _Takasago Army_ looks back at the Takasago Volunteer Corps conscripted by the Japanese Empire during World War II. _Bú-Tik_ focuses on colonialism, resistance, and the power space symbolized by Wude Hall. _Battlefields of Asura_ brings post-war Taiwan, democratization, struggle, and contemporary political consciousness to the forefront. These themes are easily glossed over with a phrase like "highly political," but in CHTHONIC's work, they are more like the underworld version of Taiwanese history: voices that were not properly placed in textbooks return to speak on stage.
 
-The difference between CHTHONIC and typical politically slogan-driven songs becomes clear here. It places historical facts into characters, ghosts, mythology, reincarnation, and ritual performance. The audience is first struck by the double bass drumming and screams before slowly realizing: behind these sounds are the 228 Incident, Wenshe, Martial Law, colonial soldiers, and silenced family memories.
+The difference between CHTHONIC and typical politically slogan-driven songs becomes clear here. It places historical facts into characters, ghosts, mythology, reincarnation, and ritual performance. The audience is first struck by the double bass drumming and screams before slowly realizing: behind these sounds are the 228 Incident, Wushe, the White Terror, colonial soldiers, and silenced family memories.
 
 ## Erhu, Tâi-gí, and the Metal Sound Wall
 
@@ -77,11 +77,11 @@ During the _Takasago Army_ period, CHTHONIC shifted to costumes featuring Asian 
 
 This also explains why CHTHONIC's MVs often have a cinematic feel. "TAKAO" uses war, memory, and Tâi-gí song melodies to construct imagery. "Night Slash," "Uniu Lan Great Protector," and "Guo Guo Shan" bring historical figures, resistance fighters, and suffering families into the frame. When visuals, costumes, language, and sound work together, CHTHONIC's politics are not just explained by lyrics but felt through the entire stage system.
 
-## The Reincarnation Trilogy: Wenshe, 228, and Takasago Army
+## The Reincarnation Trilogy: Wushe, 228, and Takasago Army
 
 The most accessible body of work from CHTHONIC is the narrative sequence formed by _Seediq Bale_, _Mirror of Retribution_, and _Takasago Army_.
 
-_Seediq Bale_ brings the Wenshe Incident to the metal stage. This album makes the Seediq people, Monaroad, anti-Japanese resistance, and colonial violence a set of tragic characters and soundscapes. It also helps CHTHONIC be recognized in overseas metal media: this Taiwanese band pours its own history into genre grammar, distancing itself from simply imitating Northern European or American extreme metal.[^4]
+_Seediq Bale_ brings the Wushe Incident to the metal stage. This album makes the Seediq people, Monaroad, anti-Japanese resistance, and colonial violence a set of tragic characters and soundscapes. It also helps CHTHONIC be recognized in overseas metal media: this Taiwanese band pours its own history into genre grammar, distancing itself from simply imitating Northern European or American extreme metal.[^4]
 
 _Mirror of Retribution_ places the 228 Incident into the underworld and judgment. The imagination of hell, vengeful spirits, and reincarnation gives a tangible form to a long-suppressed political violence. CHTHONIC's metal language is particularly fitting here: screams are the sound of those who could not speak properly finally speaking in an undeniable way.
 
@@ -143,9 +143,9 @@ _Battlefields of Asura_ in 2018 brings post-war Taiwan and contemporary politics
 
 After Lin Chang-tsuo entered parliament, CHTHONIC’s activity temporarily decreased, but the band did not disappear.
 
-In 2019, CHTHONIC held the "Taiwan Grand Triumphant" concert at Keelung Avenue; in 2020, they collaborated with Trivium vocalist Matt Heafy on a new version of "Night Slash"; in 2021, Daguang Concerts were documented; and around the anniversary of the 228 Incident in 2023, they released _Guo Guo Shan PATTONKAN_, bringing the memories of victims of Martial Law, such as Gao Yi-shing and his family, back into the songs. Central News Agency reported that "Guo Guo Shan" was inspired by the families of political victims.[^11][^12] The song was also recommended by the Grammy program _Global Spin_ the following year, making CHTHONIC the first Taiwanese band to appear on that program.[^16]
+In 2019, CHTHONIC held the "Taiwan Grand Triumphant" concert at Keelung Avenue; in 2020, they collaborated with Trivium vocalist Matt Heafy on a new version of "Night Slash"; in 2021, Daguang Concerts were documented; and around the anniversary of the 228 Incident in 2023, they released _Guo Guo Shan PATTONKAN_, bringing the memories of victims of the White Terror, such as Gao Yi-shing and his family, back into the songs. Central News Agency reported that "Guo Guo Shan" was inspired by the families of political victims.[^11][^12] The song was also recommended by the Grammy program _Global Spin_ the following year, making CHTHONIC the first Taiwanese band to appear on that program.[^16]
 
-"Guo Guo Shan" shows that CHTHONIC's later works are still dealing with the same core: victims have families, children, songs, and tribal memories. As the band moved from Wenshe, 228, and Takasago Army to Gao Yi-shing and Gao Ju-hua, Taiwanese history gradually detached from event sequencing and became an echo passed down through families.
+"Guo Guo Shan" shows that CHTHONIC's later works are still dealing with the same core: victims have families, children, songs, and tribal memories. As the band moved from Wushe, 228, and Takasago Army to Gao Yi-shing and Gao Ju-hua, Taiwanese history gradually detached from event sequencing and became an echo passed down through families.
 
 In 2025, "A Million Times" connected this line to family memory and the sense of reincarnation. These recent works do not need to overshadow CHTHONIC's two decades of creation but demonstrate one thing: CHTHONIC's core has not disappeared because of politics, elections, or member role changes. It continues to process the recurring voices in Taiwanese history.
 
@@ -153,13 +153,13 @@ In 2025, "A Million Times" connected this line to family memory and the sense of
 
 To understand CHTHONIC, you do not have to start with the complete band history.
 
-You can first listen to _Eternal Reincarnation_ to feel how they connected The Lin Tou Sisters and Tâi-gí black metal; then listen to _Seediq Bale_, _Mirror of Retribution_, _Takasago Army_, and _Bú-Tik_ to see how the band pushed themes like Wenshe, 228 Incident, Takasago Volunteer Corps, and colonial rule into a cosmic universe; next listen to _Battlefields of Asura_ to understand how CHTHONIC still processes history and contemporary issues in a band format after Lin Chang-tsuo entered institutional politics; finally, listen to "Guo Guo Shan" and "A Million Times" to see how post-political CHTHONIC returns to family, Martial Law, and the cycle of ghosts.
+You can first listen to _Eternal Reincarnation_ to feel how they connected Sister Lintou and Tâi-gí black metal; then listen to _Seediq Bale_, _Mirror of Retribution_, _Takasago Army_, and _Bú-Tik_ to see how the band pushed themes like Wushe, 228 Incident, Takasago Volunteer Corps, and colonial rule into a cosmic universe; next listen to _Battlefields of Asura_ to understand how CHTHONIC still processes history and contemporary issues in a band format after Lin Chang-tsuo entered institutional politics; finally, listen to "Guo Guo Shan" and "A Million Times" to see how post-political CHTHONIC returns to family, the White Terror, and the cycle of ghosts.
 
 Listening this way is less likely to misunderstand CHTHONIC as a band that first had a political stance and then used music as packaging. More accurately, it is because they have long processed language, history, ghosts, and identity within the music that political issues appear naturally in their work.
 
 This listening path resembles a sound map of an underground museum. CHTHONIC has given Taiwan a metal band capable of standing on international music festivals, proving that Taiwanese history can leave textbooks, monuments, or news events and enter screams, erhu, Tâi-gí, mythology, corpse paint, music festival venues, harbor culture spaces, and underground fan communities. When these sounds explode on the global metal stage, audiences are first shaken by the sound, and then slowly ask: where do these ghosts come from?
 
-**Further Reading**: Lin Chang-tsuo, Daguang Concerts, [Taiwan Indie Music](/en/music/indie-music-scene/), [the 228 Incident](/en/history/228-incident/), Wenshe Incident, Martial Law
+**Further Reading**: Lin Chang-tsuo, Daguang Concerts, [Taiwan Indie Music](/en/music/indie-music-scene/), [the 228 Incident](/en/history/228-incident/), Wushe Incident, White Terror
 
 ## Image Sources
 
@@ -171,13 +171,13 @@ This listening path resembles a sound map of an underground museum. CHTHONIC has
 
 ## References
 
-[^1]: [Chthonic put spin on Taiwan's past](https://www.taipeitimes.com/News/taiwan/archives/2003/09/14/2003067797) — Taipei Times interview from 2003, recording CHTHONIC’s win of Best Band at the 14th Golden Melody Awards with _Eternal Reincarnation_, early band history, erhu, The Lin Tou Sisters, and Taiwanese historical creation context.
+[^1]: [Chthonic put spin on Taiwan's past](https://www.taipeitimes.com/News/taiwan/archives/2003/09/14/2003067797) — Taipei Times interview from 2003, recording CHTHONIC’s win of Best Band at the 14th Golden Melody Awards with _Eternal Reincarnation_, early band history, erhu, Sister Lintou, and Taiwanese historical creation context.
 
 [^2]: [ChthoniC promotes Taiwan's UN bid in interview with NPR](https://www.taipeitimes.com/News/taiwan/archives/2007/08/09/2003373320) — Taipei Times report from 2007 discussing CHTHONIC speaking to American audiences about Taiwan's obstruction in international organizations during the Ozzfest tour, and explaining the Mandarin, Tâi-gí, and English performance arrangements.
 
 [^3]: [Takasago Army](https://en.wikipedia.org/wiki/Takasago_Army) — English Wikipedia article used as a source index, organizing themes of _Takasago Army_, participating musicians, Metalship interview summaries, and official MV links; the main text conservatively paraphrases and avoids using unreferenced rankings alone.
 
-[^4]: [Seediq Bale (album)](https://en.wikipedia.org/wiki/Seediq_Bale_%28album%29) — English Wikipedia album entry used as a source index, organizing overseas release information for _Seediq Bale_, Wenshe Incident themes, recording details, and participating personnel.
+[^4]: [Seediq Bale (album)](https://en.wikipedia.org/wiki/Seediq_Bale_%28album%29) — English Wikipedia album entry used as a source index, organizing overseas release information for _Seediq Bale_, Wushe Incident themes, recording details, and participating personnel.
 
 [^5]: [Meet Freddy Lim, the Death-Metal Star Who Just Became an Elected Official in Taiwan](https://www.gq.com/story/freddy-lim-taiwan-parliament-cthonic) — GQ report from 2016 understanding CHTHONIC within the context of local Taiwanese languages, traditional instruments, oppression, and Indigenous suffering after Lin Chang-tsuo was elected a legislator.
 
@@ -191,7 +191,7 @@ This listening path resembles a sound map of an underground museum. CHTHONIC has
 
 [^10]: [Best Band Award (Golden Melody Awards)](https://zh.wikipedia.org/wiki/%E6%9C%80%E4%BD%B3%E6%A8%82%E5%9C%98%E7%8D%8E_%28%E9%87%91%E6%9B%B2%E7%8D%8E%29) — The Golden Melody Awards Best Band Award entry used as an index, organizing CHTHONIC's win for _Battlefields of Asura_ and reviewer commentary; it is not a main narrative pillar.
 
-[^11]: [New song "Guo Guo Shan" by CHTHONIC inspired by families of political victims](https://www.cna.com.tw/news/amov/202303010342.aspx) — Central News Agency report from 2023 regarding the inspiration for "Guo Guo Shan" from the families of Martial Law victims, supplementing how recent works continue the theme of historical memory.
+[^11]: [New song "Guo Guo Shan" by CHTHONIC inspired by families of political victims](https://www.cna.com.tw/news/amov/202303010342.aspx) — Central News Agency report from 2023 regarding the inspiration for "Guo Guo Shan" from the families of White Terror victims, supplementing how recent works continue the theme of historical memory.
 
 [^12]: [Gao Yi-shing](https://zh.wikipedia.org/wiki/%E9%AB%98%E4%B8%80%E7%94%9F) — Gao Yi-shing entry used as a source index, organizing references to "Guo Guo Shan," Gao Ju-hua, and content from Central News Agency and New Messenger.
 
