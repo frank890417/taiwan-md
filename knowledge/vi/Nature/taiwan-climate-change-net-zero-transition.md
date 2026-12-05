@@ -1,23 +1,23 @@
 ---
-title: 'Khủng hoảng khí hậu Đài Loan và chuyển đổi tới tiêu chuẩn net-zero: Ngày công đồng về lò phản ứng hạt nhân số ba không thông qua, những lựa chọn về giới hạn vật lý mới bắt đầu'
-description: 'Ngày 23 tháng 8 năm 2025, công đồng về việc gia hạn lò phản ứng số ba: 4,34 triệu phiếu đồng ý (74% tán thành), tỷ lệ bỏ phiếu 29,53% chưa đạt ngưỡng. Công đồng không thông qua, ngày hôm sau Tổng thống Lại Thanh Đức đưa ra ba nguyên tắc, bảy tháng sau Tập đoàn Năng lượng Đài Loan gửi đơn xin gia hạn vào Ủy ban An toàn Hạt nhân vào ngày 27 tháng 3 năm 2026. 98% năng lượng phụ thuộc nhập khẩu, 9 nghìn tỷ đô la Đài Loan cho mục tiêu net-zero, mục tiêu địa nhiệt 200 MW chỉ xây được 7,4 MW, công suất cài đặt tua-bin gió ngoài khơi xếp thứ bảy thế giới, Onkalo là nơi lưu giữ cuối cùng tối hậu, TerraPower là lò phản ứng hạt nhân thế hệ thứ tư — vấn đề năng lượng của hòn đảo này chưa bao giờ là vấn đề chính trị, mà là vấn đề giới hạn vật lý.'
+title: 'Khủng hoảng khí hậu và chuyển đổi Net Zero tại Đài Loan: Khi cuộc trưng cầu dân ý về Nhà máy điện hạt nhân số 3 không được thông qua, lựa chọn theo giới hạn vật lý mới thực sự bắt đầu'
+description: 'Cuộc trưng cầu dân ý về việc gia hạn Nhà máy điện hạt nhân số 3 ngày 23 tháng 8 năm 2025: 4,34 triệu phiếu đồng ý, tỷ lệ tán thành 74%, nhưng tỷ lệ cử tri đi bỏ phiếu chỉ đạt 29,53%, không vượt qua ngưỡng quy định; ngay ngày hôm sau, ông Lại Thanh Đức đã đưa ra ba nguyên tắc "an toàn hạt nhân, giải quyết chất thải hạt nhân, đồng thuận xã hội". Bảy tháng sau, Đài Loan Power (Taipower) đã trình đơn xin gia hạn lên Ủy ban An toàn Hạt nhân, dự kiến có thể tái khởi động sớm nhất vào năm 2028. Hòn đảo phụ thuộc 98% vào năng lượng nhập khẩu này cam kết đầu tư NT$9 nghìn tỷ để đạt mục tiêu Net Zero vào năm 2050, nhưng năng lượng địa nhiệt hiện còn cách mục tiêu năm 2030 tới 27 lần; lời hứa di dời 97.672 thùng chất thải hạt nhân tại Lanyu đã thất hứa bốn lần, trong khi Đài Loan đã nóng lên 1,6°C trong vòng một thế kỷ. Việc bỏ phiếu dân chủ bác bỏ một vấn đề nhưng cơ quan hành pháp lại đồng thời thúc đẩy nó cho thấy: bài toán năng lượng thực chất là bài toán về giới hạn vật lý.'
 date: 2026-05-19
 category: 'Nature'
 tags:
   [
     'Biến đổi khí hậu',
-    'Chuyển đổi net-zero',
+    'Chuyển đổi Net Zero',
     'Chuyển đổi năng lượng',
-    'Lò phản ứng 3',
+    'Nhà máy điện hạt nhân số 3',
     'Chất thải hạt nhân',
     'Năng lượng hydro',
     'Địa nhiệt',
-    'Năng lượng biển',
-    'Tua-bin gió ngoài khơi',
-    'Năng lượng mặt trời',
-    'Giao dịch quyền phát thải carbon',
-    'Lam Dã (Orchid Island)',
-    'Thời tiết cực đoan',
+    'Năng lượng đại dương',
+    'Điện gió ngoài khơi',
+    'Điện mặt trời',
+    'Giao dịch tín chỉ carbon',
+    'Lanyu',
+    'Khí hậu cực đoan',
   ]
 subcategory: '保育與環境'
 readingTime: 26
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-19T10:32:50.064109+00:00'
+translatedAt: '2026-12-05T01:48:51.870659+00:00'
 ---
 
 # Khủng hoảng khí hậu Đài Loan và chuyển đổi tới tiêu chuẩn net-zero: Ngày công đồng về lò phản ứng số ba không thông qua, những lựa chọn về giới hạn vật lý mới bắt đầu

@@ -1,13 +1,13 @@
 ---
-title: 'Hóa đơn: Tờ giấy năm 1951 biến toàn dân thành kiểm soát viên thuế'
-description: 'Vào ngày Tết Dương lịch năm 1951, Giám đốc Sở Tài chính Nhậm Hiển Quần (Ren Xianqun) đã in số quay thưởng lên biên lai, dùng lòng tham của người tiêu dùng để giám sát việc kê khai thuế của các cửa hàng, giúp doanh thu thuế kinh doanh tăng vọt 75% chỉ trong một năm.'
+title: 'Hóa đơn: Tờ giấy năm 1951 đã biến toàn dân thành kiểm soát viên thuế'
+description: 'Cứ hai tháng quay số một lần, chỉ cần khớp ba chữ số cuối là có thể đổi được NT$200; tờ giấy này vừa là biên lai, vừa là vé số, đồng thời cũng là bản báo cáo gửi tới quốc gia. Cuối năm 1950, Cục trưởng Cục Tài chính Nhậm Hiển Quần (Ren Xianqun) đã nghiên cứu hai phương án và bắt đầu triển khai vào ngày Tết Dương lịch năm 1951, khiến người tiêu dùng phải đòi hóa đơn từ cửa hàng để đối số, giúp doanh thu thuế kinh doanh tăng vọt 75% chỉ trong một năm. Sau khi thuế kinh doanh chuyển sang hình thức giá trị gia tăng vào năm 1986, nó lại trở thành chứng từ để các doanh nghiệp đối soát chuỗi giao dịch. Người thiết kế hệ thống này từng phải ngồi tù vào năm 1955 vì tội "biết về phiến quân mà không báo cáo" và mãi đến năm 2019 mới được tuyên trắng án; trong khi đó, chế độ này đã duy trì liên tục suốt 75 năm qua, cho đến tận năm 2024 khi vụ việc gian lận tăng tỷ lệ trúng thưởng thông qua trọng số điểm tích lũy trên cây quà tặng bị phanh phui.'
 date: 2026-05-01
 category: 'Economy'
 tags:
   [
     'Kinh tế',
     'Hóa đơn thống nhất',
-    'Hệ thống thuế tài chính',
+    'Chế độ thuế tài chính',
     'Nhậm Hiển Quần',
     'Quản trị kỹ thuật số',
     'Công ích',
@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:3dd86d4390d8efbd'
 sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-11-19T08:53:33+08:00'
+translatedAt: '2026-12-05T02:16:55.228724+00:00'
 ---
 
 # Hóa đơn: Tờ giấy năm 1951 biến toàn dân thành kiểm soát viên thuế
