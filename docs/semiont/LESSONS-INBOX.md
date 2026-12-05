@@ -332,6 +332,18 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-06 twmd-feedback-triage — pii-redactor-only-matches-well-formed-addresses：擋電子郵件的那道閘門只認寫對的地址，打壞的那種原樣通過
+
+- **pattern**: `pii-redactor-only-matches-well-formed-addresses`
+- **原則**：PII 閘門用「這個字串是不是一個合法的 X」當判準時，它防的是**合格的** X；不合格但人眼一看就知道是 X 的那種原樣通過，而公開頁面上的傷害跟它合不合格無關。`scrubSecrets()` 的 `EMAIL_RE` 要求 `@` 之後有「點＋兩個以上英文字母」，所以 `herligm@il.14co` 這種點後面接數字的打壞地址一個字都不動，而它要防的事（讀者的聯絡字串被登上公開 issue）照樣會發生。
+- **觸發**：2026-12-06 07:15 這條 routine 佇列 81 筆，唯一不屬於 10-30 攻擊列的是 `ba0c8b61-83ee-4b45-8a3c-d63977fe4402`（署名 `Herli Herli bae`，12-06 01:47 台北時間從 `/en/lifestyle/ezway` 送出）：正文只有一個詞，「正確資訊 + 來源」欄是 `htt herligm@il.14co`。分類器判 `needs-verification`（文章真的存在，不是 `invalid`），五道 HARD gate 全會放行。本輪跑過正控制（REFLEXES #99）：同一支 `scrubSecrets()` 對 `reader@example.com` 回 `[REDACTED-EMAIL]`，對這串回原文。照 HG13 讀完全文後 `--exclude` 排除，`status` 維持 `new`，升 OBSERVER-QUEUE #141 等哲宇。→ `memory/2026-12-06-071500-twmd-feedback-triage.md`
+- **instances**：
+  - 2026-12-06 twmd-feedback-triage 第 1 次——當班讀完全文才接住，沒有任何閘門會叫 → `docs/semiont/OBSERVER-QUEUE.md` #141
+- **可能層級**：操作規則（FEEDBACK-TRIAGE-PIPELINE 的 PII 層）＋通用反射候選（任何用「格式合法」當判準的安全閘門）
+- **候選機械化**：`EMAIL_RE` 放寬成「`@` 後面出現點就 redact」，並補一列正控制測試用打壞的地址。屬閘門判準調整（BECOME §行動鐵律 10），要 Full mode 席位；本輪只記錄不動判準。
+- **相關**：REFLEXES [#38](REFLEXES.md) 混維度在「合格」這個軸上的形狀——一個判準同時承載「這是不是 email」與「這會不會傷到人」，而兩者不等價；跟 [#99](REFLEXES.md)（尺先驗再用）的差異是這把尺驗過會叫，只是它叫的範圍比它守的範圍小。
+- **verification_count**: 1
+
 ### 2026-12-06 twmd-babel-nightly — 一輪可以跑一整天，輪首拍下的 slug 表也就舊一整天，而自檢讀的是磁碟上的新表
 
 - **pattern**: `round-scoped-snapshot-outlives-its-source`
