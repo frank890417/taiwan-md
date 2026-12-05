@@ -1,19 +1,19 @@
 ---
-title: 'Lu Kuan-wei: Passou no exame de licença médica, mas não vestiu a bata branca — ele aposta numa aposta mais difícil de provar do que salvar vidas'
-description: 'Ele passou no exame de licença médica, mas não vestiu a bata branca, assumindo a plataforma educacional Junyi fundada por Fang Hsin-chou, com o objetivo de usar a autoaprendizagem online para eliminar as disparidades educacionais de Taiwan. Mas a pesquisa global aponta quase unanimemente na direção oposta: essas ferramentas ajudam principalmente as crianças que já não carecem de recursos. Doze anos depois, nenhum estudo independente de controle consegue provar que ele reverteu essa realidade, e a forma como ele lida com essa "incapacidade de provar" vale mais do que aquilo que ele abandonou.'
+title: 'Lü Guanwei: Aprovado no exame de licença médica, mas sem vestir o jaleco branco; ele apostou em algo mais difícil de provar do que salvar vidas'
+description: 'Em 2012, Lü Guanwei, então estudante do sétimo ano da Faculdade de Medicina da Universidade Nacional de Taiwan (NTU), estava estagiando no hospital de Yunlin. Lá, conheceu uma menina criada por avós que, após o cuidador adoecer, pediu que ela a acompanhasse em uma consulta; ele se perguntou se, no lugar dela, conseguiria passar no exame para a medicina da NTU. Em 2013, ele passou no exame de licença médica, mas não seguiu para o treinamento de residência médica, aceitando o desafio de Fang Xinzhou de cuidar da Yunyi Education Platform, com um compromisso de "pelo menos dez anos". Doze anos depois, a plataforma acumulou 5,28 milhões de contas registradas, mas as pesquisas globais são quase unânimes: o aprendizado online ajuda mais justamente as crianças que já possuem equipamentos e acompanhamento, e não existem estudos controlados independentes que provem que ele reverteu essa realidade.'
 date: 2026-04-05
 category: 'People'
 tags:
   [
     'Educação',
-    'Plataforma Junyi',
-    'Aprendizagem Online',
+    'Yunyi Education Platform',
+    'Aprendizado Online',
     'Tecnologia Educacional',
-    'Empresa Social',
+    'Empreendedorismo Social',
     'Educação em Áreas Remotas',
     'IA na Educação',
     'Equidade Educacional',
-    'Fang Hsin-chou',
+    'Fang Xinzhou',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:31321e2281658622'
 sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-07-27T10:39:03+08:00'
+translatedAt: '2026-12-05T07:52:14.012660+00:00'
 ---
 
 # Lu Kuan-wei: Passou no exame de licença médica, mas não vestiu a bata branca — ele aposta numa aposta mais difícil de provar do que salvar vidas

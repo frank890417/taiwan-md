@@ -1,13 +1,13 @@
 ---
 title: 'Ecossistemas Florestais de Taiwan'
-description: 'Em uma distância horizontal curtíssima, esta ilha sobe do nível do mar ao topo de Yushan, concentrando todos os tipos de florestas, do tropical ao subártico.'
+description: 'Olhando para o sul a partir do Porto de Keelung, o Pico Principal de Yushan, a 200 quilômetros de distância, eleva-se a 3.952 metros; esta distância condensa um espectro florestal completo, do tropical ao subártico. Com uma taxa de cobertura de 60,92%, que é o dobro da média mundial, as florestas estão quase inteiramente concentradas em encostas íngremes acima de 30 graus. Durante o período de ocupação japonesa, as três grandes áreas florestais de Alishan, Taipingshan e Baxianshan transportaram milhões de metros cúbicos de cipreste; mais de 95% das florestas primárias de cipreste desapareceram, e simulações de mudanças climáticas indicam que as florestas de abetos podem encolher quase 80% no futuro, não deixando refúgio para a flora alpina.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
     'ecossistema florestal',
     'distribuição vertical',
-    'Taiwan Hinoki',
+    'Taiwan Cypress',
     'cipreste',
     'zona de nuvens e névoa',
     'biodiversidade',
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Nature/台灣森林生態系.md'
-sourceCommitSha: '271d82d6f'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:1bf33f9ec83e5490'
 sourceBodyHash: 'sha256:cfbcf80a5d100a4c'
-translatedAt: '2026-10-15T15:59:52+08:00'
+translatedAt: '2026-12-05T07:21:54.721188+00:00'
 ---
 
 # Ecossistemas Florestais de Taiwan

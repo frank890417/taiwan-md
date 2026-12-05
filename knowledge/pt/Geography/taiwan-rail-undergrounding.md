@@ -1,6 +1,6 @@
 ---
-title: 'Ferrovia subterrânea de Taiwan: o verdadeiro acerto de contas começa depois que os trilhos vão para o subsolo'
-description: 'Taipé dividiu em quatro projetos e levou mais de vinte anos para enviar a ferrovia urbana para o subsolo; Kaohsiung fez em doze anos, com quase cem bilhões, em uma única obra; Tainan inaugura em outubro de 2026. Do atraso de 34 minutos no primeiro trem de Kaohsiung à espera de mais de trinta anos para o início das obras das Torres Gêmeas de Taipé junto à Estação de Taipé, este artigo examina, a partir de dados oficiais e reportagens das três cidades, quais contas permanecem por acertar no nível do solo depois que os trilhos vão para o subsolo.'
+title: 'Subterraneização ferroviária em Taiwan: depois que os trilhos vão para o subsolo, a conta do que fazer na superfície só começa'
+description: 'Na manhã de 14 de outubro de 2018, o primeiro trem com destino ao sul da subterraneização ferroviária de Kaohsiung atrasou 34 minutos. Essa obra, com 15,37 km de extensão, custo total de quase NT$100 bilhões e 12 anos de construção, transformou a inauguração no ponto de partida de outra lista. Taipei usou quatro projetos e mais de vinte anos para levar a ferrovia urbana para o subsolo; Tainan planejou desde 1991 e só deve inaugurar em 2026, enquanto moradores ao longo da linha ainda carregam hipotecas. Colocar os trilhos no subsolo resolve o problema de a ferrovia cortar a cidade; o que o solo liberado vai se tornar é outra conta que terá de esperar ainda mais.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,14 +10,14 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'ferrovia subterrânea',
-    'Taipé',
+    'Subterraneização ferroviária',
+    'Taipei',
     'Kaohsiung',
     'Tainan',
     'Administração Ferroviária',
-    'costura urbana',
-    'desenvolvimento de áreas de estação',
-    'passagens de nível',
+    'Costura urbana',
+    'Desenvolvimento de áreas de estação',
+    'Passagem de nível',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-19T10:32:48+08:00'
+translatedAt: '2026-12-05T06:57:08.018634+00:00'
 ---
 
 # Ferrovia subterrânea de Taiwan: o verdadeiro acerto de contas começa depois que os trilhos vão para o subsolo

@@ -1,20 +1,20 @@
 ---
-title: 'justfont e o desenvolvimento tipográfico em Taiwan: com o nome de um chá taiwanês, trazendo os criadores de letras à luz'
-description: 'Na manhã de 8 de setembro de 2015, uma tipografia batizada com o nome de um chá taiwanês, a "Jin Xuan", foi lançada no flyingV, rompendo a meta de 1,5 milhão em 76 minutos, com 7.667 pessoas arrecadando 25,93 milhões no final. Todo o país a lê diariamente, mas o mercado já foi pequeno demais para sustentar qualquer fundição tipográfica. Da Heiti da DynaComware e das letras de chumbo da Rua Taiyuan, até Lin Xia, vinda da pintura de imagens budistas, esta é a história de como Taiwan trouxe os criadores de letras à luz.'
+title: 'justfont e o desenvolvimento das fontes em Taiwan: usando o nome de um chá taiwanês para trazer os tipógrafos para a luz do sol'
+description: 'Um conjunto de 14.524 caracteres chineses tradicionais; em média, um designer de fontes experiente consegue desenhar apenas 3,8 caracteres por dia. Na manhã de 8 de setembro de 2015, o projeto Jin Xuan — nomeado em homenagem a um chá taiwanês e ainda incompleto — foi lançado no flyingV, ultrapassando a marca de 1,5 milhão em apenas 76 minutos, culminando na arrecadação de NT$ 25,93 milhões por 7.667 pessoas. Desde a fundação da DynaFont em 1987, passando pelos grandes pacotes de fontes do Guanghua Digital Plaza e os tipos móveis da rua Taiyuan, até chegar a Lin Xia, que começou desenhando estátuas de Buda, ao projeto de código aberto Fenyuan e à Lanyang Ming baseada em xilogravura: como uma indústria lida por toda Taiwan todos os dias, colapsou e conseguiu renascer.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'tipografia',
+    'fontes',
     'justfont',
     'Jin Xuan',
     'Source Han Sans',
-    'DynaComware',
-    'Arphic',
-    'Lanyang Mingti',
+    'DynaFont',
+    'Wingsoft',
+    'Lanyang Ming',
     'design',
     'código aberto',
-    'crowdfunding',
+    'financiamento coletivo',
   ]
 subcategory: '設計與工藝'
 author: 'Taiwan.md'
@@ -30,10 +30,10 @@ imageSource: 'https://www.flyingv.cc/projects/8250'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/justfont與台灣字體發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:4e382a7fba09b7dd'
 sourceBodyHash: 'sha256:83fcd71da8d50603'
-translatedAt: '2026-11-18T04:32:28.290448+00:00'
+translatedAt: '2026-12-05T06:37:12.685315+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Na manhã de 8 de setembro de 2015, a tipografia Jin Xuan da justfont entrou em crowdfunding no flyingV, rompendo a meta de NT$ 1,5 milhão em 76 minutos, com 7.667 pessoas aportando NT$ 25,93 milhões no final. Este artigo parte de 1987, quando a DynaComware foi fundada, para ver como uma indústria lida diariamente por todo Taiwan desabou, e como um público leitor foi formado; também fala dos criadores de letras: Lin Xia, vinda da pintura de imagens budistas; Chang Chieh-kuan, que fundiu letras de chumbo por meio século na Rua Taiyuan; Wang Shui-ho, que entrou no ofício aos catorze anos pintando letreiros; e o ecossistema de tipografias de código aberto e designers independentes que floresceu depois da Jin Xuan, como a Lanyang Mingti.

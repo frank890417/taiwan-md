@@ -1,17 +1,17 @@
 ---
-title: 'Ferrovia Longitudinal: em 1908 uma linha costurou a ilha, e deixou a velocidade do colonialismo'
-description: 'Em 1887, Liu Mingchuan (劉銘傳) lançou o primeiro trecho ferroviário a partir de Taipé rumo ao norte; em 1908, a Linha Longitudinal ligou Keelung, Taichung e Takao (打狗, atual Kaohsiung) numa única linha-tronco. Ela transportava arroz e açúcar para o império, mas também aproximou alguns agricultores dos mercados; a velocidade trazida pelo trem nunca foi distribuída igualmente a todos.'
+title: 'Linha Ferroviária Transversal: Em 1908, uma linha costurou a ilha e registrou o ritmo do colonialismo'
+description: 'A ferrovia de cerca de 28 km entre Taipei e Keelung, concluída em 1891, era apenas o ponto inicial de uma linha curta deixada por Liu Mingchuan; o que conectou Keelung a Takao para formar a linha principal norte-sul foi um projeto nacional impulsionado pelo governo colonial através de títulos públicos e do Ministério dos Caminhos de Ferro após 1899. Com a conclusão de toda a linha em 1908, as viagens entre o norte e o sul foram reduzidas para cerca de 14 horas, permitindo que arroz, açúcar e madeira fossem enviados mais rapidamente aos portos; pesquisas também revelam que as cidades conectadas à ferrovia tiveram um aumento médio de cerca de 60.000 ienes na receita das terras irrigadas. Esta linha amplificou simultaneamente o controle imperial, as oportunidades locais e as disparidades sociais, pois a velocidade nunca foi distribuída de forma igual para todos.'
 date: 2026-08-19
-subcategory: '交通與基礎設施'
 category: 'Geography'
 tags:
   [
-    'Ferrovia Longitudinal',
-    'Ferrovia de Taiwan',
-    'Período de Ocupação Japonesa',
+    'Linha Ferroviária Transversal',
+    'Ferrovias de Taiwan',
+    'Período do Domínio Japonês',
     'Infraestrutura',
     'Modernidade Colonial',
   ]
+subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-20
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Geography/縱貫鐵路.md'
-sourceCommitSha: '77fa1a757'
-sourceContentHash: 'sha256:70bb378dbb4d4234'
-sourceBodyHash: 'sha256:82e8d65770b72f8e'
-translatedAt: '2026-09-12T02:30:18+08:00'
+sourceCommitSha: '3a84a6cfe6'
+sourceContentHash: 'sha256:df31eb99474c0623'
+sourceBodyHash: 'sha256:d2bb1ebc86c48aac'
+translatedAt: '2026-12-05T07:12:46.005912+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 20 de abril de 1908, a ferrovia longitudinal de Keelung a Takao foi concluída; em 24 de outubro do mesmo ano, o Governo-Geral de Taiwan realizou a cerimônia de inauguração completa no Parque de Taichung. De um lado, essa linha levava arroz, açúcar e madeira mais rápido aos portos; de outro, fez surgir crescimento na receita agrícola de algumas cidades conectadas ao trilho. Não é uma história simples de modernização, mas uma linha que ampliou simultaneamente o controle imperial, as oportunidades locais e as desigualdades sociais.
@@ -66,37 +66,37 @@ Em 20 de abril de 1908, a Ferrovia Longitudinal foi concluída em toda sua exten
 
 > 📝 **Nota do curador**: A cerimônia oficial deixou a imagem do concluído; a serra guardou o tempo da construção, dos terremotos e das reparações; se olharmos só o dia da inauguração, a espera mais longa da obra fica cortada fora.
 
-## Como uma linha mudou a distância
+## Como uma linha mudou a noção de distância
 
-Antes da Longitudinal, o deslocamento norte-sul em Taiwan dependia de estradas, rios e estações do ano. Após a conclusão, a viagem de ponta a ponta levava cerca de 14 horas. Essa velocidade já redefinia a "viagem dentro da ilha" na época, tornando o trem o principal meio de deslocamento inter-regional.[^7]
+Antes da ferrovia longitudinal, o deslocamento entre o norte e o sul de Taiwan era limitado pelas estradas, rios e pelas estações do ano. Após a conclusão da ferrovia, a viagem de norte a sul passou a levar cerca de 14 horas. Essa velocidade redefiniu o conceito de "viagem doméstica" na época, tornando o trem o principal meio de transporte inter-regional. [^7]
 
-O transporte não mudou só para passageiros. A ferrovia levava arroz, açúcar, madeira e minérios do interior aos portos, conectando-os à rede marítima do império japonês. Pesquisa em inglês baseada nas estatísticas do Governo-Geral aponta que a localização das estações e o traçado da Longitudinal serviam prioritariamente à demanda de exportação de produtos agrícolas rumo aos portos.[^6]
+A mudança no transporte não afetou apenas os passageiros. A ferrovia transportava arroz, açúcar, madeira e minerais do interior para os portos, conectando-os à rede de navegação do Império do Japão. Estudos em inglês que organizaram dados estatísticos do Governo-Geral de Taiwan indicam que a localização das estações e o traçado da linha longitudinal serviam principalmente à demanda de exportação, movendo produtos agrícolas em direção aos portos. [^6]
 
-Esse desenho explica por que a ferrovia logo se ligou a ramais açucareiros, madeireiros e minerários. Nos mapas do Arquivo Nacional dos anos 1930, além da linha-tronco estatal, havia linhas comerciais privadas, linhas dedicadas de empresas e trilhos leves movidos a tração humana ou animal. A densidade da rede ferroviária reflete não simples agitação turística, mas como a indústria foi plugada nos nós de transporte.[^8]
+Esse design também explica por que as ferrovias se conectaram rapidamente às linhas secundárias das indústrias açucareira, florestal e mineradora. Nos mapas dos arquivos nacionais da década de 1930, além das linhas principais estatais, havia linhas operacionais privadas, linhas exclusivas de empresas e trilhos leves movidos por força humana ou animal. A densidade da rede ferroviária não refletia apenas o movimento turístico, mas sim como as indústrias eram conectadas aos nós de transporte. [^8]
 
-### Três marcos temporais para ver a ferrovia virar rede
+### Três momentos para entender como a ferrovia se tornou uma rede
 
-| Tempo     | O que aconteceu                                                  | O que esse número diz                                                              |
-| --------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| 1908      | Longitudinal concluída, norte-sul ~14 h                          | A distância norte-sul comprimida pela primeira vez num horário planejável[^2] [^7] |
-| 1922      | Linha Costeira Zhunan–Wangtian (王田) aberta na totalidade       | Forma-se o padrão de duas troncas, serrana e costeira[^2]                          |
-| Anos 1930 | Linha Wanxin (萬新線) transporta 3,64 milhões de passageiros/ano | Ramal privado também vira transporte cotidiano urbano[^2]                          |
+| Ano            | O que aconteceu                                                          | O que este número explica                                                                                |
+| -------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| 1908           | Conclusão de toda a linha longitudinal, aprox. 14h entre o norte e o sul | A distância entre o norte e o sul foi comprimida pela primeira vez em um itinerário planejável [^2] [^7] |
+| 1922           | Abertura total da linha costeira de Zhunan a Wangtian                    | Consolidou-se a estrutura das duas linhas principais: montanha e costa [^2]                              |
+| Década de 1930 | A linha Wanshin transportou mais de 3,64 milhões de passageiros por ano  | Linhas secundárias privadas também se tornaram parte do transporte urbano cotidiano [^2]                 |
 
-O mais fácil de ignorar nessa tabela é 1922. A Longitudinal não parou de crescer em 1908. A Linha Costeira deu alternativa à Serrana, transformando a ferrovia de uma única tronca norte-sul numa rede capaz de distribuir fluxo, alcançar áreas de produção e portos.[^2]
+O ponto que mais facilmente passa despercebido nesta tabela é o ano de 1922. A linha longitudinal não parou de crescer após a inauguração em 1908. A linha costeira completou a rota alternativa à linha da montanha, transformando a ferrovia de um tronco principal norte-sul em uma rede capaz de desviar fluxos, conectar áreas de produção e alcançar portos. [^2]
 
-Igualmente notável: nos anos 1930 a ferrovia não servia só a longas distâncias. A Linha Wanxin, de Wanhua (萬華) a Xindian (新店), com apenas 10,4 km, transportou mais de 3,64 milhões de passageiros em 1930. Esse número traz a "ferrovia" da obra nacional de volta ao veículo diário dos moradores urbanos.[^2]
+Da mesma forma, vale notar que, na década de 1930, a ferrovia não servia apenas passageiros de longa distância. A linha Wanshin, que ia de Wanhua a Xindian, embora tivesse apenas 10,4 km, transportou mais de 3,64 milhões de pessoas em 1930. Esse número trouxe o conceito de "ferrovia" de volta de um projeto nacional para um meio de transporte utilizado diariamente pelos residentes urbanos. [^2]
 
-![Mapa ferroviário de Taiwan de 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
-_Imagem: mapa de linhas da Administração Ferroviária de Taiwan de 1950; domínio público, via Wikimedia Commons._
+![Mapa da rede ferroviária de Taiwan de 1950](https://upload.wikimedia.org/wikipedia/commons/c/c3/1950_map_of_Taiwan_railway.jpg)
+_Figura: Mapa publicado pela Administração Ferroviária de Taiwan em 1950; Domínio público, via Wikimedia Commons._
 
-Esse mapa de 1950 expõe outra virada no papel: a Longitudinal deixa de ser apenas resultado da engenharia colonial e é reorganizada pela Administração Ferroviária de Taiwan do pós-guerra como uma imaginação espacial de transporte público. O mapa não apaga os danos da guerra, nem diz quanto cada lugar ganhou. Apenas mostra, primeiro, "quais lugares foram conectados".[^12]
+Este mapa de 1950 revela outra transição: a linha longitudinal deixou de ser apenas um resultado da engenharia do governo colonial para ser reorganizada pela Administração Ferroviária de Taiwan no pós-guerra como uma concepção espacial de transporte público. O mapa não apaga os danos deixados pela guerra, nem explica quanto benefício cada local recebeu; ele apenas delineou "quais lugares foram conectados". [^12]
 
-Contudo, vocação exportadora não significa que o local não teve ganho. Pesquisa de história econômica da LSE, com dados de 1905 a 1918, comparou cidades com e sem estação, e achou que as conectadas viram a receita de terras irrigadas subir em média cerca de 60 mil ienes. A ferrovia baixou o custo de transporte, alargou o mercado e deu a parte dos agricultores mais incentivo para investir em irrigação e melhorar culturas.[^6]
+No entanto, o foco na exportação não significa que as regiões locais não tenham obtido benefícios. Estudos de história econômica da LSE, comparando dados estatísticos de 1905 a 1918 entre cidades com e sem acesso ferroviário, descobriram que as cidades conectadas à ferrovia viram a receita de terras irrigadas aumentar, em média, cerca de 60.000 ienes. A ferrovia reduziu os custos de transporte e expandiu o mercado, incentivando parte dos agricultores a investir em irrigação e melhoria de cultivos. [^6]
 
-O estudo alerta, porém, que o benefício não foi uniforme. Em cidades onde a densidade populacional subiu, a receita de terras irrigadas até caiu. Concorrência fundiária e urbanização redistribuíram os ganhos trazidos pelo trilho. A Longitudinal, portanto, não é uma linha "todos ganham", mas uma linha que ampliou diferenças mais depressa.[^6]
+Os estudos também alertam que os benefícios não foram distribuídos de forma igualitária. Em cidades com maior densidade populacional, a receita de terras irrigadas pode ter até diminuído. A competição por terras e a urbanização redistribuíram as vantagens trazidas pela ferrovia. Portanto, a linha longitudinal não foi uma linha onde "todos se beneficiaram", mas sim uma linha que acelerou o aumento das disparidades. [^6]
 
 ![Estação Shengxing](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sheng_Hsing_Station.JPG/960px-Sheng_Hsing_Station.JPG)
-_Imagem: Estação Shengxing; Nils Öberg, CC BY-SA 3.0, via Wikimedia Commons._
+_Figura: Estação Shengxing; Nils Öberg, CC BY-SA 3.0, via Wikimedia Commons._
 
 ## A Linha Serrana não é cenário, é a própria ferrovia
 

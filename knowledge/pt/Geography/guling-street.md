@@ -1,6 +1,6 @@
 ---
-title: 'Rua Guling: a rua de livros deixada pelos japoneses, o jovem de Yang De-chang, o palácio do Governo Nacionalista'
-description: 'A Rua Guling é uma rua de 1,2 km em Taipei, chamada em 1922 de Sakuma-chō e renomeada em 1947 com o nome de Guling do Monte Lu, em Jiangxi. Após a guerra, os livros deixados pelos japoneses foram colocados à beira da estrada, tornando-se a primeira rua de livros usados de Taiwan, chegando a ter mais de duzentas bancas de livros no seu auge. Em 1961, o jovem de 16 anos Mao Wu esfaqueou até a morte Liu Min, de 15 anos, nesta rua, e Yang De-chang fez um filme sobre o caso. As bancas de livros foram embora, mas o museu histórico em estilo palaciano e o lago de lótus de 1921 ainda permanecem.'
+title: 'Rua Guling: a rua de livros deixada pelos japoneses, o adolescente de Yang Dechang, o palácio do Governo Nacionalista'
+description: 'Uma rua de 1,2 km em Taipei, chamada Sakuma-chō durante a reforma de nomes de bairros de 1922, só foi batizada com o nome Guling, do Monte Lu em Jiangxi, em 1947. Em 1945, com a repatriação dos japoneses, os livros que não puderam levar foram postos à venda a preços baixos nas ruas; a Livraria Songlin abriu no mesmo ano, tornando este local a primeira rua de livros usados de Taiwan, com mais de 200 lojas no auge. Em 1961, Mao Wu, de 16 anos, esfaqueou até a morte Liu Min, de 15 anos, na rua; trinta anos depois, Yang Dechang fez um filme de 237 minutos sobre o caso. A partir de 1974, as bancas de livros mudaram-se para o Mercado Guanghua, mas o complexo de museus em estilo palaciano e o lago de lótus de 1921 ainda permanecem no local original.'
 date: 2026-05-21
 category: 'Geography'
 tags:
@@ -11,14 +11,14 @@ tags:
     'Distrito de Zhongzheng',
     'Bairro histórico',
     'Rua de livros usados',
-    'Yang De-chang',
-    'Caso do assassinato de jovens na Rua Guling',
+    'Yang Dechang',
+    'Caso de assassinato de adolescente na Rua Guling',
     'Museu Nacional de História',
     'Jardim Botânico de Taipei',
     'Pequeno Teatro da Rua Guling',
     'Sakuma-chō',
     'Kodama-chō',
-    'Shopping Guanghua',
+    'Mercado Guanghua',
     'Livraria Songlin',
     'Série de bairros históricos',
   ]
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-06T00:37:43.673087+00:00'
+translatedAt: '2026-12-05T07:31:17.244559+00:00'
 ---
 
 # Rua Guling: A Rua dos Livros Deixada pelos Japoneses, os Jovens de Edward Yang, o Palácio do Governo Nacionalista

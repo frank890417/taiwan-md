@@ -1,18 +1,18 @@
 ---
-title: 'Nomes em inglês de taiwaneses na infância: Mary, Kevin e o poder de nomeação dos professores de cursinhos'
-description: "Desde folhear livros em cursinhos até a romanização no passaporte e o balcão do Starbucks, aquele nome nunca foi escolhido por você. Uma história da nomeação que vai desde o 'NO CHINESE, ENGLISH PLEASE' de He Chia-jen em 1983 e do Sesame Street English em 1987, até a reforma legislativa de 2024 que permite listar o nome do grupo étnico separadamente, devolvendo o problema àquela pausa de 30 segundos."
+title: 'Nomes em inglês de taiwaneses na infância: Mary, Kevin e o poder de nomear dos professores de cursos preparatórios'
+description: "No primeiro dia de aula, o professor de inglês olhou para a lista e deu o nome de John para Zhang San e Mary para A-Tao; ninguém levantou a mão para dizer que já tinha um nome. Em 1983, He Chia-jen abriu o primeiro campus, seguido pelo sucesso de instituições como Gil's Castle, Giraffe e Sesame Street English. Estudos indicam que a maioria dos jovens taiwaneses recebeu seu primeiro nome em inglês do seu primeiro professor de inglês, sendo que 70,6% desses nomes pertencem ao top 1000 de nomes tradicionais da SSA dos EUA. Desde as três variantes de romanização nos passaportes e os interrogatórios na alfândega dos aeroportos, até a reforma da Lei de Nomes em 2024 que permite aos povos indígenas listar seus nomes tribais separadamente, o ato de designar um nome nunca foi abolido; apenas a pessoa que concede o nome mudou."
 date: 2026-06-17
 category: 'Culture'
 tags:
   [
-    'nome em inglês',
-    'turma de inglês infantil',
-    'He Chia-jen',
+    'nomes em inglês',
+    'turmas de inglês infantil',
+    'He Chia-ren',
     'Sesame Street English',
     'romanização de passaporte',
     'direito de nomeação',
-    'identidade indígena',
-    'mudança de nome por linhagem',
+    'reconhecimento de nomes indígenas',
+    'mudança de nome por adoção de sobrenome',
   ]
 subcategory: '語言與命名'
 author: 'Taiwan.md'
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:2903e3b196ae9d4b'
 sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-11-18T19:34:23.324651+00:00'
+translatedAt: '2026-12-05T07:25:57.343018+00:00'
 ---
 
 # Nomes em inglês da infância dos taiwaneses: Mary, Kevin e o poder de nomear dos professores de cursos preparatórios
