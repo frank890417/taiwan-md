@@ -79,6 +79,63 @@ TIER_MODELS = {
     "ollama": os.environ.get("OLLAMA_MODEL", "qwen3.6:35b-a3b-coding-nvfp4"),
 }
 
+# 2026-12-06 twmd-weekly-report-sun 桶 1：上面那行寫的是「主權最後捕手」該長什麼樣，
+# 不是這個端點手上真的有什麼。12-05 的 babel 夜班第一次跑 cascade 時 ollama 這層整批
+# 回 HTTP 404，因為本機只有 gemma4，預設值指的 qwen3.6 沒裝；當班靠 fleet-endpoint.sh
+# 換端點才過。404 的訊息讀起來像「服務掛了」，實際是「這台沒有這個名字」，兩者處置相反
+# （REFLEXES #38 混維度）。所以派工前先問端點它服務哪些模型：配置的在就用配置的，不在
+# 就從實際服務清單挑一個並印出換了什麼。端點問不到時不換、照實說，不假裝解決。
+_EMBED_HINTS = ("embed", "bge-", "gte-", "e5-")
+# 挑替代品時的偏好序（主權敏感內容已實測可用者在前）；都不在就用清單上第一個非 embedding。
+_OLLAMA_PREFERRED = ("qwen3.6", "gemma4:26b", "gemma4")
+
+
+def resolve_ollama_model(configured: str, timeout: int = 10) -> str:
+    """Return a model this Ollama endpoint actually serves.
+
+    Keeps `configured` and prints why when the tag list can't be read — an
+    unreachable endpoint is a different problem from a missing model name.
+    """
+    tags_url = OLLAMA_API_URL.replace("/api/chat", "/api/tags")
+    try:
+        with urllib.request.urlopen(tags_url, timeout=timeout) as resp:
+            served = [m.get("name", "") for m in json.loads(resp.read().decode("utf-8")).get("models", [])]
+    except Exception as e:
+        print(f"   ⚠️ ollama tag list 問不到（{e}）；維持配置的 {configured}，沒有換", flush=True)
+        return configured
+    served = [n for n in served if n]
+    if not served:
+        print(f"   ⚠️ ollama 回了空的模型清單；維持配置的 {configured}，沒有換", flush=True)
+        return configured
+    if configured in served:
+        return configured
+    usable = [n for n in served if not any(h in n.lower() for h in _EMBED_HINTS)]
+    if not usable:
+        print(
+            f"   ⚠️ {OLLAMA_API_URL} 沒有 {configured}，服務的 {len(served)} 個都是 embedding 模型；"
+            f"維持配置的 {configured}，這層會失敗",
+            flush=True,
+        )
+        return configured
+    for pref in _OLLAMA_PREFERRED:
+        for name in usable:
+            if name.startswith(pref):
+                print(f"   ↻ ollama 這台沒有 {configured}，改用它服務的 {name}", flush=True)
+                return name
+    print(f"   ↻ ollama 這台沒有 {configured}，改用它服務的 {usable[0]}", flush=True)
+    return usable[0]
+
+
+_OLLAMA_RESOLVED: dict[str, str] = {}
+
+
+def ollama_model() -> str:
+    """Resolved once per process（每篇都問 /api/tags 是沒有必要的 N 次往返）。"""
+    configured = TIER_MODELS["ollama"]
+    if configured not in _OLLAMA_RESOLVED:
+        _OLLAMA_RESOLVED[configured] = resolve_ollama_model(configured)
+    return _OLLAMA_RESOLVED[configured]
+
 
 KEY_ROTATION_DIR = CREDS / "openrouter-keys"
 KEY_COOLDOWN_FILE = Path("/tmp/openrouter-key-cooldown.json")
@@ -357,7 +414,7 @@ def translate_one(diary_filename: str, lang: str, tier: str, max_attempts: int =
             return {"ok": True, "skipped": True, "reason": "already translated"}
 
     system, user = build_prompt(lang, source)
-    model = TIER_MODELS[tier]
+    model = ollama_model() if tier == "ollama" else TIER_MODELS[tier]
     if model is None:
         # 讓失敗當場說清楚，而不是把 None 送進 payload 換一個看不懂的 400
         return {"ok": False, "reason": f"tier '{tier}' 的模型已下架，見 TIER_MODELS 註解"}
