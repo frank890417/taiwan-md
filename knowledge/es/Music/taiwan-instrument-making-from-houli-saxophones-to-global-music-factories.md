@@ -1,15 +1,15 @@
 ---
-title: 'La industria taiwanesa de fabricación de instrumentos musicales: la mano taiwanesa que recorrió los sonidos del mundo'
-description: 'A finales de los años 40, Chang Lien-chang, artesano de Houli, forjó el primer saxofón taiwanés con el cobre de uno quemado en un incendio; después, el Jupiter escolar, las cuatro millones de guitarras de Nanzi y los peines de Wufeng que aún suenan en Otaru pasaron por manos taiwanesas. Esa memoria sonora de la cadena de suministro vale más que cualquier cifra heroica de pelea.'
+title: 'La industria de fabricación de instrumentos musicales en Taiwán: manos taiwanesas entre los sonidos del mundo'
+description: 'A finales de la década de 1940, Zhang Lianchang, un enmarcador de Houli, desmontó un saxofón japonés carbonizado por un incendio en casi cuatrocientos componentes y utilizó soldadura de plata para crear el primer instrumento de metal taiwanés. A partir de este metal recuperado, Houli creció hasta convertirse en un clúster de instrumentos con unas treinta fábricas; Jupiter, en Guoling (Zhongli), llegó a las bandas escolares de Estados Unidos; las guitarras Yamaba del distrito de procesamiento de Nanzi se exportaron a más de setenta países, y los mecanismos de cajas de música de Xieying en Wufeng siguen sonando en las tiendas de Otaru. Este recuerdo de una cadena de suministro que emite sonidos es más digno de ser preservado que cualquier cifra aislada de cuota de mercado.'
 date: 2026-07-17
 category: 'Music'
 tags:
   [
-    'fabricación de instrumentos',
+    'fabricación de instrumentos musicales',
     'saxofón de Houli',
     'guitarra',
     'caja de música',
-    'KHS',
+    'Kung Fu Music',
     'Jupiter',
     'fabricación de precisión',
     'Taichung',
@@ -20,8 +20,8 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-07-17
 lastHumanReview: false
-researchReport: reports/research/2026-07/台灣樂器製造.md
-image: /article-images/music/saxophone-craft-object-2017.webp
+researchReport: 'reports/research/2026-07/台灣樂器製造.md'
+image: '/article-images/music/saxophone-craft-object-2017.webp'
 imageCredit: '薩克斯風本體示意 · Wikimedia Commons · CC BY-SA 4.0（非后里特定廠牌實拍）'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:A_Saxophone.jpg'
@@ -29,15 +29,14 @@ readingTime: 22
 rationale:
   why_this_hook: '從 salvage 銅的不可替代身體場景切入，讓「隱形供應鏈記憶」先成為可感的物件，再拆英雄數字、展開校隊／楠梓／霧峰三層隱形。'
   whats_excluded: '電子樂器與二胡古箏長支線；工業4.0／永續空話；兩岸統獨國禮政治化；假 OEM 貼牌清單（Selmer 產線等無釘死源）；假書目四本；「中國搶走」單一因果；失敗論脊椎；1970s 開廠／10萬35%／全國吉他200萬／協櫻1971／日月潭館／Merida吉他／全豐1965／Sankyo百年／Jupiter后里起家。'
-relatedDiary:
-  - 2026-07-17-221115-manual
+relatedDiary: ['2026-07-17-221115-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣樂器製造.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:5ffbb5b925e1997f'
 sourceBodyHash: 'sha256:cda00c8983ea5b23'
-translatedAt: '2026-09-26T19:10:21+08:00'
+translatedAt: '2026-12-05T16:30:34.338087+00:00'
 ---
 
 # La industria taiwanesa de fabricación de instrumentos musicales: la mano taiwanesa que recorrió los sonidos del mundo
@@ -252,7 +251,7 @@ La próxima vez que oigas un saxofón, los metales de una banda escolar, una caj
 
 [^12]: La búsqueda de fuentes independientes en esta ronda (Stage 1) sobre «producción anual de Houli de 100.000 / 35 % mundial» y «producción nacional anual de guitarras de 2 millones» dio resultado negativo (solo aparecen de forma circular en el artículo antiguo); véase `reports/research/2026-07/台灣樂器製造.md`, §Salvaguardas contra alucinaciones y §8.A/§8.C, hallazgos negativos.
 
-[^13]: [Taipei Times, regalo de saxofón durante la visita de Clinton a Taiwán, 01-03-2005](https://www.taipeitimes.com/News/front/archives/2005/03/01/2003225002) y [nota del Archivo Digital Nacional sobre el saxofón LC regalado](https://catalog.digitalarchives.tw/item/00/32/99/86.html) — El periódico confirma el regalo del saxofón en la cena oficial; el archivo lo cataloga como LC/Houli, lo que permite establecer de forma cruzada el episodio del regalo de Estado de 2005.
+[^13]: [Taipei Times, regalo de saxofón durante la visita de Clinton a Taiwán, 01-03-2005](https://www.taipeitimes.com/News/front/archives/2005/03/01/2003225002) — y [nota del Archivo Digital Nacional sobre el saxofón LC regalado](https://catalog.digitalarchives.tw/item/00/32/99/86.html) — El periódico confirma el regalo del saxofón en la cena oficial; el archivo lo cataloga como LC/Houli, lo que permite establecer de forma cruzada el episodio del regalo de Estado de 2005
 
 [^14]: [TaiwanPlus, «Houli: Taiwan's Home of the Saxophone…», 2026](https://www.taiwanplus.com/news/taiwan-news/taiwan-culture/260622025/houli-taiwans-home-of-the-saxophone-still-embraces-high-end-craft) — Medio internacional en inglés: unas 30 fábricas en el pico, unas 4 hoy, giro hacia la artesanía de gama alta; la metodología para contar las fábricas no es pública, y se lee junto con las cifras intermedias de 2005-2018.
 
@@ -270,7 +269,7 @@ La próxima vez que oigas un saxofón, los metales de una banda escolar, una caj
 
 [^21]: [功學社 aboutSelf JUPITER](https://www.khsmusic.com.tw/aboutSelf?name=JUPITER) — Relato propio de la empresa: creación de la marca en 1980, presencia en 46 países, exportaciones que superaron las 120.000 unidades en 2005 y el posicionamiento de «una de las tres mayores»; el cuerpo del artículo lo marca como fuente de la propia empresa.
 
-[^22]: Ejemplo del discurso educativo/minorista estadounidense: [HS Music Service instrument brands](https://www.hsmusicservice.com/t-best-instrument-brands.aspx), entre otros, incluye a Jupiter como marca de instrumentos de viento disponible para escuelas; no existe una tabla pública y precisa de cuota de mercado, así que solo se usa como evidencia cualitativa del canal de distribución.
+[^22]: [HS Music Service instrument brands](https://www.hsmusicservice.com/t-best-instrument-brands.aspx) — Ejemplo del discurso educativo/minorista estadounidense:, entre otros, incluye a Jupiter como marca de instrumentos de viento disponible para escuelas; no existe una tabla pública y precisa de cuota de mercado, así que solo se usa como evidencia cualitativa del canal de distribución.
 
 [^23]: [Jazzfuel, reseña de las mejores marcas de saxofón](https://jazzfuel.com/best-saxophone-brands/) — Posicionamiento desde el punto de vista de los músicos: Jupiter es duradero y fácil de mantener, aunque su reputación no ha alcanzado del todo a la gama equivalente de Yamaha; aporta contenido de fondo sobre su posición relativa.
 
