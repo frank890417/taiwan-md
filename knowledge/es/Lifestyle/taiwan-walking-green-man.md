@@ -1,13 +1,13 @@
 ---
-title: 'El hombrecito verde: de la cuenta regresiva a los límites de la señalización vial'
-description: 'Antes de la aparición del hombrecito verde, los peatones solo leían figuras estáticas rojas y verdes; Taipéi lo convirtió en una animación de cuenta regresiva, y así se volvió vehículo de creatividad local, leyendas urbanas y debates sobre seguridad vial.'
+title: 'El hombrecito verde: de la cuenta regresiva al límite de las señales de tráfico'
+description: 'En 1998, Taipéi incorporó una cuenta regresiva y animaciones humanas en los semáforos para peatones, permitiendo que la silueta verde, antes estática, cambiara su paso según el tiempo restante; cuando faltan menos de 10 segundos, el hombrecito acelera el ritmo. Esta señal con forma humana se originó en el diseño de Karl Peglau en la Alemania Oriental en 1961, mientras que la versión animada de Taipéi hizo visible la abstracta cuenta regresiva, pasando de una innovación de ingeniería a formar parte de la memoria colectiva, lo que también generó variantes locales, leyendas urbanas y debates sobre seguridad, hasta el retiro oficial de la animación de paso rápido en 2026.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
     'hombrecito verde',
     'semáforo peatonal',
-    'diseño vial',
+    'diseño de tráfico',
     'cultura taiwanesa',
     'diseño urbano',
   ]
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-19T01:37:19+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T10:48:24.805741+00:00'
 ---
 
-## Primero, leer los segundos en la esquina
+## Primero, la cuenta atrás en los cruces
 
-En 1998, el gobierno de la ciudad de Taipéi introdujo la cuenta regresiva y la animación de figura humana en los semáforos peatonales, permitiendo que la silueta verde, antes inmóvil, cambiara su paso según el tiempo de cruce.[^1] El 18 de marzo de 1999, se activó en el cruce de la calle Songzhi y la calle Songsho el primer semáforo peatonal que combinaba cuenta regresiva y animación del hombrecito verde.[^2] Cuando la cuenta regresiva bajaba de 10 segundos, el hombrecito verde aceleraba el paso.[^1]
+En 1998, el Gobierno de la ciudad de Taipéi incorporó la cuenta atrás y una animación humana en los semáforos peatonales, permitiendo que la figura verde, antes estática, cambiara su paso según el tiempo disponible para cruzar. [^1] El 18 de marzo del año siguiente, se puso en funcionamiento el primer semáforo peatonal que combinaba la cuenta atrás con la animación del «hombrecito verde» en la intersección de las calles Songzhi y Songshou. [^2] Cuando faltan menos de 10 segundos para que termine la cuenta atrás, el hombrecito verde acelera el paso. [^1]
 
-_Ver también: [Placa explicativa y semáforo peatonal del lugar de nacimiento del hombrecito verde en el cruce de Songzhi y Songsho](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Para más información: [Placa explicativa sobre el lugar de nacimiento del hombrecito verde en la intersección de las calles Songzhi y Songshou y su semáforo peatonal](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Imagen: placa explicativa del «lugar de nacimiento del hombrecito verde», señal vial y semáforo peatonal en el cruce de Songzhi y Songsho. Registro in situ publicado por la Oficina de Transporte de Taipéi en 2016; esta foto muestra el lugar de la primera instalación, **no fue tomada el día de la activación en 1999**.[^17]_
+_Imagen: Placa explicativa del «lugar de nacimiento del hombrecito verde», señal de tráfico y semáforo peatonal en la intersección de las calles Songzhi y Songshou. Registro de campo publicado por la Oficina de Transporte de la ciudad de Taipéi en 2016; esta imagen es una fotografía del lugar tras su instalación, **no fue tomada el día de su puesta en marcha en 1999**. [^17]_
 
-_Ver también: [Google crea animación Doodle para el 17.º cumpleaños del hombrecito verde](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Para más información: [Doodle de Google para el 17.º cumpleaños del hombrecito verde](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Imagen: animación Doodle de Google Doodles por el 17.º cumpleaños del hombrecito verde. Imagen incrustada mediante enlace directo original; fuente en [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Imagen: Animación del Doodle de Google por el 17.º cumpleaños del hombrecito verde. La imagen se inserta mediante un enlace directo original; la fuente es [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/). [^1]_
 
-Este diseño transformó los «segundos restantes» en una acción que los peatones entienden sin necesidad de manual. Los dígitos aportan información precisa; el paso convierte la presión del tiempo en un ritmo visible. El peatón no necesita memorizar primero las normas de tránsito: basta con percibir el cambio en la pantalla para sentir que el tiempo de cruce se acorta.
+Este diseño convierte el concepto de «cuántos segundos quedan» en una acción que los peatones pueden comprender sin necesidad de leer un manual de instrucciones. Los números proporcionan información precisa, mientras que el paso transforma la presión del tiempo en un ritmo perceptible a simple vista. Así, los peatones no necesitan memorizar las normas de tráfico para sentir, a través de los cambios visuales, que el tiempo para cruzar se está agotando.
 
-> 📝 **Nota del curador**: Los dígitos de la cuenta regresiva dicen cuántos segundos quedan; el paso hace sentir el peso de esos segundos. El mayor acierto del hombrecito verde fue meter la ingeniería de tránsito en un lenguaje que el cuerpo comprende al instante.
+> 📝 **Nota del curador**: Los números de la cuenta atrás te dicen cuántos segundos quedan; el paso hace que sientas el peso de esos segundos. El mayor éxito del hombrecito verde es haber traducido la ingeniería de tráfico a un lenguaje que el cuerpo comprende de forma instantánea.
 
-## Antes de la animación, la señal era un conjunto de posturas fijas
+## Antes de la animación, las señales eran una serie de posturas fijas
 
-Antes de la aparición del hombrecito verde, los peatones no se enfrentaban solo a una luz sin pictograma. Los semáforos peatonales anteriores ya usaban figuras humanas para distinguir «alto» de «adelante», pero la figura en sí era estática. La versión más representativa proviene de la RDA: el psicólogo del tránsito Karl Peglau propuso en 1961 el diseño de figuras rojas y verdes, buscando reforzar con «color más forma» las señales que hasta entonces dependían principalmente del color, para que los peatones las notaran más fácilmente.[^3]
+Antes de la aparición del hombrecito verde, los peatones no se enfrentaban solo a una luz sin imágenes. Los semáforos peatonales más antiguos ya utilizaban figuras humanas para distinguir entre «parar» y «avanzar», pero la figura en sí era estática. La versión más representativa proviene de la antigua Alemania Oriental: el psicólogo del tráfico Karl Peglau propuso en 1961 un diseño de figuras humanas en rojo y verde, con la intención de reforzar las señales de tráfico —que originalmente dependían principalmente del color— mediante la combinación de «color y forma», facilitando así que los peatones las notaran más fácilmente. [^3]
 
-![Imagen de las figuras estáticas rojas y verdes del Ampelmännchen de la RDA de 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![Imagen de las figuras fijas en rojo y verde del Ampelmännchen de Alemania Oriental de 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Imagen: Ampelmännchen estáticos rojo y verde. Diseño original completado por Karl Peglau en 1961; tanto la versión SVG como el diseño original son de dominio público.[^4]_
+_Foto: El estático Ampelmännchen en rojo y verde. El diseño original fue realizado por Karl Peglau en 1961; tanto la versión SVG como el diseño original son de dominio público. [^4]_
 
-El mensaje de este par de figuras era simple: la figura verde en zancada indicaba permiso para cruzar; la figura roja, con brazos extendidos y quieta, indicaba alto. No cambiaban de velocidad según los segundos restantes, ni incluían dígitos de cuenta regresiva ni narrativa de personaje. El DDR Museum registra que el diseño de Peglau debió reducirse y simplificarse inicialmente por su tamaño excesivo para caber en los faroles existentes, y se probó en 1969 en la Unter den Linden de Berlín.[^3]
+El mensaje de este par de figuras era muy sencillo: la figura verde en postura de paso indicaba que se podía avanzar, mientras que la figura roja, con los brazos extendidos y permaneciendo inmóvil, indicaba que debían detenerse. No cambiaban su velocidad según los segundos restantes ni incluían números de cuenta regresiva o historias sobre el personaje. Según registros del DDR Museum, debido a que el diseño de Peglau era inicialmente demasiado grande, tuvo que reducirse y simplificarse para poder instalarse en las luminarias existentes; posteriormente, se probó en la avenida Unter den Linden de Berlín en 1969. [^3]
 
-![Semáforo peatonal con figura verde estática junto a la Unter den Linden de Berlín](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Semáforo peatonal con figura verde fija junto a Unter den Linden, Berlín](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Imagen: Ampelmännchen estático real en un cruce de Berlín. El fotógrafo Arbalete liberó la foto como dominio público; la imagen solo se incrusta mediante enlace directo original.[^5]_
+_Foto: Escena real del Ampelmännchen estático en un cruce de Berlín. El fotógrafo Arbalete ha liberado la foto como dominio público; la imagen se inserta únicamente mediante un enlace directo original. [^5]_
 
-Para Taiwán, lo clave en 1998 no fue el «primer uso de semáforo peatonal con figura humana», sino acoplar a la señal estática de permiso/prohibición la cuenta regresiva y la animación. La introducción de la Agencia Nacional de Inmigración del Ministerio del Interior resume la innovación de Taipéi como «hombrecito verde dinámico + temporizador de cuenta regresiva».[^6] Por tanto, si se pregunta «qué aspecto tenía el hombrecito verde antes de aparecer», la respuesta más precisa es: era una figura fija que caminaba en verde y se detenía en rojo, no una animación que acelera el paso cuadro a cuadro.
+Para Taiwán, el hito clave de 1998 no fue el «primer uso de señales peatonales con figuras humanas», sino la integración de la cuenta regresiva y la animación a las señales estáticas de «permitido/prohibido el paso» que ya existían. La descripción de la Agencia Nacional de Inmigración del Ministerio del Interior también resume la innovación de Taipéi como «hombrecito verde dinámico + temporizador de cuenta regresiva». [^6] Por lo tanto, si se quiere responder a la pregunta de «cómo eran las señales antes de que apareciera el hombrecito verde», la respuesta más precisa es: eran figuras humanas fijas que caminaban con la luz verde y permanecían de pie con la roja, no una animación que avanzaba paso a paso.
 
-> 📝 **Nota del curador**: Separar bien esta prehistoria permite ver dónde está la innovación de Taipéi. No inventó una figura humana de la nada, sino que extendió una señal estática que solo decía «adelante» o «alto» hasta convertirla en una interfaz que transmite a la vez el tiempo restante y el ritmo del paso.
+> 📝 **Nota del curador**: Solo distinguiendo esta prehistoria se puede apreciar dónde reside la innovación de Taipéi. No consistió en inventar una figura humana de la nada, sino en transformar una señal estática que solo decía «avanza» o «detente» en una interfaz que transmite simultáneamente el tiempo restante y el ritmo del paso.
 
 ## En ingeniería, no es un efecto especial
 
@@ -75,23 +75,23 @@ En septiembre de 2019, Chunghwa Post emitió la serie de sellos «Construcciones
 
 Del Doodle de Google al sello, el hombrecito verde fue saliendo del estado de «solo visible en luz verde». Fue preservado, compartido y coleccionado, y el símbolo funcional del cruce entró en la memoria cultural. Este cambio no requiere mitificar al hombrecito verde. Lo más notable es cómo un diseño que millones de personas ignoran a diario, al ser reencuadrado, se vuelve una experiencia taiwanesa narratable.
 
-## La creatividad local empieza a superar una sola figura
+## Creatividad local: más allá de una figura humana
 
-Una vez que el hombrecito verde se volvió lenguaje común de la ciudad, los gobiernos locales comenzaron a añadir sus propias historias. En 2018, Pingtung lanzó una versión para San Valentín: en verde, una pareja camina junta; en rojo, el hombre se arrodilla para proponer matrimonio. Taiwan Today informó que estas señales temáticas operaban entonces en 45 cruces del condado de Pingtung.[^8] En mayo del mismo año, Pingtung lanzó una versión familiar: en rojo, el esposo y la esposa embarazada; en verde, una familia de tres caminando; la crónica consigna 37 conjuntos de versión familiar más 39 de versión propuesta, totalizando 76 señales animadas creativas.[^9]
+Una vez que el hombrecito verde se convierte en un lenguaje común de la ciudad, los gobiernos locales empiezan a añadir sus propias historias. En 2018, Pingtung lanzó una versión para San Valentín: cuando la luz es verde, una pareja camina junta; cuando es roja, un hombre se arrodilla para pedir matrimonio. Según informó _Taiwan Today_, este lote de semáforos temáticos funcionó en 45 intersecciones del condado de Pingtung. [^8] En mayo de ese mismo año, Pingtung lanzó la versión familiar: la imagen en rojo muestra a un esposo con su esposa embarazada, mientras que en verde aparece una familia de tres personas caminando junta; los informes indican que, sumando las 37 unidades de la versión familiar y las 39 de la versión de propuesta de matrimonio, el total de semáforos con animaciones creativas alcanzó las 76 unidades. [^9]
 
-_Ver también: [Semáforos del hombrecito verde versión propuesta y versión familiar de Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Leer más: [Semáforos del hombrecito verde en Pingtung: versiones de propuesta de matrimonio y familiar](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Imagen: a la izquierda versión propuesta, a la derecha versión familiar; el pie original indica que la foto proviene de la Agencia Central de Noticias, imagen proporcionada por Taipei Times mediante enlace directo original.[^9]_
+_Imagen: a la izquierda la versión de propuesta de matrimonio, a la derecha la versión familiar; el pie de foto original indica que la fuente es la Central News Agency y la imagen fue proporcionada por el 《Taipei Times》 mediante un enlace directo. [^9]_
 
-La ciudad de Chiayi incorporó la imaginería local del arroz con pollo (火雞肉飯) al sistema de semáforos peatonales. La gobierno municipal instaló paneles luminosos adicionales en los cruces de la calle Minzu con la calle Wenhua, y de la calle Zhongzheng con la calle Xingzhong y la calle Guanghua, dejando que un pollo en imagen dinámica LED acompañara al hombrecito verde, acompañado de lemas de seguridad vial.[^10] El detalle clave: la Oficina de Transporte de Chiayi declaró explícitamente que el semáforo peatonal atañe a seguridad, guía y reconocimiento unificado, por lo que debe conservar la figura «humana» para mostrar el estado de cruce. El pollo se colocó en un panel adicional, sin reemplazar al hombrecito verde.[^10]
+Por su parte, la ciudad de Chiayi incorporó la imagen local del arroz con carne de pavo en su sistema de semáforos peatonales. El ayuntamiento instaló cajas de luz de prueba en las intersecciones de las calles Minzu y Wenhua, así como en las de Zhongzheng, Xingzhong y Guanghua, permitiendo que un pavo acompañe al hombrecito verde mediante imágenes LED dinámicas, junto con eslóganes de seguridad vial. [^10] Un detalle clave de este método es que la Oficina de Transporte de la ciudad de Chiayi aclaró explícitamente que, dado que los semáforos peatonales implican seguridad, guía y una identificación uniforme, es imprescindible mantener la representación de un «humano» para indicar el estado del paso. El pavo se coloca en una caja de luz adicional en lugar de sustituir al hombrecito verde. [^10]
 
-_Ver también: [Semáforo creativo con pollo y hombrecito verde en el cruce de Wenhua y Minzu de la ciudad de Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Leer más: [Semáforos creativos con el pavo y el hombrecito verde en las calles Wenhua y Minzu de la ciudad de Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Imagen: la ciudad de Chiayi añade panel luminoso con imagen de pollo junto al semáforo peatonal del hombrecito verde. Fuente original de la imagen: Oficina de Transporte del Gobierno de la Ciudad de Chiayi.[^10]_
+_Imagen: La ciudad de Chiayi instala una caja de luz con la imagen de un pavo junto al semáforo peatonal del hombrecito verde. Fuente original de la imagen: Oficina de Transporte del Gobierno de la Ciudad de Chiayi. [^10]_
 
-La ciudad de Hsinchu, durante el «Festival de Año Nuevo de Hsinchu 2026», introdujo también la imagen del caballo saltarín Rody en un cruce urbano. La Oficina de Mercadeo Urbano indicó que el diseño debe conservar la clara indicación de los semáforos rojos y verdes originales, sin afectar el reconocimiento ni la seguridad vial, y que la ampliación posterior dependerá de la retroalimentación ciudadana y la efectividad real.[^11] Desde el amor y la familia de Pingtung, el pollo de Chiayi, hasta el personaje festivo de Hsinchu, el alcance de las variantes locales ya supera con creces la pregunta original de «si el hombrecito verde camina rápido o lento».
+En Hsinchu, durante las celebraciones de «Hsinchu Good New Year» en 2026, también se introdujo la imagen del caballo saltarín Rody en una intersección del centro de la ciudad. La Oficina de Marketing Urbano señaló que el diseño debe mantener las indicaciones claras de las luces roja y verde originales y que cualquier expansión futura dependerá de la respuesta de los ciudadanos y de la eficacia real, siempre bajo la premisa de no afectar la legibilidad ni la seguridad vial. [^11] Desde el amor y la familia en Pingtung, pasando por el pavo de Chiayi, hasta el personaje festivo de Hsinchu, el alcance de las variantes locales ha superado con creces la cuestión inicial de «si el hombrecito verde camina rápido o no».
 
-> 📝 **Nota del curador**: Lo difícil de la identidad local no es inventar un personaje mono, sino lograr que, tras su aparición, el peatón siga leyendo de un vistazo «¿puedo cruzar ahora?».
+> 📝 **Nota del curador**: Lo más difícil de la identidad local no es idear un personaje adorable, sino lograr que, una vez que el personaje aparece, el peatón pueda entender de un vistazo si «puede cruzar ahora mismo».
 
 ## De la señal a la leyenda urbana
 

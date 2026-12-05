@@ -1,6 +1,6 @@
 ---
-title: 'Edward Yang: con la lógica más fría de un ingeniero, filma la soledad más ardiente del corazón humano'
-description: 'Un director que trabajó siete años como ingeniero de software de submarinos en EE. UU., y a principios de los treinta renunció a todo para volver a Taiwán a aprender a hacer cine. Con obras como "A Brighter Summer Day" y "Yi Yi", diseccionó la perplejidad de la clase media de Taipéi. En 2000, ganó el premio al Mejor Director en Cannes por "Yi Yi", convirtiéndose en el primer director taiwanés en recibir este galardón. Sin embargo, esta película aclamada mundialmente como una obra maestra no se proyectó en cines taiwaneses durante diecisiete años de su vida — él usó el método más frío para filmar la nuca que no podemos ver.'
+title: 'Edward Yang: Usando la lógica más fría de un ingeniero para filmar la soledad más ardiente del corazón humano'
+description: "Tras renunciar a su trabajo de siete años programando sistemas de control para submarinos en Seattle para regresar a Taiwán y aprender cine, Edward Yang solo completó siete películas y media. La producción de 'A Brighter Summer Day' tomó cinco años, y aunque 'Yi Yi' lo convirtió en el primer director taiwanés en ganar el premio al Mejor Director en Cannes, la película no se estrenó en los cines de Taiwán durante los diecisiete años previos a su fallecimiento. Utilizó técnicas como encerrar a un joven Chang Chen de trece o catorce años en una habitación oscura para capturar expresiones de asombro, y mediante una intensa colaboración dio vida a toda una generación de cineastas como Chen Hsiang-chi y Chen Yi-wen. Antes de morir en 2007, sostenía un pincel dibujando bocetos de una animación inacabada, la cual entregó a un viejo amigo justo antes de caer en coma."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Personajes',
     'Edward Yang',
     'Director',
-    'Nuevo Cine Taiwanés',
+    'Nuevo Cine de Taiwán',
     'Festival de Cannes',
     'Cine',
     'Taipéi',
@@ -26,10 +26,10 @@ imageSource: 'https://www.tfam.museum/yiyiey'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/楊德昌.md'
-sourceCommitSha: '3a631dabd5'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:c2aa8f15ab2b1700'
 sourceBodyHash: 'sha256:7119ad62eb825546'
-translatedAt: '2026-12-02T18:08:18.607711+00:00'
+translatedAt: '2026-12-05T11:00:05.197025+00:00'
 ---
 
 **Resumen en 30 segundos:** Edward Yang (1947-2007) pasó siete años como ingeniero de software de submarinos en Estados Unidos, y a principios de los treinta lo dejó todo para volver a Taiwán a aprender a hacer cine. Con la precisión de un ingeniero dibujaba a mano sus storyboards, y con la cámara más fría diseccionaba la desorientación de la clase media de Taipéi, rodando obras como 《A Brighter Summer Day》 y 《Yi Yi》 que hoy figuran en los cánones de lo mejor de la historia del cine, y convirtiéndose en el primer taiwanés en ganar el premio al mejor director en Cannes. Pero esa «fría» tuvo su precio: en el set llegaba a gritar a los actores hasta hacerlos enfrentar la pared, se distanció de Hou Hsiao-hsien tras ser íntimos, e hizo que 《Yi Yi》 no se estrenara en cines de Taiwán durante diecisiete años mientras él vivió. Nunca filmó la historia de otros, sino el lado nuestro que no sabemos ver.

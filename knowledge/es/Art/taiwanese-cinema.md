@@ -1,20 +1,20 @@
 ---
-title: 'Cine nacional de Taiwán: el narrador junto a la pantalla y una historia del cine que muere y revive'
-description: 'En los cines de 1930, los benshi se paraban junto a la pantalla e improvisaban diálogos en taiwanés para las películas mudas; noventa años después, «Cape No. 7» hizo que cinco idiomas volvieran juntos a la pantalla. El cine en taiwanés fue alguna vez el tercer mayor productor mundial de películas dramáticas, pero fue estrangulado; en los años en que el Nuevo Cine ganaba Leones de Oro en Venecia, la taquilla de las películas nacionales en los cines cayó al 0,36 %. El cine nacional no es una línea recta de lo malo a lo bueno, sino una historia que repetidamente ha sido declarada muerta y ha vuelto a la vida.'
+title: 'Cine taiwanés: El narrador junto a la pantalla y una historia cinematográfica que murió y volvió a la vida'
+description: 'En los cines de 1930, las personas en la pantalla no hablaban; en su lugar, el narrador junto a la pantalla improvisaba diálogos en taiwanés para las películas mudas. En noventa años, el cine taiwanés ha sido declarado muerto al menos tres veces: el cine en taiwanés fue una vez el tercer mayor productor de largometrajes del mundo, pero hoy queda menos de una quinta parte de sus más de mil obras; durante la misma época en que el Nuevo Cine Taiwanés ganó el León de Oro en Venecia, su cuota de mercado local cayó al 0,36 % en 2003; hasta que en 2008, "Cape No. 7" trajo de vuelta a la pantalla el mandarín, el taiwanés, el japonés, el inglés y el rumaia, alcanzando una taquilla de NT$530 millones. El cine nacional no es una línea recta que va de mal a bien, sino una historia de ser asfixiado repetidamente para luego volver a la vida.'
 date: 2026-03-23
 category: 'Art'
 tags:
   [
-    'Cine',
-    'Cine en taiwanés',
-    'Nuevo Cine de Taiwán',
+    'cine',
+    'cine en taiwanés',
+    'Nuevo Cine Taiwanés',
     'Hou Hsiao-hsien',
     'Edward Yang',
     'Tsai Ming-liang',
     'Ang Lee',
     'Wei Te-sheng',
     'Cape No. 7',
-    'Premios Caballo de Oro',
+    'Premios Golden Horse',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -31,10 +31,10 @@ relatedDiary: ['2026-06-13-183725-深度研究-台灣國片']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣電影.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:801c0bf77fbb44e8'
 sourceBodyHash: 'sha256:d018fcf42d34d25c'
-translatedAt: '2026-11-19T02:34:36.993018+00:00'
+translatedAt: '2026-12-05T09:51:33.684368+00:00'
 ---
 
 # El cine nacional de Taiwán: la persona que habla junto a la pantalla, y una historia de cine que murió y volvió a vivir

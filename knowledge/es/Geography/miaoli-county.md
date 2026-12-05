@@ -1,6 +1,6 @@
 ---
-title: 'Condado de Miaoli: el condado hakka de carácter obstinado, que en ocho años eligió a un magistrado que duplicó la deuda del condado'
-description: 'Durante la época colonial japonesa, el alcanfor de Miaoli representaba el 95 % de toda Taiwán; Sanyi inició su industria de talla en madera utilizando raíces de alcanfor. En 2002, la aldea Beihe en Gongguan celebró el primer Festival de las Flores de Tung. En 2008, Liu Cheng-hung asumió un condado con una deuda de 20,2 mil millones; al dejar el cargo en 2014, la deuda contable era de 67,6 mil millones. Durante su mandato ocurrieron incidentes como el suicidio de Zhu Feng-min bebiendo pesticida, la demolición forzosa de la farmacia Zhang y la Casa Redonda Hakka, construida con 120 millones, convertida en un elefante blanco. Hoy, 530.000 personas viven en este condado, que tiene la segunda proporción más alta de población hakka en Taiwán, con un 62,5 %.'
+title: 'Condado de Miaoli: el condado hakka testarudo que en ocho años eligió a un magistrado que duplicó la deuda del condado'
+description: 'Durante la época colonial japonesa, la producción de alcanfor de Miaoli llegó a representar el 95 % de toda Taiwán; Sanyi utilizó los troncos sobrantes de la destilación de alcanfor para iniciar su industria de talla en madera; en 1958, tres residentes de Dahu trajeron desde Luzhou plantones de fresa; en 2002, el pueblo de Beihe en Gongguan celebró el primer Festival de la Flor de Tung. En 2008, Liu Cheng-hung asumió un condado con una deuda de aproximadamente NT$20.200 millones; al dejar el cargo en 2014, la deuda contable ya alcanzaba los NT$67.600 millones. Entre medias, Zhu Feng-min, de 73 años, bebió pesticida; la farmacia Zhang fue demolida por una excavadora; el Hakka Round House de NT$120 millones se convirtió en un criadero de mosquitos. Hoy, 530.000 personas viven en este condado, que tiene la segunda proporción más alta de población hakka en Taiwán, con un 62,5 %; dos identidades coexisten.'
 date: 2026-05-18
 category: 'Geography'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Incidente de Dapu',
     'Talla en madera de Sanyi',
     'Flor de tung',
-    'Pueblo saisiyat',
+    'Pueblo Saisiyat',
     'Festival de los Espíritus Enanos',
     'Liu Cheng-hung',
     'Serie de los 22 condados y ciudades',
@@ -26,17 +26,17 @@ readingTime: 16
 researchReport: 'reports/research/2026-05/苗栗縣.md'
 series: '22 縣市系列（batch 1）'
 image: '/article-images/geography/miaoli-tung-blossom-festival-2023.webp'
-imageAlt: 'El Festival de las Flores de Tung Hakka de 2023 se inauguró con oraciones junto al centenario Dios de la Tierra de piedra en Sanyi, Miaoli'
+imageAlt: 'El Festival de la Flor de Tung Hakka de 2023 se inauguró con oraciones junto al centenario Señor de la Piedra en Sanyi, Miaoli'
 imageCredit: '中華民國客家委員會'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2023_Tung_Blossom_Festival.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/苗栗縣.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'd6420fe005'
 sourceContentHash: 'sha256:d42a13d401176a58'
 sourceBodyHash: 'sha256:240cad04d9fcb9fe'
-translatedAt: '2026-09-21T05:34:02.744057+00:00'
+translatedAt: '2026-12-05T10:19:55.669522+00:00'
 ---
 
 # Condado de Miaoli: el condado hakka de cuello duro que eligió en ocho años a un magistrado que duplicó con creces la deuda del erario

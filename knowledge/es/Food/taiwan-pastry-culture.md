@@ -1,18 +1,18 @@
 ---
-title: 'La cultura de la repostería en Taiwán'
-description: 'Desde el pastel de ojo de fénix de Yuzhenzhai (Lukang, 1877) hasta los pasteles de yema de huevo de Chen Yao-xun, vendidos en menos de 30 segundos: 150 años de historia de la repostería taiwanesa.'
+title: 'Cultura de la repostería taiwanesa'
+description: 'En 1877, durante el reinado del emperador Guangxu de la dinastía Qing, se fundó Yuzhenzhai en Lukang; su receta de pastel de ojo de fénix ha sido transmitida por cinco generaciones durante ciento cuarenta y ocho años. Desde que el maestro A-Ming de Shengang transformó los pasteles de malta en pasteles de sol (Taiyang Bing), pasando por la reducción y cuadriculación del gran pastel de piña de Ichifukudo durante la era colonial japonesa, hasta la invención de la galleta de yema de huevo por Baoquan en Fengyuan; o cómo Microheat Hill impulsó 270 hectáreas de cultivo de contrato con piñas locales. La técnica de mil capas de masa aceitosa sostiene la venta diaria de 400,000 unidades de pasteles de flujo de crema y Hanbing Gelato, así como la galleta de yema de huevo de tierra roja, que se agota en menos de treinta segundos tras su lanzamiento por el campeón mundial de panadería. En estos ciento cincuenta años, las apariencias han cambiado innumerables veces, pero las capas de sabor del relleno apenas han variado.'
 date: 2026-05-03
 category: 'Food'
 tags:
   [
     'repostería',
-    'pastelería tradicional',
+    'pastelería tradicional Han',
     'pastel de piña',
-    'pastel de yema de huevo',
+    'galleta de yema de huevo',
     'pastel de sol',
-    'Mid-Autumn Festival',
-    'regalo tradicional',
-    'masa hojaldrada',
+    'Festival de Medio Otoño',
+    'regalo típico',
+    'masa de hojaldre aceitosa',
     'cultura gastronómica',
   ]
 subcategory: '烘焙與甜點'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-11T00:56:45+08:00'
+translatedAt: '2026-12-05T10:25:36.931857+00:00'
 ---
 
 # La cultura de la repostería en Taiwán
