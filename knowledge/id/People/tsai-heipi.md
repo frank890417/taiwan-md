@@ -1,17 +1,17 @@
 ---
-title: 'Cai Heipi: Anak Laki-laki yang Tumbuh Sambil Menghafal Nama Stasiun MRT, Memasukkan Taiwan ke dalam 260.000 Pelanggan'
-description: 'YouTuber pengetahuan asal Taiwan, lahir pada 2002, mulai membuat video saat SMA karena merasa tidak ada yang membuat konten bertema transportasi, karyanya yang pertama adalah trivia MRT Taipei. Ia mengerjakan sendiri riset, peta, naskah, dan penyuntingan, melalui seri "Railway Bar" mengumpulkan ratusan video pembangunan transportasi. Awal 2025 berhenti posting selama sembilan bulan lalu kembali dengan nama baru pada ulang tahun ke-12 saluran, meluncurkan seri nusantara "Taiwan 360", tahun yang sama memperoleh Penghargaan Khusus Golden Road Award ke-26, videonya bahkan dimasukkan ke dalam buku teks geografi SMA.'
+title: 'Cai Heipi: Anak Laki-laki yang Tumbuh Besar dengan Nama Stasiun MRT, Memasukkan Taiwan ke dalam 260.000 Subscriber'
+description: 'Cai Ning-an, yang lahir pada tahun 2002, mulai membuat video saat SMA karena merasa tidak ada yang membahas tema transportasi; karya pertamanya adalah fakta unik MRT Taipei. Ia menangani sendiri pengumpulan data, peta, naskah, hingga penyuntingan, dan mengumpulkan ratusan video infrastruktur transportasi melalui seri "Railway Bar"; setelah berhenti selama sembilan bulan di awal tahun 2025, ia kembali dengan nama saluran baru pada perayaan ulang tahun ke-12 kanal tersebut, meluncurkan seri lokal "Taiwan 360" yang menyoroti sudut-sudut terabaikan seperti Wuqiu. Pada tahun yang sama, ia menerima Penghargaan Kontribusi Khusus di Golden Road Awards ke-26, dan videonya bahkan dimasukkan ke dalam buku teks geografi SMA.'
 date: 2026-08-19
 category: 'People'
 tags:
   [
     'YouTuber',
     'Transportasi',
-    'Pencipta Konten Pengetahuan',
-    "Cai Jin'an",
-    'Golden Road Award',
+    'Kreator Konten Edukasi',
+    'Cai Ning-an',
+    'Golden Road Awards',
     'Geografi Taiwan',
-    'Kereta Api',
+    'Perkeretaapian',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-23_MRT_train_at_Platform,_Tamsui_Line.jpg'
 curation: 'incubating'
 translatedFrom: 'People/蔡黑皮.md'
-sourceCommitSha: '3f269cde5e'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:e43b16ae63cbdb17'
 sourceBodyHash: 'sha256:1cde30bd00a46d49'
-translatedAt: '2026-11-26T23:32:58.031639+00:00'
+translatedAt: '2026-12-05T12:59:02.838789+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Cai Jin-an (nama saluran "Cai Heipi", nama pengguna awal "Heipi") lahir 2002, mulai membuat video saat SMA karena merasa "tidak ada yang membuat konten transportasi", karya pertamanya adalah 《10 Hal tentang MRT Taipei yang Tidak Kamu Ketahui》。Dua belas tahun kemudian, ia berdiri di panggung Penghargaan Jinlu ke-26 yang dijuluki "Oscar Bidang Transportasi", meraih Penghargaan Kontribusi Khusus. Inti ketegangan cerita ini: awal 2025 ia mengumumkan berhenti posting, saluran sunyi setengah tahun, semua mengira ia akan hilang, tapi kembali dengan seri "Taiwan 360" berfokus nusantara justru meledak dengan kekuatan lebih dalam. Khusus Uqiu naik ke halaman depan saluran, tontonan tembus seratus ribu. Seorang anak laki-laki yang tumbuh dengan nama stasiun MRT, akhirnya mengarahkan kamera ke sudut paling terlupakan di peta. Tulisan ini bukan kisah kenaikan seorang selebritas internet, tapi bagaimana seorang kreator menemukan alasan non-negotiable-nya di tengah kontradiksi "update tidak dilihat, berhenti ditunggu".

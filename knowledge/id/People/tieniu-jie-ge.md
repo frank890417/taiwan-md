@@ -1,6 +1,6 @@
 ---
-title: "Tie Niu Wu Jiawei: 'Jangan Jie Ge' Viral Selama Tiga Belas Tahun, Aktor yang Memerankan Jie Ge Berubah dari Menolak hingga Menerima dengan Lapang Dada"
-description: "Pada tahun 2013, Wu Jiawei yang bekerja di industri penerbitan berkata di depan kamera, 'Saya adalah pemeran Jie Ge'. Ia memerankan pelaku dalam sebuah video edukasi kesetaraan gender dari Institut Penelitian Nasional untuk Pendidikan, di mana kalimat 'Jangan Jie Ge' menjadi viral selama tiga belas tahun. Ia sempat menolak semua tawaran untuk kembali memerankan Jie Ge dan pernah merasa menyesal, namun kemudian ia memutuskan untuk 'menerima dirinya sebagai Jie Ge' dengan lapang dada, mulai menerima iklan, hingga tampil dalam musikal meme. Video ini awalnya bertujuan memberi tahu siswa bahwa laki-laki juga bisa menjadi korban pelecehan seksual."
+title: 'Tie Niu Wu Jiawei: "Jie Ge Bu Yao" Viral Selama 13 Tahun, Pemeran Jie Ge Dari Menolak Hingga Menerima Dengan Tenang'
+description: 'Pada Juli 2013, Wu Jiawei yang bekerja di industri penerbitan berkata di depan kamera "Jie Ge adalah yang saya mainkan". Dia memerankan pelaku dalam video edukasi kesetaraan gender "Jika Tahu Lebih Awal: Pria Pun Bisa Jadi Korban Kekerasan Seksual" dari Akademi Nasional Penelitian Pendidikan. Kalimat "Jie Ge Bu Yao" di dalamnya viral selama 13 tahun. Dia pernah menolak semua undangan untuk memerankan Jie Ge lagi, sempat menyesal, kemudian berkata ingin "menerima dengan tenang bahwa saya adalah Jie Ge", menerima iklan game, berdiri di atas panggung musical meme; pada 2023 dia bilang, masih tidak tahu cara menjelaskan ke anak laki-lakinya bahwa itu adalah peran yang pernah dimainkan ayahnya. Video ini awalnya ingin memberitahu siswa: pria pun bisa jadi korban kekerasan seksual.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -8,14 +8,14 @@ tags:
     'Tie Niu',
     'Wu Jiawei',
     'Jie Ge',
-    'Jangan Jie Ge',
-    'Jie Ge Jangan',
-    'Jika Tahu Laki-Laki Juga Bisa Menjadi Korban Pelecehan Seksual',
+    'Jie Ge Bu Yao',
+    'Jie Ge Bu Yao',
+    'Jika Tahu Lebih Awal Pria Pun Bisa Jadi Korban Kekerasan Seksual',
     'Wan GAME',
     'YouTuber',
-    'Meme',
-    'Edukasi Kesetaraan Gender',
-    'Musikal',
+    'meme',
+    'pendidikan kesetaraan gender',
+    'teater musik',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -42,10 +42,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鐵牛杰哥.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '4412b8d6bf'
 sourceContentHash: 'sha256:015dd447dc8ae669'
 sourceBodyHash: 'sha256:9ab8023205bdc033'
-translatedAt: '2026-11-19T22:51:07.108738+00:00'
+translatedAt: '2026-12-05T12:33:39.150739+00:00'
 ---
 
 Pada Juli 2013, Wu Chia-wei berbicara di depan kamera ETtoday mengenai salah satu peran yang pernah ia mainkan: "Para penonton sekalian, Jie Ge adalah karakter yang saya perankan, aslinya saya tidak sejahat itu..."[^1]

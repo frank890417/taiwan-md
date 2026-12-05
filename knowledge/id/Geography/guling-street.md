@@ -1,6 +1,6 @@
 ---
-title: 'Jalan Guling: Jalan Buku yang Ditinggalkan Orang Jepang, Remaja Edward Yang, Istana Pemerintah Nasional'
-description: 'Jalan Guling adalah jalan sepanjang 1,2 kilometer di Taipei, pada 1922 disebut Sakuma-chō, pada 1947 berganti nama mengacu pada Guling di Gunung Lu, Jiangxi. Pasca perang, buku-buku yang ditinggalkan orang Jepang dijual di pinggir jalan, menjadikannya jalan buku bekas pertama di Taiwan, pada puncaknya ada lebih dari dua ratus gerobak buku. Pada 1961, Mao Wu berusia 16 tahun menusuk sampai mati Liu Min berusia 15 tahun di jalan ini, disutradarai Edward Yang menjadi film. Gerobak buku sudah pindah, museum sejarah bergaya istana dan kolam teratai tahun 1921 masih ada.'
+title: 'Jalan Guling: Jalan Buku Peninggalan Orang Jepang, Remaja Edward Yang, Istana Pemerintah Nasional'
+description: 'Sebuah jalan sepanjang 1,2 kilometer di Taipei, pada tahun 1922 saat pembaharuan nama distrik disebut Sakuma-cho, baru pada tahun 1947 dinamai Guling meminjam nama Guling di Gunung Lushan, Jiangxi. Tahun 1945 orang Jepang direpatriasi, buku yang tidak bisa dibawa dijual murah di pinggir jalan, Toko Buku Songlin dibuka tahun yang sama, tempat ini menjadi jalan buku bekas pertama di Taiwan, pada puncaknya mencapai lebih dari 200 toko. Tahun 1961, Mao Wu berusia 16 tahun menusuk sampai mati Liu Min berusia 15 tahun di jalan ini, 30 tahun kemudian Edward Yang menyutradarai film berdurasi 237 menit. Kios buku mulai tahun 1974 dipindahkan ke Mal Guanghua, kelompok museum bergaya istana dan kolam teratai tahun 1921 masih berada di tempat asalnya.'
 date: 2026-05-21
 category: 'Geography'
 tags:
@@ -12,12 +12,12 @@ tags:
     'Kawasan Sejarah',
     'Jalan Buku Bekas',
     'Edward Yang',
-    'Kasus Pembunuhan Remaja Jalan Guling',
+    'Kasus Pembunuhan Remaja di Jalan Guling',
     'Museum Sejarah Nasional',
     'Kebun Raya Taipei',
     'Teater Kecil Jalan Guling',
-    'Sakuma-chō',
-    'Kodama-chō',
+    'Sakuma-cho',
+    'Kodama-cho',
     'Mal Guanghua',
     'Toko Buku Songlin',
     'Seri Kawasan Sejarah',
@@ -41,10 +41,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/牯嶺街.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1fd605b8a4'
 sourceContentHash: 'sha256:cf36b43868cfc58f'
 sourceBodyHash: 'sha256:cafaccb40b199771'
-translatedAt: '2026-11-06T23:34:18.641887+00:00'
+translatedAt: '2026-12-05T11:54:56.990938+00:00'
 ---
 
 # Jalan Guling: Jalan Buku Warisan Jepang, Remaja Milik Yang De-chang, dan Istana Pemerintah Nasional
