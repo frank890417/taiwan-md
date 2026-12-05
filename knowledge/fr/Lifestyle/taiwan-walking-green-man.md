@@ -1,15 +1,15 @@
 ---
-title: 'Le petit homme vert : de compte à rebours au signalisation piétonne, une frontière'
-description: "Avant l'apparition du petit homme vert, les piétons lisaient des silhouettes statiques rouges et vertes ; après que Taipei l'ait transformé en animation avec compte à rebours, il est devenu un support pour la créativité locale, le folklore urbain et le débat sur la sécurité routière."
+title: 'Le petit bonhomme vert : du compte à rebours aux limites des signaux de circulation'
+description: "En 1998, Taipei a intégré un compte à rebours et une animation humanoïde aux feux piétons, faisant varier le pas de la silhouette verte initialement immobile selon le temps de passage ; lorsque le compte à rebours descend en dessous de 10 secondes, le petit bonhomme vert accélère le pas. Ce signal humanoïde provient du design de Karl Peglau en Allemagne de l'Est en 1961, et la version animée de Taipei a rendu le compte à rebours abstrait visible, passant de l'innovation technique à la mémoire collective, tout en suscitant des variantes locales, des légendes urbaines et des débats sur la sécurité, jusqu'au retrait officiel de l'animation de marche rapide en 2026."
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'petit homme vert',
-    'signalisation piétonne',
-    'conception du transport',
-    'culture taïwanaise',
-    'urbanisme',
+    'Petit bonhomme vert',
+    'Feux piétons',
+    'Design des transports',
+    'Culture taïwanaise',
+    'Design urbain',
   ]
 subcategory: '都市文化'
 author: 'Taiwan.md Contributors'
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-17T06:43:39+08:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-05T05:57:13.784414+00:00'
 ---
 
-## Lire les secondes à l'intersection
+## D'abord, le compte à rebours au carrefour
 
-En 1998, le gouvernement de Taipei a intégré un compte à rebours et des animations de personnages dans les signaux piétons, permettant au personnage vert statique d'adapter son pas en fonction du temps de passage. Le 18 mars de l'année suivante, la première signalisation piétonne combinant compte à rebours et animation du petit homme vert a été activée à l'intersection des rues Songzhi et Songshou à Taipei. Lorsque le compte à rebours était inférieur à 10 secondes, le petit homme vert accélérait son pas.[^1]
+En 1998, le gouvernement de la ville de Taipei a intégré un compte à rebours et une animation humanoïde dans les signaux piétons, permettant à la silhouette verte originellement statique de modifier son allure en fonction du temps de passage.[^1] Le 18 mars de l'année suivante, le premier signal piéton combinant compte à rebours et animation du petit homme vert a été mis en service à l'intersection des rues Songzhi et Songshou à Taipei.[^2] Lorsque le compte à rebours descend en dessous de 10 secondes, le petit homme vert accélère le pas.[^1]
 
-_Lecture complémentaire : [Plaque explicative de la naissance du petit homme vert à l'intersection des rues Songzhi et Songshou et signalisation piétonne](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_À voir aussi : [panneau explicatif et signal piéton du lieu de naissance du petit homme vert à l'intersection des rues Songzhi et Songshou](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Photo : La plaque explicative, les panneaux de rue et le signal piéton de la « naissance » à l'intersection des rues Songzhi et Songshou. Enregistrement sur site publié par le Bureau du transport de Taipei en 2016 ; cette photo est celle du lieu d'installation initial, **et non une photo prise le jour de son activation en 1999**.[^17]_
+_Image : panneau explicatif « Lieu de naissance du petit homme vert », panneau de rue et signal piéton à l'intersection des rues Songzhi et Songshou. Enregistrement sur le terrain publié par le Bureau des transports de la ville de Taipei en 2016 ; cette photo montre le lieu de la première installation, **et non une prise de vue du jour de la mise en service en 1999**.[^17]_
 
-_Lecture complémentaire : [Doodle Google pour le 17e anniversaire du petit homme vert](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_À voir aussi : [Google crée un Doodle animé pour le 17e anniversaire du petit homme vert](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Photo : L'animation Doodle du 17e anniversaire du petit homme vert par Google. L'image est intégrée via un lien thermique original, voir [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Image : Doodle animé du 17e anniversaire du petit homme vert par Google Doodles. Image intégrée par lien direct, source : [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
 
-Cette conception a transformé le « temps restant » en un mouvement compréhensible sans nécessiter de manuel d'instructions pour les piétons. Les chiffres fournissent une information précise, tandis que le pas transforme la pression temporelle en un rythme visible à l'œil nu. Le piéton n'a pas besoin d'apprendre les règles de circulation pour sentir par le changement de l'écran que son temps de passage diminue.
+Ce design transforme le « nombre de secondes restantes » en une action que les piétons peuvent comprendre sans lire de notice. Les chiffres fournissent une information précise, tandis que l'allure convertit la pression du temps en un rythme perceptible à l'œil nu. Les piétons n'ont pas besoin de connaître le code de la route au préalable pour sentir, à la vue des changements à l'écran, que le temps de passage se réduit.
 
-> 📝 **Note du curateur** : Les chiffres du compte à rebours indiquent combien de secondes il reste, et le pas fait ressentir le poids de ces secondes. Le plus grand succès du petit homme vert réside dans la transposition de l'ingénierie du transport en un langage que le corps peut immédiatement comprendre.
+> 📝 **Note du curateur** : Les chiffres du compte à rebours indiquent combien de secondes restent ; l'allure, elle, fait ressentir le poids de ces secondes. La plus grande réussite du petit homme vert est d'avoir inscrit l'ingénierie routière dans un langage que le corps comprend instantanément.
 
-## Avant l'animation, les signaux étaient des postures fixes
+## Avant l'animation, le signal était une posture fixe
 
-Avant l'apparition du petit homme vert, les piétons ne faisaient pas face à un feu sans image. Des signaux piétons plus anciens utilisaient déjà des silhouettes pour distinguer « arrêt » et « passage », mais ces silhouettes étaient statiques. La version la plus représentative provient de la RDA : le psychologue du transport Karl Peglau a proposé en 1961 une conception de personnages rouges et verts, cherchant à compléter les signaux de couleur qui dépendaient principalement des couleurs par l'ajout de « forme et couleur », afin que les piétons y prêtent plus attention.[^3]
+Avant l'apparition du petit homme vert, les piétons ne faisaient pas face uniquement à un feu sans image. Les signaux piétons plus anciens utilisaient déjà des silhouettes humaines pour distinguer « stop » et « marche », mais la silhouette elle-même restait fixe et immobile. La version la plus représentative vient d'Allemagne de l'Est : le psychologue de la circulation Karl Peglau a proposé en 1961 un design de silhouettes rouge et verte, souhaitant renforcer par « la couleur plus la forme » les signaux routiers qui reposaient principalement sur la couleur, afin que les piétons les remarquent plus facilement.[^3]
 
-![Image fixe du Ampelmännchen rouge et vert de la RDA en 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![Image des silhouettes rouge et verte fixes de l'Ampelmännchen est-allemand de 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Photo : Les Ampelmännchen rouges et verts statiques. La conception originale a été réalisée par Karl Peglau en 1961 ; les versions SVG et l'original sont tous deux dans le domaine public.[^4]_
+_Fig. : Ampelmännchen rouge et vert statiques. Conception originale par Karl Peglau en 1961 ; version SVG et conception originale toutes deux dans le domaine public.[^4]_
 
-Le message de ces silhouettes était simple : la silhouette verte, avec une démarche en grand pas, indiquait que le passage était autorisé ; la silhouette rouge, avec ses bras écartés et immobile, indiquait l'arrêt. Elles ne changeaient pas de vitesse en fonction du temps restant, ni n'incluaient de chiffres à rebours ou d'histoires de personnages. Le Musée de la RDA indique que la conception de Peglau a initialement dû être réduite et simplifiée car elle était trop grande pour être installée dans les luminaires existants, avant d'être testée en 1969 sur la Unter den Linden à Berlin.[^3]
+Le message de ce duo de silhouettes est très simple : la silhouette verte en pose d'enjambée indique qu'on peut traverser, la silhouette rouge aux bras écartés, immobile, indique l'arrêt. Elles ne changent pas de vitesse selon les secondes restantes, et n'incluent ni chiffres de décompte ni narration de personnage. Le Musée de la RDA rapporte que le design de Peglau, initialement trop grand, dut d'abord être réduit et simplifié pour s'installer dans les feux existants, avant d'être testé en 1969 sur l'Unter den Linden à Berlin.[^3]
 
-![Signal piéton fixe vert près de Unter den Linden à Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Signal piéton à silhouette verte fixe près de l'Unter den Linden à Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Photo : Un Ampelmännchen statique à une intersection berlinoise. Le photographe Arbalete a rendu cette photo au domaine public ; l'image est intégrée via un lien thermique original.[^5]_
+_Fig. : Ampelmännchen statique en situation à un carrefour de Berlin. Le photographe Arbalete a mis la photo dans le domaine public ; l'image est uniquement intégrée par lien direct original.[^5]_
 
-Pour Taïwan, le point clé de 1998 n'était pas la « première utilisation de signaux piétons en forme humaine », mais l'ajout d'un compte à rebours et d'une animation aux signaux statiques existants. Le Département de l'immigration du Ministère de l'Intérieur a résumé cette innovation de Taipei comme étant le « petit homme vert dynamique + compteur à rebours ».[^6] Par conséquent, pour répondre à la question « à quoi ressemblaient-ils avant l'apparition du petit homme vert », la réponse la plus précise est : c'étaient des silhouettes fixes indiquant le passage en vert et l'arrêt en rouge, et non une animation qui marche image par image.
+Pour Taïwan, l'enjeu de 1998 n'était pas la « première utilisation d'un signal piéton à silhouette humaine », mais d'avoir ajouté un décompte et une animation au signal statique d'autorisation/interdiction de passage existant. L'introduction du Département de l'immigration du Ministère de l'Intérieur résume également l'innovation de Taipei par « petit homme vert dynamique + compteur à rebours ».[^6] Ainsi, pour répondre à « à quoi ressemblait le petit homme vert avant son apparition », la réponse la plus précise est : c'était une silhouette fixe qui marche au feu vert et s'arrête au feu rouge, et non une animation qui accélère le pas image par image.
 
-> 📝 **Note du curateur** : En distinguant cette histoire, on peut voir où réside l'innovation de Taipei. Ce n'est pas l'invention d'un personnage à partir de rien, mais l'extension des signaux statiques qui disaient seulement « passage » ou « arrêt » en une interface transmettant simultanément le temps restant et le rythme du pas.
+> 📝 **Note du commissaire** : Il faut distinguer cette préhistoire pour voir où réside l'innovation de Taipei. Elle n'a pas inventé une silhouette humaine ex nihilo, mais a étendu un signal statique qui ne disait que « marche » ou « arrêt » en une interface qui transmet simultanément le temps restant et le rythme de la marche.
 
 ## Au niveau technique, ce n'était pas un effet spécial
 
@@ -75,23 +75,23 @@ En septembre 2019, la Poste de Chine (Taïwan) a émis un timbre « Construction
 
 Du Doodle à l'envoi postal, le petit homme vert a progressivement dépassé son état de « visible uniquement au feu vert ». Il a été conservé, partagé et collectionné, faisant entrer un symbole fonctionnel d'intersection dans la mémoire culturelle. Cette transformation n'a pas nécessité de mythifier le petit homme vert. Ce qui est plus remarquable, c'est comment une conception que des millions de personnes ignoraient chaque jour est devenue une expérience taïwanaise racontable après avoir été recadrée.
 
-## La créativité locale commence à dépasser la silhouette
+## La créativité locale commence à dépasser une seule silhouette humaine
 
-Une fois que le petit homme vert est devenu un langage commun dans la ville, les gouvernements locaux ont commencé à y ajouter leurs propres histoires. En 2018, Pingtung a lancé une version pour la Saint-Valentin : deux personnages marchant ensemble au feu vert, et l'homme agenouillé en demande en cas de feu rouge ; _Taiwan Today_ a rapporté que cette série de signaux thématiques était opérationnelle dans 45 intersections du comté de Pingtung.[^8] En mai de la même année, Pingtung a lancé une version familiale, où le feu rouge montrait un mari et une femme enceinte, et le feu vert montrait une famille de trois ; le rapport indique que les 37 versions familiales et les 39 versions demande en mariage totalisaient 76 signaux animés créatifs.[^9]
+Une fois que le petit homme vert est devenu un langage commun de la ville, les gouvernements locaux ont commencé à y ajouter leurs propres histoires. En 2018, Pingtung lance une version pour la Saint-Valentin : au feu vert, un couple de silhouettes avance ensemble ; au feu rouge, l'homme s'agenouille pour demander en mariage ; Taiwan Today rapporte que ces feux thématiques étaient alors en service à 45 intersections dans le comté de Pingtung.[^8] En mai de la même année, Pingtung lance une version familiale : l'écran rouge montre un mari et sa femme enceinte, l'écran vert une famille de trois qui avance ensemble ; l'article indique 37 ensembles de la version familiale et 39 de la version demande en mariage, pour un total de 76 feux à animation créative.[^9]
 
-_Lecture complémentaire : [Signaux petit homme vert pour la demande en mariage et la famille à Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_À voir aussi : [Les feux piétons version demande en mariage et version familiale de Pingtung](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Photo : À gauche, la version de la demande en mariage ; à droite, la version familiale. La légende originale indique que la photo provient de CNA, et l'image est fournie par le Taipei Times via un lien thermique original.[^9]_
+_Image : à gauche la version demande en mariage, à droite la version familiale ; la légende d'origine précise que la photo provient de l'agence centrale de presse (CNA), l'image fournie par le Taipei Times via lien direct original.[^9]_
 
-La ville de Chiayi a intégré l'imagerie locale du poulet rôti dans son système de signalisation piétonne. Le bureau municipal a expérimenté l'ajout d'armoires lumineuses à certaines intersections, comme celles des rues Minzu, Wenhua, Zhongzheng, Xingzhong et Guanghua, permettant au poulet en LED de accompagner le petit homme vert avec des slogans de sécurité routière.[^10] Ce détail est crucial : le bureau du transport de Chiayi a clairement indiqué que la signalisation piétonne doit conserver l'affichage « humain » pour indiquer l'état de passage, car elle concerne la sécurité, le guidage et la reconnaissance unifiée. Le poulet était placé dans une armoire lumineuse séparée, et non en remplacement du petit homme vert.[^10]
+La ville de Chiayi place quant à elle l'imaginaire local du poulet au riz dans le système de feux piétons. La municipalité installe à titre d'essai des caissons lumineux aux intersections des routes Minzu et Wenhua, ainsi que Zhongzheng, Xingzhong et Guanghua, laissant un poulet en image dynamique LED accompagner le petit homme vert, le tout assorti de slogans de prévention routière.[^10] Le détail de cette approche est crucial : le bureau des transports de Chiayi affirme explicitement que les feux piétons touchent à la sécurité, au guidage et à la reconnaissance unifiée, et doivent conserver l'affichage de l'état de passage par une « personne ». Le poulet est placé dans un caisson additionnel, sans remplacer le petit homme vert.[^10]
 
-_Lecture complémentaire : [Signaux créatifs du petit homme vert avec poulets à Wenhua et Minzu à Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_À voir aussi : [Le feu piéton créatif au poulet à l'intersection Wenhua-Minzu de Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Photo : Une armoire lumineuse d'image de poulet ajoutée près du signal piéton petit homme vert à Chiayi. L'image provient du bureau du transport municipal de Chiayi.[^10]_
+_Image : la ville de Chiayi ajoute un caisson lumineux à l'effigie d'un poulet à côté du feu piéton petit homme vert. Source originale de l'image : bureau des transports de la ville de Chiayi.[^10]_
 
-La ville de Hsinchu a également introduit l'image de Rody le cheval-springer dans une intersection en 2026 pour « Hsinchu passe le Nouvel An ». Le département du marketing urbain a indiqué que la conception devait conserver les indications claires des feux rouges et verts originaux, avec la condition qu'elle n'affecte pas la reconnaissance ou la sécurité routière. La décision d'une expansion future dépendra des retours du public et de l'efficacité réelle.[^11] Des variations locales, allant de l'amour et de la famille à Pingtung au poulet rôti de Chiayi jusqu'au personnage festif de Hsinchu, dépassent largement le simple « marche rapide ou pas » initial.
+La ville de Hsinchu, lors de l'événement « Hsinchu passe une bonne année » 2026, a également introduit l'image du cheval à bascule Rody à une intersection du centre-ville. Le bureau du marketing urbain indique que le design doit conserver les indications claires des feux rouge et vert d'origine, sans nuire à la lisibilité ni à la sécurité routière ; une éventuelle extension dépendra des retours du public et de l'efficacité réelle.[^11] De l'amour et de la famille à Pingtung, au poulet de Chiayi, en passant par le personnage festif de Hsinchu, la portée des variantes locales a largement dépassé la simple question de savoir « si le petit homme vert marche vite ou pas ».
 
-> 📝 **Note du curateur** : Le plus difficile dans les caractéristiques locales n'est pas d'inventer un personnage mignon, mais de s'assurer que le piéton peut toujours comprendre en un coup d'œil si le passage est autorisé après l'apparition du personnage.
+> 📝 **Note du commissaire** : La plus grande difficulté de la touche locale, ce n'est pas d'inventer un personnage mignon, mais de faire en sorte qu'une fois le personnage apparu, le piéton puisse encore comprendre en un coup d'œil « si l'on peut traverser maintenant ».
 
 ## Du feu au folklore urbain
 

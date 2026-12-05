@@ -1,13 +1,13 @@
 ---
 title: "La culture des librairies indépendantes à Taïwan : comment un livre devient le salon d'un lieu"
-description: "De l'histoire de Chongqing Nan Lu aux micro-librairies de Guanshan ou Penghu, comprenez comment les librairies taïwanaises réorganisent l'espace public face aux défis numériques et immobiliers."
+description: "De la librairie Ruicheng de Taichung en 1912 et la librairie culturelle de Chiang Wei-shui, jusqu'à l'ouverture de la librairie Tangshan et des ruelles de Wenluoting en 1982, les librairies taïwanaises sont passées d'espaces d'éveil et de mouvements sociaux à un secteur de détail compressé par la guerre des prix, les loyers et la lecture numérique. Alors que les chaînes et les canaux en ligne redéfinissent les prix, les micro-librairies de Guanshan, Pinglin, Changbin et Penghu survivent grâce à la sélection d'ouvrages, aux conférences, au café et à la collecte de données locales. Ce dossier suit comment les librairies deviennent le salon des communautés et examine les coûts réels derrière les subventions, la logistique et le travail."
 date: 2026-08-20
 category: 'Culture'
 tags:
   [
     'librairies indépendantes',
     'culture de la lecture',
-    'revitalisation locale',
+    'régénération locale',
     'édition',
     'communauté',
   ]
@@ -28,10 +28,10 @@ rationale:
   where_it_hedges: '台灣究竟有多少家獨立書店，因書店定義、登記狀態與調查年份不同而有差異。文中保留來源各自的時間與統計口徑，不將約兩百家、兩百多家、八百六十九家等數字混寫成同一個現況答案。'
   whos_pushing_back: '反對把獨立書店浪漫化成不必計算成本的文化英雄，也反對把書店只看成能被電商價格取代的零售店。本文同時檢視補助治理、折扣制度、房租、勞動與社群經營的矛盾。'
 translatedFrom: 'Culture/台灣獨立書店.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:ca0e8449c59c7f3c'
 sourceBodyHash: 'sha256:a33d52837bb11fe8'
-translatedAt: '2026-11-29T05:19:42+08:00'
+translatedAt: '2026-12-05T04:59:42.352410+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les librairies indépendantes à Taïwan ne constituent pas un modèle de magasin fixe, mais plutôt une méthode de gestion qui lie le jugement de sélection des ouvrages, l'échelle de l'espace et les relations publiques. Elles peuvent se trouver dans le sous-sol d'un campus universitaire à Taipei, ou être cachées dans les vieilles rues de Guanshan, au bord de la route de Changbin ou dans les ruelles de Penghu. Une librairie vend des livres, mais elle organise plus souvent des rencontres pour des lecteurs étrangers et préserve un langage qui peut continuer à être raconté pour un lieu. Des rues de livres de Chongqing Nan Lu aux librairies humaines de Wenluoting, jusqu'aux micro-espaces des petites villes et des îles, les défis liés aux remises, à la logistique, au loyer et à la démographie varient, mais tous répondent à la même question : comment un lieu peut-il permettre la rencontre entre des livres invisibles et leurs lecteurs ? Cette valeur ne remplace pas les questions de revenus, mais elle explique pourquoi, malgré les remises sur Internet et la lecture numérique, certains sont encore prêts à miser leur loyer, leur temps et leur vie sur une étagère de livres.

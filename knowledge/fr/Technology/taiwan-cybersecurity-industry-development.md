@@ -1,12 +1,12 @@
 ---
-title: "Le développement de l'industrie de la cybersécurité à Taïwan"
-description: "De la politique gouvernementale à l'innovation privée, comment Taïwan construit un écosystème complet de sécurité de l'information face aux menaces en ligne mondiales"
+title: "Développement de l'industrie de la cybersécurité à Taïwan"
+description: "La création du Conseil national de la cybersécurité par l'Exécutif en 2001 a marqué le point de départ du système de cybersécurité de Taïwan. À travers six étapes — de l'émergence et la construction d'infrastructures à la croissance rapide, la professionnalisation, l'intégration industrielle et enfin la transformation intelligente — Taïwan a façonné un écosystème soutenu par des politiques directrices, l'innovation privée et le support académique. De l'expansion mondiale de Trend Micro aux innovations en cybersécurité par l'IA d'AOD Intelligence, le pays occupe une place importante sur le marché international ; cependant, la pénurie de talents, l'insuffisance de la recherche fondamentale et la taille limitée du marché intérieur restent des goulots d'étranglement majeurs freinant la montée en gamme de l'industrie."
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Industrie de la cybersécurité',
-    'cybersécurité',
+    'industrie de la cybersécurité',
+    'sécurité informatique',
     'développement numérique',
     'politique de cybersécurité',
     'innovation technologique',
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣資安產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:b8cab3d7189be94d'
 sourceBodyHash: 'sha256:a74e3ddc66982d98'
-translatedAt: '2026-11-17T17:18:00.290694+00:00'
+translatedAt: '2026-12-05T06:08:43.742183+00:00'
 ---
 
 # Développement de l'industrie de la cybersécurité à Taïwan

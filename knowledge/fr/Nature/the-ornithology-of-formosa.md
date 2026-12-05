@@ -1,32 +1,32 @@
 ---
-title: "L'ornithologie de Formosa : un vice-consul britannique, 201 noms latins, et la montagne où il n'a jamais mis les pieds"
-description: "En 1861, Robert Swinhoe, 24 ans, devient le premier vice-consul britannique à Taïwan. Cinq ans plus tard, lorsqu'il quitte l'île, il laisse derrière lui un article qui, pour la première fois, inscrit les oiseaux de Taïwan en latin. Mais sa carte ornithologique est une carte tracée depuis la côte — dans les blancs de la Chaîne centrale, les peuples autochtones avaient déjà nommé ces oiseaux dans leurs langues depuis des millénaires."
+title: "Ornithologie de Formose : un vice-consul britannique, 201 noms latins et les montagnes qu'il n'a jamais foulées"
+description: "L'année 1863 marque la première fois que les oiseaux de Taïwan ont été répertoriés en latin. Le consul britannique à Taïwan, William Swinhoe, a publié dans « The Ibis » une étude documentant systématiquement 201 espèces d'oiseaux. En engageant 30 chasseurs et 6 empailleurs, il a capturé tout ce qui était possible le long de la côte, mais le droit de dénomination n'a jamais appartenu à Taïwan. Cependant, il n'a jamais pénétré dans la chaîne centrale des montagnes ; le faisan de Formose ne sera intégré au système de nomenclature qu'en 1906, via les deux plumes de sa queue portées sur les coiffes des guides Tsou, alors même que ces oiseaux étaient déjà nommés depuis des millénaires dans les langues autochtones."
 date: 2026-04-24
-author: 'Taiwan.md'
 category: 'Nature'
-subcategory: '博物學'
 tags:
   [
-    '博物學',
-    '史溫侯',
-    '19世紀',
-    '鳥類學',
-    '殖民博物學',
-    '藍腹鷴',
-    '台灣藍鵲',
-    '帝雉',
-    '原住民',
+    'Naturalisme',
+    'William Swinhoe',
+    'XIXe siècle',
+    'Ornithologie',
+    'Naturalisme colonial',
+    'Martin-pêcheur à ventre bleu',
+    'Geai de Formose',
+    'Faisan de Formose',
+    'Peuples autochtones',
     'Sisil',
   ]
+subcategory: '博物學'
+author: 'Taiwan.md'
 readingTime: 10
+featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
-featured: false
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: 'f99a9959'
+sourceCommitSha: '1955c074c9'
 sourceContentHash: 'sha256:d1293bcf641ce299'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-05-01T20:54:17+08:00'
+translatedAt: '2026-12-05T05:33:03.746890+00:00'
 ---
 
 > **En 30 secondes :** En avril 1862, une peau de faisan bleu est portée depuis la montagne jusqu'à Tamsui par un chasseur.

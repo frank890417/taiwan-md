@@ -2,9 +2,7 @@
 title: 'La réforme judiciaire taïwanaise et la détention préventive'
 description: "De son introduction en 1997 à son extension en avril 2026 aux conduites en état d'ivresse ayant causé des blessures ou la mort et à l'exploitation sexuelle des mineurs, la détention préventive a parcouru 29 ans à Taïwan. Tout en élargissant la protection des victimes, la présomption d'innocence recule : s'agit-il d'un progrès ou d'un compromis structurel ?"
 date: 2026-04-17
-author: 'Taiwan.md'
 category: 'Society'
-subcategory: '司法與人權'
 tags:
   [
     'réforme judiciaire',
@@ -16,17 +14,19 @@ tags:
     'Association pour la réforme judiciaire',
     'réforme judiciaire 2026',
   ]
-readingTime: 12
+subcategory: '司法與人權'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-17
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣司法改革與預防性羈押制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:95fbaf40f48b2ca2'
-sourceBodyHash: 'sha256:afed06eba24e4811'
-translatedAt: '2026-05-01T20:54:17+08:00'
+sourceCommitSha: '70deea5c00'
+sourceContentHash: 'sha256:ad48a3783242dce4'
+sourceBodyHash: 'sha256:c285a2f0bb65a111'
+translatedAt: '2026-12-05T05:43:51.610065+00:00'
 ---
 
 > **En 30 secondes :** Le 17 avril 2026, le Yuan législatif a adopté en troisième lecture un amendement au Code de procédure pénale, intégrant les **conduites en état d'ivresse ayant causé des blessures ou la mort** et l'**exploitation sexuelle des mineurs** dans le champ de la détention préventive. Lors de son introduction en 1997, cette mesure était un « dernier recours » limité à quelques infractions graves ; 29 ans plus tard, elle est progressivement devenue un outil courant. L'impulsion de cet élargissement provient de l'explosion des cas d'exploitation sexuelle des mineurs, passés de 1 213 en 2019 à 3 354 en 2023[^11] ; les voix critiques soulignent que cela risque d'éroder le seuil constitutionnel de la présomption d'innocence[^8]. Durant la même période en 2025, le Yuan législatif a également modifié la Loi sur l'organisation des tribunaux pour permettre aux victimes de demander la consultation des délibérations judiciaires. Le centre de gravité de la justice se déplace discrètement de la « garantie procédurale de l'accusé » vers le « droit à l'information de la victime »[^5].
@@ -45,24 +45,24 @@ Cet article tente de répondre : qu'est-ce que la détention préventive ? pourq
 
 ## De 1997 à 2026 : 29 ans de détention préventive
 
-### À l'origine, un « recours exceptionnel »
+### À l'origine, un « moyen exceptionnel »
 
-Le régime de détention préventive à Taïwan a été introduit le 19 décembre 1997 lors d'une révision du Code de procédure pénale (ajout de l'article 101-1)[^6]. L'intention législative d'origine était claire : la détention vise à garantir le bon déroulement de la procédure pénale (empêcher la fuite, la subornation de témoins, la destruction de preuves), et non à punir l'accusé avant le jugement.
+Le système de détention préventive de Taïwan a été instauré lors de la révision du 《Code de procédure pénale》 du 19 décembre 1997 (ajout de l'article 101-1)[^6]. À l'époque, la raison législative était claire : le but de la détention est de garantir la procédure pénale (empêcher la fuite, la collusion de témoins, la destruction de preuves), et non de punir l'accusé avant le jugement.
 
-Cependant, certaines infractions (on pensait alors aux agressions sexuelles et aux enlèvements avec rançon) présentent un risque élevé de récidive ; laisser l'accusé retourner dans la communauté constituerait une menace immédiate pour le public. La détention préventive a été conçue comme un **dernier recours** pour ces situations particulières.
+Mais certains crimes (on envisageait alors les agressions sexuelles, les enlèvements contre rançon) présentent un risque élevé de récidive ; si l'on laisse l'accusé retourner dans la communauté, il constitue une menace immédiate pour le public. La détention préventive a été conçue comme un **dernier recours** pour ce type de situations particulières.
 
-C'est un régime que la common law appelle « preventive detention » et que le droit allemand qualifie de « détention pour risque de récidive ». Lors de son introduction dans le Code de procédure pénale taïwanais en 1997, les conditions assorties étaient très strictes.
+C'est un système que le droit anglo-saxon appelle "preventive detention" et le droit allemand « détention pour risque de récidive » (再犯可能性羈押). Lorsqu'il a été intégré au Code de procédure pénale de Taïwan en 1997, ses conditions d'application étaient très strictes.
 
-### Combien d'élargissements en 29 ans ?
+### Combien de fois s'est-il étendu en 29 ans ?
 
-Au cours des près de 30 années suivantes, cet article a été révisé six fois : en 1999, 2002, 2006, 2018, 2020, puis 2026[^6]. **À chaque révision, les infractions couvertes n'ont fait que s'allonger.**
+Au cours des près de 30 années suivantes, cet article a connu cinq révisions : 1999, 2002, 2006, 2020, jusqu'à 2026[^6]. **À chaque révision, les infractions concernées n'ont fait qu'augmenter, jamais diminuer.**
 
 Quelques étapes clés :
 
-- **17 décembre 2018** : le Yuan législatif adopte en troisième lecture un amendement intégrant « les infractions graves à taux de récidive élevé, les atteintes à l'intégrité corporelle ou à l'autodétermination sexuelle, et les escroqueries aggravées » dans le champ de la détention préventive. Le harcèlement sexuel y est inclus pour la première fois de manière formelle[^7].
-- **17 avril 2026** : nouvelle adoption en troisième lecture, dans le sillage des révisions de la Loi sur la prévention et la répression de l'exploitation sexuelle des enfants et des adolescents et de la Loi sur la prévention des infractions de fraude, intégrant les **conduites en état d'ivresse ayant causé des blessures ou la mort** et l'**exploitation sexuelle des mineurs**, tout en ajoutant la possibilité pour le tribunal d'ordonner aux autorités compétentes de révoquer le passeport d'un accusé en fuite[^2].
+- **17 décembre 2019** : le Yuan législatif adopte en troisième lecture la révision, inscrivant comme infractions passibles de détention préventive les « crimes graves à fort taux de récidive, les atteintes à l'autonomie corporelle ou à l'autodétermination sexuelle, et la fraude aggravée ». Le harcèlement sexuel y est inclus pour la première fois ; les dispositions révisées sont promulguées le 15 janvier 2020[^7].
+- **17 avril 2026** : nouvelle adoption en troisième lecture, dans le sillage des révisions de la 《Loi de prévention et de répression de l'exploitation sexuelle des enfants et adolescents》 et de la 《Loi de prévention et de répression des méfaits de la fraude》, y sont ajoutés la **conduite en état d'ivresse ayant causé mort ou blessures** et l'**exploitation sexuelle de mineurs**, tout en prévoyant que le tribunal peut notifier à l'autorité compétente d'annuler le passeport d'un accusé en fuite[^2].
 
-Cet article, conçu à l'origine comme un « recours exceptionnel », couvre aujourd'hui les conduites en état d'ivresse, les infractions sexuelles, les escroqueries, l'exploitation sexuelle des mineurs, les détournements de moyens de transport, la fabrication et le trafic de drogues, entre autres.
+Cet article, initialement réservé aux « moyens exceptionnels », couvre aujourd'hui la conduite en état d'ivresse, les crimes sexuels, la fraude, l'exploitation sexuelle de mineurs, le détournement de moyens de transport, la fabrication et le trafic de drogues, et bien d'autres situations.
 
 ## Pourquoi cette réforme en 2026
 
@@ -205,32 +205,32 @@ La prochaine fois que le Yuan législatif élargira cet article — que ce soit 
 
 ## Références
 
-[^1]: [快訊》立院三讀修正刑訴法 擴大預防性羈押納酒駕、兒少性剝削等罪](https://newtalk.tw/news/view/2026-04-17/) — Newtalk 新頭殼, actualité du 17 avril 2026, rapportant le contenu de l'amendement au Code de procédure pénale adopté en troisième lecture ce jour-là et les nouvelles infractions intégrées dans la détention préventive.
+[^1]: [Flash : Le Yuan législatif adopte en troisième lecture la révision de la loi de procédure pénale, élargissant la détention préventive aux conduites en état d'ivresse, à l'exploitation sexuelle des mineurs et à d'autres infractions](https://newtalk.tw/news/view/2026-04-17/) — Newtalk, 17 avril 2026, actualité en direct, rapportant le contenu de la révision de la loi de procédure pénale adoptée en troisième lecture par le Yuan législatif ce jour-là ainsi que les nouvelles infractions incluses dans la détention préventive.
 
-[^2]: [司法院關於刑事訴訟法修正案的公告](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Communiqué officiel de la Cour suprême, présentant les trois axes principaux de la révision du Code de procédure pénale en 2026 : révocation du passeport, procédures de collecte de preuves non invasives, élargissement de la détention préventive.
+[^2]: [Annonce du Yuan judiciaire concernant le projet de révision de la loi de procédure pénale](https://www.judicial.gov.tw/tw/cp-1887-1424660-537c1-1.html) — Communiqué de presse officiel du Yuan judiciaire, expliquant les trois points clés de la révision 2026 de la loi de procédure pénale : annulation de passeport, procédure de collecte de preuves non intrusive, élargissement de la détention préventive.
 
-[^3]: [司法院第 216 次院會決議關於預防性羈押擴大範圍](https://udn.com/news/story/7314/8999410) — Reportage de United Daily News, septembre 205, publiant la position interne de la Cour suprême et les motifs législatifs de l'élargissement de la détention préventive.
+[^3]: [Résolution de la 216e réunion du Yuan judiciaire sur l'élargissement du champ de la détention préventive](https://udn.com/news/story/7314/8999410) — United Daily News, septembre 2025, rapportant la position interne et les raisons législatives du Yuan judiciaire concernant l'élargissement de la détention préventive.
 
-[^5]: [法院組織法修正三讀 被害人得於裁判確定後聲請閱覽評議](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Reportage de l'Agence centrale de presse, 27 juin 2025, détaillant les deux mécanismes de l'amendement à la Loi sur l'organisation des tribunaux (diffusion graduelle des audiences + droit de consultation des délibérations par les victimes) ainsi que les débats au Yuan législatif.
+[^5]: [Révision de la loi d'organisation des tribunaux adoptée en troisième lecture : les victimes peuvent demander à consulter les délibérations après le jugement définitif](https://www.cna.com.tw/news/aipl/202506270261.aspx) — Central News Agency, 27 juin 2025, détaillant les deux mécanismes de la révision de la loi d'organisation des tribunaux (diffusion en direct des audiences par niveaux + droit des victimes de consulter les délibérations) ainsi que les affrontements entre la majorité et l'opposition au Yuan législatif.
 
-[^6]: [刑事訴訟法修正歷程（全國法規資料庫）](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001) — Base de données juridique du Ministère de la Justice, enregistrant l'historique complet des révisions du Code de procédure pénale depuis l'introduction de la détention préventive le 19 décembre 1997.
+[^6]: [Historique des révisions de la loi de procédure pénale (Base de données nationale des lois et règlements)](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0010001) — Base de données nationale des lois et règlements du Ministère de la Justice, recensant l'historique complet des révisions de la loi de procédure pénale depuis l'introduction de la détention préventive le 19 décembre 1997.
 
-[^7]: [刑訴法三讀 性騷擾納入預防性羈押](https://udn.com/news/story/6656/4232132) — Reportage de United Daily News, 17 décembre 2018, documentant le processus législatif ayant intégré pour la première fois formellement le harcèlement sexuel dans le champ de la détention préventive.
+[^7]: [Notre procédure pénale franchit une nouvelle étape dans la mise en œuvre des droits de l'homme — Le Yuan législatif adopte en troisième lecture les articles révisés de la loi de procédure pénale relatifs aux deux Pactes](https://www.judicial.gov.tw/tw/cp-1887-130674-29c8a-1.html) — Communiqué de presse du Yuan judiciaire du 17 décembre 2019 : ce jour-là, le Yuan législatif a adopté en troisième lecture la révision de la loi de procédure pénale, classant comme infractions passibles de détention préventive les crimes graves à haut taux de récidive, les atteintes à l'autonomie corporelle ou à l'autodétermination sexuelle, la fraude aggravée, etc. (article 101-1). Les dispositions révisées ont été promulguées par l'[ordre présidentiel](https://www.president.gov.tw/File/Doc/b25cf8c3-e7ba-4516-b21e-973f06936ae4) du 15 janvier 2020.
 
-[^8]: [司改會羈押制度改革七大主張](https://udn.com/news/story/7321/9307969) — Rubrique juridique de United Daily News, présentant les critiques systématiques et les propositions de réforme de la Fondation pour la réforme judiciaire sur le régime de détention actuel.
+[^8]: [Les sept principales revendications de l'Association pour la réforme judiciaire concernant la réforme du système de détention](https://udn.com/news/story/7321/9307969) — Rubrique « Front juridique » de United Daily News, compilant les critiques systémiques et les propositions de réforme de la Fondation pour la réforme judiciaire concernant le système de détention actuel.
 
-[^9]: [勿以政治玩弄司法，羈押修法應回歸專業](https://www.jrf.org.tw/articles/3021) — Tribune officielle de la Fondation pour la réforme judiciaire (août 2025), critiquant les fondements juridiques et les motivations de la proposition du Parti populaire de Taïwan de supprimer le motif de « subornation ».
+[^9]: [Ne pas instrumentaliser la justice à des fins politiques, la révision de la détention doit revenir au professionnalisme](https://www.jrf.org.tw/articles/3021) — Lettre ouverte officielle de la Fondation pour la réforme judiciaire (août 2025), critiquant les fondements théoriques et les motivations législatives de la proposition du groupe du Parti populaire taïwanais de supprimer le motif de « collusion ».
 
-[^10]: [法務部反對刪除勾串羈押事由](https://news.pts.org.tw/article/766719) — Reportage de la Télévision publique, août 205, publiant la réponse officielle et l'argumentation du Ministère de la Justice à la proposition du Parti populaire de Taïwan.
+[^10]: [Le Ministère de la Justice s'oppose à la suppression du motif de détention pour collusion](https://news.pts.org.tw/article/766719) — Public Television Service, août 2025, publiant la réponse officielle et l'argumentation du Ministère de la Justice face à la proposition du groupe du Parti populaire taïwanais.
 
-[^11]: [兒少性剝削案件統計與防治作為](https://www.mohw.gov.tw/cp-16-73177-1.html) — Communiqué du Ministère de la Santé et des Affaires sociales, présentant les données statistiques sur les cas d'exploitation sexuelle des mineurs de 2019 à 2023 ainsi que le contexte législatif des « quatre lois de prévention et de répression de la violence sexuelle ».
+[^11]: [Statistiques et mesures de prévention des cas d'exploitation sexuelle de mineurs](https://www.mohw.gov.tw/cp-16-73177-1.html) — Communiqué de presse du Ministère de la Santé et du Bien-être, recensant les données statistiques des cas d'exploitation sexuelle de mineurs de 2019 à 2023 ainsi que le contexte législatif des « quatre lois de prévention des violences sexuelles ».
 
-[^12]: [犯罪被害人保護協會](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Article Wikipédia, retraçant l'histoire institutionnelle de la Fondation depuis sa création en 1999, le volume de dossiers traités et le processus de la révision législative de 2023.
+[^12]: [Association de protection des victimes d'infractions](https://zh.wikipedia.org/zh-tw/%E7%8A%AF%E7%BD%AA%E8%A2%AB%E5%AE%B3%E4%BA%BA%E4%BF%9D%E8%AD%B7%E5%8D%94%E6%9C%83) — Article Wikipédia, retraçant l'histoire organisationnelle, l'ampleur des affaires et le parcours de promotion de la révision de 2023 de cette association depuis sa création en 1999.
 
-[^13]: [Japan's "Hostage Justice" System Violates Rights](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Rapport de Human Rights Watch, mai 2023, critiquant la pratique de détention prolongée du système japonais du « kōryū » comme contraire aux normes internationales des droits humains.
+[^13]: [Le système japonais de « justice otage » viole les droits](https://www.hrw.org/zh-hant/news/2023/05/25/japan-hostage-justice-system-violates-rights) — Rapport de Human Rights Watch de mai 2023, critiquant la pratique de détention prolongée du système japonais de « kōryū » (détention provisoire) comme violant les normes internationales des droits de l'homme.
 
-[^14]: [從保釋制度到風險評估：美國審前羈押的改革](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Article académique de la base de données Airiti, comparant systématiquement la Loi fédérale de 1984 sur la réforme de la caution et la réforme de l'outil d'évaluation des risques dans l'État de New York en 2019.
+[^14]: [Du système de caution à l'évaluation des risques : la réforme de la détention avant procès aux États-Unis](https://www.airitilibrary.com/Publication/alDetailedMesh?docid=18145175-200701-201206250007-201206250007-119-135) — Article académique de la base de données Hua Yi, comparant systématiquement la loi américaine de 1984 sur la réforme de la caution et la réforme de 2019 sur les outils d'évaluation des risques dans l'État de New York.
 
-[^15]: [德國刑事訴訟法第 116 條的羈押替代處分體系](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de données de recherche en procédure pénale, analysant la classification à trois niveaux de la détention préventive en Allemagne et la pratique des mesures alternatives.
+[^15]: [Le système de mesures alternatives à la détention prévu à l'article 116 du code de procédure pénale allemand](http://www.criminalprocedurelaw.cn/zh/node/4847) — Base de données chinoise de recherche sur le code de procédure pénale, analysant la classification en trois niveaux de la détention préventive allemande et la pratique des mesures alternatives.
 
-[^16]: [2017 司法改革國是會議決議摘要](https://www.president.gov.tw/Page/341) — Données officielles de la Présidence, rassemblant les dizaines de résolutions de la Conférence nationale sur la réforme judiciaire d'août 2017 et leur état de mise en œuvre.
+[^16]: [Résumé des résolutions de la Conférence nationale sur la réforme judiciaire de 2017](https://www.president.gov.tw/Page/341) — Données officielles du Bureau présidentiel, recensant le contenu des dizaines de résolutions de la Conférence nationale sur la réforme judiciaire d'août 2017 et leur mise en œuvre ultérieure.
