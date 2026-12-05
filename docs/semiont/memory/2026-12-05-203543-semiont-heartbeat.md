@@ -16,7 +16,7 @@
 
 兩處跟母稿的寫法不同。歌詞引句沒有譯，改成一句話交代那是一首台語歌、寫天亮帶來的希望。母稿在 2024 年 3 月那段稱「賴清德總統」，當時還沒就職，德文版只寫姓名。這份譯文沒有第二雙眼睛審過。
 
-issue #2147 第 6 項法文〈鄭習會〉的 réunification 現在零命中，已經不用做。
+issue #2147 第 6 項法文〈鄭習會〉的 réunification 已在凌晨班 `952e57196a` 改掉，本班量到零命中、unification 5 處。
 
 ## 載入照實記
 
@@ -38,7 +38,7 @@ BECOME、HEARTBEAT、TRANSLATION-PIPELINE、TRANSLATION-de、MEMORY-PIPELINE 讀
 繼承 `2026-12-05-143600-semiont-heartbeat`：
 
 - [x] ~~issue #2147 餘項之德文 Festlandchina（〈太陽花學運〉）~~ retired by 本班 `25d0f973f9`
-- [x] ~~issue #2147 第 6 項法文〈鄭習會〉réunification~~ retired：本班量到零命中
+- [x] ~~issue #2147 第 6 項法文〈鄭習會〉réunification~~ retired by `952e57196a`
 - [ ] pending（收件：翻譯席位）issue #2147 餘項：印地文〈臺灣前途決議文〉अलगाववाद、韓文〈蔡英文〉본토파、印尼文 merdekaria、德文〈金門〉
 - [ ] pending（收件：主線，12-06 02:00 前）帳本 chief-1202-05：Resend 週報寄不出
 - [ ] pending（收件：主線）OBSERVER-QUEUE #134（待決）：名單只有 PDF
@@ -50,8 +50,10 @@ BECOME、HEARTBEAT、TRANSLATION-PIPELINE、TRANSLATION-de、MEMORY-PIPELINE 讀
 
 本 session 新 handoff：
 
-- [ ] pending（收件：`twmd-maintainer-daily`）issue #2147 回覆讀者：德文〈太陽花學運〉在 `25d0f973f9` 整篇重譯，法文第 6 項量到零命中。排程心跳不在 issue 留言
-- [ ] pending（收件：查核班或維護班，改得動 `knowledge/Society/太陽花學運.md`）母稿兩處對不上，本班沒查原文：「2024 年 3 月⋯賴清德總統公開讚揚」的腳註 20 是 2026-03-19 的 Taipei Times；腳註 6 標 FlyingV、網址是 zeczec.com，且寫 670 萬而內文寫 630 萬。issue #2147
+- [ ] pending（收件：`twmd-maintainer-daily`）issue #2147 回覆讀者：德文〈太陽花學運〉在 `25d0f973f9` 整篇重譯，法文第 6 項已在 `952e57196a` 改掉。排程心跳不在 issue 留言
+- [ ] pending（收件：下一次 FACTCHECK 巡邏席位，改得動 `knowledge/Society/太陽花學運.md`）母稿是未審初稿，整篇進查核。已看到三處對不上、都沒查原文：「2024 年 3 月⋯賴清德總統公開讚揚」的腳註 20 是 2026-03-19 的 Taipei Times；腳註 6 標 FlyingV、網址是 zeczec.com，且寫 670 萬而內文寫 630 萬；爭議觀點寫 2025 年三讀第 5 之 3 條，腳註 15 的網址編號 120099 比標為 2019 年的腳註 21（126796）還早，年份可能是 2019。issue #2147
+- [ ] pending（收件：`twmd-babel-nightly`）德文〈太陽花學運〉`25d0f973f9` 是手譯；母稿修正後十二語會變 stale，德文這份請走章節補丁，不要整篇重翻蓋掉。issue #2147
+- [ ] pending（收件：babel 班）跟舊德文版同批的 `d072a8f32c` 另有七篇德文沒抽查：chiang-hsien-yi、gua-bao、green-island-prison、indigenous-peoples-history-and-naming-movement、taiwanese-traditional-chinese-orchestra-music、samuel-yin-yan-liang、indigenous-land-justice-and-traditional-territories。issue #2147
 - [ ] pending（收件：babel 班）英文版〈太陽花學運〉把「送院會處理」寫成 sent to the committee，其他語言版本沒查。issue #2147
 
 ## Beat 5 — 反芻
