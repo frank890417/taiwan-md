@@ -1,6 +1,6 @@
 ---
-title: 'Sunset Rollercoaster: من صورة خلفية في "فوتو بوث" إلى كوتشيلا — 14 عاماً من غناء غروب تايبيه بالإنجليزية بالكامل'
-description: 'في عام 2010، اختار طالب يبلغ 19 عاماً عشوائياً إعداداً مسبقاً باسم "Sunset Rollercoaster" في "فوتو بوث" على ماك بوك كصورة لصفحته على مايسبيس. بعد 14 عاماً، أصبحت هذه الفرقة أول فرقة تايوانية تُدعى إلى مهرجان كوتشيلا منذ أكثر من عشرين عاماً. بالإنجليزية بالكامل، وسيتي بوب استوائي، ومن دون الاعتماد على المنظومة الصناعية، حولوا صورة ظلية لعجلة موت التقطت عشوائياً إلى الطريقة الأكثر سماعاً لتايوان في العالم.'
+title: 'Sunset Rollercoaster: من صورة خلفية في Photo Booth إلى مهرجان كوتشيلا، 14 عاماً من الغناء بالإنجليزية عن غروب شمس تايبيه'
+description: 'في عام 2010 في تايبيه، اختار طالب يبلغ من العمر 19 عاماً عشوائياً خلفية "Sunset Rollercoaster" الافتراضية في برنامج Photo Booth على جهاز Mac لتكون صورة ملفه الشخصي على MySpace. تفككت الفرقة بعد إصدار ألبومها الأول في عام 2011، ثم أعيد تشكيلها في عام 2015 بعد خضوع المغني الرئيسي لعملية تصحيح نظر بسبب قصر نظر بلغ 1300 درجة، وحققت أغنية 〈My Jinji〉 أكثر من مئة مليون استماع على Spotify. بعد 14 عاماً، وصلت هذه الفرقة المستقلة التي لا تعتمد على النظام الصناعي وتغني بالإنجليزية عن تايبيه شبه الاستوائية إلى مهرجان كوتشيلا، لتصبح أول فرقة تايوانية تُدعى للمهرجان منذ أكثر من عشرين عاماً؛ كما رُشحت أغنية "AAA" بالتعاون مع الفرقة الكورية Hyukoh لتتسابق في جوائز Golden Melody Awards الـ 36 وحصدت ثلاث جوائز رئيسية.'
 date: 2026-05-23
 category: 'Music'
 tags:
@@ -8,7 +8,7 @@ tags:
     'فرقة مستقلة',
     'سيتي بوب',
     'جولة دولية',
-    'جوائز الأغنية الذهبية',
+    'جوائز جولدن ميلودي',
     'كوتشيلا',
     'هيوكوه',
     'تايبيه',
@@ -24,17 +24,21 @@ imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%90%BD%E6%97%A5%E9%A3%9E%E8%BD%A6%EF%BC%81_(1).jpg'
 readingTime: '12min'
 sporeLinks:
-  [
-    "{'id': 101, 'platform': 'threads', 'date': '2026-05-27', 'url': 'https://www.threads.com/@taiwandotmd/post/DY1oPxokz0L'}",
-    "{'id': 102, 'platform': 'x', 'date': '2026-05-27', 'url': 'https://x.com/taiwandotmd/status/2059577645722210476'}",
-  ]
+  - id: 101
+    platform: 'threads'
+    date: '2026-05-27'
+    url: 'https://www.threads.com/@taiwandotmd/post/DY1oPxokz0L'
+  - id: 102
+    platform: 'x'
+    date: '2026-05-27'
+    url: 'https://x.com/taiwandotmd/status/2059577645722210476'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-07-30T22:54:35+08:00'
+translatedAt: '2026-12-05T14:09:06.574128+00:00'
 ---
 
 # Sunset Rollercoaster: من صورة خلفية في "فوتو بوث" إلى كوتشيلا — 14 عاماً من غناء غروب تايبيه بالإنجليزية بالكامل
