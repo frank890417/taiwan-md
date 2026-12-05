@@ -1,10 +1,8 @@
 ---
 title: 'National Human Rights Museum: The Names Not Written on the Tearful Monument'
-description: "On International Human Rights Day in 1999, Lee Teng-hui personally unveiled the Tearful Monument on Green Island. Bo Yang wrote 28 characters that captured all mothers' long nights of weeping, yet did not write a single perpetrator's name. Six years of preparation, an unveiling in 2018, and a frozen budget in 2025. A museum built by the state itself to commemorate what the state itself had done. In the 39 years since martial law was lifted, not one perpetrator has faced judicial trial."
+description: 'On May 17, 2018, 88-year-old political victim Tsai Kun-lin said at an unveiling ceremony on Green Island that he hoped one day to know who killed his friends. This museum, built by the state to commemorate its own past actions, took 16 years of preparation and three presidential terms to establish. It oversees two White Terror memorial sites, Jingmei and Green Island, and has built a transitional justice database containing 9,915 records of those prosecuted. In the 39 years since martial law ended, not a single perpetrator has faced judicial trial. In January 2025, the Blue-White majority in the Legislative Yuan froze 30% of its operating budget; after 107 days, the full amount was unfrozen, marking the first such case among central government ministries.'
 date: 2026-05-26
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
     'History',
@@ -13,33 +11,35 @@ tags:
     'Jingmei',
     'Green Island',
     'Transitional Justice',
-    'Kaohsiung Incident',
+    'Formosa Incident',
     'Taiyuan Incident',
-    'Bo Yang',
+    'Bai Yang',
     'Tsai Kun-lin',
     'Martial Law',
     'Human Rights',
   ]
-readingTime: 16
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-26
 lastHumanReview: false
-featured: true
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'History/國家人權博物館.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:e16d4ee42050764a'
-sourceBodyHash: 'sha256:8de971f3c7942edf'
-translatedAt: '2026-06-16T16:59:03Z'
+readingTime: 16
+image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
+imageCredit: '總統府'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
 sporeLinks:
   - id: 93
     platform: 'threads'
     date: '2026-05-26'
     url: 'https://www.threads.com/@taiwandotmd/post/DYzG-R1k5Ze'
-image: '/article-images/history/nhrm-tsai-unveil-2018.webp'
-imageCredit: '總統府'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:05.17_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E5%AE%B6%E4%BA%BA%E6%AC%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%8F%AD%E7%89%8C%E5%84%80%E5%BC%8F%E3%80%8D_(27296236457).jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'History/國家人權博物館.md'
+sourceCommitSha: '2b6d78482c'
+sourceContentHash: 'sha256:e16d4ee42050764a'
+sourceBodyHash: 'sha256:8de971f3c7942edf'
+translatedAt: '2026-12-05T01:57:59.269845+00:00'
 ---
 
 # National Human Rights Museum: The Names Not Written on the Tearful Monument

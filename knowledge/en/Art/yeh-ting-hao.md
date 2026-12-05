@@ -1,24 +1,24 @@
 ---
-title: "Yeh Ting-Hao: The Audiovisual Artist Who Forced Accidents Out of 'Incorrect' Uses of Technology, Leaving Behind an Entire Ecosystem at 43"
-description: "Born in Taoyuan in 1981, trained in computer animation at Fu Jen Catholic University's Department of Applied Arts and in technological art at Taipei National University of the Arts, Yeh Ting-Hao was known to friends as PUTA. From helping found Lacking Sound Festival in 2007, forming the audiovisual duo HH with Yao Chung-Han in 2013, co-running TouchDesignerTW in 2017, and taking over Fluid Noise in 2018, he was always doing one thing: taking tools apart so more people could use them. He died prematurely on November 12, 2024, at the age of 43. What he left behind was not a list of personal works, but the entire ecosystem of Taiwanese audiovisual art."
+title: 'Yeh Ting-Hao: The Audio-Visual Artist Who Forced Accidents Through "Incorrect" Use of Technology, Leaving Behind an Entire Ecosystem at Age 43'
+description: 'Born in Taoyuan in 1981, he majored in Computer Animation at Fu Jen Catholic University and earned a Master''s from the Graduate Institute of Science and Technology in Art at Taipei University of the Arts; his friends call him PUTA. In 2007, he co-founded the Deaf Festival (Shi Sheng Ji) and took over as curator the following year; in 2013, he formed the audio-visual duo HH with Yao Chung-Han; in 2017, he released the Techno album "remotion" made using fluorescent lights, and that same year, he co-founded the Chinese TouchDesigner community with Chen Pin-Chen; in 2018, he took over Fluid Noise (Zao Liu), transforming it into a promotional platform for nurturing new generation creators. He passed away prematurely on November 12, 2024, at the age of 43, leaving behind not just a list of personal works, but the entire infrastructure of Taiwan''s audio-visual art scene.'
 date: 2026-05-22
 category: 'Art'
 tags:
   [
     'Sound Art',
-    'Audiovisual Art',
+    'Audio-Visual Art',
     'New Media Art',
     'Contemporary Art',
     'Yeh Ting-Hao',
     'PUTA',
     'Yeh Ting-Hao',
-    'Lacking Sound Festival',
+    'Deaf Festival',
     'HH',
     'Yao Chung-Han',
     'Fluid Noise',
     'Fluid Noise',
     'TouchDesignerTW',
-    'Technological Art',
+    'Media Art',
     'Audio-Visual',
   ]
 subcategory: '聲音與新媒體藝術'
@@ -35,10 +35,10 @@ imageSource: 'https://www.youtube.com/watch?v=_-L_wAYDmBs'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/葉廷皓.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'f968b88fb5'
 sourceContentHash: 'sha256:a5453a6f1dbec222'
 sourceBodyHash: 'sha256:8bfc60cfb32ca5a1'
-translatedAt: '2026-09-21T13:40:20.879981+00:00'
+translatedAt: '2026-12-05T02:20:23.420713+00:00'
 ---
 
 ## Yeh Ting-Hao: The Audiovisual Artist Who Forced Accidents Out of "Incorrect" Uses of Technology, Leaving Behind an Entire Ecosystem at 43

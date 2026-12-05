@@ -1,15 +1,15 @@
 ---
-title: 'National Housing and Housing Justice: The Cheap Homes Built by the Government, and Whose Asset Escalator They Ultimately Created'
-description: 'In 1985, Chenggong National Housing cost NT$67,000 per ping and still had no buyers; an old borough chief scraped together a NT$400,000 down payment and bought a unit. Forty years later, the same address is nearing NT$1 million per ping. National Housing was supposed to be a tool to help people afford homes, but it was never fitted with a gate to recapture appreciation. Public subsidy ultimately became private assets for early buyers. In 2026, Taoyuan put that gate back in, effectively admitting National Housing’s mistake.'
+title: "Public Housing and Housing Justice: Whose Asset Ladder is the Government's Affordable Housing Building?"
+description: "In 1985, a unit in Chenggong Public Housing was unsold at NT$67,000 per ping; forty years later, the average price for the same address approaches NT$1 million per ping. Legislation in 1975 led the government to build public housing for lower-income families, originally featuring a closed loop where transferees had to meet eligibility requirements. After an amendment removed these restrictions in 2002, it officially entered the free market, meaning all value appreciation fueled by public subsidies went entirely to early buyers. In 2015, regulations were abolished in favor of social housing that is for rent only; in May 2026, Taoyuan's Affordable Housing Act passed its third reading, reinstating the gatekeeping mechanism that prevents resale prices from exceeding the original purchase price, while the Ministry of the Interior maintains that it should return to a rent-only model."
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'National Housing',
-    'housing justice',
-    'housing policy',
-    'generational justice',
-    'affordable housing',
+    'Public Housing',
+    'Housing Justice',
+    'Housing Policy',
+    'Generational Justice',
+    'Affordable Housing',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-18T22:18:56.400342+00:00'
+translatedAt: '2026-12-05T02:04:13.270517+00:00'
 ---
 
 # National Housing and Housing Justice: Whose Asset Ladder Did the Government's Affordable Housing Build?
