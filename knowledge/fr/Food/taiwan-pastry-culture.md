@@ -1,19 +1,19 @@
 ---
-title: 'La culture de la pâtisserie taïwanaise'
-description: "Des gâteaux Fengyan de Lukang (1877) aux pains à la crème de jaune d'œuf de Chen Yao-xun vendus en 30 secondes : 150 ans d'histoire de la pâtisserie à Taïwan."
+title: 'Culture des gâteaux et pâtisseries de Taïwan'
+description: "En 1877, la boutique Yuzhenzhai de Lukang a ouvert sous l'ère Guangxu de la dynastie Qing ; la recette du gâteau aux yeux de phénix se transmet depuis cinq générations, soit 148 ans. Du maître A-Ming de Shengang qui a amélioré le gâteau au malt pour en faire le gâteau du soleil, au grand gâteau à l'ananas de Yifutang sous l'époque japonaise qui a été réduit en petits cubes, jusqu'à l'invention du gâteau au jaune d'œuf par Baolei de Fengyuan, et l'utilisation d'ananas locaux par SunnyHills qui a entraîné 270 hectares de culture contractuelle. L'art des mille-feuilles « huile enveloppant huile » soutient la vente quotidienne de 400 000 gâteaux à cœur coulant, les gâteaux Han Gelato, ainsi que les gâteaux au jaune d'œuf de terre rouge du champion mondial du pain qui se vendent en moins de 30 secondes. En 150 ans, d'innombrables visages se sont succédé, mais les couches de garniture sont restées globalement inchangées."
 date: 2026-05-03
 category: 'Food'
 tags:
   [
-    'pâtisserie',
-    'pâtisserie traditionnelle',
-    "gâteau à l'ananas",
-    "gâteau au jaune d'œuf",
-    'gâteau de soleil',
-    'fête de la mi-automne',
-    'cadeau souvenir',
-    'pâte feuilletée',
-    'culture culinaire',
+    'Gâteaux et pâtisseries',
+    'Gâteaux Han',
+    "Gâteaux à l'ananas",
+    "Gâteaux au jaune d'œuf",
+    'Gâteaux du soleil',
+    'Fête de la mi-automne',
+    'Cadeaux souvenirs',
+    "Pâte feuilletée à l'huile",
+    'Culture culinaire',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣糕餅文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:da156bdcc66f3839'
 sourceBodyHash: 'sha256:0ccf3caa8312faf1'
-translatedAt: '2026-10-10T23:27:01+08:00'
+translatedAt: '2026-12-05T04:58:14.961742+00:00'
 ---
 
 # La culture de la pâtisserie taïwanaise

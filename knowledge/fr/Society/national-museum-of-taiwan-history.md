@@ -1,12 +1,12 @@
 ---
-title: 'Musée national de l’histoire de Taïwan : la huitième section s’intitule « Vous aussi, vous écrivez l’histoire »'
-description: 'Ouvert en 2011, le Musée national de l’histoire de Taïwan possède une huitième section d’exposition permanente intitulée « Vous aussi, vous écrivez l’histoire ». Institution nationale de troisième niveau, il rend publiques 140 000 pièces de collection sous la Licence gouvernementale d’ouverture des données, version 1.0 ; son directeur Chang Lung-chih présente publiquement le musée comme un espace d’« écriture et de création collectives par toute la population ». Quand ce musée national rencontre, à l’ère de l’IA, une base de connaissances open source portée par une communauté, la mémoire collective prend une seconde forme curatoriale.'
+title: "Musée national d'histoire de Taïwan : la huitième zone s'intitule « Vous aussi, vous écrivez l'histoire »"
+description: "Le Musée national d'histoire de Taïwan, dont la création fut ordonnée par Lee Teng-hui et Lien Chan en 1992 et qui n'a ouvert ses portes que le 29 octobre 2011, est situé dans le district d'Annan à Tainan. Il concrétise sous forme d'espace d'exposition la perspective historique de l'île de Taïwan proposée par Cao Yong-he en 1990. Les huit zones des expositions permanentes mènent des peuples austronésiens arrivant sur les côtes jusqu'à la huitième zone, « Vous aussi, vous écrivez l'histoire ». Les 140 000 pièces de la collection sont publiées sous la « Licence de données ouvertes du gouvernement version 1.0 », autorisant l'usage commercial et les œuvres dérivées. Le directeur Chang Lung-chih positionne d'ailleurs le musée comme une « plateforme d'action pour la co-rédaction et la co-création par tous les citoyens »."
 date: 2026-05-11
 category: 'Society'
 tags:
   [
     'musée',
-    'historiographie de l’île de Taïwan',
+    "perspective historique de l'île de Taïwan",
     'données ouvertes',
     'mémoire collective',
     'Chang Lung-chih',
@@ -22,10 +22,10 @@ imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg'
 relatedDiary: ['2026-05-11-161037-kind-mirzakhani']
 translatedFrom: 'Society/國立臺灣歷史博物館.md'
-sourceCommitSha: '2187c1c9c'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:8427b2bc64bf300b'
 sourceBodyHash: 'sha256:d6d35035b4737919'
-translatedAt: '2026-09-18T11:08:51.317690+00:00'
+translatedAt: '2026-12-05T03:53:01.458503+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le 29 octobre 2011, après treize années de préparation, le Musée national de l’histoire de Taïwan a ouvert ses portes dans le district d’Annan, à Tainan. Il a donné une forme bâtie à l’« historiographie de l’île de Taïwan » proposée par Ts’ao Yung-ho en 1990 : l’exposition permanente « Cette terre, ces peuples — l’histoire de Taïwan » comprend huit grandes sections, depuis l’arrivée des peuples austronésiens jusqu’à la section contemporaine « Vous aussi, vous écrivez l’histoire ». Le musée rend publiques 140 000 pièces de collection sous la Licence gouvernementale d’ouverture des données, version 1.0 (équivalente à CC BY 4.0). Après son élévation en 2021 au rang d’institution de troisième niveau, son directeur Chang Lung-chih l’a défini comme une « plateforme d’action pour l’écriture et la création collectives par toute la population »[^13]. Quand ce musée national rencontre, à l’ère de l’IA, une base de connaissances open source portée par une communauté, la mémoire collective prend une seconde forme curatoriale.

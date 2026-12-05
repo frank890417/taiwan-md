@@ -1,6 +1,6 @@
 ---
-title: "Blue Pigeon : Transposer la distance de Grey's Anatomy devant l'objectif"
-description: "Médecin pédiatre diplômé de la faculté de médecine de l'Université nationale de Taiwan, il est actuellement médecin titulaire à la branche de Beigang d'Apple Tree. Depuis 2017, il gère « Le monde médical de Blue Pigeon », passant des connaissances théoriques à l'analyse de séries médicales et aux commentaires d'actualité ; pendant la pandémie, ses vidéos explicatives sur les vaccins ont intégré le débat public. Fidèle à sa philosophie d'« expliquer la médecine d'une manière compréhensible pour le public », il utilise YouTube pour l'analyse de films et séries, les podcasts pour l'actualité médicale, et Square (Fanggez) pour ses articles de fond. Il publie également des livres et anime des conférences, maintenant une ligne de conduite juste entre professionnalisme, divertissement et collaborations commerciales."
+title: "Blue Pigeon : apporter la distance de la blouse blanche devant l'objectif"
+description: "Pédiatre diplômé de la faculté de médecine de l'Université nationale de Taiwan et actuellement médecin titulaire à la succursale de Beigang d'Apple Tree, il gère « Le monde médical de Blue Pigeon » depuis 2017. Il est passé des vidéos de connaissances théoriques à l'analyse de séries médicales et aux commentaires d'actualité. Pendant la pandémie, ses explications sur les vaccins l'ont propulsé dans le débat public. Fidèle à sa philosophie « expliquer la médecine d'une manière compréhensible pour le public », il utilise YouTube pour l'analyse de films et séries, les podcasts pour discuter des actualités médicales, et la plateforme Fabgram pour ses articles de fond. Il publie également des livres et anime des conférences, maintenant une ligne de conduite juste entre professionnalisme, divertissement et collaborations commerciales."
 date: 2026-08-16
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T03:37:46.174989+00:00'
+translatedAt: '2026-12-05T04:34:01.897413+00:00'
 ---
 
 > **Aperçu en 30 secondes :**
