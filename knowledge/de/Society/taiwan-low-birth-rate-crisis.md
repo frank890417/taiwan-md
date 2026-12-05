@@ -1,14 +1,14 @@
 ---
-title: 'Der letzte Gesang der Insel: Auch das Drachenjahr kann die 0,695 nicht retten'
-description: '2024 ist das Jahr des Drachen, Taiwaner sollten eigentlich eilig Kinder bekommen, um Glück zu bringen, doch in diesem Jahr wurden 715 Babys weniger geboren als im Vorjahr – zum ersten Mal in 48 Jahren versagt die Magie des Drachenjahres. Die Geburtenrate stürzt im Folgejahr auf 0,695. Doch der wahre Schlüssel war nie, dass Taiwaner keine Kinder bekommen (nach der Heirat bekommen über 70 % zwei oder mehr Kinder), sondern dass sie nicht heiraten; die Regierung gibt seit zehn Jahren Geld für „nicht wagen, Kinder zu bekommen“, und kein Land der Welt hat je die Geburtenrate zurückgekauft.'
+title: 'Der letzte Gesang der Insel: 0,695, das selbst das Drachenjahr nicht retten konnte'
+description: '2024 ist das Jahr des Drachen, die Taiwaner sollten eigentlich eilig Kinder bekommen, um Glück zu bringen, doch in diesem Jahr gab es 715 Babys weniger als im Vorjahr, zum ersten Mal in 48 Jahren versagte die Magie des Drachenjahres; im darauffolgenden Jahr stürzte die Gesamtfruchtbarkeitsrate auf 0,695 ab. Die Regierung gab in zehn Jahren fast NT$ 500 Milliarden aus, um Geburten zu fördern, doch der Schlüssel war nie, dass Taiwaner keine Kinder bekommen – über 70 Prozent der verheirateten Paare haben zwei oder mehr Kinder –, der eigentliche Einbruch liegt in der Nicht-Ehe; das Geld ging an verheiratete Familien, die Lücke aber besteht bei denen, die nicht heiraten, und kein Land der Welt hat je die Geburtenrate zurückgekauft.'
 date: 2026-03-24
 category: 'Society'
 tags:
   [
     'Geburtenrückgang',
     'Bevölkerung',
-    'Geburtenrate',
-    'Nicht-Heirat',
+    'Fruchtbarkeitsrate',
+    'Nicht-Ehe',
     'Alterung',
     'Bevölkerungspolitik',
     'Generation',
@@ -27,10 +27,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣少子化危機.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:e3e940750907c36e'
 sourceBodyHash: 'sha256:07db7c5fe478ed74'
-translatedAt: '2026-11-19T03:18:23.397784+00:00'
+translatedAt: '2026-12-05T08:49:23.402276+00:00'
 ---
 
 # Der letzte Gesang der Insel: Selbst das Drachenjahr rettet die 0,695 nicht

@@ -1,27 +1,27 @@
 ---
-title: 'Mengkou: Das lebhafteste Viertel unter der Qing-Dynastie in Taipeh, heute das Viertel mit dem höchsten durchschnittlichen Alter in Taipeh'
-description: "Der Longshan Tempel in Mengkou wurde 1738 von Gemeinschaftsbeteiligungen der drei Städte Quanzhou errichtet und wird 2026 288 Jahre alt, was 137 Jahre früher ist als das Taipeh-Amt der Qing-Dynastie. Die Prügelei in Dingxiangkou im Jahr 1853 drängte die Leute von Xing'an nach Dadaicheng, was den Grundstein für die Spaltung Nord-Taipehs für zwei Jahrhunderte legte. Nach der japanischen Kolonialherrschaft wurde der Name in Wanhua geändert, 1990 als Bezirk etabliert, und 2010 drehte Chen Lijiang den Film „Mengkou“. Der Alterungsindex liegt nun bei 320,78 % und ist der höchste in der gesamten Stadt. Diese eine der ältesten Straßen in Taipeh, wo noch um 6 Uhr morgens das erste Räucherstäbchen im Tempelplatz brennt."
+title: 'Mengjia: der belebteste Ort Taipehs zur Qing-Zeit, heute der Bezirk mit dem höchsten Durchschnittsalter in Taipeh'
+description: "Mengjia ist die Lautübertragung des Ketagalan-Worts für „Einbaumkanu“. 1738 errichteten Einwanderer aus den drei Bezirken von Quanzhou gemeinsam den Longshan-Tempel, 137 Jahre bevor die Qing-Regierung die Präfektur Taipeh einrichtete. 1853 führte die Fehde zwischen den oberen und unteren Vorstädten zu einer Schlacht, die die besiegten Einwanderer aus Tong'an nach Dadaocheng drängte und eine zweihundertjährige Spaltung Nordtaiwans begründete. Während der japanischen Kolonialzeit wurde der Ort 1920 in Wanhua umbenannt, 1990 wurde der Bezirk Wanhua eingerichtet. 2010 drehte Doze Niu den Film „Monga“. Heute weist der Alterungsindex mit 320,78 % den höchsten Wert der gesamten Stadt auf, doch um sechs Uhr morgens brennt der erste Räucherstab auf dem Tempelvorplatz noch immer – diese älteste Straße Taipehs besteht seit 288 Jahren."
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
-    'Mengkou',
+    'Mengjia',
     'Wanhua',
-    'Taipeh-Stadt',
-    'Historische Viertel',
-    'Longshan Tempel',
+    'Taipeh',
+    'historisches Stadtviertel',
+    'Longshan-Tempel',
     'Bopiliao',
-    'Prügelei in Dingxiangkou',
-    'Gedagalan',
-    'Chen Lijiang',
-    'Ein Amt, zwei Städte, drei Mengkou',
-    'Qing-Dynastie',
-    'Grenzen der japanischen Stadtkonzepte',
-    'Qingshui Zushi Tempel',
-    'Qingshan Tempel',
-    'Huaxi Straße',
-    'Qingcao Gasse',
-    'Reihe historischer Viertel',
+    'Konflikt zwischen oberen und unteren Vorstädten',
+    'Ketagalan-Volk',
+    'Chen-Lai-Chang-Kultivierungsnummer',
+    'Eine Präfektur, zwei Lu, drei Mengjia',
+    'Qing-Zeit',
+    'Stadtplanungsreform der japanischen Kolonialzeit',
+    'Qingshui-Zushi-Tempel',
+    'Qingshan-Palast',
+    'Huaxi-Straße',
+    'Qingcao-Gasse',
+    'Serie historischer Stadtviertel',
   ]
 subcategory: '歷史街區 / 台北市萬華區'
 author: 'Taiwan.md Contributors'
@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:2be6a02448305e7a'
 sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-09-25T06:36:51.724612+00:00'
+translatedAt: '2026-12-05T09:13:26.012798+00:00'
 ---
 
 # Manka: Das lebhafteste Viertel unter der Qing-Dynastie, heute das Viertel mit dem höchsten Durchschnittsalter in Taipeh

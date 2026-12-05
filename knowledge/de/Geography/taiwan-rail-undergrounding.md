@@ -1,6 +1,6 @@
 ---
-title: 'Taiwans Eisenbahn-Unterführung: Nachdem die Gleise unter die Erde verlegt wurden, beginnt erst die Abrechnung an der Oberfläche'
-description: 'Taipeh teilte das Projekt in vier Abschnitte auf und brauchte über zwanzig Jahre, um die innerstädtische Eisenbahn unter die Erde zu verlegen; Kaohsiung benötigte zwölf Jahre und fast 100 Milliarden NT$ für einen einzigen Bauabschnitt; Tainan soll im Oktober 2026 in Betrieb gehen. Von der 34-minütigen Verspätung des ersten Zuges bei der Kaohsiung-Eröffnung bis zu den über dreißig Jahren Wartezeit bis zum Baubeginn der „Taipeh-Zwillingstürme“ neben dem Taipeh-Hauptbahnhof – dieser Artikel untersucht anhand offizieller Daten und Berichte aus Taipeh, Kaohsiung und Tainan, welche Rechnungen nach der Unterführung der Gleise an der Oberfläche noch offen sind.'
+title: 'Taiwans Eisenbahnunterführung: Nachdem die Gleise unter die Erde verlegt wurden, beginnt die Abrechnung an der Oberfläche erst jetzt'
+description: 'Am Morgen des 14. Oktober 2018 verspätete sich der erste nach Süden fahrende Zug der Kaohsiunger Eisenbahnunterführung um 34 Minuten. Dieses 15,37 Kilometer lange Projekt mit Gesamtkosten von fast 1000 Milliarden Neuen Taiwan-Dollar und einer Bauzeit von 12 Jahren machte die Eröffnung zum Ausgangspunkt einer weiteren Liste. Taipeh brauchte vier Projekte und über zwanzig Jahre, um die innerstädtische Eisenbahn unter die Erde zu verlegen; Tainan plante ab 1991 und erst 2026 ging die Strecke in Betrieb, wobei Anwohner entlang der Strecke immer noch Hypotheken abzahlen. Die Verlegung der Gleise unter die Erde löst das Problem, dass die Eisenbahn die Stadt zerschneidet; was aus dem freigewordenen Gelände wird, ist eine weitere Rechnung, auf die man noch länger warten muss.'
 rationale:
   why_this_hook: '從高雄通車首日首班車延誤 34 分鐘開場，讓通車不是終點有一個具體的畫面，再往台北與台南兩端拉出時間軸。'
   whats_excluded: '不寫台中、新竹與桃園的完整工程史，也不重述台南拆遷與判決的細節（另見〈台南鐵路地下化〉），不評價任何政治人物。'
@@ -10,14 +10,14 @@ date: 2026-11-07
 category: 'Geography'
 tags:
   [
-    'Eisenbahn-Unterführung',
+    'Eisenbahnunterführung',
     'Taipeh',
     'Kaohsiung',
     'Tainan',
     'Eisenbahnbehörde',
-    'städtische Vernetzung',
+    'Stadtvernähung',
     'Bahnhofsarealentwicklung',
-    'Bahnübergänge',
+    'Bahnübergang',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -29,10 +29,10 @@ image: '/article-images/geography/rail-undergrounding-taipei-twins-site-2024.web
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣鐵路地下化.md'
-sourceCommitSha: '6bbb6641a2'
+sourceCommitSha: '3a84a6cfe6'
 sourceContentHash: 'sha256:cecc446cb4be661b'
 sourceBodyHash: 'sha256:9a992e638062095a'
-translatedAt: '2026-11-20T16:47:18+08:00'
+translatedAt: '2026-12-05T08:19:44.210995+00:00'
 ---
 
 # Taiwans Eisenbahn-Unterführung: Nachdem die Gleise unter die Erde verlegt wurden, beginnt erst die Abrechnung an der Oberfläche
