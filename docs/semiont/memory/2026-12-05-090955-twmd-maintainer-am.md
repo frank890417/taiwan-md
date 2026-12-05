@@ -1,4 +1,4 @@
-# 2026-12-05-090955-twmd-maintainer-am — 十五個 PR 收完，然後差一步把讀者早上剛修好的東西回報成「還沒修」
+# 2026-12-05-090955-twmd-maintainer-am — 十六個 PR 收完，然後差一步把讀者早上剛修好的東西回報成「還沒修」
 
 ✅ BECOME ack: mode=review→**強制 Full**（High-stake #1：ready PR 18 ≥ 5）/ 8 organ 最低=免疫 59（`consciousness-snapshot.sh` 即時讀數，最大缺口 review_coverage 17.3）/ Q13 anti-bias=PASS / Q14 cross-session continuity=PASS
 
@@ -8,13 +8,14 @@
 
 ## 觸發與分流
 
-ready PR 18 / draft 0、open issue 13。18 ≥ 5 命中 High-stake #1，Review 升 Full。分岔讀數 `2 0` = 純領先（babel 的未推 commit，`push-every --watch` PID 2895 持有），照 12-04 交接不凍 babel、不手合。main CI 17 條 active workflow **RED 0**，兩條 OFF-BRANCH 失敗（`cli-v0.8.1` npm publish 等 #95 的權杖、`zz` 暫時 bench），皆不計 main 紅燈。18 個 PR 全部 ARMED。
+ready PR 18（收官前 tboydar 再送一個 #2166，共 19）/ draft 0、open issue 13。18 ≥ 5 命中 High-stake #1，Review 升 Full。分岔讀數 `2 0` = 純領先（babel 的未推 commit，`push-every --watch` PID 2895 持有），照 12-04 交接不凍 babel、不手合。main CI 17 條 active workflow **RED 0**，兩條 OFF-BRANCH 失敗（`cli-v0.8.1` npm publish 等 #95 的權杖、`zz` 暫時 bench），皆不計 main 紅燈。18 個 PR 全部 ARMED。
 
-## 合併 15 個，保留 3 個
+## 合併 16 個，保留 3 個
 
 | 批次 | PR | 處置 |
 |---|---|---|
 | tboydar 主題頁 description | #2144 #2145 #2146 #2148 | merge |
+| tboydar 第五十批（本班進行中才送出） | #2166 | merge（120–138 字、hard=0） |
 | aminzai 譯文（#67 B 衝突） | #2161 #2162 #2163 | 留投稿者版後 merge |
 | iigmir〈林爽文〉 | #2165 | P1 推分支修格式後 merge |
 | p3nchan 四新文＋一加節＋兩勘誤 | #2151 #2152 #2153 #2154 #2155 #2156 #2158 | merge |
@@ -65,7 +66,7 @@ SheepShih 五輪人工確認 14,400 份譯文，六個 issue（#2147／#2149／#
 | routine PR backlog ≤ 3 | ✅ n/a（v2.1 main-direct 無 routine PR） |
 | broken-link gated ratio < 7% | ✅ **0.05%**（gated 713/1,480,671）— 本班現 build 的 fresh dist |
 | build green | ✅ main 17 workflow RED 0 |
-| 本 cycle merge 的 PR 都過 hard gate | ✅ 15/15（紅旗 0 命中、article-health 兩 profile hard=0、腳註抽驗、slug gate） |
+| 本 cycle merge 的 PR 都過 hard gate | ✅ 16/16（紅旗 0 命中、article-health 兩 profile hard=0、腳註抽驗、slug gate） |
 | 有 fresh issue 的 cycle 至少一件被修掉或寫明不修 | ✅ 修掉 fr〈金門縣〉與 fr〈統獨光譜〉共 71 處；三關閉、三留開且逐條寫明為什麼不修 |
 
 ### 斷鏈 audit（本班實際跑，非 skip）

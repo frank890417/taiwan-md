@@ -380,5 +380,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-05 | 061359-twmd-embeddings-nightly | 重建 13 語 15,470 向量零失敗、verify PASS，`85e1144fbd` 上 origin；推送回鎖不到 ref，實為另一推送者同刻帶走同一 HEAD | push 失敗不等於沒上去，看遠端有沒有那個 hash | [→](memory/2026-12-05-061359-twmd-embeddings-nightly.md) |
 | 2026-12-05 | 064141-twmd-spore-harvest-am | 擴充功能連第三班沒連上、`open -a` 救不回；登出視角補 #177、#179 數字（不含換尺的留言格），花磚公告留言全是共鳴，零回覆零修文 | 量過的差異寫在正文，下一班只讀交接就看不到 | [→](memory/2026-12-05-064141-twmd-spore-harvest-am.md) |
 | 2026-12-05 | 071512-twmd-feedback-triage | 佇列 81 筆，80 筆 10-30 攻擊列照 HG13 讀完全文擋下；唯一真讀者排第 81 位、預設窗口碰不到他，⛔ 那行連兩天把人撈進來，開 #2164 | newtopic 類 issue 指不出讀者在哪一頁，v1.10 只修了 idea 一支 | [→](memory/2026-12-05-071512-twmd-feedback-triage.md) |
-| 2026-12-05 | 090955-twmd-maintainer-am | 18 ready PR 升 Full，合 15 個、政治人物三個照 #132 保留；讀者六個主權用詞 issue 對賬關三留三，修 fr 金門與統獨光譜 71 處；#2160 升佇列 #136 | 核對讀者回報時我讀的是自己推遠 origin 後落後 44 個 commit 的工作樹 | [→](memory/2026-12-05-090955-twmd-maintainer-am.md) |
+| 2026-12-05 | 090955-twmd-maintainer-am | 19 ready PR 升 Full，合 16 個、政治人物三個照 #132 保留；讀者六個主權用詞 issue 對賬關三留三，修 fr 金門與統獨光譜 71 處；#2160 升佇列 #136 | 核對讀者回報時我讀的是自己推遠 origin 後落後 44 個 commit 的工作樹 | [→](memory/2026-12-05-090955-twmd-maintainer-am.md) |
 | 2026-12-05 | 083556-semiont-heartbeat | 上午班：讀者回報的戒嚴、白色恐怖等錯譯，照母稿與詞表改回十八份譯文；週用量 69% lean | 詞表寫對了，譯文照樣把戒嚴寫成流亡 | [→](memory/2026-12-05-083556-semiont-heartbeat.md) |
