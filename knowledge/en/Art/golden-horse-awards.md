@@ -1,13 +1,13 @@
 ---
-title: 'Golden Horse Awards: From Only Accepting Mandarin Films to No Nationality Restrictions, Domestic Films Often Lose Yet the Door Stays Open'
-description: 'In 1963, Hong Kong actress Ling Bo, who cross-dressed as Liang Shanbo, came to Taipei to receive an award. The jury couldn''t decide whether to give her Best Actor or Best Actress, so they created a special award. This award, which in 1962 only accepted Mandarin-language films and required "cooperation with national policy," later relaxed eligibility rules edition by edition, included Mainland Chinese films in 1996, and from 2007 onward allowed films not primarily in Chinese to enter. As a result, Taiwanese films often lose Best Feature Film on their home turf, but the door was never closed again. At the 63rd edition in 2026, the award went to a Hong Kong film.'
+title: 'Golden Horse Awards: From Mandarin-only Films to Nationality-neutral, Keeping the Doors Open Even When Local Films Lose'
+description: 'In 1963, Hong Kong actress Ling Bo, famous for her cross-dressing role in Liang Shanbo, came to Taipei to receive an award. The judges couldn''t decide between Best Actor and Best Actress, so they created a special award instead. This award, which in 1962 only accepted Mandarin films to "align with national policy," has gradually loosened its eligibility criteria year after year: Mainland Chinese films were included in 1996, and since 2007, films not primarily in Chinese can also be nominated. Consequently, Taiwanese films often lose Best Feature Film at their own home awards, yet the doors have never been closed again; for the 63rd edition in 2026, Best Feature Film was awarded to the Hong Kong film "The Good, the Bad, and the Ugly".'
 date: 2026-11-02
 category: 'Art'
 tags:
   [
     'Golden Horse Awards',
-    'Film',
-    'Chinese-language Film',
+    'Movies',
+    'Chinese-language Cinema',
     'Taiwanese Film',
     'Hong Kong Film',
     'Awards Ceremony',
@@ -32,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬獎.md'
-sourceCommitSha: 'bddc2c98a0'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:c319037b014f6d92'
 sourceBodyHash: 'sha256:e70331ca189709d8'
-translatedAt: '2026-12-04T11:51:10.130987+00:00'
+translatedAt: '2026-12-05T10:59:50.679543+00:00'
 ---
 
 # Golden Horse Awards: From Mandarin-only to nationality-blind, Taiwan films often lose at home but the gates stay open

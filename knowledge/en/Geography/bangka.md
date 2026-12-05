@@ -1,45 +1,47 @@
 ---
-title: 'Bangka: Qing-Era Taipei’s Busiest Place, Now the District with Taipei’s Oldest Average Age'
-description: 'Bangka Longshan Temple was jointly built in 1738 by migrants from the three Quanzhou counties; by 2026 it is 288 years old, 137 years older than the Qing court’s Taipei Prefecture. The 1853 Ding-Xia Jiao Conflict pushed the Tong’an people into Dadaocheng, planting the divergence that would shape northern Taiwan for two centuries. Renamed Wanhua under Japanese rule, made a district in 1990, and turned into the setting of Doze Niu’s 2010 film Monga, it now has an aging index of 320.78%, the highest in the city. On Taipei’s earliest street, the first incense stick in the temple forecourt is still burning at six in the morning.'
+title: 'Mengjia: The Most Bustling Place in Qing-era Taipei, Now the District with the Oldest Average Age in Taipei'
+description: 'Mengjia is a transliteration of the Ketagalan word for "canoe." In 1738, settlers from Quanzhou''s three counties jointly funded the construction of Longshan Temple, 137 years before the Qing court established Taipei Prefecture. In 1853, the Ding-Xia Jiao armed clash drove the defeated Tong''an people toward Dadaocheng, sowing the seeds of a two-century divergence in northern Taiwan. Under Japanese rule, it was renamed Wanhua in 1920; Wanhua District was established in 1990. In 2010, Doze Niu filmed "Monga" here. Today, its aging index of 320.78% is the highest in the city, yet at 6 AM the first incense stick on the temple forecourt still burns — this, Taipei''s earliest street, has endured for 288 years.'
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市萬華區'
 tags:
   [
-    'Bangka',
+    'Mengjia',
     'Wanhua',
     'Taipei City',
     'Historic District',
     'Longshan Temple',
     'Bopiliao',
-    'Ding-Xia Jiao Conflict',
+    'Ding-Xia Jiao Feud',
     'Ketagalan People',
-    'Chen Lai Zhang Land Reclamation Enterprise',
-    'First Tainan, Second Lukang, Third Bangka',
+    'Chen-Lai Zhang Reclamation Claim',
+    'One Prefecture, Two Deer, Three Mengjia',
     'Qing Rule Period',
-    'Japanese-Era Urban Improvement',
+    'Japanese-era Land Readjustment',
     'Qingshui Zushi Temple',
     'Qingshan Temple',
     'Huaxi Street',
-    'Herb Alley',
-    'Historic Districts Series',
+    'Qingcao Alley',
+    'Historic District Series',
   ]
-readingTime: 22
+subcategory: '歷史街區 / 台北市萬華區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-06-16T17:03:25Z'
+readingTime: 22
+researchReport: 'reports/research/2026-05/wanhua.md'
+series: '歷史街區系列（台北 batch 1）'
 image: '/article-images/geography/wanhua-longshan-temple-2016.webp'
 imageCredit: 'Bernard Gagnon'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/艋舺.md'
+sourceCommitSha: '8be271e4eb'
+sourceContentHash: 'sha256:2be6a02448305e7a'
+sourceBodyHash: 'sha256:da886e84510f3d63'
+translatedAt: '2026-12-05T10:14:26.510116+00:00'
 ---
 
 # Bangka: Qing-Era Taipei’s Busiest Place, Now the District with Taipei’s Oldest Average Age
@@ -269,7 +271,7 @@ This article uses five CC BY-SA licensed Wikimedia Commons images, all cached in
 
 [^8]: [Wanhua District — Wikipedia (administrative history)](https://zh.wikipedia.org/zh-tw/%E8%90%AC%E8%8F%AF%E5%8D%80) — Official record that “in 1990, Longshan and Shuangyuan districts (except Xia’an Village), together with parts of Guting and Chengzhong districts, were merged to establish Wanhua District”; in 1920, the ninth year of Taishō, the “urban improvement,” Taipei Prefecture, and Taipei City were established at the same time, and Bangka was officially renamed “Wanhua.”
 
-[^9]: [Chen Lai Zhang — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) + [The reclamation permit of the Chen Lai Zhang enterprise — National Museum of Taiwan History](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — In 1709, the 48th year of Kangxi, Chen Fengchun, Lai Yonghe, Chen Tianzhang, Chen Xianbo, and Dai Tianshu formed a joint-share enterprise named “Chen Lai Zhang” and applied to Zhuluo County to reclaim Dajiala. The permit’s territory covered most of the Taipei Basin, from today’s southern Wanhua to Yuanshan and from Bali to Xinzhuang.
+[^9]: [Chen Lai Zhang — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%B3%B4%E7%AB%A0) — + [The reclamation permit of the Chen Lai Zhang enterprise — National Museum of Taiwan History](https://the.nmth.gov.tw/nmth/zh-TW/Item/Detail/7b8f7e3b-5145-48af-a26e-926aef97261e) — In 1709, the 48th year of Kangxi, Chen Fengchun, Lai Yonghe, Chen Tianzhang, Chen Xianbo, and Dai Tianshu formed a joint-share enterprise named “Chen Lai Zhang” and applied to Zhuluo County to reclaim Dajiala. The permit’s territory covered most of the Taipei Basin, from today’s southern Wanhua to Yuanshan and from Bali to Xinzhuang
 
 [^10]: [Bopiliao — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE) — Research on four theories for the Bopiliao place name, including peeling fir bark, peeling animal hides, Fupiliao, and phonetic transformation from Beipiliao; “in the 28th year of Qianlong (1763), the name ‘Beipiliao Street’ already appeared in Bangka land deeds”; block boundaries “Laosong Elementary School to the north, Kunming Street to the east, Guangzhou Street to the south, and Kangding Road to the west”; records that the western side’s restoration was completed and formally opened on June 19, 2009.
 
@@ -295,7 +297,7 @@ This article uses five CC BY-SA licensed Wikimedia Commons images, all cached in
 
 [^21]: [Bangka Longshan Temple official website — Historic-site grading history](https://www.lungshan.org.tw/tw/) — Official temple text: “In the 74th year of the Republic, the Ministry of the Interior announced Bangka Longshan Temple as a Grade II historic site,” the 74th year of the Republic being August 19, 1985.
 
-[^22]: [Ministry of Culture — press release on Bangka Longshan Temple’s upgrade to national monument](https://www.moc.gov.tw/information_250_94779.html) + [National Cultural Heritage Database — Bangka Longshan Temple](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — On November 12, 2018, the Ministry of Culture announced that Bangka Longshan Temple and Dalongdong Bao’an Temple were upgraded to national monuments, correcting the omission of six direct-controlled-municipality-designated historic sites that were not upgraded at the same time after the 1997 amendment to the Cultural Heritage Preservation Act.
+[^22]: [Ministry of Culture — press release on Bangka Longshan Temple’s upgrade to national monument](https://www.moc.gov.tw/information_250_94779.html) — + [National Cultural Heritage Database — Bangka Longshan Temple](https://nchdb.boch.gov.tw/assets/overview/monument/20181206000001) — On November 12, 2018, the Ministry of Culture announced that Bangka Longshan Temple and Dalongdong Bao’an Temple were upgraded to national monuments, correcting the omission of six direct-controlled-municipality-designated historic sites that were not upgraded at the same time after the 1997 amendment to the Cultural Heritage Preservation Act
 
 [^23]: [Defending the Right to Survival to the Death: The Abolition of Licensed Prostitution in Taipei City (1997.09-1999.03) — National Museum of Taiwan History, Women in Taiwan](https://women.nmth.gov.tw/?p=2151) — Official historical records that in September 1997, then Taipei mayor Chen Shui-bian announced the abolition of licensed prostitution; on July 30, Taipei City Council passed the abolition of the _Taipei City Regulations for the Management of Prostitutes_; on March 27, 1999, licensed prostitution briefly resumed for two years; and in 1972 licensed prostitution was concentrated in Wanhua’s Baodou neighborhood, the Huaxi Street area.
 

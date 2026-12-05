@@ -1,23 +1,23 @@
 ---
-title: "Taiwan's Climate Crisis and Net-Zero Transition: The Choice of Physical Limits Began When the NMMC Referendum Failed"
-description: "The August 23, 2025, referendum on extending the life of NMMC saw 4.34 million 'yes' votes, with 74% in favor, but a voter turnout of 29.53% did not meet the threshold. With the referendum failing, Lai Ching-te announced three principles the next day, and seven months later, Taipower submitted the life extension application to the Nuclear Safety Commission on March 27, 2026. With 98% of energy relying on imports, a NT$9 trillion net-zero goal, geothermal capacity only reaching 7.4 MW against a 200 MW target, offshore wind being ranked seventh globally in installed capacity, Onkalo's ultimate disposal site, and TerraPower's fourth-generation nuclear power—this island's energy issue has never been a political one; it is a matter of physical limits."
+title: "Taiwan's Climate Crisis and Net-Zero Transition: When the Third Nuclear Plant Referendum Failed, the Choices of Physical Limits Were Just Beginning"
+description: 'The August 23, 2025 referendum on extending the Third Nuclear Power Plant''s operation garnered 4.34 million votes in favor and 74% approval, but a turnout of 29.53% failed to meet the threshold. The next day, Lai Ching-te set out three principles: "nuclear safety assured, nuclear waste resolved, social consensus." Seven months later, Taipower submitted the extension application to the Nuclear Safety Commission, with a potential restart as early as 2028. This island, which relies on imports for 98% of its energy, has pledged to invest NT$9 trillion to achieve net-zero by 2050, but geothermal energy falls short of the 2030 target by a factor of 27, the promise to relocate 97,672 barrels of nuclear waste from Orchid Island has been broken four times, and Taiwan has warmed by 1.6°C over the past century. A democratic vote rejects something, yet the executive branch pushes it forward simultaneously — energy issues are issues of physical limits.'
 date: 2026-05-19
 category: 'Nature'
 tags:
   [
-    'climate change',
-    'net zero transition',
-    'energy transition',
-    'NMMC',
-    'nuclear waste',
-    'hydrogen energy',
-    'geothermal',
-    'ocean energy',
-    'offshore wind',
-    'solar power',
-    'carbon trading',
-    'Lanyu',
-    'extreme weather',
+    'Climate Change',
+    'Net-Zero Transition',
+    'Energy Transition',
+    'Third Nuclear Plant',
+    'Nuclear Waste',
+    'Hydrogen Energy',
+    'Geothermal',
+    'Ocean Energy',
+    'Offshore Wind',
+    'Solar Photovoltaics',
+    'Carbon Credit Trading',
+    'Orchid Island',
+    'Extreme Climate',
   ]
 subcategory: '保育與環境'
 readingTime: 26
@@ -30,10 +30,10 @@ imageCredit: 'M. Weitzel (Wikimedia Commons)'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Maanshan_Nuclear_Power_Plant,_Nan_Wan.jpg'
 translatedFrom: 'Nature/台灣氣候危機與淨零轉型.md'
-sourceCommitSha: 'e80217d19'
-sourceContentHash: 'sha256:3b72a54becd4e249'
+sourceCommitSha: 'f968b88fb5'
+sourceContentHash: 'sha256:e17f8ccac18bf65b'
 sourceBodyHash: 'sha256:65e86904ae441416'
-translatedAt: '2026-09-20T23:08:54.816260+00:00'
+translatedAt: '2026-12-05T10:03:34.875044+00:00'
 ---
 
 # Taiwan's Climate Crisis and Net-Zero Transition: The Choice of Physical Limits Began the Day Nuclear Three Failed
