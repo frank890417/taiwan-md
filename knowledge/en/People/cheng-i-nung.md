@@ -1,6 +1,6 @@
 ---
-title: 'Enno Cheng: Writing the Most Honest Songs in the Most Unfamiliar Language — Seven Years from 2016 Coming Out to 2023 Golden Melody Taiwanese Double Awards'
-description: "Born in Yilan in 1987, this cross-disciplinary creator's father is director Cheng Wen-tang and mother is a veteran musician who once performed as a resident singer. In 2007, she debuted as the female lead, screenwriter, and composer of 'Summer's Tail,' earning a Golden Horse Award nomination for Best New Performer; her 2011 debut album 'Neptune' consisted entirely of Mandarin compositions; in 2016 she came out publicly on Facebook and divorced Yang Cheng-tse the same month; in 2022 she released her first all-Taiwanese album 'Mercury Retrograde,' and in 2023 won the Golden Melody Awards for Best Taiwanese Female Singer and Best Taiwanese Album, leaving the acceptance speech line 'Taiwanese taught me to bow my head.'"
+title: 'Enno Cheng: Writing the Most Honest Songs in the Most Unfamiliar Language—Seven Years from Coming Out in 2016 to Winning Dual Golden Melody Awards for Hokkien in 2023'
+description: 'Born in Yilan in 1987, she is the daughter of director Cheng Wen-tang and a veteran musician who used to perform in bars. She debuted in 2007 as the lead actress, screenwriter, and composer for her father''s film "The Summer''s Tail," earning a Golden Horse Award nomination for Best New Performer. Her 2011 debut album "Neptune" consisted entirely of Mandarin compositions. In 2016, she came out as gay on Facebook and signed divorce papers with her former husband Yang Ta-cheng in the same month. In 2022, she released her first full Hokkien album "Mercury Retrograde," and in 2023, she won both Best Female Mandarin/Hokkien Singer and Best Hokkien Album at the Golden Melody Awards, leaving behind a memorable acceptance speech: "Hokkien taught me to bow my head."'
 date: 2026-04-18
 category: 'People'
 tags:
@@ -8,18 +8,18 @@ tags:
     'People',
     'Enno Cheng',
     'Enno Cheng',
-    'Taiwanese Music',
+    'Hokkien Music',
     'Golden Melody Awards',
     'Mercury Retrograde',
     'Mercury Retrograde',
     'Cheng Wen-tang',
-    'Mighty Tiger Chocolate',
+    'Tiger Chocolate',
     'To Uranus',
     'Neptune',
-    'Yang Cheng-tse',
+    'Yang Ta-cheng',
     'Fire EX.',
     'Identity Narrative',
-    'Indie Music',
+    'Independent Music',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -29,10 +29,10 @@ lastHumanReview: true
 researchReport: 'reports/research/2026-04/鄭宜農.md'
 readingTime: 18
 translatedFrom: 'People/鄭宜農.md'
-sourceCommitSha: 'fc0798f30d'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:9978590a40b2bfce'
 sourceBodyHash: 'sha256:2eaa36629936ca3c'
-translatedAt: '2026-11-27T03:25:06.885135+00:00'
+translatedAt: '2026-12-05T04:52:35.523429+00:00'
 ---
 
 > **30-second overview:** Enno Cheng was born on March 19, 1987, in Yilan. Her father is Taiwan New Cinema director Cheng Wen-tang. She debuted in 2007 as lead actress, screenwriter, and composer in her father's film "Last Days of Summer," earning a Best New Performer nomination at the 44th Golden Horse Awards; released her first solo music album "Neptune" in 2011; publicly came out as gay on Facebook on January 3, 2016, and signed divorce papers with her former husband Yang Da-zheng (vocalist of Fire EX.) that same month; released her first all-Taiwanese-language album "Mercury Retrograde" in 2022; and won both Best Taiwanese Female Singer and Best Taiwanese Album at the 34th Golden Melody Awards in July 2023. In an album interview she said: "I decided to use a language I was not that familiar with, to make things difficult for myself" — using the difficulty of the language as a method to achieve creative honesty.

@@ -1,13 +1,13 @@
 ---
 title: "Cang Lan Ge: Bringing the White Coat's Distance to the Camera"
-description: 'A pediatrician graduated from NTU College of Medicine, currently an attending physician at Apple Tree Beida Branch. Since 2017, he has run "Cang Lan Ge''s Medical World", shifting from hard knowledge to medical drama analysis and current affairs commentary. During the pandemic, he entered public discourse with vaccine explanation videos. He adheres to "explaining medicine in a way the audience can understand", doing drama analysis on YouTube, discussing medical news on podcasts, keeping long-form articles on Matters, publishing books, and hosting lectures, long maintaining a fair line between professionalism, performance, and commercial cooperation.'
+description: 'A pediatrician graduated from NTU Medical School, currently an attending physician at Apple Tree Beida Branch. Since 2017, he has run "Cang Lan Ge''s Medical World." He shifted from hard-knowledge videos to medical drama analysis and current affairs commentary, entering public discourse during the pandemic with vaccine explanations, adhering to "explaining medicine in a way the audience can understand": YouTube for film and TV analysis, Podcast for medical news, Square for long-form articles, also publishing books and hosting lectures, long maintaining a fair line between professionalism, performance, and commercial cooperation.'
 date: 2026-08-16
 category: 'People'
 tags:
   [
     'Cang Lan Ge',
-    'Wu Qi-ying',
-    'Medical Science Communication',
+    'Wu Chi-ying',
+    'Medical Science Popularization',
     'YouTube',
     'Public Health',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蒼藍鴿.md'
-sourceCommitSha: 'eaf22e5cf8'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:1a1a9598d9221fe9'
 sourceBodyHash: 'sha256:74a863b5d0baa755'
-translatedAt: '2026-11-25T03:40:10.477706+00:00'
+translatedAt: '2026-12-05T04:48:21.531029+00:00'
 ---
 
 > **30-Second Overview:**
