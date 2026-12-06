@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T03:34:16+08:00",
-    "zhCommitHead": "9e4f05d558",
+    "lastUpdated": "2026-12-07T03:45:20+08:00",
+    "zhCommitHead": "6e6fcb762c",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1211,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 6,
         "metadata_stale": 10,
-        "missing": 4,
+        "missing": 3,
         "orphan": 0
       },
       "es": {
@@ -14536,7 +14536,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/taiwan-online-courses.md",
+          "translatedFrom": "Economy/台灣線上課程.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:6cd7f12f81f280d0",
+          "sourceBodyHash": "sha256:bfb44d22abf6820c",
+          "translatedAt": "2026-12-06T19:36:59.651750+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 31,
+          "bytes": 42834,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwan-online-courses.md",
@@ -109731,8 +109744,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-06T21:29:04+08:00",
-          "translationLastCommit": "be6cbfad",
-          "translationLastModified": "2026-12-06T12:48:16+08:00",
+          "translationLastCommit": "6e6fcb76",
+          "translationLastModified": "2026-12-07T03:34:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 26847,
@@ -128588,12 +128601,12 @@
           "sourceCommitSha": "be13f04522",
           "sourceContentHash": "sha256:b7406ab07a0d09c2",
           "sourceBodyHash": "sha256:5c229e19645654a0",
-          "translatedAt": "2026-12-06T13:51:00+08:00",
+          "translatedAt": "2026-12-06T21:29:04+08:00",
           "translationLastCommit": "44d8afaa",
           "translationLastModified": "2026-12-06T15:56:40+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 15834,
+          "bytes": 17802,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
