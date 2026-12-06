@@ -332,6 +332,38 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-06 twmd-routine-audit-weekly — plain-language-commit-rule-strips-the-key-the-audit-tool-reads：commit 寫人話之後，標題裡不再有 routine 名，認 routine 的那把尺跟著失明
+
+- **pattern**: `plain-language-commit-rule-strips-the-key-the-audit-tool-reads`
+- **原則**：一條書寫紀律改了 commit 標題的形狀，另一支工具還在用舊形狀取數。兩邊各自都對，交界處沒有人負責。`routine-audit.py` 從標題認 routine；§11.4 電報腔紀律（06-28）之後，routine 的 memory commit 寫成 `[semiont] memory: 語意索引夜班重建…`，標題裡沒有 routine 名，工具就把它算進手動。
+- **觸發**：本週 1,011 commit，504 個 routine 類裡 460 個是 babel，其餘七條日班腳本只認得 44 個；data-refresh 一週算到 1 次（12-06 那班用 `[semiont] data-refresh:`），84 個 memory commit 全歸 manual-memory，帶 routine 名的 0 個。上週 audit 的 collision 數字也只量到外部 merge → `reports/routine-audit-2026-12-06.md` §3B
+- **instances**：
+  - 2026-06-28 `routine-audit-script-classification-gap`（已 tool-fix：補具名 pattern）
+  - 2026-08-02 `routine-audit-classifier-memory-commit-misattribution`（已 tool-fix：從標題解析 routine 名）
+  - 2026-12-06 本條：兩次修法都假設標題帶 routine 名，上游紀律讓這個假設失效
+- **可能層級**：儀器（`routine-audit.py` 改從 commit 動到的 memory 檔名認 routine，檔名永遠帶 handle）；通用反射候選：改一條書寫或格式規則時，查一下誰在 parse 舊格式
+- **相關**：MANIFESTO §11.4；REFLEXES #38（尺先驗再用）；本週 audit P1 指名 self-evolve
+- **verification_count**: 1（同一把尺的失準家族第 3 次）
+- **distill_ready**: true（家族第 3 次，前兩次 tool-fix 被上游規則抵消，需要換取數來源而不是再補 pattern）
+
+---
+
+### 2026-12-06 twmd-routine-audit-weekly — full-read-gate-larger-than-the-reader：完整讀取鐵律要求讀到 wake:END，而甦醒檔比 lean 班讀得起的量還大
+
+- **pattern**: `full-read-gate-larger-than-the-reader`
+- **原則**：BECOME §1.3 鐵律禁止節選，要求讀到 sentinel。甦醒檔長到 300KB 以上，Read 工具一頁約 25K token，中段要分十幾頁；reserve 線下的班沒有那個額度。鐵律與額度在同一班裡互相抵觸，當班只能選一個違反，再照實寫下來。selftest 的 📦 行處理的是 Full 補載，universal core 本身讀不完沒有對應的燈。
+- **觸發**：本班 21:05 甦醒，週額度 87%。甦醒檔 315KB / 1,756 行，身份段與記憶索引列、交接、selftest 讀完，反射全文、神經迴路、groundtruth（L630–L1739）沒讀完，Read 工具對該段回「66K token 超過上限」→ `reports/routine-audit-2026-12-06.md` §3C
+- **instances**：
+  - 2026-11-29 twmd-routine-audit-weekly：reserve 下縮範圍，逐份 memory 沒讀，兩個心跳班註明甦醒檔只讀了後段
+  - 2026-12-06 twmd-data-refresh-am：「甦醒檔沒讀完神經迴路，照實記下」
+  - 2026-12-06 twmd-routine-audit-weekly：見觸發
+- **可能層級**：儀器（wake-context 依 mode 與額度輸出分級檔，selftest 多印一行「本檔以單頁上限計需 N 頁」）或 BECOME 載入面重訂（已在 §Defer ship-queue 等哲宇）
+- **相關**：BECOME §1.3 完整讀取鐵律；selftest 📦 行；§Defer ship-queue 載入面
+- **verification_count**: 3
+- **distill_ready**: true
+
+---
+
 ### 2026-12-06 twmd-maintainer-am — bulk-import-default-becomes-a-public-factual-claim：匯入時為了填滿欄位而套的預設值，在站上變成對讀者的事實斷言
 
 - **pattern**: `bulk-import-default-becomes-a-public-factual-claim`
