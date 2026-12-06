@@ -1,9 +1,9 @@
 ---
-title: 'Chi Cheng: Mencetak 10 Rekor Dunia, Lima Puluh Tahun Kemudian Masih Berlari untuk Pengakuan Nama Taiwan'
-description: 'Chi Cheng, lahir 1944 di Hsinchu, dijuluki "Antilop Melompat". Pada Olimpiade Meksiko 1968, ia memenangkan perunggu di lari 80 meter hambatan dengan waktu 10,51 detik, menjadi wanita pertama Taiwan yang meraih medali Olimpiade cabang atletik, dan mencatat 10 rekor dunia sepanjang kariernya. Pasca pensiun, ia mempromosikan acara lari jalan di Taiwan, dan pada 2024 ditunjuk sebagai Konsultan Kebijakan Nasional Istana Kepresidenan; meski berusia delapan puluhan, ia tetap berjuang untuk pengakuan nama Taiwan, menuntut agar berpartisipasi di Olimpiade Los Angeles 2028 atas nama "Taiwan".'
+title: 'Ji Cheng: Memecahkan 10 Rekor Dunia, Tetap Berlari Demi Identitas Taiwan Setelah Lima Puluh Tahun'
+description: 'Atlet wanita paling luar biasa dalam sejarah atletik Taiwan. Pada Olimpiade Meksiko 1968, ia meraih medali perunggu di nomor lari gawang 80 meter putri dengan catatan waktu 10,51 detik, menjadikannya wanita Taiwan pertama yang memenangkan medali atletik Olimpiade, dan sepanjang kariernya berhasil mencetak sepuluh rekor dunia. Setelah pensiun, ia mendedikasikan dirinya untuk mempromosikan ajang lari dengan misi "membuat lebih banyak orang Taiwan mulai berlari", dan pada tahun 2024 diangkat sebagai penasihat kebijakan Presiden; meski telah berusia delapan puluh tahun, ia tetap aktif dalam gerakan identitas, memperjuangkan agar dapat bertanding atas nama "Taiwan" di Olimpiade Los Angeles 2028.'
 date: 2026-03-19
 category: 'People'
-tags: ['Olahraga', 'Atletik', 'Olimpiade', 'Lari hambatan', 'Rekor dunia']
+tags: ['Olahraga', 'Atletik', 'Olimpiade', 'Lari Gawang', 'Rekor Dunia']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -15,10 +15,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-05T07:25:25.948295+00:00'
+translatedAt: '2026-12-06T07:39:48.270403+00:00'
 ---
 
 # Chi Cheng: Mencetak 10 Rekor Dunia, Lima Puluh Tahun Kemudian Masih Berlari Demi Penamaan Taiwan

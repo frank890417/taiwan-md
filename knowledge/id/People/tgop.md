@@ -1,18 +1,18 @@
 ---
-title: 'Grup Ini: Tujuh Anggota Selama Tiga Belas Tahun Tidak Ada yang Keluar, Berhenti Mengunggah Konten Namun Tidak Bubar'
-description: 'TGOP (The Group of People) terdiri dari tujuh orang yaitu Zhan Rong, Zhan Rui, Yin Sheng, Mu Xing, Dong Zai, Nick, dan Shi Tou, yang sebagian besar adalah teman sekelas di akademi seni drama. Pada tahun 2016, mereka merayakan pencapaian satu juta pengikut dengan "Cover Lagu Konyol", dan setahun kemudian menjadi grup YouTuber pertama di Taiwan yang menembus dua juta pelanggan. Pada hari mereka berhenti mengunggah konten pada Februari 2024, Zhan Rong bertanya kepada media: Apakah grup ini bubar? Satu perusahaan, dua video per bulan, dan tujuh orang yang syuting bersama adalah cara mereka menjadi populer, sekaligus beban terakhir yang mereka lepaskan.'
+title: 'TGOP: Tujuh Anggota Selama 13 Tahun Tidak Ada yang Keluar, Henti Update Tapi Tidak Bubar'
+description: 'Grup influencer Taiwan yang terdiri dari tujuh orang, kebanyakan adalah teman sekelas di Akademi Drama, mengunggah video pendek pertama pada 2011, terkenal lewat seri "Kutipan Klasik" di mana mereka bergiliran memerankan pelayan, instruktur, dan dokter gigi. Pada 2017 menjadi grup YouTuber pertama di Taiwan yang melewati dua juta langganan. Setiap tanggal 15 dan 30 setiap bulan masing-masing mengunggah satu video, mempekerjakan 20 karyawan; cara mereka menjadi terkenal justru menjadi beban yang akhirnya mereka tinggalkan; pada Februari 2024 berhenti mengunggah video panjang tapi tidak bubar, video pendek (Shorts) yang dipotong dari video panjang lama tetap rutin diunggah.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
+    'Kelompok Ini',
     'TGOP',
-    'The Group of People',
     'YouTuber',
-    'Grup Influencer',
+    'grup influencer',
     'Zhan Rong Zhan Rui',
     'Zheng Yin Sheng',
-    'Ekonomi Kreator',
-    'Video Pendek',
+    'ekonomi kreator',
+    'video pendek',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/這群人.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:8480ea87d83796bf'
 sourceBodyHash: 'sha256:e0560a69303d3715'
-translatedAt: '2026-11-19T20:08:12.099054+00:00'
+translatedAt: '2026-12-06T07:35:05.178089+00:00'
 ---
 
 # Zhe Qun Ren: Tujuh Anggota Tidak Ada yang Keluar Selama Tiga Belas Tahun, Berhenti Memperbarui Konten Namun Tidak Bubar

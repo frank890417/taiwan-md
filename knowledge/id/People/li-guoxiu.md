@@ -1,10 +1,16 @@
 ---
 title: 'Li Kuo-hsiu'
-description: 'Pendiri Ping-Fong Acting Troupe, yang dijuluki Raja Komedi Taiwan, seorang maestro teater. Pada 1984, bersama Lai Sheng-chuan dan Lee Li-chun, ia mendirikan Performance Workshop. Pada 1986, ia mendirikan Ping-Fong Acting Troupe, menulis karya-karya klasik seperti "Hamlet, the Revenge", "The Peking Opera Revelation", dan "Red Daughter". Dengan tawa, ia membawa kepedulian kemanusiaan. Pada 1980, ia memenangkan Golden Bell Award untuk penyuntingan siaran radio, dan pada 1982 kembali mendapat penghargaan Golden Bell. Pada 2013, ia meninggal dunia karena kanker usus besar, meninggalkan sebuah sistem estetika tentang bagaimana komedi dapat memikul bobot kemanusiaan, yang hingga kini masih memengaruhi tak terhitung kreator teater Taiwan.'
+description: 'Penulis naskah, aktor, dan sutradara teater modern Taiwan. Lahir di Taipei pada tahun 1955, ayahnya adalah seorang pengrajin sepatu opera Peking buatan tangan. Pada tahun 1980, ia memenangkan Golden Bell Award untuk kategori penyuntingan, dan pada tahun 1982 kembali meraih penghargaan Golden Bell Award sebagai aktor pendatang baru terbaik. Pada tahun 1984, ia bersama Lai Sheng-chuan dan Li Li-chun mendirikan Performance Workshop, lalu pada tahun 1986 mendirikan Pingfeng Performing Arts Troupe dengan semboyan "membuat satu pertunjukan, menjalin sekelompok teman". Ia telah menulis karya klasik seperti "Hamlet", "Revelations of Peking Opera", dan "Nu''er Hong". Beliau wafat pada tahun 2013 karena kanker usus besar pada usia 57 tahun.'
 date: 2026-03-19
 category: 'People'
 tags:
-  ['Li Kuo-hsiu', 'Ping-Fong Acting Troupe', 'Komedi', 'Teater', 'Drama Taiwan']
+  [
+    'Li Kuo-hsiu',
+    'Pingfeng Performing Arts Troupe',
+    'Komedi',
+    'Teater',
+    'Drama Taiwan',
+  ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:36:57.520739+00:00'
+translatedAt: '2026-12-06T08:13:41.419175+00:00'
 ---
 
 # Li Kuo-hsiu: Raja Komedi Taiwan

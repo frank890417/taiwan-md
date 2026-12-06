@@ -1,15 +1,15 @@
 ---
-title: 'Perumahan Nasional dan Keadilan Hunian: Rumah Terjangkau yang Dibangun Pemerintah, Akhirnya Menjadi Eskalator Aset Bagi Siapa?'
-description: "Pada tahun 1985, perumahan nasional Chenggong dijual NT$67,000 per ping namun tak ada pembeli; seorang ketua RT tua mengumpulkan NT$400,000 sebagai uang muka untuk membelinya; empat puluh tahun kemudian alamat yang sama mendekati NT$1,000,000 per ping. Perumahan nasional seharusnya adalah alat untuk 'membantu rakyat mampu membeli rumah', tetapi tidak pernah dilengkapi gerbang pemulihan nilai tambah, sehingga subsidi publik akhirnya menjadi aset pribadi pembeli awal. Pada 2026, Taoyuan memasang kembali gerbang tersebut, setara dengan mengakui kesalahan perumahan nasional."
+title: 'Perumahan Rakyat dan Keadilan Hunian: Siapa yang Sebenarnya Mendapat Keuntungan dari Rumah Murah Pembangunan Pemerintah?'
+description: 'Pada tahun 1985, perumahan rakyat (Guozhai) di Chenggong masih belum laku dengan harga NT$67.000 per ping, namun empat puluh tahun kemudian, harga rata-rata untuk alamat yang sama mendekati NT$1 juta per ping. Peraturan tahun 1975 menetapkan bahwa pemerintah membangun perumahan rakyat untuk dijual kepada keluarga berpenghasilan rendah, yang awalnya memiliki sistem tertutup di mana pembeli harus memenuhi kualifikasi tertentu. Setelah amandemen hukum pada tahun 2002 menghapus aturan tersebut, perumahan ini resmi memasuki pasar bebas, sehingga peningkatan nilai yang dihasilkan dari subsidi publik sepenuhnya dinikmati oleh pembeli awal. Pada tahun 2015, peraturan tersebut dihapus dan diganti dengan model perumahan sosial yang hanya disewakan tanpa dijual; pada Mei 2026, rancangan undang-undang perumahan terjangkau di Taoyuan telah disetujui dalam pembacaan ketiga untuk memasang kembali batasan agar harga jual kembali tidak melebihi harga pembelian awal, sementara Kementerian Dalam Negeri berpendapat untuk kembali ke model hanya sewa tanpa jual.'
 date: 2026-06-06
 category: 'Society'
 tags:
   [
-    'Perumahan Nasional',
+    'Perumahan Rakyat',
     'Keadilan Hunian',
     'Kebijakan Perumahan',
     'Keadilan Antargenerasi',
-    'Rumah Terjangkau',
+    'Perumahan Terjangkau',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
@@ -56,10 +56,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/國宅與居住正義.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '3986697bd5'
 sourceContentHash: 'sha256:aab8147d38e7da5e'
 sourceBodyHash: 'sha256:72dccf40750266ac'
-translatedAt: '2026-11-19T18:26:46.340893+00:00'
+translatedAt: '2026-12-06T07:24:53.826511+00:00'
 ---
 
 # Rumah Negara dan Keadilan Tempat Tinggal: Rumah Murah yang Dibangun Pemerintah, Akhirnya Menumbuhkan Tangga Eskalator Aset Siapa
