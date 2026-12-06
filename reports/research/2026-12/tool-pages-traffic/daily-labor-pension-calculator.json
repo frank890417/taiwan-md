@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "mode": "report",
+    "start": "2026-11-26",
+    "end": "today",
+    "dims": ["date"],
+    "metrics": ["screenPageViews", "activeUsers"],
+    "filter": ["pagePath=/income/labor-pension-calculator/"]
+  },
+  "rowCount": 7,
+  "rows": [
+    {
+      "dims": ["20261130"],
+      "mets": ["38", "4"]
+    },
+    {
+      "dims": ["20261205"],
+      "mets": ["25", "4"]
+    },
+    {
+      "dims": ["20261201"],
+      "mets": ["17", "3"]
+    },
+    {
+      "dims": ["20261204"],
+      "mets": ["17", "4"]
+    },
+    {
+      "dims": ["20261203"],
+      "mets": ["11", "2"]
+    },
+    {
+      "dims": ["20261202"],
+      "mets": ["2", "2"]
+    },
+    {
+      "dims": ["20261128"],
+      "mets": ["1", "1"]
+    }
+  ]
+}

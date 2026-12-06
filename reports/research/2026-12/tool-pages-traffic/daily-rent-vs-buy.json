@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "mode": "report",
+    "start": "2026-11-26",
+    "end": "today",
+    "dims": ["date"],
+    "metrics": ["screenPageViews", "activeUsers"],
+    "filter": ["pagePath=/housing/rent-vs-buy/"]
+  },
+  "rowCount": 2,
+  "rows": [
+    {
+      "dims": ["20261130"],
+      "mets": ["9", "1"]
+    },
+    {
+      "dims": ["20261203"],
+      "mets": ["1", "1"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "mode": "report",
+    "start": "today",
+    "end": "today",
+    "dims": ["sessionSource", "sessionMedium"],
+    "metrics": ["screenPageViews"],
+    "filter": ["pagePath=/income/labor-pension-calculator/"]
+  },
+  "rowCount": 0,
+  "rows": []
+}
