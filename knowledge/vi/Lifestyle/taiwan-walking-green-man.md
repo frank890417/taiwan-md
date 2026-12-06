@@ -1,12 +1,12 @@
 ---
-title: 'Người xanh nhỏ: Từ đếm ngược đến ranh giới của tín hiệu giao thông'
-description: 'Trước khi người xanh nhỏ xuất hiện, người đi bộ chỉ nhìn thấy hình người đỏ, xanh tĩnh; sau khi Taipei biến nó thành hoạt ảnh đếm ngược, nó lại trở thành nơi thể hiện sự sáng tạo địa phương, huyền thoại đô thị và tranh luận về an toàn giao thông.'
+title: 'Người xanh nhỏ: Từ bộ đếm ngược đến ranh giới của tín hiệu giao thông'
+description: 'Năm 1998, Thái Bình đưa bộ đếm ngược và hoạt ảnh hình người vào đèn tín hiệu người đi bộ, khiến hình bóng xanh vốn đứng yên thay đổi nhịp bước theo thời gian cho phép đi lại; khi bộ đếm ngược còn dưới 10 giây, người xanh nhỏ sẽ tăng tốc bước chân. Kiểu tín hiệu hình người này có nguồn gốc từ thiết kế năm 1961 của Karl Peglau tại Đông Đức, và phiên bản hoạt ảnh của Thái Bình đã biến sự trừu tượng của bộ đếm ngược thành hình ảnh trực quan, từ một đổi mới kỹ thuật đi vào ký ức tập thể, đồng thời sinh ra các biến thể địa phương, huyền thoại đô thị và những tranh luận về an toàn, cho đến khi hoạt ảnh đi nhanh chính thức bị loại bỏ vào năm 2026.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
     'Người xanh nhỏ',
-    'Đèn hiệu người đi bộ',
+    'Đèn tín hiệu người đi bộ',
     'Thiết kế giao thông',
     'Văn hóa Đài Loan',
     'Thiết kế đô thị',
@@ -19,45 +19,45 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:996216db6cfc762f'
-sourceBodyHash: 'sha256:f6cfe4546203aec9'
-translatedAt: '2026-09-26T20:06:24.742052+00:00'
+sourceCommitSha: '1955c074c9'
+sourceContentHash: 'sha256:f214b9d9d05db4dc'
+sourceBodyHash: 'sha256:ab70eee97a6c20a9'
+translatedAt: '2026-12-06T05:17:06.807359+00:00'
 ---
 
-## Đọc giây tại ngã tư
+## Trước hết đếm giây tại ngã tư
 
-Năm 1998, Chính phủ thành phố Đài Bắc đưa bộ đếm ngược và hoạt hình nhân vật vào đèn tín hiệu người đi bộ, cho phép hình bóng người xanh lục ban đầu tĩnh止 thay đổi bước chân theo thời gian thông hành.[^1] Năm sau ngày 18 tháng 3, ngã tư đường Tống Trí và Tống Thọ của thành phố Đài Bắc khởi động đèn tín hiệu người đi bộ đầu tiên kết hợp bộ đếm ngược và hoạt hình Tiểu Lục Nhân.[^2] Khi bộ đếm ngược chưa đầy 10 giây, Tiểu Lục Nhân sẽ nhanh bước.[^1]
+1998, Chính quyền thành phố Đài Bắc đưa bộ đếm ngược và hoạt hình nhân vật vào đèn tín hiệu người đi bộ, cho phép hình bóng xanh lục ban đầu tĩnh止 có thể thay đổi bước chân theo thời gian thông hành.[^1] Năm sau ngày 18 tháng 3, ngã tư Tống Trí lộ và Tống Thọ lộ của thành phố Đài Bắc khởi động đèn tín hiệu người đi bộ đầu tiên kết hợp bộ đếm ngược và hoạt hình Tiểu Lục Nhân.[^2] Khi đếm ngược chưa đầy 10 giây, Tiểu Lục Nhân sẽ nhanh bước.[^1]
 
-_Xem thêm: [Bảng giải thích nơi sinh ra Tiểu Lục Nhân và đèn tín hiệu người đi bộ tại ngã tư đường Tống Trí và Tống Thọ](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
+_Xem thêm: [Biển giải thích nơi ra đời của Tiểu Lục Nhân và đèn tín hiệu người đi bộ tại ngã tư Tống Trí lộ và Tống Thọ lộ](https://scontent-atl3-3.xx.fbcdn.net/v/t39.30808-6/503709077_3031581500322609_772196882191530269_n.jpg?stp=dst-jpg_tt6&cstp=mx1362x2048&ctp=s590x590&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=9-LP5TY66_MQ7kNvwGEgLSx&_nc_oc=AdqlRaAK8qP35NilbvHegKbMAwZf88UKspCpxqlo_mMeCETItEh7oNU2Hv2rptze1Cc&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&_nc_gid=gA1OP5bG5pL_64nupljbeA&_nc_ss=78289&oh=00_AQG9cLl4klnpzCrnwQvCmZXTqv-5ev5hFu-EFjrhx7ebgA&oe=6A84CBE3)_
 
-_Ảnh: Bảng giải thích "Nơi sinh ra Tiểu Lục Nhân", biển đường và đèn tín hiệu người đi bộ tại ngã tư đường Tống Trí và Tống Thọ. Bản ghi chép hiện trường do Cục Giao thông thành phố Đài Bắc phát hành năm 2016; bức ảnh này là ảnh địa điểm lắp đặt đầu tiên, **không phải chụp ngày khởi động năm 1999**.[^17]_
+_Hình: Biển giải thích "nơi ra đời của Tiểu Lục Nhân", biển tên đường và đèn tín hiệu người đi bộ tại ngã tư Tống Trí lộ và Tống Thọ lộ. Cục Giao thông thành phố Đài Bắc phát hành bản ghi hiện trường năm 2016; hình ảnh này là ảnh chụp địa điểm lắp đặt đầu tiên, **không phải chụp ngày khai trương năm 1999**.[^17]_
 
-_Xem thêm: [Google sản xuất hoạt hình Doodle cho sinh nhật 17 tuổi của Tiểu Lục Nhân](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
+_Xem thêm: [Google làm hoạt hình Doodle chúc mừng sinh nhật 17 tuổi của Tiểu Lục Nhân](https://www.google.com/logos/doodles/2016/xiaolurens-17th-birthday-5185114826866688-hp2x.gif)_
 
-_Ảnh: Hoạt hình sinh nhật 17 tuổi Tiểu Lục Nhân của Google Doodles. Hình ảnh được nhúng bằng liên kết nóng gốc, nguồn xem tại [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
+_Hình: Hoạt hình Doodle chúc mừng sinh nhật 17 tuổi của Tiểu Lục Nhân từ Google Doodles. Hình ảnh nhúng bằng liên kết nóng gốc, nguồn xem tại [Google Doodles](https://doodles.google/doodle/xiaolurens-17th-birthday/).[^1]_
 
-Thiết kế này chuyển "còn bao nhiêu giây" thành hành động mà người đi bộ không cần đọc sách hướng dẫn cũng hiểu được. Con số cung cấp thông tin chính xác, bước chân thì chuyển áp lực thời gian thành nhịp độ nhận thấy bằng mắt thường. Người đi bộ không cần thuộc lòng quy tắc giao thông trước, đã có thể từ sự thay đổi trên màn hình cảm thấy thời gian thông hành đang rút ngắn.
+Thiết kế này biến "còn lại bao nhiêu giây" thành hành động mà người đi bộ không cần đọc hướng dẫn cũng hiểu được. Con số cung cấp thông tin chính xác, bước chân thì chuyển áp lực thời gian thành nhịp độ nhìn thấy được bằng mắt thường. Người đi bộ không cần thuộc lòng quy tắc giao thông trước, đã có thể từ sự thay đổi trên màn hình cảm nhận được thời gian thông hành đang thu hẹp.
 
-> 📝 **Ghi chú người biên soạn**: Con số đếm ngược cho người ta biết còn bao nhiêu giây, bước chân thì để người ta trước hết cảm nhận trọng lượng của những giây ấy. Nơi Tiểu Lục Nhân thành công nhất, là đưa kỹ thuật giao thông vào ngôn ngữ mà cơ thể ngay lập tức đọc hiểu.
+> 📝 **Ghi chú người bảo tàng**: Con số đếm ngược cho người ta biết còn bao nhiêu giây, bước chân thì để người ta trước hết cảm nhận được trọng lượng của những giây ấy. Nơi Tiểu Lục Nhân thành công nhất, là đưa kỹ thuật giao thông vào ngôn ngữ mà cơ thể ngay lập tức đọc hiểu.
 
 ## Trước khi có hoạt hình, đèn tín hiệu đã là một bộ tư thế cố định
 
-Trước khi Tiểu Lục Nhân xuất hiện, người đi bộ không chỉ đối mặt với một đèn không có hình ảnh. Các đèn tín hiệu người đi bộ sớm hơn đã dùng hình người để phân biệt 「dừng」 và 「đi」, nhưng hình người bản thân là cố định bất động. Phiên bản điển hình nhất đến từ Đông Đức: nhà tâm lý học giao thông Karl Peglau (Ca-lô Péc-lâu) vào năm 1961 đề xuất thiết kế hình người đỏ, xanh, muốn dùng 「màu sắc thêm hình dạng」 bổ sung cho tín hiệu giao thông ban đầu chủ yếu dựa vào màu sắc, để người đi bộ dễ dàng nhận ra nó hơn.[^3]
+Trước khi Tiểu Lục Nhân xuất hiện, người đi bộ không chỉ đối mặt với một đèn không có hình ảnh. Các đèn tín hiệu người đi bộ sớm hơn đã dùng hình người để phân biệt «dừng» và «đi», nhưng hình người đó là cố định, không chuyển động. Phiên bản tiêu biểu nhất đến từ Đông Đức: nhà tâm lý học giao thông Ca Cát Péc-lâu (Karl Peglau) năm 1961 đề xuất thiết kế hình người đỏ, xanh, muốn dùng «màu sắc cộng hình dạng» bổ sung cho tín hiệu giao thông ban đầu chủ yếu dựa vào màu sắc, giúp người đi bộ dễ chú ý hơn.[^3]
 
-![Hình ảnh người hình đỏ xanh cố định của Ampelmännchen Đông Đức năm 1961](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
+![Hình ảnh hình người đỏ xanh cố định của Ampelmännchen năm 1961 tại Đông Đức](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ampelmann.svg/1280px-Ampelmann.svg.png)
 
-_Hình: Ampelmännchen đỏ, xanh tĩnh thái. Thiết kế gốc do Karl Peglau hoàn thành năm 1961; cả phiên bản SVG và thiết kế gốc đều thuộc công cộng.[^4]_
+_Hình: Hình người đỏ, xanh Ampelmännchen tĩnh. Thiết kế gốc của Karl Peglau hoàn thành năm 1961; phiên bản SVG và thiết kế gốc đều thuộc công cộng.[^4]_
 
-Cặp hình người này truyền đạt thông điệp rất đơn giản: hình người xanh với tư thế bước chân rộng biểu thị được phép đi, hình người đỏ giơ hai tay, đứng yên, biểu thị dừng. Chúng không thay đổi tốc độ theo giây còn lại, cũng không chứa số đếm ngược hay câu chuyện nhân vật. Bảo tàng DDR ghi nhận, thiết kế của Péc-lâu ban đầu do kích thước quá lớn, phải thu nhỏ, đơn giản hóa để lắp vào đèn hiện có, sau đó thử nghiệm năm 1969 tại đại lộ Bodhi (Unter den Linden) ở Berlin.[^3]
+Cặp hình người này truyền đạt thông điệp rất đơn giản: hình người xanh bước chân ra tư thế cho biết có thể thông hành, hình người đỏ giơ hai tay, đứng yên, cho biết dừng lại. Chúng không thay đổi tốc độ theo giây còn lại, cũng không chứa số đếm ngược hay câu chuyện nhân vật. Bảo tàng DDR ghi nhận, thiết kế của Péc-lâu ban đầu do kích thước quá lớn, phải thu nhỏ, đơn giản hóa để lắp vào đèn hiện có, sau đó năm 1969 thử nghiệm tại đường Unter den Linden ở Berlin.[^3]
 
-![Đèn tín hiệu người đi bộ hình người xanh cố định bên đường Unter den Linden Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
+![Đèn tín hiệu người đi bộ hình người xanh cố định bên đường Unter den Linden tại Berlin](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ampelm%C3%A4nnchen.JPG)
 
-_Hình: Ampelmännchen tĩnh thái thực tế tại ngã tư Berlin. Nhiếp ảnh gia Arbalete phát hành ảnh vào công cộng; hình ảnh chỉ nhúng bằng liên kết nóng gốc.[^5]_
+_Hình: Ampelmännchen tĩnh thực tế tại ngã tư Berlin. Nhiếp ảnh gia Arbalete phát hành ảnh dưới công cộng; hình chỉ nhúng liên kết gốc.[^5]_
 
-Đối với Đài Loan, điểm mấu chốt năm 1998 không phải là 「lần đầu sử dụng đèn tín hiệu người đi bộ hình người」, mà là đưa tín hiệu tĩnh cho phép đi/cấm đi sẵn có, thêm vào đó đồng hồ đếm ngược và hoạt hình. Phần giới thiệu của Cục Di trú Bộ Nội vụ cũng tóm gọn sự đổi mới của Đài Bắc là 「Tiểu Lục Nhân động + bộ đếm ngược」.[^6] Do đó, để trả lời 「Tiểu Lục Nhân trước đây trông như thế nào」, câu trả lời chính xác nhất là: đó là hình người cố định xanh đi, đỏ đứng, chứ không phải hoạt hình bước nhanh theo từng khung hình.
+Đối với Đài Loan, chìa khóa năm 1998 không phải là «lần đầu sử dụng đèn tín hiệu người đi bộ hình người», mà là đưa tín hiệu tĩnh cho phép/cấm thông hành sẵn có, thêm bộ đếm ngược và hoạt hình. Giới thiệu của Cục Di trú Bộ Nội vụ cũng tóm gọn sáng tạo của Đài Bắc là «Tiểu Lục Nhân động + Bộ đếm ngược».[^6] Do đó, muốn trả lời «trước khi Tiểu Lục Nhân xuất hiện trông như thế nào», câu trả lời chính xác nhất là: nó là hình người cố định xanh đi, đỏ đứng, chứ không phải hoạt hình bước nhanh từng khung hình.
 
-> 📝 **Ghi chú người bảo tàng**: Phân rõ đoạn tiền sử này mới thấy được sự đổi mới của Đài Bắc ở đâu. Nó không phải sáng tạo ra một hình người từ cõi rỗng, mà là kéo dài tín hiệu tĩnh ban đầu chỉ nói 「đi」 hoặc 「dừng」, mở rộng thành giao diện đồng thời truyền đạt thời gian còn lại và nhịp bước chân.
+> 📝 **Ghi chú người biên soạn**: Phân rõ đoạn tiền sử này mới thấy được sáng tạo của Đài Bắc ở đâu. Nó không phải là tạo ra một hình người từ không, mà là lấy tín hiệu tĩnh ban đầu chỉ nói «đi» hoặc «dừng», mở rộng thành giao diện đồng thời truyền đạt thời gian còn lại và nhịp bước chân.
 
 ## Về mặt kỹ thuật, nó không phải là một đoạn hiệu ứng đặc biệt
 
@@ -77,21 +77,21 @@ Từ Google Doodle đến tem bưu chính, Tiểu Lục Nhân dần thoát khỏ
 
 ## Sáng tạo địa phương, bắt đầu vượt ra khỏi một hình người
 
-Khi "Tiểu Lục Nhân" một lần trở thành ngôn ngữ chung của thành phố, chính quyền địa phương bắt đầu đưa câu chuyện của riêng mình vào hình tượng này. Năm 2018, Binh Đông ra mắt phiên bản Ngày Valentine: khi đèn xanh, một cặp hình người đi cùng nhau; khi đèn đỏ, nam nhân quỳ xuống cầu hôn; Taiwan Today báo導, lô đèn giao thông chủ đề này lúc đó hoạt động tại 45 ngã tư của huyện Binh Đông.[^8] Cùng năm tháng 5, Binh Đông tiếp tục tung ra phiên bản gia đình, hình ảnh đèn đỏ biến thành chồng và vợ mang thai, đèn xanh thì là gia đình ba người đi cùng nhau; báo dẫn ghi nhận, 37 bộ phiên bản gia đình cộng với 39 bộ phiên bản cầu hôn, tổng số đèn giao thông động sáng tạo đạt 76 bộ.[^9]
+Khi Tiểu Lục Nhân đã trở thành ngôn ngữ chung của thành phố, các chính quyền địa phương bắt đầu đưa câu chuyện của riêng mình vào hình tượng này. Năm 2018, Binh Đông ra mắt phiên bản Ngày Valentine: khi đèn xanh, một cặp hình người đi cùng nhau; khi đèn đỏ, nam giới quỳ xuống cầu hôn; Taiwan Today báo導, lô đèn hiệu chủ đề này lúc bấy giờ vận hành tại 45 ngã tư của huyện Binh Đông.[^8] Cùng năm tháng 5, Binh Đông tiếp tục tung ra phiên bản gia đình: màn hình đèn đỏ chuyển thành chồng và vợ mang thai, đèn xanh thì là gia đình ba người đi cùng nhau; báo dẫn ghi nhận, 37 bộ phiên bản gia đình cộng với 39 bộ phiên bản cầu hôn, tổng số đèn hiệu động hình sáng tạo đạt 76 bộ.[^9]
 
-_Xem thêm: [Đèn giao thông Tiểu Lục Nhân phiên bản cầu hôn và gia đình của Binh Đông](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
+_Xem thêm: [Đèn hiệu Tiểu Lục Nhân phiên bản cầu hôn và gia đình của Binh Đông](https://img.taipeitimes.com/images/2018/05/10/P02-180510-pic2B.jpg)_
 
-_Ảnh: Bên trái là phiên bản cầu hôn, bên phải là phiên bản gia đình; chú thích ảnh gốc ghi rõ nguồn ảnh từ Trung ương Thông xá, ảnh do "Taipei Times" cung cấp qua liên kết nóng gốc.[^9]_
+_Hình: Bên trái là phiên bản cầu hôn, bên phải là phiên bản gia đình; chú thích ảnh gốc ghi rõ nguồn ảnh từ Trung ương Thông xá, ảnh do 《Taipei Times》 cung cấp qua liên kết gốc.[^9]_
 
-Thành phố Chiayi thì đưa hình ảnh địa phương của cơm gà tây vào hệ thống đèn giao thông người đi bộ. Chính quyền thành phố tại ngã tư đường Dân Tộc - Văn Hóa, và ngã tư đường Trung Chính - Hưng Trung - Quang Hoa thử nghiệm lắp thêm hộp đèn, cho gà tây hiện diện dưới dạng hình ảnh động LED đi kèm Tiểu Lục Nhân, đồng thời kết hợp khẩu hiệu tuyên truyền an toàn giao thông.[^10] Chi tiết làm pháp này rất quan trọng: Xử Giao thông thành phố Chiayi tuyên bố rõ ràng, đèn giao thông người đi bộ liên quan đến an toàn, dẫn đường và nhận diện thống nhất, phải giữ nguyên hiển thị trạng thái thông hành bằng "người". Con gà tây được đặt trong hộp đèn bổ sung, chứ không thay thế Tiểu Lục Nhân.[^10]
+Thành phố Chiayi thì đưa hình ảnh địa phương của cơm gà tây vào hệ thống đèn hiệu người đi bộ. Chính quyền thành phố tại ngã tư đường Dân Tộc - Văn Hóa, và ngã tư đường Trung Chính - Hưng Trung - Quang Hoa thử nghiệm lắp thêm hộp đèn, cho gà tây hiện diện dưới dạng hình ảnh động LED bên cạnh Tiểu Lục Nhân, kèm theo khẩu hiệu tuyên truyền an toàn giao thông.[^10] Chi tiết của cách làm này rất quan trọng: Xử Giao thông thành phố Chiayi tuyên bố rõ ràng, đèn hiệu người đi bộ liên quan đến an toàn, dẫn đường và nhận diện thống nhất, phải giữ lại hình "người" để hiển thị trạng thái thông hành. Con gà tây được đặt trong hộp đèn bổ sung, chứ không thay thế Tiểu Lục Nhân.[^10]
 
-_Xem thêm: [Đèn giao thông sáng tạo Tiểu Lục Nhân gà tây tại ngã tư đường Văn Hóa - Dân Tộc thành phố Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
+_Xem thêm: [Đèn hiệu sáng tạo Tiểu Lục Nhân gà tây tại ngã tư đường Văn Hóa - Dân Tộc thành phố Chiayi](https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9150/835728/0f1c9334-e518-48af-a2db-3cbedcfee72d.jpg)_
 
-_Ảnh: Thành phố Chiayi lắp thêm hộp đèn hình ảnh gà tây bên cạnh đèn giao thông người đi bộ Tiểu Lục Nhân. Nguồn ảnh gốc từ Xử Giao thông chính quyền thành phố Chiayi.[^10]_
+_Hình: Thành phố Chiayi lắp thêm hộp đèn hình ảnh gà tây bên cạnh đèn hiệu người đi bộ Tiểu Lục Nhân. Nguồn ảnh gốc từ Xử Giao thông chính phủ thành phố Chiayi.[^10]_
 
-Thành phố Tân Trúc trong dịp "Tân Trúc qua năm tốt" năm 2026, cũng tại một ngã tư trong thành phố dẫn nhập hình ảnh ngựa bồng bềnh Rody. Xử Thương hiệu thành phố cho biết, thiết kế phải giữ nguyên chỉ thị rõ ràng của đèn đỏ, đèn xanh ban đầu, với tiền đề không ảnh hưởng đến độ nhận diện và an toàn giao thông, việc có mở rộng hay không sẽ tùy thuộc vào phản hồi người dân và hiệu quả thực tế.[^11] Từ tình yêu và gia đình của Binh Đông, gà tây của Chiayi, đến nhân vật lễ hội của Tân Trúc, phạm vi biến thể địa phương đã xa vượt khỏi câu hỏi ban đầu "Tiểu Lục Nhân đi nhanh hay chậm".
+Thành phố Tân Trúc trong dịp "Tân Trúc đón năm mới hạnh phúc" năm 2026, cũng tại một ngã tư trong thành phố dẫn nhập hình ảnh Rody ngựa bồng bềnh. Xử Thương hiệu thành phố cho biết, thiết kế phải giữ lại chỉ thị rõ ràng của đèn đỏ, đèn xanh gốc, với tiền đề không ảnh hưởng đến độ nhận diện và an toàn giao thông, việc có mở rộng hay không vẫn sẽ tùy theo phản hồi của người dân và hiệu quả thực tế.[^11] Từ tình yêu và gia đình của Binh Đông, gà tây của Chiayi, đến nhân vật lễ hội của Tân Trúc, phạm vi biến thể địa phương đã xa vượt ra khỏi câu hỏi ban đầu "Tiểu Lục Nhân đi nhanh hay không".
 
-> 📝 **Ghi chú người bảo tàng**: Phần khó nhất của đặc sắc địa phương, không phải là nghĩ ra một nhân vật dễ thương, mà là sau khi nhân vật xuất hiện, người đi bộ vẫn能在 một cái nhìn hiểu được "lúc này có thể qua đường hay không".
+> 📝 **Ghi chú người bảo tàng**: Phần khó nhất của đặc sắc địa phương, không phải là nghĩ ra một nhân vật dễ thương, mà là sau khi nhân vật xuất hiện, người đi bộ vẫn có thể trong một cái nhìn hiểu được "lúc này có thể qua hay không".
 
 ## Từ đèn tín hiệu đến truyền thuyết đô thị
 

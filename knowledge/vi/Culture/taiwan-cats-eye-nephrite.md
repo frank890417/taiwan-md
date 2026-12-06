@@ -1,17 +1,17 @@
 ---
-title: 'Đài Loan Mắt Mèo: Cách một dải sáng đi từ mỏ đá thạch nhũng ở Hualien tới ký ức địa phương'
-description: 'Đài Loan Mắt Mèo chỉ tới loại thạch nhũng Đài Loan (nephrite) tại khu vực Phong Thượng, Hualien, hiển thị hiệu ứng chatoyancy. Dải sáng đến từ sự phối hợp của sợi đẳng hướng và mài chỉnh cong, cũng kéo theo lịch sử của mỏ thạch nhũng, công nhân mỏ, gia đình chế tạo, nghệ thao đá và bảo tồn bởi các bảo tàng địa phương. Bài viết bắt đầu từ một dải sáng di chuyển, phân biệt giữa khoá học và hiệu ứng mắt mèo, rồi quay lại cách một mỏ trở thành ký ức địa phương.'
+title: 'Mắt mèo Đài Loan: Một tia sáng đi từ mạch khoáng Hoa Liên vào ký ức địa phương'
+description: 'Mắt mèo Đài Loan không phải là tên gọi khác của đá mắt mèo xanh lục, mà là một biến thể thị giác hiển thị hiệu ứng mắt mèo trong đá chớp Đài Loan tại khu vực Phong Điền, Hoa Liên: những sợi khoáng xếp song song trong đá, sau khi được mài vát theo hướng chính xác mới tạo ra một dải sáng di chuyển theo ánh sáng. Từ những viên ngọc đi kèm bị coi là đá thải bên cạnh mỏ amiăng vào thập niên 1930, đến khi tái xuất hiện vào năm 1956, đạt đỉnh cao khai thác vào năm 1975, rồi đến hình ảnh thợ mỏ vác đá xuống núi và tiếng mài ngọc tại các xưởng gia đình, đằng sau một tia sáng là cả một quá trình lao động và ký ức địa phương của một vùng mỏ.'
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'Đài Loan Mắt Mèo',
-    'Đài Loan Ngọc Trai',
-    'Mắt Mèo Thạch Nhũng',
-    'Phong Thượng Ngọc Trai',
-    'Hualien',
-    'Khoá Học',
-    'Đá Thạch Nhũng',
+    'Mắt mèo Đài Loan',
+    'Ngọc Đài Loan',
+    'Đá chớp mắt mèo',
+    'Ngọc Phong Điền',
+    'Hoa Liên',
+    'Khoáng vật',
+    'Chạm khắc ngọc',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Cảnh quan miền núi của Hualien, khu vực chứa mỏ đá thạch nhũng Đài Loan'
+imageAlt: 'Cảnh quan vùng núi huyện Hoa Liên, khu vực tọa lạc của các mạch đá chớp Đài Loan'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-23T22:11:54+08:00'
+translatedAt: '2026-12-06T04:36:48.953705+00:00'
 ---
 
 # Đài Loan Mắt Mèo: Cách một dải sáng đi từ mỏ đá thạch nhũng ở Hualien tới ký ức địa phương

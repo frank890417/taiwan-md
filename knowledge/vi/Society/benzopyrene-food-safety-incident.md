@@ -1,14 +1,15 @@
 ---
-title: 'Sự cố an toàn thực phẩm benzo[a]pyrene: biết 19 ngày mới báo, 1.322 cửa hàng cuối cùng mới được tính vào danh sách'
-description: 'Tháng 7/2026, một lô dầu đậu nành của Trung Liên Du Chi bị phát hiện chứa benzo[a]pyrene vượt ngưỡng gấp bốn lần, kéo theo 1.322 cửa hàng hạ nguồn và bữa trưa học đường của nhiều trường bị ảnh hưởng. Trung Liên đã biết chuyện từ ngày 11/6 nhưng đến 30/6 mới báo cho cơ quan chủ quản — 19 ngày đó, về mặt pháp lý rất khó bị xem là trễ hạn. Luật An toàn Thực phẩm để cho chính doanh nghiệp tự quyết định "khi nào thì phải cho biết", và đó mới là chỗ khó sửa hơn cả việc truy trách nhiệm.'
+article: 'knowledge/Society/苯駢芘食安事件.md'
+title: 'Vụ Benzo[a]pyrene an toàn thực phẩm: Nắm thông tin 19 ngày mới báo cáo, 1.322 cửa hàng cuối cùng mới được tính vào danh sách'
+description: 'Giới hạn pháp định 2,0 microgram, lô dầu salad đậu nành của Trung Liên Dầu Mỡ kiểm xuất 8,1 microgram, vượt chuẩn khoảng 4 lần. Tháng 7 năm 2026, tên hóa chất khó phát âm Benzo[a]pyrene biến thành hành động toàn dân kiểm tra hóa đơn, 1.322 cửa hàng bán lẻ bị yêu cầu gác kệ hàng hóa. Luật An toàn thực phẩm yêu cầu doanh nghiệp khi phát hiện nguy hại phải "ngay lập tức" báo cáo, nhưng không định nghĩa gì là "phát hiện": Trung Liên ngày 11/6 nắm tin, đến 30/6 mới báo cáo, 19 ngày đó về mặt pháp lý khó kết định là quá hạn. Một tháng sau, dự thảo sửa luật đưa quy định 24 giờ vào.'
 date: 2026-07-26
 category: 'Society'
 tags:
   [
     'An toàn thực phẩm',
     'Benzo[a]pyrene',
-    'Trung Liên Du Chi',
-    'Luật An toàn Thực phẩm',
+    'Trung Liên Dầu Mỡ',
+    'Luật An toàn thực phẩm',
     'Chế độ giám sát',
     'Quyền lợi người tiêu dùng',
     '2026',
@@ -17,14 +18,12 @@ subcategory: '法律與制度'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-07-28
-lastHumanReview: false
-researchReport: reports/research/2026-07/苯駢芘食安事件.md
+lastHumanReview: true
+researchReport: 'reports/research/2026-07/苯駢芘食安事件.md'
 readingTime: 15
 image: '/article-images/society/soybean-oil-meal-beans-2013.webp'
 imageCredit: 'United Soybean Board'
-relatedDiary:
-  - 2026-07-26-194415-manual
-  - 2026-07-28-113257-manual
+relatedDiary: ['2026-07-26-194415-manual', '2026-07-28-113257-manual']
 sporeLinks:
   - id: 163
     platform: 'threads'
@@ -34,11 +33,12 @@ sporeLinks:
     platform: 'x'
     date: '2026-07-27'
     url: 'https://x.com/taiwandotmd/status/2081744559860818133'
+curation: 'verified'
 translatedFrom: 'Society/苯駢芘食安事件.md'
-sourceCommitSha: '69b3afd9'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:da39db3f5bf79f35'
 sourceBodyHash: 'sha256:03c7ddf0f1c105ec'
-translatedAt: '2026-07-31T15:18:10Z'
+translatedAt: '2026-12-06T05:54:07.188236+00:00'
 ---
 
 # Sự cố an toàn thực phẩm benzo[a]pyrene: biết 19 ngày mới báo, 1.322 cửa hàng cuối cùng mới được tính vào danh sách

@@ -1,14 +1,14 @@
 ---
-title: 'Sự kiện Lin Shuangwen: Đế quốc Thanh học cách cai trị Đài Loan một lần nữa'
-description: 'Từ cuối năm 1786, sự kiện Lin Shuangwen tại khu vực trung tâm Đài Loan không chỉ là một cuộc nổi dậy mà còn buộc Đế quốc Thanh phải điều chỉnh chính sách cảng, thổ nhập và thành trì ở Đài Loan.'
+title: 'Sự kiện Lâm Sảng Văn: Cách Đế quốc nhà Thanh học lại phương thức quản trị Đài Loan'
+description: 'Bắt đầu từ cuối năm 1786 tại miền trung, sự kiện Lâm Sảng Văn không chỉ là một cuộc biến loạn dân sự được triều đình nhà Thanh gọi là đã bình định, mà còn buộc đế quốc phải thay đổi chính sách cảng biển, chế độ đồn điền và xây dựng thành trì tại Đài Loan.'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'Sự kiện Lin Shuangwen',
-    'Thời kỳ Thanh triều',
-    'Nổi dậy',
-    'Cai trị Đài Loan',
+    'Lâm Sảng Văn',
+    'thời kỳ nhà Thanh cai trị',
+    'biến loạn dân sự',
+    'quản trị Đài Loan',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -19,107 +19,119 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'ef8369ee'
-sourceContentHash: 'sha256:8769d861b656bda2'
-sourceBodyHash: 'sha256:e4ff63840e8f7331'
-translatedAt: '2026-09-17T06:43:40+08:00'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:f71ad61008d61c9c'
+sourceBodyHash: 'sha256:c6270640e6c62260'
+translatedAt: '2026-12-06T08:20:24+08:00'
 ---
 
-> **30 giây tóm tắt:** Cuối năm 1786, xung đột tại thành trì lớn Đại Lý ở Trung Hóa bùng phát thành một trong những cuộc nổi dậy quy mô lớn nhất thời kỳ Thanh triều tại Đài Loan. Hành động của Lin Shuangwen, Zhuang Dacian và Jin Niang buộc triều đình phải điều quân xuất quân, đồng thời sau chiến tranh điều chỉnh lại chính sách cảng, thổ nhập và thành trì. Bài viết này không chỉ viết về sự kiện như một cuộc "đàn áp nổi dậy", mà còn điều tra cách một cuộc chiến thay đổi cách đế quốc cai trị Đài Loan.
+> **Tóm tắt trong 30 giây:** Cuối năm 1786, xung đột địa phương tại Đại Lý Khôi (Dali Kui), Chương Hóa đã leo thang thành một trong những cuộc biến loạn dân sự quy mô lớn nhất thời kỳ nhà Thanh cai trị Đài Loan. Các hoạt động của Lâm Sảng Văn (Lin Shuangwen), Trang Đại Điền (Zhuang Datian) và Kim Nương (Jin Niang) đã buộc triều đình nhà Thanh phải điều binh vượt tỉnh, đồng thời tái sắp xếp các bến phà đối diện, chế độ đồn điền và chính sách xây dựng thành trì sau chiến tranh. Bài viết này không chỉ mô tả sự kiện như một cuộc "quân Thanh bình loạn", mà còn truy vấn cách một cuộc chiến đã thay đổi phương thức quản trị Đài Loan của đế quốc như thế nào.
 
-Cuối năm 1786, Lin Shuangwen tại thành trì Đại Lý ở Trung Hóa bị kéo vào một xung đột không nhất thiên do chính ông gây ra. Đến tháng 1 năm 1787, xung đột đã chiếm lĩnh thành phố Trung Hóa, kéo theo sự chú ý quân sự của Đế quốc Thanh tới phía tây Đài Loan.[^1] Vào mùa xuân năm 1788, Lin Shuangwen bị bắt giữ và được đưa đi Bắc Kinh bằng xe tù.[^2]
+Cuối năm 1786, Lâm Sảng Văn tại Đại Lý Khôi, Chương Hóa đã bị cuốn vào một cuộc xung đột địa phương vốn dĩ không nhất thiết do ông khởi xướng. Đến tháng 1 năm 1787, cuộc xung đột này đã đánh chiếm được huyện thành Chương Hóa, kéo sự chú ý quân sự của Đế quốc nhà Thanh về phía nửa phía Tây của Đài Loan. [^1] Vào mùa xuân năm 1788, Lâm Sảng Văn bị bắt và bị áp giải bằng xe tù đến Bắc Kinh. [^2]
 
-Phiên bản lịch sử dễ bị viết thành "quân Thanh đàn áp nổi dậy", nhưng câu hỏi thực sự xứng đáng được điều tra là: tại sao một hòn đảo từng bị đế quốc coi là biên lãnh, ít khi đầu tư nhiều vào cai trị, lại khiến triều đình phải điều quân xuất biển trong hơn một năm, cuối cùng thay đổi chính sách cảng, thổ nhập và thành trì?[^3]
+Lịch sử đoạn này rất dễ bị viết thành "quân Thanh bình định biến loạn", nhưng điều thực sự đáng để truy vấn là một việc khác: Tại sao một hòn đảo vốn bị đế quốc coi là vùng biên viễn, lâu nay không muốn đầu tư quá nhiều chi phí quản trị, lại có thể khiến triều đình nhà Thanh phải điều binh vượt biển trong hơn một năm, và cuối cùng còn làm thay đổi cả chính sách cảng biển, chế độ đồn điền và phòng thủ thành trì? [^3]
 
-> **Câu lạnh người:** Kết cục của sự kiện Lin Shuangwen dường như trở lại trạng thái ban đầu, nhưng thực ra nó đã khiến Đế quốc Thanh không thể cai trị Đài Loan bằng cách cũ nữa.
+> **Câu cốt lõi phản trực giác:** Kết cục của sự kiện Lâm Sảng Văn tưởng chừng như khôi phục lại trạng thái cũ, nhưng thực tế nó đã khiến Đế quốc nhà Thanh không thể quản trị Đài Loan theo phương thức cũ được nữa.
 
-## Từ truyền thuyết đến mất kiểm soát địa phương
+## Từ việc truy quét hội đảng đến mất kiểm soát địa phương
 
-Lin Shuangwen sinh ở Phúc Kiến, Bắc Trùng, Hoa Bình, sau đó theo cha lên Đài Loan và lập nông nghiệp tại thành trì Đại Lý ở Trung Hóa. StoryStudio tổng hợp lời khai của ông sau khi bị bắt, chỉ ra rằng vào tháng 8 năm 1751 (niên hiệu Qianlong 51), ông gia nhập Hội Thiên Địa, ban đầu chỉ là để hỗ trợ lẫn nhau trong xã hội địa phương. Sau đó, chính quyền địa phương truy quét Hội, những kẻ thuế lạng dụng quyền lực để thuế lòng, nhà của đồng chủ Lin Phà cũng bị cháy đốt, xung đột từ việc giải tán và truy quét biến thành vũ trang chống chính quyền.[^4]
+Lâm Sảng Văn vốn có quê quán tại Bình Hòa, Chương Châu, Phúc Kiến, thời trẻ theo cha vượt biển sang Đài Loan và khai khẩn đất đai tại Đại Lý Khôi, Chương Hóa. StoryStudio đã tổng hợp lời khai của ông sau khi bị bắt, chỉ ra rằng vào tháng 8 năm Càn Long thứ 51, ông đã gia nhập Thiên Địa Hội nhằm mục đích tương trợ lẫn nhau trong xã hội địa phương. Sau đó, quan phủ địa phương tiến hành truy quét các hội đảng, nha dịch thừa cơ tống tiền, nhà cửa của những người đồng hành với Lâm Sảng Văn như Lâm Phán (Lin Pan) lại bị quân lính đốt phá, khiến xung đột từ việc kết xã và truy quét đã biến thành cuộc kháng cự vũ trang chống quan. [^4]
 
-Không thể đơn giản hoá "Hội Thiên Địa" thành một tổ chức phản loạn mới xuất hiện. Xã hội Đài Loan thời Thanh là xã hội di cư mới, năng lực hành chính của chính quyền địa phương, mối quan hệ dân tộc và lợi ích đất đai liên tục ràng buộc lẫn nhau. Khi quyền lực nhà nước mở rộng truy quét dưới danh nghĩa điều tra, những tiếng thì thầm tích lũy từ trước đó đã tìm thấy kẻ thù chung. Tóm tắt nghiên cứu từ Thư viện Đệ Nghệ cũng liệt kê những biện pháp truy quét quá khích của chính quyền là một nguyên nhân quan trọng dẫn đến sự bùng phát.[^5]
+Ở đây không thể đơn giản hóa "Thiên Địa Hội" thành một tổ chức phản loạn đột ngột xuất hiện. Đài Loan thời nhà Thanh là một xã hội di dân khai khẩn, nơi năng lực hành chính của quan phủ địa phương, quan hệ tộc người và lợi ích đất đai đan xen chặt chẽ với nhau. Khi quyền lực công mở rộng việc truy bắt dưới danh nghĩa điều tra, những oán hận địa phương vốn phân tán đã có một kẻ thù chung. Các tóm tắt nghiên cứu được lưu trữ tại Thư viện trực tuyến Hoa Nghệ (華藝線上圖書館) cũng liệt kê các biện pháp truy bắt quá khích của quan phủ là nguyên nhân quan trọng khiến sự kiện lan rộng. [^5]
 
-> **📝 Ghi chú biên tập viên**
-> Lin Shuangwen không phải là nhân vật trung tâm từ đầu. Ông là người được đưa lên phía trước sau khi trật tự địa phương sụp đổ. Đặt lại thứ tự này, sự kiện không còn là câu chuyện một anh hùng đột ngột lãnh đạo mọ người, mà là xung đột địa phương mất kiểm soát trước khi có bất kỳ cơ chế nào để kiềm chế, khiến nhân vật phải trở thành biểu tượng.
+> **📝 Ghi chú của người giám tuyển**
+> Lâm Sảng Văn không đứng ở trung tâm sân khấu lịch sử ngay từ đầu. Ông bị đẩy lên phía trước đám đông sau khi trật tự địa phương đã mất hiệu lực. Nếu đặt trình tự này trở lại, sự kiện sẽ không còn là câu chuyện về một nhân vật anh hùng đột ngột tập hợp quần chúng, mà là một cuộc xung đột địa phương mất đi các thiết chế có thể kiềm chế nó, khiến các nhân vật buộc phải trở thành ngọn cờ.
 
-Tháng 11 năm 1751 (niên hiệu Qianlong 51), Lin Shuangwen lên cờ chống chính quyền. Đầu năm 1787, những người khởi cúng đã chiếm lĩnh Trung Hóa, giết chết tổng trấn Đài Loan Sun Jingxuan. Những người đồng hành ở phía bắc tiếp tục xông vào Trung Hóa, trong khi phía nam Zhuang Dacian tụ hợp người theo, khu vực Thăng Phong trở thành một chiến tuyến riêng. Triển lãm chủ đề lịch sử tại Viện Văn hóa Đài Loan gắn kết những vụ cưỡng tiếp và phản hồi, cho thấy sự kiện không chỉ là bất khủng lênh của một làng mà là cuộc chiến khu vực nhanh chóng kết nối.[^1]
+Tháng 11 năm Càn Long thứ 51, Lâm Sảng Văn phất cờ kháng quan. Đầu năm 1787, những người khởi nghĩa đánh chiếm Chương Hóa, giết chết Tri phủ Đài Loan Tôn Cảnh Toại (Sun Jingsuì). Phe hưởng ứng ở phía Bắc tiếp tục tiến đánh Trúc Khiệm (Zhukie), trong khi ở phía Nam có Trang Đại Điền tập hợp hội chúng, khiến chiến sự tại vùng Phượng Sơn trở thành một mặt trận riêng biệt. Triển lãm chủ đề lịch sử của Bảo tàng Văn học Quốc gia Đài Loan đã xâu chuỗi các cuộc công thành và hưởng ứng này lại với nhau, cho thấy đây không phải là một cuộc bạo động của một ngôi làng đơn lẻ, mà là một cuộc chiến mang tính khu vực kết nối nhanh chóng. [^1]
 
-## Một thành trì vì sao kiên cường đến vậy?
+## Tại sao một tòa thành lại thủ vững lâu đến vậy?
 
-Quân của Lin Shuangwen từng vây hãm thành trì Lãn Lô trong một thời gian dài. Báo chí tiếng Anh cho biết, sau khi mất thành trì, Lãn Lô bị vây hãm khoảng sáu tháng, quân viện của triều đình gửi đi chỉ tiến bộ hạn chế, buộc phải chuyển sang phòng thủ. Chi tiết này rất quan trọng vì nó cho thấy cuộc chiến không phải là viện quân Thanh xuất quân tới Đài Loan là ngay lập tức kết thúc, mà là kết quả của sự kết hợp giữa thành trì, lương thực, viện quân và địa hình.[^3]
+Quân đội của Lâm Sảng Văn đã bao vây thành Chư La (Zhuluo) trong một thời gian dài. Các báo cáo tiếng Anh chỉ ra rằng sau khi thất thủ, Chư La lại bị bao vây thêm khoảng sáu tháng, viện binh do triều đình nhà Thanh phái đến có tiến triển hạn chế và buộc phải chuyển sang thế phòng ngự. Chi tiết này rất quan trọng vì nó cho thấy chiến tranh không kết thúc ngay lập tức khi quân Thanh vừa đặt chân đến Đài Loan, mà cục diện chiến trận được quyết định bởi sự kết hợp giữa thành trì địa phương, lương thực, viện binh và địa hình. [^3]
 
-![Bản đồ giải phóng Lãn Lô trong "Bản đồ chiến tranh đàn áp Đài Loan", mô tả trận chiến của quân Thanh phá vây thành trì và hình dạng thành trì. Ảnh là tài liệu Wikimedia Commons thuộc phạm vi công cộng, sử dụng trực tiếp từ URL nóng. [^10]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
+![Hình ảnh giải vây Chư La trong "Bình định Đài Loan Chiến đồ", mô tả chiến trường phá vòng vây của quân Thanh và địa hình thành trì. Hình ảnh thuộc phạm vi công cộng của Wikimedia Commons, sử dụng trực tiếp liên kết nóng.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg)
 
-Sau này Lãn Lô được đổi tên thành Gia Dĩ, thường được ghi nhận là kết quả của sự tán dương của Hoàng đế Thanh dành cho cư dân bảo vệ thành trì. Dù tên địa danh vẫn còn tồn tại, nhưng cũng để lại một vấn đề khác: khi một thành trì được đổi tên nhờ giúp chính quyền bảo vệ, cách sống còn của cư dân địa phương được viết lại thành câu chuyện trung thành của đế quốc?[^4]
+_Nguồn ảnh: Wikimedia Commons, phạm vi công cộng. [^10]_
 
-Triều đình liên tiếp sai thuyền và tổng quản ra biển để điều quân, nhưng vẫn không thể kết thúc nhanh chóng. Cho đến khi Fu Kang'an dẫn dắt lực lượng điều tuyển xuất quân, tình huống dần chuyển hướng. Các nguồn khác nhau không đồng nhất về cấu trúc và số lượng quân đội, vì vậy bài viết không đưa ra một con số duy nhất như câu trả lời, mà chỉ xác nhận các nguồn đồng thời chỉ về sự thật: triều đình phải sử dụng lực lượng liên tỉnh và mất hơn một năm để kiểm soát lại Đài Loan.[^3] [^5]
+Chư La sau này đổi tên thành Gia Nghĩa (Chiayi), thường được ghi nhận là kết quả từ việc Hoàng đế Càn Long khen thưởng cư dân đã thủ vững thành. Địa danh này vẫn được sử dụng cho đến nay, nhưng cũng để lại một tầng vấn đề khác: Khi một tòa thành nhận được cái tên mới nhờ hỗ trợ quan phủ thủ thành, thì sự lựa chọn sinh tồn của cư dân địa phương đã được viết lại như thế nào thành câu chuyện trung nghĩa của đế quốc? [^4]
 
-> **📝 Ghi chú biên tập viên**
-> Ý nghĩa của Lãn Lô không chỉ nằm ở "đã bảo vệ được". Nó cho thấy Đế quốc nhìn thấy rằng thành trì, cảng biển và xã hội địa phương của Đài Loan phải được cai trị đồng thời, không thể chỉ bằng một lệnh cấm. Những chính sách sau này về cảng, thổ nhập và thành trì đều là kết quả của thành trì đẩy trọng lượng xã hội địa phương trở lại trước mặt Đế quốc.
+Triều đình nhà Thanh lần lượt phái Thủy Lục Đề đốc và Tổng đốc vượt biển đến chỉ huy quân đội, nhưng vẫn không thể kết thúc chiến sự nhanh chóng. Mãi cho đến khi Phúc Khang An (Fu Kang'an) dẫn đầu lực lượng tinh nhuệ được điều động xuyên tỉnh đến Đài Loan, cục diện mới dần đảo ngược. Các nguồn khác nhau có ghi chép không hoàn toàn thống nhất về biên chế và quân số, do đó bài viết này không coi một con số duy nhất là đáp án duy nhất, mà chỉ xác nhận sự thật mà các nguồn đều chỉ ra: Triều đình nhà Thanh phải huy động lực lượng xuyên tỉnh và mất hơn một năm mới có thể tái kiểm soát Đài Loan. [^3] [^5]
 
-## Tài liệu không chỉ có Lin Shuangwen
+> **📝 Ghi chú của người giám tuyển**
+> Ý nghĩa của Chư La không chỉ nằm ở việc "đã thủ vững". Nó khiến đế quốc nhận thấy rằng, các thành trì, cảng biển và xã hội địa phương tại Đài Loan phải được quản trị cùng nhau, chứ không thể chỉ dựa vào một tờ lệnh cấm. Các chính sách về cảng biển, chế độ đồn điền và phòng thủ thành trì sau này đều là kết quả của việc tòa thành này đã đẩy sức nặng của xã hội địa phương trở lại trước mặt đế quốc.
 
-Nghiên cứu của Viện Bảo tàng Quốc gia đưa mắt từ nhà lãnh đạo đến các chiến sĩ, cố vấn và nhân vật cơ sở. Bài viết chỉ ra rằng, ngoài ghi chép chiến sự, tài liệu Thanh còn lưu lại nhiều người chơi then chốt trong sự kiện. Những người này không nhất thiên nằm trong giáo khoa sau này, nhưng cho phép chúng ta thấy một cuộc nổi dậy như thế nào dựa trên thông tin, lời khai, mạng lưới địa phương và phân công quân sự. [^6]
+## Trong hồ sơ không chỉ có Lâm Sảng Văn
 
-Trong số đó, vai trò mạnh mẽ nhất là Jin Niang, phụ nữ của xã hội dân tộc Thượng Dần ở Thăng Phong. Dựa trên lời khai của cô sau khi bị bắt giữ, StoryStudio mô tả cách cô do đánh dấu số phận và hoạt động thờ cúng, được Zhuang Dacian thuê làm quan sát nữ. Cô không phải là một "đại diện nữ nhiên dân bản địa" xuất hiện bất ngờ trong sự kiện, mà là người xâm nhập vào cuộc chiến thông qua kỹ năng, niềm tin và mối quan hệ địa phương của chính mình. [^4]
+Nghiên cứu của Bảo tàng Cố cung Quốc gia đã chuyển tầm nhìn từ các thủ lĩnh sang các quân sư, mưu sĩ và những nhân vật tầng lớp cơ sở. Bài viết chỉ ra rằng ngoài việc ghi chép chiến sự, các hồ sơ thời nhà Thanh còn để lại nhiều người đóng vai trò mắt xích trong sự kiện. Những nhân vật này không nhất thiết xuất hiện trong sách giáo khoa sau này, nhưng có thể giúp chúng ta thấy được một cuộc biến loạn dân sự đã vận hành dựa trên tình báo, lời khai, mạng lưới địa phương và sự phân công quân sự như thế nào. [^6]
 
-Câu chuyện của Jin Niang cũng nhắc nhở chúng ta rằng tài liệu không đồng nghĩa với sự thật minh bạch. Lời khai của cô được hình thành thành văn bản chính thức sau khi bị bắt, trong đó có lập luận bảo vệ bản thân và những hạn chế để lại bởi hệ thống điều tra. Việc chúng ta có thể đọc được cô không đồng nghĩa với việc chúng ta đã thực sự nghe thấy cô. Đây cũng là khoảng cách mà Viện Nghiên cứu Lịch sử Đài Loan của Viện Hàn lãm Trung ương phải duy trì khi truy tìm những nhân vật nhỏ trong số lượng lớn thư tịch và tài liệu. [^6]
+Trong đó, nhân vật đầy sức hút nhất là người phụ nữ tộc người bản địa Kim Nương (Jin Niang) thuộc xã Thượng Đạm Thủy ở Phượng Sơn. Dựa trên lời khai của bà sau khi bị áp giải, StoryStudio mô tả cách bà được phe Trang Đại Điền mời làm nữ quân sư nhờ vào việc vẽ bùa chữa bệnh và các hoạt động tế thần. Bà không phải là một "đại diện phụ nữ bản địa" xuất hiện thụ động trong sự kiện, mà đã tham gia vào cuộc chiến bằng kỹ thuật, tín ngưỡng và các mối quan hệ địa phương của mình. [^4]
 
-Nghiên cứu của Viện Hàn lãm Trung ương về Lịch sử Đài Loan thảo luận về cách Đế quốc Thanh sản xuất hình ảnh chiến tranh từ "Bản đồ đàn áp Đài Loan". Nghiên cứu chỉ ra rằng những hình ảnh này không chỉ là hồ sơ chiến trường, mà còn được sản xuất dưới lệnh của Hoàng đế Thanh để công bố thành tích quân sự của triều đình. Những hình ảnh về dân tộc bản địa, thành phố và địa hình của Đài Loan đều được đưa vào góc nhìn chiến thắng của Đế quốc. [^7]
+Câu chuyện của Kim Nương đồng thời nhắc nhở chúng ta rằng, hồ sơ không đồng nghĩa với sự thật minh bạch. Lời khai của bà là văn bản chính thức được hình thành sau khi bị bắt, trong lời kể có sự biện hộ cho bản thân, cũng có những hạn chế do chế độ thẩm vấn để lại. Việc đọc được về bà không có nghĩa là chúng ta đã nghe thấy tiếng nói của bà một cách trọn vẹn. Đây cũng là khoảng cách mà các nghiên cứu từ Cố cung phải duy trì khi truy tìm những nhân vật nhỏ bé từ lượng lớn tấu chương và hồ sơ. [^6]
 
-## Một bức tranh như thế nào biến chiến tranh thành chiến thắng?
+Nghiên cứu được đăng tải trên Viện Nghiên cứu Lịch sử Đài Loan thuộc Trung ương Nghiên cứu Viện (Academia Sinica) lại thảo luận về cách triều đình nhà Thanh tạo ra các hình ảnh chiến tranh từ cuốn "Bình định Đài Loan đồ". Nghiên cứu chỉ ra rằng những hình ảnh này không chỉ là ghi chép chiến trường, mà còn được chế tác dưới mệnh lệnh của Hoàng đế Càn Long nhằm tuyên truyền thành tựu quân sự của triều đình. Hình ảnh người bản địa Đài Loan, thành thị và địa hình trong tranh đều được đặt dưới góc nhìn chiến thắng của đế quốc. [^7]
 
-![Bản đồ chiến tranh "Đàn áp Đài Loan (7)" - Bắt giữ lãnh chúa nổi dậy Lin Shuangwen", năm 1793, do Yao Wenhan vẽ, thuộc sở hữu Viện Mỹ thuật Đài Loan. Ảnh là tài liệu Wikimedia Commons thuộc phạm vi công cộng, sử dụng trực tiếp từ URL nóng. [^12]](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
+## Một bức tranh biến chiến tranh thành chiến thắng như thế nào
 
-![Bản đồ chiến tranh "Đàn áp Đài Loan" - Bản đồ trận chiến tại Phướng Lễ, mô tả dãy núi, thành trì và sự sắp xếp quân đội trong cùng một khung cảnh. Ảnh là tài liệu Wikimedia Commons thuộc phạm vi công cộng, sử dụng trực tiếp từ URL nóng. [^11]](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
+!["Bình định Đài Loan Chiến đồ (Phần 7): Bắt sống nghịch thủ Lâm Sảng Văn", năm 1793, do Diêu Văn Hán (Yao Wenhan) và những người khác vẽ, thuộc sưu tập của Bảo tàng Mỹ thuật Quốc gia Đài Loan. Hình ảnh thuộc phạm vi công cộng của Wikimedia Commons, sử dụng trực tiếp liên kết nóng.](https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_the_rebel_chief_Lin_Shuangwen.jpg)
 
-Thông tin mô tả tác phẩm do Viện Mỹ thuật Đài Loan cung cấp qua Google Nghệ thuật & Văn hóa cho biết, "Bản đồ chiến tranh Đàn áp Đài Loan" ban đầu do Fu Kang'an vẽ phác theo lệnh Hoàng đế, sau đó giao cho các họa sĩ cung đình vẽ thành 12 bản đồ chiến tranh, hoàn thành vào năm 1793 và được Hoàng đế xem xét. Bộ sưu tập hình ảnh này sắp xếp địa lý chiến trường, kiến trúc, thực vật, nhân vật và động thái quân đội trong cùng một khung cảnh, đồng thời biến chiến sự thành bằng chứng thành công mà Hoàng đế có thể nhìn thấy. [^8]
+_Nguồn ảnh: Wikimedia Commons, phạm vi công cộng. [^12]_
 
-Nhân vật bị bắt giữ Lin Shuangwen không phải là nhân vật chính duy nhất. Cảnh quan rộng lớn hơn bao gồm đường núi, lính ngụy, con thú, cờ lá cờ và quân đội vây quanh ông. Sự sắp xếp này đặt thất bại cá nhân vào câu chuyện về sự phục hồi trật tự Đế quốc, biến "bắt giữ" thành dấu chấm hết cho toàn bộ cuộc chiến. Tuy nhiên, càng hoàn chỉnh bức tranh, chúng ta càng cần hỏi: những gì chưa được vẽ? Những ngôi nhà bị đốt, những người dân thiếu lương thực, những người dân bị buộc phải tham gia, và những người chết không có tên. [^7] [^8]
+![Tranh chiến trận Phương Liêu (Fangliao) trong "Bình định Đài Loan Chiến đồ", khung cảnh sắp xếp núi non, thành lũy và quân đội trong cùng một tầm nhìn. Hình ảnh thuộc phạm vi công cộng của Wikimedia Commons, sử dụng trực tiếp liên kết nóng.](https://commons.wikimedia.org/wiki/Special:FilePath/1787_Battle_at_Fangliao.jpg)
 
-Tài liệu Kho ký ức Văn hóa Quốc gia "Những dấu mộ tích còn lại của sự kiện Lin Shuangwen" mô tả sự kiện như một cuộc kháng chiến quy mô lớn và có ảnh hưởng tại Đài Loan thời kỳ Thanh, đồng thời chỉ ra rằng phản ứng quá khích của chính quyền địa phương là một yếu tố gây ra sự bùng phát. Những liệu lịch văn hóa địa phương như thế này có thể bổ sung ký ức ngoài chiến trường, nhưng những thuật ngữ như "cách mạng" hay "chống Thanh" vẫn cần được kiểm chứng với tài liệu của Viện Bảo tàng Quốc gia, luận văn học thuật và dữ liệu bảo tàng, chứ không thể dùng như câu trả lời duy nhất. [^9]
+_Nguồn ảnh: Wikimedia Commons, phạm vi công cộng. [^11]_
 
-> **📝 Ghi chú biên tập viên**
-> Đế quốc thường để lại nhiều nhất là cách họ mô tả chiến thắng. Khi nghiên cứu lịch sử Đài Loan, chúng ta cũng cần dời mắt tới những người ở mép của bức tranh chiến thắng. Những bản đồ chiến tranh vẽ rất chi tiết về địa hình và lực lượng, nhưng không bao giờ dành cho những ngôi nhà bị đốt, những người dân thiếu lương thực và những người chết không có tên một vị trí rõ ràng.
+Theo phần mô tả tác phẩm do Bảo tàng Mỹ thuật Quốc gia Đài Loan cung cấp qua Google Arts & Culture, bộ "Bình định Đài Loan Chiến đồ" ban đầu do Phúc Khang An vẽ phác thảo theo mệnh lệnh của Hoàng đế, sau đó giao cho các họa sĩ cung đình vẽ lại thành 12 bức tranh chiến trận, hoàn thành vào năm 1793 và dâng lên xem. Bộ hình ảnh này sắp xếp địa lý chiến trường, kiến trúc, thực vật, con người và sự chuyển động của quân đội trong cùng một tầm nhìn, đồng thời biến chiến sự thành bằng chứng về chiến thắng mà Hoàng đế có thể chiêm ngưỡng. [^8]
 
-## Sau sự kiện, Đài Loan được điều chỉnh lại
+Lâm Sảng Văn bị bắt trong tranh không phải là nhân vật duy nhất. Khung cảnh lớn hơn bao gồm thế núi, phục binh, ngựa, cờ xí và quân lính đang bao vây ông. Cách bố cục này đặt thất bại cá nhân vào trong dòng tự sự về việc khôi phục trật tự đế quốc, khiến việc "bắt sống" trở thành dấu chấm hết cho toàn bộ cuộc chiến. Tuy nhiên, hình ảnh càng hoàn chỉnh, chúng ta càng cần hỏi xem nó đã không vẽ gì: những ngôi nhà bị đốt cháy, dân thành thiếu lương thực, những hội chúng bị ép buộc tham gia, và cả những người chết mà không để lại tên tuổi. [^7] [^8]
 
-Việc bắt giữ Lin Shuangwen không đồng nghĩa với việc cai trị trở lại như năm 1786. Nghiên cứu từ Thư viện Đệ Nghệ tóm tắt những thay đổi sau sự kiện thành ba điểm chính. Đế quốc mở thêm cảng biển chính thức ở phía bắc Đài Loan, áp dụng hệ thống thổ nhập và cho phép xây dựng thành trì. Ba biện pháp này tiếp cận giao thông, sự vận động quân sự và phòng thủ thành phố, cho thấy Đế quốc đã bắt đầu coi Đài Loan như một không gian chiến lược cần quản lý lâu dài. [^5]
+Tài liệu 〈Bàn về di tích sự kiện Lâm Sảng Văn〉 được lưu giữ trong Kho lưu trữ Ký ức Văn hóa Quốc gia mô tả sự kiện này là một cuộc kháng quan quy mô lớn và có ảnh hưởng rộng tại Đài Loan trong niên hiệu Càn Long, đồng thời cũng chỉ ra rằng việc quan lại địa phương truy quét quá khích là một trong những yếu tố khiến tình hình lan rộng. Loại tư liệu văn hóa địa phương này có thể bổ sung những ký ức ngoài chiến trường, nhưng các thuật ngữ như "cách mạng" hay "phản Thanh" trong đó vẫn cần được đối chiếu với các nghiên cứu của Cố cung, luận văn học thuật và tư liệu bảo tàng, chứ không thể coi là lời giải thích duy nhất. [^9]
 
-Bài viết của Viện Bảo tàng Quốc gia cũng chỉ ra rằng, sau sự kiện, Đế quốc điều chỉnh lại cảng biển, ranh giới và hệ thống thổ nhập, đồng thời tích cực xây dựng thành trì. Điều đáng chú ý hơn là sự kiện khiến số lượng thư tịch, lệnh và tài liệu quân sự liên quan đến Đài Loan tăng đáng kể. Nói cách khác, sự kiện Lin Shuangwen không chỉ thay đổi chế độ hành chính của Đài Loan mà còn thay đổi mức độ ghi chép của Đài Loan trong các tài liệu của Đế quốc. [^6]
+> **📝 Ghi chú của người giám tuyển**
+> Thứ mà đế quốc để lại nhiều nhất thường là cách nó mô tả chiến thắng. Khi đọc lịch sử Đài Loan, chúng ta còn phải chuyển tầm nhìn sang những người ở rìa bức tranh chiến thắng. Tranh chiến trận vẽ địa hình và binh lực rất đầy đặn, nhưng sẽ không dành một vị trí rõ ràng tương tự cho những ngôi nhà bị cháy, dân thành thiếu lương hay những người chết không tên.
 
-Những chính sách này không phải đều là câu chuyện tiến bộ. Hệ thống thổ nhập đưa các dân tộc bản địa vào kế hoạch quân sự và cai trị, đồng thời tạo ra các tầng lớp mới và áp lực dân số. Cho phép xây dựng thành trì giúp thành phố phòng thủ tốt hơn, nhưng đồng nghĩa với việc Đài Loan bị đưa vào sự kiểm soát quân sự chặt chẽ hơn. Những chính sách có thể mang lại an ninh và hạn chế đồng thời, không thể chỉ dùng từ "phát triển" để tóm tắt. [^5]
+## Sau sự kiện, Đài Loan được tái sắp xếp
 
-## Tại sao hôm nay vẫn nên đọc lại?
+Việc Lâm Sảng Văn bị bắt không có nghĩa là việc quản trị quay trở lại trạng thái trước năm 1786. Nghiên cứu của Hoa Nghệ đã tổng hợp những thay đổi sau sự kiện thành ba điểm: Triều đình nhà Thanh mở thêm các bến phà chính thức ở phía Bắc Đài Loan, thực thi chế độ đồn điền (tún dīng), và nới lỏng chính sách xây dựng thành trì. Ba biện pháp này lần lượt chạm đến giao thông, huy động quân sự và phòng thủ đô thị, cho thấy triều đình nhà Thanh bắt đầu coi Đài Loan là một không gian chiến lược cần được quản lý lâu dài. [^5]
 
-Sự kiện Lin Shuangwen không phải là cùng một trải nghiệm lịch sử với sự kiện 228, Cuộc khủng hoả̉ng Trắng hay sự dân chủ hóa, và chúng ta không nên ép buộc chúng vào một đường thẳng. Tuy nhiên, nó nêu lên một câu hỏi thường xuyên lặp lại trong lịch sử Đài Loan: khi quyền lực trung ương coi địa phương như một khu vực cần được quản lý, xã hội địa phương sẽ phản hồi thế nào? Và khi trung ương bị buộc phải tăng cường năng lực cai trị, những chế độ mới thêm vào sẽ bảo vệ ai, hạn chế ai?
+Các bài viết từ Cố cung cũng chỉ ra rằng sau sự kiện, triều đình đã điều chỉnh lại các cảng phà đối diện, biên giới người bản địa và chế độ quản lý người bản địa (tún fān), đồng thời tích cực xây dựng thành trì. Đáng chú ý hơn, sự kiện này đã khiến lượng tấu chương, dụ chỉ và hồ sơ quân sự liên quan đến Đài Loan tăng lên đáng kể. Nói cách khác, sự kiện Lâm Sảng Văn không chỉ thay đổi thể chế của Đài Loan, mà còn thay đổi cả mật độ ghi chép về Đài Loan trong biên niên sử của đế quốc. [^6]
 
-Lin Shuangwen cuối cùng cũng bị đưa đi Bắc Kinh, Jin Niang và những người khác để lại dấu vết trong lời khai và tài liệu. Đế quốc viết cuộc chiến này thành một trận chiến hoàn hảo, trong khi địa phương để lại bức tường thành, bia ký và tên địa danh, và những nhà nghiên cứu sau này tìm kiếm tiếng nói bị áp đặt trong những khoảng trống của tài liệu. Điều này không phải là sự đối lập đơn giản giữa "chính thức" và "phi chính thức", mà là sự công nhận rằng cùng một sự kiện tồn tại đa bộ nhớ đồng thời. [^2] [^4]
+Những chính sách này không hoàn toàn là những câu chuyện tiến bộ. Chế độ đồn điền đưa các tộc người bản địa vào sự sắp xếp quân sự và quản trị, đồng thời cũng hình thành nên các tầng lớp giai cấp và áp lực dân số mới. Việc cho phép xây dựng thành trì giúp đô thị dễ phòng thủ hơn, nhưng cũng có nghĩa là Đài Loan bị đặt dưới sự kiểm soát quân sự chặt chẽ hơn. Chính sách có thể mang lại cả sự an toàn lẫn sự ràng buộc, không thể chỉ dùng duy nhất từ "xây dựng" để khái quát hóa. [^5]
 
-Vì vậy, tầm quan trọng của sự kiện Lin Shuangwen không chỉ nằm ở việc nó là một trong những cuộc nổi dậy lớn nhất thời kỳ Thanh. Nó giống như một cuộc kiểm tra áp lực, đo lường cách cai trị của Đế quốc Thanh đã không còn đủ dùng tại Đài Loan. Sau khi sự kiện được đàn áp, cảng, thổ nhập, thành trì và tài liệu đều thay đổi. Hòn đảo không được giải phóng, nhưng nó bị buộc phải trở nên rõ ràng hơn trong tính toán của Đế quốc.
+## Tại sao ngày nay vẫn đáng để đọc lại?
+
+Sự kiện Lâm Sảng Văn không cùng một loại trải nghiệm lịch sử với sự kiện 228, Khủng bố Trắng hay quá trình dân chủ hóa, nên không thể vì tính liên tục mà cố tình xếp chúng thành một đường thẳng. Nhưng nó đặt ra một câu hỏi thường xuyên xuất hiện trong lịch sử Đài Loan: Khi quyền lực trung ương coi địa phương là vùng biên viễn cần được quản lý, xã hội địa phương sẽ phản ứng thế nào? Và khi trung ương buộc phải tăng cường năng lực quản trị, thì những thể chế mới được thêm vào sẽ bảo vệ ai và hạn chế ai?
+
+Bản thân Lâm Sảng Văn cuối cùng bị áp giải đến Bắc Kinh, còn Kim Nương và những người khác chỉ để lại những mảnh vụn trong lời khai và hồ sơ. Triều đình nhà Thanh viết cuộc chiến này thành "Thập toàn võ công", địa phương để lại những bức tường thành, bia ký và địa danh, còn các nhà nghiên cứu sau này tìm lại những tiếng nói bị đè nén đó từ những kẽ hở của hồ sơ. Đây không phải là sự đối lập đơn giản giữa "chính thống" và "dân gian", mà là thừa nhận rằng cùng một sự kiện có thể tồn tại nhiều tầng ký ức song hành. [^2] [^4]
+
+Vì vậy, tầm quan trọng của sự kiện Lâm Sảng Văn không chỉ nằm ở chỗ nó là một trong những cuộc biến loạn lớn nhất thời kỳ nhà Thanh cai trị. Nó giống như một bài kiểm tra áp lực (stress test), cho thấy phương thức quản trị ban đầu của Đế quốc nhà Thanh đã không còn đủ sức đáp ứng tại Đài Loan. Sau khi sự kiện được bình định, cảng biển, chế độ đồn điền, phòng thủ thành trì và các hồ sơ lưu trữ đều thay đổi. Hòn đảo không vì thế mà có được tự do, nhưng buộc phải trở nên rõ ràng hơn trong các tính toán của đế quốc.
+
+## Đọc thêm
+
+Có thể đọc thêm các nghiên cứu hồ sơ của Cố cung, phân tích hình ảnh về "Bình định Đài Loan đồ" của Viện Nghiên cứu Lịch sử Đài Loan (Academia Sinica), và các triển lãm chủ đề thời kỳ nhà Thanh của Bảo tàng Văn học Quốc gia Đài Loan. Ba nguồn này lần lượt cung cấp các phương pháp đọc lịch sử khác nhau thông qua hồ sơ, hình ảnh và trưng bày văn học.
+
+- [Lâm Sảng Văn](/people/林爽文) — Nhân vật chính của sự kiện
 
 ## Tài liệu tham khảo
 
-[^1]: [Viện Văn hóa Đài Loan: Thời kỳ Thanh (1684-1895)](https://tlvm.nmtl.gov.tw/zh/Theme/ExhibitionArticleCont?Exbid=239) — Triển lãm chủ đề lịch sử của Viện Văn hóa Đài Loan, tổng hợp nguyên nhân, phạm vi tấn công, quá trình đàn áp và bối cảnh địa danh Gia Dĩ của sự kiện Lin Shuangwen.
+[^1]: [Bảo tàng Văn học Quốc gia Đài Loan: Thời kỳ nhà Thanh cai trị (1684-1895)](https://tlvm.nmtl.gov.tw/zh/Theme/ExhibitionArticleCont?Exbid=239) — Triển lãm chủ đề lịch sử tại Bảo tàng ảo Văn học Đài Loan của Bảo tàng Văn học Quốc gia Đài Loan, tổng hợp nguyên nhân, phạm vi công thành, quá trình bình định và bối cảnh địa danh Gia Nghĩa của sự kiện Lâm Sảng Văn.
 
-[^2]: [Viện Văn hóa Đài Loan: Thời kỳ Thanh (1684-1895)](https://tlvm.nmtl.gov.tw/zh/Theme/ExhibitionArticleCont?Exbid=239) — Hồ sơ triển lãm ghi nhận hành trình đưa Lin Shuangwen và những người khác đi Bắc Kinh sau khi bị bắt, đồng thời thu thập tài liệu miêu tả hoàn cảnh khó khăn của dân chúng và quân dân do các nhà văn thời Thanh mô tả.
+[^2]: [Bảo tàng Văn học Quốc gia Đài Loan: Thời kỳ nhà Thanh cai trị (1684-1895)](https://tlvm.nmtl.gov.tw/zh/Theme/ExhibitionArticleCont?Exbid=239) — Triển lãm chủ đề chính thức ghi lại hành trình áp giải Lâm Sảng Văn và những người khác đến Bắc Kinh, đồng thời thu thập các tài liệu văn bản của văn nhân thời Thanh mô tả sự khổ cực của binh lính và dân chúng.
 
-[^3]: [Taipei Times: Taiwan in Time: Rebels of heaven and earth](https://www.taipeitimes.com/News/feat/archives/2016/04/17/2003644127) — Báo cáo lịch sử tiếng Anh mô tả vây hãm Lãn Lô, viện quân biển của triều đình, sự xuất quân của Fu Kang'an và thời gian kéo dài của sự kiện, cung cấp nguồn tham khảo tiếng Anh.
+[^3]: [Taipei Times: Taiwan in Time: Rebels of heaven and earth](https://www.taipeitimes.com/News/feat/archives/2016/04/17/2003644127) — Báo cáo chuyên đề lịch sử tiếng Anh về việc bao vây thành Chư La, việc triều đình nhà Thanh tăng viện vượt biển, sự xuất hiện của Phúc Khang An và thời gian kéo dài của sự kiện, cung cấp nguồn đối chiếu bằng tiếng Anh.
 
-[^4]: [StoryStudio: "Thánh nữ" trong sự kiện Lin Shuangwen — Jin Niang](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion) — Bài viết lịch sử Đài Loan dựa trên lời khai thời Thanh và nhân vật địa phương, trình bày vị trí đa dạng của Lin Shuangwen, Jin Niang và các nhân vật nữ và cơ sở khác trong sự kiện.
+[^4]: [StoryStudio: "Tiên cô" trong sự kiện Lâm Sảng Văn — Người phụ nữ bản địa Kim Nương](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion) — Bài viết lịch sử Đài Loan lấy lời khai thời Thanh và nhân vật địa phương làm trung tâm, trình bày vị thế đa chiều của Lâm Sảng Văn, Kim Nương cũng như những người tham gia là phụ nữ và tầng lớp cơ sở trong sự kiện.
 
-[^5]: [Thư viện Airiti: Bắc Kinh và Đạo điều chỉnh — Nghiên cứu sự kiện Lin Shuangwen](https://www.airitilibrary.com/Article/Detail/U0021-1610201315221933) — Trang chi tiết nghiên cứu của luận văn thạc sĩ lịch sử năm 2011 của Huang Yingzhang, phân tích nguyên nhân, sự kéo dài của chiến tranh và thay đổi chính sách về cảng, thổ nhập và thành trì.
+[^5]: [Airiti Library: Phụng thiên thừa vận VS. Thuận thiên hành đạo — Nghiên cứu về sự kiện Lâm Sảng Văn](https://www.airitilibrary.com/Article/Detail/U0021-1610201315221933) — Trang chi tiết công khai về nghiên cứu thạc sĩ lịch sử năm 2011 của Hoàng Doanh Chương (Huang Ying-chang), tóm tắt phân tích nguyên nhân sự kiện, sự trì trệ quân sự và thay đổi trong chính sách bến phà, chế độ đồn điền và xây dựng thành trì.
 
-[^6]: [Viện Bảo tàng Quốc gia: Các chiến sĩ, quan sát viên và cố vấn trong sự kiện Lin Shuangwen](https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=6040&eid=164) — Bài nghiên cứu trong "Tháng Bảo tàng Quốc gia", từ các thư tịch và tài liệu trong sự kiện, bổ sung các nhân vật cơ sở và hậu quả chế độ ngoài các nhà lãnh đạo.
+[^6]: [Bảo tàng Cố cung Quốc gia: Quốc sư, quân sư và mưu sĩ trong sự kiện Lâm Sảng Văn](https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=6040&eid=164) — Bài nghiên cứu trên tạp chí "Cố cung Văn vật Nguyệt san", từ các tấu chương, hồ sơ và nhóm quân sư trong sự kiện, bổ sung về những nhân vật cơ sở và hậu quả thể chế ngoài các thủ lĩnh.
 
-[^7]: [Viện Hàn lãm Trung ương về Lịch sử Đài Loan: Vẽ chiến thắng: Bộ sưu tập Tranh vẽ của Thư viện Harvard-Yenching về việc đàn áp sự kiện Lin Shuangwen](https://www.ith.sinica.edu.tw/quarterly_history_look.php?l=e&id=680) — Trang chi tiết bài viết "Taiwan Historical Research", phân tích 16 bản phác thảo bản đồ chiến tranh, sự công bố của Đế quốc Thanh và góc nhìn dân tộc bản địa và thành phố trong hình ảnh.
+[^7]: [Viện Nghiên cứu Lịch sử Đài Loan (Academia Sinica): Drawing Victories: Harvard-Yenching Library Collection of Paintings on Successful Suppression of the Lin Shuangwen Rebellion](https://www.ith.sinica.edu.tw/quarterly_history_look.php?l=e&id=680) — Trang chi tiết bài viết trên "Taiwan Historical Research", phân tích 16 bản phác thảo tranh chiến trận, sự tuyên truyền của triều đình nhà Thanh và góc nhìn về người bản địa cũng như thành thị Đài Loan trong hình ảnh.
 
-[^8]: [Google Nghệ thuật & Văn hóa: Bản đồ chiến tranh Đàn áp Đài Loan (7) - Bắt giữ lãnh chúa nổi dậy Lin Shuangwen](https://artsandculture.google.com/asset/pacification-of-taiwan-vii-arrest-of-lin-shuangwen-yao-wen-han-miao-bing-tai-yang-da-zhang-jia-quan-xie-sui-zhuang-yu-de-and-li-ming/8QFkZtXTiZjUJw?hl=zh-tw) — Trang chi tiết sở hữu của Viện Mỹ thuật Đài Loan, ghi nhận bản đánh dấu do Yao Wenhan hoàn thành năm 1793, kích thước tác phẩm và ý nghĩa chính trị của bộ sưu tập "Bản đồ chiến tranh Đàn áp Đài Loan".
+[^8]: [Google Arts & Culture: Bình định Đài Loan Chiến đồ (Phần 7): Bắt sống nghịch thủ Lâm Sảng Văn](https://artsandculture.google.com/asset/pacification-of-taiwan-vii-arrest-of-lin-shuangwen-yao-wen-han-miao-bing-tai-yang-da-zhang-jia-quan-xie-sui-zhuang-yu-de-and-li-ming/8QFkZtXTiZjUJw?hl=zh-tw) — Trang chi tiết sưu tập của Bảo tàng Mỹ thuật Quốc gia Đài Loan, ghi lại các bản khắc gỗ hoàn thành năm 1793 bởi Diêu Văn Hán và những người khác, kích thước tác phẩm cũng như quá trình chế tác và ý nghĩa chính trị của bộ "Bình định Đài Loan Chiến đồ".
 
-[^9]: [Kho ký ức Văn hóa Quốc gia: Những dấu mộ tích còn lại của sự kiện Lin Shuangwen](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=251795) — Liệu lịch văn hóa quốc gia thu thập, lưu trữ bởi Sở Văn hóa Thành phố Gia Dĩ, tổng hợp diễn biến sự kiện, nền tảng của Lin Shuangwen, sự xuất quân của Fu Kang'an và ký ức văn hóa liên quan.
+[^9]: [Kho lưu trữ Ký ức Văn hóa Quốc gia: Bàn về di tích sự kiện Lâm Sảng Văn](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=251795) — Tư liệu lịch sử địa phương do Cục Văn hóa Thành phố Gia Nghĩa lập hồ sơ và được lưu giữ tại Kho lưu trữ Ký ức Văn hóa Quốc gia, tổng hợp diễn biến sự kiện, bối cảnh Lâm Sảng Văn, việc xuất quân của Phúc Khang An và các ký ức văn hóa liên quan.
 
-[^10]: [Wikimedia Commons: 1787 to 1788 Lifting the Siege at Zhuluo](https://commons.wikimedia.org/wiki/File:1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg) — Trang tài liệu ghi nhận tác phẩm thuộc phạm vi công cộng và liên kết đến nguồn dữ liệu thư viện quốc hội Hoa Kỳ.
+[^10]: [Wikimedia Commons: 1787 to 1788 Lifting the Siege at Zhuluo](https://commons.wikimedia.org/wiki/File:1787_to_1788_Lifting_the_Siege_at_Zhuluo.jpg) — Trang hồ sơ chỉ rõ tác phẩm thuộc phạm vi công cộng và liên kết tới tài liệu nguồn từ Thư viện Quốc hội Hoa Kỳ.
 
-[^11]: [Wikimedia Commons: 1787 Battle at Fangliao](https://commons.wikimedia.org/wiki/File:1787_Battle_at_Fangliao.jpg) — Trang tài liệu ghi nhận tác phẩm thuộc phạm vi công cộng và liên kết đến nguồn dữ liệu thư viện quốc hội Hoa Kỳ.
+[^11]: [Wikimedia Commons: 1787 Battle at Fangliao](https://commons.wikimedia.org/wiki/File:1787_Battle_at_Fangliao.jpg) — Trang hồ sơ chỉ rõ tác phẩm thuộc phạm vi công cộng và liên kết tới tài liệu nguồn từ Thư viện Quốc hội Hoa Kỳ.
 
-[^12]: [Wikimedia Commons: Capture of the rebel chief Lin Shuangwen](https://commons.wikimedia.org/wiki/File:Capture_of_the_rebel_chief_Lin_Shuangwen.jpg) — Trang tài liệu ghi nhận hình ảnh chiến tranh thế giới thế kỷ 18 thuộc phạm vi công cộng và cung cấp hướng dẫn sao chép công cộng.
+[^12]: [Wikimedia Commons: Capture of the rebel chief Lin Shuangwen](https://commons.wikimedia.org/wiki/File:Capture_of_the_rebel_chief_Lin_Shuangwen.jpg) — Trang hồ sơ chỉ rõ các hình ảnh chiến dịch tại Đài Loan thế kỷ 18 thuộc phạm vi công cộng và cung cấp giải thích về việc tái chế trong phạm vi công cộng (Public domain).
