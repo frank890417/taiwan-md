@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-06T08:52:00+08:00",
-    "zhCommitHead": "cffcd334f0",
+    "lastUpdated": "2026-12-06T09:03:36+08:00",
+    "zhCommitHead": "7e84c36766",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1211,
-        "fresh": 1174,
+        "fresh": 1175,
         "stale": 9,
-        "metadata_stale": 20,
+        "metadata_stale": 19,
         "missing": 8,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1211,
-        "fresh": 1188,
+        "fresh": 1189,
         "stale": 3,
         "metadata_stale": 14,
-        "missing": 6,
+        "missing": 5,
         "orphan": 0
       },
       "de": {
@@ -27811,20 +27811,18 @@
         "ar": {
           "path": "ar/Technology/tasa-taiwan-space-agency.md",
           "translatedFrom": "Technology/國家太空中心.md",
-          "sourceCommitSha": "b1a5fea0",
+          "sourceCommitSha": "63a5d7b598",
           "sourceContentHash": "sha256:451bca716e820c75",
           "sourceBodyHash": "sha256:e55206c67a0d4344",
-          "translatedAt": "2026-11-07T02:35:11.170808+00:00",
+          "translatedAt": "2026-12-06T00:52:28.976857+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 124099,
+          "bytes": 124546,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/tasa-taiwan-space-agency.md",
@@ -68404,7 +68402,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/generative-ai-and-taiwan-information-warfare.md",
+          "translatedFrom": "Society/生成式AI與台灣的資訊戰.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:92b2dfedce03b040",
+          "sourceBodyHash": "sha256:d62ba0f80655fa91",
+          "translatedAt": "2026-12-06T00:52:41.357178+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 95882,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -95234,8 +95245,8 @@
           "sourceContentHash": "sha256:d52ac46a55e0087a",
           "sourceBodyHash": "sha256:7ff26ffe138f6405",
           "translatedAt": "2026-12-05T23:38:34.547319+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "0860913f",
+          "translationLastModified": "2026-12-06T08:52:00+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 33260,
@@ -199276,8 +199287,8 @@
           "sourceContentHash": "sha256:f71ad61008d61c9c",
           "sourceBodyHash": "sha256:c6270640e6c62260",
           "translatedAt": "2026-12-05T23:55:07.791750+00:00",
-          "translationLastCommit": "56723246",
-          "translationLastModified": "2026-11-05T19:58:41+08:00",
+          "translationLastCommit": "0860913f",
+          "translationLastModified": "2026-12-06T08:52:00+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28080,
@@ -227345,8 +227356,8 @@
           "sourceContentHash": "sha256:8258a0ced6980600",
           "sourceBodyHash": "sha256:3dda77b7510dd761",
           "translatedAt": "2026-12-06T01:31:09+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "0860913f",
+          "translationLastModified": "2026-12-06T08:52:00+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 34304,
