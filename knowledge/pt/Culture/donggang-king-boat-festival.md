@@ -1,17 +1,17 @@
 ---
-title: 'Festival de Boas-Vindas ao Rei em Donggang: Como um Barco que Nunca Entra na Água Carrega a Memória de um Lugar'
-description: 'O Festival de Boas-Vindas ao Rei em Donggang não é apenas uma festa de queima de um barco-rei, mas, por meio do barco-rei, carro-cerimonial, procissões, cerimônias do barco-rei e rituais de despedida, preserva a memória marítima, a ordem religiosa, as técnicas artísticas e a solidariedade local do porto pesqueiro de Pingtung. Este texto analisa o barco-rei, os "sete cantos", o ciclo de três anos e a preservação do patrimônio cultural para entender como esta tradição perdura no contexto contemporâneo.'
+title: 'Festival de Boas-Vindas aos Reis de Donggang: Um Barco que Não Vai ao Mar, Como Leva a Memória Local'
+description: 'A cada três anos, Donggang, em Pingtung, recebe com rituais de oito dias e sete noites os Reis que patrulham em nome do Céu, e por fim entrega às chamas na praia o barco real cuidadosamente construído. Este importante folclore nacional não se resume a queimar o barco real: desde a construção do barco, a convocação dos Reis, a procissão, a cerimônia do barco real até o envio dos Reis, no ano anterior, as sete equipes de palanquim dos chefes de paróquia, os mestres construtores de barcos e as famílias que contribuem com oferendas sustentam toda a divisão de trabalho. Os moradores de Donggang usam "qual ciclo" para marcar casamentos e nascimentos, indicando que o festival se tornou um calendário compartilhado local. Aqui, a partir do barco real, dos sete chefes de paróquia e da preservação do patrimônio cultural, compreende-se como este folclore continua na atualidade.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    'tradições populares',
-    'patrimônio cultural imaterial',
-    'fé no Rei',
+    'Folclore',
+    'Patrimônio Cultural Imaterial',
+    'Crença nos Reis',
     'Donggang',
     'Pingtung',
-    'cultura marítima',
-    'sociedade local',
+    'Cultura Marítima',
+    'Sociedade Local',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-25T16:58:26+08:00'
+translatedAt: '2026-12-06T04:54:25.700536+00:00'
 ---
 
 # Festival de Boas-Vindas ao Rei em Donggang
