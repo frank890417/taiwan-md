@@ -31,11 +31,14 @@ when-to-go
 
 ```tw-tips
 Phone | basics.phone.volte
-Night market | /en/food/night-market-culture | Night market culture
-Recycling | /en/lifestyle/taiwan-recycling-and-circular-living-culture | Taiwan's recycling and circular living culture
-Temples | /en/culture/taiwan-religion-and-temple-culture | Taiwan's religion and temple culture
-Vegetarian | /en/food/taiwan-vegetarian-culture | Taiwan's vegetarian culture
+Metro | basics.local.metro-no-food
+Escalators | basics.local.escalator
+Smoking | basics.local.no-smoking-transit
+Tap water | basics.local.tap-water
+Trash | basics.local.taipei-trash
 ```
+
+Further reading: [Night market culture](/en/food/night-market-culture), [Taiwan's recycling and circular living culture](/en/lifestyle/taiwan-recycling-and-circular-living-culture), [Taiwan's religion and temple culture](/en/culture/taiwan-religion-and-temple-culture), [Taiwan's vegetarian culture](/en/food/taiwan-vegetarian-culture).
 
 ## Save it for the trip
 

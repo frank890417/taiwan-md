@@ -31,11 +31,14 @@ when-to-go
 
 ```tw-tips
 手機 | basics.phone.volte
-夜市 | /food/夜市文化 | 夜市文化
-回收 | /lifestyle/台灣回收與資源循環文化 | 台灣回收與資源循環文化
-廟宇 | /culture/台灣宗教與寺廟文化 | 台灣宗教與寺廟文化
-吃素 | /food/台灣素食文化 | 台灣素食文化
+捷運 | basics.local.metro-no-food
+電扶梯 | basics.local.escalator
+禁菸 | basics.local.no-smoking-transit
+自來水 | basics.local.tap-water
+垃圾 | basics.local.taipei-trash
 ```
+
+延伸閱讀：[夜市文化](/food/夜市文化)、[台灣回收與資源循環文化](/lifestyle/台灣回收與資源循環文化)、[台灣宗教與寺廟文化](/culture/台灣宗教與寺廟文化)、[台灣素食文化](/food/台灣素食文化)。
 
 ## 存下來，旅途上用
 

@@ -69,6 +69,7 @@
 .travel-page .tv-dial {
   position: relative;
   min-width: 0;
+  container-type: inline-size;
   border: 1px solid var(--tv-line);
   border-radius: var(--tv-radius);
   background: var(--tv-paper);
@@ -104,6 +105,24 @@
   letter-spacing: -0.02em;
   color: var(--tv-ink);
   white-space: nowrap;
+  /* 號碼列固定高，長號碼縮字級後各卡標籤仍對齊 */
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+}
+/* 長號碼（0800-011-765）：依卡片寬度縮字級，右上留出圖示的位置，不壓到圖示 */
+.travel-page .tv-dial-long .tv-dial-num {
+  font-size: 1.1rem;
+  font-size: min(2rem, calc((100cqi - 3.8rem) / 7.1));
+}
+/* 窄卡（手機兩欄）：長號碼那張不放裝飾圖示，號碼用滿卡寬 */
+@container (max-width: 16rem) {
+  .travel-page .tv-dial-long .tv-dial-ic {
+    display: none;
+  }
+  .travel-page .tv-dial-long .tv-dial-num {
+    font-size: min(2rem, calc((100cqi - 1.9rem) / 7.1));
+  }
 }
 .travel-page .tv-dial-label {
   font-family: var(--tv-font-head);
@@ -122,6 +141,7 @@
   vertical-align: baseline;
   line-height: 1;
   position: absolute;
+  top: auto; /* 全站 sup 有 top: -0.5em，會蓋過 bottom 定位 */
   bottom: 0.55rem;
   inset-inline-end: 0.7rem;
 }
@@ -132,12 +152,6 @@
 .travel-page .tv-prose .tv-chapt-link,
 .travel-page .tv-prose .tv-chapt-link:hover {
   text-decoration: none;
-}
-@media (max-width: 460px) {
-  .travel-page .tv-dial-long .tv-dial-num {
-    font-size: 1.2rem;
-    line-height: 2.1;
-  }
 }
 
 /* 小抄：定義列表樣式，標籤＋值，列間細線 */
@@ -163,6 +177,10 @@
 .travel-page .tv-tip-body {
   font-size: 0.95rem;
   color: var(--tv-ink);
+}
+/* 小抄印的是整句 claim，不加粗，整列才讀得下去 */
+.travel-page .tv-tip-body .tv-inline {
+  font-weight: 400;
 }
 .travel-page .tv-tip-link .tv-tip-body {
   color: var(--tv-brand-strong);

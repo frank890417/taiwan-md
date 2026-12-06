@@ -43,48 +43,41 @@ entry.egate.departure
 
 ## 行李裡，哪些能帶、要申報、不能帶？
 
-```tw-cols
-# 免稅額度 | ok | check
-entry.customs.alcohol
-entry.customs.tobacco
-entry.customs.general-allowance
-# 超過要申報 | warn | alert
-entry.customs.cash-ntd
-entry.customs.cash-foreign
-entry.customs.cash-rmb
-entry.customs.gold
-# 不能帶 | no | ban
-entry.customs.ecig-ban
-entry.customs.drugs-banned
+```tw-checklist
+free | entry.customs.alcohol
+free | entry.customs.tobacco
+free | entry.customs.general-allowance
+declare | entry.customs.cash-ntd
+declare | entry.customs.cash-foreign
+declare | entry.customs.cash-rmb
+declare | entry.customs.gold
+no | entry.customs.ecig-ban
+no | entry.customs.drugs-banned
 ```
 
 細節看[關務署](https://web.customs.gov.tw/)。
 
 ## 食物能帶嗎？
 
-```tw-cols
-# 不能帶 | no | ban
-entry.quarantine.fresh-fruit-ban
-# 走紅線申報 | warn | alert
-entry.quarantine.red-line
-# 有限量 | neutral | scroll
-entry.quarantine.agri-limit
-# 肉製品的罰則 | neutral | -
-entry.quarantine.meat-fine-range
-entry.quarantine.meat-fine-asf
-entry.quarantine.meat-refusal
+```tw-checklist
+no | entry.quarantine.fresh-fruit-ban
+declare | entry.quarantine.red-line
+limit | entry.quarantine.agri-limit
+fine | entry.quarantine.meat-fine-range
+fine | entry.quarantine.meat-fine-asf
+fine | entry.quarantine.meat-refusal
 ```
 
 ## 藥品怎麼帶？
 
-```tw-cols
-# 非處方藥 | neutral | medical
-entry.medicine.otc
-entry.medicine.original-packaging
-# 處方藥與管制藥品 | warn | medical
-entry.medicine.prescription-no-script
-entry.medicine.prescription-with-script
-entry.medicine.controlled
-# 中藥材 | neutral | leaf
-entry.medicine.herbal
+```tw-checklist
+# 非處方藥
+limit | entry.medicine.otc
+info | entry.medicine.original-packaging
+# 處方藥與管制藥品
+limit | entry.medicine.prescription-no-script
+limit | entry.medicine.prescription-with-script
+info | entry.medicine.controlled
+# 中藥材
+limit | entry.medicine.herbal
 ```

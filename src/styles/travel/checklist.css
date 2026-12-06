@@ -1,0 +1,136 @@
+/* checklist.css — tw-checklist：一列一事實，summary 只有狀態＋short，展開才是完整 claim。識別 token only。 */
+.travel-page .tv-checklist {
+  list-style: none;
+  margin: var(--space-6) 0;
+  padding: 0;
+  border: 1px solid var(--id-line);
+  border-radius: 8px;
+  background: var(--id-paper);
+  overflow: hidden;
+}
+.travel-page .tv-ck-item + .tv-ck-item,
+.travel-page .tv-ck-group + .tv-ck-item {
+  border-top: 1px solid var(--id-line);
+}
+.travel-page .tv-ck-item + .tv-ck-group {
+  border-top: 1px solid var(--id-line);
+}
+.travel-page .tv-ck-group {
+  padding: 0.55rem var(--space-4);
+  background: var(--id-paper-2);
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.85rem;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-ck-sum {
+  display: grid;
+  grid-template-columns: 6.2rem minmax(0, 1fr) 1.25rem;
+  column-gap: 0.9rem;
+  align-items: center;
+  padding: 0.8rem var(--space-4);
+  cursor: pointer;
+  list-style: none;
+}
+.travel-page .tv-ck-sum::-webkit-details-marker {
+  display: none;
+}
+.travel-page .tv-ck-sum:focus-visible {
+  outline: 2px solid var(--id-brand);
+  outline-offset: -2px;
+}
+.travel-page .tv-ck-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--id-ink-1);
+  white-space: nowrap;
+}
+.travel-page .tv-ck-ic {
+  display: inline-flex;
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+}
+.travel-page .tv-ck-ic svg {
+  width: 100%;
+  height: 100%;
+}
+.travel-page .tv-ck-free .tv-ck-state {
+  color: var(--id-ok);
+}
+.travel-page .tv-ck-declare .tv-ck-state {
+  color: var(--id-warn);
+}
+.travel-page .tv-ck-no .tv-ck-state {
+  color: var(--id-bad);
+}
+.travel-page .tv-ck-short {
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--id-ink-1);
+  overflow-wrap: anywhere;
+}
+.travel-page .tv-ck-short .tv-num {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 1.2em;
+  font-weight: 500;
+}
+.travel-page .tv-ck-chev {
+  display: inline-flex;
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--id-ink-2);
+  justify-self: end;
+  transition: transform 0.15s ease;
+}
+.travel-page .tv-ck-chev svg {
+  width: 100%;
+  height: 100%;
+}
+.travel-page .tv-ck[open] .tv-ck-chev {
+  transform: rotate(180deg);
+}
+.travel-page .tv-ck-claim {
+  padding: 0 var(--space-4) 0.9rem;
+  padding-inline-start: calc(var(--space-4) + 6.2rem + 0.9rem);
+  font-family: 'jf-lanyanghei', 'Noto Sans TC', sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--id-ink-2);
+}
+.travel-page .tv-ck-claim .tv-inline {
+  font-weight: 400;
+}
+@media (max-width: 560px) {
+  .travel-page .tv-ck-sum {
+    grid-template-columns: minmax(0, 1fr) 1.25rem;
+    row-gap: 0.2rem;
+  }
+  .travel-page .tv-ck-state {
+    grid-column: 1;
+  }
+  .travel-page .tv-ck-short {
+    grid-column: 1;
+  }
+  .travel-page .tv-ck-chev {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .travel-page .tv-ck-claim {
+    padding-inline-start: var(--space-4);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .travel-page .tv-ck-chev {
+    transition: none;
+  }
+}
+
+/* 英文 short 多為小寫起頭（也會用在句中），清單裡單獨成行時首字大寫 */
+.travel-page .tv-ck-short::first-letter {
+  text-transform: uppercase;
+}
