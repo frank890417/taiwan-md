@@ -1,22 +1,22 @@
 ---
-title: 'Wu Ming-yi : Réécrire le Taïwan disparu à travers des yeux composés'
-description: "Fils cadet d'un magasin de chaussures ayant grandi entre les arcades et la passerelle du marché Zhonghua, il s'est lancé dans l'écriture naturaliste à 29 ans avec « Le Journal des papillons égarés ». Il est aujourd'hui professeur au département de chinois de l'Université Dong Hwa. Il intègre les insectes, les vélos, les centres commerciaux disparus et l'île de plastique du Pacifique dans un même regard composé : en 2011, « Le Magicien de la passerelle » a fait renaître sur papier le marché Zhonghua aujourd'hui démoli, et en 2018, la traduction anglaise de son ouvrage « L'Affaire du vélo volé », publié en 2015, a été présélectionnée pour l'International Booker Prize, faisant de lui le premier auteur taïwanais à figurer sur cette liste."
+title: "Wu Ming-yi : réécrire le Taiwan disparu à travers l'œil composé"
+description: "Le plus jeune fils d'une boutique de chaussures du centre commercial Zhonghua, il s'est lancé dans l'écriture naturaliste à 29 ans avec « Le Journal des papillons perdus », s'imposant un ultimatum : s'il ne publiait rien, il abandonnerait. Aujourd'hui professeur au département de littérature chinoise de l'Université nationale de Dong Hwa, il inscrit insectes, vélos, centres commerciaux démolis et l'île de déchets du Pacifique dans le même œil composé. « Le Magicien du ciel » a fait revivre le centre commercial sur le papier, et la traduction anglaise de « Le Vol du vélo » a été sélectionnée pour la liste longue du International Booker Prize 2018, faisant de lui le premier écrivain taïwanais à figurer sur cette liste."
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Wu Ming-yi',
-    'littérature taïwanaise',
-    'écriture naturaliste',
-    'regard composé',
-    "L'Affaire du vélo volé",
-    'Le Magicien de la passerelle',
-    'marché Zhonghua',
+    'Littérature taïwanaise',
+    'Écriture naturaliste',
+    "L'homme à l'œil composé",
+    'Le Vol du vélo',
+    'Le Magicien du ciel',
+    'Centre commercial Zhonghua',
     'International Booker Prize',
-    'Shidailun',
+    'Shida Lun',
     'Hualien',
-    'Université Dong Hwa',
-    'littérature écologique',
+    'Université nationale de Dong Hwa',
+    'Écolittérature',
   ]
 subcategory: '文學與創作'
 author: 'Taiwan.md'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T19:50:51.266387+00:00'
+translatedAt: '2026-12-06T09:48:27.406842+00:00'
 ---
 
 # Wu Ming-yi : Réécrire Taïwan en disparition à travers l'œil composé

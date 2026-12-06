@@ -1,6 +1,6 @@
 ---
-title: "Semi-conducteurs : 50 ans de révolution des matériaux, de la licence RCA au nitrure de gallium et à l'emballage quantique"
-description: "La « montagne sacrée » de Taïwan domine le monde grâce au sous-traitance avancée, mais le champ de bataille des matériaux pour les 50 prochaines années vient tout juste de s'ouvrir : nitrure de gallium dans les chargeurs rapides, CoWoS sous les puces IA, dilution cryogénique au-dessus des qubits."
+title: "Industrie des semi-conducteurs : du transfert de technologie RCA au nitrure de gallium et à l'encapsulation quantique, 50 ans de révolution des matériaux"
+description: "En 1973, l'ITRI a dépensé 4,5 millions de dollars américains pour acquérir la technologie des circuits intégrés auprès de l'américain RCA, envoyant 19 ingénieurs se former aux États-Unis ; ce coût de formation est devenu la première pierre du royaume taïwanais des semi-conducteurs. En 1987, Morris Chang a fondé TSMC, inaugurant un modèle de fonderie pure inédit ; quarante ans plus tard, le nœud 2 nm entre en production de masse à Kaohsiung, en tête mondialement, le nitrure de gallium réduit la taille de vos chargeurs rapides, l'encapsulation CoWoS soutient les puces IA de NVIDIA, le prochain champ de bataille s'étend déjà aux puces quantiques et à la science des matériaux, mais Taïwan n'a pas encore assuré sa place de fonderie dans l'ère quantique."
 date: 2026-03-17
 category: 'Technology'
 tags:
@@ -9,7 +9,7 @@ tags:
     'TSMC',
     'TSMC',
     'nitrure de gallium',
-    'emballage 3D',
+    'encapsulation 3D',
     'CoWoS',
     'ordinateur quantique',
     'procédés avancés',
@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-02T11:11:00.879376+00:00'
+translatedAt: '2026-12-06T09:56:57.306745+00:00'
 ---
 
 # Semi-conducteurs : 50 ans de révolution des matériaux, de la licence RCA au nitrure de gallium et à l'emballage quantique

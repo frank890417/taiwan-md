@@ -1,18 +1,18 @@
 ---
-title: "Prix Golden Horse : de la restriction aux films en mandarin à l'ouverture sans distinction de nationalité, ne fermant jamais la porte malgré les défaites du cinéma local"
-description: "En 1963, l'actrice hongkongaise Ling Bo, qui avait interprété le rôle masculin de Liang Shanbo, est venue à Taipei pour recevoir un prix. Le jury, hésitant entre le prix du meilleur acteur et celui de la meilleure actrice, a créé un prix spécial. Ce prix, qui en 1962 ne récompensait que les films en mandarin pour « s'aligner sur la politique nationale », a progressivement assoupli ses critères d'éligibilité au fil des années : il a intégré les films de Chine continentale en 1996, et depuis 2007, les films qui ne sont pas principalement en chinois peuvent également être nommés. Les films taïwanais perdent souvent le prix du meilleur film de fiction sur leur propre terrain à cause de cela, mais la porte n'a jamais été refermée. Pour la 63e édition en 2026, ce prix a été décerné à un film hongkongais."
+title: "Golden Horse Awards : de l'acceptation exclusive de films en mandarin à l'absence de restriction de nationalité, les films locaux perdent souvent mais la porte reste ouverte"
+description: "En 1963, l'actrice hongkongaise Ling Bo, qui jouait Liang Shanbo en travesti, est venue à Taipei recevoir le prix ; les juges ne pouvant se décider entre le prix du meilleur acteur et celui de la meilleure actrice, durent créer un prix spécial. Ce prix, qui en 1962 n'acceptait que les films en mandarin et devait « coopérer avec la politique nationale », a assoupli ses conditions d'inscription édition après édition : en 1996, les films du continent ont été admis ; à partir de 2007, les films dont la langue principale n'est pas le chinois ont aussi pu s'inscrire. Les films taïwanais perdent ainsi souvent le prix du meilleur film dans leur propre cérémonie, mais la porte n'a pas été refermée ; lors de la 63e édition en 2026, le prix du meilleur film a été décerné au film hongkongais « Good Men, Good Women »."
 date: 2026-11-02
 category: 'Art'
 tags:
   [
-    'Prix Golden Horse',
-    'cinéma',
-    'cinéma sinophone',
-    'cinéma taïwanais',
-    'cinéma hongkongais',
-    'cérémonie de remise de prix',
-    'Festival du film de Golden Horse',
-    'politique cinématographique',
+    'Golden Horse Awards',
+    'Cinéma',
+    'Cinéma sinophone',
+    'Cinéma taïwanais',
+    'Cinéma hongkongais',
+    'Cérémonie de remise des prix',
+    'Festival du film Golden Horse',
+    'Politique du cinéma',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -32,10 +32,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬獎.md'
-sourceCommitSha: 'bddc2c98a0'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:c319037b014f6d92'
 sourceBodyHash: 'sha256:e70331ca189709d8'
-translatedAt: '2026-12-03T22:50:32.776332+00:00'
+translatedAt: '2026-12-06T09:53:42.802076+00:00'
 ---
 
 # Golden Horse Awards : de la restriction aux films en mandarin à l'ouverture internationale, malgré les défaites des films taïwanais

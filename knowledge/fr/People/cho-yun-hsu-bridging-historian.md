@@ -1,6 +1,6 @@
 ---
-title: "Xu Zhuoyun : Écrire le long fleuve de l'histoire de la Chine avec deux doigts, les quatre-vingt-quinze ans de l'arrière-grand-oncle de Wang Leehom"
-description: "L'historien qui a écrit le long fleuve de l'histoire de la Chine avec seulement deux doigts. Né à Xiamen en 1930, il s'est installé à Taïwan avec le gouvernement nationaliste en 1949, puis est arrivé à Pittsburgh en 1970. Malgré un handicap physique de naissance le contraignant à une vie en fauteuil roulant, il a réussi à rédiger près de quarante ouvrages grâce à ses deux doigts capables d'exercer une pression sur un clavier. Il a introduit les méthodes des sciences sociales dans l'enseignement de l'histoire à Taïwan et a rejeté le « sinocentrisme », utilisant son ouvrage « Le long fleuve de l'histoire » pour écrire l'histoire de la Chine à travers l'ère du peuple. Lauréat du 6e prix Tang d'études sinologiques en 2024, il a fait don de l'intégralité de son prix de NT$50 millions pour créer la « Bourse Xu-Sun ». Avant son décès en 2025, il a laissé cette phrase : « Au moment où je rendrai mon dernier souffle, je serai encore en train d'apprendre »."
+title: "Xu Zhuoyun : écrire le long fleuve de l'histoire de la Chine avec deux doigts, les 95 ans du grand-oncle maternel de Wang Leehom"
+description: "Né en 1930 à Gulangyu, Xiamen, il a suivi le gouvernement nationaliste à Taïwan en 1949, puis est arrivé à Pittsburgh en 1970 comme historien. Handicapé moteur congénital, il a passé sa vie en fauteuil roulant ; dans ses dernières années, il tapait au clavier avec ses deux seuls doigts fonctionnels, révisant son manuscrit huit fois pour achever « Jingwei Huaxia ». Il a introduit les méthodes des sciences sociales dans les cours d'histoire de Taïwan, et avec « Wan Gu Jiang He », il a écrit l'histoire de la Chine à l'ère du peuple, rejetant le sino-centrisme. En 2024, il a reçu le prix Tang de sinologie (6e édition) ; il a donné la totalité des NT$50 millions de la prime pour créer la bourse Xu-Sun. Il est décédé en août 2025 à Pittsburgh, à l'âge de 95 ans. De son vivant, il a dit : « Au moment de mon dernier souffle, j'apprends encore. »"
 date: 2026-05-22
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'historiographie',
     'histoire de la Chine',
     'histoire culturelle',
-    'universitaire',
-    "Le long fleuve de l'histoire",
+    'érudit',
+    'Les myriades de fleuves éternels',
     'Prix Tang',
     'Université de Pittsburgh',
     "Académicien de l'Academia Sinica",
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-02T07:36:20.863575+00:00'
+translatedAt: '2026-12-06T09:38:33.831331+00:00'
 ---
 
 # Cho-yun Hsu : Deux doigts pour écrire le fleuve de l'histoire chinoise, les quatre-vingt-quinze ans de l'arrière-grand-oncle maternel de Wang Leehom
