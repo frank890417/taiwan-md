@@ -1,15 +1,15 @@
 ---
-title: 'Li Kuo-hsiu'
-description: 'Founder of the Screenplay Theater Company and a theater master hailed as the King of Comedy in Taiwan. In 1984, he co-founded the Performance Workshop with Stan Lai and Li Li-chun, and in 1986, he established the Screenplay Theater Company. He wrote classic plays such as "Hamlet," "Beijing Opera Revelation," and "Daughter Red," using laughter to carry humanistic concern. He won a Golden Bell Award for editing in 1980 and received further recognition from the Golden Bell Awards in 1982. Following his passing from colorectal cancer in 2013, he left behind an aesthetic system of how comedy can carry humanistic weight, which continues to influence countless Taiwanese theater creators today.'
+title: 'Lee Kuo-hsiu'
+description: 'Playwright, actor, and director of Taiwan''s modern theater, born in Taipei in 1955, his father was a master craftsman who made Peking opera handmade boots. In 1980 he won the Broadcasting Golden Bell Award for editing, and in 1982 won the Golden Bell Award for Best New Actor in Drama. In 1984 he co-founded the Performance Workshop with Lai Sheng-chuan and Li Li-chun. In 1986 he founded the Ping-Fong Acting Troupe with the motto "Do a play, make a group of friends," writing classic works such as "Shamlet," "Peking Opera Revelation," and "Red Daughter." He passed away from colorectal cancer in 2013 at age 57.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Li Kuo-hsiu',
-    'Screenplay Theater Company',
+    'Lee Kuo-hsiu',
+    'Ping-Fong Acting Troupe',
     'Comedy',
     'Theater',
-    'Taiwanese Drama',
+    'Taiwanese Theater',
   ]
 subcategory: '藝術與設計'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:34:38.531985+00:00'
+translatedAt: '2026-12-06T08:12:34.172649+00:00'
 ---
 
 # Li Kuo-hsiu: The King of Comedy in Taiwan

@@ -1,9 +1,9 @@
 ---
-title: "Chi Cheng: Set 10 World Records and Still Running to Define Taiwan's Identity Fifty Years Later"
-description: 'Born in Hsinchu in 1944, Chi Cheng was known as the "Leaping Gazelle." At the 1968 Mexico City Olympics, she won bronze in the 80m hurdles with a time of 10.51 seconds, becoming the first Taiwanese woman to win an Olympic athletics medal and setting 10 world records during her career. After retiring, she promoted road running events in Taiwan and was appointed as a Presidential Advisor in 2024. Now in her eighties, she continues to advocate for Taiwan''s identity, campaigning for athletes to compete under the name "Taiwan" at the 2028 Los Angeles Olympics.'
+title: "Ji Cheng: Set 10 World Records and Still Running for Taiwan's Recognition Fifty Years Later"
+description: 'The most outstanding female athlete in Taiwan''s track and field history, she won bronze in the women''s 80m hurdles with a time of 10.51 seconds at the 1968 Mexico City Olympics, becoming the first Taiwanese woman to win an Olympic track and field medal, setting a total of ten world records during her career. After retiring, she dedicated herself to promoting road running events with the mission of "getting more Taiwanese people to run," and was appointed as a National Policy Advisor to the Presidential Office in 2024. Even in her eighties, she continues to advocate for the recognition movement, insisting on competing under the name "Taiwan" at the 2028 Los Angeles Olympics.'
 date: 2026-03-19
 category: 'People'
-tags: ['Sports', 'Athletics', 'Olympics', 'Hurdles', 'World Records']
+tags: ['Sports', 'Track and Field', 'Olympics', 'Hurdles', 'World Records']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -15,10 +15,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f6671'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-19T15:20:34.425760+00:00'
+translatedAt: '2026-12-06T07:38:36.842611+00:00'
 ---
 
 # Chi Cheng: Set 10 World Records, Still Running for Taiwan's Name 50 Years Later

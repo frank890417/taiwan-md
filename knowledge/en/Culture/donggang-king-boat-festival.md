@@ -1,17 +1,17 @@
 ---
-title: "Donggang's Welcoming the King Peace Festival: How a Ship That Never Sets Sail Carries Away Local Memory"
-description: "Donggang's Welcoming the King Peace Festival is more than a temple fair centered on burning the king ship; it preserves the fishing port settlement's maritime memory, faith order, craft techniques, and mutual aid through the king ship, seven jiaotou (neighborhood divisions), the triennial cycle, and cultural heritage conservation. This article examines how this folk practice continues in contemporary times through the lens of the king ship, jiaotou organization, the three-year cycle, and cultural asset preservation."
+title: 'Donggang Welcoming the Kings Peace Festival: How a Ship That Never Sets Sail Carries Away Local Memories'
+description: 'Held once every three years, Donggang in Pingtung welcomes the Royal Lords who patrol on behalf of heaven with an eight-day, seven-night ceremony, culminating in the burning of a meticulously crafted royal ship on the beach. This nationally important folk custom is more than just burning the royal ship: from shipbuilding the previous year, inviting the lords, parading, the royal ship ritual, to sending them off, the seven corner-head palanquin teams, shipbuilding masters, and households adding cargo support the entire division of labor. Donggang locals use "which cycle" to mark marriages and births, showing the festival has become a shared local calendar. Here, through the royal ship, the seven corner-heads, and cultural heritage preservation, we understand how this folk custom continues in the present.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    'folk practice',
-    'intangible cultural heritage',
-    'king deity worship',
+    'Folk Customs',
+    'Intangible Cultural Heritage',
+    'Wangye Belief',
     'Donggang',
     'Pingtung',
-    'maritime culture',
-    'local society',
+    'Marine Culture',
+    'Local Society',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-26T10:22:45+08:00'
+translatedAt: '2026-12-06T07:31:34.164006+00:00'
 ---
 
 # Donggang's Welcoming the King Peace Festival

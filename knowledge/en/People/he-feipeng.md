@@ -1,20 +1,21 @@
 ---
-title: ‘Ho Fei-peng’
-description: ‘A media entrepreneur who led by eight years and suffered seven years of losses, ultimately building Taiwan’’s largest publishing group.’
+title: 'Ho Fei-peng'
+description: "A Taiwanese media professional and publishing entrepreneur, he founded Business Weekly in 1987. After facing consecutive annual losses of tens of millions for the first seven years, he eventually handed over management control to revitalize the magazine, turning it into Taiwan's highest-circulation business weekly. His Cheng Bang Media Group acquired Pixnet in 2007, reinvesting 20% of its annual profits into digital experimentation; after eight years, the venture turned a profit. He represents a microcosm of how Taiwan's print media survived the digital wave and was awarded the Golden Pin Award for Special Contribution in 2020."
 date: 2026-03-26
-category: People
-tags: [‘Cite Media’, ‘Publishing’, ‘Digital Transformation’, ‘Self-Awareness’]
+category: 'People'
+tags:
+  ['Cheng Bang Media', 'Publishing Industry', 'Digital Transformation', 'Ziman']
 subcategory: '數位與媒體'
-author: Taiwan.md
+author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-26
 lastHumanReview: false
-curation: incubating
-translatedFrom: People/何飛鵬.md
-sourceCommitSha: 69b3afd91
-sourceContentHash: sha256:c6c5b08befa8584a
-sourceBodyHash: sha256:65be42b8cac6c9ca
-translatedAt: 2026-09-27T21:32:56+08:00
+curation: 'incubating'
+translatedFrom: 'People/何飛鵬.md'
+sourceCommitSha: 'c481d14f88'
+sourceContentHash: 'sha256:c6c5b08befa8584a'
+sourceBodyHash: 'sha256:65be42b8cac6c9ca'
+translatedAt: '2026-12-06T08:14:48.718137+00:00'
 ---
 
 > **30-second overview:** In 1987, Ho Fei-peng founded _Business Weekly_, losing tens of millions annually for the first seven years. Today, the Cite Media Group he established is not only Taiwan’s largest publishing empire, but also one of the few traditional media companies to survive the digital transformation wave. His journey is a survival story of Taiwan’s print media industry in the face of digital disruption.
