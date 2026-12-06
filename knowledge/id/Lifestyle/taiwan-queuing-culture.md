@@ -1,12 +1,12 @@
 ---
 title: 'Antrean di Taiwan: Dari Ketertiban yang Diwajibkan, Menjadi Keadilan yang Dijaga Bersama'
-description: 'Pada tahun 1979, Kota Taipei pernah memasukkan budaya mengantre ke dalam tata kelola kota; peron MRT, mesin pemanggil nomor di restoran, dan antrean di depan kedai makanan populer, kemudian mengubah disiplin tubuh ini menjadi bahasa keadilan dalam layanan sehari-hari. Mengantre tampak seperti membuang waktu, namun hal itu memungkinkan orang asing untuk berbagi aturan yang terlihat jelas.'
+description: 'Pada Januari 1979, Walikota Taipei saat itu, Lee Teng-hui, mengusulkan konsep gerakan antre, memasukkan prinsip siapa cepat dia dapat dan etika peradaban ke dalam tata kelola kota; setelah pembukaan jalur MRT Wuzhou pada tahun 1996, garis marka di peron dan aturan keluar dulu baru masuk mengubah disiplin fisik ini menjadi rutinitas komuter harian, sementara mesin pemanggil nomor mengubah barisan fisik menjadi urutan angka yang dapat dilacak. Dari menunggu meja di restoran, koridor tempat pemungutan suara, hingga antrean panjang untuk kontrak baru di gerai telekomunikasi, mengantre tampak seperti membuang waktu, namun hal ini memungkinkan orang asing berbagi aturan yang terlihat jelas; jika dulu ini adalah sesuatu yang diajarkan pemerintah kepada rakyat, kini ia telah menjadi tolok ukur bagi rakyat untuk memeriksa apakah sebuah sistem berjalan dengan adil.'
 date: 2026-08-15
 category: 'Lifestyle'
 tags:
   [
     'Kehidupan',
-    'Antrean',
+    'Antre',
     'MRT',
     'Tata Kelola Kota',
     'Etika Publik',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taipei_Main_Station_platfo
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/排隊.md'
-sourceCommitSha: '67c4c72fc4'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:4be9409cec6c3551'
 sourceBodyHash: 'sha256:34547022abab25ff'
-translatedAt: '2026-11-19T18:06:26.720463+00:00'
+translatedAt: '2026-12-06T01:39:02.407414+00:00'
 ---
 
 # Budaya Mengantre di Taiwan: Dari Ketertiban yang Diwajibkan, Menuju Keadilan yang Dijaga Bersama
