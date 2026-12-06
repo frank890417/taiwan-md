@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-28T23:10:46.735034+00:00'
+translatedAt: '2026-12-05T23:50:09.816941+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Hoa sắt cửa sổ (鐵窗花) đã xuất hiện trong kiến trúc Đài Loan từ thời Nhật trị, bị gián đoạn do việc thu hồi kim loại trong chiến tranh, và trở nên phổ biến từ cuối thập niên 1960 đến thập niên 1970 cùng với sự phát triển của nhà ở và nguồn cung thép. Chúng vừa có chức năng chống trộm, lấy sáng, vừa mang tính trang trí, lưu giữ nghề nghiệp, tín ngưỡng và ký ức gia đình của chủ nhà trên đường phố. Bài viết này đi từ 48 ô hoa sắt tại Nghị viện tỉnh Đài Loan năm 1958, đến những ghi chép thực địa của studio Lão Ốc Nhan (老屋顏), cũng như việc bảo tồn nhà cổ và kiến trúc lịch sử tại Lộc Cảng (Lukang) để giải thích lý do tại sao một vật dụng sắt thép không tên tuổi lại có thể trở thành một phần lịch sử đời sống thường nhật của người dân.
@@ -133,7 +133,9 @@ Lần tới khi đi qua những con ngõ ở Đài Loan, đừng vội tìm ki�
 
 ## Đọc thêm
 
-Nếu muốn đặt hoa sắt vào một bối cảnh kiến trúc rộng lớn hơn, bạn có thể đọc tiếp về [Kiến trúc Đài Loan](/vi/art/taiwanese-architecture/) trên Taiwan.md, sau đó so sánh cách các khu phố lịch sử, sàn đá mài và việc tái sử dụng nhà cổ cùng nhau bảo tồn ký ức cư trú.
+Nếu muốn đặt những họa tiết hoa sắt cửa sổ vào một bối cảnh kiến trúc rộng lớn hơn, bạn có thể tiếp tục đọc mục [Kiến trúc Đài Loan](/vi/art/taiwanese-architecture/) trên Taiwan.md, để so sánh cách các khu phố lịch sử, sàn đá mài (terrazzo) và việc tái sử dụng nhà cổ cùng nhau bảo tồn ký ức về đời sống cư dân.
+
+Một loại hình trang trí khác cũng được khảm trên mặt tiền của những ngôi nhà cũ để kể câu chuyện của mỗi gia đình, hãy xem 〈Gạch hoa Đài Loan〉.
 
 ## Tài liệu tham khảo
 
