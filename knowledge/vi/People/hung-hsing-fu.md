@@ -1,21 +1,21 @@
 ---
-title: 'Hồng Tỉnh Phu: Ngôi sao văn học nông thôn ngã xuống khi tuổi đời còn quá trẻ'
-description: 'Một trong những tiểu thuyết gia tiêu biểu nhất của dòng văn học nông thôn Đài Loan thời hậu chiến. Xuất thân từ một gia đình nông dân nghèo tại Nhị Lâm, Chương Hóa, ban ngày ông giảng dạy tại một trường tiểu học cơ sở ở Đài Trung, đêm đến lại miệt mài bên bàn viết để ghi lại những biến chuyển nhanh chóng của làng quê Đài Loan đang dần tan rã. Với các tác phẩm như "Hắc Diện Khánh Tử", "Tán Hí", "Ngô Thổ", ông đã liên tiếp giành được các giải thưởng văn học lớn; trong đó "Tán Hí" và tùy bút "Ấn tượng thuyền giấy" đã được đưa vào sách giáo khoa trung học từ nhiều năm nay. Không hô hào khẩu hiệu chính trị, ông chỉ dùng những chi tiết đời sống phong phú để giúp người nông dân và những nhân vật nhỏ bé dưới đáy xã hội cất lên tiếng nói. Vào đêm bão Andy năm 1982, ông qua đời đột ngột do tai nạn xe cộ trên đường về nhà khi mới 32 tuổi.'
+title: 'Hồng Tỉnh Phu: Ngôi sao khổng lồ của văn học quê hương sớm tàn'
+description: 'Sinh năm 1949 tại một gia đình nghèo khổ làm nông nhiều đời tại Nhị Lâm, Chương Hóa. Tên thật là Hồng Mẹ Tòng, là con trai cả trong gia đình. Ban ngày giảng dạy tại trường Tiểu học Đại Nam, Tân Xã, Đài Trung và trường Tiểu học Xã Khẩu, Thần Gang. Ban đêm dưới đèn bàn ở ký túc xá giáo viên, với các tác phẩm «Hắc Diện Khánh Tử», «Sàn Hí», «Ngô Thổ» lập truyền cho những vùng nông thôn đang tan rã nhanh chóng. Không hô hào khẩu hiệu chính trị, chỉ bằng những chi tiết đời sống đầy đặn để nông dân phát tiếng. «Sàn Hí» và «Ấn tượng thuyền giấy» lâu năm được chọn vào sách giáo khoa trung học phổ thông. Đêm bão Andy năm 1982, ông qua đời đột ngột do tai nạn giao thông trên đường về nhà, hưởng thọ 32 tuổi.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
     'Hồng Tỉnh Phu',
-    'Văn học nông thôn',
+    'Văn học quê hương',
     'Văn học Đài Loan',
-    'Tán Hí',
+    'Sàn Hí',
     'Hắc Diện Khánh Tử',
-    'Truyền kỳ phố thị',
-    'Người dân điền trang',
+    'Truyền kỳ phố chợ',
+    'Người làng xã',
     'Ấn tượng thuyền giấy',
     'Văn học Chương Hóa',
     'Nhị Lâm',
-    'Trường tiểu học Xã Khẩu',
+    'Tiểu học Xã Khẩu',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -31,10 +31,10 @@ rationale:
   whos_pushing_back: '戰後現代主義純文學觀點對鄉土寫實技巧的質疑、當代課本選文去脈絡化抒情閱讀帶來的詮釋偏誤'
 relatedDiary: ['2026-09-13-005513-pr1712-review']
 translatedFrom: 'People/洪醒夫.md'
-sourceCommitSha: '6e8928c624'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:7a0754dc62002a77'
 sourceBodyHash: 'sha256:f80ea3550618f493'
-translatedAt: '2026-12-02T12:35:34.307748+00:00'
+translatedAt: '2026-12-06T09:35:30.686816+00:00'
 ---
 
 , and that the output is only those sections without any additional text.</think>===TITLE===

@@ -1,19 +1,19 @@
 ---
-title: 'Ngành công nghiệp bán dẫn: Cuộc cách mạng vật liệu 50 năm từ chuyển giao công nghệ RCA đến GaN và đóng gói lượng tử'
-description: 'Đài Loan thống trị các công nghệ tiên tiến toàn cầu thông qua mô hình gia công, nhưng GaN trong đầu nạp nhanh, CoWoS dưới chip AI, và bộ làm lạnh tách biệt trên qubit lượng tử chỉ là khởi đầu của trận chiến khoa học vật liệu 50 năm tiếp theo.'
+title: 'Ngành công nghiệp bán dẫn: Từ chuyển giao công nghệ RCA đến nitơ hóa gallium và đóng gói lượng tử - 50 năm cuộc cách mạng vật liệu'
+description: 'Năm 1973, Viện Nghiên cứu Công nghệ Công nghiệp (ITRI) chi 4,5 triệu USD mua công nghệ mạch tích hợp từ RCA của Mỹ, cử 19 kỹ sư sang Mỹ tập huấn, khoản học phí này trở thành viên gạch đầu tiên của vương quốc bán dẫn Đài Loan. Năm 1987, Trương Trung Mưu thành lập TSMC, sáng tạo mô hình thuê sản xuất thuần túy chưa từng có; bốn thập kỷ sau, quy trình 2 nanomet sản xuất hàng loạt tại Cao Hsiung dẫn đầu toàn cầu, nitơ hóa gallium thu nhỏ đầu sạc nhanh của bạn, công nghệ đóng gói CoWoS nâng đỡ chip AI của NVIDIA, chiến trường tiếp theo đã mở rộng sang chip lượng tử và khoa học vật liệu, nhưng vị thế thuê sản xuất trong thời đại lượng tử, Đài Loan vẫn chưa nắm được.'
 date: 2026-03-17
 category: 'Technology'
 tags:
   [
     'bán dẫn',
     'TSMC',
-    'Đài Tích Điện',
-    'GaN',
-    '3D packaging',
+    'TSMC',
+    'nitơ hóa gallium',
+    'đóng gói 3D',
     'CoWoS',
-    'lượng tử',
-    'công nghệ tiên tiến',
-    'tính tự lực',
+    'máy tính lượng tử',
+    'quy trình tiên tiến',
+    'khiên silic',
     'khoa học vật liệu',
   ]
 subcategory: '半導體與硬體'
@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-05-25'
     url: 'https://x.com/taiwandotmd/status/2058735515021783190'
 translatedFrom: 'Technology/半導體產業.md'
-sourceCommitSha: '8b1c9d0b01'
+sourceCommitSha: '8be271e4eb'
 sourceContentHash: 'sha256:53204fc8cdcc05a0'
 sourceBodyHash: 'sha256:308aaeecf6d9f871'
-translatedAt: '2026-12-03T18:00:42.641424+00:00'
+translatedAt: '2026-12-06T09:59:26.817855+00:00'
 ---
 
 # Ngành công nghiệp bán dẫn: Cuộc cách mạng vật liệu 50 năm từ chuyển giao công nghệ RCA đến GaN và đóng gói lượng tử

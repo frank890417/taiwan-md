@@ -1,19 +1,19 @@
 ---
-title: 'Ngô Minh Ích: Dùng mắt kép viết lại một Đài Loan đã mất'
-description: 'Là con trai út của một cửa hàng giày da lớn lên giữa những dãy hành lang và cầu vượt của Trung Hoa Thương Sảnh, ở tuổi 29 ông đã bắt đầu sự nghiệp viết về tự nhiên với tác phẩm "Mê Điệp Chí", hiện là giáo sư khoa Văn học Trung Hoa tại Đại học Đông Hoa. Ông đưa côn trùng, xe đạp, những khu thương mại đã biến mất và đảo rác Thái Bình Dương vào cùng một đôi mắt kép: Tác phẩm "Ảo thuật gia trên cầu vượt" năm 2011 đã tái hiện Trung Hoa Thương Sảnh đã bị dỡ bỏ lên trang giấy, và bản dịch tiếng Anh của cuốn "Vụ trộm xe đạp" xuất bản năm 2015 đã lọt vào danh sách dài giải Booker Quốc tế năm 2018, trở thành nhà văn Đài Loan đầu tiên tiến vào danh sách này.'
+title: 'Ngô Minh Ích: Dùng mắt phức viết lại Đài Loan đã biến mất'
+description: "Con trai út của chủ hàng giày da tại Trung Hoa Thương trường, năm 29 tuổi người này bước vào văn học tự nhiên với tác phẩm 'Mị Điệp Chí', tự đặt ra thời hạn: nếu không viết ra thành quả thì sẽ từ bỏ. Ngày nay ông là giáo sư khoa Văn học Trung Quốc tại Đại học Đông Hoa, đưa côn trùng, xe đạp, những trung tâm thương mại đã bị tháo dỡ và rác thải Thái Bình Dương vào cùng một đôi mắt phức. 'Pháp Sư Trên Thiên Kiều' đưa trung tâm thương mại trở lại giấy in, bản dịch Anh của 'Ký Sự Mất Xe Đạp' năm 2018 lọt vào danh sách dài Giải Booker Quốc tế, là tác giả Đài Loan đầu tiên đạt được thành tích này."
 date: 2026-07-28
 category: 'People'
 tags:
   [
     'Ngô Minh Ích',
     'Văn học Đài Loan',
-    'Viết về tự nhiên',
-    'Người mắt kép',
-    'Vụ trộm xe đạp',
-    'Ảo thuật gia trên cầu vượt',
-    'Trung Hoa Thương Sảnh',
+    'Văn học tự nhiên',
+    'Người mắt phức',
+    'Ký sự mất xe đạp',
+    'Pháp sư trên thiên kiều',
+    'Trung Hoa Thương trường',
     'Giải Booker Quốc tế',
-    'Thạch Đãi Luân',
+    'Thạch Đai Luân',
     'Hoa Liên',
     'Đại học Đông Hoa',
     'Văn học sinh thái',
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T16:58:59.748189+00:00'
+translatedAt: '2026-12-06T09:50:53.890204+00:00'
 ---
 
 # Nguyên Minh Nghĩa: Dùng đôi mắt phức hợp viết lại Đài Loan bị mất
