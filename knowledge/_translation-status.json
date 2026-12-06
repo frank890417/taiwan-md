@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T01:43:31+08:00",
-    "zhCommitHead": "c17bb976f5",
+    "lastUpdated": "2026-12-07T01:59:30+08:00",
+    "zhCommitHead": "2a7b6f25a5",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -68,9 +68,9 @@
       },
       "id": {
         "total_zh": 1211,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 7,
-        "metadata_stale": 13,
+        "metadata_stale": 12,
         "missing": 2,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1211,
-        "fresh": 1137,
+        "fresh": 1138,
         "stale": 27,
-        "metadata_stale": 45,
+        "metadata_stale": 44,
         "missing": 2,
         "orphan": 0
       }
@@ -55778,20 +55778,18 @@
         "id": {
           "path": "id/Lifestyle/taiwan-healthcare-and-national-health-insurance.md",
           "translatedFrom": "Lifestyle/台灣醫療與全民健保.md",
-          "sourceCommitSha": "b1a5fea00e",
+          "sourceCommitSha": "14d15e8c3d",
           "sourceContentHash": "sha256:592d319a9839fc8f",
           "sourceBodyHash": "sha256:dc4852cc6c6703f8",
-          "translatedAt": "2026-11-21T09:16:55.748420+00:00",
+          "translatedAt": "2026-12-06T17:17:01.796399+00:00",
           "translationLastCommit": "3688ab42",
           "translationLastModified": "2026-11-21T19:12:27+08:00",
           "inferred": false,
           "footnoteDefs": 43,
-          "bytes": 64263,
+          "bytes": 64010,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-healthcare-and-national-health-insurance.md",
@@ -65912,8 +65910,8 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-06T15:51:55.108769+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "2a7b6f25",
+          "translationLastModified": "2026-12-07T01:43:32+08:00",
           "inferred": false,
           "footnoteDefs": 72,
           "bytes": 142156,
@@ -74180,8 +74178,8 @@
           "sourceContentHash": "sha256:6f804a54cc46f969",
           "sourceBodyHash": "sha256:891cffde295deb7f",
           "translatedAt": "2026-12-06T17:28:16.124520+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "2a7b6f25",
+          "translationLastModified": "2026-12-07T01:43:32+08:00",
           "inferred": false,
           "footnoteDefs": 58,
           "bytes": 111151,
@@ -109855,12 +109853,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-06T08:20:29+08:00",
+          "translatedAt": "2026-12-06T21:29:24+08:00",
           "translationLastCommit": "8a5f5c1a",
           "translationLastModified": "2026-12-06T13:29:33+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 35789,
+          "bytes": 36104,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -207579,20 +207577,18 @@
         "de": {
           "path": "de/Geography/miaoli-county.md",
           "translatedFrom": "Geography/苗栗縣.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "d6420fe005",
           "sourceContentHash": "sha256:d42a13d401176a58",
           "sourceBodyHash": "sha256:240cad04d9fcb9fe",
-          "translatedAt": "2026-09-25T08:47:19.519147+00:00",
+          "translatedAt": "2026-12-06T17:47:06.205459+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 36,
-          "bytes": 61463,
+          "bytes": 66669,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
