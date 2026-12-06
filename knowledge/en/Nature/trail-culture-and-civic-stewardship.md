@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Trail Culture and Citizen Guardianship'
-description: "From the Thousand Miles Trail Association to the iTrail platform, exploring Taiwan's unique trail stewardship culture and citizen science spirit"
+title: "Taiwan's Trail Culture and Civic Protection"
+description: 'In 2002, Lin Tsung-hung and Hsu Ming-chien launched the "Goodbye Stone Steps" campaign, inviting hikers to send in photos of construction projects that damaged trails across the country. In 2006, Huang Wu-hsiung, Ono, and Hsu Jen-hsiu initiated the Thousand-Mile Trail Movement; by 2012, the association proposed the goal of "Zero loss for natural trails, zero growth for cement trails." The iTrail Taiwan Trail Protection Network, launched in June 2024, had accumulated 2,702 reports by October 2026. Association volunteers surveyed trail surfaces in the suburban mountains of Taipei and New Taipei; in 2014, they reported that nearly 75% of Taipei City''s trails were cement, but a follow-up ten years later showed this had dropped to 47%, even though cement paving in the Taipei-New Taipei area had still seen a net increase of approximately 22 kilometers.'
 date: 2026-03-19
 category: 'Nature'
 tags: ['Nature', 'Trails', 'Citizen Science', 'Ecological Conservation']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣步道文化與公民守護.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:d52ac46a55e0087a'
 sourceBodyHash: 'sha256:7ff26ffe138f6405'
-translatedAt: '2026-10-10T16:15:51+08:00'
+translatedAt: '2026-12-05T23:33:06.463195+00:00'
 ---
 
 # Taiwan Trail Culture and Citizen Guardianship

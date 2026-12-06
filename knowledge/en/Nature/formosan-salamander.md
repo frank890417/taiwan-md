@@ -1,34 +1,37 @@
 ---
-title: "The Glacier's Smiling Messengers: Taiwan's Hynobiid Salamanders and a Century of Scientific Devotion"
-description: "Five endemic salamander species hide in the cold headwaters of Taiwan's high mountains, each carrying memories of the Ice Age. They are indicators of alpine ecology — and the subjects of a century-long story of scientific exploration, misidentification, sacrifice, and, in 2025, a breakthrough in artificial incubation that offers new hope."
-category: Nature
-tags:
-  - 'Salamander'
-  - 'Glacial Relict'
-  - 'Taiwan Endemic Species'
-  - 'Smiling Alpine Spirit'
-  - 'Lu Guang-yang'
-  - 'Lai Jun-xiang'
-  - 'Zhu You-tian'
-  - 'Artificial Incubation'
-  - 'Ecological Conservation'
-  - 'Climate Change'
-  - 'Shei-Pa National Park'
-  - 'Taiwan Mobile'
-  - 'National Taiwan University'
-author: 'idlccp1984'
+title: "The Smile of Glacial Relics: The Century-Long History and Technological Protection of Taiwan's Salamanders"
+description: "In 1919, Japanese scholar Hiroshi Sonan collected a previously unseen amphibian in Alishan. Taiwan is home to five endemic species of salamanders that inhabit stream headwaters above 2,000 meters, representing the southernmost distribution limit of the genus Hynobius. In 2016, Dr. Lai Chun-hsiang died in a fall while conducting fieldwork at North Qilai Peak. Since 2023, Professor Chu Yu-tien's team from National Taiwan University has collaborated with Taiwan Mobile on artificial incubation, achieving a 95% hatching rate for the Guanwu Salamander. In January 2025, the Siba National Park Administration announced that the identities of two of these species had been misidentified for a century."
 date: 2026-04-26
-readingTime: 15
+category: 'Nature'
+tags:
+  [
+    'Salamander',
+    'Glacial Relic',
+    'Taiwan Endemic Species',
+    'Smiling Alpine Elves',
+    'Lu Guang-yang',
+    'Lai Chun-hsiang',
+    'Chu Yu-tien',
+    'Artificial Incubation',
+    'Ecological Conservation',
+    'Climate Change',
+    'Siba National Park',
+    'Taiwan Mobile',
+    'National Taiwan University',
+  ]
+subcategory: '野生動物'
+author: 'idlccp1984'
+featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣山椒魚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c1e7d4e276'
 sourceContentHash: 'sha256:f7dcaba73d149276'
 sourceBodyHash: 'sha256:af337db2aac9897d'
-translatedAt: '2026-05-01T08:56:11+08:00'
-featured: false
+translatedAt: '2026-12-05T23:16:01.814822+00:00'
 ---
 
 > **30-second overview:** Buried within Taiwan's subtropical island are five glacial relict species — hynobiid salamanders. They survive quietly in cold mountain stream headwaters above 2,000 meters, their rounded eyes and gently upturned mouths earning them the nickname "smiling alpine spirits." From a century of misidentified names to decades of scientists tracking them across treacherous peaks — and one who gave his life doing so — the salamander story is an ecological miracle and a profound reflection on humanity's coexistence with nature. In 2023, Taiwan Mobile and Professor Zhu You-tian's team at National Taiwan University successfully achieved artificial incubation, bringing new hope for the future of these mountain spirits.

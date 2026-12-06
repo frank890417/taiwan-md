@@ -30,10 +30,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/鐵窗花.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:def335d4114c8b87'
+sourceCommitSha: 'cc8c43d5f9'
+sourceContentHash: 'sha256:aba76ea5609c1379'
 sourceBodyHash: 'sha256:fc143e859b0c1c51'
-translatedAt: '2026-11-29T00:24:33.355466+00:00'
+translatedAt: '2026-12-05T23:48:17.185147+00:00'
 ---
 
 > **30-second overview:** Iron window grilles appeared in Taiwanese architecture during the Japanese colonial period; wartime metal recycling interrupted their use; from the late 1960s through the 1970s they proliferated alongside housing and steel supply. They combined anti-theft, daylighting, and decorative functions, while also inscribing homeowners' occupations, beliefs, and family memories onto the street. This article traces a path from the 1958 Taiwan Provincial Assembly's 48 grille panels, through Lao-wu-yan Studio's field records, to historic preservation in Lukang and Anping, explaining how an unsigned iron component became a history of ordinary people's lives.
@@ -133,7 +133,9 @@ Next time you walk through a Taiwanese alley, don't rush to find a pretty old ho
 
 ## Further Reading
 
-To situate iron window grilles in a broader architectural context, continue reading Taiwan.md's [Taiwanese Architecture](/en/art/taiwanese-architecture/), then compare how historic districts, terrazzo, and old house adaptive reuse jointly preserve residential memory.
+If you wish to place iron window grilles back into a broader architectural context, you may continue by reading [Taiwanese Architecture](/en/art/taiwanese-architecture/) on Taiwan.md, and then compare how historic districts, _móshízi_ (terrazzo), and old house renovations work together to preserve living memories.
+
+For another type of decoration embedded in the facades of old houses that speaks for a household, see 〈Taiwanese Decorative Tiles〉.
 
 ## References
 

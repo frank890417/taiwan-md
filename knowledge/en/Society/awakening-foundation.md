@@ -1,6 +1,6 @@
 ---
-title: 'Awakening: How a Magazine Brought "Household Matters" into the Law'
-description: 'In 1982, during the Martial Law era, Li Yuan-chen, Tsao Ai-lan, Cheng Chih-hui, and others launched *Awakening* magazine, focusing on sexual harassment, childcare, and law rather than forming a political party. *Awakening* later moved from the page to the streets and legislative halls, advancing gender equality education and domestic violence prevention; its enduring tension lies in the fact that the feminist movement, which initially used "magazine" to bypass political bans, ultimately had to confront internal strategic and class divisions within the institutional framework.'
+title: 'New Knowledge for Women: How One Magazine Brought "Housework" into the Legal Sphere'
+description: "During the martial law era in 1982, Li Yuan-chen, Cao Ai-lan, Zheng Zhi-hui, and others founded New Knowledge for Women magazine. The monthly publication featured legal columns and reader contributions, addressing issues ranging from sexual harassment in the workplace to the childcare dilemmas faced by housewives. On January 10, 1987, it joined other groups to initiate the Huaxi Street Grand Parade; in November of the same year, it was reorganized into a foundation, and since 1994, it has been training legal consultation volunteers. In 2004, it formed an alliance with civil society groups for lobbying, leading to the third reading and passage of the Gender Equity Education Act on June 4. Meanwhile, the 1997 public prostitution incident brought internal divisions within the women's movement regarding sex work, class, and reform strategies to the surface."
 date: 2026-08-16
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     "Women's Movement",
     'Feminism',
     'Gender Equality',
-    'Awakening',
+    'New Knowledge for Women',
     'Social Movements',
   ]
 subcategory: '人權與平等'
@@ -19,13 +19,13 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/婦女新知.md'
-sourceCommitSha: '6b051e31b'
-sourceContentHash: 'sha256:32dfc005e4785017'
-sourceBodyHash: 'sha256:fc834459f5ff6d06'
-translatedAt: '2026-09-11T10:28:54+08:00'
+sourceCommitSha: 'c1e7d4e276'
+sourceContentHash: 'sha256:b4d65d3b7386f104'
+sourceBodyHash: 'sha256:3588c948bde865fe'
+translatedAt: '2026-12-05T23:40:27.969188+00:00'
 ---
 
-> **30-Second Overview:** In 1982, while Taiwan was still under Martial Law, Li Yuan-chen, Tsao Ai-lan, Cheng Chih-hui, and others founded _Awakening_ (Fù-nǚ Xīn-zhī) monthly. Rather than reducing feminism to slogans, they began with the female body in advertisements, workplace sexual harassment, the childcare dilemmas of housewives, and legal columns, transforming "what happens in my home" into a discussable public issue. After reorganizing into a foundation in 1987, this path originating from print expanded to the streets, the Legislative Yuan, and schools; yet it also exposed internal feminist divisions regarding class, sex work, and reform strategies during the 1997 public prostitution incident.
+> **30-Second Overview:** In 1982, while Taiwan was still under martial law, Li Yuan-chen, Tsao Ai-lan, Cheng Chih-hui, and others founded the _Awakening_ monthly magazine. Rather than turning feminism into mere slogans, they began with topics like female bodies in advertisements, sexual harassment in the workplace, the childcare struggles of housewives, and legal columns, transforming "what happens in my home" into discussable public issues. After restructuring into a foundation in 1987, this movement—which started on paper—moved into the streets, the Legislative Yuan, and schools; however, the 1997 public prostitution incident also exposed internal divisions within the women's movement regarding class, sex work, and reform strategies.
 
 ## Starting with a Magazine That Didn't Look Like a Political Publication
 
@@ -45,23 +45,23 @@ Therefore, _Awakening_ deconstructed abstract gender inequality into scenes reco
 
 This is a pragmatic feminism. It does not first demand that every reader accept the same theory, but rather lets readers discover: "It turns out I am not the only one encountering this." When an individual's shame becomes an experience a group can discuss, issues can leave the private room and enter organizations and institutions.
 
-## After Lifting Martial Law, Print Grew Streets
+## After Martial Law, Streets Began to Grow from the Pages
 
-On January 10, 1987, _Awakening_, in cooperation with the Rainbow Project, Taiwan Human Rights Association, and indigenous groups, launched a protest march in Huaxi Street against human trafficking and for the care of child prostitutes. After the lifting of Martial Law that same year, the magazine society reorganized into the Awakening Foundation in November. On January 10 of the following year, _Awakening_, Rainbow, and the Women's Aid Association co-hosted another rescue march for child prostitutes. This marked the turning point from "practicing women's movement through the name of a magazine" to the public streets, forcing media to positively address issues raised by women's groups. [^2]
+On January 10, 1987, a collaboration between _New Knowledge and Rainbow Project_, the Taiwan Association for Human Rights, and various Indigenous groups organized a large-scale protest march on Huaxi Street to protest human trafficking and advocate for child prostitutes. Following the lifting of martial law later that year, the magazine reorganized in November into the Women's New Knowledge Foundation. On January 10 of the following year, groups including _New Knowledge_, _Rainbow_, and the Women's Rights Rescue group organized another large-scale march to rescue child prostitutes. This marked a turning point from "practicing the women's movement in the name of a magazine" toward public street activism, forcing the media to begin addressing the issues raised by women's groups head-on. [^2]
 
-Reorganization was not merely changing an organizational name. Official records state that starting in 1994, _Awakening_ trained women's legal consultation volunteers, providing telephone consultations for marriage and family law, serving over two thousand person-times annually. It gradually moved from publishing and education into bill advocacy, policy supervision, and public services. [^4]
+The reorganization was more than just a change of organizational name. According to official records, starting in 1994, _New Knowledge_ began training female legal consultation volunteers to provide telephone counseling on marriage and family law, serving over 2,000 people annually. It also gradually transitioned from publishing and education into legislative advocacy, policy oversight, and public service. [^4]
 
-English researcher Elizabeth Frost compares _Awakening_ with the Housewives Alliance: the former tends to adopt policy advocacy and cross-party lobbying, while the latter leans more towards driving environmental action from the community and family life. This comparison reminds us that the women's movement does not have only one "correct" mass model. Institutional lobbying and daily mobilization are two different but mutually supportive political technologies. [^5]
+English-speaking researcher Elizabeth Frost compared the Women's New Knowledge Foundation with the Citizen's Coalition for Gender Justice (the Housewives' League): the former more frequently engaged in policy advocacy and cross-party lobbying, while the latter leaned toward promoting environmental action through community and family life. This comparison reminds us that there is no single "correct" model for mass movements within the women's movement. Institutional lobbying and daily mobilization are two different but mutually supportive political techniques. [^5]
 
-After the lifting of Martial Law, _Awakening_'s issues did not stop at heterosexual marriage and motherhood. The National Taiwan Museum of History records that the magazine subsequently addressed lesbian women's movement issues, sexual autonomy, and the decriminalization of sex work. The foundation's current issues include partner rights, marriage equality, bodily autonomy, and sex work. These issues need not be pieced into a single unbroken straight line, but they show that the boundaries of "gender equality" are continuously being re-questioned. [^1] [^4]
+After the lifting of martial law, the issues addressed by the Women's New Knowledge Foundation did not stop at heteronormative marriage and motherhood. The National Taiwan Museum of History records that the magazine subsequently covered lesbian women's movements, sexual autonomy, and the decriminalization of sex work. The Foundation's current agenda includes partner rights, marriage equality, bodily autonomy, and sex work. These issues do not need to be pieced together into a single unbroken line, but they demonstrate how the boundaries of "gender equality" are continuously being redefined. [^1] [^4]
 
-Images from the 2005 Taiwan Pride Parade preserve a concrete slice of the Awakening Foundation appearing in public space. The photo cannot prove that a specific law was achieved solely by one group, nor can it be retroactively deduced as the scene of the magazine's founding in 1982. What it proves is that after entering the twenty-first century, _Awakening_ still brought gender and sexual orientation issues to the streets, making the organizational logo and demands visible together. [^10]
+Images from the 2005 Taiwan Pride leave behind a concrete snapshot of the Women's New Knowledge Foundation's presence in public space. While these photos cannot prove that a specific law was solely achieved by one particular group, nor can they be retroactively linked to the inaugural moment in 1982, they do prove that after entering the 21st century, _New Knowledge_ continued to bring gender and sexual orientation issues to the streets, ensuring both its organizational identity and its demands were seen together. [^10]
 
-![Awakening Foundation Logo at the 2005 Taiwan Pride Parade](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
+![The logo of the Women's New Knowledge Foundation during Taiwan Pride 2005](https://upload.wikimedia.org/wikipedia/commons/3/38/Awakening_Foundation_on_Taiwan_Pride_2005.jpg)
 
-_Image: Awakening Foundation Logo at the 2005 Taiwan Pride Parade; Photo: Atinncnu; October 15, 2005; Wikimedia Commons; Public Domain. Image embedded using hotlink only; not downloaded or rehosted. [^10]_
+_Image: The logo of the Women's New Knowledge Foundation during Taiwan Pride 2005; Photo by Atinncnu; October 15, 2005; Wikimedia Commons; Public Domain. Image is embedded via hotlinking without being downloaded or re-hosted. [^10]_
 
-📝 Curator's Note: **A march does not automatically become law. But without first organizing people's experiences, it is difficult for law to know whom it should protect.**
+📝 Curator's Note: **A march does not automatically become a law. But without first organizing human experience, it is difficult for the law to know whom it needs to protect.**
 
 ## The Domestic Violence Prevention Act: When Law First Entered the Home
 
@@ -132,22 +132,22 @@ This is the baton that magazine left to Taiwan. It is not a publication whose mi
 
 ## References
 
-[^1]: [National Taiwan Museum of History: Practicing Women's Movement Through the Name of a Magazine—_Awakening_ (1982–)](https://women.nmth.gov.tw/?p=2127) — Compiles by the National Taiwan Museum of History the founding background of _Awakening_, issues during the Martial Law era, reader interaction, street actions, and post-Martial Law line divisions.
+[^1]: [National Taiwan Museum of History: In the Name of a Magazine, Practicing Women's Movement Realities—Awakening (1982–)](https://women.nmth.gov.tw/?p=2127) — Compiled by the National Taiwan Museum of History regarding the founding background of _Awakening_, issues during the martial law period, reader interaction, street activism, and ideological divergences after democratization.
 
-[^2]: [National Taiwan Museum of History: The Premonition Leading the Women's Movement Tide—Awakening Foundation (1982–)](https://women.nmth.gov.tw/?p=2115) — Compiled by the museum's women's historical materials website on founding members, the 1987 march and reorganization, legal reform nodes, and organizational divisions in the 1997 public prostitution incident.
+[^2]: [National Taiwan Museum of History: The Vanguard Leading the Women's Movement Trend—Awakening Foundation (1982–)](https://women.nmth.gov.tw/?p=2115) — Compiled by the museum's women's history archives regarding founding members, the 1987 parade and reorganization, legal reform milestones, and organizational divisions during the 1997 public prostitution incident.
 
-[^3]: [National Central Library Master's and Doctoral Dissertation Knowledge Value-Added System: An Inquiry into _Awakening_ Magazine Promoting Women's Rights Issues in the 1980s-1990s](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Includes the 2019 master's thesis bibliography and abstract, analyzing women's movement development from the connections between magazine, female consciousness, social movements, and legal reform.
+[^3]: [National Central Library: The Exploration of Feminist Issues Promoted by _Awakening_ Magazine in the 1980s-1990s](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTPT0204034%22.&searchmode=basic) — Contains the bibliography and abstract of a 2019 Master's thesis, analyzing the development of the women's movement through the connection between the magazine, female consciousness, social movements, and legal reform.
 
-[^4]: [Awakening Foundation: Introduction](https://www.awakening.org.tw/about) — Foundation's official history and current work description, including establishment in 1982, reorganization in 1987, legal consultation services, policy advocacy, and recently promoted issues.
+[^4]: [Awakening Foundation: Introduction](https://www.awakening.org.tw/about) — Official history and description of current work by the foundation, including its establishment in 1982, reorganization in 1987, legal consultation services, policy advocacy, and recent issues promoted.
 
-[^5]: [Taiwan Insight: The Entangled Histories of Taiwan’s Women’s Movements](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — English research article comparing the organizational origins, lobbying strategies, grassroots mobilization, legal achievements, and elitism criticisms of _Awakening_ and the Housewives Alliance.
+[^5]: [Taiwan Insight: The Entangled Histories of Taiwan’s Women’s Movements](https://taiwaninsight.org/2021/08/04/the-entangled-histories-of-taiwans-womens-movements-a-look-at-two-pioneering-groups/) — An English research article comparing the organizational origins, lobbying strategies, grassroots mobilization, legal achievements, and critiques of elitism between Awakening Foundation and the Alliance of Taiwan Women.
 
-[^6]: [National Taiwan Museum of History: Law Entering the Home, Breaking the Division Between Public/Private Spheres—Domestic Violence Prevention Act](https://women.nmth.gov.tw/?p=2149) — Compiles the 1993 Deng Ru-wen case, the 1998 DV Act, the protection order system, and women's group participation, explaining the limitations of law intervening in the family.
+[^6]: [National Taiwan Museum of History: Law Entering the Home, Breaking the Boundary Between Public and Private Spheres—Domestic Violence Prevention Act](https://women.nmth.gov.tw/?p=2149) — Summarizes the 1993 Deng Ru-wen case, the 1998 Domestic Violence Prevention Act, the protection order system, and the participation of women's groups, while explaining the limitations of legal intervention in families.
 
-[^7]: [National Taiwan Museum of History: Promoting Gender Equality Education and the Gender Equality Education Act](https://women.nmth.gov.tw/?p=2144) — Compiles the 1988 textbook review, the 1995 education reform proposal, the 2004 Civil Promotion Alliance, and the passage process of the Gender Equality Education Act.
+[^7]: [National Taiwan Museum of History: Promoting Gender Equality Education and the Gender Equity Education Act](https://women.nmth.gov.tw/?p=2144) — Summarizes the 1988 textbook review, the 1995 education reform proposals, the 2004 civil advocacy coalition, and the passage process of the Gender Equity Education Act.
 
-[^8]: [Ministry of Education Competent Regulations Shared System: Gender Equality Education Act](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — The current regulatory text from the Ministry of Education's regulatory database, providing the promulgation data of the Gender Equality Education Act and the legislative purpose of Article 1.
+[^8]: [Ministry of Education: Gender Equity Education Act](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL030508) — The current text of the regulation from the Ministry of Education's database, providing publication data and the legislative purpose stated in Article 1 of the Gender Equity Education Act.
 
-[^9]: [Women's Movement Historical Materials Database: Introduction](https://awakening.lib.tku.edu.tw/intro.aspx) — Introduces the digital historical preservation project centered on the Awakening Foundation, explaining the purpose of preserving _Awakening_, _Sāo-dòng_, and annual advocacy and movement records.
+[^9]: [Awakening Movement Historical Archives Database: Introduction](https://awakening.lib.tku.edu.tw/intro.aspx) — Introduces a digital historical preservation project centered on the Awakening Foundation, explaining the purpose of archiving _Awakening_, _Sao Dong_ (Agitation), and records of advocacy and movements over the years.
 
-[^10]: [Wikimedia Commons: Awakening Foundation on Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — The image page records the photographer as Atinncnu, the shooting date as October 15, 2005, and states the copyright holder released the work to the worldwide public domain.
+[^10]: [Wikimedia Commons: Awakening Foundation on Taiwan Pride 2005](https://commons.wikimedia.org/wiki/File:Awakening_Foundation_on_Taiwan_Pride_2005.jpg) — The image page records the photographer as Atinncnu, the shooting date as October 15, 2005, and states that the copyright holder has released the work into the worldwide public domain.
