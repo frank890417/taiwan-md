@@ -37,6 +37,10 @@ DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 NUM_RE = re.compile(r'\d[\d,]*(?:\.\d+)?')
 FACT_INLINE_RE = re.compile(r'\{\{\s*(?:fact|claim):([^}\s]+)\s*\}\}')
 FENCE_RE = re.compile(r'```tw-fact[^\n]*\n(.*?)```', re.S)
+# 其他 tw-* 區塊（answers／tips／dial／steps／holidays／transit-matrix…）裡任何長得像事實 id 的字串都要存在且可渲染：
+# 引用了 unverified 的 id 時區塊只會靜默少一列，所以在這裡擋
+ANY_FENCE_RE = re.compile(r'```(tw-[a-z-]+)[^\n]*\n(.*?)```', re.S)
+ID_TOKEN_RE = re.compile(r'(?<![\w/.-])((?:basics|entry|getting-around|money-and-phone|when-to-go)\.[a-z0-9.-]*[a-z0-9])(?![\w/-])')
 
 
 def parse_date(s):
@@ -187,6 +191,10 @@ def check_structure(root, fact_files, visa, prose):
         refs = FACT_INLINE_RE.findall(text)
         for blk in FENCE_RE.findall(text):
             refs += [ln.strip() for ln in blk.splitlines() if ln.strip()]
+        for kind, blk in ANY_FENCE_RE.findall(text):
+            if kind == 'tw-fact':
+                continue
+            refs += ID_TOKEN_RE.findall(blk)
         rel = f'{p.parent.name}/{p.name}'
         for r in refs:
             if r not in facts_by_id:
@@ -290,13 +298,17 @@ def probe_one(url, anchors):
     return 'pass', ''
 
 
+ROOT_FOR_PROBE = []
+
+
 def run_probe(fact_files, visa, write, today):
     results = []  # (label, status, detail)
     today_s = today.isoformat()
     dirty = set()
     for p, chapter, f in iter_facts(fact_files):
         fid = f.get('id', '?')
-        url = f.get('sourceUrl')
+        # probeUrl：讀者頁的數字由 JS 載入時（氣象署月平均、颱風百問），改抓資料片段比對
+        url = f.get('probeUrl') or f.get('sourceUrl')
         if not isinstance(url, str) or not f.get('sourceAnchor'):
             results.append((fid, 'fetch-failed', 'sourceUrl 或 sourceAnchor 缺'))
             continue
@@ -330,6 +342,21 @@ def run_probe(fact_files, visa, write, today):
             if write and all(s == 'pass' for lbl, s, d in results if lbl.startswith('visa-free#')):
                 v['verifiedAt'] = today_s
                 dirty.add(vp)
+    # climate.json：氣候平均值逐站逐項、颱風逐月表
+    cp = ROOT_FOR_PROBE[0] / 'climate.json' if ROOT_FOR_PROBE else None
+    if cp and cp.exists():
+        c = json.loads(cp.read_text(encoding='utf-8'))
+        n = c.get('normals') or {}
+        pat = n.get('probeUrlPattern')
+        for st in n.get('stations') or []:
+            for it, a in (st.get('anchors') or {}).items():
+                if pat:
+                    s, d = probe_one(pat.format(item=it), [a])
+                    results.append((f'climate#{st.get("id")}.{it}', s, d))
+        t = c.get('typhoons') or {}
+        if t.get('probeUrl') and t.get('sourceAnchor'):
+            s, d = probe_one(t['probeUrl'], [t['sourceAnchor']])
+            results.append(('climate#typhoons', s, d))
     if write:
         docs = {p: doc for p, doc in fact_files}
         if visa:
@@ -345,6 +372,7 @@ def main(argv):
     root = DEFAULT_ROOT
     if '--root' in argv:
         root = Path(argv[argv.index('--root') + 1])
+    ROOT_FOR_PROBE.append(root)
     today = dt.date.today()
     fact_files, visa, prose, load_errs = load(root)
     facts = list(iter_facts(fact_files))

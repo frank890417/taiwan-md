@@ -4,19 +4,19 @@
     {
       "id": "when-to-go.typhoon.season",
       "claim": {
-        "zh": "依 1911 至 2015 年的統計，侵襲臺灣的颱風以 8 月最多，其次是 7 月與 9 月，所以 7 至 9 月是臺灣的颱風季。",
-        "en": "In records from 1911 to 2015, typhoons that hit Taiwan were most frequent in August, followed by July and September, which makes July to September the typhoon season."
+        "zh": "依中央氣象署 1911 至 2025 年的統計，侵襲臺灣的颱風共 382 個，以 8 月最多，其次是 7 月與 9 月，所以 7 至 9 月是臺灣的颱風季。",
+        "en": "Central Weather Administration records from 1911 to 2025 count 382 typhoons that hit Taiwan, most often in August, followed by July and September, which makes July to September the typhoon season."
       },
       "short": {
         "zh": "7 至 9 月是颱風季",
         "en": "July to September"
       },
-      "sourceUrl": "https://edu.cwa.gov.tw/PopularScience/wt/wt_30.html",
+      "sourceUrl": "https://www.cwa.gov.tw/V8/C/K/Encyclopedia/typhoon/index.html",
       "sourceName": {
-        "zh": "交通部中央氣象署數位科普網",
-        "en": "Central Weather Administration, Science Education"
+        "zh": "中央氣象署《颱風百問》",
+        "en": "Central Weather Administration, Typhoon FAQ"
       },
-      "sourceAnchor": "月可說是臺灣的颱風季",
+      "sourceAnchor": "一共有382個颱風侵襲臺灣地區",
       "pageUpdated": null,
       "verifiedAt": "2026-12-06",
       "verifiedBy": "agent",
@@ -50,7 +50,8 @@
         }
       ],
       "expires": null,
-      "note": "科普頁無更新日；統計期間 1911–2015，已含「8月最多，次為7月和9月」（被 span 切斷，錨點取後半句）。英、日兩個外國政府頁說法不同（5–11 月 vs 主季 7–9 月、全年可能），並列為 conflicts。手冊建議寫成「主季 7–9 月，5–11 月都可能」。"
+      "note": "科普頁無更新日；統計期間 1911–2015，已含「8月最多，次為7月和9月」（被 span 切斷，錨點取後半句）。英、日兩個外國政府頁說法不同（5–11 月 vs 主季 7–9 月、全年可能），並列為 conflicts。手冊建議寫成「主季 7–9 月，5–11 月都可能」。",
+      "probeUrl": "https://www.cwa.gov.tw/V8/C/K/Encyclopedia/typhoon/typhoon-38.txt"
     },
     {
       "id": "when-to-go.plum-rain.season",
@@ -172,7 +173,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": "來源為觀光署英文站假日表（英文頁，行政院公告轉列）；人事行政總處日曆為圖檔，未能逐字比對日期，兩者建議人工對圖確認。除夕 2/5、初一 2/6。連假前後是否另有調整放假／補班：此頁未列。"
+      "note": "來源為觀光署英文站假日表（英文頁，行政院公告轉列）；人事行政總處日曆為圖檔，未能逐字比對日期，兩者建議人工對圖確認。除夕 2/5、初一 2/6。連假前後是否另有調整放假／補班：此頁未列。",
+      "dates": ["2027-02-04", "2027-02-10"]
     },
     {
       "id": "when-to-go.holidays-2027.peace-memorial",
@@ -194,7 +196,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": "連假是否補假（2/28 為週日）：此頁未列，不寫。"
+      "note": "連假是否補假（2/28 為週日）：此頁未列，不寫。",
+      "dates": ["2027-02-28"]
     },
     {
       "id": "when-to-go.holidays-2027.children-tomb",
@@ -216,7 +219,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": "兒童節 2027-04-04 在同頁相鄰一列（grep 已確認）。"
+      "note": "兒童節 2027-04-04 在同頁相鄰一列（grep 已確認）。",
+      "dates": ["2027-04-04", "2027-04-05"]
     },
     {
       "id": "when-to-go.holidays-2027.dragon-boat",
@@ -238,7 +242,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": ""
+      "note": "",
+      "dates": ["2027-06-09"]
     },
     {
       "id": "when-to-go.holidays-2027.mid-autumn",
@@ -260,7 +265,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": ""
+      "note": "",
+      "dates": ["2027-09-15"]
     },
     {
       "id": "when-to-go.holidays-2027.national-day",
@@ -282,7 +288,8 @@
       "confidence": "high",
       "conflicts": [],
       "expires": "2027-12-31",
-      "note": ""
+      "note": "",
+      "dates": ["2027-10-10"]
     },
     {
       "id": "when-to-go.lunar-new-year.thsr",
@@ -309,24 +316,29 @@
     {
       "id": "when-to-go.climate.taipei",
       "claim": {
-        "zh": "臺北 1991–2020 年平均氣溫：1 月約 16.4°C、7 月約 29.9°C。",
-        "en": "Taipei's 1991–2020 average temperature is about 16.4°C in January and 29.9°C in July."
+        "zh": "臺北 1991–2020 年的月平均氣溫，1 月 16.4°C 最低、7 月 29.9°C 最高，全年平均 23.3°C。",
+        "en": "Taipei monthly mean temperatures for 1991–2020 range from 16.4°C in January to 29.9°C in July, with an annual mean of 23.3°C."
       },
       "sourceUrl": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
       "sourceName": {
         "zh": "交通部中央氣象署",
         "en": "Central Weather Administration"
       },
-      "sourceAnchor": "月平均資料為30年平均值",
+      "sourceAnchor": "臺北 16.4 16.9 18.8 22.3 25.6 28.2 29.9 29.5 27.7 24.6 21.9 18.2",
       "pageUpdated": null,
       "verifiedAt": "2026-12-06",
       "verifiedBy": "agent",
       "cadence": "annual",
-      "tier": "T3",
-      "confidence": "unverified",
+      "tier": "T1",
+      "confidence": "high",
       "conflicts": [],
       "expires": null,
-      "note": "氣象署氣候月平均頁的數據靠 JavaScript 載入，原始 HTML 抓不到數字；16.4／29.9 來自搜尋摘要轉述，未驗證，不得渲染成事實。"
+      "note": "月平均頁的數字由 JS 載入，probe 改抓 probeUrl 資料片段。",
+      "short": {
+        "zh": "1 月 16.4°C、7 月 29.9°C",
+        "en": "16.4°C in January, 29.9°C in July"
+      },
+      "probeUrl": "https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_tx.html"
     }
   ]
 }
