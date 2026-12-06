@@ -318,6 +318,19 @@ else
 fi
 echo ""
 
+# ────────────────── Step 10c — 全站預設分享圖 ──────────────────
+# 為什麼: 3 月手做的預設分享圖把「60+ articles · Bilingual」畫死在像素裡，九個月沒人改，
+# 12/05 讀者轉貼首頁時還是那張（2026-12-06 換成花磚版）。數字捨去後（文章到百位、寫作者到十位）
+# 有變才重畫 public/images/og/*.jpg，沒變就直接跳過；產出跟這次刷新一起 commit。
+# 需要 Playwright Chromium 與網路（Google Fonts），失敗不擋 pipeline，圖保持上一版。
+echo -e "${GRN}[10c/14]${RST} 全站預設分享圖..."
+if node scripts/core/generate-default-og.mjs 2>&1 | tail -3; then
+  echo -e "${DIM}   ✓ public/images/og/ 已對齊現在的數字${RST}"
+else
+  echo -e "${YEL}⚠️  generate-default-og 失敗 — 分享圖保持上一版，心跳繼續${RST}"
+fi
+echo ""
+
 # ────────────────── Step 11 — verify dashboard freshness ──────────────────
 # REFLEXES #43: 每個 public/api/dashboard-*.json 都必須有今天的 mtime，否則 generator 漏跑了。
 # dashboard-analytics 另驗 lastUpdated；mtime 只能證明檔案被碰過，不能證明 fresh

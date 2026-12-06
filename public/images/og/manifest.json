@@ -1,0 +1,82 @@
+{
+  "note": "全站預設分享圖。由 scripts/core/generate-default-og.mjs 產生，別手改；數字無條件捨去後沒變就不重畫。",
+  "generatedAt": "2026-12-06",
+  "signature": "80efa14c8a618f96",
+  "raw": {
+    "articles": 1209,
+    "languages": 13,
+    "writers": 82
+  },
+  "shown": {
+    "articles": 1200,
+    "languages": 13,
+    "writers": 80
+  },
+  "images": [
+    {
+      "lang": "zh-TW",
+      "kb": 104,
+      "contrast": 8.09
+    },
+    {
+      "lang": "en",
+      "kb": 109,
+      "contrast": 7.59
+    },
+    {
+      "lang": "ja",
+      "kb": 104,
+      "contrast": 8.16
+    },
+    {
+      "lang": "ko",
+      "kb": 101,
+      "contrast": 8.08
+    },
+    {
+      "lang": "es",
+      "kb": 110,
+      "contrast": 7.78
+    },
+    {
+      "lang": "fr",
+      "kb": 104,
+      "contrast": 7.79
+    },
+    {
+      "lang": "vi",
+      "kb": 107,
+      "contrast": 7.77
+    },
+    {
+      "lang": "id",
+      "kb": 109,
+      "contrast": 7.78
+    },
+    {
+      "lang": "pt",
+      "kb": 109,
+      "contrast": 7.69
+    },
+    {
+      "lang": "hi",
+      "kb": 101,
+      "contrast": 8.16
+    },
+    {
+      "lang": "ar",
+      "kb": 99,
+      "contrast": 8.1
+    },
+    {
+      "lang": "ru",
+      "kb": 109,
+      "contrast": 7.75
+    },
+    {
+      "lang": "de",
+      "kb": 111,
+      "contrast": 7.69
+    }
+  ]
+}
