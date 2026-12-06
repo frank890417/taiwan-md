@@ -1,14 +1,14 @@
 ---
-title: "Edward Yang : La logique froide d'un ingénieur pour filmer la solitude brûlante de l'âme"
-description: "Après avoir travaillé sept ans comme ingénieur logiciel de sous-marin aux États-Unis, ce réalisateur a tout abandonné au début de la trentaine pour revenir à Taïwan et apprendre le cinéma. À travers des œuvres telles que « Un साथ (A Brighter Summer Day) » et « Yi Yi », il dissèque l'errance de la classe moyenne de Taipei. En 2000, il est devenu le premier réalisateur taïwanais à remporter le prix du meilleur réalisateur à Cannes pour « Yi Yi ». Pourtant, ce chef-d'œuvre mondialement salué n'a pas été projeté dans les cinémas de Taïwan pendant les dix-sept années précédant sa mort — il a utilisé la méthode la plus froide pour filmer l'envers du décor que nous ne voyons pas."
+title: "Yang De-chang : avec la logique la plus froide d'un ingénieur, il filme la solitude la plus brûlante du cœur humain"
+description: "Yang De-chang, qui a abandonné un travail de sept ans de programmation de systèmes de contrôle de sous-marins à Seattle pour retourner à Taïwan apprendre le cinéma, n'a réalisé que sept longs métrages et demi : « A Brighter Summer Day » a nécessité cinq ans de préparation ; « Yi Yi » a fait de lui le premier réalisateur taïwanais à remporter le prix de la mise en scène à Cannes, pourtant le film n'a pas été projeté dans les salles taïwanaises pendant dix-sept ans de son vivant. Il a enfermé le jeune Chang Chen, âgé de 13 ou 14 ans, dans une pièce sombre pour lui arracher une expression effrayée, et grâce à une cohabitation intense, il a fait émerger toute une génération de cinéastes comme Chen Hsiang-chi et Chen Yi-wen. Avant sa mort en 2007, il tenait un pinceau en dessinant des esquisses d'animation inachevées, et ce n'est qu'après les avoir transmises à un vieil ami qu'il est tombé dans le coma."
 date: 2026-03-19
 category: 'People'
 tags:
   [
-    'Personnalité',
-    'Edward Yang',
+    'Personnalités',
+    'Yang De-chang',
     'Réalisateur',
-    'Nouveau Cinéma Taïwanais',
+    'Nouveau cinéma taïwanais',
     'Festival de Cannes',
     'Cinéma',
     'Taipei',
@@ -26,10 +26,10 @@ imageSource: 'https://www.tfam.museum/yiyiey'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/楊德昌.md'
-sourceCommitSha: '3a631dabd5'
+sourceCommitSha: '14d15e8c3d'
 sourceContentHash: 'sha256:c2aa8f15ab2b1700'
 sourceBodyHash: 'sha256:7119ad62eb825546'
-translatedAt: '2026-12-02T18:17:45.958313+00:00'
+translatedAt: '2026-12-06T11:43:48.566212+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Yang De-chang (1947-2007) a travaillé pendant sept ans comme ingénieur logiciel sous-marin aux États-Unis avant d'abandonner tout pour revenir à Taïwan dans la trentaine et apprendre le cinéma. Avec la précision de son découpage technique, il disséquait l'égarement de la classe moyenne de Taipei avec des images les plus froides, réalisant des œuvres telles que _L'affaire du meurtre d'adolescent de Guling Street_ et _Yi Yi_, qui sont aujourd'hui classées parmi les grands classiques cinématographiques. Il fut le premier Taïwanais à remporter le prix du meilleur réalisateur au Festival de Cannes. Mais cette « froideur » a eu un prix : il criait sur ses acteurs sur le plateau, s'est éloigné de Hou Hsiao-hsien, et _Yi Yi_ n'a été projeté dans les cinémas de Taïwan que dix-sept ans après sa mort. Il ne racontait jamais l'histoire des autres, mais celle qu'on ne voit pas en soi.
