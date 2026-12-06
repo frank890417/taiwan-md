@@ -1,17 +1,17 @@
 ---
-title: 'Festival de la paz del Señor de Donggang: un barco que nunca zarpa, carga la memoria del lugar'
-description: 'El festival de la paz de Donggang no es solo una quema de barco: con el barco real, las carrozas, los recorridos, las ceremonias del barco real y el rito de despedida, se preservan los recuerdos marinos, el orden religioso, las técnicas artesanales y la cooperación comunitaria del puerto pesquero de Pingtung. Este texto analiza el barco real, los "qijiaotou", la tradición trienal y la preservación del patrimonio cultural para entender cómo esta costumbre perdura en la actualidad.'
+title: 'Festival de Bienvenida al Rey en Donggang: Cómo un barco que no toca el agua transporta la memoria local'
+description: 'Cada tres años, Donggang en Pingtung celebra con ocho días y siete noches de rituales la llegada del Rey para su inspección celestial, culminando con la quema del barco real meticulosamente construido frente al mar. Este importante folclore nacional no consiste solo en quemar el barco: desde la construcción del barco un año antes, la invitación del Rey, los recorridos procesionales y las ceremonias rituales hasta la despedida del barco, todo se sostiene gracias a la división de tareas entre los grupos de palanquines de los Siete Rincones (Qijiaotou), los maestros constructores y las familias locales. Los habitantes de Donggang utilizan el ciclo de estos festivales para marcar matrimonios y nacimientos, lo que demuestra que la festividad se ha convertido en un calendario comunitario. A través del barco real, los Siete Rincones y la preservación del patrimonio cultural, se puede comprender cómo esta tradición folclórica perdura en la era contemporánea.'
 date: 2026-08-18
 category: 'Culture'
 tags:
   [
-    'Costumbre',
-    'Patrimonio cultural inmaterial',
-    'Fe del Señor',
+    'folclore',
+    'patrimonio cultural inmaterial',
+    'creencia en el Rey (Wangye)',
     'Donggang',
     'Pingtung',
-    'Cultura marina',
-    'Sociedad local',
+    'cultura marina',
+    'sociedad local',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastVerified: 2026-08-18
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Culture/東港迎王船.md'
-sourceCommitSha: '3f9e184dc'
+sourceCommitSha: 'ef95f05d91'
 sourceContentHash: 'sha256:d56573864b826475'
 sourceBodyHash: 'sha256:1750eec6a44e0473'
-translatedAt: '2026-09-25T16:58:22+08:00'
+translatedAt: '2026-12-06T05:12:31.063165+00:00'
 ---
 
 # Festival de la paz del Señor de Donggang

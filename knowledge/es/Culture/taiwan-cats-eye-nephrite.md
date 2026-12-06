@@ -1,17 +1,17 @@
 ---
-title: 'El ojo de gato de Taiwán: cómo un rayo pasó de los yacimientos de Hualien a la memoria local'
-description: 'El "ojo de gato de Taiwán" se refiere al material que presenta chatoyancy en el jade de Hualien, Taipéi. El brillo proviene de la combinación de fibras paralelas y corte curvo, lo que también evoca la historia del asbesto, el transporte por mineros, el procesamiento doméstico, la técnica de talla de jade y la conservación en museos locales. El artículo parte de una luz móvil para diferenciar mineral y efecto ojo de gato, volviendo a cómo una mina se convierte en memoria local.'
+title: 'Ojo de gato de Taiwán: cómo una línea de luz viajó desde las vetas de Hualien a la memoria local'
+description: 'El ojo de gato de Taiwán no es un nombre alternativo taiwanés para el ojo de gato de crisoberilo, sino una variedad visual que exhibe el efecto ojo de gato en la actinolita taiwanesa de la región de Fengtian, Hualien: las fibras dispuestas en paralelo dentro de la piedra, cuando se tallan en cabujón con la orientación correcta, producen una banda luminosa que se mueve con la luz. Desde la década de 1930, cuando era considerada piedra de desecho asociada a las minas de asbesto, hasta su redescubrimiento en 1956 y el auge minero de 1975, pasando por los mineros que bajaban las piedras a la espalda y el sonido del tallado en talleres familiares, detrás de esa línea de luz se esconde el trabajo de toda una mina y la memoria local.'
 date: 2026-08-22
 category: 'Culture'
 tags:
   [
-    'ojo de gato de Taiwán',
-    'jade de Taiwán',
-    'chatoyancy',
-    'jade de Hualien',
+    'Ojo de gato de Taiwán',
+    'Jade de Taiwán',
+    'Actinolita ojo de gato',
+    'Jade de Fengtian',
     'Hualien',
-    'minerales',
-    'talla de jade',
+    'Mineral',
+    'Talla de jade',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
@@ -25,17 +25,17 @@ rationale:
   where_it_hedges: '礦床大多枯竭、形成條件與史前交流均依具體來源頁的敘述保守表達。1975 年期刊只核對官方書目，未引用未開放的全文結論。'
   whos_pushing_back: '可能質疑地方玉產業過度浪漫化、貓眼效應不等於礦物名稱，以及官方展覽圖片權利未明的讀者。'
 image: '/article-images/culture/hualien-jade-landscape-2011.webp'
-imageAlt: 'Paisaje montañoso del condado de Hualien, la zona donde se encuentran los yacimientos de jade de Taiwán'
+imageAlt: 'Paisaje montañoso del condado de Hualien, zona donde se encuentran las vetas de actinolita taiwanesa.'
 imageCredit: 'Ken Marshall / Wikimedia Commons'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Landscape_in_Hualien_County_Taiwan.jpg'
 readingTime: 20
 curation: 'incubating'
 translatedFrom: 'Culture/貓眼石.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:51233924254f4114'
 sourceBodyHash: 'sha256:3a79800811848f46'
-translatedAt: '2026-09-22T10:29:36+08:00'
+translatedAt: '2026-12-06T04:52:13.189285+00:00'
 ---
 
 # Ojo de gato de Taiwán: cómo un rayo pasó de los yacimientos de Hualien a la memoria local

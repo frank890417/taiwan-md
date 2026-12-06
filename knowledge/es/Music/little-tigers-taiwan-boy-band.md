@@ -1,16 +1,16 @@
 ---
-title: 'El Grupo Little Tigers: Melodías compradas, llenas de su propia juventud'
-description: 'En 1988, un programa de talentos de la cadena China Television buscaba tres chicos para acompañar al grupo Little Cats; el resultado fue un grupo de ídolos que cubría canciones japonesas e imitaba al grupo japonés Shonentai. De vender 200.000 copias en cinco días, a ser perseguido por fans desde Taipéi hasta Kaohsiung, hasta cruzar el estrecho en 1991. Las piezas eran casi todas importadas, pero Taiwán las recuerda como la generación más sólida de su juventud, y los tres cuerpos más famosos terminaron cruzando el estrecho.'
+title: 'Little Tigers: Melodías compradas, letras llenas de su propia juventud'
+description: 'En julio de 1988, el programa de talentos de CTS «Youth Confrontation» seleccionó a tres chicos para acompañar al grupo femenino Little Cats, creando así un grupo de ídolos diseñado meticulosamente: siguiendo el modelo de Shonentai, su éxito más grande, «Green Apple Paradise», fue una versión con letra en chino de los derechos originales de Shonentai. Su primer álbum de 1989 vendió casi 200,000 copias en cinco días, con fans siguiéndolos desde Taipéi hasta Kaohsiung, y para 1991, su música de juventud ya había cruzado el estrecho. Aunque casi todas sus piezas eran importadas, Taiwán las transformó en el recuerdo juvenil más sólido de toda una generación.'
 date: 2026-03-24
 updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
 tags:
   [
-    'Música pop de Taiwán',
-    'Grupo de ídolos',
-    'El Grupo Little Tigers',
-    'Música de los años 80',
-    'Cultura juvenil',
+    'música pop taiwanesa',
+    'grupo de ídolos',
+    'Little Tigers',
+    'música de los años 80',
+    'cultura juvenil',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-10T17:42:51+08:00'
+translatedAt: '2026-12-06T04:36:20.155832+00:00'
 ---
 
 # El Grupo Little Tigers: Melodías compradas, llenas de su propia juventud
