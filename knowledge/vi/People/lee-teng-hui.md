@@ -1,6 +1,6 @@
 ---
-title: 'Lý Đăng Huy'
-description: 'Từ nhà khoa học kinh tế nông nghiệp đến nhà lãnh đạo dân chủ đầu tiên của thế giới người Hoa'
+title: 'Lý Đăng Huy (Lee Teng-hui)'
+description: 'Từ một học giả kinh tế nông nghiệp trở thành nhà lãnh đạo dân chủ đầu tiên trong thế giới Hoa ngữ'
 date: 2026-03-22
 category: 'People'
 tags: ['Nhân vật', 'Chính trị', 'Dân chủ hóa', 'Tổng thống']
@@ -13,161 +13,161 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'be13f04522'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-09-28T08:43:09+08:00'
+translatedAt: '2026-12-06T13:51:07+08:00'
 ---
 
-> **30 giây tổng quan:** Một tiến sĩ kinh tế nông nghiệp sinh ra trong thời kỳ Nhật trị Đài Loan, lớn lên nói tiếng Nhật, cuối cùng trở thành nhà lãnh đạo dân chủ đầu tiên của thế giới người Hoa. Ông dành 12 năm chuyển Đài Loan một cách hòa bình từ chế độ độc tài sang chính trị dân chủ, nhưng cái giá phải trả là gây ra khủng hoảng tên lửa Đài Loan và bị gọi là "cha của chính trị đen".
+> **Tóm tắt 30 giây:** Một tiến sĩ kinh tế nông nghiệp sinh ra dưới thời Nhật thuộc, lớn lên với tiếng Nhật, cuối cùng đã trở thành nhà lãnh đạo dân chủ đầu tiên trong thế giới Hoa ngữ. Ông đã dành 12 năm để chuyển đổi Đài Loan từ chế độ độc tài sang nền chính trị dân chủ một cách hòa bình, nhưng cái giá phải trả là kích hoạt cuộc khủng hoảng tên lửa eo biển Đài Loan và bị gọi là "Cha đỡ đầu của chính trị hắc kim".
 
-## Từ Iwasato Masao đến Lý Đăng Huy
+## Từ Ivasato Masao đến Lý Đăng Huy
 
-Vào buổi chiều ngày 9 tháng 6 năm 1995, tại Đại học Cornell (Hoa Kỳ) trong buổi diễn thuyết Olin. Một người đàn ông 72 tuổi phát biểu bằng tiếng Anh, với chủ đề "Nhu cầu của nhân dân luôn ở trong trái tim tôi". Khán phòng đầy các nhà chính trị học và học giả Hoa Kỳ, CNN phát trực tiếp, toàn thế giới đang theo dõi.
+Chiều ngày 9 tháng 6 năm 1995, tại buổi diễn thuyết Olin tại Đại học Cornell, Hoa Kỳ. Một người đàn ông 72 tuổi đang phát biểu bằng tiếng Anh với chủ đề "Điều dân muốn luôn ở trong lòng ta". Phía dưới khán đài chật kín các nhân vật chính trị và học thuật Hoa Kỳ, CNN đang truyền hình trực tiếp, cả thế giới đang dõi theo.
 
-Nhưng rất ít người biết, ngôn ngữ đầu tiên của người đàn ông này thực ra là tiếng Nhật. Tên của ông lúc sinh ra là **Iwasato Masao** (いわさと まさお), một cậu bé nông dân sinh ra vào năm 1923 trong thời kỳ Nhật trị Đài Loan. Từ nhỏ đến lớn, ông nói tiếng Nhật, nhận giáo dục theo cách Nhật Bản, thậm chí nhận được học bổng từ Đại học Hoàng gia Kyoto — vào thời đó, điều này gần như là bất khả thi đối với người Đài Loan.
+Nhưng ít ai biết rằng, ngôn ngữ mẹ đẻ của người đàn ông này thực chất là tiếng Nhật. Tên khi sinh của ông là **Ivasato Masao** (岩里政男), một con em gia đình nông dân tại Đài Loan thời kỳ Nhật thuộc năm 1923. Từ nhỏ đến lớn ông nói tiếng Nhật, được giáo dục theo hệ thống Nhật Bản, thậm chí nhận được học bổng của Đại học Đế quốc Kyoto — điều gần như không tưởng đối với người Đài Loan vào thời đại đó.
 
-> **💡 Bạn có biết không**
-> Lý Đăng Huy là một trong số rất ít sinh viên bản địa tỉnh Đài Loan nhận học bổng từ Đại học Hoàng gia Nhật Bản. Ông chọn kinh tế nông nghiệp vì nhìn thấy sự bất công xã hội giữa lao động của nông dân và thu hoạch của họ.
+> **💡 Bạn có biết**
+> Lý Đăng Huy là một trong số rất ít sinh viên bản địa (người gốc Đài) nhận được học bổng của các Đại học Đế quốc Nhật Bản. Ông chọn ngành kinh tế nông nghiệp vì chứng kiến sự bất công xã hội khi lao động của nông dân không tương xứng với thu hoạch.
 
-Tuy nhiên, chiến tranh đã thay đổi tất cả. Năm 1945, khi Nhật Bản thua, Đài Loan "trở lại", Iwasato Masao bị ép rời khỏi Đại học Kyoto, trở về một Đài Loan nói tiếng Trung. Kể từ đó, ông trở thành Lý Đăng Huy.
+Tuy nhiên, chiến tranh đã thay đổi tất cả. Năm 1945, Nhật Bản thất bại, Đài Loan "quang phục", Ivasato Masao buộc phải rời khỏi Đại học Đế quốc Kyoto để trở về một Đài Loan nói tiếng Hoa. Từ đó, ông trở thành Lý Đăng Huy.
 
-Cảm giác xước nước về bản sắc này sẽ theo ông suốt đời.
+Sự đứt gãy về bản sắc này đã theo ông suốt cả cuộc đời.
 
-## Uyên bác về chính trị
+## Tham vọng chính trị của một học giả
 
-Vào năm 1968, khi Lý Đăng Huy nhận bằng tiến sĩ kinh tế nông nghiệp từ Đại học Cornell (Hoa Kỳ) trở về, không ai ngờ rằng ông sẽ thay đổi lịch sử Đài Loan. Ông làm việc chăm chỉ tại Hội hiệp hội tái sản xuất nông nghiệp, nghiên cứu chính sách nông nghiệp Đài Loan, xuất bản các bài luận, trở thành một quan chức kỹ thuật tiêu chuẩn.
+Năm 1968, khi Lý Đăng Huy nhận bằng tiến sĩ kinh tế nông nghiệp từ Đại học Cornell (Hoa Kỳ) trở về nước, không ai nghĩ rằng vị học giả này sẽ thay đổi lịch sử Đài Loan. Ông lẳng lặng quay lại làm việc tại Hội đồng Phục hồi Nông nghiệp, nghiên cứu chính sách nông nghiệp Đài Loan, công bố luận văn, đóng vai một kỹ trị gia tiêu chuẩn.
 
-Điểm quay gở xuất hiện năm 1972.
+Bước ngoặt đến vào năm 1972.
 
-**Năm đó, Tưởng Kinh Quốc lên chức Thủ tướng Viện Hành pháp, và chọn người này — một chuyên gia nông nghiệp 49 tuổi — làm ủy viên chính sách. Lý Đăng Huy được thăng lên vị trí ủy viên chính sách, trở thành người trẻ nhất trong hội đồng của Tưởng Kinh Quốc. Từ lúc đó, Lý Đăng Huy kết thúc sự nghiệp học thuật của mình, bước vào con đường chính trị không thể quay lại.**
+**Năm đó, Tưởng Kinh Quốc (Chiang Ching-kuo) tiếp quản chức vụ Viện trưởng Hành chính viện và đã để mắt tới chuyên gia nông nghiệp 49 tuổi này.** Lý Đăng Huy được mời làm Ủy viên Chính vụ, trở thành thành viên trẻ nhất trong nội các của Tưởng Kinh Quốc. Kể từ khoảnh khắc đó, Lý Đăng Huy kết thúc sự nghiệp học giả để bước lên con đường chính trị không có lối về.
 
-Nhưng không phải sự ngẫu nhiên. Tưởng Kinh Quốc đang thúc đẩy chính sách "bản địa hóa", cần có những tài năng, có trình độ học vấn của người bản địa để cân bằng cấu trúc quyền lực bị thống trị bởi người từ ngoài tỉnh. Bằng Cornell của Lý Đăng Huy, khả năng nói tiếng Anh lưu loát, cùng nền tảng chuyên môn nông nghiệp, hoàn toàn phù hợp với nhu cầu của Tưởng Kinh Quốc.
+Nhưng đây không phải là ngẫu nhiên. Tưởng Kinh Quốc đang thúc đẩy chính sách "bản địa hóa", cần những tinh hoa người Đài có năng lực và học vấn để cân bằng cấu trúc quyền lực vốn do người ngoại tỉnh nắm giữ. Bằng cấp tiến sĩ Cornell, khả năng tiếng Anh lưu loát cùng nền tảng chuyên môn nông nghiệp của Lý Đăng Huy hoàn toàn đáp ứng nhu cầu của Tưởng Kinh Quốc.
 
-> **📝 Ghi chú của người dẫn chương**
-> Lựa chọn này đã viết lại lịch sử Đài Loan. Nếu Tưởng Kinh Quốc không bổ nhiệm Lý Đăng Huy, quá trình dân chủ hóa Đài Loan có thể sẽ hoàn toàn khác đi.
+> **📝 Ghi chú của biên tập**
+> Lựa chọn này đã viết lại lịch sử Đài Loan. Nếu năm đó Tưởng Kinh Quốc không đề bạt Lý Đăng Huy, tiến trình dân chủ hóa của Đài Loan có thể đã hoàn toàn khác biệt.
 
-Trong 10 năm tiếp theo, Lý Đăng Huy thăng tiến qua các vị trí: Thị trưởng Đài Bắc (1978-1981), Chủ tịch tỉnh Đài Loan (1981-1984), Phó Tổng thống (1984-1988). Mỗi vị trí đều là một bài học chính trị, đồng thời cũng là sân khấu của các cuộc đấu tranh quyền lực.
+Trong mười năm tiếp theo, Lý Đăng Huy thăng tiến dần từ Ủy viên Chính vụ: Thị trưởng Đài Bắc (1978-1981), Chủ tịch Tỉnh Đài Loan (1981-1984), Phó Tổng thống (1984-1988). Mỗi chức vụ đều là một sự rèn luyện chính trị, cũng là chiến trường của những cuộc đấu tranh quyền lực.
 
-Vào ngày 13 tháng 1 năm 1988, Tưởng Kinh Quốc qua đời. Theo Hiến pháp, Phó Tổng thống Lý Đăng Huy lên nắm chức Tổng thống.
+Ngày 13 tháng 1 năm 1988, Tưởng Kinh Quốc qua đời. Theo Hiến pháp, Phó Tổng thống Lý Đăng Huy kế nhiệm chức Tổng thống.
 
-Lúc đó, nhiều người cho rằng ông chỉ là một người nắm quyền tạm thời. Sao vậy? Vì ông là người bản địa tỉnh, trong hệ thống Đảng Quốc Dân bị chi phối bởi người từ ngoài tỉnh, liệu ông có thể lên tới đâu?
+Vào thời điểm đó, nhiều người nghĩ ông chỉ là một quân cờ chuyển tiếp. Suy cho cùng, ông là người bản địa, liệu có thể đi bao xa trong hệ thống Quốc dân đảng do người ngoại tỉnh lãnh đạo?
 
-Họ đều đoán sai.
+Họ đều đã lầm.
 
-## Người thắng trong trò chơi quyền lực
+## Người chiến thắng trong trò chơi quyền lực
 
-Sau khi lên nắm chức Tổng thống, Lý Đăng Huy ngay lập tức phải đối mặt với thách thức nội bộ từ Đảng Quốc Dân. Các lão thành đảng dưới sự lãnh đạo của Tưởng Tống Mỹ Linh, Liên Chiến (cha của Liên Thắng Văn), cùng các tướng lĩnh và chính trị gia địa phương, đều không tin rằng cậu bé Đài Loan này có thể kiểm soát tình hình.
+Sau khi kế nhiệm chức Tổng thống, Lý Đăng Huy ngay lập tức đối mặt với những thách thức quyền lực nội bộ Quốc dân đảng. Các lão thành trong đảng đứng đầu là Tưởng宋 Mỹ Linh (Soong Mei-ling), cha của Liên Chiến Văn (Lien Chan) là Liên Chiến, cùng các phe phái quân đội và chính khách khác đều không tin rằng "đứa con Đài Loan" này có thể kiểm soát cục diện.
 
-Từ đó, xảy ra cuộc đấu tranh nổi tiếng giữa "dòng chính" và "dòng phái không chính thức".
+Thế là cuộc đấu tranh nổi tiếng giữa "phe chủ lưu" và "phe phi chủ lưu" đã diễn ra.
 
-Lý Đăng Huy thể hiện tài năng chính trị đáng kinh ngạc. Ông vừa an dưỡng các lão thành đảng, vừa kéo mộ các thế lực địa phương và tập đoàn tài chính; vừa thúc đẩy cải cách dân chủ, vừa củng cố quyền lực cá nhân. Vào năm 1991, Tưởng Tống Mỹ Linh lặng lẽ rời khỏi Đài Loan, định cư ở Long Island, Hoa Kỳ, và không bao giờ quay trở lại.
+Lý Đăng Huy đã thể hiện thủ đoạn chính trị đáng kinh ngạc. Một mặt ông xoa dịu các lão thành trong đảng, lôi kéo các phe phái địa phương và các tập đoàn tài chính; mặt khác ông vừa thúc đẩy cải cách dân chủ, vừa củng cố quyền lực cá nhân. Năm 1991, Tưởng宋 Mỹ Linh lặng lẽ rời Đài Loan, chuyển đến Long Island, New York và không bao giờ quay lại nữa.
 
-**Chi phí của cuộc đấu tranh quyền lực là sự bùng nổ của chính trị đen.**
+**Cái giá của đấu tranh quyền lực là sự tràn lan của chính trị hắc kim (black gold politics).**
 
-Để đối đáp với phe phái không chính thức trong đảng, Lý Đăng Huy giới thiệu nhiều ứng cử viên có nền tảng tài chính hoặc có dấu ấn tệ hại. Những người này không có lý tưởng chính trị, chỉ biết theo sai khúc truyền thống để tìm kiếm lợi ích cá nhân. Do đó, "chính trị đen" bùng nổ nhanh chóng trong thập niên 1990, và Lý Đăng Huy bị chỉ trích là "cha của chính trị đen".
+Để đối kháng với phe phi chủ lưu trong đảng, Lý Đăng Huy đã đề cử một lượng lớn các nhân vật có bối cảnh tập đoàn tài chính hoặc thậm chí có màu sắc xã hội đen tham gia tranh cử. Những người này không có lý tưởng chính trị, chỉ biết chạy theo lợi ích riêng thông qua các mối quan hệ thân hữu truyền thống. Do đó, "chính trị hắc kim" đã phát triển nhanh chóng vào thập niên 1990, và Lý Đăng Huy cũng bị chỉ trích là "Cha đỡ đầu của hắc kim".
 
-Nhưng đó là hiện thực của chính trị: muốn thúc đẩy dân chủ, trước tiên phải nắm chặt quyền lực. Và để nắm chặt quyền lực, phải hòa mình vào thực tế.
+Nhưng đó chính là thực tế của chính trị: muốn thúc đẩy dân chủ, trước tiên phải nắm giữ quyền lực. Và để nắm giữ quyền lực, buộc phải thỏa hiệp với thực tại.
 
-> **⚠️ Quan điểm gây tranh cãi**
-> Về việc Lý Đăng Huy là "ông tổ dân chủ" hay "cha của chính trị đen", cho đến nay vẫn có những quan điểm khác nhau. Những người ủng hộ cho rằng ông đã làm những lựa chọn cần thiết trong bối cảnh lịch sử cụ thể; những người phản đối lại cho rằng ông đã mở ra era của chính trị bị chi phối bởi tiền tài.
+> **⚠️ Quan điểm tranh cãi**
+> Về việc Lý Đăng Huy là "Ông vua dân chủ" hay "Cha đỡ đầu hắc kim", cho đến nay vẫn có những ý kiến khác nhau. Những người ủng hộ cho rằng ông đã đưa ra những lựa chọn cần thiết trong bối cảnh lịch sử cụ thể; những người chỉ trích cho rằng ông đã mở đường cho sự kim quyền hóa chính trị Đài Loan.
 
-## Sáu lần sửa hiến pháp của cách mạng yên tĩnh
+## Sáu lần sửa đổi Hiến pháp của cuộc cách mạng thầm lặng
 
-Đóng góp lịch sử thực sự của Lý Đăng Huy là hoàn thành chuyển đổi dân chủ của Đài Loan thông qua sáu lần sửa hiến pháp.
+Đóng góp lịch sử thực sự của Lý Đăng Huy là hoàn thành quá trình chuyển đổi dân chủ của Đài Loan thông qua sáu lần sửa đổi Hiến pháp.
 
-**Vào ngày 15 tháng 7 năm 1987, thiết quân luật bị dỡ bỏ.** Chế độ này đã kéo dài 38 năm và 56 ngày cuối cùng cũng trở thành lịch sử. Các lệnh cấm báo chí, cấm đảng được dỡ bỏ, xã hội Đài Loan lại thở tự do.
+**Ngày 15 tháng 7 năm 1987, bãi bỏ thiết quân luật.** Lệnh thiết quân luật kéo dài suốt 38 năm 56 ngày cuối cùng đã đi vào lịch sử. Việc cấm báo chí và cấm đảng phái được dỡ bỏ, xã hội Đài Loan tìm lại bầu không khí tự do.
 
-Nhưng thách thức thực sự là cải cách hệ thống.
+Nhưng thách thức thực sự nằm ở cải cách thể chế.
 
-Vấn đề lớn nhất là "Quốc hội vĩnh cửu" — những đại biểu dân chủ trung ương được chọn từ năm 1947 trên đất liền, đã giữ chức vị hơn 40 năm nhưng không đại diện cho những khu vực đã không còn tồn tại. Đây là chướng ngại lớn nhất của dân chủ hóa.
+Vấn đề lớn nhất là "Quốc hội vạn niên" — những đại biểu trung ương được bầu tại đại lục năm 1947 đã tại vị hơn 40 năm, nhưng vẫn đang "đại diện" cho các khu vực bầu cử vốn đã không còn tồn tại. Đây là rào cản lớn nhất đối với dân chủ hóa.
 
-Vào năm 1991, Lý Đăng Huy thúc đẩy lần sửa hiến pháp thứ nhất, cho phép các đại biểu trung ương có kinh nghiệm này "về hưu vinh dự". Kỳ đầu tiên của Quốc hội trung ương hoàn toàn rời chức, "Quốc hội vĩnh cửu" trở thành lịch sử.
+Năm 1991, Lý Đăng Huy thúc đẩy lần sửa đổi Hiến pháp đầu tiên, để các đại biểu trung ương kỳ cựu này "vinh thối" (nghỉ hưu danh dự). Khóa đại biểu trung ương đầu tiên cuối cùng đã toàn bộ nghỉ hưu, "Quốc hội vạn niên" trở thành lịch sử.
 
-Tiếp theo là chuỗi những cải tạo hệ thống:
+Tiếp theo là một chuỗi tái thiết thể chế:
 
-- **Năm 1992**: Lần sửa hiến pháp thứ hai, thiết lập bầu cử dân chủ cho thống đốc tỉnh và thị trưởng
-- **Năm 1994**: Lần sửa hiến pháp thứ ba, thiết lập bầu cử trực tiếp cho Tổng thống
-- **Năm 1997**: Lần sửa hiến pháp thứ tư, đóng băng tỉnh, điều chỉnh quyền lực trung ương và địa phương, đồng thời rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống bốn năm[^term]
-- **Năm 1999–2000**: Lần sửa hiến pháp thứ năm và thứ sáu, bãi bỏ Quốc hội Nhân dân (lần sửa hiến pháp thứ năm đã kéo dài nhiệm kỳ đại biểu, sau đó bị Tòa án Hiến pháp phán quyết số 499 tuyên bố là vi hiến)
+- **Năm 1992**: Sửa đổi Hiến pháp lần thứ hai, xác lập việc bầu cử trực tiếp Thị trưởng và tỉnh trưởng.
+- **Năm 1994**: Sửa đổi Hiến pháp lần thứ ba, xác lập bầu cử trực tiếp Tổng thống.
+- **Năm 1997**: Sửa đổi Hiến pháp lần thứ tư, đóng băng cấp tỉnh, điều chỉnh quyền hạn trung ương và địa phương, đồng thời rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống bốn năm[^term].
+- **Năm 1999–2000**: Sửa đổi Hiến pháp lần thứ năm và thứ sáu, bãi bỏ Quốc dân đại hội (lần sửa đổi thứ năm từng kéo dài nhiệm kỳ đại biểu Quốc dân đại hội, nhưng sau đó bị Đại pháp quan tuyên bố vi hiến theo Giải thích số 499)
 
-Mỗi lần sửa hiến pháp đều là kết quả của tranh chấp chính trị. Lý Đăng Huy phải tìm kiếm sự cân bằng giữa nội bộ Đảng Quốc Dân, với Đảng Dân chủ Tiến bộ, và với các tầng lớp xã hội.
+Mỗi lần sửa đổi Hiến pháp đều là kết quả của sự giằng co chính trị. Lý Đăng Huy phải tìm ra điểm cân bằng giữa nội bộ Quốc dân đảng, với Dân tiến đảng (DPP) và áp lực từ các tầng lớp xã hội.
 
 > **📊 Nguồn dữ liệu**
-> Theo dữ liệu từ Tòa án Hiến pháp, hiến pháp Đài Loan đã được sửa 6 lần trong thời kỳ Lý Đăng Huy nắm chức, trung bình mỗi 2 năm một lần sửa, cho thấy mức độ dày đặc của dự án chuyển đổi hiến pháp.
+> Theo dữ liệu từ Tòa án Hiến pháp, Hiến pháp Đài Loan đã được sửa đổi tổng cộng 6 lần trong nhiệm kỳ của Lý Đăng Huy, trung bình 2 năm một lần, cho thấy cường độ dày đặc của công trình hiến pháp trong thời kỳ chuyển đổi.
 
-**Vào ngày 23 tháng 3 năm 1996, Đài Loan tổ chức bầu cử Tổng thống trực tiếp lần đầu tiên. Lý Đăng Huy chiến thắng với 54% số phiếu, trở thành Tổng thống được bầu chọn dân chủ đầu tiên của thế giới người Hoa.**
+**Ngày 23 tháng 3 năm 1996, Đài Loan tổ chức cuộc bầu cử Tổng thống trực tiếp đầu tiên.** Lý Đăng Huy đã đắc cử với tỷ lệ phiếu cao 54%, trở thành vị Tổng thống do dân bầu đầu tiên trong thế giới Hoa ngữ.
 
-Bối cảnh của cuộc bầu cử này là khủng hoảng tên lửa Đài Loan năm 1995-1996.
+Bối cảnh của cuộc bầu cử này là cuộc khủng hoảng tên lửa eo biển Đài Loan năm 1995-1996.
 
-## Hiệu ứng bộ cánh của bài phát biểu tại Cornell
+## Hiệu ứng cánh bướm từ bài diễn thuyết tại Cornell
 
-Quay lại bài phát biểu tại Cornell năm 1995.
+Quay trở lại với bài diễn thuyết tại Cornell năm 1995.
 
-Trong bài phát biểu, Lý Đăng Huy lần đầu tiên đề xuất khái niệm "Trung Hoa Dân Quốc tại Đài Loan", điều này chạm đến vùng cấm kỵ của Bắc Kinh. Trung Quốc ngay lập tức tiến hành một loạt các cuộc tập trận quân sự, từ tháng 7 năm 1995 kéo dài đến tháng 3 năm 1996, phóng tên lửa vào gần vùng biển Đài Loan, cố gắng tác động đến cuộc bầu cử Tổng thống.
+Trong bài phát biểu, Lý Đăng Huy lần đầu tiên đưa ra khái niệm "Trung Hoa Dân Quốc ở Đài Loan", điều này đã chạm vào lằn ranh đỏ của Bắc Kinh. Trung Quốc ngay lập tức triển khai một loạt cuộc tập trận quân sự, kéo dài từ tháng 7 năm 1995 đến tháng 3 năm 1996, phóng tên lửa đến vùng biển gần Đài Loan nhằm mục đích gây ảnh hưởng đến cuộc bầu cử Tổng thống.
 
-**Đỉnh cao của cuộc khủng hoảng là ngày 8-15 tháng 3 năm 1996, lần tập trận thứ hai. Trung Quốc tổ chức "cuộc tập trận sàn sàng chiến đấu liên hợp" trong khu vực biển gần Đài Loan, mô phỏng một cuộc tấn công vào Đài Loan. Hoa Kỳ ngay lập tức cử hai nhóm tác chiến tàu sân bay đi qua eo biển Đài Loan, cuộc chiến Đài Loan gần như bùng nổ trong khoảng thời gian vô cùng ngắn.**
+**Đỉnh điểm của cuộc khủng hoảng là đợt diễn tập quân sự thứ hai từ ngày 8 đến 15 tháng 3 năm 1996.** Trung Quốc tiến hành "diễn tập sẵn sàng chiến đấu liên hợp" tại vùng biển gần Đài Loan, mô phỏng các hoạt động tấn công Đài Loan. Hoa Kỳ ngay lập tức cử hai nhóm tác chiến tàu sân bay băng qua eo biển Đài Loan, cuộc chiến ở eo biển chỉ suýt chút nữa đã bùng nổ trước khi lắng xuống.
 
-Nhưng điều đó là, cuộc khủng hoảng tên lửa lại cột cố dân chủ của Đài Loan. Đối mặt với mối đe dọa từ bên ngoài, người dân Đài Loan càng hơn đoàn kết, danh tiếng của Lý Đăng Huy đạt tới đỉnh cao. Cuộc bầu cử Tổng thống ngày 23 tháng 3, ông chiến thắng với tỷ lệ lớn, nhận được 5,84 triệu phiếu — một chiến thắng lịch sử.
+Nhưng điều trớ trêu là, cuộc khủng hoảng tên lửa lại củng cố nền dân chủ của Đài Loan. Đối mặt với mối đe dọa từ bên ngoài, người dân Đài Loan càng đoàn kết hơn, uy tín của Lý Đăng Huy đạt đến đỉnh cao. Trong cuộc bầu cử Tổng thống ngày 23 tháng 3, ông đã đánh bại đối thủ với cách biệt lớn, giành chiến thắng lịch sử với 5,84 triệu phiếu bầu.
 
-**Một bài phát biểu, gây ra cuộc khủng hoảng tên lửa, nhưng lại hoàn thành việc thống nhất dân chủ.** Đây là sự phức tạp của quan hệ Đài Loan-Trung Quốc: xung đột và hòa bình, mối đe dọa và cơ hội, thường đan xen nhau.
+**Một bài diễn thuyết đã kích hoạt cuộc khủng hoảng tên lửa, nhưng lại vô tình hoàn thành việc củng cố dân chủ.** Đây chính là sự phức tạp của quan hệ eo biển Đài Loan: xung đột và hòa giải, đe dọa và cơ hội thường chỉ cách nhau trong gang tấc.
 
-> **📝 Ghi chú của người dẫn chương**
-> Bài phát biểu tại Cornell năm 1995 được nhiều nhà học thuật xem là ranh giới phân chia của quan hệ Đài Loan-Trung Quốc. Kể từ đó, quan hệ hai bên chuyển từ "một Trung Quốc, mỗi bên tự giải thích" sang những tranh chấp chủ quyền phức tạp hơn.
+> **📝 Ghi chú của biên tập**
+> Bài diễn thuyết tại Cornell năm 1995 được nhiều học giả coi là bước ngoặt trong quan hệ eo biển Đài Loan. Kể từ đó, quan hệ hai bờ eo biển đã chuyển từ "Một Trung Quốc, mỗi bên tự diễn đạt" sang những tranh chấp chủ quyền phức tạp hơn.
 
-## Lý thuyết hai quốc gia và di sản chính trị
+## Thuyết hai quốc gia và di sản chính trị
 
-Vào tháng 7 năm 1999, khi Lý Đăng Huy được phỏng vấn bởi Deutsche Welle (Đài phát thanh Đức), ông định vị lại quan hệ hai bên là "một mối quan hệ đặc biệt giữa hai quốc gia", đây chính là "lý thuyết hai quốc gia" nổi tiếng.
+Tháng 7 năm 1999, khi trả lời phỏng vấn của Đài tiếng Đức (Deutsche Welle), Lý Đăng Huy đã định vị quan hệ hai bờ là "quan hệ quốc gia với quốc gia đặc thù", đây chính là "Thuyết hai quốc gia" nổi tiếng.
 
-Phát biểu này lại gây ra một cuộc tranh cãi lớn. Bắc Kinh chỉ trích Lý Đăng Huy là "kẻ ly khai", quan hệ hai bên nhanh chóng xấu đi. Thậm chí ngay cả trong đảng cũng có người chỉ trích Lý Đăng Huy "quá tiến bộ".
+Phát ngôn này một lần nữa gây ra làn sóng chấn động lớn. Bắc Kinh chỉ trích gay gắt Lý Đăng Huy là "phần tử Đài độc", quan hệ hai bờ suy giảm nhanh chóng. Ngay cả trong nội bộ đảng cũng có người chỉ trích Lý Đăng Huy "quá cực đoan".
 
-Nhưng từ góc độ của Lý Đăng Huy, đây là sự mô tả chính xác hiện thực. Hai bên eo biển thực sự được quản lý bởi hai chính phủ khác nhau, độc lập với nhau, không phụ thuộc nhau. Thế thì cái gì khác với "mối quan hệ giữa hai quốc gia"?
+Nhưng từ góc độ của Lý Đăng Huy, đây là sự mô tả trung thực về thực tế. Hai bờ eo biển thực sự được quản lý bởi hai chính phủ khác nhau, không phụ thuộc lẫn nhau, nếu không phải là "quan hệ quốc gia với quốc gia" thì là gì?
 
-**Vào tháng 3 năm 2000, trong cuộc bầu cử Tổng thống, Lý Đăng Huy ủng hộ Liên Chiến, nhưng Đảng Quốc Dân bị Trần Thủy Biển đánh bại.** Mười hai năm lãnh đạo cuối cùng cũng kết thúc.
+**Tháng 3 năm 2000, Lý Đăng Huy ủng hộ Liên Chiến Văn trong cuộc bầu cử Tổng thống, nhưng Quốc dân đảng đã thất bại trước Trần Thủy Biển (Chen Shui-bian).** 12 năm cầm quyền cuối cùng đã kết thúc.
 
-Cùng ngày 20 tháng 5 năm 2000, Lý Đăng Huy tổ chức lễ tuyên thệ từ chức tại Phủ Tổng thống, chính thức trao quyền cho Trần Thủy Biển. Vào lúc đó, Đài Loan hoàn thành lần đầu tiên trong lịch sử — một cuộc bầu cử chính trị chuyển quyền lạc giữa hai phe phái.
+Ngày 20 tháng 5 cùng năm, Lý Đăng Huy tổ chức lễ nhậm chức tại Phủ Tổng thống, chính thức trao ấn tín cho Trần Thủy Biển. Khoảnh khắc đó, Đài Loan đã hoàn thành cuộc chuyển giao quyền lực giữa các đảng phái dân chủ đầu tiên trong thế giới Hoa ngữ.
 
-## Đánh giá lịch sử trái ngược
+## Những đánh giá lịch sử mâu thuẫn
 
-Sau khi Lý Đăng Huy qua đời, đánh giá về ông phân cực thành hai phía:
+Sau khi Lý Đăng Huy qua đời, những đánh giá về ông bị phân hóa hai cực:
 
-**Trong mắt những người ủng hộ ông**: Ông là ông tổ dân chủ, cha của dân chủ Đài Loan, người thúc đẩy cách mạng yên tĩnh. Ngoại trưởng Hoa Kỳ Pompeo gọi ông là "kiến trúc sư của sự chuyển đổi Đài Loan thành ngọn đuốc dân chủ", Nhà Trắng ca ngợi ông "tuân thủ hạn chế nhiệm kỳ và rút lui, là mô hình điển hình của quản trị dân chủ thế giới".
+**Lý Đăng Huy trong mắt những người ủng hộ**: Ông vua dân chủ, cha đẻ của nền dân chủ Đài Loan, người thúc đẩy cuộc cách mạng thầm lặng. Ngoại trưởng Hoa Kỳ Mike Pompeo gọi ông là "kiến trúc sư giúp Đài Loan chuyển mình thành ngọn hải đăng dân chủ", Nhà Trắng ca ngợi ông "tuân thủ giới hạn nhiệm kỳ để rời ghế, là tấm gương mẫu mực về quản trị dân chủ thế giới".
 
-**Trong mắt những người phản đối ông**: Ông là cha của chính trị đen, nhân vật ly khai, người bắt đầu chia rẽ Đảng Quốc Dân. Hồng Tú Trụ chỉ trích ông "từ dân chủ bước vào chính trị đen", truyền thông Trung Quốc gọi ông là "tội nhân của dân tộc".
+**Lý Đăng Huy trong mắt những người chỉ trích**: Cha đỡ đầu hắc kim, phần tử Đài độc, kẻ khởi xướng sự chia rẽ của Quốc dân đảng. Hồng Tú Trụ (Hung Hsiu-chu) chỉ trích ông "đi từ dân chủ vào hắc kim", truyền thông nhà nước Trung Quốc gọi ông là "tội nhân dân tộc".
 
-Nhưng đánh giá chính xác nhất có lẽ đến từ Thái Anh Văn: "Không có Lý Đăng Huy, thì không có dân chủ Đài Loan ngày hôm nay."
+Nhưng đánh giá trung thực nhất có lẽ đến từ Thái Anh Văn (Tsai Ing-wen): "Nếu không có Lý Đăng Huy, sẽ không có nền dân chủ Đài Loan ngày nay."
 
-**Đánh giá này chỉ ra câu hỏi cốt lõi của lịch sử: công lý chuyển đổi hay thực tế chính trị, lý tưởng hay thực dụng.** Lý Đăng Huy chọn cách thứ hai, nhận lấy tất cả những tranh cãi, nhưng kết quả là hệ thống dân chủ của Đài Loan.
+**Đánh giá này đã chỉ ra vấn đề cốt lõi của lịch sử: Công lý chuyển đổi vs Thực tế chính trị, Chủ nghĩa lý tưởng vs Chủ nghĩa thực dụng.** Lý Đăng Huy đã chọn vế sau, cái giá phải trả là gánh chịu mọi tranh cãi, nhưng thành quả là hệ thống dân chủ của Đài Loan.
 
-> **✦** "Sinh ra là người Nhật, nhưng không phải là người Nhật thực thụ; sau chiến tranh trở thành người Trung Quốc, nhưng không phải là người Trung Quốc thực thụ. Đây là sự bi kịch của người Đài Loan, đấu tranh giữa các bản sắc."
+> **✦** "Sinh ra là người Nhật, nhưng lại không thực sự là người Nhật; sau chiến tranh trở thành người Trung Quốc, nhưng cũng không thực sự là người Trung Quốc. Đó là nỗi bi ai của người Đài Loan, luôn giằng xé giữa các bản sắc."
 >
-> — Freddy Lim, Đại biểu Quốc hội, nhận xét về Lý Đăng Huy
+> —— Nghị sĩ Lâm Sưởng Tá (Lin Chang-tzu) nhận xét về Lý Đăng Huy
 
-## Chi phí và ý nghĩa của dân chủ
+## Cái giá và ý nghĩa của dân chủ
 
-Cuộc đời của Lý Đăng Huy chính là tóm tắt của lịch sử hiện đại Đài Loan: từ thực dân đến giải phóng, từ thiết quân luật đến tự do, từ chuyên chế đến dân chủ. Ông không chỉ là một nhân chứng của lịch sử, mà còn là một người tạo dựng lịch sử.
+Cuộc đời của Lý Đăng Huy chính là hình ảnh thu nhỏ của lịch sử hiện đại Đài Loan: từ thuộc địa đến quang phục, từ thiết quân luật đến tự do, từ độc tài đến dân chủ. Ông vừa là người chứng kiến lịch sử, vừa là người tạo ra lịch sử.
 
-Thành tựu của ông là không thể phủ nhận: hoàn thành chuyển đổi từ chế độ độc tài sang chính trị dân chủ mà không qua cuộc nội chiến, lập dựng hệ thống dân chủ ổn định đầu tiên của thế giới người Hoa.
+Thành tựu của ông là không thể phủ nhận: hoàn thành quá trình chuyển đổi từ chế độ độc tài sang chính trị dân chủ mà không có đảo chính đổ máu, thiết lập hệ thống dân chủ ổn định đầu tiên trong thế giới Hoa ngữ.
 
-Nhưng tranh cãi cũng là thực tế: hòa mình vào chính trị đen để bảo vệ quyền lực, kích thích quan hệ hai bên để đối đáp Trung Quốc, chia rẽ Đảng Quốc Dân vì chính sách bản địa hóa.
+Những tranh cãi về ông cũng là có thật: thỏa hiệp với hắc kim để củng cố quyền lực, làm gay gắt quan hệ hai bờ để đối kháng với Trung Quốc, và gây chia rẽ Quốc dân đảng vì mục tiêu bản địa hóa.
 
-**Nhưng lịch sử không bao giờ đơn sắc.** Dân chủ hóa là một công trình chính trị phức tạp, cần tìm sự cân bằng giữa lý tưởng và thực tế. Lý Đăng Huy đã làm những lựa chọn của riêng mình, chịu trách nhiệm của riêng mình, đồng thời chịu những lời chỉ trích.
+**Nhưng lịch sử chưa bao giờ chỉ có hai màu đen và trắng.** Dân chủ hóa là một công trình chính trị phức tạp, đòi hỏi sự cân bằng giữa lý tưởng và thực tế. Lý Đăng Huy đã đưa ra lựa chọn của mình, gánh vác trách nhiệm của mình và cũng chịu đựng những lời chỉ trích của mình.
 
-Vào ngày 30 tháng 7 năm 2020, Lý Đăng Huy qua đời tại Đài Bắc, thọ 97 tuổi. Tại lễ tưởng niệm, Thái Anh Văn nói: "Tổng thống Lý dùng cả cuộc đời mình để xây dựng nền tảng dân chủ cho Đài Loan."
+Ngày 30 tháng 7 năm 2020, Lý Đăng Huy qua đời tại Đài Bắc, hưởng thọ 97 tuổi. Tại lễ truy điệu, Thái Anh Văn nói: "Tổng thống Lý đã dùng cả cuộc đời mình để đặt nền móng dân chủ cho Đài Loan."
 
-Đối diện với các nhà lãnh đạo chính trị từ nhiều phe phái khác nhau, cùng với hàng ngàn công dân thường. Vào thời khắc đó, bất kể lập trường chính trị ra sao, tất cả đều nói lời tạm biệt với một thời đại: một thời đại chuyển từ chuyên chế sang dân chủ, một thời đại đầy những mâu thuẫn nhưng cũng đầy hy vọng.
+Phía dưới khán đài là các chính khách từ nhiều đảng phái khác nhau, cùng rất nhiều người dân bình thường. Vào khoảnh khắc đó, bất kể lập trường chính trị nào, mọi người đều đang nói lời chia tay với một thời đại: một thời đại đi từ độc tài đến dân chủ, một thời đại đầy mâu thuẫn nhưng cũng đầy hy vọng.
 
-Lý Đăng Huy đã ra đi, nhưng hệ thống dân chủ mà ông để lại vẫn còn tồn tại. Mỗi bốn năm một lần, cuộc bầu cử Tổng thống, mỗi lần chuyển quyền lạc giữa các phe phái, mỗi quyền tự do nói ra quan điểm của chính mình — những thứ ngày nay trông có vẻ hiển nhiên, nhưng đã được thế hệ của Lý Đăng Huy đòi hỏi bằng cả cuộc đời mình.
+Lý Đăng Huy đã ra đi, nhưng hệ thống dân chủ ông để lại vẫn còn đó. Cuộc bầu cử Tổng thống bốn năm một lần, mỗi lần chuyển giao quyền lực giữa các đảng phái, quyền được lên tiếng tự do của mỗi cá nhân — những điều hôm nay ta coi là hiển nhiên, đều từng là thứ mà thế hệ Lý Đăng Huy đã phải dùng cả cuộc đời để đấu tranh giành lấy.
 
-Có lẽ đó là di sản chính trị quan trọng nhất của ông: không hoàn hảo, nhưng thật; có những tranh cãi, nhưng vẫn tiếp tục; đầy những khiếm khuyết của con người, nhưng mang theo niềm tin vào dân chủ.
+Đây có lẽ chính là di sản chính trị quan trọng nhất của ông: không hoàn hảo nhưng chân thực; đầy tranh cãi nhưng bền vững; chứa đựng những khiếm khuyết của con người, nhưng mang theo hy vọng của dân chủ.
 
 ## Tài liệu tham khảo
 
-[^term]: [中央選舉委員會 - 歷次總統副總統選舉摘要](https://web.cec.gov.tw/central/article/19170) — Năm 1997, lần sửa hiến pháp thứ tư rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống bốn năm, áp dụng từ Tổng thống thứ chín. Cảm ơn @kidmoon0087 vì đã chỉ ra (Issue #331).
+[^term]: [Ủy ban Bầu cử Trung ương - Tóm tắt các cuộc bầu cử Tổng thống và Phó Tổng thống các kỳ](https://web.cec.gov.tw/central/article/19170) — Việc sửa đổi Hiến pháp lần thứ tư năm 1997 đã rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống bốn năm, áp dụng từ Tổng thống nhiệm kỳ thứ chín. Cảm ơn @kidmoon0087 đã đính chính (Issue #331).
 
-- [李登輝辭世：領導「寧靜革命」的「民主先生」和「喪權辱國」的親日派](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [1995年李登輝總統康乃爾大學之行 - 維基百科](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lý Đăng Huy qua đời: "Ông vua dân chủ" dẫn dắt "cuộc cách mạng thầm lặng" và phe thân Nhật bị chỉ trích là "mất quyền mất nước"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Chuyến thăm Đại học Cornell của Tổng thống Lý Đăng Huy năm 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
 - [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
 - [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [寧靜革命 - 維基百科](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [臺灣黑金政治 - 維基百科](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Cuộc cách mạng thầm lặng - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [Chính trị hắc kim Đài Loan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)

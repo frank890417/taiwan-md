@@ -1,16 +1,16 @@
 ---
-title: 'Tiểu Hổ Đội: Giai điệu mua về, viết vào đó cả thanh xuân của chính mình'
-description: 'Năm 1988, chương trình tuyển chọn trên CTS tạo ra Tiểu Hổ Đội — nhóm thần tượng mô phỏng Shonentai Nhật Bản, hát lại nhạc Nhật. Bán hai trăm nghìn bản trong năm ngày, bị fan đuổi theo từ Đài Bắc tới Cao Hùng, năm 1991 sang Trung Quốc lưu diễn. Linh kiện gần như nhập khẩu toàn bộ, nhưng Đài Loan nhớ nhóm này như thanh xuân vững chắc nhất một thế hệ — dù ba người nổi tiếng nhất đều qua eo biển.'
+title: 'Tiểu Hổ Đội: Melodi mua lại, tự lấp đầy thanh xuân riêng'
+description: 'Tháng 7 năm 1988, chương trình tuyển chọn của Đài Truyền hình Trung Hoa (Hoa Thể) "Thanh Xuân Đại Đối Kháng" chọn ba nam sinh viên để hát đệm, nhảy đệm cho nhóm nữ Tiểu Mão Đội, từ đó hình thành một nhóm nhạc được thiết kế: mô hình đối chiếu theo nhóm Thiếu Niên Đội của Nhật Bản, bài hát nổi tiếng nhất "Vườn Táo Xanh" mua bản quyền bài gốc của Thiếu Niên Đội rồi viết lời tiếng Trung. Album đầu tay năm 1989 bán gần 200.000 bản chỉ trong 5 ngày, người hâm mộ theo đuổi từ Taipei đến Kaohsiung, năm 1991 còn mang thanh xuân hát qua Eo biển Taiwan. Dù hầu như mọi thành phần đều nhập khẩu, Taiwan đã biến nó thành ký ức thanh xuân vững chắc nhất của cả một thế hệ.'
 date: 2026-03-24
-updated: 2026-06-14T12:00:00Z
+updated: 2026-06-14T12:00:00+00:00
 category: 'Music'
 tags:
   [
-    'âm nhạc pop Đài Loan',
-    'nhóm nhạc thần tượng',
+    'Âm nhạc đại chúng Taiwan',
+    'Nhóm nhạc Idol',
     'Tiểu Hổ Đội',
-    'âm nhạc thập niên 80',
-    'văn hóa thanh xuân',
+    'Âm nhạc thập niên 1980',
+    'Văn hóa thanh xuân',
   ]
 subcategory: '流行文化'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ imageSource: 'https://music.apple.com/tw/album/逍遥游-2025-remastered/1847895
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/小虎隊.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'de07d0852f'
 sourceContentHash: 'sha256:3550fb52e312828d'
 sourceBodyHash: 'sha256:4cfd214b3bc19b4d'
-translatedAt: '2026-09-28T08:43:09+08:00'
+translatedAt: '2026-12-06T07:33:53.689404+00:00'
 ---
 
 # Tiểu Hổ Đội: Giai điệu mua về, viết vào đó cả thanh xuân của chính mình

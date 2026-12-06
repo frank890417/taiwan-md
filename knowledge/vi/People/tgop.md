@@ -1,6 +1,6 @@
 ---
-title: 'The Group: Bảy thành viên suốt mười ba năm không ai rời nhóm, ngừng đăng tải nhưng không giải tán'
-description: 'The Group (TGOP) gồm bảy thành viên: Triển Vinh, Triển Thụy, Nhân Thanh, Mộc Tinh, Đổng Tử, Nick và Thạch Đầu, đa số là bạn học tại Học viện Hí khúc. Năm 2016, họ kỷ niệm cột mốc một triệu lượt theo dõi bằng video "Cover siêu lố", và năm sau đó đã trở thành nhóm YouTuber đầu tiên tại Đài Loan vượt mốc hai triệu lượt đăng ký. Vào ngày ngừng đăng tải nội dung vào tháng 2 năm 2024, Triển Vinh đã hỏi truyền thông trước tiên: Liệu có giải tán không? Một công ty, mỗi tháng hai video, bảy người cùng nhau quay phim, đó vừa là cách họ trở nên nổi tiếng, cũng vừa là sức nặng cuối cùng mà họ đặt xuống.'
+title: 'The Group: Nhóm bảy thành viên suốt mười ba năm không ai rời nhóm, tạm ngừng đăng tải nhưng không giải tán'
+description: 'Một nhóm YouTuber Đài Loan gồm bảy thành viên, đa số là bạn học tại Học viện Hí khúc. Họ bắt đầu đăng tải video ngắn đầu tiên vào năm 2011 và trở nên nổi tiếng nhờ loạt video "câu nói kinh điển" khi luân phiên đóng vai nhân viên phục vụ, giáo quan và nha sĩ. Năm 2017, họ trở thành nhóm YouTuber đầu tiên tại Đài Loan vượt mốc hai triệu lượt đăng ký. Với lịch trình đăng tải đều đặn hai video vào ngày 15 và 30 hàng tháng cùng đội ngũ nhân viên lên tới 20 người, sự nổi tiếng cũng chính là áp lực lớn nhất mà họ phải gánh vác. Vào tháng 2 năm 2024, nhóm quyết định ngừng sản xuất các video dài nhưng không giải tán, thay vào đó vẫn duy trì đăng tải các video Shorts được cắt ghép từ những nội dung cũ.'
 date: 2026-08-17
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'The Group',
     'TGOP',
     'YouTuber',
-    'Nhóm người nổi tiếng trên mạng',
+    'Nhóm người nổi tiếng',
     'Triển Vinh Triển Thụy',
     'Trịnh Nhân Thanh',
     'Kinh tế sáng tạo',
@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/這群人.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:8480ea87d83796bf'
 sourceBodyHash: 'sha256:e0560a69303d3715'
-translatedAt: '2026-11-19T09:32:41.411881+00:00'
+translatedAt: '2026-12-06T06:26:48.658301+00:00'
 ---
 
 # This Group (TGOP): Bảy thành viên suốt mười ba năm không ai rời nhóm, ngừng cập nhật nhưng không giải tán

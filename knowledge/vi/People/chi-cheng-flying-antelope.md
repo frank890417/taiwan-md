@@ -1,9 +1,9 @@
 ---
-title: 'Kỷ Chính: Lập 10 kỷ lục thế giới, sau năm mươi năm vẫn chạy để chính danh cho Đài Loan'
-description: 'Kỷ Chính, sinh năm 1944 tại Tân Trúc, được mệnh danh là «Con linh dương bay nhảy». Tại Thế vận hội Olympic Mexico năm 1968, bà giành huy chương đồng ở nội dung 80m rào với thành tích 10 giây 51, là nữ vận động viên đầu tiên của Đài Loan giành huy chương Olympic môn điền kinh, trong sự nghiệp đã lập 10 kỷ lục thế giới. Sau khi giải nghệ, bà thúc đẩy các cuộc đua đường tại Đài Loan, năm 2024 được bổ nhiệm làm Cố vấn Quốc sách Phủ Tổng thống; dù đã quá 80 tuổi, bà vẫn không ngừng chạy để chính danh cho Đài Loan, chủ trương tham dự Olympic Los Angeles 2028 dưới tên gọi «Đài Loan».'
+title: 'Kỷ Chính: Người thiết lập 10 kỷ lục thế giới, vẫn tiếp tục chạy vì danh dự Đài Loan sau nửa thế kỷ'
+description: 'Vận động viên điền kinh nữ xuất sắc nhất trong lịch sử Đài Loan. Tại Thế vận hội Mexico năm 1968, bà đã giành huy chương đồng nội dung 80m rào nữ với thành tích 10,51 giây, trở thành người phụ nữ đầu tiên của Đài Loan giành được huy chương điền kinh Olympic, với sự nghiệp thiết lập tổng cộng 10 kỷ lục thế giới. Sau khi giải nghệ, bà dành tâm huyết thúc đẩy các giải chạy bộ với sứ mệnh "giúp nhiều người Đài Loan chạy bộ hơn" và được bổ nhiệm làm Cố vấn Quốc sách của Phủ Tổng thống vào năm 2024. Ở tuổi ngoài 80, bà vẫn đang nỗ lực trong phong trào khẳng định danh tính, chủ trương tham dự Thế vận hội Los Angeles 2028 dưới tên gọi "Đài Loan".'
 date: 2026-03-19
 category: 'People'
-tags: ['Thể thao', 'Điền kinh', 'Olympic', 'Rào', 'Kỷ lục thế giới']
+tags: ['Thể thao', 'Điền kinh', 'Olympic', 'Chạy rào', 'Kỷ lục thế giới']
 subcategory: '體育'
 author: 'Taiwan.md'
 featured: false
@@ -15,10 +15,10 @@ evolveHistory:
     action: 'seo'
     reason: '照 ARTICLE-INBOX「人物條目 SEO batch」條目。SC 28 天 7,035 曝光 125 點擊（1.78%），查詢「紀政」5,062、「紀政幾歲」97、「紀政近況」93 曝光；description 放進「飛躍的羚羊」與 2024 國策顧問、2028 正名主張等現況。title 經人工審閱過，本輪不動'
 translatedFrom: 'People/紀政.md'
-sourceCommitSha: '0a6f7f667'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:ec85f3e1d7f5d977'
 sourceBodyHash: 'sha256:5932775fa82a34d0'
-translatedAt: '2026-11-05T22:39:29.983416+00:00'
+translatedAt: '2026-12-06T07:39:35.741197+00:00'
 ---
 
 # Kỷ Trịnh: Vượt 10 kỷ lục thế giới, vẫn miệt mài đấu tranh cho danh xưng "Đài Loan" sau năm thập niên

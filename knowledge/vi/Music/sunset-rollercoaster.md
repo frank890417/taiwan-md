@@ -1,17 +1,17 @@
 ---
-title: 'Sunset Rollercoaster: Từ một ảnh nền Photo Booth đến Coachella, 14 năm hát bằng tiếng Anh về hoàng hôn Đài Bắc'
-description: 'Năm 2010, một học sinh 19 tuổi chọn ngẫu nhiên preset "Sunset Rollercoaster" từ Mac Photo Booth làm ảnh đại diện MySpace. 14 năm sau, ban nhạc này trở thành nhóm Đài Loan đầu tiên được mời lên sân khấu chính của Coachella sau hơn hai mươi năm tổ chức. Bằng tiếng Anh, City Pop xích đạo, không dựa vào hệ thống công nghiệp, họ đã kể lại câu chuyện của Đài Loan được thế giới nghe thấy nhất thông qua một bóng chiếu của tàu lượn siêu tốc mà một học sinh bất cẩn chụp được.'
+title: 'Sunset Rollercoaster: Từ một bức ảnh nền Photo Booth đến Coachella, 14 năm hát về hoàng hôn Đài Bắc bằng tiếng Anh'
+description: 'Năm 2010 tại Đài Bắc, một cậu sinh viên 19 tuổi đã tùy ý chọn hình nền mặc định "Sunset Rollercoaster" trong ứng dụng Photo Booth của máy Mac để làm ảnh đại diện MySpace. Ban nhạc đã tan rã sau khi phát hành album đầu tay vào năm 2011, và chỉ tái hợp vào năm 2015 khi giọng ca chính được phẫu thuật điều trị cận thị 1300 độ. Ca khúc 〈My Jinji〉 đã đạt hơn 100 triệu lượt nghe trên Spotify. 14 năm sau, ban nhạc indie không dựa vào hệ thống công nghiệp này, chuyên hát về vùng cận nhiệt đới Đài Bắc bằng tiếng Anh, đã bước lên sân khấu Coachella, trở thành ban nhạc Đài Loan đầu tiên được mời tham dự trong hơn hai thập kỷ qua; tác phẩm hợp tác với nhóm Hyukoh của Hàn Quốc mang tên 《AAA》 cũng đã nhận được 9 đề cử tại Giải thưởng Âm nhạc Golden Melody lần thứ 36 và giành về ba giải quan trọng.'
 date: 2026-05-23
 category: 'Music'
 tags:
   [
-    'ban-nhạc-độc-lập',
+    'ban nhạc indie',
     'city-pop',
-    'lưu-diễn-quốc-tế',
-    'golden-melody-awards',
+    'tour lưu diễn quốc tế',
+    'Giải thưởng Âm nhạc Golden Melody',
     'coachella',
     'hyukoh',
-    'đài-bắc',
+    'Đài Bắc',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -22,7 +22,7 @@ image: '/article-images/music/sunset-rollercoaster-live-2018.webp'
 imageCredit: '大梦谭 (damengtan) / Wikimedia Commons'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%90%BD%E6%97%A5%E9%A3%9E%E8%BD%A6%EF%BC%81_(1).jpg'
-readingTime: 12min
+readingTime: '12min'
 sporeLinks:
   - id: 101
     platform: 'threads'
@@ -35,10 +35,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/落日飛車.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:a199eb8f6aa7f0fc'
 sourceBodyHash: 'sha256:2680b892b33ad9fa'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-06T07:24:39.287271+00:00'
 ---
 
 # Sunset Rollercoaster: Từ một ảnh nền Photo Booth đến Coachella, 14 năm hát bằng tiếng Anh về hoàng hôn Đài Bắc
