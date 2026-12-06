@@ -1,17 +1,17 @@
 ---
 title: 'Lin Liang: Simplicity is Simple, but it Must be Simple and Flavorful'
-description: 'A Taiwanese children''s literature writer who arrived in Keelung from Xiamen with a box of books in 1946. In 1948, he joined the newly founded "Guoyu Daily" as an editor for the children''s section, a role he held for seventy-three years. He proposed the art of "simple language," advocating that children deserve to be treated as complete readers. His "Picture Storytelling" column ran from 1951 until one week before his passing at age 95, accumulating nearly 6,000 pieces. His prose collection "Little Sun" has been reprinted over 130 times. He received the National Cultural Award in 2012 and became the oldest winner in the history of Taiwanese children''s literature in 2018.'
+description: 'A young man who arrived in Keelung from Xiamen with a box of books in 1946, he joined the newly founded ''Kuoyu Daily'' as a children''s section editor in 1948, writing for seventy-three years thereafter. He proposed the "Art of Simple Language," advocating that children deserve to be treated as complete readers. His "Speaking through Pictures" column ran from 1951 until one week before his passing at age 95, accumulating nearly 6,000 pieces. His prose collection "Little Sun" has been reprinted over 130 times; he received the National Cultural Award in 2012 and became the oldest recipient in the history of Taiwanese children''s literature in 2018.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
     "Children's Literature",
     'Writer',
-    'Guoyu Daily',
-    'The Art of Simple Language',
+    'Kuoyu Daily',
+    'Art of Simple Language',
     'Little Sun',
     'Cultural Pioneer',
-    'Post-war Taiwan Literature',
+    'Postwar Taiwan Literature',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林良.md'
-sourceCommitSha: '20dcddf339'
+sourceCommitSha: 'b864b73411'
 sourceContentHash: 'sha256:ff949a14cc54475a'
 sourceBodyHash: 'sha256:99fcaed64626278d'
-translatedAt: '2026-11-25T06:00:28.200109+00:00'
+translatedAt: '2026-12-06T06:55:03.827535+00:00'
 ---
 
 > **30-Second Overview:**

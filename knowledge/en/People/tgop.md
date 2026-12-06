@@ -1,18 +1,18 @@
 ---
-title: 'The Group: Seven Members, Thirteen Years Without a Single Departure; They Stopped Updating but Never Disbanded'
-description: "The Group (TGOP) consists of seven members—Zhan Rong, Zhan Rui, Yin Sheng, Jupiter, Dong Zai, Nick, and Stone—most of whom were classmates at the drama academy. In 2016, they celebrated reaching one million followers with 'Super Blind Covers,' and the following year, they became Taiwan's first YouTuber group to surpass two million subscribers. On the day they stopped updating in February 2024, Zhan Rong first asked the media: 'Are we disbanding?' One company, two videos a month, seven people filming together—this was how they rose to fame, and it was also the weight they finally laid down."
+title: 'The Most Popular Group: Seven Members, Thirteen Years Without a Single Departure; Hiatus but Not Disbanded'
+description: 'A Taiwanese influencer group consisting of seven members, most of whom were classmates at an arts academy. They uploaded their first short video in 2011 and rose to fame through their "classic quotes" series, where they took turns playing waiters, instructors, and dentists. In 2017, they became the first YouTuber group in Taiwan to surpass two million subscribers. They released videos on the 15th and 30th of every month and supported twenty employees—a level of responsibility that came with their fame. In February 2024, they ceased uploading long-form content but did not disband; instead, they continue to regularly upload Shorts edited from their older long-form videos.'
 date: 2026-08-17
 category: 'People'
 tags:
   [
-    'The Group',
+    'The Most Popular Group',
     'TGOP',
     'YouTuber',
     'Influencer Group',
     'Zhan Rong & Zhan Rui',
-    'Cheng Yin Sheng',
+    'Cheng Yin-sheng',
     'Creator Economy',
-    'Short Video',
+    'Short Videos',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -39,10 +39,10 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/這群人.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'ae8112b21d'
 sourceContentHash: 'sha256:8480ea87d83796bf'
 sourceBodyHash: 'sha256:e0560a69303d3715'
-translatedAt: '2026-11-19T08:30:54.828081+00:00'
+translatedAt: '2026-12-06T06:24:23.542546+00:00'
 ---
 
 # This Group Of People: Seven Members, Thirteen Years Without Anyone Leaving the Group; Hiatus but Not Disbanded

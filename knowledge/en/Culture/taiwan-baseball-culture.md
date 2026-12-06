@@ -1,17 +1,17 @@
 ---
-title: 'Taiwan Baseball Culture'
-description: 'From the legend of Hongye Minor League to the tears and sweat of CPBL—how baseball became Taiwan''s "national sport"'
+title: 'Taiwanese Baseball Culture'
+description: 'On August 25, 1968, children from the Bunun tribe at Hongye Elementary School in Yanping Township, Taitung, used homemade wooden bats to defeat the Japanese Little League All-Stars with a score of 7:0. This victory ushered in the golden age of Taiwanese baseball. From the Chinlon Little League team winning the world championship in 1969 and the inaugural year of professional baseball in 1990, to the lows of gambling scandals and Chien-Ming Wang''s consecutive 19-win seasons in Major League Baseball, this sport originating from America carries the collective memory and identity of the Taiwanese people. Since 2000, it has been officially referred to as the "national sport."'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Baseball',
+    'baseball',
     'CPBL',
-    'Hongye Minor League',
-    'National Sport',
-    'Sports',
-    'Wang Chien-min',
-    'Shohei Ohtani Effect',
+    'Hongye Little League',
+    'national sport',
+    'sports',
+    'Chien-Ming Wang',
+    'Shohei Ohtani effect',
   ]
 subcategory: '運動文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ featured: false
 lastVerified: 2026-09-05
 lastHumanReview: true
 translatedFrom: 'Culture/台灣棒球文化.md'
-sourceCommitSha: '25b97c085'
+sourceCommitSha: '86c13b3fa6'
 sourceContentHash: 'sha256:82a373ca1ee51cf4'
 sourceBodyHash: 'sha256:fc1ffe59248c5ac1'
-translatedAt: '2026-09-25T16:58:19+08:00'
+translatedAt: '2026-12-06T05:36:46.642816+00:00'
 ---
 
 # Taiwan Baseball Culture
