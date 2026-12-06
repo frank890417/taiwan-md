@@ -67,6 +67,14 @@ idlccp1984 回報「更新只顯示到 9999」。上限寫在兩個地方（`gen
 
 今天凌晨 04:12 self-evolve 班 ship 了一支儀器，讓推送被擋時把擋路的檔寫給脈搏（`c0350103c9`）。本班查交付狀態時發現 `.taiwanmd/babel-push-state.json` 不存在，而 `babel-push-every.py --watch` 的程序從 12-05 00:49 就沒換過——它跑的是 ship 之前的程式，新儀器對它沒有生效。`launchctl kickstart -k gui/$(id -u)/com.taiwanmd.babel.push-every` 重啟後是 pid 1251，日誌正常，08:36 那次推送在重啟之前已經完成，沒有掉任何東西。常駐程式要讀到新程式得先重啟一次，這件事本身不會有人提醒。
 
+## 一個放了 69 天沒離開這台機器的修補
+
+收官跑 `worktree-gc.sh` 時，它對 `.worktrees/20260926-babel-delegation` 判 KEEP，理由是「4 個未進 origin/main 的 commit」。那四個 commit 是 2026-09-28 的主權修補：越南文〈牛肉湯〉把台南整篇寫成「Đài Bắc Trung Hoa」30 處、〈台灣黑熊〉連標題都是、〈茄芷袋〉42 處、〈法輪功在台灣〉10 處並把喬高寫成 David Bohm。也就是讀者 SheepShih 四天前在 issue #2147、#2149 回報的同一類病，它的修補在這台機器上躺了 69 天。
+
+本班沒有照字面把它們推上去，先查了現況：那四篇現在 `Đài Bắc Trung Hoa` 都是 0，巴別塔產線後來重譯過，所以那四個 commit 已被取代，worktree 可以退役（決定留給 babel 席位，本班不刪別人的工作樹）。順手量到的另一件事是全庫 vi 還有 17 檔含這個字串，而其中有些是合法的——`Society/chinese-taipei.md` 就是講這個名稱本身的條目，奧運與亞運條目也會正當提到它。所以 17 不是缺陷數，要逐檔判，而這件事跟 #2147、#2149 是同一條線，留給翻譯席位。
+
+同一輪把 `.worktrees/20261129-self-evolve-weekly` 刪掉（工具判乾淨：0 dirty、0 unpushed、6 小時無寫入）。
+
 ## 收官 checklist
 
 | 檢查項                                         | 狀態                                                   |
@@ -103,6 +111,8 @@ idlccp1984 回報「更新只顯示到 9999」。上限寫在兩個地方（`gen
 - [ ] pending（收件：哲宇，參照 `OBSERVER-QUEUE #143`（待決），12-20 到期預設 A）：用語庫 74 條沒有日語證據的 `fork_type: A` 怎麼處置。到期由 `twmd-terminology-trends` 席位執行。
 - [ ] pending（席位 `twmd-babel-nightly`，參照 commit `c0350103c9`）：凍結或重掛 dispatcher 時順手確認 `babel-push-every` 也重啟過。本班已用 `launchctl kickstart` 重啟（pid 1251），但下一次 ship 動到那支常駐程式時，同一個問題會再發生一次——常駐程式不會自己讀到新程式。
 - ⏳ blocked（收件：哲宇，參照 [issue #1789](https://github.com/frank890417/taiwan-md/issues/1789) 與 `OBSERVER-QUEUE #95`（待決））：`NPM_TOKEN` 失效，已診斷四次、結論相同，只有哲宇換得了那把權杖。本班照 REFLEXES #80 不再重新診斷，只記一行：`ci-main-health.sh` 今天仍把 cli-v0.8.1 的失敗印出來。
+- [ ] pending（席位 `twmd-babel-nightly`，參照 `.worktrees/20260926-babel-delegation` HEAD `7ba851f6c8`）：那四個 commit 已被後來的重譯取代（四篇現況 `Đài Bắc Trung Hoa` 皆為 0），可以退役這個工作樹；本班不刪別人的工作樹，只留結論。
+- [ ] pending（收件：翻譯席位，參照 [issue #2147](https://github.com/frank890417/taiwan-md/issues/2147)、[#2149](https://github.com/frank890417/taiwan-md/issues/2149)）：全庫 vi 還有 17 檔含 `Đài Bắc Trung Hoa`，其中 `Society/chinese-taipei.md` 與奧運、亞運條目是合法用法，要逐檔判不能照數字一刀切。
 - diary：skipped（本班的新觀察是「先懷疑尺、後來發現壞的是被量的東西」，已進 LESSONS 候選並寫在上面那一節。其餘照既有規則跑完，對這件事的理解跟開場一樣）。
 
 ## Beat 5 — 反芻
