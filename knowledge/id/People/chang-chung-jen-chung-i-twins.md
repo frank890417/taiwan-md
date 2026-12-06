@@ -1,15 +1,15 @@
 ---
-title: 'Chang Chung-jen dan Chang Chung-yi: Kehidupan Baru Dimulai Setelah Tubuh Terpisah'
-description: 'Pada tahun 1979, tim multidisiplin yang terdiri dari 36 orang di Rumah Sakit Universitas Nasional Taiwan melakukan operasi selama 12 jam untuk memisahkan dua bersaudara, Chang Chung-jen dan Chang Chung-yi. Kedua bayi ini lahir di Kaohsiung pada tahun 1976 dengan kondisi berbagi panggul dan memiliki kaki ketiga. Operasi ini mencatatkan sejarah sebagai pemisahan pertama yang berhasil pada bayi kembar siam iskiopagus di Asia. Namun, operasi tersebut bukanlah akhir dari cerita: rasa sakit setelahnya, penggunaan prostetik, rehabilitasi, pekerjaan, keluarga, serta sorotan media membuat keduanya perlahan-lahan membangun kehidupan masing-masing selama 40 tahun, sekaligus memicu Taiwan untuk merenungkan kembali jarak antara terobosan medis dan otonomi pribadi.'
+title: 'Zhang Zhongren dan Zhang Zhongyi: Setelah Tubuh Dipisahkan, Hidup Baru Baru Dimulai'
+description: 'Pada 23 Desember 1976, di ruang persalinan di Qianzhen, Kaohsiung, bidan pertama kali melihat kepala seorang bayi, tiga kaki, dan baru terakhir tubuh dan kepala bayi yang lain. Tiga tahun kemudian, Rumah Sakit Universitas Taiwan dengan tim multidisiplin 36 orang bergantian selama 12 jam, menyelesaikan operasi pemisahan bayi kembar siam laki-laki iskiopagus tripus yang pertama kali berhasil di Asia. Namun operasi bukanlah titik akhir: sakit-sakitnya kemudian, prostetik, rehabilitasi, pekerjaan, keluarga, dan sorotan media, membuat kedua bersaudara dalam 40 tahun perlahan menumbuhkan kehidupan mereka masing-masing, dan juga membuat Taiwan memikirkan kembali jarak antara terobosan medis dan otonomi pribadi.'
 date: 2026-08-20
 category: 'People'
 tags:
   [
-    'Chang Chung-jen',
-    'Chang Chung-yi',
-    'bayi kembar siam',
+    'Zhang Zhongren',
+    'Zhang Zhongyi',
+    'bayi siam',
     'operasi pemisahan',
-    'Rumah Sakit Universitas Nasional Taiwan',
+    'Rumah Sakit Universitas Taiwan',
   ]
 subcategory: '社會與公益'
 rationale:
@@ -29,10 +29,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%A4%A7%E9%86%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠仁與張忠義.md'
-sourceCommitSha: '19ed30a279'
+sourceCommitSha: '5359669ce8'
 sourceContentHash: 'sha256:be170ef9f4f5cc61'
 sourceBodyHash: 'sha256:d6a7dab1ca8fcb0c'
-translatedAt: '2026-12-02T14:24:01.513759+00:00'
+translatedAt: '2026-12-06T09:51:37.707583+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Pada tahun 1979, Rumah Sakit Universitas Nasional Taiwan berhasil melakukan operasi pemisahan selama 12 jam pada Chang Chung-ren dan Chang Chung-yi dengan tim yang terdiri dari lebih dari 36 staf. Ini adalah terobosan penting dalam sejarah medis Taiwan, tetapi bukan akhir dari kisah kedua bersaudara ini. Penyakit pascaoperasi, rehabilitasi, pekerjaan, keluarga, dan perhatian medialah yang membentuk kehidupan panjang mereka setelah "terbagi menjadi dua orang".

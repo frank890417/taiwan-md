@@ -1,6 +1,6 @@
 ---
-title: 'Wu Ming-yi: Menulis Kembali Taiwan yang Hilang Melalui Mata Majemuk'
-description: 'Tumbuh besar di antara serambi dan jembatan penyeberangan Zhonghua Shopping Mall, putra bungsu toko sepatu ini memulai penulisan alam melalui "The Butterfly Chronicles" pada usia 29 tahun, dan kini menjabat sebagai profesor di Departemen Bahasa Mandarin Universitas Dong Hwa. Ia memasukkan serangga, sepeda, pusat perbelanjaan yang telah hilang, dan pulau sampah Pasifik ke dalam satu mata majemuk yang sama: karya tahun 2011 "The Magician on the Overpass" menghidupkan kembali Zhonghua Shopping Mall yang telah dibongkar ke atas kertas, sementara terjemahan bahasa Inggris dari "The Theft of Cycles" yang diterbitkan pada tahun 2015 masuk dalam daftar panjang International Booker Prize pada tahun 2018, menjadikannya penulis Taiwan pertama yang masuk dalam daftar panjang penghargaan tersebut.'
+title: 'Wu Ming-yi: Menuliskan Kembali Taiwan yang Hilang dengan Mata Majemuk'
+description: 'Anak laki-laki terkecil dari toko sepatu di Pusat Perbelanjaan Zhonghua, pada usia 29 tahun memulai penulisan alam dengan "Catatan Kupu-kupu", memberikan batas waktu pada dirinya: jika tidak menghasilkan karya, akan menyerah. Kini ia adalah profesor Jurusan Sastra Cina di Universitas Nasional Dong Hwa, menuliskan serangga, sepeda, pusat perbelanjaan yang sudah diruntuhkan, dan Pulau Sampah Pasifik ke dalam sepasang mata majemuk yang sama. "Penyihir di Atas Jembatan" membuat pusat perbelanjaan kembali hadir di atas kertas, terjemahan Inggris "Catatan Sepeda yang Hilang" masuk daftar panjang Penghargaan Booker Internasional 2018, menjadikannya penulis Taiwan pertama yang masuk daftar panjang penghargaan tersebut.'
 date: 2026-07-28
 category: 'People'
 tags:
@@ -9,13 +9,13 @@ tags:
     'Sastra Taiwan',
     'Penulisan Alam',
     'Manusia Mata Majemuk',
-    'The Theft of Cycles',
-    'The Magician on the Overpass',
-    'Zhonghua Shopping Mall',
-    'International Booker Prize',
-    'Shidailun',
+    'Catatan Sepeda yang Hilang',
+    'Penyihir di Atas Jembatan',
+    'Pusat Perbelanjaan Zhonghua',
+    'Penghargaan Booker Internasional',
+    'Shi Dailun',
     'Hualien',
-    'Universitas Dong Hwa',
+    'Universitas Nasional Dong Hwa',
     'Sastra Ekologi',
   ]
 subcategory: '文學與創作'
@@ -38,10 +38,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/吳明益.md'
-sourceCommitSha: 'd0a3d68bdb'
+sourceCommitSha: '63a5d7b598'
 sourceContentHash: 'sha256:4084ed4b3480a75a'
 sourceBodyHash: 'sha256:70f421624b5717be'
-translatedAt: '2026-12-02T16:24:05.842246+00:00'
+translatedAt: '2026-12-06T09:45:17.416785+00:00'
 ---
 
 # Wu Ming-yi: Menggunakan Mata Komposit untuk Menulis Kembali Taiwan yang Hilang

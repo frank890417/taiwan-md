@@ -1,19 +1,19 @@
 ---
-title: 'Xu Zhuoyun: Menulis Aliran Panjang Sejarah Tiongkok dengan Dua Jari, 95 Tahun Kehidupan Paman dari Ibu Wang Leehom'
-description: 'Sejarawan yang menulis aliran panjang sejarah Tiongkok hanya dengan dua jari. Lahir di Xiamen pada tahun 1930, pindah ke Taiwan bersama pemerintah nasional pada tahun 1949, dan tiba di Pittsburgh pada tahun 1970. Meskipun mengalami disabilitas fisik sejak lahir dan harus menggunakan kursi roda seumur hidup, ia berhasil menyelesaikan hampir 40 karya tulis dengan dua jari yang mampu bekerja. Ia memperkenalkan metode ilmu sosial ke dalam ruang kelas sejarah Taiwan, menolak "sentrisme Tiongkok", dan menulis sejarah Tiongkok dari perspektif era rakyat jelata melalui karyanya "Wan Gu Jiang He". Pemenang Tang Prize Sinology ke-6 tahun 2024 ini menyumbangkan seluruh hadiah sebesar NT$50 juta untuk mendirikan "Beasiswa Xu-Sun". Sebelum wafat pada tahun 2025, ia meninggalkan sebuah kalimat: "Pada saat saya menghembuskan napas terakhir, saya masih terus belajar."'
+title: 'Xu Zhuoyun: Dua Jari Menulis Aliran Sejarah China yang Panjang, 95 Tahun Paman Buyut Wang Leehom'
+description: 'Lahir pada 1930 di Gulangyu, Xiamen, pada 1949 mengikuti Pemerintah Nasionalis ke Taiwan, sejarawan yang tiba di Pittsburgh pada 1970, cacat fisik sejak lahir dan seumur hidup menggunakan kursi roda, di akhir hayatnya menggunakan dua jari yang masih berfungsi untuk mengetik, menyelesaikan buku "Jingwei Huaxia" setelah delapan kali revisi naskah. Ia memperkenalkan metode ilmu sosial ke dalam kelas sejarah Taiwan, dengan "Wangu Jianghe" menulis sejarah China untuk era rakyat biasa, menolak sentrisme China. Pada 2024 menerima Penghargaan Sinologi Tang ke-6, seluruh hadiah NT$50 juta disumbangkan untuk mendirikan Beasiswa Xu-Sun; meninggal dunia pada Agustus 2025 di Pittsburgh berumur 95 tahun, sebelum meninggal berkata "Pada saat napas terakhirku, aku masih belajar."'
 date: 2026-05-22
 category: 'People'
 tags:
   [
-    'Sejarawan',
-    'Historiografi',
-    'Sejarah Tiongkok',
-    'Sejarah Budaya',
-    'Akademisi',
-    'Wan Gu Jiang He',
-    'Tang Prize',
+    'sejarawan',
+    'ilmu sejarah',
+    'sejarah China',
+    'sejarah budaya',
+    'sarjana',
+    'Wangu Jianghe',
+    'Penghargaan Tang',
     'Universitas Pittsburgh',
-    'Anggota Academia Sinica',
+    'Anggota Akademia Sinica',
     'Wang Leehom',
     'Li Jianfu',
   ]
@@ -38,10 +38,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/許倬雲.md'
-sourceCommitSha: 'a68b05946f'
+sourceCommitSha: '2b6d78482c'
 sourceContentHash: 'sha256:a7dc8d1152c0f436'
 sourceBodyHash: 'sha256:5272c869278fa371'
-translatedAt: '2026-12-02T07:52:28.851943+00:00'
+translatedAt: '2026-12-06T09:39:40.840576+00:00'
 ---
 
 # Hsu Cho-yun: Menulis Arus Panjang Sejarah Tiongkok dengan Dua Jari, 95 Tahun Kehidupan Kakek dari Pihak Ibu Wang Leehom
