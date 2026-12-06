@@ -1,6 +1,6 @@
 ---
 title: 'Resolusi Masa Depan Taiwan: Dua Kata "Saat Ini" yang Bertahan Dua Puluh Tujuh Tahun'
-description: 'Pada 1999, Lin Cho-shui menambahkan dua kata "saat ini" di depan "nama negara Republik Tiongkok", dan kubu Chen Shui-bian sangat tidak senang. Dua kata itu menenangkan pendukung kemerdekaan sekaligus pemilih tengah, lalu membuka pintu bagi pergantian partai berkuasa yang pertama pada 2000. Dua puluh tujuh tahun kemudian, anak muda Taiwan menganggap "Taiwan memang sudah merdeka" sebagai hal biasa, tanpa tahu bahwa pemahaman itu lahir dari sebuah dokumen yang penuh ambiguitas.'
+description: 'Pada 1999 Lin Cho-shui menambahkan dua kata "saat ini" di depan nama negara Republik Tiongkok, dan kubu Chen Shui-bian sangat tidak senang. Dua kata itu menenangkan pendukung kemerdekaan sekaligus pemilih tengah, lalu membuka jalan bagi pergantian partai berkuasa pertama pada 2000. Dua puluh tujuh tahun kemudian, anak muda Taiwan menganggap negerinya memang sudah merdeka.'
 date: 2026-05-17
 category: 'History'
 tags:
