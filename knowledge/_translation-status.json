@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-07T03:45:20+08:00",
-    "zhCommitHead": "6e6fcb762c",
+    "lastUpdated": "2026-12-07T04:07:26+08:00",
+    "zhCommitHead": "453a8f092c",
     "totalZh": 1211,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1211,
-        "fresh": 1188,
+        "fresh": 1189,
         "stale": 9,
         "metadata_stale": 9,
-        "missing": 5,
+        "missing": 4,
         "orphan": 0
       },
       "fr": {
@@ -14510,8 +14510,8 @@
           "sourceContentHash": "sha256:6cd7f12f81f280d0",
           "sourceBodyHash": "sha256:bfb44d22abf6820c",
           "translatedAt": "2026-12-06T17:47:23.916076+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "453a8f09",
+          "translationLastModified": "2026-12-07T03:45:20+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 37771,
@@ -82168,7 +82168,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/taiwan-fraud-and-anti-fraud.md",
+          "translatedFrom": "Society/台灣的詐騙與打詐.md",
+          "sourceCommitSha": "8fe27751a9",
+          "sourceContentHash": "sha256:7e65f8502d11caf3",
+          "sourceBodyHash": "sha256:a65ee738971af088",
+          "translatedAt": "2026-12-06T19:45:44.430017+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 54915,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Society/taiwan-fraud-and-anti-fraud.md",
@@ -109726,8 +109739,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-06T21:29:02+08:00",
-          "translationLastCommit": "ce4de09f",
-          "translationLastModified": "2026-12-06T13:23:20+08:00",
+          "translationLastCommit": "453a8f09",
+          "translationLastModified": "2026-12-07T03:45:20+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22749,
