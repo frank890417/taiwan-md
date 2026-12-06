@@ -1,12 +1,12 @@
 ---
 title: 'Li Kuo-hsiu'
-description: "Fondateur de la troupe Pingfun, ce maître du théâtre est surnommé le roi de la comédie taïwanaise. En 1984, il a cofondé l'Atelier de Performance avec Lai Sheng-chuan et Li Li-chun, puis a créé la troupe Pingfun en 1986. Il a écrit des pièces classiques telles que « Hamlet », « Révélations du Peking Opera » et « Daughter Red », utilisant le rire pour porter une dimension humaniste. Lauréat du Golden Bell Award pour le montage en 1980 et récompensé par un autre Golden Bell Award en 1982, il est décédé en 2013 d'un cancer du côlon, laissant derrière lui un système esthétique sur la manière dont la comédie peut porter une profondeur humaine, influençant encore aujourd'hui d'innombrables créateurs de théâtre à Taïwan."
+description: "Dramaturge, acteur et metteur en scène du théâtre moderne taïwanais, né à Taipei en 1955, dont le père était artisan fabricant de bottes de théâtre pour l'opéra de Pékin. Il a remporté le Golden Bell Award pour le montage en 1980, puis a été récompensé par le Golden Bell Award en tant que nouvel acteur de drama en 1982. En 1984, il a cofondé l'Atelier de Performance avec Lai Sheng-chuan et Li Li-qun, avant de créer la Troupe de Théâtre Ping-feng en 1986. Sous le principe « jouer une pièce pour se faire des amis », il a écrit des classiques tels que Hamlet, L'Apocalypse de l'Opéra de Pékin et Daughter Red. Il est décédé en 2013 d'un cancer du côlon à l'âge de 57 ans."
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Li Kuo-hsiu',
-    'Troupe Pingfun',
+    'Troupe de Théâtre Ping-feng',
     'Comédie',
     'Théâtre',
     'Dramaturgie taïwanaise',
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李國修.md'
-sourceCommitSha: 'f2b48b60c5'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:6ce83dd89e705886'
 sourceBodyHash: 'sha256:874193c9926520f1'
-translatedAt: '2026-11-24T04:40:08.068326+00:00'
+translatedAt: '2026-12-06T08:13:30.574654+00:00'
 ---
 
 # Lee Kuo-hsiu : le roi de la comédie à Taïwan

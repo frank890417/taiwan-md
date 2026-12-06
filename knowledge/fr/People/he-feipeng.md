@@ -1,20 +1,21 @@
 ---
-title: 'Ho Fei-peng'
-description: 'Un homme de médias qui a devancé le marché de huit ans, encaissé sept années de pertes, et fondé le plus grand groupe éditorial de Taïwan.'
+title: 'He Feipeng'
+description: "Personnalité médiatique taïwanaise et entrepreneur de l'édition, il fonde « Business Weekly » en 1987, essuie des pertes annuelles de plus de 10 millions de NT$ pendant sept ans, puis cède lui-même ses droits de gestion, permettant au magazine de renaître pour devenir l'hebdomadaire financier le plus diffusé de Taïwan. Le groupe Cité Publishing qu'il a fondé acquiert PIXNET en 2007, investit 20 % de ses bénéfices annuels dans des expérimentations numériques, redevient rentable après huit ans, incarnant la lutte pour la survie de la presse papier taïwanaise face à la vague numérique, et reçoit le prix spécial de contribution du Golden Tripod Award en 2020."
 date: 2026-03-26
-tags: ['Cité Media', 'édition', 'transformation numérique', 'Ziman']
-subcategory: '數位與媒體'
 category: 'People'
+tags:
+  ['Cité Media', "Industrie de l'édition", 'Transformation numérique', 'Fierté']
+subcategory: '數位與媒體'
 author: 'Taiwan.md'
-readingTime: ~5 min
 featured: false
 lastVerified: 2026-03-26
+lastHumanReview: false
+curation: 'incubating'
 translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c481d14f88'
 sourceContentHash: 'sha256:c6c5b08befa8584a'
 sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: 2026-05-16T22:21:43Z
-lastHumanReview: false
+translatedAt: '2026-12-06T08:16:08.198722+00:00'
 ---
 
 > **En 30 secondes :** En 1987, Ho Fei-peng fonde le _Business Weekly_ (_Shangye Zhoukan_). Les sept premières années, le magazine perd plusieurs dizaines de millions de nouveaux dollars taïwanais chaque année. Aujourd'hui, le groupe Cité Media qu'il a bâti est le plus grand empire éditorial de Taïwan — et l'un des rares acteurs traditionnels à avoir traversé la révolution numérique sans couler. Son parcours est une leçon de survie pour toute la presse papier face à l'ère digitale.
