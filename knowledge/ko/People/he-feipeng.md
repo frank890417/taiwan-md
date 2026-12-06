@@ -1,20 +1,20 @@
 ---
-title: '허페이펑 (何飛鵬)'
-description: '시장보다 8년 앞서 나가 7년을 적자로 버티며 결국 대만 최대 출판 그룹을 창립한 미디어인'
+title: '허페이펑'
+description: '대만의 미디어인이자 출판 경영인으로, 1987년 《비즈니스 위클리(商業周刊)》를 창간했다. 창간 후 첫 7년 동안 매년 천만 대만 달러 이상의 손실을 보았으나, 이후 직접 경영권을 넘겨 잡지를 회생시켜 대만에서 발행 부수가 가장 많은 경제 주간지로 성장시켰다. 그가 설립한 성방 미디어 그룹(城邦媒體集團)은 2007년 픽커방(痞客邦)을 인수하였으며, 매년 수익의 20%를 디지털 전환에 투자하여 8년 만에 흑자 전환에 성공했다. 이는 종이 매체가 디지털 파도를 마주하며 생존해 나가는 대만 미디어 산업의 축소판과도 같으며, 2020년 금정상(金鼎獎) 특별공로상을 수상했다.'
 date: 2026-03-26
-tags: ['시티 퍼블리셔', '출판업', '디지털 전환', '자만(自慢)']
-subcategory: '數位與媒體'
 category: 'People'
+tags: ['성방 미디어', '출판업', '디지털 전환', '자부심']
+subcategory: '數位與媒體'
 author: 'Taiwan.md'
-readingTime: 7
 featured: false
-translatedFrom: 'People/何飛鵬.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:c6c5b08befa8584a'
-sourceBodyHash: 'sha256:65be42b8cac6c9ca'
-translatedAt: '2026-05-16T22:20:00Z'
 lastVerified: 2026-03-26
 lastHumanReview: false
+curation: 'incubating'
+translatedFrom: 'People/何飛鵬.md'
+sourceCommitSha: 'c481d14f88'
+sourceContentHash: 'sha256:c6c5b08befa8584a'
+sourceBodyHash: 'sha256:65be42b8cac6c9ca'
+translatedAt: '2026-12-06T08:15:10.708342+00:00'
 ---
 
 > **30초 요약:** 1987년 허페이펑은 《비즈니스위클리(商業周刊)》를 창간했지만 첫 7년 동안 해마다 수천만 타이완 달러의 적자를 냈다. 오늘날 그가 세운 시티 퍼블리셔 그룹(城邦媒體集團)은 대만 최대 출판 왕국일 뿐 아니라, 디지털 전환의 파도 속에서 살아남은 몇 안 되는 레거시 미디어 중 하나다. 그의 이야기는 대만 인쇄 미디어가 디지털 충격을 버텨낸 생존기 그 자체다.
