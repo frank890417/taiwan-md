@@ -1,9 +1,9 @@
 ---
 title: 'Lee Teng-hui'
-description: 'Du chercheur en économie agricole au premier dirigeant démocratique du monde sinophone : un parcours contrasté'
+description: "De l'économie agraire au premier leader démocratique du monde chinois : une vie de contrastes"
 date: 2026-03-22
 category: 'People'
-tags: ['Personnage', 'Politique', 'Démocratisation', 'Président']
+tags: ['Personnalité', 'Politique', 'Démocratisation', 'Président']
 subcategory: '政治與民主'
 author: 'Taiwan.md'
 featured: false
@@ -16,158 +16,158 @@ translatedFrom: 'People/李登輝.md'
 sourceCommitSha: 'be13f04522'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-06T13:51:05+08:00'
+translatedAt: '2026-12-06T21:29:10+08:00'
 ---
 
-> **Aperçu en 30 secondes :** Un homme né sous la colonisation japonaise, élevé en japonais, docteur en économie agricole, qui devient le premier dirigeant démocratique du monde sinophone. En 12 ans, il fait passer Taïwan d'un régime autoritaire à la démocratie sans effusion de sang, mais au prix de la crise des missiles dans le détroit de Taïwan et du surnom de « parrain de la politique noire et dorée ».
+> **Aperçu en 30 secondes :** Un docteur en économie agraire, né sous l'occupation japonaise et ayant grandi en parlant japonais, est devenu le premier leader démocratique du monde chinois. En 12 ans, il a orchestré la transition pacifique de Taïwan d'un régime autoritaire vers une politique démocratique, au prix de la crise des missiles dans le détroit de Taïwan et de l'étiquette de « parrain de la politique noire et dorée ».
 
 ## De Iwasato Masao à Lee Teng-hui
 
-Le 9 juin 1995, amphithéâtre Olin de l'université Cornell aux États-Unis. Un homme de 72 ans prononce une conférence en anglais intitulée « Ce que le peuple désire est constamment dans mon cœur ». La salle est comble de personnalités politiques et universitaires américaines, CNN diffuse en direct, le monde entier regarde.
+L'après-midi du 9 juin 1995, lors d'une conférence Olin à l'Université Cornell, aux États-Unis, un homme de 72 ans prononce un discours en anglais intitulé « Ce que le peuple désire est toujours dans mon cœur ». L'audience est composée de figures politiques et académiques américaines ; CNN diffuse l'événement en direct pour le monde entier.
 
-Peu de gens savent pourtant que la première langue de cet homme est le japonais. Son nom de naissance est **Iwasato Masao** (岩里政男), né en 1923 dans une famille paysanne de Taïwan sous colonisation japonaise. Il grandit en parlant japonais, reçoit une éducation japonaise, obtient même une bourse de l'université impériale de Kyoto — à cette époque, une quasi-impossibilité pour un Taïwanais.
+Pourtant, peu de gens savent que la première langue de cet homme était le japonais. À sa naissance, il s'appelait **Iwasato Masao** (岩里政男), enfant d'une famille d'agriculteurs à Taïwan sous l'occupation japonaise en 1923. Il a grandi en parlant japonais, a reçu une éducation japonaise et a même obtenu une bourse de l'Université impériale de Kyoto — ce qui était presque impossible pour un Taïwanais de l'époque.
 
 > **💡 Le saviez-vous ?**
-> Lee Teng-hui fait partie des très rares Taïwanais _bensheng_ (本省籍) à avoir obtenu une bourse d'une université impériale japonaise. Il choisit l'économie agricole après avoir constaté l'injustice sociale du décalage entre le labeur des paysans et leurs récoltes.
+> Lee Teng-hui est l'un des rares étudiants d'origine locale (_běnshěng rén_) à avoir obtenu une bourse de l'Université impériale japonaise. Il a choisi l'économie agraire après avoir constaté l'injustice sociale où le travail des agriculteurs n'était pas proportionnel à leurs récoltes.
 
-Mais la guerre change tout. En 1945, le Japon capitule, Taïwan est « rétrocédé », Iwasato Masao doit quitter l'université impériale de Kyoto pour revenir dans un Taïwan qui parle chinois. Dès lors, il devient Lee Teng-hui.
+Cependant, la guerre a tout changé. En 1945, après la défaite du Japon, Taïwan connaît sa « restauration ». Iwasato Masao est contraint de quitter l'Université impériale de Kyoto pour retourner dans un Taïwan désormais sinophone. C'est à partir de là qu'il devient Lee Teng-hui.
 
-Ce sentiment de déchirement identitaire ne le quittera plus.
+Ce sentiment de fracture identitaire l'accompagnera toute sa vie.
 
 ## L'ambition politique d'un universitaire
 
-En 1968, quand Lee Teng-hui rentre au pays après avoir obtenu son doctorat en économie agricole à Cornell, personne n'imagine que ce chercheur changera l'histoire de Taïwan. Il reprend tranquillement son poste au Conseil pour la reconstruction agricole (農復會), étudie la politique agricole taïwanaise, publie des articles, mène une carrière type de technocrate.
+Lorsqu'il rentre au pays en 1968 après avoir obtenu son doctorat en économie agraire à l'Université Cornell, personne ne soupçonne que cet universitaire changera l'histoire de Taïwan. Il reprend alors un travail modeste au Conseil de la réhabilitation agricole, étudiant les politiques agricoles taïwanaises et publiant des thèses en tant que technocrate standard.
 
 Le tournant survient en 1972.
 
-**Cette année-là, Chiang Ching-kuo (蔣經國) devient Premier ministre (行政院長) et remarque cet expert agricole de 49 ans.** Lee Teng-hui est nommé ministre sans portefeuille (政務委員), devenant le plus jeune membre du cabinet de Chiang Ching-kuo. À cet instant, sa carrière universitaire s'achève ; il s'engage sur une voie politique sans retour.
+**Cette année-là, Chiang Ching-kuo prend la tête de l'Exécutif et remarque cet expert agricole de 49 ans.** Lee Teng-hui est invité comme membre de la Commission des affaires politiques, devenant le plus jeune membre du cabinet de Chiang Ching-kuo. À cet instant, Lee Teng-hui met fin à sa carrière d'universitaire pour s'engager sur une voie politique sans retour possible.
 
-Ce n'est pas un hasard. Chiang Ching-kuo mène alors une politique de « localisation » (本土化) et a besoin d'élites _bensheng_ compétentes et cultivées pour rééquilibrer une structure de pouvoir dominée par les _waisheng_ (外省人). Le doctorat de Cornell de Lee Teng-hui, son anglais courant et son expertise agricole correspondent parfaitement aux besoins de Chiang Ching-kuo.
+Ce n'était pas un hasard. Chiang Ching-kuo promouvait une politique de « localisation » (_běntǔhuà_) et avait besoin d'une élite taïwanaise compétente et instruite pour équilibrer la structure du pouvoir dominée par les populations venues de Chine continentale (_wàishěng rén_). Le doctorat de Cornell, la maîtrise de l'anglais et l'expertise agricole de Lee Teng-hui répondaient parfaitement aux besoins de Chiang Ching-kuo.
 
-> **📝 Note du curateur**
-> Ce choix a réécrit l'histoire de Taïwan. Si Chiang Ching-kuo n'avait pas promu Lee Teng-hui à l'époque, le processus de démocratisation taïwanais aurait pu être radicalement différent.
+> **📝 Note du commissaire**
+> Ce choix a réécrit l'histoire de Taïwan. Si Chiang Ching-kuo n'avait pas promu Lee Teng-hui, le processus de démocratisation de Taïwan aurait pu être totalement différent.
 
-Durant la décennie suivante, Lee Teng-hui gravit les échelons : maire de Taipei (1978-1981), gouverneur de la province de Taïwan (1981-1984), vice-président (1984-1988). Chaque poste est une épreuve politique, chaque poste un champ de bataille pour le pouvoir.
+Au cours de la décennie suivante, Lee Teng-hui gravit les échelons : maire de Taipei (1978-1981), président de la province de Taïwan (1981-1984), puis vice-président (1984-1988). Chaque poste fut une étape de formation politique et un champ de bataille pour la lutte de pouvoir.
 
-Le 13 janvier 1988, Chiang Ching-kuo décède. Conformément à la Constitution, le vice-président Lee Teng-hui lui succède à la présidence.
+Le 13 janvier 1988, Chiang Ching-kuo décède. Conformément à la Constitution, le vice-président Lee Teng-hui succède à la présidence.
 
-À ce moment, beaucoup pensent qu'il n'est qu'un président de transition, une marionnette. Après tout, c'est un _bensheng_ au sein du Kuomintang (KMT) dirigé par les _waisheng_ : jusqu'où peut-il aller ?
+À ce moment-là, beaucoup pensaient qu'il ne serait qu'un président de transition, une marionnette. Après tout, il était un « local » (_běnshěng rén_) : jusqu'où pourrait-il aller au sein du système du Kuomintang (KMT) dominé par les _wàishěng rén_ ?
 
-Ils se trompent tous.
+Ils se sont tous trompés.
 
 ## Le vainqueur du jeu de pouvoir
 
-Dès son accession à la présidence, Lee Teng-hui fait face aux défis internes au KMT. La doyenne du parti Soong Mei-ling (蔣宋美齡), le père de Lien Chan (連勝文) — Lien Chan (連戰) lui-même, et toute une série de généraux et politiciens, refusent de croire que ce « gamin taïwanais » (台灣囝仔) puisse maîtriser la situation.
+Dès sa prise de fonction, Lee Teng-hui doit faire face aux défis internes du KMT. Les vétérans du parti menés par la veuve de Chiang, Soong Mei-ling, ainsi que Lien Chan (père de Lien San-wen) et divers chefs militaires, ne croient pas qu'un « enfant de Taïwan » (_Tâiwān jiǎnzǐ_) puisse maîtriser la situation.
 
-S'ensuit la célèbre lutte entre « courant principal » (主流派) et « courant non principal » (非主流派).
+C'est alors que survient la célèbre lutte entre les « courants principaux » (_zhǔliú_) et les « courants non-principaux » (_fēi zhǔliú_).
 
-Lee Teng-hui fait preuve d'une habileté politique stupéfiante. D'un côté, il apaise les anciens du parti ; de l'autre, il rallie les factions locales et les groupes financiers. D'un côté, il pousse les réformes démocratiques ; de l'autre, il consolide son pouvoir personnel. En 1991, Soong Mei-ling quitte Taïwan dans la discrétion pour s'installer à Long Island, New York, sans jamais revenir.
+Lee Teng-hui fait preuve d'une habileté politique stupéfiante. Il apaise les vétérans tout en s'attirant la faveur des factions locales et des grands groupes industriels ; il promeut la réforme démocratique tout en consolidant son propre pouvoir. En 1991, Soong Mei-ling quitte Taïwan pour s'installer à Long Island, New York, sans jamais revenir.
 
-**Le prix de cette lutte de pouvoir est la prolifération de la politique noire et dorée (黑金政治).**
+**Le prix de cette lutte pour le pouvoir fut l'explosion de la politique « noire et dorée » (_hēijīn_).**
 
-Pour contrer le courant non principal, Lee Teng-hui nomme massivement des candidats issus de milieux financiers, voire liés au crime organisé. Ces gens n'ont pas d'idéal politique, ils ne connaissent que les réseaux traditionnels de clientèle pour servir leurs intérêts privés. Ainsi la « politique noire et dorée » se développe rapidement dans les années 1990, et Lee Teng-hui se voit affubler du titre de « parrain de la politique noire et dorée » (黑金教父).
+Pour contrer les non-principaux au sein du parti, Lee Teng-hui a nommé de nombreux candidats issus de groupes industriels ou ayant des liens avec le crime organisé. Ces individus n'avaient pas d'idéologie politique, cherchant uniquement le profit personnel via les réseaux de clientélisme traditionnels. Ainsi, la « politique noire et dorée » s'est rapidement développée dans les années 1990, et Lee Teng-hui fut critiqué comme étant le « parrain de la politique noire et dorée ».
 
-Mais telle est la réalité politique : pour faire avancer la démocratie, il faut d'abord tenir le pouvoir. Et pour tenir le pouvoir, il faut composer avec la réalité.
+Mais c'est là la réalité de la politique : pour promouvoir la démocratie, il faut d'abord détenir le pouvoir. Et pour détenir le pouvoir, il faut parfois composer avec la réalité.
 
-> **⚠️ Point de vue controversé**
-> Sur la question de savoir si Lee Teng-hui est le « Monsieur Démocratie » ou le « parrain de la politique noire et dorée », les avis divergent encore aujourd'hui. Ses partisans estiment qu'il a fait les choix nécessaires dans un contexte spatio-temporel donné ; ses critiques lui reprochent d'avoir ouvert la voie à la financiarisation de la politique taïwanaise.
+> **⚠️ Point de controverse**
+> Les opinions divergent encore aujourd'hui sur le fait que Lee Teng-hui soit « Monsieur Démocratie » ou le « parrain de la politique noire et dorée ». Ses partisans estiment qu'il a fait des choix nécessaires dans un contexte historique spécifique, tandis que ses détracteurs soutiennent qu'il a ouvert la voie à la corruption financière de la politique taïwanaise.
 
-## La révolution silencieuse des six révisions constitutionnelles
+## Les six révisions constitutionnelles de la révolution tranquille
 
-La véritable contribution historique de Lee Teng-hui réside dans l'achèvement de la transition démocratique de Taïwan par six révisions constitutionnelles.
+La véritable contribution historique de Lee Teng-hui réside dans l'achèvement de la transition démocratique de Taïwan par le biais de six révisions constitutionnelles.
 
-**Le 15 juillet 1987, levée de la loi martiale.** Après 38 ans et 56 jours, cet état d'exception entre enfin dans l'histoire. La censure de la presse et l'interdiction des partis sont levées ; la société taïwanaise respire à nouveau l'air de la liberté.
+**Le 15 juillet 1987, la loi martiale est levée.** Ce régime, en vigueur depuis 38 ans et 56 jours, entre enfin dans l'histoire. La censure de la presse et l'interdiction des partis sont levées, et la société taïwanaise retrouve un souffle de liberté.
 
-Mais le vrai défi est la réforme institutionnelle.
+Le véritable défi fut cependant la réforme institutionnelle.
 
-Le problème majeur est le « Parlement à vie » (萬年國會) — ces délégués centraux (中央民代) élus en 1947 sur le continent, qui occupent leurs sièges depuis plus de 40 ans tout en « représentant » des circonscriptions qui n'existent plus. C'est l'obstacle principal à la démocratisation.
+Le problème majeur était le « Parlement éternel » : ces représentants centraux élus en Chine continentale en 1947 siégeaient depuis plus de 40 ans, représentant des circonscriptions qui n'existaient plus. C'était l'obstacle majeur à la démocratisation.
 
-En 1991, Lee Teng-hui impulse la première révision constitutionnelle, permettant à ces vétérans de « prendre une retraite honorifique » (榮退). La première législature des délégués centraux prend enfin fin, le « Parlement à vie » devient histoire.
+En 1991, Lee Teng-hui a impulsé la première révision constitutionnelle pour permettre à ces anciens représentants de prendre leur « retraite honorable ». La première génération de représentants centraux a finalement quitté ses fonctions, mettant fin au « Parlement éternel ».
 
-S'ensuit une série de reconstructions institutionnelles :
+S'ensuivit une série de reconstructions institutionnelles :
 
-- **1992** : deuxième révision, instauration de l'élection au suffrage universel des gouverneurs de province et des maires des municipalités spéciales
-- **1994** : troisième révision, instauration de l'élection présidentielle au suffrage universel direct
-- **1997** : quatrième révision, gel de l'autonomie provinciale (凍省), réajustement des compétences entre pouvoir central et local, réduction du mandat présidentiel de six à quatre ans[^term]
-- **1999–2000** : cinquième et sixième révisions, abolition de l'Assemblée nationale (la cinquième révision avait prolongé le mandat des délégués de l'Assemblée nationale, mais cette disposition a été déclarée inconstitutive par l'Interprétation n° 499 du Conseil des grands justiciers)
+- **1992** : Deuxième révision, instaurant l'élection directe des maires et des gouverneurs de province.
+- **1994** : Troisième révision, instaurant l'élection directe du président.
+- **1997** : Quatrième révision, gel de la province, ajustement des pouvoirs entre le gouvernement central et local, et réduction du mandat présidentiel de six à quatre ans[^term].
+- **1999–2000** : Cinquième et sixième révisions, abolition de l'Assemblée nationale (la cinquième révision avait prolongé le mandat des délégués de l'Assemblée nationale, ce qui fut déclaré inconstitutionnel par l'interprétation n° 499 de la Cour constitutionnelle).
 
-Chaque révision est le fruit d'un bras de fer politique. Lee Teng-hui doit trouver l'équilibre entre les pressions internes au KMT, celles du Parti démocrate progressiste (DPP) et celles de la société civile.
+Chaque révision était le résultat d'un bras de fer politique. Lee Teng-hui devait trouver un équilibre entre les factions du KMT, le parti démocratique progressiste (DPP) et les pressions de la société civile.
 
-> **📊 Source**
-> Selon les données du Conseil des grands justiciers, la Constitution taïwanaise a été révisée 6 fois sous la présidence de Lee Teng-hui, soit une moyenne d'une révision tous les 2 ans, illustrant l'intensité de l'ingénierie constitutionnelle en période de transition.
+> **📊 Source des données**
+> Selon les archives de la Cour constitutionnelle, la Constitution de Taïwan a été révisée 6 fois sous le mandat de Lee Teng-hui, soit en moyenne une fois tous les deux ans, illustrant l'intensité du travail constitutionnel durant cette période de transition.
 
-**Le 23 mars 1996, Taïwan organise sa première élection présidentielle au suffrage universel direct.** Lee Teng-hui l'emporte avec 54 % des voix, devenant le premier président élu démocratiquement du monde sinophone.
+**Le 23 mars 1996, Taïwan organise sa première élection présidentielle directe.** Lee Teng-hui est élu avec un score élevé de 54 %, devenant le premier président élu au suffrage universel dans le monde chinois.
 
-Cette élection se déroule sur fond de crise des missiles dans le détroit de Taïwan (1995-1996).
+Cette élection s'est déroulée dans le contexte de la crise des missiles dans le détroit de Taïwan en 1995-1996.
 
-## L'effet papillon du discours de Cornell
+## L'effet papillon du discours à Cornell
 
-Revenons à ce discours de Cornell en 1995.
+Revenons au discours de Cornell en 1995.
 
-Lee Teng-hui y avance pour la première fois le concept de « République de Chine à Taïwan » (中華民國在台灣), franchissant une ligne rouge de Pékin. La Chine lance immédiatement une série d'exercices militaires, de juillet 1995 à mars 1996, tirant des missiles dans les eaux proches de Taïwan dans le but d'influencer l'élection présidentielle.
+Lors de son allocution, Lee Teng-hui a formulé pour la première fois le concept de « la République de Chine est à Taïwan », ce qui a franchi une ligne rouge pour Pékin. La Chine a alors lancé une série d'exercices militaires, de juillet 1995 à mars 1996, tirant des missiles près des côtes taïwanaises pour tenter d'influencer l'élection présidentielle.
 
-**Le paroxysme de la crise survient du 8 au 15 mars 1996 avec le second cycle d'exercices.** La Chine mène des « exercices de préparation au combat conjoints » (聯合戰備演習) dans les eaux autour de Taïwan, simulant une opération d'invasion. Les États-Unis dépêchent alors deux groupes aéronavals centrés sur des porte-avions à traverser le détroit de Taïwan ; la guerre imminente finit par s'apaiser.
+**Le point culminant de la crise fut la deuxième vague d'exercices militaires du 8 au 15 mars 1996.** La Chine a mené des « exercices de préparation de combat conjoints » dans les eaux proches de Taïwan, simulant une invasion. Les États-Unis ont alors dépêché deux groupes aéronavals traverser le détroit de Taïwan, évitant de justesse un conflit armé.
 
-Mais le paradoxe est que la crise des missiles a paradoxalement consolidé la démocratie taïwanaise. Face à la menace extérieure, les Taïwanais se serrent les coudes, la popularité de Lee Teng-hui atteint son zénith. Le 23 mars, il remporte l'élection présidentielle par un écart historique, récoltant 5,84 millions de voix.
+Paradoxalement, la crise des missiles a consolidé la démocratie taïwanaise. Face à la menace extérieure, les Taïwanais se sont unis, et la popularité de Lee Teng-hui a atteint son apogée. Lors de l'élection du 23 mars, il a remporté une victoire historique avec 5,84 millions de voix, battant ses adversaires par une marge significative.
 
-**Un discours déclenche une crise de missiles, qui consolide involontairement la démocratie.** Telle est la complexité des relations cross-détroit : conflit et réconciliation, menace et opportunité, souvent séparés par un fil.
+**Un discours a déclenché une crise de missiles, mais a fini par consolider la démocratie.** C'est là toute la complexité des relations dans le détroit : les conflits et les réconciliations, les menaces et les opportunités, ne tiennent souvent qu'à un fil.
 
-> **📝 Note du curateur**
-> Le discours de Cornell de 1995 est considéré par de nombreux universitaires comme un tournant dans les relations cross-détroit. À partir de là, les relations entre les deux rives passent du « un seul Chine, chacune sa définition » (一個中國，各自表述) à une controverse de souveraineté plus complexe.
+> **📝 Note du commissaire**
+> Le discours de Cornell de 1995 est considéré par de nombreux chercheurs comme le point de bascule des relations dans le détroit. Depuis lors, les relations entre les deux rives sont passées d'un « une seule Chine, deux expressions » à un différend de souveraineté beaucoup plus complexe.
 
 ## La théorie des deux États et l'héritage politique
 
-En juillet 1999, lors d'un entretien avec la _Deutsche Welle_, Lee Teng-hui qualifie les relations cross-détroit de « relations particulières d'État à État » (特殊的國與國關係) : c'est la fameuse « théorie des deux États » (兩國論).
+En juillet 1999, lors d'une interview accordée à la Voix de l'Allemagne (_Deutsche Welle_), Lee Teng-hui a défini les relations entre les deux rives comme une « relation spéciale entre deux États », ce qui est devenu la célèbre « théorie des deux États ».
 
-Cette formulation déclenche à nouveau une tempête. Pékin dénonce Lee Teng-hui comme un « séparatiste taïwanais » (台獨分子), les relations cross-détroit se dégradent rapidement. Même au sein du parti, des voix s'élèvent pour critiquer son « excès de radicalisme ».
+Cette déclaration a provoqué un nouveau séisme. Pékin a violemment critiqué Lee Teng-hui, le qualifiant de « séparatiste taïwanais », et les relations inter-détroit se sont brusquement dégradées. Même au sein de son propre parti, certains ont critiqué son caractère « trop radical ».
 
-Mais du point de vue de Lee Teng-hui, il ne fait que décrire la réalité. Les deux rives du détroit sont bel et bien gouvernées par deux gouvernements distincts, sans subordination mutuelle ; si ce n'est pas des « relations d'État à État », qu'est-ce que c'est ?
+Mais du point de vue de Lee Teng-hui, il s'agissait d'une description fidèle de la réalité. Les deux rives du détroit sont effectivement régies par deux gouvernements distincts et indépendants l'un de l'autre ; si ce n'est pas une « relation entre deux États », qu'est-ce que c'est ?
 
-**En mars 2000, Lee Teng-hui soutient Lien Chan à l'élection présidentielle, mais le KMT s'incline face à Chen Shui-bian (陳水扁).** Douze ans au pouvoir prennent fin.
+**En mars 2000, Lee Teng-hui a soutenu Lien Chan lors de l'élection présidentielle, mais le KMT a été battu par Chen Shui-bian.** Ses 12 années de gouvernance prenaient fin.
 
-Le 20 mai de la même année, Lee Teng-hui remet le sceau présidentiel à Chen Shui-bian lors de la cérémonie de passation de pouvoir au palais présidentiel. À cet instant, Taïwan accomplit la première alternance démocratique de parti au pouvoir dans le monde sinophone.
+Le 20 mai de la même année, Lee Teng-hui a tenu une cérémonie de passation de pouvoir à la présidence, remettant officiellement l'insigne présidentiel à Chen Shui-bian. À cet instant, Taïwan réalisait la première alternance démocratique entre partis dans le monde chinois.
 
 ## Une évaluation historique contradictoire
 
-Après son décès, les jugements sur Lee Teng-hui restent profondément polarisés :
+Après le décès de Lee Teng-hui, les évaluations de son œuvre sont restées polarisées :
 
-**Aux yeux de ses partisans** : Monsieur Démocratie, père de la démocratie taïwanaise, artisan de la révolution silencieuse. Le secrétaire d'État américain Mike Pompeo le qualifie d'« architecte de la transformation de Taïwan en phare de la démocratie », la Maison Blanche salue « son respect de la limitation des mandats et son retrait, modèle de gouvernance démocratique pour le monde ».
+**Pour ses partisans**, il est « Monsieur Démocratie », le père de la démocratie taïwanaise et l'artisan de la révolution tranquille. Le secrétaire d'État américain Mike Pompeo l'a qualifié d'« architecte de la transformation de Taïwan en phare de la démocratie », tandis que la Maison Blanche a salué son respect des limites de mandat comme un « modèle de gouvernance démocratique mondiale ».
 
-**Aux yeux de ses détracteurs** : Parrain de la politique noire et dorée, séparatiste taïwanais, instigateur de la scission du KMT. Hung Hsiu-chu (洪秀柱) l'accuse d'avoir « fait entrer la démocratie dans la politique noire et dorée » ; les médias officiels chinois le qualifient de « criminel de la nation » (民族罪人).
+**Pour ses détracteurs**, il est le parrain de la politique noire et dorée, un séparatiste et l'instigateur de la division du KMT. Hung Hsiu-chu l'a critiqué pour être passé « de la démocratie à la corruption », et les médias d'État chinois l'ont qualifié de « criminel de la nation ».
 
-Mais l'appréciation la plus équilibrée vient peut-être de Tsai Ing-wen (蔡英文) : « Sans Lee Teng-hui, il n'y aurait pas la démocratie taïwanaise d'aujourd'hui. »
+Mais l'évaluation la plus juste vient peut-être de Tsai Ing-wen : « Sans Lee Teng-hui, il n'y aurait pas la démocratie taïwanaise d'aujourd'hui. »
 
-**Cette évaluation met le doigt sur le nœud historique : justice transitionnelle vs réalité politique, idéalisme vs pragmatisme.** Lee Teng-hui a choisi le second, assumant toutes les controverses, mais offrant à Taïwan son système démocratique.
+**Cette déclaration souligne le cœur du problème historique : justice transitionnelle contre réalité politique, idéalisme contre pragmatisme.** Lee Teng-hui a choisi le second, au prix de toutes les controverses, mais avec pour résultat le système démocratique de Taïwan.
 
-> **✦** « Né japonais sans l'être vraiment ; devenu chinois après-guerre sans l'être vraiment. C'est la tristesse des Taïwanais, qui se débattent dans la tourmente des identités. »
+> **✦** « Né Japonais, sans être vraiment Japonais ; devenu Chinois après la guerre, sans être vraiment Chinois. C'est la tragédie des Taïwanais, luttant entre les identités. »
 >
-> — Le député Lin Chuan-chiao (林昶佐) sur Lee Teng-hui
+> —— Le député Lin Chang-tse commentant Lee Teng-hui
 
 ## Le prix et le sens de la démocratie
 
-La vie de Lee Teng-hui est le condensé de l'histoire moderne de Taïwan : de la colonisation à la « rétrocession », de la loi martiale à la liberté, de l'autoritarisme à la démocratie. Il en est à la fois le témoin et l'artisan.
+La vie de Lee Teng-hui est un microcosme de l'histoire moderne de Taïwan : de la colonisation à la restauration, de la loi martiale à la liberté, de l'autoritarisme à la démocratie. Il fut à la fois témoin et créateur de l'histoire.
 
-Ses acquis sont indéniables : sans coup d'État sanglant, il a opéré la transition du régime autoritaire vers la politique démocratique, établissant le premier système démocratique stable du monde sinophone.
+Ses accomplissements sont incontestables : il a achevé la transition d'un régime autoritaire vers une politique démocratique sans coup d'État sanglant, établissant le premier système démocratique stable du monde chinois.
 
-Ses controversés sont bien réels : compromis avec la politique noire et dorée pour asseoir son pouvoir, exacerbation des tensions cross-détroit pour contrer la Chine, division du KMT au nom de la localisation.
+Ses controverses sont également réelles : les compromis avec la politique noire et dorée pour consolider son pouvoir, l'exacerbation des tensions inter-détroit pour faire face à la Chine, et la division du KMT au nom de la localisation.
 
-**Mais l'histoire n'est jamais en noir et blanc.** La démocratisation est un chantier politique complexe, qui exige de trouver l'équilibre entre idéal et réalité. Lee Teng-hui a fait ses choix, assumé ses responsabilités, encaissé ses critiques.
+**Mais l'histoire n'est jamais tout noir ou tout blanc.** La démocratisation est un processus politique complexe qui nécessite de trouver un équilibre entre l'idéal et le réel. Lee Teng-hui a fait ses choix, assumé ses responsabilités et enduré les critiques.
 
-Le 30 juillet 2020, Lee Teng-hui s'éteint à Taipei à l'âge de 97 ans. Lors de ses funérailles, Tsai Ing-wen déclare : « Le président Lee a posé les fondations de la démocratie taïwanaise par toute sa vie. »
+Le 30 juillet 2020, Lee Teng-hui est décédé à Taipei à l'âge de 97 ans. Lors de ses funérailles, Tsai Ing-wen a déclaré : « Le président Lee a consacré sa vie à jeter les bases de la démocratie pour Taïwan. »
 
-Dans l'assistance, des personnalités politiques de tous bords, et de nombreux citoyens ordinaires. En cet instant, au-delà des clivages partisans, tous font leurs adieux à une époque : celle du passage de l'autoritarisme à la démocratie, une époque pleine de contradictions mais aussi d'espoir.
+L'audience était composée de politiciens de tous partis et de nombreux citoyens ordinaires. À cet instant, quelles que soient leurs positions politiques, tous saluaient la fin d'une époque : une ère passant de l'autoritarisme à la démocratie, une ère pleine de contradictions mais aussi d'espoir.
 
-Lee Teng-hui est parti, mais le système démocratique qu'il a laissé perdure. L'élection présidentielle tous les quatre ans, chaque alternance de parti au pouvoir, le droit de chacun à s'exprimer librement — ces choses qui paraissent aujourd'hui aller de soi ont été conquises au prix de leur vie par la génération de Lee Teng-hui.
+Lee Teng-hui est parti, mais le système démocratique qu'il a laissé subsiste. Les élections présidentielles tous les quatre ans, chaque alternance politique, le droit pour chacun de s'exprimer librement — tout ce qui semble aujourd'hui acquis était autrefois conquis par la génération de Lee Teng-hui.
 
-C'est peut-être là son héritage politique le plus important : imparfait, mais réel ; controversé, mais durable ; porteur des failles humaines, mais porteur de l'espérance démocratique.
+C'est peut-être là son héritage politique le plus important : imparfait mais réel ; controversé mais durable ; empreint de failles humaines, mais porteur d'espoir démocratique.
 
 ## Références
 
-[^term]: [Commission électorale centrale - Résumé des élections présidentielles et vice-présidentielles successives](https://web.cec.gov.tw/central/article/19170) — La quatrième révision constitutionnelle de 1997 a réduit le mandat présidentiel de six à quatre ans, applicable à partir du neuvième mandat présidentiel. Merci à @kidmoon0087 pour la correction (Issue #331).
+[^term]: [Commission électorale centrale - Résumé des élections présidentielles et vice-présidentielles successives](https://web.cec.gov.tw/central/article/19170) — La quatrième révision constitutionnelle en 1997 a réduit le mandat présidentiel de six à quatre ans, applicable à partir du neuvième président. Merci à @kidmoon0087 pour la correction (Issue #331).
 
-- [Décès de Lee Teng-hui : le « Monsieur Démocratie » qui a mené la « révolution silencieuse » et le « pro-japonais » accusé de « brader la souveraineté et humilier la nation »](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [La visite de Lee Teng-hui à l'université Cornell en 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
-- [Lee Teng-hui, « père de la démocratie » de Taïwan, meurt à 97 ans - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Enfance japonaise et économie agricole - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [Révolution silencieuse - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Politique noire et dorée à Taïwan - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Décès de Lee Teng-hui : Le « Monsieur Démocratie » qui a dirigé la « révolution tranquille » et le pro-japonais accusé de « trahison nationale »](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Le voyage du président Lee Teng-hui à l'Université Cornell en 1995 - Wikipédia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
+- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Révolution tranquille - Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [La politique noire et dorée à Taïwan - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
